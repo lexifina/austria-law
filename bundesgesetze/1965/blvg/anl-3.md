@@ -180,7 +180,7 @@ Lehrverpflichtungsgruppe III
 
 - 89. Geographie und Wirtschaftskunde (einschließlich Wirtschaftsgeographie) an höheren Lehranstalten textilkaufmännischer Richtung und an Handelsakademien.
 
-- 90. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+- 90. Geometrisches Zeichnen an allgemeinbildenden höheren Schulen, soweit es sich lehrplanmäßig um ein Trägerfach der Informatik handelt.
 
 - 91. Gerbstofflehre an Fachschulen für Gerbereichemie und Ledertechnik.
 

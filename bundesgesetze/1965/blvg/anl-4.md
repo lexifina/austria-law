@@ -26,7 +26,7 @@ Lehrverpflichtungsgruppe IV
 
 - 11. Freihandzeichnen und Schriftpflege an Lehrerbildungsanstalten.
 
-- 11a. Geometrisches Zeichnen an allgemeinbildenden höheren Schulen und an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V.
+- 11a. Geometrisches Zeichnen an allgemeinbildenden höheren Schulen, soweit dieser Unterrichtsgegenstand nicht in die Lehrverpflichtungsgruppe III fällt.
 
 - 12. Komposition an Meisterschulen für Malerei.
 
