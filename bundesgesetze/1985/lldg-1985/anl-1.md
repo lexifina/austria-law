@@ -82,7 +82,7 @@ b) einer vierjährigen einschlä-
 
 gigen Berufspraxis.
 
-- 2. VERWENDUNGSGRUPPE L 2a 2
+- 2. Verwendungsgruppe L 2a 2
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
@@ -124,29 +124,25 @@ meinen Hochschul-Studien-
 
 gesetzes.
 
-2.3. Lehrer für einzelne Unter- a) Die erfolgreiche Ablegung
+2.3. Lehrer für einzelne Unter- Die den Unterrichtsgegenständen
 
-richtsgegenstände an land- einer Reifeprüfung an einer
+richtsgegenstände an land- entsprechende Lehramtsprüfung
 
-und forstwirtschaftlichen höheren Schule,
+und forstwirtschaftlichen an einer Land- und forst-
 
-Berufs- und Fachschulen b) überdies die den Unter-
+Berufs- und Fachschulen wirtschaftlichen berufs-
 
-richtsgegenständen
+pädagogischen, Pädagogischen oder
 
-entsprechende Lehramtsprüfung
+Berufspädagogischen Akademie oder
 
-an einer Pädagogischen oder
+eine nach der Reifeprüfung nach
 
-Berufspädagogischen
+schulrechtlichen Vorschriften
 
-Akademie oder eine nach
+erworbene gleichwertige Lehr-
 
-schulrechtlichen Vor-
-
-schriften erworbene gleich-
-
-wertige Lehrbefähigung.
+befähigung.
 
 2.4. Lehrer für den forstwirt- Die Lehrbefähigung für den forst-
 
