@@ -4,52 +4,42 @@
 
 ### Brenndauer = angemeldete Maischemenge in Hektoliter x Konstante
 
-| Füllraum der Brennblase | Konstante A | Konstante B *) | Konstante C **) |
+| Füllraum der Brennblase in Liter | Konstante A | Konstante B |
 
-| Art des Brennverfahrens |
+| Brennverfahren |
 
-| Roh- und Feinbrand | Dreiviertelbrennen |
+| Roh- und Feinbrand | Dreiviertelbrennen, Verstärkungsanlagen |
 
-| bis 30 | 16,0 | 10,0 |
+| bis 10 | 43,3 | 27,2 |
 
-| 35 | 13,6 | 8,5 |
+| 20 | 22,1 | 13,9 |
 
-| 40 | 11,8 | 7,5 |
+| 30 | 15,0 | 9,4 |
 
-| 45 | 10,4 | 6,6 |
+| 40 | 11,5 | 7,2 |
 
-| 50 | 9,3 | 6,0 |
+| 50 | 9,4 | 5,9 |
 
-| 55 | 8,4 | 5,4 |
+| 60 | 7,9 | 5,0 |
 
-| 60 | 7,6 | 5,0 |
+| 70 | 6,9 | 4,4 |
 
-| 65 | 7,0 | 4,5 |
+| 80 | 6,2 | 3,9 |
 
-| 70 | 6,4 | 4,2 |
+| 90 | 5,6 | 3,5 |
 
-| 80 | 5,5 | 3,7 | 3,4 |
+| 100 | 5,1 | 3,2 |
 
-| 90 | 4,8 | 3,4 | 3,2 |
+| 110 | 4,7 | 3,0 |
 
-| 100 | 4,2 | 3,2 | 3,0 |
+| 120 | 4,4 | 2,8 |
 
-| 110 | 4,0 | 3,0 | 2,9 |
+| 130 | 4,1 | 2,6 |
 
-| 120 | 4,0 | 3,0 | 2,8 |
+| 140 | 3,9 | 2,5 |
 
-| 130 | 4,0 | 3,0 | 2,7 |
-
-| 140 | 4,0 | 3,0 | 2,6 |
-
-| 150 | 4,0 | 3,0 | 2,5 |
+| 150 | 3,7 | 2,3 |
 
 Bruchteile einer Stunde sind auf volle Stunden aufzurunden!
 
-Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit
-
-*) Dampfüberleitungsrohr Konstante B
-
-**) Verstärkungsanlagen (Böden, Dephlegmator) Konstante C
-
-anzuwenden.
+Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 AStMG) die Konstante B anzuwenden.
