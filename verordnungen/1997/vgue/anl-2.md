@@ -126,7 +126,7 @@ Es ist besonders zu achten auf Zeichen einer peripheren Neuropathie (Sensibilit�
 
 - - bei Spritzlackierarbeiten: Sediment, Spezifisches Gewicht, Delta-Aminolävulinsäure (ALA-U)
 
-Für die Delta-Aminolävulinsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Delta-Aminolävulinsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
 
   - 3. Beurteilung:
 
@@ -148,7 +148,7 @@ Hämatokrit: 30% für Frauen
 
 35% für Männer
 
-EPP: 80 myg/100 ml
+EPP: 120 myg/100 ml RBC
 
 Blutblei: 45 myg/100 ml (Männer, Frauen 45 a)
 
@@ -171,8 +171,6 @@ ALA-U: 10 mg/l (Davis; Männer, Frauen 45 a)
 Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für EPP, Blutblei und ALA-U):
 
 3.3.1. Blut:
-
-EPP: 120 myg/100 ml
 
 Blutblei: 70 myg/100 ml (Männer, Frauen 45 a)
 
@@ -224,7 +222,7 @@ Im Hinblick auf die selektive Giftwirkung der Bleialkyle auf das zentrale Nerven
 
 - - Blei
 
-Für die Bleibestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Bleibestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
 
   - 3. Beurteilung:
 
@@ -306,7 +304,7 @@ Bestimmung der Aktivität der (Pseudo)Cholinesterase im Serum.
 
 3.1. Eignung mit vorzeitiger Folgeuntersuchung:
 
-3.1.1. Bei Unterschreitung von 70% des individuellen Bezugswertes oder bei einem Wert 4.000 mU/l.
+3.1.1. Bei Unterschreitung von 70% des individuellen Bezugswertes oder bei einem Wert 4 000 U/l.
 
 3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf drei Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
 
@@ -358,7 +356,7 @@ Die Harnuntersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitss
 
 - - Quecksilberausscheidung quantitativ
 
-Für die Quecksilberbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Quecksilberbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
 
   - 3. Beurteilung:
 
@@ -416,7 +414,7 @@ Die Harnuntersuchung ist an drei aufeinanderfolgenden Tagen durchzuführen, für
 
 - - Arsenbestimmung
 
-Für die Arsenbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Arsenbestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
 
   - 3. Beurteilung:
 
@@ -470,7 +468,7 @@ Mangan oder seine Verbindungen ausgesetzt sind
 
 - 1. Allgemeine Anamnese, Arbeitsanamnese und Beschwerden:
 
-Gezielt ist zu fragen nach allgemeinen Beschwerden wie: Erregung, Müdigkeit, großes Schlafbedürfnis, Kopfschmerzen, Schwäche, Schwindel, häufige Infekte der Atemwege und Hinweise für Episoden eines „Metall-Dampf-Fiebers“.
+Gezielt ist zu fragen nach allgemeinen Beschwerden wie: Erregung, Müdigkeit, großes Schlafbedürfnis, Kopfschmerzen, Schwäche, Schwindel, häufige Infekte der Atemwege und Hinweise für Episoden eines „Metall-Dampf-Fiebers”.
 
 - 2. Befunderhebung:
 
@@ -638,7 +636,7 @@ Die Harnuntersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitss
 
 - - Bis 30. Juni 1997 entweder Phenol oder t,t-Muconsäure, ab 1. Juli 1997: t,t-Muconsäure
 
-Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 ml/mg beträgt.
 
   - 3. Beurteilung:
 
@@ -732,7 +730,7 @@ Diese Untersuchungen sind spätestens ab 1. 7. 1997 durchzuführen. Die Harnunte
 
 - - bei Xylolexposition: Methylhippursäure
 
-Für die Hippur- bzw. Methylhippursäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die o-Cresol- bzw. Methylhippursäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1 010 ml/mg beträgt.
 
   - 3. Beurteilung:
 
@@ -816,7 +814,7 @@ Bei Arbeiten mit Aminoverbindungen ist zusätzlich zu achten auf:
 
 Miktionsstörungen bzw. -beschwerden.
 
-Bei Erhebung der Arbeitsvorgeschichte ist zu berücksichtigen, daß in „Nitrolacken“ keine Nitroverbindungen, jedoch Toluol und Xylol enthalten sind.
+Bei Erhebung der Arbeitsvorgeschichte ist zu berücksichtigen, daß in „Nitrolacken” keine Nitroverbindungen, jedoch Toluol und Xylol enthalten sind.
 
 - 2. Befunderhebung:
 
@@ -828,7 +826,7 @@ Es ist besonders zu achten auf Zeichen einer Zyanose (Methämoglobinbildung) an 
 
 - - Blutstatus (Hämoglobin, Leukozyten, Erythrozyten, Thrombozyten, Differentialblutbild, MCV)
 
-- - Blutausstrich auf Heinz'sche Innenkörper
+- - Blutausstrich auf Heinz`sche Innenkörper
 
 - - Bestimmung der Serumtransaminasen SGOT, SGPT sowie Gamma-GT
 
@@ -938,7 +936,7 @@ Es ist nach Hautveränderungen zu fragen.
 
 Zu berücksichtigen sind: Motorik, Sensibilität, Verhalten der Sehnenreflexe.
 
-Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer „Tri-Sucht“ besonders zu achten.
+Bei Arbeiten mit Trichlorethen (Trichlorethylen) ist auf Zeichen einer „Tri-Sucht” besonders zu achten.
 
 2.3. Harn:
 
@@ -950,7 +948,7 @@ Die Untersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitsschic
 
 - - quantitative Trichloressigsäurebestimmung
 
-Für die Trichloressigsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 und 1024 beträgt.
+Für die Trichloressigsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 mg/ml beträgt.
 
   - 3. Beurteilung:
 
@@ -984,11 +982,9 @@ chronischen Leberschäden,
 
 Nierenschäden.
 
-B. Bei Exposition gegenüber Trichlormethan (Chloroform)
+## B. Bei Exposition gegenüber Trichlormethan (Chloroform)
 
-Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan oder
-
-Chlorbenzolen:
+Tetrachlormethan (Tetrachlorkohlenstoff), Tetrachlorethan oder Chlorbenzolen:
 
 - 1. Anamnese, Arbeitsanamnese, Beschwerden:
 
@@ -1132,7 +1128,7 @@ Das Erreichen der Leistungsgrenzwerte darf nicht dazu führen, daß routinemäß
 
 (TTCA)
 
-Für die TTCA-Bestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l und 1,3 g/l beträgt.
+Für die TTCA-Bestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l ml/mg beträgt.
 
   - 3. Beurteilung:
 
@@ -1338,7 +1334,7 @@ Gliederschmerzen, bleierner Schwere in den Gliedern, Steifheit der Wirbelsäule,
 
 Besonders ist zu achten auf: Zustand der Zähne, Reizerscheinungen in den Atemwegen und Augen, chronischer Husten, vermehrter Auswurf, Atemnot.
 
-Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter ist die ganze Zahnoberfläche kreideweiß oder braun verfärbt bzw. zeigt sie braune Flecken oder Streifen („mottled teeth“).
+Die Schneidekanten der Zähne zeigen bei erhöhter Fluoraufnahme frühzeitige Abnützung. Mitunter ist die ganze Zahnoberfläche kreideweiß oder braun verfärbt bzw. zeigt sie braune Flecken oder Streifen („mottled teeth”).
 
 2.2. Röntgenuntersuchung:
 
@@ -1356,7 +1352,7 @@ Auf osteosklerotische Knochenprozesse ist besonders zu achten. Röntgenbilder vo
 
 - - Fluoridausscheidung quantitativ
 
-Für die Fluoridbestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l und 1,3 g/l beträgt.
+Für die Fluoridbestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l ml/mg beträgt.
 
   - 3. Beurteilung:
 
@@ -1516,13 +1512,11 @@ hochgradiger Fettleibigkeit (Broca-Index über 130%) in der Eignungsuntersuchung
 
 wiederholter Unterschreitung von 70% des entsprechenden Leistungsgrenzwertes in einer Folgeuntersuchung.
 
-Untersuchung von Arbeitnehmer/innen, die in Gasrettungsdiensten
+Untersuchung von Arbeitnehmer/innen, die in Gasrettungsdiensten,
 
-eingesetzt werden oder deren Tätigkeit durch das Tragen von schweren
+Grubenwehren, Gasschutzwehren sowie als deren ortskundige Führer eingesetzt werden oder deren Tätigkeit durch das Tragen von schweren Atemschutzgeräten (mehr als 5 kg) als besonders
 
-Atemschutzgeräten (mehr als 5 kg) als besonders belastend
-
-einzustufen ist
+belastend einzustufen ist.
 
 - 1. Allgemeine Anamnese, Arbeitsanamnese, Beschwerden:
 
@@ -1610,7 +1604,7 @@ Es ist besonders zu achten auf: Gehörgangsekzem, Ohrfluß. Hinsichtlich der Arb
 
 2.2. Tonschwellenaudiogramm:
 
-Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 1 500, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
+Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
 
 Das Knochenleitungsgehör ist dann zu erheben, wenn die Luftleitungskurve zwischen 250 Hz und 1 000 Hz einen Hörverlust von 30 dB überschreitet. In einem solchen Fall ist die Hörschwelle über Knochenleitung in den Frequenzen von 250 Hz bis 4 000 Hz zu untersuchen.
 
@@ -1618,7 +1612,23 @@ Die Audiometrie ist entsprechend der ÖNORM EN 26189 bzw. ISO 8253 Teil 1 durchz
 
 Das Audiometer hat der ÖNORM K 2500 zu entsprechen und muß die Möglichkeit haben das Gegenohr zu vertäuben.
 
-Die Kalibrierung der Luftleitungshörer ist ensprechend der ÖNORM K 2510, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
+Die Kalibrierung der Luftleitungshörer ist ensprechend der ÖNORM EN ISO 389, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
+
+Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minutebung:
+
+2.1. Otoskopischer Befund
+
+2.2. Tonschwellenaudiogramm:
+
+Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
+
+Das Knochenleitungsgehör ist dann zu erheben, wenn die Luftleitungskurve zwischen 250 Hz und 1 000 Hz einen Hörverlust von 30 dB überschreitet. In einem solchen Fall ist die Hörschwelle über Knochenleitung in den Frequenzen von 250 Hz bis 4 000 Hz zu untersuchen.
+
+Die Audiometrie ist entsprechend der ÖNORM EN 26189 bzw. ISO 8253 Teil 1 durchzuführen.
+
+Das Audiometer hat der ÖNORM K 2500 zu entsprechen und muß die Möglichkeit haben das Gegenohr zu vertäuben.
+
+Die Kalibrierung der Luftleitungshörer ist ensprechend der ÖNORM EN ISO 389, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
 
 Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minuten liegen.
 
@@ -1672,15 +1682,13 @@ Erkrankungen, die das Tragen von Gehörschutz zeitweilig oder dauernd behindern 
 
 2.2. Tonschwellenaudiogramm:
 
-Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 1 500, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
+Das Luftleitungsgehör ist bei den Frequenzen 250, 500, 1 000, 2 000, 3 000, 4 000, 6 000 und 8 000 Hz zu prüfen.
 
 Die Audiometrie ist entsprechend der ÖNORM EN 26189 bzw. ISO 8253 Teil 1 durchzuführen.
 
 Das Audiometer hat der ÖNORM K 2500 zu entsprechen und muß die Möglichkeit haben das Gegenohr zu vertäuben.
 
-Die Kalibrierung der Luftleitungshörer ist ensprechend (Anm.: richtig: entsprechend) der ÖNORM K 2510, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen.
-
-Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minuten liegen.
+Die Kalibrierung der Luftleitungshörer ist ensprechend (Anm.: richtig: entsprechend) der ÖNORM EN ISO 389, die der Knochenleitungshörer entsprechend der ÖNORM EN 27566 durchzuführen. Zwischen letzter Lärmexposition und Untersuchung muß wenigstens ein Zeitraum von 20 Minuten liegen.
 
 Überschreitet die ermittelte Hörverlustkurve des besseren Ohres die zugehörige Grenzkurve der Schablone von Prof. Schwetz in mindestens zwei nebeneinander liegenden Frequenzen, ist eine vorzeitig wiederkehrende Untersuchung der Hörfähigkeit in einem Jahr durchzuführen.
 
@@ -1692,19 +1700,19 @@ Zitierte Normen:
 
 ÖNORM K 2500 „Audiometer; Begriffsbestimmungen, Anforderungen,
 
-Prüfung“ in geltender Fassung.
+Prüfung” in geltender Fassung.
 
-ÖNORM K 2510 „Äquivalente Bezugsschwellen-Schalldruckpegel für die Kalibrierung von Luftleitungs-Tonaudiometern“ in geltender Fassung.
+ÖNORM EN ISO 389 „Standardbezugspegel für die Kalibrierung von Reintonluftleitungsaudiometern”.
 
 ÖNORM EN 26189 „Akustik Reinton-Luftleitungs-Schwellenaudiometrie
 
-für die Gehörvorsorge“ in geltender Fassung.
+für die Gehörvorsorge” in geltender Fassung.
 
 ÖNORM EN 27566 „Akustik Standard-Bezugspegel für die Kalibrierung
 
-von Reinton-Knochenleitungs-Audiometern“ in geltender Fassung. ISO 8253-1:1989 „Acoustics - Audiometric test methods: Basic pure
+von Reinton-Knochenleitungs-Audiometern” in geltender Fassung. ISO 8253-1:1989 „Acoustics - Audiometric test methods: Basic pure
 
-tone and bone conduction threshold audiometry“.
+tone and bone conduction threshold audiometry”.
 
 ## Teil III
 
@@ -1792,97 +1800,131 @@ Es ist besonders zu achten auf Hautekzeme.
 
 2.5. Bei unklaren Fällen wird eventuell zusätzlich eine Röntgenaufnahme des Thorax im Großformat (bzw. Berücksichtigung eines Röntgenbefundes nicht älter als ein Jahr) und eine Elektrophorese empfohlen.
 
-## Teil IV
+„Teil IV
 
-## Tabelle 1
+## TABELLE 1
 
 ## Regressionsgleichungen
 
-Männer: n = 4,928, 18-90 Jahre, 1,44-2,00 m
+Männer: n = 4.928, 18 - 90 Jahre, 1,44 - 2,00 m
 
 ------------------------
 
-r 2 s tief e
+r 2 s hoch e
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-FVC = 11,606+8,172H-0,0339AxH+1,2869 In (A) 0,594 0,628
+FVD = -11.606+8.172 H-0.0339 A x H + 1.2869
 
-FEV tief 1 = -8,125+6,212H-0,0300AxH+0,9770
+In(A) 0.594 0.628
 
-In (A) 0,611 0,533
+--------------------------------------------------------------------
 
-Wurzel PEF = 1,798+2,311 In (H)+0,0159A-
+FEV tief 1 = -8.125+6.212 H -0.0300 A x H +
 
-0,000248A 2 0,312 0,269
+0.9770 In(A) 0.611 0.533
 
-Wurzel MEF tief 75 = 1,581+1,854 In (H)+
+--------------------------------------------------------------------
 
-0,0213A-0,000283A 2 0,193 0,300
+Wurzel PEF = 1.798+2.311 In(H)+0.0159 A -
 
-Wurzel MEF tief 50 = 1,490+1,290 In (H)+
+0.000248 A 2 0.312 0269
 
-0,0125A-0,000218A 2 0,206 0,314
+--------------------------------------------------------------------
 
-Wurzel MEF tief 25 = 1,314+0,898 In (H)+
+Wurzel MEF tief 75 = 1.581+1.854 In(H)+
 
-0,0083A-0,000026A 2 0,396 0,231
+0.0213 A - 0.000283
 
-FEV tief 1%FVC = 101,99-1,191H 2 -
+A 2 0.193 0.300
 
-3,962 In (A) 0,257 5,45
+--------------------------------------------------------------------
 
----------------------------------------------------------------------
+Wurzel MEF tief 50 = 1.490+1.290 In(H) +
 
-TLC = (1,134+0,0053A)VC s tief e = 1,36s tief D(VC)
+0.0125 A - 0.000218
 
-Tabelle 2
+A 2 0.206 0.314
+
+--------------------------------------------------------------------
+
+Wurzel MEF tief 25 = 1.314+0.898 In(H) -
+
+0.0083 A - 0.000026
+
+A 2 0.396 0.231
+
+--------------------------------------------------------------------
+
+FEV tief 1 % FVC = 101.99-1.191 H 2 -
+
+3.962 In(A) 0.257 5.45
+
+--------------------------------------------------------------------
+
+TLC = (1.134 + 0.0053 A) VC s tief e = 1.36 s tief e (VC)
+
+TABELLE 2
 
 Regressionsgleichungen
 
-Frauen: n = 6,633, 16-90 Jahre, 1,40 - 1,90 m
+Frauen: n = 6.633, 16 - 90 Jahre, 1,40 - 1,90 m
 
 ------------------------
 
-r 2 s tief e
+r 2 s hoch e
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-FVC = 10,815+6,640H-0,0408AxH+1,7293 In (A) 0,658 0,450
+FVC = -10.815+6.640 H-0.0408 A x H + 1.7293
 
-FEV tief 1 = -6,995+5,174H-0,0314AxH+1,0251
+In(A) 0.658 0.450
 
-In (A) 0,711 0,384
+--------------------------------------------------------------------
 
-Wurzel PEF = 1,832+1,838 In (H)+0,0078A-
+FEV tief 1 = -6.995+5.174 H-0.0314 A x H +
 
-0,000172A 2 0,391 0,236
+1.0251 In(A) 0.711 0.384
 
-Wurzel MEF tief 75 = 1,779+1,421 In (H)+
+--------------------------------------------------------------------
 
-0,0096A-0,000179A 2 0,295 0,247
+Wurzel PEF = 1.832+1.838 In(H) + 0.0078 A -
 
-Wurzel MEF tief 50 = 1,561+1,177 In (H)+
+0.000172 A 2 0.391 0.236
 
-0,0045A-0,000140A 2 0,304 0,268
+--------------------------------------------------------------------
 
-Wurzel MEF tief 25 = 1,372+0,938 In (H)+
+Wurzel MEF tief 75 = 1.779+1.421 In(H)+0.0096
 
-0,0152A-0,000036A 2 0,545 0,212
+A - 0.000179 A 2 0.295 0.247
 
-FEV tief 1%FVC = 118,993-3,0320H2-6,9053
+--------------------------------------------------------------------
 
-In (A) 0,249 5,318
+Wurzel MEF tief 50 = 1.561+1.177 In(H)+0.0045
 
----------------------------------------------------------------------
+A - 0.000140 A 2 0.304 0.268
 
-TLC = (1,2413+0,0036A)VC s tief e = 1,36s tief D(VC)
+--------------------------------------------------------------------
 
-H = Größe (m), A = Alter(J)
+Wurzel MEF tief 25 = 1.372+0.938 In(H)-0.0152
 
-r 2 = Bestimmheitsgrad, s tief e = Standardabweichung der
+A - 0.000036 A 2 0.545 0.212
 
-Regression
+--------------------------------------------------------------------
+
+FEV tief 1 % FVC = 118.993-3.0320 H tief 2 -
+
+6.9053 In(A) 0.249 5.318
+
+--------------------------------------------------------------------
+
+TLC = (1.2413 + 0.0036 A) VC s tief e = 1.36 s tief e (VC)
+
+H = Größe (m), A = Alter (J)
+
+r tief 2 = Bestimmheitsgrad, s tief e = Standardabweichung der
+
+Regression”
 
 Standardisierter Fragebogen
 
@@ -1910,7 +1952,7 @@ Gießereien, Eisen- u.
 
 Stahlwerken o anderen Baumwollbetrieben o
 
-Wenn „ja“ , in welchem
+Wenn „ja”, in welchem
 
 Betrieb Abteilung von - bis Jahre
 
@@ -1950,7 +1992,7 @@ Arbeitsunfähigkeit bedingt hat Ja Nein
 
 oder einen Krankenhausaufenthalt notwendig machte? o o
 
-Wenn „ja“ :
+Wenn „ja”:
 
 Jahr Krankheitsdauer Auswurf Ärztliche Diagnose
 
@@ -1964,7 +2006,7 @@ weniger als 1 Woche oder
 
 3. Gibt es Lungenerkrankungen in Ihrer Familie?
 
-Wenn „ja“ , welche:
+Wenn „ja”, welche:
 
 Husten
 
@@ -1984,7 +2026,7 @@ nie geleg. öfter meistens
 
 bestimmten Tagen in der Woche? o o o o
 
-Wenn „öfter“ oder „meistens“ :
+Wenn „öfter” oder „meistens”:
 
 9. Welche(r) Tag(e) ist (sind) das?
 
@@ -2018,7 +2060,7 @@ oder länger an Husten bzw. Auswurf Ja Nein
 
 gelitten? o o
 
-Wenn „ja“ :
+Wenn „ja”:
 
 15. Leiden Sie in einem Jahr drei Monate
 
@@ -2034,7 +2076,7 @@ nie geleg. öfter meistens
 
 oder Atemnot? o o o o
 
-Wenn „öfter“ oder „meistens“ :
+Wenn „öfter” oder „meistens”:
 
 17. Haben Sie diese Beschwerden nur an
 
@@ -2042,7 +2084,7 @@ einem oder mehreren bestimmten Tagen nein manchmal immer
 
 in der Woche? o o o
 
-Wenn „manchmal“ oder „immer“ :
+Wenn „manchmal” oder „immer”:
 
 18. An welchem Tag der Woche treten Mo Di Mi Do Fr Sa So
 

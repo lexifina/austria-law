@@ -164,11 +164,15 @@ Hitze
 
 ---------------------------------------------------------------------
 
-Tätigkeiten im 1 Jahr
+Tätigkeiten im Rahmen von 1 Jahr
 
-Rahmen von
+Gasrettungsdiensten,
 
-Gasrettungsdiensten
+Grubenwehren, Gasschutzwehren
+
+sowie als deren ortskundige
+
+Führer
 
 ---------------------------------------------------------------------
 
@@ -190,7 +194,7 @@ Lärm 5 Jahre
 
 Zeitabstände
 
-Einwirkungen nach § 50 (ausgenommen Verkürzungen nach
+Einwirkungen nach § 51 (ausgenommen Verkürzungen nach
 
 Anlage 2)
 
