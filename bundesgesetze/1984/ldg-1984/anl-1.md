@@ -26,13 +26,19 @@ Artikel I
 
   - b) die in der Anerkennung gemäß Abs. 9 festgelegten zusätzlichen Erfordernisse erbracht worden sind.
 
-(8) Diplome nach Abs. 7 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 1 Buchstabe a der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG, ABl. Nr. L 19/1989, 16) sowie Diplome, Prüfungszeugnisse oder Befähigungsnachweise gemäß Art. 1 Buchstabe a bis c der Richtlinie des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (92/51/EWG, ABl. Nr. L 209/1992, 25).
+(8) Diplome nach Abs. 2 sind
+
+- 1. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 1 Buchstabe a der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG, ABl. Nr. L 19/1989, S 16),
+
+- 2. Diplome, Prüfungszeugnisse oder Befähigungsnachweise gemäß Art. 1 Buchstabe a bis c der Richtlinie des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (92/51/EWG, ABl. Nr. L 209/1992, S 25) und
+
+- 3. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 9 des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/2002, S 6, BGBl. III Nr. 133/2002, Z 1 und 2 jeweils in der Fassung der Richtlinie 2001/19/EG, ABl. Nr. L 206/2001, S 1.
 
 (9) Die landesgesetzlich hiezu berufene Behörde hat auf Antrag eines inländischen Bewerbers oder auf Antrag eines anderen Bewerbers gemäß Abs. 6 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
 
 - 1. ob ein im Abs. 7 genannter Beruf im öffentlichen Dienst des Herkunftslandes der angestrebten Verwendung im wesentlichen entspricht und
 
-- 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung zusätzliche Erfordernisse nach Art. 4 der im Abs. 8 genannten Richtlinie festzulegen.
+- 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung zusätzliche Erfordernisse gemäß Art. 4 der im Abs. 3 Z 1 genannten Richtlinie oder gemäß Art. 4, 5 oder 7 der im Abs. 3 Z 2 genannten Richtlinie festzulegen.
 
 (10) Auf das Verfahren gemäß Abs. 9 ist das AVG anzuwenden. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Betreffenden zu erlassen.
 
@@ -300,15 +306,15 @@ b) Zusatzausbildung und
 
 -prüfung über die Bereiche
 
-aa) „Lebende Fremdsprache''
+aa) „Lebende Fremdsprache”
 
 und
 
-bb) „Vorschulstufe'' oder
+bb) „Vorschulstufe” oder
 
 „Allgemeine
 
-Sonderpädagogik''
+Sonderpädagogik”
 
 im Ausmaß des Lehrstoffes im
 
@@ -342,15 +348,15 @@ abgeschlossen worden sind, in den
 
 Bereichen
 
-aa) „Lebende Fremdsprache''
+aa) „Lebende Fremdsprache”
 
 und
 
-bb) „Vorschulstufe'' oder
+bb) „Vorschulstufe” oder
 
 „Allgemeine
 
-Sonderpädagogik''
+Sonderpädagogik”
 
 an Pädagogischen Akademien und
 
