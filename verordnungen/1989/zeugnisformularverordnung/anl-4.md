@@ -1,11 +1,3 @@
-Anlage 4
+### Anlage 4
 
-------------
-
----------------------------------------------------------------------
-
-Anlage nicht darstellbar!
-
-Es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+(Anm.: Anlage 4 Jahreszeugnis und die Änderung, BGBl. Nr. 272/1993, sind als PDF dokumentiert.)
