@@ -122,4 +122,4 @@ Angelegenheiten aller anderen technischen Prüf- und Sicherheitszeichen mit Ausn
 
 Dazu gehören insbesondere auch:
 
-Die Verwaltung der Anteilsrechte des Bundes an der Brenner Autobahn AG, der Tauernautobahn AG, der Pyhrn Autobahn AG, der Arlberg Straßentunnel AG und der Autobahnen- und Schnellstraßen AG.
+Die Verwaltung der Anteilsrechte des Bundes an der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft, sowie an der Alpen Straßen Aktiengesellschaft und der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft, solange der Bund Aktionär dieser Gesellschaften ist.
