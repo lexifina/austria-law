@@ -406,7 +406,7 @@ O nein O ja
 
 Art der laufenden finanziellen Verpflichtung bei Höhe
 
-Beträgen über 5 000 Schilling pro Monat
+Beträgen über 360 € pro Monat
 
 ____________________________________________________________________
 
