@@ -12,7 +12,7 @@ GEMEINDE EZ ANMERKUNG
 
 01004 Innere Stadt 33
 
-37
+Wien 37
 
 82
 
@@ -21,6 +21,8 @@ GEMEINDE EZ ANMERKUNG
 219
 
 292
+
+457
 
 498
 
@@ -113,6 +115,8 @@ GEMEINDE EZ ANMERKUNG
 1702
 
 1894
+
+1895
 
 1922
 
@@ -628,6 +632,8 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 
 01617 Strebersdorf 740
 
+1789
+
 01660 Kagran 109
 
 217
@@ -674,47 +680,13 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 
 01806 Mauer 1178 69/100 Anteile
 
-56537 Salzburg 89
+04033 Traiskirchen 203 nur Gst. 890/5
 
-90
+05220 Schwechat 64
 
-91
+06006 Gänserndorf 2578
 
-123
-
-177
-
-184
-
-185
-
-187
-
-Nonntal 464
-
-Lehen 392
-
-547
-
-63103 Geidorf 349
-
-860 nur Gst. 2376/2
-
-63106 Jakomini 11
-
-1323
-
-1572
-
-1734 nur Gst. 2375/2
-
-und 2376/2
-
-2137 nur Gst. 2359/1
-
-2198
-
-61006 Deutschlandsberg 418
+11029 Langenzersdorf 3032
 
 12114 Krems 413
 
@@ -726,9 +698,13 @@ und 2376/2
 
 3897
 
-06006 Gänserndorf 2578
+4375
 
-04033 Traiskirchen 203 nur Gst. 890/5
+19544 St. Pölten 5223
+
+23441 Wöllersdorf 1004
+
+30003 Eisenstadt 3651
 
 32017 Nickelsdorf 213 )
 
@@ -756,27 +732,147 @@ und 1444/2 )
 
 2219 nur Gst. 1442/2 )
 
+45203 Linz 3272
+
+3318
+
+45210 Waldegg 2516
+
+45212 Urfahr 2023
+
+756
+
+49105 Kirchdorf an der
+
+Krems 796
+
+49233 Steyr 1378
+
+2062
+
+2329
+
+56209 Hallein 844
+
+56524 Itzling 1285
+
+1286
+
+1290
+
+56537 Salzburg Innere Stadt 89
+
+90
+
+91
+
+123
+
+177
+
+184
+
+185
+
+187
+
+Nonntal 464
+
+Lehen 392
+
+547
+
+60105 Münichthal 169
+
+60326 Leitendorf 322
+
+60327 Leoben 142
+
+60403 Mariazell 405
+
+61006 Deutschlandsberg 418
+
+63101 Innere Stadt (Graz) 585
+
+63102 St. Leonhard 6
+
+7
+
+18
+
+19
+
+63103 Geidorf 349
+
+860 nur Gst. 2376/2
+
+63104 Lend 69
+
+63106 Jakomini 11
+
+702
+
+840
+
+1323
+
+1572
+
+1734 nur Gst. 2375/2
+
+und 2376/2
+
+2137 nur Gst. 2359/1
+
+2198
+
+63112 Gösting 157
+
+961
+
+63125 Webling 1914
+
+65215 Murau 303
+
+66138 Leibnitz 1664
+
+67406 Liezen 720
+
+1048
+
 72117 GURLITSCH I 134
 
 457
 
 72127 Klagenfurt
 
+1. Bezirk 99
+
+Klagenfurt
+
+4. Bezirk 76
+
+Klagenfurt
+
 6. Bezirk 75
+
+133
 
 Klagenfurt
 
 7. Bezirk 213
 
-45210 Waldegg 2516
+72175 St. Ruprecht bei
 
-45212 Urfahr 2023
+Klagenfurt 1360
 
-49105 Kirchdorf an der
+1443
 
-Krems 796
+75314 Schlatten 57
 
 81113 Innsbruck 84
+
+179
 
 273
 
@@ -784,9 +880,11 @@ Krems 796
 
 706
 
-92105 Feldkirch 575
+81136 Wilten 11
 
 90002 Bludenz 1885
+
+92105 Feldkirch 575
 
 Ausland: New York: 11 East 52nd Street, N.Y. 10022
 
