@@ -1,8 +1,8 @@
-Anlage
+### Anlage
 
-zu § 26 Abs. 2a Z 2 des Vertragsbedienstetengesetzes 1948
+zu §26 Abs.2a Z3 des Vertragsbedienstetengesetzes1948
 
-Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 26 Abs. 2a Z 2 des Vertragsbedienstetengesetzes 1948 beträgt:
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach §26 Abs.2a Z3 des Vertragsbedienstetengesetzes1948 beträgt:
 
 - a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
 
