@@ -184,7 +184,9 @@ Elektro-, Schmelz- und Warmhalteanlagen wie Lichtbogenöfen und Induktionsofenan
 
 Elektro-, Schmelz- und Warmhalteanlagen wie Induktionsofenanlagen in Nichteisengießereien Beschicken und Anheizen von Schmelzöfen sowie Schmelzen, Anwärmen der Formen und der Kokillen an Sonn- und Feiertagen ab 18 Uhr;
 
-Warmhalten und Nachbehandeln von Großgußstücken mit einer Auskühlzeit von mehr als acht Stunden, Trocknen von Formen, deren Herstellung und Trocknung mehr als fünfeinhalb Tage erfordern; Beaufsichtigen und Warmhalten der Öfen.
+Warmhalten und Nachbehandeln von Großgußstücken mit einer Auskühlzeit von mehr als acht Stunden, Trocknen von Formen, deren Herstellung und Trocknung mehr als fünfeinhalb Tage erfordern; Beaufsichtigen und Warmhalten der Öfen;
+
+  - c) Umschmelzen von verunreinigten Aluminiumschrotten Vorbereitung der Schrotte auf den Schmelzbetrieb, Beschickung und Betrieb der Schmelz- und Gießöfen, Behandlung der Schmelze, Abgießen zu Massel und Umreifung der Massel.
 
 - 5. Emaillieren
 
