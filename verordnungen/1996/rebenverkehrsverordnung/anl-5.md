@@ -88,4 +88,4 @@ Jede Pflanze hat wenigstens drei gut entwickelte und hinreichend gut verteilte W
 
   - c) Pfropfnarbe: Jede Pflanze hat eine hinreichend verheilte, regelmäßige und feste Pfropfnarbe aufzuweisen.
 
-- 4. Auf Vermehrungsgut, das zur Herstellung von Grünveredlungen dient, und Grünveredlungen sind die Mindestanforderungen hinsichtlich Durchmesser und Länge nicht anzuwenden.
+- 4. Auf unverholzte grüne Triebe, auf Grünveredlungen und auf in-vitro vermehrte Wurzelreben sind die Mindestanforderungen hinsichtlich Durchmesser und Länge nicht anzuwenden.

@@ -31,3 +31,5 @@ aus Plastik 100
 Sorten von Vitis vinifera
 
 5. Übrige Stecklinge 200
+
+Auf Topfreben, in-vitro vermehrte Wurzelreben und Grünveredlungen sind diese Bestimmungen nicht anzuwenden.
