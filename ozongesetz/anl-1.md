@@ -1,17 +1,13 @@
-Anlage 1
+### Anlage 1
 
---------
+(zu § 6)
 
-(zu Art. I § 6 Abs. 1)
+Informations- und Warnwerte für Ozon
 
-Warnwerte für Ozon
+Informationsschwelle 180 µg/m3 als Einstundenmittelwert (stündlich gleitend)
 
-ppb mg/m3
+Alarmschwelle 240 µg/m3 als Einstundenmittelwert (stündlich gleitend)
 
-Vorwarnstufe 100 0,200
+Bei den Konzentrationsangaben in µg/m3 ist das Volumen auf eine Temperatur von 293 K und einen Druck von 101,3 kPa zu normieren.
 
-Warnstufe I 150 0,300
-
-Warnstufe II 200 0,400
-
-Die genannten Warnwerte sind als Dreistundenmittelwerte in mg/m3, bezogen auf 20 ºC und 1013 hPa bzw. ppb definiert. Anmerkung: 1 ppb = ein part per billion bzw. 1.10-9.
+Anmerkung: Die Informationsschwelle ist ein Wert, bei dessen Überschreitung bei kurzfristiger Exposition ein Risiko für die menschliche Gesundheit für besonders empfindliche Bevölkerungsgruppen besteht. Die Alarmschwelle ist ein Wert, bei dessen Überschreitung bei kurzfristiger Exposition ein Risiko für die menschliche Gesundheit für die Gesamtbevölkerung besteht.
