@@ -1,241 +1,57 @@
 Anlage 2
 
-AUSBILDUNGS- UND PRÜFUNGSVORSCHRIFTEN, DIE GEMÄSS
+AUSBILDUNGS- UND PRÜFUNGSVORSCHRIFTEN, DIE GEMÄSS § 234 ABS. 1 ALS
 
-§ 233 ABS. 1 ALS BUNDESGESETZE WEITER ANZUWENDEN SIND
+BUNDESGESETZE WEITER ANZUWENDEN SIND
 
-----------------------------------+----------------------------------
+- 1. Physikatsprüfung, RGBl. Nr. 37/1873 in der Fassung RGBl. Nr. 139/1873, 8/1875 und 126/1875 sowie BGBl. Nr. 60/1923, 100/1947 und 294/1986,
 
-Ausbildungs- beziehungsweise
+- 2. Zweite Kanzleiprüfung für Fachbeamte der Gerichtskanzlei, Grundbuchsführerprüfung und Erste Kanzleiprüfung in der Kanzleipersonal-Verordnung, RGBl. Nr. 170/1897, in der Fassung RGBl. Nr. 12/1909 und 42/1915, StGBl. Nr. 47/1945 und BGBl. Nr. 182/1987 und 183/1987, ausgenommen die Ausbildung und Prüfung für die Verwendungsgruppen C und D in den Geschäftsstellen (Kanzleien) der Gerichte und Staatsanwaltschaften,
 
-Prüfungsvorschrift für verlautbart in
+- 3. Gerichtsvollzieherprüfung, JABl. Nr. 1/1924,
 
-----------------------------------+----------------------------------
+- 4. Tierärztliche Physikatsprüfung, BGBl. Nr. 215/1949 in der Fassung BGBl. Nr. 56/1952,
 
-Physikatsprüfung RGBl. Nr. 37/1873 in der
+- 5. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Leitende Beamte)”, JABl. Nr. 20/1956
 
-Fassung BGBl. Nr. 100/1947
+- 6. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Eingeteilte Beamte)”, JABl. Nr. 21/1956,
 
-Zweite Kanzleiprüfung für RGBl. Nr. 170/1897 in der
+- 7. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Dienstführende Beamte)”, JABl. Nr. 22/1956,
 
-Fachbeamte der Gerichtskanzlei; Fassung RGBl. Nr. 12/1909 und
+- 8. Prüfung für den gehobenen sozialen Betreuungsdienst, BGBl. Nr. 9/1971,
 
-Grundbuchsführerprüfung; RGBl. Nr. 42/1915
+- 9. Prüfungen für den Rechtskundigen und höheren technischen Dienst im Patentamt und für Registerführer im Patentamt, BGBl. Nr. 345/1971,
 
-Erste Kanzleiprüfung
+- 10. Prüfung für den Höheren technischen Dienst im Eich- und Vermessungswesen, BGBl. Nr. 98/1972,
 
-... (Anm.: Gegenstandslos)
+- 11. Prüfung für den Gehobenen Dienst im Eich und Vermessungswesen, BGBl. Nr. 256/1972,
 
-Gerichtsvollzieherprüfung Amtsblatt der österreichi-
+- 12. Prüfung für den Fachlichen Vermessungsdienst, BGBl. Nr. 257/1972,
 
-schen Justizverwaltung Nr. 1/1924
+- 13. Prüfung für den höheren auswärtigen Dienst, BGBl. Nr. 398/1972,
 
-Tierärztliche Physikats- BGBl. Nr. 215/1949 in der
+- 14. Prüfung für den höheren schulpsychologischen Dienst, BGBl. Nr. 161/1973,
 
-prüfung Fassung BGBl. Nr. 56/1952
+- 15. Zollwache-Ausbildungs- und Prüfungsordnung, BGBl. Nr. 285/1973, in der Fassung BGBl. Nr. 449/1973 und 408/1986, ausgenommen die Ausbildung und Prüfung für die Verwendungsgruppe W 1 (Zollwache),
 
-... (Anm.: Gegenstandslos)
+- 16. Ausbildung und Prüfung für den Zollfachdienst, BGBl. Nr. 286/1973,
 
-Besondere Prüfungsvor- Post- und Telegraphenverord-
+- 17. Prüfung für den fachlichen Eichdienst, BGBl. Nr. 338/1973,
 
-schrift für den Bereich der nungsblatt Nr. 2/1953 in der Fas-
+- 18. Gerichtsvollzieherfachprüfung, BGBl. Nr. 507/1973, in der Fassung BGBl. Nr. 381/1975,
 
-Post- und Telegraphenverwal- sung PTVBl. Nr. 7/1953, 27/1955,
+- 19. Ausbildung und Prüfung für den Steuereintreibungsdienst, BGBl. Nr. 304/1974,
 
-tung (Post- und Telegraphen- 6/1958 und 14/1965
+- 20. Ausbildung und Prüfung für den Mittleren Verwaltungsdienst in der Finanzverwaltung, BGBl. Nr. 584/1974,
 
-prüfungsordnung 1953) (aus-
+- 21. Ausbildung und Prüfung für den Bau- und Gebäudeaufsichtsdienst, BGBl. Nr. 595/1974,
 
-genommen für Prüfungen im
+- 22. Prüfung für den Finanzprokuratursdienst, BGBl. Nr. 38/1975,
 
-Bereich der Verwendungsgrup-
+- 23. Prüfung für den Höheren technischen Finanzdienst, BGBl. Nr. 131/1975,
 
-pe A)
+- 24. Prüfung für den Höheren Bodenschätzungsdienst, BGBl. Nr. 434/1975,
 
-Prüfung für den Dienst- Amtsblatt der österreichi-
+- 25. Prüfung für den Gehobenen Bodenschätzungsdienst, BGBl. Nr. 548/1975,
 
-zweig "Justizwache und Dienst schen Justizverwaltung Nr. 20/
-
-der Jugenderzieher an Justiz- 1956
-
-anstalten (Leitende Beamte)"
-
-Prüfung für den Dienst- Amtsblatt der österreichi-
-
-zweig "Justizwache und Dienst schen Justizverwaltung Nr. 21/
-
-der Jugenderzieher an Justiz- 1956
-
-anstalten (Eingeteilte Beam-
-
-te)"
-
-Prüfung für den Dienst- Amtsblatt der österreichi-
-
-zweig "Justizwache und Dienst schen Justizverwaltung Nr. 22/
-
-der Jugenderzieher an Justiz- 1956
-
-anstalten (Dienstführende
-
-Beamte)"
-
-... (Anm.: Gegenstandslos)
-
-Militärärztlicher Dienst BGBl. Nr. 43/1960
-
-... (Anm.: Gegenstandslos)
-
-Militärveterinärprüfung BGBl. Nr. 250/1961
-
-... (Anm.: Gegenstandslos)
-
-Militärpharmazeutische BGBl. Nr. 136/1964
-
-Prüfung
-
-... (Anm.: Gegenstandslos)
-
-Unteroffiziere des Truppen- BGBl. Nr. 405/1970
-
-dienstes
-
-Unteroffiziere des techni- BGBl. Nr. 406/1970
-
-schen Dienstes
-
-Gehobener sozialer Betreu- BGBl. Nr. 9/1971
-
-ungsdienst
-
-... (Anm.: Gegenstandslos)
-
-Rechtskundiger und höherer BGBl. Nr. 345/1971
-
-technischer Dienst im Patent-
-
-amt; Registerführer im Patent-
-
-amt
-
-... (Anm.: Gegenstandslos)
-
-Höherer technischer Dienst BGBl. Nr. 98/1972
-
-im Eich- und Vermessungswesen
-
-... (Anm.: Gegenstandslos)
-
-Gehobener Dienst im Eich- BGBl. Nr. 256/1972
-
-und Vermessungswesen
-
-Fachlicher Vermessungs- BGBl. Nr. 257/1972
-
-dienst
-
-Höherer auswärtiger Dienst BGBl. Nr. 398/1972
-
-Gehobener Zolldienst BGBl. Nr. 40/1973
-
-Fachdienst an Bibliotheken BGBl. Nr. 88/1973 in der
-
-Fassung BGBl. Nr. 549/1973 und
-
-381/1975
-
-... (Anm.: Gegenstandslos)
-
-Höherer schulpsychologi- BGBl. Nr. 161/1973
-
-scher Dienst
-
-... (Anm.: Gegenstandslos)
-
-Zollwache BGBl. Nr. 285/1973 in der
-
-Fassung BGBl. Nr. 449/1973
-
-Zollfachdienst BGBl. Nr. 286/1973
-
-Fachlicher Eichdienst BGBl. Nr. 338/1973
-
-... (Anm.: Gegenstandslos)
-
-Gerichtsvollzieherfach- BGBl. Nr. 507/1973 in der
-
-prüfung Fassung BGBl. Nr. 381/1975
-
-... (Anm.: Gegenstandslos)
-
-Steueraufsichtsdienst BGBl. Nr. 303/1974
-
-Steuereintreibungsdienst BGBl. Nr. 304/1974
-
-... (Anm.: Gegenstandslos)
-
-Höherer Finanzdienst BGBl. Nr. 323/1974
-
-Finanzfachdienst BGBl. Nr. 336/1974
-
-Mittlerer Verwaltungs- BGBl. Nr. 584/1974
-
-dienst in der Finanzverwal-
-
-tung
-
-Bau- und Gebäudeaufsichts- BGBl. Nr. 595/1974
-
-dienst
-
-... (Anm.: Gegenstandslos)
-
-Höherer Betriebsprüfungs- BGBl. Nr. 36/1975
-
-dienst
-
-Gehobener Finanzdienst BGBl. Nr. 37/1975
-
-Finanzprokuratursdienst BGBl. Nr. 38/1975
-
-... (Anm.: Gegenstandslos)
-
-Höherer technischer Finanz- BGBl. Nr. 131/1975
-
-dienst
-
-Studentenberatungsdienst BGBl. Nr. 196/1975
-
-... (Anm.: Gegenstandslos)
-
-Höherer Bodenschätzungs- BGBl. Nr. 434/1975
-
-dienst
-
-Gehobener Betriebsprü- BGBl. Nr. 435/1975
-
-fungsdienst
-
-Höherer technischer Dienst BGBl. Nr. 472/1975
-
-im Bereich der Post- und Tele-
-
-graphenverwaltung
-
-Höherer Verwaltungsdienst BGBl. Nr. 473/1975
-
-im Bereich der Post- und Tele-
-
-graphenverwaltung
-
-... (Anm.: Gegenstandslos)
-
-Gehobener Bodenschätzungs- BGBl. Nr. 548/1975
-
-dienst
-
-... (Anm.: Gegenstandslos)
-
-Höherer Auslandskultur- BGBl. Nr. 13/1977
-
-dienst
+- 26. Prüfung für den Höheren Auslandskulturdienst, BGBl. Nr. 13/1977.
