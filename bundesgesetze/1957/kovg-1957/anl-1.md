@@ -146,26 +146,10 @@ wenn zwei Paar Schuhe abwechselnd getragen werden, zusammen 3 Jahre
 
 (2) Nach Bewilligung einer Beihilfe kann ein Anspruch auf eine neuerliche Beihilfe frühestens nach Ablauf von fünf Jahren entstehen. Voraussetzung hiebei ist die Neubeschaffung eines Kraftfahrzeuges oder eines Invalidenkraftfahrzeuges und das Weiterbestehen des Anspruches auf einen Selbstfahrer oder einen Krankenfahrstuhl.
 
-## VI. Führhunde
+### VI. Führhunde
 
 (1) Der Blinde muß nach fachmännischem Urteil in der Lage sein, sich eines Führhundes mit Erfolg zu bedienen; er ist zur entsprechenden Pflege des Führhundes verpflichtet. Bei Mißbrauch, grober Vernachlässigung oder Mißhandlung kann der Führhund entzogen werden.
 
 (2) Die Kosten für eine tierärztliche Behandlung einschließlich der Heilmittel sind zu ersetzen. Desgleichen sind die Kosten für die Unterbringung und Pflege des Führhundes während der Pflege des Blinden (§ 19 Abs. 2) in einer Krankenanstalt und während einer erweiterten Heilbehandlung (§ 24 Abs. 2) des Blinden zu ersetzen.
 
-## VII. Kleider- und Wäschepauschale
-
-(1) Als monatliche Pauschbeträge für außergewöhnlichen Kleider- und Wäscheverbrauch sind auf Antrag zu leisten:
-
-- 1. Einseitig Ober- oder Unterarm- oder Handamputierten, einseitig Ober- oder Unterschenkel- oder Fußamputierten, einseitig oder beidseitig Fußstumpfamputierten mit Apparatausrüstung, Trägern von Stützapparaten (ausgenommen Leibbandagen), Beschädigten, die dauernd auf den Gebrauch von zwei Krücken oder zwei Stockstützen angewiesen sind, Benützern von Selbstfahrwagen, Beschädigten mit absondernden Hauterkrankungen oder Fisteleiterungen geringer Ausdehnung, kiefer- und gesichtsverletzten Beschädigten mit Speichelfluß, Stützmiederträgern mit einer Minderung der Erwerbsfähigkeit von mindestens 50 vH 113 S;
-
-- 2. Doppelt Amputierten (Oberarm, Unterarm, Hand, Oberschenkel, Unterschenkel, Fuß), Beschädigten mit ausgedehnten, stark absondernden Hauterkrankungen oder Fisteleiterungen, mit Kunstafterbandagen, mit Urinfängern oder mit Afterschließbandagen, Hirnverletzten mit cerebralen Krampfanfällen, sofern sie hiefür eine Beschädigtenrente nach einer Minderung der Erwerbsfähigkeit von mindestens 50 v. H. beziehen 179 S;
-
-- 3. Dreifach oder vierfach Amputierten (Oberarm, Unterarm, Hand, Oberschenkel, Unterschenkel, Fuß), Empfängern einer Pflegezulage oder Blindenzulage mindestens der Stufe III, Querschnittsgelähmten mit Blasen- und Mastdarmlähmung, Hirnverletzten mit cerebralen Krampfanfällen, sofern sie hiefür eine Beschädigtenrente nach einer Minderung der Erwerbsfähigkeit von mindestens 70 v. H. beziehen 299 S.
-
-- 4. Treffen mehrere der unter Z. 1 bis 3 angeführten Voraussetzungen zu, sind die entsprechenden Pauschbeträge für außergewöhnlichen Kleider- und Wäscheverbrauch nebeneinander zu gewähren.
-
-- 5. An die Stelle der in den Z. 1 bis 3 angeführten Beträge treten mit Wirkung vom 1. Jänner 1978 und in der Folge vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 63 vervielfachten Beträge.
-
-(2) Die Pauschbeträge nach Abs. 1 werden mit dem Monat fällig, in dem die Voraussetzungen für die Zuerkennung erfüllt sind, frühestens jedoch mit dem dritten Monat vor der Geltendmachung des Anspruches.
-
-(3) Die Bestimmungen der Z. 1 und 2 des § 52 Abs. 3 gelten sinngemäß bei Veränderungen im Zustand des Leidens, für das der Pauschbetrag zuerkannt worden ist.
+### (Anm.: Abschnitt VII aufgehoben durch BGBl. Nr. 687/1991)
