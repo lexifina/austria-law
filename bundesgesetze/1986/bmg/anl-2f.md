@@ -1,6 +1,6 @@
 ### Anlage zu § 2
 
-### H. BUNDESMINISTERIUM FÜR JUSTIZ
+F. BUNDESMINISTERIUM FÜR JUSTIZ
 
 - 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
@@ -51,3 +51,11 @@ Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslief
 - 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
 
 - 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
+
+- 12. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht bereits unter Z 1 fällt; Koordination der Konsumentenpolitik.
+
+Dazu gehören insbesondere auch:
+
+Beschwerden in Konsumentenangelegenheiten.
+
+Angelegenheiten des Konsumentenpolitischen Beirates. Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.

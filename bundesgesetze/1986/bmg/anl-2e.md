@@ -2,15 +2,17 @@ Anlage zu § 2
 
 -------------
 
-F. BUNDESMINISTERIUM FÜR INNERES
+E. BUNDESMINISTERIUM FÜR INNERES
 
 - 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 Dazu gehören insbesondere auch:
 
-Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
+Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit; Maßnahmen der Wiederherstellung der subjektiven und objektiven Sicherheit von Verbrechensopfern. Waffen-, Munitions- und Sprengmittelwesen, Schießwesen mit Ausnahme des militärischen Waffen-, Schieß- und Munitionswesens sowie des Spreng- und Schießmittelwesens im Bergbau.
 
-Waffen-, Munitions- und Sprengmittelwesen, Schießwesen mit Ausnahme des militärischen Waffen-, Schieß- und Munitionswesens sowie des Spreng- und Schießmittelwesens im Bergbau. Besorgung der Aufgaben eines österreichischen Zentralbüros der Internationalen Kriminalpolizeilichen Organisation - INTERPOL. Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus diesem; Ein- und Auswanderungswesen. Fremdenpolizei und Meldewesen einschließlich der Angelegenheiten der Einwohnerverzeichnisse.
+Internationale polizeiliche Kooperation.
+
+Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus diesem; Ein- und Auswanderungswesen. Fremdenpolizei und Meldewesen einschließlich der Angelegenheiten der Einwohnerverzeichnisse.
 
 Untersuchung von Grenzzwischenfällen.
 
@@ -18,19 +20,17 @@ Volkszählungswesen.
 
 Abschiebung, Abschaffung, Ausweisung, Flüchtlingswesen; Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie nicht von Justizbehörden zu vollziehen sind. Vereins- und Versammlungsangelegenheiten.
 
-Die nicht im Dienst der Strafrechtspflege zu besorgenden
-
-Angelegenheiten der Pressepolizei.
+Die nicht im Dienst der Strafrechtspflege zu besorgenden Angelegenheiten der Pressepolizei einschließlich solcher, die sich auf neue Medien beziehen.
 
 Wappenwesen.
 
 Veranstaltungswesen.
 
-Paßangelegenheiten mit Ausnahme der Angelegenheiten der Diplomatenpässe.
+Passangelegenheiten mit Ausnahme der Angelegenheiten der Diplomatenpässe.
 
 Hilfeleistung bei Elementarereignissen und Unglücksfällen einschließlich der Angelegenheiten des Rettungswesens und der Feuerwehr.
 
-Angelegenheiten des Zivilschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen.
+Koordination des staatlichen Katastrophenschutzmanagements; Mitwirkung bei anlassbezogener Krisenbewältigung. Angelegenheiten des Zivilschutzes, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fallen.
 
 Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
 
@@ -46,7 +46,7 @@ Dazu gehören insbesondere auch:
 
 Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und administrative Eheangelegenheiten.
 
-- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksabstimmungen und Volksbegehren.
+- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen.
 
 - 7. Angelegenheiten der Organisation der inneren Verwaltung in den Ländern.
 
@@ -58,6 +58,6 @@ Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und a
 
 - 11. Angelegenheiten des Zivildienstes.
 
-- 12. Führung des öffentlichen Denkmals und Museums Mauthausen (Gedenkstätte Mauthausen).
+- 12. Führung der KZ-Gedenkstätte Mauthausen (Mauthausen Memorial).
 
 - 13. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.

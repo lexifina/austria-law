@@ -2,7 +2,7 @@ Anlage zu § 2
 
 -------------
 
-I. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
+G. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
 
 Militärische Angelegenheiten.
 
@@ -24,7 +24,7 @@ Angelegenheiten der Wehrtechnik einschließlich der militär-technischen Forschu
 
 Angelegenheiten der militärischen Sperrgebiete, soweit sie militärische Belange betreffen.
 
-Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten des militärischen Bauwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen, insbesondere Verwaltung einschließlich der Errichtung und Instandhaltung militärischer Befestigungsanlagen insbesondere von Kampf- und Waffenständen, verbunkerten Führungs- und Fernmeldeeinrichtungen sowie Sperren, von militärischen Munitionslagern, von nicht ortsfest errichteten militärischen Anlagen für Zwecke der Luftraumüberwachung sowie von Schieß- und Übungsplätzen mit Ausnahme der dazugehörigen Hochbauten samt den damit zusammenhängenden Versorgungsanlagen.
+Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten der Errichtung, Instandhaltung und Verwaltung aller Bauten, Anlagen und Liegenschaften des Bundes, die dem Bundesministerium, der Heeresverwaltung oder dem Bundesheer dienen, einschließlich des Heeresgeschichtlichen Museums.
 
 Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
 

@@ -1,6 +1,4 @@
-Anlage zu § 2
-
--------------
+### Anlage zu § 2
 
 B. BUNDESMINISTERIUM FÜR AUSWÄRTIGE ANGELEGENHEITEN
 
@@ -8,9 +6,7 @@ B. BUNDESMINISTERIUM FÜR AUSWÄRTIGE ANGELEGENHEITEN
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Außenpolitik in allen Bereichen der
-
-staatlichen Vollziehung.
+Angelegenheiten der Außenpolitik in allen Bereichen der staatlichen Vollziehung.
 
 Angelegenheiten des Völkerrechts.
 
@@ -26,11 +22,7 @@ Angelegenheiten des zwischenstaatlichen Zeremoniells. Angelegenheiten des Auszei
 
 Vermittlung von Rechts- und Amtshilfe.
 
-Angelegenheiten der wirtschaftlichen Integration.
-
-Angelegenheiten der kulturellen Auslandsbeziehungen.
-
-Angelegenheiten der Diplomatischen Akademie.
+Angelegenheiten der wirtschaftlichen Integration. Allgemeine Angelegenheiten des Rechts der Europäischen Union mit Ausnahme der Vertretung der Republik Österreich vor dem Gerichtshof der Europäischen Gemeinschaften und dem Gericht erster Instanz der Europäischen Gemeinschaften. Koordination in Angelegenheiten der Europäischen Union. Angelegenheiten der Kooperation mit den Mittel- und Osteuropäischen Staaten und den Neuen Unabhängigen Staaten. Angelegenheiten der Internationalen Atomenergie-Organisation. Angelegenheiten der kulturellen Auslandsbeziehungen. Angelegenheiten der Diplomatischen Akademie.
 
 Angelegenheiten der Konsulargebühren.
 
