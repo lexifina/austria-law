@@ -1,8 +1,10 @@
-Anlage 3.3.2
+Anlage 3.3.3
 
-----------------
+------------
 
-LEHRPLAN DER HÖHEREN LEHRANSTALT - KOLLEG ELEKTRONIK
+LEHRPLAN DES KOLLEGS FÜR ELEKTRONISCHE DATENVERARBEITUNG UND
+
+ORGANISATION
 
 I. STUNDENTAFEL
 
@@ -10,103 +12,91 @@ I. STUNDENTAFEL
 
 Unterrichtsgegenstände)
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Wochenstunden Lvpfl.-
+Wochenstunden Lehrver-
 
-Pflichtgegenstände Semester Summe Gruppe
+Pflichtgegenstände Summe pflich-
 
-1. 2. 3. 4.
+je Semester tungs-
 
----------------------------------------------------------------------
+1. 2. 3. 4. gruppe
 
-1. Religion ....................... 1 1 1 1 4 (III)
+--------------------------------------------------------------------
 
-2. Wirtschaftliche Bildung,
+1. Religion ................. 1 1 1 1 4 (III)
 
-Rechtskunde und
+2. Wirtschaftliche Bildung
 
-Staatsbürgerkunde .............. - - 2 2 4 (III)
+und Rechtskunde .......... - - 2 2 4 III
 
 3. Mathematik und angewandte
 
-Mathematik ..................... 3 3 - - 6 (I)
+Mathematik ............... 4 4 3 3 14 (I)
 
-4. Elektronische Datenverarbeitung
+4. Grundlagen der
 
-und angewandte elektronische
+elektronischen
 
-Datenverarbeitung .............. 4 4 - - 8 (I)
+Datenverarbeitung ........ 5 5 - - 10 I
 
-5. Grundlagen der Elektrotechnik .. 8 4 - - 12 (I)
+5. Prozeßregelung und
 
-6. Energietechnik und
+Rechnerverbund *1) ....... - - 3 3 6 I
 
-Leistungselektronik ............ - - 3 3 6 I
+6. Programmieren *1) ........ 8 8 5 5 26 I
 
-7. Elektronik und Digitaltechnik .. 4 4 5 5 18 I
+7. EDV-Betriebssysteme ...... 2 2 - - 4 I
 
-8. Nachrichtentechnik ............. - 5 6 6 17 I
+8. System- und Einsatzplanung - - 4 4 8 I
 
-9. Technische Informatik *1) ...... - 4 5 5 14 I
+9. Angewandte Datentechnik *1) 4 4 5 5 18 I
 
-10. Meß-, Steuerungs- und
+10. Projektentwicklung *1) ... 2 2 5 5 14 I
 
-Regelungstechnik ............... 4 2 4 4 14 I
+11. Rechnungswesen ........... 5 5 3 3 16 I
 
-11. Fertigungstechnik und
+12. Betriebliche Organisation 3 3 3 3 12 II
 
-Konstruktionslehre *2) ......... 8 5 6 6 25 I
+13. Betriebs- und
 
-12. Laboratorium ................... - 4 8 8 20 I
+Führungspraxis ........... - - 2 2 4 III
 
-13. Werkstättenlaboratorium ........ - 4 - - 4 III
+14. Computerunterstützte
 
-14. Werkstätte ..................... 8 - - - 8 (Va)
+Textverarbeitung *1) ..... 2 2 - - 4 III
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Gesamtstundenzahl ... 40 40 40 40 160
+Gesamtwochenstundenzahl ... 36 36 36 36 144
 
-15. Pflichtpraktikum ............... acht Wochen in der
+15. Pflichtpraktikum ......... 8 Wochen in der unterrichtsfreien Zeit
 
-unterrichtsfreien Zeit
+--------------------------------------------------------------------
 
----------------------------------------------------------------------
+Wochenstunden Lehrver-
 
-Wochenstunden Lvpfl.-
+Freigegenstände Summe pflich-
 
-Freigegenstände Semester Summe Gruppe
+je Semester tungs-
 
-1. 2. 3. 4.
+1. 2. 3. 4. gruppe
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Aktuelle Fachgebiete *3) ( ) ....... 2 2 2 2 8 (I
+Aktuelle Fachgebiete ......... 2 2 2 2 I-VI
 
-bis
+--------------------------------------------------------------------
 
-VI)
+Förderunterricht
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Wochenstunden Lvpfl.-
+Mathematik und angewandte
 
-Förderunterricht Semester Summe Gruppe
+Mathematik ................... *2) (I)
 
-1. 2. 3. 4.
-
----------------------------------------------------------------------
-
-Mathematik und angewandte Mathematik *4) *4) - - (I)
-
-Fachlich theoretische
-
-Pflichtgegenstände .................. *4) *4) *4) *4) (I)
-
-bis
-
-III)
+Fachtheoretische Gegenstände . *2) *3)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -120,721 +110,783 @@ IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 3.
 
-V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN,
 
-GRUNDSÄTZE
+DIDAKTISCHE GRUNDSÄTZE
 
 A. PFLICHTGEGENSTÄNDE
 
-- 2. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
-
-- 3. Semester (2 Wochenstunden):
-
-- 4. Semester (2 Wochenstunden):
-
-Im übrigen siehe Anlage 3.
-
-  - 3. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+- 2. WIRTSCHAFTLICHE BILDUNG UND RECHTSKUNDE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die mathematischen Methoden auf Aufgaben der technischen Unterrichtsgegenstände sowie der Qualitätssicherung anwenden können.
+Die Schüler sollen die Bedeutung volkswirtschaftlicher Zusammenhänge für die Produktion im Fachgebiet kennen sowie die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
+
+Die Schüler sollen die für das Verständnis des politischen und sozialen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen. Sie sollen die demokratischen Prinzipien bejahen.
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 3. Semester (2 Wochenstunden):
 
-Algebra:
+Allgemeine Rechtslehre:
 
-Hyperbel- und Areafunktionen. Überlagerung von Schwingungen. Parameterdarstellung von Funktionen. Darstellung komplexer Funktionen. Vektoralgebra. Operationen mit Matrizen.
+Rechtsordnung, Rechtsnormen, Rechtsquellen.
 
-- 2. Semester (3 Wochenstunden):
+Vertragsrecht:
 
-Analysis:
+Formale Gesichtspunkte (Zustandekommen von Verträgen, Auslegungsfragen, Nebenabreden, Rücktritt, Vertragsbruch, Schadenersatz). Verträge der Eigentumsübertragung, der Arbeitsleistung (Werkvertrag, Werklieferungsvertrag, Beförderungsvertrag, besondere Probleme von EDV-Leistungsverträgen, der Gebrauchsüberlassung (Mietvertrag, Pachtvertrag, Verwahrungsvertrag, Darlehensvertrag), der Geschäftsbesorgung, der Risikoübernahme.
 
-Fourier-Analyse und -Synthese; Funktionen mit zwei unabhängigen Variablen, gewöhnliche lineare Differentialgleichungen mit konstanten Koeffizienten.
+Datenschutzgesetz:
 
-Statistische Grundlagen der Qualitätssicherung:
+Bestimmungen, Auslegungen, Verfahren.
 
-Häufigkeitsverteilungen, Stichprobenkenngrößen, Wahrscheinlichkeitsverteilungen, Vertrauensbereiche, statistische Tests.
+- 4. Semester (2 Wochenstunden):
+
+Volkswirtschaft:
+
+Wirtschaftsordnungen. Volkswirtschaftlicher Kreislauf; Markt; Geld, Währung; Konjunktur. Außenhandel, europäische Integration.
+
+Arbeitnehmerrecht:
+
+Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner, Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Aushangpflicht; Sozialversicherung).
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
 
-In jedem Semester sind zwei Schularbeiten zulässig.
+Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für welche die Arbeit in Gruppen und Diskussion zweckmäßige Arbeitsformen sind.
 
-- 4. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
+Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
 
-DATENVERARBEITUNG
+- 3. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll zu einfachen Aufgaben des Fachgebietes Programme in einer mathematisch-technisch orientierten Programmiersprache erstellen, testen, verbessern und dokumentieren können. Er soll Programme an einer digitalen Rechenanlage eingeben, ablaufen lassen, auflisten, redigieren, speichern und aufrufen können. Er soll hiezu Handbücher der Hardware- und Softwarehersteller benützen können.
-
-Der Schüler soll einfache, von anderen verfaßte und dokumentierte Programme anwenden können.
-
-Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der elektronischen Datenverarbeitung beurteilen können. Er soll dazu befähigt sein, die neuen Technologien in unsere Kultur - ohne Verlust der diese tragenden Werte - einzuordnen.
+Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die Methoden der Analysis, der Numerik und Statistik auf Aufgaben der technischen und der betriebswirtschaftlichen Unterrichtsgegenstände sowie der Qualitätssicherung anwenden können.
 
 Lehrstoff:
 
 - 1. Semester (4 Wochenstunden):
 
-Rechnerbedienung:
+Algebra:
 
-Programmeingabe, -lauf, -auflistung, -korrektur, -abspeicherung,
+Relationen und Funktionen (Analyse von Definitions- und Wertemengen nach den Erfordernissen der Datenverarbeitung). Gleichungen, Ungleichungen, Gaußscher Algorithmus. Spezielle Funktionen (Arcus-, Hyperbel- und Areafunktionen). Matrizen und Determinanten und ihre Anwendungen im Fachgebiet.
 
--aufruf.
+Numerik:
 
-Algorithmik:
+Zahlen begrenzter Genauigkeit, Fehlerrechnung, Interpolation.
 
-Systematik der Problemlösung, Strukturelemente, Programmierhilfen.
+Zinseszins- und Investitionsrechnung:
 
-Programmieren:
-
-Programme ohne Dateizugriff, Unterprogrammtechnik. Anwendungen
-
-(Teilaufgaben des Fachgebietes). Dokumentation.
-
-EDV-Anlagen:
-
-Aufbau, Funktion, Organisation.
+Jährliche, unterjährige und stetige Verzinsung. Renten; Tilgungspläne.
 
 - 2. Semester (4 Wochenstunden):
 
-Algorithmik:
+Analytische Geometrie:
 
-Aufbereitung von Aufgaben des Fachgebietes.
+Affinitäten (Kongruenzen, Ähnlichkeit) und ihre Anwendung auf die
 
-Programmieren:
+graphische Datenverarbeitung.
 
-Programme mit Dateizugriff. Anwendungen (Aufgaben des Fachgebietes). Programmoptimierung.
+Analysis:
 
-Ergebnissicherung:
+Potenzreihen. Numerische Differentiation und Integration. Funktionen mit zwei unabhängigen Variablen. Fehler-, Regressions- und Ausgleichsrechnung.
 
-Fehlerquellen, Kontrolle, Dokumentation.
+- 3. Semester (3 Wochenstunden):
 
-Betriebssystem und Anwendersoftware:
+Planungsmathematik:
 
-Betriebssystemunterprogramme, Dienstprogramme, Fremdprogramme
+Netzplantechnik, praxisübliche Verfahren.
 
-(Textverarbeitung, Tabellenkalkulation, Graphik, Dateiverwaltung);
+Wahrscheinlichkeitsrechnung:
 
-Benutzerhandbücher.
+Wahrscheinlichkeitsverteilungen, Kombinatorik.
 
-Auswirkungen der elektronischen Datenverarbeitung:
+Statistik:
 
-Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Volkswirtschaft (Strukturwandel in der Wirtschaft und auf dem Arbeitsmarkt), Sozialpolitik (Beschäftigungspolitik, Arbeitszeit; neue Arbeitsformen und -belastungen), Datenschutz (Persönlichkeitsschutz, Schutz geistigen Eigentums).
+Diskrete und stetige statistische Verteilungen.
+
+Stichprobenkenngrößen, Vertrauensbereiche, statistische Tests.
+
+- 4. Semester (3 Wochenstunden):
+
+Planungsmathematik:
+
+Lineare Planungsrechnung; Methode Branch and Bound.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Programmieren'', bei den Beispielen auf Aufgaben aus den theoretisch-technischen Unterrichtsgegenständen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein.
 
-Die Gedächtnisbelastung der Schüler wird minimiert und die Motivation erhöht, wenn schon auf kurze theoretische Abschnitte Perioden des eigenständigen Programmierens folgen.
+Den Anforderungen des Fachgebietes an das logische Denken entsprechend empfiehlt sich die exemplarische lückenlose Ableitung von Lehrsätzen durch den Lehrer.
 
-Als Programmierhilfen bewähren sich insbesondere graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
+Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern. Im jedem Semester zwei Schularbeiten.
 
-Für umfangreichere Programme empfiehlt sich Gruppenarbeit.
-
-- 5. GRUNDLAGEN DER ELEKTROTECHNIK
+- 4. GRUNDLAGEN DER ELEKTRONISCHEN DATENVERARBEITUNG
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Gesetze der Elektrotechnik gründlich kennen; er soll umfangreichere elektrotechnische Probleme selbständig und gewandt lösen können. Er soll die elektrotechnischen Vorschriften und Normen kennen.
+Der Schüler soll Aufbau und Wirkungsweise von Anlagen der maschinellen Datenverarbeitung kennen. Er soll die den Programmiersprachen zugrunde liegenden algorithmischen, maschinen- und problemorientierten Überlegungen nachvollziehen und die wesentlichen Merkmale der am häufigsten verwendeten Programmiersprachen angeben können.
+
+Der Schüler soll Umformungen aus verbaler in symbolische Darstellungsweise und umgekehrt vornehmen können und je nach Aufgabenstellung ein geeignetes Strukturmodell erstellen können.
 
 Lehrstoff:
 
-- 1. Semester (8 Wochenstunden):
+- 1. Semester (5 Wochenstunden):
 
-Begriffe:
+Daten und Datenträger:
 
-Größen und Einheiten. Stromarten.
+Begriff der Datenverarbeitung, Daten einschließlich Programme (Arten und ihre Darstellung, Codes, Arten der Datenträger), periphere Geräte und Hilfsmaschinen zur Erfassung und Ordnung von Daten.
 
-Stromkreis:
+Zahlensysteme:
 
-Stromleitung in Metallen, Halbleitern, Flüssigkeiten und Gasen. Lineare und nichtlineare Widerstände. Ohmsches Gesetz, Kirchhoffsche Gesetze, Schaltungen von Widerständen und Stromquellen, Ersatzschaltungen. Arbeit, Leistung, Wirkungsgrad, Anpassung.
+Darstellung und Verknüpfungen von Zahlen in beliebigen
 
-Elektrisches Feld:
+Zahlensystemen, rechnerinterne Zahlendarstellung und Zahlenverarbeitung.
 
-Größen und Gesetze. Energie und Kraftwirkung. Zeitlich
+EDV-System:
 
-veränderliche Felder. Kondensator.
+Funktion und Aufbau der Bestandteile, Betriebsarten,
 
-Magnetisches Feld:
+Anwendungsbereiche, Berufsbilder.
 
-Größen und Gesetze, Energie und Kraftwirkung; magnetischer Kreis.
+EDV-Fortbildung:
 
-Elektromagnetismus:
+Fachzeitschriften, Fachverlage, Firmenliteratur,
 
-Zeitlich veränderliche Magnetfelder, Induktionsgesetz,
+Fachorganisationen.
 
-Induktivität.
+Aussagenlogik:
 
-Sinusförmige Größen:
+Boolesche Algebra. Aussagenlogische Verknüpfungen, Übertragung von Sachverhaltsdarstellungen im Deutschen in aussagenlogische Symbolik und umgekehrt, Wahrheitsfunktionen, Tautologien, Kontradiktionen und erfüllbare Sätze, Einsetzung und Ersetzung; Junktorenbasen und Normalformen. Vereinfachung von aussagenlogischen Ausdrücken.
 
-Analytische und graphische Darstellungen; Mittelwerte; Wechselstromwiderstände; Wechselstromleistung; Anwendung der komplexen Rechnung, Resonanz.
+Schaltalgebra:
 
-- 2. Semester (4 Wochenstunden):
+Anwendung der Aussagenlogik auf Schaltkreise, Gatterdarstellung, Flip-Flops, Schieberegister, Addierwerke und Zähler. Zusammenwirken von Hard- und Software, virtuelle Systeme.
 
-Passive Zweipole:
+- 2. Semester (5 Wochenstunden):
 
-Frequenzgänge (Bodediagramm, Ortskurven), Ersatzschaltungen,
+Prädikatenlogik:
 
-Schwingkreise.
+Subjekt-Prädikat-Struktur von Sätzen, Quantoren, Übertragung von deutschen Sätzen in prädikatenlogische Symbolik und umgekehrt, Interpretation von symbolischen Ausdrücken; prädikatenlogisch wahre, erfüllbare und falsche Sätze; logische Schlüsse.
 
-Aktive Zweipole:
+Programmiersprachen:
 
-Ersatzschaltungen, Anpassung.
-
-Energieumwandlung:
-
-Elektrowärme (Prinzip, Wärmeübertragung), Thermoelektrizität (Prinzip, Nutzungsarten). Elektrochemische Spannungsquellen (Verhalten von Elektrolyten; Primärelemente, Sammler).
+Übersicht, Merkmale, Anwendungsbereiche, Meta- und Objektsprache, syntaktische Beschreibungsmethoden von Programmiersprachen. Syntaxanalyseverfahren für Sprachen.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit nach dem neuesten Stand der beruflichen Praxis. Die abstrakte Natur des Unterrichtsgegenstandes erfordert intensiven Einsatz veranschaulichender Methoden und Unterrichtsmittel.
 
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-
-In jedem Semester sind zwei Schularbeiten zulässig.
-
-- 6. ENERGIETECHNIK UND LEISTUNGSELEKTRONIK
+- 5. PROZESSREGELUNG UND RECHNERVERBUND
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Bauarten, die Wirkungsweise und das Betriebsverhalten von elektrischen Maschinen, Geräten und Anlagen unter besonderer Berücksichtigung der Bedürfnisse der Fachrichtung kennen. Er soll die für das Fachgebiet bedeutsamen Vorschriften und Normen kennen.
+Der Schüler soll die Gesetzmäßigkeiten von Steuerungs- und Regelungsvorgängen kennen und die Lösung einfacher Steuerungs- und Regelungsaufgaben planen sowie algorithmisch und rechnerisch durchführen können. Er soll bei der Bearbeitung von Aufgaben geeignete Modellvorstellungen wählen.
+
+Der Schüler soll die Grenzen und Gefahren des Prozeßrechnereinsatzes abschätzen können. Er soll die Probleme, die bei der Vernetzung von Computern auftreten können, kennen.
+
+Der Schüler soll Computer für Regelung und Datenfernverarbeitung einsetzen können. Er soll ein Datenfernverarbeitungsnetz entwerfen und bei der Generierung eines solchen Netzes mitarbeiten können. Er soll die Verwendung fertiger Software für lokale Netzwerke und die Integration von Softwareapplikationen in bestehende öffentliche Netzwerke kennen.
 
 Lehrstoff:
 
 - 3. Semester (3 Wochenstunden):
 
-Drehstromsystem:
+Hardware des Rechnerverbundes:
 
-Drei- und Vierleiternetz, Drehfeld; Wirk- und Blindleistung.
+Nachrichtentechnik, Modems, Knotenrechner, Netzstrukturen; Arten des Rechnerverbundes. Anwendung von öffentlichen Netzen.
 
-Transformatoren:
+Software des Rechnerverbundes:
 
-Aufbau, Bauarten, Funktion, Betriebsverhalten.
-
-Wechselstrommaschinen:
-
-Asynchron- und Synchronmaschinen (Aufbau, Bauarten, Funktion, Betriebsverhalten).
+Spezielle Protokolle und Leitungsprozeduren, geeignete Programmiersprachen, Normungen, Datenschutz.
 
 - 4. Semester (3 Wochenstunden):
 
-Gleichstrommaschinen:
+Steuerung und Regelung:
 
-Aufbau, Bauarten, Funktion, Betriebsverhalten.
+Begriffe. Automatisierung; der Computer als Steuer- und Regelorgan; Grenzen der Digitaltechnik. Entwurfsprinzipien. Aufbau digitaler Steuer- und Regelkreise.
 
-Kleinmotoren:
+Prozeßrechentechnik:
 
-Motoren für Antriebe und Stellfunktionen, Schrittmotoren.
+Aufbau von Prozeßrechnern. Datenaustausch zwischen Rechner und Peripherie (Aufbau und Programmierung von Bussystemen und Schnittstellen). Abgrenzung des Prozesses, verteilte Intelligenz, Stellung des Prozeßrechners in Regelkreisen; spezielle Eigenschaften von digitalen und analogen Prozeßrechnern.
 
-Leistungselektronik:
+Integration:
 
-Bauelemente, Umrichter, Regel- und Stellgeräte; Funkentstörung.
+Simulation einfacher Steuerungen und Regelungen. Komplexe,
+
+themenübergreifende Aufgaben.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Dies bedingt im allgemeinen die Beschränkung auf häufigste Realisierungen; so ergibt sich zum Beispiel im 4. Semester das Dominieren des Themenbereiches „Leistungselektronik'', wobei zweckmäßigerweise auf Vorkenntnisse aus dem Pflichtgegenstand „Elektronik und Digitaltechnik'' zurückgegriffen wird, sodaß die Bauelemente der Leistungselektronik nur in ihrer praktischen Anwendung vorgestellt zu werden brauchen.
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis des automatischen Ablaufs von Steuerungs- und Regelungsvorgängen und der Datenfernverarbeitung; der Erarbeitung der zugehörigen Algorithmen kommt große Bedeutung zu. Aspekte der Hardware sind nur in ihrem Zusammenhang mit der Software von Bedeutung. Die Beherrschung des Fachvokabulars ist für die Zusammenarbeit mit einem Technikerteam in der Praxis wichtig. Das durchschnittliche Ausmaß der Übungen beträgt eine Wochenstunde.
 
-Im Themenbereich „Transformatoren'' sind die Kleintransformatoren wegen ihrer Bedeutung für die Elektronik besonders wichtig.
-
-- 7. ELEKTRONIK UND DIGITALTECHNIK
+6. PROGRAMMIEREN
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Eigenschaften der Bauelemente der Elektronik und der Digitaltechnik kennen. Er soll elektronische Schaltungen entwerfen und dimensionieren können.
+Der Schüler soll in einer maschinennahen Sprache und in zwei problemorientierten Programmiersprachen für kaufmännisch-administrative Aufgaben und deren mathematische Teilaspekte selbständig Programme entwerfen, verknüpfen, kodieren, testen, von Fehlern befreien und dokumentieren können. Er soll die Anwendbarkeit von Programmstrukturen undderen Notation sowie von Programmiersprachen auf ein gegebenes Problem
+
+beurteilen können.
+
+Der Schüler soll die Hilfsmittel und Normen für die Erstellung von Programmabläufen und Dokumentationen sowie moderne Programmentwurfsmethoden kennen und anwenden können.
+
+Der Schüler soll die Arbeit an einer Programmieraufgabe ökonomisch einteilen und unter Beachtung einschlägiger Normen symbolische und grafische Darstellungen sowie Hilfsmittel zweckmäßig verwenden können. Bei der Problemlösung in Gruppenarbeit soll er das Gruppenziel unterstützen und die für sich geeignetste Rolle erkennen und ausfüllen; bei langwierigen Aufgaben soll er nicht Mut und Geduld verlieren.
 
 Lehrstoff:
 
-- 1. Semester (4 Wochenstunden):
+- 1. Semester (8 Wochenstunden):
 
-Kombinatorische Logik:
+Algorithmik:
 
-Zahlensysteme, Kodierung; Grundverknüpfungen, Entwurfsmethoden.
+Logischer Ablauf von Programmen (Eingabe, Verarbeitung, Ausgabe). Verzweigungen, Schleifen, Unterprogramme. Alltagsprobleme, algebraische Zusammenhänge. Vergleichende Betrachtung von Ablauf- und Strukturdiagrammen, Problemanalysen, Modellbildung.
 
-Halbleiter:
+Programmiermethodik:
 
-Leitungsmechanismen, p-n-Übertragung.
+Prinzipien der modernen Programmiermethoden; Hilfsmittel und Normen für die Erstellung von Programmabläufen.
 
-Passive Bauelemente:
+- 1. Programmiersprache:
 
-Funktion, Kennlinien.
+Semantik und Syntax. Entwerfen, Kodieren, Testen von Programmen, Fehlersuche, Programmdurchführung. Zusammenhang mit dem verwendeten Betriebssystem.
 
-Halbleiterdioden:
+- 2. Semester (8 Wochenstunden):
 
-Aufbau, Funktion, Kenngrößen, Kennlinien und Ersatzschaltungen.
+Weitere Programmiersprachen:
 
-Einfache Anwendungen.
+Semantik und Syntax. Entwerfen, Kodieren, Testen von Programmen, Fehlersuche, Programmdurchführung. Verbindung von Programmteilen, die in verschiedenen Sprachen erstellt wurden. Integrierte Software-Anwendungen.
 
-- 2. Semester (4 Wochenstunden):
+Programmiermethoden:
 
-Halbleiterbauelemente:
+Softwarelebenszyklus. Prinzipien der modernen Programmiermethoden, Hilfsmittel und Normen für die Erstellung von Programmabläufen.
 
-Aufbau, Funktion, Kenngrößen, Kennlinien und Ersatzschaltungen.
+Standardsoftware und Programmierwerkzeuge:
 
-Sequentielle Logik:
+Unterprogramme und Programmodule, Einsatzmöglichkeiten und Anwendungen von Hilfsprogrammen.
 
-Kippschaltungen, Zähler, Schieberegister, Speicher.
+Programmieranwendungen:
 
-Anwendungen logischer Schaltungen:
-
-Rechenwerke, festverdrahtete Steuerungen.
-
-Stromversorgung:
-
-Netzgleichrichter-, Stabilisierungsschaltungen.
-
-Optoelektronische Bauelemente:
-
-Aufbau, Funktion, Kenngrößen, Kennlinien und Ersatzschaltungen.
+Programme und Programmodule (kaufmännische und technische Themen), Anwendung der Speicherung von Massendaten. Bildschirmprogrammierung.
 
 - 3. Semester (5 Wochenstunden):
 
-Logikfamilien:
+Programmiersprachen:
 
-Kennlinien, Betriebsparameter, praktische Ausführung von Logikschaltungen, Störsicherheit. Technologie integrierter Schaltungen.
+Organisation größerer Datenmengen. Programmoptimierung hinsichtlich Laufzeit, Sicherheit und Wartungsfreundlichkeit. Programmdokumentation.
 
-Verstärker:
+Programmiersprachen im Vergleich:
 
-Klein- und Großsignalverstärker, Operationsverstärker.
-
-Dimensionierung anhand von Kennlinien. Breitbandverstärker,
-
-Selektivverstärker, Impulsverstärker.
-
-Elektronenröhren:
-
-Elektronenbewegung im elektrischen und magnetischen Feld;
-
-Vakuumröhren und gasgefüllte Röhren.
-
-Schwingungserzeugung:
-
-Rückkopplung, Impulsformung, Generatorschaltungen.
+Besonderheiten der jeweiligen Sprachen. Ableiten von Kriterien zur Wahl der für ein Problem geeignetsten Programmiersprache. Abfragesprachen. Integrierte Programmpakete.
 
 - 4. Semester (5 Wochenstunden):
 
-Frequenzumsetzung:
+Unterstützende Software:
 
-Spektren, nichtlineare Verzerrungen, Frequenzteilung und -vervielfachung, Modulation und Demodulation, Mischung.
+Benutzeroberflächen. Anwendung und Adaptierung von Generatoren und Fremdsoftware. Prototyping.
 
-Programmierbare Schaltungen:
+Systemprogrammierung:
 
-Festprogrammierbare Logikschaltungen; freiprogrammierbare
-
-Steuerungen.
-
-Impulstechnik:
-
-Periodische und nicht periodische Vorgänge; spezielle
-
-Rechenmethoden für Schaltvorgänge.
+Interprozeßkommunikation, systemnahe Software. Aktuelle Anwendungen des Computers (Aufgabenarten, praktische Umsetzung). Management-Informations-Systeme.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Im Themenbereich „Programmierbare Schaltungen'' bewährt sich der Vergleich mit konventioneller Logik. Die allmähliche Steigerung des Schwierigkeitsgrades (von einfachen Steuerungen zu größeren Systemen) ist besonders im Themenbereich „Hardwarebausteine'' wichtig.
+Hauptkriterien für die Auswahl der Programmiersprachen und der Betriebssysteme sind der zur Verfügung stehende Maschinenpark und der Einsatz der Programmiersprachen in der Praxis. Für die Auswahl der Übungen der Stand des Unterrichtes im Pflichtgegenstand „Projektentwicklung'' sowie die Interessen der Schüler.
 
-Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen und durch die Aufbereitung von Rechnerprogrammen für die Anwendung in der Konstruktion und im Laboratorium gefördert.
+Der Umfang der Probleme sowie die Anforderungen an die Programmdokumentation werden zweckmäßigerweise von Schulstufe zu Schulstufe gesteigert; im Sinne der Bildungs- und Lehraufgabe empfiehlt sich die möglichst frühzeitige Einführung in die aktuellen Programmiertechniken mit praxisüblichen Entwurfsmethoden.
 
-8. NACHRICHTENTECHNIK
+Das durchschnittliche Ausmaß der Übungen beträgt in jedem Semester fünf Wochenstunden.
 
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll Schaltungen der Nachrichten- und Hochfrequenztechnik analysieren und ihr Frequenzverhalten berechnen können. Er soll mit den gebräuchlichsten Verfahren der Übertragungs- und Empfangstechnik sowie Vermittlungstechnik im Fernsprech- und Fernschreibwesen vertraut sein. Er soll die einschlägigen Gesetze, Normen und Vorschriften kennen.
-
-Lehraufgabe:
-
-- 2. Semester (5 Wochenstunden):
-
-Elektroakustik:
-
-Elektroakustische Wandler, Schallaufzeichnung und -ausbreitung.
-
-Fernsprech- und Fernschreibtechnik:
-
-Aufgabenstellung, Bauelemente, Baugruppen, Grundzüge der Vermittlungstechnik. Aufbau des österreichischen Fernsprech- und Fernschreibnetzes. Verkehrstheorie.
-
-Vierpole:
-
-Parameterdarstellung, Ersatzschaltungen, Dämpfungsglieder, Übertrager. Übertragungsgrößen. Laufzeitverhalten. Filtertechnik.
-
-Bauelemente:
-
-Hochfrequenzverhalten passiver und aktiver Bauelemente, Vierpolparameter, Ersatzschaltungen.
-
-- 3. Semester (6 Wochenstunden):
-
-Elektromagnetische Wellen:
-
-Antennen und Antennenanlagen; Abstrahlung und Ausbreitung,
-
-Funkortung.
-
-Rundfunk- und Phonotechnik:
-
-Übertragungs- und Aufzeichnungsverfahren, Aufnahme- und Wiedergabegeräte, Phonotechnik.
-
-Fernsehtechnik:
-
-Übertragungs- und Aufzeichnungsverfahren, Aufnahme- und Wiedergabegeräte.
-
-- 4. Semester (6 Wochenstunden):
-
-Analoge Übertragungstechnik:
-
-Analoge Multiplexverfahren (Arten, praktische Anwendungen),
-
-Leitungstheorie.
-
-Digitale Übertragungstechnik:
-
-Informationstheorie; digitale Multiplexverfahren (Arten, praktische Anwendung); Vermittlungstechnik.
-
-Datenfernübertragung:
-
-Schnittstellen; Protokolle; ISO-Schichtenmodell. Datennetze.
-
-Mikrowellentechnik:
-
-Erzeugung, Verstärker, Übertragung, Verarbeitung.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes.
-
-Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen und durch die Aufbereitung von Rechnerprogrammen für die Anwendung in der Konstruktion und im Laboratorium gefördert.
-
-- 9. TECHNISCHE INFORMATIK
+7. EDV-BETRIEBSSYSTEME
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Gesetze der Informationsverarbeitung und ihre Anwendungen auf den Gebieten der Hardware und der Software sicher beherrschen. Er soll umfangreichere einschlägige Aufgaben lösen können.
-
-Der Schüler soll in mindestens einer weiteren höheren Programmiersprache und in einer maschinennahen Sprache programmieren können.
+Der Schüler soll den Aufbau und die Wirkungsweise der Systemsoftware in ihren Grundzügen sowie für aktuelle Betriebssysteme in einiger Ausführlichkeit kennen. Er soll die Jobsteuerung an Rechenanlagen vornehmen und die einzelnen Module des Betriebssystems aufrufen und verknüpfen können.
 
 Lehrstoff:
 
-- 2. Semester (4 Wochenstunden):
+- 1. Semester (2 Wochenstunden):
 
-Software:
+Benutzerfunktionen:
 
-Betriebsformen. Betriebssysteme und Betriebsprogramme.
-
-Organisationsstrukturen im Softwareentwurf.
-
-Mikroelektronik:
-
-Zentraleinheit, Speicher, Peripheriebausteine. Speicherhierarchien;
-
-Massenspeicher. Einfache Mikrocomputersteuerungen.
-
-Entwicklungssysteme.
-
-- 3. Semester (5 Wochenstunden):
-
-Software:
-
-Datenstrukturen. Algorithmen und Programme. Programmbibliothek; Programmiersprachen. Kommerzielle Datenverarbeitung.
-
-Mikroelektronik:
-
-Einsatz von Mikroprozessorsystemen. Befehlssätze und Strukturen. Bauformen intelligenter Peripheriebausteine; Direct Memory Access. Sonderbauformen von Prozessoren. Mikroprozessoranwendungen in parallelen Prozessen.
-
-- 4. Semester (5 Wochenstunden):
-
-Software:
-
-Bildschirmgraphik; computerunterstützter Entwurf. Datenbanken. Datensicherung. Kosten-Nutzen-Analyse. Optimieren von Programmen.
-
-Mikroelektronik:
-
-Zeitabläufe; Interrupt. Emulation. Technische Anwendungen.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf typische Aufgaben des Fachgebietes im Sinne der Pflichtgegenstände „Fertigungstechnik und Konstruktionslehre'' und „Laboratorium'', weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. In den Themenbereichen „Datenstrukturen'' sowie „Algorithmen und Programme'' kommt den Baumstrukturen sowie den Such-, Sortier- und Mischverfahren besondere Bedeutung zu. Im Themenkreis „Programmiersprachen'' sind auch die Echtzeitsprachen von Bedeutung.
-
-Der Unterricht baut auf grundlegende Kenntnisse und Fertigkeiten aus den Pflichtgegenständen „Elektronische Datenverarbeitung und angewandte Elektronische Datenverarbeitung'' und „Elektronik und Digitaltechnik'' auf.
-
-Der praktischen Bildungs- und Lehraufgabe entsprechend, empfiehlt sich die Gruppenarbeit, insbesondere bei Entwurf von Softwaremodulen.
-
-Das durchschnittliche Ausmaß der Übungen (Softwareentwicklung und Test) beträgt in jedem Semester drei Wochenstunden.
-
-- 10. MESS-, STEUERUNGS- UND REGELUNGSTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll gebräuchliche elektrische und elektronische Meßgeräte handhaben und mit den gängigen Verfahren der Meßtechnik vertraut sein. Er soll für eine gegebene Aufgabe die geeigneten Geräte und Verfahren in günstiger Kombination von Meßgenauigkeit und Aufwand auswählen können.
-
-Der Schüler soll Steuerungs- und Regelungsaufgaben mit elektronischen Mitteln lösen können. Er soll die einschlägigen Vorschriften und Normen kennen und beachten.
-
-Lehrstoff:
-
-- 1. Semester (4 Wochenstunden):
-
-Grundbegriffe:
-
-Internationales Einheitensystem, Meßfehler und Genauigkeit;
-
-Empfindlichkeit. Analoges und digitales Meßprinzip.
-
-Gleichstrommeßtechnik:
-
-Strom-, Spannungs- und Leistungsmessung, Widerstandsbestimmung;
-
-Kompensation.
-
-Meßinstrumente:
-
-Aufbau, Eigenverbrauch, Anwendung, Meßbereichserweiterung,
-
-Meßzubehör.
-
-Oszilloskop:
-
-Aufbau, Anwendung, Ausführungsformen.
+Programmübersetzung, Datenmanagement (physische Speicherung, Umsetzen der logischen in die physische Ein- und Ausgabe), Jobsteuerung, Systemsteuerung (Gesamtsteuerung der Hardware- und Softwarekomponenten, Hilfsfunktionen zur Verbesserung von Durchsatz und Auslastung sowie zur Programm- und Datenpflege).
 
 - 2. Semester (2 Wochenstunden):
 
-Wechselstrommeßtechnik:
+Betriebssystemaufbau:
 
-Strom-, Spannungs-, Wirk- und Blindleistungsmessung. Bestimmen von
+Systemkern, Monitore, File-Systeme, Bibliothekskonzepte, Bibliotheksführungsprogramme, Sprachübersetzer, Systemdateien. Software für Datensicherung und Datenschutz und weitere Dienst- und Hilfsprogramme.
 
-Wechselstromwiderständen.
+Arten von Betriebsystemen:
 
-Elektrische Messung nichtelektrischer Größen:
+Unterschiede von Betriebsformen und ihre technische Realisierung.
 
-Meßwerterfassung, -wandlung, -aufbereitung.
+Systemdesign:
 
-Digitale Meßgeräte:
+Hardwarebedarf, modularer Aufbau von Betriebssystemen, Systemgenerierung, Installation, Systemwartung.
 
-Strom-, Spannungs-, Widerstands-, Frequenz- und Zeitmessung.
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Verwendung in der betrieblichen Praxis und die Ausstattung der Schule. Zweckmäßigerweise wird von den im Pflichtgegenstand „Programmieren'' verwendeten Betriebssytemen (Anm.: richtig: Betriebssystemen) ausgegangen und das Verständnis der Schüler auf allgemeine Anforderungen und Realisierungen ausgedehnt.
+
+- 8. SYSTEM- UND EINSATZPLANUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll ein den Aufgabenstellungen eines Unternehmens adäquates, flexibles EDV-System sowie die diesem zu übertragenden Aufgaben auswählen können. Er soll den Einsatz der elektronischen Datenverarbeitung organisieren können.
+
+Der Schüler soll den Istzustand im Hinblick auf gegebene Kriterien analysieren und diesen sowie die an die Aufgabe gestellten Anforderungen eindeutig und übersichtlich, sowohl ohne als auch mit Einbeziehung von Entwurfsinstrumenten unter Hervorhebung des Wesentlichen beschreiben können.
+
+Der Schüler soll zweckmäßige Zeitplanungen erstellen und überwachen können.
+
+Der Schüler soll die Vor- und Nachteile kurzfristig und langfristig befriedigender Lösungen sowie rascher und gründlicher Lösungen gegeneinander abwägen können; er soll die Notwendigkeit des Setzens von Prioritäten und des Schließens von Kompromissen einsehen.
+
+Lehrstoff:
 
 - 3. Semester (4 Wochenstunden):
 
-Regelungstechnik:
+EDV im Unternehmen:
 
-Regelkreis, Regelkreisglieder, stetige und unstetige Regler,
+Berücksichtigung der betrieblichen Organisation in EDV-Lösungen. Zentrale und dezentrale Datenverarbeitung, EDV außer Haus; Gegenüberstellung. Servicebüro, EDV-Abteilung, EDV am Arbeitsplatz.
 
-Stabilität und Optimierung.
+Anwendungsspektrum der elektronischen Datenverarbeitung:
 
-Meßverstärker:
+Straffung und Umgestaltung von Arbeitsabläufen; Betriebsweisen der EDV (Batch, Dialog); EDV als Planungsinstrument;
 
-Aufbau, Funktionsweise, Kenndaten, Sonderformen.
+Massendatenverarbeitung; Datenbanken.
 
-Signalgeneratoren:
+Planung einer EDV-Abteilung:
 
-Aufbau, Funktionsweise, Eigenschaften; Frequenznormale,
+Datenflußuntersuchungen, personelle Voraussetzungen. Wirtschaftlichkeitsüberlegungen (Kosten- und Zeitschätzungen, voraussichtliche Datenmengen). Zugriff zur EDV vom Arbeitsplatz.
 
-Frequenzsynthese.
+Funktionen innerhalb der EDV:
 
-Nieder- und Hochfrequenzmeßtechnik:
-
-Messung von Kenngrößen passiver und aktiver Zwei- und Vierpole, Wobbelmeßtechnik, akustische Messungen. Spektralanalyse.
+Systemplanung, Systemanalyse, System- und Problemprogrammierung, Arbeitsvorbereitung, Operating (On-line-Geräte und Hilfsmaschinen), Qualitätskontrolle und Nachbearbeitung.
 
 - 4. Semester (4 Wochenstunden):
 
-Oszilloskop:
+EDV-Systemeinsatz:
 
-Abtastoszilloskop, Speicheroszilloskop, Logikanalysator; Ausführungsformen.
+Systemgenerierung und Pflege des Systems. Systemüberwachung. Tuning. Kostenauswirkungen der Systemsteuerung. Datensicherheit und Datenschutz.
 
-Prozessorgesteuerte Meßwerterfassung- und -verarbeitung:
+Hardware- und Softwareanpassungen:
 
-Steuerbare Meßgeräte; standardisierte Bussysteme (Aufbau, Funktion, Anwendung). Anwendungen in der Regelungstechnik.
+Ein- und Ausgabemedien; Mixed Hardware; Terminals;
 
-Hochfrequenzmeßtechnik:
+Computerverbund. Einsatz von Standardsoftware. Probleme der Systemumstellung.
 
-Antennen- und Empfängermeßtechnik; UHF- und Mikrowellenmeßtechnik.
+Auswahl einer EDV-Anlage:
+
+Konfiguration (Großrechner, Minicomputer, Mikrocomputer, Netzwerke), Art der Datenspeicherung, Planung von Input und Output, Kapazitätsund Geschwindigkeitsüberlegungen;
+
+Programmierungsmöglichkeiten. Bewertungsgrundsätze, Richtlinien für die Ausschreibung, Offertbeurteilung, Kosten, Kosten-Nutzen-Rechnung; organisatorisch-technische Grundlagen. Intelligentes Terminal. Evaluierung (Parameter, Benchmarks).
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen empfiehlt sich im Themenbereich „Prozessorgesteuerte Meßwerterfassung und -verarbeitung'' die Absprache mit dem Lehrer des Pflichtgegenstandes „Technische Informatik''.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Von Fallbeispielen ausgehend, werden zweckmäßigerweise allgemeingültige Regeln abgeleitet. Vorträge von Fachleuten der Praxis und Exkursionen erhöhen den Praxisbezug des Unterrichtes.
 
-Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen und durch die Aufbereitung von Rechnerprogrammen für die Anwendung in der Konstruktion und im Laboratorium gefördert.
-
-- 11. FERTIGUNGSTECHNIK UND KONSTRUKTIONSLEHRE
+- 9. ANGEWANDTE DATENTECHNIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Eigenschaften, die Verwendung und die Bearbeitung der in der Elektronik gebräuchlichsten Werk- und Hilfsstoffe sowie die Fertigungsverfahren der Elektronik kennen.
-
-Der Schüler soll selbständig Bauteile und Baugruppen sowie die gebräuchlichsten Geräte der Elektronik dimensionieren und konstruieren können. Er soll die hiezu nach dem Stand der Technik erforderlichen Fertigungsunterlagen (Schaltplan, Druckvorlage, Bohrplan, Bestückungsplan, Werkzeichnungen, Zusammenstellungszeichnungen, Stücklisten) und die erforderliche Software erstellen können. Er soll praxisübliche Konstruktionshilfen bedienen und einsetzen können.
+Der Schüler soll moderne Methoden der Datenerfassung und -speicherung, sowie der internen Datenorganisation kennen und anwenden können. Er soll die Lösung häufiger Aufgaben der Datenorganisation unter besonderer Berücksichtigung der Verarbeitungszeiten und der Datenpflege planen können.
 
 Lehrstoff:
 
-- 1. Semester (8 Wochenstunden):
+- 1. Semester (4 Wochenstunden):
 
-Technisches Zeichnen:
+Speicherung und Zugriff:
 
-Zeichengeräte, Normschrift, normgerechtes Zeichnen, Modellaufnahme durch Handskizzen. Werkzeichnung, Zusammenstellungszeichnung; Stücklisten.
+Speicherungs- und Adressierungsformen, Unterstützung durch
 
-Spanende Formgebung:
+Standardsoftware.
 
-Drehen, Bohren, Fräsen, Schleifen.
+Dateien:
 
-Spanlose Formgebung:
+Sequentielle Dateien, indexsequentielle Dateien, Random-Dateien.
 
-Blechbearbeitung. Druckguß, Spritzguß, Extrusion, Schweißen, Löten,
+Organisation der Ein- und Ausgabe:
 
-Kleben.
+Formen, Formulare, Beleggestaltung, Geräte, Zentralisierung und Dezentralisierung. Verschlüsselungs- und Prüfmöglichkeiten. Datenerfassungssysteme im betrieblichen Umfeld.
 
-Werkstoffe:
+- 2. Semester (4 Wochenstunden):
 
-Eisenmetalle, Nichteisenmetalle, Halbleiter; Keramik, Kunststoffe, Gläser, Isolierstoffe. Werkstoffprüfung. Galvanotechnik.
+Graphen:
 
-Elemente der Feinwerktechnik:
+Gerichtete und ungerichtete Graphen, Baumstrukturen, lineare und
 
-Gestalten und Dimensionieren von Bauelementen des feinwerktechnischen Apparatebaus; Passungen, Toleranzen.
+zyklische Datenstrukturen, Anwendungsgebiete.
 
-Fertigungsverfahren der Elektronik:
+Relationen:
 
-Dickschicht- und Dünnfilmtechnologie.
+Definition, Operationen, Normalformen, Normalisierungen.
+
+Datenspeicherung:
+
+Geräte, Datenträger (Arten, Speicherungsformen, Kapazitäten; Zeit- und Einsatzkriterien).
+
+- 3. Semester (5 Wochenstunden):
+
+Dateien:
+
+Spezielle Dateiorganisationen (Arten, interner Aufbau und Verwaltung, Einsatzkriterien).
+
+Datenmodellierung:
+
+Entwurf von Datenmodellen für die Anwendung in Datenbanksystemen.
+
+Datensysteme:
+
+Datenbanksysteme (Konzepte, Aufbau, Zugriffsmöglichkeiten, Transaktionen, Einsatzmöglichkeiten, Datenkonsistenz, verteilte Systeme). Datendefinitions- und Datenmanipulationssprachen.
+
+- 4. Semester (5 Wochenstunden):
+
+Datensysteme:
+
+Praktische Anwendungen der Datenbanksysteme. Möglichkeiten von Data-Dictionarys und darauf aufbauenden Generatoren. Einsatzkriterien bei großen Datenmengen.
+
+Sicherheitsstrategien:
+
+Methoden und Strategien der Datensicherung. Konzepte der Datensicherheit. Kryptographie.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur Flexibilität des Schülers bei der Anpassung der Datenorganisation an konkrete Anforderungen. Dabei kommt der Unterstützung der Theorie durch anwendungsgerechte Beispiele sowie dem logischen Zusammenhang zwischen Speicherungs- und Verarbeitungsform von Massendaten besondere Bedeutung zu.
+
+Das durchschnittliche Ausmaß der Übungen beträgt im 3. und 4. Semester drei Wochenstunden.
+
+10. PROJEKTENTWICKLUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll Methoden zur Planung und Überwachung von EDV-Projekten beherrschen. Er soll sich, gegebenenfalls in rascher Abfolge, sowohl auf Einzelheiten als auch auf Gesamtzusammenhänge konzentrieren können. Bei der Durchführung der Projekte soll der Schüler die einschlägigen Normen einhalten und symbolische und grafische Darstellungen sowie Hilfsmittel zweckmäßig verwenden.
+
+Bei der Problemlösung in Gruppenarbeit soll der Schüler das Gruppenziel unterstützen und die für ihn geeignete Rolle erkennen und ausfüllen. Er soll Konflikte handhaben können und Verantwortung übernehmen.
+
+Lehrstoff:
+
+- 1. Semester (2 Wochenstunden):
+
+Projektvorplanung:
+
+Zielsetzungen, Kompetenzfragen, Vollmachten, Teambildung. Koordination mit allen Stellen des Unternehmens. Fixierung der Aufgabenstellung, Dokumentationsstandards, Terminplan, Kontrolle des Arbeitsfortganges, Berichterstattung.
+
+Planungsmethoden:
+
+Methoden der Istzustandsaufnahme und -analyse, Strukturierungsmethoden. Methoden grafischer Ablaufdarstellungen, Entscheidungstabellen, Netzpläne.
+
+- 2. Semester (2 Wochenstunden):
+
+Planungsphasen:
+
+Projektanalyse (Vorstudie, Ermittlung des Anforderungsprofils), Projektentwicklung (Grob- und Feinprojektierung), Projekteinführung (Implementierungsvorbereitung, Implementierung).
+
+Kommunikation:
+
+Arbeitsanweisungen, Organisationshandbuch, Bedieneranweisung.
+
+- 3. Semester (5 Wochenstunden):
+
+Computerunterstützte Projektplanung:
+
+Planung, Entwurf, Realisierung (Implementierung), Dokumentation,
+
+Wartung; Kosten- und Zeitschätzung.
+
+Fallstudien:
+
+Projekte aus den Bereichen der Betriebswirtschaft, der betrieblichen Organisation und technischen Teilbereichen.
+
+- 4. Semester (5 Wochenstunden):
+
+Fallstudien:
+
+Komplexe Projekte (betriebliche Funktionsbereiche), integrierte Datenverarbeitung, bereichsübergreifende Aufgaben. Mitwirkung an interdisziplinären Aufgaben. Projekterweiterungen (Analyse des zusätzlichen Nutzens, Anpassung).
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Aufgabenstellungen in den Projektphasen, die Häufigkeit ihres Auftretens in der Berufspraxis und die Realisierung innerhalb der zur Verfügung stehenden Zeit. Die Arbeit an Projekten wird zweckmäßigerweise durch strategische Diskussionen eingeleitet.
+
+Das durchschnittliche Ausmaß der Übungen beträgt im 3. und 4. Semester je vier Wochenstunden.
+
+11. RECHNUNGSWESEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll Geschäftsfälle kontieren können. Er soll die gebräuchlichsten Kostenrechnungssysteme kennen und einschlägige Berechnungen einschließlich der Kalkulation durchführen können. Er soll die Personalverrechnung einschließlich der Verbuchung und des damit zusammenhängenden Schriftverkehrs beherrschen.
+
+Der Schüler soll Datenverarbeitungsanlagen im Rechnungswesen einsetzen können.
+
+Der Schüler soll laufende betriebsstatistische Daten auswerten und Bilanzen verstehen, erstellen und analysieren können; er soll einfache Planungsrechnungen erstellen können.
+
+Der Schüler soll die Rechtsgrundlagen des Rechnungswesens und die Rechtsfolgen von Mängeln im Rechnungswesen kennen. Er soll die auf häufige wirtschaftliche Vorgänge anwendbaren Teile des Steuerrechts kennen und anwenden können.
+
+Er soll das Rechnungswesen als Instrument zur Unternehmensführung einsetzen können.
+
+Er soll die Bedeutung eines funktionierenden Rechnungswesens für die Unternehmung und für die Gesamtwirtschaft kennen und zu wirtschaftlichen Problemen kritisch Stellung nehmen und einschlägige Fachgespräche führen können.
+
+Der Schüler soll zur selbständigen Arbeit und zur Teamarbeit sowie zur Verwendung von Originalquellen und Fachliteratur bei Problemlösungen und zur Weiterbildung fähig und bereit sein.
+
+Lehrstoff:
+
+- 1. Semester (5 Wochenstunden):
+
+Stellung des Rechnungswesens:
+
+Begriff, Gliederung und Aufgaben des Rechnungswesens; rechtliche Grundlagen mit besonderer Berücksichtigung der EDV-Buchhaltung; Belegwesen; Buchhaltungssysteme (Einnahmen-Ausgaben-Rechnung, doppelte Buchhaltung, Rechnungswesen der öffentlichen Verwaltung).
+
+Doppelte Buchhaltung:
+
+Begriff und Merkmale, Bilanz. Systematik der Verbuchung im Hauptbuch einschließlich Eröffnung und Abschluß.
+
+Einheitskontenrahmen und Kontenplan. Verbuchung laufender Geschäftsfälle im Hauptbuch. Verbuchung im Beschaffungs- und Absatzbereich. Hauptbuchabschluß. Arten der Bücher, Buchungsverfahren. Einsatz von Buchhaltungsprogrammen.
 
 - 2. Semester (5 Wochenstunden):
 
-Leiterplatten:
+Steuern:
 
-Herstellung; Erstellen der Fertigungsunterlagen (Schaltplan, Druckvorlage, Bohrplan, Bestückungsplan, Werkzeichnungen, Zusammenstellungszeichnung, Stückliste) nach vorgegebenen Schaltungen unter Berücksichtigung feinwerktechnischer Bauelemente.
+Steuersystematik; Umsatzsteuer (Begriff, Auswirkungen im Beschaffungs- und Absatzbereich, formale Bestimmungen); Einkommensteuer einschließlich Lohn- und Kapitalertragssteuer.
 
-Elektronische Bauteile:
+Personalverrechnung:
 
-Bauformen; Dimensionierung von Bauteilen und Grundschaltungen.
+Abrechnung von laufenden und sonstigen Bezügen; Verrechnung mit den Sozialversicherungsträgern, dem Finanzamt und der Gemeinde. Schriftverkehr. Einsatz von Personalverrechnungsprogrammen.
 
-- 3. Semester (6 Wochenstunden):
+Bilanz:
 
-Elektronische Baugruppen und Geräte:
+Bewertungsgrundsätze, Waren- und Materialbewertung. Anlagenbewertung (Begriff und Ursachen der Anlagenabschreibung, Berechnung und Verbuchung von selbsterstellten und von im Bau befindlichen Anlagen, Erhaltungs- und Herstellungsaufwand, Ausscheidung von Anlagen), Forderungsbewertung, Rechnungsabgrenzung, Rückstellungen, Rücklagen. Einsatz von Bilanzprogrammen.
 
-Entwicklung von Baugruppen und Geräten unter Berücksichtigung vorgegebener Leistungsmerkmale. Erstellen von Fertigungsunterlagen und der erforderlichen Software.
+- 3. Semester (3 Wochenstunden):
 
-Halbleiter:
+Kosten- und Leistungsverrechnung:
 
-Herstellung von Einzelhalbleitern und integrierten Schaltungen.
+Aufgaben und Stellung der Kostenrechnung im Rechnungswesen; Kostenbegriffe; Kostenarten; Kostenabhängigkeit. Kostenartenrechnung (Arten der Kostenerfassung, Berechnung der kalkulatorischen Kosten). Kostenzurechnung (Kostenstellenrechnung, Kostenträgerrechnung, innerbetriebliche Leistungsverrechnung). Leistungserfassung (Kostenträgererfolgsrechnung, Periodenerfolgsrechnung, Ermittlung des Betriebs- und Unternehmensergebnisses, Bewertung der Halb- und Fertigerzeugnisse). Kostenrechnungsverfahren als Managementinstrument, als Zeitproblem (Istkosten, Plankosten, Abweichungsanalyse), als Zurechnungsproblem (Vollkosten, Teilkosten). Auswahl des geeigneten Kostenrechnungsverfahrens und Einbindung in die organisatorischen Gegebenheiten des Betriebes. Einsatz von Kostenrechnungsprogrammen.
 
-- 4. Semester (6 Wochenstunden):
+- 4. Semester (3 Wochenstunden):
 
-Analoge und digitale Geräte und Systeme:
+Auswertung der Zahlen des Rechnungswesens für unternehmerische Entscheidungen:
 
-Entwicklung von Geräten und Systemen unter Berücksichtigung vorgegebener Leistungsmerkmale. Erstellen von Fertigungsunterlagen und der erforderlichen Software.
+Gewinnung, Aufbereitung und Darstellung des Zahlenmaterials; laufende Auswertung aus dem Rechnungswesen (Zwischenabschluß und kurzfristige Erfolgsrechnung; Bilanzanalyse und Betriebsvergleich). Gesamtplanung (Umsatzplan bis Plan-Bilanz und Finanzplan). Controlling. Investitionsentscheidungen.
+
+Einnahmen-Ausgaben-Rechnung:
+
+Gesetzliche Grundlagen, Durchführung.
+
+Steuern:
+
+Abgabenverfahrensrecht; Körperschaftssteuer; Gewerbesteuer,
+
+Verkehrssteuern; Besitzsteuern; sonstige Abgaben. Errechnung des
+
+handels- und steuerrechtlichen Gewinns.
+
+Integrierte EDV-Anwendungen im Rechnungswesen:
+
+Management-Informationssysteme. Fallbeispiele.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der facheinschlägigen Praxis, der Beitrag zur systematischen Einführung in Entwurfs- und Berechnungsprobleme sowie die Schulung des konstruktiven Denkens in Bezug auf funktionstreues, wirtschaftliches, fertigungs- und normgerechtes Gestalten. Zur Praxisnähe gehört auch die Verwendung praxisüblicher Unterlagen sowie der elektronischen Datenverarbeitung für Entwicklung, Berechnung und Konstruktion.
+Wichtigste Kriterien für die Lehrstoffauswahl sind die Häufigkeit der automationsunterstützten Anwendung und der Beitrag zur Lösung von Aufgaben der Unternehmensführung. Die Verwendung moderner Organisationsmittel liegt im Sinn der Bildungs- und Lehraufgabe.
 
-Um den Anforderungen zu entsprechen, ist in den Themenbereichen „Eisenmetalle'', „Nichteisenmetalle'', „Spanende Formgebung'' und „Spanlose Formgebung'' die Abstimmung mit den Lehrern des Pflichtgegenstandes „Werkstätte'' erforderlich.
+Die knappe zur Verfügung stehende Zeit zwingt zum Verzicht auf die Durchführung schreib- und rechenintensiver Beispiele. Vorträge von Fachleuten aus der Praxis erhöhen die Motivation der Schüler.
 
-Im folgenden verwertet und integriert der Unterricht zweckmäßigerweise Vorkenntnisse aus anderen technischen Unterrichtsgegenständen. Für den Entwurf von Leiterplatten ist es zweckmäßig, rechnergestützte Methoden einzusetzen. Um den Aufbau der entworfenen Schaltungen zu ermöglichen, empfiehlt sich die Absprache mit den Lehrern des Pflichtgegenstandes „Werkstättenlaboratorium''.
+Das durchschnittliche Ausmaß der Übungen beträgt im 2. Semester zwei Wochenstunden.
 
-Das durchschnittliche Ausmaß der Übungen (Entwurf und Dimensionierung, Versuchsaufbau und Erprobung bzw. Softwareentwicklung und Test, Konstruktion) beträgt im 1. und 2. Semester drei und im 3. und 4. Semester je fünf Wochenstunden.
-
-12. LABORATORIUM
+- 12. BETRIEBLICHE ORGANISATION
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll Schaltungs-, Prüf-, Meß-, Steuerungs- und Regelungsaufgaben der Praxis im Fachgebiet selbständig und sorgfältig ausführen und kritisch auswerten können. Er soll die für die jeweilige Aufgabe geeigneten Methoden und Geräte unter Beachtung der Sicherheitserfordernisse kostenbewußt auswählen können. Er soll Untersuchungsberichte zusammenstellen und auswerten und die Ergebnisse interpretieren können.
+Der Schüler soll die Aufgaben und die Struktur von Wirtschaftsbetrieben und Verwaltungsstellen im allgemeinen kennen.
 
-Er soll mikroelektronische Systeme betreiben und prüfen und die dafür erforderliche Software erstellen können.
+Der Schüler soll die Organisationsaufgaben im Betrieb selbständig und sowohl sachlich als auch menschlich richtig lösen können. Insbesondere soll er Erhebungstechniken, Schwachstellenanalysen sowie Techniken organisatorischer Beurteilung und rationaler Entscheidung kennen und anwenden können.
+
+Der Schüler soll sich, gegebenenfalls in rascher Abfolge, sowohl auf Einzelheiten als auch auf Gesamtzusammenhänge konzentrieren können. Er soll fähig und bereit sein, neue Erkenntnisse anzunehmen und in seine bisherigen Vorstellungen einzuordnen. Er soll sich in betriebliche Arbeitssituationen und deren Probleme hineindenken können.
+
+Der Schüler soll Methoden kennen, die der Realisierung der betrieblichen Zielvorstellungen, der Verbesserung der Wirtschaftlichkeit und der Humanisierung der menschlichen Arbeit dienen. Er soll die für die Zusammenarbeit im Betrieb bedeutsamen Ergebnisse der Betriebspsychologie und der Sozialpsychologie kennen. Er soll individuelle psychologische Unterschiede erkennen und berücksichtigen. Er soll Verhaltensmotive und Interessenkonflikte analysieren können und Techniken der Konfliktbewältigung handhaben können. Er soll zweckmäßige Verhaltensweisen gegenüber Kollegen, Vorgesetzten, Mitarbeitern und Kunden kennen.
+
+Der Schüler soll die Prinzipien der Betriebsdemokratie bejahen. Der Schüler soll zur Weiterbildung bereit sein; er soll seine Weiterbildung sowie die Weiterbildung von Mitarbeitern planen können. Er soll Mitarbeiter beraten und führen können.
 
 Lehrstoff:
 
-- 2. Semester (4 Wochenstunden):
+- 1. Semester (3 Wochenstunden):
 
-- 3. Semester (8 Wochenstunden):
+Elemente der Wirtschaft:
 
-- 4. Semester (8 Wochenstunden):
+Bedürfnis; Bedarf; Güter und Dienstleistungen; Markt.
 
-Übungen aus den Themenbereichen der Pflichtgegenstände „Grundlagen der Elektrotechnik'', „Energietechnik und Leistungselektronik'', „Elektronik und Digitaltechnik, „Nachrichtentechnik'', „Meß-, Steuerungs- und Regelungstechnik'', und „Technische Informatik'' wie im jeweiligen Lehrstoff dieser Pflichtgegenstände.
+Betrieb:
+
+Aufgaben und Arten; Faktoren und Funktionen des Betriebes.
+
+Rechtliche Grundlagen der betrieblichen Leistungserstellung:
+
+Kaufmann, Firma, Unternehmung, Handelsregister. Unternehmensform;
+
+Unternehmenszusammenschlüsse, Unternehmensentflechtungen;
+
+Mitarbeiter, Vollmachten.
+
+Gewerberecht (Antritt und Ausübung eines Gewerbes).
+
+- 2. Semester (3 Wochenstunden):
+
+Kaufvertrag:
+
+Inhalt; Anbahnung und Abschluß; ordnungsgemäße Erfüllung, vertragswidrige Erfüllung (Arten, Folgen); Eigentumsvorbehalt, Gewährleistung, Produkthaftung.
+
+Betriebliche Leistungserstellung:
+
+Materialwirtschaft (Beschaffung, Lagerhaltung, innerbetrieblicher
+
+Transport und Wiederverwertung, Kennzahlen,
+
+Optimierungsmöglichkeiten).
+
+Erstellung von Sach- und Dienstleistungen:
+
+Forschung und Entwicklung, Leistungs- und Produktprogramm,
+
+Verfahren, Durchführung, Qualitätskontrolle.
+
+- 3. Semester (3 Wochenstunden):
+
+Marketing und Werbung:
+
+Betriebliche Bedeutung der Marktorientierung, Organisationsformen des Marktes, Marktforschung, Produkt- und Programmpolitik, Preis- und Konditionenpolitik, Distributionspolitik.
+
+Branchenspezifische Besonderheiten der betrieblichen
+
+Leistungsbereiche:
+
+Handel, Banken, Versicherungen, Industrie, Handwerk und sonstige
+
+Dienstleistungsbetriebe.
+
+Organisationsgesamtmodelle:
+
+Einlinien-, Stablinien-, Mehrliniensystem; Matrixorganisation; Sonderformen (Ausschüsse, Teams, Projektorganisation).
+
+Organisationskreislauf:
+
+Auswahl des Organisationsproblems und Planung der Organisationsarbeit; Aufnahme des Istzustandes;
+
+Darstellungstechniken der Aufbau- und Ablauforganisation;
+
+Aufgabenanalyse; Methoden der kritischen Würdigung; Entwicklung von Sollkonzepten, Aufgabensynthese, Bewertung und Auswahl; Einführung und psychologische Vorbereitung des EDV-Einsatzes, Bewältigung von Organisationswiderständen; Erfolgskontrolle.
+
+- 4. Semester (3 Wochenstunden):
+
+Personalwirtschaft:
+
+Personalbedarfsplanung, Personalbeschaffung, Methoden der Personalauswahl, Bewerbung, Entlohnung (Arbeitsbewertungen, Gehaltsordnungen). Personalbeurteilung (Ziele und Anläße, Beurteilungsverfahren).
+
+Investition und Finanzierung:
+
+Begriff und Arten.
+
+Arbeitsstudium und -techniken:
+
+Arbeitssystem, Arbeitsablauf, Arbeitsleistung, Arbeitsteilung, Einzelarbeit, Gruppenarbeit, Einstellenarbeit, Mehrstellenarbeit, Arbeitsbewertung. Zeitanalyse, Zeitsynthese, Systeme vorbestimmter Zeiten, Zeitstudien. Harmonisierung von Arbeitsabläufen.
+
+Sozial- und Betriebspsychologie:
+
+Bedürfnisse, Motive und Motivation, Einzel- und Gruppenverhalten; Arbeitszufriedenheit, Arbeitsmoral, Betriebsklima; Formen der innerbetrieblichen Kommunikation, der Entscheidungsfindung und der Konflikthandhabung; Motivation von Gruppen, Konflikte in Organisationen.
+
+Organisationsentwicklung:
+
+Zielsetzung (Humanisierung des Arbeitsplatzes, Leistungsziele),
+
+Ansätze und Methoden.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der facheinschlägigen Praxis und der Beitrag zur systematischen Einführung in die praktischen Probleme des Fachgebietes. Dem Stand der Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von größter Wichtigkeit.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis, insbesondere im EDV-Bereich nach dem neuesten Stand, in den betriebswirtschaftlichen Themenbereichen auch der Beitrag zur Gewinnung eines Überblicks über Betriebsarten und Branchen. Beispiele für die Veränderung von Organisationsformen und Organisationsmitteln durch die elektronische Datenverarbeitung sowie komplexe nichttechnische Probleme sind besonders instruktiv.
 
-Manche Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretisch-technischen Pflichtgegenständen. Besonders wertvoll sind Übungen, die den Lehrstoff mehrerer Themenbereiche oder Unterrichtsgegenstände anwenden.
+Zweckmäßigerweise wird von Fallbeispielen (zB von Unternehmensentscheidungen) ausgegangen, aus denen allgemeine Modellvorstellungen abgeleitet werden.
 
-Die effiziente Arbeit in der Gruppe, die sorgfältige Behandlung der Geräte und die Einhaltung der Sicherheitsvorschriften werden zweckmäßigerweise durch einführende Hinweise und durch lenkendes Eingreifen gewährleistet.
+Exkursionen und Lehrausgänge vertiefen das Verständnis für praktische Organisationsprobleme.
 
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolles und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
-
-- 13. WERKSTÄTTENLABORATORIUM
+- 13. BETRIEBS- UND FÜHRUNGSPRAXIS
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die häufigsten in der Praxis des Fachgebietes anfallenden Meß- und Prüfaufgaben sowie Sonderprobleme der Fertigung lösen und dokumentieren können.
+Der Schüler soll häufige Probleme der Betriebsführung bewältigen können. Er soll seine Leistung und ihm vertraute Leistungen anderer sicher beurteilen können.
+
+Der Schüler soll Verhaltensmotive und Interessenkonflikte analysieren können und Techniken der Konflikthandhabung beherrschen. Er soll zweckmäßige Verhaltensweisen gegenüber Kollegen, Vorgesetzten, Mitarbeitern und Kunden anwenden. Er soll Vertrauen erwecken können.
 
 Lehrstoff:
 
-- 2. Semester (4 Wochenstunden):
+- 3. Semester (2 Wochenstunden):
 
-Stoffgebiet Analogtechnik:
+Träger der Organisationstätigkeit:
 
-Aufbau, Inbetriebnahme, Reparatur und Prüfen von analogen
+Berufsbild des Organisators, Organisationsberatung.
 
-Baugruppen.
+Führung in Organisationen:
 
-Stoffgebiet Digitaltechnik:
+Begriff, Kriterien und Förderung des Führungserfolges;
 
-Aufbau, Inbetriebnahme, Reparatur und Prüfen von digitalen
+Führungsformen und -stile, Führungstechniken.
 
-Baugruppen nach vorgegebenen Arbeitsplänen.
+Sozialpsychologische Probleme:
 
-Stoffgebiet Steuerungs- und Regelungstechnik:
+Personalauswahl und Bewerberverhalten, Erprobung verschiedener
 
-Aufbau, Inbetriebnahme und Prüfung von steuerungs- und regelungstechnischen Systemen. Erstellen einfacher Programme.
+Formen der Zusammenarbeit.
+
+Management-Fallbeispiele:
+
+Strukturen häufiger Betriebsformen (Schwächen, Erfordernisse); Reorganisation von Abteilungen und Funktionszuweisungen (Kritik, Alternativversuche, Wirtschaftlichkeitsvergleiche, Automatisierungsmöglichkeiten, Personalpolitik).
+
+- 4. Semester (2 Wochenstunden):
+
+Beurteilung menschlicher Leistung:
+
+Selbstbeurteilung und Fremdbeurteilung (Eigenschaften und Verhaltensweisen).
+
+Verhandlungstechnik:
+
+Rhetorik, Gestaltung von Arbeitsanweisungen, Simulation von
+
+Verhandlungssituationen.
+
+Komplexe Entscheidungen:
+
+Bereichsübergreifende Probleme. Fallbeispiele bzw. Planspiele. Optimierung bei zahlenmäßig erfaßbaren und nicht erfaßbaren Einflußgrößen.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der betrieblichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Werkstätte'' beziehungsweise in der Berufsausbildung erworbenen Kenntnisse und Fertigkeiten auf.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Problemstellung in der betrieblichen Praxis und der fachübergreifende Charakter der Problemstellung.
 
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+Der Situation der Praxis entsprechend, wird jede Aufgabe von einem einzelnen Schüler oder von einer Kleingruppe gelöst, wobei der Schulung der Selbständigkeit, der Selbstsicherheit und des Verantwortungsbewußtseins an Aufgaben zunehmender Komplexität besondere Bedeutung zukommt.
 
-14. WERKSTÄTTE
+Als besonders motivierend und praxisnahe erweist sich die Bearbeitung von Problemen, die auf Außenkontakte (Exkursionen und Lehrausgänge in anderen Unterrichtsgegenständen, Vorträge schulfremder Personen, Pflichtpraktikum) zurückgehen. In diesem Zusammenhang können auch Aufgaben, die Kontakte mit Wirtschaft und Verwaltung erfordern, als Hausübungen an Schülergruppen vergeben werden.
+
+- 14. COMPUTERUNTERSTÜTZTE TEXTVERARBEITUNG
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll im Fachgebiet verwendete Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instand halten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen.
+Der Schüler soll Texte im Zehnfingersystem unter Verwendung einer computerunterstützten Textverarbeitung schreiben können. Er soll Datenerfassungsgeräte der Textverarbeitung pflegen können. Er soll Texte aus dem Geschäfts-, Behörden- und Privatbereich unter praxisgerechter Anwendung der computerunterstützten Textverarbeitung sicher und einwandfrei gestalten können.
 
-Der Schüler soll facheinschlägige praktische Tätigkeiten ausführen können.
-
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Der Schüler soll ergonomische Aspekte von Bildschirmarbeitsplätzen erkennen. Er soll Aufgaben der Gestaltung von Bildschirmarbeitsplätzen selbständig lösen können.
 
 Lehrstoff:
 
-- 1. Semester (8 Wochenstunden):
+- 1. Semester (2 Wochenstunden):
 
-Grundausbildung:
+Textverarbeitung:
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Messen, Anreißen, Körnen, Feilen, Meißeln, Sägen, Schneiden, Bohren, Senken, Reiben, Passen, Schleifen, Schärfen, Gewindeschneiden von Hand, Stempeln.
+Computerunterstütztes Anlegen, Bearbeiten, Speichern und Ausdrucken von Schriftstücken nach handschriftlichen, maschinschriftlichen und kurzschriftlichen Unterlagen sowie nach Diktat und von Datenträgern.
 
-Mechanische Werkstätte:
+- 2. Semester (2 Wochenstunden):
 
-Drehen (einschließlich Gewindeschneiden) und Fräsen verschiedener
+Erstellen von Serien- und Standardbriefen; Bausteinkorrespondenz. Ergonomie am Bildschirmarbeitsplatz.
 
-Werkstoffe.
+Normen und Usancen:
 
-Elektromechanische Werkstätte:
-
-Blecharbeiten, Stanzen; fachbezogene Arbeiten an Werkzeugmaschinen.
-
-Elektroinstallation:
-
-Zurichten und Verlegen von blanken und isolierten Leitungen, Herstellen von Verbindungen. Installationsschaltungen. Montage, Inbetriebnahme und Reparatur von Verteil-, Sicherungs- und Schalteinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen.
-
-Fernmeldetechnik:
-
-Aufbauen und Überprüfen von Baugruppen und Geräten der Vermittlungs- und Kommunikationstechnik.
-
-Elektronik:
-
-Aufbau, Inbetriebnahme, Prüfen und Warten elektronischer Geräte und Systeme. Anschluß- und Verbindungstechnik.
+Wesen und Art der Formatanordnung und der formalen Gliederung; äußere Form kaufmännischer Schriftstücke; genormte und ungenormte Geschäftsbriefe; Ausführung von Schriftstücken nach Konzepten und ungegliederten Vorlagen.
 
 Didaktische Grundsätze:
 
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinenschutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen.
-
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis nach dem modernsten Stand. Der selbständigen Gestaltung und der korrekten Ausführung von Schriftstücken und Formularen, die die Zusammenarbeit mit dem Lehrer des Pflichtgegenstandes „Betriebliche Organisation'' erfordern, kommt besondere Bedeutung zu. Die Anforderungen der Praxis an das Arbeitstempo sind nur erfüllbar, wenn für numerische Eingaben die ausgelagerte Zehner-Tastatur verwendet wird. Durch Fühlungnahme mit den Klassenlehrern kann die Anwendung der Fertigkeiten auch in anderen Unterrichtsgegenständen gefördert werden. Das durchschnittliche Ausmaß der Übungen beträgt eine Wochenstunde.
 
 15. PFLICHTPRAKTIKUM
 
@@ -850,12 +902,10 @@ C. FÖRDERUNTERRICHT
 
 Siehe Anlage 3.
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
-*1) Mit Übungen.
+*1) mit Übungen
 
-*2) Mit Konstruktionsübungen
+*2) Als Kurs für ein oder mehrere Semester, gemeinsam durch einen Teil des Semesters. Der Förderunterricht kann bei Bedarf je Semester insgesamt für jeweils 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
-*3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
-
-*4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
+*3) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
