@@ -364,13 +364,29 @@ r) tragbare Funksende-, Funkempfangsanlagen
 
 und Atemgeräte .............................. 1 000
 
-s) Rettungsgeräte ............................... 3 000
+s) Rettungsgeräte .............................. 3 000
 
 t) Fesselballone über 20 kg, Flugmodelle über
 
 20 kg und Drachen über 7,5 kg................ 2 000
 
 u) Ausrüstung .................................. 3 000
+
+v) Luftfahrzeuge, welche vom Antragsteller in
+
+Eigenbau (Amateurbau) hergestellt wurden
+
+(inklusive der Gebühren gemäß den TP 48
+
+bis 51) ..................................... 12 000
+
+w) Luftfahrzeuge, welche vom Antragsteller
+
+konstruiert und in Eigenbau hergestellt
+
+wurden (inklusive der Gebühren gemäß den
+
+TP 48 bis 51) ............................... 24 000
 
 29. Erstzulassung, beinhaltend die Stückprüfung
 
