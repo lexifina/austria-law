@@ -56,7 +56,7 @@ darunter:
 
     - ee) Dotierung der Pensionsrückstellung
 
-    - ff) Dotierung der Abfertigungsrückstellung
+    - ff) Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen
 
   - b) sonstige Verwaltungsaufwendungen (Sachaufwand)
 
