@@ -10,19 +10,19 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 
   - a) Zinsswaps (mit einer einzigen Währung);
 
-  - b) Floating/floating Zinsswaps („Basis Swaps'');
+  - b) Floating/floating Zinsswaps („Basis Swaps”);
 
   - c) Zinstermingeschäfte (forward rate agreements), einschließlich Käufe von Termineinlagen auf Termin;
 
   - d) Zinsterminkontrakte und zinsbezogene Index-Kontrakte;
 
-  - e) gekaufte Zinssatzoptionen;
+  - e) gekaufte Optionen auf zinsbezogene Instrumente;
 
   - f) andere vergleichbare Verträge.
 
 - 2. Wechselkurs- und Goldverträge
 
-  - a) Währungs- und Zinsswaps mit mehreren Währungen („Cross Currency Zinsswaps'');
+  - a) Währungs- und Zinsswaps mit mehreren Währungen („Cross Currency Zinsswaps”);
 
   - b) Devisentermingeschäfte;
 
