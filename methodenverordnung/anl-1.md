@@ -352,10 +352,8 @@ Methoden:
 
 Die Toleranzgrenze beträgt 5,0 mg Sorbinsäure pro Liter Wein.
 
-- 26. DIETHYLENGLYCOL (Verfälschungsmittel):
+- 26. DIETHYLENGLYKOL (Verfälschungsmittel):
 
 Methode:
 
-Die Bestimmung des Diethylenglycols (DEG) in Wein wird gaschromatographisch (GC) vorgenommen, wobei die Absicherung von DEG-positiven Befunden massenspektrometrisch (MS) zu erfolgen hat. Dabei muß eine Bestimmungsgrenze von 5 mg DEG je Liter garantiert und ausgewiesen werden.
-
-Die Toleranzgrenze beträgt 5,0 mg DEG pro Liter Wein.
+Die Bestimmung des Diethylenglykols (DEG) in Wein wird gaschromatographisch (GC) vorgenommen, wobei die Absicherung von DEG-positiven Befunden massenspektrometrisch (MS) zu erfolgen hat. Werte unter 2 mg pro Liter Wein dürfen nicht auf das Vorhandensein von zugesetztem DEG zurückgeführt werden.
