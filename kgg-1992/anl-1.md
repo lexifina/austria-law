@@ -174,7 +174,15 @@ Nr. 75/1997 in der geltenden Fassung zur Erteilung
 
 ermächtigt sind ......................................... 75 Euro
 
-(4) Gebührenfrei ist der Antrag auf und die Erteilung
+(4) Ausfolgung eines durch eine Behörde mit Sitz im Inland
+
+erteilten Aufenthaltstitels
+
+1. befristeter Aufenthaltstitel ........................ 75 Euro
+
+2. unbefristeter Aufenthaltstitel ...................... 130 Euro
+
+(5) Gebührenfrei ist der Antrag auf und die Erteilung
 
 eines Aufenthaltstitels für Lehrer, Vortragende und
 
