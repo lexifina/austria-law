@@ -24,4 +24,6 @@ MULTILATERALE ENTWICKLUNGSBANKEN
 
 - 9. Europäische Bank für Wiederaufbau und Entwicklung;
 
-- 10. der Europäische Investitionsfonds.
+- 10. der Europäische Investitionsfonds;
+
+- 11. Interamerikanische Investitionsgesellschaft.
