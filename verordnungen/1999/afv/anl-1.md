@@ -1,14 +1,14 @@
 Anlage 1
 
-(Anm.: Anlage (Formular) nicht direkt darstellbar!)
-
 REPUBLIK ÖSTERREICH
+
+Fernmeldebehörde I. Istanz
 
 Republic of Austria
 
-Republique d'Autriche
+Republique d`Autriche
 
-(Anm: Bundeswappen nicht darstellbar!)
+(Anm.: Wappen nicht darstellbar)
 
 AMATEURFUNKBEWILLIGUNG
 
@@ -20,95 +20,57 @@ Fernmeldebüro für
 
 Telecommunication Office for:
 
-.................................
+................................
 
-GZ .............
+GZ ...............
 
 Gültigkeitsdauer/Validity/Duree de la validite:
 
 unbefristet/indefinite/indeterminee
 
-Dem Inhaber wird gemäß § 68
+Dem Inhaber wird gemäß § 74 Telekommunikationsgesetz, BGBl. I Nr. 70/2003, und §§ 3 und 4 Amateurfunkgesetz, BGBl. I Nr. 25/1998, die Bewilligung erteilt, nach den Bestimmungen des Amateurfunkgesetzes und der darauf ergangenen Verordnungen Amateurfunkstellen zu errichten und zu betreiben.
 
-Telekommunikationsgesetz, BGBl. I Nr. 100/1997,
-
-und §§ 3 und 4 Amateurfunkgesetz, BGBl. I Nr.
-
-25/1999, die Bewilligung erteilt, nach den
-
-Bestimmungen des Amateurfunkgesetzes und der
-
-darauf ergangenen Verordnungen
-
-Amateurfunkstellen zu errichten und zu
-
-betreiben.
-
-Für diese Bewilligung ist gemäß § 8
-
-Amateurfunkgesetz, BGBl. I Nr. 25/1999, in
-
-Verbindung mit der Amateurfunkgebührenverordnung,
-
-BGBl. II Nr. 125/1999, in der jeweils geltenden
-
-Fassung eine monatliche Gebühr zu entrichten.
+Für diese Bewilligung ist gemäß § 8 Amateurfunkgesetz, BGBl. I Nr. 25/1998, in Verbindung mit der Amateurfunkgebührenverordnung, BGBl. I Nr. 125/1999, in der jeweils geltenden Fassung, eine monatliche Gebühr zu entrichten.
 
 Für den Leiter:
 
-FdRdA:
+.............., am
 
 Inhaber/Holder/Titulaire
 
 ------------------------
 
-Familienname: .....................................
+Familienname/Surname/Nom de famille: .....................
 
-Surname/Nom de famille
+Vorname/First name/Prenom: ...............................
 
-Vorname: ..........................................
+Geburtsdatum/Date of birth/Date de naissance: ... ........
 
-First name/Prenom
+Anschrift/Address/adresse:
 
-Geburtsdatum: .....................................
+...................................................................
 
-Date of birth/Date de naissance
+Bewilligungsdaten/Licence data/Indications de licence
 
-Anschrift/Address/Adresse:
+-----------------------------------------------------
 
-...................................................
+Bewilligungsklasse/Class of Licence/Classe de licence ....
 
-Bewilligungsdaten
+Leistungsstufe/Power Class/Etage de puissance: ...........
 
------------------
+Rufzeichen/Call Sign/Indicatif d`appel: ..................
 
-Licence data/Indications de licence
+Nur für Österreich/only for Austria/Seulement pour l`Autriche
 
-Bewilligungsklasse/Class of Licence/Classe de
+Standort(e) der festen Amateurfunkstelle:
 
-licence: ..........................................
+1 ...........................................
 
-CEPT-Klasse/CEPT-Class/Classe de la CEPT: .........
+2 ...........................................
 
-(CEPT Empfehlung T/R61-01)
+3 ...........................................
 
-Leistungsstufe/Power Class/Etage de puissance: ....
-
-Rufzeichen/Call Sign/Indicatif d'appel: ...........
-
-Nur für Österreich/Only for Austria/Seulement pour
-
-l'Autriche Standort(e) der festen
-
-Amateurfunkstelle:
-
-1. ................................................
-
-2. ................................................
-
-3. ................................................
-
-4. ................................................
+4. ...........................................
 
 Beweglicher Betrieb ist im gesamten Bundesgebiet zulässig.
 
@@ -116,6 +78,8 @@ Beweglicher Betrieb ist im gesamten Bundesgebiet zulässig.
 
 ---------------------------
 
-Der Inhaber ist ferner berechtigt, eine Amateurfunkstelle nach den Bestimmungen der CEPT-Empfehlung T/R61-01 in den Staaten zu betreiben, in denen diese angewendet wird. This radio amateur's licence is in accordance with the CEPT Recommendation T/R61-01.
+Diese Bewilligung stellt eine CEPT-Lizenz im Sinn der CEPT-Empfehlung T/R 61-01 dar. Der Inhaber ist berechtigt, eine Amateurfunkstelle nach den Bestimmungen dieser Empfehlung in den Staaten zu betreiben in denen diese angewendet wird.
 
-Cette licence de radioamateur correspond a la Recommandation T/R61-01 de la CEPT.
+This licence is a radio amateur`s licence issued in accordance with the CEPT Recommendation T/R 61-01.
+
+Cette est une licence de radioamateur correspondante a la Recommandation T/R 61-01 de la CEPT.

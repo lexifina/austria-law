@@ -12,65 +12,49 @@ klasse stufe Einschränkungen
 
 A1A, A1B, max.
 
-ERP 1W
+ERP 1 W
 
-1 810-1 830 kHz S 1 A nur Sendearten
-
-A1A, A1B
-
-1 830-1 840 kHz S 1 A, B nur Sendearten
+1810-1830 kHz S 1 A nur Sendearten
 
 A1A, A1B
 
-1 840-1 850 kHz S 1 A, B nur Sendearten
+1830-1840 kHz S 1 A, B nur Sendearten
+
+A1A, A1B
+
+1840-1850 kHz S 1 A, B nur Sendearten
 
 A1A, A1B, J3E
 
-1 850-1 950 kHz S 1 A nur Sendearten
+1850-1950 kHz S 1 A nur Sendearten
 
 A1A, A1B, J3E
 
-3 500-3 800 kHz P 1 A, B,
+3500-3800 kHz P 1 A,B,C,D
 
-C, D
+7000-7100 kHz Pex 1 A,B,C,D SAT
 
-7 000-7 100 kHz Pex 1 A, B,
+10100-10150 kHz S 1 A,B
 
-C, D SAT
+14000-14350 kHz Pex 1 A,B,C,D SAT: 14000-
 
-10 100-10 150 kHz S 1 A, B
+14250 kHz
 
-14 000-14 350 kHz Pex 1 A, B,
+18068-18168 kHz Pex 1 A,B,C,D SAT
 
-C, D SAT: 14 000-
+21000-21450 kHz Pex 1 A,B,C,D SAT
 
-14 250 kHz
+24890-24990 kHz Pex 1 A,B,C,D SAT
 
-18 068-18 168 kHz Pex 1 A, B,
+28000-29700 kHz Pex 1 A,B,C,D SAT
 
-C, D SAT
+50-52 MHz S 1 siehe Fuß- siehe
 
-21 000-21 450 kHz Pex 1 A, B,
+note *1) Fußnote *1)
 
-C, D SAT
+144-146 MHz Pex 1 A,B,C,D SAT
 
-24 890-24 990 kHz Pex 1 A, B,
-
-C, D SAT
-
-28 000-29 700 kHz Pex 1 A, B,
-
-C, D SAT
-
-50-52 MHz S 1, 2 siehe
-
-Fußnote 1) siehe Fußnote 1)
-
-144-146 MHz Pex 1, 2 A, B,
-
-C, D SAT
-
-430-439,1 MHz P 1, 2 A, B ISM-Bereich
+430-439,1 MHz P 1 A,B ISM-Bereich
 
 433,05-
 
@@ -82,29 +66,33 @@ C, D SAT
 
 Einschränkungen
 
-siehe Fußnote 2)
+siehe
 
-439,1-440 MHz S 1, 2, 3 nur
+Fußnote *2)
+
+439,1-440 MHz S 1,3 nur
 
 Empfangsbetrieb
 
-1,240-1,300 GHz S 1, 2 A, B SAT: 1,260-
+1,240-1,300 GHz S 1 A,B SAT: 1,260-
 
 1,270 GHz
 
 (Erde-Weltraum)
 
-2,304-2,310 GHz S 1, 2 A
+2,304-2,310 GHz S 1 A
 
-2,320-2,322 GHz S 1, 2 A
+2,320-2,322 GHz S 1 A
 
-2,400-2,450 GHz S 1, 2 A ISM-Bereich
+2,400-2,450 GHz S 1 A ISM-Bereich
 
 SAT
 
-5,650-5,850 GHz S 1, 2 A ISM-Bereich
+5,650-5,850 GHz S 1 A ISM-Bereich
 
-5,725-5,875 GHz;
+5,725-
+
+5,875 GHz;
 
 SAT: 5,650-
 
@@ -118,41 +106,59 @@ SAT: 5,830-
 
 (Weltraum-Erde)
 
-10,368-10,370 GHz S 1, 2 A max. EIRP 40 dBW
+10,368-
 
-10,400-10,500 GHz S 1, 2 A SAT: 10,450-
+10,370 GHz S 1 A max. EIRP
+
+40 dBW
+
+10,400-
+
+10,500 GHz S 1 A SAT: 10,450-
 
 10,500 GHz
 
-24,000-24,050 GHz P 1, 2 A ISM-Bereich
+24,000-
+
+24,050 GHz P 1 A ISM-Bereich
 
 SAT
 
-24,050-24,250 GHz S 1, 2 A ISM-Bereich
+24,050-
 
-47,000-47,200 GHz Pex 1, 2 A SAT
+24,250 GHz S 1 A ISM-Bereich
 
-76,000-77,500 GHz S 1, 2 A SAT
+47,000-
 
-77,500-78,000 GHz P 1, 2 A SAT
+47,200 GHz Pex 1 A SAT
 
-78,000-81,000 GHz S 1, 2 A SAT
+76,000-
+
+77,500 GHz S 1 A SAT
+
+77,500-
+
+78,000 GHz P 1 A SAT
+
+78,000-
+
+81,000 GHz S 1 A SAT
 
 122,250-
 
-123,000 GHz S 1, 2 A
+123,00 GHz S 1 A
 
 134,000-
 
-136,000 GHz P 1, 2 A SAT
+136,000 GHz P 1 A SAT
 
 136,000-
 
-141,000 GHz S 1, 2 A SAT
+141,000 GHz S 1 A SAT
 
 241,000-
 
-248,000 GHz S 1, 2 A ISM-Bereich
+248,000 GHz S 1 A ISM-Bereich
 
 244-246 GHz;
 
@@ -160,11 +166,11 @@ SAT
 
 248,000-
 
-250,000 GHz Pex 1, 2 A SAT
+250,000 GHz P 1 A SAT
 
 - - Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
 
-- - Fußnote 1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
+- - Fußnote *1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
 
 Einsatzgebiet:
 
@@ -176,9 +182,7 @@ Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niede
 
 Zulässige technische Merkmale:
 
-Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive
-
-Packet Radio)
+Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive Packet Radio)
 
 Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt
 
@@ -188,6 +192,8 @@ horizontal polarisiert;
 
 Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
 
-Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme sind der örtlich zuständigen Funküberwachung anzuzeigen. Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der störenden Amateurfunkstelle veranlassen zu können.
+Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme sind der örtlich zuständigen Funküberwachung anzuzeigen.
 
-- - Fußnote 2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
+Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der störenden Amateurfunkstelle veranlassen zu können.
+
+- - Fußnote *2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
