@@ -360,6 +360,12 @@ Einziehen und Anknüpfen, Bedienen der genannten Maschinen;
 
 Einlegen der Kette und/oder Mustertrommel, Einziehen und Anknüpfen an den Strickmaschinen, Bedienen der genannten Maschinen sowie der Relaxier-Anlagen.
 
+  - c) Stoffen für Autoinnenausstattungen auf Henkelplüschstrickmaschinen sowie die unmittelbar damit im Zusammenhang stehende Ausrüstung und Veredelung der Stoffe, insbesondere Scheren, Waschen, Fixieren und Beschichten;
+
+  - d) gewirkten Einlagestoffen auf Wirk- und Raschelmaschinen;
+
+  - e) durchwirkten Vliesen auf Vliesraschelmaschinen.
+
 - 6. Textilveredlung
 
   - a) Unbedingt notwendige Arbeiten an jenen Feiertagen, die auf einen Dienstag, Mittwoch oder Donnerstag fallen;
@@ -634,9 +640,7 @@ Einstoßen der Essigmaische in die Essigbildner, Überwachung des Gärprozesses 
 
 Transport der Flaschen zur Quelle (Brunnen), Füllen und Verschließen, Transport zum Lager. 15. Mai bis 31. August.
 
-- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 39 GewO 1973 und Speiseeiserzeuger
-
-Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) unbedingt erforderlich sind.
+- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 60 GewO 1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
 
 - 28. Bandtabak
 
@@ -1204,11 +1208,9 @@ Alle Tätigkeiten, die zur Aufrechterhaltung der Funktion des Betriebes und zur 
 
   - d) Theaterkartenbüro:
 
-an Samstagen bis 18 Uhr,
+an Samstagen bis 19.00 Uhr,
 
-an Sonn- und Feiertagen von 10 bis 18 Uhr
-
-Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden unbedingt erforderlich sind.
+an Sonn- und Feiertagen von 10.00 Uhr bis 19.00 Uhr Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden unbedingt erforderlich sind.
 
 - 2. Film
 
