@@ -72,7 +72,15 @@ Die Unterscheidungsbuchstaben für die verschiedenen Staaten und Gebiete sind fo
 
 | Großbritannien und Nordirland | G B |
 
+| Aden | ADN |
+
 | – Insel Aurigny | G B A |
+
+| Britisch Honduras | BH |
+
+| Britisch-Nordborneo | SNB |
+
+| Britisch-Somaliland (Protektorat) | SP |
 
 | – Gibraltar | G B Z |
 
@@ -83,6 +91,14 @@ Die Unterscheidungsbuchstaben für die verschiedenen Staaten und Gebiete sind fo
 | – Malta | G B Y |
 
 | – Man | G B M |
+
+| Die Insel Mauritius | MS |
+
+| Neufundland | NF |
+
+| Die Seychellen Inseln | SY |
+
+| Die Inseln Trinidad und Tobago | TD |
 
 | Guatemala | G |
 
