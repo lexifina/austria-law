@@ -1,329 +1,281 @@
-Anlage
+Anlage 1
 
------------
+--------------------
 
-zu § 30 PKG
+zu Artikel I, § 30
 
-Formblatt A - Vermögensaufstellung einer Veranlagungs- und
+Formblatt A - Bilanz der Pensionskasse
 
-Risikogemeinschaft einer Pensionskasse
+AKTIVA
 
-Aktiva:
+A. Anlagevermögen *1)
 
-Stand Abschluß- Stand Abschluß-
+I. Immaterielle Vermögensgegenstände
 
-stichtag des stichtag des
+II. Sachanlagen
 
-Berichtsjahres Vorjahres
+III. Finanzanlagen
 
-I. Bargeld und Guthaben auf
+B. Umlaufvermögen *1)
 
-Schilling lautend
+I. Vorräte
 
-1. Bargeld ...........................
+II. Forderungen
 
-2. Sichteinlagen .....................
+III. Wertpapiere und Anteile
 
-3. Termineinlagen ....................
+IV. Kassenbestand, Schecks, Guthaben bei Banken
 
-4. Spareinlagen ......................
+C. Rechnungsabgrenzungsposten
 
-II. Bargeld und Guthaben auf
+D. Aktiva der Veranlagungs- und Risikogemeinschaften
 
-ausländische Währungen lautend
+I. Bargeld und Guthaben auf Schilling lautend
 
-(getrennt nach Währungen)
+II. Bargeld und Guthaben auf ausländische Währungen lautend
 
-1. Bargeld ...........................
+III. Darlehen auf Schilling lautend
 
-2. Sichteinlagen .....................
+IV. Darlehen auf ausländische Währungen lautend
 
-3. Termineinlagen ....................
+V. Schuldverschreibungen auf Schilling lautend
 
-4. Spareinlagen ......................
+VI. Schuldverschreibungen auf ausländische Währungen lautend
 
-III. Schuldverschreibungen und
+VII. Sonstige Wertpapiere auf Schilling lautend
 
-Darlehen auf Schilling lautend
+VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
 
-1. Schuldverschreibungen .............
+IX. Grundstücke und Gebäude im Inland
 
-2. Darlehen des Bundes und der Länder
+X. Grundstücke und Gebäude im Ausland
 
-sowie Darlehen mit Bundes- oder
+XI. Forderungen
 
-Landeshaftung .....................
+XII. Aktive Rechnungsabgrenzungsposten
 
-3. Pfandbriefe .......................
+XIII. Sonstige Aktiva
 
-4. Kommunalschuldverschreibungen .....
+PASSIVA
 
-5. Fundierte Bankschuldverschreibungen
+A. Eigenkapital
 
-6. Hypothekarkredite .................
+I. Grundkapital
 
-IV. Schuldverschreibungen auf
+II. Kapitalrücklagen *1)
 
-ausländische Währungen lautend
+III. Gewinnrücklagen *1)
 
-(getrennt nach Währungen)
+IV. Bilanzgewinn/Bilanzverlust
 
-V. Sonstige Wertpapiere auf
+B. Unversteuerte Rücklagen *1)
 
-Schilling lautend
+C. Rückstellungen
 
-1. Aktien ............................
+I. Geschäftsplanmäßige Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten
 
-2. Partizipationskapital .............
+II. Andere Rückstellungen *1)
 
-3. Ergänzungskapital .................
+D. Verbindlichkeiten *1)
 
-4. Genußrechte .......................
+E. Rechnungsabgrenzungsposten
 
-5. Optionsrechte .....................
-
-6. Wandelschuldverschreibungen .......
-
-7. Genußscheine ......................
-
-VI. Sonstige Wertpapiere auf
-
-ausländische Währungen lautend
-
-(getrennt nach Währungen)
-
-1. Aktien ............................
-
-2. Partizipationskapital .............
-
-3. Ergänzungskapital .................
-
-4. Genußrechte .......................
-
-5. Optionsrechte .....................
-
-6. Wandelschuldverschreibungen .......
-
-7. Genußscheine ......................
-
-VII. Grundstücke und Gebäude im Inland
-
-VIII. Grundstücke und Gebäude im Ausland
-
-IX. Darlehen an Arbeitgeber
-
-X. Investmentzertifikate auf
-
-Schilling lautend
-
-XI. Investmentzertifikate auf
-
-ausländische Währungen lautend
-
-(getrennt nach Währungen)
-
-XII. Veranlagungen gemäß § 25 Abs. 4
-
-auf Schilling lautend
-
-XIII. Veranlagungen gemäß § 25 Abs. 4
-
-auf ausländische Währungen lautend
-
-(getrennt nach Währungen)
-
-XIV. Forderungen auf ausstehende Beiträge
-
-1. laufende Beiträge .................
-
-2. Beiträge aus einer Übertragung
-
-gemäß § 48 ........................
-
-XV. Sonstige Aktiva
-
-Passiva:
-
-Stand Abschluß- Stand Abschluß-
-
-stichtag des stichtag des
-
-Berichtsjahres Vorjahres
+F. Passiva der Veranlagungs- und Risikogemeinschaften
 
 I. Deckungsrückstellung
-
-1. für Anwartschaften
-
-a) Arbeitgeberanteil ......
-
-b) Arbeitnehmeranteil .....
-
-2. für laufende Leistungen
-
-a) Arbeitgeberanteil ......
-
-b) Arbeitnehmeranteil .....
 
 II. Schwankungsrückstellung
 
 III. Verbindlichkeiten
 
-1. Verbindlichkeiten aus dem
-
-Ankauf von Vermögenswerten
-
-2. Sonstige ..................
-
 IV. Passive Rechnungsabgrenzungsposten
 
 V. Sonstige Passiva
 
-Formblatt B - Ertragsrechnung einer Veranlagungs- und
+Formblatt B - Gewinn- und Verlustrechnung der Pensionskasse
 
-Risikogemeinschaft
+I. Ergebnis der Veranlagungs- und Risikogemeinschaft
 
-Dividenden
+- 1. Veranlagungsergebnis +-............
 
-Beteiligungserträge
+- 2. Beiträge + ............
 
-Zinserträge
+3. Leistungen - ............
 
-Aufwertungserträge Veranlagung
+4. Veränderung der
 
-Mieterträge (nach Abzug von Aufwendungen)
+Deckungsrückstellung +-............
 
-Sonstige Veranlagungserträge
+5. Veränderung der
 
-----------------------------------------------------------------
+Schwankungsrückstellung +-............
 
-Summe Veranlagungserträge
+6. Sonstige Aufwendungen
 
-----------------------------------------------------------------
+und Erträge +- -----------
 
-----------------------------------------------------------------
+7. Verbleibendes Ergebnis 0
 
-- Zinsaufwand
+--------------
 
-- Kosten der Veranlagung (Depotgebühren usw.)
+II. Erträge und Aufwendungen
 
-- Abwertungserfordernisse Veranlagung
+der Pensionskasse
 
-- Sonstige Veranlagungsaufwendungen
+1. Vergütung zur Deckung der
 
-----------------------------------------------------------------
+Betriebsaufwendungen + ............
 
-Veranlagungsüberschuß I
+2. Betriebsaufwendungen
 
-----------------------------------------------------------------
+a) Personalaufwand
 
-----------------------------------------------------------------
+- Löhne - ............
 
--/+ Dotierung/Auflösung der Schwankungsrückstellung für
+- Gehälter - ............
 
-Über-/Unterschreitung des rechnungsmäßigen
+- Aufwendungen für
 
-Veranlagungsüberschusses
+Abfertigungen - ............
 
-----------------------------------------------------------------
+- Aufwendungen für
 
-Veranlagungsüberschuß II
+Altersversorgung - ............
 
-----------------------------------------------------------------
+- Aufwendungen für
 
-----------------------------------------------------------------
+gesetzlich
 
--/+ Dotierung/Auflösung der Schwankungsrückstellung für
+vorgeschriebene
 
-versicherungsmathematische Gewinne/Verluste
+Sozialabgaben sowie
 
-----------------------------------------------------------------
+vom Entgelt abhängige
 
-Veranlagungsüberschuß III
+Abgaben und
 
-----------------------------------------------------------------
+Pflichtbeiträge - ............
 
-----------------------------------------------------------------
+- sonstige
 
-- - Verwaltungskosten
+Sozialaufwendungen - ------------
 
-- - Versicherungsprämien
+- ............
 
-+ Leistungen des Versicherers
+b) Abschreibungen auf das
 
-+ Beitragszahlungen
+Anlagevermögen - ............
 
-- - Leistungen
+c) sonstige Betriebs-
 
-* Alterspensionen
+Verwaltungs- und
 
-* Hinterbliebenenpensionen
+Vertriebsaufwendungen - ------------ - ............
 
-* Invaliditätspensionen
+3. Veränderung der
 
-* Unverfallbarkeitsleistungen und Abfindungen
+geschäftsplanmäßigen
 
-+ Auflösung der Deckungsrückstellung
+Verwaltungskostenrückstellung +- ...........
 
-* Alterspensionen
+4. Finanzerträge
 
-* Hinterbliebenenpensionen
+a) Erträge aus Beteiligungen + ............
 
-* Invaliditätspensionen
+b) Zinsenerträge und sonstige
 
-* Unverfallbarkeitsleistungen und Abfindungen
+laufende Erträge aus der
 
-- - Zuführungen zur Deckungsrückstellung (nur bei Leistungsprimat) * Arbeitgeberanteil
+Veranlagung der Eigenmittel
 
-* Arbeitnehmeranteil
+und der nicht zu
 
--/+ Sonstige Aufwendungen/Erträge
+Veranlagungs- und
 
-----------------------------------------------------------------
+Risikogemeinschaften
 
-Überschuß (= Zuführung zur Deckungsrückstellung bei
+zugeordneten Fremdmittel + ............
 
-Beitragsprimat)
+c) Erträge aus dem Abgang von
 
-----------------------------------------------------------------
+und der Zuschreibung zu
 
-----------------------------------------------------------------
+Finanzanlagen, die nicht
 
-Formblatt C - Rechenschaftsbericht gemäß § 30
+den Veranlagungs- und
 
-I. Erläuterungen zur Vermögensaufstellung der Veranlagungs- und Risikogemeinschaft nach Formblatt A
+Risikogemeinschaften
 
-II. Erläuterungen zur Ertragsrechnung der Veranlagungs- und Risikogemeinschaft nach Formblatt B
+zugeordnet sind + ------------ + ............
 
-III. Erläuterungen zur Schwankungsrückstellung
+5. Finanzaufwendungen
 
-- 1. Höhe des Sollwertes der Schwankungsrückstellung (als Vomhundertsatz und betragsmäßig)
+a) Aufwendungen aus
 
-- 2. Ausmaß der Schwankungsrückstellung
+Beteiligungen - ............
 
-- 3. Zuführung zur und Auflösung der Schwankungsrückstellung
+b) Abschreibungen auf
 
-- 4. Auswirkungen der versicherungstechnischen Gewinne und Verluste auf die Schwankungsrückstellung
+sonstige Finanzanlagen,
 
-IV. Erläuterungen zur Bewertung
+die nicht den Veranlagungs-
 
-- 1. Allgemeines
+und Risikogemeinschaften
 
-- 2. Berücksichtigung erkennbarer Risiken und drohender Verluste sowie Vornahme notwendiger Wertberichtigungen (§ 23 Abs. 2)
+zugeordnet sind - ............
 
-V. Invaliditätsvorsorge
+c) Zinsen und ähnliche
 
-VI. Erläuterungen zur Führung der Pensionskonten
+Aufwendungen - ------------
 
-VII. Erläuterungen zur Internen Kontrolle
+- 6. Sonstige Erträge und Aufwendungen
 
-VIII. Anzahl der
+  - a) Erträge + ............
 
-- - Anwartschaftsberechtigten
+  - b) Aufwendungen - ------------ +- -----------
 
-- - Leistungsberechtigten
+- 7. Ergebnis der gewöhnlichen Geschäftstätigkeit +- ...........
 
-IX. Bestätigung der Übereinstimmung der Pensionskassenverträge mit dem Pensionskassengesetz sowie mit § 3 Betriebspensionsgesetz
+- 8. Außerordentliches Ergebnis
 
-X. Bericht des Prüfaktuars
+  - a) außerordentliche Erträge + ............
 
-XI. Bestätigung des Abschlußprüfers
+  - b) außerordentliche
+
+Aufwendungen - ------------ +- ...........
+
+9. Steuern von Einkommen und vom
+
+Ertrag - ------------
+
+10. Jahresüberschuß/
+
+Jahresfehlbetrag +- ...........
+
+11. Veränderung von Rücklagen
+
+a) Zuweisungen
+
+- zu unversteuerten
+
+Rücklagen + ............
+
+- zu Gewinnrücklagen + ............
+
+b) Auflösungen
+
+- unversteuerter Rücklagen - ............
+
+- von Kapitalrücklagen - ............
+
+- von Gewinnrücklagen - ------------ +- -----------
+
+12. Gewinn-/Verlustvortrag +- -----------
+
+13. Bilanzgewinn/-verlust +- -----------
+
+--------------
+
+---------------------------------------------------------------------
+
+*1) Die mit Fußnote „1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
