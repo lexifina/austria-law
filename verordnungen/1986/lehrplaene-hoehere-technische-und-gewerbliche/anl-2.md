@@ -268,9 +268,33 @@ Vielfältiger Dienst in der Gemeinde.
 
 Der Lehrplan in Anlage 1 gilt sinngemäß.
 
-- d) Israelitischer Religionsunterricht
+- d) Islamischer Religionsunterricht:
 
-Siehe Anlage 1.
+Siehe Bekanntmachung BGBl. Nr. 421/1983.
+
+- e) Israelitischer Religionsunterricht:
+
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+
+- f) Neuapostolischer Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage:
+
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+
+- h) Syrisch-orthodoxer Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+
+- j) Buddhistischer Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
 
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 

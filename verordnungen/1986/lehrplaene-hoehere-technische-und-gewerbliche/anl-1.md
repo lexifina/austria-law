@@ -338,13 +338,37 @@ Nachstehende Themen sind dabei vorgesehen:
 
 - 4. die Liebe als Grundlage der christlichen Sittlichkeit, mit Berücksichtigung der Situation im Alten und Neuen Testament,
 
-  - d) Israelitischer Religionsunterricht
+(Anm.: Redaktionsversehen der Novellierungsanordnung Art. II Z 2, BGBl. Nr. 682/1992. Die Novellierung wurde sinngemäß richtig durchgeführt.)
 
-Die Bekanntmachung im BGBl. Nr. 295/1967 in der Fassung BGBl. Nr. 53/1970 gilt sinngemäß.
-
-- e) Islamischer Religionsunterricht
+- d) Islamischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+
+- e) Israelitischer Religionsunterricht:
+
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+
+- f) Neuapostolischer Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 269/1986.
+
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
+
+letzten Tage:
+
+Siehe Bekanntmachung BGBl. Nr. 239/1988.
+
+- h) Syrisch-orthodoxer Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 467/1988.
+
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
+
+- j) Buddhistischer Religionsunterricht:
+
+Siehe Bekanntmachung BGBl. Nr. 255/1992.
 
 IV. BILDUNGS- UND LEHRAUFGABE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE;
 
