@@ -168,6 +168,10 @@ V. Auszahlungen von Abfertigungsleistungen
 
 - - Überweisung an ein Versicherungsunternehmen
 
+- - Überweisung an ein Kreditinstitut zum Erwerb von Anteilen an Pensionsinvestmentfonds
+
+- - Überweisung an eine Pensionskasse
+
 VI. Ergebnis der Veranlagungsgemeinschaft
 
 VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
