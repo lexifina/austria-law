@@ -1,149 +1,147 @@
-Anhang
+### Anhang
 
-1. Stoffe des Anhangs III des Übereinkommens der Vereinten Nationen
+1. Stoffe des Anhangs III des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 
-über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+| Substanz: | Mengen in Gramm: |
 
-Substanz: Mengen in Gramm:
+| Amobarbital | 40,0 |
 
-Amobarbital 40,0
+| Butalbital | 30,0 |
 
-Butalbital 30,0
+| Cathin | 8,0 |
 
-Cathin 8,0
+| Cyclobarbital | 80,0 |
 
-Cyclobarbital 80,0
+| Flunitrazepam | 0,4 |
 
-Flunitrazepam 0,4
+| Glutethimid | 100,0 |
 
-Glutethimid 100,0
+| Pentobarbital | 40,0 |
 
-Pentobarbital 40,0
+2. Stoffe des Anhangs IV des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 
-2. Stoffe des Anhangs IV des Übereinkommens der Vereinten Nationen
+| Substanz: | Mengen in Gramm: |
 
-über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+| Allobarbital | 40,0 |
 
-Substanz: Mengen in Gramm:
+| Alprazolam | 4,0 |
 
-Allobarbital 40,0
+| Amfepramon | 30,0 |
 
-Alprazolam 4,0
+| Aminorex | 24,0 |
 
-Amfepramon 30,0
+| Barbital | 200,0 |
 
-Aminorex 24,0
+| Benzfetamin | 30,0 |
 
-Barbital 200,0
+| Bromazepam | 4,0 |
 
-Benzfetamin 30,0
+| Brotizolam | 0,5 |
 
-Bromazepam 4,0
+| Butobarbital | 60,0 |
 
-Brotizolam 0,5
+| Camazepam | 12,0 |
 
-Butobarbital 60,0
+| Chlordiazepoxid | 12,0 |
 
-Camazepam 12,0
+| Clobazam | 8,0 |
 
-Chlordiazepoxid 12,0
+| Clonazepam | 4,0 |
 
-Clobazam 8,0
+| Clorazepat | 8,0 |
 
-Clonazepam 4,0
+| Clotiazepam | 6,0 |
 
-Clorazepat 8,0
+| Cloxazolam | 4,0 |
 
-Clotiazepam 6,0
+| Delorazepam | 1,5 |
 
-Cloxazolam 4,0
+| Diazepam | 4,0 |
 
-Delorazepam 1,5
+| Estazolam | 1,5 |
 
-Diazepam 4,0
+| Ethchlorvynol | 200,0 |
 
-Estazolam 1,5
+| Ethinamat | 200,0 |
 
-Ethchlorvynol 200,0
+| Ethylloflazepat | 1,0 |
 
-Ethinamat 200,0
+| Etilamfetamin | 12,0 |
 
-Ethylloflazepat 1,0
+| Fencamfamin | 32,0 |
 
-Etilamfetamin 12,0
+| Fenproporex | 8,0 |
 
-Fencamfamin 32,0
+| Fludiazepam | 0,3 |
 
-Fenproporex 8,0
+| Flurazepam | 12,0 |
 
-Fludiazepam 0,3
+| GHB | 200,0 |
 
-Flurazepam 12,0
+| Halazepam | 40,0 |
 
-GHB 200,0
+| Haloxazolam | 3,0 |
 
-Halazepam 40,0
+| Ketazolam | 12,0 |
 
-Haloxazolam 3,0
+| Lefetamin | 30,0 |
 
-Ketazolam 12,0
+| Loprazolam | 0,4 |
 
-Lefetamin 30,0
+| Lorazepam | 1,0 |
 
-Loprazolam 0,4
+| Lormetazepam | 0,4 |
 
-Lorazepam 1,0
+| Mazindol | 0,4 |
 
-Lormetazepam 0,4
+| Medazepam | 8,0 |
 
-Mazindol 0,4
+| Mefenorex | 24,0 |
 
-Medazepam 8,0
+| Meprobamat | 480,0 |
 
-Mefenorex 24,0
+| Mesocarb | 10,0 |
 
-Meprobamat 480,0
+| Methylphenobarbital | 40,0 |
 
-Mesocarb 10,0
+| Methyprylon | 80,0 |
 
-Methylphenobarbital 40,0
+| Midazolam | 8,0 |
 
-Methyprylon 80,0
+| Nimetazepam | 2,0 |
 
-Midazolam 8,0
+| Nitrazepam | 2,0 |
 
-Nimetazepam 2,0
+| Nordazepam | 6,0 |
 
-Nitrazepam 2,0
+| Oxazepam | 20,0 |
 
-Nordazepam 6,0
+| Oxazolam | 16,0 |
 
-Oxazepam 20,0
+| Pemolin | 16,0 |
 
-Oxazolam 16,0
+| Phendimetrazin | 28,0 |
 
-Pemolin 16,0
+| Phenobarbital | 40,0 |
 
-Phendimetrazin 28,0
+| Phentermin | 6,0 |
 
-Phenobarbital 40,0
+| Pinazepam | 6,0 |
 
-Phentermin 6,0
+| Pipradrol | 12,0 |
 
-Pinazepam 6,0
+| Prazepam | 12,0 |
 
-Pipradrol 12,0
+| Pyrovaleron | 16,0 |
 
-Prazepam 12,0
+| Secbutabarbital | 30,0 |
 
-Pyrovaleron 16,0
+| Temazepam | 8,0 |
 
-Secbutabarbital 30,0
+| Tetrazepam | 40,0 |
 
-Temazepam 8,0
+| Triazolam | 0,5 |
 
-Tetrazepam 40,0
+| Vinylbital | 60,0 |
 
-Triazolam 0,5
-
-Vinylbital 60,0
+| Zolpidem | 4,0 |
