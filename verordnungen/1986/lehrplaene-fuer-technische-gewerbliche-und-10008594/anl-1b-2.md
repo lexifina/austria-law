@@ -1,8 +1,8 @@
-Anlage 1B.5.5
+Anlage 1B.2.1
 
 -------------
 
-## LEHRPLAN DER DREIJÄHRIGEN FACHSCHULE FÜR TEXTILCHEMIE
+## LEHRPLAN DER FACHSCHULE FÜR CHEMISCHE BETRIEBSTECHNIK
 
 I. STUNDENTAFEL
 
@@ -10,165 +10,195 @@ I. STUNDENTAFEL
 
 Unterrichtsgegenstände)
 
----------------------------------------------------------------------
+__________________________________________________________________
 
-Wochenstunden Lehr-
+Wochenstunden Lehrver-
 
-Klasse ver-
-
-Pflichtgegenstände Summe pflich-
+Pflichtgegenstände Klasse Summe pflich-
 
 1. 2. 3. tungs-
 
 gruppe
 
----------------------------------------------------------------------
+__________________________________________________________________
 
-1 Religion ........................ 2 2 2 6 (III)
+1 Religion ...................... 2 2 2 8 (III)
 
-2 Deutsch ......................... 3 2 2 7 (I)
+2 Deutsch ....................... 3 2 2 7 (I)
 
-3 Lebende Fremdsprache (Englisch) . 2 2 - 4 (I)
+3 Lebende Fremdsprache (Englisch) 2 2 - 4 (I)
 
-4 Geschichte ...................... - 2 - 2 (III)
+4 Geschichte .................... - 2 - 2 (III)
 
-5 Geographie und Wirtschaftskunde . 2 - - 2 (III)
+5 Geographie und Wirtschaftskunde 2 - - 2 (III)
 
 6 Wirtschaftliche Bildung,
 
-Rechtskunde und Staatsbürgerkunde - 2 2 4 III
+Rechtskunde und
 
-7 Leibesübungen ................... 2 2 2 6 (IVa)
+Staatsbürgerkunde ............. - - 2 4 III
 
-8 Mathematik und angewandte
+7 Leibesübungen ................. 2 2 2 6 (IVa)
 
-Mathematik ...................... 3 2 - 5 (I)
+8 Mathematik und
 
-9 Physik und angewandte Physik .... 2 - - 2 (II)
+angewandte Mathematik.......... 4 2 - 6 (I)
 
-10 Textverarbeitung ................ 2 - - 2 IVb
+9 Elektronische Datenverarbeitung
 
-11 Maschinenkunde und
+und angewandte elektronische
 
-Elektrotechnik .................. 2 2 2 6 I
+Datenverarbeitung ............. - 2 - 2 I
 
-12 Allgemeine und anorganische
+10 Physik und angewandte Chemie .. 2 2 - 4 (II)
 
-Chemie *1) ...................... 5 2 - 7 I
+11 Stöchiometrie ................. 2 - - 2 I
 
-13 Analytische Chemie *2) .......... 2 2 2 6 I
+12 Allgemeine und
 
-14 Organische Chemie *1) ........... - 2 2 4 I
+anorganische Chemie ........... 5 - - 5 I
 
-15 Laboratorium (für Textilchemie) . 8 6 6 20 I
+13 Analytische Chemie ............ 2 2 2 6 I
 
-16 Chemische Textiltechnologie *1) . - 3 5 8 I
+14 Analytisches Laboratorium ..... 9 3 2 14 I
 
-17 Mechanische Technologie ......... - - 2 2 (I)
+15 Organische Chemie ............. - 3 2 5 I
 
-18 Textile Faserstoffe ............. 2 2 - 4 (II)
+16 Organisch-präparatives
 
-19 Werkstättenlaboratorium ......... - - 4 4 III
+Laboratorium .................. - 4 - 4 I
 
-20 Werkstätte ...................... 3 7 9 19 (Va)
+17 Physikalische Chemie *1) ...... - 2 3 5 I
 
----------------------------------------------------------------------
+18 Chemische Technologie *2) ..... - 3 3 6 I
 
-Gesamtwochenstundenzahl ... 40 40 40 120
+19 Chemisch-technologisches
 
-21 Pflichtpraktikum ................ mindestens vier Wochen vor
+Laboratorium .................. - - 10 10 I
+
+20 Grundlagen des
+
+Maschinenbaues *3) ............ 3 2 - 5 I
+
+21 Apparate- und Anlagenbau ...... - - 2 2 I
+
+22 Elektrotechnik, Elektronik
+
+und Regelungstechnik .......... - - 2 2 I
+
+23 Betriebstechnik ............... - - 4 4 I
+
+24 Werkstättenlaboratorium ....... - 3 2 5 III
+
+__________________________________________________________________
+
+Gesamtwochenstundenzahl 38 40 40 118
+
+25 Pflichtpraktikum ........ mindestens vier Wochen vor
 
 Eintritt in die letzte Klasse.
 
----------------------------------------------------------------------
+_________________________________________________________________
 
-Wochenstungen Lehr-
+Wochenstunden Lehrver-
 
-Klasse ver-
-
-Freigengenstände Summe pflich-
+Freigegenstände Semester pflich-
 
 1. 2. 3. tungs-
 
 gruppe
 
----------------------------------------------------------------------
+__________________________________________________________________
 
-Stenotypie ....................... 2 2 - 4 (V)
+Stenotypie ...................... 2 2 - (V)
 
-Lebende Fremdsprache (Englisch) .. - - 2 2 (I)
+Lebende Fremdsprache *4) ........ - - 2 (I)
 
-Betriebswirtschaft ............... - - 2 2 II
+Physik und angewandte Physik .... 2 - - (II)
 
-Mathematik und angewandte
+Angewandte Elektronische
 
-Mathematik ..................... - - 2 2 (I)
+Datenverarbeitung ............... - - 2 I
 
-Aktuelle Fachgebiete *3)
+Aktuelle Fachgebiete *5) ........ - - 2 I bis VI
 
-(. . .) (bis zu) ............... - 2 2 4 I bis IV
+Betriebswirtschaft .............. - - 2 II
 
----------------------------------------------------------------------
+__________________________________________________________________
 
-Unverbindliche Übungen
+Wochenstunden Lehrver
 
----------------------------------------------------------------------
+Unverbindliche Übungen pflich-
 
-Leibesübungen ........... (bis zu) 2 2 2 6 (IVa)
+Semester tungs-
 
----------------------------------------------------------------------
+1. 2 3. gruppe
+
+_________________________________________________________________
+
+Leibesübungen .......... (bis zu) 2 2 2 (IVa)
+
+__________________________________________________________________
 
 Förderunterricht
 
+__________________________________________________________________
+
+Deutsch ......................... *6) (I)
+
+Lebende Fremdsprache (Englisch) . *6) (I)
+
+Mathematik und
+
+angewandte Mathematik ........... *6) (I)
+
 ---------------------------------------------------------------------
 
-Deutsch .......................... *4) (I)
+*1) Mit Übungen.
 
-Lebende Fremdsprache (Englisch) .. *4) (I)
+*2) Einschließlich Umwelttechnik.
 
-Mathematik und angewandte
+*3) Mit Konstruktionsübungen.
 
-Mathematik ..................... *4) (I)
+*4) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-------------
+*5) In Zeugnissen und anderen Amtsschriften ist in Klammern die
 
-*1) Einschließlich Umwelttechnik.
+genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 
-*2) Einschließlich Stöchiometrie.
+*6) Bei Bedarf in jeder Klasse je ein oder zwei Kurse zu jeweils
 
-*3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
-
-*4) Bei Bedarf in jeder Klasse, in der der entsprechende Pflichtgegenstand vorgesehen ist, je 1 oder 2 Kurse zu jeweils höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 4 Unterrichtsstunden pro Woche).
 
 II. ALLGEMEINES BILDUNGSZIEL
 
-Siehe Anlage 1B.
+Siehe Anlage 1 B.
 
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Siehe Anlage 1B.
+Sehe Anlage 1 B.
 
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-Siehe Anlage 1B.
+Siehe Anlage 1 B.
 
-V. BILDUNGS- UND LEHRAUFGABENDER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+## V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+## UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE
 
-GRUNDSÄTZE
+## EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
 
 ## A. PFLICHTGEGENSTÄNDE
 
 2. DEUTSCH
 
-Siehe Anlage 1B.
+Siehe Anlage 1 B.
 
-## 3. LEBENDE FREMDSPRACHE
+- 3. LEBENDE FREMDSPRACHE
 
 (Englisch)
 
-Siehe Anlage 1B.
+Siehe Anlage 1 B.
 
 4. GESCHICHTE
 
@@ -176,27 +206,35 @@ Siehe Anlage 1B.
 
 - 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
-Siehe Anlage 1B.
+Siehe Anlage 1 B.
 
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG,
 
-Siehe Anlage 1B.
+RECHTSKUNDE UND STAATSBÜRGERKUNDE
+
+Siehe Anlage 1 B.
 
 7. LEIBESÜBUNGEN
 
-Siehe Anlage 1B.
+Siehe Anlage 1 B.
 
 - 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 
-Siehe Anlage 1B.5.1.
+Siehe Anlage 1 B.
 
-- 9. PHYSIK UND ANGEWANDTE PHYSIK
+- 9. ELEKTRONISCHE DATENVERARBEITUNG UND
+
+ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+
+Siehe Anlage 1 B.
+
+- 10. PHYSIK UND ANGEWANDTE PHYSIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll Vorgänge beobachten und beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten erkennen und erklären können.
+Der Schüler soll Vorgänge exakt beobachten und beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten erkennen können.
 
-Er soll in den für das Fachgebiet wichtigen Teilbereichen der Physik grundlegende Kenntnisse besitzen.
+Er soll in den für den Ausbildungszweig wichtigen Teilbereichen der Physik grundlegende Kenntnisse besitzen.
 
 Lehrstoff:
 
@@ -210,37 +248,73 @@ Internationales Einheitensystem (SI).
 
 Mechanik des Massenpunktes:
 
-Kinematik (Geschwindigkeit, Beschleunigung, zusammengesetzte Bewegung). Dynamik (Trägheit, Kraft und Masse, die Newtonschen Axiome). Arbeit, Leistung, Energie, Impuls, Erhaltungssätze. Reibung.
+Kinematik (Geschwindigkeit, Beschleunigung, Translation, Rotation).
+
+Dynamik (Trägheit, Kraft und Masse). Arbeit und Leistung. Energie,
+
+Impuls, Erhaltungssätze. Reibung. Gravitation.
 
 Mechanik deformierbarer Körper:
 
-Hydro- und Aerostatik (Druck, Schweredruck). Strömungen.
+Hydro- und Aerostatik (Aggregatzustände, Druck, Schwerdruck).
+
+Oberflächenspannung und Kapillarität. Strömungen (laminare und turbulente Strömung), Viskosität.
 
 Temperatur und Wärme:
 
-Temperaturmessung, Wärmeenergie.
+Temperaturbegriff, Temperaturmessung, Wärmeenergie, Kalorimetrie.
 
-Schwingungen:
+Ausdehnung durch Wärme. 1. und 2. Hauptsatz der Wärmelehre.
 
-Optik (Reflexion, Brechung). Akustik (Schallmessung).
+Aggregatzustände:
+
+Phasenumwandlungen. Reale Gase.
+
+Strahlenoptik:
+
+Reflexion, Brechung, Optische Geräte, Lichtgeschwindigkeit.
+
+- 2. Klasse (2 Wochenstunden):
+
+Schwingungen und Wellen:
+
+Schwingungen, Wellen, Interferenz, Beugung. Stehende Wellen.
+
+Wellenoptik:
+
+Interferenz, Beugung, Polarisation, Spannungsoptik. Absorption,
+
+Dispersion, Streuung.
+
+Elektrizität:
+
+Ladung, elektrisches Feld, Spannung, Strom, Arbeit, Leistung.
+
+Elektronenleiter, Halbleiter.
+
+Magnetismus:
+
+Elektromagnetismus. Elektromagnetische Induktion. Generator, Motor.
+
+Magnetische Eigenschaften der Stoffe.
+
+Wechselstrom:
+
+Wechselstromgrößen, Transformator.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Fachrichtung. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen vom experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von der Erläuterung der gewonnenen Erkenntnisse an Beispielen aus dem Bereich der Chemie.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Ausbildungszweiges. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen vom experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von der Erläuterung der gewonnenen Erkenntnisse an Beispielen aus dem Bereich der Chemie.
 
-10. TEXTVERARBEITUNG
+11. STÖCHIOMETRIE
 
-Siehe Anlage 1B.5.1
-
-- 11. MASCHINENKUNDE UND ELEKTROTECHNIK
-
-Siehe Anlage 1B.5.1
+Siehe Anlage 1A.2.1
 
 - 12. ALLGEMEINE UND ANORGANISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe, Gesetze, Eigenschaften und Reaktionen anorganischer Stoffe kennen. Er soll Vorkommen, Herstellungsverfahren und Nutzung der für das Fachgebiet bedeutsamen Elemente und ihrer Verbindungen sowie ihre Auswirkungen auf die Umwelt kennen.
+Der Schüler soll die für den Ausbildungszweig bedeutsamen Begriffe, Gesetze, Eigenschaften und Reaktionen anorganischer Stoffe kennen. Er soll Vorkommen, Herstellungsverfahren und Nutzung der Elemente und ihrer Verbindungen sowie ihre Auswirkungen auf die Umwelt kennen.
 
 Lehrstoff:
 
@@ -248,39 +322,23 @@ Lehrstoff:
 
 Allgemeine Chemie:
 
-Terminologie (Nomenklatur und Symbolik), stöchiometrische Grundsätze, Reaktionsgleichungen. Atombau und Periodensystem der Elemente. Chemische Bindung. Reaktionstypen.
+Terminologie (Nomenklatur und Symbolik), stöchiometrische Grundgesetze, Reaktionsgleichungen. Atombau und Periodensystem der Elemente. Chemische Bindung. Reaktionstypen.
 
 Anorganische Chemie:
 
-Gesetzmäßigkeiten chemischer Reaktionen. Hauptgruppenelemente und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+Gesetzmäßigkeiten chemischer Reaktionen am Beispiel technisch
 
-- 2. Klasse (2 Wochenstunden):
-
-Allgemeine Chemie:
-
-Atomkern. Radioaktivität. Elektronenhülle. Periodizität von Eigenschaften. Chemische Bindung (Atombindung, Ionenbindung, Metallbindung). Kristallographie.
-
-Anorganische Chemie:
-
-Für das Fachgebiet bedeutsame Nebengruppenelemente des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+wichtiger Elemente.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis chemischer Gesetzmäßigkeiten und die Häufigkeit des Vorkommens in der Praxis der österreichischen Wirtschaft.
+Siehe Anlage 1A.2. 1
 
-Im Sinne der Bildungs- und Lehraufgabe kommt dem Umweltschutz und der Sicherheitstechnik im chemischen Laboratorium und Betrieb besondere Bedeutung zu.
-
-Am besten bewähren sich Unterrichtsmethoden mit zunehmendem Abstraktionsgrad des Lehrstoffes, zB der allmähliche Übergang von der allgemeinen zur anorganischen Chemie und von der beschreibenden zur erklärenden Darstellung. Die Anschaulichkeit wird durch Demonstrationen, bildliche Darstellungen und aktuelle Beispiele erhöht.
-
-Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der übrigen fachlich-theoretischen Pflichtgegenstände wichtig.
-
-13. ANALYTISCHE CHEMIE
+- 13. ANALYTISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Prinzipien und Methoden der analytischen Chemie im Fachgebiet kennen, über ihren sinnvollen Einsatz und ihre Grenzen zur Lösung praxisnaher Aufgaben Bescheid wissen sowie die Voraussetzungen zum Gelingen experimenteller Vorgänge kennen.
-
-Der Schüler soll stöchiometrische Berechnungen durchführen können.
+Der Schüler soll die Prinzipien und gebräuchlichen Methoden der analytischen Chemie im Ausbildungszweig kennen, über ihren sinnvollen Einsatz und ihre Grenzen zur Lösung praxisnaher Aufgaben Bescheid wissen sowie die Voraussetzungen zum Gelingen gebräuchlicher experimenteller Vorgänge beherrschen.
 
 Lehrstoff:
 
@@ -288,71 +346,121 @@ Lehrstoff:
 
 Laboratoriumstechnik:
 
-Gefahrenquellen und Sicherheitsmaßnahmen. Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten. Anorganisch präparative Arbeiten.
+Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten. Anorganischpräparative Arbeiten.
+
+Ionengleichgewichte:
+
+pH-Wert, Löslichkeitsprodukt.
 
 Qualitative Analyse:
 
-Identifikationsreaktionen einzelner Kationen und Anionen im Makromaßstab. Trennungsgänge im Halbmikromaßstab.
-
-Quantitative Analyse:
-
-Gravimetrische und volumetrische Einzelbestimmungen. Berechnung der Analysenergebnisse.
+Identifizierungsreaktionen einzelner Kationen und Anionen im Makromaßstab. Trennungsgänge im Halbmikromaßstab.
 
 - 2. Klasse (2 Wochenstunden):
+
+Gravimetrie:
+
+Fällungen mit verschiedener morphologischer Ausbildung. Verwendung
+
+organischer Fällungsreagentien.
 
 Volumetrie:
 
-Einzelbestimmungen; Säure/Base-, Fällungs- und komplexometrische
-
-Titrationen. Untersuchungen von Bleichmitteln.
-
-Elektrochemische Analyse:
-
-Elektrogravimetrie. Potentiometrie. Konduktometrie.
-
-Optische Analyse:
-
-Kolorimetrie. Photometrie.
-
-Textilchemische Untersuchungen:
-
-Qualitative Fasererkennung. Quantitative Fasertrennung, Faserschädigung, Farbstoffanalyse. Appreturanalyse.
-
-- 3. Klasse (2 Wochenstunden):
-
-Textilchemische Untersuchungen:
-
-Untersuchung von Textilhilfsmitteln. Wasseranalyse. Qualitative
-
-organische Elementaranalyse von Fasern.
-
-Instrumentelle Analysenmethoden:
-
-Spektroskopische Verfahren (Farbmessung, Weißgrad, IR-Analyse).
+Säure/Base-, Redox-, Fällungs- und komplexometrische Titrationen.
 
 Chromatographie:
 
-Gesetzmäßigkeiten chromatographischer Methoden. Papier-, Dünnschicht- und Säulenchromatographie. Gaschromatographie.
+Gesetzmäßigkeiten chromatographischer Methoden.
+
+Flüssigchromatographie, Gaschromatographie.
+
+Optische Analyse:
+
+Kalorimetrie, Photometrie einschließlich Fluorimetrie und Nephelometrie.
+
+- 3. Klasse (2 Wochenstunden):
+
+Elektrochemische Analyse:
+
+Elektrogravimetrie, Konduktometrie, Potentiometrie, Polarographie.
+
+Optische Analyse:
+
+Refraktometrie, Polarimetrie. Molekülspektroskopie, Atomspektroskopie. Kernspektroskopie.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für die praktische Arbeit im Laboratorium sowie der Stand der instrumentellen Analytik. Besonders nützlich im Hinblick auf eine ökonomische Arbeitsweise ist die kritische Behandlung der einzelnen Analysenmethoden (Vor- und Nachteile, Grenzen).
+Siehe Anlage 1A.2. 1
 
-Hauptkriterium für die Auswahl der Anwendungsbeispiele ist die Bedeutung für die berufliche Praxis.
-
-14. ORGANISCHE CHEMIE
+- 14. ANALYTISCHES LABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die berufliche Praxis des Fachgebietes bedeutsamen Stoffklassen der organischen Chemie, ihre Nutzung und ihre Auswirkungen auf die Umwelt kennen. Er soll den Ablauf der häufigsten organisch-chemischen Reaktionen verstehen.
+Der Schüler soll die in der Praxis des Ausbildungszweiges auftretenden analytischen Aufgaben lösen und die Ergebnisse protokollieren können.
+
+Der Schüler soll die in chemischen Laboratorien des Fachgebietes verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen gewandt handhaben können.
 
 Lehrstoff:
 
-- 2. Klasse (2 Wochenstunden):
+- 1. Klasse (9 Wochenstunden):
+
+Laboratoriumstechnik:
+
+Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten.
+
+Allgemein-chemische Arbeitsverfahren:
+
+Messung von Stoffmengen, Trennverfahren (Destillation, Extraktion, Filtration, Kristallisation, Sublimation). Anorganisch-präparative Arbeiten.
+
+Qualitative Analyse:
+
+Systematische Trennungsgänge für Kationen und Anionen in anorganischen Stoffgemischen, selektive Einzelnachweise. Aufschluß und Identifizierung unlöslicher Stoffe. Abschätzen von Mengenverhältnissen in Stoffgemischen sowie des Reinheitsgrades einzelner Stoffe. ldentifizierungsreaktionen.
+
+- 2. Klasse (3 Wochenstunden):
+
+Quantitative Analyse:
+
+Gravimetrische und titrimetrische Bestimmungen.
+
+Instrumentelle Analyse:
+
+Kolorimetrie. Photometrie. Chromatographie.
+
+- 3. Klasse (2 Wochenstunden):
+
+Allgemein-chemische Arbeitsverfahren:
+
+Deutung der Gleichgewichtskonstante und des Löslichkeitsproduktes.
+
+Instrumentelle Analyse:
+
+Elektrometrie. Spektrometrie.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Ausbildungszweiges und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichsten Analyseverfahren.
+
+Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen. Zur Praxisnähe gehören auch die Verwendung von prozeßrechnergesteuerten Geräten sowie der Einsatz elektronischer Rechenhilfen zur Auswertung von Analysenergebnissen.
+
+Die in der Bildungs- und Lehraufgabe geforderte Gewandtheit bedingt sorgfältige Literaturarbeit und Arbeitsplanung.
+
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie“ und „Stöchiometrie“.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+
+- 15. ORGANISCHE CHEMIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die berufliche Praxis des Ausbildungszweiges bedeutsamsten Stoffklassen der organischen Chemie, ihre Nutzung und ihre Auswirkungen auf die Umwelt kennen. Er soll den Ablauf der häufigsten organisch-chemischen Reaktionen verstehen. Er soll die Nomenklatur, allgemeine physikalische, chemische und physiologische Eigenschaften, Synthesen und Isolierungsverfahren sowie charakteristische Umsetzungen der gebräuchlichsten Stoffklassen kennen und anwenden können.
+
+Lehrstoff:
+
+- 2. Klasse (3 Wochenstunden):
 
 Chemie des Kohlenstoffs:
 
-Kohlenstoffbindungen, Strukturen organischer Moleküle, Systematik und Nomenklatur organischer Verbindungen. Reaktionstypen und Reaktionsmechanismen.
+Kohlenstoffbindungen, Strukturen organischer Moleküle, Systematik organischer Verbindungen. Reaktionstypen und Reaktionsmechanismen.
 
 Acyclische Verbindungen:
 
@@ -360,307 +468,495 @@ Alkane, Alkene, Alkine und ihre Derivate mit einer oder mehreren
 
 funktionellen Gruppen.
 
-- 3. Klasse (2 Wochenstunden):
-
 Kohlenhydrate:
 
 Mono-, Oligo- und Polysaccharide.
 
+- 3. Klasse (2 Wochenstunden):
+
 Aromatische Verbindungen:
 
-Benzol und seine Homologen, kondensierte Ringverbindungen,
+Aromatizität. Benzol, seine Homologen und technisch bedeutsamen Derivate. Kondensierte Ringverbindungen. Heterocyclische Verbindungen.
 
-textilchemisch wichtige Derivate.
+Biochemie:
 
-Chemiefasern.
-
-Eigenschaften, Anwendungen.
-
-Eiweißstoffe:
-
-Aminosäuren, Peptidbindung, Proteine, Proteide.
-
-Umwelttechnik:
-
-Luft-, Abwässer- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung). Sondermüll. Biologisch gefährliche Stoffe am Arbeitsplatz. Feuerlöschmittel. Sozial- und wirtschaftspolitische Aspekte (Verursacherprinzip, Interessenkonflikte).
+Eiweißstoffe (Aminosäuren, Peptide, Proteine). Vitamine,
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung für die Praxis des Fachgebietes einschließlich des Umweltbezuges.
+Siehe Anlage 1A.2. 1
 
-Durch ständiges Erörtern der gesetzmäßigen Zusammenhänge wird das Verständnis für den Ablauf der organisch-chemischen Reaktionen geschult und erweitert. Zweckmäßigerweise werden auch Sicherheitsbelange besprochen.
-
-- 15. LABORATORIUM (FÜR TEXTILCHEMIE)
+- 16. ORGANISCH-PRÄPARATIVES LABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die in der Praxis des Fachgebietes auftretenden analytischen Aufgaben lösen und die Ergebnisse protokollieren können.
+Der Schüler soll einfache organische Synthesen durchführen können und die Methoden zur Charakterisierung der Präparate kennen. Er soll die apparativen Hilfsmittel zweckmäßig einsetzen können und die Sicherheitsmaßnahmen zur Verhinderung von Laboratoriumsunfällen beherrschen.
 
-Der Schüler soll die in chemischen Laboratorien des Fachgebietes verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen handhaben können.
+Der Schüler soll mit den Vorkehrungen zur Entsorgung und Aufarbeitung von Rückständen vertraut sein.
 
 Lehrstoff:
 
-- 1. Klasse (8 Wochenstunden):
+- 2. Klasse (4 Wochenstunden):
 
-Laboratoriumstechnik:
+Organische Laboratoriumstechnik:
 
-Gefahrenquellen und Sicherheitsmaßnahmen. Umgang mit Chemikalien.
+Kristallisieren, Destillieren, Extrahieren, Sublimieren.
 
-Handhabung von Laboratoriumsgeräten.
+Herstellung organischer Präparate:
 
-Quantitative Analyse:
+Einstufen- und Mehrstufenpräparate (Substitutionsreaktionen, Additionsreaktionen, Eliminierung, Umlagerung, Cyclisierungsreaktionen, Redoxreaktionen). Isolierung von Naturstoffen.
 
-Gravimetrische und volumetrische Einzelbestimmungen.
+Reinheits- und Identitätsuntersuchungen:
 
-Qualitative Analyse:
-
-Identifizierungsreaktionen einzelner Kationen und Anionen sowie Trennung einfacher Salzgemische im Makromaßstab. Fasermaterial (Erkennen von natürlichen Fasern und Chemiefasern, Mikroskopie, Vorbehandeln, Färbeversuche).
-
-- 2. Klasse (6 Wochenstunden):
-
-Quantitative Analyse:
-
-Gravimetrische und titrimetrische Bestimmungen an Stoffgemischen. Trennung von Fasermischungen. Untersuchungen von Bleichmitteln.
-
-Eiweißfasern:
-
-Vorwaschen, Bleichen, Färben mit allen Farbstoffklassen. Korrektur
-
-von Fehlfärbungen. Echtheitsprüfungen.
-
-Zellulosefasern:
-
-Vorbehandlung. Direktfarbstoffe (Färben, Echtheitsprüfung, Musterfärbungen). Nachbehandlung. Korrektur von Fehlfärbungen.
-
-- 3. Klasse (6 Wochenstunden):
-
-Qualitative Analyse:
-
-Systematische Untersuchungen von Fasermischungen.
-
-Chromatographie:
-
-Papier-, dünnschicht- und säulenchromatographische Trennung
-
-organischer Stoffgemische.
-
-Wasseruntersuchung:
-
-Betriebswasser, Abwasser.
-
-Zellulosefasern:
-
-Anwendung aller Farbstoffklassen. Auszieh- und Klotzverfahren
-
-(Musterfärbung, Echtheitsprüfung).
-
-Chemiefasern:
-
-Färben von Polyamid (Säure-, Metallkomplex-, Dispersionsfarbstoffe), Polyester- und Acetatfasern (Dispersionsfarbstoffe nach verschiedenen Verfahrensvarianten). Polyacrylnitril (kationische Farbstoffe und Dispersionsfarbstoffe).
-
-Elektrochemische Analyse:
-
-Elektrogravimetrie, Potentiometrie (pH-Wert, Redoxpotential).
-
-Färben von Fasermischungen:
-
-Unifärbung. Ton-in-Ton-Färbung. Bicolorfärbung. Mehrfarbeneffekte. Reservierungen. Ein- und Zweibadverfahren. Ein- und Zweistufenverfahren. Klotzverfahren.
-
-Textilhilfsmitteluntersuchungen:
-
-Tenside. Waschmittel. Färberei- und Druckereihilfsmittel.
-
-Druck:
-
-Vorbehandlung; Direktdruck mit allen geeigneten Faserstoffklassen. Ätzdruck. Reservedruck.
+Physikalische, spektroskopische und chromatographische Methoden.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysebeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichen Analyseverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen. Zur Praxisnähe gehören auch die Verwendung von prozeßrechnergesteuerten Geräten sowie der Einsatz elektronischer Rechenhilfen zur Auswertung von Analysenergebnissen.
+Siehe Anlage 1A.2. 1
 
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
-
-- 16. CHEMISCHE TEXTILTECHNOLOGIE
+- 17. PHYSIKALISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll über die zur Veredlung und Pflege von Textilien notwendigen Kenntnisse der Arbeitsvorgänge, Hilfsmittel und maschinellen Einrichtungen verfügen.
+Der Schüler soll die Wechselwirkungen zwischen stofflichen und energetischen Veränderungen verstehen. Er soll stoffliche Eigenschaften und Vorgänge mit Hilfe mathematischer Formulierungen beschreiben können.
+
+Der Schüler soll die physikalisch-chemischen Gesetze und Meßmethoden auf Probleme des Ausbildungszweiges anwenden können.
+
+Lehrstoff:
+
+- 2. Klasse (2 Wochenstunden):
+
+Zustandsformen der Materie:
+
+Zustandsgleichungen der idealen und realen Gase. Zustandsgrößen
+
+fester und flüssiger Stoffe.
+
+Chemisches Gleichgewicht:
+
+Massenwirkungsgesetz, Ionengleichgewichte, Phasengleichgewichte,
+
+Grenzflächengleichgewichte.
+
+Elektrochemie:
+
+Leitfähigkeit von Elektrolyten, Spannungsreihe. Galvanische Zellen,
+
+Elektrolyse.
+
+- 3. Klasse (3 Wochenstunden):
+
+Reaktionskinetik:
+
+Geschwindigkeit, Ordnung und Mechanismen chemischer Reaktionen,
+
+Katalyse.
+
+Energetik:
+
+Reaktionswärme. Kalorimetrie und Thermoanalyse.
+
+Strahlung:
+
+Optische Messungen, Spektralanalyse, Radioaktivität.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur Schulung des analytischen und fachübergreifenden Denkens.
+
+Das durchschnittliche Ausmaß der Übungen beträgt in der 3. Klasse 2 Wochenstunden.
+
+- 18. CHEMISCHE TECHNOLOGIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Gewinnung, die Herstellung, die Eigenschaften und die Verarbeitung der in der Praxis des Ausbildungszweiges gebräuchlichsten chemisch-technischen Rohstoffe, Zwischen- und Endprodukte sowie deren Auswirkungen auf die Umwelt kennen.
 
 Lehrstoff:
 
 - 2. Klasse (3 Wochenstunden):
 
-Textilveredlung:
+Wasser:
 
-Behandlungsbäder (Zusammensetzung, Berechnung; Bleich- und Färbeflotten).
+Trink-, Nutz- und Abwasser; Beurteilungskriterien, Anforderungen,
 
-Vorbehandlung:
+Aufbereitung. Umwelttechnische Maßnahmen.
 
-Zellulosefasern. Eiweißfasern. Chemiefasern.
+Steine und Erden:
 
-Färben:
+Baustoffe (Kalk, Gips, Zement), Keramik (Porzellan, Steingut, Steinzeug), Ziegel, feuerfeste Materialien, Glas.
 
-Farbstoffklassen, Färbeverfahren, Hilfsmittel, Färbereiapparate- und -maschinen, Abmustern, Ursachen und Korrektur von Fehlfärbungen einschließlich Abziehen, Fabrikations- und Gebrauchsechtheiten.
+Metalle:
 
-Textilpflege:
+Eisen, Stahl und Eisenlegierungen, Nichteisenmetalle und ihre
 
-Waschen, Trocknen. Chemischreinigung, Maschinen und Verfahren, Lösemittel, Reinigungsverstärker, Detachieren. Formgebung.
+Legierungen (Rohstoffe, Herstellung, Verarbeitung, Eigenschaften und Verwendung).
 
-- 3. Klasse (5 Wochenstunden):
+Erdgas, Erdöl und Erdölverarbeitungsprodukte:
 
-Drucken:
+Vorkommen, Exploration, Förderung, Aufbereitung. Transport,
 
-Farbstoffklassen, Druckverfahren, Druckverdickungen und Hilfsmittel, Druckmaschinen, Vorbehandlung, Druckereinachbehandlung, Druckschablonenherstellung, Fehler und Fehlerursachen.
+Eigenschaften. Umwelttechnische Maßnahmen.
 
-Appretur:
+Braun- und Steinkohle:
 
-Mechanische und chemische Verfahren, Appreturmaschinen, Ausrüstungsgänge. Sonderverfahren (Beschichten, Kaschieren, Bondieren).
+Vorkommen, Verarbeitung, Produkte, Eigenschaften, Verwendung.
 
-Wasser und Abwasser:
+Umwelttechnische Maßnahmen.
 
-Versorgung, Aufbereitung, Rückführung, Umweltschutz.
+Pflanzliche und tierische Fette, Öle und Wachse:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+- 3. Klasse (3 Wochenstunden):
+
+Natrium, Chlor und ihre Verbindungen:
+
+Natriumchlorid (Gewinnung, Verwendung, Bedeutung des Salzmonopols). Natriumcarbonat. Chlor (Herstellung, Eigenschaften, Verwendung); Natronlauge, Chlorwasserstoff, Salzsäure. Umwelt- technische Maßnahmen.
+
+Stickstoff und seine Verbindungen:
+
+Herstellung, Eigenschaften und Verwendung von Ammoniak, Salpetersäure und Stickstoffdüngemitteln. Umwelttechnische Maßnahmen.
+
+Phosphor und seine Verbindungen:
+
+Rohstoffe, Verarbeitung und Herstellung von Phosphor, Phosphorsäure und ihre technisch bedeutenden Salze. Umwelttechnische Maßnahmen.
+
+Schwefel und seine Verbindungen:
+
+Rohstoffe, Verarbeitung, Gewinnung und Herstellung von Schwefel und Schwefeloxiden; Schwefelsäure (Kontaktverfahren, Eigenschaften, Verwendung). Umwelttechnische Maßnahmen.
+
+Kunststoffe:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+Holz, Zellstoff, Stärken:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+Gärungstechnologie:
+
+Alkohol. Essig, Brauerei.
+
+Wasch- und Reinigungsmittel:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis textiltechnischer Probleme und die Anwendbarkeit in der textilchemischen Praxis. Im Sinne der Bildungs- und Lehraufgabe kommt dem Umweltschutz und der Sicherheitstechnik im Betrieb besondere Bedeutung zu.
+Hauptkriterien für die Lehrstoffauswahl sind die österreichischen Rohstoffvorkommen und die Möglichkeiten der Verarbeitung von Rohstoffen in der chemischen Industrie Österreichs.
 
-Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der übrigen fachlich-theoretischen Pflichtgegenstände wichtig.
-
-Die Anschaulichkeit wird durch bildliche Darstellungen erhöht.
-
-- 17. MECHANISCHE TECHNOLOGIE
+- 19. CHEMISCH-TECHNOLOGISCHES LABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für das Fachgebiet wesentlichen Anforderungen an textile Flächen kennen.
+Der Schüler soll gängige technisch-analytische und chemischtechnologische Aufgaben aus der Praxis des Ausbildungszweiges lösen und über die Arbeiten und deren Ergebnisse Bericht erstatten können.
 
 Lehrstoff:
 
-- 3. Klasse (2 Wochenstunden):
+- 3. Klasse (10 Wochenstunden):
 
-Spinnerei:
-
-Faseraufbereitung, Spinnverfahren.
-
-Weberei:
-
-Vorbereitung; Bindungsarten, Webverfahren.
-
-Wirkerei und Strickerei:
-
-Maschenbildende Elemente, Maschenbildungsvorgänge. Bindungen.
-
-Spezielle Textiltechniken:
-
-Vliesstoffe, Tufting, Stickerei, Bobinettechnik. Technische und funktionelle Gewebe.
+Im übrigen siehe Anlage 1A.2.1
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis, weshalb dem Stand der Technik angepaßten Lehrinhalten besondere Bedeutung zukommt.
+Siehe Anlage 1A.2. 1
 
-Modelle, Bildtafeln, Skizzenblätter und Handbücher erhöhen die Anschaulichkeit des Unterrichtes.
-
-18. TEXTILE FASERSTOFFE
-
-Siehe Anlage 1B.5.1
-
-- 19. WERKSTÄTTENLABORATORIUM
+- 20. GRUNDLAGEN DES MASCHINENBAUES
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die in der Praxis des Fachgebietes anfallenden Aufgaben, die über den Rahmen der Werkstättenausbildung hinausgehen, lösen und dokumentieren können.
+Der Schüler soll Skizzen, Werkzeichnungen, Schaubilder und Pläne des Ausbildungszweiges lesen und sach- und normgerecht anfertigen können.
 
-Lehrstoff:
+Der Schüler soll die im Ausbildungszweig gebräuchlichsten Maschinenteile kennen.
 
-- 3. Klasse (4 Wochenstunden):
-
-Stoffgebiet Qualitätskontrolle:
-
-Bestimmung und Beurteilung von Faserstoffen, Bestimmung der Kennwerte von Fasern, Garnen, Zwirnen und textilen Flächengebilden. Mikroskopie. Fehlererkennung.
-
-Stoffgebiet Planung:
-
-Einsatz von Personal, Material und Maschinen. Erstellung von
-
-Produktionsplänen.
-
-Stoffgebiet elektronische Datenverarbeitung:
-
-Anwendung der elektronischen Datenverarbeitung zur Unterstützung von Materialwirtschaft. Planung. Prozeß- und Produktüberwachung. Farbmetrik, Farbrezeptur.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der textilchemischen Praxis. Die Durchführung von Projekten fördert sowohl die Praxisnähe als auch das selbständige Arbeiten der Schüler.
-
-Besondere Bedeutung kommt dem Energieverbrauch und der Kalkulation sowie den Schutz- und Sicherheitsmaßnahmen zu. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
-
-20. WERKSTÄTTE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe gewandt handhaben und instand halten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Roh- und Hilfsstoffe kennen.
-
-Der Schüler soll facheinschlägige praktische Tätigkeiten gewandt ausführen können.
-
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Der Schüler soll einfache technische Berechnungen durchführen können.
 
 Lehrstoff:
 
 - 1. Klasse (3 Wochenstunden):
 
-Grundausbildung:
+Elemente des Maschinenbaues:
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Umgang mit Chemikalien, Farbstoffen und Hilfsmitteln (Messen, Wägen); Handhabung der maschinellen Einrichtungen. (Warenvorbehandlung für Färbung und Druck, Bleichen und optisches Aufhellen).
+Handhabung der Zeichengeräte, Normschrift, Zeichnen mit Bleistift und Tusche, Zeichnungsnormen, Maßeintragung, Passungen und Toleranzen. Skizzieren und Darstellen einfacher technischer Körper in den drei Hauptrissen. Herstellen normgerechter, pausfähiger Werkzeichnungen nach Vorlagen und Modellaufnahmen.
 
-Textilpflege:
+Stücklistenerstellung.
 
-Wäscherei (Merken, Sortieren nach Pflegekennzeichnung und Textilauszeichnungsverordnung). Waschverfahren. (Ein- und Mehrlaugenverfahren, Temperatur). Waschrezeptberechnungen, Entwässern und Trocknen, Bügeln, Pressen, Mangeln. Chemischreinigung (Merken; Sortieren nach Pflegekennzeichnung und Textilauszeichnungsverordnung). Zusammenstellung der Reinigungschargen (Material, Farben, Artikel). Reinigen in Perchlorethylen. Formgebung.
+Maschinenelemente:
 
-- 2. Klasse (7 Wochenstunden):
+Elemente zur Bewegungs- und Leistungsübertragung. Elemente zur Fortleitung von Gasen, Flüssigkeiten und festen Stoffen.
 
-Textilveredlung:
+Mechanik:
 
-Entwässern, Trocknen und Thermofixieren von Textilien, Färbeverfahren (Jigger, Foulard, Haspelkufe), Farbkarten, Rezepte, Tabellen. Nachbehandlungsverfahren.
+Kraft, Moment, Gleichgewicht.
 
-Textilpflege:
+- 2. Klasse (2 Wochenstunden):
 
-Chemischreinigung (Vordetachur, Reinigung in verschiedenen organischen Lösungsmitteln; Nachdetachur). Formgebung. Spezielle Ausrüstungsverfahren in organischen Lösungsmitteln. Wartung und Pflege des Maschinenparks.
+Festigkeit:
 
-- 3. Klasse (9 Wochenstunden):
+Zug-, Druck-, Schub-, Biege- und Torsionsbeanspruchung, Verdrehung,
 
-Textilveredlung:
+Dauer- und Standfestigkeit.
 
-Musterfärben aller üblichen Faserarten, Färben unter Hochtemperatur-Bedingungen, Korrektur von Fehlfärbungen, Vorbehandeln von Druckböden, Ätzfondfärbungen.
+Hydromechanik:
 
-Appretur:
+Statik und Dynamik.
 
-Chemische und mechanische Appreturverfahren auf verschiedenen Materialien, Knitterfreiausrüstung, Krumpffreiausrüstung, wasserabweisende Ausrüstung, Trocknung mit Voreilung, Dekatieren. Sonderverfahren (Beschichten und Kaschieren).
+Mischvorgänge:
 
-Druckerei:
+Stoff- und Energiebilanzen.
 
-Druckschablonen (Herstellen von Folien und Schablonen, Musterübertragung auf Schablonen). Druckpastenherstellung (Ansetzen von Verdickungen und Verschnittverdickungen, Herstellen von Stammfarben, Farbverschnitten und Farbmischungen; Farbenatlas, Computerrezepterstellung). Flach- und Rotationsfilmdruck, Direkt-, Ätz- und Reservedruck, spezielle Drucktechniken. Drucknachbehandlung (Dämpf- und Hitzefixierung, Drucknachwäsche, Endfertigung und Endkontrolle, Wartung und Pflege des Maschinenparks).
+Wärmeübertragung:
+
+Leitung, Konvektion, Strahlung.
 
 Didaktische Grundsätze:
 
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Apparate und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände von besonderer Wichtigkeit. Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Ausbildungszweiges.
 
-Damit der Schüler mit der Werkstättenorganisation textilchemischer Betriebe vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Auftrag bis zur Kontrolle kennenlernt. Der Praxisbezug wird durch Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht.
+Um die in der Bildungs- und Lehraufgabe geforderten Fertigkeiten zu erlangen, kann der Unterricht auch im unbedingt erforderlichen Ausmaß durch Hausarbeit ergänzt werden.
 
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+Normenblätter, Modelle, Bildtafeln, Skizzenblätter und Handbücher sind wichtige Unterrichtsmittel.
 
-21. PFLICHTPRAKTIKUM
+Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit dem Lehrer des Pflichtgegenstandes „Physik und angewandte Physik“ erforderlich.
 
-Siehe Anlage 1B.
+Das durchschnittliche Ausmaß der Konstruktionsübungen beträgt in der 1. Klasse 2 Wochenstunden.
 
-## B. FREIGEGENSTÄNDE
+- 21. APPARATE- UND ANLAGENBAU
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die Praxis des Fachgebietes wichtigen Apparate und Maschinen der Verfahrens- und Energietechnik kennen. Der Schüler soll die einschlägigen Normen und Vorschriften kennen.
+
+Lehrstoff:
+
+- 3. Klasse (2 Wochenstunden):
+
+Arbeits- und Kraftmaschinen:
+
+Wasserkraftmaschinen, Dampfkraftmaschinen, Verbrennungskraftmaschinen, Gasturbinen, Pumpen und Verdichter. Kessel und Feuerungsanlagen. Zerkleinerungsmaschinen. Mechanische und pneumatische Förder- und Aufbereitungsanlagen. Dosierapparate, Lager.
+
+Werkstoffe im Apparatebau:
+
+Werkstoffe, Normen, Spannungszustände, Druckbehälter.
+
+Mechanische Stofftrennung und Stoffvereinigung:
+
+Sedimentation, Hydroklassierung, Siebung, Sichtung, Filtration, Zentrifugen, Gasreinigen, Sortieren. Kneten, Mischen, Rühren, Kompaktieren, Agglomerieren.
+
+Thermische Verfahrenstechnik:
+
+Verdampfen, Wärmetauscher, Destillation, Sorption, Extraktion, Kreisprozesse (Wärme- und Kälteanlagen), Trocknung, Kristallisation, Reaktoren.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der chemisch-technischen Praxis, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu- achten sein wird.
+
+- 22. ELEKTROTECHNIK, ELEKTRONIK UND REGELUNGSTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für das Fachgebiet bedeutsamen Gesetze, Bauteile und Anlagen der Gleich- und Wechselstromtechnik, der Elektronik und der Regelungstechnik kennen. Der Schüler soll die elektrotechnischen Vorschriften und Normen, insbesondere hinsichtlich der Sicherheitsmaßnahmen gegen elektrische Unfälle, kennen und anwenden können.
+
+Lehrstoff:
+
+- 3. Klasse (2 Wochenstunden):
+
+Gleich- und Wechselstromtechnik:
+
+Größen, Gesetze.
+
+Elektrische Maschinen und Geräte:
+
+Generatoren, Elektromotoren.
+
+Elektrische Anlagen:
+
+Installation, Gefahren des elektrischen Stromes, Überstromschutz,
+
+Berührungsschutz.
+
+Elektronik:
+
+Bauelemente und Schaltungen.
+
+Regelungstechnik:
+
+Elemente von Regelkreisen, Standardschaltungen.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Die Anschaulichkeit wird durch Modelle und zeichnerische Darstellungen sowie durch Übungen im Elektrolaboratorium erhöht.
+
+23. BETRIEBSTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll häufige Probleme der betrieblichen Praxis bewältigen.
+
+Der Schüler soll Verhaltensmotive und Interessenkonflikte analysieren können und Techniken der Konfliktbeseitigung beherrschen. Es soll zweckmäßige Verhaltensweisen gegenüber Kollegen, Vorgesetzten, Mitarbeitern und Kunden anwenden. Er soll Kosten kontrollieren können.
+
+Der Schüler soll auch Kenntnisse über die umweltbezogenen Konsequenzen für die Mitarbeit in einem Chemiebetrieb erlangen.
+
+Lehrstoff:
+
+- 3. Klasse (4 Wochenstunden):
+
+Aufbauorganisation:
+
+Organisationsziele und -formen, Betriebsfunktionen, Organigramme
+
+typischer Unternehmen.
+
+Arbeitsbewertung und Lohnwesen:
+
+Lohndifferenzierung, Akkordlohn, Prämienlohnsysteme.
+
+Betriebsabrechnung:
+
+Aufgaben der modernen Kostenrechnung, Kostenarten, Kostenstellenrechnung, Kalkulationsverfahren, Plankostenrechnung, Deckungsbeitragsrechnung.
+
+Ablauforganisation in der Fertigung:
+
+Ziele, Arbeitspapiere, Rezepturlistenorganisation,
+
+Auftragsbearbeitung; Terminplanung, Netzplantechnik, Logistik und Materialwesen.
+
+Arbeitsstudien und Zeitwesen:
+
+Begriffe, Ablaufabschnitte, Methoden der Zeitermittlung,
+
+Vorgabezeitbestimmung, Arbeitsgestaltung.
+
+Chemische Betriebstechnik:
+
+Sanierung, Erweiterung und Neubau einer Chemieanlage (umweltrechtliche und sicherheitstechnische Erfordernisse). Chemikalienhandhabung (außer- und innerbetrieblicher Transport, Lagerung und Entsorgung gefährlicher Güter, Arbeitnehmerschutz).
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Problemstellung in der betrieblichen Praxis und ihr fachübergreifender Charakter.
+
+Der Situation der Praxis entsprechend, wird jedes Fallbeispiel von einem einzelnen Schüler oder von einer Kleingruppe gelöst, wobei der Schulung der Selbständigkeit, der Selbstsicherheit und des Verantwortungsbewußtseins an Aufgaben zunehmen- der Komplexität besondere Bedeutung zukommt.
+
+Als besonders motivierend und praxisnahe erweist sich die Bearbeitung von Problemen, die auf Außenkontakte (Exkursionen und Lehrausgänge in anderen Unterrichtsgegenständen, Vorträge schulfremder Personen, Pflichtpraktikum) zurückgehen. In diesem Zusammenhang können auch Aufgaben, die Kontakte mit Wirtschaft und Verwaltung erfordern, als Hausübung an Kleinteams vergeben werden.
+
+- 24. WERKSTÄTTENLABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der Praxis des Ausbildungszweiges anfallenden Arbeiten des Neubaues und der Wartung von Anlagen sowie der Produktionstechnik selbständig durchführen können.
+
+Lehrstoff:
+
+- 2. Klasse (3 Wochenstunden):
+
+Stoffgebiet Rohrleitungsbau:
+
+Anfertigen eines Installationsplanes für feste, flüssige und gasförmige Medien. Umsetzung eines Installationsplanes in Teilschritten (Kunststoff-, Metall-, Keramik-, Gasverarbeitung). Pumpen (Arten, Werkstoffe, Einbau, Ausbau). Absperrvorrichtung (Arten, Werkstoffe, Einbau, Ausbau). Prüfmethoden (Dichtheitsprüfung, Mengenmessung).
+
+Stoffgebiet Elektroinstallation:
+
+Niederspannungsinstallation. Montage, Inbetriebnahme von Verteil-, Sicherungs- und Schalteinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen. Anschluß, Inbetriebnahme und Funktionsprüfung von Stromverbrauchern.
+
+Stoffgebiet Produktionstechnik:
+
+Urformen, Umformen, Verbinden, Trennen und Eigenschaftsändern unter
+
+Verwendung verschiedener Werkstoffe.
+
+Stoffgebiet Steuerungstechnik:
+
+Pneumatische Steuerungen (Symbole, Schaltpläne, einfache Anlagen).
+
+Stoffgebiet Prozeßautomation:
+
+Computergestützte Steuerungs- und Regelungsaufgaben.
+
+Stoffgebiet Arbeitsvorbereitung:
+
+Kalkulation, Kostenrechnung.
+
+- 3. Klasse (2 Wochenstunden):
+
+Stoffgebiet Apparate, Anlagen, Werkzeuge:
+
+Inbetriebnahme, Bedienen, Überwachen, Pflegen und Instandhalten.
+
+Stoffgebiet Werkstoffe:
+
+Durchführen einfacher Arbeiten (Verwendung verschiedener Werkstoffe).
+
+Stoffgebiet Kunststofftechnik:
+
+Verarbeitung von Thermoplasten und Duroplasten, Klebe- und Beschichtungstechnik.
+
+Stoffgebiet Fördern und Lagern:
+
+Innerbetrieblicher Transport, Lagern von Stoffen (fest, flüssig, gasförmig).
+
+Stoffgebiet Elektroinstallation:
+
+Elektronische Standardschaltungen.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in der beruflichen Praxis. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes gefordert.
+
+- 25. PFLICHTPRAKTIKUM
+
+Siehe Anlage 1 B.
+
+## FREIGEGENSTÄNDE
 
 STENOTYPIE
 
-Siehe Anlage 1B.
+Siehe Anlage 1 B.
 
-## LEBENDE FREMDSPRACHE
+LEBENDE FREMDSPRACHE
 
-(Englisch)
+Siehe Anlage 1 B.
+
+PHYSIK UND ANGEWANDTE PHYSIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll einfache Berechnungsverfahren der Mechanik und der Thermodynamik beherrschen.
+
+Lehrstoff:
+
+- 1. Klasse (2 Wochenstunden):
+
+Mechanik des Massenpunktes:
+
+Zusammengesetzte Bewegung, die Newtonschen Axiome, Dynamik der Rotation.
+
+Mechanik deformierbarer Körper:
+
+Spannung, Dehnung.
+
+Aggregatzustände:
+
+Joule-Thomson-Effekt (Gasverflüssigung, Wärmepumpe).
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Ausbildungszweiges. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen vom experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von der Erläuterung der gewonnenen Erkenntnisse an Beispielen aus dem Bereich der Chemie.
+
+ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+
+Siehe Anlage 1A.2.1
+
+AKTUELLE FACHGEBIETE
 
 Siehe Anlage 1B.
 
@@ -668,28 +964,12 @@ BETRIEBSWIRTSCHAFT
 
 Siehe Anlage 1B.
 
-AKTUELLE FACHGEBIETE
-
-Siehe Anlage 1B.
-
-MATHEMATIK UND ANGEWANDTE MATHEMATIK
-
-Siehe Anlage 1B.5.1
-
-C. UNVERBINDLICHE ÜBUNGEN
+## UNVERBINDLICHE ÜBUNGEN
 
 LEIBESÜBUNGEN
 
 Siehe Anlage 1B.
 
-## D. FÖRDERUNTERRICHT
-
-## DEUTSCH
-
-## LEBENDE FREMDSPRACHE
-
-## (Englisch)
-
-MATHEMATIK UND ANGEWANDTE MATHEMATIK
+FÖRDERUNTERRICHT
 
 Siehe Anlage 1B.
