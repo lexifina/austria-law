@@ -1,12 +1,10 @@
-Anlage 1B.5.4
+Anlage 1B.5.7
 
--------------
+-----------------
 
-LEHRPLAN DER FACHSCHULE FÜR TEXTILTECHNIK,
+## FACHSCHULE FÜR MODE UND BEKLEIDUNGSTECHNIK FÜR HÖRBEHINDERTE
 
-Ausbildungszweig Maschinstrickerei
-
-I. STUNDENTAFEL
+I. Stundentafel
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -14,502 +12,360 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden *4) Lehr-
+Wochenstunden Lehrver-
 
-Klasse ver-
+A. Pflichtgegenstände pflich-
 
-Pflichtgegenstände *3) Summe pflich-
+Klasse tungs-
 
-1. 2. 3. tungs-
-
-gruppe
+1. 2. 3. Summe gruppe
 
 ---------------------------------------------------------------------
 
-1 Religion ........................ 2 2 2 6 (III)
+KERNBEREICH
 
-2 Deutsch ......................... 3 2 2 7 (I)
+1. Religion ........................ 2 2 2 6 (III)
 
-3 Lebende Fremdsprache (Englisch) . 2 2 - 4 (I)
+2. Deutsch ......................... 2 2 2 6 (I)
 
-4 Geschichte ...................... - 2 - 2 (III)
+3. Sprach- und Sprecherziehung ..... 2 2 2 6 III
 
-5 Geographie und Wirtschaftskunde . 2 - - 2 (III)
+4. Geschichte und Kultur ........... - 2 - 2 III
 
-6 Wirtschaftliche Bildung,
+5. Wirtschaftsgeographie ........... 2 - - 2 III
 
-Rechtskunde und Politische Bildung - 2 2 4 III
+6. Biologie und Ökologie ........... 2 - - 2 III
 
-7 Leibesübungen ................... 2 2 2 6 (IVa)
+7. Politische Bildung und Recht .... - - 2 2 III
 
-8 Mathematik und angewandte
+8. Betriebswirtschaft .............. - 2 2 4 II
 
-Mathematik ...................... 3 2 - 5 (I)
+9. Rechnungswesen *1) .............. 2 2 2 6 I
 
-9 Chemie, angewandte Chemie und
+10. Wirtschaftsinformatik ........... 1 - - 1 I
 
-Umwelttechnik ................... 2 1 - 3 II
+11. Textverarbeitung *1) ............ 1 - - 1 III
 
-10 Textverarbeitung ................ 2 - - 2 IVb
+12. Leibesübungen ................... 2 2 2 6 (IVa)
 
-11 Maschinenkunde und
+13. Fertigungsplanung und
 
-Elektrotechnik .................. 2 2 2 6 I
+Arbeitsorganisation *1) ....... - 2 2 4 II
 
-12 Textile Faserstoffe ............. 2 2 - 4 II
+14. Textiltechnologie ............... 1 2 2 5 III
 
-13 Stickereizeichnen ............... 3 3 4 10 (III)
+15. Entwurf- und Modezeichnen ....... 2 1 2 5 (IVa)
 
-14 Stickerei ....................... 3 3 4 10 I
+16. Schnittkonstruktion, Gradieren
 
-15 Mechanische Textiltechnologie ... - - 2 2 II
+und Modellgestaltung mit CAD .... 2 2 2 6 II
 
-16 Werkstättenlaboratorium ......... - - 4 4 III
+17. Technologie der
 
-17 Werkstätte ...................... 12 15 16 43 (Va)
+Bekleidungsmaschinen ............ 1 1 - 2 II
 
----------------------------------------------------------------------
+18. Werkstätte und
 
-Gesamtwochenstundenzahl ... 40 40 40 120
-
-18 Pflichtpraktikum ................ mindestens vier Wochen vor
-
-Eintritt in die letzte Klasse.
+Fertigungstechnik ............... 15 11 *2) 26 V
 
 ---------------------------------------------------------------------
 
-Wochenstunden *4) Lehr-
+37 33 22 92
 
-Klasse ver-
+ERWEITERUNGSBEREICH
 
-Freigengenstände *3) Summe pflich-
+a) Ausbildungsschwerpunkte *2)
 
-1. 2. 3. tungs-
+Bekleidungstechnik
 
-gruppe
+Projektmanagement .............. - 4 4 8 II
 
----------------------------------------------------------------------
+Projektwerkstätte .............. - - 11 11 V
 
-Stenotypie ....................... 2 2 - 4 (V)
+Modeatelier
 
-Lebende Fremdsprache (Englisch) .. - - 2 2 (I)
+Projektmanagement .............. - 4 4 8 II
 
-Betriebswirtschaft ............... - - 2 2 II
+Projektwerkstätte .............. - - 11 11 V
 
-Mathematik und angewandte
+Modedesign
 
-Mathematik ..................... - - 2 2 (I)
+Projektmanagement ............... - 4 4 8 II
 
-Aktuelle Fachgebiete *1)
+Projektwerkstätte ............... - - 11 11 V
 
-(. . .) (bis zu) ............... - 2 2 4 I bis IV
+b) Schulautonome
 
----------------------------------------------------------------------
+Pflichtgegenstände *2) ......... 2 2 2 6
 
-Unverbindliche Übungen *3)
+Pflichtgegenstände mit erhöhtem
 
----------------------------------------------------------------------
+Stundenausmaß *3)
 
-Leibesübungen .......... (bis zu) 2 2 2 6 (IVa)
+Seminare:
 
----------------------------------------------------------------------
+Fremdsprachenseminar *4) I
 
-Förderunterricht *3)
+Betriebsorganisatorisches Seminar I
 
----------------------------------------------------------------------
+Allgemeinbildendes Seminar III
 
-Deutsch .......................... *2) (I)
+Fachtheoretisches Seminar III
 
-Lebende Fremdsprache (Englisch) .. *2) (I)
-
-Mathematik und angewandte
-
-Mathematik ..................... *2) (I)
+Praxisseminar IV
 
 ---------------------------------------------------------------------
 
-*1) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+Pflichtgegenstände gesamt 39 39 39 117
 
-*2) Bei Bedarf in jeder Klasse, in der der entsprechende Pflichtgegenstand vorgesehen ist, je 1 oder 2 Kurse zu jeweils höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+---------------------------------------------------------------------
 
-*3) Siehe Anlage 1B, Abschnitt Ia.
+Wochenstunden Lehrver-
 
-*4) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
+pflich-
+
+Klasse tungs-
+
+1. 2. 3. Summe gruppe
+
+---------------------------------------------------------------------
+
+B. Pflichtpraktikum
+
+4 Wochen Betriebspraxis zwischen der 2. und 3. Klasse.
+
+---------------------------------------------------------------------
+
+C. Freigegenstände und unverbindliche Übungen *2)
+
+---------------------------------------------------------------------
+
+D. Förderunterricht *2)
+
+Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+
+---------------------------------------------------------------------
+
+Deutsch ............................ (2) (2) (-) (4) (I)
+
+Sprach- und Sprecherziehung ........ (2) (2) (-) (4) III
+
+Rechnungswesen ..................... (2) (2) (-) (4) I
+
+Schnittkonstruktion, Gradieren
+
+und Modellgestaltung mit CAD ..... (2) (2) (-) (4) II
+
+---------------------------------------------------------------------
+
+*1) Mit Computerunterstützung.
+
+*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie im gleichnamigen Pflichtgegenstand.
+
+*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
-Siehe Anlage 1B.
+Die Fachschule für Mode und Bekleidungstechnik für Hörbehinderte hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, den Schülern jene Kenntnisse und Fertigkeiten zu vermitteln, die unmittelbar zur Ausübung der Berufe in der Bekleidungswirtschaft befähigen.
 
-III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Der Lehrplan umfaßt die Ausbildung in allgemeinbildenden, kaufmännischen, fachtheoretischen und fachpraktischen Unterrichtsgegenständen sowie ein Pflichtpraktikum als Vorbereitung für den Eintritt in das Berufsleben.
 
-Siehe Anlage 1B.
+Die wesentlichen Ziele der Ausbildung sind Persönlichkeitsbildung, berufliche Mobilität und Flexibilität, Kreativität, Kritikfähigkeit und soziales Engagement, Kommunikationsfähigkeit in der Muttersprache
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsprobleme unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz moderner technischer Hilfsmittel zu lösen.
 
-Siehe Anlage 1B.
+Der Schüler soll befähigt werden, verantwortungsbewußt und ganzheitlich zu denken und zu handeln. Ausgestattet mit theoretischem Wissen und praktischem Können, soll er zu einer verantwortungsvollen Haltung im Umgang mit Menschen herangeführt werden.
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+Er soll sich mit der Gesellschaft, der Kultur und der Wirtschaft Österreichs und Europas auseinandersetzen und die wechselseitige Abhängigkeit von Wirtschaft und Umwelt sowie die Bedeutung der Zusammenarbeit der Staaten der Europäischen Union mit anderen Staaten Europas und der Welt erkennen.
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-GRUNDSÄTZE
+siehe Anlage 1B.5.6
 
-## A. PFLICHTGEGENSTÄNDE
+IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+
+Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
+
+Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den allgemeinbildenden und kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zur Bekleidungswirtschaft herzustellen.
+
+Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
+
+Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
+
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
+
+Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
+
+Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
+
+In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit auch die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
+
+Der Unterricht ist nach den individuellen Möglichkeiten der Schüler und auf weitgehende individuelle Förderung auszurichten. Wegen der gradmäßig verschieden schweren Hörschädigung und der sich daraus ergebenden Sprach- und Sprechmängel sind analoge Lehr-, Lern- und Prüfungsvorgänge wie bei Hörenden nur beschränkt übertragbar. Es sind daher behinderungsspezifische methodisch-didaktische Überlegungen anzustellen, die dem Erreichen des Bildungsziels dienen sollen.
+
+V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+
+siehe Anlage 1B.5.6
+
+## VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN
+
+## UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE
+
+## EINZELNEN SCHULSTUFEN
+
+## A. Pflichtgegenstände
+
+## KERNBEREICH
 
 2. DEUTSCH
 
-Siehe Anlage 1B.
-
-## 3. LEBENDE FREMDSPRACHE
-
-(Englisch)
-
-Siehe Anlage 1B.
-
-4. GESCHICHTE
-
-Siehe Anlage 1B.
-
-- 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
-
-Siehe Anlage 1B.
-
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
-
-Siehe Anlage 1B.
-
-7. LEIBESÜBUNGEN
-
-Siehe Anlage 1B.
-
-- 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-
-Siehe Anlage 1B.5.1
-
-- 9. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
-
-Siehe Anlage 1B.5.1
-
-10. TEXTVERARBEITUNG
-
-Siehe Anlage 1B.5.1
-
-- 11. MASCHINENKUNDE UND ELEKTROTECHNIK
-
-Siehe Anlage 1B.5.1
-
-12. TEXTILE FASERSTOFFE
+siehe Anlage 1B.5.6
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die in der Textilindustrie verarbeiteten Rohstoffe und Halbfabrikate, ihre Eigenschaften und Bedeutung für die Verarbeitung sowie ihren Einsatz und die damit verbundenen Kennzeichnungspflichten kennen.
+Der Schüler soll
+
+- - die Sprach- und Sprechfertigkeit durch artikulatorische, inhaltsbezogene und formale Sprachübungen mündlich verbessern können;
+
+- - mit Hörenden besser kommunizieren können.
 
 Lehrstoff:
 
-- 1. Klasse (2 Wochenstunden):
+- 1. Klasse:
 
-Natürliche Faserstoffe:
+Artikulationsübungen; rhythmisches Sprechen mit Beachtung von Klanghöhen.
 
-Gewinnung, Eigenschaften und Einsatz.
+Abschluß von Sinneinheiten. Verbesserung der Atmung.
 
-Chemiefasern:
+Sprachlicher Ausdruck:
 
-Eigenschaften, Erzeugung, Einsatz.
+Berichte, Gespräche, Beobachtungen in mündlicher Form.
 
-Fasermodifikation:
+Sprachauffassung:
 
-Mechanische und chemische Verfahren, Mischungen.
+Lesen bekannter und unbekannter Texte in bearbeiteter Form für Hörbehinderte. Ablesen unter verschiedenen erschwerenden Umständen unter Vermeidung von Überartikulation.
 
-Vorschriften und Normen:
+- 2. Klasse:
 
-Textilkennzeichnung, Textilpflegekennzeichnung.
+Artikulationsübungen, Atmungsübungen.
 
-- 2. Klasse (2 Wochenstunden):
+Setzen von Akzentgruppen zur besseren Verständlichkeit.
 
-Stickereianalyse:
+Sprachlicher Ausdruck:
 
-Stickgrund, Garn, Bohrung, Farbwechsel, Stichführung, Stichzahl,
+Erzählen und berichten von Erlebnissen. Gespräche im Alltag. Konversationsübungen. Umgangssprachliche Redewendungen.
 
-Garnverbrauch; Verlust.
+Sprachauffassung:
 
-Kostenfaktoren:
+Ableseübungen. Lesen bekannter und unbekannter Texte, zum Teil nicht vereinfacht. Lesen von Gebrauchstexten (Ankündigungen, Verbotstafeln, Gebrauchsanweisungen).
 
-Sticken, Schererei, Ausschneiden, Bleichen, Adjustieren, Färben,
+- 3. Klasse:
 
-Drucken, Ausrüstung; Endkontrolle.
+Artikulationskorrekturen. Rhythmisierung von Wörtern, Wortgruppen, Sätzen. Atmungsübungen.
 
-Didaktische Grundsätze:
+Sprachlicher Ausdruck:
 
-Hauptkriterium für die Lehrstoffauswahl ist der Einsatz der Faserstoffe in der textilen Produktion, weshalb besonders auf den Stand der Fasertechnologie angepaßte Lehrinhalte zu achten sein wird. Der Einfluß der Fasereigenschaften auf das textile Endprodukt erfordert besonders die Darstellung der Wechselwirkung von Fasereigenschaften, Verarbeitungsmethoden und Verwendungszweck.
+Referate. Stellungnahmen. Diskussion. Sachliche Gespräche und Unterhaltungsgespräche.
 
-13. STICKEREIZEICHNEN
+Sprachauffassung:
 
-Bildungs- und Lehraufgabe:
+Ableseübungen aus verschiedenen Positionen und Entfernungen, mit und ohne Gegenlicht. Lesen verschiedener längerer Texte. Gebrauchstexte (Bericht, Inserat, Protokoll, Gesuch, Lebenslauf, Protokoll, Betriebsordnung, Gesetzestext).
 
-Der Schüler soll die in der Praxis des Fachgebietes gebräuchlichen Techniken zur Herstellung von Stickereientwürfen kennen, und er soll Stickereientwürfe fachgerecht vergrößern können. Er soll Vorlagen abändern und ergänzen können.
+- 4. GESCHICHTE UND KULTUR
 
-Lehrstoff:
+siehe Anlage 1B.5.6
 
-- 1. Klasse (3 Wochenstunden):
+- 5. WIRTSCHAFTGEOGRAPHIE
 
-Schrift:
+siehe Anlage 1B.5.6
 
-Schriftarten, Monogramme.
+- 6. BIOLOGIE UND ÖKOLOGIE
 
-Entwürfe:
+siehe Anlage 1B.5.6
 
-Rapportübungen, Ornamente, Formgestaltung.
+- 7. POLITISCHE BILDUNG UND RECHT
 
-Technik:
+siehe Anlage 1B.5.6
 
-Rapportpapier, Vergrößerer, Rapportberechnungen; Vergrößerung.
+- 8. BETRIEBSWIRTSCHAFT
 
-Zeichnen:
+siehe Anlage 1B.5.6
 
-Ausziehübungen, Sticharten, Darstellung von Effekten.
+9. RECHNUNGSWESEN
 
-- 2. Klasse (3 Wochenstunden):
+siehe Anlage 1B.5.6
 
-Muster:
+- 10. WIRTSCHAFTSINFORMATIK
 
-Bordüre, Gallon, Band, Allover, Einsatz; modische Artikel.
+siehe Anlage 1B.5.6
 
-Zeichnen:
+- 11. TEXTVERARBEITUNG
 
-Musterblätter, Stickvorlagen.
+siehe Anlage 1B.5.6
 
-- 3. Klasse (4 Wochenstunden):
+- 12. LEIBESÜBUNGEN
 
-Musterelemente:
+siehe Anlage 1B.5.6
 
-Spachteln, Bohrware (Höhl, Birnenlöcher, Lochstickerei, Steffel),
+- 13. FERTIGUNGSPLANUNG UND ARBEITSORGANISATION
 
-Fülleffekte, Ätzstickerei, Tüll.
+siehe Anlage 1B.5.6
 
-Vergrößern:
+- 14. TEXTILTECHNOLOGIE
 
-Große Muster, mehrfarbige Muster; Berücksichtigung verschiedener
+siehe Anlage 1B.5.6
 
-Materialien.
+- 15. ENTWURF- UND MODEZEICHNEN
 
-Didaktische Grundsätze:
+siehe Anlage 1B.5.6
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Die Koordination der Unterrichtsplanung mit den Pflichtgegenständen „Stickerei“ und „Werkstätte“ verbessert das Verständnis für die Zusammenhänge zwischen Entwurf, Stickereizeichnung und Stickmuster.
+- 16. SCHNITTKONSTRUKTION, GRADIEREN UND MODELLGESTALTUNG MIT CAD
 
-Das künstlerische und technische Engagement wird durch den Besuch von Ausstellungen und Ateliers gefördert.
+siehe Anlage 1B.5.6
 
-14. STICKEREI
+- 17. TECHNOLOGIE DER BEKLEIDUNGSMASCHINEN
 
-Bildungs- und Lehraufgabe:
+siehe Anlage 1B.5.6
 
-Der Schüler soll über Kenntnisse der Arbeitsvorgänge, Hilfsmittel und maschinellen Einrichtungen zur Herstellung von Stickereien verfügen.
+- 18. WERKSTÄTTE UND FERTIGUNGSTECHNIK
 
-Lehrstoff:
+siehe Anlage 1B.5.6
 
-- 1. Klasse (3 Wochenstunden):
+ERWEITERUNGSBEREICH
 
-Maschinen:
+  - a) Ausbildungsschwerpunkte
 
-Handstickmaschine, Schiffchenstickmaschine, Großstickautomat,
+BEKLEIDUNGSTECHNIK
 
-Mehrkopfautomat; Hilfsmaschinen.
+siehe Anlage 1B.5.6
 
-Stichbildung:
+MODEATELIER
 
-Einfadensystem, Zweifadensystem.
+siehe Anlage 1B.5.6
 
-Nadelsteuerung:
+MODEDESIGN
 
-Pantograph, Nadelexzenter, Schiffchenexzenter, Nadeltypen.
+siehe Anlage 1B.5.6
 
-Sticharten:
+  - b) Schulautonome Pflichtgegenstände
 
-Fahrungen, Steppstiche, Plattstiche, Füllungen.
+siehe Anlage 1B.5.6
 
-Sticktechnik:
+PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
 
-Stickböden, Garne; einfache Muster, Rapport.
+siehe Anlage 1B.5.6
 
-- 2. Klasse (3 Wochenstunden):
+SEMINARE
 
-Maschineneinstellung:
+siehe Anlage 1B.5.6
 
-Exzenter, Garnspannung, Sperrzeug, Nadeln, Bohrer.
+B) Pflichtpraktikum
 
-Fehler und Fehlerursachen:
+siehe Anlage 1B.5.6
 
-Erkennung, Behebung.
+C. Freigegenstände und Unverbindliche Übungen
 
-Steuerungselemente:
+siehe Anlage 1B.5.6
 
-Lochkarte, Automat.
+D. Förderunterricht
 
-Sticktechnik:
-
-Sprengfäden, Fahrungen, Bohren (Stäffel, zusammenhängende Löcher, Birnenlöcher), Monogramme.
-
-Musterübertragung:
-
-Punchen, Repetieren.
-
-- 3. Klasse (4 Wochenstunden):
-
-Automat:
-
-Lochkarten, Abtastsysteme, moderne Steuerungen, Rapportwechsel,
-
-Montage.
-
-Mehrkopfautomat:
-
-Vergleich mit Großstickmaschine; Steuerung, Programmierung,
-
-Wartung.
-
-Punchen und Repetieren:
-
-Mechanische Systeme, Kartenarten; elektronische Systeme.
-
-Sticktechnik:
-
-Bohren (Höhle, Spachteln, Picots); wechselfärbige Muster, Emblems,
-
-Ätztechnik.
-
-Musterübertragung:
-
-Repetieren, Spiegeln, Drehen; Übertragung auf andere Datenträger.
-
-Datenträger:
-
-Lochkarte, Achtkanalstreifen, Magnetband, Diskette; Lesen, Korrektur.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes, weshalb besonders auf den Stand der Technik angepaßte Lehrinhalte zu achten sein wird. In diesem Zusammenhang bewährt sich die Erläuterung der Arbeitsverfahren unter Bedachtnahme auf die Eigenschaften des Endproduktes. Daher kommt dem Einsatz der Maschinen in anwendungstechnischer Sicht größere Bedeutung zu als der technologischen Detailfunktion.
-
-Bildtafeln, Skizzenblätter, Firmenunterlagen und das Anlegen einer Mustersammlung mit Fertigungs- und Steuerungsunterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-
-- 15. MECHANISCHE TEXTILTECHNOLOGIE
-
-Siehe Anlage 1B.5.3
-
-- 16. WERKSTÄTTENLABORATORIUM
-
-Siehe Anlage 1B.5.1
-
-17. WERKSTÄTTE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Roh- und Hilfsstoffe kennen.
-
-Der Schüler soll facheinschlägige Erzeugnisse nach Fachzeichnungen herstellen sowie facheinschlägige Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können. Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
-
-Lehrstoff:
-
-- 1. Klasse (12 Wochenstunden):
-
-Grundausbildung:
-
-Werkstättenbetrieb; Werkstättenordnung; Unfallverhütung. Handhabung von Textilien (Garne, Stickböden). Warten und Pflegen der Maschinen. Durchführen einfacher Reparaturen. Austausch von Verschleißteilen.
-
-Pantographenstickerei:
-
-Bedienung und Handhabung der Maschinen. Taktübungen am Pantographen. Steppstiche, Plattstiche, Bohreffekte.
-
-Maschinstickerei:
-
-Großmaschinsticken (Bedienung und Handhabung der Maschinen).
-
-- 2. Klasse (15 Wochenstunden):
-
-Pantographenstickerei:
-
-Sticken von Mustern nach Vorlage.
-
-Maschinstickerei:
-
-Großmaschinsticken (Einlaufen der Datenträger aus der Puncherei. Korrektur aufgefundener Fehler). Kleinstickautomaten (Bedienung und Handhabung der Maschinen und Steuersysteme. Erkennen und Beheben von Störungen). Schmieren und Warten der Maschinen.
-
-Puncherei und Repetieren:
-
-Bedienung und Handhabung der Maschinen. Erkennen und Beheben von Störungen. Schmieren und Warten der Maschinen. Herstellung von Datenträgern für Stickautomaten. Repetieren vorhandener Datenträger mit Korrekturen.
-
-Lagerhaltung:
-
-Ausgabe und Übernahme von Material; Materialkartei.
-
-- 3. Klasse (16 Wochenstunden):
-
-Puncherei und Repetieren:
-
-Herstellung von Datenträgern nach anspruchsvollen Vorlagen. Sticktechniken (Ätzware, Bohrware, wechselfärbige Ware, Farb- und Rapportwechsel). Umsetzen von einem Datenträgersystem auf ein anderes. Abändern der hergestellten Datenträger. Punchen von Datenträgern für Kleinstickautomaten.
-
-Maschinstickerei:
-
-Großstickmaschinen (Einstellen der Automaten entsprechend den Sticktechniken). Kleinstickautomaten (Einlaufen der Datenträger aus der Puncherei. Einstellung der Automaten entsprechend den Sticktechniken. Erkennen von fehlerhaften Datenträgern). Montagearbeiten an den verschiedenen Maschinen. Umrüsten; Erstellung eines Wartungs- und Schmierplanes. Elektronische Steuerung (Bedienung und Handhabung der Maschinen. EDV-unterstützte Herstellung von Datenträgern für Großstick- und Kleinstickmaschinen).
-
-Lagerhaltung:
-
-Bedarfsplanung, Bestellung, Eingangskontrolle, Inventur.
-
-Nachstickerei:
-
-Ausbessern der Stickfehler.
-
-Didaktische Grundsätze:
-
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, den Funktionen, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände von besonderer Wichtigkeit. Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisung für die einzelnen Arbeitsschritte erhöht.
-
-Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt.
-
-Der Praxisbezug wird durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht.
-
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
-
-18. PFLICHTPRAKTIKUM
-
-Siehe Anlage 1B.
-
-## B. FREIGEGENSTÄNDE
-
-STENOTYPIE
-
-Siehe Anlage 1B.
-
-## LEBENDE FREMDSPRACHE
-
-(Englisch)
-
-Siehe Anlage 1B.
-
-BETRIEBSWIRTSCHAFT
-
-Siehe Anlage 1B.
-
-MATHEMATIK UND ANGEWANDTE MATHEMATIK
-
-Siehe Anlage 1B.5.1
-
-AKTUELLE FACHGEBIETE
-
-Siehe Anlage 1B.
-
-## C. UNVERBINDLICHE ÜBUNGEN
-
-LEIBESÜBUNGEN
-
-Siehe Anlage 1B.
-
-## D. FÖRDERUNTERRICHT
-
-## DEUTSCH
-
-## LEBENDE FREMDSPRACHE
-
-## (Englisch)
-
-MATHEMATIK UND ANGEWANDTE MATHEMATIK
-
-Siehe Anlage 1B.
+siehe Anlage 1B.5.6

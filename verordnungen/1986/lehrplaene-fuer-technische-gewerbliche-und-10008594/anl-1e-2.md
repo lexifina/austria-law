@@ -14,7 +14,7 @@ Unterrichtsgegenstände)
 
 Wochenstunden Lehrver-
 
-A. Pflichtgegenstände *1) pflich-
+A. Pflichtgegenstände pflich-
 
 Klasse tungs-
 
@@ -46,7 +46,9 @@ KERNBEREICH
 
 11. Wirtschaftsinformatik ........... 1 - - 1 I
 
-12. Textverarbeitung *1) ............ 3 2 2 7 III
+12. Textverarbeitung
+
+und Publishing *1) .............. 3 2 2 7 III
 
 13. Politische Bildung und Recht .... - 2 2 4 III
 
@@ -83,6 +85,8 @@ Stundenausmaß *4)
 Seminare:
 
 Fremdsprachenseminar *3) ............ I
+
+Betriebsorganisatorisches Seminar ... I
 
 Allgemeinbildendes Seminar .......... III
 
@@ -172,7 +176,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
 
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Klassen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Klassen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde zu erfolgen.
 
@@ -190,7 +194,7 @@ Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und
 
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 
@@ -1058,79 +1062,149 @@ Datensicherheit, Datenschutz, Schutz geistigen Eigentums.
 
 Zwei einstündige Schularbeiten.
 
-12. TEXTVERARBEITUNG
+- 12. TEXTVERARBEITUNG UND PUBLISHING
 
 Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - unter Einsatz von Textverarbeitungsprogrammen sowie unter Einbeziehung der Steno- und Phonotypie und mit Hilfe aktueller bürotechnischer Arbeitsmittel (zB Computer und dazugehörige Peripherie, Diktiergeräte, Schreibmaschinen) Schriftstücke aus den verschiedenen berufsbezogenen Bereichen und aus dem persönlichen Bereich formal und sprachlich richtig selbständig gestalten und praxisgemäß anfertigen können;
+- - die Tastatur inklusive der ausgelagerten Zifferntastatur nach
 
-- - die Kurzschrift zum Notieren und Konzipieren verwenden können;
+der Tastschreibmethode mit einer Mindestgeschwindigkeit von etwa
 
-- - exemplarisch das für die Berufspraxis nötige Organisationswissen über aktuelle Bürotechnologie und -kommunikation erwerben und einschlägige Aufgaben lösen können.
+200 Anschlägen pro Minute beherrschen;
 
-Insbesondere soll er
+- - selbständig Schriftstücke und Texte aus den verschiedenen
 
-- - das Zehnfinger-Tastschreiben mit einer Geschwindigkeit von etwa 180 Bruttoanschlägen in der Minute sowie mit etwa 50 Silben in der Minute nach Diktat beherrschen;
+## berufsbezogenen Bereichen und aus dem persönlichen Bereich
 
-- - Gewandtheit im sicheren Erstellen und Gestalten von Schriftstücken nach Vorlagen jeder Art sowie nach Tonträgern unter Beachtung der entsprechenden ÖNORMEN erreichen;
+formal und sprachlich richtig mit Hilfe aller gängigen
 
-- - fachspezifische Standardsoftware unter Zuhilfenahme einer Bedienungsanleitung nach kurzer Einarbeitungszeit anwenden können;
+Eingabemethoden erstellen und gestalten können;
 
-- - Grundkenntnisse der Typographie für die Erstellung druckreifer Vorlagen erwerben;
+- - die Richtlinien der Texterstellung entsprechend der ÖNORM kennen
 
-- - Texte mit etwa 90 Silben pro Minute auf der Grundlage der Deutschen Einheitskurzschrift (Wiener Urkunde) aufnehmen und wiedergeben können.
+und anwenden können;
+
+- - Wendigkeit im Umgang mit der Phonotypie erreichen;
+
+- - ein marktübliches Textverarbeitungsprogramm mit allen
+
+## Gestaltungs- und Rationalisierungsmöglichkeiten beherrschen und
+
+mit Daten aus anderen Softwareprodukten verknüpfen können;
+
+- - Grundkenntnisse der Funktionen einer Software zur Erstellung
+
+druckreifer Vorlagen erwerben;
+
+- - die aktuellen Mittel der Bürotechnologie und -kommunikation
+
+nutzen können, einschließlich der Nutzung eines weltweiten
+
+Netzes zur Informationsbeschaffung;
+
+- - das für die Büropraxis erforderliche Organisationswissen
+
+einsetzen können;
+
+- - Personendaten und Termine verwalten können;
+
+- - fachspezifische Standardsoftware unter Einsatz der Hilfefunktion
+
+nach kurzer Einarbeitungszeit anwenden können.
 
 Lehrstoff:
 
 - 1. Klasse:
 
-Zehnfinger-Tastschreiben aller Zeichen der Schreibmaschinen- und Computertastatur. Schreibfertigkeit von etwa 130 Bruttoanschlägen in der Minute.
+Zehnfinger-Tastschreiben aller Zeichen der Tastatur. Schreibfertigkeit von etwa 130 Bruttoanschlägen in der Minute.
 
-Textgestaltung, einfache genormte und ungenormte Schriftstücke aus dem Bereich der beruflichen Praxis und aus dem persönlichen Bereich.
+Funktionen eines Textverarbeitungsprogrammes.
 
-Grundfunktionen eines Textverarbeitungsprogrammes.
+Grundlagen der Textgestaltung. Richtlinien der Texterstellung entsprechend der ÖNORM.
 
-Grundlagen der Verkehrsschrift unter Einbeziehung der wichtigsten praxisgemäßen Kürzel und Kürzungen der Eilschrift.
+Einfache Schriftstücke des betrieblichen und persönlichen Bereiches.
 
-Büroorganisation: Ablage, Kopieren, Postbearbeitung.
+Einführung in die Phonotypie.
+
+Büroorganisation:
+
+Postbearbeitung, Telefon, Fax.
 
 - 2. Klasse:
 
-Erweiterte Funktionen mindestens eines Textverarbeitungsprogrammes.
+Erweiterte Funktionen des Textverarbeitungsprogrammes zur rationellen Gestaltung von Schriftstücken.
 
-Rationelles Gestalten und Bearbeiten von Schriftstücken mit Hilfe eines Textverarbeitungsprogrammes: Schriftverkehr im Zusammenhang mit dem Kaufvertrag; Schriftverkehr mit Behörden; innerbetrieblicher Schriftverkehr.
+Serienbriefe.
 
-Schreibfertigkeit von etwa 160 Bruttoanschlägen in der Minute. Arbeiten mit dem Diktiergerät.
+Optionale Anpassung der Benutzeroberfläche.
 
-Einsatz der Kurzschrift für die Erstellung praxisgemäßer Schriftstücke.
+Gestaltung anspruchsvoller inner- und außerbetrieblicher Korrespondenz (zB Kaufvertrag, Schriftverkehr mit Behörden) nach Direktdiktat und Tonträgern.
 
-Büroorganisation: Grundlagen und Einrichtungen der Telekommunikation.
+Einführung in die selbständige Texterstellung.
+
+Grundlagen der Typographie und des Layouts.
+
+Möglichkeiten der internen, regionalen und weltweiten Übermittlung und Beschaffung von Daten; Nutzung eines weltweiten Netzes (E-Mail, Informationsbeschaffung); Newsgroups.
+
+Schreibfertigkeit von etwa 170 Bruttoanschlägen in der Minute.
+
+Büroorganisation:
+
+Grundlagen und Einrichtungen moderner Telekommunikation.
 
 - 3. Klasse:
 
-Schwierige Schriftstücke und Fallbeispiele aus der beruflichen Praxis unter Einsatz der bisher erlernten Arbeitstechniken.
+Gestaltung schwieriger Schriftstücke und Fallbeispiele aus der betrieblichen Praxis.
 
-Facheinschlägige Werbetexte (Direct Mailing).
+Rationelles Erstellen und Gestalten umfassender Dokumente mit allen entsprechenden Elementen wie zB Inhaltsverzeichnis, Fußnoten, Zitationen, Stichwortverzeichnis unter Einsatz moderner Arbeitstechniken.
 
-Serienbrieffunktion mit Selektionen.
+Selbständige Texterstellung einfacher inner- und außerbetrieblicher Schriftstücke.
 
-Grundbegriffe der Typographie und des Layouts anhand entsprechender
+Verknüpfung des Textverarbeitungsprogrammes mit anderen Programmen (Tabellenkalkulation, Datenbanken usw.).
 
-Software (Desktop Publishing).
+Grundkenntnisse einer Software zur Erstellung druckreifer Vorlagen. Einbettung und Verknüpfung von Grafiken und Bildern und deren Bearbeitung.
 
-Verknüpfung von Textverarbeitungsprogrammen mit anderer Software (Verwendung von Datenbanken, Einbindung von Grafiken, Bildern, Tabellenkalkulationen, uä.).
+Direct Mail unter Verwendung einer Datenbank mit Bedingungen und Auswahlkriterien.
 
-Erstellung druckreifer Vorlagen unter Einbeziehung aller aktuellen technischen Möglichkeiten.
+Schreibfertigkeit von etwa 200 Bruttoanschlägen in der Minute.
 
-Schreibfertigkeit von etwa 180 Bruttoanschlägen in der Minute.
+Büroorganisation:
 
-Büroorganisation: Entwicklungstendenzen im Bereich der Büroorganisation und -kommunikation.
+Termin- und Adressatenverwaltung. Arbeiten mit dem elektronischen Terminkalender.
+
+Entwicklungstendenzen der Bürotechnologie und -kommunikation.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Auswahl des Lehrstoffes und der Übungstexte ist der Bezug zur Berufspraxis. Dieser erfordert ua., dass der Schüler
+
+- - mit der Tastatur und den peripheren Eingabeeinheiten (Maus,
+
+Scanner, uä.) vertraut gemacht wird;
+
+- - für die Zahleneingabe am Computer zum Gebrauch der ausgelagerten
+
+Zehnertastatur angehalten wird;
+
+- - Zugang zu aktueller Standardsoftware (allenfalls
+
+Demonstrationsversionen) hat.
+
+Bei der angegebenen Anzahl der Bruttoanschläge handelt es sich um Richtwerte. Wesentlich mehr Augenmerk ist auf die sorgfältige Ausfertigung der Schriftstücke zu legen.
+
+Besonders nützlich sind Aufgabenstellungen, bei denen unterschiedliche Standardsoftware zur selbständigen Lösung verschiedener Probleme eingesetzt wird.
+
+Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Englisch”, „Betriebs- und Volkswirtschaft” und
+
+„Rechnungswesen” ist vor allem wegen der Bereitstellung von Konzepten für die auszufertigenden Schriftstücke wichtig. Die Absprache mit dem Lehrer für „Wirtschaftsinformatik” gewährleistet die rechtzeitige Erarbeitung von Vorkenntnissen und vermeidet Doppelgeleisigkeiten.
 
 Schularbeiten:
 
-- 1. bis 3. Klasse: Je zwei einstündige Schularbeiten.
+- 1. bis 3. Klasse: Je 2 einstündige Schularbeiten, in der 3. Klasse
+
+bei Bedarf auch zweistündig.
 
 - 13. POLITISCHE BILDUNG UND RECHT
 
@@ -1316,7 +1390,7 @@ Angewandtes touristisches Marketing.
 
 - 17. LEIBESÜBUNGEN UND SPORTLICHE ANIMATION
 
-Lehrplan für Leibesübungen (BGBl. Nr. 37/1989) mit folgenden Ergänzungen für den Bereich „Sportliche Animation“:
+Lehrplan für Leibesübungen (BGBl. Nr. 37/1989) mit folgenden Ergänzungen für den Bereich „Sportliche Animation”:
 
 Bildungs- und Lehraufgabe:
 
@@ -1364,6 +1438,10 @@ Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 
 wie im Fremdsprachenunterricht des Kernbereichs.
 
+Betriebsorganisatorisches Seminar:
+
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
+
 Allgemeinbildendes Seminar:
 
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
@@ -1387,6 +1465,8 @@ Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können: Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Klassen beibehalten werden.
 
@@ -1460,7 +1540,7 @@ Bildungs- und Lehraufgabe, Lehrstoff,
 
 - 1. bis 3. Klasse:
 
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik“ (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 
