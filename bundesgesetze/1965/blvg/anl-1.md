@@ -1,8 +1,6 @@
-Anlage 1
+### Anlage 1
 
-------------
-
-Lehrverpflichtungsgruppe I
+### Lehrverpflichtungsgruppe I
 
 - 1. Allgemein chemisch-technologisches Praktikum an höheren Lehranstalten für Biochemie und Schädlingsbekämpfung.
 
@@ -90,7 +88,7 @@ Lehrverpflichtungsgruppe I
 
 - 43. Dampferzeuger, Strömungsmaschinen für Dampf und Gas mit Konstruktionsübungen an höheren Lehranstalten für Maschinenbau, für Maschinenbau und Schweißtechnik und an höheren technischen Lehranstalten für Berufstätige, Fachrichtung Maschinenbau.
 
-- 44. Darstellende Geometrie an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen und an den Sonderformen dieser Schulen, sowie an der Bundesfachschule für Technik.
+- 44. Darstellende Geometrie an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen und an den Sonderformen dieser Schulen, an höheren Lehranstalten für Landtechnik und an höheren Lehranstalten für Forstwirtschaft sowie an der Bundesfachschule für Technik.
 
 - 45. Darstellende Geometrie und Technisches Zeichnen an höheren Lehranstalten für Weberei und Spinnerei, für Wirkerei und Strickerei und für Textilchemie.
 
@@ -360,6 +358,8 @@ Lehrverpflichtungsgruppe I
 
 - 178. Oberflächentechnik und Korrosionsschutz an höheren Lehranstalten für Kunststofftechnik.
 
+- 178a. Obstbau an höheren Lehranstalten für Wein- und Obstbau.
+
 - 179. Organische Chemie an höheren Lehranstalten für Technische Chemie, für Biochemie und Schädlingsbekämpfung und für Gerbereichemie und Ledertechnik, sowie an Fachschulen für Gerbereichemie und Ledertechnik.
 
 - 180. Organische Technologie und Untersuchungsmethoden an höheren Lehranstalten für Technische Chemie.
@@ -367,6 +367,8 @@ Lehrverpflichtungsgruppe I
 - 181. Organisch-präparatives Praktikum an höheren Lehranstalten für Technische Chemie, für Biochemie und Schädlingsbekämpfung und für Gerbereichemie und Ledertechnik.
 
 - 182. Organisch-technologisches Laboratorium an höheren Lehranstalten für Technische Chemie.
+
+- 182a. Pflanzenbau an höheren Lehranstalten für allgemeine Landwirtschaft, an höheren Lehranstalten für alpenländische Landwirtschaft und an höheren Lehranstalten für Milchwirtschaft und Lebensmitteltechnologie.
 
 - 183. Photographische Fachkunde an Fachschulen für Photographie.
 
@@ -452,6 +454,8 @@ Lehrverpflichtungsgruppe I
 
 - 224. Tiefbaukunde an höheren Lehranstalten für Hochbau, für Holzbau und an höheren technischen Lehranstalten für Berufstätige, Fachrichtung Hochbau.
 
+- 224a. Tierhaltung und Tierzüchtung an höheren Lehranstalten für allgemeine Landwirtschaft, an höheren Lehranstalten für alpenländische Landwirtschaft und an höheren Lehranstalten für Milchwirtschaft und Lebensmitteltechnologie.
+
 - 225. Unterrichtsgegenstände der Sonderkurse für Elektrotechnik.
 
 - 226. Verbrennungskraftmaschinen und Verdichter mit Konstruktionsübungen an höheren Lehranstalten für Maschinenbau, Motoren- und Kraftfahrzeugbau und für Maschinenbau, Motoren- und Landmaschinenbau.
@@ -468,11 +472,15 @@ Lehrverpflichtungsgruppe I
 
 - 232. Waffenlehre an Fachschulen für Büchsenmacher und Schäfter.
 
+- 232a. Waldbau an höheren Lehranstalten für Forstwirtschaft.
+
 - 233. Wärmebehandlung und Schweißen an betriebstechnischen Werkmeisterlehrgängen.
 
 - 234. Wärmetechnische Anlagen und Betriebslaboratorium an höheren Lehranstalten für Silikattechnik.
 
 - 235. Wasserbau mit Konstruktionsübungen an höheren Lehranstalten für Holzbau.
+
+- 235a. Weinbau an höheren Lehranstalten für Wein- und Obstbau.
 
 - 236. Werkstoffprüfung mit Übungen an höheren Lehranstalten für Gießereitechnik.
 

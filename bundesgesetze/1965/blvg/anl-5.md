@@ -1,8 +1,6 @@
-Anlage 5
+### Anlage 5
 
-------------
-
-Lehrverpflichtungsgruppe V
+### Lehrverpflichtungsgruppe V
 
 - 1. Anstandslehre an Bundesförsterschulen.
 
@@ -10,27 +8,19 @@ Lehrverpflichtungsgruppe V
 
 - 3. Atelier und Werkstätte in Fachschulen und Meisterklassen für künstlerische Wandgestaltung.
 
-- 4. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 4 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
-- 5. Bildnerische Erziehung an Fachschulen für wirtschaftliche Frauenberufe.
+(Anm.: Z 5 aufgehoben durch BGBl. Nr. 665/1994)
 
-- 6. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 7. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 8. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 9. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 6 bis 9 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 10. Chorgesang an allgemeinbildenden höheren Schulen, Mittelschulen, Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher und an höheren land- und forstwirtschaftlichen Lehranstalten.
 
 - 11. Chorgesang und Orchesterübungen an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen.
 
-- 12. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 12 und 13 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
-- 13. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 14. (Anm.: Aufgehoben durch Art. III Z 8, BGBl. Nr. 362/1991) Damenkleidermacher, für Herrenkleidermacher, für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Wäschewarenerzeuger und für Modisten.
+(Anm.: Z 14 aufgehoben durch Art. III Z 8, BGBl. Nr. 362/1991) Damenkleidermacher, für Herrenkleidermacher, für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Wäschewarenerzeuger und für Modisten.
 
 - 15. Ergänzende Unterrichtsveranstaltungen an Bildungsanstalten für Kindergärtnerinnen.
 
@@ -38,27 +28,27 @@ Lehrverpflichtungsgruppe V
 
 - 17. Fachausbildung (verschiedene Techniken, Weißnähen einschließlich Schnittzeichnen und Kleidernähen einschließlich Schnittzeichnen) an Bildungsanstalten für Arbeitslehrerinnen.
 
-- 18. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 18 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 19. Formenschneiden an Glasfachschulen.
 
-- 20. Forstbotanik - Übungen an Bundesförsterschulen.
+- 20. Forstbotanik Übungen an Bundesförsterschulen.
 
-- 21. Forstliche Arbeitslehre II - Übungen an Bundesförsterschulen.
+- 21. Forstliche Arbeitslehre II Übungen an Bundesförsterschulen.
 
-- 22. Forstliche Baukunde - Übungen an Bundesförsterschulen.
+- 22. Forstliche Baukunde Übungen an Bundesförsterschulen.
 
 - 23. Forstliches Zeichnen an Bundesförsterschulen.
 
-- 24. Forstschutz - Übungen an Bundesförsterschulen.
+- 24. Forstschutz Übungen an Bundesförsterschulen.
 
-- 25. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 25 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
-- 26. (Anm.: Aufgehoben durch Art. I Z 18, BGBl. Nr. 567/1981)
+(Anm.: Z 26 aufgehoben durch Art. I Z 18, BGBl. Nr. 567/1981)
 
 - 27. Gesang an höheren land- und forstwirtschaftlichen Lehranstalten und an Bundesförsterschulen.
 
-- 28. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 28 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 29. Geschäftsschrift an Handelsschulen und an der Bundesfachschule für Technik.
 
@@ -72,7 +62,7 @@ Lehrverpflichtungsgruppe V
 
 - 34. Haushaltspflege an höheren Lehranstalten und an Fachschulen für wirtschaftliche Frauenberufe sowie an Hauswirtschaftsschulen und an Haushaltungsschulen.
 
-- 35. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 35 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 36. Hauskrankenpflege und Erste Hilfe an Familienhelferinnenschulen.
 
@@ -118,11 +108,11 @@ Lehrverpflichtungsgruppe V
 
 - 57. Kurzschrift.
 
-- 58. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 58 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 59. Mädchenhandarbeit an Bildungsanstalten für Kindergärtnerinnen.
 
-- 60. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 60 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 61. Maschinschreiben.
 
@@ -130,7 +120,7 @@ Lehrverpflichtungsgruppe V
 
 - 63. Möbel-, Raum- und Fassadengestaltung an Meisterschulen für das Malerhandwerk.
 
-- 64. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 64 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 65. Modellieren an höheren Lehranstalten für Hochbau, an höheren technischen Lehranstalten für Berufstätige, Fachrichtung Hochbau, an Fachschulen für gestaltendes Metallhandwerk, für Steinmetzerei, für gewerbliche Holz- und Steinbildhauerei, an Meisterschulen für gestaltendes Metallhandwerk und an Bauhandwerkerschulen für Steinmetzen.
 
@@ -142,19 +132,19 @@ Lehrverpflichtungsgruppe V
 
 - 69. Musikalisch-rhythmische Erziehung an Bildungsanstalten für Kindergärtnerinnen.
 
-- 70. Musikerziehung an Fachschulen für wirtschaftliche Frauenberufe, für Damenkleidermacher, für Wäschewarenerzeuger, für Modisten und für Kunststicker.
+- 70. Musikerziehung an Fachschulen für Damenkleidermacher, für Wäschewarenerzeuger, für Modisten und für Kunststicker.
 
 - 71. Musterkunde und Kartenlehre an Fachschulen für Maschinstickerei und Meisterklassen für Maschinsticker.
 
 - 72. Musterzeichnen und Modellarbeit an der Bundesfachschule für Technik.
 
-- 73. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 73 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 74. Nähen und Schnittzeichnen an Fachschulen für wirtschaftliche Frauenberufe.
 
 - 75. Orchester beziehungsweise Orchester-Instrumentalmusik an Mittelschulen und Lehrerbildungsanstalten.
 
-- 76. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 76 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 77. Säuglings- und Kinderpflege an wirtschaftskundlichen Realgymnasien für Mädchen.
 
@@ -198,23 +188,15 @@ Lehrverpflichtungsgruppe V
 
 - 97. Textiles Dekor an Meisterschulen für Mode.
 
-- 98. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 99. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 100. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 101. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
-
-- 102. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 98 bis 102 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 103. Volkskunde und Volkstumspflege an höheren land- und forstwirtschaftlichen Lehranstalten.
 
-- 104. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
+(Anm.: Z 104 aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
 - 105. Werkarbeit an Familienhelferinnenschulen und an Lehranstalten für gehobene Sozialberufe.
 
-- 106. (Anm.: Aufgehoben durch Art. I Z 18, BGBl. Nr. 567/1981)
+(Anm.: Z 106 aufgehoben durch Art. I Z 18, BGBl. Nr. 567/1981)
 
 - 107. Werkstätte einschließlich Fachkunde beziehungsweise einschließlich Fachkunde und Modetechnik beziehungsweise einschließlich Fachkunde und Vorarbeiten an Fachschulen für Modisten, für Damenkleidermacher, für Wäschewarenerzeuger und für Herrenkleidermacher und an Meisterklassen für Damenkleidermacher, für Herrenkleidermacher und für Wäschewarenerzeuger.
 

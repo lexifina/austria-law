@@ -1,10 +1,16 @@
-Anlage 2
+### Anlage 2
 
-------------
+### Lehrverpflichtungsgruppe II
 
-Lehrverpflichtungsgruppe II
+- 1. Allgemeine Produktionslehre an höheren Lehranstalten für Gartenbau.
 
-- 1. Bauzeichnen an Bauhandwerkerschulen für Maurer.
+- 1a. Arbeitstechnik und Arbeitslehre an höheren Lehranstalten für Forstwirtschaft.
+
+- 1b. Baumschulwesen und Obstbau an höheren Lehranstalten für Gartenbau.
+
+- 1c. Bauzeichnen an Bauhandwerkerschulen für Maurer.
+
+- 1d. Berglandwirtschaft an höheren Lehranstalten für alpenländische Landwirtschaft.
 
 - 2. Betriebswirtschaftslehre an höheren Lehranstalten für Weberei und Spinnerei, für Wirkerei und Strickerei, für Textilchemie, für Technische Chemie, für Biochemie und Schädlingsbekämpfung und für Gerbereichemie und Ledertechnik.
 
@@ -13,6 +19,10 @@ Lehrverpflichtungsgruppe II
 - 4. Bindungslehre an höheren Lehranstalten für Weberei und Spinnerei, für Wirkerei und Strickerei und an Abiturientenlehrgängen für Weberei.
 
 - 5. Bindungslehre und Dekomposition an Fachschulen für Musterzeichnen, für Textilhandwerk, Fachrichtung Weberei und an Meisterschulen für Textilhandwerk, Fachrichtung Weberei.
+
+- 5a. Bodenkunde an höheren Lehranstalten für Wein- und Obstbau.
+
+- 5b. Bodenkunde und Pflanzenernährung an höheren Lehranstalten für Gartenbau.
 
 - 6. Buchhaltung, Bilanz- und Steuerlehre an höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
@@ -34,6 +44,16 @@ Lehrverpflichtungsgruppe II
 
 - 15. Forstliche Arbeitslehre II an Bundesförsterschulen.
 
+- 15a. Forstschutz an höheren Lehranstalten für Forstwirtschaft.
+
+- 15b. Forstwirtschaft an höheren Lehranstalten für alpenländische Landwirtschaft.
+
+- 15c. Gartenbau an höheren Lehranstalten für Land- und Ernährungswirtschaft.
+
+- 15d. Gehölzkunde an höheren Lehranstalten für Gartenbau.
+
+- 15e. Gemüsebau an höheren Lehranstalten für Gartenbau.
+
 - 16. Grundlagen der Technologie der Weberei an höheren Lehranstalten textilkaufmännischer Richtung.
 
 - 17. Kaufmännische Betriebskunde und Schriftverkehr an höheren Lehranstalten für wirtschaftliche Frauenberufe.
@@ -54,6 +74,12 @@ Lehrverpflichtungsgruppe II
 
 - 25. Neumustern und webtechnische Kalkulation an höheren Lehranstalten textilkaufmännischer Richtung.
 
+- 25a. Obstbau an höheren Lehranstalten für allgemeine Landwirtschaft und an höheren Lehranstalten für Milchwirtschaft und Lebensmitteltechnologie.
+
+- 25b. Pflanzenbau an höheren Lehranstalten für Wein- und Obstbau, an höheren Lehranstalten für Landtechnik und an höheren Lehranstalten für Land- und Ernährungswirtschaft.
+
+- 25c. Pflanzenschutz an höheren Lehranstalten für Wein- und Obstbau und an höheren Lehranstalten für Gartenbau.
+
 - 26. Physik in der siebenten und achten Klasse an naturwissenschaftlichen Realgymnasien und Oberstufenrealgymnasien mit ergänzendem Unterricht in Biologie und Umweltkunde sowie Physik und Chemie, soweit Schularbeiten lehrplanmäßig vorgesehen sind.
 
 - 27. Physik und angewandte Physik an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen und an den Sonderformen dieser Schulen, sowie an der Bundesfachschule für Technik.
@@ -62,8 +88,20 @@ Lehrverpflichtungsgruppe II
 
 - 29. Rechnen, Kalkulation und Buchführung an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
+- 29a. Standortkunde an höheren Lehranstalten für Forstwirtschaft.
+
+- 29b. Stauden und Sommerblumen an höheren Lehranstalten für Gartenbau.
+
 - 30. Textilwarenkunde an höheren Lehranstalten für Textilchemie.
+
+- 30a. Tierhaltung an höheren Lehranstalten für Landtechnik.
+
+- 30b. Tierhaltung und Tierzüchtung an höheren Lehranstalten für Land- und Ernährungswirtschaft.
+
+- 30c. Versuchstechnik und Samenbau an höheren Lehranstalten für Gartenbau (Erwerbsgartenbau).
 
 - 31. Wirtschaftliches Rechnen an höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
 - 32. Wirtschaftsmathematik an Abiturientenlehrgängen an Handelsakademien und Abiturientenlehrgängen für Berufstätige an Handelsakademien.
+
+- 32a. Zierpflanzenbau unter Glas an höheren Lehranstalten für Gartenbau.

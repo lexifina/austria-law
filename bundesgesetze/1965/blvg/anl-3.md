@@ -1,6 +1,6 @@
 ### Anlage 3
 
-Lehrverpflichtungsgruppe III
+### Lehrverpflichtungsgruppe III
 
 - 1. Allgemeine Rechtskunde an der Bundesfachschule für Technik.
 
@@ -24,11 +24,11 @@ Lehrverpflichtungsgruppe III
 
 - 11. Bauernwaldbetreuung an Bundesförsterschulen.
 
-- 12. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 12 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 13. Baumschulwesen an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Gartenbau.
 
-- 14. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 14 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 15. Berufskunde an Familienhelferinnenschulen.
 
@@ -44,15 +44,19 @@ Lehrverpflichtungsgruppe III
 
 - 21. Betriebswirtschaftslehre an den Fachschulen für Photographie, für Gerbereichemie und Ledertechnik, für Damenkleiderkonfektion und für Herrenkleiderkonfektion, sowie an der Bundesfachschule für Technik.
 
-- 22. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 22 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
-- 23. Bienenkunde an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtungen Landwirtschaft, Wein- und Obstbau und Gartenbau.
+- 23. Bienenkunde an höheren Lehranstalten für allgemeine
+
+Landwirtschaft, an höheren Lehranstalten für alpenländische
+
+Landwirtschaft, an höheren Lehranstalten für Wein- und Obstbau und an höheren Lehranstalten für Milchwirtschaft und Lebensmitteltechnologie.
 
 - 24. Biologie an Lehranstalten für gehobene Sozialberufe.
 
 - 25. Botanik an höheren land- und forstwirtschaftlichen Lehranstalten.
 
-- 26. Bodenkunde an höheren land- und forstwirtschaftlichen Lehranstalten.
+(Anm.: Z 26 aufgehoben durch BGBl. Nr. 665/1994)
 
 - 27. Buchführung an Meisterklassen für Uhrmacher.
 
@@ -68,7 +72,7 @@ Lehrverpflichtungsgruppe III
 
 - 33. Chemie.
 
-- 34. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 34 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 35. Chemisches Praktikum an höheren technischen und gewerblichen Lehranstalten.
 
@@ -90,21 +94,19 @@ Lehrverpflichtungsgruppe III
 
 - 44. Einführung in rechtskundliche Fachgebiete an Lehranstalten für gehobene Sozialberufe.
 
-- 45. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 45 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 46. Einführung in die Sozialphilosophie an Lehranstalten für gehobene Sozialberufe.
 
 - 47. Einführung in soziologisch-ökonomische Fachgebiete an Lehranstalten für gehobene Sozialberufe.
 
-- 48. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 49. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 48 und 49 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 50. Englische Konversation und literaturkundliche Übungen an höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
 - 51. Entwurf- und Fachzeichnen an den Fachschulen für Textilhandwerk, Fachrichtung Weberei und an den Meisterklassen für Textilhandwerk, Fachrichtungen Weberei und Stickerei.
 
-- 52. Ernährungslehre und Lebensmittelkunde an höheren land- und forstwirtschaflichen Lehranstalten, Fachrichtung Landwirtschafliche Frauenberufe.
+- 52. Ernährungslehre an höheren Lehranstalten für Land- und Ernährungswirtschaft.
 
 - 53. Erziehungslehre an wirtschaftskundlichen Realgymnasien für Mädchen und an Fachschulen für wirtschaftliche Frauenberufe.
 
@@ -124,11 +126,7 @@ Lehrverpflichtungsgruppe III
 
 - 61. Farb- und Formenlehre an Meisterschulen für Malerei.
 
-- 62. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 63. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 64. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 61 bis 64 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 65. Film- und Fernsehseminar an Bildungsanstalten für Erzieher.
 
@@ -148,7 +146,7 @@ Lehrverpflichtungsgruppe III
 
 - 73. Forstvermessung an Bundesförsterschulen.
 
-- 74. Forstwirtschaft an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Landwirtschaft.
+- 74. Forstwirtschaft an höheren Lehranstalten für allgemeine Landwirtschaft und an höheren Lehranstalten für Milchwirtschaft und Lebensmitteltechnologie.
 
 - 75. Forstwirtschaftslehre an höheren Lehranstalten für Holztechnik.
 
@@ -156,21 +154,11 @@ Lehrverpflichtungsgruppe III
 
 - 77. Fremdenverkehrslehre und Werbung an Hotelfachschulen.
 
-- 78. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 79. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 80. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 81. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 78 bis 81 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 82. Gastgewerbliche Betriebslehre an Gastgewerbefachschulen.
 
-- 83. Gehölzkunde an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Gartenbau.
-
-- 84. Gemüsebau an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Gartenbau.
-
-- 85. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 83 bis 85 aufgehoben durch BGBl. Nr. 665/1994)
 
 - 86. Geographie.
 
@@ -188,9 +176,7 @@ Lehrverpflichtungsgruppe III
 
 - 93. Geschichte der Mode an Klassen für Modellarbeit für Damenkleidermacher und Wäschewarenerzeuger.
 
-- 94. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 95. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 95 und 96 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 96. Geschichte und Sozialkunde.
 
@@ -210,7 +196,7 @@ Lehrverpflichtungsgruppe III
 
 - 104. Grundlagen der Forsteinrichtungen an Bundesförsterschulen.
 
-- 105. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 105 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 106. Hauswirtschaftliche Betriebskunde an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
@@ -220,9 +206,9 @@ Lehrverpflichtungsgruppe III
 
 - 109. Hotelbetriebslehre an Hotelfachschulen.
 
-- 110. Jagd und Fischerei an höheren land- und forstwirtschafltichen Lehranstalten, Fachrichtung Landwirtschaft.
+- 110. Jagd und Fischerei an höheren Lehranstalten für allgemeine Landwirtschaft, an höheren Lehranstalten für alpenländische Landwirtschaft und an höheren Lehranstalten für Forstwirtschaft.
 
-- 111. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 111 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 112. Kaufmännische Betriebsführung an Klassen für Modellarbeit für Damenkleidermacher und Wäschewarenerzeuger.
 
@@ -242,7 +228,7 @@ Lehrverpflichtungsgruppe III
 
 - 120. Kinematographie an Fachschulen für Photographie
 
-- 121. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 121 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 122. Konversation als Ergänzung des Unterrichtes in einer lebenden Fremdsprache an Bundeserziehungsanstalten.
 
@@ -256,19 +242,19 @@ Lehrverpflichtungsgruppe III
 
 - 127. Laboratorium an höheren Lehranstalten für Textilchemie.
 
-- 128. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 128 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 129. Land- und Almwirtschaft an Bundesförsterschulen.
 
-- 130. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 130 und 131 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
-- 131. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+- 131a. Landwirtschaft an höheren Lehranstalten für Forstwirtschaft.
 
 - 132. Landwirtschaftslehre an Lehrerbildungsanstalten.
 
 - 133. Layout an Fachschulen und Meisterklassen für Gebrauchsgraphik.
 
-- 134. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 134 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 135. Lebenskunde an höheren Lehranstalten und an Fachschulen für wirtschaftliche Frauenberufe und an Lehranstalten für gehobene Sozialberufe.
 
@@ -300,7 +286,7 @@ Lehrverpflichtungsgruppe III
 
 - 149. Materiallehre und Mikroskopie an höheren Lehranstalten für Weberei und Spinnerei.
 
-- 150. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 150 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 151. Meliorationen an höheren land- und forstwirtschaftlichen Lehranstalten.
 
@@ -308,15 +294,13 @@ Lehrverpflichtungsgruppe III
 
 - 153. Methodik der Sozialarbeit an Lehranstalten für gehobene Sozialberufe.
 
-- 154. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 155. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 154 und 155 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 156. Mikroskopie und Warenkunde an Fachschulen für Gerbereichemie und Ledertechnik.
 
 - 157. Milchwirtschaft an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtungen Landwirtschaft und landwirtschaftliche Frauenberufe.
 
-- 158. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 158 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 159. Nahrungsmittelkunde an Hotelfachschulen.
 
@@ -330,11 +314,11 @@ Lehrverpflichtungsgruppe III
 
 - 164. Naturlehre an Bundesförsterschulen und an der Bundesfachschule für Technik.
 
-- 165. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 165 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
-- 166. Obstbau an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtungen Landwirtschaft, Wein- und Obstbau und Gartenbau.
+- 166. Obstbau an höheren Lehranstalten für alpenländische Landwirtschaft.
 
-- 167. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 167 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 168. Obst- und Gemüsebau an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Landwirtschaft.
 
@@ -346,15 +330,11 @@ Lehrverpflichtungsgruppe III
 
 - 172. Pädagogik an Lehrerbildungsanstalten, sowie an Bildungsanstalten für Kindergärtnerinnen und für Arbeitslehrerinnen.
 
-- 173. Pflanzenbau an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtungen Landwirtschaft, Landtechnik, Wein- und Obstbau und landwirtschaftliche Frauenberufe.
+(Anm.: Z 173 aufgehoben durch BGBl. Nr. 665/1994)
 
-- 174. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 174 bis 176 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
-- 175. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 176. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 177. Pflanzenschutz an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtungen Wein- und Obstbau und Gartenbau.
+(Anm.: Z 177 aufgehoben durch BGBl. Nr. 665/1994)
 
 - 178. Philosophischer Einführungsunterricht.
 
@@ -368,13 +348,13 @@ Lehrverpflichtungsgruppe III
 
 - 183. Physikalisches Praktikum an höheren technischen und gewerblichen Lehranstalten.
 
-- 184. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 184 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 185. Psychologie und Erziehungslehre an Frauenoberschulen und an höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
 - 186. Raumgestaltung an Meisterschulen für Tischlerei und Raumgestaltung.
 
-- 187. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 187 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 188. Rechnen an Haushaltungsschulen und an der Bundesfachschule für Technik.
 
@@ -384,7 +364,7 @@ Lehrverpflichtungsgruppe III
 
 - 191. Rechnen und Wirtschaften an Familienhelferinnenschulen.
 
-- 192. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 192 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 193. Rechtskunde an Bildungsanstalten für Kindergärtnerinnen, an höheren Lehranstalten für Technische Chemie und für Reproduktions- und Drucktechnik, an Fachschulen für Gerbereichemie und Ledertechnik, an Hotelfachschulen und an höheren land- und forstwirtschaftlichen Lehranstalten, sowie an der Bundesfachschule für Technik.
 
@@ -398,19 +378,17 @@ Lehrverpflichtungsgruppe III
 
 - 198. Säuglingspflege an Familienhelferinnenschulen.
 
-- 199. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 199 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 200. Schriftverkehr an Hotelfachschulen und an Gastgewerbefachschulen.
 
 - 201. Schulhygiene an Lehrerbildungsanstalten.
 
-- 202. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 203. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 202 und 203 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 204. Seminar für Sozialarbeit an Lehranstalten für gehobene Sozialberufe.
 
-- 205. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 205 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 206. Sozialkunde an Bildungsanstalten für Erzieher.
 
@@ -428,19 +406,19 @@ Lehrverpflichtungsgruppe III
 
 - 213. Standortkunde an Bundesförsterschulen.
 
-- 214. Stauden und Sommerblumen an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Gartenbau.
+(Anm.: Z 214 aufgehoben durch BGBl. Nr. 665/1994)
 
 - 215. Steuerkunde an der Bundesfachschule für Technik und an höheren land- und forstwirtschaftlichen Lehranstalten.
 
 - 216. Steuerlehre an höheren Lehranstalten textilkaufmännischer Richtung.
 
-- 217. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 217 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 218. Stickereizeichnen an Fachschulen für Maschinsticker.
 
 - 219. Tariflehre an Fachschulen für Maschinstickerei und an Meisterklassen für Maschinsticker.
 
-- 220. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 220 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 221. Technisches Zeichnen an höheren technischen und gewerblichen Lehranstalten, an technisch-kaufmännischen Abiturientenlehrgängen, an Fachschulen für Büchsenmacher und Schäfter, für Uhrmacher und für Gerbereichemie und Ledertechnik, an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Landtechnik, und an der Bundesfachschule für Technik.
 
@@ -456,7 +434,7 @@ Lehrverpflichtungsgruppe III
 
 - 227. Tierheilkunde an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Landwirtschaft.
 
-- 228. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 228 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 229. Tierzucht und Fütterungslehre an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Landwirtschaft.
 
@@ -468,19 +446,17 @@ Lehrverpflichtungsgruppe III
 
 - 233. Übungen in Bürotechnik an Handelsakademien.
 
-- 234. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 235. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
-
-- 236. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 234 bis 236 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 237. Verlags- und Zeitungskunde an höheren Lehranstalten für Reproduktions- und Drucktechnik.
 
 - 238. Vermessungskunde an Fachschulen für Zimmerer.
 
+- 238a. Volkskunde an höheren land- und forstwirtschaftlichen Lehranstalten.
+
 - 239. Volkswirtschaftslehre an Handelsakademien und deren Sonderformen, an höheren Lehranstalten und Fachschulen für wirtschaftliche Frauenberufe, an höheren technischen und gewerblichen Lehranstalten, an Meisterklassen für Uhrmacher und an Bauhandwerkerschulen für Maurer, für Zimmerer und für Steinmetzen, sowie an der Bundesfachschule für Technik.
 
-- 240. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 240 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 241. Volkswirtschaftslehre und Volkswirtschaftspolitik an höheren Lehranstalten textilkaufmännischer Richtung.
 
@@ -506,9 +482,9 @@ Lehrverpflichtungsgruppe III
 
 - 252. Webwarenkunde an höheren Lehranstalten textilkaufmännischer Richtung und an Abiturientenlehrgängen für Weberei.
 
-- 253. Weinbau an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung Wein- und Obstbau.
+(Anm.: Z 253 aufgehoben durch BGBl. Nr. 665/1994)
 
-- 254. (Anm.: Aufgehoben durch Art.I Z9, BGBl. Nr.228/1972)
+(Anm.: Z 254 aufgehoben durch Art. I Z 9, BGBl. Nr. 228/1972)
 
 - 255. Werbelehre an Fachschulen für dekorative Gestaltung und für Gebrauchsgraphik und an Meisterklassen für dekorative Gestaltung.
 
