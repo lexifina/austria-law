@@ -52,6 +52,6 @@ Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspekto
 
 - 12. Angelegenheiten der Schwerpunktsetzung in den nationalen Forschungsprogrammen durch einen Rat für Forschung und Technologieentwicklung.
 
-- 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Bildung, Wissenschaft und Kultur oder des Bundesministeriums für Wirtschaft und Arbeit fallen. Dazu gehören insbesondere auch die Angelegenheiten des Forschungsförderungsfonds für die gewerbliche Wirtschaft, des Fonds zur Förderung der wissenschaftlichen Forschung und des Innovations- und Technologiefonds.
+- 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Bildung, Wissenschaft und Kultur oder des Bundesministeriums für Wirtschaft und Arbeit fallen. Dazu gehören insbesondere auch die Angelegenheiten der Österreichischen Forschungsförderungsgesellschaft mbH, des Fonds zur Förderung der wissenschaftlichen Forschung und des Innovations- und Technologiefonds.
 
 - 14. Angelegenheiten des gewerblichen Rechtsschutzes, insbesondere des Patent- und Gebrauchsmusterwesens, einschließlich der Angelegenheiten der Patentanwälte und ihrer beruflichen Vertretung und des Schutzes von Mustern, Marken und anderen Warenbezeichnungen.

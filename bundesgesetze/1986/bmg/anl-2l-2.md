@@ -16,9 +16,7 @@ Rohrleitungsangelegenheiten.
 
 Angelegenheiten des Ladenschlusses.
 
-Gewerbliche und industrielle Forschung.
-
-Angelegenheiten der betrieblichen Berufsausbildung und Berufsfortbildung.
+Gewerbliche und industrielle Forschung; Angelegenheiten der Österreichischen Forschungsförderungsgesellschaft mbH. Angelegenheiten der betrieblichen Berufsausbildung und Berufsfortbildung.
 
 - 2. Angelegenheiten des Bergwesens.
 
