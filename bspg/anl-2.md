@@ -76,9 +76,9 @@ III. BETRIEBSAUFWENDUNGEN
 
 IV. BETRIEBSERGEBNIS
 
-- 10. Wertberichtigungen auf Forderungen und Zuführungen zu Rückstellungen für Kreditrisiken
+- 10. Wertberichtigungen auf Forderungen und Zuführungen zu Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
 
-- 11. Erträge aus der Auflösung von Wertberichtigungen auf Forderungen und aus Rückstellungen für Kreditrisiken
+- 11. Erträge aus der Auflösung von Wertberichtigungen auf Forderungen und aus Rückstellungen für Eventualverbindlichkeiten und für Kreditrisiken
 
 - 12. Wertberichtigungen auf Wertpapiere, die wie Finanzanlagen bewertet sind, sowie auf Beteiligungen und Anteile an verbundenen Unternehmen
 
@@ -104,7 +104,13 @@ V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT
 
 VI. JAHRESÜBERSCHUSS/JAHRESFEHLBETRAG
 
-19.Rücklagenbewegung
+- 19. Rücklagenbewegung
+
+darunter:
+
+Dotierung der Haftrücklage
+
+Auflösung der Haftrücklage
 
 ---------------------------------------------------------------------
 

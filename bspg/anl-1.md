@@ -1,12 +1,10 @@
-Anlage
+### Anlage
 
-----------------------------
-
-zu Artikel III, § 12, Teil 1
+### zu Artikel III, § 12, Teil 1
 
 Gliederung der Bilanz
 
-Aktiva
+### Aktiva
 
 - 1. Kassenbestand, Guthaben bei Zentralnotenbanken und Postgiroämtern
 
@@ -80,15 +78,17 @@ Nennwert
 
 - 16. Rechnungsabgrenzungsposten
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 Summe der Aktiva
 
-===================================================================== Posten unter der Bilanz
+===========================================================================
+
+### Posten unter der Bilanz
 
 - 1. Auslandsaktiva
 
-Passiva
+### Passiva
 
 - 1. Verbindlichkeiten gegenüber Kreditinstituten
 
@@ -168,9 +168,7 @@ darunter:
 
   - a) Bewertungsreserve auf Grund von Sonderabschreibungen
 
-  - b) sonstige unversteuerte Rücklagen
-
-darunter:
+  - b) sonstige unversteuerte Rücklagen darunter:
 
     - aa) Investitionsrücklage gemäß § 9 EStG 1988
 
@@ -180,20 +178,28 @@ darunter:
 
     - dd) Übertragungsrücklage gemäß § 12 EStG 1988
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 Summe der Passiva
 
-===================================================================== Posten unter der Bilanz
+===========================================================================
 
-- 1. Kreditrisiken
+### Posten unter der Bilanz
+
+- 1. Eventualverbindlichkeiten
+
+- 2. Kreditrisiken
 
 darunter:
 
 Verbindlichkeiten aus Pensionsgeschäften
 
-- 2. Anrechenbare Eigenmittel gemäß § 23 in Verbindung mit § 29
+- 3. Anrechenbare Eigenmittel gemäß § 23 Abs. 14 BWG darunter:
 
-- 3. Bemessungsgrundlage gemäß § 22
+Eigenmittel gemäß § 23 Abs. 14 Z 7 BWG
 
-- 4. Auslandspassiva
+- 4. Erforderliche Eigenmittel gemäß § 22 Abs. 1 BWG darunter:
+
+erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4 BWG
+
+- 5. Auslandspassiva
