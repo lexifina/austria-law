@@ -100,6 +100,10 @@ Touristisches Management ........ - - 3 2 3 8 II
 
 Kulturelle Animation ............ - - 3 2 3 8 III
 
+Städtetourismus und
+
+Eventmanagement ................. - - 3 2 3 8 II
+
 ---------------------------------------------------------------------
 
 Wochenstundenzahl Lehrver-
@@ -200,7 +204,9 @@ Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) 
 
 Die Ausbildungsschwerpunkte sind Bereiche, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern der Schulgemeinschaftsausschuß den Ausbildungsschwerpunkt nicht festlegt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
 
-Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden. Folgende Varianten können vorgesehen werden:
+Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
+
+Folgende Varianten können vorgesehen werden:
 
 - 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Jahrgang oder
 
@@ -478,7 +484,7 @@ Das persönliche Erlebnis der Dichtung hat Vorrang vor dem rein Literarischen; B
 
 Die kulturgeschichtliche Orientierung erfordert Hinweise auf Wechselbeziehungen der Literatur zum gesellschaftlichkulturellen Umfeld, zB zur bildenden Kunst, Musik, Philosophie, Psychologie. Kulturelle Aktivitäten (zB der Besuch von Theateraufführungen, Dichterlesungen, Museen und Ausstellungen) motivieren zur Beschäftigung mit Kunst und regen zu kreativer Tätigkeit an.
 
-Der Themenbereich „Gestalten von und mit Medien'' fördert Selbsttätigkeit, Teamgeist, Kreativität und den kritischen Umgang mit Medien. Das selbständige Erarbeiten und Präsentieren eines Medienproduktes bewirkt eine erhöhte Identifikation mit der Aufgabe, der eigenen Leistung und der Arbeit im Team; darüber hinaus bereitet es in lebensnaher Form auf Beruf und Studium vor.
+Der Themenbereich „Gestalten von und mit Medien” fördert Selbsttätigkeit, Teamgeist, Kreativität und den kritischen Umgang mit Medien. Das selbständige Erarbeiten und Präsentieren eines Medienproduktes bewirkt eine erhöhte Identifikation mit der Aufgabe, der eigenen Leistung und der Arbeit im Team; darüber hinaus bereitet es in lebensnaher Form auf Beruf und Studium vor.
 
 Schularbeiten:
 
@@ -746,7 +752,7 @@ Der Unterrichtsertrag wird durch Veranschaulichung der Lehrinhalte und Motivieru
 
 - - Intensivsprachwochen im Ausland, Schüleraustausch und Auslandspraktikum.
 
-Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch'', „Englisch'' und „Textverarbeitung'' dient vor allem der einheitlichen Bezeichnung sprachlicher Kategorien. Die Zusammenarbeit mit den Lehrern anderer Unterrichtsgegenstände empfiehlt sich vor allem bei der Behandlung berufsbezogener Inhalte.
+Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Englisch” und „Textverarbeitung” dient vor allem der einheitlichen Bezeichnung sprachlicher Kategorien. Die Zusammenarbeit mit den Lehrern anderer Unterrichtsgegenstände empfiehlt sich vor allem bei der Behandlung berufsbezogener Inhalte.
 
 Schularbeiten:
 
@@ -1274,7 +1280,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Daher kommt der Verwendung praxisüblicher Unterlagen und der Zusammenarbeit mit örtlichen und regionalen Tourismusinstitutionen große Bedeutung zu.
 
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen sind Absprachen mit den Lehrern der Pflichtgegenstände „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'', und „Betriebspraktikum'' wichtig.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen sind Absprachen mit den Lehrern der Pflichtgegenstände „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre”, und „Betriebspraktikum” wichtig.
 
 10. VERKEHR UND REISEBÜRO
 
@@ -1366,7 +1372,7 @@ Auf Grund der praxisbezogenen Bildungs- und Lehraufgabe empfiehlt es sich,
 
 - - die praktischen Arbeiten in einem (Lehr)Reisebüro zu simulieren.
 
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgeleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Tourismusgeographie'', „Tourismus und Marketing'' und „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'' wichtig.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgeleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Tourismusgeographie”, „Tourismus und Marketing” und „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre” wichtig.
 
 - 11. BETRIEBSWIRTSCHAFT, VOLKSWIRTSCHAFT
 
@@ -1906,7 +1912,7 @@ Bei der angegebenen Anzahl der Bruttoanschläge handelt es sich um Richtwerte. W
 
 Besonders nützlich sind Aufgabenstellungen, bei denen unterschiedliche Standardsoftware zur selbständigen Lösung verschiedener Probleme eingesetzt wird.
 
-Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch'', „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'' sowie „Rechnungswesen und Controlling''„ ist vor allem wegen der Bereitstellung von Konzepten für die auszufertigenden Schriftstücke wichtig. Die Absprache mit dem Lehrer der Pflichtgegenstandes ''Wirtschaftsinformatik„ gewährleistet die rechtzeitige Erarbeitung von Vorkenntnissen und vermeidet Doppelgeleisigkeiten.
+Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre” sowie „Rechnungswesen und Controlling”„ ist vor allem wegen der Bereitstellung von Konzepten für die auszufertigenden Schriftstücke wichtig. Die Absprache mit dem Lehrer der Pflichtgegenstandes ”Wirtschaftsinformatik„ gewährleistet die rechtzeitige Erarbeitung von Vorkenntnissen und vermeidet Doppelgeleisigkeiten.
 
 Schularbeiten:
 
@@ -2058,7 +2064,7 @@ Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis der
 
 Im Sinne der praxisorientierten Bildungs- und Lehraufgabe sind die Beobachtung der Marktlage und das Arbeiten mit facheinschlägiger Literatur von großer Bedeutung.
 
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgeleisigkeiten sind Absprachen mit den Lehrern des Pflichtgegenstandes „Küchenführung und -organisation'' wichtig.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgeleisigkeiten sind Absprachen mit den Lehrern des Pflichtgegenstandes „Küchenführung und -organisation” wichtig.
 
 Anschauliche Unterrichtsmittel fördern das Verständnis komplexer theoretischer Zusammenhänge.
 
@@ -2166,7 +2172,7 @@ Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der beruflich
 
 Aufgabenanalysen unter Berücksichtung des Zeitaufwandes, die Erarbeitung rationeller Arbeitstechniken und die Analyse der Ergebnisse der praktischen Arbeit sind ein wesentlicher Bestandteil aller theoretischen Themenbereiche.
 
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgeleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'', „Ernährung''. „Restaurant'' und „Betriebspraktikum'' wichtig.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgeleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre”, „Ernährung”. „Restaurant” und „Betriebspraktikum” wichtig.
 
 Besondere Bedeutung kommt der sorgfältigen Vor- und Nachbereitung des Pflichtpraktikums zu.
 
@@ -2210,7 +2216,7 @@ Ausländische Weine (Weinbaugebiete, Qualitätsbezeichnungen); versetzte Weine (
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Die erworbenen Kenntnisse sind im Gegenstand „Restaurant'' im Verkaufsgespräch umzusetzen. Detailinformationen über Herstellungsmethoden sind entbehrlich.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Die erworbenen Kenntnisse sind im Gegenstand „Restaurant” im Verkaufsgespräch umzusetzen. Detailinformationen über Herstellungsmethoden sind entbehrlich.
 
 Der praxisorientierten Bildungs- und Lehraufgabe entsprechend, kommt Kontakten mit der Wirtschaft besondere Bedeutung zu.
 
@@ -2280,7 +2286,7 @@ IV. Jahrgang:
 
 Gastronomische Veranstaltungen:
 
-Table-d'hote-Service, A-la-carte-Service, Bankettservice, Buffetarten, Parties und Catering. Organisation und Ablauf (Serviermethoden und Serviersysteme; Arbeiten vor dem Gast).
+Table-d`hote-Service, A-la-carte-Service, Bankettservice, Buffetarten, Parties und Catering. Organisation und Ablauf (Serviermethoden und Serviersysteme; Arbeiten vor dem Gast).
 
 Verrechnung:
 
@@ -2290,7 +2296,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Verwendung in der Praxis gastronomischer Betriebe.
 
-Der Unterricht geht von Vorkenntnissen aus den Pflichtgegenständen „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'', „Getränke'' und „Küchenführung und -organisation'' aus.
+Der Unterricht geht von Vorkenntnissen aus den Pflichtgegenständen „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre”, „Getränke” und „Küchenführung und -organisation” aus.
 
 Jeder Schüler kann nur dann alle in der Bildungs- und Lehraufgabe verlangten Fertigkeiten erlernen, wenn er sowohl im Servierraum als auch im Lehrrestaurant und in der Lehrbar eingesetzt wird.
 
@@ -2316,7 +2322,7 @@ III. Jahrgang:
 
 IV. Jahrgang:
 
-Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing'', „Verkehr und Reisebüro'', „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'', „Rechnungswesen und Controlling'', „Wirtschaftsinformatik'', „Textverarbeitung'', „Ernährung'', „Küchenführung und -organisation'', „Getränke'' und „Restaurant'' in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
+Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing”, „Verkehr und Reisebüro”, „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre”, „Rechnungswesen und Controlling”, „Wirtschaftsinformatik”, „Textverarbeitung”, „Ernährung”, „Küchenführung und -organisation”, „Getränke” und „Restaurant” in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
 
 Didaktische Grundsätze:
 
@@ -2330,7 +2336,7 @@ Auf Grund rechtlich abgesicherter Vereinbarungen kann auch dislozierter Unterric
 
 - 21. LEIBESÜBUNGEN UND SPORTLICHE ANIMATION
 
-Lehrplan für Leibesübungen (BGBl. Nr. 37/1989) mit folgenden Ergänzungen für den Bereich „Sportliche Animation'':
+Lehrplan für Leibesübungen (BGBl. Nr. 37/1989) mit folgenden Ergänzungen für den Bereich „Sportliche Animation”:
 
 Bildungs- und Lehraufgabe:
 
@@ -2440,7 +2446,7 @@ Der Unterrichtsertrag wird durch Veranschaulichung der Lehrinhalte und Motivieru
 
 - - Intensivsprachwochen im Ausland, Schüleraustausch und Auslandspraktikum.
 
-Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch'', „Englisch'', „Zweite lebende Fremdsprache'' und „Textverarbeitung'' dient vor allem der einheitlichen Bezeichnung sprachlicher Kategorien. Die Zusammenarbeit mit den Lehrern anderer Unterrichtsgegenstände empfiehlt sich vor allem bei der Behandlung berufsbezogener Inhalte.
+Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Englisch”, „Zweite lebende Fremdsprache” und „Textverarbeitung” dient vor allem der einheitlichen Bezeichnung sprachlicher Kategorien. Die Zusammenarbeit mit den Lehrern anderer Unterrichtsgegenstände empfiehlt sich vor allem bei der Behandlung berufsbezogener Inhalte.
 
 Schularbeiten:
 
@@ -2526,11 +2532,11 @@ Die sprachlichen Fertigkeiten sind, den Unterrichtsinhalten entsprechend, nach M
 
 Eine Integration der Fremdsprachen in das fächerübergreifende Unterrichtsprinzip ist dadurch anzustreben, daß, wo möglich und sinnvoll, der Schüler zu einer fächerübergreifenden Sicht- und Arbeitsweise angehalten wird. Dies bedingt die Durchführung von fächerübergreifenden Unterrichtsprojekten. Im Sinne der Lehrziele sollen relevante Inhalte aus anderen Fächern in den Zielsprachen dargestellt und bearbeitet werden, sodaß sich die Schüler der entsprechenden Arbeitsmaterialien selbständig bedienen können.
 
-Im Sinne einer möglichst engen Verknüpfung von Fremdsprachenausbildung und beruflicher Praxis ist die Planung und Durchführung von „joint ventures'' mit Betrieben und/oder außerschulischen Fortbildungsinstitutionen anzustreben. Wo in diesem Sinne notwendig, soll geblockter Unterricht möglich sein.
+Im Sinne einer möglichst engen Verknüpfung von Fremdsprachenausbildung und beruflicher Praxis ist die Planung und Durchführung von „joint ventures” mit Betrieben und/oder außerschulischen Fortbildungsinstitutionen anzustreben. Wo in diesem Sinne notwendig, soll geblockter Unterricht möglich sein.
 
 Kontakte mit ausländischen Partnern sollen im Sinne der Ausbildungsziele aufgebaut, gepflegt und genutzt werden. Eine Projektwoche im fremdsprachigen Ausland ist eine wertvolle Ergänzung des Unterrichtsprogrammes. Dabei sind längerfristige Partnerschaften mit Betrieben und/oder Ausbildungsinstitutionen der Zielländer anzustreben. Austauschprojekte, die dem Ausbildungsziel dienen (etwa auch Austausch von Praxisstellen mit ausländischen Partnerschulen), sind zu fördern.
 
-Angesichts eines zunehmend internationalen Arbeitsmarktes kommt zweifellos jenen Prüfungen Bedeutung zu, die international anerkannt, eine bestimmte sprachliche und/oder berufliche Kompetenz attestieren. Eine konzentrierte Vorbereitung der Schüler auf derartige (externe) Prüfungen (zB Cambridge RSA EFL Examination, Chambre de Commerce et d'Industrie) erhöht bei deren erfolgreicher Ablegung die Berufschancen innerhalb eines europäischen Arbeitsmarktes wesentlich.
+Angesichts eines zunehmend internationalen Arbeitsmarktes kommt zweifellos jenen Prüfungen Bedeutung zu, die international anerkannt, eine bestimmte sprachliche und/oder berufliche Kompetenz attestieren. Eine konzentrierte Vorbereitung der Schüler auf derartige (externe) Prüfungen (zB Cambridge RSA EFL Examination, Chambre de Commerce et d`Industrie) erhöht bei deren erfolgreicher Ablegung die Berufschancen innerhalb eines europäischen Arbeitsmarktes wesentlich.
 
 Aufteilung der Wochenstunden:
 
@@ -2770,7 +2776,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der touristischen Praxis, insbesondere in der Region, und der Beitrag zur Integration von theoretischem Wissen und praktischer Anwendung.
 
-Da der Unterricht Vorkenntnisse aus den Pflichtgegenständen „Tourismus und Marketing'' und „Verkehr und Reisebüro'' erweitert und vertieft, sind Absprachen mit den betreffenden Lehrern besonders wichtig. Es ist vor allem darauf zu achten, daß keine Überschneidungen mit den Pflichtgegenständen des Kernbereichs auftreten.
+Da der Unterricht Vorkenntnisse aus den Pflichtgegenständen „Tourismus und Marketing” und „Verkehr und Reisebüro” erweitert und vertieft, sind Absprachen mit den betreffenden Lehrern besonders wichtig. Es ist vor allem darauf zu achten, daß keine Überschneidungen mit den Pflichtgegenständen des Kernbereichs auftreten.
 
 Fachvorträge, Exkursionen und Lehrausgänge sind themenbezogen durchzuführen.
 
@@ -2790,7 +2796,7 @@ Der Schüler soll
 
 - - erfahren, daß der Wertewandel in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führt;
 
-- - erkennen, daß die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente'' Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
+- - erkennen, daß die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente” Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
 
 - - die kulturgeschichtlichen, psychologischen und soziologischen Hintergründe sowie die wirtschaftliche Bedeutung kultureller Erlebnisse in der Freizeit verstehen;
 
@@ -2842,7 +2848,7 @@ Workshops, kreative Kursprogramme.
 
 Kulturhistorische Animation:
 
-„Zeitreisen''; historische und religiöse Feste im Jahreskreis;
+„Zeitreisen”; historische und religiöse Feste im Jahreskreis;
 
 Festgestaltung, Festkalender; Stadt-, Kloster-, Kirchen-, Schloß- und Burgführungen. Regionale Küche.
 
@@ -2876,9 +2882,91 @@ Die praxisorientierte Bildungs- und Lehraufgabe legt erlebnisorientierte Unterri
 
 Durch Exkursionen, Lehrausgänge, Gastvorträge, Workshops und die Teilnahme an Veranstaltungen sollen Kreativität, Spontaneität und Improvisationsfähigkeit der Schüler angeregt werden. Deshalb kommt auch den kulturgeschichtlichen Betrachtungen und Anregungen zu kreativer Praxis aus den Bereichen der bildenden Kunst und Musik eine besondere Bedeutung zu.
 
-Der Unterricht soll Bezüge zu den Pflichtgegenständen „Geschichte und Kultur'', „Tourismusgeographie'', „Tourismus und Marketing'' und „Wirtschaftsinformatik'' herstellen; Absprachen mit den Lehrern dieser Pflichtgegenstände sind daher besonders wichtig.
+Der Unterricht soll Bezüge zu den Pflichtgegenständen „Geschichte und Kultur”, „Tourismusgeographie”, „Tourismus und Marketing” und „Wirtschaftsinformatik” herstellen; Absprachen mit den Lehrern dieser Pflichtgegenstände sind daher besonders wichtig.
 
 Auf Grund rechtlich abgesicherter Vereinbarungen kann auch dislozierter Unterricht in geeigneten betrieblichen Einrichtungen geführt werden.
+
+Ausbildungsschwerpunkt
+
+STÄDTETOURISMUS UND EVENTMANAGEMENT
+
+Bildungs und Lehraufgabe:
+
+Der Schüler soll
+
+- - erfahren, dass der Wertewandel und die Urbanisierung in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führen;
+
+- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
+
+- - die kulturellen Traditionen und das Urlaubsverhalten von Gästen verschiedener Herkunftsländer kennen und diesen entsprechend begegnen können;
+
+- - Handlungsstrategien und Programme für die Formen des urbanen Tourismus planen, entwickeln, vermitteln und durchführen können;
+
+- - sich in den verschiedenen Kulturbereichen (Darstellende und Bildende Kunst, Musik, Literatur, Malerei, Architektur) orientieren und eigene Standpunkte in Bezug auf die vielfältigen Erscheinungen des Kulturlebens entwickeln können;
+
+- - die Bedeutung von Werthaltungen (Höflichkeit, Selbstbewusstsein und Einfühlungsvermögen) gegenüber dem Gast als wesentliche Bestandteile einer Tourismuskultur einsehen.
+
+Lehrstoff:
+
+III. Jahrgang:
+
+Städtetourismus:
+
+Entwicklung, Strukturmerkmale und Perspektiven, Rahmenbedingungen und Erreichbarkeit, Zielgruppen und Reisemotive, touristisches, kulturelles und freizeitmäßiges Potential von Städten.
+
+Tourismus in österreichischen Städten:
+
+Regions- und Länderprofile, regionale Küche, natürliche und künstliche Attraktionen, touristische Packages und Stadtführungen.
+
+Österreichische Gäste:
+
+Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
+
+Kundenorientiertes Verhalten:
+
+Formen der Animation, Beratung und Präsentation, Konfliktmanagement.
+
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des III. Jahrgangs.
+
+IV. Jahrgang:
+
+Kulturtourismus:
+
+Bedeutung und Entwicklung, Angebote und Zielgruppen, Kulturpolitik und Kulturmanagement, Arten des Kulturtourismus (Event- und Festivaltourismus, Studien- und Sprachreisen, Thementourismus).
+
+Tourismus in europäischen Städten:
+
+Regions- und Länderprofile, regionale Küche, natürliche und künstliche Attraktionen, touristische Packages und Stadtführungen.
+
+Europäische Gäste:
+
+Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
+
+Veranstaltungsorganisation:
+
+Zielsetzung, Planung und Durchführung, Finanzierung, Public Relations, Erfolgskontrolle.
+
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des IV. Jahrgangs.
+
+V. Jahrgang:
+
+Geschäftstourismus:
+
+Bedeutung und Entwicklung, Angebote und Zielgruppen, Arten des Geschäftstourismus (Kongress-, Tagungs- und Seminartourismus, Incentives, Messe- und Ausstellungstourismus).
+
+Tourismus in außereuropäischen Städten:
+
+Regions- und Länderprofile, regionale Küche, natürliche und künstliche Attraktionen, touristische Packages und Stadtführungen.
+
+Asiatische und amerikanische Gäste:
+
+Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
+
+Städtemarketing:
+
+Primär- und sekundärstatistische Methoden und Strategien, Public Relations, neue Tourismusentwicklungen.
+
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des V. Jahrgangs.
 
 Schulautonome Pflichtgegenstände
 
@@ -3024,7 +3112,7 @@ Bildungs- und Lehraufgabe, Lehrstoff, didaktische Grundsätze:
 
 I. bis V. Jahrgang:
 
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik'' (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 

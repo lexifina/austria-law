@@ -108,6 +108,10 @@ Kulturelle Animation ........ 3 2 3 8 III
 
 Sport ....................... 3 2 3 8 IVa
 
+Städtetourismus und
+
+Eventmanagement ............. 3 2 3 8 II
+
 b) Schulautonome
 
 Pflichtgegenstände *4) 2 2 2 6
@@ -176,15 +180,15 @@ II. ALLGEMEINES BILDUNGSZIEL
 
 Der Aufbaulehrgang für Tourismus hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die Hotelfachschule, Tourismusfachschule, dreijährige Fachschule für wirtschaftliche Berufe oder die Handelsschule erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Tourismus zu führen. Dies gilt auch für Absolventen einer Lehre in den Berufen Koch, Kellner, Hotel- und Gastgewerbeassistent oder Reisebüroassistent mit erfolgreich abgelegter Lehrabschlußprüfung bei Erfüllung der Voraussetzungen laut Schulorganisationsgesetz.
 
-Absolventen der Hotelfachschule sind im I. Jahrgang von den Unterrichtsgegenständen „Ernährung', „Getränke'' und „Betriebspraktikum'' sowie im I. und II. Jahrgang von den Unterrichtsgegenständen „Küchenführung und Organisation'' und „Restaurant'' befreit.
+Absolventen der Hotelfachschule sind im I. Jahrgang von den Unterrichtsgegenständen „Ernährung`, „Getränke” und „Betriebspraktikum” sowie im I. und II. Jahrgang von den Unterrichtsgegenständen „Küchenführung und Organisation” und „Restaurant” befreit.
 
-Absolventen der Fachschule für wirtschaftliche Berufe sind im I. Jahrgang von den Unterrichtsgegenständen „Ernährung'', „Küchenführung und Organisation'' und „Restaurant'' befreit.
+Absolventen der Fachschule für wirtschaftliche Berufe sind im I. Jahrgang von den Unterrichtsgegenständen „Ernährung” und „Getränke” und im I. und II. Jahrgang von den Unterrichtsgegenständen „Küchenführung und Organisation” und „Restaurant” befreit.
 
-Absolventen einer Lehre im Beruf Kellner sind im I. Jahrgang vom Unterrichtsgegenstand „Getränke'' sowie im I. und II. Jahrgang vom Unterrichtsgegenstand „Restaurant'' befreit.
+Absolventen einer Lehre im Beruf Kellner sind im I. Jahrgang vom Unterrichtsgegenstand „Getränke” sowie im I. und II. Jahrgang vom Unterrichtsgegenstand „Restaurant” befreit.
 
-Absolventen einer Lehre im Beruf Koch sind im I. und II. Jahrgang vom Gegenstand „Küchenführung und Organisation'' befreit.
+Absolventen einer Lehre im Beruf Koch sind im I. und II. Jahrgang vom Gegenstand „Küchenführung und Organisation” befreit.
 
-Die Vorprüfung zur Reifeprüfung ist nur von Absolventen der Tourismusfachschule, der Handelsschule, von Hotel- und Gastgewerbeassistenten sowie Reisebüroassistenten abzulegen; Kellner haben nur im Prüfungsgebiet „Küchenführung und Organisation'', Köche nur im Prüfungsgebiet „Restaurant'' eine Vorprüfung abzulegen.
+Die Vorprüfung zur Reifeprüfung ist nur von Absolventen der Tourismusfachschule, der Handelsschule, von Hotel- und Gastgewerbeassistenten sowie Reisebüroassistenten abzulegen; Kellner haben nur im Prüfungsgebiet „Küchenführung und Organisation”, Köche nur im Prüfungsgebiet „Restaurant” eine Vorprüfung abzulegen.
 
 III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
@@ -1650,7 +1654,7 @@ Servieren von mehrgängigen Speisenfolgen der heimischen und internationalen Kü
 
 Gastronomische Veranstaltungen:
 
-Table-d'hote-Service, A-la-carte-Service, Bankettservice, Buffetarten, Parties und Catering. Organisation und Ablauf (Serviermethoden und Serviersysteme; Arbeiten vor dem Gast).
+Table-d`hote-Service, A-la-carte-Service, Bankettservice, Buffetarten, Parties und Catering. Organisation und Ablauf (Serviermethoden und Serviersysteme; Arbeiten vor dem Gast).
 
 Gästeberatung
 
@@ -1676,11 +1680,11 @@ I. Jahrgang:
 
 II. Jahrgang:
 
-Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing'', „Verkehr und Reisebüro'', „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'', „Rechnungswesen und Controlling'', „Ernährung'', „Küchenführung und -organisation'', „Getränke'' und „Restaurant'' in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
+Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing”, „Verkehr und Reisebüro”, „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre”, „Rechnungswesen und Controlling”, „Ernährung”, „Küchenführung und -organisation”, „Getränke” und „Restaurant” in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
 
 - 19. LEIBESÜBUNGEN UND SPORTLICHE ANIMATION
 
-Lehrplan für Leibesübungen (BGBl. Nr. 37/1989) mit folgenden Ergänzungen für den Bereich „Sportliche Animation'':
+Lehrplan für Leibesübungen (BGBl. Nr. 37/1989) mit folgenden Ergänzungen für den Bereich „Sportliche Animation”:
 
 Bildungs- und Lehraufgabe:
 
@@ -2118,7 +2122,7 @@ Der Schüler soll
 
 - - erfahren, daß der Wertewandel in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führt;
 
-- - erkennen, daß die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente'' Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
+- - erkennen, daß die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente” Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
 
 - - die kulturgeschichtlichen, psychologischen und soziologischen Hintergründe sowie die wirtschaftliche Bedeutung kultureller Erlebnisse in der Freizeit verstehen;
 
@@ -2174,7 +2178,7 @@ Workshops, kreative Kursprogramme.
 
 Kulturhistorische Animation:
 
-„Zeitreisen''; historische und religiöse Feste im Jahreskreis;
+„Zeitreisen”; historische und religiöse Feste im Jahreskreis;
 
 Festgestaltung, Festkalender; Stadt-, Kloster-, Kirchen-, Schloß- und Burgführungen. Regionale Küche.
 
@@ -2222,7 +2226,89 @@ II. Jahrgang:
 
 III. Jahrgang:
 
-Ausgewählte Lehrbereiche des Pflichtgegenstandes „Leibesübungen und sportliche Anmiation'' unter Einbeziehung einer vertiefenden Grundausbildung im gewählten Schwerpunktbereich.
+Ausgewählte Lehrbereiche des Pflichtgegenstandes „Leibesübungen und sportliche Anmiation” unter Einbeziehung einer vertiefenden Grundausbildung im gewählten Schwerpunktbereich.
+
+Ausbildungsschwerpunkt
+
+STÄDTETOURISMUS UND EVENTMANAGEMENT
+
+Bildungs und Lehraufgabe:
+
+Der Schüler soll
+
+- - erfahren, dass der Wertewandel und die Urbanisierung in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führen;
+
+- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
+
+- - die kulturellen Traditionen und das Urlaubsverhalten von Gästen verschiedener Herkunftsländer kennen und diesen entsprechend begegnen können;
+
+- - Handlungsstrategien und Programme für die Formen des urbanen Tourismus planen, entwickeln, vermitteln und durchführen können;
+
+- - sich in den verschiedenen Kulturbereichen (Darstellende und Bildende Kunst, Musik, Literatur, Malerei, Architektur) orientieren und eigene Standpunkte in Bezug auf die vielfältigen Erscheinungen des Kulturlebens entwickeln können;
+
+- - die Bedeutung von Werthaltungen (Höflichkeit, Selbstbewusstsein und Einfühlungsvermögen) gegenüber dem Gast als wesentliche Bestandteile einer Tourismuskultur einsehen.
+
+Lehrstoff:
+
+I. Jahrgang:
+
+Städtetourismus:
+
+Entwicklung, Strukturmerkmale und Perspektiven, Rahmenbedingungen und Erreichbarkeit, Zielgruppen und Reisemotive, touristisches, kulturelles und freizeitmäßiges Potential von Städten.
+
+Tourismus in österreichischen Städten:
+
+Regions- und Länderprofile, regionale Küche, natürliche und künstliche Attraktionen, touristische Packages und Stadtführungen.
+
+Österreichische Gäste:
+
+Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
+
+Kundenorientiertes Verhalten:
+
+Formen der Animation, Beratung und Präsentation, Konfliktmanagement.
+
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des I. Jahrgangs.
+
+II. Jahrgang:
+
+Kulturtourismus:
+
+Bedeutung und Entwicklung, Angebote und Zielgruppen, Kulturpolitik und Kulturmanagement, Arten des Kulturtourismus (Event- und Festivaltourismus, Studien- und Sprachreisen, Thementourismus).
+
+Tourismus in europäischen Städten:
+
+Regions- und Länderprofile, regionale Küche, natürliche und künstliche Attraktionen, touristische Packages und Stadtführungen.
+
+Europäische Gäste:
+
+Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
+
+Veranstaltungsorganisation:
+
+Zielsetzung, Planung und Durchführung, Finanzierung, Public Relations, Erfolgskontrolle.
+
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des II. Jahrgangs.
+
+III. Jahrgang:
+
+Geschäftstourismus:
+
+Bedeutung und Entwicklung, Angebote und Zielgruppen, Arten des Geschäftstourismus (Kongress-, Tagungs- und Seminartourismus, Incentives, Messe- und Ausstellungstourismus).
+
+Tourismus in außereuropäischen Städten:
+
+Regions- und Länderprofile, regionale Küche, natürliche und künstliche Attraktionen, touristische Packages und Stadtführungen.
+
+Asiatische und amerikanische Gäste:
+
+Kultur und Brauchtum, Reiseverhalten, Gästebetreuung.
+
+Städtemarketing:
+
+Primär- und sekundärstatistische Methoden und Strategien, Public Relations, neue Tourismusentwicklungen.
+
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des III. Jahrgangs.
 
 - b) Schulautonome Pflichtgegenstände
 
@@ -2364,7 +2450,7 @@ Bildungs- und Lehraufgabe, Lehrstoff:
 
 I. bis III. Jahrgang:
 
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik'' (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 
