@@ -1,77 +1,83 @@
-Anlage
+### Anlage
 
 zu § 2
 
 Zu den Mitgliedern der Wirtschaftskammer- und Fachorganisationen gemäß Abs. 2 zählen insbesondere:
 
-- - Bäder,
+- – Bäder,
 
-- - Bootsvermieter und Bootseinsteller,
+- – Bootsvermieter und Bootseinsteller,
 
-- - Buchmacher und Wettkommissionäre,
+- – Buchmacher und Wettkommissionäre,
 
-- - Campingplatzbetreiber,
+- – Campingplatzbetreiber,
 
-- - Eisenbahn-, einschließlich der Infrastrukturunternehmungen,
+- – Eisenbahnunternehmungen,
 
-- - Eislaufplätze,
+- – Eislaufplätze,
 
-- - Energieversorgungsunternehmungen ausschließlich der Elektrizitätswerke, jedoch einschließlich der Gaswerke und Energieverteilungsunternehmungen, letztere ausschließlich der Elektrizitätsverteilungsunternehmungen,
+- – Energieversorgungsunternehmungen ausschließlich der Elektrizitätswerke, jedoch einschließlich der Erdgasversorgungsunternehmen und Energieverteilungsunternehmungen, Letztere ausschließlich der Elektrizitätsverteilungsunternehmungen,
 
-- - Garagen- und Parkplatzunternehmungen,
+- – Garagen- und Parkplatzunternehmungen,
 
-- - Geschäftsstellen der Klassenlotterie,
+- – Geschäftsstellen der Klassenlotterie,
 
-- - Golf- und Minigolfplätze,
+- – Golf- und Minigolfplätze,
 
-- - Heil- und Kuranstalten,
+- – Go-Kart-Bahnen,
 
-- - Heilquellen, Mineralquellenbetriebe und verwandte Unternehmungen,
+- – Heil- und Kuranstalten,
 
-- - Hilfsanstalten sowie Neben- und Hilfseinrichtungen des Verkehrs,
+- – Heilquellen, Mineralquellenbetriebe und verwandte Unternehmungen,
 
-- - Kraft- und Motorbootfahrschulen,
+- – Hilfsanstalten sowie Neben- und Hilfseinrichtungen des Verkehrs,
 
-- - Konzertdirektionen und Konzertbesorger,
+- – Fahrschulen und Motorbootfahrschulen,
 
-- - Künstlervermittler (Konzertbühnen-, Filmmusiker- und Artistenvermittler), private Krankenanstalten (Privat-, Kranken-, Heil- und Pflegeanstalten sowie Sanatorien),
+- – Infrastrukturunternehmungen und Infrastrukturfinanzierungsgesellschaften des Verkehrs,
 
-- - Lichtspieltheater,
+- – Konzertdirektionen und Konzertbesorger,
 
-- - Lottokollekturen,
+- – Künstlervermittler (Konzertbühnen-, Filmmusiker- und Artistenvermittler),
 
-- - Privattheater und verwandte Unternehmungen,
+- – private Krankenanstalten (Privat-, Kranken-, Heil- und Pflegeanstalten sowie Sanatorien),
 
-- - Schausteller,
+- – Lichtspieltheater,
 
-- - Schlepplifte,
+- – Lottokollekturen,
 
-- - Spielautomatenaufsteller,
+- – Privattheater und verwandte Unternehmungen,
 
-- - Spielbanken (Casinos),
+- – Schausteller,
 
-- - Straßeninfrastrukturunternehmungen,
+- – Schlepplifte,
 
-- - Tabaktrafikanten,
+- – Spielautomatenaufsteller,
 
-- - Tanzschulen,
+- – Spielbanken (Casinos),
 
-- - Tennis- und Tischtennisplätze,
+- – Tabaktrafikanten,
 
-- - Unternehmungen der zivilen Luftfahrt,
+- – Tanzschulen,
 
-- - Unternehmungen des Nachrichtenverkehrs,
+- – Tennis- und Tischtennisplätze,
 
-- - Unternehmungen des Kraftfahrlinienverkehrs,
+- – Unternehmungen der zivilen Luftfahrt,
 
-- - Unternehmungen des Straßen-, Güter- und Personenverkehrs,
+- – Unternehmungen des Nachrichtenverkehrs,
 
-- - Unternehmungen für Ausspielungen nach dem Glücksspielgesetz,
+- – Unternehmungen des Kraftfahrlinienverkehrs,
 
-- - Unternehmungen der audiovisuellen Programmproduktionen,
+- – Unternehmungen des Straßengüter- und Personenverkehrs,
 
-- - Unternehmungen der Vermittlung des Personen- und Lastenverkehrs,
+- – Unternehmungen für Ausspielungen nach dem Glücksspielgesetz,
 
-- - Unternehmungen der zivilen Schiffahrt und
+- – Unternehmungen der audiovisuellen Programmproduktionen,
 
-- - Wertpapierdienstleister.
+- – Unternehmungen der Vermittlung des Personen- und Lastenverkehrs,
+
+- – Unternehmungen der zivilen Schifffahrt und
+
+- – Wasserversorgungsunternehmen,
+
+- – Wertpapierdienstleister einschließlich der Subvermittler.
