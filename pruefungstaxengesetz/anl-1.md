@@ -338,9 +338,9 @@ praktischen Teil ....................................... 130,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der Prüfungsvorschriften)
+„Werkstätte” im Sinne der Prüfungsvorschriften)
 
 in der Dauer von mindestens einem Halbtag, sofern
 
@@ -350,9 +350,9 @@ wird ................................................... 228,-
 
 für einen schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der Prüfungsvorschriften)
+„Werkstätte” im Sinne der Prüfungsvorschriften)
 
 in der Dauer von mindestens 14 Arbeitsstunden,
 
@@ -360,9 +360,9 @@ sofern dieser von einem Prüfer durchgeführt wird ....... 305,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der Prüfungsvorschriften)
+„Werkstätte” im Sinne der Prüfungsvorschriften)
 
 in der Dauer von mindestens 32 Arbeitsstunden,
 
@@ -436,9 +436,9 @@ praktischen Teil ............................... 130,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der
+„Werkstätte” im Sinne der
 
 Prüfungsvorschriften) in der Dauer von
 
@@ -450,9 +450,9 @@ wird ........................................... 228,-
 
 für einen schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der
+„Werkstätte” im Sinne der
 
 Prüfungsvorschriften) in der Dauer von
 
@@ -462,9 +462,9 @@ dieser von einem Prüfer durchgeführt wird ...... 305,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der
+„Werkstätte” im Sinne der
 
 Prüfungsvorschriften) in der Dauer von
 
@@ -560,9 +560,9 @@ praktischen Teil ...................................... 130,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der Prüfungsvorschriften)
+„Werkstätte” im Sinne der Prüfungsvorschriften)
 
 in der Dauer von mindestens einem Halbtag, sofern
 
@@ -572,9 +572,9 @@ wird .................................................. 228,-
 
 für einen schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der Prüfungsvorschriften)
+„Werkstätte” im Sinne der Prüfungsvorschriften)
 
 in der Dauer von mindestens 14 Arbeitsstunden,
 
@@ -582,9 +582,9 @@ sofern dieser von einem Prüfer durchgeführt wird ...... 305,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der Prüfungsvorschriften)
+„Werkstätte” im Sinne der Prüfungsvorschriften)
 
 in der Dauer von mindestens 32 Arbeitsstunden,
 
@@ -614,9 +614,9 @@ praktischen Teil ................................. 130,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der
+„Werkstätte” im Sinne der
 
 Prüfungsvorschriften) in der Dauer von
 
@@ -628,9 +628,9 @@ wird ............................................. 228,-
 
 für einen schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der
+„Werkstätte” im Sinne der
 
 Prüfungsvorschriften) in der Dauer von
 
@@ -640,9 +640,9 @@ von einem Prüfer durchgeführt wird ............... 305,-
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil („Projektarbeit“ und
+praktischen Teil („Projektarbeit” und
 
-„Werkstätte“ im Sinne der
+„Werkstätte” im Sinne der
 
 Prüfungsvorschriften) in der Dauer von
 
@@ -772,243 +772,61 @@ und Prüfungskommissionen für Lehrbefähigungen für
 
 allgemeinbildende Pflichtschulen:
 
-a) Pädagogische Akademien:
+a) Diplomprüfung für das Lehramt (gemäß der
 
-aa) Lehramtsprüfung für Volksschulen:
+Akademien-Studienordnung, BGBl. II Nr. 2/2000 - AStO):
 
-1. Hauptprüfung:
+1. Vorsitzender der Prüfungskommission ................ 36 S
 
-Vorsitzender der Prüfungskommission ...... 22,-
+2. jeweils zuständige Abteilungsleiter ................ 43 S
 
-Vorsitzender der Teilprüfungskommission .. 51,-
+(Abteilungsleiter für Übungsschulen ................ 14 S)
 
-Leiter der Pädagogischen Akademie ........ 43,-
+3. je Prüfung aus den Studienfachbereichen (Klausur-,
 
-Fachvorstand der Übungsschule ............ 14,-
+Projekt- oder Hausarbeit)
 
-1. Begutachter der Hausarbeit ............ 16,-
+1. Begutachter ..................................... 58 S
 
-2. Begutachter der Hausarbeit ............ 58,-
+2. Begutachter ..................................... 29 S
 
-1. Begutachter der Klausurarbeit ......... 58,-
+4. je Unterrichts- bzw. Lehrauftritt an
 
-2. Begutachter der Klausurarbeit ......... 29,-
+Berufspädagogischen Akademien und in der
 
-Prüfer der mündlichen Prüfung ............ 43,-
+Weiterbildung auf Grund autonomer
 
-Schriftführer ............................ 14,-
+Prüfungsvorschriften
 
-2. Vorprüfungen und Dispensprüfungen:
+je Prüfer (höchstens zwei Prüfer) .................. 43 S
 
-Prüfer ................................... 22,-
+5. je Diplomarbeit (schriftlich, praktisch, graphisch;
 
-Beisitzer ................................ 14,-
+jeweils studienfachbereichsübergreifend)
 
-3. Pflichtkolloquien und verpflichtende
+je Begutachter (maximal zwei Begutachter) .......... 406 S
 
-Seminarprüfungen:
+6. je mündliche kommissionelle Prüfung Vorsitzender
 
-Prüfer ................................... 14,-
+(gleichzeitig Schriftführer)
 
-4. Wiederholungsprüfungen:
+in der Teilkommission .............................. 51 S
 
-a) Wiederholung der Hausarbeit:
+je Prüfer (höchstens drei Prüfer) .................. 36 S
 
-1. Begutachter ........................ 87,-
+sofern kein eigener Vorsitzender bestellt wird und
 
-2. Begutachter ........................ 43,-
+sich die Prüfer die Vorsitzführung teilen, gebührt
 
-b) Wiederholung der Klausurarbeit:
+jedem der (höchstens drei) Prüfer für diese
 
-1. Begutachter ........................ 43,-
+Tätigkeit zusätzlich ............................... 14 S
 
-2. Begutachter ........................ 22,-
+b) Pflichtkolloquien und sonstige verpflichtende
 
-c) Wiederholung der mündlichen Prüfung:
+Prüfungen auf Grund autonomer Prüfungsvorschriften
 
-Prüfer ................................ 43,-
-
-Schriftführer ......................... 14,-
-
-d) Wiederholung einer Vorprüfung:
-
-Prüfer ................................ 22,-
-
-Beisitzer ............................. 14,-
-
-bb) Lehramtsprüfungen für Hauptschulen,
-
-Sonderschulen und Polytechnische Lehrgänge:
-
-1. Hauptprüfung:
-
-Vorsitzender der Prüfungskommission ...... 14,-
-
-Leiter der Pädagogischen Akademie ........ 14,-
-
-Fachvorstand der Übungsschule ............ 14,-
-
-Fachvorstand für die Ausbildungsgänge .... 22,-
-
-1. Begutachter der Hausarbeit ............ 116,-
-
-2. Begutachter der Hausarbeit ............ 58,-
-
-1. Begutachter der Klausurarbeit ......... 58,-
-
-2. Begutachter der Klausurarbeit ......... 29,-
-
-Prüfer der mündlichen Prüfung ............ 43,-
-
-2. Abschließende Prüfungen für
-
-Schulrechtskunde und für Biologische
-
-Grundlagen und Dispensprüfungen:
-
-Prüfer ................................... 22,-
-
-Beisitzer ................................ 14,-
-
-3. Wiederholung einer Hausarbeit:
-
-1. Begutachter ........................... 87,-
-
-2. Begutachter ........................... 43,-
-
-4. Wiederholung einer Klausurprüfung:
-
-1. Begutachter ........................... 43,-
-
-2. Begutachter ........................... 22,-
-
-5. Wiederholung einer mündlichen Prüfung:
-
-Fachvorstand der Ausbildungsgänge ........ 14,-
-
-Prüfer ................................... 43,-
-
-6. Wiederholung einer mündlichen Prüfung
-
-aus Didaktik:
-
-Prüfer ................................... 43,-
-
-Beisitzer ................................ 14,-
-
-7. Pflichtkolloquien und verpflichtende
-
-Seminarprüfungen:
-
-Prüfer ................................... 14,-
-
-b) Berufspädagogische Akademien und
-
-Berufspädagogische Institute:
-
-aa) Lehramtsprüfung bzw. Lehrbefähigungsprüfung:
-
-Vorsitzender der Prüfungskommission ......... 43,-
-
-Leiter ...................................... 43,-
-
-Lehrgangsvorstand ........................... 29,-
-
-Prüfer:
-
-für den mündlichen Teil ..................... 43,-
-
-für den schriftlichen oder praktischen Teil . 43,-
-
-für Lehrprobe ............................... 43,-
-
-Schriftführer ............................... 14,-
-
-bb) Vorprüfungen:
-
-Prüfer ...................................... 22,-
-
-Beisitzer ................................... 14,-
-
-cc) Teilprüfung bzw. Einstufungsprüfung:
-
-Vorsitzender ................................ 14,-
-
-Leiter ...................................... 14,-
-
-Lehrgangsvorstand .......................... 14,-
-
-Prüfer:
-
-für den mündlichen Teil ..................... 43,-
-
-für den schriftlichen oder praktischen Teil . 58,-
-
-Schriftführer ............................... 14,-
-
-dd) Erweiterungsprüfungen:
-
-Vorsitzender ................................ 22,-
-
-Prüfer:
-
-für den mündlichen Teil ..................... 43,-
-
-für den schriftlichen oder praktischen Teil . 58,-
-
-Schriftführer ............................... 14,-
-
-ee) Externistenprüfungen:
-
-Lehramtsprüfung bzw. Lehrbefähigungsprüfung
-
-für Externisten:
-
-Vorsitzender der Prüfungskommission ......... 43,-
-
-Leiter ...................................... 65,-
-
-Lehrgangsvorstand (als Schriftführer) ....... 58,-
-
-Prüfer:
-
-für den mündlichen Teil ..................... 65,-
-
-für den schriftlichen oder praktischen Teil . 87,-
-
-für Lehrprobe ............................... 65,-
-
-Vorprüfungen:
-
-Prüfer ...................................... 36.-
-
-Beisitzer ................................... 22,-
-
-Teilprüfung bzw. Einstufungsprüfung:
-
-Vorsitzender ................................ 14,-
-
-Leiter ...................................... 22,-
-
-Lehrgangsvorstand (als Schriftführer) ....... 22,-
-
-Prüfer:
-
-für den mündlichen Teil ..................... 65,-
-
-für den schriftlichen oder praktischen Teil . 87,-
-
-Erweiterungsprüfungen:
-
-Vorsitzender ................................ 22,-
-
-Prüfer:
-
-für den mündlichen Teil ..................... 65,-
-
-für den schriftlichen oder praktischen Teil . 87,-
-
-Schriftführer ............................... 14,-
+Prüfer ................................................ 22 S
 
 c) Land- und forstwirtschaftliche
 
@@ -1088,15 +906,17 @@ bb) Eignungsprüfungen und Einstufungsprüfungen
 
 (§§ 6 ff, § 3 Abs. 6 und § 26 Abs. 2 SchUG
 
-bzw. § 5 Abs. 3, §§ 8 ff und § 13 Abs. 2 SchUG-B):
+bzw. § 5 Abs. 3, §§ 8 ff und § 13 Abs. 2
 
-Vorsitzender ................................ 14,-
+SchUG-B):
+
+Vorsitzender .................................... 14 S
 
 Prüfer:
 
-mündlicher Teil ............................. 29,-
+für den mündlichen oder praktischen Teil ........ 29 S
 
-schriftlicher oder praktischer Teil ......... 43,-
+für den schriftlichen Teil ...................... 43 S
 
 cc) Externistenreife- und Diplomprüfung sowie
 
@@ -1158,53 +978,19 @@ wie sublit. dd
 
 ff) Kommissionelle Prüfungen (§ 70 Abs. 3 SchUG),
 
-Kolloquien an Schulen für Berufstätige (§ 62 Abs. 3
+Kolloquien an Schulen für Berufstätige
 
-SchUG-B):
+(§§ 23 und 62 Abs. 3 SchUG-B):
 
-Vorsitzender ................................ 29,-
+Vorsitzender ................................ 29 S
 
-für den mündlichen oder praktischen Teil .... 29,-
+Prüfer:
 
-für den schriftlichen Teil .................. 43,-
+für den mündlichen oder praktischen Teil .... 29 S
 
-fachkundiger Beisitzer als Schriftführer .... 22,-
+für den schriftlichen Teil .................. 43 S
 
-e) Prüfungskommissionen für das Lehramt an
-
-Hauptschulen, an Sonderschulen und an
-
-Polytechnischen Lehrgängen sowie für die
-
-Lehrbefähigungsprüfung für Volksschulen beim
-
-Landesschulrat:
-
-aa) Lehramtsprüfung oder Lehrbefähigungsprüfung:
-
-Vorsitzender der Prüfungskommission ......... 22,-
-
-Vorsitzender der Teilprüfungskommission ..... 51,-
-
-1. Begutachter der Hausarbeit ............... 116,-
-
-2. Begutachter der Hausarbeit ............... 58,-
-
-1. Begutachter der Klausurarbeit ............ 58,-
-
-2. Begutachter der Klausurarbeit ............ 29,-
-
-Prüfer der mündlichen Prüfung ............... 43,-
-
-für Lehrprobe ............................... 43,-
-
-Schriftführer ............................... 14,-
-
-bb) Pflichtkolloquien und verpflichtende
-
-Seminarprüfung:
-
-Prüfer ...................................... 14,-
+fachkundiger Beisitzer als Schriftführer .... 22 S
 
 VI. Bundesanstalten für Leibeserziehung:
 
