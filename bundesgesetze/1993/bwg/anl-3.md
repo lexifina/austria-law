@@ -26,4 +26,6 @@ MULTILATERALE ENTWICKLUNGSBANKEN
 
 - 10. der Europäische Investitionsfonds;
 
-- 11. Interamerikanische Investitionsgesellschaft.
+- 11. Interamerikanische Investitionsgesellschaft;
+
+- 12. Multilateral Investment Guarantee Agency (MIGA).
