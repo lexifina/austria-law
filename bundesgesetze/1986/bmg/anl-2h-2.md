@@ -1,53 +1,35 @@
-### Anlage zu § 2
+H. BUNDESMINISTERIUM FÜR JUGEND UND FAMILIE
 
-### H. BUNDESMINISTERIUM FÜR JUSTIZ
+- 1. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung.
 
-- 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+- 2. Angelegenheiten des Familienpolitischen Beirates.
 
-Dazu gehören insbesondere auch:
+- 3. Angelegenheiten der Familienberatungsförderung.
 
-Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
+- 4. Angelegenheiten des Familienlastenausgleiches.
 
-Urheberrecht und verwandte Schutzrechte.
+- 5. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
 
-Vertragsversicherungsrecht.
+  - a) Wohnungswesen;
 
-Kartellrecht.
+  - b) öffentliche Abgaben;
 
-Angelegenheiten der juristischen Personen des Privatrechts.
+  - c) Gesundheitspflege, Gesundheitserziehung, Gesundheitsberatung und Gesundheitsvorsorge;
 
-Personenstandsangelegenheiten, die von Justizbehörden zu vollziehen sind.
+  - d) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschußrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
 
-Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
+  - e) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
 
-- 2. Angelegenheiten des gerichtlichen Strafrechts.
+  - f) Volksbildung.
 
-- 3. Angelegenheiten des gerichtlichen Medienrechts.
+- 6. Angelegenheiten der Mutterschafts- und der Säuglingsfürsorge.
 
-- 4. Angelegenheiten der Zivil- und Strafgerichtsbarkeit.
+- 7. Allgemeine Bevölkerungspolitik.
 
-Dazu gehören insbesondere auch:
+- 8. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
 
-Angelegenheiten der Organisation und des Verfahrens der ordentlichen Gerichte, der Kartellgerichte und des schiedsrichterlichen Verfahrens.
-
-- 5. Angelegenheiten der staatsanwaltschaftlichen Behörden sowie der Verfahren von Verwaltungsbehörden im Dienst der Strafrechtspflege.
-
-- 6. Angelegenheiten des Vollzuges der Entscheidungen und Verfügungen der Gerichte in Zivil- und Strafrechtssachen.
+- 9. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
 
 Dazu gehören insbesondere auch:
 
-Exekutionswesen.
-
-Angelegenheiten des Vollzuges der Verwahrungs- und der Untersuchungshaft sowie von gerichtlichen Strafen, von vorbeugenden Maßnahmen und gerichtlichen Erziehungsmaßnahmen. Angelegenheiten der Resozialisierung einschließlich der Bewährungshilfe.
-
-Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie von Justizbehörden zu vollziehen sind.
-
-- 7. Konkurs-, Ausgleichs- und Anfechtungsrecht.
-
-- 8. Vorsorge für die Errichtung sowie die Organisation und der Betrieb von Anstalten zum Vollzug von Freiheitsstrafen und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen und ihre administrative Verwaltung.
-
-- 9. Angelegenheiten der Justizverwaltung der in Z 4 genannten Gerichte.
-
-- 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
-
-- 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
