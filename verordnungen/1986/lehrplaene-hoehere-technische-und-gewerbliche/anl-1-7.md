@@ -60,7 +60,9 @@ Controlling *1) ............. 3 3 3 2 3 14 I
 
 13. Wirtschaftsinformatik ....... 1 - - - - 1 I
 
-14. Textverarbeitung *1) ........ 3 2 2 - - 7 III
+14. Textverarbeitung und
+
+Publishing *1) .............. 3 2 2 - - 7 III
 
 15. Politische Bildung und Recht - - - 2 2 4 III
 
@@ -104,6 +106,8 @@ Städtetourismus und
 
 Eventmanagement ................. - - 3 2 3 8 II
 
+Medieninformatik ................ - - 3 2 3 8 I
+
 ---------------------------------------------------------------------
 
 Wochenstundenzahl Lehrver-
@@ -127,6 +131,8 @@ mit erhöhtem Stundenausmaß ...... I-V a *4)
 Seminare:
 
 Fremdsprachenseminar *2) ........ I
+
+Betriebsorganisatorisches Seminar I
 
 Allgemeinbildendes Seminar ...... III
 
@@ -178,6 +184,22 @@ Textverarbeitung *1) ............ (2) (2) (2) (-) (-) (6) III
 
 ---------------------------------------------------------------------
 
+---------------------------------------------------------------------
+
+*1) Mit Computerunterstützung.
+
+*2) In Amtsschriften ist in Klammern die Bezeichnung der
+
+Fremdsprache anzuführen.
+
+*3) Festlegung der schulautonomen Lehrplanbestimmungen (siehe
+
+Abschnitt III).
+
+*4) Wie der jeweilige Pflichtgegenstand
+
+---------------------------------------------------------------------
+
 II. ALLGEMEINES BILDUNGSZIEL
 
 Die Höhere Lehranstalt für Tourismus dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb höherer Bildung unter besonderer Berücksichtigung der Tourismus- und Freizeitwirtschaft.
@@ -222,7 +244,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
 
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 
@@ -240,7 +262,7 @@ Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und
 
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 
@@ -1814,109 +1836,145 @@ Die Motivation der Schüler wird erhöht und ihre Gedächtnisbelastung minimiert
 
 Der Lehrer soll unter Bedachtnahme auf die Fähigkeiten und Lernfortschritte der Schüler sowie auf die verfügbare Hard- und Software in Eigenverantwortlichkeit Unterrichtsschwerpunkte setzen. 2 einstündige Schularbeiten.
 
-14. TEXTVERARBEITUNG
+- 14. TEXTVERARBEITUNG UND PUBLISHING
 
 Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - unter Einsatz von Textverarbeitungsprogrammen sowie unter Einbeziehung der Steno- und Phonotypie und mit Hilfe aktueller bürotechnischer Arbeitsmittel (zB Computer und dazugehörige Peripherie, Diktiergeräte, Schreibmaschinen) Schriftstücke aus den verschiedenen berufsbezogenen Bereichen und aus dem persönlichen Bereich formal und sprachlich richtig selbständig gestalten und praxisgemäß anfertigen können;
+- - die Tastatur inklusive der ausgelagerten Zifferntastatur nach
 
-- - die Kurzschrift zum Notieren und Konzipieren verwenden können;
+der Tastschreibmethode mit einer Mindestgeschwindigkeit von etwa
 
-- - exemplarisch das für die Berufspraxis nötige Organisationswissen über aktuelle Bürotechnologie und -kommunikation erwerben und einschlägige Aufgaben lösen können.
+200 Anschlägen pro Minute beherrschen;
 
-Insbesondere soll er
+- - selbständig Schriftstücke und Texte aus den verschiedenen
 
-- - das Zehnfinger-Tastschreiben mit einer Geschwindigkeit von etwa 180 Bruttoanschlägen in der Minute sowie mit etwa 50 Silben in der Minute nach Diktat beherrschen;
+berufsbezogenen Bereichen und aus dem persönlichen Bereich
 
-- - Gewandtheit im sicheren Erstellen und Gestalten von Schriftstücken nach Vorlagen jeder Art sowie nach Tonträgern unter Beachtung der entsprechenden ÖNORMEN erreichen;
+formal und sprachlich richtig mit Hilfe aller gängigen
 
-- - fachspezifische Standardsoftware unter Zuhilfenahme einer Bedienungsanleitung nach kurzer Einarbeitungszeit anwenden können;
+Eingabemethoden erstellen und gestalten können;
 
-- - Grundkenntnisse der Typographie für die Erstellung druckreifer Vorlagen erwerben;
+- - die Richtlinien der Texterstellung entsprechend der ÖNORM kennen
 
-- - Texte mit etwa 90 Silben pro Minute auf der Grundlage der Deutschen Einheitskurzschrift (Wiener Urkunde) aufnehmen und wiedergeben können.
+und anwenden können;
+
+- - Wendigkeit im Umgang mit der Phonotypie erreichen;
+
+- - ein marktübliches Textverarbeitungsprogramm mit allen
+
+Gestaltungs- und Rationalisierungsmöglichkeiten beherrschen und
+
+mit Daten aus anderen Softwareprodukten verknüpfen können;
+
+- - Grundkenntnisse der Funktionen einer Software zur Erstellung
+
+druckreifer Vorlagen erwerben;
+
+- - die aktuellen Mittel der Bürotechnologie und -kommunikation
+
+nutzen können, einschließlich der Nutzung eines weltweiten
+
+Netzes zur Informationsbeschaffung;
+
+- - das für die Büropraxis erforderliche Organisationswissen
+
+einsetzen können;
+
+- - Personendaten und Termine verwalten können;
+
+- - fachspezifische Standardsoftware unter Einsatz der Hilfefunktion
+
+nach kurzer Einarbeitungszeit anwenden können.
 
 Lehrstoff:
 
 I. Jahrgang:
 
-Zehnfinger-Tastschreiben aller Zeichen der Schreibmaschinen- und Computertastatur. Schreibfertigkeit von etwa 130 Bruttoanschlägen in der Minute.
+Zehnfinger-Tastschreiben aller Zeichen der Tastatur. Schreibfertigkeit von etwa 130 Bruttoanschlägen in der Minute.
 
-Textgestaltung, einfache genormte und ungenormte Schriftstücke aus dem Bereich der beruflichen Praxis und aus dem persönlichen Bereich.
+Funktionen eines Textverarbeitungsprogrammes.
 
-Grundfunktionen eines Textverarbeitungsprogrammes.
+Grundlagen der Textgestaltung. Richtlinien der Texterstellung entsprechend der ÖNORM.
 
-Grundlagen der Verkehrsschrift unter Einbeziehung der wichtigsten praxisgemäßen Kürzel und Kürzungen der Eilschrift.
+Einfache Schriftstücke des betrieblichen und persönlichen Bereiches.
+
+Einführung in die Phonotypie.
 
 Büroorganisation:
 
-Ablage, Kopieren, Postbearbeitung.
+Postbearbeitung, Telefon, Fax.
 
 II. Jahrgang:
 
-Erweiterte Funktionen mindestens eines Textverarbeitungsprogrammes.
+Erweiterte Funktionen des Textverarbeitungsprogrammes zur rationellen Gestaltung von Schriftstücken.
 
-Rationelles Gestalten und Bearbeiten von Schriftstücken mit Hilfe eines Textverarbeitungsprogrammes:
+Serienbriefe.
 
-Schriftverkehr im Zusammenhang mit dem Kaufvertrag; Schriftverkehr mit Behörden; innerbetrieblicher Schriftverkehr.
+Optionale Anpassung der Benutzeroberfläche.
 
-Schreibfertigkeit von etwa 160 Bruttoanschlägen in der Minute. Arbeiten mit dem Diktiergerät.
+Gestaltung anspruchsvoller inner- und außerbetrieblicher Korrespondenz (zB Kaufvertrag, Schriftverkehr mit Behörden) nach Direktdiktat und Tonträgern.
 
-Einsatz der Kurzschrift für die Erstellung praxisgemäßer
+Einführung in die selbständige Texterstellung.
 
-Schriftstücke.
+Grundlagen der Typographie und des Layouts.
+
+Möglichkeiten der internen, regionalen und weltweiten Übermittlung und Beschaffung von Daten; Nutzung eines weltweiten Netzes (E-Mail, Informationsbeschaffung); Newsgroups.
+
+Schreibfertigkeit von etwa 170 Bruttoanschlägen in der Minute.
 
 Büroorganisation:
 
-Grundlagen und Einrichtungen der Telekommunikation.
+Grundlagen und Einrichtungen moderner Telekommunikation.
 
 III. Jahrgang:
 
-Schwierige Schriftstücke und Fallbeispiele aus der beruflichen Praxis unter Einsatz der bisher erlernten Arbeitstechniken.
+Gestaltung schwieriger Schriftstücke und Fallbeispiele aus der betrieblichen Praxis.
 
-Facheinschlägige Werbetexte (Direct Mailing).
+Rationelles Erstellen und Gestalten umfassender Dokumente mit allen entsprechenden Elementen wie zB Inhaltsverzeichnis, Fußnoten, Zitationen, Stichwortverzeichnis unter Einsatz moderner Arbeitstechniken.
 
-Serienbrieffunktion mit Selektionen.
+Selbständige Texterstellung einfacher inner- und außerbetrieblicher Schriftstücke.
 
-Grundbegriffe der Typographie und des Layouts anhand entsprechender
+Verknüpfung des Textverarbeitungsprogrammes mit anderen Programmen (Tabellenkalkulation, Datenbanken usw.).
 
-Software (Desktop Publishing).
+Grundkenntnisse einer Software zur Erstellung druckreifer Vorlagen. Einbettung und Verknüpfung von Grafiken und Bildern und deren Bearbeitung.
 
-Verknüpfung von Textverarbeitungsprogrammen mit anderer Software (Verwendung von Datenbanken, Einbindung von Grafiken, Bildern, Tabellenkalkulationen, u.ä.).
+Direct Mail unter Verwendung einer Datenbank mit Bedingungen und Auswahlkriterien.
 
-Erstellung druckreifer Vorlagen unter Einbeziehung aller aktuellen technischen Möglichkeiten.
-
-Schreibfertigkeit von etwa 180 Bruttoanschlägen in der Minute.
+Schreibfertigkeit von etwa 200 Bruttoanschlägen in der Minute.
 
 Büroorganisation:
 
-Entwicklungstendenzen im Bereich der Büroorganisation und -kommunikation.
+Termin- und Adressatenverwaltung. Arbeiten mit dem elektronischen Terminkalender.
+
+Entwicklungstendenzen der Bürotechnologie und -kommunikation.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Auswahl des Lehrstoffes und der Übungstexte ist der Bezug zur Berufspraxis. Dieser erfordert ua., daß der Schüler
+Hauptkriterium für die Auswahl des Lehrstoffes und der Übungstexte ist der Bezug zur Berufspraxis. Dieser erfordert ua., dass der Schüler
 
-- - mit verschiedenen Tastaturen (Schreibmaschine, PC-Tastaturen) und peripheren Eingabeeinheiten (Maus, Scanner, u.ä.) vertraut gemacht wird;
+- - mit der Tastatur und den peripheren Eingabeeinheiten (Maus,
 
-- - für die Zahleneingabe am Computer zum Gebrauch der ausgelagerten Zehnertastatur angehalten wird;
+Scanner uä.) vertraut gemacht wird;
 
-- - Zugang zur aktueller Standardsoftware (allenfalls Demonstrationsversionen) hat;
+- - für die Zahleneingabe am Computer zum Gebrauch der ausgelagerten
 
-- - beim Erlernen der Kurzschrift von Anfang an mit sinnvollen, praxisgemäßen Texten arbeitet.
+Zehnertastatur angehalten wird;
 
-In der Anwendung ist der Fähigkeit, Texte rasch, wortgetreu und sprachlich richtig wiedergeben zu können, der absolute Vorrang einzuräumen, wofür sich die Mischschrift als Methode anbietet.
+- - Zugang zu aktueller Standardsoftware (allenfalls
+
+Demonstrationsversionen) hat.
 
 Bei der angegebenen Anzahl der Bruttoanschläge handelt es sich um Richtwerte. Wesentlich mehr Augenmerk ist auf die sorgfältige Ausfertigung der Schriftstücke zu legen.
 
 Besonders nützlich sind Aufgabenstellungen, bei denen unterschiedliche Standardsoftware zur selbständigen Lösung verschiedener Probleme eingesetzt wird.
 
-Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre” sowie „Rechnungswesen und Controlling”„ ist vor allem wegen der Bereitstellung von Konzepten für die auszufertigenden Schriftstücke wichtig. Die Absprache mit dem Lehrer der Pflichtgegenstandes ”Wirtschaftsinformatik„ gewährleistet die rechtzeitige Erarbeitung von Vorkenntnissen und vermeidet Doppelgeleisigkeiten.
+Die Absprache mit den Lehrern der Pflichtgegenstände „Deutsch”, „Englisch”, „Zweite lebende Fremdsprache”, „Betriebs- und Volkswirtschaft” und „Rechnungswesen” ist vor allem wegen der Bereitstellung von Konzepten für die auszufertigenden Schriftstücke wichtig. Die Absprache mit dem Lehrer für „Wirtschaftsinformatik” gewährleistet die rechtzeitige Erarbeitung von Vorkenntnissen und vermeidet Doppelgeleisigkeiten.
 
 Schularbeiten:
 
-I. - III. Jahrgang: Je 2 einstündige Schularbeiten.
+I. bis III. Jahrgang: Je 2 einstündige Schularbeiten, im III. Jahrgang bei Bedarf auch zweistündig.
 
 - 15. POLITISCHE BILDUNG UND RECHT
 
@@ -2968,6 +3026,134 @@ Primär- und sekundärstatistische Methoden und Strategien, Public Relations, ne
 
 Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des V. Jahrgangs.
 
+Ausbildungsschwerpunkt
+
+MEDIENINFORMATIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten der Informationstechnologien kennen und beschreiben können;
+
+- - entscheiden können, welche Hard- bzw. Software für vorgegebene Anforderungen eingesetzt werden soll;
+
+- - das Internet zu unternehmerischen und persönlichen Zwecken optimal nutzen können;
+
+- - unternehmerische Zielsetzungen unter Einsatz des Internet umsetzen können;
+
+- - den Einsatz von Multimedia beurteilen und an Multimediaproduktionen entscheidend mitarbeiten können;
+
+- - bei der Planung, Anschaffung und Installation von Informations- und Kommunikationssystemen mitarbeiten können;
+
+- - Grundlagenkenntnisse über Netze besitzen und Netze nutzen können;
+
+- - auftretende Störungen exakt beschreiben können und eine rasche und kostengünstige Behebung ermöglichen können;
+
+- - die mit der Informations- und Kommunikationstechnik zusammenhängenden gesellschaftlichen und ökonomischen Probleme verstehen;
+
+- - neue Entwicklungen verstehen und mit den Auswirkungen auf die Informationstechnik Schritt halten können.
+
+Lehrstoff:
+
+III. Jahrgang:
+
+Internet:
+
+Zugang zu Telekommunikationsdiensten:
+
+Technische Möglichkeiten und Voraussetzungen für einen Zugang;
+
+Unterschiedliche Trägerdienste der Festnetz- und Mobiltelefonanbieter, sowie deren Kosten (analoger Wählzugang bis xDLS);
+
+Anbindungen eines Netzes (Installation, Betrieb, Sicherheit).
+
+Provider, Online- und Zusatzdienste.
+
+Kosten eines Internetanschlusses.
+
+Internetdienste:
+
+Basisdienste (WWW, Mail, Newsgroups, FTP, ping, ...).
+
+aktuelle Zusatzdienste (Netmeeting, Streaming Video und Audio, Video on demand, ....).
+
+Alternative Online-Dienste.
+
+Web-Design und Management:
+
+Beschaffung, Bearbeitung von Bild- und Informationsmaterial.
+
+Erstellung einfacher und fortgeschrittener Web Seiten unter Verwendung aktueller Internet Standards.
+
+Anbindung von Datenbanken an Websites;
+
+Erstellen, Verwalten und Warten von Websites.
+
+Informationstechnologien:
+
+Datensicherheit: Risiken, Schutzmaßnahmen.
+
+Datenschutz (Schutz geistigen Eigentums).
+
+Telekommunikation:
+
+Kommunikations- und Datennetze, Organisation, Informationsmanagement in Unternehmen und Organisationen.
+
+Rechtsgrundlagen im Internet; Problematik der Inhaltskontrolle und ethische Probleme des Internets.
+
+Projekt:
+
+Betreiben einer Website zu einem Thema aus dem Bereich der informationstechnischen Grundlagen.
+
+IV. Jahrgang:
+
+Internet:
+
+Web Site Management und -Analyse.
+
+Telelearning (Internet Online Seminare, ....).
+
+Grundlagen zu Telemarketing, Data Ware House, Telebanking.
+
+Zahlungsmöglichkeiten im Internet.
+
+Informationstechnische Grundlagen:
+
+Projektorganisation (Aufgabenanalyse, Planung, Projektpräsentation, Ausschreibung, Auftragserteilung).
+
+Auswirkungen der Informationsverarbeitung (ökonomische und gesellschaftliche Auswirkungen, Wandel in der Arbeitswelt und im persönlichen und sozialen Bereich).
+
+Multimedia:
+
+Erforderliche Hardware zum Erstellen von Multimedia-Produktionen.
+
+Multimediabeispiele für Computer Based Training.
+
+Die einzelnen Phasen einer Multimedia-Produktion (vom Drehbuch über Audio, Video, Animationen bis zum Endprodukt).
+
+Projekt(e):
+
+zu den Bereichen des IV. Jahrganges.
+
+V. Jahrgang:
+
+Multimedia:
+
+Multimediaproduktion (Autorensysteme).
+
+Erstellung eines Multimediaproduktes in Gruppenarbeit (Definition des Zweckes der Produktion, Ideenfindung, Organisation der Arbeitsteilung, Regie, Management, Präsentation und zweckgerichteter Einsatz, Produktions- und Anwendungskritik, Evaluation).
+
+Interaktive Multimediasysteme (Einsatz und Aufgabe, Beispiele aus der Praxis).
+
+Projekt(e):
+
+zu den Bereichen des V. Jahrganges mit ausführlicher Dokumentation.
+
+Schularbeiten:
+
+III. bis V. Jahrgang: Je 2 zwei- oder dreistündige Schularbeiten.
+
 Schulautonome Pflichtgegenstände
 
 Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
@@ -3020,6 +3206,10 @@ Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 
 wie im Fremdsprachenunterricht des Kernbereichs.
 
+Betriebsorganisatorisches Seminar:
+
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
+
 Allgemeinbildendes Seminar:
 
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
@@ -3043,6 +3233,8 @@ Didaktische Grundsätze:
 Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe, im Lehrstoff und in den didaktischen Grundsätzen im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
 
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
 
@@ -3149,13 +3341,3 @@ Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung d
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
-
----------------------------------------------------------------------
-
-*1) Mit Computerunterstützung.
-
-*2) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
-
-*3) Festlegung der schulautonomen Lehrplanbestimmungen (siehe Abschnitt III).
-
-*4) Wie der jeweilige Pflichtgegenstand

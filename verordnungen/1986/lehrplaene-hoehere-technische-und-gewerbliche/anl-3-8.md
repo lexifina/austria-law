@@ -24,9 +24,9 @@ KERNBEREICH
 
 1. Religion ................... 1 1 1 1 4 (III)
 
-2. Lebende Fremdsprache(n) 1)
+2. Lebende Fremdsprache(n) *1)
 
-2) 3) ...................... 5 5 5 5 20 (I)
+*2) *3) .................... 5 5 5 5 20 (I)
 
 3. Tourismus und Marketing .... 3 3 3 3 12 II
 
@@ -38,11 +38,11 @@ Volkswirtschaft ............ 3 3 4 4 14 II
 
 6. Rechnungswesen und
 
-Controlling 4) ............. 4 4 4 4 16 I
+Controlling *4) ............ 4 4 4 4 16 I
 
 7. Textverarbeitung und
 
-Publishing 4) .............. 2 2 2 2 8 III
+Publishing *4) ............. 2 2 2 2 8 III
 
 8. Recht ...................... 2 2 2 2 8 III
 
@@ -56,25 +56,25 @@ Wochenstundenzahl Kernbereich .. 25 25 23 23 96
 
 ERWEITERUNGSBEREICH
 
-a) Fachrichtungen 2) ........... 6 6 6 6 24
+a) Fachrichtungen *2) .......... 6 6 6 6 24
 
-Food and Beverage 3) 4) ..... IVb
+Food and Beverage *3) *4) ... IVb
 
 Management für
 
-Tourismusorganisationen 3) .. II
+Tourismusorganisationen *3) . II
 
-b) Ausbildungsschwerpunkte 2) .. 3 3 4 2 12
+b) Ausbildungsschwerpunkte *2) . 3 3 4 2 12
 
-Lebende Fremdsprache 1) 2) .. (I)
+Lebende Fremdsprache *1) *2) (I)
 
 Fremdsprachen und Wirtschaft
 
-1) 2) ....................... I
+*1) *2) ..................... I
 
 Hotelmanagement ............. I
 
-Touristisches Management 5) . II
+Touristisches Management *5) II
 
 Städtetourismus und
 
@@ -84,17 +84,23 @@ Wirtschaftsinformatik ....... I
 
 Kulturelle Animation ........ III
 
+Medieninformatik ............ I
+
 c) Schulautonome
 
-Pflichtgegenstände 2) ....... 3 3 5 5 16
+Pflichtgegenstände *2) ...... 3 3 5 5 16
 
 Pflichtgegenstände mit
 
-erhöhtem Stundenausmaß ...... I-Va 6)
+erhöhtem Stundenausmaß ...... I-Va *6)
 
 Seminare:
 
 Fremdsprachenseminar ...... I
+
+Betriebsorganisatorisches
+
+Seminar ................... I
 
 Allgemeinbildendes Seminar III
 
@@ -112,9 +118,9 @@ B. Pflichtpraktikum
 
 Insgesamt zwölf Wochen vor Eintritt in das 3. Semester.
 
-C. Freigegenstände und unverbindliche Übungen 2)
+C. Freigegenstände und unverbindliche Übungen *2)
 
-D. Förderunterricht 2)
+D. Förderunterricht *2)
 
 Soweit dafür keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -132,11 +138,33 @@ Semester Summe tungs-
 
 KERNBEREICH
 
-Lebende Fremdsprache(n) 1) ..... (4) (4) - - (8) (I)
+Lebende Fremdsprache(n) *1) .... (4) (4) - - (8) (I)
 
 Rechnungswesen und Controlling
 
-4) ............................. (2) (2) - - (4) I
+*4) ............................ (2) (2) - - (4) I
+
+---------------------------------------------------------------------
+
+*1) In Amtsschriften ist in Klammern die Bezeichnung der
+
+Fremdsprache(n) anzuführen.
+
+*2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe
+
+Abschnitt III).
+
+*3) Schulautonome Gliederung in Teilbereiche mit getrennter
+
+Beurteilung ist möglich.
+
+*4) Mit Computerunterstützung.
+
+*5) Nur für die Fachrichtung „Food and Beverage”.
+
+*6) Wie der jeweilige Pflichtgegenstand.
+
+---------------------------------------------------------------------
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -144,7 +172,7 @@ Das Kolleg für Tourismus und Freizeitwirtschaft hat im Sinne der §§ 65 und 72
 
 Der Lehrplan umfasst vor allem die Ausbildung in tourismuswirtschaftlichen und kaufmännischen Unterrichtsgegenständen sowie Pflichtpraktika als Vorbereitung für den Eintritt in das Berufsleben.
 
-Die Ausbildung in den beiden Fachrichtungen soll den Schüler befähigen, Managementqualifikationen zu entwickeln, in der Fachrichtung „Food and Beverage'' verbunden mit einer fundierten gastronomischen Ausbildung, in der Fachrichtung „Management für Tourismusorganisationen'' mit besonderem Gewicht auf facheinschlägiger Organisationsarbeit.
+Die Ausbildung in den beiden Fachrichtungen soll den Schüler befähigen, Managementqualifikationen zu entwickeln, in der Fachrichtung „Food and Beverage” verbunden mit einer fundierten gastronomischen Ausbildung, in der Fachrichtung „Management für Tourismusorganisationen” mit besonderem Gewicht auf facheinschlägiger Organisationsarbeit.
 
 Die wesentlichen Ziele der Ausbildung sind Persönlichkeitsbildung, Fähigkeit der beruflichen Mobilität und Flexibilität, Kreativität, Kritikfähigkeit und soziales Engagement, Kommunikationsfähigkeit in der Muttersprache und - vor allem auch im beruflichen Bereich - in den Fremdsprachen.
 
@@ -198,7 +226,7 @@ Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige g
 
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewusstsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen. Der Lehrer soll daher die Methode seines Unterrichts so wählen, dass der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
 
@@ -860,7 +888,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing'', „Verkehr und Reisebüro'', „Betriebs- und Volkswirtschaft'', „Rechnungswesen und Controlling'' und „Textverarbeitung und Publishing'' sowie der Pflichtgegenstände der jeweiligen Fachrichtung und des jeweiligen Ausbildungsschwerpunktes und der Fremdsprachen in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
+Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing”, „Verkehr und Reisebüro”, „Betriebs- und Volkswirtschaft”, „Rechnungswesen und Controlling” und „Textverarbeitung und Publishing” sowie der Pflichtgegenstände der jeweiligen Fachrichtung und des jeweiligen Ausbildungsschwerpunktes und der Fremdsprachen in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
 
 ERWEITERUNGSBEREICH
 
@@ -1280,9 +1308,7 @@ Strategisches Personalmanagement:
 
 Planung, Auswahl, Schulung und Motivation.
 
-Projekte unter Berücksichtigung tourismusrelevanter Software und
-
-neuer Medien zu den Bereichen des jeweiligen Semesters.
+Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
 
 TOURISTISCHES MANAGEMENT
 
@@ -1478,7 +1504,7 @@ Der Schüler soll
 
 - - erfahren, dass der Wertewandel in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führt;
 
-- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente'' Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
+- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente” Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
 
 - - die kulturgeschichtlichen, psychologischen und soziologischen Hintergründe sowie die wirtschaftliche Bedeutung kultureller Erlebnisse in der Freizeit verstehen;
 
@@ -1524,7 +1550,7 @@ Workshops, kreative Kursprogramme.
 
 Kulturhistorische Animation:
 
-„Zeitreisen''; historische und religiöse Feste im Jahreskreis;
+„Zeitreisen”; historische und religiöse Feste im Jahreskreis;
 
 Festgestaltung, Festkalender;
 
@@ -1541,6 +1567,134 @@ Phasen des Projektmanagements (Zielsetzung, Planung, Durchführung und Erfolgsko
 Kulturmarketing:
 
 Angebotspolitisches Instrumentarium; Kulturdatenbank. Finanzierung und Kultursponsoring; Absatz- und Kommunikationspolitik. Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
+
+MEDIENINFORMATIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten der
+
+Informationstechnologien kennen und beschreiben können;
+
+- - entscheiden können, welche Hard- bzw. Software für vorgegebene
+
+Anforderungen eingesetzt werden soll;
+
+- - das Internet zu unternehmerischen und persönlichen Zwecken
+
+optimal nutzen können;
+
+- - unternehmerische Zielsetzungen unter Einsatz des Internet
+
+umsetzen können;
+
+- - den Einsatz von Multimedia beurteilen und an
+
+Multimediaproduktionen entscheidend mitarbeiten können;
+
+- - bei der Planung, Anschaffung und Installation von Informations-
+
+und Kommunikationssystemen mitarbeiten können;
+
+- - Grundlagenkenntnisse über Netze besitzen und Netze nutzen
+
+können;
+
+- - auftretende Störungen exakt beschreiben können und eine rasche
+
+und kostengünstige Behebung ermöglichen können;
+
+- - die mit der Informations- und Kommunikationstechnik
+
+zusammenhängenden gesellschaftlichen und ökonomischen Probleme
+
+verstehen;
+
+- - neue Entwicklungen verstehen und mit den Auswirkungen auf die
+
+Informationstechnik Schritt halten können.
+
+Lehrstoff:
+
+Internet:
+
+Zugang zu Telekommunikationsdiensten:
+
+Technische Möglichkeiten und Voraussetzungen für einen Zugang.
+
+Unterschiedliche Trägerdienste der Festnetz- und Mobiltelefonanbieter, sowie deren Kosten (analoger Wählzugang bis xDLS).
+
+Anbindungen eines Netzes (Installation, Betrieb, Sicherheit).
+
+Provider, Online- und Zusatzdienste.
+
+Kosten eines Internetanschlusses.
+
+Website Management und -Analyse.
+
+Telelearning (Internet Online Seminare, ....).
+
+Grundlagen zu Telemarketing, Data Ware House, Telebanking.
+
+Zahlungsmöglichkeiten im Internet.
+
+Internetdienste:
+
+Basisdienste (WWW, Mail, Newsgroups, FTP, ping, ...).
+
+Aktuelle Zusatzdienste (Netmeeting, Streaming Video und Audio, Video on demand, ....).
+
+Alternative Online-Dienste.
+
+Web-Design und Management:
+
+Beschaffung, Bearbeitung von Bild- und Informationsmaterial.
+
+Erstellung einfacher und fortgeschrittener Webseiten unter Verwendung aktueller Internet Standards.
+
+Anbindung von Datenbanken an Websites;
+
+Erstellen, Verwalten und Warten von Websites.
+
+Informationstechnologien:
+
+Datensicherheit: Risiken, Schutzmaßnahmen.
+
+Datenschutz (Schutz geistigen Eigentums).
+
+Telekommunikation:
+
+Kommunikations- und Datennetze, Organisation, Informationsmanagement in Unternehmen und Organisationen.
+
+Rechtsgrundlagen im Internet; Problematik der Inhaltskontrolle und ethische Probleme des Internets.
+
+Projektorganisation (Aufgabenanalyse, Planung, Projektpräsentation, Ausschreibung, Auftragserteilung).
+
+Auswirkungen der Informationsverarbeitung (ökonomische und gesellschaftliche Auswirkungen, Wandel in der Arbeitswelt und im persönlichen und sozialen Bereich).
+
+Multimedia:
+
+Erforderliche Hardware zum Erstellen von Multimedia-Produktionen.
+
+Multimediabeispiele für Computer Based Training.
+
+Die einzelnen Phasen einer Multimedia-Produktion (vom Drehbuch über Audio, Video, Animationen bis zum Endprodukt).
+
+Multimediaproduktion (Autorensysteme).
+
+Erstellung eines Multimediaproduktes in Gruppenarbeit (Definition des Zweckes der Produktion, Ideenfindung, Organisation der Arbeitsteilung, Regie, Management, Präsentation und zweckgerichteter Einsatz, Produktions- und Anwendungskritik, Evaluation).
+
+Interaktive Multimediasysteme (Einsatz und Aufgabe, Beispiele aus der Praxis).
+
+Projekt(e):
+
+Betreiben einer Website zu einem Thema aus dem Bereich der informationstechnischen Grundlagen und Projekte zu allen Bereichen des Lehrstoffes zum Teil mit ausführlicher Dokumentation.
+
+Schularbeiten:
+
+- 1. bis 4. Semester: Je 2 zwei- oder dreistündige Schularbeiten.
 
   - c) Schulautonome Pflichtgegenstände
 
@@ -1574,6 +1728,10 @@ Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 
 wie im Fremdsprachenunterricht des Kernbereichs.
 
+Betriebsorganisatorisches Seminar:
+
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
+
 Allgemeinbildendes Seminar:
 
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit berufsrelevante Aspekte einzubeziehen sind.
@@ -1596,13 +1754,13 @@ Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer päda
 
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff durch schulautonome Lehrplanbestimmungen zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
 
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
+
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Semester oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für jeweils nachfolgende Schüler kann rasch erfolgen, ein Seminar kann aber auch über längere Zeit beibehalten werden.
 
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit anderen Schülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zulässt, ist auch hier Projektunterricht zu empfehlen.
 
-In Fremdsprachenseminaren ist eine einstündige Schularbeit pro
-
-Semester vorzusehen.
+In Fremdsprachenseminaren ist eine einstündige Schularbeit pro Semester vorzusehen.
 
 B. Pflichtpraktikum
 
@@ -1644,7 +1802,11 @@ Es empfiehlt sich andererseits auch für die Schule, mit den Betrieben, an denen
 
 Praktika können im Inland und auch im Ausland durchgeführt werden; bei Auslandspraktika obliegt es der Schule, die Schüler auf die damit verbundenen Besonderheiten hinzuweisen. Die Eignung von Praxisstellen im Ausland ist mit geeigneten Unterlagen glaubhaft zu machen.
 
-Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, dass dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen. C. Freigegenstände und unverbindliche Übungen Bildungs- und Lehraufgabe, didaktische Grundsätze:
+Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, dass dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen.
+
+C. Freigegenstände und unverbindliche Übungen
+
+Bildungs- und Lehraufgabe, didaktische Grundsätze:
 
 Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Kernbereich oder Ausbildungsschwerpunkt oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schüler deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im Übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
 
@@ -1671,19 +1833,3 @@ Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung d
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
-
----------------------------------------------------------------------
-
-- 1) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache(n) anzuführen.
-
-- 2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-
-- 3) Schulautonome Gliederung in Teilbereiche mit getrennter
-
-Beurteilung ist möglich.
-
-- 4) Mit Computerunterstützung.
-
-- 5) Nur für die Fachrichtung „Food and Beverage''.
-
-- 6) Wie der jeweilige Pflichtgegenstand.

@@ -158,6 +158,10 @@ Fremdsprachenseminar
 
 *1) ................. I
 
+Betriebsorganisa-
+
+torisches Seminar ... I
+
 Allgemeinbildendes
 
 Seminar ............. III
@@ -226,6 +230,20 @@ CAD ................... (2) (2) (2) (2) (-) (8) II
 
 ---------------------------------------------------------------------
 
+---------------------------------------------------------------------
+
+*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+
+anzuführen.
+
+*2) Mit Computerunterstützung.
+
+*3) Festlegung durch schulautonome Lehrplanbestimmungen.
+
+*4) Wie der jeweilige Pflichtgegenstand.
+
+---------------------------------------------------------------------
+
 II. ALLGEMEINES BILDUNGSZIEL
 
 Die Höhere Lehranstalt für Mode und Bekleidungstechnik dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb höherer Bildung auf dem Gebiet der Bekleidungswirtschaft.
@@ -270,7 +288,7 @@ Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen gef
 
 Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
 
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
 
 Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
 
@@ -288,7 +306,7 @@ Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und
 
 Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 
@@ -2430,7 +2448,7 @@ Beschaffungspolitik der Modebranche:
 
 Festlegung des Beschaffungsprogramms; ABC-Analyse. Preis- und Konditionenpolitik, Vertragsgestaltung. Beschaffungsmethoden und -organisation.
 
-Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time''-Beschaffung.
+Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time”-Beschaffung.
 
 Logistik der Lagerhaltung; Ermittlung und Interpretation von Kennzahlen des Lagerbereichs.
 
@@ -2612,6 +2630,10 @@ Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
 
 wie im Fremdsprachenunterricht des Kernbereichs.
 
+Betriebsorganisatorisches Seminar:
+
+Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
+
 Allgemeinbildendes Seminar:
 
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
@@ -2636,6 +2658,8 @@ Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer päda
 
 Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
 
+Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
+
 Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
 
 Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
@@ -2650,7 +2674,7 @@ Der Schüler soll
 
 - - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Bekleidungswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventen der Schulart entspricht;
 
-- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können'
+- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können`
 
 - - einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
 
@@ -2704,7 +2728,7 @@ Bildungs- und Lehraufgabe, Lehrstoff:
 
 I. bis V. Jahrgang:
 
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik'' (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 
@@ -2751,11 +2775,3 @@ Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung d
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
-
----------------------------------------------------------------------
-
-*1) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
-
-*2) Mit Computerunterstützung.
-
-*3) Festlegung durch schulautonome Lehrplanbestimmungen. *4) Wie der jeweilige Pflichtgegenstand.

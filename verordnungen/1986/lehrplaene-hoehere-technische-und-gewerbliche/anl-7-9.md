@@ -110,6 +110,10 @@ Seminare:
 
 Fremdsprachenseminar *4) .. I
 
+Betriebsorganisatorisches
+
+Seminar ................... I
+
 Allgemeinbildendes Seminar III
 
 Fachtheoretisches Seminar . III
@@ -148,6 +152,22 @@ Rechnungswesen und
 
 Controlling *1) ................ (2) (2) (-) (4) I
 
+---------------------------------------------------------------------
+
+*1) Mit Computerunterstützung.
+
+*2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe
+
+Abschnitt III).
+
+*3) Wie der jeweilige Pflichtgegenstand.
+
+*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+
+anzuführen.
+
+---------------------------------------------------------------------
+
 II. ALLGEMEINES BILDUNGSZIEL
 
 Der Aufbaulehrgang für Mode- und Bekleidungstechnik für Hörbehinderte hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode- und Bekleidungstechnik für Hörbehinderte erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode und Bekleidungstechnik zu führen.
@@ -168,7 +188,7 @@ Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige g
 
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
 
 Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
 
@@ -459,13 +479,3 @@ siehe Anlage 7.8
 D. Förderunterricht
 
 siehe Anlage 7.8
-
----------------------------------------------------------------------
-
-*1) Mit Computerunterstützung.
-
-*2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-
-*3) Wie der jeweilige Pflichtgegenstand.
-
-*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
