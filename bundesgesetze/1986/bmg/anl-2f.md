@@ -50,7 +50,7 @@ Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einr
 
 - 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
 
-- 3. Angelegenheiten des Dienstbetriebes der Bundespolizei und der Bundesgendarmerie und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei, der Bundesgendarmerie, der Zollwache und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 - 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
 

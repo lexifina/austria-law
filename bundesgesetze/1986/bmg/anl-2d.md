@@ -14,7 +14,7 @@ Erstellung des Bundesfinanzgesetzentwurfes samt Anlagen und Führung des Bundesh
 
 Budgetäre Angelegenheiten der Europäischen Union. Angelegenheiten der öffentlichen Abgaben und Beiträge, soweit diese Abgaben und Beiträge von Abgabenbehörden des Bundes verwaltet werden.
 
-Zollwesen einschließlich der Angelegenheiten des Dienstbetriebes der Zollwache.
+Zollwesen.
 
 Angelegenheiten des Verfahrens, der Erhebung, der Vollstreckung, des Verwaltungsstrafrechts und des Verwaltungsstrafverfahrens auf dem Gebiet der in den Wirkungsbereich des Bundesministeriums für Finanzen fallenden Abgaben und Beiträge.
 
