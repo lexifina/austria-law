@@ -268,9 +268,9 @@ Das Elektronenstrahlschweißen von Bimetallbändern im Durchzugsverfahren, sofer
 
 Die Bedienung von Glühöfen zur Maskenkonditionierung und oxydierenden Behandlung der Metallteile, Pressen der konditionierten Masken, die Bedienung von synchrongeschalteten Bearbeitungsmaschinen zum Aufbringen der Leuchtstoffe, der Aluminiumschicht, zum Verschmelzen von Glasschirm und Glaskonus, des Elektronenstrahlsystems mit dem Glaskörper und zum Evakuieren und Verschließen des Glaskörpers.
 
-- 18. Herstellung keramischer Vielschichtbauelemente
+- 18. Herstellung keramischer Vielschichtbauelemente und von Elektrokeramik-Bauelementen.
 
-Die Fertigung von keramischen Vielschichtbauelementen, soweit dazu thermische Prozesse notwendig sind, sowie die Durchführung von Messungen an solchen Bauteilen.
+Die Fertigung von keramischen Vielschichtbauelementen und von Elektrokeramik-Bauelementen, soweit dazu thermische Prozesse notwendig sind, sowie die Durchführung von Messungen an solchen Bauteilen.
 
 - 19. Herstellung von Leiterplatten in Feinstleitertechnologie
 
@@ -1338,13 +1338,9 @@ Alle Tätigkeiten, die zur Erfüllung der Aufträge (Beobachtung und Bewachung) 
 
 - 6. Friseure
 
-  - a) An Samstagen bis 15 Uhr, zusätzlich eine Stunde Abschluß- und Reinigungsarbeiten,
+  - a) in Badeanstalten an Samstagen während der Öffnungszeiten bis längstens 20 Uhr; in Hallenbädern an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einschließlich der Abschluß- und Reinigungsarbeiten;
 
-überdies an höchstens acht Samstagen pro Jahr bis 18 Uhr, einschließlich der Abschluß- und Reinigungsarbeiten;
-
-  - b) in Badeanstalten an Samstagen während der Öffnungszeiten bis längstens 20 Uhr; in Hallenbädern an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einschließlich der Abschluß- und Reinigungsarbeiten;
-
-  - c) auf Flugplätzen mit internationalem Linienverkehr und auf folgenden Bahnhöfen:
+  - b) auf Flugplätzen mit internationalem Linienverkehr und auf folgenden Bahnhöfen:
 
 Villach,
 
