@@ -1,6 +1,6 @@
 Anlage 2
 
-Lebensmittel pflanzlicher Herkunft
+Lebensmittel tierischer Herkunft
 
 (Anm.: Tabelle mit vier Spalten wird nicht dargestellt!)
 
