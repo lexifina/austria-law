@@ -40,7 +40,7 @@ Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltu
 
 Angelegenheiten der Tierärzte und der sonstigen Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
 
-Allgemeine Angelegenheiten des Tierschutzes, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes und der Mitzuständigkeit anderer Bundesministerien.
+Allgemeine Angelegenheiten des Tierschutzes.
 
 - 3. Angelegenheiten des Sanitäts- und Veterinärpersonals.
 

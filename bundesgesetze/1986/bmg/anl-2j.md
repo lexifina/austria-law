@@ -62,7 +62,7 @@ Evaluierung der Konsumentenpolitik, Verbraucherforschung, Verbraucherbildung, Ve
 
 Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
 
-- 17. Allgemeine Angelegenheiten des Tierschutzes, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes und der Mitzuständigkeit anderer Bundesministerien.
+- 17. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
 
 - 18. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 

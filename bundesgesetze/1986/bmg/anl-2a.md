@@ -128,4 +128,4 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 
 - 16. Angelegenheiten des Sports.
 
-- 17. Allgemeine Angelegenheiten des Tierschutzes, im Einvernehmen mit dem Bundesministerium für Gesundheit und Frauen, dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie dem Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz.
+- 17. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)

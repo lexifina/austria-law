@@ -96,4 +96,4 @@ Dazu gehören insbesondere auch Angelegenheiten der Ersatzvornahme bei Deponien,
 
 - 22. Angelegenheiten des Giftverkehrs.
 
-- 23. Allgemeine Angelegenheiten des Tierschutzes, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes und der Mitzuständigkeit anderer Bundesministerien.
+- 23. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
