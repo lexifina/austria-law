@@ -2,16 +2,58 @@ Anlage zu § 2
 
 -------------
 
-K. BUNDESMINISTERIUM FÜR UNTERRICHT, KUNST UND SPORT
+K. BUNDESMINISTERIUM FÜR UMWELT, JUGEND UND FAMILIE
 
-- 1. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfaßt ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Land- und Forstwirtschaft fällt; Kindergarten- und Hortwesen.
+- 1. Allgemeine Angelegenheiten des Umweltschutzes.
 
-- 2. Angelegenheiten der Kunst, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Forschung fallen; Bundestheater.
+Dazu gehören insbesondere auch:
 
-- 3. Angelegenheiten des Kultus.
+Allgemeine Umweltschutzpolitik.
 
-- 4. Angelegenheiten der Volksbildung und des Sports.
+Koordination auf allen Gebieten des Umweltschutzes. Allgemeine Angelegenheiten des Immissionsschutzes. Allgemeine Angelegenheiten des Umweltschutzes auf dem Gebiet des Schutzes vor ionisierenden Strahlen.
 
-- 5. Angelegenheiten der schulischen, kulturellen und kirchlichen Stiftungen und Fonds.
+Angelegenheiten der Umweltanwaltschaft.
 
-- 6. Angelegenheiten der Förderung der Schul- und Kulturfilme.
+Allgemeine Angelegenheiten der Umweltverträglichkeitsprüfung. Angelegenheiten des Meß-, Auswerte- und Dokumentationswesens auf dem Gebiet des Umweltschutzes.
+
+Forschung auf dem Gebiet des Umweltschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Forschung fällt.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Umweltschutzverwaltung.
+
+- 2. Angelegenheiten des Natur- und Landschaftsschutzes sowie der Naturhöhlen.
+
+- 3. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung.
+
+- 4. Angelegenheiten des Familienpolitischen Beirates.
+
+- 5. Angelegenheiten der Familienberatungsförderung.
+
+- 6. Angelegenheiten des Familienlastenausgleiches.
+
+- 7. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
+
+  - a) Wohnungswesen;
+
+  - b) öffentliche Abgaben;
+
+  - c) Gesundheitspflege, Gesundheitserziehung, Gesundheitsberatung und Gesundheitsvorsorge;
+
+  - d) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschußrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
+
+  - e) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
+
+  - f) Volksbildung.
+
+- 8. (Anm.: aufgehoben durch BGBl. Nr. 45/1991)
+
+- 9. Angelegenheiten der Mutterschafts- und der Säuglingsfürsorge.
+
+- 10. Allgemeine Bevölkerungspolitik.
+
+- 11. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
+
+- 12. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
+
+Dazu gehören insbesondere auch:
+
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.

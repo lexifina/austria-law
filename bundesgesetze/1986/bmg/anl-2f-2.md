@@ -2,60 +2,68 @@ Anlage zu § 2
 
 -------------
 
-F. BUNDESMINISTERIUM FÜR INNERES
+F. BUNDESMINISTERIUM FÜR GESUNDHEIT, SPORT UND KONSUMENTENSCHUTZ
 
-- 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
-
-Dazu gehören insbesondere auch:
-
-Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
-
-Waffen-, Munitions- und Sprengmittelwesen, Schießwesen mit Ausnahme des militärischen Waffen-, Schieß- und Munitionswesens sowie des Spreng- und Schießmittelwesens im Bergbau. Besorgung der Aufgaben eines österreichischen Zentralbüros der Internationalen Kriminalpolizeilichen Organisation - INTERPOL. Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus diesem; Ein- und Auswanderungswesen. Fremdenpolizei und Meldewesen einschließlich der Angelegenheiten der Einwohnerverzeichnisse.
-
-Untersuchung von Grenzzwischenfällen.
-
-Volkszählungswesen.
-
-Abschiebung, Abschaffung, Ausweisung, Flüchtlingswesen; Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie nicht von Justizbehörden zu vollziehen sind. Vereins- und Versammlungsangelegenheiten.
-
-Die nicht im Dienst der Strafrechtspflege zu besorgenden
-
-Angelegenheiten der Pressepolizei.
-
-Wappenwesen.
-
-Veranstaltungswesen.
-
-Paßangelegenheiten mit Ausnahme der Angelegenheiten der Diplomatenpässe.
-
-Hilfeleistung bei Elementarereignissen und Unglücksfällen einschließlich der Angelegenheiten des Rettungswesens und der Feuerwehr.
-
-Angelegenheiten des Zivilschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen.
-
-Unfallforschung, Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
-
-- 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
-
-- 3. Angelegenheiten des Dienstbetriebes der Bundespolizei und der Bundesgendarmerie und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
-
-- 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
-
-- 5. Personenstandsangelegenheiten, soweit sie nicht von Justizbehörden zu vollziehen sind.
+- 1. Angelegenheiten des Gesundheitswesens.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und administrative Eheangelegenheiten.
+Allgemeine Gesundheitspolitik.
 
-- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksabstimmungen und Volksbegehren.
+Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
 
-- 7. Angelegenheiten der Organisation der inneren Verwaltung in den Ländern.
+Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
 
-- 8. Angelegenheiten der Gemeinden und Gemeindeverbände, soweit sie nicht in den Wirkungsbereich des Bundeskanzleramtes fallen.
+Angelegenheiten des Mutter-Kind-Passes.
 
-- 9. Angelegenheiten des Stiftungs- und Fondswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Angelegenheiten der Arbeitsmedizin, soweit es sich nicht um Angelegenheiten der Sozialversicherung oder des Arbeitnehmerschutzes handelt.
 
-- 10. Angelegenheiten der Kriegsgräberfürsorge.
+Angelegenheiten der Sportmedizin.
 
-- 11. Angelegenheiten des Zivildienstes.
+Hygienewesen und Impfwesen.
 
-- 12. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
+Überwachung und Bekämpfung übertragbarer Krankheiten. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
+
+Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Überwachung und Bekämpfung des Mißbrauches von Alkohol und Suchtgiften. Apotheken- und Arzneimittelwesen, Angelegenheiten des Verkehrs mit tierärztlichen Mitteln und Desinfektionsmitteln; Preisregelung auf diesem Gebiet. Angelegenheiten der Bundesapotheken.
+
+Angelegenheiten des Gesundheitsschutzes in bezug auf Heilbehelfe und Gebrauchsgegenstände.
+
+Angelegenheiten des Suchtgift- und des Giftverkehrs. Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
+
+- 2. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die von der Bundesanstalt für Fortpflanzung und Besamung von Haustieren zu besorgen sind.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Tierkörperbeseitigung.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
+
+- 3. Angelegenheiten der Nahrungsmittelkontrolle.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+
+Nahrungsmittelhygiene.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen
+
+Nahrungsmittelkontrolle.
+
+- 4. Angelegenheiten des Sanitäts- und Veterinärpersonals.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten der Ärzte, Tierärzte, Apotheker, Dentisten, Hebammen und sonstiger Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung. Aus-, Fort- und Weiterbildung der Ärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
+
+- 5. Allgemeine Angelegenheiten der Gentechnologie.
+
+- 6. Angelegenheiten des Sports.
+
+- 7. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
+
+Dazu gehören insbesondere auch:
+
+Beschwerden in Konsumentenangelegenheiten.
+
+Angelegenheiten des Konsumentenpolitischen Beirates. Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.

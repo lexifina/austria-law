@@ -26,7 +26,7 @@ hingegen nicht arbeitsvertragsrechtliche Regelungen, bei denen andere Gegenstän
 
 Dazu gehören insbesondere auch:
 
-Arbeitsmedizinische Angelegenheiten;
+Arbeitsmedizinische Angelegenheiten des Arbeitnehmerschutzes;
 
 Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
 
