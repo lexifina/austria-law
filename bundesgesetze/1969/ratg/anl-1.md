@@ -38,6 +38,16 @@ II. im Zivilprozeß:
 
 - i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
 
+IIa. im außerstreitigen Verfahren:
+
+- a) Anträge auf Bestellung eines Kurators;
+
+- b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+
+- c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
+
+- d) Anträge auf Berichtigung von Beschlüssen;
+
 III. im Exekutionsverfahren:
 
 - a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
@@ -46,7 +56,7 @@ III. im Exekutionsverfahren:
 
 - c) Erklärungen, durch die bloß einem Vorschlag zugestimmt wird, und Erklärungen über die Barzahlung nach § 171 Abs. 2 der Exekutionsordnung;
 
-(Anm.: lit. d aufgehoben durch BGBl. Nr. 519/1995)
+- d) (Anm.: aufgehoben durch BGBl. Nr. 519/1995)
 
 - e) Äußerungen des Drittschuldners über Bestand und Höhe des gepfändeten Anspruches;
 
@@ -138,6 +148,12 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
   - c) Erlagsgesuche und Ausfolgungsanträge;
 
+  - d) verfahrenseinleitende Anträge, sofern eine kurze Darstellung des Sachverhalts möglich ist;
+
+  - e) Äußerungen zu verfahrenseinleitenden Anträgen, die sich auf die bloße Bestreitung des Vorbringens im Antrag und das Begehren auf Abweisung beschränken;
+
+  - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
+
 - 4. im Konkurs- und Ausgleichsverfahren:
 
 für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
@@ -194,7 +210,7 @@ II. für folgende Tagsatzungen:
 
 - 1. im Zivilprozeß:
 
-(Anm.: lit. a aufgehoben durch BGBl. I Nr. 93/2003)
+(Anm.: lit a) aufgehoben durch BGBl. I Nr. 93/2003)
 
   - b) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
 
@@ -212,7 +228,11 @@ II. für folgende Tagsatzungen:
 
 - 3. im außerstreitigen Verfahren:
 
-Tagsatzungen, bei denen die Parteien bloß vernommen werden und die nicht Beweiszwecken dienen, soweit sie nicht unter Tarifpost 3 fallen;
+  - a) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
+
+  - b) Tagsatzungen, die bloß einem Vergleichsabschluss dienen;
+
+  - c) Tagsatzungen vor dem ersuchten oder beauftragten Richter, bei denen die Durchführung der Beweisaufnahme wegen Nichterscheinens der zu vernehmenden Personen unterblieben ist;
 
 - 4. im Konkurs- und Ausgleichsverfahren:
 
@@ -240,7 +260,9 @@ I. Für folgende Schriftsätze:
 
   - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
 
-  - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
+  - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung
+
+sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
 
   - d) vorbereitende Schriftsätze, die nach § 257 Abs. 3 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
 
@@ -252,7 +274,11 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
 
 - 3. im außerstreitigen Verfahren:
 
-alle Schriftsätze, soweit sie nicht unter Tarifpost 1 oder 2 fallen;
+  - a) verfahrenseinleitende Schriftsätze, soweit sie nicht unter Tarifpost 2 fallen;
+
+  - b) Äußerungen zu verfahrenseinleitenden Schriftsätzen, soweit sie nicht unter Tarifpost 2 fallen;
+
+  - c) aufgetragene Schriftsätze und Schriftsätze, die Sachvorbringen enthalten, soweit nicht jeweils eine kurze Darstellung des Sachverhalts möglich ist oder sich das Vorbringen auf die bloße Bestreitung und den Antrag auf Abweisung beschränkt;
 
 - 4. im Konkurs- und Ausgleichsverfahren:
 
@@ -316,11 +342,11 @@ jedoch nie mehr als 13 860,20 Euro;
 
 II. für folgende Tagsatzungen:
 
-- 1. im Zivilprozeß:
+- 1. im Zivilprozess und im außerstreitigen Verfahren:
 
 für alle Tagsatzungen, soweit sie nicht unter Tarifpost 2 fallen;
 
-- 2. im Exekutionsverfahren und im außerstreitigen Verfahren:
+- 2. im Exekutionsverfahren:
 
   - a) Tagsatzungen mit Beweisaufnahmen;
 
@@ -332,7 +358,7 @@ für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte d
 
 ## B
 
-I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Vorstellungen, Rekurse und Rekursbeantwortungen, soweit sie nicht unter Abschnitt A oder C fallen, sowie Beschwerden:
+I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Rekurse und Rekursbeantwortungen, soweit sie nicht unter Teil A oder C fallen, sowie Beschwerden:
 
 bei einer Bemessungsgrundlage
 
@@ -356,7 +382,7 @@ bis einschließlich 40 Euro 29,10 Euro,
 
 über 3 630 Euro bis einschließlich 5 450 Euro 173,50 Euro,
 
-über 5 450 Euro bis einschließlich 270 Euro 216,70 Euro,
+über 5 450 Euro bis einschließlich 7 270 Euro 216,70 Euro,
 
 über 7 270 Euro bis einschließlich 10 170 Euro 289,00 Euro,
 
@@ -384,7 +410,7 @@ jedoch nie mehr als 17 325,30 Euro;
 
 Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in der Z I festgesetzten Entlohnung;
 
-II. für mündliche Verhandlungen über eine Berufung:
+II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 
 für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro,
 
@@ -392,7 +418,7 @@ für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte 
 
 ## C
 
-I. Für Revisionen, Revisionsbeantwortungen sowie Rekurse und Rekursbeantwortungen an den Obersten Gerichtshof:
+I. Für Revisionen, Revisionsbeantwortungen, Revisionsrekurse, Revisionsrekursbeantwortungen sowie Rekurse und Rekursbeantwortungen an den Obersten Gerichtshof:
 
 bei einer Bemessungsgrundlage
 
@@ -442,17 +468,13 @@ um 34,90 Euro mehr,
 
 jedoch nie mehr als 20 790,40 Euro;
 
-II. für mündliche Verhandlungen über Revisionen:
+II. für mündliche Verhandlungen über Revisionen oder Revisionsrekurse:
 
 für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 20 790,40 Euro,
 
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 10 395,20 Euro;
 
 III. für mündliche Verhandlungen in Vorabentscheidungsverfahren vor dem Gerichtshof der Europäischen Gemeinschaften der doppelte Betrag der sich nach Abschnitt II ergebenden Entlohnung.
-
-## D
-
-In Verfahren über die Scheidung einer Ehe nach § 55a EheG, in denen ein Rechtsanwalt beide Parteien vertritt, gebührt dem Rechtsanwalt, sofern der Scheidung durchschnittliche familien- und vermögensrechtliche Verhältnisse zugrunde liegen, die nach Art und Umfang durchschnittliche rechtsanwaltliche Leistungen erfordern, insgesamt gegenüber beiden Parteien für die Verfassung der schriftlichen Vereinbarung nach § 55a EheG und des Scheidungsantrags, für die Verrichtung der mündlichen Verhandlung sowie für die im Zusammenhang damit vorgenommenen Nebenleistungen nach den Tarifposten 5 bis 8 eine Entlohnung von 1 145 Euro zuzüglich Umsatzsteuer und Barauslagen. Ist Gegenstand eines derartigen Verfahrens auch eine durchschnittlichen Vermögensverhältnissen entsprechende Liegenschaft, so gebührt dem Rechtsanwalt eine Entlohnung von 2 290 Euro zuzüglich Umsatzsteuer und Barauslagen, die auch die einfache grundbücherliche Durchführung der Vereinbarung einschließlich der dafür erforderlichen abgabenrechtlichen Abwicklung umfaßt.
 
 Anmerkungen zu Tarifpost 3:
 
@@ -462,7 +484,7 @@ Anmerkungen zu Tarifpost 3:
 
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 3 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 23,30 Euro.
 
-- 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
+- 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage, mit einem verfahrenseinleitenden Antrag oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
 
 - 5. Bei Verbindung der Anregung auf Einholung einer Vorabentscheidung durch den Gerichtshof der Europäischen Gemeinschaften mit einem Rechtsmittelschriftsatz gebührt, wenn die Anregung eingehend rechtlich begründet ist, eine Erhöhung um 50 vH der auf den Schriftsatz entfallenden Entlohnung.
 
@@ -590,7 +612,7 @@ bis einschließlich 70 Euro 9,70 Euro,
 
 für je angefangene weitere 1 450 Euro um 7,30 Euro mehr,
 
-über 20 670 Euro bis einschließlich 2 800 Euro
+über 20 670 Euro bis einschließlich 21 800 Euro
 
 um 7,30 Euro mehr,
 
