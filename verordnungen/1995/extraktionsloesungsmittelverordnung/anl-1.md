@@ -1,14 +1,10 @@
-Anlage 1
+### Anlage 1
 
-------------
-
-Extraktionslösungsmittel zur allgemeinen Verwendung
+## Extraktionslösungsmittel zur allgemeinen Verwendung
 
 Propan
 
 Butan
-
-Butylacetat
 
 Ethylacetat
 
@@ -16,10 +12,10 @@ Ethanol
 
 Kohlendioxid
 
-Aceton *1)
+Aceton *)
 
 Distickstoffmonoxid
 
----------------------------------------------------------------------
+_________________
 
-*1) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
+*) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
