@@ -120,7 +120,9 @@ a) Personalaufwand
 
 - Gehälter
 
-- Aufwendungen für Abfertigungen
+- Aufwendungen für Abfertigungen und Leistungen an
+
+betriebliche Mitarbeitervorsorgekassen
 
 - Aufwendungen für Altersversorgung
 
