@@ -1,8 +1,6 @@
-Anlage 2
+### Anlage 2
 
--------------------------
-
-zu Artikel I § 43, Teil 1
+### zu Artikel I § 43, Teil 1
 
 Gliederung der Bilanz
 
@@ -72,7 +70,9 @@ Nennwert
 
 Summe der Aktiva
 
-===================================================================== Posten unter der Bilanz
+=====================================================================
+
+Posten unter der Bilanz
 
 - 1. Auslandsaktiva
 
@@ -168,7 +168,9 @@ darunter:
 
 Summe der Passiva
 
-===================================================================== Posten unter der Bilanz
+=====================================================================
+
+Posten unter der Bilanz
 
 - 1. Eventualverbindlichkeiten
 
@@ -195,3 +197,5 @@ Eigenmittel gemäß § 23 Abs. 14 Z 7
 erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4
 
 - 6. Auslandspassiva
+
+- 7. Hybrides Kapital gemäß § 24 Abs. 2 Z 5 und 6
