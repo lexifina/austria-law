@@ -16,6 +16,16 @@
 
 Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der geltenden Fassung, sowie die Bestimmungen zu Vorgängen im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der jeweils geltenden Fassung, sind letztmalig auf Vorgänge anzuwenden, denen ein Stichtag vor dem 1. Jänner 1992 zugrunde gelegt wird.
 
-- b) Die Rücklagen nach § 1 Abs. 3 und in § 8 Abs. 1 lit. d des Strukturverbesserungsgesetzes gelten ab dem 1. Jänner 1992 als versteuerte Rücklagen.
+  - b) Die Rücklagen nach § 1 Abs. 3 und in § 8 Abs. 1 lit. d des Strukturverbesserungsgesetzes gelten ab dem 1. Jänner 1992 als versteuerte Rücklagen.
 
-- c) Abweichend von § 1 Abs. 2 und § 8 Abs. 4 des Strukturverbesserungsgesetzes kann bei Einbringungen jeder Stichtag innerhalb der dort genannten Frist zugrunde gelegt werden. Voraussetzung ist bei der Einbringung von Betrieben oder Teilbetrieben, daß zum gewählten Stichtag eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes) des gesamten Betriebes vorliegt.
+  - c) Abweichend von § 1 Abs. 2 und § 8 Abs. 4 des Strukturverbesserungsgesetzes kann bei Einbringungen jeder Stichtag innerhalb der dort genannten Frist zugrunde gelegt werden. Voraussetzung ist bei der Einbringung von Betrieben oder Teilbetrieben, daß zum gewählten Stichtag eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes) des gesamten Betriebes vorliegt.
+
+  - 4. a) Die Abschreibung eines nach § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ermittelten Firmenwertes gemäß § 8 Abs. 3 des Einkommensteuergesetzes 1988 kann letztmalig im letzten vor dem 1. Jänner 1997 endenden Wirtschaftsjahr geltend gemacht werden.
+
+  - b) § 3 Abs. 3 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ist letztmalig auf Verschmelzungen anzuwenden, denen ein Stichtag vor dem 1. Jänner 1996 zugrunde gelegt wurde.
+
+  - c) § 9 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umwandlungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 1995 zugrunde gelegt wird.
+
+  - d) § 2 Abs. 4, § 3 Abs. 2 und 3, § 8 Abs. 4, § 9 Abs. 3 und 6, § 16 Abs. 5 Z 5, § 18 Abs. 5 und § 34 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
+
+  - 5. (Verfassungsbestimmung) § 4 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
