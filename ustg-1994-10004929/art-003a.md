@@ -1,4 +1,4 @@
-### Sonstige Leistung
+Sonstige Leistung
 
 Vermittlungsleistungen
 
@@ -11,3 +11,5 @@ Beförderungsleistungen und damit zusammenhängende sonstige Leistungen
 (3) Für in § 3a Abs. 8 lit. b bezeichnete Leistungen, die im Zusammenhang mit der innergemeinschaftlichen Beförderung eines Gegenstandes stehen, gilt Abs. 1 erster Satz entsprechend.
 
 (4) Die Vermittlung der innergemeinschaftlichen Beförderung eines Gegenstandes wird an dem Ort erbracht, an dem die Beförderung des Gegenstandes beginnt.
+
+(5) Im Falle einer unfreien Versendung (§ 12 Abs. 2 Z 3) gilt die Beförderung als für das Unternehmen des Empfängers der Sendung ausgeführt, wenn diesem die Rechnung über die Beförderung erteilt wird.
