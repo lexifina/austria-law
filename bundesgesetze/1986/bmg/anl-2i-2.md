@@ -2,58 +2,62 @@ Anlage zu § 2
 
 -------------
 
-I. BUNDESMINISTERIUM FÜR JUSTIZ
+I. BUNDESMINISTERIUM FÜR LAND- UND FORSTWIRTSCHAFT
 
-(BGBl. Nr. 617/1983, Art. I Z 7)
-
-- 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+- 1. Angelegenheiten der Agrarpolitik und des Landwirtschaftsrechts, Ernährungswesen.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
+Landwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
 
-Urheberrecht und verwandte Schutzrechte.
+Mastkreditangelegenheiten.
 
-Vertragsversicherungsrecht.
-
-Kartellrecht.
-
-Personenstandsangelegenheiten, die von Justizbehörden zu
-
-vollziehen sind.
-
-Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
-
-- 2. Angelegenheiten des gerichtlichen Strafrechts.
-
-- 3. Angelegenheiten des Presserechts.
-
-- 4. Angelegenheiten der Zivil- und Strafgerichtsbarkeit.
+- 2. Angelegenheiten der Forstpolitik und des Forstrechts.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Organisation und des Verfahrens der ordentlichen Gerichte und Angelegenheiten des schiedsrichterlichen Verfahrens.
+Forstwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
 
-Angelegenheiten der Organisation und des Verfahrens der Arbeitsgerichte, der Kartellgerichte und der Schiedsgerichte der Sozialversicherung.
+Wildbach- und Lawinenverbauung.
 
-- 5. Angelegenheiten der Staatsanwaltschaften sowie der Verfahren von Verwaltungsbehörden im Dienst der Strafrechtspflege.
-
-- 6. Angelegenheiten des Vollzuges der Entscheidungen und Verfügungen der Gerichte in Zivil- und Strafrechtssachen.
+- 3. Ordnung des Binnenmarktes hinsichtlich land-, ernährungs- und forstwirtschaftlicher Erzeugnisse sowie Futter-, Dünge- und Pflanzenschutzmittel mit Ausnahme der Preisregelung, Preisüberwachung und der Angelegenheiten der Preistreiberei.
 
 Dazu gehören insbesondere auch:
 
-Exekutionswesen.
+Qualitätsklassenregelungen, Pflanzenzucht- und Saatgutwesen. Importausgleich; Absatz- und Verwertungsmaßnahmen. Zollbestätigungsverkehr.
 
-Angelegenheiten des Vollzuges der Verwahrungs- und der Untersuchungshaft sowie von gerichtlichen Strafen, von vorbeugenden Maßnahmen und gerichtlichen Erziehungsmaßnahmen. Angelegenheiten der Resozialisierung einschließlich der Bewährungshilfe.
+Vorratshaltung.
 
-Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie von Justizbehörden zu vollziehen sind.
+- 4. Regelung der Ein- und Ausfuhr.
 
-- 7. Konkurs-, Ausgleichs- und Anfechtungsrecht.
+  - a) von Waren, die Gegenstand der Urproduktion der heimischen Landwirtschaft sind, sowie von Fleisch- und Fleischwaren, Mehl und Grieß, Milchpulver, Butter, Käse und sonstigen Erzeugnissen der Milchwirtschaft, Weinen, Futtermittelzubereitungen sowie
 
-- 8. Vorsorge für die Errichtung sowie die Organisation und der Betrieb von Strafvollzugsanstalten, Arbeitshäusern und Bundesanstalten für Erziehungsbedürftige und ihre administrative Verwaltung.
+  - b) hinsichtlich phytosanitärer Belange.
 
-- 9. Angelegenheiten der Justizverwaltung der in Z 4 genannten Gerichte.
+- 5. Weinrecht und Weinaufsicht.
 
-- 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
+- 6. Angelegenheiten der Bodenreform und der Agrarbehörden; Verkehr mit land- und forstwirtschaftlichen Grundstücken; Entschuldung der Land- und Forstwirtschaft.
 
-- 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
+- 7. Angelegenheiten des Wasserrechts und der Wasserwirtschaft mit Ausnahme der wasserbautechnischen Angelegenheiten der Wasserstraßen sowie der Wasserversorgung und Kanalisation.
+
+Dazu gehören insbesondere auch:
+
+Wasserwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+
+Verwaltung des öffentlichen Wassergutes, soweit diese nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fällt.
+
+- 8. Angelegenheiten des Pflanzenschutzes.
+
+- 9. Angelegenheiten der Schulerhaltung der land- und forstwirtschaftlichen Bundesschulen sowie Dienstrechtsangelegenheiten der Lehrer an land- und forstwirtschaftlichen Schulen, soweit diese nicht dem Bundeskanzleramt obliegen.
+
+- 10. Land- und forstwirtschaftliches Börsewesen.
+
+- 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet der Land- und Forstwirtschaft selbständig Erwerbstätigen.
+
+- 12. Angelegenheiten der Bundesanstalt für Fortpflanzung und Besamung von Haustieren.
+
+- 13. Verwaltung der spezifisch land- und forstwirtschaftlich genutzten Liegenschaften des Bundes einschließlich der Angelegenheiten der Österreichischen Bundesforste, Bundesgärten, Spanischen Reitschule.
+
+- 14. Angelegenheiten der Jagd und der Fischerei.
+
+- 15. Wahrung der wasserrechtlichen und wasserwirtschaftlichen Belange bezüglich aller Grenzgewässer und der wasserbautechnischen Belange bezüglich der Grenzgewässer gegenüber dem Ausland, soweit es sich dabei nicht um die schiffbaren Flüsse Donau und March und die Thaya von der Staatsgrenze bei Bernhardsthal bis zur Mündung in die March handelt.

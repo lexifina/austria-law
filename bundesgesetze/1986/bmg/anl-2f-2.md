@@ -2,82 +2,60 @@ Anlage zu § 2
 
 -------------
 
-F. BUNDESMINISTERIUM FÜR GESUNDHEIT UND UMWELTSCHUTZ
+F. BUNDESMINISTERIUM FÜR INNERES
 
-(BGBl. Nr. 265/1981, Art. I Z 6; BGBl. Nr. 617/1983, Art. I Z 7)
-
-- 1. Angelegenheiten des Gesundheitswesens.
+- 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 Dazu gehören insbesondere auch:
 
-Allgemeine Gesundheitspolitik.
+Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
 
-Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
+Waffen-, Munitions- und Sprengmittelwesen, Schießwesen mit Ausnahme des militärischen Waffen-, Schieß- und Munitionswesens sowie des Spreng- und Schießmittelwesens im Bergbau. Besorgung der Aufgaben eines österreichischen Zentralbüros der Internationalen Kriminalpolizeilichen Organisation - INTERPOL. Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus diesem; Ein- und Auswanderungswesen. Fremdenpolizei und Meldewesen einschließlich der Angelegenheiten der Einwohnerverzeichnisse.
 
-Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung. Angelegenheiten der Gesundheitsvorsorge, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt.
+Untersuchung von Grenzzwischenfällen.
 
-Angelegenheiten der Arbeitsmedizin, soweit es sich nicht um Angelegenheiten der Sozialversicherung oder des Arbeitnehmerschutzes handelt.
+Volkszählungswesen.
 
-Angelegenheiten der Sportmedizin.
+Abschiebung, Abschaffung, Ausweisung, Flüchtlingswesen; Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie nicht von Justizbehörden zu vollziehen sind. Vereins- und Versammlungsangelegenheiten.
 
-Hygienewesen und Impfwesen.
+Die nicht im Dienst der Strafrechtspflege zu besorgenden
 
-Überwachung und Bekämpfung übertragbarer Krankheiten. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
+Angelegenheiten der Pressepolizei.
 
-Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Überwachung und Bekämpfung des Mißbrauches von Alkohol und Suchtgiften.
+Wappenwesen.
 
-Apotheken- und Arzneimittelwesen, Angelegenheiten des Verkehrs mit tierärztlichen Mitteln und Desinfektionsmitteln; Preisregelung auf diesem Gebiet.
+Veranstaltungswesen.
 
-Angelegenheiten der Bundesapotheken.
+Paßangelegenheiten mit Ausnahme der Angelegenheiten der Diplomatenpässe.
 
-Angelegenheiten des Gesundheitsschutzes in bezug auf
+Hilfeleistung bei Elementarereignissen und Unglücksfällen einschließlich der Angelegenheiten des Rettungswesens und der Feuerwehr.
 
-Heilbehelfe und Gebrauchsgegenstände.
+Angelegenheiten des Zivilschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen.
 
-Angelegenheiten des Suchtgift- und des Giftverkehrs. Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
+Unfallforschung, Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
 
-- 2. Allgemeine Angelegenheiten des Umweltschutzes.
+- 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
 
-Dazu gehören insbesondere auch:
+- 3. Angelegenheiten des Dienstbetriebes der Bundespolizei und der Bundesgendarmerie und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
-Allgemeine Umweltschutzpolitik.
+- 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
 
-Koordination auf allen Gebieten des Umweltschutzes. Allgemeine Angelegenheiten des Immissionsschutzes. Angelegenheiten der Umweltanwaltschaft.
-
-Allgemeine Angelegenheiten der Umweltverträglichkeitsprüfung. Angelegenheiten des Meß-, Auswerte- und Dokumentationswesens auf dem Gebiet des Umweltschutzes.
-
-Forschung auf dem Gebiet des Umweltschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Forschung fällt.
-
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Umweltschutzverwaltung.
-
-- 3. Angelegenheiten des Natur- und Landschaftsschutzes sowie der Naturhöhlen.
-
-(Abschnitt A Art. III der Kundmachung)
-
-- 4. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die von der Bundesanstalt für Fortpflanzung und Besamung von Haustieren zu besorgen sind.
+- 5. Personenstandsangelegenheiten, soweit sie nicht von Justizbehörden zu vollziehen sind.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Tierkörperbeseitigung.
+Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und administrative Eheangelegenheiten.
 
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
+- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksabstimmungen und Volksbegehren.
 
-- 5. Angelegenheiten der Nahrungsmittelkontrolle.
+- 7. Angelegenheiten der Organisation der inneren Verwaltung in den Ländern.
 
-Dazu gehören insbesondere auch:
+- 8. Angelegenheiten der Gemeinden und Gemeindeverbände, soweit sie nicht in den Wirkungsbereich des Bundeskanzleramtes fallen.
 
-Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+- 9. Angelegenheiten des Stiftungs- und Fondswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
-Nahrungsmittelhygiene.
+- 10. Angelegenheiten der Kriegsgräberfürsorge.
 
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen
+- 11. Angelegenheiten des Zivildienstes.
 
-Nahrungsmittelkontrolle.
-
-- 6. Angelegenheiten des Sanitäts- und Veterinärpersonals.
-
-Dazu gehören insbesondere auch:
-
-Angelegenheiten der Ärzte, Tierärzte, Apotheker, Dentisten, Hebammen und sonstiger Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
-
-Aus-, Fort- und Weiterbildung der Ärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
+- 12. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.

@@ -2,82 +2,54 @@ Anlage zu § 2
 
 -------------
 
-G. BUNDESMINISTERIUM FÜR HANDEL, GEWERBE UND INDUSTRIE
+G. BUNDESMINISTERIUM FÜR JUSTIZ
 
-(BGBl. Nr. 617/1983, Art. I Z 7)
-
-- 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für öffentliche Wirtschaft und Verkehr und des Bundesministeriums für soziale Verwaltung fallen. (BGBl. Nr. 439/1984, Art. I Z 13)
+- 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten des Handels und der Verrichtung von
+Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
 
-Dienstleistungen.
+Urheberrecht und verwandte Schutzrechte.
 
-Angelegenheiten des Gewerberechts insbesondere mit Ausnahme von
+Vertragsversicherungsrecht.
 
-Rohrleitungsangelegenheiten.
+Kartellrecht.
 
-Angelegenheiten des Ladenschlusses.
+Personenstandsangelegenheiten, die von Justizbehörden zu
 
-Gewerbliche und industrielle Forschung.
+vollziehen sind.
 
-Angelegenheiten der betrieblichen Berufsausbildung und Berufsfortbildung.
+Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
 
-- 2. Angelegenheiten des Bergwesens.
+- 2. Angelegenheiten des gerichtlichen Strafrechts.
 
-Dazu gehören insbesondere auch:
+- 3. Angelegenheiten des gerichtlichen Medienrechts.
 
-Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle, Erdöl und Erdgas.
-
-Angelegenheiten des Arbeitnehmerschutzes für Arbeitnehmer im Bergbau.
-
-- 3. Angelegenheiten der Wirtschafts- und Strukturpolitik auf Sachgebieten, die in die Zuständigkeit des Bundesministeriums für Handel, Gewerbe und Industrie fallen.
-
-- 4. Ordnung des Binnenmarktes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Land- und Forstwirtschaft oder unter Z 3 und 5 fällt.
-
-- 5. Angelegenheiten der Preisregelung, Preisüberwachung und Preistreiberei, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Gesundheit und Umweltschutz fallen.
-
-- 6. Wettbewerbsangelegenheiten.
-
-- 7. Patentwesen einschließlich der Angelegenheiten der Patentanwälte und ihrer beruflichen Vertretung.
-
-- 8. Angelegenheiten des Schutzes von Mustern, Marken und anderen Warenbezeichnungen.
-
-- 9. Angelegenheiten des Fremdenverkehrs.
-
-- 10. Angelegenheiten der Filmförderung, soweit es sich nicht um Schul- und Kulturfilme handelt.
-
-- 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet des Handels, des Gewerbes und der Industrie selbständig Berufstätigen.
-
-- 12. Angelegenheiten der Wirtschaftstreuhänder einschließlich ihrer beruflichen Vertretung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Finanzen fallen.
-
-- 13. Angelegenheiten des Energiewesens, soweit sie nicht bereits unter Z 2 oder in die Zuständigkeit des Bundesministeriums für Bauten und Technik fallen.
+- 4. Angelegenheiten der Zivil- und Strafgerichtsbarkeit.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Elektrizitätswirtschaft und deren Planung, die Förderung der Elektrifizierung sowie die Angelegenheiten der Bewirtschaftung der elektrischen Energie. Starkstromwegerecht.
+Angelegenheiten der Organisation und des Verfahrens der ordentlichen Gerichte, der Kartellgerichte und des schiedsrichterlichen Verfahrens.
 
-Angelegenheiten der Kernenergie.
+- 5. Angelegenheiten der staatsanwaltschaftlichen Behörden sowie der Verfahren von Verwaltungsbehörden im Dienst der Strafrechtspflege.
 
-Verwaltung der Anteilsrechte des Bundes an den durch das Zweite Verstaatlichungsgesetz, BGBl. Nr. 81/1947, verstaatlichten Unternehmungen.
+- 6. Angelegenheiten des Vollzuges der Entscheidungen und Verfügungen der Gerichte in Zivil- und Strafrechtssachen.
 
-- 14. Wahrnehmung handels- und wirtschaftspolitischer Angelegenheiten gegenüber dem Ausland sowie die Vorbereitung und Verhandlung von Staatsverträgen auf diesem Gebiet, soweit es sich nicht um Angelegenheiten der wirtschaftlichen Integration, um Angelegenheiten des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE handelt.
+Dazu gehören insbesondere auch:
 
-- 15. Durchführung des EFTA-Übereinkommens, der EG-Übereinkommen und künftiger Integrationsübereinkommen mit Ausnahme der innerstaatlichen Durchführung auf Sachgebieten, die in die Zuständigkeit des Bundesministeriums für Finanzen oder des Bundesministeriums für Land- und Forstwirtschaft fallen.
+Exekutionswesen.
 
-- 16. Unbeschadet Art. 65 Abs. 1 B-VG Vertretung der Republik Österreich in den in den Z 14 und 15 genannten Angelegenheiten gegenüber ausländischen Staaten und anderen Völkerrechtssubjekten einschließlich zwischenstaatlicher Organisationen mit Ausnahme der Europäischen Gemeinschaften, des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE.
+Angelegenheiten des Vollzuges der Verwahrungs- und der Untersuchungshaft sowie von gerichtlichen Strafen, von vorbeugenden Maßnahmen und gerichtlichen Erziehungsmaßnahmen. Angelegenheiten der Resozialisierung einschließlich der Bewährungshilfe.
 
-- 17. Angelegenheiten der österreichischen Vertretungsbehörden bei der EFTA,
+Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie von Justizbehörden zu vollziehen sind.
 
-beim Büro der Vereinten Nationen in Genf, soweit Belange des GATT wahrzunehmen sind,
+- 7. Konkurs-, Ausgleichs- und Anfechtungsrecht.
 
-wobei jedoch mit diesen Vertretungsbehörden im Wege des Bundesministeriums für Auswärtige Angelegenheiten zu verkehren ist.
+- 8. Vorsorge für die Errichtung sowie die Organisation und der Betrieb von Anstalten zum Vollzug von Freiheitsstrafen und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen und ihre administrative Verwaltung.
 
-- 18. Verkehr auch mit anderen als den in Z 17 genannten österreichischen Vertretungsbehörden im Ausland in Angelegenheiten der Z 14 und 15 im Wege des Bundesministeriums für Auswärtige Angelegenheiten.
+- 9. Angelegenheiten der Justizverwaltung der in Z 4 genannten Gerichte.
 
-- 19. Maßnahmen, die zur Vorbereitung der Verhandlung oder zur innerstaatlichen Durchführung von Staatsverträgen oder sonstigen Völkerrechtsgeschäften auf dem Gebiet der wirtschaftlichen Integration notwendig sind, soweit es sich dabei nicht um völkerrechtliche oder außenpolitische Fragen oder um die innerstaatliche Durchführung auf Sachgebieten handelt, die in die Zuständigkeit des Bundesministeriums für Finanzen oder des Bundesministeriums für Land- und Forstwirtschaft fallen.
+- 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
 
-- 20. Angelegenheiten der wirtschaftlichen Landesverteidigung einschließlich der Koordination der wirtschaftlichen Landesverteidigung.
-
-(BGBl. Nr. 617/1983, Art. I Z 10)
+- 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.

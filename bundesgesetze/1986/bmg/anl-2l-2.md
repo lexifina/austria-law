@@ -2,60 +2,56 @@ Anlage zu § 2
 
 -------------
 
-L. BUNDESMINISTERIUM FÜR SOZIALE VERWALTUNG
+L. BUNDESMINISTERIUM FÜR ÖFFENTLICHE WIRTSCHAFT UND VERKEHR
 
-(BGBl. Nr. 617/1983, Art. I Z 7)
+- 1. Verkehrspolitik.
 
-- 1. Allgemeine Sozialpolitik.
-
-- 2. Angelegenheiten der Sozialversicherung einschließlich der Arbeitslosenversicherung.
-
-- 3. Angelegenheiten des Arbeitsrechts, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Justiz, des Bundesministeriums für Handel, Gewerbe und Industrie oder des Bundesministeriums für öffentliche Wirtschaft und Verkehr fallen, mit Ausnahme des Arbeitnehmerschutzes im Bergbau und in Verkehrsbetrieben. (BGBl. Nr. 439/1984, Art. I Z 14)
+- 2. Angelegenheiten des Verkehrswesens bezüglich der Eisenbahnen, der Schiffahrt und der Luftfahrt.
 
 Dazu gehören insbesondere auch:
 
-  - a) Arbeitsvertragsrecht.
+Strom- und Schiffahrtspolizei einschließlich Errichtung und Verwaltung der Dienstobjekte der Schiffahrtspolizei, Schiffseichung und Beurkundung ihres Ergebnisses. Flugsicherung einschließlich der Errichtung und Verwaltung von Flugsicherungsanlagen, Flugwetterdienst.
+
+Angelegenheiten der Werbung für den Personen- und Güterverkehr.
+
+- 3. Kraftfahrwesen und Angelegenheiten der Straßenpolizei.
+
+- 4. Angelegenheiten des gewerblichen Personen- und Güterverkehrs einschließlich der gewerblichen Beförderung von Gütern in Rohrleitungen mit Ausnahme der Wasserleitungsangelegenheiten.
+
+- 5. Angelegenheiten der Beförderung von Personen und Gütern im Werksverkehr.
+
+- 6. Post- und Fernmeldewesen einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die für Zwecke des Post- und Fernmeldewesens gewidmet sind.
 
 Dazu gehören insbesondere auch:
 
-Arbeitsvertragsrechtliche Sonderregelungen für einzelne Arbeitnehmergruppen, wie Angelegenheiten des Urlaubes und der Schlechtwetterentschädigung für Bauarbeiter;
+Fernmeldetechnische Angelegenheiten des Hörfunks und des Fernsehens.
 
-Angelegenheiten der Heimarbeit und der Rechtsverhältnisse arbeitnehmerähnlicher Personen;
+- 7. Angelegenheiten der Österreichischen Bundesbahnen einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die Zwecken der Österreichischen Bundesbahnen gewidmet sind.
 
-hingegen nicht arbeitsvertragsrechtliche Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen.
+- 8. Angelegenheiten des Arbeitnehmerschutzes für Arbeitnehmer der Verkehrsbetriebe.
 
-  - b) Arbeitnehmerschutzrecht.
+Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspektorates.
 
-Dazu gehören insbesondere auch:
+- 9. Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens, soweit sie die Prüfung und Überwachung von Einrichtungen der Eisenbahn, der Schiffahrt oder der Luftfahrt betreffen.
 
-Arbeitsmedizinische Angelegenheiten;
+- 10. Angelegenheiten der verstaatlichten oder staatseigenen Unternehmungen, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
-Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
+Dazu gehören insbesondere auch die Angelegenheiten der durch das Verstaatlichungsgesetz, BGBl. Nr. 168/1946, verstaatlichten Unternehmungen mit Ausnahme der verstaatlichten Banken und der Ersten Donau-Dampfschiffahrtsgesellschaft, Wien; Verwaltung der Anteilsrechte des Bundes an
 
-Arbeitsinspektorate mit Ausnahme der Verkehrs-Arbeitsinspektorate.
+der Gemeinnützigen Wohnungsgesellschaft m.b.H. ,Salzachkohle' sowie die Angelegenheiten der gemäß Art. 22 des Staatsvertrages, BGBl. Nr. 152/1955, in das Eigentum des Bundes übertragenen, der Erdölwirtschaft dienenden Unternehmungen.
 
-(BGBl. Nr. 265/1981, Art I Z 10)
+- 11. Regionalförderung, soweit es sich um einzelbetriebliche Förderungsmaßnahmen im industriell-gewerblichen Bereich handelt.
 
-  - c) Arbeits- und Betriebsverfassungsrecht.
+- 12. Angelegenheiten des ERP-Fonds.
 
-Dazu gehören insbesondere auch:
+- 13. Die in den Z 1 bis 12 genannten Angelegenheiten auf folgenden Sachgebieten:
 
-Gesetzliche Interessenvertretungen der Arbeitnehmer;
+  - a) Straßenbau.
 
-Angelegenheiten des Schlichtungswesens;
+  - b) Angelegenheiten der wirtschaftlich-technischen Forschung.
 
-Angelegenheiten der Betriebsvertretung.
+  - c) Vermarkung und Vermessung der Staatsgrenzen.
 
-  - d) Kollektive Rechtsgestaltung auf dem Gebiet des Arbeitsrechts.
+  - d) Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens.
 
-Dazu gehören insbesondere auch:
-
-Recht der Gesamtarbeitsverträge und der Festsetzung von Lohntarifen.
-
-- 4. Angelegenheiten des Arbeitsmarktes.
-
-- 5. Angelegenheiten der allgemeinen und der besonderen Fürsorge, soweit es sich nicht um die Mutterschafts- und Säuglingsfürsorge handelt. (BGBl. Nr. 617/1983, Art. I Z 11)
-
-- 6. Angelegenheiten der Behindertenhilfe.
-
-(BGBl. Nr. 617/1983, Art. I Z 11)
+  - e) Angelegenheiten des Wasserbaues hinsichtlich der schiffbaren Flüsse Donau und March und der Thaya von der Staatsgrenze in Bernhardsthal bis zur Mündung in die March und sonstiger Wasserstraßen.

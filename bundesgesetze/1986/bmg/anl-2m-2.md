@@ -2,18 +2,18 @@ Anlage zu § 2
 
 -------------
 
-M. BUNDESMINISTERIUM FÜR UNTERRICHT, KUNST UND SPORT
+M. BUNDESMINISTERIUM FÜR WISSENSCHAFT UND FORSCHUNG
 
-(BGBl. Nr. 617/1983, Art. I Z 1; BGBl. Nr. 439/1984, Art. I Z 15)
+- 1. Koordination der Forschungsvorhaben des Bundes zur Wahrung der allen Verwaltungszweigen gemeinsamen Interessen auf diesem Gebiet sowie die Koordination der Planung des Einsatzes von Bundesmitteln zum Zweck der Forschung.
 
-- 1. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfaßt ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Land- und Forstwirtschaft fällt; Kindergarten- und Hortwesen.
+- 2. Angelegenheiten der Wissenschaften, insbesondere der wissenschaftlichen Forschung und Lehre.
 
-- 2. Angelegenheiten der Kunst, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Forschung fallen; Bundestheater.
+Dazu gehören insbesondere auch:
 
-- 3. Angelegenheiten des Kultus.
+Angelegenheiten der wissenschaftlichen und künstlerischen Hochschulen sowie anderer wissenschaftlicher Anstalten und Forschungseinrichtungen einschließlich der Österreichischen Akademie der Wissenschaften, die Angelegenheiten der wissenschaftlichen Berufsvorbildung, Berufsausbildung und Berufsfortbildung, des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens, der studentischen Interessenvertretung und der Studienbeihilfen und Stipendien, die Förderung des Baues von Studentenheimen sowie die Angelegenheiten der wissenschaftlichen Sammlungen und Einrichtungen.
 
-- 4. Angelegenheiten der Volksbildung und des Sports. (BGBl. Nr. 617/1983, Art. I Z 12)
+- 3. Angelegenheiten der Museen, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Landesverteidigung fallen, sowie Angelegenheiten des Denkmalschutzes.
 
-- 5. Angelegenheiten der schulischen, kulturellen und kirchlichen Stiftungen und Fonds.
+- 4. Angelegenheiten der wissenschaftlichen Stiftungen und Fonds.
 
-- 6. Angelegenheiten der Förderung der Schul- und Kulturfilme.
+- 5. Angelegenheiten der Bundesversuchs- und Forschungsanstalt Arsenal.

@@ -12,19 +12,23 @@ Dazu gehören insbesondere auch:
 
 Vorbereitung der allgemeinen Regierungspolitik. Hinwirken auf die Wahrung der Einheitlichkeit der allgemeinen Regierungspolitik und auf das einheitliche Zusammenarbeiten der Bundesministerien in allen politischen Belangen. Hinwirken auf das einheitliche Zusammenarbeiten zwischen Bund und Ländern.
 
+Koordination in Angelegenheiten der elektronischen
+
+Informationsübermittlung.
+
 Wirtschaftliche Koordination.
 
-Koordination in Angelegenheiten der umfassenden
+Zusammenfassende Behandlung der Angelegenheiten der Strukturpolitik.
 
-Landesverteidigung.
+Koordination in Angelegenheiten der Raumforschung, Raumordnung und Raumplanung.
 
-(BGBl. Nr. 439/1984, Art. I Z 5)
+Koordination in Angelegenheiten der umfassenden Landesverteidigung.
 
 - 2. Informationstätigkeit der Regierung.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Information der Regierung; Information der Öffentlichkeit über die Arbeit der Regierung. Pressedienst mit Ausnahme der Angelegenheiten der Presseattachés; Verbindungsdienst zu den allgemeinen Informationsmitteln Presse, Hörfunk und Fernsehen. Angelegenheiten der Österreichischen Staatsdruckerei - „Wiener Zeitung”. (BGBl. Nr. 265/1981, Art. I Z 2)
+Angelegenheiten der Information der Regierung; Information der Öffentlichkeit über die Arbeit der Regierung. Pressedienst mit Ausnahme der Angelegenheiten der Presseattachés; Verbindungsdienst zu den allgemeinen Informationsmitteln Presse, Hörfunk und Fernsehen. Angelegenheiten der Österreichischen Staatsdruckerei - ,Wiener Zeitung`.
 
 - 3. Angelegenheiten der staatlichen Verfassung.
 
@@ -60,23 +64,19 @@ Allgemeine Angelegenheiten der Verwaltungsreform. Allgemeine Angelegenheiten der
 
 Zusammenfassende Behandlung und Koordination in Angelegenheiten, die den Wirkungsbereich zweier oder mehrerer Bundesministerien berühren.
 
-(BGBl. Nr. 617/1983, Art. I Z 5)
-
 - 6. Allgemeine Personalangelegenheiten von öffentlich Bediensteten, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Finanzen fallen.
 
 Dazu gehören insbesondere auch:
 
-Dienst- und Besoldungsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen, Stellenplan des Bundes. (BGBl. Nr. 617/1983, Art. I Z 6)
-
-Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
+Dienst- und Besoldungsrecht, Pensionsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen, Stellenplan des Bundes. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
 
 Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der beruflichen Vertretung von öffentlich Bediensteten.
 
 Hinwirkung auf die einheitliche Gestaltung der Dienstverhältnisse der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
 
-Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes. (BGBl. Nr. 617/1983, Art. I Z 6)
+Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
 
-- 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Auswärtige Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
+- 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für auswärtige Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 
 - 8. Führung der Kanzleigeschäfte der Bundesregierung und sonstiger Kollegialorgane, in denen der Bundeskanzler den Vorsitz führt.
 
@@ -84,10 +84,66 @@ Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes. (BGBl. Nr.
 
 Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delegation bei der OECD in Paris.
 
-- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für öffentliche Wirtschaft und Verkehr fallen. (BGBl. Nr. 439/1984, Art. I Z 9)
+- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für öffentliche Wirtschaft und Verkehr fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
 
-- 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes. (BGBl. Nr. 265/1981, Art. I Z 4)
+- 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes.
 
-- 12. Angelegenheiten der Archive. (BGBl. Nr. 265/1981, Art. I Z 5)
+- 12. Angelegenheiten der Archive.
 
-(BGBl. Nr. 439/1984, Art. I Z 6 bis 9)
+- 13. Angelegenheiten des Gesundheitswesens.
+
+Dazu gehören insbesondere auch:
+
+Allgemeine Gesundheitspolitik.
+
+Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
+
+Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
+
+Angelegenheiten der Gesundheitsvorsorge, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Angelegenheiten der Arbeitsmedizin, soweit es sich nicht um Angelegenheiten der Sozialversicherung oder des Arbeitnehmerschutzes handelt.
+
+Angelegenheiten der Sportmedizin.
+
+Hygienewesen und Impfwesen.
+
+Überwachung und Bekämpfung übertragbarer Krankheiten. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
+
+Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Überwachung und Bekämpfung des Mißbrauches von Alkohol und Suchtgiften.
+
+Apotheken- und Arzneimittelwesen, Angelegenheiten des Verkehrs mit tierärztlichen Mitteln und Desinfektionsmitteln; Preisregelung auf diesem Gebiet.
+
+Angelegenheiten der Bundesapotheken.
+
+Angelegenheiten des Gesundheitsschutzes in bezug auf
+
+Heilbehelfe und Gebrauchsgegenstände.
+
+Angelegenheiten des Suchtgift- und des Giftverkehrs. Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
+
+- 14. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die von der Bundesanstalt für Fortpflanzung und Besamung von Haustieren zu besorgen sind.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Tierkörperbeseitigung.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
+
+- 15. Angelegenheiten der Nahrungsmittelkontrolle.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+
+Nahrungsmittelhygiene.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen
+
+Nahrungsmittelkontrolle.
+
+- 16. Angelegenheiten des Sanitäts- und Veterinärpersonals.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten der Ärzte, Tierärzte, Apotheker, Dentisten, Hebammen und sonstiger Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
+
+Aus-, Fort- und Weiterbildung der Ärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
