@@ -274,7 +274,7 @@ Bekanntgabe gemäß § 2 des Religionsunterrichtsgesetzes
 
 - a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
 
 - b) Evangelischer Religionsunterricht
 

@@ -260,7 +260,7 @@ V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 - a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+Siehe die Bekanntmachung BGBl. Nr. 416/1989.
 
 - b) Evangelischer Religionsunterricht
 
