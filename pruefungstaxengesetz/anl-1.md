@@ -110,9 +110,9 @@ II. Allgemeinbildende höhere Schulen sowie die
 
 entsprechenden Schulen für Berufstätige
 
-1. Hauptprüfung der Reifeprüfung
+1. Hauptprüfung der Reifeprüfung (§§ 34 ff SchUG bzw.
 
-(§§ 34 ff. SchUG):
+§§ 33 ff SchUG-B):
 
 Vorsitzender ........................................... 86,-
 
@@ -146,15 +146,11 @@ für den mündlichen Teil (mit Frage der
 
 Fachbereichsarbeit) .................................... 144,-
 
-2. Vorprüfung der Reifeprüfung
+2. Vorprüfung der Reifeprüfung (§§ 34 ff SchUG bzw.
 
-(§§ 34 ff. SchUG):
+§§ 33 ff SchUG-B):
 
 Vorsitzender ........................................... 58,-
-
-Werkstättenleiter ...................................... 44,-
-
-Fachkoordinator ........................................ 44,-
 
 Schriftführer .......................................... 44,-
 
@@ -190,9 +186,7 @@ für den schriftlichen, graphischen oder
 
 praktischen Teil .................................. 130,-
 
-3. Externistenreifeprüfung
-
-(§ 42 SchUG):
+3. Externistenreifeprüfung (§ 42 SchUG bzw. § 42 SchUG-B):
 
 a) Hauptprüfung:
 
@@ -226,10 +220,6 @@ b) Vorprüfungen:
 
 Vorsitzender ...................................... 58,-
 
-Werkstättenleiter ................................. 44,-
-
-Fachkoordinator ................................... 44,-
-
 Schriftführer ..................................... 44,-
 
 Prüfer:
@@ -254,7 +244,7 @@ Schriftführer in der Funktion des
 
 Klassenvorstandes ................................. 22,-
 
-4. Sonstige Externistenprüfungen (§ 42 SchUG):
+4. Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-B):
 
 Vorsitzender ...................................... 22,-
 
@@ -266,11 +256,11 @@ für den schriftlichen Teil ........................ 58,-
 
 fachkundiger Beisitzer als Schriftführer .......... 22,-
 
-5. Aufnahmsprüfungen und Einstufungsprüfungen
+5. Aufnahmsprüfungen und Einstufungsprüfungen (§§ 6 ff, § 26
 
-(§§ 6 ff., § 26 Abs. 2, § 28 Abs. 3, § 29 Abs. 5
+Abs. 2, § 28 Abs. 3, § 29 Abs. 5 und § 30 Abs. 2 und 3 SchUG
 
-und § 30 Abs. 2 und 3 SchUG):
+bzw. § 5 Abs. 3, §§ 8 ff und § 13 Abs. 2 SchUG-B):
 
 Vorsitzender ...................................... 14,-
 
@@ -286,13 +276,11 @@ Zeugnisse (§ 73 SchUG):
 
 wie Z 4
 
-7. Zusatzprüfungen zur Reifeprüfung, die nicht im
+7. Zusatzprüfungen zur Reifeprüfung, die nicht im Rahmen der
 
-Rahmen der Reifeprüfung abgelegt werden
+Reifeprüfung abgelegt werden (§ 41 SchUG bzw. § 41 SchUG-B):
 
-(§ 41 Abs. 2 SchUG):
-
-wie Z 4
+wie Z 1
 
 8. Kolloquien an Gymnasien, Realgymnasien und
 
@@ -308,7 +296,9 @@ für die schriftliche, graphische oder praktische
 
 Prüfung ........................................... 43,-
 
-9. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG):
+9. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG), Kolloquien an
+
+Schulen für Berufstätige (§ 62 Abs. 3 SchUG-B):
 
 Vorsitzender ...................................... 29,-
 
@@ -328,19 +318,17 @@ Schulen sowie der entsprechenden Schulen für
 
 Berufstätige:
 
-1. Reifeprüfung (§§ 34 ff. SchUG):
+1. Reife- und Diplomprüfung (§§ 34 ff SchUG bzw.
 
-Vorsitzender ........................................... 86,-
+§§ 33 ff SchUG-B):
 
-Schulleiter (oder von ihm bestimmter
+Vorsitzender ............................................ 86 S
 
-Abteilungsvorstand an Schulen für Berufstätige) ........ 72,-
+Schulleiter oder Abteilungsvorstand ..................... 72 S
 
-Abteilungsvorstand oder Fachvorstand ................... 44,-
+Jahrgangsvorstand ....................................... 72 S
 
-Werkstättenleiter ...................................... 44,-
-
-Jahrgangsvorstand ...................................... 72,-
+Fachvorstand oder Werkstättenleiter ..................... 44 S
 
 Prüfer:
 
@@ -438,9 +426,7 @@ Vorsitzender ................................... 86,-
 
 Schulleiter .................................... 86,-
 
-Schriftführer in der Funktion als
-
-Jahrgangsvorstand .............................. 86,-
+Schriftführer .................................. 86,-
 
 Prüfer:
 
@@ -510,9 +496,7 @@ c) Zulassungsprüfung:
 
 Vorsitzender ................................... 13,-
 
-Schriftführer in der Funktion des
-
-Jahrgangsvorstandes ............................ 29,-
+Schriftführer .................................. 29,-
 
 Prüfer:
 
@@ -524,7 +508,9 @@ praktischen Teil ............................... 58,-
 
 4. Aufnahmsprüfungen und Einstufungsprüfungen
 
-(§§ 6 ff., § 3 Abs. 6 und § 26 Abs. 2 SchUG):
+(§§ 6 ff, § 3 Abs. 6 und § 26 Abs. 2 SchUG bzw.
+
+§ 5 Abs. 3, §§ 8 ff und § 13 Abs. 2 SchUG-B):
 
 Vorsitzender ...................................... 14,-
 
@@ -540,7 +526,9 @@ b) in den Fällen eines standardisierten
 
 Aufnahmeverfahrens ............................ 29,-
 
-5. Sonstige Externistenprüfungen (§ 42 SchUG):
+5. Sonstige Externistenprüfungen
+
+(§ 42 SchUG bzw. § 42 SchUG-B):
 
 Vorsitzender ..................................... 22,-
 
@@ -554,17 +542,15 @@ praktischen Teil ................................. 58,-
 
 fachkundiger Beisitzer als Schriftführer ......... 22,-
 
-6. Abschlußprüfung (§§ 34 ff. SchUG):
+6. Abschlussprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-B):
 
-Vorsitzender .......................................... 86,-
+Vorsitzender ........................................... 86 S
 
-Schulleiter ........................................... 72,-
+Schulleiter oder Abteilungsvorstand .................... 72 S
 
-Abteilungsvorstand oder Fachvorstand .................. 44,-
+Fachvorstand oder Werkstättenleiter .................... 44 S
 
-Werkstättenleiter ..................................... 44,-
-
-Klassenvorstand ....................................... 72,-
+Klassenvorstand ................................ ....... 72 S
 
 Prüfer:
 
@@ -608,17 +594,17 @@ für den mündlichen Teil ............................... 72,-
 
 Schriftführer ......................................... 44,-
 
-7. Externistenabschlußprüfung (§ 42 SchUG):
+7. Externistenabschlussprüfung (§§ 42 ff SchUG bzw. §§ 42 ff
+
+SchUG-B):
 
 a) Hauptprüfung:
 
-Vorsitzender ..................................... 86,-
+Vorsitzender ...................................... 86 S
 
-Schulleiter ...................................... 86,-
+Schulleiter oder Abteilungsvorstand ............... 86 S
 
-Schriftführer in der Funktion des
-
-Klassenvorstandes ................................ 86,-
+Schriftführer ..................................... 86 S
 
 Prüfer:
 
@@ -670,9 +656,7 @@ b) Zulassungsprüfung:
 
 Vorsitzender ..................................... 13,-
 
-Schriftführer in der Funktion des
-
-Jahrgangsvorstandes .............................. 29,-
+Schriftführer .................................... 29,-
 
 Prüfer:
 
@@ -682,7 +666,11 @@ für den schriftlichen, graphischen oder
 
 praktischen Teil ................................. 58,-
 
-8. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG):
+8. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG),
+
+Kolloquien an Schulen für Berufstätige
+
+(§ 62 Abs. 3 SchUG-B):
 
 Vorsitzender ..................................... 29,-
 
@@ -1052,33 +1040,33 @@ d) Bildungsanstalten für Kindergartenpädagogik und für
 
 Sozialpädagogik:
 
-aa) 1. Reife- und Befähigungsprüfung sowie Befähigungsprüfung
+aa) 1. Reife- und Diplomprüfung sowie Diplomprüfung (§§ 34 ff
 
-(§§ 34 ff. SchUG):
+SchUG bzw. §§ 33 ff SchUG-B):
 
-Vorsitzender der Prüfungskommission ......... 86,-
+Vorsitzender ................................. 86 S
 
-Schulleiter ................................. 72,-
+Schulleiter oder Abteilungsvorstand .......... 72 S
 
-Abteilungsvorstand .......................... 44,-
+Klassenvorstand .............................. 44 S
 
-Klassenvorstand ............................. 44,-
-
-Schriftführer ............................... 44,-
+Schriftführer ................................ 44 S
 
 Prüfer:
 
-für den mündlichen Teil ..................... 72,-
+für den mündlichen Teil ...................... 72 S
 
-für den schriftlichen Teil ................. 130,-
+für den schriftlichen Teil ................... 130 S
 
-für den praktischen Teil .................... 86,-
+für den praktischen Teil ..................... 86 S
 
-2. Vorprüfung (§§ 34 ff. SchUG):
+2. Vorprüfung (§§ 34 ff SchUG bzw. §§ 33 ff
 
-Vorsitzender ......................................... 58,-
+SchUG-B):
 
-Prüfer der (mündlichen) Prüfung ...................... 72,-
+Vorsitzender ................................. 58 S
+
+Prüfer der (mündlichen) Prüfung .............. 72 S
 
 3. Diplomarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
 
@@ -1086,11 +1074,11 @@ Prüfer:
 
 a) für die Betreuung je Schüler
 
-(bis höchstens fünf Schüler je Prüfer) ....... 1 171 S
+(bis höchstens fünf Schüler je Prüfer) .... 1 171 S
 
 b) für die Korrektur und Beurteilung der
 
-Ergebnisse ................................... 174 S
+Ergebnisse ................................ 174 S
 
 Bei mehreren Prüfern sind die Prüfungstaxen gemäß lit. a
 
@@ -1098,7 +1086,9 @@ und b zu teilen.
 
 bb) Eignungsprüfungen und Einstufungsprüfungen
 
-(§§ 6 ff., § 3 Abs. 6 und § 26 Abs. 2 SchUG):
+(§§ 6 ff, § 3 Abs. 6 und § 26 Abs. 2 SchUG
+
+bzw. § 5 Abs. 3, §§ 8 ff und § 13 Abs. 2 SchUG-B):
 
 Vorsitzender ................................ 14,-
 
@@ -1108,19 +1098,17 @@ mündlicher Teil ............................. 29,-
 
 schriftlicher oder praktischer Teil ......... 43,-
 
-cc) Externistenreife- und Befähigungsprüfung sowie
+cc) Externistenreife- und Diplomprüfung sowie
 
-Externistenbefähigungsprüfung (§ 42 SchUG):
+Externistendiplomprüfung (§ 42 SchUG bzw. § 42 SchUG-B):
 
 Hauptprüfung:
 
-Vorsitzender der Prüfungskommission ............ 86,-
+Vorsitzender ................................... 86 S
 
-Schulleiter .................................... 86,-
+Schulleiter oder Abteilungsvorstand ............ 86 S
 
-Schriftführer in der Funktion des
-
-Klassenvorstandes .............................. 86,-
+Schriftführer .................................. 86 S
 
 Prüfer:
 
@@ -1140,9 +1128,7 @@ Zulassungsprüfung:
 
 Vorsitzender ................................... 22,-
 
-Schriftführer in der Funktion des
-
-Klassenvorstandes .............................. 22,-
+Schriftführer .................................. 22,-
 
 für den mündlichen Teil ........................ 43,-
 
@@ -1150,7 +1136,9 @@ für den schriftlichen Teil ..................... 58,-
 
 für den praktischen Teil ....................... 43,-
 
-dd) Sonstige Externistenprüfungen (§ 42 SchUG):
+dd) Sonstige Externistenprüfungen
+
+(§ 42 SchUG bzw. § 42 SchUG-B):
 
 Vorsitzender ................................ 22,-
 
@@ -1168,7 +1156,11 @@ ausländischen Zeugnissen (§ 73 SchUG):
 
 wie sublit. dd
 
-ff) Kommissionelle Prüfungen (§ 70 Abs. 3 SchUG):
+ff) Kommissionelle Prüfungen (§ 70 Abs. 3 SchUG),
+
+Kolloquien an Schulen für Berufstätige (§ 62 Abs. 3
+
+SchUG-B):
 
 Vorsitzender ................................ 29,-
 
