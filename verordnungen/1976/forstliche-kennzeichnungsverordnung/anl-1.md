@@ -1,5 +1,7 @@
-Anlage
+### ANLAGE
 
---------
+/Dokumente/Bundesnormen/NOR12141615/image001.png
 
-(Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+/Dokumente/Bundesnormen/NOR12141615/image002.png
+
+/Dokumente/Bundesnormen/NOR12141615/image003.png
