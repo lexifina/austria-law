@@ -108,65 +108,31 @@ Union ................................................... 24 Euro
 
 TARIFPOST 7 Einreise- und Aufenthaltstitel
 
-(1) Einbringung eines Antrages auf Erteilung eines
-
-Einreisetitels:
+(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels:
 
 1. Flugtransitvisum (Visum für den Flughafentransit,
 
-Visum A) ........................................... 10 Euro
+Visum A) ........................................ 35 Euro
 
-2. Durchreisevisum (Visum B) .......................... 10 Euro
+2. Durchreisevisum (Visum B) ....................... 35 Euro
 
-3. Reisevisum (Visum C)
+3. Reisevisum (Visum C) ............................ 35 Euro
 
-a) für den Aufenthalt bis zu 30 Tagen (Visum C1) ... 25 Euro
+4. Sammelvisum für den Flughafentransit, die
 
-b) für den Aufenthalt bis zu 90 Tagen (Visum C2) ... 30 Euro
+Durchreise oder als Reisevisum für 5 bis
 
-plus 5 Euro für den Aufenthalt mit mehreren
+50 Personen ..................................... 35 Euro
 
-Einreisen, beginnend mit der zweiten Einreise,
+plus 1 Euro
 
-c) für die mehrmalige Einreise mit einer
+pro Person
 
-Gültigkeitsdauer von einem Jahr (Visum C3) ...... 50 Euro
+5. Aufenthaltsvisum (Visum für den längerfristigen
 
-d) für die mehrmalige Einreise mit einer
+Aufenthalt, Visum D) ............................ 75 Euro
 
-Gültigkeitsdauer bis zu fünf Jahren (Visum C4) .. 50 Euro
-
-plus 30 Euro für jedes zusätzliche Jahr
-
-4. Flugtransitvisum, Durchreisevisum oder Reisevisum
-
-mit räumlich beschränkter Gültigkeit 50% der Gebühr
-
-des entsprechenden uneingeschränkten Visums
-
-5. Sammelvisum
-
-a) für den Flughafentransit oder die Durchreise für
-
-fünf bis 50 Personen ............................ 10 Euro
-
-plus 1 Euro pro Person,
-
-b) für den Aufenthalt bis zu 30 Tagen und für ein
-
-oder zwei Einreisen für fünf bis 50 Personen .... 30 Euro
-
-plus 1 Euro pro Person,
-
-c) für den Aufenthalt bis zu 30 Tagen für mehr als
-
-zwei Einreisen für fünf bis 50 Personen ......... 30 Euro
-
-plus 3 Euro pro Person.
-
-6. Aufenthaltsvisum (Visum für den längerfristigen
-
-Aufenthalt, Visum D) ............................... 72 Euro
+- 6. Aufenthaltsvisum, das gleichzeitig als Visum für den kurzfristigen Aufenthalt Gültigkeit besitzt (Visum D+C) ..................................... 75 Euro
 
 (2) Gebührenfrei sind der Antrag auf und die Erteilung:
 
@@ -206,7 +172,7 @@ Bestimmungen des Fremdengesetzes 1997, BGBl. I
 
 Nr. 75/1997 in der geltenden Fassung zur Erteilung
 
-ermächtigt sind ......................................... 72 Euro
+ermächtigt sind ......................................... 75 Euro
 
 (4) Gebührenfrei ist der Antrag auf und die Erteilung
 
