@@ -14,9 +14,7 @@
 
 | 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
 
-| 3.1.1 | Vermarktung überwiegend eigener Naturprodukte; Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € nicht übersteigen | im § 23 Abs. 1 Z 1 enthalten |
-
-| 3.1.2 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € übersteigen | § 23 Abs. 1 Z 3 |
+| 3.1 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
 
 | 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
 
