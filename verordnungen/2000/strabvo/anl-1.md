@@ -1,73 +1,43 @@
-Anlage 1
+### Anlage 1
 
-Mindestverzögerungswerte
+## Mindestverzögerungswerte
 
 Die Grenzwerte für den Mindestwert der mittleren Bremsverzögerung gelten entsprechend den Bestimmungen des § 36 Abs. 9.
 
-Zur Berechnung der mittleren Verzögerung ist die
+Zur Berechnung der mittleren Verzögerung ist die Formel
 
-V hoch 2
+/Dokumente/Bundesnormen/NOR40034619/image001.png
 
-Formel a = ------------------ anzuwenden.
-
-3,6 hoch 2 . 2 . s
+anzuwenden.
 
 Dabei bedeutet:
 
-a Mindestwert der mittleren Bremsverzögerung in m/s hoch 2
+| a | Mindestwert der mittleren Bremsverzögerung in m/s2 |
 
-V Ausgangsgeschwindigkeit bei Beginn der Bremsbetätigung in km/h
+| V | Ausgangsgeschwindigkeit bei Beginn der Bremsbetätigung in km/h |
 
-s Höchstwert des gemessenen Bremsweges in m
+| s | Höchstwert des gemessenen Bremsweges in m |
 
-Tabelle 1 Tabelle 2
+| Tabelle 1 | Tabelle 2 |
 
-__________________________________ ________________________________
+| Mindestverzögerung bei Ausfall einer Bremse | Mindestverzögerung bei Gefahrenbremsung |
 
-Mindestverzögerung bei Ausfall Mindestverzögerung bei
+| V km/h | a m/s2 | s m | V km/h | a m/s2 | s m |
 
-einer Bremse Gefahrenbremsung
+| 20 | 0,77 | 20 | 20 | 1,71 | 9 |
 
-__________________________________ ________________________________
+| 30 | 0,87 | 40 | 30 | 2,04 | 17 |
 
-V a s V a s
+| 40 | 0,95 | 65 | 40 | 2,29 | 27 |
 
-km/h m/s hoch 2 m km/h m/s hoch 2 m
+| 50 | 1,03 | 94 | 50 | 2,47 | 39 |
 
-__________________________________ ________________________________
+| 60 | 1,06 | 131 | 60 | 2,57 | 54 |
 
-20 0,77 20 20 1,71 9
+| 70 | 1,07 | 177 | 70 | 2,73 | 69 |
 
-__________________________________ ________________________________
+| 80 | 1,07 | 230 |
 
-30 0,87 40 30 2,04 17
+| 90 | 1,08 | 290 |
 
-__________________________________ ________________________________
-
-40 0,95 65 40 2,29 27
-
-__________________________________ ________________________________
-
-50 1,03 94 50 2,47 39
-
-__________________________________ ________________________________
-
-60 1,06 131 60 2,57 54
-
-__________________________________ ________________________________
-
-70 1,07 177 70 2,73 6
-
-__________________________________ ________________________________
-
-80 1,07 230
-
-__________________________________
-
-90 1,08 290
-
-__________________________________
-
-100 1,09 355
-
-__________________________________
+| 100 | 1,09 | 355 |
