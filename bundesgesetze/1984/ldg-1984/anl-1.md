@@ -14,6 +14,8 @@ Artikel I
 
 (4) Religionslehrer haben die kirchlich (religionsgesellschaftlich) erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen (religionsgesellschaftlichen) Vorschriften nachzuweisen. Eine Nachsicht von diesem Erfordernis ist ausgeschlossen.
 
+(5) Fremdsprachlehrer der Verwendungsgruppe L 3, die sich am 1. Jänner 1991 im Dienststand befunden haben, erfüllen die Ernennungserfordernisse für die Verwendungsgruppe L 2b 1, wenn sie eine Zusatzprüfung für Fremdsprachlehrer ablegen.
+
 Artikel II
 
 - 1. VERWENDUNGSGRUPPE L 1
