@@ -1,7 +1,3 @@
-Anlage F
+### Anlage F
 
-------------
-
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-
-gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage F ist als PDF dokumentiert.)
