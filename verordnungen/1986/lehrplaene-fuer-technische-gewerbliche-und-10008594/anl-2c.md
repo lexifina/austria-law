@@ -52,7 +52,7 @@ Gesamtwochenstundenzahl ..... 40
 
 _________________________________________________________________
 
-Förderunterricht
+Förderunterricht *2)
 
 _________________________________________________________________
 
@@ -75,6 +75,8 @@ stand)
 *1) Bei Bedarf in jeder Klasse ein oder zwei Kurse zu jeweils
 
 höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+
+*2) Siehe Anlage 1C, Abschnitt Ia.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
