@@ -278,9 +278,9 @@ s) Fesselballone über 20 kg, Flugmodelle über
 
 t) Ausrüstung .................................. 2 000
 
-24. Anerkennung ausländischer Zulassungen
+24. Anerkennung ausländischer Bestätigungen der
 
-(§ 18 LFG) für
+zulässigen Verwendung (§ 18 LFG) für
 
 a) Segelflugzeuge und Freiballone .............. 1 000
 
@@ -306,11 +306,7 @@ k) Motorluftfahrzeuge von 100.001 bis 200.000 kg 5 000
 
 l) Motorluftfahrzeuge über 200.000 kg .......... 6 000
 
-25. Erteilung der Genehmigung für die vorübergehende
-
-Verwendung von Luftfahrzeugen zu einem Zweck, für
-
-den sie nicht zugelassen sind (§ 132 LFG) ...... 2 000
+25. Erteilung der Genehmigung gemäß § 132 LFG ...... 2 000
 
 26. Prüfung der Lärmzulässigkeit und Ausstellung der
 
@@ -388,19 +384,27 @@ wurden (inklusive der Gebühren gemäß den
 
 TP 48 bis 51) ............................... 24 000
 
-29. Erstzulassung, beinhaltend die Stückprüfung
+29. Prüfung für die erstmalige zulässige Verwendung
 
-(§ 37 ZLLV), die Ausstellung des
+im Fluge in Form einer Stückprüfung (§ 37 ZLLV),
 
-Lufttüchtigkeitszeugnisses bzw. Prüfscheines
+Anerkennung einer Stückprüfung (§ 39 ZLLV) oder
 
-(§ 27 ZLLV), sowie gegebenenfalls der
+Einfuhrnachprüfung (§ 40 Abs. 1 Z 9 ZLLV) samt
 
-Lärmzulässigkeitsbescheinigung und die
+Ausstellung des Lufttüchtigkeitszeugnisses bzw.
 
-Ausstellung des Zulassungs- bzw. Prüfscheines
+des Prüfscheines, jeweils einschließlich einer
 
-(§ 46 ZLLV) für
+Verwendungsnachprüfung und Ausstellung einer
+
+Verwendungsbescheinigung (§ 40 Abs. 1 Z 8 ZLLV),
+
+Ausstellung der Nachprüfungsbescheinigung
+
+(§ 30 ZLLV) sowie gegebenenfalls der
+
+Lärmzulässigkeitsbescheinigung für
 
 a) Segelflugzeuge und Freiballone .............. 8 000
 
@@ -506,9 +510,11 @@ Zivilluftfahrtgerät (gemäß § 40 Abs. 1 Z 1, 2,
 
 genannten Beträge
 
-31. Änderung der Zulassungsarten im
+31. Änderung der Verwendungs-, Einsatz-, oder
 
-Lufttüchtigkeitszeugnis (§ 30 ZLLV) ............ 1 000
+Navigationsart in der Verwendungsbescheinigung
+
+(§ 40 Abs. 1 Z 8 ZLLV) ......................... 1 000
 
 32. Ausstellung eines Lufttüchtigkeitszeugnisses oder
 
