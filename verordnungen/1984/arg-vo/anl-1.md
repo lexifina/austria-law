@@ -124,6 +124,10 @@ Bedienung der Gasgeneratoren und Heizungseinrichtungen, Aufbereiten, Befördern 
 
 Magazinieren und Reinigen auf der Palettenstation; Transport und Reinigung der Paletten und Schalungen; Aufplotten der Bauteilkonturlinien und Einbauteilpositionen im Maßstab 1:1; Absetzen von Schalungen und Abstellern aus Stahl, Holz, Kunststoff; Befestigen der Schalung; Herstellen von Sonderschalungsteilen; Schneiden, Biegen und Schweißen der Bewehrung; plangemäßes Einbringen der Bewehrung; Absetzen von Einbauteilen und der Bewehrung; Einbringen und Verdichten des Betons; Einstapeln in die Härtekammer; Beaufsichtigung und Regelung des Härteprozesses; Entschalen und anschließendes Einstapeln der Fertigteile auf den Lagerplatz.
 
+- 14. Faserzementplattenerzeugung
+
+Aufbereiten der Rohstoffe und Herstellung der Materialmischung; Beschicken der Faserzementplattenmaschine mit dem Rohstoffgemisch; Abnehmen, Ablängen, Stanzen, Beschichten, Pressen, Lösen von der Form (Ausblechen) - jeweils im kontinuierlichen Stofffluss; Transporte und Nachbehandlung.
+
 III. Hüttenwerke und Metallverarbeitung
 
 - 1. Eisenhüttenwerke
