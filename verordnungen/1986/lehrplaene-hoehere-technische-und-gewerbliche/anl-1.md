@@ -828,131 +828,7 @@ Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen 
 
 LEIBESÜBUNGEN
 
-Bildungs- und Lehraufgabe:
-
-Setzen eines möglichst hohen Maßes an Enwicklungsreizen zur Wahrung der Gesundheit und zur Erwerbung einer optimalen Leistungsfähigkeit.
-
-Ausgleich der gesundheitlichen Schädigungen des Alltagslebens.
-
-Erarbeiten einer biologisch einwandfreien Haltungs- und Bewegungsform als Grundlage für gute Haltung und Bewegung im Alltag und bei der Arbeit, insbesondere auch als Unterstützung der Ziele des praktischen Unterrichtes.
-
-Entwickeln des Sinnes für die Schönheit der Bewegung.
-
-Entfaltung der Freude an der Bewegung und Wecken eines gesunden Leistungswillens.
-
-Erziehung zur Selbstbeherrschung, zur Hilfsbereitschaft und zu verantwortungsbewußter Einordnung in die Gemeinschaft.
-
-Einsicht in die biologische, kulturelle und soziale Bedeutung der Leibesübungen. Wecken des Willens zu gesunder Lebensführung. Hinführen zur Natur- und Heimatverbundenheit. Anbahnen des Verständnisses für wertvolle außerschulische Leibesübungen.
-
-Lehrstoff:
-
-I. und II. Jahrgang (2 Wochenstunden):
-
-Kräftigungs-, Schmeidigungs- und Lösungsübungen:
-
-Übungen zur Vorbeugung und Bekämpfung von Haltungs- und Fußschäden sowie zur Leistungsverbesserung bei den Grundübungen und anderen Übungsgruppen zur täglichen Durcharbeitung des Körpers.
-
-Haltungs- und bewegungsformende Übungen:
-
-Anbahnen einer bewußten Arbeit an Haltung und Bewegung auf Grundlage gut ausgewählter Bewegungsaufgaben. Erziehen zu guten Haltungs- und Atmungsgewohnheiten beim Üben, auch im Hinblick auf die Erfordernisse im Alltag und bei der Arbeit.
-
-Leistungsübungen (einschließlich Kunststücke):
-
-Grundübungen in möglichst verschiedenartigen Formen (auch in einfachen Sportformen) zur Vertiefung und Erweiterung der Bewegungserfahrung im Laufen, Springen, Steigen, Klettern, Hangeln, Schaukeln, Schwingen, Schwebegehen, Werfen, Stoßen, Fangen, Ziehen und Schieben.
-
-Schülerinnen: Wettläufe bis 75 m. Kugelstoß bis 4 kg.
-
-Schüler: Wettläufe bis 100 m, Dauerläufe bis 2 000 m (ohne Schnelligkeitsanforderung), Kugelstoß bis 6 kg. Einfache Griffe und Schwünge des Ringens und aus dem Judo, kurze Ringkämpfe.
-
-Kunststücke: Grundformen des Bodenturnens, wie Rollen, Rad, Handstand, allenfalls auch Überschläge und Vorübungen zur Bodenkippe. Gerätekünste mit Bevorzugung der schwunghaften Formen und der Gerätesprünge, wie Auf-, Ab-, Um- und Unterschwünge, Hock-, Grätsch- und Drehsprünge. Sprung-, Wurf- und Fangkünste. Gleichgewichtskünste.
-
-Rudern: Einführungslehrgang.
-
-Schwimmen: Nichtschwimmerlehrgang. Für Schwimmer: Verbessern der Form, Erlernen einer zweiten Schwimmart. Schwimmen mit einiger Ausdauer (ohne Schnelligkeitsanforderungen); Wettschwimmen mit 50 m auch in Staffelform. Einfache Formen des Wasserspringens. Tauchen über kurze Strecken.
-
-Winterübungen: Rodeln. Lehrgang für Anfänger und Fortgeschrittene im Eislaufen und Schifahren; Wertungsfahrten im Schifahren.
-
-Spiele und Tänze:
-
-Spiele: Vorbereitungsspiele mit verschiedenen Spielgedanken (Zuspielen, Abschießen, Schnappen); mittlere Kampfspiele; Einführen in ein großes Kampfspiel (Schlagball, Korbball, Flugball und andere, für Schüler auch Fußball).
-
-Tänze und tänzerische Gruppenspiele (einschließlich Vorformen):
-
-Volkstänze und einfache Gemeinschaftstänze.
-
-Für Schülerinnen: Gehen, Laufen, Hüpfen und Springen nach einfachen Rhythmen, ebenso räumlich geordnet, auch mit Anpassung an die Partnerin und an die Gruppen. Verbinden dieser Vorformen zu einfachen Tanzspielen nach gegebener oder improvisierter Musik. Schwünge, auch mit Handgeräten, ebenso zeitlich und räumlich geordnet.
-
-Wanderungen und Schikurse:
-
-Wanderungen mit einer Gehleistung bis fünf Stunden für eine Ganztagswanderung. Anleiten zu zweckmäßiger Ausrüstung und Verpflegung und zu richtigem Verhalten in der Natur. Orientierungsläufe und Geländespiele.
-
-Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten
-
-im Gelände und im Heim.
-
-Gesundheitslehre:
-
-Anleitung zu gesunder Lebensführung im besonderen hinsichtlich Ernährung, Genußgifte, Kleidung, Arbeit und Ruhe, Freizeit.
-
-III. Jahrgang (2 Wochenstunden):
-
-IV. und. V. Jahrgang (je 1 Wochenstunde):
-
-Kräftigungs-, Schmeidigungs- und Lösungsübungen:
-
-Ausgleichsübungen soweit erforderlich. Übungen zur Leistungsverbesserung, abgestimmt auf ausgewählte Übungszweige und auf den persönlichen Bedarf.
-
-Haltungs- und bewegungsformende Übungen:
-
-Anleitung zu bewußter Arbeit an Einzelheiten des Bewegungsvorganges
-
-im Sinne einer Feinformung.
-
-Leistungsübungen (einschließlich Kunststücke):
-
-Grundübungen wie bisher unter Berücksichtigung der Sportformen und der persönlichen Eigenheiten in der Ausführungsweise. Schülerinnen:
-
-Wettläufe bis 100 m, Kugelstoß 4 kg. Schüler: Wettläufe 100 m (für Geübte auch 1 000 m), Dauerläufe ohne Schnelligkeitsanforderung bis 2 000 m (für Geübte auch bis 5 000 m).
-
-Kunststücke: Bodenturnen und Gerätekünste in einfachen Übungsverbindungen unter Berücksichtigung eines flüssigen Bewegungsablaufes. Schwierigere Gerätesprünge. Gleichgewichtskünste in schwierigeren Formen.
-
-Rudern: Fortführung des Lehrganges.
-
-Schwimmen: Feinformung an der individuell günstigen Schwimmart. Dauerschwimmen bis zu 1 000 m (ohne Schnelligkeitsanforderung). Wettschwimmen bis zu 100 m. Wassersprünge vom 1 m- und 3 m-Brett (für Geübte auch von höher).
-
-Streckentauchen etwa 10 m, Tieftauchen etwa 3 m.
-
-Rettungsschwimmen.
-
-Winterübungen: Schifahren: Vervollkommnung des Fahrkönnens. Einführung in Technik und Taktik des Torlaufes, Abfahrtslaufes und Langlaufes. Schiwanderungen.
-
-Eislaufen: Einige Formen des Schulelaufens und Tanzens. Laufen über
-
-längere Strecken. Eishockey (Schüler).
-
-Spiele und Tänze:
-
-Spiele: Einführen in ein weiteres Kampfspiel. Vervollkommnung von
-
-Technik und Taktik. Übungen im Schiedsrichtern.
-
-Tänze und tänzerisches Gruppenspiel (einschließlich Vorformen):
-
-Weitere Volks- und Gemeinschaftstänze. Für Schülerinnen: Feinere Bewegungsführung im Raum und in der Zeit, allein und in kleineren Gruppen. Selbständiges Gestalten von Bewegungsverbindungen mit Bällen, Schnüren und Reifen und anderen Handgeräten mit der Partnerin oder in der Gruppe.
-
-Wanderungen und Schikurse:
-
-Wanderungen mit einer Gehleistung bis sechs Stunden für eine Ganztagswanderung. Weitere Orientierungsläufe und Geländespiele.
-
-Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten im Gelände und im Heim.
-
-Gesundheitslehre:
-
-Belehrung über Wert und Notwendigkeit der Leibesübungen für die Volksgesundheit. Erste Hilfe.
-
-Didaktische Grundsätze:
-
-Der Lehrstoff ist nach den besonderen Verhältnissen der Schule auszuwählen, immer aber muß der Gesamterfolg einer vielseitigen Ausbildung gewährleistet sein. Der allgemeine und besondere Übungsbedarf ist zu berücksichtigen. Schulplan und Jahrespläne sind auszuarbeiten. Jede Möglichkeit des Übens im Freien ist zu nützen. Die Schüler sind zu selbständiger Arbeit (Gruppen- und Riegenturnen) und zum Hilfegeben anzuleiten.
+Siehe BGBl. Nr. 37/1989.
 
 PFLICHTPRAKTIKUM
 
@@ -1154,19 +1030,7 @@ C. UNVERBINDLICHE ÜBUNGEN
 
 LEIBESÜBUNGEN
 
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll in ausgewählten Sportarten überdurchschnittliche Leistungen erbringen.
-
-Lehrstoff:
-
-I. bis V. Jahrgang (im I. bis III. Jahrgang bis zu 2 Wochenstunden, im IV. und V. Jahrgang bis zu 3 Wochenstunden):
-
-Wie im Pflichtgegenstand „Leibesübungen'' (Erweiterung auf zusätzliche Formen).
-
-Didaktische Grundsätze:
-
-Wie im Pflichtgegenstand „Leibesübungen''.
+Siehe BGBl. Nr. 37/1989.
 
 D. FÖRDERUNTERRICHT
 

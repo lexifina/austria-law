@@ -1210,9 +1210,7 @@ Das Betriebspraktikum ist als Blockunterricht zu führen, wobei die Auflösung d
 
 24. LEIBESÜBUNGEN
 
-Bildungs- und Lehraufgabe, Lehrstoff, didaktische Grundsätze wie im Pflichtgegenstand „Leibesübungen'' der Höheren Lehranstalt für Fremdenverkehrsberufe, IV. und V. Jahrgang.
-
-I. - III. Jahrgang (je 2 Wochenstunden)
+Siehe Anlage 1.
 
 PFLICHTPRAKTIKUM
 
