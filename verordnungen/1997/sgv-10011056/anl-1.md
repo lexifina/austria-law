@@ -258,6 +258,8 @@ Amphetamin 10,0
 
 Buprenorphin 1,0
 
+2C-B 1,0
+
 Dexamphetamin 10,0
 
 Delta-9-Tetrahydrocannabinol und dessen
@@ -339,6 +341,8 @@ MMDA 30,0
 Parahexyl 20,0
 
 PMA 30,0
+
+PMMA 30,0
 
 Psilocin, Psilotin 3,0
 
