@@ -1,5 +1,0 @@
-Anlage
-
-Überleitungstabellen
-
-(Anm.: Gegenstandslos)
