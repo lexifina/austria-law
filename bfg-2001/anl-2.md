@@ -1,10 +1,12 @@
-Anlage
+### Anlage
 
-zum Bundesvoranschlag für das Jahr 2001
+### zum Bundesvoranschlag für das Jahr 2001
 
-Stellenplan für das Jahr 2001
+## Stellenplan für das Jahr 2001
 
-1. Gliederung des Stellenplanes
+## (Anm.: I. Allgemeiner Teil)
+
+### 1. Gliederung des Stellenplanes
 
 (1) Der Stellenplan enthält folgende Verzeichnisse:
 
@@ -26,13 +28,11 @@ Lehrlinge nach Beendigung der gesetzlichen Behaltefrist, deren Übernahme auf ei
 
 Die Weiterbeschäftigung von Lehrlingen während der gesetzlichen Behaltefrist bedarf keiner Planstellenbindung.
 
-- 2. Besetzung von Planstellen
+### 2. Besetzung von Planstellen
 
 Planstellen dürfen nur insoweit besetzt werden, als dadurch die Einhaltung des budgetierten Personalaufwandes gewährleistet ist.
 
-- 3. Besetzung von Planstellen über den im Stellenplan festgesetzten
-
-Stand
+### 3. Besetzung von Planstellen über den im Stellenplan festgesetzten Stand
 
 (1) Personalaufnahmen, die eine Überschreitung der im Stellenplan festgelegten Anzahl der Planstellen oder der Gesamtjahresarbeitsleistungen erfordern (überplanmäßiger Personalbedarf), bedürfen der bundesfinanzgesetzlichen Bewilligung. Hievon ausgenommen sind die Fälle der Absätze 2 bis 5 sowie des Punktes 8 Abs. 3 lit. b.
 
@@ -46,13 +46,13 @@ Stand
 
 Hiefür stehen 200 Planstellen zusätzlich zur Verfügung. Die für die Zuweisung dieser Planstellen maßgeblichen Richtlinien sind vom Bundesminister für öffentliche Leistung und Sport nach vorheriger Berichterstattung an die Bundesregierung zu erlassen.
 
-(5) Gemäß Absatz 1 letzter Satz werden zu Lasten freier Planstellen der Planstellenbereiche `1420 Universitäten` und `1430 Universitäten der Künste` die in den Planstellenbereichen `1421 Universitäten - zweckgebundene Gebarung` und
+(5) Gemäß Absatz 1 letzter Satz werden zu Lasten freier Planstellen der Planstellenbereiche `1420 Universitäten` und `1430 Universitäten der Künste` die in den Planstellenbereichen `1421 Universitäten – zweckgebundene Gebarung` und
 
-`1431 Universitäten der Künste - zweckgebundene Gebarung` dort beschäftigten Vertragsbediensteten und Vertragsassistenten bis zum Ende der Dienstverträge auslaufend weiterbeschäftigt.
+`1431 Universitäten der Künste – zweckgebundene Gebarung` dort beschäftigten Vertragsbediensteten und Vertragsassistenten bis zum Ende der Dienstverträge auslaufend weiterbeschäftigt.
 
 (6) Durch die Absätze 2 bis 5 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
 
-4. Bindung von Planstellen
+### 4. Bindung von Planstellen
 
 (1) Folgende Bindungen von Planstellen sind zulässig:
 
@@ -108,9 +108,7 @@ die Verwendungsgruppe A4 oder A5 sowie die Entlohnungsgruppen p3 und h3 der Verw
 
 die Verwendungsgruppe A6 sowie die Entlohnungsgruppen p4 und h4 der Verwendungsgruppe PT8 oder PF8,
 
-die Verwendungsgruppe A7 sowie die Entlohnungsgruppen p5 und h5
-
-der Verwendungsgruppe PT9 oder PF9
+die Verwendungsgruppe A7 sowie die Entlohnungsgruppen p5 und h5 der Verwendungsgruppe PT9 oder PF9
 
 entsprechen.
 
@@ -118,17 +116,17 @@ entsprechen.
 
 Freie Planstellen für Beamte der Verwendungsgruppen K1 bis K6 können mit Beamten der Verwendungsgruppe A2, A3 oder A4 und freie Planstellen für Vertragsbedienstete der Entlohnungsgruppen k1 bis k6 können mit Vertragsbediensteten der Entlohnungsgruppen b bis d, v2 bis v4 und umgekehrt mit der Maßgabe besetzt werden, dass
 
-- - die Verwendungsgruppe A2 der Verwendungsgruppe K1 oder K2,
+- – die Verwendungsgruppe A2 der Verwendungsgruppe K1 oder K2,
 
-- - die Verwendungsgruppe A3 der Verwendungsgruppe K3, K4 oder K5 und
+- – die Verwendungsgruppe A3 der Verwendungsgruppe K3, K4 oder K5 und
 
-- - die Verwendungsgruppe A4 oder A5 der Verwendungsgruppe K6 und
+- – die Verwendungsgruppe A4 oder A5 der Verwendungsgruppe K6 und
 
-- - die Entlohnungsgruppen b und v2 der Entlohnungsgruppe k1 oder k2,
+- – die Entlohnungsgruppen b und v2 der Entlohnungsgruppe k1 oder k2,
 
-- - die Entlohnungsgruppen c und v3 der Entlohnungsgruppe k3, k4 oder k5 und
+- – die Entlohnungsgruppen c und v3 der Entlohnungsgruppe k3, k4 oder k5 und
 
-- - die Entlohnungsgruppen d und v4 der Entlohnungsgruppe k6
+- – die Entlohnungsgruppen d und v4 der Entlohnungsgruppe k6
 
 entsprechen.
 
@@ -154,7 +152,7 @@ Diese Bestimmung gilt nicht bei Dienststellen, die die Flexibilisierungsklausel 
 
 (11) Von den in den Teilen II.A und VII des Stellenplanes festgesetzten Planstellen bzw. Normplanstellen für Lehrer im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur dürfen insgesamt bis zu 205 Planstellen oder die entsprechende Anzahl von Normplanstellen für Auslandsverwendungen herangezogen werden.
 
-5. Aufnahme von Ersatzkräften
+### 5. Aufnahme von Ersatzkräften
 
 (1) Für einen Bundesbediensteten, der
 
@@ -198,15 +196,15 @@ Punkt 4 Abs. 5 und 6 gilt sinngemäß. Unter der gleichen Voraussetzung kann fü
 
 (7) Für ein Mitglied des Unabhängigen Bundesasylsenates, das aus einem in Absatz 1 angeführten Grund vom Dienst abwesend ist, kann ein weiteres sonstiges Mitglied ernannt werden, wenn dadurch die Zahl der festgesetzten Jahresarbeitsleistungen nicht überschritten wird.
 
-- 6. Ausgliederungsmaßnahmen
+### 6. Ausgliederungsmaßnahmen
 
 Für Bundesbedienstete, denen im Zuge von Ausgliederungsmaßnahmen, die ihren bisherigen Arbeitsbereich betreffen, Karenzurlaub gewährt wird, dürfen keine Ersatzkräfte aufgenommen werden.
 
-- 7. Umwandlung von Planstellen
+### 7. Umwandlung von Planstellen
 
 Eine freie Planstelle kann vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport in eine Planstelle der gleichen oder oder einer niedrigeren Dienstklasse (Dienststufe, Dienstzulagengruppe) oder niedrigeren Funktionsstufe einer gleichen oder niedrigeren Verwendungsgruppe desselben finanzgesetzlichen Ansatzes umgewandelt werden.
 
-- 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
+### 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
 
 (1) Die Personalbewirtschaftung der Vertragslehrer erfolgt auf der Grundlage des erforderlichen Lehrerwochenstundenaufwandes.
 
@@ -222,16 +220,46 @@ Hiefür gilt:
 
 - c) Auf Antrag des zuständigen Bundesministers ist der Bundesminister für öffentliche Leistung und Sport ermächtigt, eine Verschiebung zwischen den für die einzelnen Planstellenbereiche festgelegten Teile des Lehrerwochenstundenaufwandes vorzunehmen. Das Gesamtausmaß der im Stellenplan festgelegten Lehrerwochenstunden darf dadurch jedenfalls nicht überschritten werden.
 
-  - 9. Befugnisse bestimmter Oberster Organe
+(4) Die Regelungen der Abs. 5 bis 7 gelten für die Übergangszeit ab 1. Oktober 2001 bis zur Vollrechtsfähigkeit der Universitäten und Universitäten der Künste nur für Planstellen für Universitätslehrer.
+
+(5) Die Personalbewirtschaftung für frei werdende Planstellen für Universitätslehrer und Vertragsassistenten erfolgt auf der Grundlage von Personalpunkten.
+
+Hiefür gilt:
+
+- a) Der für die jeweilige Personalkategorie maßgebliche Jahresgehalt in österreichischen Schilling ist durch den Koeffizienten 1 000 zu dividieren und die solcher Art ermittelte Summe ergibt die Anzahl der Personalpunkte.
+
+- b) Ab dem 1. Jänner 2002 gilt für die Währungseinheit Euro
+
+Folgendes: Der nach lit. a ermittelte Punktewert ist durch 13,7603 zu teilen.
+
+(6) Für die Besetzung ab 1. Oktober 2001 frei gewordener
+
+Planstellen gilt Folgendes:
+
+- a) Frei werdende Planstellen für Universitätslehrer können unbeschadet ihrer derzeitigen Qualität im Ausmaß ihrer Personalpunkte für eine Neubesetzung mit einem Vertrags- oder Universitätsprofessor, mit einem Assistenten oder einem Staff Scientist besetzt werden. Die veranschlagte Gesamtsumme von Planstellen für Universitätslehrer darf hierbei nicht überschritten werden.
+
+- b) Frei werdende Planstellen für Universitätslehrer können im Ausmaß ihrer Personalpunkte zugunsten der Beschäftigung von Wissenschaftlichen (Künstlerischen) Mitarbeitern (in Ausbildung) gebunden werden.
+
+- c) Bis längstens fünf Jahre vor dem Ausscheiden eines in einem öffentlich-rechtlichen Dienstverhältnis stehenden Universitätsprofessors aus dem Dienststand kann ein vertraglicher Universitätsprofessor oder ein Vertragsprofessor über den Stand solange aufgenommen werden, bis dieser Universitätsprofessor aus dem Dienststand ausscheidet.
+
+(7) Durch Abs. 5 und 6 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
+
+### 9. Befugnisse bestimmter Oberster Organe
 
 Die dem Präsidenten des Nationalrates gemäß Art. 30 Abs. 4 des Bundes-Verfassungsgesetzes, die dem Präsidenten des Rechnungshofes gemäß Art. 21 des Bundes-Verfassungsgesetzes und die dem Vorsitzenden der Volksanwaltschaft gemäß Art. 148h des Bundes-Verfassungsgesetzes zustehenden Rechte auf dem Gebiet der Diensthoheit über die Beamten und Angestellten der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft bleiben unberührt.
 
-  - 10. Organisationsänderungen
+### 10. Organisationsänderungen
 
 Der Bundesminister für öffentliche Leistung und Sport kann im Einvernehmen mit dem zuständigen Bundesminister den Stellenplan einer Organisationsänderung anpassen, wenn diese Organisationsänderung Auswirkungen auf den Stellenplan hat. In gleicher Weise kann der Stellenplan einer Änderung der Geschäftseinteilung und einem daraus resultierenden Bewertungsverfahren nach den §§ 137, 143 und 147 BDG 1979 angepasst werden, wenn sich daraus keine Kostenerhöhung und keine Planstellenvermehrung ergibt. Die Anpassung bedarf der Zustimmung der Bundesregierung.
 
-STELLENPLAN 2001
+## Planstellenverzeichnis
 
-Planstellenverzeichnis
+(Anm.: Planstellenverzeichnis nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 
-(Anm.: Planstellenverzeichnis nicht darstellbar!)
+BGBl. I Nr. 1/2001
+
+BGBl. I Nr. 32/2001
+
+BGBl. I Nr. 60/2001
+
+BGBl. I Nr. 87/2001)
