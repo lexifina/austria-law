@@ -2,7 +2,7 @@ Anlage zu § 2
 
 -------------
 
-F. BUNDESMINISTERIUM FÜR GESUNDHEIT, SPORT UND KONSUMENTENSCHUTZ
+F. BUNDESMINISTERIUM FÜR GESUNDHEIT UND KONSUMENTENSCHUTZ
 
 - 1. Angelegenheiten des Gesundheitswesens.
 
@@ -58,9 +58,7 @@ Angelegenheiten der Ärzte, Tierärzte, Apotheker, Dentisten, Hebammen und sonst
 
 - 5. Allgemeine Angelegenheiten der Gentechnologie.
 
-- 6. Angelegenheiten des Sports.
-
-- 7. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
+- 6. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
 
 Dazu gehören insbesondere auch:
 

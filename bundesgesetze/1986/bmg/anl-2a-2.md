@@ -18,11 +18,9 @@ Informationsübermittlung.
 
 Wirtschaftliche Koordination.
 
-Zusammenfassende Behandlung der Angelegenheiten der Strukturpolitik.
+Zusammenfassende Behandlung der Angelegenheiten der Strukturpolitik; Koordination der finanziellen Abwicklung des Europäischen Regionalfonds.
 
-Koordination in Angelegenheiten der Raumforschung, Raumordnung und Raumplanung.
-
-Koordination in Angelegenheiten der umfassenden Landesverteidigung und des staatlichen Krisenmanagements. Koordination der grundlegenden Verhandlungspositionen der Bundesregierung gegenüber den Europäischen Gemeinschaften.
+Koordination in Angelegenheiten der Raumforschung, Raumordnung, Raumplanung und Regionalpolitik einschließlich der Koordination von Regionalprogrammen im Rahmen der EU-Strukturfonds. Koordination in Angelegenheiten der umfassenden Landesverteidigung und des staatlichen Krisenmanagements. Koordination der grundlegenden Verhandlungspositionen der Bundesregierung gegenüber den Europäischen Gemeinschaften.
 
 - 2. Informationstätigkeit der Regierung.
 
@@ -90,6 +88,6 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 
 - 12. Angelegenheiten der Archive.
 
-- 13. Angelegenheiten der Entwicklungshilfe sowie Koordination der internationalen Entwicklungspolitik, soweit sie nicht in die Zuständigkeit des Bundesministeriums für auswärtige Angelegenheiten fallen.
+- 13. Angelegenheiten des Sports.
 
 - 14. Angelegenheiten der Gleichbehandlungskommission.

@@ -34,4 +34,6 @@ Angelegenheiten der Diplomatischen Akademie.
 
 Angelegenheiten der Konsulargebühren.
 
-Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland.
+Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland. Angelegenheiten der Entwicklungshilfe sowie Koordination der internationalen Entwicklungspolitik.
+
+Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.

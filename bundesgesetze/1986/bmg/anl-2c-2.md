@@ -40,7 +40,7 @@ Angelegenheiten des Arbeitnehmerschutzes für Arbeitnehmer im Bergbau.
 
 - 8. Angelegenheiten des Schutzes von Mustern, Marken und anderen Warenbezeichnungen.
 
-- 9. Angelegenheiten des Fremdenverkehrs.
+- 9. Angelegenheiten des Tourismus.
 
 - 10. Angelegenheiten der Filmförderung, soweit es sich nicht um Schul- und Kulturfilme handelt.
 
@@ -64,7 +64,7 @@ Verwaltung der Anteilsrechte des Bundes an den durch das Zweite Verstaatlichungs
 
 - 16. Unbeschadet Art. 65 Abs. 1 B-VG Vertretung der Republik Österreich in den in den Z 14 und 15 genannten Angelegenheiten gegenüber ausländischen Staaten und anderen Völkerrechtssubjekten einschließlich zwischenstaatlicher Organisationen mit Ausnahme der Europäischen Gemeinschaften, des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE.
 
-- 17. Angelegenheiten der österreichischen Vertretungsbehörden bei der EFTA, beim Büro der Vereinten Nationen in Genf, soweit Belange des GATT wahrzunehmen sind, wobei jedoch mit diesen Vertretungsbehörden im Wege des Bundesministeriums für auswärtige Angelegenheiten zu verkehren ist.
+- 17. Angelegenheiten der österreichischen Vertretungsbehörden bei der EFTA, beim Büro der Vereinten Nationen in Genf, soweit Belange des GATT/WTO wahrzunehmen sind, wobei jedoch mit diesen Vertretungsbehörden im Wege des Bundesministeriums für auswärtige Angelegenheiten zu verkehren ist.
 
 - 18. Verkehr auch mit anderen als den in Z 17 genannten österreichischen Vertretungsbehörden im Ausland in Angelegenheiten der Z 14 und 15 im Wege des Bundesministeriums für auswärtige Angelegenheiten.
 
@@ -90,9 +90,13 @@ Enteignung zum Zweck der Assanierung und andere Assanierungsmaßnahmen.
 
 Bautechnische Angelegenheiten des Zivilschutzes sowie der Raum- und Landesplanung.
 
-- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Forschung fallen.
+- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Forschung und Kunst fallen.
 
 Dazu gehören insbesondere auch:
+
+Angelegenheiten des Forschungsförderungsfonds für die
+
+gewerbliche Wirtschaft.
 
 Technisches Versuchswesen.
 

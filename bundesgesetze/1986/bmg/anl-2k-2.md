@@ -2,58 +2,62 @@ Anlage zu § 2
 
 -------------
 
-K. BUNDESMINISTERIUM FÜR UMWELT, JUGEND UND FAMILIE
+K. BUNDESMINISTERIUM FÜR LAND- UND FORSTWIRTSCHAFT
 
-- 1. Allgemeine Angelegenheiten des Umweltschutzes.
-
-Dazu gehören insbesondere auch:
-
-Allgemeine Umweltschutzpolitik.
-
-Koordination auf allen Gebieten des Umweltschutzes. Allgemeine Angelegenheiten des Immissionsschutzes. Allgemeine Angelegenheiten des Umweltschutzes auf dem Gebiet des Schutzes vor ionisierenden Strahlen.
-
-Angelegenheiten der Umweltanwaltschaft.
-
-Allgemeine Angelegenheiten der Umweltverträglichkeitsprüfung. Angelegenheiten des Meß-, Auswerte- und Dokumentationswesens auf dem Gebiet des Umweltschutzes.
-
-Forschung auf dem Gebiet des Umweltschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Forschung fällt.
-
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Umweltschutzverwaltung.
-
-- 2. Angelegenheiten des Natur- und Landschaftsschutzes sowie der Naturhöhlen.
-
-- 3. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung.
-
-- 4. Angelegenheiten des Familienpolitischen Beirates.
-
-- 5. Angelegenheiten der Familienberatungsförderung.
-
-- 6. Angelegenheiten des Familienlastenausgleiches.
-
-- 7. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
-
-  - a) Wohnungswesen;
-
-  - b) öffentliche Abgaben;
-
-  - c) Gesundheitspflege, Gesundheitserziehung, Gesundheitsberatung und Gesundheitsvorsorge;
-
-  - d) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschußrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
-
-  - e) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
-
-  - f) Volksbildung.
-
-- 8. (Anm.: aufgehoben durch BGBl. Nr. 45/1991)
-
-- 9. Angelegenheiten der Mutterschafts- und der Säuglingsfürsorge.
-
-- 10. Allgemeine Bevölkerungspolitik.
-
-- 11. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
-
-- 12. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
+- 1. Angelegenheiten der Agrarpolitik und des Landwirtschaftsrechts, Ernährungswesen.
 
 Dazu gehören insbesondere auch:
 
-Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
+Landwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+
+Mastkreditangelegenheiten.
+
+- 2. Angelegenheiten der Forstpolitik und des Forstrechts.
+
+Dazu gehören insbesondere auch:
+
+Forstwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+
+Wildbach- und Lawinenverbauung.
+
+- 3. Ordnung des Binnenmarktes hinsichtlich land-, ernährungs- und forstwirtschaftlicher Erzeugnisse sowie Futter-, Dünge- und Pflanzenschutzmittel mit Ausnahme der Preisregelung, Preisüberwachung und der Angelegenheiten der Preistreiberei.
+
+Dazu gehören insbesondere auch:
+
+Qualitätsklassenregelungen, Pflanzenzucht- und Saatgutwesen. Importausgleich; Absatz- und Verwertungsmaßnahmen. Zollbestätigungsverkehr.
+
+Vorratshaltung.
+
+- 4. Regelung der Ein- und Ausfuhr.
+
+  - a) von Waren, die Gegenstand der Urproduktion der heimischen Landwirtschaft sind, sowie von Fleisch und Fleischwaren, Mehl und Grieß, Milchpulver, Butter, Käse und sonstigen Erzeugnissen der Milchwirtschaft, Weinen, Futtermittelzubereitungen sowie
+
+  - b) hinsichtlich phytosanitärer Belange.
+
+- 5. Weinrecht und Weinaufsicht.
+
+- 6. Angelegenheiten der Bodenreform und der Agrarbehörden; Verkehr mit land- und forstwirtschaftlichen Grundstücken; Entschuldung der Land- und Forstwirtschaft.
+
+- 7. Angelegenheiten des Wasserrechts und der Wasserwirtschaft mit Ausnahme der wasserbautechnischen Angelegenheiten der Wasserstraßen sowie der Wasserversorgung und Kanalisation.
+
+Dazu gehören insbesondere auch:
+
+Wasserwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+
+Verwaltung des öffentlichen Wassergutes, soweit diese nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fällt.
+
+- 8. Angelegenheiten des Pflanzenschutzes.
+
+- 9. Angelegenheiten der Schulerhaltung der land- und forstwirtschaftlichen Bundesschulen sowie Dienstrechtsangelegenheiten der Lehrer an land- und forstwirtschaftlichen Schulen, soweit diese nicht dem Bundeskanzleramt obliegen.
+
+- 10. Land- und forstwirtschaftliches Börsewesen.
+
+- 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet der Land- und Forstwirtschaft selbständig Erwerbstätigen.
+
+- 12. Angelegenheiten der Bundesanstalt für Fortpflanzung und Besamung von Haustieren.
+
+- 13. Verwaltung der spezifisch land- und forstwirtschaftlich genutzten Liegenschaften des Bundes einschließlich der Angelegenheiten der Österreichischen Bundesforste, Bundesgärten, Spanischen Reitschule.
+
+- 14. Angelegenheiten der Jagd und der Fischerei.
+
+- 15. Wahrung der wasserrechtlichen und wasserwirtschaftlichen Belange bezüglich aller Grenzgewässer und der wasserbautechnischen Belange bezüglich der Grenzgewässer gegenüber dem Ausland, soweit es sich dabei nicht um die schiffbaren Flüsse Donau und March und die Thaya von der Staatsgrenze bei Bernhardsthal bis zur Mündung in die March handelt.
