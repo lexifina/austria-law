@@ -1,5 +1,5 @@
-Anlage 1
+### Anlage 1
 
-Ernennungserfordernisse und Definitivstellungserfordernisse
+## Ernennungserfordernisse und Definitivstellungserfordernisse
 
-Die Beamten haben neben den allgemeinen Ernennungserfordernissen (§ 4 Abs. 1) folgende besondere Ernennungserfordernisse und folgende Definitivstellungserfordernisse zu erfüllen:
+Die Beamten haben neben den allgemeinen Ernennungserfordernissen (§ 4 Abs. 1 und 1a) folgende besondere Ernennungserfordernisse und folgende Definitivstellungserfordernisse zu erfüllen:
