@@ -20,7 +20,7 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 
   - f) andere vergleichbare Verträge.
 
-- 2. Wechselkursverträge
+- 2. Wechselkurs- und Goldverträge
 
   - a) Währungs- und Zinsswaps mit mehreren Währungen („Cross Currency Zinsswaps'');
 
@@ -30,9 +30,19 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 
   - d) gekaufte Währungsoptionen;
 
-  - e) andere vergleichbare Verträge.
+  - e) Gold betreffende Verträge und Verträge, die jenen der lit. a bis d vergleichbar sind.
 
-- 3. Edelmetallverträge
+- 3. Verträge in Substanzwerten und sonstige wertpapierbezogene Geschäfte (soweit nicht bereits in Z 1 erfaßt)
+
+  - a) Termingeschäfte in Substanzwerten und sonstige wertpapierkursbezogene Termingeschäfte;
+
+  - b) Index-Kontrakte in Substanzwerten und sonstige wertpapierkursbezogene Index-Terminkontrakte;
+
+  - c) gekaufte Optionen auf Substanzwerte und sonstige Wertpapierindex-Optionen;
+
+  - d) andere vergleichbare Verträge hinsichtlich Substanzwerte und anderer Wertpapiere.
+
+- 4. Edelmetallverträge, ausgenommen Goldverträge gemäß Z 2 lit. e
 
   - a) Edelmetall-Termingeschäfte;
 
@@ -42,22 +52,14 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 
   - d) andere vergleichbare Edelmetallverträge.
 
-- 4. Wertpapierbezogene Geschäfte (soweit nicht bereits in Z 1 erfaßt)
+- 5. Warenverträge, ausgenommen Edelmetallverträge
 
-  - a) Aktien- und sonstige wertpapierkursbezogene Termingeschäfte;
-
-  - b) Aktien- und sonstige wertpapierkursbezogene Index-Kontrakte;
-
-  - c) Käufe von Aktien- und sonstigen Wertpapierindexoptionen;
-
-  - d) andere vergleichbare aktien- und wertpapierbezogene Verträge.
-
-- 5. Warenverträge
-
-  - a) Warentermingeschäfte;
+  - a) Waren-Termingeschäfte;
 
   - b) Waren-Terminkontrakte;
 
-  - c) Käufe von Waren-Optionen;
+  - c) gekaufte Waren-Optionen;
 
-  - d) andere vergleichbare warenbezogene Verträge.
+  - d) andere vergleichbare Warengeschäfte.
+
+- 6. Sonstige Termingeschäfte, Terminkontrakte, gekaufte Optionen und vergleichbare Geschäfte, die nicht den Z 1 bis 5 zuzuordnen sind.

@@ -186,8 +186,8 @@ Verbindlichkeiten aus Pensionsgeschäften
 
 - 3. Verbindlichkeiten aus Treuhandgeschäften
 
-- 4. Anrechenbare Eigenmittel gemäß § 23 in Verbindung mit § 29
+- 4. Anrechenbare Eigenmittel gemäß § 23
 
-- 5. Bemessungsgrundlage gemäß § 22
+- 5. Erforderliche Eigenmittel gemäß § 22 Abs. 1
 
 - 6. Auslandspassiva

@@ -22,9 +22,11 @@ KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
 
   - g) Verkäufe von Aktivposten mit Rückgriff, sofern das Kreditrisiko beim verkaufenden Kreditinstitut bleibt;
 
-  - h) echte Pensionsgeschäfte, soweit § 50 Abs. 1 und 2 noch nicht angewendet wird;
+  - h) Übernahmegarantien für Wertpapiere;
 
-  - i) nicht eingezahlter Teil von Aktien und Wertpapieren.
+  - i) nicht eingezahlter Teil von Aktien und sonstigen Wertpapieren;
+
+  - j) verkaufte Put-Optionen auf Vermögensgegenstände; übersteigt der Ausübungspreis den Marktpreis des Vermögensgegenstandes, hinsichtlich dessen die Put-Option ausgeübt werden kann, ist der Ausübungspreis anzusetzen, sonst der Marktpreis des Vermögensgegenstandes multipliziert mit dem Delta-Faktor der Option.
 
 - 2. Mittleres Kreditrisiko:
 
@@ -36,7 +38,7 @@ KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
 
   - d) Verpflichtungen zur Emission oder aus der revolvierenden Emission von Geldmarktpapieren durch Dritte, insbesondere aus „Note Issuance Facilities'' (NIFs), „Revolving Underwriting Facilities'' (RUFs) und ähnlichen Instrumenten;
 
-  - e) noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen, Verpflichtungen, Wertpapiere zu kaufen, Garantien oder Akzepte bereitzustellen), die eine Ursprungslaufzeit von mehr als einem Jahr haben und nicht fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können.
+  - e) noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen; Verpflichtungen, Garantien oder Akzepte bereitzustellen), die eine Ursprungslaufzeit von mehr als einem Jahr haben und nicht fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können.
 
 - 3. Unterdurchschnittliches Kreditrisiko:
 
@@ -46,7 +48,7 @@ KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
 
 - 4. Niedriges Kreditrisiko:
 
-  - a) Noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen, Verpflichtungen, Wertpapiere zu kaufen, Garantien oder Akzepte bereitzustellen), die eine Ursprungslaufzeit von höchstens einem Jahr haben oder fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können;
+  - a) noch nicht in Anspruch genommene Kreditzusagen (Kreditrahmen, Promessen; Verpflichtungen, Garantien oder Akzepte bereitzustellen), die eine Ursprungslaufzeit von höchstens einem Jahr haben oder fristlos und vorbehaltlos vom Kreditinstitut gekündigt werden können;
 
   - b) Wechselverbindlichkeiten in der Form von Indossamenten, bei denen die Oesterreichische Nationalbank im Übereinkommen vom 16. November 1966 mit dem ERP-Fonds in Durchführung des ERP-Fondsgesetzes sich verpflichtet hat, die ihr aus diesen Wechseln zustehenden Rechte gegen die ermächtigenden Banken nicht geltend zu machen und diese Wechsel nicht weiter zu begeben;
 
