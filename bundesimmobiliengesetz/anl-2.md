@@ -4,4 +4,4 @@
 
 ### Anlage B
 
-(Anm.: Anlage B als PDF dokumentiert
+(Anm.: Anlage B und Änderung BGBl. I Nr. 71/2003 als PDF dokumentiert)

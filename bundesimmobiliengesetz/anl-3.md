@@ -1,7 +1,7 @@
-## ANLAGE C zu Art. 1
+### ANLAGE C zu Art. 1
 
-BAUTECHNISCH BETREUTE FREMDOBJEKTE
+### BAUTECHNISCH BETREUTE FREMDOBJEKTE
 
 ### Anlage C
 
-(Anm.: Anlage nicht darstellbar)
+(Anm.: Anlage ist als PDF dokumentiert.)

@@ -32,6 +32,8 @@ B 30003 Eisenstadt 3342 610.083
 
 B 30003 Eisenstadt 3562 610.092
 
+B 30003 Eisenstadt 4196 617.005 1
+
 B 30009 Klingenbach 501 610.048
 
 B 30009 Klingenbach 628 610.063
@@ -146,6 +148,8 @@ B 32003 Bruckneudorf 370 617.050 1
 
 B 32003 Bruckneudorf 508 617.050 1
 
+B 32003 Bruckneudorf 1032 617.050
+
 B 32004 Deutsch Jahrndorf 13 610.098
 
 B 32009 Halbturn 1595 610.122
@@ -158,7 +162,9 @@ B 32012 Kittsee 1058 610.026
 
 B 32012 Kittsee 2393 610.290
 
-B 32013 Kaisersteinbruch 76 617.320
+B 32012 Kittsee 2423 610.313 2
+
+B 32013 Kaisersteinbruch 76 617.320 1
 
 B 32016 Neusiedl am See 1439 610.010
 
@@ -236,13 +242,15 @@ B 34057 Oberwart 4310 610.011
 
 B 34057 Oberwart 5745 610.228
 
+B 34058 Pinkafeld 10 617.900 1
+
 B 34058 Pinkafeld 1766 610.030
 
-B 34058 Pinkafeld 2193 610.030
+B 34058 Pinkafeld 2193 610.030 BS
 
-B 34058 Pinkafeld 2923 610.030
+B 34058 Pinkafeld 2923 610.030 BS
 
-B 34058 Pinkafeld 3261 610.030
+B 34058 Pinkafeld 3261 610.030 BS
 
 B 34062 Rechnitz 1681 610.072
 
@@ -302,7 +310,7 @@ K 72123 Hörtendorf 125 620.183
 
 K 72127 Klagenfurt 10096 620.011
 
-K 72127 Klagenfurt 30001 620.161
+K 72127 Klagenfurt 30001 620.161 WE 843/6715
 
 K 72127 Klagenfurt 30042 620.172 WE 1056/2400
 
@@ -385,6 +393,8 @@ K 73306 Mallnitz 374 620.030
 K 73308 Obervellach 83 620.128
 
 K 73308 Obervellach 619 620.216 WE 786/10000
+
+K 73419 Spittal an der Drau 294 620.405
 
 K 73419 Spittal an der Drau 708 620.044
 
@@ -499,6 +509,8 @@ K 75314 Schlatten 78 620.043
 K 75318 Velden am
 
 Wörthersee 861 620.112
+
+K 75402 Arnoldstein 249 620.290
 
 K 75402 Arnoldstein 312 620.066
 
@@ -632,7 +644,7 @@ K 76218 Remschenig 14 620.477 S
 
 K 76222 Trögern 3 620.294 S
 
-K 76222 Trögern 6 620.294 S
+K 76222 Trögern 20 620.294 S
 
 K 76339 Völkermarkt 205 620.119
 
@@ -732,7 +744,7 @@ N 04017 Leesdorf 656 630.198
 
 N 04017 Leesdorf 1410 630.074
 
-N 04017 Leesdorf 1526 630.074
+N 04017 Leesdorf 1526 630.074 BS
 
 N 04017 Leesdorf 1604 630.198
 
@@ -758,15 +770,9 @@ N 05003 Bruck an der Leitha 3537 630.050
 
 N 05009 Götzendorf 302 630.504
 
-N 05012 Mannersdorf am
-
-Leithagebirge 2323 637.401 1
-
 N 05019 Sommerein 57 637.401 1
 
-N 05019 Sommerein 297 637.265
-
-N 05019 Sommerein 405 637.401 1
+N 05019 Sommerein 405 637.401 BS
 
 N 05019 Sommerein 411 630.515
 
@@ -910,7 +916,7 @@ N 11006 Korneuburg 104 630.153
 
 N 11006 Korneuburg 210 630.120
 
-N 11006 Korneuburg 320 637.671
+N 11006 Korneuburg 320 637.671 ME 507/600
 
 N 11006 Korneuburg 1019 637.671
 
@@ -980,7 +986,7 @@ N 13024 Laa an der Thaya 4728 630.506
 
 N 13024 Laa an der Thaya 5027 630.376
 
-N 13035 Pottenhofen 751 630.500
+N 13035 Pottenhofen 751 630.500 ME 1/3
 
 N 13044 Staatz-Kautendorf 594 630.420
 
@@ -1013,8 +1019,6 @@ N 14420 Ybbs 1109 630.516
 N 15028 Mistelbach 62 630.150
 
 N 15028 Mistelbach 1218 637.816
-
-N 15028 Mistelbach 1658 637.806
 
 N 15028 Mistelbach 3523 630.095
 
@@ -1090,7 +1094,7 @@ N 16119 Mödling 3912 630.583
 
 N 16119 Mödling 3999 630.097
 
-N 16119 Mödling 4149 630.013
+N 16119 Mödling 4149 630.013 BS
 
 N 16119 Mödling 4180 630.181
 
@@ -1154,7 +1158,7 @@ N 19544 St. Pölten 5269 637.916
 
 N 19552 Pyhra 282 630.219 WE 86/844
 
-N 19580 Spratzern 731 637.997
+N 19580 Spratzern 731 637.997 1
 
 N 19580 Spratzern 1050 637.971 1
 
@@ -1188,6 +1192,14 @@ N 20147 Langenlebarn-
 
 Oberaigen 681 637.716
 
+N 20147 Langenlebarn-
+
+Oberaigen 728 637.701 1
+
+N 20148 Langenlebarn-
+
+Unteraigen 380 637.701 1
+
 N 20189 Tulln 152 630.127
 
 N 20189 Tulln 164 630.238
@@ -1213,8 +1225,6 @@ N 21059 Weikertschlag 266 630.317
 N 21108 Dobersberg 148 630.343
 
 N 21115 Fratres 143 630.552
-
-N 21135 Illmau 314 630.328
 
 N 21175 Riegers 187 630.885
 
@@ -1264,7 +1274,7 @@ N 22132 Scheibbs 362 630.405
 
 N 22132 Scheibbs 409 630.107
 
-N 22142 Weinzierl 64 630.077
+N 22142 Weinzierl 64 630.077 SF
 
 N 22143 Wieselburg 822 630.512
 
@@ -1368,8 +1378,6 @@ N 23443 Wiener Neustadt 20585 638.501 1
 
 N 23443 Wiener Neustadt 20592 630.242
 
-N 23443 Wiener Neustadt 20597 638.511 BS
-
 N 24002 Allentsteig 49 637.001 1
 
 N 24002 Allentsteig 912 637.001 1
@@ -1414,6 +1422,8 @@ O 40013 Osternberg 374 640.467
 
 O 40014 Ranshofen 1796 640.211
 
+O 40020 Ueberackern 284 640.211 S
+
 O 40117 Mattighofen 289 640.168
 
 O 40117 Mattighofen 1466 640.192
@@ -1450,8 +1460,6 @@ O 41220 Unterweissenbach 78 640.238
 
 O 42002 Bad Ischl 39 640.111
 
-O 42003 Ebensee 879 640.423
-
 O 42003 Ebensee 1913 647.114
 
 O 42005 Gosau 921 640.177
@@ -1463,6 +1471,8 @@ O 42007 Hallstatt 396 647.103
 O 42007 Hallstatt 487 647.103
 
 O 42007 Hallstatt 563 647.103
+
+O 42007 Hallstatt 573 647.103
 
 O 42009 Kaltenbach 107 640.007
 
@@ -1626,6 +1636,12 @@ O 45204 Lustenau 1372 640.085
 
 O 45204 Lustenau 1634 640.138
 
+O 45204 Lustenau 1911 647.023 SF
+
+O 45204 Lustenau 1909 647.024
+
+O 45204 Lustenau 1910 647.025
+
 O 45209 Ufer 474 647.053
 
 O 45210 Waldegg 1047 640.163
@@ -1664,6 +1680,8 @@ O 45214 Katzbach 3193 647.002 WE 995/10000
 
 O 45306 Leonding 3599 640.513
 
+O 45307 Neubau 427 647.083 1
+
 O 45307 Neubau 1837 647.079
 
 O 45310 Schönering 715 647.177
@@ -1671,6 +1689,8 @@ O 45310 Schönering 715 647.177
 O 45311 Traun 364 640.141
 
 O 45311 Traun 642 640.431
+
+O 45311 Traun 5251 640.834
 
 O 45316 Fernbach 38 640.054
 
@@ -1689,6 +1709,8 @@ O 45516 Neuhofen an der
 Krems 96 640.281
 
 O 45618 Oberottensheim 298 640.152 WE 194/1329
+
+O 46024 Obernberg am Inn 408 640.396 S
 
 O 46024 Obernberg am Inn 423 640.240
 
@@ -1748,6 +1770,10 @@ O 48138 Vormarkt Riedau 255 640.148 WE 4741/10000
 
 O 48217 Hinding 457 640.229
 
+O 48233 Sankt Florian 327 640.106 S
+
+am Inn
+
 O 48238 Schärding-Vorstadt 128 640.017
 
 O 48238 Schärding-Vorstadt 823 640.003
@@ -1791,6 +1817,8 @@ O 49233 Steyr 1925 647.134
 O 49233 Steyr 1992 640.010
 
 O 49233 Steyr 2599 647.139
+
+O 49233 Steyr 2681 647.135 BS
 
 O 50011 St. Georgen im
 
@@ -1908,7 +1936,7 @@ Pongau 363 657.139
 
 S 55124 St. Johann im
 
-Pongau 367 657.139
+Pongau 367 657.139 1
 
 S 55124 St. Johann im
 
@@ -1968,6 +1996,8 @@ S 56501 Aigen I 1118 657.005
 
 S 56501 Aigen I 1335 657.004
 
+S 56502 Anif 309 657.119 nur GSt. 820, 837/3
+
 S 56508 Elsbethen 630 657.104 BS
 
 S 56508 Elsbethen 631 657.104 BS
@@ -1982,9 +2012,9 @@ S 56508 Elsbethen 648 657.104 BS
 
 S 56513 Gnigl 54 650.209 WE 2014/27688
 
-S 56513 Gnigl 262 650.141
+S 56513 Gnigl 262 650.141 BS
 
-S 56513 Gnigl 640 650.141
+S 56513 Gnigl 640 650.141 BS
 
 S 56513 Gnigl 813 657.037 WE 1/24
 
@@ -2004,17 +2034,13 @@ S 56528 Liefering II 509 657.020
 
 S 56528 Liefering II 2651 650.068
 
-S 56531 Maxglan 1439 657.039 1
-
-S 56531 Maxglan 1648 657.039 1
-
 S 56531 Maxglan 1889 657.020
 
 S 56531 Maxglan 2235 650.058
 
 S 56532 Morzg 1438 650.214
 
-S 56532 Morzg 1519 650.088
+S 56532 Morzg 1519 650.088 BS
 
 S 56532 Morzg 1666 657.052
 
@@ -2110,7 +2136,7 @@ S 57012 Mittersill Markt 191 650.076
 
 S 57027 Uttendorf 572 650.052 WE 132/1875
 
-S 57027 Uttendorf 656 650.052
+S 57027 Uttendorf 656 650.052 WE 12/72
 
 S 57106 Farmach 134 657.127 1
 
@@ -2156,6 +2182,10 @@ S 57319 Zell am See 760 650.001
 
 S 57319 Zell am See 1199 650.171
 
+S 58017 Oberweißburg 541 657.120 neuzubildendes
+
+GSt. 1030/3
+
 S 58024 St. Michael im
 
 Lungau 857 650.031 WE 281/1050
@@ -2194,7 +2224,7 @@ St 60004 Bruck an der Mur 1209 660.185
 
 St 60004 Bruck an der Mur 1327 660.235
 
-St 60004 Bruck an der Mur 1343 660.099
+St 60004 Bruck an der Mur 1343 660.099 ME 2/12
 
 St 60005 Deuchendorf 753 660.049 WE 1064/15170
 
@@ -2490,29 +2520,9 @@ St 63128 Wetzelsdorf 2106 660.250
 
 St 63128 Wetzelsdorf 2218 667.014
 
-St 63206 Bierbaum 108 667.155
-
-St 63206 Bierbaum 148 667.155
-
-St 63206 Bierbaum 178 667.155
-
-St 63206 Bierbaum 187 667.155
-
 St 63223 Gratwein 822 660.276
 
-St 63240 Kalsdorf 775 667.155
-
 St 63243 Kirchenviertel 931 667.106
-
-St 63248 Lebern 872 667.125
-
-St 63248 Lebern 875 667.125
-
-St 63248 Lebern 876 667.125
-
-St 63248 Lebern 883 667.125
-
-St 63262 Oberpremstätten 207 667.151 1
 
 St 63262 Oberpremstätten 508 660.849
 
@@ -2524,35 +2534,17 @@ Pickelbach 591 660.418 WE 64/579
 
 St 63286 Thalerhof 43 667.155
 
-St 63286 Thalerhof 151 667.151 1
-
-St 63286 Thalerhof 170 667.155
-
-St 63286 Thalerhof 189 667.155
-
-St 63286 Thalerhof 198 667.155
-
-St 63286 Thalerhof 200 667.155
-
-St 63286 Thalerhof 221 667.155
-
-St 63286 Thalerhof 276 667.155
-
-St 63286 Thalerhof 312 667.155
-
-St 63286 Thalerhof 347 667.155
+St 63286 Thalerhof 312 667.155 nur Grst. Nr. 235/6
 
 St 63286 Thalerhof 357 667.155
 
-St 63286 Thalerhof 358 667.151 1
-
 St 63286 Thalerhof 388 667.155
-
-St 63286 Thalerhof 400 667.155
 
 St 63286 Thalerhof 436 667.155
 
 St 63303 Bärnbach 305 660.198 WE 154/1871
+
+WE 112/3742
 
 St 63332 Köflach 453 660.176
 
@@ -2595,8 +2587,6 @@ St 65001 Aichdorf 126 667.810
 St 65001 Aichdorf 139 667.810
 
 St 65001 Aichdorf 145 667.810
-
-St 65001 Aichdorf 150 667.810 AB
 
 St 65001 Aichdorf 179 667.810
 
@@ -2676,6 +2666,8 @@ St 65001 Aichdorf 358 667.810
 
 St 65001 Aichdorf 382 667.810
 
+ST 65001 Aichdorf 400 667.810
+
 St 65013 Judenburg 199 660.126
 
 St 65013 Judenburg 383 660.314
@@ -2754,11 +2746,11 @@ St 66174 Spielfeld 150 660.211
 
 St 66174 Spielfeld 213 660.233
 
-St 66181 Sulztal 1 660.375 S
+ST 66181 Sulztal 15 660.375 S
 
-St 66190 Wielitsch 33 660.371 S
+ST 66190 Wielitsch 51 660.371 S
 
-St 66190 Wielitsch 51 660.372 S
+ST 66190 Wielitsch 33 660.372 S
 
 St 66203 Diepersdorf 124 660.219
 
@@ -2786,7 +2778,11 @@ St 66318 Klöch 492 660.819
 
 St 66319 Laafeld 418 660.197
 
+ST 66329 Pölten 17 660.423 S
+
 St 66329 Pölten 97 660.423
+
+ST 66330 Pridahof 4 660.370 S
 
 St 66331 Radkersburg 354 660.224
 
@@ -2807,8 +2803,6 @@ St 66333 Sicheldorf 202 660.230
 St 66337 Unterpurkla 220 660.393
 
 St 66339 Zelting 155 660.163
-
-St 66340 Klöchberg 93 660.424 S
 
 St 66431 Wildon 201 660.191
 
@@ -2890,7 +2884,7 @@ T 80110 Sölden 677 670.438
 
 T 80110 Sölden 907 670.441
 
-T 81001 Absam 45 677.086
+T 81001 Absam 45 677.086 1
 
 T 81001 Absam 305 677.089 1
 
@@ -2903,16 +2897,6 @@ T 81007 Hall 416 670.204
 T 81007 Hall 1214 670.007
 
 T 81007 Hall 1699 677.501 1
-
-T 81019 Wattenberg 66 677.801 1
-
-T 81019 Wattenberg 79 677.801 1
-
-T 81019 Wattenberg 93 677.801
-
-T 81019 Wattenberg 236 677.801
-
-T 81019 Wattenberg 237 677.801 1
 
 T 81102 Amras 254 670.253 S
 
@@ -2941,6 +2925,8 @@ T 81111 Hötting 2667 670.225
 T 81111 Hötting 3616 670.032
 
 T 81111 Hötting 3984 670.088
+
+T 81111 Hötting 4038 677.060
 
 T 81111 Hötting 4526 670.041 BS
 
@@ -2982,8 +2968,6 @@ T 81113 Innsbruck 1562 670.181 WE 674/45035
 
 T 81113 Innsbruck 1571 670.033 WE 372/6582
 
-T 81123 Neustift 381 670.432 S
-
 T 81123 Neustift 507 670.226
 
 T 81124 Patsch 123 670.233
@@ -2999,6 +2983,10 @@ T 81125 Pradl 1073 670.083
 T 81125 Pradl 1121 677.027 1
 
 T 81127 Scharnitz 50 670.063
+
+T 81127 Scharnitz 280 677.360
+
+T 81128 Schönberg 290 677.925
 
 T 81131 Seefeld 863 670.173 WE 2520/7220
 
@@ -3064,8 +3052,6 @@ T 82003 Hopfgarten Markt 26 670.119
 
 T 82104 Hochfilzen 205 677.094
 
-T 82104 Hochfilzen 314 677.093 1
-
 T 82106 Kirchdorf 604 670.398 WE 109/460
 
 T 82107 Kitzbühel Land 351 670.391 WE 230/645
@@ -3104,11 +3090,17 @@ T 83008 Kufstein 807 670.019
 
 T 83008 Kufstein 840 670.229
 
+T 83011 Niederndorf 90 670.442
+
 T 83011 Niederndorf 159 670.182
 
 T 83011 Niederndorf 172 670.131
 
 T 83012 Niederndorferberg 31 670.450
+
+T 83012 Niederndorferberg 90034 670.405 S
+
+T 83018 Thiersee 130 670.416 S
 
 T 83018 Thiersee 308 670.291 WE 84/582
 
@@ -3126,8 +3118,6 @@ T 83115 Rattenberg 64 670.154
 
 T 83121 Voldöpp 749 670.215
 
-T 84001 Fließ 94 670.413 S
-
 T 84003 Galtür 85 670.412 S
 
 T 84003 Galtür 166 670.384
@@ -3136,11 +3126,9 @@ T 84005 Ischgl 32 670.150
 
 T 84005 Ischgl 164 670.150 S
 
-T 84005 Ischgl 169 670.150 S
+T 84005 Ischgl 164 670.419 S
 
 T 84005 Ischgl 169 670.446 S
-
-T 84005 Ischgl 384 670.430 S
 
 T 84006 Kappl 756 670.056
 
@@ -3166,6 +3154,8 @@ T 84108 Nauders I 703 670.130
 
 T 84108 Nauders I 709 670.145
 
+T 84108 Nauders I 889 670.439
+
 T 84110 Pfunds 186 670.421 S
 
 T 84110 Pfunds 186 670.422 S
@@ -3181,6 +3171,8 @@ T 84112 Ried 380 670.115 WE 280/770
 T 84114 Spiss 242 670.443 S
 
 T 84114 Spiss 280 670.259
+
+T 84114 Spiss 315 670.413 S
 
 T 85020 Lienz 175 670.189
 
@@ -3226,6 +3218,8 @@ T 86021 Lechaschau 629 670.048
 
 T 86031 Reutte 197 670.165
 
+T 86031 Reutte 256 670.429 S
+
 T 86031 Reutte 301 670.431 S
 
 T 86031 Reutte 622 670.149
@@ -3239,8 +3233,6 @@ T 86031 Reutte 1635 670.165
 T 86038 Vils 155 670.137 WE 232/461
 
 T 87001 Achental 2 670.400
-
-T 87001 Achental 65 670.408 S
 
 T 87001 Achental 165 670.399 2
 
@@ -3257,6 +3249,8 @@ T 87009 Straß 92 670.067
 T 87104 Finkenberg 218 670.425 S
 
 T 87113 Mayrhofen 33 670.406 S
+
+T 87113 Mayrhofen 77 670.409 S
 
 T 87113 Mayrhofen 100 670.447 S
 
@@ -3290,6 +3284,10 @@ V 90013 Nenzing 1789 680.059
 
 V 90102 Gaschurn 335 680.178 S
 
+V 90102 Gaschurn 335 680.239 S
+
+V 90102 Gaschurn 335 680.240 S
+
 V 90102 Gaschurn 381 680.174 S
 
 V 90102 Gaschurn 837 680.060
@@ -3297,6 +3295,8 @@ V 90102 Gaschurn 837 680.060
 V 90104 Schruns 1311 680.114 WE 2130/13240
 
 V 90107 St. Gallenkirch 773 680.184 S
+
+V 90107 St. Gallenkirch 773 680.241 S
 
 V 90107 St. Gallenkirch 790 680.187 S
 
@@ -3314,7 +3314,7 @@ V 90109 Vandans 320 680.190 S
 
 V 90109 Vandans 346 680.188 S
 
-V 91003 Bezau 34 680.055
+V 91003 Bezau 34 680.055 WE 1702/2910
 
 V 91007 Egg 2259 680.002
 
@@ -3323,6 +3323,8 @@ V 91008 Hittisau 568 680.119
 V 91012 Mittelberg 1012 680.038
 
 V 91016 Schoppernau 51 680.056
+
+V 91021 Warth 70 680.061 WE
 
 V 91021 Warth 86 680.164
 
@@ -3404,8 +3406,6 @@ V 92005 Lustenau 360 680.198
 
 V 92005 Lustenau 1333 680.091
 
-V 92005 Lustenau 2282 687.500
-
 V 92005 Lustenau 2975 680.024
 
 V 92005 Lustenau 3350 680.197
@@ -3445,8 +3445,6 @@ V 92106 Frastanz I 823 680.177 S
 V 92107 Frastanz II, III 199 680.165
 
 V 92110 Götzis 3668 680.097
-
-V 92112 Koblach 205 680.162
 
 V 92112 Koblach 205 680.159
 
@@ -3592,15 +3590,13 @@ W 01006 Landstraße 621 690.431
 
 W 01006 Landstraße 719 690.718
 
-W 01006 Landstraße 932 697.260 S
-
 W 01006 Landstraße 982 690.491
 
 W 01006 Landstraße 983 690.437
 
-W 01006 Landstraße 1196 690.781 WE 73/1925
+W 01006 Landstraße 1196 690.781 WE 71/1925
 
-W 01006 Landstraße 1246 690.961
+W 01006 Landstraße 1246 690.961 4
 
 W 01006 Landstraße 1364 697.290
 
@@ -3643,6 +3639,8 @@ W 01006 Landstraße 2860 690.224
 W 01006 Landstraße 3032 690.042 6
 
 W 01006 Landstraße 3063 690.042 6
+
+W 01006 Landstraße 3404 697.260 S
 
 W 01006 Landstraße 3962 690.877
 
@@ -3700,7 +3698,7 @@ W 01011 Wieden 151 690.806 WE 108/3142
 
 W 01011 Wieden 226 690.320
 
-W 01011 Wieden 663 690.612
+W 01011 Wieden 663 690.612 BS
 
 W 01011 Wieden 793 690.023
 
@@ -3730,13 +3728,17 @@ W 01103 Kaiserebersdorf 611 690.727
 
 W 01103 Kaiserebersdorf 860 698.150
 
+W 01103 Kaiserebersdorf 862 690.167 S
+
 W 01103 Kaiserebersdorf 894 698.150
+
+W 01103 Kaiserebersdorf 1677 690.167 S
 
 W 01103 Kaiserebersdorf 1780 698.150
 
-W 01103 Kaiserebersdorf 2594 698.155
+W 01103 Kaiserebersdorf 2594 698.155 BS
 
-W 01103 Kaiserebersdorf 2595 698.156
+W 01103 Kaiserebersdorf 2595 698.156 BS
 
 W 01107 Simmering 2754 690.451
 
@@ -3753,6 +3755,8 @@ W 01202 Breitensee 1098 690.405
 W 01202 Breitensee 1117 698.145 BS
 
 W 01204 Hadersdorf 218 690.209
+
+W 01204 Hadersdorf 3073 690.272 S
 
 W 01205 Hietzing 114 690.309
 
@@ -3784,7 +3788,11 @@ W 01209 Ober St. Veit 983 690.666
 
 W 01209 Ober St. Veit 984 690.666
 
+W 01210 Penzing 586 690.977 9 - AB
+
 W 01210 Penzing 872 690.782 WE 72/21573
+
+W 01210 Penzing 1984 690.977 9 - AB
 
 W 01212 Schönbrunn 8 698.360 1
 
@@ -3817,6 +3825,8 @@ W 01304 Hetzendorf 1 690.016
 W 01304 Hetzendorf 80 690.628 WE 94/1520
 
 W 01305 Meidling 1070 698.250 1
+
+W 01306 Rudolfsheim 1601 690.977 9 - AB
 
 W 01307 Sechshaus 43 690.199
 
@@ -3972,8 +3982,6 @@ W 01660 Kagran 1451 690.131 5
 
 W 01660 Kagran 2651 690.131 5
 
-W 01660 Kagran 2754 690.647
-
 W 01660 Kagran 2781 690.647
 
 W 01660 Kagran 3434 690.051 ME 75/100
@@ -4092,7 +4100,7 @@ W 11029 Langenzersdorf 908 690.606
 
 Anmerkung
 
-1 soweit nicht militärisch genutzt
+1 soweit nicht militärisch genutzt (0% bis 100%)
 
 2 soweit nicht Verkehrsfläche oder sonstiger Bestandteil der Bundesstraße
 
@@ -4112,6 +4120,8 @@ Anmerkung
 
 Althanstraße I (Objektadressen Althanstraße 14, Augasse 2-6)
 
+9 soweit vom Fruchtgenussrecht der BIG erfasst
+
 AB RÖ ist außerbücherliche Eigentümerin
 
 BB be. Baurechtseinlage (RÖ-Eigentum am Gebäude)
@@ -4126,4 +4136,4 @@ S be. Superädifikat
 
 SF Superädifikat eines Dritten auf be. Liegenschaft
 
-WE Wohnungseigentum, Anteile angeführt
+WE Wohnungseigentum
