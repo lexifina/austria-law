@@ -14,6 +14,26 @@ Ernennungserfordernisse
 
 (4) Religionslehrer haben die kirchlich (religionsgesellschaftlich) erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen (religionsgesellschaftlichen) Vorschriften nachzuweisen. Eine Nachsicht von diesem Erfordernis ist ausgeschlossen.
 
+(5) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs. 6 bis 9.
+
+(6) Personen mit einem Diplom, das zum unmittelbaren Zugang zu einem Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, erfüllen die entsprechenden besonderen Ernennungserfordernisse für eine Verwendung, die diesem Beruf im wesentlichen entspricht, wenn
+
+- 1. diese Entsprechung gemäß Abs. 8 festgestellt worden ist und
+
+  - 2. a) eine Anerkennung gemäß Abs. 8 ohne Festlegung, zusätzlicher Erfordernisse ausgesprochen worden ist oder
+
+  - b) die in der Anerkennung gemäß Abs. 8 festgelegten zusätzlichen Erfordernisse erbracht worden sind.
+
+(7) Diplome nach Abs. 6 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 1 Buchstabe a der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG, ABl. Nr. L 19/1989, 16).
+
+(8) Die landesgesetzlich hiezu berufene Behörde hat auf Antrag eines inländischen Bewerbers oder auf Antrag eines anderen Bewerbers gemäß Abs. 5 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
+
+- 1. ob ein im Abs. 6 genannter Beruf im öffentlichen Dienst des Herkunftslandes der angestrebten Verwendung im wesentlichen entspricht und
+
+- 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung zusätzliche Erfordernisse nach Art. 4 der im Abs. 7 genannten Richtlinie festzulegen.
+
+(9) Auf das Verfahren gemäß Abs. 8 ist das AVG anzuwenden. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Betreffenden zu erlassen.
+
 ## Artikel II
 
 - 1. VERWENDUNGSGRUPPE L 1
