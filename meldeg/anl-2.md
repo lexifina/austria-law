@@ -1,5 +1,3 @@
-Anlage B
+### Anlage B
 
---------
-
-(Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage wird nicht dargestellt, es wird auf die gedruckte Form des BGBl. Nr. 9/1992 verwiesen.)
