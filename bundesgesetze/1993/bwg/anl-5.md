@@ -186,8 +186,12 @@ Verbindlichkeiten aus Pensionsgeschäften
 
 - 3. Verbindlichkeiten aus Treuhandgeschäften
 
-- 4. Anrechenbare Eigenmittel gemäß § 23
+- 4. Anrechenbare Eigenmittel gemäß § 23 Abs. 14 darunter:
 
-- 5. Erforderliche Eigenmittel gemäß § 22 Abs. 1
+Eigenmittel gemäß § 23 Abs. 14 Z 7
+
+- 5. Erforderliche Eigenmittel gemäß § 22 Abs. 1 darunter:
+
+erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4
 
 - 6. Auslandspassiva
