@@ -754,6 +754,10 @@ und 1444/2 )
 
 2219 nur Gst. 1442/2 )
 
+72117 GURLITSCH I 134
+
+457
+
 72127 Klagenfurt
 
 6. Bezirk 75
@@ -781,6 +785,8 @@ Krems 796
 92105 Feldkirch 575
 
 90002 Bludenz 1885
+
+Ausland: New York: 11 East 52nd Street, N.Y. 10022
 
 ---------------------------------------------------------------------
 
