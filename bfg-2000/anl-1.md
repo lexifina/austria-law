@@ -1,3 +1,7 @@
-Anlage I BUNDESVORANSCHLAG 2000
+## BUNDESVORANSCHLAG 2000
 
-(Anm.: Anlage nicht darstellbar!)
+(Anm.: Bundesvoranschlag 2000 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
+
+BGBl. I Nr. 38/2000
+
+BGBl. I Nr. 123/2004)
