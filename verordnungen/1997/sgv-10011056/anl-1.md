@@ -100,7 +100,7 @@ Fentanyl 0,5
 
 Furethidin 3,0
 
-Heroin, Diacetylmorphin 5,0
+Heroin, Diacetylmorphin 3,0
 
 Hydrocodon 20,0
 
@@ -333,6 +333,8 @@ Methcathinon 4,0
 4-Methylaminorex 10,0
 
 MMDA 30,0
+
+4-MTA 10,0
 
 Parahexyl 20,0
 
