@@ -120,6 +120,10 @@ Wannenöfen, Hafenöfen, Tageswannen, kontinuierlich betriebene Gesteinsschmelz�
 
 Bedienung der Gasgeneratoren und Heizungseinrichtungen, Aufbereiten, Befördern und Einlegen des Gemenges und der Scherben, Führung des Schmelzprozesses und Warmhalten der Öfen, Qualitätskontrolle, die im kontinuierlichen Anschluß erforderliche Verpackung und der Abtransport ins Lager.
 
+- 13. Doppelwände und Elementdecken aus Beton im durchgehend vernetzten CAD/CIM-Verfahren auf Basis individuellen Plottens, Bewehrens und Betonierens
+
+Magazinieren und Reinigen auf der Palettenstation; Transport und Reinigung der Paletten und Schalungen; Aufplotten der Bauteilkonturlinien und Einbauteilpositionen im Maßstab 1:1; Absetzen von Schalungen und Abstellern aus Stahl, Holz, Kunststoff; Befestigen der Schalung; Herstellen von Sonderschalungsteilen; Schneiden, Biegen und Schweißen der Bewehrung; plangemäßes Einbringen der Bewehrung; Absetzen von Einbauteilen und der Bewehrung; Einbringen und Verdichten des Betons; Einstapeln in die Härtekammer; Beaufsichtigung und Regelung des Härteprozesses; Entschalen und anschließendes Einstapeln der Fertigteile auf den Lagerplatz.
+
 III. Hüttenwerke und Metallverarbeitung
 
 - 1. Eisenhüttenwerke
