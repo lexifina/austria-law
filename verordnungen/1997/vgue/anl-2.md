@@ -168,7 +168,7 @@ ALA-U: 10 mg/l (Davis; Männer, Frauen 45 a)
 
 3.3. Nichteignung:
 
-Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für EPP, Blutblei und ALA-U):
+Bei Überschreitung folgender Grenzwerte (Expositionskarenz bis zur Normalisierung der Werte für Blutblei und ALA-U):
 
 3.3.1. Blut:
 
@@ -634,7 +634,7 @@ Die Harnuntersuchung ist am Ende der Arbeitswoche und kurz vor Ende der Arbeitss
 
 - - Spezifisches Gewicht
 
-- - Bis 30. Juni 1997 entweder Phenol oder t,t-Muconsäure, ab 1. Juli 1997: t,t-Muconsäure
+- - t,t-Muconsäure
 
 Für die t,t-Muconsäurebestimmung ist nur eine Harnprobe geeignet, deren spezifisches Gewicht 1010 ml/mg beträgt.
 
@@ -722,7 +722,7 @@ Die Blutuntersuchung ist bei der Erstuntersuchung und einmal jährlich durchzuf�
 
 2.3. Harn:
 
-Diese Untersuchungen sind spätestens ab 1. 7. 1997 durchzuführen. Die Harnuntersuchung ist kurz vor Ende der Arbeitsschicht durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
+Die Harnuntersuchung ist kurz vor Ende der Arbeitsschicht durchzuführen (der Zeitpunkt der Untersuchung ist anzugeben).
 
 - - Spezifisches Gewicht
 
@@ -888,7 +888,9 @@ Monozyten: 2-8%
 
 Lymphozyten: 20-40%
 
-Leberfunktionsprüfung: SGOT 30 U/I + SGPT 30 U/I + Gamma-GT 50 U/I
+Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I +
+
+Gamma-GT 100 U/I
 
 3.2. Eignung mit vorzeitiger Folgeuntersuchung:
 
@@ -1024,7 +1026,9 @@ Als noch zulässige Grenzwerte sind anzusehen:
 
 3.1.1. Blut:
 
-Leberfunktionsprüfung: SGOT 30 U/I + SGPT 30 U/I + Gamma-GT 50 U/I
+Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I +
+
+Gamma-GT 100 U/I
 
 3.2. Eignung mit vorzeitiger Folgeuntersuchung:
 
@@ -1124,9 +1128,7 @@ Das Erreichen der Leistungsgrenzwerte darf nicht dazu führen, daß routinemäß
 
 - - Kreatinin
 
-- - spätestens ab 1. Juli 1997: 2-Thioxothiazolidin-4-carbonsäure
-
-(TTCA)
+- - 2-Thioxothiazolidin-4-carbonsäure (TTCA)
 
 Für die TTCA-Bestimmung ist nur eine Harnprobe geeignet, deren Kreatininkonzentration 0,5 g/l ml/mg beträgt.
 
@@ -1226,7 +1228,7 @@ es können auch Röntgenbilder, die diesen Anforderungen entsprechen und nicht �
 
 Eine Nichteignung aus diesem Grund sollte jedoch erst nach kurzfristiger Kontrolle dieser Werte ausgesprochen werden. Auch ist auf Veränderungen der Lungenfunktionswerte gegenüber Werten vorangegangener Untersuchungen zu achten.
 
-3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
+3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist. Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme erforderlich.
 
 3.2. Nichteignung:
 
@@ -1242,7 +1244,7 @@ Schweißrauch oder Aluminiumstaub ausgesetzt sind
 
 - 2. Bei Eignung mit vorzeitiger Folgeuntersuchung verkürzt sich der Zeitabstand zur Folgeuntersuchung auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
 
-Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch
+## Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch
 
 Rohbaumwoll- oder Flachsstaub ausgesetzt sind
 
@@ -1284,7 +1286,7 @@ Bei den Untersuchungen ist Großformat mit Hartstrahltechnik erforderlich; es k�
 
 3.1.1. Eine Verkürzung des Untersuchungsintervalles ist bei Arbeitnehmer/innen, welche in der Anamnese über Beklemmungen und Kurzatmigkeit klagen, vorwiegend am ersten Tag einer Arbeitsunterbrechung (entspricht Stadium 1 der Klassifikation nach Schilling) oder regelmäßig an allen Arbeitstagen (entspricht Stadium 2 der Klassifikation nach Schilling) oder eine 1-Sekunden-Kapazität von weniger als 80% des Sollwertes aufweisen, angezeigt.
 
-3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
+3.1.2. Der Zeitabstand zur Folgeuntersuchung verkürzt sich auf sechs Monate, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist. Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme erforderlich.
 
 3.2. Nichteignung:
 
@@ -1402,7 +1404,9 @@ Als noch zulässige Grenzwerte sind anzusehen:
 
 3.1.1. Blut:
 
-Leberfunktionsprüfung: SGOT 30 U/I + GPT 30 U/I + Gamma-GT 50 U/I
+Leberfunktionsprüfung: SGOT (AST) 60 U/I + SGPT (ALT) 60 U/I +
+
+Gamma-GT 100 U/I
 
 3.2. Eignung mit vorzeitiger Folgeuntersuchung:
 
@@ -1836,7 +1840,7 @@ Es ist besonders zu achten auf Hautekzeme.
 
 2.5. Bei unklaren Fällen wird eventuell zusätzlich eine Röntgenaufnahme des Thorax im Großformat (bzw. Berücksichtigung eines Röntgenbefundes nicht älter als ein Jahr) und eine Elektrophorese empfohlen.
 
-„Teil IV
+Teil IV
 
 ## TABELLE 1
 
@@ -1960,7 +1964,7 @@ H = Größe (m), A = Alter (J)
 
 r tief 2 = Bestimmheitsgrad, s tief e = Standardabweichung der
 
-Regression”
+Regression
 
 Standardisierter Fragebogen
 
