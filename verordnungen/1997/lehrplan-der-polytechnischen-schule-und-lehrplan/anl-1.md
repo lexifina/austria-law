@@ -212,13 +212,13 @@ Aus pädagogischen oder organisatorischen Gründen kann ein Pflichtgegenstand ge
 
 Ferner sind durch schulautonome Lehrplanbestimmungen Differenzierungsmaßnahmen und erforderlichenfalls ein besonderes Förderprogramm festzulegen. Erfolgt schulautonom keine derartige Festlegung, so sind die erforderlichen Lehrplanbestimmungen durch den Landesschulrat zu treffen.
 
-Weiters können durch schulautonome Lehrplanbestimmungen eine verbindliche Übung, zusätzliche Freigegenstände und unverbindliche Übungen, Abweichungen vom Förderunterrichtsangebot, ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen sowie eine nähere Bezeichnung der unverbindlichen Übung „Interessen- und Begabungsförderung, Sport“ festgelegt werden.
+Weiters können durch schulautonome Lehrplanbestimmungen eine verbindliche Übung, zusätzliche Freigegenstände und unverbindliche Übungen, Abweichungen vom Förderunterrichtsangebot, ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen sowie eine nähere Bezeichnung der unverbindlichen Übung „Interessen- und Begabungsförderung, Sport” festgelegt werden.
 
 Soweit in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Unterrichtsgegenstandsbezeichnung sowie das Stundenausmaß, Bildungs- und Lehraufgaben, Lehrstoff sowie Didaktische Grundsätze zu enthalten.
 
 Im Wege schulautonomer Bestimmungen können einzelne Unterrichtsgegenstände auch in Kursform über einen Teil des Schuljahres geführt werden. Stundenplanmäßige Blockungen der Wochenstunden sind in allen Unterrichtsgegenständen aus pädagogischen oder organisatorischen Gründen zulässig.
 
-Freigegenstände und unverbindliche Übungen können in verschiedenen organisatorischen Formen (zB Kurse, Projekte, klassenübergreifend) geführt werden. Die unverbindliche Übung „Interessen- und Begabungsförderung, Sport“ kann im Rahmen eines Gesamtstundenausmaßes von bis zu 80 Unterrichtsstunden auch kursmäßig über einen Teil des Schuljahres geführt werden. Diese unverbindliche Übung kann auch integriert in andere Unterrichtsgegenstände geführt werden.
+Freigegenstände und unverbindliche Übungen können in verschiedenen organisatorischen Formen (zB Kurse, Projekte, klassenübergreifend) geführt werden. Die unverbindliche Übung „Interessen- und Begabungsförderung, Sport” kann im Rahmen eines Gesamtstundenausmaßes von bis zu 80 Unterrichtsstunden auch kursmäßig über einen Teil des Schuljahres geführt werden. Diese unverbindliche Übung kann auch integriert in andere Unterrichtsgegenstände geführt werden.
 
 Verminderung der Gesamtwochenstundenanzahl
 
@@ -654,7 +654,7 @@ Das Leben christlich gestalten - Leben aus dem Heiligen Geist
 
 - - Beispiele und Lebensmodelle aus dem Alltag
 
-  - - Das Wirken des Hl. Geistes in „geisterfüllten“ Menschen
+  - - Das Wirken des Hl. Geistes in „geisterfüllten” Menschen
 
 - - Ehrfurcht vor der Würde und dem Wert des Menschen: Schutz des Lebens, Sterbebegleitung, Gentechnologie,...
 
@@ -718,7 +718,7 @@ Der evangelische Religionsunterricht an den Polytechnischen Schulen soll den jun
 
 Folgende Themenkreise können je nach Umständen in Auswahl behandelt werden:
 
-Leitthema: „Seid aber Täter des Wortes und nicht Hörer allein“ (Jak. 1,22).
+Leitthema: „Seid aber Täter des Wortes und nicht Hörer allein” (Jak. 1,22).
 
 I. Wir leben in unserem Glauben
 
@@ -1008,17 +1008,17 @@ Die Verbesserung der Rechtschreibung soll sich an den individuellen Vorkenntniss
 
 Bei der Leistungsbeurteilung sind alle Lernbereiche gleichermaßen zu berücksichtigen.
 
-Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“
+Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache”
 
-Anlage B der Verordnung BGBl. Nr. 134/1963 in der jeweils geltenden Fassung (Lehrplan der Hauptschule) findet unter besonderer Berücksichtigung der vorausgegangenen schulischen Lernerfahrungen sowie unter Einbeziehung einer für die künftige berufliche Tätigkeit erforderlichen grundlegenden fachsprachlichen Schwerpunktsetzung Anwendung.
+Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung (Lehrplan der Hauptschule) findet unter besonderer Berücksichtigung der vorausgegangenen schulischen Lernerfahrungen sowie unter Einbeziehung einer für die künftige berufliche Tätigkeit erforderlichen grundlegenden fachsprachlichen Schwerpunktsetzung Anwendung.
 
-Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ ist in Verbindung mit dem Lehrplan für den Unterrichtsgegenstand „Deutsch“ an der Polytechnischen Schule als Grundlage für das Lehren und Lernen von Deutsch als Zweitsprache im Rahmen des interkulturellen Lernens auf der Zielebene („Bildungs- und Lehraufgabe“), auf der Stoffebene und auf der methodisch-medialen Ebene („Didaktische Grundsätze“) zu verstehen.
+Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache” ist in Verbindung mit dem Lehrplan für den Unterrichtsgegenstand „Deutsch” an der Polytechnischen Schule als Grundlage für das Lehren und Lernen von Deutsch als Zweitsprache im Rahmen des interkulturellen Lernens auf der Zielebene („Bildungs- und Lehraufgabe”), auf der Stoffebene und auf der methodisch-medialen Ebene („Didaktische Grundsätze”) zu verstehen.
 
-Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ ist im wesentlichen als Differenzierungshilfe für einen Unterricht zu verstehen, der sich immer auch an den Lernzielen und Vermittlungsformen des allgemeinen Lehrplans für Deutsch an der Polytechnischen Schule orientiert.
+Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache” ist im wesentlichen als Differenzierungshilfe für einen Unterricht zu verstehen, der sich immer auch an den Lernzielen und Vermittlungsformen des allgemeinen Lehrplans für Deutsch an der Polytechnischen Schule orientiert.
 
 Eine Berücksichtigung der zum Teil sehr unterschiedlichen Vorkenntnisse der Schüler in der Zweitsprache Deutsch soll auf der Ebene der jeweiligen Unterrichtsplanung unter Berücksichtigung des jeweiligen lernorganisatorischen Modells, das an der Schule verwirklicht wird, erfolgen.
 
-Dies ist schon allein deshalb erforderlich, weil Schüler mit nichtdeutscher Muttersprache in vielen Fällen in einem mehr oder weniger großen Ausmaß am Unterricht des Pflichtgegenstandes „Deutsch“ teilnehmen bzw. in diesen immer wieder integriert werden. Die unterrichtspraktische Verklammerung zwischen einzelnen Teilbereichen des Lehrplanes für Deutsch mit jenen des Lehrplan-Zusatzes wird mit zunehmender Lernzeit wachsen und schließlich fließend ineinander übergehen.
+Dies ist schon allein deshalb erforderlich, weil Schüler mit nichtdeutscher Muttersprache in vielen Fällen in einem mehr oder weniger großen Ausmaß am Unterricht des Pflichtgegenstandes „Deutsch” teilnehmen bzw. in diesen immer wieder integriert werden. Die unterrichtspraktische Verklammerung zwischen einzelnen Teilbereichen des Lehrplanes für Deutsch mit jenen des Lehrplan-Zusatzes wird mit zunehmender Lernzeit wachsen und schließlich fließend ineinander übergehen.
 
 LEBENDE FREMDSPRACHE (Englisch)
 
@@ -1132,7 +1132,7 @@ Didaktische Grundsätze:
 
 Interessens- und Leistungsdifferenzierung soll nicht nur auf Schwierigkeitsgrad, Auswahl und Menge der Lehrstoffinhalte bezogen werden, sondern vor allem durch Art der Bearbeitung der im Lehrstoff angeführten Themen auf unterschiedlichem Niveau erfolgen. Je nach Leistungsfähigkeit der Schüler soll schrittweise eine höhere Abstraktionsebene angestrebt werden. Bei der Auswahl aus den anwendungsorientierten Aufgabenstellungen ist von den Interessen und dem Leistungsvermögen der Schüler auszugehen.
 
-Im Lernbereich Wirtschaftsrechnen sollen - vom persönlichen Erleben und vom Privathaushalt ausgehend - wirtschaftliche Zusammenhänge rechnerisch erfaßt werden. Grundlegende Buchführungstechniken (Ein- und Ausgabenrechnung) nach den sogenannten „Grundsätzen ordnungsgemäßer Buchführung“ sind in dem Ausmaß zu vermitteln, wie es für den privaten Gebrauch, das Verständnis der Kostenrechnung und für die Vermittlung betriebswirtschaftlichen Grundwissens notwendig ist. Um auf diesen Kenntnissen in anderen Unterrichtsgegenständen aufbauen zu können, sollte dieser Unterrichtsabschnitt zu Beginn des Schuljahres eingeplant werden.
+Im Lernbereich Wirtschaftsrechnen sollen - vom persönlichen Erleben und vom Privathaushalt ausgehend - wirtschaftliche Zusammenhänge rechnerisch erfaßt werden. Grundlegende Buchführungstechniken (Ein- und Ausgabenrechnung) nach den sogenannten „Grundsätzen ordnungsgemäßer Buchführung” sind in dem Ausmaß zu vermitteln, wie es für den privaten Gebrauch, das Verständnis der Kostenrechnung und für die Vermittlung betriebswirtschaftlichen Grundwissens notwendig ist. Um auf diesen Kenntnissen in anderen Unterrichtsgegenständen aufbauen zu können, sollte dieser Unterrichtsabschnitt zu Beginn des Schuljahres eingeplant werden.
 
 Einige umfassende Aufgabenstellungen (Sachrechnen) aus dem Interessensbereich (Fachbereich) des Schülers sollen projektartig und nach Möglichkeit fächerübergreifend selbständig bearbeitet werden, wobei auch Freude an kreativen Lösungsmöglichkeiten erlebt werden soll.
 
@@ -1346,13 +1346,13 @@ Gefahren und Wirkungen des elektrischen Stromes, Fehlerarten,
 
 Arbeitssicherheit, Schutzmaßnahmen.
 
-Das Ohm'sche Gesetz, Zusammenhänge im einfachen Stromkreis (Zeichnen von Schaltplänen, Aufbau von Schaltungen, Handhabung von Meßgeräten, Verfassen von Versuchsberichten).
+Das Ohm`sche Gesetz, Zusammenhänge im einfachen Stromkreis (Zeichnen von Schaltplänen, Aufbau von Schaltungen, Handhabung von Meßgeräten, Verfassen von Versuchsberichten).
 
 Widerstandsbestimmungen, Leitwert.
 
-Reihen- und Parallelschaltung von ohm'schen Widerständen, gemischte Widerstandsschaltungen. Kirchhoff'sche Gesetze.
+Reihen- und Parallelschaltung von ohm`schen Widerständen, gemischte Widerstandsschaltungen. Kirchhoff`sche Gesetze.
 
-Bauarten von Widerständen. Elektrische Arbeit und Leistung bei rein ohm'schen Verbrauchern und Wirkwiderständen.
+Bauarten von Widerständen. Elektrische Arbeit und Leistung bei rein ohm`schen Verbrauchern und Wirkwiderständen.
 
 Elektrochemie: Elektrolyse, Galvanische Primär- und Sekundärelemente.
 
@@ -1414,7 +1414,7 @@ Erweiterungsbereich:
 
 Physik: Kinematik (Zusammengesetzte Bewegung). Dynamik
 
-(Newton'sche Axiome, Impuls). Energiesatz.
+(Newton`sche Axiome, Impuls). Energiesatz.
 
 Chemie: Stöchiometrische Gesetze und einfache Berechnungen. Energieverhältnisse chemischer Reaktionen. Redoxreaktionen. Inerte Gase.
 
@@ -2224,7 +2224,7 @@ Projektartige Gestaltung einer Feier. Multimediales Gestalten.
 
 Didaktische Grundsätze:
 
-Die Auswahl der im Abschnitt „Lehrstoff“ angeführten Inhalte soll ausgehend von den Interessen und Begabungen der Schüler unter dem Aspekt der Förderung individueller Kreativität und persönlicher Ausdrucksfähigkeit, aber auch unter dem Aspekt des wirtschaftlichen Denkens und des Umweltbewußtseins erfolgen.
+Die Auswahl der im Abschnitt „Lehrstoff” angeführten Inhalte soll ausgehend von den Interessen und Begabungen der Schüler unter dem Aspekt der Förderung individueller Kreativität und persönlicher Ausdrucksfähigkeit, aber auch unter dem Aspekt des wirtschaftlichen Denkens und des Umweltbewußtseins erfolgen.
 
 Die Vielfalt von Unterrichts- und Sozialformen sowie der Einsatz von Medien oder auch Exkursionen und der Besuch von Fachausstellungen soll Kreativität anregen.
 
@@ -2414,7 +2414,7 @@ Gesundheitseinrichtungen.
 
 MUTTERSPRACHLICHER UNTERRICHT
 
-Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans „Muttersprachlicher Unterricht“ der Hauptschule (Anlage B der Verordnung BGBl. Nr. 134/1963 in der jeweils geltenden Fassung) sind sinngemäß anzuwenden.
+Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans „Muttersprachlicher Unterricht” der Hauptschule (Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung) sind sinngemäß anzuwenden.
 
 D. UNVERBINDLICHE ÜBUNGEN
 
@@ -2452,7 +2452,7 @@ Natur - Technik - neue Technologien:
 
 In Auseinandersetzung mit Gesetzmäßigkeiten und Gestaltungsmöglichkeiten in Natur, Technik und Wirtschaft können zum Beispiel spezielle Interessengebiete aus dem Bereich der Werkstätte, Physik/ Chemie, usw. den Schwerpunkt darstellen.
 
-Im Sinne der Unterrichtsprinzipien „Vorbereitung auf die Anwendung neuer Techniken, insbesondere der Informations- und Kommunikationstechniken“, sowie „Vorbereitung auf die Arbeits- und Berufswelt“ sollen moderne Methoden der Informationsbeschaffung und -verarbeitung überall dort eingesetzt werden, wo es sinnvoll erscheint und wo ähnliche Methoden auch in der Praxis verwendet werden.
+Im Sinne der Unterrichtsprinzipien „Vorbereitung auf die Anwendung neuer Techniken, insbesondere der Informations- und Kommunikationstechniken”, sowie „Vorbereitung auf die Arbeits- und Berufswelt” sollen moderne Methoden der Informationsbeschaffung und -verarbeitung überall dort eingesetzt werden, wo es sinnvoll erscheint und wo ähnliche Methoden auch in der Praxis verwendet werden.
 
 Bewegung - Sport - Gesundheit:
 
@@ -2506,7 +2506,7 @@ Verkehrserziehung als Unterrichtsprinzip bedingt ein Zusammenwirken mit den ande
 
 MUTTERSPRACHLICHER UNTERRICHT
 
-Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans im Freigegenstand „Muttersprachlicher Unterricht“ sind anzuwenden.
+Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans im Freigegenstand „Muttersprachlicher Unterricht” sind anzuwenden.
 
 E. FÖRDERUNTERRICHT
 
