@@ -144,4 +144,6 @@ Triazolam
 
 Vinylbital
 
+Zolpidem
+
 die Salze der unter 2. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist
