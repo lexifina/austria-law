@@ -92,6 +92,12 @@ Spinnfaser 6,25
 
 Endlosfaser 5,75
 
+27a Aramid 8,00
+
+27b Polyimid 3,50
+
+27c Lyocell 13,00
+
 28 Polyester 1,50
 
 29 Polyäthylen 1,50
