@@ -1,4 +1,4 @@
-### Anhang III
+### Anhang III/2003
 
 ## LISTE KREBSERZEUGENDER ARBEITSSTOFFE
 
@@ -82,11 +82,11 @@ N-Chlorformyl-morpholin
 
 Chlorierte Dibenzodioxine und -furane
 
-α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C
+α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
 
-Chrom(VI)-Verbindungen (in Form von Staub/Aerosole); als Beispiele seien genannt: Alkalichromate, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, , Strontiumchromat.
+Chrom(VI)-Verbindungen (in Form von Staub/Aerosole); als Beispiele seien genannt: Alkalichromate, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
 
-Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bleichromat (siehe III B), Bariumchromat [aber Zinkchromat in A 1].
+Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bleichromat (s. III B), Bariumchromat [aber Zinkchromat in A 1].
 
 Chrysen
 
@@ -100,7 +100,7 @@ Cobalt und seine Verbindungen
 
 Diazomethan
 
-Dibenz[a,h]anthrazen
+Dibenz[a,h]anthracen
 
 Dibenzo[a,e]pyren
 
@@ -128,19 +128,15 @@ Dichloracetylen
 
 E- und Z-1,3-Dichlorpropen (cis- und trans-)
 
-α, α-Dichlortoluol; s. auch α-Chlortoluole in Anhang III C
+α,α-Dichlortoluol; s. auch α-Chlortoluole in Anhang III C Ziffer 5
 
 Diethylsulfat
 
 Diglycidylresorcinether
 
-3,3′-Dimethoxybenzidin (o-Dianisidin) und seine Salze
+3,3′-Dimethoxybenzidin (o-Dianisidin) und seine Salze 3,3`-Dimethylbenzidin (o-Tolidin) und seine Salze Dimethylcarbamidsäurechlorid
 
-3,3′-Dimethylbenzidin (o-Tolidin) und seine Salze
-
-Dimethylcarbamidsäurechlorid
-
-3,3′-Dimethyl-4,4′-diaminodiphenylmethan
+3,3′-Dimethyl-4,4`-diaminodiphenylmethan
 
 1,1-Dimethylhydrazin
 
@@ -155,6 +151,8 @@ Dinitrotoluole (Isomerengemische)
 1,2-Epoxybutan
 
 1,2-Epoxypropan
+
+2,3-Epoxy-1-propanol
 
 Ethylcarbamat
 
@@ -244,7 +242,7 @@ Sulfallat (ISO)
 
 Tetranitromethan
 
-4,4′-Thiodianilin
+4,4`-Thiodianilin
 
 o-Toluidin und seine Salze
 
@@ -252,7 +250,7 @@ o-Toluidin und seine Salze
 
 2,3,4-Trichlor-1-buten
 
-α,α,α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C
+α, α, α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C Ziffer 5
 
 2,4,5-Trimethylanilin
 
@@ -398,15 +396,15 @@ Vinylacetat
 
 - 4) Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend.
 
-- 5) Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
+- 5) Gemische aus α-Chlortoluol, α, α-Dichlortoluol, α, α, α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
 
 - 6) Buchen- oder Eichenholzstäube gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
 
-- 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase, sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
+- 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
 
 - 8) Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen
 
-  - 1. beim Stärke-Säure-Verfahren bei der Herstellung von iso-Propanol oder
+  - 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder
 
   - 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte.
 
@@ -424,4 +422,4 @@ Vinylacetat
 
   - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest.
 
-Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß § 4 der Chemikalienverordnung, BGBl. II Nr. 81/2000, in Verbindung mit Anhang B, Teil 1, Punkt 4.2.1 ChemV, als „Krebserzeugend, Kategorie 1 oder 2“ einzustufen sind, als eindeutig krebserzeugend.
+Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 µm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß § 4 der Chemikalienverordnung, BGBl. II Nr. 81/2000, in Verbindung mit Anhang B, Teil 1, Punkt 4.2.1 ChemV, als „Krebserzeugend, Kategorie 1 oder 2“ einzustufen sind, als eindeutig krebserzeugend.
