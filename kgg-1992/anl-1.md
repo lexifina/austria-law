@@ -102,7 +102,7 @@ Staatsbürger eines Mitgliedstaates der
 
 Europäischen Union ................................ 200 S
 
-TARIFPOST 7 Einreisetitel (Visa)
+TARIFPOST 7 Einreise- und Aufenthaltstitel
 
 (1) Erteilung eines Einreisetitels (Visums):
 
@@ -196,21 +196,53 @@ längerfristigen Aufenthalt, Visum D) ........ 600 S
 
 - 4. eines Visums in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
 
-- 5. eines Visums für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+- 5. eines Visums für Studenten und Stipendiaten an österreichischen Universitäten und Hochschulen für einen Studienaufenthalt bis zu sechs Monaten oder wenn ein Antrag auf Erteilung einer Aufenthaltserlaubnis bei einer Inlandsbehörde bereits eingebracht wurde,
 
-- 6. eines Visums für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
+- 6. eines Visums an Vortragende und Gastforscher an österreichischen Universitäten und Hochschulen, wenn ein Antrag auf Erteilung eines Aufenthaltstitels bei einer Inlandsbehörde bereits eingebracht wurde,
 
-- 7. eines Visums für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+- 7. eines Visums für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
 
-- 8. eines Visums für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung,
+- 8. eines Visums für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
 
-- 9. eines Visums für folgende Angehörige eines österreichischen Staatsbürgers oder eines in Österreich zum Aufenthalt berechtigten EWR-Bürgers, die selbst nicht österreichische Staatsbürger oder EWR-Bürger sind:
+- 9. eines Visums für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+
+- 10. eines Visums für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung,
+
+- 11. eines Visums für folgende Angehörige eines österreichischen Staatsbürgers oder eines in Österreich zum Aufenthalt berechtigten EWR-Bürgers, die selbst nicht österreichische Staatsbürger oder EWR-Bürger sind:
 
   - a) für seinen Ehegatten sowie die Verwandten in absteigender Linie, die noch nicht 21 Jahre alt sind oder denen Unterhalt gewährt wird,
 
   - b) für seine Verwandten und die Verwandten seines Ehegatten in aufsteigender Linie, denen er Unterhalt gewährt.
 
 EWR-Bürger sind Fremde, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
+
+(3) Erteilung eines Aufenthaltstitels:
+
+Aufenthaltserlaubnis für Saisonarbeitskräfte,
+
+kurzfristig Betriebsentsandte, kurzfristig
+
+Kunstausübende und unselbständig Erwerbstätige,
+
+soweit die Berufsvertretungsbehörden nach den
+
+einschlägigen Bestimmungen des Fremdengesetzes 1997
+
+in der geltenden Fassung zur Erteilung ermächtigt
+
+sind .............................................. 600 S
+
+(4) Gebührenfrei ist die Erteilung eines Aufenthaltstitels für
+
+Lehrer, Vortragende und Gastforscher für einen Aufenthalt bis zu
+
+sechs Monaten, wenn die Lehr-, Vortrags- oder Forschungstätigkeit
+
+von einem Rechtsträger im Sinne des § 1 Abs. 1 des
+
+Amtshaftungsgesetzes, BGBl. Nr. 20/1949, in der geltenden Fassung
+
+entgolten wird.
 
 TARIFPOST 8 Vidierungen
 
