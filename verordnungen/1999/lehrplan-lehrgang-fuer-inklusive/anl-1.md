@@ -50,159 +50,101 @@ Soweit der Schulgemeinschaftsausschuss keine Aufteilung der Gesamtstunden auf di
 
 Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
-IV. STUNDENTAFEL *1)
+## IV. Stundentafel *1)
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+## (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
 Unterrichtsgegenstände)
 
---------------------------------------------------------------------
-
 Stundenausmaß Lehrver-
 
-(4-6 Semester) pflichtungsgruppe
+(4-6 Semester) pflichtungs-
 
---------------------------------------------------------------------
+gruppe
 
 Ausbildungsbereich A
 
---------------------------------------------------------------------
-
 a) Pflichtgegenstände
 
---------------------------------------------------------------------
+Religion ............................ 60 (III)
 
-Religion 60 (III)
+Pädagogik ........................... 100 II
 
---------------------------------------------------------------------
+Psychologie ......................... 90 II
 
-Pädagogik 105 II
+Soziologie .......................... 30 II
 
---------------------------------------------------------------------
-
-Psychologie 90 II
-
---------------------------------------------------------------------
-
-Soziologie 30 II
-
---------------------------------------------------------------------
-
-Rechtskunde 15 III
-
---------------------------------------------------------------------
+Rechtskunde ......................... 15 III
 
 Medizinische Grundlagen und
 
-therapeutische Konzepte 150 II
-
---------------------------------------------------------------------
+therapeutische Konzepte ............. 140 II
 
 b) Verbindliche Übungen
 
---------------------------------------------------------------------
-
-Berufsfeldkunde 30 IV
-
---------------------------------------------------------------------
+Berufsfeldkunde ..................... 30 IV
 
 Ausbildungsbereich B
 
---------------------------------------------------------------------
-
 a) Pflichtgegenstände
 
---------------------------------------------------------------------
-
-Integrative Didaktik 120 II
-
---------------------------------------------------------------------
+Integrative Didaktik ................ 114 II
 
 Arbeitsweisen interdisziplinärer
 
-Frühförderung 90 II
+Frühförderung ....................... 85 II
 
---------------------------------------------------------------------
-
-Methoden und didaktische Umsetzung 300 III
-
---------------------------------------------------------------------
+Methoden und didaktische Umsetzung .. 300 III
 
 b) Verbindliche Übungen
 
---------------------------------------------------------------------
+Ergänzende
 
-Ergänzende Unterrichts-
+Unterrichtsveranstaltungen 1*) ...... 30 II-IV *2)
 
-veranstaltungen *1) 30 II-IV *2)
+Bewegungserziehung und
 
---------------------------------------------------------------------
-
-Bewegungserziehung und Musisch-kreative
-
-Arbeitsweisen 120 Iva
-
---------------------------------------------------------------------
+Musisch-kreative Arbeitsweisen ...... 114 IVa
 
 Ausbildungsbereich C
 
---------------------------------------------------------------------
-
 a) Pflichtgegenstände
 
---------------------------------------------------------------------
-
-Berufsfeldpraxis *3) 240 III
-
---------------------------------------------------------------------
+Berufsfeldpraxis *3) ................ 226 III
 
 b) Verbindliche Übungen
 
---------------------------------------------------------------------
+Besprechung der Praktika ............ 56 III
 
-Besprechung der Praktika 60 III
+Supervisionspraxis .................. 85 III
 
---------------------------------------------------------------------
+Kommunikationspraxis ................ 85 III
 
-Supervisionspraxis 90 III
+Interdisziplinäre Fallbesprechungen . 30 III
 
---------------------------------------------------------------------
-
-Kommunikationspraxis 90 III
-
---------------------------------------------------------------------
-
-Interdisziplinäre Fallbesprechungen 30 III
-
---------------------------------------------------------------------
-
-Gesamtstundenzahl 1650
-
---------------------------------------------------------------------
+Gesamtstundenzahl ................... 1590
 
 c) Freigegenstände und unverbindliche
 
 Übungen *1) II-IV *4)
 
---------------------------------------------------------------------
-
---------------------------------------------------------------------
+___________________________________________________________________
 
 *1) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe Abschnitt III.
 
-*2) Entsprechend der schulautonomen Zuordnung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung aus dem Ausbildungsbereich A, B oder C.
+*2) Entsprechend der schulautonomen Zuordung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung aus dem Ausbildungsbereich A, B oder C.
 
-*3) Praxiswochen: Zuzüglich zum Pflichtgegenstand „Berufsfeldpraxis” 8 Wochen Blockpraktika im Gesamtausmaß von 240 Stunden während der Ausbildung.
+*3) Praxiswochen: Zuzüglich zum Pflichtgegenstand “Berufsfeldpraxis” acht Wochen Blockpraktika im Gesamtausmaß von 240 Stunden während der Ausbildung.
 
-*4) Entsprechend der schulautonomen Zuordnung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung.
+*4) Entsprechen der schulautonomen Zuordnung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung.
 
---------------------------------------------------------------------
+_____________________________________________________________________
 
-## V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
-- a) Katholischer Religionsunterricht
+  - a) Katholischer Religionsunterricht
 
 Im Gegenstand Religion liegen die Schwerpunkte auf Religionspädagogik und auf religiöser Bildung des behinderten Kleinkindes.
 
