@@ -1,20 +1,14 @@
-Anlage 1
+### Anlage 1
 
---------
+## LEHRPLAN DER VOLKSSCHULEN (VOLKSSCHULKLASSEN, VOLKSSCHULABTEILUNGEN) MIT DEUTSCHER UND SLOWENISCHER UNTERRICHTSSPRACHE
 
-## LEHRPLAN DER VOLKSSCHULEN (VOLKSSCHULKLASSEN,
-
-## VOLKSSCHULABTEILUNGEN) MIT DEUTSCHER UND SLOWENISCHER
-
-UNTERRICHTSSPRACHE
-
-im Sinne des § 12 lit. b des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959
+### im Sinne des § 12 lit. b des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
-Die Volksschule hat - wie alle österreichischen Schulen - im Sinne des § 2 des Schulorganisationsgesetzes die Aufgabe, an der Entwicklung der Anlagen der Jugend nach sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken. Sie hat die Jugend mit dem für das Leben und den künftigen Beruf erforderlichen Wissen und Können auszustatten und zum selbsttätigen Bildungserwerb zu erziehen.
+Die Volksschule hat – wie alle österreichischen Schulen – im Sinne des § 2 des Schulorganisationsgesetzes die Aufgabe, an der Entwicklung der Anlagen der Jugend nach sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken. Sie hat die Jugend mit dem für das Leben und den künftigen Beruf erforderlichen Wissen und Können auszustatten und zum selbsttätigen Bildungserwerb zu erziehen.
 
 Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und verantwortungsbewussten Gliedern der Gesellschaft und Bürgern der demokratischen und bundesstaatlichen Republik Österreich herangebildet werden. Sie sollen zu selbstständigem Urteil und sozialem Verständnis geführt, dem politischen und weltanschaulichen Denken anderer aufgeschlossen, sowie befähigt werden, am Wirtschafts- und Kulturleben Österreichs, Europas und der Welt Anteil zu nehmen und in Freiheits- und Friedensliebe an den gemeinsamen Aufgaben der Menschheit mitzuwirken.
 
@@ -26,37 +20,37 @@ Dabei soll den Kindern eine grundlegende und ausgewogene Bildung im sozialen, em
 
 Ausgehend von den individuellen Voraussetzungen der einzelnen Schülerinnen und Schüler, hat die Grundschule daher folgende Aufgaben zu erfüllen:
 
-- - Entfaltung und Förderung der Lernfreude, der Fähigkeiten, Interessen und Neigungen;
+- – Entfaltung und Förderung der Lernfreude, der Fähigkeiten, Interessen und Neigungen;
 
-- - Stärkung und Entwicklung des Vertrauens der Schülerin bzw. des Schülers in seine eigene Leistungsfähigkeit;
+- – Stärkung und Entwicklung des Vertrauens der Schülerin bzw. des Schülers in seine eigene Leistungsfähigkeit;
 
-- - Erweiterung bzw. Aufbau einer sozialen Handlungsfähigkeit (mündiges Verhalten, Zusammenarbeit, Einordnung, Entwicklung und Anerkennung von Regeln und Normen; Kritikfähigkeit);
+- – Erweiterung bzw. Aufbau einer sozialen Handlungsfähigkeit (mündiges Verhalten, Zusammenarbeit, Einordnung, Entwicklung und Anerkennung von Regeln und Normen; Kritikfähigkeit);
 
-- - Erweiterung sprachlicher Fähigkeiten (Kommunikationsfähigkeit, Ausdrucksfähigkeit);
+- – Erweiterung sprachlicher Fähigkeiten (Kommunikationsfähigkeit, Ausdrucksfähigkeit);
 
-- - Entwicklung und Vermittlung grundlegender Kenntnisse, Fertigkeiten, Fähigkeiten, Einsichten und Einstellungen, die dem Erlernen der elementaren Kulturtechniken (einschließlich eines kindgerechten Umganges mit modernen Kommunikations- und Informationstechnologien), einer sachgerechten Begegnung und Auseinandersetzung mit der Umwelt sowie einer breiten Entfaltung im musisch-technischen und im körperlich-sportlichen Bereich dienen;
+- – Entwicklung und Vermittlung grundlegender Kenntnisse, Fertigkeiten, Fähigkeiten, Einsichten und Einstellungen, die dem Erlernen der elementaren Kulturtechniken (einschließlich eines kindgerechten Umganges mit modernen Kommunikations- und Informationstechnologien), einer sachgerechten Begegnung und Auseinandersetzung mit der Umwelt sowie einer breiten Entfaltung im musisch-technischen und im körperlich-sportlichen Bereich dienen;
 
-- - schrittweise Entwicklung einer entsprechenden Lern- und Arbeitshaltung (Ausdauer, Sorgfalt, Genauigkeit;
+- – schrittweise Entwicklung einer entsprechenden Lern- und Arbeitshaltung (Ausdauer, Sorgfalt, Genauigkeit;
 
 Hilfsbereitschaft, Rücksichtnahme);
 
-- - ausgehend von den eher spielorientierten Lernformen der vorschulischen Zeit zu bewusstem, selbstständigem, zielerreichendem Lernen hinführen.
+- – ausgehend von den eher spielorientierten Lernformen der vorschulischen Zeit zu bewusstem, selbstständigem, zielerreichendem Lernen hinführen.
 
 Der umfassende Bildungsauftrag der Grundschule setzt sich die individuelle Förderung eines jeden Kindes zum Ziel. Dabei soll einerseits der individuellen Erziehungsbedürftigkeit und Bildsamkeit der Schülerinnen und Schüler entsprochen werden, andererseits bei allen Schülerinnen und Schülern eine kontinuierliche Lernentwicklung angebahnt werden. Damit soll die Grundschule die Voraussetzungen für ein erfolgreiches Lernen in den weiterführenden Schulen schaffen.
 
 Darüber hinaus ist es das Bildungsziel des zweisprachigen Unterrichtes an Minderheiten-Volksschulen, den Schülerinnen und Schülern auf der kognitiven und emotionalen Ebene den Wert der Zweisprachigkeit
 
-- - für die Bewältigung lebenspraktischer Erfordernisse,
+- – für die Bewältigung lebenspraktischer Erfordernisse,
 
-- - für das Gelingen positiver Kommunikations- und Kooperationsprozesse in der individuellen Lebenswelt,
+- – für das Gelingen positiver Kommunikations- und Kooperationsprozesse in der individuellen Lebenswelt,
 
-- - für die Verwirklichung persönlicher Beiträge zum friedlichen Zusammenleben der Volksgruppen
+- – für die Verwirklichung persönlicher Beiträge zum friedlichen Zusammenleben der Volksgruppen
 
 bewusst zu machen, sie zum Erwerb einer entsprechenden Sprachkompetenz zu motivieren, zum Abbau von Vorurteilen beizutragen und zur Anwendung von Sprachkenntnissen bei geeigneten Sprechanlässen anzuregen.
 
 In der nur noch selten geführten Oberstufe (5. bis 8. Schulstufe) hat die Volksschule die Aufgabe, eine grundlegende Allgemeinbildung zu vermitteln sowie die Schülerinnen bzw. Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für das Berufsleben und zum Übertritt in mittlere Schulen oder in höhere Schulen zu befähigen.
 
-Volksschule als sozialer Lebens- und Erfahrungsraum
+### Volksschule als sozialer Lebens- und Erfahrungsraum
 
 Die Schule ist ein vielfältiger Erfahrungs- und Handlungsraum für Schülerinnen und Schüler, Lehrerinnen und Lehrer und Eltern. Schulleben geht über den Unterricht weit hinaus. Neben sachlichem Lernen findet in der Schule immer auch soziales Lernen in unterschiedlichen Formen und Situationen statt. Dies wird insbesondere dann der Fall sein, wenn Kinder mit unterschiedlichen Lernvoraussetzungen bzw. Kinder mit Behinderungen (Kinder mit sonderpädagogischem Förderbedarf) sowie Kinder mit speziellen Bedürfnissen gemeinsam unterrichtet werden.
 
@@ -80,11 +74,9 @@ Nicht nur Lehrerverhalten, sondern auch bestimmte Rahmenbedingungen für Unterri
 
 ## ALLGEMEINE BESTIMMUNGEN
 
-I. ALLGEMEINE BESTIMMUNGEN FÜR DIE GRUNDSCHULE
+## I. ALLGEMEINE BESTIMMUNGEN FÜR DIE GRUNDSCHULE
 
-- 1. Art, Funktion und Gliederung des Lehrplanes nach
-
-Lehrplan-Grundstufen
+### 1. Art, Funktion und Gliederung des Lehrplanes nach Lehrplan-Grundstufen
 
 Der Lehrplan der Grundschule ist ein Lehrplan mit Rahmencharakter. Dieser äußert sich in der allgemeinen Festlegung des Bildungsziels, der Bildungs- und Lehraufgaben und des Lehrstoffs für die einzelnen Unterrichtsgegenstände sowie der fächerübergreifenden Lernbereiche. Der Lehrplan bildet die Grundlage für die eigenverantwortliche Planung und Durchführung des Unterrichts durch die Lehrerin bzw. durch den Lehrer.
 
@@ -106,15 +98,15 @@ Der Lehrstoff ist im Lehrplan in zwei Spalten dargestellt: In der linken Spalte 
 
 Der Lehrplan umfasst
 
-- - Allgemeines Bildungsziel,
+- – Allgemeines Bildungsziel,
 
-- - Allgemeine Bestimmungen einschließlich der Unterrichtsprinzipien,
+- – Allgemeine Bestimmungen einschließlich der Unterrichtsprinzipien,
 
-- - Allgemeine didaktische Grundsätze,
+- – Allgemeine didaktische Grundsätze,
 
-- - Stundentafel,
+- – Stundentafel,
 
-- - Bildungs- und Lehraufgaben sowie Lehrstoff und didaktische Grundsätze der Unterrichtsgegenstände.
+- – Bildungs- und Lehraufgaben sowie Lehrstoff und didaktische Grundsätze der Unterrichtsgegenstände.
 
 Zur leichteren Lesbarkeit des Lehrplanes wurde die unten folgende Gliederung vorgenommen, bei der zunächst die primär für die Vorschulstufe geltenden Bestimmungen aufscheinen. Wegen der notwendigen Vernetzung aller für die Grundschule geltenden Lehrplanteile sind selbstverständlich auch jene Bestimmungen, die schwerpunktmäßig für die Grundstufe II gelten, zu beachten.
 
@@ -124,21 +116,23 @@ Innerhalb einer Grundstufe sind die im Lehrplan angegebenen Jahresziele als Rich
 
 Zum Schuleingangsbereich vergleiche auch Punkt 11 und zur Volksschuloberstufe Punkt II.
 
-- 2. Zur Organisation der Grundstufe I - Wechsel der Schulstufen
+### 2. Zur Organisation der Grundstufe I – Wechsel der Schulstufen
 
 Die Grundschule ist gemäß § 12 des Schulorganisationsgesetzes in der Grundstufe I
 
-- - mit einem getrennten Angebot von Vorschulstufe (bei Bedarf) sowie der 1. und 2. Schulstufe oder
+- – mit einem getrennten Angebot von Vorschulstufe (bei Bedarf) sowie der 1. und 2. Schulstufe oder
 
-- - mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I zu führen.
+- – mit einem gemeinsamen Angebot von Schulstufen der Grundstufe I
+
+zu führen.
 
 Bei gemeinsamer Führung von Schulstufen der Grundstufe I gibt es zB folgende Möglichkeiten:
 
-- - Vorschulstufe gemeinsam mit der 1. Schulstufe,
+- – Vorschulstufe gemeinsam mit der 1. Schulstufe,
 
-- - Vorschulstufe gemeinsam mit der 1. und 2. Schulstufe,
+- – Vorschulstufe gemeinsam mit der 1. und 2. Schulstufe,
 
-- - 1. und 2. Schulstufe.
+- – 1. und 2. Schulstufe.
 
 In der Grundstufe I sind erforderlichenfalls der Lehrplan der Vorschulstufe und der Lehrplan der darauf folgenden 1. und 2. Schulstufen aufeinander abgestimmt einzusetzen.
 
@@ -146,39 +140,35 @@ Wechsel der Schulstufen gemäß § 17 des Schulunterrichtsgesetzes.
 
 Der Zeitpunkt des Wechselns von Schulstufen wird von der individuellen Entwicklung des einzelnen Kindes bestimmt. Bevor ein Wechsel von Schulstufen vorgenommen wird, sind alle Förder- bzw. Differenzierungsmaßnahmen auszuschöpfen. Ein Wechsel der Schulstufe bezieht sich auf alle verbindlichen Übungen bzw. Pflichtgegenstände. Dieser Wechsel ist unabhängig von der Organisationsform zu gewährleisten und hat somit entsprechende Konsequenzen für die Unterrichtsplanung und -gestaltung, sowie auf die Zusammenarbeit mit den Erziehungsberechtigten im Sinne des § 19 Abs. 4 des Schulunterrichtsgesetzes.
 
-- 3. Verbindliche Übungen auf der Vorschulstufe
+### 3. Verbindliche Übungen auf der Vorschulstufe
 
 Auf Grund der gesetzlichen Bestimmungen ist der Lehrstoff der Vorschulstufe im Lehrplan nach verbindlichen Übungen gegliedert. Diese Gliederung der Lehrplanangebote in verbindliche Übungen und deren weitere Untergliederung in Teilbereiche weist die Lehrerin bzw. den Lehrer auf die Vielseitigkeit der Aufgaben hin und zielt auf die Ausgewogenheit des Bildungsangebotes ab.
 
 Bei der Arbeit in der Vorschulstufe ist von einer strengen Scheidung des Lehrstoffes nach verbindlichen Übungen Abstand zu nehmen, vielmehr ist deren enge Verklammerung sicherzustellen. Die konkrete Lernsituation hat auf die schulischen und außerschulischen Erlebnisse, Erfahrungen und Interessen der Kinder Bezug zu nehmen. Lernanlässe ergeben sich aus kindnahen Sach- und Lebensbereichen.
 
-- 4. Gliederung der Bildungsangebote nach Unterrichtsgegenständen -
+### 4. Gliederung der Bildungsangebote nach Unterrichtsgegenständen – Dauer unterrichtlicher Einheiten
 
-Dauer unterrichtlicher Einheiten
+Auf Grund der §§ 6 und 10 des Schulorganisationsgesetzes ist der Lehrstoff der Grundschule nach Unterrichtsgegenständen gegliedert, denen in den Stundentafeln Zeitrichtwerte zugeordnet werden. Damit ist die Lehrerin bzw. der Lehrer verpflichtet, den Kindern Bildungsangebote aus allen angeführten Lernbereichen zu machen. Dem Wesen des Grundschulunterrichts entspricht es, eine strenge Scheidung des Lehrstoffs nach Unterrichtsgegenständen zu vermeiden. Dies ist schon deshalb nötig, weil der Unterricht in der Grundschule – besonders auf der Grundstufe I – womöglich von den Erfahrungen, Interessen und Bedürfnissen der Kinder ausgeht oder diese zumindest einbezieht. Somit sind die Lernanlässe oft situationsorientiert und fachübergreifend. Auf der Grundstufe II wird sich der Unterricht in größerem Ausmaß an den Eigengesetzlichkeiten bestimmter Lernbereiche orientieren.
 
-Auf Grund der §§ 6 und 10 des Schulorganisationsgesetzes ist der Lehrstoff der Grundschule nach Unterrichtsgegenständen gegliedert, denen in den Stundentafeln Zeitrichtwerte zugeordnet werden. Damit ist die Lehrerin bzw. der Lehrer verpflichtet, den Kindern Bildungsangebote aus allen angeführten Lernbereichen zu machen. Dem Wesen des Grundschulunterrichts entspricht es, eine strenge Scheidung des Lehrstoffs nach Unterrichtsgegenständen zu vermeiden. Dies ist schon deshalb nötig, weil der Unterricht in der Grundschule - besonders auf der Grundstufe I - womöglich von den Erfahrungen, Interessen und Bedürfnissen der Kinder ausgeht oder diese zumindest einbezieht. Somit sind die Lernanlässe oft situationsorientiert und fachübergreifend. Auf der Grundstufe II wird sich der Unterricht in größerem Ausmaß an den Eigengesetzlichkeiten bestimmter Lernbereiche orientieren.
-
-Die Dauer unterrichtlicher Einheiten in der Grundschule orientiert sich vor allem an der Konzentrations- und Lernfähigkeit der Kinder und hängt von der jeweiligen Lehraufgabe und vom Lehrstoff ab. Sie wird sich deshalb - mit Ausnahme von raum- bzw. personengebundenem Unterricht (zB Leibesübungen, Technisches Werken, Textiles Werken) - im Allgemeinen nicht an der schulorganisatorischen
-
-Zeiteinheit “Unterrichtsstunde” orientieren. Im Stundenplan ist daher nur der raum- bzw. personengebundene Unterricht auszuweisen.
+Die Dauer unterrichtlicher Einheiten in der Grundschule orientiert sich vor allem an der Konzentrations- und Lernfähigkeit der Kinder und hängt von der jeweiligen Lehraufgabe und vom Lehrstoff ab. Sie wird sich deshalb – mit Ausnahme von raum- bzw. personengebundenem Unterricht (zB Leibesübungen, Technisches Werken, Textiles Werken) – im Allgemeinen nicht an der schulorganisatorischen Zeiteinheit “Unterrichtsstunde” orientieren. Im Stundenplan ist daher nur der raum- bzw. personengebundene Unterricht auszuweisen.
 
 Darüber hinaus ist grundsätzlich für ein entsprechendes Ausmaß an täglicher Bewegungszeit für die Kinder zu sorgen.
 
 Die unverbindliche Übung Lebende Fremdsprache ist auf der 1. und 2. Schulstufe der Grundstufe I integrativ zu führen (in kürzeren Einheiten fächerübergreifend). Auf der Grundstufe II kann die unverbindliche Übung Lebende Fremdsprache im Rahmen der in der Stundentafel vorgesehenen Wochenstunden in längeren Unterrichtseinheiten bzw. integrativ geführt werden.
 
-- 5. Unterrichtsplanung
+### 5. Unterrichtsplanung
 
 Im Sinne des § 17 Abs. 1 des Schulunterrichtsgesetzes ist unterrichtliches Planen Ausdruck der eigenständigen und verantwortlichen Unterrichts- und Erziehungsarbeit der Lehrerin bzw. des Lehrers.
 
 Der Lehrplan dient der Lehrerin bzw. dem Lehrer bei der Planung als Grundlage für
 
-- - die Konkretisierung des allgemeinen Bildungsziels, der besonderen Bildungsaufgaben und fachübergreifenden Lernbereiche sowie der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände;
+- – die Konkretisierung des allgemeinen Bildungsziels, der besonderen Bildungsaufgaben und fachübergreifenden Lernbereiche sowie der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände;
 
-- - die Konkretisierung und Auswahl der Lehrstoffe;
+- – die Konkretisierung und Auswahl der Lehrstoffe;
 
-- - die zeitliche Verteilung und Gewichtung der Ziele und Lehrstoffe;
+- – die zeitliche Verteilung und Gewichtung der Ziele und Lehrstoffe;
 
-- - die Festlegung der Methoden (Unterrichtsgliederung, Sozial- und Arbeitsformen, Projekte, Differenzierungsmaßnahmen und Ähnliches) und Medien des Unterrichts.
+- – die Festlegung der Methoden (Unterrichtsgliederung, Sozial- und Arbeitsformen, Projekte, Differenzierungsmaßnahmen und Ähnliches) und Medien des Unterrichts.
 
 Jede Lehrerin bzw. jeder Lehrer hat der Arbeit eine Planung zu Grunde zu legen, welche kontinuierlich zu entwickeln ist. Angebotene Jahrespläne dienen der Lehrerin bzw. dem Lehrer als Hilfe für diese Planungsentscheidungen.
 
@@ -190,9 +180,9 @@ Im Jahresplan erfolgt ab Beginn des Schuljahres eine erste vorläufige zeitliche
 
 Diese sollen auch die aktuellen Bedürfnisse und Interessen der Schülerinnen und Schüler berücksichtigen und ihnen ein dem Alter und der Entwicklung entsprechendes Maß an Mitbestimmung ermöglichen können. Hier bieten sich ua. auch Formen des offenen Unterrichts an. Angebotene regionale Jahrespläne (auch für den slowenischsprachigen Teil des Unterrichts) können der Lehrerin bzw. dem Lehrer als Hilfe für seine Planungsentscheidungen dienen.
 
-- 6. Lernen und Lehren in der Grundschule
+### 6. Lernen und Lehren in der Grundschule
 
-  - a) Lernorganisation auf der Vorschulstufe
+### a) Lernorganisation auf der Vorschulstufe
 
 Bei der Planung und Gestaltung des Schultages ist auf eine entsprechende Rhythmisierung zu achten. Dabei ist auf den Wechsel der Lernbereiche, der individuellen und sozialen Lernphasen (Wechsel der Sozialformen) und der Arbeits- und Pausenzeiten Bedacht zu nehmen.
 
@@ -200,39 +190,39 @@ Innerhalb und in der Wechselwirkung der Lernbereiche ist auf Ausgewogenheit der 
 
 Auf Grund der besonderen psychischen und sozialen Situation der Kinder der Vorschulstufe beginnt der Schultag insbesondere in den ersten Monaten des Unterrichtsjahres mit einer Phase freien Spielens. Bei der Dauer der Lernphasen sowie beim Übergang zu neuen Aktivitäten ist auf die Belastbarkeit der Kinder bzw. auf die Einplanung von entsprechend gestalteten Erholungsphasen Rücksicht zu nehmen. Der Großteil der zur Verfügung stehenden Zeit eines Schultages ist für die Kleingruppenaktivitäten vorzusehen; dies ermöglicht den Kindern die Betätigung in unterschiedlichen Lernbereichen sowie ein Nebeneinander von verschiedenen didaktischen Grundformen (Arbeit und Spiel). Kleingruppenaktivitäten stellen eine besonders geeignete Form der Aktivierung und Motivierung der Schülerinnen und Schüler dar und bieten der Lehrerin bzw. dem Lehrer Gelegenheit zur individuellen Förderung von Schülerinnen und Schülern.
 
-Für die Durchführung der Kleingruppenaktivitäten, aber auch für gemeinsames Tun der Klasse (Gruppe) kommt der Einrichtung und Gestaltung des Raumes - auch im Hinblick auf das Bewegungsbedürfnis der Kinder - besondere Bedeutung zu. Durch eine entsprechende Ausstattung wird der Klassenraum zu einer kindgemäßen Lern- und Lebensstätte. Dafür ist eine Aufgliederung in Spiel-, Bau- und Leseecke mit den entsprechenden Spiel- und Arbeitsmitteln zweckmäßig. Gezielte Förderungsmaßnahmen dürfen grundsätzlich nicht zu Leistungsdruck und Überforderung führen. Dies erfordert genaue Beobachtung und setzt bei der Lehrerin bzw. beim Lehrer großes Verständnis für kognitive, physische, emotionale und soziale Belastbarkeit der Kinder voraus. Hausaufgaben sind auf dieser Stufe nicht zu geben.
+Für die Durchführung der Kleingruppenaktivitäten, aber auch für gemeinsames Tun der Klasse (Gruppe) kommt der Einrichtung und Gestaltung des Raumes – auch im Hinblick auf das Bewegungsbedürfnis der Kinder – besondere Bedeutung zu. Durch eine entsprechende Ausstattung wird der Klassenraum zu einer kindgemäßen Lern- und Lebensstätte. Dafür ist eine Aufgliederung in Spiel-, Bau- und Leseecke mit den entsprechenden Spiel- und Arbeitsmitteln zweckmäßig. Gezielte Förderungsmaßnahmen dürfen grundsätzlich nicht zu Leistungsdruck und Überforderung führen. Dies erfordert genaue Beobachtung und setzt bei der Lehrerin bzw. beim Lehrer großes Verständnis für kognitive, physische, emotionale und soziale Belastbarkeit der Kinder voraus. Hausaufgaben sind auf dieser Stufe nicht zu geben.
 
 Zum Beobachten, Erkunden und Klären von Sachverhalten kommt den unmittelbaren Begegnungen mit der Wirklichkeit insbesondere mit der Begegnung der deutschen und slowenischen Sprache im täglichen Leben auch außerhalb des Schulhauses besondere Bedeutung zu; in diesem Zusammenhang kommt den Lehrausgängen großes Gewicht zu.
 
-  - b) Lernformen
+### b) Lernformen
 
 Um den Unterricht in der Grundschule kindgemäß, lebendig und anregend zu gestalten, soll die Lehrerin bzw. der Lehrer verschiedene Lernformen ermöglichen. Ausgehend von den eher spielorientierten Lernformen der vorschulischen Zeit soll zu bewusstem, selbstständigem, zielorientiertem Lernen hingeführt werden. Dieses Lernen kann durch folgende grundschulgemäße Formen gefördert werden:
 
-  - - Lernen im Spiel,
+- – Lernen im Spiel,
 
-  - - offenes Lernen,
+- – offenes Lernen,
 
-  - - projektorientiertes Lernen,
+- – projektorientiertes Lernen,
 
-  - - entdeckendes Lernen,
+- – entdeckendes Lernen,
 
-  - - informierendes Lernen,
+- – informierendes Lernen,
 
-  - - wiederholendes und übendes Lernen
+- – wiederholendes und übendes Lernen
 
 ua. mehr.
 
-    - c) Lerngesetzmäßigkeiten und Lerntechniken
+### c) Lerngesetzmäßigkeiten und Lerntechniken
 
 Bei der Planung und Organisation von Lernprozessen sollen für das Lernen in der Schule relevante Erkenntnisse der Lernforschung Berücksichtigung finden. Lern- und Arbeitstechniken sind situationsbezogen zu vermitteln und einzuüben.
 
-    - d) Moderne Kommunikations- und Informationstechniken (Einsatz nach Maßgabe der ausstattungsmäßigen Gegebenheiten an der Schule)
+### d) Moderne Kommunikations- und Informationstechniken (Einsatz nach Maßgabe der ausstattungsmäßigen Gegebenheiten an der Schule)
 
 Die Möglichkeiten des Computers sollen zum selbstständigen, zielorientierten und individualisierten Lernen und zum kreativen Arbeiten genutzt werden. Der Computer kann dabei eine unmittelbare und individuelle Selbstkontrolle der Leistung ermöglichen. Beim praktischen Einsatz des Computers im Unterricht ist auf den möglichst unkomplizierten und einfachen Zugang für die Schülerinnen und Schüler zu achten. Dies wird durch den integrativen Einsatz des Computers im Klassenzimmer in der Regel besser erreicht als durch die Benutzung zentraler Computerräume. Ergonomische Gesichtspunkte sind zu beachten.
 
-    - e) Zwei Lehrerinnen bzw. Lehrer in einer Klasse
+### e) Zwei Lehrerinnen bzw. Lehrer in einer Klasse
 
-In Klassen, in welchen zum zweisprachigen Unterricht angemeldete Schülerinnen und Schüler gemeinsam mit nicht angemeldeten Schülerinnen und Schülern unterrichtet werden, wird der Unterricht - auch zeitlich begrenzt - von zwei Lehrerinnen bzw. Lehrern gemeinsam gestaltet.
+In Klassen, in welchen zum zweisprachigen Unterricht angemeldete Schülerinnen und Schüler gemeinsam mit nicht angemeldeten Schülerinnen und Schülern unterrichtet werden, wird der Unterricht – auch zeitlich begrenzt – von zwei Lehrerinnen bzw. Lehrern gemeinsam gestaltet.
 
 Dadurch kann sichergestellt werden, dass unter Bedachtnahme auf die individuellen Lernvoraussetzungen (siehe 1. didaktischer Grundsatz “Kindgemäßheit und Berücksichtigung der Lernvoraussetzungen”) alle Schülerinnen und Schüler eine optimale Förderung erhalten.
 
@@ -248,27 +238,27 @@ Hinsichtlich der verschiedenen quantitativen, qualitativen und methodischen Diff
 
 Das kooperative Zusammenwirken des Lehrerteams hat insbesondere unter den Gesichtspunkten zu erfolgen,
 
-  - - dass momentan auftretenden Lernschwierigkeiten und Lernproblemen bei Schülerinnen bzw. Schülern umgehend durch Lehrerintervention begegnet werden kann;
+- – dass momentan auftretenden Lernschwierigkeiten und Lernproblemen bei Schülerinnen bzw. Schülern umgehend durch Lehrerintervention begegnet werden kann;
 
-  - - dass die Lernwege bzw. Lernprozesse der Kinder gesteuert, genau beobachtet und protokolliert werden können;
+- – dass die Lernwege bzw. Lernprozesse der Kinder gesteuert, genau beobachtet und protokolliert werden können;
 
-  - - dass durch individuelle Hilfestellung und Beratung durch die Lehrerin bzw. den Lehrer die Eigenaktivität (selbstständiges Lernen) der Schülerinnen bzw. Schüler gefördert wird;
+- – dass durch individuelle Hilfestellung und Beratung durch die Lehrerin bzw. den Lehrer die Eigenaktivität (selbstständiges Lernen) der Schülerinnen bzw. Schüler gefördert wird;
 
-  - - dass gegenstandsspezifische Lern- und Arbeitsformen vermittelt werden können;
+- – dass gegenstandsspezifische Lern- und Arbeitsformen vermittelt werden können;
 
-  - - dass die verschiedenen Schülergruppen bei ihrer Arbeit jederzeit Hilfe und Beratung anfordern können;
+- – dass die verschiedenen Schülergruppen bei ihrer Arbeit jederzeit Hilfe und Beratung anfordern können;
 
-  - - dass bei Bedarf zeitlich begrenzt auch mit nur einem Kind gearbeitet werden kann (Intensivförderung);
+- – dass bei Bedarf zeitlich begrenzt auch mit nur einem Kind gearbeitet werden kann (Intensivförderung);
 
-  - - dass Kinder ihrer individuellen Lernfähigkeit entsprechend gefördert werden können;
+- – dass Kinder ihrer individuellen Lernfähigkeit entsprechend gefördert werden können;
 
-  - - dass gelegentlich auftretende Störungen des Unterrichts leichter bewältigt werden können;
+- – dass gelegentlich auftretende Störungen des Unterrichts leichter bewältigt werden können;
 
 uam.
 
 Diese Art der Unterrichtsgestaltung macht es erforderlich, dass es hinsichtlich der Unterrichtsplanung und der Unterrichtsführung zu regelmäßigen Absprachen sowie zur Reflexion über den Unterricht im Lehrerteam kommt.
 
-  - f) Klassenübergreifende und gemeinschaftsfördernde Maßnahmen
+### f) Klassenübergreifende und gemeinschaftsfördernde Maßnahmen
 
 Zum Zwecke des gegenseitigen Verständnisses, der gegenseitigen sprachlichen und kulturellen Wertschätzung und des Abbaues von Vorurteilen sollen besondere Maßnahmen wirksam werden.
 
@@ -282,51 +272,49 @@ Die genannten Maßnahmen sollen sicherstellen, dass auch jene einsprachigen Kind
 
 Diese gemeinsamen Aktivitäten dürfen zu keiner Verkürzung des zweisprachigen Unterrichtes führen.
 
-- 7. Integration
+### 7. Integration
 
 Zu einer körperlichen bzw. geistigen Behinderung kommen häufig gesellschaftliche Benachteiligungen, wie etwa Vorurteile, Unwissenheit, unangemessenes Mitleid, Unverständnis und Berührungsängste. Die Solidarität mit Behinderten zu fördern und ein gemeinsames Aufwachsen im Wohnort zu ermöglichen, sind Anliegen der sozialen Integration. Die Schule wird somit zum Begegnungsort behinderter und nichtbehinderter Kinder. Im Vordergrund steht die soziale Integration der Kinder mit sonderpädagogischem Förderbedarf in die Gemeinschaft der Gleichaltrigen. Wesentlich für das Gelingen von sozialer Integration ist auch die Einbeziehung und Information aller Erziehungsberechtigten der Schülerinnen und Schüler der Klasse.
 
-In der Regel wird der Lehrplan der Grundschule den Ausgangspunkt der Lernplanung bilden. Beim gemeinsamen Unterricht von behinderten und nichtbehinderten Kindern können sowohl der Lehrplan der Grundschule als auch der Lehrplan einer Sonderschule - auch unterschiedlicher Schulstufen - insgesamt oder für einzelne Unterrichtsgegenstände zur Anwendung kommen und somit die Grundlage für die Unterrichtsplanung bilden. Maßgeblich dafür sind die individuellen Lernvoraussetzungen der Kinder und ihre spezifischen Bedürfnisse, um eine Über- oder Unterforderung auszuschließen.
+In der Regel wird der Lehrplan der Grundschule den Ausgangspunkt der Lernplanung bilden. Beim gemeinsamen Unterricht von behinderten und nichtbehinderten Kindern können sowohl der Lehrplan der Grundschule als auch der Lehrplan einer Sonderschule – auch unterschiedlicher Schulstufen – insgesamt oder für einzelne Unterrichtsgegenstände zur Anwendung kommen und somit die Grundlage für die Unterrichtsplanung bilden. Maßgeblich dafür sind die individuellen Lernvoraussetzungen der Kinder und ihre spezifischen Bedürfnisse, um eine Über- oder Unterforderung auszuschließen.
 
 Der Feststellung des sonderpädagogischen Förderbedarfes während des Unterrichtsjahres hat das Ausschöpfen aller zur Verfügung stehenden Fördermaßnahmen voranzugehen. Schulische Integration ist ein Entwicklungsprozess, der von den Lehrerinnen und Lehrern Offenheit für geänderte Unterrichtssituationen und die Bereitschaft zur Zusammenarbeit (gemeinsame Planung; Abstimmung der Ziele und methodisch-didaktischen Maßnahmen im Unterricht; gemeinsame Verantwortung für alle Kinder) verlangt. Integrativer Unterricht bietet aber auch Gelegenheit, neue Wege des schulischen Lernens zu gehen und jene Unterrichtsqualitäten zu entwickeln, die in Zukunft im Sinne des lebensbegleitenden Lernens an Bedeutung gewinnen werden.
 
 Der Rahmencharakter der Lehrpläne für die Grundschule (Volksschule, Sonderschule) eröffnet die Möglichkeit auf unterschiedliche Situationen hilfreich, ermutigend und individualisierend einzugehen, um bei der Leistungsfeststellung die Schülerinnen und Schüler in ihrem Selbstwertgefühl, ihrem Selbstvertrauen und in ihrer Erfolgszuversicht zu stärken.
 
-- 8. Unterrichtsprinzipien
+### 8. Unterrichtsprinzipien
 
 Der Schule sind viele Bildungs- und Erziehungsaufgaben gestellt, die nicht einem Unterrichtsgegenstand oder wenigen Unterrichtsgegenständen zugeordnet werden können, sondern nur fächerübergreifend im Zusammenwirken vieler oder aller Unterrichtsgegenstände zu bewältigen sind. Kennzeichnend für diese Bildungs- und Erziehungsaufgaben ist, dass sie in besonderer Weise die Grundsätze der Lebensbezogenheit und Anschaulichkeit und die Konzentration der Bildung berücksichtigen; kennzeichnend für sie ist ferner, dass sie nicht durch Lehrstoffangaben allein beschrieben werden können, sondern als Kombination stofflicher, methodischer und erzieherischer Anforderungen zu verstehen sind; und schließlich, dass sie unter Wahrung ihres interdisziplinären Charakters jeweils in bestimmten Unterrichtsgegenständen oder Teilen von Unterrichtsgegenständen einen stofflichen Schwerpunkt besitzen.
 
-Als solche Bildungs- und Erziehungsaufgaben, die
+Als solche Bildungs- und Erziehungsaufgaben, die auch “Unterrichtsprinzipien” genannt werden, sind aufzufassen:
 
-auch “Unterrichtsprinzipien” genannt werden, sind aufzufassen:
+- – Gesundheitserziehung,
 
-  - - Gesundheitserziehung,
+- – Leseerziehung,
 
-  - - Leseerziehung,
+- – Medienerziehung,
 
-  - - Medienerziehung,
+- – Musische Erziehung,
 
-  - - Musische Erziehung,
+- – Politische Bildung (einschließlich Friedenserziehung),
 
-  - - Politische Bildung (einschließlich Friedenserziehung),
+- – Interkulturelles Lernen,
 
-  - - Interkulturelles Lernen,
+- – Sexualerziehung,
 
-  - - Sexualerziehung,
+- – Sprecherziehung,
 
-  - - Sprecherziehung,
+- – Erziehung zum Umweltschutz,
 
-  - - Erziehung zum Umweltschutz,
+- – Verkehrserziehung,
 
-  - - Verkehrserziehung,
+- – Wirtschaftserziehung (einschließlich Sparerziehung und Konsumentenerziehung),
 
-  - - Wirtschaftserziehung (einschließlich Sparerziehung und Konsumentenerziehung),
-
-  - - Erziehung zur Gleichstellung von Frauen und Männern.
+- – Erziehung zur Gleichstellung von Frauen und Männern.
 
 Die Umsetzung der Unterrichtsprinzipien im Schulalltag erfordert eine wirksame Koordination der Unterrichtsgegenstände unter Ausnützung ihrer Querverbindungen, den Einsatz geeigneter zusätzlicher Unterrichtsmittel und allenfalls die gelegentliche Heranziehung außerschulischer Fachleute. Für diese Umsetzung bieten sich vor allem projektorientierter Unterricht und Formen offenen Unterrichts an. Die Unterrichtsprinzipien sollten jedoch nicht eine Vermehrung des Lehrstoffs bewirken, sondern zu einer intensiven Durchdringung und gezielten Auswahl des im Lehrplan beschriebenen Lehrstoffs beitragen. Unterrichtsprinzipien bleiben auch gleichbedeutend, wenn in bestimmten Schulstufen zur selben Thematik eigene Unterrichtsgegenstände geführt werden.
 
-- 9. Entscheidungsfreiräume im Lehrplan - Methodenfreiheit und Methodengerechtheit
+### 9. Entscheidungsfreiräume im Lehrplan – Methodenfreiheit und Methodengerechtheit
 
 Der Rahmencharakter des Lehrplanes ermöglicht der Lehrerin bzw. dem Lehrer Entscheidungsfreiräume hinsichtlich der Auswahl und Gewichtung, der zeitlichen Verteilung, der Konkretisierung und Strukturierung der Lehrstoffe sowie hinsichtlich der Festlegung der Unterrichtsmethoden und -mittel nach verschiedenen didaktischen Gesichtspunkten. Durch die Anwendung von Lehrplanteilen verschiedener Schulstufen bzw. von Lehrplänen verschiedener Schularten (Volksschule, Sonderschule) gemäß § 17 Abs. 4 des Schulunterrichtsgesetzes erwächst der Lehrerin bzw. dem Lehrer eine verantwortungsvolle Aufgabe zur Sicherung der Kontinuität der individuellen Lernentwicklung.
 
@@ -334,19 +322,17 @@ Aus der Entscheidungsfreiheit der Lehrerin bzw. des Lehrers hinsichtlich der Unt
 
 Für die Auswahl und Gewichtung der Lehrstoffe innerhalb der einzelnen Pflichtgegenstände, verbindlichen und unverbindlichen Übungen ist Ausgewogenheit anzustreben; soziale, emotionale, intellektuelle und körperliche Bildung stehen in engem Zusammenhang und sind daher entsprechend zu berücksichtigen. Außerdem sollen bei der Auswahl und Gewichtung der Lehrstoffe und Unterrichtsmittel beachtet werden:
 
-- - die Berücksichtigung des Lernstandes der Klasse im Allgemeinen sowie einzelner Schülerinnen und Schüler im Besonderen;
+- – die Berücksichtigung des Lernstandes der Klasse im Allgemeinen sowie einzelner Schülerinnen und Schüler im Besonderen;
 
-- - die Berücksichtigung des sozialen und kulturellen Umfeldes des Kindes und der Schule sowie aktueller Anlässe;
+- – die Berücksichtigung des sozialen und kulturellen Umfeldes des Kindes und der Schule sowie aktueller Anlässe;
 
-- - das Vermeiden von Überlastungen bzw. Überforderungen der Schülerin bzw. des Schülers durch zu umfangreiche, verfrühte oder zu komprimierte Anforderungen, die sowohl der notwendigen Vertiefung und Verinnerlichung von Lern- und Bildungsinhalten als auch einer ausgewogenen Persönlichkeitsentwicklung hinderlich sind;
+- – das Vermeiden von Überlastungen bzw. Überforderungen der Schülerin bzw. des Schülers durch zu umfangreiche, verfrühte oder zu komprimierte Anforderungen, die sowohl der notwendigen Vertiefung und Verinnerlichung von Lern- und Bildungsinhalten als auch einer ausgewogenen Persönlichkeitsentwicklung hinderlich sind;
 
-- - die Berücksichtigung exemplarischer Lehrstoffe, das heißt solcher Inhalte, die in besonderer Weise geeignet erscheinen, grundlegende und bedeutsame Einsichten und Erkenntnisse, Fertigkeiten und Fähigkeiten, Erfahrungen und Erlebnisse auf andere Sachverhalte zu übertragen;
+- – die Berücksichtigung exemplarischer Lehrstoffe, das heißt solcher Inhalte, die in besonderer Weise geeignet erscheinen, grundlegende und bedeutsame Einsichten und Erkenntnisse, Fertigkeiten und Fähigkeiten, Erfahrungen und Erlebnisse auf andere Sachverhalte zu übertragen;
 
-- - das Nutzen moderner Kommunikations- und Informationstechniken (nach Maßgabe der ausstattungsmäßigen Gegebenheiten an der Schule).
+- – das Nutzen moderner Kommunikations- und Informationstechniken (nach Maßgabe der ausstattungsmäßigen Gegebenheiten an der Schule).
 
-  - 10. Zusammenarbeit mit Erziehungsberechtigten, schulischen und
-
-außerschulischen Einrichtungen
+### 10. Zusammenarbeit mit Erziehungsberechtigten, schulischen und außerschulischen Einrichtungen
 
 Im Hinblick auf die vielfältigen Aufgaben der Grundschule ist der enge Kontakt zwischen Lehrerin bzw. Lehrer und Eltern besonders wichtig. Lehrerinnen bzw. Lehrer und Eltern sollten insbesondere über Maßnahmen beraten, die erforderlich sind, um eine bestmögliche Förderung der Kinder sicherzustellen. Diese Zusammenarbeit wird in besonderem Maße gefördert, wenn die Eltern auch an der Gestaltung schulischer Aktivitäten mitwirken.
 
@@ -362,7 +348,7 @@ Für die individuelle Förderung der Kinder in der Vorschulstufe sowie in den we
 
 Wertvolle Hilfestellung kann durch den schulpsychologischen Dienst, die Schulärztin bzw. den Schularzt und allenfalls weiteren in der Klasse beschäftigten Lehrerinnen und Lehrern sowie gegebenenfalls durch Sonderpädagogische Zentren usw. erfolgen.
 
-  - 11. Schuleintritt
+### 11. Schuleintritt
 
 Einer pädagogischen Gestaltung der Schuleingangsphase kommt besondere Bedeutung zu. In Zusammenarbeit mit den Erziehungsberechtigten und vorschulischen Institutionen soll der Schuleintritt möglichst harmonisch erfolgen.
 
@@ -376,7 +362,7 @@ Erfahrungsaustausch zwischen Lehrerinnen, Lehrern und Eltern kann widersprüchli
 
 Derartige Ziele werden nur dann erreichbar sein, wenn im Sinne der Schulpartnerschaft (siehe die §§ 62, 63a sowie § 19 Abs. 8 des Schulunterrichtsgesetzes) die Zusammenarbeit zwischen Schule und Elternhaus sowie ein entsprechendes Vertrauensverhältnis gegeben sind.
 
-  - 12. Schulübertritt
+### 12. Schulübertritt
 
 Der pädagogischen Gestaltung des Schulübertritts kommt besondere Bedeutung zu. In Zusammenarbeit mit den Erziehungsberechtigten und den weiterführenden Schulen soll der Schulübertritt möglichst harmonisch erfolgen.
 
@@ -386,9 +372,7 @@ Möglichst häufige Kommunikation zwischen den Lehrerinnen und Lehrern sowie den
 
 Im Sinne der Aktivierung und Motivierung, aber auch des Sozialen Lernens der Schülerinnen und Schüler kann die Kenntnis über die Arbeitsweisen in den weiterführenden Schulen wesentlich zum Gelingen des Schulübertritts beitragen. Die Schülerinnen und Schüler sollen auf die neue Lernwelt vorbereitet werden.
 
-  - 13. Lehrplan-Zusatz “Deutsch für Schülerinnen und Schüler mit
-
-nichtdeutscher Muttersprache”
+### 13. Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“
 
 Der Lehrplan-Zusatz “Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache” ist in Verbindung mit dem Lehrplan “Deutsch, Lesen, Schreiben” bzw. “Deutsch, Lesen” Grundlage für das Lehren und Lernen von Deutsch als Zweitsprache.
 
@@ -398,67 +382,67 @@ Der Lehrplan-Zusatz “Deutsch für Schülerinnen und Schüler mit nichtdeutsche
 
 Der Lehrplan-Zusatz “Deutsch für Schülerinnen und Schüler mit nichtdeutscher Muttersprache” ist im Wesentlichen als Differenzierungs- und Individualisierungshilfe für einen Unterricht zu verstehen, der sich immer auch an den Lernzielen und Vermittlungsformen des allgemeinen Lehrplanes für Deutsch orientiert. Dies ist schon allein deshalb erforderlich, weil Schülerinnen bzw. Schüler mit nichtdeutscher Muttersprache in vielen Fällen in einem mehr oder weniger großen Ausmaß am Unterricht in “Deutsch, Lesen, Schreiben” bzw. “Deutsch, Lesen” teilnehmen bzw. in diesen immer wieder einbezogen werden. Die unterrichtspraktische Verklammerung zwischen einzelnen Teilbereichen des Lehrplanes für Deutsch mit jenen des Lehrplan-Zusatzes wird mit zunehmender Lernzeit wachsen und zu fließenden Übergängen führen. Hinsichtlich der Volksschuloberstufe siehe Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung.
 
-  - 14. Schulautonome Lehrplanbestimmungen
+### 14. Schulautonome Lehrplanbestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) sind in der 1. bis 4. Schulstufe der Grundschule im Bereich des Pflichgegenstandes Leibesübungen sowie im Bereich der unverbindlichen Übungen vorgesehen. In der Volksschuloberstufe sind schulautonome Lehrplanbestimmungen auch im Bereich der Pflichtgegenstände und Freigegenstände sowie des Förderunterrichts im 4. und 6. bis 8. Teil vorgesehen.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) sind in der 1. bis 4. Schulstufe der Grundschule im Bereich der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”) und der unverbindlichen Übungen vorgesehen. Die Gesamtwochenstundenzahl für die einzelnen Schulstufen ist in einem Rahmen vorgegeben. Innerhalb dieses Rahmens können in den einzelnen Pflichtgegenständen die Wochenstunden pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens zwei Wochenstunden, erhöht bzw. verringert werden. Die gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig.
 
 Schulautonome Lehrplanbestimmungen haben sich an der jeweiligen Bedarfs- und Problemsituation in einer Klasse oder Schule an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen zu orientieren und haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
-Soweit im Rahmen schulautonomer Lehrplanbestimmungen für die Volksschuloberstufe in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Unterrichtsgegenstände vorgesehen werden, für die dieser Lehrplan keinen Lehrstoff enthält, haben die schulautonomen Lehrplanbestimmungen auch die diesbezüglichen Bestimmungen zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzlich Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
+Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzlich Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
 
-  - 1. Im Rahmen des Konzeptes der Allgemeinbildung ist ein breit gefächertes Bildungsangebot sicherzustellen, das die Vielfalt von Begabungen und Interessen berücksichtigt und zu frühe Spezialisierungen vermeidet.
+- 1. Im Rahmen des Konzeptes der Allgemeinbildung ist ein breit gefächertes Bildungsangebot sicherzustellen, das die Vielfalt von Begabungen und Interessen berücksichtigt und zu frühe Spezialisierungen vermeidet.
 
-  - 2. Allgemeinbildung schließt eine zu frühe, einengende Ausrichtung an möglichen Schul- und Berufslaufbahnen durch spezielle Vorbereitungs- und Qualifikationsangebote aus. Dies steht nicht im Widerspruch zum Bedarf nach erweiterten und intensivierten Angeboten zur Berufsorientierung und Schullaufbahnberatung.
+- 2. Allgemeinbildung schließt eine zu frühe, einengende Ausrichtung an möglichen Schul- und Berufslaufbahnen durch spezielle Vorbereitungs- und Qualifikationsangebote aus. Dies steht nicht im Widerspruch zum Bedarf nach erweiterten und intensivierten Angeboten zur Berufsorientierung und Schullaufbahnberatung.
 
-  - 3. Auf die Bildungsaufgabe der Volksschule und die Übertrittsmöglichkeiten ist Bedacht zu nehmen.
+- 3. Auf die Bildungsaufgabe der Volksschule und die Übertrittsmöglichkeiten ist Bedacht zu nehmen.
 
-  - 4. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schülerinnen und Schüler berücksichtigende Erweiterung zu handeln, die nicht Bildungsinhalte anderer Schularten in wesentlichen Bereichen vorwegnehmen darf.
+- 4. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schülerinnen und Schüler berücksichtigende Erweiterung zu handeln, die nicht Bildungsinhalte anderer Schularten in wesentlichen Bereichen vorwegnehmen darf.
 
 Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztägige Schulformen (Z 15) festgelegte Ausmaß der gegenstandsbezogenen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsgemäße Gegebenheiten mit zwei oder vier Wochenstunden festgesetzt werden. Bei zwei Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit sechs Wochenstunden; bei vier Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit zwei Wochenstunden.
 
-  - 15. Betreuungsplan für ganztägige Schulformen
+### 15. Betreuungsplan für ganztägige Schulformen
 
-    - a) Vorschulstufe
+### a) Vorschulstufe
 
 Abschnitt I Z 14 (Schulautonome Lehrplanbestimmungen) letzter Absatz und lit. b [Grundstufe I (einschließlich gemeinsamer Führung) und Grundstufe II] finden mit der Maßgabe Anwendung, dass sich die gegenstandsbezogene Lernzeit im Sinne eines zeitgemäßen Vorschulunterrichtes primär auf verbindliche Übungen bezieht.
 
-    - b) Grundstufe I (einschließlich gemeinsamer Führung) und Grundstufe II
+### b) Grundstufe I (einschließlich gemeinsamer Führung) und Grundstufe II
 
 An ganztägigen Schulformen (§ 8d des Schulorganisationsgesetzes) hat der Betreuungsteil wie der Unterrichtsteil zur Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes beizutragen. Er umfasst die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung).
 
 Folgende Ziele sind im Rahmen der ganztägigen Schulform anzustreben:
 
-- - Lernmotivation und Lernunterstützung,
+- – Lernmotivation und Lernunterstützung,
 
-- - Soziales Lernen,
+- – Soziales Lernen,
 
-- - Kreativität,
+- – Kreativität,
 
-- - Anregung zu sinnvoller Freizeitgestaltung und
+- – Anregung zu sinnvoller Freizeitgestaltung und
 
-- - Rekreation.
+- – Rekreation.
 
-Lernmotivation und Lernunterstützung:
+### Lernmotivation und Lernunterstützung:
 
 Die Lernbereitschaft und Lernmotivation der Schülerinnen und Schüler soll sowohl durch gezielte individuelle Förderung als auch durch partnerschaftliche Lernformen erhöht werden. Dabei ist auf ihre jeweiligen Interessen und Möglichkeiten Bedacht zu nehmen. Lern- und Arbeitstechniken sind situationsbezogen einzuüben bzw. anzuwenden.
 
-Soziales Lernen:
+### Soziales Lernen:
 
 Die ganztägige Schulform soll durch ihr vielgestaltiges Schulleben mehr Gelegenheit für soziales Lernen bieten und die Kontakte zwischen den Schülerinnen und Schülern (verschiedener Gesellschaftsschichten, Religionen, Kulturen uä.) intensivieren. Kontaktfähigkeit, Toleranz und sozial angemessene Begegnungsformen sollen weiterentwickelt und gefördert werden. Dabei sind die vor- und außerschulischen Erfahrungen der Schülerinnen und Schüler zu berücksichtigen.
 
-Kreativität:
+### Kreativität:
 
 Die ganztägige Schulform soll zusätzliche Möglichkeiten zur Entfaltung der Kreativität bieten.
 
-Anregung zu sinnvoller Freizeitgestaltung:
+### Anregung zu sinnvoller Freizeitgestaltung:
 
 Die ganztägige Schulform soll zu einem sinnvollen Freizeitverhalten (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien) führen. Dabei sollen vermehrt Haltungen und Einstellungen, aber auch Fähigkeiten und Fertigkeiten erworben und gefördert werden, die über die Schulzeit hinaus positive Wirkung haben sollen.
 
-Rekreation:
+### Rekreation:
 
 Die Schülerinnen und Schüler sollen ihre elementaren Bedürfnisse nach Bewegung, Sich-zurückziehen-Können und Erholung auch bei geringeren räumlichen und zeitlichen Möglichkeiten erfüllen können. Dies setzt allerdings ein Mindestmaß an Raum und Ausstattung voraus. Wo die Möglichkeit besteht, sollte auch für Aufenthalt im Freien gesorgt werden.
 
-Zur Verwirklichung dieser Ziele sind folgende Grundsätze zu beachten:
+### Zur Verwirklichung dieser Ziele sind folgende Grundsätze zu beachten:
 
 Auf die unterschiedlichen Interessen und Fähigkeiten aller Schülerinnen und Schüler ist durch Differenzierung und individuelle Zuwendung einzugehen. Sowohl lernschwache als auch überdurchschnittlich lernbefähigte Kinder sollten möglichst gezielt gefördert werden.
 
@@ -472,11 +456,11 @@ Die individuelle Lernzeit umfasst vier Wochenstunden (sofern sich aus Z 14 letzt
 
 Während der individuellen Lernzeit sind möglichst alle Hausübungen zu erledigen. Auf den unterschiedlichen Umfang der Hausübungen und das unterschiedliche Lerntempo ist zu achten.
 
-- c) Volksschuloberstufe
+### c) Volksschuloberstufe
 
 Für die Volksschuloberstufe siehe Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung.
 
-II. ALLGEMEINE BESTIMMUNGEN FÜR DIE VOLKSSCHULOBERSTUFE
+## II. ALLGEMEINE BESTIMMUNGEN FÜR DIE VOLKSSCHULOBERSTUFE
 
 Die verhältnismäßig gleichartige Zusammensetzung der Schülerjahrgänge der 1. bis 4. Schulstufe ist auf der Oberstufe der Volksschule nicht mehr gegeben. Der Übertritt von Schülerinnen bzw. Schülern in Hauptschulen und in allgemein bildende höhere Schulen bedingt sehr veränderte Leistungssituationen, besonders im Zusammenhang mit den verschiedenen Organisationsformen der wenig gegliederten Schulen. Da die örtlichen Gegebenheiten der einzelnen Oberstufen der Volksschule sehr verschieden sind, wird die Festlegung der Bildungs- und Lehraufgaben sowie des Lehrstoffes der einzelnen Pflichtgegenstände den Landesschulräten übertragen, wobei sich diese am Lehrplan der Hauptschule, Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung zu orientieren haben. In den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache hat diese Orientierung an den Anforderungen für die II. Leistungsgruppe zu erfolgen. In Klassen, die mehrere Schulstufen in sich vereinigen, ist der Lehrstoff so weit wie möglich in gleichwertigen Jahreswechselfolgen durchzunehmen. Auf diese Weise soll ein Zersplittern des Unterrichts vermieden werden. Das Lehrgut ist dabei so aufzuteilen, dass die jeweils neu hinzutretenden Schülerinnen bzw. Schüler den Anschluss an den jeweiligen Abschnitt der Wechselfolge ohne Schwierigkeiten finden können.
 
@@ -484,25 +468,27 @@ Im Hinblick auf eine abgerundete Bildung können zur Behandlung einzelner Bildun
 
 In ähnlicher Weise ist auf der 8. Schulstufe für die Förderung begabter Schülerinnen bzw. Schüler, besonders im Hinblick auf den Übertritt in weiterführende Schulen, zu sorgen.
 
+Im Übrigen finden die Bestimmungen der Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung, unter Bedachtnahme auf die organisatorischen Gegebenheiten sinngemäß Anwendung.
+
 ## DRITTER TEIL
 
 ## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-I. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE FÜR DIE GRUNDSCHULE
+## I. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE FÜR DIE GRUNDSCHULE
 
 Bei der Arbeit der Lehrerin bzw. des Lehrers in der Grundschule insbesondere in der Vorschulstufe sind
 
-- - das Aufgreifen von Lerngelegenheiten,
+- – das Aufgreifen von Lerngelegenheiten,
 
-- - das Arrangieren von Lernsituationen und
+- – das Arrangieren von Lernsituationen und
 
-- - das Organisieren von Lernprozessen
+- – das Organisieren von Lernprozessen
 
 von besonderer Bedeutung.
 
 Mit den folgenden didaktischen Grundsätzen sollen wesentliche und kennzeichnende Merkmale eines kind- und grundschulgemäßen Unterrichts charakterisiert werden:
 
-- 1. Kindgemäßheit und Berücksichtigung der Lernvoraussetzungen
+### 1. Kindgemäßheit und Berücksichtigung der Lernvoraussetzungen
 
 Die Grundschullehrerin bzw. der Grundschullehrer hat den Unterricht grundsätzlich am Kind zu orientieren, an seinen Lernmöglichkeiten und -grenzen im Spannungsfeld von dem, was es braucht, und dem, was es will. Dies bedeutet auch, dass den Kindern ein ihrem Alter und ihrer Entwicklung entsprechendes Maß an Mitwirkung bei der Vorbereitung und Durchführung des Unterrichts wie bei der Gestaltung des Schullebens insgesamt eingeräumt wird.
 
@@ -512,7 +498,7 @@ Die Unterschiedlichkeiten der Kinder betreffen im Einzelnen ihr Lerntempo, ihre 
 
 Bei der Unterrichtsgestaltung ist darauf zu achten, dass dem besonderen Bewegungsbedürfnis des Kindes Rechnung getragen wird. Es gibt zahlreiche Lernsituationen, die keinerlei Sitzzwang erfordern. Schulkurzturnen wie gymnastische Übungen, Bewegungsspiele und andere motorische Aktivitäten sind in den Unterricht einzubauen. Besondere Bedeutung kommt auch der Pausengestaltung zu. Bei der Bemessung der Hausübungen muss darauf Bedacht genommen werden, dass auch langsamen und lernschwachen Kindern genügend Zeit für Bewegung und Spiel bleibt.
 
-- 2. Soziales Lernen
+### 2. Soziales Lernen
 
 Soziales Lernen hat wie alles Lernen in der Schule Gegenwarts- und Zukunftsbedeutung. Die Entwicklung der sozialen Fähigkeiten spielt im Lebensvollzug des Kindes und des Erwachsenen eine ebenso bedeutende Rolle wie seine Kenntnisse und Fertigkeiten. Zielorientiertes soziales Lernen greift geeignete Situationen auf und ist um eine kontinuierliche Lernentwicklung bemüht.
 
@@ -528,13 +514,13 @@ Klasse und Schule sollen von Lehrerinnen bzw. Lehrern sowie Schülerinnen bzw. S
 
 Der Weg führt dabei von der Entwicklung möglichst vieler positiver Ich-Du-Beziehungen zwischen Schülerinnen, Schülern und zwischen einzelnen Schülerinnen bzw. Schülern und der Lehrerin bzw. dem Lehrer über den Aufbau eines Wir-Bewusstseins zur gemeinsamen Verantwortung aller für alle in der Klasse oder Lerngruppe, zum Mitleben in einer lebendigen Schulgemeinschaft und zum Verständnis für andere größere Sozialgebilde des Lebens. Soziales Lernen erhält besonders große Bedeutung und Chance, wenn Kinder mit unterschiedlichen Lernvoraussetzungen, Kinder unterschiedlicher Schulstufen, Kinder mit unterschiedlicher Muttersprache, Kinder mit Behinderungen (Kinder mit sonderpädagogischem Förderbedarf) sowie Kinder mit speziellen Bedürfnissen gemeinsam unterrichtet werden.
 
-- 3. Lebensbezogenheit und Anschaulichkeit
+### 3. Lebensbezogenheit und Anschaulichkeit
 
 Die Grundsätze der Lebensbezogenheit und der Anschaulichkeit verlangen von der Lehrerin bzw. vom Lehrer, dass der Unterricht nach Möglichkeit von der konkreten Erlebniswelt des Kindes ausgeht und zu dieser auch wieder zurückführt. Veranschaulichung verlangt von der Lehrerin bzw. vom Lehrer, dass sie bzw. er die Lehrstoffe den Erfahrungen der Kinder zugänglich machen soll. Dies kann auf der Ebene der Sinneswahrnehmungen oder auf der Ebene der Vorstellungen geschehen. Inhalte können zum einen dadurch konkret erfahrbar gemacht werden, dass man sie ihrer Art entsprechend, zB durch Sehen, Hören usw., zugänglich macht, zum anderen, dass man sie durch Beispiele bzw. durch Nutzung der modernen allenfalls vorhandenen Informationstechniken vergegenwärtigt. Wo es für das Lernen sinnvoll erscheint, soll es mehr- bzw. vielsinnig angeregt werden. Von diesen Erfahrungen ausgehend, soll das Kind zum Denken und zur Abstraktion geführt werden. Lernprozesse des Erkennens und Verstehens, des Denkens und Abstrahierens werden oft durch die Auseinandersetzung mit der konkreten Wirklichkeit, oft aber auch durch Nachbildungen, Abbildungen oder Symbole ermöglicht.
 
 Die Lehrerin bzw. der Lehrer soll Lerngelegenheiten arrangieren bzw. aufgreifen, die das soziale, kulturelle und naturhafte Umfeld des Kindes und der Schule, die Alltagssituationen oder aktuelle Ereignisse bieten. Sie bzw. er wird versuchen, dem Kind die Bedeutsamkeit und Sinnhaftigkeit der Lehraufgaben und Lehrstoffe für sein gegenwärtiges und zukünftiges Leben zu vermitteln. Die Lebensbezogenheit drückt sich auch in der Verbundenheit der Schule und des Unterrichts mit dem Leben außerhalb der Schule aus.
 
-- 4. Konzentration der Bildung
+### 4. Konzentration der Bildung
 
 Die Schulerziehung hat den ganzen Menschen zu bilden und darf keinen Seinsbereich, vom Körperlichen bis zum Seelisch-Geistigen, vernachlässigen.
 
@@ -542,7 +528,7 @@ Im Hinblick auf das Bildungsgut der Schule bedeutet dies, dass der Stoff in grö
 
 Vom eher ganzheitlichen Erleben der Kinder ausgehend, wird die Wirklichkeit unter verschiedenen Aspekten betrachtet. Damit wird, ausgehend vom vorfachlichen Unterricht auf der Grundstufe I, auf der Grundstufe II allmählich zu einem stärker fachlich gegliederten Unterricht fortgeschritten. Zugleich werden der Lebenszusammenhang und der sachstrukturelle Zusammenhang eines Lehrstoffes bei seiner Vermittlung berücksichtigt.
 
-- 5. Sachgerechtheit
+### 5. Sachgerechtheit
 
 Die Lehrerin bzw. der Lehrer hat im Unterricht den Anspruch der Sache zur Geltung zu bringen, hiebei ist Sachrichtigkeit grundsätzlich erforderlich, auch wenn aus psychologischen bzw. methodischen Gründen Vereinfachungen geboten sind.
 
@@ -550,7 +536,7 @@ Außerdem ist der Unterricht so zu führen, dass die Schülerin bzw. der Schüle
 
 Sachgerechtheit und Kindgemäßheit sind einander notwendigerweise ergänzende, keinesfalls einander ausschließende oder widersprechende Grundsätze.
 
-- 6. Aktivierung und Motivierung
+### 6. Aktivierung und Motivierung
 
 In allen Bereichen des Unterrichts sollen, wo immer möglich, spontanes Interesse, Neugierverhalten, Wissensbedürfnis und Leistungsbereitschaft der Schülerin bzw. des Schülers geweckt und gepflegt werden.
 
@@ -560,7 +546,7 @@ Das Erlernen und Beherrschen von verschiedenen Arbeits- bzw. Lerntechniken ist e
 
 Die medienspezifischen Vorteile moderner Kommunikations- und Informationstechniken können zur Aktivierung und Motivierung beitragen (Einsatz nach Maßgabe der ausstattungsmäßigen Gegebenheiten an der Schule).
 
-- 7. Individualisieren, Differenzieren und Fördern
+### 7. Individualisieren, Differenzieren und Fördern
 
 In der Grundschule unterscheiden sich die Schülerinnen und Schüler, insbesondere die Schulanfängerinnen und Schulanfänger hinsichtlich des Entwicklungsstandes des Sozialverhaltens, der Kommunikationsfähigkeit, der Selbstständigkeit, der Interessen, der Motivation, des Vorwissens, der Lernfähigkeit, der Arbeitshaltung ua., wie kaum in einer anderen Schulart.
 
@@ -580,13 +566,13 @@ Differenzierungsmaßnahmen beziehen sich auf Schülergruppen und Individualisier
 
 Als mögliche Verfahren bieten sich ua. an:
 
-- - Unterschiede in der Aufgabenstellung (zB Anzahl der Aufgaben, Zeitaufwand, Schwierigkeitsgrad, Anzahl der Wiederholungen);
+- – Unterschiede in der Aufgabenstellung (zB Anzahl der Aufgaben, Zeitaufwand, Schwierigkeitsgrad, Anzahl der Wiederholungen);
 
-- - unterschiedliche Sozialformen;
+- – unterschiedliche Sozialformen;
 
-- - unterschiedliche Medien und Hilfsmittel;
+- – unterschiedliche Medien und Hilfsmittel;
 
-- - unterschiedliche Hilfestellung durch Lehrpersonen und Kinder.
+- – unterschiedliche Hilfestellung durch Lehrpersonen und Kinder.
 
 Die Realisierung der Individualisierung, der inneren Differenzierung und Förderung wird durch eine entsprechende Ausstattung der Schule bzw. der Klasse mit Arbeitsmitteln, technischen Medien, modernen Informations- und Kommunikationsmedien usw. unterstützt.
 
@@ -598,7 +584,7 @@ Zur Unterstützung von Förderungsmaßnahmen sowie vor schwer wiegenden Entschei
 
 Wertvolle Hilfestellung wird dabei vor allem durch den schulpsychologischen Dienst erfolgen.
 
-- 8. Sicherung und Kontrolle des Unterrichtsertrages
+### 8. Sicherung und Kontrolle des Unterrichtsertrages
 
 Die Schulanfängerinnen und Schulanfänger kommen im Allgemeinen mit einer hohen Lernbereitschaft in die Schule. Eine wichtige Aufgabe der Grundschule ist es, diese ursprüngliche Lernbereitschaft der Kinder weiterzuentwickeln und damit ihre Lernfähigkeit zu fördern.
 
@@ -610,7 +596,7 @@ Lernkontrolle und Beobachtung der Schülerleistung dienen der Lehrerin bzw. dem 
 
 Die schulische Leistungsbereitschaft von Kindern wird wesentlich von ihrem Selbstwertgefühl, ihrem Selbstvertrauen und ihrer Erfolgszuversicht bestimmt. Leistungsbeurteilungen haben daher äußerst behutsam zu erfolgen. Der Rahmencharakter des Grundschullehrplanes eröffnet für eine ermutigende, hilfreiche und individualisierende Leistungsfeststellung und Leistungsbeurteilung ausreichende Möglichkeiten.
 
-- 9. Didaktische Hinweise für den zweisprachigen Unterricht
+### 9. Didaktische Hinweise für den zweisprachigen Unterricht
 
 Zweisprachiger Unterricht hat grundsätzlich davon auszugehen, dass beim Spracherwerb und bei der Spracherweiterung dem jeweiligen familialen Hintergrund sowie dem sprachlichen Umfeld der Schule außerordentlich hohe Bedeutung zukommt.
 
@@ -622,521 +608,351 @@ Es sollte beachtet werden, dass auch die emotionalen, kommunikativen und emanzip
 
 Ausgangspunkte für methodisch-didaktische Überlegungen sind daher einerseits die sprachlichen Lernvoraussetzungen der Schülerinnen bzw. Schüler und andererseits die unterschiedlichen Möglichkeiten beide Sprachen zu gebrauchen:
 
-- - Beobachtung und Einschätzung der individuellen sprachlichen Vorerfahrungen der Kinder;
+- – Beobachtung und Einschätzung der individuellen sprachlichen Vorerfahrungen der Kinder;
 
-- - Vertrauen in die eigene Sprechfähigkeit wecken bzw. Hemmungen bei der Verwendung beider Sprachen abbauen;
+- – Vertrauen in die eigene Sprechfähigkeit wecken bzw. Hemmungen bei der Verwendung beider Sprachen abbauen;
 
-- - Sprechanlässe aus unmittelbaren Lebenssituationen des Kindes herleiten (zB Einbeziehung von Eltern bzw. Erziehungsberechtigten, Großeltern, von Verwandten, außerschulischen Fachleuten; Lernanlässe außerhalb der Klasse);
+- – Sprechanlässe aus unmittelbaren Lebenssituationen des Kindes herleiten (zB Einbeziehung von Eltern bzw. Erziehungsberechtigten, Großeltern, von Verwandten, außerschulischen Fachleuten; Lernanlässe außerhalb der Klasse);
 
-- - didaktische Analyse des sprachlichen und sozialen Umfeldes des Kindes als Grundlage für die Planung typischer, kommunikativer Sprechanlässe;
+- – didaktische Analyse des sprachlichen und sozialen Umfeldes des Kindes als Grundlage für die Planung typischer, kommunikativer Sprechanlässe;
 
-- - spontane Sprechanlässe im Schulalltag aufgreifen (Mitteilung von Gefühlen, Konflikten usw.);
+- – spontane Sprechanlässe im Schulalltag aufgreifen (Mitteilung von Gefühlen, Konflikten usw.);
 
-- - die Sprache der Lehrerin bzw. des Lehrers hat Vorbildwirkung und leistet auch einen Beitrag zur Sprachentwicklung der Schülerinnen bzw. Schüler;
+- – die Sprache der Lehrerin bzw. des Lehrers hat Vorbildwirkung und leistet auch einen Beitrag zur Sprachentwicklung der Schülerinnen bzw. Schüler;
 
-- - Ausweitung der kommunikativen Fähigkeiten durch besondere Wertschätzung der Herkunftssprache/n sowie durch eine behutsame Hinführung in Richtung der Standardsprachen;
+- – Ausweitung der kommunikativen Fähigkeiten durch besondere Wertschätzung der Herkunftssprache/n sowie durch eine behutsame Hinführung in Richtung der Standardsprachen;
 
-- - Aufgreifen regionaler, sprachlicher und sozialer, aber auch kultureller und historischer Gegebenheiten.
+- – Aufgreifen regionaler, sprachlicher und sozialer, aber auch kultureller und historischer Gegebenheiten.
 
-II. DIDAKTISCHE GRUNDSÄTZE DER VOLKSSCHULOBERSTUFE
+## II. DIDAKTISCHE GRUNDSÄTZE DER VOLKSSCHULOBERSTUFE
 
 Die didaktischen Grundsätze der Volksschuloberstufe orientieren sich an jenen der Hauptschule (Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung).
 
 ## VIERTER TEIL
 
-## GESAMTSTUNDENZAHL UND STUNDENAUSMASS DER PFLICHTGEGENSTÄNDE,
+## GESAMTSTUNDENZAHL UND STUNDENAUSMASS DER PFLICHTGEGENSTÄNDE, DER VERBINDLICHEN ÜBUNGEN, DES FÖRDERUNTERRICHTES, DER FREIGEGENSTÄNDE UND UNVERBINDLICHEN ÜBUNGEN
 
-## DER VERBINDLICHEN ÜBUNGEN, DES FÖRDERUNTERRICHTES, DER
+### a) Stundentafel der Vorschulstufe
 
-FREIGEGENSTÄNDE UND UNVERBINDLICHEN ÜBUNGEN
+| Verbindliche Übungen/obvezne vaje | Klasse |
 
-a) Stundentafel der Vorschulstufe
+| Religion/verouk | 2 |
 
-____________________________________________________________________
+| Sachbegegnung/sre /Dokumente/Bundesnormen/NOR40041600/image001.png anje s stvarnim svetom | 1,5–2 1) |
 
-Verbindliche Übungen/obvezne vaje Klasse
+| Verkehrserziehung/prometna vzgoja | 0,5 |
 
-____________________________________________________________________
+| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/jezik in govor, priprava na branje in pisanje | 3,5 |
 
-Religion/verouk 2
+| Mathematische Früherziehung/matematicna predvzgoja | 1,5 |
 
-Sachbegegnung/srecanje s stvarnim svetom 1,5-2 1)
+| Singen und Musizieren/petje in muziciranje | 1,5 |
 
-Verkehrserziehung/prometna vzgoja 0,5
+| Rhythmisch-musikalische Erziehung/ritmi /Dokumente/Bundesnormen/NOR40041600/image001.png noglasbena vzgoja | 1–1,5 1) |
 
-Sprache und Sprechen, Vorbereitung auf Lesen und
+| Bildnerisches Gestalten/likovno oblikovanje | 1 |
 
-Schreiben/jezik in govor, priprava na branje in
+| Werkerziehung/ro /Dokumente/Bundesnormen/NOR40041600/image001.png no delo | 1 |
 
-pisanje 3,5
+| Leibesübungen/telovadba | /Dokumente/Bundesnormen/NOR40041600/image002.png | 6–7 1) |
 
-Mathematische Früherziehung/matematicna predvzgoja 1,5
+| Spiel/igra |
 
-Singen und Musizieren/petje in muziciranje 1,5
+| Gesamtwochenstundenzahl/tedensko število ur | 20 |
 
-Rhythmisch-musikalische Erziehung/ritmicnoglasbena
+| Förderunterricht/pospeševalni pouk 2) |
 
-vzgoja 1-1,5 1)
+___________________
 
-Bildnerisches Gestalten/likovno oblikovanje 1
+1) Soweit in der Stundentafel nur alternative Wochenstundenzahlen oder Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben sind, erfolgt die Festlegung des Stundenausmaßes durch die Schulbehörde erster Instanz und dient insbesondere bei gemeinsamer Führung der Vorschulstufe mit der 1. bzw. 1. und 2. Schulstufe der Vermeidung von organisatorischen Problemen, die sich durch ein unterschiedliches Stundenausmaß der Vorschulstufe und den darauf folgenden Schulstufen ergeben können.
 
-Werkerziehung/rocno delo 1
+2) Siehe Z 3 der Bemerkungen zur Stundentafel der Vorschulstufe.
 
-Leibesübungen/telovadba )
+### Bemerkungen zur Stundentafel
 
-Spiel/igra ) 6-7 1)
+- 1. Die in der Stundentafel für die einzelnen verbindlichen Übungen angeführten Wochenstunden sind als Richtmaß aufzufassen, wobei die Aufteilung der zur Verfügung stehenden Zeit auf kleinere Lernsequenzen der Lehrerin bzw. dem Lehrer überlassen bleibt.
 
-____________________________________________________________________
+- 2. In der Vorschulstufe kann im Rahmen der verbindlichen Übung “Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben” eine besondere Förderung in der Muttersprache des Kindes im Ausmaß von drei Wochenstunden bei Bedarf parallel zum Unterricht in den verbindlichen Übungen bzw. ganz oder teilweise mit diesem gemeinsam geführt werden.
 
-Gesamtwochenstundenzahl/tedensko število ur 20
+- 3. Zur Förderung im Hinblick auf einen Wechsel können Förderangebote zur Anwendung kommen, wobei die in der Stundentafel der 1. bis 4. Schulstufe vorgesehene Gesamtwochenstundenzahl nicht überschritten werden soll.
 
-Förderunterricht/pospeševalni pouk 2)
+### b) Stundentafel der Grundschule
 
-____________________________________________________________________
+| Pflichtgegenstände/obvezni predmeti | Schulstufen und Wochenstunden 1) | Gesamt |
 
-- 1) Soweit in der Stundentafel nur alternative Wochenstundenzahlen
+| 1. | 2. | 3. | 4. |
 
-oder Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben sind, erfolgt die Festlegung des Stundenausmaßes durch die Schulbehörde erster Instanz und dient insbesondere bei gemeinsamer Führung der Vorschulstufe mit der 1. bzw. 1. und 2. Schulstufe der Vermeidung von organisatorischen Problemen, die sich durch ein unterschiedliches Stundenausmaß der Vorschulstufe und den darauf folgenden Schulstufen ergeben können.
+| Religion/verouk | 2 | 2 | 2 |
 
-- 2) Siehe Z 3 der Bemerkungen zur Stundentafel der Vorschulstufe.
+| Sachunterricht/stvarni pouk | 3 | 3 | 3 | 3 |
+
+| Deutsch, Slowenisch, Lesen, Schreiben/ nem /Dokumente/Bundesnormen/NOR40041600/image003.png ina, slovens /Dokumente/Bundesnormen/NOR40041600/image004.png c /Dokumente/Bundesnormen/NOR40041600/image004.png ina,branje, pisanje | 7 | 7 | 7 | 9–11 |
+
+| Mathematik/matematika | 4 | 4 | 4 | 4 |
+
+| Musikerziehung/glasbena vzgoja | 1 | 1 | 1 | 1 |
+
+| Bildnerische Erziehung/likovna vzgoja | 1 | 1 | 1 | 1–2 |
+
+| Technisches Werken/ tehnicno oblikovanje | /Dokumente/Bundesnormen/NOR40041600/image005.png | 1 | 1 | 2 | 1–2 |
+
+| Textiles Werken/ tekstilno |
+
+| Leibesübungen/telovadbaoblikovanje | 3 | 3 | 2 | 2 |
+
+| Verbindliche Übung/obvezna vaja |
+
+| Verkehrserziehung/prometna vzgoja | x 2) | x 2) | x 2) | x 2) |
+
+| Gesamtwochenstundenzahl/tedensko /Dokumente/Bundesnormen/NOR40041600/image006.png tevilo ur 1) | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
+
+| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40041600/image006.png evalni pouk 3) |
+
+| – fächerübergreifend/medpredmetno | 1 | 1 | 1 | 1 |
+
+| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40041600/image003.png ina | 1 | 1 | 1 | 1 |
+
+| Unverbindliche Übungen/neobvezne vaje |
+
+| 1. | Ermächtigung für schulautonome Lehrplanbestimmungen 4): |
+
+| Chorgesang/zborovsko petje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Spielmusik/instrumentalna glasba | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Leibesübungen/telovadba | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Darstellendes Spiel/igra | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Musikalisches Gestalten/glasbeno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Bildnerisches Gestalten/likovno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40041600/image007.png ivi tuji jezik | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40041600/image008.png evanje interesov in nadarjenosti | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+
+| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40041600/image003.png ini | 2-6 | 2-6 | 2-6 | 2-6 |
+
+| 2. | Soweit keine schulautonomen Lehrplanbestimmungen bestehen: |
+
+| Chorgesang/zborovsko petje | 2 | 2 | 2 | 2 |
+
+| Spielmusik/instrumentalna glasba | 1 | 1 | 1 | 1 |
+
+| Leibesübungen/telovadba | 2 | 2 | 2 |
+
+| Darstellendes Spiel/igra | 1 | 1 | 1 | 1 |
+
+| Musikalisches Gestalten/glasbeno oblikovanje | 2 | 2 | 2 | 2 |
+
+| Bildnerisches Gestalten/likovno oblikovanje | 2 | 2 | 2 | 2 |
+
+| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40041600/image007.png ivi tuji jezik | x 5) | x 5) | 1 | 1 |
+
+| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40041600/image008.png evanje interesov in nadarjenosti | 2 | 2 | 2 |
+
+| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40041600/image003.png ini | 2–6 | 2–6 | 2–6 | 2–6 |
+
+______________
+
+1) Durch schulautonome Lehrplanbestimmungen können innerhalb des vorgesehenen Rahmens die Wochenstunden in den einzelnen Pflichtgegenständen (ausgenommen ist der Pflichtgegenstand „Religion“) pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens zwei Wochenstunden, erhöht bzw. verringert werden. Die gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig. Siehe zweiter Teil, Abschnitt I Z 14 (Schulautonome Lehrplanbestimmungen).
+
+2) Zehn Jahresstunden, die im Rahmen der zur Verfügung stehenden Gesamtwochenstundenzahl der Unterrichtsgegenstände zu berücksichtigen sind. Die Gesamtwochenstundenzahl wird dadurch nicht verändert.
+
+3) Siehe Z 3 der Bemerkungen zur Stundentafel der Grundschule.
+
+4) Im Sinne einer flexiblen Organisation können die unverbindlichen Übungen bei schulautonomen Lehrplanbestimmungen geblockt oder im gleichen Wochenstundenausmaß während des ganzen Unterrichtsjahres geführt werden. „(1)“ bedeutet, dass eine unverbindliche Übung auch mit weniger als einer ganzen Wochenstunde geführt werden kann.
+
+5) 32 Jahresstunden, die im Rahmen der zur Verfügung stehenden Gesamtwochenstundenzahl der Unterrichtsgegenstände zu berücksichtigen sind. Die Gesamtwochenstundenzahl wird dadurch nicht verändert.
+
+### Bemerkungen zur Stundentafel der Grundschule:
+
+- 1. Die Bestimmungen des jeweiligen Lehrplanes der Volksschule, vierter Teil, betreffend die Bemerkungen zur Stundentafel der Grundschule (ausgenommen die Punkte 3 und 7) gelten auch für die oben angeführte Stundentafel, soweit im Minderheiten-Schulgesetz für Kärnten nicht anderes bestimmt ist.
+
+- 2. Soweit in der Stundentafel nur die Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben ist, erfolgt die Festlegung des Stundenausmaßes durch schulautonome Lehrplanbestimmungen; sofern keine schulautonome Festlegung getroffen wird, erfolgt diese durch die Schulbehörde erster Instanz.
+
+- 3. Der Förderunterricht in der Grundschule ist als fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf – für Schülerinnen bzw. Schüler, die eines zusätzlichen Lernangebotes bedürfen – anzubieten. Dieser Förderunterricht kann additiv oder integrativ durchgeführt werden. Bei der Feststellung der Förderbedürftigkeit durch die Lehrerin bzw. den Lehrer gemäß § 12 Abs. 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichtes, die Art der Förderung (schriftliches Förderkonzept) sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht (Deutsch, Slowenisch, Lesen, Schreiben und/oder Mathematik) anzugeben.
+
+- 4. Darüber hinaus ist gemäß § 16a Z 4 des Minderheiten-Schulgesetzes für Kärnten in Verbindung mit § 12 Abs. 7 des Schulunterrichtsgesetzes für zum zweisprachigen Unterricht angemeldete Schülerinnen und Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ein Förderunterricht in Slowenisch anzubieten.
+
+- 5. In den Volksschulen (Volksschulklassen, Volksschulabteilungen) mit deutscher und slowenischer Unterrichtssprache ist in der Grundschule die deutsche und die slowenische Sprache in allen Unterrichtsgegenständen in annähernd gleichem Ausmaß zu verwenden.
+
+### c) Stundentafel der Volksschuloberstufe:
+
+| Pflichtgegenstände/obvezni predmeti | Schulstufen und Wochenstunden 1) | Gesamt |
+
+| 5. | 6. | 7. | 8. |
+
+| Religion/verouk | 2 | 2 | 2 | 2 |
+
+| Deutsch/nem /Dokumente/Bundesnormen/NOR40041600/image003.png ina | /Dokumente/Bundesnormen/NOR40041600/image009.png | 25-29 | 25-29 | 26-31 | 28-32 |
+
+| Slowenisch/sloven /Dokumente/Bundesnormen/NOR40041600/image003.png ina |
+
+| Geschichte und Sozialkunde/zgodovina in dru /Dokumente/Bundesnormen/NOR40041600/image007.png boslovje |
+
+| Geographie und Wirtschaftskunde/zemljepis in gospodarstvo |
+
+| Mathematik/matematika |
+
+| Geometrisches Zeichnen/geometrijsko risanje |
+
+| Biologie und Umweltkunde/biologija in spoznavanje okolja |
+
+| Physik und Chemie/fizika in kemija |
+
+| Musikerziehung/glasbena vzgoja |
+
+| Bildnerische Erziehung/ likovna vzgoja |
+
+| Technisches Werken/tehni /Dokumente/Bundesnormen/NOR40041600/image008.png ko oblikovanje 1) |
+
+| Textiles Werken/tekstilno oblikovanje 1) |
+
+| Ernährung und Haushalt/prehrana in gospodinjstvo |
+
+| Leibesübungen/telovadba |
+
+| Berufsorientierung/poklicna orientacija | – | 0–1 | 0–1 | 1–2 | 1–4 2) |
+
+| Gesamtwochenstundenzahl/tedensko stevilo ur | 27-31 | 27-31 | 28-33 | 30-34 | 120 |
+
+| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40041600/image008.png evalni pouk |
+
+| – fächerübergreifend/medpredmetno | 1 | 1 | 1-2 | 1-2 |
+
+| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40041600/image008.png cina | 1 | 1 | 1 | 1 |
+
+| Freigegenstand/prosti predmet |
+
+| Lebende Fremdsprache/zivi tuji jezik |
+
+__________________
+
+1) Als alternativer Pflichtgegenstand.
+
+2) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 Bemerkungen zur Stundentafel
 
-  - 1. Die in der Stundentafel für die einzelnen verbindlichen Übungen angeführten Wochenstunden sind als Richtmaß aufzufassen, wobei die Aufteilung der zur Verfügung stehenden Zeit auf kleinere Lernsequenzen der Lehrerin bzw. dem Lehrer überlassen bleibt.
+- 1. Unterrichtsgegenstände mit einer Wochenstunde können mit zwei Stunden in jeder zweiten Woche während des ganzen Unterrichtsjahres geführt werden.
 
-  - 2. In der Vorschulstufe kann im Rahmen der verbindlichen Übung “Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben” eine besondere Förderung in der Muttersprache des Kindes im Ausmaß von drei Wochenstunden bei Bedarf parallel zum Unterricht in den verbindlichen Übungen bzw. ganz oder teilweise mit diesem gemeinsam geführt werden.
+- 2. Das Stundenausmaß für Religion in der geteilt geführten einklassigen Volksschule beträgt für die Untergruppe und für die Obergruppe je zwei Wochenstunden. In gleicher Weise ist die ungeteilte einklassige Volksschule für den Religionsunterricht in zwei Gruppen mit je zwei Wochenstunden zu teilen.
 
-  - 3. Zur Förderung im Hinblick auf einen Wechsel können Förderangebote zur Anwendung kommen, wobei die in der Stundentafel der 1. bis 4. Schulstufe vorgesehene Gesamtwochenstundenzahl nicht überschritten werden soll.
+- 2a. Die Festlegung der Stundenausmaße in den Pflichtgegenständen (mit Ausnahme des Pflichtgegenstandes Religion) erfolgt durch schulautonome Lehrplanbestimmungen; sofern keine schulautonomen Festlegungen getroffen werden, finden die durch zusätzliche Lehrplanbestimmungen des Landesschulrates für Kärnten erfolgten Festlegungen Anwendung.
 
-b) Stundentafel der Grundschule
+- 3. Der Förderunterricht in der Volksschuloberstufe ist als fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf anzubieten. Bei Feststellung der Förderbedürftigkeit durch den Lehrer gemäß § 12 Abs. 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichtes sowie der Unterrichtsgegenstand, auf den sich der Förderunterricht bezieht („Deutsch”, „Mathematik” und/oder „Lebende Fremdsprache”) anzugeben.
 
-____________________________________________________________________
+- 4. Darüber hinaus ist gemäß § 16 a Z 4 des Minderheiten-Schulgesetzes für Kärnten in Verbindung mit § 12 Abs. 7 des Schulunterrichtsgesetzes für zum zweisprachigen Unterricht angemeldete Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ein Förderunterricht in Slowenisch anzubieten.
 
-Pflichtgegenstände/obvezni Schulstufen und Wochenstunden
+- 5. Als Freigegenstand „Lebende Fremdsprache” ist jene Lebende Fremdsprache (ausgenommen Slowenisch) anzubieten, die für die nicht zum zweisprachigen Unterricht angemeldeten Schüler Pflichtgegenstand ist, wobei das für diesen Pflichtgegenstand vorgesehene Stundenausmaß maßgeblich ist. Der Besuch dieses Freigegenstandes ist im Rahmen des Pflichtgegenstandes zulässig.
 
-predmeti 1. 2. 3. 4.
+- 6. Durch schulautonome Lehrplanbestimmungen können bei Vorliegen folgender Bedingungen bis zu sechs Wochenstunden in zusätzliche Angebote umgewandelt werden:
 
-____________________________________________________________________
+  - – außerordentlich schwierige regionale Bedingungen (zB Erreichbarkeit der Schule) und
 
-Religion/verouk 2 2 2 2
+  - – ausreichende Nachfrage nach zusätzlichen Angeboten und
 
-Sachunterricht/stvarni pouk 3 3 3 3
+  - – Vorliegen eines anspruchsvollen Konzeptes, das der Förderung der Interessen, Begabungen und Lernmotivation der Schüler und der Steigerung der Vielfalt der Angebote, auch in Form eines wohnortnäheren Unterrichts, dient.
 
-Deutsch, Slowenisch, Lesen,
-
-Schreiben/nemšcina,
-
-slovenšcina, branje, pisanje 7 7 - -
-
-Deutsch, Slowenisch,
-
-Lesen/nemšcina, slovenšcina,
-
-branje - - 7 9-11
-
-Mathematik/matematika 4 4 4 4
-
-Musikerziehung/glasbena vzgoja 1 1 1 1
-
-Bildnerische Erziehung/likovna
-
-vzgoja 1 1 - -
-
-Bildnerische Erziehung,
-
-Schreiben/likovna vzgoja,
-
-pisanje - - 2 1-2
-
-Technisches Werken/tehnicno )
-
-oblikovanje )
-
-Textiles Werken/tekstilno ) 1 1 2 1-2
-
-oblikovanje )
-
-Leibesübungen/telovadba 2 2 3 1) 3 1)
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-Verbindliche Übung/obvezna
-
-vaja
-
-____________________________________________________________________
-
-Verkehrserziehung/prometna
-
-vzgoja x 2) x 2) x 2) x 2)
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl/
-
-tedensko število ur 21 21 24 26
-
-____________________________________________________________________
-
-Förderunterricht/pospeševalni
-
-pouk
-
-____________________________________________________________________
-
-- fächerübergreifend/
-
-medpredmetno 1 1 1 1
-
-- Slowenisch/slovenšcina 1 1 1 1
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-Unverbindliche Übungen/
-
-neobvezne vaje
-
-____________________________________________________________________
-
-1. Ermächtigung für schulautonome Lehrplanbestimmungen:
-
-Chorgesang/zborovsko petje bis zu 80 Jahresstunden
-
-Spielmusik/instrumentalna glasba bis zu 80 Jahresstunden
-
-Leibesübungen/telovadba bis zu 80 Jahresstunden
-
-Darstellendes Spiel/igra bis zu 80 Jahresstunden
-
-Musikalisches Gestalten/glasbeno
-
-oblikovanje bis zu 80 Jahresstunden
-
-Bildnerisches Gestalten/likovno
-
-oblikovanje bis zu 80 Jahresstunden
-
-Lebende Fremdsprache/ýivi tuji jezik bis zu 80 Jahresstunden
-
-Interessen- und Begabungsförderung/
-
-pospeševanje interesov in nadarjenosti bis zu 80 Jahresstunden
-
-Muttersprachlicher Unterricht/pouk v
-
-materinšcini 2-6 2-6 2-6 2-6
-
-2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
-
-Chorgesang/zborovsko petje 3) 2 2 2 2
-
-Spielmusik/instrumentalna
-
-glasba 1 1 1 1
-
-Leibesübungen/telovadba 2 2 2 2
-
-Darstellendes Spiel/igra 1 1 1 1
-
-Musikalisches Gestalten/
-
-glasbeno oblikovanje 2 2 2 2
-
-Bildnerisches Gestalten/
-
-likovno oblikovanje 2 2 2 2
-
-Lebende Fremdsprache/ýivi
-
-tuji jezik x 4) x 4) 1 1
-
-Interessen- und
-
-Begabungsförderung/
-
-pospeševanje interesov in
-
-nadarjenosti 2 2 2 2
-
-Muttersprachlicher
-
-Unterricht/pouk v
-
-materinšcini 2-6 2-6 2-6 2-6
-
-____________________________________________________________________
-
-- 1) Die vorgesehene Wochenstundenzahl kann zwischen Grundstufe I und II getauscht werden, sofern dies aus organisatorischen Gründen erforderlich ist.
-
-- 2) Zehn Jahresstunden, die im Rahmen grundschulgemäßer Planung der Lernzeiten für die einzelnen Unterrichtsgegenstände zu berücksichtigen sind. Die Gesamtwochenstundenzahl wird dadurch nicht verändert.
-
-- 3) Ein bereits festgelegtes Stundenausmaß tritt an die Stelle des
-
-hier für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen vorgesehenen Stundenausmaßes.
-
-- 4) 32 Jahresstunden, die im Rahmen grundschulgemäßer Planung der Lernzeiten für die einzelnen Unterrichtsgegenstände zu berücksichtigen sind. Die Gesamtwochenstundenzahl wird dadurch nicht verändert.
-
-Bemerkungen zur Stundentafel
-
-  - 1. Die Bestimmungen des jeweiligen Lehrplanes der Volksschule, vierter Teil, betreffend die Bemerkungen zu den Stundentafeln der Grundschule (ausgenommen die Punkte 3 und 7) gelten auch für die oben angeführte Stundentafel, soweit im Minderheiten-Schulgesetz für Kärnten nicht anderes bestimmt ist.
-
-  - 2. Soweit in der Stundentafel nur alternative Wochenstundenzahlen oder Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben sind, erfolgt die Festlegung des Stundenausmaßes durch schulautonome Lehrplanbestimmungen; sofern keine schulautonome Festlegung getroffen wird, erfolgt diese durch die Schulbehörde erster Instanz.
-
-  - 3. Der Förderunterricht in der Grundschule ist als fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf anzubieten. Bei der Feststellung der Förderbedürftigkeit durch den Lehrer gemäß § 12 Abs. 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichtes sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht (Deutsch, Slowenisch, Lesen, Schreiben bzw. Deutsch, Slowenisch, Lesen und/oder Mathematik) anzugeben.
-
-  - 4. Darüber hinaus ist gemäß § 16a Z 4 des Minderheiten-Schulgesetzes für Kärnten in Verbindung mit § 12 Abs. 7 des Schulunterrichtsgesetzes für zum zweisprachigen Unterricht angemeldete Schülerinnen und Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ein Förderunterricht in Slowenisch anzubieten.
-
-  - 5. In den Volksschulen (Volksschulklassen, Volksschulabteilungen) mit deutscher und slowenischer Unterrichtssprache ist in der Grundschule die deutsche und die slowenische Sprache in allen Unterrichtsgegenständen in annähernd gleichem Ausmaß zu verwenden.
-
-    - c) Stundentafel der Volksschuloberstufe:
-
----------------------------------------------------------------------
-
-Schulstufen und Wochenstunden
-
-Pflichtgegenstände/ --------------------------------
-
-obvezni predmeti 5. Kl. 6. Kl. 7. Kl. 8. Kl. Summe
-
----------------------------------------------------------------------
-
-Religion/verouk ........ 2 2 2 2
-
-Deutsch/nemscina ....... )
-
-Slowenisch/slovenscina . )
-
-Geschichte und )
-
-Sozialkunde/zgodovina )
-
-in druzboslovje ...... )
-
-Geographie und )
-
-Wirtschaftskunde/ )
-
-zemljepis in )
-
-gospodarstvo ......... )
-
-Mathematik/matematika .. )
-
-Geometrisches Zeichnen/ )
-
-geometrijsko risanje . )
-
-Biologie und ) 26-28 28-30 29-31 29-32
-
-Umweltkunde/biologija )
-
-in spoznavanje okolja )
-
-Physik und Chemie/fizika )
-
-in kemija ............ )
-
-Musikerziehung/glasbena )
-
-vzgoja ............... )
-
-Bildnerische Erziehung/ )
-
-likovna vzgoja ....... )
-
-Technisches Werken/ )
-
-tehnisko oblikovanje )
-
-*1) .................. )
-
-Textiles Werken/ )
-
-tekstilno ............ )
-
-oblikovanje *1) ...... )
-
-Ernährung und Haushalt/ )
-
-prehrana in
-
-gospodinjstvo ........ )
-
-Leibesübungen/telovadba )
-
-Berufsorientierung/
-
-poklicna orientacija .. - 0-1 0-1 1-2 1-4 *2)
-
----------------------------------------------------------------------
-
-Gesamtwochenstundenzahl 28-30 30-32 31-33 31-34 126
-
----------------------------------------------------------------------
-
-Förderunterricht/
-
-pospesevalni pouk
-
----------------------------------------------------------------------
-
-- fächerübergreifend/
-
-medpredmetno ......... 1 1 1-2 1-2
-
-- Slowenisch/slovenscina 1 1 1 1
-
----------------------------------------------------------------------
-
-Freigegenstand/prosti
-
-predmet
-
----------------------------------------------------------------------
-
-Lebende Fremdsprache/
-
-zivi tuji jezik
-
----------------------------------------------------------------------
-
-*1) Als alternativer Pflichtgegenstand.
-
-*2) Kann geblockt geführt werden, wobei Schulveranstaltungen zur „Berufsorientierung” bis zur Hälfte des in den einzelnen Schulstufen vorgesehenen Stundenausmaßes eingerechnet werden dürfen. Die verbindliche Übung „Berufsorientierung” kann integriert in den Unterricht der Pflichtgegenstände geführt werden.
-
-Bemerkungen zur Stundentafel
-
-  - 1. Unterrichtsgegenstände mit einer Wochenstunde können mit zwei
-
-Stunden in jeder zweiten Woche während des ganzen Unterrichtsjahres geführt werden.
-
-  - 2. Das Stundenausmaß für Religion in der geteilt geführten
-
-einklassigen Volksschule beträgt für die Untergruppe und für die Obergruppe je zwei Wochenstunden. In gleicher Weise ist die ungeteilte einklassige Volksschule für den Religionsunterricht in zwei Gruppen mit je zwei Wochenstunden zu teilen.
-
-  - 2a. Die Festlegung der Stundenausmaße in den Pflichtgegenständen
-
-(mit Ausnahme des Pflichtgegenstandes Religion) erfolgt durch schulautonome Lehrplanbestimmungen; sofern keine schulautonomen Festlegungen getroffen werden, finden die durch zusätzliche Lehrplanbestimmungen des Landesschulrates für Kärnten erfolgten Festlegungen Anwendung.
-
-  - 3. Der Förderunterricht in der Volksschuloberstufe ist als
-
-fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf anzubieten. Bei Feststellung der Förderbedürftigkeit durch den Lehrer gemäß § 12 Abs. 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichtes sowie der Unterrichtsgegenstand, auf den sich der Förderunterricht bezieht („Deutsch”, „Mathematik” und/oder „Lebende Fremdsprache”) anzugeben.
-
-  - 4. Darüber hinaus ist gemäß § 16 a Z 4 des Minderheiten-Schulgesetzes für Kärnten in Verbindung mit § 12 Abs. 7 des Schulunterrichtsgesetzes für zum zweisprachigen Unterricht angemeldete Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ein Förderunterricht in Slowenisch anzubieten.
-
-  - 5. Als Freigegenstand „Lebende Fremdsprache” ist jene Lebende
-
-Fremdsprache (ausgenommen Slowenisch) anzubieten, die für die nicht zum zweisprachigen Unterricht angemeldeten Schüler Pflichtgegenstand ist, wobei das für diesen Pflichtgegenstand vorgesehene Stundenausmaß maßgeblich ist. Der Besuch dieses Freigegenstandes ist im Rahmen des Pflichtgegenstandes zulässig.
-
-  - 6. Durch schulautonome Lehrplanbestimmungen können bei Vorliegen
-
-folgender Bedingungen bis zu sechs Wochenstunden in zusätzliche Angebote umgewandelt werden:
-
-    - - außerordentlich schwierige regionale Bedingungen (zB Erreichbarkeit der Schule) und
-
-    - - ausreichende Nachfrage nach zusätzlichen Angeboten und
-
-    - - Vorliegen eines anspruchsvollen Konzeptes, das der Förderung der Interessen, Begabungen und Lernmotivation der Schüler und der Steigerung der Vielfalt der Angebote, auch in Form eines wohnortnäheren Unterrichts, dient.
-
-  - 7. Im übrigen gelten die Bemerkungen zur Stundentafel der Hauptschule sinngemäß.
+- 7. Im übrigen gelten die Bemerkungen zur Stundentafel der Hauptschule sinngemäß.
 
 ## FÜNFTER TEIL
 
 ## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+## (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
-  - a) Katholischer Religionsunterricht
+### a) Katholischer Religionsunterricht
 
 Die Lehrpläne für den Religionsunterricht an den im Minderheiten-Schulgesetz erwähnten Volksschulen sind gleich den allgemeinen Lehrplänen für den Religionsunterricht an Volksschulen (Bekanntmachung BGBl. Nr. 134/1963, Anlage A, fünfter Teil lit. a in der jeweils geltenden Fassung).
 
-- b) Evangelischer Religionsunterricht
+### b) Evangelischer Religionsunterricht
 
 Siehe Bekanntmachung BGBl. Nr. 134/1963 (Anlage A, fünfter Teil lit. b) in der jeweils geltenden Fassung.
 
-- c) Altkatholischer Religionsunterricht
+### c) Altkatholischer Religionsunterricht
 
 Die im Rahmen der Verordnung des Bundesministeriums für Unterricht vom 4. Juni 1963, BGBl. Nr. 134 (Anlage A, fünfter Teil lit. c) in der jeweils geltenden Fassung, bekanntgemachten Lehrpläne für den altkatholischen Religionsunterricht an Volksschulen sind in Anwendung zu bringen. Nach Maßgabe der Möglichkeiten ist auf die sprachliche Differenzierung Rücksicht zu nehmen.
 
-- d) Israelitischer Religionsunterricht
+### d) Israelitischer Religionsunterricht
 
 Siehe Bekanntmachung, BGBl. Nr. 134/1963 (Anlage A, fünfter Teil lit. d) in der jeweils geltenden Fassung.
 
 ## SECHSTER TEIL
 
-## BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF UND DIDAKTISCHE
-
-GRUNDSÄTZE DER VERBINDLICHEN ÜBUNGEN DER VORSCHULSTUFE
+## BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF UND DIDAKTISCHE GRUNDSÄTZE DER VERBINDLICHEN ÜBUNGEN DER VORSCHULSTUFE
 
 Für Sachbegegnung, Verkehrserziehung, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, Mathematische Früherziehung, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Bildnerisches Gestalten, Werkerziehung, Leibesübungen und Spiel gelten die Bestimmungen des jeweiligen Lehrplanes der Volksschule, sechster Teil, mit der Maßgabe, dass der Unterricht gemäß dem Minderheiten-Schulgesetz für Kärnten in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen ist.
 
 ## SIEBENTER TEIL
 
-## BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF UND DIDAKTISCHE
-
-## GRUNDSÄTZE DER PFLICHTGEGENSTÄNDE DER GRUNDSCHULE (MIT AUSNAHME DER
-
-VORSCHULSTUFE) UND DER VOLKSSCHULOBERSTUFE
+## BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF UND DIDAKTISCHE GRUNDSÄTZE DER PFLICHTGEGENSTÄNDE DER GRUNDSCHULE (MIT AUSNAHME DER VORSCHULSTUFE) UND DER VOLKSSCHULOBERSTUFE
 
 In der Grundschule gelten für Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Schreiben, Technisches Werken, Textiles Werken und Leibesübungen die Bestimmungen des jeweiligen Lehrplanes der Volksschule, siebenter Teil, mit der Maßgabe, dass der Unterricht auf den ersten vier Schulstufen gemäß dem Minderheiten-Schulgesetz für Kärnten in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen ist.
 
 In der Volksschuloberstufe gelten für Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt und Leibesübungen sowie Berufsorientierung die Bestimmungen des jeweiligen Lehrplanes der Volksschule, siebenter Teil.
 
-A. GRUNDSCHULE (MIT AUSNAHME DER VORSCHULSTUFE)
+### A. GRUNDSCHULE (MIT AUSNAHME DER VORSCHULSTUFE)
 
-Deutsch, Slowenisch, Lesen, Schreiben/Deutsch, Slowenisch, Lesen
+### Deutsch, Slowenisch, Lesen, Schreiben
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Der Deutsch- und Slowenischunterricht hat die Aufgabe, die Schülerinnen und Schüler - unter Berücksichtigung der individuellen Lernvoraussetzungen - in ihrer Bereitschaft und Fähigkeit zu zwischenmenschlicher Verständigung im mündlichen und schriftlichen Bereich durch Lernen mit und über Sprache zu fördern.
+Der Deutsch- und Slowenischunterricht hat die Aufgabe, die Schülerinnen und Schüler – unter Berücksichtigung der individuellen Lernvoraussetzungen – in ihrer Bereitschaft und Fähigkeit zu zwischenmenschlicher Verständigung im mündlichen und schriftlichen Bereich durch Lernen mit und über Sprache zu fördern.
 
 Im Einzelnen geht es darum, in Deutsch und Slowenisch
 
-- - das Gefühl der Zugehörigkeit zur slowenischen Volksgruppe zu entwickeln bzw. tolerantes Verhalten zu wecken und zu fördern;
+- – das Gefühl der Zugehörigkeit zur slowenischen Volksgruppe zu entwickeln bzw. tolerantes Verhalten zu wecken und zu fördern; auch bei Schülerinnen und Schülern mit unterschiedlichen Sprachkenntnissen ist von Anfang an Zweisprachigkeit zu ermöglichen;
 
-auch bei Schülerinnen und Schülern mit unterschiedlichen Sprachkenntnissen ist von Anfang an Zweisprachigkeit zu ermöglichen;
+- – die individuellen Sprachen des Kindes zur jeweiligen Standardsprache zu erweitern; auch bei Schülerinnen und Schülern mit unterschiedlichen Sprachkenntnissen ist von Anfang an Zweisprachigkeit zu ermöglichen;
 
-- - die individuellen Sprachen des Kindes zur jeweiligen Standardsprache zu erweitern; auch bei Schülerinnen und Schülern mit unterschiedlichen Sprachkenntnissen ist von Anfang an Zweisprachigkeit zu ermöglichen;
+- – den Schülerinnen und Schülern durch Sprache die Herstellung einer Beziehung zur unmittelbaren Umgebung zu ermöglichen;
 
-- - den Schülerinnen und Schülern durch Sprache die Herstellung einer Beziehung zur unmittelbaren Umgebung zu ermöglichen;
+- – Einsichten in die Sprachen des Lebens- und Kulturraums der Schülerinnen und Schüler im Sinne des interkulturellen Lernens zu erlangen;
 
-- - Einsichten in die Sprachen des Lebens- und Kulturraums der Schülerinnen und Schüler im Sinne des interkulturellen Lernens zu erlangen;
+- – den richtigen Sprachgebrauch im mündlichen und schriftlichen Bereich zu üben und zu festigen;
 
-- - den richtigen Sprachgebrauch im mündlichen und schriftlichen Bereich zu üben und zu festigen;
+- – einige Grundeinsichten in Funktion und Struktur beider Sprachen gewinnen zu lassen;
 
-- - einige Grundeinsichten in Funktion und Struktur beider Sprachen gewinnen zu lassen;
+- – durch Vergleiche Ähnlichkeiten und Unterschiede von Sprachen aufzuzeigen und auf ihre Rolle in der Kommunikation hinzuweisen;
 
-- - durch Vergleiche Ähnlichkeiten und Unterschiede von Sprachen aufzuzeigen und auf ihre Rolle in der Kommunikation hinzuweisen;
+- – zum Lesen und zur Auseinandersetzung mit dem Gelesenen anzuregen;
 
-- - zum Lesen und zur Auseinandersetzung mit dem Gelesenen anzuregen;
+- – einen kreativen Sprachgebrauch zu ermöglichen und zu fördern;
 
-- - einen kreativen Sprachgebrauch zu ermöglichen und zu fördern;
-
-- - einfache Arbeits- und Lerntechniken zu vermitteln, die in zunehmendem Maße zu selbstständigem Bildungserwerb befähigen.
+- – einfache Arbeits- und Lerntechniken zu vermitteln, die in zunehmendem Maße zu selbstständigem Bildungserwerb befähigen.
 
 Der Unterrichtsgegenstand Deutsch, Slowenisch, Lesen gliedert sich in folgende Teilbereiche:
 
-- - Sprechen/Ustno sporocanje
+- – Sprechen/Ustno sporo
 
-- - Lesen/Branje
+/Dokumente/Bundesnormen/NOR40041600/image010.png
 
-- - Schreiben (nur Grundstufe I)/Pisanje (samo za osnovno stopnjo I)
+  anje
 
-- - Verfassen von Texten/Pisno sporocanje
+- – Lesen/Branje
 
-- - Rechtschreiben/Pravopis
+- – Schreiben/Pisanje
 
-- - Sprachbetrachtung/Spoznavanje jezika
+- – Verfassen von Texten/Pisno sporo
+
+/Dokumente/Bundesnormen/NOR40041600/image010.png
+
+  anje
+
+- – Rechtschreiben/Pravopis
+
+- – Sprachbetrachtung/Spoznavanje jezika
 
 Diese Aufgliederung in Teilbereiche verdeutlicht Sachstrukturen und die stoffliche Linienführung des Lehrplans, soll aber keinesfalls einer sinnvollen Vernetzung von Lernbereichen entgegenstehen und ermöglicht daher dem Lehrer einen kindgemäßen und sachgerechten Unterricht. Dies gilt auch für den die Grundleistungen der Kinder sichernden Lehrplanteil “Elementarer Spracherwerb”, der ebenfalls in die oben angeführten Teilbereiche zu integrieren ist.
 
-Auf der Grundstufe II wird der Teilbereich Schreiben (pisanje) dem Unterrichtsgegenstand Bildnerische Erziehung (likovna vzgoja) zugeordnet, die übrige Gliederung in Teilbereiche bleibt unverändert.
+Sprechen/Ustno sporo
 
-Sprechen/Ustno sporocanje:
+/Dokumente/Bundesnormen/NOR40041600/image010.png
+
+anje:
 
 Sprechen ist einer der wichtigsten Teilbereiche des Deutsch- und Slowenischunterrichts, gliedert sich in fünf Aufgabenfelder und umfasst grundlegende und langfristige Ziele. Wesentliche Aufgabe des Teilbereiches Sprechen ist es, die Bereitschaft und Fähigkeit der Schülerinnen und Schüler zur mündlichen Kommunikation in beiden Sprachen allmählich zu erhöhen und sie zu einem möglichst sicheren Gebrauch beider Standardsprachen zu führen.
 
@@ -1150,11 +966,15 @@ Im Leseunterricht auf der Grundstufe II sollen die Schülerinnen und Schüler er
 
 Die vielfältige Begegnung und Auseinandersetzung mit Texten verschiedenster Art in beiden Sprachen dient der Anbahnung der Lesemündigkeit. In diesem Zusammenhang ist auch die Lesefertigkeit der Schülerinnen und Schüler zu erweitern und zu festigen.
 
-Schreiben (nur Grundstufe I)/Pisanje (samo za osnovno stopnjo I):
+Schreiben/Pisanje:
 
-Aufgabe des Schreibunterrichts ist es, die Schülerinnen und Schüler zum Gebrauch grundlegender konventioneller grafischer Zeichensysteme anzuleiten. Dabei sollen sie erfahren, dass Schreiben eine Form der Kommunikation und Dokumentation ist. Im Besonderen soll der Schreibunterricht zur sicheren Beherrschung beider Schriftsysteme führen.
+Aufgabe des Schreibunterrichts ist es, die Schülerinnen und Schüler zum Gebrauch grundlegender konventioneller grafischer Zeichensysteme anzuleiten. Dabei sollen sie erfahren, dass Schreiben eine Form der Kommunikation und Dokumentation ist. Es geht aber auch um einfache Möglichkeiten des Lay-outs sowie um fantasievolles Anwenden von Schrift, Schriftzeichen und Skripturalem. Im Besonderen soll der Schreibunterricht zur sicheren Beherrschung beider Schriftsysteme führen.
 
-Verfassen von Texten/Pisno sporocanje:
+Verfassen von Texten/Pisno sporo
+
+/Dokumente/Bundesnormen/NOR40041600/image010.png
+
+anje:
 
 Im Teilbereich Verfassen von Texten sollen sich die Schülerinnen und Schüler auf der Grundlage ihrer Mitteilungsbereitschaft und der erworbenen Fähigkeiten im Sprechen, Schreiben und Rechtschreiben in beiden Sprachen zunehmend selbstständig schriftlich äußern, und zwar sowohl ichbezogen, zB über Erlebnisse, Beobachtungen, als auch partnerbezogen, zB Wünsche, Fragen; auf der Grundstufe II auch sachbezogen.
 
@@ -1166,9 +986,9 @@ Sprachbetrachtung/Spoznavanje jezika:
 
 Aufgabe der Sprachbetrachtung ist es, allmählich wachsende Einsichten in Funktion und Struktur beider Sprachen zu vermitteln und zunehmend begrifflich zu sichern.
 
-Lehrstoff:
+### Lehrstoff:
 
-Grundstufe I (1. und 2. Schulstufe)
+### Grundstufe I (1. und 2. Schulstufe)
 
 Sprechen/Ustno sporocanje
 
@@ -1176,3179 +996,703 @@ Als Schwerpunkte innerhalb der einzelnen Aufgabenfelder bis zum Ende der 2. Schu
 
 beim Erzählen, Mitteilen, Zuhören
 
-- - beim Erzählen und Mitteilen anderer bewußt zuhören und sich zu Gehörtem äußern können;
+- – beim Erzählen und Mitteilen anderer bewußt zuhören und sich zu Gehörtem äußern können;
 
 beim situationsbezogenen Sprechen
 
-- - in verschiedenartigen Situationen sprachlich angemessen handeln;
+- – in verschiedenartigen Situationen sprachlich angemessen handeln;
 
 beim Gespräch
 
-- - sich in verschiedenen Gesprächsformen beim Sprechen, Hören und Verstehen einander zuwenden;
+- – sich in verschiedenen Gesprächsformen beim Sprechen, Hören und Verstehen einander zuwenden;
 
-- - einsehen, daß Miteinander-Sprechen geregelt werden muß und daher einfache Gesprächsregeln zu vereinbaren und zu beachten sind;
+- – einsehen, daß Miteinander-Sprechen geregelt werden muß und daher einfache Gesprächsregeln zu vereinbaren und zu beachten sind;
 
-- - in der Schule erworbene Sprechformen und sprachliche Mittel allmählich auch im Gespräch anwenden;
+- – in der Schule erworbene Sprechformen und sprachliche Mittel allmählich auch im Gespräch anwenden;
 
 bei der Sprachübung (Erweiterung der Sprachfähigkeit)
 
-- - den Wortschatz auf verschiedenen Ebenen (Wortbedeutung, Wortfeld, Wortfamilie, Oberbegriffe usw.) erweitern;
+- – den Wortschatz auf verschiedenen Ebenen (Wortbedeutung, Wortfeld, Wortfamilie, Oberbegriffe usw.) erweitern;
 
-- - über häufig gebrauchte Satzmuster verfügen und allmählich zur Standardsprache hingeführt werden;
+- – über häufig gebrauchte Satzmuster verfügen und allmählich zur Standardsprache hingeführt werden;
 
 bei der Sprechübung (Deutliches Sprechen)
 
-- - Laute richtig bilden sowie Wörter und Texte gut artikulieren können;
+- – Laute richtig bilden sowie Wörter und Texte gut artikulieren können;
 
-- - ausdrucksvoll sprechen können.
+- – ausdrucksvoll sprechen können.
 
-Erzählen, Mitteilen, Zuhören:
+| Erzählen, Mitteilen, Zuhören: |
 
-Motivation In einer entspannten Atmosphäre
+| Motivation | In einer entspannten Atmosphäre Freude und Bereitschaft zum Erzählen, Mitteilen und Zuhören entwickeln Geeignete Situationen aufgreifen oder schaffen, die zum Erzählen anregen |
 
-Freude und Bereitschaft zum
+| Erlebnisse, Beobachtungen und Gefühle mitteilen | Von persönlichen Erlebnissen, Ereignissen, Beobachtungen usw. erzählen Zu Bildern und Bildgeschichten sprechen Eigene Gefühle und Empfindungen sowie die anderer wahrnehmen und verstehen, zB durch Trösten, Beruhigen und dergleichen verbal Hilfe anbieten |
 
-Erzählen, Mitteilen und Zuhören
+| Spielerischer, kreativer Umgang mit Sprache | Laut- und Wortspielereien, Reimbasteleien ua. mehr versuchen Namen, Begriffe, Geschichten usw. erfinden und verändern |
 
-entwickeln
+| Zuhören | Dem Erzählen des Lehrers zuhören und daraus Anregungen für das eigene Erzählen gewinnen, dem Erzählen der Mitschüler aufmerksam zuhören Die Aufnahmebereitschaft und -fähigkeit durch geeignete Erzählsituationen (Erzählkreis, regelmäßige Erzählzeiten vorsehen, eventuell Aufmerksamkeitsübungen und dergleichen) wecken und fördern Gehörtes (zunächst ohne Anspruch auf Genauigkeit und Vollständigkeit) wiedergeben Sich zu Gehörtem äußern (zB Fragen stellen) |
 
-Geeignete Situationen aufgreifen
+| Situationsbezogenes Sprechen: |
 
-oder schaffen, die zum Erzählen
+| In einfachen Sprechsituationen Erfahrungen sammeln, Situationen sprachlich bewältigen | Sprechsituationen aufgreifen, spielerisch erproben, zB |
 
-anregen
+| – | begrüßen, verabschieden, sich entschuldigen |
 
-Erlebnisse, Beobachtungen und Von persönlichen Erlebnissen,
+| – | sich erkundigen bzw. Auskunft geben |
 
-Gefühle mitteilen Ereignissen, Beobachtungen usw.
+| – | Vorschläge äußern (Sitzordnung, Pausengestaltung, Spiele,Freizeitgestaltung) |
 
-erzählen
+| Gespräch: |
 
-Zu Bildern und Bildgeschichten
+| Hinführen zum Gespräch; Vorformen des Gesprächs | Spielerische Formen des Miteinander-Sprechens und Festigen des erworbenen Wortschatzes (zB Kennenlernen, Rate- und Fragespiele, Zuhörspiele und Spiele zur Weitergabe des Wortes) Spiele, die im Besonderen zum Gebrauch der slowenischen Sprache motivieren Einfache Kommunikationsformen (Weiterrufen in der Sprechkette, Erzählkreis usw.) Schrittweises Sichern einfacher Formen des Ansprechens, Anknüpfens, Weiterführens und dergleichen |
 
-sprechen
+| Schulung des Hörens und Verstehens | Vom Wahrnehmen über das bewußte Hinhören und Zuhören zum Aufeinander-Hören |
 
-Eigene Gefühle und Empfindungen
+| Einsehen, Vereinbaren und Beachten einiger wichtiger Gesprächsregeln | Die Wichtigkeit von Gesprächsregeln einsehen bzw. vereinbaren und beachten (zB das Wort weitergeben, den Sprecher ansehen und ihm zuhören, ihn ausreden lassen, den Sprecher nicht auslachen, wenn er Unpassendes, Unverständliches sagt oder sich in der jeweils anderen Sprache äußert, seine eigene Meinung begründen können) |
 
-sowie die anderer wahrnehmen und
+| Hinführen zu verschiedenen Gesprächsformen | Partner-, Gruppen- und Kreisgespräche zu Themen aus dem Erfahrungs- und Interessenbereich der Kinder oder aus Sachbegegnungen oder über das Miteinander-Sprechen selbst (zB Kasper-Spiele und Kartenspiele zur Gesprächserziehung) |
 
-verstehen, zB durch Trösten,
+| Sprachübung (Erweiterung der Sprachfähigkeit): |
 
-Beruhigen und dergleichen verbal
+| Wortschatz erweitern und differenzieren | Über Gegenstände, Bilder und ähnliches sprechen; Tätigkeiten, Geräusche, Beobachtungen usw. sprachlich darstellen Vorhandene sprachliche Elemente zu neuen Worteinheiten zusammenfügen und deren Bedeutung suchen Die Bedeutung von Wörtern umgrenzen, inhaltlich bestimmen, zB durch zugehörige Gegenwörter (groß/klein) oder durch kleine sprachliche Felder |
 
-Hilfe anbieten
+| Richtige Satzmuster üben | Sätze mit gleichem Satzbau analog bilden Üben von Satzmustern, die häufig fehlerhaft verwendet werden, insbesondere Fehlformen, die sich aus dem Unterschied zwischen Mundart- und Standardsprache ergeben |
 
-Spielerischer, kreativer Umgang Laut- und Wortspielereien,
+| Sprechübung (Deutliches Sprechen): |
 
-mit Sprache Reimbasteleien ua. mehr versuchen
+| Natürlich und ausdrucksvoll sprechen | Fördern und Verstärken des natürlichen Sprechens der Kinder Sprache ausdrucksvoll gestalten (zB Emotionen, Meinungen, Interessen durch sprachliche Ausdrucksmittel unterstützen, zB etwa mittels Rollenspiel) |
 
-Namen, Begriffe, Geschichten usw.
+| Deutlich sprechen | Bewußtes Beachten der Artikulation beim Sprechen; Zungenbrecher und ähnliche Texte artikuliert nachsprechen; Sprachspiele, lautliche Eigenheiten beider Sprachen beachten lernen Übungen zur Lautunterscheidung in deutscher (zB Singen – sinken, reden – retten, Liebe – Lippe) sowie in slowenischer Sprache (zB pod – pot, /Dokumente/Bundesnormen/NOR40041600/image011.png iv – /Dokumente/Bundesnormen/NOR40041600/image012.png iv, kosa – koza, svet - cvet) |
 
-erfinden und verändern
+| Texte nachgestaltend und sinngestaltend sprechen | Sprechen von Reimen, Versen und Gedichten; Reimwörter finden Verse und kurze Gedichte frei vortragen |
 
-Zuhören Dem Erzählen des Lehrers zuhören
-
-und daraus Anregungen für das
-
-eigene Erzählen gewinnen, dem
-
-Erzählen der Mitschüler aufmerksam
-
-zuhören
-
-Die Aufnahmebereitschaft und
-
--fähigkeit durch geeignete
-
-Erzählsituationen (Erzählkreis,
-
-regelmäßige Erzählzeiten vorsehen,
-
-eventuell Aufmerksamkeitsübungen
-
-und dergleichen) wecken und fördern
-
-Gehörtes (zunächst ohne Anspruch
-
-auf Genauigkeit und
-
-Vollständigkeit) wiedergeben
-
-Sich zu Gehörtem äußern (zB Fragen
-
-stellen)
-
-Situationsbezogenes Sprechen:
-
-In einfachen Sprechsituationen Sprechsituationen aufgreifen,
-
-Erfahrungen sammeln, Situationen spielerisch erproben, zB
-
-sprachlich bewältigen - begrüßen, verabschieden, sich
-
-entschuldigen
-
-- sich erkundigen bzw. Auskunft
-
-geben
-
-- Vorschläge äußern (Sitzordnung,
-
-Pausengestaltung, Spiele,
-
-Freizeitgestaltung)
-
-Gespräch:
-
-Hinführen zum Gespräch; Spielerische Formen des
-
-Vorformen des Gesprächs Miteinander-Sprechens und Festigen
-
-des erworbenen Wortschatzes (zB
-
-Kennenlernen, Rate- und
-
-Fragespiele, Zuhörspiele und Spiele
-
-zur Weitergabe des Wortes)
-
-Spiele, die im Besonderen zum
-
-Gebrauch der slowenischen Sprache
-
-motivieren
-
-Einfache Kommunikationsformen
-
-(Weiterrufen in der Sprechkette,
-
-Erzählkreis usw.)
-
-Schrittweises Sichern einfacher
-
-Formen des Ansprechens, Anknüpfens,
-
-Weiterführens und dergleichen
-
-Schulung des Hörens und Vom Wahrnehmen über das bewußte
-
-Verstehens Hinhören und Zuhören zum
-
-Aufeinander-Hören
-
-Einsehen, Vereinbaren und Die Wichtigkeit von Gesprächsregeln
-
-Beachten einiger wichtiger einsehen bzw. vereinbaren und
-
-Gesprächsregeln beachten (zB das Wort weitergeben,
-
-den Sprecher ansehen und ihm
-
-zuhören, ihn ausreden lassen, den
-
-Sprecher nicht auslachen, wenn er
-
-Unpassendes, Unverständliches sagt
-
-oder sich in der jeweils anderen
-
-Sprache äußert, seine eigene
-
-Meinung begründen können)
-
-Hinführen zu verschiedenen Partner-, Gruppen- und
-
-Gesprächsformen Kreisgespräche zu Themen aus dem
-
-Erfahrungs- und Interessenbereich
-
-der Kinder oder aus Sachbegegnungen
-
-oder über das Miteinander-Sprechen
-
-selbst (zB Kasper-Spiele und
-
-Kartenspiele zur
-
-Gesprächserziehung)
-
-Sprachübung (Erweiterung der
-
-Sprachfähigkeit):
-
-Wortschatz erweitern und Über Gegenstände, Bilder und
-
-differenzieren ähnliches sprechen; Tätigkeiten,
-
-Geräusche, Beobachtungen usw.
-
-sprachlich darstellen
-
-Vorhandene sprachliche Elemente zu
-
-neuen Worteinheiten zusammenfügen
-
-und deren Bedeutung suchen
-
-Die Bedeutung von Wörtern
-
-umgrenzen, inhaltlich bestimmen, zB
-
-durch zugehörige Gegenwörter
-
-(groß/klein) oder durch kleine
-
-sprachliche Felder
-
-Richtige Satzmuster üben Sätze mit gleichem Satzbau analog
-
-bilden
-
-Üben von Satzmustern, die häufig
-
-fehlerhaft verwendet werden,
-
-insbesondere Fehlformen, die sich
-
-aus dem Unterschied zwischen
-
-Mundart- und Standardsprache
-
-ergeben
-
-Sprechübung (Deutliches
-
-Sprechen):
-
-Natürlich und ausdrucksvoll Fördern und Verstärken des
-
-sprechen natürlichen Sprechens der Kinder
-
-Sprache ausdrucksvoll gestalten (zB
-
-Emotionen, Meinungen, Interessen
-
-durch sprachliche Ausdrucksmittel
-
-unterstützen, zB etwa mittels
-
-Rollenspiel)
-
-Deutlich sprechen Bewußtes Beachten der Artikulation
-
-beim Sprechen; Zungenbrecher und
-
-ähnliche Texte artikuliert
-
-nachsprechen; Sprachspiele,
-
-lautliche Eigenheiten beider
-
-Sprachen beachten lernen
-
-Übungen zur Lautunterscheidung in
-
-deutscher (zB Singen - sinken,
-
-reden - retten, Liebe - Lippe)
-
-sowie in slowenischer Sprache (zB
-
-pod - pot, ziv - siv, kosa - koza,
-
-svet - cvet)
-
-Texte nachgestaltend und Sprechen von Reimen, Versen und
-
-sinngestaltend sprechen Gedichten; Reimwörter finden
-
-Verse und kurze Gedichte frei
-
-vortragen
-
-Mundart - Standardsprache Mundart und Standardsprache im
-
-Deutschen und Slowenischen
-
-vergleichen; Gemeinsamkeiten und
-
-Unterschiede feststellen
+| Mundart – Standardsprache | Mundart und Standardsprache im Deutschen und Slowenischen vergleichen; Gemeinsamkeiten und Unterschiede feststellen |
 
 Lesen/Branje
 
-Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum
+Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2. Schulstufe
 
-Ende der 2. Schulstufe
+- – eine möglichst anhaltende Lesemotivation entwickelt haben;
 
-- eine möglichst anhaltende Lesemotivation entwickelt haben;
+- – in der Lage sind, altersgemäße, dem sprachlichen Vermögen entsprechende Texte in beiden Sprachen in gemischter Antiqua geläufig zu lesen;
 
-- - in der Lage sind, altersgemäße, dem sprachlichen Vermögen entsprechende Texte in beiden Sprachen in gemischter Antiqua geläufig zu lesen;
+- – den Sinn dieser Texte erfassen können;
 
-- - den Sinn dieser Texte erfassen können;
-
-- - sich mit Texten in einfacher Weise auseinandersetzen können.
+- – sich mit Texten in einfacher Weise auseinandersetzen können.
 
 Erstlesen (Grundleistungen):
 
 Den nachfolgend genannten Grundleistungen kommt als Voraussetzung für den Erstleseunterricht im engeren Sinn besondere Bedeutung zu (siehe dazu auch diesbezügliche didaktische Grundsätze).
 
-Lesemotivation Permanente und gezielte Maßnahmen
+| Lesemotivation | Permanente und gezielte Maßnahmen zur Weckung des Lesewillens und zur Erhaltung der Lesefreude in beiden Sprachen |
 
-zur Weckung des Lesewillens und zur
+| Sprachförderung | Umfassende und gezielte Maßnahmen zur Sprachentwicklung; wechselseitige Unterstützung von mündlichem Sprachunterricht und Lesenlernen |
 
-Erhaltung der Lesefreude in beiden
+| Sprechmotorik | Artikulierendes Sprechen, Beobachten der Lautbildung |
 
-Sprachen
+| Akustische Gliederungs- und Merkfähigkeit | Gehörte Sprache in Wörter gliedern; Wörter von ähnlich klingenden anderen unterscheiden und später wiedererkennen; Einzellaute erkennen, von anderen unterscheiden und später wiedererkennen; einfache Reime erkennen, sich merken, selbst bilden Im Slowenischen besonders auf die richtige Aussprache des „l” (zB als /u/ am Wortende) achten; die unterschiedliche Aussprache der stimmhaften und stimmlosen Konsonanten sowie die labiodentale Aussprache des „v” als /w/ vor Vokalen und als /u/ in allen anderen Positionen einüben |
 
-Sprachförderung Umfassende und gezielte Maßnahmen
+| Visuelle Gliederungs- und Merkfähigkeit | Auf Bildern Einzelheiten erkennen und später wiedererkennen; die Gliederung von gedruckten und geschriebenen Texten in Wörter wahrnehmen, einige Wörter von anderen unterscheiden und später wiedererkennen |
 
-zur Sprachentwicklung;
+| Symbolcharakter der Schrift und anderer Zeichen | Erfassen, daß Schrift und andere Zeichen (zB Verkehrszeichen) etwas bedeuten und daß man ihre Bedeutung durch „Lesen” finden kann |
 
-wechselseitige Unterstützung von
-
-mündlichem Sprachunterricht und
-
-Lesenlernen
-
-Sprechmotorik Artikulierendes Sprechen,
-
-Beobachten der Lautbildung
-
-Akustische Gliederungs- und Gehörte Sprache in Wörter gliedern;
-
-Merkfähigkeit Wörter von ähnlich klingenden
-
-anderen unterscheiden und später
-
-wiedererkennen;
-
-Einzellaute erkennen, von anderen
-
-unterscheiden und später
-
-wiedererkennen; einfache Reime
-
-erkennen, sich merken, selbst
-
-bilden
-
-Im Slowenischen besonders auf die
-
-richtige Aussprache des „l”
-
-(zB als /u/ am Wortende) achten;
-
-die unterschiedliche Aussprache der
-
-stimmhaften und stimmlosen
-
-Konsonanten sowie die labiodentale
-
-Aussprache des „v” als /w/ vor
-
-Vokalen und als /u/ in allen
-
-anderen Positionen einüben
-
-Visuelle Gliederungs- und Auf Bildern Einzelheiten erkennen
-
-Merkfähigkeit und später wiedererkennen;
-
-die Gliederung von gedruckten und
-
-geschriebenen Texten in Wörter
-
-wahrnehmen, einige Wörter von
-
-anderen unterscheiden und später
-
-wiedererkennen
-
-Symbolcharakter der Schrift und Erfassen, daß Schrift und andere
-
-anderer Zeichen Zeichen (zB Verkehrszeichen) etwas
-
-bedeuten und daß man ihre Bedeutung
-
-durch „Lesen” finden kann
-
-Grundlegende Begriffe Wort, Laut, Schrift, Buchstabe;
-
-links, rechts, oben, unten, vorne,
-
-hinten und dergleichen
+| Grundlegende Begriffe | Wort, Laut, Schrift, Buchstabe; links, rechts, oben, unten, vorne, hinten und dergleichen |
 
 Erstleseunterricht (Lehrgang):
 
 Unabhängig von der gewählten Methode und Ausgangsschrift umfaßt der Erstleseunterricht im eigentlichen Sinn der Grundstufe I mehrere Teilschritte, wobei ihre Reihenfolge keine bindende methodische Abfolge ausdrückt.
 
-Übungen zum akustischen, Durchgliedern von Sätzen in Wörter
+| Übungen zum akustischen, sprechmotorischen und visuellen Durchgliedern von Sätzen und Wörtern | Durchgliedern von Sätzen in Wörter Ähnlich klingende Wörter sprechen, vergleichen und unterscheiden Laute und Lautgruppen heraushören und sprechen Gleiche Buchstaben in verschiedenen Wörtern feststellen, von anderen unterscheiden und kennzeichnen Durchgliedern von Wörtern durch Ab- und Aufbauübungen Laute und Buchstaben austauschen und neue Wörter entstehen lassen |
 
-sprechmotorischen und Ähnlich klingende Wörter sprechen,
+| Erfassen der Laut-Buchstaben – Zuordnung in ihren verschiedenen Varianten und Qualitäten; Beherrschen der Buchstaben | In vielseitigen Übungen jedem Buchstaben den ihm entsprechenden Laut zuordnen und artikulieren (zB Buchstaben suchen, feststellen, benennen, sortieren, unterscheiden usw.) Bestimmte Buchstaben auch für mehrere Laute anwenden (zB in sehen und Straße, reka und pes, mlin und bil) Unterschiedliche Buchstaben bzw. Buchstabengruppen für den gleichen Laut einander zuordnen (zB Großbuchstaben – Kleinbuchstaben) |
 
-visuellen Durchgliedern von vergleichen und unterscheiden Laute
+| Speichern und Wiedergeben von Wörtern und Buchstabengruppen | Einprägen von ausgewählten Wörtern durch oftmaliges Anbieten ihres Schrift- und Klangbildes und sprechmotorisches Wiedergeben Übungen zum raschen Wiedererkennen von Wörtern und Buchstabengruppen |
 
-Sätzen und Wörtern und Lautgruppen heraushören und
+| Aufbauendes Zusammenlesen | Aufbauendes Zusammenlesen zunächst von bekannten, dann von unbekannten Wörtern; Erfassen ihrer Bedeutung Nonsenswörter aufbauen und lesen Vielfältige Auf- und Abbauübungen Durch Austauschen, Weglassen und Hinzufügen von Buchstaben bei bekannten und später bei unbekannten Wörtern die Bedeutung eines Wortes verändern In neuen Wörtern bekannte Elemente auffinden und als Lesehilfe verwenden Sätze mit bekannten und neu gelernten Wörtern bauen und umbauen Erfassen ihrer Bedeutung bzw. ihrer Bedeutungsänderung |
 
-sprechen
+| Weiterführendes Lesen: |
 
-Gleiche Buchstaben in verschiedenen
+| Steigerung der Lesesicherheit und der Lesegeläufigkeit in beiden Sprachen | Vielfältige Übungen zur guten Aussprache Überschauendes Lesen von Texten in immer größeren Sinnschritten, zB durch Übungen im „Blitzlesen” Beachtung der wichtigsten Satzzeichen |
 
-Wörtern feststellen, von anderen
+| Übungen zum sinnerfassenden Lesen | Vom lauten zum stillen Lesen von Texten Beantworten von Fragen zum gelesenen Text Unterscheiden von Wichtigem und Unwichtigem Schriftliche Anweisungen, Aufforderungen und ähnliches verstehen |
 
-unterscheiden und
+| Begegnung mit literarischen Texten in möglichst natürlichen Lesesituationen | Umweltgeschichten, Märchen, Kinderlyrik sowie kurze dramatische Szenen aus dem literarischen Schaffen und dem Volksgut beider Kulturkreise usw. Einbeziehung von Privatlektüre |
 
-kennzeichnen
+| Erste Übungen zum partnerbezogenen sinngestaltenden Lesen (Vorlesen) von vorgeübten Texten in natürlichen Lesesituationen | Literarische Texte mit besonderer Berücksichtigung der heimischen Literaturschaffenden beider Sprachen Gebrauchstexte, zB Anleitungen, Einladungen, Aufforderungen, Hinweise, Anordnungen, Anfragen, Listen, Notizen Eigene Niederschriften und Niederschriften von Mitschülern lesen |
 
-Durchgliedern von Wörtern durch Ab-
-
-und Aufbauübungen
-
-Laute und Buchstaben austauschen
-
-und neue Wörter entstehen
-
-lassen
-
-Erfassen der Laut-Buchstaben - In vielseitigen Übungen jedem
-
-Zuordnung in ihren verschiedenen Buchstaben den ihm entsprechenden
-
-Varianten und Qualitäten; Laut zuordnen und artikulieren (zB
-
-Beherrschen der Buchstaben Buchstaben suchen, feststellen,
-
-benennen, sortieren, unterscheiden
-
-usw.)
-
-Bestimmte Buchstaben auch für
-
-mehrere Laute anwenden (zB in sehen
-
-und Straße, reka und pes, mlin und
-
-bil)
-
-Unterschiedliche Buchstaben bzw.
-
-Buchstabengruppen für den gleichen
-
-Laut einander zuordnen (zB
-
-Großbuchstaben - Kleinbuchstaben)
-
-Speichern und Wiedergeben von Einprägen von ausgewählten Wörtern
-
-Wörtern und Buchstabengruppen durch oftmaliges Anbieten ihres
-
-Schrift- und Klangbildes und
-
-sprechmotorisches Wiedergeben
-
-Übungen zum raschen Wiedererkennen
-
-von Wörtern und Buchstabengruppen
-
-Aufbauendes Zusammenlesen Aufbauendes Zusammenlesen zunächst
-
-von bekannten, dann von unbekannten
-
-Wörtern;
-
-Erfassen ihrer Bedeutung
-
-Nonsenswörter aufbauen und lesen
-
-Vielfältige Auf- und
-
-Abbauübungen
-
-Durch Austauschen, Weglassen und
-
-Hinzufügen von Buchstaben bei
-
-bekannten und später bei
-
-unbekannten Wörtern die Bedeutung
-
-eines Wortes verändern
-
-In neuen Wörtern bekannte Elemente
-
-auffinden und als Lesehilfe
-
-verwenden
-
-Sätze mit bekannten und neu
-
-gelernten Wörtern bauen und umbauen
-
-Erfassen ihrer Bedeutung bzw. ihrer
-
-Bedeutungsänderung
-
-Weiterführendes Lesen:
-
-Steigerung der Lesesicherheit Vielfältige Übungen zur guten
-
-und der Lesegeläufigkeit in Aussprache
-
-beiden Sprachen Überschauendes Lesen von Texten
-
-in immer größeren Sinnschritten, zB
-
-durch Übungen im „Blitzlesen”
-
-Beachtung der wichtigsten
-
-Satzzeichen
-
-Übungen zum sinnerfassenden Vom lauten zum stillen Lesen von
-
-Lesen Texten
-
-Beantworten von Fragen zum
-
-gelesenen Text
-
-Unterscheiden von Wichtigem und
-
-Unwichtigem
-
-Schriftliche Anweisungen,
-
-Aufforderungen und ähnliches
-
-verstehen
-
-Begegnung mit literarischen Umweltgeschichten, Märchen,
-
-Texten in möglichst natürlichen Kinderlyrik sowie kurze
-
-Lesesituationen dramatische Szenen aus dem
-
-literarischen Schaffen und dem
-
-Volksgut beider Kulturkreise
-
-usw.
-
-Einbeziehung von Privatlektüre
-
-Erste Übungen zum Literarische Texte mit besonderer
-
-partnerbezogenen Berücksichtigung der heimischen
-
-sinngestaltenden Lesen Literaturschaffenden beider
-
-(Vorlesen) von vorgeübten Sprachen
-
-Texten in natürlichen Gebrauchstexte, zB Anleitungen,
-
-Lesesituationen Einladungen, Aufforderungen,
-
-Hinweise, Anordnungen, Anfragen,
-
-Listen, Notizen
-
-Eigene Niederschriften und
-
-Niederschriften von Mitschülern
-
-lesen
-
-Anbahnung selbständiger Gespräche und Diskussionen zur
-
-Auseinandersetzung mit Texten Sinnverarbeitung
-
-verschiedener Art Stellungnahme, Vergleiche,
-
-Gegenüberstellungen, Veränderungen
-
-und phantasievolle Weiterführung
-
-usw.
+| Anbahnung selbständiger Auseinandersetzung mit Texten verschiedener Art | Gespräche und Diskussionen zur Sinnverarbeitung Stellungnahme, Vergleiche, Gegenüberstellungen, Veränderungen und phantasievolle Weiterführung usw. |
 
 Schreiben/Pisanje
 
 Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2. Schulstufe
 
-- - Buchstaben, Ziffern und Zeichen in einer der österreichischen Schulschrift angenäherten Form aus der Vorstellung schreiben können (dies schließt nicht aus, daß die Schüler mit dem Schreiben der Druckschrift vertraut gemacht werden);
+- – Buchstaben, Ziffern und Zeichen in einer der österreichischen Schulschrift angenäherten Form aus der Vorstellung schreiben können (dies schließt nicht aus, daß die Schüler mit dem Schreiben der Druckschrift vertraut gemacht werden);
 
-- - kurze Texte gut lesbar - auch aus der Vorstellung - schreiben können;
+- – kurze Texte gut lesbar – auch aus der Vorstellung – schreiben können;
 
-- - Ansätze zu einer geläufigen Schrift erkennen lassen.
+- – Ansätze zu einer geläufigen Schrift erkennen lassen.
 
 Der Schüler soll seine Grundvoraussetzungen für das Schreibenlernen festigen und zumindest in folgenden Teilbereichen weiterentwickeln:
 
-Schreibmotivation Freude am grafischen Gestalten, am
+| Schreibmotivation | Freude am grafischen Gestalten, am möglichst genauen Ausführen von grafischen Formen, an der gelungenen Verständigung durch grafische Zeichen |
 
-möglichst genauen Ausführen von
+| Training der für das Schreiben bedeutsamen Grob- und Feinmotorik | Lockerungsübungen, insbesondere für die Schulter-, Arm-, Hand- und Fingermuskulatur; auch beidhändige Übungen; Fingerspiele und anderes Bewegungsabläufe von der Grobmotorik in Richtung Feinmotorik überführen; Kräftigungsübungen für die Hand- und Fingermuskulatur (Kneten, Falten, Formen, Biegen, Reißen und dergleichen) |
 
-grafischen Formen, an der
+| Grundlegendes Begriffsverständnis für Bewegungsrichtungen und Bewegungsformen | Im Zusammenhang mit dem Training der Grob- und Feinmotorik: auf, ab, hinaus, hinunter, nach links, nach rechts, schräg; in der Mitte, oberhalb, unterhalb, gerade, eckig, rund, spitz |
 
-gelungenen Verständigung durch
+| Schulung der Auge-Hand-Koordination | Vorgegebene einfache und zusammenhängende Bewegungsabläufe übernehmen und möglichst genau nachvollziehen Vorgegebene rhythmische Bewegungsreihen übernehmen und möglichst genau nachvollziehen Bewegungen aus der Vorstellung möglichst genau nachvollziehen Übungen in kleiner werdenden Spurvorlagen |
 
-grafische Zeichen
+| Schreibhaltung; verschiedene Schreibwerkzeuge und Schreibmaterialien gebrauchen | Hilfen und Hinweise zur Körper- und Handhaltung Erfahrung im Umgang mit verschiedenen Schreibgeräten auf unterschiedlichen Schreibflächen sammeln |
 
-Training der für das Schreiben Lockerungsübungen, insbesondere
+| Die Grundformen der Ausgangsschrift nachbilden und schreiben | Formelemente und Grundformen der Schreibbewegung üben, zB Aufstrich, Abstrich, Waagrechte, Parallele, Spitze, Arkade, Girlande, Oval, Schleife |
 
-bedeutsamen Grob- und für die Schulter-, Arm-, Hand-
+| Das Zeichenverständis (Anm.: richtig: Zeichenverständnis) vorbereiten | Einfache Zeichen (zB Verkehrszeichen, Symbole) darstellen und ihre Aussage verbalisieren |
 
-Feinmotorik und Fingermuskulatur; auch
-
-beidhändige Übungen; Fingerspiele
-
-und anderes Bewegungsabläufe von
-
-der Grobmotorik in Richtung
-
-Feinmotorik überführen;
-
-Kräftigungsübungen für die Hand-
-
-und Fingermuskulatur (Kneten,
-
-Falten, Formen, Biegen, Reißen und
-
-dergleichen)
-
-Grundlegendes Im Zusammenhang mit dem Training
-
-Begriffsverständnis für der Grob- und Feinmotorik: auf, ab,
-
-Bewegungsrichtungen und hinaus, hinunter, nach links, nach
-
-Bewegungsformen rechts, schräg; in der Mitte,
-
-oberhalb, unterhalb, gerade, eckig,
-
-rund, spitz
-
-Schulung der Vorgegebene einfache und
-
-Auge-Hand-Koordination zusammenhängende Bewegungsabläufe
-
-übernehmen und möglichst genau
-
-nachvollziehen
-
-Vorgegebene rhythmische
-
-Bewegungsreihen übernehmen und
-
-möglichst genau nachvollziehen
-
-Bewegungen aus der Vorstellung
-
-möglichst genau nachvollziehen
-
-Übungen in kleiner werdenden
-
-Spurvorlagen
-
-Schreibhaltung; verschiedene Hilfen und Hinweise zur Körper-
-
-Schreibwerkzeuge und und Handhaltung
-
-Schreibmaterialien gebrauchen Erfahrung im Umgang mit
-
-verschiedenen Schreibgeräten auf
-
-unterschiedlichen Schreibflächen
-
-sammeln
-
-Die Grundformen der Formelemente und Grundformen der
-
-Ausgangsschrift nachbilden und Schreibbewegung üben, zB Aufstrich,
-
-schreiben Abstrich, Waagrechte, Parallele,
-
-Spitze, Arkade, Girlande, Oval,
-
-Schleife
-
-Das Zeichenverständis (Anm.: Einfache Zeichen (zB
-
-richtig: Zeichenverständnis Verkehrszeichen, Symbole)
-
-vorbereiten) darstellen und ihre Aussage
-
-verbalisieren
-
-Bei diesen Übungen werden Leistungsunterschiede deutlich erkennbar.
-
-Sie geben Hinweise, in welchen Teilbereichen die einzelnen Schüler individuell zu fördern sind.
+Bei diesen Übungen werden Leistungsunterschiede deutlich erkennbar. Sie geben Hinweise, in welchen Teilbereichen die einzelnen Schüler individuell zu fördern sind.
 
 Auf die wechselseitigen Beziehungen zwischen Schreiben-, Lesen- und Rechtschreiblernen ist zu achten, wobei aber auch den unterschiedlichen Lernfortschritten der Kinder in diesem Bereich Rechnung zu tragen ist.
 
 Unabhängig von der gewählten Methode und Ausgangsschrift umfaßt der Schreibunterricht der Grundstufe I folgende Bereiche:
 
-Buchstaben und Ziffern Aus Form- und Bewegungselementen
+| Buchstaben und Ziffern formgerecht und im richtigen Bewegungsablauf ausführen | Aus Form- und Bewegungselementen entstehen Buchstaben und Ziffern; Wechseln von Schriftgröße und Schreibgerät |
 
-formgerecht und im richtigen entstehen Buchstaben und Ziffern;
+| Wörter und Sätze gut lesbar ab- und aufschreiben | Buchstaben zu Wörtern und Sätzen zusammenfügen; dabei Schreiben als sinnvolle Tätigkeit erfahren; Selbstgeschriebenes stets auch lesen Bei der Schulschrift: Zeigen und Beschreiben schwieriger Bewegungsabläufe, zB Richtungswechsel, Buchstabenverbindungen Wörter zunehmend als Ganzes abschreiben; Hinführen zum Aufschreiben (Schreiben aus der Vorstellung) |
 
-Bewegungsablauf ausführen Wechseln von Schriftgröße und
+| Schreibabläufe zunehmend automatisieren | Allmähliches Beschleunigen des Bewegungsablaufes, zB durch Nachfahren von Buchstabenverbindungen und kurzen Wörtern Schreibbewegungen automatisieren, damit Schrift frei verfügbar wird |
 
-Schreibgerät
+| Formgerechtes und geordnetes Schreiben | Formale Ordnungen beim Schreiben einhalten; zB Steilheit des Schriftwinkels, Verhältnis der Ober-, Mittel-, Unterlängen; gleiche Wortabstände und Zeilenabstände; Rand beachten |
 
-Wörter und Sätze gut lesbar ab- Buchstaben zu Wörtern und Sätzen
-
-und aufschreiben zusammenfügen; dabei Schreiben als
-
-sinnvolle Tätigkeit erfahren;
-
-Selbstgeschriebenes stets auch
-
-lesen
-
-Bei der Schulschrift: Zeigen und
-
-Beschreiben schwieriger
-
-Bewegungsabläufe, zB
-
-Richtungswechsel,
-
-Buchstabenverbindungen
-
-Wörter zunehmend als Ganzes
-
-abschreiben; Hinführen zum
-
-Aufschreiben (Schreiben aus der
-
-Vorstellung)
-
-Schreibabläufe zunehmend Allmähliches Beschleunigen des
-
-automatisieren Bewegungsablaufes, zB durch
-
-Nachfahren von
-
-Buchstabenverbindungen und kurzen
-
-Wörtern
-
-Schreibbewegungen automatisieren,
-
-damit Schrift frei verfügbar wird
-
-Formgerechtes und geordnetes Formale Ordnungen beim Schreiben
-
-Schreiben einhalten; zB Steilheit des
-
-Schriftwinkels, Verhältnis der
-
-Ober-, Mittel-, Unterlängen;
-
-gleiche Wortabstände und
-
-Zeilenabstände; Rand beachten
-
-Die Beziehungen zwischen Druckschrift und Schulschrift
-
-Druckschrift und miteinander vergleichen; auf der
-
-Schulschrift 2. Schulstufe Wörter und kurze
-
-Texte von Druckschrift in die
-
-Schulschrift übertragen
+| Die Beziehungen zwischen Druckschrift und Schulschrift | Druckschrift und Schulschrift miteinander vergleichen; auf der 2. Schulstufe Wörter und kurze Texte von Druckschrift in die Schulschrift übertragen |
 
 Verfassen von Texten/Pisno sporocanje
 
-Als Schwerpunkt der einzelnen Aufgabenfelder können bis zum Ende
+Als Schwerpunkt der einzelnen Aufgabenfelder können bis zum Ende der 2. Schulstufe angesehen werden:
 
-der 2. Schulstufe angesehen werden:
+- – Freude am Verfassen von Texten in beiden Sprachen entwickeln;
 
-- - Freude am Verfassen von Texten in beiden Sprachen entwickeln;
+- – Mitteilungen, Wünsche, Fragen, Antworten und dergleichen niederschreiben;
 
-- - Mitteilungen, Wünsche, Fragen, Antworten und dergleichen niederschreiben;
+- – eigene Erlebnisse, Beobachtungen und ähnliches in kurzen Sätzen aufschreiben;
 
-- - eigene Erlebnisse, Beobachtungen und ähnliches in kurzen Sätzen aufschreiben;
+- – über Personen, Tiere, Gegenstände, Handlungsabläufe und Sachverhalte schreiben.
 
-- - über Personen, Tiere, Gegenstände, Handlungsabläufe und Sachverhalte schreiben.
+| Vorbereitende und begleitende Übungen zum Verfassen von Texten | Das mündliche Erzählen und Mitteilen der Schüler allmählich in die Form kurzer schriftlicher Texte lenken Vorgegebene kurze Texte, aber auch einzelne Sätze und Wortgruppen abschreiben und diese gelegentlich auch ohne Vorlage aufschreiben |
 
-Vorbereitende und begleitende Das mündliche Erzählen und
+| – | Wichtiges von weniger Wichtigem bzw. Unwichtigem unterscheiden | Ungeordnet vorgegebene Wörter zu einem Satz, ungeordnet vorgegebene Sätze zu einem sinnvollen Text ordnen Passende Überschriften zu einfachen Geschichten, zu Bildern ua. finden und schreiben Die inhaltlichen Aussagen einer Bildfolge in Sätzen ausdrücken |
 
-Übungen zum Verfassen von Mitteilen der Schüler allmählich
+| – | Vorgegebene Textteile ergänzen | ZB zu einer Geschichte einen Schluß finden |
 
-Texten in die Form kurzer schriftlicher
+| – | Situationsbezogene Formulierungsübungen | Im Bereich des Wortschatzes und der Satzstrukturen typische Sprachmuster beider Sprachen berücksichtigen |
 
-Texte lenken
+| – | Einfache schriftliche Muster funktionsgerechtanwenden | ZB Beschriften von Heften und Büchern; Adressen auf Grußkarten; Bücherlisten |
 
-Vorgegebene kurze Texte, aber auch
+| – | Gemeinsames Erarbeiten eines Textes | ZB zu einem Ereignis, Bild |
 
-einzelne Sätze und Wortgruppen
+| Texte verfassen | Selbständig verfaßte Niederschriften können anfangs nur aus einem Wort, einer Wortgruppe oder einem kurzen Satz bestehen. Sie werden im allgemeinen erst allmählich (etwa auch durch das gemeinsame Verfassen von Texten) auf zwei oder mehrere kurze Sätze erweitert. Beim Verfassen von Texten ist – von der ursprünglich starken Ichbezogenheit des kindlichen Schreibens ausgehend – darauf hinzuarbeiten, daß allmählich eine oder mehrere vorwiegende Schreibabsichten berücksichtigt werden: |
 
-abschreiben und diese gelegentlich
+| – | andere unterhalten oder Anteil nehmen lassen (zB eigene Erlebnisse aufschreiben, damit sie andere lesen können) |
 
-auch ohne Vorlage aufschreiben
+| – | andere informieren (zB durch Mitteilungen, durch einfache Beschreibungen) |
 
-- Wichtiges von weniger Ungeordnet vorgegebene Wörter zu
+| – | an andere appellieren (zB durch Bitten, Wünsche, Anfragen, Einladungen, Grüße) |
 
-Wichtigem bzw. Unwichtigem einem Satz, ungeordnet vorgegebene
-
-unterscheiden Sätze zu einem sinnvollen Text
-
-ordnen
-
-Passende Überschriften zu einfachen
-
-Geschichten, zu Bildern ua. finden
-
-und schreiben
-
-Die inhaltlichen Aussagen einer
-
-Bildfolge in Sätzen ausdrücken
-
-- Vorgegebene Textteile ergänzen ZB zu einer Geschichte einen Schluß
-
-finden
-
-- Situationsbezogene
-
-Formulierungsübungen Im Bereich des Wortschatzes und der
-
-Satzstrukturen typische
-
-Sprachmuster beider Sprachen
-
-berücksichtigen
-
-- Einfache schriftliche Muster ZB Beschriften von Heften und
-
-funktionsgerecht anwenden Büchern; Adressen auf Grußkarten;
-
-Bücherlisten
-
-- Gemeinsames Erarbeiten eines ZB zu einem Ereignis, Bild
-
-Textes
-
-Texte verfassen Selbständig verfaßte
-
-Niederschriften können anfangs nur
-
-aus einem Wort, einer Wortgruppe
-
-oder einem kurzen Satz bestehen.
-
-Sie werden im allgemeinen erst
-
-allmählich (etwa auch durch das
-
-gemeinsame Verfassen von Texten)
-
-auf zwei oder mehrere kurze Sätze
-
-erweitert. Beim Verfassen von
-
-Texten ist - von der ursprünglich
-
-starken Ichbezogenheit des
-
-kindlichen Schreibens ausgehend -
-
-darauf hinzuarbeiten, daß
-
-allmählich eine oder mehrere
-
-vorwiegende Schreibabsichten
-
-berücksichtigt werden:
-
-- andere unterhalten oder Anteil
-
-nehmen lassen (zB eigene
-
-Erlebnisse aufschreiben, damit
-
-sie andere lesen können)
-
-- andere informieren (zB durch
-
-Mitteilungen, durch einfache
-
-Beschreibungen)
-
-- an andere appellieren (zB durch
-
-Bitten, Wünsche, Anfragen,
-
-Einladungen, Grüße)
-
-- sich etwas notieren (zB
-
-Merkzettel, Verzeichnis)
+| – | sich etwas notieren (zB Merkzettel, Verzeichnis) |
 
 Rechtschreiben/Pravopis
 
-Bei der Unterrichtsarbeit ist anzustreben, dass die Schüler bis
+Bei der Unterrichtsarbeit ist anzustreben, dass die Schüler bis zum Ende der 2. Schulstufe
 
-zum Ende der 2. Schulstufe
+- – einen begrenzten Wortschatz gründlich geübt haben und möglichst sicher beherrschen;
 
-- einen begrenzten Wortschatz gründlich geübt haben und möglichst
+- – sich einiger Strategien bedienen können, um zu normgerechtem Schreiben zu gelangen;
 
-sicher beherrschen;
+- – einige grundlegende Kenntnisse der Großschreibung, der Interpunktion und der Trennung erworben haben.
 
-- sich einiger Strategien bedienen können, um zu normgerechtem
+| Motivation | Das Bemühen um normgerechtes Schreiben wecken und fördern |
 
-Schreiben zu gelangen;
+| Erarbeitung und Sicherung eines begrenzten Wortschatzes |
 
-- einige grundlegende Kenntnisse der Großschreibung, der
+| – Auswahl des Wortschatzes | Wörter, deren Bedeutung bereits erfasst wurde, nach folgenden Kriterien auswählen: aktiver Wortschatz, Häufigkeit, exemplarischer Wert auch im Hinblick auf spätere Analogie- und Regelbildungen |
 
-Interpunktion und der Trennung erworben haben.
+| – Wörter durchgliedern | Wörter akustisch, optisch und sprechmotorisch durchgliedern Entsprechungen, Teilentsprechungen und Nichtentsprechungen zwischen Lautung und Schreibung entdecken In verschiedenen Wörtern gleiche Schreibungen feststellen (Verdopplungen, Endungen ua.) |
 
-Motivation Das Bemühen um normgerechtes
+| – Wörter einüben | Wörter, Wortgruppen und kurze Sätze abschreiben und aufschreiben Den erarbeiteten Wortschatz in verschiedenen sprachlichen Zusammenhängen anwenden |
 
-Schreiben wecken und fördern
+| Von gesicherten Wörtern zur Schreibung anderer Wortformen bzw. anderer Wörter gelangen (Stammprinzip im Deutschen; Wortfamilien) | Beispiele: |
 
-Erarbeitung und Sicherung eines
+| Straße – Straßen Baum – Bäume kalt – kälter gehen – geht essen – isst fahren – mitfahren – wegfahren Bahn, Autobahn, Eisenbahn Stange – Stängel |
 
-begrenzten Wortschatzes
+| Primeri: |
 
-- Auswahl des Wortschatzes Wörter, deren Bedeutung bereits
+| cesta – ceste drevo – drevesa lep – lep /Dokumente/Bundesnormen/NOR40041600/image012.png i hoditi – hodi jesti – jé peljati – pripeljati - odpeljati cesta, cestar, avtocesta; |
 
-erfasst wurde, nach folgenden
+| Besonderheiten der Rechtschreibung: |
 
-Kriterien auswählen: aktiver
+| – Großschreibung | Aus vielen Analogiebildungen erfassen, dass |
 
-Wortschatz, Häufigkeit,
+| – | im Deutschen alle Namenwörter, im Slowenischen nur die Eigennamen groß zu schreiben sind, |
 
-exemplarischer Wert auch im
+| – | das erste Wort im Satz und das erste Wort einer Überschrift in beiden Sprachen groß zu schreiben sind |
 
-Hinblick auf spätere Analogie-
+| – Interpunktion | Die Satzschlusszeichen Punkt, Fragezeichen und Rufzeichen in leicht erfassbaren Beispielen richtig anwenden |
 
-und Regelbildungen
+| – Trennung | Einfache Zusammensetzungen in einzelne Wörter trennen In einfachen Fällen: Wörter nach Sprechsilben trennen (razzlogovanje) |
 
-- Wörter durchgliedern Wörter akustisch, optisch und
+| Unterstützende Strategien beim Rechtschreibenlernen: |
 
-sprechmotorisch durchgliedern
+| – akusto – sprechmotorisch | Deutlich artikulierendes Sprechen in schriftnaher Überlautung als gelegentlich mögliche Hilfe zum normgerechten Schreiben erkennen können Beim Schreiben leise mitsprechen |
 
-Entsprechungen,
+| – visuell – schreibmotorisch | Sich durch Lesen und Schreiben normgerechte Schreibungen einprägen Wörter zunehmend aus der Vorstellung aufschreiben |
 
-Teilentsprechungen und
+| - erstes Rechtschreibwissen anwenden | Elementare Einsichten in die Regelhaftigkeit der Rechtschreibung anwenden |
 
-Nichtentsprechungen zwischen
-
-Lautung und Schreibung
-
-entdecken
-
-In verschiedenen Wörtern gleiche
-
-Schreibungen feststellen
-
-(Verdopplungen, Endungen ua.)
-
-- Wörter einüben Wörter, Wortgruppen und kurze
-
-Sätze abschreiben und
-
-aufschreiben
-
-Den erarbeiteten Wortschatz in
-
-verschiedenen sprachlichen
-
-Zusammenhängen anwenden
-
-Von gesicherten Wörtern zur Beispiele:
-
-Schreibung anderer Wortformen Straße - Straßen
-
-bzw. anderer Wörter gelangen Baum - Bäume
-
-(Stammprinzip im Deutschen; kalt - kälter
-
-Wortfamilien) gehen - geht
-
-essen - isst
-
-fahren - mitfahren - wegfahren
-
-Bahn, Autobahn, Eisenbahn
-
-Stange - Stängel
-
-Primeri:
-
-cesta - ceste
-
-drevo - drevesa
-
-lep - lepsi
-
-hoditi - hodi
-
-jesti - je
-
-peljati - pripeljati -
-
-odpeljati
-
-cesta, cestar, avtocesta;
-
-Besonderheiten der Rechtschreibung:
-
-- Großschreibung Aus vielen Analogiebildungen
-
-erfassen, dass
-
-- im Deutschen alle Namenwörter,
-
-im Slowenischen nur die
-
-Eigennamen groß zu schreiben
-
-sind,
-
-- das erste Wort im Satz und das
-
-erste Wort einer Überschrift in
-
-beiden Sprachen groß zu
-
-schreiben sind
-
-- Interpunktion Die Satzschlusszeichen Punkt,
-
-Fragezeichen und Rufzeichen in
-
-leicht erfassbaren Beispielen
-
-richtig anwenden
-
-- Trennung Einfache Zusammensetzungen in
-
-einzelne Wörter trennen
-
-In einfachen Fällen: Wörter nach
-
-Sprechsilben trennen
-
-(razzlogovanje)
-
-Unterstützende Strategien beim
-
-Rechtschreibenlernen:
-
-- akusto - sprechmotorisch Deutlich artikulierendes Sprechen
-
-in schriftnaher Überlautung als
-
-gelegentlich mögliche Hilfe zum
-
-normgerechten Schreiben
-
-erkennen können
-
-Beim Schreiben leise mitsprechen
-
-- visuell - schreibmotorisch Sich durch Lesen und Schreiben
-
-normgerechte Schreibungen
-
-einprägen
-
-Wörter zunehmend aus der
-
-Vorstellung aufschreiben
-
-- erstes Rechtschreibwissen Elementare Einsichten in die
-
-anwenden Regelhaftigkeit der
-
-Rechtschreibung anwenden
-
-- Hilfen für das Rechtschreiben Den Lehrer, auch Eltern und
-
-Mitschüler um Auskunft bitten
-
-Einführung in den Gebrauch des
-
-Wörterbuchs; das Wörterbuch und
-
-andere schriftliche Unterlagen
-
-verwenden
+| – Hilfen für das Rechtschreiben | Den Lehrer, auch Eltern und Mitschüler um Auskunft bitten Einführung in den Gebrauch des Wörterbuchs; das Wörterbuch und andere schriftliche Unterlagen verwenden |
 
 Sprachbetrachtung/Spoznavanje jezika
 
-Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum
+Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2. Schulstufe
 
-Ende der 2. Schulstufe
+- – Interesse am bewußten Umgang mit beiden Sprachen entwickeln.
 
-- Interesse am bewußten Umgang mit beiden Sprachen entwickeln.
+| Einsicht in Sprache durch Entdecken, Vergleichen und Betrachten | Im Zusammenhang mit dem Erstleseunterricht können viele sprachliche Erscheinungen (in den Bereichen Satz, Wort, Buchstabe) bewußtgemacht werden, zB die Gliederung von gedruckten oder geschriebenen Texten in Wörter; Buchstaben in verschiedenen Positionen eines Wortes Wiederholtes Vergleichen und Betrachten am anschaulich vorliegenden Sprachmaterial führen zunehmend zum Erfassen (in Teilbereichen zum Benennen) sprachlicher Erscheinungen Unterschiede und Besonderheiten in beiden Sprachen sind bewußtzumachen (zB Gute Nacht!/Lahko no /Dokumente/Bundesnormen/NOR40041600/image013.png !) Es kann auch die Erkenntnis angebahnt oder unterstützt werden, daß sich durch die geänderte Bedeutung die grafische Gestalt und die Lautgestalt eines Wortes meist ändern (Puppe – Puppen, Maus – Mäuschen) Im Slowenischen ist auf ähnliche Beispiele einzugehen (pu /Dokumente/Bundesnormen/NOR40041600/image011.png a – pu /Dokumente/Bundesnormen/NOR40041600/image011.png e, hi /Dokumente/Bundesnormen/NOR40041600/image012.png a – hi /Dokumente/Bundesnormen/NOR40041600/image012.png ica) |
 
-Einsicht in Sprache durch Im Zusammenhang mit dem
+| Einsicht in Sprache durch spielerischen Umgang mit sprachlichen Elementen | Neue Wörter durch Weglassen, Hinzufügen oder Austauschen eines Buchstabens oder eines Lautes bilden Reimwörter Unsinnige Wörter |
 
-Entdecken, Vergleichen und Erstleseunterricht können viele
+| Der Satz als Sinneinheit | Sätze bauen und umbauen Unvollständige Sätze ergänzen bzw. Lückensätze vervollständigen Satzschlußzeichen anwenden: Punkt, Fragezeichen, Rufzeichen |
 
-Betrachten sprachliche Erscheinungen (in den
+| Die Wortart „Namenwort” | Sammeln und Ordnen von Namen aus der Lebenswelt des Schülers (Namen von Menschen, Tieren, Pflanzen, Dingen) Die Begriffe „Namenwort” und „Eigenname” im Hinblick auf die Rechtschreibung unterscheiden lernen Suchen von Namenwörtern in Sätzen Den meisten Namenwörtern können im Deutschen die Begleiter der, die oder das zugeordnet werden Entdecken und Erkennen, daß es im Slowenischen keine derartigen Begleiter gibt |
 
-Bereichen Satz, Wort, Buchstabe)
+| Sprachbezogene Begriffe | Die Begriffe „Buchstabe”, „Wort”, „Satz” anhand von Beispielen verstehen (nicht definieren) und im Umgang mit Sprache anwenden |
 
-bewußtgemacht werden, zB die
+### Grundstufe II (3. und 4. Schulstufe)
 
-Gliederung von gedruckten oder
+Sprechen/Ustno sporo
 
-geschriebenen Texten in Wörter;
+/Dokumente/Bundesnormen/NOR40041600/image013.png
 
-Buchstaben in verschiedenen
+anje
 
-Positionen eines Wortes
-
-Wiederholtes Vergleichen und
-
-Betrachten am anschaulich
-
-vorliegenden Sprachmaterial führen
-
-zunehmend zum Erfassen (in
-
-Teilbereichen zum Benennen)
-
-sprachlicher Erscheinungen
-
-Unterschiede und Besonderheiten in
-
-beiden Sprachen sind bewußtzumachen
-
-(zB Gute Nacht!/Lahko noc!)
-
-Es kann auch die Erkenntnis
-
-angebahnt oder unterstützt werden,
-
-daß sich durch die geänderte
-
-Bedeutung die grafische Gestalt und
-
-die Lautgestalt eines Wortes meist
-
-ändern (Puppe - Puppen, Maus -
-
-Mäuschen)
-
-Im Slowenischen ist auf ähnliche
-
-Beispiele einzugehen (puza - puze,
-
-hisa - hisica)
-
-Einsicht in Sprache durch Neue Wörter durch Weglassen,
-
-spielerischen Umgang mit Hinzufügen oder Austauschen eines
-
-sprachlichen Elementen Buchstabens oder eines Lautes
-
-bilden
-
-Reimwörter
-
-Unsinnige Wörter
-
-Der Satz als Sinneinheit Sätze bauen und umbauen
-
-Unvollständige Sätze ergänzen bzw.
-
-Lückensätze
-
-vervollständigen
-
-Satzschlußzeichen anwenden: Punkt,
-
-Fragezeichen, Rufzeichen
-
-Die Wortart „Namenwort” Sammeln und Ordnen von Namen aus
-
-der Lebenswelt des Schülers (Namen
-
-von Menschen, Tieren, Pflanzen,
-
-Dingen)
-
-Die Begriffe „Namenwort” und
-
-„Eigenname” im Hinblick auf die
-
-Rechtschreibung unterscheiden
-
-lernen
-
-Suchen von Namenwörtern in Sätzen
-
-Den meisten Namenwörtern können im
-
-Deutschen die Begleiter der, die
-
-oder das zugeordnet werden
-
-Entdecken und Erkennen, daß es im
-
-Slowenischen keine derartigen
-
-Begleiter gibt
-
-Sprachbezogene Begriffe Die Begriffe „Buchstabe”,
-
-„Wort”, „Satz” anhand von
-
-Beispielen verstehen (nicht
-
-definieren) und im Umgang mit
-
-Sprache anwenden
-
-Grundstufe II (3. und 4. Schulstufe)
-
-Sprechen/Ustno sporocanje
-
-Als Schwerpunkte innerhalb der einzelnen Aufgabenfelder gelten bis
-
-zum Ende der 4. Schulstufe in beiden Sprachen:
+Als Schwerpunkte innerhalb der einzelnen Aufgabenfelder gelten bis zum Ende der 4. Schulstufe in beiden Sprachen:
 
 Erzählen, Informieren, Zuhören
 
-- - sprachliche Ausdrucksformen allmählich bewusst einsetzen;
+- – sprachliche Ausdrucksformen allmählich bewusst einsetzen;
 
-- - durch aufmerksames Zuhören Sachverhalte, Gedanken und die Lage anderer erfassen;
+- – durch aufmerksames Zuhören Sachverhalte, Gedanken und die Lage anderer erfassen;
 
 Situationsbezogenes Sprechen
 
-- - verschiedenartige Situationen einschätzen und sprachlich angemessen bewältigen;
+- – verschiedenartige Situationen einschätzen und sprachlich angemessen bewältigen;
 
 Gespräch
 
-- - relativ selbstständig partner-, sach- und problembezogene Gespräche in verschiedenen Formen führen;
+- – relativ selbstständig partner-, sach- und problembezogene Gespräche in verschiedenen Formen führen;
 
-- - Gesprächsregeln formulieren, begründen und beachten;
+- – Gesprächsregeln formulieren, begründen und beachten;
 
-- - im Sinne des Unterrichtsprinzips “Interkulturelles Lernen” sowie des bilingualen Spracherwerbs die Regel beachten, dass man - nach Möglichkeit - in der Sprache antwortet, in der man angesprochen wird;
+- – im Sinne des Unterrichtsprinzips “Interkulturelles Lernen” sowie des bilingualen Spracherwerbs die Regel beachten, dass man – nach Möglichkeit – in der Sprache antwortet, in der man angesprochen wird;
 
-- - einfache Gesprächstechniken kennen und situationsgerecht anwenden;
+- – einfache Gesprächstechniken kennen und situationsgerecht anwenden;
 
-- - in der Schule erworbene Sprech- und Sprachformen im Gespräch anwenden;
+- – in der Schule erworbene Sprech- und Sprachformen im Gespräch anwenden;
 
-- - beide Sprachen zur Herstellung von Beziehungen zur schulischen und außerschulischen Umwelt anwenden;
+- – beide Sprachen zur Herstellung von Beziehungen zur schulischen und außerschulischen Umwelt anwenden;
 
 Sprachübung (Erweiterung der Sprachfähigkeit)
 
-- - einen grundlegenden Wortschatz inhaltlich erschlossen und begrifflich verfügbar haben;
+- – einen grundlegenden Wortschatz inhaltlich erschlossen und begrifflich verfügbar haben;
 
-- - zunehmende Sicherheit im Gebrauch beider Sprachen als Standardsprachen erlangt haben;
+- – zunehmende Sicherheit im Gebrauch beider Sprachen als Standardsprachen erlangt haben;
 
 Sprechübung (Deutliches Sprechen)
 
-- - Sicherheit im ausdrucksvollen und lautrichtigen Sprechen gewinnen.
+- – Sicherheit im ausdrucksvollen und lautrichtigen Sprechen gewinnen.
 
-  - 3. Schulstufe
+### 3. Schulstufe
 
-Erzählen, Informieren, Zuhören:
+| Erzählen, Informieren, Zuhören: |
 
-Interessant und anschaulich Über Ereignisse, persönliche
+| Interessant und anschaulich erzählen, andere unterhalten | Über Ereignisse, persönliche Erlebnisse und dergleichen in zeitlich richtiger Abfolge erzählen |
 
-erzählen, andere unterhalten Erlebnisse und dergleichen in
+| Beim Erzählen wesentliche Einzelheiten berücksichtigen | Durch Erzählen andere unterhalten Kurze gelesene oder gehörte Geschichten anderen erzählen Ausgedachte Geschichten erzählen (zu Bildern, Geräuschen, Wörtern, Pantomimen usw.) |
 
-zeitlich richtiger Abfolge
+| Andere informieren | Einfache Sachverhalte und Handlungsabläufe möglichst genau sprachlich darstellen Eigene Gefühle, Gedanken und Wünsche anderen mitteilen Auffallende Merkmale von Gegenständen, Tieren und Menschen beschreiben |
 
-erzählen
+| Aufmerksam zuhören | Anderen Sprechern längere Zeit aufmerksam zuhören Wesentliches erfassen und wiedergeben Zu Gehörtem Stellung nehmen |
 
-Beim Erzählen wesentliche Durch Erzählen andere unterhalten
+| Situationsbezogenes Sprechen: |
 
-Einzelheiten berücksichtigen
+| Verschiedenartige Sprechhandlungssituatio-nen sprachlich allmählich sicher bewältigen | Reale Handlungssituationen bzw. in Rollenspielen dargestellte Situationen sprachlich bewältigen: zB |
 
-Kurze gelesene oder gehörte
+| – | mit jemandem Kontakt aufnehmen |
 
-Geschichten anderen erzählen
+| – | trösten, wünschen, fordern, richtig stellen |
 
-Ausgedachte Geschichten erzählen
+| – | einem anderen zustimmen, die Meinung eines anderen anerkennen |
 
-(zu Bildern, Geräuschen,
+| – | die eigene Meinung begründen |
 
-Wörtern, Pantomimen usw.)
+| Gespräch: |
 
-Andere informieren Einfache Sachverhalte und
+| weiter gehende Schulung des Zuhörens, Aufeinander-Hörens und Verstehens | zB durch verschiedene kommunikative Spiele in beiden Sprachen; Unterscheiden von Wesentlichem und Unwesentlichem; Zusammenfassen wichtiger Ergebnisse eines kurzen Gesprächs |
 
-Handlungsabläufe möglichst
+| Erweitern der Gesprächsregeln und der Gesprächstechniken | zB beim Thema bleiben Eigene Behauptungen begründen Nicht alles unbefragt hinnehmen Anteilnehmen durch Rückfragen, Zustimmen, Ablehnen Die Klärung von Sachverhalten und Problemen anstreben (zB durch Fragen, Beurteilen, von Gesprächsbeiträgen) Sich auf Gesprächsteilnehmer und deren jeweilige Rolle bzw. Sprache einstellen |
 
-genau sprachlich darstellen
+| Beherrschen einfacher Gesprächsformen | Partner-, Gruppen- und Kreisgespräche zu Sachthemen und -problemen aus dem Erfahrungs- und Interessenbereich der Kinder oder aus Sachbegegnungen in verschiedenen Lernbereichen Wie auf der Grundstufe I können sich Gesprächsanlässe spontan aus bestimmten Situationen ergeben oder gezielt angeregt werden |
 
-Eigene Gefühle, Gedanken und
+| Sprachübung (Erweiterung der Sprachfähigkeit): |
 
-Wünsche anderen mitteilen
+| Wortschatz erweitern und differenzieren | Gegenstände und Bilder besprechen oder beschreiben Beobachtungen und Vorgänge sprachlich darstellen Möglichkeiten der Wortbildung erproben Wortbedeutungen durch Ordnen, Vergleichen und Anwenden unterscheiden |
 
-Auffallende Merkmale von
+| Standardsprachliche Satzmuster üben und erweitern | Vorwörter mit dem richtigen Fall gebrauchen Üben von Satzmustern mit steigendem Schwierigkeitsgrad, um Fehlformen vorzubeugen (Satzreihen und Satzgefüge) |
 
-Gegenständen, Tieren und
+| Sprechübung (Deutliches Sprechen): |
 
-Menschen beschreiben
+| Ausdrucksvoll sprechen | Persönliche Aussagen ausdrucksvoll gestalten Sprachliche Äußerungen durch Mimik und Gestik unterstützen Verschiedene Ausdrucksmöglichkeiten sprachlichen Handelns für bestimmte Situationen erproben (Rollenspiele) |
 
-Aufmerksam zuhören Anderen Sprechern längere Zeit
+| Deutlich sprechen | Übungen zur Schulung der Artikulation in beiden Sprachen: Wörter und Texte bewusst artikuliert sprechen (Sprechspiele, Zungenbrecher, Scherztexte und dergleichen) Sicherung der Lautbildung und Übungen zur Lautunterscheidung mit Berücksichtigung der Unterschiede in Deutsch und Slowenisch (zB Lautdifferenzierungsübungen) |
 
-aufmerksam zuhören
+| Texte nachgestaltend und umgestaltend sprechen | Durch unterschiedliches Sprechen von Texten (fröhlich, weinerlich ...) verschiedene Stimmungen ausdrücken |
 
-Wesentliches erfassen und
+### 4. Schulstufe
 
-wiedergeben
+| Erzählen, Informieren, Zuhören: |
 
-Zu Gehörtem Stellung nehmen
+| In bewusster Gestaltungsabsicht erzählen, andere unterhalten | Beim Erzählen allmählich die eigene Gestaltungsabsicht umsetzen (Höhepunkt gestalten, Spannung bewirken, Mitgefühl erwecken und dergleichen) |
 
-Situationsbezogenes Sprechen:
+| Andere informieren | Wesentliche Merkmale von Gegenständen, Tieren und Personen treffend beschreiben Sachinformationen weitergeben (zB von sachlichen Zusammenhängen mit Hilfe von Texten, Bildern, Tafelbildern, ... berichten) Arbeitsergebnisse zusammenfassen Eigene Gefühle, Gedanken und Wünsche anderen mitteilen |
 
-Verschiedenartige Reale Handlungssituationen bzw.
+| Aufmerksam zuhören | Sprachangeboten verschiedenster Art (auch Medien) über längere Zeit aufmerksam zuhören Wesentliches erfassen und möglichst genau wiedergeben Zu Gehörtem Stellung nehmen Feststellen, wodurch eine Darstellung gefällt, wodurch eine Erzählung lustig, traurig, spannend wirkt |
 
-Sprechhandlungssituationen in Rollenspielen dargestellte
+| Situationsbezogenes Sprechen: |
 
-sprachlich allmählich sicher Situationen sprachlich
+| Verschiedenartige Sprechhandlungssituationen sprachlich allmählich sicher bewältigen | Reale Handlungssituationen bzw. in Rollenspielen dargestellte Situationen sprachlich bewältigen: zB |
 
-bewältigen bewältigen:
+| – | mit jemandem Kontakt aufnehmen |
 
-zB
+| – | ermuntern, wünschen, richtig stellen, sich beschweren |
 
-- mit jemandem Kontakt aufnehmen
+| – | einem anderen zustimmen, die Meinung eines anderen anerkennen |
 
-- trösten, wünschen, fordern,
+| – | die eigene Meinung begründen und vertreten |
 
-richtig stellen
+| Gespräch: |
 
-- einem anderen zustimmen, die
+| Weiter gehende Schulung des Zuhörens, Aufeinander-Hörens und Verstehens | zB durch verschiedene kommunikative Spiele; Zusammenfassen wesentlicher Ergebnisse eines Gesprächs; Auswählen und Auswerten von Gesprächsbeiträgen unter bestimmten Gesichtspunkten |
 
-Meinung eines anderen
+| Wichtige Redeelemente für das Gespräch | zB Einleitung, Anknüpfung, Überleitung, Weiterführung, Zusammenfassung und Ähnliches |
 
-anerkennen
+| Erweitern der Gesprächsregeln und der Gesprächstechnik | Seine Meinung vertreten (nicht sofort aufgeben) Seine Meinung ändern, wenn man überzeugt worden ist Sich Stichwort-Notizen machen Das Gespräch durch eigene Initiativen voranbringen Die Klärung von Sachverhalten und Problemen anstreben (zB durch Vermutungen, Fragen, Erkundigungen, Argumente, Bestätigung und Widerspruch) |
 
-- die eigene Meinung begründen
+| Beherrschen verschiedener Gesprächs-formen | Auch längere Partner-, Gruppen- und Kreisgespräche bzw. Diskussionen zu Sachthemen und -problemen aus dem Erfahrungs- und Interessenbereich der Kinder oder aus Sachbegegnungen in verschiedenen Lernbereichen führen Über den Gesprächsablauf (zB anhand einer Tonbandaufnahme) miteinander sprechen Die Gesprächsanlässe können sich spontan aus bestimmten Situationen ergeben oder angeregt werden |
 
-Gespräch:
+| Sprachübung (Erweiterung der Sprachfähig-keit): |
 
-weiter gehende Schulung des zB durch verschiedene
+| Wortschatz erweitern und differenzieren | Vorgänge und Handlungsabläufe treffend, folgerichtig und begrifflich klar darstellen Verschiedene Möglichkeiten der Wortbildung in beiden Sprachen erproben Wortbedeutungen durch Vergleichen und Abgrenzen unterscheiden auch durch Gegenüberstellung von Wörtern in beiden Sprachen (zB Bein, Fuß – noga; Mond – mesec, luna; Finger, Zehen, Erde – prst) |
 
-Zuhörens, Aufeinander-Hörens kommunikative Spiele in beiden
+| Standardsprachliche Verwendung einzelner Wortarten üben | Sicherung des normgerechten Gebrauchs von Zeitwort, Namenwort und Eigenschaftswort, auch im Hinblick auf Fehler, die sich aus der jeweils anderen Sprache ergeben (zB die Milch – mleko) Korrektur von Fehlformen |
 
-und Verstehens Sprachen; Unterscheiden von
+| Standardsprachliche Satzmuster üben und erweitern | Sichern von Satzmustern mit komplexerer Struktur, um Fehlformen vorzubeugen |
 
-Wesentlichem und
+| Sprechübung (Deutliches Sprechen): |
 
-Unwesentlichem; Zusammenfassen
+| Ausdrucksvoll sprechen | Übungen zum sicheren Gebrauch unterschiedlicher Mittel des ausdrucksvollen Sprechens (Betonung, Lautstärke, Artikulation, Tempo, Pausen, Mimik, Gestik) Ausdrucksvolles Gestalten dialogischer Situationen |
 
-wichtiger Ergebnisse eines
+| Deutlich sprechen | Erhöhte Anforderungen bei der Schulung der Artikulation (Flüstersprache, größere Entfernung usw.) Sprechtechnische Übungen: Wortreihen und Texte schnell und deutlich sprechen Sicherung der Lautbildung und Übungen zur Lautunterscheidung unter Berücksichtigung der Unterschiede in Deutsch und Slowenisch (zB Zucker – zob; Vater – Vase – veter – avto) |
 
-kurzen Gesprächs
-
-Erweitern der Gesprächsregeln und zB beim Thema bleiben
-
-der Gesprächstechniken
-
-Eigene Behauptungen begründen
-
-Nicht alles unbefragt hinnehmen
-
-Anteilnehmen durch Rückfragen,
-
-Zustimmen, Ablehnen
-
-Die Klärung von Sachverhalten und
-
-Problemen anstreben (zB durch
-
-Fragen, Beurteilen, von
-
-Gesprächsbeiträgen)
-
-Sich auf Gesprächsteilnehmer und
-
-deren jeweilige Rolle bzw.
-
-Sprache einstellen
-
-Beherrschen einfacher Partner-, Gruppen- und
-
-Gesprächsformen Kreisgespräche zu Sachthemen
-
-und -problemen aus dem
-
-Erfahrungs- und
-
-Interessenbereich der Kinder
-
-oder aus Sachbegegnungen in
-
-verschiedenen Lernbereichen
-
-Wie auf der Grundstufe I können
-
-sich Gesprächsanlässe spontan
-
-aus bestimmten Situationen
-
-ergeben oder gezielt angeregt
-
-werden
-
-Sprachübung (Erweiterung der
-
-Sprachfähigkeit):
-
-Wortschatz erweitern und Gegenstände und Bilder besprechen
-
-differenzieren oder beschreiben
-
-Beobachtungen und Vorgänge
-
-sprachlich darstellen
-
-Möglichkeiten der Wortbildung
-
-erproben
-
-Wortbedeutungen durch Ordnen,
-
-Vergleichen und Anwenden
-
-unterscheiden
-
-Standardsprachliche Satzmuster Vorwörter mit dem richtigen
-
-üben und erweitern Fall gebrauchen
-
-Üben von Satzmustern mit
-
-steigendem Schwierigkeitsgrad,
-
-um Fehlformen vorzubeugen
-
-(Satzreihen und Satzgefüge)
-
-Sprechübung (Deutliches
-
-Sprechen):
-
-Ausdrucksvoll sprechen Persönliche Aussagen
-
-ausdrucksvoll gestalten
-
-Sprachliche Äußerungen durch
-
-Mimik und Gestik unterstützen
-
-Verschiedene
-
-Ausdrucksmöglichkeiten
-
-sprachlichen Handelns für
-
-bestimmte Situationen erproben
-
-(Rollenspiele)
-
-Deutlich sprechen Übungen zur Schulung der
-
-Artikulation in beiden
-
-Sprachen: Wörter und Texte
-
-bewusst artikuliert sprechen
-
-(Sprechspiele, Zungenbrecher,
-
-Scherztexte und dergleichen)
-
-Sicherung der Lautbildung und
-
-Übungen zur Lautunterscheidung
-
-mit Berücksichtigung der
-
-Unterschiede in Deutsch und
-
-Slowenisch (zB
-
-Lautdifferenzierungsübungen)
-
-Texte nachgestaltend und Durch unterschiedliches Sprechen
-
-umgestaltend sprechen von Texten (fröhlich,
-
-weinerlich ...) verschiedene
-
-Stimmungen ausdrücken
-
-4. Schulstufe
-
-Erzählen, Informieren, Zuhören:
-
-In bewusster Gestaltungsabsicht Beim Erzählen allmählich die
-
-erzählen, andere unterhalten eigene Gestaltungsabsicht
-
-umsetzen (Höhepunkt gestalten,
-
-Spannung bewirken, Mitgefühl
-
-erwecken und dergleichen)
-
-Andere informieren Wesentliche Merkmale von
-
-Gegenständen, Tieren und
-
-Personen treffend beschreiben
-
-Sachinformationen weitergeben (zB
-
-von sachlichen Zusammenhängen
-
-mit Hilfe von Texten, Bildern,
-
-Tafelbildern, ... berichten)
-
-Arbeitsergebnisse zusammenfassen
-
-Eigene Gefühle, Gedanken und
-
-Wünsche anderen mitteilen
-
-Aufmerksam zuhören Sprachangeboten verschiedenster
-
-Art (auch Medien) über längere
-
-Zeit aufmerksam zuhören
-
-Wesentliches erfassen und
-
-möglichst genau wiedergeben
-
-Zu Gehörtem Stellung nehmen
-
-Feststellen, wodurch eine
-
-Darstellung gefällt, wodurch
-
-eine Erzählung lustig, traurig,
-
-spannend wirkt
-
-Situationsbezogenes Sprechen:
-
-Verschiedenartige Reale Handlungssituationen
-
-Sprechhandlungssituationen bzw. in Rollenspielen
-
-sprachlich allmählich sicher dargestellte Situationen
-
-bewältigen sprachlich bewältigen:
-
-zB
-
-- mit jemandem Kontakt aufnehmen
-
-- ermuntern, wünschen, richtig
-
-stellen, sich beschweren
-
-- einem anderen zustimmen, die
-
-Meinung eines anderen
-
-anerkennen
-
-- die eigene Meinung begründen
-
-und vertreten
-
-Gespräch:
-
-Weiter gehende Schulung des zB durch verschiedene
-
-Zuhörens, Aufeinander-Hörens kommunikative Spiele;
-
-und Verstehens Zusammenfassen wesentlicher
-
-Ergebnisse eines Gesprächs;
-
-Auswählen und Auswerten von
-
-Gesprächsbeiträgen unter
-
-bestimmten Gesichtspunkten
-
-Wichtige Redeelemente für das zB Einleitung, Anknüpfung,
-
-Gespräch Überleitung, Weiterführung,
-
-Zusammenfassung und Ähnliches
-
-Erweitern der Gesprächsregeln und Seine Meinung vertreten (nicht
-
-der Gesprächstechnik sofort aufgeben)
-
-Seine Meinung ändern, wenn man
-
-überzeugt worden ist
-
-Sich Stichwort-Notizen machen
-
-Das Gespräch durch eigene
-
-Initiativen voranbringen
-
-Die Klärung von Sachverhalten und
-
-Problemen anstreben (zB durch
-
-Vermutungen, Fragen,
-
-Erkundigungen, Argumente,
-
-Bestätigung und Widerspruch)
-
-Beherrschen verschiedener Auch längere Partner-, Gruppen-
-
-Gesprächsformen und Kreisgespräche bzw.
-
-Diskussionen zu Sachthemen und
-
--problemen aus dem Erfahrungs-
-
-und Interessenbereich der
-
-Kinder oder aus Sachbegegnungen
-
-in verschiedenen Lernbereichen
-
-führen
-
-Über den Gesprächsablauf (zB
-
-anhand einer Tonbandaufnahme)
-
-miteinander sprechen
-
-Die Gesprächsanlässe können sich
-
-spontan aus bestimmten
-
-Situationen ergeben oder
-
-angeregt werden
-
-Sprachübung (Erweiterung der
-
-Sprachfähigkeit):
-
-Wortschatz erweitern und Vorgänge und Handlungsabläufe
-
-differenzieren treffend, folgerichtig und
-
-begrifflich klar darstellen
-
-Verschiedene Möglichkeiten der
-
-Wortbildung in beiden Sprachen
-
-erproben
-
-Wortbedeutungen durch Vergleichen
-
-und Abgrenzen unterscheiden
-
-auch durch Gegenüberstellung
-
-von Wörtern in beiden Sprachen
-
-(zB Bein, Fuß - noga; Mond -
-
-mesec, luna; Finger, Zehen,
-
-Erde - prst)
-
-Standardsprachliche Verwendung Sicherung des normgerechten
-
-einzelner Wortarten üben Gebrauchs von Zeitwort,
-
-Namenwort und Eigenschaftswort,
-
-auch im Hinblick auf Fehler,
-
-die sich aus der jeweils
-
-anderen Sprache ergeben (zB die
-
-Milch - mleko)
-
-Korrektur von Fehlformen
-
-Standardsprachliche Satzmuster Sichern von Satzmustern mit
-
-üben und erweitern komplexerer Struktur, um
-
-Fehlformen vorzubeugen
-
-Sprechübung (Deutliches
-
-Sprechen):
-
-Ausdrucksvoll sprechen Übungen zum sicheren Gebrauch
-
-unterschiedlicher Mittel des
-
-ausdrucksvollen Sprechens
-
-(Betonung, Lautstärke,
-
-Artikulation, Tempo, Pausen,
-
-Mimik, Gestik)
-
-Ausdrucksvolles Gestalten
-
-dialogischer Situationen
-
-Deutlich sprechen Erhöhte Anforderungen bei der
-
-Schulung der Artikulation
-
-(Flüstersprache, größere
-
-Entfernung usw.)
-
-Sprechtechnische Übungen:
-
-Wortreihen und Texte schnell
-
-und deutlich sprechen
-
-Sicherung der Lautbildung und
-
-Übungen zur Lautunterscheidung
-
-unter Berücksichtigung der
-
-Unterschiede in Deutsch und
-
-Slowenisch (zB Zucker - zob;
-
-Vater - Vase - veter - avto)
-
-Texte nachgestaltend und Durch Verändern von Texten
-
-umgestaltend sprechen spielerisch neue Lautgestalten
-
-bilden sowie durch
-
-unterschiedliches Sprechen von
-
-Texten verschiedene Stimmungen
-
-und Charakterzüge ausdrücken
+| Texte nachgestaltend und umgestaltend sprechen | Durch Verändern von Texten spielerisch neue Lautgestalten bilden sowie durch unterschiedliches Sprechen von Texten verschiedene Stimmungen und Charakterzüge ausdrücken |
 
 Lesen/Branje
 
-Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen
+Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler bis zum Ende der 4. Schulstufe in beiden Sprachen
 
-und Schüler bis zum Ende der 4. Schulstufe in beiden Sprachen
+- – ihr Lesen zunehmend an persönlichen Interessen orientieren;
 
-- ihr Lesen zunehmend an persönlichen Interessen orientieren;
+- – altersgemäße Texte selbstständig lesen und inhaltlich erschließen können;
 
-- - altersgemäße Texte selbstständig lesen und inhaltlich erschließen können;
+- – durch die Auseinandersetzung mit Texten deren Absichten, Wirkungen und dergleichen erkennen können;
 
-- - durch die Auseinandersetzung mit Texten deren Absichten, Wirkungen und dergleichen erkennen können;
+- – vorbereitete Texte sinngestaltend vorlesen können.
 
-- - vorbereitete Texte sinngestaltend vorlesen können.
+### 3. Schulstufe
 
-3. Schulstufe
+| Förderung und Unterstützung der Lesebereitschaft und der individuellen Leseinteressen | Möglichst oft auf aktuelle, altersgemäße Texte hinweisen Vielfältige altersgemäße Texte mit ausgewähltem entsprechendem Lesestoff auch in slowenischer Sprache anbieten (Klassenbibliothek, Schulbibliothek) Zur selbstständigen Textbeschaffung anregen (Bibliotheksbesuch, Bücheraustausch) |
 
-Förderung und Unterstützung der Möglichst oft auf aktuelle,
+| Erfahren, dass man aus Texten Sinn entnehmen kann: |
 
-Lesebereitschaft und der altersgemäße Texte hinweisen
+| - aus literarischen Texten | In Märchen, Sagen, Erzählungen aus beiden Kulturkreisen, Umweltgeschichten usw. Handlungszusammenhänge erleben und erkennen; einfache Handlungsabfolgen richtig wiedergeben (zB erzählen, spielen); Pointen erfassen Gemeinsam über Texte und ihre unterschiedliche Wirkung sprechen Zu Texten die eigene Meinung äußern und begründen, Texte fantasievoll weiterführen |
 
-individuellen Leseinteressen
+| - aus Gebrauchstexten | Bilder und Bildunterschriften als Zusatzinformationen nützen Inhaltsverzeichnisse, Kurzbeschreibungen usw. als Informationsquelle benützen Aus Nachschlagewerken Informationen entnehmen Aus Überschriften, Buchtiteln usw. auf Informationsgehalt schließen |
 
-Vielfältige altersgemäße Texte
+| Steigerung der Lesefertigkeit | Überschauendes Lesen in immer größeren Sinnschritten Lesen von Texten in verschiedener räumlicher Anordnung (zB in Pyramidenform) Lesen von Texten ohne Wortabstände, ohne Satzzeichen Lesen von Texten verschiedener Druckgröße und Schriftarten (verschiedene Formen der Block- und Druckschrift, lateinische Schreibschrift) Vielfältige Übungen zur guten Aussprache Lesen einfacher Texte unter Beachtung der Leseflüssigkeit Lesen einfacher Texte in zunehmend steigendem Tempo |
 
-mit ausgewähltem entsprechendem
+| Vorbereitung und Übung textgerechten Vorlesens und Vortragens | Vielfältiges Üben sinnentsprechenden und sinngestaltenden Lesens und Vortragens |
 
-Lesestoff auch in slowenischer
+| – | Lesen und Vortragen von Kinderreimen, Gedichten, Geschichten uam. unter besonderer Beachtung der Klangstruktur und der Sprechpausen |
 
-Sprache anbieten
+| – | Auswendiglernen und Vortragen von Gedichten |
 
-(Klassenbibliothek,
+### 4. Schulstufe
 
-Schulbibliothek)
+| Förderung und Festigung guter Lesegewohnheiten, individuelle Leseinteressen ausweiten und bilden | Möglichst oft zur Auseinandersetzung mit aktuellen, altersgemäßen Texten anregen Vielfältige altersgemäße Texte in deutscher und slowenischer Sprache anbieten (Klassenbibliothek, Schulbibliothek) Die selbstständige Textauswahl fördern (Bibliotheksbesuch, Büchertausch usw.) |
 
-Zur selbstständigen
+| Ausweitung der Inhaltserschließung und des Textverständnisses: |
 
-Textbeschaffung anregen
+| – Literarische Texte | Märchen, Sagen, Fabeln, Umweltgeschichten, Erzählungen, Gedichte und dialogische Texte usw. aus beiden Kulturkreisen, auch in Mundart, lesen, um sich zu unterhalten, um mitzuempfinden, um sich anregen zu lassen usw. Den Verlauf einer Handlung, eines Geschehens durch Erzählung, durch spielerische oder pantomimische Darstellung wiedergeben |
 
-(Bibliotheksbesuch,
+| – Gebrauchstexte | Mit Sachbüchern, Nachschlagewerken, kurzen Gebrauchstexten (zB Spielregeln – auch zu Computerspielen, Anleitungen, Kochrezepten) sowie Angeboten der neuen Medien (zB CD-Roms, Internet) umgehen lernen Aufschriften, Hinweise, Appelle (zB im Verkehr, an und in Gebäuden) in beiden Sprachen lesen Informationen auswerten und anwenden |
 
-Bücheraustausch)
+| – sich mit Textenverschiedener Art selbständigauseinander setzen | Verschiedene Texte zum gleichen Thema, auch in beiden Sprachen, einander gegenüberstellen, nach Unterschieden suchen An Texten (Werbetexten usw.) Absichten erkennen und besprechen Zu Texten in einfacher Form Stellung nehmen |
 
-Erfahren, dass man aus Texten
+| Steigerung der Lesefertigkeit | Überschauendes Lesen in immer größeren Sinnschritten Lesen von Texten in verschiedenen räumlichen Anordnungen Lesen von Texten verschiedener Druckgrößen und Schriftarten, auch neuer Medien (verschiedene Formen der Gemischtantiqua, lateinische Schreibschrift, Fraktur) Lautrichtiges, wortgetreues Lesen Lesen einfacher Texte mit zunehmender Steigerung der Leseflüssigkeit Lesen einfacher Texte in zunehmend steigendem Tempo |
 
-Sinn entnehmen kann:
+| Vorbereitung und Übung textgerechten Vorlesen und Vortragens | Vielfältiges Üben sinnentsprechenden und sinngestaltenden Lesens und Vortragens |
 
-- aus literarischen Texten In Märchen, Sagen, Erzählungen
+| – | Lesen und Vortragen von Gedichten, dialogischen Texten, Geschichten uam. unter besonderer Beachtung der Sprechpausen und der Ausdrucksgestaltung |
 
-aus beiden Kulturkreisen,
+| – | Auswendiglernen und Vortragen von Gedichten |
 
-Umweltgeschichten usw.
+| Schrift und Typografie (Schreiben) / Pisava in tipografija (pisanje) |
 
-Handlungszusammenhänge erleben
+| Schrift und Schriftzeichen sowie einfache Möglichkeiten des Layouts im Alltag | Briefe, Einladungen, Plakate, Schülerzeitungen, ... herstellen |
 
-und erkennen; einfache
+| Schrift und Schriftzeichen als Verständigungsmittel und als Bildelemente | ... auch Blockschrift und Gemischtantiqua; Buchstaben auch stempeln, schablonieren, ausschneiden, zerschneiden und anders zusammensetzen, aufkleben |
 
-Handlungsabfolgen richtig
+| Bewusstes Wahrnehmen von Schrift Schrift und Schriftzeichen in der engeren Umwelt | Plakate, Lichtreklamen, Geschäftsaufschriften, Zeitungsköpfe, Embleme, Fernsehsignets, ... |
 
-wiedergeben (zB erzählen,
+| Fantasievolles Anwenden von Schrift, Schriftzeichen und Skripturalem | Skripturale Kritzeleien; übernommene, variierte oder frei erfundene Schriftzeichen; unterschiedlichste Materialien und Werkzeuge; ein- und mehrfärbig |
 
-spielen); Pointen erfassen
+Verfassen von Texten/Pisno sporo
 
-Gemeinsam über Texte und ihre
+/Dokumente/Bundesnormen/NOR40041600/image013.png
 
-unterschiedliche Wirkung
+anje
 
-sprechen
+Als Schwerpunkt bis zum Ende der 4. Schulstufe gelten in beiden Sprachen:
 
-Zu Texten die eigene Meinung
+- – eine anhaltende Freude am Verfassen von Texten entwickelt haben;
 
-äußern und begründen, Texte
+- – eigene Erlebnisse, Beobachtungen, Dialoge, Erfundenes und Ähnliches aufschreiben;
 
-fantasievoll weiterführen
+- – Mitteilungen, Aufforderungen, Wünsche, Hinweise, Anleitungen, Aufträge und Ähnliches aufschreiben;
 
-- aus Gebrauchstexten Bilder und Bildunterschriften als
+- – über Personen, Tiere, Gegenstände, Handlungsabläufe und Sachverhalte in ganzen Sätzen und in Stichwörtern schreiben;
 
-Zusatzinformationen nützen
+- – Einzelbilder und Bildfolgen schriftlich versprachlichen sowie Texte ergänzen und verändern;
 
-Inhaltsverzeichnisse,
+- – Briefe, Grußkarten, E-Mails und Ähnliches zu verschiedenen Anlässen schreiben;
 
-Kurzbeschreibungen usw. als
+- – Gelesenes, Gehörtes, Gesehenes, Gefühltes und Gedachtes in eigenen Worten (ganze Sätze oder Stichworte) schriftlich wiedergeben.
 
-Informationsquelle benützen
+### 3. Schulstufe
 
-Aus Nachschlagewerken
+| Begleitende Übungen zum Verfassen von Texten: |
 
-Informationen entnehmen
+| – | Wichtiges von weniger Wichtigem bzw. Unwichtigem unterscheiden | zB passende Überschriften zu Bildern und Texten finden |
 
-Aus Überschriften, Buchtiteln
+| – | Gedanken ordnen und damit Möglichkeiten des Textaufbaues erkennen und finden | zB vorgegebene Bildfolgen und Textteile ordnen und ergänzen; Anfang, Höhepunkt, Abschluss von Texten erkennen und formulieren |
 
-usw. auf Informationsgehalt
+| – | Gedanken möglichst klar, genau anschaulich und folgerichtig ausdrücken | Im Bereich des Wortschatzes und der Satzstrukturen immer situationsbezogen formulieren: treffende Wörter; Aufforderungen, Ausrufe, Fragen; Anrede-, Einleitungs- und Schlussformel in Briefen; Verwenden der wörtlichen Rede |
 
-schließen
+| – | Texte zu einer Erfahrungsgrundlage gemeinsam erarbeiten | Texte zu einem gemeinsamen Erlebnis, zu einem Bild und ähnliches in kleinen Gruppen oder mit der Klasse erarbeiten |
 
-Steigerung der Lesefertigkeit Überschauendes Lesen in immer
+| – | einfache schriftliche Muster funktionsgerecht anwenden | Einfache Formulare, Tabellen und Ähnliches ausfüllen; Adressen, Listen und Ähnliches schreiben |
 
-größeren Sinnschritten
+| Texte verfassen: |
 
-Lesen von Texten in verschiedener
+| – | vor allem, um andere zu unterhalten oder Anteil nehmen zu lassen | zB durch eigene Erlebnisse, Träume; durch einfache Geschichten zu vorgegebenen oder selbst gefertigten Bildern, zu Reizwörtern, zu einem Erzählkern; durch Weitererzählen begonnener Geschichten; durch Sprechblasentexte, erfundene Geschichten, lustige Verse, Briefe, Karten |
 
-räumlicher Anordnung (zB in
+| – | vor allem, um andere zu informieren | zB durch einfache Beschreibung, durch Anleitungen; Einladungen, Ankündigungen; Aufgabenpläne, Verlustanzeigen; durch Briefe und Karten |
 
-Pyramidenform)
+| – | vor allem, um an andere (um eventuell auch an sich selbst) zu appellieren | zB durch Einladungen, einfache Werbetexte in Prospekt-, Plakat-, Schildform und Ähnliches, Ge- und Verbote |
 
-Lesen von Texten ohne
+| – | vor allem, um etwas für sich zu notieren | zB (telefonische) Mitteilungen, Einkaufswaren, Kochrezepte; kurze Sachtexte, Liedtexte |
 
-Wortabstände, ohne Satzzeichen
+### 4. Schulstufe
 
-Lesen von Texten verschiedener
+| Begleitende Übungen zum Verfassen von Texten: |
 
-Druckgröße und Schriftarten
+| – | Wichtiges von weniger Wichtigem bzw. Unwichtigem unterscheiden | zB in Texten das Wichtigste unterstreichen; Stichwörter und Sätze zu Gelesenem und Gehörtem aufschreiben |
 
-(verschiedene Formen der Block-
+| – | Gedanken ordnen und damit Möglichkeiten des Textaufbaus erkennen und finden | zB vorgegebene Bildfolgen und Textteile ordnen und ergänzen; Anfang, Abschluss, Höhepunkt von Texten erkennen und formulieren; sich die Reihenfolge und Verknüpfung von Sätzen bewusst machen und diese beim eigenen Schreiben beachten |
 
-und Druckschrift, lateinische
+| – | Gedanken möglichst klar, genau, anschaulich und folgerichtig sprachlich darstellen | zB Dinge, Tätigkeiten, Eigenschaften, Sachverhalte, Situationen usw. immer angemessener sprachlich darstellen: treffende Wörter finden, Begründungen formulieren, die entsprechenden Zeitformen wählen, die wörtliche Rede gezielt einsetzen |
 
-Schreibschrift)
+| – | Texte zu einer Erfahrungsgrundlage gemeinsam erarbeiten | Texte, zB zu einem gemeinsamen Erlebnis, zu Bildern, zu einem sachunterrichtlichen Thema und Ähnlichem in kleinen Gruppen oder im Klassengespräch erarbeiten |
 
-Vielfältige Übungen zur guten
+| – | schriftliche Muster funktionsgerecht anwenden | zB Formulare, Erlagscheine und Ähnliches ausfüllen; Listen, Verzeichnisse und Ähnliches schreiben; eine Kartei anlegen, etwa für die Klassenbücherei |
 
-Aussprache
+| Texte verfassen: | Die Schüler sollen immer bewusster erkennen, dass die Art der Abfassung eines Textes von der vorwiegenden Schreibabsicht abhängt und hinsichtlich der Wahl der Sprache auch davon, an wen sich der Text richtet |
 
-Lesen einfacher Texte unter
+| – | vor allem, um andere zu unterhalten oder Anteil nehmen zu lassen | zB durch das Erzählen von eigenen Erlebnissen, Träumen, Geschichten zu vorgegebenen oder selbst gefertigten Bildern, zu Reizwörtern, zu einem Erzählkern; Anfang und Schluss zu Erzählungsfragmenten; Sprechblasentexte, erfundene Geschichten, lustige Collage von Wörtern und Sätzen, Geheimsprache, Witze, Dialoge auch für zweisprachige Textsammlungen wie Schülerzeitungen, Bücher; Briefe, Karten, E-Mails |
 
-Beachtung der Leseflüssigkeit
+| – | vor allem, um andere zu informieren | zB durch das Beschreiben von Personen, Tieren, Gegenständen, Handlungsabläufen und Sachverhalten; durch das Nacherzählen einfacher Texte (auch mit verändertem Standpunkt); durch Gebrauchs- und Bastelanleitungen, Einladungen, Verkaufs-, Tausch- und Verlustanzeigen; durch Briefe, Karten, E-Mails zu verschiedenen Anlässen |
 
-Lesen einfacher Texte in
+| – | vor allem, um an andere (und eventuell auch an sich selbst) zu appellieren | zB durch Spielregeln, Einladungen, Programme, Werbetexte (in Prospekt-, Plakat-, Schildform und Ähnlichem), verschiedene Anzeigen; Flugblätter |
 
-zunehmend steigendem Tempo
-
-Vorbereitung und Übung Vielfältiges Üben
-
-textgerechten Vorlesens und sinnentsprechenden und
-
-Vortragens sinngestaltenden Lesens und
-
-Vortragens
-
-- Lesen und Vortragen von
-
-Kinderreimen, Gedichten,
-
-Geschichten uam. unter
-
-besonderer Beachtung der
-
-Klangstruktur und der
-
-Sprechpausen
-
-- Auswendiglernen und Vortragen
-
-von Gedichten
-
-4. Schulstufe
-
-Förderung und Festigung guter Möglichst oft zur
-
-Lesegewohnheiten, individuelle Auseinandersetzung mit
-
-Leseinteressen ausweiten und aktuellen, altersgemäßen Texten
-
-bilden anregen
-
-Vielfältige altersgemäße Texte in
-
-deutscher und slowenischer
-
-Sprache anbieten
-
-(Klassenbibliothek,
-
-Schulbibliothek)
-
-Die selbstständige Textauswahl
-
-fördern (Bibliotheksbesuch,
-
-Büchertausch usw.)
-
-Ausweitung der
-
-Inhaltserschließung und des
-
-Textverständnisses:
-
-- Literarische Texte Märchen, Sagen, Fabeln,
-
-Umweltgeschichten, Erzählungen,
-
-Gedichte und dialogische Texte
-
-usw. aus beiden Kulturkreisen,
-
-auch in Mundart, lesen, um sich
-
-zu unterhalten, um
-
-mitzuempfinden, um sich anregen
-
-zu lassen usw.
-
-Den Verlauf einer Handlung, eines
-
-Geschehens durch Erzählung,
-
-durch spielerische oder
-
-pantomimische Darstellung
-
-wiedergeben
-
-- Gebrauchstexte Mit Sachbüchern,
-
-Nachschlagewerken, kurzen
-
-Gebrauchstexten (zB Spielregeln
-
-- auch zu Computerspielen,
-
-Anleitungen, Kochrezepten)
-
-sowie Angeboten der neuen
-
-Medien (zB CD-Roms, Internet)
-
-umgehen lernen
-
-Aufschriften, Hinweise, Appelle
-
-(zB im Verkehr, an und in
-
-Gebäuden) in beiden Sprachen
-
-lesen
-
-Informationen auswerten und
-
-anwenden
-
-- sich mit Texten verschiedener Verschiedene Texte zum gleichen
-
-Art selbständig auseinander Thema, auch in beiden Sprachen,
-
-setzen einander gegenüberstellen, nach
-
-Unterschieden suchen
-
-An Texten (Werbetexten usw.)
-
-Absichten erkennen und
-
-besprechen
-
-Zu Texten in einfacher Form
-
-Stellung nehmen
-
-Steigerung der Lesefertigkeit Überschauendes Lesen in immer
-
-größeren Sinnschritten
-
-Lesen von Texten in verschiedenen
-
-räumlichen Anordnungen
-
-Lesen von Texten verschiedener
-
-Druckgrößen und Schriftarten,
-
-auch neuer Medien (verschiedene
-
-Formen der Gemischtantiqua,
-
-lateinische Schreibschrift,
-
-Fraktur)
-
-Lautrichtiges, wortgetreues Lesen
-
-Lesen einfacher Texte mit
-
-zunehmender Steigerung der
-
-Leseflüssigkeit
-
-Lesen einfacher Texte in
-
-zunehmend steigendem Tempo
-
-Vorbereitung und Übung Vielfältiges Üben
-
-textgerechten Vorlesen und sinnentsprechenden und
-
-Vortragens sinngestaltenden Lesens und
-
-Vortragens
-
-Lesen und Vortragen von
-
-Gedichten, dialogischen Texten,
-
-Geschichten uam. unter
-
-besonderer Beachtung der
-
-Sprechpausen und der
-
-Ausdrucksgestaltung
-
-Auswendiglernen und Vortragen von
-
-Gedichten
-
-Verfassen von Texten/Pisno sporocanje
-
-Als Schwerpunkt bis zum Ende der 4. Schulstufe gelten in beiden
-
-Sprachen:
-
-- - eine anhaltende Freude am Verfassen von Texten entwickelt haben;
-
-- - eigene Erlebnisse, Beobachtungen, Dialoge, Erfundenes und Ähnliches aufschreiben;
-
-- - Mitteilungen, Aufforderungen, Wünsche, Hinweise, Anleitungen, Aufträge und Ähnliches aufschreiben;
-
-- - über Personen, Tiere, Gegenstände, Handlungsabläufe und Sachverhalte in ganzen Sätzen und in Stichwörtern schreiben;
-
-- - Einzelbilder und Bildfolgen schriftlich versprachlichen sowie Texte ergänzen und verändern;
-
-- - Briefe, Grußkarten, E-Mails und Ähnliches zu verschiedenen Anlässen schreiben;
-
-- - Gelesenes, Gehörtes, Gesehenes, Gefühltes und Gedachtes in eigenen Worten (ganze Sätze oder Stichworte) schriftlich wiedergeben.
-
-  - 3. Schulstufe
-
-Begleitende Übungen zum Verfassen
-
-von Texten:
-
-- Wichtiges von weniger Wichtigem zB passende Überschriften zu
-
-bzw. Unwichtigem unterscheiden Bildern und Texten finden
-
-- Gedanken ordnen und damit zB vorgegebene Bildfolgen und
-
-Möglichkeiten des Textaufbaues Textteile ordnen und ergänzen;
-
-erkennen und finden Anfang, Höhepunkt, Abschluss
-
-von Texten erkennen und
-
-formulieren
-
-- Gedanken möglichst klar, genau Im Bereich des Wortschatzes und
-
-anschaulich und folgerichtig der Satzstrukturen immer
-
-ausdrücken situationsbezogen formulieren:
-
-treffende Wörter;
-
-Aufforderungen, Ausrufe,
-
-Fragen; Anrede-, Einleitungs-
-
-und Schlussformel in Briefen;
-
-Verwenden der wörtlichen Rede
-
-- Texte zu einer Texte zu einem gemeinsamen
-
-Erfahrungsgrundlage gemeinsam Erlebnis, zu einem Bild und
-
-erarbeiten ähnliches in kleinen Gruppen
-
-oder mit der Klasse erarbeiten
-
-- einfache schriftliche Muster Einfache Formulare, Tabellen
-
-funktionsgerecht anwenden und Ähnliches ausfüllen;
-
-Adressen, Listen und Ähnliches
-
-schreiben
-
-Texte verfassen:
-
-- vor allem, um andere zu zB durch eigene Erlebnisse,
-
-unterhalten oder Anteil nehmen Träume; durch einfache
-
-zu lassen Geschichten zu vorgegebenen
-
-oder selbst gefertigten
-
-Bildern, zu Reizwörtern, zu
-
-einem Erzählkern; durch
-
-Weitererzählen begonnener
-
-Geschichten; durch
-
-Sprechblasentexte, erfundene
-
-Geschichten, lustige Verse,
-
-Briefe, Karten
-
-- vor allem, um andere zu zB durch einfache Beschreibung,
-
-informieren durch Anleitungen; Einladungen,
-
-Ankündigungen; Aufgabenpläne,
-
-Verlustanzeigen; durch Briefe
-
-und Karten
-
-- vor allem, um an andere (um zB durch Einladungen, einfache
-
-eventuell auch an sich selbst) Werbetexte in Prospekt-,
-
-zu appellieren Plakat-, Schildform und
-
-Ähnliches, Ge- und Verbote
-
-- vor allem, um etwas für sich zu zB (telefonische) Mitteilungen,
-
-notieren Einkaufswaren, Kochrezepte;
-
-kurze Sachtexte, Liedtexte
-
-4. Schulstufe
-
-Begleitende Übungen zum Verfassen
-
-von Texten:
-
-- Wichtiges von weniger Wichtigem zB in Texten das Wichtigste
-
-bzw. Unwichtigem unterscheiden unterstreichen; Stichwörter und
-
-Sätze zu Gelesenem und Gehörtem
-
-aufschreiben
-
-- Gedanken ordnen und damit zB vorgegebene Bildfolgen und
-
-Möglichkeiten des Textaufbaus Textteile ordnen und ergänzen;
-
-erkennen und finden Anfang, Abschluss, Höhepunkt
-
-von Texten erkennen und
-
-formulieren; sich die
-
-Reihenfolge und Verknüpfung von
-
-Sätzen bewusst machen und diese
-
-beim eigenen Schreiben beachten
-
-- Gedanken möglichst klar, genau, zB Dinge, Tätigkeiten,
-
-anschaulich und folgerichtig Eigenschaften, Sachverhalte,
-
-sprachlich darstellen Situationen usw. immer
-
-angemessener sprachlich
-
-darstellen: treffende Wörter
-
-finden, Begründungen
-
-formulieren, die entsprechenden
-
-Zeitformen wählen, die
-
-wörtliche Rede gezielt
-
-einsetzen
-
-- Texte zu einer Texte, zB zu einem gemeinsamen
-
-Erfahrungsgrundlage gemeinsam Erlebnis, zu Bildern, zu
-
-erarbeiten einem sachunterrichtlichen
-
-Thema und Ähnlichem in kleinen
-
-Gruppen oder im Klassengespräch
-
-erarbeiten
-
-- schriftliche Muster zB Formulare, Erlagscheine und
-
-funktionsgerecht anwenden Ähnliches ausfüllen; Listen,
-
-Verzeichnisse und Ähnliches
-
-schreiben; eine Kartei anlegen,
-
-etwa für die Klassenbücherei
-
-Texte verfassen: Die Schüler sollen immer
-
-bewusster erkennen, dass die
-
-Art der Abfassung eines Textes
-
-von der vorwiegenden
-
-Schreibabsicht abhängt und
-
-hinsichtlich der Wahl der
-
-Sprache auch davon, an wen sich
-
-der Text richtet
-
-- vor allem, um andere zu zB durch das Erzählen von eigenen
-
-unterhalten oder Anteil nehmen Erlebnissen, Träumen,
-
-zu lassen Geschichten zu vorgegebenen
-
-oder selbst gefertigten
-
-Bildern, zu Reizwörtern, zu
-
-einem Erzählkern; Anfang und
-
-Schluss zu
-
-Erzählungsfragmenten;
-
-Sprechblasentexte, erfundene
-
-Geschichten, lustige Collage
-
-von Wörtern und Sätzen,
-
-Geheimsprache, Witze, Dialoge
-
-auch für zweisprachige
-
-Textsammlungen wie
-
-Schülerzeitungen, Bücher;
-
-Briefe, Karten, E-Mails
-
-- vor allem, um andere zu zB durch das Beschreiben von
-
-informieren Personen, Tieren, Gegenständen,
-
-Handlungsabläufen und
-
-Sachverhalten; durch das
-
-Nacherzählen einfacher Texte
-
-(auch mit verändertem
-
-Standpunkt); durch Gebrauchs-
-
-und Bastelanleitungen,
-
-Einladungen, Verkaufs-, Tausch-
-
-und Verlustanzeigen; durch
-
-Briefe, Karten, E-Mails zu
-
-verschiedenen Anlässen
-
-- vor allem, um an andere (und zB durch Spielregeln,
-
-eventuell auch an sich selbst) Einladungen, Programme,
-
-zu appellieren Werbetexte (in Prospekt-,
-
-Plakat-, Schildform und
-
-Ähnlichem), verschiedene
-
-Anzeigen; Flugblätter
-
-- vor allem, um etwas für sich zB Mitteilungen und Vormerkungen
-
-(und eventuell auch für andere) aller Art, Kochrezepte;
-
-zu notieren Wissenwertes, Sachtexte,
-
-Liedtexte; Erlebnisse in einem
-
-Tagebuch
+| – | vor allem, um etwas für sich (und eventuell auch für andere) zu notieren | zB Mitteilungen und Vormerkungen aller Art, Kochrezepte; Wissenwertes, Sachtexte, Liedtexte; Erlebnisse in einem Tagebuch |
 
 Rechtschreiben/Pravopis
 
-Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen
+Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler bis zum Ende der 4. Schulstufe in beiden Sprachen
 
-und Schüler bis zum Ende der 4. Schulstufe in beiden Sprachen
+- – einen allgemein gebrauchten, aber begrenzten Schreibwortschatz gründlich geübt haben und möglichst sicher beherrschen;
 
-- einen allgemein gebrauchten, aber begrenzten Schreibwortschatz
+- – einige grundlegende Phänomene und Probleme der Rechtschreibung kennen, zB die gebräuchlichsten Fälle der Großschreibung, der Interpunktion sowie im Deutschen die Bezeichnung von Vokallänge und Vokalkürze, im Slowenischen die Schreibung aufeinander folgender Mitlautzeichen;
 
-gründlich geübt haben und möglichst sicher beherrschen;
+- – zunehmend selbstständig Schreibstrategien anwenden können;
 
-- - einige grundlegende Phänomene und Probleme der Rechtschreibung kennen, zB die gebräuchlichsten Fälle der Großschreibung, der Interpunktion sowie im Deutschen die Bezeichnung von Vokallänge und Vokalkürze, im Slowenischen die Schreibung aufeinander folgender Mitlautzeichen;
+- – sich Regelmäßigkeiten bewusst machen und daraus erarbeitete einfache Regeln formulieren und anwenden.
 
-- - zunehmend selbstständig Schreibstrategien anwenden können;
+### 3. Schulstufe
 
-- - sich Regelmäßigkeiten bewusst machen und daraus erarbeitete einfache Regeln formulieren und anwenden.
+| Motivation | Das Bemühen um normgerechtes Schreiben erhalten und festigen |
 
-3. Schulstufe
+| Erarbeitung und Sicherung eines begrenzten Wortschatzes |
 
-Motivation Das Bemühen um normgerechtes
+| – | Auswahl des Wortschatzes | Wörter, deren Bedeutung bereits erfasst wurde, nach folgenden Kriterien auswählen: aktiver Wortschatz, Häufigkeit, exemplarischer Wert auch im Hinblick auf Analogie- und Regelbildungen |
 
-Schreiben erhalten und festigen
+| – | Wörter durchgliedern | Wörter akustisch, optisch und sprechmotorisch durchgliedern Entsprechungen, Teilentsprechungen und Nichtentsprechungen zwischen Lautung und Schreibung entdecken In verschiedenen Wörtern gleiche Schreibungen feststellen |
 
-Erarbeitung und Sicherung eines
+| – | Wortschreibungen festigen | Wörter, Wortgruppen und Sätze mit zunehmender Sprachbewusstheit schreiben Den erarbeitenden Wortschatz in verschiedenen sprachlichen Zusammenhängen anwenden |
 
-begrenzten Wortschatzes
+| Von rechtschreibmäßig gesicherten Wörtern zur Schreibung anderer Wortformen bzw. anderer Wörter gelangen | Wortzusammensetzungen Wortableitungen Analogien Einfache Wortfamilien; der Wortstamm als Hilfe |
 
-- Auswahl des Wortschatzes Wörter, deren Bedeutung bereits
+| Besonderheiten der Rechtschreibung: |
 
-erfasst wurde, nach folgenden
+| – | Großschreibung | Festigung der Großschreibung von Namenwörtern im Deutschen bzw. von Eigennamen im Slowenischen, des ersten Wortes einer Überschrift in beiden Sprachen Großschreibung des Anredefürwortes “Sie” und des entsprechenden besitzanzeigenden Fürwortes “Ihr” sowie deren Ableitungen im Deutschen |
 
-Kriterien auswählen: aktiver
+| – | Bezeichnung der Vokallänge | Wörter mit bezeichneter und nicht bezeichneter Vokallänge sammeln und üben (zB Saal; nahm; kam – keine Gegenüberstellungen!) |
 
-Wortschatz, Häufigkeit,
+| – | Bezeichnung der Vokalkürze | Wörter mit bezeichneter und nicht bezeichneter Vokalkürze sammeln und üben Im Slowenischen Wörter mit Zentralvokal (“Halblaut”) sammeln und ordnen |
 
-exemplarischer Wert auch im
+| – | Häufungen von aufeinanderfolgenden Konsonantenzeichen | Wörter üben, bei denen eine Häufung von aufeinander folgenden Mitlautzeichen auftritt (zB pflegen, pflücken /prst, odpreti; empfangen; Schlusssatz, Krepppapier) |
 
-Hinblick auf Analogie- und
+| – | Konsonantenverbindungen und -zeichen | Im Slowenischen ist das “j” in den Konsonantenverbindungen lj und nj auch dann zu schreiben, wenn es nicht ausgesprochen wird Die Schreibung der Buchstaben l und v (Gebrauch der Selbstlautprobe: nov – nova, stol – stoli usw.), der stimmhaften und stimmlosen Konsonanten und den Gebrauch der Vorwörter s-z und k-h üben |
 
-Regelbildungen
+| – | Trennung | Zusammengesetzte Wörter in einzelne Wörter trennen Wörter des Schreibwortschatzes nach Sprechsilben trennen (razzlogovanje), zB Ap=fel, Wes=pe, ras=ten Keine Trennung von “ck” im Deutschen, zB Zu=cker |
 
-- Wörter durchgliedern Wörter akustisch, optisch und
+| – | Interpunktion | Sichere Anwendung der Satzschlusszeichen Punkt, Fragezeichen und Rufzeichen in einfachen Fällen Einfache Fälle der Beistrichsetzung zB in Aufzählungen Zeichen bei der einfachsten Form der wörtlichen Rede (zB Eva fragt: “ _______________?”) |
 
-sprechmotorisch durchgliedern
+| Hilfen für das Rechtschreiben | Erworbenes Rechtschreibwissen unehmend anwenden Wörter alphabetisch ordnen, auch nach dem zweiten Buchstaben Übungen im Gebrauch des Wörterbuches Das Wörterbuch als zuverlässige Rechtschreibhilfe nutzen lernen |
 
-Entsprechungen,
+### 4. Schulstufe
 
-Teilentsprechungen und
+| Motivation | Das Bemühen um normgerechtes Schreiben erhalten und festigen |
 
-Nichtentsprechungen zwischen
+| Erarbeitung und Sicherung eines begrenzten Wortschatzes |
 
-Lautung und Schreibung
+| – | Auswahl des Wortschatzes | Wörter, deren Bedeutung bereits erfasst wurde, nach folgenden Kriterien auswählen: aktiver Wortschatz, Häufigkeit, exemplarischer Wert auch im Hinblick auf Analogie und Regelbildungen |
 
-entdecken
+| – | Wörter durchgliedern | Wörter akustisch, optisch und sprechmotorisch durchgliedern Entsprechungen, Teilentsprechungen und Nichtentsprechungen zwischen Lautung und Schreibung entdecken In verschiedenen Wörtern gleiche Schreibungen feststellen |
 
-In verschiedenen Wörtern gleiche
+| – | Wortschreibungen festigen, Schreibstrate-gien bewusst anwenden | Wörter, Wortgruppen und Sätze mit zunehmender Sprachbewusstheit schreiben, dabei erworbenes Regelwissen anwenden |
 
-Schreibungen feststellen
+| Von rechtschreibmäßig gesicherten Wörtern zur Schreibung anderer Wortformen bzw. anderer Wörter gelangen | Wortzusammensetzungen, Wortableitungen, Analogien; Wortfamilien; der Wortstamm als Hilfe |
 
-- Wortschreibungen festigen Wörter, Wortgruppen und Sätze mit
+| Besonderheiten der Rechtschreibung: |
 
-zunehmender Sprachbewusstheit
+| – | Großschreibung | Anredefürwort “Sie” und das entsprechende besitzanzeigende Fürwort “Ihr” sowie deren Ableitungen im Deutschen Großschreibung der Anredefürwörter “Ti, Vidva/Vedve, Vi/Ve” und der entsprechenden besitzanzeigenden Fürwörter “Tvoj, Vajin, Vaš” sowie deren Ableitungen (auf individuellen Wunsch des Schreibenden auch Kleinschreibung) Das erste Wort einer wörtlichen Rede Einfache Fälle nominalisierter Verben (das Lesen, beim Schreiben und dergleichen) Einfache Fälle nominalisierter Adjektive (etwas Neues, alles Liebe und Gute) Besondere Fälle der Großschreibung von Eigennamen im Slowenischen (zB Dobrla vas, /Dokumente/Bundesnormen/NOR40041600/image014.png elezna Kapla) |
 
-schreiben
+| – | Bezeichnung der Vokallänge im Deutschen | Wörter mit bezeichneter und nicht bezeichneter Vokallänge rechtschreibmäßig sichern Bezeichnungsformen der Vokallänge kennen und zunehmend selbstständig richtig anwenden (Verdopplung, “ie”, Dehnungs-h, “ß”) |
 
-Den erarbeitenden Wortschatz in
+| – | Bezeichnung der Vokalkürze im Deutschen | Wörter mit bezeichneter und nichtbezeichneter Vokalkürze rechtschreibmäßig sichern Bezeichnungsformen der Vokalkürze kennen und zunehmend selbstständig richtig anwenden (Verdopplung, “tz”, “ck”) |
 
-verschiedenen sprachlichen
+| – | Besonderheiten der Schreibung von Vokalen im Slowenischen | Wörter mit Zentralvokal (“polglasnik”) bzw. mit einem anderen Vokal (zB pes – psi; hiter – hitra bzw. bolan – bolna, mo /Dokumente/Bundesnormen/NOR40041600/image013.png an – mo /Dokumente/Bundesnormen/NOR40041600/image011.png na) üben und ordnen |
 
-Zusammenhängen anwenden
+| – | aufeinander folgende Mitlautzeichen | Wörter rechtschreibmäßig sichern, bei denen eine Häufung von aufeinander folgenden Mitlautzeichen (zB “Arzt”, “schnell”, odpreti – odprl, knjiga) und stimmhafte und stimmlose Konsonanten bzw. die Konsonantenpaare nj und lj, die Buchstaben l und v auftreten bzw. die Vorwörter s / z und k / h üben |
 
-Von rechtschreibmäßig gesicherten Wortzusammensetzungen
+| – | Trennung | Die Trennung von Wörtern des Schreibwortschatzes sichern (zB Vorsilben, Wortbestandteile) |
 
-Wörtern zur Schreibung anderer
+| – | Interpunktion | Zeichen bei einfachen Formen der wörtlichen Rede (zB “...!”, rief Markus. “...”, sagte Markus.) im Deutschen und im Slowenischen (zB “...!” je zaklical Marko. “...,” je rekel Marko.) |
 
-Wortformen bzw. anderer Wörter Wortableitungen
-
-gelangen
-
-Analogien
-
-Einfache Wortfamilien; der
-
-Wortstamm als Hilfe
-
-Besonderheiten der
-
-Rechtschreibung:
-
-- Großschreibung Festigung der Großschreibung von
-
-Namenwörtern im Deutschen bzw.
-
-von Eigennamen im Slowenischen,
-
-des ersten Wortes einer
-
-Überschrift in beiden Sprachen
-
-Großschreibung des
-
-Anredefürwortes “Sie” und des
-
-entsprechenden
-
-besitzanzeigenden Fürwortes
-
-“Ihr” sowie deren Ableitungen
-
-im Deutschen
-
-- Bezeichnung der Vokallänge Wörter mit bezeichneter und nicht
-
-bezeichneter Vokallänge sammeln
-
-und üben (zB Saal; nahm; kam -
-
-keine Gegenüberstellungen!)
-
-- Bezeichnung der Vokalkürze Wörter mit bezeichneter und nicht
-
-bezeichneter Vokalkürze sammeln
-
-und üben
-
-Im Slowenischen Wörter mit
-
-Zentralvokal (“Halblaut”)
-
-sammeln und ordnen
-
-- Häufungen von Wörter üben, bei denen eine
-
-aufeinanderfolgenden Häufung von aufeinander
-
-Konsonantenzeichen folgenden Mitlautzeichen
-
-auftritt (zB pflegen, pflücken
-
-/prst, odpreti; empfangen;
-
-Schlusssatz, Krepppapier)
-
-- Konsonantenverbindungen und Im Slowenischen ist das “j”
-
--zeichen in den Konsonantenverbindungen
-
-lj und nj auch dann zu
-
-schreiben, wenn es nicht
-
-ausgesprochen wird
-
-Die Schreibung der Buchstaben l
-
-und v (Gebrauch der
-
-Selbstlautprobe: nov - nova,
-
-stol - stoli usw.), der
-
-stimmhaften und stimmlosen
-
-Konsonanten und den Gebrauch
-
-der Vorwörter s-z und k-h üben
-
-- Trennung Zusammengesetzte Wörter in
-
-einzelne Wörter trennen
-
-Wörter des Schreibwortschatzes
-
-nach Sprechsilben trennen
-
-(razzlogovanje), zB Ap=fel,
-
-Wes=pe, ras=ten
-
-Keine Trennung von “ck” im
-
-Deutschen, zB Zu=cker
-
-- Interpunktion Sichere Anwendung der
-
-Satzschlusszeichen Punkt,
-
-Fragezeichen und Rufzeichen in
-
-einfachen Fällen
-
-Einfache Fälle der
-
-Beistrichsetzung zB in
-
-Aufzählungen
-
-Zeichen bei der einfachsten Form
-
-der wörtlichen Rede (zB Eva
-
-fragt: “ _______________?”)
-
-Hilfen für das Rechtschreiben Erworbenes Rechtschreibwissen
-
-zunehmend anwenden
-
-Wörter alphabetisch ordnen, auch
-
-nach dem zweiten Buchstaben
-
-Übungen im Gebrauch des
-
-Wörterbuches
-
-Das Wörterbuch als zuverlässige
-
-Rechtschreibhilfe nutzen lernen
-
-4. Schulstufe
-
-Motivation Das Bemühen um normgerechtes
-
-Schreiben erhalten und festigen
-
-Erarbeitung und Sicherung eines
-
-begrenzten Wortschatzes
-
-- Auswahl des Wortschatzes Wörter, deren Bedeutung bereits
-
-erfasst wurde, nach folgenden
-
-Kriterien auswählen: aktiver
-
-Wortschatz, Häufigkeit,
-
-exemplarischer Wert auch im
-
-Hinblick auf Analogie und
-
-Regelbildungen
-
-- Wörter durchgliedern Wörter akustisch, optisch und
-
-sprechmotorisch durchgliedern
-
-Entsprechungen,
-
-Teilentsprechungen und
-
-Nichtentsprechungen zwischen
-
-Lautung und Schreibung
-
-entdecken
-
-In verschiedenen Wörtern gleiche
-
-Schreibungen feststellen
-
-- Wortschreibungen festigen, Wörter, Wortgruppen und Sätze
-
-Schreibstrategien bewusst mit zunehmender
-
-anwenden Sprachbewusstheit schreiben,
-
-dabei erworbenes Regelwissen
-
-anwenden
-
-Von rechtschreibmäßig gesicherten Wortzusammensetzungen,
-
-Wörtern zur Schreibung anderer Wortableitungen, Analogien;
-
-Wortformen bzw. anderer Wörter Wortfamilien; der Wortstamm
-
-gelangen als Hilfe
-
-Besonderheiten der
-
-Rechtschreibung:
-
-- Großschreibung Anredefürwort “Sie” und das
-
-entsprechende besitzanzeigende
-
-Fürwort “Ihr” sowie deren
-
-Ableitungen im Deutschen
-
-Großschreibung der
-
-Anredefürwörter “Ti,
-
-Vidva/Vedve, Vi/Ve” und der
-
-entsprechenden
-
-besitzanzeigenden Fürwörter
-
-“Tvoj, Vajin, Vaš” sowie deren
-
-Ableitungen (auf individuellen
-
-Wunsch des Schreibenden auch
-
-Kleinschreibung)
-
-Das erste Wort einer wörtlichen
-
-Rede
-
-Einfache Fälle nominalisierter
-
-Verben (das Lesen, beim
-
-Schreiben und dergleichen)
-
-Einfache Fälle nominalisierter
-
-Adjektive (etwas Neues, alles
-
-Liebe und Gute)
-
-Besondere Fälle der
-
-Großschreibung von Eigennamen
-
-im Slowenischen (zB Dobrla vas,
-
-Zelezna Kapla)
-
-- Bezeichnung der Vokallänge im Wörter mit bezeichneter und nicht
-
-Deutschen bezeichneter Vokallänge
-
-rechtschreibmäßig sichern
-
-Bezeichnungsformen der Vokallänge
-
-kennen und zunehmend
-
-selbstständig richtig anwenden
-
-(Verdopplung, “ie”, Dehnungs-h,
-
-“ß”)
-
-- Bezeichnung der Vokalkürze im Wörter mit bezeichneter und
-
-Deutschen nichtbezeichneter Vokalkürze
-
-rechtschreibmäßig sichern
-
-Bezeichnungsformen der Vokalkürze
-
-kennen und zunehmend
-
-selbstständig richtig anwenden
-
-(Verdopplung, “tz”, “ck”)
-
-- Besonderheiten der Schreibung Wörter mit Zentralvokal
-
-von Vokalen im Slowenischen (“polglasnik”) bzw. mit einem
-
-anderen Vokal (zB pes - psi;
-
-hiter - hitra bzw. bolan -
-
-bolna, mocan - mocna) üben und
-
-ordnen
-
-- aufeinander folgende Wörter rechtschreibmäßig sichern,
-
-Mitlautzeichen bei denen eine Häufung von
-
-aufeinander folgenden
-
-Mitlautzeichen (zB “Arzt”,
-
-“schnell”, odpreti - odprl,
-
-knjiga) und stimmhafte und
-
-stimmlose Konsonanten bzw. die
-
-Konsonantenpaare nj und lj, die
-
-Buchstaben l und v auftreten
-
-bzw. die Vorwörter s / z und
-
-k / h üben
-
-- Trennung Die Trennung von Wörtern des
-
-Schreibwortschatzes sichern (zB
-
-Vorsilben, Wortbestandteile)
-
-- Interpunktion Zeichen bei einfachen Formen der
-
-wörtlichen Rede (zB “...!”,
-
-rief Markus. “...”, sagte
-
-Markus.) im Deutschen und im
-
-Slowenischen (zB “...!” je
-
-zaklical Marko. “...,” je rekel
-
-Marko.)
-
-Hilfen für das Rechtschreiben Erworbenes Sprachwissen bewusst
-
-anwenden
-
-Wörter alphabetisch ordnen, auch
-
-nach dem dritten (zB Maler,
-
-Mann, Maus; milo, miš, miza)
-
-und nach dem vierten Buchstaben
-
-(zB schauen, schief, schreiben;
-
-hlace, hlapec, hladen)
-
-Übungen zum Erwerb einer
-
-möglichst geläufigen
-
-Nachschlagetechnik im Wörterbuch und am Computer
-
-Die Verwendung des Wörterbuches
-
-ist bei allen schriftlichen
-
-Arbeiten, bei der Überarbeitung
-
-von Diktaten und auch bei den Schularbeiten zu ermöglichen
+| Hilfen für das Rechtschreiben | Erworbenes Sprachwissen bewusst anwenden Wörter alphabetisch ordnen, auch nach dem dritten (zB Maler, Mann, Maus; milo, miš, miza) und nach dem vierten Buchstaben (zB schauen, schief, schreiben; hla /Dokumente/Bundesnormen/NOR40041600/image013.png e, hlapec, hladen) Übungen zum Erwerb einer möglichst geläufigen Nachschlagetechnik im Wörterbuch und am Computer Die Verwendung des Wörterbuches ist bei allen schriftlichen Arbeiten, bei der Überarbeitung von Diktaten und auch bei den Schularbeiten zu ermöglichen |
 
 Sprachbetrachtung/Spoznavanje jezika
 
 Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler bis zum Ende der 4. Schulstufe in beiden Sprachen
 
-- - Satzglieder durch die Verschiebeprobe ermitteln können;
+- – Satzglieder durch die Verschiebeprobe ermitteln können;
 
-- - Wortarten unterscheiden und mit der Fachbezeichnung benennen können;
+- – Wortarten unterscheiden und mit der Fachbezeichnung benennen können;
 
-- - erste Einsichten in Wortbildung und Wortbedeutung - auch beim Vergleich der Sprachen - gewonnen haben.
+- – erste Einsichten in Wortbildung und Wortbedeutung – auch beim Vergleich der Sprachen – gewonnen haben.
 
-  - 3. Schulstufe
+### 3. Schulstufe
 
-Ersten Einblick in Funktion und Bau von Sätzen gewinnen:
+| Ersten Einblick in Funktion und Bau von Sätzen gewinnen: |
 
-- Der Satz als Sinneinheit Sinnvolles Ergänzen von
+| – | Der Satz als Sinneinheit | Sinnvolles Ergänzen von Satzfragmenten Unsinnige Sätze richtig stellen Durch die Betonung verschiedener Wörter den Sinn eines Satzes etwas ändern |
 
-Satzfragmenten
+| – | Satzarten unterscheiden | Sätze nach ihren Leistungen unterscheiden; aussagen, fragen, auffordern, ausrufen (in konkreten Situationen erproben) Den Satz in gleichen Wortfolgen mit verschiedener Intonation sprechen Die entsprechenden Satzschlusszeichen anwenden |
 
-Unsinnige Sätze richtig stellen
+| – | Satzglieder als umstellbare Elemente erkennen | Umstellung erproben und dabei Unterschiede hinsichtlich Bedeutung oder Wirkung angeben(“zerschnittene” Sätze) |
 
-Durch die Betonung verschiedener
+| Die wichtigsten Wortarten kennen: |
 
-Wörter den Sinn eines Satzes
+| – | Zeitwörter als Wörter zur Benennung von Tätigkeiten, Vorgängen und Zuständen | zB Tätigkeiten ausführen und benennen Zu bestimmten Sachbereichen Tätigkeiten finden Hinführen zu den Zeitstufen – Gegenwärtiges, Vergangenes, Zukünftiges – in möglichst natürlichen Situationen |
 
-etwas ändern
+| – | Namenwörter als Wörter zur Benennung von Menschen, Tieren, Pflanzen, Dingen, Gedanken und Vorstellungen | Wortreihen aus verschiedensten Sachbereichen zusammenstellen (Benennung von Tieren, Pflanzen und Dingen) Abstraktes mit Namenwörtern bezeichnen, zB Freude, Angst, Glück Namenwörter nach Einzahl, Mehrzahl und im Slowenischen auch nach der Zweizahl unterscheiden und ordnen Namenwörter in die Einzahl, Mehrzahl und im Slowenischen auch in die Zweizahl setzen |
 
-- Satzarten unterscheiden Sätze nach ihren Leistungen
+| – | Artikel als mögliche Begleiter des Namenwortes | Namenwörter nach dem Artikel ordnen Namenwörter im Slowenischen nach der Endung ordnen |
 
-unterscheiden; aussagen,
+| Eigenschaftswörter zur Kennzeichnung von Eigenschaften | Eigenschaftswörter als Mittel zur genaueren Beschreibung von Eigenschaften, von Lebewesen und Dingen Zu Namenwörtern inhaltlich passende Eigenschaftswörter suchen |
 
-fragen, auffordern, ausrufen
+| Einblick in Wortbildung und Wortbedeutung: |
 
-(in konkreten Situationen
+| – | Zusammensetzen von Wörtern | Einfache Zusammensetzungen aus Namenwörtern bilden Genauere Bezeichnungen durch Zusammensetzen von Wörtern finden (zB Tiergarten, hellgelb, fingerbreit) Unterschiede der Wortzusammensetzung im Deutschen und Slowenischen beachten Vorsicht bei wortwörtlichen Übersetzungen (zB /Dokumente/Bundesnormen/NOR40041600/image011.png ivalski vrt – Tiergarten) |
 
-erproben)
+| – | Sammelnamen | Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen |
 
-Den Satz in gleichen Wortfolgen
+| – | Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
 
-mit verschiedener Intonation
+### 4. Schulstufe
 
-sprechen
+| Einsichten in Funktion und Bau von Sätzen gewinnen: |
 
-Die entsprechenden
+| – | Die Stellung des Zeitwortes in verschiedenen Satzarten | Mit Satzgliedern spielerisch umgehen (Satzstreifen) Entdecken, wo das Zeitwort in einzelnen Satzarten steht |
 
-Satzschlusszeichen anwenden
+| – | Unterschiede in den beiden Sprachen kennen lernen |
 
-- Satzglieder als umstellbare Umstellung erproben und dabei
+| – | Üben der Wortstellung im Slowenischen (zB Bil sem doma. Danes sem bil doma.) |
 
-Elemente erkennen Unterschiede hinsichtlich
+| – | Verfahren zur Ermittlung von Satzgliedern (Verschiebe-, Ersatz-, Weglass- und Erweiterungsprobe) | Sätze mit Hilfe der Verschiebeprobe untersuchen Information durch Austausch eines Satzgliedes oder durch Umstellung verändern Ausgebaute Sätze verkürzen Kurze Sätze durch Ergänzungen erweitern und die auf diese Weise veränderte Information besprechen |
 
-Bedeutung oder Wirkung angeben
+| – | Satzteile (Subjektsteil, Prädikatsteil) | Ausgebaute Sätze bis auf den Subjekts- und Prädikatsteil verkürzen Zusätzliche Information durch Ergänzungen feststellen |
 
-(“zerschnittene” Sätze)
+| Die wichtigsten Wortarten kennen: |
 
-Die wichtigsten Wortarten kennen:
+| – | Zeitwörter | Die wichtigsten sprachlichen Zeitformen einander gegenüberstellen, Formveränderungen besprechen Im Deutschen unterscheiden der Vergangenheitsform beim mündlichen Erzählen (Vergangenheit – ich habe gespielt) und in schriftlichen Erzählungen (Mitvergangenheit – ich spielte) Im Slowenischen Wortstellung des Hilfszeitwortes und des Mittelworts bei der Bildung der Zeitformen erkennen und anwenden Die Person des Zeitworts erkennen und anwenden (zB vidim, greva) |
 
-- Zeitwörter als Wörter zur zB Tätigkeiten ausführen und
+| – | Namenwörter | Verschiedene Formen (Fälle) des Namenwortes in Texten entdecken Im Deutschen vier, im Slowenischen sechs Fälle des Namenwortes (unter Berücksichtigung der Einzahl und Mehrzahl bzw. Einzahl, Zweizahl und Mehrzahl) anwenden |
 
-Benennung von Tätigkeiten, benennen
+| – | Fürwörter als Stellvertreter für Namenwörter | In Spielen und Gesprächen Fürwörter durch Gesten ersetzen Namenwörter durch Fürwörter ersetzen Das Zeitwort im Slowenischen überwiegend ohne Fürwort verwenden |
 
-Vorgängen und Zuständen
+| – | Eigenschaftswörter | Lebewesen und Dingen bestimmte Eigenschaften zuordnen Gleichheit und Unterschiede mit Hilfe von Eigenschaftswörtern feststellen Veranschaulichen der Vergleichsformen (Grundstufe, Mehrstufe, Meiststufe; osnovnik, primernik, prese /Dokumente/Bundesnormen/NOR40041600/image011.png nik) |
 
-Zu bestimmten Sachbereichen
+| Einblick in Wortbildung und Wortbedeutung: |
 
-Tätigkeiten finden
+| – | Zusammensetzen von Wörtern | Bilden zusammengesetzter Wörter aus verschiedenen Wortarten (zB kaufen – Haus: Kaufhaus; Kohle – schwarz: kohlschwarz; knjiga – vezati: knjigovez; dolg – /Dokumente/Bundesnormen/NOR40041600/image013.png as: dolg /Dokumente/Bundesnormen/NOR40041600/image013.png as) |
 
-Hinführen zu den Zeitstufen -
+| – | Vor- und Nachsilben | Neue Wörter durch Nachsilben bzw. Vorsilben bilden |
 
-Gegenwärtiges, Vergangenes,
+| – | Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln und nach schon bekannten Wortarten ordnen |
 
-Zukünftiges - in möglichst
+| – | Wortfelder | Sinnverwandte Wörter sammeln (zB sich fortbewegen) Bedeutungsunterschiede beschreiben |
 
-natürlichen Situationen
-
-- Namenwörter als Wörter zur Wortreihen aus verschiedensten
-
-Benennung von Menschen, Tieren, Sachbereichen zusammenstellen
-
-Pflanzen, Dingen, Gedanken und (Benennung von Tieren, Pflanzen
-
-Vorstellungen und Dingen)
-
-Abstraktes mit Namenwörtern
-
-bezeichnen, zB Freude, Angst,
-
-Glück
-
-Namenwörter nach Einzahl,
-
-Mehrzahl und im Slowenischen
-
-auch nach der Zweizahl
-
-unterscheiden und ordnen
-
-Namenwörter in die Einzahl,
-
-Mehrzahl und im Slowenischen
-
-auch in die Zweizahl setzen
-
-- Artikel als mögliche Begleiter Namenwörter nach dem Artikel
-
-des Namenwortes ordnen
-
-Namenwörter im Slowenischen nach
-
-der Endung ordnen
-
-- Eigenschaftswörter zur Eigenschaftswörter als Mittel
-
-Kennzeichnung von Eigenschaften zur genaueren Beschreibung von
-
-Eigenschaften, von Lebewesen
-
-und Dingen
-
-Zu Namenwörtern inhaltlich
-
-passende Eigenschaftswörter
-
-suchen
-
-Einblick in Wortbildung und
-
-Wortbedeutung:
-
-- Zusammensetzen von Wörtern Einfache Zusammensetzungen aus
-
-Namenwörtern bilden
-
-Genauere Bezeichnungen durch
-
-Zusammensetzen von Wörtern
-
-finden (zB Tiergarten,
-
-hellgelb, fingerbreit)
-
-Unterschiede der
-
-Wortzusammensetzung im
-
-Deutschen und Slowenischen
-
-beachten
-
-Vorsicht bei wortwörtlichen
-
-Übersetzungen (zB zivalski vrt
-
-- Tiergarten)
-
-- Sammelnamen Zusammenfassen von Personen,
-
-Speisen, Pflanzen, Tieren und
-
-Gegenständen durch Sammelnamen
-
-- Wortfamilien Zu einem Wortstamm gehörende
-
-Wörter sammeln, ihre Bedeutung
-
-besprechen
-
-4. Schulstufe
-
-Einsichten in Funktion und Bau
-
-von Sätzen gewinnen:
-
-- Die Stellung des Zeitwortes in Mit Satzgliedern spielerisch
-
-verschiedenen Satzarten umgehen (Satzstreifen)
-
-Entdecken, wo das Zeitwort in
-
-einzelnen Satzarten steht
-
-- Unterschiede in den beiden
-
-Sprachen kennen lernen
-
-- Üben der Wortstellung im
-
-Slowenischen (zB Bil sem doma.
-
-Danes sem bil doma.)
-
-- Verfahren zur Ermittlung von Sätze mit Hilfe der
-
-Satzgliedern (Verschiebe-, Verschiebeprobe untersuchen
-
-Ersatz-, Weglass- und
-
-Erweiterungsprobe) Information durch Austausch eines
-
-Satzgliedes oder durch
-
-Umstellung verändern
-
-Ausgebaute Sätze verkürzen
-
-Kurze Sätze durch Ergänzungen
-
-erweitern und die auf diese
-
-Weise veränderte Information
-
-besprechen
-
-- Satzteile (Subjektsteil, Ausgebaute Sätze bis auf den
-
-Prädikatsteil) Subjekts- und Prädikatsteil
-
-verkürzen
-
-Zusätzliche Information durch
-
-Ergänzungen feststellen
-
-Die wichtigsten Wortarten kennen:
-
-- Zeitwörter Die wichtigsten sprachlichen
-
-Zeitformen einander
-
-gegenüberstellen,
-
-Formveränderungen besprechen
-
-Im Deutschen unterscheiden der
-
-Vergangenheitsform beim
-
-mündlichen Erzählen
-
-(Vergangenheit - ich habe
-
-gespielt) und in schriftlichen
-
-Erzählungen (Mitvergangenheit -
-
-ich spielte)
-
-Im Slowenischen Wortstellung des
-
-Hilfszeitwortes und des
-
-Mittelworts bei der Bildung der
-
-Zeitformen erkennen und
-
-anwenden
-
-Die Person des Zeitworts erkennen
-
-und anwenden (zB vidim, greva)
-
-- Namenwörter Verschiedene Formen (Fälle) des
-
-Namenwortes in Texten entdecken
-
-Im Deutschen vier, im
-
-Slowenischen sechs Fälle des
-
-Namenwortes (unter
-
-Berücksichtigung der Einzahl
-
-und Mehrzahl bzw. Einzahl,
-
-Zweizahl und Mehrzahl) anwenden
-
-- Fürwörter als Stellvertreter In Spielen und Gesprächen
-
-für Namenwörter Fürwörter durch Gesten ersetzen
-
-Namenwörter durch Fürwörter
-
-ersetzen
-
-Das Zeitwort im Slowenischen
-
-überwiegend ohne Fürwort
-
-verwenden
-
-- Eigenschaftswörter Lebewesen und Dingen bestimmte
-
-Eigenschaften zuordnen
-
-Gleichheit und Unterschiede mit
-
-Hilfe von Eigenschaftswörtern
-
-feststellen
-
-Veranschaulichen der
-
-Vergleichsformen (Grundstufe,
-
-Mehrstufe, Meiststufe;
-
-osnovnik, primernik, preseznik)
-
-Einblick in Wortbildung und
-
-Wortbedeutung:
-
-- Zusammensetzen von Wörtern Bilden zusammengesetzter Wörter
-
-aus verschiedenen Wortarten (zB
-
-kaufen - Haus: Kaufhaus; Kohle
-
--schwarz: kohlschwarz; knjiga -
-
-vezati: knjigovez; dolg - cas:
-
-dolgcas)
-
-- Vor- und Nachsilben Neue Wörter durch Nachsilben bzw.
-
-Vorsilben bilden
-
-- Wortfamilien Zu einem Wortstamm gehörende
-
-Wörter sammeln und nach schon
-
-bekannten Wortarten ordnen
-
-- Wortfelder Sinnverwandte Wörter sammeln (zB
-
-sich fortbewegen)
-
-Bedeutungsunterschiede
-
-beschreiben
-
-Elementaler Spracherwerb
+### Elementaler Spracherwerb
 
 Für jene Schüler, die ohne Kenntnisse bzw. mit geringen Kenntnissen der slowenischen Sprache in der Grundschule zum zweisprachigen Unterricht bzw. zum Slowenischunterricht angemeldet werden, sind zunächst folgende Grundleistungen zu sichern.
 
 Im Sinne des elementaren Spracherwerbs sind
 
-- - die Schüler zu befähigen, möglichst bald dem Unterricht folgen zu können;
+- – die Schüler zu befähigen, möglichst bald dem Unterricht folgen zu können;
 
-- - die Kommunikationsfähigkeit anzubahnen und
+- – die Kommunikationsfähigkeit anzubahnen und
 
-- - die Motivation zur Beschäftigung mit der slowenischen Sprache grundzulegen und zu vertiefen.
+- – die Motivation zur Beschäftigung mit der slowenischen Sprache grundzulegen und zu vertiefen.
 
-Diese Zielsetzungen stehen in engem Zusammenhang und beeinflussen einander. Der Lehrplanteil „Elementarer Spracherwerb” soll - unterstützend - die Begegnung mit der zweiten Sprache in einer lustbetonten und zwanglosen Atmosphäre herbeiführen, die Freude der Kinder am Erlernen der Zweitsprache wecken und somit im allgemeinen eine positive Haltung gegenüber der anderen Sprache aufbauen.
+Diese Zielsetzungen stehen in engem Zusammenhang und beeinflussen einander. Der Lehrplanteil „Elementarer Spracherwerb” soll – unterstützend – die Begegnung mit der zweiten Sprache in einer lustbetonten und zwanglosen Atmosphäre herbeiführen, die Freude der Kinder am Erlernen der Zweitsprache wecken und somit im allgemeinen eine positive Haltung gegenüber der anderen Sprache aufbauen.
 
 Sprachliche Kommunikation muß als konkrete Tätigkeit anhand von Themen, Situationen und Aktivitäten (Lieder, Rätsel, Reime, Spiele ...) erfahren werden, die auf die unmittelbaren Interessen des Kindes Bezug nehmen. Denn für das Kind ist es unnatürlich und schwierig, Sprache von ihrem Verwendungszweck zu trennen.
 
@@ -4368,283 +1712,227 @@ Hörverstehen:
 
 Die Schüler sollen möglichst bald in der Lage sein,
 
-- - die Anweisungen und Anleitungen des Lehrers zu verstehen;
+- – die Anweisungen und Anleitungen des Lehrers zu verstehen;
 
-- - einfache Äußerungen im Rahmen der erarbeiteten Gesprächsstoffe zu erfassen sowie
+- – einfache Äußerungen im Rahmen der erarbeiteten Gesprächsstoffe zu erfassen sowie
 
-- - dem Unterricht in Slowenisch zu folgen.
+- – dem Unterricht in Slowenisch zu folgen.
 
 Sprechfertigkeit:
 
 Die Schüler sollen möglichst bald in der Lage sein, spontan und in einfachster Form
 
-- - Kontakte mit Lehrern und Mitschülern aufzunehmen, Informationen zu geben und einzuholen, Gefühle und Wünsche zum Ausdruck zu bringen,
+- – Kontakte mit Lehrern und Mitschülern aufzunehmen, Informationen zu geben und einzuholen, Gefühle und Wünsche zum Ausdruck zu bringen,
 
-- - einfache Gespräche zu führen sowie
+- – einfache Gespräche zu führen sowie
 
-- - am Unterricht aktiv teilzunehmen.
+- – am Unterricht aktiv teilzunehmen.
 
 LEHRSTOFF:
 
 Ausgehend von Unterrichtssituationen und einfachen Alltagssituationen, die sich aus den verschiedenen Themen ergeben, soll der Schüler lernen, sprachliche Äußerungen anderer zu verstehen, und ermutigt werden, eigene Sprechabsichten mit einfachsten Mitteln zu verwirklichen.
 
-Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen orientieren (Anweisungen, Anleitungen, Fragen zum Unterricht usw.). In weiterer Folge können sie im Rahmen der im Lehrplan vorgesehenen Erfahrungs- und Lernbereiche realisiert werden:
-
-Unterricht, Klassenzimmer, Schulsachen; Familie und Freunde, Alltag zu Hause, Feste; Einkaufen; Arbeit und Freizeit; Essen und Trinken; Kleidung; Zeit; Wetter; Reisen; Tiere u.ä.
+Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen orientieren (Anweisungen, Anleitungen, Fragen zum Unterricht usw.). In weiterer Folge können sie im Rahmen der im Lehrplan vorgesehenen Erfahrungs- und Lernbereiche realisiert werden: Unterricht, Klassenzimmer, Schulsachen; Familie und Freunde, Alltag zu Hause, Feste; Einkaufen; Arbeit und Freizeit; Essen und Trinken; Kleidung; Zeit; Wetter; Reisen; Tiere u.ä.
 
 Sprechabsichten:
 
-Kontakte aufnehmen Grüßen
+| Kontakteaufnehmen | Grüßen |
 
-Dobro jutro!/Dober dan!/Dober
+| Dobro jutro!/Doberdan/Dober ve /Dokumente/Bundesnormen/NOR40041600/image013.png er! |
 
-vecer!
+| Sich verabschieden |
 
-Sich verabschieden
+| Sre /Dokumente/Bundesnormen/NOR40041600/image013.png no!/Lahko no /Dokumente/Bundesnormen/NOR40041600/image013.png ! |
 
-Srecno!/Lahko noc!
+| Sich vorstellen |
 
-Sich vorstellen
+| Jaz sem... |
 
-Jaz sem...
+| Andere vorstellen |
 
-Andere vorstellen
+| To je ... |
 
-To je ...
+| Befinden erfragen |
 
-Befinden erfragen
+| Kako ti (vam) gre? |
 
-Kako ti (vam) gre?
+| Über ein Befinden Auskunft geben |
 
-Über ein Befinden Auskunft geben
+| Dobro!/Slabo! |
 
-Dobro!/Slabo!
+| Sich entschuldigen |
 
-Sich entschuldigen
+| Oprosti!/Oprostite! |
 
-Oprosti!/Oprostite!
+| Handlungen anbahnen bzw. veranlassen | Um Hilfe bitten |
 
-Handlungen anbahnen bzw. Um Hilfe bitten
+| Prosim, pomagaj! |
 
-veranlassen Prosim, pomagaj!
+| Hilfe anbieten |
 
-Hilfe anbieten
+| Lahko pomagam? |
 
-Lahko pomagam?
+| Jemanden ersuchen, etwas zu tun |
 
-Jemanden ersuchen, etwas zu tun
+| Prosim, daj mi ... |
 
-Prosim, daj mi ...
+| poka /Dokumente/Bundesnormen/NOR40041600/image011.png i mi ... |
 
-pokazi mi ...
+| prinesi mi ... |
 
-prinesi mi ...
+| Informationen einholen und geben | Identifizieren eines bestimmten Gegenstandes |
 
-Informationen einholen und geben Identifizieren eines bestimmten
+| Kaj je to? |
 
-Gegenstandes
+| Bedeutung, Schreibweise und Aussprache eines slowenischen Wortes erfragen |
 
-Kaj je to?
+| Kaj je ... po slovensko? |
 
-Bedeutung, Schreibweise und
+| Kako to pi /Dokumente/Bundesnormen/NOR40041600/image012.png em? |
 
-Aussprache eines slowenischen
+| Kako naj to povem? |
 
-Wortes erfragen
+| Ali je to prav? |
 
-Kaj je ... po slovensko?
+| Ali so napake? |
 
-Kako to pisem?
+| Angaben über sich und andere machen |
 
-Kako naj to povem?
+| Jaz sem ... |
 
-Ali je to prav?
+| Star (stara) sem ... |
 
-Ali so napake?
+| To je moj (moja, moje) ... |
 
-Angaben über sich und andere machen
+| Imam ... |
 
-Jaz sem ..
+| Doma sem v /,na / pri ... |
 
-Star (stara) sem ...
+| Angaben über Namen, Alter usw. vom Partner oder über eine dritte Person erfragen |
 
-To je moj (moja, moje) ...
+| Kdo si? / Kdo je to? / Kaj dela /Dokumente/Bundesnormen/NOR40041600/image012.png (dela ...)? |
 
-Imam ...
+| Ali ima /Dokumente/Bundesnormen/NOR40041600/image012.png ...? |
 
-Doma sem v,na,pri ...
+| Koliko si star (stara)? |
 
-Angaben über Namen, Alter usw. vom
+| Sagen, daß man etwas nicht weiß |
 
-Partner oder über eine dritte
+| Ne vem! |
 
-Person erfragen
+| Fragen bzw. feststellen, wo sich etwas befindet |
 
-Kdo si?/Kdo je to?/Kaj delas
+| Kje je ...? |
 
-(dela ...)?
+| ... v/na/pri ... |
 
-Ali imas ...?
+| Zeitangaben erfragen und Zeitangaben machen |
 
-Koliko si star (stara)?
+| Koliko je ura?/Kdaj ...? |
 
-Sagen, daß man etwas nicht weiß
+| ob .../ zjutraj / opoldne / zve /Dokumente/Bundesnormen/NOR40041600/image013.png er ... |
 
-Ne vem!
+| Angaben über Tätigkeiten erfragen bzw. machen |
 
-Fragen bzw. feststellen, wo sich
+| Kaj dela /Dokumente/Bundesnormen/NOR40041600/image012.png ? |
 
-etwas befindet
+| Pi /Dokumente/Bundesnormen/NOR40041600/image012.png em ... |
 
-Kje je ...?
+| Fragen nach der Menge/dem Preis |
 
-... v/na/pri ...
+| Koliko je ...? |
 
-Zeitangaben erfragen und
+| Koliko stane ...? |
 
-Zeitangaben machen
+| Sagen, daß man etwas nicht versteht, um Wiederholungersuchen |
 
-Koliko je ura?/Kdaj ...?
+| Ne razumem! |
 
-ob .../zjutraj/opoldne/
+| /Dokumente/Bundesnormen/NOR40041600/image015.png e enkrat, prosim |
 
-zvecer ...
+| Stellungnahmen abgeben | Zustimmung bzw. Ablehnung äußern |
 
-Angaben über Tätigkeiten erfragen
+| Dobro!/To ni dobro! |
 
-bzw. machen
+| Ja, prosim! |
 
-Kaj delas?
+| Ne, hvala! |
 
-Pisem ...
+| Etwas verneinen |
 
-Fragen nach der Menge/dem Preis
+| Nimam! |
 
-Koliko je ...?
+| No /Dokumente/Bundesnormen/NOR40041600/image013.png em. |
 
-Koliko stane ...?
+| Um Erlaubnis bitten und darauf reagieren |
 
-Sagen, daß man etwas nicht
+| Ali smem ...? |
 
-versteht, um Wiederholung ersuchen
+| Anerkennung äußern |
 
-Ne razumem!
+| Lepo! Zelo lepo! |
 
-Se enkrat, prosim!
+| Dobro! Prav dobro |
 
-Stellungnahmen abgeben Zustimmung bzw. Ablehnung äußern
+| Wünsche und Gefühle ausdrücken bzw. erfragen | Gefallen und Mißfallen äußern |
 
-Dobro!/To ni dobro!
+| Rad (rada) imam ... |
 
-Ja, prosim!
+| Nimam rad (rada)... |
 
-Ne, hvala!
+| Wünsche äußern und danach fragen |
 
-Etwas verneinen
+| Zelim ... |
 
-Nimam!
+| Prosim, ...! |
 
-Nocem.
+| Prosim, kaj drugega! |
 
-Um Erlaubnis bitten und darauf
+| Sich bedanken |
 
-reagieren
+| Hvala! |
 
-Ali smem ...?
+| Äußerungen anderer verstehen: |
 
-Anerkennung äußern
+| Anweisungen verstehen | Anweisungen für Tätigkeiten am eigenen Platz verstehen und darauf reagieren |
 
-Lepo! Zelo lepo!
+| Vstani! Pospravi! Sedi |
 
-Dobro! Prav dobro!
+| Vzemi zvezek (knjigo)! |
 
-Wünsche und Gefühle ausdrücken Gefallen und Mißfallen äußern
+| Poka /Dokumente/Bundesnormen/NOR40041600/image011.png i (poka /Dokumente/Bundesnormen/NOR40041600/image011.png ite) |
 
-bzw. erfragen Rad (rada) imam ...
+| Pozdravi (pozdravite)! |
 
-Nimam rad (rada) ...
+| Ponovi! |
 
-Wünsche äußern und danach fragen
+| Preberi! |
 
-Zelim ...
+| Allgemeine Anweisungen für den Arbeitsrahmen sowie Ermahnungen verstehen und darauf reagieren |
 
-Prosim, ...!
+| Tiho! Glasneje! Dvigni roko! |
 
-Prosim, kaj drugega!
+| Pridi k tabli! Pomagaj! Pazi! |
 
-Sich bedanken
+| Polu /Dokumente/Bundesnormen/NOR40041600/image012.png aj! Po /Dokumente/Bundesnormen/NOR40041600/image013.png asi, prosim! |
 
-Hvala!
+| Povej! |
 
-Äußerungen anderer verstehen:
+| Vsi skupaj! Delajte v skupinah! |
 
-Anweisungen verstehen Anweisungen für Tätigkeiten am
+| Po dva, tri ... |
 
-eigenen Platz verstehen und darauf
+| Allgemeine Anweisungen zur Klassenordnung verstehen und darauf reagieren |
 
-reagieren
+| Odpri duri (vrata)! Zapri duri (vrata)! Zapri okno! Odpri okno! |
 
-Vstani! Pospravi! Sedi!
+| Ugasni lu /Dokumente/Bundesnormen/NOR40041600/image013.png ! Prizgi lu /Dokumente/Bundesnormen/NOR40041600/image013.png ! |
 
-Vzemi zvezek (knjigo)!
+| Razdeli zvezke! Poberi liste! |
 
-Pokazi (pokazite)!
+| Daj odpadke v ko /Dokumente/Bundesnormen/NOR40041600/image012.png ! Daj stol na mizo! Umij si roke! Zbri /Dokumente/Bundesnormen/NOR40041600/image012.png i tablo! |
 
-Pozdravi (pozdravite)!
-
-Ponovi!
-
-Preberi!
-
-Allgemeine Anweisungen für den
-
-Arbeitsrahmen sowie Ermahnungen
-
-verstehen und darauf reagieren
-
-Tiho! Glasneje! Dvigni roko!
-
-Pridi k tabli! Pomagaj! Pazi!
-
-Polusaj! Pocasi, prosim!
-
-Povej!
-
-Vsi skupaj! Delajte v
-
-skupinah!
-
-Po dva, tri ...
-
-Allgemeine Anweisungen zur
-
-Klassenordnung verstehen und darauf
-
-reagieren
-
-Odpri duri (vrata)! Zapri duri
-
-(vrata)! Zapri okno! Odpri okno!
-
-Ugasni luc! Prizgi luc!
-
-Razdeli zvezke! Poberi liste!
-
-Daj odpadke v kos! Daj stol na
-
-mizo! Umij si roke! Zbrisi tablo!
-
-Fragen verstehen Kdo manjka?
-
-Kdo nima domace naloge?
-
-Kdo zna? Kdo ne ve?
-
-Ste razumeli?/Kdo se ni gotov?
-
-Kdo si upa? Kdo hoce ...?
-
-Ali si popravil (popravila)?
+| Fragen verstehen | Kdo manjka? Kdo nima doma /Dokumente/Bundesnormen/NOR40041600/image013.png e naloge? Kdo zna? Kdo ne ve? Ste razumeli?/Kdo /Dokumente/Bundesnormen/NOR40041600/image012.png e ni gotov? Kdo si upa? Kdo ho /Dokumente/Bundesnormen/NOR40041600/image013.png e ...? Ali si popravil (popravila)? |
 
 Wortschatz:
 
@@ -4658,7 +1946,7 @@ Aussprache:
 
 Eine wichtige Voraussetzung für die Entwicklung der beiden Fertigkeiten Hörverstehen und Sprechen sind die Schulung des Gehörs und die Pflege der Aussprache. „Elementarer Spracherwerb” soll der intensiven Ausspracheschulung dienen, wobei auf die individuellen Schwierigkeiten einzugehen ist. Geeignete Übungsformen sind das Vor- und Nachsprechen mit Berücksichtigung der für das Slowenische charakteristischen Laute, Übungen zur Lautunterscheidung, soweit der vorgesehene Wortschatz dies erlaubt, sowie einfache Reime, Sprüche und rhythmische Sprechübungen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Sprechen/Ustno sporocanje
 
@@ -4666,15 +1954,9 @@ Ausgangspunkt für sprachliches Lernen sowie für eine gezielte Förderung der k
 
 Vielfältige Anregungen zum Sprechen sowie eine behutsame Anleitung zum richtigen Sprachgebrauch werden die Sprechfähigkeit der Kinder erweitern.
 
-Erzählen, Informieren, Zuhören; situationsbezogenes Sprechen;
+Erzählen, Informieren, Zuhören; situationsbezogenes Sprechen; Gespräch:
 
-Gespräch:
-
-Innnerhalb dieser Teilbereiche ist es wichtig, dass die aufgegriffenen Themen aus der Erfahrungswelt und dem Interessenbereich der Schülerinnen und Schüler kommen, wobei auf die Schaffung einer sozial-emotional angenehmen Atmosphäre zu achten ist. Dies erfolgt durch grundsätzliches Akzeptieren von und Ermutigen zu Äußerungen der Schülerinnen und Schüler in ihrer Herkunftssprache; Unterstützung der jeweils schwächeren Sprache durch angemessene Hilfestellung; Anregung zum gemeinsamen Spracherwerb (zB Helfen beim Erlernen der jeweils anderen Sprache);
-
-Maßnahmen zur ausgewogenen Gesprächsbeteiligung aller Kinder;
-
-aktives Zuhören der Lehrerin bzw. des Lehrers und Verringerung seines Sprechanteils zu Gunsten der Kinder. Bei allen Formen der mündlichen Sprachverwendung muss durch günstige äußere Bedingungen (Sitzordnung, Gruppenbildung uam.) ein entsprechender Kontakt der Schülerinnen und Schüler untereinander gewährleistet sein. Es sind natürliche Sprechsituationen zu schaffen, in denen sich die Schülerinnen und Schüler auch der slowenischen Sprache spontan bedienen. Durch äußere Zeichen (zB Plakat, Marionette) kann auf die in der jeweiligen Gesprächssituation verwendete Sprache aufmerksam gemacht werden. Die Schülerinnen und Schüler sind zu ermutigen, auch bei geringeren Sprachkenntnissen jeweils in jener Sprache zu antworten, in der sie angesprochen werden; dafür ist das Erarbeiten von Hilfen (zB Fragen nach der Bedeutung, sich an einen anderen wenden) als unterstützende Maßnahme bedeutsam.
+Innerhalb dieser Teilbereiche ist es wichtig, dass die aufgegriffenen Themen aus der Erfahrungswelt und dem Interessenbereich der Schülerinnen und Schüler kommen, wobei auf die Schaffung einer sozial-emotional angenehmen Atmosphäre zu achten ist. Dies erfolgt durch grundsätzliches Akzeptieren von und Ermutigen zu Äußerungen der Schülerinnen und Schüler in ihrer Herkunftssprache; Unterstützung der jeweils schwächeren Sprache durch angemessene Hilfestellung; Anregung zum gemeinsamen Spracherwerb (zB Helfen beim Erlernen der jeweils anderen Sprache); Maßnahmen zur ausgewogenen Gesprächsbeteiligung aller Kinder; aktives Zuhören der Lehrerin bzw. des Lehrers und Verringerung seines Sprechanteils zu Gunsten der Kinder. Bei allen Formen der mündlichen Sprachverwendung muss durch günstige äußere Bedingungen (Sitzordnung, Gruppenbildung uam.) ein entsprechender Kontakt der Schülerinnen und Schüler untereinander gewährleistet sein. Es sind natürliche Sprechsituationen zu schaffen, in denen sich die Schülerinnen und Schüler auch der slowenischen Sprache spontan bedienen. Durch äußere Zeichen (zB Plakat, Marionette) kann auf die in der jeweiligen Gesprächssituation verwendete Sprache aufmerksam gemacht werden. Die Schülerinnen und Schüler sind zu ermutigen, auch bei geringeren Sprachkenntnissen jeweils in jener Sprache zu antworten, in der sie angesprochen werden; dafür ist das Erarbeiten von Hilfen (zB Fragen nach der Bedeutung, sich an einen anderen wenden) als unterstützende Maßnahme bedeutsam.
 
 Sprachübung (Erweiterung der Sprachfähigkeit):
 
@@ -4700,19 +1982,19 @@ Die vielfältige Begegnung und Auseinandersetzung mit Texten verschiedenster Art
 
 Grundsätzlich ist bei der Auswahl der jeweiligen Texte auch auf das Sprachverständnis der Schülerinnen und Schüler Bedacht zu nehmen. Bei schwierigeren Texten sind Verstehenshilfen (zB Bilder) anzubieten.
 
-Schreiben (nur Grundstufe I)/Pisanje (samo za osnovno stopnjo I)
+Schreiben/Pisanje
 
 In der Regel hat das Kind schon vor seinem Schuleintritt im Umgang mit Schreibmaterial Erfahrung gesammelt. Es darf aber nicht übersehen werden, dass die Schreibmuskulatur, der Stützapparat der Schreibhand, die Bewegungssteuerung und die Koordinationsfähigkeit der Schulanfängerin bzw. des Schulanfängers für den Schreibunterricht nicht voll entwickelt sind und dass der jeweils erreichte Entwicklungsstand dieser Bereiche innerhalb einer Schulklasse oft erhebliche Unterschiede aufweist.
 
-Daraus ergibt sich für den Erstschreibunterricht die Notwendigkeit einer gründlichen Vorschulung und Differenzierung. Durch sie soll die Schülerin bzw. der Schüler auf den eigentlichen Schreibvorgang sowie auf das Erfassen der Funktion der Schrift vorbereitet werden. Kinder mit ausgeprägter Linkshändigkeit dürfen nicht gezwungen werden, mit der rechten Hand zu schreiben. In Grenzfällen kann jedoch die Lehrerin bzw. der Lehrer das Schreiben mit der rechten Hand behutsam anregen.
+Daraus ergibt sich für den Erstschreibunterricht die Notwendigkeit einer gründlichen Vorschulung und Differenzierung. Durch sie soll die Schülerin bzw. der Schüler auf den eigentlichen Schreibvorgang sowie auf das Erfassen der Funktion der Schrift vorbereitet werden. Kinder mit ausgeprägter Linkshändigkeit dürfen nicht gezwungen werden, mit der rechten Hand zu schreiben. In Grenzfällen kann jedoch die Lehrerin bzw. der Lehrer das Schreiben mit der rechten Hand behutsam anregen. Auf der Grundstufe II ergibt sich als zusätzliche Zielsetzung auch der kreative Umgang mit Schrift.
 
 Alphabetisierung:
 
 Ausgehend von den unterschiedlichen sprachlichen Vorkenntnissen der Kinder, dem soziokulturellen Umfeld der Schule und dem Sprachmilieu in der Familie kann die Alphabetisierung
 
-- - in der Sprache, in der die Kinder die besseren Voraussetzungen mitbringen,
+- – in der Sprache, in der die Kinder die besseren Voraussetzungen mitbringen,
 
-- - aber auch in beiden Sprachen, gleichzeitig oder zeitlich versetzt,
+- – aber auch in beiden Sprachen, gleichzeitig oder zeitlich versetzt,
 
 erfolgen.
 
@@ -4744,19 +2026,19 @@ Wörter sollen in verschiedenen Zusammensetzungen, in unterschiedlichen Textvari
 
 Für den Lernprozess sind
 
-- - das Verstehen der Wortbedeutung,
+- – das Verstehen der Wortbedeutung,
 
-- - das bewusste Wahrnehmen des Lautbestandes,
+- – das bewusste Wahrnehmen des Lautbestandes,
 
-- - das Einprägen der normgerechten Schreibung sowie
+- – das Einprägen der normgerechten Schreibung sowie
 
-- - das gründliche Einüben des Bewegungsablaufes
+- – das gründliche Einüben des Bewegungsablaufes
 
 wesentliche Komponenten.
 
 Bloß eindimensionale Vermittlungsweisen können demnach diese Aufgabe nicht zufrieden stellend lösen.
 
-Daneben sollen durch das Zusammenstellen gleichartiger Formen bestimmte Einzelphänomene der Rechtschreibung bewusst gemacht werden. Die Gegenüberstellung unterschiedlicher Schreibungen ist dann sinnvoll, wenn dies als Lösungsweg unverzichtbar ist bzw. sich daraus Rechtschreibsicherheit ergibt (zB Lärche - Lerche; cvet - svet; gut - das Gute; schreiben - beim Schreiben). Wenig sinnvoll erscheint jedoch im Deutschen eine Gegenüberstellung bei der Bezeichnung oder Nichtbezeichnung der Vokallänge (zB Wörter mit “a” - “aa” oder “i” - “ie” - “ih”). Auch im Rechtschreiben gibt es Fehler, die von der Schreibung der einen in die Schreibung der anderen Sprache hineinwirken (zB Schule - šola, Mai - maj); dazu sind dementsprechende Übungen anzubieten. Die Vermittlung der Interpunktion ist in engem Zusammenhang mit der Sprachbetrachtung zu sehen.
+Daneben sollen durch das Zusammenstellen gleichartiger Formen bestimmte Einzelphänomene der Rechtschreibung bewusst gemacht werden. Die Gegenüberstellung unterschiedlicher Schreibungen ist dann sinnvoll, wenn dies als Lösungsweg unverzichtbar ist bzw. sich daraus Rechtschreibsicherheit ergibt (zB Lärche – Lerche; cvet – svet; gut – das Gute; schreiben – beim Schreiben). Wenig sinnvoll erscheint jedoch im Deutschen eine Gegenüberstellung bei der Bezeichnung oder Nichtbezeichnung der Vokallänge (zB Wörter mit “a” – “aa” oder “i” – “ie” – “ih”). Auch im Rechtschreiben gibt es Fehler, die von der Schreibung der einen in die Schreibung der anderen Sprache hineinwirken (zB Schule – šola, Mai – maj); dazu sind dementsprechende Übungen anzubieten. Die Vermittlung der Interpunktion ist in engem Zusammenhang mit der Sprachbetrachtung zu sehen.
 
 Auf der Grundstufe II soll die gründliche Vermittlung eines begrenzten Schreibwortschatzes fortgesetzt werden. Durch vielseitige methodische Maßnahmen wird sich auf der Grundlage dieses Wortschatzes die Rechtschreibfähigkeit der Schülerinnen und Schüler erweitern.
 
@@ -4770,9 +2052,11 @@ Bei der Beurteilung von schriftlichen Leistungsfeststellungen, ist insbesondere 
 
 Sprachbetrachtung/Spoznavanje jezika
 
-Grundstufe I
+### Grundstufe I
 
-Voraussetzung für das Gewinnen von Einsichten in Sprachstrukturen ist eine gewisse Sicherheit im Gebrauch der Sprache. Da zudem die Fähigkeit zur Abstraktion und Begriffsbildung bei den meisten Schülern der Grundstufe I noch auf konkrete Erfahrung angewiesen und daher begrenzt ist, kommt der Sprachbetrachtung geringere Bedeutung zu als der Erweiterung der Sprachfähigkeit. Sprachbetrachtung ist überall dort besonders angebracht, wo es gelingt, die Freude am Spracherleben und am Umgang mit sprachlichen Elementen zu fördern. Dies schließt die Überbetonung grammatischer Begriffsbildung aus. Eigenheiten bzw. Unterschiede sowie Gemeinsamkeiten der slowenischen und deutschen Sprache können sowohl interessante als auch kindgemäße Anstöße zu einer lustvollen Sprachbetrachtung bieten. Grundstufe II
+Voraussetzung für das Gewinnen von Einsichten in Sprachstrukturen ist eine gewisse Sicherheit im Gebrauch der Sprache. Da zudem die Fähigkeit zur Abstraktion und Begriffsbildung bei den meisten Schülern der Grundstufe I noch auf konkrete Erfahrung angewiesen und daher begrenzt ist, kommt der Sprachbetrachtung geringere Bedeutung zu als der Erweiterung der Sprachfähigkeit. Sprachbetrachtung ist überall dort besonders angebracht, wo es gelingt, die Freude am Spracherleben und am Umgang mit sprachlichen Elementen zu fördern. Dies schließt die Überbetonung grammatischer Begriffsbildung aus. Eigenheiten bzw. Unterschiede sowie Gemeinsamkeiten der slowenischen und deutschen Sprache können sowohl interessante als auch kindgemäße Anstöße zu einer lustvollen Sprachbetrachtung bieten.
+
+### Grundstufe II
 
 Auch auf der Grundstufe II ist die Voraussetzung für das Gewinnen von Einsichten in Sprachstrukturen eine gewisse Sicherheit im Gebrauch der Sprache.
 
@@ -4786,15 +2070,11 @@ Auf der 4. Schulstufe sind die wichtigsten Fachbegriffe zu sichern. Auch auf die
 
 Schularbeiten:
 
-Im Unterrichtsgegenstand Deutsch, Slowenisch, Lesen auf der
-
-- 4. Schulstufe sind insgesamt vier bis sechs Schularbeiten
-
-vorgesehen, davon jedenfalls drei im zweiten Semester. Von diesen drei Schularbeiten im zweiten Semester sind zwei in Deutsch und bei den Aufgabenstellungen der übrigen Schularbeiten ist darauf zu achten, dass jede der beiden Sprachen in annähernd gleichem Ausmaß zu berücksichtigen ist.
+Im Unterrichtsgegenstand Deutsch, Slowenisch, Lesen auf der 4. Schulstufe sind insgesamt vier bis sechs Schularbeiten vorgesehen, davon jedenfalls drei im zweiten Semester. Von diesen drei Schularbeiten im zweiten Semester sind zwei in Deutsch und bei den Aufgabenstellungen der übrigen Schularbeiten ist darauf zu achten, dass jede der beiden Sprachen in annähernd gleichem Ausmaß zu berücksichtigen ist.
 
 Die Dauer der einzelnen Schularbeit kann auch Teile einer Unterrichtseinheit umfassen, darf aber jedenfalls nicht eine Unterrichtseinheit überschreiten.
 
-Elementarer Spracherwerb
+### Elementarer Spracherwerb
 
 Elementarer Spracherwerb ist im Sinne eines differenzierten Sprachunterrichts in “Deutsch, Slowenisch, Lesen, Schreiben” und “Deutsch, Slowenisch, Lesen” eine Art “Sprachlehrgang” des Slowenischen, der integrativ zu führen ist und keine zusätzliche Unterrichtsveranstaltung darstellt. Dabei hat der Lehrer bzw. die Lehrerin dafür Sorge zu tragen, daß die Kinder „dort abgeholt werden, wo sie sich sprachlich befinden”. Das heißt es sind vielfältige Anlässe für Sprechsituationen zu schaffen, die von den Kindern mit einfachsten sprachlichen Mitteln bewältigt werden können. Damit wird bereits von Anfang an Slowenisch als Zielsprache angestrebt und als Unterrichtssprache verwendet.
 
@@ -4838,43 +2118,57 @@ Die Schulung der Gehörs und die Pflege der Aussprache sind eine sehr wichtige A
 
 Die unrichtige Artikulation von Phonemen kann zur Störung der Verständigung führen; insofern sind sinnunterscheidende Laute bzw. Lautoppositionen zu üben:
 
-- - bei Vokalen:
+- – bei Vokalen:
 
-lang : kurz;
+lang: kurz;
 
-eng : breit (immer lang)
+eng: breit (immer lang)
 
-zB brat : brat; peti : peti
+zB brát: bràt; péti: p
 
-- - bei Konsonanten:
+/Dokumente/Bundesnormen/NOR40041600/image016.png
 
-stimmlos : stimmhaft
+ti
 
-zB polje : bolje; tam : dam; kos : gos; kosa : koza; sapa : zaba
+- – bei Konsonanten:
+
+stimmlos: stimmhaft
+
+zB polje: bolje; tam: dam; kos: gos; kosa: koza;
+
+/Dokumente/Bundesnormen/NOR40041600/image017.png
+
+apa:
+
+/Dokumente/Bundesnormen/NOR40041600/image018.png
+
+aba
 
 Besondere Beachtung ist folgenden Lauten zu schenken:
 
-z: stimmhaftes /s/, wie im Deutschen „Sonne”, „Rose”, oder
+z: stimmhaftes /s/, wie im Deutschen „Sonne”, „Rose”, oder engl. „zero”
 
-engl. „zero”
+/Dokumente/Bundesnormen/NOR40041600/image018.png
 
-z: stimmhaftes /sch/, wie in „Genie”
+: stimmhaftes /sch/, wie in „Genie”
 
 s: stimmloses /s/, wie in „Gast”
 
-s: stimmloses /sch/, wie in „Schüssel”
+/Dokumente/Bundesnormen/NOR40041600/image017.png
+
+: stimmloses /sch/, wie in „Schüssel”
 
 c: wie /z/, vgl. „zehn”
 
-c: wie in „tschechisch”
+/Dokumente/Bundesnormen/NOR40041600/image010.png
+
+: wie in „tschechisch”
 
 Zu beachten ist, daß die Schüler im Lehrplanteil „Elementarer Spracherwerb” vor allem durch Nachsprechen lernen sollen. Der Lehrer spricht im normalen Sprechtempo vor, die Schüler hören zu, beobachten die Mundstellung des Lehrers und sprechen nach. Eine gute Möglichkeit, Ausspracheschulung attraktiv zu gestalten, ergibt sich durch die Verwendung von kurzen Reimen, die eine größere Anzahl der zu übenden Laute enthalten. Auch das Zusammenstellen von Reimpaaren oder das Erfinden von Klangbildern bereitet den Schülern viel Spaß. Ergänzend dazu sind Rollenspiele (zB mit Handpuppen) zur Schulung der Sprachmelodie (Fragen, Verwunderung, Begeisterung usw.) nützlich; gleichzeitig werden die Schüler dadurch auf Kommunikationssituationen vorbereitet.
 
 Lesen und Schreiben:
 
-Der Lese- und Schreibunterricht bleibt dem Regelunterricht
-
-vorbehalten.
+Der Lese- und Schreibunterricht bleibt dem Regelunterricht vorbehalten.
 
 Wortschatz:
 
@@ -4890,34 +2184,28 @@ Das Erleben der zweiten Sprache in Verbindung mit spielerischer Tätigkeit vermi
 
 Werden Äußerungsmuster nicht mit Hilfe von Spielen erarbeitet, bieten sich im „Elementaren Spracherwerb” Reihenübungen sowie Frage- und Antwortketten an. Die Übungen sind dem sprachlichen Niveau der Schüler anzupassen.
 
-B. Volksschuloberstufe
+### B. Volksschuloberstufe
 
-(Fünfte bis achte Schulstufe)
+### (Fünfte bis achte Schulstufe)
 
 Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung, sowie Anlage 4 dieser Verordnung finden sinngemäß Anwendung.
 
 ## ACHTER TEIL
 
-## BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF UND DIDAKTISCHE
+## BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF UND DIDAKTISCHE GRUNDSÄTZE DER VERBINDLICHEN ÜBUNGEN
 
-## GRUNDSÄTZE DER VERBINDLICHEN ÜBUNGEN
+### A. GRUNDSCHULE
 
-## A. GRUNDSCHULE
-
-Verkehrserziehung
+### Verkehrserziehung
 
 Für die verbindliche Übung Verkehrserziehung gelten die Bestimmungen des jeweiligen Lehrplanes der Volksschule, achter Teil, mit der Maßgabe, daß dieser Unterricht gemäß dem Minderheiten-Schulgesetz für Kärnten in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen ist.
 
-## B. VOLKSSCHULOBERSTUFE
+### B. VOLKSSCHULOBERSTUFE
 
-Berufsorientierung
+### Berufsorientierung
 
 Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung findet sinngemäß Anwendung.
 
-NEUNTER TEIL
+## NEUNTER TEIL
 
-BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF UND DIDAKTISCHE
-
-GRUNDSÄTZE DER FREIGEGENSTÄNDE UND UNVERBINDLICHEN ÜBUNGEN
-
-Für die Freigegenstände und unverbindlichen Übungen gelten die Bestimmungen des jeweiligen Lehrplanes der Volksschule, Neunter Teil, mit der Maßgabe, daß dieser Unterricht auf den ersten drei Schulstufen gemäß dem Minderheiten-Schulgesetz für Kärnten in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen ist. Für die unverbindliche Übung „Lebende Fremdsprache” gelten die Bestimmungen des Achten Teils des jeweiligen Lehrplans der Volksschule. Für den Freigegenstand „Lebende Fremdsprache” in der Volksschuloberstufe gelten die Bestimmungen für den gleichen Pflichtgegenstand.
+Für die Freigegenstände und unverbindlichen Übungen gelten die Bestimmungen des jeweiligen Lehrplanes der Volksschule, neunter Teil, mit der Maßgabe, dass dieser Unterricht gemäß dem Minderheiten-Schulgesetz für Kärnten in annähernd gleichem Ausmaß in deutscher und slowenischer Sprache zu erteilen ist. Für die unverbindliche Übung “Lebende Fremdsprache” gelten die Bestimmungen des achten Teils des jeweiligen Lehrplans der Volksschule. Für den Freigegenstand “Lebende Fremdsprache” in der Volksschuloberstufe gelten die Bestimmungen für den gleichen Pflichtgegenstand.
