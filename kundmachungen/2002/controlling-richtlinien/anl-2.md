@@ -1,0 +1,7 @@
+### Anlage 2
+
+### X. QUARTALSBERICHT 200x DER MUSTER-GESELLSCHAFT (IN TAUSEND €)
+
+### FINANZKENNZAHLEN
+
+(Anm.: Anlage 2 als PDF dokumentiert)
