@@ -6,33 +6,23 @@ TRAINERAUSBILDUNG FÜR ALLGEMEINE KÖRPERAUSBILDUNG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
-Der Lehrgang zur Ausbildung von Trainern für Allgemeine Körperausbildung hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Trainers für Allgemeine Körperausbildung vertraut zu machen. Trainer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte fachkundige Person, die befähigt ist, im Grundlagen- und Aufbautraining der Allgemeinen Körperausbildung zu unterweisen.
+Der Lehrgang zur Ausbildung von Trainern für Allgemeine Körperausbildung hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Trainers für Allgemeine Körperausbildung vertraut zu machen. Trainer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, im Grundlagen- und Aufbautraining der Allgemeinen Körperausbildung zu unterweisen.
 
 II. STUNDENTAFEL
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
-
-zuerst das Wochenstundenausmaß für einen Unterricht während des
-
-gesamten Semesters, daneben in Klammern das gesamte Stundenausmaß im
-
-Falle des Einbeziehens von Formen des Fernunterrichtes angegeben.)
+(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand zuerst das Wochenstundenausmaß für einen Unterricht während des gesamten Semesters, daneben in Klammer das gesamte Stundenausmaß im Falle des Einbeziehens von Formen des Fernunterrichtes angegeben).
 
 ---------------------------------------------------------------------
 
 1. Semester 2. Semester
 
-(Gesamt- (Gesamt-
+(Gesamtaus- (Gesamtaus-
 
-Wochen- ausmaß bei Wochen- ausmaß bei
+maß bei maß bei
 
-stunden Einbe- stunden Einbe-
+Wochen- Einbeziehung Wochen- Einbeziehung
 
-ziehung ziehung
-
-des des
+stunden des stunden des
 
 Fernunter- Fernunter-
 
@@ -44,105 +34,105 @@ A. Pflichtgegenstände
 
 I. Theorie
 
-1. Religion ............. 1,0 (5,0) 1,0 (5,0)
+1. Religion ........... 1,0 (5,0) 1,0 (5,0)
 
-2. Deutsch .............. - - 1,5 (7,5)
+2. Deutsch ............ 1,0 (5,0) - -
 
-3. Englisch ............. 1,0 (5,0) 0,5 (2,5)
+3. Lebende Fremdsprache - - 1,0 (5,0)
 
-4. Politische Bildung und
+4. Politische Bildung
 
-Organisationslehre ... 1,0 (5,0) - -
+und
+
+Organisationslehre 1,0 (5,0) - -
 
 5. Betriebskunde und
 
-Kaufmännisches Rechnen - - 1,0 (5,0)
+Kaufmännisches
+
+Rechnen ............ - - 1,0 (5,0)
 
 6. Geschichte der
 
-Leibesübungen (des
+Leibesübungen
 
-Sports) .............. 0,5 (2,5) - -
+(des Sports) ....... 0,5 (2,5) - -
 
-7. Funktionelle Anatomie 1,0 (5,0) - -
+7. Sportbiologie
 
-8. Gesundheitserziehung,
+(Funktionelle
+
+Anatomie,
 
 Physiologie und
 
-Lebenskunde .......... 2,0 (10,0) 2,5 (12,5)
+Gesundheitserziehung) 3,0 (15,0) 2,0 (10,0)
 
-9. Erste Hilfe .......... - - 2,0 (10,0)
+8. Erste Hilfe ........ - - - -
 
-10. Pädagogik und
+9. Sportpsychologie
 
-Psychologie .......... 1,0 (5,0) - -
+und Lebenskunde .... - - 1,0 (5,0)
 
-11. Didaktik und Methodik 1,5 (7,5) 1,5 (7,5)
+10. Pädagogik, Didaktik
 
-12. Bewegungslehre und
+und Methodik ....... 2,0 (10,0) 1,0 (5,0)
 
-Biomechanik .......... 1,5 (7,5) 1,5 (7,5)
+11. Bewegungslehre und
 
-13. Trainingslehre ....... 2,0 (10,0) 2,0 (10,0)
+Biomechanik ........ - - 2,0 (10,0)
+
+12. Trainingslehre ..... 1,5 (7,5) 5,0 (25,0)
+
+13. Seminar für
+
+Fachfragen ......... - - - -
+
+14. Wettkampfbestimmungen
+
+und Regelkunde ..... - - - -
+
+15. Audiovisuelle
+
+Hilfsmittel und
+
+Fachliteratur ...... 1,0 (5,0) - -
+
+16. Gerätekunde und
+
+Sportstättenbau .... - - - -
 
 II. Praxis
 
-14. Praktische Übungen ... 1,0 (5,0) 0,5 (2,5)
+17. Praktisch-methodische
 
-15. Sport-Massage ........ 1,0 (5,0) 1,5 (7,5)
+Übungen ............ 4,0 (20,0) 2,0 (10,0)
 
--------------------------------------------
-
-14,5 (72,5) 15,5 (77,5)
-
-===========================================
-
-III. Spezialfach
-
-16. Spezielle
-
-Trainingslehre ....... 0,5 (2,5) 1,0 (5,0)
-
-17. Spezielle
-
-Bewegungslehre ....... - - - -
-
-18. Sportmedizinisches
-
-Seminar .............. - - - -
-
-19. Wettkampfbestimmungen
-
-(der Sportarten),
-
-Gerätekunde und
-
-audiovisuelle
-
-Hilfsmittel .......... - - - -
-
-20. Spezielle
+18. Spezielle
 
 praktisch-methodische
 
-Übungen .............. 2,0 (10,0) 1,0 (5,0)
+Übungen ............ - - 2,0 (10,0)
 
--------------------------------------------
+19. Massage ............ 2,0 (10,0) - -
 
-17,0 (85,0) 17,5 (87,5)
+---------------------------------------------
 
-===========================================
+17,0 (85,0) 18,0 (90,0)
+
+---------------------------------------------
 
 ---------------------------------------------------------------------
 
 3. Semester
 
-(Gesamtausmaß
+(Gesamtaus-
 
-Wochen- bei Einbeziehung Summe
+maß bei
 
-stunden des
+Wochen- Einbeziehung
+
+stunden des Summe
 
 Fernunter-
 
@@ -154,111 +144,101 @@ A. Pflichtgegenstände
 
 I. Theorie
 
-1. Religion ............. - - 2,0 (10,0)
+1. Religion ........... - - 1,0 (5,0)
 
-2. Deutsch .............. - - 1,5 (7,5)
+2. Deutsch ............ - - 1,0 (5,0)
 
-3. Englisch ............. - - 1,5 (7,5)
+3. Lebende Fremdsprache - - 1,0 (5,0)
 
-4. Politische Bildung und
+4. Politische Bildung
 
-Organisationslehre ... - - 1,0 (5,0)
+und
+
+Organisationslehre - - 1,0 (5,0)
 
 5. Betriebskunde und
 
-Kaufmännisches Rechnen - - 1,0 (5,0)
+Kaufmännisches
+
+Rechnen ............ - - 1,0 (5,0)
 
 6. Geschichte der
 
-Leibesübungen (des
+Leibesübungen
 
-Sports) .............. - - 0,5 (2,5)
+(des Sports) ....... - - 0,5 (2,5)
 
-7. Funktionelle Anatomie - - 1,0 (5,0)
+7. Sportbiologie
 
-8. Gesundheitserziehung,
+(Funktionelle
+
+Anatomie,
 
 Physiologie und
 
-Lebenskunde .......... - - 4,5 (22,5)
+Gesundheitserziehung) 1,5 (7,5) 6,5 (32,5)
 
-9. Erste Hilfe .......... - - 2,0 (10,0)
+8. Erste Hilfe ........ 2,0 (10,0) 2,0 (10,0)
 
-10. Pädagogik und
+9. Sportpsychologie
 
-Psychologie .......... - - 1,0 (5,0)
+und Lebenskunde .... 2,0 (10,0) 3,0 (15,0)
 
-11. Didaktik und Methodik - - 3,0 (15,0)
+10. Pädagogik, Didaktik
 
-12. Bewegungslehre und
+und Methodik ....... - - 3,0 (15,0)
 
-Biomechanik .......... - - 3,0 (15,0)
+11. Bewegungslehre und
 
-13. Trainingslehre ....... - - 4,0 (20,0)
+Biomechanik ........ 2,0 (10,0) 4,0 (20,0)
+
+12. Trainingslehre ..... 3,5 (17,5) 10,0 (50,0)
+
+13. Seminar für
+
+Fachfragen ......... 2,0 (10,0) 2,0 (10,0)
+
+14. Wettkampfbestimmungen
+
+und Regelkunde ..... 1,0 (5,0) 1,0 (5,0)
+
+15. Audiovisuelle
+
+Hilfsmittel und
+
+Fachliteratur ...... - - 1,0 (5,0)
+
+16. Gerätekunde und
+
+Sportstättenbau .... 1,0 (5,0) 1,0 (5,0)
 
 II. Praxis
 
-14. Praktische Übungen ... - - 1,5 (7,5)
+17. Praktisch-methodische
 
-15. Sport-Massage ........ - - 2,5 (12,5)
+Übungen ............ 2,0 (10,0) 8,0 (40,0)
 
--------------------------------------------
-
-- - 30,0 (150,0)
-
-===========================================
-
-III. Spezialfach
-
-16. Spezielle
-
-Trainingslehre ....... 3,0 (15,0) 4,5 (22,5)
-
-17. Spezielle
-
-Bewegungslehre ....... 3,0 (15,0) 3,0 (15,0)
-
-18. Sportmedizinisches
-
-Seminar .............. 0,5 (2,5) 0,5 (2,5)
-
-19. Wettkampfbestimmungen
-
-(der Sportarten),
-
-Gerätekunde und
-
-audiovisuelle
-
-Hilfsmittel .......... 1,5 (7,5) 1,5 (7,5)
-
-20. Spezielle
+18. Spezielle
 
 praktisch-methodische
 
-Übungen .............. 10,0 (50,0) 13,0 (65,0)
+Übungen ............ 6,0 (30,0) 8,0 (40,0)
 
--------------------------------------------
+19. Massage ............ - - 2,0 (10,0)
 
-18,0 (90,0) 52,5 (262,5)
+---------------------------------------------
 
-===========================================
+23,0 (115,0) 58,0 (290,0)
 
-IV. Pflichtpraktikum
-
-- 21. Außerhalb des Unterrichtes
-
-im Ausmaß von
-
-40 Trainingseinheiten.
+---------------------------------------------
 
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
-Bei Fernunterricht ist der Schüler verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben im Umfang und im Inhalt dem Lehrstoff eines normalen Unterrichtssemesters zu entsprechen. Das festgelegte Lehrziel muß auch bei Einbeziehen des Fernunterrichtes erreicht werden.
+Bei Fernunterricht ist der Schüler verpflichtet, zu Beginn eines jeden Semesters am Einführungsunterricht (Bekanntgabe und Erklären der Lernhilfen) teilzunehmen. Die Unterlagen für den Fernunterricht haben in Umfang und Inhalt dem Lehrstoff eines normalen Unterrichtssemesters zu entsprechen. Das festgelegte Lehrziel muß auch bei Einbeziehen von Fernunterricht erreicht werden.
 
 In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen.
 
-Im Unterricht ist in allen Gegenständen, besonders jedoch in den theoretischen Fächern, auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
+In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
@@ -266,7 +246,7 @@ IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 - a) Katholischer Religionsunterricht
 
-Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+Der Lehrplan für den Religionsunterricht im Lehrplan zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 
 - b) Evangelischer Religionsunterricht
 
@@ -278,9 +258,7 @@ Lehrstoff:
 
 Siehe Sportlehrerausbildung (Anlage A.1)
 
-Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu
-
-raffen.
+Der in Anlage A.1 angegebene Lehrstoff ist zu kürzen und zu raffen.
 
 V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
@@ -294,170 +272,272 @@ Siehe Abschnitt IV.
 
 Bildungs- und Lehraufgabe:
 
-Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Sicherheit in der Rechtschreibung und Ausdrucksweise. Einführung in die Sportterminologie.
-
-Lehrstoff:
-
-- 2. Semester (1,5 Wochenstunden)
-
-Übungen in der Rechtschreibung und Zeichensetzung, Schreibung der wichtigsten Fremdwörter, die im Sport häufig Verwendung finden, Berichte, Sprecherziehung. Verbessern der Rechtschreibung und des Ausdrucks, Wortschatzübungen, Referate und Diskussionen über allgemeine Sachgebiete des Sports. Berichte über vorgeschriebene Themen, Eingaben an Behörden.
-
-- 3. Englisch
-
-Bildungs- und Lehraufgabe:
-
-Einführung in die englische Sportsprache.
+Gewandtheit in der Ausdrucksweise im Hinblick auf die Anforderung an eine Fachkraft für Körperausbildung bei der Schulung von Ausbildern; Einführung in die Sportterminologie.
 
 Lehrstoff:
 
 - 1. Semester (1 Wochenstunde)
 
-Schulung der Aussprache, Festigung der einfachsten grammatikalischen Regeln. Übersetzen von leichten Sporttexten.
+Sprecherziehung; Bewegungsbeschreibung; Schreibung der wichtigsten Fremdwörter, die im Sport häufig Verwendung finden; Vortragstechnik, Referate und Diskussion.
 
-- 2. Semester (0,5 Wochenstunden)
-
-Alltagsenglisch mit Bezug auf den Sport. Erweiterung des sportspezifischen Wortschatzes. Einfache Konversation.
-
-- 4. bis 7.:
-
-Unterrichtsgegenstände 4 bis 7 siehe Trainerausbildung (Anlage B.2)
-
-- 8. Gesundheitserziehung, Physiologie und Lebenskunde
+- 3. Lebende Fremdsprache
 
 Bildungs- und Lehraufgabe:
 
-Wissen um die Eigengesetzlichkeit des organischen Lebens. Verstehen der Leistungsfähigkeit des Menschen, damit im Trainerberuf entsprechend Rücksicht genommen wird. Wissen um eine sinnvolle Lebensgestaltung.
+Einführung in die Sportsprache.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden)
+- 2. Semester (1 Wochenstunde)
 
-Einführen in die Grundlagen der Sport- und Leistungsphysiologie (Muskelfunktionen, Kreislauf, Atmung, Stoffwechsel, Ernährung, Ausscheidung, Wärmeregulation usw.), Funktion des Nervensystems und der Sinnesorgane.
+Alltagssprache mit Bezug zum Sport; Erweiterung des sprachspezifischen Wortschatzes.
 
-- 2. Semester (2,5 Wochenstunden)
-
-Innere Sekretion, Steuerungsvorgänge und Regelkreise, Physische Leistungsfaktoren (Kraft, Ausdauer, Schnelligkeit). Grundlage der Sporthygiene und ihre Anwendung in der Praxis. Persönliche Lebensführung und Lebensgestaltung.
-
-- 9. und 10.:
-
-Unterrichtsgegenstände 9 und 10 siehe Trainerausbildung (Anlage B.2)
-
-- 11. Didaktik und Methodik
-
-- 1. Semester (1,5 Wochenstunden)
-
-- 2. Semester (1,5 Wochenstunden)
-
-sonst wie Trainerausbildung (Anlage B.2)
-
-- 12. Bewegungslehre und Biomechanik
-
-- 1. Semester (1,5 Wochenstunden)
-
-- 2. Semester (1,5 Wochenstunden)
-
-sonst wie Trainerausbildung (Anlage B.2)
-
-- 13. Trainingslehre
-
-- 1. Semester (2 Wochenstunden)
-
-- 2. Semester (2 Wochenstunden)
-
-sonst wie Trainerausbildung (Anlage B.2)
-
-- 14. Praktische Übungen
+- 4. Politische Bildung und Organisationslehre
 
 Bildungs- und Lehraufgabe:
 
-Verbessern des Eigenkönnens zum Erfassen spezieller methodischer
+Wissen um den Aufbau des österreichischen Sports und wichtiger
 
-Maßnahmen.
+Organisationen.
 
 Lehrstoff:
 
 - 1. Semester (1 Wochenstunde)
 
-- 2. Semester (0,5 Wochenstunde)
+Stellung des Staates zum Sport; Kompetenzfrage im österreichischen Sport; Vereinswesen und Aufbau des Sports und der einzelnen Sportinstitutionen.
 
-Verbessern der motorischen Grundeigenschaften.
-
-- 15. Sport-Massage
-
-- 1. Semester (1 Wochenstunde)
-
-- 2. Semester (1,5 Wochenstunden)
-
-sonst wie Trainerausbildung (Anlage B.2)
-
-- 16. Spezielle Trainingslehre
+- 5. Betriebskunde und Kaufmännisches Rechnen
 
 Bildungs- und Lehraufgabe:
 
-Verstehen der speziellen Trainingstheorie. Kenntnisse und Ausbilden methodischer Fähigkeiten in den Sportarten, die für eine Verbesserung der motorischen Grundeigenschaften geeignet sind.
+Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken. Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und im sportlichen Bereich erforderlich sind.
+
+Lehrstoff:
+
+- 2. Semester (1 Wochenstunde)
+
+Wirtschaftliche Vereinsführung; Geräte- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing; Haftung bei Sportverletzungen und anderen Schäden.
+
+- 6. Geschichte der Leibesübungen (des Sports)
+
+Bildungs- und Lehraufgabe:
+
+Aufzeigen der wichtigsten historischen Tatsachen des Sports.
 
 Lehrstoff:
 
 - 1. Semester (0,5 Wochenstunden)
 
-Schulen der Beweglichkeit
+Kurzer Überblick über die Entwicklung des Sports vom Ursprung bis in die heutige Zeit; einzelne Schwerpunkte und die hiefür verantwortlichen Hintergründe; die Olympischen Spiele in der Antike und in der Neuzeit.
 
-- 2. Semester (1 Wochenstunde)
-
-Schulen der Gewandtheit.
-
-- 3. Semester (3 Wochenstunden)
-
-Gezielte Maßnahmen zur Verbesserung der Grundeigenschaften mit ausgewählten Inhalten der Sportarten (Leichtathletik, Schwimmen, Spiele, Gerätturnen, Dauerübungen usw.).
-
-- 17. Spezielle Bewegungslehre und Biomechanik
+- 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung)
 
 Bildungs- und Lehraufgabe:
 
-Verstehen der spartenspezifischen Bewegungsabläufe, ihrer Beeinflussung und kritischen Beurteilung für ein erfolgreiches Wirken in den vorgenannten Sportarten.
+Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training den biologischen Grundsätzen nach richtig gestalten zu können. Wissen um die Eigengesetzlichkeit des organischen Lebens. Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit bei der beruflichen Tätigkeit darauf Rücksicht genommen werden kann; Wissen um grundsätzliche Fragen der Hygiene; Verstehen der Problematik des Dopings.
 
 Lehrstoff:
 
-- 3. Semester (3 Wochenstunden)
+- 1. Semester (3 Wochenstunden)
 
-Biomechanik der Bewegungen in den Sportarten (Leichtathletik, Schwimmen, Spiele, Gerätturnen). Probleme der Technikschulung.
+Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensysteme; Niere, Harnwege (Anatomie, Physiologie); Hormonsystem; Doping (Bestimmungen, Arten, Auswirkungen).
 
-- 18. Sportmedizinisches Seminar
+- 2. Semester (2 Wochenstunden)
 
-- 3. Semester (0,5 Wochenstunden)
-
-sonst wie Trainerausbildung (Anlage C).
-
-- 19. Wettkampfbestimmungen, Gerätekunde und audiovisuelle Hilfsmittel
-
-Bildungs- und Lehraufgabe:
-
-Sicherheit im Anwenden der Regeln der Sportarten; Wissen um die Gestaltung von Sportstätten und die Pflege der Geräte der Sportarten sowie Handhabung der audiovisuellen Hilfsmittel.
-
-Lehrstoff:
+Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna); Grundlagen der Sporthygiene und ihre Anwendung in der Praxis.
 
 - 3. Semester (1,5 Wochenstunden)
 
-Erklären der einzelnen Regeln und ihre Anwendung, Kenntnisse im Bereiche des Sportstättenbaues und der Geräte sowie Einführung in den Gebrauch der audiovisuellen Hilfsmittel und Hinweise auf die einschlägige Fachliteratur.
+Spezifische Probleme bei der Körperausbildung und im Training.
 
-- 20. Spezielle praktisch-methodische Übungen
+- 8. Erste Hilfe
 
 Bildungs- und Lehraufgabe:
 
-Spezielle Einführung in die Trainingspraxis der einzelnen
+Vermittlung von Kenntnissen, die notwendig sind, um im Ernstfall
 
-Sportarten.
+Hilfe leisten zu können.
+
+Lehrstoff:
+
+- 3. Semester (2 Wochenstunden)
+
+Allgemeine Richtlinien; lebensbedrohliche Situationen; Wiederbelebung; praktische Maßnahmen in der Ersten Hilfe bei Sportverletzungen.
+
+- 9. Sportpsychologie und Lebenskunde
+
+Bildungs- und Lehraufgabe:
+
+Wissen um die Voraussetzung für eine entsprechende Ausbildungs-, Trainings- und Wettkampfbetreuung sowie eine sinnvolle Lebensgestaltung.
+
+Lehrstoff:
+
+- 2. Semester (1 Wochenstunde)
+
+Kommunikation; Verhalten; Einstellung; Motivation; Diagnose; physiologische Voraussetzungen; psychoregulative Steuerung (Angst, Streß, Aggression usw.); Demonstration von psychoregulativen Maßnahmen.
+
+- 3. Semester (2 Wochenstunden)
+
+Wettkampfbetreuung; Konfliktlösung; Gruppendynamik und Videofeedback; persönliche Lebensführung und Lebensgestaltung.
+
+- 10. Pädagogik, Didaktik und Methodik
+
+Bildungs- und Lehraufgabe:
+
+Verständnis für die grundlegenden Erkenntnisse der Pädagogik, Didaktik und Methodik der Körperausbildung sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung und einer sinnvollen und zielführenden Ausbildungsgestaltung.
 
 Lehrstoff:
 
 - 1. Semester (2 Wochenstunden)
 
-Einführen in das Krafttraining, Schulungsmethoden der Beweglichkeit und der Gewandtheit. Formen des Kreistrainings.
+Grundbegriffe der Pädagogik, Didaktik und Methodik; Ziele der Erziehung; die Fachkräfte für Körperausbildung als Erzieher; Grundsätze der Methoden; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
 
 - 2. Semester (1 Wochenstunde)
 
-Methoden des Ausdauertrainings an Hand von praktischen Beispielen.
+Methodische Verfahren; Organisation der Ausbildung; Führungsstile; Schulungsmethoden für verschiedene leistungsbestimmende Faktoren.
 
-- 3. Semester (10 Wochenstunden)
+- 11. Bewegungslehre und Biomechanik
 
-Körperbildende Inhalte aus der Leichtathletik, Schwimmen, Spiele, Gerätturnen usw.
+Bildungs- und Lehraufgabe:
+
+Verständnis für Bewegungsabläufe und ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken als Fachkraft in der Körperausbildung.
+
+Lehrstoff:
+
+- 2. Semester (2 Wochenstunden)
+
+Allgemeine Gesetze und Prinzipien der Sportmotorik sowie deren Beurteilung aus der Sicht der Bewegungslehre; Bewegungseigenschaften;
+
+Videoanalyse.
+
+- 3. Semester (2 Wochenstunden)
+
+Einführung in die Biomechanik sportlicher Bewegungen;
+
+Bewegungsanalysen; Erstellung und Wertung von Bewegungsdiagrammen insbesondere von sportlichen Bewegungen, die in dieser Ausbildung zur Anwendung kommen.
+
+- 12. Trainingslehre
+
+Bildungs- und Lehraufgabe:
+
+Erreichen der Fähigkeit, selbständig eine wirksame und sachgemäße Ausbildung und das hiefür notwendige Training vorzubereiten und durchzuführen. Verstehen der speziellen trainingstheoretischen Kenntnisse und Ausbildung von methodischen Fähigkeiten zur Trainingsplanung und -gestaltung.
+
+Lehrstoff:
+
+- 1. Semester (1,5 Wochenstunden)
+
+Training, Trainingslehre; leistungsbestimmende Faktoren; Gesetz der funktionellen Anpassung; Belastungskomponenten. Trainingsziele - Trainingsinhalte; Trainingsmittel; Trainingsmethoden; Training der motorischen Eigenschaften.
+
+- 2. Semester (5 Wochenstunden)
+
+Inhalte (Übungsformen) zur Entwicklung der sportlichen Leistungsfähigkeit; umfassende Behandlung der einzelnen Trainingsmethoden und Durchleuchtung ihrer physiologischen Hintergründe; eingehende Behandlung des Trainings der konditionellen Komponenten; Wechselbeziehung der motorischen Eigenschaften zueinander; Trainingsplanung; Trainingssteuerung; Regeneration; Leistungstests; Umsetzung in das praktisch-methodische Arbeiten.
+
+- 3. Semester (3,5 Wochenstunden)
+
+Spezielle Fragen und Themen auf der Basis der allgemeinen diesbezüglichen Vorschriften; konkrete Maßnahmen für die Ausbildung und das spartenspezifische Training; Ausbildungs- und Trainingsgestaltung mit Berücksichtigung der Konditions-, Technik- und Taktikschulung; Training und dessen Schwerpunkt; taktische Grundsätze unter verschiedenen Bedingungen; Erkennen von Fehlern - Maßnahmen zur Korrektur.
+
+- 13. Seminar für Fachfragen
+
+Bildungs- und Lehraufgabe:
+
+Wissen und Verstehen spezieller Probleme in dieser Ausbildung und im Training. Einführung in die Organisation und in das Sportmanagement.
+
+Lehrstoff:
+
+- 3. Semester (2 Wochenstunden)
+
+Spezifische medizinische Fragen und Fragen der Ausbildungs- und Trainingssteuerung; spartenspezifische Themen, vor allem im Hinblick auf die Persönlichkeitsbildung; Grundlagen des Managements und Marketings.
+
+- 14. Wettkampfbestimmungen und Regelkunde
+
+Bildungs- und Lehraufgabe:
+
+Sicherheit in der Anwendung des Regelwissens.
+
+Lehrstoff:
+
+- 3. Semester (1 Wochenstunde)
+
+Wettkampfbestimmungen im Detail und ihre Anwendung im Wettkampf;
+
+Organisationsfragen für die Durchführung verschiedener Wettkämpfe;
+
+praktische Teilnahme an Wettkämpfen.
+
+- 15. Audiovisuelle Hilfsmittel und Fachliteratur
+
+Bildungs- und Lehraufgabe:
+
+Wissen um einen sinnvollen Gebrauch audiovisueller Hilfsmittel und
+
+der einschlägigen Literatur.
+
+Lehrstoff:
+
+- 1. Semester (1 Wochenstunde)
+
+Verwendung audiovisueller Hilfsmittel und der Fachliteratur; Anlegen einer Literaturliste.
+
+- 16. Gerätekunde und Sportstättenbau
+
+Bildungs- und Lehraufgabe:
+
+Wissen um die Gestaltung von Sportstätten sowie Verwendung und Pflege der Geräte.
+
+Lehrstoff:
+
+- 3. Semester (1 Wochenstunde)
+
+Aufbau und Errichtung der entsprechenden Sportstätten; Aufbau der spartenspezifischen Sportgeräte mit besonderer Berücksichtigung der Materialien.
+
+- 17. Praktisch-methodische Übungen
+
+Bildungs- und Lehraufgabe:
+
+Wissen um die psycho-physischen Voraussetzungen im Schwimmen, in der Leichtathletik und in Ballspielen sowie in anderen Sportarten.
+
+Lehrstoff:
+
+- 1. Semester (4 Wochenstunden)
+
+Entwicklung der motorischen Grundeigenschaften; Spiele in der Halle und im Freien.
+
+- 2. Semester (2 Wochenstunden)
+
+Schulung von technischen Elementen; Entwicklung des Bewegungssehens für das Analysieren von Bewegungsabläufen.
+
+- 3. Semester (2 Wochenstunden)
+
+Schulung von Konditionselementen sowie Schaffung wichtiger psycho-physischer Voraussetzungen.
+
+- 18. Spezielle praktisch-methodische Übungen
+
+Bildungs- und Lehraufgabe:
+
+Wissen um eine methodisch einwandfreie und auf den letzten Erkenntnissen beruhende moderne Ausbildung; Umsetzung in die Praxis.
+
+Lehrstoff:
+
+- 2. Semester (2 Wochenstunden)
+
+Formen von Bewegungsmustern bei den betriebenen Sportarten.
+
+- 3. Semester (6 Wochenstunden)
+
+Eignungsprüfungen; Ausbildungsgestaltung und Organisation; Fehlerkorrekturen; Ausbildungskontrollen; Lehrproben.
+
+- 19. Massage
+
+Bildungs- und Lehraufgabe:
+
+Vermittlung von theoretischen und praktischen Kenntnissen in der Massage.
+
+Lehrstoff:
+
+- 1. Semester (2 Wochenstunden)
+
+Theoretische Einführung in die Grundbegriffe (Wirkungsmechanismus, Verbote, Mittel); Vertrautmachen mit den einzelnen Massagegriffen;
+
+Erlernen der Ganzmassage durch Aneinanderreihen der Griffe;
+
+Kurzmassage, Teilmassage, Selbstmassage; regenerative Maßnahmen.
