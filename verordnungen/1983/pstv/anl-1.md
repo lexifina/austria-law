@@ -4,9 +4,7 @@ Anlage 1
 
 Vorderseite
 
-(Anm.: Anlage 1 (Vorderseite) nicht darstellbar, es wird daher auf
-
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 1 (Vorderseite) nicht darstellbar!)
 
 Anlage 1
 
@@ -14,6 +12,4 @@ Anlage 1
 
 Rückseite
 
-(Anm.: Anlage 1 (Rückseite) nicht darstellbar, es wird daher auf
-
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 1 (Rückseite) nicht darstellbar!)
