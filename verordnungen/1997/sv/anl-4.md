@@ -4,6 +4,8 @@ IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten 
 
 Amphetamin
 
+2C-B
+
 Dexamphetamin
 
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten

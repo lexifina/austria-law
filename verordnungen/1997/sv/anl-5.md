@@ -76,6 +76,8 @@ MDE
 
 4-MTA
 
+PMMA
+
 THCA
 
 die Isomere der unter V.2. angeführten Suchtgifte
