@@ -20,7 +20,9 @@ Angelegenheiten des wissenschaftlichen Bibliotheks-, Dokumentations- und Informa
 
 Angelegenheiten der studentischen Interessenvertretung und der Studienbeihilfen und Stipendien.
 
-Angelegenheiten der Förderung des Baus von Studentenheimen. Angelegenheiten der wissenschaftlichen Sammlungen und Einrichtungen.
+Angelegenheiten der Studentenmensen sowie der Förderung des Baus von Studentenheimen.
+
+Angelegenheiten der wissenschaftlichen Sammlungen und Einrichtungen.
 
 Angelegenheiten der wissenschaftlichen Forschung und der internationalen Mobilitätsprogramme sowie europäischen Rahmenprogramme.
 

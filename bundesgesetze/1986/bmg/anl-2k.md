@@ -12,7 +12,13 @@ Dazu gehören insbesondere auch die verkehrspolitischen Angelegenheiten des Wass
 
 Dazu gehören insbesondere auch:
 
-Regulierung des Zugangs zur Eisenbahninfrastruktur (Netz). Strom- und Schifffahrtspolizei einschließlich Errichtung und Verwaltung der Dienstobjekte der Schifffahrtspolizei, Schiffseichung und Beurkundung ihres Ergebnisses. Schifffahrtsspezifische Angelegenheiten des Wasserbaus hinsichtlich Wasserstraßen.
+Regulierung des Zugangs zur Eisenbahninfrastruktur (Netz).
+
+Schiffseichung.
+
+Schifffahrtsspezifische Angelegenheiten des Wasserbaus
+
+hinsichtlich Wasserstraßen.
 
 Flugsicherung, Flugwetterdienst.
 

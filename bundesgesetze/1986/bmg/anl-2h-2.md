@@ -2,7 +2,7 @@ Anlage zu § 2
 
 -------------
 
-G. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
+H. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
 
 Militärische Angelegenheiten.
 

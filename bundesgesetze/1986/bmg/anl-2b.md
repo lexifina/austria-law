@@ -2,7 +2,7 @@
 
 B. BUNDESMINISTERIUM FÜR AUSWÄRTIGE ANGELEGENHEITEN
 
-### Auswärtige Angelegenheiten, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen.
+Auswärtige Angelegenheiten, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen.
 
 Dazu gehören insbesondere auch:
 
@@ -26,6 +26,4 @@ Angelegenheiten der wirtschaftlichen Integration. Allgemeine Angelegenheiten des
 
 Angelegenheiten der Konsulargebühren.
 
-Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland. Angelegenheiten der Entwicklungshilfe sowie Koordination der internationalen Entwicklungspolitik.
-
-Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
+Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland. Angelegenheiten der Entwicklungszusammenarbeit sowie Koordination der internationalen Entwicklungspolitik. Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.

@@ -34,6 +34,8 @@ Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle, Erdöl und Erdgas.
 
 - 6. Wettbewerbsangelegenheiten.
 
+Dazu gehören insbesondere auch Angelegenheiten der staatlichen Beihilfen und der Wettbewerbskontrolle.
+
 - 7. (Anm.: aufgehoben durch BGBl. I Nr. 16/2000)
 
 - 8. (Anm.: aufgehoben durch BGBl. I Nr. 16/2000)
@@ -58,15 +60,15 @@ Verwaltung der Anteilsrechte des Bundes an den Unternehmungen im Sinne des Bunde
 
 - 14. Wahrnehmung handels- und wirtschaftspolitischer Angelegenheiten gegenüber dem Ausland einschließlich Exportcluster sowie die Vorbereitung und Verhandlung von Staatsverträgen auf diesem Gebiet, soweit es sich nicht um Angelegenheiten der wirtschaftlichen Integration, um Angelegenheiten des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE handelt.
 
-- 15. Durchführung des EFTA-Übereinkommens, der EG-Übereinkommen und künftiger Integrationsübereinkommen mit Ausnahme der innerstaatlichen Durchführung auf Sachgebieten, die in die Zuständigkeit des Bundesministeriums für Finanzen oder des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fallen.
+- 15. Unbeschadet Art. 65 Abs. 1 B-VG Vertretung der Republik Österreich in den in den Z 14 genannten Angelegenheiten gegenüber ausländischen Staaten und anderen Völkerrechtssubjekten einschließlich zwischenstaatlicher Organisationen mit Ausnahme der Europäischen Union und der Europäischen Gemeinschaften, des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE.
 
-- 16. Unbeschadet Art. 65 Abs. 1 B-VG Vertretung der Republik Österreich in den in den Z 14 und 15 genannten Angelegenheiten gegenüber ausländischen Staaten und anderen Völkerrechtssubjekten einschließlich zwischenstaatlicher Organisationen mit Ausnahme der Europäischen Gemeinschaften, des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE.
+- 16. Angelegenheiten der österreichischen Vertretungsbehörde bei der WTO, wobei jedoch mit dieser im Wege des Bundesministeriums für auswärtige Angelegenheiten zu verkehren ist.
 
-- 17. Angelegenheiten der österreichischen Vertretungsbehörden bei der EFTA, beim Büro der Vereinten Nationen in Genf, soweit Belange des GATT/WTO wahrzunehmen sind, wobei jedoch mit diesen Vertretungsbehörden im Wege des Bundesministeriums für auswärtige Angelegenheiten zu verkehren ist.
+- 17. Verkehr auch mit anderen österreichischen Vertretungsbehörden als der in Z 16 genannten im Ausland in Angelegenheiten der Z 14 im Wege des Bundesministeriums für auswärtige Angelegenheiten.
 
-- 18. Verkehr auch mit anderen als den in Z 17 genannten österreichischen Vertretungsbehörden im Ausland in Angelegenheiten der Z 14 und 15 im Wege des Bundesministeriums für auswärtige Angelegenheiten.
+- 18. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
-- 19. Maßnahmen, die zur Vorbereitung der Verhandlung oder zur innerstaatlichen Durchführung von Staatsverträgen oder sonstigen Völkerrechtsgeschäften auf dem Gebiet der wirtschaftlichen Integration notwendig sind, soweit es sich dabei nicht um völkerrechtliche oder außenpolitische Fragen oder um die innerstaatliche Durchführung auf Sachgebieten handelt, die in die Zuständigkeit des Bundesministeriums für Finanzen oder des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fallen.
+- 19. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
 - 20. Angelegenheiten der wirtschaftlichen Landesverteidigung einschließlich der Koordination der wirtschaftlichen Landesverteidigung.
 
@@ -111,6 +113,8 @@ Volkswohnungswesen und Kleingartenwesen.
 Enteignung zum Zweck der Assanierung und andere Assanierungsmaßnahmen.
 
 Bautechnische Angelegenheiten des Zivilschutzes sowie der Raum- und Landesplanung.
+
+Angelegenheiten der Koordination der raumbezogenen Grundlagen im Krisenmanagement.
 
 - 25. Technisches Versuchswesen; Beschussangelegenheiten; Maß-, Gewichts-, Eich- und Vermessungswesen; Angelegenheiten aller anderen technischen Prüf- und Sicherheitszeichen mit Ausnahme des Punzierungswesens; Normenwesen.
 

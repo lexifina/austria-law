@@ -1,8 +1,6 @@
-Anlage zu § 2
+### Anlage zu § 2
 
--------------
-
-TEIL 2
+## TEIL 2
 
 A. BUNDESKANZLERAMT
 
@@ -12,15 +10,19 @@ Dazu gehören insbesondere auch:
 
 Vorbereitung der allgemeinen Regierungspolitik. Hinwirken auf die Wahrung der Einheitlichkeit der allgemeinen Regierungspolitik und auf das einheitliche Zusammenarbeiten der Bundesministerien in allen politischen Belangen. Hinwirken auf das einheitliche Zusammenarbeiten zwischen Bund und Ländern.
 
-Grundsätzliche Angelegenheiten der Mitgliedschaft Österreichs bei der Europäischen Union; Angelegenheiten des Europäischen Rates.
+Grundsätzliche Angelegenheiten der Mitgliedschaft Österreichs bei der Europäischen Union; Angelegenheiten des Europäischen Rates einschließlich der Koordination der diesbezüglichen Vorbereitungsmaßnahmen.
 
-Wirtschaftliche Koordination.
+Wirtschaftliche Koordination, einschließlich der Koordination der Maßnahmen zur Umsetzung der Beschlüsse der Frühjahrstagungen des Europäischen Rates.
 
 Zusammenfassende Behandlung der Angelegenheiten der Strukturpolitik; Koordination der finanziellen Abwicklung des Europäischen Regionalfonds.
 
 Koordination in Angelegenheiten der Raumforschung, Raumordnung, Raumplanung und Regionalpolitik einschließlich der Koordination von Regionalprogrammen im Rahmen der EU-Strukturfonds.
 
-Koordination in Angelegenheiten der umfassenden Landesverteidigung und des staatlichen Krisenmanagements. Koordination in Angelegenheiten der Telekommunikation, Informationstechnologien und Medien.
+Koordination in Angelegenheiten der umfassenden Landesverteidigung.
+
+Anlassbezogene Koordination innerstaatlicher Maßnahmen zur Bewältigung überregionaler oder internationaler Krisen oder Katastrophen.
+
+Koordination in Angelegenheiten der Telekommunikation, Informationstechnologien und Medien.
 
 Koordination in kulturellen Angelegenheiten.
 
@@ -48,7 +50,7 @@ Allgemeine Angelegenheiten der Landesgesetzgebung.
 
 - 4. Personelle Angelegenheiten der obersten Organe der Vollziehung mit Ausnahme des Bundespräsidenten.
 
-- 5. Allgemeine Angelegenheiten der staatlichen Verwaltung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Finanzen oder des Bundesministeriums für öffentliche Leistung und Sport fallen.
+- 5. Allgemeine Angelegenheiten der staatlichen Verwaltung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Finanzen fallen.
 
 Dazu gehören insbesondere auch:
 
@@ -56,13 +58,53 @@ Allgemeine Angelegenheiten der Rechtsordnung, der Legistik und der Gesetzessprac
 
 Allgemeine Angelegenheiten der Organisation und des Verfahrens der Verwaltungsbehörden, Ämter und sonstigen Einrichtungen, die Aufgaben der staatlichen Verwaltung besorgen. Allgemeine Angelegenheiten des Verwaltungsrechts einschließlich des Verwaltungsstrafrechts und des Verwaltungsvollstreckungsrechts.
 
+Hinwirken auf die rechtzeitige und vollständige Umsetzung der Richtlinien der Europäischen Gemeinschaft.
+
 Vertretung der Republik Österreich vor dem Gerichtshof der Europäischen Gemeinschaften und dem Gericht erster Instanz der Europäischen Gemeinschaften.
 
-Angelegenheiten eines Ausweichrechenzentrums des Bundes. Allgemeine Angelegenheiten der Registraturen, der Behördenbibliotheken und der Statistik.
+Allgemeine Angelegenheiten des Verwaltungsmanagements, insbesondere
+
+  - a) allgemeine Angelegenheiten der Sicherung einer bürgernahen, wirtschaftlichen, sparsamen und zweckmäßigen Verwaltungsorganisation;
+
+  - b) allgemeine Angelegenheiten der Verwaltungsreform mit Ausnahme der Angelegenheiten der Rechtsbereinigung;
+
+  - c) allgemeine Angelegenheiten der Hilfsmittel der Verwaltung;
+
+  - d) allgemeine Angelegenheiten des Formularwesens;
+
+  - e) allgemeine Angelegenheiten der inneren Revision;
+
+  - f) Bereitstellung eines ressortübergreifenden elektronischen Bürgerinformationssystems.
+
+Allgemeine Angelegenheiten der staatlichen Verwaltung hinsichtlich der automationsunterstützten Datenverarbeitung, insbesondere
+
+  - a) allgemeine Angelegenheiten einschließlich der Koordination, der Planung und des Einsatzes der automationsunterstützten Datenverarbeitung sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit sowie der Verwaltungsreform und des Datenschutzes;
+
+  - b) Koordination in Angelegenheiten der elektronischen Informationsübermittlung;
+
+  - c) Angelegenheiten eines Ausweichrechenzentrums des Bundes.
+
+Allgemeine Angelegenheiten der Registraturen, der Behördenbibliotheken und der Statistik.
 
 Zusammenfassende Behandlung und Koordination in Angelegenheiten, die den Wirkungsbereich zweier oder mehrerer Bundesministerien berühren.
 
-- 6. (Anm.: aufgehoben durch BGBl. I Nr. 16/2000)
+- 6. Allgemeine Personalangelegenheiten von öffentlich Bediensteten, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Finanzen fallen.
+
+Dazu gehören insbesondere auch:
+
+Dienst- und Besoldungsrecht, Pensionsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen.
+
+Stellenplan des Bundes und Arbeitsplatzbewertung. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
+
+Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der beruflichen Vertretung von öffentlich Bediensteten.
+
+Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Berichtswesens.
+
+Hinwirken auf eine gleichwertige Entwicklung des Dienstrechtes, des Personalvertretungsrechtes und des Dienstnehmerschutzes der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
+
+Angelegenheiten der Personalvertretungs-Aufsichtskommission sowie der Disziplinaroberkommission und der Berufungskommission.
+
+Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
 
 - 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für auswärtige Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 
@@ -84,4 +126,6 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 
 - 15. Angelegenheiten der Filmförderung, soweit es sich nicht um Schul- oder Kulturfilme handelt.
 
-- 16. Internationale Katastrophenhilfe.
+- 16. Angelegenheiten des Sports.
+
+- 17. Allgemeine Angelegenheiten des Tierschutzes, im Einvernehmen mit dem Bundesministerium für Gesundheit und Frauen, dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie dem Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz.

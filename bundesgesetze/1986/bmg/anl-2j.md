@@ -2,19 +2,21 @@ Anlage zu § 2
 
 -------------
 
-J. Bundesministerium für soziale Sicherheit und Generationen
+J. Bundesministerium für soziale Sicherheit, Generationen und
+
+Konsumentenschutz
 
 - 1. Allgemeine Sozialpolitik.
 
-- 2. Angelegenheiten der Sozialversicherung mit Ausschluss der Arbeitslosenversicherung.
+- 2. Angelegenheiten der Sozialversicherung mit Ausschluss der Krankenversicherung, der Unfallversicherung und der Arbeitslosenversicherung.
 
 - 3. Angelegenheiten der allgemeinen und der besonderen Fürsorge. Dazu gehören insbesondere auch Angelegenheiten der Mutterschafts- und der Säuglingsfürsorge.
 
 - 4. Pflegevorsorge sowie Behinderten-, Versorgungs- und Sozialhilfeangelegenheiten.
 
-- 5. Koordination in Angelegenheiten der Frauenpolitik.
+- 5. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
-- 6. Angelegenheiten der Gleichbehandlungskommission und der Anwältin für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+- 6. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
 - 7. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung.
 
@@ -48,68 +50,22 @@ Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finan
 
 - 15. Angelegenheiten der Seniorenpolitik.
 
-- 16. Angelegenheiten des Gesundheitswesens.
+- 16. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
 
 Dazu gehören insbesondere auch:
 
-Allgemeine Gesundheitspolitik.
+Beschwerden in Konsumentenangelegenheiten.
 
-Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
+Förderung von Verbrauchervertretungen, insbesondere zur Sicherstellung der Beratung, Information und Rechtsdurchsetzung.
 
-Angelegenheiten der Gesundheitspflege, Gesundheitserziehung
+Evaluierung der Konsumentenpolitik, Verbraucherforschung, Verbraucherbildung, Verbraucherinformation.
 
-und Gesundheitsberatung.
+Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
 
-Angelegenheiten des Mutter-Kind-Passes.
+- 17. Allgemeine Angelegenheiten des Tierschutzes, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes und der Mitzuständigkeit anderer Bundesministerien.
 
-Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend.
+- 18. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
-Angelegenheiten der Arbeitsmedizin.
+- 19. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
-Angelegenheiten der Sportmedizin.
-
-Hygienewesen und Impfwesen.
-
-Überwachung und Bekämpfung übertragbarer Krankheiten. Angelegenheiten der Strahlenhygiene, des medizinischen Strahlenschutzes und der medizinischen Radiologie; medizinische Beurteilung der Anwendung ionisierender und nichtionisierender Strahlen sowie der Radiopharmaka. Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens. Überwachung und Bekämpfung des Missbrauches von Alkohol und Suchtgiften.
-
-Apotheken- und Arzneimittelwesen; Preisregelung auf diesem Gebiet.
-
-Angelegenheiten des Gesundheitsschutzes in Bezug auf
-
-Heilbehelfe und Gebrauchsgegenstände.
-
-Angelegenheiten des Suchtgiftverkehrs.
-
-Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
-
-- 17. Angelegenheiten des Veterinärwesens.
-
-Dazu gehören insbesondere auch:
-
-Angelegenheiten des Verkehrs mit tierärztlichen Mitteln, Desinfektionsmitteln und Tierimpfstoffen; Preisregelungen auf diesem Gebiet.
-
-Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Tierkörperbeseitigung.
-
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
-
-Angelegenheiten der Tierärzte und der sonstigen Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
-
-- 18. Angelegenheiten des Sanitäts- und Veterinärpersonals.
-
-Dazu gehören insbesondere auch:
-
-Angelegenheiten der Ärzte, Apotheker, Dentisten, Hebammen und der sonstigen Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung. Aus-, Fort- und Weiterbildung der Ärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
-
-- 19. Angelegenheiten der Nahrungsmittelkontrolle.
-
-Dazu gehören insbesondere auch:
-
-Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
-
-Nahrungsmittelhygiene.
-
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen
-
-Nahrungsmittelkontrolle.
-
-- 20. Allgemeine Angelegenheiten der Gentechnologie.
+- 20. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)

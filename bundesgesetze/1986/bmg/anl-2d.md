@@ -58,7 +58,7 @@ Kriegs-, Besatzungs- und Kriegsfolgeschäden am österreichischen Vermögen im I
 
 Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1955.
 
-- 9. Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Berichtswesens, unbeschadet der führenden Zuständigkeit des Bundesministeriums für öffentliche Leistung und Sport.
+- 9. Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Berichtswesens, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes.
 
 - 9a. Personal-, Budget- und Finanzcontrolling.
 
