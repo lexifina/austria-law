@@ -1,0 +1,5 @@
+### Anlage 10
+
+## VERKÜRZTE AUSBILDUNG IN DER KINDER- UND JUGENDLICHENPFLEGE FÜR HEBAMMEN
+
+(Anm.: Anlage 10 als PDF dokumentiert.)

@@ -1,0 +1,5 @@
+### Anlage 1
+
+## AUSBILDUNG IN DER ALLGEMEINEN GESUNDHEITS- UND KRANKENPFLEGE
+
+(Anm.: Anlage 1 als PDF dokumentiert.)

@@ -1,0 +1,5 @@
+### Anlage 2
+
+## SPEZIELLE GRUNDAUSBILDUNG IN DER KINDER- UND JUGENDLICHENPFLEGE
+
+(Anm.: Anlage 2 als PDF dokumentiert.)

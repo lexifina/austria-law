@@ -1,0 +1,5 @@
+### Anlage 5
+
+## VERKÜRZTE AUSBILDUNG IN DER KINDER- UND JUGENDLICHENPFLEGE FÜR PFLEGEHELFER
+
+(Anm.: Anlage 5 als PDF dokumentiert.)

@@ -1,0 +1,5 @@
+### Anlage 17
+
+## ZEUGNIS ÜBER DIE ERGÄNZUNGSAUSBILDUNG FÜR SANITÄTSUNTEROFFIZIERE
+
+(Anm.: Anlage 17 als PDF dokumentiert.)
