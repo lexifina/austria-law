@@ -8,7 +8,7 @@ Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft
 
 AKTIVA
 
-I. Bargeld und Guthaben auf Schilling lautend
+I. Bargeld und Guthaben auf Euro lautend
 
 - 1. Bargeld
 
@@ -20,7 +20,7 @@ II. Bargeld und Guthaben auf ausländische Währungen lautend
 
 - 2. Guthaben bei Kreditinstituten
 
-III. Ausleihungen auf Schilling lautend
+III. Ausleihungen auf Euro lautend
 
 - 1. Ausleihungen an den Bund oder an die Länder, Ausleihungen mit Bundes- oder Landeshaftung
 
@@ -40,7 +40,7 @@ IV. Ausleihungen auf ausländische Währungen lautend
 
 - 4. Guthaben beim Arbeitgeber
 
-V. Schuldverschreibungen auf Schilling lautend
+V. Schuldverschreibungen auf Euro lautend
 
 - 1. Schuldverschreibungen
 
@@ -60,7 +60,7 @@ VI. Schuldverschreibungen auf ausländische Währungen lautend
 
 - 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
 
-VII. Sonstige Wertpapiere auf Schilling lautend
+VII. Sonstige Wertpapiere auf Euro lautend
 
 - 1. Aktien
 
@@ -71,6 +71,8 @@ Genußscheine, Genußrechte
 - 3. Wandelschuldverschreibungen
 
 - 4. Wertpapiere über Optionsrechte
+
+- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
 
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
 
@@ -86,39 +88,41 @@ Genußscheine, Genußrechte
 
 - 4. Wertpapiere über Optionsrechte
 
+- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
+
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
 
 IX. Grundstücke und Gebäude im Inland
 
-- 1. Grundstücke und Gebäude
+  - 1. Grundstücke und Gebäude
 
-- 2. Veranlagungen gemäß § 25 Abs. 5
+  - 2. Veranlagungen gemäß § 25 Abs. 5
 
 X. Grundstücke und Gebäude im Ausland
 
-- 1. Grundstücke und Gebäude
+  - 1. Grundstücke und Gebäude
 
-- 2. Veranlagungen gemäß § 25 Abs. 5
+  - 2. Veranlagungen gemäß § 25 Abs. 5
 
 XI. Forderungen
 
-- 1. für ausstehende Beiträge
+  - 1. für ausstehende Beiträge
 
-  - a) laufende Beiträge
+    - a) laufende Beiträge
 
-  - b) Beiträge aus einer Übertragung gemäß § 48
+    - b) Beiträge aus einer Übertragung gemäß § 48
 
-- 2. für Zinsen
+  - 2. für Zinsen
 
-  - a) abgegrenzte Zinsen
+    - a) abgegrenzte Zinsen
 
-  - b) Zinsforderungen aus einer Übertragung gemäß § 48
+    - b) Zinsforderungen aus einer Übertragung gemäß § 48
 
-- 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
+  - 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
 
-- 4. gegenüber der Pensionskasse AG
+  - 4. gegenüber der Pensionskasse AG
 
-- 5. sonstige
+  - 5. sonstige
 
 XII. Aktive Rechnungsabgrenzungsposten
 

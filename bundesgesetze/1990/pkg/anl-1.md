@@ -30,19 +30,19 @@ C. Rechnungsabgrenzungsposten
 
 D. Aktiva der Veranlagungs- und Risikogemeinschaften
 
-I. Bargeld und Guthaben auf Schilling lautend
+I. Bargeld und Guthaben auf Euro lautend
 
 II. Bargeld und Guthaben auf ausländische Währungen lautend
 
-III. Darlehen auf Schilling lautend
+III. Darlehen auf Euro lautend
 
 IV. Darlehen auf ausländische Währungen lautend
 
-V. Schuldverschreibungen auf Schilling lautend
+V. Schuldverschreibungen auf Euro lautend
 
 VI. Schuldverschreibungen auf ausländische Währungen lautend
 
-VII. Sonstige Wertpapiere auf Schilling lautend
+VII. Sonstige Wertpapiere auf Euro lautend
 
 VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
 
