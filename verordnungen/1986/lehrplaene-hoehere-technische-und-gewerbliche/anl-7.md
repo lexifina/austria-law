@@ -26,7 +26,7 @@ Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertra
 
 Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-Siehe Anlage 1 Abschnitt Ia mit der Maßgabe, daß das Höchstausmaß der Stundenreduktionen in allen Jahrgängen 4 Wochenstunden bei zwei Jahrgängen und 6 Wochenstunden bei drei Jahrgängen beträgt.
+Siehe Anlage 1 Abschnitt Ia mit der Maßgabe, daß das Höchstausmaß der Stundenreduktionen in allen Jahrgängen 4 Wochenstunden bei zwei Jahrgängen und 6 Wochenstunden bei drei Jahrgängen beträgt. Siehe Anlage 1 Abschnitt Ia mit der Maßgabe, daß ab 1. September 1996 durch schulautonome Lehrplanbestimmung in den Stundentafeln die Wochenstundenzahlen in den einzelnen Jahrgängen so herabzusetzen sind, daß die Gesamtwochenstundenzahlen in allen Jahrgängen im Durchschnitt 39 betragen. Die Herabsetzung hat durch schulautonome Lehrplanbestimmung unter Beachtung des allgemeinen Bildungszieles, der gewerblichen Berechtigungen sowie der Erhaltung der Übertrittsmöglichkeiten zu erfolgen. Der Pflichtgegenstand Religion ist von der Herabsetzung ausgenommen, ebenso Pflichtgegenstände, die in dem jeweiligen Jahrgang nur eine Wochenstunde aufweisen. Ein Pflichtgegenstand, dessen Stundenausmaß reduziert wurde, kann mit einem bezüglich Fachgebiet und Methodik verwandten Pflichtgegenstand als zusammengefaßter Pflichtgegenstand geführt werden; aus der neuen Bezeichnung müssen die Bezeichnungen der zusammengefaßten Pflichtgegenstände hervorgehen. Erfolgt die Herabsetzung der Wochenstundenzahlen nicht durch schulautonome Lehrplanbestimmung, hat die Schulbehörde erster Instanz eine solche Regelung zu erlassen.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -38,7 +38,7 @@ Um die im allgemeinen Bildungsziel geforderte sprachliche Ausdrucksfähigkeit zu
 
 Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
 
-Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff'' kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
+Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
 
 Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten; die Lehrstoffgebiete der einzelnen Unterrichtsgegenstände sind nicht unbedingt in der angegebenen Reihenfolge zu erarbeiten. In diesen Zusammenhängen sind Stoffverteilungspläne notwendig.
 
@@ -214,7 +214,7 @@ Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
 
 - - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
 
-- - „Übersetzungsübungen'' aus anderen Sprachebenen in die Verkehrssprache.
+- - „Übersetzungsübungen” aus anderen Sprachebenen in die Verkehrssprache.
 
 Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
 
@@ -390,7 +390,7 @@ Diskussionen über Probleme, zu denen die Schüler selbständig Informationen sa
 
 Die Fähigkeit zur Analyse von Interessenkonflikten und Manipulationsversuchen wird durch Simulation gefördert, wobei die Schüler zu selbständiger Lösung angeregt werden.
 
-Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache der Lehrer der Pflichtgegenstände „Deutsch'' und „Geschichte und Sozialkunde'' wichtig.
+Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache der Lehrer der Pflichtgegenstände „Deutsch” und „Geschichte und Sozialkunde” wichtig.
 
 WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
@@ -446,7 +446,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
 
-In vielen Teilbereichen empfiehlt sich eine Abstimmung mit dem Lehrer des Pflichtgegenstandes „Geschichte und Sozialkunde''.
+In vielen Teilbereichen empfiehlt sich eine Abstimmung mit dem Lehrer des Pflichtgegenstandes „Geschichte und Sozialkunde”.
 
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
 

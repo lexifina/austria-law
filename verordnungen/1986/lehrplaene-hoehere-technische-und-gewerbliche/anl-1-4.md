@@ -1,200 +1,162 @@
-Anlage 1.4.7
+Anlage 1.4.11
 
-----------------
+-------------
 
 LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MASCHINENBAU
 
-Ausbildungszweig Umwelttechnik
+Ausbildungszweig Werkstofftechnologie
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
 Unterrichtsgegenstände)
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Lehr-
+Wochenstunden *) Lehrver-
 
-Wochenstunden ver-
-
-A. Pflichtgegenstände Summe pflich-
+Pflichtgegenstände Summe pflich-
 
 Jahrgang tungs-
 
-gruppe
+I. II. III. IV. V. gruppe
 
-I. II. III. IV. V.
+--------------------------------------------------------------------
 
----------------------------------------------------------------------
+1. Religion ................... 2 2 2 2 2 10 (III)
 
-1. Religion ............ 2 2 2 2 2 10 (III)
+2. Deutsch .................... 3 2 2 2 2 11 (I)
 
-2. Deutsch ............. 3 2 2 2 2 11 (I)
+3. Lebende Fremdsprache
 
-3. Englisch ............ 2 2 2 2 2 10 (I)
+(Englisch) ................. 2 2 2 2 2 10 (I)
 
-4. Geschichte und
-
-Sozialkunde ......... - - - 2 2 4 (III)
+4. Geschichte und Sozialkunde . - - - 2 2 4 (III)
 
 5. Geographie und
 
-Wirtschaftskunde .... 2 2 - - - 4 (III)
+Wirtschaftskunde ........... 2 2 - - - 4 (III)
 
-6. Rechtskunde und
+6. Wirtschaftliche Bildung,
 
-Politische Bildung .. - - - - 2 2 III
+Rechtskunde und
 
-7. Leibesübungen ....... 2 2 2 1 1 8 (IVa)
+Politische Bildung ......... - - - 2 2 4 III
 
-8. Mathematik und
+7. Leibesübungen .............. 2 2 2 1 1 8 (IVa)
 
-angewandte Mathematik 4 3 3 3 - 13 (I)
+8. Mathematik und angewandte
 
-9. Darstellende
+Mathematik ................. 4 3 4 3 - 14 (I)
 
-Geometrie ........... 3 2 - - - 5 (I)
+9. Darstellende Geometrie ..... 3 2 - - - 5 (I)
 
-10. Physik und angewandte
+10. Physik und angewandte Physik 2 2 2 - - 6 (II)
 
-Physik .............. 2 2 2 - - 6 (II)
+11. Chemie, angewandte Chemie
 
-11. Chemie, angewandte
+und Umwelttechnik .......... 2 2 - - - 4 II
 
-Chemie und
-
-Umwelttechnik ....... 2 2 2 2 - 8 II
-
-12. Biologie und Ökologie - - 2 - - 2 III
-
-13. Elektronische
+12. Elektronische
 
 Datenverarbeitung und
 
-angewandte
+angewandte elektronische
 
-elektronische
+Datenverarbeitung .......... - 2 2 - - 4 I
 
-Datenverarbeitung ... - 2 2 - - 4 I
+13. Mechanik *2) ............... 3 3 2 2 2 12 (I)
 
-14. Mechanik ............ 3 3 2 2 2 12 (I)
+14. Fertigungstechnik .......... 3 2 3 2 4 14 I
 
-15. Fertigungstechnik *1) 3 2 2 - - 7 I
+15. Maschinenelemente .......... - 3 5 - - 8 I
 
-16. Maschinenelemente ... - 3 3 - - 6 I
+16. Elektrotechnik und
 
-17. Elektrotechnik und
+Elektronik ................. - - 2 2 2 6 I
 
-Elektronik .......... - - 2 2 - 4 I
+17. Meß-, Steuerungs- und
 
-18. Meß-, Steuerungs- und
+Regelungstechnik ........... - - - 2 2 4 I
 
-Regelungstechnik .... - - - 4 - 4 I
+18. Maschinen und Anlagen ...... - - - 3 3 6 I
 
-19. Wirtschaftliche
+19. Schweisstechnologie ........ - - - - 4 4 I
 
-Bildung und
+20. Korrosionsschutz und
 
-Betriebstechnik ..... - - - 2 3 5 II
+Oberflächentechnik ......... - - - 2 - 2 I
 
-20. Kommunikation ....... - - - - 2 2 III
+21. Werkstoffprüfung ........... - - - 2 2 4 I
 
-21. Umweltrecht und
+22. Qualitätssicherung ......... - - - 2 1 3 I
 
-Arbeitnehmerschutz .. - - - - 2 2 III
+23. Konstruktionsübungen ....... 3 2 3 3 3 14 I
 
-22. Anlagenbau und
+24. Laboratorium ............... - - - 4 4 8 I
 
-Haustechnik ......... - - - 2 2 4 I
+25. Werkstättenlaboratorium .... - - - 2 2 4 (III)
 
-23. Verfahrenstechnik *2) - - - 2 2 4 I
+26. Werkstätte ................. 9 9 9 - - 27 (Va)
 
-24. Energietechnik und
+--------------------------------------------------------------------
 
-Energieplanung ...... - - - 2 3 5 I
+Gesamtwochenstundenzahl 38- 38- 38- 38- 38-
 
-25. Umwelttechnik ....... - - - 3 3 6 I
+40 40 40 40 40 195
 
-26. Konstruktionsübungen 3 2 3 3 4 15 I
+27. Pflichtpraktikum ........... mindestens je vier Wochen vor
 
-27. Laboratorium ........ - - - 4 6 10 I
+Eintritt in den III. und
 
-28. Werkstätte .......... 9 9 9 - - 27 (Va)
+V. Jahrgang.
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Gesamtwochenstundenzahl . 40 40 40 40 40 200
+Wochenstunden *) Lehrver-
 
-29. Pflichtpraktikum .... zweimal mindestens je vier Wochen vor
-
-Eintritt in den V. Jahrgang.
-
----------------------------------------------------------------------
-
-Lehr-
-
-Wochenstunden ver-
-
-B. Freigegenstände pflich-
+Freigegenstände pflich-
 
 Jahrgang tungs-
 
-gruppe
+I. II. III. IV. V. gruppe
 
-I. II. III. IV. V.
+--------------------------------------------------------------------
 
----------------------------------------------------------------------
+Stenotypie ..................... 2 2 - - - (V)
 
-Zweite lebende
+Zweite lebende Fremdsprache
 
-Fremdsprache *3) .... - - 3 3 3 (I)
+(....) *3) ..................... - - 3 3 3 (I)
 
-Labor für
+Labor für Betriebswirtschaft ... - - - 3 3 II
 
-Betriebswirtschaft .. - - - 3 3 II
+--------------------------------------------------------------------
 
----------------------------------------------------------------------
+Unverbindliche Übungen
 
-Lehr-
+--------------------------------------------------------------------
 
-Wochenstunden ver-
-
-C. Unverbindliche Übungen pflich-
-
-Jahrgang tungs-
-
-gruppe
-
-I. II. III. IV. V.
+Leibesübungen ......... (bis zu) 2 2 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
-Leibesübungen ....... 2 2 2 2 2 (IVa)
+Förderunterricht
 
 ---------------------------------------------------------------------
 
-Lehr-
+Deutsch ........................ *4) *4) *4) *4) *4) (I)
 
-Wochenstunden ver-
+Lebende Fremdsprache (Englisch) *4) *4) *4) *4) *4) (I)
 
-D. Förderunterricht pflich-
+Mathematik und angewandte
 
-Jahrgang tungs-
+Mathematik ..................... *4) *4) *4) *4) *4) (I)
 
-gruppe
+Fachtheoretische
 
-I. II. III. IV. V.
-
----------------------------------------------------------------------
-
-Deutsch ............. *4) *4) *4) *4) *4) (I)
-
-Englisch ............ *4) *4) *4) *4) *4) (I)
-
-Mathematik und
-
-angewandte Mathematik *4) *4) *4) *4) - I
+Pflichtgegenstände ............. *4) *4) *4) *4) *4) *5)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -208,21 +170,23 @@ IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
 
-V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN,
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 
-DIDAKTISCHE GRUNDSÄTZE
+GRUNDSÄTZE
 
-A. Pflichtgegenstände
+A. PFLICHTGEGENSTÄNDE
 
 2. DEUTSCH
 
 Siehe Anlage 1.
 
-3. ENGLISCH
+- 3. LEBENDE FREMDSPRACHE
 
-Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)'' in Anlage 1.
+(Englisch)
+
+Siehe Anlage 1.
 
 - 4. GESCHICHTE UND SOZIALKUNDE
 
@@ -232,9 +196,65 @@ Siehe Anlage 1.
 
 Siehe Anlage 1.
 
-- 6. RECHTSKUNDE UND POLITISCHE BILDUNG
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
-Siehe den Pflichtgegenstand „Rechtskunde und Staatsbürgerkunde'' in Anlage 1.4.1.
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll volkswirtschaftliche, ökologische und betriebliche Problemstellungen sowohl vom Standpunkt des Produzenten als auch des Konsumenten unter Beachtung der Wechselbeziehungen zwischen technischen und wirtschaftlichen Überlegungen beurteilen können.
+
+Der Schüler soll elementare kaufmännische Aufgaben durchführen können.
+
+Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen. Er soll die für das Verständnis des politischen und sozialen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen und die demokratischen Prinzipien moderner Rechtsstaaten bejahen.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Politische Bildung:
+
+Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Verfassungen bedeutender Staaten; internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Europäische Integration, zwischenstaatliche Organisationen.
+
+Volkswirtschaft
+
+Volkswirtschaftliche und weltwirtschaftliche Produktionsfaktoren,
+
+ökologische Aspekte. Wirtschaftssysteme, Konjunkturzyklen,
+
+Unternehmensformen, Außenhandel.
+
+Betriebswirtschaft:
+
+Finanzwirtschaft des Unternehmens, Zahlungsmittel und Zahlungsverkehr.
+
+Betriebliches Rechnungswesen:
+
+Prinzip der doppelten Buchhaltung. Kostenrechnung (Betriebsabrechnung mit Voll- und Teilkosten), Vor- und Nachkalkulation, Deckungsbeitragsrechnung. Betriebliche Kennzahlen.
+
+V. Jahrgang:
+
+Betriebliches Rechnungswesen
+
+Wirtschaftlichkeitsrechnungen, Investitionsrechnung und Risikoanalysen.
+
+Unternehmerrecht:
+
+Privatrecht, Handelsrecht (Kaufmann, Handelsregister, Dienstleistungen, Handelsgeschäfte, Handelskauf). Gewerberecht (Antritt und Ausübung eines Gewerbes). Schutz geistigen Eigentums. Internationale Aspekte.
+
+Arbeitnehmerrecht:
+
+Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner, Auflösung von Arbeitsverhältnissen, Angestelltengesetz), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz; Sozialversicherung). Internationale Aspekte.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum wirtschaftlichen Denken als Konsument und Produzent und zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht.
+
+Die integrative Bildungs- und Lehraufgabe erfordert die Darstellung wirtschaftlicher Vorgänge in ihrem ökologischen Umfeld sowie die Betonung volkswirtschaftlicher Faktoren in der Betriebswirtschaft. Im Teilbereich Rechtskunde und Politische Bildung sind die Diverenzen zwischen Theorie und politischer Wirklichkeit herauszuarbeiten.
+
+In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde”, aber auch technischen Pflichtgegenständen zurückgegriffen werden können.
+
+Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische und wirtschaftliche Bildung vor allem durch Erleben erworben wird, kommt zweckmäßigen Fallbeispielen, Besichtigungen von Betrieben und Institutionen, Diskussionen, Vorträgen auch schulfremder Personen und Rollenspielen zur Vertiefung der theoretischen Kenntnisse große Bedeutung zu.
+
+In den Bereichen, in denen eine EDV-mäßige Bearbeitung sinnvoll und möglich ist, sollen Aufgaben unter Zuhilfenahme von EDV-Anlagen gelöst werden.
 
 7. LEIBESÜBUNGEN
 
@@ -244,9 +264,7 @@ Siehe Anlage 1.
 
 Siehe Anlage 1.4.1.
 
-Im III. Jahrgang entfallen die Themenbereiche „Potenzreihen'', „Taylorreihen''.
-
-- 9. DARSTELLENDE GEOMETRIE
+9. DARSTELLENDE GEOMETRIE
 
 Siehe Anlage 1.4.1.
 
@@ -254,181 +272,91 @@ Siehe Anlage 1.4.1.
 
 Siehe Anlage 1.4.1.
 
-Im II. Jahrgang werden die Themenbereiche „Wechselstromkreis'' und „Energieversorgung'' des Stoffgebietes „Elektrizität und Magnetismus'' ersetzt durch den Themenbereich „ Gleichstromtechnik (Ohmsches Gesetz, Kirchhoffsche Gesetze, Schaltung von Widerständen und Spannungsquellen. Elektrische Arbeit und Leistung)''.
-
 - 11. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
 
-Bildungs- und Lehraufgabe:
+Siehe Anlage 1.4.1.
+
+- 12. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
+
+DATENVERARBEITUNG
 
 Siehe Anlage 1.4.1.
 
-Lehrstoff:
-
-I. und II. Jahrgang:
-
-Siehe Anlage 1.4.1.
-
-III. Jahrgang:
-
-Biochemie:
-
-Chemie zur Ernährung (Kohlehydrate, Fette, Proteine), Vitamine, Hormone, Enzyme und Enzymkinetik, Energie- und Stoffwechsel, Fließgleichgewichte; Photosynthese. Nukleinsäuren; Genetik und der genetische Code, Transkription, Translation; Reproduktion. Biotechnologie; Gentechnik. Chemisches System des Organismus, Zellfunktionen, Wirkung toxischer Stoffe, Bioakkumulation; Immunsystem.
-
-IV. Jahrgang:
-
-Umweltchemie:
-
-Umweltrelevante Meßgrößen und Meßmethoden. Stoffkreisläufe und Energiefluß (im Sinne des Recyclings). Emission, Transmission, Imission.
-
-Öko-Teilsystem Luft:
-
-Erdatmosphäre; Weltklima und anthropogene Beeinflussung; Chemie der Troposphäre; Chemie der Stratosphäre; Methoden zur Minderung von
-
-Luftschadstoffen.
-
-Öko-Teilsystem Wasser:
-
-Wasserkreislauf und -vorkommen; Trinkwasser; anthropogene Gewässerbelastung; Abwasser und Abwasser-Reinigung.
-
-Öko-Teilsystem Boden:
-
-Chemie in der Landwirtschaft (Düngemittel, Biozide; Schwermetalle); Müll und Abfälle als Umweltproblem; chemische und biochemische Prozesse bei der Müllaufbereitung.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Es empfiehlt sich, den Unterricht in enger Verbindung mit den Pflichtgegenständen „Biologie und Ökologie'' und „Umwelttechnik'' durchzuführen. Als besonders nützlich erweist es sich, den Unterricht durch Versuche, Exkursionen und den Einsatz audiovisueller Medien zu veranschaulichen und wesentliche Fachausdrücke auch in englischer Sprache zu lehren.
-
-- 12. BIOLOGIE UND ÖKOLOGIE
+13. MECHANIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll mikro- und makrobiologische Grundkenntnisse besitzen. Er soll die notwendige naturwissenschaftliche Methodik zur Beobachtung und Untersuchung von Organismen kennen und den Evolutionsprozeß verstehen. Der Schüler soll das Zusammenwirken der Organismen in der Ökosphäre erfassen und die Grundlagen der Biotechnologie verstehen. Er soll für die Möglichkeiten und Gefahren der Gentechnik und anderer Entwicklungen sensibilisiert werden.
+Der Schüler soll die theoretischen Grundlagen für technische Berechnungen und Konstruktionen in allen Teilgebieten des Ausbildungszweiges beherrschen. Er soll logische Zusammenhänge erkennen und auf Probleme des Ausbildungszweiges anwenden können.
 
 Lehrstoff:
 
-III. Jahrgang:
+I. Jahrgang:
 
-Biologische Grundlagen:
+Statik:
 
-Zelle (Struktur, Funktionen), Stoffwechsel.
+Masse, Kraft, Gravitation, statisches Moment, Kräftepaar. Ebene Kräftesysteme (zentrales ebenes Kräftesystem, allgemeines ebenes Kräftesystem, resultierende Kraft und resultierendes Moment). Zerlegung von Kräften in Komponenten, Gleichgewicht. Anwendung auf Balken und Stäbe. Schwerpunkt von Linien, Flächen und Körpern. Reibung (Haft- und Gleitreibung, Rollwiderstand, Seilreibung).
 
-Ökologie:
+Festigkeit von Werkstoffen:
 
-Systematik. Anpassung der Organismen an die Umwelt. Ökosysteme
-
-(Gleichgewichte, Wechselwirkungen, anthropogene Eingriffe;
-
-Naturlandschaft; Kulturlandschaft).
-
-Nutzpflanzen:
-
-Pflanzliche Speicherstoffe, Pflanzen und pflanzliche Produkte als
-
-Rohstoffe.
-
-Mikroorganismen:
-
-Bakterien, Viren, Pilze; Stoffwechselleistung, Anpassung an
-
-Umweltbedingungen.
-
-Genetik:
-
-Selektion, Mutation, DNA, RNA, Mechanismen der Evolution;
-
-Gentechnik.
-
-Biotechnologie:
-
-Verfahren und Einsatzgebiete.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Bereitstellung der für den Ausbildungszweig erforderlichen Kenntnisse. Besondere Beachtung kommt der Schulung von vernetzten Denkstrukturen sowie dem Erkennen von regulativen und irreversiblen Prozessen in Ökosystemen zu. Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände Chemie angewandte Chemie und Umwelttechnik'' sowie „Umwelttechnik'' erforderlich. Wesentliche Fachausdrücke werden zweckmäßigerweise auch in englischer Sprache gelehrt.
-
-- 13. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE
-
-ELEKTRONISCHE DATENVERARBEITUNG
-
-Bildungs- und Lehraufgabe:
-
-Siehe Anlage 1.4.1.
-
-Lehrstoff:
+Elastischer fester Körper. Beanspruchungsarten, Spannungsarten, Belastungsfälle und Festigkeitsarten. Einfache Spannungsberechnungen.
 
 II. Jahrgang:
 
-EDV-Anlagen:
+Statik:
 
-Technische Grundlagen, Einzelarbeitsplatzbetriebssysteme (Aufbau, Funktion, Organisation).
+Momenten- und Querkraftverteilung an Balken. Gelenkträger;
 
-Programmentwicklung:
+Fachwerke.
 
-Systematik der Problemlösung, Strukturelemente. Programmentwicklung am Gerät. Full-Screen-Editor. Kontrollstrukturen und Datentypen von einfachen Programmen, Unterprogrammtechniken mit und ohne Parameterübergabe. Anwendungen aus dem Fachgebiet.
+Festigkeit von Werkstoffen:
 
-III. Jahrgang:
+Spannungszustände, Werkstoffestigkeit und zulässige Beanspruchung;
 
-EDV-Anlagen:
+zusammengesetzte Beanspruchung, Vergleichsspannungen.
 
-Hardwarestrukturen, Multiuser- und Multitasking-Systeme, praktische Aufgabenstellungen mit EDV-Betriebssystemen. Vernetzungen. Gebrauch von Benützerhandbüchern.
+Kinematik:
 
-Programmentwicklung:
-
-Anwendungen aus dem Fachgebiet. Programmoptimierung.
-
-Ergebnissicherung (Fehlersuche, begleitende Kontrolle, Dokumentation). Objektorientiertes Programmieren.
-
-Arbeiten mit Softwarewerkzeugen:
-
-Textverarbeitung, Tabellenkalkulation, Datenbanken,
-
-Planungsinstrumente; Dienstprogramme, Anwendungen im Fachbereich.
-
-Programmierhilfen.
-
-Auswirkungen der elektronischen Datenverarbeitung:
-
-Betriebswirtschaft, Volkswirtschaft, Sozialpolitik, Datenschutz.
-
-Didaktische Grundsätze:
-
-Siehe Anlage 1.4.1.
-
-14. MECHANIK
-
-Bildungs- und Lehraufgabe:
-
-Siehe Anlage 1.4.1.
-
-Lehrstoff:
-
-I. und II. Jahrgang:
-
-Siehe Anlage 1.4.1.
+Bewegungsarten, Bewegungsgrößen, Bewegungsabläufe. Kinematik des starren Körpers; Bewegungsgesetze von Newton. Arbeit, Energie, Impuls, Leistung, Wirkungsgrad.
 
 III. Jahrgang:
 
 Festigkeit von Werkstoffen:
 
-Spannungszustände, Festigkeitshypothesen, Zusammengesetzte Beanspruchung, Dauerfestigkeit, Körper gleicher Spannung. Wärmespannungen. Knickung.
+Berechnung der Formänderungen bei Zug-, Druck-, Torsions- und Biegebeanspruchung; Knickung.
 
 Dynamik:
 
-Dynamisches Grundgesetz und Impulssatz. Dynamik des starren Körpers (Schwerpunktsatz, Drallsatz, Energiesatz). Relativbewegung. Elastische und inelastische Stoßprozesse. Rotation um freie Achsen.
+Dynamik des starren Körpers; Relativbewegung. Erhaltungssätze (Energie- und Impulserhaltung); Arbeitssatz; elastische und inelastische Stoßprozesse. Größen der drehenden Bewegung; Drallsatz;
+
+Rotation um freie Achsen.
+
+Hydromechanik:
+
+Begriffe; Eigenschaften der Flüssigkeiten. Hydrostatik;
+
+Oberflächen- und Druckkräfte gegen ebene und gekrümmte Wände. Kontinuitäts- und Bernoulligleichung. Stationäre reibungsfreie und reibungsbehaftete Rohrströmung.
 
 IV. Jahrgang:
 
-Thermodynamik:
+Grundbegriffe der Thermodynamik:
 
-Thermodynamisches System. Zustandsgrößen. Prozeßgrößen (Arbeit, Wärme). Anwendungen des ersten Hauptsatzes der Thermodynamik. Zustandsänderungen bei idealem und realem Gas. Zweiter Hauptsatz der Thermodynamik (reversible und irreversible Prozesse. Entropie. Kreisprozesse).
+Thermodynamisches System. Zustandsgrößen. Prozeßgrößen (Arbeit, Wärme). Anwendungen des ersten Hauptsatzes der Thermodynamik.
+
+Ideale Gase:
+
+Zustandsgleichung. Zustandsänderungen. Gaskinetik.
+
+Anwendungen des zweiten Hauptsatzes der Thermodynamik:
+
+Reversible und irreversible Prozesse. Entropie. Formulierungen des zweiten Hauptsatzes. Kreisprozesse mit idealen Gasen.
+
+Reale Gase und Dämpfe:
+
+Zustandsgleichungen, Zustandsänderungen, Zustandsdiagramme. Kreisprozesse mit realen Gasen und Dämpfen. Gemische realer Gase und feuchte Luft (Kenngrößen, Zustandsänderungen);
 
 Wärmeübertragung:
 
 Leitung, Konvektion, Strahlung; Wärmedurchgang.
-
-Strömende Bewegung von Gasen und Dämpfen:
-
-Grundgleichung, Gasströmung mit und ohne Verdichtungsstoß.
 
 V. Jahrgang:
 
@@ -438,510 +366,584 @@ Statisch unbestimmte Kräftesysteme.
 
 Dynamik:
 
-Maschinendynamik, Schwingungslehre, freie und erzwungene Schwingung, kritische Drehzahl; Schwingungsisolierung.
+Mechanische Schwingungen; freie und erzwungene Schwingungen mit und
+
+ohne Dämpfung.
 
 Verfahren der Mechanik:
 
-Aktuelle numerische Berechnungen (Finite Elemente. Differenzenmethoden).
+Aktuelle numerische Berechnungen (Finite Elemente. Differenzenmethoden)
 
-Themenübergreifende Projektaufgaben:
+Themenübergreifende Projekte:
 
 Praxisrelevante komplexe Aufgaben aus allen Teilgebieten der Mechanik.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis des Ausbildungszweiges. Zur rechtzeitigen Bereitstellung von Vorkenntnissen ist die Absprache mit den Lehrern der Pflichtgegenstände „Mathematik und angewandte Mathematik'', „Physik und angewandte Physik'' und „Elektronische Datenverarbeitung und angewandte Elektronische Datenverarbeitung'' erforderlich.
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis im Ausbildungszweig, im Themenbereich „Themenübergreifende Projekte” die Vielseitigkeit. Die Praxisnähe wird durch Lösung spezifischer Beispiele sowie durch Einsatz moderner technischer Hilfsmittel einschließlich elektronischer Datenverarbeitung erhöht.
 
-In jedem Jahrgang drei Schularbeiten.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen ist die Absprache mit den Lehrern der Pflichtgegenstände „Mathematik und angewandte Mathematik”, „Physik und angewandte Physik” und „Elektronische Datenverarbeitung und angewandte Elektronische Datenverarbeitung” erforderlich.
 
-15. FERTIGUNGSTECHNIK
+Das durchschnittliche Ausmaß der Übungen im I. Jahrgang beträgt eine Wochenstunde.
 
-Bildungs- und Lehraufgabe:
+Im I. und II. Jahrgang je vier Schularbeiten, im III., IV. und V. Jahrgang je drei Schularbeiten.
 
-Der Schüler soll die in der Praxis des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren und Maschinen des Fachgebietes kennen.
-
-Lehrstoff:
-
-I. und II. Jahrgang:
-
-Siehe Anlage 1.4.1.
-
-III. Jahrgang:
-
-Werkzeugmaschinen und Vorrichtungsbau:
-
-Anforderungen, Bauarten, Antriebe.
-
-Fertigung:
-
-Sonderbearbeitungsverfahren wie Laser- und Elektronenstrahlen,
-
-Flüssigkeitsstrahlen, Elektroerosion, Ultraschall.
-
-Werkstoffkreislauf:
-
-Energetische und umweltrelevante Betrachtung der Gewinnung, des Einsatzes, der Verarbeitung und des Recyclings.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Ausbildungszweiges. Daher wird zB im Themenbereich „Werkstoffe'' die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten. Der technischen Entwicklung entsprechend kommt im Themenbereich „Nichtmetallische Werkstoffe'' der Kunststoffverarbeitung besondere Bedeutung zu. Werkzeugmaschinen und Fertigungsverfahren sind überblicksweise abzuhandeln. Der Unterricht baut unter Beachtung des aktuellen Standes der Technik auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik'' sowie „Chemie, angewandte Chemie und Umwelttechnik'' auf.
-
-16. MASCHINENELEMENTE
+14. FERTIGUNGSTECHNIK
 
 Bildungs- und Lehraufgabe:
 
-Siehe Anlage 1.4.1.
+Der Schüler soll die in der Praxis des Ausbildungszweiges verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren und Maschinen des Ausbildungszweiges kennen. Er soll für eine gegebene Aufgabe zwischen technischen und wirtschaftlichen sowie ökologischen Kriterien der Fertigung entscheiden und zweckmäßige Werkstoffe auswählen können.
 
 Lehrstoff:
 
-II. Jahrgang:
-
-Siehe Anlage 1.4.1.
-
-III. Jahrgang:
-
-Elemente der drehenden Bewegung:
-
-Achsen, Wellen; Lager (Gleitlager, Wälzlager); Kupplungen;
-
-Mitnehmerverbindungen.
-
-Federelemente:
-
-Biegefeder, Torsionsfeder, Gasfeder; Silentelemente.
-
-Zahnräder und Zahnradgetriebe:
-
-Ebene Verzahnungen. Stirnräder, Kegelräder, Schnecke und Schneckenrad. Schraubenräder. Getriebemotoren.
-
-Antriebstechnik:
-
-Zugmitteltriebe, Verhalten von Antriebsmaschinen.
-
-Konstruktionsregeln:
-
-Schweiß-, Guß-, Schmiedekonstruktionen
-
-Didaktische Grundsätze:
-
-Siehe Anlage 1.4.1.
-
-- 17. ELEKTROTECHNIK UND ELEKTRONIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Begriffe und Gesetze der Elektrotechnik und der industriellen Elektronik sowie die Wirkungsweise und das Betriebsverhalten von elektrischen Geräten kennen und einfache Aufgaben selbständig lösen können. Er soll die einschlägigen Vorschriften, Normen und technologischen Konzepte zum Betrieb von elektrischen Anlagen im Sinne der Sicherheit, Wirtschaftlichkeit und Umweltverträglichkeit kennen und anwenden können.
-
-Lehrstoff:
-
-III. Jahrgang:
+I. Jahrgang:
 
 Begriffe:
 
-Größen und Einheiten, Feldbegriff, Stromarten, Meßgeräte.
+Bearbeitungsverfahren, Maschinen und Geräte.
 
-Gleichstromtechnik:
+Werkstoffe:
 
-Stromleitung in Metallen (Begriffe, Gesetze). Schaltungen von
+Einteilung (Eisenwerkstoffe, Nichteisenmetalle und ihre Legierungen, nichtmetallische Werkstoffe, Pulvermetallurgie, Kunststoffe). Normgemäße Bezeichnung, Aufbau und Herstellung, Eigenschaften und Verwendung.
 
-Widerständen und Spannungsquellen.
+II. Jahrgang:
 
-Bauelemente der Elektronik:
+Werkstoffe:
 
-Passive und aktive Bauelemente (Aufbau, Wirkungsweise, Kennlinien, Anwendungen). Stromrichter.
+Legierungen; Zustandsdiagramme. Wärmebehandlung, Oberflächenschutz.
 
-Elektroinstallationen:
+Werkstoffprüfung und Prüfverfahren.
 
-Leitungen, Installationsmaterial, Schutzmaßnahmen.
+Spanlose Fertigung:
 
-IV. Jahrgang:
+Gießen, Schmieden, Walzen, Ziehen, Biegen, Richten, Schweißen,
 
-Wechselstrom- und Drehstromtechnik:
+Löten, Kleben. Beschichtungstechnik.
 
-Kennwerte (Spitzenwert, Effektivwert, Mittelwerte, Phasenverschiebung). Gesetze. Schaltungen.
+III. Jahrgang:
 
-Elektrische Maschinen und Transformatoren:
+Eisen-, Guß- und Knetwerkstoffe:
 
-Aufbau, Wirkungsweise, Betriebsverhalten.
+Schmelzöfen. Form- und Kernstoffe. Modellherstellung. Schwindmaß. Gußverfahren. Speisertechnik. Stahl- und Gußarten (Eigenschaften, Zustandsschaubilder, Einfluß der Legierungselemente, Normung). Wärmebehandlung. Spezielle Eigenschaften bei der Verarbeitung. Konstruktion mit Gußwerkstoffen (Gußgerechtes Auslegen der Bauteile. Gußfehler. Wirtschaftlichkeitsüberlegungen. Normen und Vorschriften).
 
-Elektromotorische Antriebe:
+Spanlose Fertigung:
 
-Leistungsermittlung, Betriebsverhalten, Auswahlkriterien.
+Schneiden, Stanzen, Tiefziehen, Fließ- und Strangpressen.
 
-Mikrocomputertechnik:
+Rohrherstellung.
 
-Mikroprozessoren, Speicher, Bussysteme, Schnittstellen.
+Spanende Fertigung:
 
-Didaktische Grundsätze:
+Fertigungsverfahren, Fertigungswerkzeuge, Schneidengeometrie,
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Ausbildungszweiges. Es ist zweckmäßig, die Beispiele in Absprache mit den Lehrern der Pflichtgegenstände „Anlagenbau und Haustechnik'' und „Laboratorium'' auszuwählen.
-
-- 18. MESS-, STEUERUNGS- UND REGELUNGSTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll grundlegende Übersicht über die Gebiete Meß-, Regelungs- und Steuerungstechnik mit besonderem Schwerpunkt auf umweltrelevante Meßverfahren und Prozeßleittechnik erhalten. Er soll Meßverfahren und Auswertungen durchführen können.
-
-Lehrstoff:
+Schneidwerkstoffe. Elemente der CNC-Verfahren.
 
 IV. Jahrgang:
 
-Meßtechnik:
+Technologie der Bauwerkstoffe:
 
-Grundlagen und Begriffe der Meßtechnik, Meßfehler, statistische Auswertung und Darstellung von Meßergebnissen. Computergestützte Meßwerterfassung und Auswertung.
+Beton und Stahlbeton; keramische Werkstoffe; bituminöse Werkstoffe;
 
-Sensorik:
+Holz; Dämmstoffe und Sperrstoffe.
 
-Grundlagen und Begriffe der Sensorik; Meßgrößen der Prozeßtechnik,
+Technologie der Kunststoffe:
 
-umweltrelevante Meßgrößen; elektronische Sensoren. Signalumwandlung,
+Einteilung, Herstellungsverfahren, Eigenschaften, Normung,
 
-Verstärkung, Digitalisierung.
+Anwendungsgebiete.
 
-Steuerungs- und Regelungstechnik:
+Werkzeugmaschinen:
 
-Grundbegriffe; Regelkreise (Elemente, Wirkungsweise, Stabilitätsverhalten, Einstellung, Optimierung); Industrieregler; Reglerbauarten (mehrstufige Regelkreise, DDC-Regler); programmierbare Steuerungen.
+Bohr-, Dreh-, Fräs- und Schleifmaschinen; CNC-Maschinen.
 
-Prozeßleittechnik:
+V. Jahrgang:
 
-Simulation regeltechnischer Anwendungen. Leittechnik strömender Medien; rechnerische Prozeßauslegung; Hard- und Softwarekomponenten der Leittechnik. Anwendungen in der Ver- und Entsorgungstechnik.
+Metallurgie der Nichteisenmetalle:
+
+Herstellungsverfahren. Zustandsschaubilder. Umwandlungsverhalten. Wärmebehandlungsverfahren. Eigenschaften und Einsatzbereiche der Leichtmetalle und Buntmetalle. Schweißbarkeit.
+
+Sintermetalle:
+
+Grundlagen. Herstellungsverfahren. Einsatzbereiche.
+
+Konstruktion mit Nichteisenmetallen und Sinterwerkstoffen:
+
+Werkstoffgerechtes Konstruieren. Wirtschaftlichkeitsüberlegungen. Normen und Vorschriften.
+
+Spanende Fertigung:
+
+Feinstbearbeitung.
+
+Sonderbearbeitungsverfahren, Sondermaschinen:
+
+Anwendung von Laserstrahlen, Elektronenstrahlen, Flüssigkeitsstrahlen, Ultraschall, Erosion; Feinschmieden, Ätzverfahren. Bearbeitungszentren, Fertigungsstraßen.
 
 Didaktische Grundsätze:
 
-Haupkriterium (Anm.: richtig: Hauptkriterium) für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Ausbildungszweiges. Zweckmäßigerweise wird von den in den Pflichtgegenständen „Elektrotechnik und Elektronik'' erworbenen Kenntnissen ausgegangen. Zwecks rechtzeitiger Bereitstellung von Kenntnissen empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Laboratorium'' und „Anlagenbau und Haustechnik''.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der Fachrichtung. Daher wird zB im Themenbereich „Werkstoffe” die Gewinnung der Werkstoffe gegenüber deren Eigenschaften, Weiterbehandlung und Verwendung zurücktreten. Der technischen Entwicklung entsprechend, kommt den Themenbereichen „Nichteisenmetalle” und „Nichtmetallische Werkstoffe” besondere Bedeutung zu.
 
-- 19. WIRTSCHAFTLICHE BILDUNG UND BETRIEBSTECHNIK
+Als besonders nützlich erweist sich im Zusammenwirken mit den Lehrern der Pflichtgegenstände „Konstruktionsübungen”, „Laboratorium” und „Werkstättenlaboratorium” die ausführliche Behandlung der werkstoffgerechten Konstruktion unter Einbeziehung des Korrosionsschutzes und von Problematiken der flexiblen Automatisierung.
+
+Der Unterricht baut unter Beachtung des aktuellen Standes der Technik auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik” sowie „Chemie, angewandte Chemie und Umwelttechnik” auf.
+
+15. MASCHINENELEMENTE
 
 Siehe Anlage 1.4.1.
 
-20. KOMMUNIKATION
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll zeitgemäße Methoden und Mittel der Kommunikation anwenden können. Er soll imstande sein, gezielt Informationen zu beschaffen, aufzubereiten und zu präsentieren.
-
-Lehrstoff:
-
-V. Jahrgang:
-
-Kommunikation:
-
-Grundlagen und Einsatzmöglichkeiten herkömmlicher und moderner
-
-Kommunikationsmittel.
-
-Informationsbeschaffung:
-
-Konventionelle und elektronische Informationsquellen und deren
-
-Nutzung. Methoden zur systematischen Ideenfindung.
-
-Informationsverarbeitung:
-
-Zweckmäßige Aufbereitung und Darstellung von Informationen. Normen
-
-und Standards.
-
-Präsentationstechnik:
-
-Körpersprache, rhetorisches Instrumentarium, audiovisuelle Hilfsmittel. Vortrags- und Konferenztechnik, Diskussionen, Konfliktlösung.
-
-Didaktische Grundsätze:
-
-Es empfiehlt sich, die Themenbereiche anhand praxisnaher Beispiele in Form von Fallstudien, Referaten oder anderen Ausarbeitungen zu erarbeiten. Zur Veranschaulichung ist der Einsatz moderner Kommunikationswerkzeuge wie Videos, Overheads, Standardsoftware usw. zweckmäßig. Der Lernprozeß wird zweckmäßigerweise durch Selbstkontrolle (zB Videoaufnahmen) und Gruppenarbeit unterstützt.
-
-- 21. UMWELTRECHT UND ARBEITNEHMERSCHUTZ
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Auswirkungen von Emissionen auf die Umwelt erkennen und Gegenmaßnahmen setzen können. Er soll die Grundlagen des Arbeitnehmerschutzes und des Zivilschutzes kennen.
-
-Lehrstoff:
-
-V. Jahrgang:
-
-Umweltrecht:
-
-Wasserrecht, Naturschutzrecht, Forstrecht, Gewerberecht, Bauordnungen. Berufung bzw. Vorstellung, Berufungsinstanzen.
-
-Umwelt- und Zivilschutz:
-
-Schadstoffemissionen (Auswirkung auf Pflanzen, Wasser, Boden, Luft, Mensch und Tier). Immissionsbewertung, Umweltbeobachtung, Umweltmessungen, Immissionskataster, Schutzmaßnahmen. Umweltunfälle (Bewertung, Sanierung, Rettungsmaßnahmen). Vorbeugung gegen Umweltunfälle (Sicherheitsanforderungen, Planungsüberlegung, Kontrollmechanismen). Zivilschutz.
-
-Arbeitnehmerschutz:
-
-Rechtliche Grundlagen, Sicherheitstechnik, Strahlenschutz, vorbeugender Brandschutz, Explosionsschutz; genehmigungspflichtige Betriebsanlagen; Verhütung von Berufskrankheiten, Bioakkumulation, Umgang mit gefährlichen Gütern.
-
-Behördenverfahren:
-
-Behördenaufbau, Zuständigkeiten, Natur- und Umweltschutzgesetzgebung. Einreichung von Projekten, Umweltverträglichkeitsprüfung.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf die Praxis des Fachgebietes. Zur Veranschaulichung des Unterrichtes sind Fallbeispiele und entsprechende technische Hilfsmittel zweckmäßig.
-
-- 22. ANLAGENBAU UND HAUSTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die maschinenbaulichen Komponenten des industriellen Anlagenbaues und der Haus- und Versorgungstechnik kennen und einfache Aufgaben lösen können.
-
-Lehrstoff:
-
-IV. Jahrgang:
-
-Rohrleitungsbau:
-
-Rohre, Rohrverbindungen, Armaturen.
-
-Apparatebau:
-
-Wärmetauscher, Behälter.
-
-Maschinen:
-
-Pumpen, Verdichter, Stetigförderer.
-
-V. Jahrgang:
-
-Heizungstechnik:
-
-Wärmebedarfsberechnung und Energiebilanzen, konventionelle und alternative Heizungssysteme, Entwurf und Berechnung.
-
-Lüftungs-, Klima- und Kältetechnik:
-
-Hygienische Grundlagen, Lüftungsregeln, Kühllastberechnung, Systeme und Komponenten der Lüftungs- und Klimaanlagen, Wärmerückgewinnung, Optimierung von haustechnischen Anlagen und Bauwerk als Gesamtsystem.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die praxisnahe Anwendbarkeit im Fachgebiet. Der Lehrstoff wird zweckmäßigerweise mit Hilfe von Beispielen dargestellt mit besonderer Berücksichtigung umweltrelevanter Zusammenhänge. Zur rechtzeitigen Bereitstellung von Vorkenntnissen empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Umwelttechnik'', „Verfahrenstechnik'' und „Meß-, Steuerungs- und Regelungstechnik''.
-
-- 23. VERFAHRENSTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Grundlagen der Verfahrenstechnik kennen. Er soll Apparate und Maschinen zur mechanischen, thermischen und chemischen Stoffumwandlung in ihrer Funktion verstehen und berechnen können. Der Schüler soll Einrichtungen und Verfahren zur Schadstoffemissionsverringerung und zur Rückgewinnung kennen und beachten.
-
-Lehrstoff:
-
-IV. Jahrgang:
-
-Mechanische Verfahrenstechnik:
-
-Feststoffe (Zerkleinern, Sortieren, Kompaktieren). Mechanische Abtrennung von Partikeln aus Flüssigkeiten und Gasen (Filter, Abscheider, Zentrifugieren, Zyklone).
-
-Thermische Verfahrenstechnik:
-
-Flüssige, gasförmige Stoffe, Stoffgemische. Trennung fluider Stoffe (Adsorption, Absorption, Destillation, Extraktion), Berechnungsverfahren.
-
-V. Jahrgang:
-
-Chemische und biochemische Reaktoren:
-
-Reaktionskinetik, Thermodynamik chemischer Prozesse, Verbrennung, Stoff- und Wärmebilanzen. Aufbau der Apparate. Katalytische Abgasreinigung, biotechnologische Verfahren zur Abwasser- und Abluftbehandlung, Wasseraufbereitung. Kombination verfahrenstechnischer Operationen und deren Darstellung in Fließbildern.
-
-Spezieller Anlagenbau.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die praktische Anwendbarkeit im Fachgebiet. Besonderer Wert ist auf alle umweltrelevanten Auswirkungen der Verfahren zu legen. Dem Aufbau und der Gestaltung von Verfahren mit geschlossen Kreisläufen, deren Auswirkungen auf die Umwelt und dem Einsatz biotechnologischer Verfahren zur Beseitigung von Schadstoffen kommt besondere Bedeutung zu. Zur Bereitstellung von Kenntnissen empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Chemie, angewandte Chemie und Umwelttechnik'', „Biologie und Ökologie'' und „Anlagenbau und Haustechnik''.
-
-- 24. ENERGIETECHNIK UND ENERGIEPLANUNG
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll grundlegende Kenntnisse über Aufbau, Arbeitsweise und Betriebsverhalten moderner Anlagen zur Energieumwandlung und -versorgung besitzen sowie deren Auswirkungen auf die Umwelt erkennen.
-
-Lehrstoff:
-
-IV. Jahrgang:
-
-Energietechnologien:
-
-Kraftwerksanlagen (hydraulisch, thermisch, Komponenten). Kraft-Wärme-Kupplung. Fernheizanlagen, Feuerungen und deren emissionstechnische Optimierung. Alternative und additive Energien aus Sonne, Wind, Wasserstoff, Biogas, Biomasse, Restmüll, Geothermie, Gezeiten, Brennstoffzelle. Energiesparmaßnahmen, Wärmedämmung, Wärmerückgewinnung, Wärmepumpen.
-
-V. Jahrgang:
-
-Energieplanung:
-
-Energiebedarf, Energieverteilung, Energietransport, Energiespeicherung. Energiekosten, betriebs- und volkswirtschaftliche Betrachtung für den Einzelabnehmer wie auch für die Volkswirtschaft. Organisation der Energiewirtschaft. Energietechnik aus ökonomischer und ökologischer Sicht (Wirtschaftlichkeitsvergleiche). Energieaufbringung und Umwandlung, Stoff- und Energiebilanzen. Energetische Betrachtung der Werkstoffe und Produktionsverfahren. Energie und Verkehr.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur Gewinnung eines Gesamtüberblickes über die Energie unter Berücksichtigen der Umweltproblematik. Besondere Bedeutung kommt dem sparsamen Energieeinsatz, den regenerierbaren Energien sowie der Schadstoffvermeidung, -verminderung bzw. -beseitigung zu. Demonstrationen im Laboratorium sowie Lehrausgänge und Exkursionen werden zur Erhöhung der Anschaulichkeit der Thematik empfohlen.
-
-25. UMWELTTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll von den in den Grundlagenfächern erarbeiteten Vorkenntnissen ausgehend die Verfahren der Umwelttechnik kennenlernen und einfache Anlagenkonzepte selbst erstellen können.
-
-Lehrstoff:
-
-IV. Jahrgang:
-
-Müllbewirtschaftung:
-
-Haus-, Gewerbe-, Industriemüll, Sonderabfall, Müllanfall, Müllvermeidung, Recycling, Verbrennung, Kompostierung, Deponierung des Mülls, Müll als Rohstoff, Sonderabfallbehandlung, wirtschaftlicher Einsatzbereich der einzelnen Technologien, Wirtschaftlichkeitsvergleiche, emissionstechnische Betrachtung. Aufbereitung kontaminierter Böden.
-
-Trink-, Brauch- und Abwasser:
-
-Anfall, Zusammensetzung, Aufbereitungstechnik, Behandlung kommunaler und industrieller Abwässer, Kreislaufsysteme, Kläranlagenkomponenten (Pumpstation, Belüfter, Räumer, Rechen, Faulräumausrüstung), Auslegung, Berechnung, Planung, Schlammanfall, Schlammbehandlung. Kleinkläranlagen, Pflanzenkläranlagen. Systemvergleich von Projekten in funktionaler und wirtschaftlicher Hinsicht, emissionstechnische Betrachtung.
-
-V. Jahrgang:
-
-Luftreinhaltung:
-
-Metereologische Grundlagen (Luftfeuchtigkeit, Verdunstung, Kondensation, Niederschlag, Luftdruck, Luftbewegung, Wind, Druckverteilung), meteorologische Messungen; gasförmige, flüssige, staubförmige Luftverunreinigung. Geruchsstoffe (Ausbreitung und Bewertung). Emissions-Imissionskataster in nationaler und internationaler Betrachtung, Abscheiden von Verunreinigungen (feste, gasförmige, Aerosole); Entsorgung; Filter, Zyklone, Adsorber, Wäscher.
-
-Lärm:
-
-Physikalische Grundlagen, Berechnungsverfahren. Schall (Entstehung, Ausbreitung, Messung und Berechnung). Maßnahmen zur Lärmbekämpfung.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachpraxis, wobei auch auf die einschlägigen Rechtsnormen Bedacht zu nehmen ist. Der Unterricht baut auf den Kenntnissen der Gegenstände Chemie angewandte Chemie und Umwelttechnik'' sowie „Biologie und Ökologie'' auf. Die Querverbindungen zu den Gegenständen „Verfahrenstechnik'' und „Laboratorium'' sind besonders wichtig.
-
-- 26. KONSTRUKTIONSÜBUNGEN
-
-Bildungs- und Lehraufgabe:
+- 16. ELEKTROTECHNIK UND ELEKTRONIK
 
 Siehe Anlage 1.4.1.
 
-Lehrstoff:
-
-I. und II. Jahrgang:
+- 17. MESS-, STEUERUNGS- UND REGELUNGSTECHNIK
 
 Siehe Anlage 1.4.1.
+
+18. MASCHINEN UND ANLAGEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die gängigsten Bauarten, das Betriebsverhalten und die Regelung sowie die Grundlagen für Berechnung und Konstruktion von Bauelementen der Fördertechnik, von Strömungsmaschinen für Flüssigkeiten, Gase und Dämpfe und von wirtschaftlich bedeutenden Kolbenmaschinen kennenlernen.
+
+Der Schüler soll den Aufbau, die Arbeitsweise, das Betriebsverhalten und die Umweltproblematik von Energieanlagen kennenlernen.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Fördertechnik:
+
+Bauelemente (Seil- und Kettentriebe, Lastaufnahmemittel, Laufräder und Schienen). Triebwerke (Motoren, Kupplung, Bremse, Getriebe). Sicherheitseinrichtungen. Maschinensätze und Förderanlagen (Hub-, Fahr-, Dreh- und Wippwerke). Bauarten von Kranen und Hebezeugen, Stetigfördern und Aufzügen. Tragkonstruktionen (Fachwerke, Vollwandkonstruktionen, Rahmen und Roste). Bauelemente und Verbindungselemente der Tragwerke. Bemessungsgrundlagen statisch bestimmter und unbestimmter Systeme. Aluminiumtragwerke.
+
+Strömungsmaschinen:
+
+Kreiselpumpen (Aufbau, konstruktive Ausführung, Hydraulik- und Festigkeitsberechnungen, Betriebsverhalten und Regelung, Zusammenwirken mit Anlagen). Wasserturbinen (Aufbau, konstruktive Ausführung, Hydraulik- und Festigkeitsberechnungen, Betriebsverhalten und Regelung). Wasserkraftanlagen.
+
+V. Jahrgang:
+
+Strömungsmaschinen:
+
+Dampfturbinen, Ventilatoren, Verdichter und Gasturbinen (Aufbau, Auslegungs- und Festigkeitsberechnungen, Betriebsverhalten und Regelung).
+
+Kolbenmaschinen:
+
+Arbeitsverfahren, Vergleichsprozesse, Indikatordiagramme, Leistung und Wirkungsgrad, Kraftstoffe. Kurbeltrieb, Zylinderanordnung Diesel- und Ottomotor (Bauarten, Bauelemente, Gemischaufbereitung, Gaswechsel, Zündung und Abgase; Kühlung und Schmierung; Fahrschaubildung, Schadstoffminimierung; Betriebsverhalten und Regelung, Motormanagement). Kolbenpumpen und Kolbenverdichter.
+
+Energie- und Umwelttechnologie:
+
+Energieumwandlungsanlagen (Wärmetauscher, Dampferzeuger;
+
+Wärmekraftwerke; Formen alternativer Energien; Sonderanlagen;
+
+Festigkeitsberechnung, Berechnung des Verbrennungsvorganges und der Wärmeübertragung). Immissionsschutz (Trockenabscheider, Absorptions- und Adsorptionsanlagen, Oxidationsmethoden, katalytische Methoden). Abwasserbehandlung (Sedimentation, Filtration, Ausfällen unerwünschter Stoffe, Neutralisation, Kläranlagen). Normen, Rechtsvorschriften und Behördenverfahren.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf Routineaufgaben der Ingenieurpraxis im Sinne des Pflichtgegenstandes „Konstruktionsübungen” sowie die Beiträge zur Gewinnung eines Gesamtüberblickes über die Anlagentechnik und zur Stärkung des Bewußtseins für Umweltprobleme und Alternativenergien.
+
+Lehrausgänge und Exkursionen sowie Demonstrationen im Laboratorium erhöhen die Anschaulichkeit. Die sorgfältige Lehrstoffabstimmung mit den Lehrern der Pflichtgegenstände „Mechanik” und „Konstruktionsübungen” fördert das fächerübergreifende Denken.
+
+19. SCHWEISSTECHNOLOGIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der industriellen Praxis bedeutsamen Geräte und Verfahren der Schweißtechnologie unter besonderer Berücksichtigung metallurgischer, konstruktiver und gerätetechnischer Probleme kennen und auswählen können. Er soll die einschlägigen inländischen und internationalen Normen kennen.
+
+Lehrstoff:
+
+V. Jahrgang:
+
+Schweißmetallurgie:
+
+Unlegierte Stähle (Gefügeaufbau einer Schweißnaht in Abhängigkeit von Konstruktion und Schweißparametern; Aufhärtungsneigung und Schweißeignung der Stähle). Legierte Stähle (Einfluß der Legierungselemente, Schaeffler-Diagramm). Schweißmöglichkeiten bei Nichteisenmetallen.
+
+Elektrisches Lichtbogenschweißen:
+
+Vorgänge im Lichtbogen, Ablauf des Schweißvorganges, Nahtaufbau, Wärmeeinbringung. Schweißstromquellen (Gerätetypen, Kennlinien, Normen und Sicherheitsvorschriften). Schutzgasschweißen (MIG/MAG-Schweißen, WIG-Schweißen, Schutzgase, Plasmatechnik). Verdecktes Lichtbogenschweißen (Unterpulverschweißen, Unterschieneschweißen, Elektroschlackeschweißen).
+
+Autogentechnik:
+
+Gasschmelzschweißen, Brennschneiden, Flammrichten, Löten.
+
+Versorgung mit Schweißgasen; Armaturen von Gasflaschen und Brennern;
+
+Sicherheitsvorschriften.
+
+Elektrisches Widerstandsschweißen:
+
+Punktschweißen, Rollennahtschweißen, Stumpfschweißen.
+
+Sonderschweißverfahren:
+
+Elektronenstrahlschweißen, Ultraschallschweißen, Laserstrahlschweißen, Reibschweißen, Bolzenschweißen; thermisches Spritzen. Schweißzusatz- und -hilfsstoffe.
+
+Schweißkonstruktionen:
+
+Schrumpfungen und Spannungen (Ursachen, Gegenmaßnahmen). Schweißgerechtes Konstruieren (Schweißstoß- und Schweißnahtarten, Nahtvorbereitung, Schweißplan und Schweißfolgeplan). Berechnung und Normung von Schweißverbindungen (Beanspruchungsarten, Berechnungsvorschriften, Betriebsfestigkeitsnachweis). Konstruktive Gestaltung im Stahlbau, Behälterbau, Maschinenbau und Fahrzeugbau. Gestaltung von Konstruktionen aus Nichteisenmetallen und bei automatisierter Fertigung. Kostenberechnung von Schweißverbindungen.
+
+Normen und Vorschriften:
+
+Schweißvorgang, Prüfung von Schweißverbindungen, schweißtechnisches Personal (Ausbildung, Prüfung und Einsatz). Qualitätssicherung.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf die Auswahl von Schweißverfahren und auf die Vermeidung von Schweißfehlern in der Praxis des Ausbildungszweiges.
+
+Eine sorgfältige Lehrstoffabstimmung mit den Lehrern der Pflichtgegenstände „Fertigungstechnik”, „Maschinenelemente”, „Konstruktionsübungen”, „Werkstoffprüfung”, „Laboratorium” (insbesondere hinsichtlich der Prüfung von Schweißverbindungen) und „Werkstätte” fördert das fächerübergreifende Denken.
+
+- 20. KORROSIONSCHUTZ UND OBERFLÄCHENTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die technische, ökologische und wirtschaftliche Bedeutung des Korrosionsschutzes kennen. Er soll den Korrosionsschutz bei der Werkstoffauswahl, bei der konstruktiven Gestaltung und in der Produktion berücksichtigen.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Korrosion:
+
+Arten; physikalische, chemische und elektrochemische Vorgänge.
+
+Wirtschaftliche Bedeutung.
+
+Korrosionsschutz:
+
+Konstruktive Gestaltung, Legierungsmaßnahmen, Inhibitoren. Metallische und nichtmetallische Überzüge. Korrosionsbeständige Werkstoffe (Eigenschaften, Anwendungsgebiete, Prüfverfahren). Normen und Vorschriften.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben der Industriepraxis unter Beachtung der wirtschaftlichen Bedeutung und der Umweltproblematik.
+
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Chemie, angewandte Chemie und Umwelttechnik” und „Fertigungstechnik” auf. Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der Pflichtgegenstände „Maschinenelemente”, „Maschinen und Anlagen”, „Konstruktionsübungen”, „Laboratorium”, „Werkstättenlaboratorium” und „Werkstätte” wichtig.
+
+Exkursionen, Vorträge auch schulfremder Personen und Firmenbroschüren dienen der Veranschaulichung des theoretischen Unterrichtes.
+
+21. WERKSTOFFPRÜFUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Methoden der zerstörenden und zerstörungsfreien Werkstoffprüfung von metallischen und nichtmetallischen Werkstoffen kennen. Er soll die Werkstoffprüfnormen unter Berücksichtigung der in der industriellen Praxis bei der Abnahme und Qualitätssicherung auftretenden Erfordernisse anwenden können.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Mechanisch-technologische Werkstoffprüfung:
+
+Zug-, Druck-, Scher-, Biege- und Torsionsversuch. Härteprüfung. Kerbschlagbiegeversuch. Zeitstandversuch. Dauerschwingversuch. Verformungsprüfung. Ätz-, Beiz- und Ölkochproben.
+
+Metallographie:
+
+Probennahme, Herstellung metallographischer Schliffproben,
+
+Metallmikroskop und Untersuchungsmethoden, fotografische Auswertung.
+
+Quantitative Metallographie. Fraktografie.
+
+Normen und Vorschriften.
+
+V. Jahrgang:
+
+Zerstörungsfreie Werkstoffprüfung:
+
+Rißprüfverfahren, elektrisch-magnetische Prüfverfahren, Ultraschallprüfung, Elektronenmikroskopie, Mikrosonde, Röntgenprüfung. Kristallographie. Feinstrukturanalyse, Fluoreszenzanalyse.
+
+Spezielle Prüfverfahren:
+
+Prüfung von Schweißverbindungen, Bauteilprüfungen, Prüfung von Kunststoffen und Verbundmaterialien, Baustoffprüfungen.
+
+Anwendung:
+
+Werkstoffabnahme. Qualitätssicherung (Stichprobenauswahl, Reproduzierbarkeit von Prüfdaten, Datenauswertung, Dokumentation). Normen und Vorschriften.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Ausbildungszweiges.
+
+Exkursionen, Demonstrationen im Laboratorium, Bildmaterial und Vorträge erhöhen die Anschaulichkeit und Praxisnähe des Unterrichtes.
+
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der Pflichtgegenstände „Qualitätssicherung”, „Laboratorium” und „Werkstätte” wichtig.
+
+22. QUALITÄTSSICHERUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Bedeutung der Qualitätssicherung aus volks- und betriebswirtschaftlicher Sicht kennen. Er soll statistische Parameter aus Stichproben erfassen, korrelieren und interpretieren können. Der Schüler soll die einschlägigen Normen kennen.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Stichprobenprüfung:
+
+Stichprobensysteme, Zuverlässigkeitsprüfung, Auswertung von Stichproben, Parameter und ihre Schätzwerte, Zufallsstreubereiche, Vertrauensbereiche, statistische Tests.
+
+Qualitätssicherung im Betrieb:
+
+Qualitätssicherungssysteme, Qualitätsregelkarten, Qualitätskosten.
+
+V. Jahrgang:
+
+Zusammenhänge zwischen Parametern:
+
+Regression, Korrelation, Varianzanalysen.
+
+Anwendungen:
+
+Versuchsmethodik. Normen und Vorschriften.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Dementsprechend kommt der Verwendung von Tabellen, Nomogrammen und modernen Rechenhilfsmitteln besondere Bedeutung zu.
+
+Wegen der zwischenbetrieblichen und oft auch internationalen Anwendung der Qualitätssicherungsverfahren ist in diesem Themenbereich die Behandlung der bestehenden Normen besonders wichtig.
+
+23. KONSTRUKTIONSÜBUNGEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll selbständig und in Gruppenarbeit unter Einhaltung der gültigen Vorschriften und Normen unter Berücksichtigung der wirtschaftlichen und ökologischen Gegebenheiten sowie der Fertigung auf Grund praxisüblicher Konstruktionsunterlagen Entwurfsaufgaben des Ausbildungszweiges mit und ohne Rechnerunterstützung lösen und dokumentieren können.
+
+Lehrstoff:
+
+I. Jahrgang:
+
+Elemente:
+
+Zeichengeräte, Zeichentechniken, Normen, Bemaßung und Beschriftung;
+
+Toleranzen und Passungen; Oberflächenzeichen.
+
+Fertigkeiten:
+
+Skizzieren und Darstellen einfacher technischer Körper in den drei Hauptrissen und in genormter Axonometrie; Modellaufnahme.
+
+Werkzeichnungen:
+
+Einfache Normteile und Bauteile nach Vorlage oder Modellaufnahme. Stücklisten.
+
+II. Jahrgang:
+
+Verbindungselemente:
+
+Lösbare und nicht lösbare Verbindungen; Rohrleitungs-, Hydraulik- und Pneumatikelemente.
+
+Steuerungselemente:
+
+Hydraulik- und Pneumatikelemente.
 
 III. Jahrgang:
 
 Maschinenelemente:
 
-Elemente der drehenden Bewegung. Federelemente. Zahnräder- und Zahnradgetriebe. Zugmitteltriebe. Ein Projekt.
+Elemente der drehenden Bewegung. Federelemente. Zahnräder- und Zahnradgetriebe. Zugmitteltriebe.
 
-Fertigungstechnik:
+Zwei Projekte.
 
-Werkzeuge der spanlosen Fertigung. Ein Projekt. Hydraulik und Pneumatik:
+Schweiß- und Gußkonstruktionen:
 
-Bauteile, Installations-, Detail- und Verschaltungspläne.
+Ein Projekt.
 
 IV. Jahrgang:
 
-Anlagenbau, Haustechnik und Verfahrenstechnik:
+Fördertechnik:
 
-Mindestens zwei Projekte.
+Ein Projekt.
+
+Hydraulische Strömungsmaschinen:
+
+Ein Projekt.
 
 V. Jahrgang:
 
-Verfahrens-, Energie- und Umwelttechnik unter Berücksichtigung von Elektrotechnik und Elektronik sowie Meß-, Steuerungs- und Regelungstechnik:
+Maschinen und Anlagen unter Berücksichtigung von Elektrotechnik und Elektronik sowie Meß-, Steuerungs- und Regelungstechnik:
 
-Ein komplexes fächerübergreifendes Projekt.
+Ein komplexes, gegenstandsübergreifendes Projekt.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in Entwurfsprobleme sowie die Schulung des konstruktiven Denkens in Bezug auf funktionstreues, wirtschaftliches, fertigungs-, norm- und designgerechtes Gestalten. Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Hilfsmittel und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in Entwurfsprobleme sowie zur Schulung des konstruktiven Denkens in bezug auf funktionstreues, wirtschaftliches, fertigungs-, norm- und designgerechtes Gestalten.
 
-In diesem Gegenstand, in dem ein zielgerechtes, eigenverantwortliches und umweltbewußtes Handeln sowie Teamarbeit geübt werden sollen, steht neben den zeichentechnischen Fertigkeiten vor allem die Fähigkeit im Vordergrund, komplexe Aufgabenstellungen systematisch in „lösbare'' Probleme zu unterteilen und die jeweils geeignete Lösungsmethode anzuwenden. Besonderes Augenmerk sollte dabei auf die Informationssuche, -beschaffung und -aufbereitung gelegt werden. Einzelne Lösungsansätze werden zweckmäßigerweise in Laborversuchen erprobt.
+Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Hilfsmittel und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
 
-Bei der Projektausarbeitung empfiehlt sich folgende Vorgangsweise:
-
-Zielvorgabe, Erarbeiten eines Pflichtenheftes, Zeitplan, Informationssammlung, Grobausarbeitung, Beurteilung nach technischen, wirtschaftlichen und ökologischen Gesichtspunkten, Variantenauswahl;
-
-Detailplanung der ausgewählten Variante; Konstruktion der Fertigungszeichnungen, der Anlagen-, Steuerungs- und Regelschemata;
-
-Dokumentation; Produktbeschreibung, Montageplanung; Präsentation. Besonders wichtig ist auch die Zusammenarbeit mit der Werkstätte.
-
-27. LABORATORIUM
+24. LABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Siehe Anlage 1.4.1.
+Der Schüler soll Planungs-, Meß- und Prüfaufgaben der betrieblichen Laboratoriumspraxis selbständig und sorgfältig ausführen sowie kritisch auswerten können. Er soll für die jeweilige Aufgabe geeignete Methoden und Geräte unter Beachtung der Sicherheitserfordernisse auswählen können. Er soll Untersuchungsberichte zusammenstellen, auswerten und die Ergebnisse interpretieren können.
 
 Lehrstoff:
 
-IV. und V. Jahrgang:
+IV. Jahrgang:
 
-Übungen aus den Stoffgebieten „Chemie, angewandte Chemie und Umwelttechnik'', „Biologie und Ökologie'', „Verfahrenstechnik'', „Elektrotechnik und Elektronik'', „Meß-, Steuerungs- und Regelungstechnik'', „Anlagenbau und Haustechnik'', „Energietechnik und Energieplanung'', „Umwelttechnik'', „Wirtschaftliche Bildung und Betriebstechnik'' und „Fertigungstechnik'', betreffend den jeweiligen Lehrstoff der Pflichtgegenstände.
+V. Jahrgang:
+
+Übungen aus den Stoffgebieten „Fertigungstechnik”, „Elektrotechnik und Elektronik”, „Meß-, Steuerungs- und Regelungstechnik”, „Maschinen und Anlagen”, „Schweißtechnologie”, „Werkstoffprüfung”, „Korrosion und Oberflächentechnik” und „Qualitätssicherung” betreffend den jeweiligen Lehrstoff der Pflichtgegenstände und aus der Feinmeßtechnik sowie chemisch-technologische Untersuchungen.
 
 Didaktische Grundsätze:
 
-Siehe Anlage 1.4.1.
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in die praktischen Probleme der neuen Technologien im Maschinenbau sowie die vorhandene Laboratoriumsausstattung. Dem Stand der Technik, insbesondere der Umwelttechnologie, angepaßte Lehrinhalte sind in diesem Zusammenhang von größter Wichtigkeit.
 
-28. WERKSTÄTTE
+Manche Übungen bedürfen neben der Erörterung im fachtheoretischen Unterricht der Vorbereitung durch kurze Vorbesprechungen nach dem Stand des Unterrichtes in den fachtheoretischen Pflichtgegenständen. Besonders wertvoll sind Übungen, die den Lehrstoff mehrerer Themenbereiche oder Unterrichtsgegenstände fächerübergreifend anwenden.
+
+Die effiziente Arbeit in der Gruppe, die sorgfältige Behandlung der Geräte und die Einhaltung der Sicherheitsvorschriften werden zweckmäßigerweise durch einführende Hinweise und durch lenkendes Eingreifen gewährleistet.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+
+- 25. WERKSTÄTTENLABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Siehe Anlage 1.4.1.
+Der Schüler soll die in der Praxis des Ausbildungszweiges anfallenden Meß- und Prüfaufgaben sowie Sonderprobleme der Fertigung, die über den Rahmen der Werkstättenausbildung hinausgehen, lösen und dokumentieren können.
 
 Lehrstoff:
 
-I. und II. Jahrgang:
+IV. Jahrgang:
 
-Siehe Anlage 1.4.1.
+Stoffgebiet Elektrotechnik:
 
-III. Jahrgang:
+Anschließen von elektrischen Maschinen. Inbetriebnahme von Stromverbrauchern, Meß-, Schalt- und Steuergeräten.
 
-Mechanische Werkstätte:
+Stoffgebiet Arbeitsvorbereitung:
 
-Arbeiten an numerisch gesteuerten Werkzeugmaschinen, Programmierung
+Rechnerunterstützte Arbeitsplanung, Arbeitssteuerung, Arbeitsauftragserstellung und Produktionskostenberechnung, statistische Auswertung. Führung von praxisüblichen Dateien; Lagerhaltung.
 
-numerisch gesteuerter Fräs- und Drehmaschinen.
+Stoffgebiet Steuerungstechnik:
 
-Werkzeug- und Vorrichtungsbau:
+Elemente der Steuerungstechnik, Bausteine, logische Grundfunktionen, Schaltplanentwurf, Darstellung von Bewegungsabläufen, weg- und zeitabhängige Steuerungen.
 
-Herstellen von Vorrichtungen, Schnitt-, Spritz- und Druckgußwerkzeugen. Wärmebehandlung des Stahles. Schleifen und Abziehen von Schneidewerkzeugen. Rund-, Form- und Flachschleifen.
+Stoffgebiet Härten:
 
-Blechbearbeitung und Stahlbau:
+Wärmebehandlung metallischer Werkstoffe. Härteprüfungen.
 
-Arbeiten an Blechbearbeitungsmaschinen und pneumatischen und hydraulischen Arbeitsgeräten. Punktschweißen. Ausführung von Stahlbauarbeiten in branchenüblicher schweißtechnischer Ausführung (Schweißkantenvorbereitung, Heft- und Schweißfolge nach Schweißplan). Anwendung der am Stahlbau verwendeten Verbindungs- und Befestigungssysteme. Korrosionsschutz durch Anstrich; Anwendung von Beschichtungswerkstoffen.
+V. Jahrgang:
 
-Gas-, Wasser- und Heizungsinstallation:
+Stoffgebiet programmgesteuerte Werkzeugmaschinen:
 
-Rohrgewindeschneiden, Rohrverbindungen, Dichten und Isolieren, Löt- und Klemmverbindungen. Anschließen von Wasserversorgungseinrichtungen, Heizungen und sanitären Anlagen. Dichtheitsprüfung. Verlegen von Versorgungs-, Abfluß- und Abgasleitungen. Feststellen und Beheben von Fehlern an Leitungen und Anlagen.
+CNC-Programme. Manuelle und rechnerunterstützte Programmierung; Einsatz verschiedener Werkzeuge an der Maschine.
 
-Werkstätte für Elektrotechnik:
+Stoffgebiet Fertigungsmeßtechnik und Qualitätssicherung:
 
-Elektrotechnische Grundfertigkeiten. Niederspannungsinstallation. Montage, Inbetriebnahme und Reparatur unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen. Anschluß, Inbetriebnahme und Funktionsprüfung von Stromverbrauchern, Meß-, Schalt- und Steuergeräten. Abschirmung und Abschaltung elektrischer Anlagen sowie Überwachung im Ruhezustand. Feststellen und Beheben von elektrischen Störungen. Aufbau, Prüfen, Inbetriebnahme und Warten von Steuerungen. Fehlersuche und Fehlerbehebung.
+Messen mit mechanischen und elektrischen Längenmeßgeräten, Oberflächenrauhigkeitsmessungen, Qualitätsdaten, Aufbereitung, Fehlerbeseitigung und -verhütung, Qualitätsberichterstattung.
 
-Arbeitsvorbereitung:
+Stoffgebiet Arbeitsvorbereitung:
 
-Rechnerunterstützte Arbeitsplanung und Arbeitssteuernng. Arbeitsaufträge. Vor- und Nachkalkulation. Beschaffungswesen. Führung praxisüblicher Dateien; Lagerhaltung.
+Rechnerunterstützte Planungs- und Steuerungsaufgaben,
+
+rechnerunterstützte Fertigung.
+
+Stoffgebiet Oberflächenbehandlung:
+
+Oberflächenbeschichtung mit Überzügen aus Metall, Kunststoff oder keramischen Stoffen. Herstellung galvanischer Überzüge. Farbspritzen. Pulverbeschichten. Emaillieren. Prüfverfahren.
 
 Didaktische Grundsätze:
 
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen - besonders auch auf die spezifischen Unterrichtsgegenstände des Ausbildungszweiges - und im Pflichtgegenstand „Werkstätte” erworbenen Kenntnissen und Fertigkeiten auf. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+
+Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert.
+
+26. WERKSTÄTTE
+
 Siehe Anlage 1.4.1.
 
-29. PFLICHTPRAKTIKUM
+27. PFLICHTPRAKTIKUM
 
 Siehe Anlage 1.
 
-B. Freigegenstände
+B. FREIGEGENSTÄNDE
+
+STENOTYPIE
+
+Siehe Anlage 1.
 
 ZWEITE LEBENDE FREMDSPRACHE
+
+( )
 
 Siehe Anlage 1.
 
 LABOR FÜR BETRIEBSWIRTSCHAFT
 
-Siehe Anlage 1.4.1.
+Bildungs- und Lehraufgabe:
 
-C. Unverbindliche Übungen
+Der Schüler soll die in der Praxis der Betriebsorganisation häufig anfallenden Aufgaben inner- und außerbetrieblicher Art lösen und die durch Gesetze und Bestimmungen sowie durch die betriebswirtschaftlichen Lehre geforderten Prämissen anwenden und verarbeiten können. Der Schüler soll Geschäftsfälle unter Beachtung der jeweiligen Gesetze und mit Verwendung moderner Bürotechnik sowohl im Innen- wie im Außenhandel effizient und betriebswirtschaftlich richtig ausführen können. Er soll sich Einzelbereiche des betriebswirtschaftlichen Instrumentariums aneignen und auch das Zusammenwirken verstehen lernen und in der Lage sein, dies in unternehmerische Entscheidungen umsetzen.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Einfache Projekte für Sachbearbeiter in der betrieblichen Praxis.
+
+Organisation:
+
+Innerbetriebliche Ablage und Evidenzhaltung; Bestellung; Auftrag; Faktura, Beleg, Ablagetätigkeit, Mahnwesen, Versand, Materialverwaltung; einfache Fälle des Schriftverkehrs; Grundwissen im Verkehr mit Bahn, Post und Spedition.
+
+Rechnungswesen:
+
+Einfache Fälle des Personalwesens, der Buchhaltung, des Zahlungs- und Schriftverkehrs; Personalverrechnung. Finanzierung und Planung von Einzelprojekten; Kalkulation; Kostenrechnung.
+
+Buchführungsarbeiten, Sonderzahlungen der Lohn- und Gehaltsverrechnung; Jahresausgleich.
+
+V. Jahrgang:
+
+Projekte für die untere Führungsebene und komplexe Projekte für die leitende Führungsebene und Geschäftsführung.
+
+Recht:
+
+Einfache Fälle des Arbeitsrechts, Arbeiterschutz, Gewerkschaften;
+
+Steuerrecht; Versicherungswesen.
+
+Führung:
+
+Innerbetriebliche Hierarchien. Führungstechniken; Personalplanung;
+
+Stellenausschreibung. Entscheidungstechniken, Managementtechniken, Führungsstile, Personalmanagement, Personalbeurteilung.
+
+Organisation:
+
+Export, Import, Spedition. Operative Budgets.
+
+Rechnungswesen:
+
+Bilanz und Bilanzanalyse, Kennzahlen, Erfolgsrechnung.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendung in der betrieblichen Praxis. Dies wird durch die Organisation einer Übungsfirma erreicht, die mit bereits bestehenden Firmen dieser Art im In- und Ausland in (fiktiven) Geschäftsverkehr tritt.
+
+Die innerbetriebliche Struktur ist so gestaltet, daß der Schüler die Laufbahn vom Sachbearbeiter bis zum leitenden Angestellten durchläuft. Das Vorhandensein mehrerer Abteilungen im organisatorischen Aufbau der Übungsfirma ermöglicht eine Jobrotation.
+
+Die Auswirkungen der getroffenen Entscheidungen können jederzeit in Zwischenanalysen erfaßt werden und geben dem Schüler Einblick in den betrieblichen Erfolg und Mißerfolg.
+
+Ausgehend von den theoretischen Grundlagen sollen die in der heutigen Bürotechnik verwendeten elektronischen Mittel eingesetzt werden.
+
+AKTUELLE FACHGEBIETE
+
+(Anm.: aufgehoben durch BGBl. Nr. 665/1995)
+
+C. UNVERBINDLICHE ÜBUNGEN
 
 LEIBESÜBUNGEN
 
 Siehe Anlage 1.
 
-D. Förderunterricht
+D. FÖRDERUNTERRICHT
 
 Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
-*1) Einschließlich Werkstofftechnologie.
+*) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1 Abschnitt Ia.
 
-*2) Einschließlich Biotechnologie.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
-*3) In Amtsschriften ist in Klammern die Bezeichnung anzuführen. *4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr bis zu
+*2) Mit Übungen.
 
-zweimal für höchstens 8 Unterrichtsstunden eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*3) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+
+*4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+
+*5) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.

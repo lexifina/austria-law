@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 --------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *) Lehrver-
 
 Pflichtgegenstände Summe pflich-
 
@@ -98,7 +98,9 @@ Künste ..................... - - 2 - - 2 II
 
 --------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ... 40 40 40 40 40 200
+Gesamtwochenstundenzahl 38- 38- 38- 38- 38-
+
+40 40 40 40 40 195
 
 22. Pflichtpraktikum ........... mindestens je vier Wochen vor
 
@@ -108,7 +110,7 @@ V. Jahrgang.
 
 --------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *) Lehrver-
 
 Freigegenstände pflich-
 
@@ -238,7 +240,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität.
 
-Dementsprechend kommt bei Divergenzen zwischen Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu. In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde'' zurückgegriffen werden können.
+Dementsprechend kommt bei Divergenzen zwischen Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu. In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde” zurückgegriffen werden können.
 
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
 
@@ -482,7 +484,7 @@ Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Vo
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Betriebssystem und Anwendersoftware'', bei den Beispielen auf Aufgaben aus den theoretisch-technischen und theoretisch-fachlichen Unterrichtsgegenständen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik” und „Betriebssystem und Anwendersoftware”, bei den Beispielen auf Aufgaben aus den theoretisch-technischen und theoretisch-fachlichen Unterrichtsgegenständen.
 
 Die Gedächtnisbelastung der Schüler wird minimiert und die Motivation erhöht, wenn schon auf kurze theoretische Abschnitte Perioden des eigenständigen Arbeitens folgen.
 
@@ -744,7 +746,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Dem Stand der aktuellen Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von großer Wichtigkeit.
 
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Chemie und angewandte Chemie'', „Physik und angewandte Physik'', „Elektronische Datenverarbeitung und angewandte elektronische Datenverarbeitung'' sowie „Bedruckstofftechnologie'' auf.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Chemie und angewandte Chemie”, „Physik und angewandte Physik”, „Elektronische Datenverarbeitung und angewandte elektronische Datenverarbeitung” sowie „Bedruckstofftechnologie” auf.
 
 Bildliche Darstellungen erhöhen die Anschaulichkeit des Unterrichtes.
 
@@ -1142,7 +1144,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst und Kunstgewerbe im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
 
-Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte und Sozialkunde''.
+Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte und Sozialkunde”.
 
 Die Bildungs- und Lehraufgabe erfordert die Ausgewogenheit zwischen allgemeinkulturellen Tendenzen und fachspezifischen Ausprägungen.
 
@@ -1458,6 +1460,8 @@ Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
+*) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1 Abschnitt Ia.
+
 *1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
 *2) Einschließlich Vertragstechnik.
@@ -1472,6 +1476,6 @@ Verlags- und Zeitungswesen.
 
 *6) Übungen.
 
-*7) Nicht die im Pflichtgegenstand „Lebende Fremdsprache'' unterrichtete Sprache; in Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*7) Nicht die im Pflichtgegenstand „Lebende Fremdsprache” unterrichtete Sprache; in Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
 *8) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.

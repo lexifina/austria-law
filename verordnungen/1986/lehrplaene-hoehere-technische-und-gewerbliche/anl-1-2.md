@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 --------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *) Lehrver-
 
 Pflichtgegenstände pflich-
 
@@ -118,7 +118,9 @@ und Regelungstechnik *2) - - - 2 5 7 I
 
 --------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ... 40 40 40 40 40 200
+Gesamtwochenstundenzahl 38- 38- 38- 38- 38-
+
+40 40 40 40 40 195
 
 25. Pflichtpraktikum ........ mindestens je vier Wochen vor
 
@@ -126,7 +128,7 @@ Eintritt in den III. und V. Jahrgang.
 
 --------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *) Lehrver-
 
 Freigegenstände pflich-
 
@@ -442,7 +444,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichsten Analyseverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen. Zur Praxisnähe gehören auch die Verwendung von prozeßrechnergesteuerten Geräten sowie der Einsatz elektronischer Rechenhilfen zur Auswertung von Analysenergebnissen.
 
-Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische'' Chemie und „Stöchiometrie''.
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische” Chemie und „Stöchiometrie”.
 
 Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
 
@@ -640,7 +642,7 @@ Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des
 
 Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
 
-Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'', „Anorganisch-chemische Technologie'' und „Materialtechnologie'' erforderlich. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie”, „Anorganisch-chemische Technologie” und „Materialtechnologie” erforderlich. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
 
 Die Selbständigkeit des Schülers wird erhöht, wenn der Lehrer nicht alle Informationen vorgibt, sondern den Schüler zur Informationsbeschaffung und -auswertung anleitet.
 
@@ -756,7 +758,7 @@ Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des
 
 Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
 
-Zwecks rechtzeitiger Bereitstellung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'' und „Organisch-chemische Technologie und Biotechnologie '' erforderlich.
+Zwecks rechtzeitiger Bereitstellung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie” und „Organisch-chemische Technologie und Biotechnologie ” erforderlich.
 
 Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
 
@@ -924,7 +926,7 @@ Um die in der Bildungs- und Lehraufgabe geforderten Zeichenfertigkeiten zu erlan
 
 Normenblätter, Modelle, Bildtafeln, Skizzenblätter und Handbücher sind wichtige Unterrichtsmittel.
 
-Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit dem Lehrer des Pflichtgegenstandes „Physik und angewandte Physik'' erforderlich.
+Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit dem Lehrer des Pflichtgegenstandes „Physik und angewandte Physik” erforderlich.
 
 Das durchschnittliche Ausmaß der Konstruktionsübungen beträgt im I. Jahrgang zwei Wochenstunden, im II. Jahrgang eine Wochenstunde.
 
@@ -1230,13 +1232,15 @@ Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
+*) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1 Abschnitt Ia.
+
 *1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
 *2) Mit Übungen.
 
-*3) Einschließlich „Umwelttechnik''.
+*3) Einschließlich „Umwelttechnik”.
 
-*4) Einschließlich „Kunststoffe''.
+*4) Einschließlich „Kunststoffe”.
 
 *5) Mit Konstruktionsübungen.
 

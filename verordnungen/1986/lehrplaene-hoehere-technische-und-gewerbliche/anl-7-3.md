@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lehrverpflich-
+Wochenstunden *) Lehrverpflich-
 
 Pflichtgegenstände Jahrgang Summe tungsgruppe
 
@@ -66,7 +66,9 @@ Konstruktionslehre *3) .......... 6 6 12 I
 
 ---------------------------------------------------------------------
 
-Gesamtstundenzahl ... 40 40 80
+Gesamtwochenstundenzahl 38- 38-
+
+40 40 78
 
 16. Pflichtpraktikum ................ vier Wochen in der
 
@@ -228,7 +230,7 @@ Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Vo
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Programmieren'', bei den Beispielen auf Aufgaben aus den fachtheoretischen Unterrichtsgegenständen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik” und „Programmieren”, bei den Beispielen auf Aufgaben aus den fachtheoretischen Unterrichtsgegenständen.
 
 Die Gedächtnisbelastung der Schüler wird minimiert und die Motivation erhöht, wenn schon auf kurze theoretische Abschnitte Perioden des eigenständigen Programmierens folgen.
 
@@ -276,9 +278,9 @@ Bauelemente, Umrichter, Regel- und Stellgeräte; Funkenstörung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Dies bedingt im allgemeinen die Beschränkung auf häufigste Realisierungen; so ergibt sich zum Beispiel im 2. Semester des II. Jahrganges das Dominieren des Themenbereiches „Leistungselektronik'', wobei zweckmäßigerweise auf Vorkenntnisse aus dem Pflichtgegenstand „Elektronik und Digitaltechnik'' zurückgegriffen wird, sodaß die Bauelemente der Leistungselektronik nur in ihrer praktischen Anwendung vorgestellt zu werden brauchen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Dies bedingt im allgemeinen die Beschränkung auf häufigste Realisierungen; so ergibt sich zum Beispiel im 2. Semester des II. Jahrganges das Dominieren des Themenbereiches „Leistungselektronik”, wobei zweckmäßigerweise auf Vorkenntnisse aus dem Pflichtgegenstand „Elektronik und Digitaltechnik” zurückgegriffen wird, sodaß die Bauelemente der Leistungselektronik nur in ihrer praktischen Anwendung vorgestellt zu werden brauchen.
 
-Im Themenbereich „Transformatoren'' sind die Kleintransformatoren wegen ihrer Bedeutung für die Elektronik besonders wichtig.
+Im Themenbereich „Transformatoren” sind die Kleintransformatoren wegen ihrer Bedeutung für die Elektronik besonders wichtig.
 
 - 9. ELEKTRONIK UND DIGITALTECHNIK
 
@@ -368,7 +370,7 @@ für Schaltvorgänge.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Im Themenbereich „Programmierbare Schaltungen'' bewährt sich der Vergleich mit konventioneller Logik.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Im Themenbereich „Programmierbare Schaltungen” bewährt sich der Vergleich mit konventioneller Logik.
 
 Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen und durch die Aufbereitung von Rechnerprogrammen für die Anwendung in der Konstruktion und im Laboratorium gefördert.
 
@@ -508,9 +510,9 @@ Datenbanken, Datensicherung. Kosten-Nutzen-Analyse. Optimieren von Programmen.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf typische Aufgaben des Fachgebietes im Sinne der Pflichtgegenstände „Fertigungstechnik und Konstruktionslehre'' und „Laboratorium'', weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. In den Themenbereichen „Datenstrukturen'', „Algorithmen und Programme'' kommt den Baumstrukturen sowie den Such-, Sortier- und Mischverfahren besondere Bedeutung zu. Im Themenkreis „Programmiersprachen'' sind auch die Echtzeitsprachen von Bedeutung.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf typische Aufgaben des Fachgebietes im Sinne der Pflichtgegenstände „Fertigungstechnik und Konstruktionslehre” und „Laboratorium”, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. In den Themenbereichen „Datenstrukturen”, „Algorithmen und Programme” kommt den Baumstrukturen sowie den Such-, Sortier- und Mischverfahren besondere Bedeutung zu. Im Themenkreis „Programmiersprachen” sind auch die Echtzeitsprachen von Bedeutung.
 
-Der Unterricht baut auf grundlegende Kenntnisse und Fertigkeiten aus den Pflichtgegenständen „Elektronische Datenverarbeitung und angewandte elektronische Datenverarbeitung'' und „Elektronik und Digitaltechnik'' auf.
+Der Unterricht baut auf grundlegende Kenntnisse und Fertigkeiten aus den Pflichtgegenständen „Elektronische Datenverarbeitung und angewandte elektronische Datenverarbeitung” und „Elektronik und Digitaltechnik” auf.
 
 Der praktischen Bildungs- und Lehraufgabe entsprechend, empfiehlt sich die Gruppenarbeit, insbesondere bei der Entwicklung von Softwaremodulen.
 
@@ -576,7 +578,7 @@ Steuerbare Meßgeräte; standardisierte Bussysteme (Aufbau, Funktion, Anwendung)
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen empfiehlt sich im Themenkreis „Prozessorgesteuerte Meßwerterfassung und -verarbeitung'' die Absprache mit dem Lehrer des Pflichtgegenstandes „Elektronik und Digitaltechnik''.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen empfiehlt sich im Themenkreis „Prozessorgesteuerte Meßwerterfassung und -verarbeitung” die Absprache mit dem Lehrer des Pflichtgegenstandes „Elektronik und Digitaltechnik”.
 
 Der Praxisbezug wird durch Einsatz elektronischer Rechenhilfen und durch die Aufbereitung von Rechnerprogrammen für die Anwendung in der Konstruktion und im Laboratorium gefördert.
 
@@ -636,7 +638,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der facheinschlägigen Praxis, der Beitrag zur systematischen Einführung in Entwurfs- und Berechnungsprobleme sowie die Schulung des konstruktiven Denkens in bezug auf funktionstreues, wirtschaftliches, fertigungs- und normgerechtes Gestalten. Zur Praxisnähe gehört auch die Verwendung praxisüblicher Unterlagen sowie der elektronischen Datenverarbeitung für Entwicklung, Berechnung und Konstruktion.
 
-Für den Entwurf von Leiterplatten ist es zweckmäßig, rechnergestützte Methoden einzusetzen. Es empfiehlt sich die Absprache mit den Lehrern des Pflichtgegenstandes „Werkstättenlaboratorium'', um den Aufbau der entworfenen Schaltungen zu ermöglichen.
+Für den Entwurf von Leiterplatten ist es zweckmäßig, rechnergestützte Methoden einzusetzen. Es empfiehlt sich die Absprache mit den Lehrern des Pflichtgegenstandes „Werkstättenlaboratorium”, um den Aufbau der entworfenen Schaltungen zu ermöglichen.
 
 Für komplexe Konstruktionsaufgaben erscheint Gruppenarbeit zweckmäßig.
 
@@ -654,7 +656,7 @@ I. Jahrgang:
 
 II. Jahrgang:
 
-Übungen aus den Themenbereichen der Pflichtgegenstände „Energietechnik und Leistungselektronik'', „Elektronik und Digitaltechnik'', „Nachrichtentechnik'', „Technische Informatik'' und „Meß-, Steuerungs- und Regelungstechnik'' wie im jeweiligen Lehrstoff dieser Pflichtgegenstände.
+Übungen aus den Themenbereichen der Pflichtgegenstände „Energietechnik und Leistungselektronik”, „Elektronik und Digitaltechnik”, „Nachrichtentechnik”, „Technische Informatik” und „Meß-, Steuerungs- und Regelungstechnik” wie im jeweiligen Lehrstoff dieser Pflichtgegenstände.
 
 Didaktische Grundsätze:
 
@@ -729,6 +731,8 @@ C. FÖRDERUNTERRICHT
 Siehe Anlage 7.
 
 ---------------------------------------------------------------------
+
+*) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 7 Abschnitt Ia.
 
 *1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 7 abgewichen werden.
 

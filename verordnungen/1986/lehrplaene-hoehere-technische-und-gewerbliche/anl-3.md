@@ -48,6 +48,8 @@ Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpu
 
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
 
+Ab 1. September 1996 sind durch schulautonome Lehrplanbestimmungen in den Stundentafeln die Wochenstundenzahlen in den einzelnen Semestern so herabzusetzen, daß die Gesamtwochenstundenzahlen in allen Semestern im Durchschnitt 39 betragen. Die Herabsetzung hat durch schulautonome Lehrplanbestimmung unter Beachtung des allgemeinen Bildungszieles, der gewerblichen Berechtigungen sowie der Erhaltung der Übertrittsmöglichkeiten zu erfolgen. Der Pflichtgegenstand Religion ist von der Herabsetzung ausgenommen, ebenso Pflichtgegenstände, die in dem jeweiligen Semester nur eine Wochenstunde aufweisen. Ein Pflichtgegenstand, dessen Stundenausmaß reduziert wurde, kann mit einem bezüglich Fachgebiet und Methodik verwandten Pflichtgegenstand als zusammengefaßter Pflichtgegenstand geführt werden; aus der neuen Bezeichnung müssen die Bezeichnungen der zusammengefaßten Pflichtgegenstände hervorgehen. Erfolgt die Herabsetzung der Wochenstundenzahlen nicht durch schulautonome Lehrplanbestimmung, hat die Schulbehörde erster Instanz eine solche Regelung zu erlassen.
+
 Bei der Schaffung zusätzlicher Unterrichtsgegenstände und bei der Veränderung bestehender Unterrichtsgegenstände ist auf das fachliche Ausbildungsziel des Lehrplanes und die folgenden Richtlinien zu achten:
 
 Richtlinien für die Bildungs- und Lehraufgabe:
@@ -58,35 +60,35 @@ Richtlinien für den Lehrstoff:
 
 Soweit sich der Lehrstoff auf Inhalte erstreckt, die nicht innerhalb der lehrplanmäßig vorgesehenen Unterrichtsgegenstände durch entsprechende Erhöhung des Stundenausmaßes abgedeckt werden können, sind folgende zusätzliche Fachgebiete vorgesehen:
 
-Fachgebiet „Fremdsprache'':
+Fachgebiet „Fremdsprache”:
 
 Eine weitere lebende Fremdsprache mit einer zum Pflichtgegenstand Englisch analogen Gestaltung des Lehrstoffes und der didaktischen Grundsätze (Lehrverpflichtungsgruppe I).
 
-Fachgebiet „Persönlichkeitsbildung'':
+Fachgebiet „Persönlichkeitsbildung”:
 
 Förderung der Persönlichkeitsentwicklung durch allgemeinbildende, musische oder berufsbezogene Unterrichtsangebote. (Hinsichtlich der Einstufung in die Lehrverpflichtungsgruppe siehe § 7 des Bundeslehrer-Lehrverpflichtungsgesetzes.)
 
-Fachgebiet „Wirtschaft und Technik'':
+Fachgebiet „Wirtschaft und Technik”:
 
 Unterrichtsangebote, die die wirtschaftliche Bildung im bezug zur jeweiligen Fachrichtung vertiefen (Lehrverpflichtungsgruppe I für die Ausbildungsbereiche Wirtschaftsingenieurwesen, Elektronische Datenverarbeitung und Organisation sowie Betriebstechnik; sonst Lehrverpflichtungsgruppe II).
 
-Fachgebiet „Recht und Politische Bildung'':
+Fachgebiet „Recht und Politische Bildung”:
 
 Unterrichtsangebote, die die rechtlichen Pflichtgegenstände vor allem im Hinblick auf die selbständige Ausübung eines Handwerkes oder gebunden Gewerbes bzw. die Politische Bildung vertiefen (Lehrverpflichtungsgruppe III).
 
-Fachgebiet „Umwelt'':
+Fachgebiet „Umwelt”:
 
 Einführende Darstellungen zur Ergänzung der technisch-naturwissenschaftlichen Bildung in allgemein-naturwissenschaftlichen Bereichen (Lehrverpflichtungsgruppe III).
 
-Fachgebiet „Spezielle Fachtheorie'':
+Fachgebiet „Spezielle Fachtheorie”:
 
 Den Ausbildungsschwerpunkt im Bereich der Fachtheorie vertiefende oder ergänzende Unterrichtsangebote mit nicht-enzyklopädischem Charakter (Lehrverpflichtungsgruppe I).
 
-Fachgebiet „Projekt'':
+Fachgebiet „Projekt”:
 
 Unterrichtsangebote, die eine gegenstandsübergreifende Vertiefung innerhalb der Fachrichtung zum Ziel haben unter Einbeziehung von fachtheoretischen sowie fachpraktischen Elementen mit Laboratoriumscharakter bzw. Konstruktionsübungen (Lehrverpflichtungsgruppe I).
 
-Fachgebiet „Allgemeine Fachtheorie'':
+Fachgebiet „Allgemeine Fachtheorie”:
 
 Einführung in technische Disziplinen, die nicht den Schwerpunkt der Fachausbildung darstellen (Lehrverpflichtungsgruppe II).
 
@@ -104,7 +106,7 @@ Um die in der Berufspraxis notwendige Fertigkeit der mündlichen Darstellung von
 
 Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
 
-Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff'' kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
+Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
 
 Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten; die Lehrstoffgebiete der einzelnen Unterrichtsgegenstände sind nicht unbedingt in der angegebenen Reihenfolge zu erarbeiten. In diesen Zusammenhängen sind Stoffverteilungspläne notwendig.
 

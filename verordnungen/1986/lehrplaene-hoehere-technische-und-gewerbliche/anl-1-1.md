@@ -14,7 +14,7 @@ Unterrichtsgegenstände)
 
 --------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *) Lehrver-
 
 Pflichtgegenstände pflich-
 
@@ -104,7 +104,9 @@ Maschinenbaues .......... 2 2 4 - - 8 I
 
 ------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ... 40 40 40 40 40 200
+Gesamtwochenstundenzahl 38- 38- 38- 38- 38-
+
+40 40 40 40 40 195
 
 25. Pflichtpraktikum ........ mindestens je vier Wochen vor
 
@@ -112,7 +114,7 @@ Eintritt in den III. und V. Jahrgang.
 
 --------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *) Lehrver-
 
 Freigegenstände pflich-
 
@@ -254,7 +256,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
 
-In vielen Teilbereichen wird auf Vorkommnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde'' zurückgegriffen werden können.
+In vielen Teilbereichen wird auf Vorkommnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde” zurückgegriffen werden können.
 
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich für die die Arbeit in Gruppen und Diskussion zweckmäßige Arbeitsformen sind.
 
@@ -376,9 +378,9 @@ Neugründung und Erwerb eines Unternehmens, Standortwahl, Wahl und Änderung der
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der österreichischen Wirtschaftspraxis. Dies bedingt u. a. die kritische Behandlung der Rolle der Medien, vor allem im Themenbereich „Marketing'' und eine geraffte Darstellung in Randbereichen wie „Handelsvermittler'', „Lagerhausbetriebe'' und „Typen der Bankbetriebe''.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der österreichischen Wirtschaftspraxis. Dies bedingt u. a. die kritische Behandlung der Rolle der Medien, vor allem im Themenbereich „Marketing” und eine geraffte Darstellung in Randbereichen wie „Handelsvermittler”, „Lagerhausbetriebe” und „Typen der Bankbetriebe”.
 
-Die anwendungsorientierte Bildungs- und Lehraufgabe erfordert zahlreiche Übungen, z.B. Berechnungen, Erstellung von Grafiken, Organigrammen und Ablaufplänen, vor allem aber im Schriftverkehr und der mündlichen Kommunikation. Besonders kommunikationsintensiv sind Themenbereiche wie „Kaufvertrag'', „Schadensabwicklung'' und „Personal''. Den Erfordernissen der Praxis entsprechend kommt es bei der Durchführung der Aufgaben neben der Angemessenheit des Inhaltes auch auf die äußere Form und auf den sprachlichen Ausdruck an. Dabei helfen praxisgerechte Unterrichtsmittel (Bücher, Fachzeitschriften, Originalvordrucke, bildliche Darstellung, EDV-Software) sowie Vorträge schulfremder Personen, Exkursionen und Lehrausgänge.
+Die anwendungsorientierte Bildungs- und Lehraufgabe erfordert zahlreiche Übungen, z.B. Berechnungen, Erstellung von Grafiken, Organigrammen und Ablaufplänen, vor allem aber im Schriftverkehr und der mündlichen Kommunikation. Besonders kommunikationsintensiv sind Themenbereiche wie „Kaufvertrag”, „Schadensabwicklung” und „Personal”. Den Erfordernissen der Praxis entsprechend kommt es bei der Durchführung der Aufgaben neben der Angemessenheit des Inhaltes auch auf die äußere Form und auf den sprachlichen Ausdruck an. Dabei helfen praxisgerechte Unterrichtsmittel (Bücher, Fachzeitschriften, Originalvordrucke, bildliche Darstellung, EDV-Software) sowie Vorträge schulfremder Personen, Exkursionen und Lehrausgänge.
 
 Der Aktivierung der Schüler und der Verbesserung der Ausdrucks- und Argumentationsfähigkeit sowie der Kreativität dienen Diskussionen, Fallstudien, Planspiele und die Simulation von Projekten einschließlich der Abfassung von Schriftstücken zu komplexeren Geschäftsfällen. Diese Aktivitäten erfolgen am zweckmäßigsten in Gruppenarbeit.
 
@@ -386,7 +388,7 @@ Zur selbständigen Informationsbeschaffung und zum selbständigen Lernen bedürf
 
 Das Erfordernis der Anwendbarkeit des Gelernten bedeutet auch, daß der Lehrstoff eines Jahrganges in den komplexeren Aufgabenstellungen der folgenden Jahrgänge wiederkehrt; liegt vor dieser Wiederkehr ein längerer Zeitraum, ist Wiederholung angezeigt.
 
-Die besondere Bedeutung des Pflichtgegenstandes „Betriebswirtschaft'' bei der Erreichung des allgemeinen Bildungszieles bedingt Absprachen mit den Lehrern anderer Unterrichtsgegenstände, sodaß diese auf dem jeweiligen Stand des betriebswirtschaftlichen Unterrichts aufbauen und praxisnahe Aufgaben auswählen können.
+Die besondere Bedeutung des Pflichtgegenstandes „Betriebswirtschaft” bei der Erreichung des allgemeinen Bildungszieles bedingt Absprachen mit den Lehrern anderer Unterrichtsgegenstände, sodaß diese auf dem jeweiligen Stand des betriebswirtschaftlichen Unterrichts aufbauen und praxisnahe Aufgaben auswählen können.
 
 Im I. bis IV. Jahrgang je drei, im V. Jahrgang zwei ein- oder zweistündige Schularbeiten.
 
@@ -476,7 +478,7 @@ Verbuchung von Löhnen und Gehältern; gesetzlich vorgeschriebene Aufzeichnungen
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit des Vorkommens in der betrieblichen Praxis, die Aktualität und der Beitrag zur Erziehung zu Verantwortung und gründlicher Arbeit. In diesem Sinne wird etwa die Kostenrechnung wegen ihrer zunehmenden Bedeutung in der Praxis besonderes Gewicht erhalten. In den Themenbereichen „Steuern'' und „Personal'' ist die Beherrschung des einschlägigen Schriftverkehrs von Bedeutung.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit des Vorkommens in der betrieblichen Praxis, die Aktualität und der Beitrag zur Erziehung zu Verantwortung und gründlicher Arbeit. In diesem Sinne wird etwa die Kostenrechnung wegen ihrer zunehmenden Bedeutung in der Praxis besonderes Gewicht erhalten. In den Themenbereichen „Steuern” und „Personal” ist die Beherrschung des einschlägigen Schriftverkehrs von Bedeutung.
 
 Hinweise auf die Verantwortung des im Rechnungswesen Tätigen und auf die steuerlichen Auswirkungen von Handlungsalternativen tragen zur Entscheidungsfreudigkeit bei.
 
@@ -600,19 +602,19 @@ Hauptkriterium für die Auswahl und Gewichtung des Lehrstoffes ist die Verwendba
 
 Das Stundenausmaß erzwingt den Verzicht auf die Begriffsbildungen Perspektivität und perspektive Kollineation sowie auf Hilfsmittel der algebraischen Geometrie.
 
-Im Themenbereich „Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle Flächen'' ist das Erkennen der für eine Objektform erforderlichen Maße von Bedeutung. Im Sinne der Berufspraxis erscheint es zweckmäßig, auch mit Hauptrissen in getrennter Lage zu arbeiten. Ferner empfiehlt es sich, auf die geometrische Erzeugung der Prismen- und Pyramidenflächen als Bewegflächen hinzuweisen.
+Im Themenbereich „Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle Flächen” ist das Erkennen der für eine Objektform erforderlichen Maße von Bedeutung. Im Sinne der Berufspraxis erscheint es zweckmäßig, auch mit Hauptrissen in getrennter Lage zu arbeiten. Ferner empfiehlt es sich, auf die geometrische Erzeugung der Prismen- und Pyramidenflächen als Bewegflächen hinzuweisen.
 
-Für den Themenbereich „Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektionen'' erweist sich das Zurückführen der Lageaufgaben über Ebenen auf das Angittern und der Maßaufgaben auf die Ermittlung der Länge einer Strecke und der Abmessungen einer ebenen Figur sowie die Bedingung für orthogonale Lage einer Geraden und einer Ebene als ökonomisch. Im Sinne der Berufspraxis erscheint es zweckmäßig, technische Objekte nicht in allgemeiner Lage darzustellen; für anschauliche Darstellungen bietet sich die Axonometrie an.
+Für den Themenbereich „Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektionen” erweist sich das Zurückführen der Lageaufgaben über Ebenen auf das Angittern und der Maßaufgaben auf die Ermittlung der Länge einer Strecke und der Abmessungen einer ebenen Figur sowie die Bedingung für orthogonale Lage einer Geraden und einer Ebene als ökonomisch. Im Sinne der Berufspraxis erscheint es zweckmäßig, technische Objekte nicht in allgemeiner Lage darzustellen; für anschauliche Darstellungen bietet sich die Axonometrie an.
 
-Im Themenbereich „Normalriß eines Kreises'' empfiehlt es sich, im I. Jahrgang auf die Einführung konjugierter Durchmesser zu verzichten. Die Verwendung eines zu einer Ellipse perspektiv affinen Kreises erweist sich vorteilhafter als Brennpunkt- und Gegenpunktkonstruktionen.
+Im Themenbereich „Normalriß eines Kreises” empfiehlt es sich, im I. Jahrgang auf die Einführung konjugierter Durchmesser zu verzichten. Die Verwendung eines zu einer Ellipse perspektiv affinen Kreises erweist sich vorteilhafter als Brennpunkt- und Gegenpunktkonstruktionen.
 
-Im Themenbereich „Ebene Schnitte von Prismen und Zylinderflächen'' ermöglichen es die genannten Abbildungen, eben Schnitte punkt- und tangentenweise zu ermitteln. Die Unterscheidung zwischen der im Raum auftretenden Parallelperspektivität und der perspektiven Affinität in der Zeichenebene ist für das Verständnis wichtig.
+Im Themenbereich „Ebene Schnitte von Prismen und Zylinderflächen” ermöglichen es die genannten Abbildungen, eben Schnitte punkt- und tangentenweise zu ermitteln. Die Unterscheidung zwischen der im Raum auftretenden Parallelperspektivität und der perspektiven Affinität in der Zeichenebene ist für das Verständnis wichtig.
 
-Im Themenbereich „Normale Axonometrie'' ist es zweckmäßig, diese als Sonderfall der im I. Jahrgang behandelten Axonometrie einzuführen. Es empfiehlt sich, ihre Anwendung auf solche Objekte zu beschränken, bei denen die Normalprojektion zu konstruktiven Vereinfachungen führt.
+Im Themenbereich „Normale Axonometrie” ist es zweckmäßig, diese als Sonderfall der im I. Jahrgang behandelten Axonometrie einzuführen. Es empfiehlt sich, ihre Anwendung auf solche Objekte zu beschränken, bei denen die Normalprojektion zu konstruktiven Vereinfachungen führt.
 
-Im Themenbereich „Kugelflächen und Drehkegelflächen'' ist es zweckmäßig, zwischen der auf der Fläche liegenden Kontur und dem in der Zeichenebene auftretenden Umriß zu unterscheiden. Gegebenenfalls genügt es, die ebenen Schnitte von Drehkegelflächen nur punkt- und tangentenweise zu ermitteln.
+Im Themenbereich „Kugelflächen und Drehkegelflächen” ist es zweckmäßig, zwischen der auf der Fläche liegenden Kontur und dem in der Zeichenebene auftretenden Umriß zu unterscheiden. Gegebenenfalls genügt es, die ebenen Schnitte von Drehkegelflächen nur punkt- und tangentenweise zu ermitteln.
 
-Im Themenbereich „Drehflächen und Wendelflächen'' ist es zweckmäßig, zwischen der auf der Fläche liegenden Kontur und dem in der Zeichenebene auftretenden Umriß zu unterscheiden. Es reicht aus, Schraubenlinien und Wendelflächen unter Verwendung gepaarter Normalprojektionen zu behandeln, wobei die Schraubachse bezüglich einer Normalprojektion projizierend ist.
+Im Themenbereich „Drehflächen und Wendelflächen” ist es zweckmäßig, zwischen der auf der Fläche liegenden Kontur und dem in der Zeichenebene auftretenden Umriß zu unterscheiden. Es reicht aus, Schraubenlinien und Wendelflächen unter Verwendung gepaarter Normalprojektionen zu behandeln, wobei die Schraubachse bezüglich einer Normalprojektion projizierend ist.
 
 In jedem Jahrgang zwei Schularbeiten.
 
@@ -756,7 +758,7 @@ Brücken, Gerüste
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Eine Abstimmung mit anderen Fächern, insbesondere mit „KÜ'' ist wichtig.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Eine Abstimmung mit anderen Fächern, insbesondere mit „KÜ” ist wichtig.
 
 - 16. ELEKTROTECHNIK UND ELEKTRONIK
 
@@ -866,7 +868,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der Praxis des Fachgebietes. Normenblätter, Modelle, Bildtafeln, Skizzenblätter und Handbücher sind wichtige Unterrichtsmittel.
 
-Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit den Lehrern der Pflichtgegenstände „Physik und angewandte Physik'', „Konstruktionsübungen'' sowie „Werkstätte'' wichtig.
+Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit den Lehrern der Pflichtgegenstände „Physik und angewandte Physik”, „Konstruktionsübungen” sowie „Werkstätte” wichtig.
 
 - 18. HOLZBEARBEITUNGSMASCHINEN
 
@@ -920,11 +922,11 @@ Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung für die Praxis des F
 
 Bildliche Darstellungen erhöhen die Anschaulichkeit des Unterrichtes.
 
-Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der Pflichtgegenstände „Mathematik und angew. Mathematik'', „Physik
+Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der Pflichtgegenstände „Mathematik und angew. Mathematik”, „Physik
 
-- u. angew. Physik'', Grundlagen des Maschinenbaues'',
+- u. angew. Physik”, Grundlagen des Maschinenbaues”,
 
-„Sägewerksanlagen'', „Technologie'', „Konstruktionsübungen'' und „Werkstätte'' besonders wichtig.
+„Sägewerksanlagen”, „Technologie”, „Konstruktionsübungen” und „Werkstätte” besonders wichtig.
 
 19. FORSTWIRTSCHAFT
 
@@ -1156,7 +1158,7 @@ Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in d
 
 Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe. Der Einsatz elektronischer Rechen- und Zeichenhilfen ist in allen Programmbereichen zu fördern.
 
-Auf die Abstimmung mit den Lehrinhalten der Pflichtgegenstände „Baukonstruktion'', „Grundlagen des Maschinenbaues'', „Holzbearbeitungsmaschinen'', „Technologie'', „Laboratorium'' und „Werkstätte'' ist besonders zu achten!
+Auf die Abstimmung mit den Lehrinhalten der Pflichtgegenstände „Baukonstruktion”, „Grundlagen des Maschinenbaues”, „Holzbearbeitungsmaschinen”, „Technologie”, „Laboratorium” und „Werkstätte” ist besonders zu achten!
 
 23. LABORATORIUM
 
@@ -1170,7 +1172,7 @@ IV. Jahrgang:
 
 V. Jahrgang:
 
-Übungen aus den Stoffgebieten „Betriebswirtschaft'', „Baukonstruktion und Holzbau'', „Elektrotechnik und Elektronik'', „Holzbearbeitungsmaschinen'' und „Technologie'' betreffend den jeweiligen Lehrstoff dieser Pflichtgegenstände.
+Übungen aus den Stoffgebieten „Betriebswirtschaft”, „Baukonstruktion und Holzbau”, „Elektrotechnik und Elektronik”, „Holzbearbeitungsmaschinen” und „Technologie” betreffend den jeweiligen Lehrstoff dieser Pflichtgegenstände.
 
 Didaktische Grundsätze:
 
@@ -1274,7 +1276,7 @@ ZWEITE LEBENDE FREMDSPRACHE
 
 Lehrstoff:
 
-Siehe Anlage 1 „LEBENDE FREMDSPRACHE''
+Siehe Anlage 1 „LEBENDE FREMDSPRACHE”
 
 Im übrigen siehe Anlage 1.
 
@@ -1293,6 +1295,8 @@ D. FÖRDERUNTERRICHT
 Siehe Anlage 1.
 
 ---------------------------------------------------------------------
+
+*) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1 Abschnitt Ia.
 
 *1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 

@@ -48,6 +48,8 @@ Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpu
 
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
 
+Ab 1. September 1996 sind durch schulautonome Lehrplanbestimmungen in den Stundentafeln die Wochenstundenzahlen in den einzelnen Jahrgängen so herabzusetzen, daß die Gesamtwochenstundenzahlen in allen Jahrgängen im Durchschnitt 39 betragen. Die Herabsetzung hat durch schulautonome Lehrplanbestimmung unter Beachtung des allgemeinen Bildungszieles, der gewerblichen Berechtigungen sowie der Erhaltung der Übertrittsmöglichkeiten zu erfolgen. Der Pflichtgegenstand Religion ist von der Herabsetzung ausgenommen, ebenso Pflichtgegenstände, die in dem jeweiligen Jahrgang nur eine Wochenstunde aufweisen. Ein Pflichtgegenstand, dessen Stundenausmaß reduziert wurde, kann mit einem bezüglich Fachgebiet und Methodik verwandten Pflichtgegenstand als zusammengefaßter Pflichtgegenstand geführt werden; aus der neuen Bezeichnung müssen die Bezeichnungen der zusammengefaßten Pflichtgegenstände hervorgehen. Erfolgt die Herabsetzung der Wochenstundenzahlen nicht durch schulautonome Lehrplanbestimmung, hat die Schulbehörde erster Instanz eine solche Regelung zu erlassen.
+
 Bei der Schaffung zusätzlicher Unterrichtsgegenstände und bei der Veränderung bestehender Unterrichtsgegenstände ist auf das fachliche Ausbildungsziel des Lehrplanes und die folgenden Richtlinien zu achten:
 
 Richtlinien für die Bildungs- und Lehraufgabe:
@@ -58,7 +60,7 @@ Richtlinien für den Lehrstoff:
 
 Soweit sich der Lehrstoff auf Inhalte erstreckt, die nicht innerhalb der lehrplanmäßig vorgesehenen Unterrichtsgegenstände durch entsprechende Erhöhung des Stundenausmaßes abgedeckt werden können, sind folgende zusätzliche Fachgebiete vorgesehen:
 
-Fachgebiet „Fremdsprache'':
+Fachgebiet „Fremdsprache”:
 
 Eine weitere lebende Fremdsprache mit einer zum Pflichtgegenstand
 
@@ -66,23 +68,23 @@ Englisch analogen Gestaltung des Lehrstoffes und der didaktischen
 
 Grundsätze (Lehrverpflichtungsgruppe I).
 
-Fachgebiet „Persönlichkeitsbildung'':
+Fachgebiet „Persönlichkeitsbildung”:
 
 Förderung der Persönlichkeitsentwicklung durch allgemeinbildende, musische oder berufsbezogene Unterrichtsangebote. (Hinsichtlich der Einstufung in Lehrverpflichtungsgruppe siehe § 7 des Bundeslehrer-Lehrverpflichtungsgesetzes.)
 
-Fachgebiet „Wirtschaft und Technik'':
+Fachgebiet „Wirtschaft und Technik”:
 
 Unterrichtsangebote, die die wirtschaftliche Bildung im bezug zur jeweiligen Fachrichtung vertiefen (Lehrverpflichtungsgruppe I für die Ausbildungsbereiche Wirtschaftsingenieurwesen, Elektronische Datenverarbeitung und Organisation sowie Betriebstechnik; sonst Lehrverpflichtungsgruppe II).
 
-Fachgebiet „Recht und Politische Bildung'':
+Fachgebiet „Recht und Politische Bildung”:
 
 Unterrichtsangebote, die die rechtlichen Pflichtgegenstände vor allem im Hinblick auf die selbständige Ausübung eines Handwerkes oder gebunden Gewerbes bzw. die Politische Bildung vertiefen (Lehrverpflichtungsgruppe III).
 
-Fachgebiet „Umwelt'':
+Fachgebiet „Umwelt”:
 
 Einführende Darstellungen zur Ergänzung der technisch-naturwissenschaftlichen Bildung in allgemein-naturwissenschaftlichen Bereichen (Lehrverpflichtungsgruppe III).
 
-Fachgebiet „Spezielle Fachtheorie'':
+Fachgebiet „Spezielle Fachtheorie”:
 
 Den Ausbildungsschwerpunkt im Bereich der Fachtheorie vertiefende
 
@@ -90,11 +92,11 @@ oder ergänzende Unterrichtsangebote mit nicht-enzyklopädischem
 
 Charakter (Lehrverpflichtungsgruppe I).
 
-Fachgebiet „Projekt'':
+Fachgebiet „Projekt”:
 
 Unterrichtsangebote, die eine gegenstandsübergreifende Vertiefung innerhalb der Fachrichtung zum Ziel haben unter Einbeziehung von fachtheoretischen sowie fachpraktischen Elementen mit Laboratoriumscharakter bzw. Konstruktionsübungen (Lehrverpflichtungsgruppe I).
 
-Fachgebiet „Allgemeine Fachtheorie'':
+Fachgebiet „Allgemeine Fachtheorie”:
 
 Einführung in technische Disziplinen, die nicht den Schwerpunkt der Fachausbildung darstellen (Lehrverpflichtungsgruppe II).
 
@@ -110,7 +112,7 @@ Um die im allgemeinen Bildungsziel geforderte sprachliche Ausdrucksfähigkeit zu
 
 Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende, schüler- und altersadäquate Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
 
-Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld betreffen, ständig beobachtet und aufnimmt und dem Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff'' kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen, wobei auch ökologische Aspekte entsprechend zu berücksichtigen sind.
+Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld betreffen, ständig beobachtet und aufnimmt und dem Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen, wobei auch ökologische Aspekte entsprechend zu berücksichtigen sind.
 
 Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten. In diesem Zusammenhang sind Stoffverteilungspläne notwendig.
 
@@ -162,7 +164,7 @@ I. Jahrgang
 
 Überblick über die religionsgeschichtliche Situation zur Zeitenwende. Jesus, sein Leben und sein Wirken, die Anfänge des Christentums. Die Entwicklung des Gemeindelebens.
 
-Die Persönlichkeit des Apostels Paulus; sein Leben und sein Wirken. Das nachpaulinische Zeitalter und die Zeit der Verfolgung bis zum „Mailänder Edikt''.
+Die Persönlichkeit des Apostels Paulus; sein Leben und sein Wirken. Das nachpaulinische Zeitalter und die Zeit der Verfolgung bis zum „Mailänder Edikt”.
 
 II. Jahrgang
 
@@ -366,7 +368,7 @@ Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
 
 - - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
 
-- - „Übersetzungsübungen'' aus anderen Sprachen in die Verkehrssprache.
+- - „Übersetzungsübungen” aus anderen Sprachen in die Verkehrssprache.
 
 Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
 
@@ -578,7 +580,7 @@ Diskussionen über Probleme, zu denen die Schüler selbständig Informationen sa
 
 Die Fähigkeit zur Analyse von Interessenkonflikten und Manipulationsversuchen wird durch Simulation gefördert, wobei die Schüler zu selbständiger Lösung angeregt werden.
 
-Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache der Lehrer der Pflichtgegenstände „Deutsch'' und „Geschichte und Sozialkunde'' wichtig.
+Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache der Lehrer der Pflichtgegenstände „Deutsch” und „Geschichte und Sozialkunde” wichtig.
 
 GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
@@ -636,7 +638,7 @@ Ordnungsmaßnahmen zur Sicherung der Lebensqualität und einer funktionierenden 
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen, der Österreichbezug und die Bereitschaft zum Beschaffen und Verarbeiten von Informationen. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie'', „Entwicklungsländer'', „Entwickelte Länder'', „Verstädterung'' und „Raumordnung''. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Regionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen, der Österreichbezug und die Bereitschaft zum Beschaffen und Verarbeiten von Informationen. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie”, „Entwicklungsländer”, „Entwickelte Länder”, „Verstädterung” und „Raumordnung”. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Regionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
 
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
 
@@ -698,7 +700,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
 
-In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde'' zurückgegriffen werden können.
+In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde” zurückgegriffen werden können.
 
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
 
@@ -894,7 +896,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Betriebspraxis. Dementsprechend wird die Unterrichtsform der Lösung praktischer Aufgaben vorherrschen.
 
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Werkstätte'' auf.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung” und „Werkstätte” auf.
 
 AKTUELLE FACHGEBIETE
 

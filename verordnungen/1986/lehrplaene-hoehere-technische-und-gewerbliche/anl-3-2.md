@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstundenzahl Lehrver-
+Wochenstundenzahl *) Lehrver-
 
 A. Pflichtgegenstände pflich-
 
@@ -72,7 +72,9 @@ Laboratorium *4) ........... - - 12 12 24 I
 
 ---------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ........ 40 40 40 40 160
+Gesamtwochenstundenzahl 38- 38- 38- 38-
+
+40 40 40 40 156
 
 16. Pflichtpraktikum ........... 8 Wochen in der unterrichtsfreien
 
@@ -166,7 +168,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur Flexibilität bei der Lösung von Problemen des Alltags und der beruflichen Praxis; daher empfiehlt sich die Bearbeitung von möglichst vielseitigen Fallbeispielen.
 
-Besonders in den Themenbereichen „Gruppe'', „Kommunikation'' und „Interaktion'' ist es nützlich, daß die sich mit einem Problem beschäftigende Schülergruppe selbst zum Objekt der Analyse wird.
+Besonders in den Themenbereichen „Gruppe”, „Kommunikation” und „Interaktion” ist es nützlich, daß die sich mit einem Problem beschäftigende Schülergruppe selbst zum Objekt der Analyse wird.
 
 In einzelnen Themenbereichen empfiehlt sich die Verwendung von Englisch als Unterrrichtssprache, insbesondere im Hinblick auf internationalen Kontakte.
 
@@ -174,7 +176,7 @@ Für das Verständnis von Managementkonzepten und -methoden erweisen sich vor al
 
 - 3. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' in Anlage 3.
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung” in Anlage 3.
 
 4. ANGEWANDTE MATHEMATIK
 
@@ -210,7 +212,7 @@ Einfaktorielle Versuchspläne (Varianzanalyse).
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Beispiele zu wählen sein. Zwecks rechtzeitiger Bereitstellung der Kenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und physikalische Chemie'', „Analytische Chemie'', „Analytisches Laboratorium'' und „Chemisch-technologisches Laboratorium''.
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Beispiele zu wählen sein. Zwecks rechtzeitiger Bereitstellung der Kenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und physikalische Chemie”, „Analytische Chemie”, „Analytisches Laboratorium” und „Chemisch-technologisches Laboratorium”.
 
 In jedem Semester eine einstündige Schularbeit.
 
@@ -258,7 +260,7 @@ Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation). Vo
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Anwendersoftware'', bei den Beispielen auf Aufgaben aus den fachlich-theoretischen Unterrichtsgegenständen. Als Programmierhilfen bewähren sich besonders graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik” und „Anwendersoftware”, bei den Beispielen auf Aufgaben aus den fachlich-theoretischen Unterrichtsgegenständen. Als Programmierhilfen bewähren sich besonders graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
 
 Für umfangreichere Programme bewährt sich Gruppenarbeit.
 
@@ -328,7 +330,7 @@ Hauptkriterien für die Lehrstoffauswahl sind zunächst die Anschaulichkeit sowi
 
 Die Anschaulichkeit wird durch Demonstrationen, bildliche Darstellungen und aktuelle Beispiele erhöht. Um Fehler zu vermeiden, erweist es sich als zweckmäßig, Rechenergebnisse durch Schätzen auf ihre Plausibilität zu überprüfen sowie die Rechengenauigkeit auf die verwendeten Meßmethoden abzustimmen. Die Aufeinanderfolge theoretischer Abschnitte und praktischer Übungen im Laboratorium erhöht die Anschaulichkeit und das Verständnis und fördert die Motivation. Die Selbständigkeit der Schüler wird erhöht, wenn nicht alle Informationen zur Problemlösung vorgegeben werden, sondern die Schüler zur Informationsbeschaffung und -auswertung angehalten und angeleitet werden.
 
-Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'' und „Analytisches Laboratorium''.
+Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie” und „Analytisches Laboratorium”.
 
 Manche Übungen im Laboratorium bedürfen der Vorbereitung durch kurze Vorbesprechungen nach dem Stand des theoretischen Unterrichtes. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Praktikumsberichtes verlangt.
 
@@ -546,7 +548,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf Problemstellungen in der beruflichen Praxis und der Beitrag zum Verständnis biochemischer Mechanismen.
 
-Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Organische Chemie und Technologie'' und „Mikrobiologie und Biotechnologie''.
+Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Organische Chemie und Technologie” und „Mikrobiologie und Biotechnologie”.
 
 - 11. MIKROBIOLOGIE UND BIOTECHNOLOGIE
 
@@ -720,7 +722,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand der Schüler sowie von den in der beruflichen Praxis gebräuchlichen Analysenverfahren.
 
-Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit dem Lehrer des Pflichtgegenstandes „Analytische Chemie''.
+Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit dem Lehrer des Pflichtgegenstandes „Analytische Chemie”.
 
 Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
 
@@ -762,7 +764,7 @@ Hauptkriterien für die Lehrstoffauswahl sind die Verwendbarkeit der experimente
 
 Den Anforderungen der Praxis entsprechend, kommt dem Einsatz molekülspektroskopischer Methoden zur Charakterisierung und Identifizierung der im Rahmen des Syntheseverfahrens gewonnenen Zwischen- und Endprodukte besondere Bedeutung zu.
 
-Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und physikalische Chemie'', „Analytische Chemie'' und „Organische Chemie und Technologie''.
+Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und physikalische Chemie”, „Analytische Chemie” und „Organische Chemie und Technologie”.
 
 - 15. CHEMISCH - TECHNOLOGISCHES LABORATORIUM
 
@@ -792,7 +794,7 @@ Methoden der Lebensmittelchemie und -technologie. Methoden der Biochemie und der
 
 Projektarbeiten:
 
-Projektstudien zum Lehrstoff der Pflichtgegenstände „Analytische Chemie'', „Anorganische Chemie und Technologie'', „Organische Chemie und Technologie'', „Biochemie'', „Mikrobiologie und Biotechnologie'' und „Verfahrenstechnik und Umwelttechnik''.
+Projektstudien zum Lehrstoff der Pflichtgegenstände „Analytische Chemie”, „Anorganische Chemie und Technologie”, „Organische Chemie und Technologie”, „Biochemie”, „Mikrobiologie und Biotechnologie” und „Verfahrenstechnik und Umwelttechnik”.
 
 Didaktische Grundsätze:
 
@@ -800,7 +802,7 @@ Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der Praxis de
 
 Für die Auswahl der Projektthemen sind die wesentlichen Kriterien die Aktualität, die Vielseitigkeit der Projektumgebung (Industrie, gewerbliche Betriebe, Hochschulinstitute, Forschungsstätten) und der fachübergreifende Aspekt der Problemstellung.
 
-Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'', „Anorganische Chemie und Technologie'', „Organische Chemie und Technologie'', „Biochemie'', „Mikrobiologie und Biotechnologie'' und „Verfahrenstechnik und Umwelttechnik''.
+Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie”, „Anorganische Chemie und Technologie”, „Organische Chemie und Technologie”, „Biochemie”, „Mikrobiologie und Biotechnologie” und „Verfahrenstechnik und Umwelttechnik”.
 
 Die Selbständigkeit der Schüler wird erhöht, wenn nicht alle Informationen zur Problemlösung vorgegeben werden, sondern die Schüler zur Informationsbeschaffung und -auswertung angehalten und angeleitet werden. Die Bearbeitung des Projektes erfolgt in organisierter, von Lehrern betreuter Teamarbeit der Schüler.
 
@@ -1010,13 +1012,15 @@ Datensicherheit. Datenschutz, Schutz geistigen Eigentums.
 
 Didaktische Grundsätze:
 
-Wie im Pflichtgegenstand „Praktische Informatik''.
+Wie im Pflichtgegenstand „Praktische Informatik”.
 
 C. FÖRDERUNTERRICHT
 
 Siehe Anlage 3.
 
 ---------------------------------------------------------------------
+
+*) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 3 Abschnitt Ia.
 
 *1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 3 abgewichen werden.
 
