@@ -1,0 +1,13 @@
+### Sonstige Leistung
+
+Vermittlungsleistungen
+
+Art. 3a. (1) Verwendet bei einer Vermittlungsleistung der Leistungsempfänger gegenüber dem Vermittler eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt die unter dieser Nummer in Anspruch genommene Vermittlungsleistung als in dem Gebiet des anderen Mitgliedstaates ausgeführt. Diese Regelung gilt nicht für die unter § 3a Abs. 6 und Abs. 10 Z 11 fallenden Vermittlungsleistungen.
+
+Beförderungsleistungen und damit zusammenhängende sonstige Leistungen
+
+(2) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgliedstaates beginnt und in dem Gebiete eines anderen Mitgliedstaates endet (innergemeinschaftliche Beförderung eines Gegenstandes), wird an dem Ort ausgeführt, an dem die Beförderung des Gegenstandes beginnt. Verwendet der Leistungsempfänger gegenüber dem Beförderungsunternehmer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt die unter dieser Nummer in Anspruch genommene Beförderungsleistung als in dem Gebiet des anderen Mitgliedstaates ausgeführt.
+
+(3) Für in § 3a Abs. 8 lit. b bezeichnete Leistungen, die im Zusammenhang mit der innergemeinschaftlichen Beförderung eines Gegenstandes stehen, gilt Abs. 1 erster Satz entsprechend.
+
+(4) Die Vermittlung der innergemeinschaftlichen Beförderung eines Gegenstandes wird an dem Ort erbracht, an dem die Beförderung des Gegenstandes beginnt.
