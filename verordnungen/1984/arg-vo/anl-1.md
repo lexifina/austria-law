@@ -1270,6 +1270,10 @@ Durchsehen; Expedition von Filmen.
 
 Bedienung der Vorführanlage sowie die Beschäftigung des für die Durchführung des Kinobetriebes unbedingt erforderlichen Personals.
 
+- 4. Berufsbegleitende Fachhochschul- Studiengänge
+
+Alle Tätigkeiten, die zur Betreuung der Teilnehmer dieser Studiengänge unbedingt erforderlich sind, an Samstagen bis 18.00 Uhr sowie im Rahmen von Wochenend-Blockseminaren an höchstens zwei Sonntagen im Semester pro Studiengang von 8.00 bis 16.00 Uhr. Jedoch darf ein einzelner Arbeitnehmer zur Betreuung mehrerer Studiengänge insgesamt nur an höchstens sechs Sonntagen pro Jahr beschäftigt werden.
+
 XV. Gesundheitswesen und Sanitärdienste
 
 - 1. Heil- und Pflegeanstalten (Krankenanstalten), Kuranstalten Alle Tätigkeiten in Gesundheitsberufen und sonstige Tätigkeiten, die aus medizinischen Gründen zur Fortführung der Therapien und zur Aufrechterhaltung des Betriebes unbedingt erforderlich sind.
