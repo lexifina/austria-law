@@ -12,7 +12,7 @@ A. Die Verwaltung der
 
 - 3. Fachbücherei (soweit sie von der Lehrerbücherei getrennt verwaltet wird und mindestens 1 000 Bände umfaßt),
 
-- 4. audio-visuellen Unterrichtsbehelfe,
+- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen und Berufspädagogischen Akademien),
 
 - 5. Laboratorien an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen sowie an der Bundesfachschule für Technik.
 
