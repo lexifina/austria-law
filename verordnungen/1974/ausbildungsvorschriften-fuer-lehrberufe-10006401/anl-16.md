@@ -220,19 +220,19 @@ Vorschriften
 
 Die angeführten Fertigkeiten und Kenntnisse sind den Lehrlingen spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 
-## Verhältniszahlen
+Verhältniszahlen
 
 Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
 
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+1 bis 2 fachlich einschlägig ausgebildete Personen ...... 2 Lehrlinge
 
-2 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen ............ 3 Lehrlinge
 
-3-5 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen ............ 4 Lehrlinge
 
 auf je weitere 3 fachlich einschlägig
 
-ausgebildete Personen 1 weiterer Lehrling
+ausgebildete Personen ........................... 1 weiterer Lehrling
 
 Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens ein Jahr ersetzt wurde.
 

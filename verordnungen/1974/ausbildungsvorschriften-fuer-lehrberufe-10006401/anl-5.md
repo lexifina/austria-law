@@ -198,15 +198,15 @@ Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in de
 
 Verhältniszahlen
 
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+1 bis 2 fachlich einschlägig ausgebildete Personen ...... 2 Lehrlinge
 
-2 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen .......... 3 Lehrlinge
 
-3-5 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen .......... 4 Lehrlinge
 
 auf je weitere 3 fachlich einschlägig
 
-ausgebildete Personen 1 weiterer Lehrling
+ausgebildete Personen ........................... 1 weiterer Lehrling
 
 Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens ein Jahr ersetzt wurde.
 
