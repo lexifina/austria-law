@@ -152,7 +152,7 @@ Aktiengesellschaft der Kohlenwertstoff-Verbände, Bochum;
 
 ## ferner mit allen dazugehörigen Aktiven und Passiven:
 
-der Betrieb Kupferbergbau Mitterberg der Studiengesellschaft Deutscher Kupferbergbau Ges.m.b.H., Berlin,
+Betrieb Kupferbergbau Mitterberg der Studiengesellschaft Deutscher Kupferbergbau Ges. m. b. H., Eisleben,
 
 der Betrieb Aluminiumwerk Mattighofen-Ranshofen der Vereinigten Aluminiumwerke Aktiengesellschaft, Berlin,
 
