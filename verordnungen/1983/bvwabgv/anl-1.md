@@ -62,9 +62,11 @@ Euro
 
 - 14. Erteilung einer Verlängerung der Aufenthaltsberechtigung (§ 2 Abs. 1 Fremdenpolizeigesetz, BGBl. Nr. 75/1954) 3,20
 
-- 15. Aufschub der Vollstreckung eines Aufenthaltsverbotes (§ 6 Abs. 2 Fremdenpolizeigesetz) 16,30
+- 15. Aufschub einer Vollstreckung eines Aufenthaltsverbotes (§ 40 FrG 1997) 16,30
 
-- 16. Erteilung einer Bewilligung nach § 6 Abs. 1 Fremdenpolizeigesetz 16,30
+- 16. Erteilung einer Bewilligung nach § 41 FrG 1997 (Wiedereinreisebewilligung) 16,30
+
+- 16a. Erteilung eines Niederlassungsnachweises (§ 24 FrG 1997) 38,00
 
 - 17. Erteilung
 
@@ -72,7 +74,7 @@ Euro
 
 - b) einer Meldebestätigung gemäß § 19 Abs. 1 und Abs. 2 erster Satz, Meldegesetz 1991 2,10
 
-  - c) einer Auskunft gemäß § 20 Abs. 1 Meldegesetz 1991 ..............................................
+  - c) einer Auskunft gemäß § 20 Abs. 1 Meldegesetz 1991
 
 - aa) für die erste in die Auskunft aufzunehmende Person 5,45
 
@@ -82,7 +84,7 @@ Euro
 
 - 19. Berücksichtigung einer abweichenden Schreibweise des Familiennamens oder Vornamens (§ 11 PStG) 3,20
 
-- 20. Ausstellung einer Personenstandsurkunde (§ 31 PStG) 2,10
+- 20. Ausstellung einer Personenstandsurkunde (§ 31 PStG) .. 2,10
 
 - 21. Erteilung von Abschriften aus einem Personenstandsbuch oder einer Altmatrik mit Ausnahme von Abschriften aus dem früheren Familienbuch (§ 36 PStG) 2,10
 
@@ -94,7 +96,7 @@ Euro
 
 - b) bei gleichzeitiger Einsicht mehrerer Personenstandsbücher oder Altmatriken jedoch höchstens 3,20
 
-- 24. Erteilung von wöchentlichen Verzeichnissen der beurkundeten Personenstandsfälle (§ 37 Abs. 4 PStG) 1,80
+- 24. Erteilung von wöchentlichen Verzeichnissen der beurkundeten Personenstandsfälle (§ 37 Abs. 4 PStG) .. 1,80
 
 Die Verwaltungsabgabe beträgt S 5, wenn das wöchentliche Verzeichnis keinen beurkundeten Personenstandsfall enthält.
 
@@ -2262,7 +2264,7 @@ Maßgebend ist bei den Motoren die Gesamtzahl der Kilowatt, die zum Betrieb der 
 
 - a) bei Verwendung von Motoren von mehr als 40 Kilowatt 490
 
-- b) bei Verwendung von Motoren von 20 bis 40 Kilowatt 218
+- b) bei Verwendung von Motoren von 20 bis 40 Kilowatt . 218
 
 - c) bei Verwendung sonstiger Motoren 43
 
@@ -2274,7 +2276,7 @@ Die Berechtigung (Anm.: richtig: Berechnung) ist nach der Vorschrift des letzten
 
 - 445. Erteilung der Genehmigung auf Verminderung des Prozentsatzes der Vorräte an Erdöl und Erdölprodukten, die aus technischen Gründen auch im ernstesten Notfall nicht verfügbar sind (§ 8 Abs. 2 des Erdöl-Bevorratungs- und Meldegesetzes 1982) 32,70
 
-- 446. Erteilung einer Erlaubnis für Abfallsammler und behandler (§ 15 des Abfallwirtschaftsgesetzes AWG, BGBl. Nr. 325/1990, in der Fassung des Bundesgesetzes BGBl. Nr. 715/1992) 109
+- 446. Erteilung einer Erlaubnis für Abfallsammler und behandler (§ 15 des Abfallwirtschaftsgesetzes – AWG, BGBl. Nr. 325/1990, in der Fassung des Bundesgesetzes BGBl. Nr. 715/1992) 109
 
 - 447. Genehmigung der Errichtung sowie der Inbetriebnahme von Abfall- und Altölbehandlungsanlagen (§ 28 AWG) 54,50
 
@@ -2294,4 +2296,6 @@ Die Berechtigung (Anm.: richtig: Berechnung) ist nach der Vorschrift des letzten
 
 - d) über 10 000 Tonnen 490
 
-- 452. Erteilung einer Zulassung nach §§ 17 ff Regionalradiogesetz RRG, BGBl. Nr. 506/1993 490
+- 452. Erteilung einer Zulassung nach §§ 17 ff Regionalradiogesetz – RRG, BGBl. Nr. 506/1993 490
+
+- 453. Entscheidung über das Vorliegen des überwiegend öffentlichen oder erheblich persönlichen Interesses und Kennzeichnung des Kraftfahrzeuges im Sinne des § 14 Absatz 3 Immissionsschutzgesetz-Luft (IG-L) 180,00
