@@ -1422,11 +1422,7 @@ Journaldienst in der Zentrale durch einen Mitarbeiter an Wochenenden und Feierta
 
 XVII. Handel
 
-- 1. Verkaufstätigkeiten an Samstagen
-
-  - a) Alle Tätigkeiten in Verkaufsstellen im Sinne des § 1 Abs. 1 bis 3 des Ladenschlußgesetzes, BGBl. Nr. 156/1958, soweit die jeweils geltenden Ladenschlußvorschriften ein Offenhalten dieser Verkaufsstellen vorsehen;
-
-  - b) das Feilbieten im Umherziehen gemäß § 53 Abs. 1 GewO 1973, soweit die geltenden Ladenschlußvorschriften eine solche Tätigkeit zulassen.
+- 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
 
 - 1a. Inventurarbeiten an Samstagen
 
