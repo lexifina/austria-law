@@ -1032,7 +1032,7 @@ XI. Verkehr
 
   - 1. a) Eisenbahnen im Sinne des Eisenbahngesetzes 1957:
 
-Haupt- und Nebenbahnen, Straßenbahnen sowie Haupt- und Kleinseilbahnen
+Haupt- und Nebenbahnen, Straßenbahnen, Oberleitungsomnibusse
 
   - b) Unternehmungen im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62
 
@@ -1040,7 +1040,9 @@ Haupt- und Nebenbahnen, Straßenbahnen sowie Haupt- und Kleinseilbahnen
 
   - d) Kraftfahrlinienbetriebe im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999
 
-  - e) Schlepplifte im Sinne des § 276 GewO 1994, BGBl. Nr. 194
+  - e) Seilbahnen im Sinne des Seilbahngesetzes 2003, BGBl. I Nr. 103:
+
+Haupt- und Kleinseilbahnen, Schlepplifte
 
   - f) Schlaf-(Liege)Wagen- und Speisewagenbetriebe
 
@@ -1218,7 +1220,7 @@ Beaufsichtigung des Betriebes; Betreuung der Kassa;
 
 Badeaufsicht; Betreuung der technischen Anlagen; Wartung der Sauna; Reinigung; Verleih von Sportgeräten, Badewäsche, Liegestühlen usw.; Schwimmunterricht an Samstagen bis 18 Uhr;
 
-Massage und Fußpflege während der zulässigen Betriebszeiten.
+Fußpflege, Kosmetik und Massage während der zulässigen Betriebszeiten.
 
 - 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und -verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
 
@@ -1362,7 +1364,7 @@ Feldkirch
 
 an Samstagen bis 20 Uhr, an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einschließlich der Abschluß- und Reinigungsarbeiten.
 
-- 7. Immobilientreuhänder (§§ 259, 263 GewO 1973)
+- 7. Immobilientreuhänder (§ 117 GewO 1994)
 
   - a) Die Vermietung von Appartements, die dem Fremdenverkehr dienen;
 
@@ -1456,7 +1458,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung von Wahlen, Volksabsti
 
 - 19. Banken im Internationalen Zentrum Wien
 
-Bankgeschäfte im Sinne des § 1 Abs. 2 des Kreditwesengesetzes, BGBl. Nr. 63/1979, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
+Bankgeschäfte im Sinne des § 1 Abs. 2 des Bankwesengesetzes, BGBl. Nr. 532/1993, an jenen Feiertagen, die nach den bei den internationalen Organisationen geltenden Regelungen als Werktag anzusehen sind.
 
 - 20. Kreditkartenunternehmen
 
@@ -1489,6 +1491,10 @@ Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können,
 - 25. Betrieb eines Call-Shops
 
 Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikationsdienstleistungen mit zugehöriger Beratung und Betreuung zwischen befugten Betreibern und Kunden.
+
+- 26. Fußpfleger, Kosmetiker und Masseure
+
+Alle Tätigkeiten, die zur Betreuung der Gäste oder Kunden erforderlich sind, in Hotels sowie in Wellnessbetrieben, soweit sie nicht bereits durch Abschnitt XIII Z 6 erfasst werden (Fitnessstudios, Solarien, Sonnenbäder und vergleichbare Freizeit- und Fremdenverkehrseinrichtungen).
 
 XVII. Handel
 
@@ -1530,7 +1536,7 @@ Kabaretts und Zirkussen (XIV/1a);
 
   - h) in Heil- und Pflegeanstalten (Krankenanstalten) und Kuranstalten (XV/1);
 
-  - i) bei Haupt- und Kleinseilbahnen (XI/1a) sowie bei Schleppliften (XI/1e);
+  - i) bei Seilbahnen (XI/1e);
 
   - j) in Verkaufsstellen für Devotionalien in Wallfahrtsorten;
 
@@ -1538,7 +1544,7 @@ Kabaretts und Zirkussen (XIV/1a);
 
   - l) in Trafiken, soweit im Zeitpunkt des Inkrafttretens des Arbeitsruhegesetzes, BGBl. Nr. 144/1983, von der Monopolverwaltungsstelle Verschleißzeiten in Zeiten der Arbeitsruhe festgelegt sind;
 
-  - m) das Feilbieten im Umherziehen gemäß § 53 Abs. 1 GewO 1973 im jeweils erforderlichen Ausmaß.
+  - m) das Feilbieten im Umherziehen gemäß den §§ 53 Abs. 1 und 53a GewO 1994
 
 - 3. Blumengroßhandel
 
