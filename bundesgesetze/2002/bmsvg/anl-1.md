@@ -74,8 +74,6 @@ B. Unversteuerte Rücklagen 1)
 
 C. Rückstellungen
 
-I. Andere Rückstellungen 1)
-
 D. Verbindlichkeiten 1)
 
 E. Rechnungsabgrenzungsposten
