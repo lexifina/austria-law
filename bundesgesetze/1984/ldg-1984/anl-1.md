@@ -16,6 +16,26 @@ Artikel I
 
 (5) Fremdsprachlehrer der Verwendungsgruppe L 3, die sich am 1. Jänner 1991 im Dienststand befunden haben, erfüllen die Ernennungserfordernisse für die Verwendungsgruppe L 2b 1, wenn sie eine Zusatzprüfung für Fremdsprachlehrer ablegen.
 
+(6) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs. 7 bis 10.
+
+(7) Personen mit einem Diplom, das zum unmittelbaren Zugang zu einem Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, erfüllen die entsprechenden besonderen Ernennungserfordernisse für eine Verwendung, die diesem Beruf im wesentlichen entspricht, wenn
+
+- 1. diese Entsprechung gemäß Abs. 9 festgestellt worden ist und
+
+  - 2. a) eine Anerkennung gemäß Abs. 9 ohne Festlegung zusätzlicher Erfordernisse ausgesprochen worden ist oder
+
+  - b) die in der Anerkennung gemäß Abs. 9 festgelegten zusätzlichen Erfordernisse erbracht worden sind.
+
+(8) Diplome nach Abs. 7 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 1 Buchstabe a der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG, ABl. Nr. L 19/1989, 16).
+
+(9) Die landesgesetzlich hiezu berufene Behörde hat auf Antrag eines inländischen Bewerbers oder auf Antrag eines anderen Bewerbers gemäß Abs. 6 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
+
+- 1. ob ein im Abs. 7 genannter Beruf im öffentlichen Dienst des Herkunftslandes der angestrebten Verwendung im wesentlichen entspricht und
+
+- 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung zusätzliche Erfordernisse nach Art. 4 der im Abs. 8 genannten Richtlinie festzulegen.
+
+(10) Auf das Verfahren gemäß Abs. 9 ist das AVG anzuwenden. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Betreffenden zu erlassen.
+
 Artikel II
 
 - 1. VERWENDUNGSGRUPPE L 1
