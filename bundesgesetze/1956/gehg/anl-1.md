@@ -2,11 +2,11 @@ Anlage
 
 -------------------
 
-zu § 12 Abs. 2a Z 2
+zu § 12 Abs. 2a Z 3
 
 des Gehaltsgesetzes 1956
 
-Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2a Z 2 des Gehaltsgesetzes 1956 beträgt:
+Das Höchstausmaß für die Berücksichtigung der Zeit des Hochschulstudiums nach § 12 Abs. 2a Z 3 des Gehaltsgesetzes 1956 beträgt:
 
 - a) sieben Jahre für die Studienrichtungen Chemie, Nachrichtentechnik und Elektrotechnik;
 
