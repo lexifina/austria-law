@@ -1,0 +1,217 @@
+### Anlage 5
+
+Abfallfraktionen
+
+## Teil 1
+
+Gefährliche Abfälle
+
+Die folgende Tabelle fasst die wichtigsten, bei der Altautoverwertung anfallenden gefährlichen Abfälle zusammen. Abgesehen von den nicht trockengelegten Altfahrzeugen (35203) lassen sich folgende relevante Fraktionen unterscheiden:
+
+____________________________________________________________________
+
+Schlüssel-
+
+nummer Bezeichnung Erläuterung
+
+____________________________________________________________________
+
+35205 Kühl- und Klimageräte mit FCKW-, Ausgebaute
+
+FKW- und KW-haltigen Klimaanlage mit
+
+Kältemitteln (zB Propan, Butan) Kältemittel
+
+____________________________________________________________________
+
+35207 Leiterplatten bestückt
+
+____________________________________________________________________
+
+35211 Flüssigkristallanzeigen (LCD)
+
+____________________________________________________________________
+
+35322 Bleiakkumulatoren Starterbatterie
+
+____________________________________________________________________
+
+54102 Altöl Motor- und
+
+Getriebeöl
+
+____________________________________________________________________
+
+54104 Kraftstoffe (zB Benzine) mit
+
+einem Flammpunkt unter 55 °C
+
+____________________________________________________________________
+
+54108 Heizöle, Kraftstoffe (Dieselöle)
+
+mit einem Flammpunkt über 55 °C
+
+____________________________________________________________________
+
+54118 Hydrauliköle, halogenfrei
+
+____________________________________________________________________
+
+54119 Hydrauliköle, halogenhaltig
+
+____________________________________________________________________
+
+54120 Bremsflüssigkeit
+
+____________________________________________________________________
+
+54928 gebrauchte Öl- und Luftfilter
+
+____________________________________________________________________
+
+55205 FCKW-hältige Kälte-, Treib- u. Kältemittel aus der
+
+Lösemittel Klimaanlage
+
+abgesaugt
+
+____________________________________________________________________
+
+55374 Lösemittel-Wasser-Gemische oder Kühlflüssigkeit,
+
+halogenierte Lösemittel Scheibenreiniger
+
+____________________________________________________________________
+
+59102 Sprengstoff- und Munitionsabfälle Airbag-Auslöser
+
+____________________________________________________________________
+
+59802 Gase in Stahldruckflaschen Flüssiggastanks
+
+____________________________________________________________________
+
+Sofern andere gefährliche Abfälle anfallen, sind diese zusätzlich anzuführen.
+
+Nicht gefährliche Abfälle
+
+____________________________________________________________________
+
+Fraktions-
+
+nummer Bezeichnung Erläuterung
+
+____________________________________________________________________
+
+1 Altmetalle und zur Altmetalle,
+
+Wiederverwendung ausgebaute insbesondere
+
+Fahrzeugteile Eisenschrott,
+
+Aluminium, Blei
+
+(Wuchtgewichte)
+
+Alle Teile, die zum
+
+Zweck der
+
+Wiederverwendung
+
+demontiert werden,
+
+unbeschadet ihrer
+
+Zusammensetzung
+
+____________________________________________________________________
+
+2 Demontierte Kunststoffteile Teile, wie
+
+(inkl. Werkstoffverbunde mit insbesondere
+
+dieser Hauptkomponente) Stoßfänger,
+
+Armaturenbretter,
+
+Behälter
+
+____________________________________________________________________
+
+3 Demontierte Gummi-, Leder-, Holz- Teile, wie
+
+und Textilteile (inkl. insbesondere
+
+Werkstoffverbunde mit diesen Sitze, Fußmatten,
+
+Hauptkomponenten) Verkleidungen
+
+____________________________________________________________________
+
+4 Demontierte Altreifen ohne Felge
+
+____________________________________________________________________
+
+5 Demontierte Altreifen mit Felge
+
+____________________________________________________________________
+
+6 Glas insbesondere
+
+Scheiben,
+
+Blinkergläser
+
+____________________________________________________________________
+
+7 Sonstige nicht gefährliche
+
+Abfälle aus der
+
+Altfahrzeugbehandlung
+
+____________________________________________________________________
+
+8 Übergebene Restkarossen
+
+____________________________________________________________________
+
+Teil 2
+
+Abfälle aus dem Shredderprozess
+
+____________________________________________________________________
+
+Fraktions-
+
+nummer Bezeichnung Erläuterung
+
+____________________________________________________________________
+
+9 Eisenmetallschrott
+
+____________________________________________________________________
+
+10 Nichteisen-Metallschrott
+
+____________________________________________________________________
+
+11 Shredderschwerfraktion
+
+____________________________________________________________________
+
+12 Shredderleichtfraktion
+
+metallreich zur weiteren
+
+Behandlung zur Rückgewinnung von
+
+Metallfraktionen
+
+____________________________________________________________________
+
+13 Shredderleichtfraktion
+
+____________________________________________________________________
