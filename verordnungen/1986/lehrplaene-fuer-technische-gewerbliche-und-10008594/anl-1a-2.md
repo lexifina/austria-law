@@ -1,158 +1,150 @@
-Anlage 1A.6.6
+Anlage 1A.4.3
 
--------------
+---------------
 
-## LEHRPLAN DER FACHSCHULE FÜR REPRODUKTIONS- UND DRUCKTECHNIK
+LEHRPLAN DER FACHSCHULE FÜR MASCHINENBAU
 
-## Ausbildungszweig Drucktechnik
+Ausbildungszweig Fertigungstechnik
 
 I. STUNDENTAFEL
 
-(Gesamtstundenanzahl und Stundenausmaß der einzelnen
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
 
 Unterrichtsgegenstände)
 
-__________________________________________________________________
+---------------------------------------------------------------------
 
 Wochenstunden Lehrver-
 
-Pflichtgegenstände Klasse Summe pflich-
+A. Pflichtgegenstände *1) pflich-
 
-1. 2. 3. 4. tungs-
+Klasse tungs-
 
-gruppe
-
-__________________________________________________________________
-
-1 Religion ..................... 2 2 2 2 8 (III)
-
-2 Deutsch ...................... 3 2 2 2 9 (I)
-
-3 Lebende Fremdsprache (Englisch)2 2 - - 4 (I)
-
-4 Geschichte ................... - 2 - - 2 (III)
-
-5 Geographie und
-
-Wirtschaftskunde ............. 2 - - - 2 (III)
-
-6 Wirtschaftliche Bildung,
-
-Rechtskunde und
-
-Politische Bildung ........... - - 2 2 4 III
-
-7 Leibesübungen ................ 2 2 2 2 8 (IVa)
-
-8 Mathematik und
-
-angewandte Mathematik ........ 4 2 - - 6 (I)
-
-9 Physik und angewandte Physik . 2 2 - - 4 (II)
-
-10 Chemie, angewandte Chemie
-
-und Umwelttechnik ............ - 2 2 - 4 II
-
-11 Elektronische Datenverarbeitung
-
-und angewandte elektronische
-
-Datenverarbeitung ............ - 2 - - 2 I
-
-12 Allgemeine
-
-Betriebswirtschaftslehre *1) . - - 2 2 4 I
-
-13 Betriebswirtschaftslehre
-
-der Reproduktions- und
-
-Drucktechnik *2) ............. - - - 2 2 I
-
-14 Bedruckstofftechnologie ...... - - 2 - 2 I
-
-15 Bildtechnologie .............. - - - 2 2 I
-
-16 Reproduktions und
-
-Drucktechnologie *3) ......... - - - 8 8 I
-
-17 Meß- und Prüftechnik *3) ..... - - 2 2 4 I
-
-18 Betriebstechnik............... - - 4 2 6 I
-
-19 Fachkunde und Werkstätte .... 21 22 20 14 77 V
-
-_________________________________________________________________
-
-Gesamtwochenstundenzahl .. 38 40 40 40 158
-
-20 Pflichtpraktikum mindestens vier Wochen vor
-
-Eintritt in die letzte Klasse.
-
-_________________________________________________________________
-
-Wochenstunden Lehrver-
-
-Freigegenstände *6) Klasse pflich-
-
-1. 2. 3. 4. tungs-
-
-gruppe
-
-__________________________________________________________________
-
-Stenotypie ..................... 2 2 - - (V)
-
-Lebende Fremdsprache (Englisch) - - 2 2 (I)
-
-Grundlagen des Maschinenbaues *4) 2 - - - I
-
-Rechnerunterstütztes
-
-betriebliches Rechnungswesen .... - - 2 2 I
-
-Aktuelle Fachgebiete ............ - - 2 2 I bis VI
-
-__________________________________________________________________
-
-Unverbindliche Übungen *6)
-
-__________________________________________________________________
-
-Leibesübungen (bis zu) 2 2 2 2 (IVa)
-
-__________________________________________________________________
-
-Förderunterricht *6)
-
-__________________________________________________________________
-
-Deutsch ........................ *5) (I)
-
-Lebende Fremdsprache (Englisch) *5) (I)
-
-Mathematik und
-
-angewandte Mathematik .......... *5 (I)
+1. 2. 3. 4. Summe gruppe
 
 ---------------------------------------------------------------------
 
-*1) Einschließlich Rechnungswesen, Schriftverkehr. *2) Einschließlich Kalkulation sowie Verlags- und Zeitungswesen. *3) Mit Übungen.
+1. Religion ........................ 2 2 2 2 8 (III)
 
-*4) Mit Konstruktionsübungen.
+2. Deutsch ......................... 3 2 2 2 9 (I)
 
-*5) Bei Bedarf in jeder Klasse, in der der entsprechende
+3. Englisch ........................ 2 2 - - 4 (I)
 
-Pflichtgegenstand vorgesehen ist, je 1 oder 2 Kurse zu jeweils höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+4. Geschichte ...................... - - 2 - 2 (III)
 
-*6) Siehe Anlage 1A, Abschnitt Ia.
+5. Geographie und Wirtschaftskunde.. 2 - - - 2 (III)
+
+6. Wirtschaftliche Bildung,
+
+Rechtskunde und Politische
+
+Bildung ......................... - 2 2 4 III
+
+7. Leibesübungen ................... 2 2 2 2 8 (IVa)
+
+8. Mathematik und angewandte
+
+Mathematik ...................... 4 2 - - 6 (I)
+
+9. Physik und angewandte Physik .... 2 2 - - 4 (II)
+
+10. Chemie, angewandte Chemie und
+
+Umwelttechnik ................... 2 1 - - 3 II
+
+11. Elektronische Datenverarbeitung
+
+und angewandte elektronische
+
+Datenverarbeitung ............... - 2 - - 2 I
+
+12. Mechanik ........................ 3 2 1 - 6 (I)
+
+13. Fertigungstechnik ............... 3 2 2 2 9 I
+
+14. Maschinenelemente ............... - 2 1 1 4 I
+
+15. Betriebstechnik ................. - - - 2 2 I
+
+16. Elektrotechnik .................. - - 2 - 2 I
+
+17. Werkzeugbau ..................... - - 3 2 5 I
+
+18. Konstruktionsübungen ............ 3 3 3 3 12 I
+
+19. Werkstättenlaboratorium ......... - - - 4 4 III
+
+20. Werkstätte ...................... 9 14 16 16 55 (Va)
+
+---------------------------------------------------------------------
+
+Gesamtwochenstundenzahl.......... 37 38 38 38 151
+
+21. Pflichtpraktikum ................ mindestens vier Wochen vor
+
+Eintritt in die 4. Klasse.
+
+---------------------------------------------------------------------
+
+Wochenstunden Lehrver-
+
+B. Freigegenstände *1) pflich-
+
+Klasse tungs-
+
+1. 2. 3. 4. gruppe
+
+---------------------------------------------------------------------
+
+Darstellende Geometrie .............. 3 - - - (I)
+
+Englisch ............................ - - 2 2 (I)
+
+---------------------------------------------------------------------
+
+Wochenstunden Lehrver-
+
+C. Unverbindliche Übungen *1) pflich-
+
+Klasse tungs-
+
+1. 2. 3. 4. gruppe
+
+---------------------------------------------------------------------
+
+Leibesübungen ....................... 2 2 2 2 (IVa)
+
+---------------------------------------------------------------------
+
+Wochenstunden Lehrver-
+
+D. Förderunterricht *1) pflich-
+
+Klasse tungs-
+
+1. 2. 3. 4. gruppe
+
+---------------------------------------------------------------------
+
+Deutsch .............................. *2) *2) *2) *2) (I)
+
+Englisch ............................. *2) *2) *2) *2) (I)
+
+Mathematik und angewandte
+
+Mathematik ........................... *2) *2) *2) *2) (I)
+
+Mechanik ............................. *2) *2) *2) *2) (I)
+
+---------------------------------------------------------------------
+
+*1) Siehe Anlage 1A, Abschnitt Ia.
+
+*2) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
-Siehe Anlage 1 A.
+Siehe Anlage 1A.
 
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -168,19 +160,17 @@ Siehe Anlage 1A.
 
 ## EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
 
-## A. PFLICHTGEGENSTÄNDE
+## A. Pflichtgegenstände
 
 2. DEUTSCH
 
 Siehe Anlage 1A.
 
-- 3. LEBENDE FREMDSPRACHE
+3. ENGLISCH
 
-(Englisch)
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)“ in Anlage 1A.
 
-Siehe Anlage 1A.
-
-4.GESCHICHTE
+4. GESCHICHTE
 
 Siehe Anlage 1A.
 
@@ -188,11 +178,9 @@ Siehe Anlage 1A.
 
 Siehe Anlage 1A.
 
-## 6. WIRTSCHAFTLICHE BILDUNG,
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
-RECHTSKUNDE UND POLITISCHE BILDUNG
-
-Siehe Anlage 1A.6.5
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A.
 
 7. LEIBESÜBUNGEN
 
@@ -200,230 +188,346 @@ Siehe Anlage 1A.
 
 - 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 
-Siehe Anlage 1A.6.5
+Siehe Anlage 1A.4.1.
 
 - 9. PHYSIK UND ANGEWANDTE PHYSIK
 
-Siehe Anlage 1A.6.5
+Siehe Anlage 1A.4.1.
 
 - 10. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
 
-Siehe Anlage 1A.6.5
+Siehe Anlage 1A.3.1.
 
-- 11. ELEKTRONISCHE DATENVERARBEITUNG UND
+- 11. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE
 
-ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+ELEKTRONISCHE DATENVERARBEITUNG
 
-Siehe Anlage 1C.2.5
+Siehe Anlage 1A.3.1.
 
-- 12. ALLGEMEINE BETRIEBSWIRTSCHAFTSLEHRE
+12. MECHANIK
 
-Siehe Anlage 1A.6.5
+Siehe Anlage 1A.4.1.
 
-- 13. BETRIEBSWIRTSCHAFTSLEHRE DER
-
-REPRODUKTIONS- UND DRUCKTECHNIK
-
-Siehe Anlage 1A.6.5
-
-- 14. BEDRUCKSTOFFTECHNOLOGIE
-
-Siehe Anlage 1A.6.5
-
-15. BILDTECHNOLOGIE
-
-Siehe Anlage 1A.6.5
-
-- 16. REPRODUKTIONS- UND DRUCKTECHNOLOGIE
-
-Siehe Anlage 1A.6.5
-
-- 17. MESS- UND PRÜFTECHNIK
-
-Siehe Anlage 1A.6.5
-
-18. BETRIEBSTECHNIK
-
-Siehe Anlage 1A.6.5
-
-- 19. FACHKUNDE UND WERKSTÄTTE
+13. FERTIGUNGSTECHNIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe gewandt handhaben und instandhalten können. Er soll facheinschlägige Erzeugnisse des grafischen Bereiches unter Bedachtnahme auf die Eigenschaften der Werk-, Betriebs- und Hilfsstoffe selbständig herstellen können.
-
-Der Schüler soll die einschlägigen Sicherheitsund Unfallverhütungsvorschriften kennen und beachten.
+Siehe Anlage 1A.4.1.
 
 Lehrstoff:
 
-- 1. Klasse (21 Wochenstunden):
+- 1. Klasse:
 
-Grundausbildung:
+Siehe Anlage 1A.4.1.
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Reproduktions- und Drucktechnik (Berufsorientierung, Entwicklung, Aufgaben, Druckverfahren).
+- 2. Klasse:
 
-Siebdruck - Siebdruckformenherstellung:
+Siehe Anlage 1A.4.1.
 
-Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Schneide- und Kopiermaterialien, Reinigungsmittel). Siebdruckrahmen (Bespannung, Reinigung). Siebdruckschablonen (Arten, Herstellung). Kopiervorlagen (Arten, Herstellung).
+Zusätzlich: „Verbundstoffe“ im Themenbereich Werkstoffe.
 
-Siebdruck - Handsiebdruck:
+- 3. Klasse:
 
-Maschinen und Geräte (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe). Drucken mit dem Handsiebdrucktisch.
+Siehe Anlage 1A.4.1.
 
-Druck - Andruck und Kleinoffsetdruck:
+- 4. Klasse:
 
-Verfahrensmerkmale, Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe, Reinigungsmittel). Flachdruckformen (Arten, Behandlung). Farbmischübungen. Andrucken mit Flachbett-Andruckpressen. Drucken mit Kleinoffsetdruckmaschinen.
+Spannvorrichtungen:
 
-Druck - Hochdruck:
+Arten und Anwendungsbereiche.
 
-Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe, Reinigungsmittel). Hochdruckformen (Arten, Behandlung). Drucken von Merkantildrucksorten mit Tiegeldruckpressen.
+Werkzeugmaschinen:
 
-- 2. Klasse (22 Wochenstunden):
+Bohr-, Dreh-, Fräs- und Schleifmaschinen. CNC-Maschinen;
 
-Siebdruck - Siebdruckformenherstellung:
+Sondermaschinen.
 
-Fotomechanische Schablonenherstellung (Beschichtung, Kopie, Entwicklung). Herstellen von mehrfarbigen Kopiervorlagen (Kontaktkopie, Montage). Geräte und Maschinen (Bedienung, Wartung).
+Verkettung von Bearbeitungsmaschinen:
 
-Siebdruck - Handsiebdruck:
-
-Farbmischen. Druck von mehrfarbigen Arbeiten.
-
-Siebdruck - Maschineller Siebdruck:
-
-Maschinen und Geräte (Bedienung, Wartung). Drucken von mehrfarbigen
-
-Arbeiten. Passerarbeiten.
-
-Druck - Bogenmontage:
-
-Herstellen von Kopiervorlagen. Seiten- und Bogenmontage (einfarbig, mehrfarbig). Farb- und Anhaltskopie. Montage- und Ausschußschemata
-
-(Falzarten, Stanzmontagen, Registersysteme).
-
-Druck - Flachdruckformenherstellung:
-
-Geräte (Bedienung, Wartung). Materialien (Druckplatten, Verarbeitungschemie). Kopie (Belichtung, Aus- und Einbelichtung, Entwicklung). Meß- und Kontrollelemente. Standardisierung. Qualitätskontrolle, Qualitätssicherung.
-
-Druck - Hochdruck:
-
-Drucken mehrfarbiger Arbeiten mit Tiegeldruckpressen.
-
-Sonderarbeiten mit Tiegeldruckpressen (Stanzen, Rillen, Prägen, Numerieren, Perforieren).
-
-Druck - Endfertigung:
-
-Druckweiterverarbeitung (Schneiden, Falzen, Zusammentragen, Binden). Geräte und Maschinen (Bedienung, Wartung).
-
-- 3. Klasse (20 Wochenstunden):
-
-Siebdruck - Maschineller Siebdruck:
-
-Arbeitsvorbereitung. Spezielle Bedruckstoffe (Arten, Eigenschaften, Verwendung, drucktechnische Behandlung). Spezialgebiete (Plakatdruck, Raster- druck, Leiterplattendruck, Abziehbilderdruck, Haftetikettendruck, Stufendruck, Runddruck).
-
-Druck - Kopiermaschinen:
-
-Aufgaben, Verfahrensmerkmale. Rechnergesteuerte Kopiermaschinen
-
-(Aus- und Einbelichtung, Bogeneinteilung, Stanzmontage). Erstellen
-
-von Kopierprogrammen.
-
-Druck - Bogenoffsetdruck:
-
-Aufgaben, Verfahrensmerkmale. Bogenoffsetdruckmaschinen (Einstellung und Bedienung, Wartung, Baugruppen, Zusatzeinrichtungen). Arbeitsvorbereitung. Druck von ein- und mehrfarbigen Andrucken und Auflagen. Standardisierung. Qualitätskontrolle, Qualitätssicherung.
-
-Druck - Hochdruck:
-
-Andruck (einfarbig, mehrfarbig), Auflagendruck (einfarbig, mehrfarbig). Flexodruck (Aufgaben, Verfahrensmerkmale); Flexodruckmaschinen (Aufbau, Bedienung, Wartung); Flexodruck-Einpaßgeräte (Aufbau, Bedienung, Wartung).
-
-Druck - Originaldruckgrafik:
-
-Aufgaben, Verfahrensmerkmale, Maschinen und Geräte (Bedienung, Wartung). Druckformen (Herstellung, Behandlung). Herstellen von Drucken.
-
-- 4. Klasse (14 Wochenstunden):
-
-Siebdruck - Siebdruckformenherstellung:
-
-Schablonenherstellung, einfarbig, mehrfarbig (Montage, Kopie, Fertigmachen). Standardisierung. Qualitätskontrolle, Qualitätssicherung.
-
-Siebdruck - Handsiebdruck:
-
-Druck mit Handsiebdrucktischen (einfarbig, mehrfarbig).
-
-Qualitätskontrolle, Qualitätssicherung.
-
-Siebdruck - Maschineller Siebdruck:
-
-Andruck (einfarbig, mehrfarbig), Auflagendruck (einfarbig, mehrfarbig). Leiterplattendruck.
-
-Druck - Bogenmontage:
-
-Technische Arbeitsaufbereitung. Herstellen von
-
-Seiten- und Bogenmontagen.
-
-Druck - Flachdruckformenherstellung:
-
-Herstellen von Offsetdruckplatten. Durchführen
-
-der Qualitätskontrolle.
-
-Druck - Kopiermaschinen:
-
-Erstellen von Kopierprogrammen. Herstellen von Montagen und Offsetdruckplatten.
-
-Druck - Bogenoffsetdruck:
-
-Herstellen von Andrucken und Auflagendrucken (ein- und mehrfarbig).
-
-Druck - Hochdruck:
-
-Herstellen von Auflagendrucken. Durchführen von Sonderarbeiten (Prägen, Stanzen, Rillen, Perforieren, Numerieren).
+Bearbeitungszentren, Fertigungsstraßen.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind neben der Vielseitigkeit der Fertigungsmethoden ihr Bezug zur Praxis. Dem Stand der Technik angepaßte Lehrinhalte sind daher von größter Wichtigkeit.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Ausbildungszweiges. Als besonders nützlich erweist sich im Zusammenwirken mit den Lehrern der Pflichtgegenstände „Maschinenelemente“, „Werkzeugbau“, „Konstruktionsübungen“ und „Werkstätte“ die ausführliche Behandlung von Problematiken der Fertigung.
 
-Die Arbeit in der Gruppe, die sorgfältige Behandlung der Geräte, Maschinen und Materialien, die Einhaltung der Sicherheitsvorschriften und das Verständnis für die Belange des Umweltschutzes werden zweckmäßigerweise durch einführende Hinweise und lenkendes Eingreifen gewährleistet.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik“ und „Chemie, angewandte Chemie und Umwelttechnik“ auf. Der Praxisbezug wird durch Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Werkstätte“ erhöht.
 
-Die Fertigungsvorgänge in den einzelnen Fachgebieten sind mit steigendem Schwierigkeitsgrad zu erarbeiten. In die Ausbildung einbezogene produktive Arbeiten fördern das Verständnis für die technische und organisatorische Abwicklung von Druckaufträgen und schaffen die überaus wichtigen Querverbindungen zu den den grafischen Unternehmen vor- und nachgelagerten Fachgebieten und Branchen.
+- 14. MASCHINENELEMENTE
 
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+Bildungs- und Lehraufgabe:
 
-20.PFLICHTPRAKTIKUM
+Der Schüler soll die im Ausbildungszweig gebräuchlichsten Maschinenelemente, Kraft- und Arbeitsmaschinen sowie Elemente der Installationstechnik kennen.
+
+Lehrstoff:
+
+- 2. Klasse:
+
+Siehe Anlage 1A.4.1.
+
+- 3. Klasse:
+
+Fördertechnik:
+
+Seile, Ketten, Lastaufnahmemittel.
+
+Getriebe:
+
+Arten und Anwendungen.
+
+- 4. Klasse:
+
+Fördertechnik:
+
+Hebemaschinen, Fördermittel.
+
+Installationstechnik:
+
+Rohre, Rohrverbindungen, Absperrorgane; pneumatische und
+
+hydraulische Hilfsanlagen.
+
+Didaktische Grundsätze:
+
+Siehe Anlage 1A.4.2.
+
+15. BETRIEBSTECHNIK
+
+Siehe Anlage 1A.4.1.
+
+16. ELEKTROTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für den Ausbildungszweig bedeutsamen Grundgesetze der Elektrotechnik und ihre Anwendung kennen sowie facheinschlägige Aufgaben lösen können. Er soll die einschlägigen Vorschriften kennen und beachten.
+
+Lehrstoff:
+
+- 3. Klasse:
+
+Elektrische Größen und Einheiten:
+
+Spannung, Strom, Widerstand, Leistung, Arbeit.
+
+Gleichstromtechnik:
+
+Stromleitung in Metallen und Halbleitern. Ohmsches Gesetz,
+
+Kirchhoffsche Gesetze. Schaltungen von Widerständen und Spannungsquellen.
+
+Wechselstromtechnik:
+
+Induktion, Wechselstromwiderstände, Drehstromsysteme.
+
+Meßtechnik:
+
+Meßgerätearten, Meßzubehör.
+
+Elektrische Maschinen:
+
+Aufbau, Wirkungsweise, Betriebsverhalten.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Ausbildungszweiges. Daher empfiehlt sich die Auswahl der Beispiele unter Bezugnahme auf die Lehrinhalte in den Pflichtgegenständen „Werkstättenlaboratorium“ und „Werkstätte“. Bildtafeln und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
+
+17. WERKZEUGBAU
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Werkzeuge für unterschiedliche Fertigungsverfahren sowie die Gesichtspunkte für die Gestaltung und Fertigung von Werkzeugen kennen. Er soll für eine gegebene Aufgabe das zweckmäßigste Werkzeug für Einzel-, Reihen- und Massenfertigung auswählen können.
+
+Lehrstoff:
+
+- 3. Klasse:
+
+Vorrichtungen:
+
+Bauarten von Vorrichtungen. Bestimmen, Spannen. Fräs-, Bohr- und Schweißvorrichtungen.
+
+Schneidstoffe:
+
+Metallische und nichtmetallische.
+
+Werkzeuge der spanenden Formgebung:
+
+Einschneidige, mehrschneidige Werkzeuge. Standzeit, Verschleiß- und Wärmeverhalten.
+
+- 4. Klasse:
+
+Werkzeuge der spanlosen Formgebung:
+
+Schneiden, Stanzen, Ziehen, Biegen und Prägen. Druck-, Schleuder- und Spritzgußwerkzeuge.
+
+Sonderwerkzeuge:
+
+Abtragtechnik, Feinstbearbeitung und Beschichtung.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Ausbildungszweiges. Als besonders nützlich erweist sich im Zusammenwirken mit den Lehrern der Pflichtgegenstände „Fertigungstechnik“, „Konstruktionsübungen“ und „Werkstätte“ die ausführliche Behandlung von Problematiken der Fertigung.
+
+- 18. KONSTRUKTIONSÜBUNGEN
+
+Bildungs- und Lehraufgabe:
+
+Siehe Anlage 1A.4.1.
+
+Lehrstoff:
+
+- 1. Klasse:
+
+Elemente:
+
+Zeichengeräte, Zeichentechniken, Normen, Planerstellung, Bemaßung
+
+und Beschriftung; Toleranzen und Passungen.
+
+Fertigkeiten:
+
+Skizzieren und Darstellen einfacher technischer Körper in den drei
+
+Hauptrissen und in genormter Axonometrie.
+
+Werkstattzeichnungen:
+
+Einfache Normteile und Bauteile nach Vorlage und Modellaufnahme.
+
+Stücklisten.
+
+- 2. Klasse:
+
+Siehe Anlage 1A.4.1.
+
+- 3. Klasse:
+
+Werkstattzeichnungen:
+
+Vorrichtungen und einfache Werkzeuge.
+
+Zusammenstellungszeichnungen:
+
+Kupplungen, Zahnrad-, Riemen- und Kettengetriebe. Absperrorgane.
+
+- 4. Klasse:
+
+Werkstattzeichnungen:
+
+Entwürfe und Konstruktionen aus dem Werkzeugbau und aus dem Vorrichtungsbau.
+
+Pläne:
+
+Installationspläne für hydraulische und pneumatische Anlagen.
+
+Didaktische Grundsätze:
+
+Siehe Anlage 1A.4.1.
+
+- 19. WERKSTÄTTENLABORATORIUM
+
+Siehe Anlage 1A.4.1.
+
+20. WERKSTÄTTE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die im Ausbildungszweig verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen.
+
+Der Schüler soll facheinschlägige Erzeugnisse herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
+
+Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungs- und Entsorgungsvorschriften kennen und beachten.
+
+Lehrstoff:
+
+- 1. Klasse:
+
+Siehe Anlage 1A.4.1.
+
+- 2. Klasse:
+
+Mechanische Werkstätte:
+
+Fräs- und Bohrarbeiten. Stirn- und Mantelfräsen; einfache Teilkopfarbeiten; manuelle Programmierung programmgesteuerter Maschinen. Dreharbeiten mit der Zug- und Leitspindeldrehmaschine zwischen Spitzen, mit Setzstöcken, Planscheiben und Drehdornen. Herstellen von Innen- und Außengewinden, Rändeln, Federwickeln. Einfache Arbeiten an programmgesteuerten Maschinen.
+
+Schweißerei:
+
+Sicherheitsvorschriften für die Durchführung von Schweißarbeiten. Gasschmelz-, Elektro- und Schutzgasschweißen (Arbeitsweise und Bedienung von Schweißgeräten. Schweißen von Stumpf-, Kehl- und Ecknähten an verschiedenen Werkstücken und in verschiedenen Positionen, Blech- und Rohrschweißen); Hartlöten, Brennschneiden.
+
+Blechbearbeitung:
+
+Arbeiten an Blechbearbeitungsmaschinen. Arbeiten mit pneumatischen, hydraulischen und elektrischen Arbeitsgeräten. Punktschweißen. Stahlbauarbeiten. Oberflächenschutz gegen Korrosion.
+
+Werkzeug- und Vorrichtungsbau:
+
+Herstellen einfacher Schnitt-, Stanz-, Meß- und spanabhebender Werkzeuge sowie von Vorrichtungen unter Verwendung von genormten Bauteilen und Baugruppen. Schleifen von spanabhebenden Werkzeugen, Schnittplatten und Stempeln.
+
+Montage:
+
+Zerlegen und Zusammenbau von Maschinen, Baugruppen und Geräten. Instandsetzen, Prüfen und Einstellen. Feststellen und Beheben von mechanischen Störungen. Zurichten, Verlegen und Prüfen von druckmittelführenden Leitungen bis 15 mm NW.
+
+- 3. Klasse:
+
+Mechanische Werkstätte:
+
+Fräs- und Bohrarbeiten (Verzahnungen mit Teilapparat). Dreharbeiten (Formdrehen, Außermittedrehen, Kegeldrehen; manuelle Programmierung numerisch gesteuerter Drehmaschinen).
+
+Werkzeug- und Vorrichtungsbau:
+
+Herstellen von Vorrichtungen für spanabhebende Fertigung.
+
+Formenbau. Grundlagen der Senk- und Drahterosion.
+
+Härterei:
+
+Wärmebehandlung von Stahl, Härteprüfung.
+
+Elektrotechnik:
+
+Niederspannungsinstallationen (Zurichten und Verlegen von Leitungen, Herstellen von Verbindungen). Installationsschaltungen (Inbetriebnahme und Wartung von Verteil-, Sicherungs- und Schaltungseinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen).
+
+- 4. Klasse:
+
+Mechanische Werkstätte:
+
+Fräs- und Bohrarbeiten (Fräsen und Bohren nach Koordinatensystem; rechnergestützte Programmierung numerisch gesteuerter Werkzeugmaschinen). Dreharbeiten (Gewindesonderformen, mehrgängige Innen- und Außengewinde; rechnergestützte Programmierung numerisch gesteuerter Drehmaschinen).
+
+Werkzeug- und Vorrichtungsbau:
+
+Herstellen von Vorrichtungen, Stanz- und Spritzgußwerkzeugen; Räumen, Läppen. Schleifen und Abziehen von Schneidwerkzeugen. Rund-, Form- und Flachschleifen. Erodiertechnik (Herstellen von Elektroden, Erodieren von Durchbrüchen und Einsenkungen. Drahterosion mit programmgesteuerten Maschinen).
+
+Meß-, Steuerungs- und Regelungstechnik:
+
+Visuelles Erkennen verschiedener elektronischer Bauteile. Aufbauen,
+
+Inbetriebnahme, Reparatur und Prüfen elektronischer Geräte und Systeme. Anschluß- und Verbindungstechnik.
+
+Arbeitsvorbereitung:
+
+Arbeitsplanung und Arbeitssteuerung. Arbeitsaufträge. Vor- und Nachkalkulation. Werkstattzeichnungen. Beschaffungswesen.
+
+Didaktische Grundsätze:
+
+Siehe Anlage 1A.4.1.
+
+21. PFLICHTPRAKTIKUM
 
 Siehe Anlage 1A.
 
-## B. FREIGEGENSTÄNDE
+## B. Freigegenstände
 
-STENOTYPIE
+DARSTELLENDE GEOMETRIE
 
-Siehe Anlage 1A.
+Siehe Anlage 1A.4.1.
 
-## LEBENDE FREMDSPRACHE
+ENGLISCH
 
-(Englisch)
+Siehe den Freigegenstand „Lebende Fremdsprache (Englisch)“ in Anlage 1A.
 
-Siehe Anlage 1A.
-
-GRUNDLAGEN DES MASCHINENBAUES
-
-Siehe Anlage 1A.6.5
-
-RECHNERUNTERSTÜTZTES BETRIEBLICHES RECHNUNGSWESEN
-
-Siehe Anlage 1A.6.5
-
-AKTUELLE FACHGEBIETE
-
-Siehe Anlage 1A.
-
-## C. UNVERBINDLICHE ÜBUNGEN
+## C. Unverbindliche Übungen
 
 LEIBESÜBUNGEN
 
 Siehe Anlage 1A.
 
-D. FÖRDERUNTERRICHT
+D. Förderunterricht
 
 Siehe Anlage 1A.

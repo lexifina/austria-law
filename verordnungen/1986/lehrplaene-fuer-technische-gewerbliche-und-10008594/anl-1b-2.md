@@ -1,265 +1,369 @@
-### Anlage 1B
+Anlage 1B.5.7
 
----------
+-----------------
 
-## ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
+## FACHSCHULE FÜR MODE UND BEKLEIDUNGSTECHNIK FÜR HÖRBEHINDERTE
 
-## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+I. Stundentafel
 
-## UNTERRICHTSGEGENSTÄNDE AN DEN DREIJÄHRIGEN TECHNISCHEN UND
+(Gesamtstundenzahl und Stundenausmaß der einzelnen
 
-## GEWERBLICHEN FACHSCHULEN
+Unterrichtsgegenstände)
 
-I. ALLGEMEINES BILDUNGSZIEL
+---------------------------------------------------------------------
 
-Siehe Anlage 1A.
+Wochenstunden Lehrver-
 
-Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+A. Pflichtgegenstände pflich-
 
-Siehe Anlage 1A.
+Klasse tungs-
 
-II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+1. 2. 3. Summe gruppe
 
-Siehe Anlage 1A.
+---------------------------------------------------------------------
 
-## III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT AN DEN TECHNISCHEN,
+KERNBEREICH
 
-GEWERBLICHEN UND KUNSTGEWERBLICHEN FACHSCHULEN
+1. Religion ........................ 2 2 2 6 (III)
 
-- a) Katholischer Religionsunterricht
+2. Deutsch ......................... 2 2 2 6 (I)
 
-Siehe die Bekanntmachung BGBl. Nr. 157/1987.
+3. Sprach- und Sprecherziehung ..... 2 2 2 6 III
 
-- b) Evangelischer Religionsunterricht
+4. Geschichte und Kultur ........... - 2 - 2 III
 
-Siehe Anlage 1A.
+5. Wirtschaftsgeographie ........... 2 - - 2 III
 
-- c) Altkatholischer Religionsunterricht
+6. Biologie und Ökologie ........... 2 - - 2 III
 
-Siehe Anlage 1A.
+7. Politische Bildung und Recht .... - - 2 2 III
 
-- d) Islamischer Religionsunterricht
+8. Betriebswirtschaft .............. - 2 2 4 II
 
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+9. Rechnungswesen *1) .............. 2 2 2 6 I
 
-IV. BILDUNGS- UND LEHRAUFGABEN DER GEMEINSAMEN
+10. Wirtschaftsinformatik ........... 1 - - 1 I
 
-UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN
+11. Textverarbeitung *1) ............ 1 - - 1 III
 
-SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
+12. Leibesübungen ................... 2 2 2 6 (IVa)
 
-## A. PFLICHTGEGENSTÄNDE
+13. Fertigungsplanung und
 
-Deutsch
+Arbeitsorganisation *1) ....... - 2 2 4 II
+
+14. Textiltechnologie ............... 1 2 2 5 III
+
+15. Entwurf- und Modezeichnen ....... 2 1 2 5 (IVa)
+
+16. Schnittkonstruktion, Gradieren
+
+und Modellgestaltung mit CAD .... 2 2 2 6 II
+
+17. Technologie der
+
+Bekleidungsmaschinen ............ 1 1 - 2 II
+
+18. Werkstätte und
+
+Fertigungstechnik ............... 15 11 *2) 26 V
+
+---------------------------------------------------------------------
+
+37 33 22 92
+
+ERWEITERUNGSBEREICH
+
+a) Ausbildungsschwerpunkte *2)
+
+Bekleidungstechnik
+
+Projektmanagement .............. - 4 4 8 II
+
+Projektwerkstätte .............. - - 11 11 V
+
+Modeatelier
+
+Projektmanagement .............. - 4 4 8 II
+
+Projektwerkstätte .............. - - 11 11 V
+
+Modedesign
+
+Projektmanagement ............... - 4 4 8 II
+
+Projektwerkstätte ............... - - 11 11 V
+
+b) Schulautonome
+
+Pflichtgegenstände *2) ......... 2 2 2 6
+
+Pflichtgegenstände mit erhöhtem
+
+Stundenausmaß *3)
+
+Seminare:
+
+Fremdsprachenseminar *4) I
+
+Allgemeinbildendes Seminar III
+
+Fachtheoretisches Seminar III
+
+Praxisseminar IV
+
+---------------------------------------------------------------------
+
+Pflichtgegenstände gesamt 39 39 39 117
+
+---------------------------------------------------------------------
+
+Wochenstunden Lehrver-
+
+pflich-
+
+Klasse tungs-
+
+1. 2. 3. Summe gruppe
+
+---------------------------------------------------------------------
+
+B. Pflichtpraktikum
+
+4 Wochen Betriebspraxis zwischen der 2. und 3. Klasse.
+
+---------------------------------------------------------------------
+
+C. Freigegenstände und unverbindliche Übungen *2)
+
+---------------------------------------------------------------------
+
+D. Förderunterricht *2)
+
+Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+
+---------------------------------------------------------------------
+
+Deutsch ............................ (2) (2) (-) (4) (I)
+
+Sprach- und Sprecherziehung ........ (2) (2) (-) (4) III
+
+Rechnungswesen ..................... (2) (2) (-) (4) I
+
+Schnittkonstruktion, Gradieren
+
+und Modellgestaltung mit CAD ..... (2) (2) (-) (4) II
+
+---------------------------------------------------------------------
+
+*1) Mit Computerunterstützung.
+
+*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie im gleichnamigen Pflichtgegenstand.
+
+*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
+
+II. ALLGEMEINES BILDUNGSZIEL
+
+Die Fachschule für Mode und Bekleidungstechnik für Hörbehinderte hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, den Schülern jene Kenntnisse und Fertigkeiten zu vermitteln, die unmittelbar zur Ausübung der Berufe in der Bekleidungswirtschaft befähigen.
+
+Der Lehrplan umfaßt die Ausbildung in allgemeinbildenden, kaufmännischen, fachtheoretischen und fachpraktischen Unterrichtsgegenständen sowie ein Pflichtpraktikum als Vorbereitung für den Eintritt in das Berufsleben.
+
+Die wesentlichen Ziele der Ausbildung sind Persönlichkeitsbildung, berufliche Mobilität und Flexibilität, Kreativität, Kritikfähigkeit und soziales Engagement, Kommunikationsfähigkeit in der Muttersprache
+
+Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsprobleme unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz moderner technischer Hilfsmittel zu lösen.
+
+Der Schüler soll befähigt werden, verantwortungsbewußt und ganzheitlich zu denken und zu handeln. Ausgestattet mit theoretischem Wissen und praktischem Können, soll er zu einer verantwortungsvollen Haltung im Umgang mit Menschen herangeführt werden.
+
+Er soll sich mit der Gesellschaft, der Kultur und der Wirtschaft Österreichs und Europas auseinandersetzen und die wechselseitige Abhängigkeit von Wirtschaft und Umwelt sowie die Bedeutung der Zusammenarbeit der Staaten der Europäischen Union mit anderen Staaten Europas und der Welt erkennen.
+
+III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+
+siehe Anlage 1B.5.6
+
+IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+
+Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
+
+Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den allgemeinbildenden und kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zur Bekleidungswirtschaft herzustellen.
+
+Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
+
+Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
+
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+
+Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
+
+Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
+
+In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit auch die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
+
+Der Unterricht ist nach den individuellen Möglichkeiten der Schüler und auf weitgehende individuelle Förderung auszurichten. Wegen der gradmäßig verschieden schweren Hörschädigung und der sich daraus ergebenden Sprach- und Sprechmängel sind analoge Lehr-, Lern- und Prüfungsvorgänge wie bei Hörenden nur beschränkt übertragbar. Es sind daher behinderungsspezifische methodisch-didaktische Überlegungen anzustellen, die dem Erreichen des Bildungsziels dienen sollen.
+
+V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+
+siehe Anlage 1B.5.6
+
+## VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN
+
+## UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE
+
+## EINZELNEN SCHULSTUFEN
+
+## A. Pflichtgegenstände
+
+## KERNBEREICH
+
+2. DEUTSCH
+
+siehe Anlage 1B.5.6
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Verkehrssprache mündlich und schriftlich beherrschen, insbesondere soll er Zustände und Vorgänge zweckorientiert, auch unter Verwendung graphischer Hilfsmittel beschreiben und zweckorientiert exzerpieren können. Der Schüler soll die Hochsprache in Wort und Schrift verstehen.
+Der Schüler soll
 
-Der Schüler soll aus dem Medienangebot zweckorientiert auswählen können.
+- - die Sprach- und Sprechfertigkeit durch artikulatorische, inhaltsbezogene und formale Sprachübungen mündlich verbessern können;
 
-Der Schüler soll Schriftstücke der Berufspraxis abfassen können; dabei soll er seine Arbeit ökonomisch planen und Informationen zielorientiert beschaffen können.
-
-Der Schüler soll literarische Werke gern aufnehmen und sich mit ihnen so auseinandersetzen können, daß er Zusammenhänge mit seinem eigenen Lebensbereich erfaßt. Er soll zur sprachlichen und kulturellen Weiterbildung bereit sein, aus kulturellen Angeboten auswählen und am kulturellen Leben teilnehmen.
-
-Der Schüler soll Probleme des menschlichen Lebens erkennen, analysieren und zu ihnen Stellung nehmen können. Dabei soll er seine eigene Meinung begründet vertreten können und fremden Standpunkten mit Achtung und Toleranz gegenübertreten.
-
-Der Schüler soll zur Gruppenarbeit fähig und bereit sein.
+- - mit Hörenden besser kommunizieren können.
 
 Lehrstoff:
 
-- 1. Klasse (3 Wochenstunden):
+- 1. Klasse:
 
-Sprachnormen:
+Artikulationsübungen; rhythmisches Sprechen mit Beachtung von Klanghöhen.
 
-Aussprache. Rechtschreibung, Wort- und Satzlehre, Zeichensetzung (wiederholender Überblick und Behebung von Unzulänglichkeiten beim Sprechen und Schreiben).
+Abschluß von Sinneinheiten. Verbesserung der Atmung.
 
-Sprachgestaltung:
+Sprachlicher Ausdruck:
 
-Wiedergabe gelesener, gehörter und erlebter einfacher Sachverhalte und Abläufe in freier Rede (vorbereitet und unvorbereitet) und in schriftlichen Formen. Zielbezogene Kurzfassung. Stellenbewerbung; Lebenslauf. Gesuch. Brief; Telegramm. Rundgespräch. Sachliche und emotionale Darstellungsform. Strukturierung einfacher Sachverhalte:
+Berichte, Gespräche, Beobachtungen in mündlicher Form.
 
-Ober- und Unterbegriffe. Definition.
+Sprachauffassung:
 
-Auseinandersetzung mit Texten:
+Lesen bekannter und unbekannter Texte in bearbeiteter Form für Hörbehinderte. Ablesen unter verschiedenen erschwerenden Umständen unter Vermeidung von Überartikulation.
 
-Literarische Werke mit besonderer Berücksichtigung der Gegenwartsliteratur und österreichischer Autoren; Trivialliteratur; Sach- und Gebrauchstexte (auch der Massenmedien). Vergleich desselben Sachverhalts in verschiedenen Darstellungsformen (auch in nichtliterarischen künstlerischen Formen und in den Massenmedien). Arten der Massenmedien.
+- 2. Klasse:
 
-Arbeitstechniken:
+Artikulationsübungen, Atmungsübungen.
 
-Benützung von Nachschlagwerken. Stoffsammlung und Exzerpieren des Wesentlichen in bezug auf ein gegebenes Kriterium. Lerntechnik.
+Setzen von Akzentgruppen zur besseren Verständlichkeit.
 
-- 2. Klasse (2 Wochenstunden):
+Sprachlicher Ausdruck:
 
-Sprachnormen:
+Erzählen und berichten von Erlebnissen. Gespräche im Alltag. Konversationsübungen. Umgangssprachliche Redewendungen.
 
-Direkte und indirekte Rede, Verneinung, Ellipse. Sprachschichten.
+Sprachauffassung:
 
-Sprachgestaltung:
+Ableseübungen. Lesen bekannter und unbekannter Texte, zum Teil nicht vereinfacht. Lesen von Gebrauchstexten (Ankündigungen, Verbotstafeln, Gebrauchsanweisungen).
 
-Strukturierung von Sachzusammenhängen in freier Rede und in schriftlichen Formen. Zulässige und unzulässige Verallgemeinerung. Ursache, Wirkung, Bedingung. Protokoll. Gesprächsführung. Schriftverkehr (persönliche Schreiben an Firmen und Behörden).
+- 3. Klasse:
 
-Auseinandersetzung mit Texten:
+Artikulationskorrekturen. Rhythmisierung von Wörtern, Wortgruppen, Sätzen. Atmungsübungen.
 
-Texte aus Fachzeitschriften. Literarische Werke des deutschsprachigen Schrifttums des 19. und 20. Jahrhunderts.
+Sprachlicher Ausdruck:
 
-Arbeitstechniken:
+Referate. Stellungnahmen. Diskussion. Sachliche Gespräche und Unterhaltungsgespräche.
 
-Informationsbeschaffung, Informationsauswertung. Benützung von Bibliotheken.
+Sprachauffassung:
 
-- 3. Klasse (2 Wochenstunden):
+Ableseübungen aus verschiedenen Positionen und Entfernungen, mit und ohne Gegenlicht. Lesen verschiedener längerer Texte. Gebrauchstexte (Bericht, Inserat, Protokoll, Gesuch, Lebenslauf, Protokoll, Betriebsordnung, Gesetzestext).
 
-Sprachnormen:
+- 4. GESCHICHTE UND KULTUR
 
-Fachsprache der Berufspraxis.
+siehe Anlage 1B.5.6
 
-Sprachgestaltung:
+- 5. WIRTSCHAFTGEOGRAPHIE
 
-Analysen von Alltags- und Berufsproblemen in freier Rede und in
+siehe Anlage 1B.5.6
 
-schriftlichen Formen. Arbeitsanleitung (mündlich und schriftlich).
+- 6. BIOLOGIE UND ÖKOLOGIE
 
-Facharbeit. Schriftverkehr.
+siehe Anlage 1B.5.6
 
-Auseinandersetzung mit Texten:
+- 7. POLITISCHE BILDUNG UND RECHT
 
-Einfache Analyse (Thema, Motiv, Stoff, Umraum, Handlung) von
+siehe Anlage 1B.5.6
 
-zeitgenössischen literarischen Werken. Fachtexte.
+- 8. BETRIEBSWIRTSCHAFT
 
-Arbeitstechniken:
+siehe Anlage 1B.5.6
 
-Arbeitsplanung. Grundsätze der Gruppenarbeit. Medienauswahl durch
+9. RECHNUNGSWESEN
 
-den Konsumenten.
+siehe Anlage 1B.5.6
 
-Didaktische Grundsätze:
+- 10. WIRTSCHAFTSINFORMATIK
 
-Die Bereitschaft zur Vervollkommnung in der Verkehrssprache wird durch die Erkenntnis erhöht, daß Umgangssprache, Mundart und Jargon in bestimmten Sprechsituationen durchaus ihren Platz haben, darüber hinaus jedoch für die Bewältigung beruflicher Aufgaben zusätzlich die Beherrschung der Verkehrssprache notwendig ist.
+siehe Anlage 1B.5.6
 
-Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
+- 11. TEXTVERARBEITUNG
 
-- - ständiger Verwendung der Verkehrssprache im Deutschunterricht (ausgenommen bei der Behandlung der anderen Sprachebenen);
+siehe Anlage 1B.5.6
 
-- - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
+- 12. LEIBESÜBUNGEN
 
-- - „Übersetzungsübungen“ aus anderen Sprachebenen in die Verkehrssprache.
+siehe Anlage 1B.5.6
 
-Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
+- 13. FERTIGUNGSPLANUNG UND ARBEITSORGANISATION
 
-Grammatik, Rechtschreibung, Zeichensetzung und Stilistik sind im Sinne der Bildungs- und Lehraufgabe nur Mittel zur Erreichung der Sprachkompetenz, die durch das Setzen handlungs- und berufsbezogener Schwerpunkte sowie durch die Einbindung in einen kommunikativen Zusammenhang unterstützt werden. Dementsprechend kann auf die Behandlung von Erscheinungen, die weder für den Alltag noch für die berufliche Kommunikation von Bedeutung sind, verzichtet werden.
+siehe Anlage 1B.5.6
 
-Kriterien für die Auswahl nichtliterarischer Texte für Sprachübungen ergeben sich aus der angestrebten Sprachkompetenz (inhaltliche Verständlichkeit, Schülerinteresse, Aktualität, Anwendbarkeit im Alltag oder im Beruf).
+- 14. TEXTILTECHNOLOGIE
 
-Das Ziel der Medienerziehung erfordert einfache analytische Übungen, für die sich Gruppenarbeit besonders eignet. Der Unterricht in Medienkunde kann durch eigene Produktionen und durch Besichtigungen einschlägiger Institutionen unterstützt werden.
+siehe Anlage 1B.5.6
 
-Der Vergleich ausgewählter literarischer Texte mit dem täglichen Sprachgebrauch und der Trivialliteratur dient der kulturellen Aufnahmebereitschaft und fördert die Kommunikationsfähigkeit. Die Analyse von Texten wird durch Gruppenarbeit sowie durch Gegenwarts- und Altersbezogenheit der Thematik erleichtert. Die Selbständigkeit des Schülers wird erhöht, wenn der Lehrer nicht alle Informationen vorgibt, sondern den Schüler zur Informationsbeschaffung und -auswertung anleitet.
+- 15. ENTWURF- UND MODEZEICHNEN
 
-Auf Grund des vorgegebenen Stundenausmaßes kommt der Aufnahme literarischer Inhalte durch audiovisuelle Medien eine besondere Rolle zu. Das Verständnis für literarische Inhalte wird durch eigene kulturelle Aktivitäten erhöht (Theaterbesuche, Gestaltung von Problemen in Rollenspiel).
+siehe Anlage 1B.5.6
 
-Die von der Bildungs- und Lehraufgabe geforderten Fertigkeiten können nur durch Üben erreicht werden; daher benötigt der Schüler zahlreiche Sprech- und Schreibanlässe im Unterricht. Kriterien für die Auswahl sind die Vielseitigkeit in Form und Inhalt und der Beitrag zur sozialen Handlungskompetenz auf allen Gebieten der Lebenswirklichkeit, insbesondere im Beruf. Probleme und Fragen des Schülers können in diesem Rahmen durchaus zum Gegenstand des Unterrichts gemacht werden. Dabei kommt auch schriftlichen Formen der persönlichen Vorbereitung oder der Zusammenfassung von Themenkreisen eine wesentliche Rolle zu. Der Projektunterricht ermöglicht eine praxisbezogene Verbindung von mündlicher und schriftlicher Kommunikation.
+- 16. SCHNITTKONSTRUKTION, GRADIEREN UND MODELLGESTALTUNG MIT CAD
 
-Bei der Diskussion gesellschaftlicher Probleme ist das Rollenspiel von großem Nutzen. Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
+siehe Anlage 1B.5.6
 
-Die Weiterbildung wird durch Vorträge auch schulfremder Personen, auch zu Sachfragen, gefördert. Für das Wissen um Weiterbildungsmöglichkeiten sind Besuche einschlägiger Einrichtungen und Nachschlageübungen in Fachbüchern wichtig.
+- 17. TECHNOLOGIE DER BEKLEIDUNGSMASCHINEN
 
-In der 1. und 2. Klasse je drei einstündige, in der 3. Klasse zwei einstündige Schularbeiten.
+siehe Anlage 1B.5.6
 
-## LEBENDE FREMDSPRACHE
+- 18. WERKSTÄTTE UND FERTIGUNGSTECHNIK
 
-(Englisch)
+siehe Anlage 1B.5.6
 
-Siehe Anlage 1A; hinsichtlich des Lehrstoffes jedoch nur 1. und 2. Klasse.
+ERWEITERUNGSBEREICH
 
-GESCHICHTE
+  - a) Ausbildungsschwerpunkte
 
-Siehe Anlage 1A.
+BEKLEIDUNGSTECHNIK
 
-GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+siehe Anlage 1B.5.6
 
-Siehe Anlage 1A.
+MODEATELIER
 
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
+siehe Anlage 1B.5.6
 
-- 2. und 3. Klasse wie 3. und 4. Klasse
+MODEDESIGN
 
-Siehe Anlage 1A.
+siehe Anlage 1B.5.6
 
-LEIBESÜBUNGEN
+  - b) Schulautonome Pflichtgegenstände
 
-- 1. bis 3. Klasse (je 2 Wochenstunden).
+siehe Anlage 1B.5.6
 
-Im übrigen wie Anlage 1A.
+PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
 
-## ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
+siehe Anlage 1B.5.6
 
-DATENVERARBEITUNG
+SEMINARE
 
-Siehe Anlage 1A.
+siehe Anlage 1B.5.6
 
-PFLICHTPRAKTIKUM
+B) Pflichtpraktikum
 
-Siehe Anlage 1A.
+siehe Anlage 1B.5.6
 
-## B. FREIGEGENSTÄNDE
+C. Freigegenstände und Unverbindliche Übungen
 
-STENOTYPIE
+siehe Anlage 1B.5.6
 
-Siehe Anlage 1A.
+D. Förderunterricht
 
-## LEBENDE FREMDSPRACHE
-
-(Englisch)
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll branchenübliche englische Texte, insbesondere Bedienungs-, Wartungs- und Reparaturanleitungen, unter Verwendung von zweisprachigen Wörterbüchern lesen und sinngemäß ins Deutsche übertragen können. Er soll komplexere Sachverhalte des Alltags und der Berufswelt, erforderlichenfalls unter Verwendung eines zweisprachigen Wörterbuchs, in verständlichem Englisch mündlich und schriftlich beschreiben und diskutieren können.
-
-Lehrstoff:
-
-- 3. Klasse (2 Wochenstunden):
-
-Alltag und Aktuelles:
-
-Kontroversielle Themen, die volks- und sprachbedingte Unterschiede
-
-illustrieren.
-
-Wirtschaft und Arbeitswelt:
-
-Wirtschafts- und Arbeitsformen in Österreich und im
-
-angelsächsischen Bereich.
-
-Technik:
-
-Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung, Pflege, Entstörung, Reparatur).
-
-Didaktische Grundsätze:
-
-Wie im Pflichtgegenstand Englisch.
-
-BETRIEBSWIRTSCHAFT
-
-Siehe Anlage 1A.2.1.
-
-AKTUELLE FACHGEBIETE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll Kenntnisse und Fertigkeiten auf bestimmten, durch den Fortschritt der Technik für die Berufsausübung aktuell gewordenen Fachgebieten aufweisen.
-
-Lehrstoff und didaktische Grundsätze:
-
-- 2. und 3. Klasse (bis zu zwei Wochenstunden):
-
-Die jeweilige konkrete Lehrstoffumschreibung und die didaktischen Grundsätze sind in allen Fällen vor Einführung dieses Freigegenstandes dem Bundesministerium für Unterricht, Kunst und Sport zur Genehmigung und zur Einstufung des Unterrichtsgegenstandes in die entsprechende Lehrverpflichtungsgruppe vorzulegen.
-
-## C. UNVERBINDLICHE ÜBUNGEN
-
-LEIBESÜBUNGEN
-
-Siehe BGBl. Nr. 37/1989.
-
-D. FÖRDERUNTERRICHT
-
-Siehe Anlage 1A.
+siehe Anlage 1B.5.6

@@ -1,10 +1,10 @@
-Anlage 3A.3.2
+Anlage 3A.3.5
 
--------------
+-----------------
 
-LEHRPLAN DES VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE
+## LEHRPLAN DES VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE -
 
-ELEKTRONIK
+## ELEKTRONISCHE DATENVERARBEITUNG UND ORGANISATION
 
 I. STUNDENTAFEL
 
@@ -14,308 +14,396 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden
+Wochenstunden Lehrver-
 
-Pflichtgegenstände Semester Summe Lvpfl.
+A. Pflichtgegenstände *1) pflich-
 
-1 2 Gruppe
+Semester Summe tungs-
 
----------------------------------------------------------------------
-
-1 Religion ........................... 1 1 2 (III)
-
-2 Deutsch ............................ 4 2 6 (I)
-
-3 Lebende Fremdsprache (Englisch) .... - 2 2 (I)
-
-4 Mathematik und angewandte Mathematik 4 4 8 (I)
-
-5 Chemie, angewandte Chemie und
-
-Umwelttechnik ...................... 2 2 4 II
-
-6 Grundlagen der Elektrotechnik ...... 2 2 4 I
-
-7 Elektrotechnik ..................... 2 2 4 (I)
-
-8 Fertigungstechnik und
-
-Konstruktionslehre *1) ............. 3 3 6 I
+1. 2. gruppe
 
 ---------------------------------------------------------------------
 
-Gesamtstundenzahl ... 18 18 36
+1. Religion .......................... 1 1 2 (III)
 
-9 Werkstätte *2) ..................... 8 8 16 (Va)
+2. Deutsch ........................... 3 3 6 (I)
+
+3. Englisch .......................... 3 3 6 (I)
+
+4. Geschichte und politische Bildung . 2 2 4 III
+
+5. Angewandte Mathematik ............. 6 6 12 I
+
+6. Angewandte Physik ................. 2 2 4 II
+
+7. Angewandte Chemie und
+
+Umwelttechnik ................... 2 - 2 II
+
+8. Grundlagen der Datenverarbeitung .. 2 2 4 I
+
+9. Programmieren *2) ................. 2 2 4 I
+
+10. Rechnungswesen .................... - 2 2 (I)
 
 ---------------------------------------------------------------------
 
-Freigegenstände *4)
+Gesamtwochenstundenzahl ... 23 23 46
 
 ---------------------------------------------------------------------
 
-Darstellende Geometrie ................. 4 4 (I)
+Wochenstunden Lehrver-
 
-Elektronische Datenverarbeitung und
+B. Förderunterricht *1) pflich-
 
-angewandte elektronische
+Semester Summe tungs-
 
-Datenverarbeitung .................... 2 2 I
-
----------------------------------------------------------------------
-
-Förderunterricht *4)
+1. 2. gruppe
 
 ---------------------------------------------------------------------
 
-Deutsch ................................ *3) *3) (I)
+Deutsch ............................... *3) *3) (I)
 
-Lebende Fremdsprache (Englisch) ........ - *3) (I)
+Englisch ........................... *3) *3) (I)
 
-Mathematik und angewandte Mathematik ... *3) *3) (I)
+Angewandte Mathematik .............. *3) *3) I
 
-Fachlich-theoretische Pflichtgegenstände *3) *3) I-VI
+---------------------------------------------------------------------
 
---------------------------------------------------------------------
+*1) Siehe Anlage 3A, Abschnitt Ia.
 
-*1) Mit Konstruktionsübungen.
+*2) Mit Übungen im Ausmaß von durchschnittlich 1 Wochenstunde im
 
-*2) Nur für Personen, die keine Lehrabschlußprüfung in einem entsprechenden Lehrberuf mit Erfolg abgelegt haben und denen auch nicht der erfolgreiche Besuch einer Schule gemäß § 28 BAG als der Lehrabschlußprüfung als gleichwertig anzurechnen ist, ist ein zusätzlicher praktischer Unterricht vorzusehen.
+- 1. Semester und 2 Wochenstunden im 2. Semester.
 
-Daher entfällt der Besuch des Pflichtgegenstandes „Werkstätte“ für Schüler, die die erfolgreiche Ausbildung in folgenden Lehrberufen aufweisen:
-
-Betriebselektriker
-
-Büromaschinenmechaniker
-
-Elektroinstallateur
-
-Elektromechaniker für Schwachstrom
-
-Elektromechaniker für Starkstrom
-
-Elektromechaniker und -maschinenbauer
-
-Feinmechaniker
-
-Fernmeldebaumonteur
-
-Meß- und Regelmechaniker
-
-Nachrichtenelektroniker
-
-Radio- und Fernsehmechaniker
-
-Starkstrommonteur.
-
-*3) Bei Bedarf je 1 Kurs zu höchstens 8 Unterrichtsstunden
-
-innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
-
-*4) Siehe Anlage 3A, Abschnitt Ia.
+*3) Der Förderunterricht kann bei Bedarf je Semester für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
-Siehe Anlage 8.
+Siehe Anlage 3A.
 
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Siehe Anlage 8.
+Siehe Anlage 3A.
 
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-Siehe Anlage 8.
+Siehe Anlage 3A.
 
-## V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN
 
-## AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER, DIDAKTISCHE
+## UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF
 
-## GRUNDSÄTZE
+DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
 
-## A. Pflichtgegenstände
+A. PFLICHTGEGENSTÄNDE
 
 2. DEUTSCH
 
-Siehe Anlage 8.
+Siehe Anlage 3A.2.1.
 
-- 3. LEBENDE FREMDSPRACHE (Englisch) Siehe Anlage 8.
-
-- 4. MATHEMATIK UND ANGEWANDTE MATHEMATIK Siehe Anlage 8.3.1.
-
-- 5. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK Siehe Anlage 8.3.1.
-
-- 6. GRUNDLAGEN DER ELEKTROTECHNIK
+3. ENGLISCH
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Grundgesetze der Gleichstromtechnik beherrschen und selbständig anwenden können. Er soll die elektrotechnischen Vorschriften und Normen kennen.
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 2, BGBl. Nr. 412/1986 i.d.g.F.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
-Begriffe:
+- 2. Semester:
 
-Größen und Einheiten. Stromarten.
-
-Stromkreis:
-
-Stromleitung in Metallen, Halbleitern, Flüssigkeiten und Gasen. Lineare und nichtlineare Widerstände. Ohmsches Gesetz, Kirchhoffsche Gesetze, Schaltungen von Widerständen und Stromquellen, Ersatzschaltungen.
-
-- 2. Semester (2 Wochenstunden):
-
-Stromkreis:
-
-Arbeit, Leistung, Wirkungsgrad, Anpassung.
-
-Energieumwandlung:
-
-Elektrowärme (Prinzip, Wärmeübertragung), Thermoelektrizität (Prinzip, Nutzungsarten). Elektrochemische Spannungsquellen (Verhalten von Elektrolyten; Primärelemente, Sammler).
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 2, BGBl. Nr. 412/1986 i.d.g.F., 1. bzw. 2. Semester des I. Jahrganges.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes.
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 2, BGBl. Nr. 412/1986 i.d.g.F.
 
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-
-In jedem Semester sind zwei Schularbeiten zulässig.
-
-7. ELEKTROTECHNIK
+- 4. GESCHICHTE UND POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Gesetze des elektrischen und des magnetischen Feldes beherrschen und selbständig anwenden können.
+Der Schüler soll die für die Entscheidungsfindung notwendigen historischen Fakten aufsuchen und verwerten können. Er soll das politische und gesellschaftliche Geschehen Österreichs aus der historischen Situation kritisch beurteilen können.
+
+Der Schüler soll Zusammenhänge zwischen der Entwicklung der Technik und allgemeinen Produktions- und Sozialstrukturen verstehen.
+
+Der Schüler soll die für das Verständnis des politischen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
-Elektrisches Feld:
+Europa 1900 bis 1914:
 
-Größen und Gesetze. Energie und Kraftwirkung.
+Politische Interessen der Großmächte, Bündnissysteme. Wirtschafts- und Sozialstruktur. Kulturelle Strömungen, wissenschaftlich-technisches Weltbild.
 
-- 2. Semester (2 Wochenstunden):
+Der Erste Weltkrieg:
 
-Magnetisches Feld:
+Ursachen, politische und militärische Entwicklung, Friedensverträge, neue Staatsgebiete und Staatsformen (Nachfolgestaaten Österreich-Ungarns, Sowjetunion).
 
-Größen und Gesetze. Energie und Kraftwirkung; magnetischer Kreis.
+Europa zwischen den Weltkriegen:
+
+Politische Interessen der Großmächte, Wirtschafts- und Sozialentwicklung (Inflation, Expansion und Zusammenbruch der Wirtschaft; Massenarbeitslosigkeit). Entwicklung der Technik. Kulturelle Strömungen. Totalitäre Ideologien, innerstaatliche Konfrontationen, Bündnissysteme.
+
+Der Zweite Weltkrieg:
+
+Ursachen, politische und militärische Entwicklung. Das nationalsozialistische Deutschland (Außen- und Wirtschaftspolitik; Verfolgung und Widerstand) und seine Gegner. Neue Grenzen und besetzte Gebiete. Die Vereinten Nationen.
+
+Staatsbürgerkunde:
+
+Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen,
+
+politische Parteien, Verbände.
+
+- 2. Semester:
+
+Die Welt seit 1945:
+
+Wiederaufbau, Friedensverträge, Bündnissysteme und wirtschaftliche Zusammenschlüsse. Ost-West-Konflikt. Internationale Organisationen. Bewegung der Blockfreien. Entwicklung der Weltwirtschaft; Probleme der Entwicklungsländer; Nord-Süd-Beziehungen; multinationale Konzerne. Technische Entwicklung. Kulturelle Strömungen.
+
+Österreich von 1945 bis 1955:
+
+Zweite Republik, Besatzung, Wiederaufbau. Industriebeschlagnahmen, Verstaatlichung. Innenpolitische Krise 1950. Sozialpartnerschaft. Staatsvertrag, immerwährende Neutralität.
+
+Österreich seit 1955:
+
+Innen-, Außen- und Sozialpolitik. Entwicklung der Sozial- und Wirtschaftsstruktur. Umfassende Landesverteidigung. Kulturelle Strömungen, wissenschaftlich-technische Leistungen. Aktuelle politische Probleme.
+
+Staatsbürgerkunde:
+
+Verfassungsrecht, Verwaltungsrecht.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes.
+Hauptkriterium für die Lehrstoffauswahl ist die Auswirkung der geschichtlichen Entwicklung auf die Gegenwart. Diskussionen über Probleme, zu denen die Schüler selbständig Informationen sammeln können, fördern die Selbständigkeit der Schüler, insbesondere dadurch, daß der Lehrer bei umstrittenen Themen nicht selbst Stellung bezieht, aber dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
 
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-
-In jedem Semester sind zwei Schularbeiten zulässig.
-
-- 8. FERTIGUNGSTECHNIK UND KONSTRUKTIONSLEHRE
+- 5. ANGEWANDTE MATHEMATIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll Skizzen, Vorlagen, Werkzeichnungen und Pläne des Fachgebietes lesen und sach- und normgerecht anfertigen können.
-
-Der Schüler soll die Eigenschaften, die Verwendung und die Bearbeitung der in der Elektronik gebräuchlichen Werk- und Hilfsstoffe kennen.
+Der Schüler soll die für die Aufnahme in den Aufbaulehrgang notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die Grundbegriffe der Differential- und Integralrechnung kennen.
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 1. Semester:
 
-Technisches Zeichnen:
+Algebra:
 
-Zeichengeräte, Normschrift, normgerechtes Zeichnen, Modellaufnahme
+Zahlensysteme; Gleichungen (Terme, lineare Gleichungen und Ungleichungen, Formelumwandlungen). Funktionen (Grundlagen, graphische Darstellung; lineare und quadratische Funktionen; Potenz- und Wurzelfunktionen; Kreis- und Arcusfunktionen; Exponential- und Logarithmusfunktionen; Winkelfunktionen).
 
-durch Handskizzen.
+Geometrie:
 
-Spanende Formgebung:
+Planimetrie, Stereometrie (Oberfläche und Volumen einfacher Körper); Trigonometrie (Längen- und Flächenberechnungen).
 
-Drehen, Bohren, Fräsen, Schleifen.
+- 2. Semester:
 
-Spanlose Formgebung:
+Algebra:
 
-Blechbearbeitung. Druckguß, Spritzguß, Extrusion, Schweißen, Löten,
+Einfache Gleichungssysteme.
 
-Kleben.
+Analysis:
 
-- 2. Semester (3 Wochenstunden):
-
-Technisches Zeichnen:
-
-Werkzeichnung und Zusammenstellungszeichnung; Stücklisten.
-
-Werkstoffe:
-
-Eisenmetalle, Nichteisenmetalle, Halbleiter; Keramik, Kunststoffe, Gläser, Isolierstoffe. Werkstoffprüfung. Galvanotechnik.
-
-Fertigungsverfahren der Elektronik:
-
-Dickschicht- und Dünnfilmtechnologie.
-
-Elemente der Feinwerktechnik:
-
-Gestalten und Dimensionieren von Bauelementen des feinwerktechnischen Apparatebaues; Passungen, Toleranzen.
+Zahlenfolgen und Reihen, Grenzwerte; Grenzwerte von Funktionen, Stetigkeit; Differentialrechnung (Kurvendiskussionen, Extremwertaufgaben, stetig differenzierbare Fortsetzung; unbestimmtes und bestimmtes Integral, Flächenberechnung).
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der elektrotechnischen Praxis. Zur Praxisnähe gehört auch die Verwendung praxisüblicher Unterlagen.
+Hauptkriterium für die Lehrstoffauswahl ist die Bereitstellung der Kenntnisse und Fertigkeiten für die weiter aufzubauenden Stoffteile.
 
-Das durchschnittliche Ausmaß der Konstruktionsübungen beträgt in jedem Semester eine Wochenstunde.
+Insbesondere werden die in der Physik zur Behandlung von Schwingungen benötigten Winkelfunktionen rechtzeitig durchgenommen und stehen für Berechnungen in der Planimetrie und Stereometrie bereits zur Verfügung.
 
-9. WERKSTÄTTE
+In jedem Semester eine Schularbeit.
+
+6. ANGEWANDTE PHYSIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen.
+Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Physik beherrschen.
 
-Der Schüler soll facheinschlägige Erzeugnisse nach normgerechten Zeichnungen und Schaltplänen herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse analysieren können.
-
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Er soll grundlegende Kenntnisse in den für die elektronische Datenverarbeitung wichtigen Teilgebieten der Physik, insbesondere der Halbleiterphysik und der Informationsphysik aufweisen. Er soll die in der Physik verwendete Symbolik kennen und die geltenden Normen anwenden können.
 
 Lehrstoff:
 
-- 1. Semester (8 Wochenstunden):
+- 1. Semester:
 
-Grundausbildung:
+Klassische Mechanik:
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Messen, Anreißen, Körnen, Feilen, Meißeln, Sägen, Schneiden, Bohren, Senken, Reiben, Passen, Schleifen, Schärfen, Gewindeschneiden von Hand, Stempeln.
+Weg, Zeit, Geschwindigkeit, Beschleunigung, Kraft, Masse (Newtonsche Axiome); Arbeit, Energie, Leistung, Impuls (Erhaltungssätze); Schwingungen und Wellen.
 
-Mechanische Werkstätte:
+Atomare Struktur der Materie:
 
-Drehen (einschließlich Gewindeschneiden) und Fräsen verschiedener
+Aggregatzustände.
 
-Werkstoffe.
+Wärmelehre:
 
-Elektromechanische Werkstätte:
+Thermische Bewegung; Temperatur (Hauptsätze der Wärmelehre);
 
-Blecharbeiten, Stanzen; fachbezogene Arbeiten an Werkzeugmaschinen.
+thermische Ausdehnung, Druck.
 
-- 2. Semester (8 Wochenstunden):
+- 2. Semester:
 
-Elektroinstallation:
+Elektromagnetismus:
 
-Zurichten und Verlegen von blanken und isolierten Leitungen, Herstellen von Verbindungen. Installationsschaltungen. Montage, Inbetriebnahme und Reparatur von Verteil-, Sicherungs- und Schalteinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen.
+Grundlagen (Ladung, Strom, Spannung, Ohmsches Gesetz); elektrische und magnetische Felder; Coulomb-Gesetz und Lorentzkraft; Induktion; elektromagnetische Schwingungen und Wellen; Informationsübertragung durch elektromagnetische Wellen (Modulation, Bandbreite); Halbleiter (Diode, Transistor und grundlegende Schaltungen damit).
 
-Elektronik:
+Grundlagen der Quantentheorie:
 
-Aufbau, Inbetriebnahme, Prüfen und Warten elektronischer Geräte und Systeme. Anschluß- und Verbindungstechnik.
+Unschärferelation, Atom- und Kernstruktur; Elementarteilchen; Entwicklung des Universums.
 
 Didaktische Grundsätze:
 
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die im Arbeitnehmerschutzgesetz und den dazu ergangenen Verordnungen vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen.
+Die einzelnen Kapitel sollen möglichst abgeschlossen in Unterrichtseinheiten gebracht werden.
 
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung; besonders ist das physikalische Verständnis der EDV-Hardware zu unterstützen.
 
-## B. Freigegenstände
+- 7. ANGEWANDTE CHEMIE UND UMWELTTECHNIK
 
-DARSTELLENDE GEOMETRIE
+Bildungs- und Lehraufgabe:
 
-Siehe Anlage 8.
+Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
 
-## ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
+Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe sowie deren Auswirkungen auf die Umwelt kennen.
 
-DATENVERARBEITUNG
+Lehrstoff:
 
-Siehe Anlage 8.
+- 1. Semester:
 
-C. Förderunterricht
+Begriffe und Gesetze:
 
-Siehe Anlage 8.
+Atomaufbau, Element, Ion, Verbindung; Anwendung des Periodensystems; Oxidationszahl; Säuren, Basen, Salze, pH-Wert; Redoxreaktionen, Elektrolyse.
+
+Anorganische Werk- und Hilfsstoffe:
+
+Metalle, Halbmetalle, Nichtmetalle; Isolierstoffe; Halbleiter.
+
+Korrosion und Korrosionsschutz.
+
+Umwelttechnik:
+
+Luft-, Wasser-, Abwässer- und Bodenverunreinigungen. Sozial- und
+
+wirtschaftspolitische Aspekte (Verursacherprinzip;
+
+Interessenkonflikte).
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, Experimente durch audiovisuelle Hilfsmittel zu unterstützen.
+
+- 8. GRUNDLAGEN DER DATENVERARBEITUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll den prinzipiellen Aufbau und die Wirkungsweise einer elektronischen Datenverarbeitungsanlage verstehen lernen und nachvollziehen können.
+
+Der Schüler soll die Unschärfe der natürlichen Sprachen erkennen. Er soll Umformungen aus verbaler in symbolische Darstellungsweise und umgekehrt vornehmen können. Er soll Widersprüche und Mehrdeutigkeiten im Ausgangsmaterial identifizieren und beheben können.
+
+Der Schüler soll zur Weiterbildung auf dem Gebiet der automatischen Datenverarbeitung bereit sein. Er soll auf Grund der Kenntnis einschlägiger Einrichtungen und Schriftwerke seine Weiterbildung sowie die Weiterbildung von Mitarbeitern planen können.
+
+Lehrstoff:
+
+- 1. Semester:
+
+EDV-System:
+
+Einführung in die Elemente der Hard- und Software. Funktion und Aufbau der Bestandteile.
+
+Aussagenlogik:
+
+Wahrheitstabellen; aussagenlogische Operatoren; einfache
+
+aussagenlogische Ausdrücke; Zusammenhang mit umgangssprachlichen
+
+Formulierungen.
+
+Programmiersprachen:
+
+Übersicht, Merkmale, Anwendungsbereiche.
+
+- 2. Semester:
+
+Mathematische Grundlagen:
+
+Zahlensysteme; Darstellung und Verknüpfungen von Zahlen in beliebigen Zahlensystemen, rechnerinterne Zahlendarstellung und Zahlenverarbeitung.
+
+Daten und Darstellung:
+
+Datenhierarchie; Kodierung.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis nach dem neuesten Stand.
+
+9. PROGRAMMIEREN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll in einer problemorientierten Programmiersprache für einfache Aufgaben selbständig Programme entwerfen, kodieren, testen, von Fehlern befreien und dokumentieren können. Er soll die Anwendbarkeit von Programmstrukturen und deren Notation auf ein gegebenes Problem beurteilen können.
+
+Der Schüler soll die Arbeit an einer Programmieraufgabe ökonomisch einteilen und unter Beachtung einschlägiger Normen symbolische und graphische Darstellungen sowie Hilfsmittel zweckmäßig verwenden. Bei der Problemlösung in Gruppenarbeit soll er das Gruppenziel unterstützen sowie die für ihn geeignetste Rolle erkennen und ausfüllen.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Algorithmik:
+
+Logischer Ablauf von Programmen. Strukturblöcke, Verzweigungen, Schleifen, Unterprogramme. Einfache Datentypen. Struktogramme zum Analysieren von Alltagsproblemen und einfachen mathematischen Aufgabenstellungen.
+
+Programmiersprache:
+
+Semantik und Syntax. Entwerfen, Kodieren, Testen von Programmen,
+
+Fehlersuche, Programmdurchführung.
+
+- 2. Semester:
+
+Algorithmik:
+
+oblemanalysen; spezielle Algorithmen (Mischen, Sortieren, ...). Zusammengesetzte Datentypen; Struktogramme zu komplexeren Aufgabenstellungen.
+
+Programmiersprache:
+
+Semantik und Syntax ohne Organisation größerer Datenmengen. Entwerfen, Kodieren, Testen von Programmen, Fehlersuche, Programmdurchführung und Programmdokumentation.
+
+Didaktische Grundsätze:
+
+Wichtigstes Kriterium für die Auswahl der Programmiersprache und des Betriebssystems ist der zur Verfügung stehende Maschinenpark; weiteres Kriterium für die Auswahl der problemorientierten Programmiersprache ist deren leichte Erlernbarkeit.
+
+Bei der Auswahl der Übungen sollen jene Tätigkeiten bevorzugt werden, die in anderen Gegenständen lehrstoffmäßig beschrieben werden. Dabei kann die Auswahl der in Einzel- und Gruppenarbeit zu lösenden Probleme den Interessen der Schüler angepaßt werden. Modulares Programmieren mit praxisüblichen Programmentwurfsmethoden wird dabei möglichst früh eingeführt.
+
+Es soll bei der Dokumentation Bedacht darauf genommen werden, daß das Wissen um das eigene Programm verständlich an Nachfolger bzw. Benutzer weitergegeben werden muß.
+
+- 10. RECHNUNGSWESEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll in das Rechnungswesen eines Betriebes (Kontierung laufender Geschäftsfälle) eingeführt werden. Insbesondere soll er die einschlägigen Rechtsvorschriften und die Folgen von Verstößen kennen.
+
+Der Schüler soll die Notwendigkeit eines problemgerecht strukturierten Rechnungswesens als Grundlage für unternehmerische Entscheidungen einsehen.
+
+Der Schüler soll zur Weiterbildung auf dem Gebiet des Rechnungswesens bereit sein; er soll seine Weiterbildung und die Weiterbildung von Mitarbeitern organisieren können.
+
+Lehrstoff:
+
+- 2. Semester:
+
+Funktion des Rechnungswesens:
+
+Begriffsabgrenzung, Aufgaben, rechtliche Grundlagen unter besonderer Berücksichtigung der EDV-Buchhaltung; Belegwesen; Buchhaltungssysteme.
+
+System der doppelten Buchhaltung:
+
+Begriffsabgrenzung; Bilanz als Ausgangspunkt der doppelten Buchhaltung; Systematik der Verbuchung im Hauptbuch einschließlich Eröffnung und Abschluß. Einheitskontenrahmen und Kontenplan.
+
+Bücher der doppelten Buchhaltung:
+
+Arten; Verknüpfung (Buchführungsverfahren); Hilfs- und Nebenbücher.
+
+Didaktische Grundsätze:
+
+Wichtigste Kriterien für die Lehrstoffauswahl sind die Häufigkeit der automationsunterstützten Anwendung sowie der Beitrag zur Lösung von Aufgaben der Unternehmensführung. Zur Einführung sind T-Konten zu verwenden; die Verwendung moderner Organisationsmittel liegt im Sinn der Bildungs- und Lehraufgabe.
+
+B. Förderunterricht
+
+Siehe Anlage 3A.

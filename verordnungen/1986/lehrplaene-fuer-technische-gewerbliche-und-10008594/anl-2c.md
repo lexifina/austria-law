@@ -14,7 +14,7 @@ __________________________________________________________________
 
 Wochenstunden Lehrver-
 
-Pflichtgegenstände Semester Summe pflich-
+Pflichtgegenstände *2) Semester Summe pflich-
 
 1. tungs-
 

@@ -16,7 +16,7 @@ __________________________________________________________________
 
 Wochenstunden Lehrver-
 
-Pflichtgegenstände Semester Summe pflich-
+Pflichtgegenstände *2) Semester Summe pflich-
 
 1. 2. tungs-
 
@@ -56,7 +56,7 @@ Gesamtwochenstundenzahl 20 20 40
 
 _________________________________________________________________
 
-Förderunterricht
+Förderunterricht *2)
 
 _________________________________________________________________
 
@@ -83,6 +83,8 @@ stand)
 *1) Bei Bedarf in jeder Klasse ein oder zwei Kurse zu jeweils
 
 höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+
+*2) Siehe Anlage 3A, Abschnitt Ia.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -192,7 +194,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst und Kunstgewerbe im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
 
-Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte“ sowie der angewandten künstlerischen Unterrichtsgegenstände.
+Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte” sowie der angewandten künstlerischen Unterrichtsgegenstände.
 
 Die Bildungs- und Lehraufgabe erfordert die Ausgewogenheit zwischen allgemein-kulturellen Tendenzen und fachspezifischen Ausprägungen.
 
@@ -228,7 +230,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung für die Bearbeitungsverfahren im Fachgebiet. Wirtschaftlichkeitsvergleiche sind für Auswahlverfahren von besonderer Bedeutung. Hinweise auf die Schädlichkeit der Rohstoffe, auf Gefahren bei der Verarbeitung und auf einschlägige Sicherheitsvorschriften werden zweckmäßigerweise in alle Themenbereiche eingebracht.
 
-Für den Technologieunterricht sind Rückgriffe auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik“ sowie auf gewonnene praktische Erfahrungen erforderlich. Die Abstimmung zwischen den Lehrern des genannten Pflichtgegenstandes ist daher von größter Bedeutung.
+Für den Technologieunterricht sind Rückgriffe auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik” sowie auf gewonnene praktische Erfahrungen erforderlich. Die Abstimmung zwischen den Lehrern des genannten Pflichtgegenstandes ist daher von größter Bedeutung.
 
 - 8. TECHNISCHES ZEICHNEN UND DARSTELLENDE GEOMETRIE
 
@@ -264,11 +266,11 @@ Zentralprojektion.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum konstruktiven Denken bei der Lösung von Aufgaben des Fachgebietes unter Berücksichtigung von Funktion, Wirtschaftlichkeit, Fertigungstechnik und Normen. Dieser Beitrag erscheint umso stärker gewährleistet, je enger die Zusammenarbeit mit dem Pflichtgegenstand „Design“ ist und je mehr die Theorie mit Anwendungsbeispielen aus dem Fachgebiet erläutert wird.
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum konstruktiven Denken bei der Lösung von Aufgaben des Fachgebietes unter Berücksichtigung von Funktion, Wirtschaftlichkeit, Fertigungstechnik und Normen. Dieser Beitrag erscheint umso stärker gewährleistet, je enger die Zusammenarbeit mit dem Pflichtgegenstand „Design” ist und je mehr die Theorie mit Anwendungsbeispielen aus dem Fachgebiet erläutert wird.
 
 Die in der Bildungs- und Lehraufgabe geforderten Zeichenfertigkeiten erfordern zur Einübung auch häusliche Arbeit. Zur Absicherung einwandfreier Lösungen erscheint es besonders wichtig, die Schüler mit geeigneten Methoden der Selbstkontrolle vertraut zu machen.
 
-Normenblätter sind wichtige Unterrichtsmittel. Im Themenbereich „Technische Anwendungen“ kommen dazu Modelle, Bildtafeln, Skizzenblätter und Handbücher.
+Normenblätter sind wichtige Unterrichtsmittel. Im Themenbereich „Technische Anwendungen” kommen dazu Modelle, Bildtafeln, Skizzenblätter und Handbücher.
 
 9. DESIGN
 
@@ -346,7 +348,7 @@ Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf praktische A
 
 Für das Entwickeln und Ausformen von Schriften ist die Erziehung zum rhythmischen Gefühl besonders wichtig; sie wird durch Schreibübungen, die von Schriftelementen ausgehen, begünstigt.
 
-Zur Unterstützung der zeichnerischen Übungen, die auch im Freien stattfinden können, dienen Anschauungsmaterial sowie der Besuch von Ausstellungen. Im Themenbereich „Raum und Form“ stellt die Rechnerunterstützung eine wichtige praxisnahe Arbeitsform dar.
+Zur Unterstützung der zeichnerischen Übungen, die auch im Freien stattfinden können, dienen Anschauungsmaterial sowie der Besuch von Ausstellungen. Im Themenbereich „Raum und Form” stellt die Rechnerunterstützung eine wichtige praxisnahe Arbeitsform dar.
 
 B. FÖRDERUNTERRICHT
 
