@@ -1,9 +1,7 @@
-Anlage B
+### Anlage B zu § 5 Abs. 3
 
--------------
+## Betriebsabrechnungsbogen
 
-zu § 5 Abs. 3
+(Anm.: Anlage B als PDF dokumentiert)
 
-Betriebsabrechnungsbogen
-
-(Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 490/2001 konnte nicht eingearbeitet werden und lautet: „In Anlage B zu § 5 Abs. 3 werden die Bezeichnungen „S“ durch „EURO“ ersetzt.“.)
