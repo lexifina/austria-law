@@ -198,11 +198,19 @@ Einwirkungen nach § 51 (ausgenommen Verkürzungen nach
 
 Anlage 2)
 
----------------------------------------------------------------------
+____________________________________________________________________
 
-Nachtarbeit 3 Jahre
+Nachtarbeit zwei Jahre, für Arbeitnehmer/innen
 
----------------------------------------------------------------------
+nach Vollendung des
+
+50. Lebensjahres oder nach zehn
+
+Jahren als Nachtarbeitnehmer/innen
+
+ein Jahr
+
+____________________________________________________________________
 
 Krebserzeugende Arbeitsstoffe 5 Jahre
 
