@@ -174,11 +174,69 @@ für Berufsschulen nachzuweisen
 
 ist.
 
-Dieses Erfordernis wird bei Religionslehrern durch eine Lehramtsprüfung für Hauptschulen,
+Dieses Erfordernis wird bei Re-
+
+ligionslehrern durch eine Lehr-
+
+amtsprüfung für Hauptschulen,
 
 Sonderschulen oder Polytechnische
 
-Lehrgänge an einer Religionspädagogischen Akademie und durch den Abschluß der theologischen Hochschulstudien ersetzt.
+Lehrgänge an einer Religionspäda-
+
+gogischen Akademie und durch den
+
+Abschluß der theologischen Hoch-
+
+schulstudien ersetzt.
+
+3. Lehrer an Volksschulen Lehramtsprüfung an einer
+
+Pädagogischen Akademie nach
+
+Absolvierung eines
+
+sechssemestrigen Studienganges
+
+für das Lehramt an Volksschulen
+
+gemäß § 119 des
+
+Schulorganisationsgesetzes,
+
+BGBl. Nr. 242/1962, in der
+
+Fassung des Bundesgesetzes BGBl.
+
+Nr. 365/1982.
+
+4. Religionslehrer an Lehramtsprüfung an einer
+
+Volksschulen Religionspädagogischen Akademie
+
+nach Absolvierung eines
+
+sechssemestrigen Studienganges
+
+für das Lehramt an Volksschulen
+
+im Sinne des § 119 des
+
+Schulorganisationsgesetzes in
+
+der Fassung des Bundesgesetzes
+
+BGBl. Nr. 365/1982
+
+oder
+
+der Abschluß der theologischen
+
+Hochschulstudien im Sinne des
+
+§ 35 des Allgemeinen
+
+Hochschul-Studiengesetzes.
 
 - 3. VERWENDUNGSGRUPPE L 2a 1
 
@@ -186,39 +244,27 @@ Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die 
 
 Verwendung: Erfordernis:
 
-Lehrer an Volksschulen; ferner Lehramtsprüfung für Volksschulen
+Lehrer an Volksschulen, Haupt- Lehramtsprüfung für Volksschulen
 
-Lehrer an Hauptschulen, Sonder- an einer Pädagogischen Akademie,
+schulen, Sonderschulen, Polytech- an einer Pädagogischen Akademie,
 
-schulen, Polytechnischen Lehrgän- Lehramtsprüfung an einer Reli-
+nischen Lehrgängen und hauswirt- Lehramtsprüfung an einer Reli-
 
-gen und hauswirtschaftlichen Be- gionspädagogischen Akademie oder
+schaftlichen Berufsschulen, so- gionspädagogischen Akademie oder
 
-rufsschulen, soweit sie nicht die Lehrbefähigung für Volksschulen.
+weit sie nicht die Erfordernisse Lehrbefähigung für Volksschulen.
 
-Erfordernisse für die Verwen- Dieses Erfordernis wird ersetzt:
+für die Verwendungsgruppe Dieses Erfordernis wird ersetzt:
 
-dungsgruppe L 2a 2 oder für eine 1. Bei Religionslehrern durch
+L 2a 2 oder für eine höhere 1. Bei Religionslehrern durch die
 
-höhere Verwendungsgruppe erfül- a) die erfolgreiche Ablegung
+Verwendungsgruppe erfüllen. erfolgreiche Ablegung der
 
-len. der Reifeprüfung an einer
+Reifeprüfung an einer höheren
 
-höheren Schule und die der
+Schule und die der Verwendung
 
-Verwendung entsprechende
-
-Lehrbefähigung oder
-
-b) den Abschluß der theolo-
-
-gischen Hochschulstudien
-
-im Sinne des § 35 des Allge-
-
-meinen Hochschul-Studien-
-
-gesetzes;
+entsprechende Lehrbefähigung;
 
 2. bei Lehrern für Fremdsprachen
 
