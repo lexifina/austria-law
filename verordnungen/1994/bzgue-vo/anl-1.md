@@ -1,22 +1,18 @@
-Anlage 1
+### Anlage 1
 
-------------
+### Sachgebiete der Prüfung
 
-Sachgebiete der Prüfung
+1. Schriftlicher Teil, wobei die Sachgebiete entsprechend der Bewerbung für den Güternahverkehr oder den Güterfernverkehr anzupassen sind:
 
-- 1. Schriftlicher Teil, wobei die Sachgebiete entsprechend der Bewerbung für den Güternahverkehr oder den Güterfernverkehr anzupassen sind:
+- a) Kalkulation für Kilometer- und Stundenleistung, Kostenstellenrechnung, Ermittlung des Kostendeckungsbeitrages und Indexberechnung;
 
-  - a) Kalkulation für Kilometer- und Stundenleistung, Kostenstellenrechnung, Ermittlung des Kostendeckungsbeitrages und Indexberechnung;
+- b) Angebots- und Rechnungswesen unter Berücksichtigung der einschlägigen Tarife und Tarifempfehlungen; Frachtbriefbestimmungen;
 
-  - b) Angebots- und Rechnungswesen unter Berücksichtigung der einschlägigen Tarife und Tarifempfehlungen;
+- c) Umsatzsteuer- und Straßenbenützungsabgabeberechnung;
 
-Frachtbriefbestimmungen;
+- d) Buchführung und Lohnverrechnung im Zusammenhang mit den angeführten Sachgebieten, Grundkenntnisse der Bilanzanalyse.
 
-  - c) Umsatzsteuer- und Straßenverkehrsbeitragsberechnung;
-
-  - d) Buchführung und Lohnverrechnung im Zusammenhang mit den angeführten Sachgebieten, Grundkenntnisse der Bilanzanalyse.
-
-- 2. Mündlicher Teil, wobei die Sachgebiete entsprechend der Bewerbung für den Güternahverkehr oder den Güterfernverkehr anzupassen sind:
+2. Mündlicher Teil, wobei die Sachgebiete entsprechend der Bewerbung für den Güternahverkehr oder den Güterfernverkehr anzupassen sind:
 
 - 1. Recht:
 
@@ -34,23 +30,29 @@ Für die Ausübung des Berufs erforderliche Kenntnisse im Zivil-, Handels-, Sozi
 
   - f) Steuerrecht;
 
-  - g) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge sowie die einschlägigen EU-Vorschriften;
+  - g) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge, die einschlägigen EU-Vorschriften sowie die Aufgabe und die Arbeitsweise derjenigen, die im Kraftverkehrsgewerbe zur Wahrung der Arbeitnehmerinteressen tätig sind;
 
-- 2. Kaufmännische und finanzielle Verwaltung des Betriebes:
+- 2. Kaufmännische und finanzielle Führung des Unternehmens:
 
-  - a) Buchhaltung, Lohnverrechnung, Kalkulation sowie Angebots- und Rechnungswesen;
+  - a) Zahlungs- und Finanzierungsmodalitäten;
 
-  - b) Tarifvorschriften, Tarifempfehlungen und Handelsbräuche;
+  - b) Buchhaltung und Grundzüge der Bilanzierung, Lohnverrechnung, Kalkulation sowie Angebots- und Rechnungswesen;
 
-  - c) Betriebsführung von Güterbeförderungsunternehmen;
+  - c) Tarifvorschriften, Tarifempfehlungen, Handelsbräuche und Fakturierungen;
 
-  - d) Marketing;
+  - d) Betriebsführung von Güterbeförderungsunternehmen;
 
-  - e) Hilfsgewerbetreibende des Verkehrs (82/470/EWG);
+  - e) Marketing;
 
-  - f) Organisation der Kammern der gewerblichen Wirtschaft;
+  - f) Mitarbeiterführung und Personalmanagement;
 
-  - g) Grundsätze der die Straßenverkehrsstatistik betreffenden Rechtsvorschriften;
+  - g) Hilfsgewerbetreibende des Verkehrs (82/470/EWG);
+
+  - h) Organisation der Kammern der gewerblichen Wirtschaft;
+
+  - i) Grundsätze der die Straßenverkehrsstatistik betreffenden Rechtsvorschriften;
+
+  - j) Telematikanwendungen;
 
 - 3. Zugang zum Markt:
 
@@ -66,23 +68,27 @@ Für die Ausübung des Berufs erforderliche Kenntnisse im Zivil-, Handels-, Sozi
 
   - b) Wahl des Fahrzeugs;
 
-  - c) Laden und Entladen der Fahrzeuge;
+  - c) Genehmigung und Zulassung;
 
-  - d) die besondere Verantwortung des Frachtführers bei der Beförderung von:
+  - d) Normen für die Instandhaltung der Fahrzeuge;
 
-    - - gefährlichen Gütern,
+  - e) Laden und Entladen der Fahrzeuge;
 
-    - - Nahrungsmitteln,
+  - f) die besondere Verantwortung des Frachtführers bei der Beförderung von
 
-    - - lebenden Tieren;
+    - – gefährlichen Gütern,
 
-  - e) Grundregeln des Umweltschutzes bei der Verwendung und Wartung von Fahrzeugen;
+    - – Nahrungsmitteln,
+
+    - – lebenden Tieren;
+
+  - g) Grundregeln des Umweltschutzes bei der Verwendung und Wartung von Fahrzeugen;
 
 - 5. Straßenverkehrssicherheit:
 
   - a) Rechts- und Verwaltungsvorschriften für den Straßenverkehr;
 
-  - b) Pflichten des Zulassungs- bzw. Fahrzeugbesitzers nach dem Kraftfahrrecht (KFG 1967, GGSt) und dem Straßenpolizeirecht (StVO 1960);
+  - b) Pflichten des Zulassungs- bzw. Fahrzeugbesitzers nach dem Kraftfahrrecht (KFG 1967, GGBG, FSG) und dem Straßenpolizeirecht (StVO 1960);
 
   - c) Unfallverhütung und bei Unfällen oder anderen Zwischenfällen zu ergreifende Maßnahmen;
 
@@ -92,22 +98,22 @@ Für die Ausübung des Berufs erforderliche Kenntnisse im Zivil-, Handels-, Sozi
 
   - b) Rechtsvorschriften über den grenzüberschreitenden Straßengüterverkehr wie:
 
-    - - Vertragsrecht bei internationalen Beförderungen (internationale Schiedsgerichtsbarkeit usw.),
+    - – Vertragsrecht bei internationalen Beförderungen (internationale Schiedsgerichtsbarkeit usw.),
 
-    - - Vorschriften des ATP,
+    - – Vorschriften des ATP,
 
-    - - Vorschriften der EU,
+    - – Vorschriften der EU,
 
-    - - Vorschriften des AETR sowie einschlägige Sozialvorschriften der EU,
+    - – Vorschriften des AETR sowie einschlägige Sozialvorschriften der EU,
 
-    - - Vorschriften für die Schadensabdeckung im grenzüberschreitenden Güterverkehr (zB CMR-, See- und allgemeine Transportversicherung),
+    - – Vorschriften für die Schadensabdeckung im grenzüberschreitenden Güterverkehr (zB CMR-, See- und allgemeine Transportversicherung),
 
-    - - Steuerrecht unter Bedachtnahme auf grenzüberschreitende Beförderungen,
+    - – Steuerrecht unter Bedachtnahme auf grenzüberschreitende Beförderungen,
 
-    - - Frachtbriefbestimmungen;
+    - – Frachtbriefbestimmungen;
 
   - c) Allgemeine Grundsätze des Zollrechts und Zollvorschriften, insbesondere Begleitscheinverfahren, Zollvormerkverkehr, Carnet-TIR und gVV, Carnet-ATA;
 
-  - d) Kombinierter Verkehr Schiene - Straße mit seinen verschiedenen Techniken (Rollende Landstraße, Verkehr mit Anhängern, Sattelanhängern, Wechselaufbauten und Containern usw.) sowie Ro/Ro-Verkehr (in Verbindung mit Binnen- und Hochseeschiffahrt);
+  - d) Kombinierter Verkehr Schiene – Straße mit seinen verschiedenen Techniken (Rollende Landstraße, Verkehr mit Anhängern, Sattelanhängern, Wechselaufbauten und Containern usw.) sowie Ro/Ro-Verkehr (in Verbindung mit Binnen- und Hochseeschiffahrt);
 
   - e) Verkehrsgeographie und Streckenplanung sowie den Bereich der Logistik.

@@ -1,7 +1,3 @@
-Anlage 3
+### Anlage 3
 
-------------
-
-(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
-
-gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 3 (Formular) ist als PDF dokumentiert.)
