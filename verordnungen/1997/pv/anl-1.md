@@ -76,6 +76,8 @@ Fludiazepam
 
 Flurazepam
 
+GHB
+
 Halazepam
 
 Haloxazolam
