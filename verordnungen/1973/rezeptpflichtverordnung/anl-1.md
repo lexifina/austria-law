@@ -66,7 +66,9 @@ Yoghurt-Präparate RPF
 
 Benzodiazepine NR
 
-Blutgerinnungsfaktor-Konzentrate RP
+Blutgerinnungsfaktor-Konzentrate NR
+
+Diagnostika, für die innerliche Anwendung NR
 
 Dialyselösungen RP
 
@@ -88,13 +90,13 @@ Mineralkortikosteroide NR
 
 Prostaglandine NR
 
-Immunglobuline RP
+Immunglobuline NR
 
-Immunsera und Zubereitungen für Menschen RP
+Immunsera und Zubereitungen für Menschen NR
 
-Immunsera und Zubereitungen für Tiere RP
+Immunsera und Zubereitungen für Tiere NR
 
-Impfstoffe RP
+Impfstoffe NR
 
 Inhalationsnarkotika RP
 
@@ -116,17 +118,17 @@ Verdauungsfermente zur Substitutionstherapie RPF
 
 Plasmabestandteile menschlicher und tierischer
 
-Herkunft, Zubereitungen aus RP
+Herkunft, Zubereitungen aus NR
 
 Quellfähige Stifte zur Erweiterung von
 
 Wundkanälen und Körperhöhlen RP
 
-Radioaktive Stoffe RP
+Radioaktive Stoffe NR
 
 Rauwolfia-Alkaloide RP
 
-Röntgenkontrastmittel RP
+Röntgenkontrastmittel NR
 
 Scilla-Glykoside und deren künstliche
 
@@ -156,6 +158,8 @@ Viren und deren Auszüge und Produkte RP
 
 Teil 2
 
+ABACAVIR NR
+
 ABCIXIMAB NR
 
 ACADESIN RP
@@ -182,12 +186,6 @@ ACETYLCHOLIN CHLORID RP
 
 ACETYLCYSTEIN RP, R65
 
-ALATROFLOXACIN NR
-
-Alpha-Acetyldigoxin RP
-
-Beta-Acetyldigoxin RP
-
 Acetylsalicylsäure RP, R56, W8
 
 ACICLOVIR NR, R67
@@ -207,6 +205,8 @@ ACRIVASTIN RP
 ACTINOQUINOL RP
 
 ADAPALEN RP
+
+ADEMETIONIN RP
 
 ADENOSIN RP
 
@@ -230,6 +230,8 @@ ALBENDAZOL RP
 
 ALCURONIUM CHLORID RP
 
+ALDESLEUKIN NR
+
 ALENDRONSÄURE RP
 
 ALFACALCIDOL RP
@@ -247,6 +249,12 @@ Allylisorhodanat RP, R35
 ALMASILAT RPF, W9
 
 ALOXIPRIN RP, R56, W8, W9
+
+ALATROFLOXACIN NR
+
+Alpha-Acetyldigoxin RP
+
+Beta-Acetyldigoxin RP
 
 ALPRAZOLAM NR
 
@@ -282,7 +290,7 @@ AMFEPRAMON NR
 
 AMIDEFRIN RP
 
-AMIDOTRIZOESÄURE RP
+AMIDOTRIZOESÄURE NR
 
 AMIFOSTIN NR
 
@@ -312,7 +320,7 @@ AMITRIPTYLIN NR
 
 AMLODIPIN RP
 
-AMOROLFIN RP
+AMOROLFIN RP, R29
 
 AMOXICILLIN NR
 
@@ -332,7 +340,7 @@ ANCROD RP
 
 ANDROSTANOLON RP
 
-ANISTREPLASE RP
+ANISTREPLASE NR
 
 ANTAZOLIN RP, R29
 
@@ -342,7 +350,7 @@ Antimon und seine Verbindungen RP
 
 Salze der Antimonylweinsäure NR
 
-ANTITHROMBIN III RP
+ANTITHROMBIN III NR
 
 Apomorphin RP
 
@@ -354,7 +362,7 @@ APRINDIN NR
 
 APROTININ RP
 
-ARBUTAMIN RP
+ARBUTAMIN NR
 
 ARCITUMOMAB NR
 
@@ -390,6 +398,8 @@ AZAPROPAZON NR
 
 AZATHIOPRIN NR
 
+AZELAINSÄURE RP
+
 AZELASTIN RP
 
 AZIDOCILLIN NR
@@ -424,9 +434,13 @@ Bariumsalze NR
 
 Bariumsulfat RPF
 
+als Röntgenkontrastmittel NR
+
 BASILIXIMAB NR
 
 BATROXOBIN RP
+
+BECAPLERMIN NR
 
 BECLOMETASON NR
 
@@ -488,7 +502,7 @@ BICALUTAMID NR
 
 BICISAT NR
 
-BIFONAZOL RP
+BIFONAZOL RP, R29
 
 BIPERIDEN RP
 
@@ -506,7 +520,7 @@ BRIMONIDIN RP
 
 BROMAZEPAM NR
 
-5-Brom-4'-chlorsalicylanilid RP, R29
+5-Brom-4`-chlorsalicylanilid RP, R29
 
 BROMHEXIN RP, R54
 
@@ -517,8 +531,6 @@ BROMISOVAL NR
 BROMOCICLEN RP
 
 BROMOCRIPTIN RP
-
-BROMOFENOFOS RP
 
 BROTIZOLAM NR
 
@@ -542,8 +554,6 @@ BUSPIRON RP
 
 BUSULFAN NR
 
-BUTANILICAIN RP
-
 BUTETAMAT RP
 
 BUTINOLIN RP
@@ -558,6 +568,8 @@ n-Butyl-p-aminobenzoat RP
 
 Butylscopolaminiumbromid RP
 
+C1-Esterase-Inhibitor NR
+
 CABERGOLIN RP
 
 CADEXOMER JOD RP
@@ -571,8 +583,6 @@ CALCIPOTRIOL RP
 CALCITONIN RP
 
 CALCITRIOL RP
-
-Calcium 5-methyltetrahydrofolat RP
 
 CALCIUM DOBESILAT RP
 
@@ -642,8 +652,6 @@ CEFDINIR NR
 
 CEFEPIM NR
 
-CEFETAMET NR
-
 CEFIXIM NR
 
 CEFMENOXIM NR
@@ -651,8 +659,6 @@ CEFMENOXIM NR
 CEFODIZIM NR
 
 CEFOPERAZON NR
-
-CEFOTAXIM NR
 
 CEFOTETAN NR
 
@@ -690,11 +696,15 @@ CERTOPARIN RP
 
 CERULETID RP
 
+als Diagnostikum NR
+
 CETIRIZIN RP
 
 CETRIMID RP, R22
 
 CETRIMONIUM BROMID RP, R22
+
+CETRORELIX NR
 
 CETYLPYRIDINIUM CHLORID RP, R22
 
@@ -840,6 +850,8 @@ CLORAZEPINSÄURE NR
 
 CLOPROSTENOL RP
 
+Clostridium botulinum und Auszüge und Produkte NR
+
 CLOTRIMAZOL RP, R29
 
 CLOXACILLIN NR
@@ -860,7 +872,7 @@ COLFOSCERIL PALMITAT RP
 
 COLISTIN NR
 
-CORTICORELIN RP
+CORTICORELIN NR
 
 CORTICOTROPHIN RP
 
@@ -906,9 +918,11 @@ CYTARABIN NR
 
 Cytidin RP
 
-Cytidin-5'-phosphat RP
+Cytidin-5`-phosphat RP
 
 DACARBAZIN NR
+
+DACLIZUMAB NR
 
 DACTINOMYCIN NR
 
@@ -931,6 +945,8 @@ DAPSON RP
 DAUNORUBICIN NR
 
 DECTAFLUR RP
+
+DEFERIPRON NR
 
 DEFEROXAMIN RP
 
@@ -1030,7 +1046,7 @@ DIHYDROSTREPTOMYCIN NR
 
 DIHYDROTACHYSTEROL RP
 
-N,N'-Dihydroxymethyl-harnstoff RP, R29
+N,N`-Dihydroxymethyl-harnstoff RP, R29
 
 DILTIAZEM RP
 
@@ -1044,7 +1060,7 @@ DIMERCAPROL RP
 
 thiophosphat RP
 
-DIMETHYLSULFOXID RP
+DIMETHYLSULFOXID RP, R79
 
 DIMETINDEN RP, R31
 
@@ -1061,8 +1077,6 @@ DINOPROST NR
 DINOPROSTON NR
 
 DIOSMIN RP
-
-DIPHENHYDRAMIN RP, R36
 
 DIPHENYLPYRALIN RP, R32
 
@@ -1136,19 +1150,27 @@ EDETINSÄURE RP
 
 EDRECOLOMAB NR
 
+EFAVIRENZ NR
+
 Eisenoxid, paramagnetisch-
 
-Ammoniumpolystyrolsulfonat-Aggregat RP
+Ammoniumpolystyrolsulfonat-Aggregat NR
 
-Eisenoxid, superparamagnetisch RP
+Eisenoxid, superparamagnetisch NR
 
 Eisen (II) - Salze und Chelate RP, R46
 
 Chinin-Eisen-Citrat RPF
 
+Eisen (III)-ammonium citrat RPF
+
+als Diagnostikum NR
+
 ELCATONIN RP
 
 EMBUTRAMID RP
+
+EMEDASTIN RP
 
 EMEPRONIUM CARRAGENAT RP
 
@@ -1192,6 +1214,8 @@ EPSIPRANTEL RP
 
 EPTACOG ALFA (Faktor VII) NR
 
+EPTIFIBATID NR
+
 ERDOSTEIN RP
 
 ERGOCALCIFEROL RP, R27, R29, W16
@@ -1230,8 +1254,6 @@ ETHINYLESTRADIOL RP
 
 ETHOSUXIMID RP
 
-ETIDOCAIN RP
-
 ETIDRONSÄURE RP
 
 ETILEFRIN RP, R70
@@ -1246,7 +1268,13 @@ ETOFYLLIN RP
 
 ETOMIDAT RP
 
+ETONOGESTREL RP
+
 ETOPOSID NR
+
+EXEMESTAN NR
+
+Faktor VIII-Inhibitor-Bypassing-Aktivität NR
 
 FAMCICLOVIR NR
 
@@ -1284,7 +1312,7 @@ FERTIRELIN NR
 
 FEXOFENADIN RP
 
-FIBRINOGEN RP
+FIBRINOGEN NR
 
 FIBRINOLYSIN RP
 
@@ -1386,6 +1414,8 @@ FOLLITROPIN BETA RP
 
 FOLSÄURE RP, R60
 
+FOMIVIRSEN NR
+
 FORMESTAN NR
 
 FORMOTEROL RP
@@ -1420,13 +1450,13 @@ GABAPENTIN RP
 
 GADOBENSÄURE NR
 
-GADODIAMID RP
+GADODIAMID NR
 
-GADOPENTETSÄURE RP
+GADOPENTETSÄURE NR
 
-GADOTERIDOL RP
+GADOTERIDOL NR
 
-GADOTERSÄURE RP
+GADOTERSÄURE NR
 
 GALANTAMIN RP
 
@@ -1488,7 +1518,9 @@ GUANETHIDIN RP
 
 Guanosin RP
 
-Guanosin-5'-monophosphat RP
+Guanosin-5`-monophosphat RP
+
+Häm NR
 
 Hämatoporphyrin RP, R48
 
@@ -1520,13 +1552,15 @@ Hexylresorcin RP, R35
 
 Histamin RP
 
+als Diagnostikum NR
+
 Bis-(L-histidinato)zink (II) RP
 
 Homatropin RP
 
 HOMOFENAZIN RP
 
-HUMANALBUMIN RP
+HUMANALBUMIN NR
 
 HUMAN INSULIN RP
 
@@ -1594,11 +1628,15 @@ INDAPAMID RP
 
 INDINAVIR NR
 
+Indium chlorid (111In) NR
+
 INDOBUFEN RP
 
 INDOMETACIN RP, R64
 
 INDORAMIN RP
+
+INFLIXIMAB NR
 
 INOSIN RP
 
@@ -1608,43 +1646,43 @@ INSULIN LISPRO RP
 
 INTERFERON ALFA NR
 
+INTERFERON ALFACON-1 NR
+
 INTERFERON BETA NR
 
 INTERFERON GAMMA NR
 
-Interleukin-2(des-alanyl-1, serin-125) NR
+IOBITRIDOL NR
 
-IOBITRIDOL RP
+IODAMID NR
 
-IODAMID RP
+IODIXANOL NR
 
-IODIXANOL RP
+IOGLICINSÄURE NR
 
-IOGLICINSÄURE RP
+IOHEXOL NR
 
-IOHEXOL RP
+IOMEPROL NR
 
-IOMEPROL RP
+IOPAMIDOL NR
 
-IOPAMIDOL RP
+IOPENTOL NR
 
-IOPENTOL RP
+IOPODINSÄURE NR
 
-IOPODINSÄURE RP
+IOPROMID NR
 
-IOPROMID RP
+IOSARCOL NR
 
-IOSARCOL RP
+IOTROLAN NR
 
-IOTROLAN RP
+IOTROXINSÄURE NR
 
-IOTROXIN RP
+IOVERSOL NR
 
-IOVERSOL RP
+IOXAGLINSÄURE NR
 
-IOXAGLINSÄURE RP
-
-IOXITALAMINSÄURE RP
+IOXITALAMINSÄURE NR
 
 IPRATROPIUM BROMID RP
 
@@ -1685,6 +1723,10 @@ IVERMECTIN NR
 Jod RP
 
 Lösungen im ÖAB angeführt RPF
+
+Jod gebunden an Äthylester der Fettsäuren des
+
+Mohnöls NR
 
 Jodide RP, R7
 
@@ -1731,6 +1773,8 @@ LANREOTID NR
 LANSOPRAZOL RP
 
 LATANOPROST RP
+
+LEFLUNOMID NR
 
 LENOGRASTIM NR
 
@@ -1782,7 +1826,7 @@ LOMUSTIN NR
 
 LONAZOLAC RP
 
-LOPERAMID RP
+LOPERAMID RP, R80
 
 LOPERAMID OXID RP
 
@@ -1823,6 +1867,8 @@ Manganverbindungen RP, R12
 Kaliumpermanganat RPF
 
 MAPROTILIN RP
+
+MARBOFLOXACIN NR
 
 MEBENDAZOL RP
 
@@ -1886,7 +1932,7 @@ MEQUINOL RP
 
 MEQUITAZIN RP
 
-MERCAPTAMIN RP
+MERCAPTAMIN NR
 
 MERCAPTOPURIN NR
 
@@ -1942,6 +1988,8 @@ METHYLTESTOSTERON RP
 
 METHYLTHIONINIUM CHLORID RP
 
+als Diagnostikum NR
+
 METILDIGOXIN RP
 
 METIPRANOLOL RP
@@ -1964,11 +2012,13 @@ MEZLOCILLIN NR
 
 MIANSERIN RP
 
-MICONAZOL RP
+MICONAZOL RP, R29
 
 MIDAZOLAM NR
 
 MIDODRIN RP
+
+MIFEPRISTON NR
 
 MIGLITOL RP
 
@@ -1980,7 +2030,7 @@ MILRINON RP
 
 MINOCYCLIN NR
 
-MINOXIDIL RP
+MINOXIDIL RP, R35
 
 MIRTAZAPIN NR
 
@@ -2020,6 +2070,8 @@ MONTELUKAST NR
 
 MORANTEL RP
 
+MOROCTOCOG ALFA NR
+
 MOROCTOCOG ALFA (Faktor VIII) RP
 
 MOXAVERIN RP
@@ -2028,19 +2080,21 @@ MOXIDECTIN NR
 
 MOXISYLYT RP
 
-MORACIZIN RP
-
 MOXONIDIN RP
 
 Mucopolysaccharidpolyschwefelsäureester RP, R30
 
 MUPIROCIN NR
 
+Mycobacterium tuberculosis und Auszüge und
+
+Produkte NR
+
 MYCOPHENOLAT MOFETIL NR
 
 MYRTECAIN RP
 
-NABUMETON RP
+NABILON NR
 
 NADOLOL RP
 
@@ -2264,6 +2318,8 @@ PACLITAXEL NR
 
 PAMIDRONSÄURE RP
 
+PALIVIZUMAB NR
+
 PANCURONIUM BROMID NR
 
 PANTOPRAZOL RP
@@ -2298,6 +2354,8 @@ PENTAMIDIN RP
 
 PENTETRAZOL RP
 
+PENTETREOTID NR
+
 PENTIFYLLIN RP
 
 PENTOBARBITAL NR
@@ -2320,6 +2378,8 @@ PERICIAZIN RP
 
 PERINDOPRIL RP
 
+PERMETHRIN RP
+
 PERPHENAZIN RP
 
 PHENAZON RPF, W7
@@ -2340,7 +2400,7 @@ PHENOXYMETHYLPENICILLIN NR
 
 PHENPROCOUMON RP
 
-PHENTERMIN 0NR
+PHENTERMIN NR
 
 PHENTOLAMIN RP
 
@@ -2412,6 +2472,8 @@ PIVMECILLINAM NR
 
 PIZOTIFEN RP
 
+Plasma vom Menschen NR
+
 Podophyllotoxin NR
 
 POLICRESULEN RP, R39
@@ -2464,8 +2526,6 @@ PROCAIN RP, R45
 
 PROCAINAMID RP
 
-PROCARBAZIN NR
-
 PROCYCLIDIN RP
 
 PROGESTERON RP
@@ -2486,8 +2546,6 @@ PROPAFENON RP
 
 PROPENTOFYLLIN RP
 
-PROPIVERIN RP
-
 PROPOFOL RP
 
 PROPRANOLOL RP
@@ -2502,15 +2560,15 @@ PROSCILLARIDIN RP
 
 PROTAMIN RP
 
-Protein C RP
+Protein C NR
 
 PROTHIPENDYL RP
 
-Prothrombin RP
+Prothrombin NR
 
 PROTIONAMID RP
 
-PROTIRELIN RP
+PROTIRELIN NR
 
 PROXYPHYLLIN RP
 
@@ -2531,6 +2589,8 @@ PYRITHION-ZINK RP
 PYRITINOL RP
 
 Pyrogallol RP
+
+Pyriproxyfen RP
 
 PYRVINIUM EMBONAT RP
 
@@ -2562,7 +2622,7 @@ RAMIFENAZON RPF, W7
 
 RAMIPRIL RP
 
-RANITIDIN RP
+RANITIDIN RP, R66
 
 Raubasin RP
 
@@ -2610,6 +2670,8 @@ RIZATRIPTAN RP
 
 ROCURONIUM BROMID NR
 
+ROFECOXIB NR
+
 ROPINIROL RP
 
 ROPIVACAIN RP
@@ -2638,33 +2700,31 @@ SAMARIUM (153SM) LEXIDRONAM NR
 
 SAQUINAVIR NR
 
-SARGRAMOSTIM NR
-
 Scopolamin RP
 
 SELEGILIN NR
 
 Selensulfid RP, R37
 
-SERMORELIN RP
+SERMORELIN NR
 
 SERTINDOL RP
 
 SERTRALIN NR
 
-Serumcholinesterase RP
+Serumcholinesterase NR
 
 SERUM GONADOTROPHIN (vom Pferd) ad.us.vet. RP
 
 SEVOFLURAN RP
+
+SIBUTRAMIN NR
 
 Silber und seine Verbindungen RP
 
 Silberchlorid RPF
 
 SILDENAFIL NR
-
-Stylus Argentici nitrici cum Kalio nitrico RPF
 
 SILIBININ RP
 
@@ -2709,6 +2769,8 @@ g-Strophanthin RP
 k-Strophanthin RP
 
 Strychnin RP
+
+Stylus Argentici nitrici cum Kalio nitrico RPF
 
 SUCCIMER RP
 
@@ -2790,6 +2852,8 @@ TAMOXIFEN NR
 
 TAMSULOSIN RP
 
+TASONERMIN NR
+
 TAUROLIDIN RP
 
 TAZAROTEN RP
@@ -2800,9 +2864,13 @@ TEGAFUR NR
 
 TEICOPLANIN NR
 
+TELMISARTAN RP
+
 TEMAZEPAM NR
 
 TEMOCAPRIL RP
+
+TEMOZOLOMID NR
 
 TENIPOSID NR
 
@@ -2866,9 +2934,9 @@ Thiostrepton NR
 
 THIOTEPA NR
 
-Thrombin RP
+Thrombin NR
 
-Thrombokinase RP
+Thrombokinase NR
 
 THYMIDIN RP
 
@@ -2888,8 +2956,6 @@ TIAPROST RP
 
 TIBOLON NR
 
-TICARCILLIN NR
-
 TICLATON RP
 
 TICLOPIDIN RP
@@ -2899,8 +2965,6 @@ TILMICOSIN NR
 TILUDRONSÄURE RP
 
 TIMOLOL RP
-
-TINIDAZOL RP
 
 TINZAPARIN RP
 
@@ -3046,6 +3110,8 @@ URSODEOXYCHOLSÄURE RP
 
 VALACICLOVIR NR
 
+VALNEMULIN NR
+
 VALPROINSÄURE RP
 
 VALSARTAN RP
@@ -3068,8 +3134,6 @@ VIDARABIN RP
 
 VIGABATRIN RP
 
-VILOXAZIN RP
-
 VINBLASTIN NR
 
 VINCAMIN RP
@@ -3088,8 +3152,6 @@ Wasserstoffperoxid RP, R55
 
 Wismutverbindungen RP
 
-XAMOTEROL RP
-
 XANTINOL NICOTINAT RP
 
 XIPAMID RP
@@ -3102,19 +3164,23 @@ YOHIMBINSÄURE RP
 
 Yohimbin Hydrochlorid NR vet.
 
-ZAFIRLUKAST RP
-
 ZALCITABIN NR
+
+ZALEPLON NR
 
 ZIDOVUDIN NR
 
 Zinkchlorid RP, R34,R59
+
+Zinkcitrat RP, R34,R59
 
 Zinksulfat RP, R34,R59
 
 Collyrium Zinci RPF
 
 ZIPRASIDON RP
+
+ZOFENOPRIL RP
 
 ZOLMITRIPTAN RP
 
@@ -3364,7 +3430,7 @@ R 59 ausgenommen bis 0,015 g Zink pro die
 
 R 60 ausgenommen bis 1 mg Folsäure pro die
 
-R 61 ausgenommen für innerliche Anwendung als Analgetikum bis 0,2 g pro dosi und 0,8 g pro die, sofern mit W 10 versehen
+R 61 ausgenommen für innerliche Anwendung als Analgetikum bis 0,4 g pro dosi und 1,2 g pro die, sofern mit W 10 versehen
 
 R 62 ausgenommen bis 0,01 mg pro die
 
@@ -3399,6 +3465,12 @@ mit W14 versehen
 R 78 ausgenommen für innerliche Anwendung bis 0,17g pro die, sofern
 
 mit W15 versehen
+
+R 79 ausgenommen für äußerliche Anwendung bis 15%
+
+R 80 ausgenommen feste orale Formen bis 2 mg pro dosi und bis
+
+12 mg pro die
 
 Anhang II
 
@@ -3448,9 +3520,11 @@ der Demenz ist eine langdauernde und höherdosierte Anwendung zu
 
 vermeiden.
 
-W 10 Darf Kindern unter 14 Jahren nur über ärztliche Verschreibung
+W 10 Darf Kindern unter 14 Jahren nur über ärztliche
 
-gegeben werden.
+Verschreibung gegeben werden, wobei 0,2 g pro dosi und
+
+0,8 g pro die nicht überschritten werden soll.
 
 W 11 Bei Schwangeren und Frauen im gebärfähigen Alter ohne
 
