@@ -264,6 +264,10 @@ Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Bla
 
 - 21. Beschichtung von Preßwalzen für Papiermaschinen mit Granitersatz-Keramikbezügen Sandstrahlen, Korrosionsbeschichtung und Aufbringung der Granitersatz-Schicht.
 
+- 22. Bestücken von Printplatten
+
+Bestücken von Printplatten in Verbindung mit elektromechanischen Großkomponenten (Laufwerken) unter Verwendung der Spitzenfertigungstechnologien des Wellen- und Reflowlötens (Feinstleitertechnik) in Größtserienfertigung.
+
 IV. Holzverarbeitung
 
 - 1. Spanplattenerzeugung
@@ -277,6 +281,8 @@ Bedienung der Defibratoren und Refiner, der Stoffaufbereitungs- und Verleimungsa
 - 3. Holztrockenkammern
 
 Die für mehrtägige Holztrocknungsprozesse unbedingt erforderlichen Arbeiten bei Trockenkammern und Trockenkanälen, wie die rechtzeitige Entladung und Beschickung dieser mit vorbereitetem Holz, sowie der Betrieb der Anlagen zur Bereitstellung der Wärmeenergie.
+
+- 4. Brettschichtholzerzeugung im Durchlaufpressverfahren Beschicken und Bedienen der Vorhobelanlage, der Beleimung und der Durchlaufleimpresse und der Nachhobelung einschließlich Lagerung des fertigen Produktes.
 
 V. Bauwirtschaft
 
