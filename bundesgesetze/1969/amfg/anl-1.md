@@ -102,7 +102,7 @@ Betriebsförderung 100 Millionen Schilling
 
 Die oben genannten Beträge stellen Richtwerte dar, die im einzelnen je nach arbeitsmarktpolitischen Erfordernissen über- und unterschritten werden können, solange die Gesamtsumme der Dotierung nicht überschritten wird.
 
-Insgesamt stellt der Bund nach diesem Sonderprogramm einmalig einen Betrag von 1 Milliarde Schilling zur Verfügung. Daraus können Maßnahmen gefördert werden, die zwischen dem 1. Jänner und dem 31. Dezember 1993 beginnen. Die Auszahlung der jeweils gewährten Beihilfe kann sich auf die Jahre 1993 und 1994 erstrecken.
+Insgesamt stellt der Bund nach diesem Sonderprogramm einmalig einen Betrag von 1 Milliarde Schilling zur Verfügung. Daraus können Maßnahmen gefördert werden, die zwischen dem 1. Jänner 1993 und dem 30. Juni 1994 beginnen. Die Auszahlung der jeweils gewährten Beihilfe kann sich auf die Jahre 1993, 1994 und das erste Halbjahr 1995 erstrecken.
 
 Der Bund erwartet sich, daß sich die anderen Gebietskörperschaften an der Finanzierung der nach diesem Sonderprogramm geförderten Maßnahmen grundsätzlich im Ausmaß von einem Drittel der Bundesbeihilfe beteiligen. Vom Erfordernis einer Beteiligung anderer Gebietskörperschaften kann nur bei besonders vordringlichem arbeitsmarktpolitischen Interesse abgegangen werden. Bei Vorliegen solcher besonderer Interessen kann jedoch bei Betriebsförderungen im Sinne des Punktes 1.5. von einer Beteiligung anderer Gebietskörperschaften nicht gänzlich abgegangen werden. Im Fall der Förderung von Kinderbetreuungseinrichtungen der Gebietskörperschaften (Punkt 1.4.) wiederum ist eine der Bundesbeihilfe mindestens gleich hohe Finanzierungsbeteiligung der anderen Gebietskörperschaften unabdingbare Förderungsvoraussetzung.
 
@@ -160,7 +160,7 @@ Förderungsvoraussetzungen:
 
 - - Besetzung der im Rahmen des Förderungsvorhabens neu zu schaffenden Arbeitsplätze unter Einschaltung des örtlichen Arbeitsamtes.
 
-- - Die Begehrensstellung, die vor Beginn des Investitionsvorhabens oder der Umstrukturierungsmaßnahme durchgeführt werden muß, hat bis spätestens 1. Oktober 1993 zu erfolgen. Der Abschluß des Projektes ist bis spätestens 1. Dezember 1994 mit vollständigen Unterlagen zu dokumentieren.
+- - Die Begehrensstellung, die vor Beginn des Investitionsvorhabens oder der Umstrukturierungsmaßnahme durchgeführt werden muß, hat bis spätestens 1. April 1994 zu erfolgen. Der Abschluß des Projektes ist bis spätestens 1. Juni 1995 mit vollständigen Unterlagen zu dokumentieren.
 
 - - Beteiligung des jeweiligen Bundeslandes an der Förderung im Ausmaß der Hälfte der Bundesbeihilfe nach diesem Programm. Von dieser letztgenannten Voraussetzung kann bei Vorliegen eines besonders dringlichen arbeitsmarktpolitischen Interesses abgegangen werden.
 
