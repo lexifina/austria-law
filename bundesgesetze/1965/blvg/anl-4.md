@@ -1,14 +1,12 @@
-Anlage 4
+### Anlage 4
 
-------------
-
-Lehrverpflichtungsgruppe IV
+### Lehrverpflichtungsgruppe IV
 
 - 1. Akt an Meisterschulen für Bildhauerei und für Malerei.
 
 - 2. Aktzeichnen an Fachschulen für Musterzeichnen.
 
-- 3. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
+(Anm.: Z 3 aufgehoben durch Art. I Z 15, BGBl. Nr. 567/1981)
 
 - 4. Entwerfen und Vergrößern an Meisterklassen für Maschinsticker.
 
@@ -18,7 +16,7 @@ Lehrverpflichtungsgruppe IV
 
 - 7. Entwurf- und Fachzeichnen an höheren Lehranstalten für Wirkerei und Strickerei und an Fachschulen für Maschinstickerei sowie an der Bundesfachschule für Technik.
 
-- 8. Entwurf- und Modezeichnen an Meisterklassen für Damenkleidermacher, für Herrenkleidermacher, für Wäschewarenerzeuger und für Kunststicker und an Klassen für Modellarbeit im Damenkleidermachen und in der Wäschewarenerzeugung.
+(Anm.: Z 8 aufgehoben durch Art. III Z 5, BGBl. Nr. 362/1991)
 
 - 9. Entwurf- und Schnittzeichnen an Meisterschulen für Mode.
 
@@ -32,7 +30,7 @@ Lehrverpflichtungsgruppe IV
 
 - 13. Kopf an Meisterschulen für Malerei.
 
-- 14. (Anm.: Aufgehoben durch Art. I Z 14 BGBl. Nr. 228/1972)
+(Anm.: Z 14 aufgehoben durch Art. I Z 14, BGBl. Nr. 228/1972)
 
 - 15. Kunstgeschichte an höheren Lehranstalten für Textilchemie und für Reproduktions- und Drucktechnik und an gewerblichen, technischen und kunstgewerblichen Fachschulen und deren Sonderformen.
 
@@ -40,15 +38,13 @@ Lehrverpflichtungsgruppe IV
 
 - 17. Kunstpflege (Zeichnen) an Mittelschulen.
 
-- 18. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
+(Anm.: Z 18 und 19 aufgehoben durch Art. I Z 15, BGBl. Nr. 567/1981)
 
-- 19. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
-
-- 20. (Anm.: Aufgehoben durch Art. I Z 14 BGBl. Nr. 228/1972)
+(Anm.: Z 20 aufgehoben durch Art. I Z 14, BGBl. Nr. 228/1972)
 
 - 21. Musik an Mittelschulen und an vierjährigen höheren Lehranstalten für wirtschaftliche Frauenberufe.
 
-- 22. (Anm.: Aufgehoben durch Art. I Z 15 BGBl. Nr. 567/1981)
+(Anm.: Z 22 aufgehoben durch Art. I Z 15, BGBl. Nr. 567/1981)
 
 - 23. Musiklehre und Gesang an Lehrerbildungsanstalten.
 
