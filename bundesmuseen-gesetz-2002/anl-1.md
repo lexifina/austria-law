@@ -1,83 +1,61 @@
 ### Anlage A
 
-Vom jeweiligen Überlassungsvertrag können folgende Liegenschaften bzw. Liegenschaftsteile im derzeit genutzten Ausmaß erfasst sein. Im Überlassungsvertrag sind die Flächen planlich darzustellen:
+| Vom jeweiligen Überlassungsvertrag können folgende Liegenschaften bzw. Liegenschaftsteile im derzeit genutzten Ausmaß erfasst sein. Im Überlassungsvertrag sind die Flächen planlich darzustellen: |
 
-____________________________________________________________________
+| Museum | KG Nr. | Katastralgemeinde | EZ | Anmerkung |
 
-Museum KG Nr. Katastralgemeinde EZ Anmerkung
+| Albertina | 01004 | Innere Stadt | 13 | Teile |
 
-____________________________________________________________________
+| 01004 | Innere Stadt | 14 | Teile |
 
-Albertina 01004 Innere Stadt 14 Teile
+| 01004 | Innere Stadt | 15 | Teile |
 
-01004 Innere Stadt 1747 Teile
+| 01004 | Innere Stadt | 16 | Teile |
 
-____________________________________________________________________
+| 01004 | Innere Stadt | 1747 | Teile |
 
-Kunsthistorisches
+| Kunsthistorisches | 01004 | Innere Stadt | 10 | Zur Gänze |
 
-Museum mit Museum 01004 Innere Stadt 10 Zur Gänze
+| Museum mit Museum | 01004 | Innere Stadt | 1 | Teile |
 
-für Völkerkunde 01004 Innere Stadt 1 Teile
+| für Völkerkunde und | 01004 | Innere Stadt | 5 | Teile |
 
-und 01004 Innere Stadt 5 Teile
+| Österreichischem | 01004 | Innere Stadt | 1839 | Teile |
 
-Österreichischem 01004 Innere Stadt 1839 Teile
+| Theatermuseum | 81102 | Ambras | 105 | Teile |
 
-Theatermuseum 81102 Ambras 105 Teile
+| Naturhistorisches |
 
-____________________________________________________________________
+| Museum | 01004 | Innere Stadt | 9 | Zur Gänze |
 
-Museum moderner
+| Österreichische | 01006 | Landstraße | 1302 | Teile |
 
-Kunst Stiftung 01006 Landstraße 4158 Zur Gänze
+| Galerie Belvedere | 01006 | Landstraße | 4158 | Zur Gänze |
 
-Ludwig Wien 01006 Landstraße 4159 Zur Gänze
+| 01006 | Landstraße | 4159 | Zur Gänze |
 
-____________________________________________________________________
+| 01657 | Leopoldstadt | 5805 | Zur Gänze |
 
-Naturhistorisches
+| MAK - Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
 
-Museum 01004 Innere Stadt 9 Zur Gänze
+| Museum für angewandte | Flakturm Arenberg | 3404 | Superädifikat |
 
-____________________________________________________________________
+| Kunst | 01510 | Pötzleinsdorf | 151 | Zur Gänze |
 
-Österreichische 01006 Landstraße 1302 Teile
+| 01510 | Pötzleinsdorf | 327 | Zur Gänze |
 
-Galerie Belvedere 01657 Leopoldstadt 5805 Zur Gänze
+| Technisches Museum |
 
-____________________________________________________________________
+| Wien mit Österrei- | 01210 | Penzing | 1846 | Zur Gänze |
 
-MAK - 01004 Innere Stadt 1268 Zur Gänze
+| chischer Mediathek | 01009 | Mariahilf | 1190 | Teile |
 
-Österreichisches 01006 Landstraße 932 Teile
+| Österreichische | 01004 | Innere Stadt | 1 | Teile |
 
-Museum für Flakturm Arenberg 3404 Super-
+| Nationalbibliothek | 01004 | Innere Stadt | 7 | Zur Gänze |
 
-angewandte Kunst ädifikat
+| 01004 | Innere Stadt | 14 | Teile |
 
-01510 Pötzleinsdorf 151 Zur Gänze
+| 01004 | Innere Stadt | 448 | Zur Gänze |
 
-01510 Pötzleinsdorf 327 Zur Gänze
-
-____________________________________________________________________
-
-Technisches
-
-Museum Wien mit
-
-Österreichischer 01210 Penzing 1846 Zur Gänze
-
-Mediathek 01009 Mariahilf 1190 Teile
-
-____________________________________________________________________
-
-Österreichische 01004 Innere Stadt 1 Teile
-
-National- 01004 Innere Stadt 14 Teile
-
-bibliothek 01004 Innere Stadt 7448 Zur Gänze
-
-____________________________________________________________________
-
-Das Palais Mollard, 1010 Wien, Herrengasse 9, (KG Nr. 01004, Innere Stadt, EZ 7448) wird der Österreichischen Nationalbibliothek erst nach Teilneubau und Generalsanierung zur Verfügung stehen. Die von der Österreichischen Nationalbibliothek zu tragenden Kosten sind daher in der Basisabgeltung gemäß § 15 Abs. 1 nicht enthalten.
+| 01004 | Innere Stadt | 1747 | Teile |
