@@ -256,7 +256,7 @@ alle Schriftsätze, soweit sie nicht unter Tarifpost 1 oder 2 fallen;
 
   - a) Anträge auf Erlassung einstweiliger Verfügungen, Äußerungen des Gegners der gefährdeten Partei zu solchen Anträgen und Widersprüche gegen die bewilligte einstweilige Verfügung;
 
-  - b) Kostenrekurse:
+  - b) Kostenrekurse und Kostenrekursbeantwortungen:
 
 bei einer Bemessungsgrundlage
 
@@ -320,7 +320,7 @@ für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte d
 
 ## B
 
-I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Vorstellungen, Rekurse, soweit sie nicht unter Abschnitt A oder C fallen, Rekursbeantwortungen, soweit sie nicht unter Abschnitt C fallen, und Beschwerden:
+I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Vorstellungen, Rekurse und Rekursbeantwortungen, soweit sie nicht unter Abschnitt A oder C fallen, sowie Beschwerden:
 
 bei einer Bemessungsgrundlage
 
@@ -408,7 +408,7 @@ bis einschließlich 500 S 480 S,
 
 für je angefangene weitere 20 000 S um 480 S mehr,
 
-- über 500 000 S bis einschließlich 5 000 000 S
+über 500 000 S bis einschließlich 5 000 000 S
 
 überdies vom Mehrbetrag
 
@@ -526,9 +526,7 @@ bis einschließlich 1 000 S 37 S,
 
 über 40 000 S
 
-für je angefangene weitere 20 000 S um 29 S mehr
-
-jedoch nie mehr als 957 S.
+für je angefangene weitere 20 000 S um 29 S mehr, jedoch nie mehr als 957 S.
 
 ### Tarifpost 6
 
@@ -553,8 +551,6 @@ außerdem kann die Vergütung für die Benützung eines Massenbeförderungsmitte
 ### Tarifpost 8
 
 (1) Für Besprechungen aller Art, auch im Fernsprechwege, gebührt für jede, wenn auch nur begonnene halbe Stunde:
-
-bei einer Bemessungsgrundlage
 
 bis einschließlich 1 000 S 133 S,
 
