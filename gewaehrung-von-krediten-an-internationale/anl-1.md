@@ -12,7 +12,7 @@ Zur Verzinsung dieses Kredites werden der Oesterreichischen Nationalbank 4 v. H.
 
 ### III.
 
-Die Rückzahlung des Kredites erfolgt nach einem tilgungsfreien Zeitraum von fünf Jahren in zehn gleichen aufeinanderfolgenden jährlichen Tilgungsraten zu 100 Millionen Schilling.
+Die Rückzahlung des Kredites erfolgt nach einem tilgungsfreien Zeitraum von 5 Jahren in 10 gleichen aufeinanderfolgenden jährlichen Tilgungsraten zu 100 Millionen Schilling. Vorzeitige Rückzahlungen durch internationale Finanzinstitutionen an die Republik Österreich führen jedoch zu entsprechenden vorzeitigen Rückzahlungen der Republik Österreich an die Oesterreichische Nationalbank.
 
 ### IV.
 
