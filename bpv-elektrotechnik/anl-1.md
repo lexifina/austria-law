@@ -1,10 +1,8 @@
-Anlage I
+### Anlage I
 
----------------
+### zu § 6 Abs. 1
 
-zu § 6 Abs. 1
-
-Verzeichnis der verbindlichen Österreichischen Bestimmungen für die Elektrotechnik
+### Verzeichnis der verbindlichen Österreichischen Bestimmungen für die Elektrotechnik
 
 - 1. ÖVE-E 18/1983, Errichten elektrischer Anlagen im Bergbau unter Tag,
 
@@ -12,4 +10,4 @@ Verzeichnis der verbindlichen Österreichischen Bestimmungen für die Elektrotec
 
 - 3. ÖVE-E 5, Teil 7/1983, Betrieb elektrischer Anlagen im Bergbau.
 
-(Anm.: Anlage I wird nicht dargestellt, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: ÖVE-E 18/1983, ÖVE-EN 68/1983 und ÖVE-E 5, Teil 7/1983 sind als PDF dokumentiert.)
