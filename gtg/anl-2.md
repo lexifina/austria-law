@@ -4,9 +4,9 @@ Anlage 2
 
 An das
 
-Bundesministerium für Gesundheit,
+Bundesministerium für
 
-Sport und Konsumentenschutz
+Gesundheit und Frauen
 
 Radetzkystraße 2
 
