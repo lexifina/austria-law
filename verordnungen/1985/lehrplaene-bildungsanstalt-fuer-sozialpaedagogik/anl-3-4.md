@@ -26,35 +26,35 @@ Ausbildungsbereich A
 
 ---------------------------------------------------------------------
 
-Heil- und Sonderpädagogik . 2 2 2 2 8 II
+Heil- und Sonderpädagogik . 2 2 2 2 II
 
 Grundprobleme der
 
-Behindertenpädagogik ...... 4 - - - 4 II
+Behindertenpädagogik ...... 4 - - - II
 
 Heil- und
 
 sonderpädagogische
 
-Einrichtungen ............. 2 2 1 1 6 III
+Einrichtungen ............. 2 2 1 1 III
 
 Biologisch-medizinische
 
-Grundlagen ................ 4 - - - 4 II
+Grundlagen ................ 4 - - - II
 
 Aspekte der
 
-Entwicklungspsychologie ... - - 2 2 4 II
+Entwicklungspsychologie ... - - 2 2 II
 
 Aspekte der
 
-Tiefenpsychologie ......... - - 2 2 4 II
+Tiefenpsychologie ......... - - 2 2 II
 
 Aspekte der
 
-Sozialpädagogik ........... - - 2 2 4 II
+Sozialpädagogik ........... - - 2 2 II
 
-Spezielle Rechtskunde ..... - - - 2 2 III
+Spezielle Rechtskunde ..... - - - 2 III
 
 ---------------------------------------------------------------------
 
@@ -62,43 +62,43 @@ Ausbildungsbereich B
 
 ---------------------------------------------------------------------
 
-Spezielle Didaktik ........ 3 3 3 3 12 II
+Spezielle Didaktik ........ 3 3 3 3 II
 
 Arbeitsweisen
 
 einschlägiger
 
-Facheinrichtungen ......... 4 4 2 2 12 IV
+Facheinrichtungen ......... 4 4 2 2 IV
 
-Sonderschulpädagogik ...... - 1 - - 1 III
+Sonderschulpädagogik ...... - 1 - - III
 
 Psychologische und
 
 psychotherapeutische
 
-Behandlungsmethoden ....... 4 - - - 4 III
+Behandlungsmethoden ....... 4 - - - III
 
 Methoden der Heil- und
 
-Sondererziehung ........... - 2 - - 2 III
+Sondererziehung ........... - 2 - - III
 
 Einführung in funktionell
 
 therapeutische Methoden:
 
-Kognitives Training ..... - - 3 - 3 IV
+Kognitives Training ..... - - 3 - IV
 
-Bewegungstherapie ....... - - 3 - 3 IV
+Bewegungstherapie ....... - - 3 - IV
 
-Ergotherapie ............ - 3 - - 3 IV
+Ergotherapie ............ - 3 - - IV
 
-Musiktherapie ........... - - 3 - 3 IV
+Musiktherapie ........... - - 3 - IV
 
 Rhythmisch-musikalische
 
-Erziehung ............... - 3 - - 3 IV
+Erziehung ............... - 3 - - IV
 
-Logopädie ............... - 3 - - 3 IV
+Logopädie ............... - 3 - - IV
 
 ---------------------------------------------------------------------
 
@@ -108,11 +108,11 @@ Ausbildungsbereich C
 
 Spezielle Hort- und
 
-Heimpraxis ................ 6 6 6 6 24 III
+Heimpraxis ................ 6 6 6 6 III
 
 ---------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ... 30 30 30 23 113
+Gesamtwochenstundenzahl 26-30 27-30 27-30 20-23 109 *2)
 
 ---------------------------------------------------------------------
 
@@ -152,4 +152,4 @@ Spezielle Leibeserziehung . - 2 - - 2 (IVa)
 
 ---------------------------------------------------------------------
 
-*1) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt I Z 4.
+*1) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt I Z 4. *2) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden; die im Hinblick auf die Gesamtwochenstundenzahl erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen sind festzulegen; siehe Abschnitt I Z 4.
