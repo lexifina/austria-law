@@ -262,6 +262,8 @@ Das Bohren der Leiterplatten, das galvanische Aufbringen von Kupfer und die Stru
 
 Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Blankdose, Vorlackieren und Drucken einschließlich der Trocknung, Innenlackieren, Necken und Bördeln, Testen sowie Palettieren.
 
+- 21. Beschichtung von Preßwalzen für Papiermaschinen mit Granitersatz-Keramikbezügen Sandstrahlen, Korrosionsbeschichtung und Aufbringung der Granitersatz-Schicht.
+
 IV. Holzverarbeitung
 
 - 1. Spanplattenerzeugung
