@@ -60,47 +60,51 @@ Konkurseröffnungsanträge und Forderungsanmeldungen, sofern sie nicht unter Tar
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich 500 S 37 S,
+bis einschließlich 40 Euro 2,70 Euro,
 
-über 500 S bis einschließlich 1 000 S 52 S,
+über 40 Euro bis einschließlich 70 Euro 3,80 Euro,
 
-über 1 000 S bis einschließlich 1 500 S 68 S,
+über 70 Euro bis einschließlich 110 Euro 4,90 Euro,
 
-über 1 500 S bis einschließlich 2 500 S 76 S,
+über 110 Euro bis einschließlich 180 Euro 5,50 Euro,
 
-über 2 500 S bis einschließlich 5 000 S 83 S,
+über 180 Euro bis einschließlich 360 Euro 6,00 Euro,
 
-über 5 000 S bis einschließlich 10 000 S 101 S,
+über 360 Euro bis einschließlich 730 Euro 7,30 Euro,
 
-über 10 000 S bis einschließlich 15 000 S 133 S,
+über 730 Euro bis einschließlich 1 090 Euro 9,70 Euro,
 
-über 15 000 S bis einschließlich 25 000 S 146 S,
+über 1 090 Euro bis einschließlich 1 820 Euro 10,60 Euro,
 
-über 25 000 S bis einschließlich 50 000 S 164 S,
+über 1 820 Euro bis einschließlich 3 630 Euro 11,90 Euro,
 
-über 50 000 S bis einschließlich 75 000 S 196 S,
+über 3 630 Euro bis einschließlich 5 450 Euro 14,20 Euro,
 
-über 75 000 S bis einschließlich 100 000 S 242 S,
+über 5 450 Euro bis einschließlich 7 270 Euro 17,60 Euro,
 
-über 100 000 S bis einschließlich 140 000 S 320 S,
+über 7 270 Euro bis einschließlich 10 170 Euro 23,30 Euro,
 
-über 140 000 S bis einschließlich 500 000 S
+über 10 170 Euro bis einschließlich 34 820 Euro
 
-für je angefangene weitere 20 000 S um 37 S mehr,
+für je angefangene weitere 1 450 Euro um 2,70 Euro mehr,
 
-über 500 000 S bis einschließlich 5 000 000 S
+über 34 820 Euro bis einschließlich 36 340 Euro
 
-überdies vom Mehrbetrag
+um 2,70 Euro mehr,
 
-über 500 000 S 0,1 vT,
-
-über 5 000 000 S
+über 36 340 Euro bis einschließlich 363 360 Euro
 
 überdies vom Mehrbetrag
 
-über 5 000 000 S 0,05 vT,
+über 36 340 Euro 0,1 vT,
 
-jedoch nie mehr als 2 865 S.
+über 363 360 Euro
+
+überdies vom Mehrbetrag
+
+über 363 360 Euro 0,05 vT,
+
+jedoch nie mehr als 208,20 Euro.
 
 Anmerkung zu Tarifpost 1:
 
@@ -140,47 +144,51 @@ für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich 500 S 164 S,
+bis einschließlich 40 Euro 11,90 Euro,
 
-über 500 S bis einschließlich 1 000 S 242 S,
+über 40 Euro bis einschließlich 70 Euro 17,60 Euro,
 
-über 1 000 S bis einschließlich 1 500 S 320 S,
+über 70 Euro bis einschließlich 110 Euro 23,30 Euro,
 
-über 1 500 S bis einschließlich 2 500 S 354 S,
+über 110 Euro bis einschließlich 180 Euro 25,70 Euro,
 
-über 2 500 S bis einschließlich 5 000 S 400 S,
+über 180 Euro bis einschließlich 360 Euro 29,10 Euro,
 
-über 5 000 S bis einschließlich 10 000 S 480 S,
+über 360 Euro bis einschließlich 730 Euro 34,90 Euro,
 
-über 10 000 S bis einschließlich 15 000 S 638 S,
+über 730 Euro bis einschließlich 1 090 Euro 46,40 Euro,
 
-über 15 000 S bis einschließlich 25 000 S 720 S,
+über 1 090 Euro bis einschließlich 1 820 Euro 52,30 Euro,
 
-über 25 000 S bis einschließlich 50 000 S 798 S,
+über 1 820 Euro bis einschließlich 3 630 Euro 58,00 Euro,
 
-über 50 000 S bis einschließlich 75 000 S 957 S,
+über 3 630 Euro bis einschließlich 5 450 Euro 69,60 Euro,
 
-über 75 000 S bis einschließlich 100 000 S 1 195 S,
+über 5 450 Euro bis einschließlich 7 270 Euro 86,80 Euro,
 
-über 100 000 S bis einschließlich 140 000 S 1 594 S,
+über 7 270 Euro bis einschließlich 10 170 Euro 115,80 Euro,
 
-über 140 000 S bis einschließlich 500 000 S
+über 10 170 Euro bis einschließlich 34 820 Euro
 
-für je angefangene weitere 20 000 S um 164 S mehr,
+für je angefangene weitere 1 450 Euro um 11,90 Euro mehr,
 
-über 500 000 S bis einschließlich 5 000 000 S
+über 34 820 Euro bis einschließlich 36 340 Euro
 
-überdies vom Mehrbetrag
+um 11,90 Euro mehr,
 
-über 500 000 S 0,5 vT,
-
-über 5 000 000 S
+über 36 340 Euro bis einschließlich 363 360 Euro
 
 überdies vom Mehrbetrag
 
-über 5 000 000 S 0,25 vT,
+über 36 340 Euro 0,5 vT,
 
-jedoch nie mehr als 14 307 S;
+über 363 360 Euro
+
+überdies vom Mehrbetrag
+
+über 363 360 Euro 0,25 vT,
+
+jedoch nie mehr als 1 039,70 Euro;
 
 II. für folgende Tagsatzungen:
 
@@ -210,15 +218,15 @@ Tagsatzungen, bei denen die Parteien bloß vernommen werden und die nicht Beweis
 
 Tagsatzungen, bei denen der Rechtsanwalt als Vertreter des Gläubigers auftritt:
 
-für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 14 307 S, für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 7 155 S.
+für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 1 039,70 Euro, für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 520 Euro.
 
 Anmerkungen zu Tarifpost 2:
 
 (Anm.: Z 1 aufgehoben durch BGBl. Nr. 519/1995)
 
-- 2. Für die Zeit des Zuwartens zu einer in Tarifpost 2 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 83 S für die halbe Stunde.
+- 2. Für die Zeit des Zuwartens zu einer in Tarifpost 2 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 6 Euro für die halbe Stunde.
 
-- 3. Ist der Rechtsanwalt zu einer in Tarifpost 2 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 164 S.
+- 3. Ist der Rechtsanwalt zu einer in Tarifpost 2 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro.
 
 ### Tarifpost 3
 
@@ -260,47 +268,51 @@ alle Schriftsätze, soweit sie nicht unter Tarifpost 1 oder 2 fallen;
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich 500 S 320 S,
+bis einschließlich 40 Euro 23,30 Euro,
 
-über 500 S bis einschließlich 1 000 S 480 S,
+über 40 Euro bis einschließlich 70 Euro 34,90 Euro,
 
-über 1 000 S bis einschließlich 1 500 S 638 S,
+über 70 Euro bis einschließlich 110 Euro 46,40 Euro,
 
-über 1 500 S bis einschließlich 2 500 S 704 S,
+über 110 Euro bis einschließlich 180 Euro 51,20 Euro,
 
-über 2 500 S bis einschließlich 5 000 S 798 S,
+über 180 Euro bis einschließlich 360 Euro 58,00 Euro,
 
-über 5 000 S bis einschließlich 10 000 S 957 S,
+über 360 Euro bis einschließlich 730 Euro 69,60 Euro,
 
-über 10 000 S bis einschließlich 15 000 S 1 275 S,
+über 730 Euro bis einschließlich 1 090 Euro 92,70 Euro,
 
-über 15 000 S bis einschließlich 25 000 S 1 433 S,
+über 1 090 Euro bis einschließlich 1 820 Euro 104,10 Euro,
 
-über 25 000 S bis einschließlich 50 000 S 1 594 S,
+über 1 820 Euro bis einschließlich 3 630 Euro 115,80 Euro,
 
-über 50 000 S bis einschließlich 75 000 S 1 911 S,
+über 3 630 Euro bis einschließlich 5 450 Euro 138,90 Euro,
 
-über 75 000 S bis einschließlich 100 000 S 2 387 S,
+über 5 450 Euro bis einschließlich 7 270 Euro 173,50 Euro,
 
-über 100 000 S bis einschließlich 140 000 S 3 182 S,
+über 7 270 Euro bis einschließlich 10 170 Euro 231,20 Euro,
 
-über 140 000 S bis einschließlich 500 000 S
+über 10 170 Euro bis einschließlich 34 820 Euro
 
-für je angefangene weitere 20 000 S um 320 S mehr,
+für je angefangene weitere 1 450 Euro um 23,30 Euro mehr,
 
-über 500 000 S bis einschließlich 5 000 000 S
+über 34 820 Euro bis einschließlich 36 340 Euro
 
-überdies vom Mehrbetrag
+um 23,30 Euro mehr,
 
-über 500 000 S 1 vT,
-
-über 5 000 000 S
+über 36 340 Euro bis einschließlich 363 360 Euro
 
 überdies vom Mehrbetrag
 
-über 5 000 000 S 0,5 vT,
+über 36 340 Euro 1 vT,
 
-jedoch nie mehr als 190 721 S;
+über 363 360 Euro
+
+überdies vom Mehrbetrag
+
+über 363 360 Euro 0,5 vT,
+
+jedoch nie mehr als 13 860,20 Euro;
 
 II. für folgende Tagsatzungen:
 
@@ -314,9 +326,9 @@ für alle Tagsatzungen, soweit sie nicht unter Tarifpost 2 fallen;
 
   - b) Tagsatzungen, an denen mehrere nicht durch denselben Rechtsanwalt vertretene Parteien oder Beteiligte teilnehmen oder bei denen über widerstreitende Anträge verhandelt wird:
 
-für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 190 721 S,
+für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 13 860,20 Euro,
 
-für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 95 361 S.
+für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 6 930,20 Euro.
 
 ## B
 
@@ -324,55 +336,59 @@ I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich 500 S 400 S,
+bis einschließlich 40 Euro 29,10 Euro,
 
-über 500 S bis einschließlich 1 000 S 598 S,
+über 40 Euro bis einschließlich 70 Euro 43,50 Euro,
 
-über 1 000 S bis einschließlich 1 500 S 798 S,
+über 70 Euro bis einschließlich 110 Euro 58,00 Euro,
 
-über 1 500 S bis einschließlich 2 500 S 880 S,
+über 110 Euro bis einschließlich 180 Euro 64,00 Euro,
 
-über 2 500 S bis einschließlich 5 000 S 996 S,
+über 180 Euro bis einschließlich 360 Euro 72,40 Euro,
 
-über 5 000 S bis einschließlich 10 000 S 1 195 S,
+über 360 Euro bis einschließlich 730 Euro 86,80 Euro,
 
-über 10 000 S bis einschließlich 15 000 S 1 594 S,
+über 730 Euro bis einschließlich 1 090 Euro 115,80 Euro,
 
-über 15 000 S bis einschließlich 25 000 S 1 790 S,
+über 1 090 Euro bis einschließlich 1 820 Euro 130,10 Euro,
 
-über 25 000 S bis einschließlich 50 000 S 1 989 S,
+über 1 820 Euro bis einschließlich 3 630 Euro 144,60 Euro,
 
-über 50 000 S bis einschließlich 75 000 S 2 387 S,
+über 3 630 Euro bis einschließlich 5 450 Euro 173,50 Euro,
 
-über 75 000 S bis einschließlich 100 000 S 2 982 S,
+über 5 450 Euro bis einschließlich 7 270 Euro 216,70 Euro,
 
-über 100 000 S bis einschließlich 140 000 S 3 976 S,
+über 7 270 Euro bis einschließlich 10 170 Euro 289,00 Euro,
 
-über 140 000 S bis einschließlich 500 000 S
+über 10 170 Euro bis einschließlich 34 820 Euro
 
-für je angefangene weitere 20 000 S um 400 S mehr,
+für je angefangene weitere 1 450 Euro um 29,10 Euro mehr,
 
-über 500 000 S bis einschließlich 5 000 000 S
+über 34 820 Euro bis einschließlich 36 340 Euro
 
-überdies vom Mehrbetrag
+um 29,10 Euro mehr,
 
-über 500 000 S 1,25 vT,
-
-über 5 000 000 S
+über 36 340 Euro bis einschließlich 363 360 Euro
 
 überdies vom Mehrbetrag
 
-über 5 000 000 S 0,625 vT,
+über 36 340 Euro 1,25 vT,
 
-jedoch nie mehr als 238 401 S;
+über 363 360 Euro
+
+überdies vom Mehrbetrag
+
+über 363 360 Euro 0,625 vT,
+
+jedoch nie mehr als 17 325,30 Euro;
 
 Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in der Z I festgesetzten Entlohnung;
 
 II. für mündliche Verhandlungen über eine Berufung:
 
-für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 238 401 S,
+für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro,
 
-für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 119 201 S.
+für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro.
 
 ## C
 
@@ -380,67 +396,71 @@ I. Für Revisionen, Revisionsbeantwortungen sowie Rekurse und Rekursbeantwortung
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich 500 S 480 S,
+bis einschließlich 40 Euro 34,90 Euro,
 
-über 500 S bis einschließlich 1 000 S 720 S,
+über 40 Euro bis einschließlich 70 Euro 52,30 Euro,
 
-über 1 000 S bis einschließlich 1 500 S 957 S,
+über 70 Euro bis einschließlich 110 Euro 69,60 Euro,
 
-über 1 500 S bis einschließlich 2 500 S 1 054 S,
+über 110 Euro bis einschließlich 180 Euro 76,60 Euro,
 
-über 2 500 S bis einschließlich 5 000 S 1 195 S,
+über 180 Euro bis einschließlich 360 Euro 86,80 Euro,
 
-über 5 000 S bis einschließlich 10 000 S 1 433 S,
+über 360 Euro bis einschließlich 730 Euro 104,10 Euro,
 
-über 10 000 S bis einschließlich 15 000 S 1 911 S,
+über 730 Euro bis einschließlich 1 090 Euro 138,90 Euro,
 
-über 15 000 S bis einschließlich 25 000 S 2 150 S,
+über 1 090 Euro bis einschließlich 1 820 Euro 156,30 Euro,
 
-über 25 000 S bis einschließlich 50 000 S 2 387 S,
+über 1 820 Euro bis einschließlich 3 630 Euro 173,50 Euro,
 
-über 50 000 S bis einschließlich 75 000 S 2 865 S,
+über 3 630 Euro bis einschließlich 5 450 Euro 208,20 Euro,
 
-über 75 000 S bis einschließlich 100 000 S 3 579 S,
+über 5 450 Euro bis einschließlich 7 270 Euro 260,10 Euro,
 
-über 100 000 S bis einschließlich 140 000 S 4 771 S,
+über 7 270 Euro bis einschließlich 10 170 Euro 346,70 Euro,
 
-über 140 000 S bis einschließlich 500 000 S
+über 10 170 Euro bis einschließlich 34 820 Euro
 
-für je angefangene weitere 20 000 S um 480 S mehr,
+für je angefangene weitere 1 450 Euro um 34,90 Euro mehr,
 
-über 500 000 S bis einschließlich 5 000 000 S
+über 34 820 Euro bis einschließlich 36 340 Euro
 
-überdies vom Mehrbetrag
+um 34,90 Euro mehr,
 
-über 500 000 S 1,5 vT,
-
-über 5 000 000 S
+über 36 340 Euro bis einschließlich 363 360 Euro
 
 überdies vom Mehrbetrag
 
-über 5 000 000 S 0,75 vT,
+über 36 340 Euro 1,5 vT,
 
-jedoch nie mehr als 286 082 S;
+über 363 360 Euro
+
+überdies vom Mehrbetrag
+
+über 363 360 Euro 0,75 vT,
+
+jedoch nie mehr als 20 790,40 Euro;
 
 II. für mündliche Verhandlungen über Revisionen:
 
-für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 286 082 S,
+für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 20 790,40 Euro,
 
-für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 143 041 S;
+für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 10 395,20 Euro;
 
 III. für mündliche Verhandlungen in Vorabentscheidungsverfahren vor dem Gerichtshof der Europäischen Gemeinschaften der doppelte Betrag der sich nach Abschnitt II ergebenden Entlohnung.
 
 ## D
 
-In Verfahren über die Scheidung einer Ehe nach § 55a EheG, in denen ein Rechtsanwalt beide Parteien vertritt, gebührt dem Rechtsanwalt, sofern der Scheidung durchschnittliche familien- und vermögensrechtliche Verhältnisse zugrunde liegen, die nach Art und Umfang durchschnittliche rechtsanwaltliche Leistungen erfordern, insgesamt gegenüber beiden Parteien für die Verfassung der schriftlichen Vereinbarung nach § 55a EheG und des Scheidungsantrags, für die Verrichtung der mündlichen Verhandlung sowie für die im Zusammenhang damit vorgenommenen Nebenleistungen nach den Tarifposten 5 bis 8 eine Entlohnung von 15 750 S zuzüglich Umsatzsteuer und Barauslagen. Ist Gegenstand eines derartigen Verfahrens auch eine durchschnittlichen Vermögensverhältnissen entsprechende Liegenschaft, so gebührt dem Rechtsanwalt eine Entlohnung von 31 500 S zuzüglich Umsatzsteuer und Barauslagen, die auch die einfache grundbücherliche Durchführung der Vereinbarung einschließlich der dafür erforderlichen abgabenrechtlichen Abwicklung umfaßt.
+In Verfahren über die Scheidung einer Ehe nach § 55a EheG, in denen ein Rechtsanwalt beide Parteien vertritt, gebührt dem Rechtsanwalt, sofern der Scheidung durchschnittliche familien- und vermögensrechtliche Verhältnisse zugrunde liegen, die nach Art und Umfang durchschnittliche rechtsanwaltliche Leistungen erfordern, insgesamt gegenüber beiden Parteien für die Verfassung der schriftlichen Vereinbarung nach § 55a EheG und des Scheidungsantrags, für die Verrichtung der mündlichen Verhandlung sowie für die im Zusammenhang damit vorgenommenen Nebenleistungen nach den Tarifposten 5 bis 8 eine Entlohnung von 1 145 Euro zuzüglich Umsatzsteuer und Barauslagen. Ist Gegenstand eines derartigen Verfahrens auch eine durchschnittlichen Vermögensverhältnissen entsprechende Liegenschaft, so gebührt dem Rechtsanwalt eine Entlohnung von 2 290 Euro zuzüglich Umsatzsteuer und Barauslagen, die auch die einfache grundbücherliche Durchführung der Vereinbarung einschließlich der dafür erforderlichen abgabenrechtlichen Abwicklung umfaßt.
 
 Anmerkungen zu Tarifpost 3:
 
 - 1. Die in Tarifpost 3 C genannten Beträge umfassen auch die Entlohnung für an das Berufungs- oder Rekursgericht gestellte Anträge auf Abänderung des Ausspruchs über die Zulässigkeit des Rechtsmittels.
 
-- 2. Für die Zeit des Zuwartens zu einer in Tarifpost 3 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 164 S für die halbe Stunde; die Zeit der Beratung des Gerichtshofes ist in die Wartezeit einzurechnen.
+- 2. Für die Zeit des Zuwartens zu einer in Tarifpost 3 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro für die halbe Stunde; die Zeit der Beratung des Gerichtshofes ist in die Wartezeit einzurechnen.
 
-- 3. Ist der Rechtsanwalt zu einer in Tarifpost 3 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 320 S.
+- 3. Ist der Rechtsanwalt zu einer in Tarifpost 3 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 23,30 Euro.
 
 - 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
 
@@ -452,11 +472,11 @@ I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträg
 
 - 1. für Anklagen
 
-  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen 1 694 S;
+  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen . 123,10 Euro;
 
-  - b) wegen sonstiger Vergehen 2 823 S;
+  - b) wegen sonstiger Vergehen 205,20 Euro;
 
-- 2. für selbständige Anträge nach den §§ 8, 33 Abs. 2 und 34 Abs. 3 Mediengesetz, Anträge nach den §§ 14, 16 und 39 Mediengesetz sowie erste Anträge nach § 20 Mediengesetz 2 823 S;
+- 2. für selbständige Anträge nach den §§ 8, 33 Abs. 2 und 34 Abs. 3 Mediengesetz, Anträge nach den §§ 14, 16 und 39 Mediengesetz sowie erste Anträge nach § 20 Mediengesetz 205,20 Euro;
 
 - 3. für Beweisanträge und für alle anderen Eingaben, soweit sie nicht unter Z 4 dieser Tarifpost oder unter Tarifpost 1 fallen:
 
@@ -500,9 +520,9 @@ für Kostenbeschwerden gilt Abschnitt 1 Z 4 lit. d sinngemäß.
 
 Anmerkungen zu Tarifpost 4:
 
-- 1. Für die Zeit des Zuwartens zu einer Verhandlung oder zur Vornahme einer sonstigen Amtshandlung nach einer halben Stunde Wartezeit bis zum Beginn der Verhandlung oder der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde in Strafsachen nach Abschnitt I Z 1 lit. a und Abschnitt II lit. a dieser Tarifpost ein Betrag von 83 S und nach Abschnitt I Z 1 lit. b und Z 2 sowie Abschnitt II lit. b dieser Tarifpost ein Betrag von 164 S; die Zeit der Beratung des Gerichtshofes ist in die Wartezeit einzurechnen.
+- 1. Für die Zeit des Zuwartens zu einer Verhandlung oder zur Vornahme einer sonstigen Amtshandlung nach einer halben Stunde Wartezeit bis zum Beginn der Verhandlung oder der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde in Strafsachen nach Abschnitt I Z 1 lit. a und Abschnitt II lit. a dieser Tarifpost ein Betrag von 6 Euro und nach Abschnitt I Z 1 lit. b und Z 2 sowie Abschnitt II lit. b dieser Tarifpost ein Betrag von 11,90 Euro; die Zeit der Beratung des Gerichtshofes ist in die Wartezeit einzurechnen.
 
-- 2. Ist der Rechtsanwalt zu einer Verhandlung oder sonstigen Amtshandlung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt in Strafsachen nach Abschnitt I Z 1 lit. a und Abschnitt II lit. a dieser Tarifpost ein Betrag von 164 S und nach Abschnitt I Z 1 lit. b und Z 2 sowie Abschnitt II lit. b dieser Tarifpost ein Betrag von 320 S.
+- 2. Ist der Rechtsanwalt zu einer Verhandlung oder sonstigen Amtshandlung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt in Strafsachen nach Abschnitt I Z 1 lit. a und Abschnitt II lit. a dieser Tarifpost ein Betrag von 11,90 Euro und nach Abschnitt I Z 1 lit. b und Z 2 sowie Abschnitt II lit. b dieser Tarifpost ein Betrag von 23,30 Euro.
 
 - 3. Wird ein wegen eines Verbrechens oder eines nicht in die Zuständigkeit der Bezirksgerichte fallenden Vergehens Angeklagter nur eines Vergehens, das in die Zuständigkeit der Bezirksgerichte fällt, für schuldig erkannt, so gebührt im Kostenersatzverfahren nur eine Entlohnung nach Abschnitt I Z 1 lit. a dieser Tarifpost.
 
@@ -512,27 +532,27 @@ Für die Verfassung und Abfertigung von einfachen Schreiben (Mahnschreiben, kurz
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich 1 000 S 37 S,
+bis einschließlich 70 Euro 2,70 Euro,
 
-über 1 000 S bis einschließlich 2 500 S 50 S,
+über 70 Euro bis einschließlich 180 Euro 3,60 Euro,
 
-über 2 500 S bis einschließlich 5 000 S 57 S,
+über 180 Euro bis einschließlich 360 Euro 4,10 Euro,
 
-über 5 000 S bis einschließlich 10 000 S 68 S,
+über 360 Euro bis einschließlich 730 Euro 4,90 Euro,
 
-über 10 000 S bis einschließlich 25 000 S 83 S,
+über 730 Euro bis einschließlich 1 820 Euro 6,00 Euro,
 
-über 25 000 S bis einschließlich 40 000 S 98 S,
+über 1 820 Euro bis einschließlich 2 910 Euro 7,10 Euro,
 
-über 40 000 S
+über 2 910 Euro
 
-für je angefangene weitere 20 000 S um 29 S mehr, jedoch nie mehr als 957 S.
+für je angefangene weitere 1 450 Euro um 2,10 Euro mehr, jedoch nie mehr als 69,60 Euro.
 
 ### Tarifpost 6
 
 Für die Verfassung und Abfertigung von Briefen anderer Art, mit Ausnahme solcher, die sich als Rechtsgutachten oder Vertragsurkunden darstellen:
 
-das Doppelte der in Tarifpost 5 festgesetzten Entlohnung, jedoch nie mehr als 1 911 S.
+das Doppelte der in Tarifpost 5 festgesetzten Entlohnung, jedoch nie mehr als 138,90 Euro.
 
 Anmerkung zu den Tarifposten 5 und 6:
 
@@ -540,11 +560,11 @@ Als Entlohnung für die Information aus den Akten oder mit der Partei gebührt �
 
 ### Tarifpost 7
 
-(1) Für die Vornahme von Geschäften außerhalb der Rechtsanwaltskanzlei, die in der Regel von einem Rechtsanwaltsgehilfen besorgt werden, insbesondere für Erhebungen im Grundbuch oder sonst bei Gericht oder bei einer anderen Behörde, für die Anmeldung einer Exekution, für die Beteiligung beim Vollzug von Exekutions(Sicherungs)handlungen u. dgl. während der ganzen mit der Ausführung der Geschäfte verbrachten Zeit: für jede, wenn auch nur begonnene halbe Stunde die gleiche Entlohnung wie nach Tarifpost 6, jedoch nie mehr als 1 911 S für die halbe Stunde;
+(1) Für die Vornahme von Geschäften außerhalb der Rechtsanwaltskanzlei, die in der Regel von einem Rechtsanwaltsgehilfen besorgt werden, insbesondere für Erhebungen im Grundbuch oder sonst bei Gericht oder bei einer anderen Behörde, für die Anmeldung einer Exekution, für die Beteiligung beim Vollzug von Exekutions(Sicherungs)handlungen u. dgl. während der ganzen mit der Ausführung der Geschäfte verbrachten Zeit: für jede, wenn auch nur begonnene halbe Stunde die gleiche Entlohnung wie nach Tarifpost 6, jedoch nie mehr als 138,90 Euro für die halbe Stunde;
 
 außerdem kann die Vergütung für die Benützung eines Massenbeförderungsmittels berechnet werden.
 
-(2) Wurde ein Geschäft der in Abs. 1 bezeichneten Art durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter verrichtet, so gebührt das Doppelte der Entlohnung nach Abs. 1, höchstens jedoch ein Betrag von 3 819 S für die halbe Stunde, sofern die Vornahme des Geschäftes durch den Rechtsanwalt oder durch den Rechtsanwaltsanwärter im einzelnen Fall erforderlich war.
+(2) Wurde ein Geschäft der in Abs. 1 bezeichneten Art durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter verrichtet, so gebührt das Doppelte der Entlohnung nach Abs. 1, höchstens jedoch ein Betrag von 277,50 Euro für die halbe Stunde, sofern die Vornahme des Geschäftes durch den Rechtsanwalt oder durch den Rechtsanwaltsanwärter im einzelnen Fall erforderlich war.
 
 (3) Nach Abs. 2 sind auch solche außerhalb der Kanzlei verrichteten Geschäfte zu entlohnen, die unter keine andere Tarifpost fallen und regelmäßig durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter vorgenommen werden, z. B. Aktenstudium bei Behörden, Kommissionen zum Referenten, Vornahme eines außergerichtlichen Augenscheins zu Informationszwecken u. dgl.
 
@@ -552,27 +572,33 @@ außerdem kann die Vergütung für die Benützung eines Massenbeförderungsmitte
 
 (1) Für Besprechungen aller Art, auch im Fernsprechwege, gebührt für jede, wenn auch nur begonnene halbe Stunde:
 
-bis einschließlich 1 000 S 133 S,
+bei einer Bemessungsgrundlage
 
-über 1 000 S bis einschließlich 2 500 S 196 S,
+bis einschließlich 70 Euro 9,70 Euro,
 
-über 2 500 S bis einschließlich 5 000 S 260 S,
+über 70 Euro bis einschließlich 180 Euro 14,20 Euro,
 
-über 5 000 S bis einschließlich 10 000 S 320 S,
+über 180 Euro bis einschließlich 360 Euro 18,90 Euro,
 
-über 10 000 S bis einschließlich 25 000 S 480 S,
+über 360 Euro bis einschließlich 730 Euro 23,30 Euro,
 
-über 25 000 S bis einschließlich 300 000 S
+über 730 Euro bis einschließlich 1 820 Euro 34,90 Euro,
 
-für je angefangene weitere 20 000 S um 101 S mehr,
+über 1 820 Euro bis einschließlich 20 670 Euro
 
-über 300 000 S
+für je angefangene weitere 1 450 Euro um 7,30 Euro mehr,
 
-für je angefangene weitere 20 000 S um 52 S mehr,
+über 20 670 Euro bis einschließlich 21 800 Euro
 
-jedoch nie mehr als 6 361 S für die halbe Stunde.
+um 7,30 Euro mehr,
 
-(2) Für Besprechungen in der Dauer von weniger als zehn Minuten beträgt die Entlohnung vier Zehntel der Entlohnung nach Abs. 1, jedoch nie mehr als 2 546 S.
+über 21 800 Euro
+
+für je angefangene weitere 1 450 Euro um 3,80 Euro mehr,
+
+jedoch nie mehr als 462,30 Euro für die halbe Stunde.
+
+(2) Für Besprechungen in der Dauer von weniger als zehn Minuten beträgt die Entlohnung vier Zehntel der Entlohnung nach Abs. 1, jedoch nie mehr als 185 Euro.
 
 Anmerkung zu Tarifpost 8:
 
@@ -588,13 +614,13 @@ Bei Vornahme von Geschäften in gerichtlichen Verfahren außerhalb des Ortes, an
 
   - b) sofern ein Massenbeförderungsmittel überhaupt oder ohne bedeutenden Zeitverlust nicht benützt werden kann, die Vergütung für ein Kraftfahrzeug (Wagen);
 
-  - c) in allen anderen Fällen eine Wegentschädigung für jede, wenn auch nur begonnene Stunde von 164 S;
+  - c) in allen anderen Fällen eine Wegentschädigung für jede, wenn auch nur begonnene Stunde von 11,90 Euro;
 
 - 2. als Verpflegskosten, wenn die Abwesenheit vom Wohnort des Rechtsanwaltes mindestens drei Stunden dauert, für jeden Tag, an dem diese Voraussetzung zutrifft, ein den Kosten der in die Zeit der Abwesenheit üblicherweise fallenden Hauptmahlzeiten ortsüblich entsprechender Betrag;
 
 - 3. als Übernachtungskosten, wenn eine Übernachtung außerhalb des Wohnortes des Rechtsanwaltes notwendig ist, für jede Nacht ein den Kosten einer angemessenen Unterbringung ortsüblich entsprechender Betrag;
 
-- 4. als Entschädigung für Zeitversäumnis, sofern das Geschäft nicht unter Tarifpost 7 fällt, für jede, wenn auch nur begonnene Stunde, die auf dem Wege zum oder vom Ort der Geschäftsvornahme oder an diesem Ort außer der für die Vornahme des Geschäftes selbst erforderlichen Zeit zugebracht wurde, ein Betrag von 164 S.
+- 4. als Entschädigung für Zeitversäumnis, sofern das Geschäft nicht unter Tarifpost 7 fällt, für jede, wenn auch nur begonnene Stunde, die auf dem Wege zum oder vom Ort der Geschäftsvornahme oder an diesem Ort außer der für die Vornahme des Geschäftes selbst erforderlichen Zeit zugebracht wurde, ein Betrag von 11,90 Euro.
 
 Anmerkungen zu Tarifpost 9:
 
