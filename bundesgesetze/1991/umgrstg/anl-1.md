@@ -2,7 +2,7 @@
 
 ## ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
-  - 1. a) Der 1. Teil dieses Bundesgesetzes ist auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1991 und vor dem 1. Jänner 1994 zugrunde gelegt wird.
+  - 1. a) Der 1. Teil dieses Bundesgesetzes ist auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1991 zugrunde gelegt wird.
 
   - b) § 9 Abs. 5 dieses Bundesgesetzes gilt nur für Gewinne aus Wirtschaftsjahren, die nach dem 31. Dezember 1988 enden.
 
