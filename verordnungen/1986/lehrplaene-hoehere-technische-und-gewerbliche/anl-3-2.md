@@ -2,7 +2,7 @@ Anlage 3.2.1
 
 ------------
 
-LEHRPLAN DES KOLLEGS FÜR TECHNISCHE CHEMIE
+LEHRPLAN DER HÖHEREN LEHRANSTALT - KOLLEG FÜR CHEMIE
 
 I. STUNDENTAFEL
 
@@ -12,107 +12,97 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstundenzahl Lehrver-
 
-Pflichtgegenstände Summe pflich-
+A. Pflichtgegenstände pflich-
 
-Jahrgang tungs-
+je Semester Summe tungs-
 
-1. 2. 3. 4. gruppe
-
----------------------------------------------------------------------
-
-1 Religion ............... 1 1 1 1 4 (III)
-
-2 Wirtschaftliche Bildung,
-
-Rechts- und
-
-Staatsbürgerkunde ...... 2 2 - - 4 III
-
-3 Angewandte Mathematik .. 2 2 - - 4 I
-
-4 Elektronische
-
-Datenverarbeitung und
-
-angewandte elektronische
-
-Datenverarbeitung ...... - - 2 2 4 I
-
-5 Mikrobiologie .......... 2 - - - 2 (I)
-
-6 Stöchiometrie........... 2 2 - - 4 I
-
-7 Allgemeine und
-
-anorganische Chemie .... 4 4 2 2 12 I
-
-8 Analytische Chemie ..... 4 4 4 4 16 (I)
-
-9 Analytisches Laboratorium 14 16 - - 30 (I)
-
-10 Organische Chemie ...... 4 4 2 2 12 (I)
-
-11 Organisch-präparatives
-
-Laboratorium ........... - - 5 5 10 I
-
-12 Physikalische Chemie ... 2 2 2 2 8 (I)
-
-13 Anorganisch-chemische
-
-Technologie *1)......... - - 4 4 8 I
-
-14 Organisch-chemische
-
-Technologie *1) ........ - - 5 5 10 I
-
-15 Chemisch-technologisches
-
-Laboratorium ........... - - 10 10 20 I
-
-16 Chemische
-
-Verfahrenstechnik ...... 3 3 3 3 12 I
+1 2 3 4 gruppe
 
 ---------------------------------------------------------------------
 
-Gesamtstundenzahl ... 40 40 40 40 160
+1. Religion ................... 1 1 1 1 4 (III)
 
-17 Pflichtpraktikum ....... acht Wochen in der unterrichtsfreien
+2. Management und Kommunikation - - 2 2 4 III
 
-Zeit.
+3. Wirtschaftliche Bildung,
+
+Rechtskunde und Politische
+
+Bildung .................... - - 2 2 4 III
+
+4. Angewandte Mathematik ...... 4 2 - - 6 I
+
+5. Angewandte Informatik ...... 2 2 - - 4 I
+
+6. Allgemeine und physikalische
+
+Chemie ..................... 4 4 4 *1) 4 *1) 16 I
+
+7. Analytische Chemie ......... 6 4 2 2 14 (I)
+
+8. Anorganische Chemie und
+
+Technologie ................ 4 4 - - 8 I
+
+9. Organische Chemie und
+
+Technologie ................ - 4 4 4 12 I
+
+10. Biochemie .................. - - 2 2 4 I
+
+11. Mikrobiologie und
+
+Biotechnologie ............. - - 3 *1) 3 *1) 6 I
+
+12. Verfahrenstechnik und
+
+Umwelttechnik *2) .......... 3 3 *1) 3 *1) 3 12 I
+
+13. Analytisches Laboratorium .. 16 16 - - 32 (I)
+
+14. Organisch-chemisches
+
+Laboratorium ............... - - 5 5 10 I
+
+15. Chemisch-technologisches
+
+Laboratorium *3) ........... - - 12 12 24 I
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Gesamtwochenstundenzahl ........ 40 40 40 40 160
 
-Freigegenstände pflich-
+16. Pflichtpraktikum ........... 8 Wochen in der unterrichtsfreien
 
-Jahrgang tungs-
-
-1. 2. 3. 4. gruppe
+Zeit
 
 ---------------------------------------------------------------------
 
-Aktuelle Fachgebiete
-
-*2) (.....) ............... 2 2 2 2 I bis VI
+B. Freigegenstände *4)
 
 ---------------------------------------------------------------------
 
-Förderunterricht
+Technisches Englisch ........... - 2 2 - I
+
+Zweite lebende Fremdsprache *5). 3 3 3 3 (I)
+
+Labor für Betriebswirtschaft ... - - 3 3 II
+
+Angewandte Informatik .......... - - 2 2 I
 
 ---------------------------------------------------------------------
 
-Angewandte Mathematik ..... *3) (I)
+C. Förderunterricht *4)
+
+---------------------------------------------------------------------
+
+Angewandte Mathematik .......... *6) *6) - - I
 
 Fachtheoretische
 
-Pflichtgegenstände ........ *3) (wie der jeweilige
-
-Pflichtgegenstand)
+Pflichtgegenstände ............. *6) *6) *6) *6) *7)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -122,429 +112,625 @@ III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Siehe Anlage 3.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT AN DEN HÖHEREN TECHNISCHEN
-
-UND GEWERBLICHEN LEHRANSTALTEN, KOLLEG
+IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 3.
 
 V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN,
 
-GRUNDSÄTZE
+DIDAKTISCHE GRUNDSÄTZE
 
 A. PFLICHTGEGENSTÄNDE
 
-- 2. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND
-
-STAATSBÜRGERKUNDE
-
-Siehe Anlage 3.
-
-- 3. ANGEWANDTE MATHEMATIK
+- 2. MANAGEMENT UND KOMMUNIKATION
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Variablen und Funktionen besitzen und mathematische Methoden auf Aufgaben anderer Unterrichtsgegenstände anwenden können.
+Der Schüler soll einfache Lerntechniken beherrschen und pädagogisches und psychologisches Wissen auf Probleme der Organisation und Kommunikation anwenden können. Er soll sein Verhalten und das Verhalten anderer beurteilen können. Er soll Bedingungen für Motivation schaffen, Manipulationen abwehren und Konflikte handhaben können.
+
+Der Schüler soll Managementtechniken anwenden können und die Unternehmenskultur positiv mitgestalten. Er soll alleinverantwortlich und partnerschaftlich handeln, im Team kooperieren und adressatenadäquat und situationsgerecht kommunizieren können.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 3. Semester (2 Wochenstunden):
+
+Lerntechniken:
+
+Herstellen von Beziehungsgefügen. Mnemotechniken.
+
+Gruppe:
+
+Ziele, Normen, Rollen. Konfliktsteuerung. Gruppendynamik. Soziometrie.
+
+- 4. Semester (2 Wochenstunden):
+
+Kommunikation:
+
+Prozesse; Strukturen. Störungen; Moderation.
+
+Informationsmanagement.
+
+Interaktion:
+
+Motivation, Manipulation. Transaktionsanalyse.
+
+Managementtechniken:
+
+Time Management; Kreativitätstechniken; Präsentationstechniken;
+
+Entscheidungstechniken.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur Flexibilität bei der Lösung von Problemen des Alltags und der beruflichen Praxis; daher empfiehlt sich die Bearbeitung von möglichst vielseitigen Fallbeispielen.
+
+Besonders in den Themenbereichen „Gruppe'', „Kommunikation'' und „Interaktion'' ist es nützlich, daß die sich mit einem Problem beschäftigende Schülergruppe selbst zum Objekt der Analyse wird.
+
+In einzelnen Themenbereichen empfiehlt sich die Verwendung von Englisch als Unterrrichtssprache, insbesondere im Hinblick auf internationalen Kontakte.
+
+Für das Verständnis von Managementkonzepten und -methoden erweisen sich vor allem Besuche in Betrieben, praxisnahe Vorträge von schulfremden Personen und Diskussionen als besonders nützlich.
+
+- 3. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
+
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' in Anlage 3.
+
+4. ANGEWANDTE MATHEMATIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die berufliche Praxis des Fachgebietes notwendigen mathematischen Kenntnisse besitzen und die Methoden der Analysis, der Numerik und der Statistik auf Aufgaben der analytischen und physikalischen Chemie sowie der Verfahrenstechnik anwenden können.
+
+Lehrstoff:
+
+- 1. Semester (4 Wochenstunden):
 
 Analysis:
 
-Differential. Funktionsdiskussion.
+Funktionen mit zwei und mehreren unabhängigen Variablen. Partielle Ableitungen. Gewöhnliche Differentialgleichungen, Anfangswertprobleme. Matrizen. Fehler- und Ausgleichsrechnung. Anwendungen auf Probleme des Fachgebietes.
 
 Statistik:
 
-Kenngrößen von Grundgesamtheiten und Stichproben. Fehlerrechnung,
-
-Regressionsrechnung, Korrelationsrechnung.
+Kenngrößen von Stichproben, Häufigkeitsverteilungen. Deskriptive Korrelation und Regression. Normalverteilung. Punkt- und Intervallschätzung.
 
 - 2. Semester (2 Wochenstunden):
 
 Analysis:
 
-Integrationsmethoden.
+Numerische Methoden (Integration und Anfangswertprobleme).
+
+Anwendungen auf Probleme des Fachgebietes.
 
 Statistik:
 
-Häufigkeitsverteilungen, Testverfahren, Varianzanalyse,
+Prüfverteilungen. Grundlegende statistische Prüfverfahren.
 
-Korrelationsrechnung und Regressionsrechnung.
+Einfaktorielle Versuchspläne (Varianzanalyse).
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Beispiele zu wählen sein. Zwecks rechtzeitiger Bereitstellung der Kenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und physikalische Chemie'', „Analytische Chemie'', „Analytisches Laboratorium'' und „Chemisch-technologisches Laboratorium''.
 
-In jedem Semester zwei einstündige Schularbeiten.
+In jedem Semester eine einstündige Schularbeit.
 
-- 4. ELEKTRONISCHE DATENVERARBEITUNG UND
-
-ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+5. ANGEWANDTE INFORMATIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll zu einfachen Aufgaben des Fachgebietes Programme in einer mathematisch-technisch orientierten Programmiersprache erstellen, testen und verbessern können. Er soll Programme an einer digitalen Rechenanlage eingeben, ablaufen lassen, auflisten, redigieren, speichern und aufrufen können.
+Der Schüler soll Aufgaben des Fachgebietes mit Hilfe von Softwarepaketen lösen können. Er soll Betriebssysteme von Industriestandardrechnern kennen. Er soll einfache Programme in einer mathematisch-technisch orientierten Programmiersprache erstellen, testen und verbessern können.
 
-Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der elektronischen Datenverarbeitung beurteilen können. Er soll die moderne Technik in unsere Kultur integrieren können.
+Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der elektronischen Datenverarbeitung beurteilen können.
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden):
+- 1. Semester (2 Wochenstunden):
 
 EDV-Anlagen:
 
-Aufbau, Funktion, Organisation.
+Aufbau, Funktion, Betriebssysteme, Benutzeroberfläche,
+
+Meßdatenerfassung mit Rechnern.
 
 Algorithmik:
 
-Systematik der Problemlösung, Strukturelemente, Programmierhilfen.
+Systematik der Problemlösung; Strukturelemente.
 
-- 4. Semester (2 Wochenstunden):
+Anwendersoftware:
 
-Rechnerbedienung:
-
-Programmeingabe, Programmlauf. Programmauflistung, -korrektur,
-
--abspeicherung, -aufruf.
-
-Programmieren:
-
-Programme ohne Dateizugriff. Anwendungen (Aufgaben des Fachgebietes).
-
-Auswirkungen der elektronischen Datenverarbeitung:
-
-Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Volkswirtschaft (Strukturwandel in der Wirtschaft und auf dem Arbeitsmarkt), Sozialpolitik (Beschäftigungspolitik, Arbeitszeit; neue Arbeitsformen und -belastungen), Datenschutz (Persönlichkeitsschutz, Schutz geistigen Eigentums).
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Programmieren'', bei den Beispielen auf Aufgaben aus den fachlich-theoretischen Unterrichtsgegenständen. Als Programmierhilfen bewähren sich insbesondere graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
-
-Für umfangreichere Programme bewährt sich Gruppenarbeit.
-
-5. MIKROBIOLOGIE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die in der Praxis des Fachgebietes gebräuchlichsten Theorien und Methoden der Mikrobiologie kennen.
-
-Lehrstoff:
-
-- 1. Semester (2 Wochenstunden):
-
-Allgemeine und angewandte Mikrobiologie:
-
-Mikroorganismen, Morphologie, Vermehrung, Systematik, Pathogenese,
-
-Fermentation, Ökologie.
-
-Mikrobiologische Arbeitsmethoden:
-
-Präparationstechnik, Entkeimung, Keimzahlbestimmung, Anreicherungsverfahren. Färbemethoden, physiologische Unterscheidungskriterien; Wachstumskinetik.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis, weshalb besonders auf dem Stand der Naturwissenschaften angepaßte Lehrinhalte zu achten sein wird.
-
-Die Anschaulichkeit des Unterrichtes wird durch einfache Übungsbeispiele und durch den Einsatz audiovisueller Unterrichtsmittel erhöht.
-
-6. STÖCHIOMETRIE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll Ergebnisse von quantitativen chemischen Analysen rechnerisch auswerten und stöchiometrische Berechnungen durchführen können.
-
-Lehrstoff:
-
-- 1. Semester (2 Wochenstunden):
-
-Chemische Reaktionen:
-
-Chemische Formeln. Chemische Reaktionsgleichungen. Stoffmenge.
-
-Umsatzberechnungen. Gravimetrie.
-
-Volumetrie:
-
-Bereitung von Maßlösungen. Berechnung von Titrationen (Säure/Base-, Redox-, Fällungs-, Komplexbildungstitrationen).
+Textverarbeitung. Präsentationsgraphik.
 
 - 2. Semester (2 Wochenstunden):
 
-Gehalt von Lösungen:
+Anwendersoftware:
 
-Definition der Gehaltsgrößen. Umrechnung von Gehaltsgrößen.
+Tabellenkalkulation. Datenbanken.
 
-Mischungsrechnungen.
+Programmieren:
 
-Ionengleichgewichte:
+Erstellen von Programmen mit und ohne Dateizugriff; Anwendungen auf
 
-Säure-Basen-Gleichgewichte, pH-Berechnungen. Löslichkeitsprodukt.
+Aufgaben des Fachgebietes.
 
-Komplexbildungsgleichgewichte.
+Auswirkungen der elektronischen Datenverarbeitung:
+
+Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation). Volkswirtschaft (Strukturwandel in der Wirtschaft und auf dem Arbeitsmarkt). Sozialpolitik (Beschäftigungspolitik, Arbeitszeit; neue Arbeitsformen und -belastungen). Datenschutz (Persönlichkeitsschutz, Schutz geistigen Eigentums).
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Erfordernisse der Praxis in chemischen Laboratorien.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Anwendersoftware'', bei den Beispielen auf Aufgaben aus den fachlich-theoretischen Unterrichtsgegenständen. Als Programmierhilfen bewähren sich besonders graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
 
-Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und anorganische Chemie'', „Analytische Chemie'' und „Analytisches Laboratorium''.
+Für umfangreichere Programme bewährt sich Gruppenarbeit.
 
-Um Fehler zu vermeiden, erweist es sich als zweckmäßig, Rechenergebnisse durch Schätzen auf ihre mögliche Richtigkeit zu überprüfen sowie die Rechengenauigkeit auf die verwendeten Analysenmethoden abzustimmen.
-
-Im ersten Semester eine, im zweiten Semester zwei einstündige Schularbeiten.
-
-- 7. ALLGEMEINE UND ANORGANISCHE CHEMIE
+- 6. ALLGEMEINE UND PHYSIKALISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe, Gesetze, Eigenschaften und Reaktionen anorganischer Stoffe kennen. Er soll Vorkommen, Herstellungsverfahren, Nutzung der Elemente und ihrer Verbindungen sowie ihre Auswirkungen auf die Umwelt kennen.
+Der Schüler soll die bedeutsamen Begriffe und Gesetzmäßigkeiten chemischer Stoffe kennen und die Wechselwirkungen zwischen stofflichen und energetischen Veränderungen verstehen. Er soll stoffliche Eigenschaften und Vorgänge mit Hilfe mathematischer Formulierungen beschreiben und erklären können. Er soll der Entwicklung des Fachgebietes folgen können.
+
+Der Schüler soll die physikalisch-chemischen Gesetze und die gebräuchlichsten Meßmethoden kennen und auf Probleme des Fachgebietes anwenden können.
 
 Lehrstoff:
 
 - 1. Semester (4 Wochenstunden):
 
-Atombau:
+Allgemeine Chemie:
 
-Kernreaktionen. Wellenmechanisches Atommodell.
+Protonen- und Elektronenübertragungsreaktionen.
 
-Periodensystem:
+Säure/Basen-Theorien (Bronsted, Lewis, Pearson). Wellenmechanisches Atommodell. Gesetzmäßigkeiten im Periodensystem. Theorie der chemischen Bindung (Valence-Bond-Theorie, Molekülorbitaltheorie, VSEPR-Modell). Ionenbeziehungen. Metallbindung.
 
-Aufbau, Zusammenhang mit den Elementeigenschaften.
+Physikalische Chemie:
 
-Bindung:
-
-Atombindung (Valence-Bond-Theorie, Molekülorbitaltheorie). Ionenbindung. Metallbindung. Ligandenfeldtheorie.
+Zustandsformen der Materie (Zustandsgleichungen der idealen und realen Gase; kinetische Theorie des idealen Gases. Zustandsgrößen flüssiger und fester Stoffe. Grenzflächenerscheinungen).
 
 - 2. Semester (4 Wochenstunden):
 
-Chemische Reaktion:
+Allgemeine Chemie:
 
-Gleichgewichte. Säure-Base-Theorien.
+Massenwirkungsgesetz. Homogene und heterogene Gleichgewichte. Energiebändermodell. Ligandenfeldtheorie. Stereochemie.
 
-Hauptgruppenelemente:
+Physikalische Chemie:
 
-Elemente der 1. bis 4. Hauptgruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+Phasenumwandlungen von Reinstoffen; Phasengleichgewichte homogener und heterogener Mehrstoffsysteme. Gleichgewichte (Siede-, Schmelz- und Löslichkeitsdiagramme mehrkomponentiger Systeme).
+
+- 3. Semester (4 Wochenstunden):
+
+Chemische Thermodynamik:
+
+Molwärme, innere Energie und Enthalpie, Reaktions- und Bildungsenthalpien (Definition, Meßmethoden). Kalorimetrie und Thermoanalyse. Entropie, freie Energie und Enthalpie; Meßmethoden. Anwendung thermodynamischer Gesetze zur Berechnung chemischer Gleichgewichte. Messung thermischer und thermodynamischer Größen.
+
+Stoffeigenschaften:
+
+Leitfähigkeit; galvanische Elemente; Brennstoffzellen. Polarisationserscheinungen an Grenzflächen. Lichtabsorption und Lichtrefraktion; optische Drehung. Dielektrizitätskonstante und Dipolmoment. Meßmethoden. Messung mechanischer, elektrischer und optischer Eigenschaften. Molmassebestimmungen.
+
+Untersuchung von Gleichgewichten:
+
+Siede-, Schmelz- und Löslichkeitsdiagramme mehrkomponentiger Systeme. Gleichgewichtskonstante (Druck- und Temperaturabhängigkeit).
+
+- 4. Semester (4 Wochenstunden):
+
+Reaktionskinetik:
+
+Geschwindigkeit, Ordnung und Mechanismus chemischer Reaktionen. Kinetische Meßmethoden. Folge- und Simultanreaktion. Temperaturabhängigkeit der Reaktionsgeschwindigkeit. Homogene und heterogene Katalyse. Reaktionskinetische Messungen.
+
+Strukturaufklärung:
+
+Untersuchungsmethoden. Spektreninterpretation.
+
+Atomphysik:
+
+Strukturbestimmungen kristallisierter Stoffe. Untersuchung radioaktiver Substanzen geringer Aktivität (Isolierung, Trennung und Identifizierung). Sicherheitsmaßnahmen.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind zunächst die Anschaulichkeit sowie in zunehmendem Maße der Beitrag zur Schulung des analytischen und kreativen Denkens, wobei zwecks Anwendbarkeit in der Laboratoriumspraxis der Begründungszusammenhang zwischen der chemischen Problemstellung und der physikalischen Lösung im Vordergrund steht.
+
+Die Anschaulichkeit wird durch Demonstrationen, bildliche Darstellungen und aktuelle Beispiele erhöht. Um Fehler zu vermeiden, erweist es sich als zweckmäßig, Rechenergebnisse durch Schätzen auf ihre Plausibilität zu überprüfen sowie die Rechengenauigkeit auf die verwendeten Meßmethoden abzustimmen. Die Aufeinanderfolge theoretischer Abschnitte und praktischer Übungen im Laboratorium erhöht die Anschaulichkeit und das Verständnis und fördert die Motivation. Die Selbständigkeit der Schüler wird erhöht, wenn nicht alle Informationen zur Problemlösung vorgegeben werden, sondern die Schüler zur Informationsbeschaffung und -auswertung angehalten und angeleitet werden.
+
+Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'' und „Analytisches Laboratorium''.
+
+Manche Übungen im Laboratorium bedürfen der Vorbereitung durch kurze Vorbesprechungen nach dem Stand des theoretischen Unterrichtes. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Praktikumsberichtes verlangt.
+
+Das durchschnittliche Ausmaß der Übungen im Laboratorium beträgt im
+
+- 3. und 4. Semester jeweils zwei Wochenstunden.
+
+7. ANALYTISCHE CHEMIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Prinzipien und Methoden der analytischen Chemie kennen, über ihren sinnvollen Einsatz und ihre Grenzen zur Lösung praxisnaher Aufgaben Bescheid wissen sowie die Voraussetzungen zum Gelingen experimenteller Vorgänge beherrschen.
+
+Der Schüler soll die Prinzipien der Spurenanalyse zur qualitativen und quantitativen Erfassung von Verunreinigungen und Schadstoffen kennen.
+
+Lehrstoff:
+
+- 1. Semester (6 Wochenstunden):
+
+Stöchiometrische Berechnungen:
+
+Chemische Formeln. Chemische Reaktionsgleichungen. Stoffmenge. Umsatzberechnungen. Berechnung gravimetrischer Bestimmungen. Definition von Gehaltsgrößen. Bereitung von Maßlösungen. Berechnung von Titrationen (Säure/Base-, Redox-, Fällungs- und Komplexbildungstitrationen). Gehalt von Lösungen. Ionengleichgewichte (Säure/Basen-Gleichgewichte, pH-Berechnungen; Puffersysteme, Löslichkeitsprodukte. Komplexbildungsgleichgewichte).
+
+Qualitative Analyse:
+
+Identifizierung von Kationen und Anionen. Gruppen- und Einzelreaktionen. Physikalische Methoden (Mikroskopie, Dünnschichtchromatographie, Spektroskopie).
+
+Quantitative Analyse:
+
+Gravimetrische Analysenverfahren. Volumetrische Analysenverfahren (Säure/Base-, Redox- und Fällungsreaktionen). Instrumentelle Indikationsmethoden. Komplexometrische Titrationen. Simultantitrationen. Trennung von Stoffgemischen.
+
+- 2. Semester (4 Wochenstunden):
+
+Elektrochemische Analyse:
+
+Elektrogravimetrie. Konduktometrie. Potentiometrie; ionensensitive Elektroden. Amperometrie. Dead-Stop-Titrationen. Polarographie.
+
+Trennmethoden:
+
+Chromatographie (Dünnschicht- und säulenchromatographische Trennungen anorganischer und organischer Stoffgemische; Gaschromatographie, Hochdruckflüssigchromatographie). Elektrophorese.
+
+Optische Methoden:
+
+Photometrie, Turbidimetrie, Nephelometrie. Atomspektroskopie (Emissionsspektroskopie, Atomabsorptionsspektroskopie, Röntgenstrahlenemissions- und -fluoreszenzspektroskopie).
 
 - 3. Semester (2 Wochenstunden):
 
-Hauptgruppenelemente:
+Molekülspektroskopie:
 
-Elemente der 5. bis 8. Hauptgruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+UV-VIS-Spektralphotometrie, Fluorimetrie, Infrarotspektroskopie,
 
-Nebengruppenelemente:
+RAMAN-Spektroskopie. Massenspektroskopie.
 
-Elemente der 1. und 2. Nebengruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+Kernspektroskopie:
+
+Kernmagnetische Resonanzspektroskopie. Aktivierungsanalyse.
+
+Radionuklide in der chemischen Analyse.
+
+Methoden der Spurenanalytik:
+
+Anreicherungs-, Trenn- und Detektionstechniken.
 
 - 4. Semester (2 Wochenstunden):
 
-Nebengruppenelemente:
+Technische Gasanalysen:
 
-Elemente der 3. bis 8. Nebengruppe des Periodensystems und ihre Verbindungen (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+Gasabsorptiometrie. Diskontinuierliche und kontinuierliche Analyse.
 
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis chemischer Gesetzmäßigkeiten und die Häufigkeit des Vorkommens in der Praxis der österreichischen Wirtschaft.
-
-Im Sinne der Bildungs- und Lehraufgabe kommt dem Umweltschutz und der Sicherheitstechnik im chemischen Laboratorium und Betrieb besondere Bedeutung zu.
-
-Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der übrigen fachlich-theoretischen Pflichtgegenstände wichtig.
-
-8. ANALYTISCHE CHEMIE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Prinzipien und Methoden der analytischen Chemie im Fachgebiet kennen, über ihren sinnvollen Einsatz und ihre Grenzen zur Lösung praxisnaher Aufgaben Bescheid wissen sowie die Voraussetzungen zum Gelingen experimenteller Vorgänge beherrschen.
-
-Lehrstoff:
-
-- 1. Semester (4 Wochenstunden):
-
-Laboratoriumstechnik:
-
-Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten.
-
-Qualitative Analyse:
-
-Arbeitstechnik im Halbmikromaßstab. Gruppenreaktionen und Identifizierungsreaktionen von Kationen. Identifizierungsreaktionen von Anionen.
-
-Quantitative Analyse:
-
-Gravimetrische Analysenverfahren. Volumetrische Analysenverfahren (Säure/Base- und Fällungsreaktionen). Elektrogravimetrie. Potentiometrie.
-
-- 2. Semester (4 Wochenstunden):
-
-Qualitative Analyse:
-
-Systematische Trennungsgänge für Kationen und Anionen. Aufschlußmethoden. Dünnschichtchromatographie. Reinheitsprüfung technischer Stoffe.
-
-Quantitative Analyse:
-
-Redoxtitrationen. Komplexometrische Titrationen. Quantitative
-
-Trennung von Stoffgemischen.
-
-Instrumentelle Analyse:
-
-Konduktometrie. Photometrie. Flammenphotometrie.
-
-- 3. Semester (4 Wochenstunden):
+Passivsammler. Fernerkundung.
 
 Analytischer Prozeß:
 
 Systematik, Teilschritte. Informationstheoretische Grundlagen.
 
-Elektrochemische Analyse:
+Analytische Problemlösungsstrategien:
 
-Direktpotentiometrie, Voltammetrie, Coulometrie.
+Probennahme, Aufschlußverfahren. Methodenwahl.
 
-Optische Analyse:
+Auswertung von Meßergebnissen:
 
-Refraktometrie. Polarimetrie. Molekülspektroskopie (UV/VIS-Spektralphotometrie, Fluorimetrie, Nephelometrie, Infrarot-Spektroskopie, RAMAN-Spektroskopie, Mikrowellenspektroskopie). Atomspektroskopie (optische Emissionsspektroskopie, Atomabsorptionsspektroskopie, Röntgenstrahlenemissions- und -fluoreszenzspektroskopie, Elektronenstrahlspektroskopie).
-
-- 4. Semester (4 Wochenstunden):
-
-Trennmethoden:
-
-Chromatographie (Flüssigchromatographie, Gaschromatographie).
-
-Elektrophorese.
-
-Molekülspektroskopie:
-
-Massenspektroskopie. Magnetische Resonanzspektroskopie (NMR, ESR).
-
-Kernspektroskopie:
-
-Aktivierungsanalyse. Radionuklide in der chemischen Analyse.
+Einsatz der elektronischen Datenverarbeitung zur Auswertung von Meßdaten. Laboratoriumsautomatisation. Statistische Auswertung von Versuchsergebnissen. Bestimmung der Zuverlässigkeit von Meßmethoden. Methoden der angewandten Statistik (Versuchsplanung, Wirkung von Einflußfaktoren). Risikoanalyse.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für die praktische Arbeit im Laboratorium sowie der Stand der instrumentellen Analytik. Besonders nützlich im Hinblick auf eine ökonomische Arbeitsweise ist die kritische Behandlung der einzelnen Analysenmethoden (Vor- und Nachteile, Grenzen).
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für die praktische Arbeit im Laboratorium sowie der aktuelle Stand der instrumentellen Analytik. Hauptkriterium für die Auswahl der Anwendungsbeispiele ist die Bedeutung für die berufliche Praxis.
 
-- 9. ANALYTISCHES LABORATORIUM
+Sehr nützlich für das technisch-ökonomische Denken ist die kritische Behandlung der einzelnen Analysenmethoden (Vor- und Nachteile, Vertrauensgrenzen).
 
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die für die Praxis der Fachrichtung notwendigen analytischen Aufgaben lösen sowie die Ergebnisse protokollieren können.
-
-Der Schüler soll die im chemischen Laboratorium der Fachrichtung verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen handhaben können.
-
-Lehrstoff:
-
-- 1. Semester (14 Wochenstunden):
-
-Laboratoriumstechnik:
-
-Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten.
-
-Qualitative Analyse:
-
-Aufarbeitung einzelner Gruppen des Kationentrennungsganges. Identifizierung von Kationen und Anionen durch Einzelreaktionen.
-
-Quantitative Analyse:
-
-Gravimetrie (Fällungen mit verschiedener morphologischer Ausbildung, Verwendung organischer Fällungsreagentien). Volumetrie (Säure/Base- und Fällungsreaktionen).
-
-- 2. Semester (16 Wochenstunden):
-
-Qualitative Analyse:
-
-Vollständiger Trennungsgang für Kationen und Anionen. Identifizierung schwerlöslicher Stoffe. Abschätzen von Mengenverhältnissen in Stoffgemischen sowie des Reinheitsgrades einzelner Stoffe. Identifizierung eines technischen Produktes durch Methodenkombination.
-
-Quantitative Analyse:
-
-Redoxtitrationen. Komplexometrische Titrationen. Quantitative
-
-Trennung von Stoffgemischen.
-
-Instrumentelle Analyse:
-
-Elektrogravimetrie. Potentiometrie. Konduktometrie. Photometrie.
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichen Analysenverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen.
-
-Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'' und „Stöchiometrie''.
-
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
-
-10. ORGANISCHE CHEMIE
+- 8. ANORGANISCHE CHEMIE UND TECHNOLOGIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die berufliche Praxis der Fachrichtung bedeutsamen Stoffklassen der organischen Chemie, ihre Nutzung und ihre Auswirkungen auf die Umwelt kennen. Er soll den Ablauf der häufigsten organisch-chemischen Reaktionen verstehen. Er soll die Nomenklatur, allgemeine physikalische, chemische sowie physiologische Eigenschaften, Synthesen, Isolierungsverfahren sowie charakteristische Umsetzungen der einzelnen Stoffklassen kennen und anwenden können.
+Der Schüler soll die Gewinnung, die Herstellung, die Eigenschaften und die Reaktivität der wirtschaftlich und technologisch bedeutsamen Elemente und ihrer Verbindungen sowie die Verarbeitung anorganischer Rohstoffe, Zwischen- und Endprodukte und deren Auswirkungen auf die Umwelt kennen, soweit sie in der beruflichen Praxis bedeutsam sind.
 
 Lehrstoff:
 
 - 1. Semester (4 Wochenstunden):
 
-Reaktionstypen und Reaktionsmechanismen:
+Anorganische Chemie:
 
-Addition. Eliminierung. Substitution. Umlagerung. Radikalische und
+Wirtschaftlich und technologisch bedeutsame Elemente der 1. und 2. Gruppe sowie der 16. bis 18. Gruppe und ihre Verbindungen (Vorkommen, physikalische und chemische Eigenschaften; Umweltaspekte).
 
-polare Mechanismen. Mehrzentrenmechanismen.
+Technologie anorganischer Stoffe:
 
-Monofunktionelle Stoffklassen:
+Grundstoffchemie der Elemente der 1. und 2. Gruppe sowie der 16. bis 18. Gruppe und ihre Verbindungen (Rohstoffe, Herstellung und Verwendung). Umwelttechnische Maßnahmen.
 
-Sauerstoffverbindungen. Stickstoffverbindungen.
+- 2. Semester (4 Wochenstunden)
 
-Schwefelverbindungen.
+Anorganische Chemie:
 
-- 2. Semester (4 Wochenstunden):
+Wirtschaftlich und technologisch bedeutsame Elemente der 3. bis 15. Gruppe und ihrer Verbindungen (Vorkommen, physikalische und chemische Eigenschaften; Umweltaspekte).
 
-Polyfunktionelle Stoffklassen:
+Technologie anorganischer Stoffe:
 
-Substituierte Carbonsäuren (Halogen-, Hydroxy-, Oxo- und Aminocarbonsäuren) und Derivate. Monosaccharide.
+Grundstoffchemie der Elemente der 3. bis 15. Gruppe und ihre
 
-Aromatische Verbindungen:
+Verbindungen (Rohstoffe, Herstellung und Verwendung).
 
-Benzol und Benzolderivate. Kondensierte Aromaten.
+Umwelttechnische Maßnahmen.
 
-- 3. Semester (2 Wochenstunden):
+Korrosion:
 
-Cyclische Verbindungen:
-
-Alicyclen. Heterocyclen. Kondensierte Heterocyclen.
-
-Spezielle Stoffklassen:
-
-Makromolekulare Stoffe. Farbstoffe und Pigmente.
-
-Naturstoffe:
-
-Lipoide. Terpene. Steroide.
-
-- 4. Semester (2 Wochenstunden):
-
-Bausteine der Biochemie:
-
-Proteine. Kohlenhydrate. Lipide. Nucleinsäuren.
-
-Stoffwechsel:
-
-Enzyme. Coenzyme. Katalyse. Abbau und Biosynthesen.
-
-Intermediärstoffwechsel.
-
-Energieumsatz und Energiespeicherung:
-
-Atmungslaette. Photosynthese. Oxidative Phosphorylierung.
+Arten, wirtschaftliche Bedeutung, Schutzmaßnahmen.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für die Besonderheiten der Chemie des Kohlenstoffs und die Bedeutung der funktionellen Gruppen für die Eigenschaften und Synthese organischer Verbindungen sowie der Umwelt.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit des Vorkommens der Rohstoffe und deren Verarbeitung in der anorganischchemischen Industrie. Exkursionen und Lehrausgänge zu einschlägigen Betrieben erhöhen die Anschaulichkeit und den Praxisbezug.
 
-Durch ständiges Erörtern der gesetzmäßigen Zusammenhänge wird das Verständnis für den Ablauf der organisch-chemischen Reaktionen geschult und erweitert. Zweckmäßigerweise werden auch Sicherheitsbelange besprochen.
+- 9. ORGANISCHE CHEMIE UND TECHNOLOGIE
 
-- 11. ORGANISCH-PRÄPARATIVES LABORATORIUM
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die berufliche Praxis bedeutsamen Stoffklassen der organischen Chemie, ihre Nutzung und ihre Auswirkungen auf die Umwelt kennen. Er soll den Ablauf der häufigsten organisch-chemischen Reaktionen verstehen. Er soll die Nomenklatur, allgemeine physikalische, chemische und physiologische Eigenschaften, technologisch bedeutsame Synthesen und Isolierungsverfahren sowie charakteristische Umsetzungen der einzelnen Stoffklassen kennen und anwenden können.
+
+Der Schüler soll die gebräuchlichsten technologischen Methoden bei der Verarbeitung und Produktion organischer und biologischer Rohstoffe, Zwischen- und Endprodukte und deren Auswirkungen auf die Umwelt kennen, soweit sie in der beruflichen Praxis von Bedeutung sind.
+
+Lehrstoff:
+
+- 2. Semester (4 Wochenstunden):
+
+Systematik organischer Verbindungen:
+
+Strukturen, funktionelle Gruppen, Nomenklatur.
+
+Reaktionen:
+
+Reaktionstypen (Addition, Eliminierung, Substitution, Umlagerung, Redoxreaktionen). Reaktionsmechanismen (radikalische und polare Mechanismen; Mehrzentrenmechanismen).
+
+- 3. Semester (4 Wochenstunden):
+
+Monofunktionelle Stoffklassen:
+
+Herstellung, Charakterisierung, Verwendung. Umweltaspekte.
+
+Polyfunktionelle Stoffklassen:
+
+Herstellung, Charakterisierung, Verwendung. Umweltaspekte.
+
+Spezielle Stoffklassen:
+
+Naturstoffe; Farbstoffe; Pflanzenschutzmittel; Pharmazeutika.
+
+- 4. Semester (4 Wochenstunden):
+
+Petrochemie:
+
+Erdöl und Erdgas (Verarbeitung, Produkte, Eigenschaften, Verwendung).
+
+Umwelttechnische Maßnahmen.
+
+Polymerchemie:
+
+Natürliche und synthetische Makromoleküle (Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung). Umwelttechnische Maßnahmen.
+
+Tenside:
+
+Rohstoffe. Verarbeitung. Produkte. Eigenschaften. Verwendung. Umwelttechnische Maßnahmen.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für die Besonderheiten der Chemie des Kohlenstoffes und die Bedeutung der funktionellen Gruppen für die Eigenschaften und die Synthese organischer Verbindungen sowie der Umweltbezug, in den technologischen Themenbereichen ferner die Häufigkeit des Vorkommens der Rohstoffe und ihrer Verarbeitung in der organisch-chemischen und biochemischen Industrie Österreichs.
+
+Durch ständiges Erörtern der Zusammenhänge wird das Verständnis für den Ablauf organisch-chemischer Reaktionen geschult und erweitert. Zweckmäßigerweise werden auch Sicherheitsbelange besprochen.
+
+10. BIOCHEMIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die Praxis bedeutsamen biochemischen Mechanismen sowie Zusammenhänge biochemischer Abläufe kennen. Er soll Lebensmittelinhaltsstoffe und die Methoden zu ihrer Untersuchung kennen.
+
+Lehrstoff:
+
+- 3. Semester (2 Wochenstunden):
+
+Bausteine der Biochemie:
+
+Aminosäuren. Proteine, Enzyme, Coenzyme (Konformation, Isolierung und Reinigung, Katalyse, Effektoren). Nucleinsäuren.
+
+Stoffwechsel und Energieumsatz:
+
+Glykolyse. Citratzyklus. Oxidative Phosphorylierung. Atmungskette. Energiebilanz. Fettsäurestoffwechsel. Photosynthese.
+
+- 4. Semester (2 Wochenstunden):
+
+Lebensmittelinhaltsstoffe:
+
+Proteolyse. Kohlenhydrate und Reaktionen der Kohlenhydrate. Lipide und Autoxidation von Lipiden. Untersuchungsmethoden. Lebensmittelrechtliche Beurteilung von Nahrungs- und Genußmitteln.
+
+Biologische Membranen:
+
+Aufbau und Bestandteile; Transportmechanismen.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf Problemstellungen in der beruflichen Praxis und der Beitrag zum Verständnis biochemischer Mechanismen.
+
+Zwecks rechtzeitiger Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Organische Chemie und Technologie'' und „Mikrobiologie und Biotechnologie''.
+
+- 11. MIKROBIOLOGIE UND BIOTECHNOLOGIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der beruflichen Praxis häufig angewendeten Theorien und Methoden der Mikrobiologie kennen und anwenden können. Er soll das Stoffwechselgeschehen in der Natur verstehen und den Einfluß von Fremdstoffen auf Stoffwechselvorgänge kennen.
+
+Er soll die gebräuchlichsten technologischen Methoden bei der Verarbeitung und Produktion biologischer Produkte und deren Auswirkungen auf die Umwelt kennen.
+
+Lehrstoff:
+
+- 3. Semester (3 Wochenstunden):
+
+Allgemeine Mikrobiologie:
+
+Systematische Klassifizierung von Viren, Bakterien und Pilzen (Morphologie, Physiologie). Wachstum und Vermehrung.
+
+Biotische Faktoren:
+
+Chemische und physikalische Einflüsse auf Ein- und Mehrzeller. Bedeutung der Mikroorganismen im medizinischen, landwirtschaftlichen, industriellen und saprophytischen Bereich.
+
+Mikrobiologische Arbeitsmethoden:
+
+Arten der Bereitung von Nährmedien. Sterilisation und Entkeimung. Nachweis von Mikroorganismen. Mikrobiologische Präparation und Impftechnik. Keimzahlbestimmungsmethoden. Färbetechnik. Anreicherungs- und Reinzuchtverfahren.
+
+- 4. Semester (3 Wochenstunden):
+
+Biotechnologie:
+
+Fermentationsverfahren (Enzyme, Antibiotika, Single-Cell-Proteins, Pharmaka); Bioreaktoren. Mikrobiologisches Recycling. Abwasser- und Abfalltechnologien.
+
+Angewandte Mikrobiologie:
+
+Screening. Stoffwechselaktivitäten von Mikroorganismen. Ermittlung von Wachstumsparametern; Wachstumskinetik. Physiologische Untersuchungsverfahren (Antibiotika- und Desinfektionsmitteltest, Auxanographie). Mikrobiologische Lebensmitteluntersuchung.
+
+Biologische Testverfahren:
+
+Testverfahren zur Erfassung biologischer Schadwirkungen chronischer und akuter Toxizität.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Probleme der beruflichen Praxis des Fachgebietes. Sorgfältiger Literaturarbeit und Arbeitsplanung kommt besondere Bedeutung zu.
+
+Die Aufeinanderfolge kurzer theoretischer Abschnitte und praktischer Übungen im Laboratorium erhöht die Anschaulichkeit und das Verständnis und fördert die Motivation.
+
+Manche Übungen im Laboratorium bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des theoretischen Unterrichts. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Praktikumsberichtes verlangt.
+
+Das durchschnittliche Ausmaß der Übungen im Laboratorium beträgt im
+
+- 3. und 4. Semester jeweils eine Wochenstunde.
+
+- 12. VERFAHRENSTECHNIK UND UMWELTTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll den Aufbau und die Wirkungsweise der in der Praxis des Fachgebietes verwendeten Apparate, Maschinen und Operationen der Verfahrens- und Energietechnik sowie verfahrenstechnische Anlagen zur Emissionsminderung und zur Rohstoffrückgewinnung einschließlich der Sicherheitsmaßnahmen kennen.
+
+Der Schüler soll Materialdurchsatz, Energiebedarf und Auslegung verfahrenstechnischer Anlagen unter Verwendung rechnergestützter Methoden berechnen können. Er soll den Aufbau und Einsatz von elektronischen Meß- und Regelungsanlagen kennen und auf einfache Problemstellungen anwenden können. Der Schüler soll die einschlägigen Normen und Vorschriften kennen.
+
+Lehrstoff:
+
+- 1. Semester (3 Wochenstunden):
+
+Sicherheitstechnik:
+
+Maßnahmen im Laboratorium, Technikum, Anlagenbau. Explosionsschutz.
+
+Brandschutz.
+
+Meßgeräte:
+
+Meßwerke (Aufbau, Anwendung, Bereichserweiterung), Vielfachmeßgeräte; Meßzubehör, Oszilloskop. Logische Schaltungen. Bauelemente (Relais, Transistor, speicherprogrammierbare Steuerungen).
+
+Umformen von Meßgrößen:
+
+Verfahren zur elektrischen und elektronischen Erfassung
+
+nichtelektrischer Größen.
+
+- 2. Semester (3 Wochenstunden):
+
+Meß-, Regelungs- und Steuerungstechnik:
+
+Meßtechnik (Aufnehmer, Meßumformer und -umsetzer, Anzeige, Stellglieder). Regelungstechnik (Regeleinrichtungen, Regelkreise, Regler). Grundstrukturen von Steuerungen; gesetzmäßiges Erfassen von Steuerungsaufgaben. Steuerungselemente. Meßlisten und Verriegelungspläne.
+
+Maschinentechnik:
+
+Maschinenelemente. Werkstoffe. Festigkeit.
+
+Mechanische Verfahrenstechnik:
+
+Zerkleinerung (Stoffeigenschaften und Maschinen). Agglomeration (Agglomerate und Verfahren). Mischen von Flüssigkeiten und Feststoffen. Hydraulischer und pneumatischer Transport. Trennverfahren (Abscheidung von Partikeln aus Gasen und Flüssigkeiten).
+
+- 3. Semester (3 Wochenstunden):
+
+Energietechnik:
+
+Technischer Wärmetransport, Heizen und Kühlen, Wärmetauscher.
+
+Thermische Trennverfahren:
+
+Fluide Phasen (Destillieren, Thermo- und Kryokonzentrieren, Absorption, Extraktion). Feste Phasen (Kristallisation, Trocknung, Extraktion). Grenzflächen (Sorption, Ionenaustausch, Membranverfahren).
+
+- 4. Semester (3 Wochenstunden):
+
+Reaktionstechnik:
+
+Reaktorgrundformen, Reaktormodelle, Verweilzeitverhalten, Reaktor
+
+für disperse Systeme, Betriebsbedingungen.
+
+Chemische Anlagen:
+
+Produktions- und umwelttechnische Anlagen (Vorstudien, Projektierung, Planung, Abwicklung und Betrieb).
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der chemisch-technischen Praxis sowie die Aktualität. Wegen der raschen Entwicklung des Fachgebietes kommt der Anpassung aktueller Lehrinhalte und der Aufbereitung aktueller Literatur besondere Bedeutung zu.
+
+Die Selbständigkeit der Schüler wird erhöht, wenn nicht alle Informationen zur Problemlösung vorgegeben werden, sondern die Schüler zur Informationsbeschaffung und -auswertung angehalten und angeleitet werden. Die Aufeinanderfolge theoretischer Abschnitte und praktischer Übungen im Laboratorium erhöht die Anschaulichkeit und das Verständnis und fördert die Motivation.
+
+Für das Verständnis der Probleme des Fachgebietes sind Fallbeispiele besonders nützlich. Exkursionen und Lehrausgänge zu den einschlägigen Betrieben mit den entsprechenden Anlagen tragen wesentlich zur Erhöhung der Anschaulichkeit der verfahrenstechnischen Zusammenhänge bei. Auch Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes. Dem Umweltschutz und den Sicherheitsmaßnahmen im chemischen Betrieb kommt besondere Bedeutung zu.
+
+Manche Übungen im Laboratorium bedürfen der Vorbereitung durch kurze Vorbesprechungen nach dem Stand des theoretischen Unterrichts. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Praktikumsberichtes verlangt.
+
+Das durchschnittliche Ausmaß der Übungen im Laboratorium beträgt im
+
+- 2. und 3. Semester jeweils eine Wochenstunde.
+
+- 13. ANALYTISCHES LABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der beruflichen Praxis häufig auftretenden analytischen Aufgaben mit den zweckmäßigsten Methoden lösen können. Er soll die erforderlichen Methoden auswählen und sicher bewerten können.
+
+Der Schüler soll die in analytischen Laboratorien des Fachgebietes verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheits- und Umweltmaßnahmen handhaben können.
+
+Lehrstoff:
+
+- 1. Semester (16 Wochenstunden):
+
+Laboratoriumstechnik:
+
+Gefahrenquellen und Sicherheitsmaßnahmen. Umgang mit Chemikalien.
+
+Handhabung von Laboratoriumsgeräten.
+
+Qualitative Analyse:
+
+Identifizierung von Kationen und Anionen durch Gruppen- und Einzelreaktionen sowie mittels physikalischer Methoden (Mikroskopie, Dünnschichtchromatographie, Spektroskopie).
+
+Quantitative Analyse:
+
+Gravimetrie. Volumetrie (Säure/Base-, Redox-, Fällungs- und komplexometrische Titrationen; instrumentelle Indikationsmethoden).
+
+- 2. Semester (16 Wochenstunden):
+
+Chromatographische Trennverfahren:
+
+Dünnschicht- und Säulenchromatographie; Gaschromatographie;
+
+Hochdruckflüssigchromatographie. Elektrophorese.
+
+Instrumentuelle Analyse:
+
+Elektrogravimetrie. Wassergehaltsbestimmung. Potentiometrie.
+
+Konduktometrie. Polarographie. Spektrometrie.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand der Schüler sowie von den in der beruflichen Praxis gebräuchlichen Analysenverfahren.
+
+Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit dem Lehrer des Pflichtgegenstandes „Analytische Chemie''.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+
+- 14. ORGANISCH - CHEMISCHES LABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
 Der Schüler soll organische Synthesen durchführen können und die Methoden zur Charakterisierung der Präparate kennen. Er soll die apparativen Hilfsmittel zweckmäßig einsetzen können und die Sicherheitsmaßnahmen zur Verhinderung von Laboratoriumsunfällen beherrschen.
 
-Der Schüler soll mit den Vorkehrungen zur Entsorgung und Aufarbeitung von Rückständen vertraut sein.
+Der Schüler soll mit den Vorkehrungen zur Entsorgung und Aufarbeitung von Rückständen und Lösungsmitteln vertraut sein.
 
 Lehrstoff:
 
@@ -556,375 +742,275 @@ Kristallisieren, Destillieren, Extrahieren, Sublimieren.
 
 Herstellung organischer Präparate:
 
-Substitutionsreaktionen. Additionsreaktionen.
-
-Eliminierungsreaktionen. Redoxreaktionen.
+Synthesen und Reinheitskontrolle. Bestimmung physikalischer Stoffdaten.
 
 - 4. Semester (5 Wochenstunden):
 
 Herstellung organischer Präparate:
 
-Cyclisierungen. Umlagerungen. Isolierung von Naturstoffen.
+Komplexe Synthesen. Isolierung aus Naturstoffen.
 
-Reinheits- und Identitätsuntersuchungen:
-
-Spektroskopische Methoden.
+Identitätsuntersuchungen (Identifizierung und Strukturanalyse mittels molekülspektroskopischer Methoden).
 
 Organische Analyse:
 
-Substanzklassentrennung. Bestimmung funktioneller Gruppen.
-
-Derivatisierung.
+Substanzklassentrennungen (physikalische und chromatographische Methoden). Bestimmung funktioneller Gruppen; Derivatisierung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Verwendbarkeit der experimentellen Methoden und Arbeitstechniken im organisch-chemischen Laboratorium. Zweckmäßigerweise werden daher Ausbeute, Reinheit der Präparate, sorgfältige Literaturarbeit, Arbeitsplanung und Protokollierung der Beobachtungen und Ergebnisse zu beachten sein.
+Hauptkriterien für die Lehrstoffauswahl sind die Verwendbarkeit der experimentellen Methoden und der Arbeitstechniken im organisch-chemischen Laboratorium. Zweckmäßigerweise werden daher Ausbeute, Reinheit der Präparate, sorgfältige Literaturarbeit, Arbeitsplanung und Protokollierung der Beobachtungen und Ergebnisse zu beachten sein.
 
-Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen.
+Den Anforderungen der Praxis entsprechend, kommt dem Einsatz molekülspektroskopischer Methoden zur Charakterisierung und Identifizierung der im Rahmen des Syntheseverfahrens gewonnenen Zwischen- und Endprodukte besondere Bedeutung zu.
 
-- 12. PHYSIKALISCHE CHEMIE
+Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Allgemeine und physikalische Chemie'', „Analytische Chemie'' und „Organische Chemie und Technologie''.
 
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Wechselwirkungen zwischen stofflichen und energetischen Veränderungen verstehen. Er soll stoffliche Eigenschaften und Vorgänge mit Hilfe mathematischer Formulierungen beschreiben und erklären können. Er soll der Entwicklung des Fachgebietes folgen können.
-
-Lehrstoff:
-
-- 1. Semester (2 Wochenstunden):
-
-Zustandsformen der Materie:
-
-Zustandsgleichungen der idealen und realen Gase. Kinetische Theorie des idealen Gases. Zustandsgrößen flüssiger und fester Stoffe.
-
-- 2. Semester (2 Wochenstunden):
-
-Phasengleichgewichte:
-
-Phasenumwandlungen von Reinstoffen. Phasengleichgewichte homogener
-
-und heterogener Mehrstoffsysteme.
-
-Elektrochemie:
-
-Polarisationserscheinungen an Grenzflächen. Leitfähigkeit (Temperatur- und Konzentrationsabhängigkeit). Elektrodentypen.
-
-- 3. Semester (2 Wochenstunden):
-
-Chemische Thermodynamik:
-
-Molwärme, innere Energie und Enthalpie. Kalorimetrie und Thermoanalyse. Entropie, freie Energie und Enthalpie. Anwendung thermodynamischer Gesetze zur Berechnung chemischer Gleichgewichte.
-
-- 4. Semester (2 Wochenstunden):
-
-Reaktionskinetik:
-
-Geschwindigkeit, Ordnung und Mechanismus chemischer Reaktionen. Kinetische Meßmethoden. Folge- und Simultanreaktion. Temperaturabhängigkeit der Reaktionsgeschwindigkeit. Homogene und heterogene Katalyse.
-
-Strukturaufklärung:
-
-Wechselwirkung von Materie und elektromagnetischer Strahlung.
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind zunächst die Anschaulichkeit sowie in zunehmendem Maße der Beitrag zur Schulung des analytischen und kreativen Denkens, wobei zwecks Anwendbarkeit in der Laboratoriumspraxis der Begründungszusammenhang zwischen der chemischen Problemstellung und der physikalischen Lösung im Vordergrund steht.
-
-Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
-
-- 13. ANORGANISCH-CHEMISCHE TECHNOLOGIE
+- 15. CHEMISCH - TECHNOLOGISCHES LABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Gewinnung, die Herstellung, die Eigenschaften und die Verarbeitung anorganischer Rohstoffe, Zwischen- und Endprodukte sowie deren Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Fachgebietes bedeutsam sind.
+Der Schüler soll einfache technisch-analytische und chemisch-technologische Aufgaben aus der beruflichen Praxis der anorganische und organische Technologie sowie Biotechnologie mit den zweckmäßigsten Methoden lösen, die Untersuchungsergebnisse protokollieren und über die Arbeiten und ihre Ergebnisse Bericht erstatten können. Er soll bei der Methodenauswahl und bei der Entwicklung von Verfahren zur Problemlösung mitwirken können.
+
+Der Schüler soll die in den Laboratorien verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen und der Umweltaspekte handhaben können. Er soll in selbstorganisierter Teamarbeit übergreifende Projekte der Analytik, der Synthese, der chemischen Technologie sowie der Verfahrenstechnik bearbeiten können.
 
 Lehrstoff:
 
-- 3. Semester (4 Wochenstunden):
-
-Wasser:
-
-Trink-, Nutz- und Abwasser; Beurteilungskriterien, Anforderungen,
-
-Aufbereitung. Umwelttechnische Maßnahmen.
-
-Natriumchlorid:
-
-Gewinnung, Verwendung, Bedeutung des Salzmonopoles.
-
-Natriumcarbonat:
-
-Herstellung (Solvay-Verfahren), Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-Chlor und seine Verbindungen:
-
-Herstellung, Eigenschaften und Verwendung von Chlor, Chloralkalielektrolyse, Chlorwasserstoff, Salzsäure und technisch eingesetzte Chlorsauerstoffverbindungen. Umwelttechnische Maßnahmen.
-
-Stickstoff und seine Verbindungen:
-
-Herstellung, Eigenschaften und Verwendung von Ammoniak (Haber-Bosch-Verfahren), Salpetersäure (Ostwald-Verfahren) und Stickstoffdüngemitteln. Umwelttechnische Maßnahmen.
-
-Phosphor und seine Verbindungen:
-
-Rohstoffe, Verarbeitung, Herstellung von Phosphor, Phosphorsäure und ihrer technisch bedeutenden Salze, Herstellung und Bedeutung von Düngemittelphosphaten. Umwelttechnische Maßnahmen.
-
-Schwefel und seine Verbindungen:
-
-Rohstoffe, Verarbeitung, Gewinnung und Herstellung von Schwefel,
-
-Schwefeloxiden; Schwefelsäure (Kontaktverfahren), Eigenschaften,
-
-Verwendung. Umwelttechnische Maßnahmen.
-
-Mörtelbindestoffe:
-
-Rohstoffe, Herstellung von Gips, Magnesiabinder; Baukalke und Zemente (Eigenschaften und Verwendung). Umwelttechnische Maßnahmen.
-
-- 4. Semester (4 Wochenstunden):
-
-Keramik:
-
-Rohstoffe, Verarbeitung, fein- und grobkeramische Erzeugnisse, feuerfeste Materialien. Umwelttechnische Maßnahmen.
-
-Glas:
-
-Rohstoffe, Herstellungsverfahren, Glasarten.
-
-Metalle:
-
-Definition, Eigenschaften, technische Gewinnungsverfahren.
-
-Eisen und Stahl:
-
-Rohstoffe, Herstellung, Verarbeitung, Eigenschaften und Verwendung. Eisenlegierungen (Ferrolegierungen und Edelstähle). Umwelttechnische Maßnahmen.
-
-Refraktäre Metalle:
-
-Rohstoffe, Herstellung, Eigenschaften, Verwendung. Umwelttechnische
-
-Maßnahmen.
-
-Kupfer und seine Legierungen:
-
-Rohstoffe, Flotation, Herstellung, Eigenschaften,
-
-Verwendung. Umwelttechnische Maßnahmen.
-
-Aluminium und seine Legierungen:
-
-Rohstoffe, Herstellung, Eigenschaften, Verwendung. Umwelttechnische
-
-Maßnahmen.
-
-Energiegewinnung auf Fusions- und Fissionsbasis:
-
-Kernbrennstofftechnologie, Einsatz im Reaktor. Sicherheits- und Umwelttechnik.
-
-Korrosion und Korrosionsschutz:
-
-Definition, Korrosionsarten und -mechanismen, wirtschaftliche
-
-Bedeutung, Korrosionsschutzmaßnahmen.
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind die österreichischen Rohstoffvorkommen und die Verarbeitung in der anorganisch-chemischen Industrie Österreichs.
-
-- 14. ORGANISCH-CHEMISCHE TECHNOLOGIE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Gewinnung, die Eigenschaften und die Verarbeitung organischer Rohstoffe sowie die Eigenschaften und die Verwendung von Verarbeitungsprodukten und ihre Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Fachgebietes bedeutsam sind.
-
-Lehrstoff:
-
-- 3. Semester (5 Wochenstunden):
-
-Rübenzucker und Stärken:
-
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-Erdöl und Erdgas:
-
-Vorkommen, Exploration, Förderung, Aufbereitung, Transport,
-
-Eigenschaften. Umwelttechnische Maßnahmen.
-
-Holz- und Zellstoffverarbeitungsprodukte:
-
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-Braun- und Steinkohle:
-
-Vorkommen, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-- 4. Semester (5 Wochenstunden):
-
-Pflanzliche und tierische Öle, Fette und Wachse:
-
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-Erdöl-Verarbeitungsprodukte:
-
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-Kunststoffe:
-
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-Wasch- und Reinigungsmittel:
-
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
-
-Umwelttechnische Maßnahmen.
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind die österreichischen Rohstoffvorkommen und die Möglichkeiten der Verarbeitung von Rohstoffen in der organisch-chemischen Industrie Österreichs.
-
-- 15. CHEMISCH-TECHNOLOGISCHES LABORATORIUM
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll einfache technisch-analytische und chemischtechnologische Aufgaben aus der Praxis des Fachgebietes lösen und über die Arbeiten und deren Ergebnisse Bericht erstatten können.
-
-Lehrstoff:
-
-- 3. Semester (10 Wochenstunden):
+- 3. Semester (12 Wochenstunden):
 
 Anorganisch-technisch-analytische Aufgaben:
 
-Prüfung (Richtigkeit, Reproduzierbarkeit). Modifizierung und Entwicklung von Analysenmethoden anorganischer Stoffe.
+Prüfung (Richtigkeit, Präzision), Modifizierung und Entwicklung von Analysenmethoden anorganischer Stoffe. Identifizierung und Charakterisierung anorganischer Rohstoffe, Zwischen- und Fertigprodukte. Anwendungstechnologien.
 
 Organisch-technisch-analytische Aufgaben:
 
-Prüfung (Richtigkeit, Reproduzierbarkeit). Modifizierung und Entwicklung von Analysenmethoden organischer Stoffe.
+Prüfung (Richtigkeit, Präzision), Modifizierung und Entwicklung von Analysenmethoden organischer Stoffe. Identifizierung und Charakterisierung organischer Rohstoffe, Zwischen- und Fertigprodukte. Anwendungstechnologien.
 
-- 4. Semester (10 Wochenstunden):
+Lebensmitteltechnologische und biotechnologische Aufgaben:
 
-Anorganisch-technologische Aufgaben:
+Methoden der Lebensmittelchemie und -technologie. Methoden der Biochemie und der biochemischen Technologie.
 
-Identifizierung und Charakterisierung anorganischer Rohstoffe, Zwischen- und Fertigprodukte. Anwendungstechnologie.
+- 4. Semester (12 Wochenstunden):
 
-Organisch-technologische Aufgaben:
+Projektarbeiten:
 
-Identifizierung und Charakterisierung organischer Rohstoffe, Zwischen- und Fertigprodukte. Anwendungstechnologie.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Daher kommt der Arbeits- und Versuchsplanung besondere Bedeutung zu.
-
-Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
-
-Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Anorganischchemische Technologie'', „Organisch-chemische Technologie'' und „Analytische Chemie'' erforderlich.
-
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
-
-- 16. CHEMISCHE VERFAHRENSTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll den Aufbau und die Wirkungsweise der in der Praxis des Fachgebietes verwendeten Maschinen, Apparate und verfahrenstechnischen Operationen einschließlich der Sicherheitsmaßnahmen und des Umweltschutzes kennen. Er soll Materialdurchsatz und Energiebedarf berechnen können.
-
-Lehrstoff:
-
-- 1. Semester (3 Wochenstunden):
-
-Maschinentechnik:
-
-Technisches Zeichnen. Werkstoffe, Festigkeitslehre.
-
-Maschinenelemente.
-
-Mechanische Verfahrenstechnik:
-
-Trennverfahren (Abscheidung von Partikeln aus Gasen, Abscheidung von Feststoffen aus Flüssigkeiten, Klassieren in Gasen).
-
-- 2. Semester (3 Wochenstunden):
-
-Mechanische Verfahrenstechnik:
-
-Zerkleinerung (Stoffeigenschaften und Maschinen). Agglomeration (Agglomerate und Verfahren). Mischen von Flüssigkeiten und Feststoffen. Lagern von Schüttgütern (Fließverhalten, Bunkern). Hydraulischer und pneumatischer Transport.
-
-- 3. Semester (3 Wochenstunden):
-
-Energietechnik:
-
-Technischer Wärmetransport, Heizen und Kühlen, Wärmeaustauscher.
-
-Thermische Trennverfahren für fluide Phasen:
-
-Destillieren, Thermo- und Kryokonzentrieren, Absorption,
-
-Flüssigkeitsextraktion.
-
-Thermische Trennverfahren mit festen Phasen:
-
-Kristallisation, Trocknung, Feststoffextraktion.
-
-Thermische Trennverfahren an Grenzflächen:
-
-Sorption, Ionenaustausch, Membranverfahren.
-
-- 4. Semester (3 Wochenstunden):
-
-Reaktortechnik:
-
-Reaktorgrundformen, Reaktormodelle, Verweilzeitverhalten, Reaktoren
-
-für disperse Systeme, Betriebsbedingungen.
-
-Meß- und Regelungstechnik:
-
-Meßtechnik (Aufnehmer, Meßumformer und -umsetzer, Ausgeber). Regelungstechnik (Regeleinrichtungen, Regelkreise, Regler).
-
-Planung von Anlagen:
-
-Vorstudien, Projektorganisation, Vorplanung, Detailplanung und Abwicklung, Bauausführung, Montage, Inbetriebnahme.
+Projektstudien zum Lehrstoff der Pflichtgegenstände „Analytische Chemie'', „Anorganische Chemie und Technologie'', „Organische Chemie und Technologie'', „Biochemie'', „Mikrobiologie und Biotechnologie'' und „Verfahrenstechnik und Umwelttechnik''.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der chemisch-technischen Praxis, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der Praxis der Fachgebiete, die Häufigkeit der Anwendung in chemischen Laboratorien, die Vielseitigkeit der Methoden und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen und technologischen Untersuchungsmethoden. Daher kommt der Arbeits- und Versuchsplanung besondere Bedeutung zu.
 
-Dem Umweltschutz und den Sicherheitsmaßnahmen im chemischen Betrieb kommen besondere Bedeutung zu.
+Für die Auswahl der Projektthemen sind die wesentlichen Kriterien die Aktualität, die Vielseitigkeit der Projektumgebung (Industrie, gewerbliche Betriebe, Hochschulinstitute, Forschungsstätten) und der fachübergreifende Aspekt der Problemstellung.
 
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
+Zur rechtzeitigen Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'', „Anorganische Chemie und Technologie'', „Organische Chemie und Technologie'', „Biochemie'', „Mikrobiologie und Biotechnologie'' und „Verfahrenstechnik und Umwelttechnik''.
 
-- 17. PFLICHTPRAKTIKUM
+Die Selbständigkeit der Schüler wird erhöht, wenn nicht alle Informationen zur Problemlösung vorgegeben werden, sondern die Schüler zur Informationsbeschaffung und -auswertung angehalten und angeleitet werden. Die Bearbeitung des Projektes erfolgt in organisierter, von Lehrern betreuter Teamarbeit der Schüler.
 
-Bildungs- und Lehraufgabe:
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes, bei den Projektarbeiten die Erstellung eines umfassenden Projektberichtes verlangt, in dem Ergebnisse aller Teilschritte (Problemanalyse, Meß- und Analysenmethoden, Meßergebnisse, Schlußfolgerungen, Lösungsvorschläge, Bewertungen, Zeit- und Ablaufpläne zur Projektrealisierung, Literaturverzeichnis) zusammengefaßt sind. Einer dem Problem angemessenen Literaturstudie kommt besondere Bedeutung zu.
 
-Der Schüler soll die im Unterricht der fachtheoretischen und praktischen Unterrichtsgegenstände erworbenen Kenntnisse, Fertigkeiten und Einstellungen auf die Berufspraxis seines Fachgebietes anwenden können.
+Wegen der Bedeutung internationaler Kontakte für Projektstudien empfiehlt sich in Teilbereichen die Verwendung der Unterrichtssprache Englisch.
 
-Organisationsform und Inhalt:
+16. PFLICHTPRAKTKUM
 
-Das Gesamtausmaß der Dauer des Pflichtpraktikums hat mindestens acht Wochen zu betragen. Das Pflichtpraktikum ist in zwei Abschnitte von je vier Wochen Dauer zu teilen.
-
-Der erste Abschnitt soll vorwiegend handwerklichen Verrichtungen gewidmet sein, während der zweite Abschnitt vorwiegend technische oder betriebsorganisatorische Tätigkeiten umfassen soll, wobei eine nicht facheinschlägige Tätigkeit auf das Pflichtpraktikum nicht anrechenbar ist.
-
-Nach jedem Praktikum ist von jedem Schüler ein selbstverfaßter Pflichtpraktikumsbericht mit Angaben über die ausgeübten Tätigkeiten und die gemachten Erfahrungen der Schule vorzulegen.
-
-Didaktische Grundsätze:
-
-Der erste enge Kontakt mit dem Berufsleben bedarf sorgfältiger Vor- und Nachbereitung durch die Schule. Besonders wichtig ist die Auswertung des zu verfassenden Pflichtpraktikumsberichtes in den fachtheoretischen und praktischen Unterrichtsgegenständen.
+Siehe Anlage 3.
 
 B. FREIGEGENSTÄNDE
 
-AKTUELLE FACHGEBIETE
+TECHNISCHES ENGLISCH
 
-Siehe Anlage 3.
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll einfache Geschäftsfälle unter Berücksichtigung der in der Berufspraxis üblichen Kommunikationsformen mündlich und schriftlich abwickeln können. Er soll an branchenüblichen Gruppenaktivitäten in englischer Sprache teilnehmen können.
+
+Der Schüler soll Berufe des Fachgebietes im englischsprachigen Ausland ausüben können. Er soll zu internationaler Verständigung und Zusammenarbeit bereit sein.
+
+Lehrstoff:
+
+- 2. Semester (2 Wochenstunden):
+
+Chemie und Technik:
+
+Elementare chemische und technische Sacherverhalte.
+
+Wirtschaft:
+
+Elementare wirtschaftliche Sachverhalte.
+
+- 3. Semester (2 Wochenstunden):
+
+Chemie und Technik:
+
+Produkte, Prozesse und Richtlinien des Fachgebietes; individuelle
+
+Problemlösungen.
+
+Wirtschaft:
+
+Betriebswirtschaftlich und betriebstechnisch relevante Themen.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der beruflichen Praxis sowie die Vielseitigkeit der Themen, Textsorten und Kommunikationsformen. Hierbei empfiehlt sich die Zusammenarbeit mit Lehrern anderer Unterrichtsgegenstände.
+
+Häufiges Üben der Fertigkeiten, sowohl einzeln als auch integriert, in verschiedenen Übungsformen fördert die situationsgerechte Kommunikation. Der Wechsel zwischen Einzel-, Partner- und Gruppenarbeit entspricht einerseits den Erfordernissen der Praxis, andererseits der abwechslungsreichen Gestaltung des Unterrichts. Bei der Simulation authentischer Situationen kommt modernen Simulationsformen der Berufspraxis, z.B. Stellenbewerbung, Einstellungsgespräch, Verkaufsgespräch, Verhandlungsgespräch, Telefonat, Präsentation, besondere Bedeutung zu.
+
+In jedem Semester eine oder zwei Schularbeiten.
+
+ZWEITE LEBENDE FREMDSPRACHE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll einfache gehörte und gelesene Informationen aus dem privaten und beruflichen Bereich in der Zielsprache verstehen können. Er soll die Zielsprache in Alltagssituationen aktiv in Wort und Schrift anwenden können.
+
+Der Schüler soll politische, wirtschaftliche, ökologische, soziale und kulturelle Gegebenheiten jener Länder kennen, in denen die Zielsprache gesprochen wird, soweit sie für die Kommunikation im Alltags- und Berufsleben relevant sind. Er soll gängige Fragen über österreichische Verhältnisse in der Zielsprache beantworten und Vergleiche mit dem Kulturkreis der Zielsprache anstellen können; er soll die Besonderheiten des Lebens und der Kultur des Sprachraumes der Zielsprache beachten.
+
+Lehrstoff:
+
+- 1. Semester (3 Wochenstunden)
+
+Kommunikationsthemen:
+
+Einfache Situationen aus dem Alltag.
+
+Sprachstrukturen:
+
+Die für die kommunikative Kompetenz notwendigen Strukturen.
+
+- 2. Semester (3 Wochenstunden)
+
+Kommunikationsthemen:
+
+Sachverhalte aus dem Leben in der Gemeinschaft sowie aus dem
+
+beruflichen Umfeld. Aktuelle Themen.
+
+Sprachstrukturen:
+
+Die für die Kommunikationsthemen erforderlichen Strukturen.
+
+- 3. Semester (3 Wochenstunden)
+
+Kommunikationsthemen:
+
+Österreichspezifische politische, wirtschaftliche, ökologische, soziale und kulturelle Themen. Arbeitswelt. Aktuelle Themen.
+
+Sprachstrukturen:
+
+Die für die Kommunikationsthemen erforderlichen Strukturen.
+
+- 4. Semester (3 Wochenstunden)
+
+Kommunikationsthemen:
+
+Fachspezifische und aktuelle Themen.
+
+Sprachstrukturen:
+
+Die für die Kommunikationsthemen erforderlichen Strukturen.
+
+Fachsprache (Wort- und Phrasenschatz).
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zur Kommunikationsfähigkeit, zunächst im Hören und Sprechen, in zweiter Linie im Lesen und Schreiben, die Anwendbarkeit in der beruflichen Praxis sowie der Beitrag zur Erziehung zu Toleranz und Zusammenarbeit.
+
+Die Bildungs- und Lehraufgabe verlangt die Beherrschung zahlreicher Fertigkeiten, die sowohl einzeln als auch in ihrem Zusammenwirken durch intensives Üben erlernbar sind. Daher kommt dem Gebrauch der Fremdsprache schon ab dem Anfangsunterricht große Bedeutung zu.
+
+Der Wechsel zwischen Einzel-, Partner- und Gruppenarbeit dient der abwechslungsreichen Gestaltung des Unterrichts und fördert Hörverständnis und Sprechfertigkeit des Schülers. Besondere Bedeutung kommt dabei dem Rollenspiel bei der Simulation authentischer Situationen zu.
+
+Der Unterrichtsertrag wird durch Veranschaulichung der Lehrinhalte und Motivierung des Schülers gesteigert. Die Zusammenarbeit mit den Lehrern anderer Unterrichtsgegenstände empfiehlt sich vor allem bei der Behandlung berufsbezogener Inhalte.
+
+In jedem Semester eine Schularbeit.
+
+LABOR FÜR BETRIEBSWIRTSCHAFT
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der Praxis der Betriebsorganisation häufig anfallenden inner- und außerbetrieblichen Aufgaben lösen und die durch Vorschriften sowie durch die betriebswirtschaftliche Lehre geforderten Prämissen anwenden und verarbeiten können. Der Schüler soll Geschäftsfälle des Innen- und Außenhandels unter Beachtung der Gesetze und unter Verwendung moderner Bürotechnik rationell abwickeln können. Er soll sich Einzelbereiche des betriebswirtschaftlichen Instrumentariums aneignen und deren Zusammenwirken verstehen und dieses Verständnis in unternehmerischen Entscheidungen umsetzen können.
+
+Lehrstoff:
+
+- 3. Semester (3 Wochenstunden):
+
+Organisation:
+
+Innerbetriebliche Ablage und Evidenzhaltung; Bestellung; Auftrag; Faktura, Beleg, Ablagetätigkeit, Mahnwesen, Versand, Materialverwaltung; einfache Fälle des Schriftverkehrs.
+
+Rechnungswesen:
+
+Einfache Fälle des Personalwesens, der Buchhaltung, des Zahlungs- und Schriftverkehrs; Personalverrechnung. Finanzierung und Planung von Einzelprojekten; Kalkulation; Kostenrechnung.
+
+Buchführungsarbeiten, Sonderzahlungen der Lohn- und Gehaltsverrechnung; Jahresausgleich.
+
+Projekte:
+
+Einfache Aufgaben aus der Praxis des Sachbearbeiters.
+
+- 4. Semester (3 Wochenstunden):
+
+Recht:
+
+Einfache Fälle des Arbeitsrechts, Arbeiterschutz, Gewerkschaften;
+
+Steuerrecht; Versicherungswesen.
+
+Führung:
+
+Innerbetriebliche Hierarchien. Führungstechniken; Personalplanung;
+
+Stellenausschreibung. Entscheidungstechniken, Managementtechniken, Führungsstile, Personalmanagement, Personalbeurteilung.
+
+Organisation:
+
+Export, Import, Spedition. Operative Budgets.
+
+Rechnungswesen:
+
+Bilanz und Bilanzanalyse, Kennzahlen, Erfolgsrechnung.
+
+Projekte:
+
+Aufgaben der unteren Führungsebene; Aufgaben der leitenden Führungsebene und Geschäftsführung.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendung in der betrieblichen Praxis. Dies wird durch die Organisation einer Übungsfirma erreicht, die mit bereits bestehenden Firmen dieser Art im In- und Ausland in (fiktiven) Geschäftsverkehr tritt.
+
+Die innerbetriebliche Struktur ist so gestaltet, daß der Schüler die Laufbahn vom Sachbearbeiter bis zum leitenden Angestellten durchläuft. Das Vorhandensein mehrerer Abteilungen im organisatorischen Aufbau der Übungsfirma ermöglicht eine Jobrotation.
+
+Die Auswirkungen der getroffenen Entscheidungen können jederzeit in Zwischenanalysen erfaßt werden und geben dem Schüler Einblick in den betrieblichen Erfolg und Mißerfolg.
+
+Die Praxisnähe wird durch die Anwendung der theoretischen Grundlagen mit Hilfe der in der heutigen Bürotechnik verwendeten elektronischen Mittel gefördert.
+
+ANGEWANDTE INFORMATIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll zur Lösung von Aufgaben des Fachgebietes notwendige Programme erstellen bzw. anwenden können. Er soll einfache Organisationsprobleme analysieren und lösen sowie Ergebnisse präsentieren können.
+
+Lehrstoff:
+
+- 3. Semester (2 Wochenstunden)
+
+Standardsoftware:
+
+Datenbanken und Datenanalysesysteme des Fachgebietes.
+
+Telekommunikation:
+
+Datenfernübertragung, Kommunikations- und Datennetze.
+
+- 4. Semester (2 Wochenstunden)
+
+Informationsbeschaffung:
+
+Abfragesprachen. Benützung von öffentlichen Datenbanken und Kommunikationsdiensten.
+
+Auswirkungen der Informationstechnik:
+
+Datensicherheit. Datenschutz, Schutz geistigen Eigentums.
+
+Didaktische Grundsätze:
+
+Wie im Pflichtgegenstand „Praktische Informatik''.
 
 C. FÖRDERUNTERRICHT
 
@@ -932,12 +1018,16 @@ Siehe Anlage 3.
 
 ---------------------------------------------------------------------
 
-*1) Einschließlich „Umwelttechnik''.
+*1) Mit Übungen im Laboratorium.
 
-*2) In Zeugnissen und anderen Amtsschriften ist in Klammern die
+*2) Einschließlich Meß-, Steuerungs- und Regelungstechnik.
 
-genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*3) Einschließlich Projektstudien.
 
-*3) Bei Bedarf in jedem Semester 1 Kurs zu jeweils höchstens
+*4) Siehe Anlage 3, Abschnitt Ia.
 
-8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+*5) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+
+*6) Bei Bedarf ein Kurs zu höchstens 8 Unterrichtseinheiten je Semester, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+
+*7) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.

@@ -1,8 +1,6 @@
-Anlage 1.6.3
+Anlage 1.6.2
 
-------------
-
-LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR REPRODUKTIONS- UND DRUCKTECHNIK
+LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR KUNSTSTOFFTECHNIK
 
 I. STUNDENTAFEL
 
@@ -10,147 +8,141 @@ I. STUNDENTAFEL
 
 Unterrichtsgegenstände)
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstundenzahl Lehrver-
 
-Pflichtgegenstände Summe pflich-
+A. Pflichtgegenstände pflich-
 
-Jahrgang tungs-
+Jahrgang Summe tungs-
 
-I. II. III. IV. V. gruppe
+I II III IV V gruppe
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
-1. Religion ................... 2 2 2 2 2 10 (III)
+1. Religion .................... 2 2 2 2 2 10 (III)
 
-2. Deutsch .................... 3 2 2 2 2 11 (I)
+2. Deutsch ..................... 3 2 2 2 2 11 (I)
 
-3. Lebende Fremdsprache
+3. Englisch .................... 2 2 2 2 2 10 (I)
 
-(Englisch) ................. 2 2 2 2 2 10 (I)
+4. Geschichte .................. - - - 2 2 4 (III)
 
-4. Geschichte und Sozialkunde . - - 2 2 - 4 (III)
+5. Geographie .................. 2 2 - - - 4 (III)
 
-5. Geographie und
+6. Rechtskunde und Politische
 
-Wirtschaftskunde ........... 2 2 - - - 4 (III)
+Bildung ..................... - - - - 2 2 III
 
-6. Rechtskunde und
-
-Staatsbürgerkunde *1) ...... - - - 2 2 4 III
-
-7. Leibesübungen .............. 2 2 2 1 1 8 (IVa)
+7. Leibesübungen ............... 2 2 2 1 1 8 (IVa)
 
 8. Mathematik und angewandte
 
-Mathematik ................. 4 4 2 2 - 12 (I)
+Mathematik *1) .............. 4 3 3 2/3 - 12/13 (I)
 
-9. Physik und angewandte Physik 2 2 2 - - 6 (II)
+9. Darstellende Geometrie *1) .. 2/3 0/2 - - - 2-5 (I)
 
-10. Chemie, angewandte Chemie
+10. Physik und angewandte Physik 2 2 - - - 4 (II)
 
-und Umwelttechnik .......... - 2 2 - - 4 II
+11. Polymerphysik und
 
-11. Elektronische
+Kunststoffprüfung *1) ....... - - 2/3 2 2 6/7 I
+
+12. Technische Chemie und
+
+Polymerchemie *1) ........... 2 2 2/3 2 2 10/11 I
+
+13. Elektronische
 
 Datenverarbeitung und
 
-angewandte elektronische
+angewandte Elektronische
 
-Datenverarbeitung .......... - 2 - - - 2 I
+Datenverarbeitung ........... - 2 - - - 2 I
 
-12. Allgemeine
+14. Mechanik *1) *2) ............ 3 2 2 2 0/2 9-11 (I)
 
-Betriebswirtschaftslehre
+15. Fertigungstechnik und
 
-*2) ........................ - - 2 3 4 9 I
+Kunststoffverarbeitung *1) *3)2/3 2 3 2 2 11/12 I
 
-13. Betriebswirtschaftslehre
+16. Maschinen- und Werkzeugbau .. - 2 3 2 2 9 I
 
-der Reproduktions- und
+17. Verfahrens- und Umwelttechnik - - 2 2 2 6 I
 
-Drucktechnik *3) ........... - - - 3 5 8 I
+18. Elektrotechnik und Elektronik - 2 2 - - 4 I
 
-14. Grundlagen des
+19. Meß-, Steuerungs- und
 
-Maschinenbaues *4) ......... 2 2 - - - 4 I
+Regelungstechnik ............ - - - 2 2 4 I
 
-15. Bedruckstofftechnologie .... - - - 2 2 4 I
+20. Wirtschaftliche Bildung und
 
-16. Bildtechnologie ............ - - - - 4 4 I
+Betriebstechnik *1) ......... - - - 2 2 4 II
 
-17. Laboratorium für
+21. Konstruktionsübungen ........ 3 2 3 2 4 14 I
 
-Reproduktions- und
+22. Chemisch-physikalisches
 
-Drucktechnologie *5) ....... - - - 14 12 26 I
+Laboratorium ................ - 4 3 - - 7 I
 
-18. Meß- und Prüftechnik *5) ... - - 3 3 2 8 I
+23. Betriebslaboratorium ........ - - - 5 9 14 (I)
 
-19. Betriebstechnik ............ - 2 2 2 2 8 I
+24. Werkstättenlaboratorium ..... - - - 4 - 4 III
 
-20. Stilkunde und graphische
+25. Werkstätte .................. 9 5 5 - - 19 (Va)
 
-Künste ..................... - - 2 - - 2 II
+26. Schulautonomer
 
-21. Fachkunde und Werkstätte ... 21 16 15 - - 52 V
-
---------------------------------------------------------------------
-
-Gesamtwochenstundenzahl ... 40 40 40 40 40 200
-
-22. Pflichtpraktikum ........... mindestens je vier Wochen vor
-
-Eintritt in den III. und
-
-V. Jahrgang.
-
---------------------------------------------------------------------
-
-Wochenstunden Lehrver-
-
-Freigegenstände pflich-
-
-Jahrgang tungs-
-
-I. II. III. IV. V. gruppe
-
---------------------------------------------------------------------
-
-Stenotypie ..................... 2 2 - - - (V)
-
-Zweite lebende Fremdsprache
-
-(....) *6) ..................... - - 3 3 3 (I)
-
-Rechnerunterstütztes
-
-betriebliches Rechnungswesen ... - - - 2 2 I
-
-Aktuelle Fachgebiete (....) *7) - - 2 2 2 I bis VI
-
---------------------------------------------------------------------
-
-Unverbindliche Übungen
-
---------------------------------------------------------------------
-
-Leibesübungen ......... (bis zu) 2 2 2 2 2 (IVa)
+Pflichtgegenstandsbereich *4) (2) (2) (2) (2) (2) (10) I-VI
 
 ---------------------------------------------------------------------
 
-Förderunterricht
+Gesamtwochenstundenzahl ......... 40 40 40 40 40 200
+
+27. Pflichtpraktikum ............ mindestens zweimal vier Wochen vor
+
+Eintritt in den V. Jahrgang
 
 ---------------------------------------------------------------------
 
-Deutsch ........................ *8) (I)
+B. Freigegenstände *5)
 
-Lebende Fremdsprache (Englisch) *8) (I)
+---------------------------------------------------------------------
+
+Stenotypie ...................... 2 2 - - - (V)
+
+Zweite lebende Fremdsprache *6) . - - 3 3 3 (I)
+
+Qualitätssicherung .............. - - - 3 1 I
+
+Labor für Betriebswirtschaft .... - - - 3 3 II
+
+---------------------------------------------------------------------
+
+C. Unverbindliche Übungen *5)
+
+---------------------------------------------------------------------
+
+Leibesübungen ................... 1 1 1 1 1 (IVa)
+
+---------------------------------------------------------------------
+
+D. Förderunterricht *5)
+
+---------------------------------------------------------------------
+
+Deutsch ......................... *7) *7) *7) *7) *7) (I)
+
+Englisch ........................ *7) *7) *7) *7) *7) (I)
 
 Mathematik und angewandte
 
-Mathematik ..................... *8) (I)
+Mathematik ...................... *7) *7) *7) *7) (I)
+
+Fachtheoretische
+
+Pflichtgegenstände .............. *7) *7) *7) *7) *7) *8)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -164,11 +156,11 @@ IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN,
 
-GRUNDSÄTZE
+DIDAKTISCHE GRUNDSÄTZE
 
 A. PFLICHTGEGENSTÄNDE
 
@@ -176,75 +168,21 @@ A. PFLICHTGEGENSTÄNDE
 
 Siehe Anlage 1.
 
-- 3. LEBENDE FREMDSPRACHE
+3. ENGLISCH
 
-(Englisch)
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)'' in Anlage 1.
 
-Siehe Anlage 1.
+4. GESCHICHTE
 
-- 4. GESCHICHTE UND SOZIALKUNDE
+Siehe den Pflichtgegenstand „Geschichte und Sozialkunde'' in Anlage 1.
 
-III. Jahrgang (2 Wochenstunden):
+5. GEOGRAPHIE
 
-IV. Jahrgang (2 Wochenstunden):
+Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde'' in Anlage 1.
 
-Im übrigen siehe Anlage 1.
+- 6. RECHTSKUNDE UND POLITISCHE BILDUNG
 
-- 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
-
-Siehe Anlage 1.
-
-- 6. RECHTSKUNDE UND STAATSBÜRGERKUNDE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften und Vertragsarten kennen.
-
-Der Schüler soll die für das Verständnis des politischen und sozialen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen. Er soll die demokratischen Prinzipien bejahen.
-
-Lehrstoff:
-
-IV. Jahrgang (2 Wochenstunden):
-
-Unternehmerrecht:
-
-Privatrecht, Handelsrecht (Kaufmann, Firma, Handelsregister, Dienstleistungen, Handelsgeschäfte, Handelskauf). Gewerberecht (Antritt und Ausübung eines Gewerbes). Wertpapiere.
-
-Arbeitnehmerrecht:
-
-Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner, Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Aushangpflicht; Sozialversicherung).
-
-Vertragstechnik:
-
-Vertragsmuster (Dienstvertrag, Werkvertrag; Kaufvertrag, Liefer- und Zahlungsbedingungen; einfacher Gesellschaftsvertrag).
-
-V. Jahrgang (2 Wochenstunden):
-
-Medienrecht:
-
-Begriffe. Geltungsbereich. Schutz der journalistischen Berufsausübung. Persönlichkeitsschutz. Impressum; Offenlegung und Kennzeichnung, Bibliotheksstücke. Straf- und zivilrechtliche Bestimmungen.
-
-Schutz geistigen Eigentums:
-
-Urheberrecht (Begriffe, Geltungsbereich, Schutzbestimmungen;
-
-Übertragung der Verwertungsrechte, Werknutzungsrecht. Persönlichkeitsrecht; wettbewerbsrechtliche Bestimmungen;
-
-internationales Urheberrecht). Patentrecht, Musterschutz.
-
-Staatsbürgerkunde:
-
-Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Verfassungen bedeutender Staaten; internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Europäische Integration, zwischenstaatliche Organisationen.
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität.
-
-Dementsprechend kommt bei Divergenzen zwischen Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu. In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde'' zurückgegriffen werden können.
-
-Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
-
-Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
+Siehe den Pflichtgegenstand „Rechtskunde und Politische Bildung'' in Anlage 1.4.1.
 
 7. LEIBESÜBUNGEN
 
@@ -254,83 +192,143 @@ Siehe Anlage 1.
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die Methoden der Analysis, der Numerik und der Statistik auf Aufgaben anderer Unterrichtsgegenstände anwenden können.
+Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die Methoden der Geometrie, der Analysis, der Numerik und der angewandten Statistik auf Aufgaben anderer Unterrichtsgegenstände
+
+anwenden können. Im Zusammenhang mit dem Erwerb von mathematischem Wissen und Können sind allgemeine mathematische Fähigkeiten wie Argumentieren und exaktes Arbeiten, Darstellen und Interpretieren, Kombinieren von vertrauten Methoden auf neuartige Verfahren und kritisches Denken durch Einsichten in den Modellcharakter mathematischer Werkzeuge als Lernziele anzustreben.
 
 Lehrstoff:
 
 I. Jahrgang (4 Wochenstunden):
 
-Algebra:
+Numerik und Algebra:
 
-Zahlenbereiche, Gleichungen (Terme, lineare Gleichungen und Ungleichungen, Formelumwandlungen, rein quadratische Gleichungen). Funktionen (Darstellung von Funktionen, lineare Funktionen). Addition und Subtraktion von Vektoren, Multiplikation eines Vektors mit einem Skalar.
-
-Numerik:
-
-Numerisches Rechnen (Überschlagsrechnung, Gleitkommazahlen, Zahlen
-
-begrenzter Genauigkeit, Gebrauch der in der Praxis üblichen
-
-Rechengeräte, Gebrauch von Funktionstafeln).
+Zahlenbereiche, Gleichungen (lineare Gleichungen und Ungleichungen, Äquivalenzumformungen von Formeln, lineare Gleichungssysteme bis zu zwei Variablen), Funktionen (lineare Funktionen, quadratische Funktionen, Kreisfunktionen für einfache geometrische Anwendungen). Numerisches Rechnen (Überschlagsrechnungen, Gleitkommazahlen, Zahlen begrenzter Genauigkeit, Gebrauch der in der Praxis üblichen Rechengeräte).
 
 Geometrie:
 
-Planimetrie (Kongruenz, Ähnlichkeit), Trigonometrie des
+Planimetrie (Kongruenz, Ähnlichkeit; Dreieck, Viereck, Vieleck, Kreis; pythagoräische Lehrsatzgruppe); Trigonometrie des rechtwinkeligen Dreiecks; Berechnungen mit Hilfe des Sinus- und Cosinussatzes.
 
-rechtwinkeligen Dreiecks.
+II. Jahrgang (3 Wochenstunden):
 
-II. Jahrgang (4 Wochenstunden):
+Numerik und Algebra:
 
-Algebra:
-
-Potenzen mit reellen Exponenten, Rechenoperationen mit Logarithmen, quadratische Gleichungen, Exponentialgleichungen, logarithmische Gleichungen, lineare Gleichungssysteme bis zu drei Variablen, Potenz- und Wurzelfunktionen, Kreis- und Arcusfunktionen, Exponentialfunktionen, logarithmische Funktionen, allgemeine Kreisfunktionen, Darstellung komplexer Zahlen und von Funktionen. Vektorrechnung (Skalarprodukt).
-
-Statistik:
-
-Häufigkeitsverteilungen, Stichprobenkenngrößen, Fehlerrechnung.
-
-Korrelationsrechnung und Regressionsrechnung.
+Funktionen (Darstellung, Umkehrfunktion), Potenzen und Wurzeln, Potenz- und Wurzelfunktionen, transzendente Funktionen (Exponentialfunktionen, logarithmische Funktionen, allgemeine Kreisfunktionen), Rechenoperationen mit Logarithmen, logarithmische Darstellungen, logarithmische- und Exponentialgleichungen. Komplexe Zahlen (Begriff, Grundrechenoperationen, Gaußsche Zahlenebene, Eulerformel).
 
 Geometrie:
 
-Berechnung des Dreiecks mit Hilfe des Sinus- und des Cosinussatzes.
+Stereometrie (Oberflächen- und Volumsberechnungen ebenflächig und krummflächig begrenzter Körper); Arcusfunktionen, allgemeine harmonische Funktionen (Schwingungen, Überlagerung von Schwingungen); Anwendungen in der Praxis. Vektorrechnung (Addition und Subtraktion von Vektoren, Koordinatendarstellung von Vektoren, Multiplikation eines Vektors mit einem Skalar, Skalar- und Vektorprodukt von Vektoren, Geraden- und Ebenendarstellung, Kegelschnitte).
 
-Kegelschnitte.
-
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang (3 Wochenstunden):
 
 Analysis:
 
-Zahlenfolgen und Reihen, Grenzwert, Stetigkeit; Differenzquotient, Ableitung reeller Funktionen, Differentiationsregeln, Differential, Funktionsdiskussion; bestimmtes Integral.
+Grenzwerte von Funktionen, Stetigkeit; Differentialrechnung (Differenzenquotient, Differentialquotient, Ableitung reeller Funktionen, Differentiationsregeln, Mittelwertsätze); Anwendung der Differentialrechnung (Kurvendiskussionen, Extremwertberechnungen), Potenzreihen, Taylorreihen, Integralrechnung (unbestimmtes Integral, bestimmtes Integral, numerische Integration, Integrationsmethoden; technische Anwendungen).
 
-Statistik:
+Geometrie:
 
-Wahrscheinlichkeitsrechnung, Korrelationsrechnung und Regressionsrechnung.
+Hyperbelfunktionen, Parameter- und Polarkoordinatendarstellung.
 
-IV. Jahrgang (2 Wochenstunden):
-
-Algebra und Numerik:
-
-Vektoralgebra, Matrizenrechnung.
+IV. Jahrgang (2 oder 3 Wochenstunden):
 
 Analysis:
 
-Funktionen mit zwei unabhängigen Variablen, gewöhnliche lineare Differentialgleichungen mit konstantem Koeffizienten.
+Gewöhnliche lineare Differentialgleichungen mit konstanten Koeffizienten, Lösungen für einfache Störfunktionen; Matrizenrechnung, Differenzenmethoden.
 
-Statistik:
+Statistik und Wahrscheinlichkeitsrechnung:
 
-Testverfahren, Varianzanalyse, Korrelationskoeffizient.
+Beschreibende Statistik (Häufigkeitsverteilungen, Zentral- und Streuungsmaße, Zusammenhänge zwischen Merkmalen, Anwendungen in Wirtschaft und Technik), kombinatorische Hilfsmittel; Wahrscheinlichkeitsrechnung (Rechnen mit Wahrscheinlichkeiten, Wahrscheinlichkeitsverteilungen); statistische Grundlagen der Qualitätssicherung (Normalverteilung, Prüfverteilungen, Stichprobenprüfung, Zuverlässigkeitsprüfung).
+
+Planungsmathematik:
+
+Lineare Planungsrechnung (lineare Optimierung, optimale Kombinationen). Graphen und Netzwerke, Netzplantechnik.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Insbesondere im I. Jahrgang ist auf die Wiederholung von grundlegenden Methoden der Algebra, des Bruchrechnens und des Rechnens mit Polynomen Wert zu legen. Das Erreichen der Rechensicherheit ist ein wichtiges Teilziel. Die Absprache mit den Lehrern der theoretisch-technischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
 
-In jedem Jahrgang drei Schularbeiten.
+In jedem Jahrgang drei Schularbeiten (im IV. Jahrgang auch zweistündig).
 
-- 9. PHYSIK UND ANGEWANDTE PHYSIK
+Bei 2 Wochenstunden im IV. Jahrgang entfallen die Lehrstoffkapitel „Matrizenrechnung'' und „Differenzenmethoden'' sowie die gesamte Planungsmathematik.
+
+9. DARSTELLENDE GEOMETRIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll Vorgänge exakt beobachten und beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten erkennen und erklären können. Er soll in den für das Fachgebiet wichtigen Teilbereichen der Physik und in der naturwissenschaftlichen Weltsicht grundlegende Kenntnisse besitzen.
+Der Schüler soll den Aufbau eines Objektes in geeigneten Rissen darstellen und die in der Zeichnung enthaltenen Informationen deuten und konstruktiv verwerten können. Er soll geometrische Formen an technischen Objekten erkennen und mit Hilfe einer Konstruktionszeichnung erfassen sowie eigenständiges technisch-konstruktives Denken unter Anwendung geeigneter Abbildungsmethoden zeichnerisch umsetzen können. Er soll mit der Erzeugung und den Gesetzmäßigkeiten der für das Fachgebiet bedeutsamen Kurven, Flächen und Körper vertraut sein und räumliche Gegebenheiten in Handskizzen darstellen können.
+
+Lehrstoff:
+
+I. Jahrgang (2 oder 3 Wochenstunden):
+
+Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle einfache Flächen:
+
+Räumliches kartesisches Rechtssystem, Parallelprojektion. Aufbauverfahren der Axonometrie, spezielle axonometrische Angaben gemäß ÖNORM A 7071. Anwendung auf prismatische und pyramidenförmige Werkstücke. Strecke und Gerade, ebene Figur und Ebene, Körper und Fläche. Aufriß, Grundriß und Kreuzriß. Konstruktion axonometrischer Risse aus gegebenen Hauptrissen und umgekehrt. Prismenfläche, Zylinderfläche, Pyramidenfläche und Kegelfläche.
+
+Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektion:
+
+Angittern in einer Ebene, Schnitte ebenflächig begrenzter Werkstückformen. Seitenrisse als Konstruktionshilfsmittel. Länge einer Strecke, Drehen einer Ebene in eine Hauptebene, orthogonale Lage einer Geraden und einer Ebene. Anwendung auf maschinenbauliche Objekte. Netzkonstruktionen.
+
+Normalriß eines Kreises:
+
+Festlegen des Normalrisses eines Kreises durch Hauptscheitel und
+
+einen Punkt. Normalriß von drehzylindrischen und drehkegelförmigen
+
+Objekten.
+
+Kugelflächen:
+
+Normalriß einer Kugelfläche und ihrer ebenen Schnitte. Anwendung
+
+auf maschinenbauliche Objekte.
+
+Schnitte von Prismen- und Zylinderflächen:
+
+Ebene Schnitte von Prismen- und Zylinderflächen; perspektive Affinität. Parallelriß einer Ellipse, konjugierte Durchmesser. Kreiszylinderflächen und ihre ebenen Schnitte. Punkt- und tangentenweise Konstruktion der Durchdringungen von Zylinderflächen. Verebnungen kreiszylindrischer Flächenstücke. Anwendungen auf maschinenbauliche Objekte.
+
+II. Jahrgang (0 oder 2 Wochenstunden):
+
+Normale Axonometrie:
+
+Darstellung von Flächen und Objekten in einfacher Lage zum Koordinatensystem, speziell bei iso- oder dimetrischer Annahme.
+
+Dreh- und Schraubflächen:
+
+Konstruktive Behandlung von Drehflächen in Grundstellung. Schnitte mit projizierenden Ebene. Ebene Schnitte und Verebnungen von Drehkegelflächen. Torusflächen und ihre Anwendungen bei Kugellagern und Krümmern. Durchdringung von Drehflächen mit parallelen und schneidenden Drehachsen. Anwendungen auf maschinenbauliche Objekte. Konstruktive Behandlung der Schraublinie. Regelschraubflächen und ihre Anwendung bei Gewinden.
+
+Kinematik:
+
+Grundlagen und graphische Verfahren der ebenen Kinematik.
+
+Koppelgetriebe und deren Sonderformen mit Anwendungen.
+
+Trochoidenbewegungen und Verzahnungen.
+
+Computergestützes Konstruieren:
+
+Hinweis auf den Zusammenhang zwischen zeichnerischen und numerischen Methoden sowie auf praxisgerechte Konstruktionshilfen, Verwendung geeigneter Software zur Herstellung von Zeichnungen, zur Demonstration ebener Zwangläufe sowie zur Generierung und Darstellung räumlicher Objekte.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Auswahl und Gewichtung des Lehrstoffes ist die Verwendbarkeit für den Konstruktionsunterricht der Fachrichtung. Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn die Lösungsstrategien anhand der räumlichen Gegebenheiten - nach Möglichkeit am Originalobjekt oder an einem Modell - entwickelt und in der Konstruktionszeichnung nachvollzogen werden.
+
+Zwischen Raumobjekten und deren Rissen muß begrifflich und sprachlich stets klar unterschieden werden. Zur Stützung der Raumanschauung empfiehlt es sich, axonometrische Risse durchgehend zu verwenden. Die zunehmende Bedeutung des computerunterstützten Konstruierens legt die konsequente Verwendung eines Koordinatensystems nahe.
+
+Im Themenbereich „Projektion und Axonometrie'' ist auch das Erkennen der für eine Objektform erforderlichen Maße von Bedeutung. Im Sinne der Berufspraxis erscheint es zweckmäßig, technische Objekte nicht in allgemeiner Lage darzustellen; für anschauliche Darstellungen bietet sich die Axonometrie an.
+
+Im Themenbereich „Schnitte von Prismen- und Zylinderflächen'' empfiehlt es sich, Schnitt- und Durchdringungskurven stets auch tangentenweise zu konstruieren. Im Bereich „Dreh- und Schraubflächen'' genügt die punkt- und tangentenweise Behandlung ebener Schnitte von Drehkegelflächen. Bei Durchdringungen von Drehflächen und bei der Behandlung von Schraubflächen reicht die Darstellung in Hauptrissen bei einfachster Aufstellung aus. Beim Umriß von Regelschraubflächen genügt die Festlegung als Hüllkurve ; auf Drehfluchtelemente kann verzichtet werden.
+
+Software sollte unter dem Gesichtspunkt ausgewählt werden, daß sie auf den beim traditionellen Konstruieren verwendeten Begriffen, Bezeichnungsweisen und Strategien aufbaut. Geeignete Software kann auch bereits im ersten Jahrgang benützt werden. Der Einsatz von 3D-Software ist aber erst sinnvoll, nachdem die Fähigkeit, Objekte anhand von Hauptrissen oder axonometrischen Rissen erfassen zu können, ausreichend geschult worden ist.
+
+In jedem Jahrgang drei Schularbeiten.
+
+Bei 2 Wochenstunden im I. Jahrgang entfallen die Lehrstoffkapitel Kugelflächen und Schnitte von Prismen- und Zylinderflächen; bei 0 Wochenstunden im II. Jahrgang entfällt der Lehrstoff des gesamten II. Jahrgangs.
+
+- 10. PHYSIK UND ANGEWANDTE PHYSIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll Naturvorgänge exakt beobachten und beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten erkennen und erklären können. Er soll in den für die Fachrichtung wichtigen Teilbereichen der Physik und in der naturwissenschaftlichen Weltsicht grundlegende Kenntnisse besitzen.
 
 Lehrstoff:
 
@@ -338,123 +336,173 @@ I. Jahrgang (2 Wochenstunden):
 
 Allgemeine Physik:
 
-Aufgabe und Arbeitsweise der Physik. Gesetzliche Maßeinheiten.
+Aufgaben und Arbeitsweise der Physik. Gesetzliche Maßeinheiten.
 
-Internationales Einheitssystem (IS). Meßfehler.
+Internationales Einheitensystem (SI). Meßfehler.
 
 Mechanik des Massenpunktes:
 
-Kinematik (Geschwindigkeit, Beschleunigung, Translation, Rotation, zusammengesetzte Bewegung). Dynamik (Trägheit, Kraft und Masse, Newtonsche Axiome). Arbeit und Leistung. Energie, Impuls, Drehimpuls, Erhaltungssätze. Reibung. Dynamik der Rotation. Gravitation.
+Kinematik (Geschwindigkeit, Beschleunigung, zusammengesetzte Bewegungen). Dynamik (Trägheit, Masse und Kraft, Newtonsche Grundgesetze). Arbeit, Energie, Leistung. Erhaltungssätze der Mechanik (Massenerhaltung, Energieerhaltung, Impulserhaltung). Zentralkräfte, Gravitation.
 
-Temperatur und Wärme:
+Thermodynamik:
 
-Temperaturbegriff, Temperaturmessung; Wärme, Wärmemessung, Wärmetransport. Kältemaschinen, Wärmepumpen.
+Druck- und Temperaturbegriff, Temperaturmessung. Wärmeenergie. Kalorimetrie. Zustandsgleichung idealer Gase. 1. und 2. Hauptsatz der Thermodynamik. Umwandlung von Wärme und mechanischer Arbeit. Aggregatzustände (Phasenkoexistenz, reale Gase, Gasverflüssigung, Kältemaschine). Wärmetransport.
 
 II. Jahrgang (2 Wochenstunden):
 
-Mechanik deformierbarer Körper:
+Elektrizität und Magnetismus:
 
-Hydro- und Aerostatik (Aggregatzustände, Druck, Schweredruck). Oberflächenspannung und Kapillarität. Strömungen (laminare und turbulente Strömung, Viskosität). Der deformierbare feste Körper (Spannung, Dehnung).
+Elektrische Ladung. Atombau. Elektrisches Feld. Elektrische Leitung in Vakuum, Festkörpern, Flüssigkeiten, Gasen. Magnetisches Feld, magnetischer Fluß, magnetische Felder von Strömen, magnetische Eigenschaften der Stoffe. Elektromagnetische Induktion. Wechselstromkreis. Energieversorgung.
+
+Schwingungen und Wellen:
+
+Schwingungen, Wellen, Interferenz und Beugung in der Mechanik, Optik, Akustik, Elektromagnetismus. Stehende Wellen. Modulation. Schallwellen. Besondere Phänomene der Wellenoptik (Beugung, Interferenz, Polarisation, Spannungsoptik, Streuung).
 
 Strahlenoptik:
 
-Reflexion, Brechung, Optische Geräte. Lichtgeschwindigkeit.
-
-Mechanische Schwingungen und Wellen:
-
-Schwingungen, Wellen, Interferenz, Beugung. Stehende Wellen.
-
-Modulation. Schallwellen.
-
-Wellenoptik:
-
-Interferenz, Beugung, Polarisation. Spannungsoptik. Absorption,
-
-Dispersion, Streuung.
-
-III. Jahrgang (2 Wochenstunden):
-
-Strahlung:
-
-Fotometrie (Strahlungsfeldgrößen, Einheiten der Lichttechnik); Lichterzeugung und -verteilung. Strahlung des schwarzen Körpers. Farbtemperatur.
-
-Elektrizität:
-
-Ladung, Elektrisches Feld. Spannung, Strom, Arbeit, Leistung. Elektronenleiter, Ionenleiter, Halbleiter. Schutzmaßnahmen.
-
-Magnetismus:
-
-Elektromagnetismus. Elektromagnetische Induktion. Generator. Motor.
-
-Magnetische Eigenschaften der Stoffe.
-
-Wechselstrom:
-
-Wechselstromgrößen, Transformator. Drehstrom.
-
-Weltbild:
-
-Zusammenhänge der Teilgebiete der klassischen Physik. Auswirkungen der modernen Physik (Relativitätstheorie, Quantenphysik, Kernphysik, sozial- und wirtschaftspolitische Aspekte).
+Reflexion, Brechung und Totalreflexion, Lichtgeschwindigkeit. Abbildung durch optische Linsen. Photometrie.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Fachrichtung. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen von experimentellen Nachweis physikalischer Zusammenhänge, gefolgt von der Erläuterung der gewonnenen Erkenntnisse an Beispielen aus der Praxis.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen vom experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von der Erläuterung der gewonnenen Erkenntnisse für die Kunststofftechnik.
 
-- 10. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
+Zur rechtzeitigen Erarbeitung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mathematik und angewandte Mathematik'', „Mechanik'' und „Elektrotechnik und Elektronik'' erforderlich.
+
+- 11. POLYMERPHYSIK UND KUNSTSTOFFPRÜFUNG
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
-
-Der Schüler soll Strukturen im Aufbau der facheinschlägigen Werk- und Hilfsstoffe beschreiben können. Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe wie deren Auswirkungen auf die Umwelt kennen.
+Der Schüler soll die Polymerwerkstoffe und ihre Zusatzstoffe kennen und für eine gegebene Konstruktionsaufgabe die nach Tauglichkeit geeignetsten Werkstoffe auswählen können. Er soll die gebräuchlichen international genormten Verfahren der Kunststoffprüfung kennen und auswählen können.
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+III. Jahrgang (2 oder 3 Wochenstunden):
 
-Begriffe und Gesetze:
+Atom- und Kernphysik:
 
-Atomaufbau und Periodensystem; chemische Bindungen; Oxidationszahl; Protolyse; pH-Wert; Redoxreaktionen; Elektrolyse, Energieverhältnisse chemischer Reaktionen. Stöchiometrische Gesetze und einfache Berechnungen.
+Atommodelle. (Atomhülle, Atomkern, Elementarteilchen), Radioaktivität, Kernspaltung und Kernverschmelzung. Emission und Absorption von Strahlung, Strahlungsgesetze. Wechselwirkung von Strahlung und Materie, Dosimetrie, biologische Strahlenwirkung, Schutzvorschriften.
 
-Anorganische Werk- und Hilfsstoffe:
+Polymere:
 
-Metalle, Halbmetalle, Nichtmetalle; Isolationsstoffe; Halbleiter.
+Molekularstruktur (Molekülaufbau, molekulare Masse, Polarität, Stereoregularität). Zustände, Übergänge. Supramolekulare Struktur (amorphe, mesomorphe, kristalline Strukturen), Überstrukturen, Kristallisationskinetik. Prüfmethoden.
 
-Inerte Gase; Brennstoffgase.
+IV. Jahrgang (2 Wochenstunden):
 
-Elektrochemie:
+Formmassen:
 
-Redoxreihe, galvanische Zellen; Korrosion und Korrosionsschutz;
+Viskoelastisches Werkstoffverhalten, mechanisch-thermisches Verhalten (Einteilung, Thermoplaste, Duromere, Elastomere, hochtemperaturbeständige Polymere). Eigenschaften, Auswahlkriterien.
 
-Galvanostegie.
+Zusatz- und Verbundstoffe:
 
-III. Jahrgang (2 Wochenstunden):
+Aufbau (mineralisch, organisch, metallisch), Einsatzgebiete (Verarbeitung, Anwendung). Eigenschaften, Auswahlkriterien.
 
-Organische Chemie:
+Kunststoffprüfung:
 
-Kohlenwasserstoffe (molekularer Aufbau, Nomenklatur; Rohstoffbasis); in organischen Werk- und Hilfsstoffen des Fachgebietes enthaltene funktionelle Gruppen. Kunststoffe (molekularer Aufbau, Eigenschaften). Isolationsstoffe. Schmieröle.
+Mechanische, thermische, optische, elektrische Eigenschaften (Systematik, Verfahren). Alterungsverhalten, Lebensdauer, Zeit - Temperatur - Verhalten.
 
-Umwelttechnik:
+V. Jahrgang (2 Wochenstunden):
 
-Luft-, Wasser-, Abwässer- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung). Sondermüll. Biologisch gefährliche Stoffe am Arbeitsplatz. Feuerlöschmittel. Abfallverwertung. Sozial- und wirtschaftspolitische Aspekte (Verursacherprinzip;
+Kunststoffprüfung:
 
-Interessenkonflikte).
+Vorprodukte, Formmassen, Formstoffe, Halbzeuge, Fertigteile. Altstoffe, Systeme (Systematik, Verfahren). Qualitätsmanagement, Qualitätssicherung.
+
+Polymeranalyse:
+
+Spektrometrie, Kalorimetrie, Röntgendiffraktion, Elektronenbeugung,
+
+Resonanzverfahren.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, die erforderlichen Versuche durch audiovisuelle Unterrichtsmittel zu unterstützen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Im gesamten Themenbereich „Polymerphysik'' sind Absprachen mit den Themenbereichen „Polymerchemie'', „Kunststoffverarbeitung'' und „Betriebslaboratorien'' erforderlich.
 
-- 11. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
+Für die Integration der einzelnen Themenbereiche sind Fallbeispiele besonders nützlich, wobei die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
+
+Bei 2 Wochenstunden im III. Jahrgang entfallen die Lehrstoffkapitel „Dosimetrie, biologische Strahlenwirkung, Schutzvorschriften''.
+
+- 12. TECHNISCHE CHEMIE UND POLYMERCHEMIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen. Er soll Strukturen im Aufbau der Materie erkennen und beschreiben können.
+
+Er soll die Bildungsreaktionen und die chemisch-technologischen Eigenschaften polymerer Werkstoffe sowie die Grund- und Zusatzstoffe der Polymere kennen. Er soll die häufig verwendeten polymeren Werkstoffe mit Berücksichtigung ihrer technischen Eignung, der Wirtschaftlichkeit sowie der gesundheitlichen und ökologischen Einflüsse im technologischen Kreisprozeß auswählen können.
+
+Er soll dabei die Bedeutung und Wirkungsweise von Schadstoffen auf Organismen kennen.
+
+Lehrstoff:
+
+I. Jahrgang (2 Wochenstunden):
+
+Begriffe und Gesetze:
+
+Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl, ph-Wert; Redoxreaktionen, Elektrolyse, Energieverhältnisse chemischer Reaktionen. Elektrochemie (Redoxreihe, galvanische Zellen, Korrosion).
+
+Anorganische Werk- und Hilfsstoffe:
+
+Metalle, Halbmetalle, Nichtmetalle; Isolatoren, Halbleiter. Inerte Gase; Brennstoffgase. Wasseraufbereitung (Härte, gelöste Stoffe, Wasserbegleiter, Folgewirkungen).
+
+II. Jahrgang (2 Wochenstunden):
+
+Organische Chemie:
+
+Bindungen des Kohlenstoffes. Kohlenwasserstoffe (Aufbau, Nomenklatur, Eigenschaften). Grundreaktionen. Funktionelle Gruppen unter besonderer Berücksichtigung sauerstoff- und stickstoffhaltiger Gruppen; Halogenverbindungen. Aromaten.
+
+Analytische Chemie:
+
+Stöchiometrie. Nachweisreaktionen, Systematischer Trenngang. Analytische Arbeitsgeräte. Abwasser (gelöste Stoffe, Aufbereitung).
+
+III. Jahrgang (2 oder 3 Wochenstunden):
+
+Organische Chemie:
+
+Kohlenstoff im Kreislauf der Natur. Erdölchemie (Petrochemie, Produkte, Gütekenngrößen). Polymer-Rohstoffe (biogene, petrochemische, carbochemische).
+
+Analytische Chemie:
+
+Organische Nachweisreaktionen, Einzelbestimmungen (gravimetrisch, maßanalytisch). Aufschlußverfahren.
+
+Polymerisationschemie:
+
+Bildungsreaktionen, technische Polymerisationsverfahren.
+
+Molekularstruktur. Katalysatoren, Inhibitoren.
+
+IV. Jahrgang (2 Wochenstunden):
+
+Polymere und Additive:
+
+Vorprodukte, Monomere, Syntheseprodukte (Polymerisate, Polykondensate, Polyaddukte). Modifizierte Naturstoffe. Verbundstoffe. Zersetzung, Abbau, Depolymerisation. Verbrennung.
+
+Schadstoffe:
+
+Emission, Immission. Toxizität (Bestimmungsmethoden, Schädigungsmechanismen, Wirkungsbeurteilung), Grenzwerte.
+
+V. Jahrgang (2 Wochenstunden):
+
+Additive und Hilfsstoffe:
+
+Zusatzstoffe (Herstellung, Wirkungsweise), Hilfsstoffe, Nebenprodukte. Abfälle (Zusammensetzung, Behandlung).
+
+Analytik:
+
+Instrumentelle Methoden. Umweltanalytik; Technische Gasanalyse, Spurenanalytik; Polymeranalytik.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, die erforderlichen Versuche durch audiovisuelle Hilfsmittel zu unterstützen.
+
+Zur Bereitstellung der Kenntnisse sind Absprachen mit den Lehrern der Pflichtgegenstände „Polymerphysik und Kunststoffprüfung'' sowie „Verfahrens- und Umwelttechnik'' erforderlich. Im 2. und 3. Jahrgang ist besonderer Wert auf die Begleitung des Pflichtgegenstandes „Chemisch-physikalisches Laboratorium'' zu legen.
+
+Bei 2 Wochenstunden im III. Jahrgang entfällt das Lehrstoffkapitel „Erdölchemie''.
+
+- 13. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
 
 DATENVERARBEITUNG
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll von anderen verfaßte und dokumentierte Programme anwenden können.
-
-Der Schüler soll zu einfachen Aufgaben des Fachgebietes Programme in einer mathematisch-technisch orientierten Programmiersprache erstellen, testen, verbessern und dokumentieren können.
-
-Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der elektronischen Datenverarbeitung beurteilen können. Er soll dazu befähigt sein, die neuen Technologien in unserer Kultur - ohne Verlust der diese tragenden Werte - einzuordnen.
+Der Schüler soll die Denk- und Arbeitsweisen der Informatik sowie die Anwendungen und Entwicklungstendenzen der elektronischen Datenverarbeitung im Fachgebiet kennen. Er soll mit Hilfe von Programmiersprachen oder Softwarewerkzeugen einfache Problemstellungen bearbeiten können. Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der elektronischen Datenverarbeitung beurteilen und die neuen Technologien in unsere Kultur einordnen können.
 
 Lehrstoff:
 
@@ -462,945 +510,729 @@ II. Jahrgang (2 Wochenstunden):
 
 EDV-Anlagen:
 
-Aufbau, Funktion, Organisation, Bedienung.
+Technische Grundlagen, Einzelarbeitsplatzbetriebssystem (Aufbau, Funktion, Organisation).
 
-Algorithmik:
+Programmentwicklung:
 
-Systematik der Problemlösung, Strukturelemente.
+Systematik der Problemlösung, Strukturelemente. Programmentwicklung am Gerät. Datentypen und Kontrollstrukturen. Prozedurtechnik.
 
-Betriebssystem und Anwendersoftware:
+Arbeiten mit Softwarewerkzeugen:
 
-Betriebssystemunterprogramme, Dienstprogramme, Fremdprogramme (Textverarbeitung, Tabellenkalkulation, Graphik, Dateiverwaltung).
+Textverarbeitung, Tabellenkalkulation, Datenbanken, Planungsinstrumente; Dienstprogramme, Anwendungen im Fachbereich.
 
-Programmieren:
+Auswirkungen der elektronischen Datenverarbeitung:
 
-Programme ohne Dateizugriff, Unterprogrammtechnik. Anwendung
-
-(Aufgaben des Fachgebietes).
-
-Auswirkungen der Elektronischen Datenverarbeitung:
-
-Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Volkswirtschaft (Strukturwandel in der Wirtschaft und auf dem Arbeitsmarkt), Sozialpolitik (Beschäftigungspolitik, Arbeitszeit; neue Arbeitsformen und -belastungen), Datenschutz (Persönlichkeitsschutz, Schutz geistigen Eigentums).
+Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Datenschutz.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik'' und „Betriebssystem und Anwendersoftware'', bei den Beispielen auf Aufgaben aus den theoretisch-technischen und theoretisch-fachlichen Unterrichtsgegenständen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Praktisches Arbeiten am Gerät vom Anfang an und praxisbezogene Aufgabenstellungen unter Berücksichtigung der maschinellen Möglichkeiten erhöhen die Motivation. Gruppenarbeit, Teamarbeit und projektorientierter Unterricht sind den Aufgabenstellungen der elektronischen Datenverarbeitung besonders angemessen.
 
-Die Gedächtnisbelastung der Schüler wird minimiert und die Motivation erhöht, wenn schon auf kurze theoretische Abschnitte Perioden des eigenständigen Arbeitens folgen.
-
-Als Programmierhilfen bewähren sich insbesondere graphische Darstellungen wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
-
-- 12. ALLGEMEINE BETRIEBSWIRTSCHAFTSLEHRE
+14. MECHANIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll den Aufbau des Betriebes, das fachbezogene Betriebsgeschehen und die Beziehungen des Betriebes zur Außenwelt kennen. Er soll Verständnis für die Bestrebungen zur Humanisierung der Arbeitswelt und für die Problematik des Umweltschutzes besitzen.
-
-Der Schüler soll einfache Formen des branchenüblichen Schriftverkehrs und Zahlungsverkehrs durchführen können.
-
-Der Schüler soll die Arbeiten im dokumentären und instrumentellen Rechnungswesen bewältigen können und die Fähigkeit zur Auswertung der Zahlen des Rechnungswesens für unternehmerische Entscheidungen besitzen. Er soll selbständig betriebswirtschaftliche Entscheidungen treffen und den Auswirkungen der Veränderungen in der Wirtschaft auf den Betrieb Rechnung tragen können.
-
-Der Schüler soll Konzepte und Techniken der Unternehmensführung kennen und betriebswirtschaftliche Probleme verbal, rechnerisch und grafisch lösen können.
+Der Schüler soll die theoretischen Grundlagen für technische Berechnungen und Konstruktionen in allen Teilgebieten der Fachrichtung beherrschen. Er soll logische Zusammenhänge modellmäßig erkennen und auf Probleme der Kunststofftechnik anwenden können.
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+I. Jahrgang (3 Wochenstunden):
 
-Faktoren der Wirtschaft:
+Statik:
 
-Bedürfnis; Bedarf; Güter und Dienstleistungen; Markt und Marktformen; Preisbildung. Geld- und Kapitalmarkt.
+Masse, Kraft, Gravitation, statisches Moment, Kräftepaar. Ebene Kräftesysteme (zentrales ebenes Kräftesystem, allgemeines ebenes Kräftesystem, resultierende Kraft und resultierendes Moment). Zerlegung von Kräften in Komponenten, Gleichgewicht. Anwendung auf Balken und Stäbe. Schwerpunkt von Linien, Flächen und Körpern. Reibung (Haft- und Gleitreibung, Rollwiderstand, Seilreibung).
 
-Betrieb:
+Festigkeit von Werkstoffen:
 
-Aufgaben und Arten; Überblick über die Faktoren und Funktionen des Betriebes; Betriebsstandort.
-
-Unternehmung:
-
-Unternehmungsformen; Finanzierung, Investition.
-
-Dokumentäres Rechnungswesen:
-
-Begriff, Gliederung und Aufgaben des dokumentären Rechnungswesens;
-
-rechtliche Grundlagen; Belegwesen; System der doppelten Buchhaltung;
-
-Kontenrahmen und Kontenplan für die grafische Industrie.
-
-Schriftverkehr:
-
-Posteingang, Postversand; Ablagetätigkeiten. Warenverkehr, Zahlungsverkehr, Schriftverkehr mit Behörden.
-
-IV. Jahrgang (3 Wochenstunden):
-
-Unternehmensführung:
-
-Managementfunktionen, Managementkonzepte und Managementtechniken; Personal und Personalpolitik; Grundlagen konstitutiver Entscheidungen.
-
-Lohn- und Gehaltsverrechnung:
-
-Rechtliche Grundlagen; Berechnung; Verbuchung; Verkehr mit Behörden
-
-und Sozialversicherungsträger.
-
-Betriebliche Organisation:
-
-Organisationsmittel, Büromaschinen.
-
-Dokumentäres Rechnungswesen:
-
-Bücher der doppelten Buchhaltung; Verbuchung laufender Geschäftsfälle; Zahlungsverkehr; Bilanz (handels- und steuerrechtliche Bewertungsvorschriften, Abschlußbuchungen, Kontenabschluß, Erstellen der Bilanz und der Gewinn- und Verlustrechnung).
-
-V. Jahrgang (4 Wochenstunden):
-
-Dokumentäres Rechnungswesen:
-
-Bilanz (betriebswirtschaftliche und steuerliche Auswertung; Bilanzanalyse; betriebliche Kennzahlen); Unternehmenswert. Steuerrecht.
-
-Instrumentelles Rechnungswesen:
-
-Begriff, Gliederung, Aufgaben; Zusammenhänge mit dem dokumentären Rechnungswesen; Entwurf und Gestaltung innerbetrieblicher Formulare zur Leistungserfassung; Kostenartenrechnung (Betriebsüberleitungsbogen, zeitliche und sachliche Abgrenzungen); Kostenstellenrechnung (Betriebsabrechnungsbogen, Beschäftigungs- und Nutzungsgrad; Ermittlung der Selbstkostenstundensätze); betriebliche Leistungs- und Kalkulationskataloge; Kostenkontrolle; Kosten und Preispolitik; Grundlagen der Plankostenrechnung; Grundlagen der Deckungsbeitragsrechnung.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Aufwendbarkeit auf Aufgaben der betrieblichen Praxis. Dementsprechend kommt dem Unterrichtsprinzip der Aktualität Vorrang zu und wird die Unterrichtsform der Lösung praktischer Aufgaben aus der betrieblichen Praxis der grafischen Unternehmen vorherrschen.
-
-In jedem Jahrgang drei Schularbeiten.
-
-- 13. BETRIEBSWIRTSCHAFTSLEHRE DER REPRODUKTIONS- UND DRUCKTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Kosten von Erzeugnissen des Fachgebietes kalkulatorisch erfassen können. Er soll Preise von Erzeugnissen des Fachgebietes praxisgerecht ermitteln können.
-
-Der Schüler soll Druckaufträge kaufmännisch-technisch bearbeiten und Arbeitsabläufe in der grafischen Industrie planen können.
-
-Der Schüler soll die betriebswirtschaftliche und volkswirtschaftliche Bedeutung und die Einflußfaktoren der Werbung kennen.
-
-Der Schüler soll die Massenmedien und die mit ihnen in Zusammenhang stehenden Usancen kennen.
-
-Lehrstoff:
-
-IV. Jahrgang (3 Wochenstunden):
-
-Werbungsbegriff:
-
-Betriebswirtschaftliche und volkswirtschaftliche Funktionen;
-
-Stellung und Aufgaben der graphischen Unternehmen.
-
-Werbemethoden:
-
-Marktforschung, Markterfassung und Marktanalyse (Verbrauchs-, Produkt-, Motiv-Erfassung). Werbeform, Werbemittel.
-
-Werbewirkung:
-
-Psychologische und soziologische Voraussetzungen; Wahrnehmungs- und Beeindruckungswirkung; Gedächtniswirkung.
-
-Massenmedien:
-
-Historische Entwicklung; Presse- und Meinungsfreiheit (Geschichte, Vergleich verschiedener Staats- und Rechtssysteme); verfassungsrechtliche Bezüge. Arbeitsweise (Redaktion, Nachrichtenagentur, Herstellung und Vertrieb).
-
-V. Jahrgang (5 Wochenstunden):
-
-Kalkulation:
-
-Kalkulationsdaten. Kalkulation in allen industriellen Druckverfahren unter Einbeziehung technischer Arbeitsabläufe. Kalkulatorische Kostenerfassung der Endfertigung.
-
-Auftragsbearbeitung:
-
-Erfassen und Bearbeiten eines Druckauftrages (Übernahme der Auftragsunterlagen, Organisation, Durchführung, Auslieferung, fertigungstechniscbe Belange).
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte sowie auf das Zusammenwirken der Fertigungskostenstellen mit den Verwaltungs- und Vertriebskostenstellen zu achten sein wird.
-
-Im V. Jahrgang drei ein- oder zweistündige Schularbeiten.
-
-- 14. GRUNDLAGEN DES MASCHINENBAUES
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll Skizzen, Werkzeichnungen, Schaubilder und Plärie seines Fachgebietes lesen und sach- und normgerecht anfertigen können.
-
-Der Schüler soll die für den Bau von Maschinen und Geräten des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die gebräuchlichsten Maschinenteile des Fachgebietes kennen.
-
-Der Schüler soll die theoretischen Grundlagen für mechanisch-technische Berechnungen des Fachgebietes beherrschen.
-
-Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
-
-Elemente des Maschinenzeichnens:
-
-Handhabung der Zeichengeräte, Normschrift, Zeichnen mit Bleistift und Tusche, Zeichnungsnormen, Passungen und Toleranzen. Werkzeichnungen einfacher Normteile nach Vorlagen.
-
-Metallische Werkstoffe:
-
-Eisenmetalle (Eigenschaften, Verwendung, Prüfung, normgerechte Bezeichnung; Legierungen; Wärmebehandlung, Oberflächenschutz). Nichteisenmetalle (Eigenschaften, Verwendung, normgerechte Bezeichnung).
-
-Formgebung:
-
-Spanende Formgebung (Maschinen, Werkzeuge, Hilfsmittel), spanlose Formgebung (Gießen, Schmieden, Walzen; Schweißen, Löten, Kleben, Lasertechnologie).
+Elastischer fester Körper. Beanspruchungsarten, Spannungsarten, Belastungsfälle und Festigkeitsarten. Einfache Spannungsberechnungen.
 
 II. Jahrgang (2 Wochenstunden):
 
 Statik:
 
-Ebene Kraftsysteme. Drehmoment. Gleichgewichtsbedingungen.
+Momenten- und Querkraftverteilung an Balken.
 
-Festigkeit:
+Festigkeit von Werkstoffen:
 
-Beanspruchungs- und Spannungsarten (Zug, Druck, Biegung, Scherung, Torsion), Spannungs-Dehnungs-Diagramm, Hookesches Gesetz.
+Spannungszustände, Werkstoffestigkeit und zulässige Beanspruchung,
 
-Maschinenelemente:
+Vergleichsspannungen.
 
-Verbindungselemente (lösbare, nicht lösbare, federnde), Achsen, Wellen, Lager, Kupplungen; Elemente zur Übertragung von Bewegungen. Elemente zur Umwandlung von Bewegungen.
+Kinematik:
 
-Didaktische Grundsätze:
+Bewegungsarten, Bewegungsgrößen, Bewegungsabläufe. Kinematik des starren Körpers; Bewegungsgesetze von Newton. Arbeit, Energie, Impuls, Leistung, Wirkungsgrad.
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der Praxis des Fachgebietes. Um die in der Bildungs- und Lehraufgabe geforderte Zeichenfertigkeit zu erlangen, kann der Unterricht auch im unbedingt erforderlichen Ausmaß durch häusliche Arbeiten ergänzt werden.
+III. Jahrgang (2 Wochenstunden):
 
-Normenblätter, Modelle, Bildtafeln, Skizzenblätter und Handbücher sind wichtige Unterrichtsmittel.
+Festigkeit von Werkstoffen:
 
-Das durchschnittliche Ausmaß der Konstruktionsübungen beträgt im I. Jahrgang eine Wochenstunde.
+Berechnung der Formänderungen bei Zug-, Druck-, Torsions- und Biegebeanspruchung.
 
-- 15. BEDRUCKSTOFFTECHNOLOGIE
+Dynamik:
 
-Bildungs- und Lehraufgabe:
+Dynamik des starren Körpers; Relativbewegung. Erhaltungssätze (Energie- und Impulserhaltung); Arbeitssatz; elastische und inelastische Stoßprozesse. Größen der drehenden Bewegung; Drallsatz.
 
-Der Schüler soll die Herstellung, die Eigenschaften, die ökonomische und ökologische Verwendung und Entsorgung der im Fachgebiet verwendeten Materialien kennen.
+Fluidmechanik:
 
-Lehrstoff:
+Begriffe; Eigenschaften der Fluide. Hydrostatik;
+
+Volumskraftwirkung; Strömungsmechanik. Masse- und Energieerhaltungsgesetz der Fluide.
+
+Polymermechanik:
+
+Viskoelastizität (Begriffe, Modelle, Bestimmung). Verformungs- und Bruchverhalten; mehrachsige Beanspruchung. Polymermorphologie (Kristallisation, Orientierung, Kühlung).
 
 IV. Jahrgang (2 Wochenstunden):
 
-Papier- und Faserstoffe:
+Thermodynamik:
 
-Rohstoffe. Herstellung. Ausrüstung und Veredlung. Umweltstrategien
+Thermodynamisches System. Zustandsgrößen. Prozeßgrößen (Arbeit, Wärme). Anwendungen des ersten Hauptsatzes der Thermodynamik. Ideale Gase. Erster und zweiter Hauptsatz der Thermodynamik (Begriffe, Anwendungen). Zustandsgleichungen. Kreisprozesse. Thermodynamische Kennwerte der Kunststoffverarbeitung.
 
-(Recycling, Entsorgung, Deinking).
+Wärmeübertragung:
+
+Leitung, Konvektion, Strahlung; Wärmedurchgang.
+
+Rheologie:
+
+Newtonisches Fließen, Nichtnewtonisches Fließen (Zeit, Temperatur, Schergeschwindigkeit), Fließgesetze. Rheometrie (Begriffe, Verfahren, Geräte).
+
+V. Jahrgang (0 oder 2 Wochenstunden):
+
+Formteilgestaltung:
+
+Schwindung, Eigenspannungen, Verzug, Verwerfungen. Konstruktionsrichtlinien (Verarbeitungseinflüsse, Anwendungsoptimierung, Verwertungsoptimierung).
+
+Konstruktion:
+
+Rheologische Auslegung von Werkzeugen.
+
+Gegenstandsübergreifende Projektarbeit.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis des Fachgebietes, im Themenbereich „Projektarbeit'' die Vielseitigkeit. Die Praxisnähe wird durch Lösung spezifischer Beispiele sowie durch Einsatz moderner technischer Hilfsmittel einschließlich elektronischer Datenverarbeitung erhöht.
+
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen ist die Absprache mit den Lehrern der Pflichtgegenstände „Mathematik und angewandte Mathematik'', „Physik und angewandte Physik'' und „Elektronische Datenverarbeitung und angewandte Elektronische Datenverarbeitung'' erforderlich.
+
+Das durchschnittliche Ausmaß der Übungen im I. Jahrgang beträgt eine Wochenstunde.
+
+Im I., II., III. und IV. Jahrgang je drei Schularbeiten, im V. Jahrgang zwei Schularbeiten.
+
+- 15. FERTIGUNGSTECHNIK UND KUNSTSTOFFVERARBEITUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der Praxis des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren und Maschinen des Fachgebietes kennen. Er soll für eine gegebene Aufgabe zwischen technischen und wirtschaftlichen sowie ökologischen Kriterien der Einzel-, Reihen- und Massenfertigung entscheiden und zweckmäßige Werkstoffe auswählen können.
+
+Er soll die in der Praxis üblichen Verfahren und Anlagen zur Verarbeitung von Kunststoffen kennen.
+
+Lehrstoff:
+
+I. Jahrgang (2 oder 3 Wochenstunden):
+
+Begriffe:
+
+Kreislauforientierte Fertigungstechnik. Spanlose und spanende
+
+Bearbeitungsverfahren, Maschinen und Geräte.
+
+Werkstoffe:
+
+Einteilung (Eisenwerkstoffe, Nichteisenmetalle und ihre Legierungen, nichtmetallische Werkstoffe, Pulvermetallurgie, Kunststoffe). Normgemäße Bezeichnung, Aufbau und Herstellung, Eigenschaften und Verwendung.
+
+II. Jahrgang (2 Wochenstunden):
 
 Kunststoffe:
 
-Aufbau, Eigenschaften und Verarbeitung; Verwendung (Klebstoff, Bedruckstoff, Verpackungsmaterial); Entsorgung; Alternativprodukte.
+Kreisprozeß Kunststofftechnik (Erzeugung, Aufbereitung, Verarbeitung, Nachbehandlung, Anwendung, Wiederverwendung). Eigenschaften, Konstruktionsrichtlinien, Auswahlkriterien; Prüfverfahren.
 
-V. Jahrgang (2 Wochenstunden):
+Eisenwerkstoffe:
 
-Lösungsmittel:
-
-Eigenschaften; Einsatzbereiche; Umgang (Verwaltung, Verwahrung),
-
-MAK-Zahlen; Recycling, Entsorgung.
-
-Druckfarben und Toner:
-
-Rohstoffe (natürliche und synthetische Pigmente, Bindemittel- und Farbstoffe), Herstellung. Entsorgung.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis des Fachgebietes. Dem Stand der aktuellen Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von großer Wichtigkeit.
-
-Bildliche Darstellungen erhöhen die Anschaulichkeit des Unterrichtes.
-
-16. BILDTECHNOLOGIE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die naturwissenschaftlichen Grundlagen fotografischer Prozesse im Fachgebiet kennen. Er soll die für Aufgaben des Fachgebietes geeigneten Verfahren auswählen können.
-
-Der Schüler soll die Form der Informationsentstehung, des Informationstransportes und der Informationswiedergabe kennen.
-
-Lehrstoff:
-
-V. Jahrgang (4 Wochenstunden):
-
-Fotoelektronik:
-
-Wechselwirkung zwischen Energie und Materie; Laser- und Computertechnologie.
-
-Bildaufzeichnung:
-
-Analoge Bildaufzeichnung (fotografischer Prozeß, Fotochemie, Densitometrie, Sensitometrie); digitale Bildaufzeichnung (Laserbildtechnologie, Kathodenstrahltechnologie, Raster-Image-Processing), unkonventionelle Verfahren.
-
-Bildverarbeitung:
-
-Halbtonfotografie, Rasterfotografie (Tonwert- und Kontrastübertragung, Standardisierung, Spezialraster); Farbfotografie (Theorie der Farbe, Farbmessung); digitale Bildverarbeitung (elektronische Farbalgorithmen, Datenkompression, Speichermedien, Übertragungsmedien).
-
-Bildgenerierung:
-
-Farbbilderzeugung; Non-Impact-Verfahren (Inkjet, Thermografie, Magnetografie, Elektrofotografie, Elektrografie), unkonventionelle
-
-Verfahren.
-
-Informationstheorie:
-
-Informationsformen, Informationsverarbeitung,
-
-Informationstransformation.
-
-Bildinformation:
-
-Aufzeichnung, Übertragung, Wiedergabe, Speicherung. Position in der Informationskette. Wirtschaftliche und technologische Aspekte. Entwicklungstendenzen (Integration Bild-Text-Grafik, Datenbank, Datenschutz).
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis. Dem Stand der aktuellen Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von großer Wichtigkeit.
-
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Chemie und angewandte Chemie'', „Physik und angewandte Physik'', „Elektronische Datenverarbeitung und angewandte elektronische Datenverarbeitung'' sowie „Bedruckstofftechnologie'' auf.
-
-Bildliche Darstellungen erhöhen die Anschaulichkeit des Unterrichtes.
-
-- 17. LABORATORIUM FÜR REPRODUKTIONS- UND DRUCKTECHNOLOGIE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die für die Herstellung des jeweiligen Druckproduktes geeignetsten Methoden, Geräte, Maschinen, Hilfsmittel und Materialien unter Beachtung der Sicherheitserfordernisse auswählen und anwenden können. Er soll den Produktionsablauf optimieren können.
-
-Lehrstoff:
-
-IV. Jahrgang (14 Wochenstunden):
-
-Typografik - Grundausbildung:
-
-Manuskript, typografisches Maßsystem, Schriftarten, Layout. Akzidenzsatz, Tabellensatz, Formelsatz, Werksatz. Seitenumbruch.
-
-Typografik - Titelsatz:
-
-Fotosetzgeräte, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Entwurf. Herstellung von Titeln, Inseratensatz.
-
-Typografik - Montage:
-
-Hilfsmittel, Anwendung der Materialien. Seitenmontage.
-
-Korrekturlesen.
-
-Typografik - Fotosatz-Akzidenzsatzsysteme:
-
-Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Akzidenzsatz, Tabellensatz, Formelsatz.
-
-Typografik - Fotosatz-Mengensatzsysteme:
-
-Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Zeitschriften- und Zeitungssatz, Ganzseitenbearbeitung und Ganzseitenausgabe.
-
-Siebdruck - Siebdruckformenherstellung:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel,
-
-Materialien (Anwendung, Bedienung, Wartung).
-
-Schablonenherstellung (Montage, Kopie, Fertigmachen).
-
-Standardisierung.
-
-Siebdruck - Handsiebdruck:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Druck mit Handsiebdrucktischen (einfarbig, mehrfarbig).
-
-Siebdruck - Maschineller Siebdruck:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel Materialien (Anwendung, Bedienung, Wartung). Andruck (einfarbig, mehrfarbig), Auflagendruck
-
-(einfarbig, mehrfarbig). Leiterplattendruck.
-
-Druck - Bogenmontage:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Standardisierungs- und Rationalisierungsmöglichkeiten. Qualitätssicherung.
-
-Druck - Flachdruckformenherstellung:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Meß- und Kontrollelemente. Standardisierung.
-
-Druck - Kopiermaschinen:
-
-Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Montage. Steuerung, Programme, Datenaufzeichnung.
-
-Druck - Andruck und Kleinoffsetdruck:
-
-Werkzeuge, Geräte, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Druckformen. Meß- und Kontrollelemente. Standardisierung. Andruck (einfarbig, mehrfarbig), Auflagendruck, Qualitätskontrolle, Qualitätssicherung.
-
-Druck - Bogenoffsetdruck:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Druckformen. Meß- und Kontrollelemente. Standardisierung. Druckfertigmachen, Auflagendruck (einfarbig, mehrfarbig). Qualitätskontrolle, Qualitätssicherung.
-
-Druck - Hochdruck:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Druckformen. Meß- und Kontrollelemente. Zurichten, Auflagendruck. Sonderarbeiten (Prägen, Stanzen, Rillen, Perforieren, Numerieren). Qualitätskontrolle, Qualitätssicherung.
-
-Druck - Originaldruckgrafik:
-
-Verfahrensmerkmale. Werkzeuge, Geräte, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Druckformen (Arten, Herstellung). Druckgrafik (Arten, Herstellung).
-
-Druck - Endfertigung:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Weiterverarbeitung von Druckerzeugnissen (Zusammentragen, Schneiden, Falzen, Heften, Binden, Leimen).
-
-Druckformtechnik - Handkupferdruck:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Druckformen (Arten, Herstellung). Druck mit Handkupferdruckmaschinen.
-
-Druckformtechnik - Aufkupferung und Verchromung:
-
-Verfahrensmerkmale. Werkzeuge, Geräte, Maschinen, Hilfsmittel,
-
-Materialien (Anwendung, Bedienung, Wartung). Galvanotechnik.
-
-Standardisierung.
-
-Druckformtechnik - Tiefdruckzylinderherstellung:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Montage (Seitenmontage, Bogenmontage). Druckformen (Arten, Herstellung, Korrekturmöglichkeiten). Spezialgebiete (Verpackungstiefdruck, Wertpapierdruck). Standardisierung.
-
-V. Jahrgang (12 Wochenstunden):
-
-Typografik - Titelsatz:
-
-Entwurftechnik. Herstellen von für komplexe Aufgabenstellungen
-
-notwendigen Satzarbeiten.
-
-Typografik - Montage:
-
-Gestaltungselemente (Text, Bild, Logo). Herstellen von
-
-Seitenmontagen.
-
-Typografik - Fotosatz-Akzidenzsatzsysteme:
-
-Qualitätskontrolle; Qualitätssicherung. Herstellen von für komplexe
-
-Aufgabenstellung notwendigen Satzarbeiten.
-
-Typografik - Fotosatz-Mengensatzsysteme:
-
-Verfahrensvergleiche. Herstellen von für komplexe Aufgabenstellung
-
-notwendigen Satzarbeiten.
-
-Siebdruck - Siebdruckformenherstellung:
-
-Qualitätskontrolle, Qualitätssicherung. Herstellen von
-
-Siebdruckschablonen (einfarbig, mehrfarbig).
-
-Siebdruck - Handsiebdruck:
-
-Qualitätskontrolle, Qualitätssicherung. Herstellen von Drucken auf
-
-Handsiebdrucktischen (einfarbig, mehrfarbig).
-
-Siebdruck - Maschineller Siebdruck:
-
-Qualitätskontrolle, Qualitätssicherung. Herstellen von Andrucken
-
-(einfarbig, mehrfarbig); Herstellen von Auflagendrucken (einfarbig, mehrfarbig).
-
-Druck - Bogenmontage:
-
-Technische Arbeitsaufbereitung. Herstellen von Seiten- und Bogenmontagen.
-
-Druck - Flachdruckformenherstellung:
-
-Herstellen von Offsetdruckplatten. Qualitätskontrolle.
-
-Druck - Kopiermaschinen:
-
-Erstellen von Kopierprogrammen. Herstellen von Montagen und Offsetdruckplatten.
-
-Druck - Bogenoffsetdruck:
-
-Herstellen von Andrucken und Auflagendrucken (ein- und mehrfarbig).
-
-Druck - Hochdruck:
-
-Herstellen von Auflagendrucken. Sonderarbeiten (Prägen, Stanzen, Rillen, Perforieren, Numerieren).
-
-Reproduktionstechnik - Fotomechanische Bildverarbeitung:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Reproduktionsvorlagen (Beurteilung, Vorbereitung). Kontaktarbeiten. Aufnahmeverfahren (Strich, Raster, Projektion). Herstellen von Schwarzweiß-Reproduktionen, Herstellen von fotomechanischen Ganzseitenmontagen.
-
-Reproduktionstechnik - Elektronische Bildverarbeitung:
-
-Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Sensitometrie (Dichtemessung der Produkte). Farbreproduktion (Herstellung, Standardisierung, Qualitätskontrolle, Qualitätssicherung). Scannertechnik. (Herstellen von Farbauszügen). Elektrische Foto- und Tonwertkorrekturen. Elektrische Ganzseitenmontage.
-
-Reproduktionstechnik - Rechnerunterstützte Verarbeitungstechnik:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Tonwertberichtigung, Farbwertberichtigung. Erstellen von Rasterprogrammen.
-
-Reproduktionstechnik - Technische Arbeitsaufbereitung:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel Materialien (Anwendung, Bedienung, Wartung). Sensitometrie (Dichtemessung der Vorlagen, Farbdichtemessung, integrierte Rastermessung). Vorgaben für die Fertigungsbereiche, Datenaufbereitung für Fertigungsbereiche.
-
-Reproduktionstechnik - Andruckersatzverfahren:
-
-Verfahrensmerkmale. Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Farbprüfverfahren. Standardisierung. Qualitätskontrolle, Qualitätssicherung. Herstellen von Prüfdrucken.
-
-Druckformtechnik - Hochdruckformenherstellung:
-
-Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Druckformen (Arten, Herstellung, Korrekturmöglichkeiten).
-
-Druckformtechnik - Manuelle Techniken:
-
-Reinzeichnungen. Schablonen. Kopiervorlagen. Korrekturmöglichkeiten (Schwarzweißretusche, Farbretusche). Submontage, Fotomontage. Standardisierung. Qualitätskontrolle, Qualitätssicherung.
-
-Druckformtechnik - Andruckersatzverfahren:
-
-Herstellungsverfahren. Herstellen von Prüfdrukken.
-
-Qualitätskontrolle.
-
-Druckformtechnik - Andruck:
-
-Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Herstellen von Andrucken (einfarbig, mehrfarbig).
-
-Druckformtechnik - Handkupferdruck:
-
-Qualitätsmerkmale, Qualitätskontrolle. Herstellen von Druckformen; Herstellen von Drucken mit Handkupferdruckmaschinen.
-
-Druckformtechnik - Aufkupferung und Verchromung:
-
-Qualitätskontrolle, Qualitätssicherung. Durchführung von Aufkupferung und Verchromung von Tiefdruckzylindern.
-
-Druckformtechnik - Tiefdruckzylinderherstellung:
-
-Qualitätskontrolle, Qualitätssicherung. Herstellen von Montagen (Seitenmontage, Bogenmontage); Herstellen von Tiefdruckzylindern (einfarbig, mehrfarbig).
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Fertigungsmethoden in allen Bereichen des grafischen Gewerbes und der grafischen Industrie, die Häufigkeit ihrer Anwendung in der Praxis, der Beitrag zur systematischen Einführung in die praktischen Probleme der Reproduktions- und Drucktechnik, der Beitrag zur Förderung des integrativen Denkens beim Zusammenführen der Fertigungsbereiche sowie die vorhandene Ausstattung. Dem Stand der Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von großer Wichtigkeit.
-
-Die effiziente Arbeit in der Gruppe, die sorgfältige Behandlung der Materialien, Geräte, Maschinen und Hilfsmittel und die Einhaltung der Sicherheitsvorschriften werden zweckmäßigerweise durch einführende Hinweise und durch lenkendes Eingreifen gewährleistet.
-
-Das Ausmaß der Übungen beträgt im IV. Jahrgang 12 Wochenstunden, im V. Jahrgang 10 Wochenstunden.
-
-- 18. MESS- UND PRÜFTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die für die berufliche Praxis des Fachgebietes wesentlichen Meß- und Prüfaufgaben selbständig und sorgfältig ausführen sowie kritisch auswerten können. Er soll die für die jeweilige Aufgabe geeignetsten Methoden und Geräte unter Beachtung der Sicherheitserfordernisse auswählen können. Er soll Untersuchungsberichte zusammenstellen und auswerten sowie die Ergebnisse interpretieren können.
-
-Lehrstoff:
+Legierungen; Zustandsdiagramme. Wärmebehandlung, Oberflächenschutz. Werkstoffprüfung. Spanlose Fertigung (Gießen, Schneiden, Walzen, Ziehen, Biegen, Richten, Schweißen, Löten, Kleben, Schneiden, Stanzen, Tiefziehen). Spanende Fertigung (Verfahren, Werkzeuge). Vorrichtungen.
 
 III. Jahrgang (3 Wochenstunden):
 
-Papierprüfung:
+Werkzeugmaschinen:
 
-Mechanische Papierprüfung (Laufrichtung, Masse, Dicke, Dichte, Dehnung, Festigkeit). Oberflächenprüfung (Mikrokonturtest, Leimung, Rupfverhalten).
+Bohr-, Dreh-, Fräs- und Schleifmaschinen; CNC-Maschinen. Elektroerodieranlagen (Senkerodieren, Drahterodieren).
 
-Rechnerunterstützte Prüfungen:
+Werkstück- und Werkzeugtransport:
 
-Prüfungen mit statistischer Auswertung (paarweiser Vergleich, Dichtemessung). Bestimmung der Rasterprozente des Weißgrades,
+Magazine und Speicher, Greifereinrichtungen,
 
-Linearität von Densitometern.
+Transporteinrichtungen.
 
-Chemische Untersuchungen:
+Kunststoffverarbeitung:
 
-Infrarotspektroskopie. Eisenbestimmung (gravimetrisch, volumetrisch). Papierasche (Anteil, Zusammensetzung).
+Diskontinuierliche Verfahren (Gießen, Pressen, Spritzpressen, Spritzgießen, Hohlkörperblasen). Maschinen, Werkzeuge; Prozeßoptimierung.
 
-Zellstoffanalyse. Wasserhärte.
+IV. Jahrgang (2 Wochenstunden):
 
-Mikroskopische Untersuchungen:
+Kunststoffverarbeitung:
 
-Stereomikroskopie, Durchlichtmikroskopie, Auflichtmikroskopie. Korrektion der Objektive. Numerische Apertur. Messungen.
+Kontinuierliche Verfahren (Extrudieren , Kalandrieren, Lamieren, Gießen). Schäumen. Faserverstärkte Systeme. Verbundstoffe. Maschinen, Werkzeuge; Prozeßoptimierung.
 
-IV. Jahrgang (3 Wochenstunden):
+Kunststoffbearbeitung:
 
-Papierprüfung:
-
-Saugfähigkeit, Glätte, Biegefestigkeit.
-
-Bedruckbarkeitsprüfung:
-
-Rupffestigkeit, Farbübertragung, Trocknungsverhalten. Erkennen von
-
-Kunststoffgrundtypen. Lösemitteluntersuchung.
-
-Farbprüfung:
-
-Masse, Dichte; Viskosität; Echtheiten von Druckformen,
-
-Färbevermögen.
-
-Produktprüfung:
-
-Echtheit von Drucken. Festigkeit von Buchblöcken.
-
-Fotomechanische Prozesse:
-
-Gradationskurve, Schwarzschildeffekt. Farbempfindlichkeit. Rasterkennlinie. Tonwertübertragung. Luxgebirge, Indikatrix.
-
-Farbmessung:
-
-Spektralfarbmessung, Dreibereichs-Farbmessung, Farbdichtemessung.
+Halbzeug. Spanlose Fertigung (Warmformen, Prägen, Schweißen, Kleben, Fügen, Trennen). Spanende Fertigung (Verfahren, Werkzeuge). Nachbehandlung (Bedrucken, Metallisieren, Beschichten).
 
 V. Jahrgang (2 Wochenstunden):
 
-Integration:
+Aufbereitung und Rezyklierung von Kunststoffen:
 
-Papierprüfungen, rechnerunterstützte Prüfungen, chemische Untersuchungen, mikroskopische Untersuchungen, Farbprüfungen, Bedruckbarkeitsprüfungen, Produktprüfungen, Prüfungen fotomechanischer Prozesse und Farbmessungen im Rahmen komplexer Aufgabenstellungen.
+Rezepturen, Homogenität, Reinheit. Verfahren (Mischen, Granulieren, Zerkleinern, Trennen). Maschinen; Prüfung.
+
+Automation und Prozeßdatenerfassung:
+
+Meßgrößen (Druck, Temperatur, Zeit), Rechnergestützte Fertigung
+
+(CAM, CIM, Simulation, Prognose, Einstellungsoptimierung). Stoff- und Energiebilanzen.
+
+Qualitätssicherung:
+
+Aufgaben, Maßnahmen, Qualitätsregelkarten, Stichproben- und Auswerteverfahren. Qualitätsmanagement.
+
+Sonderbearbeitungsverfahren:
+
+Anwendung von Laserstrahlen, Elektronenstrahlen,
+
+Flüssigkeitsstrahlen, Ultraschall.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in die praktischen Probleme der Meß- und Prüftechnik sowie die vorhandene Laboratoriumsausstattung. Dem Stand der Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von größter Wichtigkeit.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der Fachrichtung. Daher wird zB im Themenbereich „Werkstoffe'' die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten. Der technischen Entwicklung entsprechend kommt im Themenbereich „Nichtmetallische Werkstoffe'' der Kunststoffverarbeitung besondere Bedeutung zu.
 
-Manche Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretisch-technischen Pflichtgegenständen. Besonders wertvoll sind Übungen, die den Lehrstoff mehrerer Themenbereiche oder Unterrichtsgegenstände anwenden.
+Als besonders nützlich erweist sich im Zusammenwirken mit den Lehrern der Pflichtgegenstände „Konstruktionsübungen'', „Betriebslaboratorium'' und „Werkstättenlaborium'' die ausführliche Behandlung von Problematiken der flexiblen Automatisierung. Der Unterricht baut unter Beachtung des aktuellen Standes der Technik auf Vorkenntnissen aus den Pflichtgegenständen „Polymerphysik und Kunststoffprüfung'' sowie „Technische Chemie und Polymerchemie'' auf.
 
-Die effiziente Arbeit in der Gruppe, die sorgfältige Behandlung der Geräte und die Einhaltung der Sicherheitsvorschriften werden zweckmäßigerweise durch einführende Hinweise und durch lenkendes Eingreifen gewährleistet.
+Bei 2 Wochenstunden im I. Jahrgang entfällt das Lehrstoffkapitel „Begriffe''.
 
-Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolles und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
-
-Das durchschnittliche Ausmaß der Übungen beträgt im III. und IV. Jahrgang je zwei Wochenstunden, im V. Jahrgang eine Wochenstunde.
-
-19. BETRIEBSTECHNIK
+- 16. MASCHINEN- UND WERKZEUGBAU
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll Methoden der Analyse, Planung, Durchführung und Kontrolle auf die einzelnen Bereiche grafischer und verwandter Betriebe anwenden und den Einsatz der Produktionsmittel unter Beachtung von Umweltaspekten optimieren können.
+Der Schüler soll die in der Fachrichtung gebräuchlichen Maschinenelemente unter Berücksichtigung einschlägiger Normen und im Hinblick auf wirtschaftliche Fertigung praxisbezogen berechnen und gestalten können.
+
+Er soll die Wirkungsweise und das Betriebsverhalten von Maschinen, Werkzeugen, Vorrichtungen und Anlagen für die Verarbeitung von Kunststoffen kennen.
 
 Lehrstoff:
 
 II. Jahrgang (2 Wochenstunden):
 
-Betriebliche Strukturen:
+Verbindungs- und Rohrleitungselemente:
 
-Klein-, Mittel- und Großbetriebe; Spezialisierungsgrad;
+Lösbare Verbindungen mit Sicherungselementen. Nicht lösbare Verbindungen. Rohre (Bauarten und Normbezeichnungen), Rohrverbindungen.
 
-innerbetriebliche Funktionen.
+Hydraulik und Pneumatik:
 
-Fertigungsbereich:
+Druck; Betriebsmittel. Hydraulische und pneumatische Antriebe.
 
-Organisation (kaufmännisch, technisch), Arbeitsabläufe.
+Bauelemente.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang (3 Wochenstunden):
 
-Fertigungsbereich:
+Elemente der drehenden Bewegung:
 
-Druckvorstufe (Arbeitsabläufe, Prozeßsteuerung, Qualitätskontrolle). Druck (Arbeitsabläufe, Prozeßsteuerung, Qualitätskontrolle; Umweltschutz).
+Achsen, Wellen; Lager; Kupplungen.
 
-Produktionsmittel:
+Federelemente:
 
-Druckvorstufe (Werkzeuge, Geräte, Einrichtungen, Maschinen;
+Biegefeder, Torsionsfeder, Gasfeder; Silentelemente.
 
-Arbeitsbehelfe). Druck (Werkzeuge, Geräte, Einrichtungen, Maschinen;
+Getriebe:
 
-Arbeitsbehelfe).
+Zahnradgetriebe, Stufenlose Getriebe; Zugmittelgetriebe;
 
-Materialien:
+Hebelgetriebe, (Greifer, Schließeinheiten).
 
-Werkstoffe, Hilfsstoffe, Betriebsstoffe.
+Maschinenkunde:
+
+Grundlagen von Kraft- und Arbeitsmaschinen.
 
 IV. Jahrgang (2 Wochenstunden):
 
-Fertigungsbereich:
+Diskontinuierliche Kunststoffverarbeitung:
 
-Druckweiterverarbeitung und Endfertigung (Formen, Arbeitstechniken,
-
-Wirtschaftlichkeit; Umweltschutz).
-
-Produktionsmittel:
-
-Druckweiterverarbeitung (Werkzeuge, Geräte, Maschinen); Integrierte
-
-Systeme.
+Pressen, Spritzgießmaschinen, Hohlkörperblasanlagen, (Aufbau, Wirkungsweise, Betriebsverhalten). Werkzeuge (Auslegung, Angußgestaltung, Temperierung, Entformungsmechanismen, Bauarten). Automationsmodule. Rechnungsgestützte Fertigung. Galvanoformen. Konstruktionsregeln. Berechnung, Entwurf, Dokumentation.
 
 V. Jahrgang (2 Wochenstunden):
 
-Verwandte Wirtschaftszweige:
+Kontinuierliche Kunststoffverarbeitung:
 
-Zulieferindustrie (Geräte, Maschinen, Materialien). Werbewirtschaft
-
-(Struktur, Fachvokabular).
-
-Qualitätssteuerung:
-
-Kriterienkatalog, Fehlerminimierung.
+Extruder, Kalander, Beschichtungsanlagen (Aufbau, Wirkungsweise, Betriebsverhalten). Werkzeuge (Auslegung, Temperierung, Bauarten); Nachfolgeeinrichtungen. Rechnungsgeschützte Fertigung (CAM, CIM). Konstruktionsregeln. Berechnung, Entwurf, Dokumentation.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl sind die Anforderungen der beruflichen Praxis im grafischen Bereich, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen sowie bildlicher Darstellungen.
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zur systematischen Erarbeitung der Funktionen der Maschinenelemente innerhalb der Gesamtkonstruktion und in die Berechnungsmethoden sowie die Vielseitigkeit der aufzuzeigenden und zu bewertenden Problemlösungen. Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik'' und „Fertigungstechnik und Kunststoffverarbeitung'' erforderlich.
 
-- 20. STILKUNDE UND GRAFISCHE KÜNSTE
+Anschauliche Beispiele fördern das Verständnis. Die Praxisnähe des Unterrichtes wird durch Verwenden von Modellen und Abbildungen und durch Aufgabenlösung unter Zuhilfenahme der EDV und praxisüblicher Unterlagen erhöht.
+
+- 17. VERFAHRENS- UND UMWELTTECHNIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer und schöpferischer Situationen im Verlauf der europäischen Geschichte kennen. Er soll die Wesenszüge der Stilepochen in der bildenden Kunst und im Kunstgewerbe, die Entstehung der Produkte und Techniken im Fachgebiet sowie das kunsthistorische Fachvokabular kennen und auf Aufgaben der Praxis anwenden können. Er soll typische Formelemente erfassen können.
+Der Schüler soll die für die Fachrichtung bedeutsamen Methoden der Verfahrenstechnik kennen.
+
+Er soll die Verfahren und Rechtsgrundlagen der Vermeidung und Weiterverwertung von Abfällen unter Berücksichtigung größtmöglicher Schonung der Ressourcen sowie der Reinhaltung von Luft, Wasser und Boden auswählen und anwenden können.
 
 Lehrstoff:
 
 III. Jahrgang (2 Wochenstunden):
 
-Theorie der Kunst:
+Chemische Verfahrenstechnik:
 
-Einteilung, Begriffe. Sonderstellung des Kunstgewerbes.
+Reaktionen; Reaktoren (Bauart, Wirkungsweise). Chemische und
 
-Gestaltungsprinzipien, Techniken und Produkte:
+physikalische Stofftrennung. Reinigung.
 
-Altertum; Mittelalter; Neuzeit (Renaissance, Barock, Rokoko, Empire, Klassizismus, Romantik, Realismus, Idealismus, Historismus, Impressionismus, Symbolismus, Jugendstil, Wegbereiter der Moderne;
+Thermische Verfahrenstechnik:
 
-Expressionismus, Kubismus, Surrealismus, Dadaismus;
+Stoffaustausch (Destillation, Rektifikation, Adsorption, Desorption, Extraktion, Absorption, Trocknung, Kristallisation).
 
-Gegenwartsströmungen). Wechselbeziehungen zur bildenden Kunst und zur Sozialgeschichte.
+Wärmeaustausch.
+
+Mechanische Verfahrenstechnik:
+
+Stoffsysteme. Speichern, Lagern, Fördern, Mischen, Zerkleinern,
+
+Kompaktieren. Mechanische Stofftrennung.
+
+IV. Jahrgang (2 Wochenstunden):
+
+Biologische Verfahrenstechnik:
+
+Mikrobiologie (Begriffe, Systematik), biogene Makromoleküle. Organismen (Ernährung, Wasserhaushalt, Stoffproduktion); Mikroorganismen (Züchtung, Wirkungsweise). Bioreaktionen. Natürliche Stoffkreisläufe.
+
+Anlagenbau:
+
+Grundlagen. Konzeption, Planung, Betrieb (Sicherheit, Störfall),
+
+Flußdiagramme.
+
+V. Jahrgang (2 Wochenstunden):
+
+Abfallwirtschaft:
+
+Begriffe. Aufkommen, Vermeidung, Verwertung, Logistik. Rückstandsentsorgung (Reststoff-Aufschluß, Deponie, Verbrennung, Abwasserreinigung, Abluftreinigung, Schlammentsorgung). Einschlägige Rechtsnormen. Umweltverträglichkeitsprüfung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst und Kunstgewerbe im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf das Fachgebiet. Die Praxisnähe wird durch Lösung spezifischer Anwendungsbeispiele erhöht. Zu rechtzeitiger Bereitstellung von Vorkenntnissen ist die Absprache mit den Lehrern der Pflichtgegenstände „Mechanik'', „Fertigungstechnik und Kunststoffverarbeitung'', „Technische Chemie und Polymerchemie'' und „Chemisch-physikalisches Laboratorium'' erforderlich.
 
-Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte und Sozialkunde''.
-
-Die Bildungs- und Lehraufgabe erfordert die Ausgewogenheit zwischen allgemeinkulturellen Tendenzen und fachspezifischen Ausprägungen.
-
-- 21. FACHKUNDE UND WERKSTÄTTE
+- 18. ELEKTROTECHNIK UND ELEKTRONIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll facheinschlägige Erzeugnisse des grafischen Bereiches unter Bedachtnahme auf die Eigenschaften der Werk-, Betriebs- und Hilfsstoffe selbständig herstellen können.
-
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Der Schüler soll die für die Fachrichtung bedeutsamen Gesetze der Elektrotechnik und der industriellen Elektronik sowie die Bauarten, die Wirkungsweise und das Betriebsverhalten von elektrischen Betriebsmitteln kennen. Er soll die einschlägigen Vorschriften, Normen und Sicherheitsmaßnahmen kennen und beachten.
 
 Lehrstoff:
 
-I. Jahrgang (21 Wochenstunden):
+II. Jahrgang (2 Wochenstunden):
 
-Grundausbildung:
+Begriffe:
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Bereiche des grafischen Gewerbes (Druckvorstufe, Druck, Endfertigung).
+Größen und Einheiten. Feldbegriff. Stromarten.
 
-Typografik:
+Gleichstromtechnik:
 
-Typografische Regeln, typografisches Maßsystem, Satzarten (Reihensatz, Gedichtsatz, Tabellensatz, Fraktursatz). Teilungsregeln, Korrekturzeichen, Korrekturlesen. Gestalten von Drucksorten, Skizzierübungen. Herstellen von einfachem Satz. Bedruckstoff, Druckfarbe. Korrekturabzüge. Titelsatz (Aufgaben, Verfahrensmerkmale. Maschinen und Geräte für Aufnahme und Verarbeitung, Materialien).
+Stromleitung in Metallen. Begriffe, Gesetze, Schaltungen von
 
-Siebdruck - Siebdruckformenherstellung:
+Widerständen und Spannungsquellen.
 
-Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Schneide- und Kopiermaterialien, Reinigungsmittel). Siebdruckrahmen (Bespannung, Reinigung). Siebdruckschablonen (Arten, Herstellung). Kopiervorlagen (Arten, Herstellung).
+Elektroinstallationen:
 
-Siebdruck - Handsiebdruck:
+Isolierte Leitungen, Installationsmaterial, Schutzmaßnahmen.
 
-Maschinen und Geräte (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe). Drucke mit dem Handsiebdrucktisch.
+Wechselstromtechnik:
 
-Druck - Andruck und Kleinoffsetdruck:
+Begriffe, Kennwerte (Spitzenwert, Effektivwert, Mittelwert, Gleichrichtmittelwert). Gesetze. Schaltungen.
 
-Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe, Reinigungsmittel). Flachdruckformen (Arten, Behandlung). Farbmischungen. Andrucken mit Flachbett-Andruckpressen. Drucken mit Kleinoffsetdruckmaschinen.
+III. Jahrgang (2 Wochenstunden):
 
-Druck - Hochdruck:
+Elektromotorische Antriebe:
 
-Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe, Reinigungsmittel). Hochdruckformen (Arten, Behandlung). Drucken von Merkantildrucksorten mit Tiegeldruckpressen.
+Leistungsermittlung, Betriebsverhalten, Auswahlkriterien.
 
-Reproduktionstechnik/Druckformtechnik - Manuelle Techniken:
+Bauelemente der Elektronik:
 
-Herstellen von Druck- und Kopiervorlagen. Arbeitstechniken (Feder, Pinsel, Schneidemesser, Schaber). Retuschearbeiten (Negativretusche, Positivretusche).
+Passive und aktive Bauelemente (Aufbau, Wirkungsweise, Kennlininen, Anwendungen).
 
-Reproduktionstechnik/Druckformtechnik - Fotomechanische Bildverarbeitung:
+Mikrocomputertechnik:
 
-Aufgaben, Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Licht- empfindliche Materialien (Aufbau, Verarbeitung), fotochemische Materialien (Verwendung, Entsorgung). Sensitometrie, Densitometrie. Herstellen von Kopiervorlagen mit Kamera, Kontaktkopiergerät, Vergrößerungsgerät (Schwarzweiß-Reproduktionen, Strich-, Halbton-, Rasteraufnahmen, Farbstrichaufnahmen).
-
-Reproduktionstechnik/Druckformtechnik - Hochdruckformenherstellung:
-
-Druckformenmaterial (Arten, Eigenschaften, Behandlung). Kopierverfahren. Druckformenherstellung (Ätzverfahren, Auswaschverfahren).
-
-Reproduktionstechnik/Druckformtechnik - Andruck:
-
-Maschinen (Bedienung, Wartung). Druckmaterial (Bedruckstoff, Farbe). Herstellen von Andrucken.
-
-Reproduktionstechnik/Druckformtechnik - Handkupferdruck:
-
-Druckformen (Arten, Material, Eigenschaften, Behandlung). Formenherstellung (manuell, fotochemisch). Druckmaschinen (Bedienung, Wartung). Herstellen von Handkupferdrucken.
-
-II. Jahrgang (16 Wochenstunden):
-
-Typografik - Titelsatz:
-
-Skizzieren von Schriften, Entwurf (Technik, Werkzeuge, Materialien). Herstellen von Buchtiteln, Titelbogen, Kleinplakaten, Inseraten.
-
-Typografik - Montage:
-
-Aufgaben, Verfahrensmerkmale. Klebemontagen (Text, Bild), Klebeumbruch. Gestaltungsaufgaben mit Schrift, Bild und Logo.
-
-Typografik - Fotosatz-Akzidenzsatzsysteme:
-
-Aufgaben, Verfahrensmerkmale. Maschinen und Geräte für Satz und Verarbeitung (Bedienung, Wartung). Satzregeln. Fremdsprachensatz. Korrekturlesen. Arbeitsvorbereitung. Herstellen von Merkantil- und Werbedrucksorten.
-
-Typografik - Fotosatz-Mengensatzsysteme:
-
-Aufgaben, Verfahrensmerkmale. Maschinen und Geräte (Bedienung, Wartung). Arbeitsvorbereitung (Satzspiegel, Manuskriptberechnung).
-
-Werksatz. Kamera- und Kontaktarbeiten.
-
-Siebdruck - Siebdruckformherstellung:
-
-Fotomechanische Schablonenherstellung (Beschichtung, Kopie, Entwicklung). Herstellen von mehrfarbigen Kopiervorlagen (Kontaktkopie, Montage). Geräte und Maschinen (Bedienung, Wartung).
-
-Siebdruck - Handsiebdruck:
-
-Farbmischen. Druck von mehrfarbigen Arbeiten.
-
-Siebdruck - Maschineller Siebdruck:
-
-Maschinen und Geräte (Bedienung, Wartung). Drucken von mehrfarbigen
-
-Arbeiten. Passerarbeiten.
-
-Druck - Bogenmontage:
-
-Herstellen von Kopiervorlagen. Seiten- und Bogenmontage (einfarbig, mehrfarbig). Farb- und Anhaltskopie. Montage- und Ausschußschema
-
-(Falzarten, Stanzmontagen, Registersysteme).
-
-Druck - Flachdruckformenherstellung:
-
-Geräte (Bedienung, Wartung). Materialien (Druckplatten, Verarbeitungschemie). Kopie (Belichtung, Aus- und Einbelichtung, Entwicklung). Meß- und Kontrollelemente. Standardisierting. Qualitätskontrolles Qualitätssicherung.
-
-Druck - Hochdruck:
-
-Drucken mehrfarbiger Arbeiten mit Tiegeldruckpressen.
-
-Sonderarbeiten mit Tiegeldruckpressen (Stanzen, Rillen, Prägen Numerieren, Perforieren).
-
-Druck - Endfertigung:
-
-Druckweiterverarbeitung (Schneiden, Falzen, Zusammentragen, Binden). Geräte und Maschinen (Bedienung, Wartung).
-
-Reproduktionstechnik - Fotomechanische Bilderverarbeitung:
-
-Herstellen von ein- und mehrfarbigen Reproduktionen. Herstellen von Projektionen (einfarbig, mehrfarbig). Fotomechanische Montagen (Einkopierung, Auskopierung, Umkopierung, Zusammenkopierung).
-
-Reproduktionstechnik - Rechnerunterstützte Verarbeitungstechnik:
-
-Rechnerunterstützte Geräte für Strichaufnahmen und Rasteraufnahmen (Bedienung, Programmierung). Rechnerunterstützte Anwendungstechnik zur Ermittlung der Belichtungszeit, zur Diagrammerstellung und zur Diagrammauswertung. Entwicklungsmaschinen (Bedienung, Steuerung, Wartung). Entwicklungschemie (Kontrolle, Steuerung, Regenerierung, Entsorgung).
-
-Reproduktionstechnik - Andruckersatzverfahren:
-
-Herstellungsverfahren (Arten, Merkmale, Anwendung). Geräte
-
-(Bedienung, Wartung). Herstellen von Prüfdrucken.
-
-Druckformtechnik - Manuelle Techniken:
-
-Herstellen von Druckvorlagen, Kopiervorlagen und Reinzeichnungen.
-
-Arbeitstechniken (Schneiden, Zeichnen). Schriftformen. Retusche (Ton- und Farbwertkorrektur).
-
-Druckformtechnik - Fotochemische Bildverarbeitung:
-
-Strichaufnahmen, Rasteraufnahmen. Farbreproduktionen. Kontaktarbeiten (Einkopierung, Auskopierung, Umkopierung, Nutzenherstellung). Meßtechnik (Aufgaben, Verfahren).
-
-Druckformtechnik - Andruckersatzverfahren:
-
-Herstellungsverfahren (Arten, Merkmale, Anwendung). Geräte
-
-(Bedienung, Wartung). Herstellen von Prüfdrucken.
-
-Druckformtechnik - Andruck:
-
-Herstellen von Andrucken (einfarbig, mehrfarbig).
-
-Druckformtechnik - Aufkupferung und Verchromung:
-
-Aufgaben, Verfahrensmerkmale. Galvanische Bäder (Ansatz, Analyse, Entsorgung). Tiefdruckzylinder (Aufkupferung, Verchromung, mechanische Bearbeitung). Meßtechnik (Oberflächenrauhigkeit, Ätztiefe, Umfang).
-
-Druckformtechnik - Tiefdruckzylinderherstellung:
-
-Aufgaben, Verfahrensmerkmale. Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Herstellen von Kopiervorlagen (einfarbig). Konversionsverfahren. Pigmentpapier (Kopie, Übertragung, Atzung). Andruck.
-
-III. Jahrgang (15 Wochenstunden):
-
-Typografik - Fotosatz-Akzidenzsatzsysteme:
-
-Arbeitsvorbereitung, Datenerfassung, Datenverarbeitung, Datenausgabe. Typografisches Entwerfen. Ganzseitengestaltung.
-
-Typografik - Fotosatz-Mengensatzsysteme:
-
-Planung und Durchführung von Projektarbeiten. Arbeitsvorbereitung, Datenerfassung, Datenverarbeitung, Datenausgabe. Umbrechen, Ganzseitengestaltung.
-
-Siebdruck - Maschineller Siebdruck:
-
-Arbeitsvorbereitung. Spezielle Bedruckstoffe (Arten, Eigenschaften, Verwendung, drucktechnische Behandlung). Spezialgebiete (Plakatdruck, Rasterdruck, Leiterplattendruck, Abbziehbilderdruck, Haftetikettendruck, Stufendruck, Runddruck).
-
-Druck - Kopiermaschinen:
-
-Aufgaben, Verfahrensmerkmale. Rechnergesteuerte Kopiermaschinen
-
-(Aus- und Einbelichtung, Bogeneinteilung, Stanzmontage). Erstellen
-
-von Kopierprogrammen.
-
-Druck - Bogenoffsetdruck:
-
-Aufgaben, Verfahrensmerkmale. Bogenoffsetdruckmaschinen (Einstellung und Bedienung, Wartung, Baugruppen, Zusatzeinrichtungen). Arbeitsvorbereitung. Druck von ein- und mehrfarbigen Andrucken und Auflagen. Standardisierung. Qualitätskontrolle, Qualitätssicherung.
-
-Druck - Hochdruck:
-
-Andruck (einfarbig, mehrfarbig), Auflagendruck (einfarbig, mehrfarbig). Flexodruck (Aufgaben, Verfahrensmerkmale);
-
-Flexodruckmaschinen (Aufbau, Bedienung, Wartung);
-
-Flexodruck-Einpaßgeräte (Aufbau, Bedienung, Wartung).
-
-Druck - Originaldruckgraphik:
-
-Aufgaben, Verfahrensmerkmale, Maschinen und Geräte (Bedienung, Wartung). Druckformen (Herstellung, Behandlung). Herstellen von Drucken.
-
-Reproduktionstechnik - Elektronische Bildverarbeitung:
-
-Scannertechnik (Verfahren, Systeme, Geräte). Herstellen von Farbauszügen (Gradation, Schwarzreduktion, Bunt- und Unbuntaufbau). Elektronische Farb- und Tonwertkorrektur. Elektronische Ganzseitenmontage.
-
-Reproduktionstechnik - Rechnergesteuerte Verarbeitungstechnik:
-
-Rechnerunterstützte Maskenherstellung. Rechnerunterstützte Farb- und Tonwertkorrektur.
-
-Reproduktionstechnik - Fotomechanische Bildverarbeitung:
-
-Herstellen von Ganzseitenmontagen.
-
-Reproduktionstechnik - Technische Arbeitsaufbereitung:
-
-Herstellen von reproduktionsreifen Standtableaus. Herstellen von reproduktionsreifen Zweitvorlagen.
-
-Reproduktionstechnik - Andruckersatzverfahren:
-
-Herstellen von Prüfdrucken. Qualitätskontrolle, Qualitätssicherung.
-
-Druckformtechnik - Manuelle Techniken:
-
-Herstellen mehrfarbiger Kopiervorlagen, Farbauszugverfahren. Farb- und Tonwertkorrektur (manuell, fotomechanisch). Farbkorrektur von Farbvorlagen und Farbduplikaten. Gestaltung von Schriftformen.
-
-Druckformtechnik - Fotomechanische Bildverarbeitung:
-
-Zusammenkopieren mehrfarbiger Seiten. Herstellen von Submontagen. Herstellen von Farbduplikaten.
-
-Druckformtechnik - Elektronische Bildverarbeitung:
-
-Scannertechnik (Verfahren, Systeme, Geräte). Herstellen von
-
-Farbauszügen. Elektronische Farb- und Tonwertkorrektur. Elektronische
-
-Ganzseitenmontage.
-
-Druckformtechnik - Technische Arbeitsaufbereitung:
-
-Herstellen von reproduktionsreifen Standtableaus. Herstellen von
-
-reproduktionsreifen Zweitvorlagen.
-
-Druckformtechnik - Andruckersatzverfahren:
-
-Herstellen von Prüfdrucken. Qualitätskontrolle,
-
-Qualitätssicherung.
-
-Druckformtechnik - Aufkupferung und Verchromung:
-
-Galvanische Bäder (Kontrollelemente, Standardisierung, Qualitätskontrolle). Aufkupfern (Grundaufkupferung, Hautaufkupferung). Verchromen. Mechanische Bearbeitung (Schleifen, Polieren).
-
-Druckformtechnik - Tiefdruckzylinderherstellung:
-
-Herstellen von Kopiervorlagen (mehrfarbig). Herstellen von Abtastvorlagen (Opalfilme, ein- und mehrfarbig). Tiefdruckzylinder (Ätzung, Gravur, Korrektur). Verpackungstiefdruck, Wertpapierdruck. Meß- und Kontrollelemente. Standardisierung. Qualitätskontrolle, Qualitätssicherung.
+Mikroprozessoren. Speicher. Bussysteme. Schnittstellen.
 
 Didaktische Grundsätze:
 
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, den Funktionen, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretischtechnischen Unterrichtsgegenstände von besonderer Wichtigkeit. Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisung für die einzelnen Arbeitsschritte erhöht.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes. Zweckmäßigerweise wird von den im Pflichtgegenstand „Physik und angewandte Physik'' erworbenen Vorkenntnissen ausgegangen. Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
 
-Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht. Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+- 19. MESS-, STEUERUNGS- UND REGELUNGSTECHNIK
 
-22. PFLICHTPRAKTIKUM
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die Fachrichtung bedeutsamen Verfahren der Meß-, Steuerungs- und Regelungstechnik sowie die Bauarten und die Wirkungsweise der in der Praxis verwendeten Geräte kennen. Er soll die einschlägigen Vorschriften und Normen kennen und beachten.
+
+Lehrstoff:
+
+IV. Jahrgang (2 Wochenstunden):
+
+Meßgeräte:
+
+Kenngrößen von Meßgeräten. Meßwertaufnehmer, Meßwertumformung und
+
+-übertragung. Meßketten.
+
+Analoge Meßverfahren:
+
+Verfahren für elektrische und nichtelektrische Größen.
+
+Digitaltechnik:
+
+Logische Verknüpfungen. Codierung. Digitale Meßverfahren (Meßverfahren für Zählgrößen, Analog-Digital-Wandler, Digital-Analog-Wandler).
+
+Steuerungstechnik:
+
+Unterscheidungsmerkmale und Grundstrukturen von Steuerungen.
+
+Gesetzmäßiges Erfassen von Steuerungsaufgaben.
+
+V. Jahrgang (2 Wochenstunden):
+
+Steuerungstechnik:
+
+Elektromechanische, elektronische, pneumatische und hydraulische
+
+Steuerungssysteme. Programmierbare Steuerungen.
+
+Regelungstechnik:
+
+Regelgröße, Führungsgröße, Störgröße, Regelabweichung, Regelkreis, Regler, Regelstrecke. Regelkreisglieder (Arten, Zeitverhalten, Kennlinien). Stabilitätskriterien und Optimierung von Regelkreisen.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Zweckmäßigerweise wird von den im Pflichtgegenstand „Elektrotechnik und Elektronik'' erworbenen Vorkenntnissen ausgegangen.
+
+Zur rechtzeitigen Bereitsstellung von Vorkenntnissen ist die Absprache mit den Lehrern der Pflichtgegenstände „Betriebslaboratorium'' und „Werkstofflaboratorium'' erforderlich.
+
+- 20. WIRTSCHAFTLICHE BILDUNG UND BETRIEBSTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll volkswirtschaftliche, ökologische und betriebliche Problemstellungen sowohl vom Standpunkt des Produzenten als auch des Konsumenten unter Beachtung der Wechselbeziehungen zwischen technischen und wirtschaftlichen Überlegungen beurteilen können. Er soll Managementfunktionen (Organisation, Planung, Kommunikation, Menschenführung) kennen. Er soll die Lösung betrieblicher Aufgaben mit dem optimalen Einsatz der Produktionsfaktoren (Mensch, Rohstoffe, Energie, Betriebsmittel, Information, Umwelt) anstreben. Der Schüler soll elementare kaufmännische und betriebstechnische Aufgaben durchführen können.
+
+Lehrstoff:
+
+IV. Jahrgang (2 Wochenstunden):
+
+Volkswirtschaft:
+
+Volkswirtschaftliche und weltwirtschaftliche Produktionsfaktoren, ökologische Aspekte. Wirtschaftssysteme, Konjunkturzyklen, Unternehmensformen. Außenhandel.
+
+Betriebswirtschaft:
+
+Finanzwirtschaft des Unternehmens, Zahlungsmittel und Zahlungsverkehr.
+
+Betriebliches Rechnungswesen:
+
+Prinzip der doppelten Buchhaltung. Kostenrechnung (Betriebsabrechnung mit Voll- und Teilkosten), Vor- und Nachkalkulation, Deckungsbeitragsrechnung. Betriebliche Kennzahlen. Wirtschaftlichkeitsrechnungen, Investitionsrechnung und Risikoanalysen.
+
+V. Jahrgang (2 Wochenstunden):
+
+Betriebsorganisation:
+
+Aufbau- und Ablaufstruktur.
+
+Fertigungsplanung:
+
+Umweltschonende, rohstoff- und energiesparende Produktion. Arbeitsvorbereitung, Logistik und Materialbewirtschaftung, Lager, Handling- und Transportsysteme. Projektorganisation, Systemengineering und Netzplantechnik.
+
+Qualitätssicherung:
+
+Qualitätsprüfung und Qualitätsmanagement.
+
+Motivation:
+
+Menschenführung (Delegation, Information, Motivationsfaktoren, Beurteilung; Führungsstile). Ingenieurverantwortung.
+
+Didaktische Grundsätze
+
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum wirtschaftlichen Denken als Konsument und Produzent. Die integrative Bildungs- und Lehraufgabe erfordert die Darstellung wirtschaftlicher Vorgänge in ihrem ökologischen Umfeld sowie die Betonung volkswirtschaftlicher Faktoren in der Betriebswirtschaft zB in der Kostenrechnung.
+
+Zweckmäßigerweise wird an Erfahrungen und Vorkenntnissen der Schüler aus technischen Pflichtgegenständen angeknüpft. Besonders nützlich sind Fallbeispiele und Betriebsbesichtigungen zur Vertiefung der theoretischen Kenntnisse.
+
+Den Erfordernissen der Praxis entsprechend empfiehlt sich die Lösung von Aufgaben unter Zuhilfenahme von EDV-Anlagen und Datennetzen, sowie die teilweise Benützung von Englisch als Unterrichtssprache.
+
+21. KONSTRUKTIONSÜBUNGEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll selbständig sowie in Gruppenarbeit unter Einhaltung der gültigen Vorschriften und Normen unter Berücksichtigung der wirtschaftlichen und ökologischen Gegebenheiten sowie der Fertigung auf Grund praxisüblicher Konstruktionsunterlagen Entwurfsaufgaben des Ausbildungszweiges mit und ohne Rechnerunterstützung lösen und dokumentieren können.
+
+Er soll die Richtlinien kunststoffgerechter und recyclinggerechter Konstruktion anwenden können.
+
+Lehrstoff:
+
+I. Jahrgang (3 Wochenstunden):
+
+Elemente:
+
+Zeichengeräte, Zeichentechniken, Normen. Normgerechte Darstellung, Bemaßung und Beschriftung; Toleranzen und Passungen; Oberflächenzeichen.
+
+Fertigkeiten:
+
+Skizzieren und Darstellen einfacher technischer Körper in den drei Hauptrissen und in genormter Axonometrie; Modellaufnahme.
+
+Werkzeichnungen:
+
+Einfache Normteile und Bauteile nach Vorlage oder Modellaufnahme. Stücklisten.
+
+II. Jahrgang (2 Wochenstunden):
+
+Verbindungselemente:
+
+Lösbare und nicht lösbare Verbindungen. Rohrleitungs-, Hydraulik- und Pneumatikelemente.
+
+Steuerungselemente:
+
+Hydraulik- und Pneumatikelemente.
+
+III. Jahrgang (3 Wochenstunden):
+
+Maschinenelemente:
+
+Elemente der drehenden Bewegung. Federelemente. Zahnräder- und Zahnradgetriebe. Zugmitteltriebe. Hebelgetriebe. Zwei Projekte.
+
+Fertigungstechnik:
+
+Werkzeuge der spanlosen Fertigung. Ein Projekt.
+
+IV. Jahrgang (2 Wochenstunden):
+
+Fertigungstechnik und Kunststoffverarbeitung:
+
+Ein Projekt.
+
+Maschinen- und Werkzeugbau:
+
+Ein Projekt.
+
+V. Jahrgang (4 Wochenstunden):
+
+Maschinen- und Werkzeugbau:
+
+Ein komplexes Projekt.
+
+Verfahrens- und Umwelttechnik oder Fertigungstechnik und Kunststoffverarbeitung unter Berücksichtigung von Elektrotechnik und Elektronik sowie Meß-, Steuerungs- und Regelungstechnik:
+
+Ein komplexes, gegenstandsübergreifendes Projekt.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in Entwurfsprobleme sowie die Schulung des konstruktiven Denkens in Bezug auf Funktionstreues, wirtschaftliches, fertigungs-, norm-, design- und recyclinggerechtes Gestalten.
+
+Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Hilfsmittel und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
+
+- 22. CHEMISCH-PHYSIKALISCHES LABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll mit den gebräuchlichen Chemikalien, Geräten und Arbeitsweisen in Laboratorien der Kunststofftechnik vertraut sein.
+
+Er soll die geeigneten Arbeitsweisen für Routineaufgaben des Fachgebietes auswählen und deren Ergebnisse bewerten können.
+
+Lehrstoff:
+
+II. Jahrgang (4 Wochenstunden):
+
+Grundausbildung:
+
+Laborbetrieb, Laborordnung, Unfallverhütung. Umgang mit analytischen Arbeitsgeräten; Grundlegende Labortechniken. Laborbericht. Entsorgung.
+
+Qualitative Analytik:
+
+Nachweisreaktionen (Kationen, Anionen), systematischer Trenngang.
+
+Polymere:
+
+Begriffe; Identifikation, Bildungsreaktionen.
+
+III. Jahrgang (3 Wochenstunden):
+
+Quantitative Analytik:
+
+Umweltanalytische Meßverfahren (Auswahl, Wasseranalytik);
+
+Chemometrie.
+
+Organische Analytik:
+
+Aufschlußverfahren, Extraktion, Nachweisreaktionen. Apparative
+
+Bestimmungen (Spektralanalyse, Chromatographie).
+
+Mikrobiologie:
+
+Physiologische Abläufe in Mikroorganismen. Temperatur, Strahlung,
+
+Nachweisreaktionen (Auswahl).
+
+Didaktische Grundsätze:
+
+Wichtigstes Kriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben der Praxis des Fachgebietes.
+
+Vor Beginn der einzelnen Übungen müssen die Schüler mit den Grundzügen der Eigenschaften der verwendeten Stoffe sowie der Arbeitsweise der erforderlichen Arbeitsbehelfe und Geräte, vor allem mit den einschlägigen Sicherheitsbestimmungen vertraut sein.
+
+Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Laboratoriumsheft mit chronologischen Eintragungen.
+
+Zur Bereitstellung der Kenntnisse ist eine Absprache mit den Lehrern des Pflichgegenstandes „Technische Chemie und Polymerchemie'' erforderlich. Die praktische Anwendung der erworbenen Fertigkeiten erfolgt zweckmäßigerweise bei den Routineaufgaben der Werkstätte, des Werkstättenlaboratoriums und des Betriebslaboratoriums.
+
+23. BETRIEBSLABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll Planungs-, Meß- und Prüfaufgaben der betrieblichen Laboratoriumspraxis selbständig und sorgfältig ausführen sowie kritisch auswerten können. Er soll für die jeweilige Aufgabe geeignete Methoden und Geräte unter Beachtung der Sicherheitserfordernisse auswählen können. Er soll Untersuchungsberichte zusammenstellen, auswerten und die Ergebnisse interpretieren können.
+
+Lehrstoff:
+
+IV. Jahrgang (5 Wochenstunden):
+
+Grundausbildung:
+
+Technikumsbetrieb, Technikumsordnung, Unfallverhütung. Emissionen
+
+am Arbeitsplatz; Entsorgung.
+
+Betriebstechnikum:
+
+Kunststoffverarbeitungsanlagen; Prozeßdatenerfassung; Meß- und Prüfwesen. Qualitätsmanagement (Versuchsplanung, Auswertung, Dokumentation).
+
+V. Jahrgang (9 Wochenstunden):
+
+Betriebstechnikum:
+
+Kunststoffverarbeitungsanlagen; Prozeßdatenerfassung; Meß- und Prüfwesen. Rechenunterstütztes Projektmanagement (Arbeitsvorbereitung, Kontrolle, Präsentation).
+
+Projektarbeit:
+
+Anwendungen aus den Stoffgebieten Polymerphysik, Polymerchemie, Fertigungstechnik und Kunststoffverarbeitung, Maschinen- und Werkzeugbau, Verfahrens- und Umwelttechnik, Elektrotechnik und Elektronik, Meß-, Steuerungs- und Regelungstechnik, Betriebstechnik, Aufbereitungstechnik, Spritzgießtechnik, Extrusionstechnik, Werkstofftechnik und Entsorgungstechnik.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in die praktischen Probleme der neuen Technologien in der Kunststofftechnik sowie die vorhandene Laboratoriumsausstattung. Dem Stand der Technik, insbesondere der Umwelttechnologie, angepaßte Lehrinhalte sind in diesem Zusammenhang von größter Wichtigkeit.
+
+Manche Übungen bedürfen neben der Erörterung im fachtheoretischen Unterricht der Vorbereitung durch kurze Vorbesprechungen nach dem Stand des Unterrichtes in den fachtheoretischen Pflichtgegenständen. Besonders wertvoll sind Übungen und Projektarbeiten, die den Lehrstoff mehrerer Themenbereiche oder Unterrichtsgegenstände fächerübergreifend anwenden und die in unmittelbarem Zusammenhang mit dem technisch-wirtschaftlichem Projektumfeld (Industrie, gewerbliche Betriebe, kommunale Institutionen) stehen.
+
+Die effiziente Arbeit in der Gruppe, die sorgfältige Behandlung der Geräte und die Einhaltung der Sicherheitsvorschriften werden zweckmäßigerweise durch einführende Hinweise und durch lenkendes Eingreifen gewährleistet.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die
+
+Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes, teilweise auch in englischer Sprache, verlangt.
+
+Für die fächergreifenden Projektarbeiten ist die Koordinierung der Ablauforganisation mit den Lehrern der Werkstätte und des Werkstättenlabors erforderlich.
+
+- 24. WERKSTÄTTENLABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß- und Prüfaufgaben sowie Sonderprobleme der Fertigung, die über den Rahmen der Werkstättenausbildung hinausgehen, lösen und dokumentieren können.
+
+Lehrstoff:
+
+IV. Jahrgang (4 Wochenstunden):
+
+Formen- und Werkzeugbau:
+
+Rechnerunterstützte Ablaufplanung und Fertigung. Programmgesteuerte Werkzeugmaschinen (CAM); Senkerodieren, Drahterodieren. Automaten, Handhabungsvorrichtungen, Spritzgießwerkzeuge, Düsen, Kaliber (Zusammenbau, Erprobung). Werkzeugoptimierung (rechnerunterstützte Datenerfassung, Dokumentation, statische Auswertung).
+
+Elektronik und Automation:
+
+Elektronische und pneumatische Bauteile (Auswahl, Kalibrierung, Entstörung). Regelkreise in Spritzgieß- und Extrusionssystemen (Aufbau, Fehlersuche, Erprobung).
+
+Oberflächen- und Galvanotechnik:
+
+Fertigkeiten (Schleifen, Polieren, Glänzen, Entfetten). Galvanische Überzüge (Herstellung, Überprüfung, Korrektur), galvanische Bäder (Einstellung, Kontrolle, Entgiftung).
+
+Metalloberflächen auf Kunststoffen (dekorative, funktionelle, leitfähige Schichten) Elektrolytische, plasmagestützte Verfahren. Schichtdickenmessung. Galvanischer Formenbau.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Werkstätte'' erworbenen Kenntnissen und Fertigkeiten auf. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+
+Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert.
+
+Der praktischen Erprobung von Werkzeugen, Vorrichtungen und Bauteilen an den Maschinen- und Geräten des Betriebslaboratoriums kommt eine besondere Bedeutung zu. Daher ist die Koordinierung der Ablauforganisation mit den Lehrern der Werkstätte und des Betriebslaboratoriums erforderlich.
+
+25. WERKSTÄTTE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der für die Fachrichtung bedeutsamen Werk- und Hilfsstoffe kennen.
+
+Der Schüler soll facheinschlägige Erzeugnisse nach normgerechten Zeichnungen und Schaltplänen herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
+
+Der Schüler muß die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+
+Lehrstoff:
+
+I. Jahrgang (9 Wochenstunden):
+
+Grundausbildung:
+
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Fertigkeiten (Messen, Anreissen, Körnen, Feilen, Schleifen von Hand, Meißeln, Sägen, Bohren, Senken, Gewindeschneiden von Hand, Schaben, Stempeln, Scharfschleifen von Hand, Passen, Reiben von Hand).
+
+Blechbearbeitung und Stahlbau:
+
+Richten, Biegen, Nieten, Abkanten, Bördeln, Treiben, Schneiden mit der Schere, Weichlöten, Oberflächenschutz durch Anstrich, Kleben, Grundkenntnisse der gebräuchlichen Beschläge.
+
+Mechanische Werkstätte:
+
+Fräsen und Hobeln verschiedener Werkstoffe nach Anriß und nach Maß unter Einhalten vorgegebener Toleranzen. Längs-, Plan- und Innendrehen, Einstechen, Abstechen, maschinelles Gewindeschneiden.
+
+Kunststoff-Halbzeugbearbeitung:
+
+Spanende Bearbeitung (Anreissen, Sägen, Feilen, Schleifen, Gewindeschneiden, Polieren, Drehen, Fräsen, Bohren). Trennen (Schneiden, Stanzen).
+
+II. Jahrgang (5 Wochenstunden):
+
+Formen- und Werkzeugbau:
+
+Stirn- und Mantelfräsen. Einfache Teilkopfarbeiten. Dreharbeiten mit der Zug- und Leitspindeldrehmaschine zwischen Spitzen, mit Setzstöcken, Planscheiben und Drehdornen. Herstellen von Innen- und Außengewinden. Einfache Arbeiten an programmgesteuerten Maschinen. Montage von Spritzgieß- und Extrusionswerkzeugen (Zerlegen, Zusammenbau, Justieren, Prüfen). Werkzeugnormalien.
+
+Kunststoff-Halbzeugbearbeitung:
+
+Spanlose Bearbeitung (Biege-, Druck-, Zug-, Zugdruckumformen; kombinierte Verfahren). Fügen (Schweißen, Kleben, mechanisches Verbinden).
+
+Reaktionsharzverarbeitung:
+
+Reaktionsharzsysteme, Verstärkungsstoffe; Zusatzstoffe. Verarbeitung verstärkter Kunststoffe (Gießen, Laminieren, Pressen, Spritzen).
+
+III. Jahrgang (5 Wochenstunden):
+
+Formen- und Werkzeugbau:
+
+Fräs-, Bohr- und Schleifarbeiten mit steigendem Schwierigkeitsgrad. Fräsen und Bohren nach Koordinatensystem. Arbeiten an nummerisch gesteuerten Werkzeugmaschinen. Dreharbeiten mit steigendem Schwierigkeitsgrad. Wärmebehandlung des Stahls. Bau und Erprobung von Spritzgieß- und Extrusionswerkzeugen. Werkzeugnormalien.
+
+Reaktionsharzverarbeitung:
+
+Reaktionsharzsysteme. Reaktionsschaumstoffe (Komponenten, Zusatzstoffe, Treibmittel), Gieß- und Schäumverfahren. Verbundsysteme. Formenbau mit Gießharzen.
+
+Elektronik und Automation:
+
+Schaltkreise der elektrischen Steuerungstechnik. Bauteile, Schaltpläne, Aufbau, Verarbeitung, Prüfung, Wartung, Entstörung, Instandsetzung.
+
+Didaktische Grundsätze:
+
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften nachweislich vertraut gemacht werden. Die in den Verordnungen des Arbeitnehmerschutzes vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern, ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände sowie der des chemisch-physikalischen Laboratoriums des Werkstättenlaboratoriums und des Betriebslaboratoriums von besonderer Wichtigkeit.
+
+Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
+
+Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, ist es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug kann durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert gefördert werden. Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+
+- 26. SCHULAUTONOMER PFLICHTGEGENSTANDSBEREICH
+
+Siehe Anlage 1.
+
+27. PFLICHTPRAKTIKUM
 
 Siehe Anlage 1.
 
@@ -1412,41 +1244,49 @@ Siehe Anlage 1.
 
 ZWEITE LEBENDE FREMDSPRACHE
 
-( )
-
 Siehe Anlage 1.
 
-RECHNERUNTERSTÜTZTES BETRIEBLICHES RECHNUNGSWESEN
+QUALITÄTSSICHERUNG
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die praxisüblichen Arbeiten im dokumentären und im instrumentellen Rechnungswesen der grafischen Unternehmen mit Hilfe von Datenverarbeitungsanlagen bewältigen können. Er soll in der Lage sein, die für unterschiedliche Betriebsgrößen und unterschiedliche Betriebsstrukturen adäquaten Rechnersysteme und Softwarepakete auswählen zu können.
+Der Schüler soll statistische Gesetzmäßigkeiten erfassen und interpretieren können. Er soll die Bedeutung der Qualitätssicherung aus volkswirtschaftlicher Sicht und die eines Qualitätssicherungssystems aus betriebswirtschaftlicher Sicht kennen.
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang (3 Wochenstunden):
 
-Dokumentäres Rechnungswesen:
+Qualitätssicherungssystem:
 
-Betriebssysteme (Vergleich, Möglichkeiten, Funktionsweisen). Branchen- und anwendungsspezifische Software für das dokumentäre Rechnungswesen (Vergleich, Möglichkeiten, Funktionsweisen). Durchführen von Buchungen und Buchungsabschlüssen an Rechnersystemen.
+Auswirkungen der Qualitätssicherung auf innerbetriebliche und zwischenbetriebliche Strukturen und Abläufe, Qualitätsmanagement.
 
-V. Jahrgang (2 Wochenstunden):
+Auswertungsverfahren:
 
-Dokumentäres Rechnungswesen:
+Wahrscheinlichkeitsverteilungen und ihre Parameter, Stichprobenkenngrößen, Zufallsstreubereich, Vertrauensbereiche, statistische Tests.
 
-Bilanzierung und Bilanzauswertung an Rechnersystemen.
+Statistische Prozeßlenkung:
 
-Instrumentelles Rechnungswesen:
+Qualitätsregelkarten, Prozeßfähigkeit.
 
-Branchen- und anwendungsspezifische Software für das instrumentelle Rechnungswesen (Vergleich, Möglichkeiten, Funktionsweisen). Arbeiten an Rechnersystemen (Erstellen von Leistungskatalogen, Leistungserfassung, Auswertung der erfaßten Daten, Kalkulation).
+Annahmestichprobenprüfung:
+
+Stichprobenprüfung anhand qualitativer und quantitativer Merkmale,
+
+Stichprobensysteme.
+
+V. Jahrgang (1 Wochenstunde):
+
+Zuverlässigkeitsprüfung:
+
+Lebensdauerverteilungen, Stichprobenpläne für Zuverlässigkeitsmerkmale, Auswertung der Zuverlässigkeitsprüfung, Zuverlässigkeitsplanung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der betrieblichen Praxis. Dementsprechend kommt dem Unterrichtsprinzip der Aktualität Vorrang zu und wird die Unterrichtsform der Lösung praktischer Aufgaben aus der betrieblichen Praxis der grafischen Unternehmen vorherrschen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betriebliche Praxis; daher empfehlen sich praxisnahe Fallbeispiele unter Verwendung von Tabellen, Nomogrammen und modernen Rechenhilfsmittel. Wegen der zwischenbetrieblichen Anwendung und internationalen Standardisierung ist die Behandlung der bestehenden Normen besonders wichtig.
 
-AKTUELLE FACHGEBIETE
+LABOR FÜR BETRIEBSWIRTSCHAFT
 
-Siehe Anlage 1.
+Siehe Anlage 1.4.1.
 
 C. UNVERBINDLICHE ÜBUNGEN
 
@@ -1460,18 +1300,20 @@ Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
-*1) Einschließlich Vertragstechnik.
+*1) Das höhere Stundenausmaß gilt nur in jenen Jahrgängen, für die keine schulautonomen Lehrplanbestimmungen gemäß Z. 26 erlassen werden.
 
-*2) Einschließlich Rechnungswesen, Schriftverkehr. *3) Einschließlich Kalkulation, Auftragsbearbeitung, Werbung sowie
+In entsprechender Weise ergibt sich die Summe der Wochenstunden.
 
-Verlags- und Zeitungswesen.
+*2) Einschließlich Rheologie.
 
-*4) Mit Konstruktionsübungen.
+*3) Einschließlich Werkstoffkunde und Werkstoffprüfung. *4) Siehe Anlage 1, Abschnitt Ia, sowie die vorangehende
 
-*5) Übungen.
+Anmerkung *1).
 
-*6) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*5) Siehe Anlage 1, Abschnitt Ia.
 
-*7) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*6) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-*8) als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*7) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+
+*8) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
