@@ -272,11 +272,15 @@ IV. Holzverarbeitung
 
 - 1. Spanplattenerzeugung
 
-Bedienung der Späneerzeugung und der Trockner, der im kontinuierlichen Stofffluß unmittelbar anschließenden Silo- und Verleimstationen, der Schüttstation und des Formstranges sowie der Heißpressen, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung.
+  - a) Betreiben der Anlagen zur Erzeugung der Vormaterialien, wie Leim bzw. Bindemittel, die auf Grund der vor- oder nachgeschalteten Anlagen eine Kontinuität im Stofffluß bedingen, einschließlich Trocknung, Aufarbeitung und Lagerung;
+
+  - b) Betreiben der Späneerzeugung und der Trockner, der im kontinuierlichen Stofffluß unmittelbar anschließenden Silo- und Verleimstationen, der Schüttstation und des Formstranges sowie der Heißpressen, Aufteilsäge, Zuschnitt, Nachbearbeitung und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung, der Beharzungs-, Imprägnier- und Beschichtungsanlagen einschließlich Zuschnitt, Nachbearbeitung, Veredelung und Lagerung, der Energieerzeugungs- und Verteilungsanlagen, die für die Aufrechterhaltung des Produktionsbetriebes erforderlich sind, sowie Abluftreinigung.
 
 - 2. Faserplattenerzeugung
 
-Bedienung der Defibratoren und Refiner, der Stoffaufbereitungs- und Verleimungsanlagen, der Langsiebmaschine sowie der Heißetagenpresse bzw. der Trockner, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung des gepreßten Produktes.
+  - a) Betreiben der Anlagen zur Erzeugung der Vormaterialien, wie Leim bzw. Bindemittel, die auf Grund der vor- oder nachgeschalteten Anlagen eine Kontinuität im Stofffluß bedingen, einschließlich Trocknung, Aufarbeitung und Lagerung;
+
+  - b) Betreiben der im kontinuierlichen Stofffluß unmittelbar anschließenden Defibratoren und Refiner, der Materialzufuhr, der Stoffaufbereitungs- und Verleimungsanlagen einschließlich Kalandrierung und Vernadelung, der Langsiebmaschine sowie der Heißetagenpresse bzw. der Trockner, Aufteilsäge und Schleifstraße einschließlich Abnahme, Klimatisierung und Lagerung des gepreßten Produktes, der Beharzungs-, Imprägnier- und Beschichtungsanlagen einschließlich Zuschnitt, Nachbearbeitung, Veredelung und Lagerung, der Energieerzeugungs- und Verteilungsanlagen, die für die Aufrechterhaltung des Produktionsbetriebes erforderlich sind, sowie Abluft- und Wasserreinigung.
 
 - 3. Holztrockenkammern
 
