@@ -402,6 +402,34 @@ für den schriftlichen, graphischen oder
 
 praktischen Teil ....................................... 130,-
 
+2a. Diplomarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
+
+Prüfer:
+
+a) für die Betreuung je Schüler
+
+(bis höchstens fünf Schüler je Prüfer) .......... 1 171 S
+
+b) für die Korrektur und Beurteilung der Ergebnisse 174 S
+
+Bei mehreren Prüfern sind die Prüfungstaxen gemäß
+
+lit. a und b zu teilen.
+
+2b. Abschlussarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
+
+Prüfer:
+
+a) für die Betreuung je Schüler
+
+(bis höchstens fünf Schüler je Prüfer) .......... 962 S
+
+b) für die Korrektur und Beurteilung der Ergebnisse 174 S
+
+Bei mehreren Prüfern sind die Prüfungstaxen gemäß
+
+lit. a und b zu teilen.
+
 3. Externistenreifeprüfung (§ 42 SchUG):
 
 a) Hauptprüfung:
@@ -1051,6 +1079,22 @@ für den praktischen Teil .................... 86,-
 Vorsitzender ......................................... 58,-
 
 Prüfer der (mündlichen) Prüfung ...................... 72,-
+
+3. Diplomarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
+
+Prüfer:
+
+a) für die Betreuung je Schüler
+
+(bis höchstens fünf Schüler je Prüfer) ....... 1 171 S
+
+b) für die Korrektur und Beurteilung der
+
+Ergebnisse ................................... 174 S
+
+Bei mehreren Prüfern sind die Prüfungstaxen gemäß lit. a
+
+und b zu teilen.
 
 bb) Eignungsprüfungen und Einstufungsprüfungen
 
