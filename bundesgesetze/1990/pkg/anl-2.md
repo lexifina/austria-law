@@ -50,6 +50,8 @@ V. Schuldverschreibungen auf Euro lautend
 
 - 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
 
+- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
+
 VI. Schuldverschreibungen auf ausländische Währungen lautend
 
 - 1. Schuldverschreibungen
@@ -59,6 +61,8 @@ VI. Schuldverschreibungen auf ausländische Währungen lautend
 - 3. Commercial papers
 
 - 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
+
+- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
 
 VII. Sonstige Wertpapiere auf Euro lautend
 
@@ -76,6 +80,8 @@ Genußscheine, Genußrechte
 
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
 
+- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
+
 VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
 
 - 1. Aktien
@@ -91,6 +97,8 @@ Genußscheine, Genußrechte
 - 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
 
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
+
+- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
 
 IX. Grundstücke und Gebäude im Inland
 

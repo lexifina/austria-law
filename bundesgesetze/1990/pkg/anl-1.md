@@ -8,7 +8,9 @@ Formblatt A - Bilanz der Pensionskasse
 
 AKTIVA
 
-A. Anlagevermögen *1)
+A. Unterschiedsbetrag nach § 7 Abs. 6 PKG
+
+B. Anlagevermögen *1)
 
 I. Immaterielle Vermögensgegenstände
 
@@ -16,7 +18,7 @@ II. Sachanlagen
 
 III. Finanzanlagen
 
-B. Umlaufvermögen *1)
+C. Umlaufvermögen *1)
 
 I. Vorräte
 
@@ -26,9 +28,9 @@ III. Wertpapiere und Anteile
 
 IV. Kassenbestand, Schecks, Guthaben bei Banken
 
-C. Rechnungsabgrenzungsposten
+D. Rechnungsabgrenzungsposten
 
-D. Aktiva der Veranlagungs- und Risikogemeinschaften
+E. Aktiva der Veranlagungs- und Risikogemeinschaften
 
 I. Bargeld und Guthaben auf Euro lautend
 
@@ -66,21 +68,25 @@ II. Kapitalrücklagen *1)
 
 III. Gewinnrücklagen *1)
 
-IV. Bilanzgewinn/Bilanzverlust
+IV. Mindestertragsrücklage
+
+V. Bilanzgewinn/Bilanzverlust
 
 B. Unversteuerte Rücklagen *1)
 
-C. Rückstellungen
+C. Ergänzungskapital gemäß § 7 Abs. 4 PKG
+
+D. Rückstellungen
 
 I. Geschäftsplanmäßige Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten
 
 II. Andere Rückstellungen *1)
 
-D. Verbindlichkeiten *1)
+E. Verbindlichkeiten *1)
 
-E. Rechnungsabgrenzungsposten
+F. Rechnungsabgrenzungsposten
 
-F. Passiva der Veranlagungs- und Risikogemeinschaften
+G. Passiva der Veranlagungs- und Risikogemeinschaften
 
 I. Deckungsrückstellung
 
@@ -262,17 +268,21 @@ Rücklagen + ............
 
 - zu Gewinnrücklagen + ............
 
+- zur Mindestertragsrücklage
+
 b) Auflösungen
 
 - unversteuerter Rücklagen - ............
 
 - von Kapitalrücklagen - ............
 
-- von Gewinnrücklagen - ------------ +- -----------
+    - - von Gewinnrücklagen - ------------ +- -----------
 
-12. Gewinn-/Verlustvortrag +- -----------
+    - - der Mindestertragsrücklage
 
-13. Bilanzgewinn/-verlust +- -----------
+- 12. Gewinn-/Verlustvortrag +- -----------
+
+- 13. Bilanzgewinn/-verlust +- -----------
 
 --------------
 
