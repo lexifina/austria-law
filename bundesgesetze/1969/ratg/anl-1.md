@@ -16,7 +16,7 @@ I. In allen Verfahren für folgende Schriftsätze:
 
 - f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
 
-- g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 4 Abs. 2 EWR-RAG 1992;
+- g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EuRAG;
 
 II. im Zivilprozeß:
 
@@ -194,7 +194,7 @@ II. für folgende Tagsatzungen:
 
 - 1. im Zivilprozeß:
 
-  - a) erste Tagsatzungen, auch wenn eine der im § 239 Abs. 2 der Zivilprozeßordnung genannten Prozeßhandlungen vorgenommen wird;
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 93/2003)
 
   - b) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
 
@@ -242,7 +242,7 @@ I. Für folgende Schriftsätze:
 
   - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
 
-  - d) vorbereitende Schriftsätze, die nach § 258 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
+  - d) vorbereitende Schriftsätze, die nach § 257 Abs. 3 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
 
   - e) Anträge auf Sicherung von Beweisen;
 
@@ -356,7 +356,7 @@ bis einschließlich 40 Euro 29,10 Euro,
 
 über 3 630 Euro bis einschließlich 5 450 Euro 173,50 Euro,
 
-über 5 450 Euro bis einschließlich 7 270 Euro 216,70 Euro,
+über 5 450 Euro bis einschließlich 270 Euro 216,70 Euro,
 
 über 7 270 Euro bis einschließlich 10 170 Euro 289,00 Euro,
 
@@ -472,7 +472,7 @@ I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträg
 
 - 1. für Anklagen
 
-  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen . 123,10 Euro;
+  - a) wegen Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen 123,10 Euro;
 
   - b) wegen sonstiger Vergehen 205,20 Euro;
 
@@ -546,7 +546,9 @@ bis einschließlich 70 Euro 2,70 Euro,
 
 über 2 910 Euro
 
-für je angefangene weitere 1 450 Euro um 2,10 Euro mehr, jedoch nie mehr als 69,60 Euro.
+für je angefangene weitere 1 450 Euro um 2,10 Euro mehr,
+
+jedoch nie mehr als 69,60 Euro.
 
 ### Tarifpost 6
 
@@ -588,7 +590,7 @@ bis einschließlich 70 Euro 9,70 Euro,
 
 für je angefangene weitere 1 450 Euro um 7,30 Euro mehr,
 
-über 20 670 Euro bis einschließlich 21 800 Euro
+über 20 670 Euro bis einschließlich 2 800 Euro
 
 um 7,30 Euro mehr,
 
