@@ -8,7 +8,7 @@ Ernennungserfordernisse
 
 (1) Anstellungs- oder Definitivstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den vor dem Inkrafttreten der Anlage geltenden Bestimmungen erfüllt wurden, gelten auch als nach den neuen Rechtsvorschriften dann als erfüllt, wenn die betreffende Verwendung in der Anlage nicht mehr vorgesehen ist.
 
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+(2) Für Verwendungen gemäß Artikel II Z 1 bis 5 der Anlage gelten Anstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den Bestimmungen des Artikels II Z 1 bis 5 der Anlage in der am 31. Dezember 2004 geltenden Fassung erfüllt wurden, auch nach den ab 1. Jänner 2005 geltenden Erfordernissen als erfüllt.
 
 (3) Lehrer an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
 
@@ -46,265 +46,383 @@ Ernennungserfordernisse
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-1.1. Lehrer an land- und forst- a) Ein abgeschlossenes fach-
+Verwendung Erfordernis
 
-wirtschaftlichen Fachschulen, einschlägiges Studium der
+____________________________________________________________________
 
-soweit sie nicht in den fol- Universität für Bodenkultur,
+1.1. Lehrer an land- und a) Ein abgeschlossenes
 
-genden Verwendungen erfaßt b) überdies die Befähigung für
+forstwirtschaftlichen Fachschulen, facheinschlägiges
 
-werden den land- und forstwirt-
+soweit sie nicht in den folgenden Diplom- oder
 
-schaftlichen Lehr- und
+Verwendungen erfasst werden Magisterstudium gemäß
+
+§ 87 Abs. 1 des
+
+Universitätsgesetzes
+
+2002 bzw. § 66 Abs. 1
+
+UniStG an der
+
+Universität für
+
+Bodenkultur Wien,
+
+b) überdies die
+
+Diplomprüfung für das
+
+Lehramt und die
+
+Befähigungsprüfung für
+
+den land- und
+
+forstwirtschaftlichen
+
+Beratungs- und
 
 Förderungsdienst.
 
-1.2. Lehrer für Religion an land- Ein abgeschlossenes theologisches
+1.2. Lehrer für Religion an Ein abgeschlossenes
 
-und forstwirtschaftlichen Hochschulstudium im Sinne des
+land- und forstwirtschaftlichen theologisches
 
-Fachschulen § 35 des Allgemeinen Hochschul-
+Fachschulen Universitätsstudium durch den
 
-Studiengesetzes.
+Erwerb eines Diplom- oder
 
-1.3. Lehrer für einzelne Unter- (1) Eine den Unterrichtsgegen-
+Magisterstudiums gemäß § 87
 
-richtsgegenstände an den in ständen entsprechende abgeschlos-
+Abs. 1 des Universitätsgesetzes
 
-Z 1 angeführten Schulen sene Hochschulbildung (Lehramt)
+2002 bzw. § 66 Abs. 1 UniStG.
 
-im Sinne des § 35 des Allgemeinen
+1.3. Lehrer für einzelne (1) Eine den
 
-Hochschul-Studiengesetzes.
+Unterrichtsgegenstände an den in Unterrichtsgegenständen
 
-(2) Soweit keine den Unter-
+Z 1.1 angeführten Schulen. entsprechende
 
-richtsgegenständen entsprechende
+abgeschlossene
 
-hochschulmäßige Lehramtsprüfung
+Universitätsausbildung
 
-vorgesehen ist, werden die Er-
+(Lehramt) durch den Erwerb
 
-fordernisse des Abs. 1 ersetzt
+eines Diplomgrades in zwei
 
-durch
+Unterrichtsfächern gemäß
 
-a) eine den Unterrichtsgegen-
+§ 87 Abs. 1 des
 
-ständen entsprechende abge-
+Universitätsgesetzes 2002
 
-schlossene Hochschulbildung
+bzw. § 66 Abs. 1 UniStG.
 
-im Sinne des § 35 des Allge-
+(2) Soweit keine den
 
-meinen Hochschul-Studienge-
+Unterrichtsgegenständen
 
-setzes mit
+entsprechende universitäre
 
-b) einer vierjährigen einschlä-
+Lehramtsausbildung
 
-gigen Berufspraxis.
+vorgesehen ist, werden die
 
-- 2. Verwendungsgruppe L 2a 2
+Erfordernisse des Abs. 1
+
+ersetzt durch
+
+a) eine den
+
+Unterrichtsgegenständen
+
+entsprechende
+
+abgeschlossene
+
+Universitätsausbildung
+
+durch den Erwerb eines
+
+Diplom- oder
+
+Magistergrades gemäß
+
+§ 87 Abs. 1 des
+
+Universitätsgesetzes
+
+2002 bzw. § 66 Abs. 1
+
+UniStG mit
+
+b) einer vierjährigen
+
+einschlägigen
+
+Berufspraxis.
+
+- 2. VERWENDUNGSGRUPPE L 2a 2
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-2.1. Lehrer an land- und forst- a) Die erfolgreiche Ablegung
+Verwendung Erfordernis
 
-wirtschaftlichen Berufs- und der Reifeprüfung an einer
+____________________________________________________________________
 
-Fachschulen, soweit sie nicht höheren land- und forstwirt-
+2.1. Lehrer an land- und a) Die erfolgreiche
 
-in den folgenden Verwendungen schaftlichen Lehranstalt,
+forstwirtschaftlichen Berufs- und Ablegung der
 
-erfaßt werden b) überdies die Befähigung für
+Fachschulen, soweit sie nicht in Reifeprüfung an einer
 
-den land- und forstwirt-
+den folgenden Verwendungen erfasst höheren land- und
 
-schaftlichen Lehr- und För-
+werden forstwirtschaftlichen
 
-derungsdienst.
+Lehranstalt,
 
-2.2 Lehrer für Religion an land- a) Die erfolgreiche Ablegung der
+b) überdies die
 
-und forstwirtschaftlichen Reifeprüfung an einer höheren
+Diplomprüfung für das
 
-Berufsschulen Schule und die der Verwendung
+Lehramt und die
 
-entsprechende Lehrbefähigung
+Befähigungsprüfung für
 
-oder
+den land- und
 
-b) der Abschluß der theologi-
+forstwirtschaftlichen
 
-schen Hochschulstudien im
+Beratungs- und
 
-Sinne des § 35 des Allge-
+Förderungsdienst.
 
-meinen Hochschul-Studien-
+2.2. Lehrer für Religion in a) Die Reife- und
 
-gesetzes.
+land- und forstwirtschaftlichen Diplomprüfung bzw.
 
-2.3. Lehrer für einzelne Unter- Die den Unterrichtsgegenständen
+Berufsschulen Reifeprüfung an einer
 
-richtsgegenstände an land- entsprechende Lehramtsprüfung
+höheren Schule und die
 
-und forstwirtschaftlichen an einer Land- und forst-
+der Verwendung
 
-Berufs- und Fachschulen wirtschaftlichen berufs-
+entsprechende
 
-pädagogischen, Pädagogischen oder
+Lehrbefähigung auf Grund
 
-Berufspädagogischen Akademie oder
+einer Ausbildung, die
 
-eine nach der Reifeprüfung nach
+der Ausbildung an einer
 
-schulrechtlichen Vorschriften
+Religionspädagogischen
 
-erworbene gleichwertige Lehr-
+Akademie hinsichtlich
 
-befähigung.
+Bildungshöhe und Dauer
 
-2.4. Lehrer für den forstwirt- Die Lehrbefähigung für den forst-
+vergleichbar ist, oder
 
-schaftlichen Fachunterricht wirtschaftlichen Fachunterricht
+b) durch den Erwerb eines
 
-an land- und forstwirtschaft- und
+Diplom- oder
 
-lichen Berufs- und Fachschu- a) die erfolgreiche Absolvierung
+Magistergrades gemäß
 
-len einer höheren Lehranstalt für
+§ 87 Abs. 1 des
 
-Forstwirtschaft oder
+Universitätsgesetzes
 
-b) die erfolgreiche Absolvierung
+2002 bzw. § 66 Abs. 1
 
-einer Försterschule und eine
+UniStG der theologischen
 
-sechsjährige Berufspraxis.
+Studien.
+
+2.3. Lehrer für einzelne Das den
+
+Unterrichtsgegenstände an land- Unterrichtsgegenständen
+
+und forstwirtschaftlichen Berufs- entsprechende Lehramt bzw.
+
+und Fachschulen Diplom gemäß AStG an einer Land-
+
+und forstwirtschaftlichen
+
+berufspädagogischen,
+
+Pädagogischen oder
+
+Berufspädagogischen Akademie
+
+oder eine nach der Reifeprüfung
+
+nach schulrechtlichen
+
+Vorschriften erworbene
+
+gleichwertige Lehrbefähigung.
+
+2.4. Lehrer für den Die Diplomprüfung für das
+
+forstwirtschaftlichen Lehramt und die
+
+Fachunterricht an land- und Befähigungsprüfung für den
+
+forstwirtschaftlichen Berufs- land- und forstwirtschaftlichen
+
+und Fachschulen Beratungs- und Förderungsdienst
+
+und
+
+a) die erfolgreiche
+
+Absolvierung einer
+
+höheren Lehranstalt für
+
+Forstwirtschaft, oder
+
+b) die erfolgreiche
+
+Absolvierung einer
+
+Försterschule und eine
+
+sechsjährige
+
+Berufspraxis.
 
 - 3. VERWENDUNGSGRUPPE L 2a 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-3.1. Lehrer für einzelne Unter- (1) Lehramtsprüfung für Volks-
+Verwendung Erfordernis
 
-richtsgegenstände an land- schulen an einer Pädagogischen
+____________________________________________________________________
 
-und forstwirtschaftlichen Akademie, Lehrbefähigung für
+3.1. Lehrer für einzelne (1) Lehramt für Volksschulen an
 
-Berufs- und Fachschulen, Volksschulen oder Befähigung
+Unterrichtsgegenstände an land- einer Pädagogischen
 
-soweit sie nicht die Er- für den land- und forstwirt-
+und forstwirtschaftlichen Berufs- Akademie oder die
 
-fordernisse für eine höhere schaftlichen Lehr- und För-
+und Fachschulen, soweit sie nicht Diplomprüfung für das
 
-Verwendungsgruppe erfüllen derungsdienst.
+die Erfordernisse für eine höhere Lehramt und die
 
-(2) Die Erfordernisse des Abs. 1 werden bei Religionslehrern
+Verwendungsgruppe erfüllen Befähigungsprüfung für den
 
-ersetzt durch die abgeschlossene
+land- und
 
-theologische Hochschulbildung
+forstwirtschaftlichen
 
-oder die Lehramtsprüfung an einer Religionspädagogischen Akademie.
+Beratungs- und
+
+Förderungsdienst.
+
+(2) Die Erfordernisse des
+
+Abs. 1 werden bei
+
+Religionslehrern ersetzt
+
+durch den Erwerb eines
+
+Diplom- oder Magistergrades
+
+gemäß § 87 Abs. 1 des
+
+Universitätsgesetzes 2002
+
+bzw. § 66 Abs. 1 UniStG der
+
+theologischen Studien oder
+
+ein Lehramt an einer
+
+Religionspädagogischen
+
+Akademie.
 
 - 4. VERWENDUNGSGRUPPE L 2b 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-4.1. Lehrer für einzelne Unter- (1) Die erfolgreiche Ablegung
+Verwendung Erfordernis
 
-richtsgegenstände an land- der Reifeprüfung an einer höheren
+____________________________________________________________________
 
-und forstwirtschaftlichen land- und forstwirtschaftlichen
+4.1. Lehrer für einzelne (1) Die erfolgreiche
 
-Fachschulen, soweit sie oder sonstigen höheren berufs-
+Unterrichtsgegenstände an land- Ablegung der Reifeprüfung
 
-nicht die Erfordernisse bildenden Lehranstalt.
+und forstwirtschaftlichen an einer höheren land- und
 
-für eine der Verwendungs-
+Fachschulen, soweit sie nicht die forstwirtschaftlichen oder
 
-gruppen L 2a oder eine (2) Die Erfordernisse des Abs. 1
+Erfordernisse für eine der sonstigen höheren
 
-höhere Verwendungsgruppe werden ersetzt durch:
+Verwendungsgruppen L 2a oder eine berufsbildenden
 
-erfüllen a) die Erlernung eines ein-
+höhere Verwendungsgruppe erfüllen Lehranstalt.
 
-schlägigen Lehrberufes, über-
+(2) Die Erfordernisse des
 
-dies eine nach Vollendung des
+Abs. 1 werden ersetzt durch
 
-18. Lebensjahres zurückge-
+die Erlernung eines
 
-legte sechsjährige
+einschlägigen Lehrberufes,
+
+überdies eine nach
+
+Vollendung des
+
+18. Lebensjahres
+
+zurückgelegte sechsjährige
 
 Berufspraxis mit besonderen
 
 Leistungen auf dem in
 
-Betracht kommenden Fach-
+Betracht kommenden
 
-gebiet,
+Fachgebiet.
 
-b) bei Religionslehrern eine ab-
+4.2. Lehrer für Leibesübung Die erfolgreiche Ablegung der
 
-geschlossene kirchliche bzw.
+a) Befähigungsprüfung für
 
-religionsgesellschaftliche
+Leibeserzieher an
 
-Ausbildung zum Religions-
+Schulen oder
 
-lehrer einschließlich einer
+b) Abschlussprüfungen der
 
-nach dem 1. Juni 1983
+staatlichen
 
-abgelegten Zusatzprüfung
+Sportlehrerausbildung
 
-für Religionslehrer.
+mit dem Spezialfach
 
-4.2. Lehrer für Werkerziehung Eine Befähigung für Werkerziehung
+Leibeserziehung an
 
-an einer allgemeinbildenden
-
-Pflichtschule gemeinsam mit einer
-
-Zusatzprüfung über die Bereiche
-
-1. Gebrauchsgut und Design
-
-(Produktgestaltung),
-
-2. Wohnen und Umweltgestaltung,
-
-3. Material- und Werkzeugkunde
-
-einschließlich Unfallver-
-
-hütung.
-
-4.3. Lehrer für Leibesübungen Die erfolgreiche Ablegung der
-
-a) Befähigungsprüfung für Lei-
-
-beserzieher an Schulen oder
-
-b) Abschlußprüfung der staat-
-
-lichen Sportlehrerausbildung
-
-mit dem Spezialfach Leibes-
-
-erziehung an Schulen
+Schulen
 
 an einer Schule zur Ausbildung
 
@@ -314,27 +432,37 @@ von Leibeserziehern.
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-5.1. Lehrer an land- und forst- (1) Die für die Verwendung ein-
+Verwendung Erfordernis
 
-wirtschaftlichen Fach- schlägige Lehrbefähigung oder
+____________________________________________________________________
 
-schulen, soweit sie nicht sonstige einschlägige Befähigung
+5.1. Lehrer an land- und (1) Die der Verwendung
 
-die Erfordernisse für eine nach den schulrechtlichen Vor-
+forstwirtschaftlichen Fachschulen, einschlägige Lehrbefähigung
 
-der Verwendungsgruppen L 2 schriften.
+soweit sie nicht die Erfordernisse oder sonstige einschlägige
 
-oder eine höhere Verwen- (2) Die Erfordernisse des
+für eine der Befähigung nach den
 
-dungsgruppe erfüllen des Abs. 1 werden ersetzt durch
+Verwendungsgruppen L 2 oder eine schulrechtlichen
 
-die erfolgreiche Absolvierung
+höhere Verwendungsgruppe erfüllen Vorschriften.
 
-einer mittleren Schule gemeinsam
+(2) Die Erfordernisse des
 
-mit einer nach dem 18. Lebensjahr
+Abs. 1 werden ersetzt durch
+
+die erfolgreiche
+
+Absolvierung einer
+
+mittleren Schule gemeinsam
+
+mit einer nach dem
+
+18. Lebensjahr
 
 zurückgelegten dreijährigen
 
@@ -342,4 +470,10 @@ Berufspraxis.
 
 (3) Bei Lehrern für Religion an
 
-Stelle der Erfordernisse des Abs. 1 die Erfüllung der Erfordernisse des Artikels I Abs. 4.
+Stelle der Erfordernisse
+
+des Abs. 1 die Erfüllung
+
+der Erfordernisse des
+
+Artikels I Abs. 4.
