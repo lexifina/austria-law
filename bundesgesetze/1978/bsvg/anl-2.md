@@ -14,11 +14,13 @@
 
 | 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
 
-| 3.1 | Verarbeitung, Bearbeitung und Vermarktung überwiegend eigener Naturprodukte | in § 23 Abs. 1 Z 1 enthalten |
+| 3.1.1 | Vermarktung überwiegend eigener Naturprodukte; Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € nicht übersteigen | im § 23 Abs. 1 Z 1 enthalten |
 
-| 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 330 000 S nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
+| 3.1.2 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € übersteigen | § 23 Abs. 1 Z 3 |
 
-| 3.2.2 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 330 000 S übersteigen | § 23 Abs. 1 Z 3 |
+| 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
+
+| 3.2.2 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € übersteigen | § 23 Abs. 1 Z 3 |
 
 | 3.3 | Kommunaldienstleistungen gemäß § 2 Abs. 4 Z 4 lit. a bis c GewO 1994 | § 23 Abs. 1 Z 3 |
 
@@ -26,7 +28,7 @@
 
 | 3.5 | Vermietung land(forst)wirtschaftlicher Betriebsmittel (§ 2 Abs. 4 Z 7 und 8 GewO 1994) | § 23 Abs. 1 Z 3 |
 
-| 4. | Buschenschank gemäß § 2 Abs. 1 Z 5 GewO 1994 in Verbindung mit § 2 Abs. 9 GewO 1994, soweit derselbe weder auf Basis eines „Anmeldegewerbes“ ausgeübt wird, noch ein darüberhinausgehendes Ausmaß vorliegt | in § 23 Abs. 1 Z 1 enthalten |
+| 4. | Buschenschank – mit Ausnahme von Mostbuschenschank – gemäß § 2 Abs. 1 Z 5 GewO 1994 in Verbindung mit § 2 Abs. 9 GewO 1994, soweit derselbe weder auf Basis eines „Anmeldegewerbes“ ausgeübt wird, noch ein darüberhinausgehendes Ausmaß vorliegt | in § 23 Abs. 1 Z 1 enthalten |
 
 | 5. | Privatzimmervermietung gemäß Artikel III der B-VG-Novelle 1974, BGBl. Nr. 444 in Verbindung mit § 2 Abs. 1 Z 9 bzw. § 143 Z 8 GewO 1994, soweit diese in der spezifischen Form des „Urlaubes am Bauernhof“ erfolgt (§ 148c Abs. 2 Z 11), und sohin als eine „wirtschaftliche Einheit“ mit dem bäuerlichen Betrieb zu verstehen ist | in § 23 Abs. 1 Z 1 enthalten |
 
