@@ -26,51 +26,49 @@ KERNBEREICH
 
 1. Religion ........................ 2 2 2 6 (III)
 
-2. Deutsch ......................... 2 2 2 6 (I)
+2. Deutsch ......................... 2 2 2 (I)
 
-3. Sprach- und Sprecherziehung ..... 2 2 2 6 III
+3. Sprach- und Sprecherziehung ..... 2 2 2 III
 
-4. Geschichte und Kultur ........... - 2 - 2 III
+4. Geschichte und Kultur ........... - 2 - III
 
-5. Wirtschaftsgeographie ........... 2 - - 2 III
+5. Wirtschaftsgeographie ........... 2 - - III
 
-6. Biologie und Ökologie ........... 2 - - 2 III
+6. Biologie und Ökologie ........... 2 - - III
 
-7. Politische Bildung und Recht .... - - 2 2 III
+7. Politische Bildung und Recht .... - - 2 III
 
-8. Betriebswirtschaft .............. - 2 2 4 II
+8. Betriebswirtschaft .............. - 2 2 II
 
-9. Rechnungswesen *1) .............. 2 2 2 6 I
+9. Rechnungswesen *1) .............. 2 2 2 I
 
-10. Wirtschaftsinformatik ........... 1 - - 1 I
+10. Wirtschaftsinformatik ........... 1 - - I
 
-11. Textverarbeitung *1) ............ 1 - - 1 III
+11. Textverarbeitung *1) ............ 1 - - III
 
-12. Leibesübungen ................... 2 2 2 6 (IVa)
+12. Leibesübungen ................... 2 2 2 (IVa)
 
 13. Fertigungsplanung und
 
-Arbeitsorganisation *1) ....... - 2 2 4 II
+Arbeitsorganisation *1) ....... - 2 2 II
 
-14. Textiltechnologie ............... 1 2 2 5 III
+14. Textiltechnologie ............... 1 2 2 III
 
-15. Entwurf- und Modezeichnen ....... 2 1 2 5 (IVa)
+15. Entwurf- und Modezeichnen ....... 2 1 2 (IVa)
 
 16. Schnittkonstruktion, Gradieren
 
-und Modellgestaltung mit CAD .... 2 2 2 6 II
+und Modellgestaltung mit CAD .... 2 2 2 II
 
 17. Technologie der
 
-Bekleidungsmaschinen ............ 1 1 - 2 II
+Bekleidungsmaschinen ............ 1 1 - II
 
 18. Werkstätte und
 
-Fertigungstechnik ............... 15 11 *2) 26 V
+Fertigungstechnik ............... 15 11 *2) V
 
 ---------------------------------------------------------------------
-
-37 33 22 92
 
 ERWEITERUNGSBEREICH
 
@@ -78,25 +76,25 @@ a) Ausbildungsschwerpunkte *2)
 
 Bekleidungstechnik
 
-Projektmanagement .............. - 4 4 8 II
+Projektmanagement .............. - 4 4 II
 
-Projektwerkstätte .............. - - 11 11 V
+Projektwerkstätte .............. - - 11 V
 
 Modeatelier
 
-Projektmanagement .............. - 4 4 8 II
+Projektmanagement .............. - 4 4 II
 
-Projektwerkstätte .............. - - 11 11 V
+Projektwerkstätte .............. - - 11 V
 
 Modedesign
 
-Projektmanagement ............... - 4 4 8 II
+Projektmanagement ............... - 4 4 II
 
-Projektwerkstätte ............... - - 11 11 V
+Projektwerkstätte ............... - - 11 V
 
 b) Schulautonome
 
-Pflichtgegenstände *2) ......... 2 2 2 6
+Pflichtgegenstände *2) ......... 2 2 2
 
 Pflichtgegenstände mit erhöhtem
 
@@ -116,7 +114,7 @@ Praxisseminar IV
 
 ---------------------------------------------------------------------
 
-Pflichtgegenstände gesamt 39 39 39 117
+Gesamtwochenstundenzahl 33-39 33-39 33-39 111 *5)
 
 ---------------------------------------------------------------------
 
@@ -160,9 +158,11 @@ und Modellgestaltung mit CAD ..... (2) (2) (-) (4) II
 
 *1) Mit Computerunterstützung.
 
-*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie im gleichnamigen Pflichtgegenstand.
+*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie der jeweilige Pflichtgegenstand.
 
 *4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
+
+*5) Durch schulautonome Lehrplanbestimmungen sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen, siehe im Übrigen Abschnitt III.
 
 II. ALLGEMEINES BILDUNGSZIEL
 

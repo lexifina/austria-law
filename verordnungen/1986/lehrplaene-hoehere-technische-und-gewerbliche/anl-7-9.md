@@ -30,49 +30,47 @@ KERNBEREICH
 
 1. Religion ................... 2 2 2 6 (III)
 
-2. Deutsch .................... 3 3 3 9 (I)
+2. Deutsch .................... 3 3 3 (I)
 
-3. Englisch ................... 3 3 3 9 (I)
+3. Englisch ................... 3 3 3 (I)
 
-4. Geschichte und Kultur ...... - 2 - 2 III
+4. Geschichte und Kultur ...... - 2 - III
 
-5. Wirtschaftsgeographie ...... 2 - - 2 III
+5. Wirtschaftsgeographie ...... 2 - - III
 
 6. Mathematik und angewandte
 
-Mathematik ................. 3 2 3 8 (I)
+Mathematik ................. 3 2 3 (I)
 
-7. Physik ..................... - 2 - 2 (III)
+7. Physik ..................... - 2 - (III)
 
-8. Chemie ..................... 2 - - 2 (III)
+8. Chemie ..................... 2 - - (III)
 
-9. Kommunikation und Marketing - - 2 2 III
+9. Kommunikation und Marketing - - 2 III
 
-10. Betriebswirtschaft ......... - - 2 2 II
+10. Betriebswirtschaft ......... - - 2 II
 
-11. Rechnungswesen *1) ......... 2 2 2 6 I
+11. Rechnungswesen *1) ......... 2 2 2 I
 
 12. Fertigungsplanung und
 
-Arbeitsorganisation *1) .... - 2 - 2 II
+Arbeitsorganisation *1) .... - 2 - II
 
-13. Textiltechnologie .......... 1 1 1 3 III
+13. Textiltechnologie .......... 1 1 1 III
 
 14. Schnittkonstruktion,
 
 Gradieren und
 
-Modellgestaltung mit CAD ... 2 2 2 6 II
+Modellgestaltung mit CAD ... 2 2 2 II
 
 15. Werkstätte und
 
-Fertigungstechnik .......... 6 - - 6 V
+Fertigungstechnik .......... 6 - - V
 
-16. Leibesübungen .............. 2 2 2 6 (IVa)
+16. Leibesübungen .............. 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
-
-28 23 22 73
 
 ERWEITERUNGSBEREICH
 
@@ -80,27 +78,27 @@ a) Ausbildungsschwerpunkte *2)
 
 Bekleidungstechnik
 
-Projektmanagement ......... 2 2 2 6 II
+Projektmanagement ......... 2 2 2 II
 
-Projektwerkstätte ......... - 5 5 10 V
+Projektwerkstätte ......... - 5 5 V
 
 Modedesign
 
-Projektmanagement ......... 2 2 2 6 II
+Projektmanagement ......... 2 2 2 II
 
-Projektwerkstätte ......... - 5 5 10 V
+Projektwerkstätte ......... - 5 5 V
 
 Modemarketing
 
-Wirtschaftssprache ........ - 2 2 4 I
+Wirtschaftssprache ........ - 2 2 I
 
-Projektmanagement ......... 2 2 2 6 II
+Projektmanagement ......... 2 2 2 II
 
-Projektwerkstätte ......... - 3 3 6 V
+Projektwerkstätte ......... - 3 3 V
 
 b) Schulautonome
 
-Pflichtgegenstände *2) ...... 2 2 2 6
+Pflichtgegenstände *2) ...... 2 2 2
 
 Pflichtgegenstände mit
 
@@ -122,7 +120,7 @@ Praxisseminar ............. IV
 
 ---------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ... 32 32 31 95
+Gesamtwochenstundenzahl 28-32 28-32 28-32 92 *2)
 
 ---------------------------------------------------------------------
 
@@ -156,9 +154,7 @@ Controlling *1) ................ (2) (2) (-) (4) I
 
 *1) Mit Computerunterstützung.
 
-*2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe
-
-Abschnitt III).
+*2) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Abschnitt III.
 
 *3) Wie der jeweilige Pflichtgegenstand.
 

@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden *5) Lehrver-
+Wochenstunden Lehrver-
 
 A. Pflichtgegenstände *3) Summe pflich-
 
@@ -24,51 +24,57 @@ Klasse tungs-
 
 1. Religion ................... 2 2 2 2 8 (III)
 
-2. Deutsch .................... 3 2 2 2 9 (I)
+2. Deutsch .................... 3 2 2 2 (I)
 
-3. Englisch ................... 2 2 - - 4 (I)
+3. Englisch ................... 2 2 - - (I)
 
-4. Geschichte ................. - 2 - - 2 (III)
+4. Geschichte ................. - 2 - - (III)
 
-5. Geographie ................. 2 - - - 2 (III)
+5. Geographie ................. 2 - - - (III)
 
-6. Wirtschaftliche Bildung,
+6. Wirtschaftliche
 
-Rechtskunde und Politische
+Bildung, Rechtskunde
 
-Bildung .................... - - 3 2 5 III
+und Politische
 
-7. Betriebswirtschaft ......... - - - 2 2 (II)
+Bildung .................... - - 2 2 III
 
-8. Leibesübungen .............. 2 2 2 2 8 (IVa)
+7. Betriebswirtschaft ......... - - - 2 (II)
+
+8. Leibesübungen .............. 2 2 2 1 (IVa)
 
 9. Mathematik und angewandte
 
-Mathematik ................. 2 - - - 2 (I)
+Mathematik ................. 2 - - - (I)
 
 10. Chemie, angewandte Chemie
 
-und Umwelttechnik .......... 2 1 - - 3 II
+und Umwelttechnik .......... 2 1 - - II
 
-11. Mechanik ................... - 2 2 - 4 (I)
+11. Mechanik ................... - 2 2 - (I)
 
-12. Technologie *1) ............ 2 2 2 2 8 I
+12. Technologie *1) ............ 2 2 2 2 I
 
-13. Waffentechnik *2) .......... 2 3 3 3 11 I
+13. Waffentechnik *2) .......... 2 3 3 3 I
 
-14. Fachzeichnen und angewandte
+14. Fachzeichnen und
+
+angewandte
 
 elektronische
 
-Datenverarbeitung .......... 4 4 3 3 14 II
+Datenverarbeitung .......... 4 3 3 3 II
 
-15. Werkstättenlaboratorium .... - - 3 4 7 III
+15. Werkstättenlaboratorium .... - - 3 4 III
 
-16. Atelier und Werkstätte ..... 16 18 18 18 70 (Va)
+16. Atelier und Werkstätte ..... 16 18 18 18 (Va)
 
 ---------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ... 39 40 40 40 159
+Gesamtwochenstundenzahl 36- 36- 36- 36- 148 *3)
+
+39 39 39 39
 
 17. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
 
@@ -76,7 +82,7 @@ in die letzte Klasse.
 
 ---------------------------------------------------------------------
 
-Wochenstunden *5) Lehrver-
+Wochenstunden Lehrver-
 
 B. Freigegenstände *3) pflich-
 
@@ -122,11 +128,9 @@ Mathematik ..................... *4) (I)
 
 *2) Einschließlich Ballistik und Munitionslehre.
 
-*3) Siehe Anlage 1A, Abschnitt Ia.
+*3) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Anlage 1C Abschnitt Ia.
 
 *4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-
-*5) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
 
 II. ALLGEMEINES BILDUNGSZIEL
 

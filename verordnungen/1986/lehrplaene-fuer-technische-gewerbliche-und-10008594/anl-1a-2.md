@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden *3) Lehrver-
+Wochenstunden Lehrver-
 
 A. Pflichtgegenstände *1) Summe pflich-
 
@@ -24,33 +24,35 @@ Klasse tungs-
 
 1. Religion ................... 2 2 2 2 8 (III)
 
-2. Deutsch .................... 3 2 2 2 9 (I)
+2. Deutsch .................... 2 2 2 2 (I)
 
-3. Englisch ................... 2 2 2 2 8 (I)
+3. Englisch ................... 2 2 2 2 (I)
 
-4. Geschichte ................. 2 - - - 2 (III)
+4. Geschichte ................. 2 - - - (III)
 
-5. Geographie ................. 2 - - - 2 (III)
+5. Geographie ................. 2 - - - (III)
 
 6. Wirtschaftliche Bildung,
 
 Rechtskunde und Politische
 
-Bildung .................... - - 2 2 4 III
+Bildung .................... - - 2 2 III
 
-7. Luftfahrtenglisch .......... - - - 2 2 (II)
+7. Luftfahrtenglisch .......... - - - 2 (II)
 
-8. Leibesübungen .............. 2 2 2 2 8 (IVa)
+8. Leibesübungen .............. 2 2 2 2 (IVa)
 
 9. Mathematik und angewandte
 
-Mathematik ................. 5 2 - - 7 (I)
+Mathematik ................. 5 2 - - (I)
 
-10. Physik und angewandte Physik 2 2 - - 4 (II)
+10. Physik und angewandte
+
+Physik ..................... 2 1 - - (II)
 
 11. Chemie, angewandte Chemie
 
-und Umwelttechnik .......... 2 1 - - 3 II
+und Umwelttechnik .......... 2 1 - - II
 
 12. Elektronische
 
@@ -58,33 +60,35 @@ Datenverarbeitung und
 
 angewandte elektronische
 
-Datenverarbeitung .......... - 2 - - 2 I
+Datenverarbeitung .......... - 2 - - I
 
-13. Mechanik ................... 3 2 2 - 7 (I)
+13. Mechanik ................... 3 2 2 - (I)
 
 14. Elektrotechnik und
 
-Elektronik ................. - 3 2 2 7 I
+Elektronik ................. - 3 2 2 I
 
-15. Instrumente und Avionik .... - - 3 2 5 I
+15. Instrumente und Avionik .... - - 3 2 I
 
-16. Maschinenelemente .......... - 2 2 - 4 I
+16. Maschinenelemente .......... - 2 2 - I
 
-17. Triebwerke ................. - - 2 4 6 I
+17. Triebwerke ................. - - 3 3 I
 
-18. Fertigungstechnik .......... 2 2 2 - 6 I
+18. Fertigungstechnik .......... 2 2 1 - I
 
-19. Luftfahrzeugbau ............ - 2 2 2 6 I
+19. Luftfahrzeugbau ............ - 2 2 2 I
 
-20. Konstruktionsübungen ....... 3 3 3 3 12 I
+20. Konstruktionsübungen ....... 3 3 3 3 I
 
-21. Werkstättenlaboratorium .... - - - 3 3 (III)
+21. Werkstättenlaboratorium .... - - - 3 (III)
 
-22. Werkstätte ................. 9 11 12 12 44 (Va)
+22. Werkstätte ................. 10 11 11 12 (Va)
 
 ---------------------------------------------------------------------
 
-Gesamtwochenstundenzahl ... 39 40 40 40 159
+Gesamtwochenstundenzahl 36- 36- 36- 36- 148 *1)
+
+39 39 39 39
 
 23. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
 
@@ -92,7 +96,7 @@ in die 4. Klasse.
 
 ---------------------------------------------------------------------
 
-Wochenstunden *3) Lehrver-
+Wochenstunden Lehrver-
 
 B. Freigegenstände *1) pflich-
 
@@ -138,11 +142,9 @@ Mechanik ....................... *2) *2) *2) *2) (I)
 
 ---------------------------------------------------------------------
 
-*1) Siehe Anlage 1A, Abschnitt Ia.
+*1) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Anlage 1A Abschnitt Ia.
 
 *2) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-
-*3) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -244,7 +246,7 @@ Siehe Anlage 1A.
 
 5. GEOGRAPHIE
 
-Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde“ in Anlage 1A.
+Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde” in Anlage 1A.
 
 - 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
@@ -256,11 +258,11 @@ Lehrstoff:
 
 - 3. Klasse (2 Wochenstunden):
 
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A.
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A.
 
 - 4. Klasse (2 Wochenstunden):
 
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A; zusätzlich
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A; zusätzlich
 
 Luftrecht:
 
@@ -268,7 +270,7 @@ Rechtsnormen über die Prüfung, den Betrieb und die Wartung von Luftfahrzeugen 
 
 Didaktische Grundsätze:
 
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A.
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A.
 
 7. LUFTFAHRTENGLISCH
 
@@ -488,7 +490,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis des Fachgebietes.
 
-Der Unterricht baut auf Vorkenntnissen aus dem Pflichtgegenstand „Physik und angewandte Physik“ auf.
+Der Unterricht baut auf Vorkenntnissen aus dem Pflichtgegenstand „Physik und angewandte Physik” auf.
 
 Die Praxisnähe wird durch Lösung spezifischer Beispiele und durch Einsatz moderner technischer Hilfsmittel einschließlich der elektronischen Datenverarbeitung erhöht.
 
@@ -622,7 +624,7 @@ Anflugverfahren (GCA), Bordwetterradar.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis der Luftfahrzeugwartung, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Der Unterricht baut auf „Physik und angewandte Physik“ und „Elektrotechnik und Elektronik“ auf.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis der Luftfahrzeugwartung, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Der Unterricht baut auf „Physik und angewandte Physik” und „Elektrotechnik und Elektronik” auf.
 
 Skizzenblätter, Bilder, Filme und Modelle erhöhen die Anschaulichkeit des Unterrichtes.
 
@@ -662,7 +664,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung.
 
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik“ und „Fertigungstechnik“ erforderlich.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik” und „Fertigungstechnik” erforderlich.
 
 Anschauliche Beispiele fördern das Verständnis. Die Praxisnähe des Unterrichtes wird durch Verwendung von Modellen und Abbildungen und durch Aufgabenlösung unter Zuhilfenahme der elektronischen Datenverarbeitung erhöht.
 
@@ -774,9 +776,9 @@ Mikrogeometrie; Honen, Läppen, Polieren, Superfinish.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe“ die Gewinnung der Werkstoffe gegenüber den Eigenschaften und Verwendungen zurücktreten.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe” die Gewinnung der Werkstoffe gegenüber den Eigenschaften und Verwendungen zurücktreten.
 
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik“ und „Chemie, angewandte Chemie und Umwelttechnik“ auf. Um Doppelgleisigkeiten zu vermeiden, sind Absprachen mit Lehrern der Pflichtgegenstände „Mechanik“, „Werkstättenlaboratorium“ und „Werkstätte“ erforderlich.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik” und „Chemie, angewandte Chemie und Umwelttechnik” auf. Um Doppelgleisigkeiten zu vermeiden, sind Absprachen mit Lehrern der Pflichtgegenstände „Mechanik”, „Werkstättenlaboratorium” und „Werkstätte” erforderlich.
 
 19. LUFTFAHRZEUGBAU
 
@@ -1142,13 +1144,13 @@ Sonderbestimmungen für den Flugfernmelde- und Flugnavigationsdienst, Lage der i
 
 Nachrichtentechnik:
 
-Funknavigationsanlagen (Wirkungsweise, Aufbau, Bedienung der Anlage an Bord von Luftfahrzeugen). Den Flugfunktelefoniedienst betreffende Bestimmungen der Vollzugsordnung für den Funkdienst über „technische Merkmale“ und „Bezeichnung der Aussendung“.
+Funknavigationsanlagen (Wirkungsweise, Aufbau, Bedienung der Anlage an Bord von Luftfahrzeugen). Den Flugfunktelefoniedienst betreffende Bestimmungen der Vollzugsordnung für den Funkdienst über „technische Merkmale” und „Bezeichnung der Aussendung”.
 
 Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur erfolgreichen Ablegung der in der Bildungs- und Lehraufgabe genannten Prüfungen. Die Bildungs- und Lehraufgabe erfordert die Festigung der erworbenen Kenntnisse und Fertigkeiten durch intensives Üben.
 
-Die Einbringung von Vorkenntnissen aus den Pflichtgegenständen „Lebende Fremdsprache (Englisch)“, „Elektrotechnik und Elektronik“, „Instrumente und Avionik“, „Luftfahrzeugbau“ und dem Freigegenstand „Flugbetrieb“ weckt das Verständnis für die jeweilige fliegerische Situation und festigt die Kenntnisse in diesen Unterrichtsgegenständen.
+Die Einbringung von Vorkenntnissen aus den Pflichtgegenständen „Lebende Fremdsprache (Englisch)”, „Elektrotechnik und Elektronik”, „Instrumente und Avionik”, „Luftfahrzeugbau” und dem Freigegenstand „Flugbetrieb” weckt das Verständnis für die jeweilige fliegerische Situation und festigt die Kenntnisse in diesen Unterrichtsgegenständen.
 
 Als Unterrichtsmittel bewähren sich die einschlägigen Bundesgesetzblätter.
 

@@ -26,87 +26,61 @@ KERNBEREICH
 
 1. Religion .................... 2 2 2 2 2 10 (III)
 
-2. Deutsch ..................... 3 3 2 2 3 13 (I)
+2. Deutsch ..................... 3 3 2 2 3 (I)
 
-3. Englisch .................... 3 3 3 3 3 15 (I)
+3. Englisch .................... 3 3 3 3 3 (I)
 
 4. Zweite lebende
 
-Fremdsprache *2) ............ 3 3 3 3 3 15 (I)
+Fremdsprache *2) ............ 3 3 3 3 3 (I)
 
-5. Geschichte und Kultur ....... - - 2 2 2 6 III
+5. Geschichte und Kultur ....... - - 2 2 2 III
 
-6. Biologie und Ökologie ....... - 2 - - 2 4 III
+6. Biologie und Ökologie ....... - 2 - - 2 III
 
 7. Mathematik und angewandte
 
-Mathematik .................. - 2 2 2 2 8 I
+Mathematik .................. - 2 2 2 2 I
 
-8. Tourismusgeographie ......... - - 2 2 2 6 III
+8. Tourismusgeographie ......... - - 2 2 2 III
 
-9. Tourismus und Marketing ..... - - 2 2 2 6 II
+9. Tourismus und Marketing ..... - - 2 2 2 II
 
-10. Verkehr und Reisebüro ....... - - - 2 2 4 III
+10. Verkehr und Reisebüro ....... - - - 2 2 III
 
 11. Betriebswirtschaft,
 
 Volkswirtschaft und
 
-gastgewerbliche Betriebslehre 2 2 2 2 2 10 II
+gastgewerbliche Betriebslehre 2 2 2 2 2 II
 
 12. Rechnungswesen und
 
-Controlling *1) ............. 3 3 3 2 3 14 I
+Controlling *1) ............. 3 3 3 2 3 I
 
-13. Wirtschaftsinformatik ....... 1 - - - - 1 I
+13. Wirtschaftsinformatik ....... 1 - - - - I
 
 14. Textverarbeitung und
 
-Publishing *1) .............. 3 2 2 - - 7 III
+Publishing *1) .............. 3 2 2 - - III
 
-15. Politische Bildung und Recht - - - 2 2 4 III
+15. Politische Bildung und Recht - - - 2 2 III
 
-16. Ernährung ................... 2 - - - - 2 III
+16. Ernährung ................... 2 - - - - III
 
 17. Küchenführung und
 
--organisation *1) ........... 3 3 3 3 - 12 IV
+-organisation *1) ........... 3 3 3 3 - IV
 
-18. Getränke .................... 1 1 - - - 2 III
+18. Getränke .................... 1 1 - - - III
 
-19. Restaurant *1) .............. 2 2 2 2 - 8 IV
+19. Restaurant *1) .............. 2 2 2 2 - IV
 
-20. Betriebspraktikum ........... 3 3 2 2 - 10 (Va)
+20. Betriebspraktikum ........... 3 3 2 2 - (Va)
 
 21. Leibesübungen und sportliche
 
-Animation ................... 2 2 2 2 2 10 IVa
-
----------------------------------------------------------------------
-
-33 33 34 35 32 167
-
----------------------------------------------------------------------
-
-ERWEITERUNGSBEREICH
-
-a) Ausbildungsschwerpunkte *3)
-
-Dritte lebende Fremdsprache *2) . - - 3 2 3 8 (I)
-
-Fremdsprachen und Wirtschaft *2) - - 3 2 3 8 I
-
-Hotelmanagement ................. - - 3 2 3 8 I
-
-Touristisches Management ........ - - 3 2 3 8 II
-
-Kulturelle Animation ............ - - 3 2 3 8 III
-
-Städtetourismus und
-
-Eventmanagement ................. - - 3 2 3 8 II
-
-Medieninformatik ................ - - 3 2 3 8 I
+Animation ................... 2 2 2 2 2 IVa
 
 ---------------------------------------------------------------------
 
@@ -120,9 +94,29 @@ I II III IV V gruppe
 
 ---------------------------------------------------------------------
 
+ERWEITERUNGSBEREICH
+
+a) Ausbildungsschwerpunkte *3)
+
+Dritte lebende Fremdsprache *2) . - - 3 2 3 (I)
+
+Fremdsprachen und Wirtschaft *2) - - 3 2 3 I
+
+Hotelmanagement ................. - - 3 2 3 I
+
+Touristisches Management ........ - - 3 2 3 II
+
+Kulturelle Animation ............ - - 3 2 3 III
+
+Städtetourismus und
+
+Eventmanagement ................. - - 3 2 3 II
+
+Medieninformatik ................ - - 3 2 3 I
+
 b) Schulautonome
 
-Pflichtgegenstände *3) .......... 2 2 2 2 2 10
+Pflichtgegenstände *3) .......... 2 2 2 2 2
 
 Pflichtgegenstände
 
@@ -142,7 +136,9 @@ Praxisseminar ................... IV
 
 ---------------------------------------------------------------------
 
-Pflichtgegenstände gesamt ....... 35 35 39 39 37 185
+Gesamtwochenstundenzahl 32- 32- 32- 32- 32- 175 *3)
+
+39 39 39 39 39
 
 ---------------------------------------------------------------------
 
@@ -188,13 +184,9 @@ Textverarbeitung *1) ............ (2) (2) (2) (-) (-) (6) III
 
 *1) Mit Computerunterstützung.
 
-*2) In Amtsschriften ist in Klammern die Bezeichnung der
+*2) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-Fremdsprache anzuführen.
-
-*3) Festlegung der schulautonomen Lehrplanbestimmungen (siehe
-
-Abschnitt III).
+*3) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Abschnitt III.
 
 *4) Wie der jeweilige Pflichtgegenstand
 
@@ -222,33 +214,41 @@ Das Kennenlernen anderer Kulturen soll zu Weltoffenheit und Toleranz führen. Au
 
 III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Erweiterungsbereich Freiräume durch die Bestimmung der Ausbildungsschwerpunkte, der schulautonomen Pflichtgegenstände, der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen des Schülers, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+IIIa. Allgemeine Bestimmungen
 
-Die Ausbildungsschwerpunkte sind Bereiche, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern der Schulgemeinschaftsausschuß den Ausbildungsschwerpunkt nicht festlegt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand "Religion"), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
-Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
-Folgende Varianten können vorgesehen werden:
+Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
 
-- 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Jahrgang oder
+IIIb. Schulautonome Abweichungen von der Stundentafel
 
-- 2. ein oder zwei Seminare mit insgesamt zwei Wochenstunden je Jahrgang oder
+In der Stundentafel ist für die einzelnen Jahrgänge im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände in den einzelnen Jahrgängen innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplanes und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
 
-- 3. ein Seminar mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Jahrgang.
+Die in der Stundentafel enthaltene Aufteilung der Wochenstunden der Pflichtgegenstände (Kern- und Erweiterungsbereich) kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
 
-Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen geführt werden:
+- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Kernbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Jahrgängen zu führen.
 
-- 1. durch Erhöhung der Wochenstundenanzahl in jenen Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
+- 2. Im Verlauf der gesamten Ausbildung können im Ausmaß von maximal zehn Wochenstunden im Bereich der schulautonomen Pflichtgegenstände Pflichtgegenstände vertieft und erweitert werden und/oder Seminare geführt werden.
 
-- 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
+- 3. Der schulautonom gewählte Ausbildungsschwerpunkt darf im Verlauf der gesamten Ausbildung nicht weniger als acht Wochenstunden betragen.
 
-Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
+Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
 
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Jahrgängen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (I. bis V. Jahrgang) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
 
-Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
+IIIc. Schulautonomer Erweiterungsbereich
 
-Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
+Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden.
+
+Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
+
+Werden an der Schule (den einzelnen Jahrgängen) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen. Die schulautonome Blockung von Wochenstunden im Bereich der Seminare ist zulässig.
+
+IIId. Freigegenstände, unverbindliche Übungen und Förderunterricht
+
+Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Soweit im Rahmen der schulautonomen Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Freigegenstände, unverbindliche Übungen sowie ein Förderunterricht geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Bildungs- und Lehraufgabe, den Lehrstoff und die didaktischen Grundsätze zu enthalten. Sofern durch schulautonome Lehrplanbestimmungen ein geändertes Stundenausmaß vorgesehen wird, können die Bildungs- und Lehraufgabe, der Lehrstoff und die didaktischen Grundsätze schulautonom entsprechend geändert werden.
 
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
