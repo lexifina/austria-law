@@ -15,3 +15,5 @@ Die Novellierungsanweisung der Novelle BGBl. Nr. 671/1993 konnte nicht eingearbe
 | Prüfungsgebiete/Beurteilung |
 
 “
+
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 125/1997 konnte nicht eingearbeitet werden und lautet: „In der Anlage 8 werden die Wendungen „Externistenreife- und Befähigungsprüfungszeugnis“ und „Externistenreife- und Befähigungsprüfung“ sowie die Worte „Externistenbefähigungsprüfungszeugnis“ und „Externistenbefähigungsprüfung“ jeweils durch die Wendungen „Externistenreife- und Diplomprüfungszeugnis“ und „Externistenreife- und Diplomprüfung“ bzw. durch die Worte „Externistendiplomprüfungszeugnis“ und „Externistendiplomprüfung“ ersetzt.“)

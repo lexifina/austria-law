@@ -1,6 +1,4 @@
-Anlage 12
-
-------------
+### Anlage 12
 
 I. Pflichtfächer der Studienberechtigungsprüfung nach schulischen
 
@@ -407,6 +405,14 @@ Pädagogische Akademie - Mathematik 1
 Studiengang für das Lehramt Geschichte
 
 an Sonderschulen Biologie
+
+---------------------------------------------------------------------
+
+Land- und forstwirtschaftliche Lebende Fremdsprache 1
+
+berufspädagogische Akademie - Mathematik 1
+
+viersemestriger Lehrgang
 
 ---------------------------------------------------------------------
 
