@@ -1,12 +1,12 @@
 ### Anhang 2
 
-(§ 1, § 2 Z 5 und 16, § 3 Abs. 1 bis 3, 6 und 7, § 4 Abs. 1, § 5 Abs. 1 und 6, § 9 Abs. 2, § 10 Abs. 5)
+### (§ 1, § 2 Z 5 und 16, § 3 Abs. 1 bis 3, 6 und 7, § 4 Abs. 1, § 5 Abs. 1 und 6, § 9 Abs. 2, § 10 Abs. 5)
 
 ## I. Emissionsbegrenzung für flüchtige organische Verbindungen
 
 A. Schwellenwerte und Emissionsgrenzwerte
 
-(Anm.: Tabelle (Querformat) nicht darstellbar!)
+(Anm.: Tabelle (Querformat) nicht darstellbar.)
 
 ## B. Serienbeschichtung von Kraftfahrzeugen, Fahrerhäusern,
 
@@ -16,7 +16,7 @@ Die Grenzwerte für Gesamtemissionen sind in Gramm emittierter Lösungsmittel, b
 
 Sie beziehen sich auf alle Phasen eines Verfahrens, die in derselben VOC-Anlage durchgeführt werden. Dies umfasst die Elektrophorese oder ein anderes Beschichtungsverfahren einschließlich der Transport-, Motorwachs- und Unterbodenkonservierung, die abschließende Wachs und Polierschicht sowie Lösungsmittel für die Reinigung der Geräte, einschließlich Spritzkabinen und sonstige ortsfeste Ausrüstung, sowohl während als auch außerhalb der Fertigungszeiten. Der Grenzwert für Gesamtemissionen ist als Gesamtmasse der organischen Verbindungen je m2 der Gesamtoberfläche des beschichteten Produkts und als Gesamtmasse der organischen Verbindungen je Karosserie angegeben und bezieht sich auf den Jahresdurchschnitt.
 
-(Anm.: Tabelle (Querformat) nicht darstellbar!)
+(Anm.: Tabelle (Querformat) nicht darstellbar.)
 
 II. Begrenzung der Emissionen von Staub
 
@@ -24,20 +24,16 @@ Die Emission von Staub darf bei VOC-Anlagen der Z 3 bis 7 und 18 gemäß Anhang 
 
 III. Begrenzung der Emissionen von sonstigen Schadstoffen
 
-Bei der Verwendung von thermischen Abgasreinigungsanlagen darf im
+Bei der Verwendung von thermischen Abgasreinigungsanlagen darf im gereinigten Abgas die Konzentration von
 
-gereinigten Abgas die Konzentration von
+- 1. CO ………………………………. 100 mg/m3 und
 
-1. CO ................................ 100 mg/m3 und
+- 2. NOx (angegeben als N02) ...……... 100 mg/m3, bei stickstoffhältigen Lösungsmitteln 150 mg/m3
 
-2. NO tief x (angegeben als N0 tief 2) 100 mg/m3, bei
+nicht übersteigen. Die Messwerte sind in Form von Halbstundenmittelwerten auf den jeweils gemessenen O tief 2-Gehalt zu beziehen.
 
-stickstoffhältigen
+Tabelle (Querformat) nicht darstellbar, es wird auf die gedruckte Form des BGBl. bzw. auf das PDF-Format im RIS verwiesen:
 
-Lösungsmitteln 150 mg/m3
+BGBl. II Nr. 301/2002
 
-nicht übersteigen. Die Messwerte sind in Form von
-
-Halbstundenmittelwerten auf den jeweils gemessenen O tief 2-Gehalt
-
-zu beziehen.
+BGBl. II Nr. 42/2005
