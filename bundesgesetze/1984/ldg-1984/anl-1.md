@@ -8,7 +8,7 @@ Artikel I
 
 (1) Anstellungs- oder Definitivstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den vor dem Inkrafttreten der Anlage geltenden Bestimmungen erfüllt wurden, gelten auch nach den neuen Rechtsvorschriften als erfüllt, wenn die betreffende Verwendung in der Anlage nicht mehr vorgesehen ist.
 
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+(2) Für Verwendungen gemäß Artikel II Z 1 bis 5 der Anlage gelten Anstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den Bestimmungen des Artikels II Z 1 bis 5 der Anlage in der am 31. Dezember 2004 geltenden Fassung erfüllt werden, auch nach den ab 1. Jänner 2005 geltenden Erfordernissen als erfüllt.
 
 (3) Lehrer an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
 
@@ -44,61 +44,91 @@ Artikel I
 
 Artikel II
 
-- 1. VERWENDUNGSGRUPPE L 1
+1. VERWENDUNGSGRUPPE L 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-Lehrer am Blindeninstitut in (1) Eine den Unterrichtsgegen-
+Verwendung Erfordernis
 
-Graz oder an den Instituten für ständen entsprechende abgeschlos-
+____________________________________________________________________
 
-Gehörlosenbildung in Graz und in sene Hochschulbildung (Lehramt)
+Lehrer am Blindeninstitut in (1) Eine den
 
-Linz im Sinne des § 35 des Allgemeinen
+Graz, am Landesinstitut für Unterrichtsgegenständen
 
-Hochschul-Studiengesetzes und die
+Hörgeschädigtenbildung Graz oder entsprechende abgeschlossene
 
-für die entsprechende Sonder-
+an der Landeslehranstalt für Hör- Universitätsausbildung
 
-schulart in Betracht kommende
+und Sehbildung in Linz (Lehramt) durch den Erwerb
 
-Lehrbefähigung.
+eines Diplomgrades in zwei
 
-(2) Die Erfordernisse des
+Unterrichtsfächern gemäß
 
-Abs. 1 werden durch die Erfüllung
+§ 87 Abs. 1 des
 
-sämtlicher nachstehender Erfor-
+Universitätsgesetzes 2002
 
-dernisse ersetzt:
+bzw. § 66 Abs. 1 UniStG und
 
-1. Die Lehrbefähigung für Haupt-
+die Absolvierung eines für
 
-schulen oder für bzw.
+die entsprechende
 
-Polytechnische Schulen;
+Sonderschulart einschlägigen
 
-2. die für die betreffende Son-
+Akademielehrganges.
 
-derschulart in Betracht kom-
+(2) Die Erfordernisse des Abs. 1
 
-mende Lehrbefähigung;
+werden durch die Erfüllung
 
-3. eine sechsjährige einschlägi-
+sämtlicher nachstehender
 
-ge Lehrpraxis mit hervorra-
+Erfordernisse ersetzt:
 
-genden pädagogischen Leistun-
+1. Diplom gemäß AStG für das
 
-gen.
+Lehramt an Hauptschulen
+
+und Polytechnischen
+
+Schulen;
+
+2. die Absolvierung eines
+
+für die entsprechende
+
+Sonderschulart
+
+einschlägigen
+
+Akademielehrganges;
+
+3. eine sechsjährige
+
+einschlägige Lehrpraxis
+
+mit hervorragenden
+
+pädagogischen Leistungen.
 
 (3) Bei Religionslehrern wird
 
-das Erfordernis des abgeschlossenen Lehramtsstudiums durch den Abschluß eines Hochschulstudiums
+das Erfordernis des Abs. 1
 
-im Sinne des § 35 des Allgemeinen Hochschul-Studiengesetzes
+durch den Erwerb eines
+
+Diplom- oder Magistergrades
+
+gemäß § 87 Abs. 1 des
+
+Universitätsgesetzes 2002
+
+bzw. § 66 Abs. 1 UniStG
 
 ersetzt.
 
@@ -106,554 +136,296 @@ ersetzt.
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-1. Lehrer an Hauptschulen, Son- Lehramtsprüfung an einer Pädago-
+Verwendung Erfordernis
 
-derschulen und Polytechnischen gischen Akademie, Lehramtsprüfung
+____________________________________________________________________
 
-Schulen. an einer Religionspädagogischen
+1. Lehrer an Hauptschulen, Das der Verwendung entsprechende
 
-Akademie oder eine nach der Rei-
+Sonderschulen und Polytechnischen Diplom gemäß AStG an einer
 
-feprüfung nach früheren schul-
+Schulen Pädagogischen oder
 
-rechtlichen Vorschriften erworbe-
-
-ne gleichwertige Lehrbefähigung,
-
-wobei die der Verwendung ent-
-
-sprechende Lehrbefähigung für
-
-Hauptschulen, Sonderschulen und
-
-Polytechnische Schulen nachzu-
-
-weisen ist. Diese Erfordernisse
-
-werden ersetzt:
-
-1. Bei Religionslehrern durch
-
-a) die erfolgreiche Ablegung
-
-der Reifeprüfung an einer
-
-höheren Schule und die der
-
-Verwendung entsprechende
-
-Lehrbefähigung oder
-
-b) den Abschluß der theologi-
-
-schen Hochschulstudien im
-
-Sinne des § 35 des Allge-
-
-meinen Hochschul-Studien-
-
-gesetzes;
-
-2. bei Lehrern für Fremdsprachen
-
-an Hauptschulen, Sonder-
-
-schulen und Polytechnischen
-
-Schulen durch die erfolg-
-
-reiche Ablegung der Lehramts-
-
-prüfung für höhere Schulen
-
-aus der entsprechenden Fremd-
-
-sprache oder durch die Lehr-
-
-befähigung für zwei im Lehr-
-
-plan der Hauptschule vorge-
-
-sehene Fremdsprachen;
-
-3. bei Lehrern an
-
-Polytechnischen Schulen im
-
-Bereich der
-
-Berufsgrundbildung durch die
-
-Lehramtsprüfung an einer
-
-Berufspädagogischen Akademie
-
-für Berufsschulen.
-
-2. Lehrer an Berufsschulen. Lehramtsprüfung an einer
-
-Berufspädagogischen Akademie für
-
-Berufsschulen oder Lehramtsprüfung
-
-an einer Berufspädagogischen
-
-Akademie für Stenotypie und
-
-Phonotypie oder eine nach früheren
-
-schulrechtlichen Vorschriften er-
-
-worbene gleichwertige Lehrbe-
-
-fähigung, wobei die der Verwen-
-
-dung entsprechende Lehrbefähigung
-
-für Berufsschulen nachzuweisen
-
-ist.
+Religionspädagogischen Akademie.
 
 Dieses Erfordernis wird ersetzt:
 
 1. Bei Religionslehrern durch
 
-eine Lehramtsprüfung für
+a) die erfolgreiche
 
-Hauptschulen, Sonderschulen
+Ablegung der
 
-oder Polytechnische Schulen
+Reifeprüfung an einer
 
-an einer
+höheren Schule und die
+
+der Verwendung
+
+entsprechende
+
+Lehrbefähigung auf Grund
+
+einer Ausbildung, die
+
+der Ausbildung an einer
 
 Religionspädagogischen
 
-Akademie und durch den
+Akademie hinsichtlich
 
-Abschluß der theologischen
+Bildungshöhe und Dauer
 
-Hochschulstudien;
+vergleichbar ist, oder
+
+b) den Erwerb eines Diplom-
+
+oder Magistergrades
+
+gemäß § 87 Abs. 1 des
+
+Universitätsgesetzes
+
+2002 bzw. § 66 Abs. 1
+
+UniStG in einem anderen
+
+dem Fachgebiet
+
+entsprechenden Studium;
+
+2. bei Lehrern an
+
+Polytechnischen Schulen im
+
+Bereich der
+
+Berufsgrundbildung durch
+
+ein Diplom gemäß AStG für
+
+das Lehramt an
+
+Berufsschulen an einer
+
+Berufspädagogischen
+
+Akademie.
+
+2. Lehrer an Volksschulen Das der Verwendung entsprechende
+
+Diplom gemäß AStG an einer
+
+Pädagogischen Akademie.
+
+3. Lehrer an Berufsschule Das der Verwendung entsprechende
+
+Diplom gemäß AStG an einer
+
+Berufspädagogischen Akademie.
+
+Dieses Erfordernis wird ersetzt:
+
+1. Bei Religionslehrern durch
+
+ein Diplom gemäß AStG an
+
+einer
+
+Religionspädagogischen
+
+Akademie oder durch den
+
+Erwerb eines Diplom- oder
+
+Magistergrades gemäß § 87
+
+Abs. 1 des
+
+Universitätsgesetzes 2002
+
+bzw. § 66 Abs. 1 UniStG in
+
+einem anderen dem
+
+Fachgebiet entsprechenden
+
+Studium;
 
 2. bei Lehrern für andere
 
-allgemeinbildende
+allgemein bildende
 
-Pflichtgegenstände durch eine
+Pflichtgegenstände durch
 
-Lehramtsprüfung für
+ein Diplom gemäß AStG für
 
-Hauptschulen oder für
+das Lehramt an Hauptschulen
 
-Polytechnische Schulen.
+und an Polytechnischen
 
-3. Lehrer an Volksschulen (1) Lehramtsprüfung an einer
+Schulen.
 
-Pädagogischen Akademie nach
+4. Religionslehrer an Das der Verwendung entsprechende
 
-Absolvierung eines
-
-sechssemestrigen Studienganges
-
-für das Lehramt an Volksschulen
-
-gemäß § 119 des
-
-Schulorganisationsgesetzes,
-
-BGBl. Nr. 242/1962, in der
-
-Fassung des Bundesgesetzes BGBl.
-
-Nr. 365/1982.
-
-(2) Das Erfordernis des Abs. 1
-
-wird ersetzt durch
-
-a) Lehramtsprüfung für
-
-Volksschulen an einer
-
-Pädagogischen Akademie
-
-nach Absolvierung eines
-
-viersemestrigen
-
-Studienganges für das
-
-Lehramt an Volksschulen
-
-gemäß § 119 des
-
-Schulorganisationsgesetzes
-
-in der vor dem Inkrafttreten
-
-des Bundesgesetzes BGBl.
-
-Nr. 365/1982 geltenden
-
-Fassung oder Lehrbefähigung
-
-für Volksschulen, gemeinsam
-
-mit
-
-b) Zusatzausbildung und
-
--prüfung über die Bereiche
-
-aa) „Lebende Fremdsprache”
-
-und
-
-bb) „Vorschulstufe” oder
-
-„Allgemeine
-
-Sonderpädagogik”
-
-im Ausmaß des Lehrstoffes im
-
-Lehrplan der Pädagogischen
-
-Akademien (Studiengang für
-
-das Lehramt an Volksschulen
-
-gemäß Verordnung des
-
-Bundesministers für
-
-Unterricht, Kunst und Sport
-
-BGBl. Nr. 17/1986).
-
-(3) Der erfolgreiche Abschluß
-
-von Studienveranstaltungen, die
-
-spätestens zu Beginn des
-
-Sommersemesters 1989 begonnen
-
-haben und spätestens bis zum Ende
-
-des Schuljahres 1988/89
-
-abgeschlossen worden sind, in den
-
-Bereichen
-
-aa) „Lebende Fremdsprache”
-
-und
-
-bb) „Vorschulstufe” oder
-
-„Allgemeine
-
-Sonderpädagogik”
-
-an Pädagogischen Akademien und
-
-Pädagogischen Instituten in einem
-
-dem Abs. 2 lit. b entsprechenden
-
-Ausmaß ersetzt das betreffende
-
-Ernennungserfordernis des
-
-Abs. 2 lit. b.
-
-4. Religionslehrer an (1) Lehramtsprüfung an einer
-
-Volksschulen Religionspädagogischen Akademie
-
-nach Absolvierung eines
-
-sechssemestrigen Studienganges
-
-für das Lehramt an Volksschulen
-
-im Sinne des § 119 des
-
-Schulorganisationsgesetzes in
-
-der Fassung des Bundesgesetzes
-
-BGBl. Nr. 365/1982
-
-oder
-
-der Abschluß der theologischen
-
-Hochschulstudien im Sinne des
-
-§ 35 des Allgemeinen
-
-Hochschul-Studiengesetzes.
-
-(2) Das Erfordernis des Abs. 1
-
-wird ersetzt durch
-
-a) Lehramtsprüfung an einer
+Volksschulen Diplom gemäß AStG an einer
 
 Religionspädagogischen
 
-Akademie nach Absolvierung
+Akademieoderder Erwerb eines
 
-eines viersemestrigen
+Diplom- oder Magistergrades
 
-Studienganges für das
+gemäß § 87 Abs. 1 des
 
-Lehramt an Volksschulen
+Universitätsgesetzes 2002 bzw.
 
-im Sinne des § 119 des
+§ 66 Abs. 1 UniStG in einem
 
-Schulorganisationsgesetzes
+anderen dem Fachgebiet
 
-in der vor dem Inkrafttreten
-
-des Bundesgesetzes BGBl.
-
-Nr. 365/1982 geltenden
-
-Fassung
-
-oder
-
-die erfolgreiche Ablegung
-
-der Reifeprüfung an einer
-
-höheren Schule und die der
-
-Verwendung entsprechende
-
-Lehrbefähigung
-
-gemeinsam mit
-
-b) Zusatzausbildung und
-
--prüfung über ergänzende
-
-Bereiche zur Ausbildung
-
-zum Religionslehrer an
-
-Volksschulen gemäß lit. a in
-
-einem der Z 3 Abs. 2 lit. b
-
-vergleichbaren Ausmaß.
-
-(3) Der erfolgreiche Abschluß
-
-von Studienveranstaltungen, die
-
-spätestens zu Beginn des Sommersemesters 1989 begonnen
-
-haben und spätestens bis zum Ende
-
-des Schuljahres 1988/89
-
-abgeschlossen worden sind, in den
-
-ergänzenden Bereichen gemäß Abs. 2
-
-lit. b an Religionspädagogischen
-
-Akademien und Religionspädagogischen
-
-Instituten in einem dem Abs. 2
-
-lit. b entsprechenden Ausmaß
-
-ersetzt das betreffende
-
-Ernennungserfordernis des Abs. 2 lit. b.
+entsprechenden Studium.
 
 - 3. VERWENDUNGSGRUPPE L 2a 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-Lehrer an Volksschulen, Haupt- Lehramtsprüfung für Volksschulen
+Verwendung Erfordernis
 
-schulen, Sonderschulen, Poly- an einer Pädagogischen Akademie,
+____________________________________________________________________
 
-technischen Schulen und haus- Lehramtsprüfung an einer Reli-
+Religionslehrer an Volksschulen, Die Ablegung der Reife- und
 
-wirtschaftlichen Berufsschulen, gionspädagogischen Akademie oder
+Hauptschulen, Sonderschulen und Diplomprüfung bzw. Reifeprüfung
 
-soweit sie nicht die Erforder- Lehrbefähigung für Volksschulen.
+Polytechnischen Schulen, soweit an einer höheren Schule und die
 
-nisse für die Verwendungsgruppe Dieses Erfordernis wird ersetzt:
+sie nicht die Erfordernisse für der Verwendung entsprechende
 
-L 2a 2 oder für eine höhere Ver- 1. Bei Religionslehrern durch
+die Verwendungsgruppe L 2a 2 oder Lehrbefähigung.
 
-wendungsgruppe erfüllen. die erfolgreiche Ablegung
+für eine höhere Verwendungsgruppe
 
-der Reifeprüfung an einer
-
-höheren Schule und die der
-
-Verwendung entsprechende
-
-Lehrbefähigung;
-
-2. bei Lehrern für Fremdsprachen
-
-an allgemeinbildenden
-
-Pflichtschulen durch die erfolgreiche Ablegung der Reifeprüfung an einer höheren
-
-Schule gemeinsam mit der Lehrbefähigung auf Grund
-
-einer Lehramtsprüfung aus
-
-einer Fremdsprache;
-
-3. bei Lehrern für Kurzschrift
-
-oder für Maschinschreiben
-
-durch die erfolgreiche Ablegung der Reifeprüfung an
-
-einer höheren Schule gemeinsam mit der entsprechenden
-
-Lehrbefähigung für den Unterricht an mittleren und
-
-höheren Schule (jedoch nicht an Berufsschulen).
+erfüllen
 
 - 4. VERWENDUNGSGRUPPE L 2b 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-1. Lehrer an Volks-, Haupt- und Die erfolgreiche Ablegung der
+Verwendung Erfordernis
 
-Sonderschulen und Polytechnischen Reifeprüfung an einer höheren
+____________________________________________________________________
 
-Schulen, soweit sie nicht die Schule und die für die Unter-
+1. Lehrer an Volks-, Haupt- und Bei Lehrern für musikalische
 
-Ernennungserfordernisse für eine richtsverwendung einschlägige
+Sonderschulen und Polytechnischen Unterrichtsgegenstände durch den
 
-der Verwendungsgruppen L 2a oder Lehrbefähigung oder sonstige Be-
+Schulen, soweit sie nicht die Erwerb eines Magistergrades
 
-eine höhere Verwendungsgruppe er- fähigung nach den schulrechtli-
+Ernennungserfordernisse für eine gemäß § 87 Abs. 1 des
 
-füllen und auch nicht in Z 2 er- chen Vorschriften. Diese Erfor-
+der Verwendungsgruppen L 2a oder Universitätsgesetzes 2002 bzw.
 
-faßt werden. dernisse werden ersetzt: bei
+eine höhere Verwendungsgruppe der Erwerb eines Diplomgrades
 
-Lehrern für musikalische Unter-
+erfüllen und auch nicht in Z 2 gemäß § 66 Abs. 1 UniStG, eines
 
-richtsgegenstände durch den er-
+erfasst werden einschlägigen Studiums an einer
 
-folgreichen Abschluß einer musi-
+Universität der Künste bzw.
 
-kalischen Studienrichtung an
+Kunsthochschule oder einer
 
-einer Kunsthochschule oder einer
+gleichwertigen Studienrichtung
 
-gleichgestellten Lehranstalt oder
+an einer anderen
 
-durch die Lehrbefähigung aus Ge-
+Musiklehranstalt oder durch den
 
-sang oder einem zugelassenen In-
+Erwerb eines Bakkalaureatsgrades
 
-strumentalfach oder für musika-
+gemäß § 87 Abs. 1 des
 
-lisch-rhythmische Erziehung.
+Universitätsgesetzes 2002 in den
 
-2. Lehrer für Religion an a) Die erfolgreiche Ablegung der
+Studien Instrumental(Gesangs)
+
+pädagogik oder Musik- und
+
+Bewegungserziehung bzw. durch
+
+die Lehrbefähigung (in den
+
+beiden letztgenannten Fällen aus
+
+Gesang oder einem zugelassenen
+
+Instrumentalfach oder für
+
+rhythmisch-musikalische
+
+Erziehung).
+
+2. Lehrer für Religion an Die erfolgreiche Ablegung der
 
 Volks-, Haupt- und Sonderschulen, Reifeprüfung an einer höheren
 
-Polytechnischen Schulen sowie Schule oder
+Polytechnischen Schulen sowie Schule.
 
-Berufsschulen, soweit sie nicht b) eine abgeschlossene kirch-
+Berufsschulen, soweit sie nicht
 
-die Erfordernisse der Verwen- liche bzw. religionsgesell-
+die Erfordernisse der
 
-dungsgruppen L 2a oder einer schaftliche Ausbildung zum
+Verwendungsgruppen L 2a oder
 
-höheren Verwendungsgruppe erfül- Religionslehrer einschließ-
+einer höheren Verwendungsgruppe
 
-len. lich einer nach dem 1. Juni
+erfüllen
 
-1983 abgelegten Zusatzprüfung
+3. Lehrer für Leibesübungen Die erfolgreiche Ablegung der
 
-für Religionslehrer.
+Befähigungsprüfung für
 
-3. Lehrer für Leibesübungen. Die erfolgreiche Ablegung der
+Leibeserzieher an Schulen oder
 
-Befähigungsprüfung für Leibeser-
+Abschlussprüfung der staatlichen
 
-zieher an Schulen oder Abschluß-
+Sportlehrerausbildung mit dem
 
-prüfung der staatlichen Sport-
+Spezialfach Leibeserziehung an
 
-lehrerausbildung mit dem Spezial-
+Schulen an einer Schule zur
 
-fach Leibeserziehung an Schulen
-
-an einer Schule zur Ausbildung
-
-von Leibeserziehern.
-
-4. Lehrer für Werkerziehung. Eine Befähigung für Werker-
-
-ziehung an einer allgemeinbilden-
-
-den Pflichtschule gemeinsam mit
-
-einer Zusatzprüfung über die Be-
-
-reiche
-
-1. Gebrauchsgut und Design (Pro-
-
-duktgestaltung),
-
-2. Wohnen und Umweltgestaltung,
-
-3. Material- und Werkzeugkunde
-
-einschließlich Unfallverhü-
-
-tung.
+Ausbildung von Leibeserziehern.
 
 5. VERWENDUNGSGRUPPE L 3
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-Verwendung: Erfordernis:
+____________________________________________________________________
 
-Lehrer an Volks-, Haupt-, Son- Die für die Verwendung einschlä-
+Verwendung Erfordernis
 
-derschulen und Polytechnischen gige Lehrbefähigung oder sonstige
+____________________________________________________________________
 
-Schulen, soweit sie nicht die Befähigung nach den schulrechtli-
+Lehrer an Volks-, Haupt-, Die für die Verwendung
 
-Erfordernisse für eine der Ver- chen Vorschriften.
+Sonderschulen und Polytechnischen einschlägige Lehrbefähigung oder
 
-wendungsgruppen L 2 oder eine
+Schulen, soweit sie nicht die sonstige Befähigung nach den
 
-höhere Verwendungsgruppe erfül- Bei Lehrern für Religion wird
+Erfordernisse für eine der schulrechtlichen Vorschriften.
 
-len. dieses Erfordernis durch die Er-
+Verwendungsgruppen L 2 oder eine Bei Lehrern für Religion wird
 
-füllung der Erfordernisse des
+höhere Verwendungsgruppe erfüllen dieses Erfordernis durch die
+
+Erfüllung der Erfordernisse des
 
 Art. I Abs. 4 erbracht.
