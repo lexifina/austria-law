@@ -22,10 +22,30 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 
   - 4. a) Die Abschreibung eines nach § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ermittelten Firmenwertes gemäß § 8 Abs. 3 des Einkommensteuergesetzes 1988 kann letztmalig im letzten vor dem 1. Jänner 1997 endenden Wirtschaftsjahr geltend gemacht werden.
 
-  - b) § 3 Abs. 3 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ist letztmalig auf Verschmelzungen anzuwenden, denen ein Stichtag vor dem 1. Jänner 1996 zugrunde gelegt wurde.
+  - b) § 3 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 ist auch auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde liegt.
 
   - c) § 9 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umwandlungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 1995 zugrunde gelegt wird.
 
   - d) § 2 Abs. 4, § 3 Abs. 2 und 3, § 8 Abs. 4, § 9 Abs. 3 und 6, § 16 Abs. 5 Z 5, § 18 Abs. 5 und § 34 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
 
-  - 5. (Verfassungsbestimmung) § 4 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
+- 5. (Verfassungsbestimmung) § 4 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
+
+  - 6. a) § 2 Abs. 5, § 3 Abs. 4, § 4 Z 1, § 5 Abs. 7 Z 1, § 8 Abs. 5, § 9 Abs. 4 Z 1, § 10 Z 1 lit. a, § 12, § 13 Abs. 1, § 16 Abs. 5 Z 3, § 17 Abs. 2, § 18 Abs. 3, § 18 Abs. 4 Z 1, § 19 Abs. 2 Z 5, § 20 Abs. 7, § 21 Z 1, § 23 Abs. 1, § 24 Abs. 1, § 28 und § 30 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 zugrunde gelegt wird.
+
+  - b) Als Teilwertabschreibung im Sinne des § 4 Z 1 lit. d in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 gilt auch jener Betrag, um den sich die gewinnerhöhende Auflösung stiller Reserven im Sinne des § 3 Abs. 3 Z 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 699/1991 vermindert.
+
+  - c) § 7 Abs. 1 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist bereits auf Umwandlungen auf Grund des Bundesgesetzes über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 304/1996, anzuwenden, die vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 797/1996 im Firmenbuch eingetragen worden sind.
+
+  - d) § 9 Abs. 3 und § 27 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf Umwandlungen und Realteilungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
+
+  - e) In § 10 Z 1 lit. a in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. a und c“ der Verweis „§ 4 Z 1“.
+
+  - f) In § 21 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 tritt an die Stelle des Verweises „§ 4 Z 1 lit. c“ der Verweis „§ 4 Z 1“.
+
+  - g) Die §§ 32 bis 38 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind bereits auf Spaltungen auf Grund des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, anzuwenden, die vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 797/1996 im Firmenbuch eingetragen worden sind. § 33 Abs. 6, § 34 Abs. 3 Z 1 und § 36 Abs. 4 Z 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, ist auf Spaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 zugrunde gelegt wird.
+
+  - h) Die §§ 32 bis 38 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 sind, soweit sie sich auf Spaltungen im Sinne des § 32 Abs. 2 und 3 beziehen, letztmalig auf Spaltungen anzuwenden, denen ein Stichtag vor dem 1. Jänner 1996 zugrunde liegt. Die §§ 38a bis 38f in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 sind auf Steuerspaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 und vor dem 1. Jänner 1999 zugrunde gelegt wird.
+
+  - i) Bei Spaltungen im Sinne des § 32 Abs. 2 und Abs. 3 Z 1 in der Fassung vor dem Bundesgesetz, BGBl. Nr. 797/1996, und im Sinne des § 38a Abs. 2 und Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, bei denen der Spaltungsvertrag nach dem 31. Dezember 1996 abgeschlossen wird, unterbleibt abweichend von § 32 Abs. 2 Z 1 in der Fassung vor dem Bundesgesetz, BGBl. Nr. 797/1996, bzw § 38c in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 die Besteuerung nicht hinsichtlich stiller Reserven, die die spaltende Körperschaft nach § 12 des Einkommensteuergesetzes 1988 in der Fassung vor dem Strukturanpassungsgesetz 1996, BGBl. Nr. 201, innerhalb der letzten fünf Jahre vor dem Spaltungsstichtag beziehungsweise vor dem in § 19 Abs. 5 des Körperschaftsteuergesetzes 1988 genannten Zeitpunkt auf Anteile übertragen hat, die auf Anteilsinhaber der spaltenden Körperschaft übergehen. Der nachzuversteuernde Betrag vermindert sich insoweit, als auf Grund der Anwendung des § 12 des Einkommensteuergesetzes 1988 für die Anteile der Ansatz des niedrigeren Teilwertes zu unterbleiben hatte. Die Nachversteuerung hat in dem mit dem Einbringungsstichtag endenden oder dem der Auflösung vorangegangenen Wirtschaftsjahr zu erfolgen.
+
+  - j) Die Aufzeichnungs- und Evidenzhaltungspflicht gemäß § 43 gilt ab 1. Jänner 1997 und erstreckt sich auch auf alle Buchwerte und Anschaffungskosten von Anteilen, die sich auf Grund einer Umgründung im Sinne dieses Bundesgesetzes ergeben haben oder zu übernehmen waren.
