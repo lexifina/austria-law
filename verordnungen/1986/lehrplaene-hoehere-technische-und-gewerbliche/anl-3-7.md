@@ -1,8 +1,8 @@
 Anlage 3.7
 
----------------
+--------------
 
-LEHRPLAN DER HÖHEREN LEHRANSTALT - KOLLEG MODE UND BEKLEIDUNGSTECHNIK
+KOLLEG FÜR MODE UND BEKLEIDUNGSTECHNIK
 
 I. STUNDENTAFEL
 
@@ -12,916 +12,1688 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lvpfl.-
+Lehr-
 
-Pflichtgegenstände Semester Summe Gruppe
+Wochenstunden ver-
 
-1. 2. 3. 4.
+A. Pflichtgegenstände Summe pflich-
 
----------------------------------------------------------------------
+Semester tungs-
 
-1. Religion ...................... 1 1 1 1 4 (III)
-
-2. Betriebswirtschaftslehre ...... 2 2 3 3 10 (II)
-
-3. Rechnungswesen ................ 3 3 2 2 10 I
-
-4. Fertigungsplanung und
-
-Arbeitsorganisation ........... 2 2 2 2 8 II
-
-5. Auftragsbearbeitung
-
-einschließlich
-
-Produktionsplanung und
-
--steuerung mit EDV ............ 2 2 3 3 10 I
-
-6. Textiltechnologie und
-
-Warenkunde .................... 2 2 2 2 8 III
-
-7. Entwurf- und Modezeichnen ..... 3 3 3 3 12 IV
-
-8. Schnittkonstruktion, Gradieren
-
-und Modellgestaltung .......... 5 5 4 4 18 IVb
-
-9. Werkstätte einschließlich
-
-Fertigungslehre und
-
-Maschinenkunde ................ 20 20 20 20 80 V
-
----------------------------------------------------------------------
-
-Gesamtstundenzahl ... 40 40 40 40 160
-
-10. Pflichtpraktikum .............. acht Wochen in der
-
-unterrichtsfreien Zeit
-
----------------------------------------------------------------------
-
-Wochenstunden Lvpfl.-
-
-Freigegenstände *2) Semester Summe Gruppe
+gruppe
 
 1. 2. 3. 4.
 
 ---------------------------------------------------------------------
 
-Datenverarbeitung - Organisation ... 2 2 - - 4 I
+KERNBEREICH
 
-Stenotypie und Textverarbeitung .... 2 2 2 2 8 IVb
+1. Religion .............. 1 1 1 1 4 (III)
 
-Aktuelle Fachgebiete *1) ( ) ...... 2 2 2 2 8 (I
+2. Kommunikation und
 
-bis
+Marketing ............. - - 1 1 2 III
 
-VI)
+3. Betriebswirtschaft .... 2 2 2 2 8 II
+
+4. Rechnungswesen *3) .... 2 2 3 3 10 I
+
+5. Textverarbeitung *1) .. 1 1 - - 2 III
+
+6. Fertigungsplanung und
+
+Arbeitsorganisation *1) 1 1 2 2 6 II
+
+7. Textiltechnologie ..... 1 1 2 2 6 III
+
+8. Entwurf- und
+
+Modezeichnen .......... 3 3 - - 6 (IVa)
+
+9. Schnittkonstruktion,
+
+Gradieren und
+
+Modellgestaltung mit
+
+CAD ................... 2 2 3 3 10 II
+
+10. Technologie der
+
+Bekleidungsmaschinen .. 1 1 - - 2 II
+
+11. Werkstätte und
+
+Fertigungstechnik ..... 23 23 - - 46 V
 
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen *2)
+37 37 14 14 102
 
 ---------------------------------------------------------------------
 
-Leibesübungen ...................... 2 2 2 2 8 (IVa)
+Lehr-
+
+Wochenstunden ver-
+
+Summe pflich-
+
+Semester tungs-
+
+gruppe
+
+1. 2. 3. 4.
 
 ---------------------------------------------------------------------
 
-Förderunterricht *2)
+ERWEITERUNGSBEREICH
+
+a) Ausbildungsschwerpunkte
+
+*2)
+
+Bekleidungstechnik
+
+Projektmanagement .... - - 8 8 16 II
+
+Projektwerkstätte .... - - 15 15 30 V
+
+Modedesign
+
+Projektmanagement .... - - 8 8 16 II
+
+Projektwerkstätte .... - - 15 15 30 V
+
+Modemarketing
+
+Wirtschaftssprache ... - - 5 5 10 I
+
+Projektmanagement .... - - 8 8 16 II
+
+Projektwerkstätte .... - - 10 10 20 V
+
+b) Schulautonome
+
+Pflichtgegenstände *2) . 2 2 2 2 8
+
+Pflichtgegenstände mit
+
+erhöhtem Stundenausmaß I-V *3)
+
+Seminare:
+
+Fremdsprachenseminar
+
+*4) .................. I
+
+Allgemeinbildendes
+
+Seminar .............. III
+
+Fachtheoretisches
+
+Seminar .............. III
+
+Praxisseminar ........ IV
 
 ---------------------------------------------------------------------
 
-Rechnungswesen ..................... 2 2 2 - 6 I
+Gesamtwochenstundenzahl ... 39 39 39 39 156
 
-Schnittkonstruktion, Gradieren und
+---------------------------------------------------------------------
 
-Modellgestaltung ................... 2 2 2 - 6 IVb
+B. Pflichtpraktikum
 
-II. ALLGEMEINES BILDUNGSZIEL UND ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+4 Wochen Betriebspraxis vor Eintritt in das 3. Semester.
 
-Das Kolleg für Mode und Bekleidungstechnik hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes die Aufgabe, Absolventen von höheren Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für Mode und Bekleidungstechnik und darüber hinaus eine zusätzliche Ausbildung auf dem Gebiete der Bekleidungswirtschaft mit besonderer Berücksichtigung des Einsatzes der elektronischen Datenverarbeitung in branchenspezifischen Anwendungsbereichen zu vermitteln und hat sie unter der Voraussetzung der Ableistung einer entsprechenden Praxis zu befähigen, gehobene Tätigkeiten im Bekleidungsgewerbe und in der Bekleidungsindustrie auszuüben bzw. Führungspositionen einzunehmen.
+---------------------------------------------------------------------
 
-Der Aufbau der Unterrichtseinheiten als repräsentatives Stoffbeispiel soll nach fachwissenschaftlichen Grundsätzen erfolgen, unter Beachtung der Prinzipien der Berufsorientierung und der Aktualität. Die Erkenntnisse der Pädagogik und der Psychologie sind bei der Strukturierung des Lernprozesses hinsichtlich Motivation der Forcierung der Aktivitäten der Schüler zu berücksichtigen. Fallstudien, die Projekttechnik sowie die Auswertung und Steuerung von Organisationsaufgaben, verbunden mit fachlicher Kritik, sollen im Vordergrund der Lehrtätigkeit stehen. Der Bildungsgang wird mit einer Reifeprüfung abgeschlossen.
+C. Freigegenstände und unverbindliche Übungen *2)
 
-III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+---------------------------------------------------------------------
 
-Siehe Anlage 3.
+D. Förderunterricht *2)
 
-IV. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+---------------------------------------------------------------------
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+Rechnungswesen ............ (2) (2) (2) (-) (6) I
 
-GRUNDSÄTZE
+Schnittkonstruktion,
 
-A. PFLICHTGEGENSTÄNDE
+Gradieren und
 
-- 2. BETRIEBSWIRTSCHAFTSLEHRE
+Modellgestaltung mit CAD .. (2) (2) (2) (-) (6) II
+
+---------------------------------------------------------------------
+
+II. ALLGEMEINES BILDUNGSZIEL
+
+Das Kolleg für Mode und Bekleidungstechnik vermittelt im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes Absolventen höherer Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für Mode und Bekleidungstechnik und befähigt unter der Voraussetzung der Ableistung einer entsprechenden Praxis zu gehobenen Tätigkeiten bzw. zu Führungspositionen in der Bekleidungswirtschaft.
+
+Der Lehrplan umfaßt die Ausbildung in kaufmännischen, fachtheoretischen und fachpraktischen Unterrichtsgegenständen sowie ein Pflichtpraktikum als Vorbereitung für den Eintritt in das Berufsleben.
+
+Die wesentlichen Ziele der Ausbildung sind berufliche Mobilität und Flexibilität sowie Kreativität.
+
+Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsprobleme unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz moderner technischer Hilfsmittel zu lösen, im Team zu arbeiten und Mitarbeiter zu führen.
+
+Der Schüler soll befähigt werden, verantwortungsbewußt und ganzheitlich zu denken und zu handeln.
+
+Ausgestattet mit theoretischem Wissen und praktischem Können, soll der Schüler zu einer verantwortungsvollen Haltung im Umgang mit Menschen herangeführt werden.
+
+Der Schüler soll zu kreativem und selbsttätigem Handeln befähigt sein und die Notwendigkeit einer ständigen Weiterbildung erkennen.
+
+III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Erweiterungsbereich Freiräume durch die Bestimmung der Ausbildungsschwerpunkte, der schulautonomen Pflichtgegenstände, der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Semester an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen des Schülers, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+
+Die Ausbildungsschwerpunkte sind Bereiche, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Semester, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern der Schulgemeinschaftsausschuß den Ausbildungsschwerpunkt nicht festlegt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+
+Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
+
+Folgende Varianten können vorgesehen werden:
+
+- 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Semester oder
+
+- 2. ein oder zwei Seminare mit insgesamt zwei Wochenstunden je Semester oder
+
+- 3. ein Seminar mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Semester.
+
+Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen geführt werden:
+
+- 1. durch Erhöhung der Wochenstundenanzahl in jenen Semestern, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
+
+- 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Semestern, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
+
+Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
+
+Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Semestern) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
+
+Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
+
+Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
+
+IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+
+Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
+
+Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zur Bekleidungswirtschaft herzustellen.
+
+Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
+
+Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
+
+Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
+
+Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
+
+Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
+
+Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
+
+In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
+
+V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+
+- a) Katholischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. Nr. 30/1984.
+
+- b) Evangelischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+
+- c) Altkatholischer Religionsunterricht
+
+Der altkatholische Religionsunterricht wird im allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen zu verwenden.
+
+- d) Islamischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+
+- e) Israelitischer Religionsunterricht
+
+Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+
+- f) Neuapostolischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. Nr. 269/1986.
+
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
+
+letzten Tage
+
+Siehe die Bekanntmachung BGBl. Nr. 239/1988.
+
+- h) Syrisch-orthodoxer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. Nr. 467/1988.
+
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+
+- j) Buddhistischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. Nr. 255/1992.
+
+VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN
+
+A. Pflichtgegenstände
+
+KERNBEREICH
+
+- 2. KOMMUNIKATION UND MARKETING
 
 Bildungs- und Lehraufgabe:
 
-Vermittlung von Kenntnissen über den Aufbau des Betriebes, das Betriebsgeschehen und die Beziehungen des Betriebes zur Außenwelt; Förderung des Verständnisses für wirtschaftliche Zusammenhänge und deren Auswirkung auf den Betrieb.
+Der Schüler soll
 
-Vermittlung der Kenntnis moderner Betriebsorganisation und Menschenführung.
+- - das eigene Kommunikationsverhalten kennen und mit dem Kommunikationsverhalten anderer in Alltags-, Konflikt- und Geschäftssituationen umgehen können;
 
-Schulung der Fähigkeit zur Lösung betriebswirtschaftlicher Probleme sowie der Fertigkeit in der Abfassung der wesentlichen Schriftstücke.
+- - einfache Lerntechniken beherrschen und pädagogisches und psychologisches Wissen auf Probleme der Organisation und Kommunikation anwenden können;
 
-Entwicklung des Verständnisses für die Bestrebungen zur Humanisierung der Arbeitswelt.
+- - sein Verhalten und das Verhalten anderer beurteilen können;
+
+- - adressatenadäquat und situationsgerecht kommunizieren können;
+
+- - Bedingungen für Motivation schaffen, Motivation beeinflussen und Konflikte handhaben können;
+
+- - die Möglichkeiten der Anwendung von Managementtechniken kennen und die Unternehmenskultur positiv mitgestalten;
+
+- - Methoden kreativen Denkens und Arbeitens produktiv einsetzen können;
+
+- - Bedeutung des Marketings für den Erfolg wirtschaftlicher Unternehmen erkennen;
+
+- - mit Funktion, Aufgaben und Zielen des Marketings im künstlerischen Bereich vertraut sein;
+
+- - verschiedene Marketingstrategien kennen und anwenden können.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 3. Semester:
 
-Grundlagen und Aufgaben der Wirtschaft. Markt.
+Individuum:
 
-Faktoren und Funktionen der Unternehmung und des Betriebes.
+Bedürfnis, Motiv, Persönlichkeit, Qualifikation. Erleben des Menschen.
 
-Kaufvertrag: Rechtliche Grundlagen, Inhalt. Schuldverhältnisse auf Grund von Rechtsgeschäften, zivilgerichtliche Verfahren, Exekution, Insolvenz.
+Werte, Einstellungen.
 
-Schriftverkehr im Zusammenhang mit dem Kaufvertrag: Anbahnung, Abschluß, Lieferung, Rechnungslegung, Zahlung (Formen der Zahlung, Giroverkehr in Österreich). Vertragswidrige Erfüllung des Kaufvertrages und der damit verbundene Schriftverkehr.
+Herstellen von Beziehungsgefügen.
 
-Konsumentenschutz, Konsumentenberatung.
+Lerntechniken.
 
-- 2. Semester (2 Wochenstunden):
+Gruppe:
 
-Finanzierung: Begriff und Arten der Finanzierung unter Berücksichtigung der verschiedenen Unternehmungsformen (Innen-, Außenfinanzierung, Eigen-, Fremd-, Selbstfinanzierung).
+Ziele, Normen, Rollen. Konfliktsteuerung. Gruppendynamik.
 
-Kreditinstitute: Arten und Geschäfte (im Überblick)
+Rhetorik:
 
-Investition: Begriff und Arten, Investitionsplanung, Verfahren der Investitionsplanung, Verfahren der Investitionsrechnung.
+Techniken, Führungsstile.
 
-Finanzplanung: Unternehmung, rechtliche Grundlagen, Rechtsformen (Personen- und Kapitalgesellschaften, Genossenschaften).
+Kommunikation:
 
-Organisationsformen des Marktes.
+Strukturen, Modelle, Muster, Störungen, Kommunikationsverhalten.
 
-Marketing: Marktforschung, Vertriebssysteme, Werbung, Produkt- und Sortimentgestaltung.
+Persönlichkeitstypen.
 
-- 3. Semester (3 Wochenstunden):
+Moderation. Informationsmanagement.
 
-Arten der Betriebe: allgemeine Übersicht.
+Interaktion:
 
-Handelsbetriebe: Bedeutung und Funktionen des Handels.
+Motivation (Eigen-, Mitarbeitermotivation). Manipulation.
 
-Einzelhandel - Großhandel: Betriebsformen, Betriebsstruktur.
+Kreativität:
 
-Außenhandel: Arten, Betriebsformen, Besonderheiten des Kaufvertrages im Außenhandel.
+Kreativitätstechniken, Umsetzung.
 
-Betriebe der Nachrichten-, Güter- und Personenbeförderung:
+- 4. Semester:
 
-Grundsätzliches über Post, Eisenbahn, Spedition, Schiffahrt, Luftverkehr.
+Managementtechniken:
 
-Versicherungsbetriebe: Wesen, Art, Versicherungsvertrag einschließlich Schriftverkehr.
+Time Management, Präsentations-, Entscheidungstechniken.
 
-- 4. Semester (3 Wochenstunden):
+Marktwirtschaftliche Prozesse:
 
-Betriebe der Gütererzeugung (Handwerks- und Industriebetrieb):
+Unternehmensphilosophie, Corporate Identity.
 
-Betriebsstruktur, Fertigungsplanung, Fertigungsverfahren.
+Marktforschung.
 
-Gewerberecht: Arten der Gewerbe, Antritt, Ausübung, Übergang, Endigung von Gewerben, Gewerbebehörden, gewerblicher Rechtsschutz, gewerbliche Berechtigungen.
+Beschaffungsmarketing:
 
-Berufsausbildungsrecht: Berufsbilder der einschlägigen Lehrberufe.
+Beschaffungsprogramm, -organisation, -methoden.
 
-Arbeitsverfassungsgesetz, Arbeitsgerichtsbarkeit, Arbeitsmarktförderung.
+Absatzplanung:
 
-Unternehmungsführung: Managementfunktionen (Planung, Organisation, Kontrolle) Managementkonzeptionen.
+Zielmarktfestlegung, Marktsegmentierung, Positionierung.
 
-Personalpolitik: Mitarbeiterauswahl, Schriftverkehr im Personalbereich, Führungsstile, Arbeitsbedingungen, Arbeitsentgelt, Mitarbeitermotivation, Personalplanung, Personalentwicklung.
+Projektorganisation:
 
-Kostenlehre und Preispolitik.
+Netzplantechnik, Kosten-, Präsentationsplanung,
 
-Didaktische Grundsätze:
+Öffentlichkeitsarbeit.
 
-Der Unterricht in Betriebswirtschaftslehre hat die fachlichen Grundlagen für das Verständnis wirtschaftlicher Zusammenhänge zu vermitteln. Auf die Anwendung dieser Grundlagen sowie auf konkrete Problemstellungen ist besonderer Wert zu legen. Vor allem ist die Fähigkeit zu schulen, zu betriebswirtschaftlichen Problemen kritisch Stellung zu nehmen, Problemlösungen anzubieten und zu diskutieren und die möglichen Konsequenzen betriebswirtschaftlicher Entscheidungen abzuschätzen.
+Marketing-Mix:
 
-Durch die Herstellung von Querverbindungen zu anderen Unterrichtsgegenständen sollen die Auswirkungen betriebswirtschaftlicher Entscheidungen auf andere Bereiche der Gesellschaft verständlich gemacht werden.
+Produktprogramm, Preis- und Konditionenpolitik, Absatzwege,
 
-Aktuelle Stoffgebiete sind in den Unterricht einzubeziehen. Das Erkennen von Zusammenhängen ist durch Exkursionen, Lehrausgänge und Lektüre von Fachzeitschriften zu fördern. Bei der Erarbeitung des Lehrstoffes sind die Schüler durch Diskussionen, Fallstudien und Planspiele zu aktivieren.
+Verkaufsförderung, Public Relations.
 
-Die Ausarbeitung von Schriftstücken hat stets im Zusammenhang mit den entsprechenden Stoffgebieten zu erfolgen.
+Werbung:
 
-3. RECHNUNGSWESEN
+Werbepsychologie, Planung und Gestaltung der Werbung.
+
+Verkauf:
+
+Verkaufspsychologie, -gespräch, Direct Marketing.
+
+- 3. BETRIEBSWIRTSCHAFT
 
 Bildungs- und Lehraufgabe:
 
-Einsicht in die Bedeutung eines geordneten Rechnungswesens.
+Der Schüler soll
 
-Befähigung, Aufgaben des mittleren Managements in Rechnungswesen auszuführen.
+- - grundsätzliche wirtschaftliche Zusammenhänge verstehen und deren Auswirkungen auf die Gesellschaft beurteilen können;
 
-Anleitung zu den in der Wirtschaft gebräuchlichen Berechnungen, zum selbständigen Aufbau der Buchhaltung eines Mittelbetriebes bis zur Bilanzierung, zur Auswertung der Ergebnisse in der Kostenrechnung und zur Analyse von Bilanzen.
+- - die Rechtsformen der Unternehmungen, den Aufbau, die Leistungsfaktoren und die Leistungsbereiche von Betrieben, das Betriebsgeschehen einschließlich der Beziehungen des Betriebes nach außen kennen;
 
-Erziehung zu Genauigkeit und Ausdauer.
+- - die unternehmerischen Funktionen, insbesondere im Hinblick auf Investitions- und Finanzierungsentscheidungen, die für die Betriebsführung bedeutsamen Rechtsvorschriften sowie die Grundsätze der Unternehmens- und Mitarbeiterführung kennen;
+
+- - betriebswirtschaftliche Probleme kritisch betrachten und Lösungsvorschläge selbständig erarbeiten können;
+
+- - die im Wirtschaftsleben üblichen Schriftstücke formulieren können;
+
+- - sich des Wertes der Berufsarbeit und der Verantwortung des wirtschaftlich Tätigen bewußt sein.
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 1. Semester:
 
-Aufgaben des Rechnungswesens, rechtliche Grundlagen, Belegwesen. Das System der doppelten Buchhaltung.
+Grundlagen der Wirtschaft:
 
-Hauptbuch: Eröffnung - Verbuchung laufender Geschäftsfälle -
+Bedarf, Bedürfnisse, Markt.
 
-Abschluß.
+Wirtschaft, Wirtschaftssubjekt, Wirtschaftsobjekt.
 
-Einheitskontenrahmen und Kontenplan.
+Betrieb:
 
-Umsatzsteuer (Berechnung, Voranmeldung).
+Betriebsarten; betriebliche Leistungsbereiche. Standortwahl.
 
-Verbuchung laufender Geschäftsfälle unter Berücksichtigung der Umsatzsteuer.
+Kaufvertrag:
 
-Bücher der Doppik: Arten, Hilfs- und Nebenbücher (Kassabuch, Wareneingangsbuch ua.) in den Grundzügen.
+Rechtsgrundlagen, Bestandteile, Form, Usancen; Abwicklung (Anbahnung, Abschluß, Lieferung, Zahlung). Vertragswidrige Erfüllung (Lieferung mangelhafter Ware; Liefer-, Annahme-, Zahlungsverzug);
 
-Waren- und Zahlungsverkehr mit dem Ausland: Abrechnung von Devisen. Verbuchung von Import- und Exportgeschäften.
+Schriftverkehr im Zusammenhang mit dem Kaufvertrag;
 
-- 2. Semester (3 Wochenstunden):
+Konsumentenschutz.
 
-Bilanzlehre: Bilanzierungsgrundsätze.
+- 2. Semester:
 
-Form und Funktion der Abschlußtabelle.
+Personalbereich:
 
-Grundzüge der Bewertung.
+Rechte und Pflichten des Mitarbeiters.
 
-Waren- und Materialbewertung.
+Schriftverkehr (Bewerbung; Lebenslauf; Arbeitsvertrag; Kündigung,
 
-Anlagenbewertung: Anschaffung von Anlagen, Anlagenabschreibung, Ausscheiden von Anlagen, Anlagenverzeichnis, Anlagenkartei.
+Arbeitszeugnis).
 
-Zeitliche Abgrenzung - Posten der Rechnungsabgrenzung. Rückstellungen.
+Wechsel:
 
-Bewertung von Forderungen.
+Regelmäßiger Wechselumlauf.
 
-Rücklagen: Begriff, Einteilung, Berechnung, Verbuchung.
+Unternehmung:
 
-Abschlüsse von Einzelunternehmungen.
+Handelsrecht (Kaufmannseigenschaft, Firma, Vollmachten in der Unternehmung, Firmenbuch).
 
-Erfolgsermittlung: handels- und steuerrechtlicher Erfolg, Einnahmen-Ausgaben-Rechnung
+Unternehmensgründung; Rechtsformen; Einflußfaktoren bei der Wahl
 
-- 3. Semester (2 Wochenstunden):
+der Rechtsform.
 
-Überleitung von der Finanzbuchhaltung zur Betriebsbuchhaltung.
+Produktionsbetriebe:
 
-Kostenarten-, Kostenstellen- und Kostenträgerrechnung in Handels- und Produktionsbetrieben.
+Handwerk, Industrie.
+
+Gewerbe:
+
+Gewerbeordnung; Einteilung der Gewerbe; Berechtigungen; Antritt, Ausübung, Übergang, Endigung; Gewerbebehörden und -verfahren.
+
+- 3. Semester:
+
+Dienstleistungsbetriebe:
+
+Handel (Funktionen; Einzel- und Großhandel);
+
+Transport (Spediteur, Frachtführer; Schiene, Straße, Luft, Wasser);
+
+Post (Nachrichten- und Güterbeförderung);
+
+Versicherung;
+
+Kreditinstitute (Arten, Geschäfte, Wertpapiere); Börse.
+
+Leistungserstellung:
+
+Produktion von Waren und Dienstleistungen; Produktionsfaktoren;
+
+Wirtschaftlichkeit; Rentabilität; Produktivität.
+
+Absatz:
+
+Absatzmarkt; Marktbeobachtung und -analyse; absatzpolitisches
+
+Instrumentarium.
+
+Außenhandel:
+
+Arten, Bedeutung, Kooperationsformen. Besondere Zahlungsarten (Akkreditiv, Dokumenteninkasso, Wechsel); Risikoabsicherung (Kursrisiko, Dubiosenrisiko). Incoterms. Zölle.
+
+- 4. Semester:
+
+Finanzierung und Investition:
+
+Finanzierung und Kapital; Arten der Finanzierung, Sonderformen; Finanzierungsgrundsätze und -fehler. Investitionsplanung und - entscheidung; Investitionsförderung. Wirtschaftlichkeitsvorschau (Rentabilität und Liquidität); Investition und Vermögen (Arten, Funktionen); Investitionsrechnung. Verfahren der Unternehmensbewertung.
+
+Unternehmensführung:
+
+Zielsetzung, Planung, Aufbau- und Ablauforganisation, Disposition, Kontrolle. Entscheidungsprozesse und -regeln. Managementkonzeptionen.
+
+Mitarbeiterführung:
+
+Mitarbeiterorientierte Führungsfunktionen; Bedürfnisstruktur der Mitarbeiter; Führungsstile;
+
+Personalbedarfsplanung, Personalentwicklung; Arbeitsmarkt;
+
+Anwerbung und Auswahl; Arbeitsvertrag, Kollektivvertrag; Einführung, Anweisung und Kontrolle; Beenden des Arbeitsverhältnisses;
+
+betriebliche Aus- und Weiterbildung; Beurteilung und Entlohnung. Mitarbeitermotivation; Humanisierung der Arbeitswelt.
+
+4. RECHNUNGSWESEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - die Aufgaben des betrieblichen Rechnungswesens kennen;
+
+- - insbesondere für Handels- und Produktionsbetriebe praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der Einnahmen- und Ausgabenrechnung und der doppelten Buchführung führen und unter Berücksichtigung der Umsatzsteuer verbuchen können;
+
+- - in einem Klein- oder Mittelbetrieb die Buchführung selbständig aufbauen und die Aufgaben des mittleren Managements im Bereich des betrieblichen Rechnungswesens ausführen können;
+
+- - Bilanzen erstellen, analysieren und kritisieren können;
+
+- - die Kostenrechnung als unternehmerisches Entscheidungsinstrument anwenden können;
+
+- - die in der betrieblichen Praxis bedeutsamen Vorschriften über die Bewertung des betrieblichen Vermögens und der Schulden sowie die Bilanzierungsgrundsätze und abgabenrechtlichen Vorschriften kennen und bei der Erstellung von Jahresabschlüssen von Einzel- und Gesellschaftsunternehmen praxisgerecht anwenden können;
+
+- - die wirtschaftlichen Rechenverfahren einschließlich der Kalkulation unter Berücksichtigung der einschlägigen Steuern und Abgaben sowie der Personalverrechnung durchführen können;
+
+- - Aufgaben der Finanzbuchführung mit Hilfe von Standardprogrammen lösen und die Ergebnisse präsentieren können.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Wirtschaftliches Rechnen:
+
+Prozentrechnung, Zinsenrechnung.
+
+Grundlagen des Rechnungswesens:
+
+Begriff, Aufgaben und rechtliche Grundlagen; Buchführungssysteme
+
+(Überblick).
+
+System der doppelten Buchführung:
+
+Begriff und Merkmale; Konto; Konteneröffnung, Verbuchung von
+
+Geschäftsfällen, Kontenabschluß; Kontenarten, Kontenrahmen und Kontenplan; Bilanz und Erfolgsrechnung.
+
+Umsatzsteuer:
+
+System und gesetzliche Bestimmungen; Erfassung von Umsatzsteuer und Vorsteuer.
+
+Beleg und Belegwesen.
+
+Verbuchung von Geschäftsfällen:
+
+Kontierung und Verbuchung einfacher laufender Geschäftsfälle;
+
+Kontierung von Belegen.
+
+Organisation:
+
+Buchführungsvorschriften; Bücher der doppelten Buchführung
+
+(Journal, Hauptbuch, Hilfs- und Nebenbücher).
+
+- 2. Semester:
+
+Jahresabschluß:
+
+Summen. und Saldenbilanz;
+
+Grundzüge der Waren- und Materialbewertung;
+
+Anlagenabschreibung;
+
+Rechnungsabgrenzung;
+
+Rückstellungen;
+
+Bewertung von Forderungen und Verbindlichkeiten;
+
+Jahresabschluß der Einzelunternehmung.
+
+Organisation:
+
+Organisation der Buchführung in Klein- und Mittelbetrieben
+
+(insbesondere bei EDV-Einsatz);
+
+Zusammenarbeit mit dem Steuerberater.
+
+- 3. Semester:
+
+Kostenrechnung:
+
+Begriffe; Kostenrechnungssysteme im Überblick; Aufgaben und Stellung im Rechnungswesen.
+
+Voll- und Teilkostenrechnung (Kostenarten-, Kostenstellen-, Kostenträgerrechnung).
+
+Deckungsbeitragsrechnung mit unternehmerischer Entscheidung.
+
+Kalkulation in Handels- und Produktionsbetrieben.
 
 Personalverrechnung:
 
-Abrechnung und Verbuchung von laufenden und sonstigen Bezügen. Führung von Lohnkonten und sonstigen Aufzeichnungen.
+Abrechnung laufender Bezüge, von Zulagen, Zuschlägen, Aufwandsentschädigungen, Sonderzahlungen. Lohn- und Gehaltsverbuchung; Abrechnung der lohnabhängigen Abgaben; Sonderfälle.
 
-Berechnung und Verbuchung der Abgaben an Krankenkasse, Finanzamt und Gemeinde.
+Computerunterstütztes Rechnungswesen:
 
-Jahresausgleich.
+EDV-Einsatz in der Finanzbuchführung (Eröffnung, Buchen von Geschäftsfällen, Verwaltung von Debitoren und Kreditoren, Fakturierung, Lagerverwaltung, Anlagenbuchführung, Monats- und Jahresabschluß anhand einer Belegsammlung).
 
-- 4. Semester (2 Wochenstunden):
+EDV-Einsatz in der Personalverrechnung (Dienstnehmer-Stammdatenverwaltung, Lohnartenverwaltung) und in der Kostenrechnung. Auswertung der Daten des betrieblichen Rechnungswesens.
 
-Weiterführung der Aufgaben aus der Kostenrechnung. Grundzüge der Bilanzanalyse und -kritik; Betriebskennziffern.
+- 4. Semester:
 
-Statistik: Gewinnung, Aufbereitung und Darstellung des Zahlenmaterials als Grundlage für unternehmerische Entscheidung.
+Einnahmen-Ausgaben-Rechnung:
 
-Steuerlehre: Überblick über die wichtigsten Steuern.
+Rechtliche Bestimmungen, laufende Aufzeichnungen,
 
-Didaktische Grundsätze:
+Erfolgsermittlung.
 
-Bei der Behandlung des Stoffes ist dem rationalen Erfassen der einzelnen Vorgänge und ihrer Zusammenhänge der Vorzug vor einer mechanischen Bewältigung der Probleme zu geben.
+Waren- und Zahlungsverkehr mit dem Ausland:
 
-Die Übungsbeispiele sind so praxisnahe wie möglich zu gestalten; es sind die praxisüblichen Vordrucke zu verwenden.
+Abrechnung von Valuten und Devisen.
 
-Besonderer Wert ist auf richtige und rasche Kontierung der laufenden Verbuchung und auf eine rationelle Arbeitsgestaltung zu legen.
+Verbuchung von Import- und Exportgeschäften.
 
-Fachliteratur, Fachzeitschriften, Gesetzestexte, aktuelle Zeitungsmeldungen sind zur Aktualisierung des Unterrichtes und zur Aktivierung der Schüler ebenso zu verwenden wie Kursblätter, Tarif- und Gebührenverordnungen und sonstiges Anschauungsmaterial.
+Bilanzlehre:
+
+Bilanzierungsgrundsätze. Bewertungsgrundsätze. Ermittlung des
+
+handels- und steuerrechtlichen Erfolges.
+
+Auswertung der Zahlen des Rechnungswesens für unternehmerische Entscheidungen (Betriebsstatistik, Errechnung und Interpretation von Kennzahlen; Bilanzanalyse; Bilanzkritik).
+
+Steuern:
+
+Einteilung; Steuerermittlung (Steuererklärung, Betriebsprüfung),
+
+Steuerentrichtung (Verschreibung, Termine). Steuerliche
+
+Investitionsbegünstigungen.
+
+Jahresabschlüsse:
+
+Grundzüge des Jahresabschlusses von Personengesellschaften. Abschlüsse unter Berücksichtung (Anm.: richtig: Berücksichtigung) von Bewertungsproblemen und steuerlichen Investitionsbegünstigungen.
 
 Schularbeiten:
 
-- 1. bis 3. Semester: je zwei einstündige Schularbeiten;
+- 1. bis 3. Semester: je 1 einstündige Schularbeit;
 
-- 4. Semester: eine zweistündige Schularbeit.
+- 4. Semester: 1 zwei- oder dreistündige Schularbeit.
 
-  - 4. FERTIGUNGSPLANUNG UND ARBEITSORGANISATION
+5. TEXTVERARBEITUNG
 
 Bildungs- und Lehraufgabe:
 
-Vermitteln von Kenntnissen über die Aufgaben der verschiedenen Führungskräfte im Betrieb.
-
-Darstellung der unterschiedlichen Arbeitsverfahren in Zuschneiderei, Näherei, Bügelei.
-
-Vermittlung von Kenntnissen und Fertigkeiten in der Anwendung von Methoden und Erfahrungen zur Analyse und Synthese von Arbeitsverfahren.
+Der Schüler soll unter Einsatz eines Textverarbeitungsprogrammes einfache Schriftstücke aus dem berufsbezogenen und persönlichen Bereich formal richtig und praxisgemäß anfertigen können.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
-Die Arbeitsverfahren in der Zuschneiderei, Einrichterei, Näherei, Bügelei; Einführung in das Arbeitsstudium.
+Zehnfinger-Tastschreiben aller Zeichen der Computertastatur. Schreibfertigkeit von etwa 100 Bruttoanschlägen in der Minute.
 
-Grundbegriffe des Arbeitsstudiums; (Arbeitssystem, Erzeugnisgliederung, Arbeitsteilung, Arbeitsleistung Soll-Ist usw.).
+Textgestaltung:
 
-Einführung in die Ergonomie.
+Einfache genormte und ungenormte Schriftstücke aus dem beruflichen und persönlichen Bereich.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
-Aufbau und Erstellen von einfachen Arbeitsplänen.
+Grundfunktionen eines Textverarbeitungsprogrammes. Grundbegriffe des Layouts und der Typographie.
 
-Begriffe der Ergonomie (Leistung, Leistungsänderung, Formen und Arbeit, Umwelteinflüsse).
-
-- 3. Semester (2 Wochenstunden):
-
-Datenermittlung: Datenarten, Analyse, Synthese; Methoden zur Ermittlung von IST- und SOLL-Zeiten, Systeme vorbestimmter Zeiten.
-
-Erstellen von Arbeitsplänen.
-
-- 4. Semester (2 Wochenstunden):
-
-Zeitaufnahme und Zeitaufnahmetechnik, Leistungsgradbeurteilung, Auswertung von Zeitaufnahmen und Übungen, Verteilzeitaufnahme, Erholzeitermittlung, Pausenregelung, Prozeßzeiten, Gruppenarbeit, Mehrstellenarbeit, Planzeiten, Arbeitspläne.
-
-Fertigungs-, Arbeits- und Arbeitsverteilungspläne.
-
-Didaktische Grundsätze:
-
-Die Lehrstoffauswahl ist vorwiegend auf die Fachrichtung Bekleidungsindustrie und -gewerbe auszurichten.
-
-Den Schülern sollen die Zusammenhänge zwischen einer wirtschaftlichen Betriebsführung und einer menschengerechten Arbeitsgestaltung begreiflich gemacht werden, damit sie Führungsaufgaben erfüllen können.
-
-Der Lehrstoff der Methodenlehre des Arbeitsstudiums kann nach der jeweils gültigen Fassung des Verbandes für Arbeitsstudien und Betriebsorganisation erarbeitet werden.
-
-Zur Erreichung des Unterrichtszieles ist bei der Erstellung von Arbeitsplänen die Zusammenarbeit mit dem Lehrer für Werkstätte einschließlich Fertigungslehre und Maschinenkunde sowie mit dem Lehrer für Auftragsbearbeitung einschließlich Produktionsplanung und -steuerung mit EDV erforderlich. Auch zu allen anderen facheinschlägigen Gegenständen sowie zum Unterrichtsgegenstand Betriebspsychologie und Menschenführung sind Querverbindungen herzustellen.
-
-- 5. AUFTRAGSBEARBEITUNG EINSCHLIESSLICH PRODUKTIONSPLANUNG UND
-
--STEUERUNG MIT EDV
-
-Bildungs- und Lehraufgabe:
-
-Vermitteln von Kenntnissen über Aufbau und Zusammenwirken der Betriebsabteilung. Aufgaben der technischen Arbeitsvorbereitung, Auftragsbearbeitung, Produktionsplanung und Produktionssteuerung.
-
-Vermittlung und Vertiefung von Kenntnissen der Auftragsbearbeitung unter Anwendung der EDV.
-
-Erziehen zu technischem und wirtschaftlichem Denken.
-
-Lehrstoff:
-
-- 1. Semester (2 Wochenstunden):
-
-Organisatorischer Aufbau und Zusammenwirken der Betriebsabteilungen.
-
-Technische Arbeitsvorbereitung für Zuschnitt und Fertigung.
-
-Überblick über die Auftragsbearbeitung (Auftragsabwicklung) und die Arbeitsplanung.
-
-Erstellen von Stammdaten:
-
-Fertigungspläne, Materialbedarfslisten, Erzeugnisgliederung mit den Arbeitsplänen.
-
-- 2. Semester (2 Wochenstunden):
-
-Erfassen von Stammdaten mit der EDV.
-
-Erstellen von Stammdaten:
-
-Arbeitspläne, Materialstammdaten, Lieferantenstammdaten, Kundenstammdaten, Preislisten, Größenstammdaten, Maschinenplan und Maschinenliste usw.
-
-- 3. Semester (3 Wochenstunden):
-
-Erfassen der Stammdaten mit der EDV.
-
-Bearbeiten eines einfachen Kundenauftrages mit EDV. Bearbeiten von Kundenaufträgen mit EDV.
-
-Erstellen von Arbeitsunterlagen für die Produktionsplanung und -steuerung.
-
-- 4. Semester (3 Wochenstunden):
-
-Zusammenhängende praktische Beispiele der Auftragsbearbeitung und Erstellen der erforderlichen Arbeitsunterlagen zur Durchführung eines Produktionsauftrages.
-
-Didaktische Grundsätze:
-
-Die Lehrstoffauswahl und die Beispiele sind auf die Fachrichtung der Bekleidungsindustrie hin zu orientieren.
-
-Die Zusammenhänge der Auftragsbearbeitung (Auftragsabwicklung) mit der Produktionsplanung und -steuerung und der Erstellung der erforderlichen Arbeitsunterlagen sollen den Schülern begreiflich gemacht werden.
-
-Schon zu Beginn sind anhand praktischer Beispiele Stammdaten zu erstellen und analog dazu mit dem Computer zu verarbeiten.
-
-Zur Erreichung des Unterrichtszieles ist bei der Behandlung des Lehrstoffes die Zusammenarbeit der Lehrer für Auftragsbearbeitung einschließlich Produktionsplanung und -steuerung mit EDV und Datenverarbeitung - Organisation sowie Fertigungsplanung und Arbeitsorganisation unbedingt erforderlich.
-
-- 6. TEXTILTECHNOLOGIE UND WARENKUNDE
-
-Bildungs- und Lehraufgabe:
-
-Vermittlung von Kenntnissen über textile Rohstoffe, Fäden und Flächen sowie deren Veredlung.
-
-Hinführen zum Erkennen und Beurteilen von Materialien, Schulung im Erfassen und Ableiten von Materialeigenschaften. Anleitung zum zweckmäßigen Einsatz sowie zur richtigen Verarbeitung von Materialien.
-
-Vermittlung und Vertiefung von Kenntnissen über die in der Produktion von Textilien notwendigen physikalischen und chemischen Prozesse und deren Auswirkungen auf die Eigenschaften der erzeugten Halb- und Ganzfabrikate.
-
-Erziehung zu technischem und wirtschaftlichem Denken.
-
-- 1. Semester (2 Wochenstunden):
-
-Überblick über textile Fasern (Arten, Faserstoffaufbau, Faserstoffeigenschaften), textile Fäden, Nacharbeiten - Veredlung. Die wichtigsten Naturfasern, Chemiefasern und anderen industriell hergestellten Fasern.
-
-Anlegen einer Material- und Stoffsammlung.
-
-- 2. Semester (2 Wochenstunden):
-
-Textile Fäden: Prinzip des Spinnens; wichtige Spinnverfahren; handelsübliche Produkte und deren Eigenschaften.
-
-Textile Flächen: Prinzip der Flächenbildung sowie Arten, Eigenschaften und Stofftypen von Fadenverbundstoffen (zB Gewebe, Maschenwaren, Spitzen, Bobinetwaren), Faserverbundstoffe (Filze, Vliese, Watten) und kombinierten Verbundstoffen (zB Stickereien, Nähwirkwaren, Flächenschichtstoffen).
-
-Ergänzen der Stoffsammlung.
-
-- 3. Semester (2 Wochenstunden):
-
-Nacharbeiten - Veredlung: Vorbereitungsarbeiten, Farbgebung, Ausrüstung, Vollendungsarbeiten und Aufmachung.
-
-Qualitätsbestimmungen: Qualitätsbegriff, Dekomponieren, Faserbestimmungen auf Grund von mikroskopischen Bildern und von Typenreaktionen.
-
-Ergänzen der Stoffsammlung.
-
-- 4. Semester (2 Wochenstunden):
-
-Stoffuntersuchungen handelsüblicher Stoffe (Baumwolle-, Leinen-, Woll- und Seidenstoffe unter Berücksichtigung der Verwendung von Chemiefasern und deren Mischungen).
-
-Untersuchung verschiedener anderer handelsüblicher Halb- und Ganzfabrikate, die in Gewerbe und Industrie Verwendung finden.
-
-Ergänzung der Stoffsammlung.
-
-Didaktische Grundsätze:
-
-Um ein gutfundiertes Basis- und Übersichtswissen zu vermitteln, sollen die Kapitel „Textile Fasern, Fäden und Flächen, Veredlung, Fertigungsprodukte und Textilprüfung'' in Form von Überblicken so dargeboten werden, daß sich eine geschlossene Einheit ergibt und die sachlichen Beziehungen zwischen den einzelnen Stoffgebieten sichtbar werden. Die nachfolgenden Kapitel sollen der Vertiefung und Ergänzung dienen.
-
-Stoffkenntnisse in Verbindung mit Verarbeitungs-, Trage- und Pflegeeigenschaften muß, in Zusammenarbeit mit den Werkstättenlehrern und unter Berücksichtigung der Vorkenntnisse der Schüler, besonders gefestigt werden.
-
-Beim Anlegen und Ergänzen einer Stoffsammlung soll vor allem auf Grundqualitäten und dann erst auf modische Stoffe eingegangen werden.
-
-Bei den Stoffuntersuchungen ist besonderer Wert auf das Erkennen der charakteristischen Eigenschaften von Fasermischungen und Stofftypen zu legen und davon der zweckmäßige Einsatz und die richtige Verarbeitung abzuleiten. Dabei sollen die in der Praxis üblichen Prüfungen miteinbezogen werden. Besonderes Augenmerk ist auf den Wert der Textilkennzeichnung und der Textilpflegekennzeichung zu legen.
-
-Die notwendigen chemischen und physikalischen Aussagen sollen den einzelnen Kapiteln zugeordnet werden, um die Zusammenhänge zu wahren. Produktionsabläufe und Maschinen sind zur im Prinzip darzustellen.
-
-Sinnvoll angesetzte Exkursionen und Verwendung von Fachliteratur sollen die Ausbildung abrunden.
-
-- 7. ENTWURF- UND MODEZEICHNEN
-
-Bildungs- und Lehraufgabe:
-
-Schulung der zeichnerischen Ausdrucksfähigkeit.
-
-Fördern des Interesses für die Mode, Hinführen zum Sehen und Erfassen modischer Linien, Formen und Details, anregen zur Freude am eigenständigen modischen Entwurf.
-
-Befähigen zur selbständigen Herstellung von Entwürfen und zur Erstellung von Werkskizzen.
-
-Lehrstoff:
-
-- 1. Semester (3 Wochenstunden):
-
-Schrift: Schriftarten, Monogramme.
-
-Farbkomposition: Modische Farbzusammenstellungen, Stoffmuster.
-
-Naturstudien: Zeichnen und Malen von einfachen Naturformen, Faltentwurf und modischen Details.
-
-Entwürfe für den Werkstättenunterricht.
-
-- 2. Semester (3 Wochenstunden):
-
-Proportionsstudien an der menschlichen Figur.
-
-Proportionsstudien für das Modezeichnen.
-
-Auswertung von Modeheften zum Erfassen der charakteristischen
-
-Merkmale von Stilen und Modellen.
-
-Anfertigung von Ideenskizzen.
-
-Entwürfe für den Werkstättenunterricht.
-
-- 3. Semester (3 Wochenstunden):
-
-Bewegungsstudien.
-
-Eingehen auf modische Details,
-
-Entwerfen nach Themenstellung.
-
-Gedächtnisübungen (nach Modeheften bzw. Modellen).
-
-Entwürfe für den Werkstättenunterricht.
-
-- 4. Semester (3 Wochenstunden):
-
-Herstellen von Modebildern (farbige, dekorative Entwürfe in Großformat) sowie von Werkskizzen.
-
-Modeberichte mit Skizzen; wichtige Epochen, Stile, Linien und Silhouetten aus der Geschichte der Mode in exemplarischen Beispielen.
-
-Entwürfe für den Werkstättenunterricht.
-
-Entwürfe von Bekleidung nach einem gegebenen Thema.
-
-Entwürfe von Modellkollektionen für Bekleidungsgewerbe und Bekleidungsindustrie.
-
-Didaktische Grundsätze:
-
-Ausgehend von Übungen im Beobachten und Merken und von Übungen zum Erwerben von Sicherheit im Skizzieren soll zum eigenständigen Entwerfen geführt werden, wobei die Ausführbarkeit modischer Ideen und die Materialgerechtigkeit der Entwürfe besonders zu beachten sind.
-
-Auf Schulung der Fähigkeit, rasch eine Modeskizze zu entwerfen, ist mehr Wert zu legen als auf zeitraubende Ausführung einzelner Zeichnungen.
-
-Dem Lehrer für Entwurf- und Modezeichnen obliegt für die im Werkstättenunterricht gearbeiteten Werkstücke die Beratung der Schüler bei der Wahl des Stoffes und des dazu passenden Modells, bei der Farbenzusammenstellung und den modischen Details.
-
-Querverbindungen zu Geschichte und Sozialkunde sind zu pflegen, mit dem Ziel, Anregungen aus der Geschichte der Mode für modisch aktuelle Entwürfe zu gewinnen.
-
-- 8. SCHNITTKONSTRUKTION, GRADIEREN UND MODELLGESTALTUNG
-
-Bildungs- und Lehraufgabe:
-
-Schulung des konstruktiven Denkens und Gestaltung im Hinblick auf die Schnitterstellung für Einzelfertigung und serienmäßige Fertigung.
-
-Beherrschung der Fähigkeiten und Techniken zur Umsetzung von Modebildern in Schnittbilder und Schnittschablonen.
-
-Verständnis für gute Linienführung und Proportion bei der Gestaltung von Modellen an der Puppe.
-
-Schulung der Fähigkeit, Modelle und Schnittformen für die serienmäßige Fertigung zu schaffen.
-
-Vermitteln der Einsicht in die Beziehung der Bekleidung zur Persönlichkeit des Menschen.
-
-Schulung der Kritikfähigkeit bei der Beurteilung praxisgerechter Schnittformen.
-
-Lehrstoff:
-
-- 1. Semester (5 Wochenstunden):
-
-Die Grundkenntnisse für das Maßnehmen unter Berücksichtigung der wesentlichen Unterscheidungsmerkmale von Körper- und Proportionsmaßen.
-
-Erstellen von Blusen- und Kleidergrundschnitten sowie von Schnitten für Arbeitskleidung, Kinderkleidung und Freizeitbekleidung.
-
-- 2. Semester (5 Wochenstunden):
-
-Grundschnitte für Röcke.
-
-Erstellen von Blusen- und Kleidergrundschnitten.
-
-Ärmelformen, Kragenformen.
-
-Einführung in die Gradiertechnik.
-
-Gradieren einfacher Rockgrundformen.
-
-Herstellen von Schnittschablonen für Rock, Bluse oder Kleid.
-
-- 3. Semester (4 Wochenstunden):
-
-Grundschnitte für Hosen.
-
-Erstellen von Modellschnitten, Schnittentwicklung, Erstellen von Schnittschablonen.
-
-Gradieren einfacher Blusen- und Kleidgrundformen.
-
-Erstellen von Schnitten für Damenoberbekleidung (vorwiegend englische Kleidungsstücke).
-
-- 4. Semester (4 Wochenstunden):
-
-Erstellen von Schnitten für Knaben- und Herrenbekleidung (für einfache sportliche Kleidungsstücke wie Hose und Sportjacke).
-
-Schnittentwicklungen, haltungs-, körperformbedingte Schnittabwandlung, Schnittschablonen.
-
-Gradieren einfacher Modellschnitte (Vergrößern und Verkleinern der Schnitte).
-
-Herstellen von Schnittschablonen und Schnittlagebildern. Modellgestaltung nach eigenem Entwurf.
-
-Übung im Abwandeln von Grundmodellen hinsichtlich technischer und modischer Details im Zusammenhang mit der Erstellung von Kollektionen.
-
-Didaktische Grundsätze:
-
-Die Schulung im Herstellen von Schnitten soll in einem System erfolgen, das in der Wirtschaft Verwendung findet.
-
-Besondere Genauigkeit und Sauberkeit ist für die Erwerbung einwandfreier Schnittechnik unerläßlich. Die Schnitte sind nach Körpermaßen und Größentabellen zu erstellen und im arbeitsunterrichtlichen Verfahren zu entwickeln.
-
-Die Stoffauswahl hat in Zusammenarbeit mit dem Unterrichtsgegenstand Werkstätte einschließlich Fertigungslehre und Maschinenkunde zu erfolgen.
-
-Aufbauend auf die Wissensinhalte der Gegenstände Schnittkonstruktion, Gradieren und Modellgestaltung sowie Entwurf- und Modezeichnen sollen die Schnittlösungen mit steigendem Schwierigkeitsgrad nach Modellvorlagen und eigenen Ideen in exakter Ausführung gestaltet werden.
-
-Bei der Entwicklung der Schnittformen muß sowohl für die Einzelanfertigung als auch für die Serienfertigung die praxisgerechte Realisierung berücksichtigt werden.
+Schreibfertigkeit von etwa 120 Bruttoanschlägen in der Minute.
 
 Schularbeiten:
 
-- 1. bis 4. Semester je zwei ein- bis zweistündige Schularbeiten.
+- 1. und 2. Semester: je 1 einstündige Schularbeit.
 
-- 9. WERKSTÄTTE EINSCHLIESSLICH FERTIGUNGSLEHRE UND MASCHINENKUNDE
+- 6. FERTIGUNGSPLANUNG UND ARBEITSORGANISATION
 
 Bildungs- und Lehraufgabe:
 
-Vermitteln von sicheren Kenntnissen und Fertigkeiten, die zur sachlich richtigen und selbständigen Anfertigung von Kleidungsstücken aller Art im praxisnahen Tempo befähigen, unter Berücksichtigung der Methoden der gewerblichen und industriellen Produktion. Schulung in der Auswahl der bevorzugten Stoffqualität und des Zubehörs für die Artikel der Damenoberbekleidung und der Herren-, Sport-, Freizeit-, Arbeits- und Kinderbekleidung.
+Der Schüler soll
 
-Vermitteln von Kenntnissen über Planungs-, Gestaltungs- und Steuerungsaufgaben in der Bekleidungsindustrie.
+- - Einblick in die Zusammenhänge der betrieblichen Aufgaben und die Tätigkeiten der Führungskräfte in der Bekleidungsindustrie erhalten;
 
-Erarbeitung von Grifftechniken, Einführung in das Methodentraining und die Arbeitsplatzgestaltung.
+- - die unterschiedlichen Arbeitsverfahren und Methoden kennen, um die Fertigungs- und Arbeitsplanung durchführen zu können;
 
-Erstellung von Arbeitsprogrammen nach fertigungstechnischen und wirtschaftlichen Gesichtspunkten.
+- - Kenntnis über die Grundlagen der Methodenlehre des Arbeitsstudiums besitzen, um die Zusammenhänge einer menschengerechten Arbeitsgestaltung und einer wirtschaftlichen Betriebsführung zu begreifen;
 
-Vermitteln von Kenntnissen über Maschinen und Betriebseinrichtungen im Bekleidungsgewerbe und in der Bekleidungsindustrie. Schulung der Fähigkeiten, Maschinen entsprechend ihrer Funktion und Wirtschaftlichkeit nach fachlichen Gesichtspunkten zu beurteilen und einzusetzen, Störungen zu erkennen und zu beheben.
+- - die wesentlichsten Bereiche der Datenermittlung so weit kennen und anwenden können, daß er diese nach einer entsprechenden Einarbeitungszeit im Betrieb anwenden kann;
+
+- - computerunterstützte Arbeitsvorbereitung, Analyse und Synthese praxisbezogen anwenden können.
 
 Lehrstoff:
 
-- 1. Semester (20 Wochenstunden):
+- 1. Semester:
 
-Grundausbildung des Hand- und Maschinnähens in einfach zu verarbeitenden Materialien.
+Lernen und Lerntechniken.
 
-- 1. Handnähen
+Arbeitsstudium:
 
-- 2. Maschinnähen: Basistraining
+Ziele und Grundlagen; Arbeitssystem, Arbeitsverfahren, Arbeitsmethode, Arbeitsleistung, IST-SOLL, Arbeitsteilung.
 
-- 3. Grundtechniken: Verbinden von Stoffteilen. Bearbeiten von Kanten,
+Ergonomie:
 
-Knopflöcher.
+Leistung, Leistungsänderung, Formen der Arbeit, Belastung und Beanspruchung, Umwelteinflüsse; Arbeitsplatzgestaltung.
 
-- 4. Technische Detailarbeiten: Einführung in das Methodentraining;
+- 2. Semester:
 
-Detailarbeiten für die Werkstückfertigung: Besatzarbeit, Abnäher, Einreihen von Weiten, Biesen, Schlitze, Verarbeitung von Kleinteilen.
+Betriebsorganisation:
 
-- 5. Werkstückfertigung: Arbeitsbekleidung, Freizeitbekleidung und Kinderbekleidung in industrieller oder serienmäßiger Fertigung, Blusenfertigung.
+Planung und Steuerung, Auftrag, Erzeugnisgliederung, Fertigungs- und Arbeitsplan, Arbeitsverteilungsplan.
 
-Fertigungslehre: Fertigungstechniken, Verarbeitungsmethoden. Einführung in die Arbeitsablaufplanung.
+Arbeitsablaufgestaltung:
 
-Maschinenkunde: Handnähgeräte, Doppelsteppstichmaschine.
+Bewegungsstudium.
 
-Aufbau, Funktion und Bedienung.
+Computerunterstützte Fertigungs- und Arbeitsplanung:
 
-Nähmaschinnadel, Fadenspannung, Stichbildung.
+Erstellen der erforderlichen Arbeitsunterlagen im Rahmen der Arbeitsvorbereitung (Arbeitsplanung und Arbeitsoptimierung).
 
-Wartung der Maschine.
+- 3. Semester:
 
-Bügelgeräte.
+Analyse:
 
-Maschinen und Geräte für den Zuschnitt.
+Daten- und Ablaufarten. Ablaufanalyse, Ist- und Sollzustand. Methoden und Technik der Systemgestaltung. Erzeugungsgliederung bei der Wertanalyse.
 
-Unfallverhütung.
+Synthese:
 
-- 2. Semester (20 Wochenstunden):
+Zeiten und Zeitarten. Datenermittlung durch Zeitaufnahme. Leistungsgrad. Durchführung und Auswertung von Zeitaufnahmen.
 
-Grundlagen der Verarbeitung von Wollstoff- und Maschenware einschließlich Futterstoffen.
+Computerunterstützte Datenauswertung:
 
-- 1. Technische Detailarbeiten:
+Erfassen und Bearbeiten von Daten (Zeitaufnahme und Vorgabezeitermittlung).
 
-Detailarbeiten für die Werkstückfertigung: Abnäher, Falten, Verschlußarten, Bundverarbeitung, Schlitze, Rüschenverarbeitung.
+- 4. Semester:
 
-- 2. Werkstücke aus gewebtem und gewirktem Material wie Baumwolle,
+Synthese:
 
-Leinen oder Wolle in Einzel- und Serienfertigung.
+Verteilzeitermittlung, Vergleichen und Schätzen. Planzeiten. Multimomentaufnahme. Anforderungsermittlung. Entgeltdifferenzierung.
 
-Röcke, Kleider, Zweiteiler.
+Computerunterstützte Datenauswertung:
 
-Fertigungslehre: Materialangepaßte Arbeitsmethoden und Fertigungstechniken.
+Bearbeiten und Auswerten von Daten (Verteilzeitermittlung, Erstellen von Planzeitkatalogen, Multimomentauswertung).
+
+7. TEXTILTECHNOLOGIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - über die Verarbeitungs-, Trage- und Pflegeeigenschaften handelsüblicher Stoffe Bescheid wissen;
+
+- - Kenntnisse über Faserstoffaufbau und Faserstoffeigenschaften, Garneigenschaften und Eigenschaften textiler Flächen haben;
+
+- - die Herstellung textiler Zwischen- und Fertigprodukte beschreiben können;
+
+- - Veredlungen und deren Auswirkungen auf die Eigenschaften des Fertigproduktes unterscheiden können;
+
+- - sein Wissen über Systemvernetzungen zwischen Ökologie und Ökonomie umsetzen können;
+
+- - seine Kenntnisse fachübergreifend einsetzen können.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Textile Fasern, textile Fäden und Fertigprodukte:
+
+Faserstoffaufbau natürlicher Faserstoffe unter Einbeziehung der daraus resultierenden Eigenschaften und möglichen Eigenschaftsveränderungen.
+
+Naturfasern.
+
+Material- und Stoffsammlung.
+
+- 2. Semester:
+
+Chemiefasern:
+
+Chemiefasern aus natürlichen und synthetischen Polymeren. Fasern
+
+aus dem High-Tech-Bereich.
+
+Textile Fäden:
+
+Prinzip des Spinnens; Spinnverfahren.
+
+Material- und Stoffsammlung.
+
+- 3. Semester:
+
+Textile Flächen:
+
+Bindungen. Webvorbereitung; Weben.
+
+Fadenverbundstoffe. Faserverbundstoffe. Kombinierte Verbundstoffe.
+
+Veredlung:
+
+Vorbereitungsarbeiten. Farbgebung.
+
+Material- und Stoffsammlung.
+
+- 4. Semester:
+
+Veredlung:
+
+Ausrüstung. Vollendungsarbeiten.
+
+Textilkennzeichnung. Textilpflegekennzeichnung - Umweltproblematik.
+
+Qualitätsbestimmung:
+
+Faseruntersuchungen. Stoffuntersuchungen.
+
+Material- und Stoffsammlung.
+
+- 8. ENTWURF- UND MODEZEICHNEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - Linien, Formen und Details erfassen und proportionalgerecht darstellen können;
+
+- - die Farbenlehre praktisch anwenden können;
+
+- - Entwürfe auf ihre Durchführbarkeit beurteilen können;
+
+- - Werkzeichnungen erstellen können;
+
+- - Modebilder in verschiedenen Techniken ausführen können.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Farbenlehre:
+
+Farbkreis und Farbkompositionen.
+
+Naturstudien:
+
+Proportionslehre der menschlichen Figur. Faltenwurf und modische
+
+Details.
+
+Entwürfe und Werkzeichnungen für die Werkstätte.
+
+- 2. Semester:
+
+Figurales Zeichnen:
+
+Proportionsstudien für die Modefigur, Bewegungsstudien - Umsetzung für die Modezeichnung. Aktuelle Details; Entwürfe und Modezeichnungen nach Themenstellung.
+
+Entwürfe und Werkzeichnungen für die Werkstätte.
+
+- 9. SCHNITTKONSTRUKTION, GRADIEREN UND MODELLGESTALTUNG MIT CAD
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - die Schnitterstellung und -gestaltung für unterschiedliche Bekleidungsstücke erfassen;
+
+- - fähig sein, Entwürfe und Modebilder in Schnittbilder umzusetzen, um daraus Schnittschablonen entwickeln zu können;
+
+- - Verständnis für gute Linienführung und Proportionen bei der Gestaltung von Modellen entwickeln;
+
+- - Schnitte unter fertigungstechnischen und wirtschaftlichen Gesichtspunkten gestalten können;
+
+- - Schnitte konstruieren, modifizieren, gradieren und auswerten können;
+
+- - optimale Schnittlagenbilder erstellen können;
+
+- - serienreife Größensätze entwickeln können;
+
+- - die Anwendungsbereiche der CAD in die Praxis der Bekleidungswirtschaft umsetzen können;
+
+- - die Fachsprache beherrschen.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Maßnehmen:
+
+Maßtabellen. Merkmale von Körper- und Proportionsmaßen.
+
+Schnittkonstruktion:
+
+Rock-, Hemd-, Blusen- und/oder Kleidergrundschnitte.
+
+Ärmel- und Kragenformen.
+
+Modifizieren von Grundschnitten mit CAD-Unterstützung.
+
+- 2. Semester:
+
+Schnittkonstruktion mit CAD-Unterstützung:
+
+Rock-, Hosen- und Kleiderschnitte.
+
+Ärmel- und Kragenformen.
+
+Schnittschablonen für Rock, Hose und Kleid.
+
+Gradieren mit CAD-Unterstützung:
+
+Gradiertechnik.
+
+Gradieren von Grundformen.
+
+- 3. Semester:
+
+Schnittkonstruktion mit CAD-Unterstützung:
+
+Modellschnitte, Schnittentwicklung und Schnittschablonen.
+
+Schnitte für Jacken, Ärmel- und Kragenformen.
+
+Schnitte für DOB.
+
+Gradieren mit CAD-Unterstützung:
+
+Blusen, Kleider, Jacken.
+
+Gradieren und Modellieren für DOB.
+
+- 4. Semester:
+
+Schnittkonstruktion mit CAD-Unterstützung:
+
+Erstellen und Gestalten von Modellschnitten.
+
+Schnittschablonen, Größensatz und Schnittlagebilder.
+
+Gradieren mit CAD-Unterstützung:
+
+Aktuelle Modellschnitte.
+
+Schularbeiten:
+
+- 1. - 3. Semester: je 2 Schularbeiten, davon 1 einstündige und
+
+1 zwei- oder dreistündige;
+
+- 4. Semester: 1 zwei- oder dreistündige Schularbeit.
+
+- 10. TECHNOLOGIE DER BEKLEIDUNGSMASCHINEN
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - Grundkenntnisse über Maschinen- und Betriebseinrichtungen der Bekleidungswirtschaft haben;
+
+- - Kenntnisse über die Zuschneide- und Nähtechniken haben;
+
+- - einfache Nähstörungen erkennen und beheben können;
+
+- - die Rechtsvorschriften für Arbeitssicherheit und Unfallverhütung kennen;
+
+- - seine Kenntnisse und Fertigkeiten projektbezogen einsetzen können.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Nähtechnik:
+
+Nähstich, Nähstichtypen.
+
+Einteilung der Stichtypen und der Nähnähte:
+
+Stichtypen, Nähnaht.
+
+Technologie der Nähmaschinen:
+
+Steppstichnähmaschinen, Kettenstichnähmaschinen.
+
+Aufbau, Funktion, Bedienung, Einsatz.
+
+Transporteinrichtungen.
+
+Technologie der Zuschneidemaschinen:
+
+Aufbau, Funktion, Bedienung, Einsatz.
+
+Technologie der Bügelmaschinen:
+
+Aufbau, Funktion, Bedienung, Einsatz.
+
+Arbeitshygiene:
+
+Arbeitsplatz und -rhythmus; Arbeitshaltung und Kleidung;
+
+Gefahren am Arbeitsplatz, Unfallverhütung; gesundheitliche Schädigung durch Werkstoffe und Betriebsmittel; Gefahren des elektrischen Stromes; Feuerschutzmaßnahmen; rechtliche Grundlagen des arbeitshygienischen Dienstnehmerschutzes (Arbeitsinspektorat).
+
+- 2. Semester:
+
+Technologie der Nähmaschinen:
+
+Problemlösungen im Nähprozeß.
+
+Spezialmaschinen der Stepp- und Kettenstichnähmaschinen.
+
+Maschinenantriebe und Automation.
+
+Technologie der Bügel- und Fixiermaschinen:
+
+Bügel- und Fixierfaktoren.
+
+Arbeitssicherheit und Unfallverhütung.
+
+- 11. WERKSTÄTTE UND FERTIGUNGSTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - die Werkstücke sowohl in Einzel- als auch in industrieller Fertigung zielgerichtet vorbereiten und fertigen können;
+
+- - die richtige Wahl der Materialien für die Anfertigung von Kleidungsstücken treffen können;
+
+- - den Materialbedarf für die Werkstücke erstellen können;
+
+- - die erforderlichen Arbeitspapiere selbständig vorbereiten können;
+
+- - die Fertigungsmethoden bei technischen Detailarbeiten, Einzel- und industrieller Fertigung anwenden können;
+
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen zweckentsprechend und sicherheitsbewußt handhaben können;
+
+- - die Fachsprache beherrschen.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Methoden des Hand- und Maschinnähens und des Bügelns. Basis- und Methodentraining.
+
+Werkstücke aus unterschiedlichen Materialien in Einzel- und industrieller Fertigung
+
+Arbeits- und Freizeitkleidung, Rock, Bluse und/oder Hemd, Kleid,
+
+Hose.
+
+Detailarbeiten zu den genannten Werkstücken.
+
+Betriebsmitteleinsatz bei der Fertigung:
+
+Doppelsteppnähmaschinen, Überwendlingsmaschinen, Wäscheknopflochautomat, Bügelanlagen und Zuschneidemaschinen.
+
+Fertigungstechnik:
+
+Verarbeitungstechniken der Werkstücke; technische Details.
+
+Materialbedarfs- und Arbeitsablaufplanung.
 
 Fixiertechniken.
 
-Verarbeitung von Wollstoffen, Maschenware, Baumwoll-, Leinenstoffen
+Qualitätsbestimmung und -kontrolle.
 
-und Futterwaren.
+Arbeitssicherheit beim Einsatz der Betriebsmittel.
 
-Arbeitsmaterial für Zuschnitt und Werkstätten-Verfahrenstechnik. Arbeitsablaufpläne, Qualitätsbestimmung.
+- 2. Semester:
 
-Maschinenkunde: Doppelstich- und Kettenstichmaschinen.
+Werkstücke aus unterschiedlichen Materialien in Einzel- und industrieller Fertigung.
 
-Stichbildung - Stichbildungselemente.
+Modische Kombination.
 
-Transportarten - Transportelemente.
+Werkstücke aus anspruchsvollen Stoffen mit höheren technischen
 
-Überblick über Spezialmaschinen und Nähautomaten für die Näherei
+Anforderungen in Einzel- und industrieller Fertigung:
 
-und Bügelei.
+Festliche Kleidungsstücke, Jacke.
 
-Ursachen und Behebung von Näh- und Maschinstörungen anhand
+Detailarbeiten zu den genannten Werkstücken.
 
-praktischer Übungen.
+Einsatz der Betriebsmittel (Maschinen) entsprechend den Verarbeitungstechniken.
 
-Unfallverhütung.
+Fertigungstechnik:
 
-- 3. Semester (20 Wochenstunden):
+Verarbeitungstechniken der Werkstücke; technische Details.
 
-Grundlagen der Kleiderverarbeitung in Wollstoff.
+Erkennen und Beheben von Paßformfehlern.
 
-Einführung in die Modellgestaltung.
+Verwendung von Einlagestoffen, Futterstoffen und Nähfäden. Materialbedarfs- und Arbeitsablaufplanung für die Werkstücke. Verarbeitung schwieriger Stoffe.
 
-Arbeiten mit gesteigerter Anforderung hinsichtlich Material und Verarbeitung.
+Fixier- und Bügeltechniken.
 
-- 1. Technische Detailarbeiten: Details für die Kleiderverarbeitung:
+Kriterien der Qualitätskontrolle.
 
-Kragen, Ärmelabschlüsse, Taschen.
+ERWEITERUNGSBEREICH
 
-- 2. Werkstücke: Modellkleider.
+- a) Ausbildungsschwerpunkte
 
-Kleiderserienfertigung.
-
-Werkstücke in englischer Machart.
-
-Fertigungslehre: Arbeitsplanung für Zuschnitt und Werkstätte mit
-
-Erarbeitung der erforderlichen Arbeitsunterlagen.
-
-Erkennen von Gestaltungs-, schnittechnischen und Verarbeitungsfehlern.
-
-Erkennen und Behebung von Paßformfehlern.
-
-Verarbeitungsmethoden schwieriger Materialien.
-
-Einsatz von Einlagematerial und Futterstoff.
-
-Nähgarn.
-
-- 4. Semester (20 Wochenstunden):
-
-Technische Übungen: Technische Details für englische Werkstücke und für Werkstücke der Herren- und Knabenbekleidung.
-
-Werkstücke für Damenoberbekleidung in vorwiegend englischer Machart und Einführung in die Fertigung der Herren- und Knabenbekleidung (gewerblich und industriell).
-
-Werkstücke vom Entwurf bis zur Ausführung nach Themenstellungen aus der französischen und der englischen Werkstätte. Anfertigung eines Stückes aus der Entwurfskollektion.
-
-Fertigungslehre: Arbeitsvorbereitung für die Fertigung. Arbeitsablaufplanung, Arbeitsplatzplanung im Zusammenhang mit der Erstellung von Arbeitsablaufplänen und Arbeitsmittelplänen.
-
-Erkennen und Behebung von Paßformfehlern.
-
-Gewerbliche und industrielle Arbeitsmethoden und deren Einsatzmöglichkeiten.
-
-Didaktische Grundsätze:
-
-Der Unterricht in Werkstätten einschließlich Fertigungslehre und Maschinenkunde ist praxisnah zu gestalten und durch Betriebsbesuche zu bereichern. Die Erkenntnisse der Arbeitswissenschaft und die Humanisierung der praktischen Arbeit sind zu berücksichtigen. Das Ausbildungsprogramm ist im Zusammenhang mit Entwurf- und Modezeichnen sowie Schnittkonstruktion, Gradieren und Modellgestaltung zu erstellen.
-
-Durchführung und Anwendung von Fertigungstechniken sind in einer dem jeweiligen Ausbildungsstand und dem Fachgebiet entsprechenden Arbeitsweise zu vermitteln. Die technischen Übungen sind den entsprechenden Werkstücken voranzustellen und sollen das unbedingt notwendige Ausmaß nicht überschreiten. Besonderer Wert ist auf die Erzielung eines praxisgerechten Arbeitstempos durch Anwendung zeitgemäßer Arbeitsverfahren und Betriebsmittel zu legen. Die Werkstücke sind in Schnitt und Fertigungstechnik nach bekleidungsphysiologischen Gesichtspunken und bewußtem Kostendenken zu gestalten.
-
-10. PFLICHTPRAKTIKUM
-
-Siehe Anlage 3.
-
-B. FREIGEGENSTÄNDE
-
-DATENVERARBEITUNG - ORGANISATION
+BEKLEIDUNGSTECHNIK
 
 Bildungs- und Lehraufgabe:
 
-Grundlegende Kenntnisse über Aufbau, Einsatz und Organisation der elektronischen Datenverarbeitung, die eine aufbauende Spezialausbildung ermöglichen.
+Der Schüler soll
 
-Kenntnis der Arbeitsweise der Datenverarbeitungsanlage.
+- - Kleidungsstücke in industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsverfahren und -methoden unter Berücksichtigung ergonomischer, technischer und wirtschaftlicher Erfordernisse herstellen können;
 
-Einsicht in die Auswirkungen des Einsatzes der Datenverarbeitung auf Betrieb und Mitarbeiter.
+- - Produktionsgestaltung von Modellentwurf, Materialauswahl über Grundschnitt und Modifikation, bis zur Produktionsreife durchführen können;
 
-Kenntnis der Organisationsprobleme bei Einführung und Benützung einer Datenverarbeitungsanlage.
+- - die bekleidungstechnischen Produktionsmethoden an technischen Detailarbeiten, Modellstücken und Serienstücken verstehen und anwenden können;
 
-Fähigkeit zur Lösung einfacher Organisationsaufgaben.
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen rationell und sicherheitsbewußt handhaben können;
 
-Fähigkeit zur konstruktiven Zusammenarbeit in Gruppen sowie zum selbständigen logischen Denken.
+- - die praktischen Kenntnisse an Maschinen, entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit in der Bekleidungsfertigung anwenden können;
 
-Beherrschung der Tastatur; Kenntnis der Funktionstasten und Sonderzeichen.
+- - die Fachsprache beherrschen;
+
+- - den Zusammenhang zwischen Auftragsbearbeitung und Produktionsplanung verstehen können;
+
+- - nach technischen, wirtschaftlichen und ergonomischen Gesichtspunkten sowie nach zeitgemäßen Arbeitsmethoden planen können;
+
+- - Qualitätsanforderungen erstellen und nachvollziehen können.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 3. Semester:
 
-  - a) Grundlagen der Datenverarbeitung:
+Projektmanagement:
 
-Zweck der Datenverarbeitung, Grundbegriffe und Arten, Daten, Codes.
+Auftragsbearbeitung, Produktionsplanung und -steuerung mit EDV:
 
-Hardware:
+Verfahrenstechnik im Zuschnitt, Einrichterei und Fertigung. Erstellen von Produktionspapieren.
 
-Aufbau der Datenverarbeitungsanlage, Zentraleinheit, Eingabegeräte, Ausgabegeräte, Speicher, externe Speicher, Hierarchie der Speicher, Datenerfassung, Datenträger, Dialoggeräte, Datenfernübertragung.
+Organisation der Stammdaten.
 
-Software:
+Produktionsplanung und Logistik, Lagerverwaltung,
 
-Systemsoftware, Betriebssysteme, Übersicht über die Programmiersprachen, Anwendersoftware.
+Kundenauftragsbearbeitung.
 
-- 2. Semester (2 Wochenstunden):
+Technologie der Bekleidungsmaschinen:
 
-  - b) EDV-Organisation:
+Steuerungstechnik.
 
-Allgemeine Grundlagen, Organisationsprinzipien; Problem der EDV-Einordnung innerhalb des Betriebes; Organisation der Datenerfassung, Methoden der Datenerfassung, Sicherungs- und Kontrollmaßnahmen zur Datenerfassung; Organisation der Speicherung, Dateiarten; Organisation der Verarbeitung, Verarbeitungsmethoden;
+Installierung und Einsatz von Zusatzgeräten im Nähprozeß.
 
-Organisation der Datenausgabe;
+Justier- und Umrüstarbeiten.
 
-Datensicherung und Datenschutz;
+Erfassung und Auswertung von Betriebsmitteldaten.
 
-Mensch und Computer, Psychologischer Aspekt des Computereinsatzes, Auswirkung und Gefahren des Computereinsatzes, Berufe in der EDV;
+Arbeitssicherheit und Unfallverhütung.
 
-Einsatzmöglichkeiten und Wirtschaftlichkeit der EDV;
+Entwurf- und Modezeichnen:
 
-Terminplanung und Kontrolle;
+Entwürfe und Werkzeichnungen für die Projektwerkstätte. Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD.
 
-Organisation von EDV-Projekten.
+Erstellen von Modellschnitten, Schnittentwicklung und Schnittschablonen für die Projektwerkstätte.
 
-Didaktische Grundsätze:
+Projektwerkstätte:
 
-Zur Erreichung der Bildungs- und Lehraufgabe soll der Schwerpunkt auf das Stoffgebiet Organisation gelegt werden, während die Grundlagen der Datenverarbeitung (insbesondere die technischen und mathematischen) nur soweit zu behandeln sind, wie dies für das Verständnis der Arbeitsweise einer elektronischen DV-Anlage und für den weiteren Unterricht unbedingt erforderlich ist.
+Werkstücke der DOB in industrieller Fertigung unter Anwendung
 
-Die Ein- und Ausgabe von Daten (Texten) soll anhand von Anwenderprogrammen in praktischen Übungen durchgeführt werden.
+zeitgemäßer Arbeitstechniken und bekleidungs- und
 
-Einfache Programmierbeispiele sollen nur dazu dienen, das Betriebssystem und die Funktionsweise der Hardware-Komponenten verständlich machen zu können.
+maschinentechnischer Grundlagen.
 
-Die einzelnen Kapitel des Lehrplanes müssen nicht in der angeführten Reihenfolge behandelt werden; vielmehr sollten nach Möglichkeit die Kapitel „Grundlagen der Datenverarbeitung'' und „Organisation'' integriert bzw. parallel behandelt werden.
+Projekte:
 
-Neben audiovisuellen Unterrichtsmitteln, insbesondere Lehrfilmen, Dias und Overhead-Folien, ist auf die Verwendung von Originalformularen und sonstigem Anschauungsmaterial besonderer Wert zu legen.
+Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
 
-Lehrausgänge und Exkursionen sowie Demonstration von Applikationen
+- 4. Semester:
 
-der Praxis erhöhen den Unterrichtsertrag.
+Projektmanagement:
 
-Schularbeiten: je eine einstündige Schularbeit.
+Auftragsbearbeitung, Produktionsplanung und Steuerung mit EDV:
 
-STENOTYPIE UND TEXTVERARBEITUNG
+Erstellen von Produktionsunterlagen für Arbeitsplanung und Steuerung sowie für die Materialdisposition.
+
+Technologie der Bekleidungsmaschinen:
+
+Schaltpläne und Programmierung von Näh- und Bügelmaschinen.
+
+Fördertechnik.
+
+Technischer und wirtschaftlicher Betriebsmitteleinsatz.
+
+Verfahrensvergleiche.
+
+Entwurf- und Modezeichnen:
+
+Entwürfe und Werkzeichnungen für die Projektwerkstätte.
+
+Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD:
+
+Schnitte, Schnittschablonen für eine Entwurfskollektion.
+
+Projektwerkstätte:
+
+Werkstücke der DOB in industrieller Fertigung, ausgehend vom Entwurf bis zur Ausfertigung, auf Basis einer Entwurfskollektion unter Anwendung bekleidungs- und maschinentechnischer Grundlagen in Produktion, Planung und Steuerung sowie Qualitätssicherung.
+
+Projekte:
+
+Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+
+MODEDESIGN
 
 Bildungs- und Lehraufgabe:
 
-Fähigkeit, Schriftstücke aus verschiedenen Bereichen der Bekleidungswirtschaft stenographisch aufzunehmen und wortgetreu, formgerecht und fehlerfrei maschinschriftlich zu übertragen. Kenntnis der Bedienung von Diktiergeräten und ihrer rationellen Arbeitsweise. Kenntnis der gebräuchlichen Textverarbeitungsgeräte (Schreibautomaten). Beherrschung der Vervielfältigungsverfahren.
+Der Schüler soll
 
-Teilbereich Maschinschreiben:
+- - nach künstlerischen, technischen, wirtschaftlichen und ergonomischen Gesichtspunkten planen können;
 
-Sichere Beherrschung des Zehn-Finger-Blindschreibens sowie der Einrichtungen der Schreibmaschine zur fehlerfreien und rationellen Anfertigung von Schriftstücken. Gewandtheit im fehlerfreien Abschreiben von Texten in einer Geschwindigkeit von mindestens 130 Anschlägen je Minute sowie im Schreiben nach Diktat von mindestens 50 Silben je Minute. Kenntnisse über Aufbau und Funktion der Schreibmaschine. Praktische Maschinenkunde wie Farbbandwechsel und Reinigung. Pflege richtiger Körper- und Handhaltung beim Maschinschreiben.
+- - seine modischen Ideen im Entwurf von Modellwerkstücken und Kollektionen unter Anwendung seiner zeichnerischen und gestalterischen Fähigkeiten und zeitgemäßer Arbeitsmethoden umsetzen können;
 
-Teilbereich Kurzschrift:
+- - den Produktionsablauf von Modellentwurf, Materialauswahl über Grundschnitt und Modifikation bis zur Produktionsreife organisieren können;
 
-Fähigkeit, ein Diktat von mindestens 80 Silben nach der Deutschen Einheitskurzschrift (Wiener Urkunde) aufzunehmen, sicher zu lesen und wortgetreu, fehlerfrei und formgerecht zu übertragen.
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit handhaben können;
 
-Teilbereich Textverarbeitung:
+- - die Fachsprache beherrschen;
 
-Fertigkeit in der formgerechten maschinschriftlichen Übertragung von Schriftstücken aus Phonogrammen und Stenogrammen. Fähigkeit zum selbständigen Gestalten von Schriftstücken nach kurzschriftlich aufgenommenen Stichwörtern sowohl nach Stenogramm als auch nach Diktiergerät unter Berücksichtigung der ÖNORM. Kenntnisse der Grundlagen der Büroorganisation.
+- - Qualitätsanforderungen erstellen und nachvollziehen können;
 
-Arbeitsweise einschlägiger Textverarbeitungsgeräte (Programme).
+- - fachspezifisch mit CAD arbeiten können;
+
+- - Modepräsentationen vorbereiten und durchführen können.
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 3. Semester:
 
-Methodische Erarbeitung des Tastenfeldes im Zehn-Finger-Tastschreiben einschließlich Ziffern und Zeichen und deren Anwendung nach den Richtlinien für Maschinschreiben. Geläufigkeitsübungen mit steigendem Schwierigkeitsgrad und steigender Geschwindigkeit sind zum Teil mit rhythmischer Musik durchzuführen (Taktübungen). Übertragung von einfacheren Übungsstenogrammen in die Schreibmaschine.
+Projektmanagement:
 
-Beherrschung der Verkehrsschrift mit Einbeziehung von Eilschriftelementen sowie ausgewählter Form- und Gruppenkürzungen aus der Redeschrift. Aufnahme von Texten und sicheres Lesen eigener Niederschriften und kurzschriftlicher Vorlagen.
+Entwurf- und Modezeichnen mit CAD:
 
-- 2. Semester (2 Wochenstunden):
+Angewandte Farbenlehre.
 
-Ständige Pflege der Abschrift und Schreiben nach Diktat bis zu einer Geschwindigkeit von mindestens 100 Anschlägen pro Minute. Richtige Anwendung der Hervorhebungsarten und einfache Tabulatorübungen. Maschinenkunde und Pflege der Schreibmaschine. Beherrschung der Vervielfältigungsverfahren.
+Aktuelle Farbkompositionen.
 
-Gestaltung von einfachen Briefen ohne Vordruck (Bewerbungsschreiben, Privatbrief).
+Entwürfe und Werkzeichnungen für die Projektwerkstätte.
 
-Aufnahme von Texten mit Steigerung der Schreibgeschwindigkeit bis zu 60 Silben pro Minute.
+Kollektionserstellung unter dem Aspekt der betrieblichen
 
-- 3. Semester (2 Wochenstunden):
+Umsetzbarkeit: Damenoberbekleidung;
 
-Übungen zur Steigerung der Schreibgeschwindigkeit und Fehlerherabsetzung durch gezieltes Training (Abschrift 150 Anschläge pro Minute, Diktat 70 Silben pro Minute). Erweiterte Anwendung von Zeichen, Ziffern, Hervorhebungsarten sowie des Tabulators (Aufstellungen, Listen . . . . ). Übertragung von Stenogrammen mit steigender Geschwindigkeit in die Maschine. Erarbeitung von genormten und ungenormten Geschäftsbriefen in ÖNORM-Formaten unter Anwendung der Stenotypie und Phonotypie.
+Historische Entwicklung der Mode.
 
-- 4. Semester (2 Wochenstunden):
+Schnittkonstruktion, Gradieren, Modellgestaltung mit CAD:
 
-Einführen in das Schreiben nach Tonträgern nach den Richtlinien für Phonotypie.
+Modifizieren von Grundformen.
 
-Festigung und Erweiterung der Kurzschrift durch besonders günstige redeschriftliche Kürzungen der bekleidungswirtschaftlichen Praxis. Erhöhung der Schreibfertigkeit bis zu mindestens 80 Silben pro Minute.
+Modellieren.
 
-Arbeitsweise einschlägiger Textverarbeitungsgeräte (Speicherschreibmaschine, Bildschirmgeräte, eventuell Erstellen einfacher Textprogramme und formal richtige Gestaltung von Schriftstücken nach solchen Programmen).
+Modepräsentation:
 
-Didaktische Grundsätze:
+Präsentation von Kollektionen.
 
-Zu Beginn des Unterrichtes ist der Schwerpunkt auf den Teilbereich Maschinschreiben zu legen. Voraussetzung der Erreichung des Bildungszieles ist es, daß der gesamte Unterricht im Phonotypiesaal abgehalten wird, sodaß der Übergang von Maschinschreiben zu Kurzschrift und umgekehrt fließend sein kann und die Einbeziehung der Büroorganisation und der Textverarbeitung keine Schwierigkeiten bereitet. Das Gebiet der Textverarbeitung umfaßt die Teilbereiche Texterstellung, Texterfassung, Textbearbeitung, Textübermittlung und Textspeicherung.
+Vorführtechnik.
 
-Im Maschinschreiben steht von Anfang an das Blindschreiben einerseits und die absolut sichere und fehlerfreie Schreibung andererseits im Vordergrund. In der Kurzschrift ist vor allem im Anfang das Gewicht mehr auf schöne Schrift und saubere und korrekte Schreibweise als auf Geschwindigkeit zu legen, sodaß dadurch die Voraussetzung für ein sicheres und flüssiges Lesen des geschriebenen Textes gegeben ist.
+Projektwerkstätte:
 
-Bei der Ausfertigung von Geschäftsbriefen und anderen Schriftstücken aus der Wirtschaftspraxis ist eine Zusammenarbeit mit den Lehrern aus Betriebswirtschaftslehre und Rechnungswesen Voraussetzung. Dadurch kann ein besonders praxisnahes Unterrichten gewährleistet werden.
+Fertigung von Werkstücken (DOB) vorwiegend als Kollektion.
 
-Die Büroorganisation soll in den Unterricht eingebaut werden (Ablage, Schreiben mit Durchschlägen, Vervielfältigungen, Kopieren usw.).
+Industrielle Fertigung.
 
-C. UNVERBINDLICHE ÜBUNGEN
+Erstellen erforderlicher Planungsunterlagen.
 
-LEIBESÜBUNGEN
+Adäquate technische Detailarbeiten.
+
+Kriterien der Qualitätssicherung.
+
+Projekte:
+
+Erstellung einer Kollektion oder Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+
+- 4. Semester:
+
+Projektmanagement:
+
+Entwurf- und Modezeichnen mit CAD:
+
+Kollektionserstellung unter dem Aspekt der betrieblichen
+
+Umsetzbarkeit:
+
+Auswertung der Kostümgeschichte im Hinblick auf aktuelle Trends. Entwürfe und Werkzeichnungen für die Projektwerkstätte.
+
+Kollektionsgestaltung.
+
+Schnittkonstruktion, Gradieren, Modellgestaltung mit CAD:
+
+Modellschnitte, Schablonenerstellung.
+
+Modellieren.
+
+Modifizieren und Gradieren von Schnittschablonen.
+
+Schnittlagenbild-Erstellung.
+
+Modepräsentation:
+
+Präsentation von Kollektionen.
+
+Vorführtechnik.
+
+Projektwerkstätte:
+
+Fertigung von Werkstücken aus einer Entwurfskollektion.
+
+Industrielle Fertigung.
+
+Umfassende Arbeitsplanung.
+
+Adäquate technische Detailarbeiten.
+
+Projekte:
+
+Erstellung einer Kollektion oder Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+
+MODEMARKETING
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll sich gymnastisch, turnerisch, sportlich und/oder im Spiel körperlich betätigen.
+Wirtschaftssprache:
 
-Der Schüler soll die Häufigkeit und Intensität der für ihn individuell erforderlichen körperlichen Betätigung, welche zur Wahrung seiner Gesundheit, zum Erwerb optimaler Leistungsfähigkeit und zur Erreichung körperlich-geistigen Wohlbefindens notwendig ist, bestimmen. Er soll Sportarten nach den Kriterien der Übereinstimmung mit persönlichen Anlagen und Bedürfnissen sowie der Verfügbarkeit auf Eignung für seine körperliche Betätigung prüfen. Er soll Freude an Bewegung empfinden.
+Der Schüler soll
 
-Der Schüler soll Bewegungsabläufe und spieltaktisches Verhalten analysieren können. Er soll die ihm mögliche sportliche Leistung erbringen und sich sportlich verhalten.
+- - gehörte und gelesene Informationen aus dem beruflichen Bereich in der Fremdsprache verstehen, verarbeiten und anwenden können;
+
+- - die Fremdsprache in Alltags- und Berufssituationen aktiv in Wort und Schrift situationsgemäß anwenden können;
+
+- - das nach einem gegebenen Kriterium Wesentliche eines berufsrelevanten fremdsprachigen Textes in deutscher Sprache wiedergeben und einen deutschsprachigen Text in der Fremdsprache zusammenfassen können;
+
+- - einen Überblick über die politischen, wirtschaftlichen, kulturellen und sozialen Gegebenheiten jener Länder haben, in denen die Fremdsprache gesprochen wird;
+
+- - die für das Modemarketing erforderlichen fremdsprachliche Kompetenz erwerben.
+
+In Wirtschaftssprache sind zwei einstündige Schularbeiten pro
+
+Lernjahr vorzusehen.
+
+Projektmanagement:
+
+Der Schüler soll
+
+- - Marktstrategien kennen und anwenden können;
+
+- - die Funktion von Logistik und Marketing und deren Aufgaben und Ziele in Betrieben der Bekleidungsbranche kennen;
+
+- - Marketingstrategien entwickeln und anwenden können;
+
+- - die Bedeutung der richtigen Sortimentsgestaltung und des Einkaufs für die erfolgreiche Betriebsführung kennen;
+
+- - die Organisation und Planung des Einkaufs in einem Bekleidungsbetrieb durchführen können;
+
+- - die wirtschaftlichen, rechtlichen, psychologischen und fertigungstechnischen Zusammenhänge und deren Auswirkungen auf den Betrieb im Hinblick auf die Vorbereitung betrieblicher Entscheidungen analysieren können;
+
+- - verschiedene Präsentationstechniken anwenden können;
+
+- - Einzeln- und Gruppenvorführungen vorbereiten und durchführen können;
+
+- - Veranstaltungen organisieren können;
+
+- - über Auswahl, Herstellung und Einsatz entsprechender Werbemittel Bescheid wissen;
+
+- - Kenntnisse über die Gestaltung von Accessoires haben und anwenden können;
+
+- - in der Lage sein, selbständig Vitrinen, Schaufenster, Ausstellungen, Messestände, Modeschauen zu arrangieren;
+
+- - den Zusammenhang zwischen Produktionsplanung und der Auftragsbearbeitung mit EDV erkennen können.
+
+Projektwerkstätte:
+
+Der Schüler soll
+
+- - Kleidungsstücke in industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsverfahren und -methoden unter Berücksichtigung ergonomischer, technischer und wirtschaftlicher Erfordernisse herstellen können;
+
+- - Produktionsgestaltung vom Modellentwurf, Materialauswahl über Grundschnitt und Modifikation bis zur Produktionsreife durchführen können;
+
+- - die bekleidungstechnischen Produktionsmethoden an technischen Detailarbeiten, Modellstücken und Serienstücken verstehen und anwenden können;
+
+- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen rationell und sicherheitsbewußt handhaben können;
+
+- - die praktischen Kenntnisse an Maschinen, entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit in der Bekleidungsfertigung anwenden können;
+
+- - die Fachsprache beherrschen;
+
+- - nach technischen, wirtschaftlichen und ergonomischen Gesichtspunkten sowie nach zeitgemäßen Arbeitsmethoden planen können.
 
 Lehrstoff:
 
-1., 2., 3. und 4. Semester (jeweils 2 Wochenstunden):
+- 3. Semester:
 
-Gymnastik, Turnen, Individual- und Mannschaftssport.
+Wirtschaftssprache:
 
-Didaktische Grundsätze:
+Mündliche und schriftliche Bearbeitung berufsbezogener Texte:
 
-Wichtigste Kriterien für die Lehrstoffauswahl sind die örtlichen Gegebenheiten sowie die Anlagen und Interessen der Schüler.
+Bericht und Zusammenfassung. Situative Sprachbeherrschung (berufsrelevante Gesprächsmodelle).
 
-Die Bildungs- und Lehraufgabe erfordert die Arbeit in Neigungs- bzw. Leistungsgruppen und die Beratung durch den Lehrer über medizinisch-sportliche Fragen der Gesundheitserhaltung und der körperlichen Leistung.
+Übertragung von berufsbezogenen Texten aus der und in die Fremdsprache unter Beachtung der betrieblichen Verwertbarkeit.
 
-Bewegungs- und Spieltaktikanalysen tragen nicht zur Erreichung der optimalen Leistung des Schülers im Individual- und Gruppensport bei, sondern fördern auch die allgemeine Analysefähigkeit sowie die Persönlichkeitsentwicklung.
+Projektmanagement:
 
-AKTUELLE FACHGEBIETE
+Marketing:
 
-- 1. bis 4. Semester (jeweils 2 Wochenstunden):
+Gesellschaftliche Grundlagen und Umfeld des Marketing.
+
+Ablauf marktwirtschaftlicher Prozesse.
+
+Standortwahl; Entscheidung über Inlands- oder Auslandsproduktion.
+
+Innerbetriebliche Logistik:
+
+Fertigungsstruktur; Auslastungsplanung; Qualitätssicherung.
+
+Beschaffungspolitik der Modebranche:
+
+Festlegung des Beschaffungsprogramms; ABC-Analyse. Preis- und Konditionenpolitik, Vertragsgestaltung. Beschaffungsmethoden und Organisation.
+
+Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time''-Beschaffung.
+
+Logistik der Lagerhaltung; Ermittlung und Interpretation von Kennzahlen des Lagerbereichs.
+
+Besonderheiten der Beschaffungspolitik im Modehandel:
+
+Analyse der Beschaffungsquellen (zB Modemessen, -zentren), Sortimentsplanung, Umfang und Komplexität der Kollektion.
+
+Absatzpolitik der Modebranche:
+
+Marktforschung und Analyse von Modetrends.
+
+Absatzplanung (Ziele, Strategien; Zielmarktfestlegung;
+
+Marktsegmentierung; Positionierung).
+
+Produktentwicklung; Design- und Kollektionspolitik (unter Berücksichtigung der Saison-Problematik).
+
+Preispolitik; Festlegung vertraglicher Konditionen.
+
+Distribution, Marketing-Logistik.
+
+Produktionsplanung mit EDV:
+
+Erstellen der erforderlichen Produktionsunterlagen für die Arbeitsplanung und -steuerung.
+
+Modepräsentation:
+
+Gestaltung von Accessoires.
+
+Arrangieren von Vitrinen, Schaufenstern, Verkaufsräumen und Ausstellungen.
+
+Vorführtechnik.
+
+Projektwerkstätte:
+
+Produktion insbesondere industrieller Erzeugnisse, welche durch
+
+Modellgestaltung vorbereitet wurden.
+
+Erstellen der erforderlichen Produktionspapiere.
+
+Projekte:
+
+Durchführung von Veranstaltungen aus dem Bereich Modepräsentation oder von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+
+- 4. Semester:
+
+Wirtschaftssprache:
+
+Mündliche und schriftliche Bearbeitung berufsbezogener Texte:
+
+Exzerpt und Verarbeitung für betriebsbedingte Erfordernisse. Erstellen von Kurzberichten, Protokollen ua. in der Mutter- bzw. Fremdsprache.
+
+Situative Sprachbeherrschung (anspruchsvollere berufsrelevante Gesprächsmodelle).
+
+Übertragung von schwierigeren berufsbezogenen Texten aus der und in die Fremdsprache unter Beachtung der betrieblichen Verwertbarkeit.
+
+Kommunikationsthemen: Mode und Wirtschaft.
+
+Projektmanagement:
+
+Absatzpolitik der Modebranche:
+
+Planung und Gestaltung der Werbung: Ziele, Objekte, Subjekte,
+
+Mittel, Träger, Periode, Budget, Erfolgskontrolle.
+
+Unternehmenskultur und -philosophie, Corporate Identity.
+
+Verkaufsförderung, Public Relations.
+
+Verkaufsmanagement, Direct Marketing.
+
+Entwicklung des Marketing Mix.
+
+Internationales Marketing: Export, Joint Venture.
+
+EDV-unterstütztes Marketing:
+
+EDV-unterstützter Einsatz absatzpolitischer Instrumente:
+
+Fallstudien, Planspiele. Erstellung von Marketing-Plänen, Simulation konkreter Entscheidungssituationen.
+
+Kreativitätstechniken (zB Brainstorming).
+
+Kommunikationstechniken; Verkaufspsychologie; Führung von
+
+Verkaufsgesprächen.
+
+Innovative Marketing-Instrumente (zB Telemarketing, Franchising, Öko-Marketing).
+
+Präsentationstechniken, Einsatz der EDV im Marketing-Bereich:
+
+Graphiken, Tabellenkalkulation, Desktop-Publishing, Marketing-Kontrolle mittels Kennzahlenanalyse.
+
+Modepräsentation:
+
+- - aktions- und produktbezogene Gestaltung von Werbemitteln;
+
+- - Plazierung von Werbemitteln;
+
+- - Organisation von Veranstaltungen;
+
+- - Moderation;
+
+- - Präsentation von Produkten;
+
+- - Präsentationstechniken.
+
+Produktionsplanung mit EDV:
+
+Erstellen der erforderlichen Produktionsunterlagen für die Arbeitsplanung und -steuerung sowie für die Materialdisposition unter Berücksichtigung von Kundenaufträgen.
+
+Projektwerkstätte:
+
+Werkstücke der DOB (englischer und französischer Machart) in vorwiegend industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsmethoden.
+
+Erstellen von Materialbedarfsstücklisten und Arbeitsplänen.
+
+Projekte:
+
+Durchführung von Veranstaltungen aus dem Bereich Modepräsentation oder von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+
+  - b) Schulautonome Pflichtgegenstände
+
+Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
+
+Folgende Varianten können vorgesehen werden:
+
+- 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Semester oder
+
+- 2. ein oder zwei Seminare mit insgesamt zwei Wochenstunden je Semester oder
+
+- 3. ein Seminar mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Semester.
+
+PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
 
 Bildungs- und Lehraufgabe:
 
-Vermittlung grundlegender oder ergänzender Kenntnisse beziehungsweise praktischer Fertigkeiten in bestimmten, der Allgemeinbildung und Berufsausbildung dienenden Fachgebieten.
+Der Schüler soll im jeweiligen Pflichtgegenstand vertiefte und/oder erweiterte Kenntnisse und Fertigkeiten erwerben.
 
 Didaktische Grundsätze:
 
-Der Unterricht ist so zu führen, daß der Schüler in möglichst seminaristischer Form zu selbständiger Arbeit angeleitet wird. Im Falle eines praktischen Unterrichts ist eine Tätigkeit in Gruppen anzustreben.
+Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden
 
-D. FÖRDERUNTERRICHT
+Formen geführt werden:
 
-Siehe Anlage 3.
+- 1. durch Erhöhung der Wochenstundenanzahl in jenen Semestern, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
+
+- 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Semestern, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
+
+Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
+
+Sofern in der Bildungs- und Lehraufgabe oder im Lehrstoff Zusätze festgelegt werden, sind diese mit den entsprechenden Bestimmungen des jeweiligen Pflichtgegenstandes sorgfältig abzustimmen. Es ist darauf zu achten, daß im Lehrstoff der einzelnen Semester auch im Hinblick auf die übrigen Pflichtgegenstände keine Überschneidungen auftreten.
+
+Ein Pflichtgegenstand mit erhöhtem Stundenausmaß ist als Einheit auch im Sinne der Leistungsfeststellung und -beurteilung anzusehen.
+
+SEMINARE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll sich zusätzlich zu den im Kernbereich und im Ausbildungsschwerpunkt erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung seines kreativen und kommunikativen Potentials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluß der Schule in seinem Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
+
+Lehrstoff:
+
+Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan enthaltener Pflichtgegenstände vermittelt werden können.
+
+Fremdsprachenseminar:
+
+Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß wie im Fremdsprachenunterricht der Höheren Lehranstalt für Mode und Bekleidungstechnik gemäß Anlage 1.8.
+
+Allgemeinbildendes Seminar:
+
+Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
+
+berufsrelevante Aspekte einzubeziehen sind.
+
+Fachtheoretisches Seminar:
+
+Inhalte, die die berufsbezogene Bildung im Theoriebereich
+
+erweitern; auf die Anwendungsorientiertheit ist besonders Bedacht zu
+
+nehmen.
+
+Praxisseminar:
+
+Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu vermitteln sind.
+
+Didaktische Grundsätze:
+
+Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
+
+Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrunde zu legen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+
+Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülersemester kann rasch erfolgen, ein Seminar kann aber auch über mehrere Semester beibehalten werden.
+
+Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
+
+In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
+
+B. Pflichtpraktikum
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll
+
+- - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Bekleidungswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventen der Schulart entspricht;
+
+- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können;
+
+- - einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
+
+- - über Pflichten und Rechte eines Arbeitnehmers Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
+
+- - sich Vorgesetzten und Mitarbeitern gegenüber freundlich, korrekt, selbstsicher und effizient verhalten können;
+
+- - aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im besonderen gewinnen.
+
+Zeitlicher und sachlicher Rahmen:
+
+Grundsätzlich zwischen dem 2. und 3. Semester im Ausmaß von vier Wochen in Betrieben der Bekleidungswirtschaft in Akkordanz zu den vor dem Praktikum unterrichteten Sachgebieten.
+
+In begründeten Fällen sind im Rahmen der Gesamtpraktikumsdauer auch Praktika in den Semesterferien oder in anderen Ferien während des Semesters zulässig.
+
+Didaktische Grundsätze:
+
+Das Pflichtpraktikum soll auf Grund einer möglichst präzise gefaßten Vereinbarung zwischen einem dem Bildungsziel der Schulart entsprechenden, facheinschlägigen Betrieb und dem Schüler bzw. seinen Erziehungsberechtigten abgeleistet werden.
+
+Die Schule soll Hilfestellung für das Auffinden geeigneter Praxisstellen bieten; sie ist jedoch nicht dafür verantwortlich, daß solche in ausreichender Zahl zur Verfügung stehen.
+
+Die Schule soll darauf hinwirken, daß beim Abschluß von Praktikumsverträgen die relevanten arbeits- und sozialrechtlichen Bestimmungen eingehalten werden. In der Regel sind Praktikantenverhältnisse mit Arbeitsverträgen, die nach den Vereinbarungen zwischen den Sozialpartnern gestaltet sind, abzusichern.
+
+Die Praktikanten sollen von der Schule veranlaßt werden, in geeigneter Weise Aufzeichnungen über ihre Tätigkeit zu führen, die in den facheinschlägigen Unterrichtsgegenständen des folgenden Schuljahres ausgewertet werden können.
+
+Die Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
+
+Es empfiehlt sich andererseits auch für die Schule, mit den Betrieben, an denen die Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
+
+Praktika können im Inland und auch im Ausland durchgeführt werden; bei Auslandspraktika obliegt es der Schule, die Schüler auf die damit verbundenen Besonderheiten hinzuweisen. Die Eignung von Praxisstellen im Ausland ist mit geeigneten Unterlagen glaubhaft zu machen.
+
+Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, daß dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlaßt, sich dem Berufsfeld auch nach Abschluß der Schule innerlich verbunden zu fühlen.
+
+C. Freigegenstände und unverbindliche Übungen
+
+- a) Im schulautonomen Bereich:
+
+Bildungs- und Lehraufgabe, didaktische Grundsätze:
+
+Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer mit dem allgemeinen Bildungsziel in Einklang stehender Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Kernbereich oder Ausbildungsschwerpunkt oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
+
+Eine Blockung in bestimmten Teilen des Semesters ist möglich. Dem thematischen Schwerpunkt entsprechend kann die semester-, schulstufen- und schulartenübergreifende Führung sinnvoll sein.
+
+D. Förderunterricht
+
+Bildungs- und Lehraufgabe:
+
+Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
+
+Lehrstoff:
+
+Wie im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+Didaktische Grundsätze:
+
+Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
+
+Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
+
+Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ---------------------------------------------------------------------
 
-*1) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*1) Mit Computerunterstützung.
 
-*2) Siehe Anlage 3, Abschnitt Ia.
+*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie der jeweilige Pflichtgegenstand.
+
+*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.

@@ -26,7 +26,7 @@ Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertra
 
 Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-Siehe Anlage 2.
+Siehe Anlage 2 Abschnitt Ia mit der Maßgabe, daß das Höchstausmaß der Stundenreduktionen in allen Semestern 12 Semesterwochenstunden beträgt.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -38,7 +38,7 @@ Um die im allgemeinen Bildungsziel geforderte sprachliche Ausdrucksfähigkeit zu
 
 Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
 
-Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff'' kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
+Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
 
 Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände und die Erstellung von Stoffverteilungsplänen zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten. Die Abfolge des Lehrstoffes in den einzelnen Schulstufen wird von dieser Abstimmung der Unterrichtsgegenstände, von der Berücksichtigung aktueller Ereignisse und von didaktischen Erwägungen des Lehrers abhängen.
 
@@ -120,8 +120,6 @@ Der Schüler soll Probleme des menschlichen Lebens und der Umwelt erkennen, anal
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
-
 - 1. Semester:
 
 Sprachnormen:
@@ -156,9 +154,7 @@ Arbeitsteilige Verfahren zur Informationsbeschaffung und
 
 -auswertung. Grundsätze der Gruppenarbeit.
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Sprachgestaltung:
 
@@ -180,7 +176,7 @@ Arbeitstechniken:
 
 Diskussionsleitung. Verhandlungstechnik.
 
-- 2. Semester:
+- 4. Semester:
 
 Sprachgestaltung:
 
@@ -214,7 +210,7 @@ Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
 
 - - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
 
-- - „Übersetzungsübungen'' aus anderen Sprachebenen in die Verkehrssprache.
+- - „Übersetzungsübungen” aus anderen Sprachebenen in die Verkehrssprache.
 
 Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
 
@@ -232,7 +228,11 @@ Bei der Diskussion gesellschaftlicher Probleme ist das Rollenspiel von großem N
 
 Die Weiterbildung wird durch Vorträge auch schulfremder Personen zu Sachfragen gefördert. Für das Wissen um Weiterbildungsmöglichkeiten sind Besuche einschlägiger Einrichtungen und Nachschlageübungen in Fachbüchern wichtig.
 
-Im I. Jahrgang ist jedes Semester eine einstündige, im II. Jahrgang jedes Semester eine zwei- oder dreistündige Schularbeit zulässig.
+Im 1. und 2. Semester ist jedes Semester eine einstündige, im
+
+- 3. und 4. Semester jedes Semester eine zweistündige Schularbeit
+
+zulässig.
 
 LEBENDE FREMDSPRACHE (ENGLISCH)
 
@@ -245,8 +245,6 @@ Der Schüler soll fremdsprachige Texte des Fachgebietes, erforderlichenfalls unt
 Der Schüler soll zweisprachige allgemeine Wörterbücher, Fachwörterbücher und für die Berufspraxis bedeutsame fremdsprachige Nachschlagwerke benützen können.
 
 Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
 
 - 1. Semester:
 
@@ -272,9 +270,7 @@ Technik und Hilfswissenschaften:
 
 Werkzeuge, Geräte, Maschinen und Produkte der Technik (Bauarten, Funktion, Bedienung). Mathematik der technischen Fachliteratur; Datenverarbeitung.
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Alltag:
 
@@ -290,7 +286,7 @@ Technik und Hilfswissenschaften:
 
 Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung und Schutz einfacher Objekte).
 
-- 2. Semester:
+- 4. Semester:
 
 Alltag:
 
@@ -322,7 +318,7 @@ In den Themenbereichen der alltags- und berufsorientierten Kommunikation förder
 
 Im Englischunterricht wird zweckmäßigerweise entweder das britische oder das amerikanische Englisch gepflegt, was auch den Hinweis auf Unterschiede erfordert. Gute Vorkenntnisse eines Schülers in einer dieser Sprachformen bedingen seine Förderung in dieser Form.
 
-In jedem Semester ist eine einstündige (ab dem II. Jahrgang auch zweistündige) Schularbeit zulässig.
+In jedem Semester ist eine einstündige (ab dem 3. Semester auch zweistündige) Schularbeit zulässig.
 
 GESCHICHTE UND SOZIALKUNDE
 
@@ -337,8 +333,6 @@ Der Schüler soll das politische, wirtschaftliche und gesellschaftliche Geschehe
 Der Schüler soll Zusammenhänge zwischen der Entwicklung der Technik und allgemeinen Produktions- und Sozialstrukturen verstehen. Er soll wirtschaftliche und gesellschaftliche Prozesse auf ihre Bedingungen untersuchen können. Insbesondere soll er Interessenkonflikte analysieren und Manipulationsversuche aufdecken können. Er soll die Notwendigkeit von Prioritäten und von Kompromissen einsehen.
 
 Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
 
 - 1. Semester:
 
@@ -390,7 +384,7 @@ Diskussionen über Probleme, zu denen die Schüler selbständig Informationen sa
 
 Die Fähigkeit zur Analyse von Interessenkonflikten und Manipulationsversuchen wird durch Simulation gefördert, wobei die Schüler zu selbständiger Lösung angeregt werden.
 
-Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit dem Lehrer des Pflichtgegenstandes „Deutsch'' wichtig.
+Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit dem Lehrer des Pflichtgegenstandes „Deutsch” wichtig.
 
 GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
@@ -403,8 +397,6 @@ Der Schüler soll um die gegenseitige Abhängigkeit von Mensch und Ökosystem wi
 Der Schüler soll wirtschaftliche Abläufe interpretieren können.
 
 Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
 
 - 1. Semester:
 
@@ -446,7 +438,7 @@ Verflechtung von Machtinteressen.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen sowie der Österreichbezug. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie'', „Entwicklungsländer'', „Entwickelte Länder'' und „Raumordnung''. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Religionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen sowie der Österreichbezug. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie”, „Entwicklungsländer”, „Entwickelte Länder” und „Raumordnung”. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Religionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
 
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
 
@@ -462,9 +454,7 @@ Der Schüler soll die für das Verständnis des politischen Lebens und zur Wahrn
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Betriebswirtschaft:
 
@@ -480,7 +470,7 @@ Schriftverkehr:
 
 Posteingang und Postversand; Ablagetätigkeiten. Geschäftsfälle.
 
-- 2. Semester:
+- 4. Semester:
 
 Schriftverkehr:
 
@@ -506,27 +496,13 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
 
-In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde'' zurückgegriffen werden können.
+In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde” zurückgegriffen werden können.
 
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
 
 Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
 
-B. FREIGEGENSTÄNDE
-
-AKTUELLE FACHGEBIETE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll Kenntnisse und Fertigkeiten auf bestimmten, durch den Fortschritt der Technik für die Berufsausübung aktuell gewordenen Fachgebieten aufweisen.
-
-Lehrstoff und didaktische Grundsätze:
-
-I. bis II. Jahrgang (bis zu zwei Wochenstunden):
-
-Die jeweilige konkrete Lehrstoffumschreibung und die didaktischen Grundsätze sind in allen Fällen vor Einführung dieses Freigegenstandes dem Bundesministerium für Unterricht, Kunst und Sport zur Genehmigung und zur Einstufung des Unterrichtsgegenstandes in die entsprechende Lehrverpflichtungsgruppe vorzulegen.
-
-C. FÖRDERUNTERRICHT
+B. FÖRDERUNTERRICHT
 
 Bildungs- und Lehraufgabe:
 

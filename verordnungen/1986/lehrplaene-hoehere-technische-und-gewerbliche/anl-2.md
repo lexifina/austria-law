@@ -26,13 +26,77 @@ Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertra
 
 Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpunktes vorsehen, ist der jeweils an der Schule zu führende Ausbildungsschwerpunkt durch schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern kein Ausbildungsschwerpunkt im Rahmen der Schule festgelegt wird, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
 
-Die Ausbildungsschwerpunkte führen zu einer berufsbezogenen Spezialisierung. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+
+Schulautonome Lehrplanbestimmungen haben auf das allgemeinbildende, das fachtheoretische und fachpraktische Ausbildungsziel des Lehrplanes, die damit verbundenen gewerblichen Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens Bedacht zu nehmen.
+
+Durch schulautonome Lehrplanbestimmungen können Abweichungen von der Stundentafel unter Beachtung der folgenden Bestimmungen vorgenommen werden:
+
+- 1. Der Pflichtgegenstand Religion ist von der autonomen Gestaltung ausgenommen.
+
+- 2. In allen Pflichtgegenständen ist eine Reduktion der Wochenstunden um höchstens 16 Semesterwochenstunden über alle Semester zulässig. In jedem Semester kann die Wochenstundenzahl in höchstens drei Pflichtgegenständen, die ein Stundenausmaß von mindestens zwei Wochenstunden aufweisen, um je eine Wochenstunde verringert werden.
+
+- 3. Im Ausmaß der sich aus Z 2 ergebenden Reduktionen sind ein zusätzlicher Pflichtgegenstand in jedem Semester mit bis zu drei Wochenstunden und/oder Erhöhungen des Stundenausmaßes von lehrplanmäßig festgelegten Pflichtgegenständen vorzusehen.
+
+- 4. In jedem Semester kann ein Pflichtgegenstand, dessen Wochenstundenausmaß reduziert wurde, mit einem bezüglich Fachgebiet und Methodik verwandten Pflichtgegenstand als zusammengefaßter Pflichtgegenstand geführt werden, wenn Lehrer mit den entsprechenden Verwendungserfordernissen zur Verfügung stehen; aus der neuen Bezeichnung müssen die Bezeichnungen der zusammengefaßten Pflichtgegenstände hervorgehen.
+
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Unterrichtsgegenstände vorgesehen werden, für die dieser Lehrplan keinen Lehrstoff enthält, haben die schulautonomen Lehrplanbestimmungen auch die diesbezüglichen Bestimmungen zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgabe, Lehrstoffumschreibungen und didaktische Grundsätze vorgenommen werden.
+
+Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpunktes vorsehen, ist der jeweils an der Schule zu führende Ausbildungsschwerpunkt durch schulautonome Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Semester, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern der Schulgemeinschaftsausschuß den Ausbildungsschwerpunkt nicht festlegt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
 
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
 
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, daß die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
+
+Die Ausbildung unter Einbeziehung der Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, daß die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+
+Bei der Schaffung zusätzlicher Unterrichtsgegenstände und bei der Veränderung bestehender Unterrichtsgegenstände ist auf das fachliche Ausbildungsziel des Lehrplanes und die folgenden Richtlinien zu achten:
+
+Richtlinien für die Bildungs- und Lehraufgabe:
+
+Der Schüler soll allgemeine oder fachliche Kompetenzen erwerben, die die in den anderen Pflichtgegenständen vermittelten Haltungen, Kenntnisse und Fertigkeiten unter Berücksichtigung regionaler Erfordernisse vertiefen oder ergänzen.
+
+Richtlinien für den Lehrstoff:
+
+Soweit sich der Lehrstoff auf Inhalte erstreckt, die nicht innerhalb der lehrplanmäßig vorgesehenen Unterrichtsgegenstände durch entsprechende Erhöhung des Stundenausmaßes abgedeckt werden können, sind folgende zusätzliche Fachgebiete vorgesehen:
+
+Fachgebiet „Fremdsprache”:
+
+Eine weitere lebende Fremdsprache mit einer zum Pflichtgegenstand Englisch analogen Gestaltung des Lehrstoffes und der didaktischen Grundsätze (Lehrverpflichtungsgruppe I).
+
+Fachgebiet „Persönlichkeitsbildung”:
+
+Förderung der Persönlichkeitsentwicklung durch allgemeinbildende, musische oder berufsbezogene Unterrichtsangebote. (Hinsichtlich der Einstufung in Lehrverpflichtungsgruppe siehe § 7 des Bundeslehrer-Lehrverpflichtungsgesetzes.)
+
+Fachgebiet „Wirtschaft und Technik”:
+
+Unterrichtsangebote, die die wirtschaftliche Bildung im bezug zur jeweiligen Fachrichtung vertiefen (Lehrverpflichtungsgruppe I für die Ausbildungsbereiche Wirtschaftsingenieurwesen, Elektronische Datenverarbeitung und Organisation sowie Betriebstechnik; sonst Lehrverpflichtungsgruppe II).
+
+Fachgebiet „Recht und Politische Bildung”:
+
+Unterrichtsangebote, die die rechtlichen Pflichtgegenstände vor allem im Hinblick auf die selbständige Ausübung eines Handwerkes oder gebunden Gewerbes bzw. die Politische Bildung vertiefen (Lehrverpflichtungsgruppe III).
+
+Fachgebiet „Umwelt”:
+
+Einführende Darstellungen zur Ergänzung der technisch-naturwissenschaftlichen Bildung in allgemein-naturwissenschaftlichen Bereichen (Lehrverpflichtungsgruppe III).
+
+Fachgebiet „Spezielle Fachtheorie”:
+
+Den Ausbildungsschwerpunkt im Bereich der Fachtheorie vertiefende oder ergänzende Unterrichtsangebote mit nicht-enzyklopädischem Charakter (Lehrverpflichtungsgruppe I).
+
+Fachgebiet „Projekt”:
+
+Unterrichtsangebote, die eine gegenstandsübergreifende Vertiefung innerhalb der Fachrichtung zum Ziel haben unter Einbeziehung von fachtheoretischen sowie fachpraktischen Elementen mit Laboratoriumscharakter bzw. Konstruktionsübungen (Lehrverpflichtungsgruppe I).
+
+Fachgebiet „Allgemeine Fachtheorie”:
+
+Einführung in technische Disziplinen, die nicht den Schwerpunkt der Fachausbildung darstellen (Lehrverpflichtungsgruppe II).
+
+Richtlinien für die didaktischen Grundsätze:
+
+Die pädagogischen Möglichkeiten sollten so eingesetzt werden, daß insbesondere die Kooperationsfähigkeit, die gedankliche Mobilität sowie die Auseinandersetzung mit dem sozialen, ökonomischen und ökologischen Umfeld gefördert werden. Wo es das Sachgebiet zuläßt, ist Projektunterricht - auch semesterübergreifend oder geblockt - zu empfehlen.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -44,7 +108,7 @@ Um die im allgemeinen Bildungsziel geforderte sprachliche Ausdrucksfähigkeit zu
 
 Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
 
-Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff'' kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
+Die vom allgemeinen Bildungsziel geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
 
 Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände und die Erstellung von Stoffverteilungsplänen zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten. Die Abfolge des Lehrstoffes in den einzelnen Schulstufen wird von dieser Abstimmung der Unterrichtsgegenstände, von der Berücksichtigung aktueller Ereignisse und von didaktischen Erwägungen des Lehrers abhängen.
 
@@ -126,8 +190,6 @@ Der Schüler soll Probleme des menschlichen Lebens und der Umwelt erkennen, anal
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
-
 - 1. Semester:
 
 Sprachnormen:
@@ -158,9 +220,7 @@ Auseinandersetzung mit Texten:
 
 Vergleich literarischer Werke desselben Themenkreises an Beispielen aus dem deutschsprachigen, insbesondere österreichischen Schrifttum des 19. und des 20. Jahrhunderts. Anwendung einfacher Analyseformen (Thema, Motiv, Stoff, Umraum, Handlung).
 
-II. Jahrgang (2 Wochenstunden).
-
-- 1. Semester:
+- 3. Semester:
 
 Sprachnormen:
 
@@ -180,7 +240,7 @@ Arbeitsteilige Verfahren zur Informationsbeschaffung und
 
 -auswertung.
 
-- 2. Semester:
+- 4. Semester:
 
 Sprachnormen:
 
@@ -196,9 +256,7 @@ Arbeitstechniken:
 
 Grundsätze der Gruppenarbeit.
 
-III. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Sprachgestaltung:
 
@@ -220,7 +278,7 @@ Arbeitstechniken:
 
 Diskussionsleitung. Verhandlungstechnik.
 
-- 2. Semester (2 Wochenstunden):
+- 6. Semester (2 Wochenstunden):
 
 Sprachgestaltung:
 
@@ -252,7 +310,7 @@ Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
 
 - - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
 
-- - „Übersetzungsübungen'' aus anderen Sprachebenen in die Verkehrssprache.
+- - „Übersetzungsübungen” aus anderen Sprachebenen in die Verkehrssprache.
 
 Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
 
@@ -270,9 +328,13 @@ Bei der Diskussion gesellschaftlicher Probleme ist das Rollenspiel von großem N
 
 Die Weiterbildung wird durch Vorträge auch schulfremder Personen zu Sachfragen gefördert. Für das Wissen um Weiterbildungsmöglichkeiten sind Besuche einschlägiger Einrichtungen und Nachschlageübungen in Fachbüchern wichtig.
 
-Im I. und II. Jahrgang ist jedes Semester eine einstündige, im III. Jahrgang jedes Semester eine zwei- oder dreistündige Schularbeit zulässig.
+Im 1. bis 4. Semester ist jedes Semester eine einstündige, im
 
-- 3. LEBENDE FREMDSPRACHE (ENGLISCH)
+- 5. und 6. Semester jedes Semester eine zwei- oder dreistündige
+
+Schularbeit zulässig.
+
+  - 3. LEBENDE FREMDSPRACHE (ENGLISCH)
 
 Bildungs- und Lehraufgabe:
 
@@ -283,8 +345,6 @@ Der Schüler soll fremdsprachige Texte des Fachgebietes, erforderlichenfalls unt
 Der Schüler soll zweisprachige allgemeine Wörterbücher, Fachwörterbücher und für die Berufspraxis bedeutsame fremdsprachige Nachschlagwerke gewandt benützen können.
 
 Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
 
 - 1. Semester:
 
@@ -310,9 +370,7 @@ Technik und Hilfswissenschaften:
 
 Werkzeuge, Geräte, Maschinen und Produkte der Technik (Bauarten, Funktion, Bedienung).
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Alltag:
 
@@ -322,7 +380,7 @@ Technik und Hilfswissenschaften:
 
 Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion und Bedienung einfacher Objekte).
 
-- 2. Semester:
+- 4. Semester:
 
 Alltag:
 
@@ -336,9 +394,7 @@ Technik und Hilfswissenschaften:
 
 Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Wartung und Pflege einfacher Objekte). Mathematik der technischen Fachliteratur; Datenverarbeitung.
 
-III. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Alltag:
 
@@ -354,7 +410,7 @@ Technik und Hilfswissenschaften:
 
 Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung und Schutz, einfache Objekte).
 
-- 2. Semester:
+- 6. Semester:
 
 Alltag:
 
@@ -388,7 +444,7 @@ In den Themenbereichen der alltags- und berufsorientierten Kommunikation förder
 
 Im Englischunterricht wird zweckmäßigerweise entweder das britische oder das amerikanische Englisch gepflegt, was auch den Hinweis auf Unterschiede erfordert. Gute Vorkenntnisse eines Schülers in einer dieser Sprachformen bedingen seine Förderung in dieser Form.
 
-In jedem Semester ist eine einstündige (ab dem II. Jahrgang auch zweistündige) Schularbeit zulässig.
+In jedem Semester ist eine einstündige (ab dem 3. Semester auch zweistündige) Schularbeit zulässig.
 
 - 4. GESCHICHTE UND SOZIALKUNDE
 
@@ -404,9 +460,7 @@ Der Schüler soll Zusammenhänge zwischen der Entwicklung der Technik und allgem
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Europa 1900 bis 1914:
 
@@ -428,7 +482,7 @@ Sozialkunde:
 
 Soziale Gruppierungen (Kleingruppe, organisierte Gruppe, Institution).
 
-- 2. Semester:
+- 4. Semester:
 
 Die Welt seit 1945:
 
@@ -456,7 +510,7 @@ Diskussionen über Probleme, zu denen die Schüler selbständig Informationen sa
 
 Die Fähigkeit zur Analyse von Interessenkonflikten und Manipulationsversuchen wird durch Simulation gefördert, wobei die Schüler zu selbständiger Lösung angeregt werden.
 
-Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit dem Lehrer des Pflichtgegenstandes „Deutsch'' wichtig.
+Zur Herstellung von Querverbindungen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit dem Lehrer des Pflichtgegenstandes „Deutsch” wichtig.
 
 - 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
@@ -469,8 +523,6 @@ Der Schüler soll um die gegenseitige Abhängigkeit von Mensch und Ökosystem wi
 Der Schüler soll wirtschaftliche Abläufe interpretieren können.
 
 Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
 
 - 1. Semester:
 
@@ -512,7 +564,7 @@ Verflechtung von Machtinteressen.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen sowie der Österreichbezug. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie'', „Entwicklungsländer'', „Entwickelte Länder'', und „Raumordnung''. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Regionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Wechselwirkung zwischen dem geographischen Raum und dem Menschen sowie der Österreichbezug. Die Mehrzahl der Inhalte kann durch Fallbeispiele in den Unterricht eingebracht werden, insbesondere in den Themenbereichen „Landschafts- und Humanökologie”, „Entwicklungsländer”, „Entwickelte Länder”, und „Raumordnung”. Werden bei den einzelnen Fallbeispielen länderkundlich-topographische Inhalte miteinbezogen und so ausgewählt, daß alle Regionen der Erde abgedeckt sind, so kann das von den Schülern früher erworbene topographische Orientierungswissen erweitert und vertieft werden.
 
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
 
@@ -528,9 +580,7 @@ Der Schüler soll die für das Verständnis des politischen Lebens und zur Wahrn
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Betriebswirtschaft:
 
@@ -548,7 +598,7 @@ Posteingang und Postversand; Ablagetätigkeiten. Geschäftsfälle.
 
 Schriftverkehr mit Behörden.
 
-- 2. Semester:
+- 6. Semester:
 
 Schriftverkehr:
 
@@ -574,27 +624,13 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
 
-In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde'' zurückgegriffen werden können.
+In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde” zurückgegriffen werden können.
 
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind.
 
 Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
 
-B. FREIGEGENSTÄNDE
-
-AKTUELLE FACHGEBIETE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll Kenntnisse und Fertigkeiten auf bestimmten, durch den Fortschritt der Technik für die Berufsausübung aktuell gewordenen Fachgebieten aufweisen.
-
-Lehrstoff und didaktische Grundsätze:
-
-I. bis IV. Jahrgang (bis zu zwei Wochenstunden):
-
-Die jeweilige konkrete Lehrstoffumschreibung und die didaktischen Grundsätze sind in allen Fällen vor Einführung dieses Freigegenstandes dem Bundesministerium für Unterricht, Kunst und Sport zur Genehmigung und zur Einstufung des Unterrichtsgegenstandes in die entsprechende Lehrverpflichtungsgruppe vorzulegen.
-
-C. FÖRDERUNTERRICHT
+B. FÖRDERUNTERRICHT
 
 Bildungs- und Lehraufgabe:
 

@@ -4,7 +4,7 @@ Anlage 2.3.2
 
 LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BERUFSTÄTIGE FÜR ELEKTRONIK
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -12,109 +12,149 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lvpfl.-
+Lehr-
 
-Pflichtgegenstände Jahrgang Summe Gruppe
+Wochenstunden ver-
 
-I. II. III. IV.
+A. Pflichtgegenstände Sum- pflich-
+
+Semester me tungs-
+
+gruppe
+
+1. 2. 3. 4. 5. 6. 7. 8.
 
 ---------------------------------------------------------------------
 
-1. Religion ........................ 1 1 1 - 3 (III)
+1. Religion ......... 1 1 1 1 1 1 - - 6 (III)
 
-2. Deutsch ......................... 2 2 2 - 6 (I)
+2. Deutsch .......... 2 2 2 2 2 2 - - 12 (I)
 
-3. Lebende Fremdsprache (Englisch) . 2 2 2 - 6 (I)
+3. Lebende
 
-4. Geschichte und Sozialkunde ...... - 2 - - 2 (III)
+Fremdsprache
 
-5. Geographie und Wirtschaftskunde . 2 - - - 2 (III)
+(Englisch) ....... 2 2 2 2 2 2 - - 12 (I)
 
-6. Wirtschaftliche Bildung,
+4. Geschichte und
+
+Sozialkunde ...... - - 2 2 - - - - 4 (III)
+
+5. Geographie und
+
+Wirtschaftskunde . 2 2 - - - - - - 4 (III)
+
+6. Wirtschaftliche
+
+Bildung,
 
 Rechtskunde und
 
-Politische Bildung .............. - - 2 - 2 III
+Politische Bildung - - - - 2 2 - - 4 III
 
-7. Mathematik und angewandte
+7. Mathematik und
 
-Mathematik ...................... 4 4 - - 8 (I)
+angewandte
 
-8. Physik und angewandte Physik .... 2 - - - 2 (II)
+Mathematik ....... 4 4 4 4 - - - - 16 (I)
 
-9. Elektronische Datenverarbeitung
+8. Physik und
 
-und angewandte elektronische
+angewandte Physik 2 2 - - - - - - 4 (II)
 
-Datenverarbeitung ............... 2 2 - - 4 I
+9. Elektronische
 
-10. Grundlagen der Elektrotechnik ... 2 2 - - 2 (I)
+Datenverarbeitung
+
+und angewandte
+
+Elektronische
+
+Datenverarbeitung 2 2 2 2 - - - - 8 I
+
+10. Grundlagen der
+
+Elektrotechnik ... 2 2 - - - - - - 4 (I)
 
 11. Energietechnik und
 
-Leistungselektronik ............. - - 3 - 3 I
+Leistungs-
 
-12. Elektronik und Digitaltechnik ... 2 2 2 3 9 I
+elektronik ....... - - - - 3 3 - - 6 I
 
-13. Nachrichtentechnik .............. - 2 2 4 8 I
+12. Elektronik und
 
-14. Technische Informatik ........... - - 3 4 7 I
+Digitaltechnik ... 2 2 2 2 2 2 3 3 18 I
 
-15. Meß-, Steuerungs- und
+13. Nachrichtentechnik - - 2 2 2 2 4 4 16 I
 
-Regelungstechnik ................ - 2 2 3 7 I
+14. Technische
 
-16. Fertigungstechnik und
+Informatik ....... - - - - 3 3 4 4 14 I
 
-Konstruktionslehre *1) .......... 3 3 3 5 14 I
+15. Meß-, Steuerungs-
 
-17. Laboratorium .................... - - 3 6 9 I
+und
 
-18. Werkstättenlaboratorium *2) ..... 3 3 - - 6 III
+Regelungstechnik . - - 2 2 2 2 3 3 14 I
 
----------------------------------------------------------------------
+16. Fertigungstechnik
 
-Gesamtstundenzahl ... 25 25 25 25 100
+und
 
----------------------------------------------------------------------
+Konstruktionslehre
 
-Wochenstunden Lvpfl.-
+*2) .............. 3 3 3 3 3 3 5 5 28 I
 
-Freigegenstände *5) Jahrgang Summe Gruppe
+17. Laboratorium ..... - - - - 3 3 6 6 18 I
 
-I. II. III. IV.
+18. Werkstätten-
 
----------------------------------------------------------------------
-
-Aktuelle Fachgebiete *3) ( ) ........ - 2 2 2 6 (I
-
-bis
-
-VI)
+laboratorium *3) . 3 3 3 3 - - - - 12 III
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lvpfl.-
+Gesamtwochen-
 
-Förderunterricht *5) Jahrgang Summe Gruppe
-
-I. II. III. IV.
+stundenzahl ........ 25 25 25 25 25 25 25 25 200
 
 ---------------------------------------------------------------------
 
-Deutsch .............................. *4) *4) *4) - (I)
+Lehr-
 
-Lebende Fremdsprache (Englisch) ...... *4) *4) *4) - (I)
+Wochenstunden ver-
 
-Mathematik und angewandte Mathematik . *4) *4) - - (I)
+B. Förderunterricht Jahrgang pflich-
 
-Fachlich theoretische
+(Anm.: richtig: Semester) tungs-
 
-Pflichtgegenstände ................... *4) *4) *4) *4) (I)
+gruppe
 
-bis
+1. 2. 3. 4. 5. 6. 7. 8.
 
-(III)
+---------------------------------------------------------------------
+
+Deutsch .......... *4) *4) *4) *4) *4) *4) - - (I)
+
+Lebende
+
+Fremdsprache
+
+(Englisch) ....... *4) *4) *4) *4) *4) *4) - - (I)
+
+Mathematik und
+
+angewandte
+
+Mathematik ....... *4) *4) *4) *4) - - - - (I)
+
+Fachlich
+
+theoretische
+
+Pflichtgegenstände *4) *4) *4) *4) *4) *4) *4) *4) (I bis
+
+III)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -164,8 +204,6 @@ Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherhe
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
-
 - 1. Semester:
 
 Algebra:
@@ -188,9 +226,7 @@ Analysis:
 
 Differenzenquotient, Ableitung reeller Funktionen, Differentiationsregeln, Differential, Funktionsdiskussion.
 
-II. Jahrgang (4 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Algebra und Numerik:
 
@@ -200,7 +236,7 @@ Analysis:
 
 Unbestimmtes Integral, bestimmtes Integral. Potenzreihen; Fourier-Analyse und -Synthese; Funktionen mit zwei unabhängigen Variablen.
 
-- 2. Semester:
+- 4. Semester:
 
 Analysis:
 
@@ -227,8 +263,6 @@ Der Schüler soll Vorgänge exakt beobachten und beschreiben sowie aus den Beoba
 Er soll in den für das Fachgebiet wichtigen Teilbereichen der Physik grundlegende Kenntnisse besitzen.
 
 Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
 
 - 1. Semester:
 
@@ -282,8 +316,6 @@ Der Schüler soll die Gesetze der Elektrotechnik gründlich kennen; er soll umfa
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
-
 - 1. Semester:
 
 Elektromagnetismus:
@@ -318,9 +350,7 @@ Der Schüler soll die Bauarten, die Wirkungsweise und das Betriebsverhalten von 
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Drehstromsystem:
 
@@ -334,7 +364,7 @@ Wechselstrommaschinen:
 
 Asynchron- und Synchronmaschinen (Aufbau, Bauarten, Funktion, Betriebsverhalten).
 
-- 2. Semester:
+- 6. Semester:
 
 Gleichstrommaschinen:
 
@@ -350,9 +380,9 @@ Bauelemente, Umrichter, Regel- und Stellgeräte; Funkentstörung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Dies bedingt im allgemeinen die Beschränkung auf häufigste Realisierungen; so ergibt sich zum Beispiel im 2. Semester des III. Jahrganges das Dominieren des Themenbereiches „Leistungselektronik'', wobei zweckmäßigerweise auf Vorkenntnisse aus dem Pflichtgegenstand „Elektronik und Digitaltechnik'' zurückgegriffen wird, sodaß die Bauelemente der Leistungselektronik nur in ihrer praktischen Anwendung vorgestellt zu werden brauchen.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Dies bedingt im allgemeinen die Beschränkung auf häufigste Realisierungen; so ergibt sich zum Beispiel im 2. Semester des III. Jahrganges (Anm.: richtig: 6. Semester) das Dominieren des Themenbereiches „Leistungselektronik”, wobei zweckmäßigerweise auf Vorkenntnisse aus dem Pflichtgegenstand „Elektronik und Digitaltechnik” zurückgegriffen wird, sodaß die Bauelemente der Leistungselektronik nur in ihrer praktischen Anwendung vorgestellt zu werden brauchen.
 
-Im Themenbereich „Transformatoren'' sind die Kleintransformatoren wegen ihrer Bedeutung für die Elektronik besonders wichtig.
+Im Themenbereich „Transformatoren” sind die Kleintransformatoren wegen ihrer Bedeutung für die Elektronik besonders wichtig.
 
 - 12. ELEKTRONIK UND DIGITALTECHNIK
 
@@ -361,8 +391,6 @@ Bildungs- und Lehraufgabe:
 Der Schüler soll die Eigenschaften der Bauelemente der Elektronik und der Digitaltechnik kennen. Er soll elektronische Schaltungen entwerfen und dimensionieren können.
 
 Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
 
 - 1. Semester:
 
@@ -384,9 +412,7 @@ Halbleiterbauelemente:
 
 Aufbau, Funktion, Kenngrößen, Kennlinien und Ersatzschaltungen.
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Sequentielle Logik:
 
@@ -402,7 +428,7 @@ Kennlinien, Betriebsparameter, praktische Ausführung von
 
 Logikschaltungen, Störsicherheit.
 
-- 2. Semester:
+- 4. Semester:
 
 Stromversorgung:
 
@@ -420,9 +446,7 @@ Elektronenbewegung im elektrischen und magnetischen Feld;
 
 Vakuumröhren und gasgefüllte Röhren.
 
-III. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Optoelektronische Bauelemente:
 
@@ -432,7 +456,7 @@ Elektronische Bauelemente:
 
 Hochfrequenzverhalten passiver und aktiver Bauelemente, Vierpolparameter, Ersatzschaltungen, Filter.
 
-- 2. Semester:
+- 6. Semester:
 
 Verstärker:
 
@@ -442,15 +466,13 @@ Schwingungserzeugung:
 
 Rückkopplung, Impulsformung, Generatorschaltungen.
 
-IV. Jahrgang (3 Wochenstunden):
-
-- 1. Semester:
+- 7. Semester:
 
 Frequenzumsetzung:
 
 Spektren, nichtlineare Verzerrungen, Frequenzteilung und -vervielfachung, Modulation und Demodulation, Mischung.
 
-- 2. Semester:
+- 8. Semester:
 
 Programmierbare Schaltungen:
 
@@ -466,7 +488,7 @@ für Schaltvorgänge.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Im Themenbereich „Programmierbare Schaltungen'' bewährt sich der Vergleich mit konventioneller Logik.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Im Themenbereich „Programmierbare Schaltungen” bewährt sich der Vergleich mit konventioneller Logik.
 
 Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen und durch die Aufbereitung von Rechnerprogrammen für die Anwendung in der Konstruktion und im Laboratorium gefördert.
 
@@ -478,9 +500,7 @@ Der Schüler soll Schaltungen der Nachrichten- und Hochfrequenztechnik analysier
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Elektroakustik:
 
@@ -490,7 +510,7 @@ Fernsprech- und Fernschreibtechnik:
 
 Aufgabenstellung, Bauelemente, Baugruppen, Grundzüge der Vermittlungstechnik. Aufbau des österreichischen Fernsprech- und Fernschreibnetzes.
 
-- 2. Semester:
+- 4. Semester:
 
 Passive Zweipole:
 
@@ -502,23 +522,19 @@ Aktive Zweipole:
 
 Ersatzschaltungen, Anpassung.
 
-III. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Vierpole:
 
 Parameterdarstellung, Ersatzschaltungen, Übertragungsgrößen, Laufzeitverhalten, Übertrager, Dämpfungsglieder, Filtertechnik.
 
-- 2. Semester:
+- 6. Semester:
 
 Elektromagnetische Wellen:
 
 Leitungen, Antennen, Abstrahlung und Ausbreitung; Leitungsdiagramm, Anpassung.
 
-IV. Jahrgang (4 Wochenstunden):
-
-- 1. Semester:
+- 7. Semester:
 
 Rundfunk- und Phonotechnik:
 
@@ -528,7 +544,7 @@ Fernsehtechnik:
 
 Übertragungs- und Aufzeichnungsverfahren, Aufnahme- und Wiedergabegeräte.
 
-- 2. Semester:
+- 8. Semester:
 
 Digitale Übertragungs- und Vermittlungstechnik:
 
@@ -558,9 +574,7 @@ Der Schüler soll in mindestens einer weiteren höheren Programmiersprache und i
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Software:
 
@@ -574,7 +588,7 @@ Zentraleinheit, Speicher, Peripheriebausteine. Speicherhierarchien;
 
 Massenspeicher.
 
-- 2. Semester:
+- 6. Semester:
 
 Software:
 
@@ -584,9 +598,7 @@ Mikroelektronik:
 
 Einfache Mikrocomputersteuerungen. Entwicklungssysteme.
 
-IV. Jahrgang (4 Wochenstunden):
-
-- 1. Semester:
+- 7. Semester:
 
 Software:
 
@@ -596,7 +608,7 @@ Mikroelektronik:
 
 Einsatz von Mikroprozessorsystemen. Befehlssätze und Strukturen. Bauformen intelligenter Peripheriebausteine; Direct Memory Access. Sonderbauformen von Prozessoren. Mikroprozessoranwendungen in parallelen Prozessen.
 
-- 2. Semester:
+- 8. Semester:
 
 Software:
 
@@ -610,9 +622,9 @@ Zeitabläufe; Interrupt. Emulation. Technische Anwendungen.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf typische Aufgaben des Fachgebietes im Sinne der Pflichtgegenstände „Fertigungstechnik und Konstruktionslehre'' und „Laboratorium'', weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. In den Themenbereichen „Datenstrukturen'' sowie „Algorithmen und Programme'' kommt den Baumstrukturen sowie den Such-, Sortier- und Mischverfahren besondere Bedeutung zu. Im Themenkreis „Programmiersprachen'' sind auch die Echtzeitsprachen von Bedeutung.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf typische Aufgaben des Fachgebietes im Sinne der Pflichtgegenstände „Fertigungstechnik und Konstruktionslehre” und „Laboratorium”, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. In den Themenbereichen „Datenstrukturen” sowie „Algorithmen und Programme” kommt den Baumstrukturen sowie den Such-, Sortier- und Mischverfahren besondere Bedeutung zu. Im Themenkreis „Programmiersprachen” sind auch die Echtzeitsprachen von Bedeutung.
 
-Der Unterricht baut auf grundlegende Kenntnisse und Fertigkeiten aus den Pflichtgegenständen „Elektronische Datenverarbeitung und angewandte elektronische Datenverarbeitung'' und „Elektronik und Digitaltechnik'' auf.
+Der Unterricht baut auf grundlegende Kenntnisse und Fertigkeiten aus den Pflichtgegenständen „Elektronische Datenverarbeitung und angewandte elektronische Datenverarbeitung” und „Elektronik und Digitaltechnik” auf.
 
 Der praktischen Bildungs- und Lehraufgabe entsprechend, empfiehlt sich die Gruppenarbeit, insbesondere bei der Entwicklung von Softwaremodulen.
 
@@ -628,9 +640,7 @@ Der Schüler soll Steuerungs- und Regelungsaufgaben mit elektronischen Mitteln l
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Grundbegriffe:
 
@@ -650,7 +660,7 @@ Aufbau, Eigenverbrauch, Anwendung, Meßbereichserweiterung,
 
 Meßzubehör.
 
-- 2. Semester:
+- 4. Semester:
 
 Oszilloskop:
 
@@ -662,9 +672,7 @@ Strom-, Spannungs-, Wirk- und Blindleistungsmessung; Bestimmen von
 
 Wechselstromwiderständen.
 
-III. Jahrgang (2 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Meßverstärker:
 
@@ -680,7 +688,7 @@ Digitale Meßgeräte:
 
 Strom-, Spannungs-, Widerstands-, Frequenz- und Zeitmessung.
 
-- 2. Semester:
+- 6. Semester:
 
 Elektrische Messung nichtelektrischer Größen:
 
@@ -692,9 +700,7 @@ Regelkreis, Regelkreisglieder, stetige und unstetige Regler.
 
 Stabilität und Optimierung.
 
-IV. Jahrgang (3 Wochenstunden):
-
-- 1. Semester:
+- 7. Semester:
 
 Oszilloskop:
 
@@ -706,7 +712,7 @@ Nieder- und Hochfrequenzmeßtechnik:
 
 Messung von Kenngrößen passiver und aktiver Zwei- und Vierpole, Wobbelmeßtechnik, akustische Messungen. Spektralanalyse. Antennen- und Empfängermeßtechnik; UHF- und Mikrowellenmeßtechnik. Funkortung.
 
-- 2. Semester:
+- 8. Semester:
 
 Prozessorgesteuerte Meßwerterfassung und -verarbeitung:
 
@@ -714,7 +720,7 @@ Steuerbare Meßgeräte; standardisierte Bussysteme (Aufbau, Funktion, Anwendung)
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen empfiehlt sich im Themenbereich „Prozessorgesteuerte Meßwerterfassung und -verarbeitung'' die Absprache mit dem Lehrer des Pflichtgegenstandes „Elektronik und Digitaltechnik''.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Routineaufgaben des Fachgebietes. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen empfiehlt sich im Themenbereich „Prozessorgesteuerte Meßwerterfassung und -verarbeitung” die Absprache mit dem Lehrer des Pflichtgegenstandes „Elektronik und Digitaltechnik”.
 
 Der Praxisbezug wird durch Einsatz elektronischer Rechenhilfen und durch die Aufbereitung von Rechnerprogrammen für die Anwendung in der Konstruktion und im Laboratorium gefördert.
 
@@ -730,8 +736,6 @@ Der Schüler soll selbständig Bauteile, Baugruppen und Geräte der Elektronik d
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
-
 - 1. Semester:
 
 Elektronische Bauteile:
@@ -744,23 +748,19 @@ Leiterplatten:
 
 Herstellung; Erstellen der Fertigungsunterlagen (Schaltplan, Druckvorlage, Bohrplan, Bestückungsplan, Werkzeichnungen, Zusammenstellungszeichnung, Stückliste) nach vorgegebenen Schaltungen unter Berücksichtigung feinwerktechnischer Bauelemente.
 
-II. Jahrgang (3 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Elektronische Baugruppen:
 
 Dimensionieren einfacher Baugruppen unter Berücksichtigung vorgegebener Leistungsmerkmale. Erstellen der Fertigungsunterlagen.
 
-- 2. Semester:
+- 4. Semester:
 
 Elektronische Baugruppen:
 
 Dimensionieren komplexer Baugruppen unter Berücksichtigung vorgegebener Leistungsmerkmale. Erstellen der Fertigungsunterlagen.
 
-III. Jahrgang (3 Wochenstunden):
-
-- 1. Semester:
+- 5. Semester:
 
 Elektronische Geräte:
 
@@ -770,7 +770,7 @@ Halbleiter:
 
 Herstellung von Einzelhalbleitern.
 
-- 2. Semester:
+- 6. Semester:
 
 Elektronische Geräte:
 
@@ -780,15 +780,13 @@ Halbleiter:
 
 Herstellung von integrierten Schaltungen.
 
-IV. Jahrgang (5 Wochenstunden):
-
-- 1. Semester:
+- 7. Semester:
 
 Analoge und digitale Systeme:
 
 Entwicklung von einfachen Systemen unter Berücksichtigung vorgegebener Leistungsmerkmale. Erstellen von Fertigungsunterlagen und der erforderlichen Software.
 
-- 2. Semester:
+- 8. Semester:
 
 Analoge und digitale Systeme:
 
@@ -796,7 +794,7 @@ Entwicklung von komplexen Systemen unter Berücksichtigung vorgegebener Leistung
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der facheinschlägigen Praxis, der Beitrag zur systematischen Einführung in Entwurfs- und Berechnungsprobleme sowie die Schulung des konstruktiven Denkens in bezug auf funktionstreues, wirtschaftliches, fertigungs- und normgerechtes Gestalten. Zur Praxisnähe gehört auch die Verwendung praxisüblicher Unterlagen sowie der elektronischen Datenverarbeitung für Entwicklung, Berechnung und Konstruktion. Für den Entwurf von Leiterplatten ist es zweckmäßig, rechnergestützte Methoden einzusetzen. Um den Aufbau der entworfenen Schaltungen zu ermöglichen, empfiehlt sich die Absprache mit den Lehrern des Pflichtgegenstandes „Werkstättenlaboratorium''.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der facheinschlägigen Praxis, der Beitrag zur systematischen Einführung in Entwurfs- und Berechnungsprobleme sowie die Schulung des konstruktiven Denkens in bezug auf funktionstreues, wirtschaftliches, fertigungs- und normgerechtes Gestalten. Zur Praxisnähe gehört auch die Verwendung praxisüblicher Unterlagen sowie der elektronischen Datenverarbeitung für Entwicklung, Berechnung und Konstruktion. Für den Entwurf von Leiterplatten ist es zweckmäßig, rechnergestützte Methoden einzusetzen. Um den Aufbau der entworfenen Schaltungen zu ermöglichen, empfiehlt sich die Absprache mit den Lehrern des Pflichtgegenstandes „Werkstättenlaboratorium”.
 
 Für komplexe Konstruktionsaufgaben erscheint Gruppenarbeit zweckmäßig.
 
@@ -810,11 +808,7 @@ Der Schüler soll Schaltungs-, Prüf-, Meß-, Steuerungs- und Regelungsaufgaben 
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
-
-IV. Jahrgang (6 Wochenstunden):
-
-Übungen aus den Themenbereichen der Pflichtgegenstände „Grundlagen der Elektrotechnik'', „Energietechnik und Leistungselektronik'', „Elektronik und Digitaltechnik'', „Nachrichtentechnik'', „Meß-, Steuerungs- und Regelungstechnik'' und „Technische Informatik'' wie im jeweiligen Lehrstoff dieser Pflichtgegenstände.
+Übungen aus den Themenbereichen der Pflichtgegenstände „Grundlagen der Elektrotechnik”, „Energietechnik und Leistungselektronik”, „Elektronik und Digitaltechnik”, „Nachrichtentechnik”, „Meß-, Steuerungs- und Regelungstechnik” und „Technische Informatik” wie im jeweiligen Lehrstoff dieser Pflichtgegenstände.
 
 Didaktische Grundsätze:
 
@@ -835,8 +829,6 @@ Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß-, Prüf-, 
 Der Schüler soll die Arbeiten der Produktionsorganisation vom Fertigungsauftrag bis zur Fertigungskontrolle kennen.
 
 Lehrstoff:
-
-I. Jahrgang (3 Wochenstunden):
 
 - 1. Semester:
 
@@ -870,9 +862,7 @@ Aufbau und Überprüfen von Baugruppen der Vermittlungstechnik und
 
 der Kommunikationssysteme.
 
-II. Jahrgang (3 Wochenstunden):
-
-- 1. Semester:
+- 3. Semester:
 
 Stoffgebiet Steuerungs- und Regelungstechnik:
 
@@ -892,7 +882,7 @@ Arbeitsaufträge, Arbeitsplanung, Vor- und Nachkalkulation von
 
 Arbeitsaufträgen, Arbeitssteuerung. Bestellwesen.
 
-- 2. Semester:
+- 4. Semester:
 
 Stoffgebiet Steuerungs- und Regelungstechnik:
 
@@ -912,40 +902,20 @@ Auswertung. Lagerhaltung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der betrieblichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Werkstätte'' beziehungsweise in der Berufsausbildung erworbenen Kenntnissen und Fertigkeiten auf.
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der betrieblichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Werkstätte” beziehungsweise in der Berufsausbildung erworbenen Kenntnissen und Fertigkeiten auf.
 
 Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
 
-B. FREIGEGENSTÄNDE
-
-AKTUELLE FACHGEBIETE
-
-Siehe Anlage 2.
-
-C. FÖRDERUNTERRICHT
+B. FÖRDERUNTERRICHT
 
 Siehe Anlage 2.
 
 --------------------------------------------------------------------
 
-*1) Mit Konstruktionsübungen.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 2 abgewichen werden.
 
-*2) Der Besuch des Pflichtgegenstandes "Werkstättenlaboratorium" entfällt im I. Jahrgang für Schüler, die die erfolgreiche Ausbildung in folgenden Lehrberufen aufweisen:
+*2) Mit Konstruktionsübungen.
 
-Büromaschinenmechaniker ab dem Ausbildungsjahr 1986 Elektromechaniker für Schwachstrom
+*3) Der Besuch des Pflichtgegenstandes „Werkstättenlaboratorium” entfällt im 1. und 2. Semester für Schüler, die die erfolgreiche Ausbildung in einem facheinschlägigen Lehrberuf aufweisen.
 
-Elektromechaniker und -maschinenbauer
-
-Fernmeldebaumonteur
-
-Meß- und Regelmechaniker
-
-Nachrichtenelektroniker
-
-Radio- und Fernsehmechaniker.
-
-*3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
-
-*4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
-
-*5) Siehe Anlage 2, Abschnitt Ia.
+*4) Bei Bedarf ein Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).

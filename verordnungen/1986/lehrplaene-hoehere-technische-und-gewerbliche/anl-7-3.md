@@ -4,7 +4,7 @@ Anlage 7.3.2
 
 LEHRPLAN DER HÖHEREN LEHRANSTALT - AUFBAULEHRGANG ELEKTRONIK
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -50,7 +50,7 @@ Leistungselektronik ............. - 3 3 I
 
 10. Nachrichtentechnik .............. 3 4 7 I
 
-11. Technische Informatik *1) ....... 2 3 5 I
+11. Technische Informatik *2) ....... 2 3 5 I
 
 12. Meß-, Steuerungs- und
 
@@ -58,7 +58,7 @@ Regelungstechnik ................ 3 2 5 I
 
 13. Fertigungstechnik und
 
-Konstruktionslehre *2) .......... 6 6 12 I
+Konstruktionslehre *3) .......... 6 6 12 I
 
 14. Laboratorium .................... 4 8 12 I
 
@@ -74,23 +74,7 @@ unterrichtsfreien Zeit
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lehrverpflich-
-
-Freigegenstände *5) Jahrgang Summe tungsgruppe
-
-I. II.
-
----------------------------------------------------------------------
-
-Aktuelle Fachgebiete *3) ( ) ........ 2 2 4 (I
-
-bis
-
-VI)
-
----------------------------------------------------------------------
-
-Unverbindliche Übungen *5)
+Unverbindliche Übungen
 
 ---------------------------------------------------------------------
 
@@ -98,7 +82,7 @@ Leibesübungen ............... (bis zu) 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
-Förderunterricht *5)
+Förderunterricht
 
 ---------------------------------------------------------------------
 
@@ -160,7 +144,7 @@ Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherhe
 
 Lehrstoff:
 
-I. Jahrgang (8 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -216,7 +200,7 @@ Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -260,7 +244,7 @@ Der Schüler soll die Bauarten, die Wirkungsweise und das Betriebsverhalten von 
 
 Lehrstoff:
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -304,7 +288,7 @@ Der Schüler soll die Eigenschaften der Bauelemente der Elektronik und der Digit
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -348,7 +332,7 @@ Bauelemente:
 
 Hochfrequenzverhalten passiver und aktiver Bauelemente, Vierpolparameter, Ersatzschaltungen, Filter.
 
-II. Jahrgang (4 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -396,7 +380,7 @@ Der Schüler soll Schaltungen der Nachrichten- und Hochfrequenztechnik analysier
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -430,7 +414,7 @@ Vierpole:
 
 Parameterdarstellung, Ersatzschaltungen, Übertragungsgrößen, Laufzeitverhalten, Dämpfungsglieder, Übertrager, Filtertechnik.
 
-II. Jahrgang (4 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -474,7 +458,7 @@ Der Schüler soll in mindestens einer weiteren höheren Programmiersprache und i
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -500,7 +484,7 @@ Software:
 
 Organisationsstrukturen im Softwareentwurf. Datenstrukturen.
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -540,7 +524,7 @@ Der Schüler soll gebräuchliche elektrische und elektronische Meßgeräte handh
 
 Der Schüler soll Steuerungs- und Regelungsaufgaben mit elektronischen Mitteln lösen können. Er soll die einschlägigen Vorschriften und Normen kennen und beachten.
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -576,7 +560,7 @@ Regelkreis, Regelkreisglieder, stetige und unstetige Regler,
 
 Stabilität und Optimierung.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -604,7 +588,7 @@ Der Schüler soll selbständig Bauteile, Baugruppen und Geräte der Elektronik d
 
 Lehrstoff:
 
-I. Jahrgang (6 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -626,7 +610,7 @@ Halbleiter:
 
 Herstellung von Einzelhalbleitern.
 
-II. Jahrgang (6 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -666,9 +650,9 @@ Der Schüler soll die in der Praxis des Fachgebietes anfallenden Schaltungs-, Me
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
+I. Jahrgang:
 
-II. Jahrgang (8 Wochenstunden):
+II. Jahrgang:
 
 Übungen aus den Themenbereichen der Pflichtgegenstände „Energietechnik und Leistungselektronik'', „Elektronik und Digitaltechnik'', „Nachrichtentechnik'', „Technische Informatik'' und „Meß-, Steuerungs- und Regelungstechnik'' wie im jeweiligen Lehrstoff dieser Pflichtgegenstände.
 
@@ -690,7 +674,7 @@ Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß-, Prüf-, 
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -734,30 +718,22 @@ Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung e
 
 Siehe Anlage 7.
 
-B. FREIGEGENSTÄNDE
-
-AKTUELLE FACHGEBIETE
-
-Siehe Anlage 7.
-
-C. UNVERBINDLICHE ÜBUNGEN
+B. UNVERBINDLICHE ÜBUNGEN
 
 LEIBESÜBUNGEN
 
 Siehe Anlage 7.
 
-D. FÖRDERUNTERRICHT
+C. FÖRDERUNTERRICHT
 
 Siehe Anlage 7.
 
 ---------------------------------------------------------------------
 
-*1) Mit Übungen.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 7 abgewichen werden.
 
-*2) Mit Konstruktionsübungen.
+*2) Mit Übungen.
 
-*3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*3) Mit Konstruktionsübungen.
 
-*4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
-
-*5) Siehe Anlage 7, Abschnitt Ia.
+*4) Bei Bedarf 1 Kurs mit höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis 2 Unterrichtsstunden pro Woche).

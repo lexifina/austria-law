@@ -6,7 +6,7 @@ LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BERUFSTÄTIGE
 
 AUFBAULEHRGANG MASCHINENBAU
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -44,7 +44,7 @@ Semester Summe tungs-
 
 10. Elektrotechnik und Elektronik 2 2 - - - - 4 I
 
-11. Betriebstechnik *1) ......... - - - - 2 2 4 I
+11. Betriebstechnik *2) ......... - - - - 2 2 4 I
 
 12. Konstruktionsübungen und
 
@@ -56,7 +56,7 @@ schulautonomen
 
 Ausbildungsschwerpunktes
 
-(Tab. A.1 bzw. Tab. A.2) *2) .... - - 14 14 19 19 66
+(Tab. A.1 bzw. Tab. A.2) *3) .... - - 14 14 19 19 66
 
 ---------------------------------------------------------------------
 
@@ -70,7 +70,7 @@ schulautonomen pflich-
 
 Ausbildungsschwerpunktes: Semester Summe tungs-
 
-Allgemeiner Maschinenbau *2) 3 4 5 6 gruppe
+Allgemeiner Maschinenbau *3) 3 4 5 6 gruppe
 
 ---------------------------------------------------------------------
 
@@ -104,7 +104,7 @@ schulautonomen pflich-
 
 Ausbildungsschwerpunktes: Semester Summe tungs-
 
-Automatisierungstechnik *2) 3 4 5 6 gruppe
+Automatisierungstechnik *3) 3 4 5 6 gruppe
 
 ---------------------------------------------------------------------
 
@@ -112,7 +112,7 @@ Automatisierungstechnik *2) 3 4 5 6 gruppe
 
 2.2 Maschinen und Anlagen ....... - - 3 3 6 I
 
-2.3 Prozeßrechentechnik *3)...... 2 2 2 2 8 I
+2.3 Prozeßrechentechnik *4)...... 2 2 2 2 8 I
 
 2.4 Automatisierungstechnik ..... 3 3 2 2 10 I
 
@@ -128,7 +128,7 @@ Automatisierungstechnik *2) 3 4 5 6 gruppe
 
 Wochenstunden Lehrver-
 
-B. Freigegenstände *2) pflich-
+B. Freigegenstände pflich-
 
 Semester tungs-
 
@@ -140,19 +140,19 @@ Qualitätssicherung ............... - - 2 2 - - I
 
 ---------------------------------------------------------------------
 
-C. Förderunterricht *2)
+C. Förderunterricht
 
 ---------------------------------------------------------------------
 
-Deutsch .......................... *4) *4) *4) *4) - - (I)
+Deutsch .......................... *5) *5) *5) *5) - - (I)
 
-Englisch ......................... *4) *4) *4) *4) - - (I)
+Englisch ......................... *5) *5) *5) *5) - - (I)
 
-Angewandte Mathematik ............ *4) *4) *4) *4) - - I
+Angewandte Mathematik ............ *5) *5) *5) *5) - - I
 
 Fachtheoretische
 
-Pflichtgegenstände ............... *4) *4) *4) *4) *4) *4) *5)
+Pflichtgegenstände ............... *5) *5) *5) *5) *5) *5) *6)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -176,12 +176,14 @@ Siehe Anlage 2.4.1 unter Beachtung, daß den Semestern 1 bis 6 die Semester 3 bi
 
 ---------------------------------------------------------------------
 
-*1) Einschließlich Qualitätsmanagement.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 8 abgewichen werden.
 
-*2) Siehe Anlage 8, Abschnitt Ia.
+*2) Einschließlich Qualitätsmanagement.
 
-*3) Mit Übungen vom 3. bis 6 Semester.
+*3) Siehe Anlage 8, Abschnitt Ia.
 
-*4) Der Förderunterricht kann bei Bedarf je Semester für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*4) Mit Übungen vom 3. bis 6. Semester.
 
-*5) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
+*5) Der Förderunterricht kann bei Bedarf je Semester für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+
+*6) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.

@@ -312,7 +312,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Normative Sprachrichtigkeit:
 
@@ -346,7 +346,7 @@ Medien:
 
 Massenmedien (Arten und Funktionen der Printmedien).
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 Mündliche Kommunikation:
 
@@ -374,7 +374,7 @@ Massenmedien (Arten und Funktionen audiovisueller Medien).
 
 Werbung und Konsumverhalten.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Normative Sprachrichtigkeit:
 
@@ -402,7 +402,7 @@ Medien:
 
 Massenmedien (Gestaltungskriterien und Manipulation). Informationsquellen (Werke, Institutionen; Bibliotheksnutzung).
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Mündliche Kommunikation:
 
@@ -430,7 +430,7 @@ Mediale Präsentationstechniken und Kommunikationsmöglichkeiten.
 
 Gestalten von und mit Medien (Erstellung von Videoclips, Herstellung einer Schülerzeitung; Nachrichtensendung).
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Mündliche Kommunikation:
 
@@ -512,7 +512,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Integration der Vorkenntnisse.
 
@@ -526,7 +526,7 @@ Sprachstrukturen:
 
 Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 Themen aus dem sozialen Umfeld des Schülers.
 
@@ -540,7 +540,7 @@ Sprachstrukturen:
 
 Die für die Kommunikationsthemen erforderlichen Strukturen.
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Themen mit vorwiegendem Bezug auf Österreich.
 
@@ -562,7 +562,7 @@ Die für die Kommunikationsthemen erforderlichen Strukturen.
 
 Fachsprache (Wort- und Phrasenschatz).
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Themen mit vorwiegendem Bezug auf internationale Aspekte in den Bereichen Kultur und Gesellschaft.
 
@@ -578,7 +578,7 @@ Auf die Kommunikationsthemen bezogene Fachsprache:
 
 Strukturen, Wort- und Phrasenschatz.
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Themen mit vorwiegendem Bezug auf soziale und ökologische Gegenwartsprobleme und deren Lösungsversuche.
 
@@ -644,7 +644,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -656,7 +656,7 @@ Sprachstrukturen:
 
 Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -670,7 +670,7 @@ Sprachstrukturen:
 
 Die für die Kommunikationsthemen erforderlichen Strukturen.
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -686,7 +686,7 @@ Die für die Kommunikationsthemen erforderlichen Strukturen.
 
 Fachsprache (Wort- und Phrasenschatz).
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -700,7 +700,7 @@ Auf die Kommunikationsthemen bezogene Fachsprache:
 
 Strukturen, Wort- und Phrasenschatz.
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -776,7 +776,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Stellenwert der Geschichte (Aufgaben, Themen, Methoden).
 
@@ -816,7 +816,7 @@ Kultur und Gesellschaft (Barock, Rokoko).
 
 Entwicklungen in Österreich.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Zeitalter der Aufklärung und der bürgerlichen Revolutionen:
 
@@ -860,7 +860,7 @@ Gesellschaft, Frauenpolitik, Wirtschaft (Inflation, Weltwirtschaftskrise, Wirtsc
 
 Tourismus (Ansätze des Massentourismus, Sozialtourismus). Entwicklungen in Österreich.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Zeitalter des Pluralismus:
 
@@ -934,7 +934,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Entwicklung des Lebens:
 
@@ -958,7 +958,7 @@ Lernbiologie und Ergonomie.
 
 Erste Hilfe.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Genetik:
 
@@ -1016,7 +1016,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Integration von Vorkenntnissen:
 
@@ -1036,7 +1036,7 @@ Geometrie:
 
 Planimetrie.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Gleichungen und Ungleichungen:
 
@@ -1060,7 +1060,7 @@ Komplexe Zahlen:
 
 Darstellungen. Grundrechenoperationen.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Wirtschaftsmathematik:
 
@@ -1078,7 +1078,7 @@ Differentiationsregeln.
 
 Kurvendiskussionen, Extremwertaufgaben.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Integralrechnung:
 
@@ -1132,7 +1132,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Orientierung auf der Erde.
 
@@ -1152,7 +1152,7 @@ natürliche und kulturelle Attraktivitätsfaktoren für den Tourismus;
 
 nationale und internationale Reisewege; touristische Verkehrsträger.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Natur- und Kulturgeographie Europas:
 
@@ -1164,7 +1164,7 @@ Grunddaten (Größe, Einwohner, Zeitzonen, Währung, Reiseinformationen). Natur-
 
 Gesellschaftliche, politische, wirtschaftliche und ökologische Entwicklungen (Ursachen und Wechselwirkungen mit dem Tourismus).
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Österreich:
 
@@ -1212,7 +1212,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Tourismus:
 
@@ -1220,7 +1220,7 @@ Begriff; System, Entwicklung, Motive; Arten und Formen, Statistik. Voraussetzung
 
 Betriebe und Einrichtungen der Tourismus- und Freizeitwirtschaft (Aufgaben und Ziele; Kooperation).
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Marketing touristischer Betriebe und Organisationen:
 
@@ -1246,7 +1246,7 @@ Zusammenarbeit der touristischen Marketingträger. Berufsbilder im Marketing. Me
 
 Territorialorganisationen des Tourismus (Aufgaben, Management).
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Marketing für touristische Teilmärkte:
 
@@ -1294,7 +1294,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Reisebüro:
 
@@ -1322,11 +1322,11 @@ Formen, Einrichtungen. Personenschiffahrt im Binnen- und Seeverkehr
 
 Fahrpläne und Tarife.
 
-EDV-unterstützte Übungen (0,5 Wochenstunden):
+EDV-unterstützte Übungen:
 
 Zu den Bereichen des IV. Jahrganges.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Reisebüro:
 
@@ -1350,7 +1350,7 @@ Aktuelle Probleme der Verkehrspolitik. Bedeutung der Verkehrswirtschaft für den
 
 Marketing von Verkehrsunternehmungen.
 
-EDV-unterstützte Übungen (0,5 Wochenstunden):
+EDV-unterstützte Übungen:
 
 Zu den Bereichen des V. Jahrganges.
 
@@ -1398,7 +1398,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Gastgewerbliche Betriebe:
 
@@ -1408,7 +1408,7 @@ Personalbereich:
 
 Rechte und Pflichten des Mitarbeiters; Schriftverkehr (Bewerbung, Lebenslauf, Arbeitsvertrag, Kündigung; Arbeitszeugnis).
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Kaufvertrag:
 
@@ -1430,7 +1430,7 @@ Verpflegungsabteilung:
 
 Arbeitsaufgaben und -abläufe; Kontroll- und Abrechnungssysteme. Küchenorganisation. Lagerorganisation und Lagerbuchführung; Verwahrungsvertrag.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Grundlagen der Wirtschaft:
 
@@ -1472,7 +1472,7 @@ Berechtigungen; Antritt, Ausübung, Übergang, Endigung;
 
 Gewerbebehörden und Gewerbeverfahren.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Geld und Währung:
 
@@ -1510,7 +1510,7 @@ wirtschaftspolitische Maßnahmen.
 
 Staatswirtschaft, Staatshaushalt. Öffentliche Aufgaben und Ausgaben; öffentliche Verschuldung; Sozialpolitik; Steuerpolitik, Finanzausgleich.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Finanzierung und Investition:
 
@@ -1584,7 +1584,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Wirtschaftliches Rechnen:
 
@@ -1622,7 +1622,7 @@ Buchführungsvorschriften; Bücher der doppelten Buchführung
 
 (Journal, Hauptbuch, Hilfs- und Nebenbücher).
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 Verbuchung von Geschäftsfällen:
 
@@ -1652,13 +1652,13 @@ Organisation:
 
 Hilfsaufzeichnungen und Nebenbücher in gastgewerblichen Betrieben.
 
-Computerunterstütztes Rechnungswesen (0,5 Wochenstunden):
+Computerunterstütztes Rechnungswesen:
 
 Lösung einfacher Probleme der Büroorganisation und des Rechnungswesens unter Einsatz von Standard- bzw. Branchenprogrammen (etwa Tabellenkalkulation).
 
 EDV-Einsatz in der Personalverrechnung (Dienstnehmer-Stammdatenverwaltung, Lohnartenverwaltung; Auswertungen).
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Jahresabschluß:
 
@@ -1688,11 +1688,11 @@ Organisation des Rechnungswesens im Klein- und Mittelbetrieb
 
 Zusammenarbeit mit dem Steuerberater.
 
-Computerunterstütztes Rechnungswesen (1 Wochenstunde):
+Computerunterstütztes Rechnungswesen:
 
 EDV-Einsatz in der Finanzbuchführung (Eröffnung, Buchen von Geschäftsfällen, Verwaltung von Debitoren und Kreditoren, Fakturierung, Lagerverwaltung, Anlagenbuchführung, Monats- und Jahresabschluß anhand einer Belegsammlung; Auswertungen).
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Rechnungswesen des Reisebüros:
 
@@ -1704,11 +1704,11 @@ Controlling:
 
 Wesen, Aufgaben; Controlling-Regelkreis. Organisation des Controlling.
 
-Computerunterstütztes Rechnungswesen (0,5 Wochenstunden):
+Computerunterstütztes Rechnungswesen:
 
 EDV-Einsatz in der Kostenrechnung und im Controlling, insbesondere in gastgewerblichen Betrieben. Betriebsergebnisse (Berechnung; tabellarische und grafische Präsentation).
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Einnahmen- und Ausgabenrechnung:
 
@@ -1734,7 +1734,7 @@ Berücksichtigung schwierigerer Bewertungsprobleme und steuerlicher
 
 Investitionsbegünstigungen.
 
-Computerunterstütztes Rechnungswesen (0,5 Wochenstunden):
+Computerunterstütztes Rechnungswesen:
 
 EDV-Einsatz im Controlling (Grundsätze der Finanzplanung und Budgetierung; Betriebsstatistik, Bilanzanalyse und Bilanzkritik; Erstellung von Budgets, Soll-Ist-Vergleichen und Analysen).
 
@@ -1780,7 +1780,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (1 Wochenstunde):
+I. Jahrgang:
 
 Informationsverarbeitungssysteme:
 
@@ -1834,7 +1834,7 @@ Insbesondere soll er
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Zehnfinger-Tastschreiben aller Zeichen der Schreibmaschinen- und Computertastatur. Schreibfertigkeit von etwa 130 Bruttoanschlägen in der Minute.
 
@@ -1848,7 +1848,7 @@ Büroorganisation:
 
 Ablage, Kopieren, Postbearbeitung.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Erweiterte Funktionen mindestens eines Textverarbeitungsprogrammes.
 
@@ -1866,7 +1866,7 @@ Büroorganisation:
 
 Grundlagen und Einrichtungen der Telekommunikation.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Schwierige Schriftstücke und Fallbeispiele aus der beruflichen Praxis unter Einsatz der bisher erlernten Arbeitstechniken.
 
@@ -1936,7 +1936,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Staat:
 
@@ -1960,7 +1960,7 @@ Arten des Rechts, Auslegung, Zugang zum Recht.
 
 Gerichtsbarkeit (Instanzen, Gerichtsverfahren). Kontrolle der Staatsgewalt (Höchstgerichte, Volksanwaltschaft, Rechnungshof).
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Privatrecht:
 
@@ -2012,7 +2012,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Ernährung und Gesundheit:
 
@@ -2084,7 +2084,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Küchenorganisation:
 
@@ -2104,7 +2104,7 @@ Zubereitung:
 
 Schneiden, Tournieren, Dressieren. Garverfahren. Einfache Gerichte (einfache kalte und warme Vorspeisen, Suppen, Kaltschalen, Suppeneinlagen, kalte und warme Grundsaucen, Gemüsezubereitungen, Beilagen, Eiergerichte, Grundteige und -massen, Obstverarbeitung, einfache kalte und warme Süßspeisen).
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 Küchenorganisation:
 
@@ -2126,7 +2126,7 @@ Frühstücksbüffet; Schlachtfleisch (Aufarbeitung und Zubereitung), Innereien, 
 
 Käseverarbeitung; Speiseeisgerichte, kalte und warme Süßspeisen.
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Küchenorganisation:
 
@@ -2138,7 +2138,7 @@ Zubereitung:
 
 Krusten-, Schalen- und Weichtiere; mehrgängige Speisenfolgen, Cocktailparties, kalte und warme Buffets. Spezialitätenwochen. Gemeinschaftsverpflegung, Catering, Convenience, Gerichte aus der Naturküche, spezielle Kostformen.
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Küchenorganisation:
 
@@ -2184,7 +2184,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (1 Wochenstunde):
+I. Jahrgang:
 
 Alkoholfreie Getränke:
 
@@ -2202,7 +2202,7 @@ Ausschankmethoden:
 
 Ausschankmaße und gesetzliche Bestimmungen. Post- und Premixanlagen, elektronisch gesteuerte Ausschankanlagen.
 
-II. Jahrgang (1 Wochenstunde):
+II. Jahrgang:
 
 Alkoholische Getränke:
 
@@ -2230,7 +2230,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Berufsbild des Kellners. Berufshygiene und Unfallverhütung. Umgangsformen und Tischsitten.
 
@@ -2246,7 +2246,7 @@ Servierabläufe von der Begrüßung bis zur Verabschiedung des Gastes;
 
 einfaches Frühstücksservice, einfaches Getränkeservice).
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Gästeberatung:
 
@@ -2260,7 +2260,7 @@ Service:
 
 Mahlzeiten des Tages; rationelle Arbeitsabläufe. Fertigkeiten (Servieren von verschiedenen Frühstücksarten; Etagenservice; Kaffeehausservice; gehobenes Getränkeservice; Servieren von erweiterten Speisenfolgen mit korrespondierenden Getränken einschließlich Verkaufsgespräch).
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Gästeberatung:
 
@@ -2276,7 +2276,7 @@ Fertigkeiten:
 
 Servieren von mehrgängigen Speisenfolgen der heimischen und internationalen Küche, von nationalen und internationalen Spezialitäten (Spezialsuppen, Feingemüse, Pasteten, Schalen-, Krusten- und Weichtieren, Fischspezialitäten). Zubereitung und Fertigstellung von Speisen vor dem Gast (Marinieren, Filetieren, Tranchieren, Flambieren). Zubereitung und Service von Mixgetränken.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Gastronomische Veranstaltungen:
 
@@ -2308,13 +2308,13 @@ Der Schüler soll
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing'', „Verkehr und Reisebüro'', „Betriebswirtschaft, Volkswirtschaft und gastgewerbliche Betriebslehre'', „Rechnungswesen und Controlling'', „Wirtschaftsinformatik'', „Textverarbeitung'', „Ernährung'', „Küchenführung und -organisation'', „Getränke'' und „Restaurant'' in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
 
@@ -2370,7 +2370,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -2382,7 +2382,7 @@ Sprachstrukturen:
 
 Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -2396,7 +2396,7 @@ Sprachstrukturen:
 
 Die für die Kommunikationsthemen erforderlichen Strukturen.
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Kommunikationsthemen:
 
@@ -2476,7 +2476,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Fremdsprache und Pflichtpraktikum:
 
@@ -2490,7 +2490,7 @@ Service, Food Beverage, Rezeption;
 
 Freizeitanimation, Führungen.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Kommunikationstechnologien und -medien:
 
@@ -2504,7 +2504,7 @@ Public Relations:
 
 Materialien und Strategien (Beispiele aus der beruflichen Praxis).
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Wirtschaftssprache:
 
@@ -2582,7 +2582,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Gastronomie und Umwelt:
 
@@ -2602,11 +2602,11 @@ Geschäftsanbahnung, Guest-History;
 
 Check-in-Check-out-Kontrollsysteme.
 
-EDV-unterstützte Projekte (1 Wochenstunde):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des III. Jahrgangs.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Angewandtes Finanzmanagement:
 
@@ -2620,11 +2620,11 @@ Betriebsgründung:
 
 Gründung gastronomischer Betriebe (Pachtbetrieb, Franchising).
 
-EDV-unterstützte Projekte (0,5 Wochenstunden):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des IV. Jahrgangs.
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Unternehmensführung:
 
@@ -2638,7 +2638,7 @@ Strategisches Personalmanagement:
 
 Planung, Auswahl, Schulung und Motivation.
 
-EDV-unterstützte Projekte (1 Wochenstunde):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des V. Jahrgangs.
 
@@ -2682,7 +2682,7 @@ unter Berücksichtigung wirtschaftlicher und sozialer Erwägungen sowie der Erfo
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Touristik und Umwelt.
 
@@ -2702,11 +2702,11 @@ Informationsmittel:
 
 Österreichische Kursbücher.
 
-EDV-unterstützte Projekte (1 Wochenstunde):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des III. Jahrganges.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Reisebüro:
 
@@ -2738,11 +2738,11 @@ Arten, Anforderungen, Ausbildung. Technisch-organisatorische
 
 Aufgaben, Führungsaufgaben.
 
-EDV-unterstützte Projekte (0,5 Wochenstunden):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des IV. Jahrganges.
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Tagungen, Seminare, Kongresse:
 
@@ -2762,7 +2762,7 @@ Rechtliche, organisatorische und finanzielle Grundlagen der
 
 örtlichen Tourismuspolitik. Integrationsaufgaben im Ort.
 
-EDV-unterstützte Projekte (1 Wochenstunde):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des V. Jahrganges.
 
@@ -2806,7 +2806,7 @@ Der Schüler soll
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Grundlagen:
 
@@ -2820,11 +2820,11 @@ Kulturlandschaft; Musik; darstellende und bildende Kunst; Literatur; Film; Kunst
 
 Landschaftliche, historische, heimatkundliche, architektonische und soziale Besonderheiten einzelner Kulturlandschaften.
 
-EDV-unterstützte Projekte (1 Wochenstunde):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des III. Jahrganges.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Angebotselemente:
 
@@ -2846,11 +2846,11 @@ Kulturhistorische Animation:
 
 Festgestaltung, Festkalender; Stadt-, Kloster-, Kirchen-, Schloß- und Burgführungen. Regionale Küche.
 
-EDV-unterstützte Projekte (0,5 Wochenstunden):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des IV. Jahrganges.
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Kulturmanagement:
 
@@ -2864,7 +2864,7 @@ Angebotspolitisches Instrumentarium; Kulturdatenbank. Finanzierung
 
 und Kultursponsoring; Absatz- und Kommunikationspolitik.
 
-EDV-unterstützte Projekte (1 Wochenstunde):
+EDV-unterstützte Projekte:
 
 Wahlweise zu den Bereichen des V. Jahrganges.
 
@@ -3022,7 +3022,7 @@ SPIELMUSIK
 
 Bildungs- und Lehraufgabe, Lehrstoff, didaktische Grundsätze:
 
-I. bis V. Jahrgang (je 1 Wochenstunde):
+I. bis V. Jahrgang:
 
 Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik'' (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
 
@@ -3034,7 +3034,7 @@ CHORGESANG
 
 Bildungs- und Lehraufgabe, Lehrstoff, didaktische Grundsätze:
 
-I. bis V. Jahrgang (je 1 Wochenstunde):
+I. bis V. Jahrgang:
 
 Singen geeigneter Chorsätze aus folgenden Gebieten:
 

@@ -6,7 +6,7 @@ LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BERUFSTÄTIGE -
 
 AUFBAULEHRGANG WIRTSCHAFTSINGENIEURWESEN
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -52,9 +52,9 @@ und Betriebsinformatik ...... 2 2 2 2 - - 8 I
 
 11. Fertigungstechnik und
 
-Maschinenelemente *1) ....... 2 2 2 2 4 4 16 I
+Maschinenelemente *2) ....... 2 2 2 2 4 4 16 I
 
-12. Betriebstechnik *2).......... 2 2 2 2 3 3 14 I
+12. Betriebstechnik *3).......... 2 2 2 2 3 3 14 I
 
 13. Maschinen- und Fördertechnik - - - - 3 3 6 I
 
@@ -78,7 +78,7 @@ Gesamtwochenstundenzahl ......... 25 25 25 25 25 25 150
 
 ---------------------------------------------------------------------
 
-B. Freigegenstände *3)
+B. Freigegenstände
 
 ---------------------------------------------------------------------
 
@@ -86,7 +86,7 @@ Qualitätssicherung .............. - - 1 1 1 1 I
 
 ---------------------------------------------------------------------
 
-C. Förderunterricht *3)
+C. Förderunterricht
 
 ---------------------------------------------------------------------
 
@@ -122,9 +122,9 @@ Siehe Anlage 2.6.1, 3. bis 8. Semester.
 
 ---------------------------------------------------------------------
 
-*1) Einschließlich Werkstofftechnik und Werkstoffprüfung. *2) Einschließlich Marketing.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 8 abgewichen werden.
 
-*3) Siehe Anlage 8, Abschnitt Ia.
+*2) Einschließlich Werkstofftechnik und Werkstoffprüfung. *3) Einschließlich Marketing.
 
 *4) Der Förderunterricht kann bei Bedarf je Semester für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 

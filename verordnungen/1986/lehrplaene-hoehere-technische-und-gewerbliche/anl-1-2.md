@@ -1,164 +1,178 @@
-Anlage 1.2.4
+Anlage 1.2.2
 
-----------------
+------------
 
-LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR CHEMIE
+LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR CHEMISCHE BETRIEBSTECHNIK
 
-Ausbildungszweig Leder- und Naturstofftechnologie
-
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
 Unterrichtsgegenstände)
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Wochenstunden Lvpfl.
+Wochenstunden Lehrver-
 
-Pflichtgegenstände Jahrgang Summe Gruppe
+Pflichtgegenstände pflich-
 
-I. II. III. IV. V.
+Jahrgang Summe tungs-
 
----------------------------------------------------------------------
+I. II. III. IV. V. gruppe
 
-1. Religion ...................... 2 2 2 2 2 10 (III)
+--------------------------------------------------------------------
 
-2. Deutsch ....................... 3 2 2 2 2 11 (I)
+1. Religion ................ 2 2 2 2 2 10 (III)
+
+2. Deutsch ................. 3 2 2 2 2 11 (I)
 
 3. Lebende Fremdsprache
 
-(Englisch) .................... 2 2 2 2 2 10 (I)
+(Englisch oder
 
-4. Geschichte und Sozialkunde .... - - 2 2 - 4 (III)
+Italienisch) ............ 2 2 2 2 2 10 (I)
+
+4. Geschichte und
+
+Sozialkunde ............. - - 2 2 - 4 (III)
 
 5. Geographie und
 
-Wirtschaftskunde .............. 2 2 - - - 4 (III)
+Wirtschaftskunde ........ 2 2 - - - 4 (III)
 
 6. Wirtschaftliche Bildung,
 
 Rechtskunde und
 
-Politische Bildung ............ - - - 2 2 4 III
+Politische Bildung ...... - - - 2 2 4 III
 
-7. Betriebswirtschaft ............ - - - - 2 2 II
+7. Leibesübungen ........... 2 2 2 1 1 8 (IVa)
 
-8. Leibesübungen ................. 2 2 2 1 1 8 (IVa)
+8. Mathematik und angewandte
 
-9. Mathematik und angewandte
+Mathematik .............. 4 3 3 3 - 13 (I)
 
-Mathematik .................... 4 3 3 2 - 12 (I)
-
-10. Elektronische
+9. Elektronische
 
 Datenverarbeitung und
 
 angewandte elektronische
 
-Datenverarbeitung ............. - 2 - - - 2 (I)
+Datenverarbeitung ....... - 2 - - - 2 I
 
-11. Darstellende Geometrie und
+10. Physik und angewandte
 
-Technisches Zeichnen .......... 2 - - - - 2 II
+Physik .................. 4 3 - - - 7 (II)
 
-12. Physik und angewandte
+11. Stöchiometrie ........... 2 - - - - 2 I
 
-Physik ........................ 4 3 - - - 7 (II)
+12. Allgemeine und
 
-13. Mikrobiologie *1) ............. - 3 3 - - 6 I
+anorganische Chemie ..... 5 3 - - - 8 I
 
-14. Stöchiometrie ................. 2 - - - - 2 (I)
+13. Analytische Chemie ...... 2 4 2 - - 8 I
 
-15. Allgemeine und
+14. Analytisches Laboratorium 9 5 6 - - 20 I
 
-anorganische Chemie ........... 5 3 2 2 - 12 I
+15. Organische Chemie ....... - 5 3 2 - 10 I
 
-16. Analytische Chemie ............ 2 2 2 2 - 8 (I)
+16. Organisch-präparatives
 
-17. Analytisches
+Laboratorium ............ - - 5 - - 5 I
 
-Laboratorium *2) .............. 10 10 6 5 10 41 I
+17. Physikalische Chemie *2) - - 2 2 6 10 I
 
-18. Organische Chemie ............. - 4 2 2 2 10 (I)
+18. Anorganische-chemische
 
-19. Organisch-präparatives
+Technologie *3) ......... - - - 2 2 4 I
 
-Laboratorium .................. - - - 5 - 5 I
+19. Anorganisch-technologisches
 
-20. Physikalische Chemie .......... - - 4 2 - 6 (I)
+Laboratorium ............ - - - 3 3 6 I
 
-21. Physikalisch-chemisches
+20. Organisch-chemische
 
-Laboratorium .................. - - - - 2 2 I
+Technologie und
 
-22. Technologie der
+Biotechnologie *3) ...... - - 2 2 2 6 I
 
-Naturstoffe *3) ............... - - 2 1 - 3 I
+21. Organisch-technologisches
 
-23. Technologie des Leders ........ - - 3 2 3 8 I
+Laboratorium ............ - - - 3 3 6 I
 
-24. Gerbereichemie ................ - - - - 2 2 (I)
+22. Materialtechnologie *4) . - - - 4 4 8 I
 
-25. Chemische
+23. Grundlagen des
 
-Verfahrenstechnik ............. - - 3 3 3 9 I
+Maschinenbaues *5) ...... 3 5 - - - 8 I
 
-26. Werkstätte .................... - - - 3 7 10 (Va)
+24. Apparate- und Anlagenbau - - 2 4 4 10 I
 
----------------------------------------------------------------------
+25. Elektrotechnik, Elektronik
 
-Gesamtwochenstundenzahl ..... 40 40 40 40 40 200
+und Regelungstechnik *2) - - - 2 5 7 I
 
-27. Pflichtpraktikum .............. mindestens je vier Wochen vor
+26. Betriebstechnik ......... - - 2 2 2 6 I
 
-Eintritt in den III. bzw.
+27. Werkstättenlaboratorium . - - 3 - - 3 III
 
-V. Jahrgang.
+--------------------------------------------------------------------
 
----------------------------------------------------------------------
+Gesamtwochenstundenzahl ... 40 40 40 40 40 200
 
-Wochenstunden Lvpfl.
+25. Pflichtpraktikum ........ mindestens je vier Wochen vor
 
-Freigegenstände *8) Jahrgang Summe Gruppe
+Eintritt in den III. und V. Jahrgang.
 
-I. II. III. IV. V.
+--------------------------------------------------------------------
 
----------------------------------------------------------------------
+Wochenstunden Lehrver-
 
-Stenotypie ........................ 2 2 - - - 4 (V)
+Freigegenstände pflich-
 
-Zweite lebende Fremdsprache *4)*5) () - - 3 3 3 9 (I)
+Jahrgang tungs-
+
+I. II. III. IV. V. gruppe
+
+--------------------------------------------------------------------
+
+Stenotypie .................. 2 2 - - - (V)
+
+Zweite lebende
+
+Fremdsprache *6) ............ - - 3 3 3 (I)
 
 Angewandte elektronische
 
-Datenverarbeitung ................. - - 2 - - 2 I
+Datenverarbeitung ........... - - 2 - - I
 
-Aktuelle Fachgebiete *6) ( ) ..... - 2 2 2 2 8 (I bis
+Qualitätssicherung .......... - - - 2 2 I
 
-VI)
+Betriebswirtschaft .......... - - - - 2 II
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Unverbindliche Übungen *8)
+Unverbindliche Übungen
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Leibesübungen ............ (bis zu) 2 2 2 3 3 (IVa)
+Leibesübungen ...... (bis zu) 2 2 2 3 3 (IVa)
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Förderunterricht *8)
+Förderunterricht
 
----------------------------------------------------------------------
+--------------------------------------------------------------------
 
-Deutsch ........................... *7) (I)
+Deutsch ..................... *7) *7) *7) *7) *7) (I)
 
-Lebende Fremdsprache (Englisch) ... *7) (I)
+Lebende Fremdsprache
+
+(Englisch) .................. *7) *7) *7) *7) *7) (I)
 
 Mathematik und angewandte
 
-Mathematik ........................ *7) (I)
+Mathematik .................. *7) *7) *7) *7) (I)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -184,17 +198,19 @@ A. PFLICHTGEGENSTÄNDE
 
 Siehe Anlage 1.
 
-- 3. LEBENDE FREMDSPRACHE (ENGLISCH)
+3. LEBENDE FREMDSPRACHE
+
+(Englisch)
 
 Siehe Anlage 1.
 
 - 4. GESCHICHTE UND SOZIALKUNDE
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
-Im übrigen siehe Anlage 1.
+Siehe Anlage 1.
 
 - 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
@@ -204,255 +220,233 @@ Siehe Anlage 1.
 
 Siehe Anlage 1.
 
-7. BETRIEBSWIRTSCHAFT
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die kaufmännischen Aufgaben gewerblicher und industrieller Mittelbetriebe sowie die hiefür geltenden Rechtsvorschriften und Usancen kennen.
-
-Er soll häufig auftretende kaufmännische Aufgaben gewerblicher und industrieller Mittelbetriebe unter Verwendung von Büromaschinen und Organisationsmitteln lösen können.
-
-V. Jahrgang (2 Wochenstunden):
-
-Dienstleistungsbereiche:
-
-Geld- und Kreditwesen, Versicherungswesen, Personen- und Güterbeförderung.
-
-Zahlungsverkehr:
-
-Rechtliche Grundlagen; in- und ausländische Zahlungsmittel; Zahlungsvermittlung durch die Post und durch Geldinstitute. Mahnwesen.
-
-Steuerrecht:
-
-Umsatzsteuer; Einkommensteuer, Gewerbesteuer, Körperschaftsteuer; Lohnsummensteuer, Grundsteuer.
-
-Lohn- und Gehaltsverrechnung:
-
-Rechtliche Grundlagen; Berechnung, Verbuchung. Verkehr mit Behörden und Sozialversicherungsträgern.
-
-Büromaschinen und Organisationsmittel:
-
-Aufgaben, Arten, Pflege.
-
-Geschäftsfälle:
-
-Schriftverkehr (regelmäßige Erfüllung des Kaufvertrages von der Anbahnung bis zur Zahlung; Unregelmäßigkeiten. Werbung). Rechnungswesen unter Berücksichtigung des Steuerrechtes (Buchhaltung, Kostenverrechnung und Kalkulation, Statistik, Planung).
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Betriebspraxis. Dementsprechend wird die Unterrichtsform der Lösung praktischer Aufgaben vorherrschen.
-
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Werkstätte'' auf.
-
-8. LEIBESÜBUNGEN
+7. LEIBESÜBUNGEN
 
 Siehe Anlage 1.
 
-- 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-
-Siehe Anlage 1.2.1.
-
-- 10. ELEKTRONISCHE DATENVERARBEITUNG
-
-Siehe Anlage 1.2.1.
-
-- 11. TECHNISCHES ZEICHNEN UND
-
-DARSTELLENDE GEOMETRIE
-
-Siehe Anlage 1.2.1.
-
-- 12. PHYSIK UND ANGEWANDTE PHYSIK
-
-Siehe Anlage 1.2.1.
-
-13. MIKROBIOLOGIE
+- 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die in der Praxis des Fachgebietes gebräuchlichen Theorien und Methoden der Biologie und der Mikrobiologie kennen und anwenden können.
+Siehe Anlage 1.2.1.
 
 Lehrstoff:
 
-II. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Siehe Anlage 1.2.1.
 
-III. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
-Mikrobiologie:
+Siehe Anlage 1.2.1.
 
-Anreicherungs- und Reinzuchtverfahren. Mikroskopie, Präparationstechniken. Färbemethoden. Keimzahlbestimmung. Sterilisations- und Entkeimungsverfahren.
+III. Jahrgang:
 
-Stoffwechselvorgänge:
+Siehe Anlage 1.2.1.
 
-Substratverwertung. Stoffwechselendprodukte. Abbau von Naturstoffen.
+IV. Jahrgang:
+
+Algebra und Numerik:
+
+Vektoralgebra, Matrizenrechnung. Numerische Lösung von
+
+Differentialgleichungen.
+
+Analysis:
+
+Anwendungen der Differential- und Integralrechnung. Funktionen mit zwei unabhängigen Variablen, gewöhnliche lineare Differentialgleichungen mit konstanten Koeffizienten, partielle Ableitungen.
+
+Statistik:
+
+Testverfahren, Varianzanalyse, Korrelationskoeffizienten.
+
+Wahrscheinlichkeits- und Verteilungsfunktionen.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis des Fachgebietes, weshalb besonders auf dem Stand der Naturwissenschaften angepaßte Lehrinhalte und bei den Übungen auf praxisnahe Aufgabenstellungen (Probleme der Leder- und Pelzherstellung und der naturstoffverarbeitenden Industrie) unter Berücksichtigung des Umweltschutzes zu achten sein wird. Die Anschaulichkeit des Unterrichtes wird durch den Einsatz audiovisueller Unterrichtsmittel erhöht.
+Siehe Anlage 1.2.1.
 
-Das durchschnittliche Ausmaß der mikrobiologischen Übungen beträgt im III. Jahrgang zwei Wochenstunden, wobei sich wegen des Übungsumfanges Blockung empfiehlt.
+- 9. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
 
-14. STÖCHIOMETRIE
+DATENVERARBEITUNG
 
 Siehe Anlage 1.2.1.
 
-- 15. ALLGEMEINE UND ANORGANISCHE CHEMIE
+- 10. PHYSIK UND ANGEWANDTE PHYSIK
+
+Siehe Anlage 1.2.1.
+
+11. STÖCHIOMETRIE
+
+Siehe Anlage 1.2.1.
+
+- 12. ALLGEMEINE UND ANORGANISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
-Siehe Anlage 1.2.1.
+Der Schüler soll die für den Ausbildungszweig bedeutsamen Begriffe, Gesetze, Eigenschaften und Reaktionen anorganischer Stoffe kennen. Er soll Vorkommen, Herstellungsverfahren und Nutzung der Elemente und ihrer Verbindungen sowie ihre Auswirkungen auf die Umwelt kennen.
 
 Lehrstoff:
 
-I. Jahrgang (5 Wochenstunden):
-
-Siehe Anlage 1.2.1.
-
-II. Jahrgang (3 Wochenstunden):
-
-Siehe Anlage 1.2.1.
-
-III. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Allgemeine Chemie:
 
-Molekülbindungstheorien. Halbleiter. Energiebänder-Modell.
+Terminologie (Nomenklatur und Symbolik), stöchiometrische Grundgesetze, Reaktionsgleichungen. Atombau und Periodensystem der Elemente. Chemische und physikalische Bindung. Reaktionstypen.
 
 Anorganische Chemie:
 
-Elemente der 4., 3., 2., 1. und 8. Hauptgruppe des Periodensystems (Vorkommen, Eigenschaften, Herstellung, Nutzung).
+Gesetzmäßigkeiten chemischer Reaktionen am Beispiel technisch wichtiger Elemente.
 
-IV. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
-Siehe Anlage 1.2.1.
+Allgemeine Chemie:
 
-Didaktische Grundsätze:
+Periodizität von Eigenschaften, Kristallographie, elektrochemische
 
-Siehe Anlage 1.2.1.
+Spannungsreihe.
 
-16. ANALYTISCHE CHEMIE
+Anorganische Chemie:
 
-Bildungs- und Lehraufgabe:
+Wirtschaftlich bedeutende Elemente und ihre Verbindungen
 
-Siehe Anlage 1.2.1.
-
-Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
-
-Siehe Anlage 1.2.1.
-
-II. Jahrgang (2 Wochenstunden):
-
-Siehe Anlage 1.2.1.
-
-III. Jahrgang (2 Wochenstunden):
-
-Physikalische Identifizierungsmethoden:
-
-Charakterisierung organischer Verbindungen.
-
-Spektroskopische Verfahren:
-
-Spektralphotometrie, Infrarot-Spektroskopie, abgeschwächte Totalreflexion, abgeschwächte Vielfach-Totalreflexion.
-
-Trennmethoden:
-
-Papier-, dünnschicht- und säulenchromatographische Trennungen.
-
-Spezielle Analyseverfahren:
-
-Enzymatische Bestimmungsverfahren, Polarimetrie, Gasanalytik. Trennung organischer Gemische. Elementaranalyse.
-
-IV. Jahrgang (2 Wochenstunden):
-
-Trennmethoden:
-
-Flüssig-, Gelpermeations-, Bioaffinitäts-, Ionenaustauscher- und Gaschromatographie. Elektrophorese.
-
-Molekül- und Kernspektroskopie:
-
-Massenspektroskopie. Magnetische Resonanzspektroskopie. Aktivierungsanalyse. Tracertechnik. Radiometrie.
+(Vorkommen, Eigenschaften, Herstellung), Nutzung.
 
 Didaktische Grundsätze:
 
 Siehe Anlage 1.2.1.
 
-- 17. ANALYTISCHES LABORATORIUM
+13. ANALYTISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die in der Praxis des Fachgebietes auftretenden physikalisch- und chemisch-analytischen sowie chemisch-technologischen Aufgaben lösen und die Ergebnisse protokollieren können. Er soll die erforderlichen Methoden auswählen können.
-
-Der Schüler soll die im chemischen Laboratorium des Fachgebietes verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen handhaben können.
+Der Schüler soll die Prinzipien und Methoden der analytischen Chemie im Ausbildungszweig kennen, über ihren sinnvollen Einsatz und ihre Grenzen zur Lösung praxisnaher Aufgaben Bescheid wissen sowie die Voraussetzungen zum Gelingen experimenteller Vorgänge beherrschen.
 
 Lehrstoff:
 
-I. Jahrgang (10 Wochenstunden):
+I. Jahrgang:
 
-Siehe Anlage 1.2.1.
+Laboratoriumstechnik:
 
-II. Jahrgang (10 Wochenstunden):
+Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten, Anorganischpräparative Arbeiten.
 
-Siehe Anlage 1.2.1.
+Ionengleichgewichte:
 
-III. Jahrgang (6 Wochenstunden):
+pH-Wert, Löslichkeitsprodukt.
 
-Identifizierungsmethoden:
+Qualitative Analyse:
 
-Physikalische Kenngrößen. Polarimetrie.
+Identifizierungsreaktionen einzelner Kationen und Anionen im Makromaßstab. Trennungsgänge im Halbmikromaßstab.
 
-Chromatographische Trennverfahren:
+II. Jahrgang:
 
-Papier-, Dünnschicht- und Säulenchromatographie.
+Gravimetrie:
+
+Fällungen mit verschiedener morphologischer Ausbildung. Verwendung
+
+organischer Fällungsreagentien.
+
+Volumetrie:
+
+Säure/Base-, Redox-, Fällungs- und komplexometrische Titrationen.
+
+Chromatographie:
+
+Gesetzmäßigkeiten chromatographischer Methoden.
+
+Flüssigchromatographie (Papier-, Dünnschicht- und
+
+säulenchromatographische Trennungen anorganischer und organischer
+
+Stoffgemische).
+
+Optische Analyse:
+
+Refraktometrie. Polarimetrie. Molekülspektroskopie (UV-VIS-Spektralphotometrie, Fluorimetrie, Nephelometrie, Infrarot-Spektroskopie, RAMAN-Spektroskopie, Mikrowellenspektroskopie). Atomspektroskopie (optische Emissionspektroskopie, Atomabsorptionsspektroskopie, Röntgenstrahlenemissions- und -floureszenzspektroskopie, Elektronenstrahlspektroskopie).
+
+III. Jahrgang:
+
+Elektrochemische Analyse:
+
+Elektrogravimetrie. Konduktometrie, Potentiometrie, Direktpotentiometrie, Voltammetrie. Elektrophorese, Ionophorese.
+
+Chromatographie:
+
+Flüssigkeitschromatographie, Hochdruckflüssigkeitschromatographie,
 
 Gaschromatographie.
 
-Spektroskopische Verfahren:
+Thermoanalyse:
 
-Spektalphotometrie, Infrarot-Spektroskopie, abgeschwächte Totalreflexion, abgeschwächte Vielfach-Totalreflexion.
+Differentialthermoanalyse, Thermogravimetrie, Thermodilatometrie.
 
-Analytik organischer Stoffe:
+Molekülspektroskopie:
 
-Enzymatische Bestimmungsverfahren. Trennung organischer Gemische. Elementaranalyse.
-
-Gasanalyse:
-
-Qualitative und quantitative Bestimmungen.
-
-IV. Jahrgang (5 Wochenstunden):
-
-Herstellung technischer Produkte:
-
-Zucker. Präparationen aus Zucker, Zellulose und Stärke. Lederfettungsmittel. Aufarbeitung von Nebenprodukten der Lederherstellung. Fett- und Eiweißtrennung.
-
-Analyse technischer Produkte:
-
-Zucker (Kontrolle der Zwischen-, End- und Nebenprodukte). Zellulose. Stärke. Fette. Lederfettungsmittel. Eiweiß. Nebenprodukte der Lederherstellung. Nutz- und Abwasser.
-
-V. Jahrgang (10 Wochenstunden):
-
-Physikalische und chemische Analysen:
-
-Gerbmittel, Gerbextrakte, Gerbstoffe, Hilfsmittel. Leder- und Pelzsorten, Lederaustauschstoffe (normgerechte Eignungs- und Güteprüfung). Gerbereiabwasser, Gerbereinebenprodukte.
-
-Gerbereitechnologische Arbeiten:
-
-Herstellung von Gerbereihilfsmitteln. Prozeßüberwachung; Rezirkulierungs- und Vermeidungstechnologien. Aufarbeitungs- und Entsorgungsverfahren von Neben- und Restprodukten.
+Massenspektroskopie. Magnetische Resonanzspektroskopie, Kernresonanzspektroskopie, Elektronenresonanz.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysebeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichen Analyseverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen. Zur Praxisnähe gehören auch die Verwendung von prozeßrechnergesteuerten Geräten sowie der Einsatz elektronischer Rechenhilfen zur Auswertung von Analysenergebnissen.
+Siehe Anlage 1.2.1.
 
-Die in der Bildungs- und Lehraufgabe geforderte Gewandtheit bedingt Literaturarbeit und Arbeitsplanung.
+- 14. ANALYTISCHES LABORATORIUM
 
-Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Stöchiometrie'', „Analytische Chemie'', „Technologie der Naturstoffe'', „Technologie des Leders'', „Gerbereichemie'' und „Werkstätte''.
+Bildungs- und Lehraufgabe:
 
-Den Anforderungen der Praxis entsprechend, wird von den Schülern ein Laboratoriumsbericht verlangt, der im IV. und V. Jahrgang auch eine technologische Beurteilung enthält.
+Der Schüler soll die in der Praxis des Ausbildungszweiges auftretenden analytischen Aufgaben lösen und die Ergebnisse protokollieren können. Er soll die erforderlichen Methoden auswählen können.
 
-18. ORGANISCHE CHEMIE
+Der Schüler soll die in chemischen Laboratorien des Fachgebietes verwendeten Geräte, Apparate und Chemikalien unter Berücksichtigung der Sicherheitsmaßnahmen handhaben können.
+
+Lehrstoff:
+
+I. Jahrgang:
+
+Laboratoriumstechnik:
+
+Gefahrenquellen und Sicherheitsmaßnahmen, Umgang mit Chemikalien, Glasbearbeitung, Handhabung von Laboratoriumsgeräten.
+
+Allgemein-chemische Arbeitsverfahren:
+
+Messung von Stoffmengen, Trennverfahren (Destillation, Extraktion, Filtration, Kristallisation, Sublimation), anorganisch-präparative Arbeiten.
+
+Qualitative Analyse:
+
+Systematische Trennungsgänge für Kationen und Anionen in anorganischen Stoffgemischen, selektive Einzelnachweise. Aufschluß und Identifizierung unlöslicher Stoffe. Abschätzen von Mengenverhältnissen in Stoffgemischen sowie des Reinheitsgrades einzelner Stoffe. Identifizierungsreaktionen.
+
+II. Jahrgang:
+
+Quantitative Analyse:
+
+Gravimetrische und titrimetrische Bestimmungen.
+
+Instrumentelle Analyse:
+
+Kolorimetrie. Photometrie.
+
+Chromatographie:
+
+Papier-, dünnschicht- und säulenchromatographische Trennungen
+
+anorganischer und organischer Stoffgemische.
+
+III. Jahrgang:
+
+Allgemein-chemische Arbeitsverfahren:
+
+Elektrogravimetrie, Potentiometrie, Konduktometrie. Bestimmung der Gleichgewichtskonstante und des Löslichkeitsproduktes, Puffer. Kolligative Eigenschaften von Wasser. Mikroskopie.
+
+Instrumentelle Analyse:
+
+Spektroskopie (AAS, IR-, UV-VIS-, Flammenphotometrie). Chromatographie (Gaschromatographie, Flüssigkeitschromatographie).
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in chemischen Laboratorien des Fachgebietes und der Beitrag zur systematischen Einführung in die praxisnahe Verwendung der analytischen Methoden. Bei der Auswahl der Analysenbeispiele bewährt sich das Ausgehen vom Ausbildungsstand des Schülers sowie von den in der beruflichen Praxis gebräuchlichsten Analyseverfahren. Die praktischen Übungen bedürfen der Vorbereitung durch kurze Vorbesprechungen entsprechend dem Stand des Unterrichtes in den theoretischen Pflichtgegenständen. Zur Praxisnähe gehören auch die Verwendung von prozeßrechnergesteuerten Geräten sowie der Einsatz elektronischer Rechenhilfen zur Auswertung von Analysenergebnissen.
+
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Analytische'' Chemie und „Stöchiometrie''.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+
+15. ORGANISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
@@ -460,269 +454,713 @@ Siehe Anlage 1.2.1.
 
 Lehrstoff:
 
-II. Jahrgang (4 Wochenstunden):
+II. Jahrgang:
 
-Siehe Anlage 1.2.1.
+Chemie des Kohlenstoffs:
 
-III. Jahrgang (2 Wochenstunden):
+Kohlenstoffverbindungen, Strukturen organischer Moleküle, Systematik und Nomenklatur organischer Verbindungen.
+
+Reaktionstypen und Reaktionsmechanismen:
+
+Addition, Eliminierung, Substitution, Umlagerung. Radikalische und
+
+ionische Mechanismen, Mehrzentrenmechanismen.
+
+Acyclische Verbindungen:
+
+Alkane, Alkene, Alkine und ihre Derivate mit einer oder mehreren funktionellen Gruppen (Alkohole, Halogenverbindungen, Ester, Ether, Schwefel, Stickstoff- und metallorganische Verbindungen, Aldehyde, Ketone, Carbonsäuren).
 
 Kohlenhydrate:
 
 Mono-, Oligo- und Polysaccharide.
 
-Eiweißverbindungen:
-
-Aminosäuren, Peptide, Proteine.
+III. Jahrgang:
 
 Aromatische Verbindungen:
 
-Benzol und seine Homologen; chemisch und technisch bedeutsame Derivate.
+Aromatizität. Benzol und seine Homologen; chemisch und technisch bedeutsame Derivate mit einer oder mehreren funktionellen Gruppen. Farbstoffe. Kondensierte Verbindungen mit zwei oder mehreren Ringsystemen.
 
-IV. Jahrgang (2 Wochenstunden):
+Acyclische Verbindungen:
 
-Aromatische Verbindungen:
+Cycloalkane, Terpenoide. Steroide.
 
-Farbstoffe. Kondensierte Verbindungen mit zwei oder mehreren Ringsystemen.
+IV. Jahrgang:
 
-Alicyclische Verbindungen:
-
-Cycloalkane, Terpenoide, Steroide.
-
-Petrochemie:
-
-Technologie des Erdgases, des Erdöls und der Kohle sowie ihrer Zwischen- und Endprodukte.
-
-V. Jahrgang (2 Wochenstunden):
-
-Heterocyclische Verbindungen:
-
-Sauerstoff, Schwefel und/oder Stickstoff enthaltende Heterocyclen.
-
-Polymerchemie:
-
-Technische Plaste, Elaste, Harze und synthetische Fasern (Herstellung, Eigenschaften).
+Siehe Anlage 1.2.1.
 
 Didaktische Grundsätze:
 
 Siehe Anlage 1.2.1.
 
-- 19. ORGANISCH PRÄPARATIVES
+- 16. ORGANISCH-PRÄPARATIVES LABORATORIUM
 
-LABORATORIUM
-
-IV. Jahrgang (5 Wochenstunden):
+III. Jahrgang:
 
 Im übrigen siehe Anlage 1.2.1.
 
-- 20. PHYSIKALISCHE CHEMIE
-
-Siehe Anlage 1.2.1.
-
-- 21. PHYSIKALISCH-CHEMISCHES
-
-LABORATORIUM
-
-Siehe Anlage 1.2.1.
-
-- 22. TECHNOLOGIE DER NATURSTOFFE
+- 17. PHYSIKALISCHE CHEMIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die Gewinnung, die Eigenschaften und die Verarbeitung der für die Praxis des Fachgebietes bedeutsamen regenerierbaren Rohstoffe, die Eigenschaften und die Anwendung ihrer Verarbeitungsprodukte sowie einschlägige Entsorgungsverfahren und Vermeidungstechnologien kennen.
+Der Schüler soll die Wechselwirkungen zwischen stofflichen und energetischen Veränderungen verstehen. Er soll stoffliche Eigenschaften und Vorgänge mit Hilfe mathematischer Formulierungen beschreiben und erklären können. Er soll der Entwicklung des Fachgebietes folgen können.
 
-Der Schüler soll einschlägige instrumentelle Untersuchungsmethoden kennen und anwenden können.
+Der Schüler soll die physikalisch-chemischen Gesetze und Meßmethoden auf Probleme des Ausbildungszweiges anwenden können.
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
-Begriffe:
+Ideale Gase:
 
-Beurteilungsmaßstäbe, Optimierungsverfahren, Beschreibungsrichtlinien.
+Boyle-Mariotte-Gesetz, Gay-Lussac-Gesetz, Zustandsgleichung.
 
-Wasserwirtschaft:
+Reale Gase:
 
-Wasseraufbereitung, Abwasserentsorgung, Wasserkreisläufe.
+Van der Waalsche Zustandsgleichung, kritische Größen.
 
-Energieversorgung:
+Flüssige und feste Stoffe:
 
-Energiequellen, Energiekreisläufe, Abwärmenutzung.
+Dampfdruck, Siedepunkt, Gefrierpunkt.
 
-Zucker, Stärke, Zellulose:
+Mischphasen:
 
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Phasengesetz, Gasmischungen, Lösungen, Lösungsgleichgewichte, Mischungen, Phasendiagramme, Trennung von Mischungen.
 
-Zellstoff, Papier:
+Chemisches Gleichgewicht:
 
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Kinetische Ableitung, elektrolytische Dissoziation, Ionengleichgewichte.
 
-Fasern, Folien:
+IV. Jahrgang:
 
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Chemische Thermodynamik:
 
-IV. Jahrgang (1 Wochenstunde):
+- 1. Hauptsatz einschließlich Anwendung, Energieumsätze, molare
 
-Umwelttechnik:
+Wärmekapazität, Mischungswärmen, Bildungsenthalpie. 2. Hauptsatz einschließlich Anwendung, Entropie, thermodynamisches Potential, Gleichgewichtsbedingungen, chemisches Potential, thermodynamische Berechnung von Gleichgewichten.
 
-Emissionen, Entsorgungsmöglichkeiten und Vermeidungstechnologien. Sonderabfall.
+Grenzflächenerscheinungen:
 
-Natürliche Harze, Wachse und Lackrohstoffe:
+Oberflächenspannung, Adsorption, Kolloide, elektrokinetische
 
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Erscheinungen.
 
-Fette und Öle:
+V. Jahrgang:
 
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Elektrochemie:
 
-Kautschuk:
+Leitfähigkeit und Ionenwanderung, galvanische Elemente, galvanische
 
-Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung. Umwelttechnische Maßnahmen, Untersuchungsmethoden.
+Polarisation, dielektrische Polarisation.
 
-Biomasse:
+Kinetik thermischer Systeme:
 
-Anfall, Energieträger, Entsorgung.
+Diffusion, Viskosität, Reaktionskinetik, Wechselwirkung zwischen
+
+Strahlung und Materie.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Bedeutung für Gewerbe und Industrie nach dem Stand der Technik sowie der Beitrag zum Verständnis von Ökonomie und Ökologie.
+Hauptkriterien für die Lehrstoffauswahl sind zunächst die Anschaulichkeit sowie in zunehmendem Maße der Beitrag zur Schulung des analytischen und kreativen Denkens, wobei zwecks Anwendbarkeit in der Laboratoriumspraxis der Begründungszusammenhang zwischen der chemischen Problemstellung und der physikalischen Lösung im Vordergrund steht.
 
-Exkursionen und Lehrausgänge vertiefen den Praxisbezug.
+Der Praxisbezug wird durch den Einsatz elektronischer Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
 
-- 23. TECHNOLOGIE DES LEDERS
+Das durchschnittliche Ausmaß der Übungen beträgt im V. Jahrgang 4 Wochenstunden.
+
+- 18. ANORGANISCH-CHEMISCHE TECHNOLOGIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll Rohwaren, ihre Eigenschaften, ihre Einarbeitung und Veredlung sowie die Eigenschaften, Verwendung und Untersuchung von Zwischen-, Fertig- und Nebenprodukten und der einschlägigen Hilfsmittel kennen.
+Der Schüler soll die Gewinnung, die Herstellung, die Eigenschaften und die Verarbeitung der wichtigsten anorganischen Rohstoffe, Zwischen- und Endprodukte sowie deren Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Ausbildungszweiges bedeutsam sind.
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
-Rohware:
+Wasser:
 
-Häute, Felle, Edelpelze. Konservierung, Schäden.
+Trink-, Nutz- und Abwasser; Beurteilungskriterien, Anforderungen,
 
-Naßwerkstätte:
+Aufbereitung. Umwelttechnische Maßnahmen.
 
-Weiche, Haarlockung und Hautaufschluß, Entkälkung, Beize, Entfettung. Mechanische Arbeiten. Analytische Kennzeichnung der Hilfsmittel.
+Natriumcarbonat:
 
-Gerbstoffe:
+Herstellung (Solvay-Verfahren), Eigenschaften, Verwendung.
 
-Definition, Eigenschaften, Herstellung, analytische Kennzeichnung.
+Umwelttechnische Maßnahmen.
 
-IV. Jahrgang (2 Wochenstunden):
+Chlor und seine Verbindungen:
 
-Gerbung und Nachgerbung:
+Herstellung, Eigenschaften und Verwendung von Chlor. Chloralkalielektrolyse, Chlorwasserstoff, Salzsäure und technisch eingesetzte Chlorsauerstoffverbindungen. Umwelttechnische Maßnahmen.
 
-Mineral-, Vegetabil-, Aldehyd-, Harz- und Fettgerbung, Gerbung mit synthetischen Gerbstoffen. Kombinierte Gerbverfahren. Vor- und Nachgerbung.
+V. Jahrgang:
 
-Färben und Fetten:
+Phosphor, Schwefel und ihre Verbindungen:
 
-Farbstoffe, Lederfettungsmittel. Chemische und mechanische Verfahren der Naßzurichtung.
+Herstellung, Eigenschaften und Verwendung. Umwelttechnische
 
-V. Jahrgang (3 Wochenstunden):
+Maßnahmen.
 
-Lederzurichtung und Rauhwarenveredlung:
+Abfallwirtschaft:
 
-Zurichtmittel für Leder und Veredlungsmittel für Pelze. Methoden der Lederzurichtung und Pelzveredlung.
+Normenwesen, Recycling, innerbetriebliche Lagerung, Transport,
 
-Lederarten:
+Deponie.
 
-Verwendung; Lederfehler; Lederaustauschstoffe. Normgerechte Lederuntersuchung.
+Kernenergie:
 
-Umwelttechnik:
-
-Entsorgungs- und Vermeidungstechnologien für Abwasser und für Gerbereinebenprodukte.
+Kernbrennstofftechnologie, Einsatz im Reaktor. Sicherheits- und Umwelttechnik.
 
 Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der gerbereitechnologischen Praxis nach dem Stand der Technik. Daher kommt wirtschaftlichen Überlegungen, der Beachtung fachbezogener Normen und einschlägiger Sicherheitsvorschriften und Problemen des Umweltschutzes besondere Bedeutung zu.
-
-Die praxisbezogene Denkweise wird durch Absprache mit den Lehrern der Werkstätte und des gerbereitechnologischen Laboratoriums gefördert. Exkursionen und Lehrausgänge vertiefen ebenfalls den Praxisbezug.
-
-24. GERBEREICHEMIE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die chemischen Vorgänge bei der Lederherstellung und bei der Hilfsstoffsynthese sowie das Prinzip der Proteinbiosynthese kennen.
-
-Lehrstoff:
-
-V. Jahrgang (2 Wochenstunden):
-
-Eiweißchemie:
-
-Kollagen, Elastin und Keratin. Enzyme, Biokatalyse. Proteinbiosynthese.
-
-Gerbstoffchemie:
-
-Natürliche und synthetische Gerbstoffe. Komplexchemie der Mineralgerbstoffe.
-
-Gerbereihilfsstoffe:
-
-Chemische und physikalische Wechselwirkungen zwischen der Haut und Gerb-, Farb-, Fett- und Hilfsstoffen.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur systematischen Einführung in die praktischen Probleme des Fachgebietes. Dem Stande der Technik angepaßte Lehrinhalte sind in diesem Zusammenhang von größter Wichtigkeit.
-
-- 25. CHEMISCHE VERFAHRENSTECHNIK
 
 Siehe Anlage 1.2.1.
 
-26. WERKSTÄTTE
+- 19. ANORGANISCH-TECHNOLOGISCHES LABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Verarbeitungs- und Verwendungsmöglichkeiten der Rohwaren, der Hilfsmittel und der Fertigprodukte kennen.
-
-Der Schüler soll facheinschlägige Erzeugnisse herstellen und facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache analysieren und protokollieren können.
-
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Der Schüler soll technisch-analytische und chemisch-technologische Aufgaben aus der Praxis des Ausbildungszweiges lösen und über die Arbeiten und deren Ergebnisse Bericht erstatten können.
 
 Lehrstoff:
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
-Grundausbildung:
+Technisch-analytische Aufgaben:
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Ablauf der Leder- und Pelzherstellung. Berechnen von Rezepturen. Haut-, Leder-, Pelzbearbeitung (Entfleischen, Spalten, Abwelken, Ausrecken, Falzen). Wasserwerkstattarbeiten, einfache Gerbungen, Färbe- und Fettungsversuche.
+Prüfung (Richtigkeit, Präzision), Modifizierung von Analysenmethoden.
 
-V. Jahrgang (7 Wochenstunden):
+V. Jahrgang:
 
-Rohhautlager:
+Chemisch-technologische Aufgaben:
 
-Beurteilung von Rohwaren, Bestimmung der Vorbehandlung. Konservierung.
-
-Wasserwerkstätte:
-
-Weiche, Strecken, Hautaufschluß- und Enthaarungsverfahren, Entfleischen, Spalten, Entkälken und Beizen.
-
-Gerberei:
-
-Gerbverfahren mit mineralischen, vegetabilen und synthetischen Gerbstoffen, Aldehyden und Tranen sowie Kombinationsmethoden zur Herstellung von Maß- und Gewichtsledern.
-
-Lederzurichtung:
-
-Abwelken, Falzen, Neutralisieren, Nachgerben, Färben, Fetten, Ausrecken, Trocknen, Schleifen, Millen, Spannen. Zurichten. Qualitätskontrolle.
-
-Pelzwerkstätte:
-
-Vorbereitung der Felle in der Naßwerkstätte, Zurichtung mit Mineralsalzen, Aldehyden und synthetischen Gerbstoffen. Fettung. Trocknung, mechanische Bearbeitung. Pelzveredlungsmethoden.
+Identifizierung und Charakterisierung vorwiegend anorganischer Rohstoffe, Zwischen- und Fertigprodukte. Probleme der Produktion und der Anwendungstechnik.
 
 Didaktische Grundsätze:
 
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Prinzipien der Prozeßabläufe und den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Roh- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände und Laboratorien von besonderer Wichtigkeit.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Daher kommt der Arbeits- und Versuchsplanung besondere Bedeutung zu.
 
-Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
+Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
 
-Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht.
+Zwecks rechtzeitiger Erarbeitung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'', „Anorganisch-chemische Technologie'' und „Materialtechnologie'' erforderlich. Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
 
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+Die Selbständigkeit des Schülers wird erhöht, wenn der Lehrer nicht alle Informationen vorgibt, sondern den Schüler zur Informationsbeschaffung und -auswertung anleitet.
 
-27. PFLICHTPRAKTIKUM
+- 20. ORGANISCH-CHEMISCHE TECHNOLOGIE UND BIOTECHNOLOGIE
 
-Siehe Anlage 1.2.1.
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Gewinnung, die Eigenschaften und die Verarbeitung organischer Rohstoffe sowie die Eigenschaften und die Verwendung von deren Verarbeitungsprodukten und ihre Auswirkungen auf die Umwelt kennen, soweit sie in der Praxis des Fachgebietes bedeutsam sind.
+
+Der Schüler soll technologische Methoden der Biochemie auf die Verarbeitung und die Produktion biologischer Produkte anwenden können.
+
+Lehrstoff:
+
+III. Jahrgang:
+
+Erdöl und Erdgas:
+
+Vorkommen, Exploration, Förderung, Aufbereitung, Transport,
+
+Eigenschaften. Umwelttechnische Maßnahmen.
+
+Erdöl-Verarbeitungsprodukte:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung,
+
+Umwelttechnische Maßnahmen.
+
+Braun- und Steinkohle:
+
+Vorkommen, Verarbeitung, Produkte, Eigenschaften, Verwendung,
+
+Umwelttechnische Maßnahmen.
+
+IV. Jahrgang:
+
+Mikrobiologie:
+
+Zellstruktur, Morphologie, Physiologie, Wachstum, Vermehrung.
+
+Pflanzliche und tierische Öle, Fette und Wachse:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+Rübenzucker und Stärken:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+Holz- und Zellstoffverarbeitungsprodukte:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+V. Jahrgang:
+
+Wasch- und Reinigungsmittel:
+
+Rohstoffe, Verarbeitung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+Pflanzenschutz- und Schädlingsbekämpfungsmittel:
+
+Rohstoffe, Herstellung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+Pharmazeutische Präparate:
+
+Rohstoffe, Herstellung, Produkte, Eigenschaften, Verwendung.
+
+Umwelttechnische Maßnahmen.
+
+Biotechnologie:
+
+Mikrobiologische Prozesse der Nahrungs- und Genußmittelindustrie und Umwelttechnologie; Herstellung von Grundchemikalien, Enzymen, Antibiotika und Vitaminen.
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl sind die österreichischen Rohstoffvorkommen und die Möglichkeiten der Verarbeitung von Rohstoffen in der organisch-chemischen und biotechnolgischen Industrie Österreichs.
+
+- 21. ORGANISCH-TECHNOLOGISCHES LABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll technisch-analytische und chemisch-technologische Aufgaben aus der Praxis des Aubildungszweiges lesen und über die Arbeiten und deren Ergebnisse Bericht erstatten können. Der Schüler soll einfachste mikrobiologische Arbeitsmethoden beherrschen.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Technisch-analytische Aufgaben:
+
+Prüfung (Richtigkeit, Präzision), Modifizierung von Analysenmethoden.
+
+V. Jahrgang:
+
+Chemisch-technologische Aufgaben:
+
+Identifizierung und Charakterisierung vorwiegend organischer Rohstoffe, Zwischen- und Fertigprodukte. Probleme der Produktion und der Anwendungstechnik.
+
+Mikrobiologische Arbeitsmethoden:
+
+Umgang mit Mikroorganismen, Anwendung von Kulturgefäßen und Arbeitsgeräten, Bereitung von Nährmedien, Sterilisationstechnik, Impftechnik, Isolierungsmethoden, Färbetechnik, Keimzahlbestimmung, Nachweis von Mikroorganismen.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Daher kommt der Arbeits- und Versuchungsplanung besondere Bedeutung zu.
+
+Der Praxisbezug wird durch den Einsatz von elektronischen Rechenhilfen sowie durch die Verwendung von Fachliteratur gefördert.
+
+Zwecks rechtzeitiger Bereitstellung theoretischer Vorkenntnisse ist die Absprache mit den Lehrern der Pflichtgegenstände „Analytische Chemie'' und „Organisch-chemische Technologie und Biotechnologie '' erforderlich.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Laboratoriumsberichtes verlangt.
+
+22. MATERIALTECHNOLOGIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Gewinnung, die Eigenschaften und die Verwendung der im Ausbildungszweig verwendeten Materialien sowie die Verfahren der begleitenden Produktionskontrolle kennen.
+
+Der Schüler soll zur fachlichen Weiterbildung fähig und bereit sein.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Bindemittel:
+
+Rohstoffe, Herstellung von Gips, Magnesiabinder, Baukalk und Zement (Eigenschaften und Verwendung). Umwelttechnische Maßnahmen.
+
+Keramik:
+
+Rohstoffe, Verarbeitung; fein- und grokeramische Erzeugnisse, feuerfeste Materialien. Umwelttechnische Maßnahmen.
+
+Glas:
+
+Rohstoffe, Herstellungsverfahren, Glasarten. Umwelttechnische
+
+Maßnahmen.
+
+Metalle:
+
+Definition, Eigenschaften, technische Gewinnungsverfahren.
+
+Eisen und Stahl:
+
+Rohstoffe, Herstellung, Verarbeitung, Eigenschaften und Verwendung. Eisenlegierungen (Ferrolegierungen und Edelstähle). Umwelttechnische Maßnahmen.
+
+Sondermetalle:
+
+Rohstoffe, Herstellung, Eigenschaften, Verwendung, Umwelttechnische
+
+Maßnahmen.
+
+Buntmetalle und ihre Legierungen:
+
+Rohstoffe, Herstellung, Eigenschaften, Verwendung, Umwelttechnische
+
+Maßnahmen.
+
+Kunststoffe:
+
+Aufbau, Rohstoffe, Einteilung. Technische Synthese der Makromoleküle (Polymerisation, Polykondensation, Polyaddition).
+
+Additive:
+
+Stoffgruppen, Formulierung für verschiedene Einsatzgebiete, Eigenschaftsänderungen.
+
+V. Jahrgang:
+
+Leichtmetalle und ihre Legierungen:
+
+Rohstoffe, Herstellung, Eigenschaften, Verwendung. Umwelttechnische
+
+Maßnahmen.
+
+Sintertechnik:
+
+Pulvermetallurgie, Sonderkeramik, gesinterte Kunststoffe (RAM-Extrusion, Blocksinterverfahren, Bandsinterverfahren).
+
+Korrosion:
+
+Korrosionsarten und -mechanismen, wirtschaftliche Bedeutung,
+
+Korrosionsschutzmaßnahmen.
+
+Galvanotechnik:
+
+Betriebsablauf, Badtypen, Badbedingungen, Spülverfahren, Entfettungsmethoden. Umwelttechnische Maßnahmen (Abwasser- und Abluftreinigung; Chemikalienhandhabung, Entsorgung).
+
+Kunststoffe:
+
+Urformen, Umformen, Trennen, Verbinden, Eigenschaftsändern;
+
+Abfallwirtschaft und umwelttechnische Maßnahmen.
+
+Anstrich- und Beschichtungstechnik:
+
+Rohstoffe, Herstellung, Produkte, Eigenschaften,
+
+Applikationsverfahren. Umwelttechnische Maßnahmen.
+
+Klebstoffe und Verbundwerkstoffe:
+
+Rohstoffe, Herstellung, Produkte, Eigenschaften, Anwendungsgebiete.
+
+Umwelttechnische Maßnahmen.
+
+Materialprüfung:
+
+Festigkeitsprüfung, Gefügeuntersuchung, Oberflächenuntersuchung (chemische und physikalische Untersuchungsverfahren).
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung der Werkstoffe in der österreichischen Industrie, wobei besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichts.
+
+Der Praxisbezug wird durch Vorträge schulfremder Personen erhöht. Für das Wissen um Weiterbildungsmöglichkeiten sind Besuche einschlägiger Einrichtungen und Nachschlageübungen in Fachbüchern wichtig.
+
+- 23. GRUNDLAGEN DES MASCHINENBAUES
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll Skizzen, Werkzeichnung, Schaubilder und Pläne des Ausbildungszweiges lesen und sach- und normgerecht anfertigen können.
+
+Der Schüler soll die im Ausbildungszweig gebräuchlichen Maschinenteile kennen.
+
+Der Schüler soll die theoretischen Grundlagen für mechanisch-technische Berechnungen im Ausbildungszweig beherrschen und einfache technische Berechnungen systematisch durchführen können.
+
+Lehrstoff:
+
+I. Jahrgang:
+
+Elemente des Maschinenzeichens:
+
+Handhabung der Zeichengeräte, Normschrift, Zeichnen mit Bleistift und Tusche, Zeichnungsnormen, Maßeintragung, Passungen und Toleranzen. Skizzieren und Darstellen einfacher technischer Körper in den drei Hauptrissen. Herstellen normgerechter, pausfähiger Werkzeichnung nach Vorlagen und Modellaufnahmen.
+
+Stücklistenerstellung.
+
+Maschinenelemente:
+
+Elemente zur Bewegungs- und Leistungsübertragung. Elemente zur Fortleitung von Gasen, Flüssigkeiten und festen Stoffen.
+
+Mechanik:
+
+Kraft, Moment, Gleichgewicht.
+
+II. Jahrgang:
+
+Maschinenelemente:
+
+Konstruktion und Berechnung einfacher Maschinenteile.
+
+Statik:
+
+Ebene Kraftsysteme, Schwerpunkt, Reibung.
+
+Festigkeit:
+
+Beanspruchungsarten und Belastungsfälle, Werkstoffestigkeit und zulässige Beanspruchung. Zusammengesetzte Beanspruchung, Wärmespannung. Momentan- und Querkraftverteilung einfacher, statisch bestimmter Träger.
+
+Hydromechanik:
+
+Statik und Dynamik, nicht-newtonsche Flüssigkeiten,
+
+Mehrphasenströmung.
+
+Kinematik und Dynamik:
+
+Starrer Körper.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Ausbildungszweiges.
+
+Um die in der Bildungs- und Lehraufgabe geforderten Zeichenfertigkeiten zu erlangen, kann der Unterricht auch im unbedingt erforderlichen Außmaß durch häusliche Arbeit ergänzt werden.
+
+Normenblätter, Modelle, Bildtafeln, Skizzenblätter und Handbücher sind wichtige Unterrichtsmittel.
+
+Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit dem Lehrer des Pflichtgegenstandes „Physik und angewandte Physik'' erforderlich.
+
+Das durchschnittliche Ausmaß der Konstruktionsübungen beträgt im I. Jahrgang zwei Wochenstunden, im II. Jahrgang eine Wochenstunde.
+
+- 24. APPARATE- UND ANLAGEBAU
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für die Praxis des Fachgebietes wichtigen Apparate und Maschinen der Verfahrens- und Energietechnik auslegen und berechnen können. Er soll sich dabei rechnergestützter Methoden bedienen können.
+
+Der Schüler soll die einschlägigen Normen und Vorschriften kennen.
+
+Lehrstoff:
+
+III. Jahrgang:
+
+Thermische Anlagen:
+
+Niederdruck- und Hochdruckkessel, Schnelldampferzeuger,
+
+Heißwassererzeuger.
+
+Wärmekraftmaschinen:
+
+Dampfturbinen, Verbrennungskraftmaschinen (Kolbenmotor, Drehkolbenmotor, Gasturbinen).
+
+Turbinen zur Energierückgewinnung:
+
+Axialturbinen, Radialturbinen.
+
+Pumpen, Kompressen und Vakuumanlagen:
+
+Aufbau, Wirkungsweise, Betriebsverhalten, Kenngrößen.
+
+Zerkleinerungsmaschinen:
+
+Aufbau, Wirkungsweise. Brecher, Mühlen, Kalander.
+
+IV. Jahrgang:
+
+Thermodynamik:
+
+Zustandsänderung, Gasgemenge, Strömung von Gasen und Dämpfen.
+
+Transportphänomene:
+
+Wärmeübertragung (Leitung, Konvektion, Strahlung),
+
+Stoffübertragung.
+
+Mechanische Aufbereitung der Rohstoffe:
+
+Fördern und Lagern, Stofftrennung, Stoffvereinigung, Überwachung
+
+des Betriebszustandes.
+
+V. Jahrgang:
+
+Elemente der thermischen Verfahrenstechnik:
+
+Verdampfer, Wärmetauscher, Destillation, Sorption, Extraktion, Kreisprozesse, Trocknung, Kristallisation, Reaktoren.
+
+Anlagenplanung:
+
+Vorstudien, Projektorganisation, Vorplanung, Detailplanung, Abwicklung, Bauausführung, Montage, Inbetriebnahme.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der chemisch-technischen Praxis, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten seien wird.
+
+- 25. ELEKTROTECHNIK, ELEKTRONIK UND REGELUNGSTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die für das Fachgebiet bedeutsamen Gesetze, Bauteile und Anlagen der Gleich- und Wechselstromtechnik, der elektrischen Meßtechnik und der Elektronik kennen. Er soll die elektronischen Vorschriften und Normen, insbesondere hinsichtlich der Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden können.
+
+Der Schüler soll die Elemente, Gesetze und für das Fachgebiet bedeutsame Anwendungen der Regelungstechnik kennen.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Gleich- und Wechselstromtechnik:
+
+Größen, Gesetze.
+
+Elektrische Maschinen und Geräte:
+
+Generatoren, Elektromotoren, Transformatoren (Aufbau, Wirkungsweise, Betriebsverhalten).
+
+Elektrische Anlagen:
+
+Gefahren des elektrischen Stromes, Überstromschutz,
+
+Berührungsschutz.
+
+Meßtechnik:
+
+Elektrische Meßgeräte. Messung nichtelektrischer Größen.
+
+V. Jahrgang:
+
+Elektrische Anlagen:
+
+Beleuchtung, Installation.
+
+Elektronik:
+
+Meßinstrumente, Bauelemente und Schaltungen.
+
+Regelungstechnik:
+
+Elemente von Regelkreisen, Aufbau und Wirkungsweise von elektronischen, pneumatischen und hydraulischen Regelkreisgliedern und Regelkreisen, digitale Bauelemente, computergesteuerte Prozeßsteuerung.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Die Anschaulichkeit wird durch Modelle und zeichnerische Darstellungen erhöht.
+
+Das durchschnittliche Ausmaß der Übungen beträgt im V. Jahrgang drei Wochenstunden.
+
+26. BETRIEBSTECHNIK
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll häufige Probleme der betrieblichen Praxis bewältigen und seine Leistung und ihm vertraute Leistungen anderer sicher beurteilen können.
+
+Der Schüler soll Verhaltensmotive und Interessenkonflikte analysieren können und Techniken der Konfliktbeseitigung beherrschen. Er soll zweckmäßige Verhaltensweisen gegenüber Kollegen, Vorgesetzten, Mitarbeiter und Kunden anwenden.
+
+Lehrstoff:
+
+III. Jahrgang:
+
+Aufbauorganisation:
+
+Organisationsziele und -formen, Betriebsfunktionen, Organigramme
+
+typischer Unternehmen.
+
+Arbeitsbewertung und Lohnwesen:
+
+Lohndifferenzierung, Akkordlohn, Prämienlohnsysteme.
+
+Betriebsabrechnung:
+
+Aufgaben der modernen Kostenrechnung, Kostenarten, Kostenstellenrechnung, Kalkulationsverfahren, Plankostenrechnung, Deckungsbeitragsrechnung.
+
+IV. Jahrgang:
+
+Ablauforganisation in der Fertigung:
+
+Ziel, Arbeitspapiere, Stücklistenorganisation, Auftragsbearbeitung; Terminplanung, Netzplantechnik, Logistik und Materialwesen.
+
+Arbeitsstudien und Zeitwesen:
+
+Begriffe, Ablaufabschnitte, Methoden der Zeitermittlung, Vorgabezeitbestimmung, Arbeitsgestaltung. Innerbetrieblicher Transport und Lagerung von Chemikalien.
+
+Investitionsrechnung:
+
+Aufgabe, statistische und dynamische Verfahren,
+
+Entscheidungsanalyse. Lineare Optimierung.
+
+V. Jahrgang:
+
+Management-Fallbeispiele der allgemeinen Betriebstechnik:
+
+Strukturen einfacher Betriebsformen (Schwächen, Erfordernisse); Reorganisation von Abteilungen und Funktionszuweisungen (Kritik, Alternativversuche, Wirtschaftlichkeitsvergleiche, Automatisierungsmöglichkeiten, Personalpolitik).
+
+Marketing:
+
+Preisgestaltung, Distribution, Werbung.
+
+Produktentwicklung und Wertanalyse:
+
+Diversifikation, systematische Suche nach neuen Produkten,
+
+Kreativitätstechniken, Wertanalysen.
+
+Chemische Betriebstechnik:
+
+Sanierung, Erweiterung und Neubau einer Chemieanlage (umweltrechtliche und sicherheitstechnische Erfordernisse). Chemikalienhandhabung (außer- und innerbetrieblicher Transport, Lagerung und Entsorgung gefährlicher Güter, Arbeitnehmerschutz).
+
+Didaktische Grundsätze:
+
+Hauptkriterien für die Lerhstoffauswahl sind die Häufigkeit der Problemstellung in der betrieblichen Praxis und ihr fachübergreifender Charakter.
+
+Der Situation der Praxis entsprechend, wird jedes Fallbeispiel von einem einzelnen Schüler oder von einer Kleingruppe gelöst, wobei der Schulung der Selbständigkeit, der Selbstsicherheit und des Verantwortungsbewußtseins an Aufgaben zunehmender Komplexität besondere Bedeutung zukommt.
+
+Als besonders motivierend und praxisnahe erweist sich die Bearbeitung von Problemen, die auf Außenkontakte (Exkursionen und Lehrausgänge in anderen Unterrichtsgegenständen, Vorträge schulfremder Personen, Pflichpraktikum (Anm.: richtig: Pflichtpraktikum)) zurückgehen. In diesem Zusammenhang können auch Aufgaben, die Kontakte mit Wirtschaft und Verwaltung erfordern, als hausübung (Anm.: richtig: Hausübung) an Kleinteams vergeben werden.
+
+Der praxiskonforme Einsatz von elektronischen Rechengeräten empfiehlt sich besonders bei der Behandlung von Rechenmodellen der Kalkulationsund Investitionsrechnung.
+
+- 27. WERKSTÄTTENLABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der Praxis des Ausbildungszweiges anfallenden Arbeiten des Neubaues und der Wartung von Anlagen sowie der Produktionstechnik unter Anleitung durchführen können.
+
+Lehrstoff:
+
+III. Jahrgang:
+
+Stoffgebiet Rohrleistungsbau:
+
+Anfertigen eines Installationsplanes für feste, flüssige und gasförmige Medien. Umsetzung eines Installationsplanes in Teilschritten. (Kunststoff-, Metall-, Keramik-, Gasverarbeitung). Pumpen (Arten, Werkstoffe, Einbau, Ausbau). Absperrvorrichtung (Arten, Werkstoffe, Einbau, Ausbau). Prüfmethoden (Dichtheitsprüfung, Mengenmessung).
+
+Stoffgebiet Elektroinstallation:
+
+Niederspannungsinstallation, Montage, Inbetriebnahme von Verteil-, Sicherungs- und Schalteinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen. Anschluß, Inbetriebnahme und Funktionsprüfung von Stromverbrauchern.
+
+Stoffgebiet Produktiontechnik:
+
+Urformen, Umformen, Verbinden, Trennen und Eigenschaftsändern unter
+
+Verwendung verschiedener Werkstoffe.
+
+Stoffgebiet Steuerungstechnik:
+
+Pneumatische Steuerungen (Symbole, Schaltpläne, einfache Anlagen).
+
+Stoffgebiet Prozeßautomation:
+
+Computergestützte Steuerungs- und Regelungsaufgaben.
+
+Stoffgebiet Arbeitsvorbereitung:
+
+Kalkulation, Kostenrechnung.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in der beruflichen Praxis. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
+
+Den Anforderungen der Praxis entsprechend, wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes gefordert.
+
+28. PFLICHTPRAKTIKUM
+
+Siehe Anlage 1.
 
 B. FREIGEGENSTÄNDE
 
@@ -732,17 +1170,53 @@ Siehe Anlage 1.
 
 ZWEITE LEBENDE FREMDSPRACHE
 
+( )
+
 Siehe Anlage 1.
 
-ANGEWANDTE ELEKTRONISCHE
-
-DATENVERARBEITUNG
+ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
 
 Siehe Anlage 1.2.1.
 
-AKTUELLE FACHGEBIETE
+QUALITÄTSSICHERUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die Bedeutung der Qualitätssicherung aus volkswirtschaftlicher Sicht und die Bedeutung eines Qualitätssicherungssystems aus betriebswirtschaftlicher Sicht kennen. Er soll statistische Gesetzmäßigkeiten erfassen und interpretieren können.
+
+Lehrstoff:
+
+IV. Jahrgang:
+
+Stichprobenprüfung:
+
+Qualitative und quantitative Merkmale, Zuverlässigkeitsprüfung,
+
+Stichprobensysteme.
+
+Auswertungsverfahren:
+
+Zufallsstreubereiche, Vertrauensbereiche, statistische Tests.
+
+V. Jahrgang:
+
+Qualitässicherung (Anm.: richtig: Qualitätssicherung) im Betrieb:
+
+Qualitätsregelkarte, Qualitätssicherungssysteme, Qualitätskosten.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Praxis des Ausbildungszweiges. Wegen der zwischenbetrieblichen und oft auch internationalen Anwendung der Qualitätssicherungsverfahren ist in diesem Themenbereich die Behandlung der geltenden Normen besonders wichtig.
+
+BETRTIEBSWIRTSCHAFT
+
+(Anm.: richtig: BETRIEBSWIRTSCHAFT)
 
 Siehe Anlage 1.
+
+AKTUELLE FACHGEBIETE
+
+(Anm.: aufgehoben durch BGBl. Nr. 665/1995)
 
 C. UNVERBINDLICHE ÜBUNGEN
 
@@ -754,22 +1228,18 @@ D. FÖRDERUNTERRICHT
 
 Siehe Anlage 1.
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
-*1) Einschließlich Laboratorium.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
-*2) Einschließlich Naturstoff- und gerbereitechnologischen
+*2) Mit Übungen.
 
-Laboratorium.
+*3) Einschließlich „Umwelttechnik''.
 
-*3) Einschließlich Umwelttechnik.
+*4) Einschließlich „Kunststoffe''.
 
-*4) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*5) Mit Konstruktionsübungen.
 
-*5) Nicht die im Pflichtgegenstand „Lebende Fremdsprache'' unterrichtete Sprache.
+*6) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-*6) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
-
-*7) Bei Bedarf im I. bis IV. Jahrgang je ein oder zwei Kurse zu jeweils höchstens acht Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu vier Unterrichtsstunden pro Woche).
-
-*8) Siehe Anlage 1, Abschnitt Ia.
+*7) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.

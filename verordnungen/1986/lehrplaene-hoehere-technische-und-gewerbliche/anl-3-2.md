@@ -4,7 +4,7 @@ Anlage 3.2.1
 
 LEHRPLAN DER HÖHEREN LEHRANSTALT - KOLLEG FÜR CHEMIE
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -38,7 +38,7 @@ Bildung .................... - - 2 2 4 III
 
 6. Allgemeine und physikalische
 
-Chemie ..................... 4 4 4 *1) 4 *1) 16 I
+Chemie ..................... 4 4 4 *2) 4 *2) 16 I
 
 7. Analytische Chemie ......... 6 4 2 2 14 (I)
 
@@ -54,11 +54,11 @@ Technologie ................ - 4 4 4 12 I
 
 11. Mikrobiologie und
 
-Biotechnologie ............. - - 3 *1) 3 *1) 6 I
+Biotechnologie ............. - - 3 *2) 3 *2) 6 I
 
 12. Verfahrenstechnik und
 
-Umwelttechnik *2) .......... 3 3 *1) 3 *1) 3 12 I
+Umwelttechnik *3) .......... 3 3 *2) 3 *2) 3 12 I
 
 13. Analytisches Laboratorium .. 16 16 - - 32 (I)
 
@@ -68,7 +68,7 @@ Laboratorium ............... - - 5 5 10 I
 
 15. Chemisch-technologisches
 
-Laboratorium *3) ........... - - 12 12 24 I
+Laboratorium *4) ........... - - 12 12 24 I
 
 ---------------------------------------------------------------------
 
@@ -80,7 +80,7 @@ Zeit
 
 ---------------------------------------------------------------------
 
-B. Freigegenstände *4)
+B. Freigegenstände
 
 ---------------------------------------------------------------------
 
@@ -94,7 +94,7 @@ Angewandte Informatik .......... - - 2 2 I
 
 ---------------------------------------------------------------------
 
-C. Förderunterricht *4)
+C. Förderunterricht
 
 ---------------------------------------------------------------------
 
@@ -134,7 +134,7 @@ Der Schüler soll Managementtechniken anwenden können und die Unternehmenskultu
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Lerntechniken:
 
@@ -144,7 +144,7 @@ Gruppe:
 
 Ziele, Normen, Rollen. Konfliktsteuerung. Gruppendynamik. Soziometrie.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Kommunikation:
 
@@ -184,7 +184,7 @@ Der Schüler soll die für die berufliche Praxis des Fachgebietes notwendigen ma
 
 Lehrstoff:
 
-- 1. Semester (4 Wochenstunden):
+- 1. Semester:
 
 Analysis:
 
@@ -194,7 +194,7 @@ Statistik:
 
 Kenngrößen von Stichproben, Häufigkeitsverteilungen. Deskriptive Korrelation und Regression. Normalverteilung. Punkt- und Intervallschätzung.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Analysis:
 
@@ -224,7 +224,7 @@ Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 EDV-Anlagen:
 
@@ -240,7 +240,7 @@ Anwendersoftware:
 
 Textverarbeitung. Präsentationsgraphik.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Anwendersoftware:
 
@@ -272,7 +272,7 @@ Der Schüler soll die physikalisch-chemischen Gesetze und die gebräuchlichsten 
 
 Lehrstoff:
 
-- 1. Semester (4 Wochenstunden):
+- 1. Semester:
 
 Allgemeine Chemie:
 
@@ -284,7 +284,7 @@ Physikalische Chemie:
 
 Zustandsformen der Materie (Zustandsgleichungen der idealen und realen Gase; kinetische Theorie des idealen Gases. Zustandsgrößen flüssiger und fester Stoffe. Grenzflächenerscheinungen).
 
-- 2. Semester (4 Wochenstunden):
+- 2. Semester:
 
 Allgemeine Chemie:
 
@@ -294,7 +294,7 @@ Physikalische Chemie:
 
 Phasenumwandlungen von Reinstoffen; Phasengleichgewichte homogener und heterogener Mehrstoffsysteme. Gleichgewichte (Siede-, Schmelz- und Löslichkeitsdiagramme mehrkomponentiger Systeme).
 
-- 3. Semester (4 Wochenstunden):
+- 3. Semester:
 
 Chemische Thermodynamik:
 
@@ -308,7 +308,7 @@ Untersuchung von Gleichgewichten:
 
 Siede-, Schmelz- und Löslichkeitsdiagramme mehrkomponentiger Systeme. Gleichgewichtskonstante (Druck- und Temperaturabhängigkeit).
 
-- 4. Semester (4 Wochenstunden):
+- 4. Semester:
 
 Reaktionskinetik:
 
@@ -346,7 +346,7 @@ Der Schüler soll die Prinzipien der Spurenanalyse zur qualitativen und quantita
 
 Lehrstoff:
 
-- 1. Semester (6 Wochenstunden):
+- 1. Semester:
 
 Stöchiometrische Berechnungen:
 
@@ -360,7 +360,7 @@ Quantitative Analyse:
 
 Gravimetrische Analysenverfahren. Volumetrische Analysenverfahren (Säure/Base-, Redox- und Fällungsreaktionen). Instrumentelle Indikationsmethoden. Komplexometrische Titrationen. Simultantitrationen. Trennung von Stoffgemischen.
 
-- 2. Semester (4 Wochenstunden):
+- 2. Semester:
 
 Elektrochemische Analyse:
 
@@ -374,7 +374,7 @@ Optische Methoden:
 
 Photometrie, Turbidimetrie, Nephelometrie. Atomspektroskopie (Emissionsspektroskopie, Atomabsorptionsspektroskopie, Röntgenstrahlenemissions- und -fluoreszenzspektroskopie).
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Molekülspektroskopie:
 
@@ -392,7 +392,7 @@ Methoden der Spurenanalytik:
 
 Anreicherungs-, Trenn- und Detektionstechniken.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Technische Gasanalysen:
 
@@ -426,7 +426,7 @@ Der Schüler soll die Gewinnung, die Herstellung, die Eigenschaften und die Reak
 
 Lehrstoff:
 
-- 1. Semester (4 Wochenstunden):
+- 1. Semester:
 
 Anorganische Chemie:
 
@@ -436,7 +436,7 @@ Technologie anorganischer Stoffe:
 
 Grundstoffchemie der Elemente der 1. und 2. Gruppe sowie der 16. bis 18. Gruppe und ihre Verbindungen (Rohstoffe, Herstellung und Verwendung). Umwelttechnische Maßnahmen.
 
-- 2. Semester (4 Wochenstunden)
+- 2. Semester:
 
 Anorganische Chemie:
 
@@ -468,7 +468,7 @@ Der Schüler soll die gebräuchlichsten technologischen Methoden bei der Verarbe
 
 Lehrstoff:
 
-- 2. Semester (4 Wochenstunden):
+- 2. Semester:
 
 Systematik organischer Verbindungen:
 
@@ -478,7 +478,7 @@ Reaktionen:
 
 Reaktionstypen (Addition, Eliminierung, Substitution, Umlagerung, Redoxreaktionen). Reaktionsmechanismen (radikalische und polare Mechanismen; Mehrzentrenmechanismen).
 
-- 3. Semester (4 Wochenstunden):
+- 3. Semester:
 
 Monofunktionelle Stoffklassen:
 
@@ -492,7 +492,7 @@ Spezielle Stoffklassen:
 
 Naturstoffe; Farbstoffe; Pflanzenschutzmittel; Pharmazeutika.
 
-- 4. Semester (4 Wochenstunden):
+- 4. Semester:
 
 Petrochemie:
 
@@ -522,7 +522,7 @@ Der Schüler soll die für die Praxis bedeutsamen biochemischen Mechanismen sowi
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Bausteine der Biochemie:
 
@@ -532,7 +532,7 @@ Stoffwechsel und Energieumsatz:
 
 Glykolyse. Citratzyklus. Oxidative Phosphorylierung. Atmungskette. Energiebilanz. Fettsäurestoffwechsel. Photosynthese.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Lebensmittelinhaltsstoffe:
 
@@ -558,7 +558,7 @@ Er soll die gebräuchlichsten technologischen Methoden bei der Verarbeitung und 
 
 Lehrstoff:
 
-- 3. Semester (3 Wochenstunden):
+- 3. Semester:
 
 Allgemeine Mikrobiologie:
 
@@ -572,7 +572,7 @@ Mikrobiologische Arbeitsmethoden:
 
 Arten der Bereitung von Nährmedien. Sterilisation und Entkeimung. Nachweis von Mikroorganismen. Mikrobiologische Präparation und Impftechnik. Keimzahlbestimmungsmethoden. Färbetechnik. Anreicherungs- und Reinzuchtverfahren.
 
-- 4. Semester (3 Wochenstunden):
+- 4. Semester:
 
 Biotechnologie:
 
@@ -608,7 +608,7 @@ Der Schüler soll Materialdurchsatz, Energiebedarf und Auslegung verfahrenstechn
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 1. Semester:
 
 Sicherheitstechnik:
 
@@ -626,7 +626,7 @@ Verfahren zur elektrischen und elektronischen Erfassung
 
 nichtelektrischer Größen.
 
-- 2. Semester (3 Wochenstunden):
+- 2. Semester:
 
 Meß-, Regelungs- und Steuerungstechnik:
 
@@ -640,7 +640,7 @@ Mechanische Verfahrenstechnik:
 
 Zerkleinerung (Stoffeigenschaften und Maschinen). Agglomeration (Agglomerate und Verfahren). Mischen von Flüssigkeiten und Feststoffen. Hydraulischer und pneumatischer Transport. Trennverfahren (Abscheidung von Partikeln aus Gasen und Flüssigkeiten).
 
-- 3. Semester (3 Wochenstunden):
+- 3. Semester:
 
 Energietechnik:
 
@@ -650,7 +650,7 @@ Thermische Trennverfahren:
 
 Fluide Phasen (Destillieren, Thermo- und Kryokonzentrieren, Absorption, Extraktion). Feste Phasen (Kristallisation, Trocknung, Extraktion). Grenzflächen (Sorption, Ionenaustausch, Membranverfahren).
 
-- 4. Semester (3 Wochenstunden):
+- 4. Semester:
 
 Reaktionstechnik:
 
@@ -686,7 +686,7 @@ Der Schüler soll die in analytischen Laboratorien des Fachgebietes verwendeten 
 
 Lehrstoff:
 
-- 1. Semester (16 Wochenstunden):
+- 1. Semester:
 
 Laboratoriumstechnik:
 
@@ -702,7 +702,7 @@ Quantitative Analyse:
 
 Gravimetrie. Volumetrie (Säure/Base-, Redox-, Fällungs- und komplexometrische Titrationen; instrumentelle Indikationsmethoden).
 
-- 2. Semester (16 Wochenstunden):
+- 2. Semester:
 
 Chromatographische Trennverfahren:
 
@@ -734,7 +734,7 @@ Der Schüler soll mit den Vorkehrungen zur Entsorgung und Aufarbeitung von Rück
 
 Lehrstoff:
 
-- 3. Semester (5 Wochenstunden):
+- 3. Semester:
 
 Organische Laboratoriumstechnik:
 
@@ -744,7 +744,7 @@ Herstellung organischer Präparate:
 
 Synthesen und Reinheitskontrolle. Bestimmung physikalischer Stoffdaten.
 
-- 4. Semester (5 Wochenstunden):
+- 4. Semester:
 
 Herstellung organischer Präparate:
 
@@ -774,7 +774,7 @@ Der Schüler soll die in den Laboratorien verwendeten Geräte, Apparate und Chem
 
 Lehrstoff:
 
-- 3. Semester (12 Wochenstunden):
+- 3. Semester:
 
 Anorganisch-technisch-analytische Aufgaben:
 
@@ -788,7 +788,7 @@ Lebensmitteltechnologische und biotechnologische Aufgaben:
 
 Methoden der Lebensmittelchemie und -technologie. Methoden der Biochemie und der biochemischen Technologie.
 
-- 4. Semester (12 Wochenstunden):
+- 4. Semester:
 
 Projektarbeiten:
 
@@ -824,7 +824,7 @@ Der Schüler soll Berufe des Fachgebietes im englischsprachigen Ausland ausüben
 
 Lehrstoff:
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Chemie und Technik:
 
@@ -834,7 +834,7 @@ Wirtschaft:
 
 Elementare wirtschaftliche Sachverhalte.
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Chemie und Technik:
 
@@ -864,7 +864,7 @@ Der Schüler soll politische, wirtschaftliche, ökologische, soziale und kulture
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden)
+- 1. Semester:
 
 Kommunikationsthemen:
 
@@ -874,7 +874,7 @@ Sprachstrukturen:
 
 Die für die kommunikative Kompetenz notwendigen Strukturen.
 
-- 2. Semester (3 Wochenstunden)
+- 2. Semester:
 
 Kommunikationsthemen:
 
@@ -886,7 +886,7 @@ Sprachstrukturen:
 
 Die für die Kommunikationsthemen erforderlichen Strukturen.
 
-- 3. Semester (3 Wochenstunden)
+- 3. Semester:
 
 Kommunikationsthemen:
 
@@ -896,7 +896,7 @@ Sprachstrukturen:
 
 Die für die Kommunikationsthemen erforderlichen Strukturen.
 
-- 4. Semester (3 Wochenstunden)
+- 4. Semester:
 
 Kommunikationsthemen:
 
@@ -928,7 +928,7 @@ Der Schüler soll die in der Praxis der Betriebsorganisation häufig anfallenden
 
 Lehrstoff:
 
-- 3. Semester (3 Wochenstunden):
+- 3. Semester:
 
 Organisation:
 
@@ -944,7 +944,7 @@ Projekte:
 
 Einfache Aufgaben aus der Praxis des Sachbearbeiters.
 
-- 4. Semester (3 Wochenstunden):
+- 4. Semester:
 
 Recht:
 
@@ -988,7 +988,7 @@ Der Schüler soll zur Lösung von Aufgaben des Fachgebietes notwendige Programme
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden)
+- 3. Semester:
 
 Standardsoftware:
 
@@ -998,7 +998,7 @@ Telekommunikation:
 
 Datenfernübertragung, Kommunikations- und Datennetze.
 
-- 4. Semester (2 Wochenstunden)
+- 4. Semester:
 
 Informationsbeschaffung:
 
@@ -1018,16 +1018,16 @@ Siehe Anlage 3.
 
 ---------------------------------------------------------------------
 
-*1) Mit Übungen im Laboratorium.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 3 abgewichen werden.
 
-*2) Einschließlich Meß-, Steuerungs- und Regelungstechnik.
+*2) Mit Übungen im Laboratorium.
 
-*3) Einschließlich Projektstudien.
+*3) Einschließlich Meß-, Steuerungs- und Regelungstechnik.
 
-*4) Siehe Anlage 3, Abschnitt Ia.
+*4) Einschließlich Projektstudien.
 
 *5) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-*6) Bei Bedarf ein Kurs zu höchstens 8 Unterrichtseinheiten je Semester, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*6) Der Förderunterricht kann bei Bedarf je Semester für höchstens acht Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 *7) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.

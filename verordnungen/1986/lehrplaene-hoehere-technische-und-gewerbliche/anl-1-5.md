@@ -1,10 +1,12 @@
-Anlage 1.5.4
+Anlage 1.5.2
 
 ------------
 
-LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR TEXTIL-DESIGN
+LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR TEXTILTECHNIK
 
-I. STUNDENTAFEL
+Ausbildungszweig Wirkerei und Strickerei
+
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -26,79 +28,73 @@ I. II. III. IV. V. gruppe
 
 2 Deutsch .............. 3 2 2 2 2 11 (I)
 
-3 Lebende
+3 Lebende Fremdsprache
 
-Fremdsprache *1) ..... 2 2 2 2 2 10 (I)
+(Englisch) ........... 2 2 2 2 2 10 (I)
 
 4 Geschichte und
 
-Sozialkunde........... - - 2 2 - 4 (III)
+Sozialkunde .......... - - 2 2 - 4 (III)
 
 5 Geographie und
 
 Wirtschaftskunde ..... 2 2 - - - 4 (III)
 
-6 Wirtschaftliche
+6 Rechtskunde und
 
-Bildung, Rechtskunde
+Politische Bildung ... - - - - 2 2 III
 
-und Politische Bildung - - - 2 2 4 III
+7 Betriebs- und
 
-7 Leibesübungen ........ 2 2 2 1 1 8 (IVa)
+Volkswirtschaft ...... - 2 2 2 2 8 II
 
-8 Mathematik und
+8 Leibesübungen ........ 2 2 2 1 1 8 (IVa)
+
+9 Mathematik und
 
 angewandte Mathematik 4 3 3 2 - 12 (I)
 
-9 Elektronische
+10 Elektronische
 
 Datenverarbeitung und
 
-angewandte
+angewandte elektronische
 
-elektronische
+Datenverarbeitung .... - 2 2 - - 4 I
 
-Datenverarbeitung .... - 2 - - - 2 I
+11 Darstellende Geometrie
 
-10 Physik und angewandte
+und Technisches Zeichnen 2 2 - - - 4 (I)
 
-Physik ............... 2 2 - - - 4 II
+12 Physik und angewandte
 
-11 Chemie, angewandte
+Physik ............... 2 2 2 - - 6 (II)
+
+13 Chemie, angewandte
 
 Chemie und
 
-Umwelttechnik ........ - 2 - - - 4 II
+Umwelttechnik *2) .... 2 2 3 - - 7 II
 
-12 Stilkunde............. - - 2 2 2 6 III
+14 Mechanische Technologie 3 2 2 2 - 9 (I)
 
-13 Textilmanagement...... - - - - 2 2 II
+15 Elektrotechnik und
 
-14 Textiltechnologie..... 2 2 2 2 2 10 I
+Elektronik ........... - - - 2 4 6 I
 
-15 Gestalten *2) ........ 5 4 4 4 4 21 II
+16 Textiltheorie *3) *4) 5 4 3 6 6 24 I
 
-16 Textildesign ......... 4 4 4 4 4 20 III
+17 Textiltechnologie *3) 3 3 5 10 10 31 I
 
-17 Dessinatur für die
+18 Qualitätssicherung ... - - - - 2 2 I
 
-Weberei *3) .......... 4 4 4 4 4 20 I
+19 Textiltechnische
 
-18 Dessinatur für die
+Untersuchungen *5).... - - - 4 4 8 I
 
-Wirkerei und
+20 Werkstättenlaboratorium - - - 3 3 6 III
 
-Strickerei *3) ....... 4 4 4 4 4 20 I
-
-19 Dessinatur für die
-
-Druckerei *3) ........ - - 2 2 3 7 I
-
-20 Modegestaltung und
-
-Schnittkonstruktion .. - - 2 2 2 6 IVb
-
-21 Atelier und Werkstätte 2 3 3 3 4 15 Va
+21 Werkstätte ........... 8 8 8 - - 24 (Va)
 
 ---------------------------------------------------------------------
 
@@ -112,49 +108,49 @@ den III. bzw. in den V. Jahrgang.
 
 Wochenstunden Lehrver-
 
-Freigegenstände *7) pflich-
+Freigegenstände pflich-
 
-Jahrgang Summe tungs-
+Jahrgang tungs-
 
 I. II. III. IV. V. gruppe
 
 ---------------------------------------------------------------------
 
-Stenotypie ............... 2 2 - - - 4 (V)
+Stenotypie .............. 2 2 - - - (V)
 
 Zweite lebende
 
-Fremdsprache *1) *4) (...) - - 3 3 3 9 (I)
+Fremdsprache *6) (.....) - - 3 3 3 (I)
 
-Betriebswirtschaft ....... - - - - 2 2 II
-
-Aktuelle Fachgebiete
-
-*5) (.....) .............. - - 2 2 2 6 I-VI
+REFA-Grundkurs, Teil A .. - - - - 2 I
 
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen *7)
+Wochenstunden Lehrver-
+
+Unverbindliche Übungen pflich-
+
+Jahrgang tungs-
+
+I. II. III. IV V. gruppe
 
 ---------------------------------------------------------------------
 
-Leibesübungen ... (bis zu) 2 2 2 3 3 12 (IVa)
+Leibesübungen ... (bis zu) 2 2 2 3 3 (IVa)
 
 ---------------------------------------------------------------------
 
-Förderunterricht *7)
+Förderunterricht
 
 ---------------------------------------------------------------------
 
-Deutsch .................. *6) (I)
+Deutsch ................. *7) (I)
 
-Lebende
-
-Fremdsprache (......) .... *6) (I)
+Lebende Fremdsprache .... *7) (I)
 
 Mathematik und angewandte
 
-Mathematik ............... *6) (I)
+Mathematik .............. *7) (I)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -168,11 +164,13 @@ IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE;
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+UNTERRICHTSGEGENSTÄNDE AUFTEILUNG DES LEHRSTOFFES
 
-GRUNDSÄTZE
+AUF DIE EINZELNEN SCHULSTUFEN
+
+DIDAKTISCHE GRUNDSÄTZE
 
 A. PFLICHTGEGENSTÄNDE
 
@@ -180,15 +178,17 @@ A. PFLICHTGEGENSTÄNDE
 
 Siehe Anlage 1.
 
-- 3. LEBENDE FREMDSPRACHE
+3. LEBENDE FREMDSPRACHE
+
+(Englisch)
 
 Siehe Anlage 1.
 
 - 4. GESCHICHTE UND SOZIALKUNDE
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Im übrigen siehe Anlage 1.
 
@@ -196,783 +196,389 @@ Im übrigen siehe Anlage 1.
 
 Siehe Anlage 1.
 
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
+- 6. RECHTSKUNDE UND POLITISCHE BILDUNG
+
+Siehe Anlage 1.5.1.
+
+- 7. BETRIEBS- UND VOLKSWIRTSCHAFTSLEHRE
+
+Siehe Anlage 1.5.1.
+
+8. LEIBESÜBUNGEN
 
 Siehe Anlage 1.
 
-7. LEIBESÜBUNGEN
-
-Siehe Anlage 1.
-
-- 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+- 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 
 Siehe Anlage 1.2.1.
 
-- 9. ELEKTRONISCHE DATENVERARBEITUNG
+- 10. ELEKTRONISCHE DATENVERARBEITUNG
 
 UND ANGEWANDTE ELEKTRONISCHE
 
 DATENVERARBEITUNG
 
-Siehe Anlage 1.2.1.
+Siehe Anlage 1.3.1.
 
-- 10. PHYSIK UND ANGEWANDTE PHYSIK
+- 11. DARSTELLENDE GEOMETRIE UND
+
+TECHNISCHES ZEICHNEN
+
+Siehe Anlage 1.5.1.
+
+- 12. PHYSIK UND ANGEWANDTE PHYSIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll Vorgänge exakt beobachten und beschreiben können. Er soll die kausalen Zusammenhänge physikalischer Vorgänge beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten ableiten und erklären können.
-
-Er soll in den für das Fachgebiet wichtigen Teilbereichen der Physik grundlegende Kenntnisse besitzen.
+Siehe Anlage 1.3.1.
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
-Allgemeine Physik:
+Siehe Anlage 1.3.1.
 
-Aufgaben und Arbeitsweise der Physik. Gesetzliche Meßeinheiten.
+II. Jahrgang:
 
-Internationales Einheitensystem (SI).
+Siehe Anlage 1.3.1.
 
-Mechanik:
+III. Jahrgang:
 
-Punktmechanik (Kraftbegriff, Translation, Rotation, Impulssatz, Energieerhaltungssatz, Arbeit, Leistung, Wirkungsgrad). Hydro- und Aeromechanik.
-
-Wärme:
-
-Temperaturbegriff (Ausdehnung von Festkörpern, Flüssigkeiten und Gasen, Zustandsgleichungen des idealen Gases, Wärme als Energieform, Hauptsätze der Wärmelehre, Wärmeübertragung, Aggregatzustände, Luftfeuchtigkeit).
-
-II. Jahrgang (2 Wochenstunden):
-
-Schwingungen und Wellen:
-
-Mechanische Wellen. (Wasserwellen, Schallwellen, physiologische Akustik). Elektromagnetische Wellen.
-
-Optik:
-
-Strahlenoptik. Wellenoptik. Farben. Fotometrie.
-
-Elektrizität:
-
-Ladung, elektrisches Feld. Spannung, Strom, Arbeit, Leistung. Elektrizitätsleitung in Festkörpern, Flüssigkeiten und Gasen.
+Siehe Anlage 1.5.1.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf die Aufgaben der Fachrichtung.
+Siehe Anlage 1.5.1.
 
-Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen von dem experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von Erläuterungen der gewonnenen Erkenntnisse anhand von Beispielen.
+- 13. CHEMIE, ANGEWANDTE CHEMIE UND
 
-- 11. CHEMIE, ANGEWANDTE CHEMIE
+UMWELTTECHNIK
 
-UND UMWELTTECHNIK
+Siehe Anlage 1.5.1.
+
+- 14. MECHANISCHE TECHNOLOGIE
+
+Siehe Anlage 1.5.1.
+
+- 15. ELEKTROTECHNIK UND ELEKTRONIK
+
+Siehe Anlage 1.5.1.
+
+16. TEXTILTHEORIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
+Siehe Anlage 1.5.1.
 
-Der Schüler soll Strukturen im Aufbau der Materie erkennen und beschreiben können. Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe sowie deren Auswirkungen auf die Umwelt kennen.
+I. Jahrgang:
 
-Lehrstoff:
+Siehe Anlage 1.5.1.
 
-I. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
-Begriffe und Gesetze:
+Siehe Anlage 1.5.1.
 
-Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl; Protolyse; Ph-Wert; Redoxreaktion, Elektrolyse, Energieverhältnisse chemischer Reaktionen. Stöchiometrische Gesetze und einfache Berechnungen.
+III. Jahrgang:
 
-Anorganische Chemie:
+Maschentechnik:
 
-Metalle, Nichtmetalle (Silikate, Phosphate), textile Werk- und Hilfsstoffe, Wasser, Bleichmittel, Waschmittel; Luft.
+Gemusterte Grundbindungsarten in Rechts/Links, Rechts/Rechts und Links/Links, Henkelbildung, Unterlegung, Aufbau- und Patroniersysteme, Maschenbildungsvorgänge in Einfadentechnik.
 
-II. Jahrgang (2 Wochenstunden):
+Herstelldatenermittlung:
 
-Organische Chemie:
+Analyse von Rechts/Links und Rechts/Rechts Einfaden-Kuliergewirken und -gestricken.
 
-Kohlenwasserstoffe (molekularer Aufbau, Nomenklatur; Rohstoffbasis); in organischen Werkstoffen des Fachgebietes enthaltene funktionelle Gruppen; Kunststoffe (molekularer Aufbau, Eigenschaften); Organische Werkstoffe (Fasern, Tenside, Avivagen) und Hilfsstoffe.
+IV. Jahrgang:
 
-Umwelttechnik:
+Maschentechnik:
 
-Luft-, Wasser-, Abwässer- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung). Sondermüll. Biologisch gefährliche Stoffe am Arbeitsplatz. Feuerlöschmittel. Abfallverwertung. Sozial- und wirtschaftspolitische Aspekte (Verursacherprinzip;
+Rechts/Links und Rechts/Rechts Einfaden-Kuliergewirke und -gestricke, Fang- und Perlfangtechnik, Versatztechnik und -schematik, Umhängetechnik, Mustertechnik auf Hochfuß- und Mehrschloß-Flachstrickmaschinen. Jacquardmustertechnik. EDV-unterstütztes Dessinieren.
 
-Interessenkonflikte).
+Glatte und gemusterte Rechts/Links-Kettengewirke mit zwei oder mehr
+
+Legeschienen:
+
+Aufbau, Bindungstechnik- und Patronierungssysteme.
+
+Herstelldatenermittlung:
+
+Analysen von Rechts/Links und Rechts/Rechts Einfaden-Kuliergewirken und -gestricken sowie Rechts/Links-Kettengewirken, Kalkulationen.
+
+V. Jahrgang:
+
+Maschentechnik:
+
+Rechts/Rechts und Links/Links Einfaden-Kuliergewirke und -gestricke. Rechts/Links und Rechts/Rechts Kettengewirke, Mustertechniken (Preß-, Futter-, Filet- und Fallblech-Bindungstechniken), Aufbau- und Patronierungssysteme.
+
+Herstelldatenermittlung:
+
+Analyse von Rechts/Links und Rechts/Rechts Kettengewirken sowie Rechts/Rechts und Links/Links Einfaden-Kulierwaren.
+
+Kalkulation:
+
+Leistungs- und Kapazitätsberechnungen, Terminplanung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, die erforderlichen Versuche, vor allem im II. Jahrgang, durch audiovisuelle Hilfsmittel zu unterstützen.
+Siehe Anlage 1.5.1.
 
-12. STILKUNDE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer und schöpferischer Situation im Verlauf der europäischen Geschichte definieren und interpretieren können. Er soll die Wesenszüge der Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst und dem Design, die Entstehung der Produkte und Techniken im Fachgebiet sowie das Kunstfachvokabular kennen und auf Aufgaben der Praxis anwenden können. Er soll typische Formelemente erfassen und zeichnerisch darstellen können.
-
-Der Schüler soll Produkte des Fachgebietes nach künstlerischen, kunsthandwerklichen und technischen Kriterien beurteilen können.
-
-Lehrstoff:
-
-III. Jahrgang (2 Wochenstunden):
-
-Theorie der Kunst:
-
-Einteilung, Begriffe. Sonderstellung des Kunstgewerbes.
-
-Gestaltungsprinzipien, Techniken und Produkte:
-
-Altertum (Anfänge; Orient, Ägypten, Kreta; Griechenland, Rom); Altchristliche Kultur, Byzanz, Kopten. Wechselbeziehungen zur bildenden Kunst, Architektur, Textilgeschichte, Mode und zur Sozialgeschichte.
-
-IV. Jahrgang (2 Wochenstunden):
-
-Theorie der Kunst:
-
-Gegensätze, Übergänge.
-
-Gestaltungsprinzipien, Techniken und Produkte:
-
-Mittelalter (Karolingische Kunst, Romanik. Gotik); 16. bis 18. Jahrhundert (Renaissance. Barock, Rokoko, Empire). Wechselbeziehungen zur bildenden Kunst, Architektur, Textilgeschichte, Mode und zur Sozialgeschichte.
-
-V. Jahrgang (2 Wochenstunden):
-
-Gestaltungsprinzipien. Techniken und Produkte:
-
-19./20. Jahrhundert (Strömungen des 19. Jahrhunderts. Klassizismus, Romantik, Realismus. Idealismus, Historismus, Impressionismus, Jugendstil, Wiener Werkstätte; Klassische Moderne; Gegenwart). Wechselbeziehungen zur bildenden Kunst, Architektur, Textilgeschichte, Mode und zur Sozialgeschichte.
-
-Geschmacksbildung:
-
-Künstlerische und kunsthandwerkliche Kriterien.
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst, Design und Technik im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
-
-Der Komplexität der Geschichte der Orientteppicherzeugung entsprechend, empfiehlt sich die ausführliche Behandlung dieses Themas in Form von Längsschnitten.
-
-Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen, technischen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht.
-
-Das Verständnis für die selbständige Betrachtung und Interpretation eines Kunstwerkes soll geweckt und als Anregung für das moderne Kunstschaffen angewandt werden.
-
-Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern der Pflichtgegenstände „Geschichte und Sozialkunde'' sowie der technischen und angewandten künstlerischen Unterrichtsgegenstände.
-
-13. TEXTILMANAGEMENT
+17. TEXTILTECHNOLOGIE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll an den für das Textildesign bedeutsamen unternehmerischen Entscheidungen unter Berücksichtigung der Gegebenheiten des Textilmarktes mitwirken können.
+Der Schüler soll die Anforderungen an textile Flächen kennen. Er soll die Verfahren der Wirkerei und Strickerei sowie die gebräuchlichsten Verfahren anderer Bereiche der textilen Produktion kennen und einschlägige Berechnungen durchführen können.
+
+Der Schüler soll für eine gegebene Aufgabenstellung das nach Tauglichkeit und Wirtschaftlichkeit geeignetste Produktionsverfahren und die dazu erforderlichen Maschinen auswählen sowie entsprechende Arbeitsvorschriften ausarbeiten können.
 
 Lehrstoff:
 
-V. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
-Marktforschung:
+Siehe Anlage 1.5.1.
 
-Auswertung und Interpretation von Marktdaten. Werbepsychologie.
+II. Jahrgang:
 
-Trend- und Prognosenerstellung.
+Siehe Anlage 1.5.1.
 
-Unternehmensführung:
+III. Jahrgang:
 
-Berücksichtigung gesamtwirtschaftlicher, sozialer und umwelttechnischer Aspekte sowie der aktuellen branchenspezifischen Geschmacks- und Marktlage. Managementmethoden. Modelle für die systematische marktgerechte Entwicklung textiler Produkte.
+Rundwirkmaschinen:
 
-Didaktische Grundsätze:
+Bauarten, Baugruppen, Elemente, Maschenbildung,
 
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für verbraucher- und marktorientiertes Handeln. Hiefür ist die Verbindung zu den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Textildesign'' besonders nützlich.
+Mustervorrichtungen.
 
-14. TEXTILTECHNOLOGIE
+Flachwirkmaschinen:
 
-Bildungs- und Lehraufgabe:
+Baugruppen, Elemente, Bewegungseinrichtungen, Maschenbildung,
 
-Der Schüler soll die Anforderungen an textile Flächen kennen. Er soll die Verfahren zur Herstellung textiler Zwischen- und Endprodukte unter Berücksichtigung der Vorprodukte kennen. Er soll die Voraussetzungen zur Abstimmung von Designs auf das jeweilige Produktionsverfahren kennen.
+Mustervorrichtungen.
 
-Lehrstoff:
+Flachstrickmaschinen:
 
-I. Jahrgang (2 Wochenstunden):
+Handflachstrickmaschinen, Flachstrickautomaten (mechanisch gesteuert).
 
-Faserstoffe:
+IV. Jahrgang:
 
-Gewinnung, Eigenschaften, Einsatzkriterien.
+Schäranlagen:
 
-Weberei:
+Teilbaum- und Breitschärmaschinen mit Zusatzeinrichtungen.
 
-Vorbereitungsarbeiten, Webverfahren, Funktionsgruppen der Webmaschine.
+Kettenwirkmaschinen:
 
-Wirkerei und Strickerei:
+Kettenwirkautomaten und Raschelmaschinen, Baugruppen,
 
-Maschenbildende Elemente, Maschenbildungsvorgänge, Aufbau und Funktion von Strick- und Wirkmaschinen.
+Maschenbildung, Mustervorrichtungen).
 
-II. Jahrgang (2 Wochenstunden):
+Flachstrickmaschinen:
 
-Garne:
+Mehrsystemige Flachstrickautomaten (elektronisch gesteuert),
 
-Garnarten, Konstruktionsdaten, Einsatzbereiche.
+Mustervorbereitungsanlagen.
+
+Rundstrickmaschinen:
+
+Einfonturige Rundstrickmaschinen, Ripp- und Interlockmaschinen,
+
+Doppelzylindermaschinen.
+
+V. Jahrgang:
+
+Flachstrickmaschinen:
+
+Spezielle Musterungstechniken auf elektronisch gesteuerten Flachstrickautomaten; Ausarbeiten von Strickprogrammen auf Mustervorbereitungsanlagen.
+
+Rundstrickmaschinen:
+
+Spezielle Mustereinrichtungen (Maschinenübertragung, Farbwechsel, Plüsch, Pelz).
+
+Spezialwirkmaschinen:
+
+Sonderbauformen, Rundwirkmaschinen, Cottonmaschinen, Kettenwirkmaschinen (Steuerung, Einstell- und Mustermöglichkeiten).
+
+Häkelgalonmaschinen:
+
+Baugruppen, Elemente, Maschenbildung, Mustereinrichtungen. Nähwirktechnik, maschinelle Stickerei, Flechttechnik und Bobinettechnik:
+
+Ausgangsstoffe, Technologien, Maschinenarten, Produkte.
+
+Vliestechnik:
+
+Verfahren, Verfestigung, Ausrüstung, Produkte und Anwendungen.
 
 Spinnerei:
 
-Faseraufbereitung, Spinnverfahren (Verzugs-, Teilungs- und Open-End-Spinnerei). Zwirnen. Spulen.
+Verfahren und Maschinen, Erzeugnisse (Arten, Eigenschaften, Einsatz in Wirkerei und Strickerei).
 
-III. Jahrgang (2 Wochenstunden):
+Weberei:
 
-Veredlung:
+Verfahren und Maschinen, Eigenschaften und Einsatz von Webwaren.
 
-Vorbehandlung, Bleichen, Färben, Appretur.
+Tuftingtechnik:
 
-Textildruck:
+Ausgangsstoffe (Trägermaterial, Polgarne), Tuftingmaschinen,
 
-Druckarten, Druckverfahren; Druckpastenherstellung;
-
-Drucknachbehandlung.
-
-Textilpflege:
-
-Maschinen und Einrichtungen. Pflegekennzeichenverordnung.
-
-IV. Jahrgang (2 Wochenstunden):
-
-Spezielle Textiltechniken:
-
-Vliestechnik, Tuftingtechnik, Nähwirktechnik, Stickerei,
-
-Flechttechnik, Bobinettechnik.
+Mustereinrichtungen.
 
 Konfektionstechnik:
 
-Schnittplanung, Zuschneidetechnik, Nähtechnik, Ausfertigung.
+Schnittplanung, Texographie, Bildschirmplanung. Lege- und Zuschneidetechnik, Legemöglichkeiten, Legetische, Legewagen, Zuschneidegeräte, automatisches Zuschneiden, Stanzen. Fixierpressen, Tisch- und Durchlauffixierpressen, Einlagestoffe (Arten, Anwendung). Nähmaschinen, Spezialnähmaschinen und Automaten für die Verarbeitung von Web- und Maschenwaren, Sticharten. Bügelmaschinen, Handbügeltische, Bügelpressen, Verpackung.
 
-V. Jahrgang (2 Wochenstunden):
+Prozeßdatenerfassung und Prozeßsteuerung:
 
-Qualitätskontrolle:
+Produktions- und Kapazitätsplanung, Terminplanung, EDV-unterstützte
 
-Erkennen von Fehlern und Fehlerursachen, Reklamationsbearbeitung; Qualitätsabstimmung zwischen Produktionsstufen. Methoden der statistischen Qualitätskontrolle.
-
-Produktionsverfahren:
-
-Wirtschaftliche Aspekte. Umsetzung von Mustertechniken. EDVgestützte Informationsverarbeitung (Maschinensteuerung, Prozeßdatenauswertung).
+Datenerfassung, Produktionsüberwachung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis der Musterumsetzung und der Produktgestaltung. Zur Vermeidung von Doppelgleisigkeiten ist die Abstimmung mit den Pflichtgegenständen „Dessinatur für die Weberei'', „Dessinatur für die Wirkerei und Strickerei'', Dessinatur für die Druckerei'', „Modegestaltung und Schnittkonstruktion'' sowie „Atelier und Werkstätte'' erforderlich.
+Siehe Anlage 1.5.1.
 
-15. GESTALTEN
+18. QUALITÄTSSICHERUNG
+
+Siehe Anlage 1.5.1.
+
+19. TEXTILTECHNISCHE
+
+UNTERSUCHUNGEN
+
+Siehe Anlage 1.5.1.
+
+- 20. WERKSTÄTTENLABORATORIUM
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll individuell erarbeitete Farb- und Formgebung auf Textilien anwenden können. Er soll Gestaltungskonzepte analysieren und eigenständige Gestaltungskonzepte verwirklichen können. Er soll in künstlerischen Belangen sensibel, flexibel und kritisch reagieren.
-
-Der Schüler soll die elektronische Datenverarbeitung für kreative Zwecke nützen können.
+Siehe Anlage 1.5.1.
 
 Lehrstoff:
 
-I. Jahrgang (5 Wochenstunden):
+IV. Jahrgang:
 
-Darstellungstechniken:
+Stoffgebiet Planung:
 
-Darstellungsmittel, -techniken.
+Einzelstücke oder Kleinserien mit Schwerpunkt Strickerei (Musterentwurf; Maschine; Materialauswahl unter Berücksichtigung der Modetendenz und Verkaufsfähigkeit; Produktionsablauf).
 
-Formen:
+Stoffgebiet Produktion:
 
-Linien, Flächen, Erfassen und Darstellen symmetrischer und freier
+Musterprobe mit den erforderlichen technischen Einstellungen; Vorbereitung spezieller Mustereinrichtungen; Festigkeit. Erstellung der Arbeitsvorschrift einschließlich notwendiger Berechnungen. Arbeitsvorbereitung (Bereitstellung der notwendigen Maschinen und der benötigten Materialmenge; Personalbedarf). Überwachung des Produktionsablaufs einschließlich Konfektion und Ausfertigung (Waren- und Maßkontrollen).
 
-Formen (Grundriß, Aufriß, Schrägriß). Detaildurchbildung von
+Stoffgebiet Endprodukt:
 
-Naturstudien, Vereinfachung.
+Warenkontrolle (Fehleridentifizierung, Fehlerursachen) und Verbesserungen an Einzelstücken und Kleinserien.
 
-Farben:
+V. Jahrgang:
 
-Farbgebung, Ordnung der Farben.
+Stoffgebiet Planung:
 
-Komposition:
+Metragen oder Großserien in der Wirkerei und Strickerei (Musterentwurf; Maschinenart; Materialauswahl); Kollektionserstellung unter Berücksichtigung von Modetrend und Verkaufsfähigkeit, Produktionsablauf.
 
-Harmonische Gruppen.
+Stoffgebiet Produktion:
 
-II. Jahrgang (4 Wochenstunden):
+Musterentwicklung unter Berücksichtigung der technischen Möglichkeiten der einzelnen Maschinengruppen (Einstellung, Festigkeit, Qualität). Erstellung der Arbeitsvorschrift einschließlich der notwendigen Berechnungen. Arbeitsvorbereitung (Maschinen; Material; Personal). Überwachung des Produktionsablaufs einschließlich Konfektion (Waren- und Maßkontrollen. Beseitigung von Fehlerquellen).
 
-Komposition:
+Stoffgebiet Endprodukt:
 
-Rhythmische Wiederholung, Reihung. Aufbau dekorativer Formen- und Farbengruppen auf Grund von Naturstudien und eigenen Ideen. Einfühlen in textile Formelemente Raumlösungen. Perspektive (Fluchtpunktbegriff, Meßpunkte, Schatten).
+Waren- und Qualitätskontrolle sowie Qualitätsverbesserung an
 
-Farben:
-
-Spektrum, Doppelspektrum, Licht und Farbe. Additive und subtraktive
-
-Farbmischung.
-
-III. Jahrgang (4 Wochenstunden):
-
-Formen:
-
-Erfassen und Darstellen der Proportionen des menschlichen Körpers
-
-in einfacher Linienführung.
-
-Farben:
-
-Farbreize und Farbempfindungen.
-
-Komposition:
-
-Hell-Dunkel Studien. Farbkontraste.
-
-IV. Jahrgang (4 Wochenstunden):
-
-Darstellungstechniken:
-
-Aktzeichnen in verschiedenen Techniken.
-
-Formen:
-
-Erfassen und Darstellen von Verkürzungen Darstellen der Figur in Bewegung. Erfassen der typischen Linienführung und Anwendung im
-
-bildnerischen Ausdruck. Raumgestaltung.
-
-Komposition:
-
-Abstraktion von Naturstudien.
-
-V. Jahrgang (4 Wochenstunden)
-
-Darstellungstechniken:
-
-Moderne Hilfsmittel und Techniken.
-
-Komposition:
-
-Architektur im Zusammenhang mit Raumgestaltung. Komposition nach
-
-eigenen Entwürfen. Analyse von Kunstwerken. Geschmacksbildung.
-
-Farbe:
-
-Anwendungen.
+Meterware und Großserien; Materialmanipulation.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der Praxis des Fachgebietes sowie die Förderung der individuellen Begabung und Auffassung der Schüler durch entsprechende Aufgabenstellung des Studiums in der Natur und am Aktmodell. Zwecks rechtzeitiger Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern der Pflichtgegenstände „Stilgeschichte'' und „Textildesign'' wichtig.
+Siehe Anlage 1.5.1.
 
-Bildmaterial sowie der Besuch von Ausstellungen und Vorführungen erhöhen die Anschaulichkeit des Unterrichtes.
-
-16. TEXTILDESIGN
+21. WERKSTÄTTE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll textile Entwürfe unter Berücksichtigung modischer und wirtschaftlicher Aspekte sowie der technischen Durchführbarkeit ausarbeiten und zu Kollektionen zusammenfassen können.
+Der Schüler soll die in der Textiltechnik verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben können. Er soll die in der Wirkerei und Strickerei verwendeten Maschinen einstellen und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Roh- und Hilfsstoffe kennen.
 
-Der Schüler soll bei der Entwicklung seiner Vorstellungen und bei der Rapportgestaltung die elektronische Datenverarbeitung anwenden können.
-
-Lehrstoff:
-
-I. Jahrgang (4 Wochenstunden):
-
-Komposition:
-
-Farb- und Formenkomposition. Reziproke Flächenteilungen.
-
-Rapportieren.
-
-Weberei:
-
-Einsystemige Schaft- und Jacquardmuster.
-
-Wirkerei und Strickerei:
-
-Ein- und mehrfärbige bindungstechnisch gemusterte Designs.
-
-Freizeitbekleidung.
-
-II. Jahrgang (4 Wochenstunden):
-
-Weberei:
-
-Einsystemige Schaft- und Jacquardmuster. Musterbildung gemäß den Materialeigenschaften, der Bindungstechnik und der Farbe.
-
-Strickerei:
-
-Rundstrickware. Oberbekleidung.
-
-Druckerei:
-
-Ein- und mehrfärbige Drucke. Kolorieren.
-
-III. Jahrgang (4 Wochenstunden):
-
-Weberei:
-
-Mehrsystemige Jacquardwaren (Damen- und Herrenoberbekleidung).
-
-Wirkerei:
-
-Bindungsgemusterte Kettenwirkware.
-
-Druckerei:
-
-Mehrfärbige Drucke in verschiedenen Techniken. Rapportgestaltung
-
-und Farbstellungen.
-
-IV. Jahrgang (4 Wochenstunden):
-
-Weberei:
-
-Mehrsystemige Jacquardwaren (Darstellung von Bindungsstrukturen).
-
-Heimtextilien. Raumgestaltung.
-
-Wirkerei und Strickerei:
-
-Maschenware in Jacquardtechnik. Heimtextilien.
-
-Druckerei:
-
-Effektmöglichkeiten der Drucktechnik.
-
-V. Jahrgang (4 Wochenstunden):
-
-Weberei:
-
-Mehrsystemige Spezialjacquardwaren (Dekor, Gobelin, Teppiche).
-
-Wirkerei:
-
-Kettenwirkware für Spitzen und Gardinen.
-
-Druckerei:
-
-Großrapportige Entwürfe mit komplexen Effekten.
-
-Didaktische Grundsätze:
-
-Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit in der Praxis des Fachgebietes und der Beitrag zur Integration textilgeschichtlicher und aktueller Komponenten. Den Anforderungen der Praxis entsprechend, empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung.
-
-Zwecks rechtzeitiger Erarbeitung von Textildesigns für die Pflichtgegenstände der Dessinatur sowie für die Pflichtgegenstände „Angewandtes künstlerisches Gestalten'' und „Atelier und Werkstätte'' empfiehlt sich die Absprache mit den Lehrern dieser Pflichtgegenstände.
-
-- 17. DESSINATUR FÜR DIE WEBEREI
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll aus Entwürfen selbständig unter Berücksichtigung modischer und wirtschaftlicher Aspekte fertigungsgerechte textiltechnische Zeichnungen für die Weberei anfertigen können.
-
-Der Schüler soll die elektronische Datenverarbeitung in der Musterumsetzung anwenden können.
+Der Schüler soll facheinschlägige Erzeugnisse nach Fachzeichnungen herstellen sowie facheinschlägige Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können. Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
-
-Grundbindungen:
-
-Patronen; Schnitte. Webschema. Gewebedaten (Einstellung;
-
-Garnfeinheiten, Gewicht; Einsatzbereiche, Handelsbezeichnungen).
-
-Patronieren:
-
-Übertragen von Mustern auf verschiedene Linienpapiereinteilungen;
-
-Darstellungsmittel, Darstellungstechnik. Rapportanschlüsse.
-
-II. Jahrgang (4 Wochenstunden):
-
-Schafttechnik:
-
-Bindungsaufbau einsystemiger Gewebe. Einstellungs- und Verbrauchsberechnungen.
-
-Jacquardtechnik:
-
-Ausführung von Entwürfen in einsystemiger Musterungstechnik.
-
-Einstellungs- und Verbrauchsberechnungen.
-
-Analyse:
-
-Einsystemige Gewebe (Dekomposition; Einsatzbereiche,
-
-Handelsbezeichnungen).
-
-III. Jahrgang (4 Wochenstunden):
-
-Jacquardtechnik:
-
-Ausführung von Entwürfen in zweisystemiger Musterungstechnik. Bindungskombinationen mit der Schafttechnik. Darstellungsformen, Gewebeschnitte, Leseweisen.
-
-Analyse:
-
-Zweisystemige Gewebe (Dekomposition; Einsatzbereiche,
-
-Handelsbezeichnungen).
-
-IV. Jahrgang (4 Wochenstunden):
-
-Jacquardtechnik:
-
-Ausführung von Entwürfen in drei und mehrsystemiger Musterungstechnik (Schuß- und Kettdouble. Doppelgewebe, figurierte Hohlgewebe).
-
-Analyse:
-
-Drei- und mehrsystemige Gewebe (Dekomposition; Einsatzbereiche,
-
-Handelsbezeichnungen).
-
-V. Jahrgang (4 Wochenstunden):
-
-Jacquardtechnik:
-
-Ausführung von Entwürfen für mehrchorige Möbel- und Dekorstoffe,
-
-Gobelins. Samte und Teppiche.
-
-Jacquardkartenschlagen:
-
-EDV-gerechte Umsetzung von Entwürfen und Anfertigung von Patronen.
-
-Analyse:
-
-Mehrchorige Jacquardgewebe (Dekomposition; Einsatzbereiche, Handelsbezeichnungen).
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Den Anforderungen der Praxis entsprechend empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung. Besonders nützlich ist die Verbindung zu den Pflichtgegenständen „Textiltechnologie'', „Textildesign'', „Modegestaltung und Schnittkonstruktion'' und „Atelier und Werkstätte''.
-
-Das durchschnittliche Ausmaß der Übungen beträgt in jedem Jahrgang 2 Wochenstunden.
-
-- 18. DESSINATUR FÜR DIE
-
-WIRKEREI UND STRICKEREI
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll aus Entwürfen selbständig unter Berücksichtigung modischer und wirtschaftlicher Aspekte fertigungsgerechte textiltechnische Zeichnungen für die Wirkerei und Strickerei anfertigen und die Auswirkungen der Bindung auf die Eigenschaften der Ware kennen.
-
-Der Schüler soll die elektronische Datenverarbeitung in der Musterumsetzung anwenden können.
-
-Lehrstoff:
-
-I. Jahrgang (4 Wochenstunden):
-
-Grundbindungen der Wirk- und Stricktechnik:
-
-Fachtechnische Darstellung in Warenbild und Patrone; Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
-
-Patronieren:
-
-Ausarbeitung von Mustervorstellungen im Warenbild, Strich- und Kästchenpatrone; Teilreihenpatrone.
-
-II. Jahrgang (4 Wochenstunden):
-
-Bindungen für Rechts/Links-, Rechts/Rechts- und Links/Links-Gestricke:
-
-Fachtechnische Darstellung in Warenbild und Patrone. Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
-
-Patronieren:
-
-Ausführung von Entwürfen für Flach- und Rundstrickerei.
-
-III. Jahrgang (4 Wochenstunden):
-
-Bindungen für kleinrapportige Rechts/Links-Kettengewirke:
-
-Fachtechnische Darstellung in Warenbild und Patrone; Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
-
-Patronieren:
-
-Ausführung von Entwürfen für kleinrapportige Kettengewirke.
-
-IV. Jahrgang (4 Wochenstunden):
-
-Spezialtechniken:
-
-Versatzschematik; Umhängetechnik; Jacquardmustertechnik. Fachtechnische Darstellung in Warenbild und Patrone; Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche Handelsbezeichnungen).
-
-Patronieren:
-
-Ausführung von Entwürfen in den Spezialtechniken.
-
-V. Jahrgang (4 Wochenstunden):
-
-Bindungen für großrapportige Rechts/Links-Kettengewirke:
-
-Preß; Filet; Fallblech; Jacquardtechnik. Fachtechnische Darstellung in Warenbild und Patrone. Analyse (Rapporte, Feinheit, Festigkeit, Warengewicht; Einsatzbereiche, Handelsbezeichnungen).
-
-Patronieren:
-
-Ausführung von Entwürfen für großrapportige Rechts/Links-Kettengewirke.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Den Anforderungen der Praxis entsprechend, empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung. Besonders nützlich ist die Verbindung zu den Pflichtgegenständen „Textiltechnologie'', „Textildesign''; „Modegestaltung und Schnittkonstruktion'' und „Atelier und Werkstätte''.
-
-Das durchschnittliche Ausmaß der Übungen beträgt in jedem Jahrgang 2 Wochenstunden.
-
-- 19. DESSINATUR FÜR DIE DRUCKEREI
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll aus Entwürfen selbständig, unter Berücksichtigung modischer und wirtschaftlicher Aspekte, fertigungsreife und EDVgerechte textiltechnische Zeichnungen für die Druckerei anfertigen können.
-
-Lehrstoff:
-
-III. Jahrgang (2 Wochenstunden):
-
-Folien für einfärbige Drucke:
-
-Punkte, Linien, Flächen.
-
-Folien für mehrfärbige Drucke:
-
-Punkte, Linien, Flächen.
-
-IV. Jahrgang (2 Wochenstunden):
-
-Vervielfältigungen:
-
-Manuelle und fotografische Verfahren.
-
-Effekte:
-
-Rasterungen, Aquarellieren.
-
-V. Jahrgang (3 Wochenstunden):
-
-Vervielfältigungen:
-
-EDV-unterstützte Verfahren.
-
-Effekte:
-
-Kombination mit fotografischen Verfahren.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis des Fachgebietes. Den Anforderungen der Praxis entsprechend, empfiehlt sich der weitgehende Einsatz der elektronischen Datenverarbeitung. Besonders nützlich ist die Verbindung zu den Pflichtgegenständen „Textiltechnologie'', „Textildesign'', „Modegestaltung und Schnittkonstruktion'' und „Atelier und Werkstätte''.
-
-Im V. Jahrgang beträgt das durchschnittliche Ausmaß der Übungen 2 Wochenstunden.
-
-20. MODEGESTALTUNG UND
-
-SCHNITTKONSTRUKTION
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die modischen Einsatzbereiche von Stoffen kennen. Er soll Modeentwürfe konzipieren und in verschiedenen Techniken ausführen können.
-
-Der Schüler soll Modell und Schnitt aufeinander abstimmen können.
-
-Lehrstoff:
-
-III. Jahrgang (2 Wochenstunden):
-
-Modegestaltung:
-
-Modische Darstellung von Halb- und Ganzfigurinen.
-
-Schnittkonstruktion:
-
-Grundschnittgestaltung.
-
-IV. Jahrgang (2 Wochenstunden):
-
-Modegestaltung:
-
-Modegrafische, figurale Darstellungen. Modeentwürfe für
-
-selbstentworfene Textildesigns.
-
-Schnittkonstruktion:
-
-Modische Abwandlungen von Grundschnitten.
-
-V. Jahrgang (2 Wochenstunden):
-
-Modegestaltung:
-
-Kollektionsaufbau.
-
-Schnittkonstruktion:
-
-Schnittentwicklungen für Eigenentwürfe.
-
-Didaktische Grundsätze:
-
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für die schnittechnische Umsetzbarkeit von Modeentwürfen. Im Themenbereich „Figurale Darstellungen'' ist es nützlich, an Vorkenntnisse aus dem Pflichtgegenstand „Angewandtes künstlerisches Gestalten'' anzuknüpfen.
-
-- 21. ATELIER UND WERKSTÄTTE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll die im Ausbildungszweig verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben können.
-
-Der Schüler soll facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
-
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
-
-Lehrstoff:
-
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Grundausbildung:
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung.
+Werkstättenbetrieb, Werkstättenordnung, Sicherheitsvorschriften. Handhabung und Kontrolle von Textil- und Hilfsmaterialien in der Spinnerei, Weberei, Wirkerei, Strickerei und Konfektion. Handhabung, Montage und Instandhaltung der verwendeten Maschinen, Geräte und Werkzeuge; Metallbearbeitung (Messen, Anreißen, Körnen; Feilen, Schleifen, Meißeln, Sägen, Bohren; Gewindeschneiden; Weich- und Hartlöten, Härten).
+
+Spinnerei:
+
+Funktionselemente und Fehlerquellen. Arbeitsvorgänge.
 
 Weberei:
 
-Vorbereitungsarbeiten. Einziehen. Weben auf Handwebstühlen.
+Funktionen des Webvorganges. Vorbereiten von Kette und Schuß für Muster- und Produktionsweberei. Weben einfacher Gewebe auf Schaftwebmaschinen (Schützenwebmaschinen und schützenlose Webmaschinen).
 
-Wirkerei und Strickerei:
+Strickerei:
 
-Stricken auf Handflachstrickmaschinen.
+Anschläge, Einstellen der Warenfestigkeit, Erkennen und Beheben von
 
-II. Jahrgang (3 Wochenstunden):
+Strickfehlern, Stricken der Grundbindungen, Herstellung einfacher
 
-Weberei:
-
-Weben auf Schaft- und Jacquardwebstühlen. Mustervariationen. Spezialtechniken. Zusammenhänge zwischen Bindungen und Qualität. Herstellung von Mustern gemäß aktueller modischer Tendenzen.
-
-Wirkerei und Strickerei:
-
-Spezial- und Jacquardstrickmaschinen (Mustern, Herstellen einfacher Produkte). Kettenwirkerei.
-
-III. Jahrgang (3 Wochenstunden):
-
-Tapisserie:
-
-Grundtechniken. Gestalten vorgegebener Formen und Effekte.
-
-Druckerei:
-
-Grundtechniken. Filmdruckschablonenherstellung. Drucken einfärbiger Designs.
-
-IV. Jahrgang (3 Wochenstunden):
+Artikel.
 
 Konfektion:
 
-Arbeiten auf Doppelsteppstich- und Spezialnähmaschinen. Arbeitsgänge rationeller Fertigungstechniken für Strick- und Webwaren (Ober- und Unterbekleidung).
+Handnähen, Nähen mit der Doppelsteppstichnähmaschine, der Kettel- und Spezialnähmaschine; Konfektionieren einfacher Maschenwaren.
 
-Druckerei:
+II. Jahrgang:
 
-Filmdruckschablonenherstellung. Drucken mehrfärbiger Designs in
+Spinnerei:
 
-verschiedenen Druckarten. Druckpastenherstellung.
-
-V. Jahrgang (4 Wochenstunden):
+Arbeiten an Maschinen der Kurz- und Langfaserspinnerei, Spulen auf teil- und vollautomatisierten Maschinen. Montage und Instandhaltung der Maschinen.
 
 Weberei:
 
-Umsetzen von Entwürfen mit und ohne EDV-Unterstützung. Dessinatur.
+Einstellen von Webmaschinen auf Gewebekennwerte. Weben an Schaft- und Jacquardwebmaschinen unter Beachtung von Leistung und Qualität.
 
-Wirkerei und Strickerei:
+Montage und Instandhaltung der Maschinen.
 
-Aktuelle modische Muster mit und ohne EDV-Unterstützung.
+Strickerei:
 
-Tapisserie:
+Mustern auf Spezialstrickmaschinen, Arbeiten an Flachstrickautomaten. Montage und Instandhaltung der Maschinen.
 
-Textile Reliefs und Plastiken. Teppichknüpfen.
+Wirkerei:
 
-Druckerei:
+Schären, Einrichten, Arbeiten in Grundbindungstechniken an Kettenwirkmaschinen. Montage und Instandhaltung der Maschinen.
 
-Spezielle Drucktechniken. Effektmöglichkeiten.
+Konfektion:
+
+Nähen mit Spzialnähmaschinen (Anm.: richtig: Spezialnähmaschinen) und Nähautomaten, Zuschneiden von Maschenwaren. Zeichnen einfacher Schnitte. Montage und Instandhaltung der Maschinen.
+
+III. Jahrgang:
+
+Strickerei:
+
+Bedienen von und Mustern auf Rechts/Links-, Rechts/Rechts-, Links/Links-Rundstrickmaschinen, Interlockmaschinen und Strumpfautomaten. Montage und Instandhaltung der Maschinen, Herstellen einfacher Ersatzteile.
+
+Wirkerei:
+
+Mustern an Rundkulierwirkmaschinen, Einrichten von
+
+Flachkulierwirkmaschinen. Montage und Instandhaltung der Maschinen,
+
+Herstellen einfacher Ersatzteile.
+
+Konfektion:
+
+Ausfertigen. Herstellen von Einzel- und Serienmodellen. Montage und Instandhaltung der Maschinen.
+
+Mustersteuerung:
+
+Erstellung der Jacquardkarten, Rechnergesteuerte Maschinen.
+
+Kollektionsgestaltung:
+
+Erstellen von Farbvarianten in der Schaft- und Jacquardweberei.
+
+Materialwirtschaft:
+
+Bestellwesen, Lagerorganisation, Innerbetrieblicher Transport, Terminplanung.
 
 Didaktische Grundsätze:
 
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut gemacht werden. Die in der Allgemeinen Arbeitnehmerschutzverordnung (BGBl. Nr. 218/1983 idF BGBl. Nr. 593/1987) und der Maschinen-Schutzvorrichtungsverordnung (BGBl. Nr. 43/1961 idF 592/1987) sowie die im Arbeitnehmerschutzgesetz (BGBl. Nr. 234/1972 idF BGBl. Nr. 393/1986) vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der fachtheoretischen Unterrichtsgegenstände von besonderer Wichtigkeit.
-
-Hauptkriterium für die Lehrstoffauswahl ist die praktische Anwendbarkeit für die Musterung und Herstellung von Textilien sowie aller einschlägigen Möglichkeiten. Zwecks rechtzeitiger Bereitstellung eigener Ideen empfiehlt sich die Absprache mit den Lehrern der Pflichtgegenstände „Textildesign'', Modegestaltung und Schnittkonstruktion'' und „Dessinatur''.
-
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, den Funktionen, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Arbeitnehmerschutzverordnung (BGBl. Nr. 218/1983 idF BGBl. Nr. 593/1987) und der Maschinen-Schutzvorrichtungsverordnung (BGBl. Nr. 43/1961 idF BGBl. Nr. 592/1987) sowie die im Arbeitnehmerschutzgesetz (BGBl. Nr. 234/1972 idF BGBl. Nr. 393/1986) vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrer n der theoretisch-technischen Unterrichtsgegenstände von besonderer Wichtigkeit. Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisung für die einzelnen Arbeitsschritte erhöht.
 
 22. PFLICHTPRAKTIKUM
 
@@ -988,13 +594,15 @@ ZWEITE LEBENDE FREMDSPRACHE
 
 Siehe Anlage 1.
 
-BETRIEBSWIRTSCHAFT
+REFA-GRUNDKURS, TEIL A
 
-Siehe Anlage 1.
+V. Jahrgang:
+
+Im übrigen siehe Anlage 1.3.3.
 
 AKTUELLE FACHGEBIETE
 
-Siehe Anlage 1.
+(Anm.: aufgehoben durch BGBl. Nr. 665/1995)
 
 C. UNVERBINDLICHE ÜBUNGEN
 
@@ -1008,22 +616,16 @@ Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
-*1) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
-*2) Einschließlich angewandter EDV.
+*2) Einschließlich Ausrüstungstechnologie.
 
-*3) Mit Übungen.
+*3) Mit besonderer Berücksichtigung der Wirkerei und Strickerei.
 
-*4) Nicht die im Pflichtgegenstand „Lebende Fremdsprache''
+*4) Mit Übungen.
 
-unterrichtete Sprache.
+*5) Mit Laboratoriumsübungen.
 
-*5) In Zeugnissen und anderen Amtsschriften ist in Klammern die
+*6) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
-
-*6) Bei Bedarf im I. bis IV. Jahrgang je 1 oder 2 Kurse zu jeweils
-
-höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
-
-*7) Siehe Anlage 1, Abschnitt Ia.
+*7) Der Förderunterricht kann bei Bedarf im I. bis IV. Jahrgang je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.

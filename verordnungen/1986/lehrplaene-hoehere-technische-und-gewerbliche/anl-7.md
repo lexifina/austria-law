@@ -24,9 +24,9 @@ Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichi
 
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden. Er soll seine physische und psychische Gesundheit und seine Leistungsfähigkeit durch gesunde Bewegung und Haltung sowie durch Betätigung in Spiel und Sport fördern.
 
-Ia SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-Siehe Anlage 1.
+Siehe Anlage 1 Abschnitt Ia mit der Maßgabe, daß das Höchstausmaß der Stundenreduktionen in allen Jahrgängen 4 Wochenstunden bei zwei Jahrgängen und 6 Wochenstunden bei drei Jahrgängen beträgt.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -120,7 +120,7 @@ Der Schüler soll Probleme des menschlichen Lebens und der Umwelt erkennen, anal
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester :
 
@@ -156,7 +156,7 @@ Arbeitsteilige Verfahren zur Informationsbeschaffung und
 
 -auswertung. Grundsätze der Gruppenarbeit.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -246,7 +246,7 @@ Der Schüler soll zweisprachige allgemeine Wörterbücher, Fachwörterbücher un
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 - 1. Semester:
 
@@ -272,7 +272,7 @@ Technik und Hilfswissenschaften:
 
 Werkzeuge, Geräte, Maschinen und Produkte der Technik (Bauarten, Funktion, Bedienung). Mathematik der technischen Fachliteratur; Datenverarbeitung.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -338,7 +338,7 @@ Der Schüler soll Zusammenhänge zwischen der Entwicklung der Technik und allgem
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -404,7 +404,7 @@ Der Schüler soll die für das Verständnis des politischen Lebens und zur Wahrn
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 - 1. Semester:
 
@@ -470,29 +470,15 @@ Didaktische Grundsätze:
 
 Der Kontakt mit dem Berufsleben bedarf sorgfältiger Vor- und Nachbereitung durch die Schule. Besonders wichtig ist die Auswertung des zu verfassenden Pflichtpraktikumsberichtes in den fachtheoretischen Unterrichtsgegenständen.
 
-B. FREIGEGENSTÄNDE
-
-AKTUELLE FACHGEBIETE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll Kenntnisse und Fertigkeiten auf bestimmten, durch den Fortschritt der Technik für die Berufsausübung aktuell gewordenen Fachgebieten aufweisen.
-
-Lehrstoff und didaktische Grundsätze:
-
-I. und II. Jahrgang (bis zu zwei Wochenstunden):
-
-Die jeweilige konkrete Lehrstoffumschreibung und die didaktischen Grundsätze sind in allen Fällen vor Einführung dieses Freigegenstandes dem Bundesministerium für Unterricht, Kunst und Sport zur Genehmigung und zur Einstufung des Unterrichtsgegenstandes in die entsprechende Lehrverpflichtungsgruppe vorzulegen.
-
-C. UNVERBINDLICHE ÜBUNGEN
+B. UNVERBINDLICHE ÜBUNGEN
 
 „LEIBESÜBUNGEN
 
-I. und II. Jahrgang (bis zu 2 Wochenstunden):
+I. und II. Jahrgang:
 
 Im übrigen siehe Anlage 1.
 
-D. FÖRDERUNTERRICHT
+C. FÖRDERUNTERRICHT
 
 Bildungs- und Lehraufgabe:
 

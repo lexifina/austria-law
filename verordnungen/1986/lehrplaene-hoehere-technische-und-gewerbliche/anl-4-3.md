@@ -6,7 +6,7 @@ LEHRPLAN DES KOLLEGS FÜR BERUFSTÄTIGE FÜR ELEKTRONISCHE
 
 DATENVERARBEITUNG UND ORGANISATION
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -42,9 +42,9 @@ Datenverarbeitung ...... 4 4 - - - - 8 I
 
 5. Prozeßregelung und
 
-Rechnerverbund *1) ..... - - - - 3 3 6 I
+Rechnerverbund *2) ..... - - - - 3 3 6 I
 
-6. Programmieren *1) ...... 3 3 5 5 4 4 24 I
+6. Programmieren *2) ...... 3 3 5 5 4 4 24 I
 
 7. EDV-Betriebssysteme .... 2 2 - - - - 4 I
 
@@ -54,9 +54,9 @@ Einsatzplanung ......... - - 2 2 2 2 8 I
 
 9. Angewandte
 
-Datentechnik *1) ....... 2 2 2 2 4 4 16 I
+Datentechnik *2) ....... 2 2 2 2 4 4 16 I
 
-10. Projektentwicklung *1) . 2 2 2 2 3 3 14 I
+10. Projektentwicklung *2) . 2 2 2 2 3 3 14 I
 
 11. Rechnungswesen ......... 2 2 2 2 2 2 12 I
 
@@ -70,7 +70,7 @@ Führungspraxis ......... - - - - 2 2 4 III
 
 14. Computerunterstützte
 
-Textverarbeitung *1) ... 2 2 - - - - 4 III
+Textverarbeitung *2) ... 2 2 - - - - 4 III
 
 --------------------------------------------------------------------
 
@@ -78,29 +78,15 @@ Gesamtwochenstundenzahl ... 22 22 22 22 22 22 132
 
 --------------------------------------------------------------------
 
-Wochenstunden Lehrver-
-
-Freigegenstände *4) pflich-
-
-je Semester tungs-
-
-1. 2. 3. 4. 5. 6. gruppe
-
---------------------------------------------------------------------
-
-Aktuelle Fachgebiete ....... - - 2 2 2 2 I-VI
-
---------------------------------------------------------------------
-
-Förderunterricht *4)
+Förderunterricht
 
 --------------------------------------------------------------------
 
 Mathematik und angewandte
 
-Mathematik ................. *2) (I)
+Mathematik ................. *3) (I)
 
-Fachtheoretische Gegenstände *2) *3)
+Fachtheoretische Gegenstände *3) *4)
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -132,7 +118,7 @@ Der Schüler soll die für das Verständnis des politischen und sozialen Lebens 
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Allgemeine Rechtslehre:
 
@@ -146,7 +132,7 @@ Datenschutzgesetz:
 
 Bestimmungen, Auslegungen, Verfahren.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Volkswirtschaft:
 
@@ -172,7 +158,7 @@ Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherhe
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Numerik:
 
@@ -186,7 +172,7 @@ Jährliche, unterjährige und stetige Verzinsung. Renten;
 
 Tilgungspläne.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Algebra:
 
@@ -198,7 +184,7 @@ Affinitäten (Kongruenzen, Ähnlichkeit) und ihre Anwendung auf die
 
 graphische Datenverarbeitung.
 
-- 3. Semester (4 Wochenstunden):
+- 3. Semester:
 
 Algebra:
 
@@ -212,7 +198,7 @@ Analysis:
 
 Potenzreihen. Numerische Differentiation und Integration. Funktionen mit zwei unabhängigen Variablen. Fehler-, Regressions- und Ausgleichsrechnung.
 
-- 4. Semester (4 Wochenstunden):
+- 4. Semester:
 
 Wahrscheinlichkeitsrechnung:
 
@@ -248,7 +234,7 @@ Der Schüler soll Umformungen aus verbaler in symbolische Darstellungsweise und 
 
 Lehrstoff:
 
-- 1. Semester (4 Wochenstunden):
+- 1. Semester:
 
 Daten und Datenträger:
 
@@ -274,7 +260,7 @@ Schaltalgebra:
 
 Anwendung der Aussagenlogik auf Schaltkreise, Gatterdarstellung, Flip-Flops, Schieberegister, Addierwerke und Zähler. Zusammenwirken von Hard- und Software, virtuelle Systeme.
 
-- 2. Semester (4 Wochenstunden):
+- 2. Semester:
 
 Prädikatenlogik:
 
@@ -302,7 +288,7 @@ Der Schüler soll Computer für Regelung und Datenfernverarbeitung einsetzen kö
 
 Lehrstoff:
 
-- 5. Semester (3 Wochenstunden):
+- 5. Semester:
 
 Hardware des Rechnerverbundes:
 
@@ -312,7 +298,7 @@ Software des Rechnerverbundes:
 
 Spezielle Protokolle und Leitungsprozeduren, geeignete Programmiersprachen, Normungen, Datenschutz.
 
-- 6. Semester (3 Wochenstunden):
+- 6. Semester:
 
 Steuerung und Regelung:
 
@@ -346,7 +332,7 @@ Der Schüler soll die Arbeit an einer Programmieraufgabe ökonomisch einteilen u
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 1. Semester:
 
 Algorithmik:
 
@@ -356,7 +342,7 @@ Logischer Ablauf von Programmen (Eingabe, Verarbeitung, Ausgabe). Verzweigungen,
 
 Semantik und Syntax. Entwerfen, Kodieren, Testen von Programmen, Fehlersuche, Programmdurchführung. Zusammenhang mit dem verwendeten Betriebssystem.
 
-- 2. Semester (3 Wochenstunden):
+- 2. Semester:
 
 Programmiermethodik:
 
@@ -368,7 +354,7 @@ Vergleichende Betrachtung von Ablauf- und Strukturdiagrammen,
 
 Problemanalysen, Modellbildung.
 
-- 3. Semester (5 Wochenstunden):
+- 3. Semester:
 
 Weitere Programmiersprachen:
 
@@ -384,7 +370,7 @@ Standardsoftware und Programmierwerkzeuge:
 
 Unterprogramme und Programmodule.
 
-- 4. Semester (5 Wochenstunden):
+- 4. Semester:
 
 Programmieranwendungen:
 
@@ -394,7 +380,7 @@ Programmiersprachen:
 
 Organisation größerer Datenmengen. Programmoptimierung hinsichtlich Laufzeit, Sicherheit und Wartungsfreundlichkeit. Programmdokumentation.
 
-- 5. Semester (4 Wochenstunden):
+- 5. Semester:
 
 Standardsoftware und Programmierwerkzeuge:
 
@@ -408,7 +394,7 @@ Systemprogrammierung:
 
 Interprozeßkommunikation, systemnahe Software.
 
-- 6. Semester (4 Wochenstunden):
+- 6. Semester:
 
 Programmiersprachen im Vergleich:
 
@@ -418,7 +404,7 @@ Aktuelle Anwendungen des Computers (Aufgabenarten, praktische Umsetzung). Manage
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Auswahl der Programmiersprachen und der Betriebssysteme sind der zur Verfügung stehende Maschinenpark und der Einsatz der Programmiersprachen in der Praxis. Für die Auswahl der Übungen der Stand des Unterrichtes im Pflichtgegenstand „Projektentwicklung'' sowie die Interessen der Schüler.
+Hauptkriterien für die Auswahl der Programmiersprachen und der Betriebssysteme sind der zur Verfügung stehende Maschinenpark und der Einsatz der Programmiersprachen in der Praxis. Für die Auswahl der Übungen der Stand des Unterrichtes im Pflichtgegenstand „Projektentwicklung” sowie die Interessen der Schüler.
 
 Der Umfang der Probleme sowie die Anforderungen an die Programmdokumentation werden zweckmäßigerweise von Schulstufe zu Schulstufe gesteigert; im Sinne der Bildungs- und Lehraufgabe empfiehlt sich die möglichst frühzeitige Einführung in die aktuellen Programmiertechniken mit praxisüblichen Entwurfsmethoden.
 
@@ -432,13 +418,13 @@ Der Schüler soll den Aufbau und die Wirkungsweise der Systemsoftware in ihren G
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Benutzerfunktionen:
 
 Programmübersetzung, Datenmanagement (physische Speicherung, Umsetzen der logischen in die physische Ein- und Ausgabe), Jobsteuerung, Systemsteuerung (Gesamtsteuerung der Hardware- und Softwarekomponenten, Hilfsfunktionen zur Verbesserung von Durchsatz und Auslastung sowie zur Programm- und Datenpflege).
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Betriebssystemaufbau:
 
@@ -454,7 +440,7 @@ Hardwarebedarf, modularer Aufbau von Betriebssystemen, Systemgenerierung, Instal
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Verwendung in der betrieblichen Praxis und die Ausstattung der Schule. Zweckmäßigerweise wird von den im Pflichtgegenstand „Programmieren'' verwendeten Betriebssytemen ausgegangen und das Verständnis der Schüler auf allgemeine Anforderungen und Realisierungen ausgedehnt.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Verwendung in der betrieblichen Praxis und die Ausstattung der Schule. Zweckmäßigerweise wird von den im Pflichtgegenstand „Programmieren” verwendeten Betriebssytemen ausgegangen und das Verständnis der Schüler auf allgemeine Anforderungen und Realisierungen ausgedehnt.
 
 - 8. SYSTEM- UND EINSATZPLANUNG
 
@@ -470,7 +456,7 @@ Der Schüler soll die Vor- und Nachteile kurzfristig und langfristig befriedigen
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 EDV im Unternehmen:
 
@@ -482,7 +468,7 @@ Straffung und Umgestaltung von Arbeitsabläufen; Betriebsweisen der EDV (Batch, 
 
 Massendatenverarbeitung; Datenbanken.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Planung einer EDV-Abteilung:
 
@@ -498,7 +484,7 @@ Fachzeitschriften, Fachverlage, Firmenliteratur,
 
 Fachorganisationen.
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 EDV-Systemeinsatz:
 
@@ -508,7 +494,7 @@ Hardware- und Softwareanpassungen:
 
 Ein- und Ausgabemedien; Mixed Hardware; Terminals; Computerverbund. Einsatz von Standardsoftware. Probleme der Systemumstellung.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Auswahl einer EDV-Anlage:
 
@@ -528,13 +514,13 @@ Der Schüler soll moderne Methoden der Datenerfassung und -speicherung, sowie de
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Organisation der Ein- und Ausgabe:
 
 Formen, Formulare, Beleggestaltung, Geräte, Zentralisierung und Dezentralisierung. Verschlüsselungs- und Prüfmöglichkeiten. Datenerfassungssysteme im betrieblichen Umfeld.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Speicherung und Zugriff:
 
@@ -546,13 +532,13 @@ Dateien:
 
 Sequentielle Dateien, indexsequentielle Dateien, Random-Dateien.
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Datenspeicherung:
 
 Geräte, Datenträger (Arten, Speicherungsformen, Kapazitäten; Zeit- und Einsatzkriterien).
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Graphen:
 
@@ -564,7 +550,7 @@ Relationen:
 
 Definition, Operationen, Normalformen, Normalisierungen.
 
-- 5. Semester (4 Wochenstunden):
+- 5. Semester:
 
 Dateien:
 
@@ -578,7 +564,7 @@ Datensysteme:
 
 Datenbanksysteme (Konzepte, Aufbau, Zugriffsmöglichkeiten, Transaktionen, Einsatzmöglichkeiten, Datenkonsistenz, verteilte Systeme). Datendefinitions- und Datenmanipulationssprachen.
 
-- 6. Semester (4 Wochenstunden):
+- 6. Semester:
 
 Datensysteme:
 
@@ -604,7 +590,7 @@ Bei der Problemlösung in Gruppenarbeit soll der Schüler das Gruppenziel unters
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Projektvorplanung:
 
@@ -614,7 +600,7 @@ Planungsmethoden:
 
 Methoden der Istzustandsaufnahme und -analyse, Strukturierungsmethoden. Methoden grafischer Ablaufdarstellungen, Entscheidungstabellen, Netzpläne.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Planungsphasen:
 
@@ -624,25 +610,25 @@ Kommunikation:
 
 Arbeitsanweisungen, Organisationshandbuch, Bedieneranweisung.
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Computerunterstützte Projektplanung:
 
 Planung, Entwurf, Realisierung (Implementierung), Dokumentation, Wartung; Kosten- und Zeitschätzung.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Fallstudien:
 
 Projekte aus dem Bereich der Betriebswirtschaft und der betrieblichen Organisation sowie technischen Teilbereichen.
 
-- 5. Semester (3 Wochenstunden):
+- 5. Semester:
 
 Fallstudien:
 
 Komplexe Projekte (betriebliche Funktionsbereiche), integrierte Datenverarbeitung, bereichsübergreifende Aufgaben.
 
-- 6. Semester (3 Wochenstunden):
+- 6. Semester:
 
 Fallstudien:
 
@@ -674,7 +660,7 @@ Der Schüler soll zur selbständigen Arbeit und zur Teamarbeit sowie zur Verwend
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Stellung des Rechnungswesens:
 
@@ -686,7 +672,7 @@ Begriff und Merkmale, Bilanz. Systematik der Verbuchung im Hauptbuch einschließ
 
 Einheitskontenrahmen und Kontenplan. Verbuchung laufender Geschäftsfälle im Hauptbuch. Verbuchung im Beschaffungs- und Absatzbereich unter Berücksichtigung der Umsatzsteuer.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Doppelte Buchhaltung:
 
@@ -698,7 +684,7 @@ Bilanz:
 
 Bewertungsgrundsätze, Waren- und Materialbewertung. Anlagenbewertung (Begriff und Ursachen der Anlagenabschreibung, Berechnung und Verbuchung von selbsterstellten und von im Bau befindlichen Anlagen, Erhaltungs- und Herstellungsaufwand, Ausscheidung von Anlagen), Forderungsbewertung, Rechnungsabgrenzung, Rückstellungen, Rücklagen. Einsatz von Bilanzprogrammen.
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Personalverrechnung:
 
@@ -714,19 +700,19 @@ Einnahmen-Ausgaben-Rechnung:
 
 Gesetzliche Grundlagen, Durchführung.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Kosten- und Leistungsverrechnung:
 
 Aufgaben und Stellung der Kostenrechnung im Rechnungswesen; Kostenbegriffe; Kostenarten; Kostenabhängigkeit. Kostenartenrechnung (Arten der Kostenerfassung, Berechnung der kalkulatorischen Kosten). Kostenzurechnung (Kostenstellenrechnung, Kostenträgerrechnung, innerbetriebliche Leistungsverrechnung). Leistungserfassung (Kostenträgererfolgsrechnung, Periodenerfolgsrechnung, Ermittlung des Betriebs- und Unternehmensergebnisses, Bewertung der Halb- und Fertigerzeugnisse).
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Kosten- und Leistungsverrechnung:
 
 Kostenrechnungsverfahren als Managementinstrument, als Zeitproblem (Istkosten, Plankosten, Abweichungsanalyse), als Zurechnungsproblem (Vollkosten, Teilkosten). Auswahl des geeigneten Kostenrechnungsverfahrens und Einbindung in die organisatorischen Gegebenheiten des Betriebes. Einsatz von Kostenrechnungsprogrammen.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Auswertung der Zahlen des Rechnungswesens für unternehmerische Entscheidungen: Gewinnung, Aufbereitung und Darstellung des Zahlenmaterials; laufende Auswertung aus dem Rechnungswesen (Zwischenabschluß und kurzfristige Erfolgsrechnung; Bilanzanalyse und Betriebsvergleich). Gesamtplanung (Umsatzplan bis Plan-Bilanz und Finanzplan). Controlling. Investitionsentscheidungen.
 
@@ -758,7 +744,7 @@ Der Schüler soll die Prinzipien der Betriebsdemokratie bejahen. Der Schüler so
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Elemente der Wirtschaft:
 
@@ -778,7 +764,7 @@ Mitarbeiter, Vollmachten.
 
 Gewerberecht (Antritt und Ausübung eines Gewerbes).
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Kaufvertrag:
 
@@ -788,7 +774,7 @@ Betriebliche Leistungserstellung:
 
 Materialwirtschaft (Beschaffung, Lagerhaltung, innerbetrieblicher Transport und Wiederverwertung, Kennzahlen, Optimierungsmöglichkeiten).
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Erstellung von Sach- und Dienstleistungen:
 
@@ -806,7 +792,7 @@ Investition und Finanzierung:
 
 Begriff und Arten.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Organisationsgesamtmodelle:
 
@@ -824,7 +810,7 @@ Entwicklung von Sollkonzepten, Aufgabensynthese, Bewertung und Auswahl; Einführ
 
 Erfolgskontrolle.
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Personalwirtschaft:
 
@@ -834,7 +820,7 @@ Branchenspezifische Besonderheiten der betrieblichen Leistungsbereiche:
 
 Handel, Banken, Versicherungen, Industrie, Handwerk und sonstige Dienstleistungsbetriebe.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Arbeitsstudium und -techniken:
 
@@ -868,7 +854,7 @@ Der Schüler soll Verhaltensmotive und Interessenkonflikte analysieren können u
 
 Lehrstoff:
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Träger der Organisationstätigkeit:
 
@@ -890,7 +876,7 @@ Management-Fallbeispiele:
 
 Strukturen häufiger Betriebsformen (Schwächen, Erfordernisse); Reorganisation von Abteilungen und Funktionszuweisungen (Kritik, Alternativversuche, Wirtschaftlichkeitsvergleiche, Automatisierungsmöglichkeiten, Personalpolitik).
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Beurteilung menschlicher Leistung:
 
@@ -924,13 +910,13 @@ Der Schüler soll ergonomische Aspekte von Bildschirmarbeitsplätzen erkennen. E
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Textverarbeitung:
 
 Computerunterstütztes Anlegen, Bearbeiten, Speichern und Ausdrucken von Schriftstücken nach handschriftlichen, maschinschriftlichen und kurzschriftlichen Unterlagen sowie nach Diktat und von Datenträgern.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Erstellen von Serien- und Standardbriefen; Bausteinkorrespondenz. Ergonomie am Bildschirmarbeitsplatz.
 
@@ -940,26 +926,20 @@ Wesen und Art der Formatanordnung und der formalen Gliederung; äußere Form kau
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis nach dem modernsten Stand. Der selbständigen Gestaltung und der korrekten Ausführung von Schriftstücken und Formularen, die die Zusammenarbeit mit dem Lehrer des Plichtgegenstandes „Betriebliche Organisation'' erfordern, kommt besondere Bedeutung zu. Die Anforderungen der Praxis an das Arbeitstempo sind nur erfüllbar, wenn für numerische Eingaben die ausgelagerte Zehner-Tastatur verwendet wird. Durch Fühlungnahme mit den Klassenlehrern kann die Anwendung der Fertigkeiten auch in anderen Unterrichtsgegenständen gefördert werden.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis nach dem modernsten Stand. Der selbständigen Gestaltung und der korrekten Ausführung von Schriftstücken und Formularen, die die Zusammenarbeit mit dem Lehrer des Plichtgegenstandes „Betriebliche Organisation” erfordern, kommt besondere Bedeutung zu. Die Anforderungen der Praxis an das Arbeitstempo sind nur erfüllbar, wenn für numerische Eingaben die ausgelagerte Zehner-Tastatur verwendet wird. Durch Fühlungnahme mit den Klassenlehrern kann die Anwendung der Fertigkeiten auch in anderen Unterrichtsgegenständen gefördert werden.
 
 Das durchschnittliche Ausmaß der Übungen beträgt eine Wochenstunde.
 
-B. FREIGEGENSTÄNDE
-
-AKTUELLE FACHGEBIETE
-
-Siehe Anlage 4.
-
-C. FÖRDERUNTERRICHT
+B. FÖRDERUNTERRICHT
 
 Siehe Anlage 4.
 
 ---------------------------------------------------------------------
 
-*1) mit Übungen
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 4 abgewichen werden.
 
-*2) Als Kurs für eine oder mehrere Semester, gemeinsam durch einen Teil des Semesters. Der Förderunterricht kann bei Bedarf je Semester insgesamt für jeweils 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*2) Mit Übungen.
 
-*3) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
+*3) Als Kurs für ein oder mehrere Semester, gemeinsam durch einen Teil des Semesters. Der Förderunterricht kann bei Bedarf je Semester insgesamt jeweils für 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
-*4) Siehe Anlage 4, Abschnitt Ia.
+*4) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.

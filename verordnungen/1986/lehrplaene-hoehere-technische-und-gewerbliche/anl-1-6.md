@@ -4,7 +4,7 @@ Anlage 1.6.3
 
 LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR REPRODUKTIONS- UND DRUCKTECHNIK
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -38,7 +38,7 @@ Wirtschaftskunde ........... 2 2 - - - 4 (III)
 
 6. Rechtskunde und
 
-Politische Bildung *1) ..... - - - 2 2 4 III
+Politische Bildung *2) ..... - - - 2 2 4 III
 
 7. Leibesübungen .............. 2 2 2 1 1 8 (IVa)
 
@@ -64,17 +64,17 @@ Datenverarbeitung .......... - 2 - - - 2 I
 
 Betriebswirtschaftslehre
 
-*2) ........................ - - 2 3 4 9 I
+*3) ........................ - - 2 3 4 9 I
 
 13. Betriebswirtschaftslehre
 
 der Reproduktions- und
 
-Drucktechnik *3) ........... - - - 3 5 8 I
+Drucktechnik *4) ........... - - - 3 5 8 I
 
 14. Grundlagen des
 
-Maschinenbaues *4) ......... 2 2 - - - 4 I
+Maschinenbaues *5) ......... 2 2 - - - 4 I
 
 15. Bedruckstofftechnologie .... - - - 2 2 4 I
 
@@ -84,9 +84,9 @@ Maschinenbaues *4) ......... 2 2 - - - 4 I
 
 Reproduktions- und
 
-Drucktechnologie *5) ....... - - - 14 12 26 I
+Drucktechnologie *6) ....... - - - 14 12 26 I
 
-18. Meß- und Prüftechnik *5) ... - - 3 3 2 8 I
+18. Meß- und Prüftechnik *6) ... - - 3 3 2 8 I
 
 19. Betriebstechnik ............ - 2 2 2 2 8 I
 
@@ -110,7 +110,7 @@ V. Jahrgang.
 
 Wochenstunden Lehrver-
 
-Freigegenstände *9) pflich-
+Freigegenstände pflich-
 
 Jahrgang tungs-
 
@@ -122,17 +122,15 @@ Stenotypie ..................... 2 2 - - - (V)
 
 Zweite lebende Fremdsprache
 
-(....) *6) ..................... - - 3 3 3 (I)
+(....) *7) ..................... - - 3 3 3 (I)
 
 Rechnerunterstütztes
 
 betriebliches Rechnungswesen ... - - - 2 2 I
 
-Aktuelle Fachgebiete (....) *7) - - 2 2 2 I bis VI
-
 --------------------------------------------------------------------
 
-Unverbindliche Übungen *9)
+Unverbindliche Übungen
 
 --------------------------------------------------------------------
 
@@ -140,7 +138,7 @@ Leibesübungen ......... (bis zu) 2 2 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
-Förderunterricht *9)
+Förderunterricht
 
 ---------------------------------------------------------------------
 
@@ -184,9 +182,9 @@ Siehe Anlage 1.
 
 - 4. GESCHICHTE UND SOZIALKUNDE
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Im übrigen siehe Anlage 1.
 
@@ -204,7 +202,7 @@ Der Schüler soll die für das Verständnis des politischen und sozialen Lebens 
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Unternehmerrecht:
 
@@ -218,7 +216,7 @@ Vertragstechnik:
 
 Vertragsmuster (Dienstvertrag, Werkvertrag; Kaufvertrag, Liefer- und Zahlungsbedingungen; einfacher Gesellschaftsvertrag).
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Medienrecht:
 
@@ -258,7 +256,7 @@ Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherhe
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
+I. Jahrgang:
 
 Algebra:
 
@@ -278,7 +276,7 @@ Planimetrie (Kongruenz, Ähnlichkeit), Trigonometrie des
 
 rechtwinkeligen Dreiecks.
 
-II. Jahrgang (4 Wochenstunden):
+II. Jahrgang:
 
 Algebra:
 
@@ -296,7 +294,7 @@ Berechnung des Dreiecks mit Hilfe des Sinus- und des Cosinussatzes.
 
 Kegelschnitte.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Analysis:
 
@@ -306,7 +304,7 @@ Statistik:
 
 Wahrscheinlichkeitsrechnung, Korrelationsrechnung und Regressionsrechnung.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Algebra und Numerik:
 
@@ -334,7 +332,7 @@ Der Schüler soll Vorgänge exakt beobachten und beschreiben sowie aus den Beoba
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Allgemeine Physik:
 
@@ -350,7 +348,7 @@ Temperatur und Wärme:
 
 Temperaturbegriff, Temperaturmessung; Wärme, Wärmemessung, Wärmetransport. Kältemaschinen, Wärmepumpen.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Mechanik deformierbarer Körper:
 
@@ -372,7 +370,7 @@ Interferenz, Beugung, Polarisation. Spannungsoptik. Absorption,
 
 Dispersion, Streuung.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Strahlung:
 
@@ -410,7 +408,7 @@ Der Schüler soll Strukturen im Aufbau der facheinschlägigen Werk- und Hilfssto
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Begriffe und Gesetze:
 
@@ -428,7 +426,7 @@ Redoxreihe, galvanische Zellen; Korrosion und Korrosionsschutz;
 
 Galvanostegie.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Organische Chemie:
 
@@ -458,7 +456,7 @@ Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 EDV-Anlagen:
 
@@ -504,7 +502,7 @@ Der Schüler soll Konzepte und Techniken der Unternehmensführung kennen und bet
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Faktoren der Wirtschaft:
 
@@ -530,7 +528,7 @@ Schriftverkehr:
 
 Posteingang, Postversand; Ablagetätigkeiten. Warenverkehr, Zahlungsverkehr, Schriftverkehr mit Behörden.
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Unternehmensführung:
 
@@ -550,7 +548,7 @@ Dokumentäres Rechnungswesen:
 
 Bücher der doppelten Buchhaltung; Verbuchung laufender Geschäftsfälle; Zahlungsverkehr; Bilanz (handels- und steuerrechtliche Bewertungsvorschriften, Abschlußbuchungen, Kontenabschluß, Erstellen der Bilanz und der Gewinn- und Verlustrechnung).
 
-V. Jahrgang (4 Wochenstunden):
+V. Jahrgang:
 
 Dokumentäres Rechnungswesen:
 
@@ -580,7 +578,7 @@ Der Schüler soll die Massenmedien und die mit ihnen in Zusammenhang stehenden U
 
 Lehrstoff:
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Werbungsbegriff:
 
@@ -600,7 +598,7 @@ Massenmedien:
 
 Historische Entwicklung; Presse- und Meinungsfreiheit (Geschichte, Vergleich verschiedener Staats- und Rechtssysteme); verfassungsrechtliche Bezüge. Arbeitsweise (Redaktion, Nachrichtenagentur, Herstellung und Vertrieb).
 
-V. Jahrgang (5 Wochenstunden):
+V. Jahrgang:
 
 Kalkulation:
 
@@ -628,7 +626,7 @@ Der Schüler soll die theoretischen Grundlagen für mechanisch-technische Berech
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Elemente des Maschinenzeichnens:
 
@@ -642,7 +640,7 @@ Formgebung:
 
 Spanende Formgebung (Maschinen, Werkzeuge, Hilfsmittel), spanlose Formgebung (Gießen, Schmieden, Walzen; Schweißen, Löten, Kleben, Lasertechnologie).
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Statik:
 
@@ -672,7 +670,7 @@ Der Schüler soll die Herstellung, die Eigenschaften, die ökonomische und ökol
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Papier- und Faserstoffe:
 
@@ -684,7 +682,7 @@ Kunststoffe:
 
 Aufbau, Eigenschaften und Verarbeitung; Verwendung (Klebstoff, Bedruckstoff, Verpackungsmaterial); Entsorgung; Alternativprodukte.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Lösungsmittel:
 
@@ -712,7 +710,7 @@ Der Schüler soll die Form der Informationsentstehung, des Informationstransport
 
 Lehrstoff:
 
-V. Jahrgang (4 Wochenstunden):
+V. Jahrgang:
 
 Fotoelektronik:
 
@@ -758,7 +756,7 @@ Der Schüler soll die für die Herstellung des jeweiligen Druckproduktes geeigne
 
 Lehrstoff:
 
-IV. Jahrgang (14 Wochenstunden):
+IV. Jahrgang:
 
 Typografik - Grundausbildung:
 
@@ -850,7 +848,7 @@ Druckformtechnik - Tiefdruckzylinderherstellung:
 
 Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Montage (Seitenmontage, Bogenmontage). Druckformen (Arten, Herstellung, Korrekturmöglichkeiten). Spezialgebiete (Verpackungstiefdruck, Wertpapierdruck). Standardisierung.
 
-V. Jahrgang (12 Wochenstunden):
+V. Jahrgang:
 
 Typografik - Titelsatz:
 
@@ -980,7 +978,7 @@ Der Schüler soll die für die berufliche Praxis des Fachgebietes wesentlichen M
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Papierprüfung:
 
@@ -1002,7 +1000,7 @@ Mikroskopische Untersuchungen:
 
 Stereomikroskopie, Durchlichtmikroskopie, Auflichtmikroskopie. Korrektion der Objektive. Numerische Apertur. Messungen.
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Papierprüfung:
 
@@ -1032,7 +1030,7 @@ Farbmessung:
 
 Spektralfarbmessung, Dreibereichs-Farbmessung, Farbdichtemessung.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Integration:
 
@@ -1058,7 +1056,7 @@ Der Schüler soll Methoden der Analyse, Planung, Durchführung und Kontrolle auf
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Betriebliche Strukturen:
 
@@ -1070,7 +1068,7 @@ Fertigungsbereich:
 
 Organisation (kaufmännisch, technisch), Arbeitsabläufe.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Fertigungsbereich:
 
@@ -1088,7 +1086,7 @@ Materialien:
 
 Werkstoffe, Hilfsstoffe, Betriebsstoffe.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Fertigungsbereich:
 
@@ -1102,7 +1100,7 @@ Druckweiterverarbeitung (Werkzeuge, Geräte, Maschinen); Integrierte
 
 Systeme.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Verwandte Wirtschaftszweige:
 
@@ -1126,7 +1124,7 @@ Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Theorie der Kunst:
 
@@ -1158,7 +1156,7 @@ Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschrif
 
 Lehrstoff:
 
-I. Jahrgang (21 Wochenstunden):
+I. Jahrgang:
 
 Grundausbildung:
 
@@ -1204,7 +1202,7 @@ Reproduktionstechnik/Druckformtechnik - Handkupferdruck:
 
 Druckformen (Arten, Material, Eigenschaften, Behandlung). Formenherstellung (manuell, fotochemisch). Druckmaschinen (Bedienung, Wartung). Herstellen von Handkupferdrucken.
 
-II. Jahrgang (16 Wochenstunden):
+II. Jahrgang:
 
 Typografik - Titelsatz:
 
@@ -1300,7 +1298,7 @@ Druckformtechnik - Tiefdruckzylinderherstellung:
 
 Aufgaben, Verfahrensmerkmale. Werkzeuge, Geräte, Maschinen, Hilfsmittel, Materialien (Anwendung, Bedienung, Wartung). Herstellen von Kopiervorlagen (einfarbig). Konversionsverfahren. Pigmentpapier (Kopie, Übertragung, Atzung). Andruck.
 
-III. Jahrgang (15 Wochenstunden):
+III. Jahrgang:
 
 Typografik - Fotosatz-Akzidenzsatzsysteme:
 
@@ -1424,13 +1422,13 @@ Der Schüler soll die praxisüblichen Arbeiten im dokumentären und im instrumen
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Dokumentäres Rechnungswesen:
 
 Betriebssysteme (Vergleich, Möglichkeiten, Funktionsweisen). Branchen- und anwendungsspezifische Software für das dokumentäre Rechnungswesen (Vergleich, Möglichkeiten, Funktionsweisen). Durchführen von Buchungen und Buchungsabschlüssen an Rechnersystemen.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Dokumentäres Rechnungswesen:
 
@@ -1446,7 +1444,7 @@ Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der 
 
 AKTUELLE FACHGEBIETE
 
-Siehe Anlage 1.
+(Anm.: aufgehoben durch BGBl. Nr. 665/1995)
 
 C. UNVERBINDLICHE ÜBUNGEN
 
@@ -1460,20 +1458,20 @@ Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
-*1) Einschließlich Vertragstechnik.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
-*2) Einschließlich Rechnungswesen, Schriftverkehr. *3) Einschließlich Kalkulation, Auftragsbearbeitung, Werbung sowie
+*2) Einschließlich Vertragstechnik.
+
+*3) Einschließlich Rechnungswesen, Schriftverkehr.
+
+*4) Einschließlich Kalkulation, Auftragsbearbeitung, Werbung sowie
 
 Verlags- und Zeitungswesen.
 
-*4) Mit Konstruktionsübungen.
+*5) Mit Konstruktionsübungen.
 
-*5) Übungen.
+*6) Übungen.
 
-*6) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*7) Nicht die im Pflichtgegenstand „Lebende Fremdsprache'' unterrichtete Sprache; in Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-*7) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
-
-*8) als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-
-*9) Siehe Anlage 1, Abschnitt Ia.
+*8) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.

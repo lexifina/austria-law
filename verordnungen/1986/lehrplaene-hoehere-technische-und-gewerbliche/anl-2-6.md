@@ -6,7 +6,7 @@ LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR BERUFSTÄTIGE FÜR
 
 WIRTSCHAFTSINGENIEURWESEN
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -56,9 +56,9 @@ Betriebsinformatik ...... - - 2 2 2 2 - - 8 I
 
 12. Fertigungstechnik und
 
-Maschinenelemente *1) ... 2 2 2 2 2 2 4 4 20 I
+Maschinenelemente *2) ... 2 2 2 2 2 2 4 4 20 I
 
-13. Betriebstechnik *2) ....... - - 2 2 2 2 3 3 14 I
+13. Betriebstechnik *3) ..... - - 2 2 2 2 3 3 14 I
 
 14. Maschinen- und
 
@@ -90,7 +90,7 @@ Gesamtwochenstundenzahl ..... 25 25 25 25 25 25 25 25 200
 
 ---------------------------------------------------------------------
 
-B. Freigegenstände *3)
+B. Freigegenstände
 
 ---------------------------------------------------------------------
 
@@ -98,7 +98,7 @@ Qualitätssicherung .......... - - - - 1 1 1 1 I
 
 ---------------------------------------------------------------------
 
-C. Förderunterricht *3)
+C. Förderunterricht
 
 ---------------------------------------------------------------------
 
@@ -140,7 +140,7 @@ Siehe Anlage 2.
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 1. Semester:
 
 Sprachnormen:
 
@@ -154,7 +154,7 @@ Auseinandersetzung mit Texten:
 
 Sach- und Gebrauchstexte. Vergleich desselben Sachverhalts in verschiedenen Darstellungsformen.
 
-- 2. Semester (3 Wochenstunden):
+- 2. Semester:
 
 Arbeitstechniken:
 
@@ -174,7 +174,7 @@ Auseinandersetzung mit Texten:
 
 Vergleich literarischer Werke desselben Themenkreises an Beispielen aus dem deutschsprachigen, insbesondere österreichischen Schrifttum des 19. und des 20. Jahrhunderts. Anwendung einfacher Analyseformen (Thema, Motiv, Stoff, Umraum, Handlung).
 
-- 3. bis 6. Semester (je 2 Wochenstunden):
+- 3. bis 6. Semester:
 
 Siehe Anlage 2 unter Beachtung, daß das 3. und 4. Semester dem ersten bzw. zweiten Semester des II. Jahrganges in Anlage 2 und das
 
@@ -186,15 +186,15 @@ Siehe Anlage 2.
 
 3. ENGLISCH
 
-Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)'' in Anlage 2 unter Beachtung, daß die Semester 1 und 2 dem ersten bzw. zweiten Semester des I. Jahrganges in Anlage 2 entsprechen, die Semester 3 und 4 dem ersten bzw. zweiten Semester des II. Jahrganges in Anlage 2 usw.
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 2 unter Beachtung, daß die Semester 1 und 2 dem ersten bzw. zweiten Semester des I. Jahrganges in Anlage 2 entsprechen, die Semester 3 und 4 dem ersten bzw. zweiten Semester des II. Jahrganges in Anlage 2 usw.
 
 4. GESCHICHTE
 
-Siehe den Pflichtgegenstand „Geschichte und Sozialkunde'' in Anlage 2 unter Beachtung, daß das 3. und 4. Semester dem ersten bzw. zweiten Semester des I. Jahrganges in Anlage 2 entsprechen.
+Siehe den Pflichtgegenstand „Geschichte und Sozialkunde” in Anlage 2 unter Beachtung, daß das 3. und 4. Semester dem ersten bzw. zweiten Semester des I. Jahrganges in Anlage 2 entsprechen.
 
 5. GEOGRAPHIE
 
-Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde'' in Anlage 2 unter Beachtung, daß das 3. und 4. Semester dem ersten bzw. zweiten Semester des I. Jahrganges in Anlage 2 entsprechen.
+Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde” in Anlage 2 unter Beachtung, daß das 3. und 4. Semester dem ersten bzw. zweiten Semester des I. Jahrganges in Anlage 2 entsprechen.
 
 - 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
@@ -208,7 +208,7 @@ Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherhe
 
 Lehrstoff:
 
-- 1. Semester (4 Wochenstunden):
+- 1. Semester:
 
 Numerik und Algebra:
 
@@ -218,7 +218,7 @@ Geometrie:
 
 Trigonometrie des rechtwinkeligen Dreieckes. Berechnungen mit Hilfe des Sinus- und Cosinussatzes. Stereometrie (Oberflächen- und Volumsberechnungen eben- und krummflächig begrenzter Körper).
 
-- 2. Semester (4 Wochenstunden):
+- 2. Semester:
 
 Numerik und Algebra:
 
@@ -228,7 +228,7 @@ Geometrie:
 
 Analytische Geometrie (Gerade, Ebenen, Kegelschnitte).
 
-- 3. Semester (3 Wochenstunden):
+- 3. Semester:
 
 Analysis:
 
@@ -238,13 +238,13 @@ Geometrie:
 
 Grundlagen der Vektorrechnung (Koordinatendarstellung, Addition und Subtraktion, Multiplikation eines Vektors mit einem Skalar, Skalar- und Vektorprodukt von Vektoren, Geraden- und Ebenendarstellung).
 
-- 4. Semester (3 Wochenstunden):
+- 4. Semester:
 
 Analysis:
 
 Technische Anwendungen der Differential- und Integralrechnung. Numerische Integration. Potenzreihen, Taylorreihen.
 
-- 5. Semester (3 Wochenstunden):
+- 5. Semester:
 
 Statistik und Wahrscheinlichkeitsrechnung:
 
@@ -252,7 +252,7 @@ Beschreibende Statistik; Häufigkeitsverteilung, Zentral- und Streuungsmaße, Zu
 
 Parameter- und Polarkoordinatendarstellung. Krümmung ebener Kurven. Technisch wichtige Kurven.
 
-- 6. Semester (3 Wochenstunden):
+- 6. Semester:
 
 Analysis:
 
@@ -288,7 +288,7 @@ Der Schüler soll spezielle Aufgaben des Fachgebietes mittels erstellter EDV-Pro
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Hardwarekomponenten von EDV-Systemen:
 
@@ -308,7 +308,7 @@ Methoden des strukturierten Softwareentwurfs. Kontrollstrukturen.
 
 Strukturierte Datentypen. Prozedurtechnik.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Standardsoftware:
 
@@ -322,7 +322,7 @@ Anwendungen des Fachgebietes. Programmbibliotheken.
 
 Programmadaptierung, Programmoptimierung.
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Standardsoftware:
 
@@ -332,7 +332,7 @@ Betriebssysteme und Datennetze:
 
 Multi-Tasking-, Multi-User-Betriebssysteme. Lokale Netzwerke. Datenfernverarbeitung, Datennetze, Telefax, Telex, ISDN.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Informationsbeschaffung:
 
@@ -362,7 +362,7 @@ Der Schüler soll die theoretischen Grundlagen für mechanischtechnische Berechn
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 1. Semester:
 
 Statik:
 
@@ -372,7 +372,7 @@ Festigkeitslehre:
 
 Spannungsarten, Hookesches Gesetz für Normal- und Schubspannnungen, Spannungs- Dehnungsdiagramm, Festigkeitswerte und zulässige Beanspruchung, Belastungsfälle.
 
-- 2. Semester (3 Wochenstunden):
+- 2. Semester:
 
 Statik:
 
@@ -382,7 +382,7 @@ Festigkeitslehre:
 
 Beanspruchungsarten (Zug, Druck, Flächenpressung, einfache Abscherung, Biegung). Einfache Festigkeitsberechnungen.
 
-- 3. Semester (3 Wochenstunden):
+- 3. Semester:
 
 Statik:
 
@@ -394,7 +394,7 @@ Festigkeitslehre:
 
 Flächenmomente, Spannungsberechnungen des Balkens (Biege-, Torsions- und Wärmespannungen). Zusammengesetzte Beanspruchung, Vergleichsspannung. Dauerbeanspruchung. Spannungszustände. Formänderungen (Berechnung nach Handbüchern). Knickung.
 
-- 4. Semester (3 Wochenstunden):
+- 4. Semester:
 
 Kinematik:
 
@@ -406,13 +406,13 @@ Dynamik:
 
 Dynamisches Grundgesetz. Dynamik des starren Körpers (Impulssatz; Energiesatz, Arbeitssatz; Drallsatz). Einmassenschwinger. Massenreduktion.
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Hydromechanik:
 
 Hydrostatik (ideales Fluid, Druck, hydrostatisches Grundgesetz). Kontinuitätsgleichung, Bernoulligleichung. Rohrreibung. Ausfluß aus Gefäßen und Mündungen. Kraftwirkung strömender Flüssigkeiten.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Thermodynamik:
 
@@ -420,7 +420,7 @@ Thermodynamisches System. Zustandsgrößen. Prozeßgrößen (Arbeit, Wärme), 1.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der betrieblichen Praxis. Moderne Hilfsmittel wie technische Demonstrationsgeräte und Softwareprodukte sind anzuwenden. Zur rechtzeitigen Bereitstellung von Vorkenntnissen ist die Absprache mit den Lehrern der Pflichtgegenstände „Mathematik und angewandte Mathematik'', „Physik und angewandte Physik'' und „Elektronische Datenverarbeitung und Betriebsinformatik'' erforderlich.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der betrieblichen Praxis. Moderne Hilfsmittel wie technische Demonstrationsgeräte und Softwareprodukte sind anzuwenden. Zur rechtzeitigen Bereitstellung von Vorkenntnissen ist die Absprache mit den Lehrern der Pflichtgegenstände „Mathematik und angewandte Mathematik”, „Physik und angewandte Physik” und „Elektronische Datenverarbeitung und Betriebsinformatik” erforderlich.
 
 In jedem Jahrgang zwei Schularbeiten pro Semester.
 
@@ -436,13 +436,13 @@ Er soll den Einsatz von Werkzeugen, Vorrichtungen und Maschinen der spanenden un
 
 Lehrstoff:
 
-- 1. Semester (2 Wochenstunden):
+- 1. Semester:
 
 Werkstoffe:
 
 Einteilung und normgemäße Bezeichnung. Aufbau und Eigenschaften der Metalle. Stahlsorten, Eisengußwerkstoffe, Nichteisenmetalle und ihre Legierungen.
 
-- 2. Semester (2 Wochenstunden):
+- 2. Semester:
 
 Werkstoffe:
 
@@ -454,13 +454,13 @@ Verbindungselemente:
 
 Lösbare und nicht lösbare Verbindungen, Berechnung.
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Werkstoffe:
 
 Legierungen, Zustandsdiagramme. Wärmebehandlung, Prüfmethoden. Eigenschaften und Verwendung der wichtigsten Kunststoffe.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Rohrleitungs- und Federelemente:
 
@@ -470,13 +470,13 @@ Konstruktionsregeln:
 
 Schweiß-, Guß- und Schmiedekonstruktionen.
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Elemente der Drehbewegung:
 
 Achsen , Wellen, Mitnehmerverbindungen, Gestaltung und Berechnung. Wälzlager; einfache Gleitlagerungen. Kupplungen, Zahnradgetriebe und Hülltriebe.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Spanende Fertigungsverfahren:
 
@@ -486,7 +486,7 @@ Werkzeugmaschinen:
 
 Hauptbaugruppen; Fehlerquellen. Bohr-, Dreh-, Fräs- und Schleifmaschinen. CNC-Verfahren. Bearbeitungszentren. Flexible Fertigung, moderne CAM-Verfahren.
 
-- 7. Semester (4 Wochenstunden):
+- 7. Semester:
 
 Vorrichtungsbau:
 
@@ -498,7 +498,7 @@ Werkstück- und Werkzeugtransport:
 
 Magazine und Speicher, Greifeinrichtungen, Transporteinrichtungen, Handhabungseinrichtungen. Flexible Automatisierung.
 
-- 8. Semester (4 Wochenstunden):
+- 8. Semester:
 
 Spanlose Formgebung:
 
@@ -520,9 +520,9 @@ Kunststoffverarbeitung; Holzbearbeitung.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der betrieblichen Praxis. Daher wird zB im Themenbereich „Werkstoffe'' die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten. Der technischen Entwicklung entsprechend kommt im Themenbereich „Nichtmetallische Werkstoffe'' der Kunststoffverarbeitung besondere Bedeutung zu.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der betrieblichen Praxis. Daher wird zB im Themenbereich „Werkstoffe” die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten. Der technischen Entwicklung entsprechend kommt im Themenbereich „Nichtmetallische Werkstoffe” der Kunststoffverarbeitung besondere Bedeutung zu.
 
-Große Bedeutung kommt der Entwicklung der Selbsttätigkeit des Schülers zu. Der Unterricht baut unter Beachtung des aktuellen Standes der Technik auf Vorkenntnissen aus den Pflichtgegenständen „Angewandte Physik'' sowie „Angewandte Chemie'' auf. Besonders wichtig im Zusammenwirken mit den Lehrern des Pflichtgegenstands „Konstruktionsübungen und Darstellende Geometrie'' und „Laboratorium'' ist die ausführliche Behandlung von Problemen der flexiblen Automatisierung unter Anwendung moderner Informationstechniken.
+Große Bedeutung kommt der Entwicklung der Selbsttätigkeit des Schülers zu. Der Unterricht baut unter Beachtung des aktuellen Standes der Technik auf Vorkenntnissen aus den Pflichtgegenständen „Angewandte Physik” sowie „Angewandte Chemie” auf. Besonders wichtig im Zusammenwirken mit den Lehrern des Pflichtgegenstands „Konstruktionsübungen und Darstellende Geometrie” und „Laboratorium” ist die ausführliche Behandlung von Problemen der flexiblen Automatisierung unter Anwendung moderner Informationstechniken.
 
 In allen Bereichen der Fertigungstechnik ist auf die Beachtung der Sicherheitsvorschriften besonders hinzuweisen.
 
@@ -534,7 +534,7 @@ Der Schüler soll einzelne und vernetzte Aufgaben der betrieblichen Produktion u
 
 Lehrstoff:
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Unternehmensorganisation:
 
@@ -558,19 +558,19 @@ Planung, Gestaltung, Steuerung, Arbeits- und Fristenplan,
 
 Organisation der Arbeitsvorbereitung.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Kostenrechnung:
 
 Betriebliches Rechnungswesen, Kostenerfassung, Kostenarten, Kostenstellen, Kostenträger, Betriebsabrechnungsbogen. Kalkulationsverfahren.
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Arbeitsstudium und Zeitwirtschaft:
 
 Zeit- und Leistungslohnermittlung. Logistik und Materialflußplanung. Arbeitsrecht, Arbeitsbewertung.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Kostenrechnung:
 
@@ -582,7 +582,7 @@ Plankostenrechnung. Wirtschaftlichkeitsrechnung - statische
 
 Verfahren.
 
-- 7. Semester (3 Wochenstunden):
+- 7. Semester:
 
 Controlling:
 
@@ -592,7 +592,7 @@ Arbeitsgestaltung und Ergonomie:
 
 Ablaufgestaltung, Erzeugnisgestaltung, Fließarbeit, Bildschirmarbeit, Wertanalyse. Arbeitsunterweisung, Arbeitssicherheit, Vorschlagswesen. Klima, Beleuchtung, Lärm, Umweltfaktoren am Arbeitsplatz.
 
-- 8. Semester (3 Wochenstunden):
+- 8. Semester:
 
 Produktionsplanung und -steuerung:
 
@@ -616,7 +616,7 @@ Der Schüler soll den Aufbau, die Arbeitsweise, das Betriebsverhalten, die Regel
 
 Lehrstoff:
 
-- 7. Semester (3 Wochenstunden):
+- 7. Semester:
 
 Fördermaschinen:
 
@@ -626,7 +626,7 @@ Pumpen und Verdichter:
 
 Aufbau, Bauarten, Betriebverhalten, Einsatzbereiche.
 
-- 8. Semester (3 Wochenstunden):
+- 8. Semester:
 
 Anlagen der Energiewirtschaft:
 
@@ -640,7 +640,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der betrieblichen Praxis. Zu jedem Themenbereich gehören Wirtschaftlichkeitsüberlegungen sowie Auswirkungen auf andere Betriebsbereiche und auf die Umwelt.
 
-Geeignete Themenbereiche können durch Zusammenarbeit mit den Lehrern des Pflichtgegenstands „Laboratorium'' vertieft werden.
+Geeignete Themenbereiche können durch Zusammenarbeit mit den Lehrern des Pflichtgegenstands „Laboratorium” vertieft werden.
 
 - 15. ELEKTROTECHNIK UND ELEKTRONIK
 
@@ -650,7 +650,7 @@ Der Schüler soll die für die Fachrichtung bedeutsamen Gesetze der Elektrotechn
 
 Lehrstoff:
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Begriffe:
 
@@ -660,7 +660,7 @@ Elektronik:
 
 Halbleiter. Passive und aktive Bauelemente (Aufbau, Wirkungsweise, Kennlinien, Anwendungen).
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Wechselstrom- und Drehstromtechnik:
 
@@ -684,7 +684,7 @@ Der Schüler soll den Aufbau und die Wirkungsweise der gebräuchlichsten Meß-, 
 
 Lehrstoff:
 
-- 7. Semester (3 Wochenstunden):
+- 7. Semester:
 
 Meßtechnik:
 
@@ -696,7 +696,7 @@ Schaltalgebra. Theoretische Lösung einfacher kombinatorischer und sequentieller
 
 Sicherheitstechnische Aspekte der Automatisierungstechnik.
 
-- 8. Semester (3 Wochenstunden):
+- 8. Semester:
 
 Regelungstechnik:
 
@@ -718,7 +718,7 @@ Der Schüler soll die Aufgaben der Führungskraft für die Erreichung der Untern
 
 Lehrstoff:
 
-- 7. Semester (2 Wochenstunden):
+- 7. Semester:
 
 Menschenführung:
 
@@ -728,7 +728,7 @@ Führungsaufgaben:
 
 Ziele vereinbaren. Planen, organisieren und kontrollieren. Projektmanagement. Umfassendes Qualitätsmanagement.
 
-- 8. Semester (2 Wochenstunden):
+- 8. Semester:
 
 Führungspersönlichkeit:
 
@@ -750,7 +750,7 @@ Der Schüler soll statistische Gesetzmäßigkeiten erfassen und interpretieren k
 
 Lehrstoff:
 
-- 5. Semester (3 Wochenstunden):
+- 5. Semester:
 
 Qualitätssicherungssystem:
 
@@ -764,7 +764,7 @@ Statistische Prozeßlenkung:
 
 Qualitätsregelkarten, Prozeßfähigkeit.
 
-- 6. Semester (3 Wochenstunden):
+- 6. Semester:
 
 Annahmestichprobenprüfung:
 
@@ -792,7 +792,7 @@ Er soll einfache Vorrichtungen und Werkzeuge selbsttätig gestalten und berechne
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden):
+- 1. Semester:
 
 Elemente:
 
@@ -804,7 +804,7 @@ Darstellende Geometrie:
 
 Darstellen einfacher technischer Körper in den drei Hauptrissen, Seitenrisse als Konstruktionshilfsmittel. Lösung stereometrischer Aufgaben mit Hilfe von Normalprojektion. Prismen- und Pyramidenflächen.
 
-- 2. Semester (3 Wochenstunden):
+- 2. Semester:
 
 Werkzeichnungen:
 
@@ -816,7 +816,7 @@ Darstellende Geometrie:
 
 Darstellen einfacher technischer Körper in genormter Axonometrie; Normalriß des Kreises. Zylinder-, Kegel- und Kugelflächen. Einfache ebene Schnitte.
 
-- 3. Semester (2 Wochenstunden):
+- 3. Semester:
 
 Maschinenelemente:
 
@@ -826,7 +826,7 @@ Werkzeichnungen:
 
 Einfache Normteile und Bauteile. Stücklisten. CAD-Einführung.
 
-- 4. Semester (2 Wochenstunden):
+- 4. Semester:
 
 Verbindungselemente:
 
@@ -836,7 +836,7 @@ Rohrleitungselemente:
 
 Rohrleitungssysteme, Absperr- und Regelorgane.
 
-- 5. Semester (2 Wochenstunden):
+- 5. Semester:
 
 Verbindungselemente:
 
@@ -846,19 +846,19 @@ Maschinenelemente:
 
 Kupplungen, Wellen, Lagerungen, Federelemente.
 
-- 6. Semester (2 Wochenstunden):
+- 6. Semester:
 
 Maschinenelemente:
 
 Zahnräder- und Zahnradgetriebe. Zugmitteltriebe.
 
-- 7. Semester (4 Wochenstunden):
+- 7. Semester:
 
 Fertigungstechnik:
 
 Zwei Projekte.
 
-- 8. Semester (4 Wochenstunden):
+- 8. Semester:
 
 Automatisation:
 
@@ -878,9 +878,9 @@ Der Schüler soll Planungs-, Meß- und Prüfaufgaben der betrieblichen Laborator
 
 Lehrstoff:
 
-- 7. und 8. Semester (je 6 Wochenstunden):
+- 7. und 8. Semester:
 
-Übungen aus den Stoffgebieten „Elektronische Datenverarbeitung und Betriebsinformatik'', „Fertigungstechnik und Maschinenelemente'', „Betriebstechnik'', „Maschinen- und Fördertechnik'', „Elektrotechnik und Elektronik'', „Meß-, Steuerungs- und Regelungstechnik'', „Mitarbeiterführung'' und „Qualitätssicherung'' betreffend den jeweiligen Lehrstoff der Pflichtgegenstände.
+Übungen aus den Stoffgebieten „Elektronische Datenverarbeitung und Betriebsinformatik”, „Fertigungstechnik und Maschinenelemente”, „Betriebstechnik”, „Maschinen- und Fördertechnik”, „Elektrotechnik und Elektronik”, „Meß-, Steuerungs- und Regelungstechnik”, „Mitarbeiterführung” und „Qualitätssicherung” betreffend den jeweiligen Lehrstoff der Pflichtgegenstände.
 
 Didaktische Grundsätze:
 
@@ -902,7 +902,7 @@ Der Schüler soll facheinschlägige Erzeugnisse nach normgerechten Zeichnungen u
 
 Lehrstoff:
 
-- 1. Semester (5 Wochenstunden):
+- 1. Semester:
 
 Kunststoffverarbeitung:
 
@@ -912,7 +912,7 @@ Arbeitsvorbereitung:
 
 Organisation und Planung. Kontrolle und Abrechnung von Fertigungsprozessen; Abrechnung von Werkstättenaufträgen. Qualitätskontrolle, Fertigungsmeßtechnik.
 
-- 2. Semester (5 Wochenstunden):
+- 2. Semester:
 
 Mechanische Werkstätte:
 
@@ -940,19 +940,19 @@ Der Schüler soll die für die Berufspraxis notwendige Sicherheit in der Anwendu
 
 Lehrstoff:
 
-- 5. Semester (1 Wochenstunde):
+- 5. Semester:
 
 Statistische Methoden der Qualitätslenkung:
 
 Einsatzmöglichkeiten und Beurteilungskriterien. Auswahl geeigneter Stichproben.
 
-- 6. Semester (1 Wochenstunde):
+- 6. Semester:
 
 Statistische Methoden der Qualitätslenkung:
 
 Qualitätssicherung im Betrieb. Statistische Prozeßregelung; Auswahl geeigneter Qualitätsregelkarten.
 
-- 7. und 8. Semester (je 1 Wochenstunde):
+- 7. und 8. Semester:
 
 Versuchsmethodik:
 
@@ -976,10 +976,10 @@ Siehe Anlage 2.
 
 ---------------------------------------------------------------------
 
-*1) einschließlich Werkstofftechnik und Werkstoffprüfung *2) einschließlich Marketing
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 2 abgewichen werden.
 
-*3) Siehe Anlage 2, Abschnitt Ia.
+*2) Einschließlich Werkstofftechnik und Werkstoffprüfung. *3) Einschließlich Marketing.
 
-*4) Der Förderunterricht kann bei Bedarf je Semester für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*4) Der Förderunterricht kann bei Bedarf je Semester für höchstens acht Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 *5) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.

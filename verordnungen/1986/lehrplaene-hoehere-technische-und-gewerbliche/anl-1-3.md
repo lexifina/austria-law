@@ -1,10 +1,12 @@
 Anlage 1.3.3
 
+--------------
+
 LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR ELEKTRONISCHE
 
 DATENVERARBEITUNG UND ORGANISATION
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -60,21 +62,21 @@ Datenverarbeitung.......... 4 5 - - - 9 I
 
 11. Prozeßregelung und
 
-Rechnerverbund *1)......... - - 2 2 2 6 I
+Rechnerverbund *2)......... - - 2 2 2 6 I
 
-12. Programmieren *1).......... 4 7 4 3 2 20 I
+12. Programmieren *2).......... 4 7 4 3 2 20 I
 
 13. EDV-Betriebssystem......... - - 3 - - 3
 
 14. System und
 
-Einsatzplanung *1)......... - - - 3 4 7 I
+Einsatzplanung *2)......... - - - 3 4 7 I
 
 15. Angewandte Datentechnik.... - - 3 3 3 9 I
 
-16. Projektentwicklung *1)..... - - 2 3 7 12 I
+16. Projektentwicklung *2)..... - - 2 3 7 12 I
 
-17. Rechnungswesen *1)......... 3 3 2 2 2 12 I
+17. Rechnungswesen *2)......... 3 3 2 2 2 12 I
 
 18. Betriebliche Organisation.. 3 2 3 2 2 12 II
 
@@ -104,7 +106,7 @@ III. bzw. V. Jahrgang.
 
 Wochenstunden Lvpfl.
 
-Freigegenstände *4) Jahrgang Gruppe
+Freigegenstände Jahrgang Gruppe
 
 I. II. III. IV. V.
 
@@ -112,17 +114,15 @@ I. II. III. IV. V.
 
 Zweite lebende
 
-Fremdsprache *2).............. - - 3 3 3 (I)
+Fremdsprache *3).............. - - 3 3 3 (I)
 
 REFA.......................... - - - - 2 I
 
 Qualitätssicherung............ - - - 2 - I
 
-Aktuelle Fachgebiete.......... - - 2 2 2 I bis VI
-
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen *4)
+Unverbindliche Übungen
 
 ---------------------------------------------------------------------
 
@@ -130,21 +130,21 @@ Leibesübungen..... (bis zu) 2 2 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
-Förderunterricht *4)
+Förderunterricht
 
 ---------------------------------------------------------------------
 
-Deutsch....................... *3) *3) *3) *3) *3) (I)
+Deutsch....................... *4) *4) *4) *4) *4) (I)
 
-Lebende Fremdsprache.......... *3) *3) *3) *3) *3) (I)
+Lebende Fremdsprache.......... *4) *4) *4) *4) *4) (I)
 
 Mathematik und angewandte
 
-Mathematik.................... *3) *3) *3) *3) *3) (I)
+Mathematik.................... *4) *4) *4) *4) *4) (I)
 
 Fach-theoretische
 
-Pflichtgegenstände............ *3) *3) *3) *3) *3) I-III
+Pflichtgegenstände............ *4) *4) *4) *4) *4) I-III
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -194,7 +194,7 @@ Der Schüler soll die für das Verständnis des politischen und sozialen Lebens 
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Volkswirtschaft:
 
@@ -210,7 +210,7 @@ Weiterbildung:
 
 Nachschlagwerke, Zeitschriften, Institutionen.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Unternehmerrecht:
 
@@ -240,7 +240,7 @@ Didaktische Grundsätze:
 
 Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
 
-In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde'' zurückgegriffen werden können.
+In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde” zurückgegriffen werden können.
 
 Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung, vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen auch schulfremder Personen große Bedeutung zu. In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und Diskussion zweckmäßige Arbeitsformen sind.
 
@@ -254,7 +254,7 @@ Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherhe
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
+I. Jahrgang:
 
 Algebra:
 
@@ -272,7 +272,7 @@ Geometrie:
 
 Planimetrie (Kongruenz, Ähnlichkeit; Dreieck, Viereck, Vieleck, Kreis; Pythagoräische Lehrsatzgruppe). Trigonometrie des rechtwinkeligen Dreiecks.
 
-II. Jahrgang (4 Wochenstunden):
+II. Jahrgang:
 
 Algebra:
 
@@ -292,7 +292,7 @@ Berechnung des Dreiecks mit Hilfe des Sinus- und Cosinus-Satzes;
 
 Oberflächen- und Volumsberechnungen.
 
-III. Jahrgang (4 Wochenstunden):
+III. Jahrgang:
 
 Analysis:
 
@@ -306,7 +306,7 @@ Algebra:
 
 Matrizen und Determinanten.
 
-IV. Jahrgang (4 Wochenstunden):
+IV. Jahrgang:
 
 Algebra:
 
@@ -338,7 +338,7 @@ Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Naturgesetz
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Allgemeine Physik:
 
@@ -358,7 +358,7 @@ Elektrizität:
 
 Elektrische Ladung, elektrisches Feld, elektrischer Strom. Wirkungen des elektrischen Stromes.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Elektrizität:
 
@@ -380,7 +380,7 @@ Strahlung:
 
 Photometrie, Strahlung des schwarzen Körpers, Spektren.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Elektrizität und Magnetismus:
 
@@ -390,7 +390,7 @@ Digitalelektronik:
 
 Bauelemente, Gatter, Schaltungen. Optoelektronik.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Thermodynamik:
 
@@ -410,7 +410,7 @@ Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur theoretischen Durch
 
 Am besten bewährt sich das Ausgehen von Experimenten und Versuchsbeobachtungen, aus denen physikalische Zusammenhänge erschlossen und Gesetzmäßigkeiten formuliert werden.
 
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern des Pflichtgegenstandes „Prozeßregelung und Rechnerverbund'' wichtig.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Absprache mit den Lehrern des Pflichtgegenstandes „Prozeßregelung und Rechnerverbund” wichtig.
 
 - 9. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK.
 
@@ -428,7 +428,7 @@ Der Schüler soll zur Weiterbildung auf dem Gebiet der automatischen Datenverarb
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
+I. Jahrgang:
 
 Daten und Datenträger:
 
@@ -454,7 +454,7 @@ Aussagenlogik:
 
 Boolesche Algebra. Aussagenlogische Verknüpfungen, Übertragung von Sachverhaltsdarstellungen im Deutschen in aussagenlogische Symbolik und umgekehrt, Wahrheitsfunktionen, Tautologien, Kontradiktionen und erfüllbare Sätze, Einsetzung und Ersetzung; Junktorenbasen und Normalformen. Vereinfachung von aussagenlogischen Ausdrücken.
 
-II. Jahrgang (5 Wochenstunden):
+II. Jahrgang:
 
 Schaltalgebra:
 
@@ -492,7 +492,7 @@ Der Schüler soll Computer für Regelung und Datenfernverarbeitung einsetzen kö
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Prozeßrechentechnik:
 
@@ -502,7 +502,7 @@ Hardware des Rechnerverbundes:
 
 Modems, Knotenrechner, Netzstrukturen; Arten des Rechnerverbundes.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Hardware des Rechnerverbundes:
 
@@ -514,7 +514,7 @@ Spezielle Protokolle und Leitungsprozeduren, geeignete
 
 Programmiersprachen, Normungen, Datenschutz.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Steuerung und Regelung:
 
@@ -552,7 +552,7 @@ Bei der Problemlösung in Gruppenarbeit soll er das Gruppenziel unterstützen un
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
+I. Jahrgang:
 
 Algorithmik:
 
@@ -562,7 +562,7 @@ Programmiersprache (problemorientierte Sprache):
 
 Semantik und Syntax. Entwerfen, Kodieren, Testen von Programmen, Fehlersuche, Programmdurchführung. Zusammenhang mit dem verwendeten Betriebssystem. Programmdokumentation.
 
-II. Jahrgang (7 Wochenstunden):
+II. Jahrgang:
 
 Algorithmik:
 
@@ -580,7 +580,7 @@ Standardsoftware und Programmierwerkzeuge:
 
 Unterprogramme und Programmodule, Einsatzmöglichkeiten und Anwendungen von Hilfsprogrammen.
 
-III. Jahrgang (4 Wochenstunden):
+III. Jahrgang:
 
 Programmiersprachen (eine problemorientierte und eine maschinennahe Sprache):
 
@@ -604,7 +604,7 @@ Programme und Programmodule (kaufmännische und technische Themen),
 
 Anwendung der Speicherung von Massendaten.
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Programmieranwendungen:
 
@@ -618,13 +618,13 @@ Systemprogrammierung:
 
 Interprozeßkommunikation, systemnahe Software.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Aktuelle Anwendungen des Computers (Aufgabenarten, praktische Umsetzung). Management-Informations-Systeme.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Auswahl der Assemblersprache und der Betriebssysteme sind der zur Verfügung stehende Maschinenpark, für die Auswahl der ersten problemorientierten Programmiersprache deren leichte Erlernbarkeit, für die Auswahl der zweiten problemorientierten Programmiersprache deren Einsatz in der Praxis, für die Auswahl der Übungen der Stand des Unterrichtes im Pflichtgegenstand „Projektentwicklung'', sowie die Interessen der Schüler.
+Hauptkriterien für die Auswahl der Assemblersprache und der Betriebssysteme sind der zur Verfügung stehende Maschinenpark, für die Auswahl der ersten problemorientierten Programmiersprache deren leichte Erlernbarkeit, für die Auswahl der zweiten problemorientierten Programmiersprache deren Einsatz in der Praxis, für die Auswahl der Übungen der Stand des Unterrichtes im Pflichtgegenstand „Projektentwicklung”, sowie die Interessen der Schüler.
 
 Der Umfang der Probleme sowie die Anforderungen an die Programmdokumentation werden zweckmäßigerweise von Schulstufe zu Schulstufe gesteigert; im Sinne der Bildungs- und Lehraufgabe empfiehlt sich die möglichst frühzeitige Einführung in die aktuellen Programmiertechniken mit praxisüblichen Entwurfsmethoden.
 
@@ -638,7 +638,7 @@ Der Schüler soll den Aufbau und die Wirkungsweise der Systemsoftware in ihren G
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Aufgaben des Betriebssystems:
 
@@ -658,7 +658,7 @@ Hardwarebedarf, modularer Aufbau von Betriebssystemen, Systemgenerierung.
 
 Didaktische Grundsätze:
 
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Verwendung in der betrieblichen Praxis und die Ausstattung der Schule. Zweckmäßigerweise wird von den im Pflichtgegenstand „Programmieren'' verwendeten Betriebssystemen ausgegangen und das Verständnis der Schüler auf allgemeine Anforderungen und Realisierungen ausgedehnt.
+Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Verwendung in der betrieblichen Praxis und die Ausstattung der Schule. Zweckmäßigerweise wird von den im Pflichtgegenstand „Programmieren” verwendeten Betriebssystemen ausgegangen und das Verständnis der Schüler auf allgemeine Anforderungen und Realisierungen ausgedehnt.
 
 - 14. SYSTEM- UND EINSATZPLANUNG
 
@@ -674,7 +674,7 @@ Der Schüler soll die Vor- und Nachteile kurzfristig und langfristig befriedigen
 
 Lehrstoff:
 
-IV. Jahrgang (3 Wochenstunden): EDV im Unternehmen:
+IV. Jahrgang: EDV im Unternehmen:
 
 Berücksichtigung der betrieblichen Organisation in EDV-Lösungen. Zentrale und dezentrale Datenverarbeitung, EDV außer Haus; Gegenüberstellung. Servicebüro, EDV-Abteilung, EDV am Arbeitsplatz, EDV als Planungsinstrument.
 
@@ -698,7 +698,7 @@ Planung einer EDV-Abteilung:
 
 Datenflußuntersuchungen, personelle Voraussetzungen. Wirtschaftlichkeitsüberlegungen (Kosten- und Zeitschätzungen, voraussichtliche Datenmengen). Zugriff zur EDV vom Arbeitsplatz.
 
-V. Jahrgang (4 Wochenstunden):
+V. Jahrgang:
 
 EDV-Systemeinsatz:
 
@@ -734,7 +734,7 @@ Der Schüler soll moderne Methoden der Datenerfassung und -speicherung sowie der
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Speicherung und Zugriff:
 
@@ -760,7 +760,7 @@ Organisation der Ein- und Ausgabe:
 
 Formen, Formulare, Beleggestaltung, Geräte, Zentralisierung und Dezentralisierung. Verschlüsselungs- und Prüfmöglichkeiten. Datenerfassungssysteme im betrieblichen Umfeld.
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Dateien:
 
@@ -774,7 +774,7 @@ Datensysteme:
 
 Datenbanksysteme (Konzepte, Aufbau, Zugriffsmöglichkeiten, Transaktionen, Einsatzmöglichkeiten, Datenkonsistenz, verteilte Systeme).
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Datensysteme:
 
@@ -800,7 +800,7 @@ Bei der Problemlösung in Gruppenarbeit soll der Schüler das Gruppenziel unters
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Projektvorplanung:
 
@@ -826,7 +826,7 @@ Kommunikation:
 
 Arbeitsanweisungen, Organisationshandbuch, Bedieneranweisung.
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Computerunterstützte Projektplanung:
 
@@ -838,7 +838,7 @@ Fallstudien:
 
 Projekte aus den Bereichen der Betriebswirtschaft, der betrieblichen Organisation und technischen Teilbereichen.
 
-V. Jahrgang (7 Wochenstunden):
+V. Jahrgang:
 
 Fallstudien:
 
@@ -870,7 +870,7 @@ Der Schüler soll zur selbständigen Arbeit und zur Arbeit im Team sowie zur Ver
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Stellung des Rechnungswesens:
 
@@ -884,7 +884,7 @@ Steuern:
 
 Steuersystematik; Umsatzsteuer (Begriff, Auswirkungen im Beschaffungs- und Absatzbereich, formale Bestimmungen).
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 Steuern:
 
@@ -898,15 +898,17 @@ Bilanz:
 
 Bewertungsgrundsätze, Waren- und Materialbewertung. Anlagenbewertung (Begriff und Ursachen der Anlagenabschreibung, Berechnung und Verbuchung von selbsterstellten und von im Bau befindlichen Anlagen, Erhaltungs- und Herstellungsaufwand, Ausscheidung von Anlagen), Forderungsbewertung, Rechnungsabgrenzung, Rückstellungen, Rücklagen. Einsatz von Bilanzprogrammen.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Kosten- und Leistungsverrechnung:
 
 Aufgaben und Stellung der Kostenrechnung im Rechnungswesen; Kostenbegriffe; Kostenarten; Kostenabhängigkeit. Kostenartenrechnung (Arten der Kostenerfassung, Berechnung der kalkulatorischen Kosten). Kostenzurechnung (Kostenstellenrechnung, Kostenträgerrechnung, innerbetriebliche Leistungsverrechnung). Leistungserfassung (Kostenträgererfolgsrechnung, Periodenerfolgsrechnung, Ermittlung des Betriebs- und Unternehmensergebnisses, Bewertung der Halb- und Fertigerzeugnisse). Kostenrechnungsverfahren als Managementinstrument, als Zeitproblem (Istkosten, Plankosten, Abweichungsanalyse), als Zurechnungsproblem (Vollkosten, Teilkosten). Auswahl des geeigneten Kostenrechnungsverfahrens und Einbindung in die organisatorischen Gegebenheiten des Betriebs. Einsatz von Kostenrechnungsprogrammen.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
-Ausweitung der Zahlen des Rechnungswesens für unternehmerische Entscheidungen:
+Ausweitung der Zahlen des Rechnungswesens für unternehmerische
+
+Entscheidungen:
 
 Gewinnung, Aufbereitung und Darstellung des Zahlenmaterials; laufende Auswertung aus dem Rechnungswesen (Zwischenabschluß und kurzfristige Erfolgsrechnung; Bilanzanalyse und Betriebsvergleich). Gesamtplanung (Umsatzplan bis Plan-Bilanz und Finanzplan). Controlling. Investitionsentscheidungen.
 
@@ -918,7 +920,7 @@ Steuern:
 
 Abgabenverfahrensrecht; Körperschaftssteuer; Gewerbesteuer, Verkehrssteuern; Besitzsteuern; sonstige Abgaben. Errechnung des handels- und steuerrechtlichen Gewinns.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Weiterbildung im Rechnungswesen:
 
@@ -954,7 +956,7 @@ Der Schüler soll zur Weiterbildung bereit sein; er soll seine Weiterbildung sow
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Elemente der Wirtschaft:
 
@@ -972,7 +974,7 @@ Kaufvertrag:
 
 Inhalt; Anbahnung und Abschluß; Lieferung, Rechnungslegung, Zahlung; ordnungsgemäße Erfüllung, vertragswidrige Erfüllung (Arten, Folgen); Eigentumsvorbehalt, Gewährleistung, Produkthaftung.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Rechtliche Grundlagen der betrieblichen Leistungserstellung:
 
@@ -992,7 +994,7 @@ Marketing und Werbung:
 
 Betriebliche Bedeutung der Marktorientierung, Organisationsformen des Marktes, Marktforschung, Produkt- und Programmpolitik, Preis- und Konditionenpolitik, Distributionspolitik, Kommunikationspolitik.
 
-III. Jahrgang (3 Wochenstunden)
+III. Jahrgang:
 
 Branchenspezifische Besonderheiten der betrieblichen Leistungsbereiche Handel, Banken, Versicherungen, Industrie, Handwerk und sonstige Dienstleistungsbetriebe.
 
@@ -1008,7 +1010,7 @@ Organisationskreislauf:
 
 Auswahl des Organisationsproblems und Planung der Organisationsarbeit; Aufnahme des Istzustandes; Darstellungstechniken der Aufbau- und Ablauforganisation; Aufgabenanalyse; Methoden der kritischen Würdigung; Entwicklung von Sollkonzepten, Aufgabensynthese, Bewertung und Auswahl; Einführung und psychologische Vorbereitung des EDV-Einsatzes, Bewältigung von Organisationswiderständen; Erfolgskontrolle.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Arbeitsstudium und -techniken:
 
@@ -1024,7 +1026,7 @@ Begriff, Kriterien und Förderung des Führungserfolges;
 
 Führungsformen und -stile, Führungstechniken.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Investition und Finanzierung:
 
@@ -1056,7 +1058,7 @@ Der Schüler soll Verhaltensmotive und Interessenkonflikte analysieren können u
 
 Lehrstoff:
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Management-Fallbeispiele:
 
@@ -1102,7 +1104,7 @@ Der Schüler soll ergonomische Aspekte von Bildschirmarbeitsplätzen erkennen. E
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
+I. Jahrgang:
 
 Kurzschrift nach der Wiener Urkunde:
 
@@ -1118,7 +1120,7 @@ Computerunterstütztes Anlegen, Bearbeiten, Speichern und Ausdrucken von Schrift
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis nach dem modernsten Stand. Der selbständigen Gestaltung und der korrekten Ausführung von Schriftstücken und Formularen, die die Zusammenarbeit mit dem Lehrer des Pflichtgegenstandes „Betriebliche Organisation'' erfordern, kommt besondere Bedeutung zu.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis nach dem modernsten Stand. Der selbständigen Gestaltung und der korrekten Ausführung von Schriftstücken und Formularen, die die Zusammenarbeit mit dem Lehrer des Pflichtgegenstandes „Betriebliche Organisation” erfordern, kommt besondere Bedeutung zu.
 
 Die Anforderungen der Praxis an das Arbeitstempo sind nur erfüllbar, wenn für numerische Eingaben die ausgelagerte Zehner-Tastatur verwendet wird. Durch Fühlungnahme mit den Klassenlehrern kann die Anwendung der Fertigkeiten auch in anderen Unterrichtsgegenständen gefördert werden.
 
@@ -1148,7 +1150,7 @@ Der Schüler soll die im REFA-Grundlehrgang definierten Kenntnisse und Fertigkei
 
 Lehrstoff:
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Begriffe und Größen:
 
@@ -1174,7 +1176,7 @@ Der Schüler soll die Bedeutung der Qualitätssicherung aus volkswirtschaftliche
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden);
+IV. Jahrgang:
 
 Stichprobenprüfung:
 
@@ -1192,7 +1194,7 @@ Wegen der zwischenbetrieblichen und oft auch internationalen Anwendung der Quali
 
 AKTUELLE FACHGEBIETE
 
-Siehe Anlage 1.
+(Anm.: aufgehoben durch BGBl. Nr. 665/1995)
 
 C. UNVERBINDLICHE ÜBUNGEN LEIBESÜBUNGEN
 
@@ -1204,14 +1206,12 @@ Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
-*1) Mit Übungen.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
-*2) Nicht die im Pflichtgegenstand „Lebende Fremdsprache''
+*2) Mit Übungen.
 
-unterrichtete Sprache; in Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen
+*3) Nicht die im Pflichtgegenstand „Lebende Fremdsprache”
 
-*3) Bei Bedarf im I. bis IV. Jahrgang je 1 oder 2 Kurse zu jeweils
+unterrichtete Sprache.
 
-höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
-
-*4) Siehe Anlage 1, Abschnitt Ia.
+*4) Der Förderunterricht kann bei Bedarf im I. bis IV. Jahrgang je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.

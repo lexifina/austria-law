@@ -6,7 +6,7 @@ LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR HOLZWIRTSCHAFT
 
 Ausbildungszweig Holztechnologie
 
-I. STUNDENTAFEL
+I. STUNDENTAFEL *1)
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
@@ -48,7 +48,7 @@ Rechtskunde und
 
 Politische Bildung ...... - - - 2 2 4 III
 
-7. Betriebswirtschaft *1) .. 3 2 2 3 3 13 I
+7. Betriebswirtschaft *2) .. 3 2 2 3 3 13 I
 
 8. Rechnungswesen .......... 3 2 2 2 - 9 I
 
@@ -114,7 +114,7 @@ Eintritt in den III. und V. Jahrgang.
 
 Wochenstunden Lehrver-
 
-Freigegenstände *5) pflich-
+Freigegenstände pflich-
 
 Jahrgang tungs-
 
@@ -126,15 +126,11 @@ Stenotypie .................. 2 2 - - - (V)
 
 Zweite lebende Fremdsprache
 
-*2) (...) ................... 2 2 2 2 2 (I)
-
-Aktuelle Fachgebiete
-
-*3) (...) ................... - - 2 2 2 I bis VI
+*3) (...) ................... 2 2 2 2 2 (I)
 
 --------------------------------------------------------------------
 
-Unverbindliche Übungen *5)
+Unverbindliche Übungen
 
 --------------------------------------------------------------------
 
@@ -142,7 +138,7 @@ Leibesübungen ...... (bis zu) 2 2 2 2 2 (IVa)
 
 --------------------------------------------------------------------
 
-Förderunterricht *5)
+Förderunterricht
 
 --------------------------------------------------------------------
 
@@ -202,7 +198,7 @@ Der Schüler soll die Bedeutung volkswirtschaftlicher Zusammenhänge für die Pr
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Stellung der Volkswirtschaftslehre:
 
@@ -240,7 +236,7 @@ Ausgewählte Kapitel der Wirtschaftspolitik:
 
 Industrie-, Handels-, Währungs-, Sozial-, Agrar- und Forstpolitik.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Unternehmerrecht:
 
@@ -278,7 +274,7 @@ Der Schüler soll zur Kommunikation und Kooperation zur selbständigen Arbeit mi
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Elemente der Wirtschaft:
 
@@ -292,7 +288,7 @@ Kaufvertrag:
 
 Rechtliche Grundlagen; Inhalt; Anbahnung und Abschluß. Ordnungsgemäße Erfüllung (Lieferung, Annahme, Zahlung).
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Kaufvertrag:
 
@@ -310,7 +306,7 @@ Materialwirtschaft:
 
 Betriebliche Bedeutung von Beschaffung und Lagerhaltung. Beschaffungspolitische Instrumente, Optimierung von Beschaffung und Lagerhaltung, Kennzahlen.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Handelsbetriebe:
 
@@ -328,7 +324,7 @@ Finanzierung:
 
 Begriff; Innen- und Außenfinanzierung; Eigen-, Fremd- und Selbstfinanzierung; Finanzierungsgrundsätze und Errechnung einschlägiger Kennzahlen; Tendenzen in der Finanzierung und Sonderformen. Investition (Begriff und Arten, Investitionsplanung und Investitionsentscheidung, Investitionsrechnung).
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Geld- und Kapitalmarkt:
 
@@ -360,7 +356,7 @@ Industrielle Leistungsbereiche:
 
 Besondere Probleme der Materialwirtschaft, Fertigung (Fertigungsprogramm, Fertigungsverfahren, Fertigungsvorbereitung, Fertigungsdurchführung, Fertigungskontrolle), besondere Probleme des industriellen Marketings, besondere Aspekte der Sägeindustrie.
 
-V. Jahrgang (3 Wochenstunden):
+V. Jahrgang:
 
 Managementfunktionen und Managementtechniken:
 
@@ -408,7 +404,7 @@ Der Schüler soll zur selbständigen Arbeit und zur Arbeit im Team sowie zur Ver
 
 Lehrstoff:
 
-I. Jahrgang (3 Wochenstunden):
+I. Jahrgang:
 
 Stellung des Rechnungswesens:
 
@@ -430,7 +426,7 @@ Bilanz:
 
 Bewertungsgrundsätze, Waren- und Materialbewertung, Anlagenbewertung (Begriff und Ursache der Anlagenabschreibung, Berechnung und Verbuchung, Formen des Anlagenverzeichnisses)
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Bilanz:
 
@@ -448,7 +444,7 @@ Verbuchung von Wechsel-, Import- und Exportgeschäften. Kontierung
 
 laufender Geschäftsfälle anhand von Belegen.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Kostenrechnung:
 
@@ -458,7 +454,7 @@ Automatisierung im Rechnungswesen:
 
 Organisation in Unternehmungen unterschiedlicher Größe und in Unternehmungen mit mehreren Betrieben.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Bilanz:
 
@@ -502,7 +498,7 @@ Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherhe
 
 Lehrstoff:
 
-I. Jahrgang (4 Wochenstunden):
+I. Jahrgang:
 
 Algebra:
 
@@ -522,7 +518,7 @@ Planimetrie (Kongruenz, Ähnlichkeit), Trigonometrie des
 
 rechtwinkeligen Dreiecks.
 
-II. Jahrgang (3 Wochenstunden):
+II. Jahrgang:
 
 Algebra:
 
@@ -532,7 +528,7 @@ Geometrie:
 
 Berechnung des Dreiecks mit Hilfe des Sinus und des Cosinussatzes.
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Analysis:
 
@@ -556,9 +552,11 @@ Der Schüler soll aus Rissen eines Objektes dessen Aufbau ablesen und die in der
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
-Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte Körper und spezielle einfache Flächen:
+Projektion und Axonometrie, Anwendung auf ebenflächig begrenzte
+
+Körper und spezielle einfache Flächen:
 
 Räumliches kartesisches Rechtssystem, Parallelprojektion. Aufbauverfahren der Axonometrie, spezielle axonometrische Angaben gemäß ÖNORM A 6240. Anwendung auf prismatische und pyramidenförmige Objekte. Strecke und Gerade, ebene Figur und Ebene, Körper und Fläche. Grundriß, Aufriß und Kreuzriß (Normalrisse in den Koordinatenebenen, Anordnung in der Zeichenebene). Konstruktion axonometrischer Risse aus gegebenen Hauptrissen und umgekehrt. Prismenfläche, Zylinderfläche, Pyramidenfläche und Kegelfläche. Konturerzeugen von Zylinder- und Kegelflächen.
 
@@ -572,7 +570,7 @@ Festlegen des Normalrisses eines Kreises durch Hauptscheitel und einen Punkt. No
 
 Objekten:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Ebene Schnitte von Prismen- und Zylinderflächen:
 
@@ -640,7 +638,7 @@ Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 EDV-Anlagen:
 
@@ -650,7 +648,7 @@ Programmentwicklung:
 
 Systematik der Problemlösung, Strukturelemente. Programmentwicklung am Gerät. Full-Screen-Editor. Kontrollstrukturen und Datentypen von einfachen Programmen ohne Dateizugriff, Unterprogrammtechniken mit und ohne Parameterübergabe. Anwendungen aus dem Fachgebiet.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 EDV-Anlagen:
 
@@ -666,7 +664,7 @@ Arbeiten mit Softwarewerkzeugen:
 
 Textverarbeitung, Tabellenkalkulation, Datenbanken, Planungsinstrumente; Dienstprogramme. Programmierhilfen.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Arbeiten mit Softwarewerkzeugen:
 
@@ -692,7 +690,7 @@ Der Schüler soll die Vorgangsweise bei der Planung und Durchführung eines Bauv
 
 Lehrstoff:
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Grundlagen des Hochbaues:
 
@@ -708,7 +706,7 @@ Raumordnungsgesetz, Flächenbebauungsgrundlagengesetz,
 
 Bautechnikgesetz, Baupolizeigesetz.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Planung, Projektierung und Durchführung eines Bauvorhabens:
 
@@ -718,7 +716,7 @@ Hochbau:
 
 Gründungen, Vermessungen, Aufgehendes Mauerwerk, Deckenkonstruktionen, Stiegen, Gerüste, Türen und Tore
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Konstruktionselemente:
 
@@ -744,7 +742,7 @@ Hallenbauwerke:
 
 Grundsätze, Konstruktionen
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Häuser und Holz:
 
@@ -770,7 +768,7 @@ Er soll Kenntnisse über die in der Säge- und Holzindustrie gebräuchlichen ele
 
 Lehrstoff:
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Begriffe:
 
@@ -798,7 +796,7 @@ Elektromotorische Antriebe:
 
 Leistungsermittlung; Betriebsverhalten; Auswahlkriterien.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Bauelemente der Elektronik:
 
@@ -824,7 +822,7 @@ Der Schüler soll die theoretischen Grundlagen für mechanisch-technische Berech
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden)
+I. Jahrgang:
 
 Zeichen:
 
@@ -838,13 +836,13 @@ Legierungen; Wärmebehandlungen); Nichteisenmetalle des Fachgebietes;
 
 Kunststoffe.
 
-II. Jahrgang (2 Wochenstunden)
+II. Jahrgang:
 
 Maschinenelemente:
 
 Lösbare und unlösbare Verbindungen; Achsen und Wellen; Lager; Zahnräder; Kupplungen; Riementreibe; Kettentriebe.
 
-III. Jahrgang (4 Wochenstunden):
+III. Jahrgang:
 
 Statik:
 
@@ -880,7 +878,7 @@ Er soll die theoretischen Grundlagen zur Berechnung dieser genannten Maschinen u
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden)
+III. Jahrgang:
 
 Sägen:
 
@@ -890,7 +888,7 @@ Steuerungstechnik:
 
 Pneumatik, Hydraulik;
 
-IV. Jahrgang (3 Wochenstunden):
+IV. Jahrgang:
 
 Messermaschinen:
 
@@ -902,7 +900,7 @@ Förderanlagen:
 
 Stetigförderer.
 
-V. Jahrgang (3 Wochenstunden)
+V. Jahrgang:
 
 Pressen:
 
@@ -936,7 +934,7 @@ Der Schüler soll die Betriebsarten und die Betriebsformen der Forstwirtschaft s
 
 Lehrstoff:
 
-I. Jahrgang (2 Wochenstunden):
+I. Jahrgang:
 
 Gliederung des österreichischen Waldes:
 
@@ -954,7 +952,7 @@ Holzanatomie und einheimische Holzarten:
 
 Makroskopischer und mikroskopischer Aufbau der LH und NH (Holzzelle, Zellwand, Jahrringaufbau, rp-, zp- und hrp-Hölzer), Schnitte (Quer-, Längs- und Radial) Einheimische NH und LH an Hand verschiedener Merkmale (Holz, Nadeln und Blätter, Früchte, Rinde) bestimmen und erkennen.
 
-II. Jahrgang (2 Wochenstunden):
+II. Jahrgang:
 
 Waldverjüngung:
 
@@ -990,7 +988,7 @@ Der Schüler soll die Abwicklung des Holzein- und -verkaufs beherrschen; er soll
 
 Lehrstoff:
 
-III. Jahrgang (2 Wochenstunden)
+III. Jahrgang:
 
 Grundbegriffe der Holzmarktlehre:
 
@@ -1004,7 +1002,7 @@ Rechtliche und formale Grundlagen bei Holzgeschäften:
 
 lt. ÖHHU, Geltungsbereiche, Ausdrücke, Bemängelung, Haftung, Expertisen, Dokumente.
 
-IV. Jahrgang (2 Wochenstunden):
+IV. Jahrgang:
 
 Rohholzmarkt:
 
@@ -1022,7 +1020,7 @@ Sägerestholzmarkt:
 
 Angebot und Nachfrage, Branchenstruktur der Nachfrager.
 
-V. Jahrgang (2 Wochenstunden):
+V. Jahrgang:
 
 Absatz und Marketing:
 
@@ -1056,7 +1054,7 @@ Der Schüler soll die Möglichkeiten und Verfahren für den Holzschutz und die O
 
 Lehrstoff:
 
-III. Jahrgang (3 Wochenstunden):
+III. Jahrgang:
 
 Anatomie und chemischer Aufbau des Holzes:
 
@@ -1066,7 +1064,7 @@ Physikalische und mechanische Eigenschaften des Holzes:
 
 Dichte, Holzfeuchtigkeit, Sorption, Holzfeuchtemessung, Quellen und Schwinden, Elastizität und Festigkeit, Härte, Abnützungswiderstand, thermische Eigenschaften, Bandverhalten, energetische Nutzung von Holz, elektrische und akustische Eigenschaften.
 
-IV. Jahrgang (5 Wochenstunden):
+IV. Jahrgang:
 
 Holztrocknung und Dämpfen von Holz:
 
@@ -1100,7 +1098,7 @@ Furniere und Sperrholz:
 
 Furnierarten, Herstellung, Trocknung, Sperrholz.
 
-V. Jahrgang (5 Wochenstunden):
+V. Jahrgang:
 
 Halb- und Fertigprodukte aus Holz:
 
@@ -1122,7 +1120,7 @@ Bildungs- und Lehraufgabe:
 
 Der Schüler soll selbständig sowie in Gruppenarbeit unter Einhaltung der gültigen Vorschriften und Normen auf Grund praxisüblicher Konstruktionsunterlagen Entwurfsaufgaben des Ausbildungszweiges lösen können. Der Schüler soll sowohl die herkömmliche Entwurfstechnik als auch die rechnerunterstützte Konstruktion beherrschen.
 
-III. Jahrgang (2 Wochenstunden):
+III. Jahrgang:
 
 Rechnerunterstützte Konstruktion:
 
@@ -1132,7 +1130,7 @@ Maschinenelemente:
 
 Eine einfache Konstruktion aus dem Bereich des Getriebebaues oä. nach vorhergehender Berechnung der einzelnen Elemente. Werkstattzeichnungen; Stücklisten.
 
-IV. Jahrgang (4 Wochenstunden):
+IV. Jahrgang:
 
 Holzbearbeitungsmaschinen:
 
@@ -1142,7 +1140,7 @@ Technologie/Holzbau:
 
 Ein Programm aus dem Bereich der Technologie oder des Holzbaues
 
-V. Jahrgang (4 Wochenstunden):
+V. Jahrgang:
 
 Holzbearbeitungsmaschinen:
 
@@ -1168,9 +1166,9 @@ Der Schüler soll Planungs-, Meß- und Prüfaufgaben der betrieblichen Laborator
 
 Lehrstoff:
 
-IV. Jahrgang (6 Wochenstunden):
+IV. Jahrgang:
 
-V. Jahrgang (6 Wochenstunden):
+V. Jahrgang:
 
 Übungen aus den Stoffgebieten „Betriebswirtschaft'', „Baukonstruktion und Holzbau'', „Elektrotechnik und Elektronik'', „Holzbearbeitungsmaschinen'' und „Technologie'' betreffend den jeweiligen Lehrstoff dieser Pflichtgegenstände.
 
@@ -1196,7 +1194,7 @@ Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschrif
 
 Lehrstoff:
 
-I. Jahrgang (9 Wochenstunden):
+I. Jahrgang:
 
 Grundausbildung:
 
@@ -1206,7 +1204,7 @@ Schärfen:
 
 Instandsetzen von Handsägen (Winkelmessen, Feilen, Schränken, Richten). Instandsetzen von Gatter- und Kreissägeblättern (Winkelmessen, Schränken, Zahnformenkontrolle). Arbeiten an der Profilhobelmesserschablone (Schneiden, Messen, Anreißen, Feilen). Arbeit am Schärfauftomaten.
 
-II. Jahrgang (9 Wochenstunden):
+II. Jahrgang:
 
 Sägen:
 
@@ -1226,7 +1224,7 @@ Abrichten, Dickhoblen, Fräsen, Zuschneiden, Bohren, Leimen,
 
 Pressen, Schleifen, Lackieren, Furnieren.
 
-III. Jahrgang (5 Wochenstunden):
+III. Jahrgang:
 
 Sägen:
 
@@ -1282,7 +1280,7 @@ Im übrigen siehe Anlage 1.
 
 AKTUELLE FACHGEBIETE
 
-Siehe Anlage 1.
+(Anm.: aufgehoben durch BGBl. Nr. 665/1995)
 
 C. UNVERBINDLICHE ÜBUNGEN
 
@@ -1296,12 +1294,10 @@ Siehe Anlage 1.
 
 ---------------------------------------------------------------------
 
-*1) Mit Übungen im V. Jahrgang.
+*1) Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des Abschnittes Ia der Anlage 1 abgewichen werden.
 
-*2) In Zeugnissen und anderen Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+*2) Mit Übungen im V. Jahrgang.
 
-*3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+*3) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
-*4) Als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-
-*5) Siehe Anlage 1, Abschnitt Ia.
+*4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
