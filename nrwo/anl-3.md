@@ -1,5 +1,5 @@
 Anlage 3
 
---------
+(Anm: Anlage (Formular) nicht darstellbar, es wird daher auf die
 
-(Anm.: Anlage 3 nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+gedruckte Form des BGBl. verwiesen.)
