@@ -20,67 +20,85 @@ gesamten Semesters, daneben in Klammer das gesamte Stundenausmaß im
 
 Falle des Einbeziehens von Formen des Fernunterrichtes angegeben.)
 
----------------------------------------------------------------------
+____________________________________________________________________
 
 1. Semester 2. Semester
 
-Gesamt- Gesamt-
+(Gesamt- (Gesamt-
 
-Wochen- ausmaß Wochen ausmaß
+Wochen- ausmaß Wochen- ausmaß
 
 stunden bei Einbe- stunden bei Einbe- Summe
 
 ziehung ziehung
 
-des des
+des Fern- des Fern-
 
-Fernunter- Fernunter-
+unter- unter-
 
-richtes) richtes)
+richts) richts)
 
----------------------------------------------------------------------
+____________________________________________________________________
 
 A. Pflichtgegenstände
 
 I. Theorie
 
-1. Religion ...... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+1. Religion .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
 
-2. Deutsch ....... - - 0,5 (2,5) 0,5 (2,5)
+2. Deutsch ..... - - 0,5 (2,5) 0,5 (2,5)
 
-3. Englisch ...... 3,0 (15,0) 2,0 (10,0) 5,0 (25,0)
+3. Englisch *1) . 6,0 (30,0) 4,0 (20,0) 10,0 (50,0)
 
-4. Zweite lebende
+Zweite
 
-Fremdsprache .. 4,0 (20,0) 3,0 (15,0) 7,0 (35,0)
+lebende
+
+Fremdsprache
+
+*1) .......... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+
+4. Englisch *1) . 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+
+Zweite
+
+lebende
+
+Fremdsprache
+
+*1) .......... 6,0 (30,0) 4,0 (20,0) 10,0 (50,0)
 
 5. Politische
 
 Bildung und
 
-Organisations-
+Organisati-
 
-lehre ......... - - 0,5 (2,5) 0,5 (2,5)
+onslehre .... - - 0,5 (2,5) 0,5 (2,5)
 
 6. Betriebskunde
 
-und
+und Kauf-
 
-Kaufmännisches
+männisches
 
-Rechnen ....... 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
+Rechnen ..... 1,0 (0,5) 0,5 (2,5) 1,5 (7,5)
 
-7. Geschichte der
+7. Geschichte
+
+der
 
 Leibesübungen
 
-(des Sports) .. - - 1,0 (5,0) 1,0 (5,0)
+(des Sports) - - 1,0 (5,0) 1,0 (5,0)
 
-8. Gerätekunde und
+8. Gerätekunde
 
-Sportstättenbau 1,0 (5,0) - - 1,0 (5,0)
+und Sport-
 
-9. Erste Hilfe ... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+stättenbau .. 1,0 (5,0) - - 1,0 (5,0)
+
+9. Erste Hilfe . 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
 
 10. Sportbiologie
 
@@ -88,93 +106,107 @@ Sportstättenbau 1,0 (5,0) - - 1,0 (5,0)
 
 Anatomie,
 
-Physiologie und
+Physiologie
 
-Gesundheits-
+und Gesund-
 
-erziehung) .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+heits-
+
+erziehung) .. 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
 
 11. Pädagogik,
 
 Didaktik und
 
-Methodik ...... 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
+Methodik .... 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
 
-12. Bewegungslehre
+12. Bewegungs-
 
-und
+lehre und
 
-Biomechanik ... 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
+Biomechanik . 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
 
-13. Trainingslehre 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+13. Trainings-
 
-14. Topographie der
+lehre ....... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
 
-Skigebiete .... 0,5 (2,5) - - 0,5 (2,5)
+14. Topographie
 
-15. Skiseminar .... 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+der
 
-16. Skilauf und
+Skigebiete .. 0,5 (2,5) - - 0,5 (2,5)
 
-Umwelt ........ 1,0 (5,0) 1,0 (5,0) 2,0 (10,0)
+15. Skiseminar *2) 2,0 (10,0) 2,0 (10,0) 4,0 (20,0)
 
-17. Touristik-
+Skilauf und
 
-seminar........ 1,0 (5,0) 1,5 (7,5) 2,5 (12,5)
+Umwelt *2) ... 1,0 (5,0) 1,5 (7,5) 2,5 (12,5)
 
----------------------------------------------------
+16. Skiseminar *2) 2,0 (10,0) 3,0 (15,0) 5,0 (25,0)
+
+Skilauf und
+
+Umwelt *2) ... 1,0 (5,0) 0,5 (2,5) 1,5 (7,5)
+
+___________________________________________________
 
 20,5 (102,5) 21,0 (105,0) 41,5 (207,5)
 
 II. Praxis
 
-18. Allgemeine
+17. Allgemeine
 
 praktisch-
 
 methodische
 
-Übungen ....... 2,0 (10,0) 2,0 (10,0) 4,0 (20,0)
+Übungen ..... 2,0 (10,0) 2,0 (10,0) 4,0 (20,0)
 
-19. Skilauf
+18. Skilauf
 
-(Unterrichtspraxis
+(Unterrichts-
 
-und Eigenkönnen
+praxis und
+
+Eigenkönnen
 
 im alpinen
 
-Skilauf) ..... 24,0 (120,0) 24,0 (120,0) 48,0 (240,0)
+Skilauf ..... 24,0 (120,0) 24,0 (120,0) 48,0 (240,0)
 
-20. Alpinaus-
+19. Alpinaus-
 
-bildung ...... 11,0 (55,0) - - 11,0 (55,0)
+bildung ..... 11,0 (55,0) - - 11,0 (55,0)
 
----------------------------------------------------
+___________________________________________________
 
-Summe : 57,5 (287,5) 47,0 (235,0) 104,5 (522,5)
+Summe: 57,5 287,5 47,0 235,0 104,5 522,5
 
----------------------------------------------------
+---------------------------------------------------------------------
+
+*1) Die Gegenstandsblöcke 3 und 4 sind alternativ anzubieten.
+
+*2) Die Gegenstandsblöcke 15 und 16 sind alternativ anzubieten.
+
+---------------------------------------------------------------------
 
 III. Unterrichtspraxis
 
-Zwischen dem 1. und 2. Semester ist an Skischulen im Sinne der landesgesetzlichen Regelungen eine 6monatige Unterrichtspraxis zu absolvieren. Davon können bis zu 4 Monate durch eine entsprechend lange Praxis vor dem Eintritt in den Ausbildungslehrgang ersetzt werden.
+Zwischen dem 1. und 2. Semester ist an Skischulen im Sinne der landesgesetzlichen Regelungen eine sechsmonatige Unterrichtspraxis zu absolvieren. Davon können bis zu vier Monate durch eine entsprechend lange Praxis vor dem Eintritt in den Ausbildungslehrgang ersetzt werden.
 
 B. Freigegenstände
 
-21. Exkursionen in beiden Semestern nach Vereinbarung
+20. Exkursion in beiden Semestern nach Vereinbarung
 
-C. Freifächer
+21. Skiführerausbildung I: wird in einem neuntägigen Lehrgang vor
 
-22. Skiführerausbildung I: wird in einem 9tägigen Lehrgang vor der
+der Skiführerausbildung II durchgeführt.
 
-Skiführer II-Ausbildung durchgeführt. Der
+- 22. Skiführerausbildung II: wird im Anschluss an den erfolgreichen
 
-positive Abschluß ist Voraussetzung für
+Abschluss der Skiführerausbildung I in
 
-den Skiführer II-Lehrgang
-
-- 23. Skiführerausbildung II: wird in einem 14tägigen Ausbildungs- und Prüfungslehrgang durchgeführt.
+einem 14-tägigen Ausbildungs- und Prüfungslehrgang durchgeführt.
 
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
@@ -226,53 +258,51 @@ Lehrstoff:
 
 - 2. Semester (0,5 Wochenstunden)
 
-Festigen des mündlichen und schriftlichen Ausdruckes; Schreibung der wichtigsten Fremdwörter, die im Sport häufig Verwendung finden.
+Festigen des mündlichen und schriftlichen Ausdrucks. Schulung der verbalen Kommunikationsfähigkeit als wesentliche Grundlage des Umgangs mit Gästen. Grundregeln der Rhetorik. Leitung von Diskussionen. Berichte zu vorgegebenen Themen. Eingaben an Behörden.
 
-Berichte über vorgeschriebene Themen, Eingaben an Behörden.
-
-- 3. Englisch
+- 3. und 4. Englisch
 
 Bildungs- und Lehraufgabe:
 
-Erwerb der englischen Sprache, die es dem Schüler ermöglicht, sich in der Fremdsprache zu verständigen. Von der Formen- und Satzlehre ist so viel zu bringen, daß der Teilnehmer für seinen Beruf ausreichende Sprachkenntnisse erwirbt.
+Erwerb des Wort- und Phrasenschatzes, der es dem Schüler ermöglicht, sich in der Fremdsprache zu verständigen. Von der Formen- und Satzlehre ist soviel zu unterrichten, dass der Teilnehmer für seinen Beruf ausreichende Sprachkenntnisse aufweist.
 
 Lehrstoff:
 
-- 1. Semester (3 Wochenstunden)
+- 1. Semester (6,0 Wochenstunden - Block 1 bzw. 1,0 Wochenstunden - Block 2)
 
-Schulung in der Aussprache durch Auswahl geeigneter Texte. Planmäßiger Aufbau eines speziellen Wortschatzes einschließlich Redewendungen und Phrasenschatzes, einfache sachbezogene Texte. Ausbau der notwendigen Grammatik, um dem Schüler Wendigkeit im Ausdruck zu vermitteln. Behandeln einfacher Gebiete des täglichen Lebens, die mit dem Skisport in Zusammenhang stehen (meals, clothing, shopping usw.), Fachausdrücke des Unterrichtes.
+Schulung der Aussprache durch Auswahl geeigneter Texte. Aufbau eines speziellen Wort- und Phrasenschatzes. Einfache sachbezogene Texte. Schulung des Hör- und Leseverständnisses durch geeignete Texte mit Sachbezug. Ausbau der notwendigen Grammatik, um dem Schüler Wendigkeit im Ausdruck zu vermitteln. Behandeln einfacher Gebiete des täglichen Lebens, die teilweise mit dem Sport im Zusammenhang stehen. Fachausdrücke des Unterrichtes.
 
-- 2. Semester (2 Wochenstunden)
+- 2. Semester (4,0 Wochenstunden - Block 1 bzw. 1,0 Wochenstunden - Block 2)
 
-Vertiefung der im ersten Semester behandelten Stoffgebiete durch Konversationsübungen und Erweiterung des Wortschatzes; intensive Beschäftigung mit sportspezifischen Themen.
+Vertiefung der im ersten Semester behandelten Stoffgebiete durch Konversationsübungen und Erweiterung des Wortschatzes. Intensive Beschäftigung mit sportspezifischen Themen.
 
-- 4. Zweite lebende Fremdsprache
+- 3. und 4. Zweite lebende Fremdsprache
 
 Bildungs- und Lehraufgabe:
 
-Erwerb einer zweiten lebenden Fremdsprache. Von der Formen- und Satzlehre ist so viel zu bringen, daß der Teilnehmer für seinen Beruf ausreichende Sprachkenntnisse erwirbt.
+Erwerb des Wort- und Phrasenschatzes, der es dem Schüler ermöglicht, sich in der Fremdsprache zu verständigen. Von der Formen- und Satzlehre ist soviel zu unterrichten, dass der Teilnehmer für seinen Beruf ausreichende Sprachkenntnisse aufweist.
 
 Lehrstoff:
 
-- 1. Semester (4 Wochenstunden)
+- 1. Semester (1,0 Wochenstunden - Block 1 bzw. 6,0 Wochenstunden - Block 2)
 
-Schulung in der Aussprache durch Auswahl geeigneter Texte. Planmäßiger Aufbau eines speziellen Wortschatzes einschließlich Redewendungen und Phrasenschatzes. Einfache sachbezogene Texte. Ausbau der notwendigen Grammatik, um dem Schüler Wendigkeit im Ausdruck zu vermitteln. Behandeln einfacher Gebiete des täglichen Lebens, die mit dem Skisport in Zusammenhang stehen. Fachausdrücke des Unterrichtes.
+Schulung der Aussprache durch Auswahl geeigneter Texte. Aufbau eines speziellen Wort- und Phrasenschatzes. Einfache sachbezogene Texte. Ausbau der notwendigen Grammatik, um dem Schüler Wendigkeit im Ausdruck zu vermitteln. Behandeln einfacher Gebiete des täglichen Lebens, die teilweise mit dem Sport im Zusammenhang stehen. Fachausdrücke des Unterrichtes.
 
-- 2. Semester (3 Wochenstunden)
+- 2. Semester (1,0 Wochenstunden - Block 1 bzw. 4,0 Wochenstunden - Block 2)
 
-Vertiefung der im ersten Semester behandelten Stoffgebiete durch Konversationsübungen und Erweiterung des Wortschatzes; intensive Beschäftigung mit sportspezifischen Themen.
+Vertiefung der im ersten Semester behandelten Stoffgebiete durch Konversationsübungen und Erweiterung des Wortschatzes. Intensive Beschäftigung mit sportspezifischen Themen.
 
 - 5. Politische Bildung und Organisationslehre
 
 Bildungs- und Lehraufgabe:
 
-Verständnis für das politische und soziale Leben in der Gegenwart in bezug auf das österreichische Volk und die Republik. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sportes.
+Verständnis für das politische und soziale Leben in der Gegenwart in Bezug auf die demokratische Republik Österreich, auch im Vergleich mit den Entwicklungen im europäischen Raum. Wecken des Willens zu politischer Mitverantwortung, besonders im Hinblick auf den späteren Beruf. Wissen um den Aufbau des österreichischen Sportes.
 
 Lehrstoff:
 
 - 2. Semester (0,5 Wochenstunden)
 
-Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Vereinswesen und Aufbau der einzelnen Sportinstitutionen, Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
+Stellung des Staates zum Sport. Kompetenzfrage im österreichischen Sport. Aufbau des Sportwesens mit besonderer Berücksichtigung des Skilehrwesens und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
 
 - 6. Betriebskunde und Kaufmännisches Rechnen
 
@@ -410,7 +440,7 @@ Lehrstoff:
 
 Betrachtung der österreichischen Skigebiete und Vergleich mit Gebieten in anderen Ländern.
 
-- 15. Skiseminar
+- 15. und 16. Skiseminar
 
 Bildungs- und Lehraufgabe:
 
@@ -418,15 +448,15 @@ Erziehung zu einer eigenen Meinungsbildung. Analysieren und Werten von spartensp
 
 Lehrstoff:
 
-- 1. Semester (1 Wochenstunde)
+- 1. Semester (2,0 Wochenstunden - Block 1 und 2)
 
 Referate und Diskussionen über aktuelle Sachfragen (zB: Skilehrwesen, Hotellerie, Seilbahnwirtschaft, Wintersportindustrie).
 
-- 2. Semester (1 Wochenstunde)
+- 2. Semester (2,0 Wochenstunden - Block 1 bzw. 3,0 Wochenstunden - Block 2)
 
 Spezielle Berufsfragen (Weiterbildung, Berufsmöglichkeiten, Leistungserhebungen, Massenmedien usw.); Grundsätze für den Umgang mit Schülern aller Altersstufen sowie mit Gleichgestellten und Vorgesetzten. Internationale Entwicklungen und Einflüsse auf Österreich im Bereich des Skilaufs.
 
-- 16. Skilauf und Umwelt
+- 15. und 16. Skilauf und Umwelt
 
 Bildungs- und Lehraufgabe:
 
@@ -436,33 +466,15 @@ Lösungsversuche.
 
 Lehrstoff:
 
-- 1. Semester (1 Wochenstunde)
+- 1. Semester (1 Wochenstunde - Block 1 und 2)
 
 Naturräumliche Grundlagen österreichischer Skigebiete. Einfluß der verschiedenen Wirtschaftszweige auf die Umwelt der Skigebiete. Internationale Entwicklungen und deren Auswirkungen auf unsere Umwelt in Wintersportgebieten.
 
-- 2. Semester (1 Wochenstunde)
+- 2. Semester (1,5 Wochenstunden - Block 1 bzw. 0,5 Wochenstunden - Block 2)
 
 Behandlung der Probleme, die sich durch die Faktoren Aufstiegshilfen, Pistenbau, Pistenpräparierung, Beschneiung, Gletscherskilauf, Tourenskilauf, Abfall und Verkehr ergeben, Maßnahmen, welche die Belastungen der Natur verringern bzw. vermeiden helfen, ohne die positiven Werte des Skisports zu schmälern.
 
-- 17. Touristikseminar
-
-Bildungs- und Lehraufgabe:
-
-Wissen um Faktoren, Zusammenhänge und Entwicklungen im Tourismus
-
-bezogen auf den Skilauf.
-
-Lehrstoff:
-
-- 1. Semester (1 Wochenstunde)
-
-Historische Entwicklung des Tourismus, seine Träger und Bedeutung im Bereich der Gesamtwirtschaft und der Regionen. Tourismus als Dienstleistungsgewerbe.
-
-- 2. Semester (1,5 Wochenstunden)
-
-Besprechung von aktuellen Entwicklungen in der Gästestruktur; Touristikströme, Stellung der Skischule im Tourismus; spezielle Fachfragen des Wintertourismus (zB Werbung, Gästebetreuung).
-
-- 18. Allgemeine praktisch-methodische Übungen
+- 17. Allgemeine praktisch-methodische Übungen
 
 Bildungs- und Lehraufgabe:
 
@@ -478,11 +490,11 @@ Ausgewählte Unterrichtsverfahren in den sportlichen Grundtätigkeiten; Betriebs
 
 Konditionsschulung im Bereich der leistungsbestimmenden Belastungskomponenten für den Skisport; Hinweise auf Schädigungsmöglichkeiten im sportlichen Training; Möglichkeiten zur Kontrolle des Trainingszustandes.
 
-- 19. Skilauf (Unterrichtspraxis und Eigenkönnen im alpinen Skilauf)
+- 18. Skilauf (Unterrichtspraxis und Eigenkönnen im alpinen Skilauf)
 
 Bildungs- und Lehraufgabe:
 
-Die in den Lehrbereichen angesprochenen Lehrinhalte, in der Folge „Österreichischer Skilehrplan'' genannt, sind als jenes praktische Eigenkönnen (spezielles Fertigkeitsniveau) sicherzustellen, das zur personen- und sachgerechten Demonstration spezieller Bewegungsabläufe zum Zweck des visuellen Lernens erforderlich ist (zB Demonstration von wichtigen Bewegungselementen, von fehlerhaften Bewegungsabläufen,
+Die in den Lehrbereichen angesprochenen Lehrinhalte, in der Folge „Österreichischer Skilehrplan” genannt, sind als jenes praktische Eigenkönnen (spezielles Fertigkeitsniveau) sicherzustellen, das zur personen- und sachgerechten Demonstration spezieller Bewegungsabläufe zum Zweck des visuellen Lernens erforderlich ist (zB Demonstration von wichtigen Bewegungselementen, von fehlerhaften Bewegungsabläufen,
 
 ..). IN GLEICHER WEISE IST DIE UNTERRICHTSPRAKTISCHE ERFAHRUNG
 
@@ -658,7 +670,7 @@ gleichmäßige Belastung der
 
 Fußsohlen („satter
 
-Sohlenstand'').
+Sohlenstand”).
 
 Beim Stürzen nicht auf die
 
@@ -920,7 +932,7 @@ Verstärkte
 
 Vor(Dreh)Seit-Beuge:
 
-„Hüftknick''.
+„Hüftknick”.
 
 Die
 
@@ -1658,7 +1670,7 @@ Innenski (Charleston).
 
 ------------------
 
-- 20. Alpinausbildung
+- 19. Alpinausbildung
 
 Bildungs- und Lehraufgabe:
 
@@ -1672,7 +1684,7 @@ Lehrstoff:
 
 Planung und Durchführung von verschiedenen Tourenprogrammen, Geländewahl in Aufstieg und Abfahrt, Schulung der den Gelände-, Schnee- und Wetterverhältnissen angepaßten Abfahrtstechnik. Kenntnisse und zweckmäßige Verwendung der Alpinausrüstung im Gelände. Praktische Schnee- und Lawinenkunde, Kartenkunde und Orientierung, Wetterkunde.
 
-- 21. Exkursionen
+- 21. (Anm.: richtig: 20.) Exkursionen
 
 Bildungs- und Lehraufgabe:
 
@@ -1684,7 +1696,7 @@ Lehrstoff:
 
 Lehrausgänge zur Anwendung und Festigung des theoretischen Lehrstoffes, Besuch von einschlägigen Industriebetrieben.
 
-- 22. Skiführerausbildung I
+- 22. (Anm.: richtig: 21.) Skiführerausbildung I
 
 Bildungs- und Lehraufgabe:
 
@@ -1738,7 +1750,7 @@ Grundkenntnisse über die modernen Bergrettungsmethoden.
 
 - g) Vermittlung von Grundkenntnissen von Einführungs- und Sicherungsmethoden in Fels und Eis.
 
-  - 23. Skiführerausbildung II
+  - 23. (Anm.: richtig: 22.) Skiführerausbildung II
 
 Bildungs- und Lehraufgabe:
 
@@ -1758,7 +1770,7 @@ B. Praktische Lehrfächer:
 
       - a) Anlegen von Aufstiegsspuren, Gehen mit und ohne Felle.
 
-      - b) Skitechnik nach dem Österreichischen Skilehrplan, jedoch mit besonderer Berücksichtigung des „hochalpinen Skilaufes''.
+      - b) Skitechnik nach dem Österreichischen Skilehrplan, jedoch mit besonderer Berücksichtigung des „hochalpinen Skilaufes”.
 
     - 2. Anlegen einer Abfahrtsspur für schwächere Fahrer oder eine Gruppe in gutem und schlechtem Schnee.
 
