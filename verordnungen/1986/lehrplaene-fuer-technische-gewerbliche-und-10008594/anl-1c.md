@@ -1,128 +1,130 @@
-Anlage 1C.1.9
+Anlage 1C.2.6
 
--------------
+-----------------
 
-LEHRPLAN DER FACHSCHULE FÜR KUNSTHANDWERK
-
-Ausbildungszweig Vergolder und Schilderhersteller
+LEHRPLAN DER FACHSCHULE FÜR BÜCHSENMACHER
 
 I. STUNDENTAFEL
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+(Gesamtstundenanzahl und Stundenausmaß der einzelnen
 
 Unterrichtsgegenstände)
 
-__________________________________________________________________
+---------------------------------------------------------------------
 
 Wochenstunden Lehrver-
 
-Pflichtgegenstände Semester Summe pflich-
+A. Pflichtgegenstände Summe pflich-
 
-1. 2. 3. 4. tungs-
+Klasse tungs-
 
-gruppe
-
-__________________________________________________________________
-
-1 Religion ..................... 2 2 2 2 8 (III)
-
-2 Deutsch ...................... 3 2 2 2 9 (I)
-
-3 Lebende Fremdsprache (Englisch)2 2 - - 4 (I)
-
-4 Geschichte ................... - 2 - - 2 (III)
-
-5 Geographie und
-
-Wirtschaftskunde ............. 2 - - - 2 (III)
-
-6 Wirtschaftliche Bildung,
-
-Rechtskunde und
-
-Staatsbürgerkunde ............ - - 3 2 5 III
-
-7 Betriebswirtschaft ........... - - - 2 2 II
-
-8 Leibesübungen ................ 2 2 2 2 8 (IVa)
-
-9 Mathematik und
-
-angewandte Mathematik ........ 2 - - - 2 (I)
-
-10 Chemie, angewandte Chemie
-
-und Umwelttechnik ............ 2 1 - - 3 II
-
-11 Stilkunde .................... - - 3 2 5 III
-
-12 Fachzeichnen, Entwurf
-
-und angewandte EDV ........... 6 9 8 8 31 II
-
-13 Technologie .................. 2 2 2 2 8 I
-
-14 Atelier und Werkstätte ...... 16 18 18 18 70 (Va)
-
-__________________________________________________________________
-
-Gesamtwochenstundenzahl . 39 40 40 40 159
-
-15 Pflichtpraktikum ............ mindestens vier Wochen vor
-
-Eintritt in die 4. Klasse.
-
-__________________________________________________________________
-
-Wochenstunden Lehrver-
-
-Freigegenstände Semester pflich-
-
-1. 2. 3. 4. tungs-
-
-gruppe
-
-__________________________________________________________________
-
-Stenotypie ...................... 2 2 - - (V)
-
-Elektronische Datenverarbeitung . - 2 - - I
-
-Lebende Fremdsprache (Englisch) . - - 2 2 (I)
-
-Aktuelle Fachgebiete *1) (....) . - - 2 2 I bis VI
-
-__________________________________________________________________
-
-Unverbindliche Übungen
-
-__________________________________________________________________
-
-Leibesübungen ........ (bis zu) 2 2 2 2 (IVa)
-
-__________________________________________________________________
-
-Förderunterricht
-
-__________________________________________________________________
-
-Deutsch ........................ *2) *2) *2) *2) (I)
-
-Lebende Fremdsprache (Englisch) *2) *2) (I)
-
-Mathematik und
-
-angewandte Mathematik .......... *2) (I)
+1. 2. 3. 4. gruppe
 
 ---------------------------------------------------------------------
 
-*1) In Zeugnissen und anderen Amtsschriften ist in Klammern die
+1. Religion ................... 2 2 2 2 8 (III)
 
-genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+2. Deutsch .................... 3 2 2 2 9 (I)
 
-*2) Bei Bedarf in jeder Klasse, in der der entsprechende
+3. Englisch ................... 2 2 - - 4 (I)
 
-Pflichtgegenstand vorgesehen ist, je 1 oder 2 Kurse zu jeweils höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+4. Geschichte ................. - 2 - - 2 (III)
+
+5. Geographie ................. 2 - - - 2 (III)
+
+6. Wirtschaftliche Bildung,
+
+Rechtskunde und Politische
+
+Bildung .................... - - 3 2 5 III
+
+7. Betriebswirtschaft ......... - - - 2 2 (II)
+
+8. Leibesübungen .............. 2 2 2 2 8 (IVa)
+
+9. Mathematik und angewandte
+
+Mathematik ................. 2 - - - 2 (I)
+
+10. Chemie, angewandte Chemie
+
+und Umwelttechnik .......... 2 1 - - 3 II
+
+11. Mechanik ................... - 2 2 - 4 (I)
+
+12. Technologie *1) ............ 2 2 2 2 8 I
+
+13. Waffentechnik *2) .......... 2 3 3 3 11 I
+
+14. Fachzeichnen und angewandte
+
+elektronische
+
+Datenverarbeitung .......... 4 4 3 3 14 II
+
+15. Werkstättenlaboratorium .... - - 3 4 7 III
+
+16. Atelier und Werkstätte ..... 16 18 18 18 70 (Va)
+
+---------------------------------------------------------------------
+
+Gesamtwochenstundenzahl ... 39 40 40 40 159
+
+17. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
+
+in die letzte Klasse.
+
+---------------------------------------------------------------------
+
+Wochenstunden Lehrver-
+
+B. Freigegenstände *1) pflich-
+
+Klasse tungs-
+
+1. 2. 3. 4. gruppe
+
+---------------------------------------------------------------------
+
+Stenotypie ..................... 2 2 - - (V)
+
+Darstellende Geometrie ......... 3 - - - (I)
+
+Englisch ....................... - - 2 2 (I)
+
+Elektronische Datenverarbeitung - 2 - - I
+
+---------------------------------------------------------------------
+
+C. Unverbindliche Übungen *3)
+
+---------------------------------------------------------------------
+
+Leibesübungen .................. 2 2 2 2 (IVa)
+
+---------------------------------------------------------------------
+
+D. Förderunterricht *3)
+
+---------------------------------------------------------------------
+
+Deutsch ........................ *4) *4) *4) *4) (I)
+
+Englisch ....................... *4) *4) (I)
+
+Mathematik und angewandte
+
+Mathematik ..................... *4) (I)
+
+---------------------------------------------------------------------
+
+*1) Einschließlich Fertigungstechnik.
+
+*2) Einschließlich Ballistik und Munitionslehre.
+
+*3) Siehe Anlage 1A, Abschnitt Ia.
+
+*4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
@@ -136,159 +138,337 @@ IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1C.
 
-## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN
+V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-## UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE
+AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 
-## EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
+GRUNDSÄTZE
 
 ## A. PFLICHTGEGENSTÄNDE
 
 2. DEUTSCH
 
-Siehe Anlage 1 C.
+Siehe Anlage 1C.
 
-- 3. LEBENDE FREMDSPRACHE
+3. ENGLISCH
 
-(Englisch)
-
-Siehe Anlage 1 C.
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)“ in Anlage 1A, jedoch nur 1. und 2. Klasse.
 
 4. GESCHICHTE
 
 Siehe Anlage 1C.
 
-- 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+5. GEOGRAPHIE
 
-Siehe Anlage 1 C.
+Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde“ in Anlage 1C.
 
-- 6. WIRTSCHAFTLICHE BILDUNG,
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
-RECHTSKUNDE UND STAATSBÜRGERKUNDE
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1C.
 
-Siehe Anlage 1C.
+7. BETRIEBSWIRTSCHAFT
 
-- 7. BETRIEBSWIRTSCHAFT
-
-Siehe Anlage 1C.
+Siehe Anlage 1A.2.1.
 
 8. LEIBESÜBUNGEN
 
-Siehe Anlage 1A.
+Siehe Anlage 1C.
 
 - 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 
-Siehe Anlage 1 C.
+Siehe Anlage 1C.
 
 - 10. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
 
-Siehe Anlage 1 C.
-
-11. STILKUNDE
-
 Siehe Anlage 1C.
 
-- 12. FACHZEICHNEN, ENTWURF UND ANGEWANDTE EDV
-
-Siehe Anlage 1C.1.2.
-
-13. TECHNOLOGIE
+11. MECHANIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die im Ausbildungszweig verwendeten Werkstoffe, Hilfsstoffe und Halbfabrikate identifizieren können; er soll ihr Vorkommen, ihre Gewinnung, ihre Eigenschaften, ihre Handelsformen und ihre Verwendung kennen.
+Der Schüler soll die Grundgesetze der Mechanik auf Aufgaben der Fachpraxis anwenden können. Er soll einfache mechanisch-technische Berechnungen durchführen können.
 
-Der Schüler soll die im Ausbildungszweig verwendeten Bearbeitungsverfahren sowie den Aufbau, die Funktion, die Handhabung und die Wartung der erforderlichen Werkzeuge, Geräte und Maschinen gründlich kennen. Er soll für einen gegebenen Zweck ein rationelles und sicheres Bearbeitungsverfahren auswählen können.
+Lehrstoff:
+
+- 2. Klasse (2 Wochenstunden):
+
+Statik:
+
+Kraft, starrer Körper, statisches Gleichgewicht, Freimachen von Bauteilen. Ebenes zentrales Kräftesystem. Schwerpunkt von Linien, Flächen und Körpern; Standsicherheit.
+
+Festigkeit:
+
+Mechanische Spannungsbegriffe (Normal- und Schubspannung).
+
+Beanspruchungsarten des geraden Stabes. Zulässige Spannung.
+
+Spannungs-Dehnungs-Diagramm, Hookesches Gesetz.
+
+Reibung:
+
+Haft- und Gleitreibung, Rollwiderstand, Seilreibung.
+
+- 3. Klasse (2 Wochenstunden):
+
+Statik:
+
+Statisch bestimmt gelagerte Träger (Auflagerreaktionen, Biegemoment und Querkraft), zusammengesetzte Beanspruchung.
+
+Festigkeit:
+
+Biegung, Schub, Torsion.
+
+Kinematik und Dynamik:
+
+Begriffe und Gesetze für Translation und Rotation des Massenpunktes
+
+(Geschwindigkeit, Beschleunigung, dynamisches Grundgesetz).
+
+Hydrostatik:
+
+Druck, Dichte, Kraftwirkungen.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Fachpraxis.
+
+Die Praxisnähe wird durch Lösung spezifischer Beispiele und durch Einsatz moderner technischer Hilfsmittel erhöht.
+
+12. TECHNOLOGIE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der Praxis des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren und Maschinen im Ausbildungszweig kennen. Er soll für eine gegebene Aufgabe zweckmäßige Werkstoffe auswählen können.
 
 Lehrstoff:
 
 - 1. Klasse (2 Wochenstunden):
 
-Handelshölzer:
+Begriffe:
 
-Bäume (Erscheinung, Vorkommen). Holzeigenschaften, innerer Aufbau, Trocknung (natürlich, technisch), Handelsformen. Wuchsfehler, Krankheiten, Schädlinge (Arten, Wirkung, Bekämpfung). Holzschutz. Beizen.
+Bearbeitungsverfahren, Maschinen und Geräte.
 
-Holzbearbeitung:
+Werkstoffe:
 
-Holzverbindungen, Verleimungsarten. Maschinen und Werkzeuge. Oberflächenbehandlung. Intarsien. Natürliche und künstliche Pigmente.
-
-Farbenlehre:
-
-Farbenordnung; Technologie der Farben, Symbolik, Ästhetik, Psychologie.
+Einteilung (Metalle, Eisenwerkstoffe, Nichteisenmetalle und ihre Legierungen, nichtmetallische Werkstoffe). Normgerechte Bezeichnung, Eigenschaften und Verwendung.
 
 - 2. Klasse (2 Wochenstunden):
 
 Werkstoffe:
 
-Natur- und Kunstharze, Kreiden, Graphite. Binde- und Lösungsmittel, Firnisse, Sikkative. Papier (Herstellung und Verwendung), Pappe, Karton, Preßspan, Holz und Putz.
+Wärmebehandlung. Kunststoffe (Eigenschaften, Verarbeitung); Sinterwerkstoffe, Pulvermetallurgie. Zerstörende und zerstörungsfreie Prüfverfahren.
 
-Verfahren:
+Korrosionsschutz:
 
-Tempera-, Fresko- und Sekkomalerei.
-
-Heraldik:
-
-Wappen, Heroldsbilder, Schild- und Helmformen, heraldische Farben.
-
-Anatomie:
-
-Proportionen des Menschen, menschliches Skelett.
+Arten und Verfahren.
 
 - 3. Klasse (2 Wochenstunden):
 
-Werkstoffe:
+Spanende Fertigung:
 
-Farbpasten, Tuschen, Tinten, Metalle, Edelmetalle, Stein,
+Drehen, Fräsen, Bohren, Hobeln, Stoßen, Räumen, Schleifen,
 
-Kunststoffe, Textilien, Glas.
+Feinstbearbeitung.
 
-Verfahren:
+Spanlose Fertigung:
 
-Hochdruck, Tiefdruck, Flachdruck, Fotografie.
+Schweißen, Löten, Kleben; Gießen, Schmieden, Walzen, Pressen;
 
-Vergolden:
-
-Ölvergolden, Polimentvergolden, Lasieren, Patinieren, Marmorieren,
-
-Maltechniken.
+Schneiden, Stanzen, Biegen, Ziehen.
 
 - 4. Klasse (2 Wochenstunden):
 
-Werbung:
+Werkzeugmaschinen:
 
-Begriffe, Methoden (Werbeformen), Werbemittel; psychologische und
+Anforderungen, Aufbau, Bauarten, Steuerungen. CNC-Maschinen;
 
-soziologische Wirkung.
+Sondermaschinen.
 
-Elektrotechnik:
+Meßtechnik:
 
-Strom (Stromarten), Installationsvorschriften, Ausführungsformen,
-
-Schutzmaßnahmen; Beleuchtungstechnik.
-
-Metallbearbeitung:
-
-Schmieden, Schweißen, Löten; spezifische Metalleigenschaften,
-
-spanlose und spanabhebende Metallbearbeitung.
+Mechanische, elektrische, pneumatische und optische Meßgeräte.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf typische Aufgaben des Ausbildungszweiges. Daher wird zB die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten. Besondere Bedeutung kommt der sicheren Identifizierung der Werk- und Hilfsstoffe zu.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe“ die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten.
 
-Materialproben und bildliche Darstellungen erhöhen die Anschaulichkeit des Unterrichtes; Exkursionen und Lehrausgänge vertiefen das Verständnis für Herstellungs- und Lagerungsverfahren.
+Der Unterricht baut auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik“ auf. Der Praxisbezug wird durch Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Atelier und Werkstätte“ erhöht.
 
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten ist die Zusammenarbeit mit den Lehrern der Pflichtgegenstände „Fachzeichnen, Entwurf und angewandte EDV“ und „Atelier und Werkstätte“ wichtig.
-
-- 14. ATELIER UND WERKSTÄTTE
+13. WAFFENTECHNIK
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll die im Ausbildungszweig verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instandhalten können.
+Der Schüler soll den Aufbau und die Funktion der gebräuchlichsten Jagd- und Sportwaffen sowie deren Munition kennen. Er soll die in diesen Waffensystemen auftretenden Bewegungsabläufe beschreiben können.
 
-Der Schüler soll geschmackvolle einschlägige Erzeugnisse herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
+Lehrstoff:
 
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+- 1. Klasse (2 Wochenstunden):
+
+Waffen:
+
+Einteilung (Jagd- und Sportwaffen), Sicherheitsbestimmungen;
+
+Waffengesetz.
+
+Munition:
+
+Begriffe; Arten und Komponenten der Munition.
+
+- 2. Klasse (3 Wochenstunden):
+
+Maschinenelemente:
+
+Verbindungselemente (formschlüssige, kraftschlüssige, stoffschlüssige), Federelemente (Biegefeder, Torsionsfeder), Elemente der drehenden Bewegung (Achsen, Wellen; Lager).
+
+Waffen:
+
+Geschichtliche Entwicklung. Abzugsvorrichtungen (Druckpunkt-, Flinten-, Ein-, Steecher- und Matchabzug). Laufkombinationen. Qualitätssicherung; Arbeitsvorbereitung.
+
+- 3. Klasse (3 Wochenstunden):
+
+Waffen:
+
+Schloßarten (System Blitz, System Anson und Deeley, Seitenschloß, Hahnschloß). Lauf (Laufkonstruktion, Laufherstellung, Laufverbindung, Laufelemente). Verschluß- und Sicherungssysteme (Kipplaufverschluß, Blockverschluß, Zylinderverschluß).
+
+Schäfte:
+
+Arten, Formen, Erzeugung.
+
+Munition:
+
+Aufbau und Wirkung von Jagd- und Sportmunition.
+
+- 4. Klasse (3 Wochenstunden):
+
+Waffen:
+
+Auswerfersysteme (Blattfeder-, Schraubenfederejektor).
+
+Magazinsysteme. Selbstladesysteme.
+
+Waffenoptik:
+
+Mechanische und optische Visiereinrichtungen; Jagdoptik.
+
+Einschießen der Waffe. Störgrößenbehebung bei Waffen. Beschußgesetz.
+
+Ballistik:
+
+Innen-, Außen- und Endballistik.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis, weshalb besonders auf den Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
+
+Vorkenntnisse aus den Pflichtgegenständen „Technologie“ und „Mechanik“ werden zur Sicherung des Verständnisses zweckmäßigerweise ständig verwendet und zu den neuen Lehrinhalten in Beziehung gesetzt. Wandtafeln, praxisübliche Unterlagen und Betriebsbesichtigungen erhöhen die Anschaulichkeit und den Praxisbezug des Unterrichtes.
+
+- 14. FACHZEICHNEN UND ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll unter Anleitung Konstruktionszeichnungen des Fachgebietes sach- und normgerecht anfertigen können.
+
+Lehrstoff:
+
+- 1. Klasse (4 Wochenstunden):
+
+Elemente:
+
+Zeichengeräte, Zeichentechniken, Ö-Normen, Planerstellung, Bemaßung
+
+und Beschriftung; Toleranzen und Passungen.
+
+Fertigkeiten:
+
+Skizzieren und Darstellen einfacher technischer Körper in den drei
+
+Hauptrissen und in genormter Axonometrie.
+
+Werkstattzeichnungen:
+
+Einfache Normteile und Bauteile nach Vorlage und Modellaufnahme.
+
+Stücklisten.
+
+- 2. Klasse (4 Wochenstunden):
+
+Werkstattzeichnungen:
+
+Verbindungselemente, Sicherungselemente, Elemente der drehenden
+
+Bewegung, Waffenelemente.
+
+Zusammenstellungszeichnungen:
+
+Einfache Vorrichtungen für die Fertigung von Waffenelementen.
+
+- 3. Klasse (3 Wochenstunden):
+
+Zusammenstellungszeichnungen:
+
+Werkzeichnungen von Waffenbaugruppen (Schlösser, Garnituren, Schneller, Sicherungen, einfache Verschlüsse, Vorderschaftsklappe, Fernrohrmontagen).
+
+- 4. Klasse (3 Wochenstunden):
+
+Zusammenstellungszeichnungen:
+
+Waffensysteme; Schäfte.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in die Entwurfsprobleme sowie die Schulung des konstruktiven Denkens in bezug auf funktionstreues, wirtschaftliches, fertigungs-, norm- und designgerechtes Gestalten.
+
+Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Rechenhilfen und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
+
+- 15. WERKSTÄTTENLABORATORIUM
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß-, Prüf- und Steuerungsaufgaben sowie Probleme der Arbeitsvorbereitung lösen und dokumentieren können.
+
+Er soll das Zusammenwirken von einmaligen schnellen Vorgängen erfassen können.
+
+Lehrstoff:
+
+- 3. Klasse (3 Wochenstunden):
+
+Stoffgebiet Werkstoffprüfung:
+
+Zerstörende und zerstörungsfreie Verfahren.
+
+Stoffgebiet Arbeitsvorbereitung:
+
+Rechnerunterstützte Arbeitsplanung, Arbeitssteuerung und Arbeitsauftragserstellung, statistische Auswertung. Führung von praxisüblichen Dateien; Lagerhaltung.
+
+- 4. Klasse (4 Wochenstunden):
+
+Stoffgebiet programmgesteuerte Werkzeugmaschinen:
+
+Manuelle und rechnergestützte Programmierung; Einsatz verschiedener Werkzeuge an der Maschine. CNC-Programme.
+
+Stoffgebiet Fertigungsmeßtechnik und Qualitätssicherung:
+
+Messen mit mechanischen und elektronischen Längenmeßgeräten, Oberflächenrauhigkeitsmessungen; Qualitätsdaten, Aufbereitung, Prüfungsablauf, Fehlerbeseitigung bzw. -verhütung, Qualitätsberichterstattung.
+
+Schußkanal:
+
+Wiederladen von Patronen; innenballistische Messung, außenballistische Messung, Schrotschußauswertung, Auswerten von Trefferbildern, Justieren von Zielgeräten. Funktionsprüfung von Waffen.
+
+Didaktische Grundsätze:
+
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Atelier und Werkstätte“ erworbenen Kenntnissen und Fertigkeiten auf. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
+
+Den Anforderungen der Praxis entsprechend wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
+
+- 16. ATELIER UND WERKSTÄTTE
+
+Bildungs- und Lehraufgabe:
+
+Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen.
+
+Der Schüler soll facheinschlägige Erzeugnisse herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
+
+Er soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten und mit der Handhabung einer Schußwaffe vertraut sein.
 
 Lehrstoff:
 
@@ -296,85 +476,103 @@ Lehrstoff:
 
 Grundausbildung:
 
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung; Fertigkeiten (Reinigen, Abbeizen, Entrosten, Auskitten, Schleifen, Grundieren, Isolieren, Spachteln, Imprägnieren, Neutralisieren, Belegen mit Blattmetall, Beizen, Wachsen, Bohren, Schneiden, Schnitzen, Fügen, Hobeln), Werkzeugschleifen, -schärfen.
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Fertigkeiten (Messen, Anreißen, Körnen, Feilen, Schleifen von Hand, Meißeln, Sägen, Bohren, Senken, Gewindeschneiden von Hand, Schaben, Stempeln, Scharfschleifen von Hand, Passen, Reiben von Hand).
 
-Schilderherstellung:
+Mechanische Werkstätte:
 
-Herstellen und Montieren von Buchstaben.
+Fräsen und Hobeln verschiedener Werkstoffe nach Anriß und nach Maß unter Einhaltung vorgegebener Toleranzen. Längs-, Plan- und Innendrehen, Einstechen, Abstechen, Herstellen von Innen- und Außengewinden, Rändeln, Federwickeln. Herstellen einfacher Werkzeuge und Vorrichtungen für den Waffenbau.
 
-Oberflächengestaltung:
+Schmiede:
 
-Farbliche Behandlung von Papier, Holz, Glas.
+Freiformschmieden, Strecken, Breiten, Spitzen, Stauchen, Lochen, Spalten, Absetzen, Richten, Biegen, Kröpfen, Rollen, Verdrehen, Schroten, Gesenkschmieden. Einfache Glüh- und Härtearbeiten.
 
 - 2. Klasse (18 Wochenstunden):
 
-Schilderherstellung:
+Mechanische Werkstätte:
 
-Herstellen und Montieren von Schildern. Aufbringen von Schriften.
+Fräs- und Bohrarbeiten. Stirn- und Mantelfräsen; einfache Teilkopfarbeiten; manuelle Programmierung programmgesteuerter Maschinen. Dreharbeiten mit der Zug- und Leitspindeldrehmaschine zwischen Spitzen, mit Setzstöcken, Planscheiben und Drehdornen, maschinelles Gewindeschneiden. Einfache Arbeiten an programmgesteuerten Maschinen.
 
-Oberflächengestaltung:
+Waffenbau:
 
-Farbliche Behandlung von Textilien, Metall, Kunststoffen; Skizzieren, Feilen, Kitten, Streichen, Malen, Patinieren, Spritzen, Lackieren, Walzen, Mattieren, Verzieren, Polieren. Belegen mit Blattgold, Blattsilber und anderen Blattmetallen (Ölvergoldetechniken), Aufbringen von Bronze.
+Herstellen und Montieren von Züngelplatten, Abzugsgarnituren mit
+
+diversen Stechern; Anfertigung von Schlossen.
+
+Schäfterei:
+
+Lagerung von Holz, Messen, Anreißen, Sägen, Hobeln, Bohren, Stemmen, Stechen, Raspeln, Feilen, Schlitzen, Schleifen, Leimen.
+
+Fügewerkstätte:
+
+Durchführung von Gasschmelz- und Lötarbeiten. Fügen durch Schweißen, Löten und Kleben.
 
 - 3. Klasse (18 Wochenstunden):
 
-Schilderherstellung:
+Mechanische Werkstätte:
 
-Herstellen und Montieren von stabilen und beweglichen Werbeträgern. Aufbringen von Emblemen, Wappen, Schutzmarken und Bilddarstellungen. Abstimmen und Nachmischen von Farbtönen. Ausschneiden, Schablonieren, Kleben, Beschichten, Löten.
+Bohr-, Dreh-, Fräs- und Schleifarbeiten unter besonderer Berücksichtigung der im Fachgebiet üblichen Toleranzen und Passungen. Manuelle Programmierung numerisch gesteuerter Drehmaschinen.
 
-Oberflächengestaltung:
+Waffenbau:
 
-Farbliches Behandeln von Mauerflächen. Fassen von Figuren und Rahmen. Belegen mit Blattgold und Blattsilber (Branntwein-, Poliment-Vergoldetechnik); Lasieren (Maserieren), Marmorieren, Politieren, Gravieren (Kreidegrund schneiden).
+Systemarbeiten an Jagd- und Sportwaffen. Baskulieren, Montieren, Garnieren von Läufen. Bearbeitung der Außenform. Instandsetzen, Justieren und Prüfen von Waffen. Anfertigen von Sonderwerkzeugen und Vorrichtungen.
+
+Härten-Oberflächenbehandlung:
+
+Härten und Korrosionsschutz durch Oberflächenbeschichtung.
+
+Schäfterei:
+
+Bearbeitung von Holz. Fischhaut schneiden und Einpassen von Waffenteilen. Oberflächenbehandlung des Schaftholzes. Herstellung von Schäfterwerkzeugen.
 
 - 4. Klasse (18 Wochenstunden):
 
-Schilderherstellung:
+Mechanische Werkstätte:
 
-Anfertigen einfacher Beleuchtungen für Werbeflächen und Leuchtbuchstaben sowie der dazu erforderlichen Konstruktionen. Einfache Schweißarbeiten. Anfertigen von Siebdruckschablonen, Herstellen von Schildern im Siebdruck, Fassen, Restaurieren und Konservieren.
+Bohr-, Dreh-, Fräs- und Schleifarbeiten (rechnergestützte Programmierung numerisch gesteuerter Werkzeugmaschinen).
 
-Oberflächengestaltung:
+Waffenbau:
 
-Zusammensetzen von Rahmen (Kröpfen), Einrahmen, Anfertigen von
+Vollendungsarbeiten; Regulieren des Systems nach dem Schäften, Funktionsüberprüfung; Zielfernrohrmontage; Einschießen der Waffe; Korrektur der Treffpunktlage bei mehrläufigen Waffen. Anfertigung von kombinierten Waffensystemen. Restaurieren und Pflegen von Waffen. Handhabung der Waffe.
 
-Stellrückwänden und Passepartouts.
+Schäfterei:
+
+Schäften von Jagd- und Sportwaffen; Einlegearbeiten; Schaftreparaturen. Montieren und Verschleifen von Gummikappen. Schäften von geteilten Vorderschäften.
 
 Didaktische Grundsätze:
 
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die im Arbeitnehmerschutzgesetz und den dazu ergangenen Verordnungen vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände von besonderer Wichtigkeit.
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut gemacht werden. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände sowie des Werkstättenlaboratoriums von besonderer Wichtigkeit.
 
 Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
 
-Damit der Schüler mit der Werkstättenorganisation von kunsthandwerklichen Gewerbebetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht.
-
-Für die Vermittlung handwerklicher Arbeitshaltungen wie Gewissenhaftigkeit und Pünktlichkeit ist das Vorbild des Lehrers von höchster Bedeutung.
+Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert gefördert.
 
 Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+
+17. PFLICHTPRAKTIKUM
+
+Siehe Anlage 1C.
 
 ## B. FREIGEGENSTÄNDE
 
 STENOTYPIE
 
-Siehe Anlage 1 C.
+Siehe Anlage 1C.
+
+DARSTELLENDE GEOMETRIE
+
+Siehe Anlage 1A.4.1.
+
+ENGLISCH
+
+Siehe Anlage 1C.
 
 ELEKTRONISCHE DATENVERARBEITUNG
 
-Siehe Anlage 1 C.
+Siehe Anlage 1C.
 
-## LEBENDE FREMDSPRACHE
+C. UNVERBINDLICHE ÜBUNGEN
 
-(Englisch)
-
-Siehe Anlage 1 C.
-
-AKTUELLE FACHGEBIETE
-
-Siehe Anlage 1 C.
-
-## C. UNVERBINDLICHE ÜBUNGEN
-
-LEIBESÜBUNGEN
-
-Siehe Anlage 1A.
+Siehe Anlage 1C.
 
 D. FÖRDERUNTERRICHT
 
