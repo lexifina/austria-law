@@ -1,11 +1,5 @@
 Anlage 1
 
---------
+(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
 
----------------------------------------------------------------------
-
-Anlage nicht darstellbar!
-
-Es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+gedruckte Form des BGBl. verwiesen.)
