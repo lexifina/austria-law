@@ -12,7 +12,7 @@
 
 § 2. (1) Der Vorstand ist für die ordnungs- und fristgemäße Durchführung der Prüfungen und für die Erstattung der Prüfungsberichte verantwortlich. Er ist der Vorgesetzte aller Arbeitnehmer der Prüfungsstelle.
 
-(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Mindestens ein Mitglied des Vorstands muß gemäß § 20 der Wirtschaftstreuhänder-Berufsordnung zum Wirtschaftsprüfer und Steuerberater bestellt sein; diese Befugnis darf nicht gemäß § 40 der Wirtschaftstreuhänder-Berufsordnung ruhen. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und Abs. 3 Sparkassengesetz anzuwenden.
+(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Mindestens ein Mitglied des Vorstands muss gemäß § 7 des Wirtschaftstreuhandberufsgesetzes (WTBG), BGBl. I Nr. 58/1999, zum Wirtschaftsprüfer bestellt sein; diese Befugnis darf nicht gemäß § 97 WTBG ruhen oder gemäß § 99 Abs. 1 bis 4 WTBG vorläufig untersagt sein. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und 3 Sparkassengesetz anzuwenden.
 
 § 3. Die Sparkasse hat die beauftragten Prüfer in jeder Weise zu unterstützen. Die Prüfer sind berechtigt, bei jeder Prüfung in die Bücher und Schriften der Sparkasse Einsicht zu nehmen und alle erforderlichen Aufklärungen und Nachweise zu verlangen.
 
