@@ -1422,6 +1422,10 @@ Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenums�
 
 Journaldienst in der Zentrale durch einen Mitarbeiter an Wochenenden und Feiertagen, an denen auf Grund der bisherigen Erfahrungen ein erhöhtes Verkaufsaufkommen zu erwarten ist, insbesondere zu Ostern, Pfingsten und Weihnachten.
 
+- 23. Betrieb eines Call Centers
+
+Entgegennahme und Weiterleitung telefonischer Notrufe, Aufträge, Anfragen, Informationen und entsprechendes Telefonservice für alle gesetzlich erlaubten Tätigkeiten.
+
 XVII. Handel
 
 - 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
