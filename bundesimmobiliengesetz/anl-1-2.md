@@ -1,3 +1,3 @@
-Anlage A.1.2
+### Anlage A.1.2
 
-(Anm.: Anlage nicht darstellbar)
+(Anm.: Anlage ist als PDF dokumentiert.)

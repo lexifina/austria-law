@@ -816,8 +816,6 @@ N 06006 Gänserndorf 1740 630.036
 
 N 06031 Deutsch Wagram 1295 637.271
 
-N 06033 Stallingerfeld 154 630.439
-
 N 06106 Dürnkrut 283 630.175
 
 N 06112 Hohenau 2660 630.132
@@ -968,8 +966,6 @@ N 12162 Mautern 110 637.758
 
 N 12162 Mautern 477 637.751 1
 
-N 12162 Mautern 1358 630.042
-
 N 12211 Hadersdorf am Kamp 1004 631.007
 
 N 13024 Laa an der Thaya 7 630.148
@@ -1027,8 +1023,6 @@ N 15028 Mistelbach 3716 630.930
 N 15028 Mistelbach 3889 630.302
 
 N 15028 Mistelbach 4135 630.508
-
-N 15028 Mistelbach 4435 630.027
 
 N 15105 Bernhardsthal 2073 630.144
 
@@ -1169,6 +1163,8 @@ N 19580 Spratzern 1463 630.347 BS
 N 19580 Spratzern 1567 630.347 BS
 
 N 19580 Spratzern 1613 630.421
+
+N 19580 Spratzern 1715 637.971
 
 N 19621 Wilhelmsburg 1031 630.010 WE 1869/45393
 
@@ -2706,8 +2702,6 @@ St 65605 Oberzeiring 68 660.038
 
 St 66002 Arnfels 161 660.368
 
-St 66008 Glanz 36 660.858 S
-
 St 66012 Großwalz 98 660.107
 
 St 66014 Hardegg 26 660.369 S
@@ -2923,8 +2917,6 @@ T 81111 Hötting 1934 670.087
 T 81111 Hötting 2667 670.225
 
 T 81111 Hötting 3616 670.032
-
-T 81111 Hötting 3984 670.088
 
 T 81111 Hötting 4038 677.060
 
@@ -4007,10 +3999,6 @@ W 01669 Kaisermühlen 191 690.219
 W 01669 Kaisermühlen 198 690.219
 
 W 01801 Atzgersdorf 540 690.177
-
-W 01802 Erlaa 151 690.924
-
-W 01803 Inzersdorf 3781 690.924
 
 W 01805 Liesing 724 690.433
 
