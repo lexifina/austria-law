@@ -1,4 +1,4 @@
-### Anlage
+Anlage
 
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
 
@@ -456,7 +456,7 @@ Während der Zeit der Zuckerrüben- und Raffinationskampagne
 
   - a) Rohmilch, Rohrahm, Babymilch und molkereimäßig behandelte Milch
 
-Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby“ zusätzlich noch die Abfüllung;
+Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby'' zusätzlich noch die Abfüllung;
 
   - b) Milchprodukte
 
@@ -975,6 +975,10 @@ Einziehen und Einknüpfen am Webstuhl, Bedienen der Webmaschine.
 - 55. Erzeugung von Rapsmethylester und der dabei anfallenden Zwischenprodukte:
 
 Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses einschließlich allenfalls erforderlicher Ein- und Auslagerungstätigkeiten.
+
+- 56. Herstellung von Waschmitteln und Waschmittelkonzentraten im Dampftrocknungsverfahren
+
+Wartung der Dampftrocknungsanlage und Qualitätskontrolle der in dieser Anlage durch überhitzten Wasserdampf erzeugten Produkte.
 
 X. Energieerzeugungs-, Versorgungs- und Entsorgungsanlagen
 
