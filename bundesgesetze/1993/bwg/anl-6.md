@@ -108,6 +108,12 @@ VI. JAHRESÜBERSCHUSS/JAHRESFEHLBETRAG
 
 - 20. Rücklagenbewegung
 
+darunter:
+
+Dotierung der Haftrücklage
+
+Auflösung der Haftrücklage
+
 ---------------------------------------------------------------------
 
 VII. JAHRESGEWINN/JAHRESVERLUST
