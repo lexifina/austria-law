@@ -1490,6 +1490,10 @@ Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können,
 
   - e) Anbieten und Durchführen von Tätigkeiten im Rahmen der Leitung und Verwaltung von Börsen, die im Zusammenhang mit dem Wertpapier- und Derivatehandel erforderlich sind.
 
+- 25. Betrieb eines Call-Shops
+
+Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikationsdienstleistungen mit zugehöriger Beratung und Betreuung zwischen befugten Betreibern und Kunden.
+
 XVII. Handel
 
 - 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
