@@ -4,49 +4,49 @@ Anlage I
 
 I. Allgemeinbildende und berufsbildende Pflichtschulen:
 
-Schilling
+Euro
 
 1. Externistenprüfungen für die Volksschule und
 
 die Sonderschule (§ 42 SchUG):
 
-Vorsitzender ...................................... 22,-
+Vorsitzender ...................................... 1,6
 
 Prüfer:
 
-für jeden Prüfungsteil ............................ 29,-
+für jeden Prüfungsteil ............................ 2,1
 
-fachkundiger Beisitzer als Schriftführer .......... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 2. Externistenprüfungen für die Hauptschule und den
 
 Polytechnischen Lehrgang (§ 42 SchUG):
 
-Vorsitzender ...................................... 22,-
+Vorsitzender ...................................... 1,6
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .......... 43,-
+für den mündlichen oder praktischen Teil .......... 3,1
 
-für den schriftlichen Teil ........................ 58,-
+für den schriftlichen Teil ........................ 4,2
 
-fachkundiger Beisitzer als Schriftführer .......... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 3. Externistenprüfungen für die Berufsschule
 
 (§ 42 SchUG):
 
-Vorsitzender ...................................... 22,-
+Vorsitzender ...................................... 1,6
 
 Prüfer:
 
-für den mündlichen Teil ........................... 43,-
+für den mündlichen Teil ........................... 3,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil .................................. 58,-
+praktischen Teil .................................. 4,2
 
-fachkundiger Beisitzer als Schriftführer .......... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 4. Einstufungsprüfungen und Aufnahmsprüfungen,
 
@@ -54,57 +54,57 @@ sofern nicht Z 5 in Betracht kommt (§ 3 Abs. 6,
 
 § 6 und § 28 Abs. 3 SchUG):
 
-Vorsitzender ...................................... 14,-
+Vorsitzender ...................................... 1,0
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .......... 29,-
+für den mündlichen oder praktischen Teil .......... 2,1
 
-für den schriftlichen Teil ........................ 43,-
+für den schriftlichen Teil ........................ 3,1
 
 5. Einstufungsprüfungen für die Berufsschule
 
 (§ 3 Abs. 6 und § 6 SchUG):
 
-Vorsitzender ...................................... 14,-
+Vorsitzender ...................................... 1,0
 
 Prüfer:
 
-für den mündlichen Teil ........................... 29,-
+für den mündlichen Teil ........................... 2,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil .................................. 43,-
+praktischen Teil .................................. 3,1
 
 6. Kommissionelle Prüfung, sofern nicht Z 7 in
 
 Betracht kommt (§ 70 Abs. 3 SchUG):
 
-Vorsitzender ...................................... 29,-
+Vorsitzender ...................................... 2,1
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .......... 29,-
+für den mündlichen oder praktischen Teil .......... 2,1
 
-für den schriftlichen Teil ........................ 43,-
+für den schriftlichen Teil ........................ 3,1
 
-fachkundiger Beisitzer als Schriftführer .......... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 7. Kommissionelle Prüfung für die Berufsschule
 
 (§ 70 Abs. 3 SchUG):
 
-Vorsitzender ...................................... 29,-
+Vorsitzender ...................................... 2,1
 
 Prüfer:
 
-für den mündlichen Teil ........................... 29,-
+für den mündlichen Teil ........................... 2,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil .................................. 43,-
+praktischen Teil .................................. 3,1
 
-fachkundiger Beisitzer als Schriftführer .......... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 II. Allgemeinbildende höhere Schulen sowie die
 
@@ -114,45 +114,45 @@ entsprechenden Schulen für Berufstätige
 
 §§ 33 ff SchUG-B):
 
-Vorsitzender ........................................... 86,-
+Vorsitzender ........................................... 6,2
 
-Schulleiter ............................................ 72,-
+Schulleiter ............................................ 5,2
 
-Klassenvorstand ........................................ 44,-
+Klassenvorstand ........................................ 3,2
 
-Schriftführer .......................................... 44,-
+Schriftführer .......................................... 3,2
 
 Prüfer:
 
-für den schriftlichen Teil ............................. 130,-
+für den schriftlichen Teil ............................. 9,4
 
 für den praktischen oder graphischen Teil der
 
-Klausurprüfung ......................................... 72,-
+Klausurprüfung ......................................... 5,2
 
-für den mündlichen Teil (ohne Schwerpunktprüfung) ...... 72,-
+für den mündlichen Teil (ohne Schwerpunktprüfung) ...... 5,2
 
 für den mündlichen Teil (mit vertiefender
 
-Schwerpunktprüfung) .................................... 144,-
+Schwerpunktprüfung) .................................... 10,5
 
-(sofern zwei Prüfer beteiligt sind ..................... je 72,-)
+(sofern zwei Prüfer beteiligt sind ..................... je 5,2)
 
 für den mündlichen Teil (mit fächerübergreifender
 
-Schwerpunktprüfung) .................................... 144,-
+Schwerpunktprüfung) .................................... 10,5
 
 für den mündlichen Teil (mit Frage der
 
-Fachbereichsarbeit) .................................... 144,-
+Fachbereichsarbeit) .................................... 10,5
 
 2. Vorprüfung der Reifeprüfung (§§ 34 ff SchUG bzw.
 
 §§ 33 ff SchUG-B):
 
-Vorsitzender ........................................... 58,-
+Vorsitzender ........................................... 4,2
 
-Schriftführer .......................................... 44,-
+Schriftführer .......................................... 3,2
 
 Prüfer:
 
@@ -160,7 +160,7 @@ Für die Fachbereichsarbeit:
 
 a) für die Betreuung je Prüfer unabhängig von
 
-der Zahl der Fachbereichsarbeiten ................. 732,-
+der Zahl der Fachbereichsarbeiten ................. 53,2
 
 b) für die Betreuung je Fachbereichsarbeit bis
 
@@ -168,93 +168,93 @@ höchstens fünf Fachbereichsarbeiten je Prüfer
 
 (bei mehreren Prüfern ist diese Prüfungstaxe
 
-zu teilen) ........................................ 976,-
+zu teilen) ........................................ 70,9
 
 c) für die Korrektur und Beurteilung (bei
 
 mehreren Prüfern ist diese Prüfungstaxe zu
 
-teilen) ........................................... 174,-
+teilen) ........................................... 12,6
 
 Prüfer:
 
 Für die pflichtige Vorprüfung:
 
-für den mündlichen Teil ........................... 72,-
+für den mündlichen Teil ........................... 5,2
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil .................................. 130,-
+praktischen Teil .................................. 9,4
 
 3. Externistenreifeprüfung (§ 42 SchUG bzw. § 42 SchUG-B):
 
 a) Hauptprüfung:
 
-Vorsitzender ...................................... 86,-
+Vorsitzender ...................................... 6,2
 
-Schulleiter ....................................... 86,-
+Schulleiter ....................................... 6,2
 
 Prüfer:
 
-für den schriftlichen Teil ........................ 130,-
+für den schriftlichen Teil ........................ 9,4
 
 für den praktischen oder graphischen Teil der
 
-Klausurprüfung .................................... 87,-
+Klausurprüfung .................................... 6,3
 
 für den mündlichen Teil (ohne
 
-Schwerpunktprüfung) ............................... 87,-
+Schwerpunktprüfung) ............................... 6,3
 
 für den mündlichen Teil (mit vertiefender
 
-Schwerpunktprüfung) ............................... 144,-
+Schwerpunktprüfung) ............................... 10,5
 
-(sofern zwei Prüfer beteiligt sind ................ je 72,-)
+(sofern zwei Prüfer beteiligt sind ................ je 5,2)
 
 Schriftführer in der Funktion des
 
-Klassenvorstandes ................................. 87,-
+Klassenvorstandes ................................. 6,3
 
 b) Vorprüfungen:
 
-Vorsitzender ...................................... 58,-
+Vorsitzender ...................................... 4,2
 
-Schriftführer ..................................... 44,-
+Schriftführer ..................................... 3,2
 
 Prüfer:
 
-für den mündlichen Teil ........................... 72,-
+für den mündlichen Teil ........................... 5,2
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil .................................. 130,-
+praktischen Teil .................................. 9,4
 
 c) Zulassungsprüfungen:
 
-Vorsitzender ...................................... 22,-
+Vorsitzender ...................................... 1,6
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .......... 43,-
+für den mündlichen oder praktischen Teil .......... 3,1
 
-für den schriftlichen Teil ........................ 58,-
+für den schriftlichen Teil ........................ 4,2
 
 Schriftführer in der Funktion des
 
-Klassenvorstandes ................................. 22,-
+Klassenvorstandes ................................. 1,6
 
 4. Sonstige Externistenprüfungen (§ 42 SchUG bzw. § 42 SchUG-B):
 
-Vorsitzender ...................................... 22,-
+Vorsitzender ...................................... 1,6
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .......... 43,-
+für den mündlichen oder praktischen Teil .......... 3,1
 
-für den schriftlichen Teil ........................ 58,-
+für den schriftlichen Teil ........................ 4,2
 
-fachkundiger Beisitzer als Schriftführer .......... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 5. Aufnahmsprüfungen und Einstufungsprüfungen (§§ 6 ff, § 26
 
@@ -262,13 +262,13 @@ Abs. 2, § 28 Abs. 3, § 29 Abs. 5 und § 30 Abs. 2 und 3 SchUG
 
 bzw. § 5 Abs. 3, §§ 8 ff und § 13 Abs. 2 SchUG-B):
 
-Vorsitzender ...................................... 14,-
+Vorsitzender ...................................... 1,0
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .......... 29,-
+für den mündlichen oder praktischen Teil .......... 2,1
 
-für den schriftlichen Teil ........................ 43,-
+für den schriftlichen Teil ........................ 3,1
 
 6. Prüfungen für die Nostrifikation ausländischer
 
@@ -290,25 +290,25 @@ Berufstätige:
 
 Prüfer:
 
-für die mündliche Prüfung ......................... 29,-
+für die mündliche Prüfung ......................... 2,1
 
 für die schriftliche, graphische oder praktische
 
-Prüfung ........................................... 43,-
+Prüfung ........................................... 3,1
 
 9. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG), Kolloquien an
 
 Schulen für Berufstätige (§ 62 Abs. 3 SchUG-B):
 
-Vorsitzender ...................................... 29,-
+Vorsitzender ...................................... 2,1
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .......... 29,-
+für den mündlichen oder praktischen Teil .......... 2,1
 
-für den schriftlichen Teil ........................ 43,-
+für den schriftlichen Teil ........................ 3,1
 
-fachkundiger Beisitzer als Schriftführer .......... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 III. Berufsbildende mittlere und höhere Schulen
 
@@ -322,19 +322,19 @@ Berufstätige:
 
 §§ 33 ff SchUG-B):
 
-Vorsitzender ............................................ 86 S
+Vorsitzender ............................................ 6,2
 
-Schulleiter oder Abteilungsvorstand ..................... 72 S
+Schulleiter oder Abteilungsvorstand ..................... 5,2
 
-Jahrgangsvorstand ....................................... 72 S
+Jahrgangsvorstand ....................................... 5,2
 
-Fachvorstand oder Werkstättenleiter ..................... 44 S
+Fachvorstand oder Werkstättenleiter ..................... 3,2
 
 Prüfer:
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ....................................... 130,-
+praktischen Teil ....................................... 9,4
 
 für den schriftlichen, graphischen oder
 
@@ -346,7 +346,7 @@ in der Dauer von mindestens einem Halbtag, sofern
 
 dieser Prüfungsteil von einem Prüfer durchgeführt
 
-wird ................................................... 228,-
+wird ................................................... 16,6
 
 für einen schriftlichen, graphischen oder
 
@@ -356,7 +356,7 @@ praktischen Teil („Projektarbeit” und
 
 in der Dauer von mindestens 14 Arbeitsstunden,
 
-sofern dieser von einem Prüfer durchgeführt wird ....... 305,-
+sofern dieser von einem Prüfer durchgeführt wird ....... 22,2
 
 für den schriftlichen, graphischen oder
 
@@ -366,29 +366,29 @@ praktischen Teil („Projektarbeit” und
 
 in der Dauer von mindestens 32 Arbeitsstunden,
 
-sofern dieser von einem Prüfer durchgeführt wird ....... 406,-
+sofern dieser von einem Prüfer durchgeführt wird ....... 29,5
 
-für den mündlichen Teil ................................ 72,-
+für den mündlichen Teil ................................ 5,2
 
-Schriftführer .......................................... 44,-
+Schriftführer .......................................... 3,2
 
 2. Vorprüfung (§§ 34 ff. SchUG):
 
-Vorsitzender ........................................... 58,-
+Vorsitzender ........................................... 4,2
 
-Abteilungsvorstand oder Fachvorstand ................... 44,-
+Abteilungsvorstand oder Fachvorstand ................... 3,2
 
-Werkstättenleiter ...................................... 44,-
+Werkstättenleiter ...................................... 3,2
 
-Schriftführer .......................................... 44,-
+Schriftführer .......................................... 3,2
 
 Prüfer:
 
-für den mündlichen Teil ................................ 72,-
+für den mündlichen Teil ................................ 5,2
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ....................................... 130,-
+praktischen Teil ....................................... 9,4
 
 2a. Diplomarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
 
@@ -396,9 +396,9 @@ Prüfer:
 
 a) für die Betreuung je Schüler
 
-(bis höchstens fünf Schüler je Prüfer) .......... 1 171 S
+(bis höchstens fünf Schüler je Prüfer) .......... 85,1
 
-b) für die Korrektur und Beurteilung der Ergebnisse 174 S
+b) für die Korrektur und Beurteilung der Ergebnisse 12,6
 
 Bei mehreren Prüfern sind die Prüfungstaxen gemäß
 
@@ -410,9 +410,9 @@ Prüfer:
 
 a) für die Betreuung je Schüler
 
-(bis höchstens fünf Schüler je Prüfer) .......... 962 S
+(bis höchstens fünf Schüler je Prüfer) .......... 69,9
 
-b) für die Korrektur und Beurteilung der Ergebnisse 174 S
+b) für die Korrektur und Beurteilung der Ergebnisse 12,6
 
 Bei mehreren Prüfern sind die Prüfungstaxen gemäß
 
@@ -422,17 +422,17 @@ lit. a und b zu teilen.
 
 a) Hauptprüfung:
 
-Vorsitzender ................................... 86,-
+Vorsitzender ................................... 6,2
 
-Schulleiter .................................... 86,-
+Schulleiter .................................... 6,2
 
-Schriftführer .................................. 86,-
+Schriftführer .................................. 6,2
 
 Prüfer:
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ............................... 130,-
+praktischen Teil ............................... 9,4
 
 für den schriftlichen, graphischen oder
 
@@ -446,7 +446,7 @@ mindestens einem Halbtag, sofern dieser
 
 Prüfungsteil von einem Prüfer durchgeführt
 
-wird ........................................... 228,-
+wird ........................................... 16,6
 
 für einen schriftlichen, graphischen oder
 
@@ -458,7 +458,7 @@ Prüfungsvorschriften) in der Dauer von
 
 mindestens 14 Arbeitsstunden, sofern
 
-dieser von einem Prüfer durchgeführt wird ...... 305,-
+dieser von einem Prüfer durchgeführt wird ...... 22,2
 
 für den schriftlichen, graphischen oder
 
@@ -470,41 +470,41 @@ Prüfungsvorschriften) in der Dauer von
 
 mindestens 32 Arbeitsstunden, sofern
 
-dieser von einem Prüfer durchgeführt wird ...... 406,-
+dieser von einem Prüfer durchgeführt wird ...... 29,5
 
-für den mündlichen Teil ........................ 86,-
+für den mündlichen Teil ........................ 6,2
 
 b) Vorprüfung:
 
-Vorsitzender ................................... 58,-
+Vorsitzender ................................... 4,2
 
-Abteilungsvorstand oder Fachvorstand ........... 44,-
+Abteilungsvorstand oder Fachvorstand ........... 3,2
 
-Werkstättenleiter .............................. 44,-
+Werkstättenleiter .............................. 3,2
 
 Prüfer:
 
-für den mündlichen Teil ........................ 72,-
+für den mündlichen Teil ........................ 5,2
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ............................... 130,-
+praktischen Teil ............................... 9,4
 
-Schriftführer .................................. 44,-
+Schriftführer .................................. 3,2
 
 c) Zulassungsprüfung:
 
-Vorsitzender ................................... 13,-
+Vorsitzender ................................... 0,9
 
-Schriftführer .................................. 29,-
+Schriftführer .................................. 2,1
 
 Prüfer:
 
-für den mündlichen Teil ........................ 43,-
+für den mündlichen Teil ........................ 3,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ............................... 58,-
+praktischen Teil ............................... 4,2
 
 4. Aufnahmsprüfungen und Einstufungsprüfungen
 
@@ -512,51 +512,51 @@ praktischen Teil ............................... 58,-
 
 § 5 Abs. 3, §§ 8 ff und § 13 Abs. 2 SchUG-B):
 
-Vorsitzender ...................................... 14,-
+Vorsitzender ...................................... 1,0
 
 Prüfer:
 
-a) für den mündlichen Teil ........................ 29,-
+a) für den mündlichen Teil ........................ 2,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ............................... 43,-
+praktischen Teil ............................... 3,1
 
 b) in den Fällen eines standardisierten
 
-Aufnahmeverfahrens ............................ 29,-
+Aufnahmeverfahrens ............................ 2,1
 
 5. Sonstige Externistenprüfungen
 
 (§ 42 SchUG bzw. § 42 SchUG-B):
 
-Vorsitzender ..................................... 22,-
+Vorsitzender ..................................... 1,6
 
 Prüfer:
 
-für den mündlichen Teil .......................... 43,-
+für den mündlichen Teil .......................... 3,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ................................. 58,-
+praktischen Teil ................................. 4,2
 
-fachkundiger Beisitzer als Schriftführer ......... 22,-
+fachkundiger Beisitzer als Schriftführer ......... 1,6
 
 6. Abschlussprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-B):
 
-Vorsitzender ........................................... 86 S
+Vorsitzender ........................................... 6,2
 
-Schulleiter oder Abteilungsvorstand .................... 72 S
+Schulleiter oder Abteilungsvorstand .................... 5,2
 
-Fachvorstand oder Werkstättenleiter .................... 44 S
+Fachvorstand oder Werkstättenleiter .................... 3,2
 
-Klassenvorstand ................................ ....... 72 S
+Klassenvorstand ................................ ....... 5,2
 
 Prüfer:
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ...................................... 130,-
+praktischen Teil ...................................... 9,4
 
 für den schriftlichen, graphischen oder
 
@@ -568,7 +568,7 @@ in der Dauer von mindestens einem Halbtag, sofern
 
 dieser Prüfungsteil von einem Prüfer durchgeführt
 
-wird .................................................. 228,-
+wird .................................................. 16,6
 
 für einen schriftlichen, graphischen oder
 
@@ -578,7 +578,7 @@ praktischen Teil („Projektarbeit” und
 
 in der Dauer von mindestens 14 Arbeitsstunden,
 
-sofern dieser von einem Prüfer durchgeführt wird ...... 305,-
+sofern dieser von einem Prüfer durchgeführt wird ...... 22,2
 
 für den schriftlichen, graphischen oder
 
@@ -588,11 +588,11 @@ praktischen Teil („Projektarbeit” und
 
 in der Dauer von mindestens 32 Arbeitsstunden,
 
-sofern dieser von einem Prüfer durchgeführt wird ...... 406,-
+sofern dieser von einem Prüfer durchgeführt wird ...... 29,5
 
-für den mündlichen Teil ............................... 72,-
+für den mündlichen Teil ............................... 5,2
 
-Schriftführer ......................................... 44,-
+Schriftführer ......................................... 3,2
 
 7. Externistenabschlussprüfung (§§ 42 ff SchUG bzw. §§ 42 ff
 
@@ -600,17 +600,17 @@ SchUG-B):
 
 a) Hauptprüfung:
 
-Vorsitzender ...................................... 86 S
+Vorsitzender ...................................... 6,2
 
-Schulleiter oder Abteilungsvorstand ............... 86 S
+Schulleiter oder Abteilungsvorstand ............... 6,2
 
-Schriftführer ..................................... 86 S
+Schriftführer ..................................... 6,2
 
 Prüfer:
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ................................. 130,-
+praktischen Teil ................................. 9,4
 
 für den schriftlichen, graphischen oder
 
@@ -624,7 +624,7 @@ mindestens einem Halbtag, sofern dieser
 
 Prüfungsteil von einem Prüfer durchgeführt
 
-wird ............................................. 228,-
+wird ............................................. 16,6
 
 für einen schriftlichen, graphischen oder
 
@@ -636,7 +636,7 @@ Prüfungsvorschriften) in der Dauer von
 
 mindestens 14 Arbeitsstunden, sofern dieser
 
-von einem Prüfer durchgeführt wird ............... 305,-
+von einem Prüfer durchgeführt wird ............... 22,2
 
 für den schriftlichen, graphischen oder
 
@@ -648,23 +648,23 @@ Prüfungsvorschriften) in der Dauer von
 
 mindestens 32 Arbeitsstunden, sofern dieser
 
-von einem Prüfer durchgeführt wird ............... 406,-
+von einem Prüfer durchgeführt wird ............... 29,5
 
-für den mündlichen Teil .......................... 98,-
+für den mündlichen Teil .......................... 7,1
 
 b) Zulassungsprüfung:
 
-Vorsitzender ..................................... 13,-
+Vorsitzender ..................................... 0,9
 
-Schriftführer .................................... 29,-
+Schriftführer .................................... 2,1
 
 Prüfer:
 
-für den mündlichen Teil .......................... 43,-
+für den mündlichen Teil .......................... 3,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ................................. 58,-
+praktischen Teil ................................. 4,2
 
 8. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG),
 
@@ -672,17 +672,17 @@ Kolloquien an Schulen für Berufstätige
 
 (§ 62 Abs. 3 SchUG-B):
 
-Vorsitzender ..................................... 29,-
+Vorsitzender ..................................... 2,1
 
 Prüfer:
 
-für den mündlichen Teil .......................... 29,-
+für den mündlichen Teil .......................... 2,1
 
 für den schriftlichen, graphischen oder
 
-praktischen Teil ................................. 43,-
+praktischen Teil ................................. 3,1
 
-fachkundiger Beisitzer als Schriftführer ......... 22,-
+fachkundiger Beisitzer als Schriftführer ......... 1,6
 
 9. Prüfungen für Nostrifikationen von
 
@@ -696,75 +696,75 @@ für Berufstätige:
 
 Prüfer:
 
-für die mündliche Prüfung ........................ 29,-
+für die mündliche Prüfung ........................ 2,1
 
 für die schriftliche, graphische oder praktische
 
-Prüfung .......................................... 43,-
+Prüfung .......................................... 3,1
 
 IV. Akademien für Sozialarbeit:
 
 1. Diplomprüfung:
 
-Vorsitzender der Prüfungskommission ........... 43,-
+Vorsitzender der Prüfungskommission ........... 3,1
 
-Leiter der Lehranstalt ........................ 43,-
+Leiter der Lehranstalt ........................ 3,1
 
 Prüfer:
 
-für den mündlichen Teil ....................... 43,-
+für den mündlichen Teil ....................... 3,1
 
-für den schriftlichen oder praktischen Teil ... 58,-
+für den schriftlichen oder praktischen Teil ... 4,2
 
-Schriftführer ................................. 14,-
+Schriftführer ................................. 1,0
 
 2. Diplomprüfung für Externisten:
 
-Vorsitzender der Prüfungskommission ........... 43,-
+Vorsitzender der Prüfungskommission ........... 3,1
 
-Leiter der Lehranstalt ........................ 65,-
+Leiter der Lehranstalt ........................ 4,7
 
 Prüfer:
 
-für den mündlichen Teil ....................... 65,-
+für den mündlichen Teil ....................... 4,7
 
-für den schriftlichen oder praktischen Teil ... 87,-
+für den schriftlichen oder praktischen Teil ... 6,3
 
-Schriftführer ................................. 14,-
+Schriftführer ................................. 1,0
 
 3. Vorbereitungslehrgang für Externisten:
 
-Vorsitzender .................................. 22,-
+Vorsitzender .................................. 1,6
 
 Prüfer:
 
-für den mündlichen Teil ....................... 43,-
+für den mündlichen Teil ....................... 3,1
 
-für den schriftlichen oder praktischen Teil ... 58,-
+für den schriftlichen oder praktischen Teil ... 4,2
 
-fachkundiger Beisitzer als Schriftführer ...... 29,-
+fachkundiger Beisitzer als Schriftführer ...... 2,1
 
 4. Vorprüfungen:
 
-Prüfer ........................................ 22,-
+Prüfer ........................................ 1,6
 
-Beisitzer ..................................... 14,-
+Beisitzer ..................................... 1,0
 
 5. Einstufungsprüfungen:
 
-Vorsitzender .................................. 14,-
+Vorsitzender .................................. 1,0
 
-Leiter der Lehranstalt ........................ 14,-
+Leiter der Lehranstalt ........................ 1,0
 
-Prüfer (für jeden Prüfungsteil) ............... 43,-
+Prüfer (für jeden Prüfungsteil) ............... 3,1
 
-Schriftführer ................................. 14,-
+Schriftführer ................................. 1,0
 
 6. Pflichtkolloquien und verpflichtende
 
 Seminarprüfungen:
 
-Prüfer ........................................ 14,-
+Prüfer ........................................ 1,0
 
 V. Anstalten der Lehrerbildung und der Erzieherbildung
 
@@ -776,19 +776,19 @@ a) Diplomprüfung für das Lehramt (gemäß der
 
 Akademien-Studienordnung, BGBl. II Nr. 2/2000 - AStO):
 
-1. Vorsitzender der Prüfungskommission ................ 36 S
+1. Vorsitzender der Prüfungskommission .............. 2,6
 
-2. jeweils zuständige Abteilungsleiter ................ 43 S
+2. jeweils zuständige Abteilungsleiter .............. 3,1
 
-(Abteilungsleiter für Übungsschulen ................ 14 S)
+(Abteilungsleiter für Übungsschulen .............. 1,0)
 
 3. je Prüfung aus den Studienfachbereichen (Klausur-,
 
 Projekt- oder Hausarbeit)
 
-1. Begutachter ..................................... 58 S
+1. Begutachter ................................... 4,2
 
-2. Begutachter ..................................... 29 S
+2. Begutachter ................................... 2,1
 
 4. je Unterrichts- bzw. Lehrauftritt an
 
@@ -798,21 +798,21 @@ Weiterbildung auf Grund autonomer
 
 Prüfungsvorschriften
 
-je Prüfer (höchstens zwei Prüfer) .................. 43 S
+je Prüfer (höchstens zwei Prüfer) ................ 3,1
 
 5. je Diplomarbeit (schriftlich, praktisch, graphisch;
 
 jeweils studienfachbereichsübergreifend)
 
-je Begutachter (maximal zwei Begutachter) .......... 406 S
+je Begutachter (maximal zwei Begutachter) ........ 29,5
 
 6. je mündliche kommissionelle Prüfung Vorsitzender
 
 (gleichzeitig Schriftführer)
 
-in der Teilkommission .............................. 51 S
+in der Teilkommission ............................ 3,7
 
-je Prüfer (höchstens drei Prüfer) .................. 36 S
+je Prüfer (höchstens drei Prüfer) ................ 2,6
 
 sofern kein eigener Vorsitzender bestellt wird und
 
@@ -820,13 +820,13 @@ sich die Prüfer die Vorsitzführung teilen, gebührt
 
 jedem der (höchstens drei) Prüfer für diese
 
-Tätigkeit zusätzlich ............................... 14 S
+Tätigkeit zusätzlich ............................. 1,0
 
 b) Pflichtkolloquien und sonstige verpflichtende
 
 Prüfungen auf Grund autonomer Prüfungsvorschriften
 
-Prüfer ................................................ 22 S
+Prüfer ............................................... 1,6
 
 c) Land- und forstwirtschaftliche
 
@@ -836,23 +836,23 @@ Befähigungsprüfung für den land- und
 
 forstwirtschaftlichen Lehr- und Förderungsdienst:
 
-Vorsitzender der Prüfungskommission ............. 43,-
+Vorsitzender der Prüfungskommission ................. 3,1
 
-Leiter .......................................... 43,-
+Leiter .............................................. 3,1
 
 Prüfer:
 
-Prüfer der mündlichen Prüfung ................... 43,-
+Prüfer der mündlichen Prüfung ....................... 3,1
 
-1. Begutachter der Klausurarbeit ................ 43,-
+1. Begutachter der Klausurarbeit .................... 3,1
 
-2. Begutachter der Klausurarbeit ................ 43,-
+2. Begutachter der Klausurarbeit .................... 3,1
 
-1. Begutachter der Hausarbeit ................... 116,-
+1. Begutachter der Hausarbeit ....................... 8,4
 
-2. Begutachter der Hausarbeit ................... 58,-
+2. Begutachter der Hausarbeit ....................... 4,2
 
-Schriftführer ................................... 14,-
+Schriftführer ....................................... 1,0
 
 d) Bildungsanstalten für Kindergartenpädagogik und für
 
@@ -862,29 +862,29 @@ aa) 1. Reife- und Diplomprüfung sowie Diplomprüfung (§§ 34 ff
 
 SchUG bzw. §§ 33 ff SchUG-B):
 
-Vorsitzender ................................. 86 S
+Vorsitzender .................................... 6,2
 
-Schulleiter oder Abteilungsvorstand .......... 72 S
+Schulleiter oder Abteilungsvorstand ............. 5,2
 
-Klassenvorstand .............................. 44 S
+Klassenvorstand ................................. 3,2
 
-Schriftführer ................................ 44 S
+Schriftführer ................................... 3,2
 
 Prüfer:
 
-für den mündlichen Teil ...................... 72 S
+für den mündlichen Teil ......................... 5,2
 
-für den schriftlichen Teil ................... 130 S
+für den schriftlichen Teil ...................... 9,4
 
-für den praktischen Teil ..................... 86 S
+für den praktischen Teil ........................ 6,2
 
 2. Vorprüfung (§§ 34 ff SchUG bzw. §§ 33 ff
 
 SchUG-B):
 
-Vorsitzender ................................. 58 S
+Vorsitzender .................................... 4,2
 
-Prüfer der (mündlichen) Prüfung .............. 72 S
+Prüfer der (mündlichen) Prüfung ................. 5,2
 
 3. Diplomarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
 
@@ -892,11 +892,11 @@ Prüfer:
 
 a) für die Betreuung je Schüler
 
-(bis höchstens fünf Schüler je Prüfer) .... 1 171 S
+(bis höchstens fünf Schüler je Prüfer) ....... 85,1
 
 b) für die Korrektur und Beurteilung der
 
-Ergebnisse ................................ 174 S
+Ergebnisse ................................... 12,6
 
 Bei mehreren Prüfern sind die Prüfungstaxen gemäß lit. a
 
@@ -910,13 +910,13 @@ bzw. § 5 Abs. 3, §§ 8 ff und § 13 Abs. 2
 
 SchUG-B):
 
-Vorsitzender .................................... 14 S
+Vorsitzender ....................................... 1,0
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil ........ 29 S
+für den mündlichen oder praktischen Teil ........... 2,1
 
-für den schriftlichen Teil ...................... 43 S
+für den schriftlichen Teil ......................... 3,1
 
 cc) Externistenreife- und Diplomprüfung sowie
 
@@ -924,51 +924,51 @@ Externistendiplomprüfung (§ 42 SchUG bzw. § 42 SchUG-B):
 
 Hauptprüfung:
 
-Vorsitzender ................................... 86 S
+Vorsitzender ...................................... 6,2
 
-Schulleiter oder Abteilungsvorstand ............ 86 S
+Schulleiter oder Abteilungsvorstand ............... 6,2
 
-Schriftführer .................................. 86 S
+Schriftführer ..................................... 6,2
 
 Prüfer:
 
-für den mündlichen Teil ........................ 98,-
+für den mündlichen Teil ........................... 7,1
 
-für den schriftlichen Teil ..................... 130,-
+für den schriftlichen Teil ........................ 9,4
 
-für jeden praktischen Prüfungsteil ............. 98,-
+für jeden praktischen Prüfungsteil ................ 7,1
 
 Vorprüfung:
 
-Vorsitzender ................................... 58,-
+Vorsitzender ...................................... 4,2
 
-Prüfer der mündlichen Prüfung .................. 72,-
+Prüfer der mündlichen Prüfung ..................... 5,2
 
 Zulassungsprüfung:
 
-Vorsitzender ................................... 22,-
+Vorsitzender ...................................... 1,6
 
-Schriftführer .................................. 22,-
+Schriftführer ..................................... 1,6
 
-für den mündlichen Teil ........................ 43,-
+für den mündlichen Teil ........................... 3,1
 
-für den schriftlichen Teil ..................... 58,-
+für den schriftlichen Teil ........................ 4,2
 
-für den praktischen Teil ....................... 43,-
+für den praktischen Teil .......................... 3,1
 
 dd) Sonstige Externistenprüfungen
 
 (§ 42 SchUG bzw. § 42 SchUG-B):
 
-Vorsitzender ................................ 22,-
+Vorsitzender ...................................... 1,6
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .... 43,-
+für den mündlichen oder praktischen Teil .......... 3,1
 
-für den schriftlichen Teil .................. 58,-
+für den schriftlichen Teil ........................ 4,2
 
-fachkundiger Beisitzer als Schriftführer .... 22,-
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 ee) Prüfungen für Nostrifikationen von
 
@@ -982,15 +982,15 @@ Kolloquien an Schulen für Berufstätige
 
 (§§ 23 und 62 Abs. 3 SchUG-B):
 
-Vorsitzender ................................ 29 S
+Vorsitzender ...................................... 2,1
 
 Prüfer:
 
-für den mündlichen oder praktischen Teil .... 29 S
+für den mündlichen oder praktischen Teil .......... 2,1
 
-für den schriftlichen Teil .................. 43 S
+für den schriftlichen Teil ........................ 3,1
 
-fachkundiger Beisitzer als Schriftführer .... 22 S
+fachkundiger Beisitzer als Schriftführer .......... 1,6
 
 VI. Bundesanstalten für Leibeserziehung:
 
@@ -1000,12 +1000,12 @@ Schilehrerprüfung u. a.) sowie Befähigungsprüfung
 
 für die Ausbildung zum Leibeserzieher:
 
-Vorsitzender der Prüfungskommission ............. 36,-
+Vorsitzender der Prüfungskommission ................ 2,6
 
-Leiter der Bundesanstalten ...................... 29,-
+Leiter der Bundesanstalten ......................... 2,1
 
-Abteilungsvorstand (als Protokollführer) ........ 22,-
+Abteilungsvorstand (als Protokollführer) ........... 1,6
 
-Prüfer (je Prüfungsteil) ........................ 43.-
+Prüfer (je Prüfungsteil) ........................... 3,1
 
-ein Vertreter des Sports ........................ 14,-
+ein Vertreter des Sports ........................... 1,0
