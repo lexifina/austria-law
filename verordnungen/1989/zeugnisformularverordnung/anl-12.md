@@ -1,11 +1,3 @@
-Anlage 12
+### Anlage 12
 
--------------
-
----------------------------------------------------------------------
-
-Anlage nicht darstellbar!
-
-Es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+(Anm.: Das Abschlussprüfungszeugnis und die Änderung, BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)

@@ -1,11 +1,3 @@
-Anlage 10
+### Anlage 10
 
--------------
-
----------------------------------------------------------------------
-
-Anlage nicht darstellbar!
-
-Es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+(Anm.: Das Zeugnis und die Änderungen, BGBl. II Nr. 130/1997 und BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
