@@ -58,7 +58,31 @@ Kriegs-, Besatzungs- und Kriegsfolgeschäden am österreichischen Vermögen im I
 
 Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1955.
 
-- 9. Finanzielle Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter.
+- 9. Allgemeine Angelegenheiten des Verwaltungsmanagements.
+
+Dazu gehören insbesondere auch:
+
+Allgemeine Angelegenheiten der Sicherung einer bürgernahen, wirtschaftlichen, sparsamen und zweckmäßigen Verwaltungsorganisation.
+
+Allgemeine Angelegenheiten der Verwaltungsreform mit Ausnahme der Angelegenheiten der Rechtsbereinigung.
+
+Allgemeine Angelegenheiten der Hilfsmittel der Verwaltung. Allgemeine Angelegenheiten des Formularwesens. Allgemeine Angelegenheiten der inneren Revision.
+
+- 9a. Allgemeine Personalangelegenheiten von öffentlich Bediensteten.
+
+Dazu gehören insbesondere auch:
+
+Dienst- und Besoldungsrecht, Pensionsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen.
+
+Stellenplan des Bundes und Arbeitsplatzbewertung. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
+
+Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der beruflichen Vertretung von öffentlich Bediensteten.
+
+Hinwirkung auf die einheitliche Gestaltung der Dienstverhältnisse der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
+
+Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
+
+- 9b. Finanzielle Angelegenheiten des Dienstverhältnisses von öffentlich Bediensteten.
 
 - 10. Angelegenheiten der öffentlichen Verwaltung und öffentlichen Aufsicht einschließlich der Verwertung unter öffentlicher Verwaltung oder öffentlicher Aufsicht stehender Vermögenschaften.
 

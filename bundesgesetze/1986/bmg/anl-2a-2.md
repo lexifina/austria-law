@@ -48,31 +48,21 @@ Allgemeine Angelegenheiten der Landesgesetzgebung.
 
 - 4. Personelle Angelegenheiten der obersten Organe der Vollziehung mit Ausnahme des Bundespräsidenten.
 
-- 5. Allgemeine Angelegenheiten der staatlichen Verwaltung.
+- 5. Allgemeine Angelegenheiten der staatlichen Verwaltung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Finanzen fallen.
 
 Dazu gehören insbesondere auch:
 
-Allgemeine Angelegenheiten der Rechtsordnung, der Legistik und der Gesetzessprache einschließlich der Wahrung der Einheitlichkeit der die Rechtsetzung des Bundes vorbereitenden Tätigkeit der Bundesministerien.
+Allgemeine Angelegenheiten der Rechtsordnung, der Legistik und der Gesetzessprache einschließlich der Wahrung der Einheitlichkeit der die Rechtsetzung des Bundes vorbereitenden Tätigkeit der Bundesministerien; Angelegenheiten der Rechtsbereinigung.
 
-Allgemeine Angelegenheiten der Organisation und des Verfahrens der Verwaltungsbehörden, Ämter und sonstigen Einrichtungen, die Aufgaben der staatlichen Verwaltung besorgen. Allgemeine Angelegenheiten der Sicherung einer bürgernahen, wirtschaftlichen, sparsamen und zweckmäßigen Verwaltungsorganisation.
+Allgemeine Angelegenheiten der Organisation und des Verfahrens der Verwaltungsbehörden, Ämter und sonstigen Einrichtungen, die Aufgaben der staatlichen Verwaltung besorgen. Allgemeine Angelegenheiten des Verwaltungsrechts einschließlich des Verwaltungsstrafrechts und des Verwaltungsvollstreckungsrechts.
 
-Allgemeine Angelegenheiten des Verwaltungsrechts einschließlich des Verwaltungsstrafrechts und des Verwaltungsvollstreckungsrechts.
+Allgemeine Angelegenheiten der automationsunterstützten Datenverarbeitung einschließlich der Koordination ihrer Planung und ihres Einsatzes sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit sowie der Verwaltungsreform und des Datenschutzes.
 
-Allgemeine Angelegenheiten der Verwaltungsreform. Allgemeine Angelegenheiten der Hilfsmittel der Verwaltung. Allgemeine Angelegenheiten des Formularwesens. Allgemeine Angelegenheiten der inneren Revision. Allgemeine Angelegenheiten der automationsunterstützten Datenverarbeitung einschließlich der Koordination ihrer Planung und ihres Einsatzes sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit sowie der Verwaltungsreform und des Datenschutzes. Angelegenheiten eines Ausweichrechenzentrums des Bundes. Allgemeine Angelegenheiten der Registraturen, der Behördenbibliotheken und der Statistik.
+Angelegenheiten eines Ausweichrechenzentrums des Bundes. Allgemeine Angelegenheiten der Registraturen, der Behördenbibliotheken und der Statistik.
 
 Zusammenfassende Behandlung und Koordination in Angelegenheiten, die den Wirkungsbereich zweier oder mehrerer Bundesministerien berühren.
 
-- 6. Allgemeine Personalangelegenheiten von öffentlich Bediensteten, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Finanzen fallen.
-
-Dazu gehören insbesondere auch:
-
-Dienst- und Besoldungsrecht, Pensionsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen, Stellenplan des Bundes. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
-
-Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der beruflichen Vertretung von öffentlich Bediensteten.
-
-Hinwirkung auf die einheitliche Gestaltung der Dienstverhältnisse der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
-
-Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
+- 6. Angelegenheiten der Verwaltungsakademie des Bundes, der Personalvertretungs-Aufsichtskommission sowie der Disziplinaroberkommission und der Berufungskommission.
 
 - 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für auswärtige Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 
@@ -82,7 +72,7 @@ Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
 
 Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delegation bei der OECD in Paris.
 
-- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
+- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Verkehr fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
 
 - 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes.
 
@@ -91,3 +81,45 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 - 13. Angelegenheiten des Sports.
 
 - 14. Angelegenheiten der Gleichbehandlungskommission.
+
+- 15. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
+
+Dazu gehören insbesondere auch:
+
+Beschwerden in Konsumentenangelegenheiten.
+
+Angelegenheiten des Konsumentenpolitischen Beirates. Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
+
+- 16. Angelegenheiten der Nahrungsmittelkontrolle.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+
+Nahrungsmittelhygiene.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen
+
+Nahrungsmittelkontrolle.
+
+- 17. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die vom Bundesamt für Agrarbiologie zu besorgen sind.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten des Verkehrs mit tierärztlichen Mitteln, Desinfektionsmitteln und Tierimpfstoffen; Preisregelungen auf diesem Gebiet.
+
+Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Tierkörperbeseitigung.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
+
+Angelegenheiten der Tierärzte und der sonstigen Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
+
+Aus-, Fort- und Weiterbildung der Tierärzte nach ihrer Graduierung und der sonstigen Veterinärpersonen.
+
+- 18. Angelegenheiten des Giftverkehrs.
+
+- 19. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
+
+- 20. Allgemeine Angelegenheiten der Gentechnologie.
+
+- 21. Angelegenheiten der Kunst; Bundestheater.

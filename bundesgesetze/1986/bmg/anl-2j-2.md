@@ -2,30 +2,62 @@ Anlage zu § 2
 
 -------------
 
-J. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
+J. BUNDESMINISTERIUM FÜR LAND- UND FORSTWIRTSCHAFT
 
-Militärische Angelegenheiten.
+- 1. Angelegenheiten der Agrarpolitik und des Landwirtschaftsrechts, Ernährungswesen.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Besorgung der verfassungsgesetzlich
+Landwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
 
-festgelegten Aufgaben des Bundesheeres.
+Mastkreditangelegenheiten.
 
-Angelegenheiten der operativen und taktischen Führung des Bundesheeres.
+- 2. Angelegenheiten der Forstpolitik und des Forstrechts.
 
-Angelegenheiten der Militärluftfahrt.
+Dazu gehören insbesondere auch:
 
-Angelegenheiten der Bewaffnung und Ausrüstung des Bundesheeres sowie der personellen und materiellen Ergänzung des Bundesheeres.
+Forstwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
 
-Angelegenheiten des militärischen Waffen-, Schieß- und Munitionswesens.
+Wildbach- und Lawinenverbauung.
 
-Angelegenheiten der Wehrtechnik einschließlich der militär-technischen Forschung und Erprobung.
+- 3. Ordnung des Binnenmarktes hinsichtlich land-, ernährungs- und forstwirtschaftlicher Erzeugnisse sowie Futter-, Dünge- und Pflanzenschutzmittel mit Ausnahme der Preisregelung, Preisüberwachung und der Angelegenheiten der Preistreiberei.
 
-Angelegenheiten der militärischen Sperrgebiete, soweit sie militärische Belange betreffen.
+Dazu gehören insbesondere auch:
 
-Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten des militärischen Bauwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen, insbesondere Verwaltung einschließlich der Errichtung und Instandhaltung militärischer Befestigungsanlagen insbesondere von Kampf- und Waffenständen, verbunkerten Führungs- und Fernmeldeeinrichtungen sowie Sperren, von militärischen Munitionslagern, von nicht ortsfest errichteten militärischen Anlagen für Zwecke der Luftraumüberwachung sowie von Schieß- und Übungsplätzen mit Ausnahme der dazugehörigen Hochbauten samt den damit zusammenhängenden Versorgungsanlagen.
+Qualitätsklassenregelungen, Pflanzenzucht- und Saatgutwesen. Importausgleich; Absatz- und Verwertungsmaßnahmen. Zollbestätigungsverkehr.
 
-Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
+Vorratshaltung.
 
-Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig.
+- 4. Regelung der Ein- und Ausfuhr.
+
+  - a) von Waren, die Gegenstand der Urproduktion der heimischen Landwirtschaft sind, sowie von Fleisch und Fleischwaren, Mehl und Grieß, Milchpulver, Butter, Käse und sonstigen Erzeugnissen der Milchwirtschaft, Weinen, Futtermittelzubereitungen sowie
+
+  - b) hinsichtlich phytosanitärer Belange.
+
+- 5. Weinrecht und Weinaufsicht.
+
+- 6. Angelegenheiten der Bodenreform und der Agrarbehörden; Verkehr mit land- und forstwirtschaftlichen Grundstücken; Entschuldung der Land- und Forstwirtschaft.
+
+- 7. Angelegenheiten des Wasserrechts und der Wasserwirtschaft mit Ausnahme der wasserbautechnischen Angelegenheiten der Wasserstraßen sowie der Wasserversorgung und Kanalisation.
+
+Dazu gehören insbesondere auch:
+
+Wasserwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
+
+Verwaltung des öffentlichen Wassergutes, soweit diese nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fällt.
+
+- 8. Angelegenheiten des Pflanzenschutzes.
+
+- 9. Angelegenheiten der Schulerhaltung der land- und forstwirtschaftlichen Bundesschulen sowie Dienstrechtsangelegenheiten der Lehrer an land- und forstwirtschaftlichen Schulen, soweit diese nicht dem Bundeskanzleramt obliegen.
+
+- 10. Land- und forstwirtschaftliches Börsewesen.
+
+- 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet der Land- und Forstwirtschaft selbständig Erwerbstätigen.
+
+- 12. Angelegenheiten der Bundesanstalt für Fortpflanzung und Besamung von Haustieren.
+
+- 13. Verwaltung der spezifisch land- und forstwirtschaftlich genutzten Liegenschaften des Bundes einschließlich der Angelegenheiten der Österreichischen Bundesforste, Bundesgärten, Spanischen Reitschule.
+
+- 14. Angelegenheiten der Jagd und der Fischerei.
+
+- 15. Wahrung der wasserrechtlichen und wasserwirtschaftlichen Belange bezüglich aller Grenzgewässer und der wasserbautechnischen Belange bezüglich der Grenzgewässer gegenüber dem Ausland, soweit es sich dabei nicht um die schiffbaren Flüsse Donau und March und die Thaya von der Staatsgrenze bei Bernhardsthal bis zur Mündung in die March handelt.

@@ -2,7 +2,7 @@
 
 ### C. BUNDESMINISTERIUM FÜR WIRTSCHAFTLICHE ANGELEGENHEITEN
 
-- 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft, Verkehr und Kunst und des Bundesministeriums für Arbeit und Soziales fallen.
+- 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft und Verkehr und des Bundesministeriums für Arbeit, Gesundheit und Soziales fallen.
 
 Dazu gehören insbesondere auch:
 
@@ -24,9 +24,13 @@ Angelegenheiten der betrieblichen Berufsausbildung und Berufsfortbildung.
 
 Dazu gehören insbesondere auch:
 
-Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle, Erdöl und Erdgas.
+Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle,
 
-Angelegenheiten des Arbeitnehmerschutzes für Arbeitnehmer im Bergbau.
+Erdöl und Erdgas.
+
+Angelegenheiten des Arbeitnehmerschutzes für
+
+Arbeitnehmer im Bergbau.
 
 - 3. Angelegenheiten der Wirtschafts- und Strukturpolitik auf Sachgebieten, die in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen.
 
@@ -90,7 +94,7 @@ Enteignung zum Zweck der Assanierung und andere Assanierungsmaßnahmen.
 
 Bautechnische Angelegenheiten des Zivilschutzes sowie der Raum- und Landesplanung.
 
-- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen.
+- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Verkehr fallen.
 
 Dazu gehören insbesondere auch:
 
@@ -110,7 +114,7 @@ Angelegenheiten aller anderen technischen Prüf- und Sicherheitszeichen mit Ausn
 
 - 27. Vermarkung und Vermessung der Staatsgrenzen.
 
-- 28. Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen.
+- 28. Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Verkehr fallen.
 
 - 29. Angelegenheiten des Ingenieur- und Ziviltechnikerwesens einschließlich der Angelegenheiten ihrer beruflichen Vertretungen.
 
