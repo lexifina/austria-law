@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *5) Lehrver-
 
 A. Pflichtgegenstände *3) Summe pflich-
 
@@ -76,9 +76,9 @@ in die letzte Klasse.
 
 ---------------------------------------------------------------------
 
-Wochenstunden Lehrver-
+Wochenstunden *5) Lehrver-
 
-B. Freigegenstände *1) pflich-
+B. Freigegenstände *3) pflich-
 
 Klasse tungs-
 
@@ -126,6 +126,8 @@ Mathematik ..................... *4) (I)
 
 *4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
+*5) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
+
 II. ALLGEMEINES BILDUNGSZIEL
 
 Siehe Anlage 1C.
@@ -152,7 +154,7 @@ Siehe Anlage 1C.
 
 3. ENGLISCH
 
-Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)“ in Anlage 1A, jedoch nur 1. und 2. Klasse.
+Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 1A, jedoch nur 1. und 2. Klasse.
 
 4. GESCHICHTE
 
@@ -160,11 +162,11 @@ Siehe Anlage 1C.
 
 5. GEOGRAPHIE
 
-Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde“ in Anlage 1C.
+Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde” in Anlage 1C.
 
 - 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1C.
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1C.
 
 7. BETRIEBSWIRTSCHAFT
 
@@ -290,9 +292,9 @@ Mechanische, elektrische, pneumatische und optische Meßgeräte.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe“ die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe” die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten.
 
-Der Unterricht baut auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik“ auf. Der Praxisbezug wird durch Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Atelier und Werkstätte“ erhöht.
+Der Unterricht baut auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik” auf. Der Praxisbezug wird durch Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Atelier und Werkstätte” erhöht.
 
 13. WAFFENTECHNIK
 
@@ -360,7 +362,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis, weshalb besonders auf den Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
 
-Vorkenntnisse aus den Pflichtgegenständen „Technologie“ und „Mechanik“ werden zur Sicherung des Verständnisses zweckmäßigerweise ständig verwendet und zu den neuen Lehrinhalten in Beziehung gesetzt. Wandtafeln, praxisübliche Unterlagen und Betriebsbesichtigungen erhöhen die Anschaulichkeit und den Praxisbezug des Unterrichtes.
+Vorkenntnisse aus den Pflichtgegenständen „Technologie” und „Mechanik” werden zur Sicherung des Verständnisses zweckmäßigerweise ständig verwendet und zu den neuen Lehrinhalten in Beziehung gesetzt. Wandtafeln, praxisübliche Unterlagen und Betriebsbesichtigungen erhöhen die Anschaulichkeit und den Praxisbezug des Unterrichtes.
 
 - 14. FACHZEICHNEN UND ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
 
@@ -456,7 +458,7 @@ Wiederladen von Patronen; innenballistische Messung, außenballistische Messung,
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Atelier und Werkstätte“ erworbenen Kenntnissen und Fertigkeiten auf. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
+Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Atelier und Werkstätte” erworbenen Kenntnissen und Fertigkeiten auf. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
 
 Den Anforderungen der Praxis entsprechend wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
 

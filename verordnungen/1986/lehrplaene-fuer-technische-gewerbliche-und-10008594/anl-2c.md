@@ -12,7 +12,7 @@ Unterrichtsgegenstände)
 
 __________________________________________________________________
 
-Wochenstunden Lehrver-
+Wochenstunden *3) Lehrver-
 
 Pflichtgegenstände *2) Semester Summe pflich-
 
@@ -78,6 +78,8 @@ höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unter
 
 *2) Siehe Anlage 1C, Abschnitt Ia.
 
+*3) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
+
 II. ALLGEMEINES BILDUNGSZIEL
 
 Der Vorbereitungslehrgang hat im Sinne des § 59 Abs. 1 Z 2 lit. a und b unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes in einem ein Semester umfassenden Bildungsgang der Vorbereitung zum Eintritt ohne Aufnahmsprüfung in berufsbildende höhere Schulen entsprechender Fachrichtung zu dienen.
@@ -92,7 +94,7 @@ Damit die Motivation der Schüler, Problemlösungen anzustreben, erhöht wird, i
 
 Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
 
-Die vom allgemeinen Bildungsziel der berufsbildenden höheren Schulen geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff“ kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
+Die vom allgemeinen Bildungsziel der berufsbildenden höheren Schulen geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
 
 Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände und die Erstellung von Stoffverteilungsplänen zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten. Hiebei ist zu beachten, daß bedingt durch den bisherigen Bildungsweg nicht alle Schüler das gesamte Angebot an Pflichtgegenständen besuchen müssen.
 
@@ -154,7 +156,7 @@ Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
 
 - - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
 
-- - „Übersetzungsübungen“ aus anderen Sprachebenen in die Verkehrssprache.
+- - „Übersetzungsübungen” aus anderen Sprachebenen in die Verkehrssprache.
 
 Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
 
@@ -264,7 +266,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst und Kunstgewerbe im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
 
-Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte“ sowie der angewandten künstlerischen Unterrichtsgegenstände.
+Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte” sowie der angewandten künstlerischen Unterrichtsgegenstände.
 
 Die Bildungs- und Lehraufgabe erfordert die Ausgewogenheit zwischen allgemein-kulturellen Tendenzen und fachspezifischen Ausprägungen.
 
@@ -298,7 +300,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung für die Bearbeitungsverfahren im Fachgebiet. Wirtschaftlichkeitsvergleiche sind für Auswahlverfahren von besonderer Bedeutung. Hinweise auf die Schädlichkeit der Rohstoffe, auf Gefahren bei der Verarbeitung und auf einschlägige Sicherheitsvorschriften werden zweckmäßigerweise in alle Themenbereiche eingebracht.
 
-Für den Technologieunterricht sind Rückgriffe auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik“ sowie auf gewonnene praktische Erfahrungen erforderlich. Die Abstimmung zwischen den Lehrern des genannten Pflichtgegenstandes ist daher von größter Bedeutung.
+Für den Technologieunterricht sind Rückgriffe auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik” sowie auf gewonnene praktische Erfahrungen erforderlich. Die Abstimmung zwischen den Lehrern des genannten Pflichtgegenstandes ist daher von größter Bedeutung.
 
 - 8. TECHNISCHES ZEICHNEN UND DARSTELLENDE GEOMETRIE
 
@@ -332,11 +334,11 @@ Zentralprojektion.
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum konstruktiven Denken bei der Lösung von Aufgaben des Fachgebietes unter Berücksichtigung von Funktion, Wirtschaftlichkeit, Fertigungstechnik und Normen. Dieser Beitrag erscheint umso stärker gewährleistet, je enger die Zusammenarbeit mit dem Pflichtgegenstand „Design“ ist und je mehr die Theorie mit Anwendungsbeispielen aus dem Fachgebiet erläutert wird.
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum konstruktiven Denken bei der Lösung von Aufgaben des Fachgebietes unter Berücksichtigung von Funktion, Wirtschaftlichkeit, Fertigungstechnik und Normen. Dieser Beitrag erscheint umso stärker gewährleistet, je enger die Zusammenarbeit mit dem Pflichtgegenstand „Design” ist und je mehr die Theorie mit Anwendungsbeispielen aus dem Fachgebiet erläutert wird.
 
 Die in der Bildungs- und Lehraufgabe geforderten Zeichenfertigkeiten erfordern zur Einübung auch häusliche Arbeit. Zur Absicherung einwandfreier Lösungen erscheint es besonders wichtig, die Schüler mit geeigneten Methoden der Selbstkontrolle vertraut zu machen.
 
-Normblätter sind wichtige Unterrichtsmittel. Im Themenbereich „Technische Anwendungen“ kommen dazu Modelle, Bildtafeln, Skizzenblätter und Handbücher.
+Normblätter sind wichtige Unterrichtsmittel. Im Themenbereich „Technische Anwendungen” kommen dazu Modelle, Bildtafeln, Skizzenblätter und Handbücher.
 
 9. DESIGN
 
@@ -390,7 +392,7 @@ Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf praktische A
 
 Für das Entwickeln und Ausformen von Schriften ist die Erziehung zum rhythmischen Gefühl besonders wichtig; sie wird durch Schreibübungen, die von Schriftelementen ausgehen, begünstigt.
 
-Zur Unterstützung der zeichnerischen Übungen, die auch im Freien stattfinden können, dienen Anschauungsmaterial sowie der Besuch von Ausstellungen. 1m Themenbereich „Raum und Form“ stellt die Rechnerunterstützung eine wichtige praxisnahe Arbeitsform dar.
+Zur Unterstützung der zeichnerischen Übungen, die auch im Freien stattfinden können, dienen Anschauungsmaterial sowie der Besuch von Ausstellungen. 1m Themenbereich „Raum und Form” stellt die Rechnerunterstützung eine wichtige praxisnahe Arbeitsform dar.
 
 FÖRDERUNTERRICHT
 
