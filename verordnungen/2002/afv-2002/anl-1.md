@@ -28,7 +28,7 @@ Zutreffendes ist im vorgesehenen Kästchen anzukreuzen! Die im Folgenden angegeb
 
 (09) Eine Ortsangabe zur Zuständigkeit ist nur dann einzutragen, wenn eine vom allgemeinen Gerichtsstand der beklagten Partei (d.h. vor ihrem Wohnsitz oder gewöhnlichen Aufenthalt) abweichende besondere Zuständigkeit geltend gemacht wird, etwa die nach dem Ort der Schadenszufügung. Beruht eine Zuständigkeit auf anderen als in diesem Feld vorgesehenen Umständen, so sind die entsprechenden Angaben im Feld "15" einzutragen.
 
-(10) Hier können verschiedene Ansprüche nebeneinander geltend gemacht werden, die jeweils mit dem auf sie zutreffenden Code zu kennzeichnen sind. Lässt sich kein passender Code finden, ist auf den Code "Sonstige Umschreibung des Anspruchs" (Code "12") auszuweichen. Die Summe der in der letzten Spalte eingetragenen Forderungen muss die Kapitalforderung in dem Feld "06" ergeben. Das Feld "Ergänzende Anspruchsbeschreibung" steht für ausführlicheres Vorbringen zur Verfügung.
+(10) Hier können verschiedene Ansprüche nebeneinander geltend gemacht werden, die jeweils mit dem auf sie zutreffenden Code zu kennzeichnen sind. Bitte beachten Sie bei den Codes 41 und 45 die Zuständigkeit des Landesgerichts und verwenden Sie den Code 70 nicht für das Wechselmandatsverfahren. Lässt sich kein passender Code finden, ist auf den Code "Sonstige Umschreibung des Anspruchs" (Code "12") auszuweichen. Die Summe der in der letzten Spalte eingetragenen Forderungen muss die Kapitalforderung in dem Feld "06" ergeben. Das Feld "Ergänzende Anspruchsbeschreibung" steht für ausführlicheres Vorbringen zur Verfügung.
 
 (11) Ein besonderer Haftungsgrund ist nur dann für eine beklagte Partei einzutragen, wenn sie nicht ohnehin aus dem zugrundeliegenden Rechtsverhältnis (z.B. Schadenszufügung oder Vertrag) haftet.
 
@@ -107,3 +107,9 @@ Im Falle der Einspruchserhebung wird das ordentliche Verfahren über die Klage s
 ..............gericht ................
 
 Abt. , am
+
+Formulare und Stampiglie nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. bzw. auf das PDF-Format im RIS verwiesen:
+
+Bundesgesetzblatt II Nr. 510/2002
+
+Bundesgesetzblatt II Nr. 506/2003
