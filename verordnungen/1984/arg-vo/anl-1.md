@@ -636,6 +636,10 @@ Bedienung der Stoffaufbereitungsanlagen, der Bandtabakformer und der Trocknungs-
 
 Die im Zusammenhang mit der Produktion stehenden Überwachungs-, Kontroll- und Einstellarbeiten, ausgenommen die Rohstoffeinlagerung und die Produktverladung.
 
+- 30. Vollkontinuierliche industrielle Herstellung von Flach- und Rollwaffeln
+
+Entnahme der Rohstoffe aus den Lagern, Zubereitung der Teig-, Creme- und Schokolademassen, Bedienung und Überwachung des Back- und Verarbeitungsprozesses, Kontrolle, Verpackung und Lagerung der anfallenden Erzeugnisse.
+
 IX. Chemie
 
 - 1. Schwefelsäure, schwefelige Säure, deren Anhydride und Salze
