@@ -1,265 +1,207 @@
-Anlage II
+| Anlage II |
 
-BGBl. Nr. 334/1967 Verordnung des Bundesministers für soziale
+| Erhebung/Statistik | Periodizität |
 
-Verwaltung, des Bundesministers für Handel,
+| Agrarstrukturerhebung (Stichprobe) | 2-Jahres-Zyklus |
 
-Gewerbe und Industrie, des Bundesministers
+| Agrarstrukturerhebung (Vollerhebung) | 10-Jahres-Zyklus |
 
-für Land- und Forstwirtschaft und des
+| Allgemeine Viehzählung (Stichprobe) | jährlich |
 
-Bundesministers für Bauten und Technik vom
+| Allgemeine Viehzählung (Vollerhebung) | 10-Jahres-Zyklus |
 
-21. Juli 1967, mit der Stichprobenerhebungen
+| Anbau auf dem Ackerland | jährlich |
 
-über Arbeitskräfte, Wohnungen sowie sonstige
+| Aquakulturen | jährlich |
 
-Räumlichkeiten und deren Bewohner
+| Außenhandelsstatistik EXTRASTAT | monatlich |
 
-(Mikrozensus) angeordnet werden.
+| Außenhandelsstatistik INTRASTAT | monatlich |
 
-BGBl. II Nr. 251/1998 Verordnung des Bundesministers für Land- und
+| Baukostenindex für Wohnhaus- und Siedlungsbau | monatlich |
 
-Forstwirtschaft über eine
+| Baupreisindex für Hoch- und Tiefbau | vierteljährlich |
 
-Agrarstrukturerhebung 1999.
+| Begutachtung §57a Kraftfahrgesetz | jährlich |
 
-BGBl. Nr. 101/1994 Verordnung des Bundesministers für Land- und
+| Bestand und Zulassung von Kraftfahrzeugen | monatlich |
 
-Forstwirtschaft über Erhebungen des Anbaues
+| Bevölkerungsstände und Bevölkerungsprognosen | jährlich |
 
-auf dem Ackerland (Anbaustichprobe).
+| Bildungswesen-Statistik | jährlich |
 
-BGBl. II Nr. 294/1997 Verordnung des Bundesministers für Land- und
+| Studienanfänger- und Absolventenbefragung (Universitäten, Hochschulen) | laufend |
 
-Forstwirtschaft und des Bundesministers für
+| Binnenschifffahrtsstatistik | monatlich |
 
-wirtschaftliche Angelegenheiten betreffend
+| Demographische Synthesen | jährlich |
 
-die Erhebung der Gartenbaubetriebe.
+| Demographische Tafeln | jährlich |
 
-BGBl. II Nr. 293/1997 Verordnung des Bundesministers für Land- und
+| Energiestatistik: | Energiebilanzen | jährlich |
 
-Forstwirtschaft betreffend die Erhebung des
+| Erhebung der Energie produzierender Bereich | 2-Jahres-Zyklus |
 
-Feldgemüseanbaues.
+| Mikrozensus Sonderprogramm Energieeinsatz der Haushalte | 2-Jahres-Zyklus |
 
-BGBl. Nr. 699/1996 Verordnung des Bundesministers für Land- und
+| Erhebung von Obstanlagen | 5-Jahres-Zyklus |
 
-Forstwirtschaft betreffend die Erhebung von
+| Ernteerhebung (Ernteberichterstattung) | monatlich |
 
-Obstanlagen.
+| Erwerbsstatistik: | Erwerbstätigkeit, Arbeitsmarkt, | monatlich |
 
-BGBl. Nr. 853/1994 Verordnung des Bundesministers für Land- und
+| Sozialversicherung |
 
-Forstwirtschaft und des Bundesministers für
+| Abgestimmte Erwerbsstatistik | jährlich |
 
-wirtschaftliche Angelegenheiten über die
+| Erzeugerpreisindex für Sachgüter | monatlich |
 
-Erhebung der Weinernte, des Weinbestandes
+| Europäische Arbeitskostenerhebung | 4-Jahres-Zyklus |
 
-und der Weinlagerkapazität.
+| Europäische Verdienststrukturerhebung | 4-Jahres-Zyklus |
 
-BGBl. II Nr. 451/1998 Verordnung des Bundesministers für Land- und
+| Europäischer Arbeitskostenindex (LCI) | vierteljährlich |
 
-Forstwirtschaft über Viehzwischenzählungen
+| Forschung- und Entwicklungsstatistik (FE) | im Unternehmenssektor |
 
-in den Jahren 1999 und 2000.
+| (Firmeneigener Bereich) | 2-Jahres-Zyklus |
 
-BGBl. Nr. 43/1989 Verordnung des Bundesministers für Land- und
+| Forschung- und- Entwicklungsstatistik (FE) | - in allen volkswirtschaftlichen Sektoren (mit Ausnahme des Unternehmenssektors, firmeneigener Bereich) | 2-Jahres-Zyklus |
 
-Forstwirtschaft und des Bundesministers für
+| Forschung- und Entwicklungsstatistik (FE) | -Jahresauswertungen | jährlich |
 
-wirtschaftliche Angelegenheiten vom
+| Futtermittelbilanzen | jährlich |
 
-3. Jänner 1989 mit der Erhebungen in
+| Gebarungsstatistik - öffentlichen Sektor | jährlich |
 
-Geflügelbrütereien und -schlächtereien
+| Gebäude- und Wohnbaustatistik | vierteljährlich |
 
-angeordnet werden.
+| Geflügelproduktion | monatlich |
 
-BGBl. Nr. 601/1992 Verordnung des Bundesministers für Land- und
+| Gerichtliche Kriminalstatistik | jährlich |
 
-Forstwirtschaft und des Bundesministers für
+| Großhandelspreisindex | monatlich |
 
-wirtschaftliche Angelegenheiten über die
+| Gütereinsatz im Produzierenden Bereich | jährlich |
 
-Erhebung der Weingartenflächen, der
+| HarmonisierterVerbraucherpreisindex: | laufend | monatlich |
 
-Weinernte, des Weinbestandes und der
+| Revision | 5-Jahres-Zyklus |
 
-Weinlagerkapazität.
+| Investitionsgüterpreisindex | laufend |
 
-BGBl. II Nr. 4/1997 Verordnung des Bundesministers für Land- und
+| Jagdstatistik | jährlich |
 
-Forstwirtschaft über Erhebungen der
+| Konjunkturerhebung im Produzierenden Bereich | monatlich |
 
-Aquakulturproduktion.
+| Konjunkturerhebung im Dienstleistungsbereich: | Groß- und Einzelhandel | monatlich |
 
-BGBl. Nr. 826/1995 Verordnung des Bundesministers für
+| Sonstige Dienstleistungen | vierteljährlich |
 
-wirtschaftliche Angelegenheiten und des
+| Konsumerhebung | 5-Jahres-Zyklus |
 
-Bundesministers für Land- und
+| Krankenbewegung (Spitalsentlassungsstatistik) | jährlich |
 
-Forstwirtschaft, mit der statistische
+| Krebsstatistik (-register) | jährlich |
 
-Erhebungen über die konjunkturelle
+| Land- und forstwirtschaftliche Erzeugerpreise | monatlich |
 
-Entwicklung des Bergbaus, der Gewinnung von
+| Land- und forstwirtschaftliche Gesamtrechnung | jährlich |
 
-Steinen und Erden, der Sachgütererzeugung,
+| Laufende Einkommensstatistiken | jährlich |
 
-der Energie- und Wasserversorgung sowie des
+| Leistungs- und Strukturerhebung | jährlich |
 
-Bauwesens angeordnet werden.
+| Lenkerberechtigungen | jährlich |
 
-BGBl. II Nr. 445/1998 Verordnung des Bundesministers für
+| LFBIS (= Land- und forstwirtschaftliches Betriebs-Informations-System) | laufend |
 
-wirtschaftliche Angelegenheiten, der
+| Luftverkehrsstatistik | monatlich |
 
-Bundesministerin für Arbeit, Gesundheit und
+| Milcherzeugung und -verwendung | monatlich |
 
-Soziales, des Bundesministers für Justiz,
+| Mikrozensus: | Grundprogramm | vierteljährlich |
 
-des Bundesministers für Land- und
+| Sonderprogramm Arbeitskräfteerhebung | jährlich |
 
-Forstwirtschaft, der Bundesministerin für
+| Arbeitskräfteerhebung-ad-hoc-Modul | jährlich |
 
-Unterricht und kulturelle Angelegenheiten,
+| Natürliche Bevölkerungsbewegung einschließlich Todesursachen | monatlich |
 
-des Bundesministers für Wissenschaft und
+| Ökopunktestatistik | vierteljährlich |
 
-Verkehr und des Bundesministers für
+| Produktionsindizes | monatlich |
 
-Finanzen, mit der statistische Erhebungen
+| Produktivitätsindizes | monatlich |
 
-über die Leistung und Struktur der
+| Räumliche Gliederungen für statistische Auswertungen | laufend |
 
-Produktion- und Dienstleistungsbereiche
+| Register: |
 
-angeordnet werden (Leistungs- und
+| Unternehmensregister | laufend |
 
-Strukturerhebungs-Verordnung).
+| INTRASTAT Unternehmensregister | laufend |
 
-BGBl. Nr. 825/1995 Verordnung des Bundesministers für
+| Gebäuderegister | laufend |
 
-wirtschaftliche Angelegenheiten und des
+| Land- und forstwirtschaftliches Register | laufend |
 
-Bundesministers für Gesundheit und
+| Bildungsstandregister | laufend |
 
-Konsumentenschutz, mit der statistische
+| Registerzählung - Großzählung 2011 (Vorbereitung und Probezählung) | laufend |
 
-Erhebungen über die konjunkturelle
+| Rinderzählung (Stichprobe) | halbjährlich |
 
-Entwicklung des Handels angeordnet werden.
+| Schienengüterverkehrsstatistik | monatlich |
 
-BGBl. II Nr. 443/1998 Verordnung des Bundesministers für
+| Schlachtungsstatistik (Schlachtgewichte, Fleischanfall, Schlachtungen) | monatlich |
 
-wirtschaftliche Angelegenheiten und des
+| Schweinezählung (Stichprobe) | halbjährlich |
 
-Bundesministers für Land- und
+| Statistik der Aktiengesellschaften | jährlich |
 
-Forstwirtschaft, mit der statistische
+| Statistische Klassifikationen | laufend |
 
-Erhebungen über den Gütereinsatz im
+| Steuerstatistik | jährlich |
 
-produzierenden Bereich angeordnet werden.
+| Straßengüterverkehrsstatistik | vierteljährlich |
 
-BGBl. Nr. 402/1971 Verordnung des Bundesministers für Verkehr
+| Tariflohnindex: | laufend | monatlich |
 
-vom 28. September 1971, mit der statistische
+| Revision | 10-Jahres-Zyklus |
 
-Erhebungen über die Binnenschiffahrt
+| Tourismusstatistik: | Kapazität der Beherbergungsbetriebe | jährlich |
 
-angeordnet werden.
+| Ankünfte und Übernachtungen | monatlich |
 
-BGBl. Nr. 284/1986 Verordnung des Bundesministers für Handel,
+| Mikrozensus-Sonderprogramm Urlaubsreisen der Österreicher | jährlich |
 
-Gewerbe und Industrie vom 23. Mai 1986 über
+| Urlaubs- und Geschäftsreisen der Österreicher | vierteljährlich |
 
-statistische Erhebungen auf dem Gebiet des
+| Volkswirtschaftliche Gesamtrechnungen: |
 
-Fremdenverkehrs
+| VGR-Jahresrechnung | jährlich |
 
-(Fremdenverkehrsstatistik-Verordnung 1986).
+| VGR-Quartalsrechnung | vierteljährlich |
 
-BGBl. II Nr. 50/1998 Verordnung des Bundesministers für
+| Input-Output-Statistik | jährlich |
 
-wirtschaftliche Angelegenheiten, mit der
+| EU-Eigenmittelberechnungsgrundlagen | jährlich |
 
-statistische Erhebungen bei privaten
+| Regionale Konten und Indikatoren | jährlich/ad hoc |
 
-Haushalten im Bereich des Tourismus
+| Volkswirtschaftliche Sektorkonten und Staat: | vierteljährlich/halb-jährlich/jährlich |
 
-angeordnet werden
+| Sektorkonten Staat-Quartalsrechnung | vierteljährlich |
 
-(Tourismus-Nachfragestatistikverordnung).
+| Maastricht-Indikatoren | halbjährlich |
 
-BGBl. Nr. 19/1991 Verordnung des Bundesministers für
+| Wanderungsstatistik aus dem ZMR | jährlich |
 
-wirtschaftliche Angelegenheiten über
+| Weinernte, Weinvorräte | monatlich |
 
-statistische Erhebungen betreffend
+| Weingartengrunderhebung | 10-Jahres-Zyklus |
 
-bestehende Häuser und die darin befindlichen
+| Weingartenzwischenerhebung | jährlich |
 
-Wohnungen und sonstigen Räumlichkeiten
-
-(Häuser- und Wohnungszählung 1991).
-
-BGBl. Nr. 342/1979 Verordnung des Bundesministers für Bauten
-
-und Technik vom 12. Juli 1979 über
-
-wohnbaustatistische Erhebungen
-
-(Wohnbaustatistikverordnung 1980).
-
-BGBl. II Nr. 385/1997 Verordnung der Bundesministerin für Arbeit,
-
-Gesundheit und Soziales über die
-
-Durchführung der statistischen Erhebung über
-
-Struktur und Verteilung der Verdienste.
-
-BGBl. Nr. 383/1967 Verordnung des Bundesministeriums für
-
-Handel, Gewerbe und Industrie vom
-
-28. November 1967 betreffend statistische
-
-Erhebungen über Brennstoffe.
-
-BGBl. Nr. 362/1975 Verordnung des Bundesministers für Handel,
-
-Gewerbe und Industrie vom 23. Juni 1975
-
-betreffend die Durchführung statistischer
-
-Erhebungen über die Elektrizitätswirtschaft.
-
-BGBl. Nr. 230/1995 Verordnung des Bundesministers für
-
-wirtschaftliche Angelegenheiten betreffend
-
-statistische Erhebungen über die Lagerung
-
-und den Vertrieb von Erdöl und
-
-Erdölerzeugnissen
-
-(Erdölstatistik-Verordnung 1995).
-
-BGBl. Nr. 5/1966 Verordnung des Bundesministers für Handel
-
-und Wiederaufbau vom 10. Jänner 1966 über
-
-die statistische Erfassung von
-
-Personenunfällen durch elektrischen Strom
-
-sowie durch Blitzschlag.
-
-(Anm.: bereits aufgehoben durch BGBl. Nr. 103/1993 mit 31. März 1993)
+| Wohnbaukosten, Wohnbaufinanzierung | jährlich |
