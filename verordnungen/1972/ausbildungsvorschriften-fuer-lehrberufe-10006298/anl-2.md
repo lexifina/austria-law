@@ -8,223 +8,405 @@ für den Lehrberuf Elektromechaniker für Schwachstrom
 
 Berufsbild
 
---------------------------------------------------------------------
+=====================================================================
 
-1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr ! 4. Lehrjahr
+1. Lehrjahr I 2. Lehrjahr I 3. Lehrjahr I 4. Lehrjahr
 
---------------------------------------------------------------------
+=====================================================================
 
 Handhaben und Instandhalten der zu verwendenden Einrichtungen,
 
 Werkzeuge, Maschinen und Arbeitsbehelfe
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
-Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Ver-
+Kenntnis der Werk- und Hilfsstoffe, ihrer Eigenschaften, Verwendungs-
 
-wendungs- und Bearbeitungsmöglichkeiten
+und Bearbeitungsmöglichkeiten
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
-Messen ! Messen ! - ! -
+Messen I - I - I -
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Anreißen ! Anreißen ! - ! -
+Anreißen I - I - I -
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Feilen ! Feilen ! - ! -
+Feilen I - I - I -
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Scharfschleifen ! - ! - ! -
+Scharfschleifen I - I - I -
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Sägen ! Sägen ! - ! -
+Sägen I - I - I -
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Bohren ! Bohren ! Bohren ! -
+Bohren I Bohren mit I - I -
 
-----------------!----------------!-----------------!----------------
+I Montagegeräten I I
 
-Senken ! - ! - ! -
+I sowie mit I I
 
-----------------!----------------!-----------------!----------------
+I Lehren und I I
 
-Reiben ! Reiben ! - ! -
+I Vorrichtungen I I
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Nieten ! - ! - ! -
+Reiben I - I - I -
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Gewindeschneiden! Gewinde- ! - ! -
+Nieten I - I - I -
 
-von Hand ! schneiden von ! !
+---------------------------------------------------------------------
 
-! Hand und mit ! !
+GewindeschneidenI GewindeschneidenI - I -
 
-! Maschine ! !
+von Hand I I I
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Richten und ! Richten und ! - ! -
+Richten und I - I - I -
 
-Biegen ! Biegen ! !
+Biegen I I I
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Stempeln ! - ! - ! -
+Kleben I Kleben I - I -
 
-----------------!----------------!-----------------!----------------
+---------------------------------------------------------------------
 
-Kleben ! Kleben ! Kleben ! Kleben
+Schrauben und I - I - I -
 
-----------------!----------------!-----------------!----------------
+Schrauben- I I I
 
-Schrauben und ! Schrauben und ! - ! -
+sicherung I I I
 
-Klemmen ! Klemmen ! !
+---------------------------------------------------------------------
 
-----------------!----------------!-----------------!----------------
+Weichlöten I Hartlöten I - I -
 
-Weichlöten ! Weichlöten ! Weichlöten ! Weichlöten
+---------------------------------------------------------------------
 
-----------------!----------------!-----------------!----------------
+Einfaches I - I - I -
 
-- ! - ! Hartlöten ! Hartlöten
+Warmbehandeln I I I
 
-----------------!----------------!-----------------!----------------
+und Härten I I I
 
-Einfaches Warm- ! Härten ! - ! -
+---------------------------------------------------------------------
 
-behandeln ! ! !
+- I Einfaches I - I -
 
-----------------!----------------!-----------------!----------------
+I ElektroschweißenI I
 
-- ! Einfaches ! Drehen ! -
+---------------------------------------------------------------------
 
-! Längs- und ! !
+Einfaches I - I - I -
 
-! Plandrehen ! !
+Längs- I I I
 
-----------------!----------------!-----------------!----------------
+und Plandrehen I I I
 
-- ! Einfaches ! Fräsen ! -
+---------------------------------------------------------------------
 
-! Fräsen ! !
+Einfaches I - I - I -
 
-----------------!----------------!----------------------------------
+Fräsen I I I
 
-- ! Anfertigen ! Anfertigen von Vorrichtungen
+---------------------------------------------------------------------
 
-! einfacher !
+- I Anfertigen von I - I -
 
-! Vorrichtungen !
+I einfachen I I
 
-----------------!----------------!----------------------------------
+I Vorrichtungen I I
 
-- ! Anfertigen ! Anfertigen von Baugruppen und
+---------------------------------------------------------------------
 
-! einfacher ! Zusammenbauen zu Geräten
+Lesen von Werk- I Lesen und Anfertigen von Fertigungs-, Montage-,
 
-! Baugruppen !
+zeichnungen und I Stromlauf-, Schalt- und Anschlußplänen sowie
 
----------------------------------!----------------------------------
+einfachen elek- I Erstellen von Schaltzeitdiagrammen
 
-Zurichten von blanken und ! - ! -
+trotechnischen I
 
-isolierten Leitungen ! !
+Schaltplänen, I
 
---------------------------------------------------------------------
+Anfertigen von I
 
-- ! Verlegen von blanken und isolierten Leitungen
+Skizzen I
 
-----------------!---------------------------------------------------
+---------------------------------------------------------------------
 
-- ! Anfertigen von Draht- und Kabelformen
+Zurichten von I - I - I -
 
-----------------!---------------------------------------------------
+blanken und I I I
 
-- ! Herstellen elektrischer Verbindungen der Bau-
+isolierten I I I
 
-! elemente und Baugruppen nach Montage- und Strom-
+Leitungen, I I I
 
-! laufplänen und Stücklisten
+Herstellen von I I I
 
-----------------!---------------------------------------------------
+Klemm-, Löt-, I I I
 
-- ! Messen und Prüfen elektrischer Größen
+Steck- und an- I I I
 
-----------------!---------------------------------------------------
+deren leitenden I I I
 
-- ! Wickeln und Zusammenbauen von Spulen
+Schaltver- I I I
 
-----------------!---------------------------------------------------
+bindungen I I I
 
-- ! Justieren elektromechanischer Bauelemente
+---------------------------------------------------------------------
 
-----------------!---------------------------------------------------
+Grundkenntnisse I Kenntnis der I - I -
 
-- ! - ! Instandsetzen und Warten elektro-
+der I Elektrotechnik I I
 
-! ! mechanischer und elektronischer
+Elektrotechnik I und Elektronik I I
 
-! ! Geräte
+und Elektronik I I I
 
-----------------!---------------------------------------------------
+---------------------------------------------------------------------
 
-Lesen von Werk- ! Lesen von Werkzeichnungen, Montageplänen,
+Kenntnis der Bauelemente und I - I -
 
-zeichnungen ! Stromlaufplänen und Stücklisten
+Grundschaltungen der Elektronik I I
 
-----------------!---------------------------------------------------
+---------------------------------------------------------------------
 
-Anfertigen ein- ! Anfertigen ein-! Anfertigen von einfachen Schalt-
+- I Kenntnis der I - I -
 
-facher Skizzen ! facher Montage-! diagrammen, Montage- und Strom-
+I Bauelemente und I I
 
-mechanischer ! und Stromlauf- ! laufplänen
+I GrundschaltungenI I
 
-Teile ! pläne !
+I der Halbleiter- I I
 
-----------------!----------------!----------------------------------
+I und Digital- I I
 
-- ! - ! Kenntnis der Herstellung von
+I elektronik I I
 
-! ! Leiterplatten
+---------------------------------------------------------------------
 
-----------------!----------------!----------------------------------
+- I Zusammenbauen I - I -
 
-- ! - ! Prüfen, Einstellen und Abgleichen
+I und Justieren I I
 
-! ! von Baugruppen
+I elektro- I I
 
-----------------!----------------!----------------------------------
+I mechanischer I I
 
-- ! - ! Kenntnis der Bauelemente und
+I Bauelemente I I
 
-! ! Grundschaltungen der Elektronik
+---------------------------------------------------------------------
 
-----------------!----------------!----------------------------------
+Anfertigen I Herstellen I - I -
 
-- ! - ! Herstellen einfacher
+einfacher I einfacher I I
 
-! ! elektronischer Schaltungen mit
+Baugruppen I elektronischer I I
 
-! ! Halbleiterbauelementen
+I Schaltungen I I
 
---------------------------------------------------------------------
+I mit Halbleiter- I I
 
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Ver-
+I bauelementen I I
 
-pflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+---------------------------------------------------------------------
 
---------------------------------------------------------------------
+- I Kenntnis der Digitaltechnik I -
+
+---------------------------------------------------------------------
+
+- I Prüfen, Einstellen und Abgleichen von Bauelementen
+
+I und Baugruppen
+
+---------------------------------------------------------------------
+
+- I Zusammenbauen, Montieren, Einstellen, Abgleichen,
+
+I Prüfen, Inbetriebsetzen, Warten, Fehlersuchen und
+
+I Reparieren von elektrischen und elektronischen
+
+I Betriebsmitteln, Geräten und Anlagen
+
+---------------------------------------------------------------------
+
+- I Anfertigen von I - I -
+
+I Draht- und I I
+
+I Kabelformen I I
+
+---------------------------------------------------------------------
+
+Handhaben I Handhaben und Einsetzen analoger I -
+
+analoger und I und digitaler Meß- und I
+
+digitaler I Prüfgeräte I
+
+Meßgeräte I I
+
+---------------------------------------------------------------------
+
+- I Kenntnis und Anwendung von elektrischen und
+
+I elektronischen Steuerungen
+
+---------------------------------------------------------------------
+
+- I Errichten, Inbetriebnehmen, Warten und Entstören
+
+I von elektrischen und elektronischen Steuerungen
+
+---------------------------------------------------------------------
+
+- I Grundkenntnisse I Prüfen und Reparieren von
+
+I der Herstellung I Leiterplatten
+
+I von I
+
+I Leiterplatten I
+
+---------------------------------------------------------------------
+
+- I Schalten nach Stromlauf- und I -
+
+I Schaltplänen I
+
+---------------------------------------------------------------------
+
+- I Entwickeln und Herstellen von Schaltungen mit
+
+I elektromechanischen und elektronischen
+
+I Bauelementen
+
+---------------------------------------------------------------------
+
+- I - I Grundkenntnisse I Kenntnis und
+
+I I der pneumati- I Anwendung der
+
+I I schen und I pneumatischen
+
+I I elektropneumati-I und elektro-
+
+I I schen Steuer- I pneumatischen
+
+I I ungstechnik I Steuerungs-
+
+I I I technik
+
+---------------------------------------------------------------------
+
+- I Grundkenntnisse I Kenntnis und I Grundkenntnisse
+
+I der I Anwendung der I der freipro-
+
+I elektronischen I elektronischen I grammierbaren
+
+I Steuer- und I Steuer- und I Steuer- und
+
+I Regeltechnik I Regeltechnik I Regeltechnik
+
+---------------------------------------------------------------------
+
+- I Anfertigen einfacher Steuer- und I -
+
+I Regelkreise I
+
+---------------------------------------------------------------------
+
+- I Grundkenntnisse der Booleschen I -
+
+I Algebra und von Zahlensystemen I
+
+---------------------------------------------------------------------
+
+- I Kenntnis und Anwendung von Entstörmaßnahmen
+
+---------------------------------------------------------------------
+
+- I - I Kenntnis über I Kenntnis über
+
+I I den I periphere Ein-
+
+I I prinzipiellen I richtungen von
+
+I I Aufbau und über I Mikrocomputer-
+
+I I die ArbeitsweiseI systemen
+
+I I von Mikrocompu- I
+
+I I tersystemen I
+
+---------------------------------------------------------------------
+
+- I - I Kenntnis der Programmierung und
+
+I I Erstellen einfacher Programme
+
+---------------------------------------------------------------------
+
+- I - I Kenntnis und Anwendung der
+
+I I Mikroprozessortechnik
+
+---------------------------------------------------------------------
+
+- I Anfertigen ein- I Anfertigen ana- I Anfertigen ein-
+
+I facher Analog- I loger und digi- I facher Inter-
+
+I und Digital- I taler Schaltun- I faceschaltungen
+
+I schaltungen mit I gen mit komple- I für Computer-
+
+I Halbleiterbau- I xen Halbleiter- I Ein- und
+
+I elementen I bauelementen I Ausgabe
+
+---------------------------------------------------------------------
+
+- I Grundkenntnisse der wichtigsten I -
+
+I Arten der Oberflächenveredelung I
+
+I und des Korrosionsschutzes I
+
+---------------------------------------------------------------------
+
+Kenntnis und Anwendung englischer Fachausdrücke
+
+---------------------------------------------------------------------
+
+Kenntnis von elektrotechnischen Sicherheitsvorschriften
+
+(ÖVE-Vorschriften)
+
+---------------------------------------------------------------------
+
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+
+---------------------------------------------------------------------
 
 Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
 
@@ -232,13 +414,13 @@ sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
 
 und der Gesundheit
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
 Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
 
 Vorschriften
 
---------------------------------------------------------------------
+---------------------------------------------------------------------
 
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 
