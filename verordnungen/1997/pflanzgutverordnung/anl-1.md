@@ -1,28 +1,46 @@
 Gebührentarif
 
-____________________________________________________________________
+Für Tätigkeiten der Behörde sind gemäß § 12 Abs. 1 die nachstehenden Gebühren in Euro einzuheben:
 
-zuzüglich Zeitgebühr
+___________________________________________________________________
 
-Tarif- Art der Tätigkeit Pauschalgebühr je angefangener
+Tarif- Zuzüglich Zeitgebühr je
 
-post halber Stunde
+post Art der Tätigkeit Pauschal- angefangener halben
+
+gebühr Stunde
 
 Untersuchungsdauer
 
-____________________________________________________________________
+___________________________________________________________________
 
-1 Prüfungen anläßlich 1 250 S 238 S
+1 Prüfungen anläßlich der
 
-der Zulassung von
+Zulassung von Versorgern 90,75 17,25
 
-Versorgern
+___________________________________________________________________
 
-____________________________________________________________________
+2 Prüfungen anläßlich der
 
-2 Prüfungen anläßlich 774 S 238 S
+Zulassung von Versorgern
 
-der Zulassung von
+im Zusammenhang mit
+
+Überprüfungen nach dem
+
+Pflanzenschutzgesetz
+
+1995 56,25 17,25
+
+___________________________________________________________________
+
+3 Überprüfung von
+
+Versorgern 34,50 17,25
+
+___________________________________________________________________
+
+4 Überprüfung von
 
 Versorgern im
 
@@ -32,26 +50,6 @@ Zusammenhang mit
 
 Pflanzenschutzgesetz
 
-1995
+1995 0 17,25
 
-____________________________________________________________________
-
-3 Überprüfung von 476 S 238 S
-
-Versorgern
-
-____________________________________________________________________
-
-4 Überprüfung von 0 S 238 S
-
-Versorgern im
-
-Zusammenhang mit
-
-Überprüfungen nach dem
-
-Pflanzenschutzgesetz
-
-1995
-
-____________________________________________________________________
+___________________________________________________________________
