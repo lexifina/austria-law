@@ -1,10 +1,8 @@
-Anlage
+### Anlage zum Bundesvoranschlag für das Jahr 2004
 
-zum Bundesvoranschlag für das Jahr 2004
+## Stellenplan für das Jahr 2004
 
-Stellenplan für das Jahr 2004
-
-1. Gliederung des Stellenplanes
+### 1. Gliederung des Stellenplanes
 
 (1) Der Stellenplan enthält folgende Verzeichnisse:
 
@@ -24,15 +22,13 @@ Lehrlinge nach Beendigung der gesetzlichen Behaltefrist, deren Übernahme auf ei
 
 Die Weiterbeschäftigung von Lehrlingen während der gesetzlichen Behaltefrist bedarf keiner Planstellenbindung.
 
-- 2. Besetzung von Planstellen
+### 2. Besetzung von Planstellen
 
 Planstellen dürfen nur insoweit besetzt werden, als dadurch die Einhaltung des budgetierten Personalaufwandes gewährleistet ist. Auf Rechnung einer Planstelle für Vertragsbedienstete sowie für Vertragslehrer oder Vertragsassistenten (§ 26 Abs. 4 des Bundeshaushaltsgesetzes) können mehrere saison- oder teilbeschäftigte Vertragsbedienstete der gleichen Entlohnungsgruppe mit der Einschränkung aufgenommen werden, dass die für die Planstelle vorgesehene Gesamtjahresarbeitsleistung nicht überschritten wird.
 
 Bei der Besetzung von Planstellen in ausgegliederten Einrichtungen ist mit der im ANNEX/Teil 1 zum Stellenplan ausgewiesenen Anzahl und Qualität der Planstellen das Auslangen zu finden.
 
-- 3. Besetzung von Planstellen über den im Stellenplan festgesetzten
-
-Stand
+### 3. Besetzung von Planstellen über den im Stellenplan festgesetzten Stand
 
 (1) Personalaufnahmen, die eine Überschreitung der im Stellenplan festgelegten Anzahl der Planstellen oder der Gesamtjahresarbeitsleistungen erfordern (überplanmäßiger Personalbedarf), bedürfen der bundesfinanzgesetzlichen Bewilligung. Hievon ausgenommen sind die Fälle der Absätze 2 bis 4 und 7 bis 9 sowie des Punktes 8. Abs. 3.
 
@@ -40,13 +36,15 @@ Stand
 
 (2a) Weiters können Vertragsbedienstete gemäß Absatz 1 letzter Satz für die Dauer eines dem Bundesverfassungsgesetz über die Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997 i. d.g.F., unterliegenden Einsatzes aufgenommen werden, wenn die Bundesregierung die Teilnahme von Einzelpersonen an einem derartigen Einsatz beschlossen und der Hauptausschuss des Nationalrates dem betreffenden Einsatz zugestimmt hat. Dies gilt auch für die Aufnahme von örtlichem Hilfspersonal.
 
+(2b) Gemäß Absatz 1 letzter Satz können über die im Teil II. A des Stellenplanes festgesetzte Anzahl von Planstellen Lehrlinge aufgenommen, ausgebildet und bis zum Ende der gesetzlichen Behaltefrist weiterbeschäftigt werden. Eine Bindung von Planstellen ist nicht erforderlich, es muss jedoch die Einhaltung des budgetären Personalaufwandes jederzeit gewährleistet sein.
+
 (3) Werden in einem Planstellenbereich Arbeitsplätze für Behinderte vorgesehen, kann der Bundeskanzler für die Besetzung dieser Arbeitsplätze Planstellen zuweisen. Hiefür stehen 750 Planstellen zusätzlich zur Verfügung. Die für die Zuweisung dieser Planstellen maßgeblichen Richtlinien sind vom Bundeskanzler nach vorheriger Berichterstattung an die Bundesregierung zu erlassen.
 
 (4) Werden in einem Planstellenbereich Arbeitsplätze für die Beschäftigung von älteren Arbeitslosen vorgesehen, kann der Bundeskanzler für die Besetzung dieser Arbeitsplätze Planstellen zuweisen. Hiefür stehen 150 Planstellen zusätzlich zur Verfügung. Die für die Zuweisung dieser Planstellen maßgeblichen Richtlinien sind vom Bundeskanzler nach vorheriger Berichterstattung an die Bundesregierung zu erlassen.
 
 (5) Eine Überschreitung des im Stellenplan für die einzelnen Kapitel festgesetzten Standes an vorgegebener Personalkapazität ist im begrenzten Umfang (Höchstausmaß ist die zum 01. Juli 2004 tatsächlich vorhandene Personalkapazität) unter der Voraussetzung zulässig, dass die Überschreitung bis spätestens zum Jahresende abgebaut und innerhalb der jeweiligen Kapitelsumme des Stellenplans wieder die Deckung gegeben ist. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
 
-(6) Über den im Stellenplan für das Bundesministerium für Landesverteidigung (Kapitel 40) festgesetzten Stand können auch Personen für die Erfüllung der Aufgaben gem. § 1 Z 1 KSE-BVG (Kräfte für Internationale Operationen - KIOP) aufgenommen werden. Die dafür erforderliche Anzahl an Planstellen ist vom Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
+(6) Über den im Stellenplan für das Bundesministerium für Landesverteidigung (Kapitel 40) festgesetzten Stand können auch Personen für die Erfüllung der Aufgaben gem. § 1 Z 1 KSE-BVG (Kräfte für Internationale Operationen – KIOP) aufgenommen werden. Die dafür erforderliche Anzahl an Planstellen ist vom Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
 
 (7) Gemäß Abs. 1 letzter Satz können in den Planstellenbereichen 1270 bis 1294 Vertragslehrer des Entlohnungsschemas II L, die ausschließlich in nicht gesicherter Verwendung gemäß § 42b Abs. 2 Vertragsbedienstetengesetz 1948 (VBG), stehen, aufgenommen werden. Die dafür erforderliche Anzahl der Gesamtjahresarbeitsleistungen ist vom Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. Die solcherart zur Verfügung stehenden Planstellen sind auch zur Abdeckung von Mehrdienstleistungen heranzuziehen. Fälle, für die gemäß Punkt 5 Vertragslehrer als Ersatzkräfte aufgenommen werden können, sind bei der Berechnung für die Gesamtarbeitsleistung nicht zu berücksichtigen. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
 
@@ -56,7 +54,7 @@ Stand
 
 (10) Durch die Absätze 2 bis 9 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
 
-4. Bindung von Planstellen
+### 4. Bindung von Planstellen
 
 Innerhalb desselben Kapitels können freie Planstellen einer Verwendungs-/Entlohnungsgruppe immer dann gebunden werden, wenn der zu bindende Planstellenwert zumindest gleichwertig oder höherwertiger als der Arbeitsplatzwert des Bediensteten ist. Ein Anspruch auf Zuordnung zu einer bestimmten Verwendungs-/Entlohnungsgruppe und/oder Funktions-/Besoldungsgruppe ist daraus nicht ableitbar. Die Dienstzulagengruppe ist bei der Festlegung der Gleich- bzw. Höherwertigkeit mit zu berücksichtigen. Diese Bestimmungen gelten sinngemäß auch für Bereiche wie Richter, Staatsanwälte, im K-Schema oder im PT- und PF-Schema.
 
@@ -94,7 +92,7 @@ Diese Bestimmung gilt nicht bei Dienststellen, die die Flexibilisierungsklausel 
 
 (7) Von den in den Teilen II.A des Stellenplanes festgesetzten Planstellen für Lehrer im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur dürfen insgesamt bis zu einer Gesamtjahresarbeitsleistung von 213 Planstellen für Auslandsverwendungen herangezogen werden.
 
-5. Aufnahme von Ersatzkräften
+### 5. Aufnahme von Ersatzkräften
 
 (1) Für einen Bundesbediensteten, der
 
@@ -138,15 +136,15 @@ Punkt 4 gilt sinngemäß. Unter der gleichen Voraussetzung kann für einen Richt
 
 (6) Für ein Mitglied des Unabhängigen Bundesasylsenates sowie für ein Mitglied des Unabhängigen Finanzsenates, das aus einem in Absatz 1 angeführten Grund vom Dienst abwesend ist, kann ein weiteres sonstiges Mitglied ernannt werden, wenn dadurch die Zahl der festgesetzten Jahresarbeitsleistungen nicht überschritten wird.
 
-- 6. Ausgliederungsmaßnahmen
+### 6. Ausgliederungsmaßnahmen
 
 Planstellen, die in Folge von Ausgliederungsmaßnahmen im ANNEX/Teil 1 dargestellt werden, sind von einer Nachbesetzung (Neubesetzung bzw. Ersatzkraftaufnahme) ausgeschlossen. Mit dem Ausscheiden eines Beamten aus der ausgegliederten Einrichtung ist eine Planstelle im ANNEX/Teil 1 zu streichen.
 
-- 7. Umwandlung von Planstellen
+### 7. Umwandlung von Planstellen
 
 Eine freie Planstelle kann vom zuständigen Bundesminister in eine Planstelle der gleichen oder einer niedrigeren Dienstklasse (Dienststufe, Dienstzulagengruppe) oder niedrigeren Funktions- bzw. Bewertungsgruppe einer gleichen oder niedrigeren Verwendungs-/Entlohnungsgruppe desselben finanzgesetzlichen Ansatzes umgewandelt werden. Der Bundeskanzler ist hievon in Kenntnis zu setzen.
 
-- 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
+### 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
 
 (1) Die Personalbewirtschaftung der Vertragslehrer erfolgt auf der Grundlage des erforderlichen Lehrerwochenstundenaufwandes.
 
@@ -154,18 +152,26 @@ Eine freie Planstelle kann vom zuständigen Bundesminister in eine Planstelle de
 
 (3) Der zuständige Bundesminister ist verpflichtet, bei Änderung der Gegebenheiten, die für die Festsetzung der Gesamtjahresarbeitsleistungen maßgebend sind, eine Anpassung an die neuen Gegebenheiten vorzunehmen. Eine Überschreitung der festgesetzten Gesamtjahresarbeitsleistungen bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Diese Überschreitung darf nicht mehr als 2 vH der festgesetzten Gesamtjahresarbeitsleistungen betragen.
 
-- 9. Befugnisse bestimmter Oberster Organe
+### 9. Befugnisse bestimmter Oberster Organe
 
 Die dem Präsidenten des Nationalrates gemäß Art. 30 Abs. 4 B-VG, die dem Präsidenten des Rechnungshofes gemäß Art. 125 B-VG und die dem Vorsitzenden der Volksanwaltschaft gemäß Art. 148h des B-VG zustehenden Rechte auf dem Gebiet der Diensthoheit über die Beamten und Angestellten der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft bleiben unberührt.
 
-- 10. Organisationsänderungen
+### 10. Organisationsänderungen
 
 Der Bundeskanzler kann im Einvernehmen mit dem zuständigen Bundesminister den Stellenplan einer Organisationsänderung anpassen, wenn diese Organisationsänderung Auswirkungen auf den Stellenplan hat. In gleicher Weise kann der Stellenplan einer Änderung der Geschäftseinteilung und einem daraus resultierenden Bewertungsverfahren nach den §§ 137, 143 und 147 BDG 1979 angepasst werden, wenn sich daraus keine Kostenerhöhung und keine Planstellenvermehrung ergibt. Die Anpassung bedarf der Zustimmung der Bundesregierung.
 
-- 11. Sozialpläne für Bundesbedienstete
+### 11. Sozialpläne für Bundesbedienstete
 
 Bundesbedienstete, die einen Karenzurlaub vor Ruhestandsversetzung gemäß §§ 16 oder 22a des Bundesbediensteten-Sozialplangesetzes 1997 bzw. Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses gemäß §§ 20 oder 22c leg. cit. antreten, sind bis zu ihrer tatsächlichen Ruhestandsversetzung/Auflösung ihres Dienstverhältnisses im Teil II.A des Stellenplanes weiterzuführen. Bei den betroffenen Planstellenbereichen des jeweiligen Kapitels ist eine Fußnote beizufügen, dass in den ausgewiesenen Zahlen Bedienstete mit Sozialplanregelung enthalten sind. Die Wertigkeiten dieser Arbeitsplätze sind dem ANNEX/Teil 3 zu entnehmen. Auf diese Planstellen darf keine Ernennung oder Aufnahme mehr erfolgen und sie sind mit der Ruhestandsversetzung des karenzierten Beamten/mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten zu streichen.
 
-STELLENPLAN 2004
+## Planstellenverzeichnis
 
-(Anm.: Stellenplan 2004 nicht darstellbar!)
+(Anm.: Planstellenverzeichnis nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
+
+BGBl. I Nr. 42/2003
+
+BGBl. I Nr. 133/2003
+
+BGBl. I Nr. 37/2004
+
+BGBl. I Nr. 144/2004)

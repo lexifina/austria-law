@@ -1,15 +1,15 @@
 BUNDESVORANSCHLAG 2004
 
-(Anm.: Bundesvoranschlag 2004 nicht darstellbar, es wird auf die
+(Anm.: Bundesvoranschlag 2004 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 
-gedruckte Form des BGBl. bzw. auf das PDF-Format verwiesen:)
+BGBl. I Nr. 42/2003
 
-Bundesgesetzblatt I Nr. 42/2003
+BGBl. I Nr. 133/2003
 
-Bundesgesetzblatt I Nr. 133/2003
+BGBl. I Nr. 136/2003
 
-Bundesgesetzblatt I Nr. 136/2003
+BGBl. I Nr. 37/2004
 
-Bundesgesetzblatt I Nr. 37/2004
+BGBl. I Nr. 73/2004
 
-Bundesgesetzblatt I Nr. 73/2004
+BGBl. I Nr. 144/2004)
