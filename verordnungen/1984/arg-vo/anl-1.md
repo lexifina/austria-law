@@ -178,6 +178,10 @@ Vorbereiten der Formen bzw. des Gußbettes und das Räumen desselben; Raffiniere
 
 Das Schleifen von Preßblechen (Fertigschliff) in kontinuierlicher Fertigung, sofern für die Einhaltung engster Dickentoleranzen und Planparallelitäten die Beibehaltung einer für die gesamte Einheit konstanten Betriebstemperatur erforderlich ist.
 
+  - e) Herstellung von atomisierten (verdüsten) Metallpulvern mittels Versprühen von flüssigem Metall mit komprimierten Gasen
+
+Betrieb der Öfen und Vorbereitung der technologischen Produktionseinrichtungen; Transport des flüssigen Metalls vom Schmelzofen zum Verdüsungsraum; Austausch und innerbetrieblicher Transport der Auffangbehälter.
+
 - 4. Gießereien
 
   - a) Eisen- und Stahlgießereien
@@ -456,7 +460,7 @@ Während der Zeit der Zuckerrüben- und Raffinationskampagne
 
   - a) Rohmilch, Rohrahm, Babymilch und molkereimäßig behandelte Milch
 
-Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby'' zusätzlich noch die Abfüllung;
+Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby” zusätzlich noch die Abfüllung;
 
   - b) Milchprodukte
 
