@@ -2,4 +2,4 @@ Anlage 2a
 
 ---------
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
