@@ -334,15 +334,23 @@ Belieferung von während der Wochenend- und Feiertagsruhe durchgeführten gesetz
 
 VI. Leder und Textil
 
-- 1. Chrom- und pflanzliche Gerberei; Weiß- und Sämischgerberei
+- 1. Gerberei
 
-An Vormittagen bis 12 Uhr:
+  - a) Chrom- und pflanzliche Gerberei; Weiß- und Sämischgerberei
 
-  - a) Übernahme, Aufsalzen oder Einweichen der am Vortag eingelieferten frischen Häute
+An Vormittagen bis 12.00 Uhr:
 
-1. Mai bis 30. September;
+    - aa) Übernahme, Aufsalzen oder Einweichen der am Vortag eingelieferten frischen Häute 1. Mai bis 30. September;
 
-  - b) Wechseln des Weichwassers, Aufschlagen und Bewegen der Häute, Einäschern der Häute, Entnahme der Häute aus den Gerbfässern, Umhängen oder Abnehmen der Leder im Trockenraum; in der Chrom- und Weißgerberei auch Schwöden und Enthaaren der Felle, die am Vortag geschwödet worden sind.
+    - bb) Wechseln des Weichwassers, Aufschlagen und Bewegen der Häute, Einäschern der Häute, Entnahme der Häute aus den Gerbfässern, Umhängen oder Abnehmen der Leder im Trockenraum; in der Chrom- und Weißgerberei auch Schwöden und Enthaaren der Felle, die am Vortag geschwödet worden sind.
+
+  - b) Herstellung chromfreier Leder auf Wet-White-Basis
+
+    - aa) Entnahme der Häute aus den Gerbfässern, Bedienen der Reckmaschine, Nassstutzen der Wet-White im Rahmen des Trocknungsprozesses, Befüllung und Bedienung der Vakuumierungs- und Konditionierungsanlage, Regelung der Betriebstemperatur und des Trocknungsprozesses sowie Durchführung der Qualitätskontrolle;
+
+    - bb) Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses, Weiterführung von kontinuierlichen Herstellungsprozessen mittels eines Prozessleitstandes, die einen ununterbrochenen Fortgang von der Gerbung bis zur Trocknung erfordern;
+
+    - cc) Beschicken und Bedienen zur Auf- und Verarbeitung von Leimleder dienenden Anlagen zur Gewinnung von Nebenprodukten und Stoffen aus den durch den kontinuierlichen Produktionsprozess anfallenden biogenen Stoffen, deren Herstellung eine unbedingt notwendige Kontinuität im Stofffluss erfordert.
 
 - 2. Herstellung von hochgedrehten Garnen und Zwirnen aus synthetischen Spinnstoffen Bedienen der Texturiermaschinen und Zwirnmaschinen für texturierte und umsponnene Garne.
 
