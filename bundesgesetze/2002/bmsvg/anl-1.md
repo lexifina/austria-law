@@ -44,11 +44,15 @@ VII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
 
 VIII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
 
-IX. Forderungen
+IX. Anteilscheine von Immobilienfonds auf Euro lautend
 
-X. Aktive Rechnungsabgrenzungsposten
+X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
 
-XI. Sonstige Aktiva
+XI. Forderungen
+
+XII. Aktive Rechnungsabgrenzungsposten
+
+XIII. Sonstige Aktiva
 
 PASSIVA
 

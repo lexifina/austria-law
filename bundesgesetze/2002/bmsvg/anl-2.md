@@ -66,7 +66,11 @@ VIII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländisc
 
 - 3. Anteilscheine von Kapitalanlagefonds
 
-IX. Forderungen
+IX. Anteilscheine von Immobilienfonds auf Euro lautend
+
+X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
+
+XI. Forderungen
 
 - 1. für ausstehende Beiträge
 
@@ -86,9 +90,9 @@ IX. Forderungen
 
 - 5. Sonstige
 
-X. Aktive Rechnungsabgrenzungsposten
+XII. Aktive Rechnungsabgrenzungsposten
 
-XI. Sonstige Aktiva
+XIII. Sonstige Aktiva
 
 PASSIVA
 
