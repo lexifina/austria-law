@@ -202,11 +202,13 @@ fordernisse für eine höhere schaftlichen Lehr- und För-
 
 Verwendungsgruppe erfüllen derungsdienst.
 
-(2) Die Erfordernisse des Abs. 1 werden ersetzt durch die
+(2) Die Erfordernisse des Abs. 1 werden bei Religionslehrern
 
-abgeschlossene theologische
+ersetzt durch die abgeschlossene
 
-Hochschulbildung bei Religionslehrern.
+theologische Hochschulbildung
+
+oder die Lehramtsprüfung an einer Religionspädagogischen Akademie.
 
 - 4. VERWENDUNGSGRUPPE L 2b 1
 
