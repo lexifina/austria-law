@@ -1,6 +1,6 @@
 ### Anlage zu § 1
 
-## Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Unionund anderen Vertragsstaaten des Abkommens über den EuropäischenWirtschaftsraum
+## Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Unionund anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum
 
 | – in Belgien: | Avocat/Advocaat/Rechtsanwalt |
 
@@ -35,3 +35,5 @@
 | – in Liechtenstein: | Rechtsanwalt |
 
 | – in Norwegen: | Advokat |
+
+| – in der Schweiz: | Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech/Avocat/Avvocato |
