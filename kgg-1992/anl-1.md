@@ -96,41 +96,115 @@ Reisepaß ohne Rücksicht auf deren Anzahl .......... 200 S
 
 Fremdenpasses oder eines Konventionsdokuments ..... 200 S
 
-TARIFPOST 7 Sichtvermerke
+(4) Ausstellung eines Rückkehrausweises für
 
-(1) Erteilung eines befristeten Sichtvermerkes in
+Staatsbürger eines Mitgliedstaates der
 
-ein Reisedokument
+Europäischen Union ................................ 200 S
 
-1. zur einmaligen Einreise ...................... 300 S
+TARIFPOST 7 Einreisetitel (Visa)
 
-2. zur mehrmaligen Einreise ..................... 400 S
+(1) Erteilung eines Einreisetitels (Visums):
 
-(2) Erteilung eines unbefristeten Sichtvermerkes 900 S
+1. Flugtransitvisum (Visum für den Flughafentransit,
 
-(3) Gebührenfrei ist die Erteilung eines Sichtvermerkes
+Visum A) .................................... 10 ECU
 
-- 1. in Diplomatenpässe,
+2. Durchreisevisum (Visum B) ................... 10 ECU
 
-- 2. in Laissez-passer der Vereinten Nationen,
+3. Reisevisum (Visum C)
 
-- 3. in Dienstpässe oder gewöhnliche, für eine Dienstreise benützte Reisepässe,
+a) für den Aufenthalt bis zu 30 Tagen
 
-- 4. in gewöhnliche Reisepässe, wenn Gegenseitigkeit gewährleistet ist,
+(Visum C1) ............................... 25 ECU
 
-- 5. in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
+b) für den Aufenthalt bis zu 90 Tagen
 
-- 6. für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+(Visum C2) ............................... 30 ECU
 
-- 7. für Lehrer und Vortragende oder Hörer an österreichischen Universitäten und Hochschulen, wenn Gegenseitigkeit gewährleistet ist,
+c) für den Aufenthalt bis zu 90 Tagen mit
 
-- 8. für Teilnehmer an Austauschaktionen für Kinder oder Studierende einschließlich der Begleitpersonen und für Studierende, denen von öffentlichen oder privaten inländischen oder ausländischen Stellen ein Stipendium zum Studium in Österreich zuerkannt wurde (Stipendiaten),
+mehreren Einreisen, beginnend mit der
 
-- 9. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+zweiten Einreise (Visum C2a) ............. 35 ECU
 
-- 10. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung,
+d) für die mehrmalige Einreise mit einer
 
-- 11. für folgende Angehörige eines österreichischen Staatsbürgers oder eines in Österreich zum Aufenthalt berechtigten EWR-Bürgers, die selbst nicht österreichische Staatsbürger oder EWR-Bürger sind:
+Gültigkeitsdauer von einem Jahr (Visum C3) 50 ECU
+
+e) für die mehrmalige Einreise mit einer
+
+Gültigkeitsdauer bis zu fünf Jahren
+
+(Visum C4) ............................... 50 ECU
+
+plus 30 ECU
+
+für jedes zusätzliche Jahr
+
+4. Flugtransitvisum, Durchreisevisum oder
+
+Reisevisum mit räumlich beschränkter
+
+Gültigkeit .................................. 50% der Gebühr
+
+des entsprechenden
+
+uneingeschränkten Visums
+
+5. Sammelvisum
+
+a) für den Flughafentransit oder die
+
+Durchreise für 5 bis 50 Personen ......... 10 ECU
+
+plus 1 ECU
+
+pro Person
+
+b) für den Aufenthalt bis zu 30 Tagen und für
+
+ein oder zwei Einreisen für 5 bis
+
+50 Personen .............................. 30 ECU
+
+plus 1 ECU
+
+pro Person
+
+c) für den Aufenthalt bis zu 30 Tagen für
+
+mehr als zwei Einreisen für 5 bis
+
+50 Personen .............................. 30 ECU
+
+plus 3 ECU
+
+pro Person
+
+6. Aufenthaltsvisum (Visum für den
+
+längerfristigen Aufenthalt, Visum D) ........ 600 S
+
+(2) Gebührenfrei ist die Erteilung
+
+- 1. eines Visums für Dienstreisen in Diplomatenpässen oder eines Diplomatenvisums in gewöhnliche Reisepässe,
+
+- 2. eines Visums in ein Laisser-passer der Vereinten Nationen oder eines Visums, das auf Grund einer völkerrechtlichen Verpflichtung kostenlos auszustellen ist,
+
+- 3. eines Visums für Dienstreisen in Dienstpässe oder eines Dienstvisums in gewöhnliche Reisepässe,
+
+- 4. eines Visums in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
+
+- 5. eines Visums für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+
+- 6. eines Visums für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
+
+- 7. eines Visums für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+
+- 8. eines Visums für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung,
+
+- 9. eines Visums für folgende Angehörige eines österreichischen Staatsbürgers oder eines in Österreich zum Aufenthalt berechtigten EWR-Bürgers, die selbst nicht österreichische Staatsbürger oder EWR-Bürger sind:
 
   - a) für seinen Ehegatten sowie die Verwandten in absteigender Linie, die noch nicht 21 Jahre alt sind oder denen Unterhalt gewährt wird,
 
