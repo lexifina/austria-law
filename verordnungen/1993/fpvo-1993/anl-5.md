@@ -2,7 +2,7 @@ ANHANG 5
 
 --------
 
-Werte für die zulässigen Volumen von Behältnissen
+Werte für die zulässigen Volumen von formstabilen Behältnissen
 
 Pulverförmige Wasch-, Reinigungs- und Hilfsmittel (dazu gehören auch pulverförmige Haushaltsreinigungsmittel auf Tensidbasis und Regeneriersalze für Haushaltsgeschirrspülmaschinen)
 
@@ -22,9 +22,9 @@ E 4 3 000
 
 E 5 3 750
 
-E 6 4 700
+E 6 4 500
 
-E 7 5 450
+E 7 5 250
 
 E 8 6 000
 
@@ -58,4 +58,4 @@ ET 30 22 500
 
 Die Behältnisse ab E 3 und ab ET 5 können zusätzlich 200 ml für einen Meßbecher enthalten.
 
-Die Ermittlung der Maße und des Volumens sowie die Fehlergrenzen der Volumen sind durch EN 23 Teil 1, „Verpackungen für pulverförmige Wasch- und Reinigungsmittel'', Ausgabe 2, Mai 1978, gegeben.
+Die Ermittlung des Volumens der schachtel- und trommelförmigen Behältnisse sowie die Fehlergrenzen der Volumen sind durch EN 23 Teil 1, „Verpackungen für pulverförmige Wasch- und Reinigungsmittel”, Ausgabe 2, Mai 1978, gegeben.
