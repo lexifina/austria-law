@@ -40,7 +40,7 @@ Stand
 
 (2a) Weiters können Vertragsbedienstete gemäß Absatz 1 letzter Satz für die Dauer eines dem Bundesverfassungsgesetz über die Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland, BGBl. I Nr. 38/1997, unterliegenden Einsatzes aufgenommen werden, wenn die Bundesregierung die Teilnahme von Einzelpersonen an einem derartigen Einsatz beschlossen und der Hauptausschuss des Nationalrates dem betreffenden Einsatz zugestimmt hat. Dies gilt auch für die Aufnahme von örtlichem Hilfspersonal.
 
-(3) Werden in einem Planstellenbereich Arbeitsplätze für Behinderte vorgesehen, kann der Bundesminister für öffentliche Leistung und Sport für die Besetzung dieser Arbeitsplätze Planstellen zuweisen. Hiefür stehen 600 Planstellen zusätzlich zur Verfügung. Die für die Zuweisung dieser Planstellen maßgeblichen Richtlinien sind vom Bundesminister für öffentliche Leistung und Sport nach vorheriger Berichterstattung an die Bundesregierung zu erlassen.
+(3) Werden in einem Planstellenbereich Arbeitsplätze für Behinderte vorgesehen, kann der Bundesminister für öffentliche Leistung und Sport für die Besetzung dieser Arbeitsplätze Planstellen zuweisen. Hiefür stehen 650 Planstellen zusätzlich zur Verfügung. Die für die Zuweisung dieser Planstellen maßgeblichen Richtlinien sind vom Bundesminister für öffentliche Leistung und Sport nach vorheriger Berichterstattung an die Bundesregierung zu erlassen.
 
 (4) Werden in einem Planstellenbereich Arbeitsplätze für die Beschäftigung von älteren Arbeitslosen vorgesehen, kann der Bundesminister für öffentliche Leistung und Sport für die Besetzung dieser Arbeitsplätze Planstellen zuweisen.
 
