@@ -50,7 +50,7 @@ Euro
 
 - a) Bewilligung zum einmaligen Grenzübertritt 1
 
-  - b) Bewilligung zum mehrmaligen Grenzübertritt
+- b) Bewilligung zum mehrmaligen Grenzübertritt
 
 - 1. bei einer Gültigkeitsdauer bis zu einem halben Jahr 2,10
 
@@ -68,17 +68,17 @@ Euro
 
 - 17. Erteilung
 
-- a) einer Meldeauskunft (§ 18 Meldegesetz 1991, BGBl. Nr. 9/1992) 2,10
+- a) einer Meldeauskunft unter Inanspruchnahme des lokalen Melderegisters (§ 18 in Verbindung mit § 14 Meldegesetz 1991) 2,10
 
-- b) einer Meldebestätigung (§ 19 Meldegesetz 1991) 2,10
+- b) einer Meldebestätigung gemäß § 19 Abs. 1 und Abs. 2 erster Satz, Meldegesetz 1991 2,10
 
-  - c) einer Auskunft gemäß § 20 Meldegesetz 1991
+  - c) einer Auskunft gemäß § 20 Abs. 1 Meldegesetz 1991 ..............................................
 
 - aa) für die erste in die Auskunft aufzunehmende Person 5,45
 
 - bb) für jede weitere in die Auskunft aufzunehmende Person 2,10
 
-- 18. Beurkundung eines im Ausland oder auf hoher See eingetretenen Personenstandsfalles (§ 2 Abs. 2 und 3 Personenstandsgesetz PStG, BGBl. Nr. 60/1983) 3,20
+- 18. Beurkundung eines im Ausland oder auf hoher See eingetretenen Personenstandsfalles (§ 2 Abs. 2 und 3 Personenstandsgesetz – PStG, BGBl. Nr. 60/1983) 3,20
 
 - 19. Berücksichtigung einer abweichenden Schreibweise des Familiennamens oder Vornamens (§ 11 PStG) 3,20
 
