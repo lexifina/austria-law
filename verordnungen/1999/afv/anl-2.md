@@ -10,7 +10,7 @@ klasse stufe Einschränkungen
 
 135,7-137,8 kHz S 1 A nur Sendearten
 
-A1A, A1B,max.
+A1A, A1B, max.
 
 ERP 1W
 
@@ -30,29 +30,45 @@ A1A, A1B, J3E
 
 A1A, A1B, J3E
 
-3 500-3 800 kHz P 1 A, B, C, D
+3 500-3 800 kHz P 1 A, B,
 
-7 000-7 100 kHz Pex 1 A, B, C, D SAT
+C, D
+
+7 000-7 100 kHz Pex 1 A, B,
+
+C, D SAT
 
 10 100-10 150 kHz S 1 A, B
 
-14 000-14 350 kHz Pex 1 A, B, C, D SAT: 14 000-
+14 000-14 350 kHz Pex 1 A, B,
+
+C, D SAT: 14 000-
 
 14 250 kHz
 
-18 068-18 168 kHz Pex 1 A, B, C, D SAT
+18 068-18 168 kHz Pex 1 A, B,
 
-21 000-21 450 kHz Pex 1 A, B, C, D SAT
+C, D SAT
 
-24 890-24 990 kHz Pex 1 A, B, C, D SAT
+21 000-21 450 kHz Pex 1 A, B,
 
-28 000-29 700 kHz Pex 1 A, B, C, D SAT
+C, D SAT
 
-50-52 MHz S 1, 2 siehe siehe Fußnote
+24 890-24 990 kHz Pex 1 A, B,
 
-Fußnote *1) *1)
+C, D SAT
 
-144-146 MHz Pex 1, 2 A, B, C, D SAT
+28 000-29 700 kHz Pex 1 A, B,
+
+C, D SAT
+
+50-52 MHz S 1, 2 siehe
+
+Fußnote 1) siehe Fußnote 1)
+
+144-146 MHz Pex 1, 2 A, B,
+
+C, D SAT
 
 430-439,1 MHz P 1, 2 A, B ISM-Bereich
 
@@ -66,9 +82,7 @@ Fußnote *1) *1)
 
 Einschränkungen
 
-siehe
-
-Fußnote *2)
+siehe Fußnote 2)
 
 439,1-440 MHz S 1, 2, 3 nur
 
@@ -90,9 +104,7 @@ SAT
 
 5,650-5,850 GHz S 1, 2 A ISM-Bereich
 
-5,725-
-
-5,875 GHz;
+5,725-5,875 GHz;
 
 SAT: 5,650-
 
@@ -106,9 +118,7 @@ SAT: 5,830-
 
 (Weltraum-Erde)
 
-10,368-10,370 GHz S 1, 2 A max. EIRP
-
-40 dBW
+10,368-10,370 GHz S 1, 2 A max. EIRP 40 dBW
 
 10,400-10,500 GHz S 1, 2 A SAT: 10,450-
 
@@ -122,33 +132,39 @@ SAT
 
 47,000-47,200 GHz Pex 1, 2 A SAT
 
-75,500-76,000 GHz Pex 1, 2 A SAT
+76,000-77,500 GHz S 1, 2 A SAT
 
-76,000-81,000 GHz S 1, 2 A SAT
+77,500-78,000 GHz P 1, 2 A SAT
 
-119,980-120,020 GHz S 1, 2 A
+78,000-81,000 GHz S 1, 2 A SAT
 
-142,000-144,000 GHz Pex 1, 2 A SAT
+122,250-
 
-144,000-149,000 GHz S 1, 2 A SAT
+123,000 GHz S 1, 2 A
 
-241,000-248,000 GHz S 1 ,2 A ISM-Bereich
+134,000-
+
+136,000 GHz P 1, 2 A SAT
+
+136,000-
+
+141,000 GHz S 1, 2 A SAT
+
+241,000-
+
+248,000 GHz S 1, 2 A ISM-Bereich
 
 244-246 GHz;
 
 SAT
 
-248,000-250,000 GHz Pex 1, 2 A SAT
+248,000-
 
-Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den
+250,000 GHz Pex 1, 2 A SAT
 
-Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls
+- - Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
 
-angegebene Senderichtung ist einzuhalten.
-
----------------------------------------------------------------------
-
-*1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
+- - Fußnote 1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
 
 Einsatzgebiet:
 
@@ -160,10 +176,18 @@ Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niede
 
 Zulässige technische Merkmale:
 
-Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive Packet Radio)
+Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive
 
-Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt Sendeantenne(n): drehbare Richtantenne(n), horizontal polarisiert; Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
+Packet Radio)
+
+Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt
+
+Sendeantenne(n): drehbare Richtantenne(n),
+
+horizontal polarisiert;
+
+Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
 
 Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme sind der örtlich zuständigen Funküberwachung anzuzeigen. Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der störenden Amateurfunkstelle veranlassen zu können.
 
-*2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
+- - Fußnote 2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.

@@ -146,6 +146,8 @@ Fernsehen (Bild in FM mit
 
 Tonunterträger in FM) F8W 1, 2
 
+Digitales Fernsehen G7F 1, 2
+
 PULSMODULIERTE (P) AUSSENDUNGEN
 
 Pulsmodulation, ein einziger Kanal, der quantisierte oder digitale
