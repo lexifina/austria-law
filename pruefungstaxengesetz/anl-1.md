@@ -294,15 +294,19 @@ Rahmen der Reifeprüfung abgelegt werden
 
 wie Z 4
 
-8. Abschlußprüfungen an Gymnasien und Realgymnasien
+8. Kolloquien an Gymnasien, Realgymnasien und
 
-für Berufstätige:
+Wirtschaftskundlichen Realgymnasien für
 
-Vorsitzender ...................................... 22,-
+Berufstätige:
 
-Prüfer ............................................ 58,-
+Prüfer:
 
-Beisitzer als Schriftführer ....................... 22,-
+für die mündliche Prüfung ......................... 29,-
+
+für die schriftliche, graphische oder praktische
+
+Prüfung ........................................... 43,-
 
 9. Kommissionelle Prüfung (§ 70 Abs. 3 SchUG):
 
@@ -328,7 +332,9 @@ Berufstätige:
 
 Vorsitzender ........................................... 86,-
 
-Schulleiter ............................................ 72,-
+Schulleiter (oder von ihm bestimmter
+
+Abteilungsvorstand an Schulen für Berufstätige) ........ 72,-
 
 Abteilungsvorstand oder Fachvorstand ................... 44,-
 
@@ -667,6 +673,18 @@ fachkundiger Beisitzer als Schriftführer ......... 22,-
 ausländischen Zeugnissen (§ 73 SchUG):
 
 wie Z 5
+
+10. Kolloquien an berufsbildenden mittleren und höheren Schulen
+
+für Berufstätige:
+
+Prüfer:
+
+für die mündliche Prüfung ........................ 29,-
+
+für die schriftliche, graphische oder praktische
+
+Prüfung .......................................... 43,-
 
 IV. Akademien für Sozialarbeit:
 
