@@ -1,5 +1,3 @@
-Anlage 13
+### Anlage 13
 
----------
-
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage ist als PDF dokumentiert.)
