@@ -4,17 +4,17 @@
 
 I. Gutachterkommissionen gemäß § 2 der Verordnung über die Gutachterkommissionen zur Eignungserklärung von Unterrichtsmitteln, BGBl. Nr. 370/1974:
 
-Schilling
+Euro
 
-1. Mitglieder je Sitzungsstunde ................... 174,-
+1. Mitglieder je Sitzungsstunde ................... 12,7
 
 2. Vorsitzender
 
-zusätzlich zu Z 1 je Geschäftsfall ............. 116,-
+zusätzlich zu Z 1 je Geschäftsfall ............. 8,4
 
 3. Schriftführer je Sitzungsstunde
 
-zusätzlich zu Z 1 .............................. 43,-
+zusätzlich zu Z 1 .............................. 3,1
 
 4. Berichterstatter
 
@@ -32,7 +32,7 @@ sind entsprechend diesem Schlüssel
 
 umzurechnen)
 
-aa) je begonnene 10 Seiten .................. 43,-
+aa) je begonnene 10 Seiten .................. 3,1
 
 bb) sofern es sich um Originaltexte
 
@@ -40,15 +40,15 @@ bb) sofern es sich um Originaltexte
 
 Tabellen) handelt
 
-je begonnene 10 Seiten .................. 14,-
+je begonnene 10 Seiten .................. 1,0
 
 und
 
 b) für das Gutachten
 
-je Seite ................................... 217,-
+je Seite ................................... 15,8
 
-höchstens jedoch .................. 2 171,-
+höchstens jedoch .................. 157,8
 
 je Gutachten.
 
@@ -70,6 +70,6 @@ Eignungserklärung von Unterrichtsmitteln,
 
 BGBl. Nr. 370/1974:
 
-1. Mitglieder je Arbeitsstunde ................... 174,-
+1. Mitglieder je Arbeitsstunde ................... 12,7
 
 - 2. Zusätzlich gebühren den in der Z 1 genannten Personen die Reisegebühren im Sinne der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Soweit jedoch auf diese Personen die Reisegebührenvorschrift 1955 keine Anwendung findet, gebührt ihnen der Ersatz des Mehraufwandes nach der Gebührenstufe 3 gemäß § 3 der Reisegebührenvorschrift 1955.
