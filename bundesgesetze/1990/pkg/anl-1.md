@@ -142,7 +142,11 @@ a) Personalaufwand
 
 - Aufwendungen für
 
-Abfertigungen - ............
+Abfertigungen und
+
+Leistungen an betriebliche
+
+Mitarbeitervorsorgekassen - ............
 
 - Aufwendungen für
 
@@ -288,4 +292,4 @@ b) Auflösungen
 
 ---------------------------------------------------------------------
 
-*1) Die mit Fußnote „1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+*1) Die mit Fußnote “1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
