@@ -1,5 +1,3 @@
-Anlage 3
+### Anlage 3
 
-------------
-
-(Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage 3 ist als PDF dokumentiert.)
