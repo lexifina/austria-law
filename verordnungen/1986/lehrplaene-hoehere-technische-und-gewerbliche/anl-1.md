@@ -130,7 +130,9 @@ Themen aus der Geschichte der mittelalterlichen Kirche:
 
 „Christliches Abendland''.
 
-Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium). Papsttum (Macht und Gnade).
+Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium).
+
+Papsttum (Macht und Gnade).
 
 Der evangelische Gottesdienst:
 
@@ -194,7 +196,9 @@ Hygiene, Sport, Tanz, Genußmittel, Unterhaltung.
 
 Euthanasie, Schutz des keimenden Lebens, Selbstmord, Todesstrafe.
 
-Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung. Krankheit, Tod, Auferstehung.
+Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung.
+
+Krankheit, Tod, Auferstehung.
 
 Umgang mit der Bibel.
 
@@ -234,9 +238,7 @@ Die christliche Verantwortung für die Völker.
 
 Das Mühen um den Frieden.
 
-Die Sorge für Verachtete, Verfolgte und Notleidende.
-
-Die Bedeutung der kirchlichen Handlungen im menschlichen Leben.
+Die Sorge für Verachtete, Verfolgte und Notleidende. Die Bedeutung der kirchlichen Handlungen im menschlichen Leben.
 
 V. Jahrgang:
 
@@ -254,7 +256,9 @@ Evangelische Gemeinde und Kirche in Österreich.
 
 Der Christ im Staat - Kirche und Staat:
 
-Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche; Trennung von Staat und Kirche. Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
+Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche; Trennung von Staat und Kirche.
+
+Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
 
 Christliche Verantwortung in Familie und Gesellschaft:
 
@@ -276,11 +280,69 @@ Vielfältiger Dienst in der Gemeinde.
 
 Katechismus und Bekenntnisschriften (in Auswahl).
 
-- c) Altkatholischer Religionsunterricht
+- c. Altkatholischer Religionsunterricht
 
-Der altkatholische Religionsunterricht wird im allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen zu verwenden.
+Allgemeine und didaktische Grundsätze:
 
-- d) Islamischer Religionsunterricht
+Der altkatholische Religionsunterricht wird maßgeblich als Gruppenunterricht gemäß § 7 a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt.
+
+Das Zusammenziehen von Schülern mehrerer Klassen und Schulen macht es notwendig, daß der Unterrichtsstoff, wie er vom vorliegenden Lehrplan für die einzelnen Klassen vorgesehen ist, im besonderen für die eingerichteten Religionsunterrichtsgruppen auch in einer jährlichen Wechselfolge angewendet wird.
+
+Es ist erstrebenswert, mit einer höchstmöglichen Organisationsform den größtmöglichen Bildungs- und Lehrertrag zu erzielen.
+
+Die im allgemeinen gültigen didaktischen Grundsätze sind auch für den Religionsunterricht anzuwenden, soweit dessen Eigenart es zuläßt.
+
+Allgemeines Bildungsziel:
+
+Der Religionsunterricht baut auf dem Bildungs- und Lernerfolg, der bis zur 8. Schulstufe erzielt wurde, auf und soll einen Einblick in das religiöse Leben der Christenheit gewähren.
+
+Dabei sind die kulturgeschichtlichen Voraussetzungen zu beachten. Es soll außerdem eine Vertiefung des Verständnisses für die Lehre der Kirche erzielt werden. Auf Grund der dahingehend angestrebten Bildung und der zu erzielenden Kenntnisse sollen die jungen Menschen in Fragen des religiösen Lebens zu einem selbständigen Urteilen, zu einer duldsamen und aufgeschlossenen Haltung befähigt werden, die von einer gesicherten Einführung in das Leben der Kirche, der menschlichen Gesellschaft und ihrer Ordnung ausgeht.
+
+Bildungs- und Lehraufgaben einschließlich Lehrstoff:
+
+I. Jahrgang
+
+Überblick über die religionsgeschichtliche Situation zur Zeitenwende. Jesus, sein Leben und sein Wirken, die Anfänge des Christentums. Die Entwicklung des Gemeindelebens.
+
+Die Persönlichkeit des Apostels Paulus; sein Leben und sein Wirken. Das nachpaulinische Zeitalter und die Zeit der Verfolgung bis zum „Mailänder Edikt''.
+
+II. Jahrgang
+
+Die Entwicklung der abendländischen Kirche zum Konzil von Nicäa bis zur Kirchenversammlung von Konstanz unter der besonderen Beobachtung der Voraussetzungen für die Kirchenspaltung des 11. Jahrhunderts und für die Entstehung der Kirche von England.
+
+III. Jahrgang
+
+Die Reformatoren und die Kirchen der Reformation. Die Gegenreformation. Die kirchliche Entwicklung bis zur Gegenwart.
+
+Äußerer Anlaß zu der Entstehung altkatholischer Bistümer.
+
+Der Altkatholizismus als Reform im altkirchlichen Sinn. Die Utrechter Union. Die Altkatholische Kirche in Österreich. Die Kirchengemeinschaft mit den anglikanischen Kirchen und die Beziehungen zu den Kirchen der Ökumene.
+
+IV. Jahrgang
+
+Angestrebt wird eine fundierte Anwendung aller Grundsätze des Glaubens und der Sittlichkeit, die sich für das Leben des einzelnen in der christlichen Gemeinde aus den Anschauungen des Christentums ergeben.
+
+Lektüre und Besprechung ausgewählter Kapitel aus der Bibel. Die Auswahl hat vor allem solche Stellen zu berücksichtigen, die für den Glauben und die Lebensführung besondere Bedeutung haben.
+
+V. Jahrgang
+
+Unter Bedacht auf die vorauszusetzenden Ergebnisse des bisherigen Religionsunterrichtes ist eine Auswahl hinsichtlich der Grundzüge des Glaubens und der Sittlichkeit in geschichtlicher Schau zu bieten.
+
+Nachstehende Themen sind dabei vorgesehen:
+
+- 1. Gott und seine Offenbarung,
+
+- 2. die Heilsmittel der Kirche,
+
+- 3. die Erlösung,
+
+- 4. die Liebe als Grundlage der christlichen Sittlichkeit, mit Berücksichtigung der Situation im Alten und Neuen Testament,
+
+  - d) Israelitischer Religionsunterricht
+
+Die Bekanntmachung im BGBl. Nr. 295/1967 in der Fassung BGBl. Nr. 53/1970 gilt sinngemäß.
+
+- e) Islamischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
 
@@ -346,7 +408,9 @@ Vergleich literarischer Werke desselben Themenkreises an Beispielen aus dem deut
 
 Arbeitstechniken:
 
-Informationsbeschaffung, Informationsauswertung. Benützung von Bibliotheken. Arbeitsplanung.
+Informationsbeschaffung, Informationsauswertung. Benützung von
+
+Bibliotheken. Arbeitsplanung.
 
 III. Jahrgang (2 Wochenstunden):
 
@@ -370,7 +434,9 @@ Der deutsche Sprachraum von der Aufklärung bis einschließlich der Romantik.
 
 Arbeitstechniken:
 
-Arbeitsteilige Verfahren zur Informationsbeschaffung und -auswertung. Grundsätze der Gruppenarbeit.
+Arbeitsteilige Verfahren zur Informationsbeschaffung und
+
+-auswertung. Grundsätze der Gruppenarbeit.
 
 IV. Jahrgang (2 Wochenstunden):
 
@@ -504,7 +570,9 @@ IV. Jahrgang (2 Wochenstunden):
 
 Alltag und Aktuelles:
 
-Kontroversielle Themen von vorwiegend lokaler oder regionaler Bedeutung.
+Kontroversielle Themen von vorwiegend lokaler oder regionaler
+
+Bedeutung.
 
 Wirtschaft und Arbeitswelt:
 
@@ -518,7 +586,9 @@ V. Jahrgang (2 Wochenstunden):
 
 Alltag und Aktuelles:
 
-Kontroversielle Themen von vorwiegend nationaler oder globaler Bedeutung.
+Kontroversielle Themen von vorwiegend nationaler oder globaler
+
+Bedeutung.
 
 Wirtschaft und Arbeitswelt:
 
@@ -576,7 +646,11 @@ Europäische Großmächte im 18. Jahrhundert (Rußland, Preußen, Österreich, F
 
 Europa nach Napoleon:
 
-Das Metternichsche Staatensystem. Romantik und Biedermeier. Revolutionen von 1848. Einigungsbestrebungen (Deutschland, Italien); Hochkapitalismus; Kolonialpolitik.
+Das Metternichsche Staatensystem. Romantik und Biedermeier.
+
+Revolutionen von 1848. Einigungsbestrebungen (Deutschland, Italien);
+
+Hochkapitalismus; Kolonialpolitik.
 
 Europa 1900-1914:
 
@@ -602,7 +676,11 @@ Wiederaufbau, Friedensverträge, Bündnissysteme und wirtschaftliche Zusammensch
 
 Österreich von 1945 bis 1955:
 
-Zweite Republik, Besatzung, Wiederaufbau. Industriebeschlagnahmen, Verstaatlichung. Innenpolitische Krise 1950. Sozialpartnerschaft. Staatsvertrag, immerwährende Neutralität.
+Zweite Republik, Besatzung, Wiederaufbau. Industriebeschlagnahmen,
+
+Verstaatlichung. Innenpolitische Krise 1950. Sozialpartnerschaft.
+
+Staatsvertrag, immerwährende Neutralität.
 
 Österreich seit 1955:
 
@@ -646,7 +724,9 @@ Landschafts- und Humanökologie:
 
 Bevölkerung:
 
-Darstellung des Bevölkerungsgeschehens. Demographische Strukturen und Prozesse. Kapazitätsgrenzen.
+Darstellung des Bevölkerungsgeschehens. Demographische Strukturen
+
+und Prozesse. Kapazitätsgrenzen.
 
 Gesellschafts- und Wirtschaftssysteme:
 
@@ -664,7 +744,9 @@ Internationale Verflechtungen. Nord-Süd-Konflikt (Gründe, Lösungsmöglichkeit
 
 Entwickelte Länder:
 
-Wirtschaftsregionen (Entstehungsfaktoren, Entwicklungen). Regionale Strukturveränderungen (Ursachen, wirtschaftliche und räumliche Auswirkungen).
+Wirtschaftsregionen (Entstehungsfaktoren, Entwicklungen). Regionale
+
+Strukturveränderungen (Ursachen, wirtschaftliche und räumliche Auswirkungen).
 
 Verstädterung:
 
@@ -702,15 +784,23 @@ Unternehmens- und Betriebsformen, betriebliche Organisation.
 
 Rechnungswesen:
 
-Gesetzliche Grundlagen. Prinzip der doppelten Buchhaltung. Kostenrechnung.
+Gesetzliche Grundlagen. Prinzip der doppelten Buchhaltung.
+
+Kostenrechnung.
 
 Schriftverkehr:
 
-Posteingang und Postversand; Ablagetätigkeiten. Warenverkehr, Zahlungsverkehr, Schriftverkehr mit Behörden, Schriftverkehr bei Postensuche.
+Posteingang und Postversand; Ablagetätigkeiten. Warenverkehr,
+
+Zahlungsverkehr, Schriftverkehr mit Behörden, Schriftverkehr bei
+
+Postensuche.
 
 Volkswirtschaft:
 
-Wirtschaftsordnungen. Volkswirtschaftlicher Kreislauf; Markt; Geld, Währung; Konjunktur. Außenhandel.
+Wirtschaftsordnungen. Volkswirtschaftlicher Kreislauf; Markt; Geld,
+
+Währung; Konjunktur. Außenhandel.
 
 V. Jahrgang (2 Wochenstunden):
 
@@ -796,7 +886,9 @@ Wanderungen und Schikurse:
 
 Wanderungen mit einer Gehleistung bis fünf Stunden für eine Ganztagswanderung. Anleiten zu zweckmäßiger Ausrüstung und Verpflegung und zu richtigem Verhalten in der Natur. Orientierungsläufe und Geländespiele.
 
-Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten im Gelände und im Heim.
+Schikurse: Grundschule und Lehrgang für Fortgeschrittene; Verhalten
+
+im Gelände und im Heim.
 
 Gesundheitslehre:
 
@@ -812,7 +904,9 @@ Ausgleichsübungen soweit erforderlich. Übungen zur Leistungsverbesserung, abge
 
 Haltungs- und bewegungsformende Übungen:
 
-Anleitung zu bewußter Arbeit an Einzelheiten des Bewegungsvorganges im Sinne einer Feinformung.
+Anleitung zu bewußter Arbeit an Einzelheiten des Bewegungsvorganges
+
+im Sinne einer Feinformung.
 
 Leistungsübungen (einschließlich Kunststücke):
 
@@ -832,11 +926,15 @@ Rettungsschwimmen.
 
 Winterübungen: Schifahren: Vervollkommnung des Fahrkönnens. Einführung in Technik und Taktik des Torlaufes, Abfahrtslaufes und Langlaufes. Schiwanderungen.
 
-Eislaufen: Einige Formen des Schulelaufens und Tanzens. Laufen über längere Strecken. Eishockey (Schüler).
+Eislaufen: Einige Formen des Schulelaufens und Tanzens. Laufen über
+
+längere Strecken. Eishockey (Schüler).
 
 Spiele und Tänze:
 
-Spiele: Einführen in ein weiteres Kampfspiel. Vervollkommnung von Technik und Taktik. Übungen im Schiedsrichtern.
+Spiele: Einführen in ein weiteres Kampfspiel. Vervollkommnung von
+
+Technik und Taktik. Übungen im Schiedsrichtern.
 
 Tänze und tänzerisches Gruppenspiel (einschließlich Vorformen):
 
@@ -898,7 +996,9 @@ II. Jahrgang (2 Wochenstunden):
 
 Zehn-Finger-Tastschreiben:.
 
-Abschrift und Schreiben nach Diktat und allgemeinen Angaben mit erhöhter Geschwindigkeit.
+Abschrift und Schreiben nach Diktat und allgemeinen Angaben mit
+
+erhöhter Geschwindigkeit.
 
 Die Schreibmaschine:
 
@@ -1006,15 +1106,23 @@ Geld- und Kreditwesen, Versicherungswesen, Personen- und Güterbeförderung.
 
 Zahlungsverkehr:
 
-Rechtliche Grundlagen; in- und ausländische Zahlungsmittel; Zahlungsvermittlung durch die Post und durch Geldinstitute. Mahnwesen.
+Rechtliche Grundlagen; in- und ausländische Zahlungsmittel;
+
+Zahlungsvermittlung durch die Post und durch Geldinstitute.
+
+Mahnwesen.
 
 Steuerrecht:
 
-Umsatzsteuer; Einkommensteuer, Gewerbesteuer, Körperschaftsteuer; Lohnsummensteuer, Grundsteuer.
+Umsatzsteuer; Einkommensteuer, Gewerbesteuer, Körperschaftsteuer;
+
+Lohnsummensteuer, Grundsteuer.
 
 Lohn- und Gehaltsverrechnung:
 
-Rechtliche Grundlagen; Berechnung, Verbuchung. Verkehr mit Behörden und Sozialversicherungsträgern.
+Rechtliche Grundlagen; Berechnung, Verbuchung. Verkehr mit Behörden
+
+und Sozialversicherungsträgern.
 
 Büromaschinen und Organisationsmittel:
 
