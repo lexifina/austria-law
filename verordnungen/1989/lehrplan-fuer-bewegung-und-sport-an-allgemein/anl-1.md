@@ -2,9 +2,11 @@ Anlage
 
 __________
 
-LEHRPLAN FÜR LEIBESÜBUNGEN AB DER 9. SCHULSTUFE
+## LEHRPLAN FÜR LEIBESÜBUNGEN AB DER 9. SCHULSTUFE (AUSGENOMMEN DIE
 
-Der folgende Lehrplan für Leibesübungen gilt für den Pflichtgegenstand und die Unverbindliche Übung „Leibesübungen“ an Polytechnischen Lehrgängen, an der Oberstufe der allgemeinbildenden höheren Schulen, an berufsbildenden mittleren und höheren Schulen sowie an höheren land- und forstwirtschaftlichen Lehranstalten, jeweils einschließlich der Sonderformen.
+POLYTECHNISCHE SCHULE)
+
+Der folgende Lehrplan für Leibesübungen gilt für den Pflichtgegenstand und die Unverbindliche Übung „Leibesübungen“ an der Oberstufe der allgemeinbildenden höheren Schulen, an berufsbildenden mittleren und höheren Schulen sowie an höheren land- und forstwirtschaftlichen Lehranstalten, jeweils einschließlich der Sonderformen.
 
 I. Pflichtgegenstand „Leibesübungen“ Bildungs- und Lehraufgabe
 
