@@ -1394,6 +1394,8 @@ Bankgeschäfte im Sinne des § 1 Abs. 2 des Kreditwesengesetzes, BGBl. Nr. 63/19
 
 Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenumsätzen, die Entgegennahme von Verlust- und Diebstahlsanzeigen von Kreditkarten einschließlich der entsprechenden Abhilfemaßnahmen.
 
+- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes, BGBl. Nr. 112/1936 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
+
 XVII. Handel
 
 - 1. Verkaufstätigkeiten an Samstagen
