@@ -16,6 +16,8 @@ Wien 37
 
 82
 
+168
+
 174
 
 219
@@ -400,6 +402,12 @@ Wien 37
 
 1053
 
+1075
+
+(derzeit noch nicht im Besitz der
+
+Republik Österreich)
+
 1091
 
 1092
@@ -506,6 +514,14 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 
 01210 Penzing 1
 
+586 nur Gst. 637/1
+
+und 637/5
+
+1984 nur Gst. 637/13
+
+und 743/4
+
 01302 Fünfhaus 302
 
 738
@@ -527,6 +543,18 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 71
 
 265
+
+1601 nur Gst. 1509/2
+
+(die Republik Österreich ist
+
+außerbücherliche Erwerberin dieser
+
+derzeit noch im bücherlichen
+
+Eigentum der Stadt Wien befindlichen
+
+Grundstücke).
 
 01405 Ottakring 1496
 
