@@ -76,6 +76,10 @@ Beschicken der Öfen, Überwachen des Brennprozesses und Ziehen des Materials.
 
 Kontinuierlich betriebene Gipsbrenn- und -trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
 
+- 5a. Gipskartonplattenerzeugung
+
+Bedienung der Dosier- und Mischstation, der Formstation und des Formstranges, Beaufsichtigung und Regelung des kontinuierlichen Trocknungsprozesses, Beaufsichtigung und Regelung der Formatsäge einschließlich Abnahme und Lagerung sowie die im kontinuierlichen Prozeß erforderliche Qualitätskontrolle.
+
 - 6. Magnesitbrennereien
 
 Der Brenn- und Schmelzprozeß, Vortrocknen und Aufbereiten des Rohmaterials, Brikettieren des Ofenaufgabematerials, Beschicken der Öfen, Ziehen, Fortschaffen und Aufbereiten des gebrannten oder geschmolzenen Materials.
@@ -1332,7 +1336,7 @@ Unbedingt erforderliche Tätigkeiten zur Durchführung gesetzlicher Pflichtprüf
 
   - b) Installationsanlagen
 
-Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen an Heizungs- und Klimaanlagen sowie an Gas-, Wasserleitungs- und Elektroinstallationen.
+Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen an Heizungs-, Klima- und Kälteanlagen sowie Gas-, Wasserleitungs- und Elektroinstallationen.
 
   - c) Sende- und Empfangsanlagen
 
