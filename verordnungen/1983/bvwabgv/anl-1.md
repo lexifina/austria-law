@@ -16,7 +16,7 @@ verlängert wird, sofern die Amtshandlung nicht
 
 unter eine andere Tarifpost des besonderen Teiles
 
-dieses Tarifes fällt ................................. 60
+dieses Tarifes fällt ................................. 90
 
 2. Sonstige Bescheide oder Amtshandlungen, die
 
@@ -24,7 +24,7 @@ wesentlich im Privatinteresse der Partei liegen,
 
 soweit nicht eine andere Tarifpost Anwendung
 
-findet ............................................... 60
+findet ............................................... 90
 
 3. Ausstellung von Bescheinigungen, Legitimationen,
 
@@ -38,13 +38,13 @@ oder dergleichen), sofern die Amtshandlung
 
 wesentlich im Privatinteresse der Partei gelegen
 
-ist und nicht unter eine andere Tarifpost fällt ...... 20
+ist und nicht unter eine andere Tarifpost fällt ...... 30
 
 4. Aufnahme von Niederschriften von mündlichen,
 
 wesentlich im Privatinteresse der Partei liegen-
 
-den Anbringen, für jeden Bogen der Niederschrift ..... 20
+den Anbringen, für jeden Bogen der Niederschrift ..... 30
 
 5. Herstellung von Abschriften und Duplikaten,
 
@@ -58,7 +58,7 @@ eine andere Tarifpost des besonderen Teiles
 
 dieses Tarifes fällt, für jeden Bogen der Ab-
 
-schrift (des Duplikates) ............................ 20
+schrift (des Duplikates) ............................ 30
 
 6. Durchführung von Beglaubigungen und Überbe-
 
@@ -66,8 +66,8 @@ glaubigungen, sofern die Amtshandlung
 
 wesentlich im Privatinteresse der Partei ge-
 
-legen ist ........................................... 30
+legen ist ........................................... 45
 
 7. Vidierungen, sofern die Amtshandlung wesentlich
 
-im Privatinteresse der Partei gelegen ist ........... 30
+im Privatinteresse der Partei gelegen ist ........... 45
