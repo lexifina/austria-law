@@ -72,7 +72,7 @@ dernisse ersetzt:
 
 schulen oder für Polytechni-
 
-sche Lehrgänge;
+sche Schulen;
 
 2. die für die betreffende Son-
 
@@ -106,7 +106,7 @@ Verwendung: Erfordernis:
 
 derschulen und Polytechnischen gischen Akademie, Lehramtsprüfung
 
-Lehrgängen. an einer Religonspädagogischen
+Schulen. an einer Religionspädagogischen
 
 Akademie oder eine nach der Rei-
 
@@ -122,7 +122,7 @@ sprechende Lehrbefähigung für
 
 Hauptschulen, Sonderschulen und
 
-Polytechnische Lehrgänge nachzu-
+Polytechnische Schulen nachzu-
 
 weisen ist. Diese Erfordernisse
 
@@ -156,7 +156,7 @@ an Hauptschulen, Sonder-
 
 schulen und Polytechnischen
 
-Lehrgängen durch die erfolg-
+Schulen durch die erfolg-
 
 reiche Ablegung der Lehramts-
 
@@ -170,7 +170,21 @@ befähigung für zwei im Lehr-
 
 plan der Hauptschule vorge-
 
-sehene Fremdsprachen.
+sehene Fremdsprachen;
+
+3. bei Lehrern an
+
+Polytechnischen Schulen im
+
+Bereich der
+
+Berufsgrundbildung durch die
+
+Lehramtsprüfung an einer
+
+Berufspädagogischen Akademie
+
+für Berufsschulen.
 
 2. Lehrer an Berufsschulen. Lehramtsprüfung an einer
 
@@ -196,21 +210,37 @@ für Berufsschulen nachzuweisen
 
 ist.
 
-Dieses Erfordernis wird bei Re-
+Dieses Erfordernis wird ersetzt:
 
-ligionslehrern durch eine Lehr-
+1. Bei Religionslehrern durch
 
-amtsprüfung für Hauptschulen,
+eine Lehramtsprüfung für
 
-Sonderschulen oder Polytechnische
+Hauptschulen, Sonderschulen
 
-Lehrgänge an einer Religionspäda-
+oder Polytechnische Schulen
 
-gogischen Akademie und durch den
+an einer
 
-Abschluß der theologischen Hoch-
+Religionspädagogischen
 
-schulstudien ersetzt.
+Akademie und durch den
+
+Abschluß der theologischen
+
+Hochschulstudien;
+
+2. bei Lehrern für andere
+
+allgemeinbildende
+
+Pflichtgegenstände durch eine
+
+Lehramtsprüfung für
+
+Hauptschulen oder für
+
+Polytechnische Schulen.
 
 3. Lehrer an Volksschulen (1) Lehramtsprüfung an einer
 
@@ -452,19 +482,19 @@ Verwendung: Erfordernis:
 
 Lehrer an Volksschulen, Haupt- Lehramtsprüfung für Volksschulen
 
-schulen, Sonderschulen, Poly- an einer Pädagogischen Akademie,
+schulen, Sonderschulen und an einer Pädagogischen Akademie,
 
-technischen Lehrgängen und haus- Lehramtsprüfung an einer Reli-
+Polytechnischen Schulen soweit Lehramtsprüfung an einer Reli-
 
-wirtschaftlichen Berufsschulen, gionspädagogischen Akademie oder
+sie nicht die Erfordernisse gionspädagogischen Akademie oder
 
-soweit sie nicht die Erforder- Lehrbefähigung für Volksschulen.
+für die Verwendungsgruppe Lehrbefähigung für Volksschulen.
 
-nisse für die Verwendungsgruppe Dieses Erfordernis wird ersetzt:
+L 2a 2 oder für eine höhere Dieses Erfordernis wird ersetzt:
 
-L 2a 2 oder für eine höhere Ver- 1. Bei Religionslehrern durch
+Verwendungsgruppe erfüllen. 1. Bei Religionslehrern durch
 
-wendungsgruppe erfüllen. die erfolgreiche Ablegung
+die erfolgreiche Ablegung
 
 der Reifeprüfung an einer
 
@@ -496,13 +526,7 @@ einer höheren Schule gemeinsam mit der entsprechenden
 
 Lehrbefähigung für den Unterricht an mittleren und
 
-höheren Schule (jedoch nicht an Berufsschulen);
-
-4. bei Lehrern für hauswirtschaftliche Berufsschulen
-
-durch die Lehrbefähigung für
-
-hauswirtschaftliche Berufsschulen.
+höheren Schule (jedoch nicht an Berufsschulen).
 
 - 4. VERWENDUNGSGRUPPE L 2b 1
 
@@ -514,7 +538,7 @@ Verwendung: Erfordernis:
 
 Sonderschulen und Polytechnischen Reifeprüfung an einer höheren
 
-Lehrgängen, soweit sie nicht die Schule und die für die Unter-
+Schulen, soweit sie nicht die Schule und die für die Unter-
 
 Ernennungserfordernisse für eine richtsverwendung einschlägige
 
@@ -550,7 +574,7 @@ lisch-rhythmische Erziehung.
 
 Volks-, Haupt- und Sonderschulen, Reifeprüfung an einer höheren
 
-Polytechnischen Lehrgängen sowie Schule oder
+Polytechnischen Schulen sowie Schule oder
 
 Berufsschulen, soweit sie nicht b) eine abgeschlossene kirch-
 
@@ -614,7 +638,7 @@ Lehrer an Volks-, Haupt-, Son- Die für die Verwendung einschlä-
 
 derschulen und Polytechnischen gige Lehrbefähigung oder sonstige
 
-Lehrgängen, soweit sie nicht die Befähigung nach den schulrechtli-
+Schulen, soweit sie nicht die Befähigung nach den schulrechtli-
 
 Erfordernisse für eine der Ver- chen Vorschriften.
 
