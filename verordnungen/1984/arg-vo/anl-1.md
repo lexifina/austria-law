@@ -1234,9 +1234,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen
 
 Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden oder Gäste unbedingt erforderlich sind.
 
-- 11. Lotto, Toto
-
-Unbedingt erforderliche Tätigkeiten zur Erfassung der Wettscheine, zur Einsatzermittlung und Datensicherung sowie zur Überwachung der elektronischen Gewinnsortierung und die notwendigen Journaldienste.
+- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 125/2003, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
 
 - 12. Kongresse, kongreßähnliche Veranstaltungen, Konferenzen, Seminare und Tagungen
 
@@ -1495,6 +1493,10 @@ Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikatio
 - 26. Fußpfleger, Kosmetiker und Masseure
 
 Alle Tätigkeiten, die zur Betreuung der Gäste oder Kunden erforderlich sind, in Hotels sowie in Wellnessbetrieben, soweit sie nicht bereits durch Abschnitt XIII Z 6 erfasst werden (Fitnessstudios, Solarien, Sonnenbäder und vergleichbare Freizeit- und Fremdenverkehrseinrichtungen).
+
+- 27. Betrieb eines Wetterdienstes
+
+Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zur Beschaffung (Aufbringung), Verarbeitung, Analyse und Freigabe von Wetter- und Umweltdaten.
 
 XVII. Handel
 
