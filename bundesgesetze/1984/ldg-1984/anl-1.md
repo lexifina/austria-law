@@ -26,7 +26,7 @@ Artikel I
 
   - b) die in der Anerkennung gemäß Abs. 9 festgelegten zusätzlichen Erfordernisse erbracht worden sind.
 
-(8) Diplome nach Abs. 7 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 1 Buchstabe a der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG, ABl. Nr. L 19/1989, 16).
+(8) Diplome nach Abs. 7 sind Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 1 Buchstabe a der Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (89/48/EWG, ABl. Nr. L 19/1989, 16) sowie Diplome, Prüfungszeugnisse oder Befähigungsnachweise gemäß Art. 1 Buchstabe a bis c der Richtlinie des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (92/51/EWG, ABl. Nr. L 209/1992, 25).
 
 (9) Die landesgesetzlich hiezu berufene Behörde hat auf Antrag eines inländischen Bewerbers oder auf Antrag eines anderen Bewerbers gemäß Abs. 6 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
 
