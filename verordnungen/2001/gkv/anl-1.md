@@ -2,4 +2,4 @@
 
 STOFFLISTE
 
-(Anm.: Anhang I/2003 als PDF dokumentiert)
+(Anm.: Anhang I/2003 und Änderung als PDF dokumentiert)

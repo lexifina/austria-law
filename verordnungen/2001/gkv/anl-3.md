@@ -4,13 +4,19 @@
 
 ### A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe
 
-### A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:
+- A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:
 
 4-Aminobiphenyl und seine Salze
 
-Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat, Calciumarsenat
+Arsentrioxid und Arsenpentoxid, arsenige Säure, Arsensäure und ihre Salze, zB Bleiarsenat,
 
-Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und asbesthaltiger Feinstaub
+Calciumarsenat
+
+Asbest (Chrysotil; Aktinolith, Amosit, Anthophyllit, Krokydolith, Tremolit) als Feinstaub und
+
+asbesthaltiger
+
+Feinstaub
 
 Benzidin und seine Salze
 
@@ -28,13 +34,15 @@ Monochlordimethylether
 
 2-Naphthylamin und seine Salze
 
-Nickel (Staub/Aerosole von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxid und Nickelcarbonat)
+Nickel (Staub/Aerosole von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxid und
+
+Nickelcarbonat)
 
 Vinylchlorid
 
 Zinkchromat
 
-### A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:
+- A2 Stoffe, die sich bislang nur im Tierversuch als krebserzeugend erwiesen haben, und zwar unter Bedingungen, die der möglichen Exponierung des Menschen am Arbeitsplatz vergleichbar sind bzw. aus denen Vergleichbarkeit abgeleitet werden kann:
 
 Acrylamid
 
@@ -70,7 +78,9 @@ Bromethan
 
 2,4-Butansulton
 
-Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid und andere bioverfügbare Verbindungen
+Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid
+
+und andere bioverfügbare Verbindungen
 
 p-Chloranilin
 
@@ -84,7 +94,9 @@ Chlorierte Dibenzodioxine und -furane
 
 α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
 
-Chrom(VI)-Verbindungen (in Form von Staub/Aerosole); als Beispiele seien genannt: Alkalichromate, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
+Chrom(VI)-Verbindungen (in Form von Staub/Aerosole); als Beispiele seien genannt: Alkalichromate,
+
+Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
 
 Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bleichromat (s. III B), Bariumchromat [aber Zinkchromat in A 1].
 
@@ -134,9 +146,13 @@ Diethylsulfat
 
 Diglycidylresorcinether
 
-3,3′-Dimethoxybenzidin (o-Dianisidin) und seine Salze 3,3`-Dimethylbenzidin (o-Tolidin) und seine Salze Dimethylcarbamidsäurechlorid
+3,3′-Dimethoxybenzidin (o-Dianisidin) und seine Salze
 
-3,3′-Dimethyl-4,4`-diaminodiphenylmethan
+3,3′-Dimethylbenzidin (o-Tolidin) und seine Salze
+
+Dimethylcarbamidsäurechlorid
+
+3,3′-Dimethyl-4,4'-diaminodiphenylmethan
 
 1,1-Dimethylhydrazin
 
@@ -242,7 +258,7 @@ Sulfallat (ISO)
 
 Tetranitromethan
 
-4,4`-Thiodianilin
+4,4′-Thiodianilin
 
 o-Toluidin und seine Salze
 
@@ -250,7 +266,7 @@ o-Toluidin und seine Salze
 
 2,3,4-Trichlor-1-buten
 
-α, α, α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C Ziffer 5
+α,α,α-Trichlortoluol (Benzotrichlorid); s. auch α-Chlortoluole in Anhang III C Ziffer 5
 
 2,4,5-Trimethylanilin
 
@@ -396,9 +412,9 @@ Vinylacetat
 
 - 4) Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend.
 
-- 5) Gemische aus α-Chlortoluol, α, α-Dichlortoluol, α, α, α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
+- 5) Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
 
-- 6) Buchen- oder Eichenholzstäube gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
+- 6) Hartholzstäube gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
 
 - 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
 
@@ -414,12 +430,14 @@ Vinylacetat
 
 - 11) Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt:
 
-  - a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 µm weniger als zehn Tage beträgt.
+  - a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt.
 
-  - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 µm weniger als 40 Tage beträgt.
+  - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt.
 
   - c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht.
 
   - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest.
 
-Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 µm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß § 4 der Chemikalienverordnung, BGBl. II Nr. 81/2000, in Verbindung mit Anhang B, Teil 1, Punkt 4.2.1 ChemV, als „Krebserzeugend, Kategorie 1 oder 2“ einzustufen sind, als eindeutig krebserzeugend.
+Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm.
+
+Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß § 4 der Chemikalienverordnung, BGBl. II Nr. 81/2000, in Verbindung mit Anhang B, Teil 1, Punkt 4.2.1 ChemV, als „Krebserzeugend, Kategorie 1 oder 2“ einzustufen sind, als eindeutig krebserzeugend.
