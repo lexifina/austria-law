@@ -44,6 +44,10 @@ Erfassung, Sicherung, Verwaltung und Verwertung von dem Bund verfallenen oder he
 
 Finanzielle Angelegenheiten des Erwerbes und der Verwaltung von Anteilsrechten des Bundes an Gesellschaften und an Genossenschaften, soweit sie sich unmittelbar auf den Bundeshaushalt auswirken.
 
+Verwaltung der Anteilsrechte des Bundes an den auf Grund des Poststrukturgesetzes, BGBl. Nr. 201/1996, eingerichteten Gesellschaften.
+
+Angelegenheiten der ÖIAG und deren Beteiligungen.
+
 - 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen.
 
 - 8. Finanzielle Kriegsschadensangelegenheiten einschließlich der Rückstellungs- und Rückgabeangelegenheiten.

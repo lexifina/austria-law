@@ -8,7 +8,7 @@ D. BUNDESMINISTERIUM FÜR ARBEIT UND SOZIALES
 
 - 2. Angelegenheiten der Sozialversicherung einschließlich der Arbeitslosenversicherung.
 
-- 3. Angelegenheiten des Arbeitsrechts, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Justiz, des Bundesministeriums für wirtschaftliche Angelegenheiten oder des Bundesministeriums für öffentliche Wirtschaft und Verkehr fallen, mit Ausnahme des Arbeitnehmerschutzes im Bergbau und in Verkehrsbetrieben.
+- 3. Angelegenheiten des Arbeitsrechts, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Justiz, des Bundesministeriums für wirtschaftliche Angelegenheiten oder des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen, mit Ausnahme des Arbeitnehmerschutzes im Bergbau und in Verkehrsbetrieben.
 
 Dazu gehören insbesondere auch:
 

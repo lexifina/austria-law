@@ -82,7 +82,7 @@ Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
 
 Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delegation bei der OECD in Paris.
 
-- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für öffentliche Wirtschaft und Verkehr fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
+- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
 
 - 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes.
 

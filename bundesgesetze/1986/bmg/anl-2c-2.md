@@ -2,7 +2,7 @@
 
 ### C. BUNDESMINISTERIUM FÜR WIRTSCHAFTLICHE ANGELEGENHEITEN
 
-- 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für öffentliche Wirtschaft und Verkehr und des Bundesministeriums für Arbeit und Soziales fallen.
+- 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft, Verkehr und Kunst und des Bundesministeriums für Arbeit und Soziales fallen.
 
 Dazu gehören insbesondere auch:
 
@@ -90,7 +90,7 @@ Enteignung zum Zweck der Assanierung und andere Assanierungsmaßnahmen.
 
 Bautechnische Angelegenheiten des Zivilschutzes sowie der Raum- und Landesplanung.
 
-- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Forschung und Kunst fallen.
+- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen.
 
 Dazu gehören insbesondere auch:
 
@@ -110,7 +110,7 @@ Angelegenheiten aller anderen technischen Prüf- und Sicherheitszeichen mit Ausn
 
 - 27. Vermarkung und Vermessung der Staatsgrenzen.
 
-- 28. Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für öffentliche Wirtschaft und Verkehr fallen.
+- 28. Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen.
 
 - 29. Angelegenheiten des Ingenieur- und Ziviltechnikerwesens einschließlich der Angelegenheiten ihrer beruflichen Vertretungen.
 
