@@ -22,4 +22,6 @@ MULTILATERALE ENTWICKLUNGSBANKEN
 
 - 8. Karibische Entwicklungsbank;
 
-- 9. Europäische Bank für Wiederaufbau und Entwicklung.
+- 9. Europäische Bank für Wiederaufbau und Entwicklung;
+
+- 10. der Europäische Investitionsfonds.
