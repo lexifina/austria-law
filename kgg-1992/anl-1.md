@@ -92,6 +92,10 @@ TARIFPOST 6 Reisedokumente
 
 Reisepaß ohne Rücksicht auf deren Anzahl .......... 200 S
 
+(3) Verlängerung der Gültigkeitsdauer eines
+
+Fremdenpasses oder eines Konventionsdokuments ..... 200 S
+
 TARIFPOST 7 Sichtvermerke
 
 (1) Erteilung eines befristeten Sichtvermerkes in
@@ -124,7 +128,15 @@ ein Reisedokument
 
 - 9. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
 
-- 10. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
+- 10. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung,
+
+- 11. für folgende Angehörige eines österreichischen Staatsbürgers oder eines in Österreich zum Aufenthalt berechtigten EWR-Bürgers, die selbst nicht österreichische Staatsbürger oder EWR-Bürger sind:
+
+  - a) für seinen Ehegatten sowie die Verwandten in absteigender Linie, die noch nicht 21 Jahre alt sind oder denen Unterhalt gewährt wird,
+
+  - b) für seine Verwandten und die Verwandten seines Ehegatten in aufsteigender Linie, denen er Unterhalt gewährt.
+
+EWR-Bürger sind Fremde, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
 
 TARIFPOST 8 Vidierungen
 
