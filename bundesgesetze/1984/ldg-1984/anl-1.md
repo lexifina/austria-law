@@ -192,7 +192,7 @@ Abschluß der theologischen Hoch-
 
 schulstudien ersetzt.
 
-3. Lehrer an Volksschulen Lehramtsprüfung an einer
+3. Lehrer an Volksschulen (1) Lehramtsprüfung an einer
 
 Pädagogischen Akademie nach
 
@@ -212,7 +212,109 @@ Fassung des Bundesgesetzes BGBl.
 
 Nr. 365/1982.
 
-4. Religionslehrer an Lehramtsprüfung an einer
+(2) Das Erfordernis des Abs. 1
+
+wird ersetzt durch
+
+a) Lehramtsprüfung für
+
+Volksschulen an einer
+
+Pädagogischen Akademie
+
+nach Absolvierung eines
+
+viersemestrigen
+
+Studienganges für das
+
+Lehramt an Volksschulen
+
+gemäß § 119 des
+
+Schulorganisationsgesetzes
+
+in der vor dem Inkrafttreten
+
+des Bundesgesetzes BGBl.
+
+Nr. 365/1982 geltenden
+
+Fassung oder Lehrbefähigung
+
+für Volksschulen, gemeinsam
+
+mit
+
+b) Zusatzausbildung und
+
+-prüfung über die Bereiche
+
+aa) „Lebende Fremdsprache''
+
+und
+
+bb) „Vorschulstufe'' oder
+
+„Allgemeine
+
+Sonderpädagogik''
+
+im Ausmaß des Lehrstoffes im
+
+Lehrplan der Pädagogischen
+
+Akademien (Studiengang für
+
+das Lehramt an Volksschulen
+
+gemäß Verordnung des
+
+Bundesministers für
+
+Unterricht, Kunst und Sport
+
+BGBl. Nr. 17/1986).
+
+(3) Der erfolgreiche Abschluß
+
+von Studienveranstaltungen, die
+
+spätestens zu Beginn des
+
+Sommersemesters 1989 begonnen
+
+haben und spätestens bis zum Ende
+
+des Schuljahres 1988/89
+
+abgeschlossen worden sind, in den
+
+Bereichen
+
+aa) „Lebende Fremdsprache''
+
+und
+
+bb) „Vorschulstufe'' oder
+
+„Allgemeine
+
+Sonderpädagogik''
+
+an Pädagogischen Akademien und
+
+Pädagogischen Instituten in einem
+
+dem Abs. 2 lit. b entsprechenden
+
+Ausmaß ersetzt das betreffende
+
+Ernennungserfordernis des
+
+Abs. 2 lit. b.
+
+4. Religionslehrer an (1) Lehramtsprüfung an einer
 
 Volksschulen Religionspädagogischen Akademie
 
@@ -240,6 +342,88 @@ Hochschulstudien im Sinne des
 
 Hochschul-Studiengesetzes.
 
+(2) Das Erfordernis des Abs. 1
+
+wird ersetzt durch
+
+a) Lehramtsprüfung an einer
+
+Religionspädagogischen
+
+Akademie nach Absolvierung
+
+eines viersemestrigen
+
+Studienganges für das
+
+Lehramt an Volksschulen
+
+im Sinne des § 119 des
+
+Schulorganisationsgesetzes
+
+in der vor dem Inkrafttreten
+
+des Bundesgesetzes BGBl.
+
+Nr. 365/1982 geltenden
+
+Fassung
+
+oder
+
+die erfolgreiche Ablegung
+
+der Reifeprüfung an einer
+
+höheren Schule und die der
+
+Verwendung entsprechende
+
+Lehrbefähigung
+
+gemeinsam mit
+
+b) Zusatzausbildung und
+
+-prüfung über ergänzende
+
+Bereiche zur Ausbildung
+
+zum Religionslehrer an
+
+Volksschulen gemäß lit. a in
+
+einem der Z 3 Abs. 2 lit. b
+
+vergleichbaren Ausmaß.
+
+(3) Der erfolgreiche Abschluß
+
+von Studienveranstaltungen, die
+
+spätestens zu Beginn des Sommersemesters 1989 begonnen
+
+haben und spätestens bis zum Ende
+
+des Schuljahres 1988/89
+
+abgeschlossen worden sind, in den
+
+ergänzenden Bereichen gemäß Abs. 2
+
+lit. b an Religionspädagogischen
+
+Akademien und Religionspädagogischen
+
+Instituten in einem dem Abs. 2
+
+lit. b entsprechenden Ausmaß
+
+ersetzt das betreffende
+
+Ernennungserfordernis des Abs. 2 lit. b.
+
 - 3. VERWENDUNGSGRUPPE L 2a 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
@@ -248,25 +432,27 @@ Verwendung: Erfordernis:
 
 Lehrer an Volksschulen, Haupt- Lehramtsprüfung für Volksschulen
 
-schulen, Sonderschulen, Polytech- an einer Pädagogischen Akademie,
+schulen, Sonderschulen, Poly- an einer Pädagogischen Akademie,
 
-nischen Lehrgängen und hauswirt- Lehramtsprüfung an einer Reli-
+technischen Lehrgängen und haus- Lehramtsprüfung an einer Reli-
 
-schaftlichen Berufsschulen, so- gionspädagogischen Akademie oder
+wirtschaftlichen Berufsschulen, gionspädagogischen Akademie oder
 
-weit sie nicht die Erfordernisse Lehrbefähigung für Volksschulen.
+soweit sie nicht die Erforder- Lehrbefähigung für Volksschulen.
 
-für die Verwendungsgruppe Dieses Erfordernis wird ersetzt:
+nisse für die Verwendungsgruppe Dieses Erfordernis wird ersetzt:
 
-L 2a 2 oder für eine höhere 1. Bei Religionslehrern durch die
+L 2a 2 oder für eine höhere Ver- 1. Bei Religionslehrern durch
 
-Verwendungsgruppe erfüllen. erfolgreiche Ablegung der
+wendungsgruppe erfüllen. die erfolgreiche Ablegung
 
-Reifeprüfung an einer höheren
+der Reifeprüfung an einer
 
-Schule und die der Verwendung
+höheren Schule und die der
 
-entsprechende Lehrbefähigung;
+Verwendung entsprechende
+
+Lehrbefähigung;
 
 2. bei Lehrern für Fremdsprachen
 
