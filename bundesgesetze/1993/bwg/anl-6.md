@@ -84,7 +84,15 @@ V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT
 
 - 15. Außerordentliche Erträge
 
+darunter:
+
+Entnahmen aus dem Fonds für allgemeine Bankrisiken
+
 - 16. Außerordentliche Aufwendungen
+
+darunter:
+
+Zuweisungen zum Fonds für allgemeine Bankrisiken
 
 ---------------------------------------------------------------------
 
