@@ -8,7 +8,7 @@
 
 - 1. Bildungs- und Lehraufgabe:
 
-Es gilt die im ersten Abschnitt dieses Lehrplans angeführte Bildungs- und Lehraufgabe.
+Siehe Anlage 2.
 
 - 2. Didaktische Grundsätze:
 
@@ -16,7 +16,9 @@ Es gelten sinngemäß und in analoger Interpretation die im zweiten Abschnitt di
 
 An berufsbildenden höheren Schulen für Berufstätige soll auch die Familiensituation der Schülerinnen und Schüler/Studierenden, die zum Teil selbst schon Eltern sind, Beachtung finden.
 
-- 3. Ziele, Themenbereiche und an den Zielen orientierte Einzelthemen (Lehrstoff):
+- 3. Ziele, Themenbereiche und an den Zielen orientierte Einzelthemen
+
+(Lehrstoff):
 
 Es gelten die im dritten und vierten Abschnitt dieses Lehrplans angeführten Ziele, Themenbereiche und an den Zielen orientierte Einzelthemen.
 
