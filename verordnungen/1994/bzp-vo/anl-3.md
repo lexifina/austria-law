@@ -1,67 +1,63 @@
-Anlage 3
+### Anlage 3
 
-------------
+1. Ergänzender Prüfungsstoff für den Nachweis der fachlichen Eignung für das mit Personenkraftwagen betriebene Mietwagen- und das Taxi-Gewerbe sowie für das mit Omnibussen ausgeübte Gästewagen-Gewerbe für Inhaber eines Nachweises der fachlichen Eignung zum Personenkraftverkehrsunternehmer:
 
-- 1. Ergänzender Prüfungsstoff für den Nachweis der fachlichen
+- a) Kalkulation unter Berücksichtigung der einschlägigen Tarife (schriftlich),
 
-Eignung für das mit Personenkraftwagen betriebene Mietwagen- und das Taxi-Gewerbe sowie für das mit Omnibussen ausgeübte Gästewagen-Gewerbe für Inhaber eines Nachweises der fachlichen Eignung zum Personenkraftverkehrsunternehmer:
+- b) die Verantwortlichkeit des Verkehrsunternehmers (Art und Grenzen),
 
-  - a) Kalkulation unter Berücksichtigung der einschlägigen Tarife (schriftlich),
+- c) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, des Arbeitszeitrechts und der einschlägigen Kollektivverträge sowie Aufgabe und Arbeitsweise derjenigen, die im Kraftverkehrsgewerbe zur Wahrung der Arbeitnehmerinteressen tätig sind,
 
-  - b) die Verantwortlichkeit des Verkehrsunternehmers (Art und Grenzen),
+- d) Beförderungstarife und bedingungen,
 
-  - c) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge,
+- e) gewerberechtliche Vorschriften einschließlich der BO 1994 und der jeweiligen Landesbetriebsordnung,
 
-  - d) Beförderungstarife und -bedingungen,
+- f) Organisation von Verkehrsdiensten,
 
-  - e) gewerberechtliche Vorschriften einschließlich der BO 1994 und der jeweiligen Landesbetriebsordnung,
+- g) Rechtsvorschriften über den grenzüberschreitenden Personenverkehr,
 
-  - f) Organisation von Verkehrsdiensten,
+- h) Wahl der Fahrzeuge, Genehmigung und Zulassung,
 
-  - g) Rechtsvorschriften über den grenzüberschreitenden Personenverkehr,
+- i) Normen für die Instandhaltung der Fahrzeuge,
 
-  - h) Wahl der Fahrzeuge, Genehmigung und Zulassung,
+- j) Funk- und Fernmeldewesen.
 
-  - i) Normen für die Instandhaltung der Fahrzeuge,
+2. Ergänzender Prüfungsstoff für den Nachweis der fachlichen Eignung für den Personenkraftverkehr für Inhaber eines Befähigungsnachweises für das mit Personenkraftwagen betriebene Mietwagen- und das Taxi-Gewerbe sowie für das mit Omnibussen ausgeübte Gästewagen-Gewerbe:
 
-  - j) Funk- und Fernmeldewesen.
+- a) Kalkulation (schriftlich),
 
-- 2. Ergänzender Prüfungsstoff für den Nachweis der fachlichen
+- b) Beförderungsverträge, insbesondere die Verantwortlichkeit des Verkehrsunternehmers (Art und Grenzen), Organisation des Verkehrsunternehmens,
 
-Eignung für den Personenkraftverkehr für Inhaber eines Befähigungsnachweises für das mit Personenkraftwagen betriebene Mietwagen- und das Taxi-Gewerbe sowie für das mit Omnibussen ausgeübte Gästewagen-Gewerbe:
+- c) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, des Arbeitszeitrechts, der einschlägigen Kollektivverträge und EU-Vorschriften sowie Aufgabe und Arbeitsweise derjenigen, die im Kraftverkehrsgewerbe zur Wahrung der Arbeitnehmerinteressen tätig sind,
 
-  - a) Kalkulation (schriftlich),
+- d) Kalkulation,
 
-  - b) Beförderungsverträge, insbesondere die Verantwortlichkeit des Verkehrsunternehmers (Art und Grenzen), Organisation des Verkehrsunternehmens,
+- e) Beförderungstarife, preise und bedingungen,
 
-  - c) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge sowie der einschlägigen EU-Vorschriften,
+- f) Versicherungen,
 
-  - d) Kalkulation,
+- g) Reisebüros,
 
-  - e) Beförderungstarife, -preise und -bedingungen,
+- h) Organisation von Verkehrsdiensten und Aufstellung von Beförderungsplänen,
 
-  - f) Versicherungen,
+- i) gewerberechtliche Vorschriften betreffend den Gelegenheitsverkehr,
 
-  - g) Reisebüros,
+- j) Rechtsvorschriften für den Kraftfahrlinienverkehr,
 
-  - h) Organisation von Verkehrsdiensten und Aufstellung von Beförderungsplänen,
+- k) Bestimmungen, die auf Grund einzelstaatlicher Rechtsvorschriften, gemeinschaftlicher Regeln und internationaler Übereinkommen für den Personenverkehr zwischen den Vertragsparteien des Europäischen Wirtschaftsraumes sowie zwischen diesen und Drittländern gelten,
 
-  - i) gewerberechtliche Vorschriften betreffend den Gelegenheitsverkehr,
+- l) Praxis und Formalitäten beim Grenzübergang, Beförderungspapiere,
 
-  - j) Rechtsvorschriften für den Kraftfahrlinienverkehr,
+- m) Wahl der Fahrzeuge,
 
-  - k) Bestimmungen, die auf Grund einzelstaatlicher Rechtsvorschriften, gemeinschaftlicher Regeln und internationaler Übereinkommen für den Personenverkehr zwischen den Vertragsparteien des Europäischen Wirtschaftsraumes sowie zwischen diesen und Drittländern gelten,
+- n) Genehmigung und Zulassung,
 
-  - l) Praxis und Formalitäten beim Grenzübergang, Beförderungspapiere,
+- o) Normen für die Instandhaltung der Fahrzeuge,
 
-  - m) Wahl der Fahrzeuge,
+- p) Pflichten des Zulassungsbesitzers bzw. Fahrzeuglenkers nach dem Kraftfahrrecht (KFG 1967, FSG) und dem Straßenpolizeirecht (StVO 1960),
 
-  - n) Genehmigung und Zulassung,
+- q) wichtigste kraftfahrrechtliche und straßenpolizeiliche Vorschriften ausländischer Staaten, soweit sie von österreichischen abweichen,
 
-  - o) Normen für die Instandhaltung der Fahrzeuge,
+- r) Verkehrsgeographie,
 
-  - p) Pflichten des Zulassungsbesitzers bzw. Fahrzeuglenkers nach dem Kraftfahrrecht (KFG 1967) und dem Straßenpolizeirecht (StVO 1960),
-
-  - q) wichtigste kraftfahrrechtliche und straßenpolizeiliche Vorschriften ausländischer Staaten, soweit sie von österreichischen abweichen,
-
-  - r) Verkehrsgeographie.
+- s) Telematikanwendung im Straßenverkehr.

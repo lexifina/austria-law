@@ -1,24 +1,16 @@
-Anlage 1
+### Anlage 1
 
-------------
+## Prüfungsstoff für den Nachweis der fachlichen Eignung für den Personenkraftverkehr
 
-Prüfungsstoff für den Nachweis der fachlichen Eignung für den
+1. Sachgebiete, deren Kenntnis einer schriftlichen Prüfung zu unterziehen ist:
 
-Personenkraftverkehr
+- a) Kalkulation und Umsatzsteuerberechnung,
 
-- 1. Sachgebiete, deren Kenntnis einer schriftlichen Prüfung zu
+- b) kaufmännische Buchführung,
 
-unterziehen ist:
+- c) Lohnverrechnung.
 
-  - a) Kalkulation und Umsatzsteuerberechnung,
-
-  - b) kaufmännische Buchführung,
-
-  - c) Lohnverrechnung.
-
-- 2. Sachgebiete, deren Kenntnis einer mündlichen Prüfung zu
-
-unterziehen ist:
+2. Sachgebiete, deren Kenntnis einer mündlichen Prüfung zu unterziehen ist:
 
 - 1. Für die Ausübung des Berufs erforderliche Kenntnisse im Zivil-, Handels-, Sozial- und Steuerrecht:
 
@@ -34,19 +26,19 @@ unterziehen ist:
 
   - f) Sozialversicherungsrecht,
 
-  - g) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge sowie der einschlägigen EU-Vorschriften,
+  - g) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektiverträge und EU-Vorschriften sowie Aufgabe und Arbeitsweise derjenigen, die im Kraftverkehrsgewerbe zur Wahrung der Arbeitnehmerinteressen tätig sind,
 
   - h) Steuerrecht;
 
-- 2. kaufmännische und finanzielle Verwaltung des Betriebes:
+- 2. kaufmännische und finanzielle Führung des Unternehmens:
 
   - a) Zahlungs- und Finanzierungsmodalitäten,
 
   - b) Kalkulation,
 
-  - c) Beförderungstarife, -preise und -bedingungen,
+  - c) Beförderungstarife, preise und bedingungen,
 
-  - d) kaufmännische Buchführung,
+  - d) kaufmännische Buchführung und Grundzüge der Bilanzierung,
 
   - e) Versicherungen,
 
@@ -58,7 +50,9 @@ unterziehen ist:
 
   - i) Marketing,
 
-  - j) Mitarbeiterführung und Personalmanagement;
+  - j) Mitarbeiterführung und Personalmanagement,
+
+  - k) Telematikanwendung im Straßenverkehr;
 
 - 3. fachspezifische Vorschriften:
 
@@ -92,7 +86,7 @@ unterziehen ist:
 
   - a) Rechts- und Verwaltungsvorschriften für den Straßenverkehr,
 
-  - b) Pflichten des Zulassungsbesitzers bzw. Fahrzeuglenkers nach dem Kraftfahrrecht (KFG 1967) und dem Straßenpolizeirecht (StVO 1960), zuständige Behörden,
+  - b) Pflichten des Zulassungsbesitzers bzw. Fahrzeuglenkers nach dem Kraftfahrrecht (KFG 1967, FSG) und dem Straßenpolizeirecht (StVO 1960), zuständige Behörden,
 
   - c) wichtigste kraftfahrrechtliche und straßenpolizeiliche Vorschriften ausländischer Staaten, sofern sie von österreichischen abweichen,
 

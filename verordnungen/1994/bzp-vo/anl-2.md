@@ -1,12 +1,8 @@
-Anlage 2
+### Anlage 2
 
-------------
+## Prüfungsstoff für das mit Personenkraftwagen betriebene Mietwagen- und das Taxi-Gewerbe sowie für das mit Omnibussen ausgeübte Gästewagen-Gewerbe, wobei die Fragen entsprechend dem angestrebten Gewerbe anzupassen sind.
 
-Prüfungsstoff für das mit Personenkraftwagen betriebene Mietwagen- und das Taxi-Gewerbe sowie für das mit Omnibussen ausgeübte Gästewagen-Gewerbe, wobei die Fragen entsprechend dem angestrebten Gewerbe anzupassen sind.
-
-- 1. Sachgebiete, deren Kenntnis einer schriftlichen Prüfung zu
-
-unterziehen ist:
+1. Sachgebiete, deren Kenntnis einer schriftlichen Prüfung zu unterziehen ist:
 
 - 1. Kalkulation, unter Berücksichtigung der einschlägigen Tarife, sowie Umsatzsteuerberechnung,
 
@@ -14,9 +10,7 @@ unterziehen ist:
 
 - 3. Lohnverrechnung.
 
-- 2. Sachgebiete, deren Kenntnis einer mündlichen Prüfung zu
-
-unterziehen ist:
+2. Sachgebiete, deren Kenntnis einer mündlichen Prüfung zu unterziehen ist:
 
 - 1. Für die Ausübung des Berufs erforderliche Kenntnisse im Zivil-, Handels-, Sozial- und Steuerrecht:
 
@@ -30,19 +24,19 @@ unterziehen ist:
 
   - e) Sozialversicherungsrecht,
 
-  - f) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge,
+  - f) Arbeitsrecht unter besonderer Berücksichtigung des Arbeitnehmerschutzrechts, insbesondere Arbeitszeitrecht einschließlich der einschlägigen Kollektivverträge sowie die Aufgabe und Arbeitsweise derjenigen, die im Kraftverkehrsgewerbe zur Wahrung der Arbeitnehmerinteressen tätig sind,
 
   - g) Steuerrecht;
 
-- 2. kaufmännische und finanzielle Verwaltung des Betriebes:
+- 2. kaufmännische und finanzielle Führung des Unternehmens:
 
   - a) Kalkulation,
 
   - b) Zahlungs- und Finanzierungsmodalitäten,
 
-  - c) Beförderungstarife, -preise und -bedingungen,
+  - c) Beförderungstarife, preise und bedingungen,
 
-  - d) kaufmännische Buchführung, Fakturierung,
+  - d) kaufmännische Buchführung und Grundzüge der Bilanzierung, Fakturierung,
 
   - e) Betriebsführung,
 
@@ -76,7 +70,7 @@ unterziehen ist:
 
 - 5. Straßenverkehrssicherheit:
 
-  - a) Pflichten des Zulassungsbesitzers bzw. Fahrzeuglenkers nach dem Kraftfahrrecht (KFG 1967) und dem Straßenpolizeirecht (StVO 1960),
+  - a) Pflichten des Zulassungsbesitzers bzw. Fahrzeuglenkers nach dem Kraftfahrrecht (KFG 1967, FSG) und dem Straßenpolizeirecht (StVO 1960),
 
   - b) einschlägige Vorschriften zur Erhöhung der Straßenverkehrssicherheit,
 
