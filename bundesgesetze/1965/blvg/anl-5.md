@@ -30,7 +30,7 @@ Lehrverpflichtungsgruppe V
 
 - 13. (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 228/1972)
 
-- 14. Entwurf- und Modezeichnen an Fachschulen für Damenkleidermacher, für Herrenkleidermacher, für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Wäschewarenerzeuger und für Modisten.
+- 14. (Anm.: Aufgehoben durch Art. III Z 8, BGBl. Nr. 362/1991) Damenkleidermacher, für Herrenkleidermacher, für Damenkleiderkonfektion, für Herrenkleiderkonfektion, für Wäschewarenerzeuger und für Modisten.
 
 - 15. Ergänzende Unterrichtsveranstaltungen an Bildungsanstalten für Kindergärtnerinnen.
 
