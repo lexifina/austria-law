@@ -103,3 +103,39 @@ ____________________
 Zusteller, Datum
 
 Formular 2 zu § 21 Abs. 2 des Zustellgesetzes
+
+DATUM
+
+Verständigung von der elektronischen Zustellung
+
+eines behördlichen elektronischen Dokuments
+
+Absender: ABSENDER
+
+Geschäftszahl: GESCHÄFTSZAHL
+
+Empfänger: NAME | BEZEICHNUNG
+
+Zustellung „mit“ | „ohne“ Zustellnachweis
+
+Das Dokument ist abzuholen bei Ihrem Zustelldienst unter ADRESSE
+
+Versendung der ersten Verständigung erfolgt am DATUM
+
+Versendung der zweiten Verständigung erfolgt am DATUM Ende der einwöchigen Abholfrist am DATUM, 24.00 h
+
+ELEKTRONISCHE SIGNATUR DES ZUSTELLDIENSTES
+
+Wichtige Informationen !
+
+Falls das Dokument in der Zwischenzeit abgeholt wurde, ist diese Verständigung gegenstandslos.
+
+Die Rechtswirkungen der Zustellung, insbesondere der Beginn des Laufes von Rechtsmittelfristen, treten mit dem Zeitpunkt der elektronischen Abholung, spätestens jedoch eine Woche nach dem Tag der Versendung der ersten Verständigung ein. (Dieser Tag sowie das Ende der einwöchigen Abholfrist sind im vorliegenden Formular angegeben.) Stellt sich nachträglich heraus, dass die Verständigung an die dem Zustelldienst bezeichnete Abgabestelle wegen länger dauernder Abwesenheit des Empfängers nicht erfolgreich war, so wird die Zustellung erst an dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
+
+Der Nachweis der Zustellung wird durch Ihre elektronische Signatur beim Abholen des Dokuments erbracht.
+
+Unabhängig vom Eintritt der Zustellwirkung steht Ihnen das Dokument bei Ihrem Zustelldienst unter der angegebenen elektronischen Adresse noch für zwei Wochen nach Ende der einwöchigen Abholfrist gespeichert zur Verfügung.
+
+Formular 7/1 zu den §§ 34 und 36 des Zustellgesetzes
+
+(Anm.: Formular nicht darstellbar)
