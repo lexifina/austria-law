@@ -1,5 +1,9 @@
 Anlage 17
 
----------
+-------------
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+Vorderseite
+
+(Anm.: Anlage 17 (Vorderseite) nicht darstellbar, es wird daher auf
+
+die gedruckte Form des BGBl. verwiesen.)

@@ -1,5 +1,5 @@
 Anlage 8
 
---------
+----------
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage 8 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)

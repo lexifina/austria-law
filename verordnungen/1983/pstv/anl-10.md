@@ -1,5 +1,5 @@
-Anlage 10
+### Anlage 10
 
----------
+-------------
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage 10 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)

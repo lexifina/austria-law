@@ -1,5 +1,9 @@
 Anlage 7
 
---------
+-----------
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+Rückseite
+
+(Anm.: Anlage 7 (Rückseite) nicht darstellbar, es wird daher auf die
+
+gedruckte Form des BGBl. verwiesen.)

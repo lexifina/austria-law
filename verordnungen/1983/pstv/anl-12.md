@@ -1,5 +1,5 @@
-Anlage 12
+### Anlage 12
 
----------
+-------------
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage 12 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
