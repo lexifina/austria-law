@@ -86,7 +86,13 @@ Soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen,
 
   - e) Sammlung und Auswertung von Raum- und Objektdaten der von Bundeseinrichtungen genutzten oder von Gesellschaften des Bundes genutzten Liegenschaften;
 
-  - f) Angelegenheiten des Abschlusses von für die Bundesverwaltung verbindlichen Rahmenverträgen auf dem Gebiet der Beschaffung von Energielieferungen.
+  - f) Angelegenheiten des Abschlusses von für die Bundesverwaltung verbindlichen Rahmenverträgen auf dem Gebiet der Beschaffung von Energielieferungen;
+
+  - g) die Koordination des gesamten Raummanagements des Bundes im In- und Ausland, einschließlich in Bestand genommener Objekte und solcher, die ansonsten in die Verwaltung eines anderen Ressorts fallen;
+
+  - h) die Erarbeitung eines Bedarfsplanes für die gesamte Raumnutzung des Bundes unter Zugrundelegung der Planungen der Fachressorts als Grundlage für die Mietenbudgetierung;
+
+  - i) die Bestimmungen der lit. g und h gelten für das Bundesministerium für Landesverteidigung nur insoweit, als dadurch die Erfüllung der Verpflichtungen gemäß § 23 Bundesimmobiliengesetz BGBl. I Nr. 141/2000 umfasst sind.
 
 Die Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H., der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und der Schönbrunner Tiergartengesellschaft m.b.H., solange der Bund Gesellschafter ist.
 
