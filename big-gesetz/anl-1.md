@@ -298,6 +298,8 @@ GEMEINDE EZ ANMERKUNG
 
 4070
 
+4143
+
 01011 Wieden 7
 
 206
@@ -787,6 +789,10 @@ Krems 796
 90002 Bludenz 1885
 
 Ausland: New York: 11 East 52nd Street, N.Y. 10022
+
+Berlin: Stauffenbergstraße 1/Tiergartenstraße 12-14,
+
+Berlin-Tiergarten
 
 ---------------------------------------------------------------------
 
