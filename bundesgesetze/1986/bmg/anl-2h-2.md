@@ -1,8 +1,6 @@
-Anlage zu § 2
+### Anlage zu § 2
 
--------------
-
-H. BUNDESMINISTERIUM FÜR JUSTIZ
+### H. BUNDESMINISTERIUM FÜR JUSTIZ
 
 - 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
@@ -16,9 +14,9 @@ Vertragsversicherungsrecht.
 
 Kartellrecht.
 
-Personenstandsangelegenheiten, die von Justizbehörden zu
+Angelegenheiten der juristischen Personen des Privatrechts.
 
-vollziehen sind.
+Personenstandsangelegenheiten, die von Justizbehörden zu vollziehen sind.
 
 Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
 

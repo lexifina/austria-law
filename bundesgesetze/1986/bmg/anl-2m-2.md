@@ -44,14 +44,4 @@ der Gemeinnützigen Wohnungsgesellschaft m.b.H. ,Salzachkohle' sowie die Angeleg
 
 - 12. Angelegenheiten des ERP-Fonds.
 
-- 13. Die in den Z 1 bis 12 genannten Angelegenheiten auf folgenden Sachgebieten:
-
-  - a) Straßenbau.
-
-  - b) Angelegenheiten der wirtschaftlich-technischen Forschung.
-
-  - c) Vermarkung und Vermessung der Staatsgrenzen.
-
-  - d) Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens.
-
-  - e) Angelegenheiten des Wasserbaues hinsichtlich der schiffbaren Flüsse Donau und March und der Thaya von der Staatsgrenze in Bernhardsthal bis zur Mündung in die March und sonstiger Wasserstraßen.
+- 13. Verkehrspolitische und schiffahrtsspezifische Angelegenheiten des Wasserbaues hinsichtlich Wasserstraßen; verkehrspolitische Angelegenheiten des Straßenbaus.
