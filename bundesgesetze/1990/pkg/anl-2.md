@@ -140,17 +140,49 @@ PASSIVA
 
 I. Deckungsrückstellung
 
-- 1. für Anwartschaften
+- 1. mit Mindestertragsgarantie
 
-  - a) Arbeitgeberanteil
+  - a) für Anwartschaften
 
-  - b) Arbeitnehmeranteil
+    - aa) Arbeitgeberanteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
 
-- 2. für laufende Leistungen
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
 
-  - a) Arbeitgeberanteil
+    - cc) Arbeitnehmeranteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
 
-  - b) Arbeitnehmeranteil
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
+
+  - b) für laufende Leistungen
+
+    - aa) Arbeitgeberanteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
+
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3
+
+    - cc) Arbeitnehmeranteil ohne Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
+
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gemäß § 2 Abs. 2 und 3 durch den Arbeitgeber
+
+- 2. ohne Mindestertragsgarantie
+
+  - a) für Anwartschaften
+
+    - aa) Arbeitgeberanteil ohne unbeschränkte Nachschusspflicht
+
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht
+
+    - cc) Arbeitnehmeranteil ohne unbeschränkte Nachschusspflicht des Arbeitgebers
+
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers
+
+  - b) für laufende Leistungen
+
+    - aa) Arbeitgeberanteil ohne unbeschränkte Nachschusspflicht
+
+    - bb) Arbeitgeberanteil mit unbeschränkter Nachschusspflicht
+
+    - cc) Arbeitnehmeranteil ohne unbeschränkte Nachschusspflicht des Arbeitgebers
+
+    - dd) Arbeitnehmeranteil mit unbeschränkter Nachschusspflicht des Arbeitgebers
 
 II. Schwankungsrückstellung
 

@@ -90,6 +90,14 @@ G. Passiva der Veranlagungs- und Risikogemeinschaften
 
 I. Deckungsrückstellung
 
+- 1. Deckungsrückstellung mit Mindestertragsgarantie
+
+  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gem. § 2 Abs. 2 und 3
+
+- 2. Deckungsrückstellung ohne Mindestertragsgarantie
+
+  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers
+
 II. Schwankungsrückstellung
 
 III. Verbindlichkeiten
