@@ -1,13 +1,17 @@
-Anlage 1
-
-------------
+### Anlage 1
 
 Stimmzettel für die Wahl der
 
-- - Klassensprecher/Jahrgangssprecher und deren Stellvertreter
+- – Klassensprecher/Jahrgangssprecher und deren Stellvertreter
 
-- - Abteilungssprecher und deren Stellvertreter
+- – Vertreter der Klassensprecher und deren Stellvertreter
 
-- - Tagessprecher und deren Stellvertreter
+- – Abteilungssprecher und deren Stellvertreter
 
-(Anm.: Anlage 1 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+- – Tagessprecher und deren Stellvertreter
+
+| Name des Kandidaten/der Kandidatin | Wahlpunkte |
+
+| 2 |
+
+| 1 |
