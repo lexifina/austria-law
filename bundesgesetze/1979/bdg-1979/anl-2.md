@@ -1,8 +1,6 @@
-Anlage 2
+### Anlage 2
 
-AUSBILDUNGS- UND PRÜFUNGSVORSCHRIFTEN, DIE GEMÄSS § 234 ABS. 1 ALS
-
-BUNDESGESETZE WEITER ANZUWENDEN SIND
+## AUSBILDUNGS- UND PRÜFUNGSVORSCHRIFTEN, DIE GEMÄSS § 234 ABS. 1 ALS BUNDESGESETZE WEITER ANZUWENDEN SIND
 
 - 1. Physikatsprüfung, RGBl. Nr. 37/1873 in der Fassung RGBl. Nr. 139/1873, 8/1875 und 126/1875 sowie BGBl. Nr. 60/1923, 100/1947 und 294/1986,
 
@@ -12,11 +10,11 @@ BUNDESGESETZE WEITER ANZUWENDEN SIND
 
 - 4. Tierärztliche Physikatsprüfung, BGBl. Nr. 215/1949 in der Fassung BGBl. Nr. 56/1952,
 
-- 5. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Leitende Beamte)”, JABl. Nr. 20/1956
+- 5. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Leitende Beamte)“, JABl. Nr. 20/1956
 
-- 6. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Eingeteilte Beamte)”, JABl. Nr. 21/1956,
+- 6. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Eingeteilte Beamte)“, JABl. Nr. 21/1956,
 
-- 7. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Dienstführende Beamte)”, JABl. Nr. 22/1956,
+- 7. Prüfung für den Dienstzweig „Justizwache und Dienst der Jugenderzieher an Justizanstalten (Dienstführende Beamte)“, JABl. Nr. 22/1956,
 
 - 8. Prüfung für den gehobenen sozialen Betreuungsdienst, BGBl. Nr. 9/1971,
 
@@ -32,7 +30,7 @@ BUNDESGESETZE WEITER ANZUWENDEN SIND
 
 - 14. Prüfung für den höheren schulpsychologischen Dienst, BGBl. Nr. 161/1973,
 
-- 15. Zollwache-Ausbildungs- und Prüfungsordnung, BGBl. Nr. 285/1973, in der Fassung BGBl. Nr. 449/1973 und 408/1986, ausgenommen die Ausbildung und Prüfung für die Verwendungsgruppe W 1 (Zollwache),
+- 15. (Anm.: aufgehoben durch BGBl. I Nr. 130/2003)
 
 - 16. Ausbildung und Prüfung für den Zollfachdienst, BGBl. Nr. 286/1973,
 
