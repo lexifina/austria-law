@@ -2,7 +2,7 @@ Anlage 2
 
 AUSBILDUNGS- UND PRÜFUNGSVORSCHRIFTEN, DIE GEMÄSS
 
-§ 186 ABS. 1 ALS BUNDESGESETZE WEITER ANZUWENDEN SIND
+§ 233 ABS. 1 ALS BUNDESGESETZE WEITER ANZUWENDEN SIND
 
 ----------------------------------+----------------------------------
 
@@ -23,14 +23,6 @@ Fachbeamte der Gerichtskanzlei; Fassung RGBl. Nr. 12/1909 und
 Grundbuchsführerprüfung; RGBl. Nr. 42/1915
 
 Erste Kanzleiprüfung
-
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
 
 ... (Anm.: Gegenstandslos)
 
@@ -59,14 +51,6 @@ genommen für Prüfungen im
 Bereich der Verwendungsgrup-
 
 pe A)
-
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
 
 Prüfung für den Dienst- Amtsblatt der österreichi-
 
@@ -100,14 +84,6 @@ Beamte)"
 
 Militärärztlicher Dienst BGBl. Nr. 43/1960
 
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
-
 ... (Anm.: Gegenstandslos)
 
 Militärveterinärprüfung BGBl. Nr. 250/1961
@@ -134,14 +110,6 @@ ungsdienst
 
 ... (Anm.: Gegenstandslos)
 
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
-
 Rechtskundiger und höherer BGBl. Nr. 345/1971
 
 technischer Dienst im Patent-
@@ -165,14 +133,6 @@ und Vermessungswesen
 Fachlicher Vermessungs- BGBl. Nr. 257/1972
 
 dienst
-
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
 
 Höherer auswärtiger Dienst BGBl. Nr. 398/1972
 
@@ -206,14 +166,6 @@ Gerichtsvollzieherfach- BGBl. Nr. 507/1973 in der
 
 prüfung Fassung BGBl. Nr. 381/1975
 
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
-
 ... (Anm.: Gegenstandslos)
 
 Steueraufsichtsdienst BGBl. Nr. 303/1974
@@ -246,14 +198,6 @@ Gehobener Finanzdienst BGBl. Nr. 37/1975
 
 Finanzprokuratursdienst BGBl. Nr. 38/1975
 
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
-
 ... (Anm.: Gegenstandslos)
 
 Höherer technischer Finanz- BGBl. Nr. 131/1975
@@ -285,14 +229,6 @@ im Bereich der Post- und Tele-
 graphenverwaltung
 
 ... (Anm.: Gegenstandslos)
-
-----------------------------------+----------------------------------
-
-Ausbildungs- beziehungsweise
-
-Prüfungsvorschrift für verlautbart in
-
-----------------------------------+----------------------------------
 
 Gehobener Bodenschätzungs- BGBl. Nr. 548/1975
 
