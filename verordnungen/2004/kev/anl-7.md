@@ -1,0 +1,53 @@
+Anlage 7
+
+Erhebungsbereich: Kennzahlen zu Mitarbeitern und Investitionen im
+
+Telekommunikationssektor
+
+____________________________________________________________________
+
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+
+Einheit zeitraum Detaillierungen
+
+____________________________________________________________________
+
+Mitarbeiter (in Anzahl Vierteljährlich Unterschieden in
+
+Ganztagskräften) eigene
+
+Mitarbeiter sowie
+
+Leasingpersonal
+
+und freie
+
+Mitarbeiter
+
+____________________________________________________________________
+
+Investitionen in Euro Jährlich
+
+technische
+
+Infrastruktur
+
+____________________________________________________________________
+
+Investitionen in Euro Jährlich
+
+Frequenzen
+
+____________________________________________________________________
+
+Investitionen in Euro Jährlich
+
+Vertrieb und
+
+Kundenservice
+
+(Call Center,
+
+Shops)
+
+____________________________________________________________________
