@@ -12,7 +12,7 @@ KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
 
   - b) Indossamentverbindlichkeiten aus weitergegebenen Wechseln;
 
-  - c) Bürgschaften (einschließlich „stand by letters of credit'', die als finanzielle Garantie für Kredite und Wertpapiere dienen) und Garantien für Aktivposten;
+  - c) Bürgschaften und Garantien für solche Aktivposten (einschließlich „standby letters of credit'', die als finanzielle Garantie für Kredite und Wertpapiere dienen sowie Wechsel- und Scheckeinlösungsgarantien);
 
   - d) Bestellung von Sicherheiten für fremde Verbindlichkeiten;
 
@@ -28,9 +28,9 @@ KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
 
 - 2. Mittleres Kreditrisiko:
 
-  - a) Ausgestellte und bestätigte Dokumentenakkreditive, sofern sie nicht Posten mit unterdurchschnittlichem Kreditrisiko darstellen;
+  - a) Ausgestellte und bestätigte Akkreditive, sofern sie nicht Posten mit unterdurchschnittlichem Kreditrisiko darstellen;
 
-  - b) Erfüllungsgarantien (einschließlich der Bietungsgarantien, Zoll- und Steuerbürgschaften) und andere als in Z 1 lit. c genannte Garantien, auch wenn diese in Form eines „stand by letters'' erstellt werden;
+  - b) Erfüllungsgarantien (einschließlich der Bietungs-, Anzahlungs-, Zahlungs- und Kaufpreisgarantien, Zoll- und Steuerbürgschaften) und andere als in Z 1 lit. c genannte Garantien und Bürgschaften, auch wenn diese in Form eines „standby letters of credit'' erstellt werden;
 
   - c) Pensionsgeschäfte gemäß § 50 Abs. 3 und 5;
 
