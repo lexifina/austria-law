@@ -8,7 +8,7 @@ Artikel I
 
 (1) Anstellungs- oder Definitivstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den vor dem Inkrafttreten der Anlage geltenden Bestimmungen erfüllt wurden, gelten auch nach den neuen Rechtsvorschriften als erfüllt, wenn die betreffende Verwendung in der Anlage nicht mehr vorgesehen ist.
 
-(2) Ernennungen in die Verwendungsgruppen L 2b 3 und L 2b 2 sind nicht mehr zulässig.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
 
 (3) Lehrer an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
 
