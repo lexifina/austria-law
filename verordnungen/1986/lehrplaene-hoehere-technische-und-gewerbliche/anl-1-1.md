@@ -46,7 +46,7 @@ Wirtschaftskunde ........ 2 2 - - - 4 (III)
 
 Rechtskunde und
 
-Staatsbürgerkunde ....... - - - 2 2 4 III
+Politische Bildung ...... - - - 2 2 4 III
 
 7. Betriebswirtschaft *1) .. 3 2 2 3 3 13 I
 
@@ -114,7 +114,7 @@ Eintritt in den III. und V. Jahrgang.
 
 Wochenstunden Lehrver-
 
-Freigegenstände pflich-
+Freigegenstände *5) pflich-
 
 Jahrgang tungs-
 
@@ -134,7 +134,7 @@ Aktuelle Fachgebiete
 
 --------------------------------------------------------------------
 
-Unverbindliche Übungen
+Unverbindliche Übungen *5)
 
 --------------------------------------------------------------------
 
@@ -142,7 +142,7 @@ Leibesübungen ...... (bis zu) 2 2 2 2 2 (IVa)
 
 --------------------------------------------------------------------
 
-Förderunterricht
+Förderunterricht *5)
 
 --------------------------------------------------------------------
 
@@ -194,7 +194,7 @@ Siehe Anlage 1.
 
 Siehe Anlage 1.
 
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe:
 
@@ -250,7 +250,7 @@ Arbeitnehmerrecht:
 
 Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner; Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Aushangpflicht; Sozialversicherung). Schutz geistigen Eigentums.
 
-Staatsbürgerkunde:
+Politische Bildung:
 
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Verfassungen bedeutender Staaten; internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Europäische Integration; zwischenstaatliche Organisationen.
 
@@ -1303,3 +1303,5 @@ Siehe Anlage 1.
 *3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 
 *4) Als Kurs für einen oder mehrere Jahrgänge (auch mehrere Abteilungen) - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+
+*5) Siehe Anlage 1, Abschnitt Ia.

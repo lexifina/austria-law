@@ -76,7 +76,7 @@ Gesamtwochenstundenzahl ... 36 36 36 36 144
 
 Wochenstunden Lehrver-
 
-Freigegenstände Summe pflich-
+Freigegenstände *4) Summe pflich-
 
 je Semester tungs-
 
@@ -88,7 +88,7 @@ Aktuelle Fachgebiete ......... 2 2 2 2 I-VI
 
 --------------------------------------------------------------------
 
-Förderunterricht
+Förderunterricht *4)
 
 --------------------------------------------------------------------
 
@@ -909,3 +909,5 @@ Siehe Anlage 3.
 *2) Als Kurs für ein oder mehrere Semester, gemeinsam durch einen Teil des Semesters. Der Förderunterricht kann bei Bedarf je Semester insgesamt für jeweils 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
 
 *3) Lehrverpflichtungsgruppe wie der entsprechende Pflichtgegenstand.
+
+*4) Siehe Anlage 3, Abschnitt Ia.

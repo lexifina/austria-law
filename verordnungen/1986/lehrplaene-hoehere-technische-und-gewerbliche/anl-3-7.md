@@ -66,7 +66,7 @@ unterrichtsfreien Zeit
 
 Wochenstunden Lvpfl.-
 
-Freigegenstände Semester Summe Gruppe
+Freigegenstände *2) Semester Summe Gruppe
 
 1. 2. 3. 4.
 
@@ -84,7 +84,7 @@ VI)
 
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen
+Unverbindliche Übungen *2)
 
 ---------------------------------------------------------------------
 
@@ -92,7 +92,7 @@ Leibesübungen ...................... 2 2 2 2 8 (IVa)
 
 ---------------------------------------------------------------------
 
-Förderunterricht
+Förderunterricht *2)
 
 ---------------------------------------------------------------------
 
@@ -923,3 +923,5 @@ Siehe Anlage 3.
 ---------------------------------------------------------------------
 
 *1) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
+
+*2) Siehe Anlage 3, Abschnitt Ia.

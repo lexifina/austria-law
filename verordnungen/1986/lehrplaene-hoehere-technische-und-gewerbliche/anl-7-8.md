@@ -74,7 +74,7 @@ II. Jahrgang.
 
 Wochenstunden Lvpfl.
 
-Freigegenstände Jahrgang Summe Gruppe
+Freigegenstände *2) Jahrgang Summe Gruppe
 
 I. II.
 
@@ -88,7 +88,7 @@ Datenverarbeitung ..................... 2 2 4 I
 
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen
+Unverbindliche Übungen *2)
 
 ---------------------------------------------------------------------
 
@@ -106,7 +106,7 @@ VI)
 
 ---------------------------------------------------------------------
 
-Förderunterricht *1)
+Förderunterricht *1) *2)
 
 ---------------------------------------------------------------------
 
@@ -1561,3 +1561,5 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 --------------------------------------------------------------------
 
 *1) Als Kurs für einen oder mehrere Jahrgänge - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang insgesamt zweimal für eine Kursdauer von jeweils höchstens acht Wochen eingerichtet werden.
+
+*2) Siehe Anlage 7, Abschnitt Ia.

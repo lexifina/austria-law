@@ -34,7 +34,7 @@ I. II. III. IV.
 
 Rechtskunde und
 
-Staatsbürgerkunde ............... - - 2 - 2 III
+Politische Bildung .............. - - 2 - 2 III
 
 7. Mathematik und angewandte
 
@@ -80,7 +80,7 @@ Gesamtstundenzahl ... 25 25 25 25 100
 
 Wochenstunden Lvpfl.-
 
-Freigegenstände Jahrgang Summe Gruppe
+Freigegenstände *5) Jahrgang Summe Gruppe
 
 I. II. III. IV.
 
@@ -96,7 +96,7 @@ VI)
 
 Wochenstunden Lvpfl.-
 
-Förderunterricht Jahrgang Summe Gruppe
+Förderunterricht *5) Jahrgang Summe Gruppe
 
 I. II. III. IV.
 
@@ -152,7 +152,7 @@ Siehe Anlage 2.
 
 Siehe Anlage 2.
 
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Siehe Anlage 2.
 
@@ -947,3 +947,5 @@ Radio- und Fernsehmechaniker.
 *3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 
 *4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
+
+*5) Siehe Anlage 2, Abschnitt Ia.

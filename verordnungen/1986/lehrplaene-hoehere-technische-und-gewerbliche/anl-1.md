@@ -2,11 +2,13 @@ Anlage 1
 
 ------------
 
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
 
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
 
-LEHRANSTALTEN
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN
+
+LEHRANSTALTEN MIT AUSNAHME DER HÖHEREN LEHRANSTALT FÜR TOURISMUS
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -21,6 +23,30 @@ Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beoba
 Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
 
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden. Er soll seine physische und psychische Gesundheit und seine Leistungsfähigkeit durch gesunde Bewegung und Haltung sowie durch Betätigung in Spiel und Sport fördern.
+
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+
+Soweit in der Stundentafel ein schulautonomer Pflichtgegenstandsbereich vorgesehen ist, kann im Rahmen der schulautonomen Lehrplanbestimmungen
+
+- 1. ein zusätzlicher Pflichtgegenstand mit zwei Wochenstunden je Jahrgang,
+
+- 2. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Jahrgang oder
+
+- 3. ein zusätzlicher Pflichtgegenstand mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Jahrgang
+
+vorgesehen werden. Die schulautonomen Lehrplanbestimmungen können für alle Jahrgänge oder nur für einzelne Jahrgänge erlassen werden. Wenn ein zusätzlicher Pflichtgegenstand vorgesehen wird, tritt in den Amtsschriften dessen Bezeichnung an die Stelle des Begriffes „Schulautonomer Pflichtgegenstandsbereich''.
+
+Bei der Erstellung der Bildungs- und Lehraufgabe, des Lehrstoffes und der didaktischen Grundsätze dieses zusätzlichen Pflichtgegenstandes im schulautonomen Pflichtgegenstandsbereich sind die Richtlinien gemäß Abschnitt IV zu beachten.
+
+Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpunktes vorsehen, ist der jeweils an der Schule zu führende Ausbildungsschwerpunkt durch schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern der Schulgemeinschaftsausschuß den Ausbildungsschwerpunkt nicht festlegt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+
+Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+
+Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
+
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Unterrichtsgegenstände vorgesehen werden, für die dieser Lehrplan keinen Lehrstoff enthält, haben die schulautonomen Lehrplanbestimmungen auch die diesbezüglichen Bestimmungen zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -54,231 +80,9 @@ LEHRANSTALTEN
 
 Siehe die Bekanntmachung BGBl. Nr. 30/1984
 
-- b) Evangelischer Religionsunterricht
+- b) Evangelischer Religionsunterricht:
 
-Allgemeines Bildungsziel:
-
-Der Religionsunterricht an den berufsbildenden höheren Schulen hat in den Formen der Unterweisung und des Lehrgespräches das mitgebrachte Wissen zu ergänzen und durch eine Glaubens- und Lebenskunde zusammenzufassen.
-
-Das Ringen um das wahre Verständnis der Gnade, um die Gestalt der Kirche und um das rechte Leben des Christen in der Auseinandersetzung mit den Fragen der Gegenwart ist so zu vertiefen, daß in dem jungen Menschen die Urteils- und Entscheidungsfähigkeit geweckt wird. Er muß selbst über Glaubensfragen grundsätzlicher Art sprechen und klar Stellung beziehen können.
-
-Die Besonderheit der Organisation des Evangelischen Religionsunterrichtes an diesen Schulen verlangt die Aufstellung von Themenkreisen, die in den unterschiedlich und wechselnd zusammengesetzten Unterrichtsgruppen frei variiert werden können. Im Normalfall sind in einem Schuljahr drei inhaltlich verschiedene Themenkreise zu behandeln.
-
-Zu ihrer Erarbeitung sind Bibel und Kirchengesangbuch untentbehrlich.
-
-Die Themen sind nach Schulart, Geschlecht und Altersstufe entsprechend abzuwandeln.
-
-Lehrstoff:
-
-I. Jahrgang:
-
-Naturwissenschaft und Glaube:
-
-Gott, der Schöpfer des Kosmos.
-
-Schöpfungsbericht, Evolution.
-
-Gott, der Schöpfer des Menschen; „Macht euch die Erde untertan''.
-
-Schöpfung, Erhaltung, Vollendung.
-
-Mann und Frau.
-
-Gottes Gericht, Sündenfall.
-
-Turmbau zu Babel; Mensch und Technik.
-
-Themen aus der Geschichte der Alten Kirche:
-
-Apostelgeschichte und Paulus.
-
-Petrus und Rom.
-
-Die Kirche in heidnischer Umwelt (Offenbarung Johannes).
-
-Von der Gemeinde zur Kirche.
-
-Der Christ im täglichen Leben:
-
-Die Zehn Gebote und die Menschenrechte.
-
-Die soziale Frage; Innere Mission und Diakonie.
-
-Toleranz: Nationalismus und Konfessionalismus.
-
-Zehn Jahre des Lebens sind Sonntag; gleitende Arbeitswoche.
-
-Dienst und Selbstzucht in der Arbeit.
-
-Freizeitgestaltung, Gebet und Hausandacht.
-
-Pflicht und Urlaub, schöpferische Pause.
-
-Lieder und Sprüche im Zusammenhang mit dem Kirchenjahr.
-
-II. Jahrgang:
-
-Bericht von Jesus:
-
-Der Weg Jesu nach den Evangelien.
-
-Neutestamentliche Zeitgeschichte.
-
-Lesen eines Evangeliums in Auswahl.
-
-Themen aus der Geschichte der mittelalterlichen Kirche:
-
-„Christliches Abendland''.
-
-Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium).
-
-Papsttum (Macht und Gnade).
-
-Der evangelische Gottesdienst:
-
-Sinn und Aufbau.
-
-Die Heilige Schrift als Wort Gottes; Schrift und Überlieferung.
-
-Die Predigt als lebendiges Wort.
-
-Bekenntnis, Gebet und Sakrament.
-
-Kirchenmusik.
-
-Kirchenbau.
-
-Bildende Kunst.
-
-Das Christusbild im Laufe der Jahrhunderte.
-
-Formen der Verkündigung (Literatur, Presse, Rundfunk, Film, Fernsehen).
-
-Unser Kirchengesangbuch.
-
-III. Jahrgang:
-
-Der Christus des Glaubens:
-
-Kreuz und Auferstehung.
-
-Gotteskindschaft im Heiligen Geist.
-
-Die Bergpredigt.
-
-Die Gemeinde: Kirche als Leib Christi.
-
-Christenheit (Einheit und Vielfalt).
-
-Sakramente.
-
-Die letzten Dinge.
-
-Die Reformation:
-
-Luther, Zwingli, Calvin.
-
-Reformation in Österreich.
-
-Warum ich evangelischer Christ bin.
-
-Der Leib:
-
-Der Leib als Tempel des Heiligen Geistes (1. Kor. 6, Psalm 8).
-
-Leibliche Schönheit, Lobpreis der Liebe (Hoheslied Salomos, 1. Kor. 13).
-
-Sexus-Eros-Agape.
-
-Verantwortung für Leib und Seele.
-
-Hygiene, Sport, Tanz, Genußmittel, Unterhaltung.
-
-Euthanasie, Schutz des keimenden Lebens, Selbstmord, Todesstrafe.
-
-Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung.
-
-Krankheit, Tod, Auferstehung.
-
-Umgang mit der Bibel.
-
-IV. Jahrgang:
-
-Die Welt der Religionen:
-
-Offenbarung und Religion.
-
-Primitive Religionen und moderner Aberglaube.
-
-Polytheismus - Monotheismus.
-
-Israel, Buddhismus, Hinduismus, Islam.
-
-Leistungs-, Offenbarungs- und Erlösungsreligion.
-
-Christus, die Anwort auf die Erlösungssehnsucht der Welt
-
-(Weltmission).
-
-Der Nachtridentinische Katholizismus:
-
-Katholische Reform und Gegenreformation.
-
-Probleme der Los-von-Rom-Bewegung.
-
-Vaticanum I und II.
-
-Unsere römisch-katholische Umwelt.
-
-Der Christ in der modernen Welt:
-
-Evangelium und Weltanschauungen.
-
-Die christliche Verantwortung für die Völker.
-
-Das Mühen um den Frieden.
-
-Die Sorge für Verachtete, Verfolgte und Notleidende. Die Bedeutung der kirchlichen Handlungen im menschlichen Leben.
-
-V. Jahrgang:
-
-Die Kirche und die Kirchen:
-
-Heiligungs- und Erweckungsbewegungen.
-
-Sekten - Volkskirche - Freikirche.
-
-Bekenntniskirche.
-
-Ökumenische Bewegung.
-
-Evangelische Gemeinde und Kirche in Österreich.
-
-Der Christ im Staat - Kirche und Staat:
-
-Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche; Trennung von Staat und Kirche.
-
-Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
-
-Christliche Verantwortung in Familie und Gesellschaft:
-
-Die industrielle und technische Massengesellschaft. Arbeit, Arbeitswelt, Beruf, Berufswahl.
-
-Ehe und Ehelosigkeit.
-
-Die Familie in der bäuerlichen und industriellen Gesellschaft.
-
-Christliche Verantwortung in der Gemeinde.
-
-Christlicher Glaube oder Religiosität.
-
-Christliche Liebe oder Humanität.
-
-Christliche Hoffnung oder Fortschrittsglaube.
-
-Vielfältiger Dienst in der Gemeinde.
-
-Katechismus und Bekenntnisschriften (in Auswahl).
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 
 - c. Altkatholischer Religionsunterricht
 
@@ -338,35 +142,31 @@ Nachstehende Themen sind dabei vorgesehen:
 
 - 4. die Liebe als Grundlage der christlichen Sittlichkeit, mit Berücksichtigung der Situation im Alten und Neuen Testament,
 
-(Anm.: Redaktionsversehen der Novellierungsanordnung Art. II Z 2, BGBl. Nr. 682/1992. Die Novellierung wurde sinngemäß richtig durchgeführt.)
+  - d) Islamischer Religionsunterricht:
 
-- d) Islamischer Religionsunterricht
+Siehe Bekanntmachung BGBl. Nr. 421/1983.
 
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
-
-- e) Israelitischer Religionsunterricht:
+  - e) Israelitischer Religionsunterricht:
 
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
-- f) Neuapostolischer Religionsunterricht:
+  - f) Neuapostolischer Religionsunterricht:
 
 Siehe Bekanntmachung BGBl. Nr. 269/1986.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
-
-letzten Tage:
+  - g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage:
 
 Siehe Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Syrisch-orthodoxer Religionsunterricht:
+  - h) Syrisch-orthodoxer Religionsunterricht:
 
 Siehe Bekanntmachung BGBl. Nr. 467/1988.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
+  - i) Griechisch-orientalischer (orthodoxer) Religionsunterricht:
 
 Siehe Bekanntmachung BGBl. Nr. 441/1991.
 
-- j) Buddhistischer Religionsunterricht:
+  - j) Buddhistischer Religionsunterricht:
 
 Siehe Bekanntmachung BGBl. Nr. 255/1992.
 
@@ -788,7 +588,7 @@ Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhal
 
 Die von der Bildungs- und Lehraufgabe geforderte Anwendung erworbener Kenntnisse legt schüleraktivierende Unterrichtsformen nahe. Besonders geeignet erscheinen das möglichst selbständige Sammeln von Informationen sowie das Anfertigen und Auswerten von Karten, Diagrammen, Skizzen und ähnliches.
 
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe:
 
@@ -836,7 +636,7 @@ Arbeitnehmerrecht:
 
 Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner, Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Aushangpflicht; Sozialversicherung). Schutz geistigen Eigentums.
 
-Staatsbürgerkunde:
+Politische Bildung:
 
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Verfassungen bedeutender Staaten; internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Zwischenstaatliche Organisationen.
 
@@ -853,6 +653,20 @@ Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen 
 LEIBESÜBUNGEN
 
 Siehe BGBl. Nr. 37/1989.
+
+SCHULAUTONOMER PFLICHTGEGENSTANDSBEREICH
+
+Richtlinien für die Bildungs- und Lehraufgabe:
+
+Der Schüler soll allgemeine oder fachliche Kompetenzen erwerben, die die in den anderen Pflichtgegenständen vermittelten Haltungen, Kenntnisse und Fertigkeiten unter Berücksichtigung regionaler Erfordernisse vertiefen oder ergänzen.
+
+Richtlinien für den Lehrstoff:
+
+Im I. und II. Jahrgang soll der Lehrstoff auf die Vermittlung allgemeiner Fähigkeiten oder auf eine Vertiefung parallel laufender Pflichtgegenstände ausgerichtet sein. Ab dem III. Jahrgang kann auch die Fachausbildung des Ausbildungsschwerpunktes durch aktuelle fachtheoretische oder fachpraktische Themenbereiche ergänzt werden.
+
+Richtlinien für die didaktischen Grundsätze:
+
+Die pädagogischen Möglichkeiten sollten so eingesetzt werden, daß insbesondere die Kooperationsfähigkeit, die gedankliche Mobilität sowie die Auseinandersetzung mit dem sozialen, ökonomischen und ökologischen Umfeld gefördert werden. Wo es das Sachgebiet zuläßt, ist Projektunterricht - auch klassenübergreifend oder geblockt - zu empfehlen.
 
 PFLICHTPRAKTIKUM
 
@@ -1036,7 +850,7 @@ Didaktische Grundsätze:
 
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Betriebspraxis. Dementsprechend wird die Unterrichtsform der Lösung praktischer Aufgaben vorherrschen.
 
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde'' und „Werkstätte'' auf.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Werkstätte'' auf.
 
 AKTUELLE FACHGEBIETE
 

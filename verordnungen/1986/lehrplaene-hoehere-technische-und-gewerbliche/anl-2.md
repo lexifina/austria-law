@@ -2,11 +2,13 @@ Anlage 2
 
 ____________
 
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
 
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
 
-GEWERBLICHEN LEHRANSTALTEN FÜR BERUFSTÄTIGE
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN
+
+LEHRANSTALTEN FÜR BERUFSTÄTIGE
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -21,6 +23,16 @@ Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beoba
 Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
 
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden.
+
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+
+Soweit die Lehrpläne Pflichtgegenstände des schulautonomen Ausbildungsschwerpunktes vorsehen, ist der jeweils an der Schule zu führende Ausbildungsschwerpunkt durch schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern kein Ausbildungsschwerpunkt im Rahmen der Schule festgelegt wird, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+
+Die Ausbildungsschwerpunkte führen zu einer berufsbezogenen Spezialisierung. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden.
+
+Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
+
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -54,215 +66,9 @@ III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe die Bekanntmachung BGBl. Nr. 30/1984.
 
-- b) Evangelischer Religionsunterricht
+- b) Evangelischer Religionsunterricht:
 
-Allgemeines Bildungsziel:
-
-Der Religionsunterricht an den berufsbildenden Höheren Schulen hat in den Formen der Unterweisung und des Lehrgespräches das mitgebrachte Wissen zu ergänzen und durch eine Glaubens- und Lebenskunde zusammenzufassen.
-
-Das Ringen um das wahre Verständnis der Gnade, um die Gestalt der Kirche und um das rechte Leben des Christen in der Auseinandersetzung mit den Fragen der Gegenwart ist so zu vertiefen, daß in dem jungen Menschen die Urteils- und Entscheidungsfähigkeit geweckt wird. Er muß selbst über Glaubensfragen grundsätzlicher Art sprechen und klar Stellung beziehen können.
-
-Die Besonderheit der Organisation des evangelischen Religionsunterrichtes an diesen Schulen verlangt die Aufstellung von Themenkreisen, die in den unterschiedlich und wechselnd zusammengesetzten Unterrichtsgruppen frei variiert werden können. Im Normalfall sind in einem Schuljahr drei inhaltlich verschiedene Themenkreise zu behandeln.
-
-Zu ihrer Erarbeitung sind Bibel und Kirchengesangbuch unentbehrlich.
-
-Die Themen sind nach Schulart, Geschlecht und Altersstufe entsprechend abzuwandeln.
-
-Lehrstoff:
-
-I. Jahrgang:
-
-Naturwissenschaft und Glaube:
-
-Gott, der Schöpfer des Kosmos.
-
-Schöpfungsbericht, Evolution.
-
-Gott der Schöpfer des Menschen, „Machet euch die Erde untertan''.
-
-Schöpfung, Erhaltung, Vollendung.
-
-Mann und Frau.
-
-Gottes Gericht, Sündenfall.
-
-Turmbau zu Babel, Mensch und Technik.
-
-Themen aus der Geschichte der Alten Kirche:
-
-Apostelgeschichte und Paulus.
-
-Petrus und Rom.
-
-Die Kirche in heidnischer Umwelt (Offenbarung Johannes).
-
-Von der Gemeinde zur Kirche.
-
-Der Leib:
-
-Der Leib als Tempel des Heiligen Geistes (1. Korinther 6, Psalm 8).
-
-Leibliche Schönheit, Lobpreis der Liebe (Hoheslied Salomos, 1. Kor. 13).
-
-Sexus-Eros-Agape.
-
-Verantwortung für Leib und Seele.
-
-Hygiene, Sport, Tanz, Genußmittel, Unterhaltung.
-
-Euthanasie, Schutz des keimenden Lebens, Selbstmord, Todesstrafe.
-
-Schutz des Leibes und Lebens: Verkehrsunfälle, Unfallverhütung. Krankheit, Tod, Auferstehung.
-
-II. Jahrgang:
-
-Bericht von Jesus:
-
-Der Weg Jesu nach den Evangelien.
-
-Neutestamentliche Zeitgeschichte.
-
-Die Welt der Religionen:
-
-Offenbarung und Religion.
-
-Primitive Religion und moderner Aberglaube.
-
-Polytheismus - Monotheismus.
-
-Israel, Buddhismus, Hinduismus, Islam.
-
-Leistungs-, Offenbarungs- und Erlösungsreligionen.
-
-Christus, die Antwort auf die Erlösungssehnsucht der Welt (Weltmission).
-
-Themen aus der Geschichte der mittelalterlichen Kirche:
-
-„Christliches Abendland''.
-
-Germanenmission und frühes Christentum in Österreich. Kirchliche Erneuerungsversuche (Institution und Evangelium).
-
-Papsttum (Macht und Gnade).
-
-Der evangelische Gottesdienst:
-
-Sinn und Aufbau.
-
-Die Heilige Schrift als Wort Gottes, Schrift und Überlieferung.
-
-Die Predigt als lebendiges Wort.
-
-Bekenntnis, Gebet und Sakrament.
-
-Kirchenmusik.
-
-Kirchenbau.
-
-Bildende Kunst.
-
-Das Christusbild im Laufe der Jahrhunderte.
-
-Formen der Verkündigung (Literatur, Presse, Rundfunk, Film, Fernsehen).
-
-III. Jahrgang:
-
-Der Christus des Glaubens:
-
-Kreuz und Auferstehung.
-
-Gotteskindschaft im Heiligen Geist.
-
-Die Bergpredigt.
-
-Die Gemeinde: Kirche als Leib Christi.
-
-Christenheit (Einheit und Vielfalt).
-
-Sakramente.
-
-Die letzten Dinge.
-
-Die Reformation:
-
-Luther, Zwingli, Calvin.
-
-Reformation in Österreich.
-
-Warum ich evangelischer Christ bin.
-
-Der Christ in der modernen Welt:
-
-Evangelium und Weltanschauung.
-
-Die christliche Verantwortung für die Völker.
-
-Das Mühen um den Frieden.
-
-Die Sorge für Verachtete, Verfolgte und Notleidende.
-
-Der Christ im Staat - Kirche und Staat:
-
-Christ und Politik (Römer Kap. 13, Offenbarung Kap. 13). Kirchenstaat, Staatskirche, Trennung von Staat und Kirche. Staat und Kirche in Partnerschaft (Protestantengesetz 1961).
-
-IV. Jahrgang:
-
-Der Christ im täglichen Leben:
-
-Die Zehn Gebote und die Menschenrechte.
-
-Die soziale Frage, Innere Mission und Diakonie.
-
-Toleranz: Nationalismus und Konfessionalismus.
-
-10 Jahre des Lebens sind Sonntag, gleitende Arbeitswoche.
-
-Dienst und Selbstzucht in der Arbeit.
-
-Freizeitgestaltung, Gebet und Hausandacht.
-
-Pflicht und Urlaub, schöpferische Pause.
-
-Die Kirche und die Kirchen:
-
-Heiligungs- und Erweckungsbewegungen.
-
-Sekten - Volkskirche - Freikirche.
-
-Bekenntniskirche.
-
-Ökumenische Bewegung.
-
-Evangelische Gemeinde und Kirche in Österreich.
-
-Der Nachtridentinische Katholizismus:
-
-Katholische Reform und Gegenreformation.
-
-Probleme der Los-von-Rom-Bewegung.
-
-Vaticanum I und II.
-
-Unsere römisch-katholische Umwelt.
-
-Christliche Verantwortung in Familie und Gesellschaft:
-
-Die industrielle und technische Massengesellschaft.
-
-Arbeit, Arbeitswelt, Beruf, Berufswahl.
-
-Ehe und Ehelosigkeit.
-
-Die Familie in der bäuerlichen und industriellen Gesellschaft.
-
-Christliche Verantwortung in der Gemeinde.
-
-Christlicher Glaube oder Religiosität.
-
-Christliche Liebe oder Humanität.
-
-Christliche Hoffnung oder Fortschrittsglaube.
-
-Vielfältiger Dienst in der Gemeinde.
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 
 - c) Altkatholischer Religionsunterricht
 
@@ -710,7 +516,7 @@ Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der W
 
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
 
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe:
 
@@ -760,7 +566,7 @@ Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
 
-Staatsbürgerkunde:
+Politische Bildung:
 
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip).
 

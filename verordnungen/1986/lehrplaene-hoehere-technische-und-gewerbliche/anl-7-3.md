@@ -28,9 +28,9 @@ I. II.
 
 4. Geschichte und Sozialkunde ...... - 2 2 (III)
 
-5. Wirtschaftliche Bildung, Rechts-
+5. Wirtschaftliche Bildung,
 
-und Staatsbürgerkunde ........... - 2 2 III
+Rechtskunde und Politische Bildung - 2 2 III
 
 6. Mathematik und angewandte
 
@@ -76,7 +76,7 @@ unterrichtsfreien Zeit
 
 Wochenstunden Lehrverpflich-
 
-Freigegenstände Jahrgang Summe tungsgruppe
+Freigegenstände *5) Jahrgang Summe tungsgruppe
 
 I. II.
 
@@ -90,7 +90,7 @@ VI)
 
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen
+Unverbindliche Übungen *5)
 
 ---------------------------------------------------------------------
 
@@ -98,7 +98,7 @@ Leibesübungen ............... (bis zu) 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
-Förderunterricht
+Förderunterricht *5)
 
 ---------------------------------------------------------------------
 
@@ -148,13 +148,13 @@ Siehe Anlage 7.
 
 Siehe Anlage 7.
 
-- 5. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+- 5. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Siehe Anlage 7.
 
 - 6. MATHEMATIK UND ANGEWANDTE MATHEMATIK
 
-Bildungs- und lehraufgabe:
+Bildungs- und Lehraufgabe:
 
 Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen sowie die mathematischen Methoden auf Aufgaben der technischen Unterrichtsgegenstände sowie der Qualitätssicherung anwenden können.
 
@@ -759,3 +759,5 @@ Siehe Anlage 7.
 *3) In Zeugnissen und anderen Amtsschriften ist in Klammern die genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 
 *4) Bei Bedarf 1 Kurs zu höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
+
+*5) Siehe Anlage 7, Abschnitt Ia.

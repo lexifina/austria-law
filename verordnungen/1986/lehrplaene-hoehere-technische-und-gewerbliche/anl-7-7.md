@@ -30,7 +30,7 @@ I. II.*2)III.
 
 5. Geschichte und Sozialkunde ...... - 2 2 4 (III)
 
-6. Staatsbürgerkunde und Rechtskunde - - 2 2 III
+6. Politische Bildung und Rechtskunde - - 2 2 III
 
 7. Volkswirtschaftslehre ........... - - 2 2 III
 
@@ -90,7 +90,7 @@ Pflichtpraktikum jeweils acht Wochen in den Hauptferien, und zwar - vor dem II. 
 
 Wochenstunden Lvpfl.
 
-Freigegenstände Jahrgang Summe Gruppe
+Freigegenstände *4) Jahrgang Summe Gruppe
 
 I. II. III.
 
@@ -104,7 +104,7 @@ Datenverarbeitung ................... - 2 2 4 I
 
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen
+Unverbindliche Übungen *4)
 
 ---------------------------------------------------------------------
 
@@ -118,7 +118,7 @@ VI)
 
 ---------------------------------------------------------------------
 
-Förderunterricht *3)
+Förderunterricht *3) *4)
 
 ---------------------------------------------------------------------
 
@@ -412,7 +412,7 @@ Das historische Detail hat der Verlebendigung kausaler Zusammenhänge zu dienen.
 
 Schwerpunkte sind dort zu setzen, wo das fächerübergreifende Unterrichtsprinzip im Zusammenhang mit Nachbardisziplinen angewandt werden kann.
 
-- 6. STAATSBÜRGERKUNDE UND
+- 6. POLITISCHE BILDUNG UND
 
 RECHTSKUNDE
 
@@ -1521,3 +1521,5 @@ Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder 
 *2) Vorprüfung zur Reifeprüfung (nur für Absolventen der Tourismusfachschule und der Fachschule für wirtschaftliche Frauenberufe) am Ende des II. Jahrganges.
 
 *3) Als Kurs für einen oder mehrere Jahrgänge - jedoch jeweils nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang insgesamt zweimal für eine Kursdauer von jeweils höchstens acht Wochen eingerichtet werden.
+
+*4) Siehe Anlage 7, Abschnitt Ia.

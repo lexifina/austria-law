@@ -42,7 +42,7 @@ Wirtschaftskunde ..... 2 2 - - - 4 (III)
 
 Bildung, Rechtskunde
 
-und Staatsbürgerkunde - - - 2 2 4 III
+und Politische Bildung - - - 2 2 4 III
 
 7 Leibesübungen ........ 2 2 2 1 1 8 (IVa)
 
@@ -112,7 +112,7 @@ den III. bzw. in den V. Jahrgang.
 
 Wochenstunden Lehrver-
 
-Freigegenstände pflich-
+Freigegenstände *7) pflich-
 
 Jahrgang Summe tungs-
 
@@ -134,7 +134,7 @@ Aktuelle Fachgebiete
 
 ---------------------------------------------------------------------
 
-Unverbindliche Übungen
+Unverbindliche Übungen *7)
 
 ---------------------------------------------------------------------
 
@@ -142,7 +142,7 @@ Leibesübungen ... (bis zu) 2 2 2 3 3 12 (IVa)
 
 ---------------------------------------------------------------------
 
-Förderunterricht
+Förderunterricht *7)
 
 ---------------------------------------------------------------------
 
@@ -196,7 +196,7 @@ Im übrigen siehe Anlage 1.
 
 Siehe Anlage 1.
 
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTS- UND STAATSBÜRGERKUNDE
+- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Siehe Anlage 1.
 
@@ -374,7 +374,7 @@ Berücksichtigung gesamtwirtschaftlicher, sozialer und umwelttechnischer Aspekte
 
 Didaktische Grundsätze:
 
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für verbraucher- und marktorientiertes Handeln. Hiefür ist die Verbindung zu den Pflichtgegenständen „Wirtschaftliche Bildung, Rechts- und Staatsbürgerkunde'' und „Textildesign'' besonders nützlich.
+Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum Verständnis für verbraucher- und marktorientiertes Handeln. Hiefür ist die Verbindung zu den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung'' und „Textildesign'' besonders nützlich.
 
 14. TEXTILTECHNOLOGIE
 
@@ -1025,3 +1025,5 @@ genehmigte Bezeichnung des aktuellen Fachgebietes anzuführen.
 *6) Bei Bedarf im I. bis IV. Jahrgang je 1 oder 2 Kurse zu jeweils
 
 höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+
+*7) Siehe Anlage 1, Abschnitt Ia.

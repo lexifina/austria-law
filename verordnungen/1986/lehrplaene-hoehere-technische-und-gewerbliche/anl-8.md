@@ -2,9 +2,11 @@ Anlage 8
 
 ____________
 
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
 
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
 
 GEWERBLICHEN LEHRANSTALTEN FÜR BERUFSTÄTIGE - AUFBAULEHRGANG
 
@@ -21,6 +23,10 @@ Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beoba
 Der Absolvent soll zur Mitwirkung am öffentlichen Geschehen und am österreichischen Kulturleben befähigt und bereit sein; er soll die demokratischen Prinzipien sowie die Eigenart der Bevölkerung seiner engeren und weiteren Heimat und seines Berufsstandes kennen und bejahen. Er soll nach Objektivität streben und fremden Standpunkten mit Achtung und Toleranz gegenübertreten. Er soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll die Arbeit anderer achten. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
 
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden. Er soll in kulturellen Tätigkeiten Entspannung finden.
+
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+
+Siehe Anlage 2.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -54,37 +60,9 @@ III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Bekanntmachung BGBl. Nr. 30/1984 in der jeweils geltenden Fassung.
 
-- b) Evangelischer Religionsunterricht
+- b) Evangelischer Religionsunterricht:
 
-Allgemeines Bildungsziel:
-
-Der Religionsunterricht für die 3jährigen Aufbaulehrgänge für Berufstätige hat in den Formen der Unterweisung und des Lehrgespräches das mitgebrachte Wissen zu ergänzen und durch eine Glaubens- und Lebenskunde zusammenzufassen.
-
-Das Ringen um das wahre Verständnis der Gnade, um die Gestalt der Kirche und um das rechte Leben des Christen in der Auseinandersetzung mit den Fragen der Gegenwart ist zu vertiefen.
-
-Zum Unterricht sind Bibel und Kirchengesangbuch unentbehrlich.
-
-Lehrstoff:
-
-I. Jahrgang:
-
-Gott und Mensch
-
-Reformation, Gegenreformation und Geheimprotestantismus
-
-Gottesdienst, Kirchenjahr, Gesangbuch
-
-Taufe und Heiliges Abendmahl
-
-II. Jahrgang:
-
-Das Zeugnis der Evangelien: Taten und Lehre Christi Jesu
-
-Evangelische Kirche in Österreich: Von der Duldung zur Gleichberechtigung
-
-Das Gebet
-
-Ehe, Familie, Arbeit, Freizeit
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 
 - c) Altkatholischer Religionsunterricht
 
@@ -472,7 +450,7 @@ Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der W
 
 Wirtschaftskundliche Begriffe lassen sich am besten aus den geographischen Inhalten der einzelnen Themenbereiche entwickeln.
 
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe:
 
@@ -520,7 +498,7 @@ Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
 
-Staatsbürgerkunde:
+Politische Bildung:
 
 Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip).
 

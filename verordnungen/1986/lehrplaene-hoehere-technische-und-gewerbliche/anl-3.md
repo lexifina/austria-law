@@ -2,9 +2,11 @@ Anlage 3
 
 ----------------
 
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
 
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
 
 GEWERBLICHEN LEHRANSTALTEN - KOLLEG
 
@@ -21,6 +23,10 @@ Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beoba
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden.
 
 Der Absolvent soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
+
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+
+Siehe Anlage 1.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -54,49 +60,9 @@ III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe die Bekanntmachung BGBl. Nr. 30/1984 in der jeweils geltenden Fassung.
 
-- b) Evangelischer Religionsunterricht
+- b) Evangelischer Religionsunterricht:
 
-Der Religionsunterricht am Kolleg hat auf den bisher erworbenen Kenntnissen und Fähigkeiten aufzubauen, diese auf den angestrebten Beruf und seine Anforderungen zu beziehen, vor allem in bezug auf Frieden, Gerechtigkeit und Bewahrung der Schöpfung, und sie so zu erweitern und zu aktualisieren, daß das Bewußtsein für die dem Christen aufgetragene Verantwortung gestärkt wird, verbunden mit der Erkenntnis, daß es nicht Aufgabe des Menschen ist, das Heil der Welt zu bewirken.
-
-Als von Gott begnadete und mit neuem Lebenssinn beschenkte Sünder sollen die Schüler befähigt werden, aus der Freude und Dankbarkeit des Glaubens, aber auch im Bewußtsein der Grenzen und der Unvollkommenheit des Menschen, begründete und sachgemäße Entscheidungen zu fällen, sie zu vertreten und nach diesen Entscheidungen ihr Leben zu gestalten.
-
-Für jedes der vier Semester werden im folgenden zwei Themenkreise angegeben, deren inhaltliche Füllung weitgehend von der Lage der Unterrichtsgruppen abhängen wird und die auch in ihrer Reihenfolge nicht starr festgelegt sind, sondern variiert werden können. Der Unterricht soll die selbständige Mitarbeit der Schüler wecken und einbeziehen.
-
-- 1. Semester
-
-Jesus Christus (Gott - Mensch; Retter - Herr der Welt; Gestalt und Geschichte)
-
-Schöpfungsauftrag I:
-
-„Machet euch die Erde untertan'' (Schöpfung und Umwelt, Beruf, Technik, vor allem in Gestalt von Atom-, Computer- und Gentechnik).
-
-- 2. Semester
-
-Der Mensch und die Wirtschaft (Wirtschaftsformen und Wirtschaftstheorien; Nord-Südkonflikt; Denkschriften der EKD;
-
-Sozialenzykliken).
-
-Schöpfungsauftrag II:
-
-„Wachset und mehret euch'' (Ehe und Familie; Sexus und Eros;
-
-Freundschaft und Solidarität).
-
-- 3. Semester
-
-Politische Verantwortung des Christen (Staats- und Regierungsformen; Massenkommunikationsmittel; Gehorsam und Widerstand).
-
-Schöpfungsauftrag III:
-
-Der Sabbat (Feiertag und Ruhe; Urlaub; Freizeit und Spiel;
-
-arbeitsfreie Lebenszeit).
-
-- 4. Semester
-
-Gemeinde und Kirche (Teilnahme an der Kirche; „Amtskirche'' und „Basis''; Diakonie; Mission).
-
-Die eine Menschheit und die Ökumene der Kirchen in der einen Welt.
+Siehe Bekanntmachung BGBl. Nr. 515/1991.
 
 - c) Altkatholischer Religionsunterricht
 
@@ -138,7 +104,7 @@ SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
 
 A. PFLICHTGEGENSTÄNDE
 
-  - 1. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+  - 1. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe:
 
@@ -184,7 +150,7 @@ Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
 
-Staatsbürgerkunde:
+Politische Bildung:
 
 Rechte und Pflichten des Staatsbürgers.
 

@@ -2,11 +2,13 @@ Anlage 4
 
 ---------------
 
-ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND
+ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,
 
-GEMEINSAME UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND
+ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
 
-GEWERBLICHEN LEHRANSTALTEN FÜR BERUFSTÄTIGE - KOLLEG
+UNTERRICHTSGEGENSTÄNDE AN DEN HÖHEREN TECHNISCHEN UND GEWERBLICHEN
+
+LEHRANSTALTEN FÜR BERUFSTÄTIGE - KOLLEG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -21,6 +23,10 @@ Er soll Vorgänge und Zustände nach vorgegebenen Gesichtspunkten präzise beoba
 Der Absolvent soll Neues mit Interesse aufnehmen und verfolgen, mit Selbstvertrauen an die Arbeit herangehen und an der eigenen Arbeit und Leistung Freude empfinden.
 
 Der Absolvent soll zur Zusammenarbeit bei Problemlösungen befähigt und bereit sein. Er soll selbst zur Weiterbildung bereit sein und die Weiterbildung auch von Mitarbeitern planen und fördern.
+
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+
+Siehe Anlage 2.
 
 II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -58,7 +64,7 @@ SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
 
 A. PFLICHTGEGENSTÄNDE
 
-WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND STAATSBÜRGERKUNDE
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 
 Bildungs- und Lehraufgabe:
 
@@ -104,7 +110,7 @@ Privatrecht, Handelsrecht, Arbeitsrecht, Arbeitsschutz,
 
 Sozialversicherung, Gewerberecht (Antritt und Ausübung eines Gewerbes), Schutz geistigen Eigentums.
 
-Staatsbürgerkunde:
+Politische Bildung:
 
 Rechte und Pflichten des Staatsbürgers.
 
