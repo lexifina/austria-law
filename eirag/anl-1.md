@@ -1,6 +1,6 @@
 ### Anlage zu § 1
 
-## Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Unionund anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum
+## Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft
 
 | – in Belgien: | Avocat/Advocaat/Rechtsanwalt |
 
@@ -8,11 +8,13 @@
 
 | – in Deutschland: | Rechtsanwalt |
 
+| – in Estland: | Vandeadvokaat |
+
 | – in Finnland: | Asianajaja/Advokat |
 
 | – in Frankreich: | Avocat |
 
-| – in Griechenland: | Dikigoros |
+| – in Griechenland: | Dikigóros |
 
 | – in Großbritannien: | Advocate/Barrister/Solicitor |
 
@@ -20,15 +22,33 @@
 
 | – in Italien: | Avvocato |
 
+| – in Lettland: | Zverinats advokats |
+
+| – in Litauen: | Advokatas |
+
 | – in Luxemburg: | Avocat |
 
+| – in Malta: | Avukat/Prokuratur Legali |
+
 | – in den Niederlanden: | Advocaat |
+
+| – in Polen: | Adwokat/Radca prawny |
 
 | – in Portugal: | Advogado |
 
 | – in Schweden: | Advokat |
 
-| – in Spanien: | Abogado/Advocat/Avogado/Abokatu |
+| – in der Slowakei: | Advokát/Komercný právnik |
+
+| – in Slowenien: | Odvetnik/Odvetnica |
+
+| – in Spanien: | Abogdo/Advocat/Avogado/Abokatu |
+
+| – in der Tschechischen Republik: | Advokát |
+
+| – in Ungarn: | Ügyvéd |
+
+| – in Zypern: | Dikigóros |
 
 | – in Island: | Lögmaur |
 
