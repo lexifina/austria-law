@@ -26,6 +26,8 @@ GEMEINDE EZ ANMERKUNG
 
 526
 
+545 64640/149200 Anteile
+
 879
 
 1053
@@ -47,6 +49,8 @@ GEMEINDE EZ ANMERKUNG
 1544
 
 1733
+
+1808
 
 01657 Leopoldstadt 260
 
@@ -684,6 +688,100 @@ Vemessungswesen Dipl.-Ing. Josef ANGST
 
 187
 
-63103 Geidorf 860 nur Gst. 2376/2
+Nonntal 464
+
+Lehen 392
+
+547
+
+63103 Geidorf 349
+
+860 nur Gst. 2376/2
+
+63106 Jakomini 11
+
+1323
+
+1572
+
+1734 nur Gst. 2375/2
+
+und 2376/2
+
+2137 nur Gst. 2359/1
+
+2198
+
+61006 Deutschlandsberg 418
+
+12114 Krems 413
+
+695
+
+696
+
+1447
+
+3897
+
+06006 Gänserndorf 2578
+
+04033 Traiskirchen 203 nur Gst. 890/5
+
+32017 Nickelsdorf 213 )
+
+48 nur Gst. 1459 )
+
+683 nur Gst. 1452 )
+
+698 nur Gst. 1447/1 )
+
+747 nur Gst. 1447/2 )
+
+und 1448/1 ) *1)
+
+813 )
+
+1433 nur Gst. 1444/1 )
+
+und 1444/2 )
+
+1619 )
+
+1828 )
+
+2178 )
+
+2219 nur Gst. 1442/2 )
+
+72127 Klagenfurt
+
+6. Bezirk 75
+
+Klagenfurt
+
+7. Bezirk 213
+
+45210 Waldegg 2516
+
+45212 Urfahr 2023
+
+49105 Kirchdorf an der
+
+Krems 796
 
 81113 Innsbruck 84
+
+273
+
+276
+
+706
+
+92105 Feldkirch 575
+
+90002 Bludenz 1885
+
+---------------------------------------------------------------------
+
+*1) EZ und Gst.-Nr. Grundbuchstand vom 1. März 1993, Bund dzt. außerbücherlicher Erwerber, dzt. Schlußvermessung im Gange, danach sollen diese Flächen ebenfalls der be. EZ 213 zugeschrieben werden.
