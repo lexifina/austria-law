@@ -1,6 +1,6 @@
 ### ANHANG II
 
-### GRUNDZUSAMMENSETZUNG VON ANDERER BEIKOST FÜR SÄUGLINGE UND KLEINKINDER
+## GRUNDZUSAMMENSETZUNG VON ANDERER BEIKOST FÜR SÄUGLINGE UND KLEINKINDER
 
 Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsfertig vermarktete oder laut Herstelleranweisung verzehrsfertig zubereitete Produkt.
 
@@ -12,7 +12,7 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | Produktbezeichnung genannten Zutaten, so muß |
 
-| - | der genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der genannte Anteil an Fleisch, Geflügel, Fisch, |
 
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 
@@ -20,7 +20,7 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | betragen; |
 
-| - | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
 
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 
@@ -28,7 +28,7 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | insgesamt betragen; |
 
-| - | der Gehalt an Protein aus den genannten Quellen |
+| – | der Gehalt an Protein aus den genannten Quellen |
 
 | mindestens 1,7 g/100 kJ (7 g/100 kcal) betragen. |
 
@@ -42,13 +42,13 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | ist oder nicht, |
 
-| - | der genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der genannte Anteil an Fleisch, Geflügel, Fisch, |
 
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 
 | mindestens 10% des Gesamtproduktgewichts betragen; |
 
-| - | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
 
 | Innereien oder sonstigen herkömmlichen Eiweißquellen; |
 
@@ -56,7 +56,7 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | insgesamt betragen; |
 
-| - | der Gehalt an Protein aus den genannten Quellen |
+| – | der Gehalt an Protein aus den genannten Quellen |
 
 | mindestens 1 g/100 kJ (4 g/100 kcal) betragen. |
 
@@ -70,13 +70,13 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | Mahlzeit aufgemacht ist oder nicht |
 
-| - | der genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der genannte Anteil an Fleisch, Geflügel, Fisch, |
 
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 
 | mindestens 8% des Gesamtproduktgewichts betragen; |
 
-| - | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
+| – | der jeweils genannte Anteil an Fleisch, Geflügel, Fisch, |
 
 | Innereien oder sonstigen herkömmlichen Eiweißquellen |
 
@@ -84,13 +84,31 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | insgesamt betragen; |
 
-| - | der Gehalt an Protein aus den genannten Quellen |
+| – | der Gehalt an Protein aus den genannten Quellen |
 
 | mindestens 0,5 g/100 kJ (2,2 g/100 kcal) betragen; |
 
-| - | der Gesamtgehalt des Produktes an Protein jeglicher Art |
+| – | der Gesamtgehalt des Produktes an Protein jeglicher Art |
 
 | mindestens 0,7 g/100 kJ (3 g/100 kcal) betragen. |
+
+| 1.3.a | Wenn Käse zusammen mit anderen Zutaten in der |
+
+| Produktbezeichnung eines nicht süßen Produktes erwähnt |
+
+| ist, unabhängig davon, ob das Produkt als Mahlzeit |
+
+| aufgemacht ist oder nicht, so |
+
+| – | muss der Gehalt an Protein aus Milchprodukten |
+
+| mindestens 0,5 g/100 kJ (2,2 g/100 kcal) betragen; |
+
+| – | muss der Gehalt des Produktes an Protein aus allen |
+
+| Quellen insgesamt mindestens 0,7 g/100 kJ |
+
+| (3 g/100 kcal) betragen. |
 
 | 1.4. | Wird das Produkt auf dem Etikett als Mahlzeit bezeichnet, |
 
@@ -103,6 +121,22 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 | Gesamtproteingehalt des Produktes aus allen Quellen |
 
 | mindestens 0,7 g/100 kJ (3 g/100 kcal) betragen. |
+
+| 1.4.a | Für Saucen, die als Beilage zu einer Mahlzeit aufgemacht |
+
+| sind, gelten nicht die Anforderungen der Z 1.1 bis 1.4. |
+
+| 1.4.b | Süßspeisen, bei denen in der Produktbezeichnung |
+
+| Milchprodukte als erste oder einzige Zutat angegeben sind, |
+
+| müssen mindestens 0,5 g Milchprotein/100 kJ (2,2 g |
+
+| Milchprotein/100 kcal) enthalten. Alle anderen Süßspeisen |
+
+| sind von den Anforderungen der Z 1.1 bis 1.4 |
+
+| ausgenommen. |
 
 | 1.5. | Der Zusatz von Aminosäuren ist ausschließlich zur |
 
@@ -118,19 +152,19 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | darf höchstens folgende Werte erreichen: |
 
-| - | 10 g/100 ml bei Gemüsesaft und Getränken auf der |
+| – | 10 g/100 ml bei Gemüsesaft und Getränken auf der |
 
 | Grundlage von Gemüsesaft; |
 
-| - | 15 g/100 ml bei Fruchtsaft bzw. Fruchtnektar und auf |
+| – | 15 g/100 ml bei Fruchtsaft bzw. Fruchtnektar und auf |
 
 | deren Grundlage hergestellten Getränken; |
 
-| - | 20 g/100 g bei reinen Obstspeisen; |
+| – | 20 g/100 g bei reinen Obstspeisen; |
 
-| - | 25 g/100 g bei Desserts und Puddings; |
+| – | 25 g/100 g bei Desserts und Puddings; |
 
-| - | 5 g/100 g bei sonstigen Getränken, die nicht aus Milch |
+| – | 5 g/100 g bei sonstigen Getränken, die nicht aus Milch |
 
 | zubereitet sind. |
 
@@ -182,7 +216,11 @@ Die ernährungsphysiologischen Anforderungen beziehen sich auf das als verzehrsf
 
 | Vitamin A |
 
-| Bei Gemüsesaft muß der Gehalt an Vitamin A des Fertigproduktes mindestens 25 μg RE/100 kJ (100 μg RE/10 kcal) 1) betragen. |
+| Bei Gemüsesaft muß der Gehalt an Vitamin A des |
+
+| Fertigproduktes mindestens 25 μg RE/100 kJ (100 μg |
+
+| RE/10 kcal) 1) betragen. |
 
 | Anderer Beikost darf Vitamin A nicht zugesetzt werden. |
 
