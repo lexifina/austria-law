@@ -34,7 +34,7 @@ Bei der Besetzung von Planstellen in ausgegliederten Einrichtungen ist mit der i
 
 Stand
 
-(1) Personalaufnahmen, die eine Überschreitung der im Stellenplan festgelegten Anzahl der Planstellen oder der Gesamtjahresarbeitsleistungen erfordern (überplanmäßiger Personalbedarf), bedürfen der bundesfinanzgesetzlichen Bewilligung. Hievon ausgenommen sind die Fälle der Absätze 2 bis 4, 7 und 8 sowie des Punktes 8 Abs. 3.
+(1) Personalaufnahmen, die eine Überschreitung der im Stellenplan festgelegten Anzahl der Planstellen oder der Gesamtjahresarbeitsleistungen erfordern (überplanmäßiger Personalbedarf), bedürfen der bundesfinanzgesetzlichen Bewilligung. Hievon ausgenommen sind die Fälle der Absätze 2 bis 4 und 7 bis 9 sowie des Punktes 8. Abs. 3.
 
 (2) Gemäß Absatz 1 letzter Satz können Personen aufgenommen werden, die im Ausland zu Übersetzungsleistungen oder zu Hilfsdiensten im konsularischen Bereich oder zu einer anderen als geistigen Arbeitsleistung herangezogen werden. Die für solcherart beschäftigte Personen erforderliche Anzahl der Gesamtjahresarbeitsleistungen ist vom jeweiligen Bundesminister im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. (Regelung für sur-place Kräfte)
 
@@ -52,11 +52,13 @@ Stand
 
 (8) Gemäß Abs. 1 letzter Satz können in den Planstellenbereichen 6050 und 6052 Vertragslehrer des Entlohnungsschemas II L, die ausschließlich in nicht gesicherter Verwendung gemäß § 42b Abs. 2 VBG stehen, aufgenommen werden. Die dafür erforderliche Anzahl der Gesamtjahresarbeitsleistungen ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. Die solcherart zur Verfügung stehenden Planstellen sind auch zur Abdeckung von Mehrdienstleistungen heranzuziehen. Fälle, für die gemäß Punkt 5 Vertragslehrer als Ersatzkräfte aufgenommen werden können, sind bei der Berechnung für die Gesamtarbeitsleistung nicht zu berücksichtigen. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
 
-(9) Durch die Absätze 2 bis 8 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
+(9) Werden in einem Planstellenbereich Arbeitsplätze für die Ausbildung von Verwaltungspraktikanten vorgesehen, kann der Bundeskanzler für die Besetzung dieser Arbeitsplätze Planstellen zuweisen. Hiefür stehen 250 Planstellen zur Verfügung.
+
+(10) Durch die Absätze 2 bis 9 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
 
 4. Bindung von Planstellen
 
-Innerhalb desselben finanzgesetzlichen Ansatzes können freie Planstellen einer Verwendungs-/Entlohnungsgruppe immer dann gebunden werden, wenn der zu bindende Planstellenwert zumindest gleichwertig oder höherwertiger als der Arbeitsplatzwert des Bediensteten ist. Ein Anspruch auf Zuordnung zu einer bestimmten Verwendungs-/Entlohnungsgruppe und/oder Funktions-/Besoldungsgruppe ist daraus nicht ableitbar. Die Dienstzulagengruppe ist bei der Festlegung der Gleich- bzw. Höherwertigkeit mit zu berücksichtigen. Diese Bestimmungen gelten sinngemäß auch für Bereiche wie Richter, Staatsanwälte, im K-Schema oder im PT- und PF-Schema.
+Innerhalb desselben Kapitels können freie Planstellen einer Verwendungs-/Entlohnungsgruppe immer dann gebunden werden, wenn der zu bindende Planstellenwert zumindest gleichwertig oder höherwertiger als der Arbeitsplatzwert des Bediensteten ist. Ein Anspruch auf Zuordnung zu einer bestimmten Verwendungs-/Entlohnungsgruppe und/oder Funktions-/Besoldungsgruppe ist daraus nicht ableitbar. Die Dienstzulagengruppe ist bei der Festlegung der Gleich- bzw. Höherwertigkeit mit zu berücksichtigen. Diese Bestimmungen gelten sinngemäß auch für Bereiche wie Richter, Staatsanwälte, im K-Schema oder im PT- und PF-Schema.
 
 (1) Folgende Bestimmungen sind zu beachten.
 
