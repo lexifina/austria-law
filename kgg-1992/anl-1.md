@@ -16,13 +16,13 @@ Gebühr
 
 (1) Anbringen betreffend Dokumentenbeschaffungen,
 
-Nachlaßangelegenheiten oder Ausforschung .......... 200 S
+Nachlaßangelegenheiten oder Ausforschung .......... 24 Euro
 
 (2) Zustellung oder Weiterleitung einer Schrift
 
-an eine Privatperson .............................. 150 S
+an eine Privatperson .............................. 18 Euro
 
-(3) Für jede Beilage (Abs. 1 und 2) ............. 50 S
+(3) Für jede Beilage (Abs. 1 und 2) ............. 6 Euro
 
 (4) Werden mit einem Anbringen mehrere Ansuchen gestellt, so ist
 
@@ -40,9 +40,9 @@ dadurch veranlaßte Amtshandlung keine besondere Konsulargebühr
 
 festgesetzt ist,
 
-1. für den ersten Bogen ......................... 350 S
+1. für den ersten Bogen ......................... 42 Euro
 
-2. für jeden weiteren Bogen ..................... 200 S
+2. für jeden weiteren Bogen ..................... 24 Euro
 
 (2) Gebührenfrei sind Quittungen und Verpflichtungserklärungen
 
@@ -50,11 +50,11 @@ betreffend Unterstützungs- bzw. Heimsendungsdarlehen.
 
 TARIFPOST 3 Abschriften, Vervielfältigungen
 
-(1) Anfertigung einer Abschrift, für jeden Bogen. 300 S
+(1) Anfertigung einer Abschrift, für jeden Bogen. 36 Euro
 
 (2) Anfertigung einer Vervielfältigung, für
 
-jeden Bogen ....................................... 100 S
+jeden Bogen ....................................... 12 Euro
 
 TARIFPOST 4 Beglaubigungen
 
@@ -62,23 +62,23 @@ TARIFPOST 4 Beglaubigungen
 
 des Amtssiegels oder beides gemeinsam, oder der
 
-Unterschrift einer Privatperson ................... 250 S
+Unterschrift einer Privatperson ................... 30 Euro
 
 (2) Beglaubigung der Richtigkeit einer Abschrift
 
 oder einer sonstigen Vervielfältigung, für jeden
 
-Bogen ............................................. 250 S
+Bogen ............................................. 30 Euro
 
 TARIFPOST 5 Ausstellung von Bescheinigungen
 
 (1) In Staatsbürgerschaftsangelegenheiten
 
-1. Staatsbürgerschaftsnachweis .................. 400 S
+1. Staatsbürgerschaftsnachweis .................. 48 Euro
 
-2. sonstige Bescheinigungen ..................... 350 S
+2. sonstige Bescheinigungen ..................... 42 Euro
 
-(2) In anderen Angelegenheiten .................. 350 S
+(2) In anderen Angelegenheiten .................. 42 Euro
 
 (3) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder
 
@@ -86,173 +86,91 @@ Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten.
 
 TARIFPOST 6 Reisedokumente
 
-(1) Ausstellung eines Reisepasses ............... 500 S
+(1) Ausstellung eines Reisepasses ............... 72 Euro
 
 (2) Über Antrag erfolgte Änderungen in einem
 
-Reisepaß ohne Rücksicht auf deren Anzahl .......... 200 S
+Reisepaß ohne Rücksicht auf deren Anzahl .......... 24 Euro
 
 (3) Verlängerung der Gültigkeitsdauer eines
 
-Fremdenpasses oder eines Konventionsdokuments ..... 200 S
+Fremdenpasses oder eines Konventionsdokuments ..... 24 Euro
 
 (4) Ausstellung eines Rückkehrausweises für
 
 Staatsbürger eines Mitgliedstaates der
 
-Europäischen Union ................................ 200 S
+Europäischen Union ................................ 24 Euro
 
 TARIFPOST 7 Einreise- und Aufenthaltstitel
 
-(1) Erteilung eines Einreisetitels (Visums):
+(1) Erteilung eines Einreisetitels:
 
 1. Flugtransitvisum (Visum für den Flughafentransit,
 
-Visum A) .................................... 10 ECU
+Visum A) ............................................ 10 Euro
 
-2. Durchreisevisum (Visum B) ................... 10 ECU
+2. Durchreisevisum (Visum B) ........................... 10 Euro
 
 3. Reisevisum (Visum C)
 
-a) für den Aufenthalt bis zu 30 Tagen
+a) für den Aufenthalt bis zu 30 Tagen (Visum C1) .... 25 Euro
 
-(Visum C1) ............................... 25 ECU
+b) für den Aufenthalt bis zu 90 Tagen (Visum C2) .... 30 Euro
 
-b) für den Aufenthalt bis zu 90 Tagen
+plus 5 Euro für den Aufenthalt mit mehreren
 
-(Visum C2) ............................... 30 ECU
+Einreisen, beginnend mit der zweiten Einreise,
 
-c) für den Aufenthalt bis zu 90 Tagen mit
+c) für die mehrmalige Einreise mit einer
 
-mehreren Einreisen, beginnend mit der
-
-zweiten Einreise (Visum C2a) ............. 35 ECU
+Gültigkeitsdauer von einem Jahr (Visum C3) ....... 50 Euro
 
 d) für die mehrmalige Einreise mit einer
 
-Gültigkeitsdauer von einem Jahr (Visum C3) 50 ECU
+Gültigkeitsdauer bis zu fünf Jahren (Visum C4) ... 50 Euro
 
-e) für die mehrmalige Einreise mit einer
+plus 30 Euro für jedes zusätzliche Jahr.
 
-Gültigkeitsdauer bis zu fünf Jahren
+4. Flugtransitvisum, Durchreisevisum oder Reisevisum
 
-(Visum C4) ............................... 50 ECU
+mit räumlich beschränkter Gültigkeit ....... 50% der
 
-plus 30 ECU
-
-für jedes zusätzliche Jahr
-
-4. Flugtransitvisum, Durchreisevisum oder
-
-Reisevisum mit räumlich beschränkter
-
-Gültigkeit .................................. 50% der Gebühr
-
-des entsprechenden
-
-uneingeschränkten Visums
+Gebühr des entsprechenden uneingeschränkten Visums.
 
 5. Sammelvisum
 
-a) für den Flughafentransit oder die
+a) für den Flughafentransit oder die Durchreise für
 
-Durchreise für 5 bis 50 Personen ......... 10 ECU
+fünf bis 50 Personen ............................. 10 Euro
 
-plus 1 ECU
+plus 1 Euro pro Person,
 
-pro Person
+b) für den Aufenthalt bis zu 30 Tagen und für ein
 
-b) für den Aufenthalt bis zu 30 Tagen und für
+oder zwei Einreisen für fünf bis 50 Personen ..... 30 Euro
 
-ein oder zwei Einreisen für 5 bis
+plus 1 Euro pro Person,
 
-50 Personen .............................. 30 ECU
+c) für den Aufenthalt bis zu 30 Tagen für mehr als
 
-plus 1 ECU
+zwei Einreisen für fünf bis 50 Personen .......... 30 Euro
 
-pro Person
+plus 3 Euro pro Person.
 
-c) für den Aufenthalt bis zu 30 Tagen für
+6. Aufenthaltsvisum (Visum für den längerfristigen
 
-mehr als zwei Einreisen für 5 bis
-
-50 Personen .............................. 30 ECU
-
-plus 3 ECU
-
-pro Person
-
-6. Aufenthaltsvisum (Visum für den
-
-längerfristigen Aufenthalt, Visum D) ........ 600 S
-
-(2) Gebührenfrei ist die Erteilung
-
-- 1. eines Visums für Dienstreisen in Diplomatenpässen oder eines Diplomatenvisums in gewöhnliche Reisepässe,
-
-- 2. eines Visums in ein Laisser-passer der Vereinten Nationen oder eines Visums, das auf Grund einer völkerrechtlichen Verpflichtung kostenlos auszustellen ist,
-
-- 3. eines Visums für Dienstreisen in Dienstpässe oder eines Dienstvisums in gewöhnliche Reisepässe,
-
-- 4. eines Visums in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
-
-- 5. eines Visums für Studenten und Stipendiaten an österreichischen Universitäten und Hochschulen für einen Studienaufenthalt bis zu sechs Monaten oder wenn ein Antrag auf Erteilung einer Aufenthaltserlaubnis bei einer Inlandsbehörde bereits eingebracht wurde,
-
-- 6. eines Visums an Vortragende und Gastforscher an österreichischen Universitäten und Hochschulen, wenn ein Antrag auf Erteilung eines Aufenthaltstitels bei einer Inlandsbehörde bereits eingebracht wurde,
-
-- 7. eines Visums für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
-
-- 8. eines Visums für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
-
-- 9. eines Visums für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
-
-- 10. eines Visums für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung,
-
-- 11. eines Visums für folgende Angehörige eines österreichischen Staatsbürgers oder eines in Österreich zum Aufenthalt berechtigten EWR-Bürgers, die selbst nicht österreichische Staatsbürger oder EWR-Bürger sind:
-
-  - a) für seinen Ehegatten sowie die Verwandten in absteigender Linie, die noch nicht 21 Jahre alt sind oder denen Unterhalt gewährt wird,
-
-  - b) für seine Verwandten und die Verwandten seines Ehegatten in aufsteigender Linie, denen er Unterhalt gewährt.
-
-EWR-Bürger sind Fremde, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
-
-(3) Erteilung eines Aufenthaltstitels:
-
-Aufenthaltserlaubnis für Saisonarbeitskräfte,
-
-kurzfristig Betriebsentsandte, kurzfristig
-
-Kunstausübende und unselbständig Erwerbstätige,
-
-soweit die Berufsvertretungsbehörden nach den
-
-einschlägigen Bestimmungen des Fremdengesetzes 1997
-
-in der geltenden Fassung zur Erteilung ermächtigt
-
-sind .............................................. 600 S
-
-(4) Gebührenfrei ist die Erteilung eines Aufenthaltstitels für
-
-Lehrer, Vortragende und Gastforscher für einen Aufenthalt bis zu
-
-sechs Monaten, wenn die Lehr-, Vortrags- oder Forschungstätigkeit
-
-von einem Rechtsträger im Sinne des § 1 Abs. 1 des
-
-Amtshaftungsgesetzes, BGBl. Nr. 20/1949, in der geltenden Fassung
-
-entgolten wird.
+Aufenthalt, Visum D) ................................ 72 Euro
 
 TARIFPOST 8 Vidierungen
 
 Erteilung einer Vidierung in anderen
 
-Angelegenheiten als Paßsachen ..................... 300 S
+Angelegenheiten als Paßsachen ..................... 36 Euro
 
 TARIFPOST 9 Leichenpässe
 
-(1) Ausfertigung eines Leichenpasses ............ 800 S
+(1) Ausfertigung eines Leichenpasses ............ 96 Euro
 
 (2) Gebührenfrei ist die Ausfertigung eines Leichenpasses für die
 
@@ -268,25 +186,25 @@ Dienstes oder einer öffentlichen Funktion im Ausland verstorbenen
 
 TARIFPOST 10 Vernehmungen im Rechts- und Amtshilfeverfahren
 
-für jede begonnene Stunde der Amtshandlung ...... 500 S
+für jede begonnene Stunde der Amtshandlung ...... 72 Euro
 
 TARIFPOST 11 Verwahrnisse
 
 (1) Übernahme eines Verwahrstückes und Ausstellung
 
-einer Empfangsbestätigung ......................... 400 S
+einer Empfangsbestätigung ......................... 48 Euro
 
 (2) Verwahrung und Ausfolgung
 
 1. wenn die Verwahrung nicht länger als sechs
 
-Monate gedauert hat .......................... 300 S
+Monate gedauert hat .......................... 36 Euro
 
 2. wenn die Verwahrung länger als sechs, aber
 
-nicht länger als zwölf Monate gedauert hat ... 700 S
+nicht länger als zwölf Monate gedauert hat ... 84 Euro
 
-3. für jedes weitere angefangene Jahr ........... 1 000 S
+3. für jedes weitere angefangene Jahr ........... 120 Euro
 
 (3) Mehrere zu einem Paket verpackte Gegenstände gelten als ein
 
@@ -298,13 +216,13 @@ werden
 
 (1) 1. für jede begonnene Stunde der Amtshandlung
 
-einschließlich des Hin- und Rückweges .... 500 S
+einschließlich des Hin- und Rückweges .... 72 Euro
 
 2. wenn die Abwesenheit vom Amt länger als
 
 sechs Stunden dauert, für jede weitere
 
-begonnene Stunde ......................... 400 S
+begonnene Stunde ......................... 48 Euro
 
 (2) Die Gebühren nach Abs. 1 sind auch dann zu entrichten, wenn die
 
@@ -316,10 +234,20 @@ TARIFPOST 13 Auszahlung von Geldbeträgen auf Grund von
 
 Depoterrichtungen (ausgenommen Haftunterstützung)
 
-je Depoterrichtung bis 1 000 S ................... 50 S
+je Depoterrichtung bis 120 Euro .................. 6 Euro
 
 je Depoterrichtung von mehr als
 
-1 000 S und bis 5 000 S ........................... 100 S
+120 Euro und bis 5 000 S .......................... 12 Euro
 
-je Depoterrichtung über 5 000 S .................. 200 S
+je Depoterrichtung über 5 000 S .................. 24 Euro
+
+TARIFPOST 14 Weiterleitung von Rechtshilfeersuchen in bürgerlichen
+
+Rechtssachen
+
+Weiterleitung eines Rechtshilfeersuchens in bürgerlichen
+
+Rechtssachen, sofern nicht Tarifpost 1 Absatz 2 oder
+
+Tarifpost 10 zur Anwendung zu kommen hat .................. 72 Euro
