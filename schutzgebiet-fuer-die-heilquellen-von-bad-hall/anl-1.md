@@ -1,5 +1,1 @@
----------------------------------------------------------------------
-
-Anm.: Anlage nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+/Dokumente/Bundesnormen/NOR40028506/image001.png
