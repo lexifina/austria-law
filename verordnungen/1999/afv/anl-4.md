@@ -6,7 +6,7 @@ REPUBLIK ÖSTERREICH
 
 Republic of Austria
 
-Republique d'Autriche
+Republique d`Autriche
 
 Fernmeldebüro für
 
@@ -78,23 +78,35 @@ T/R61-01.
 
 a reussi un examen de radioamateur conformement au reglement de
 
-l'Union internationale des telecommunications (UIT). L'epreuve en
+l`Union internationale des telecommunications (UIT). L`epreuve en
 
 question correspond a la classification ...... de la Recommandation
 
 CEPT T/R61-02 (HAREC). Conformement a la reglementation regissant
 
-les radioamateurs de l'Autriche, le titulaire du present certificat
+les radioamateurs de l`Autriche, le titulaire du present certificat
 
-est en droit d'obtenir la licence nationale dela categorie .......
+est en droit d`obtenir la licence nationale dela categorie .......
 
 En application de la Recommandation CEPT T/R61-01, la licence
 
 nationale de cette categorie correspond a la classification ......,
 
-comme defini dans les colonnes 4 respectivement 5 de l'Annexe II de
+comme defini dans les colonnes 4 respectivement 5 de l`Annexe II de
 
 la Recommandation CEPT T/R61-01.
+
+Zusatz für Stufe 1: Die Prüfung aus Morsetelegrafie wurde im Tempo
+
+von ... Worte pro Minute (... Zeichen pro Minute) abgelegt.
+
+Supplement for licence class 1: The examination has been passed with
+
+a speed of ... words per minute (... signs per minute).
+
+Note additionelle pour catègorie 1: L`examen a ètè réussi à la
+
+vitesse de ... mots à la minute (... signes à la minute).
 
 ..................., am ...................
 
@@ -114,7 +126,7 @@ address their enquiries to the issuing national Authority.
 
 Les autorites officielles desirant des informations sur ce document
 
-devront adresser leurs demandes a l'Autorite nationale competente
+devront adresser leurs demandes a l`Autorite nationale competente
 
 mentionnee ci-dessous.
 

@@ -160,7 +160,7 @@ Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niede
 
 Zulässige technische Merkmale:
 
-Sendearten: A1A, J2B, F1B, J3E (inklusive Packet Radio)
+Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive Packet Radio)
 
 Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt Sendeantenne(n): drehbare Richtantenne(n), horizontal polarisiert; Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
 

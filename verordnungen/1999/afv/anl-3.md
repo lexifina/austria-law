@@ -98,7 +98,7 @@ Fernsehen (Bild) R3F 1, 2, 3
 
 FREQUENZMODULIERTE (F) oder PHASENMODULIERTE (G) AUSSENDUNGEN
 
-Im Amateurfunkdienst darf auch Phasenmodulation verwendet werden. In diesem Fall ist das erste Hauptmerkmal „F'' durch „G'' zu ersetzen.
+Im Amateurfunkdienst darf auch Phasenmodulation verwendet werden. In diesem Fall ist das erste Hauptmerkmal „F” durch „G” zu ersetzen.
 
 Frequenzmodulation, ein einziger Kanal, der quantisierte oder digitale Information enthält, ohne Verwendung eines modulierten Hilfsträgers:
 
@@ -113,6 +113,8 @@ Fernschreibtelegraphie
 Faksimile F1C 1, 2, 3
 
 Fernwirken F1D nur Relais
+
+Packet Radio F1D 1, 2, 3
 
 Frequenzmodulation, ein einziger Kanal, der quantisierte oder
 
@@ -177,3 +179,9 @@ L3E 1, 2
 M3E 1, 2
 
 Q3E 1, 2
+
+KOMBINIERTE AMPLITUDEN-FREQUENZMODULIERTE AUSSENDUNGEN
+
+Fernsehen (Bild und Ton) D8W 1, 2, 3
+
+(Bild in C3F wobei der Bildträger zusätzlich mit Schmalband F3E mit einem Hub von maximal 5 kHz moduliert wird.)
