@@ -258,6 +258,10 @@ Die Fertigung von keramischen Vielschichtbauelementen, soweit dazu thermische Pr
 
 Das Bohren der Leiterplatten, das galvanische Aufbringen von Kupfer und die Strukturierung der Leiterplatten mittels Fotoprozeß.
 
+- 20. Herstellung von Aluminium-Getränkedosen
+
+Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Blankdose, Vorlackieren und Drucken einschließlich der Trocknung, Innenlackieren, Necken und Bördeln, Testen sowie Palettieren.
+
 IV. Holzverarbeitung
 
 - 1. Spanplattenerzeugung
