@@ -70,9 +70,9 @@ dernisse ersetzt:
 
 1. Die Lehrbefähigung für Haupt-
 
-schulen oder für Polytechni-
+schulen oder für bzw.
 
-sche Schulen;
+Polytechnische Schulen;
 
 2. die für die betreffende Son-
 
@@ -482,19 +482,19 @@ Verwendung: Erfordernis:
 
 Lehrer an Volksschulen, Haupt- Lehramtsprüfung für Volksschulen
 
-schulen, Sonderschulen und an einer Pädagogischen Akademie,
+schulen, Sonderschulen, Poly- an einer Pädagogischen Akademie,
 
-Polytechnischen Schulen soweit Lehramtsprüfung an einer Reli-
+technischen Schulen und haus- Lehramtsprüfung an einer Reli-
 
-sie nicht die Erfordernisse gionspädagogischen Akademie oder
+wirtschaftlichen Berufsschulen, gionspädagogischen Akademie oder
 
-für die Verwendungsgruppe Lehrbefähigung für Volksschulen.
+soweit sie nicht die Erforder- Lehrbefähigung für Volksschulen.
 
-L 2a 2 oder für eine höhere Dieses Erfordernis wird ersetzt:
+nisse für die Verwendungsgruppe Dieses Erfordernis wird ersetzt:
 
-Verwendungsgruppe erfüllen. 1. Bei Religionslehrern durch
+L 2a 2 oder für eine höhere Ver- 1. Bei Religionslehrern durch
 
-die erfolgreiche Ablegung
+wendungsgruppe erfüllen. die erfolgreiche Ablegung
 
 der Reifeprüfung an einer
 
