@@ -1,11 +1,3 @@
-Anlage 8
+### Anlage 8
 
-------------
-
----------------------------------------------------------------------
-
-Anlage nicht darstellbar!
-
-Es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+(Anm.: Anlage 8 ist als PDF dokumentiert.)
