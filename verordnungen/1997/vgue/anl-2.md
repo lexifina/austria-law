@@ -58,7 +58,7 @@ Isocyanate
 
 Hitze
 
-Gasrettungsdienst, schwere Atemschutzgeräte (mehr als 5 kg)
+Gasrettungsdienst, schwere Atemschutzgeräte (mehr als 5 kg) Beschäftigung von Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau
 
 Teil II: Untersuchungen bei Lärmeinwirkung
 
@@ -1583,6 +1583,42 @@ wiederholter Unterschreitung von 100% des entsprechenden Leistungsgrenzwertes in
 insulinpflichtiger Diabetes,
 
 hochgradiger Beeinträchtigung des Sehvermögens und des Hörvermögens.
+
+## Untersuchungen von Arbeitnehmer/innen unter 21 Jahren, die unter
+
+Tage im Bergbau beschäftigt werden
+
+- 1. Arbeitsanamnese, Familienanamnese, Beschwerden
+
+Es ist gezielt zu fragen nach:
+
+Erkrankungen und Beschwerden von Seiten des Herz-Kreislaufsystems, der Atmungsorgane und des Muskel-Skelett-Apparates, Bewusstseins- und Gleichgewichtsstörungen, Anfallsleiden, Klaustrophobie
+
+- 2. Befunderhebung:
+
+2.2. allgemeine ärztliche Untersuchung
+
+Dabei ist die Herz-Kreislauf-Funktion und die Funktion der Atemwege sowie der Muskel-Skelett-Apparat besonders zu berücksichtigen.
+
+2.3. Ergometrie
+
+2.4. Lungenfunktion
+
+2.5. erforderlichenfalls ein Lungenröntgen bzw. Berücksichtigung eines Röntgenbefunds nicht älter als ein Jahr
+
+- 3. Beurteilung
+
+Die Beurteilung der Eignung von Arbeitnehmer/innen unter 21 Jahren, die unter Tage im Bergbau beschäftigt werden, ist im Einzelfall nach dem körperlichen Gesamtzustand entsprechend dem Stand der Arbeitsmedizin vorzunehmen. Sie ist im Allgemeinen nicht gegeben bei:
+
+Vorliegen einer absoluten oder relativen Kontraindikation für Ergometrie,
+
+Erkrankungen der Atmungsorgane mit hochgradig eingeschränkter
+
+Lungenfunktion,
+
+Epilepsie,
+
+insulinpflichtiger Diabetes.
 
 ## Teil II
 
