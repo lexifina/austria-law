@@ -288,15 +288,11 @@ Methode:
 
 Atomabsorption (AAS)
 
-Die Toleranzgrenze beträgt 200 mg Calcium pro Liter Wein.
-
 - 20. KUPFER:
 
 Methode:
 
 Atomabsorption (AAS)
-
-Die Toleranzgrenze beträgt 1,0 mg Kupfer pro Liter Wein.
 
 - 21. URSPRÜNGLICHES MOSTGEWICHT:
 
