@@ -1,7 +1,7 @@
-Anlage 1 (§ 4)
+### Anlage 1 (§ 4)
 
---------------------------------
+(in hellgrauer Farbe in der Form
 
-(in hellgrauer Farbe in der Form und Größe des Führerscheines)
+und Größe des Führerscheines)
 
-(Anm.: Anlage 1 nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+/Dokumente/Bundesnormen/NOR40042463/image001.png
