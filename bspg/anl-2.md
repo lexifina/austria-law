@@ -1,46 +1,42 @@
-Anlage
+### Anlage
 
-----------------------------
-
-zu Artikel III, § 12, Teil 2
+### zu Artikel III, § 12, Teil 2
 
 Gliederung der Gewinn- und Verlustrechnung
 
-1. Zinserträge und ähnliche Erträge
+- 1. Zinserträge und ähnliche Erträge
 
 darunter:
 
-a) aus Bauspardarlehen
+  - a) aus Bauspardarlehen
 
-b) aus festverzinslichen Wertpapieren
+  - b) aus festverzinslichen Wertpapieren
 
-2. Zinsaufwendungen und ähnliche Aufwendungen
+- 2. Zinsaufwendungen und ähnliche Aufwendungen
 
 darunter:
 
 für Bauspareinlagen
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 I. NETTOZINSERTRAG
 
-3. Erträge aus Wertpapieren und Beteiligungen
+- 3. Erträge aus Wertpapieren und Beteiligungen
 
-a) Erträge aus Aktien, anderen Anteilsrechten und nicht
+  - a) Erträge aus Aktien, anderen Anteilsrechten und nicht festverzinslichen Wertpapieren
 
-festverzinslichen Wertpapieren
+  - b) Erträge aus Beteiligungen
 
-b) Erträge aus Beteiligungen
+  - c) Erträge aus Anteilen an verbundenen Unternehmen
 
-c) Erträge aus Anteilen an verbundenen Unternehmen
+- 4. Provisionserträge
 
-4. Provisionserträge
+- 5. Provisionsaufwendungen
 
-5. Provisionsaufwendungen
+- 6. Sonstige betriebliche Erträge
 
-6. Sonstige betriebliche Erträge
-
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 II. BETRIEBSERTRÄGE
 
@@ -60,7 +56,7 @@ darunter:
 
     - ee) Dotierung der Pensionsrückstellung
 
-    - ff) Dotierung der Abfertigungsrückstellung
+    - ff) Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen
 
   - b) sonstige Verwaltungsaufwendungen (Sachaufwand)
 
@@ -68,11 +64,11 @@ darunter:
 
 - 9. Sonstige betriebliche Aufwendungen
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 III. BETRIEBSAUFWENDUNGEN
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 IV. BETRIEBSERGEBNIS
 
@@ -84,7 +80,7 @@ IV. BETRIEBSERGEBNIS
 
 - 13. Erträge aus Wertberichtigungen auf Wertpapiere, die wie Finanzanlagen bewertet werden, sowie auf Beteiligungen und Anteile an verbundenen Unternehmen
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT
 
@@ -92,7 +88,7 @@ V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT
 
 - 15. Außerordentliche Aufwendungen
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 - 16. Außerordentliches Ergebnis (Zwischensumme aus Posten 14 und 15)
 
@@ -100,7 +96,7 @@ V. ERGEBNIS DER GEWÖHNLICHEN GESCHÄFTSTÄTIGKEIT
 
 - 18. Sonstige Steuern, soweit nicht in Posten 17 auszuweisen
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 VI. JAHRESÜBERSCHUSS/JAHRESFEHLBETRAG
 
@@ -112,12 +108,12 @@ Dotierung der Haftrücklage
 
 Auflösung der Haftrücklage
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 VII. JAHRESGEWINN/JAHRESVERLUST
 
 - 20. Gewinnvortrag/Verlustvortrag
 
----------------------------------------------------------------------
+_____________________________________________________________________________________
 
 VIII. BILANZGEWINN/BILANZVERLUST
