@@ -6,9 +6,7 @@ Schilling
 
 I. Ziviles Luftfahrtpersonal
 
-1. Ausstellung eines Flugschülerausweises
-
-(§ 51 LFG, § 1 ZLPV) ............................ 500
+1. (Anm.: aufgehoben durch BGBl. II Nr. 46/2004)
 
 2. Ausstellung eines Zivilluftfahrt-Personalausweises
 
@@ -22,9 +20,13 @@ Fallschirmspringer, Hänge- und Paragleiter,
 
 Sonderpiloten ................................ 1 200
 
-b) Berufspiloten, Berufspiloten 1. Klasse,
+b) Berufspiloten, Linienpiloten,
 
-Linienpiloten, Berufs-Hubschrauberpiloten..... 3 500
+Berufs-Hubschrauberpiloten,
+
+freigabeberechtigtes Personal gemäß
+
+JAR-66/Part-66 ............................... 3 500
 
 c) Luftschiffpiloten, Bordnavigatoren,
 
@@ -48,13 +50,11 @@ c) Ausweise gemäß TP 2 lit. c ................... 800
 
 eines Ausweises (§ 11 ZLPV)
 
-a) von Flugschülerausweisen...................... 300
+a) von Ausweisen gemäß TP 2 lit. a .............. 400
 
-b) von Ausweisen gemäß TP 2 lit. a .............. 400
+b) von Ausweisen gemäß TP 2 lit. b .............. 1 000
 
-c) von Ausweisen gemäß TP 2 lit. b .............. 1 000
-
-d) von Ausweisen gemäß TP 2 lit. c .............. 800
+c) von Ausweisen gemäß TP 2 lit. c .............. 800
 
 5. Ausstellung eines Anerkennungsscheines (§ 39 LFG,
 
@@ -63,6 +63,18 @@ d) von Ausweisen gemäß TP 2 lit. c .............. 800
 a) Ausweise gemäß TP 2 lit. a und c ............. 800
 
 b) Ausweise gemäß TP 2 lit. b ................... 2 600
+
+5a. Anerkennung ausländischer Zivilluftfahrerscheine (§ 39 LFG)
+
+in Form einer Sammelanerkennung für mehrere Piloten eines
+
+Luftverkehrsunternehmens für
+
+a) bis zu 10 Ausweise gemäß TP 2 lit. b ......... 400 Euro
+
+b) 11 bis 20 Ausweise gemäß TP 2 lit. b ......... 800 Euro
+
+c) über 20 Ausweise gemäß TP 2 lit. b ........... 1 200 Euro
 
 6. Erteilung eines Zivilfluglehrerdiploms (§ 47 LFG) 2 600
 
@@ -80,6 +92,18 @@ Hubschrauberpiloten .......................... 10 000
 
 b) für die Ausbildung aller anderen Piloten...... 8 000
 
+c) für die Ausbildung von freigabeberechtigtem
+
+Personal gemäß JAR-66/Part-66 (Erstausstellung
+
+für Ausbildungsbetriebe gemäß
+
+JAR-147/Part-147) ............................. 1 090 Euro
+
+d) in Verlängerung der Ausbildungsbewilligung gemäß
+
+lit. c ........................................ 363 Euro
+
 9. Erweiterung einer Ausbildungsbewilligung (§ 42 LFG)
 
 a) für die Ausbildung von Motorflugzeug- oder
@@ -95,6 +119,10 @@ b) für die Ausbildung aller anderen Piloten, pro
 zusätzliche Berechtigung oder zusätzliche
 
 praktische Ausbildungsstätte. ................ 2 000
+
+c) für Ausbildungsbetriebe gemäß JAR-147/Part-147
+
+pro zusätzliche Berechtigung ................. 363 Euro
 
 10. Erteilung einer Betriebsaufnahmebewilligung für
 
@@ -120,9 +148,7 @@ Zivilluftfahrerschule
 
 2. für eine unbestimmte Anzahl von Lehrgängen .. 2 500
 
-14. Zulassung als Ausbildungsunternehmen
-
-(§ 4 Abs. 3 lit. a FZVO) ....................... 2 000
+14. (Anm.: aufgehoben durch BGBl. II Nr. 46/2004)
 
 III. Zivilluftfahrzeuge und ziviles Luftfahrtgerät
 
@@ -134,29 +160,27 @@ und Ausstellung des Eintragungsscheines (§ 4
 
 ZLLV) für
 
-a) Segelflugzeuge und Freiballone .............. 2 500
+a) Motorluftfahrzeuge bis 500 kg ............... 2 500
 
-b) Motorluftfahrzeuge bis 500 kg ............... 2 500
+b) Motorluftfahrzeuge von 501 bis 1.000 kg ..... 2 650
 
-c) Motorluftfahrzeuge von 501 bis 1.000 kg ..... 2 650
+c) Motorluftfahrzeuge von 1.001 bis 1.500 kg ... 2 800
 
-d) Motorluftfahrzeuge von 1.001 bis 1.500 kg ... 2 800
+d) Motorluftfahrzeuge von 1.501 bis 2.000 kg ... 3 000
 
-e) Motorluftfahrzeuge von 1.501 bis 2.000 kg ... 3 000
+e) Motorluftfahrzeuge von 2.001 bis 5.000 kg ... 5 000
 
-f) Motorluftfahrzeuge von 2.001 bis 5.000 kg ... 5 000
+f) Motorluftfahrzeuge von 5.001 bis 10.000 kg .. 6 000
 
-g) Motorluftfahrzeuge von 5.001 bis 10.000 kg .. 6 000
+g) Motorluftfahrzeuge von 10.001 bis 25.000 kg . 7 000
 
-h) Motorluftfahrzeuge von 10.001 bis 25.000 kg . 7 000
+h) Motorluftfahrzeuge von 25.001 bis 50.000 kg . 8 000
 
-i) Motorluftfahrzeuge von 25.001 bis 50.000 kg . 8 000
+i) Motorluftfahrzeuge von 50.001 bis 100.000 kg 9 000
 
-j) Motorluftfahrzeuge von 50.001 bis 100.000 kg 9 000
+j) Motorluftfahrzeuge von 100.001 bis 200.000 kg 10 000
 
-k) Motorluftfahrzeuge von 100.001 bis 200.000 kg 10 000
-
-l) Motorluftfahrzeuge über 200.000 kg .......... 12 000
+k) Motorluftfahrzeuge über 200.000 kg .......... 12 000
 
 17. Änderung der Eintragung und Berichtigung des
 
@@ -308,9 +332,11 @@ l) Motorluftfahrzeuge über 200.000 kg .......... 6 000
 
 25. Erteilung der Genehmigung gemäß § 132 LFG ...... 2 000
 
-26. Prüfung der Lärmzulässigkeit und Ausstellung der
+26. Prüfung der Lärmzulässigkeit (§ 4 ZLZV) ........ 145 Euro
 
-Lärmzulässigkeitsbescheinigung (§§ 2, 4 ZLZV) .. 3 000
+26a. Ausstellung der Lärmzulässigkeitsbescheinigung
+
+(§ 2 ZLZV) ..................................... 73 Euro
 
 27. Nachprüfung der Lärmzulässigkeit (§ 5 ZLZV) .... 2 000
 
@@ -346,7 +372,7 @@ k) Motorluftfahrzeuge von 100.001 bis 200.000 kg 200 000
 
 l) Motorluftfahrzeuge über 200.000 kg .......... 220 000
 
-m) Fallschirme, Hänge- und Paragleiter ......... 10 000
+m) motorisierte Hänge- und Paragleiter ......... 10 000
 
 n) Triebwerke und Hilfskraftanlagen ............ 10 000
 
@@ -430,7 +456,7 @@ k) Motorluftfahrzeuge von 100.001 bis 200.000 kg 45 000
 
 l) Motorluftfahrzeuge über 200.000 kg .......... 50 000
 
-m) Fallschirme, Hänge- und Paragleiter ......... 6 000
+m) motorisierte Hänge- und Paragleiter ......... 6 000
 
 n) Triebwerke und Hilfskraftanlagen ............ 5 000
 
@@ -452,9 +478,9 @@ t) Fesselballone über 20 kg, Flugmodelle über
 
 u) Ausrüstung .................................. 2 000
 
-30. Nachprüfung von Luftfahrzeugen und
+30. Periodische Nachprüfung von Luftfahrzeugen
 
-Luftfahrtgerät (§ 40 Abs. 1 Z 5 ZLLV) für
+(§ 40 Abs. 1 ZLLV 1999) für
 
 a) Segelflugzeuge und Freiballone .............. 3 000
 
@@ -480,7 +506,7 @@ k) Motorluftfahrzeuge von 100.001 bis 200.000 kg 18 000
 
 l) Motorluftfahrzeuge über 200.000 kg .......... 20 000
 
-m) Fallschirme, Hänge- und Paragleiter ......... 3 000
+m) motorisierte Hänge- und Paragleiter ......... 3 000
 
 n) Triebwerke und Hilfskraftanlagen ............ 3 000
 
@@ -502,13 +528,11 @@ t) Fesselballone über 20 kg, Flugmodelle über
 
 u) Ausrüstung .................................. 1 500
 
-30a. Nachprüfung von Luftfahrzeugen und
+30a. Für eine andere als die periodische Nachprüfung
 
-Zivilluftfahrtgerät (gemäß § 40 Abs. 1 Z 1, 2,
+von Luftfahrzeugen ein Drittel der in der TP 30
 
-3, 4, 6 oder 7 ZLLV) ein Drittel der in TP 30
-
-genannten Beträge
+genannten Beträge.
 
 31. Änderung der Verwendungs-, Einsatz-, oder
 
@@ -586,11 +610,23 @@ b) für mehrere Fälle ........................... 2 000
 
 mit optischen oder elektrischen Störwirkungen
 
-(§ 94 Abs. 2 LFG) .............................. 8 000
+(§ 94 LFG)
 
-45. Erteilung einer Ausnahmebewilligung für
+a) für eine Betriebsdauer der Anlage bis zu
 
-Luftfahrthindernisse (§§ 91 u. 93 LFG) ......... 6 000
+3 Tagen ...................................... 290 Euro
+
+b) für eine Betriebsdauer der Anlage für mehr als
+
+3 Tage ....................................... 580 Euro.
+
+45. Bewilligung zur Durchführung von besonderen
+
+An- und Abflugverfahren (§ 19 Abs. 5 LVR) pro
+
+Luftfahrzeug unterschiedlicher Leistung
+
+und pro Verfahren ............................... 220 Euro.
 
 46. Bewilligung zur Unterschreitung der
 
@@ -640,17 +676,11 @@ a) pro Organ und angefangener halber Stunde der
 
 Amtshandlung vor Ort ........................... 500
 
-b) zusätzlich Reisezeitpauschale pro Organ:
+b) zusätzlich Reisezeitvergütung pro Organ und
 
-im Inland bis 100 km ........................ 1 000
+angefangene halbe Stunde .................... 36,34 Euro
 
-im Inland von 100 km bis 200 km ............. 2 000
-
-im Inland über 200 km ....................... 3 000
-
-c) im Ausland .................................. 5 000
-
-d) zusätzlich Reise- und Aufenthaltskosten
+c) zusätzlich Reise- und Aufenthaltskosten
 
 nach tatsächlichem Anfall
 
@@ -680,11 +710,17 @@ der Amtshandlung der im festgesetzten Termin
 
 enthaltene Zeitpunkt gilt.
 
-50. Amtshandlungen zur Überprüfung von Luftfahrzeugen
+50. Amtshandlungen am Sitz der Behörde zur
 
-und Luftfahrtgerät am Sitz der Behörde, pro Organ
+Überprüfung von Luftfahrzeugen und Luftfahrtgerät
 
-und angefangener halber Stunde der Amtshandlung 500
+und zur Erledigung von Parteiansuchen auf Grund
+
+des § 19 Abs. 5 LVR und der JAR-147/Part-147,
+
+pro Organ und angefangener halber Stunde der
+
+Amtshandlung ................................... 36,34 Euro.
 
 - 51. Bei Amtshandlungen gemäß TPen 48, 49 und 50 an Werktagen in der Zeit vor 07.00 Uhr und nach 17.00 Uhr, sowie an Samstagen, Sonn- und Feiertagen, beträgt die Gebühr für Zeitaufwand bzw. die Ersatzgebühr das Doppelte der in TPen 48, 49 und 50 diesbezüglich genannten Gebühren.
 
