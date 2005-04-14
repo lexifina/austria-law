@@ -1,5 +1,9 @@
 BUNDESVORANSCHLAG 2005
 
-(Anm.: Bundesvoranschlag 2005 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+(Anm.: Bundesvoranschlag 2005 nicht darstellbar, es wird auf die
+
+Kundmachung des BGBl. im RIS verwiesen:)
 
 Bundesgesetzblatt I Nr. 132/2004
+
+Bundesgesetzblatt I Nr. 17/2005

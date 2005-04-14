@@ -60,7 +60,19 @@ Stand
 
 (9) Werden in einem Planstellenbereich Arbeitsplätze für die Ausbildung von Verwaltungspraktikanten vorgesehen, kann der Bundeskanzler für die Besetzung dieser Arbeitsplätze Planstellen zuweisen. Hiefür stehen 250 Planstellen zur Verfügung.
 
-(10) Durch die Absätze 2 bis 9 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
+(10) Über den im Stellenplan für das Bundesministerium für Inneres (Kapitel 11) festgesetzten Stand können im Rahmen eines Aspirantenpools bis zu 200 Personen zum Zwecke der Grundausbildung für den Exekutivdienst aufgenommen werden.
+
+Weiters können über die oben festgesetzte Anzahl an Poolplanstellen zur Aufstockung des Aspirantenpools Planstellen aus dem Teil II/A des Kapitels 11 herangezogen werden. Die Einhaltung des budgetären Personalaufwandes muss dabei jederzeit sichergestellt sein.
+
+Im ersten Ausbildungsjahr sind alle Bediensteten in der Grundausbildung für den Exekutivdienst, die neu aufgenommen werden, als Vertragsbedienstete mit Sondervertrag aufzunehmen.
+
+(11) Über den im Stellenplan für das Bundesministerium für Justiz (Kapitel 30) festgesetzten Stand können im Rahmen eines Aspirantenpools bis zu 100 Personen zum Zwecke der Grundausbildung für den Exekutivdienst aufgenommen werden.
+
+Weiters können über die oben festgesetzte Anzahl an Poolplanstellen zur Aufstockung des Aspirantenpools Planstellen aus dem Teil II/A des Kapitels 30 herangezogen werden. Die Einhaltung des budgetären Personalaufwandes muss dabei jederzeit sichergestellt sein.
+
+Im ersten Ausbildungsjahr sind alle Bediensteten in der Grundausbildung für den Exekutivdienst (Justizwache), die neu aufgenommen werden, als Vertragsbedienstete mit Sondervertrag aufzunehmen.
+
+(12) Durch die Absätze 2 bis 11 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
 
 4. Bindung von Planstellen
 
@@ -85,6 +97,8 @@ Innerhalb desselben Kapitels können freie Planstellen einer Verwendungs-/Entloh
 (3) Wird ein nicht im Bundesdienst stehender Bediensteter in einem Planstellenbereich des Bundes verwendet und trägt der Bund, ohne hiezu gesetzlich verpflichtet zu sein, die Personalkosten, so ist für die Dauer der Verwendung eine dem Beschäftigungsausmaß und der Wertigkeit der Dienstleistungen des Bediensteten entsprechende freie Planstelle oder ein dementsprechender Planstellenanteil dieses Planstellenbereiches zu binden.
 
 Diese Bestimmung ist nicht anzuwenden, wenn eine Person, die nicht im Bundesdienst steht, von einem Bundesministerium im Ausland zu Übersetzungsleistungen oder im konsularischen Bereich oder zu einer anderen als geistigen Arbeitsleistung herangezogen wird.
+
+Diese Bestimmung ist nicht anzuwenden, wenn Personen - in einer Höchstanzahl bis zu 200 - die nicht im Bundesdienst stehen, aber Bedienstete der Österreichischen Bundesbahn (ÖBB) sind, zur Arbeitsleistung dem Bundesministerium für Justiz überlassen werden.
 
 (4) Für Verträge mit Einzelpersonen, die der Sozialversicherungspflicht unterliegen und einem Dienstvertrag oder freien Dienstvertrag entsprechen, ist eine dem Beschäftigungsausmaß und der Wertigkeit der Leistungen entsprechende freie Planstelle oder ein dementsprechender freier Planstellenanteil des betroffenen Planstellenbereiches zu binden.
 
@@ -174,6 +188,10 @@ Der Stellenplan kann vom Bundeskanzler im Einvernehmen mit dem zuständigen Bund
 
 Bundesbedienstete, die einen Karenzurlaub vor Ruhestandsversetzung gemäß §§ 16 oder 22a des Bundesbediensteten-Sozialplangesetzes 1997 bzw. Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses gemäß §§ 20 oder 22c leg. cit. antreten, sind bis zu ihrer tatsächlichen Ruhestandsversetzung/Auflösung ihres Dienstverhältnisses im Teil II.A des Stellenplanes weiterzuführen. Bei den betroffenen Planstellenbereichen des jeweiligen Kapitels ist eine Fußnote beizufügen, dass in den ausgewiesenen Zahlen Bedienstete mit Sozialplanregelung enthalten sind. Die Wertigkeiten dieser Arbeitsplätze sind dem ANNEX/Teil 3 zu entnehmen. Auf diese Planstellen darf keine Ernennung oder Aufnahme mehr erfolgen und sie sind mit der Ruhestandsversetzung des karenzierten Beamten/mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten zu streichen.
 
-(Anm.: Stellenplan 2005 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+(Anm.: Stellenplan 2005 nicht darstellbar, es wird auf die
+
+Kundmachung des BGBl. im RIS verwiesen:)
 
 Bundesgesetzblatt I Nr. 132/2004
+
+Bundesgesetzblatt I Nr. 17/2005
