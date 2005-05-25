@@ -98,6 +98,8 @@ Endlosfaser 5,75
 
 27c Lyocell 13,00
 
+27d Polylactid 1,50
+
 28 Polyester 1,50
 
 29 Polyäthylen 1,50
