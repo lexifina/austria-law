@@ -1,241 +1,87 @@
-Anhang 1
+### Anhang 1
 
-Burgenland
+## Burgenland
 
-____________________________________________________________________
+| ALTLAST B1: Anschüttung Schilfbereich |
 
-ALTLAST B1: Anschüttung Schilfbereich
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Rust Rust Rust (30018) 613/1, 613/135, 613/174, 618/3, 618/4, 618/7, 618/8, 618/9, 618/10, 626/11, 4078/2, 4078/4, 4078/13, 4078/14, 4079/6, 4080/1, 4080/2, 4080/3, 4080/4, 4080/5, 4080/6, 4080/7, 4080/8, 4080/9 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Bezirk: Rust
+| Datum der Altlastausweisung: | 7.3.1991 |
 
-Gemeinde: Rust
+| Prioritätenklasse: | saniert |
 
-Katastralgemeinde: Rust (30018)
+| Datum der Prioritätenklassifizierung: | 24.2.2004 |
 
-Grundstücksnummern: 613/1, 613/135, 613/174,
+| ALTLAST B2: Gemeindedeponie Parndorf |
 
-618/3, 618/4, 618/7, 618/8,
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Neusiedl am See Parndorf Parndorf (32020) 1990, 1991, 1992 |
 
-618/9, 618/10, 626/11, 4078/2,
+| Art der Altlast: | Altablagerung |
 
-4078/4, 4078/13, 4078/14,
+| Datum der Altlastausweisung: | 4.5.1993 |
 
-4079/6, 4080/1, 4080/2,
+| Prioritätenklasse: | saniert |
 
-4080/3, 4080/4, 4080/5,
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-4080/6, 4080/7, 4080/8,
+| ALTLAST B3: Gemeindedeponie Illmitz |
 
-4080/9
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Neusiedl am See Apetlon Apetlon (32002) 1520/170, 1520/171, 1520/172 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Art der Altlast: Altablagerung
+| Datum der Altlastausweisung: | 30.11.1993 |
 
-____________________________________________________________________
+| Prioritätenklasse: | saniert |
 
-Datum der Altlastausweisung: 7.3.1991
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-____________________________________________________________________
+| ALTLAST B4: Bauschuttdeponie Unterpetersdorf |
 
-Prioritätenklasse: saniert
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Oberpullendorf Horitschon Unterpetersdorf (33061) 774, 775/1, 775/2, 775/3, 777 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Datum der Prioritätenklassifizierung: 24.2.2004
+| Datum der Altlastausweisung: | 22.3.1994 |
 
-____________________________________________________________________
+| Prioritätenklasse | : saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 18.8.1999 |
 
-ALTLAST B2: Gemeindedeponie Parndorf
+| ALTLAST B5: Deponie Pamhagen |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Neusiedl am See Pamhagen Pamhagen (32019) 4608/1, 4608/2, 4609, 4610, 4611/1, 4611/2 |
 
-Bezirk: Neusiedl am See
+| Art der Altlast: | Altablagerung |
 
-Gemeinde: Parndorf
+| Datum der Altlastausweisung: | 24.1.1995 |
 
-Katastralgemeinde: Parndorf (32020)
+| Prioritätenklasse: | saniert |
 
-Grundstücksnummern: 1990, 1991, 1992
+| Datum der Prioritätenklassifizierung: | 4.2.2004 |
 
-____________________________________________________________________
+| ALTLAST B6: Gemeindedeponie Apetlon |
 
-Art der Altlast: Altablagerung
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Neusiedl am See Apetlon Apetlon (32002) 1239 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Datum der Altlastausweisung: 4.5.1993
+| Datum der Altlastausweisung: | 23.2.1995 |
 
-____________________________________________________________________
+| Prioritätenklasse: | saniert |
 
-Prioritätenklasse: 3
+| Datum der Prioritätenklassifizierung: | 2.6.2003 |
 
-____________________________________________________________________
+| ALTLAST B7: Deponie Oberwart |
 
-Datum der Prioritätenklassifizierung: 26.7.1993
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Oberwart Oberwart Oberwart (34057) 20041, 20049/2 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 3.7.2000 |
 
-ALTLAST B3: Gemeindedeponie Illmitz
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
-
-Bezirk: Neusiedl am See
-
-Gemeinde: Apetlon
-
-Katastralgemeinde: Apetlon (32002)
-
-Grundstücksnummern: 1520/170, 1520/171, 1520/172
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 30.11.1993
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 10.1.1994
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST B4: Bauschuttdeponie Unterpetersdorf
-
-____________________________________________________________________
-
-Bezirk: Oberpullendorf
-
-Gemeinde: Horitschon
-
-Katastralgemeinde: Unterpetersdorf (33061)
-
-Grundstücksnummern: 774, 775/1, 775/2, 775/3, 777
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 22.3.1994
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 18.8.1999
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST B5: Deponie Pamhagen
-
-____________________________________________________________________
-
-Bezirk: Neusiedl am See
-
-Gemeinde: Pamhagen
-
-Katastralgemeinde: Pamhagen (32019)
-
-Grundstücksnummern: 4608/1, 4608/2, 4609, 4610,
-
-4611/1, 4611/2
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 24.1.1995
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 4.2.2004
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST B6: Gemeindedeponie Apetlon
-
-____________________________________________________________________
-
-Bezirk: Neusiedl am See
-
-Gemeinde: Apetlon
-
-Katastralgemeinde: Apetlon (32002)
-
-Grundstücksnummern: 1239
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 23.2.1995
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 2.6.2003
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST B7: Deponie Oberwart
-
-____________________________________________________________________
-
-Bezirk: Oberwart
-
-Gemeinde: Oberwart
-
-Katastralgemeinde: Oberwart (34057)
-
-Grundstücksnummern: 20041, 20049/2
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 3.7.2000
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 4.5.2001
-
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
