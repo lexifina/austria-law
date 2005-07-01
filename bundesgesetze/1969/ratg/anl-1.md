@@ -54,15 +54,17 @@ III. im Exekutionsverfahren:
 
 - b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
 
-- c) Erklärungen, durch die bloß einem Vorschlag zugestimmt wird, und Erklärungen über die Barzahlung nach § 171 Abs. 2 der Exekutionsordnung;
+- c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
 
-- d) (Anm.: aufgehoben durch BGBl. Nr. 519/1995)
+- d) Angabe des Entschädigungsbetrags nach § 211 EO;
 
-- e) Äußerungen des Drittschuldners über Bestand und Höhe des gepfändeten Anspruches;
+- e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
 
-- f) Einstellungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
+- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
 
-- g) Anträge nach § 47 oder 48 der Exekutionsordnung;
+- g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
+
+- h) Forderungsanmeldungen;
 
 IV. im Konkurs- und Ausgleichsverfahren:
 
@@ -198,9 +200,7 @@ um 11,90 Euro mehr,
 
 über 36 340 Euro 0,5 vT,
 
-über 363 360 Euro
-
-überdies vom Mehrbetrag
+über 363 360 Euro überdies vom Mehrbetrag
 
 über 363 360 Euro 0,25 vT,
 
@@ -210,7 +210,7 @@ II. für folgende Tagsatzungen:
 
 - 1. im Zivilprozeß:
 
-(Anm.: lit a) aufgehoben durch BGBl. I Nr. 93/2003)
+(Anm.: lit. a aufgehoben durch BGBl. I Nr. 93/2003)
 
   - b) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
 
@@ -224,7 +224,7 @@ II. für folgende Tagsatzungen:
 
   - a) Tagsatzungen, bei denen die Parteien außerhalb der Verhandlung lediglich vernommen werden und die nicht der Beweisaufnahme dienen, soweit sie nicht unter Tarifpost 3 fallen;
 
-  - b) Tagsatzungen, bei denen das Vermögensverzeichnis unterschrieben werden soll;
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 68/2005)
 
 - 3. im außerstreitigen Verfahren:
 
@@ -260,9 +260,7 @@ I. Für folgende Schriftsätze:
 
   - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
 
-  - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung
-
-sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
+  - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
 
   - d) vorbereitende Schriftsätze, die nach § 257 Abs. 3 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
 
@@ -352,9 +350,9 @@ für alle Tagsatzungen, soweit sie nicht unter Tarifpost 2 fallen;
 
   - b) Tagsatzungen, an denen mehrere nicht durch denselben Rechtsanwalt vertretene Parteien oder Beteiligte teilnehmen oder bei denen über widerstreitende Anträge verhandelt wird:
 
-für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 13 860,20 Euro,
+für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 13 860,20 Euro, für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 6 930,20 Euro.
 
-für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 6 930,20 Euro.
+III. In allen Verfahren für die Teilnahme an der Befundaufnahme durch Sachverständige, sofern die Beiziehung der Parteienvertreter über Auftrag des Gerichts erfolgt.
 
 ## B
 
@@ -566,9 +564,7 @@ bis einschließlich 70 Euro 2,70 Euro,
 
 über 1 820 Euro bis einschließlich 2 910 Euro 7,10 Euro,
 
-über 2 910 Euro
-
-für je angefangene weitere 1 450 Euro um 2,10 Euro mehr,
+über 2 910 Euro für je angefangene weitere 1 450 Euro um 2,10 Euro mehr,
 
 jedoch nie mehr als 69,60 Euro.
 
@@ -584,13 +580,11 @@ Als Entlohnung für die Information aus den Akten oder mit der Partei gebührt �
 
 ### Tarifpost 7
 
-(1) Für die Vornahme von Geschäften außerhalb der Rechtsanwaltskanzlei, die in der Regel von einem Rechtsanwaltsgehilfen besorgt werden, insbesondere für Erhebungen im Grundbuch oder sonst bei Gericht oder bei einer anderen Behörde, für die Anmeldung einer Exekution, für die Beteiligung beim Vollzug von Exekutions(Sicherungs)handlungen u. dgl. während der ganzen mit der Ausführung der Geschäfte verbrachten Zeit: für jede, wenn auch nur begonnene halbe Stunde die gleiche Entlohnung wie nach Tarifpost 6, jedoch nie mehr als 138,90 Euro für die halbe Stunde;
+(1) Für die Vornahme von Geschäften außerhalb der Rechtsanwaltskanzlei, die – wie beispielsweise Erhebungen bei Gericht oder einer anderen Behörde – in der Regel von einem Rechtsanwaltsgehilfen besorgt werden, gebührt für jede, wenn auch nur begonnene halbe Stunde die gleiche Entlohnung wie nach Tarifpost 6, jedoch nie mehr als 138,90 Euro für die halbe Stunde sowie Entschädigung für Zeitversäumnis nach TP 9 Z 4; außerdem kann die Vergütung für die Benützung eines Massenbeförderungsmittels berechnet werden. Wurde ein solches Geschäft durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter verrichtet, so gebührt das Doppelte der Entlohnung nach Tarifpost 6, höchstens jedoch ein Betrag von 277,50 Euro für die halbe Stunde, sofern die Vornahme des Geschäftes durch den Rechtsanwalt oder durch den Rechtsanwaltsanwärter erforderlich war.
 
-außerdem kann die Vergütung für die Benützung eines Massenbeförderungsmittels berechnet werden.
+(2) Für die Beteiligung beim Vollzug von Exekutions-(Sicherungs)handlungen, die im Regelfall von einem Rechtsanwalt oder Rechtsanwaltsanwärter verrichtet wird, gebührt eine Entlohnung nach Abs. 1 letzter Satz, es sei denn, die Beteiligung durch den Rechtsanwalt oder durch den Rechtsanwaltsanwärter war aus besonderen Gründen nicht erforderlich.
 
-(2) Wurde ein Geschäft der in Abs. 1 bezeichneten Art durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter verrichtet, so gebührt das Doppelte der Entlohnung nach Abs. 1, höchstens jedoch ein Betrag von 277,50 Euro für die halbe Stunde, sofern die Vornahme des Geschäftes durch den Rechtsanwalt oder durch den Rechtsanwaltsanwärter im einzelnen Fall erforderlich war.
-
-(3) Nach Abs. 2 sind auch solche außerhalb der Kanzlei verrichteten Geschäfte zu entlohnen, die unter keine andere Tarifpost fallen und regelmäßig durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter vorgenommen werden, z. B. Aktenstudium bei Behörden, Kommissionen zum Referenten, Vornahme eines außergerichtlichen Augenscheins zu Informationszwecken u. dgl.
+(3) Nach Abs. 1 letzter Satz sind auch solche außerhalb der Kanzlei verrichteten Geschäfte zu entlohnen, die unter keine andere Tarifpost fallen und regelmäßig durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter vorgenommen werden, z. B. Aktenstudium bei Behörden, Kommissionen zum Referenten, Vornahme eines außergerichtlichen Augenscheins zu Informationszwecken u. dgl.
 
 ### Tarifpost 8
 
@@ -618,7 +612,9 @@ um 7,30 Euro mehr,
 
 über 21 800 Euro
 
-für je angefangene weitere 1 450 Euro um 3,80 Euro mehr,
+für je angefangene weitere 1 450 Euro
+
+um 3,80 Euro mehr,
 
 jedoch nie mehr als 462,30 Euro für die halbe Stunde.
 
@@ -644,7 +640,7 @@ Bei Vornahme von Geschäften in gerichtlichen Verfahren außerhalb des Ortes, an
 
 - 3. als Übernachtungskosten, wenn eine Übernachtung außerhalb des Wohnortes des Rechtsanwaltes notwendig ist, für jede Nacht ein den Kosten einer angemessenen Unterbringung ortsüblich entsprechender Betrag;
 
-- 4. als Entschädigung für Zeitversäumnis, sofern das Geschäft nicht unter Tarifpost 7 fällt, für jede, wenn auch nur begonnene Stunde, die auf dem Wege zum oder vom Ort der Geschäftsvornahme oder an diesem Ort außer der für die Vornahme des Geschäftes selbst erforderlichen Zeit zugebracht wurde, ein Betrag von 11,90 Euro.
+- 4. als Entschädigung für Zeitversäumnis für jede, wenn auch nur begonnene Stunde, die auf dem Wege zum oder vom Ort der Geschäftsvornahme oder an diesem Ort außer der für die Vornahme des Geschäftes selbst erforderlichen Zeit zugebracht wurde, ein Betrag von 24,10 Euro.
 
 Anmerkungen zu Tarifpost 9:
 
