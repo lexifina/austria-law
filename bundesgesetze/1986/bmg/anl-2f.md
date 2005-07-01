@@ -46,11 +46,13 @@ Mitwirkung bei anlassbezogener Krisenbewältigung. Internationale Katastrophenhi
 
 Angelegenheiten des Zivilschutzes, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fallen.
 
-Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
+Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei in Angelegenheiten der Straßenpolizei.
 
 - 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
 
-- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei, der Bundesgendarmerie, der Zollwache und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei, der Zollwache und
+
+sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 - 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
 
