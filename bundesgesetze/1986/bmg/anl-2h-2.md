@@ -28,4 +28,4 @@ Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres ei
 
 Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
 
-Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig.
+Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig. Angelegenheiten der Verwaltung der Anteilsrechte des Bundes an der SIVBEG - Strategische Immobilien Verwertungs-, Beratungs- und Entwicklungsgesellschaft m. b. H., solange der Bund Gesellschafter ist, sowie die Aufsicht über diese Gesellschaft.
