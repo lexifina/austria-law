@@ -102,7 +102,11 @@ Unterschreiten der Grenzen der Stimmrechte oder des
 
 Kapitals; Bewilligung für die Aufnahme eines
 
-persönlich haftenden Gesellschafters
+persönlich haftenden Gesellschafters; Bewilligung für die
+
+Erweiterung des Geschäftsgegenstandes um Tätigkeiten der
+
+Versicherungsvermittlung gemäß § 137 GewO
 
 (§ 21 Abs. 1 BWG) .................................... 500
 
@@ -426,9 +430,23 @@ Gefahrentragung (§ 64 VAG) ........................... 50
 
 den Eigenmitteln (§ 73b Abs. 5 VAG) .................. 500
 
+51a. Genehmigung der Hinzurechnung von Teilen des nicht
+
+eingezahlten Grundkapitals zu den Eigenmitteln
+
+(§ 73b Abs. 8 VAG) ................................... 500
+
 52. Genehmigung der vorzeitigen Rückzahlung von
 
-Ergänzungskapital (§ 73c Abs. 5 VAG) ................. 280
+Ergänzungskapital mit fester Laufzeit (§ 73c
+
+Abs. 5 VAG) .......................................... 280
+
+52a. Genehmigung der vorzeitigen Rückzahlung von
+
+Ergänzungskapital ohne feste Laufzeit (§ 73c
+
+Abs. 6 VAG)........................................... 280
 
 53. Genehmigung der Zuordnungsverfahren der
 
@@ -569,3 +587,27 @@ gewidmetes Wertpapier (§ 23 Abs. 1 Z 3a PKG) ......... 300
 72. Bewilligung zur Auflösung, Verschmelzung oder
 
 Umwandlung einer Pensionskasse (§ 40 PKG) ............ 1 250
+
+Billigung von Prospekten gemäß Kapitalmarktgesetz
+
+und Börsegesetz
+
+73. Zulassung als qualifizierter Anleger (§ 1 Abs. 1
+
+Z 5a lit. d und e des Kapitalmarktgesetzes – KMG,
+
+BGBl. Nr. 625/1991 Art. I, zuletzt geändert durch
+
+das Bundesgesetz BGBl. I Nr. 78/2005) ................ 200
+
+74. Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1
+
+KMG, § 74 BörseG) .................................... 250
+
+75. Bewilligung der Nichtaufnahme bestimmter Angaben in
+
+einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) ......... 75
+
+76. Billigung von Prospekten (§ 8a Abs. 1 KMG, § 74
+
+BörseG) .............................................. 800
