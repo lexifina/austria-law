@@ -100,6 +100,8 @@ Diese Bestimmung ist nicht anzuwenden, wenn eine Person, die nicht im Bundesdien
 
 Diese Bestimmung ist nicht anzuwenden, wenn Personen - in einer Höchstanzahl bis zu 200 - die nicht im Bundesdienst stehen, aber Bedienstete der Österreichischen Bundesbahn (ÖBB) sind, zur Arbeitsleistung dem Bundesministerium für Justiz überlassen werden.
 
+Diese Bestimmung ist nicht anzuwenden, wenn Personen, die nicht im Bundesdienst stehen, aber Bedienstete der Österreichischen Bundesbahnen (ÖBB) sind, zur Arbeitsleistung dem Bundesministerium für Finanzen - dies im Rahmen der generellen Aufstockung der Betrugsbekämpfungseinheiten bis zu einer Höchstzahl von 200 - überlassen werden. Diese Bestimmung ist weiters nicht anzuwenden, wenn Personen - in einer Höchstanzahl bis zu 100 - die nicht im Bundesdienst stehen, aber Bedienstete der ÖBB sind, zur Arbeitsleistung dem Bundesministerium für Inneres überlassen werden.
+
 (4) Für Verträge mit Einzelpersonen, die der Sozialversicherungspflicht unterliegen und einem Dienstvertrag oder freien Dienstvertrag entsprechen, ist eine dem Beschäftigungsausmaß und der Wertigkeit der Leistungen entsprechende freie Planstelle oder ein dementsprechender freier Planstellenanteil des betroffenen Planstellenbereiches zu binden.
 
 Diese Bestimmung gilt nicht bei Dienststellen, die die Flexibilisierungsklausel gemäß §§ 17a und 17b des Bundeshaushaltsgesetzes anwenden.
@@ -188,10 +190,24 @@ Der Stellenplan kann vom Bundeskanzler im Einvernehmen mit dem zuständigen Bund
 
 Bundesbedienstete, die einen Karenzurlaub vor Ruhestandsversetzung gemäß §§ 16 oder 22a des Bundesbediensteten-Sozialplangesetzes 1997 bzw. Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses gemäß §§ 20 oder 22c leg. cit. antreten, sind bis zu ihrer tatsächlichen Ruhestandsversetzung/Auflösung ihres Dienstverhältnisses im Teil II.A des Stellenplanes weiterzuführen. Bei den betroffenen Planstellenbereichen des jeweiligen Kapitels ist eine Fußnote beizufügen, dass in den ausgewiesenen Zahlen Bedienstete mit Sozialplanregelung enthalten sind. Die Wertigkeiten dieser Arbeitsplätze sind dem ANNEX/Teil 3 zu entnehmen. Auf diese Planstellen darf keine Ernennung oder Aufnahme mehr erfolgen und sie sind mit der Ruhestandsversetzung des karenzierten Beamten/mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten zu streichen.
 
-(Anm.: Stellenplan 2005 nicht darstellbar, es wird auf die
+- 12. Sonderbestimmung für den Unabhängigen Bundesasylsenat und das Bundesasylamt
 
-Kundmachung des BGBl. im RIS verwiesen:)
+(1) Für Bundesbedienstete, die zu Mitgliedern des Unabhängigen Bundesasylsenates ernannt werden, hat diese Ernennung die Übertragung und Umwandlung der bisherigen Planstelle in den Planstellenbereich 1154 - Unabhängiger Bundesasylsenat (UBAS) zur Folge.
+
+(2) Dies gilt auch für neue Übernahmen von Bundesbediensteten, die nicht zu Mitgliedern des Unabhängigen Bundesasylsenates gemäß Abs. 1 ernannt werden, und in den Planstellenbereich 1154 - Unabhängiger Bundesasylsenat (UBAS) oder in den Planstellenbereich 1152 - Bundesasylamt übernommen werden.
+
+(3) Das Höchstausmaß der neuen Übernahmen gemäß Abs. 1 und 2 darf 140 Planstellen nicht übersteigen.
+
+(Anm.: Stellenplan 2005 nicht darstellbar.)
+
+Bundesvoranschlag 2005 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 
 Bundesgesetzblatt I Nr. 132/2004
 
 Bundesgesetzblatt I Nr. 17/2005
+
+Bundesgesetzblatt I Nr. 103/2005
+
+Bundesgesetzblatt I Nr. 103/2005
+
+Bundesgesetzblatt I Nr. 103/2005
