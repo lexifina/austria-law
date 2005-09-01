@@ -8,7 +8,7 @@ Ernennungserfordernisse
 
 (1) Anstellungs- oder Definitivstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den vor dem Inkrafttreten der Anlage geltenden Bestimmungen erfüllt wurden, gelten auch als nach den neuen Rechtsvorschriften dann als erfüllt, wenn die betreffende Verwendung in der Anlage nicht mehr vorgesehen ist.
 
-(2) Für Verwendungen gemäß Artikel II Z 1 bis 5 der Anlage gelten Anstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den Bestimmungen des Artikels II Z 1 bis 5 der Anlage in der am 31. Dezember 2004 geltenden Fassung erfüllt wurden, auch nach den ab 1. Jänner 2005 geltenden Erfordernissen als erfüllt.
+(2) Für Verwendungen gemäß Artikel II Z 1 bis 5 der Anlage gelten Anstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den Bestimmungen des Artikels II Z 1 bis 5 der Anlage in der am 31. Dezember 2004 geltenden Fassung erfüllt werden, auch nach den ab 1. Jänner 2005 geltenden Erfordernissen als erfüllt.
 
 (3) Lehrer an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
 
@@ -206,47 +206,35 @@ Beratungs- und
 
 Förderungsdienst.
 
-2.2. Lehrer für Religion in a) Die Reife- und
+2.2. Lehrer für Religion in a) Die der Verwendung
 
-land- und forstwirtschaftlichen Diplomprüfung bzw.
+land- und forstwirtschaftlichen entsprechende
 
-Berufsschulen Reifeprüfung an einer
+Berufsschulen Lehrbefähigung,
 
-höheren Schule und die
+erlangt auf Grund einer
 
-der Verwendung
-
-entsprechende
-
-Lehrbefähigung auf Grund
-
-einer Ausbildung, die
-
-der Ausbildung an einer
+Ausbildung an einer
 
 Religionspädagogischen
 
-Akademie hinsichtlich
-
-Bildungshöhe und Dauer
-
-vergleichbar ist, oder
+Akademie, oder
 
 b) durch den Erwerb eines
 
 Diplom- oder
 
-Magistergrades gemäß
+Magistergrades gemäß § 87
 
-§ 87 Abs. 1 des
+Abs. 1 des
 
-Universitätsgesetzes
+Universitätsgesetzes 2002
 
-2002 bzw. § 66 Abs. 1
+bzw. § 66 Abs. 1 UniStG
 
-UniStG der theologischen
+der theologischen
 
-Studien.
+Studienrichtung.
 
 2.3. Lehrer für einzelne Das den
 
