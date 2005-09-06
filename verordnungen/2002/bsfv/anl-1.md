@@ -1,83 +1,13 @@
-Anlage 1
+### Anlage 1
 
-An das
+### Angaben:
 
-Fernmeldebüro
+Vor- und Zuname (Titel) des Antragstellers oder Firmenwortlaut Anschrift Postleitzahl Ort Land Geburtsdatum Staatsbürgerschaft Telefonnummer(n)
 
-für
+Bewilligungsdauer (ganzjährig oder periodisch von/bis) Schiffsname Amtliches Kennzeichen Art und Type des Schiffes Einsatzgebiet: Wasserstraßen Teilnahme am AIS Internationale Gebührenabrechnungsstelle (AAIC)
 
-____________________________________________________________________
+Anzahl und Art der Funkanlagen der Hersteller die Type Frequenzbereiche
 
-Ich/Wir beantrage/n eine unbefristete/jährlich von .................
+### Beizulegende Dokumente:
 
-bis ....................... befristete *)
-
-Bewilligung zur Errichtung und zum Betrieb einer Schiffsfunkstelle
-
-an Bord meines Schiffes
-
-------
-
-Vor- und Zuname des Antragsstellers: .............................
-
-Firmenwortlaut: ..................................................
-
-Anschrift: .......................................................
-
-Geburtsdatum: ....................................................
-
-Staatsbürgerschaft: .............. Telefonnummer: ................
-
-Kennzeichen: ..................... Schiffsname: ..................
-
-Art des Schiffes: ................................................
-
-Einsatzgebiet o Wasserstraßen o ATIS-Kennung
-
-o Weltmeere o MMSI-Nummer o Selektivruf (SSFC)
-
-o Teilnahme am GMDSS
-
-(Bitte Einverständniserklärung ausfüllen und beilegen)
-
-Internationale Gebühren-Abrechnungsstelle ........................
-
-(siehe Beilage)
-
-Zulassung zur Seeschifffahrt/Sportfahrzeuge
-
-- durch Oberste Schifffahrtsbehörde
-
-Bitte Zulassungsbescheid und Funksicherheitszeugnis (ship safety radio certificate + record of equipment for the ship safety radio certificate) oder Ausrüstungs-Sicherheitszeugsnis (Safety equipment certificate) beilegen.
-
-- durch Landeshauptmann
-
-Bitte Zulassungsbescheid beilegen.
-
-- keine Zulassung
-
-Bitte Eigentumsnachweis beilegen (zB Kaufvertrag und allenfalls Kopie der internationalen Zulassungsurkunde für Sportfahrzeuge).
-
-................................... ...............................
-
-Datum Unterschrift
-
-____________________________________________________________________
-
-Erläuterungen:
-
-Zutreffendes Feld o ankreuzen
-
-*) Nichtzutreffendes streichen
-
-____________________________________________________________________
-
-Das Schiff soll mit folgenden Funkanlagen ausgerüstet werden:
-
-____________________________________________________________________
-
-Anzahl Art der
-
-Funkanlage(n) Hersteller Type Frequenzbereich
-
-____________________________________________________________________
+- Einverständniserklärung zur Teilnahme am AIS - Konformitätserklärungen für die Funkanlagen - Bei Zulassung zur Seeschifffahrt durch die oberste Schifffahrtsbehörde: Zulassungsbescheid und Funksicherheitszeugnis (Ship Safety Radio Certificate, Record of Equipment for the Ship Safety Radio Certificate) oder Ausrüstungs-Sicherheitszeugnis (Safety Equipment Certificate) oder bei Zulassung zur Seeschifffahrt durch den Landeshauptmann: Kopie des Zulassungsbescheides oder bei Schiffszulassung auf Wasserstraßen: Kopie der „Internationalen Zulassungsurkunde für Sportfahrzeuge“ oder bei keiner Zulassung: Eigentumsnachweis (zB Kopie des Kaufvertrages)
