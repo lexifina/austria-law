@@ -1,16 +1,14 @@
-Anlage 1
+### Anlage 1
 
---------------------
+### zu Artikel I, § 30
 
-zu Artikel I, § 30
+Formblatt A – Bilanz der Pensionskasse
 
-Formblatt A - Bilanz der Pensionskasse
+### AKTIVA
 
-AKTIVA
+### A. Unterschiedsbetrag nach § 7 Abs. 6 PKG
 
-A. Unterschiedsbetrag nach § 7 Abs. 6 PKG
-
-B. Anlagevermögen *1)
+### B. Anlagevermögen 1)
 
 I. Immaterielle Vermögensgegenstände
 
@@ -18,7 +16,7 @@ II. Sachanlagen
 
 III. Finanzanlagen
 
-C. Umlaufvermögen *1)
+### C. Umlaufvermögen 1)
 
 I. Vorräte
 
@@ -28,75 +26,83 @@ III. Wertpapiere und Anteile
 
 IV. Kassenbestand, Schecks, Guthaben bei Banken
 
-D. Rechnungsabgrenzungsposten
+### D. Rechnungsabgrenzungsposten
 
-E. Aktiva der Veranlagungs- und Risikogemeinschaften
+### E. Aktiva der Veranlagungs- und Risikogemeinschaften
 
-I. Bargeld und Guthaben auf Euro lautend
+I. Guthaben und Kassenbestände auf Euro lautend
 
-II. Bargeld und Guthaben auf ausländische Währungen lautend
+II. Guthaben und Kassenbestände auf ausländische Währung lautend
 
-III. Darlehen auf Euro lautend
+III. Darlehen und Kredite auf Euro lautend
 
-IV. Darlehen auf ausländische Währungen lautend
+IV. Darlehen und Kredite auf ausländische Währung lautend
 
-V. Schuldverschreibungen auf Euro lautend
+V. Forderungswertpapiere auf Euro lautend
 
-VI. Schuldverschreibungen auf ausländische Währungen lautend
+VI. Forderungswertpapiere auf ausländische Währungen lautend
 
-VII. Sonstige Wertpapiere auf Euro lautend
+VII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige
 
-VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
+Beteiligungswertpapiere auf Euro lautend
 
-IX. Grundstücke und Gebäude im Inland
+VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige
 
-X. Grundstücke und Gebäude im Ausland
+Beteiligungswertpapiere auf ausländische Währungen lautend
 
-XI. Forderungen
+IX. Immobilien im Inland
 
-XII. Aktive Rechnungsabgrenzungsposten
+X. Immobilien im Ausland
 
-XIII. Sonstige Aktiva
+XI. sonstige Vermögenswerte auf Euro lautend
 
-PASSIVA
+XII. sonstige Vermögenswerte auf ausländische Währungen lautend
 
-A. Eigenkapital
+XIII. Forderungen
+
+XIV. Aktive Rechnungsabgrenzungsposten
+
+XV. Sonstige Aktiva
+
+### PASSIVA
+
+### A. Eigenkapital
 
 I. Grundkapital
 
-II. Kapitalrücklagen *1)
+II. Kapitalrücklagen 1)
 
-III. Gewinnrücklagen *1)
+III. Gewinnrücklagen 1)
 
 IV. Mindestertragsrücklage
 
 V. Bilanzgewinn/Bilanzverlust
 
-B. Unversteuerte Rücklagen *1)
+### B. Unversteuerte Rücklagen 1)
 
-C. Ergänzungskapital gemäß § 7 Abs. 4 PKG
+### C. Ergänzungskapital gemäß § 7 Abs. 4 PKG
 
-D. Rückstellungen
+### D. Rückstellungen
 
 I. Geschäftsplanmäßige Rückstellung für die nach Pensionsbeginn anfallenden Verwaltungskosten
 
-II. Andere Rückstellungen *1)
+II. Andere Rückstellungen 1)
 
-E. Verbindlichkeiten *1)
+### E. Verbindlichkeiten 1)
 
-F. Rechnungsabgrenzungsposten
+### F. Rechnungsabgrenzungsposten
 
-G. Passiva der Veranlagungs- und Risikogemeinschaften
+### G. Passiva der Veranlagungs- und Risikogemeinschaften
 
 I. Deckungsrückstellung
 
 - 1. Deckungsrückstellung mit Mindestertragsgarantie
 
-  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gem. § 2 Abs. 2 und 3
+  - – Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers und Übernahme der Verpflichtung gem. § 2 Abs. 2 und 3
 
 - 2. Deckungsrückstellung ohne Mindestertragsgarantie
 
-  - - Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers
+  - – Anteil der Deckungsrückstellung mit unbeschränkter Nachschusspflicht des Arbeitgebers
 
 II. Schwankungsrückstellung
 
@@ -106,198 +112,108 @@ IV. Passive Rechnungsabgrenzungsposten
 
 V. Sonstige Passiva
 
-Formblatt B - Gewinn- und Verlustrechnung der Pensionskasse
+Formblatt B – Gewinn- und Verlustrechnung der Pensionskasse
 
-I. Ergebnis der Veranlagungs- und Risikogemeinschaft
+### I. Ergebnis der Veranlagungs- und Risikogemeinschaft
 
-- 1. Veranlagungsergebnis +-............
+| 1. Veranlagungsergebnis | ± |
 
-- 2. Beiträge + ............
+| 2. Beiträge | + |
 
-3. Leistungen - ............
+| 3. Leistungen | – |
 
-4. Veränderung der
+| 4. Veränderung der Deckungsrückstellung | ± |
 
-Deckungsrückstellung +-............
+| 5. Veränderung der Schwankungsrückstellung | ± |
 
-5. Veränderung der
+| 6. Sonstige Aufwendungen und Erträge | ± |
 
-Schwankungsrückstellung +-............
+| 7. Verbleibendes Ergebnis | 0 |
 
-6. Sonstige Aufwendungen
+### II. Erträge und Aufwendungen der Pensionskasse
 
-und Erträge +- -----------
+| 1. Vergütung zur Deckung der Betriebsaufwendungen | + ……………… |
 
-7. Verbleibendes Ergebnis 0
+| 2. Betriebsaufwendungen |
 
---------------
+| a) | Personalaufwand |
 
-II. Erträge und Aufwendungen
+| – | Löhne | – ……………….. |
 
-der Pensionskasse
+| – | Gehälter | – ………………. |
 
-1. Vergütung zur Deckung der
+| – | Aufwendungen für Abfertigungen und Leistungen an betriebliche Mitarbeitervorsorgekassen | – ………………. |
 
-Betriebsaufwendungen + ............
+| – | Aufwendungen für Altersversorgung | – ………………. |
 
-2. Betriebsaufwendungen
+| – | Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge | – ………………. |
 
-a) Personalaufwand
+| – | sonstige Sozialaufwendungen | – _____________ |
 
-- Löhne - ............
+| b) | Abschreibungen auf das Anlagevermögen | – ……………….. |
 
-- Gehälter - ............
+| c) | sonstige Betriebs- Verwaltungs- und Vertriebsaufwendungen | – _____________ | – ……………… |
 
-- Aufwendungen für
+| 3. Veränderung der geschäftsplanmäßigen Verwaltungskostenrückstellung | ± …………….. |
 
-Abfertigungen und
+| 4. Finanzerträge | + ………………… |
 
-Leistungen an betriebliche
+| a) | Erträge aus Beteiligungen | + …………………. |
 
-Mitarbeitervorsorgekassen - ............
+| b) | Zinsenerträge und sonstige laufende Erträge aus der Veranlagung der Eigenmittel und der nicht zu Veranlagungs- und Risikogemeinschaften zugeordneten Fremdmittel | + …………………. |
 
-- Aufwendungen für
+| c) | Erträge aus dem Abgang von und der Zuschreibung zu Finanzanlagen, die nicht den Veranlagungs- und Risikogemeinschaften zugeordnet sind | + ______________ | + ……………….. |
 
-Altersversorgung - ............
+| 5. Finanzaufwendungen |
 
-- Aufwendungen für
+| a) | Aufwendungen aus Beteiligungen | – ………………… |
 
-gesetzlich
+| b) | Abschreibungen auf sonstige Finanzanlagen, die nicht den Veranlagungs- und Risikogemeinschaften zugeordnet sind | – ………………… |
 
-vorgeschriebene
+| c) | Zinsen und ähnliche Aufwendungen | – _______________ | – ………………. |
 
-Sozialabgaben sowie
+| 6. Sonstige Erträge und Aufwendungen |
 
-vom Entgelt abhängige
+| a) | Erträge | + ………………… |
 
-Abgaben und
+| b) | Aufwendungen | – _______________ | ± …………….. |
 
-Pflichtbeiträge - ............
+| 7. Ergebnis der gewöhnlichen Geschäftstätigkeit | ± …………….. |
 
-- sonstige
+| 8. Außerordentliches Ergebnis |
 
-Sozialaufwendungen - ------------
+| a) | außerordentliche Erträge | + …………………. |
 
-- ............
+| b) | außerordentliche Aufwendungen | – _______________ | ± …………….. |
 
-b) Abschreibungen auf das
+| 9. Steuern von Einkommen und vom Ertrag | – ____________ |
 
-Anlagevermögen - ............
+| 10. Jahresüberschuß/Jahresfehlbetrag | ± …………….. |
 
-c) sonstige Betriebs-
+| 11. Veränderung von Rücklagen |
 
-Verwaltungs- und
+| a) | Zuweisungen |
 
-Vertriebsaufwendungen - ------------ - ............
+| – zu unversteuerten Rücklagen | + ………………… |
 
-3. Veränderung der
+| – zu Gewinnrücklagen | + …………………. |
 
-geschäftsplanmäßigen
+| – zur Mindestertragsrücklage |
 
-Verwaltungskostenrückstellung +- ...........
+| b) | Auflösungen |
 
-4. Finanzerträge
+| – unversteuerter Rücklagen | – ……………….. |
 
-a) Erträge aus Beteiligungen + ............
+| – von Kapitalrücklagen | – ………………… |
 
-b) Zinsenerträge und sonstige
+| – von Gewinnrücklagen | – _______________ | ± …………….. |
 
-laufende Erträge aus der
+| – der Mindestertragsrücklage |
 
-Veranlagung der Eigenmittel
+| 12. Gewinn-/Verlustvortrag | ± …………….. |
 
-und der nicht zu
+| 13. Bilanzgewinn/-verlust | ± …………….. |
 
-Veranlagungs- und
+__________________________________
 
-Risikogemeinschaften
-
-zugeordneten Fremdmittel + ............
-
-c) Erträge aus dem Abgang von
-
-und der Zuschreibung zu
-
-Finanzanlagen, die nicht
-
-den Veranlagungs- und
-
-Risikogemeinschaften
-
-zugeordnet sind + ------------ + ............
-
-5. Finanzaufwendungen
-
-a) Aufwendungen aus
-
-Beteiligungen - ............
-
-b) Abschreibungen auf
-
-sonstige Finanzanlagen,
-
-die nicht den Veranlagungs-
-
-und Risikogemeinschaften
-
-zugeordnet sind - ............
-
-c) Zinsen und ähnliche
-
-Aufwendungen - ------------
-
-- 6. Sonstige Erträge und Aufwendungen
-
-  - a) Erträge + ............
-
-  - b) Aufwendungen - ------------ +- -----------
-
-- 7. Ergebnis der gewöhnlichen Geschäftstätigkeit +- ...........
-
-- 8. Außerordentliches Ergebnis
-
-  - a) außerordentliche Erträge + ............
-
-  - b) außerordentliche
-
-Aufwendungen - ------------ +- ...........
-
-9. Steuern von Einkommen und vom
-
-Ertrag - ------------
-
-10. Jahresüberschuß/
-
-Jahresfehlbetrag +- ...........
-
-11. Veränderung von Rücklagen
-
-a) Zuweisungen
-
-- zu unversteuerten
-
-Rücklagen + ............
-
-- zu Gewinnrücklagen + ............
-
-- zur Mindestertragsrücklage
-
-b) Auflösungen
-
-- unversteuerter Rücklagen - ............
-
-- von Kapitalrücklagen - ............
-
-    - - von Gewinnrücklagen - ------------ +- -----------
-
-    - - der Mindestertragsrücklage
-
-- 12. Gewinn-/Verlustvortrag +- -----------
-
-- 13. Bilanzgewinn/-verlust +- -----------
-
---------------
-
----------------------------------------------------------------------
-
-*1) Die mit Fußnote “1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
