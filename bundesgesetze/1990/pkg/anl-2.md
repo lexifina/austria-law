@@ -8,133 +8,169 @@ Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft
 
 AKTIVA
 
-I. Bargeld und Guthaben auf Euro lautend
+I. Guthaben und Kassenbestände auf Euro lautend
 
 - 1. Bargeld
 
 - 2. Guthaben bei Kreditinstituten
 
-II. Bargeld und Guthaben auf ausländische Währungen lautend
+- 3. Anteilscheine von Investmentfonds oder Immobilienfonds
+
+II. Guthaben und Kassenbestände auf ausländische Währung lautend
 
 - 1. Bargeld
 
 - 2. Guthaben bei Kreditinstituten
 
-III. Ausleihungen auf Euro lautend
+- 3. Anteilscheine von Investmentfonds oder Immobilienfonds
 
-- 1. Ausleihungen an den Bund oder an die Länder, Ausleihungen mit Bundes- oder Landeshaftung
+III. Darlehen und Kredite auf Euro lautend
 
-- 2. Ausleihungen mit Haftung eines Kreditinstitutes
+- 1. Darlehen und Kredite mit Haftung eines Mitgliedstaates
 
-- 3. Hypothekardarlehen
+- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
 
-- 4. Guthaben beim Arbeitgeber
+- 3. sonstige Darlehen und Kredite
 
-IV. Ausleihungen auf ausländische Währungen lautend
+IV. Darlehen und Kredite auf ausländische Währung lautend
 
-- 1. Ausleihungen an den Bund oder an die Länder, Ausleihungen mit Bundes- oder Landeshaftung
+- 1. Darlehen und Kredite mit Haftung eines Mitgliedstaates
 
-- 2. Ausleihungen mit Haftung eines Kreditinstitutes
+- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
 
-- 3. Hypothekardarlehen
+- 3. sonstige Darlehen und Kredite
 
-- 4. Guthaben beim Arbeitgeber
+V. Forderungswertpapiere auf Euro lautend
 
-V. Schuldverschreibungen auf Euro lautend
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Forderungswertpapiere
 
-- 1. Schuldverschreibungen
+- 2. an nicht geregelten Märkten gehandelte Forderungswertpapiere
 
-- 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
+- 3. bis zur Endfälligkeit gehaltene Forderungswertpapiere
 
-- 3. Commercial papers
+- 4. Anteilscheine von Kapitalanlagefonds
 
-- 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
+VI. Forderungswertpapiere auf ausländische Währungen lautend
 
-- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Forderungswertpapiere
 
-VI. Schuldverschreibungen auf ausländische Währungen lautend
+- 2. an nicht geregelten Märkten gehandelte Forderungswertpapiere
 
-- 1. Schuldverschreibungen
+- 3. bis zur Endfälligkeit gehaltene Forderungswertpapiere
 
-- 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
+- 4. Anteilscheine von Kapitalanlagefonds
 
-- 3. Commercial papers
-
-- 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
-
-- 5. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
-
-VII. Sonstige Wertpapiere auf Euro lautend
+VII. Aktien, aktienähnliche begebbare Wertpapiere, coporate bonds und sonstige Beteiligungswertpapiere auf Euro lautend
 
 - 1. Aktien
 
-- 2. Partizipationskapital, Ergänzungskapital
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
 
-Genußscheine, Genußrechte
+  - b) an nicht geregelten Märkten gehandelt
 
-- 3. Wandelschuldverschreibungen
+- 2. aktienähnliche begebbare Wertpapiere
 
-- 4. Wertpapiere über Optionsrechte
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
 
-- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
+  - b) an nicht geregelten Märkten gehandelt
 
-- 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
+- 3. corporate bonds
 
-- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
 
-VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
+  - b) an nicht geregelten Märkten gehandelt
+
+- 4. sonstige Beteiligungswertpapiere
+
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+
+  - b) an nicht geregelten Märkten gehandelt
+
+- 5. Anteilscheine von Kapitalanlagefonds
+
+VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige Beteiligungswertpapiere auf ausländische Währungen lautend
 
 - 1. Aktien
 
-- 2. Partizipationskapital, Ergänzungskapital
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
 
-Genußscheine, Genußrechte
+  - b) an nicht geregelten Märkten gehandelt
 
-- 3. Wandelschuldverschreibungen
+- 2. aktienähnliche begebbare Wertpapiere
 
-- 4. Wertpapiere über Optionsrechte
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
 
-- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
+  - b) an nicht geregelten Märkten gehandelt
 
-- 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
+- 3. corporate bonds
 
-- 6. Unterschiedsbetrag zum fortgeführten Anschaffungswert für bis zur Endfälligkeit gehaltene Wertpapiere
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
 
-IX. Grundstücke und Gebäude im Inland
+  - b) an nicht geregelten Märkten gehandelt
 
-  - 1. Grundstücke und Gebäude
+- 4. sonstige Beteiligungswertpapiere
 
-  - 2. Veranlagungen gemäß § 25 Abs. 5
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
 
-X. Grundstücke und Gebäude im Ausland
+  - b) an nicht geregelten Märkten gehandelt
 
-  - 1. Grundstücke und Gebäude
+- 5. Anteilscheine von Kapitalanlagefonds
 
-  - 2. Veranlagungen gemäß § 25 Abs. 5
+IX. Immobilien im Inland
 
-XI. Forderungen
+- 1. Grundstücke und Gebäude
 
-  - 1. für ausstehende Beiträge
+- 2. Anteilscheine von Immobilienfonds
 
-    - a) laufende Beiträge
+- 3. Aktien oder Geschäftsanteile von Kapitalgesellschaften
 
-    - b) Beiträge aus einer Übertragung gemäß § 48
+X. Immobilien im Ausland
 
-  - 2. für Zinsen
+- 1. Grundstücke und Gebäude
 
-    - a) abgegrenzte Zinsen
+- 2. Anteilscheine von Immobilienfonds
 
-    - b) Zinsforderungen aus einer Übertragung gemäß § 48
+- 3. Aktien oder Geschäftsanteile von Kapitalgesellschaften
 
-  - 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
+XI. sonstige Vermögenswerte auf Euro lautend
 
-  - 4. gegenüber der Pensionskasse AG
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Vermögenswerte
 
-  - 5. sonstige
+- 2. an nicht geregelten Märkten gehandelte Vermögenswerte
 
-XII. Aktive Rechnungsabgrenzungsposten
+- 3. Anteilscheine von Kapitalanlagefonds
 
-XIII. Sonstige Aktiva
+XII. sonstige Vermögenswerte auf ausländische Währungen lautend
+
+- 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Vermögenswerte
+
+- 2. an nicht geregelten Märkten gehandelte Vermögenswerte
+
+- 3. Anteilscheine von Kapitalanlagefonds
+
+XIII. Forderungen
+
+- 1. für ausstehende Beiträge
+
+  - a) laufende Beiträge
+
+  - b) Beiträge aus einer Übertragung gemäß § 48
+
+- 2. für Zinsen
+
+  - a) abgegrenzte Zinsen
+
+  - b) Zinsforderungen aus einer Übertragung gemäß § 48
+
+- 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
+
+- 4. gegenüber der Pensionskasse AG
+
+5.sonstige
+
+XIV. Aktive Rechnungsabgrenzungsposten
+
+XV. Sonstige Aktiva
 
 PASSIVA
 
@@ -186,6 +222,8 @@ I. Deckungsrückstellung
 
 II. Schwankungsrückstellung
 
+IIa. Schwankungsrückstellung gemäß § 49 Z 17
+
 III. Verbindlichkeiten
 
 - 1. aus dem Ankauf von Vermögenswerten
@@ -220,27 +258,11 @@ Schuldverschreibungen +- ........... Erträge aus sonstigen
 
 Wertpapieren +- ........... Grundstückserträge (nach Abzug von Aufwendungen) +- ........... Sonstige laufende
 
-Veranlagungserträge +- ...........
-
-Zinsenaufwendungen - ............
-
-Verwaltungskosten der
-
-Veranlagung - ------------ +- -----------
+Veranlagungserträge +- ........... Zinsenaufwendungen - ............ Verwaltungskosten der Veranlagung - ------------ +- -----------
 
 --------------
 
-II. Zuschüsse aus dem
-
-Pensionskassenvermögen zum
-
-Ausgleich von Mindererfolgen
-
-aus der Veranlagung
-
-(§ 2 Abs. 2 PKG) + ------------
-
---------------
+II. (Anm.: aufgehoben durch BGBl. I Nr. 8/2005)
 
 III. Veranlagungsüberschuß I +- -----------
 
@@ -275,6 +297,16 @@ Beiträgen enthaltenen
 Schwankungsrückstellung in
 
 die Schwankungsrückstellung - ------------
+
+IIa. Zuschüsse aus dem
+
+Pensionskassenvermögen zum
+
+Ausgleich von Mindererfolgen
+
+aus der Veranlagung (§ 2
+
+Abs. 2 und 3 PKG)
 
 III. Auszahlungen von Leistungen
 
@@ -423,6 +455,12 @@ VI. Auflösung einer negativen
 Schwankungsrückstellung
 
 gemäß § 24a Abs. 7 - ------------
+
+VIa. Auflösung einer negativen
+
+Schwankungsrückstellung gemäß
+
+§ 49 Z 17 PKG
 
 VII. Aufwendungen für
 
