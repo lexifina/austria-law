@@ -1,14 +1,12 @@
-Anlage 2
+### Anlage 2
 
-------------------
+### zu Artikel I, § 30
 
-zu Artikel I, § 30
+Formblatt A – Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft
 
-Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft
+### AKTIVA
 
-AKTIVA
-
-I. Guthaben und Kassenbestände auf Euro lautend
+### I. Guthaben und Kassenbestände auf Euro lautend
 
 - 1. Bargeld
 
@@ -16,7 +14,7 @@ I. Guthaben und Kassenbestände auf Euro lautend
 
 - 3. Anteilscheine von Investmentfonds oder Immobilienfonds
 
-II. Guthaben und Kassenbestände auf ausländische Währung lautend
+### II. Guthaben und Kassenbestände auf ausländische Währung lautend
 
 - 1. Bargeld
 
@@ -24,7 +22,7 @@ II. Guthaben und Kassenbestände auf ausländische Währung lautend
 
 - 3. Anteilscheine von Investmentfonds oder Immobilienfonds
 
-III. Darlehen und Kredite auf Euro lautend
+### III. Darlehen und Kredite auf Euro lautend
 
 - 1. Darlehen und Kredite mit Haftung eines Mitgliedstaates
 
@@ -32,7 +30,7 @@ III. Darlehen und Kredite auf Euro lautend
 
 - 3. sonstige Darlehen und Kredite
 
-IV. Darlehen und Kredite auf ausländische Währung lautend
+### IV. Darlehen und Kredite auf ausländische Währung lautend
 
 - 1. Darlehen und Kredite mit Haftung eines Mitgliedstaates
 
@@ -40,7 +38,7 @@ IV. Darlehen und Kredite auf ausländische Währung lautend
 
 - 3. sonstige Darlehen und Kredite
 
-V. Forderungswertpapiere auf Euro lautend
+### V. Forderungswertpapiere auf Euro lautend
 
 - 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Forderungswertpapiere
 
@@ -50,7 +48,7 @@ V. Forderungswertpapiere auf Euro lautend
 
 - 4. Anteilscheine von Kapitalanlagefonds
 
-VI. Forderungswertpapiere auf ausländische Währungen lautend
+### VI. Forderungswertpapiere auf ausländische Währungen lautend
 
 - 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Forderungswertpapiere
 
@@ -60,7 +58,7 @@ VI. Forderungswertpapiere auf ausländische Währungen lautend
 
 - 4. Anteilscheine von Kapitalanlagefonds
 
-VII. Aktien, aktienähnliche begebbare Wertpapiere, coporate bonds und sonstige Beteiligungswertpapiere auf Euro lautend
+### VII. Aktien, aktienähnliche begebbare Wertpapiere, coporate bonds und sonstige Beteiligungswertpapiere auf Euro lautend
 
 - 1. Aktien
 
@@ -76,9 +74,11 @@ VII. Aktien, aktienähnliche begebbare Wertpapiere, coporate bonds und sonstige 
 
 - 3. corporate bonds
 
-  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt davon investment grade corporate bonds
 
   - b) an nicht geregelten Märkten gehandelt
+
+davon investment grade corporate bonds
 
 - 4. sonstige Beteiligungswertpapiere
 
@@ -88,7 +88,7 @@ VII. Aktien, aktienähnliche begebbare Wertpapiere, coporate bonds und sonstige 
 
 - 5. Anteilscheine von Kapitalanlagefonds
 
-VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige Beteiligungswertpapiere auf ausländische Währungen lautend
+### VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstige Beteiligungswertpapiere auf ausländische Währungen lautend
 
 - 1. Aktien
 
@@ -104,9 +104,11 @@ VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstig
 
 - 3. corporate bonds
 
-  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt
+  - a) an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelt davon investment grade corporate bonds
 
   - b) an nicht geregelten Märkten gehandelt
+
+davon investment grade corporate bonds
 
 - 4. sonstige Beteiligungswertpapiere
 
@@ -116,7 +118,7 @@ VIII. Aktien, aktienähnliche begebbare Wertpapiere, corporate bonds und sonstig
 
 - 5. Anteilscheine von Kapitalanlagefonds
 
-IX. Immobilien im Inland
+### IX. Immobilien im Inland
 
 - 1. Grundstücke und Gebäude
 
@@ -124,7 +126,7 @@ IX. Immobilien im Inland
 
 - 3. Aktien oder Geschäftsanteile von Kapitalgesellschaften
 
-X. Immobilien im Ausland
+### X. Immobilien im Ausland
 
 - 1. Grundstücke und Gebäude
 
@@ -132,7 +134,7 @@ X. Immobilien im Ausland
 
 - 3. Aktien oder Geschäftsanteile von Kapitalgesellschaften
 
-XI. sonstige Vermögenswerte auf Euro lautend
+### XI. sonstige Vermögenswerte auf Euro lautend
 
 - 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Vermögenswerte
 
@@ -140,7 +142,7 @@ XI. sonstige Vermögenswerte auf Euro lautend
 
 - 3. Anteilscheine von Kapitalanlagefonds
 
-XII. sonstige Vermögenswerte auf ausländische Währungen lautend
+### XII. sonstige Vermögenswerte auf ausländische Währungen lautend
 
 - 1. an Märkten gemäß § 25 Abs. 1 Z 5 lit. a bis c gehandelte Vermögenswerte
 
@@ -148,7 +150,7 @@ XII. sonstige Vermögenswerte auf ausländische Währungen lautend
 
 - 3. Anteilscheine von Kapitalanlagefonds
 
-XIII. Forderungen
+### XIII. Forderungen
 
 - 1. für ausstehende Beiträge
 
@@ -166,13 +168,13 @@ XIII. Forderungen
 
 - 4. gegenüber der Pensionskasse AG
 
-5.sonstige
+- 5. sonstige
 
-XIV. Aktive Rechnungsabgrenzungsposten
+### XIV. Aktive Rechnungsabgrenzungsposten
 
-XV. Sonstige Aktiva
+### XV. Sonstige Aktiva
 
-PASSIVA
+### PASSIVA
 
 I. Deckungsrückstellung
 
@@ -244,314 +246,184 @@ IV. Passive Rechnungsabgrenzungsposten
 
 V. Sonstige Passiva
 
-Formblatt B - Ertragsrechnung einer Veranlagungs- und Risikogemeinschaft
+Formblatt B – Ertragsrechnung einer Veranlagungs- und Risikogemeinschaft
 
-A. Veranlagungsergebnis
+### A. Veranlagungsergebnis
 
-I. Veranlagungserträge
+| I. | Veranlagungserträge |
 
-Zinsenerträge aus Guthaben
+| Zinsenerträge aus Guthaben und Ausleihungen | + ……………….. |
 
-und Ausleihungen + ............ Zinsenerträge gemäß § 48 + ............ Erträge aus
+| Zinsenerträge gemäß § 48 | + ……………….. |
 
-Schuldverschreibungen +- ........... Erträge aus sonstigen
+| Erträge aus Schuldverschreibungen | ± ………………… |
 
-Wertpapieren +- ........... Grundstückserträge (nach Abzug von Aufwendungen) +- ........... Sonstige laufende
+| Erträge aus sonstigen Wertpapieren | ± ………………… |
 
-Veranlagungserträge +- ........... Zinsenaufwendungen - ............ Verwaltungskosten der Veranlagung - ------------ +- -----------
+| Grundstückserträge (nach Abzug von Aufwendungen) | ± ………………… |
 
---------------
+| Sonstige laufende Veranlagungserträge | ± ………………… |
+
+| Zinsenaufwendungen | – ………………….. |
+
+| Verwaltungskosten der Veranlagung | – _______________ | ± ………………… |
 
 II. (Anm.: aufgehoben durch BGBl. I Nr. 8/2005)
 
-III. Veranlagungsüberschuß I +- -----------
+| III. | Veranlagungsüberschuß I | ± _____________ |
 
-IV. Übertrag in die
+| IV. | Übertrag in die Ergebnisverwendung (Pos. C. I.) | ± ________________ 0 |
 
-Ergebnisverwendung
+### B. Versicherungstechnisches Ergebnis
 
-(Pos. C. I.) +- -----------
+| I. | Nettobeiträge |
 
---------------
+| laufende Beiträge für Anwartschaftsberechtigte | + …………………….. |
 
-0
+| Einmalbeiträge | + …………………….. |
 
-B. Versicherungstechnisches
+| Beiträge gemäß § 5 Abs. 2 Z 2 BPG | + …………………… |
 
-Ergebnis
+| Beiträge gemäß § 17 PKG | + …………………….. |
 
-I. Nettobeiträge
+| Beiträge gemäß § 41 PKG | + …………………….. |
 
-laufende Beiträge für
+| Beiträge gemäß § 48 PKG | + …………………… | + ______________ |
 
-Anwartschaftsberechtigte + ............ Einmalbeiträge + ............ Beiträge gemäß § 5 Abs. 2 Z 2 BPG + ............ Beiträge gemäß § 17 PKG + ............ Beiträge gemäß § 41 PKG + ............
+| II. | Einstellung der in den Beiträgen enthaltenen Schwankungsrückstellung in die Schwankungsrückstellung | – _______________ |
 
-Beiträge gemäß § 48 PKG + ------------ + ------------
+| IIa. | Zuschüsse aus dem Pensionskassenvermögen zum Ausgleich von Mindererfolgen aus der Veranlagung (§ 2 Abs. 2 und 3 PKG) | – _______________ |
 
---------------
+| III. | Auszahlungen von Leistungen |
 
-II. Einstellung der in den
+| Alterspensionen, Hinterbliebenenpensionen und Invaliditätspensionen | – ……………………. |
 
-Beiträgen enthaltenen
+| Unverfallbarkeitsleistungen und Abfindungen | – ________________ | – ______________ |
 
-Schwankungsrückstellung in
+| IV. | Versicherungsergebnis |
 
-die Schwankungsrückstellung - ------------
+| Versicherungsprämien | – …………………….. |
 
-IIa. Zuschüsse aus dem
+| Leistungen der Versicherer | + _________________ | ± ________________ |
 
-Pensionskassenvermögen zum
+| V. | Umbuchung der Deckungsrückstellung |
 
-Ausgleich von Mindererfolgen
+| Auflösung | + …………………….. |
 
-aus der Veranlagung (§ 2
+| Dotierung | – _________________ | ± ________________ |
 
-Abs. 2 und 3 PKG)
+| VI. | Rechnungsmäßige Zinsen (Pos. C IX.) | + ________________ |
 
-III. Auszahlungen von Leistungen
+| VII. | Zuweisung an die Deckungsrückstellung | – _______________ |
 
-Alterspensionen,
+| VIII. | Verminderung der Deckungsrückstellung |
 
-Hinterbliebenenpensionen
+| Alterspensionen, Hinterbliebenenpensionen und Invaliditätspensionen | + …………………….. |
 
-und Invaliditätspensionen - ............
+| Unverfallbarkeitsleistungen und Abfindungen | + ……………………... |
 
-Unverfallbarkeitsleistungen
+| für ohne Leistung erloschene Ansprüche | + …………………….. |
 
-und Abfindungen - ------------ - ------------
+| für Übertragungen gemäß § 5 Abs. 2 BPG | + …………………….. |
 
---------------
+| für Übertragungen gemäß § 17 PKG | + …………………….. |
 
-IV. Versicherungsergebnis
+| für Übertragungen gemäß § 41 PKG | + _________________ | + ______________ |
 
-Versicherungsprämien - ............ +- ----------- Leistungen der Versicherer + ------------ V. Umbuchung der Deckungsrückstellung
+| IX. | Übertrag von Arbeitgeberbeiträgen gemäß § 24 Abs. 7 PKG in die Ergebnisverwendung (Pos. C. VIII.) | – _______________ |
 
-Auflösung + ............
+| X. | Versicherungstechnisches Ergebnis | ± ________________ |
 
-Dotierung - ------------ +- -----------
+| XI. | Übertrag in die Ergebnisverwendung (Pos. C. III.) | ± ________________ 0 |
 
---------------
+### C. Ergebnisverwendung
 
-VI. Rechnungsmäßige
+| I. | Übertrag des Veranlagungsüberschusses I (Pos. A. IV.) | ± ………………… |
 
-Zinsen (Pos. C IX.) + ------------
+| II. | Veränderung der Schwankungsrückstellung aus dem Veranlagungsergebnis Zuweisung gemäß § 24a Abs. 2 |
 
-VII. Zuweisung an die
+| Auflösung gemäß § 24a Abs. 2 | – ……………………… |
 
-Deckungsrückstellung - ------------
+| Zuweisung gemäß § 24a Abs. 3 | – ……………………… | ± ………………… |
 
-VIII. Verminderung der
+| III. | Übertrag des versicherungstechnischen Ergebnisses (Pos. B. XI.) | ± ………………… |
 
-Deckungsrückstellung
+| IV. | Veränderung der Schwankungsrückstellung aus dem versicherungstechnischen Ergebnis |
 
-Alterspensionen,
+| Zuweisung gemäß § 24a Abs. 4 | – ……………………… |
 
-Hinterbliebenenpensionen und
+| Auflösung gemäß § 24a Abs. 4 | + ……………………… | ± ………………… |
 
-Invaliditätspensionen + ............
+| V. | Auflösung von Überbeständen der Schwankungsrückstellung |
 
-Unverfallbarkeitsleistungen
+| Auflösung gemäß § 24a Abs. 5 | + …………………….. |
 
-und Abfindungen + ............
+| Auflösung gemäß § 24a Abs. 6 | + ________________ | + _______________ |
 
-für ohne Leistung erloschene
+| VI. | Auflösung einer negativen Schwankungsrückstellung gemäß § 24a Abs. 7 | – ______________ |
 
-Ansprüche + ............
+| VIa. | Auflösung einer negativen Schwankungsrückstellung gemäß § 49 Z 17 PKG |
 
-für Übertragungen gemäß § 5
+| VII. | Aufwendungen für |
 
-Abs. 2 BPG + ............
+| für die Ermittlung von Überweisungsbeträgen | – ……………………. |
 
-für Übertragungen gemäß
+| beitragsfrei gestellte Anwartschaften | – ________________ | – ______________ |
 
-§ 17 PKG + ............
+| VIII. | Arbeitgeberbeiträge gemäß § 24 Abs. 7 PKG (Pos. B. IX.) | + _______________ |
 
-für Übertragungen gemäß § 41
+| IX. | Rechnungsmäßige Zinsen laut Pos. B. VI. | – ______________ |
 
-PKG + ------------ + ------------
+| X. | Verbleibendes Ergebnis der Veranlagungs- und Risikogemeinschaft | ± ………………… |
 
---------------
+| XI. | Verwendung des verbleibenden Ergebnisses der Veranlagungs- und Risikogemeinschaft |
 
-IX. Übertrag von
+| Einstellung in die Deckungsrückstellung | – ____________________ |
 
-Arbeitgeberbeiträgen gemäß
+| Entnahme aus der Deckungsrückstellung | + ____________________ |
 
-§ 24 Abs. 7 PKG in die
+| Guthaben des Arbeitgebers | – ____________________ |
 
-Ergebnisverwendung
+| Nachschuß des Arbeitgebers | + ___________________ |
 
-(Pos. C. VIII.) - ------------
+| Formblatt C | – Anhang zur Vermögensaufstellung und Ertragsrechnung einer Veranlagungs- und Risikogemeinschaft |
 
---------------
+- I. Eckdaten der Veranlagungs- und Risikogemeinschaft
 
-X. Versicherungstechnisches
+- II. Erläuterungen zur Vermögensaufstellung der Veranlagungs- und Risikogemeinschaft nach Formblatt A
 
-Ergebnis +- -----------
+- III. Erläuterungen zur Ertragsrechnung der Veranlagungs- und Risikogemeinschaft nach Formblatt B
 
-XI. Übertrag in die
+- IV. Erläuterungen zur Schwankungsrückstellung
 
-Ergebnisverwendung
+  - 1. Art der Führung der Schwankungsrückstellung gemäß § 20 Abs. 2 Z 4
 
-(Pos. C. III.) +- -----------
+  - 2. Höhe des Sollwertes der Schwankungsrückstellung (als Vomhundertsatz und betragsmäßig)
 
---------------
+  - 3. Dotierung der Schwankungsrückstellung gemäß § 20a Abs. 3
 
-0
+  - 4. Auflösung der Schwankungsrückstellung gemäß § 20a Abs. 5 oder 6
 
-C. Ergebnisverwendung
+- V. Erläuterungen zur Bewertung
 
-I. Übertrag des
+  - 1. Allgemeines
 
-Veranlagungsüberschusses I
+  - 2. Berücksichtigung erkennbarer Risken und drohender Verluste sowie Vornahme notwendiger Wertberichtigungen (§ 23 Abs. 2)
 
-(Pos. A. IV.) +- -----------
+- VI. Invaliditätsvorsorge
 
-II. Veränderung der
+- VII. Erläuterungen zur Führung der Pensionskonten
 
-Schwankungsrückstellung aus
+- VIII. Erläuterungen zur Internen Kontrolle
 
-dem Veranlagungsergebnis
+- IX. Anzahl der
 
-Zuweisung gemäß § 24a Abs. 2 - ............
+- – Anwartschaftsberechtigten
 
-Auflösung gemäß § 24a Abs. 2 + ............
+- – Leistungsberechtigten
 
-Zuweisung gemäß § 24a Abs. 3 - ------------ +- -----------
+- X. Bestätigung der Übereinstimmung der Pensionskassenverträge mit dem Pensionskassengesetz sowie mit § 3 Betriebspensionsgesetz
 
---------------
+- XI. Kurzbericht des Prüfaktuars
 
-III. Übertrag des
-
-versicherungstechnischen
-
-Ergebnisses (Pos. B. XI.) +- -----------
-
-IV. Veränderung der
-
-Schwankungsrückstellung aus
-
-dem versicherungstechnischen
-
-Ergebnis
-
-Zuweisung gemäß § 24a Abs. 4 - ............
-
-Auflösung gemäß § 24a Abs. 4 + ------------ +- -----------
-
---------------
-
-V. Auflösung von Überbeständen
-
-der Schwankungsrückstellung
-
-Auflösung gemäß § 24a Abs. 5 + ............
-
-Auflösung gemäß § 24a Abs. 6 + ------------ + ------------
-
---------------
-
-VI. Auflösung einer negativen
-
-Schwankungsrückstellung
-
-gemäß § 24a Abs. 7 - ------------
-
-VIa. Auflösung einer negativen
-
-Schwankungsrückstellung gemäß
-
-§ 49 Z 17 PKG
-
-VII. Aufwendungen für
-
-die Ermittlung von - ............
-
-Überweisungsbeträgen
-
-beitragsfrei gestellte
-
-Anwartschaften - ------------ - ------------
-
---------------
-
-VIII. Arbeitgeberbeiträge gemäß
-
-§ 24 Abs. 7 PKG (Pos. B. IX.) + ------------
-
-IX. Rechnungsmäßige Zinsen laut
-
-Pos. B. VI. - ------------
-
---------------
-
-X. Verbleibendes Ergebnis der
-
-Veranlagungs- und
-
-Risikogemeinschaft +- -----------
-
-XI. Verwendung des verbleibenden
-
-Ergebnisses der Veranlagungs-
-
-und Risikogemeinschaft
-
-Einstellung in die
-
-Deckungsrückstellung - ------------
-
-Entnahme aus der
-
-Deckungsrückstellung + ------------
-
-Guthaben des Arbeitgebers - ------------
-
-Nachschuß des Arbeitgebers + ------------
-
---------------
-
-0
-
-Formblatt C - Anhang zur Vermögensaufstellung und Ertragsrechnung
-
-einer Veranlagungs- und Risikogemeinschaft
-
-I. Eckdaten der Veranlagungs- und Risikogemeinschaft
-
-II. Erläuterungen zur Vermögensaufstellung der Veranlagungs- und Risikogemeinschaft nach Formblatt A
-
-III. Erläuterungen zur Ertragsrechnung der Veranlagungs- und Risikogemeinschaft nach Formblatt B
-
-IV. Erläuterungen zur Schwankungsrückstellung
-
-- 1. Art der Führung der Schwankungsrückstellung gemäß § 20 Abs. 2 Z 4
-
-- 2. Höhe des Sollwertes der Schwankungsrückstellung (als Vomhundertsatz und betragsmäßig)
-
-- 3. Dotierung der Schwankungsrückstellung gemäß § 20a Abs. 3
-
-- 4. Auflösung der Schwankungsrückstellung gemäß § 20a Abs. 5 oder 6
-
-V. Erläuterungen zur Bewertung
-
-- 1. Allgemeines
-
-- 2. Berücksichtigung erkennbarer Risken und drohender Verluste sowie Vornahme notwendiger Wertberichtigungen (§ 23 Abs. 2)
-
-VI. Invaliditätsvorsorge
-
-VII. Erläuterungen zur Führung der Pensionskonten
-
-VIII. Erläuterungen zur Internen Kontrolle
-
-IX. Anzahl der
-
-- - Anwartschaftsberechtigten
-
-- - Leistungsberechtigten
-
-X. Bestätigung der Übereinstimmung der Pensionskassenverträge mit dem Pensionskassengesetz sowie mit § 3 Betriebspensionsgesetz
-
-XI. Kurzbericht des Prüfaktuars
-
-XII. Bestätigung des Abschlußprüfers
+- XII. Bestätigung des Abschlußprüfers
