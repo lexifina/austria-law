@@ -1,1 +1,3 @@
-(Anm.: Die Anlage ist nicht darstellbar.)
+## Eichverzeichnis
+
+(Anm.: Anlage 5 ist als PDF dokumentiert.)

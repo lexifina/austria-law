@@ -1,1 +1,5 @@
-(Anm.: Die Anlage ist nicht darstellbar.)
+## Vorläufige Bescheinigung
+
+## (keine Güterbeförderung)
+
+(Anm.: Anlage 4 ist als PDF dokumentiert.)
