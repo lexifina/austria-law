@@ -9,3 +9,5 @@ Bundesgesetzblatt I Nr. 132/2004
 Bundesgesetzblatt I Nr. 17/2005
 
 Bundesgesetzblatt I Nr. 103/2005
+
+Bundesgesetzblatt I Nr. 112/2005
