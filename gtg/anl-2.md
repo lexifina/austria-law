@@ -1,24 +1,20 @@
-Anlage 2
+### Anlage 2
 
---------
-
-An das
-
-Bundesministerium für
+An das Bundesministerium für
 
 Gesundheit und Frauen
 
 Radetzkystraße 2
 
-1030 Wien Datum:
+| 1030 Wien | Datum: |
 
-Formblatt zur Meldung von Genanalysen gemäß § 73
+Formblatt zur Meldung von genetischen Analysen gemäß § 73
 
 - 1. Einrichtung
 
 - 2. Beobachtungszeitraum
 
-- 3. Vorwiegender Anlaß der Untersuchungen (Mehrfachnennung möglich):
+- 3. Vorwiegender Anlass der Untersuchungen (Mehrfachnennung möglich):
 
 humangenetische-/Familienuntersuchung
 
@@ -26,22 +22,20 @@ pränatale Untersuchung
 
 andere:
 
-Achtung: Geben Sie bitte die folgenden Angaben für jedes
+Achtung: Geben Sie bitte die folgenden Angaben für jedes Untersuchungsmerkmal gesondert an.
 
-Untersuchungsmerkmal gesondert an.
-
-Genanalysen zum Zweck der Feststellung einer Prädisposition für eine Krankheit, insbesondere der Veranlagung für eine Erbkrankheit oder zur Feststellung eines Überträgerstatus.
+Genetische Analysen zum Zweck der Feststellung einer Prädisposition für eine Krankheit, insbesondere der Veranlagung für eine Erbkrankheit oder zur Feststellung eines Überträgerstatus.
 
 A) Untersuchungsmerkmal (Fragestellung)
 
 B) Ausmaß dieser Untersuchung im Beobachtungszeitraum
 
-1 - 50 50 - 200 200 - 1 000 1 000
+- 1-50 50-200 200-1000 1000
 
-C) Titel der Untersuchungsmethode (zB PCR), gegebenenfalls
+C) Titel der Untersuchungsmethode (zB PCR), gegebenenfalls literaturgemäßes Zitat bzw. kurze Darstellung der Methode
 
-literaturgemäßes Zitat bzw. kurze Darstellung der Methode
+Anteil der positiven Befunde im Beobachtungszeitraum
 
-D) Anteil der positiven Befunde im Beobachtungszeitraum
+D) 0,1% 0,1-1% 1-10% 10-50% 50%
 
-0.1% 0.1 - 1% 1 - 10% 10 - 50% 50%
+E) Bestätigung über die erfolgreiche Teilnahme an den angebotenen Ringversuchen
