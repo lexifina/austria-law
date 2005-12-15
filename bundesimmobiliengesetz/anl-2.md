@@ -4,4 +4,6 @@
 
 ### Anlage B
 
-(Anm.: Anlage B und Änderungen BGBl. I Nr. 71/2003 und BGBl. I Nr. 86/2004 als PDF dokumentiert)
+(Anm.: Anlage B und Änderungen BGBl. I Nr. 71/2003, BGBl. I Nr. 86/2004 und BGBl. I Nr. 144/2005
+
+als PDF dokumentiert)
