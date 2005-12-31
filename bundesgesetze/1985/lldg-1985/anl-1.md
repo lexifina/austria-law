@@ -20,7 +20,7 @@ Ernennungserfordernisse
 
 - 1. diese Entsprechung gemäß Abs. 8 festgestellt worden ist und
 
-  - 2. a) eine Anerkennung gemäß Abs. 8 ohne Festlegung, zusätzlicher Erfordernisse ausgesprochen worden ist oder
+  - 2. a) eine Anerkennung gemäß Abs. 8 ohne Festlegung zusätzlicher Erfordernisse ausgesprochen worden ist oder
 
   - b) die in der Anerkennung gemäß Abs. 8 festgelegten zusätzlichen Erfordernisse erbracht worden sind.
 
@@ -182,11 +182,13 @@ ____________________________________________________________________
 
 forstwirtschaftlichen Berufs- und Ablegung der
 
-Fachschulen, soweit sie nicht in Reifeprüfung an einer
+Fachschulen, soweit sie nicht in Reife- und Diplomprüfung
 
-den folgenden Verwendungen erfasst höheren land- und
+den folgenden Verwendungen erfasst bzw. Reifeprüfung an
 
-werden forstwirtschaftlichen
+werden einer höheren land- und
+
+forstwirtschaftlichen
 
 Lehranstalt,
 
@@ -252,7 +254,9 @@ Pädagogischen oder
 
 Berufspädagogischen Akademie
 
-oder eine nach der Reifeprüfung
+oder eine nach der Reife- und
+
+Diplomprüfung bzw. Reifeprüfung
 
 nach schulrechtlichen
 
@@ -356,17 +360,21 @@ ____________________________________________________________________
 
 4.1. Lehrer für einzelne (1) Die erfolgreiche
 
-Unterrichtsgegenstände an land- Ablegung der Reifeprüfung
+Unterrichtsgegenstände an land- Ablegung der Reife- und
 
-und forstwirtschaftlichen an einer höheren land- und
+und forstwirtschaftlichen Diplomprüfung bzw.
 
-Fachschulen, soweit sie nicht die forstwirtschaftlichen oder
+Fachschulen, soweit sie nicht die Reifeprüfung an einer
 
-Erfordernisse für eine der sonstigen höheren
+Erfordernisse für eine der höheren land- und
 
-Verwendungsgruppen L 2a oder eine berufsbildenden
+Verwendungsgruppen L 2a oder eine forstwirtschaftlichen oder
 
-höhere Verwendungsgruppe erfüllen Lehranstalt.
+höhere Verwendungsgruppe erfüllen sonstigen höheren
+
+berufsbildenden
+
+Lehranstalt.
 
 (2) Die Erfordernisse des
 
