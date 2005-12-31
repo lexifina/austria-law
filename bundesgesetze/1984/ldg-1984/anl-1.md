@@ -156,7 +156,9 @@ Dieses Erfordernis wird ersetzt:
 
 a) die erfolgreiche
 
-Ablegung der
+Ablegung der Reife-
+
+und Diplomprüfung bzw.
 
 Reifeprüfung an einer
 
@@ -374,11 +376,11 @@ Erziehung).
 
 2. Lehrer für Religion an Die erfolgreiche Ablegung der
 
-Volks-, Haupt- und Sonderschulen, Reifeprüfung an einer höheren
+Volks-, Haupt- und Sonderschulen, Reife- und Diplomprüfung bzw.
 
-Polytechnischen Schulen sowie Schule.
+Polytechnischen Schulen sowie Reifeprüfung an einer höheren
 
-Berufsschulen, soweit sie nicht
+Berufsschulen, soweit sie nicht Schule.
 
 die Erfordernisse der
 
@@ -388,9 +390,9 @@ einer höheren Verwendungsgruppe
 
 erfüllen
 
-3. Lehrer für Leibesübungen Die erfolgreiche Ablegung der
+3. Lehrer für Bewegung und Die erfolgreiche Ablegung der
 
-Befähigungsprüfung für
+Sport Befähigungsprüfung für
 
 Leibeserzieher an Schulen oder
 
