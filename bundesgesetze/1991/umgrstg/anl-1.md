@@ -50,8 +50,12 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 
   - j) Die Aufzeichnungs- und Evidenzhaltungspflicht gemäß § 43 gilt ab 1. Jänner 1997 und erstreckt sich auch auf alle Buchwerte und Anschaffungskosten von Anteilen, die sich auf Grund einer Umgründung im Sinne dieses Bundesgesetzes ergeben haben oder zu übernehmen waren.
 
-  - 7. § 9 Abs. 6 in der Fassung des Abgabenänderungsgesetzes 2001, BGBl. I Nr. 144/2001, ist auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach dem 31. Dezember 2001 zur Eintragung in das Firmenbuch angemeldet wird.
+- 7. § 9 Abs. 6 in der Fassung des Abgabenänderungsgesetzes 2001, BGBl. I Nr. 144/2001, ist auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach dem 31. Dezember 2001 zur Eintragung in das Firmenbuch angemeldet wird.
 
-  - 8. § 5 Abs.1, § 20 Abs. 2, § 22 Abs. 2, § 32, § 38a Abs. 2 Z 1 und § 38a Abs. 3 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Umgründungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 2002 zu Grunde liegt. § 10 Z 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Umwandlungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 1995 zugrunde liegt.
+- 8. § 5 Abs.1, § 20 Abs. 2, § 22 Abs. 2, § 32, § 38a Abs. 2 Z 1 und § 38a Abs. 3 Z 1 und Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Umgründungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 2002 zu Grunde liegt. § 10 Z 1 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Umwandlungen anzuwenden, denen ein Stichtag nach dem 30. Dezember 1995 zugrunde liegt.
 
-  - 9. § 1, § 3 Abs. 1, § 5 Abs. 1, § 7, § 16 Abs. 2 Z 1, § 17 Abs. 2, § 18 Abs. 1, § 29 Abs. 1 und § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I 180/2004, ist auf Umgründungen anzuwenden, denen ein Stichtag nach dem 7. Oktober 2004 zu Grunde liegt. § 38a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I 180/2004, ist auf Spaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 2004 zu Grunde liegt.
+- 9. § 1, § 3 Abs. 1, § 5 Abs. 1, § 7, § 16 Abs. 2 Z 1, § 17 Abs. 2, § 18 Abs. 1, § 29 Abs. 1 und § 30 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I 180/2004, ist auf Umgründungen anzuwenden, denen ein Stichtag nach dem 7. Oktober 2004 zu Grunde liegt. § 38a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I 180/2004, ist auf Spaltungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 2004 zu Grunde liegt.
+
+- 10. Artikel V und Artikel VI sind auch dann anzuwenden, wenn kein Teilbetrieb im Sinne des § 12 Abs. 2 Z 2 vorliegt und die Übertragung im Zusammenhang mit gesetzlichen Unvereinbarkeitsvorschriften erfolgt. Dies gilt für Umgründungen, die nach dem 31. Dezember 2004 beschlossen oder vertraglich unterfertigt werden.
+
+- 11. Die §§ 3, 5, 7 bis 9, 12 bis 20, 23, 25, 27, 30, 33, 34, 38d und 44, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005, sind auf Umgründungen anzuwenden, bei denen die Beschlüsse oder Verträge nach dem 31. Jänner 2006 bei dem zuständigen Firmenbuchgericht zur Eintragung angemeldet oder bei dem zuständigen Finanzamt gemeldet werden.
