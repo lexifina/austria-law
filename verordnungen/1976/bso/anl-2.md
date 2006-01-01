@@ -1,10 +1,8 @@
-Anlage B
+### Anlage B
 
-__________
+### Schiffahrtzeichen
 
-Schiffahrtzeichen
-
-Allgemeines
+### Allgemeines
 
 - 1. Die Schiffahrtszeichen mit Ausnahme der gelben Bojen nach Buchstabe G sind so zu gestalten, daß ihre projizierte Form derjenigen der Anlage entspricht. Sie sind so zu bemessen, daß ihre kürzeste Seitenlänge bzw. ihr Durchmesser mindestens 0,80 m beträgt.
 
@@ -12,155 +10,159 @@ Allgemeines
 
 - 3. Die Schiffahrtszeichen können bei Nacht angeleuchtet werden.
 
-A. Verbotszeichen
+### A. Verbotszeichen
 
 A.1. Verbot der Durchfahrt oder gesperrte Wasserflächen
 
-- a) für Fahrzeuge aller Art (Anm.: Zeichen nicht darstellbar) *1)
+- a) für Fahrzeuge aller Art *)
+
+/Dokumente/Bundesnormen/NOR40068746/image001.png
 
 - b) für Fahrzeuge mit Maschinenantrieb
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image002.png
 
-- c) Verbot des Wasserskifahrens
+### A.2. Überholverbot
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image003.png
 
-- d) Verbot des Segelsurfbrettfahrens
+### A.3. Verbot des Begegnens und Überholverbot
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image004.png
 
-A.2. Überholverbot
+### A.4. Liegeverbot
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image005.png
 
-A.3. Verbot des Begegnens und Überholverbot
+### A.5. Ankerverbot
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image006.png
 
-A.4. Liegeverbot
+### A.6. Festmacheverbot
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image007.png
 
-A.5. Ankerverbot
+### A.7. Wendeverbot
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image008.png
 
-A.6. Festmacheverbot
+### A.8. Verbot, schädlichen Wellenschlag oder Sog zu erzeugen
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image009.png
 
-A.7. Wendeverbot
+### A.9. Verbot, außerhalb der angezeigten Begrenzung zu fahren
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image010.png
 
-A.8. Verbot, schädlichen Wellenschlag oder Sog zu erzeugen
+/Dokumente/Bundesnormen/NOR40068746/image011.png
 
-(Anm.: Zeichen nicht darstellbar)
+### A.10. Verbot des Wasserskifahrens
 
-A.9. Verbot, außerhalb der angezeigten Begrenzung zu fahren
+/Dokumente/Bundesnormen/NOR40068746/image012.png
 
-(Anm.: Zeichen nicht darstellbar)
+### A.11. Verbot des Segelsurfbrettfahrens
 
-B. Gebotszeichen
+/Dokumente/Bundesnormen/NOR40068746/image013.png
+
+### A.12. Verbot für Segelfahrzeuge
+
+/Dokumente/Bundesnormen/NOR40068746/image014.png
+
+### B. Gebotszeichen
 
 B.1. Gebot, die durch den Pfeil angezeigte Richtung einzuschlagen
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image015.png
 
 B.2. Gebot, unter bestimmten Umständen anzuhalten
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image016.png
 
-B.3. Gebot, die in km/h angegebene Geschwindigkeit nicht zu
+B.3. Gebot, die in km/h angegebene Geschwindigkeit nicht zu überschreiten
 
-überschreiten
-
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image017.png
 
 B.4. Gebot, ein Schallzeichen zu geben
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image018.png
 
 B.5. Gebot, besondere Vorsicht walten zu lassen
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image019.png
 
-C. Zeichen für Einschränkungen
+### C. Zeichen für Einschränkungen
 
 C.1. Beschränkte Durchfahrtshöhe
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image020.png
 
 C.2. Beschränkte Durchfahrtsbreite
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image021.png
 
 C.3. Das Fahrwasser ist eingeengt; die Zahl auf dem Zeichen gibt den Abstand in Metern an, in dem sich Fahrzeuge vom Ufer entfernt halten sollen
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image022.png
 
-D. Empfehlende Zeichen
+### D. Empfehlende Zeichen
 
 D.1. Empfohlene Durchfahrtsöffnung bei Brücken
 
 - a) für Verkehr in beiden Richtungen
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image023.png
 
 - b) für Verkehr nur in der Richtung, in der die Zeichen sichtbar sind
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image024.png
 
 oder
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image025.png
 
-D.2. Empfehlung, sich auf der mit „grün“ bezeichneten
+D.2. Empfehlung, sich auf der mit „grün“ bezeichneten Fahrwasserseite zu halten
 
-Fahrwasserseite zu halten
+/Dokumente/Bundesnormen/NOR40068746/image026.png
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image027.png
 
-E. Hinweiszeichen
+### E. Hinweiszeichen
 
 E.1. Erlaubnis zum Stilliegen
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image028.png
 
 E.2. Erlaubnis zum Ankern
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image029.png
 
 E.3. Ende eines Verbots oder Gebots
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image030.png
 
 E.4. Erlaubnis zum Wasserskifahren
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image031.png
 
 E.5. Erlaubnis zum Segelsurfbrettfahren
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image032.png
 
-E.6. Kennzeichen der Mindestwassertiefen
+E.6. Kennzeichnung der 2 m-Wasserlinie
 
 Bei 2,5 m am Konstanzer Pegel ist seewärts der markierten Stelle eine Mindestwassertiefe von 2 m.
 
-Die Zahl auf der Tafel entspricht der in der Bodensee-Schiffahrtskarte der Vereinigten Schiffahrtsverwaltungen eingetragenen Ordnungsnummer
+Die Zahl auf der Tafel entspricht der in den verschiedenen Bodensee-Schifffahrtskarten eingetragenen Ordnungsnummer.
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image033.png
 
 E.7. Kennzeichen der Untiefen und Schiffahrtshindernisse
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image034.png
 
-E.8. Schiffahrtshindernisse und Absperrungen können auch mit
+E.8. Schiffahrtshindernisse und Absperrungen können auch mit einem weißen Blitz- oder Blinklicht versehen werden.
 
-einem weißen Blitz- oder Blinklicht versehen werden.
-
-F. Zusätzliche Tafeln, Schilder und Aufschriften
+### F. Zusätzliche Tafeln, Schilder und Aufschriften
 
 Die Hauptzeichen können durch zusätzliche Tafeln, Schilder oder Aufschriften insbesondere wie folgt ergänzt werden:
 
@@ -170,7 +172,7 @@ Beispiel:
 
 Gebot, eine Geschwindigkeit von 12 km/h nach 1000 m nicht zu überschreiten
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image035.png
 
 - 2. Pfeile, die angeben, in welcher Richtung der Strecke das Hauptzeichen gilt.
 
@@ -178,7 +180,7 @@ Beispiel:
 
 Erlaubnis zum Stilliegen
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image036.png
 
 - 3. Schilder, welche ergänzende Erklärungen oder Hinweise geben. Die Schilder werden unter den Hauptzeichen angebracht.
 
@@ -186,21 +188,15 @@ Beispiel:
 
 Anhalten zwecks Zollabfertigung
 
-(Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image037.png
 
-G. Gelbe Bojen; Kennzeichnung der Grenzen von Wasserflächen, für die besondere Anordnungen bestehen
+### G. Gelbe Bojen; Kennzeichnung der Grenzen von Wasserflächen, für die besondere Anordnungen bestehen
 
 - a) Beispiel:
 
-Gesperrte Wasserflächen für Fahrzeuge aller Art (Anm.: Zeichen nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40068746/image038.png
 
-- b) Beispiel:
-
-Für das Wasserskifahren zugelassener Bereich
-
-(Anm.: Zeichen nicht darstellbar) *2)
-
-H. Starkwind- und Sturmwarnungen
+### H. Starkwind- und Sturmwarnungen
 
 H.1. Starkwindwarnung
 
@@ -208,10 +204,8 @@ Aufleuchten von orangefarbigen Blinklichtern mit zirka 40 orangefarbigen Blitzen
 
 H.2. Sturmwarnung
 
-Aufleuchten von orangefarbigen Blinklichtern mit zirka 90 orangefarbigen Blitzen pro Minute an den Sturmwarnleuchten. Sturmwarnungen kündigen das Auftreten von Windböen ( 34 Knoten an (Beaufort 8 und größer).
+Aufleuchten von orangefarbigen Blinklichtern mit zirka 90 orangefarbigen Blitzen pro Minute an den Sturmwarnleuchten. Sturmwarnungen kündigen das Auftreten von Windböen 34 Knoten an (Beaufort 8 und größer).
 
-_____________________________________________________________________
+______________
 
-*1) Zwei Lichtzeichen
-
-*2) Die äußeren Bojen müssen einen um 20 cm größeren Durchmesser aufweisen als die übrigen Bojen
+*) Zwei Lichtzeichen
