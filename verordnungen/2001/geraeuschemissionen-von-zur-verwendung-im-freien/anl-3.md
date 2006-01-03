@@ -1,8 +1,6 @@
-Anhang 3
+### Anhang 3
 
-VERFAHREN ZUR ERMITTLUNG DES LUFTSCHALLS, DER VON ZUR VERWENDUNG IM
-
-FREIEN VORGESEHENEN GERÄTEN UND MASCHINEN ERZEUGT WIRD
+## VERFAHREN ZUR ERMITTLUNG DES LUFTSCHALLS, DER VON ZUR VERWENDUNG IM FREIEN VORGESEHENEN GERÄTEN UND MASCHINEN ERZEUGT WIRD
 
 ANWENDUNGSBEREICH
 
@@ -10,55 +8,57 @@ Dieser Anhang enthält die Verfahren zur Messung des Luftschalls, die zur Ermitt
 
 In Teil A dieses Anhangs wird für jeden in den §§ 10 und 11 genannten Geräte- und Maschinentyp zur Messung des Schalldruckpegels auf einer Messfläche, die die Schallquelle umgibt, und zur Berechnung des von der Schallquelle erzeugten Schalleistungspegels Folgendes festgelegt:
 
-- - Geräuschemissionsgrundnormen,
+- Geräuschemissionsgrundnormen,
 
-- - allgemeine Ergänzungen zu diesen Geräuschemissionsgrundnormen.
+- allgemeine Ergänzungen zu diesen Geräuschemissionsgrundnormen.
 
 In Teil B dieses Anhangs wird für jeden in den §§ 10 und 11 genannten Geräte- und Maschinentyp Folgendes angegeben:
 
-- - eine empfohlene Geräuschemissionsgrundnorm einschließlich
+- eine empfohlene Geräuschemissionsgrundnorm einschließlich
 
-  - - eines Verweises auf die aus Teil A ausgewählte Geräuschemissionsgrundnorm,
+- – eines Verweises auf die aus Teil A ausgewählte Geräuschemissionsgrundnorm,
 
-  - - der Messumgebung,
+- – der Messumgebung,
 
-  - - des Werts der Konstante K tief 2A,
+- – des Werts der Konstante K2A,
 
-  - - der Form der Messfläche,
+- – der Form der Messfläche,
 
-  - - der Zahl und der Standorte der Mikrophone,
+- – der Zahl und der Standorte der Mikrophone,
 
-- - die Betriebsbedingungen einschließlich
+- – die Betriebsbedingungen einschließlich
 
-  - - eines Verweises auf eine Norm (soweit vorhanden) und
+- eines Verweises auf eine Norm (soweit vorhanden) und
 
-  - - der Anforderungen für das Aufstellen der Geräte und Maschinen,
+- – der Anforderungen für das Aufstellen der Geräte und Maschinen,
 
-  - - eines Verfahrens zur Berechnung der Schalleistungspegel für den Fall, dass verschiedene Prüfungen unter unterschiedlichen Betriebsbedingungen erforderlich sind,
+- – eines Verfahrens zur Berechnung der Schalleistungspegel für den Fall, dass verschiedene Prüfungen unter unterschiedlichen Betriebsbedingungen erforderlich sind,
 
-- - weitere Informationen.
+- weitere Informationen.
 
 Bei der Prüfung bestimmter Geräte- und Maschinentypen kann der Hersteller oder sein Bevollmächtigter grundsätzlich eine der Geräuschemissionsgrundnormen des Teils A auswählen und den Geräte- und Maschinentyp unter den in Teil B festgelegten Betriebsbedingungen messen. Bei Streitigkeiten ist jedoch die in Teil B empfohlene Geräuschemissionsgrundnorm zusammen mit den ebenfalls in Teil B festgelegten Betriebsbedingungen anzuwenden.
 
-Teil A
+## Teil A
 
 GERÄUSCHEMISSIONSGRUNDNORMEN
 
-Zur Ermittlung des Schallleistungspegels von zur Verwendung im Freien vorgesehenen Geräten und Maschinen im Sinne von Artikel 2 Absatz 1 können im Allgemeinen die Geräuschemissionsgrundnormen EN ISO 3744:1995
+Zur Ermittlung des Schallleistungspegels von zur Verwendung im Freien vorgesehenen Geräten und Maschinen im Sinne von Artikel 2 Absatz 1 können im Allgemeinen die Geräuschemissionsgrundnormen
+
+EN ISO 3744:1995
 
 EN ISO 3746:1995
 
 angewandt werden, sofern dabei folgende Zusatzbestimmungen beachtet werden:
 
-- 1. Messunsicherheiten
+### 1. Messunsicherheiten
 
 Bei den Konformitätsbewertungsverfahren in der Entwurfsphase werden Messunsicherheiten nicht berücksichtigt.
 
-- 2. Betrieb der Schallquelle während der Prüfung
+### 2. Betrieb der Schallquelle während der Prüfung
 
 2.1. Drehzahl des Gebläses
 
-Ist der Motor der Geräte und Maschinen oder die jeweilige Hydraulik mit einem oder mehreren Gebläsen ausgestattet, müssen diese während der Prüfung in Betrieb sein. Die Drehzahl des Gebläses ist - gemäß einer der nachstehenden Bedingungen - vom Hersteller der Geräte und Maschinen anzugeben und muss im Prüfprotokoll erscheinen. Diese Drehzahl wird bei weiteren Messungen zugrunde gelegt.
+Ist der Motor der Geräte und Maschinen oder die jeweilige Hydraulik mit einem oder mehreren Gebläsen ausgestattet, müssen diese während der Prüfung in Betrieb sein. Die Drehzahl des Gebläses ist gemäß einer der nachstehenden Bedingungen vom Hersteller der Geräte und Maschinen anzugeben und muss im Prüfprotokoll erscheinen. Diese Drehzahl wird bei weiteren Messungen zugrunde gelegt.
 
 - a) Direkt an den Motor angeschlossenes Gebläse
 
@@ -68,17 +68,17 @@ Wenn das Gebläse direkt vom Motor angetrieben wird und/oder direkt an die Hydra
 
 Wenn das Gebläse mit verschiedenen Drehzahlen betrieben werden kann, ist die Prüfung wahlweise nach einem der folgenden Verfahren durchzuführen:
 
-  - - bei maximaler Arbeitsdrehzahl,
+- – bei maximaler Arbeitsdrehzahl,
 
-  - - eine erste Prüfung bei Stillstand des Gebläses, eine zweite Prüfung bei maximaler Drehzahl. Der ermittelte Schalldruckpegel L tief pA ist dann aus beiden Messergebnissen nach folgender Formel zu errechnen:
+- – eine erste Prüfung bei Stillstand des Gebläses, eine zweite Prüfung bei maximaler Drehzahl. Der ermittelte Schalldruckpegel LpA ist dann aus beiden Messergebnissen nach folgender Formel zu errechnen:
 
-L tief pA = 10 lg {0.3 × 10 hoch 0.1 L tief pA,0% + 0.7 × 10 hoch 0.1 L tief pA,100%}
+LpA = 10 lg {0.3 × 10 0.1 LpA,0% + 0.7 × 100.1 LpA,100%}
 
 dabei ist:
 
-L tief pA,0% der Schalldruckpegel bei Stillstand des Gebläses,
+| LpA,0% | der Schalldruckpegel bei Stillstand des Gebläses, |
 
-L tief pA,100% der Schalldruckpegel bei maximaler Drehzahl.
+| LpA,100% | der Schalldruckpegel bei maximaler Drehzahl. |
 
 - c) Stufenlos regelbares Gebläse
 
@@ -88,9 +88,9 @@ Bei stufenlos regelbarem Gebläse ist die Prüfung entweder nach Buchstabe b ode
 
 Für diese Messungen müssen der Motor und die Hydraulik der Geräte und Maschinen gemäß der Betriebsanleitung auf Betriebstemperatur gebracht werden. Ferner sind die Sicherheitsanforderungen zu beachten.
 
-Die Prüfung ist bei Stillstand der Geräte und Maschinen ohne Betrieb der Arbeitsaggregate oder der Fahreinrichtung durchzuführen. Bei der Prüfung wird der Motor im Leerlauf mit mindestens der Nenndrehzahl, die der Nennleistung (Nutzleistung) *1) entspricht, betrieben.
+Die Prüfung ist bei Stillstand der Geräte und Maschinen ohne Betrieb der Arbeitsaggregate oder der Fahreinrichtung durchzuführen. Bei der Prüfung wird der Motor im Leerlauf mit mindestens der Nenndrehzahl, die der Nennleistung (Nutzleistung) *) entspricht, betrieben.
 
-Wird die Maschine durch einen Kraftstromerzeuger oder mit Strom aus dem Netz betrieben, muss die Frequenz des Versorgungsstroms, der vom Hersteller für den Motor angegeben ist, bei Maschinen mit Induktionsmotor auf +- 1 Hz stabil sein, und bei Maschinen mit einem Kommutatormotor muss die zugeführte Spannung +- 1% der Nennspannung entsprechen. Die zugeführte Spannung wird am Stecker eines fest mit dem Gerät verbundenen Kabels oder einer Leitung gemessen bzw. am Einlass der Maschine bzw. des Geräts, wenn das Kabel abgetrennt werden kann. Die Wellenform des vom Kraftstromerzeuger zugeführten Stroms muss ähnlich der des Netzstroms sein.
+Wird die Maschine durch einen Kraftstromerzeuger oder mit Strom aus dem Netz betrieben, muss die Frequenz des Versorgungsstroms, der vom Hersteller für den Motor angegeben ist, bei Maschinen mit Induktionsmotor auf ± 1 Hz stabil sein, und bei Maschinen mit einem Kommutatormotor muss die zugeführte Spannung ± 1% der Nennspannung entsprechen. Die zugeführte Spannung wird am Stecker eines fest mit dem Gerät verbundenen Kabels oder einer Leitung gemessen bzw. am Einlass der Maschine bzw. des Geräts, wenn das Kabel abgetrennt werden kann. Die Wellenform des vom Kraftstromerzeuger zugeführten Stroms muss ähnlich der des Netzstroms sein.
 
 Wenn die Maschine batteriebetrieben ist, muss die Batterie ganz aufgeladen sein.
 
@@ -112,17 +112,17 @@ Für jeden unter Last zu prüfenden Geräte- oder Maschinentyp sind die Bedingun
 
 Für jeden Typ handbetätigter Geräte und Maschinen sind typische Betriebsbedingungen festzulegen, die ähnliche Wirkungen und Belastungen erzeugen wie beim tatsächlichen Arbeitsbetrieb.
 
-- 3. Berechnung des Messflächen-Schalldruckpegels
+### 3. Berechnung des Messflächen-Schalldruckpegels
 
 Der Messflächen-Schalldruckpegel ist mindestens dreimal zu messen. Wenn mindestens zwei der ermittelten Werte um nicht mehr als 1 dB voneinander abweichen, sind keine weiteren Messungen nötig. Andernfalls sind die Messungen fortzusetzen, bis zwei Werte ermittelt werden, die um nicht mehr als 1 dB voneinander abweichen. Der bei der Berechnung des Schallleistungspegels zu verwendende A-bewertete Messflächen-Schalldruckpegel ist der arithmetische Mittelwert der beiden höchsten Werte, die um nicht mehr als 1 dB voneinander abweichen.
 
-- 4. Angaben im Prüfprotokoll
+### 4. Angaben im Prüfprotokoll
 
 Der A-bewertete Schallleistungspegel einer geprüften Schallquelle ist als gerundete volle Zahl anzugeben (bei weniger als 0,5 wird abgerundet; ab 0,5 wird aufgerundet).
 
 Der Bericht muss die zur Identifizierung der Schallquelle erforderlichen technischen Daten sowie die Geräuschmessnorm und die akustischen Werte enthalten.
 
-- 5. Zusätzliche Mikrophonpositionen auf der halbkugelförmigen Messfläche (EN ISO 3744:1995)
+### 5. Zusätzliche Mikrophonpositionen auf der halbkugelförmigen Messfläche (EN ISO 3744:1995)
 
 Zusätzlich zu den in den Abschnitten 7.2.1 und 7.2.2 der Norm EN ISO 3744:1995 beschriebenen Messflächen kann eine halbkugelförmige Messfläche mit 12 Mikrophonen verwendet werden. Die kartesischen Koordinaten der 12 Mikrophonpositionen auf der halbkugelförmigen Fläche mit dem Radius r sind der nachstehenden Tabelle zu entnehmen. Der Radius r der Halbkugel muss größer/gleich dem Doppelten der größten Abmessung des Bezugsquaders sein. Der Bezugsquader ist definiert als der kleinstmögliche Quader, der die Geräte und Maschinen (ohne Anbauteile) gerade einschließt und an der schallreflektierenden Fläche endet. Der Radius der Halbkugel ist auf den nächsthöheren der folgenden Werte zu runden: 4, 10, 16 m.
 
@@ -130,81 +130,49 @@ Die Anzahl (12) der Mikrophone kann auf 6 verringert werden, aber die Mikrophonp
 
 In der Regel ist die Anordnung mit 6 Mikrophonpositionen auf einer halbkugelförmigen Messfläche zu verwenden. Sind in den Geräuschmessnormen dieser Verordnung für ein bestimmtes Gerät oder eine bestimmte Maschine andere Spezifikationen vorgegeben, so sind diese Spezifikationen zugrunde zu legen.
 
-TABELLE: Koordinaten der 12 Mikrophonpositionen
+### TABELLE: Koordinaten der 12 Mikrophonpositionen
 
-____________________________________________________________________
+| Mikrophon Nummer | x/r | y/r | z |
 
-Mikrophon
+| 1 | 1 | 0 | 1,5 m |
 
-Nummer x/r y/r z
+| 2 | 0,7 | 0,7 | 1,5 m |
 
-____________________________________________________________________
+| 3 | 0 | 1 | 1,5 m |
 
-1 1 0 1,5 m
+| 4 | -0,7 | 0,7 | 1,5 m |
 
-____________________________________________________________________
+| 5 | -1 | 0 | 1,5 m |
 
-2 0,7 0,7 1,5 m
+| 6 | -0,7 | -0,7 | 1,5 m |
 
-____________________________________________________________________
+| 7 | 0 | -1 | 1,5 m |
 
-3 0 1 1,5 m
+| 8 | 0,7 | -0,7 | 1,5 m |
 
-____________________________________________________________________
+| 9 | 0,65 | 0,27 | 0,71 r |
 
-4 -0,7 0,7 1,5 m
+| 10 | -0,27 | 0,65 | 0,71 r |
 
-____________________________________________________________________
+| 11 | -0,65 | -0,27 | 0,71 r |
 
-5 -1 0 1,5 m
+| 12 | 0,27 | -0,65 | 0,71 r |
 
-____________________________________________________________________
+### 6. Umgebungskorrektur K2A
 
-6 -0,7 -0,7 1,5 m
+Die Geräte und Maschinen sind auf einer schallreflektierenden Fläche aus Beton oder nichtporösem Asphalt zu prüfen; in diesem Fall gilt für die Umgebungskorrektur K2A = 0. Sind in den Geräuschmessnormen dieser Verordnung für ein bestimmtes Gerät oder eine bestimmte Maschine andere Spezifikationen vorgegeben, so sind diese Spezifikationen zugrunde zu legen.
 
-____________________________________________________________________
+## Zusätzliche Anordnung von Mikrophonen auf der halbkugelförmigen Messfläche (12 Mikrophonpositionen)
 
-7 0 -1 1,5 m
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img1is.png
 
-____________________________________________________________________
-
-8 0,7 -0,7 1,5 m
-
-____________________________________________________________________
-
-9 0,65 0,27 0,71 r
-
-____________________________________________________________________
-
-10 -0,27 0,65 0,71 r
-
-____________________________________________________________________
-
-11 -0,65 -0,27 0,71 r
-
-____________________________________________________________________
-
-12 0,27 -0,65 0,71 r
-
-____________________________________________________________________
-
-- 6. Umgebungskorrektur K tief 2A
-
-Die Geräte und Maschinen sind auf einer schallreflektierenden Fläche aus Beton oder nichtporösem Asphalt zu prüfen; in diesem Fall gilt für die Umgebungskorrektur K tief 2A = 0. Sind in den Geräuschmessnormen dieser Verordnung für ein bestimmtes Gerät oder eine bestimmte Maschine andere Spezifikationen vorgegeben, so sind diese Spezifikationen zugrunde zu legen.
-
-Zusätzliche Anordnung von Mikrophonen auf der halbkugelförmigen
-
-Messfläche (12 Mikrophonpositionen)
-
-(Anm.: Skizzen nicht darstellbar!)
-
-Teil B
+## Teil B
 
 GERÄUSCHMESSNORMEN FÜR VERSCHIEDENE GERÄTE UND MASCHINEN
 
-0. GERÄTE UND MASCHINEN, DIE OHNE LAST GEPRÜFT WERDEN
+### 0. GERÄTE UND MASCHINEN, DIE OHNE LAST GEPRÜFT WERDEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -212,9 +180,9 @@ Messumgebung
 
 Schallreflektierende Fläche aus Beton oder nichtporösem Asphalt
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
-K tief 2A = 0
+K2A = 0
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
@@ -222,11 +190,11 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 Halbkugel/6 Mikrophonpositionen gemäß Teil A Nummer 5/gemäß Teil A Nummer 5
 
-  - ii) wenn die größte Abmessung des Bezugsquaders größer als 8 m ist:
+- ii) wenn die größte Abmessung des Bezugsquaders größer als 8 m ist:
 
 Quader gemäß ISO 3744:1995 mit Messabstand d = 1 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung ohne Last
 
@@ -236,13 +204,13 @@ Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betri
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 1. HUBARBEITSBÜHNEN MIT VERBRENNUNGSMOTOR
+### 1. HUBARBEITSBÜHNEN MIT VERBRENNUNGSMOTOR
 
 siehe Abschnitt 0
 
-- 2. FREISCHNEIDER
+### 2. FREISCHNEIDER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -254,7 +222,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 10884:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -264,15 +232,15 @@ Beobachtungszeitraum
 
 ISO 10884:1995
 
-- 3. BAUAUFZÜGE FÜR DEN MATERIALTRANSPORT
+### 3. BAUAUFZÜGE FÜR DEN MATERIALTRANSPORT
 
 siehe Abschnitt 0
 
 Der geometrische Mittelpunkt des Motors ist über dem Mittelpunkt der Halbkugel zu positionieren. Der Aufzug ist ohne Last zu betreiben und muss die Halbkugel gegebenenfalls in Richtung von Punkt 1 verlassen.
 
-- 4. BAUSTELLENBANDSÄGEMASCHINEN
+### 4. BAUSTELLENBANDSÄGEMASCHINEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -280,7 +248,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 7960:1995 Anhang J mit d = 1 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -290,9 +258,9 @@ Beobachtungszeitraum
 
 gemäß ISO 7960:1995 Anhang J
 
-- 5. BAUSTELLENKREISSÄGEMASCHINEN
+### 5. BAUSTELLENKREISSÄGEMASCHINEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -300,7 +268,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 7960:1995 Anhang A mit Messabstand d = 1 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -310,9 +278,9 @@ Beobachtungszeitraum
 
 ISO 7960:1995 Anhang A
 
-- 6. TRAGBARE MOTORKETTENSÄGEN
+### 6. TRAGBARE MOTORKETTENSÄGEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -324,7 +292,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 9207:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last/Prüfung ohne Last
 
@@ -332,9 +300,7 @@ Sägen von Holz unter Volllast/Motor mit Höchstdrehzahl ohne Last
 
 - a) mit Verbrennungsmotor: ISO 9207:1995 Abschnitte 6.3 und 6.4
 
-- b) mit Elektromotor: eine Prüfung gemäß ISO 9207:1995 Abschnitt 6.3
-
-und eine Prüfung bei Höchstdrehzahl des Motors ohne Last
+- b) mit Elektromotor: eine Prüfung gemäß ISO 9207:1995 Abschnitt 6.3 und eine Prüfung bei Höchstdrehzahl des Motors ohne Last
 
 Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betriebsbedingungen
 
@@ -342,29 +308,27 @@ ISO 9207:1995 Abschnitte 6.3 und 6.4
 
 Der Schalleistungspegel LWA wird wie folgt berechnet:
 
-1
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img2is.png
 
-L tief WA = 10 lg - [10 hoch 0,1 L tief W1 + 10 hoch 0,1 L tief W2] 2
+dabei sind LW1 und LW2 die jeweiligen Mittelwerte der Schallleistungspegel bei den zwei oben genannten verschiedenen Betriebsarten.
 
-dabei sind L tief W1 und L tief W2 die jeweiligen Mittelwerte der Schallleistungspegel bei den zwei oben genannten verschiedenen Betriebsarten.
-
-- 7. KOMBINIERTE HOCHDRUCKSPÜL- UND SAUGFAHRZEUGE
+### 7. KOMBINIERTE HOCHDRUCKSPÜL- UND SAUGFAHRZEUGE
 
 Wenn beide Aggregate gleichzeitig in Betrieb genommen werden können, hat dies entsprechend den Abschnitten 26 und 52 zu erfolgen. Wenn nicht, sind sie getrennt zu prüfen und es ist der höhere Wert anzugeben.
 
-- 8. VERDICHTUNGSMASCHINEN
+### 8. VERDICHTUNGSMASCHINEN
 
-  - i) NICHTVIBRIERENDE WALZEN
+### i) NICHTVIBRIERENDE WALZEN
 
 siehe Abschnitt 0
 
-- ii) FAHRERGESTEUERTE VIBRATIONSWALZEN
+### ii) FAHRERGESTEUERTE VIBRATIONSWALZEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -378,11 +342,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-iii) RÜTTELPLATTEN, VIBRATIONSSTAMPFER, EXPLOSIONSSTAMPFER UND
+- iii) RÜTTELPLATTEN, VIBRATIONSSTAMPFER, EXPLOSIONSSTAMPFER UND GEFÜHRTE VIBRATIONSWALZEN
 
-GEFÜHRTE VIBRATIONSWALZEN
-
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -390,7 +352,7 @@ Messumgebung
 
 EN 500-4 Rev. 1: 1998 Anhang C
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -400,9 +362,9 @@ Beobachtungszeitraum
 
 EN 500-4 Rev. 1: 1998 Anhang C
 
-- 9. KOMPRESSOREN
+### 9. KOMPRESSOREN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -414,7 +376,7 @@ oder
 
 Quader/gemäß ISO 3744:1995 mit Messabstand d = 1 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -436,11 +398,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 10. HANDGEFÜHRTE BETONBRECHER UND ABBAU-, AUFBRUCH- UND
+- 10. HANDGEFÜHRTE BETONBRECHER UND ABBAU-, AUFBRUCH- UND SPATENHÄMMER
 
-SPATENHÄMMER
-
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -448,23 +408,13 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 Halbkugel/6 Mikrophonpositionen gemäß Teil A Nummer 5 und der folgenden Tabelle/entsprechend der Masse des Geräts gemäß der folgenden Tabelle:
 
-____________________________________________________________________
+| Masse des Geräts (m in kg) | Radius der Halbkugel | z für die Mikrophonpositionen 2, 4, 6 und 8 |
 
-Masse des Geräts Radius der z für die
+| m 10 | 2 m | 0,75 m |
 
-(m in kg) Halbkugel Mikrophonpositionen
+| m ≥ 10 | 4 | 1,50 m |
 
-2, 4, 6 und 8
-
-____________________________________________________________________
-
-m 10 2 m 0,75 m
-
-m = 10 4 m 1,50 m
-
-____________________________________________________________________
-
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -478,7 +428,7 @@ Das Gerät ist bei der Prüfung an einer Halterung zu befestigen, die in einem B
 
 Spezifikationen des Betonblocks
 
-Der Block muss würfelförmig sein und eine Seitenlänge von 0,60 m +- 2 mm haben. Er muss möglichst regelmäßig sein. Der Würfel ist aus bis zu 0,20 m dicken Schichten aus Stahlbeton herzustellen; beim schichtweisen Betonieren sind die Schichten jeweils sorgfältig zu rütteln, um eine zu starke Sedimentation zu vermeiden.
+Der Block muss würfelförmig sein und eine Seitenlänge von 0,60 m ± 2 mm haben. Er muss möglichst regelmäßig sein. Der Würfel ist aus bis zu 0,20 m dicken Schichten aus Stahlbeton herzustellen; beim schichtweisen Betonieren sind die Schichten jeweils sorgfältig zu rütteln, um eine zu starke Sedimentation zu vermeiden.
 
 Betonqualität
 
@@ -512,33 +462,33 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-Abbildung 10.1
+## Abbildung 10.1
 
-Schematische Darstellung des Zwischenstücks
+## Schematische Darstellung des Zwischenstücks
 
-(Anm.: Abbildung nicht darstellbar!)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img3is.png
 
-Abbildung 10.2
+## Abbildung 10.2
 
-Betonblock
+## Betonblock
 
-(Anm.: Abbildungen nicht darstellbar!)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img4is.png
 
-Abbildung 10.3
+## Abbildung 10.3
 
-Prüfeinrichtung
+## Prüfeinrichtung
 
-(Anm.: Abbildung nicht darstellbar!)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img5is.png
 
 Der Wert A ist so zu bestimmen, dass sich die Deckfläche der Abschirmplatte auf Bodenniveau befindet.
 
-- 11. BETON- UND MÖRTELMISCHER
+### 11. BETON- UND MÖRTELMISCHER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -550,19 +500,19 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 12. BAUWINDEN
+### 12. BAUWINDEN
 
 siehe Abschnitt 0
 
 Der geometrische Mittelpunkt des Motors ist über dem Mittelpunkt der Halbkugel zu positionieren. Die Winde ist ohne Last zu betreiben.
 
-- 13. FÖRDER- UND SPRITZMASCHINEN FÜR BETON UND MÖRTEL
+### 13. FÖRDER- UND SPRITZMASCHINEN FÜR BETON UND MÖRTEL
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Besitzt die Maschine einen Zuteilarm, so ist dieser senkrecht zu stellen und die Zuleitung an den Fülltrichter anzuschließen. Ist dies nicht der Fall, ist die Maschine mit einer horizontalen Leitung von mindestens 30 m auszustatten, die in den Fülltrichter zurückführt.
 
@@ -570,29 +520,29 @@ Prüfung unter Last
 
 - i) Förder- und Spritzmaschinen für Beton
 
-Das Fördersystem und die Leitung sind mit einem betonähnlichen Material zu füllen, wobei der Zement durch einen Zusatzstoff, beispielsweise feine Asche, zu ersetzen ist. Die Maschine ist mit Höchstleistung zu betreiben, wobei ein Arbeitszyklus höchstens 5 s dauert (bei Überschreitung dieses Zeitintervalls wird dem "Beton" Wasser beigemischt, um den Wert zu erreichen).
+Das Fördersystem und die Leitung sind mit einem betonähnlichen Material zu füllen, wobei der Zement durch einen Zusatzstoff, beispielsweise feine Asche, zu ersetzen ist. Die Maschine ist mit Höchstleistung zu betreiben, wobei ein Arbeitszyklus höchstens 5 s dauert (bei Überschreitung dieses Zeitintervalls wird dem „Beton“ Wasser beigemischt, um den Wert zu erreichen).
 
-  - ii) Förder- und Spritzmaschinen für Mörtel
+- ii) Förder- und Spritzmaschinen für Mörtel
 
-Das Fördersystem und die Leitung sind mit einem fertigmörtelähnlichen Material zu füllen, wobei der Zement durch einen Zusatzstoff, beispielsweise Methylzellulose, zu ersetzen ist. Die Maschine ist mit Höchstleistung zu betreiben, wobei ein Arbeitszyklus höchstens 5 s dauert (bei Überschreitung dieses Zeitintervalls wird dem "Mörtel" Wasser beigemischt, um den Wert zu erreichen).
+Das Fördersystem und die Leitung sind mit einem fertigmörtelähnlichen Material zu füllen, wobei der Zement durch einen Zusatzstoff, beispielsweise Methylzellulose, zu ersetzen ist. Die Maschine ist mit Höchstleistung zu betreiben, wobei ein Arbeitszyklus höchstens 5 s dauert (bei Überschreitung dieses Zeitintervalls wird dem „Mörtel“ Wasser beigemischt, um den Wert zu erreichen).
 
 Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 14. FÖRDERBÄNDER
+### 14. FÖRDERBÄNDER
 
 siehe Abschnitt 0
 
 Der geometrische Mittelpunkt des Motors ist über dem Mittelpunkt der Halbkugel zu positionieren. Das Förderband ist ohne Last zu betreiben und muss die Halbkugel gegebenenfalls in Richtung von Punkt 1 verlassen.
 
-- 15. FAHRZEUGKÜHLAGGREGATE
+### 15. FAHRZEUGKÜHLAGGREGATE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -604,9 +554,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 16. PLANIERMASCHINEN
+### 16. PLANIERMASCHINEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -618,7 +568,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 6395:1988
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -632,13 +582,13 @@ Beobachtungszeitraum und gegebenenfalls unterschiedliche Betriebsbedingungen
 
 ISO 6395:1988 Anhang B
 
-- 17. BOHRGERÄTE
+### 17. BOHRGERÄTE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -648,9 +598,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 18. MULDENFAHRZEUGE
+### 18. MULDENFAHRZEUGE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -662,7 +612,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 6395:1988
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -670,21 +620,21 @@ Entsprechend ISO-Norm 6395:1988 Anhang C mit folgender Abänderung:
 
 Abschnitt C.4.3 Absatz 2 wird durch folgenden Wortlaut ersetzt:
 
-"Der Motor ist mit maximaler Abregeldrehzahl (hohe Leerlaufdrehzahl) zu betreiben. Der Getriebebedienungshebel ist auf neutral zu stellen. Der Kipperaufbau ist dreimal in Kippstellung (Leeren) zu bringen - bis etwa 75% der Höchstkippstellung - und dann in die normale Fahrtposition zurückzufahren. Dies wird als ein Zyklus für den Hydraulikbetrieb im Stand betrachtet.
+„Der Motor ist mit maximaler Abregeldrehzahl (hohe Leerlaufdrehzahl) zu betreiben. Der Getriebebedienungshebel ist auf neutral zu stellen. Der Kipperaufbau ist dreimal in Kippstellung (Leeren) zu bringen bis etwa 75% der Höchstkippstellung und dann in die normale Fahrtposition zurückzufahren. Dies wird als ein Zyklus für den Hydraulikbetrieb im Stand betrachtet.
 
-Ist der Kippvorgang nicht motorgetrieben, ist der Motor mit Leerlaufdrehzahl zu betreiben, der Getriebebedienungshebel bleibt ebenfalls auf neutral. Die Messung erfolgt ohne Kippen des Aufbaus. Der Beobachtungszeitraum muss 15 s betragen."
+Ist der Kippvorgang nicht motorgetrieben, ist der Motor mit Leerlaufdrehzahl zu betreiben, der Getriebebedienungshebel bleibt ebenfalls auf neutral. Die Messung erfolgt ohne Kippen des Aufbaus. Der Beobachtungszeitraum muss 15 s betragen.“
 
 Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betriebsbedingungen
 
 ISO 6395:1988 Anhang C
 
-- 19. BE- UND ENTLADEAGGREGATE VON TANK- ODER SILOFAHRZEUGEN
+### 19. BE- UND ENTLADEAGGREGATE VON TANK- ODER SILOFAHRZEUGEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -694,33 +644,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 20. BAGGER
+### 20. BAGGER
 
-Geräuschemissionsgrundnorm
-
-EN ISO 3744:1995
-
-Messumgebung
-
-ISO 6395:1988
-
-Messfläche/Anzahl der Mikrophonpositionen/Messabstand
-
-ISO 6395:1988
-
-Betriebsbedingungen während der Prüfung
-
-Prüfung unter Last
-
-ISO 6395:1988 Anhang A
-
-Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betriebsbedingungen
-
-ISO 6395:1988 Anhang A
-
-- 21. BAGGERLADER
-
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -732,7 +658,31 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 6395:1988
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
+
+Prüfung unter Last
+
+ISO 6395:1988 Anhang A
+
+Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betriebsbedingungen
+
+ISO 6395:1988 Anhang A
+
+### 21. BAGGERLADER
+
+### Geräuschemissionsgrundnorm
+
+EN ISO 3744:1995
+
+Messumgebung
+
+ISO 6395:1988
+
+Messfläche/Anzahl der Mikrophonpositionen/Messabstand
+
+ISO 6395:1988
+
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -742,33 +692,33 @@ Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betri
 
 ISO 6395:1988 Anhang D
 
-- 22. ALTGLASSAMMELBEHÄLTER
+### 22. ALTGLASSAMMELBEHÄLTER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Im Rahmen dieser Geräuschmessnorm wird der Einzelereignis-Schalldruckpegel L tief p1s gemäß EN ISO 3744:1995 Abschnitt 3.2.2 für die Messung des Schalldruckpegels an den Mikrophonpositionen verwendet.
+Im Rahmen dieser Geräuschmessnorm wird der Einzelereignis-Schalldruckpegel Lp1s gemäß EN ISO 3744:1995 Abschnitt 3.2.2 für die Messung des Schalldruckpegels an den Mikrophonpositionen verwendet.
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messung im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messung in geschlossenen Räumen
 
-Der Wert der Konstanten K2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Die Geräuschmessung erfolgt während eines vollständigen Zyklus, bei dem 120 Flaschen in einen zunächst leeren Behälter geworfen werden.
 
 Es werden folgende Glasflaschen verwendet:
 
-- - Fassungsvermögen: 75 cl
+| - Fassungsvermögen: | 75 cl |
 
-- - Masse: 370 +- 30 g
+| - Masse: | 370 ± 30 g |
 
 Der Prüfer hält jede Flasche am Flaschenhals, wobei der Flaschenboden in Richtung der Einwurföffnung zeigt. Anschließend wird die Flasche vorsichtig durch die Einwurföffnung in Richtung der Behältermitte eingeworfen, wobei ein Anschlagen der Flasche an den Wänden nach Möglichkeit zu vermeiden ist. Für das Einwerfen der Flaschen wird nur eine einzige Einwurföffnung benutzt; hierbei handelt es sich um die der Mikrophonposition 12 am nächsten gelegene Einwurföffnung.
 
@@ -780,9 +730,9 @@ Der über die Messfläche gemittelte A-bewertete Einzelereignis-Schalldruckpegel
 
 Der über alle 120 Flascheneinwürfe gemittelte A-bewertete Einzelereignis-Schallleistungspegel errechnet sich aus dem logarithmischen Mittelwert der über die Messfläche gemittelten A-bewerteten Einzelereignis-Schalldruckpegel.
 
-- 23. GRADER
+### 23. GRADER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -794,7 +744,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 6395:1988
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -804,15 +754,15 @@ Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betri
 
 ISO 6395:1988 Anhang B
 
-- 24. GRASTRIMMER/GRASKANTENSCHNEIDER
+### 24. GRASTRIMMER/GRASKANTENSCHNEIDER
 
 siehe Abschnitt 2
 
 Der Trimmer/Kantenschneider ist durch eine geeignete Vorrichtung so zu positionieren, dass sich das Schneideaggregat über dem Mittelpunkt der Halbkugel befindet. Bei Grastrimmern ist der Mittelpunkt des Schneideaggregats in einem Abstand von ca. 50 mm über der Messfläche zu halten. Im Hinblick auf die Anordnung der Schneidklingen sollten Graskantenschneider so nah wie möglich an der Messfläche positioniert werden.
 
-- 25. HECKENSCHEREN
+### 25. HECKENSCHEREN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -822,21 +772,21 @@ ISO 11094:1991
 
 Im Streitfall sind die Messungen im Freien auf einem künstlichen Bodenbelag durchzuführen (ISO 11094:1991 Abschnitt 4.1.2).
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messung im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messungen in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 11094:1991
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -850,13 +800,13 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 26. HOCHDRUCKSPÜLFAHRZEUGE
+### 26. HOCHDRUCKSPÜLFAHRZEUGE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -866,9 +816,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 30 s betragen.
 
-- 27. HOCHDRUCKWASSERSTRAHLMASCHINE
+### 27. HOCHDRUCKWASSERSTRAHLMASCHINE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -876,7 +826,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 Quader/gemäß EN ISO 3744:1995 mit Messabstand d = 1 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -890,9 +840,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 28. HYDRAULIKHÄMMER
+### 28. HYDRAULIKHÄMMER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -900,7 +850,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 Halbkugel/6 Mikrophonpositionen gemäß Teil A Nummer 5/r = 10 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -928,7 +878,7 @@ Hydraulik-Eingangsleistung und Öldurchfluss
 
 Die Betriebsbedingungen des Hydraulikhammers sind in geeigneter Weise einzustellen, zu messen und zusammen mit den entsprechenden vorgeschriebenen Werten zu protokollieren. Die zu prüfenden Geräte sind so zu betreiben, dass in Bezug auf Hydraulik-Eingangsleistung und Öldurchfluss des Hammers mindestens 90% des Höchstwerts erreicht werden können.
 
-Es ist besonders darauf zu achten, dass die Gesamtunsicherheit der Messketten p tief s und Q nicht mehr als +- 5% beträgt. Dadurch wird sichergestellt, dass die Hydraulik-Eingangsleistung mit einer Genauigkeit von +- 10% ermittelt wird. Unter Annahme einer linearen Korrelation zwischen der Hydraulik-Eingangsleistung und der emittierten Schallleistung würde dies eine Abweichung von weniger als +- 0,4 dB bei der Ermittlung des Schallleistungspegels bedeuten.
+Es ist besonders darauf zu achten, dass die Gesamtunsicherheit der Messketten ps und Q nicht mehr als ± 5% beträgt. Dadurch wird sichergestellt, dass die Hydraulik-Eingangsleistung mit einer Genauigkeit von ± 10% ermittelt wird. Unter Annahme einer linearen Korrelation zwischen der Hydraulik-Eingangsleistung und der emittierten Schallleistung würde dies eine Abweichung von weniger als ± 0,4 dB bei der Ermittlung des Schallleistungspegels bedeuten.
 
 Einstellbare Bauteile, die sich auf die Geräteleistung auswirken
 
@@ -936,149 +886,101 @@ Die Voreinstellwerte von Druckspeichern, Druckregelventilen und anderen einstell
 
 Messgrößen
 
-p tief s Mittelwert des Hydraulik-Versorgungsdrucks während des
+| ps | Mittelwert des Hydraulik-Versorgungsdrucks während des Hammerbetriebs über mindestens zehn Schlagvorgänge. |
 
-Hammerbetriebs über mindestens zehn Schlagvorgänge.
+| Q | Mittelwert des zeitgleich mit ps gemessenen Öldurchflusses am Hammereinlass. |
 
-Q Mittelwert des zeitgleich mit p tief s gemessenen
+| T | Die Öltemperatur muss während der Messungen zwischen + 40 und + 60 °C liegen. Die Temperatur des Gehäuses des Hydraulikhammers muss sich vor Beginn der Messungen auf normaler Betriebstemperatur stabilisiert haben. |
 
-Öldurchflusses am Hammereinlass.
-
-T Die Öltemperatur muss während der Messungen zwischen + 40
-
-und + 60 °C liegen. Die Temperatur des Gehäuses des
-
-Hydraulikhammers muss sich vor Beginn der Messungen auf
-
-normaler Betriebstemperatur stabilisiert haben.
-
-P tief a Der Druck der Vorfüll-Gasladung in allen Druckspeichern
-
-muss bei einer stabilen Umgebungstemperatur zwischen + 15
-
-und + 25 °C unter statischen Bedingungen (Hammer nicht in
-
-Betrieb) gemessen werden. Die gemessene
-
-Umgebungstemperatur wird ebenso protokolliert wie der
-
-gemessene Druck der Vorfüll-Gasladung im Druckspeicher.
+| Pa | Der Druck der Vorfüll-Gasladung in allen Druckspeichern muss bei einer stabilen Umgebungstemperatur zwischen + 15 und + 25 °C unter statischen Bedingungen (Hammer nicht in Betrieb) gemessen werden. Die gemessene Umgebungstemperatur wird ebenso protokolliert wie der gemessene Druck der Vorfüll-Gasladung im Druckspeicher. |
 
 Anhand der gemessenen Betriebsparameter zu bestimmender Parameter:
 
-Hydraulik-Eingangsleistung des Hammers P tief IN = p tief s . Q
+Hydraulik-Eingangsleistung des Hammers PIN = ps . Q
 
-Messung des Drucks in der Hydraulik-Versorgungsleitung p tief s
+Messung des Drucks in der Hydraulik-Versorgungsleitung ps
 
-- - p tief s muss so nahe wie möglich am Einlass des Hammers gemessen werden
+| - ps | muss so nahe wie möglich am Einlass des Hammers gemessen werden |
 
-- - p tief s ist mit einem Manometer zu messen (Mindestdurchmesser:
-
-100 mm; Genauigkeitsklasse: +- 1,0% FSO)
+| - ps | ist mit einem Manometer zu messen (Mindestdurchmesser: 100 mm; Genauigkeitsklasse: ± 1,0% FSO) |
 
 Öldurchfluss am Hammereinlass Q
 
-- - Q muss in der Druckversorgungsleitung so nahe wie möglich am Einlass des Hammers gemessen werden.
+| - Q | muss in der Druckversorgungsleitung so nahe wie möglich am Einlass des Hammers gemessen werden. |
 
-- - Q ist mit einem elektrischen Durchflussmesser zu messen (Genauigkeitsklasse: +- 2,5% des Durchflussablesewerts).
+| - Q | ist mit einem elektrischen Durchflussmesser zu messen (Genauigkeitsklasse: ± 2,5% des Durchflussablesewerts). |
 
 Messpunkt für die Öltemperatur T
 
-- - T muss im Ölspeicher der Halterung oder in der mit dem Hammer verbundenen Hydraulikleitung gemessen werden. Der Messpunkt ist im Prüfbericht anzugeben.
+| - T | muss im Ölspeicher der Halterung oder in der mit dem Hammer verbundenen Hydraulikleitung gemessen werden. Der Messpunkt ist im Prüfbericht anzugeben. |
 
-- - Die Genauigkeit des Temperaturablesewerts muss dem tatsächlichen Wert auf +- 2 °C entsprechen.
+| - | Die Genauigkeit des Temperaturablesewerts muss dem tatsächlichen Wert auf ± 2 °C entsprechen. |
 
 Beobachtungszeitraum/Ermittlung des Schallleistungspegels
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-Die Messungen werden dreimal - bei Bedarf häufiger - durchgeführt. Das Endergebnis wird als das arithmetische Mittel der zwei höchsten Werte errechnet, die um nicht mehr als 1 dB voneinander abweichen.
+Die Messungen werden dreimal bei Bedarf häufiger durchgeführt. Das Endergebnis wird als das arithmetische Mittel der zwei höchsten Werte errechnet, die um nicht mehr als 1 dB voneinander abweichen.
 
-Abbildung 28.1
+## Abbildung 28.1
 
-(Anm.: Abbildung nicht darstellbar!)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img6is.png
 
-Abbildung 28.2
+## Abbildung 28.2
 
-(Anm.: Abbildung nicht darstellbar!)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img7is.png
 
-Legende:
+### Legende:
 
-1 Hammer
+| 1 | Hammer | 7 | Werkzeugdichtung |
 
-2 Messfläche
+| 2 | Messfläche | 8 | Stahlabdeckplatte |
 
-3 Führungen/Halterungen (fakultativ)
+| 3 | Führungen/Halterungen (fakultativ) | 9 | Freiraum |
 
-4 Ambossplatte
+| 4 | Ambossplatte | 10 | Rundumdichtung |
 
-5 Gründung (fakultativ)
+| 5 | Gründung (fakultativ) | 11 | Gummiplatte |
 
-6 Boden
+| 6 | Boden | 12 | Elastisches Material (fakultativ) |
 
-7 Werkzeugdichtung
+### Definitionen:
 
-8 Stahlabdeckplatte
+- d Durchmesser des Werkzeugs (mm)
 
-9 Freiraum
+- d1 Durchmesser der Ambossplatte 1 200 ± 100 mm
 
-10 Rundumdichtung
+- d2 Innendurchmesser der Ambosshalterung ≤ 1 800 mm
 
-11 Gummiplatte
+- d3 Durchmesser der Prüfblock-Abdeckplatte ≤ 2 200 mm
 
-12 Elastisches Material (fakultativ)
+- d4 Durchmesser der Werkzeugöffnung in der Platte ≤ 350 mm
 
-Definitionen:
+- d5 Durchmesser der Werkzeugdichtung ≤ 1 100 mm
 
-d Durchmesser des Werkzeugs (mm)
+- h1 Sichtbare Werkzeuglänge zwischen dem untersten Punkt des Gehäuses und der Oberfläche der Werkzeugdichtung (mm) h1 ≤ d ± d/2
 
-d tief 1 Durchmesser der Ambossplatte 1 200 +- 100 mm
+- h2 Dicke der Werkzeugdichtung über der Abdeckplatte ≤ 20 mm (wenn sich die Werkzeugdichtung unterhalb der Abdeckplatte befindet, ist die Dicke der Dichtung nicht beschränkt; sie kann aus Schaumgummi bestehen)
 
-d tief 2 Innendurchmesser der Ambosshalterung = 1 800 mm
+- h3 Abstand zwischen dem oberen Abschluss der Abdeckplatte und dem oberen Abschluss der Ambossplatte 250 ± 50 mm
 
-d tief 3 Durchmesser der Prüfblock-Abdeckplatte = 2 200 mm
+- h4 Dicke der Plattendichtung aus absorbierendem Schaumstoff ≤ 30 mm
 
-d tief 4 Durchmesser der Werkzeugöffnung in der Platte = 350 mm
+- h5 Dicke der Ambossplatte 350 ± 50 mm
 
-d tief 5 Durchmesser der Werkzeugdichtung = 1 000 mm
-
-h tief 1 Sichtbare Werkzeuglänge zwischen dem untersten Punkt des
-
-Gehäuses und der Oberfläche der Werkzeugdichtung (mm)
-
-h tief 1 = d +- d/2
-
-h tief 2 Dicke der Werkzeugdichtung über der Abdeckplatte = 20 mm
-
-(wenn sich die Werkzeugdichtung unterhalb der
-
-Abdeckplatte befindet, ist die Dicke der Dichtung nicht
-
-beschränkt; sie kann aus Schaumgummi bestehen)
-
-h tief 3 Abstand zwischen dem oberen Abschluss der Abdeckplatte
-
-und dem oberen Abschluss der Ambossplatte 250 +- 50 mm
-
-h tief 4 Dicke der Plattendichtung aus absorbierendem Schaumstoff
-
-= 30 mm
-
-h tief 5 Dicke der Ambossplatte 350 +- 50 mm
-
-h tief 6 Eintauchtiefe des Werkzeugs = 50 mm
+- h6 Eintauchtiefe des Werkzeugs ≤ 50 mm
 
 Wenn der Prüfblock quadratische Form hat, entspricht die größte Länge dem 0,89fachen des entsprechenden Durchmessers.
 
 Der Freiraum zwischen der Abdeckplatte und der Ambossplatte kann mit elastischem Schaumgummi oder einem anderen absorbierenden Material mit einer Dichte 220 kg/m3 gefüllt werden.
 
-- 29. HYDRAULIKAGGREGATE
+### 29. HYDRAULIKAGGREGATE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1094,13 +996,13 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 30. FUGENSCHNEIDER
+### 30. FUGENSCHNEIDER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1110,13 +1012,13 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 31. MÜLLVERDICHTER
+### 31. MÜLLVERDICHTER
 
 siehe Abschnitt 37
 
-- 32. RASENMÄHER
+### 32. RASENMÄHER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1126,21 +1028,21 @@ ISO 11094:1991
 
 Im Streitfall sind die Messungen im Freien auf einem künstlichen Bodenbelag durchzuführen (ISO 11094:1991 Abschnitt 4.1.2).
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messungen im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messungen in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 11094:1991
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1154,15 +1056,15 @@ Beobachtungszeitraum
 
 ISO 11094:1991
 
-- 33. RASENTRIMMER/RASENKANTENSCHNEIDER
+### 33. RASENTRIMMER/RASENKANTENSCHNEIDER
 
 siehe Abschnitt 32
 
 Das Gerät ist durch eine geeignete Vorrichtung so aufzustellen, dass sich das Schneideaggregat über dem Mittelpunkt der Halbkugel befindet. Bei Rasentrimmern ist der Mittelpunkt des Schneideaggregats in einem Abstand von zirka 50 mm über der Messfläche zu halten. Im Hinblick auf die Anordnung der Schneidklingen sollten Rasenkantenschneider so nah wie möglich an der Messfläche positioniert werden.
 
-- 34. LAUBBLÄSER
+### 34. LAUBBLÄSER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1172,25 +1074,25 @@ ISO 11094:1991
 
 Im Streitfall sind die Messungen im Freien auf einem künstlichen Bodenbelag durchzuführen (ISO 11094:1991 Abschnitt 4.1.2).
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messung im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messungen in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der ohne den künstlichen Bodenbelag gemäß der Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der ohne den künstlichen Bodenbelag gemäß der Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 11094:1991
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
-Der Laubbläser ist wie beim normalen Gebrauch so aufzustellen, dass der Auslass des Blasaggregats 50 +- 25 mm über dem Mittelpunkt der Halbkugel liegt. Handelt es sich um einen handgeführten Laubbläser, ist er entweder von einer Person in der Hand zu halten oder an einer geeigneten Vorrichtung anzubringen.
+Der Laubbläser ist wie beim normalen Gebrauch so aufzustellen, dass der Auslass des Blasaggregats 50 ± 25 mm über dem Mittelpunkt der Halbkugel liegt. Handelt es sich um einen handgeführten Laubbläser, ist er entweder von einer Person in der Hand zu halten oder an einer geeigneten Vorrichtung anzubringen.
 
 Prüfung unter Last
 
@@ -1200,13 +1102,11 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-Anmerkung: Kann ein Laubbläser auch als Laubsammler verwendet
+| Anmerkung: | Kann ein Laubbläser auch als Laubsammler verwendet werden, so ist er in beiden Betriebsarten zu prüfen; maßgeblich ist der höhere Wert. |
 
-werden, so ist er in beiden Betriebsarten zu prüfen; maßgeblich ist der höhere Wert.
+### 35. LAUBSAMMLER
 
-- 35. LAUBSAMMLER
-
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1216,25 +1116,25 @@ ISO 11094:1991
 
 Im Streitfall sind die Messungen im Freien auf einem künstlichen Bodenbelag durchzuführen (ISO 11094:1991 Abschnitt 4.1.2).
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messung im Freien
 
-K tief 2A = 0
+K 2A = 0
 
 Messungen in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der ohne den künstlichen Bodenbelag gemäß der Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der ohne den künstlichen Bodenbelag gemäß der Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 11094:1991
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
-Der Laubsammler ist wie beim normalen Gebrauch so aufzustellen, dass der Einlass des Laubsammlers 50 +- 25 mm über dem Mittelpunkt der Halbkugel liegt. Handelt es sich um einen handgeführten Laubsammler, so ist er entweder von einer Person zu halten oder an einer geeigneten Vorrichtung anzubringen.
+Der Laubsammler ist wie beim normalen Gebrauch so aufzustellen, dass der Einlass des Laubsammlers 50 ± 25 mm über dem Mittelpunkt der Halbkugel liegt. Handelt es sich um einen handgeführten Laubsammler, so ist er entweder von einer Person zu halten oder an einer geeigneten Vorrichtung anzubringen.
 
 Prüfung unter Last
 
@@ -1244,35 +1144,25 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-Anmerkung: Kann ein Laubsammler auch als Laubbläser verwendet
+| Anmerkung: | Kann ein Laubsammler auch als Laubbläser verwendet werden, so ist er in beiden Betriebsarten zu prüfen; maßgeblich ist der höhere Wert. |
 
-werden, so ist er in beiden Betriebsarten zu prüfen; maßgeblich ist der höhere Wert.
+### 36. STAPLER
 
-- 36. STAPLER
-
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Messumgebung
-
-Schallreflektierende Fläche aus Beton oder nichtporösem Asphalt
-
-Messfläche/Anzahl der Mikrophonpositionen/Messabstand
-
-Halbkugel/Alternative B: 4 Mikrophonpositionen (2, 4, 6, 8)
-
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Die Sicherheitsvorschriften und die Angaben des Herstellers sind zu beachten.
 
-Betriebsart "Heben"
+Betriebsart „Heben“
 
-Bei stehendem Stapler wird die Last (aus nichtschallabsorbierendem Werkstoff, zB Stahl oder Beton; mindestens 70% der in der Betriebsanleitung angegebenen effektiven Tragfähigkeit) aus der abgesenkten Stellung mit Höchstgeschwindigkeit auf die Normhubhöhe angehoben, die nach der einschlägigen europäischen Norm der Reihe "Sicherheit von Flurförderzeugen" für den betreffenden Flurförderzeug-Typ gilt. Falls die tatsächliche maximale Hubhöhe geringer ist, darf bei Einzelmessungen diese Hubhöhe verwendet werden. Die Hubhöhe ist im Prüfbericht anzugeben.
+Bei stehendem Stapler wird die Last (aus nichtschallabsorbierendem Werkstoff, zB Stahl oder Beton; mindestens 70% der in der Betriebsanleitung angegebenen effektiven Tragfähigkeit) aus der abgesenkten Stellung mit Höchstgeschwindigkeit auf die Normhubhöhe angehoben, die nach der einschlägigen europäischen Norm der Reihe „Sicherheit von Flurförderzeugen“ für den betreffenden Flurförderzeug-Typ gilt. Falls die tatsächliche maximale Hubhöhe geringer ist, darf bei Einzelmessungen diese Hubhöhe verwendet werden. Die Hubhöhe ist im Prüfbericht anzugeben.
 
-Betriebsart "Fahren"
+Betriebsart „Fahren“
 
-Der Stapler ist ohne Last aus dem Stillstand mit voller Beschleunigung über eine Entfernung seiner dreifachen Länge bis zur Linie A-A (Verbindungslinie zwischen den Mikrophonpositionen 1 und 2) und weiterhin mit maximaler Beschleunigung weiter bis zur Linie B-B (Verbindungslinie zwischen den Mikrophonpositionen 3 und 4) zu fahren. Wenn die Rückseite des Fahrzeugs die Linie B-B überschritten hat, darf die Beschleunigungsfahrt abgebrochen werden.
+Der Stapler ist ohne Last aus dem Stillstand mit voller Beschleunigung über eine Entfernung seiner dreifachen Länge bis zur Linie A-A (Verbindungslinie zwischen den Mikrophonpositionen 4 und 6) und weiterhin mit maximaler Beschleunigung weiter bis zur Linie B-B (Verbindungslinie zwischen den Mikrophonpositionen 2 und 8) zu fahren. Wenn die Rückseite des Fahrzeugs die Linie B-B überschritten hat, darf die Beschleunigungsfahrt abgebrochen werden.
 
 Besitzt der Stapler mehrere Getriebegänge, so müssen diese so gewählt werden, dass über die Messstrecke die höchstmögliche Geschwindigkeit erreicht wird.
 
@@ -1280,21 +1170,19 @@ Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betri
 
 Beobachtungszeitraum:
 
-Betriebsart "Heben": Der gesamte Hubzyklus.
+| Betriebsart „Heben“: | Der gesamte Hubzyklus. |
 
-Betriebsart "Fahren": Die Messung beginnt, wenn das Fahrzeug mit
-
-seiner Mitte die Linie A-A überfährt, und endet, wenn es mit seiner Mitte die Linie B-B erreicht.
+| Betriebsart „Fahren“: | Die Messung beginnt, wenn das Fahrzeug mit seiner Mitte die Linie A-A überfährt, und endet, wenn es mit seiner Mitte die Linie B-B erreicht. |
 
 Der resultierende Schallleistungspegel wird für alle Staplerarten wie folgt berechnet:
 
-L tief WA = 10 log (0.7 × 10 hoch 0,1 L tief WAc + 0.3 × 10 hoch 0,1 L tief WAa)
+LWA = 10 log (0.7 × 100,1 LWAc + 0.3 × 100,1 LWAa)
 
 Dabei bezeichnet der Index a den Hubbetrieb und der Index c den Fahrbetrieb.
 
-- 37. LADER
+### 37. LADER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1306,7 +1194,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 6395:1988
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1320,13 +1208,13 @@ Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betri
 
 ISO 6395:1988 Anhang C
 
-- 38. MOBILKRÄNE
+### 38. MOBILKRÄNE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1342,31 +1230,29 @@ Wenn der Mobilkran über mehrere Motoren verfügt, ist der Motor für den Kranbe
 
 Wenn der Motor des Mobilkrans mit einem Gebläse ausgerüstet ist, wird das Gebläse während der Prüfung betrieben. Falls mehrere Einstellungen möglich sind, ist das Gebläse während der Prüfung mit Höchstdrehzahl zu betreiben.
 
-Die Messungen erfolgen für die folgenden 3 (a-c) bzw. 4 (a-d)
-
-Betriebsarten:
+Die Messungen erfolgen für die folgenden 3 (a-c) bzw. 4 (a-d) Betriebsarten:
 
 Für alle Betriebsarten gelten folgende Bedingungen:
 
-- - Motordrehzahl bei 3/4 der für Kranbetrieb angegebenen Höchstdrehzahl mit einer zulässigen Abweichung von +- 2%.
+- - Motordrehzahl bei 3/4 der für Kranbetrieb angegebenen Höchstdrehzahl mit einer zulässigen Abweichung von ± 2%.
 
 - - Beschleunigung und Verzögerung mit Höchstwert ohne gefährliche Bewegungen der Last oder der Unterflasche.
 
 - - Bewegungen mit größtmöglicher Geschwindigkeit unter den gegebenen Bedingungen entsprechend den Angaben in der Betriebsanleitung.
 
-  - a) Heben und Senken einer Last
+a) Heben und Senken einer Last
 
 Der Mobilkran hebt eine Last, die 50% der Höchstbelastung des Seils ausmacht. Die Prüfung umfasst das Anheben der Last und das unmittelbar anschließende Herabsenken auf die Ausgangsposition. Die Auslegerlänge ist so zu wählen, dass die gesamte Prüfung 15 bis 20 s dauert.
 
-  - b) Schwenken
+b) Schwenken
 
 Der Oberwagen wird um 90° nach links geschwenkt und unmittelbar anschließend wieder in die Ausgangsposition gebracht, wobei sich der Ausleger in einem Winkel von 40° bis 50° zur Waagrechten befindet und keine Last trägt. Der Teleskopausleger ist so weit wie möglich eingezogen. Der Beobachtungszeitraum erstreckt sich über die erforderliche Dauer zur Ausführung des Betriebszyklus.
 
-  - c) Heben und Senken des Auslegers
+c) Heben und Senken des Auslegers
 
 Zu Beginn der Prüfung wird der Ausleger aus der niedrigsten Betriebsstellung angehoben und unmittelbar anschließend wieder in die Ausgangsposition gebracht. Die Bewegung erfolgt ohne Last. Die Dauer der Prüfung beträgt 20 s.
 
-  - d) Teleskopieren (falls anwendbar)
+d) Teleskopieren (falls anwendbar)
 
 Der vollständig eingezogene Ausleger steht in einem Winkel von 40° bis 50° zur Waagrechten und trägt keine Last; der Teleskopzylinder des ersten Teleskopteils wird zusammen mit dem ersten Teleskopteil auf volle Länge ausgefahren und unmittelbar anschließend zusammen mit dem ersten Teleskopteil wieder eingezogen.
 
@@ -1376,49 +1262,49 @@ Der Schallleistungspegel wird wie folgt berechnet:
 
 iii) mit Teleskopieren (falls anwendbar)
 
-L tief WA = 10 log (0,4 × 10 hoch 0,1L tief WAa + 0,25 × 10 hoch 0,1L tief WAb + 0,25 × 10 hoch 0,1L tief WAc + 0,1 × 10 hoch 0,1L tief WAd)
+LWA = 10 log (0,4 × 100,1LWAa + 0,25 × 100,1LWAb + 0,25 × 100,1LWAc + 0,1 × 100,1LWAd)
 
-- iv) ohne Teleskopieren
+iv) ohne Teleskopieren
 
-L tief WA = 10 log (0,4 × 10 hoch 0,1L tief WAa + 0,3 × 10 hoch 0,1L tief WAb + 0,3 × 10 hoch 0,1L tief WAc)
+LWA = 10 log (0,4 × 100,1LWAa + 0,3 × 100,1LWAb + 0,3 × 100,1LWAc)
 
 Dabei ist
 
-L tief WAa der Schallleistungspegel für den Betriebszyklus "Heben und Senken einer Last"
+- LWAa der Schallleistungspegel für den Betriebszyklus „Heben und Senken einer Last“
 
-L tief WAb der Schallleistungspegel für den Betriebszyklus "Schwenken"
+- LWAb der Schallleistungspegel für den Betriebszyklus „Schwenken“
 
-L tief WAc der Schallleistungspegel für den Betriebszyklus "Heben und Senken des Auslegers"
+- LWAc der Schallleistungspegel für den Betriebszyklus „Heben und Senken des Auslegers“
 
-L tief WAd der Schallleistungspegel für den Betriebszyklus "Teleskopieren" (falls anwendbar)
+- LWAd der Schallleistungspegel für den Betriebszyklus „Teleskopieren“ (falls anwendbar)
 
-- 39. ROLLBARE MÜLLBEHÄLTER
+### 39. ROLLBARE MÜLLBEHÄLTER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
 Messumgebung
 
-- - Schallreflektierende Fläche aus Beton oder nichtporösem Asphalt
+- Schallreflektierende Fläche aus Beton oder nichtporösem Asphalt
 
-- - Laborraum mit einem Freifeld über einer schallreflektierenden Fläche
+- Laborraum mit einem Freifeld über einer schallreflektierenden Fläche
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messung im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messung in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 Halbkugel/6 Mikrophonpositionen gemäß Teil A Nummer 5/r = 3 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Alle Messungen sind an einem leeren Behälter durchzuführen.
 
@@ -1430,13 +1316,11 @@ Die Messung erfolgt während des folgenden Zyklus, der 20-mal durchgeführt wird
 
 - - Zunächst wird der Deckel senkrecht angehoben.
 
-- - Der Deckel wird - ohne Stoß - nach vorn freigegeben, wobei die Bedienungsperson an ihrer Position hinter dem Behälter verbleibt, bis der Deckel geschlossen ist.
+- - Der Deckel wird ohne Stoß nach vorn freigegeben, wobei die Bedienungsperson an ihrer Position hinter dem Behälter verbleibt, bis der Deckel geschlossen ist.
 
 - - Wenn der Deckel vollständig geschlossen ist, wird er in seine Ausgangslage angehoben.
 
-Anmerkung: Die Bedienungsperson kann ihre Position
-
-erforderlichenfalls vorübergehend verlassen, um den Deckel anzuheben.
+| Anmerkung: | Die Bedienungsperson kann ihre Position erforderlichenfalls vorübergehend verlassen, um den Deckel anzuheben. |
 
 Prüfung 2: Vollständiges Öffnen des Deckels nach hinten
 
@@ -1456,15 +1340,13 @@ Prüfung 3: Rollen des Behälters über eine unregelmäßige Prüfstrecke
 
 Es wird eine Prüfstrecke verwendet, die eine unregelmäßige Oberfläche nachbildet. Die Prüfstrecke umfasst zwei parallele Streifen, die mit Maschendraht belegt sind (Länge 6 m, Breite 400 mm), die im Abstand von jeweils 20 cm auf der schallreflektierenden Fläche befestigt sind. Der Abstand zwischen den beiden Streifen wird entsprechend dem Behältertyp eingestellt, damit die Räder über die gesamte Länge der Prüfstrecke auf den Streifen laufen. Die Anordnung ist so zu wählen, dass eine ebene Strecke entsteht. Bei Bedarf wird die Prüfbahn mit elastischem Material am Boden befestigt, um die Entstehung von Störgeräuschen zu verhindern.
 
-Anmerkung: Es ist zulässig, die Laufstreifen aus verschiedenen,
-
-400 mm breiten Elementen zusammenzusetzen.
+| Anmerkung: | Es ist zulässig, die Laufstreifen aus verschiedenen, 400 mm breiten Elementen zusammenzusetzen. |
 
 Abbildungen 39.1 und 39.2 zeigen ein Beispiel einer geeigneten Prüfstrecke.
 
 Die Bedienungsperson befindet sich auf der Scharnierseite.
 
-Die Messung erfolgt, während die Bedienungsperson den Behälter mit einer konstanten Geschwindigkeit von zirka 1 m/s zwischen den Punkten A und B (Abstand 4,24 m - siehe Abbildung 39.3) über die Prüfstrecke zieht, und zwar ab dem Zeitpunkt, zu dem bei Behältern mit zwei Rädern die Radachse - bei Behältern mit vier Rädern die erste Radachse - den Punkt A erreicht, bis zum Erreichen des Punkts B mit derselben Achse. Diese Prüfung wird in jede Richtung drei Mal durchgeführt.
+Die Messung erfolgt, während die Bedienungsperson den Behälter mit einer konstanten Geschwindigkeit von zirka 1 m/s zwischen den Punkten A und B (Abstand 4,24 m siehe Abbildung 39.3) über die Prüfstrecke zieht, und zwar ab dem Zeitpunkt, zu dem bei Behältern mit zwei Rädern die Radachse bei Behältern mit vier Rädern die erste Radachse den Punkt A erreicht, bis zum Erreichen des Punkts B mit derselben Achse. Diese Prüfung wird in jede Richtung drei Mal durchgeführt.
 
 Bei Behältern mit zwei Rädern beträgt der Winkel zwischen dem Behälter und der Laufbahn während der Prüfung 45°. Bei Behältern mit vier Rädern muss die Bedienungsperson dafür sorgen, dass alle Räder angemessenen Kontakt mit der Laufbahn haben.
 
@@ -1474,79 +1356,71 @@ Prüfung 1 und 2: Zufallen des Deckels und vollständiges Öffnen des Deckels na
 
 Die Messungen werden nach Möglichkeit gleichzeitig an den sechs Mikrophonpositionen vorgenommen. Ansonsten werden die an jeder Mikrophonposition gemessenen Schallleistungspegel in aufsteigender Reihenfolge klassifiziert und die Schallleistungspegel durch Zuordnung der Werte jeder Mikrophonposition der einzelnen Reihen ermittelt.
 
-Der A-bewertete Einzelereignis-Schalldruckpegel wird für jeden der 20 Schließvorgänge und der 20 Öffnungsvorgänge an jedem einzelnen Messpunkt gemessen. Die Schallleistungspegel L tief WAschließen und L tief WAöffnen werden aus dem quadratischen Mittelwert der fünf höchsten erzielten Werte berechnet.
+Der A-bewertete Einzelereignis-Schalldruckpegel wird für jeden der 20 Schließvorgänge und der 20 Öffnungsvorgänge an jedem einzelnen Messpunkt gemessen. Die Schallleistungspegel LWAschließen und LWAöffnen werden aus dem quadratischen Mittelwert der fünf höchsten erzielten Werte berechnet.
 
 Prüfung 3: Rollen des Behälters über eine unregelmäßige Prüfstrecke
 
 Der Beobachtungszeitraum T entspricht der Zeit, die für das Zurücklegen des Abstands zwischen den Punkten A und B auf der Prüfstrecke erforderlich ist.
 
-Der Schallleistungspegel L tief WArollen entspricht dem Mittelwert von sechs Werten, die um weniger als 2 dB voneinander abweichen. Kann dieses Kriterium mit sechs Messungen nicht erfüllt werden, wird der Prüfzyklus soweit erforderlich wiederholt.
+Der Schallleistungspegel LWArollen entspricht dem Mittelwert von sechs Werten, die um weniger als 2 dB voneinander abweichen. Kann dieses Kriterium mit sechs Messungen nicht erfüllt werden, wird der Prüfzyklus soweit erforderlich wiederholt.
 
 Der Schallleistungspegel wird wie folgt berechnet:
 
-1
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img8is.png
 
-L tief WA = 10 lg - (10 hoch 0,1 L tief WAschließen + 3
+## Abbildung 39.1
 
-10 hoch 0,1 L tief WAöffnen +
+## Schema der Prüfstrecke
 
-10 hoch 0,1 L tief WArollen)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img9is.png
 
-Abbildung 39.1
+## Abbildung 39.2
 
-Schema der Prüfstrecke
+## Ausführungsdetail und Montage der Laufbahn
 
-(Anm.: Abbildung nicht darstellbar!)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img10is.png
 
-Abbildung 39.2
+## Abbildung 39.3
 
-Ausführungsdetail und Montage der Laufbahn
+## Messabstand
 
-(Anm.: Abbildung nicht darstellbar!)
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img11is.png
 
-Abbildung 39.3
-
-Messabstand
-
-(Anm.: Abbildung nicht darstellbar!)
-
-- 40. MOTORHACKEN
+### 40. MOTORHACKEN
 
 siehe Abschnitt 32
 
 Das Aggregat ist während der Messung abzukoppeln.
 
-- 41. STRASSENFERTIGER
+### 41. STRASSENFERTIGER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
 Der Motor der Maschine ist mit der vom Hersteller angegebenen Nenndrehzahl zu betreiben. Sämtliche Geräteteile sind in Betrieb zu nehmen und wie folgt zu betreiben:
 
-Fördersystem mindestens 10% des Höchstwerts
+| Fördersystem | mindestens 10% des Höchstwerts |
 
-Verteilungssystem mindestens 40% des Höchstwerts
+| Verteilungssystem | mindestens 40% des Höchstwerts |
 
-Stampfer (Drehzahl, Schläge) mindestens 50% des Höchstwerts
+| Stampfer (Drehzahl, Schläge) | mindestens 50% des Höchstwerts |
 
-Vibrationseinrichtung (Drehzahl,
+| Vibrationseinrichtung (Drehzahl, Rüttlerunwucht) | mindestens 50% des Höchstwerts |
 
-Rüttlerunwucht) mindestens 50% des Höchstwerts
-
-Druckbalken (Frequenz, Druck) mindestens 50% des Höchstwerts
+| Druckbalken (Frequenz, Druck) | mindestens 50% des Höchstwerts |
 
 Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 42. RAMMAUSRÜSTUNGEN
+### 42. RAMMAUSRÜSTUNGEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1554,7 +1428,7 @@ Messumgebung
 
 ISO 6395:1988
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1568,29 +1442,29 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 43. ROHRLEGER
+### 43. ROHRLEGER
 
 siehe Abschnitt 0
 
-- 44. PISTENRAUPEN
+### 44. PISTENRAUPEN
 
 siehe Abschnitt 0
 
-- 45. KRAFTSTROMERZEUGER
+### 45. KRAFTSTROMERZEUGER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messung im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messung in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
@@ -1598,7 +1472,7 @@ Halbkugel/6 Mikrophonpositionen gemäß Teil A Nummer 5/gemäß Teil A Nummer 5
 
 Wenn l 2 m, kann ein Quader gemäß EN ISO 3744:1995 mit einem Messabstand von d = 1 m verwendet werden.
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1612,13 +1486,13 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 46. KEHRMASCHINEN
+### 46. KEHRMASCHINEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1628,13 +1502,13 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 47. MÜLLSAMMELFAHRZEUGE
+### 47. MÜLLSAMMELFAHRZEUGE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1644,7 +1518,7 @@ Das Müllfahrzeug wird im Stand in den folgenden Betriebsarten geprüft:
 
 - 2. Das Verdichtungssystem ist in Betrieb.
 
-Das Müllsammelfahrzeug und der Müllaufnahmebehälter sind leer. Wird die Motordrehzahl bei Betrieb des Verdichtungssystems automatisch angehoben, so ist diese Drehzahl zu messen. Liegt der gemessene Wert um mehr als 5% unter der vom Hersteller angegebenen Drehzahl, wird während der Prüfung die Motordrehzahl über das Gaspedal im Führerhaus angehoben, damit die vom Hersteller angegebene Motordrehzahl eingehalten wird. Wenn der Hersteller keine Motordrehzahl für den Betrieb des Verdichtungssystems angegeben hat oder wenn das Fahrzeug über keine automatische Drehzahlanhebung verfügt, wird die Motordrehzahl mit Hilfe des Gaspedals im Führerhaus auf 1 200 min hoch -1 eingestellt.
+Das Müllsammelfahrzeug und der Müllaufnahmebehälter sind leer. Wird die Motordrehzahl bei Betrieb des Verdichtungssystems automatisch angehoben, so ist diese Drehzahl zu messen. Liegt der gemessene Wert um mehr als 5% unter der vom Hersteller angegebenen Drehzahl, wird während der Prüfung die Motordrehzahl über das Gaspedal im Führerhaus angehoben, damit die vom Hersteller angegebene Motordrehzahl eingehalten wird. Wenn der Hersteller keine Motordrehzahl für den Betrieb des Verdichtungssystems angegeben hat oder wenn das Fahrzeug über keine automatische Drehzahlanhebung verfügt, wird die Motordrehzahl mit Hilfe des Gaspedals im Führerhaus auf 1 200 min-1 eingestellt.
 
 - 3. Die Behälter-Schütteinrichtung wird ohne Last und ohne Behälter angehoben und abgesenkt. Die Motordrehzahl wird gemessen und wie bei Betrieb des Verdichtungssystems eingestellt (siehe Nummer 2).
 
@@ -1652,41 +1526,37 @@ Das Müllsammelfahrzeug und der Müllaufnahmebehälter sind leer. Wird die Motor
 
 Abmessungen:
 
-Länge: 150 mm +- 0,5 mm
+| Länge: | 150 mm ± 0,5 mm |
 
-Nenn-Außendurchmesser: 90 mm + 0,3/- 0 mm
+| Nenn-Außendurchmesser: | 90 mm + 0,3/- 0 mm |
 
-Nenndicke: 6,7 mm + 0,9/- 0 mm
+| Nenndicke: | 6,7 mm + 0,9/- 0 mm |
 
 Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betriebsbedingungen
 
 Beobachtungszeitraum:
 
-- 5. Mindestens 15 s. Der hierbei ermittelte Schallleistungspegel ist
+- 5. Mindestens 15 s. Der hierbei ermittelte Schallleistungspegel ist LWA1.
 
-L tief WA1.
+- 6. Mindestens drei vollständige Zyklen, wenn das Verdichtungssystem automatisch arbeitet. Wenn das Verdichtungssystem nicht automatisch, sondern zyklusabhängig arbeitet, werden die Messungen während mindestens drei Zyklen durchgeführt. Der hierbei ermittelte Schallleistungspegel (LWA2) ist der quadratische Mittelwert der drei (oder mehr) Messungen.
 
-- 6. Mindestens drei vollständige Zyklen, wenn das Verdichtungssystem automatisch arbeitet. Wenn das Verdichtungssystem nicht automatisch, sondern zyklusabhängig arbeitet, werden die Messungen während mindestens drei Zyklen durchgeführt. Der hierbei ermittelte Schallleistungspegel (L tief WA2) ist der quadratische Mittelwert der drei (oder mehr) Messungen.
+- 7. Mindestens drei kontinuierliche vollständige Betriebszyklen einschließlich des vollständigen Anhebens und Absenkens der Schüttvorrichtung. Der hierbei ermittelte Schallleistungspegel (LWA3) ist der quadratische Mittelwert der drei (oder mehr) Messungen.
 
-- 7. Mindestens drei kontinuierliche vollständige Betriebszyklen einschließlich des vollständigen Anhebens und Absenkens der Schüttvorrichtung. Der hierbei ermittelte Schallleistungspegel (L tief WA3) ist der quadratische Mittelwert der drei (oder mehr) Messungen.
-
-- 8. Mindestens drei vollständige Betriebszyklen, wobei jeweils 30 Rohre in den Aufnahmebehälter entleert werden. Jeder Zyklus darf höchstens 5 s betragen. Bei diesen Messungen wird
-
-L tief pAeq,T durch L tief pA,1s ersetzt. Der hierbei ermittelte Schallleistungspegel (L tief WA4) ist der quadratische Mittelwert der drei (oder mehr) Messungen.
+- 8. Mindestens drei vollständige Betriebszyklen, wobei jeweils 30 Rohre in den Aufnahmebehälter entleert werden. Jeder Zyklus darf höchstens 5 s betragen. Bei diesen Messungen wird LpAeq,T durch LpA,1s ersetzt. Der hierbei ermittelte Schallleistungspegel (LWA4) ist der quadratische Mittelwert der drei (oder mehr) Messungen.
 
 Der resultierende Schallleistungspegel wird nach folgender Formel berechnet:
 
-L tief WA = 10 log (0,06 × 10 hoch 0,1 L tief WA1 + 0,53 × 10 hoch 0,1 L tief WA2 + 0,4 × 10 hoch 0,1 L tief WA3 + 0,01 × 10 hoch 0,1 L tief WA4)
+LWA = 10 log (0,06 × 100,1LWA1 + 0,53 × 100,1LWA2 + 0,4 × 100,1LWA3 + 0,01 × 100,1LWA4)
 
-Hinweis: Bei Müllsammelfahrzeugen mit ausschließlich elektrischem Antrieb wird der L tief WA1 zugeordnete Koeffizient mit 0 angenommen.
+Hinweis: Bei Müllsammelfahrzeugen mit ausschließlich elektrischem Antrieb wird der LWA1 zugeordnete Koeffizient mit 0 angenommen.
 
-- 48. STRASSENFRÄSEN
+### 48. STRASSENFRÄSEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Maschinen
 
@@ -1700,9 +1570,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 49. VERTIKUTIERER
+### 49. VERTIKUTIERER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1712,21 +1582,21 @@ ISO 11094:1991
 
 Im Streitfall sind die Messungen im Freien auf einem künstlichen Bodenbelag durchzuführen (ISO 11094:1991 Abschnitt 4.1.2).
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K 2A
 
 Messung im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messungen in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 11094:1991
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1736,9 +1606,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 50. SCHREDDER/ZERKLEINERER
+### 50. SCHREDDER/ZERKLEINERER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1746,21 +1616,21 @@ Messumgebung
 
 ISO 11094:1991
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K 2A
 
 Messung im Freien
 
-K tief 2A = 0
+K2A = 0
 
 Messungen in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss = 2,0 dB sein. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der ohne den künstlichen Bodenbelag gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss ≤ 2,0 dB sein. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 ISO 11094:1991
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1772,13 +1642,13 @@ Beobachtungszeitraum/Ermittlung des Schallleistungspegels
 
 Der Beobachtungszeitraum endet, wenn sich kein Material mehr in den Zerkleinerungsvorrichtungen befindet, spätestens aber nach 20 s. Sind beide Betriebsbedingungen möglich, ist der höhere Schallleistungspegel zu berücksichtigen.
 
-- 51. SCHNEEFRÄSEN
+### 51. SCHNEEFRÄSEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1788,25 +1658,25 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 52. SAUGFAHRZEUGE
+### 52. SAUGFAHRZEUGE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
-Das Saugfahrzeug ist im Stillstand zu prüfen. Der Hauptantrieb und die Zusatzaggregate sind mit der Drehzahl zu betreiben, die der Hersteller für den Betrieb der Arbeitsaggregate angegeben hat. Die Vakuumpumpe(n) ist (sind) mit Höchstleistung zu betreiben. Das Saugaggregat ist so zu betreiben, dass der Innendruck gleich dem atmosphärischen Druck ist ("0% Vakuum"). Die Strömungsgeräusche der Saugdüse dürfen die Ergebnisse der Messungen nicht beeinflussen.
+Das Saugfahrzeug ist im Stillstand zu prüfen. Der Hauptantrieb und die Zusatzaggregate sind mit der Drehzahl zu betreiben, die der Hersteller für den Betrieb der Arbeitsaggregate angegeben hat. Die Vakuumpumpe(n) ist (sind) mit Höchstleistung zu betreiben. Das Saugaggregat ist so zu betreiben, dass der Innendruck gleich dem atmosphärischen Druck ist („0% Vakuum“). Die Strömungsgeräusche der Saugdüse dürfen die Ergebnisse der Messungen nicht beeinflussen.
 
 Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 53. TURMDREHKRÄNE
+### 53. TURMDREHKRÄNE
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1830,17 +1700,13 @@ Hierbei gilt:
 
 L = 2.80 m
 
-d = 2.80 m - l/2
+d = 2.80 m l/2
 
-L = halber Abstand zwischen zwei aufeinander folgenden
-
-Mikrophonpositionen; l = Länge des Hubwerks (entlang der Achse des
-
-Auslegers); b = Breite des Hubwerks; h = Höhe des Hubwerks; d = Abstand zwischen Mikrophonträger und dem Hubwerk in Richtung Ausleger.
+L = halber Abstand zwischen zwei aufeinander folgenden Mikrophonpositionen; l = Länge des Hubwerks (entlang der Achse des Auslegers); b = Breite des Hubwerks; h = Höhe des Hubwerks; d = Abstand zwischen Mikrophonträger und dem Hubwerk in Richtung Ausleger.
 
 Die beiden anderen Mikrophonpositionen befinden sich an den Schnittpunkten der Kugel mit der Vertikalen durch den geometrischen Mittelpunkt des Hubwerks.
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1862,7 +1728,7 @@ Das Hubwerk ist auf einer ebene schallreflektierenden Fläche aus Beton oder nic
 
 Messung der Geräuschemission des Kraftstromerzeugers
 
-Ist der Kraftstromerzeuger - gleichgültig, ob mit dem Hubwerk verbunden oder nicht - am Kran befestigt, so ist der Kran auf einer schallreflektierenden, ebenen Fläche aus Beton oder nichtporösem Asphalt aufzustellen.
+Ist der Kraftstromerzeuger gleichgültig, ob mit dem Hubwerk verbunden oder nicht am Kran befestigt, so ist der Kran auf einer schallreflektierenden, ebenen Fläche aus Beton oder nichtporösem Asphalt aufzustellen.
 
 Befindet sich das Hubwerk auf dem Gegenausleger, so kann die Geräuschmessung vorgenommen werden, wenn das Hubwerk auf dem Gegenausleger montiert oder am Boden befestigt ist.
 
@@ -1884,47 +1750,43 @@ Der eingebaute Kraftstromerzeuger des Krans wird mit der vom Hersteller angegebe
 
 Beobachtungszeitraum/Ermittlung der Schallleistungspegel bei verschiedenen Betriebsbedingungen
 
-Für die Messung der Schalldruckpegel des Hubwerks beträgt die Messdauer (t tief r + t tief f) Sekunden.
+Für die Messung der Schalldruckpegel des Hubwerks beträgt die Messdauer (tr + tf) Sekunden.
 
 Dabei ist
 
-- - t tief r die Zeit in Sekunden vor dem Bremsimpuls, wobei das Hubwerk wie vorstehend beschrieben betrieben wird; für die Messungen beträgt tr = 3 Sekunden.
+- - tr die Zeit in Sekunden vor dem Bremsimpuls, wobei das Hubwerk wie vorstehend beschrieben betrieben wird; für die Messungen beträgt tr = 3 Sekunden.
 
-- - t tief f die Zeit in Sekunden zwischen dem Bremsimpuls und dem Stillstand des Hakens.
+- - tf die Zeit in Sekunden zwischen dem Bremsimpuls und dem Stillstand des Hakens.
 
-Bei Verwendung eines Integrators muss die Integrationszeit gleich (t tief r + t tief f) Sekunden sein.
+Bei Verwendung eines Integrators muss die Integrationszeit gleich (tr + tf) Sekunden sein.
 
 Der quadratische Mittelwert an der Mikrophonposition i errechnet sich wie folgt:
 
-Lpi = 10 lg [(t tief r 10 hoch 0,1L tief ri + t tief f °
-
-10 hoch 0,1Lfi)/(t tief r + t tief f)]
+Lpi = 10 lg [(tr 100,1Lri + tf °100,1Lfi)/(tr + tf)]
 
 Dabei ist
 
-- - L tief ri der Schalldruckpegel an der Mikrophonposition i während der Zeit t tief r.
+- - Lri der Schalldruckpegel an der Mikrophonposition i während der Zeit tr.
 
-- - L tief fi der Schalldruckpegel an der Mikrophonposition während der Bremszeit t tief f.
+- - Lfi der Schalldruckpegel an der Mikrophonposition während der Bremszeit tf.
 
-Abbildung 53.1
+## Abbildung 53.1
 
-Anordnung der Mikrophone, wenn sich das Hubwerk auf dem Träger des
+## Anordnung der Mikrophone, wenn sich das Hubwerk auf dem Träger des Kranauslegers befindet
 
-Kranauslegers befindet
+/Dokumente/Bundesnormen/NOR40076579/hauptdokument.img12is.png
 
-(Anm.: Abbildungen nicht darstellbar!)
-
-  - 54. GRABENFRÄSEN
+### 54. GRABENFRÄSEN
 
 Siehe Abschnitt 0
 
-- 55. TRANSPORTBETONMISCHER
+### 55. TRANSPORTBETONMISCHER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Prüfung unter Last
 
@@ -1934,9 +1796,9 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 56. WASSERPUMPEN
+### 56. WASSERPUMPEN
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
@@ -1944,7 +1806,7 @@ Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
 Quader/gemäß EN ISO 3744:1995 bei einem Messabstand d = 1 m
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1958,21 +1820,21 @@ Beobachtungszeitraum
 
 Der Beobachtungszeitraum muss mindestens 15 s betragen.
 
-- 57. SCHWEISSSTROMERZEUGER
+### 57. SCHWEISSSTROMERZEUGER
 
-Geräuschemissionsgrundnorm
+### Geräuschemissionsgrundnorm
 
 EN ISO 3744:1995
 
-Umgebungskorrektur K tief 2A
+Umgebungskorrektur K2A
 
 Messung im Freien
 
-K tief 2A = 0
+K 2A = 0
 
 Messung in geschlossenen Räumen
 
-Der Wert der Konstanten K tief 2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss zwischen 0,5 und 2,0 dB liegen. In diesem Fall wird K tief 2A vernachlässigt.
+Der Wert der Konstanten K2A, der gemäß Norm EN ISO 3744:1995 Anhang A ermittelt wird, muss zwischen 0,5 und 2,0 dB liegen. In diesem Fall wird K2A vernachlässigt.
 
 Messfläche/Anzahl der Mikrophonpositionen/Messabstand
 
@@ -1980,7 +1842,7 @@ Halbkugel/6 Mikrophonpositionen gemäß Teil A Nummer 5/gemäß Teil A Nummer 5
 
 Wenn l 2 m, kann ein Quader gemäß EN ISO 3744:1995 bei einem Messabstand von d = 1 m verwendet werden.
 
-Betriebsbedingungen während der Prüfung
+### Betriebsbedingungen während der Prüfung
 
 Aufstellen der Geräte und Maschinen
 
@@ -1992,4 +1854,8 @@ ISO 8528-10:1998 Abschnitt 9
 
 Beobachtungszeitraum
 
-Der Beobachtungszeitraum muss mindestens 15 s betragen. _____________________________________________________________________ *1) "Nutzleistung": die Leistung in "EWG-Kilowatt (kW)", abgenommen auf dem Prüfstand am Ende der Kurbelwelle oder einem entsprechenden Bauteil und ermittelt nach dem EWG-Verfahren zur Messung der Leistung von Verbrennungsmotoren für Kraftfahrzeuge, wobei jedoch die Leistung des Motorkühlgebläses ausgeschlossen wird.
+Der Beobachtungszeitraum muss mindestens 15 s betragen.
+
+________________________________
+
+*) „Nutzleistung“: die Leistung in „EWG-Kilowatt (kW)“, abgenommen auf dem Prüfstand am Ende der Kurbelwelle oder einem entsprechenden Bauteil und ermittelt nach dem EWG-Verfahren zur Messung der Leistung von Verbrennungsmotoren für Kraftfahrzeuge, wobei jedoch die Leistung des Motorkühlgebläses ausgeschlossen wird.
