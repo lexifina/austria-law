@@ -1242,7 +1242,7 @@ Schweißrauch oder Aluminiumstaub ausgesetzt sind
 
 - 1. Hinsichtlich der Untersuchung von Arbeitnehmer/innen, die einer Einwirkung von Schweißrauch oder Aluminiumstaub ausgesetzt sind, gelten die bei Einwirkung von quarz- oder asbesthaltigen Staub anzuwendenden Grundsätze (siehe dort).
 
-- 2. Bei Eignung mit vorzeitiger Folgeuntersuchung verkürzt sich der Zeitabstand zur Folgeuntersuchung auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist.
+- 2. Bei Eignung mit vorzeitiger Folgeuntersuchung verkürzt sich der Zeitabstand zur Folgeuntersuchung auf ein Jahr, sofern nicht aus ärztlichen Gründen ein noch kürzerer Zeitabstand notwendig ist. Sofern eine vorzeitige Folgeuntersuchung lediglich auf Grund veränderter Lungenfunktionswerte erfolgt, ist die Lungenfunktionsprüfung durchzuführen, jedoch keine Röntgen-Aufnahme erforderlich.
 
 ## Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch
 
@@ -1626,11 +1626,11 @@ insulinpflichtiger Diabetes.
 
 ## Teil II
 
-Untersuchungen bei Lärmeinwirkung
+## Untersuchungen bei Lärmeinwirkung
 
-Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch andauerndem starken Lärm ausgesetzt sind, bei dem ein Schallpegelwert von 85 dB(A) oder bei nicht andauerndem Lärm ein wirkungsäquivalenter
+## Untersuchung von Arbeitnehmer/innen, die einer Einwirkung durch
 
-## Pegelwert überschritten wird
+## andauerndem starken Lärm ausgesetzt sind, bei dem der Expositionsgrenzwert oder der Auslösewert überschritten wird
 
 A. Eignungsuntersuchung:
 
@@ -1840,7 +1840,91 @@ Es ist besonders zu achten auf Hautekzeme.
 
 2.5. Bei unklaren Fällen wird eventuell zusätzlich eine Röntgenaufnahme des Thorax im Großformat (bzw. Berücksichtigung eines Röntgenbefundes nicht älter als ein Jahr) und eine Elektrophorese empfohlen.
 
-Teil IV
+UNTERSUCHUNG VON ARBEITNEHMER/INNEN, DIE VIBRATIONEN AUSGESETZT SIND
+
+Ganzkörper-Vibrationen
+
+Anamnese:
+
+Zu achten ist besonders auf degenerative Veränderungen im Bereich der Lendenwirbelsäule (L4/L5, L5/S1) nach langjähriger sitzender Tätigkeit auf vertikal schwingenden Arbeitsgeräten. Erheben folgender Symptomen: akute (Lumbago) oder chronisch rezidivierende Schmerzen im lumbosakralen Bereich (vor allem in den letzten 12 Monaten), Schmerzcharakter (dumpf, brennend, ziehend, stechend, ausstrahlend, zB ein- oder beidseitiger Schmerzausstrahlung in die Oberschenkelmuskulatur, Häufigkeit), Bewegungseinschränkungen, Kraftverminderung und Sensibilitätsstörungen. Teilweise positives Lasèguezeichen, ischialgiforme Fehlhaltung, segmentale Reflexabschwächungen und motorische Störungen. Weiters ist zu achten auch auf langjährigen Zigarettenkonsum. Auch akute Störungen des allgemeinen Wohlbefindens (Übelkeit und Bewusstseinstörungen) können besonders bei tieffrequenten ( 0,5 Hz) Schwingungen, die auch als sog. Kinetosen bezeichnet werden, auftreten. Zu beachten weiters funktionelle und organische Magenerkrankungen.
+
+Berufsanamnese:
+
+Dauer der aktuellen und vergangenen Einwirkung von Ganzkörper-Vibrationen, Art der Maschinen, tägliche und gesamte Expositionsdauer in Jahren, Arbeitspositionen (wie zB gebückte oder verdrehte Körperhaltung, Knien oder Hocken, dauerndes Stehen, Arbeiten mit Händen über Schulterhöhe, dauernde sitzende Tätigkeit), zusätzliche Aufgaben mit manueller Lastenhandhabung und andere Belastungen der Wirbelsäule. Erheben von Mehrfachbelastungen wie Lärm, Schichtarbeit, sowie starke psychische Belastungen, die das Auftreten von Magen-Darm-Erkrankungen begünstigen, zu erheben. Zu fragen ist auch nach Arbeitsunfällen und Operationen.
+
+Klinische Untersuchung:
+
+- - Blutdruck
+
+- - Inspektion, Palpation, Funktionsprüfungen und orientierender neurologischer Status.
+
+- - Untersuchung der WS-Funktionen und Evaluierung der Beschwerden durch Mobilisationsprüfung:
+
+Rumpfextension, Rumpfflexion, laterale Rumpfflexion, Rotation links/rechts
+
+- - Prüfung der Nervenirritationen
+
+Lasègue Test (bei liegender Person passives Heben des gestreckten Beines im Hüftgelenk; L4 – S1)
+
+- - Prüfung von Hypästhesien im Dermatom L4-S1
+
+- - Prüfung von motorischen Störungen (Tonusabschwächungen oder einseitige Umfangsminderungen im Bereich M.Quadriceps, M. extensor hallucis longus, M. triceps surae)
+
+- - Prüfung von Reflexabschwächungen (Patellarsehnenreflex L3 - L4, Achillessehnenreflex S1
+
+Hand-Arm-Vibrationen
+
+Anamnese:
+
+Hier ist insbesondere zu achten auf das Vorliegen peripherer Durchblutungsstörungen und Nervenfunktionsstörungen im Bereich der Hände, wie eine beginnende Durchblutungsstörung im Sinne eines primären und sekundären Raynaud-Syndroms oder von Sensibilitätsstörungen der Haut. Weiters sind Symptome irreversibler, degenerativer Veränderungen von Knorpel und Knochen an Hand- und Armgelenken zu erfassen und dabei ist die schmerzfreie Funktionsweise der Hand-, Ellbogen- und Schultergelenke einzubeziehen.
+
+Erfassen von vorübergehenden Ermüdungs- und Reizerscheinungen im Hand-Arm Bereich. Zu achten ist auf Gelenkschmerzen zunächst bei Arbeitsbeginn, später auch in Ruhe. Weiters auf kalte, steife und gefühllose Finger, wodurch es zu einer Behinderung der feinmotorischen Tätigkeit kommt. Erhebung von Gefäßspasmen: Minuten bis Stunden anhaltende distal beginnende zyanotische oder typischerweise weiße Verfärbung (Weißfingerkrankheit) bevorzugt des
+
+- 2. bis 5. Fingers, provoziert durch Kälte (zB im Freien, im Schwimmbad) oder Emotionen, anfallsartig auftretend, Schmerzen nach dem Anfall (durch Dilatation der Gefäße). Zu Erheben ist bei Schmerzsymptomatik der Beginn, das Intensitätsmuster und Einflussfaktoren (Kälte, Schlaf, körperliche Anstrengung und Nikotineinfluss).
+
+Berufsanamnese:
+
+Dauer der aktuellen täglichen, wöchentlichen und gesamten jährlichen Expositionsdauer. Art der Tätigkeit, Art der Maschinen (Arbeitsgeräte). Weiters, ob eine starke Ankopplung der Hände an die vibrierenden Handgriffe und ob die Schwingbelastung vorwiegend in Unterarmrichtung besteht. Zusätzliche Einflussfaktoren auf die Durchblutung, wie Kälte oder Hitze. Zu fragen ist auch nach Arbeitsunfällen und Operationen.
+
+Klinische Untersuchungen:
+
+Alle Untersuchungen sind bei Zimmertemperatur durchzuführen.
+
+- - Blutdruckmessung, am rechten und am linken Arm
+
+- - Inspektion, Palpation, Funktionsprüfungen und orientierender neurologischer Status.
+
+- - Hand-Arm Bereich: Druckdolenz, Radialispuls, Hautkolorit, -temperatur, und -trophik, Sensibilität, Schmerz- und Temperaturempfindung, aktive Beweglichkeit: Faustschluss, Strecken der Langfinger. Handgelenk Beweglichkeitsprüfung (funktionelle Einschränkung der Handgelenksfunktion), Schmerzen in Ruhe oder nächtlich, weiters beim Aufstützen, Prüfung der Stabilität im Radioulnargelenk, Prüfung der Sensibilität der betroffenen Finger (2 – 5).
+
+- - Zuerst Abklärung von Dys-, Hyp- und Parästhesien (Finger bamstig, taub, gefühllos) und Schmerzen, Ausschluss einer Makroangiopathie durch Tasten aller arteriellen Armpulse (Allentest), Vergleich der Grobkraft beidseits (ggf. Handdynamometrie zur Verlaufskontrolle), auffällige Muskelatrophien.
+
+Kaltwasser Provokationstest:
+
+- - Einrichtung zur automatischen Aufrechterhaltung der Temperatur über die komplette Messzeit, auch bei mehreren Probanden (Thermostat)
+
+- - Kalibriertes Messgerät (zB Infrarotthermometer)
+
+- - Untersuchungsperson vor der Untersuchung in unbelastetem Zustand (noch keine Vibrationsbelastung am Tag der Untersuchung)
+
+- - Messung an den Fingerkuppen vor Untersuchungsbeginn
+
+- - Wassertemperatur 10,0 – 12,0°C
+
+- - Kaltwasserexposition: 2,0 Minuten
+
+- - Danach vorsichtiges Abtrocknen unter Vermeiden von Reibung
+
+- - Im Abstand von 5 Minuten jeweils Temperaturmessungen an allen Fingerkuppen
+
+- - Dazwischen körperliche Ruhe (Sitzen), die Finger und Hände dürfen nicht gerieben werden
+
+- - Schriftliche Registrierung der Temperaturmessungen an allen Fingern
+
+- - 15,0 Minuten nach dem Ende der Kaltwasserexposition Aufzeichnung der Temperaturen an allen zehn Fingern
+
+Handlungsbedarf besteht, wenn 15,0 Minuten nach dem Ende der Kaltwasserexposition an zumindest einem Finger die Temperatur von 28 °C noch nicht wieder erreicht ist oder wenn er/sie eine mit der Vibrationseinwirkung im Zusammenhang stehende Gesundheitsschädigung oder Anzeichen einer drohenden Gesundheitsschädigung im Rahmen der übrigen klinischen Untersuchungen festgestellt wird.
+
+## Teil IV
 
 ## TABELLE 1
 
