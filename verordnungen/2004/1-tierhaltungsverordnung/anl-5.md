@@ -202,7 +202,7 @@ Der Lärmpegel darf 85 dBA nicht überschreiten. Dauernder oder plötzlicher Lä
 
 2.7. BESCHÄFTIGUNGSMATERIAL
 
-Schweine müssen ständigen Zugang zu ausreichenden Mengen an Materialien haben, die sie untersuchen und bewegen können, wie z.B. Stroh, Heu, Holz, Sägemehl, Pilzkompost, Torf oder eine Mischung dieser Materialien, durch die die Gesundheit der Tiere nicht gefährdet werden kann.
+Schweine müssen ständigen Zugang zu ausreichenden Mengen an Materialien haben, die sie untersuchen und bewegen können, wie z. B. Stroh, Heu, Holz, Sägemehl, Pilzkompost, Torf oder eine Mischung dieser Materialien, durch die die Gesundheit der Tiere nicht gefährdet werden kann.
 
 2.8. ERNÄHRUNG
 
@@ -416,7 +416,7 @@ ___________________________________________________________
 
 Die Böden von Abferkelbuchten müssen mindestens zu einem Drittel geschlossen ausgeführt sein. Drainageelemente im Liegebereich der Sau mit einer Perforation von maximal 5% gelten als geschlossene Bereiche.
 
-Abferkelbuchten, in denen sich Sauen oder Jungsauen frei bewegen können, müssen über eine Möglichkeit zum Schutz der Ferkel wie z.B. Schutzstangen verfügen.
+Abferkelbuchten, in denen sich Sauen oder Jungsauen frei bewegen können, müssen über eine Möglichkeit zum Schutz der Ferkel wie z. B. Schutzstangen verfügen.
 
 Hinter der Sau oder Jungsau muss sich ein freier Bereich befinden, um ein selbständiges oder unterstütztes Abferkeln zu ermöglichen.
 
@@ -432,7 +432,7 @@ Trächtige Sauen und Jungsauen müssen erforderlichenfalls gegen Ekto- und Endop
 
 4.1. LIEGENEST
 
-Ein angemessen großer Teil der Bodenfläche ist als Liegenest vorzusehen, so dass sich alle Tiere auch gleichzeitig hinlegen können. Das Liegenest muss eine geschlossene und trockene Oberfläche aufweisen und einen ausreichenden Schutz vor Unterkühlung, z.B. durch Wärmelampen, Bodenheizung, Einstreu oder Abdeckungen, bieten.
+Ein angemessen großer Teil der Bodenfläche ist als Liegenest vorzusehen, so dass sich alle Tiere auch gleichzeitig hinlegen können. Das Liegenest muss eine geschlossene und trockene Oberfläche aufweisen und einen ausreichenden Schutz vor Unterkühlung, z. B. durch Wärmelampen, Bodenheizung, Einstreu oder Abdeckungen, bieten.
 
 4.2. ABSETZZEITPUNKT
 
@@ -510,9 +510,21 @@ Die Zusammenstellung einander fremder Tiere zu Gruppen
 
 sollte nur im unbedingt notwendigen Ausmaß und so früh wie
 
-möglich erfolgen. Es sind vorbeugende Maßnahmen wie z.B.
+möglich erfolgen. Es sind vorbeugende Maßnahmen wie z. B.
 
-die Versorgung mit Beschäftigungsmaterial oder die Schaffung ausreichender Ausweichmöglichkeiten für die Tiere zu treffen. Bei Anzeichen von schweren Kämpfen nach einer Umgruppierung sind unverzüglich geeignete Maßnahmen zur Beruhigung der Tiere zu treffen (z.B. durch Versorgung mit zusätzlichem Beschäftigungsmaterial, Trennung besonders aggressiver oder gefährdeter Tiere von der Gruppe).
+die Versorgung mit Beschäftigungsmaterial oder die
+
+Schaffung ausreichender Ausweichmöglichkeiten für die Tiere
+
+zu treffen. Bei Anzeichen von schweren Kämpfen nach einer
+
+Umgruppierung sind unverzüglich geeignete Maßnahmen zur
+
+Beruhigung der Tiere zu treffen (z. B. durch Versorgung
+
+mit zusätzlichem Beschäftigungsmaterial, Trennung besonders
+
+aggressiver oder gefährdeter Tiere von der Gruppe).
 
 5.4. DOKUMENTATION
 
@@ -552,4 +564,4 @@ Die Bestimmungen der Punkte 2.7. (für Anlagen zur Haltung von Jungsauen und Sau
 
 Die Bestimmungen des Punktes 2.2.2. hinsichtlich der Spaltenbreiten und Auftrittsbreiten für Betonspaltenböden gelten für alle ab dem 01. Jänner 2003 neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen, sowie ab dem 01. Jänner 2013 auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen.
 
-Weisen jedoch in Anlagen und Haltungseinrichtungen, die zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes den landesrechtlichen Vorschriften oder den Vorschriften der Vereinbarung gemäß Art. 15a B-VG über den Schutz von Nutztieren in der Landwirtschaft entsprochen haben, bestehende Betonspaltenböden Spaltenbreiten von maximal 11 mm für Saugferkel oder maximal 14 mm für Absetzferkel auf, so müssen diese Böden erst am 01. Jänner 2020 den diesbezüglichen Bestimmungen des Punktes 2.2.2. entsprechen.
+Weisen jedoch in Anlagen und Haltungseinrichtungen, die zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes den landesrechtlichen Vorschriften oder den Vorschriften der Vereinbarung gemäß Art. 15a B-VG über den Schutz von Nutztieren in der Landwirtschaft entsprochen haben, bestehende Betonspaltenböden Spaltenbreiten von maximal 11 mm für Saugferkel oder maximal 14 mm für Absetzferkel auf, so müssen diese Böden erst am 01. Jänner 2020 den diesbezüglichen Bestimmungen des Punktes 2.2.2. entsprechen. Die Bestimmungen des Punkt 6 gelten auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Betriebe ab In-Kraft-Treten dieser Verordnung.
