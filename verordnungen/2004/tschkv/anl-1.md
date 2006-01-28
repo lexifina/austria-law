@@ -1,8 +1,8 @@
-Anhang 1
+### Anhang 1
 
-Qualifikation und Lehrgang für Tierschutzkontrollorgane
+## Qualifikation und Lehrgang für Tierschutzkontrollorgane
 
-A. Als ausreichend qualifiziert gemäß § 5 Abs. 1 gelten Personen, die den erfolgreichen Abschluss einer der folgenden Ausbildungen mit einem Zeugnis belegen können:
+### A. Als ausreichend qualifiziert gemäß § 6 Abs. 1 gelten Personen, die den erfolgreichen Abschluss einer der folgenden Ausbildungen mit einem Zeugnis belegen können:
 
 - 1. Studienzweig Zoologie der Studienrichtung Biologie;
 
@@ -18,7 +18,7 @@ A. Als ausreichend qualifiziert gemäß § 5 Abs. 1 gelten Personen, die den erf
 
 - 7. aufgrund eines Staatsvertrages im Rahmen der Europäischen Integration als gleichwertig anerkannte oder zu geltende Ausbildung.
 
-B. Qualifizierte Personen gemäß Punkt A haben vor Aufnahme der Kontrolltätigkeit einen Lehrgang im Stundenausmaß von 60 Stunden zu belegen, der folgende Inhalte umfasst:
+### B. Qualifizierte Personen gemäß Punkt A haben vor Aufnahme der Kontrolltätigkeit einen Lehrgang im Stundenausmaß von 60 Stunden zu belegen, der folgende Inhalte umfasst:
 
 - 1. Nationale Rechtsvorschriften und Rechtsvorschriften der Gemeinschaft zum Tierschutz;
 
