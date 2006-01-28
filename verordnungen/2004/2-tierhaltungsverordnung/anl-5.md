@@ -1,18 +1,16 @@
-Anlage 5
+### Anlage 5
 
-Mindestanforderungen an die Haltung von Fischen
+## Mindestanforderungen an die Haltung von Fischen
 
-1. Mindestanforderungen für die Haltung von Süßwasserfischen
+### 1. Mindestanforderungen für die Haltung von Süßwasserfischen
 
-1.1. Allgemeine Anforderungen an das Halten von Süßwasserfischen
+### 1.1. Allgemeine Anforderungen an das Halten von Süßwasserfischen
 
 (1) Die angegebenen Wasserwerte sind Grenzen, innerhalb derer Fische dauerhaft gepflegt werden müssen. Zur Zucht oder zur Zuchtvorbereitung sind Abweichungen zulässig.
 
 (2) Die Temperaturangaben in dieser Anlage sind Grenzwerte, zwischen denen die jeweiligen Arten gehalten werden müssen. Die Temperaturbereiche dürfen kurzfristig, höchstens bis zu 24 Stunden über- oder unterschritten werden. Aus technischen Gründen sind mittlere Werte anzustreben.
 
-(3) Die Härte des Wassers wird in Grad deutscher Gesamthärte (°dGH) ermittelt. Die Bedürfnisse handelsrelevanter Arten lassen sich in zwei Bereiche, Härtebereich I: 15°dGH und Härtebereich II:
-
-15°dGH bis 30°dGH, gliedern. Diese Werte dürfen um höchstens 3°dGH über- oder unterschritten werden. Für die dauerhafte Pflege ist ein mittlerer Wert anzustreben. Die Fische werden in der Tabelle einem dieser zwei Härtebereiche zugeordnet. Einzelne Arten tolerieren den gesamten Härtebereich. Steht extrem weiches (kalkfreies) Wasser als Ausgangswasser zur Verfügung muss eine Mindesthärte von 4-5°dGH eingerichtet werden.
+(3) Die Härte des Wassers wird in Grad deutscher Gesamthärte (°dGH) ermittelt. Die Bedürfnisse handelsrelevanter Arten lassen sich in zwei Bereiche, Härtebereich I: 15°dGH und Härtebereich II: 15°dGH bis 30°dGH, gliedern. Diese Werte dürfen um höchstens 3°dGH über- oder unterschritten werden. Für die dauerhafte Pflege ist ein mittlerer Wert anzustreben. Die Fische werden in der Tabelle einem dieser zwei Härtebereiche zugeordnet. Einzelne Arten tolerieren den gesamten Härtebereich. Steht extrem weiches (kalkfreies) Wasser als Ausgangswasser zur Verfügung muss eine Mindesthärte von 4-5°dGH eingerichtet werden.
 
 (4) Die Einhaltung des pH-Wertes sorgt für Übereinstimmung mit den Verhältnissen im Heimatgewässer und ist für das Wohlbefinden der Fische unabdingbar. Aus der Praxis der Aquaristik werden in der Tabelle unter Punkt 1.2. drei Teilbereiche zugeordnet:
 
@@ -28,7 +26,7 @@ Mögliche erweiterte Toleranzbereiche sind in der Tabelle eingearbeitet. Für di
 
 (6) Durch Tageslicht oder beleuchtungstechnische Einrichtungen ist für einen eindeutigen Tag-Nacht-Wechsel zu sorgen. Eine Ausnahme bilden streng an Höhlen gebundene Arten.
 
-(7) Die Angabe der Aquariengröße ist ein Näherungswert. Der Allgemeinzustand der Fische und des Aquariums mit Versteckmöglichkeiten, Bepflanzung, Vergesellschaftung und Besatzdichte sind maßgebend für die Beurteilung des Wohlbefindens der Tiere. Die in der Anlage angeführten Angaben zur Aquariengröße sind Mindestmaße für - adulte Tiere. Jungfische müssen in Aquarien der gleichen Größe wie Adulte gehalten werden. Süßwasserrochen, Knochenzüngler und Großwelse sowie andere Arten mit einer Endgröße von über 40 cm sind in Aquarien mit mindesten 4 Quadratmeter Grundfläche für zwei Tiere zu halten. Jedem weiteren Tier muss ein Quadratmeter mehr zur Verfügung gestellt werden.
+(7) Die Angabe der Aquariengröße ist ein Näherungswert. Der Allgemeinzustand der Fische und des Aquariums mit Versteckmöglichkeiten, Bepflanzung, Vergesellschaftung und Besatzdichte sind maßgebend für die Beurteilung des Wohlbefindens der Tiere. Die in der Anlage angeführten Angaben zur Aquariengröße sind Mindestmaße für adulte Tiere. Jungfische müssen in Aquarien der gleichen Größe wie Adulte gehalten werden. Süßwasserrochen, Knochenzüngler und Großwelse sowie andere Arten mit einer Endgröße von über 40 cm sind in Aquarien mit mindestens vier Quadratmeter Grundfläche für zwei Tiere zu halten. Jedem weiteren Tier muss ein Quadratmeter mehr zur Verfügung gestellt werden. Bei der Haltung von Kaltwasserzierfischen wie Koi, Goldfisch und Goldorfe muss die Länge der Haltungseinheit (Teich, Aquarium) mindestens das zehnfache und ihre Tiefe mindestens das dreifache der Gesamtkörperlänge des größten Fisches betragen. Dabei ist von der Gesamtkörperlänge, welche die betreffenden Fischarten im ausgewachsenen Zustand erreichen können, auszugehen.
 
 (8) Die Angaben in der Tabelle unter Punkt 1.2. beziehen sich auf die Kantenlänge in cm von handelsüblichen Aquariengrößen (Länge x Breite x Höhe):
 
@@ -60,9 +58,9 @@ Mögliche erweiterte Toleranzbereiche sind in der Tabelle eingearbeitet. Für di
 
 (12) Jede Fischart in einem Aquarium muss ihrer natürlichen Sozialstruktur entsprechend gehalten werden. Dem unter Punkt 1.2. genannten „Sozialverhalten“ sind folgende Kategorien zugeordnet:
 
-- 1. Schwarm: Fische die sich in einer größeren Gemeinschaft von Artgenossen in ihrem Lebensraum bewegen. Daraus ergibt sich eine Mindestzahl von 10 Tieren dieser Art. 2. Gesellig: Fische, die auch von anderen Fischen begleitet werden
+- 1. Schwarm: Fische die sich in einer größeren Gemeinschaft von Artgenossen in ihrem Lebensraum bewegen. Daraus ergibt sich eine Mindestzahl von 10 Tieren dieser Art.
 
-sollen um ihr arttypisches Verhalten zu zeigen. Neben anderen Fischen sind mindesten fünf Tiere dieser Art zusammen zu halten.
+- 2. Gesellig: Fische, die auch von anderen Fischen begleitet werden sollen um ihr arttypisches Verhalten zu zeigen. Neben anderen Fischen sind mindesten fünf Tiere dieser Art zusammen zu halten.
 
 - 3. Harem: Ein Männchen darf nur mit mehreren Weibchen gehalten werden.
 
@@ -80,1421 +78,347 @@ sollen um ihr arttypisches Verhalten zu zeigen. Neben anderen Fischen sind minde
 
 (17) Jungfische sind täglich zu füttern. Es darf nur so viel gefüttert werden, wie sofort gefressen wird. Ausgewachsene Tiere vermögen ein bis zwei Tage auf Futter verzichten. Regelmäßige Fastentage bei erwachsenen Fischen sind empfehlenswert.
 
-1.2. Haltungskriterien (Aquariengrößen) handelsrelevanter Arten von
+### 1.2. Haltungskriterien (Aquariengrößen) handelsrelevanter Arten von Süßwasserfischen
 
-Süßwasserfischen
+| Arten | Härte 1) | Temp °C | ph-Wert 2) | Bemerkungen | Sozial- verhalten | Aquarien-größe |
 
-____________________________________________________________________
+| I | II | I | II | III |
 
-Arten Härte Temp ph-Wert Bemerkungen Sozial- Aqua-
+| O. CHARACIFORMES (Salmlerartige) |
 
-*1) °C *2) ver- rien-
+| Fam. Alestidae |
 
-halten größe
+| Arnoldichthys spilopterus (Afrik. Großschuppen-salmler) | X | 23-28 | X) | Gesellig | 100 |
 
-_______ __________
+| Brycinus longipinnis (Langflossensalmler) | X | 22-28 | X) | Gesellig | 100 |
 
-I II I II III
+| Phenogrammus interruptus (Kongosalmler) | X | 23-28 | X) | Gesellig | 100 |
 
-____________________________________________________________________
+| Fam. Characidae (Echte Amerik. Salmler) |
 
-O. CHARACIFORMES (Salmlerartige)
+| Aphyocharax anisitsi (Rotflossensalmler) | X | 20-26 | X) | Gesellig | 60 |
 
-____________________________________________________________________
+| Gymnocorymbus ternetzi (Trauermantel-salmler) | X) | X) | 18-28 | X | Gesellig | 60 |
 
-Fam. Alestidae
+| Hasemania nana (Kupfermantel-salmler) | X | 22-28 | X | X) | Gesellig | 60 |
 
-____________________________________________________________________
+| Hemigrammus caudovittatus (Rautenflecksalmler) | X | X | 18-28 | X | X | Frisst Pflanzen | Gesellig | 80 |
 
-Arnoldichthys X 23-28 X) Gesellig 100
+| H. erythrozonus (Glühlichtsalmler) | X) | 23-29 | X | X) | Gesellig | 60 |
 
-spilopterus
+| H. ocellifer (Schlußlichtsalmler) | X | 23-29 | X | X) | Gesellig | 60 |
 
-(Afrik.
+| H. pulcher (Karfunkelsalmler) | X | 23-29 | X | X) | Gesellig | 60 |
 
-Großschuppen-
+| H. rhodostomus (Rotmaulsalmler) | X) | 23-29 | X | Gesellig | 80 |
 
-salmler)
+| Hyphessobrycon bentosi (Schmucksalmler) | X | 23-29 | X | X) | Gesellig | 60 |
 
-____________________________________________________________________
+| H. callistus (Blutsalmler) | X | 18-29 | X | X) | Aggressivität | Gesellig | 60 |
 
-Brycinus X 22-28 X) Gesellig 100
+| H. erythrostigma (Kirschflecksalmler) | X) | 23-28 | X | Gesellig | 80 |
 
-longipinnis
+| H. flammeus (Roter von Rio) | X | 20-28 | X | X | Bis 25°dGH | Gesellig | 60 |
 
-(Langflossen-
+| H. herbertaxelrodi (Schwarzer Neon) | X) | 23-28 | X | X) | Gesellig | 60 |
 
-salmler)
+| H. pulchripinnis (Zitronensalmler) | X | 23-28 | X | X) | Bis 25°dGH | Gesellig | 60 |
 
-____________________________________________________________________
+| Inpaichthys kerri (Königssalmler) | X) | 23-28 | X | X) | Gesellig | 60 |
 
-Phenogrammus X 23-28 X) Gesellig 100
+| Megalamphodus megalopterus (Schwarzer Phantomsalmler) | X | 22-29 | X | X) | Gesellig | 60 |
 
-interruptus
+| M. sweglesi (Roter Phantomsalmler) | X | 22-29 | X | X) | Gesellig | 60 |
 
-(Kongosalmler)
+| Moenkhausia pittieri (Brilliantsalmler) | X) | 22-29 | X | Gesellig | 80 |
 
-____________________________________________________________________
+| M. sanctaefilomenae (Rotaugen-Moenkhausia) | X | 20-28 | X | Bis 25°dGH | Gesellig | 80 |
 
-Fam. Characidae (Echte Amerik. Salmler)
+| Nematobrycon palmeri (Kaisertetra) | X | 22 29 | X | X) | Gesellig | 80 |
 
-____________________________________________________________________
+| Paracheirodon axelrodi (Roter Neon) | X) | 24-30 | X | X) | Gesellig | 60 |
 
-Aphyocharax X 20–26 X) Gesellig 60
+| P. innesi (Neonsalmler) | X | 20-28 | X | X) | Gesellig | 60 |
 
-anisitsi
+| Petitella georgiae (Rotkopfsalmler) | X) | 22-29 | X | X) | Gesellig | 80 |
 
-(Rotflossen-
+| Pristella maxillaris (Sternflecksalmler) | X | X) | 22-29 | X | Gesellig | 60 |
 
-salmler)
+| Thayeria boehlkei (Schrägschwimmer) | X | 22-29 | X) | Gesellig | 60 |
 
-____________________________________________________________________
+| Fam. Gasteropelecidae (Beilbauchfische) |
 
-Gymnocorymbus X X) 18–28 X Gesellig 60
+| Carnegiella strigata (Marmorierter Beilbauchfisch) | X) | 23-30 | X | X) | Aquarium-abdeckung | Gesellig | 80 |
 
-ternetzi
+| Gasteropelecus sternicla (Silberbeilbauch-fisch) | X) | 23-29 | X | X) | Aquarium-abdeckung | Gesellig | 80 |
 
-(Trauermantel-
+| Thoracocharax securis (Platinbeilbauch) | X) | 23-30 | X | X) | Aquarium-abdeckung | Gesellig | 100 |
 
-salmler)
+| Fam. Lebiasinidae (Schlanksalmler) |
 
-____________________________________________________________________
+| Nannostomus eques (Spitzmaul-Ziersalmler) | X) | 23-30 | X | X) | Gesellig | 60 |
 
-Hasemania nana X 22–28 X X) Gesellig 60
+| N. beckfordi (Längsbinden-Ziersalmler) | X | 23-30 | X | X) | Gesellig | 60 |
 
-(Kupfermantel-
+| N. marginatus (Zwerg-Ziersalmler) | X) | 23-30 | X | X) | Gesellig | 60 |
 
-salmler)
+| O. CYPRINIFORMES (Karpfenartige) |
 
-____________________________________________________________________
+| Fam. Cobitidae (Schmerlen, Dorngrundeln) |
 
-Hemigrammus X X 18–28 X X Frisst Gesellig 80
+| Acanthopsis sp. (Pferdekopf-schmerle) | X | 23-28 | X | Feiner Kies (Sand) als Boden | Gesellig | 100 |
 
-caudovittatus Pflanzen
+| Botia macracanthus (Prachtschmerle) | X | 23-28 | X | X | Aggressiv! | Gesellig | 150 |
 
-(Rautenfleck-
+| Pangio spp. (Dornaugen) | X | 23-28 | X | X | Feiner Kies (Sand) als Boden | Schwarm | 60 |
 
-salmler)
+| Fam. Gyrinocheilidae (Algenfresser) |
 
-____________________________________________________________________
+| Gyrinocheilus aymonieri (Siames. Saugschmerle) | X | X) | 22-28 | X | Pflanzliche Kost, im Alter revierbildend |
 
-H. erythrozonus X) 23–29 X X) Gesellig 60
+| Fam. Cyprinidae (Karpfenfische) |
 
-(Glühlicht-
+| Balantiocheilus melanopterus (Haibarbe) | X | X) | 22-28 | X | Größe! Schwimm-bedürfnis | Gesellig | 150 |
 
-salmler)
+| Brachydanio albolineatus (Schillerbärbling) | X | X) | 20-30 | X | Gesellig | 60 |
 
-____________________________________________________________________
+| B. frankei (Leopardbärbling) | X | X) | 18-28 | X | Gesellig | 60 |
 
-H. ocellifer X 23–29 X X) Gesellig 60
+| B. rerio X | X) | 18-28 | X | Gesellig | 60 |
 
-(Schlußlicht-
+| Crossocheilus spp. (Algenfresser) | X | X) | 22-28 | X | Pflanzliche Kost | Gesellig | 100 |
 
-salmler)
+| Danio aequipinnatus (Malabarbärbling) | X | X) | 20-28 | X | Gesellig | 100 |
 
-____________________________________________________________________
+| Epalzeorhynchus bicolor (Feuerschwanz) | X | 22-28 | X | Revierbildend, nur bedingt geeignet als Aquarienfisch | Einzelgänger im Alter | 120 |
 
-H. pulcher X 23–29 X X) Gesellig 60
+| E. kallopterus (Schönflossenbarbe) | X | 24-28 | X | Revierbildend, | Einzelgänger | 100 |
 
-(Karfunkel-
+| E. frenatus (Grüner Fransenlipper) | X | 22-28 | 120 |
 
-salmler)
+| Puntius conchonius (Prachtbarbe) | X | X | 18-30 | X | Gesellig | 80 |
 
-____________________________________________________________________
+| P. nigrofasciatus (Purpurkopfbarbe) | X | X) | 20-27 | X | Gesellig | 80 |
 
-H. rhodostomus X) 23–29 X Gesellig 80
+| P. „schuberti“ (Messingbarbe) | X | X) | 18-27 | X | Gesellig | 60 |
 
-(Rotmaul-
+| P. tetrazona (Sumatrabarbe) | X | X) | 21-28 | X | Nicht mit langflossigen Fischen vergesell-schaften | Gesellig | 60 |
 
-salmler)
+| P. ticto (Odessa-, Rubinbarbe) | X | X) | 16-26 | X | Gesellig | 60 |
 
-____________________________________________________________________
+| P. titteya (Bitterlingsbarbe) | X | 22-29 | X) | Gesellig | 60 |
 
-Hyphessobrycon X 23–29 X X) Gesellig 60
+| Rasbora heteromorpha (Keilfleckbarbe) | X | 24-29 | X | Gesellig | 60 |
 
-bentosi
+| Tanichthys albonubes (Kardinalfisch) | X | X | 16-30 | X | Gesellig | 60 |
 
-(Schmuck-
+| O. SILURIFORMES (Welsartige) |
 
-salmler)
+| Fam. Aridae (Kreuzwelse) |
 
-____________________________________________________________________
+| Arius seemanni (Minihai) | X | 22-26 | X | Nicht geeignet als Aquarienfisch! Geschlechts-reife Tiere müssen in Meerwasser gehalten werden | 150 |
 
-H. callistus X 18–29 X X) Aggressi- Gesellig 60
+| Fam. Aspredinidae (Bratpfannenwelse) |
 
-(Blutsalmler) vität
+| Dysichthys bicolor (Zweif. Bratpfannenwels) | X | 22-27 | X | X) | feiner Kies (Sand) als Boden | 80 |
 
-____________________________________________________________________
+| Fam. Callichthyidae (Schwielenwelse) |
 
-H. erythro- X) 23–28 X Gesellig 80
+| Callichthys callichthys (Schwielenwels) | X | X) | 18-28 | X | X) | Gesellig | 120 |
 
-stigma
+| Corydoras aeneus (Metallpanzerwels) | X | X) | 20-30 | X | X) | Gesellig | 60 |
 
-(Kirschfleck-
+| C. paleatus (Marmorierter Panzerwels) | X | 18-30 | X | X) | Gesellig | 60 |
 
-salmler)
+| C. trilineatus (i. d. R. verkauft als C. julii) | X | 22-30 | X | X) | Gesellig | 60 |
 
-____________________________________________________________________
+| Fam.: Loricariidae (Horniswelse) |
 
-H. flammeus X 20–28 X X Bis 25°dGH Gesellig 60
+| Ancistrus spp. (Antennenwels) | X | X) | 18-30 | X | Pflanzliche Kost und Wurzeln | 80 |
 
-(Roter von Rio)
+| Farlowella acus (Nadelwels) | X) | 24-27 | X | Pflanzliche Kost und Wurzeln | Gesellig | 80 |
 
-____________________________________________________________________
+| Glyptopterichthys gibbiceps (Wabenschilder-wels) | X | X) | 22-30 | X | X | Größe! | 150 |
 
-H. herbertaxel- X) 23-28 X X) Gesellig 60
+| Hoplosternum thoracatum (Gemalter Panzerwels) | X | X) | 22-30 | X | X | 120 |
 
-rodi (Schwarzer
+| Hypostomus punctatus (Punktierter Schilderwels) | X | X) | 22-30 | X | X | Pflanzliche Kost und Wurzeln | 120 |
 
-Neon)
+| Otocinclus affinis (Kleiner Saugwels) | X | 22-30 | X | X) | Pflanzliche Kost und Wurzeln | Gesellig | 60 |
 
-____________________________________________________________________
+| Panaque nigrolineatus (Rotaugen-Panaque) | X | 22-30 | X | X) | Pflanzliche Kost und Wurzeln; Größe! | 120 |
 
-H. pulchri- X 23-28 X X) Bis 25°dGH Gesellig 60
+| Peckoltia vittata (Gebänderter Schilderwels) | X | X) | 22-28 | X | X | Pflanzliche Kost und Wurzeln | Gesellig | 80 |
 
-pinnis
+| Rineloricaria lanceolata (Lanzenharnisch-wels) | X | 22-30 | X | X) | Pflanzliche Kost und Wurzeln | 80 |
 
-(Zitronen-
+| Sturisoma aureum (Goldbartwels) | X) | 22-30 | X | X) | Pflanzliche Kost und Wurzeln | 120 |
 
-salmler)
+| Fam. Mochocidae (Fiederbartwelse) |
 
-____________________________________________________________________
+| Synodontis nigriventris (Rückenschw. Kongowels) | X | 22-28 | X | X) | Gesellig | 80 |
 
-Inpaichthys X) 23-28 X X) Gesellig 60
+| Fam. Pangasiidae (Haiwelse) |
 
-kerri
+| Pangasius sutchi (Haiwels) | X | 22-27 | X | Nur bedingt geeignet als Aquarienfisch | Gesellig | 150 |
 
-(Königssalmler)
+| Fam. Pimelodidae (Antennenwelse) |
 
-____________________________________________________________________
+| Pimelodus pictus (Gemalter Antennenwels) | X | 22-26 | X | Nur bedingt geeignet als Aquarienfisch | 120 |
 
-Megalamphodus X 22-29 X X) Gesellig 60
+| Fam. Siluridae (echte Welse) |
 
-megalopterus
+| Kryptopterus bicirrhis (Indischer Glaswels) | X) | 23-28 | X | X) | Schwarm | 100 |
 
-(Schwarzer
+| O. ATHERINIFORMES (Ährenfischartige) |
 
-Phantomsalmler)
+| Fam. Melanotaeniidae (Regenbogenfische) |
 
-____________________________________________________________________
+| Glossolepis inciscus (Lachsroter Regenbogenfisch) | X | X) | 22-28 | X | Gesellig | 100 |
 
-M. sweglesi X 22-29 X X) Gesellig 60
+| Melanotaenia boesemani (Boesemans Regenbogenfisch) | X | 22-28 | X | X | Gesellig | 80 |
 
-(Roter
+| M. praecox (Neon Regenbogenfisch) | X | 22-28 | X | X | Gesellig | 80 |
 
-Phantomsalmler)
+| Iriatherina werneri (Filigranährenfisch) | X | 22-28 | X | Gesellig | 60 |
 
-____________________________________________________________________
+| O. CYPRINODONTIFORMES (Zahnkarpfen) |
 
-Moenkhausia X) 22-29 X Gesellig 80
+| Fam. Cyprinodontidae (Eierlegende Zahnkarpfen) |
 
-pittieri
+| Aphyosemion australe (Kap Lopez) | X) | 21-26 | X | X) | 60 |
 
-(Brilliant-
+| Aphyosemion australe (Kap Lopez) | X | 21-26 | X | X) | 60 |
 
-salmler)
+| A. gardneri (Blauer Prachtkärpfling) | X | 22-28 | X) | 60 |
 
-____________________________________________________________________
+| Aplocheilus lineatus (Streifenhechtling) | X | 22-30 | X | 80 |
 
-M. sanctae- X 20-28 X Bis 25°dGH Gesellig 80
+| Epiplatys sexfasciatus (Querbandhecht-ling) | X | 22-28 | X) | 80 |
 
-filomenae
+| Fam. Poeciliidae (lebendgeb Zahnkarpfen.) |
 
-(Rotaugen -
+| Poecilia reticulate (Guppy) | X | X | 20-30 | X | X) | Gesellig | 60 |
 
-Moenkhausia)
+| P. sphenops (Black Molly, Zuchtform) | X | X | 25-30 | X | 60 |
 
-____________________________________________________________________
+| P. velifera (Segelkärpfling) | X | 24-30 | X) | 100 |
 
-Nematobrycon X 22 29 X X) Gesellig 80
+| Xiphophorus helleri (Schwertträger) | X | X | 22-28 | X | X) | Männchen untereinander aggressiv | 80 |
 
-palmeri
+| X. maculatus (Platys) | X | X | 18-28 | X | X) | 60 |
 
-(Kaisertetra)
+| X. variatus (Pagaeienplaty, Zuchtform) | X | X) | 22-28 | X | X) | 60 |
 
-____________________________________________________________________
+| O. PERCIFORMES (Barschartige Fische) |
 
-Paracheirodon X) 24-30 X X) Gesellig 60
+| Fam. Belontiidae (Labyrinthfische) |
 
-axelrodi
+| Betta splendens (Schleierkampffisch) | X | 24-30 | X | Artspezifische Aggressivität * | Harem | 60 |
 
-(Roter Neon)
+| Colisa chuna (Honiggurami) | X | 24-30 | X | 60 |
 
-____________________________________________________________________
+| C. labiosa (Dicklippiger Fadenfisch) | X | 24-30 | X | 100 |
 
-P. innesi X 20-28 X X) Gesellig 60
+| C. lalia (Zwergfadenfisch) | X | 24-30 | X | 60 |
 
-(Neonsalmler)
+| Macropodus opercularis (Makropode) | X | X | 18-30 | X | 80 |
 
-____________________________________________________________________
+| Trichogaster leerii (Mosaikfadenfisch) | X | 24-30 | X | X) | 120 |
 
-Petitella X) 22-29 X X) Gesellig 80
+| T. trichopterus (Blauer Fadenfisch) | X | X) | 24-30 | X | X | 120 |
 
-georgiae
+| Fam. Helostomatidae (Küssende Guramis) |
 
-(Rotkopf-
+| Helostoma temminckii (Küssender Gurami) | X | X) | 24-30 | X | Nur bedingt geeignet als Aquarienfisch | 150 |
 
-salmler)
+| Fam. Cichlidae (Buntbarsche) 3) |
 
-____________________________________________________________________
+| Amerika |
 
-Pristella X X) 22-29 X Gesellig 60
+| Aequidens pulcher (Blaupunktbarsch) | X | 23-30 | X) | Paarweise | 100 |
 
-maxillaris
+| Apistogramma agassizii (Agassiz‘ Zwergbuntbarsch) | X | 22-30 | X | X) | Harem | 60 |
 
-(Sternfleck-
+| A. borelli (Borellis Zwergbuntbarsch) | X | 20-30 | X | X) | Paarweise | 60 |
 
-salmler)
+| A. cacatuoides (Kakadu – Zwergbuntbarsch) | X | 22-30 | (X | 60 |
 
-____________________________________________________________________
+| A. macmasteri (Villavicencio Zwergbuntbarsch) | X) | 23-30 | X | X) | Harem | 60 |
 
-Thayeria X 22-29 X) Gesellig 60
+| Archocentrus nigrofasciatus (Zebrabuntbarsch) | X | 20-30 | X) | Paarweise | 80 |
 
-boehlkei
+| Dicrossus filamentosus (Gabelschwanz- Schachbrettcichlide) | X) | 23-30 | X | Paarweise | 80 |
 
-(Schräg-
+| Laetacara curviceps (Tüpfelbuntbarsch) | X | 23-30 | X | X | Paarweise | 60 |
 
-schwimmer)
+| Nannacara anomala (Glänzender Zwergbuntbarsch) | X) | 23-30 | X | X) | Harem | 80 |
 
-____________________________________________________________________
+| Papiliochromis ramirezi (Schmetterlings-buntbarsch) | X | 22-30 | X | X) | Paarweise | 60 |
 
-Fam. Gasteropelecidae (Beilbauchfische)
+| Pterophyllum scalare (Segelflosser) | X | 24-30 | X | X) | Zur Fortpflanzung in kleinere Becken | Gesellig | 100 |
 
-____________________________________________________________________
+| Symphysodon aequifasciatus (Diskusbuntbarsch) | X) | 26-31 | X | Paarweise halten | Gesellig | 120 |
 
-Carnegiella X) 23-30 X X) Aquarium- Gesellig 80
+| Thorichthys meeki (Feuermaulbunt-barsch) | X | 23-30 | X) | 100 |
 
-strigata abdeckung
+| Westafrika |
 
-(Marmorierter
+| Hemichromis spp. (Rote Cichlide) | X | 23-30 | X | X) | Aggressivität | Paarweise | 100 |
 
-Beilbauchfisch)
+| Pelvicachromis pulcher (Purpurprachtbunt-barsch) | X | 23-30 | X | X) | Paarweise | 80 |
 
-____________________________________________________________________
+| P. taeniatus (Smaragd – Prachtbuntbarsch) | X) | 23-30 | X | Paarweise | 80 |
 
-Gasteropelecus X) 23-29 X X) Aquarium- Gesellig 80
+| Steatocranus casuaris (Buckelkopfbunt-barsch) | X | X | 23-30 | X | X | Paarweise | 80 |
 
-sternicla abdeckung
+| Ostafrika (Tanganjikasee) 4) |
 
-(Silberbeil-
+| Cyphotilapia frontosa (Tanganjikabeulen-kopf) | X | 23-30 | (X | Größe! | Harem | 200 |
 
-bauchfisch)
+| Julidochromis spp. (Schlankcichliden) | X | 23-30 | (X | Paarweise | 60 |
 
-____________________________________________________________________
+| Lamprologus ocellatus (Kleiner Schneckenbuntbarsch) | X | 23-30 | (X | Leere Schnecken-häuser | 60 |
 
-Thoracocharax X) 23-30 X X) Aquarium- Gesellig 100
+| Neolamprologus brichardi (Feenbarsch) | X | 23-30 | (X | Komplexe Sozialstruktur | Paarweise | 80 |
 
-securis abdeckung
+| Neolamprologus leleupi (Tanganjika – Goldcichlide) | X | 23-30 | (X | 80 |
 
-(Platinbeil-
+| Tropheus spp. (Brabantbunt-barsche) | X | 23-30 | (X | Aufwuchs-fresser | Harem | 150 |
 
-bauch)
+| Ostafrika (Malawisee) 4) |
 
-____________________________________________________________________
+| Aulonocara spp. (Kaiserbuntbarsche) | X | X | 23-30 | (X | Harem | 100 |
 
-Fam. Lebiasinidae (Schlanksalmler)
+| „Haplochromis“ spp. (Copadichromis sp., Nimbochromis sp.) | X | X | 23-30 | (X | Harem | 120 |
 
-____________________________________________________________________
+| Labidochromis caeruleus | X | X | 23-30 | (X | Harem | 80 |
 
-Nannostomus X) 23-30 X X) Gesellig 60
+| Melanochromis auratus (Türkisgoldbarsch) | X | X | 23-30 | (X | Innerartliche Aggressivität | Harem | 100 |
 
-eques
+| Pseudotropheus estherae (Roter Zebrabuntbarsch) | X | X | 23-30 | (X | Harem | 120 |
 
-(Spitzmaul-
+| Verschiedene Ordnungen und Familien |
 
-Ziersalmler)
+| Brachygobius xanthozona (Goldringelgrundel) | X | 22-29 | X | X | Gesellig | 60 |
 
-____________________________________________________________________
+| Carassius auratus (Goldfisch) | X | X | 4-30 | X | X | Gesellig | 100 |
 
-N. beckfordi X 23-30 X X) Gesellig 60
+| Chanda ranga (Indischer Glasbarsch) | X | 24-30 | X | Gesellig | 60 |
 
-(Längsbinden-
+| Cyprinus carpio (Koi, Farbkarpfen) | X | X | 4-30 | (X | X | Nur bedingt geeignet als Aquarienfisch Teichfisch! | Gesellig | 200 |
 
-Ziersalmler)
+| Gnathonemus petersi (Elefantenrüssel-fisch) | X) | 24-30 | X | Nur bedingt geeignet als Aquarienfisch | Gesellig | 150 |
 
-____________________________________________________________________
+| Leucaspius delineatus (Moderlieschen) | X | X | Win-ter mind. 4 Som- mer max. 30 | X | X | Nur bedingt geeignet als Aquarienfisch | Schwarm | 100 |
 
-N. marginatus X) 23-30 X X) Gesellig 60
+| Leuciscus idus (Goldorfe) | X | X | 4-30 | X | X | Nur bedingt geeignet als Aquarienfisch Teichfisch! | Schwarm | 200 |
 
-(Zwerg-
+| Tetraodon nigroviridis (Grüner Kugelfisch) | X | 22-28 | X | X | Aggressiv, Salzzusatz | 120 |
 
-Ziersalmler)
+### 2. Mindestanforderungen für die Haltung von Meerwasserfischen
 
-____________________________________________________________________
-
-O. CYPRINIFORMES (Karpfenartige)
-
-____________________________________________________________________
-
-Fam. Cobitidae (Schmerlen, Dorngrundeln)
-
-____________________________________________________________________
-
-Acanthopsis sp. X 23-28 X Feiner Kies Gesellig 100
-
-(Pferdekopf- (Sand) als
-
-schmerle) Boden
-
-____________________________________________________________________
-
-Botia X 23-28 X X Aggressiv! Gesellig 150
-
-macracanthus
-
-(Pracht-
-
-schmerle)
-
-____________________________________________________________________
-
-Pangio spp. X 23-28 X X Feiner Kies Schwarm 60
-
-(Dornaugen) (Sand) als
-
-Boden
-
-____________________________________________________________________
-
-Fam. Gyrinocheilidae (Algenfresser)
-
-____________________________________________________________________
-
-Gyrinocheilus X X) 22-28 X Pflanzliche
-
-aymonieri Kost, im
-
-(Siames. Alter revier-
-
-Saugschmerle) bildend
-
-____________________________________________________________________
-
-Fam. Cyprinidae (Karpfenfische)
-
-____________________________________________________________________
-
-Balantiocheilus X X) 22-28 X Größe! Gesellig 150
-
-melanopterus Schwimm-
-
-(Haibarbe) bedürfnis
-
-____________________________________________________________________
-
-Brachydanio X X) 20-30 X Gesellig 60
-
-albolineatus
-
-(Schiller-
-
-bärbling)
-
-____________________________________________________________________
-
-B. frankei X X) 18-28 X Gesellig 60
-
-(Leopard-
-
-bärbling)
-
-____________________________________________________________________
-
-B. rerio X X) 18-28 X Gesellig 60
-
-(Zebrabärbling)
-
-____________________________________________________________________
-
-Crossocheilus X X) 22-28 X Pflanzliche Gesellig 100
-
-spp. Kost
-
-(Algenfresser)
-
-____________________________________________________________________
-
-Danio X X) 20-28 X Gesellig 100
-
-aequipinnatus
-
-(Malabar-
-
-bärbling)
-
-____________________________________________________________________
-
-Epalzeorhynchus X 22-28 X Revier- Einzel- 120
-
-bicolor bildend, nur gänger
-
-(Feuerschwanz) bedingt im Alter
-
-geeignet als
-
-Aquarienfisch
-
-____________________________________________________________________
-
-E. kallopterus X 24-28 X Revier- Einzel- 100
-
-(Schönflossen- bildend, gänger
-
-barbe)
-
-____________________________________________________________________
-
-E. frenatus X 22-28 120
-
-(Grüner
-
-Fransenlipper)
-
-____________________________________________________________________
-
-Puntius X X 18-30 X Gesellig 80
-
-conchonius
-
-(Prachtbarbe)
-
-____________________________________________________________________
-
-P. nigro- X X) 20-27 X Gesellig 80
-
-fasciatus
-
-(Purpurkopf-
-
-barbe)
-
-____________________________________________________________________
-
-P. "schuberti" X X) 18-27 X Gesellig 60
-
-(Messingbarbe)
-
-____________________________________________________________________
-
-P. tetrazona X X) 21-28 X Nicht mit Gesellig 60
-
-(Sumatrabarbe) langflossigen
-
-Fischen ver-
-
-gesell-
-
-schaften
-
-____________________________________________________________________
-
-P. ticto X X) 16-26 X Gesellig 60
-
-(Odessa-,
-
-Rubinbarbe)
-
-____________________________________________________________________
-
-P. titteya X 22-29 X) Gesellig 60
-
-(Bitterlings-
-
-barbe)
-
-____________________________________________________________________
-
-Rasbora X 24-29 X Gesellig 60
-
-heteromorpha
-
-(Keilfleck-
-
-barbe)
-
-____________________________________________________________________
-
-Tanichthys X X 16-30 X Gesellig 60
-
-albonubes
-
-(Kardinalfisch)
-
-____________________________________________________________________
-
-O. SILURIFORMES (Welsartige)
-
-____________________________________________________________________
-
-Fam. Aridae (Kreuzwelse)
-
-____________________________________________________________________
-
-Arius seemanni X 22–26 X Nicht 150
-
-(Minihai) geeignet als
-
-Aquarien-
-
-fisch!
-
-Geschlechts-
-
-reife Tiere
-
-müssen in
-
-Meerwasser
-
-gehalten
-
-werden
-
-____________________________________________________________________
-
-Fam. Aspredinidae (Bratpfannenwelse)
-
-____________________________________________________________________
-
-Dysichthys X 22–27 X X) feiner Kies 80
-
-bicolor (Sand) als
-
-(Zweif. Boden
-
-Bratpfannen-
-
-wels)
-
-____________________________________________________________________
-
-Fam. Callichthyidae (Schwielenwelse)
-
-____________________________________________________________________
-
-Callichthys X X) 18-28 X X) Gesellig 120
-
-callichthys
-
-(Schwielenwels)
-
-____________________________________________________________________
-
-Corydoras X X) 20-30 X X) Gesellig 60
-
-aeneus
-
-(Metall-
-
-panzerwels)
-
-____________________________________________________________________
-
-C. paleatus X 18-30 X X) Gesellig 60
-
-(Marmorierter
-
-Panzerwels)
-
-____________________________________________________________________
-
-C. trilineatus X 22-30 X X) Gesellig 60
-
-(i. d. R.
-
-verkauft als
-
-C. julii)
-
-____________________________________________________________________
-
-Fam.: Loricariidae (Horniswelse)
-
-____________________________________________________________________
-
-Ancistrus spp. X X) 18-30 X Pflanzliche 80
-
-(Antennenwels) Kost und
-
-Wurzeln
-
-____________________________________________________________________
-
-Farlowella acus X) 24-27 X Pflanzliche Gesellig 80
-
-(Nadelwels) Kost und
-
-Wurzeln
-
-____________________________________________________________________
-
-Glyptopte- X X) 22-30 X X Größe! 150
-
-richthys
-
-gibbiceps
-
-(Waben-
-
-schilderwels)
-
-____________________________________________________________________
-
-Hoplosternum X X) 22-30 X X 120
-
-thoracatum
-
-(Gemalter
-
-Panzerwels)
-
-____________________________________________________________________
-
-Hypostomus X X) 22-30 X X Pflanzliche 120
-
-punctatus Kost und
-
-(Punktierter Wurzeln
-
-Schilderwels)
-
-____________________________________________________________________
-
-Otocinclus X 22-30 X X) Pflanzliche Gesellig 60
-
-affinis Kost und
-
-(Kleiner Wurzeln
-
-Saugwels)
-
-____________________________________________________________________
-
-Panaque X 22-30 X X) Pflanzliche 120
-
-nigrolineatus Kost und
-
-(Rotaugen- Wurzeln;
-
-Panaque) Größe!
-
-____________________________________________________________________
-
-Peckoltia X X) 22-28 X X Pflanzliche Gesellig 80
-
-vittata Kost und
-
-(Gebänderter Wurzeln
-
-Schilderwels)
-
-____________________________________________________________________
-
-Rineloricaria X 22-30 X X) Pflanzliche 80
-
-lanceolata Kost und
-
-(Lanzen- Wurzeln
-
-harnischwels)
-
-____________________________________________________________________
-
-Sturisoma X) 22-30 X X) Pflanzliche 120
-
-aureum Kost und
-
-(Goldbartwels) Wurzeln
-
-____________________________________________________________________
-
-Fam. Mochocidae (Fiederbartwelse)
-
-____________________________________________________________________
-
-Synodontis X 22–28 X X) Gesellig 80
-
-nigriventris
-
-(Rückenschw.
-
-Kongowels)
-
-____________________________________________________________________
-
-Fam. Pangasiidae (Haiwelse)
-
-____________________________________________________________________
-
-Pangasius X 22-27 X Nur bedingt Gesellig 150
-
-sutchi geeignet als
-
-(Haiwels) Aquarienfisch
-
-____________________________________________________________________
-
-Fam. Pimelodidae (Antennenwelse)
-
-____________________________________________________________________
-
-Pimelodus X 22-26 X Nur bedingt 120
-
-pictus geeignet als
-
-(Gemalter Aquarienfisch
-
-Antennenwels)
-
-____________________________________________________________________
-
-Fam. Siluridae (echte Welse)
-
-____________________________________________________________________
-
-Kryptopterus X) 23-28 X X) Schwarm 100
-
-bicirrhis
-
-(Indischer
-
-Glaswels)
-
-____________________________________________________________________
-
-O. ATHERINIFORMES (Ährenfischartige)
-
-____________________________________________________________________
-
-Fam. Melanotaeniidae (Regenbogenfische)
-
-____________________________________________________________________
-
-Glossolepis X X) 22-28 X Gesellig 100
-
-inciscus
-
-(Lachsroter
-
-Regenbogen-
-
-fisch)
-
-____________________________________________________________________
-
-Melanotaenia X 22-28 X X Gesellig 80
-
-boesemani
-
-(Boesemans
-
-Regenbogen-
-
-fisch)
-
-____________________________________________________________________
-
-M. praecox X 22-28 X X Gesellig 80
-
-(Neon
-
-Regenbogen-
-
-fisch)
-
-____________________________________________________________________
-
-Iriatherina X 22-28 X Gesellig 60
-
-werneri
-
-(Filigran-
-
-ährenfisch)
-
-____________________________________________________________________
-
-O. CYPRINODONTIFORMES (Zahnkarpfen)
-
-____________________________________________________________________
-
-Fam. Cyprinodontidae (Eierlegende Zahnkarpfen)
-
-____________________________________________________________________
-
-Aphyosemion X) 21-26 X X) 60
-
-australe
-
-(Kap Lopez)
-
-____________________________________________________________________
-
-Aphyosemion X 21-26 X X) 60
-
-australe
-
-(Kap Lopez)
-
-____________________________________________________________________
-
-A. gardneri X 22-28 X) 60
-
-(Blauer
-
-Pracht-
-
-kärpfling)
-
-____________________________________________________________________
-
-Aplocheilus X 22-30 X 80
-
-lineatus
-
-(Streifen-
-
-hechtling)
-
-____________________________________________________________________
-
-Epiplatys X 22–28 X) 80
-
-sexfasciatus
-
-(Querband-
-
-hechtling)
-
-____________________________________________________________________
-
-Fam. Poeciliidae (lebendgeb Zahnkarpfen.)
-
-____________________________________________________________________
-
-Poecilia X X 20-30 X X) Gesellig 60
-
-reticulata
-
-(Guppy)
-
-____________________________________________________________________
-
-P. sphenops X X 25-30 X 60
-
-(Black Molly,
-
-Zuchtform)
-
-____________________________________________________________________
-
-P. velifera X 24-30 X) 100
-
-(Segel-
-
-kärpfling)
-
-____________________________________________________________________
-
-Xiphophorus X X 22-28 X X) Männchen 80
-
-helleri unter-
-
-(Schwertträger) einander
-
-aggressiv
-
-____________________________________________________________________
-
-X. maculatus X X 18-28 X X) 60
-
-(Platys)
-
-____________________________________________________________________
-
-X. variatus X X) 22-28 X X) 60
-
-(Pagaeienplaty,
-
-Zuchtform)
-
-____________________________________________________________________
-
-O. PERCIFORMES (Barschartige Fische)
-
-____________________________________________________________________
-
-Fam. Belontiidae (Labyrinthfische)
-
-____________________________________________________________________
-
-Betta splendens X 24-30 X Artspe- Harem 60
-
-(Schleierkampf- zifische
-
-fisch) Aggressivi-
-
-tät *3)
-
-____________________________________________________________________
-
-Colisa chuna X 24-30 X 60
-
-(Honiggurami)
-
-____________________________________________________________________
-
-C. labiosa X 24-30 X 100
-
-(Dicklippiger
-
-Fadenfisch)
-
-____________________________________________________________________
-
-C. lalia X 24-30 X 60
-
-(Zwergfaden-
-
-fisch)
-
-____________________________________________________________________
-
-Macropodus X X 18-30 X 80
-
-opercularis
-
-(Makropode)
-
-____________________________________________________________________
-
-Trichogaster X 24-30 X X) 120
-
-leerii
-
-(Mosaik-
-
-fadenfisch)
-
-____________________________________________________________________
-
-T. trichop- X X) 24-30 X X 120
-
-terus
-
-(Blauer
-
-Fadenfisch)
-
-____________________________________________________________________
-
-Fam. Helostomatidae (Küssende Guramis)
-
-____________________________________________________________________
-
-Helostoma X X) 24-30 X Nur bedingt 150
-
-temminckii geeignet als
-
-(Küssender Aquarienfisch
-
-Gurami)
-
-____________________________________________________________________
-
-Fam. Cichlidae (Buntbarsche) *4)
-
-____________________________________________________________________
-
-Amerika
-
-____________________________________________________________________
-
-Aequidens X 23-30 X) Paar- 100
-
-pulcher weise
-
-(Blaupunkt-
-
-barsch)
-
-____________________________________________________________________
-
-Apistogramma X 22-30 X X) Harem 60
-
-agassizii
-
-(Agassiz‘
-
-Zwergbunt-
-
-barsch)
-
-____________________________________________________________________
-
-A. borelli X 20-30 X X) Paar- 60
-
-(Borellis weise
-
-Zwergbunt-
-
-barsch)
-
-____________________________________________________________________
-
-A. cacatuoides X 22-30 (X 60
-
-(Kakadu -
-
-Zwergbunt-
-
-barsch)
-
-____________________________________________________________________
-
-A. macmasteri X) 23-30 X X) Harem 60
-
-(Villavicencio
-
-Zwergbunt-
-
-barsch)
-
-____________________________________________________________________
-
-Archocentrus X 20-30 X) Paar- 80
-
-nigrofasciatus weise
-
-(Zebrabunt-
-
-barsch)
-
-____________________________________________________________________
-
-Dicrossus X) 23-30 X Paar- 80
-
-filamentosus weise
-
-(Gabelschwanz-
-
-Schachbrett-
-
-cichlide)
-
-____________________________________________________________________
-
-Laetacara X 23-30 X X Paar- 60
-
-curviceps weise
-
-(Tüpfelbunt-
-
-barsch)
-
-____________________________________________________________________
-
-Nannacara X) 23-30 X X) Harem 80
-
-anomala
-
-(Glänzender
-
-Zwergbunt-
-
-barsch)
-
-____________________________________________________________________
-
-Papiliochromis X 22-30 X X) Paar- 60
-
-ramirezi weise
-
-(Schmetter-
-
-lingsbunt-
-
-barsch)
-
-____________________________________________________________________
-
-Pterophyllum X 24-30 X X) Zur Fort- Gesellig 100
-
-scalare pflanzung in
-
-(Segelflosser) kleinere
-
-Becken
-
-____________________________________________________________________
-
-Symphysodon X) 26-31 X Paarweise Gesellig 120
-
-aequifasciatus halten
-
-(Diskusbunt-
-
-barsch)
-
-____________________________________________________________________
-
-Thorichthys X 23-30 X) 100
-
-meeki
-
-(Feuermaul-
-
-buntbarsch)
-
-____________________________________________________________________
-
-Westafrika
-
-____________________________________________________________________
-
-Hemichromis X 23-30 X X) Aggressi- Paar- 100
-
-spp. (Rote vität weise
-
-Cichlide)
-
-____________________________________________________________________
-
-Pelvicachromis X 23-30 X X) Paar- 80
-
-pulcher weise
-
-(Purpurpracht-
-
-buntbarsch)
-
-____________________________________________________________________
-
-P. taeniatus X) 23-30 X Paar- 80
-
-(Smaragd - weise
-
-Prachtbunt-
-
-barsch)
-
-____________________________________________________________________
-
-Steatocranus X X 23-30 X X Paar- 80
-
-casuaris weise
-
-(Buckelkopf-
-
-buntbarsch)
-
-____________________________________________________________________
-
-Ostafrika (Tanganjikasee) *5)
-
-____________________________________________________________________
-
-Cyphotilapia X 23-30 (X Größe! Harem 200
-
-frontosa
-
-(Tanganjika-
-
-beulenkopf)
-
-____________________________________________________________________
-
-Julidochromis X 23-30 (X Paar- 60
-
-spp. weise
-
-(Schlank-
-
-cichliden)
-
-____________________________________________________________________
-
-Lamprologus X 23-30 (X Leere 60
-
-ocellatus Schnecken-
-
-(Kleiner häuser
-
-Schnecken-
-
-buntbarsch)
-
-____________________________________________________________________
-
-Neolamprologus X 23-30 (X Komplexe Paar- 80
-
-brichardi Sozial- weise
-
-(Feenbarsch) struktur
-
-____________________________________________________________________
-
-Neolamprologus X 23-30 (X 80
-
-leleupi
-
-(Tanganjika -
-
-Goldcichlide)
-
-____________________________________________________________________
-
-Tropheus spp. X 23-30 (X Aufwuchs- Harem 150
-
-(Brabantbunt- fresser
-
-barsche)
-
-____________________________________________________________________
-
-Ostafrika (Malawisee) *5)
-
-____________________________________________________________________
-
-Aulonocara spp. X X 23-30 (X Harem 100
-
-(Kaiserbunt-
-
-barsche)
-
-____________________________________________________________________
-
-"Haplochromis" X X 23-30 (X Harem 120
-
-spp.
-
-(Copadichromis
-
-sp.,
-
-Nimbochromis
-
-sp.)
-
-____________________________________________________________________
-
-Labidochromis X X 23-30 (X Harem 80
-
-caeruleus
-
-____________________________________________________________________
-
-Melanochromis X X 23-30 (X Innerart- Harem 100
-
-auratus liche
-
-(Türkisgold- Aggressi-
-
-barsch) vität
-
-____________________________________________________________________
-
-Pseudotropheus X X 23-30 (X Harem 120
-
-estherae (Roter
-
-Zebrabunt-
-
-barsch)
-
-____________________________________________________________________
-
-Verschiedene Ordnungen und Familien
-
-____________________________________________________________________
-
-Brachygobius X 22-29 X X Gesellig 60
-
-xanthozona
-
-(Goldringel-
-
-grundel)
-
-____________________________________________________________________
-
-Carassius X X 4-30 X X Gesellig 100
-
-auratus
-
-(Goldfisch)
-
-____________________________________________________________________
-
-Chanda ranga X 24-30 X Gesellig 60
-
-(Indischer
-
-Glasbarsch)
-
-____________________________________________________________________
-
-Cyprinus carpio X X 4-30 (X X Nur bedingt Gesellig 200
-
-(Koi, geeignet als
-
-Farbkarpfen) Aquarien-
-
-fisch
-
-Teichfisch!
-
-____________________________________________________________________
-
-Gnathonemus X) 24-30 X Nur bedingt Gesellig 150
-
-petersi geeignet als
-
-(Elefanten- Aquarien-
-
-rüsselfisch) fisch
-
-____________________________________________________________________
-
-Leucaspius X X Winter X X Nur bedingt Schwarm 100
-
-delineatus mind. geeignet als
-
-(Moderlieschen) 4 Aquarien-
-
-Sommer fisch
-
-max.
-
-30
-
-____________________________________________________________________
-
-Leuciscus idus X X 4-30 X X Nur bedingt Schwarm 200
-
-(Goldorfe) geeignet als
-
-Aquarien-
-
-fisch
-
-Teichfisch!
-
-____________________________________________________________________
-
-Tetraodon X 22-28 X X Aggressiv, 120
-
-nigroviridis Salzzusatz
-
-(Grüner
-
-Kugelfisch)
-
-____________________________________________________________________
-
-- 2. Mindestanforderungen für die Haltung von Meerwasserfischen
-
-2.1. Allgemeine Anforderungen an das Halten von Meerwasserfischen
+### 2.1. Allgemeine Anforderungen an das Halten von Meerwasserfischen
 
 (1) Die Wasserwerte für Meerwasseraquarien zeigen prinzipiell eine große Einheitlichkeit. Innerhalb der einzelnen Parameter sind jedoch Bereiche auszuweisen, die eine laufende Kontrolle erfordern.
 
@@ -1506,7 +430,7 @@ ____________________________________________________________________
 
 (5) Eine Karbonathärte von 7°KH bis 9°KH darf nicht unterschritten werden. Die Haltung von Steinkorallen und anderen Kalkskelettorganismen erlaubt eine höhere Karbonathärte. Sie darf jedoch einen Wert von 14°KH nicht überschreiten.
 
-(6) Für den Stickstoff ist die Nachweisbarkeit von Ammoniak und Ammonium zu vermeiden. Nitrit darf in der ersten Einlaufphase von zwei Wochen nur in geringen Mengen bis höchstens 0,2 mg/l NO hoch 2 nachweisbar sein. Der Nitratgehalt (NO hoch 3) darf 50 mg/l nicht überschreiten. Die Grenzwerte für die gleichzeitige Haltung von wirbellosen Tieren liegen für Nitrit bei 0,05 mg/l und für Nitrat bei 5 mg/l. Beim Einsatz von Denitrifikationsanlagen müssen die Phosphatwerte regelmäßig kontrolliert werden, da der Nitratwert als Maßstab für die Alterung des Wassers entfällt.
+(6) Für den Stickstoff ist die Nachweisbarkeit von Ammoniak und Ammonium zu vermeiden. Nitrit darf in der ersten Einlaufphase von zwei Wochen nur in geringen Mengen bis höchstens 0,2 mg/l NO2 nachweisbar sein. Der Nitratgehalt (NO3) darf 50 mg/l nicht überschreiten. Die Grenzwerte für die gleichzeitige Haltung von wirbellosen Tieren liegen für Nitrit bei 0,05 mg/l und für Nitrat bei 5 mg/l. Beim Einsatz von Denitrifikationsanlagen müssen die Phosphatwerte regelmäßig kontrolliert werden, da der Nitratwert als Maßstab für die Alterung des Wassers entfällt.
 
 (7) Phosphat, darf für Fische bis 0,5 mg/l toleriert werden.
 
@@ -1536,588 +460,148 @@ ____________________________________________________________________
 
 (16) Einigen allesfressenden Arten stehen viele Nahrungsspezialisten gegenüber, die ihrem Futterbedarf entsprechend, möglichst vielseitig zu ernähren sind. Der Fachhandel stellt sowohl trockene Flocken- und Pelletfutter, sowie diverse tiefgefrorene oder lebende Nahrungsorganismen zur Verfügung.
 
-2.2. Haltungskriterien (Aquariengrößen) handelsrelevanter Arten von
+### 2.2. Haltungskriterien (Aquariengrößen) handelsrelevanter Arten vonMeerwasserfischen
 
-Meerwasserfischen
+| Familie | Art | Aquariengröße Liter Wasser (l) | Bemerkung |
 
-____________________________________________________________________
+| Kl. KNORPELFISCHE (Chondrichthyes) |
 
-Familie Art Aquariengröße Bemerkung
+| F. Katzenhaie (Scyliorhinidae) F. Lippenhaie (Hemiscylliidae) | Arten bis 100 cm Länge | ab 5 000 l | 1-2 Tiere jedes weitere Tier + 500 l |
 
-Liter Wasser (l)
+| F. Carcharhinidae | Schwarzspitzenriffhai (Carcharhinus melanopterus) Weissspitzenriffhai (Triaenodin obesus) | Ab 50 m2 freie Schwimmfläche und einem Wasserstand von 2m. Für 1-2 Tiere; jedes weitere Tier +20 m2 | Riffstrukturen dürfen Schwimmfläche nicht einengen. Intensive gezeitenähnliche Strömung |
 
-____________________________________________________________________
+| F. Stachelrochen (Dasyatidae) | Blauflecken- Stechrochen (Taeniura lymna) | ab 10 000 l (min 5 m2 Fläche) | 1-2 Tiere jedes weitere Tier + 1 m2 |
 
-Kl. KNORPELFISCHE (Chondrichthyes)
+| Kl. KNOCHENFISCHE (Teleostei) |
 
-____________________________________________________________________
+| F. Muränen (Muraenidae) | Arten bis 1 m Länge darüber | ab 1 000 l; ab 5 000 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-F. Katzenhaie Arten bis ab 5 000 l 1-2 Tiere
+| F. Röhrenaale (Heterocongridae) | Mind. 10 Tiere Tiefer Bodengrund |
 
-(Scyliorhinidae) 100 cm Länge jedes weitere
+| F. Schlangenaale (Ophichthyidae) | 1-2 Tiere Tiefer Bodengrund |
 
-F. Lippenhaie Tier + 500 l
+| F. Eidechsenfische (Synodontidae) | Ab 500 l | 1-3 Tiere |
 
-(Hemiscylliidae)
+| F. Korallenwelse (Plotosidae) | Kl. Korallenwels (Plotosus lineatus) | ab 1 000 l | mindestens 20 Tiere |
 
-____________________________________________________________________
+| F. Fühlerfische (Antennariidae) | Antennarius commersoni | ab 200 l ab 500 l | Mit Ausnahme von Antennarius commersoni |
 
-F. Carchar- Schwarzspitzen- Ab 50 m2 freie Riffstrukturen
+| F. Soldatenfische (Holocentridae) | ab 1 000 l | mindestens paarweise |
 
-hinidae riffhai Schwimmfläche dürfen
+| F. Flügelrossfische (Pegasidae) | ab 200 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-(Carcharhinus und einem Schwimmfläche
+| F. Flötenfische (Fistulariidae) | ab 5 000 l | Mind. 10 Tiere Tiefer Bodengrund |
 
-melanopterus) Wasserstand von nicht
+| F. Trompetenfische (Aulostomidae) | ab 1 000 l | 1-2 Tiere Tiefer Bodengrund |
 
-Weissspitzen- 2 m. Für einengen.
+| F. Schnepfenmesser-fische (Centriscidae) | ab 200 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-riffhai 1-2 Tiere; jedes Intensive
+| F. Geisterpfeifenfische (Solenostomidae) | ab 200 l | Mind. 10 Tiere Tiefer Bodengrund |
 
-(Triaenodin weitere Tier gezeitenähn-
+| F. Pfeifenfische (Syngnathidae) | (Seepferdchen und Seenadeln) | ab 200 l | 1-2 Tiere |
 
-obesus) +20 m2 liche Strömung
+| F. Skorpionsfische (Scorpaenidae) | ab 500 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-____________________________________________________________________
+| F. Sägebarsche (Serranidae) | Arten bis 30 cm Arten bis 60 cm Arten über 60 cm | ab 1 000 l ab 5 000 l ab 10 000 l | Mind. 10 Tiere |
 
-F. Stachelrochen Blauflecken- ab 10 000 l 1-2 Tiere
+| F. Fahnenbarsche (Anthiinae) | ab 1 000 l | Ab 10 Tiere oder Harem Tiefer Bodengrund |
 
-(Dasyatidae) Stechrochen (min 5 m2 jedes weitere
+| F. Seifenbarsche (Grammistinae) | ab 1 000 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-(Taeniura Fläche) Tier + 1 m2
+| F. Zwergbarsche (Pseudochromidae) | ab 500 l | Mind. 10 Tiere |
 
-lymna)
+| F. Mirakelbarsche (Plesiopidae) | ab 500 l | 1-2 Tiere |
 
-____________________________________________________________________
+| F. Fahnenschwänze (Kuhliidae) | ab 1 000 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-Kl. KNOCHENFISCHE (Teleostei)
+| F. Tigerbarsche (Teraponidae) | ab 1 000 l | Mind. 10 Tiere |
 
-____________________________________________________________________
+| F. Großaugenbarsche (Priacanthidae) | ab 1 000 l | 1-2 Tiere |
 
-F. Muränen Arten bis 1 m Länge ab 1 000 l; 1-2 Tiere
+| F. Kardinalbarsche (Apogonidae) | ab 500 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-(Muraenidae) darüber ab 5 000 l jedes weitere
+| F: Torpedobarsche (Malacanthidae) | ab 500 l | Mind. 10 Tiere |
 
-Tier + 20%
+| F. Süßlippen (Haemulidae) | Arten bis 30 cm größere Arten | ab 5 000 l ab 10 000 l | 1-2 Tiere Tiefer Bodengrund |
 
-__________________ _______________
+| F. Schnapper (Lutjanidae) | Arten bis 30 cm Arten bis 60 cm größere Arten | ab 1 000 l ab 5 000 l ab 10 000 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-F. Röhrenaale Mind. 10 Tiere
+| F. Füsiliere (Caesionidae) | ab 1 000 l | Mind. 10 Tiere |
 
-(Heterocongridae) Tiefer
+| F. Scheinschnapper (Nemipteridae) | ab 1 000 l | 1-2 Tiere |
 
-Bodengrund
+| F. Straßenkehrer (Lethrinidae) | ab 20 000 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-__________________ _______________
+| F. Fledermausfische (Ephippidae) | ab 10 000 l | Mind. 10 Tiere |
 
-F. Schlangenaale 1-2 Tiere
+| F. Flossenblätter (Monodactylidae) | ab 1 000 l | 1-2 Tiere |
 
-(Ophichthyidae) Tiefer
+| F. Argusfische (Scatophagidae) | ab 1 000 l | 1-10 Tiere |
 
-Bodengrund
+| F. Meerbarben (Mullidae) | Arten bis 30 cm größere Arten | ab 1 000 l ab 5 000 l | 1-5 Tiere |
 
-____________________________________________________________________
+| F. Kaiserfische (Pomacanthidae) | Arten bis 25 cm größere Arten Zwergkaiser (Centropyge spec.) | ab 5 000 l ab 10 000 l ab 500 l | Einzeln oder paarweise |
 
-F. Eidechsen- Ab 500 l 1-3 Tiere
+| F. Falterfische (Chaetodontidae) | ab 1 000 l | 1-5 Tiere jedes weitere Tier + 20% |
 
-fische
+| F. Büschelbarsche (Cirrhithidae) | Cirrhites pinnulatus | ab 300 l ab 1 000 l | 1-3 Tiere jedes weitere Tier + 20% |
 
-(Synodontidae)
+| F. Beilbauchfische (Pempheridae) | Parapriacanthus spec. | ab 1 000 l ab 500 l | In Gruppen ab 5 Tieren |
 
-____________________________________________________________________
+| F. Riffbarsche (Pomacentridae) | Abudefduf spec. | ab 300 l ab 1 000 l | Gattung Amphiprion und Promnas immer paarweise mit Wirtsanemone |
 
-F. Korallenwelse Kl. ab 1 000 l mindestens
+| F. Lippfische (Labridae) | Arten bis 10 cm Länge Arten bis 20 cm Länge Arten bis 50 cm Länge Größere Arten Napoleon (Cheilinus undulatus) | ab 500 l ab 1 000 l ab 5 000 l ab 10 000 l ab 500 000 l | Paarweise oder in Gruppen ab 5 Tieren |
 
-(Plotosidae) Korallenwels 20 Tiere
+| F. Papageifische (Scaridae) | Arten bis 40 cm Länge Arten bis 80 cm Länge | ab 5 000 l ab 10 000 l | Einzeln oder paarweise |
 
-(Plotosus
+| F. Sandbarsche (Pinguipedidae) | ab 200 l | 1-2 Tiere mit hoher Sandschicht |
 
-lineatus)
+| F. Sandtaucher (Trichonotidae) | ab 200 l | 1-2 Tiere mit hoher Sandschicht |
 
-____________________________________________________________________
+| F. Kieferfische (Opistognathidae) | Ab 200 l | 1-2 Tiere mit hoher Sandschicht |
 
-F. Fühlerfische ab 200 l Mit Ausnahme
+| F. Schleimfische (Bleniidae/tropisch) | ab 300 l | Paarweise oder in Gruppen ab 5 Tieren |
 
-(Antennariidae) Antennarius ab 500 l von
+| F. Dreiflosser (Tripterygiidae) | ab 300 l | Paarweise oder in Gruppen ab 5 Tieren |
 
-commersoni Antennarius
+| F. Leierfische (Callionymidae/tropisch) | ab 300 l | Paarweise |
 
-commersoni
+| F. Grundeln (Gobiidae/tropisch) | ab 300 l | 1-5 Tiere |
 
-____________________________________________________________________
+| F. Pfeilgrundeln (Microdesmidae) | Valencienna spec. | ab 300 l ab 1 000 l | Paarweise ab 2 Paaren |
 
-F. Soldaten- ab 1 000 l mindestens
+| F. Doktorfische (Acanthuridae) und Kaninchenfische (Siganidae) | Arten bis 25 cm Länge Arten bis 50 cm Länge Größere Arten | ab 1 000 l ab 5 000 l ab 10 000 l | 1-3 Tiere jedes weiter Tier + 20% |
 
-fische paarweise
+| F. Halfterfische (Zanclidae) | ab 2 500 l | Einzeln oder paarweise |
 
-(Holocentridae)
+| F. Butte (Bothidae) | Arten bis 30 cm Länge Arten bis 50 cm Länge | ab 1 000 l ab 5 000 l | jedes weitere Tier + 20% große Sandflächen |
 
-____________________________________________________________________
+| F. Hundszungen (Cynoglossidae) | Arten bis 30 cm Länge Arten bis 50 cm Länge | ab 1 000 l ab 5 000 l | 1-3 Tiere; jedes weiter Tier + 20% große Sandflächen |
 
-F. Flügelross- ab 200 l 1-2 Tiere
+| F. Seezungen (Soleidae) | Arten bis 30 cm Länge Arten bis 50 cm Länge | ab 1 000 l ab 5 000 l | 1-3 Tiere; jedes weitere Tier + 20% große Sandflächen |
 
-fische jedes weitere
+| F. Drückerfische (Balistidae) | Arten bis 25 cm Länge Arten bis 50 cm Länge größere Arten | ab 1 000 l ab 5 000 l ab 10 000 l | Einzelhaltung |
 
-(Pegasidae) Tier + 20%
+| F. Feilenfische (Monacanthidae) | Arten bis 10 cm Länge Arten bis 25 cm Länge Arten bis 50 cm Länge größere Arten | ab 500 l ab 1 000 l ab 5 000 l ab 10 000 l | Einzelhaltung |
 
-____________________________________________________________________
+| F. Kofferfische (Ostraciidae) | Arten bis 20 cm Länge Arten bis 40 cm Länge | ab 1 000 l ab 5 000 l | Einzelhaltung |
 
-F. Flötenfische ab 5 000 l Mind. 10 Tiere
+| F. Kugelfische (Tetraodontidae) | Arten bis 10 cm Länge Arten bis 20 cm Länge Arten bis 50 cm Länge Größere Arten | ab 500 l ab 1 000 l ab 5 000 l ab 10 000 l | Einzelhaltung |
 
-(Fistulariidae) Tiefer
+| F. Igelfische (Diodontidae) | Arten bis 20 cm Länge Größere Arten | ab 1 000 l ab 5 000 l | 1-2 Tiere jedes weitere Tier + 20% |
 
-Bodengrund
+### 2.3. Haltungskriterien anderer Arten von Meerwasserfischen
 
-____________________________________________________________________
+Vertreter von unter Punkt 2.2 nicht angeführten Familien, insbesondere solche, die wegen ihrer Größe nicht mehr angeführt werden, dürfen ausschließlich in Großaquarien gehalten werden und sind im Einzelfall zu genehmigen
 
-F. Trompeten- ab 1 000 l 1-2 Tiere
+_________________________________________
 
-fische Tiefer
+1) Angaben zur Wasserhärte: X es wird eine Toleranz von ±5° dGH akzeptiert; X) es wird keine Toleranz nach oben akzeptiert
 
-(Aulostomidae) Bodengrund
+2) Angaben zum ph-Wert: X es wird eine Toleranz von ±0,5 akzeptiert; (X es wird eine Toleranz von ±0,5 akzeptiert; X) es wird eine Toleranz von -0,5 akzeptiert; (X) es wird keine Toleranz akzeptiert
 
-____________________________________________________________________
+3) für längere Verkaufspräsentationen muss für die Einzelhaltung der Betta splendens Männchen bei täglichem halben Wasserwechsel ein Mindestwasservolumen von einem Liter Wasser zur Verfügung stehen. Außerdem sollte eine schutzgebende, stressverhindernde Dekoration wie z. B. Wasserpflanzenbüscheln oder Moorkienholz u.ä. nicht fehlen
 
-F. Schnepfen- ab 200 l 1-2 Tiere
+4) Cichliden sind insbesondere während der Brutpflege aggressiv. Ihnen ist ein gut gegliedertes Becken mit Versteckmöglichkeiten für unterlegene Fische und auch für den Partner einzurichten.
 
-messerfische jedes weitere
-
-(Centriscidae) Tier + 20%
-
-____________________________________________________________________
-
-F. Geister- ab 200 l Mind. 10 Tiere
-
-pfeifenfische Tiefer
-
-(Solenostomidae) Bodengrund
-
-____________________________________________________________________
-
-F. Pfeifenfische (Seepferdchen ab 200 l 1-2 Tiere
-
-(Syngnathidae) und Seenadeln)
-
-____________________________________________________________________
-
-F. Skorpions- ab 500 l 1-2 Tiere
-
-fische jedes weitere
-
-(Scorpaenidae) Tier + 20%
-
-____________________________________________________________________
-
-F. Sägebarsche Arten bis 30 cm ab 1 000 l Mind. 10 Tiere
-
-(Serranidae) Arten bis 60 cm ab 5 000 l
-
-Arten über ab 10 000 l
-
-60 cm
-
-____________________________________________________________________
-
-F. Fahnenbarsche ab 1 000 l Ab 10 Tiere
-
-(Anthiinae) oder Harem
-
-Tiefer
-
-Bodengrund
-
-____________________________________________________________________
-
-F. Seifenbarsche ab 1 000 l 1-2 Tiere
-
-(Grammistinae) jedes weitere
-
-Tier + 20%
-
-____________________________________________________________________
-
-F. Zwergbarsche ab 500 l Mind. 10 Tiere
-
-(Pseudo-
-
-chromidae)
-
-____________________________________________________________________
-
-F. Mirakel- ab 500 l 1-2 Tiere
-
-barsche
-
-(Plesiopidae)
-
-____________________________________________________________________
-
-F. Fahnen- ab 1 000 l 1-2 Tiere
-
-schwänze jedes weitere
-
-(Kuhliidae) Tier + 20%
-
-____________________________________________________________________
-
-F. Tigerbarsche ab 1 000 l Mind. 10 Tiere
-
-(Teraponidae)
-
-____________________________________________________________________
-
-F. Großaugen- ab 1 000 l 1-2 Tiere
-
-barsche
-
-(Priacanthidae)
-
-____________________________________________________________________
-
-F. Kardinal- ab 500 l 1-2 Tiere
-
-barsche jedes weitere
-
-(Apogonidae) Tier + 20%
-
-____________________________________________________________________
-
-F: Torpedo- ab 500 l Mind. 10 Tiere
-
-barsche
-
-(Malacanthidae)
-
-____________________________________________________________________
-
-F. Süßlippen Arten bis 30 cm ab 5 000 l 1-2 Tiere
-
-(Haemulidae) größere Arten ab 10 000 l Tiefer
-
-Bodengrund
-
-____________________________________________________________________
-
-F. Schnapper Arten bis 30 cm ab 1 000 l 1-2 Tiere
-
-(Lutjanidae) Arten bis 60 cm ab 5 000 l jedes weitere
-
-größere Arten ab 10 000 l Tier + 20%
-
-____________________________________________________________________
-
-F. Füsiliere ab 1 000 l Mind. 10 Tiere
-
-(Caesionidae)
-
-____________________________________________________________________
-
-F. Schein- ab 1 000 l 1-2 Tiere
-
-schnapper
-
-(Nemipteridae)
-
-____________________________________________________________________
-
-F. Straßenkehrer ab 20 000 l 1-2 Tiere
-
-(Lethrinidae) jedes weitere
-
-Tier + 20%
-
-____________________________________________________________________
-
-F. Fledermaus- ab 10 000 l Mind. 10 Tiere
-
-fische
-
-(Ephippidae)
-
-____________________________________________________________________
-
-F. Flossen- ab 1 000 l 1-2 Tiere
-
-blätter
-
-(Monodactylidae)
-
-____________________________________________________________________
-
-F. Argusfische ab 1 000 l 1-10 Tiere
-
-(Scatophagidae)
-
-____________________________________________________________________
-
-F. Meerbarben Arten bis 30 cm ab 1 000 l 1-5 Tiere
-
-(Mullidae) größere Arten ab 5 000 l
-
-____________________________________________________________________
-
-F. Kaiserfische Arten bis 25 cm ab 5 000 l Einzeln oder
-
-(Pomacanthidae) größere Arten ab 10 000 l paarweise
-
-Zwergkaiser ab 500 l
-
-(Centropyge
-
-spec.)
-
-____________________________________________________________________
-
-F. Falterfische ab 1 000 l 1-5 Tiere
-
-(Chaetodontidae) jedes weitere
-
-Tier + 20%
-
-____________________________________________________________________
-
-F. Büschel- ab 300 l 1-3 Tiere
-
-barsche Cirrhites ab 1 000 l jedes weitere
-
-(Cirrhithidae) pinnulatus Tier + 20%
-
-____________________________________________________________________
-
-F. Beilbauch- ab 1 000 l In Gruppen ab
-
-fische Parapriacanthus ab 500 l 5 Tieren
-
-(Pempheridae) spec.
-
-____________________________________________________________________
-
-F. Riffbarsche ab 300 l Gattung
-
-(Pomacentridae) Abudefduf spec. ab 1 000 l Amphiprion und
-
-Promnas immer
-
-paarweise mit
-
-Wirtsanemone
-
-____________________________________________________________________
-
-F. Lippfische Arten bis 10 cm ab 500 l Paarweise oder
-
-(Labridae) Länge in Gruppen ab
-
-Arten bis 20 cm ab 1 000 l 5 Tieren
-
-Länge
-
-Arten bis 50 cm ab 5 000 l
-
-Länge
-
-Größere Arten ab 10 000 l
-
-Napoleon ab 500 000 l
-
-(Cheilinus
-
-undulatus)
-
-____________________________________________________________________
-
-F. Papageifische Arten bis 40 cm ab 5 000 l Einzeln oder
-
-(Scaridae) Länge paarweise
-
-Arten bis 80 cm ab 10 000 l
-
-Länge
-
-____________________________________________________________________
-
-F. Sandbarsche ab 200 l 1-2 Tiere mit
-
-(Pinguipedidae) hoher
-
-Sandschicht
-
-____________________________________________________________________
-
-F. Sandtaucher ab 200 l 1-2 Tiere mit
-
-(Trichonotidae) hoher
-
-Sandschicht
-
-____________________________________________________________________
-
-F. Kieferfische Ab 200 l 1-2 Tiere mit
-
-(Opistogna- hoher
-
-thidae) Sandschicht
-
-____________________________________________________________________
-
-F. Schleimfische ab 300 l Paarweise oder
-
-(Bleniidae/ in Gruppen ab
-
-tropisch) 5 Tieren
-
-____________________________________________________________________
-
-F. Dreiflosser ab 300 l Paarweise oder
-
-(Tripterygiidae) in Gruppen ab
-
-5 Tieren
-
-____________________________________________________________________
-
-F. Leierfische ab 300 l Paarweise
-
-(Callionymidae/
-
-tropisch)
-
-____________________________________________________________________
-
-F. Grundeln ab 300 l 1-5 Tiere
-
-(Gobiidae/
-
-tropisch)
-
-____________________________________________________________________
-
-F. Pfeilgrundeln Valencienna ab 300 l Paarweise ab
-
-(Microdesmidae) spec. ab 1 000 l 2 Paaren
-
-____________________________________________________________________
-
-F. Doktorfische Arten bis 25 cm ab 1 000 l 1-3 Tiere
-
-(Acanthuridae) Länge jedes weiter
-
-und Arten bis 50 cm ab 5 000 l Tier + 20%
-
-Kaninchenfische Länge
-
-(Siganidae) Größere Arten ab 10 000 l
-
-____________________________________________________________________
-
-F. Halfterfische ab 2 500 l Einzeln oder
-
-(Zanclidae) paarweise
-
-____________________________________________________________________
-
-F. Butte Arten bis 30 cm ab 1 000 l 1-3 Tiere
-
-(Bothidae) Länge jedes weitere
-
-Arten bis 50 cm ab 5 000 l Tier + 20%
-
-Länge große
-
-Sandflächen
-
-____________________________________________________________________
-
-F. Hundszungen Arten bis 30 cm ab 1 000 l 1-3 Tiere;
-
-(Cynoglossidae) Länge jedes weiter
-
-Arten bis 50 cm ab 5 000 l Tier + 20%
-
-Länge große
-
-Sandflächen
-
-____________________________________________________________________
-
-F. Seezungen Arten bis 30 cm ab 1 000 l 1-3 Tiere;
-
-(Soleidae) Länge ab 5 000 l jedes weitere
-
-Arten bis 50 cm Tier + 20%
-
-Länge große
-
-Sandflächen
-
-____________________________________________________________________
-
-F. Drückerfische Arten bis 25 cm ab 1 000 l Einzelhaltung
-
-(Balistidae) Länge
-
-Arten bis 50 cm ab 5 000 l
-
-Länge
-
-größere Arten ab 10 000 l
-
-____________________________________________________________________
-
-F. Feilenfische Arten bis 10 cm ab 500 l Einzelhaltung
-
-(Monacanthidae) Länge
-
-Arten bis 25 cm ab 1 000 l
-
-Länge
-
-Arten bis 50 cm ab 5 000 l
-
-Länge
-
-größere Arten ab 10 000 l
-
-____________________________________________________________________
-
-F. Kofferfische Arten bis 20 cm ab 1 000 l Einzelhaltung
-
-(Ostraciidae) Länge
-
-Arten bis 40 cm ab 5 000 l
-
-Länge
-
-____________________________________________________________________
-
-F. Kugelfische Arten bis 10 cm ab 500 l Einzelhaltung
-
-(Tetraodontidae) Länge
-
-Arten bis 20 cm ab 1 000 l
-
-Länge
-
-Arten bis 50 cm ab 5 000 l
-
-Länge
-
-Größere Arten ab 10 000 l
-
-____________________________________________________________________
-
-F. Igelfische Arten bis 20 cm ab 1 000 l 1-2 Tiere
-
-(Diodontidae) Länge jedes weitere
-
-Größere Arten ab 5 000 l Tier + 20%
-
-____________________________________________________________________
-
-2.3. Haltungskriterien anderer Arten von Meerwasserfischen Vertreter von unter Punkt 2.2 nicht angeführten Familien, insbesondere solche, die wegen ihrer Größe nicht mehr angeführt werden, dürfen ausschließlich in Großaquarien gehalten werden und sind im Einzelfall zu genehmigen
-
-____________________________________________________________________
-
-*1) Angaben zur Wasserhärte: X es wird eine Toleranz von ±5° dGH akzeptiert; X) es wird keine Toleranz nach oben akzeptiert *2) Angaben zum ph-Wert: X es wird eine Toleranz von ±0,5 akzeptiert; (X es wird eine Toleranz von ±0,5 akzeptiert; X) es wird eine Toleranz von -0,5 akzeptiert; (X) es wird keine Toleranz akzeptiert
-
-*3) für längere Verkaufspräsentationen muss für die Einzelhaltung der Betta splendens Männchen bei täglichem halben Wasserwechsel ein Mindestwasservolumen von einem Liter Wasser zur Verfügung stehen. Außerdem sollte eine schutzgebende, stressverhindernde Dekoration wie z.B. Wasserpflanzenbüscheln oder Moorkienholz u.ä. nicht fehlen *4) Cichliden sind insbesondere während der Brutpflege aggressiv. Ihnen ist ein gut gegliedertes Becken mit Versteckmöglichkeiten für unterlegene Fische und auch für den Partner einzurichten. *5) Entscheidend ist im Bezug auf die Härte die genügend hohe Carbonhärte und dass der pH-Wert nicht unter pH = 7.0 fällt.
+5) Entscheidend ist im Bezug auf die Härte die genügend hohe Carbonhärte und dass der pH-Wert nicht unter pH = 7.0 fällt.
