@@ -34,6 +34,8 @@ A1A, A1B, J3E
 
 7000-7100 kHz Pex 1 A,B,C,D SAT
 
+7100-7200 kHz S 1 A, B
+
 10100-10150 kHz S 1 A,B
 
 14000-14350 kHz Pex 1 A,B,C,D SAT: 14000-
@@ -54,21 +56,19 @@ note *1) Fußnote *1)
 
 144-146 MHz Pex 1 A,B,C,D SAT
 
-430-439,1 MHz P 1 A,B ISM-Bereich
+430-439,1 MHz P 1 A, B ISM-Bereich
 
-433,05-
+433,05-434,79 MHz
 
-434,79 MHz;
+3 A SAT: 435-438 MHz
 
-3 A SAT: 435-
+Weitere
 
-438 MHz;
+Bestimmungen:
 
-Einschränkungen
+siehe Fußnoten
 
-siehe
-
-Fußnote *2)
+*2) und *3)
 
 439,1-440 MHz S 1,3 nur
 
@@ -172,28 +172,50 @@ SAT
 
 - - Fußnote *1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
 
-Einsatzgebiet:
+Einsatzgebiet für Amateurfunkstellen an festen Standorten:
 
-Ein Sendebetrieb ist nur an festen Standorten in den nachstehenden
+ein Sendebetrieb an festen Standorten ist nur in den nachstehenden
 
 Gebieten zulässig:
 
-Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Fernsehsender-Standorten Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellen Sender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Niederösterreich und Oberösterreich westlich der Verbindungslinie zwischen den Fernsehsender-Standorten Freistadt - Erla - Maria Neustift - Altenmarkt/Enns.
+Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Standorten der Fernsehsender- Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellensender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Niederösterreich und Oberösterreich westlich der Verbindungslinie zwischen den Standorten der Fernsehsender Freistadt – Erla – Maria Neustift – Altenmarkt/Enns.
 
-Zulässige technische Merkmale:
+Einsatzgebiet bei Mobilbetrieb:
 
-Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive Packet Radio)
+Ein Sendebetrieb von mobilen oder portablen Amateurfunkstellen ist
+
+nur in den nachstehenden Gebieten zulässig:
+
+Vorarlberg, Tirol, Kärnten, Salzburg und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Standorten der Fernsehsender- Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellensender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Oberösterreich und Steiermark westlich und südlich der Verbindungslinie zwischen den Standorten der Fernsehsender Vorderweissenbach – Linz 1 Lichtenberg – Erla – Maria Neustift – Altenmarkt/Enns – Hieflau/Buchegg – Semmering/Sonnwendstein. Zulässige technische Merkmale für feste und mobile
+
+Amateurfunkstellen:
+
+Sendearten: A1A, J2B, J2D, F1B, F1D, F2D, F3E, und J3E (inklusive Packet Radio)
 
 Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt
 
-Sendeantenne(n): drehbare Richtantenne(n),
+Zusätzliche technische Merkmale bei Mobilbetrieb:
 
-horizontal polarisiert;
+Sendeantenne(n): Länge des Strahlers maximal Lambda/4
 
-Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
+Betriebliche Bestimmungen:
 
-Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme sind der örtlich zuständigen Funküberwachung anzuzeigen.
+Der Betrieb von Relaisfunkstellen und Bakenfunkstellen ist mit einer äquivalenten Strahlungsleistung von maximal 10 Watt ERP zulässig. Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme von Amateurfunkstellen im Frequenzbereich 50-52 MHz sind der örtlich zuständigen Funküberwachung anzuzeigen.
 
-Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der störenden Amateurfunkstelle veranlassen zu können.
+Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der Amateurfunkstelle veranlassen zu können.
 
 - - Fußnote *2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
+
+- - Fußnote *3) Im Frequenzbereich 430-439,1 MHz ist der Betrieb von Amateurfunkstellen mit den Leistungsstufen C und D für den Erde-Mond-Erde- und den Meteorscatter-Betrieb für Inhaber von Amateurfunkbewilligungen der Bewilligungsklasse 1 unter den nachfolgenden Bedingungen zulässig:
+
+Zulässige technische Merkmale:
+
+Sendeantenne(n): Nur Richtantennen mit einem Gewinn von mindestens
+
+15 dBd
+
+Betriebliche Bestimmungen:
+
+Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme von Amateurfunkstellen im Frequenzbereich 430-439,1 MHz für den Erde-Mond-Erde- und den Meteorscatter-Betrieb sind der örtlich zuständigen Funküberwachung anzuzeigen.
+
+Der Bewilligungsinhaber/Stationsverantwortliche muss während des Erde-Mond-Erde- bzw. des Meteorscatter-Betriebs jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der Amateurfunkstelle veranlassen zu können.
