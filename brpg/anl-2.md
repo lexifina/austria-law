@@ -14,7 +14,7 @@ hat bei der Berufsreifeprüfungskommission an dieser Schule gemäß dem Bundesge
 
 ## bestanden / nicht bestanden 1)
 
-Die Leistungen bei den Teilprüfungen wurden, sofern diese nicht gemäß § 3 Abs. 2 des Bundesgesetzes über die Berufsreifeprüfung entfallen sind oder gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung anerkannt wurden, wie folgt beurteilt:
+Die Leistungen bei den Teilprüfungen wurden, sofern diese nicht gemäß § 3 Abs. 2 des Bundesgesetzes über die Berufsreifeprüfung entfallen sind oder gemäß § 8b des Bundesgesetzes über die Berufsreifeprüfung anerkannt wurden, wie folgt beurteilt:
 
 | Teilprüfungen | Beurteilung(en)/Entfall/Anerkennung 3) |
 
