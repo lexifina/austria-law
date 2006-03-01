@@ -754,9 +754,9 @@ Gemeinde: Ferndorf
 
 Katastralgemeinde: Ferndorf (75202)
 
-Grundstücksnummern: 818, 819, 821, 824/2, 824/3,
+Grundstücksnummern: 818, 819, 821, 824/2, 824/3, 827/2,
 
-836/1, 836/4, 840, 1431/5
+836/1, 836/2, 836/4, 840
 
 ____________________________________________________________________
 
@@ -768,11 +768,13 @@ Datum der Altlastausweisung: 7.11.2000
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 4.5.2001
+Datum der
+
+Prioritätenklassifizierung: 1.3.2006
 
 ____________________________________________________________________
 

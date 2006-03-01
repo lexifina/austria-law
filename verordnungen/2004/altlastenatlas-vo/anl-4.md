@@ -418,9 +418,7 @@ Gemeinde: Marchtrenk
 
 Katastralgemeinde: Marchtrenk (51216)
 
-Grundstücksnummern: 821/4, 826, 828, 832/1, 832/5,
-
-3319/8
+Grundstücksnummern: 832/5
 
 ____________________________________________________________________
 
@@ -436,7 +434,9 @@ Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 13.2.2003
+Datum der
+
+Prioritätenklassifizierung: 13.2.2003
 
 ____________________________________________________________________
 
@@ -530,11 +530,13 @@ Datum der Altlastausweisung: 22.3.1994
 
 ____________________________________________________________________
 
-Prioritätenklasse: 1
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 24.1.1995
+Datum der
+
+Prioritätenklassifizierung: 1.3.2006
 
 ____________________________________________________________________
 
@@ -1058,7 +1060,7 @@ ____________________________________________________________________
 
 ____________________________________________________________________
 
-ALTLAST O33: Rohrbacher Lederfabrik Josef Pöschl`s Söhne
+ALTLAST O33: Rohrbacher Lederfabrik
 
 ____________________________________________________________________
 
@@ -1068,7 +1070,7 @@ Gemeinde: Rohrbach in Oberösterreich
 
 Katastralgemeinde: Rohrbach (47320)
 
-Grundstücksnummern: .53
+Grundstücksnummern: .53/1, .53/2, .53/3, 3427, 3428
 
 ____________________________________________________________________
 
@@ -1080,11 +1082,13 @@ Datum der Altlastausweisung: 5.11.1996
 
 ____________________________________________________________________
 
-Prioritätenklasse: -
+Prioritätenklasse: saniert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: -
+Datum der
+
+Prioritätenklassifizierung: 1.3.2006
 
 ____________________________________________________________________
 
@@ -1770,33 +1774,7 @@ ____________________________________________________________________
 
 ____________________________________________________________________
 
-ALTLAST O52: Stapfinger Grube
-
-____________________________________________________________________
-
-Bezirk: Braunau am Inn
-
-Gemeinde: Pischelsdorf am Engelbach
-
-Katastralgemeinde: Humertsham (40111)
-
-Grundstücksnummern: 709
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 28.1.2002
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 14.4.2003
+ALTLAST 052: (Anm.: aufgehoben durch BGBl. II Nr. 73/2006)
 
 ____________________________________________________________________
 
@@ -2148,11 +2126,13 @@ Datum der Altlastausweisung: 22.12.2003
 
 ____________________________________________________________________
 
-Prioritätenklasse: -
+Prioritätenklasse: 3
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: -
+Datum der
+
+Prioritätenklassifizierung: 1.3.2006
 
 ____________________________________________________________________
 
@@ -2212,11 +2192,13 @@ Datum der Altlastausweisung: 15.9.2004
 
 ____________________________________________________________________
 
-Prioritätenklasse: -
+Prioritätenklasse: 3
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: -
+Datum der
+
+Prioritätenklassifizierung: 1.3.2006
 
 ____________________________________________________________________
 
@@ -2232,7 +2214,7 @@ Gemeinde: Linz
 
 Katastralgemeinde: Urfahr (45212)
 
-Grundstücksnummern: 650/1
+Grundstücksnummern: 951
 
 ____________________________________________________________________
 
@@ -2351,5 +2333,39 @@ ____________________________________________________________________
 Datum der
 
 Prioritätenklassifizierung: 1.6.2005
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+ALTLAST O70: Trilager Lederfabrik
+
+____________________________________________________________________
+
+Bezirk: Rohrbach
+
+Gemeinde: Rohrbach in Oberösterreich
+
+Katastralgemeinde: Rohrbach (47320)
+
+Grundstücksnummern: 47/2, 3424, 3426
+
+____________________________________________________________________
+
+Art der Altlast: Altstandort
+
+____________________________________________________________________
+
+Datum der Altlastausweisung: 1.3.2006
+
+____________________________________________________________________
+
+Prioritätenklasse: 2
+
+____________________________________________________________________
+
+Datum der
+
+Prioritätenklassifizierung: 1.3.2006
 
 ____________________________________________________________________
