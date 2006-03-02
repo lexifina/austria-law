@@ -30,9 +30,13 @@ Teil 1
 
 - 13. Verordnung (EG) Nr. 2065/2003 vom 10. November 2003 über Raucharomen zur tatsächlichen oder beabsichtigten Verwendung in oder auf Lebensmitteln (ABl. Nr. L 309 vom 26. November 2003);
 
-- 14. Verordnung (EG) Nr. 1935/2004 vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (ABl. Nr. L 338 vom 13. November 2004), soweit diese nicht im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 - UWG, BGBl. Nr. 448/1984, zu vollziehen ist;
+- 14. Verordnung (EG) Nr. 608/2004 vom 31. März 2004 über die Etikettierung von Lebensmitteln und Lebensmittelzutaten mit Phytosterin-, Phytosterinester-, Phytostanol- und/oder Phytostanolesterzusatz (ABl. Nr. L 97 vom 1. April 2004);
 
-- 15. Verordnung (EG) Nr. 37/2005 vom 12. Jänner 2005 zur Überwachung der Temperaturen von tiefgefrorenen Lebensmitteln in Beförderungsmitteln sowie Einlagerungs- und Lagereinrichtungen (ABl. Nr. L 10 vom 13. Jänner 2005).
+- 15. Verordnung (EG) Nr. 1935/2004 vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (ABl. Nr. L 338 vom 13. November 2004), soweit diese nicht im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 - UWG, BGBl. Nr. 448/1984, zu vollziehen ist;
+
+- 16. Verordnung (EG) Nr. 37/2005 vom 12. Jänner 2005 zur Überwachung der Temperaturen von tiefgefrorenen Lebensmitteln in Beförderungsmitteln sowie Einlagerungs- und Lagereinrichtungen (ABl. Nr. L 10 vom 13. Jänner 2005);
+
+- 17. Verordnung (EG) Nr. 1895/2005 vom 18. November 2005 über die Beschränkung der Verwendung bestimmter Epoxyderivate in Materialien und Gegenständen, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (ABl. Nr. L 302 vom 19. November 2005).
 
 Teil 2
 
