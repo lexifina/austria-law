@@ -4,6 +4,18 @@ Lebensmittel pflanzlicher Herkunft
 
 (Anm.: Tabelle mit vier Spalten wird nicht dargestellt!)
 
+Tabelle mit vier Spalten wird nicht dargestellt, es wird auf das PDF-Format im RIS verwiesen:
+
+Bundesgesetzblatt II Nr. 441/2002
+
+Bundesgesetzblatt II Nr. 552/2003
+
+Bundesgesetzblatt II Nr. 434/2004
+
+Bundesgesetzblatt II Nr. 166/2005
+
+Bundesgesetzblatt II Nr. 130/2006
+
 Lebensmittel pflanzlicher Herkunft
 
 ____________________________________________________________________
