@@ -4,47 +4,51 @@ Von § 4 ausgenommene Werkstoffe und Bauteile
 
 ____________________________________________________________________
 
-Anwendungsbereich Zu kennzeichnen
+Werkstoffe und Bauteile Anwendungs- Zu kennzeichnen
 
-Werkstoffe und Bauteile und Befristung oder auf andere
+bereich und oder auf andere
 
-der Ausnahme Weise kenntlich
+Befristung der Weise kenntlich
 
-zu machen (§ 4
+Ausnahme zu machen (§ 4
 
 Abs. 3)
 
 ____________________________________________________________________
 
-Blei als Bestandteil einer Legierung
+Blei als Bestandteil einer
 
-1. Stahl für
-
-Bearbeitungszwecke und
-
-feuerverzinkter Stahl mit
-
-einem Bleianteil von bis zu
-
-0,35 Gewichtsprozent
+Legierung
 
 ____________________________________________________________________
 
-2. a) Aluminium für 1. Juli 2005
+1. Stahl für Bearbeitungszwecke
 
-Bearbeitungszwecke mit
+und feuerverzinkter Stahl
 
-einem Bleianteil von bis
+mit einem Bleianteil von bis
 
-zu 2 Gewichtsprozent
+zu 0,35 Gewichtsprozent
 
-b) Aluminium für 1. Juli 2008
+____________________________________________________________________
 
-Bearbeitungszwecke mit
+2. a) Aluminium für 1. Juli 2008
 
-einem Bleianteil von
+Bearbeitungszwecke mit einem
 
-1 Gewichtsprozent
+Bleianteil von bis zu
+
+1,5 Gewichtsprozent
+
+____________________________________________________________________
+
+2. b) Aluminium für
+
+Bearbeitungszwecke mit einem
+
+Bleianteil von bis zu
+
+0,4 Gewichtsprozent
 
 ____________________________________________________________________
 
@@ -56,45 +60,25 @@ Bleianteil von bis zu
 
 ____________________________________________________________________
 
-4. Blei-/Bronze-Lagerschalen
-
-und -Buchsen
+4. Lagerschalen und –buchsen 1. Juli 2008
 
 ____________________________________________________________________
 
-Blei und Bleiverbindungen in Bauteilen
+Blei und Bleiverbindungen in
+
+Bauteilen
 
 ____________________________________________________________________
 
-5. Batterien ×
+5. Batterien X
 
 ____________________________________________________________________
 
-6. Schwingungsdämpfer ×
+6. Schwingungsdämpfer X
 
 ____________________________________________________________________
 
-7. Auswuchtgewichte Vor dem ×
-
-1. Juli 2003
-
-typgenehmigte
-
-Fahrzeuge und
-
-Auswuchtgewichte,
-
-die zur Wartung
-
-dieser Fahrzeuge
-
-bestimmt sind:
-
-1. Juli 2005
-
-____________________________________________________________________
-
-8. Vulkanisierungsmittel und 1. Juli 2005
+7. a) Vulkanisierungsmittel und 1. Juli 2006
 
 Stabilisatoren für
 
@@ -102,39 +86,27 @@ Elastomere in Anwendungen
 
 der Flüssigkeitshandhabung
 
-und der Kraftübertragung
+und der Kraftübertragung mit
+
+einem Bleianteil von bis zu
+
+0,5 Gewichtsprozent
 
 ____________________________________________________________________
 
-9. Stabilisator in 1. Juli 2005
+7. b) Haftvermittler für
 
-Schutzanstrichen
+Elastomere in Anwendungen
 
-____________________________________________________________________
+der Kraftübertragung mit
 
-10. Kohlebürsten für Vor dem
+einem Bleianteil von bis zu
 
-Elektromotoren 1. Juli 2003
-
-typgenehmigte
-
-Fahrzeuge und
-
-Kohlebürsten für
-
-Elektromotoren,
-
-die zur Wartung
-
-dieser Fahrzeuge
-
-bestimmt sind:
-
-1. Jänner 2005
+0,5 Gewichtsprozent
 
 ____________________________________________________________________
 
-11. Lötmittel in elektronischen × *1)
+8. Lötmittel in elektronischen X *1)
 
 Leiterplatten und sonstigen
 
@@ -142,57 +114,59 @@ elektrischen Anwendungen
 
 ____________________________________________________________________
 
-12. Kupfer in Bremsbelägen mit Vor dem ×
+9. Kupfer in Reibmaterialien 1. Juli 2007 X
 
-einem Bleianteil von mehr 1. Juli 2003
+der Bremsbeläge mit einem
 
-als 0,5 Gewichtsprozent typgenehmigte
+Bleianteil von über
 
-Fahrzeuge und
-
-Wartung dieser
-
-Fahrzeuge:
-
-1. Juli 2004
+0,4 Gewichtsprozent
 
 ____________________________________________________________________
 
-13. Ventilsitze Motortypen, die
+10. Ventilsitze Für
 
-vor dem 1. Juli
+Motortypen,
 
-2003 entwickelt
+die vor dem
 
-wurden: 1. Juli
+1. Juli 2003
 
-2006
+entwickelt
+
+wurden:
+
+1. Juli 2007
 
 ____________________________________________________________________
 
-14. Elektrische Bauteile, die × *2) (für
+11. Elektrische Bauteile, die X *1) (für
 
 Blei gebunden in einer andere als
 
-Glas- oder Keramik-Matrix piezoelektri-
+Glas- oder Keramikmatrix piezoelek-
 
-enthalten, ausgenommen Glas sche Bauteile
+enthalten, ausgenommen Glas trische
 
-in Glühlampen und die in Motoren)
+in Glühlampen und die Glasur Bauteile in
 
-Glasur von Zündkerzen
-
-____________________________________________________________________
-
-15. Glas in Glühlampen und 1. Jänner 2005
-
-Glasur von Zündkerzen
+von Zündkerzen Motoren)
 
 ____________________________________________________________________
 
-16. Pyrotechnische 1. Juli 2007
+12. Pyrotechnische Auslösegeräte Vor dem 1. Juli
 
-Auslösegeräte
+2006 typgenehmigte
+
+Fahrzeuge und
+
+Ersatzauslöse-
+
+geräte für
+
+diese
+
+Fahrzeuge
 
 ____________________________________________________________________
 
@@ -200,11 +174,21 @@ Sechswertiges Chrom
 
 ____________________________________________________________________
 
-17. Korrosionsschutzschichten 1. Juli 2007
+13. a) Korrosionsschutzschichten 1. Juli 2007
 
 ____________________________________________________________________
 
-18. Absorptionskühlschränke in ×
+13. b) Korrosionsschutzschichten 1. Juli 2008
+
+für Schrauben und Muttern zur
+
+Befestigung von Teilen des
+
+Fahrzeuggestells
+
+____________________________________________________________________
+
+14. Absorptionskühlschränke in X
 
 Wohnmobilen
 
@@ -214,64 +198,70 @@ Quecksilber
 
 ____________________________________________________________________
 
-19. Entladungslampen und ×
+15. Entladungslampen und X
 
 Instrumententafelanzeigen
 
 ____________________________________________________________________
 
-Cadmium
+Kadmium
 
 ____________________________________________________________________
 
-20. Dickschichtpasten 1. Juli 2006
+16. Dickschichtpasten 1. Juli 2006
 
 ____________________________________________________________________
 
-21. Batterien für 31. Dezember ×
+17. Batterien und Akkumulatoren Nach dem X
 
-Elektrofahrzeuge 2005; nach dem
+für Elektrofahrzeuge 31. Dezember
 
-31. Dezember 2005
+2008 dürfen
 
-dürfen Nickel-
+NiCd-Batterien
 
-Cadmium(NiCd)-
+nur noch als
 
-Batterien nur
+Ersatzteile
 
-noch als
+für Fahrzeuge
 
-Ersatzteile für
+in Verkehr
 
-Fahrzeuge in
+gebracht
 
-Verkehr gebracht
+werden, die
 
-werden, die vor
+vor diesem
 
-diesem Datum auf
+Datum in
 
-den Markt
+Verkehr
 
-gekommen sind.
+gebracht
+
+wurden.
+
+____________________________________________________________________
+
+18. Optische Komponenten in 1. Juli 2007 X
+
+Glasmatrizes für
+
+Fahrerunterstützungssysteme
 
 ____________________________________________________________________
 
 Anmerkungen:
 
-- - Ein Höchstkonzentrationswert von bis zu 0,1 Gewichtsprozent Blei, sechswertigem Chrom und Quecksilber je homogenem Werkstoff und 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff ist zulässig, sofern diese Stoffe nicht absichtlich hinzugefügt wurden *3).
+– Ein Höchstkonzentrationswert von bis zu 0,1 Gewichtsprozent Blei,
 
-- - Ein Höchstkonzentrationswert von bis zu 0,4 Gewichtsprozent Blei in Aluminium ist zulässig, sofern dieses nicht absichtlich hinzugefügt wurde *3).
+sechswertigem Chrom und Quecksilber je homogenem Werkstoff und bis zu 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff ist zulässig.
 
-- - Ein Höchstkonzentrationswert von bis zu 0,4 Gewichtsprozent Blei in Kupfer für Reibmaterialien in Bremsbelägen ist bis zum 1. Juli 2007 zulässig, sofern dieses nicht absichtlich hinzugefügt wurde *3).
+– Die Wiederverwendung von Werkstoffen und Bauteilen, die zum Zeitpunkt des Auslaufens einer sie betreffenden Ausnahme bereits in Verkehr waren, ist uneingeschränkt zulässig.
 
-- - Die Wiederverwendung von Fahrzeugteilen, die zum Zeitpunkt des Auslaufens einer Ausnahme bereits in Verkehr waren, ist uneingeschränkt zulässig (fällt nicht unter § 4 Abs. 1).
+– Nach dem 1. Juli 2003 in Verkehr gebrachte Ersatzteile, die für
 
-- - Dieselben Ausnahmen gelten bis zum 1. Juli 2007 auch für neue Ersatzteile, die zur Reparatur *4) von Teilen von Fahrzeugen bestimmt sind, die von den Bestimmungen des § 4 Abs. 1 ausgenommen sind.
+vor dem 1. Juli 2003 in Verkehr gebrachte Fahrzeuge verwendet werden, sind von den Bestimmungen des § 4 Abs. 1 ausgenommen. Dies gilt nicht für Auswuchtgewichte, Kohlebürsten für Elektromotoren und Bremsbeläge.
 
-____________________________________________________________________ *1) Demontage, wenn im Zusammenhang mit dem Eintrag 14 ein durchschnittlicher Schwellenwert von 60 Gramm je Fahrzeug überschritten wird. Elektronische Einrichtungen, die nicht vom Hersteller bei der Fertigung eingebaut wurden, werden bei der Anwendung dieser Klausel nicht berücksichtigt.
-
-*2) Demontage, wenn im Zusammenhang mit dem Eintrag 11 ein durchschnittlicher Schwellenwert von 60 Gramm je Fahrzeug überschritten wird. Elektronische Einrichtungen, die nicht vom Hersteller bei der Fertigung eingebaut wurden, werden bei der Anwendung dieser Klausel nicht berücksichtigt.
-
-*3) “Absichtlich hinzugefügt” bedeutet “bewusst in der Zusammensetzung eines Werkstoffs oder Bauteils verwendet, in dem sein Vorhandensein im Endprodukt erwünscht ist, um eine bestimmte Eigenschaft, ein bestimmtes Aussehen oder eine bestimmte Qualität zu erzielen”. Die Verwendung von verwertetem Material als Rohstoff für den Hersteller neuer Erzeugnisse, bei dem ein gewisser Anteil des verwerteten Materials Anteile von reglementierten Metallen enthalten kann, wird nicht als absichtlich hinzugefügt angesehen. *4) Diese Klausel gilt für Ersatzteile und nicht für Bauteile, die zur normalen Wartung der Fahrzeuge bestimmt sind. Sie gilt nicht für Auswuchtgewichte, Kohlebürsten für Elektromotoren und Bremsbeläge, da diese Bauteile durch besondere Einträge abgedeckt sind.
+____________________________________________________________________ *1) Die Demontage, die grundsätzlich für zu kennzeichnende Werkstoffe und Bauteile verpflichtend ist, kann entfallen, wenn im Zusammenhang mit den Einträgen 8 und 11 ein durchschnittlicher Schwellenwert von jeweils 60 Gramm pro Fahrzeug nicht überschritten wird. Elektronische Geräte, die nicht vom Hersteller in der Produktionsanlage installiert werden, sind von der Anwendung dieser Klausel ausgenommen.
