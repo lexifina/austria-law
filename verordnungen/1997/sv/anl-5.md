@@ -72,6 +72,12 @@ sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie 
 
 V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
 
+2C-I
+
+2C-T-2
+
+2C-T-7
+
 MBDB
 
 MDE
@@ -79,6 +85,8 @@ MDE
 4-MTA
 
 PMMA
+
+TMA-2
 
 THCA
 
@@ -90,4 +98,4 @@ Suchtgifte
 
 die Salze der unter V.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 
-sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
+sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt.
