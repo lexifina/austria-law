@@ -58,8 +58,6 @@ Desomorphin 20,0
 
 Dextromoramid 10,0
 
-Diacetylmorphin, Heroin 5,0
-
 Diampromid 24,0
 
 Diethylthiambuten 10,0
@@ -258,8 +256,6 @@ Amphetamin 10,0
 
 Buprenorphin 1,0
 
-2C-B 1,0
-
 Dexamphetamin 10,0
 
 Delta-9-Tetrahydrocannabinol und dessen
@@ -303,6 +299,14 @@ N-Äthyl MDA 30,0
 Brolamfetamin, DOB 1,0
 
 Cathinon 4,0
+
+2C-B 12,0
+
+2C-I 12,0
+
+2C-T-2 12,0
+
+2C-T-7 12,0
 
 DET 3,0
 
@@ -367,3 +371,5 @@ und deren stereochemischen Varianten 20,0
 THCA 40,0
 
 TMA 30,0
+
+TMA-2 18,0
