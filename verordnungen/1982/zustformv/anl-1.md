@@ -4,7 +4,7 @@ Für die Formulare 1 (Verständigung über die Hinterlegung eines Schriftstücke
 
 - - Die Formulare haben eine Lochung mit einem Durchmesser von 6 mm (± 0,5 mm) aufzuweisen. Das Lochmittel befindet sich 80 mm (± 0,5 mm) unterhalb der oberen Papierkante in einem Abstand von 12 mm (± 1 mm) vom linken Papierrand;
 
-- - Der linke Papierrand und die obere Papierkante der Formulare haben eine Abschrägung aufzuweisen. Die Abschrägung ist durch Wegstanzen der linken oberen Ecke des Formulares vorzunehmen, wobei von dieser Ecke jeweils 10 mm nach rechts und nach unten gemessen wird.
+- - Der linke Papierrand und die obere Papierkante der Formulare haben eine Abschrägung aufzuweisen. Die Abschrägung ist durch Wegstanzen der linken oberen Ecke des Formulars vorzunehmen, wobei von dieser Ecke jeweils 10 mm nach rechts und nach unten gemessen wird.
 
 ## (Vorderseite)
 
