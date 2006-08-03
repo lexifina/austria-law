@@ -10,7 +10,7 @@ Teil 1
 
 - 3. Verordnung (EWG) Nr. 2377/90 vom 26. Juni 1990 zur Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Tierarzneimittelrückstände in Nahrungsmitteln tierischen Ursprungs (ABl. Nr. L 224 vom 18. August 1990), soweit diese nicht in den Geltungsbereich des Arzneimittelgesetzes, BGBl. Nr. 185/1983, oder des Tierarzneimittelkontrollgesetzes - TAKG, BGBl. I Nr. 28/2002, fällt;
 
-- 4. Verordnung (EWG) Nr. 2082/92 vom 14. Juli 1992 über Bescheinigungen besonderer Merkmale von Agrarerzeugnissen und Lebensmitteln (ABl. Nr. L 208 vom 24. Juli 1992);
+- 4. Verordnung (EG) Nr. 509/2006 vom 20. März 2006 über die garantiert traditionellen Spezialitäten bei Agrarerzeugnissen und Lebensmitteln (ABl. Nr. L 93 vom 31. März 2006);
 
 - 5. Verordnung (EWG) Nr. 315/93 vom 8. Februar 1993 zur Festlegung von gemeinschaftlichen Verfahren zur Kontrolle von Kontaminanten in Lebensmitteln (ABl. Nr. L 37 vom 13. Februar 1993);
 
