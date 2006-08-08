@@ -1,81 +1,103 @@
-Anlage 7
+### Anlage 7
 
-------------
+## Etikett
 
-Etikett
+### A. Vorgeschriebene Angaben
 
-A. Vorgeschriebene Angaben
+- 1. „EG-Norm“ und bei Verwendung des Etikettes als Pflanzenpass gemäß § 17 des Pflanzenschutzgesetzes 1995 „EG-Pflanzenpass“;
 
-- 1. „EG-Norm'' oder - bei Verwendung eines Etiketts im Sinne der Richtlinie 92/105/EWG der Kommission über eine begrenzte Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse oder anderen Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe, zur Festlegung des Verfahrens über ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe (ABl. Nr. L 4 vom 8. Jänner 1993, S. 22) - „EG-Pflanzenpaß'';
+- 2. Erzeugerland;
 
-- 2. Name und Anschrift des für die Verschließung Verantwortlichen oder dessen Kennummer;
+- 3. Anerkennungs- oder Kontrollstelle und Mitgliedstaat oder deren Initialen;
 
-- 3. Anerkennungs- oder Kontrollstelle und Mitgliedstaat;
+- 4. Name und Anschrift des für die Verschließung Verantwortlichen oder dessen Kennnummer;
 
-- 4. Bezugsnummer der Partie;
+- 5. Planzenart: „Vitis L.“;
 
-- 5. Sorte und gegebenenfalls Klon - bei Veredlungen von Unterlagen und Edelreisern;
+- 6. Art des Vermehrungsgutes;
 
-- 6. Kategorie;
+- 7. Kategorie;
 
-- 7. Erzeugerland;
+- 8. Sorte und gegebenenfalls Klon – bei Veredlungen sind diese Angaben für Unterlage und Edelreiser erforderlich;
 
-- 8. Menge.
+- 9. Bezugsnummer der Partie;
 
-B. Zulässige zusätzliche Angaben bei Basisvermehrungsgut und Zertifiziertem Vermehrungsgut
+- 10. Menge;
 
-Edelreiser:
+- 11. Länge – nur bei Schnittreben, wobei sich diese Angabe auf die Mindestlänge der Reben der betreffenden Partie zu beziehen hat;
 
-„Die Ausgangspflanzen wurden von ........... (Stelle) phytosanitär
+- 12. Erntejahr, wobei diese Angabe auch durch eine vierstellige durch Hervorhebung gekennzeichnete Jahreszahl im Rahmen der Z 3 ausgeführt werden kann.
 
-geprüft und frei von den folgenden Pathogenen befunden:
+### B. Mindestanforderungen
 
-Pathogen ...................... Methode .............................
+Das Etikett hat folgenden Anforderungen zu entsprechen:
 
-...................... .............................
+- 1. es hat unverwischbar gedruckt und deutlich lesbar zu sein;
 
-...................... ...........................''
+- 2. es hat an gut sichtbarer Stelle angebracht zu sein;
 
-„Der Edelreisklon ist ein Subklon aus dem Klon ............., der
+- 3. die vorgeschriebenen Angaben dürfen nicht durch andere Angaben oder Bildzeichen verdeckt oder getrennt werden;
 
-von ........... (Züchter) in einer ... (Zahl)-stufigen
+- 4. die vorgeschriebenen Angaben sind im gleichen Sichtfeld anzubringen.
 
-Nachkommenschaftsprüfung geprüft wurde.''
+### C. Ausnahmen bei kleinen Mengen für den Endabnehmer:
 
-Unterlagen:
+- 1. Mehr als 1 Stück:
 
-„Die Ausgangspflanzen wurden von ........... (Stelle) phytosanitär
+Die für das Etikett vorgeschriebene Angabe gemäß lit. A Z 10 hat zu lauten: „Genaue Stückzahl je Packung oder Bündel“;
 
-geprüft und frei von den folgenden Pathogenen befunden:
+- 2. Einzelreben:
 
-Pathogen ...................... Methode .............................
+Folgende Angaben gemäß lit. A sind nicht erforderlich:
 
-...................... .............................
+„6 Art des Vermehrungsgutes“
 
-...................... ...........................''
+„7 Kategorie“
 
-„Die Leistungsfähigkeit des Unterlagenklons wurde von ..........
+„9 Bezugsnummer der Partie“
 
-(Züchter) in einer ... (Zahl)-stufigen Nachkommenschaftsprüfung
+„10 Menge“
 
-geprüft.''
+„11 Länge“
 
-Die Prüfungen müssen dem Stand der Wissenschaft und der Technik entsprechen und von autorisierten Untersuchungsanstalten oder unter deren Aufsicht durchgeführt worden sein.
+„12 Erntejahr“.
 
-C. Mindestgrößen
-
-- a) 110 mm x 67 mm für Schnittreben, Edelreiser und Stecklinge;
-
-- b) 80 mm x 70 mm für Wurzelreben und Veredlungen.
-
-D. Farben
+### D. Farben
 
 - 1. weiß mit einem von links unten nach rechts oben verlaufenden 5 mm breiten violetten Diagonalstreifen bei Vorstufenvermehrungsgut,
 
 - 2. weiß bei Basisvermehrungsgut,
 
-- 3. blau bei Zertifiziertem Vermehrungsgut und
+- 3. blau bei zertifiziertem Vermehrungsgut und
 
 - 4. dunkelgelb bei Standardvermehrungsgut.
 
-Handelt es sich bei Vermehrungsgut mit herabgesetzten Anforderungen um eine Kategorie von Vermehrungsgut einer bestimmten Sorte, so ist die Farbe des Etiketts die, welche für die entsprechende Kategorie vorgesehen ist; andernfalls ist die Farbe braun. In jedem Fall hat das Etikett anzugeben, daß es sich um Vermehrungsgut einer Kategorie handelt, die minder strengen Anforderungen unterworfen ist.
+Handelt es sich bei Vermehrungsgut mit herabgesetzten Anforderungen um eine Kategorie von Vermehrungsgut einer bestimmten Sorte, so ist die Farbe des Etiketts die, welche für die entsprechende Kategorie vorgesehen ist; andernfalls ist die Farbe braun. In jedem Fall hat das Etikett anzugeben, dass es sich um Vermehrungsgut einer Kategorie handelt, die minder strengen Anforderungen unterworfen ist.
+
+### E. Kennzeichnung von Wurzelreben und Veredlungen in Töpfen, Kisten oder Kartonagen:
+
+Können die Anforderungen an Aufbereitung und Etikettierung nicht erfüllt werden, gilt folgendes:
+
+- 1. das Vermehrungsgut ist in getrennten Partien zu halten, die in geeigneter Weise nach Sorten sowie gegebenenfalls nach Klonen und Stückzahlen auszuweisen sind;
+
+- 2. das amtliche Etikett ist fakultativ;
+
+- 3. jeder Partie des Vermehrungsgutes hat ein Begleitdokument beizuliegen, das folgende Bedingungen zu erfüllen hat:
+
+  - a) das Begleitdokument ist in zwei Exemplaren (Versender und Empfänger) auszustellen;
+
+  - b) das Exemplar für den Empfänger hat die Lieferung während des Versandes zu begleiten;
+
+  - c) die Begleitdokumente sind mindestens 18 Monate aufzubewahren;
+
+  - d) das Begleitdokument hat folgende erforderliche Angaben zu enthalten:
+
+    - aa) Versender,
+
+    - bb) laufende Nummer,
+
+    - cc) Lieferdatum,
+
+    - dd) Empfänger und
+
+    - ee) die Angaben gemäß lit. A Z 1 bis 10.

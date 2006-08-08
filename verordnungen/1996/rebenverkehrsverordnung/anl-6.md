@@ -1,35 +1,25 @@
-Anlage 6
+### Anlage 6
 
-------------
+## Aufbereitung
 
-Aufbereitung
+### Inhalt der Packungen oder Bündel:
 
-Inhalt der Packungen oder Bündel:
+| Art | Stückzahl | Höchstmenge |
 
----------------------------------------------------------------------
+| 1. Veredlungen | 25, 50 100 oder ein Vielfaches von 100 | 500 |
 
-Art Stückzahl
+| 2. Wurzelreben | 50, 100 oder ein Vielfaches von 100 | 500 |
 
----------------------------------------------------------------------
+| 3. Edelreiser |
 
-1. Veredlungen und Wurzelreben 50 oder bei Verwendung
+| – bei fünf verwendbaren Augen | 100 oder 200 | 200 |
 
-entsprechender Verpackungssäcke
+| – bei einem verwendbaren Auge | 500 oder ein Vielfaches davon | 5.000 |
 
-aus Plastik 100
+| 4. Schnittreben | 100 oder ein Vielfaches davon | 1.000 |
 
-2. Edelreiser
+| 5. Stecklinge | 100 oder ein Vielfaches davon | 500 |
 
-- bei fünf verwendbaren Augen 100 oder 200
+Erforderlichenfalls, insbesondere bei kleinen Mengen für Endabnehmer, können bei allen Arten die angegebenen Mindeststückzahlen unterschritten werden.
 
-- bei einem verwendbaren Auge 500 oder ein Vielfaches davon
-
-3. Schnittreben 200
-
-4. Stecklinge bei Unterlagen und 200 oder 500
-
-Sorten von Vitis vinifera
-
-5. Übrige Stecklinge 200
-
-Auf Topfreben, in-vitro vermehrte Wurzelreben und Grünveredlungen sind diese Bestimmungen nicht anzuwenden.
+Auf Wurzelreben und Veredlungen in Töpfen, Kisten oder Kartonagen sind diese Bestimmungen nicht anzuwenden.
