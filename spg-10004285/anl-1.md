@@ -4,15 +4,17 @@
 
 § 1. (1) Die Prüfungsstelle hat die ihr übertragenen Prüfungen (§ 24 Abs. 1 Sparkassengesetz) durchzuführen. Sie kann sich hiebei auf Antrag der Sparkasse der Mitwirkung eines Wirtschaftsprüfers bedienen.
 
-(2) Die Prüfungsstelle hat Richtlinien für den Jahresabschluß und für den Konzernabschluß der Sparkassen sowie Dienstanweisungen für die Prüfer aufzustellen.
+(2) Die Prüfungsstelle hat durch geeignete organisatorische Maßnahmen für eine ordnungsgemäße Durchführung der Abschlussprüfungen Sorge zu tragen.
 
 (3) Die Prüfungsstelle hat die ihr satzungsmäßig übertragenen Verwaltungsaufgaben des Prüfungsverbands zu erfüllen.
 
-(4) Die Prüfungsstelle ist in allen Prüfungsangelegenheiten vom Verwaltungsrat und von der Hauptversammlung des Prüfungsverbands unabhängig; sie ist nur dem Bundesminister für Finanzen verantwortlich.
+(4) Die Prüfungsstelle ist in allen Prüfungsangelegenheiten von der Hauptversammlung und vom Beirat des Prüfungsverbands unabhängig; sie ist nur dem Bundesminister für Finanzen verantwortlich.
 
 § 2. (1) Der Vorstand ist für die ordnungs- und fristgemäße Durchführung der Prüfungen und für die Erstattung der Prüfungsberichte verantwortlich. Er ist der Vorgesetzte aller Arbeitnehmer der Prüfungsstelle.
 
-(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Mindestens ein Mitglied des Vorstands muss gemäß § 7 des Wirtschaftstreuhandberufsgesetzes (WTBG), BGBl. I Nr. 58/1999, zum Wirtschaftsprüfer bestellt sein; diese Befugnis darf nicht gemäß § 97 WTBG ruhen oder gemäß § 99 Abs. 1 bis 4 WTBG vorläufig untersagt sein. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und 3 Sparkassengesetz anzuwenden.
+(2) Die Mitglieder des Vorstands müssen neben einer abgeschlossenen einschlägigen Hochschulbildung die erforderliche fachliche und persönliche Eignung haben. Zumindest zwei Mitglieder des Vorstands müssen gemäß § 7 des Wirtschaftstreuhandberufsgesetzes (WTBG), BGBl. I Nr. 58/1999, zum Wirtschaftsprüfer bestellt sein; diese Befugnis darf nicht gemäß § 97 WTBG ruhen oder gemäß § 99 Abs. 1 bis 4 WTBG vorläufig untersagt sein. Auf die Vorstandsmitglieder ist § 15 Sparkassengesetz, auf die Prüfer § 15 Abs. 1 und 3 Sparkassengesetz anzuwenden.
+
+(2a) Als Ausschließungsgründe für den Vorstand sind die Bestimmungen des § 62 BWG, ausgenommen Z 1, 4, 6a und 7, sinngemäß anzuwenden.
 
 § 3. Die Sparkasse hat die beauftragten Prüfer in jeder Weise zu unterstützen. Die Prüfer sind berechtigt, bei jeder Prüfung in die Bücher und Schriften der Sparkasse Einsicht zu nehmen und alle erforderlichen Aufklärungen und Nachweise zu verlangen.
 
