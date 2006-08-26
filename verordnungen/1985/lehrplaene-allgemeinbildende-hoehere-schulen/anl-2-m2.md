@@ -138,11 +138,11 @@ Mit demselben Zusatz wie Anlage B für das Oberstufenrealgymnasium.
 
 ## LEBENDE FREMDSPRACHE (ERSTE)
 
-(Englisch, Französisch, Italienisch, Russisch, Spanisch,
+## (Englisch, Französisch, Italienisch, Russisch, Spanisch,
 
-Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
+## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Didaktische Grundsätze:
 

@@ -348,6 +348,6 @@ Wie Anlage A für das Gymnasium mit folgender Ergänzug: Die Stundensumme in der
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Wie Anlage A für das Gymnasium mit folgender Ergänzug: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.

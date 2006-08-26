@@ -1,28 +1,24 @@
-Anlage B/sp
+### Anlage B/sp
 
-_______________
-
-## LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER
-
-## BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG
+## LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Wie Anlage A.
 
-Darüber hinaus führt das Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertieftem Verständnis der wesentlichen geistigen Grundlagen der Leibeserziehung und der Phänomene des Sports.
+Darüber hinaus führt das Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertieftem Verständnis der wesentlichen geistigen Grundlagen der Bewegungserziehung und der Phänomene des Sports.
 
 ## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
 ## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Wie Anlage A.
 
@@ -30,97 +26,57 @@ Wie Anlage A.
 
 ## STUNDENTAFEL
 
-a) PFLICHTGEGENSTÄNDE
+### a) PFLICHTGEGENSTÄNDE
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-gegenstände Ober- verpflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
 
-____________________________________________________________________
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Zweite lebende Fremdsprache/ Latein | 4 | 3 | 3 | 3 | 13 | (I) |
 
-Deutsch ......... 4 3 3 3 13 (I)
+| Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
-Erste lebende
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Mathematik | 4 | 3 | 3 | 3 | 13 | (II) |
 
-Zweite lebende
+| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
 
-Fremdsprache/
+| Chemie | – | – | 2 | 2 | 4 | (III) |
 
-Latein .......... 4 3 3 3 13 (I)
+| Physik | – | 2 | 2 | 2 | 6 | (III) |
 
-Geschichte und
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-Sozialkunde/
+| Informatik | 2 | – | – | – | 2 | II |
 
-Politische
+| Musikerziehung *) | /Dokumente/Bundesnormen/NOR40082249/image001.jpg | 2 1) | 2 1) | – | – | 4 | (IVa) |
 
-Bildung ......... 1 2 2 2 7 III
+| Bildnerische Erziehung *) |
 
-Geographie und
+| Bewegung und Sport | 7 | 7 | 7 | 5 | 26 | (IVa) |
 
-Wirtschafts-
+| Sportkunde *) | 1 | 1 | 2 | 2 | 6 | III |
 
-kunde ........... 2 1 2 2 7 (III)
+| Summe der Pflichtgegenstände | 34 | 30 | 33 | 33 | 130 |
 
-Mathematik ...... 4 3 3 3 13 (II)
+| /Dokumente/Bundesnormen/NOR40082249/image002.jpg |
 
-Biologie und
+| bb) Wahlpflichtgegenstände | 6 | 6 |
 
-Umweltkunde ..... 2 2 - 2 6 III
+| Gesamtwochenstundenzahl aa) + bb) | 136 |
 
-Chemie .......... - - 2 2 4 (III)
-
-Physik .......... - 2 2 2 6 (III)
-
-Psychologie und
-
-Philosophie ..... - - 2 2 4 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung )
-
-*) .............)
-
-Bildnerische ...) 2 *1) 1 *1) - - 3 (IVa)
-
-Erziehung *)....)
-
-Leibesübungen ... 7 7 7 5 26 (IVa)
-
-Sportkunde *) ... 1 1 2 2 6 III
-
-____________________________________________________________________
-
-Summe der
-
-Pflichtgegen-
-
-stände 34 30 33 33 130
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände ..... 6 6
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 136
-
-____________________________________________________________________
+______________________
 
 *) Typenbildende Pflichtgegenstände.
 
-*1) Alternative Pflichtgegenstände.
+1) Alternative Pflichtgegenstände.
 
 Im übrigen wie Anlage B für das Oberstufenrealgymnasium.
 
@@ -134,32 +90,32 @@ Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Bildnerische Erziehung” 
 
 ## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Wie Anlage A.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 Wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalunterricht, mit folgenden Abweichungen:
 
-PHYSIK
+### PHYSIK
 
 Wie Anlage A für das Gymnasium.
 
-MUSIKERZIEHUNG
+### MUSIKERZIEHUNG
 
-### Wie Anlage A
+Wie Anlage A
 
-BILDNERISCHE ERZIEHUNG
+### BILDNERISCHE ERZIEHUNG
 
-### Wie Anlage A
+Wie Anlage A
 
-LEIBESÜBUNGEN
+### BEWEGUNG UND SPORT
 
 Wie Anlage A/sp.
 
-SPORTKUNDE
+### SPORTKUNDE
 
 Wie Anlage A/sp.

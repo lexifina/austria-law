@@ -2458,19 +2458,17 @@ Die Inhalte des Erweiterungsbereiches werden unter Berücksichtigung der Bildung
 
 - 5. bis 8. Klasse:
 
-Siehe die Anlage 1 der Bekanntmachung BGBl. Nr. 89/1984.
+Siehe die Bekanntmachung BGBl. Nr. 89/1984 in der geltenden Fassung.
 
-  - bb) WAHLPFLICHTGEGENSTAND R.-k. RELIGION
+- bb) WAHLPFLICHTGEGENSTAND R.-k. RELIGION
 
 Siehe Anlage 3 zur Bekanntmachung BGBl. Nr. 89/1984 in der Fassung BGBl. Nr. 104/1990.
 
-- cc) FREIGEGENSTAND MIT ENTSPRECHENDEN ANFORDERUNGEN FÜR BESONDERS BEGABTE UND INTERESSIERTE SCHÜLER R.-k. RELIGION
+- cc) (Anm.: aufgehoben durch BGBl. II Nr. 321/2006)
 
-Siehe Anlage 4 zur Bekanntmachung BGBl. Nr. 89/1984 in der Fassung BGBl. Nr. 104/1990.
+  - b) EVANGELISCHER RELIGIONSUNTERRICHT
 
-- b) EVANGELISCHER RELIGIONSUNTERRICHT
-
-  - aa) PFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
+    - aa) PFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
 
 Unterstufe
 
@@ -2480,7 +2478,7 @@ Oberstufe
 
 Siehe die Bekanntmachung BGBl. II Nr. 192/2005.
 
-  - bb) WAHLPFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
+    - bb) WAHLPFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
 
 Das Wahlpflichtfach evangelische Religion übernimmt die Bildungs- und Lernziele des Pflichtfaches evangelischer Religionsunterricht und dient dem Schüler zur Vertiefung, zu einem erweiterten Einblick in das Denken der evangelischen Theologie, zur Einführung in wissenschaftliches Arbeiten und bietet die Möglichkeit, erlerntes Wissen zu erproben.
 
