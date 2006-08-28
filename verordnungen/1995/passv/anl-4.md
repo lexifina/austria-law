@@ -1,7 +1,3 @@
-Anlage D
+### Anlage D
 
-------------
-
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-
-gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage D ist als PDF dokumentiert.)
