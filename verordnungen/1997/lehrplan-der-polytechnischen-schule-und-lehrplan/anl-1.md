@@ -2,7 +2,7 @@
 
 ## LEHRPLAN DER POLYTECHNISCHEN SCHULE
 
-I. ALLGEMEINES BILDUNGSZIEL
+## I. ALLGEMEINES BILDUNGSZIEL
 
 Die Polytechnische Schule hat gemäß § 28 des Schulorganisationsgesetzes die Aufgabe, auf das weitere Leben und insbesondere auf das Berufsleben vorzubereiten. Die Schüler sind im Anschluß an die 8. Schulstufe je nach Interesse, Neigung, Begabung und Fähigkeit für den Übertritt in Lehre und Berufsschule bestmöglich zu qualifizieren sowie für den Übertritt in weiterführende Schulen zu befähigen.
 
@@ -10,31 +10,31 @@ Von ihrer persönlichen Situation ausgehend sind die Jugendlichen durch Vertiefu
 
 Der Unterricht baut auf die Vorbildung der ersten acht Schulstufen auf und hat im Sinne der Allgemeinbildung und Berufsgrundbildung zum Ziel, daß die Schüler
 
-- - für das weitere Leben bedeutsame Fähigkeiten und Kenntnisse vertiefen und erweitern,
+- – für das weitere Leben bedeutsame Fähigkeiten und Kenntnisse vertiefen und erweitern,
 
-- - sich mit wesentlichen Fragen ihres zukünftigen Lebens auseinandersetzen,
+- – sich mit wesentlichen Fragen ihres zukünftigen Lebens auseinandersetzen,
 
-- - ihre Kreativität entwickeln,
+- – ihre Kreativität entwickeln,
 
-- - ihr Urteils- und Entscheidungsvermögen ausbauen,
+- – ihr Urteils- und Entscheidungsvermögen ausbauen,
 
-- - theoretisch und praktisch Erlerntes auf neue Situationen anwenden,
+- – theoretisch und praktisch Erlerntes auf neue Situationen anwenden,
 
-- - Vorteile und Eigenarten einer Dualität von Arbeit und Ausbildung erkennen und nutzen lernen,
+- – Vorteile und Eigenarten einer Dualität von Arbeit und Ausbildung erkennen und nutzen lernen,
 
-- - durch praktisches, beruflich anwendbares Lernen auf einen frühen Berufseintritt vorbereitet werden,
+- – durch praktisches, beruflich anwendbares Lernen auf einen frühen Berufseintritt vorbereitet werden,
 
-- - persönliche und berufliche Handlungsfähigkeit (Selbst, Sozial- und Sachkompetenz) entwickeln und
+- – persönliche und berufliche Handlungsfähigkeit (Selbst, Sozial- und Sachkompetenz) entwickeln und
 
-- - sich auf Mobilität und lebensbegleitendes Lernen einstellen.
+- – sich auf Mobilität und lebensbegleitendes Lernen einstellen.
 
 Die Berufsgrundbildung vermittelt auf große Berufsfelder (Gruppen von verwandten Berufen) bezogene grundlegende Fähigkeiten, Kenntnisse und Fertigkeiten, die in der weiteren Ausbildung und im späteren Leben als breite Basis nutzbar sind und einen Beitrag zur Berufsorientierung leisten.
 
 Berufsorientierung als prinzipielles Anliegen aller Unterrichtsgegenstände unterstützt prozeßorientiert die persönliche Berufsentscheidung, macht Informationen über die Arbeitswelt zugänglich, beinhaltet Raum für Reflexion von Erfahrungen und bietet Möglichkeiten für Erprobungen und Erkundungen. Der Schüler soll arbeitnehmerisches und unternehmerisches Denken kennen- und einschätzen lernen, persönliche Lebens- und Berufsperspektiven entwickeln und in die Lage versetzt werden, sich selbständig und erfolgreich auf dem Arbeitsmarkt um einen Ausbildungsplatz zu bewerben bzw. motiviert sein, eine Berufsausbildung in einer weiterführenden Schule anzustreben.
 
-II. ALLGEMEINE BESTIMMUNGEN
+## II. ALLGEMEINE BESTIMMUNGEN
 
-A. ART UND GLIEDERUNG DES LEHRPLANES
+### A. ART UND GLIEDERUNG DES LEHRPLANES
 
 Der Rahmencharakter des Lehrplans für die Polytechnische Schule räumt dem Lehrer Entscheidungsfreiräume hinsichtlich der Auswahl, der Gewichtung und der zeitlichen Verteilung der Lehrinhalte und Lernziele sowie hinsichtlich der Festlegung der Unterrichtsmethoden und -mittel nach verschiedenen didaktischen Gesichtspunkten ein.
 
@@ -46,7 +46,7 @@ Bei den alternativen Pflichtgegenständen (im Fachbereich) wird ein Erweiterungs
 
 Um den besonderen Erfordernissen in der Region Rechnung zu tragen, weist der Lehrplan für die Polytechnische Schule Freiräume für schulautonome Bestimmungen auf (siehe Abschnitt III).
 
-B. FACHBEREICHE (WAHLPFLICHTBEREICHE)
+### B. FACHBEREICHE (WAHLPFLICHTBEREICHE)
 
 Die Berufsgrundbildung wird in Form von Fachbereichen, die großen Berufsfeldern der Wirtschaft entsprechen, den Schülern als Bereiche von alternativen Pflichtgegenständen zur Wahl angeboten. In den Fachbereichen werden grundlegende Fähigkeiten, Fertigkeiten und Kenntnisse (Schlüsselqualifikationen) vermittelt. Durch betont handlungsorientiertes Lernen soll die Erschließung der individuellen Begabungen und die Lernmotivation gefördert werden.
 
@@ -54,21 +54,21 @@ Die Fachbereiche eröffnen eine Vielfalt der beruflichen Möglichkeiten und die 
 
 Die Fachbereiche gliedern sich in technische Fachbereiche
 
-- - Fachbereich METALL,
+- – Fachbereich METALL,
 
-- - Fachbereich ELEKTRO,
+- – Fachbereich ELEKTRO,
 
-- - Fachbereich BAU,
+- – Fachbereich BAU,
 
-- - Fachbereich HOLZ,
+- – Fachbereich HOLZ,
 
 und in wirtschaftlich / sozial / kommunikative Fachbereiche
 
-- - Fachbereich HANDEL-BÜRO,
+- – Fachbereich HANDEL-BÜRO,
 
-- - Fachbereich DIENSTLEISTUNGEN,
+- – Fachbereich DIENSTLEISTUNGEN,
 
-- - Fachbereich TOURISMUS.
+- – Fachbereich TOURISMUS.
 
 An jedem Standort sind je nach Schülerzahl in Abstimmung mit den ausstattungsmäßigen Gegebenheiten mindestens drei verschiedene Fachbereiche anzubieten, wobei ausstattungsmäßige Verbesserungen zur Erweiterung des Angebotes beitragen. Die Fachbereiche können auch klassen- oder schulübergreifend geführt werden.
 
@@ -76,41 +76,41 @@ Durch schulautonome Lehrplanbestimmungen kann vorgesehen werden, daß die Fachbe
 
 Durch schulautonome Lehrplanbestimmungen kann auch ein im Lehrplan nicht enthaltener Fachbereich vorgesehen werden (siehe Abschnitt III, schulautonome Lehrplanbestimmungen).
 
-C. ORIENTIERUNGSPHASE
+### C. ORIENTIERUNGSPHASE
 
 Eine Orientierungsphase am Beginn des Schuljahres (§ 11 Abs. 1 des Schulunterrichtsgesetzes) dient dem Schüler zur Abklärung des anzustrebenden Berufsfeldes und der Einsicht in das Zusammenwirken der Berufe im Wirtschaftsleben sowie dem Aufbau einer entsprechenden Lernmotivation für das Schuljahr. Dem Schüler soll die Möglichkeit geboten werden, möglichst alle an der Schule zur Wahl angebotenen Fachbereiche kennenzulernen. Die Einbindung von berufspraktischen Tagen ist sinnvoll.
 
-D. UNTERRICHTSPRINZIPIEN
+### D. UNTERRICHTSPRINZIPIEN
 
 Der Polytechnischen Schule sind viele Bildungs- und Erziehungsaufgaben gestellt, die als Kombination inhaltlicher und methodischer Anforderungen zu verstehen sind und fächerübergreifend im Zusammenwirken vieler oder aller Unterrichtsgegenstände zu bewältigen sind (Unterrichtsprinzipien):
 
-- - Vorbereitung auf die Arbeits- und Berufswelt;
+- – Vorbereitung auf die Arbeits- und Berufswelt;
 
-- - Erziehung zur Gleichstellung von Frauen und Männern;
+- – Erziehung zur Gleichstellung von Frauen und Männern;
 
-- - Gesundheitserziehung;
+- – Gesundheitserziehung;
 
-- - Interkulturelles Lernen;
+- – Interkulturelles Lernen;
 
-- - Leseerziehung und Sprecherziehung;
+- – Leseerziehung und Sprecherziehung;
 
-- - Medienerziehung;
+- – Medienerziehung;
 
-- - Musische Erziehung;
+- – Musische Erziehung;
 
-- - Politische Bildung (einschließlich staatsbürgerlicher Erziehung);
+- – Politische Bildung (einschließlich staatsbürgerlicher Erziehung);
 
-- - Sexualerziehung;
+- – Sexualerziehung;
 
-- - Umwelterziehung;
+- – Umwelterziehung;
 
-- - Verkehrserziehung;
+- – Verkehrserziehung;
 
-- - Vorbereitung auf neue Techniken, insbesondere Kommunikations- und Informationstechniken;
+- – Vorbereitung auf neue Techniken, insbesondere Kommunikations- und Informationstechniken;
 
-- - Wirtschaftserziehung (einschließlich Sparerziehung und Konsumentenerziehung).
+- – Wirtschaftserziehung (einschließlich Sparerziehung und Konsumentenerziehung).
 
-E. DIFFERENZIERUNGSFORMEN
+### E. DIFFERENZIERUNGSFORMEN
 
 Differenzierungsmaßnahmen dienen der bestmöglichen individuellen Förderung.
 
@@ -124,57 +124,53 @@ Sofern in den Unterrichtsgegenständen Deutsch, Lebende Fremdsprache und Mathema
 
 Sofern die für die Führung von Leistungs- oder Interessensgruppen erforderliche Schülerzahl nicht erreicht wird, können auch Formen der inneren Differenzierung durchgeführt werden. Innere Differenzierung dient dem optimalen individuellen Lernfortschritt und kann vor allem nach Lernzielen, Lernzielreihenfolge, Lernzeit, Unterrichtsverfahren und Unterrichtsmitteln erfolgen.
 
-F. FÖRDERMASSNAHMEN
+### F. FÖRDERMASSNAHMEN
 
-- 1. Für Schüler, die in Pflichtgegenständen eines zusätzlichen
+1. Für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, kann ein Förderunterricht bis zum Ausmaß von 60 Unterrichtsstunden pro Klasse angeboten werden. Der Förderunterricht findet in Kursform von jeweils bis zu acht Unterrichtsstunden statt, wobei wöchentlich eine Unterrichtsstunde anzubieten ist. Aus pädagogischen oder organisatorischen Gründen kann der Förderunterricht auch geblockt, klassenübergreifend bzw. gruppenübergreifend oder integriert in den Unterricht des jeweiligen Pflichtgegenstandes geführt werden.
 
-Lernangebotes bedürfen, kann ein Förderunterricht bis zum Ausmaß von 60 Unterrichtsstunden pro Klasse angeboten werden. Der Förderunterricht findet in Kursform von jeweils bis zu acht Unterrichtsstunden statt, wobei wöchentlich eine Unterrichtsstunde anzubieten ist. Aus pädagogischen oder organisatorischen Gründen kann der Förderunterricht auch geblockt, klassenübergreifend bzw. gruppenübergreifend oder integriert in den Unterricht des jeweiligen Pflichtgegenstandes geführt werden.
-
-- 2. Schüler ohne positiven Abschluß der 8. Schulstufe sollen an der Polytechnischen Schule neue Lern- und Begabungspotentiale aktivieren und motivierende Lebens- und Berufsperspektiven entwickeln. Diese Schüler sind hinsichtlich ihrer Befähigung für das Arbeits- und Berufsleben besonders zu fördern und ausgehend vom individuellen Bildungsstand zu einem bestmöglichen Bildungsabschluß (§ 28 Abs. 3 des Schulunterrichtsgesetzes) zu führen.
+2. Schüler ohne positiven Abschluß der 8. Schulstufe sollen an der Polytechnischen Schule neue Lern- und Begabungspotentiale aktivieren und motivierende Lebens- und Berufsperspektiven entwickeln. Diese Schüler sind hinsichtlich ihrer Befähigung für das Arbeits- und Berufsleben besonders zu fördern und ausgehend vom individuellen Bildungsstand zu einem bestmöglichen Bildungsabschluß (§ 28 Abs. 3 des Schulunterrichtsgesetzes) zu führen.
 
 Da die Lernvoraussetzungen für diese Schüler außerordentlich unterschiedlich sein können, ist durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III) ein besonderes Förderprogramm (Auswahl und Schwerpunktsetzung aus den Kernbereichen des Lehrstoffs der Pflichtgegenstände bzw. in Deutsch, Mathematik und Lebende Fremdsprache auch nach dem Lehrplan der Hauptschule) zu erstellen. Sofern ein besonderes Förderprogramm nicht durch schulautonome Lehrplanbestimmungen erlassen wird, hat die Festlegung eines solchen durch zusätzliche Lehrplanbestimmungen des Landesschulrates zu erfolgen.
 
 Weiters kann durch Verordnung des Landesschulrats die Gesamtwochenstundenanzahl für diese Schülergruppe auf bis zu 29 Wochenstunden verringert werden, wenn dadurch Fördermaßnahmen besonders intensiviert werden können und der Einstieg ins Berufsleben unterstützt werden kann.
 
-- 3. Für außerordentliche Schüler mit nichtdeutscher Muttersprache
-
-kann zum Erwerb der Unterrichtssprache ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichtes nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist durch Begrenzung des Förderunterrichtes oder durch entsprechende Kürzungen in anderen Unterrichtsgegenständen dafür Sorge zu tragen, daß eine zusätzliche zeitliche Belastung von höchstens sechs Wochenstunden nicht überschritten wird. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichtes zulässig.
+3. Für außerordentliche Schüler mit nichtdeutscher Muttersprache kann zum Erwerb der Unterrichtssprache ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichtes nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist durch Begrenzung des Förderunterrichtes oder durch entsprechende Kürzungen in anderen Unterrichtsgegenständen dafür Sorge zu tragen, daß eine zusätzliche zeitliche Belastung von höchstens sechs Wochenstunden nicht überschritten wird. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichtes zulässig.
 
 Für ordentliche Schüler mit nichtdeutscher Muttersprache kann bei Bedarf abweichend vom Förderunterricht ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Bei einer drei- bis sechsstündigen Führung dieses Unterrichts kann für die teilnehmenden Schüler eine Kürzung der Gesamtwochenstundenzahl in den Pflichtgegenständen bis zu drei Wochenstunden vorgesehen werden.
 
-G. BETREUUNGSPLAN FÜR GANZTÄGIGE POLYTECHNISCHE SCHULEN
+### G. BETREUUNGSPLAN FÜR GANZTÄGIGE POLYTECHNISCHE SCHULEN
 
 An ganztägigen Schulformen (§ 8d des Schulorganisationsgesetzes) hat der Betreuungsteil wie der Unterrichtsteil zur Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes beizutragen. Er umfaßt die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung).
 
 Folgende Ziele sind im Rahmen der ganztägigen Schulform anzustreben:
 
-- - Lernmotivation und Lernunterstützung,
+- – Lernmotivation und Lernunterstützung,
 
-- - Soziales Lernen,
+- – Soziales Lernen,
 
-- - Kreativität,
+- – Kreativität,
 
-- - Anregung zu sinnvoller Freizeitgestaltung und
+- – Anregung zu sinnvoller Freizeitgestaltung und
 
-- - Rekreation.
+- – Rekreation.
 
-Lernmotivation und Lernunterstützung:
+### Lernmotivation und Lernunterstützung:
 
 Die Lernbereitschaft und Lernmotivation der Schüler soll sowohl durch gezielte individuelle Förderung als auch durch partnerschaftliche Lernformen erhöht werden. Dabei ist auf ihre jeweiligen Interessen und Möglichkeiten Bedacht zu nehmen. Durch die Vermittlung von Lerntechniken soll die Effektivität des Lernens gesteigert werden.
 
-Soziales Lernen:
+### Soziales Lernen:
 
 Die ganztägige Schulform soll durch ihr vielgestaltiges Schulleben mehr Gelegenheit für soziales Lernen bieten und die Kontakte zwischen den Schülern (verschiedener Gesellschaftsschichten, Religionen, Kulturen uä.) intensivieren. Kontaktfähigkeit, Toleranz und sozial angemessene Begegnungsformen sollen weiterentwickelt und gefördert werden. Dabei sind die außerschulischen Erfahrungen der Schüler zu berücksichtigen.
 
-Kreativität:
+### Kreativität:
 
 Die ganztägige Schulform soll zusätzliche Möglichkeiten zur Entfaltung der Kreativität bieten.
 
-Anregung zu sinnvoller Freizeitgestaltung:
+### Anregung zu sinnvoller Freizeitgestaltung:
 
 Ohne Leistungs- und Konkurrenzdruck soll die ganztägige Schulform zu einem sinnvollen Freizeitverhalten (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien) führen. Dabei sollen vermehrt Haltungen, Einstellungen, Fähigkeiten und Fertigkeiten erworben und gefördert werden, die auch im Sinne einer ausgewogenen Persönlichkeitsentwicklung ein Leben lang wesentlich sind.
 
-Rekreation:
+### Rekreation:
 
 Die Schüler sollen ihre elementaren Bedürfnisse nach Bewegung, Sich-zurückziehen-können und Erholung auch bei geringeren räumlichen und zeitlichen Möglichkeiten erfüllen können. Dies setzt allerdings ein Mindestmaß an Raum und Ausstattung voraus. Wo die Möglichkeit besteht, sollte auch für Aufenthalt im Freien gesorgt werden.
 
@@ -190,13 +186,13 @@ Die gegenstandsbezogene Lernzeit umfaßt drei Wochenstunden (sofern gemäß Absc
 
 Die individuelle Lernzeit umfaßt vier Wochenstunden (sofern gemäß Abschnitt III schulautonom keine andere Festlegung erfolgt). In der individuellen Lernzeit kommt den Lehrern sowie den Erziehern die Aufgabe zu, die Schüler zu zweckmäßigen und zeitökonomischen Verfahrensweisen des selbständigen Lernens (Aneignung des Lehrstoffes, Vorbereitung auf Leistungsfeststellungen, Hausübungen, usw.) anzuleiten. Während der individuellen Lernzeiten sind möglichst alle Hausübungen zu erledigen. Auf den unterschiedlichen Umfang der Hausübungen und das unterschiedliche Lerntempo ist zu achten.
 
-H. POLYTECHNISCHE SCHULEN, DIE EINER SONDERSCHULE ANGESCHLOSSEN SIND
+### H. POLYTECHNISCHE SCHULEN, DIE EINER SONDERSCHULE ANGESCHLOSSEN SIND
 
 Die Lehrstoffangaben in diesem Lehrplan gelten auch für Polytechnische Schulen, die in organisatorischem Zusammenhang mit Sonderschulen stehen, die nach dem Lehrplan der Volks- oder Hauptschulen unterrichten. Durch schulautonome Lehrplanbestimmungen können an diesen Schulen therapeutisch-funktionelle Übungen im Ausmaß bis zu zwei Wochenstunden festgesetzt werden, die in die Gesamtwochenstundenzahl der Pflichtgegenstände einzurechnen sind.
 
 Für Polytechnische Schulen, die in organisatorischem Zusammenhang mit Sonderschulen für Blinde oder Gehörlose sowie mit Allgemeinen Sonderschulen stehen und als solche zu bezeichnen sind, gelten die Lehrstoffangaben dieses Lehrplanes als unter den herrschenden schulischen Gegebenheiten anzustrebende Richtmaße. Durch schulautonome Lehrplanbestimmungen kann das Stundenausmaß der einzelnen Pflichtgegenstände unter Berücksichtigung der jeweiligen schulischen Gegebenheiten im Rahmen der Gesamtwochenstundenzahl festgelegt werden, wobei eine Verringerung der Gesamtwochenstundenanzahl auf bis zu 29 Wochenstunden erfolgen kann.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+### III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Zielvorstellungen von wesentlicher Bedeutung.
 
@@ -204,9 +200,11 @@ Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der 
 
 Die schulautonomen Lehrplanbestimmungen haben auf den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und auf die räumlichen und ausstattungsmäßigen Gegebenheiten der Schule Bedacht zu nehmen.
 
-Schulautonome Lehrplanbestimmungen sind auf das allgemeinbildende, das berufsorientierende und berufsgrundbildende Ausbildungsziel der Polytechnischen Schule sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens abzustimmen. Bemerkungen zur Stundentafel und Rahmenvorgaben
+Schulautonome Lehrplanbestimmungen sind auf das allgemeinbildende, das berufsorientierende und berufsgrundbildende Ausbildungsziel der Polytechnischen Schule sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens abzustimmen.
 
-Durch schulautonome Bestimmungen kann im vorgegebenen Rahmen (siehe Z 2 der Stundentafel - Ermächtigung für schulautonome Bestimmungen) die Wochenstundenanzahl bei jedem Pflichtgegenstand (ausgenommen Religion) erhöht bzw. verringert werden. Im Ausmaß von schulautonom festgelegten Reduktionen können auch zusätzliche alternative Pflichtgegenstände vorgesehen werden.
+### Bemerkungen zur Stundentafel und Rahmenvorgaben
+
+Durch schulautonome Bestimmungen kann im vorgegebenen Rahmen (siehe Z 2 der Stundentafel – Ermächtigung für schulautonome Bestimmungen) die Wochenstundenanzahl bei jedem Pflichtgegenstand (ausgenommen Religion) erhöht bzw. verringert werden. Im Ausmaß von schulautonom festgelegten Reduktionen können auch zusätzliche alternative Pflichtgegenstände vorgesehen werden.
 
 Aus pädagogischen oder organisatorischen Gründen kann ein Pflichtgegenstand geteilt werden bzw. mit einem bezüglich Fachgebiet und Methodik verwandten Pflichtgegenstand als zusammengefaßter Pflichtgegenstand geführt werden. Aus der neuen Bezeichnung müssen die Bezeichnungen der lehrplanmäßig festgelegten Pflichtgegenstände hervorgehen.
 
@@ -220,351 +218,187 @@ Im Wege schulautonomer Bestimmungen können einzelne Unterrichtsgegenstände auc
 
 Freigegenstände und unverbindliche Übungen können in verschiedenen organisatorischen Formen (zB Kurse, Projekte, klassenübergreifend) geführt werden. Die unverbindliche Übung „Interessen- und Begabungsförderung, Sport” kann im Rahmen eines Gesamtstundenausmaßes von bis zu 80 Unterrichtsstunden auch kursmäßig über einen Teil des Schuljahres geführt werden. Diese unverbindliche Übung kann auch integriert in andere Unterrichtsgegenstände geführt werden.
 
-Verminderung der Gesamtwochenstundenanzahl
+### Verminderung der Gesamtwochenstundenanzahl
 
 Durch schulautonome Lehrplanbestimmungen kann für einzelne Klassen oder Gruppen einer Schule eine Verminderung der Gesamtwochenstundenanzahl um 2 Wochenstunden festgelegt werden, sofern folgende Bedingungen zutreffen:
 
 Die Lernvoraussetzungen in der Klasse oder Gruppe sind nach den örtlichen Gegebenheiten außerordentlich schwierig, und es liegt ein besonderes Konzept der Förderung vor.
 
-Schulautonomer Fachbereich
+### Schulautonomer Fachbereich
 
 Falls die berufliche Interessenslage einer genügend großen Gruppe von Schülern andere als die im Lehrplan vorgesehenen Fachbereiche erfordert, können im Lehrplan angeführte Unterrichtsgegenstände und im genannten Ausmaß (siehe Stundentafel) auch zusätzliche alternative Pflichtgegenstände zu einem schulautonomen Fachbereich zusammengefaßt werden.
 
 Die Fachbereichsbezeichnung muß den inhaltlichen Schwerpunkt des Fachbereiches wiedergeben.
 
-Schulautonomie bei ganztägigen Polytechnischen Schulen
+### Schulautonomie bei ganztägigen Polytechnischen Schulen
 
 Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztägige Schulformen festgelegte Ausmaß der gegenstandsbezogenen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten mit zwei oder vier Wochenstunden festgesetzt werden; in diesen Fällen beträgt das Ausmaß der individuellen Lernzeit sechs Wochenstunden (bei zwei Wochenstunden gegenstandsbezogener Lernzeit) oder zwei Wochenstunden (bei vier Wochenstunden gegenstandsbezogener Lernzeit).
 
-IV. STUNDENTAFEL
+### IV. STUNDENTAFEL
 
-- 1. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+### 1. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+| A. Pflichtgegenstände | Wochen-stunden |
 
-A. Pflichtgegenstände Wochenstunden
+| Religion | 2 |
 
-____________________________________________________________________
+| Berufsorientierung und Lebenskunde | 2 |
 
-Religion ............................................ 2
+| Politische Bildung und Wirtschaftskunde | 2 |
 
-Berufsorientierung und Lebenskunde .................. 2
+| Deutsch | 3 |
 
-Politische Bildung und Wirtschaftskunde ............. 2
+| Lebende Fremdsprache (Englisch)1) | 3 |
 
-Deutsch ............................................. 3
+| Mathematik | 3 |
 
-Lebende Fremdsprache (Englisch) *1) ................. 3
+| Naturkunde und Ökologie, Gesundheitslehre | 1 |
 
-Mathematik .......................................... 3
+| Bewegung und Sport. | 2 |
 
-Naturkunde und Ökologie, Gesundheitslehre ........... 1
+| Zwischensumme (A) | 18 |
 
-Leibesübungen ....................................... 2
+| B. Alternative Pflichtgegenstände | FACHBEREICHE |
 
-____________________________________________________________________
+| Metall | Elektro | Holz | Bau | Handel-Büro | Dienstleis-tungen | Touris-mus |
 
-Zwischensumme (A) 18
+| Technisches Seminar 2) 3) | 4 | 4 | 2 | 2 | – | – | – |
 
-____________________________________________________________________
+| Technisches Zeichnen 4) | 2 | 2 | 4 | 4 | – | – | – |
 
-B. Alternative FACHBEREICHE
+| Fachkunde | 1 | 1 | 1 | 1 | – | – | – |
 
-Pflichtgegenstände Metall Elektro Holz Bau
+| Werkstätte | 7 | 7 | 7 | 7 | – | – | – |
 
-____________________________________________________________________
+| Betriebswirtschaftliches Seminar 5) | – | – | – | – | 4 | – | – |
 
-Technisches Seminar *2) *3) .. 4 4 2 2
+| Human-kreatives Seminar 6) | – | – | – | – | – | 4 | 4 |
 
-Technisches Zeichnen *4) ..... 2 2 4 4
+| Buchführung 7) | – | – | – | – | 4 | 2 | 2 |
 
-Fachkunde .................... 1 1 1 1
+| Textverarbeitung | – | – | – | – | 3 | 3 | 3 |
 
-Werkstätte ................... 7 7 7 7
+| Fachpraktische Übungen | – | – | – | – | 4 | – | – |
 
-Betriebswirtschaftliches
+| Ernährung, Küchenführung, Service | – | – | – | – | – | 4 | 4 |
 
-Seminar *5) .................. - - - -
+| Kreatives Gestalten | – | – | – | – | – | 2 | – |
 
-Human-kreatives Seminar *6) .. - - - -
+| Zweite lebende Fremdsprache 8) | – | – | – | – | – | – | 2 |
 
-Buchführung *7) .............. - - - -
+| Zwischensumme (B) | 15 | 15 | 15 | 15 | 15 | 15 | 15 |
 
-Textverarbeitung ............. - - - -
+| Summe (A, B) | 34 | 34 | 34 | 34 | 34 | 34 | 34 |
 
-Fachpraktische Übungen ....... - - - -
+| C. Freigegenstände | Wochen-stunden |
 
-Ernährung, Küchenführung,
+| Angewandte Informatik | 2 |
 
-Service ...................... - - - -
+| Kommunikation, Werbung | 2 |
 
-Kreatives Gestalten .......... - - - -
+| Textiles Werken | 2 |
 
-Zweite lebende
+| Erweiterte Gesundheitslehre | 2 |
 
-Fremdsprache *8) ............. - - - -
+| Muttersprachlicher Unterricht | 3 |
 
-____________________________________________________________________
+| D. Unverbindliche Übungen |
 
-Zwischensumme (B) 14 14 14 14
+| Interessen- und Begabungsförderung, Bewegung und Sport | 2 |
 
-____________________________________________________________________
+| Verkehrserziehung | 1 |
 
-Summe (A, B) 32 32 32 32
+| Muttersprachlicher Unterricht | 3 |
 
-____________________________________________________________________
+| E. Förderunterricht 10) |
 
-B. Alternative FACHBEREICHE
+| 2. Ermächtigung für schulautonome Lehrplanbestimmungen: |
 
-Pflichtgegenstände Handel Dienst- Tourismus
+| A. Pflichtgegenstände | Wochen-stunden |
 
-- Büro leistungen
+| Religion | 2 |
 
-____________________________________________________________________
+| Berufsorientierung und Lebenskunde | 2–3 |
 
-Technisches Seminar *2) *3) .. - - -
+| Politische Bildung und Wirtschaftskunde | 1–3 |
 
-Technisches Zeichnen *4) ..... - - -
+| Deutsch | 2–4 |
 
-Fachkunde .................... - - -
+| Lebende Fremdsprache 1) 8) | 2–4 |
 
-Werkstätte ................... - - -
+| Mathematik | 2–4 |
 
-Betriebswirtschaftliches
+| Naturkunde und Ökologie, Gesundheitslehre | 1–3 |
 
-Seminar *5) .................. 4 - -
+| Bewegung und Sport | 1–3 |
 
-Human-kreatives Seminar *6) .. - 4 4
+| Zwischensumme (A) | 16–20 |
 
-Buchführung *7) .............. 3 2 2
+| B. Alternative Pflichtgegenstände | FACHBEREICHE |
 
-Textverarbeitung ............. 3 2 2
+| Metall | Elektro | Holz | Bau | Handel-Büro | Dienst-leistungen | Touris-mus | Auto-nom |
 
-Fachpraktische Übungen ....... 4 - -
+| Technisches Seminar 2) 3) | 3–5 | 3–5 | 2–3 | 2–3 | – | – | 0–5 |
 
-Ernährung, Küchenführung,
+| Technisches Zeichnen 4) | 2–3 | 2–3 | 3–5 | 3–5 | 0–5 |
 
-Service ...................... - 4 4
+| Fachkunde | 1–2 | 1–2 | 1–2 | 1–2 | 0–3 |
 
-Kreatives Gestalten .......... - 2 -
+| Werkstätte | 5–9 | 5–9 | 5–9 | 5–9 | 0–9 |
 
-Zweite lebende
+| Betriebswirtschaftliches Seminar 5) | 3–5 | 0–5 |
 
-Fremdsprache *8) ............. - - 2
+| Human-kreatives Seminar 6) | 3–5 | 3–5 | 0–5 |
 
-____________________________________________________________________
+| Buchführung 7) | 3–4 | 1–3 | 1–3 | 0–5 |
 
-Zwischensumme (B) 14 14 14
+| Textverarbeitung | 2–4 | 2–3 | 2–3 | 0–4 |
 
-____________________________________________________________________
+| Fachpraktische Übungen | 3–6 | 0–5 |
 
-Summe (A, B) 32 32 32
+| Ernährung, Küchenführung, Service | 2–4 | 3–5 | 0–5 |
 
-____________________________________________________________________
+| Kreatives Gestalten | 1–4 | 0–3 |
 
-C. Freigegenstände
+| Zweite lebende Fremdsprache 8) | 2–3 | 0–3 |
 
-____________________________________________________________________
+| Zusätzliche alternative Pflichtgegenstände 9) | 0–4 | 0–4 | 0–4 | 0–4 | 0–4 | 0–4 | 0–4 | 0–6 |
 
-Angewandte Informatik .............................. 2
+| Zwischensumme (B) | 12–16 | 12–16 | 12–16 | 12–16 | 12–16 | 12–16 | 12–16 | 12–16 |
 
-Kommunikation, Werbung ............................. 2
+| C. Verbindliche Übung | 0–1 |
 
-Textiles Werken .................................... 2
+| Summe (A, B, C) | 32 | 32 | 32 | 32 | 32 | 32 | 32 | 32 |
 
-Erweiterte Gesundheitslehre ........................ 2
+| D. Freigegenstände | 0–4 |
 
-Muttersprachlicher Unterricht ...................... 3
+| E. Unverbindliche Übungen | 0–4 |
 
-____________________________________________________________________
+| F. Förderunterricht 10) |
 
-D. Unverbindliche Übungen
+__________________
 
-____________________________________________________________________
+1) einschließlich Fachsprache.
 
-Interessen- und Begabungsförderung, Sport .......... 2
+2) Technisches Seminar und Grundlagen der Mechanik im Fachbereich METALL.
 
-Verkehrserziehung .................................. 1
+3) Technisches Seminar und Grundlagen der Elektrotechnik im Fachbereich ELEKTRO.
 
-Muttersprachlicher Unterricht ...................... 3
+4) Technisches Zeichnen und Konstruktionsübungen im Fachbereich HOLZ bzw. BAU.
 
-____________________________________________________________________
+5) Betriebswirtschaftliches Seminar und angewandte Informatik.
 
-E. Förderunterricht *10)
+6) Human-kreatives Seminar und fachpraktische Übungen.
 
-____________________________________________________________________
+7) Buchführung und Wirtschaftsrechnen im Fachbereich HANDEL – BÜRO.
 
-2. Ermächtigung für schulautonome Lehrplanbestimmungen:
+8) Die Fremdsprache ist in Klammer einzusetzen.
 
-____________________________________________________________________
+9) Die Festlegung erfolgt durch schulautonome Lehrplanbestimmungen.
 
-A. Pflichtgegenstände Wochenstunden
+10) Siehe Abschnitt II Unterabschnitt F Z 1.
 
-____________________________________________________________________
-
-Religion ........................................... 2
-
-Berufsorientierung und Lebenskunde ................. 2-3
-
-Politische Bildung und Wirtschaftskunde ............ 1-3
-
-Deutsch ............................................ 2-4
-
-Lebende Fremdsprache *1) *8) ....................... 2-4
-
-Mathematik ......................................... 2-4
-
-Naturkunde und Ökologie, Gesundheitslehre .......... 1-3
-
-Leibesübungen ...................................... 1-3
-
-____________________________________________________________________
-
-Zwischensumme (A) 16-20
-
-____________________________________________________________________
-
-B. Alternative FACHBEREICHE
-
-Pflichtgegenstände Metall Elektro Holz Bau
-
-____________________________________________________________________
-
-Technisches Seminar *2) *3) .. 3-5 3-5 2-3 2-3
-
-Technisches Zeichnen *4) ..... 2-3 2-3 3-5 3-5
-
-Fachkunde .................... 1-2 1-2 1-2 1-2
-
-Werkstätte ................... 5-9 5-9 5-9 5-9
-
-Betriebswirtschaftliches
-
-Seminar *5) .................. - - - -
-
-Human-kreatives Seminar *6) .. - - - -
-
-Buchführung *7) .............. - - - -
-
-Textverarbeitung ............. - - - -
-
-Fachpraktische Übungen ....... - - - -
-
-Ernährung, Küchenführung,
-
-Service ...................... - - - -
-
-Kreatives Gestalten .......... - - - -
-
-Zweite lebende
-
-Fremdsprache *8) ............. - - - -
-
-Zusätzliche alternative
-
-Pflichtgegenstände *9) ....... 0-4 0-4 0-4 0-4
-
-____________________________________________________________________
-
-Zwischensumme (B) 12-16 12-16 12-16 12-16
-
-____________________________________________________________________
-
-C. Verbindliche Übung
-
-____________________________________________________________________
-
-Summe (A, B, C) 32 32 32 32
-
-____________________________________________________________________
-
-B. Alternative FACHBEREICHE
-
-Pflichtgegenstände Handel Dienst- Tourismus Auto-
-
-- Büro leistungen nom
-
-____________________________________________________________________
-
-Technisches Seminar *2) *3) .. - - - 0-5
-
-Technisches Zeichnen *4) ..... - - - 0-5
-
-Fachkunde .................... - - - 0-3
-
-Werkstätte ................... - - - 0-9
-
-Betriebswirtschaftliches
-
-Seminar *5) .................. 3-5 - - 0-5
-
-Human-kreatives Seminar *6) .. - 3-5 3-5 0-5
-
-Buchführung *7) .............. 3-4 1-3 1-3 0-5
-
-Textverarbeitung ............. 2-4 2-3 2-3 0-4
-
-Fachpraktische Übungen ....... 3-6 - - 0-5
-
-Ernährung, Küchenführung,
-
-Service ...................... - 2-4 3-5 0-5
-
-Kreatives Gestalten .......... 1-4 - 0-3
-
-Zweite lebende
-
-Fremdsprache *8) ............. - - 2-3 0-3
-
-Zusätzliche alternative
-
-Pflichtgegenstände *9) ....... 0-4 0-4 0-4 0-6
-
-____________________________________________________________________
-
-Zwischensumme (B) 12-16 12-16 12-16 12-16
-
-____________________________________________________________________
-
-C. Verbindliche Übung 0-1
-
-____________________________________________________________________
-
-Summe (A, B, C) 32 32 32 32
-
-____________________________________________________________________
-
-D. Freigegenstände 0-4
-
-____________________________________________________________________
-
-E. Unverbindliche Übungen 0-4
-
-____________________________________________________________________
-
-F. Förderunterricht *10)
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-*1) einschließlich Fachsprache.
-
-*2) Technisches Seminar und Grundlagen der Mechanik im Fachbereich
-
-METALL.
-
-*3) Technisches Seminar und Grundlagen der Elektrotechnik im Fachbereich ELEKTRO.
-
-*4) Technisches Zeichnen und Konstruktionsübungen im Fachbereich HOLZ bzw. BAU.
-
-*5) Betriebswirtschaftliches Seminar und angewandte Informatik. *6) Human-kreatives Seminar und fachpraktische Übungen. *7) Buchführung und Wirtschaftsrechnen im Fachbereich HANDEL - BÜRO. *8) Die Fremdsprache ist in Klammer einzusetzen.
-
-*9) Die Festlegung erfolgt durch schulautonome Lehrplanbestimmungen. *10) Siehe Abschnitt II Unterabschnitt F Z 1.
-
-_____________________________________________________________________
-
-V. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+### V. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Der Unterricht geht von den Erfahrungen, dem Bildungsstand und der persönlichen Lebenssituation der Schüler aus.
 
@@ -588,11 +422,11 @@ Leistungsdifferenzierung soll nicht nur auf den Lehrstoff bezogen werden, sonder
 
 Auf die Sicherung der Grundkenntnisse und Grundfertigkeiten durch Nutzung von Zeitressourcen zur Vertiefung und Festigung der Lehrinhalte des Kernbereiches ist Wert zu legen. Auf der Grundlage dieser gesicherten Kenntnisse und Fertigkeiten in den wesentlichen Inhalten des Kernbereiches bietet der im Lehrstoff der alternativen Unterrichtsgegenstände (Fachbereiche) ausgewiesene Erweiterungsbereich leistungsfähigen Schülern die Möglichkeit zum Erwerb zusätzlicher, weiterführender Lehrinhalte.
 
-Technische Fachbereiche
+### Technische Fachbereiche
 
 Die in den vor dem Besuch der Polytechnischen Schule zurückgelegten Schulstufen gewonnenen Erfahrungen mit Natur und Technik sind in den Fachbereichen HOLZ, BAU, METALL oder ELEKTRO durch Realbezug anzuwenden und weiterzuentwickeln.
 
-Die Lehrstoffauswahl ist je nach Fachbereich den Berufsfeldern metallverarbeitender, elektrotechnischer, holzverarbeitender Berufe bzw. der Bau- und Baunebengewerbeberufe zu entnehmen und unter Berücksichtigung aktueller Daten und Technologien - allenfalls auch in Zusammenarbeit mit anderen Bildungseinrichtungen - zu bearbeiten.
+Die Lehrstoffauswahl ist je nach Fachbereich den Berufsfeldern metallverarbeitender, elektrotechnischer, holzverarbeitender Berufe bzw. der Bau- und Baunebengewerbeberufe zu entnehmen und unter Berücksichtigung aktueller Daten und Technologien – allenfalls auch in Zusammenarbeit mit anderen Bildungseinrichtungen – zu bearbeiten.
 
 Bei den gemeinsamen Lern- und Arbeitsprozessen sind zur Verbesserung der sprachlichen Ausdrucksfähigkeit, insbesondere für die Arbeitswelt, kommunikativ ausgeprägte Sozialformen zu wählen.
 
@@ -604,9 +438,9 @@ Wichtig ist auch die Sensibilisierung und Schärfung der Wahrnehmung bezüglich 
 
 Handlungsorientierter Unterricht und ganzheitliche Lern- und Arbeitsweisen fördern die Fähigkeit zum Weiterlernen und zur Gestaltung der eigenen Lernprozesse.
 
-Fachbereich HANDEL-BÜRO
+### Fachbereich HANDEL-BÜRO
 
-Die Lehrstoffauswahl ist dem Berufsfeld der kaufmännischen Berufe (insbesondere Einzelhandels- und Bürokaufmann) zu entnehmen und unter Berücksichtigung aktueller Daten und Technologien - allenfalls auch in Zusammenarbeit mit anderen Bildungseinrichtungen - zu bearbeiten.
+Die Lehrstoffauswahl ist dem Berufsfeld der kaufmännischen Berufe (insbesondere Einzelhandels- und Bürokaufmann) zu entnehmen und unter Berücksichtigung aktueller Daten und Technologien – allenfalls auch in Zusammenarbeit mit anderen Bildungseinrichtungen – zu bearbeiten.
 
 Die Beispiele sind praxisnah zu wählen und in einer der beruflichen Situation möglichst naheliegenden Arbeitsweise zu bearbeiten.
 
@@ -614,21 +448,21 @@ Die eigenständige Beschaffung von nachschlagbaren Daten, Routineberechnungen un
 
 Anstelle einer isolierten Darbietung der Inhalte ist eine Vernetzung im gesamten Fachbereich anzustreben.
 
-Fachbereiche DIENSTLEISTUNGEN und TOURISMUS
+### Fachbereiche DIENSTLEISTUNGEN und TOURISMUS
 
 Praktische und handlungsorientierte Arbeitsweisen sollen eine möglichst verständliche Aufarbeitung von fachtheoretischen Themen ermöglichen.
 
 Regionale Aspekte und Schülerinteressen sind zu berücksichtigen.
 
-Die Lehrstoffauswahl ist nach den beruflichen Interessen der Schüler den Berufsfeldern von Dienstleistungsberufen und Tourismusberufen zu entnehmen und unter Berücksichtigung aktueller Daten und Technologien - allenfalls auch in Zusammenarbeit mit anderen Bildungseinrichtungen - zu bearbeiten.
+Die Lehrstoffauswahl ist nach den beruflichen Interessen der Schüler den Berufsfeldern von Dienstleistungsberufen und Tourismusberufen zu entnehmen und unter Berücksichtigung aktueller Daten und Technologien – allenfalls auch in Zusammenarbeit mit anderen Bildungseinrichtungen – zu bearbeiten.
 
-VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+### VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 des Religionsunterrichtsgesetzes)
 
-- a) Katholischer Religionsunterricht:
+### a) Katholischer Religionsunterricht:
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der katholische Religionsunterricht leistet einen wesentlichen Beitrag zum Bildungsauftrag der Schule und versteht sich als Dienst an den Schülern.
 
@@ -640,107 +474,109 @@ Lernziele:
 
 Der Schüler soll
 
-- - sich als Mensch angenommen erfahren und Haltungen im Umgang miteinander üben, die dem christlichen Menschenbild entsprechen. Diese Erfahrungen sollen ihm helfen, auf die Liebe Gottes aufmerksam zu werden;
+- – sich als Mensch angenommen erfahren und Haltungen im Umgang miteinander üben, die dem christlichen Menschenbild entsprechen. Diese Erfahrungen sollen ihm helfen, auf die Liebe Gottes aufmerksam zu werden;
 
-- - die Beziehungen in den Gemeinschaften, in denen er lebt, bewusst wahrnehmen und dabei die gegenseitige Verantwortung für deren Gelingen erkennen;
+- – die Beziehungen in den Gemeinschaften, in denen er lebt, bewusst wahrnehmen und dabei die gegenseitige Verantwortung für deren Gelingen erkennen;
 
-- - erkennen, dass die Wertschätzung des anderen, Offenheit, Toleranz und Verlässlichkeit wesentliche Voraussetzungen für jede Gemeinschaft sind;
+- – erkennen, dass die Wertschätzung des anderen, Offenheit, Toleranz und Verlässlichkeit wesentliche Voraussetzungen für jede Gemeinschaft sind;
 
-- - Arbeit und Beruf als Aufgabe und Beitrag zur Entfaltung menschlichen Lebens, als Dienst am Mitmenschen und als Chance zur Mitgestaltung der Gesellschaft sowie zur Erhaltung der Schöpfung erkennen;
+- – Arbeit und Beruf als Aufgabe und Beitrag zur Entfaltung menschlichen Lebens, als Dienst am Mitmenschen und als Chance zur Mitgestaltung der Gesellschaft sowie zur Erhaltung der Schöpfung erkennen;
 
-- - das Bewusstsein für solidarisches Handeln im Geiste Jesu, insbesondere mit hilfesuchenden und benachteiligten Menschen, entwickeln;
+- – das Bewusstsein für solidarisches Handeln im Geiste Jesu, insbesondere mit hilfesuchenden und benachteiligten Menschen, entwickeln;
 
-- - bei seinem Streben nach einem geglückten und guten Leben die eigenen Bedürfnisse und Sehnsüchte wahrnehmen, für jene der Mitmenschen sensibel werden und die verschiedenen, oft gegensätzlichen Sinnangebote und Versprechungen von Glück prüfen;
+- – bei seinem Streben nach einem geglückten und guten Leben die eigenen Bedürfnisse und Sehnsüchte wahrnehmen, für jene der Mitmenschen sensibel werden und die verschiedenen, oft gegensätzlichen Sinnangebote und Versprechungen von Glück prüfen;
 
-- - sich mit Formen der Bewältigung von Leid und mit der Frage nach dem Tod auseinandersetzen und die Heilszusage Gottes in Jesus Christus als Grund und Erfüllung menschlicher Hoffnung kennen lernen;
+- – sich mit Formen der Bewältigung von Leid und mit der Frage nach dem Tod auseinandersetzen und die Heilszusage Gottes in Jesus Christus als Grund und Erfüllung menschlicher Hoffnung kennen lernen;
 
-- - an Beispielen und Lebensmodellen erkennen, wie christlicher Glaube im Alltag gelebt werden kann. Er soll dadurch herausgefordert und ermutigt werden, in diesem Geist sowohl sein eigenes Leben verantwortungsbewusst zu gestalten als auch sich mitverantwortlich wissen für die Gegenwart und Zukunft von Gesellschaft und Welt.
+- – an Beispielen und Lebensmodellen erkennen, wie christlicher Glaube im Alltag gelebt werden kann. Er soll dadurch herausgefordert und ermutigt werden, in diesem Geist sowohl sein eigenes Leben verantwortungsbewusst zu gestalten als auch sich mitverantwortlich wissen für die Gegenwart und Zukunft von Gesellschaft und Welt.
 
-Lehrstoff für den Kernbereich:
+### Lehrstoff für den Kernbereich:
 
 Sich selbst verstehen und annehmen
 
-- - Wie sehe ich mich? Meine Wünsche, Träume, Ängste, Hoffnungen,...
+- – Wie sehe ich mich? Meine Wünsche, Träume, Ängste, Hoffnungen,...
 
-- - Wie sehen mich meine Mitmenschen? Meine Rollen, meine Masken,...
+- – Wie sehen mich meine Mitmenschen? Meine Rollen, meine Masken,...
 
-- - Gott liebt mich, so wie ich bin (Jes 43, 1: Röm 8, 15-17) Alles im Leben ist Beziehung
+- – Gott liebt mich, so wie ich bin (Jes 43, 1: Röm 8, 15–17)
 
-- - Meine Beziehung zu Menschen, die mir besonders nahe stehen:
+### Alles im Leben ist Beziehung
 
-Familie, Freunde,...
+- – Meine Beziehung zu Menschen, die mir besonders nahe stehen: Familie, Freunde,...
 
-- - Voraussetzungen für partnerschaftliche Beziehungen:
+- – Voraussetzungen für partnerschaftliche Beziehungen: Zärtlichkeit, Liebe, Treue, Verantwortung,...
 
-Zärtlichkeit, Liebe, Treue, Verantwortung,...
+- – Der Bund der Ehe als Liebes- und Lebensgemeinschaft
 
-- - Der Bund der Ehe als Liebes- und Lebensgemeinschaft
+- – Meine Beziehung zu Gott. Gebet und Meditation, Gottesdienst,...
 
-- - Meine Beziehung zu Gott. Gebet und Meditation, Gottesdienst,... Sehnsucht nach Sinn und Glück
+### Sehnsucht nach Sinn und Glück
 
-- - Persönliche Glücksvorstellungen
+- – Persönliche Glücksvorstellungen
 
-- - Auf der Suche nach Glück und erfülltem Leben (Joh 10, 10)
+- – Auf der Suche nach Glück und erfülltem Leben (Joh 10, 10)
 
-- - Kritische Auseinandersetzung mit Glücksversprechungen: Konsum, Geld, Werbung,..., Aberglauben,..., Drogen,...
+- – Kritische Auseinandersetzung mit Glücksversprechungen: Konsum, Geld, Werbung,..., Aberglauben,..., Drogen,...
 
-- - Misserfolg und Scheitern, Leid und Tod als Herausforderungen im Leben
+- – Misserfolg und Scheitern, Leid und Tod als Herausforderungen im Leben
 
-- - Umkehr - Versöhnung (Mk 1, 15; Mk 2, 5f)
+- – Umkehr – Versöhnung (Mk 1, 15; Mk 2, 5f)
 
-- - Unser Gott - ein Gott des Lebens und der Liebe (Joh 4, 1-26) Jesus Christus - Gott ist Mensch geworden
+- – Unser Gott – ein Gott des Lebens und der Liebe (Joh 4, 1–26)
 
-- - Mein Jesusbild
+### Jesus Christus – Gott ist Mensch geworden
 
-- - Jesus in seiner Zeit und Umwelt
+- – Mein Jesusbild
 
-- - Die Botschaft Jesu in Wort und Tat:
+- – Jesus in seiner Zeit und Umwelt
 
-  - - Jesu menschliches Ringen um seinen Weg (Mt 4, 1-11)
+- – Die Botschaft Jesu in Wort und Tat:
 
-  - - Seine Offenheit für alle Menschen
+- – Jesu menschliches Ringen um seinen Weg (Mt 4, 1–11)
 
-  - - Sein Vertrauen auf Gott, seinen Vater
+- – Seine Offenheit für alle Menschen
 
-- - Die Begegnung mit Jesus Christus fordert zur Entscheidung heraus
+- – Sein Vertrauen auf Gott, seinen Vater
 
-  - - Als mündiger Christ in der Kirche leben
+- – Die Begegnung mit Jesus Christus fordert zur Entscheidung heraus
 
-  - - Ökumene - auf dem Weg zur versöhnten Vielfalt
+- – Als mündiger Christ in der Kirche leben
 
-Das Leben christlich gestalten - Leben aus dem Heiligen Geist
+- – Ökumene – auf dem Weg zur versöhnten Vielfalt
 
-- - Beispiele und Lebensmodelle aus dem Alltag
+### Das Leben christlich gestalten – Leben aus dem Heiligen Geist
 
-  - - Das Wirken des Hl. Geistes in „geisterfüllten” Menschen
+- – Beispiele und Lebensmodelle aus dem Alltag
 
-- - Ehrfurcht vor der Würde und dem Wert des Menschen: Schutz des Lebens, Sterbebegleitung, Gentechnologie,...
+- – Das Wirken des Hl. Geistes in „geisterfüllten” Menschen
 
-- - Achtung der Rechte und Überzeugung des anderen
+- – Ehrfurcht vor der Würde und dem Wert des Menschen: Schutz des Lebens, Sterbebegleitung, Gentechnologie,...
 
-- - Die christliche Sicht der Arbeit
+- – Achtung der Rechte und Überzeugung des anderen
 
-  - - Job - Beruf - Berufung
+- – Die christliche Sicht der Arbeit
 
-- - Verantwortung übernehmen - solidarisch leben und handeln: im Bereich von Arbeit und Güterverteilung, in Wirtschaft und Politik, mit den Schwachen und Ausgegrenzten
+- – Job – Beruf – Berufung
 
-- - Religiöse Lebenskultur: Sonntag, Feste, Bräuche,...
+- – Verantwortung übernehmen – solidarisch leben und handeln: im Bereich von Arbeit und Güterverteilung, in Wirtschaft und Politik, mit den Schwachen und Ausgegrenzten
 
-- - Freizeit: Zeit für mich - Zeit für die Gemeinschaft
+- – Religiöse Lebenskultur: Sonntag, Feste, Bräuche,...
 
-  - - Mitleben in Vereinen, kirchlichen Bewegungen und Gruppierungen
+- – Freizeit: Zeit für mich – Zeit für die Gemeinschaft
+
+- – Mitleben in Vereinen, kirchlichen Bewegungen und Gruppierungen
 
 Die in Klammern angeführten Bibelstellen sind als Anregung zu verstehen.
 
-Lehrstoff für den Erweiterungsbereich:
+### Lehrstoff für den Erweiterungsbereich:
 
 Der Lehrstoff für den Erweiterungsbereich ist vom Religionslehrer entsprechend den konkreten Notwendigkeiten und Bedürfnissen der Schüler einer Klasse heraus zu entwickeln. Er kann so konkreter den örtlichen und zeitlichen Gegebenheiten, wie diese im Schulalltag und im religiösen Leben der Regionen vorzufinden sind, gerecht werden. Er kann und wird auch Themen des Kernstoffes erweitern und vertiefen.
 
-Art des Lehrplanes:
+### Art des Lehrplanes:
 
 Der Rahmencharakter des Lehrplanes ermöglicht dem Religionslehrer den Lehrstoff und die Lernziele hinsichtlich ihrer Auswahl, ihres Schwerpunktes, ihrer zeitlichen Abfolge und nach der Situation der jeweiligen Klasse gemäß den didaktischen Grundsätzen einzuteilen. Dadurch können die Möglichkeiten für fächerübergreifenden Unterricht genützt und der Bezug zu Schwerpunktsetzungen des Schulstandortes hergestellt werden.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Der Religionsunterricht begleitet die jungen Menschen bei ihrem Fragen und Suchen nach dem Geheimnis von Leben und Welt. Er lädt sie zu einem Dialog zwischen Glaubensüberlieferung und Lebenserfahrung ein, der zu einer verantwortlichen Gestaltung des Lebens befähigen und ermutigen will.
 
@@ -748,29 +584,29 @@ Leben und Glauben werden dabei in ihrer spannungsvollen Einheit zur Sprache gebr
 
 Der Religionsunterricht in der Polytechnischen Schule unterscheidet sich aber von jenem in der Hauptschule durch die besondere Aufgabe dieser Schulart, die Schüler auf das Berufsleben vorzubereiten.
 
-- - Die Schüler mit ihren sehr unterschiedlichen Welt-, Lebens- und Glaubenserfahrungen stehen im Mittelpunkt des Religionsunterrichtes.
+- – Die Schüler mit ihren sehr unterschiedlichen Welt-, Lebens- und Glaubenserfahrungen stehen im Mittelpunkt des Religionsunterrichtes.
 
-- - In der Phase der Neuorientierung begleitet der Religionsunterricht die jungen Menschen und bietet Hilfestellung zur Persönlichkeitsentfaltung an.
+- – In der Phase der Neuorientierung begleitet der Religionsunterricht die jungen Menschen und bietet Hilfestellung zur Persönlichkeitsentfaltung an.
 
-- - Inhalt des Unterrichtes sind der christliche Glaube und das menschliche Leben sowie deren Mit-, In- und Gegeneinander.
+- – Inhalt des Unterrichtes sind der christliche Glaube und das menschliche Leben sowie deren Mit-, In- und Gegeneinander.
 
-- - Der Religionsunterricht ermöglicht den Schülern in einer Atmosphäre gegenseitiger Wertschätzung und des Vertrauens ihr Leben zur Sprache zu bringen. Dabei ist auf selbständiges und kritisches Denken Wert zu legen. Selbstkritische Reflexion des eigenen Verhaltens sowie verantwortungsbewusstes Handeln sind anzustreben und zu fördern.
+- – Der Religionsunterricht ermöglicht den Schülern in einer Atmosphäre gegenseitiger Wertschätzung und des Vertrauens ihr Leben zur Sprache zu bringen. Dabei ist auf selbständiges und kritisches Denken Wert zu legen. Selbstkritische Reflexion des eigenen Verhaltens sowie verantwortungsbewusstes Handeln sind anzustreben und zu fördern.
 
-- - Die Erfahrungen der Schüler werden aus der Perspektive der Botschaft des christlichen Glaubens reflektiert, der in Jesus Christus seine Mitte hat.
+- – Die Erfahrungen der Schüler werden aus der Perspektive der Botschaft des christlichen Glaubens reflektiert, der in Jesus Christus seine Mitte hat.
 
-- - In einer Auseinandersetzung mit der Medienwelt der Schüler werden Chancen und Gefahren der Medien aufgezeigt. Dadurch wird ein verantwortungsbewusster Umgang mit diesen gefördert.
+- – In einer Auseinandersetzung mit der Medienwelt der Schüler werden Chancen und Gefahren der Medien aufgezeigt. Dadurch wird ein verantwortungsbewusster Umgang mit diesen gefördert.
 
-- - Aktuelle Anlässe und deren Gestaltung im Schulleben, in Familie, Gesellschaft und Kirche, Begegnungen mit Persönlichkeiten, die Durchführung von Lehrausgängen, Exkursionen, religiösen Übungen und Orientierungstagen erweitern und konkretisieren das Erfahrungswissen und unterstützen die Persönlichkeitsbildung sowie das Christsein im Alltag.
+- – Aktuelle Anlässe und deren Gestaltung im Schulleben, in Familie, Gesellschaft und Kirche, Begegnungen mit Persönlichkeiten, die Durchführung von Lehrausgängen, Exkursionen, religiösen Übungen und Orientierungstagen erweitern und konkretisieren das Erfahrungswissen und unterstützen die Persönlichkeitsbildung sowie das Christsein im Alltag.
 
-- - Der Religionsunterricht greift auch aktuelle gesellschaftliche Themen auf und bietet Information aber auch Hilfestellung aus christlich-ethischer Sicht an.
+- – Der Religionsunterricht greift auch aktuelle gesellschaftliche Themen auf und bietet Information aber auch Hilfestellung aus christlich-ethischer Sicht an.
 
-- - Fächerübergreifende, fächerverbindende und projektorientierte Unterrichtsformen bieten eine besondere Chance, die Vernetzung von Glaube und Leben zu unterstreichen.
+- – Fächerübergreifende, fächerverbindende und projektorientierte Unterrichtsformen bieten eine besondere Chance, die Vernetzung von Glaube und Leben zu unterstreichen.
 
 Ein derart ausgerichteter Religionsunterricht fördert die religiöse Wahrnehmungs-, Urteils- und Entscheidungsfähigkeit der Schüler und leistet damit einen wesentlichen und spezifischen Beitrag zum Erwerb von Ich-Kompetenz, von religiöser und ethischer Sachkompetenz sowie von Sozialkompetenz.
 
-- b) Evangelischer Religionsunterricht
+### b) Evangelischer Religionsunterricht
 
-Allgemeines Bildungsziel:
+### Allgemeines Bildungsziel:
 
 Der evangelische Religionsunterricht an den Polytechnischen Schulen soll den jungen Menschen vor der Berufswahl die Grundwahrheiten ihres evangelischen Glaubens in einfacher Form an Hand biblischer Texte vor Augen stellen und sie durch einen Überblick über die Probleme und Tatsachen ihres Lebens und des Lebens der Allgemeinheit aus christlicher Schau zu einem aus dem Geist des Evangeliums gestalteten Dasein leiten.
 
@@ -780,17 +616,19 @@ Leitthema: „Seid aber Täter des Wortes und nicht Hörer allein” (Jak. 1,22)
 
 I. Wir leben in unserem Glauben
 
-Die Bibel - Wer ist Jesus Christus? - Das Christentum und die moderne Wissenschaft - Die Ökumene - Das Christentum und andere Formen religiösen und geistigen Lebens - Warum sind wir evangelisch? II. Wir leben aus unserem Glauben
+Die Bibel – Wer ist Jesus Christus? – Das Christentum und die moderne Wissenschaft – Die Ökumene – Das Christentum und andere Formen religiösen und geistigen Lebens – Warum sind wir evangelisch?
 
-Mensch und Mitmensch: Ehe und Familie - Kinder, Eltern, Lehrer - Kameradschaft, Freundschaft, Liebe - Der Christ in der Wirtschaft.
+II. Wir leben aus unserem Glauben
 
-Der Mensch in der modernen Welt: Beruf und Arbeit - Technik, Fluch oder Segen? - Krieg und Frieden - Der Mensch: Zerstörer oder Hüter der Schöpfung?
+Mensch und Mitmensch: Ehe und Familie – Kinder, Eltern, Lehrer – Kameradschaft, Freundschaft, Liebe – Der Christ in der Wirtschaft.
 
-Der Mensch und die Freizeit: Die Massenmedien - Natur und Sport - Kunst und Wissenschaft.
+Der Mensch in der modernen Welt: Beruf und Arbeit – Technik, Fluch oder Segen? – Krieg und Frieden – Der Mensch: Zerstörer oder Hüter der Schöpfung?
 
-Wie bleibe ich evangelischer Christ in der modernen Welt? Ich und meine Gemeinde - Mein Dienst in der Christenheit und in der Welt.
+Der Mensch und die Freizeit: Die Massenmedien – Natur und Sport – Kunst und Wissenschaft.
 
-- c) Altkatholischer Religionsunterricht
+Wie bleibe ich evangelischer Christ in der modernen Welt? Ich und meine Gemeinde – Mein Dienst in der Christenheit und in der Welt.
+
+### c) Altkatholischer Religionsunterricht
 
 ### I. Allgemeines:
 
@@ -798,79 +636,79 @@ Der Bildungsgang für den altkatholischen Religionsunterricht an der Polytechnis
 
 Können Schüler der Polytechnischen Schule zu eigenen Sammelgruppen zusammengezogen werden, dann ist nach den unter Punkt II gebotenen Lehrplanaufgaben zu unterrichten. Im anderen Falle sind einzelne Schüler einer entsprechenden Volks-, Haupt- oder Sonderschulgruppe beizuziehen.
 
-II. Bildungs- und Lehraufgabe:
+### II. Bildungs- und Lehraufgabe:
 
-- 1. Vertiefung der bisher im Religionsunterricht gewonnenen
+- 1. Vertiefung der bisher im Religionsunterricht gewonnenen Kenntnisse.
 
-Kenntnisse.
-
-- 2. Behandlung der Erfahrungen des täglichen Lebens in ihren
-
-Beziehungen zur christlichen Lehre.
+- 2. Behandlung der Erfahrungen des täglichen Lebens in ihren Beziehungen zur christlichen Lehre.
 
 Im besonderen ist auf eine Darlegung des Verhältnisses zwischen Kirche und Staat sowie der ökumenischen Situation Bedacht zu nehmen.
 
 Ferner ist das Verhältnis des einzelnen Gemeindemitgliedes zu seiner Kirche unter Beachtung von Verfassung, Lehre und Liturgie zu erörtern.
 
-- d) Israelitischer Religionsunterricht
+### d) Israelitischer Religionsunterricht
 
-Geschichte:
+### Geschichte:
 
 Wiederholung des Stoffes der 4. Hauptschulklasse, Geschichte der Juden in Österreich unter besonderer Berücksichtigung der Geschichte der Juden in Wien.
 
 Geschichte der zionistischen Bewegung bis zur Staatsgründung (Pinsker, Herzl, Achad Haam, Weizmann, Balfour-Deklaration). Bedeutung des UNO-Beschlusses über die Errichtung eines jüdischen Staates in Palästina, die Verwirklichung dieses Beschlusses am 14. Mai 1948 (5.Ijar, Tag der Unabhängigkeit).
 
-Gebetbuch:
+### Gebetbuch:
 
-Nähere Kenntnisse der Gebetsordnungen. Inhalt und Sinn der
+Nähere Kenntnisse der Gebetsordnungen. Inhalt und Sinn der wichtigen Gebete an den Wochentagen, am Sabbat und an den Feiertagen.
 
-wichtigen Gebete an den Wochentagen, am Sabbat und an den Feiertagen.
+### Hebräische Sprache:
 
-Hebräische Sprache:
+Fortsetzung des hebräischen Sprachunterrichtes, aufgebaut auf dem bisher Gelernten.
 
-Fortsetzung des hebräischen Sprachunterrichtes, aufgebaut auf dem
-
-bisher Gelernten.
-
-- e) Islamischer Religionsunterricht
+### e) Islamischer Religionsunterricht
 
 Siehe Bekanntmachung BGBl. Nr. 421/1983.
 
-- f) Neuapostolischer Religionsunterricht
+### f) Neuapostolischer Religionsunterricht
 
-Siehe Bekanntmachung BGBl. Nr. 269/1986.
+Siehe Bekanntmachung BGBl. II Nr. 82/2006.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
+### g) Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 
 Siehe Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Syrisch-orthodoxer Religionsunterricht
+### h) Orientalisch-orthodoxer Religionsunterricht
 
-Siehe Bekanntmachung BGBl. Nr. 467/1988.
+Siehe Bekanntmachung BGBl. II Nr. 201/2004.
 
-VII. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+### i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
-A. PFLICHTGEGENSTÄNDE
+Siehe Bekanntmachung BGBl. Nr. 441/1991.
 
-BERUFSORIENTIERUNG UND LEBENSKUNDE
+### j) Buddhistischer Religionsunterricht
 
-Bildungs- und Lehraufgabe:
+Siehe Bekanntmachung BGBl. Nr. 225/1992.
+
+### VII. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+
+### A. PFLICHTGEGENSTÄNDE
+
+### BERUFSORIENTIERUNG UND LEBENSKUNDE
+
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - in Selbständigkeit und Selbstbewußtsein gefördert werden;
+- – in Selbständigkeit und Selbstbewußtsein gefördert werden;
 
-- - sich seiner Neigungen, Interessen, Fähigkeiten und persönlichen Erfahrungen bewußt werden;
+- – sich seiner Neigungen, Interessen, Fähigkeiten und persönlichen Erfahrungen bewußt werden;
 
-- - positive Werthaltungen, kreative Handlungsfähigkeiten und soziale Kompetenz erwerben und diese in unterschiedlichen Lebensbereichen einsetzen können;
+- – positive Werthaltungen, kreative Handlungsfähigkeiten und soziale Kompetenz erwerben und diese in unterschiedlichen Lebensbereichen einsetzen können;
 
-- - persönliche Handlungs- und Entscheidungsfähigkeit im Berufsfindungsprozeß entwickeln;
+- – persönliche Handlungs- und Entscheidungsfähigkeit im Berufsfindungsprozeß entwickeln;
 
-- - sich Kenntnisse über die Berufs- und Arbeitswelt aneignen und sich aktiv mit der gesellschaftlichen Bedeutung von Beruf und Arbeit auseinandersetzen;
+- – sich Kenntnisse über die Berufs- und Arbeitswelt aneignen und sich aktiv mit der gesellschaftlichen Bedeutung von Beruf und Arbeit auseinandersetzen;
 
-- - lebensbegleitendes Lernen, kontinuierliches Neuorientieren und Qualifizieren als Erfordernis bei sich ständig verändernden Berufsanforderungen erkennen.
+- – lebensbegleitendes Lernen, kontinuierliches Neuorientieren und Qualifizieren als Erfordernis bei sich ständig verändernden Berufsanforderungen erkennen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -878,9 +716,7 @@ Berufsorientierung:
 
 Persönlichkeit und Beruf:
 
-Interessen, Neigungen und Fähigkeiten (Selbsteinschätzung) -
-
-berufliche Anforderungen.
+Interessen, Neigungen und Fähigkeiten (Selbsteinschätzung) – berufliche Anforderungen.
 
 Ausgewählte Berufsfelder bzw. Berufe. Berufsbiografien.
 
@@ -890,9 +726,7 @@ Berufswunsch und Realisierbarkeit, Lebens- und Karriereplanung, Auswertung von R
 
 Bedeutung und Bedingungen beruflicher Arbeit:
 
-Arbeit als Teilnahme am gesellschaftlichem Leben und Dienst am
-
-Menschen. Arbeitsmarkt.
+Arbeit als Teilnahme am gesellschaftlichem Leben und Dienst am Menschen. Arbeitsmarkt.
 
 Arbeitnehmerisches und unternehmerisches Denken bzw. Handeln (Wirtschaftlichkeitsprinzip).
 
@@ -908,21 +742,13 @@ Ausbildungmöglichkeiten im Anschluß an die Schulpflicht:
 
 Schulische Bildungswege.
 
-Die Ausbildung im dualen System: Lehrvertrag, Ausbildungsvorschriften; Lernen als Lehrling; Arbeitsbedingungen;
-
-Mitbestimmung, Mitgestaltung und Mitverantwortung am Arbeitsplatz;
-
-Arbeitszeit, Entgelt. Fort- und Weiterbildungsmöglichkeiten für Berufstätige.
+Die Ausbildung im dualen System: Lehrvertrag, Ausbildungsvorschriften; Lernen als Lehrling; Arbeitsbedingungen; Mitbestimmung, Mitgestaltung und Mitverantwortung am Arbeitsplatz; Arbeitszeit, Entgelt. Fort- und Weiterbildungsmöglichkeiten für Berufstätige.
 
 Lebenskunde:
 
 Klassen- und Schulgemeinschaft; soziales Lernen.
 
-Persönliche Situation des Schülers; von Mädchen und Burschen.
-
-Erlebte Erziehung. Konflikte - Lösungsmöglichkeiten. Sinnvolle
-
-Freizeitgestaltung, Medien.
+Persönliche Situation des Schülers; von Mädchen und Burschen. Erlebte Erziehung. Konflikte – Lösungsmöglichkeiten. Sinnvolle Freizeitgestaltung, Medien.
 
 Lern- und Entspannungstechniken.
 
@@ -934,25 +760,25 @@ Individuelle Freiheit und gesellschaftliche Normen, der Jugendliche im Rechtssta
 
 Partnerschaft und Sexualität.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
-Der Berufsorientierung und Lebenskunde kommt - insbesondere in der Orientierungsphase - eine fächerübergreifende und vernetzende Funktion zu.
+Der Berufsorientierung und Lebenskunde kommt – insbesondere in der Orientierungsphase – eine fächerübergreifende und vernetzende Funktion zu.
 
 Der Unterricht ist erfahrungs- und schülerorientiert, berücksichtigt generationsübergreifendes Lernen bietet Anregungen zu sinnvoller Freizeitgestaltung. Die Beachtung von Anliegen und Befindlichkeiten einzelner Schüler, von Schülergruppen bzw. der Klassengemeinschaft, aktuelle Anlässe im Schulleben können der geeignete Ausgangspunkt für das Verfolgen der Bildungsziele sein.
 
 Realbegegnungen in ihrer unterschiedlichen Form (Lehrausgänge, Berufspraktische Tage bzw. Wochen, Betriebserkundungen, außerschulische Experten im Unterricht, usw.) unterstützen die Persönlichkeitsbildung und Berufsorientierung und sind wertvolle Hilfen für die Berufsentscheidung. Für Schüler, die noch zu keiner Entscheidung in Hinblick auf ihre Berufs- und Bildungswahl gekommen sind, sollen begleitende Maßnahmen zur persönlichen Beratung und Betreuung gesetzt werden.
 
-POLITISCHE BILDUNG UND WIRTSCHAFTSKUNDE
+### POLITISCHE BILDUNG UND WIRTSCHAFTSKUNDE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - ausgehend von den gegenwärtigen Ereignissen im gesellschaftlichen, politischen, kulturellen und wirtschaftlichen Leben in Österreich, Europa und der Welt altersgemäße Einblicke in Ursachen, Zusammenhänge und zeitgeschichtliche Hintergründe erhalten;
+- – ausgehend von den gegenwärtigen Ereignissen im gesellschaftlichen, politischen, kulturellen und wirtschaftlichen Leben in Österreich, Europa und der Welt altersgemäße Einblicke in Ursachen, Zusammenhänge und zeitgeschichtliche Hintergründe erhalten;
 
-- - die Fähigkeit erlangen, sich bewußt zu informieren, um durch objektives und verantwortungsbewußtes Handeln Verständigungsbereitschaft und Demokratiebewußtsein zu entwickeln.
+- – die Fähigkeit erlangen, sich bewußt zu informieren, um durch objektives und verantwortungsbewußtes Handeln Verständigungsbereitschaft und Demokratiebewußtsein zu entwickeln.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -960,15 +786,11 @@ Politische Bildung:
 
 Menschenrechte.
 
-Demokratie (direkte und indirekte), Konflikte und Konfliktlösungen
-
-in der Gesellschaft.
+Demokratie (direkte und indirekte), Konflikte und Konfliktlösungen in der Gesellschaft.
 
 Grundzüge der österreichischen Verfassung, Politische Parteien, Interessenvertretungen.
 
-Möglichkeiten politischer Partizipation auf Schul-, Gemeinde-,
-
-Landes- und Bundesebene.
+Möglichkeiten politischer Partizipation auf Schul-, Gemeinde-, Landes- und Bundesebene.
 
 Österreich und die Europäische Union.
 
@@ -990,35 +812,33 @@ Beispiele für wirtschaftliche Veränderungen (zB Globalisierung) und ökonomisc
 
 Pflichtversicherungen, freiwillige Versicherungen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Kriterien für die Auswahl der Lehrinhalte bzw. Schwerpunktsetzungen können gegenwärtige Verhältnisse, tagespolitisch oder wirtschaftlich aktuelle sowie die Zukunft der Schüler betreffende Ereignisse sein. Für den Schüler soll durchschaubar werden, daß die Lehrinhalte in Beziehung zueinander stehen. Auf einen altersgemäßen Überblick und Einblick in Zusammenhänge ist stets zu achten.
 
 Informationen aus Medien sollen gezielt herangezogen werden, Vergleiche können zum kritischen Umgang mit diesen Informationen hinführen. Anhand von überschaubaren Beispielen soll ein kritisches Bewußtsein in Bezug auf gezielte Beeinflussung, Steuerung von Meinungen durch verschiedene Möglichkeiten der medialen Darstellung geweckt werden.
 
-DEUTSCH
+### DEUTSCH
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - in seiner sprachlichen Handlungsfähigkeit,
+- – in seiner sprachlichen Handlungsfähigkeit,
 
-- - im Gesprächs- und Sozialverhalten sowie
+- – im Gesprächs- und Sozialverhalten sowie
 
-- - in der schriftlichen Kommunikation
+- – in der schriftlichen Kommunikation
 
 Kompetenzen ausbauen, die seine persönliche und berufliche Entwicklung fördern und ihm die Teilnahme sowie Mitgestaltung am kulturellen und öffentlichen Leben ermöglicht.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
 Mündliche Kommunikation:
 
-Kommunikationsbarrieren überwinden durch Rollenspiel, nonverbale
-
-Kommunikation usw.
+Kommunikationsbarrieren überwinden durch Rollenspiel, nonverbale Kommunikation usw.
 
 Diskussionstechniken verbessern (bewußt zuhören, eigene Meinung formulieren, andere Meinungen anerkennen und überprüfen; Konflikte erkennen und Lösungsmöglichkeiten finden).
 
@@ -1038,21 +858,21 @@ Sprache bewußt, kritisch und konstruktiv einsetzen, den altersgemäßen Wortsch
 
 Texte und Medien:
 
-Motivieren zum Lesen als Freizeitbeschäftigung und Bildungsfaktor. Verbessern der Technik des sinnerfassenden Lesens.
+Motivieren zum Lesen als Freizeitbeschäftigung und Bildungsfaktor.
+
+Verbessern der Technik des sinnerfassenden Lesens.
 
 Kennenlernen und Reflektieren von Beispielen aus der Jugendliteratur und der allgemeinen Literatur.
 
 Selbständiges Erweitern des Wissens durch Lesen und durch Nachschlagen in berufsorientierten Gebrauchstexten sowie Sach- und Fachbüchern bzw. elektronischen Datenträgern.
 
-Persönliches Beurteilen und kritisches Auswählen von Texten und
-
-elektronischen Medien.
+Persönliches Beurteilen und kritisches Auswählen von Texten und elektronischen Medien.
 
 Schriftliche Arbeiten:
 
 4 bis 6 Schularbeiten im Schuljahr im Gesamtausmaß von 4 bis 7 Unterrichtseinheiten (mindestens 2 Schularbeiten pro Semester).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Das Üben mündlicher und schriftlicher Kommunikation soll sinnvollerweise in fachübergreifenden Handlungszusammenhängen erfolgen. Jeder Unterrichtsgegenstand soll explizit zur Sprachbildung beitragen.
 
@@ -1066,7 +886,7 @@ Die Verbesserung der Rechtschreibung soll sich an den individuellen Vorkenntniss
 
 Bei der Leistungsbeurteilung sind alle Lernbereiche gleichermaßen zu berücksichtigen.
 
-Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache”
+### Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache”
 
 Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung (Lehrplan der Hauptschule) findet unter besonderer Berücksichtigung der vorausgegangenen schulischen Lernerfahrungen sowie unter Einbeziehung einer für die künftige berufliche Tätigkeit erforderlichen grundlegenden fachsprachlichen Schwerpunktsetzung Anwendung.
 
@@ -1078,17 +898,19 @@ Eine Berücksichtigung der zum Teil sehr unterschiedlichen Vorkenntnisse der Sch
 
 Dies ist schon allein deshalb erforderlich, weil Schüler mit nichtdeutscher Muttersprache in vielen Fällen in einem mehr oder weniger großen Ausmaß am Unterricht des Pflichtgegenstandes „Deutsch” teilnehmen bzw. in diesen immer wieder integriert werden. Die unterrichtspraktische Verklammerung zwischen einzelnen Teilbereichen des Lehrplanes für Deutsch mit jenen des Lehrplan-Zusatzes wird mit zunehmender Lernzeit wachsen und schließlich fließend ineinander übergehen.
 
-LEBENDE FREMDSPRACHE (Englisch)
+### LEBENDE FREMDSPRACHE (Englisch)
 
-(Französisch, Italienisch, Kroatisch, Slowenisch, Ungarisch) Bildungs- und Lehraufgabe:
+### (Französisch, Italienisch, Kroatisch, Slowenisch, Ungarisch)
+
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - Situationen des beruflichen und privaten Lebens in der Fremdsprache bewältigen können und
+- – Situationen des beruflichen und privaten Lebens in der Fremdsprache bewältigen können und
 
-- - eine aufgeschlossene Haltung gegenüber Menschen anderer Sprachgemeinschaften, deren Lebensweise und Kultur einnehmen und offen sein für Kontakte von Mensch zu Mensch.
+- – eine aufgeschlossene Haltung gegenüber Menschen anderer Sprachgemeinschaften, deren Lebensweise und Kultur einnehmen und offen sein für Kontakte von Mensch zu Mensch.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -1116,7 +938,7 @@ Schularbeiten:
 
 4 bis 6 Schularbeiten im Schuljahr im Gesamtausmaß von 4 bis 7 Unterrichtseinheiten (mindestens 2 Schularbeiten pro Semester).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Durch schulautonome Bestimmungen kann auch eine andere Lebende Fremdsprache zum Gegenstand des Sprachunterrichts bestimmt werden (siehe Abschnitt IV Z 2). Der Unterricht baut auf den Vorkenntnissen aus dem Sprachunterricht der vorhergehenden Schulstufen auf. Grundsätzlich wird die Fremdsprache im Unterricht verwendet. Auf die mündliche Ausdrucksfähigkeit ist daher besonderer Wert zu legen. Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Privat- und Berufsleben mit dem Schwerpunkt Kommunikation, wobei die Fähigkeit und Bereitschaft sich zu verständigen vor der unbedingten grammatikalischen Richtigkeit steht.
 
@@ -1126,27 +948,27 @@ Die Grammatik dient zur Unterstützung der mündlichen und schriftlichen Kommuni
 
 Einfache Texte und Gebrauchsanleitungen von einfachen Geräten oder gängiger Software sollen sinngemäß richtig (übersetzt) wiedergegeben bzw. interpretiert werden.
 
-MATHEMATIK
+### MATHEMATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die Sicherheit in den Grundrechnungsarten, im Schlußrechnen und Prozentrechnen verbessern;
+- – die Sicherheit in den Grundrechnungsarten, im Schlußrechnen und Prozentrechnen verbessern;
 
-- - gängige private und berufliche Aufgabenstellungen selbständig mathematisch lösen;
+- – gängige private und berufliche Aufgabenstellungen selbständig mathematisch lösen;
 
-- - den Zusammenhang von Problemstellung und Arbeitsweisen zu deren Lösung erkennen;
+- – den Zusammenhang von Problemstellung und Arbeitsweisen zu deren Lösung erkennen;
 
-- - anhand lebenspraktischer Beispiele einfache Funktionen in verschiedenen Formen darstellen;
+- – anhand lebenspraktischer Beispiele einfache Funktionen in verschiedenen Formen darstellen;
 
-- - Grundkenntnisse im Bereich des technischen Fachrechnens erlangen;
+- – Grundkenntnisse im Bereich des technischen Fachrechnens erlangen;
 
-- - Grundkenntnisse im Bereich des wirtschaftlichen Rechnens vertiefen und Grundsätze ordnungsgemäßer Buchführung kennenlernen;
+- – Grundkenntnisse im Bereich des wirtschaftlichen Rechnens vertiefen und Grundsätze ordnungsgemäßer Buchführung kennenlernen;
 
-- - zu wirtschaftlichem Denken und längerfristigem Planen angeregt und zu kritischem Konsumverhalten hingeführt werden.
+- – zu wirtschaftlichem Denken und längerfristigem Planen angeregt und zu kritischem Konsumverhalten hingeführt werden.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -1156,9 +978,7 @@ Grundrechnungsarten (mit Bestimmung von Stellenwerten), Prozentrechnung anhand v
 
 Funktionen:
 
-Direkte und indirekte Proportionalität, Koordinatensystem,
-
-Wertetabelle, Linearität und deren Darstellung.
+Direkte und indirekte Proportionalität, Koordinatensystem, Wertetabelle, Linearität und deren Darstellung.
 
 Darstellung von Daten durch Diagramme und Mittelwerte. Gleichungssysteme.
 
@@ -1178,19 +998,17 @@ Reisen: Fahrplan, Geschwindigkeit, Wechselkurse, Kalkulation.
 
 Rund ums Kraftfahrzeug: Kosten, Steuer, Versicherung, Anhalteweg, Diagramme.
 
-Arbeiten mit Werkstoffen: Dichte, Masse, Mischungen, Verschnitt,
-
-Bohrungen.
+Arbeiten mit Werkstoffen: Dichte, Masse, Mischungen, Verschnitt, Bohrungen.
 
 Schularbeiten:
 
 4 bis 6 Schularbeiten im Schuljahr im Gesamtausmaß von 4 bis 7 Unterrichtseinheiten (mindestens 2 Schularbeiten pro Semester).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Interessens- und Leistungsdifferenzierung soll nicht nur auf Schwierigkeitsgrad, Auswahl und Menge der Lehrstoffinhalte bezogen werden, sondern vor allem durch Art der Bearbeitung der im Lehrstoff angeführten Themen auf unterschiedlichem Niveau erfolgen. Je nach Leistungsfähigkeit der Schüler soll schrittweise eine höhere Abstraktionsebene angestrebt werden. Bei der Auswahl aus den anwendungsorientierten Aufgabenstellungen ist von den Interessen und dem Leistungsvermögen der Schüler auszugehen.
 
-Im Lernbereich Wirtschaftsrechnen sollen - vom persönlichen Erleben und vom Privathaushalt ausgehend - wirtschaftliche Zusammenhänge rechnerisch erfaßt werden. Grundlegende Buchführungstechniken (Ein- und Ausgabenrechnung) nach den sogenannten „Grundsätzen ordnungsgemäßer Buchführung” sind in dem Ausmaß zu vermitteln, wie es für den privaten Gebrauch, das Verständnis der Kostenrechnung und für die Vermittlung betriebswirtschaftlichen Grundwissens notwendig ist. Um auf diesen Kenntnissen in anderen Unterrichtsgegenständen aufbauen zu können, sollte dieser Unterrichtsabschnitt zu Beginn des Schuljahres eingeplant werden.
+Im Lernbereich Wirtschaftsrechnen sollen – vom persönlichen Erleben und vom Privathaushalt ausgehend – wirtschaftliche Zusammenhänge rechnerisch erfaßt werden. Grundlegende Buchführungstechniken (Ein- und Ausgabenrechnung) nach den sogenannten „Grundsätzen ordnungsgemäßer Buchführung” sind in dem Ausmaß zu vermitteln, wie es für den privaten Gebrauch, das Verständnis der Kostenrechnung und für die Vermittlung betriebswirtschaftlichen Grundwissens notwendig ist. Um auf diesen Kenntnissen in anderen Unterrichtsgegenständen aufbauen zu können, sollte dieser Unterrichtsabschnitt zu Beginn des Schuljahres eingeplant werden.
 
 Einige umfassende Aufgabenstellungen (Sachrechnen) aus dem Interessensbereich (Fachbereich) des Schülers sollen projektartig und nach Möglichkeit fächerübergreifend selbständig bearbeitet werden, wobei auch Freude an kreativen Lösungsmöglichkeiten erlebt werden soll.
 
@@ -1200,29 +1018,27 @@ Der elektronische Taschenrechner sowie der Computer (Tabellenkalkulation) sind a
 
 Anhand von Beispielen soll ein kritisches Bewußtsein in Bezug auf gezielte Beeinflussung durch verschiedene Möglichkeiten der Zahlendarstellung (auch durch moderne Techniken) erreicht werden.
 
-NATURKUNDE UND ÖKOLOGIE, GESUNDHEITSLEHRE
+### NATURKUNDE UND ÖKOLOGIE, GESUNDHEITSLEHRE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - Grundkenntnisse über physikalische, chemische, technische und biologische Vorgänge, sowie ökologische Zusammenhänge, die im täglichen Leben eine Rolle spielen, vertiefen und erweitern;
+- – Grundkenntnisse über physikalische, chemische, technische und biologische Vorgänge, sowie ökologische Zusammenhänge, die im täglichen Leben eine Rolle spielen, vertiefen und erweitern;
 
-- - sich der Verantwortung für die eigene Gesundheit und für die der Mitmenschen bewußt werden und Präventivmaßnahmen zur Gesunderhaltung kennenlernen.
+- – sich der Verantwortung für die eigene Gesundheit und für die der Mitmenschen bewußt werden und Präventivmaßnahmen zur Gesunderhaltung kennenlernen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
 Naturkunde und Ökologie:
 
-Energieträger in Haushalt und Wirtschaft: Formen, Gewinnung,
-
-Umwandlung, Alternativenergien.
+Energieträger in Haushalt und Wirtschaft: Formen, Gewinnung, Umwandlung, Alternativenergien.
 
 Elektrizität: Energieumwandlungskette, Möglichkeiten der Spannungserzeugung, Stromarten; Versorgung und Verbrauch; Sicherheitsmaßnahmen im Umgang mit Elektrizität.
 
-Verhältnis Mensch - Technik: Funktionen, Nutzen, Möglichkeiten und Auswirkungen moderner Technologien; aktuelle Entwicklungen im Transport- und Nachrichtenwesen.
+Verhältnis Mensch – Technik: Funktionen, Nutzen, Möglichkeiten und Auswirkungen moderner Technologien; aktuelle Entwicklungen im Transport- und Nachrichtenwesen.
 
 Wohnen: Wohnraumgestaltung, Infrastruktur, Haustechnik, Baustoffe (Eigenschaften).
 
@@ -1234,35 +1050,35 @@ Körperbewußtsein. Etablierung eines Gesundheitsverständnisses unter Berücksi
 
 Erste Hilfe (Sofortmaßnahmen).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Beziehung der Lehrinhalte zur Lebens- und Interessenwelt der Jugendlichen soll anhand von praktischen Beispielen, Anschauungsmaterialien, Nutzung neuer Techniken bzw. experimentellen Nachweisen auch unter Einbeziehung von außerschulischen Lernorten hergestellt werden. Wo immer möglich, sollen handlungsorientierte bzw. projektbezogene Arbeitsweisen und Reflexion des eigenen Verhaltens zu Natur und Gesundheit zu tieferem Verständnis führen.
 
-LEIBESÜBUNGEN
+### BEWEGUNG UND SPORT
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Der Schüler soll in der Schule ein begründetes psychophysisches Wohlbefinden durch Bewegung erleben und in der Folge eine lebenslange Bewegungsbereitschaft entwickeln.
+Der Unterrichtsgegenstand Bewegung und Sport soll einen wichtigen Beitrag zur ganzheitlichen Bildung und Erziehung des Schülers leisten. Zur Erfüllung dieser Aufgabe sind für den Schüler ausreichend und regelmäßig motorische Aktivitäten sicherzustellen. Im Unterricht soll die Sach-, Selbst- und Sozialkompetenz des Schülers entwickelt und gefördert werden.
 
 Der Schüler soll vor allem
 
-- - die konditionellen und koordinativen Grundlagen in den Anwendungsbereichen des Wettkämpfens, Spielens, Leistens und Gestaltens sowie des gesundheitsbedachten Bewegungshandelns im Alltag, im Beruf und in der Freizeit ausbauen (motorische Kompetenz),
+- – die konditionellen und koordinativen Grundlagen in den Anwendungsbereichen des Wettkämpfens, Spielens, Leistens und Gestaltens sowie des gesundheitsbedachten Bewegungshandelns im Alltag, im Beruf und in der Freizeit ausbauen (motorische Kompetenz),
 
-- - die Befähigung zum Gruppenhandeln und zur Kooperation erhalten sowie Regelbewußtsein, Bereitschaft zum fairen Handeln entwickeln und Bewegungshandlungen organisieren und leiten können (soziale Kompetenz),
+- – die Befähigung zum Gruppenhandeln und zur Kooperation erhalten sowie Regelbewußtsein, Bereitschaft zum fairen Handeln entwickeln und Bewegungshandlungen organisieren und leiten können (soziale Kompetenz),
 
-- - Leistungsbereitschaft, Spielgesinnung, Bewegungsfreude, Gesundheitsbewußtsein und Körpergewissen entwickeln sowie zur Körpersprache und zum Bewegungsausdruck befähigt sein (Selbstkompetenz),
+- – Leistungsbereitschaft, Spielgesinnung, Bewegungsfreude, Gesundheitsbewußtsein und Körpergewissen entwickeln sowie zur Körpersprache und zum Bewegungsausdruck befähigt sein (Selbstkompetenz),
 
-- - sachgerechtes Bewegungshandeln in der Natur in allen Belangen des Natursports entwickeln (Umweltkompetenz) und in verschiedenen Natursportarten seine individuellen und verantwortbaren Leistungsgrenzen erfahren (Selbstkompetenz),
+- – sachgerechtes Bewegungshandeln in der Natur in allen Belangen des Natursports entwickeln (Umweltkompetenz) und in verschiedenen Natursportarten seine individuellen und verantwortbaren Leistungsgrenzen erfahren (Selbstkompetenz),
 
-- - Wissen zum Bewegungshandeln als Voraussetzung einer kritisch-verantwortlichen Haltung gegenüber allen Erscheinungen der Bewegungskultur und einen Überblick zu regionalen Bewegungsformen, zu individuellen und gesellschaftlichen Auswirkungen von Sport, Spiel und Bewegung erhalten (Fachkompetenz).
+- – Wissen zum Bewegungshandeln als Voraussetzung einer kritisch-verantwortlichen Haltung gegenüber allen Erscheinungen der Bewegungskultur und einen Überblick zu regionalen Bewegungsformen, zu individuellen und gesellschaftlichen Auswirkungen von Sport, Spiel und Bewegung erhalten (Fachkompetenz).
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
 Motorische Grundlagen:
 
-Verbessern der konditionellen und koordinativen Grundlagen. Insbesondere Verbessern der Kraft durch Bewältigung leichter Geräte und des eigenen Körpergewichtes, der Ausdauer durch Dauer- bzw. Intervallbelastung im vorwiegend aeroben Bereich, der Reaktions-, Aktions- und Kraftschnelligkeit, der Gelenkigkeit/Beweglichkeit durch ausgewählte Stretch - und Dehnprogramme und des statischen und dynamischen Gleichgewichtes.
+Verbessern der konditionellen und koordinativen Grundlagen. Insbesondere Verbessern der Kraft durch Bewältigung leichter Geräte und des eigenen Körpergewichtes, der Ausdauer durch Dauer- bzw. Intervallbelastung im vorwiegend aeroben Bereich, der Reaktions-, Aktions- und Kraftschnelligkeit, der Gelenkigkeit/Beweglichkeit durch ausgewählte Stretch – und Dehnprogramme und des statischen und dynamischen Gleichgewichtes.
 
 Ausbau der konditionellen und koordinativen Fähigkeiten durch Ansprache verschiedener Sinne, durch Bewußtmachen des eigenen Bewegungsverhaltens, durch situative Veränderung der Raumlage, durch Gestalten und Nachvollziehen verschiedener Rhythmussequenzen.
 
@@ -1298,59 +1114,57 @@ Erlebnisorientierte Bewegungshandlungen:
 
 Entdecken und Erschließen von Bewegungen (zB auf festen Flächen, Schnee, Wasser, Eis, Luft, oa.) oder auf rollenden und gleitenden Untersätzen (zB Fahrrad, Einrad, Rollbrett, Rollschuhe, Inlineskater, Eisschuhe, Ski, Snowboard). Sicherheit durch gemeinsames Handeln gewinnen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
-Die Unterrichtsverfahren und die Leistungsanforderungen sind besonders auf das motorische Entwicklungs- und Leistungsniveau abzustellen und der unterschiedliche Stand von Erfahrung und Können der Schüler ist so zu berücksichtigen, daß sich in der Folge möglichst eine lebenslange Bewegungsfreude entwickelt. Sinnvolle Kooperationen mit sportlich- und gesundheitsorientierten Freizeiteinrichtungen können sowohl den Unterricht wie auch das Freizeitverhalten der Jugendlichen nachhaltig bereichern.
+Der Unterricht erfordert besondere Bemühungen, die Schüler bis zum Schulabschluss ausreichend zu befähigen und anzuregen, Bewegung, Spiel und Sport auch über die Schulzeit hinaus zu betreiben.
 
-Mit den Lehrinhalten soll nicht nur der motorische Bereich angesprochen werden, sondern über einen argumentierenden Unterricht auch der affektive, soziale und kognitive Anteil im sportlichen Handeln berücksichtigt werden. Je nach den Interessen und Bedürfnissen der Schüler kann eine Schwerpunktsetzung im Lehrstoff erfolgen (zB Trendsportarten, Pflege lokaler und historischer Bewegungskultur).
+Die Unterrichtsverfahren und die Leistungsanforderungen sind besonders auf das motorische Entwicklungs- und Leistungsniveau abzustellen und der unterschiedliche Stand von Erfahrung und Können der Schüler ist so zu berücksichtigen, dass sich in der Folge möglichst eine lebenslange Bewegungsfreude entwickelt. Sinnvolle Kooperationen mit sportlich- und gesundheitsorientierten Freizeiteinrichtungen können sowohl den Unterricht wie auch das Freizeitverhalten der Jugendlichen nachhaltig bereichern.
 
-Durch das Bilden schwerpunktmäßiger Gruppen (auch klassenübergreifend) für bestimmte Bewegungsformen auch über längere Zeit hinweg kann Schülerinteressen besser entsprochen werden und damit ein Beitrag zum Bewußtmachen lebensbegleitenden Sporttreibens erfolgen.
+Mit den Lehrinhalten soll nicht nur der motorische Bereich angesprochen werden, sondern über einen argumentierenden Unterricht auch der affektive, soziale und kognitive Anteil im sportlichen Handeln berücksichtigt werden. Je nach den Interessen und Bedürfnissen der Schüler kann eine Schwerpunktsetzung im Lehrstoff erfolgen (z. B. Trendsportarten, Pflege lokaler und historischer Bewegungskultur).
 
-Querverbindungen zu anderen Gegenständen sind anzustreben; fachbezogener Projektunterricht und fächerübergreifender Projektunterricht können vor allem im Rahmen von leibeserziehlichen Schulveranstaltungen motivierend wirken.
+Durch das Bilden schwerpunktmäßiger Gruppen (auch klassenübergreifend) für bestimmte Bewegungsformen auch über längere Zeit hinweg kann Schülerinteressen besser entsprochen werden und damit ein Beitrag zum Bewusst machen lebensbegleitenden Sporttreibens erfolgen.
+
+Querverbindungen zu anderen Gegenständen sind anzustreben; fachbezogener Projektunterricht und fächerübergreifender Projektunterricht können vor allem im Rahmen von bewegungserziehlichen Schulveranstaltungen motivierend wirken.
 
 Als eine mögliche Motivation zum sportlichen Handeln sind Wettkämpfe und Wettspiele (innerhalb der Klasse, innerhalb der Schule, mit anderen Schulen und im außerschulischen Sport) sowie der Erwerb von Leistungsabzeichen zu fördern.
 
-B. ALTERNATIVE PFLICHTGEGENSTÄNDE
+Inhalte und Organisation des Unterrichtes sollen nicht nur von den Rahmenbedingungen am jeweiligen Schulstandort abhängen. Insbesondere eröffnet die Einbeziehung von Schulveranstaltungen und/oder von Kooperationen mit außerschulischen Partnern die angestrebte Vielfalt der Unterrichtsangebote.
+
+Im Unterricht ist zu jeder Zeit ein höchstmögliches Maß an Sicherheit der Schüler zu gewährleisten.
+
+### B. ALTERNATIVE PFLICHTGEGENSTÄNDE
 
 ## TECHNISCHES SEMINAR UND GRUNDLAGEN DER MECHANIK
 
-(Fachbereich METALL)
+### (Fachbereich METALL)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - physikalische und chemische Vorgänge beobachten, beschreiben und berechnen können, Gesetzmäßigkeiten erkennen und gesicherte Grundkenntnisse erwerben;
+- – physikalische und chemische Vorgänge beobachten, beschreiben und berechnen können, Gesetzmäßigkeiten erkennen und gesicherte Grundkenntnisse erwerben;
 
-- - Grundkenntnisse der Mechanik erwerben und ihre Bedeutung für technische Abläufe erkennen, um zu einer exakten Arbeitsweise bei graphischen und rechnerischen Lösungsmethoden zu gelangen.
+- – Grundkenntnisse der Mechanik erwerben und ihre Bedeutung für technische Abläufe erkennen, um zu einer exakten Arbeitsweise bei graphischen und rechnerischen Lösungsmethoden zu gelangen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
 Angewandte Physik:
 
-Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches
-
-Seminar im Fachbereich HOLZ bzw. BAU.
+Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches Seminar im Fachbereich HOLZ bzw. BAU.
 
 Angewandte Chemie und Umwelttechnik:
 
-Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches
-
-Seminar im Fachbereich HOLZ bzw. BAU.
+Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches Seminar im Fachbereich HOLZ bzw. BAU.
 
 Grundlagen der Mechanik:
 
-Grundlagen der Statik: Kennzeichen der Kraft, Kräftemaßstab,
-
-Verschiebungssatz, Wechselwirkungsgesetz.
+Grundlagen der Statik: Kennzeichen der Kraft, Kräftemaßstab, Verschiebungssatz, Wechselwirkungsgesetz.
 
 Darstellen und Zusammensetzen von Kräften (grafische und rechnerische Methoden).
 
-Kraftmoment, Hebelgesetz und Momentensatz mit einfachen
-
-Anwendungen.
+Kraftmoment, Hebelgesetz und Momentensatz mit einfachen Anwendungen.
 
 Reibung: Haft- und Gleitreibung, Reibungsgesetz.
 
@@ -1362,47 +1176,41 @@ Gleichgewichtslehre und Schwerpunktsbestimmung anhand ausgewählter Beispiele. Z
 
 Zugversuch, Spannungs- und Dehnungsdiagramm.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Wie im Pflichtgegenstand Technisches Seminar (Fachbereiche HOLZ bzw. BAU).
 
-## TECHNISCHES SEMINAR UND GRUNDLAGEN DER ELEKTROTECHNIK
+### TECHNISCHES SEMINAR UND GRUNDLAGEN DER ELEKTROTECHNIK
 
-(Fachbereich ELEKTRO)
+### (Fachbereich ELEKTRO)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - physikalische und chemische Vorgänge beobachten, beschreiben und berechnen sowie Gesetzmäßigkeiten erkennen und gesicherte Grundkenntnisse erwerben;
+- – physikalische und chemische Vorgänge beobachten, beschreiben und berechnen sowie Gesetzmäßigkeiten erkennen und gesicherte Grundkenntnisse erwerben;
 
-- - einfache elektrotechnische Berechnungen durchführen können;
+- – einfache elektrotechnische Berechnungen durchführen können;
 
-- - Grundgesetze der Elektrotechnik auf Aufgaben der Fachpraxis anwenden können;
+- – Grundgesetze der Elektrotechnik auf Aufgaben der Fachpraxis anwenden können;
 
-- - zu einer genauen Arbeitsweise und zu gesicherten Grundkenntnissen auch in Hinblick auf die geltenden Sicherheitsvorschriften geführt werden.
+- – zu einer genauen Arbeitsweise und zu gesicherten Grundkenntnissen auch in Hinblick auf die geltenden Sicherheitsvorschriften geführt werden.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
 Angewandte Physik:
 
-Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches
-
-Seminar im Fachbereich HOLZ bzw. BAU.
+Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches Seminar im Fachbereich HOLZ bzw. BAU.
 
 Angewandte Chemie und Umwelttechnik:
 
-Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches
-
-Seminar im Fachbereich HOLZ bzw. BAU.
+Wie Lehrstoff im Kernbereich des Pflichtgegenstands Technisches Seminar im Fachbereich HOLZ bzw. BAU.
 
 Grundlagen der Elektrotechnik:
 
-Gefahren und Wirkungen des elektrischen Stromes, Fehlerarten,
-
-Arbeitssicherheit, Schutzmaßnahmen.
+Gefahren und Wirkungen des elektrischen Stromes, Fehlerarten, Arbeitssicherheit, Schutzmaßnahmen.
 
 Das Ohm`sche Gesetz, Zusammenhänge im einfachen Stromkreis (Zeichnen von Schaltplänen, Aufbau von Schaltungen, Handhabung von Meßgeräten, Verfassen von Versuchsberichten).
 
@@ -1416,9 +1224,7 @@ Elektrochemie: Elektrolyse, Galvanische Primär- und Sekundärelemente.
 
 Erweiterungsbereich:
 
-Reihen- und Parallelschaltung von Spannungsquellen. Praktische
-
-Aufgabenstellungen in Form von Schaltübungen.
+Reihen- und Parallelschaltung von Spannungsquellen. Praktische Aufgabenstellungen in Form von Schaltübungen.
 
 Elektrische Arbeit und Leistung: Stromabrechnung (Grund-, Meß- und Arbeitspreis).
 
@@ -1426,23 +1232,23 @@ Das elektrische Feld: Stromdichte und Ladungsmenge, Kondensatoren im Gleichstrom
 
 Elektromagnetismus: Magnetfeld, magnetischer Kreis, elektrodynamischer Effekt (Motorprinzip), elektromagnetische Induktion (Generator und Transformatorprinzip).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Wie im Pflichtgegenstand Technisches Seminar (Fachbereiche HOLZ bzw. BAU).
 
-## TECHNISCHES SEMINAR
+### TECHNISCHES SEMINAR
 
-(Fachbereiche HOLZ, BAU)
+### (Fachbereiche HOLZ, BAU)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - physikalische und chemische Vorgänge beobachten, beschreiben und berechnen;
+- – physikalische und chemische Vorgänge beobachten, beschreiben und berechnen;
 
-- - Gesetzmäßigkeiten erkennen und gesicherte Grundkenntnisse erwerben.
+- – Gesetzmäßigkeiten erkennen und gesicherte Grundkenntnisse erwerben.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -1462,7 +1268,9 @@ Chemische Stoffe (Gemenge, Verbindung, Reinstoff). Chemische und
 
 physikalische Trennverfahren.
 
-Aufbau der Materie: Atomaufbau, Atommodelle, Periodensystem. Säuren und Basen.
+Aufbau der Materie: Atomaufbau, Atommodelle, Periodensystem.
+
+Säuren und Basen.
 
 Anorganische Werk- und Hilfsstoffe bezogen auf die Fachbereiche.
 
@@ -1470,13 +1278,11 @@ Chemische Grundkenntnisse für die Fachbereiche.
 
 Erweiterungsbereich:
 
-Physik: Kinematik (Zusammengesetzte Bewegung). Dynamik
-
-(Newton`sche Axiome, Impuls). Energiesatz.
+Physik: Kinematik (Zusammengesetzte Bewegung). Dynamik (Newton`sche Axiome, Impuls). Energiesatz.
 
 Chemie: Stöchiometrische Gesetze und einfache Berechnungen. Energieverhältnisse chemischer Reaktionen. Redoxreaktionen. Inerte Gase.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Ausgehend vom aktuellen Wissensstand der Schüler werden physikalische und chemische Zusammenhänge an Beispielen aus den Fachbereichen experimentell und rechnerisch erarbeitet. Querverbindungen zu den Fachgegenständen Naturkunde und Ökologie, Gesundheitslehre, Mathematik und den anderen Gegenständen des Fachbereiches sollen aufbauend genützt werden. Der aufbauende Charakter des Unterrichtsgegenstandes verlangt eine ständige Festigung und Vertiefung bereits gewonnener Erkenntnisse.
 
@@ -1484,81 +1290,73 @@ Physikalische und chemische Grundkenntnisse erlauben einen schlüssigen Übergan
 
 Besonderer Wert ist auf das selbständige Durchführen und Dokumentieren von einfachen Laborübungen zu legen. Nach Möglichkeit soll computerunterstützes (Anm.: richtig: computerunterstütztes) Lernen mit geeigneter Software für Computermeßmethoden, Simulationen, Datenerfassung und Auswertung, Erstellen von Diagrammen und Tabellen sowie der Einsatz von Meßgeräten und Bauteilen die Lehrinhalte veranschaulichen. Technische Anschauungsmittel und die Betrachtung einfacher mechanischer Alltagsgegenstände erleichtern das Verständnis für Zusammenhänge und Wirkungen.
 
-## TECHNISCHES ZEICHNEN
+### TECHNISCHES ZEICHNEN
 
-(Fachbereiche METALL, ELEKTRO)
+### (Fachbereiche METALL, ELEKTRO)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - mit Zeichengeräten, Normen und den in der Praxis üblichen Formen der Darstellung vertraut werden;
+- – mit Zeichengeräten, Normen und den in der Praxis üblichen Formen der Darstellung vertraut werden;
 
-- - einfache Skizzen und Werkzeichnungen technisch richtig und sauber ausführen können;
+- – einfache Skizzen und Werkzeichnungen technisch richtig und sauber ausführen können;
 
-- - das räumliche Vorstellungsvermögen ausweiten;
+- – das räumliche Vorstellungsvermögen ausweiten;
 
-- - Zeichnungen und Pläne aus der Praxis lesen können.
+- – Zeichnungen und Pläne aus der Praxis lesen können.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
-Verwendung und Pflege der Zeichengeräte. Aufbau und Normen der
-
-technischen Zeichnung; Normschrift, Linienarten.
+Verwendung und Pflege der Zeichengeräte. Aufbau und Normen der technischen Zeichnung; Normschrift, Linienarten.
 
 Freihandskizzen, Situationsskizzen und Modellaufnahmen als Grundlage für technische Zeichnungen.
 
 Darstellung einfacher ebenflächiger Körper in den zugeordneten Normalrissen. Räumliche Darstellung von Werkstücken. Schnittdarstellung von Werkstücken.
 
-Normgerechte Bemaßung. Maßstäbliches Zeichnen. Erstellung von
-
-Stücklisten.
+Normgerechte Bemaßung. Maßstäbliches Zeichnen. Erstellung von Stücklisten.
 
 Computerunterstütztes Zeichnen.
 
 Erweiterungsbereich:
 
-Toleranzen und Passungen in der technischen Zeichnung.
+Toleranzen und Passungen in der technischen Zeichnung. Oberflächenbezeichnungen.
 
-Oberflächenbezeichnungen.
-
-Verwendung der elektrischen Schaltsymbole in technischen
-
-Zeichnungen.
+Verwendung der elektrischen Schaltsymbole in technischen Zeichnungen.
 
 Einsatz von Toleranz- und Werkstofftabellen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Durch das Lesen von Zeichnungen und die Einsicht in die Herstellung der Werkstücke soll dem Schüler das Verständnis für Zusammenhänge vermittelt werden (zB durch Fertigungszeichnungen für die in der Werkstätte herzustellenden Werkstücke mit Stücklisten). Auf genaue Ausführung und normgerechte Bemaßung im Hinblick auf die Fertigung von Werkstücken ist besonderes Augenmerk zu legen.
 
 Die Anschaulichkeit des Unterrichtes wird durch Modelle, Bilder, Filme und den Einsatz von einfachen Grafik- und Konstruktionsprogrammen am Computer sowie durch Exkursionen und Lehrausgänge gefördert.
 
-## TECHNISCHES ZEICHNEN UND KONSTRUKTIONSÜBUNGEN
+### TECHNISCHES ZEICHNEN UND KONSTRUKTIONSÜBUNGEN
 
-(Fachbereiche HOLZ, BAU)
+### (Fachbereiche HOLZ, BAU)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - mit Zeichengeräten, einschlägigen Normen und den in der Praxis üblichen Formen der Darstellung vertraut werden;
+- – mit Zeichengeräten, einschlägigen Normen und den in der Praxis üblichen Formen der Darstellung vertraut werden;
 
-- - einfache Skizzen und Werkzeichnungen technisch richtig und sauber ausführen können;
+- – einfache Skizzen und Werkzeichnungen technisch richtig und sauber ausführen können;
 
-- - das räumliche Vorstellungsvermögen ausweiten und einfache Technische Zeichnungen und Pläne aus der Praxis lesen können;
+- – das räumliche Vorstellungsvermögen ausweiten und einfache Technische Zeichnungen und Pläne aus der Praxis lesen können;
 
-- - Objekte, insbesondere deren Proportionen, nach der Natur und nach Modellen zeichnerisch darstellen können;
+- – Objekte, insbesondere deren Proportionen, nach der Natur und nach Modellen zeichnerisch darstellen können;
 
-- - Zeichnungen passend beschriften und den Materialbedarf aus den Zeichnungen erstellen können;
+- – Zeichnungen passend beschriften und den Materialbedarf aus den Zeichnungen erstellen können;
 
-- - im Bereich darstellender Geometrie aus Rissen eines Objektes dessen Aufbau ablesen, die in der Zeichnung enthaltenen Informationen deuten und konstruktiv verwerten können sowie
+- – im Bereich darstellender Geometrie aus Rissen eines Objektes dessen Aufbau ablesen, die in der Zeichnung enthaltenen Informationen deuten und konstruktiv verwerten können sowie
 
-- - geometrische Formen an technischen Objekten erkennen und unter Anwendung geeigneter Abbildungsmethoden zeichnerisch darstellen können.
+- – geometrische Formen an technischen Objekten erkennen und unter Anwendung geeigneter Abbildungsmethoden zeichnerisch darstellen können.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -1566,9 +1364,7 @@ Wie Technisches Zeichnen in den Fachbereichen METALL bzw. ELEKTRO.
 
 Darstellung von einfachen Werkstücken aus Holz und Holzverbindungen.
 
-Konstruktionsgrundlagen für Bauzeichnungen und Detailzeichnungen
-
-einzelner Bauelemente. Lesen von Plänen.
+Konstruktionsgrundlagen für Bauzeichnungen und Detailzeichnungen einzelner Bauelemente. Lesen von Plänen.
 
 Darstellende Geometrie:
 
@@ -1576,17 +1372,11 @@ Geometrische Grundkonstruktionen (Profile, Rundungen, Bögen usw.); Geometrische
 
 Normale Axonometrie: Darstellung von Werkstücken aus der Werkstätte in normalaxonometrischen Abbildungsverfahren (Einschneideverfahren).
 
-Lösung einfacher stereometrischer Aufgaben mit Hilfe von
-
-Normalprojektionen, Körper in besonderer Lage.
+Lösung einfacher stereometrischer Aufgaben mit Hilfe von Normalprojektionen, Körper in besonderer Lage.
 
 Freihandzeichnen:
 
-Schriftbilder. Zeichnen von Linien, Flächen und Körpern. Zerlegen
-
-von Körpern in einfache geometrische Hilfsformen.
-
-Proportionsgerechte Wiedergabe von Werkstücken in Entwurfsskizzen. Modellaufnahme. Parallelprojektionen und einfache Perspektiven. Zeichnen und Malen in Hinblick auf die Gestaltung von Bauplänen.
+Schriftbilder. Zeichnen von Linien, Flächen und Körpern. Zerlegen von Körpern in einfache geometrische Hilfsformen. Proportionsgerechte Wiedergabe von Werkstücken in Entwurfsskizzen. Modellaufnahme. Parallelprojektionen und einfache Perspektiven. Zeichnen und Malen in Hinblick auf die Gestaltung von Bauplänen.
 
 Erweiterungsbereich für den Fachbereich HOLZ:
 
@@ -1596,35 +1386,33 @@ Erweiterungsbereich für den Fachbereich BAU:
 
 Ausführung einfacher Lagepläne, Hauspläne und Gebäudeschnitte. Modellanfertigungen. Bildvergrößerungsmethoden.
 
-Künstlerisches Design und eigene kreative und funktionale
+Künstlerisches Design und eigene kreative und funktionale Entwürfe.
 
-Entwürfe.
-
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Wie in Technischem Zeichnen in den Fachbereichen METALL und ELEKTRO.
 
 Persönliche Gestaltungsideen der Schüler und deren Umsetzung in fachgerechte Konstruktion sollen gefördert werden. Die Schulung des räumlichen Vorstellungsvermögens sowie die Umsetzung von Technischen Zeichnungen in reale Ausführungen soll auch durch Realbegegnungen (Betriebserkundungen; Lehrausgänge auf Baustellen usw.) unter Beachtung der Sicherheitsvorschriften unterstützt werden.
 
-## FACHKUNDE
+### FACHKUNDE
 
-(Fachbereiche METALL, ELEKTRO)
+### (Fachbereiche METALL, ELEKTRO)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - theoretische Grundlagen des allgemeinen Maschinenbaus;
+- – theoretische Grundlagen des allgemeinen Maschinenbaus;
 
-- - Maße, Meß- und Prüfgeräte und ihre Funktion kennen;
+- – Maße, Meß- und Prüfgeräte und ihre Funktion kennen;
 
-- - gängige Fertigungsverfahren im Fachbereich verstehen;
+- – gängige Fertigungsverfahren im Fachbereich verstehen;
 
-- - gebräuchliche Werkstoffe kennen;
+- – gebräuchliche Werkstoffe kennen;
 
-- - Sicherheitsvorschriften und Schutzvorschriften im Umgang mit Werkzeugen und Werkzeugmaschinen kennen.
+- – Sicherheitsvorschriften und Schutzvorschriften im Umgang mit Werkzeugen und Werkzeugmaschinen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -1636,9 +1424,7 @@ Längen, Winkel, Ebenheit (Maßstab, Meßschieber, Winkelmesser, Anschlagwinkel,
 
 Fertigungstechnik:
 
-Handwerkzeuge, einfache Maschinen und Arbeitstechniken der
-
-spanlosen und spanabhebenden Formgebung wie
+Handwerkzeuge, einfache Maschinen und Arbeitstechniken der spanlosen und spanabhebenden Formgebung wie
 
 spanende Fertigungsverfahren von Hand (Sägen, Feilen, Reiben, Gewindeschneiden);
 
@@ -1646,13 +1432,9 @@ spanende Fertigungsverfahren mit Werkzeugmaschinen (Bohren, Drehen, Fräsen);
 
 spanlose Fertigungsverfahren (Biegen, Schmieden);
 
-Verbindungstechniken (Schrauben, Verstiften, Nieten, Löten;
+Verbindungstechniken (Schrauben, Verstiften, Nieten, Löten; Schweißen).
 
-Schweißen).
-
-Werkstoffkunde: Eigenschaften, Verwendung und Entsorgung von Eisen
-
-und Stahl.
+Werkstoffkunde: Eigenschaften, Verwendung und Entsorgung von Eisen und Stahl.
 
 Erweiterungsbereich:
 
@@ -1664,27 +1446,27 @@ Werkstoffkunde: Eigenschaften, Verwendung und Entsorgung der gebräuchlichsten W
 
 Werkstattmäßige Prüfung von Werkstoffen. Oberflächen- und Korrosionsschutz.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Der Fachgegenstand bildet die theoretische Basis für den Unterricht in Werkstätte. Dabei ist die Notwendigkeit umfassender theoretischer und sicherheitstechnischer Kenntnisse für jegliche praktische Umsetzung zu verdeutlichen. Eine angemessene Fachterminologie ist zu pflegen. Die Gewichtung der Lehrstoffauswahl nimmt auf die berufliche Interessenslage der Schüler und die Anwendbarkeit in der Praxis Bedacht.
 
 Zweckmäßigerweise werden die physikalischen Vorkenntnisse und persönlichen praktischen Erfahrungen angesprochen und mit praktischen beruflichen Anwendungen in Zusammenhang gesetzt. Zur Abstimmung von Theorie und Praxis sind Querverbindungen und die zeitliche Abstimmung mit den Pflichtgegenständen Technisches Seminar und Werkstätte notwendig. Demonstrationen und Mitwirkung von außerschulischen Fachkräften sowie berufspraktische Tage oder/und dislozierter Unterricht in beruflichen Ausbildungseinrichtungen können die Praxisnähe fördern.
 
-## FACHKUNDE
+### FACHKUNDE
 
-(Fachbereiche HOLZ, BAU)
+### (Fachbereiche HOLZ, BAU)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die im Fachbereich verwendeten Werkstoffe, Maße, Werkzeuge und Maschinen kennen;
+- – die im Fachbereich verwendeten Werkstoffe, Maße, Werkzeuge und Maschinen kennen;
 
-- - gängige Fertigungsverfahren im Fachbereich unter dem Aspekt der technisch und wirtschaftlich richtigen Anwendung und ihrer Umweltverträglichkeit verstehen;
+- – gängige Fertigungsverfahren im Fachbereich unter dem Aspekt der technisch und wirtschaftlich richtigen Anwendung und ihrer Umweltverträglichkeit verstehen;
 
-- - Sicherheits- und Schutzvorschriften im Umgang mit Werkzeugen und Werkzeugmaschinen kennen.
+- – Sicherheits- und Schutzvorschriften im Umgang mit Werkzeugen und Werkzeugmaschinen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -1706,9 +1488,7 @@ Holzschnitte, Furniere.
 
 Zusätzlich für den Fachbereich BAU:
 
-Kennenlernen von Werkzeugen, Maschinen und Geräten aus dem Bereich
-
-der Bau- und Vermessungstechnik.
+Kennenlernen von Werkzeugen, Maschinen und Geräten aus dem Bereich der Bau- und Vermessungstechnik.
 
 Aufbau, Eigenschaften, Herstellung und Verwendung der wichtigsten Baustoffe.
 
@@ -1720,7 +1500,9 @@ Fliesenlegerarbeiten: Herstellung, Eigenschaften und Verwendung der wichtigsten 
 
 Erweiterungsbereich im Fachbereich HOLZ:
 
-Projektartige Erweiterung ausgewählter Themenbereiche. Holzanatomie (mikroskopischer und makroskopischer Aufbau).
+Projektartige Erweiterung ausgewählter Themenbereiche.
+
+Holzanatomie (mikroskopischer und makroskopischer Aufbau).
 
 Plattenwerkstoffe (Arten, Aufbau, Herstellung und Eigenschaften).
 
@@ -1730,35 +1512,33 @@ Ablauf eines Bauvorhabens von der Planung bis zur Fertigstellung.
 
 Wichtige Bauvorschriften. Grundlagen der Statik im Baubereich.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Entsprechend den beruflichen Interessen der Schüler erfolgt eine Schwerpunktsetzung im Lehrstoff.
 
 Wie im Pflichtgegenstand Fachkunde METALL bzw. ELEKTRO.
 
-## WERKSTÄTTE
+### WERKSTÄTTE
 
-(Fachbereiche METALL, ELEKTRO)
+### (Fachbereiche METALL, ELEKTRO)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die Anforderungen von Tätigkeiten im Metall- und Elektroberufen kennen und einschätzen können;
+- – die Anforderungen von Tätigkeiten im Metall- und Elektroberufen kennen und einschätzen können;
 
-- - fachbezogene Grundfertigkeiten und Grundkenntnisse erwerben;
+- – fachbezogene Grundfertigkeiten und Grundkenntnisse erwerben;
 
-- - sich eine genaue und verantwortungsbewußte Arbeitsweise unter Bedachtnahme auf die geltenden Sicherheits- und Schutzvorschriften aneignen;
+- – sich eine genaue und verantwortungsbewußte Arbeitsweise unter Bedachtnahme auf die geltenden Sicherheits- und Schutzvorschriften aneignen;
 
-- - im Unterricht des Fachbereiches verwendete Einrichtungen, Werkzeuge und Arbeitsbehelfe handhaben und instandhalten können.
+- – im Unterricht des Fachbereiches verwendete Einrichtungen, Werkzeuge und Arbeitsbehelfe handhaben und instandhalten können.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
-Werkstättenordnung, Unfallverhütung, Arbeitshygiene,
-
-Entsorgungsvorschriften.
+Werkstättenordnung, Unfallverhütung, Arbeitshygiene, Entsorgungsvorschriften.
 
 Erlernen grundlegender Arbeitstechniken (Handfertigkeiten) an einfachen Werkstücken nach Zeichnungen und Arbeitsplänen: Messen und Prüfen, Anreißen, Körnen, Richten, Biegen, Feilen, Schleifen, Sägen, Gewindeschneiden.
 
@@ -1766,9 +1546,7 @@ Bohren: Maschinenaufbau; Grundfertigkeiten: Bohren, Senken.
 
 Zusätzlich für den Fachbereich METALL:
 
-Grundfertigkeiten der handwerklichen Blechbearbeitung: Falzen,
-
-Abkanten, Löten, Nieten, Korrosionsschutz.
+Grundfertigkeiten der handwerklichen Blechbearbeitung: Falzen, Abkanten, Löten, Nieten, Korrosionsschutz.
 
 Zusätzlich für den Fachbereich ELEKTRO:
 
@@ -1776,15 +1554,13 @@ Grundlagen der Elektrotechnik; Herstellen von Verbindungen, Anfertigen von Draht
 
 Erweiterungsbereich:
 
-Festigung der Grundfertigkeiten. Herstellung komplexerer
-
-Werkstücke.
+Festigung der Grundfertigkeiten. Herstellung komplexerer Werkstücke.
 
 Montage und Demontage von Fahrzeugen bzw. Fahrzeugteilen (zB Fahrrad, Moped-, Motorteile) oder gebräuchlichen Geräten zur Funktionsuntersuchung.
 
 Kennenlernen einfacher maschineller Fertigungstechniken. Erweiterte Schaltübungen; Herstellung einfacher gedruckter Schaltungen (im Fachbereich ELEKTRO).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Der Kernbereich im Unterrichtsgegenstand Werkstätte beschreibt gemeinsame Grundfertigkeiten für die Fachbereiche METALL und ELEKTRO und Zusätze, die jeweils für einen Fachbereich gelten. Je nach den beruflichen Interessen, der Leistungsfähigkeit der Schüler und den organisatorischen bzw. ausstattungsmäßigen Möglichkeiten erfolgt durch die Fachlehrkraft die Schwerpunktsetzung im Lehrstoff des Kern- und Erweiterungsbereiches.
 
@@ -1800,23 +1576,23 @@ Der Dokumentation und Reflexion über die durchgeführten Arbeiten (Zeichnungen,
 
 Sicherheit, Wirtschaftlichkeit, Genauigkeit und Sauberkeit bei der Arbeit sind im Unterricht ebenso anzustreben wie die Beachtung der Vorschriften über Unfallverhütung, Arbeitshygiene und Umweltschutz und ein ökologisch maßvoller und wirtschaftlich vertretbarer Einsatz von Energie.
 
-## WERKSTÄTTE
+### WERKSTÄTTE
 
-(Fachbereiche HOLZ, BAU)
+### (Fachbereiche HOLZ, BAU)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die Anforderungen von Tätigkeiten in Holz-, Bau und Baunebengewerbeberufen kennen- und einschätzen lernen;
+- – die Anforderungen von Tätigkeiten in Holz-, Bau und Baunebengewerbeberufen kennen- und einschätzen lernen;
 
-- - fachbezogene Grundfertigkeiten und Grundkenntnisse erwerben;
+- – fachbezogene Grundfertigkeiten und Grundkenntnisse erwerben;
 
-- - sich eine genaue und verantwortungsbewußte Arbeitsweise unter Bedachtnahme auf die geltenden Sicherheits- und Schutzvorschriften aneignen;
+- – sich eine genaue und verantwortungsbewußte Arbeitsweise unter Bedachtnahme auf die geltenden Sicherheits- und Schutzvorschriften aneignen;
 
-- - im Unterricht des Fachbereichs verwendete Einrichtungen, Werkzeuge und Arbeitsbehelfe handhaben und instandhalten können.
+- – im Unterricht des Fachbereichs verwendete Einrichtungen, Werkzeuge und Arbeitsbehelfe handhaben und instandhalten können.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -1830,35 +1606,27 @@ Zusätzlich für den Fachbereich HOLZ:
 
 Herstellen einfacher Holzverbindungen auch unter Einsatz von Verbindungsmitteln wie zB Schrauben, Nägel, Dübel, Leim.
 
-Herstellen von Gebrauchsgegenständen und Werkstücken, an denen Grundtätigkeiten, Holzverbindungen, Verbindungsmittel und Oberflächenbehandlungen praktisch angewandt werden. Zusätzlich für den Fachbereich BAU (Schwerpunkte nach beruflichen Interessen der Schüler):
+Herstellen von Gebrauchsgegenständen und Werkstücken, an denen Grundtätigkeiten, Holzverbindungen, Verbindungsmittel und Oberflächenbehandlungen praktisch angewandt werden.
+
+Zusätzlich für den Fachbereich BAU (Schwerpunkte nach beruflichen Interessen der Schüler):
 
 Vermessungsarbeiten:
 
-Kennenlernen von Meßgeräten. Längen-, Winkel- und Höhenmessung,
-
-Waagriß.
+Kennenlernen von Meßgeräten. Längen-, Winkel- und Höhenmessung, Waagriß.
 
 Maurerarbeiten:
 
-Errichtung von Mauerteilen unter Berücksichtigung von
-
-Verbandsregeln und meßtechnischen Vorgaben; Zwischenwandelemente in Trockenbauweise (zB Holz, Gipsverbundplatten).
+Errichtung von Mauerteilen unter Berücksichtigung von Verbandsregeln und meßtechnischen Vorgaben; Zwischenwandelemente in Trockenbauweise (zB Holz, Gipsverbundplatten).
 
 Maler- und Anstreicherarbeiten:
 
-Meßtechnische Vorarbeiten. Vorbehandlung von Untergründen,
-
-Auftragstechniken, Gestaltung von Übungsflächen.
+Meßtechnische Vorarbeiten. Vorbehandlung von Untergründen, Auftragstechniken, Gestaltung von Übungsflächen.
 
 Übungen zu den Erkenntnissen der Farbenlehre (Farbmischung, Farbkontraste, usw.); Gestalten von einfachen Ornamenten und Schriften.
 
 Fliesenlegerarbeiten:
 
-Meßtechnische Vorarbeiten. Be- und Verarbeitung von keramischen
-
-Werkstoffen und deren Verfugung unter Berücksichtigung von
-
-Verlegungsregeln an Übungsflächen.
+Meßtechnische Vorarbeiten. Be- und Verarbeitung von keramischen Werkstoffen und deren Verfugung unter Berücksichtigung von Verlegungsregeln an Übungsflächen.
 
 Erweiterungsbereich:
 
@@ -1870,35 +1638,33 @@ Beton- bzw. Mörtelbereitung; Kennenlernen von Verputzarbeiten und Errichten ein
 
 Gestaltung von Außenflächen (zB Pflasterung eines Gehweges im Sandbett), Gestaltung von Innenräumen (zB Tapeziererarbeiten).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
-Der Kernbereich im Unterrichtsgegenstand Werkstätte beschreibt gemeinsame Grundfertigkeiten für die Fachbereiche HOLZ und BAU und Zusätze, die jeweils für einen Fachbereich gelten. Je nach den beruflichen Interessen, der Leistungsfähigkeit der Schüler und den organisatorischen bzw (Anm.: richtig: bzw.) ausstattungsmäßigen Möglichkeiten erfolgt die Schwerpunktsetzung im Lehrstoff des Kern- und Erweiterungsbereiches. Weitere Didaktische Grundsätze wie im Pflichtgegenstand Werkstätte im Fachbereich METALL bzw. ELEKTRO.
+Der Kernbereich im Unterrichtsgegenstand Werkstätte beschreibt gemeinsame Grundfertigkeiten für die Fachbereiche HOLZ und BAU und Zusätze, die jeweils für einen Fachbereich gelten. Je nach den beruflichen Interessen, der Leistungsfähigkeit der Schüler und den organisatorischen bzw ausstattungsmäßigen Möglichkeiten erfolgt die Schwerpunktsetzung im Lehrstoff des Kern- und Erweiterungsbereiches. Weitere Didaktische Grundsätze wie im Pflichtgegenstand Werkstätte im Fachbereich METALL bzw. ELEKTRO.
 
-## BETRIEBSWIRTSCHAFTLICHES SEMINAR UND ANGEWANDTE INFORMATIK
+### BETRIEBSWIRTSCHAFTLICHES SEMINAR UND ANGEWANDTE INFORMATIK
 
-(Fachbereich HANDEL-BÜRO)
+### (Fachbereich HANDEL-BÜRO)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die wichtigsten Einrichtungen des Wirtschaftslebens und der einschlägigen gesetzlichen Bestimmungen kennenlernen;
+- – die wichtigsten Einrichtungen des Wirtschaftslebens und der einschlägigen gesetzlichen Bestimmungen kennenlernen;
 
-- - Einblick in den Aufbau und in den Entscheidungsablauf eines Unternehmens gewinnen;
+- – Einblick in den Aufbau und in den Entscheidungsablauf eines Unternehmens gewinnen;
 
-- - Tätigkeiten und Anforderungen aus dem Bereich der Handels-, Büro- und Kommunikationberufe (Anm.: richtig: Kommunikationsberufe) je nach Interesse kennenlernen und selbständig ausführen;
+- – Tätigkeiten und Anforderungen aus dem Bereich der Handels-, Büro- und Kommunikationberufe (Anm.: richtig: Kommunikationsberufe) je nach Interesse kennenlernen und selbständig ausführen;
 
-- - zu wirtschaftlichem Denken angeleitet werden;
+- – zu wirtschaftlichem Denken angeleitet werden;
 
-- - ein konstruktiv-kritisches Verhältnis für sämtliche Anwendungsformen der Mikroelektronik und Telematik entwickeln.
+- – ein konstruktiv-kritisches Verhältnis für sämtliche Anwendungsformen der Mikroelektronik und Telematik entwickeln.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
-Einblick in den Aufbau und die Organisation von Unternehmen.
-
-Bedeutung von Betrieben im regionalen Bereich.
+Einblick in den Aufbau und die Organisation von Unternehmen. Bedeutung von Betrieben im regionalen Bereich.
 
 Das Unternehmen in Bezug auf sein soziales, ökologisches, technologisches und rechtliches Umfeld.
 
@@ -1910,47 +1676,43 @@ Bearbeitung kaufmännischer Aufgabenstellungen unter Verwendung moderner Verfahr
 
 Erweiterungsbereich:
 
-Projektartige Aufgabenstellungen zum Kaufvertrag, Zahlungsverkehr.
-
-Umgang mit modernen Kommunikationsmedien.
+Projektartige Aufgabenstellungen zum Kaufvertrag, Zahlungsverkehr. Umgang mit modernen Kommunikationsmedien.
 
 Spezielle Formen des Zahlungsverkehrs und der Finanzierung.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Der Unterricht soll handlungsorientiert und praxisorientiert organisiert werden. In der Praxis gebräuchliche Hilfsmittel und Drucksorten sollen nach Möglichkeit auch im Unterricht verwendet werden.
 
 Die Schüler sollen zeitgemäße Informations- und Bürotechniken kennenlernen und Computer lernzielorientiert als Arbeitsmittel einsetzen.
 
-## HUMAN-KREATIVES SEMINAR UND FACHPRAKTISCHE ÜBUNGEN
+### HUMAN-KREATIVES SEMINAR UND FACHPRAKTISCHE ÜBUNGEN
 
-(Fachbereiche DIENSTLEISTUNGEN, TOURISMUS)
+### (Fachbereiche DIENSTLEISTUNGEN, TOURISMUS)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - zu positiven Werthaltungen und Grundsätzen für das persönliche und berufliche Leben gelangen;
+- – zu positiven Werthaltungen und Grundsätzen für das persönliche und berufliche Leben gelangen;
 
-- - sicheres und selbstbewußtes Auftreten erlangen und zur Selbstreflexion befähigt werden;
+- – sicheres und selbstbewußtes Auftreten erlangen und zur Selbstreflexion befähigt werden;
 
-- - für die Situationen und Anliegen anderer unter besonderer Berücksichtigung von Randgruppen der Gesellschaft sensibilisiert werden;
+- – für die Situationen und Anliegen anderer unter besonderer Berücksichtigung von Randgruppen der Gesellschaft sensibilisiert werden;
 
-- - Verständnis für die Bedeutung des Tourismus in wirtschaftlicher, sozialer, kultureller und ökologischer Hinsicht erlangen;
+- – Verständnis für die Bedeutung des Tourismus in wirtschaftlicher, sozialer, kultureller und ökologischer Hinsicht erlangen;
 
-- - in Ergänzung zu den Unterrichtsgegenständen des Fachbereiches Kenntnisse erweitern und Fertigkeiten üben, die für die Bewältigung der Anforderungen des jeweiligen Berufsfeldes bedeutend sind;
+- – in Ergänzung zu den Unterrichtsgegenständen des Fachbereiches Kenntnisse erweitern und Fertigkeiten üben, die für die Bewältigung der Anforderungen des jeweiligen Berufsfeldes bedeutend sind;
 
-- - kommunikative Grundvoraussetzungen erwerben, um Gespräche selbstbewußt zu führen und berufsbezogene Schriftstücke zu formulieren;
+- – kommunikative Grundvoraussetzungen erwerben, um Gespräche selbstbewußt zu führen und berufsbezogene Schriftstücke zu formulieren;
 
-- - gestalterische Fertigkeiten zur kreativen Ausführung von berufsbezogenen Arbeiten erwerben.
+- – gestalterische Fertigkeiten zur kreativen Ausführung von berufsbezogenen Arbeiten erwerben.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
-Formen des menschlichen Zusammenlebens in unserer Gesellschaft;
-
-Beruf und Freizeit.
+Formen des menschlichen Zusammenlebens in unserer Gesellschaft; Beruf und Freizeit.
 
 Ursachen, Folgen und Bewältigung von Konflikten.
 
@@ -1966,9 +1728,7 @@ Mode; Kosmetik.
 
 Fachpraktische Übungen:
 
-Einblicknahme in betriebliche Arbeitsprozesse; praktische Übungen an der Schule und/oder in öffentlichen oder betrieblichen Bildungseinrichtungen in den Anwendungsbereichen der Fachbereiche
-
-DIENSTLEISTUNGEN und TOURISMUS.
+Einblicknahme in betriebliche Arbeitsprozesse; praktische Übungen an der Schule und/oder in öffentlichen oder betrieblichen Bildungseinrichtungen in den Anwendungsbereichen der Fachbereiche DIENSTLEISTUNGEN und TOURISMUS.
 
 Büroorganisation.
 
@@ -1986,7 +1746,7 @@ Erste Hilfe. Hauskrankenpflege. Über Ernährung, Betreuung und Pflege von Klein
 
 Organisation und wirtschaftliche Abwicklung von Projekten wie Schulfesten, Schulveranstaltungen, Informationsveranstaltungen, usw.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Gewichtung und Auswahl von Schwerpunkten im Lehrstoff und verschiedene Formen der Differenzierung nehmen auf die berufliche Interessenslage der Schüler Bedacht.
 
@@ -1994,21 +1754,21 @@ Teamfähigkeit, Kreativität, selbständiges Denken und andere Schlüsselqualifi
 
 Demonstrationen und Mitwirkung von außerschulischen Fachkräften sowie berufspraktische Tage oder/und dislozierter Unterricht in beruflichen Ausbildungseinrichtungen fördern die Praxisnähe. Für die Bewältigung der Situationen an außerschulischen Lernorten ist eine gründliche Vorbereitung und reflektierende Analyse unerläßlich.
 
-## BUCHFÜHRUNG UND WIRTSCHAFTSRECHNEN
+### BUCHFÜHRUNG UND WIRTSCHAFTSRECHNEN
 
-(Fachbereich HANDEL-BÜRO)
+### (Fachbereich HANDEL-BÜRO)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die Aufgaben des betrieblichen Rechnungswesens kennen;
+- – die Aufgaben des betrieblichen Rechnungswesens kennen;
 
-- - einfache Buchführungsarbeiten bei erweiterten Geschäftsfällen anhand von Belegen praxisgerecht und selbständig ausführen;
+- – einfache Buchführungsarbeiten bei erweiterten Geschäftsfällen anhand von Belegen praxisgerecht und selbständig ausführen;
 
-- - die notwendige Sicherheit und Fertigkeit bei der Durchführung von in der Berufspraxis erforderlichen Rechenoperationen erwerben.
+- – die notwendige Sicherheit und Fertigkeit bei der Durchführung von in der Berufspraxis erforderlichen Rechenoperationen erwerben.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -2030,35 +1790,31 @@ Prozentrechnung (einfache Beispiele zur Kalkulation, Handelsspanne, Zinsen- und 
 
 Erweiterungsbereich:
 
-Verbuchung von Geschäftsfällen eines Abrechnungsmonats anhand von
-
-losen Belegen inklusive Summen und Saldenbilanz.
+Verbuchung von Geschäftsfällen eines Abrechnungsmonats anhand von losen Belegen inklusive Summen und Saldenbilanz.
 
 Auf- und Abschlagfaktoren (Kalkulation). Kostenaufstellungen und Vergleiche (Angebote, Erträge).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
-Wie im Pflichtgegenstand Buchführung in den Fachbereichen
-
-DIENSTLEISTUNGEN bzw. TOURISMUS.
+Wie im Pflichtgegenstand Buchführung in den Fachbereichen DIENSTLEISTUNGEN bzw. TOURISMUS.
 
 Für Wirtschaftsrechnen wird mindestens ein Ausmaß von einer Wochenstunde vorzusehen sein.
 
-## BUCHFÜHRUNG
+### BUCHFÜHRUNG
 
-(Fachbereiche DIENSTLEISTUNGEN, TOURISMUS)
+### (Fachbereiche DIENSTLEISTUNGEN, TOURISMUS)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die Aufgaben des betrieblichen Rechnungswesens kennen;
+- – die Aufgaben des betrieblichen Rechnungswesens kennen;
 
-- - einfache Buchführungsarbeiten anhand von Belegen praxisgerecht und selbständig ausführen;
+- – einfache Buchführungsarbeiten anhand von Belegen praxisgerecht und selbständig ausführen;
 
-- - die notwendige Sicherheit und Fertigkeit bei der Durchführung von in der Berufspraxis erforderlichen Rechenoperationen erwerben.
+- – die notwendige Sicherheit und Fertigkeit bei der Durchführung von in der Berufspraxis erforderlichen Rechenoperationen erwerben.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -2066,9 +1822,7 @@ Organisation des betrieblichen Rechnungswesen in Klein- und Mittelbetrieben: Auf
 
 System der doppelten Buchführung und Verbuchung von laufenden Geschäftsfällen:
 
-Bilanz und Inventarium: Konto; Konteneröffnung; Kontierung und Verbuchung einfacher laufender Geschäftsfälle im Hauptbuch;
-
-Kontenabschluß, Kontenrahmen und Kontenplan;
+Bilanz und Inventarium: Konto; Konteneröffnung; Kontierung und Verbuchung einfacher laufender Geschäftsfälle im Hauptbuch; Kontenabschluß, Kontenrahmen und Kontenplan;
 
 Summen- und Saldenbilanz; Erfolgsrechnung.
 
@@ -2078,29 +1832,29 @@ Verbuchen einfacher Geschäftsfälle unter Berücksichtigung der Umsatzsteuer.
 
 Einblick in den Aufbau und die Organisation von Tourismus- und Dienstleistungsbetrieben.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Zahlenverständnis, sichere Beherrschung kaufmännischer Rechenverfahren und Hilfsmittel (Taschenrechner) sollen vom Schüler durch ständige Anwendung gepflegt und weiterentwickelt und durch Ergebniskontrolle überprüft werden.
 
-Querverbindungen mit anderen Unterrichtsgegenständen - besonders mit den Pflichtgegenständen Mathematik und Politische Bildung und Wirtschaftskunde sowie den Unterrichtsgegenständen des Fachbereiches sollen gepflegt werden. Die im Gegenstand Mathematik vertieften Fertigkeiten wirtschaftlichen Rechnens (Grundrechnungsarten, Prozentrechnung und deren Anwendung) sollen aufgegriffen und weiterentwickelt werden.
+Querverbindungen mit anderen Unterrichtsgegenständen – besonders mit den Pflichtgegenständen Mathematik und Politische Bildung und Wirtschaftskunde sowie den Unterrichtsgegenständen des Fachbereiches sollen gepflegt werden. Die im Gegenstand Mathematik vertieften Fertigkeiten wirtschaftlichen Rechnens (Grundrechnungsarten, Prozentrechnung und deren Anwendung) sollen aufgegriffen und weiterentwickelt werden.
 
 Die Führung von Büchern und Aufzeichnungen anhand von Belegen und unter Verwendung von Hilfsmitteln (nach Möglichkeit auch elektronischen) soll möglichst praxisnahe geübt werden. Einfache computerunterstützte Trainigsprogramme für Buchführungsaufgaben können den Unterricht bereichern.
 
-## TEXTVERARBEITUNG
+### TEXTVERARBEITUNG
 
-(Fachbereiche HANDEL-BÜRO, DIENSTLEISTUNGEN, TOURISMUS)
+### (Fachbereiche HANDEL-BÜRO, DIENSTLEISTUNGEN, TOURISMUS)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - normgerechte Schriftstücke mit der Schreibmaschine bzw. mit dem Computer unter Anwendung der Zehn-Finger-Tastschreibmethode anfertigen können;
+- – normgerechte Schriftstücke mit der Schreibmaschine bzw. mit dem Computer unter Anwendung der Zehn-Finger-Tastschreibmethode anfertigen können;
 
-- - die Standardfunktionen eines gängigen Textverarbeitungsprogrammes anwenden können;
+- – die Standardfunktionen eines gängigen Textverarbeitungsprogrammes anwenden können;
 
-- - allenfalls eigene Niederschriften und kurzschriftliche Vorlagen in Verkehrsschrift lesen und übertragen können.
+- – allenfalls eigene Niederschriften und kurzschriftliche Vorlagen in Verkehrsschrift lesen und übertragen können.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -2120,27 +1874,27 @@ Abschreiben von vorgegebenen Texten mit einer Geschwindigkeit von 1 500 Bruttoan
 
 Elementarer Erwerb der Verkehrsschrift zum Notieren und Konzipieren von praxisgemäßen Texten mit einer Geschwindigkeit von 40 Silben pro Minute.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Auf die Einhaltung der Zehn-Finger-Tastschreibmethode und auf sorgfältige ÖNORM-gerechte Ausfertigung der Schriftstücke ist besonderer Wert zu legen.
 
 Bei der Verwendung der Verkehrsschrift (Stenotypie) ist das Hauptaugenmerk auf das Übertragen von Texten zu legen (die Richtigkeit des Stenogramms ist nicht Gegenstand der Beurteilung). Die Verwendung von Hilfsmitteln (Wörterbuch, elektronische Rechtschreibüberprüfung, usw.) zur orthografisch richtigen Stenogrammübertragung ist sinnvoll.
 
-## FACHPRAKTISCHE ÜBUNGEN
+### FACHPRAKTISCHE ÜBUNGEN
 
-(Fachbereich HANDEL-BÜRO)
+### (Fachbereich HANDEL-BÜRO)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die im gesamten Fachbereich erworbenen Kenntnisse und Fertigkeiten vertiefen und erweitern und praxisnah umsetzen können;
+- – die im gesamten Fachbereich erworbenen Kenntnisse und Fertigkeiten vertiefen und erweitern und praxisnah umsetzen können;
 
-- - kommunikative Grundvoraussetzungen erwerben, um Gespräche selbstbewußt zu führen und berufsbezogene Schriftstücke zu formulieren;
+- – kommunikative Grundvoraussetzungen erwerben, um Gespräche selbstbewußt zu führen und berufsbezogene Schriftstücke zu formulieren;
 
-- - gestalterische Fertigkeiten zur kreativen Ausführung von berufsbezogenen Arbeiten erwerben.
+- – gestalterische Fertigkeiten zur kreativen Ausführung von berufsbezogenen Arbeiten erwerben.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -2162,29 +1916,29 @@ Entwickeln, üben persönlicher Lerntechniken und Entspannungstechniken.
 
 Organisation und wirtschaftliche Abwicklung von Projekten wie Schulfesten, Schulveranstaltungen, Informationsveranstaltungen, usw.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Im Vordergrund steht die konkrete Anwendung und Vertiefung der in den anderen Fachbereichsgegenständen erworbenen Kenntnisse und Fertigkeiten. Die Gewichtung und Auswahl von Schwerpunkten im Lehrstoff und verschiedene Formen der Differenzierung nehmen auf die berufliche Interessenslage der Schüler Bedacht. Teamfähigkeit, Kreativität, selbständiges Denken und andere Schlüsselqualifikationen können durch Formen offenen Unterrichts gefördert werden. Projekte und büroähnliche bzw. übungsfirmenähnliche Arbeitsweisen unterstützen einen schülerzentrierten, fachübergreifenden und handlungsorientierten Unterricht. Übungen zu persönlichen Lern- und Entspannungstechniken können jederzeit bedarfsorientiert eingesetzt werden.
 
 Berufspraktische Tage und dislozierter Unterricht in beruflichen Ausbildungseinrichtungen fördern die Realitätsnähe.
 
-## ERNÄHRUNG, KÜCHENFÜHRUNG, SERVICE
+### ERNÄHRUNG, KÜCHENFÜHRUNG, SERVICE
 
-(Fachbereiche DIENSTLEISTUNGEN, TOURISMUS)
+### (Fachbereiche DIENSTLEISTUNGEN, TOURISMUS)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - die Bedeutung der Ernährung zur Gesunderhaltung des Menschen und die Qualitätskriterien unter Einbeziehung ernährungswissenschaftlicher Grundlagen erkennen;
+- – die Bedeutung der Ernährung zur Gesunderhaltung des Menschen und die Qualitätskriterien unter Einbeziehung ernährungswissenschaftlicher Grundlagen erkennen;
 
-- - Gängige Speisen der regionalen und internationalen Küche unter Berücksichtigung ergonomischer, hygienischer, umweltschonender und wirtschaftlicher Erfordernisse herstellen können;
+- – Gängige Speisen der regionalen und internationalen Küche unter Berücksichtigung ergonomischer, hygienischer, umweltschonender und wirtschaftlicher Erfordernisse herstellen können;
 
-- - Nahrungsmittel des Küchenbedarfs verwalten können;
+- – Nahrungsmittel des Küchenbedarfs verwalten können;
 
-- - Grundwissen in den Bereichen Service und Tischkultur erfahren und umsetzen können.
+- – Grundwissen in den Bereichen Service und Tischkultur erfahren und umsetzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -2200,7 +1954,9 @@ Eßverhalten und Kostformen (Normal-, Natur- und Vollwertkost, Fehlernährung).
 
 Hauptkriterien der Qualitätsbeurteilung von Lebensmitteln; Lagerung, Konservierung.
 
-Lebensmittelgruppen (pflanzliche, tierische, synthetische). Getränke (alkoholfreie, alkoholische, Mixgetränke).
+Lebensmittelgruppen (pflanzliche, tierische, synthetische).
+
+Getränke (alkoholfreie, alkoholische, Mixgetränke).
 
 Garmachungsarten und deren Einfluß auf die Lebensmittel.
 
@@ -2220,9 +1976,7 @@ Service:
 
 Berufskleidung, Hygiene, Umgangsformen.
 
-Grundbegriffe des Servierens, Servierregeln, Servierarten und
-
-einfaches Getränkeservice.
+Grundbegriffe des Servierens, Servierregeln, Servierarten und einfaches Getränkeservice.
 
 Einfache Gedecke, Tischgestaltung, Eß- und Trinkkultur.
 
@@ -2234,11 +1988,9 @@ Kennenlernen computerunterstützter Lagerhaltung und Rezepturensammlung.
 
 Planung und Gestaltung von Festen.
 
-Herstellung und Nutzung natürlicher Materialien für Kosmetik,
+Herstellung und Nutzung natürlicher Materialien für Kosmetik, Hygiene und Umwelt.
 
-Hygiene und Umwelt.
-
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Ernährungswissenschaftliche Erkenntnisse und Hygiene sind Fundament für die praktische Umsetzung in der Nahrungszubereitung und Küchenpraxis.
 
@@ -2246,33 +1998,29 @@ Erhebungen zu jahreszeitlichen Angeboten und den sich daraus ergebenden Preissch
 
 Auf die gesetzlichen Bestimmungen wie Lebensmittel- und Bazillenausscheidegesetz, Hygienevorschriften, Berufskleidung und Unfallverhütung ist im praktischen Unterricht besonderes Augenmerk zu richten.
 
-## KREATIVES GESTALTEN
+### KREATIVES GESTALTEN
 
-(Fachbereich DIENSTLEISTUNGEN)
+### (Fachbereich DIENSTLEISTUNGEN)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - sich mit möglichst vielfältigen Ausdrucksformen, Materialien, bildnerischen und musikalischen Elementen und Mitteln auseinandersetzen und
+- – sich mit möglichst vielfältigen Ausdrucksformen, Materialien, bildnerischen und musikalischen Elementen und Mitteln auseinandersetzen und
 
-- - in der Persönlichkeitsentwicklung gefördert werden.
+- – in der Persönlichkeitsentwicklung gefördert werden.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
-Gestalten mit verschiedenen formbaren Materialien, Herstellen
-
-einfacher Gegenstände.
+Gestalten mit verschiedenen formbaren Materialien, Herstellen einfacher Gegenstände.
 
 Design: gestalterischer Zusammenhang zwischen Farb-, Formelementen und Funktion, wie Vitrinengestaltung, Raumgestaltung, Tischschmuck, Verpackung usw.
 
 Textiles Gestalten: flächenbildende und flächengestaltende Verfahren, Drucktechniken, Applikationen.
 
-Körpersprache, Gestik, Mimik, Pantomime. Tänze, musikalischer
-
-Ausdruck.
+Körpersprache, Gestik, Mimik, Pantomime. Tänze, musikalischer Ausdruck.
 
 Kosmetik.
 
@@ -2280,7 +2028,7 @@ Erweiterungsbereich:
 
 Projektartige Gestaltung einer Feier. Multimediales Gestalten.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Auswahl der im Abschnitt „Lehrstoff” angeführten Inhalte soll ausgehend von den Interessen und Begabungen der Schüler unter dem Aspekt der Förderung individueller Kreativität und persönlicher Ausdrucksfähigkeit, aber auch unter dem Aspekt des wirtschaftlichen Denkens und des Umweltbewußtseins erfolgen.
 
@@ -2288,19 +2036,19 @@ Die Vielfalt von Unterrichts- und Sozialformen sowie der Einsatz von Medien oder
 
 Veranstaltungen, Feste und Projekte bilden Anlässe für kreatives Gestalten.
 
-## ZWEITE LEBENDE FREMDSPRACHE
+### ZWEITE LEBENDE FREMDSPRACHE
 
-## (Französisch, Italienisch, Kroatisch, Slowenisch, Ungarisch ua.)
+### (Französisch, Italienisch, Kroatisch, Slowenisch, Ungarisch ua.)
 
-(Fachbereich TOURISMUS)
+### (Fachbereich TOURISMUS)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - sprachliche Strukturen erwerben, die es ihm ermöglichen, sich in privaten und beruflichen Standardsituationen zu verständigen.
+- – sprachliche Strukturen erwerben, die es ihm ermöglichen, sich in privaten und beruflichen Standardsituationen zu verständigen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -2308,27 +2056,25 @@ Einfache Gespräche verstehen und führen, Auskünfte erfragen und erteilen, pri
 
 Sinnerfassendes Lesen von kurzen Texten sowie Aufschriften, Hinweisschilder, einfachen Gebrauchsanweisungen und Betriebsanleitungen.
 
-Schriftliche Übungen zur Erarbeitung und Festigung der vorher
+Schriftliche Übungen zur Erarbeitung und Festigung der vorher genannten Bereiche.
 
-genannten Bereiche.
-
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Wie im Pflichtgegenstand Lebende Fremdsprache.
 
-C. FREIGEGENSTÄNDE
+### C. FREIGEGENSTÄNDE
 
-ANGEWANDTE INFORMATIK
+### ANGEWANDTE INFORMATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - einen allgemeinen Einblick über gegenwärtige Einsatzmöglichkeiten der Informatik und zukünftige Entwicklungen und deren Problematiken gewinnen;
+- – einen allgemeinen Einblick über gegenwärtige Einsatzmöglichkeiten der Informatik und zukünftige Entwicklungen und deren Problematiken gewinnen;
 
-- - individuelle bzw. fachspezifische Kenntnisse und Fertigkeiten im Umgang mit Personalcomputern und Standardsoftware erwerben.
+- – individuelle bzw. fachspezifische Kenntnisse und Fertigkeiten im Umgang mit Personalcomputern und Standardsoftware erwerben.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
@@ -2356,23 +2102,23 @@ Allgemeine Projekte (Schülerzeitung, Auswertungen von Sportveranstaltungen usw.
 
 Grundzüge des Programmierens (Makroprogrammierung für Standartsoftware; eine höhere Programmiersprache usw.).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Auseinandersetzung mit neuen Techniken soll unter Nutzung der gegebenen Möglichkeiten anhand von konkreten Aufgabenstellungen aus verschiedenen Lernbereichen unter besonderer Berücksichtigung der künftigen Berufs- und Arbeitswelt der Schüler erfolgen und Einsatzmöglichkeiten des Computers aufzeigen. Die praktischen Übungen an EDV-Geräten dienen insbesondere auch dem Abbau allfälliger (auch geschlechterspezifischen) Berührungsängste und dem Kennenlernen wichtiger Funktionen der technischen Geräte.
 
-KOMMUNIKATION, WERBUNG
+### KOMMUNIKATION, WERBUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - Kommunikationstechniken kennen und anwenden können;
+- – Kommunikationstechniken kennen und anwenden können;
 
-- - Einsicht in Funktion und Wirkung von Präsentations- und Werbetechniken gewinnen;
+- – Einsicht in Funktion und Wirkung von Präsentations- und Werbetechniken gewinnen;
 
-- - optische und akustische Informationsträger kreativ gestalten.
+- – optische und akustische Informationsträger kreativ gestalten.
 
-Lehrstoff:
+### Lehrstoff:
 
 Mündliche Kommunikation:
 
@@ -2380,31 +2126,27 @@ Gesprächsklima, Kommunikationstraining. Kommunikationsmodelle in spielerischer 
 
 Werbung und Präsentation:
 
-Selbstpräsentation und Präsentation im Vorstellungs-, Verkaufs- und Beratungsgespräch; Standpunktformulierungen, Werbemittel,
+Selbstpräsentation und Präsentation im Vorstellungs-, Verkaufs- und Beratungsgespräch; Standpunktformulierungen, Werbemittel, Werbesprache, Werbetechniken.
 
-Werbesprache, Werbetechniken.
+### Didaktische Grundsätze:
 
-Didaktische Grundsätze:
-
-Durch die Simulation von praxisbezogenen Situationen soll ein
-
-größtmöglicher Realitätsbezug hergestellt werden.
+Durch die Simulation von praxisbezogenen Situationen soll ein größtmöglicher Realitätsbezug hergestellt werden.
 
 Die Förderung der Kreativität soll speziell in der Auseinandersetzung mit der Werbung berücksichtigt werden.
 
-TEXTILES WERKEN
+### TEXTILES WERKEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - durch den Erwerb von Kenntnissen und Fertigkeiten zur Persönlichkeitsbildung und zur ästhetischen Gestaltungsfähigkeit gelangen;
+- – durch den Erwerb von Kenntnissen und Fertigkeiten zur Persönlichkeitsbildung und zur ästhetischen Gestaltungsfähigkeit gelangen;
 
-- - durch berufsbezogenes Arbeiten im praktischen Unterricht die wichtigsten Kriterien des Konsumverhaltens und der Umwelt erfahren und dabei Freude an der Verwirklichung eigener Ideen erleben;
+- – durch berufsbezogenes Arbeiten im praktischen Unterricht die wichtigsten Kriterien des Konsumverhaltens und der Umwelt erfahren und dabei Freude an der Verwirklichung eigener Ideen erleben;
 
-- - befähigt werden, dem gesellschaftlichen Druck der Modetrends kritisch zu begegnen.
+- – befähigt werden, dem gesellschaftlichen Druck der Modetrends kritisch zu begegnen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Mode:
 
@@ -2420,9 +2162,7 @@ Schnittgewinnung.
 
 Wohnen:
 
-Wohntextilien: Natur- und Synthetikmaterialien, Farbe und Form,
-
-Pflege.
+Wohntextilien: Natur- und Synthetikmaterialien, Farbe und Form, Pflege.
 
 Wohndesign: Herstellung von Produkten, die die Einrichtung und Ausgestaltung als Ausdruck der Persönlichkeit widerspiegeln.
 
@@ -2430,7 +2170,7 @@ Accessoires:
 
 Modeschmuck und Accessoires aus unterschiedlichen Materialien in verschiedenen Techniken planen, entwerfen und anfertigen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Berufsbezogenen Arbeiten ist der Vorrang einzuräumen.
 
@@ -2440,25 +2180,25 @@ Bei der Herstellung von Produkten soll dem Schüler hinsichtlich der Materialien
 
 Mode soll nicht nur als ästhetischer, sondern auch als wirtschaftlicher Faktor gesehen werden.
 
-ERWEITERTE GESUNDHEITSLEHRE
+### ERWEITERTE GESUNDHEITSLEHRE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - den Zusammenhang von Gesundheit, Umwelt und Gesellschaft erkennen;
+- – den Zusammenhang von Gesundheit, Umwelt und Gesellschaft erkennen;
 
-- - die Bedeutung von persönlicher Hilfeleistung erkennen und
+- – die Bedeutung von persönlicher Hilfeleistung erkennen und
 
-- - ein Bewußtsein für gesunde Lebensführung in Beruf und Freizeit erlangen.
+- – ein Bewußtsein für gesunde Lebensführung in Beruf und Freizeit erlangen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Kernbereich:
 
 Sozialhygiene und Ethik: Bedeutung der Gesundheit für den einzelnen und die Gesellschaft. Psychohygiene. Arbeitshygiene, Berufskrankheiten. Impfungen. Hilfsorganisationen und Selbsthilfegruppen. Altenhilfe. Körperliche und geistige Behinderung.
 
-Gesundheit am Arbeitsplatz und in der Freizeit: Erste Hilfe - Grundkurs, Unfallverhütung.
+Gesundheit am Arbeitsplatz und in der Freizeit: Erste Hilfe – Grundkurs, Unfallverhütung.
 
 Hilfe für den Kranken: Psychosomatik, Krankenhilfe zu Hause, Diätik, Pflege des alten Menschen, Schulmedizin und Hausmittel.
 
@@ -2466,39 +2206,35 @@ Säuglings- und Kinderpflege: Familienplanung, Schwangerschaft, Geburt, Betreuun
 
 Erweiterungsbereich:
 
-Kurse für Hauskrankenhilfe, Mutter und Kind. Öffentliche
+Kurse für Hauskrankenhilfe, Mutter und Kind. Öffentliche Gesundheitseinrichtungen.
 
-Gesundheitseinrichtungen.
-
-MUTTERSPRACHLICHER UNTERRICHT
+### MUTTERSPRACHLICHER UNTERRICHT
 
 Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans „Muttersprachlicher Unterricht” der Hauptschule (Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung) sind sinngemäß anzuwenden.
 
-D. UNVERBINDLICHE ÜBUNGEN
+### D. UNVERBINDLICHE ÜBUNGEN
 
-INTERESSEN- UND BEGABUNGSFÖRDERUNG, SPORT
+### INTERESSEN- UND BEGABUNGSFÖRDERUNG, BEWEGUNG UND SPORT
 
 (Nach den ausgewählten Schwerpunkten ist eine nähere Bezeichnung des Unterrichtsgegenstandes festzulegen.)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - verschiedene Gelegenheiten erhalten, persönliche Interessen und individuelle Begabungen zu entdecken und zu pflegen;
+- – verschiedene Gelegenheiten erhalten, persönliche Interessen und individuelle Begabungen zu entdecken und zu pflegen;
 
-- - Fähigkeiten, Fertigkeiten sowie Kenntnisse in besonderer Weise zu entwickeln, zu entfalten, zu erweitern und zu vertiefen;
+- – Fähigkeiten, Fertigkeiten sowie Kenntnisse in besonderer Weise zu entwickeln, zu entfalten, zu erweitern und zu vertiefen;
 
-- - zur gemeinschaftlichen Pflege eines Hobbys als Vorbereitung auf eine sinnvolle und aktive Nutzung des Freizeitangebotes angeleitet werden.
+- – zur gemeinschaftlichen Pflege eines Hobbys als Vorbereitung auf eine sinnvolle und aktive Nutzung des Freizeitangebotes angeleitet werden.
 
-Lehrstoff:
+### Lehrstoff:
 
 Die Auswahl und Festlegung der Schwerpunkte erfolgt auf der Grundlage der nachfolgend skizzierten Handlungsfelder und unter besonderer Berücksichtigung der Interessen und Begabungen der Schüler.
 
-Kommunikation - Ausdruck:
+Kommunikation – Ausdruck:
 
-In Ergänzung zu Deutsch- und Fremdsprachenunterricht sollten die Schüler grundlegende kommunikative Fähigkeiten erproben und
-
-erweitern.
+In Ergänzung zu Deutsch- und Fremdsprachenunterricht sollten die Schüler grundlegende kommunikative Fähigkeiten erproben und erweitern.
 
 Soziales Lernen:
 
@@ -2506,15 +2242,15 @@ Im Mittelpunkt steht der Mensch, der als gesellschaftliches Wesen von Interessen
 
 Die Auseinandersetzung mit sozialen, gesellschaftlichen, politischen Fragen soll tolerantes und demokratisches Verhalten anbahnen.
 
-Natur - Technik - neue Technologien:
+Natur – Technik – neue Technologien:
 
 In Auseinandersetzung mit Gesetzmäßigkeiten und Gestaltungsmöglichkeiten in Natur, Technik und Wirtschaft können zum Beispiel spezielle Interessengebiete aus dem Bereich der Werkstätte, Physik/ Chemie, usw. den Schwerpunkt darstellen.
 
 Im Sinne der Unterrichtsprinzipien „Vorbereitung auf die Anwendung neuer Techniken, insbesondere der Informations- und Kommunikationstechniken”, sowie „Vorbereitung auf die Arbeits- und Berufswelt” sollen moderne Methoden der Informationsbeschaffung und -verarbeitung überall dort eingesetzt werden, wo es sinnvoll erscheint und wo ähnliche Methoden auch in der Praxis verwendet werden.
 
-Bewegung - Sport - Gesundheit:
+Bewegung – Sport – Gesundheit:
 
-Spezielle Interessengebiete aus dem Bereich der Leibesübungen und Gesundheit wie Freizeitsportarten der Jugendlichen sind im Hinblick auf eine sinnvoll gestaltete Freizeit und gesunde Lebensführung Schwerpunkt.
+Spezielle Interessengebiete aus dem Bereich von Bewegung, Sport und Gesundheit wie Freizeitsportarten der Jugendlichen sind im Hinblick auf eine sinnvoll gestaltete Freizeit und gesunde Lebensführung Schwerpunkt.
 
 Kreativität und Ausdruck:
 
@@ -2524,7 +2260,7 @@ Sonstige Interessen und Begabungen:
 
 Bestimmte Interessen einer genügend großen Anzahl von Schülern bilden den Unterrichtsschwerpunkt, sofern dadurch ein Beitrag zur Persönlichkeitsbildung, sinnvollen Freizeitgestaltung oder Entspannung geleistet wird.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Auf Grund der Interessen der Schüler wird ein oder werden mehrere Handlungsfelder zu Schwerpunkten bestimmt, wobei auch eine Abfolge von Schwerpunkten bestimmt werden kann, die projektartig und kursmäßig organisiert werden.
 
@@ -2532,40 +2268,36 @@ Aufgaben und Zielsetzungen können sich aus dem Lebensalltag der Schüler, aus d
 
 Der Unterricht hat insgesamt auch zur Gemeinschaftserziehung beizutragen.
 
-VERKEHRSERZIEHUNG
+### VERKEHRSERZIEHUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Schüler soll
 
-- - den Verkehr in seiner Komplexität erfassen und die eigene Rolle in diesem System erkennen;
+- – den Verkehr in seiner Komplexität erfassen und die eigene Rolle in diesem System erkennen;
 
-- - lernen, sich am Verkehr sicher, veranwortungs- und umweltbewußt zu beteiligen;
+- – lernen, sich am Verkehr sicher, veranwortungs- und umweltbewußt zu beteiligen;
 
-- - das für den Erwerb des Mopedlenkerausweises notwendige Wissen und Können erwerben.
+- – das für den Erwerb des Mopedlenkerausweises notwendige Wissen und Können erwerben.
 
-Lehrstoff:
+### Lehrstoff:
 
 Fortbewegungsmittel Jugendlicher (Fahrrad, Moped, öffentlicher Verkehr usw.); Verkehrsfläche, rechtliche Bestimmungen für jugendliche Fahrzeuglenker; Verkehrspartnerschaft; Regelwissen; Verkehr und Umwelt bzw. Gesundheit.
 
 Praktischer Unterricht:
 
-Kontrolle und Wartung, Gewöhnungs- und Geschicklichkeitsübungen,
+Kontrolle und Wartung, Gewöhnungs- und Geschicklichkeitsübungen, Verkehrstraining im Schonraum (mit Fahrzeugen Jugendlicher wie Fahrrad, Moped usw.).
 
-Verkehrstraining im Schonraum (mit Fahrzeugen Jugendlicher wie Fahrrad, Moped usw.).
+### Didaktische Grundsätze:
 
-Didaktische Grundsätze:
+Dem theoretischen und praktischen Unterricht ist gleichermaßen Bedeutung zuzumessen.
 
-Dem theoretischen und praktischen Unterricht ist gleichermaßen
+Verkehrserziehung als Unterrichtsprinzip bedingt ein Zusammenwirken mit den anderen Unterrichtsgegenständen. Eine Erste Hilfe – Ausbildung sowie die Zusammenarbeit mit einschlägigen Institutionen wird empfohlen.
 
-Bedeutung zuzumessen.
-
-Verkehrserziehung als Unterrichtsprinzip bedingt ein Zusammenwirken mit den anderen Unterrichtsgegenständen. Eine Erste Hilfe - Ausbildung sowie die Zusammenarbeit mit einschlägigen Institutionen wird empfohlen.
-
-MUTTERSPRACHLICHER UNTERRICHT
+### MUTTERSPRACHLICHER UNTERRICHT
 
 Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans im Freigegenstand „Muttersprachlicher Unterricht” sind anzuwenden.
 
-E. FÖRDERUNTERRICHT
+### E. FÖRDERUNTERRICHT
 
 Siehe Abschnitt II Unterabschnitt F Z 1.
