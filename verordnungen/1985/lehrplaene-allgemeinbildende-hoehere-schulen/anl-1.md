@@ -186,7 +186,7 @@ Die methodisch-didaktische Gestaltung soll die Berücksichtigung der jeweils akt
 
 - 5. Förderunterricht
 
-Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 4 des Schulunterrichtsgesetzes (“Frühwarnsystem”) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die beim Übertritt in die allgemein bildende höhere Schule oder in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar. Dabei ist vorauszusetzen, dass es sich um leistungsfähige und leistungswillige Schülerinnen und Schüler handelt, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind. Einem derartigen Leistungsabfall ist die mangelnde Beherrschung der Unterrichtssprache, die nicht die Muttersprache der Schülerinnen und Schüler ist, gleichzusetzen.
+Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 4 des Schulunterrichtsgesetzes (“Frühwarnsystem”) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die beim Übertritt in die allgemein bildende höhere Schule oder in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
 
 Der Förderunterricht konzentriert sich auf die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes der betreffenden Klasse durchgenommenen Lehrstoffs. Der Förderunterricht darf nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts im betreffenden Pflichtgegenstand verwendet werden.
 
@@ -500,9 +500,9 @@ Religion ............... 2 2 2 2 8 (III)
 
 Deutsch ............... 15-21 (I)
 
-Lebende Fremdsprache ... 12-18 (I)
+Erste lebende Fremdsprache 12–18 (I)
 
-Latein ................. 7-11 (I)
+Latein/Zweite lebende Fremdsprache 7–11 (I)
 
 Geschichte und
 
@@ -528,7 +528,7 @@ Technisches Werken *4) . )
 
 Textiles Werken *4) .... ) - - 3-6 IV
 
-Leibesübungen .......... 13-19 (IVa)
+Bewegung und Sport ..... 13-19 (IVa)
 
 ____________________________________________________________________
 
@@ -592,11 +592,15 @@ Religion ........ 2 2 2 2 8 (III)
 
 Deutsch ......... 4 4 4 4 16 (I)
 
-Lebende
+Erste lebende
 
 Fremdsprache .... 4 4 4 3 15 (I)
 
-Latein .......... 4 3 7 (I)
+Latein/Zweite
+
+lebende
+
+Fremdsprache .... - - 4 3 7 (I)
 
 Geschichte und
 
@@ -632,7 +636,9 @@ Textiles
 
 Werken 2) ......) 2 2 - - 4 IV
 
-Leibesübungen ... 4 4 3 3 14 (IVa)
+Bewegung und
+
+Sport ........... 4 4 3 3 14 (IVa)
 
 Verbindliche
 
@@ -760,6 +766,10 @@ Ungarisch ............ 6-12
 
 Kroatisch ............ 6-12
 
+Slowakisch ........... 6–12
+
+Polnisch ............. 6–12
+
 Freigegenstand siehe
 
 Geometrisches Fußnote
@@ -842,7 +852,7 @@ Technisches Werken *6) . )
 
 Textiles Werken *6) .... ) 6-12 IV
 
-Leibesübungen .......... 13-19 (IVa)
+Bewegung und Sport ..... 13-19 (IVa)
 
 ____________________________________________________________________
 
@@ -948,7 +958,9 @@ Textiles
 
 Werken 2) ......) 2 2 2 2 8 IV
 
-Leibesübungen ... 4 4 3 3 14 (IVa)
+Bewegung und
+
+Sport ........... 4 4 3 3 14 (IVa)
 
 Verbindliche
 
@@ -1076,6 +1088,10 @@ Ungarisch ............ 6-12
 
 Kroatisch ............ 6-12
 
+Slowakisch ........... 6–12
+
+Polnisch ............. 6–12
+
 Muttersprachlicher
 
 Unterricht ............. 8-21 siehe
@@ -1150,7 +1166,7 @@ Technisches Werken *4).. )
 
 Textiles Werken *4) .... ) 7-14 IV
 
-Leibesübungen .......... 13-19 (IVa)
+Bewegung und Sport ..... 13-19 (IVa)
 
 ____________________________________________________________________
 
@@ -1248,7 +1264,9 @@ Textiles
 
 Werken *2) .....) 2 2 2 3 9 IV
 
-Leibesübungen ... 4 4 3 3 14 (IVa)
+Bewegung und
+
+Sport ........... 4 4 3 3 14 (IVa)
 
 Verbindliche
 
@@ -1370,6 +1388,10 @@ Ungarisch ............ 6-12
 
 Kroatisch ............ 6-12
 
+Slowakisch ........... 6–12
+
+Polnisch ............. 6–12
+
 Freigegenstand 3-6 siehe
 
 Geometrisches Zeichnen . Fußnote
@@ -1452,7 +1474,7 @@ alternativ Musikerziehung oder
 
 Bildnerische Erziehung .............. mindestens 4 (IVa)
 
-Leibesübungen ....................... mindestens 8 *2) (IVa)
+Bewegung und Sport .................. mindestens 8 *2) (IVa)
 
 ____________________________________________________________________
 
@@ -1566,7 +1588,9 @@ Bildnerische 2 *1) 2 *1) ) +4
 
 Erziehung ....... 2 1) 3) (IVa)
 
-Leibesübungen ... 3 2 2 2 9 (IVa)
+Bewegung und
+
+Sport ........... 3 2 2 2 9 (IVa)
 
 ____________________________________________________________________
 
@@ -1644,7 +1668,7 @@ alternativ Musikerziehung oder
 
 Bildnerische Erziehung .............. mindestens 4 (IVa)
 
-Leibesübungen ....................... mindestens 8 *5) (IVa)
+Bewegung und Sport .................. mindestens 8 *5) (IVa)
 
 ____________________________________________________________________
 
@@ -1762,7 +1786,9 @@ Bildnerische 2 *2) 2 *2) ) +4
 
 Erziehung ....... 2 1) 3) (IVa)
 
-Leibesübungen ... 3 2 2 2 9 (IVa)
+Bewegung und
+
+Sport ........... 3 2 2 2 9 (IVa)
 
 ____________________________________________________________________
 
@@ -1846,7 +1872,7 @@ alternativ Musikerziehung oder
 
 Bildnerische Erziehung .............. mindestens 4 (IVa)
 
-Leibesübungen ....................... mindestens 8 *2) (IVa)
+Bewegung und Sport .................. mindestens 8 *2) (IVa)
 
 ____________________________________________________________________
 
@@ -1968,7 +1994,9 @@ Bildnerische 2 *1) 2 *1) ) +4
 
 Erziehung ....... 2 1) 3) (IVa)
 
-Leibesübungen ... 3 2 2 2 9 (IVa)
+Bewegung und
+
+Sport ........... 3 2 2 2 9 (IVa)
 
 ____________________________________________________________________
 
@@ -2110,8 +2138,6 @@ Freigegenstände Summe Lehrverpflichtungsgruppe
 
 Wochenstunden
 
-Religion *1) 2-8 *2) (III)
-
 Lebende Fremdsprache mindestens 11 (I)
 
 Latein mindestens 10 (I)
@@ -2122,13 +2148,13 @@ Geometrie mindestens 4 (II) Muttersprachlicher
 
 Unterricht 2-8 II
 
-_____________________________________________________________________
+  - c) Unverbindliche Übungen
 
-*1) Freigegenstand für besonders begabte und interessierte Schülerinnen und Schüler mit entsprechenden Anforderungen. *2) Je zwei Wochenstunden pro Schulstufe.
+Wie lit. b (Freigegenstände) mit folgender Ergänzung:
 
-c) UNVERBINDLICHE ÜBUNGEN
+Der Z 2 (Soweit keine schulautonomen Lehrplanbestimmungen bestehen) ist folgende Zeile anzufügen:
 
-Wie lit. b (Freigegenstände).
+„Deutsch als Zweitsprache 2 2 2 - II“
 
 d) FÖRDERUNTERRICHT
 
@@ -3360,41 +3386,49 @@ Erweiterungsbereich:
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 
-## LEBENDE FREMDSPRACHE
+## LEBENDE FREMDSPRACHE (Erste, Zweite)
 
 ## (Englisch, Französisch, Italienisch, Russisch, Spanisch,
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Bildungs- und Lehraufgabe:
 
-Ziel des Fremdsprachenunterrichts ist es, die Schülerinnen und Schüler zu befähigen, sich in der Fremdsprache in altersgemäßer, situationsadäquater und der jeweiligen Leistungsstufe entsprechender Form zu informieren und auszudrücken.
+Der vorliegende Lehrplan beinhaltet Vorgaben für Erste lebende Fremdsprache (1. bis 4. Lernjahr) und Zweite lebende Fremdsprache (1. bis 2. Lernjahr).
 
-Der Prozess des Fremdsprachenerwerbs bietet zahlreiche Möglichkeiten der Auseinandersetzung mit interkulturellen Themen. Das bewusste Aufgreifen solcher Fragestellungen soll zu einer verstärkten Sensibilisierung der Schülerinnen und Schüler führen und ihr Verständnis für andere Kulturen und Lebensweisen vertiefen.
+Kommunikative Fremdsprachenkompetenz
 
-Dabei ist der Vergleich mit den eigenen Erfahrungen und den österreichischen Gegebenheiten anzustreben.
+Ziel des Fremdsprachunterrichts ist die Entwicklung der kommunikativen Kompetenz in den Fertigkeitsbereichen Hören, Lesen,
 
-Der Fremdsprachenunterricht soll Grundlage für den weiteren selbstständigen Spracherwerb sein; darüber hinaus soll er auch einen Beitrag zur Entwicklung adäquaten Sozialverhaltens der Schülerinnen und Schüler leisten.
+An Gesprächen teilnehmen, Zusammenhängend Sprechen und Schreiben. Sie soll die Schülerinnen und Schüler befähigen, Alltags- und Unterrichtsituationen in altersgemäßer und dem Lernniveau entsprechender Form situationsadäquat zu bewältigen. Sozialkompetenz und interkulturelle Kompetenz
 
-Das Erlernen der vier Fertigkeiten (Hörverstehen, mündliche Kommunikation, Leseverstehen, schriftliche Kommunikation) soll unter Berücksichtigung der Altersgemäßheit die Bewältigung von Alltags- und Unterrichtssituationen ermöglichen.
+Der Fremdsprachenunterricht hat einen Beitrag zur Entwicklung sozial angemessenen Kommunikationsverhaltens der Schülerinnen und Schüler – sei es in der Muttersprache oder in einer Fremdsprache – zu leisten.
 
-Allgemeine Fachziele sind:
+Der Prozess des Fremdsprachenerwerbs bietet auch zahlreiche Möglichkeiten der Auseinandersetzung mit interkulturellen Themen. Das bewusste Aufgreifen solcher Fragestellungen soll zu einer verstärkten Sensibilisierung der Schülerinnen und Schüler für kulturelle Gemeinsamkeiten und Unterschiede führen und ihr Verständnis für die Vielfalt von Kulturen und Lebensweisen vertiefen. Dabei ist die Reflexion über eigene Erfahrungen und österreichische Gegebenheiten einzubeziehen.
 
-- - Das Verstehen von gesprochener Sprache in direktem Kontakt oder über Medien als Ergebnis der Erarbeitung von vorgeschlagenen Themen und Sprachmitteln ausgehend von Standardaussprachen sowie einer durchschnittlichen Sprechgeschwindigkeit.
+Erwerb von Lernstrategien
 
-- - Der aktive Einsatz der erworbenen Redemittel in für die Schülerinnen und Schüler relevanten Situationen.
+Der Fremdsprachenunterricht hat darüber hinaus die Aufgabe, fachliche Grundlagen, Lernstrategien und Lerntechniken für den weiteren selbstständigen Spracherwerb, insbesondere im Hinblick auf lebensbegleitendes und autonomes Lernen, zu vermitteln und zu trainieren.
 
-- - Das selbstständige Erfassen schriftlicher, fremdsprachlicher Texte verschiedener Art unter Berücksichtigung der vorgesehenen Themen und Sprachmittel.
+Allgemeine Fachziele sind
 
-- - Die schriftliche Anwendung der erworbenen Sprachmittel in adressatenbewusster und mediengerechter Form (der Textsorte entsprechend) auch unter Einbeziehung neuer Technologien (Textverarbeitung, E-Mail).
+- - das Verstehen von gesprochener Sprache bei Standardaussprache und durchschnittlicher Sprechgeschwindigkeit
 
-Beitrag zu den Aufgabenbereichen der Schule:
+- - das selbstständige Erschließen und Erfassen schriftlicher fremdsprachlicher Texte verschiedener Art mit Hilfe angemessener Lesestrategien
 
-Eine Fremdsprache ist Ausdruck von teilweise anderen und fremden Kultur- und Lebensformen sowie Wertsystemen. Der Erwerb einer Fremdsprache soll auch dem Kennenlernen dieses Fremden, der bewussten Auseinandersetzung, dem Abbau von Vorurteilen und der Entfaltung des Wertbewusstseins dienen. In der Anwendung der Fremdsprache soll wertorientiertes Handeln im politischen, gesellschaftlichen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld umgesetzt werden.
+- - der produktive mündliche Einsatz der erworbenen Redemittel in adressatenadäquater Form in für die Schülerinnen und Schüler relevanten Gesprächssituationen
 
-Beiträge zu den Bildungsbereichen:
+- - die produktive schriftliche Anwendung der erworbenen Sprachmittel in adressatenadäquater und mediengerechter, d.h. der jeweiligen Textsorte entsprechender, Form
+
+- - eine zielorientierte, d.h. auf den Fremdsprachenunterricht abgestimmte, Einbeziehung der neuen Informationstechnologien (zB Textverarbeitung, Internet, E-Mail).
+
+Beitrag zu den Aufgabenbereichen der Schule
+
+Bei der Vermittlung der Fremdsprache ist wertorientiertes Denken und Handeln im politischen, sozialen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld zu fördern.
+
+Beiträge zu den Bildungsbereichen
 
 Sprache und Kommunikation:
 
@@ -3402,431 +3436,201 @@ Der Fremdsprachenunterricht soll in seiner Gesamtheit zur Erreichung aller Ziele
 
 Mensch und Gesellschaft:
 
-Fremdsprache ist Ausdruck von Kultur- und Lebensformen. Wertorientiertes Handeln im politischen, gesellschaftlichen, wirtschaftlichen und kulturellen Umfeld wird durch Sprache umgesetzt.
-
-Der Erwerb einer Fremdsprache soll auch dem Kennenlernen von Fremdem und der bewussten Auseinandersetzung damit dienen. Dadurch sollen auch Vorurteile abgebaut werden. Sofern es sich bei der Fremdsprache um eine Volksgruppensprache handelt, soll deren besondere Beachtung zum gleichberechtigten und friedlichen Zusammenleben beitragen.
+Fremdsprache ist Ausdruck von Kultur- und Lebensformen. Der Erwerb einer Fremdsprache dient ua. dem Kennen lernen von Fremdem, der bewussten Auseinandersetzung mit kultureller Verschiedenheit und diesbezüglichen Wahrnehmungen und Wertungen. Sofern es sich bei der Fremdsprache um eine Volksgruppensprache handelt, soll deren besondere Beachtung zum gleichberechtigten und friedlichen Zusammenleben beitragen.
 
 Natur und Technik:
 
-Eine Internationalisierung der Fachsprachen hat bereits stattgefunden, Fremdsprachenkenntnisse erleichtern den Zugang. Themen aus diesem Bereich sollen auch im Fremdsprachenunterricht bearbeitet werden.
+Fremdsprachenkenntnisse erleichtern den Zugang zur internationalisierten Präsentation von Fachinformationen. Deshalb sind auch im Fremdsprachenunterricht gelegentlich gezielt ausgewählte und dem Lernniveau entsprechende fachsprachliche Texte zu bearbeiten.
 
 Kreativität und Gestaltung:
 
-Anregung kreativer Aktivitäten durch Fremdsprachenunterricht wie zB: fremdsprachliche Theateraufführungen, Rollenspiele, Verstehen und Verfassen fremdsprachlicher Liedtexte, kreatives Schreiben in den Fremdsprachen.
+Der Fremdsprachenunterricht soll zu kreativen Aktivitäten, wie zB
+
+zu Rollenspielen, fremdsprachlichen Theateraufführungen und
+
+kreativem Schreiben, anregen.
 
 Gesundheit und Bewegung:
 
-Kommunikative Anlässe über gesunde Lebensführung und den harmonischen Umgang mit dem gesellschaftlichen Umfeld bzw. der natürlichen Umwelt sollen auch im Fremdsprachenunterricht genutzt bzw. hergestellt werden.
-
-Sportspezifisches Vokabular soll im Fremdsprachenunterricht vermittelt werden. Auseinandersetzung (auch) mit landestypischen Sportarten (zB Baseball, Cricket usw.) Auseinandersetzung mit fremden Sportarten und gegebenenfalls auch deren Ausübung soll angeregt werden.
+Kommunikative Anlässe über gesunde Lebensführung und den harmonischen Umgang mit dem gesellschaftlichen Umfeld bzw. der natürlichen Umwelt sind auch im Fremdsprachenunterricht zu nutzen bzw. herzustellen. Die Auseinandersetzung mit landestypischen Sportarten und gegebenenfalls auch deren Ausübung können hierbei einen wertvollen Beitrag leisten.
 
 Didaktische Grundsätze:
 
-Im Unterricht ist so viel Fremdsprache wie möglich, so wenig Unterrichtssprache wie nötig einzusetzen. Die Techniken der mündlichen und schriftlichen Übersetzung und Übertragung sind lediglich punktuell, und nur wenn sie dem besseren Verständnis dienen, einzusetzen.
+Kommunikative Kompetenz als übergeordnetes Lernziel
 
-Der Wortschatzvermittlung in vielfältiger und vernetzter Form (Vokabular im Kontext, Kollokationen, Vokabular mit impliziter Grammatik, fixe Redewendungen, halbfixe Redewendungen) ist größtes Gewicht beizumessen.
+Als übergeordnetes Lernziel in allen Fertigkeitsbereichen ist stets die Fähigkeit zur erfolgreichen Kommunikation – die nicht mit fehlerfreier Kommunikation zu verwechseln ist – anzustreben. Somit sind die jeweiligen kommunikativen Anliegen beim Üben von Teilfertigkeiten in den Vordergrund zu stellen.
 
-Die vier Fertigkeiten sind regelmäßig und möglichst integrativ zu üben. Als Ziel ist die Fähigkeit zur erfolgreichen Kommunikation, die nicht mit fehlerfreier Kommunikation zu verwechseln ist, anzustreben. Die jeweiligen kommunikativen Anliegen sind beim Üben von Teilfertigkeiten in den Vordergrund zu stellen. Neue Technologien (Textverarbeitung, E-Mail, Internet) sind einzubeziehen.
+Ausgewogenheit der Fertigkeitsbereiche
 
-Regelmäßige Hörübungen sind durchzuführen, und den Schülerinnen und Schülern sind möglichst viele Sprechanlässe für den Gebrauch der Fremdsprache anzubieten.
+Die Fertigkeitsbereiche Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängend Sprechen und Schreiben sind in annähernd gleichem Ausmaß regelmäßig und möglichst integrativ zu erarbeiten und zu üben. Im Anfangsunterricht allerdings sind die Teilfertigkeiten des Hörverstehens und der mündlichen Kommunikation durch regelmäßige Hörübungen sowie durch ein möglichst häufiges Angebot an Sprechanlässen verstärkt zu fördern.
 
-Der funktionale Aspekt der Grammatik hat Vorrang gegenüber dem formalen Aspekt. Das Erarbeiten und Einüben von grammatischen Strukturen hat möglichst im kommunikativen Zusammenhang zu geschehen und darf nicht zum Selbstzweck werden.
+Kontextualisierung von Wortschatz und Grammatik
 
-Ein bewusster und reflektierter Umgang mit Sprache (auch im Vergleich mit der Unterrichts- bzw. Muttersprache) ist zu fördern. Dabei sind komparative und kontrastive Methoden in der 1. und 2. Klasse eher zu vermeiden, in der 3. und 4. Klasse vor allem dort einzusetzen, wo es sinnvoll erscheint und zu einem verbesserten sprachlichen Bewusstsein der Fremdsprache gegenüber führt.
+Der Vermittlung von Wortschatz und Grammatik in vielfältig kontextualisierter und vernetzter Form ist größtes Gewicht beizumessen, zB ist Vokabular, wo immer möglich, in Kollokationen, Redewendungen und Phrasen mit impliziter Grammatik einzubetten.
 
-Der Einsatz von spielerischen und musisch-kreativen Elementen ist erforderlich, da sich dies einerseits sehr positiv auf die Motivation auswirkt und andererseits auch lernpsychologisch sinnvoll ist.
+Der funktionale Aspekt der Grammatik hat Vorrang gegenüber dem formalen Aspekt. Generell sind die situative Einführung und ein induktives Erschließen grammatischer Sachverhalte aus kommunikativen Zusammenhängen und Textbeispielen anzustreben. Grammatische Teilsysteme dürfen sich keineswegs verselbstständigen und wegen ihrer leichteren Überprüfbarkeit indirekt zum eigentlichen Lernziel des Fremdsprachenunterrichts werden. Wo es sinnvoll ist, sind grammatische Strukturen besser ohne Regelformulierung als lexikalische Einheiten zu vermitteln.
 
-Landes- und kulturkundliche Informationen sind mit den Themen und kommunikativen Situationen sinnvoll zu verbinden, handlungsorientiert zu vermitteln und bewusstseinsbildend zu nutzen.
+Annäherung an die Zielsprache unter Berücksichtigung der Lernersprache
 
-Um möglichst große Authentizität zu gewährleisten sind direkte persönliche Begegnungen (Einsatz von “native speakers”, Schüleraustausch, Intensivsprachwochen) und Einsatz und Nutzung von audiovisuellen Medien, neuen Technologien (zB E-Mail, Internet) empfehlenswert.
+Die Bereitschaft der Schülerinnen und Schüler, neue sprachliche Strukturen in den Bereichen Lexik und Grammatik anzuwenden und dabei Verstöße gegen zielsprachliche Normen zu riskieren, ist im Sinne des übergeordneten Zieles der kommunikativen Kompetenz von zentraler Bedeutung und bei der Evaluation der Schülerleistungen dementsprechend einzubeziehen.
 
-Das Erleben der Fremdsprache als authentisches Kommunikationsmittel in fächerübergreifenden Situationen ist anzustreben.
+Im Fremdsprachenunterricht ist weiters auf allen Lernstufen zu berücksichtigen, dass sich Schülerinnen und Schüler der Zielsprache über lernersprachliche Zwischenschritte annähern und dass Fehler ein selbstverständliches Merkmal des Sprachenlernens sind. Dies ist in Übungsphasen und bei der Fehlerkorrektur zu berücksichtigen.
 
-Die Vermittlung und Anwendung von Lerntechniken, insbesondere im Hinblick auf autonomes Lernen und als Grundlage für das Erlernen weiterer Fremdsprachen, soll zentrales Anliegen sein.
+Dennoch ist insgesamt und in sinnvollem Maße eine möglichst hohe Qualität und zielsprachliche Richtigkeit der fremdsprachlichen Äußerungen anzustreben; lernersprachliche Abweichungen von der Zielsprache sind dabei stets niveaubezogen und aufgabenspezifisch zu behandeln.
 
-In Englisch und Französisch ist das rezeptive Beherrschen der Lautschrift als Hilfsmittel bezüglich der Aussprache und Intonation anzustreben (Förderung des selbstständigen Erarbeitens von unbekanntem Wortmaterial). Standardisierte Akzentzeichen sind als Lernhilfen zu verwenden.
+Differenzierung der Arbeitsformen
 
-Für den Lernerfolg sind alle vier Fertigkeiten im gleichen Ausmaß (im Anfangsunterricht überwiegend mündliche Kommunikation) ausschlaggebend. Übersetzungen von Texten kommt keine eigenständige Bedeutung zu. Verstöße gegen die Sprachrichtigkeit sind nur eines der Kriterien und können nicht alleine ausschlaggebend sein.
+Unterschiedliche Voraussetzungen bei den Schülerinnen und Schülern (Lerntypen, Lerntempo, Neigungen und Interessen, soziale Fertigkeiten, Stärken und Schwächen) sowie unterschiedliche Stundendotationen müssen durch verschiedene methodische Zugänge, Umfang und Komplexität der Aufgabenstellung bzw. durch entsprechend individualisierte Formen der Arbeitsaufträge und der fachlichen Förderung Berücksichtigung finden. Hierbei sind vielfältige Arbeitsformen wie zB offenes Lernen, eigenverantwortliches Lernen, Portfolios, Lerntagebücher, Kurzpräsentationen einzusetzen.
 
-Die Lehrerinnen und Lehrer sollen auf die Qualität der sprachlichen Äußerungen achten. Der individuelle Lernfortschritt und das Bemühen um die Optimierung von Arbeitsergebnissen sind zu beachten.
+Durch Schaffung und Erhaltung eines positiven Lernklimas sollen Schülerinnen und Schüler entsprechend ihrer individuellen Leistungsfähigkeit und Leistungsbereitschaft unterstützt, gefordert und gefördert werden. Ein solches Lernklima soll durch Stärkung des Selbstwertgefühls und Fokussierung auf vorhandene Fähigkeiten der Schülerinnen und Schüler erreicht werden.
 
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des dritten Teils zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist - nach Maßgabe der Aufgabenstellung - zu ermöglichen.
+Einbeziehung des individuellen Lernfortschritts
 
-Übungsphasen sind in mündlicher und schriftlicher Form zu integrieren.
+Bei der Einschätzung und Bewertung von Schülerleistungen sind der individuelle Lernfortschritt und das Bemühen um die Optimierung von Arbeitsergebnissen mit zu beachten. Verstöße gegen die Sprachrichtigkeit sind nur eines der Bewertungskriterien und sind für die Gesamtleistung nicht alleine ausschlaggebend. Weitere Gütekriterien wie Verständlichkeit der Äußerungen, soziolinguistisch und pragmatisch angemessene Situationsbewältigung sowie Differenziertheit der verwendeten sprachlichen Mittel sind mit von Bedeutung.
 
-Fertigkeitsorientierung steht im Vordergrund des Fremdsprachenunterrichts. Dies ist bei der Festlegung des Erweiterungsbereichs zu berücksichtigen. Bei Vertiefung der Fertigkeiten ist es nahe liegend, die Ziele des Kernbereichs weiter zu führen.
+Vorrang der Zielsprache
 
-Unterschiedliche Voraussetzungen bei den Schülerinnen und Schülern (Lerntypen, Lerntempo, Neigungen und Interessen, soziale Fertigkeiten, Stärken und Schwächen) müssen durch verschiedene methodische Zugänge, Umfang und Komplexität der Aufgabenstellung und entsprechend individualisierte Arbeits- und Betreuungsformen Berücksichtigung finden.
+Im Unterricht ist so viel Fremdsprache wie möglich zu verwenden. Die Techniken der Übertragung und Übersetzung sind lediglich punktuell als Verständnis- und Lernhilfe einzusetzen; als spezielle Lern- und Lehrziele bleiben sie dem Fremdsprachenunterricht der Oberstufe vorbehalten.
 
-Falls sich Schülerinnen und Schüler im Klassenverband befinden, denen die betreffende Fremdsprache als Muttersprache bzw. als Zweitsprache im Familienverband dient, sind deren besondere Kenntnisse und Fähigkeiten im Unterricht zu nutzen. Eine solche Konstellation stellt meist eine natürliche Chance dar, mit verschiedenen Varianten der Standardsprache umgehen zu lernen, direkte Informationen über die kulturellen Hintergründe zu erhalten und ermöglicht eine positive Hervorhebung von Mehrsprachigkeit.
+Reflektierender Sprachenvergleich
+
+Ein bewusster und reflektierter Umgang mit Sprache (auch im Vergleich mit der Unterrichts- bzw. Muttersprache) ist zu fördern. Komparative und kontrastive Methoden sind vor allem dort angebracht, wo sie zu einem verbesserten sprachlichen Bewusstsein der Fremdsprache gegenüber führen und den Lernerfolg wesentlich verstärken.
+
+Falls sich Schülerinnen und Schüler im Klassenverband befinden, denen die betreffende Fremdsprache als Muttersprache bzw. als Zweitsprache im Familienverband dient, sind deren besondere Kenntnisse und Fähigkeiten im Unterricht zu nutzen. Dadurch erhalten die Schülerinnen und Schüler die Möglichkeit, mit verschiedenen Varianten der Standardsprache umgehen zu lernen und direkte Informationen über kulturelle Hintergründe zu beziehen. Die Förderung einer positiven Einstellung zu individueller Mehrsprachigkeit und Sprachenvielfalt ist auf mannigfache Weise anzustreben.
+
+Zusätzliche lebende Fremdsprachen
+
+Im Falle des standortbezogenen Angebots von ganzjährig, aber auch kürzer, kursmäßig oder geblockt, geführten Nachbarsprachen oder anderen lebenden Fremdsprachen ist eine inhaltliche Orientierung an den Zielstellungen des ersten und zweiten Lernjahres der zweiten lebenden Fremdsprache vorzunehmen.
+
+Umgang mit Lehrmaterialien und Lernhilfen
+
+Die Schülerinnen und Schüler sind möglichst früh in den eigenständigen Umgang mit Lehr- bzw. Lern- und Übungsmaterialien sowie mit Wörterbüchern (in Print- und Online-Version) einzuführen.
+
+Das rezeptive Beherrschen der internationalen Lautschrift ist als Hilfsmittel bezüglich der Aussprache und Intonation nach Möglichkeit anzustreben. Damit wird das selbstständige Erarbeiten von unbekanntem Wortmaterial gefördert.
+
+Ganzheitlich-kreatives Lernen
+
+Der Einsatz von spielerischen und musischen Elementen bzw. ganzheitlich-kreativen Methoden ist auch im Fremdsprachenunterricht notwendig, um möglichst förderliche Lernbedingungen für Schülerinnen und Schüler zu schaffen. Multisensorisches Lernen vermag die Aufnahmebereitschaft, Erinnerungsleistung und Motivation zu aktivieren und bringt daher vielschichtigen lernpsychologischen Gewinn.
+
+Vielfältige Kommunikationssituationen und Themenbereiche
+
+Die Schülerinnen und Schüler sind durch die Einbindung der sprachlichen Mittel in vielfältige situative Kontexte mit verschiedenen Themenbereichen vertraut zu machen (wie Familie und Freunde, Wohnen und Umgebung, Essen und Trinken, Kleidung, Körper und Gesundheit, Jahres- und Tagesablauf, Feste und Feiern, Kindheit und Erwachsenwerden, Schule und Arbeitswelt, Hobbys und Interessen, Umgang mit Geld, Erlebnisse und Fantasiewelt, Gedanken, Empfindungen, Gefühle, Einstellungen und Werte, Umwelt und Gesellschaft, Kultur, Medien, Literatur). Dies entspricht den „vertrauten Themenbereichen“ in den Kompetenzbeschreibungen des GER.
+
+Einbettung von Landes- und Kulturkunde
+
+Landes- und kulturkundliche Informationen sind mit den Themen und kommunikativen Situationen des Fremdsprachenunterrichts zu verbinden, handlungsorientiert zu vermitteln und bewusstseinsbildend zu nutzen.
+
+Förderung authentischer Begegnungen
+
+Direkte persönliche Begegnungen (zB Einsatz von „native speakers” und anderen Personen, mit denen die Kommunikation in der Zielsprache erfolgt, Schüleraustausch, Intensivsprachwochen) sowie die Nutzung von audiovisuellen Medien und neuen Technologien wie E-Mail und Internet sind im Sinne möglichst großer Authentizität zu empfehlen. Fächerübergreifende Aktivitäten
+
+Das Erleben der Fremdsprache als authentisches Kommunikationsmittel in fächerübergreifenden Aktivitäten ist anzustreben.
+
+Leistungsfeststellung
+
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist – nach Maßgabe der Aufgabenstellung - zu ermöglichen.
 
 Lehrstoff:
 
 Kernbereich:
 
-Fertigkeiten:
+Kompetenzniveaus des Europäischen Referenzrahmens (GER)
 
-- 1. Klasse:
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler von der 5. bis zur 8. Schulstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2 und teilweise B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen - GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen,
 
-Rezeptive Fertigkeiten:
+An Gesprächen teilnehmen, Zusammenhängend Sprechen und Schreiben.
 
-Regelmäßige Lese- und Hörübungen haben als Ziel:
+Für den gesamten Fremdsprachenunterricht steht Fertigkeitsorientierung im Vordergrund. Verläuft der Lernfortschritt der Schülerinnen und Schüler durch förderliche Begleitumstände besonders günstig, sind die erworbenen Kompetenzen zu festigen und zu vertiefen. Auch eine Erweiterung auf mit Bedacht ausgewählte einzelne Fertigkeiten des jeweils nächst höheren Kompetenzniveaus – jedoch maximal Teile aus B1 – ist möglich.
 
-- - das Erschließen der Textintention;
+Raster zu den Fertigkeitsbereichen
 
-- - das Erfassen des Wesentlichen (Globalverstehen);
+Kompetenzniveau A1
 
-- - das Erfassen bestimmter Einzelheiten (Detailverstehen);
+Hören: Die Schülerinnen und Schüler können vertraute Wörter und ganz einfache Sätze verstehen, die sich auf sie selbst, ihre Familie oder auf konkrete Dinge um sie herum beziehen, vorausgesetzt es wird langsam und deutlich gesprochen.
 
-- - das Erschließen von unbekanntem Sprachmaterial aus dem Zusammenhang.
+Lesen: Die Schülerinnen und Schüler können einzelne vertraute Namen, Wörter und ganz einfache Sätze verstehen, z. B. auf Schildern, Plakaten oder in Katalogen.
 
-Hörverstehen:
+An Gesprächen teilnehmen: Die Schülerinnen und Schüler können sich auf einfache Art verständigen, wenn ihre Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und ihnen dabei hilft zu formulieren, was sie zu sagen versuchen. Sie können einfache Fragen stellen und beantworten, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt.
 
-Hörtexte müssen sich am rezeptiven Wortschatz der Schülerinnen und Schüler orientieren. Es sind vor allem Texte heranzuziehen, die von kommunikativem Wert sind und authentischen Sprechtexten zumindest nahe kommen.
+Zusammenhängendes Sprechen: Die Schülerinnen und Schüler können einfache Wendungen und Sätze gebrauchen, um Leute, die sie kennen, zu beschreiben und um zu beschreiben, wo sie wohnen.
 
-Zielsetzung ist das Verstehen von:
+Schreiben: Die Schülerinnen und Schüler können eine kurze einfache Postkarte schreiben, z. B. Feriengrüße. Sie können auf Formularen, z. B. in Hotels, Namen, Adresse, Nationalität usw. eintragen.
 
-- - Einfachen Äußerungen und dem Klassengespräch (wie zB Anweisungen, Fragen und Auskünfte der Lehrerinnen und Lehrer sowie der Schülerinnen und Schüler);
+Kompetenzniveau A2
 
-- - kurzen Texten, die aus bekannten Elementen bestehen;
+Hören: Die Schülerinnen und Schüler können einzelne Sätze und die gebräuchlichsten Wörter verstehen, wenn es um für sie wichtige Dinge geht (z. B. sehr einfache Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung). Sie verstehen das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen.
 
-- - themenbezogenen Texten, die einige unbekannte Elemente enthalten;
+Lesen: Die Schülerinnen und Schüler können ganz kurze, einfache Texte lesen. Sie können in einfachen Alltagstexten (z. B. Anzeigen, Prospekten, Speisekarten oder Fahrplänen) konkrete, vorhersehbare Informationen auffinden. Sie können kurze, einfache persönliche Briefe verstehen.
 
-- - Liedern.
+An Gesprächen teilnehmen: Die Schülerinnen und Schüler können sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Themen und Tätigkeiten geht. Sie können ein sehr kurzes Kontaktgespräch führen, verstehen aber normalerweise nicht genug, um selbst ein Gespräch in Gang zu halten.
 
-Leseverstehen:
+Zusammenhängendes Sprechen: Die Schülerinnen und Schüler können mit einer Reihe von Sätzen und mit einfachen Mitteln z. B. ihre Familie, andere Leute, ihre Wohnsituation, ihre Ausbildung und ihre gegenwärtige (oder letzte berufliche) Tätigkeit als Schülerinnen und Schüler beschreiben.
 
-Ziel ist die Grundlegung für das stille, sinnerfassende Lesen. Bei der Auswahl der Texte ist einerseits auf Handlungsrelevanz für den Alltag zu achten, andererseits darauf, dass ein vielfältiges Bild der Gesellschaft in den Ländern der Zielsprache vermittelt wird. Das Verständnis verschiedener Textsorten (im Russischen/Serbischen in cyrillischer Schrift) ist anzustreben. Zielsetzung ist das Verstehen von:
+Schreiben: Die Schülerinnen und Schüler können kurze, einfache Notizen und Mitteilungen schreiben. Sie können einen ganz einfachen persönlichen Brief schreiben, z. B. um sich für etwas zu bedanken.
 
-- - kurzen Sachtexten und Mitteilungen;
+Kompetenzniveau B1
 
-- - einfachen Briefe persönlichen Inhalts;
+Hören: Die Schülerinnen und Schüler können die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht. Sie können vielen Radio- oder Fernsehsendungen über aktuelle Ereignisse und über Themen aus ihrem (Berufs- und) Interessengebiet die Hauptinformationen entnehmen, wenn relativ langsam und deutlich gesprochen wird.
 
-- - Dialogen als Basis für die Entwicklung des Sprechens;
+Lesen: Die Schülerinnen und Schüler können Texte verstehen, in denen vor allem sehr gebräuchliche Alltags- oder Berufssprache vorkommt. Sie können private Briefe verstehen, in denen von Ereignissen, Gefühlen und Wünschen berichtet wird.
 
-- - einfachen fiktionalen Texten;
+An Gesprächen teilnehmen: Die Schülerinnen und Schüler können die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet. Sie können ohne Vorbereitung an Gesprächen über Themen teilnehmen, die ihnen vertraut sind, die sie persönlich interessieren oder die sich auf Themen des Alltags wie Familie, Hobbys, Arbeit, Reisen, aktuelle Ereignisse beziehen.
 
-- - Gedichten und Liedern.
+Zusammenhängendes Sprechen: Die Schülerinnen und Schüler können in einfachen zusammenhängenden Sätzen sprechen, um Erfahrungen und Ereignisse oder ihre Träume, Hoffnungen und Ziele zu beschreiben. Sie können kurz ihre Meinungen und Pläne erklären und begründen. Sie können eine Geschichte erzählen oder die Handlung eines Buches oder Films wiedergeben und ihre Reaktionen beschreiben.
 
-Produktive Fertigkeiten:
+Schreiben: Die Schülerinnen und Schüler können über Themen, die ihnen vertraut sind oder sie persönlich interessieren, einfache zusammenhängende Texte schreiben. Sie können persönliche Briefe schreiben und darin von Erfahrungen und Eindrücken berichten.
 
-Im Vordergrund steht die Entwicklung der Kommunikationsfähigkeit, wobei der Schulung des mündlichen Ausdrucks Vorrang zu geben ist. Das Prinzip der Handlungsorientiertheit, Adressatenbewusstheit und Mediengerechtheit ist zu beachten. Ein korrekter Sprachgebrauch ist anzustreben, jedoch steht die kommunikative Leistung im Vordergrund.
+Kompetenzniveaus und Lernjahre
 
-Mündliche Kommunikation:
+Die folgende Zuordnung von Kompetenzniveaus und Lernjahren gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Niveaus sind dabei stets vorauszusetzen.
 
-Die Fremdsprache ist als Kommunikationsmittel im Unterricht zu verwenden.
+Wird verschiedenen Lernjahren das gleiche Kompetenzniveau zugeordnet, so sind die Fertigkeiten dieses Niveaus im höheren Lernjahr durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten entsprechend zu vertiefen und zu festigen.
 
-Zielsetzung dabei ist:
+Erste lebende Fremdsprache
 
-- - Gesprächsführung über Themen und Texte, die vom Erfahrungs- und Interessenshorizont der Schülerinnen und Schüler ausgehen und ihn erweitern; sich dabei über ihre Meinungen, Wünsche und Entscheidungen verständigen;
+- 1. bis 4. Lernjahr
 
-- - die Sprachmittel und damit verbundene kulturspezifische Verhaltenskonventionen für relevante Alltagssituationen erwerben;
+Nach dem 1. Lernjahr (1. Klasse) der ersten lebenden Fremdsprache
 
-- - Schulung der Aussprache und Intonation, wobei die Lautschrift als Unterstützung einbezogen werden soll, wenn die jeweilige Fremdsprache es erfordert.
+Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes
 
-Schriftliche Kommunikation:
+Sprechen, Schreiben: A1
 
-Das Schreiben hat im Anfangsunterricht vorwiegend lernmethodische Funktion. Im Zuge des Lernfortschritts ist es zu einer eigenständigen Fertigkeit zu entwickeln, wobei die kommunikative Leistung vorrangig ist. Sprach- und Schreibrichtigkeit sind ebenfalls anzustreben. Zielsetzung dabei ist:
+Nach dem 2. Lernjahr (2. Klasse) der ersten lebenden Fremdsprache
 
-- - Umgestaltung von erarbeiteten Texten;
+An Gesprächen teilnehmen, Zusammenhängendes Sprechen: A1
 
-- - Verfassen von Beschreibungen und einfachsten kreativen Texten;
+Hören, Lesen, Schreiben: A2
 
-- - Schreiben von einfachen Briefen und Mitteilungen.
+Nach dem 3. und 4. Lernjahr (4. Klasse) der ersten lebenden Fremdsprache
 
-  - 2. Klasse:
+An Gesprächen teilnehmen, Zusammenhängendes Sprechen: A2
 
-Hörverstehen:
+Hören: A2 und aus B1 „Die Schülerinnen und Schüler können die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht.“
 
-Bei der Schulung des Hörverstehens sollen die Texte nicht wesentlich über den rezeptiven Wortschatz der Schülerinnen und Schüler hinausgehen. Sie sollen auch längere fiktionale Texte im Wesentlichen erfassen.
+Lesen: A2 und aus B1 „Die Schülerinnen und Schüler können Texte verstehen, in denen vor allem sehr gebräuchliche Alltags- oder Berufssprache vorkommt.“
 
-Leseverstehen:
+Schreiben: A2 und aus B1 „Die Schülerinnen und Schüler können über Themen, die ihnen vertraut sind oder sie persönlich interessieren, einfache zusammenhängende Texte schreiben.“
 
-Die Schülerinnen und Schüler sollen auch längere fiktionale Texte im Wesentlichen erfassen.
+Zweite lebende Fremdsprache
 
-Mündliche Kommunikation:
+- 1. bis 2. Lernjahr
 
-Über die Zielsetzungen der 1. Klasse hinaus sollen die Schülerinnen und Schüler in gelenkter Form kurze, zusammenhängende Äußerungen über Erlebtes, Beobachtetes, Gelesenes und Gehörtes machen.
+Nach dem 1. Lernjahr der zweiten lebenden Fremdsprache
 
-Schriftliche Kommunikation:
+Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes
 
-Über die Zielsetzungen der 1. Klasse hinaus ist auch das Schreiben einfacher Zusammenfassungen zu erarbeiten und zu üben.
+Sprechen, Schreiben: A1
 
-- 3. Klasse:
+Nach dem 2. Lernjahr der zweiten lebenden Fremdsprache
 
-Rezeptive Fertigkeiten:
+An Gesprächen teilnehmen: A1
 
-An den generellen Zielsetzungen der 1. und 2. Klasse ist weiterzuarbeiten. Zusätzlich ist die Einführung in die Arbeit mit dem Wörterbuch vorgesehen. Reflektiert werden soll auch der Unterschied zwischen gesprochener und geschriebener Sprache. Die Kommentierung von Texten soll angeregt werden.
+Hören, Lesen, Zusammenhängendes Sprechen, Schreiben: A2
 
-Hörverstehen:
+Erweiterungsbereich:
 
-Es sind vor allem Texte heranzuziehen, die von kommunikativem Wert sind. In zunehmendem Ausmaß sollen authentische Texte herangezogen werden. Dabei sind unterschiedliche Textsorten zu bearbeiten.
-
-Zielsetzung ist das Verstehen von:
-
-- - Klassengesprächen (wie zB Anweisungen, Fragen und Auskünfte der Lehrerinnen und Lehrer sowie der Schülerinnen und Schüler);
-
-- - längeren und komplexeren Texten aus verschiedenen Bereichen des Alltags;
-
-- - kurzen fiktionalen Texten;
-
-- - Liedern.
-
-Hörtexte sollen über den rezeptiven Wortschatz der Schülerinnen und Schüler in angemessener Weise hinausgehen.
-
-Leseverstehen:
-
-Ziel ist der Ausbau der grundgelegten Lesefertigkeit und die Förderung der Lust am Lesen. Das Verständnis verschiedener und von der Thematik her anspruchsvollerer Textsorten (im Russischen/ Serbischen in cyrillischer Schrift) mit komplexeren Aufgabenstellungen ist anzustreben. Auswahlkriterien für Texte:
-
-siehe 1. und 2. Klasse. Zielsetzung ist das Verstehen von:
-
-- - alltagsbezogenen Sachtexten;
-
-- - persönlichen Mitteilungen (Notizen, Briefe usw.) auch handschriftlicher Art;
-
-- - kurzen Artikeln aus Zeitungen, Magazinen unter Einbeziehung der neuen Technologien (Internet, E-Mail);
-
-- - fiktionalen Texten;
-
-- - Liedern und Gedichten.
-
-Neue Technologien sind einzubeziehen.
-
-Produktive Fertigkeiten:
-
-Es wird auf die generellen Zielsetzungen der 1. und 2. Klasse verwiesen. Zusätzlich ist die Einführung in die Arbeit mit dem Wörterbuch vorgesehen. Reflektiert werden soll auch der Unterschied zwischen gesprochener und geschriebener Sprache. Die Kommentierung von Texten soll angeregt werden. Ein korrekter Sprachgebrauch ist anzustreben, jedoch steht die kommunikative Leistung im Vordergrund.
-
-Mündliche Kommunikation:
-
-Die Vorkenntnisse sind zu festigen und zu erweitern und die zunehmend selbstständige Anwendung ist zu fördern. Folgende Ziele sind über die der 1. und 2. Klasse hinausgehend zu verfolgen:
-
-- - Vorbereitung auf Realsituationen durch Schaffung und Nutzung von Sprechanlässen im Unterricht, ausgehend von den Erfahrungen und Interessen der Schülerinnen und Schüler;
-
-- - selbstständige Anwendung von erlernten Redemitteln und damit verbundene kulturspezifische Verhaltenskonventionen für relevante Alltagssituationen;
-
-- - Erzählen von Erlebtem, Beobachtetem, Erfundenem usw.;
-
-- - kreative Gestaltung von Spielszenen.
-
-Schriftliche Kommunikation:
-
-Die Vorkenntnisse sind zu festigen und zu erweitern und zunehmend selbstständig anzuwenden. Da der Zweck des Schreibens im Vordergrund steht, ist die kommunikative Leistung gegenüber der Schreibrichtigkeit vorrangig. Neue Technologien sind einzubeziehen.
-
-Als Textsorten sind zu erarbeiten:
-
-- - einfache Beschreibungen und Berichte;
-
-- - Notizen und Mitteilungen;
-
-- - Briefe und Texte persönlicher Art (zB Lebenslauf);
-
-- - einfache Stellungnahmen und Zusammenfassungen;
-
-- - kreative Texte und einfache Gebrauchstexte;
-
-- - Umgestaltung von Texten.
-
-  - 4. Klasse:
-
-Hörverstehen:
-
-Über die Zielsetzungen der 3. Klasse hinaus sollen auch längere Texte verwendet werden. Die Schülerinnen und Schüler sollen auch verschiedene standardsprachliche Varianten der Zielsprache verstehen lernen.
-
-Leseverstehen:
-
-Über die Zielsetzungen der 3. Klasse hinaus sollen die Anforderungen durch die Zunahme der Länge und des Schwierigkeitsgrades der Texte steigen. Die Schülerinnen und Schüler sollen ermuntert werden, sich auch außerhalb der Unterrichtszeit mit fremdsprachlichen Texten auseinander zu setzen.
-
-Mündliche und schriftliche Kommunikation:
-
-Die Zielsetzungen der 3. Klasse für die mündliche und schriftliche Kommunikation gelten auch für die 4. Klasse, jedoch steht eine zunehmend selbstständige Anwendung der erworbenen Fertigkeiten im Mittelpunkt. Auch die sprachliche Qualität von mündlichen und schriftlichen Äußerungen soll durch den Lernzuwachs steigen.
-
-Sprachfunktionen, Themen und Wortschatz:
-
-- 1. bis 4. Klasse:
-
-Sprachfunktionen müssen in einem unmittelbaren Zusammenhang mit konkreten mündlichen und schriftlichen Kommunikationssituationen stehen, die sich aus der Erarbeitung von Themen ergeben. Die genannten Themenbereiche sind zu erarbeiten und sollen an Erfahrungen, Interessen und Verständigungsbedürfnissen der Schülerinnen und Schüler anknüpfen. Diese Themen sollen den Einblick in die Lebensweisen und -bedingungen (Vorstellungen, Wünsche, Werte und Normen) von Menschen verschiedener sozialer Gruppen zum Ziel haben. Landesspezifische Sprach- und Verhaltenskonventionen und die Alltagskultur der Länder der Zielsprache sind anwendungsorientiert zu vermitteln.
-
-Anzustreben ist ein Basiswortschatz, der sich aus den behandelten Themen und Situationen nach den Kriterien der Verwendbarkeit, Wahrscheinlichkeit des Auftretens und der Erlernbarkeit ergibt. Es ist zwischen produktivem, rezeptivem und potenziellem (aus dem Kontext erschließbarem) Wortschatz zu unterscheiden. Bei der Erarbeitung des Wortschatzes sind nicht nur einzelne Wörter wichtig, sondern vor allem Kollokationen und fixe Redewendungen, die als lexikalische Einheiten zu erlernen sind.
-
-- 1. Klasse:
-
-____________________________________________________________________
-
-Funktionen Kommunikative Tätigkeiten/Aufgaben
-
-____________________________________________________________________
-
-Kontakte pflegen o Sich vorstellen unter Beachtung von
-
-Beziehungen regeln mündlichen/schriftlichen Konventionen
-
-(Begrüßung, Anrede, Verabschiedung)
-
-o Wünsche, Bitten, Dank, Entschuldigung
-
-formulieren
-
-o Ratschläge, Warnungen, Lob und Tadel
-
-ausdrücken
-
-o Hilfe anbieten/erbitten
-
-o Informationen über Namen, Alter, Hobbys,
-
-das Befinden austauschen
-
-o Mitschülerinnen und Mitschüler, Eltern,
-
-Geschwister, Freundinnen und Freunde
-
-vorstellen
-
-o Einladungen aussprechen, sich verabreden
-
-(Zeit- und Ortsangaben machen)
-
-o Ansichts-, Gruß- und Glückwunschkarten
-
-schreiben
-
-____________________________________________________________________
-
-Kommunikation und o Nichtverstehen/Nichtwissen äußern
-
-Handlungen steuern o Wörter erfragen; sich nach der Bedeutung
-
-von Wörtern erkundigen; um Erklärung,
-
-Wiederholung, langsameres Sprechen bitten
-
-o Vorschläge machen; Absprachen treffen
-
-o Informationen einholen
-
-____________________________________________________________________
-
-Stellungnahmen abgeben o Zustimmung, Ablehnung, Aufforderung,
-
-Anordnungen und Verbote, Bitten und
-
-Wünsche äußern und auf die anderer
-
-eingehen
-
-o Erwartungen und Absichten äußern
-
-____________________________________________________________________
-
-Gefühle äußern o Bewunderung, Missfallen, Zuneigung,
-
-Abneigung, Freude, Traurigkeit, Ärger,
-
-Angst, Wohlbefinden, Unwohlsein ausdrücken
-
-____________________________________________________________________
-
-Informationen geben und o berichten, erzählen, erklären, benennen,
-
-erfragen fragen
-
-o Zustände, Eigenschaften, Aussehen, Abläufe
-
-beschreiben
-
-o Besitzverhältnisse und Mengen angeben
-
-o über Gehörtes/Gelesenes/Erlebtes berichten
-
-o Vorlieben und Abneigungen darstellen
-
-o ein Vorhaben umreißen
-
-o einfache Handlungsanweisungen verstehen
-
-und geben
-
-o Fähigkeit/Unfähigkeit ausdrücken
-
-o Vergleiche anstellen
-
-o Bedingungen und Folgen ausdrücken
-
-____________________________________________________________________
-
-Erzählen und gestalten o Rollenspiele
-
-o erlebte und erfundene Geschichten kreativ
-
-gestalten
-
-o spontane Assoziationen, Einfälle,
-
-Eindrücke äußern
-
-____________________________________________________________________
-
-Diskutieren und o in einfacher Weise Meinungen äußern;
-
-argumentieren widersprechen, verneinen, bezweifeln,
-
-vermuten
-
-o Begründungen erfragen/geben
-
-____________________________________________________________________
-
-Themenbereiche:
-
-- 1. Klasse:
-
-Familie und Freunde;
-
-Wohnen und Umgebung;
-
-Schule;
-
-Einstellungen und Werte;
-
-Erlebnisse und Fantasiewelt (einfache fiktionale Texte);
-
-Hobbys und Interessen.
-
-- 2. Klasse:
-
-Die angeführten Sprachfunktionen sind auch in der 2. Klasse dieselben, jedoch sollen der zur Verfügung stehende Wortschatz, die Geläufigkeit, die raschere Verfügbarkeit und die Komplexität der sprachlichen Äußerungen zunehmen.
-
-Die Themenbereiche der 1. Klasse sind auch in der 2. Klasse in vertiefender Form zu bearbeiten.
-
-- 3. Klasse:
-
-Für den Bereich der Sprachfunktionen gelten dieselben Vorgaben wie für die 1. und 2. Klasse. Die Themen und die Qualität der sprachlichen Äußerungen verändern sich auf Grund des Prinzips der Altersgemäßheit und der zunehmenden sprachlichen Anforderungen.
-
-Themenbereiche:
-
-Umwelt und Gesellschaft;
-
-Interkulturelle und landeskundliche Aspekte;
-
-Schule und Arbeitswelt;
-
-Einstellungen und Werte;
-
-Erlebnisse und Fantasiewelt;
-
-Kultur und Medien;
-
-Freizeit- und Konsumverhalten.
-
-- 4. Klasse:
-
-Die angeführten Sprachfunktionen sind auch in der 4. Klasse dieselben, jedoch sollen der zur Verfügung stehende Wortschatz, die Geläufigkeit, die raschere Verfügbarkeit und die Komplexität der sprachlichen Äußerungen zunehmen.
-
-Die Themenbereiche der 3. Klasse sind auch in der 4. Klasse, allerdings in vertiefender Form, zu bearbeiten.
-
-Grammatik - alle Fremdsprachen:
-
-Im Sinne der Zirkularität des Sprachenlernens soll die Mehrzahl der anschließend aufgelisteten Strukturen zwar in den ersten beiden Lernjahren eingeführt, in den Folgejahren aber wiederholt und erweitert werden. Im Zuge der Erarbeitung der Grammatik ist auf kommunikative Zusammenhänge im mündlichen und schriftlichen Bereich besonders Bedacht zu nehmen. Grammatische Teilsysteme dürfen sich keineswegs verselbstständigen und wegen ihrer leichteren Überprüfbarkeit indirekt zum eigentlichen Lernziel des Fremdsprachenunterrichts werden. Wo es sinnvoll ist, sollen grammatische Strukturen besser ohne Regelformulierung als lexikalische Einheiten vermittelt werden. Generell ist die situative Einführung und ein induktives Erschließen grammatischer Sachverhalte aus Textbeispielen anzustreben. Die anschließenden Aufstellungen enthalten die Basisgrammatik der einzelnen Sprachen, und benennen die grammatischen Elemente, die im Laufe von vier Lernjahren produktiv beherrscht werden sollen. Das Vorkommen grammatischer Strukturen im rezeptiven Bereich kann darüber hinausgehen.
+Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
 Englisch
 
@@ -9178,11 +8982,11 @@ Erweiterungsbereich:
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 
-LEIBESÜBUNGEN
+BEWEGUNG UND SPORT
 
 Bildungs- und Lehraufgabe:
 
-Der Unterrichtsgegenstand Leibesübungen soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen: durch vielseitiges Bewegungskönnen und vielfältige Bewegungserfahrung; verantwortungsbewusstes Bewegungshandeln; handlungsleitendes und wertbezogenes Wissen; Wahrnehmungsfähigkeit für den eigenen Körper und das eigene Bewegungsverhalten; Selbstvertrauen; Entfaltung von Leistungsbereitschaft, Spielgesinnung, Kreativität, Bewegungsfreude und Gesundheitsbewusstsein; Umgang mit Geschlechterrollen im Sport und Berücksichtigung geschlechtsspezifischer Interessen und Bedürfnisse; partnerschaftliches Handeln; Übernehmen von Aufgaben; Teamfähigkeit; Durchsetzungsvermögen unter Beachtung fairen Handelns; Regelbewusstsein und interkulturelles Verständnis.
+Der Unterrichtsgegenstand Bewegung und Sport soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen: durch vielseitiges Bewegungskönnen und vielfältige Bewegungserfahrung; verantwortungsbewusstes Bewegungshandeln; handlungsleitendes und wertbezogenes Wissen; Wahrnehmungsfähigkeit für den eigenen Körper und das eigene Bewegungsverhalten; Selbstvertrauen; Entfaltung von Leistungsbereitschaft, Spielgesinnung, Kreativität, Bewegungsfreude und Gesundheitsbewusstsein; Umgang mit Geschlechterrollen im Sport und Berücksichtigung geschlechtsspezifischer Interessen und Bedürfnisse; partnerschaftliches Handeln; Übernehmen von Aufgaben; Teamfähigkeit; Durchsetzungsvermögen unter Beachtung fairen Handelns; Regelbewusstsein und interkulturelles Verständnis.
 
 Im Mittelpunkt stehen:
 
@@ -9226,11 +9030,13 @@ Unterschiedlichste Körper- und Bewegungserfahrungen können die Grundlagen von 
 
 Gesundheit und Bewegung:
 
-Der Unterrichtsgegenstand Leibesübungen hat eine tragende Rolle bei der Gestaltung der Schule als gesundheits- und bewegungsfördernder Lebensraum.
+Der Unterrichtsgegenstand Bewegung und Sport hat eine tragende Rolle
+
+bei der Gestaltung der Schule als gesundheits- und bewegungsfördernder Lebensraum.
 
 Kreativität und Gestaltung:
 
-Zu den wesentlichen Anliegen des Unterrichtsgegenstands Leibesübungen zählen sowohl für Mädchen als auch für Knaben traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater. Freie Gestaltung von Bewegungen und Bewegungserfindung.
+Zu den wesentlichen Anliegen des Unterrichtsgegenstands Bewegung und Sport zählen sowohl für Mädchen als auch für Knaben traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater. Freie Gestaltung von Bewegungen und Bewegungserfindung.
 
 Didaktische Grundsätze:
 
@@ -9960,11 +9766,11 @@ Literarische Sprache
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Bildungs- und Lehraufgabe:
 
-Der vorliegende Lehrplan beinhaltet Vorgaben für Erste lebende Fremdsprache (5. bis 8. Lernjahr) und Zweite lebende Fremdsprache (1. bis 4. Lernjahr).
+Der vorliegende Lehrplan beinhaltet Vorgaben für die Erste lebende Fremdsprache (5. bis 8. Lernjahr) und für die Zweite lebende Fremdsprache (1. bis 4. Lernjahr bzw. 3. bis 6. Lernjahr).
 
 Handlungsorientierte Fremdsprachenkompetenz
 
@@ -10110,9 +9916,11 @@ Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” 
 
 Lehrstoff:
 
-Kompetenzniveaus A1 - B2 des Europäischen Referenzrahmens (ERS)
+Kompetenzniveaus A1 – B2 des Europäischen Referenzrahmens (GER)
 
-Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen (ERS) des Europarates und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängend Sprechen und Schreiben.
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler im Laufe der Oberstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2, B1 und B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen,
+
+An Gesprächen teilnehmen, Zusammenhängend Sprechen und Schreiben.
 
 Raster zu den Fertigkeitsbereichen
 
@@ -10207,6 +10015,42 @@ Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen: B1
 Schreiben: B1 und darüber hinaus argumentative Formen des Schreibens
 
 Lesen: B2
+
+- 3. bis 6. Lernjahr
+
+Nach dem 3. Lernjahr (5. Klasse) der zweiten lebenden Fremdsprache
+
+Hören, An Gesprächen teilnehmen, Zusammenhängendes Sprechen,
+
+Schreiben: A2
+
+Lesen: B1
+
+Nach dem 4. Lernjahr (6. Klasse) der zweiten lebenden Fremdsprache
+
+Hören: A2 und aus B1: Die Schülerinnen und Schüler können die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht.
+
+Lesen: B1
+
+An Gesprächen teilnehmen: A2 und aus B1: Die Schülerinnen und Schüler können die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet.
+
+Zusammenhängendes Sprechen: A2 und aus B1: Die Schülerinnen und Schüler können in einfachen zusammenhängenden Sätzen sprechen, um Erfahrungen und Ereignisse oder ihre Träume, Hoffnungen und Ziele zu beschreiben.
+
+Schreiben: B1
+
+Nach dem 5. und 6. Lernjahr (8. Klasse) der zweiten lebenden
+
+Fremdsprache
+
+Hören: B1 und aus B2: Die Schülerinnen und Schüler können längere Redebeiträge und Vorträge verstehen und auch komplexer Argumentation folgen, wenn ihnen das Thema einigermaßen vertraut ist.
+
+Lesen: B2
+
+An Gesprächen teilnehmen: B1
+
+Zusammenhängendes Sprechen: B1 und aus B2: Die Schülerinnen und Schüler können einen Standpunkt zu einer aktuellen Frage erläutern und Vor- und Nachteile verschiedener Möglichkeiten angeben.
+
+Schreiben: B1 und aus B2: Die Schülerinnen und Schüler können in einem Aufsatz oder Bericht Informationen wiedergeben oder Argumente für oder gegen einen bestimmten Standpunkt darlegen. Sie können Briefe schreiben und darin die persönliche Bedeutung von Ereignissen und Erfahrungen deutlich machen.
 
 LATEIN
 
@@ -12778,7 +12622,7 @@ Die Schülerinnen und Schüler sollen
 
   - - das erworbene Wissen über Kunst, Medien und gestaltete Umwelt strukturieren und in größere Zusammenhänge stellen können
 
-LEIBESÜBUNGEN
+BEWEGUNG UND SPORT
 
 Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
@@ -12792,7 +12636,7 @@ Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Bildungs- und Lehraufgabe:
 
@@ -12994,7 +12838,7 @@ Wie Lehrplan des Pflichtgegenstandes Deutsch. Darüber hinaus:
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Bildungs- und Lehraufgabe:
 
@@ -13606,7 +13450,7 @@ Die Schülerinnen und Schüler sollen eine kritische und verantwortungsbewusste 
 
 FREMDSPRACHEN
 
-Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch:
+Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch:
 
 Siehe den Lehrplan des jeweiligen Pflichtgegenstandes “Lebende Fremdsprache” im Abschnitt A mit Ausnahme des Erweiterungsbereiches.
 
@@ -13704,7 +13548,7 @@ Sprachbetrachtung:
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Bildungs- und Lehraufgabe, didaktische Grundsätze:
 
@@ -13830,7 +13674,69 @@ Siehe Abschnitt C (Freigegenstände).
 
 2. Oberstufe
 
-Siehe Abschnitt C (Freigegenstände).
+Siehe Abschnitt C (Freigegenstände) mit folgender Ergänzung:
+
+„DEUTSCH ALS ZWEITSPRACHE
+
+Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen
+
+- - die für schulisches Fortkommen und persönliche Entwicklung notwendige Sprach- und Lesekompetenz erwerben und festigen sowie ihre Kommunikationsfähigkeit in Deutsch verfeinern
+
+- - unter Berücksichtigung der kommunikativen Angemessenheit der Redemittel sowie der formalen Richtigkeit unterschiedliche alltägliche und aus ihrer Lebenswelt resultierende Sprechakte realisieren können
+
+- - schrittweise unter besonderer Beachtung der Regelhaftigkeit die Standardsprache gewandt schriftlich und mündlich einsetzen können
+
+- - aus Texten persönlich und für den Lernkontext relevante Informationen entnehmen und diese dann situationsgerecht verarbeiten können.
+
+Didaktische Grundsätze:
+
+Diese Grundsätze können sowohl als Orientierung für den regulären Deutschunterricht als auch für den Förderunterricht für Schülerinnen und Schüler mit anderer Erstsprache als Deutsch dienen. In erster Linie sind sie aber auf ein unterstützendes Sprachtraining für Schülerinnen und Schüler mit anderer Erstsprache als Deutsch anzuwenden.
+
+Auf die unterschiedlichen Lernvoraussetzungen der Schülerinnen und Schüler und auf Schwierigkeiten, die sich aus den Unterschieden zu ihrer jeweiligen Muttersprache ergeben, ist durch geeignete Individualisierungsmaßnahmen einzugehen.
+
+Bei der Einschätzung der individuellen Lernfähigkeit von Schülerinnen und Schülern mit anderer Erstsprache ist immer ein Missverhältnis zwischen vorhandenen Möglichkeiten und tatsächlicher Ausdrucksfähigkeit zu berücksichtigen. Daher sind sowohl vielfältige Zugänge zu kommunikativen Realsituationen als auch Möglichkeiten einer kontinuierlichen Reflexion und behutsamen Fehlerkorrektur zu schaffen.
+
+Bei der Einschätzung der tatsächlichen Leistungsfähigkeit der Schülerinnen und Schüler ist zu berücksichtigen, dass diese nur einen Teil ihrer tatsächlichen Erfahrungs- und Erlebniswelt in der für sie fremden Sprache wiedergeben können.
+
+Die Schulung der mündlichen und schriftlichen Ausdrucksfähigkeit hat einen Schwerpunkt im Unterricht von Deutsch als Zweitsprache zu bilden. Die Konzentration auf die Entwicklung der mündlichen und schriftlichen Kompetenz entspricht den didaktischen Grundsätzen des regulären Deutsch-Unterrichts, der diese beiden Kompetenzen als wesentliche Faktoren für Persönlichkeitsbildung, Handlungskompetenz im privaten und öffentlichen Bereich, berufliche Tätigkeit und Teilnahme am gesellschaftlichen Leben bezeichnet.
+
+Darüber hinaus ist auch auf die normative Sprachrichtigkeit im Sinne eines unterstützenden Sprachtrainings Deutsch besonderer Wert zu legen. Grammatikwissen unterstützt den schriftlichen und mündlichen Texterstellungsprozess und die Textkompetenz, fördert die Orientierung in den Systemen anderer Sprachen und befähigt zur kritischen Analyse von sprachlichen Erscheinungen. Auszugehen ist dabei von Themen aus der Realität der Schülerinnen und Schüler (vgl. den Lehrplan des Pflichtgegenstandes Deutsch, Didaktische Grundsätze).
+
+Lehrstoff:
+
+- 5. Klasse:
+
+  - - Schriftliche Kommunikation: vorbereitendes Training für Textzusammenfassung und Beschreibung sowie Heranführen an die Produktion sachorientierter Textsorten
+
+  - - Mündliche Kommunikation: phonetisch bewusste Verwendung der Standardsprache; formal korrektes Zusammenfassen von Gelesenem und Gehörtem und dessen Wiedergabe aus dem Gedächtnis
+
+  - - Wortschatzübungen zu Themenbereichen aus Alltag, Lebenswelt und Beruf
+
+  - - Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
+
+  - - Normative Sprachrichtigkeit: Training und Sicherung der korrekten Orthografie, differenzierte Auswahl problematischer Rechtschreibbereiche; Training und Sicherung der zentralen Sprachstrukturen des Deutschen, insbesondere vertiefendes Training der Deklination und Konjugation
+
+- 6. Klasse:
+
+  - - Schriftliche Kommunikation: vorbereitendes Training zum Verfassen von Gebrauchstexten (Dokumentation, Protokoll, Alltagsschriftverkehr); schrittweises Heranführen an das Strukturieren und Argumentieren
+
+  - - Mündliche Kommunikation: Phonetisch bewusste Verwendung der Standardsprache; Übungen zur Wortschatzerweiterung zu ausgewählten Themen; Rollenspiel zur Argumentation mit vorbereiteten Strukturen;
+
+  - - Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
+
+  - - Normative Sprachrichtigkeit: vertiefendes Training zu ausgewählten Kapiteln der Orthografie und Problembereichen der Sprachstruktur des Deutschen
+
+- 7. Klasse:
+
+  - - Schriftliche Kommunikation: Erarbeiten von Strukturen für komplexes Argumentieren und Appellieren
+
+  - - Mündliche Kommunikation: phonetisch bewusste Verwendung der Standardsprache; situationsadäquate Verwendung des Fachwortschatzes
+
+  - - Erweiterung von Lese- und Hörverständnis mit Hilfe authentischer Texte (Steigerung des sinnhaften Textverstehens)
+
+  - - Normative Sprachrichtigkeit: vertiefendes Training zu ausgewählten Kapiteln der Grammatik und Stilistik“
 
 ## E. FÖRDERUNTERRICHT
 

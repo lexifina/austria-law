@@ -1,28 +1,24 @@
 ### Anlage C
 
-____________
-
 ## LEHRPLAN DES AUFBAUGYMNASIUMS UND DES AUFBAUREALGYMNASIUMS
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Wie Anlage A.
 
 ## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
-Da die Schülerinnen und Schüler verschiedenen Altersstufen angehören, über eine unterschiedliche Bildungsreife verfügen, unterschiedliche Vorkenntnisse und oft auch verschiedene sprachliche Eigenart mitbringen, hat der Unterricht in jedem Gegenstand bedachtsam zu beginnen. Bei Bedarf ist den Schülerinnen und Schülern eine Einführung in die Technik des Lernens und eine Beratung in schwierigen Lernsituationen zu gewähren. Grundlegende Kenntnisse und Fertigkeiten sind, vor allem auf der Übergangstufe, aber auch in der
-
-- 5. und 6. Klasse, in einem Nachholverfahren, das eine besondere Betreuung der Schülerinnen und Schüler erforderlich macht, aufzufrischen und zu ergänzen. Wo bei größeren Altersunterschieden die Führung gesonderter Klassen nicht erfolgen kann, ist durch innere Differenzierung auf die unterschiedlichen Altersgruppen Bedacht zu nehmen.
+Da die Schülerinnen und Schüler verschiedenen Altersstufen angehören, über eine unterschiedliche Bildungsreife verfügen, unterschiedliche Vorkenntnisse und oft auch verschiedene sprachliche Eigenart mitbringen, hat der Unterricht in jedem Gegenstand bedachtsam zu beginnen. Bei Bedarf ist den Schülerinnen und Schülern eine Einführung in die Technik des Lernens und eine Beratung in schwierigen Lernsituationen zu gewähren. Grundlegende Kenntnisse und Fertigkeiten sind, vor allem auf der Übergangstufe, aber auch in der 5. und 6. Klasse, in einem Nachholverfahren, das eine besondere Betreuung der Schülerinnen und Schüler erforderlich macht, aufzufrischen und zu ergänzen. Wo bei größeren Altersunterschieden die Führung gesonderter Klassen nicht erfolgen kann, ist durch innere Differenzierung auf die unterschiedlichen Altersgruppen Bedacht zu nehmen.
 
 ## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Wie Anlage A.
 
@@ -30,289 +26,277 @@ Wie Anlage A.
 
 ## STUNDENTAFELN
 
-a) PFLICHTGEGENSTÄNDE
+### a) PFLICHTGEGENSTÄNDE
 
-1. Aufbaugymnasium
+1. Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaugymnasium:
 
-____________________________________________________________________
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe 1 | Lehrverpflichtungsgruppe 2 |
 
-aa) Pflicht- Ü- Klassen und Wochenstunden Summe Lehrver-
+| Religion | 8 | (III) |
 
-gegenstände Stufe Ober- verpflich-
+| Deutsch | mindestens 12 3 | (I) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Erste lebende Fremdsprache | mindestens 11 3 | (I) |
 
-____________________________________________________________________
+| Latein | mindestens 10 3 | (I) |
 
-Religion ... (2) 2 2 2 2 8 (+2) (III)
+| Griechisch/Zweite lebende Fremdsprache | mindestens 11 3) | (I) |
 
-Deutsch .... (8) *4) 4 3 3 3 13 (+6) (I)
+| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
 
-Erste
+| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
 
-lebende
+| Mathematik | mindestens 11 3 | (II) |
 
-Fremd-
+| Biologie und Umweltkunde | mindestens 6 | III |
 
-sprache .... (8) *4) 3 3 3 3 12 (+8) (I)
+| Chemie | mindestens 4 | (III) |
 
-Zweite
+| Physik | mindestens 5 | (III) |
 
-lebende
+| Psychologie und Philosophie | mindestens 4 | III |
 
-Fremd-
+| Informatik | mindestens 2 | II |
 
-sprache/
+| Musikerziehung | mindestens 3 | (IVa) |
 
-Latein *1).. - 4 3 3 3 13 (I)
+| Bildnerische Erziehung | mindestens 3 | (IVa) |
 
-Griechisch/
+| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
 
-Zweite
+| Bewegung und Sport | mindestens 8 3 | (IVa) |
 
-lebende
+| Summe der Pflichtgegenstände – Kernbereich | 114 |
 
-Fremd-
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 
-sprache
+| schulautonom 4 | höchstens 13 |
 
-*2) *) ..... - 5 4 3 12 (I)
+| Summe autonomer Bereich | 17 |
 
-Geschichte
+| Gesamtwochenstundenzahl | 131 |
 
-und
+_______________________________
 
-Sozial-
+1 In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
-kunde/
+- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
 
-Politische
+- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-Bildung .... - 1 2 2 2 7 III
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
-Geographie
+mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II);
 
-und
+Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV;
 
-Wirt-
+Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-schafts-
+3 Mindestens zwei Wochenstunden pro Klasse.
 
-kunde ...... - 2 1 2 2 7 (III)
+4 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
 
-Mathematik (7) *4) 3 3 3 3 12 (+7) (II)
+2. Ermächtigung für schulautonome Lehrplanbestimmungen im Aufbaurealgymnasium:
 
-Biologie
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe 1 | Lehrverpflichtungsgruppe 2 |
 
-und
+| Religion | 8 | (III) |
 
-Umwelt-
+| Deutsch | mindestens 11 3 | (I) |
 
-kunde ...... - 2 2 - 2 6 III
+| Erste lebende Fremdsprache | mindestens 11 3 | (I) |
 
-Chemie ..... - - - 2 2 4 (III)
+| Zweite lebende Fremdsprache/Latein | mindestens 10 3 | (I) |
 
-Physik ..... - - 2 2 2 6 (III)
+| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
 
-Psycho-
+| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
 
-logie und
+| Mathematik | mindestens 13 3 | (II) |
 
-Philo-
+| Biologie und Umweltkunde | mindestens 7 | III 4 |
 
-sophie ..... - - 2 2 4 III
+| Chemie | mindestens 5 | (III) |
 
-Informatik . 2 - - - 2 II
+| Physik | mindestens 7 | (III) 5 |
 
-Musik- (2) 2 1) 3) (+2) (IVa)
+| Darstellende Geometrie 6 | (II) |
 
-erziehung ) )
+| Psychologie und Philosophie | mindestens 4 | III |
 
-........ ) )
+| Informatik | mindestens 2 | II |
 
-Bild- ) 2 *3) 2 *3) ) +4
+| Musikerziehung | mindestens 3 | (IVa) |
 
-nerische ) )
+| Bildnerische Erziehung | mindestens 3 | (IVa) |
 
-Erziehung ) )
+| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
 
-............ (2) 2 1) 3) (+2) (IVa)
+| Bewegung und Sport | mindestens 8 3 | (IVa) |
 
-Leibes-
+| Summe der Pflichtgegenstände – Kernbereich | 109 |
 
-übungen .... (2) 3 2 2 2 9 (+2) (IVa)
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-10 |
 
-____________________________________________________________________
+| schulautonom 7 | höchstens 18 |
 
-Summe der
+| Summe autonomer Bereich | 22 |
 
-Pflicht-
+| Gesamtwochenstundenzahl | 131 |
 
-gegenstände (31) 30 30 32 33 125 (+31)
+_______________________________
 
---------------------
+1 In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
-____________________________________________________________________
+- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle
 
-bb) Wahl-
+angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
 
-pflicht-
+- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung
 
-gegen-
+zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-stände .... 6 6
+2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-____________________________________________________________________
+3 Mindestens zwei Wochenstunden pro Klasse.
 
-Gesamtwochenstundenzahl aa) + bb) 131 (+31)
+4 Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
 
-2. Aufbaurealgymnasium
+5 Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
 
-____________________________________________________________________
+6 In Formen mit Darstellender Geometrie mindestens vier Wochenstunden.
 
-aa) Pflicht- Ü- Klassen und Wochenstunden Summe Lehrver-
+7 Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereichs.
 
-gegenstände Stufe Ober- verpflich-
+- 3. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+## Aufbaugymnasium
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
-Religion ... (2) 2 2 2 2 8 (+2) (III)
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-Deutsch .... (8) *4) 4 3 3 3 13 (+6) (I)
+| Religion | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III) |
 
-Erste
+| Deutsch | (8) 4) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
-lebende
+| Erste lebende Fremdsprache | (8) 4) | 3 | 3 | 3 | 3 | 12 (+8) | (I) |
 
-Fremd-
+| Zweite lebende Fremdsprache/ Latein 1) | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-sprache .... (8) *4) 3 3 3 3 12 (+8) (I)
+| Griechisch/Zweite lebende Fremdsprache 2) *) | – | 5 | 4 | 3 | 12 | (I) |
 
-Zweite
+| Geschichte und Sozialkunde/ Politische Bildung | – | 1 | 2 | 2 | 2 | 7 | III |
 
-lebende
+| Geographie und Wirtschaftskunde | – | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremd-
+| Mathematik | (7) 4) | 3 | 3 | 3 | 3 | 12 (+7) | (II) |
 
-sprache/
+| Biologie und Umweltkunde | – | 2 | 2 | – | 2 | 6 | III |
 
-Latein *1).. - 3 3 3 3 12 (I)
+| Chemie | – | – | – | 2 | 2 | 4 | (III) |
 
-Geschichte
+| Physik | – | – | 2 | 2 | 2 | 6 | (III) |
 
-und
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-Sozial-
+| Informatik | 2 | – | – | – | 2 | II |
 
-kunde/
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40082259/image001.png | 3 | /Dokumente/Bundesnormen/NOR40082259/image001.png | (+2) | (IVa) |
 
-Politische
+| 2 3) | 2 3) | +4 |
 
-Bildung .... - 1 2 2 2 7 III
+| Bildnerische Erziehung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 
-Geographie
+| Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 
-und
+| Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
 
-Wirt-
+| /Dokumente/Bundesnormen/NOR40082259/image002.png |
 
-schafts-
+| bb) Wahlpflichtgegenstände | 6 | 6 |
 
-kunde ...... - 2 1 2 2 7 (III)
+| Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 
-Mathematik
+## Aufbaurealgymnasium
 
-**) ........ (7) *4) 4 4 3 3 14 (+7) (II)
+| aa) Pflichtgegenstände | Ü-Stufe | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
-Biologie
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-und
+| Religion | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III) |
 
-Umwelt-
+| Deutsch | (8) 4) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
-kunde **) .. - 2 3 -/2 2 7/9 III *5)
+| Erste lebende Fremdsprache | (8) 4) | 3 | 3 | 3 | 3 | 12 (+8) | (I) |
 
-Chemie **) . - - - 3 2/3 5/6 (III)
+| Zweite lebende Fremdsprache/ Latein 1) | – | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Physik **).. - 2 3 2 2/3 9/10 (III) *6)
+| Geschichte und Sozialkunde/ Politische Bildung | – | 1 | 2 | 2 | 2 | 7 | III |
 
-Darstellende
+| Geographie und Wirtschaftskunde | – | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Geometrie
+| Mathematik **) | (7) 4) | 4 | 4 | 3 | 3 | 14 (+7) | (II) |
 
-**) ........ - - - 2/- 2/- 4/- (II)
+| Biologie und Umweltkunde **) | – | 2 | 3 | –/2 | 2 | 7/9 | III 5) |
 
-Psycho-
+| Chemie **) | – | – | – | 3 | 2/3 | 5/6 | (III) |
 
-logie und
+| Physik **) | – | 2 | 3 | 2 | 2/3 | 9/10 | (III) 6) |
 
-Philo-
+| Darstellende Geometrie **) | – | – | – | 2/– | 2/– | 4/– | (II) |
 
-sophie ..... - - - 2 2 4 III
+| Psychologie und Philosophie | – | – | – | 2 | 2 | 4 | III |
 
-Informatik . 2 - - - 2 II
+| Informatik | 2 | – | – | – | 2 | II |
 
-Musik- (2) 2 1) 3) (+2) (IVa)
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40082259/image001.png | 3 | /Dokumente/Bundesnormen/NOR40082259/image001.png | (+2) | (IVa) |
 
-erziehung ) )
+| 2 3) | 2 3) | +4 |
 
-............ ) )
+| Bildnerische Erziehung | (2) | 2 | 1 | 3 | (+2) | (IVa) |
 
-Bild- ) 2 *3) 2 *3) ) +4
+| Bewegung und Sport | (2) | 3 | 2 | 2 | 2 | 9 (+2) | (IVa) |
 
-nerische ) )
+| Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
 
-Erziehung ) )
+| /Dokumente/Bundesnormen/NOR40082259/image002.png |
 
-............ (2) 2 1) 3) (+2) (IVa)
+| bb) Wahlpflichtgegenstände | 8 | 8 |
 
-Leibes-
+| Gesamtwochenstundenzahl aa) + bb) | 131 (+31) |
 
-übungen .... (2) 3 2 2 2 9 (+2) (IVa)
+______________________
 
-____________________________________________________________________
+*)/**) Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
 
-Summe der
+1) Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
 
-Pflicht-
+2) Am Aufbaugymnasium.
 
-gegenstände (31) 32 28 31 32 123 (+31)
+3) Alternative Pflichtgegenstände.
 
---------------------
+4) Einschließlich 2 Wochenstunden Übungen.
 
-____________________________________________________________________
+5) In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch II.
 
-bb) Wahl-
-
-pflicht-
-
-gegen-
-
-stände .... 8 8
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 131 (+31)
-
-(Anm.: Fußnoten nicht darstellbar)
+6) In der Schwerpunktform am Aufbaurealgymnasium in der 7. und 8. Klasse jedoch (II).
 
 ## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Wie Anlage A.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 Wie Anlage B, mit folgenden Abweichungen:
 
-Übergangsstufe
+### Übergangsstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Unterricht auf der Übergangsstufe soll die Schüler, die aufgrund der mitgebrachten Voraussetzungen noch nicht für den Eintritt in die 5. Klasse des Aufbaugymnasiums oder des Aufbaurealgymnasiums geeignet sind, in den Pflichtgegenständen Deutsch, Lebende Fremdsprache (Englisch) und Mathematik einschließlich der entsprechenden Übungen durch Wiederholung, Ergänzung und Sicherung des grundlegenden Wissens und Könnens gemäß den geltenden Lehrplänen der Unterstufe der allgemeinbildenden höheren Schule sowie der Hauptschule für einen erfolgreichen Besuch der 5. Klasse vorbereiten.
 
@@ -320,34 +304,28 @@ Durch die systematische Vermittlung der Grundlagen einer effektiven Lerntechnik 
 
 Den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung und Leibesübungen kommt auch die Bedeutung eines Ausgleiches durch musische Bildung und körperliche Übung zu.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
-Wie Anlage B für das Oberstufenrealgymnasium, mit folgender
-
-Ergänzung:
+Wie Anlage B für das Oberstufenrealgymnasium, mit folgender Ergänzung:
 
 Vor allem ältere, der Schule entwöhnte Schüler bedürfen besonderer Einführung und Beratung.
 
 Der Unterricht aus Englisch bringt für manche (ältere) Schüler die erste Begegnung mit einer Fremdsprache; dies erfordert eine besondere Einstellung auf die Probleme dieses Anfängerunterrichts und auf die Vorbereitung der 5. Klasse.
 
-Lehrstoff:
+### Lehrstoff:
 
-MATHEMATIK
+### MATHEMATIK
 
-Je 2 wochenstunden sind planmäßigen Übungen zu widmen.
+Je 2 Wochenstunden sind planmäßigen Übungen zu widmen.
 
-## 5. bis 8. Klasse
+### 5. bis 8. Klasse
 
-GRIECHISCH
+### GRIECHISCH
 
-Wie Anlage A für das Gymnasium mit folgender Ergänzug: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
+Wie Anlage A für das Gymnasium mit folgender Ergänzung: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
 
-## LEBENDE FREMDSPRACHE (ZWEITE)
+### LEBENDE FREMDSPRACHE (ZWEITE)
 
-## (Englisch, Französisch, Italienisch, Russisch, Spanisch,
+### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
 
-## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
-
-Kroatisch, Slowakisch, Polnisch)
-
-Wie Anlage A für das Gymnasium mit folgender Ergänzug: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
+Wie Anlage A für das Gymnasium mit folgender Ergänzung: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
