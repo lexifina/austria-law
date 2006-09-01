@@ -42,7 +42,7 @@ Bildung .................... - - 2 2 III
 
 7. Betriebswirtschaft ......... - - - 2 (II)
 
-8. Leibesübungen .............. 2 2 2 1 (IVa)
+8. Bewegung und Sport ......... 2 2 2 1 (IVa)
 
 9. Mathematik und angewandte
 
@@ -106,7 +106,7 @@ C. Unverbindliche Übungen *3)
 
 ---------------------------------------------------------------------
 
-Leibesübungen .................. 2 2 2 2 (IVa)
+Bewegung und Sport ............. 2 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
@@ -176,7 +176,7 @@ Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsb�
 
 Siehe Anlage 1A.2.1.
 
-8. LEIBESÜBUNGEN
+8. BEWEGUNG UND SPORT
 
 Siehe Anlage 1C.
 
