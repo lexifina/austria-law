@@ -2,11 +2,11 @@ Anlage 7.9
 
 --------------
 
-AUFBAULEHRGANG FÜR MODE UND BEKLEIDUNGSTECHNIK FÜR HÖRBEHINDERTE
+## AUFBAULEHRGANG FÜR MODE UND BEKLEIDUNGSTECHNIK FÜR HÖRBEHINDERTE
 
-I. STUNDENTAFEL
+## I. STUNDENTAFEL
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+## (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
 Unterrichtsgegenstände)
 
@@ -68,7 +68,7 @@ Modellgestaltung mit CAD ... 2 2 2 II
 
 Fertigungstechnik .......... 6 - - V
 
-16. Leibesübungen .............. 2 2 2 (IVa)
+16. Bewegung und Sport ......... 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
@@ -78,27 +78,27 @@ a) Ausbildungsschwerpunkte *2)
 
 Bekleidungstechnik
 
-Projektmanagement ......... 2 2 2 II
+Projektmanagement ......... 2 2 2 6 II
 
-Projektwerkstätte ......... - 5 5 V
+Projektwerkstätte ......... - 5 5 10 V
 
 Modedesign
 
-Projektmanagement ......... 2 2 2 II
+Projektmanagement ......... 2 2 2 6 II
 
-Projektwerkstätte ......... - 5 5 V
+Projektwerkstätte ......... - 5 5 10 V
 
 Modemarketing
 
-Wirtschaftssprache ........ - 2 2 I
+Wirtschaftssprache ........ - 2 2 4 I
 
-Projektmanagement ......... 2 2 2 II
+Projektmanagement ......... 2 2 2 6 II
 
-Projektwerkstätte ......... - 3 3 V
+Projektwerkstätte ......... - 3 3 6 V
 
 b) Schulautonome
 
-Pflichtgegenstände *2) ...... 2 2 2
+Pflichtgegenstände *2) ...... 2 2 2 6
 
 Pflichtgegenstände mit
 
@@ -204,9 +204,9 @@ AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 
 GRUNDSÄTZE
 
-A. Pflichtgegenstände
+## A. Pflichtgegenstände
 
-KERNBEREICH
+## KERNBEREICH
 
 2. DEUTSCH
 
@@ -400,13 +400,13 @@ I. Jahrgang:
 
 siehe Anlage 7.8
 
-16. LEIBESÜBUNGEN
+16. BEWEGUNG UND SPORT
 
-Siehe Verordnung BGBl. Nr. 37/1989.
+Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
-ERWEITERUNGSBEREICH
+## ERWEITERUNGSBEREICH
 
-a) Ausbildungsschwerpunkte
+## a) Ausbildungsschwerpunkte
 
 BEKLEIDUNGSTECHNIK
 
@@ -458,7 +458,7 @@ siehe Anlage 7.8
 
 - b) Schulautonome Pflichtgegenstände
 
-PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
+## PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
 
 SEMINARE
 

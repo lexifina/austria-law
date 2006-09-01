@@ -72,7 +72,7 @@ Modellgestaltung mit CAD ... 2 2 2 II
 
 Fertigungstechnik .......... 6 - - V
 
-17. Leibesübungen .............. 2 2 2 (IVa)
+17. Bewegung und Sport.......... 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
@@ -1310,9 +1310,9 @@ Fixier- und Bügeltechniken.
 
 Kriterien der Qualitätskontrolle.
 
-17. LEIBESÜBUNGEN
+17. BEWEGUNG UND SPORT
 
-Siehe Verordnung BGBl. Nr. 37/1989.
+Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
 ERWEITERUNGSBEREICH
 

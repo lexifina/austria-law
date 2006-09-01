@@ -88,7 +88,7 @@ Bereich Metall
 
 Bereich Keramik)
 
-20. Leibesübungen ....... 2 2 2 2 2 (IVa)
+20. Bewegung und Sport .. 2 2 2 2 2 (IVa)
 
 ---------------------------------------------------------------------
 
@@ -1812,9 +1812,9 @@ Werkstättenordnung.
 
 Entwurf und Ausführung von Werkstücken.
 
-23. LEIBESÜBUNGEN
+20. BEWEGUNG UND SPORT
 
-Siehe Verordnung BGBl. Nr. 37/1989.
+Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
 - a) Ausbildungsschwerpunkte
 

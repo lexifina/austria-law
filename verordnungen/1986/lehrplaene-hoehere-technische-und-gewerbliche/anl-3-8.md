@@ -1,14 +1,8 @@
 Anlage 3.8
 
-KOLLEG FÜR TOURISMUS UND FREIZEITWIRTSCHAFT
+KOLLEG FÜR TOURISMUS
 
-I. STUNDENTAFEL
-
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-
-Unterrichtsgegenstände)
-
---------------------------------------------------------------------
+____________________________________________________________________
 
 Wochenstunden Lehrver-
 
@@ -18,231 +12,385 @@ Semester Summe tungs-
 
 1. 2. 3. 4. gruppe
 
---------------------------------------------------------------------
+____________________________________________________________________
 
-KERNBEREICH
+A.1. Stammbereich
 
-1. Religion ................... 1 1 1 1 4 (III)
+1. Religion 1 1 1 1 4 (III)
 
-2. Lebende Fremdsprache(n) *1)
+2. Sprache und
 
-*2) *3) .................... 5 5 5 5 (I)
+Kommunikation:
 
-3. Tourismus und Marketing .... 3 3 3 3 II
+2.1. Lebende
 
-4. Verkehr und Reisebüro ...... 2 2 2 2 III
+Fremdsprache(n)
 
-5. Betriebs- und
+*2) *3) 6 6 5 5 22 (I)
 
-Volkswirtschaft ............ 3 3 4 4 II
+2.2. Informations- und
 
-6. Rechnungswesen und
+Officemanagement
 
-Controlling *4) ............ 4 4 4 4 I
+*4) 2 2 2 2 8 III
 
-7. Textverarbeitung und
+2.3. Kommunikation und
 
-Publishing *4) ............. 2 2 2 2 III
+Präsentation *4) 2 2 - - 4 III
 
-8. Recht ...................... 2 2 2 2 III
+3. Tourismus, Wirtschaft
 
-9. Betriebspraktikum .......... 3 3 - - (Va)
+und Recht:
 
---------------------------------------------------------------------
+3.1. Tourismus,
 
-ERWEITERUNGSBEREICH
+Marketing und
 
-a) Fachrichtungen *2) .......... 6 6 6 6
+Reisebüro 4 4 4 4 16 II
 
-Food and Beverage *3) *4) ... IVb
+3.2. Betriebs- und
 
-Management für
+Volkswirtschaft 3 3 3 3 12 II
 
-Tourismusorganisationen *3) . II
+3.3. Rechnungswesen
 
-b) Ausbildungsschwerpunkte *2) . 3 3 4 2
+und Controlling 4 4 4 4 16 I
 
-Lebende Fremdsprache *1) *2) (I)
+3.4. Recht - - 2 2 4 III
 
-Fremdsprachen und Wirtschaft
+4. Berufsfeldspezifische
 
-*1) *2) ..................... I
+alternative Pflicht-
 
-Hotelmanagement ............. I
+gegenstandsbereiche:
 
-Touristisches Management *5) II
+*5) 6 6 6 6 24
 
-Städtetourismus und
+4.1. Gastronomie und
 
-Eventmanagement ............. II
+Hotellerie *6) IVb
 
-Wirtschaftsinformatik ....... I
+4.2. Tourismus-
 
-Kulturelle Animation ........ III
+organisationen
 
-Medieninformatik ............ I
+*6) II
 
-c) Schulautonome
+5. Betriebspraktikum 2 2 2 2 8 (Va)
 
-Pflichtgegenstände *2) ...... 3 3 5 5
+Wochenstundenzahl
 
-Pflichtgegenstände mit
+Stammbereich 30 30 29 29 118
 
-erhöhtem Stundenausmaß ...... I-Va *6)
+____________________________________________________________________
 
-Seminare:
+Pflichtgegenstände des
 
-Fremdsprachenseminar ...... I
+schulautonomen
 
-Betriebsorganisatorisches
+Erweiterungsbereiches gemäß
 
-Seminar ................... I
+Abschnitt A.2. 26
 
-Allgemeinbildendes Seminar III
+____________________________________________________________________
 
-Fachtheoretisches Seminar . III
+Gesamtwochenstundenzahl 144
 
-Praxisseminar ............. IV
+____________________________________________________________________
 
---------------------------------------------------------------------
+A.2. Schulautonomer
 
-Gesamtwochenstundenzahl 32- 32- 32- 32- 144 *2)
+Erweiterungsbereich
 
-38 38 38 38
+*7)
 
---------------------------------------------------------------------
+(Schulautonome
+
+Pflichtgegenstände)
+
+1. Ausbildungs-
+
+schwerpunkte: *8) 3-6 3-6 3-7 3-7
+
+1.1. Ausbildungs-
+
+schwerpunkte mit
+
+vorgegebenen
+
+Inhalten:
+
+Tourismus- und
+
+Freizeit-
+
+management II
+
+Hotel- und
+
+Gastronomie-
+
+management II
+
+1.2. Ausbildungs-
+
+schwerpunkte
+
+ohne vorgegebene
+
+Inhalte: *9)
+
+Fremdsprachen-
+
+schwerpunkt I
+
+IT-Schwerpunkt I
+
+Fach-
+
+theoretischer
+
+Schwerpunkt III
+
+____________________________________________________________________
+
+Wochenstundenzahl
+
+Ausbildungsschwerpunkte 3-6 3-6 3-7 3-7 12-26
+
+____________________________________________________________________
+
+2. Seminare: *9)
+
+Fremdsprachenseminar I
+
+Betriebs-
+
+organisatorisches
+
+Seminar I
+
+IT-Seminar I
+
+Allgemein bildendes
+
+Seminar III
+
+Naturwissen-
+
+schaftliches Seminar III
+
+Persönlichkeits-
+
+bildendes Seminar III
+
+Fachtheoretisches
+
+Seminar III
+
+Praxisseminar IV
+
+____________________________________________________________________
+
+Wochenstundenzahl Seminare 0-14
+
+____________________________________________________________________
+
+Wochenstundenzahl
+
+Erweiterungsbereich 26
+
+____________________________________________________________________
 
 B. Pflichtpraktikum
 
-Insgesamt zwölf Wochen vor Eintritt in das 3. Semester.
+____________________________________________________________________
 
-C. Freigegenstände und unverbindliche Übungen *2)
+Insgesamt zwölf Wochen vor
 
-D. Förderunterricht *2)
+Eintritt in das
 
-Soweit dafür keine schulautonomen Lehrplanbestimmungen bestehen:
+3. Semester.
 
---------------------------------------------------------------------
+____________________________________________________________________
 
-Wochenstunden Lehrver-
+C. Freigegenstände und
 
-pflich-
+unverbindliche Übungen
 
-Semester Summe tungs-
+*7)
 
-1. 2. 3. 4. gruppe
+____________________________________________________________________
 
---------------------------------------------------------------------
+D. Förderunterricht *7)
 
-KERNBEREICH
+____________________________________________________________________
 
-Lebende Fremdsprache(n) *1) .... (4) (4) - - (8) (I)
+*1) Die Stundentafel kann nach den Bestimmungen des Abschnittes III schulautonom abgeändert werden.
 
-Rechnungswesen und Controlling
+*2) Es können eine oder zwei lebende Fremdsprachen geführt werden, wobei jede Fremdsprache mindestens elf Semesterwochenstunden umfassen muss (siehe IIIb).
 
-*4) ............................ (2) (2) - - (4) I
+*3) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache
 
----------------------------------------------------------------------
-
-*1) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache(n) anzuführen.
-
-*2) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Abschnitt III.
-
-*3) Schulautonome Gliederung in Teilbereiche mit getrennter
-
-Beurteilung ist möglich.
+(n) anzuführen.
 
 *4) Mit Computerunterstützung.
 
-*5) Nur für die Fachrichtung „Food and Beverage”.
+*5) Alternativer Pflichtgegenstand.
 
-*6) Wie der jeweilige Pflichtgegenstand.
+*6) Gliederung in maximal drei Gegenstände mit getrennter
 
----------------------------------------------------------------------
+Beurteilung ist möglich (siehe Abschnitt III).
+
+*7) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+
+*8) Im Verlauf der gesamten Ausbildung ist ein Ausbildungsschwerpunkt im Ausmaß von zumindest zwölf Semesterwochenstunden zu führen.
+
+*9) In Amtsschriften ist die nähere Bezeichnung des Ausbildungsschwerpunktes ohne vorgegebene Inhalte bzw. des Seminars anzuführen.
 
 II. ALLGEMEINES BILDUNGSZIEL
 
-Das Kolleg für Tourismus und Freizeitwirtschaft hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes die Aufgabe, Absolventen höherer Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für Tourismus und darüber hinaus eine zusätzliche Ausbildung auf dem Gebiet der Tourismus- und Freizeitwirtschaft zu vermitteln. Es hat sie zu befähigen, nach Ableistung einer entsprechenden Berufspraxis gehobene Tätigkeiten in der Tourismuswirtschaft und -verwaltung auszuüben und Führungspositionen in diesem Wirtschaftsbereich einzunehmen.
+Das Kolleg für Tourismus hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. c des Schulorganisationsgesetzes die Aufgabe, Absolventinnen und Absolventen höherer Schulen ergänzend das Bildungsgut einer Höheren Lehranstalt für Tourismus und darüber hinaus eine zusätzliche Ausbildung auf dem Gebiet der Tourismus- und Freizeitwirtschaft zu vermitteln. Es hat sie zu befähigen, nach Ableistung einer entsprechenden Berufspraxis gehobene Tätigkeiten in der Tourismuswirtschaft und -verwaltung auszuüben und Führungspositionen in diesem Wirtschaftsbereich einzunehmen.
 
-Der Lehrplan umfasst vor allem die Ausbildung in tourismuswirtschaftlichen und kaufmännischen Unterrichtsgegenständen sowie Pflichtpraktika als Vorbereitung für den Eintritt in das Berufsleben.
+Der Bildungsgang umfasst die Bereiche Sprache und Kommunikation, Tourismus, Wirtschaft und Recht, Fachpraxis bzw. facheinschlägige Organisation sowie Pflichtpraktika.
 
-Die Ausbildung in den beiden Fachrichtungen soll den Schüler befähigen, Managementqualifikationen zu entwickeln, in der Fachrichtung „Food and Beverage” verbunden mit einer fundierten gastronomischen Ausbildung, in der Fachrichtung „Management für Tourismusorganisationen” mit besonderem Gewicht auf facheinschlägiger Organisationsarbeit.
+Die Ausbildung in den berufsfeldspezifischen Gegenständen soll die Schülerinnen und Schüler befähigen, Managementqualifikationen zu entwickeln, im Gegenstand „Gastronomie und Hotellerie” verbunden mit einer fundierten gastronomischen Ausbildung, im Gegenstand „Tourismusorganisationen” mit besonderem Gewicht auf facheinschlägiger Organisationsarbeit.
 
-Die wesentlichen Ziele der Ausbildung sind Persönlichkeitsbildung, Fähigkeit der beruflichen Mobilität und Flexibilität, Kreativität, Kritikfähigkeit und soziales Engagement, Kommunikationsfähigkeit in der Muttersprache und - vor allem auch im beruflichen Bereich - in den Fremdsprachen.
+Das wesentliche Ziel des Bildungsganges ist der Erwerb von Sach- und Sozialkompetenz. Die Schülerinnen und Schüler erwerben Verkaufskompetenz sowie Kompetenzen in den Bereichen kundenorientiertes Arbeiten, Kommunikation und Präsentation unter Nutzung zeitgemäßer Techniken und unter Anwendung verschiedener Sprachen.
 
-Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsprobleme unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz moderner technischer Hilfsmittel zu lösen, im Team zu arbeiten und Mitarbeiter zu führen.
+Die Schülerinnen und Schüler sollen in ihren Lebensbereichen
 
-Der Schüler soll befähigt werden, verantwortungsbewusst und ganzheitlich zu denken und zu handeln. Ausgestattet mit fundierten fachlichen Kenntnissen und Fertigkeiten, soll er zu einer verantwortungsvollen Haltung im Umgang mit Menschen herangeführt werden.
+- - mobil und flexibel sein
 
-Er soll sich mit dem österreichischen Kultur- und Wirtschaftsleben auseinandersetzen und die wechselseitige Abhängigkeit von Umwelt und Tourismus erkennen können.
+- - kritikfähig sein sowie
 
-Der Schüler soll zu kreativem und selbsttätigem Handeln befähigt sein und die Notwendigkeit einer ständigen Weiterbildung erkennen.
+- - eigenverantwortlich,
 
-Das Kennenlernen anderer Kulturen soll zu Weltoffenheit und Toleranz führen. Auf diese Weise sollen die jungen Menschen auf ein demokratisches Denken und ein Leben in multikulturellen Gesellschaften vorbereitet werden.
+- - sozial engagiert,
+
+- - kreativ,
+
+- - geschlechtergerecht,
+
+- - selbsttätig und
+
+- - unter Bereitschaft zur permanenten Weiterbildung handeln können.
+
+Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsabläufe unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz technischer Hilfsmittel sowie unter Bedachtnahme auf aktuelle Sicherheits- und Qualitätsstandards durchzuführen, im Team zu arbeiten sowie Mitarbeiterinnen und Mitarbeiter zu führen.
+
+Die Schülerinnen und Schüler sind mit dem österreichischen Kultur- und Wirtschaftsleben vertraut und sind sich des Zusammenhanges zwischen Umwelt und Tourismus bewusst.
+
+Das Kennen lernen anderer Kulturen soll zu Weltoffenheit und Toleranz unter Wahrung der Werte der Demokratie führen.
 
 III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 IIIa. Allgemeine Bestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand "Religion"), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Stamm- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichtes. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die personellen, räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
 Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
 
+Die Dauer der Schularbeiten ist durch den Schulgemeinschaftsausschuss innerhalb des vorgegebenen Rahmens für den gesamten Ausbildungsgang fest zu legen.
+
 IIIb. Schulautonome Abweichungen von der Stundentafel
 
-In der Stundentafel ist für die einzelnen Semester im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände in den einzelnen Semestern innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplanes und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
+Zur Optimierung der Abstimmung der Lehrinhalte des Stamm- und des Erweiterungsbereiches kann die in der Stundentafel enthaltene Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Semester nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
 
-Die in der Stundentafel enthaltene Aufteilung der Semesterwochenstunden der Pflichtgegenstände (Kern- und Erweiterungsbereich) kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+- 1. Das Wochenstundenausmaß in einzelnen Pflichtgegenständen des Stammbereiches kann im Verlauf der gesamten Ausbildung um insgesamt bis zu zehn Semesterwochenstunden vermindert werden, um – im Ausmaß der Verminderung – das Semesterwochenstundenausmaß anderer Pflichtgegenstände des Stammbereiches und/oder des schulautonomen Erweiterungsbereiches zu erhöhen.
 
-- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu acht Gesamtwochenstunden darf um höchstens zwei Semesterwochenstunden, ein Pflichtgegenstand des Kernbereiches mit mehr als acht Gesamtwochenstunden um höchstens vier Semesterwochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Semestern zu führen.
+Ein Pflichtgegenstand des Stammbereiches mit drei oder vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Stammbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden.
 
-- 2. Im Verlauf der gesamten Ausbildung können im Ausmaß von maximal 16 Semesterwochenstunden im Bereich der schulautonomen Pflichtgegenstände Pflichtgegenstände vertieft und erweitert werden und/oder Seminare geführt werden.
+- 2. Überdies kann das Wochenstundenausmaß des Stammbereiches im Verlauf der gesamten Ausbildung um insgesamt bis zu 14 Semesterwochenstunden aus dem schulautonomen Erweiterungsbereich vermehrt werden.
 
-- 3. Die schulautonom gewählte Fachrichtung darf im Verlauf der gesamten Ausbildung nicht weniger als 22 Semesterwochenstunden betragen.
+- 3. Der schulautonom gewählte Ausbildungsschwerpunkt (Ausbildungsschwerpunkt mit vorgegebenen Inhalten oder Ausbildungsschwerpunkt ohne vorgegebene Inhalte) darf im Verlauf der gesamten Ausbildung nicht weniger als 12 Semesterwochenstunden betragen.
 
-- 4. Der schulautonom gewählte Ausbildungsschwerpunkt darf im Verlauf der gesamten Ausbildung nicht weniger als zehn Semesterwochenstunden betragen.
+- 4. Die Wochenstundenzahl aller Pflichtgegenstände in den einzelnen Semestern (Stammbereich und Erweiterungsbereich) darf 38 Wochenstunden nicht überschreiten.
 
-Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+- 5. Die Gesamtwochenstundenzahl aller Pflichtgegenstände von 144 Semesterwochenstunden darf nicht über- oder unterschritten werden.
+
+Es können eine oder zwei lebende Fremdsprachen geführt werden, wobei eine Fremdsprache mindestens elf Semesterwochenstunden umfassen muss.
+
+Wird das Wochenstundenausmaß von Pflichtgegenständen des Stammbereiches erhöht oder vermindert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+
+Der berufsfeldspezifische alternative Pflichtgegenstandsbereich kann in maximal drei Gegenstände gegliedert werden, wobei ein Gegenstand mindestens zwei Semesterwochenstunden umfassen muss.
 
 Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 4. Semester) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
 
-IIIc. Schulautonomer Erweiterungsbereich
+IIIc. Schulautonome Lehrstoffverteilung
 
-Fachrichtungen und Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist die an ihr zu führende Fachrichtung bzw. der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Semester, so können jeweils gesonderte Fachrichtungen bzw. Ausbildungsschwerpunkte festgelegt werden.
+Die Aufteilung des Lehrstoffes auf die einzelnen Semester nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kund zu machen. Dieser Lehrstoffverteilung auf die einzelnen Semester ist ein umfassendes Gesamtkonzept der Schule zu Grunde zu legen, das auf Querverbindungen zwischen den Unterrichtsgegenständen und die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht nimmt.
+
+IIId. Schulautonomer Erweiterungsbereich
+
+Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden, wobei auf die (voraussichtliche) Anzahl der Schülerinnen und Schüler sowie der Klassen insbesondere in den höheren Stufen der Ausbildung Bedacht zu nehmen ist.
+
+Wird das Semesterwochenstundenausmaß eines Ausbildungsschwerpunktes mit vorgegebenem Inhalt erhöht, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+
+Wird ein Ausbildungsschwerpunkt ohne vorgegebene Inhalte gewählt, so sind seine Bezeichnung und der Lehrstoff schulautonom festzulegen sowie die Bildungs- und Lehraufgabe gegebenenfalls zu ergänzen.
 
 Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
 
-Werden an der Schule (den einzelnen Semestern) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen. Die schulautonome Blockung von Wochenstunden im Bereich der Seminare ist zulässig.
+Werden an der Schule (in den einzelnen Semestern) ein oder mehrere Seminar/e geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen.
 
-IIId. Freigegenstände, unverbindliche Übungen und Förderunterricht
+IIIe. Freigegenstände, unverbindliche Übungen und Förderunterricht
 
-Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Soweit im Rahmen der schulautonomen Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Freigegenstände, unverbindliche Übungen sowie ein Förderunterricht geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Bildungs- und Lehraufgabe, den Lehrstoff und die didaktischen Grundsätze zu enthalten. Sofern durch schulautonome Lehrplanbestimmungen ein geändertes Stundenausmaß vorgesehen wird, können die Bildungs- und Lehraufgabe, der Lehrstoff und die didaktischen Grundsätze schulautonom entsprechend geändert werden.
+Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 
-IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+IV. DIDAKTISCHE GRUNDSÄTZE
 
-Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
+Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft, Kultur und Wissenschaft zu berücksichtigen.
 
-Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den allgemeinbildenden und kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zum Tourismus herzustellen.
+Der Unterricht ist fächerverbindend auszurichten und hat eine ganzheitliche Bildungswirkung zu erzielen. Wesentliche Unterrichtsprinzipien wie zB die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern sind in allen Unterrichtsgegenständen zu beachten.
 
-Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
+Nach Semestern gegliederte Lernziele sind festzulegen. Der Unterricht hat regionale Besonderheiten und aktuelle Begebenheiten sowie die Ziele des Gender Mainstreaming zu berücksichtigen. Maßnahmen der Schulentwicklung des jeweiligen Standortes sind im Unterricht umzusetzen.
 
-Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
+Die Aufteilung des Lehrstoffes auf die einzelnen Semester nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kund zu machen. Eine Abänderung der im Lehrplan vorgesehenen Lehrstoffverteilung auf die einzelnen Semester ist für jeden Pflichtgegenstand einheitlich für alle Lehrenden verbindlich vorzunehmen und hat die inhaltliche Ausrichtung und die zu vermittelnden Grundkompetenzen zu berücksichtigen.
 
-Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
+Die schriftliche Unterrichtsplanung hat auf vielfältige Lehr- und Lernmethoden sowie Sozialformen Bedacht zu nehmen. Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Qualität des Unterrichts und die Evaluierung sicherzustellen. Die Ziele des Unterrichts und die Kriterien der Leistungsbeurteilung sind für alle Schülerinnen und Schüler transparent zu machen.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
+Unterrichtsgegenstände können alternierend auch von mehreren Lehrenden entsprechend ihrer Vorbildung und ihres Fachwissens unterrichtet werden. Die Leistungsbeurteilung hat gemäß gemeinsam festgelegter Kriterien in enger Kooperation der Unterrichtenden zu erfolgen.
 
-Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen. Der Lehrer soll daher die Methode seines Unterrichts so wählen, dass der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
+Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in Form eines Blockunterrichtes erfüllt werden, um eine vertiefte Behandlung der Lehrstoffinhalte zu ermöglichen. Die Einhaltung des in der Stundentafel vorgesehenen Gesamtstundenausmaßes ist sicherzustellen. Der Blockunterricht ist so zu organisieren, dass bei allfälligem Fernbleiben von Schülerinnen und Schülern jedenfalls eine sichere Beurteilung getroffen werden kann.
 
-Der Unterricht in den Fachrichtungen und in den tourismusbezogenen Ausbildungsschwerpunkten kann auf der Basis rechtlich abgesicherter Vereinbarungen auch disloziert in geeigneten betrieblichen Einrichtungen geführt werden.
+Der Lehrstoff ist auf Basis der aktuellen Lehre sowie der beruflichen und gesellschaftlichen Entwicklungen und anhand anschaulicher Beispiele sowie unter Heranziehung des einschlägigen Fachvokabulars zu vermitteln.
+
+Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen. Die Lehrenden haben daher die Methode ihres Unterrichtes so zu wählen, dass die Schülerinnen und Schüler Neues mit Interesse aufnehmen und lernen, das Wesentliche zu erkennen. Zur Verstärkung praxisbezogenen Lernens empfiehlt sich die Durchführung von Lehrausgängen und Exkursionen mit entsprechender Vor- und Nachbereitung.
+
+Problem- und handlungsorientiertes Arbeiten sowie die Mitarbeit an Projekten, Fallstudien und Simulationen soll zu logischem, kreativem und vernetztem Denken und zu verantwortungsbewusstem Entscheiden und Handeln führen. Projektorientierte Arbeit stellt eine Möglichkeit zur Anwendung von in verschiedenen Unterrichtsgegenständen erworbenen Grundkenntnissen, von Lern- und Arbeitstechniken sowie zur Weiterentwicklung der kommunikativen Fähigkeiten und der Arbeit im Team dar. In den Ausbildungsschwerpunkten ist von jeder Schülerin/jedem Schüler mindestens ein Projekt – vorzugsweise im Team – durchzuführen.
+
+Die Schülerinnen und Schüler sind durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage zu versetzen, die Stoffbereiche in der Kooperation mit Mitschülerinnen und Mitschülern und Lehrenden weitestgehend selbst zu erarbeiten.
+
+Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
+
+Auf den korrekten Gebrauch der gehobenen Umgangssprache ist in allen Unterrichtsgegenständen zu achten. Die Schülerinnen und Schüler sind auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen.
+
+Im Sprachunterricht sind allgemeine Strategien des Spracherwerbes zu vermitteln, die den Schülerinnen und Schülern das Erlernen weiterer Sprachen erleichtern und ihre selbstständige sprachliche Weiterentwicklung fördern. Bei Vorhandensein entsprechender Ressourcen eignet sich besonders der Einsatz von Fremdsprachen als Arbeitssprache in einzelnen Unterrichtssequenzen.
+
+Sprachstruktur, Idiomatik und Wortschatz sind in allen Klassen prinzipiell integrativ und nach Maßgabe der Bedürfnisse der Schülerinnen und Schüler zu vermitteln.
+
+In der schriftlichen und mündlichen Kommunikation sind zeitgemäße Kommunikationstechnologien einzusetzen.
+
+Zur Informationsbeschaffung sind alle verfügbaren Medien heranzuziehen.
+
+Im Betriebspraktikum sind dem Ausbildungsschwerpunkt entsprechende betriebspraktische Übungen und Anwendungen durchzuführen. Die Schülerinnen und Schüler sollen Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbstständig erfüllen und im Team arbeiten. Es empfiehlt sich die Kooperation mit ausgewählten touristischen Leistungsträgern sowie – der Bildungs- und Lehraufgabe entsprechend – die Einbindung einer Übungsfirma und die Durchführung von Fallstudien.
+
+Das Pflichtpraktikum ist in den entsprechenden Unterrichtsgegenständen ausführlich vor- und nachzubereiten.
+
+Auslandspraktika sind in Hinblick auf sprachliche Kompetenzen empfehlenswert, wobei v.a. die Eignung ausländischer Praxisstellen zu überprüfen ist.
+
+Die Schülerinnen und Schüler sind von der Schule zu veranlassen, in geeigneter Weise Aufzeichnungen über ihre Tätigkeit als Praktikantinnen und Praktikanten zu führen, die in den facheinschlägigen Unterrichtsgegenständen des folgenden Semesters ausgewertet werden können.
+
+Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikantinnen und Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
+
+Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 
 V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 - a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 416/1989.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
 
 - b) Evangelischer Religionsunterricht
 
@@ -250,7 +398,7 @@ Siehe die Bekanntmachung BGBl. Nr. 515/1991.
 
 - c) Altkatholischer Religionsunterricht
 
-Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen zu verwenden.
+Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemein bildenden höheren Schulen zu verwenden.
 
 - d) Islamischer Religionsunterricht
 
@@ -262,1485 +410,1235 @@ Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinnge
 
 - f) Neuapostolischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 269/1986.
+Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage
+- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
+
+letzten Tage
 
 Siehe die Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Syrisch-orthodoxer Religionsunterricht
+- h) Orientalisch-orthodoxer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 467/1988.
+Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. Nr. 441/1991.
 
 - j) Buddhistischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 255/1992.
 
-VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN
+VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN
 
 UNTERRICHTSGEGENSTÄNDE
 
 A. Pflichtgegenstände
 
-KERNBEREICH
+A.1. Stammbereich
 
-  - 2. LEBENDE FREMDSPRACHE(N)
+- 2. SPRACHE UND KOMMUNIKATION
+
+2.1 LEBENDE FREMDSPRACHE(N)
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - die Fertigkeiten des Hörverstehens, des Sprechens, des Lesens und des Schreibens im Kommunikationsprozess in der Zielsprache situationsgerecht einsetzen und dabei auch technische Kommunikationsmittel sowie in anderen Unterrichtsgegenständen erworbene Kenntnisse einsetzen können;
+- - gehörte und gelesene Informationen allgemeinen und berufsspezifischen Inhaltes verstehen, das Wesentliche darin erkennen und sie Zielgruppen orientiert anwenden können;
 
-- - Geschäftsfälle unter Berücksichtigung der in der Berufspraxis üblichen Kommunikationsformen mündlich und schriftlich in der Zielsprache abwickeln können;
+- - selbst in der Lage sein, Informationen für den beruflichen Bereich zu erstellen;
 
-- - das nach einem gegebenen Kriterium Wesentliche eines berufsrelevanten fremdsprachigen Textes in deutscher Sprache wiedergeben und einen deutschsprachigen Text in der Zielsprache zusammenfassen und kommentieren können;
+- - Informationstransfer sprachlich und grammatikalisch weitgehend korrekt durchführen können;
 
-- - Sachverhalte in der Zielsprache erweiternd interpretieren und adäquat darauf reagieren können;
+- - über den für das Zielniveau erforderlichen allgemeinen und berufsspezifischen Wortschatz aktiv und passiv verfügen;
 
-- - politische, wirtschaftliche, ökologische, soziale und kulturelle Gegebenheiten jener Länder kennen, in denen die Zielsprache gesprochen wird, soweit sie für die Kommunikation im Alltags- und Berufsleben relevant sind;
+- - die Fachsprache des Tourismus und der Freizeitwirtschaft beherrschen und touristische Geschäftsfälle abwickeln können;
 
-- - österreichische Verhältnisse in der Zielsprache darstellen und Vergleiche mit dem Kulturkreis der Zielsprache anstellen können;
+- - Österreich als Tourismusdestination präsentieren können;
 
-- - in der Zielsprache über das touristische Angebot Österreichs informieren und dafür Interesse wecken können;
+- - kulturelle, wirtschaftliche, soziale, politische und ökologische Gegebenheiten und Entwicklungen darstellen und dazu Stellung beziehen können;
 
-- - Hilfsmittel für die Sprachübertragung gewandt handhaben können;
+- - über interkulturelle Kompetenz und Kundenorientierung verfügen.
 
-- - zur Selbsttätigkeit und Eigeninitiative im Erwerb von sprachlichen Fertigkeiten und Sachkompetenz fähig sein;
+2.1.1. Lebende Fremdsprache mit acht Jahren Vorkenntnissen
 
-- - zu internationaler Verständigung und Zusammenarbeit bereit sein.
+Das erreichte Niveau entspricht zumindest dem Niveau des Independent Users B2, wobei unter Voraussetzung vorheriger längerer Aufenthalte im Zielland das Niveau des Proficient Users C1 angestrebt werden soll (Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6). Das heißt, die Schülerinnen und Schüler können zumindest
+
+- - längere Redebeiträge und Vorträge verstehen und auch komplexer Argumentation folgen, wenn das Thema einigermaßen vertraut ist,
+
+- - die meisten Nachrichtensendungen und aktuellen Reportagen verstehen,
+
+- - die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen,
+
+- - im eigenen Spezialgebiet Fachdiskussionen führen,
+
+- - sich so spontan und fließend verständigen, dass ein normales Gespräch mit Muttersprachlerinnen/Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist,
+
+- - sich zu einem breiten Themenspektrum, insbesondere zu Tourismus bezogenen Inhalten und in entsprechenden berufsrelevanten Situationen, klar und detailliert ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.
+
+2.1.2. Lebende Fremdsprache mit vier Jahren Vorkenntnissen
+
+Das erreichte Niveau entspricht zumindest dem Niveau des Independent Users B1 wobei unter Voraussetzung zusätzlicher Übungsmöglichkeiten das Niveau des Proficient Users B2 angestrebt werden soll (Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6). Das heißt, die Schülerinnen und Schüler können zumindest
+
+- - die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht; weiters Radio- und Fernsehsendungen über aktuelle Ereignisse und über Themen aus dem eigenen Berufs- und Interessensgebiet die Hauptinformation entnehmen, wenn relativ langsam und deutlich gesprochen wird;
+
+- - Texte verstehen, in denen vor allem sehr gebräuchliche Alltags- und Berufssprache vorkommt;
+
+- - die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet;
+
+- - sich einfach und zusammenhängend über vertraute Themen und persönliche Interessensgebiete äußern;
+
+- - ohne Vorbereitung an Gesprächen über Themen teilnehmen, die vertraut sind und die sich auf Themen des Tourismus und auf aktuelle Ereignisse beziehen;
+
+- - über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben.
+
+2.1.3. Lebende Fremdsprache ohne Vorkenntnisse
+
+Das erreichte Niveau entspricht zumindest dem Niveau des Independent Users B1 (Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6). Das heißt, die Schülerinnen und Schüler können zumindest
+
+- - die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht; weiters Radio- und Fernsehsendungen über aktuelle Ereignisse und über Themen aus dem eigenen Berufs- und Interessensgebiet die Hauptinformation entnehmen, wenn relativ langsam und deutlich gesprochen wird;
+
+- - Texte verstehen, in denen vor allem sehr gebräuchliche Alltags- und Berufssprache vorkommt;
+
+- - die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet;
+
+- - sich einfach und zusammenhängend über vertraute Themen und persönliche Interessensgebiete äußern;
+
+- - ohne Vorbereitung an Gesprächen über Themen teilnehmen, die vertraut sind und die sich auf Themen des Tourismus und auf aktuelle Ereignisse beziehen;
+
+- - über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben.
 
 Lehrstoff:
 
-Situationen aus dem Alltag.
+- 1. Semester:
 
-Sachverhalte aus dem Leben in der Gemeinschaft sowie aus dem
+Persönliches Umfeld:
 
-beruflichen Umfeld.
+Die eigene Person, Lebensumstände, Herkunft und Wohnort, Ausbildung und etwaige berufliche Vorbildung.
 
-Touristische Besonderheiten des Sprachraumes der Zielsprache.
+Berufliches Umfeld:
 
-Themen mit vorwiegendem Bezug auf Österreich.
+Verschiedene Arten von Beherbergungsbetrieben;
 
-Kulturleben.
+Kunden- und Gästebetreuung im Hotel (Empfang, Informationen über Hoteleinrichtungen an der Rezeption; Reservierungen;
 
-Themen mit vorwiegendem Bezug auf internationale Aspekte in den Bereichen Kultur und Gesellschaft.
+Unterhaltungsprogramme; usw.);
 
-Themen mit vorwiegendem Bezug auf soziale und ökologische
+Lebenslauf, Bewerbungsschreiben, Bewerbungsgespräch;
 
-Gegenwartsprobleme und deren Lösungsversuche.
+Berufe in Hotellerie und Tourismus;
 
-Wirtschaftsräume, internationale Organisationen.
+Ferienorte;
 
-Wirtschaft und Politik des Sprachraumes der Zielsprache.
+Fachtexte aus dem Bereich des Tourismus.
 
-Aktuelle Themen.
+- 2. Semester:
 
-Standardsituationen der beruflichen Praxis.
+Persönliches Umfeld:
 
-Restaurant, Gastronomie, Rezeption, Reisebüro,
+Vorlieben und Abneigungen;
 
-Tourismusorganisationen.
+aktuelle Themen.
 
-Standardformen der Tourismuskorrespondenz - Fallbeispiele aus der
+Berufliches Umfeld:
 
-beruflichen Praxis.
+Verschiedene Arten von Gastronomiebetrieben;
 
-Fallbeispiele - Dienstleistungen, Büro.
+Gästebetreuung im Restaurant;
 
-Fallbeispiele - Public Relations, Marketing.
+Speisen und korrespondierende Weine;
 
-Sprachstrukturen:
+Spezialitäten der österreichischen Küche und der Küche des Ziellandes;
 
-Die für die Kommunikationsthemen erforderlichen Strukturen.
+Essgewohnheiten der Gäste aus dem Kulturkreis der Zielsprache;
 
-Fachsprache (Wort- und Phrasenschatz).
+Standardfälle der Hotelkorrespondenz;
+
+Fachtexte aus dem Bereich des Tourismus.
+
+- 3. Semester:
+
+Persönliches Umfeld:
+
+Erfahrungen in der Sommerpraxis; persönliche und berufliche Ziele.
+
+Berufliches Umfeld:
+
+Ausgewählte österreichische Städte (Sehenswürdigkeiten, touristisches Angebot);
+
+Besichtigungsprogramme;
+
+Österreichische Feriendestinationen und Feriendestinationen des Ziellandes;
+
+Kunden im Reisebüro; Reisearrangements;
+
+Flug-, Bahn- und Schiffsverbindungen;
+
+Typische Verhaltensweisen der Gäste des Ziellandes;
+
+Standardfälle der Reisebürokorrespondenz;
+
+Fachtexte aus dem Bereich des Tourismus;
+
+Fallbeispiele und Geschäftsfälle aus der beruflichen Praxis.
+
+- 4. Semester:
+
+Persönliches Umfeld:
+
+Aktuelle Ereignisse aus den Bereichen Kultur, Wirtschaft, Gesellschaft, Politik und Ökologie.
+
+Berufliches Umfeld:
+
+Urlaubsmotive und -arten;
+
+Österreich als Destination für bestimmte Urlaubsarten;
+
+Entwicklungen und Tendenzen in der Tourismus- und Freizeitwirtschaft;
+
+Standardfälle aus dem Bereich Kongressorganisation;
+
+Kongressprogramme, Einladungen;
+
+Touristisches Zahlenmaterial;
+
+Fachtexte aus dem Bereich des Tourismus;
+
+Fallbeispiele und Geschäftsfälle aus der beruflichen Praxis.
 
 Schularbeiten:
 
-  - 1. bis 4. Semester: Je eine ein- oder zweistündige Schularbeit.
+1.-4. Semester: je eine ein- oder zweistündige Schularbeit.
 
-3. TOURISMUS UND MARKETING
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - die sozialen, wirtschaftlichen und ökologischen Wechselwirkungen zwischen touristischer Nachfrage und touristischem Angebot in typischen Touristenregionen erläutern können;
-
-- - über die Begrenztheit landschaftlicher und sozialer Ressourcen in touristischen Gebieten Bescheid wissen und Konflikte um ihre Nutzung und Verteilung analysieren können;
-
-- - die Bedeutung der Raumordnung zur Sicherung der Lebensqualität in Tourismusgebieten erläutern können;
-
-- - bereit sein, an der Gestaltung und Erhaltung des Lebensraumes verantwortungsbewusst mitzuwirken;
-
-- - die kulturelle, gesellschaftliche und wirtschaftliche Bedeutung des Tourismus verstehen und humane sowie ökologische Aspekte bei wirtschaftlichen Entscheidungen einbeziehen können;
-
-- - die Betriebe und Organisationen der Tourismus- und Freizeitwirtschaft auf Orts-, Landes- und Bundesebene sowie die internationalen Bezüge kennen;
-
-- - die Funktion des Marketings und dessen Aufgaben und Ziele in touristischen Betrieben und Organisationen kennen;
-
-- - Marketingstrategien entwickeln und anwenden können.
-
-Lehrstoff:
-
-Reiseinformationen. Tourismuszonen. Gesellschaftliche, politische und wirtschaftliche Entwicklungen (Ursachen, Wechselwirkungen mit dem Tourismus); Tourismusgebiete (natürliche und kulturelle Attraktivitätsfaktoren, Verkehrswege, Strukturveränderungen, touristische Grunddaten).
-
-Tourismus:
-
-Begriff; System, Entwicklung, Motive; Arten und Formen, Statistik. Voraussetzungen (Natur, Kultur, Infrastruktur und touristische Suprastruktur). Kulturelle, gesellschaftliche, wirtschaftliche und politische Bedeutung. Rechtsgrundlagen für den Tourismus in Österreich.
-
-Tourismuspolitik:
-
-Ziele, Träger, Maßnahmen.
-
-Raumordnung und Umweltpolitik für Tourismusgebiete. Betriebe und Einrichtungen der Tourismus- und Freizeitwirtschaft (Aufgaben und Ziele; Kooperation).
-
-Marketing touristischer Betriebe und Organisationen:
-
-Ziele, System, Instrumente.
-
-Marktforschung:
-
-Formen, Träger, Inhalte; Auswertung von Ergebnissen;
-
-Marktsegmentierung, Zielgruppenpolitik.
-
-Marketinginstrumente:
-
-Angebotsgestaltung und -anpassung.
-
-Preispolitik; Absatzmethode.
-
-Kommunikationspolitik:
-
-Public Relations; Verkaufsförderung; Werbung (psychologische Grundlagen, Gestaltungselemente; touristische Werbemittel). Medienauswahl.
-
-Zusammenarbeit der touristischen Marketingträger. Berufsbilder im Marketing.
-
-Territorialorganisationen des Tourismus (Aufgaben, Management).
-
-Marketing für touristische Teilmärkte:
-
-Kur- und Gesundheitstourismus (Trends, Rechtsgrundlagen, Kurort, Kurbetrieb, Einrichtungen).
-
-Städtetourismus (Besonderheiten, nachfragegerechte Aufbereitung des Angebots).
-
-Kurzreisen, Tagesausflugsverkehr.
-
-Beruflich motivierte Reisearten (Kongresse, Ausstellungen, Messen, Incentives).
-
-Neigungstourismus (Kultur, Sport, Hobbys; Cluburlaub).
-
-Neue Freizeittrends:
-
-Sanfter Tourismus, alternative Reiseformen; Freizeitzentren;
-
-Themenparks.
-
-Österreich:
-
-Demographische Strukturen und Prozesse, Mobilität und sozialer
-
-Wandel im Zusammenhang mit dem Tourismus.
-
-Stellung Österreichs im europäischen Tourismus; Einfluss des Tourismus auf die österreichische Volks- und Regionalwirtschaft.
-
-4. VERKEHR UND REISEBÜRO
+2.2. INFORMATIONS- UND OFFICEMANAGEMENT
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - die zur Untersuchung und Beurteilung von Tourismusgebieten notwendigen Informationen beschaffen, auswerten und darstellen können;
+- - den gegenwärtigen Stand der touristischen Informations- und Kommunikationstechnologie kennen und deren Einsatzmöglichkeiten in der Tourismus- und Freizeitwirtschaft abschätzen können;
 
-- - umfassende Informationen zur Reiseplanung und Reisedurchführung für die wichtigen Tourismusgebiete Österreichs, Europas und der übrigen Welt geben können;
+- - Standard-Software aus den Bereichen Textverarbeitung, Tabellenkalkulation, Datenbanken sowie Präsentation zur Lösung von Aufgaben der touristischen Berufspraxis einsetzen können;
 
-- - die Bedeutung des Verkehrs und der Reisebüros für den nationalen und internationalen Tourismus verstehen;
+- - selbstständig tourismusspezifische Textsorten formal und sprachlich richtig erstellen und gestalten können;
 
-- - die Aktivitäten der touristisch bedeutsamen Verkehrsunternehmungen und des Individualverkehrs sowie deren wirtschaftliche und rechtliche Voraussetzungen kennen;
+- - die aktuellen Mittel der Büro- und Kommunikationstechnologie einsetzen können;
 
-- - die betriebswirtschaftlichen Funktionen der Reiseunternehmungen und ihre Beziehungen zur gesamten Tourismusbranche kennen;
+- - Informationen beschaffen, analysieren, aufbereiten und sichern können;
 
-- - Arten, Planung, Durchführung und Verkauf gängiger Reiseprodukte kennen, einschlägige Tätigkeiten ausüben und branchenübliche Arbeitsmittel handhaben können;
+- - über Kenntnisse hinsichtlich Datenschutz und Urheberrecht verfügen;
 
-- - sich im Reiseverkehr rücksichtsvoll und umweltschonend verhalten.
-
-Lehrstoff:
-
-Reisebüro:
-
-Betriebsformen. Unternehmungen; Organisationen. Rechtsgrundlagen.
-
-Aufbauorganisation (Personal, technische und räumliche Ausstattung); Ablauforganisation (Beratung; Pauschalreisen (Vorbereitung, Kalkulation und Durchführung); Verkauf von Fahrausweisen, Versicherungen, Hotelgutscheinen; Schriftverkehr).
-
-Verkehr:
-
-Entwicklung, Formen.
-
-Österreichisches Verkehrswesen (Entwicklung, Einrichtungen, Unternehmungen, Organisation).
-
-Aktuelle Probleme der Verkehrspolitik. Bedeutung der Verkehrswirtschaft für den Tourismus und die Volkswirtschaft. Marketing von Verkehrsunternehmungen.
-
-Nationale und internationale Reisewege; touristische
-
-Verkehrsträger.
-
-Luftverkehr:
-
-Fluggeräte, Flughäfen (Standorte, Einrichtungen). Linien- und Charterflugverkehr, Fluggesellschaften, Flugrouten. Organisationen.
-
-Flugpläne und Tarife.
-
-Schiffsverkehr:
-
-Formen, Einrichtungen. Personenschifffahrt im Binnen- und Seeverkehr (Formen, Unternehmungen, Routen). Fahrpläne und Tarife.
-
-Straßenverkehr:
-
-Straßenwesen (Aufgaben in Österreich; Probleme der Planung, der Finanzierung, des Baues und der Erhaltung von Straßen). Kraftfahrlinien und Gelegenheitsverkehr. Organisationen im Straßenverkehr (Arten, Aufgaben, Leistungsangebot).
-
-Rechtsvorschriften.
-
-Eisenbahn:
-
-Streckennetz, Verkehrsstellen (Arten, Einrichtungen); Seilbahnen Österreichs. Angebote für den Tourismus. Fahrpläne und Tarife.
-
-EDV-unterstützte Übungen zu den Bereichen des jeweiligen Semesters.
-
-  - 5. BETRIEBS- UND VOLKSWIRTSCHAFT
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - grundsätzliche wirtschaftliche Zusammenhänge verstehen und deren Auswirkungen auf die Gesellschaft beurteilen können;
-
-- - die Rechtsformen von Unternehmungen, den Aufbau, die Leistungsfaktoren und die Leistungsbereiche von Betrieben, das Betriebsgeschehen einschließlich der Beziehungen des Betriebes nach außen kennen;
-
-- - die Arten und Aufgaben, den personellen Aufbau und die Betriebsabläufe von Tourismusbetrieben kennen;
-
-- - die unternehmerischen Funktionen, insbesondere im Hinblick auf Investitions- und Finanzierungsentscheidungen, die für die Betriebsführung bedeutsamen Rechtsvorschriften sowie die Grundsätze der Unternehmens- und Mitarbeiterführung kennen;
-
-- - betriebswirtschaftliche Probleme kritisch betrachten und Lösungsvorschläge selbständig erarbeiten können;
-
-- - die im Wirtschaftsleben üblichen Schriftstücke formulieren können;
-
-- - Kenntnisse über die Funktionsweise der nationalen und internationalen Wirtschaft erlangen und die Wechselwirkungen von Ökonomie und Ökologie verstehen;
-
-- - betriebswirtschaftliche Entscheidungen im volkswirtschaftlichen Zusammenhang verstehen;
-
-- - Medienberichte über Vorgänge in der österreichischen Volkswirtschaft und in der Weltwirtschaft verfolgen, deren Folgen für die Gemeinschaft und für den Einzelnen beurteilen und dazu kritisch Stellung nehmen können;
-
-- - wirtschaftspolitische Instrumente und Ziele des Tourismus kennen;
-
-- - sich des Wertes der Berufsarbeit und der Verantwortung des wirtschaftlich Tätigen bewusst sein.
+- - tourismusspezifische Projekte durchführen können.
 
 Lehrstoff:
 
-Gastgewerbliche Betriebe:
+- 1. Semester:
 
-Einteilung nach betrieblicher Leistung, Standort, Offenhaltezeit, Rechtsbeziehungen; Hilfsbetriebe. Personeller Aufbau. Räumliche Gliederung; Ausstattung der einzelnen Abteilungen (Klassifizierung; Mindestausstattung).
+Standardsoftware:
 
-Außenbeziehungen des gastgewerblichen Betriebes (Leistungen der Zulieferbetriebe, der Geldinstitute und Versicherungen, der Kammern und Behörden).
+Textverarbeitungsprogramm.
 
-Beherbergungsabteilung:
+Textgestaltung:
 
-Arbeitsaufgaben und -abläufe. Österreichische
+Richtlinien (Normen) der Texterstellung;
 
-Hotelvertragsbedingungen; Meldegesetz und Fremdenverkehrsstatistikverordnung. Brandschutz;
+Selbstständige Formulierung und Gestaltung inner- und
 
-Versicherungsschutz.
+außerbetrieblicher Schriftstücke;
 
-Verpflegungsabteilung:
+Rationelles Erstellen und Gestalten umfassender Dokumente.
 
-Arbeitsaufgaben und -abläufe; Kontrollsysteme. Organisation.
+Publishing:
 
-Verwahrungsvertrag.
+Einführung in ein Publishing-Programm;
 
-Kaufvertrag:
+Texteingabe und Verarbeitung unter Verwendung von Mustervorlagen
 
-Rechtsgrundlagen, Bestandteile, Form, Usancen; Abwicklung (Anbahnung, Abschluss, Lieferung; Zahlung). Vertragswidrige Erfüllung (Lieferung mangelhafter Ware; Liefer-, Annahme-, Zahlungsverzug); Schriftverkehr im Zusammenhang mit dem Kaufvertrag; Konsumentenschutz.
+inklusive Einbindung von Graphiken;
 
-Grundlagen der Wirtschaft:
+Druckgestaltung, Erstellen von Druckdateien.
 
-Bedarf, Bedürfnisse, Markt.
+- 2. Semester
 
-Wirtschaft, Wirtschaftssubjekt, Wirtschaftsobjekt.
+Standardsoftware:
 
-Volkswirtschaftlicher Kreislauf (Unternehmungen, Haushalte, Staat). Wirtschaftssektoren.
+Präsentationsprogramm.
 
-Unternehmung:
+Bildbearbeitung:
 
-Firma, Vollmachten in der Unternehmung.
+Grundlagen der digitalen Bildbearbeitung.
 
-Unternehmensgründung; Rechtsformen.
+Persönliches Informationsmanagement:
 
-Betrieb:
+Aufgaben- und Terminverwaltung;
 
-Betriebsarten; betriebliche Leistungsbereiche. Standortwahl.
+Formale und inhaltliche Richtlinien der elektronischen
 
-Beschaffung und Lagerung:
+Kommunikation.
 
-Beschaffung und Bereitstellung von Waren, Dienstleistungen und Investitionsgütern.
+- 3. Semester:
 
-Leistungserstellung:
+Standardsoftware:
 
-Produktion von Waren und Dienstleistungen; Produktionsfaktoren;
+Tabellenkalkulationsprogramme.
 
-Wirtschaftlichkeit; Rentabilität; Produktivität.
+Informationsanalyse:
 
-Personalbereich:
+Informationsrecherche und Informationsprüfung;
 
-Rechte und Pflichten des Mitarbeiters; Schriftverkehr (Bewerbung, Lebenslauf, Arbeitsvertrag, Kündigung; Arbeitszeugnis).
+Analyse und Verdichtung von Informationen;
 
-Personalbedarfsplanung, Beurteilung und Entlohnung.
+Datenschutz und Urheberrecht;
 
-Mitarbeiterführung (Bedürfnisstruktur der Mitarbeiter, Führungsstile, Motivation).
+Datensicherheit und Datensicherung.
 
-Geld und Währung:
+- 4. Semester:
 
-Geld (Funktionen, Geldmenge, Umlaufgeschwindigkeit, Geldwert, Wechselkurse). Österreichische Nationalbank.
+Standardsoftware:
 
-Preis:
+Datenbank.
 
-Markt und Preis; Preisbildung im Modell;
+Datenaustausch innerhalb eines Office-Paketes, zB Serienbriefe,
 
-Unternehmenszusammenschlüsse, wirtschaftliche Konzentration,
-
-wirtschaftspolitische Einflussnahme.
-
-Außenwirtschaftliche Verflechtungen:
-
-Zahlungsbilanz. Institutionen des internationalen Handels und Zahlungsverkehrs;
-
-Wirtschaftsgemeinschaften.
-
-Außenhandel:
-
-Arten; besondere Zahlungsarten; Risikoabsicherung; Incoterms,
-
-Zölle.
-
-Volkswirtschaftliche Gesamtrechnung:
-
-Kreislaufanalyse. Bruttosozialprodukt; Entstehung, Verwendung und Verteilung von Gütern, Dienstleistungen und Einkommen. Konjunktur- und Wachstumstheorie, Konjunktur- und Wachstumspolitik.
-
-Volkswirtschaftliche Gesamtziele:
-
-Wirtschaftswachstum, Zahlungsbilanzgleichgewicht, Geldwertstabilität, Einkommensgerechtigkeit, Budgetsanierung, Vollbeschäftigung.
-
-Wirtschaftspolitik und Wirtschaftssysteme:
-
-Wirtschaftsordnungen; Sozialpartnerschaft. Wechselbeziehung von Ökonomie und Ökologie. Träger und Instrumente der Wirtschaftspolitik; wirtschaftspolitische Maßnahmen.
-
-Öffentliche Wirtschaft:
-
-Staatswirtschaft, Staatshaushalt. Öffentliche Aufgaben und Ausgaben; öffentliche Verschuldung; Sozialpolitik; Steuerpolitik, Finanzausgleich.
-
-Volkswirtschaftliche Aspekte im Tourismus:
-
-Produktionsfaktoren im Tourismus; Besonderheiten nicht bepreister Faktoren (Umwelt). Kennziffern zur Tourismusentwicklung in Österreich und ihre Bestimmungsgrößen. Konzentrationserscheinungen im Tourismus. Fremdenverkehrsförderung. Wertschöpfung des Tourismus und ihre Berechnung.
-
-Finanzierung und Investition:
-
-Arten der Finanzierung. Investitionsplanung und -entscheidung;
-
-Investition und Vermögen (Arten, Funktionen); Investitionsrechnung.
-
-Unternehmensführung:
-
-Zielsetzung - Planung - Organisation - Disposition - Kontrolle;
-
-Managementkonzeptionen.
-
-  - 6. RECHNUNGSWESEN UND CONTROLLING
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - die Aufgaben des betrieblichen Rechnungswesens kennen;
-
-- - insbesondere für Tourismusbetriebe praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der Einnahmen- und Ausgabenrechnung und der doppelten Buchführung führen und unter Berücksichtigung der Umsatzsteuer verbuchen können;
-
-- - in einem Klein- oder Mittelbetrieb die Buchführung selbständig aufbauen und die Aufgaben des mittleren Managements im Bereich des betrieblichen Rechnungswesens ausführen können;
-
-- - selbständig Informationen der Betriebsstatistik verwerten können;
-
-- - budgetieren können;
-
-- - die Kostenrechnung als unternehmerisches Entscheidungsinstrument anwenden können;
-
-- - die personellen und organisatorisch-technischen Voraussetzungen und den Arbeitsablauf des Rechnungswesens sowie die Funktionen des Controlling und seine Zusammenhänge mit dem Rechnungswesen kennen;
-
-- - die in der betrieblichen Praxis bedeutsamen Vorschriften über die Bewertung des betrieblichen Vermögens und der Schulden sowie die Bilanzierungsgrundsätze und abgabenrechtlichen Vorschriften kennen und bei der Erstellung von Jahresabschlüssen von Einzelunternehmen praxisgerecht anwenden können;
-
-- - die wirtschaftlichen Rechenverfahren einschließlich der gastgewerblichen Kalkulation unter Berücksichtigung der einschlägigen Steuern und Abgaben sowie der Personalverrechnung durchführen können;
-
-- - Aufgaben der Finanzbuchführung und des Controlling mit Hilfe von Standardprogrammen lösen und die Ergebnisse präsentieren können.
-
-Lehrstoff:
-
-Wirtschaftliches Rechnen:
-
-Währungen und Kurse; gastgewerbliche Kalkulation.
-
-Grundlagen des Rechnungswesens:
-
-Begriff, Aufgaben und rechtliche Grundlagen; Buchführungssysteme
-
-(Überblick);
-
-Buchführungsvorschriften.
-
-System der doppelten Buchführung:
-
-Begriff und Merkmale; Konto; Konteneröffnung, Verbuchung von Geschäftsfällen, Kontenabschluss; Kontenarten, Kontenrahmen und Kontenplan; Bilanz und Erfolgsrechnung.
-
-Bücher der doppelten Buchführung (Journal, Hauptbuch, Hilfs- und Nebenbücher).
-
-Umsatzsteuer:
-
-System und gesetzliche Bestimmungen; Erfassung von Umsatzsteuer
-
-Verbuchung von Geschäftsfällen:
-
-Beleg und Belegwesen.
-
-Kontierung und Verbuchung laufender Geschäftsfälle; Summen- und Saldenbilanz; Kontierung von Belegen.
-
-Verbuchung von Geschäftsfällen im Hotel- und Gastgewerbe:
-
-Waren- und Leistungsverrechnung, Zahlungsverkehr. Hilfsaufzeichnungen und Nebenbücher in gastgewerblichen Betrieben.
-
-Einnahmenverbuchung im Gastgewerbe (Einnahmenarten; Einnahmenerfassung; Verbuchung von Zahlungen, Schecks, Hotelgutscheinen, Kreditkarten und Ausgangsrechnungen; Verbuchung von Fremdwährungseinnahmen).
-
-Steuern, Abgaben und Beiträge im Gastgewerbe.
-
-Erlösverbuchung im Gastgewerbe (Erlösarten; Erlöserfassung und Erlösverbuchung; Personalverpflegung; Eigenverbrauch).
-
-Rechnungswesen des Reisebüros:
-
-Erfassung und Verbuchung typischer Geschäftsfälle.
-
-Personalverrechnung:
-
-Abrechnung laufender Bezüge einschließlich gastgewerblicher Löhne, von Zulagen, Zuschlägen, Aufwandsentschädigungen und Sachbezügen; Lohnverbuchung; Abrechnung der lohnabhängigen Abgaben. Besonderheiten der Personalverrechnung im Hotel- und Gastgewerbe.
-
-Jahresabschluss:
-
-Waren- und Materialbewertung;
-
-Anlagenabschreibung;
-
-Bewertung von Forderungen und Verbindlichkeiten;
-
-Rückstellungen;
-
-Rechnungsabgrenzungen;
-
-Jahresabschluss der Einzelunternehmung.
-
-Bewertungsprobleme und steuerliche Investitionsbegünstigungen.
-
-Erlös- und Kostenrechnung:
-
-Begriffe; Kostenrechnungssysteme im Überblick; Aufgaben und Stellung im Rechnungswesen.
-
-Voll- und Teilkostenrechnung (Kostenarten-, Kostenstellen-, Kostenträgerrechnung); Kostendeckungsanalyse; Betriebsabrechnung.
-
-Controlling:
-
-Wesen, Aufgaben; Controlling-Regelkreis. Organisation des Controlling.
-
-Einnahmen- und Ausgabenrechnung:
-
-Rechtliche Bestimmungen, laufende Aufzeichnungen,
-
-Erfolgsermittlung.
-
-Steuern:
-
-Einteilung; Steuerermittlung (Steuererklärung, Betriebsprüfung),
-
-Steuerentrichtung.
-
-Bilanztheorie:
-
-Zweck und Arten der Bilanz; Bilanzierungsgrundsätze.
-
-Computerunterstütztes Rechnungswesen:
-
-Lösung einfacher Probleme der Büroorganisation und des Rechnungswesens unter Einsatz von Standard- bzw. Branchenprogrammen.
-
-EDV-Einsatz in der Finanzbuchführung (Eröffnung, Buchen von Geschäftsfällen, Verwaltung von Debitoren und Kreditoren, Fakturierung, Lagerverwaltung, Anlagenbuchführung, Monats- und Jahresabschluss anhand einer Belegsammlung; Auswertungen).
-
-EDV-Einsatz in der Kostenrechnung und im Controlling, insbesondere in gastgewerblichen Betrieben. Betriebsergebnisse (Berechnung; tabellarische und grafische Präsentation); Grundsätze der Finanzplanung und Budgetierung; Betriebsstatistik.
+Direct-mailing.
 
 Schularbeiten:
 
-  - 1. bis 4. Semester: Je eine ein- oder zweistündige Schularbeit.
+1.-4. Semester: je eine ein- oder zweistündige Schularbeit.
 
-  - 7. TEXTVERARBEITUNG UND PUBLISHING
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - unter Einsatz von Textverarbeitungsprogrammen mit Hilfe aktueller bürotechnischer Arbeitsmittel (zB Computer und dazugehörige Peripherie) Schriftstücke aus den verschiedenen berufsbezogenen und aus persönlichen Bereichen formal und sprachlich richtig selbständig gestalten können;
-
-- - das für die Berufspraxis nötige Organisationswissen über aktuelle Bürotechnologie und -kommunikation erwerben und entsprechende Aufgaben lösen können;
-
-- - auf elektronischem Weg Informationen beschaffen und weitergeben können;
-
-- - Gewandtheit im Erstellen und Gestalten von Schriftstücken (unter Beachtung der entsprechenden ÖNORMEN) erreichen.
-
-Lehrstoff:
-
-Zehnfinger-Tastschreiben aller Zeichen der Computertastatur.
-
-Textgestaltung. Einfache genormte und ungenormte Schriftstücke aus dem Bereich der beruflichen Praxis und aus dem persönlichen Bereich.
-
-Funktionen von Textverarbeitungsprogrammen. Schriftverkehr im Zusammenhang mit dem Kaufvertrag; Schriftverkehr mit Behörden; innerbetrieblicher Schriftverkehr. Serienbrieffunktion mit Selektionen. Direct Mailing.
-
-Verknüpfung von Textverarbeitungsprogrammen mit anderer Software (Datenbanken, Grafiken, Bildern, Tabellenkalkulationen uä.).
-
-Erstellung druckreifer Vorlagen unter Einbeziehung aller aktuellen technischen Möglichkeiten.
-
-Internet und andere aktuelle Informationstechnologien.
-
-Büroorganisation:
-
-Ablage, Kopieren, Postbearbeitung, Grundlagen und Einrichtungen der Telekommunikation. Entwicklungstendenzen im Bereich der Büroorganisation und -kommunikation.
-
-Datensicherheit und Datenschutz.
-
-Schularbeiten:
-
-  - 1. bis 4. Semester: Je eine ein- oder zweistündige Schularbeit.
-
-8. RECHT
+2.3. KOMMUNIKATION UND PRÄSENTATION
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - die für sein Privat- und Berufsleben bedeutsamen Rechtsvorschriften kennen und über die Wege der Rechtsdurchsetzung Bescheid wissen;
+- - die verschiedenen Kommunikationsebenen kennen;
 
-- - zur Lösung persönlicher und beruflicher Probleme politische und rechtliche Informationen beschaffen und auswerten können;
+- - Argumente, Gespräche und Präsentationen sowie Reden aufbauen, strukturieren und in unterschiedlichen Situationen praxisgerecht umsetzen können;
 
-- - touristisch relevante Rechtsgrundlagen kennen.
+- - zielgerichtete Verkaufs- und Konfliktgespräche führen können;
 
-Lehrstoff:
+- - sich auf den/die Partner/in einstellen können;
 
-Rechtsstruktur:
+- - sich der Bedürfnisse unterschiedlicher Zielgruppen bewusst sein;
 
-Arten des Rechts, Auslegung, Zugang zum Recht.
+- - eigene Stärken erkennen und einsetzen können;
 
-Gerichtsbarkeit (Instanzen, Gerichtsverfahren). Kontrolle der Staatsgewalt (Höchstgerichte, Volksanwaltschaft, Rechnungshof).
+- - angemessenes Feedback geben und annehmen können;
 
-Rechtliche Regelung der Tourismuskompetenz auf Bundes-, Länder- und Gemeindeebene.
+- - mit Lampenfieber und Redeangst umgehen können;
 
-Privatrecht:
-
-Personen-, Familien-, Erb-, Sachen-, Schuldrecht; Vertrags-,
-
-Schadenersatz-, Konsumentenschutzrecht.
-
-Gewerberecht:
-
-Gewerbeordnung; Einteilung der Gewerbe; Gewerbe im Tourismus;
-
-Berechtigungen; Antritt, Ausübung, Übergang, Endigung;
-
-Gewerbebehörden und Gewerbeverfahren.
-
-Arbeits- und Sozialrecht:
-
-Individuelles und kollektives Arbeitsrecht; Sozialversicherung.
-
-Handelsrecht:
-
-Kaufmann, Firmenbuch, Handelsgeschäfte, Handelskauf,
-
-Handelsgesellschaften.
-
-Spezielle rechtliche Bestimmungen im Tourismus:
-
-Reise- und Freizeitrecht; Veranstalter, Vermittler,
-
-Beherbergungsverträge.
-
-Rechtsfragen des touristischen Transports.
-
-Tourismusrelevantes Umweltrecht.
-
-Grundzüge des Strafrechts.
-
-Für den Tourismus relevante Rechtsnormen der Europäischen Union.
-
-9. BETRIEBSPRAKTIKUM
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - die in den Empfangs-, Beherbergungs- und Verpflegungabteilungen sowie in der Verwaltung und in den Hilfs- und Nebenbetrieben von Hotels, in Reisebüros, bei Reiseveranstaltern und in Tourismusorganisationen anfallenden praktischen und organisatorischen Arbeiten ausführen können;
-
-- - Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben selbständig erfüllen können und sich in ein Arbeitsteam einfügen.
+- - die geeigneten Präsentationsmedien auswählen und einsetzen können.
 
 Lehrstoff:
 
-Übungen aus Stoffgebieten der Pflichtgegenstände „Tourismus und Marketing”, „Verkehr und Reisebüro”, „Betriebs- und Volkswirtschaft”, „Rechnungswesen und Controlling” und „Textverarbeitung und Publishing” sowie der Pflichtgegenstände der jeweiligen Fachrichtung und des jeweiligen Ausbildungsschwerpunktes und der Fremdsprachen in Abstimmung mit dem Lehrstoff des jeweiligen Unterrichtsgegenstandes; branchenspezifische EDV-Programme.
-
-ERWEITERUNGSBEREICH
-
-a) Fachrichtungen
-
-FOOD AND BEVERAGE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - Speisen der heimischen und internationalen Küche unter Anwendung ernährungswissenschaftlicher Erkenntnisse sowie unter Berücksichtigung ergonomischer, hygienischer, umweltschonender und wirtschaftlicher Erfordernisse herstellen können;
-
-- - Speisen und Getränke fachlich einwandfrei servieren und Gäste bei der Speisen- und Getränkeauswahl beraten können;
-
-- - die Arbeitsabläufe im gesamten Food-and-Beverage-Bereich ergonomisch, technologisch und betriebswirtschaftlich planen, organisieren und gestalten können;
-
-- - alle erforderlichen Einrichtungen, Geräte und Maschinen rationell und sicherheitsbewusst handhaben können;
-
-- - Mitarbeiter ihrem Können und den betrieblichen Anforderungen entsprechend einsetzen können;
-
-- - sich der Bedeutung von Verantwortung, Ordnung, Sauberkeit und Hygiene und eines gepflegten Äußeren, guter Umgangsformen und der Bereitschaft zur Dienstleistung bewusst sein;
-
-- - alle Waren und Hilfsstoffe des Food-and-Beverage-Bereiches nach fachlichen, ökonomischen und ökologischen Kriterien einkaufen, lagern und mit Computerunterstützung verwalten können;
-
-- - die Bedeutung einer zeitgemäßen Ernährung für die Erhaltung der Gesundheit und Leistungsfähigkeit des Menschen kennen;
-
-- - die wesentlichen Bestandteile der Nahrung, handelsübliche Lebens- und Genussmittel, zeitgemäße Ernährungsformen sowie die gebräuchlichen Diätformen kennen;
-
-- - ein grundlegendes Wissen über Herkunft, Herstellung, Zusammensetzung, Einkauf, Lagerung, sachgemäße Behandlung, Service und gesetzliche Bestimmungen der im Food-and-Beverage-Bereich verwendeten Lebensmittel und Getränke haben.
-
-Lehrstoff:
-
-Küchenführung und -organisation, Ernährung:
-
-Betriebliche Einführung (Berufsbild, Hygienevorschriften, Unfallverhütung), Inventar und Ausstattung, Maschinen, Geräte und Geschirr (Handhabung und rationelle Pflege).
-
-Richtlinien für das Erstellen von Speisenfolgen, Menüarten. Vermittlung von Grundfertigkeiten, Garverfahren.
-
-Zubereitung von einfachen und mehrgängigen Speisenfolgen der heimischen und internationalen Küche, von nationalen und internationalen Spezialitäten.
-
-Bankettmenüs, A-la-carte-Gerichte, Buffets für spezielle Anlässe, Organisation und Durchführung von Arbeitseinsätzen.
-
-Ernährung und Gesundheit:
-
-Ernährungsverhalten, Funktion und Bestandteile der Nahrung, Stoffwechsel. Energie- und Nährstoffbedarf und Berechnung mit EDV-Unterstützung.
-
-Arten, Zusammensetzung, ernährungsphysiologische, volkswirtschaftliche und ökonomische Bedeutung und Handelsformen
-
-- - kohlehydratreicher Lebensmittel,
-
-- - der Fette,
-
-- - eiweißreicher Lebensmittel,
-
-- - vitamin- und mineralstoffreicher Lebensmittel,
-
-- - der Würz- und Genussmittel.
-
-Mengen- und Preiskalkulation mit EDV-Unterstützung.
-
-Behandlung von Lebensmitteln, Lebensmittelgesetz, Hygiene beim Umgang mit Lebensmitteln. Veränderung des Wertes der Nahrung durch Technologie und küchentechnische Einflüsse. Konservierung, Lebensmitteltechnologie.
-
-Kostformen für Gesunde und Kranke: Differenzierung nach Alter,
-
-Leistung und spezieller Belastungssituation.
-
-Gemeinschaftsverpflegung.
-
-Diät (Bedeutung, diätetische Behandlung häufiger Stoffwechselerkrankungen, Zivilisationskrankheiten). Folgen der Fehlernährung.
-
-Restaurant, Getränke:
-
-Berufsbild Restaurantfachkraft. Aufgabenbereiche der Mitarbeiter.
-
-Berufshygiene und Unfallverhütung. Inventar und Ausstattung
-
-(Auswahl, Handhabung; rationelle Pflege).
-
-Alkoholfreie Getränke:
-
-Wasser, Mineralwasser, Fruchtsäfte, Limonaden, Milch- und Milchmischgetränke, Kaffee, Tee, Kakao.
-
-Alkoholische Getränke:
-
-Alkoholarten. Bier. Österreichische Weine, Weinbau in Österreich, Traubensorten, Weinerzeugung und Weinbehandlung, Weingesetz. Branntweine und Liköre. Schaumweine, internationale Weine.
-
-Ausschankmethoden:
-
-Ausschankmaße, gesetzliche Bestimmungen, Kontrolleinrichtungen und Ausschankanlagen.
-
-Bar:
-
-Arten, Ausstattung und Inventar. Zubereitung und Service von
-
-Bargetränken.
-
-Tischkultur:
-
-Grundgedecke und erweiterte Gedecke.
-
-Service:
-
-Servierabläufe von der Begrüßung bis zur Verabschiedung des Gastes; Frühstücksservice, Getränkeservice. Mise-en-place-Arbeiten. Serviermethoden und -systeme; Mahlzeiten des Tages; rationelle Arbeitsabläufe; Service von erweiterten Speisenfolgen mit korrespondierenden Getränken; Frühstücksarten; Etagenservice; Kaffeehausservice. Restaurantservice und Gästebetreuung: Service von mehrgängigen Speisenfolgen der heimischen und internationalen Küche, von nationalen und internationalen Spezialitäten.
-
-Zubereitung und Fertigstellung von Speisen vor dem Gast entsprechend den zeitgemäßen Trends und Erfordernissen in der Gastronomie.
-
-Planung, Organisation und Durchführung von Bankett-, Buffet- und Catering-Veranstaltungen, Konferenzen und Seminaren.
-
-Kontrollsysteme in Gastronomiebetrieben:
-
-Bonsysteme, Abrechnung und Kontrolle mit EDV-Unterstützung.
-
-Angewandte Produktgestaltung und Verkaufspräsentation. Markt- und kostenorientierte Preisgestaltung für Speisen und Getränke mit EDV-Unterstützung.
-
-MANAGEMENT FÜR TOURISMUSORGANISATIONEN
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - Organisationsformen, Organisationsstrukturen und deren Bedeutung für die betrieblichen Abläufe kennen;
-
-- - mathematische Methoden als Grundlage für Entscheidungen und Problemlösungen kennen;
-
-- - die Notwendigkeit der Veränderung und Entwicklung von Organisationsstrukturen verstehen;
-
-- - die Fähigkeit besitzen, zu abstrahieren, zu analysieren und zu kombinieren, um Entscheidungen treffen und Probleme lösen zu können;
-
-- - die psychologischen und soziologischen Hintergründe menschlichen Verhaltens kennen;
-
-- - die Elemente und Systematik der verbalen und nonverbalen Kommunikation kennen und verstehen;
-
-- - die Bedeutung von Werthaltungen (Höflichkeit, Selbstbewusstsein und Einfühlungsvermögen) gegenüber Gästen, Mitarbeitern und Vorgesetzten als wesentliche Bestandteile einer Tourismuskultur erkennen;
-
-- - die situationsbedingt besten Methoden der Kommunikationstechniken wählen und anwenden können;
-
-- - Aufgaben in den Bereichen
-
-allgemeine Tourismusverwaltung, Reiseveranstaltung und -vermittlung,
-
-touristische Personenbeförderung,
-
-Organisation und Durchführung von Tagungen und Ausstellungen,
-
-Verwaltung von Freizeitanlagen
-
-unter Berücksichtigung wirtschaftlicher und sozialer Erwägungen sowie der Erfordernisse des Umweltschutzes selbständig lösen können;
-
-- - Projekte mit der Methode des Projektmanagements EDV-unterstützt planen, abwickeln und kontrollieren können.
-
-Lehrstoff:
-
-Organisation:
-
-Organisationsformen und -konzepte. Entwicklung und Änderungen von
-
-Organisationsstrukturen. Operations Research.
-
-Berufsbild und Anforderungen an den Organisator.
-
-Entscheidungsfindung.
-
-Einsatz des Computers in der Organisationsarbeit
-
-(Datenbanksysteme, Tabellenkalkulationen, Grafiken als Entscheidungshilfen für die Unternehmensführung).
+- 1. Semester:
 
 Kommunikation:
 
-Kommunikationsformen; Grundregeln der Kommunikation; individuelles
+Ebenen und Grundregeln;
 
-Gesprächsverhalten.
+Wirkung von Sprache und Körpersprache;
 
-Schriftliche Kommunikation; Kommunikation am Telefon.
+Stimm- und Atemtechnik;
 
-Die Rede (rhetorische Grundkenntnisse, Rahmenbedingungen, Vorbereitung, Sprechtechnik, Körpersprache, Handhaben technischer Einrichtungen).
+Anwendung gängiger Kommunikationstheorien;
 
-Präsentationen (Grundtechniken, Vorbereitung und Einsatz technischer Einrichtungen).
+Kommunikation mit Gruppen (Diskussionsführung).
 
-Diskussion (Arten, Leitung, Moderation).
+Gesprächsführung:
 
-Interview (Organisation und Leitung von Gruppeninterviews).
+Verkaufs- und Beschwerdegespräch.
 
-Verhandlungs- und Argumentationstechnik (Vorbereitung, Verhandlungsstrategien, Argumentationsarten, Frage- und Abschlusstechnik).
+- 2. Semester:
 
-Public Relations und Öffentlichkeitsarbeit (Zielgruppenanalyse, Rahmenbedingungen, Zusammenarbeit mit den Medien).
+Gesprächsführung:
 
-Übungen mit Tonband- und Videoanalyse.
+Vorbereitung, Strukturierung (Gesprächsformen, Gesprächsführung, Argumentationsaufbau); Gesprächsführung in schwierigen Situationen (zB Konflikte erkennen, bearbeiten und lösen, Umgang mit Stress und Ärger).
 
-Konferenztechnische Einrichtungen und Ausstattung von
+Präsentation:
 
-Seminarräumen.
+Arten;
 
-Touristisches Management:
+Sprech- und Redetechnik, Planung und Aufbau einer Rede,
 
-Tourismus und Umwelt.
+rhetorische Mittel, Medieneinsatz;
 
-Tourismus der Region:
+Kreative Arbeitstechniken;
 
-Sehenswürdigkeiten und Veranstaltungen. Probeführungen.
+Vorbereitung, Aufbau, Visualisierung, Durchführung und Nachbereitung einer Präsentation;
 
-Tourismusbüro:
+Situations- und zielgruppenangepasste Präsentationstechniken;
 
-Örtliche und regionale Informationen.
+Rolle der Präsentatorin/des Präsentators, persönliche Wirkung der Präsentatorin/des Präsentators (Selbstbild/Fremdbild), Präsentatorin/Präsentator und Publikum (Kontakt zum Publikum herstellen, Aufrechterhaltung von Aufmerksamkeit, Umgang mit Fragen);
 
-Unternehmungen:
+Feedback geben und annehmen;
 
-Beispiele aus der örtlichen und regionalen Freizeitwirtschaft.
+Selbstpräsentation (Bewerbungsgespräch).
 
-Informationsmittel:
+- 3. TOURISMUS, WIRTSCHAFT UND RECHT
 
-Österreichische Kursbücher.
-
-Ausländische Bahnfahrpläne, Flugpläne, Tarife. Touristik- und Airline-Software.
-
-Tourismus-Geographie:
-
-Gängige Destinationen, Reiseverkehrsmittel, Routen.
-
-Reiseleitung:
-
-Arten, Anforderungen, Ausbildung. Technisch-organisatorische
-
-Aufgaben, Führungsaufgaben.
-
-Reisebüro:
-
-Leistungsprogramm. Erstellung touristischer Packages (Incentives, Erlebnisaufenthalte, Sport- und Kulturangebote) für Einzel- und Gruppenreisende.
-
-Counter (Beratungs- und Abschlusstechniken, Ausstellen von Reisedokumenten, Verrechnung, Nachbetreuung).
-
-Personal (Kollektivvertrag und Gehaltsermittlung).
-
-Touristikveranstaltungen:
-
-Besuch, Teilnahme, Auswertung.
-
-Tagungen, Seminare, Kongresse:
-
-Räume und Technik, Organisationsstruktur, Mitarbeiter, nationale
-
-und internationale Organisationen.
-
-Ausstellungen, Messen:
-
-Arten und Anlässe. Standortfaktoren, Infrastruktur,
-
-betriebswirtschaftliche Aspekte, Marketing.
-
-Tourismusmanagement:
-
-Rechtliche, organisatorische und finanzielle Grundlagen der örtlichen Tourismuspolitik. Integrationsaufgaben im Ort.
-
-Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
-
-  - b) Ausbildungsschwerpunkte
-
-LEBENDE FREMDSPRACHE
+3.1. TOURISMUS , MARKETING UND REISEBÜRO
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - einfache gehörte und gelesene Informationen aus dem privaten und beruflichen Bereich in der Zielsprache verstehen können;
+- - die kulturelle, gesellschaftliche und wirtschaftliche Bedeutung des Tourismus verstehen und humane sowie ökologische Aspekte bei wirtschaftlichen Entscheidungen einbeziehen können;
 
-- - die Zielsprache in Alltags- und Berufssituationen aktiv in Wort und Schrift - auch unter Verwendung von Kenntnissen, die in anderen Pflichtgegenständen erworben wurden - situationsgemäß anwenden können;
+- - die Betriebe und Organisationen der Tourismus- und Freizeitwirtschaft auf Orts-, Landes- und Bundesebene sowie die internationalen Vernetzungen kennen;
 
-- - das nach einem gegebenen Kriterium Wesentliche eines berufsrelevanten fremdsprachigen Textes in deutscher Sprache wiedergeben können;
+- - gesellschaftliche Entwicklungen und deren Auswirkungen auf die Tourismuswirtschaft erkennen können;
 
-- - politische, wirtschaftliche, ökologische, soziale und kulturelle Gegebenheiten jener Länder kennen, in denen die Zielsprache gesprochen wird, soweit sie für die Kommunikation im Alltags- und Berufsleben relevant sind;
+- - die Funktionen des Marketings in touristischen Betrieben und Organisationen verstehen und die Vorteile und Notwendigkeit von Kooperationen erkennen;
 
-- - gängige Fragen über österreichische Verhältnisse in der Zielsprache beantworten und Vergleiche mit dem Kulturkreis der Zielsprache anstellen können;
+- - die Methoden des Marketings anwenden können;
 
-- - Hilfsmittel für die Sprachübertragung handhaben können;
+- - die Themen der aktuellen Tourismusdiskussion kennen, fähig sein sich eine eigene Meinung zu bilden und Standpunkte zu vertreten;
 
-- - Geschäftskorrespondenz in der Zielsprache verstehen und ins Deutsche übertragen können;
+- - kundenorientiert denken können;
 
-- - Wirtschaftsvokabular und -phraseologie der Zielsprache situationsgemäß in Wort und Schrift anwenden können.
+- - im Verkaufsgespräch überzeugen können;
+
+- - die Rechtsstellung der Beteiligten beim Vertrieb von touristischen Leistungen verstehen;
+
+- - fachbezogene aktuelle Online-Reservierungs- und Buchungssysteme bedienen können;
+
+- - Konzentrationsprozesse und Konzernbildung in der Touristik-Branche verstehen;
+
+- - die touristisch bedeutsamen Verkehrsunternehmen und –mittel sowie deren wirtschaftliche und rechtliche Voraussetzungen kennen;
+
+- - die Unternehmen der Reisewirtschaft kennen und nutzen und ihre Beziehungen zur Tourismusbranche verstehen;
+
+- - die Reisewirtschaft nach sozialen und ökologischen Gesichtspunkten bewerten können;
+
+- - Reiseangebote erstellen, kalkulieren und verkaufen können.
 
 Lehrstoff:
 
-Kommunikationsthemen:
+- 1. Semester:
 
-Einfache Situationen aus dem Alltag und aus dem Beruf.
+Tourismus:
 
-Sachverhalte aus dem Leben in der Gemeinschaft sowie aus dem beruflichen Umfeld.
+System Tourismus und Marketing, Begriffsbestimmungen;
 
-Tourismus einschließlich Abwicklung von Geschäftsfällen. Politische, wirtschaftliche, ökologische, soziale und kulturelle Themen. Arbeitswelt.
+Kulturelle und wirtschaftliche Bedeutung des Tourismus, Nachhaltigkeit;
 
-Berufsspezifische und aktuelle Themen.
+Voraussetzungen für das touristische Angebot;
 
-Sprachstrukturen:
+Umfeldfaktoren;
 
-Die für die Kommunikationsthemen erforderlichen Strukturen.
+Entwicklung des Tourismus, Statistik;
 
-Fachsprache (Wort- und Phrasenschatz).
+Tourismussubjekt, Reisemotive, Konsumtrends;
+
+Betriebe und Einrichtungen der Tourismus- und Freizeitwirtschaft;
+
+Tourismusorganisationen in Österreich;
+
+Tourismuspolitik;
+
+Rechtsgrundlagen.
+
+- 2. Semester:
+
+Reiseorganisation:
+
+Incoming und Outgoing;
+
+Reiseveranstalter, Reisemittler;
+
+Rechtsgrundlagen;
+
+Arbeitsabläufe, Kundenberatung.
+
+- 3. Semester:
+
+Marketing:
+
+Instrumente, Strategien, Ziele;
+
+Marktforschung, touristische Quellmärkte;
+
+Markenentwicklung;
+
+Gestaltung und Vermarktung touristischer Angebote.
+
+- 4. Semester
+
+Salestechniken und moderne Marketingtechniken, E-Business; Marketing für touristische Teilmärkte wie Gesundheits-, Städte- und Neigungs- und Kongresstourismus.
+
+Spezifische Fallbeispiele.
+
+3.2. BETRIEBS- UND VOLKSWIRTSCHAFT
+
+Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen
+
+- - sich der Bedeutung wirtschaftlicher Vorgänge und Zusammenhänge, ihrer Komplexität und ihrer Auswirkungen auf die Gesellschaft eines Landes bewusst sein;
+
+- - Ziele, Struktur, Aufbau und Ablauforganisation touristischer Betriebe kennen;
+
+- - sich der Bedeutung der Betriebe der Tourismus- und Freizeitwirtschaft für die Wirtschaft bewusst sein;
+
+- - unternehmerische Funktionen im Hinblick auf Investition, Finanzierung, Unternehmensgründung und Unternehmensführung kennen;
+
+- - unternehmens- sowie betriebsorientiert denken und entscheiden können;
+
+- - die Grundsätze der Mitarbeiterinnen- und Mitarbeiterführung sowie des Qualitätsmanagements anwenden können;
+
+- - Instrumente der Personalpolitik und ihre Bedeutung für die Unternehmensführung kennen und verstehen;
+
+- - den Wert der beruflichen Tätigkeit und die soziale Verantwortung der wirtschaftlich tätigen Menschen in enger Verbindung mit den Grundsätzen der modernen Menschen- und Unternehmensführung verstehen;
+
+- - sich der Wechselwirkung von innerbetrieblichen und außerbetrieblichen Leistungsfaktoren auf die Unternehmensführung bewusst sein;
+
+- - die politische und wirtschaftliche Bedeutung der Europäischen Union für Österreich kennen;
+
+- - themenrelevante Medienberichte analysieren und kritisch beurteilen können;
+
+- - sich praxisgerecht bewerben können.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Grundlagen der Wirtschaft:
+
+Wirtschaftsstruktur, -kreislauf und Wirtschaftssektoren;
+
+Leistungsbereiche der Wirtschaft;
+
+Grundbegriffe der Betriebswirtschaft.
+
+Spezielle Dienstleistungsbetriebe:
+
+Versicherung;
+
+Banken.
+
+Tourismus- und Freizeitwirtschaft:
+
+Angebot und Nachfrage im Tourismus;
+
+Betriebsformen des Gastgewerbes (Betriebsarten und -formen, Einteilung der Betriebe, Ausstattung).
+
+- 2. Semester:
+
+Organisation von Hotels (Ferienhotellerie – Stadthotellerie, österreichische und internationale Hotelgruppen; Beherbergung, Verpflegung, Verwaltung, Nebenbetriebe und andere Dienstleistungen; Ausstattungsrichtlinien, Klassifizierung); Hotelvertragsbedingungen.
+
+Kaufvertrag:
+
+Rechtsgrundlagen, Abschluss, Erfüllung – Nichterfüllung,
+
+Vertragsgestaltung;
+
+Konsumentenschutz.
+
+Inner- und außerbetriebliche Kontrollinstrumente.
+
+Vorbereitung auf die Berufstätigkeit:
+
+Richtige Bewerbung, Stellenauswahl, Rechte und Pflichten von Areitgebern und Arbeitnehmer/innen, Mitarbeiterinnen- und Mitarbeitergespräch, Unfallverhütung.
+
+- 3. Semester:
+
+Unternehmen:
+
+Gründung, Rechtsformen, Finanzierung und Investition. Unternehmensführung (Organisationsentwicklung, Qualitätsmanagement, Projektmanagement, Personalmanagement, Kooperation und Konzentration);
+
+Unternehmensbewertung, Feasibility Studies;
+
+Bewertung, Sanierung;
+
+Formen der Veranlagung.
+
+- 4. Semester:
+
+Volkswirtschaft:
+
+Grundbegriffe, Ziele, Gesamtrechung;
+
+Wirtschaftliche Entwicklung;
+
+Direkte und indirekte Wertschöpfung;
+
+Außenwirtschaft und Zahlungsbilanz;
+
+Geld und Währung;
+
+Wirtschafts-, Budget- und Sozialpolitik.
+
+3.3. RECHNUNGSWESEN UND CONTROLLING
+
+Bildungs- und Lehraufgabe
+
+Die Schülerinnen und Schüler sollen
+
+- - die Aufgaben des betrieblichen Rechnungswesens kennen;
+
+- - die wirtschaftlichen Rechenverfahren einschließlich der Kalkulationen in Betrieben der Tourismus- und Freizeitwirtschaft durchführen sowie die Finanzbuchführung und Kostenrechnung in einem Klein- und Mittelbetrieb aufbauen können;
+
+- - die Systeme und Methoden der für Betriebe der Tourismus- und Freizeitwirtschaft spezifischen Kostenrechnung kennen und diese als unternehmerisches Entscheidungsinstrument anwenden können;
+
+- - die internationalen und österreichischen Standards der Abrechnung von Betrieben der Tourismus- und Freizeitwirtschaft kennen und anwenden können;
+
+- - die in der betrieblichen Praxis bedeutsamen Vorschriften über die Bewertung des betrieblichen Vermögens und der Schulden sowie die Bilanzierungsgrundsätze und abgabenrechtlichen Vorschriften kennen und in einfachen Beispielen anwenden können;
+
+- - die Bilanz sowie die Veränderungen der Bilanz auf Grund von Geschäftsfällen darstellen sowie Bilanzen analysieren und interpretieren können;
+
+- - die Personalverrechnung unter Berücksichtigung tourismusspezifischer Entlohnungsformen in einfacher Form durchführen können;
+
+- - die Aufgaben und Funktionen des operativen und strategischen Controlling kennen und Instrumente des operativen Controlling in Grundzügen anwenden können;
+
+- - eine einfache Budgetplanung für einen Betrieb der Tourismus- und Freizeitwirtschaft durchführen können;
+
+- - die für Betriebe der Tourismus- und Freizeitwirtschaft wesentlichen Steuern in Grundzügen kennen und verbuchen können.
+
+Lehrstoff:
+
+- 1. Semester:
+
+Grundlagen des Rechnungswesens.
+
+System der doppelten Buchführung:
+
+Bilanz, Bilanzzerlegung, Eröffnung, Verbuchung und Abschluss von Konten, Kontenrahmen und Kontenplan, Bilanz- und Erfolgsrechnung; Veränderungen der Bilanz.
+
+Erfassung und Verbuchung branchentypischer Geschäftsfälle mit Umsatzsteuer auf Grund von Belegen.
+
+- 2. Semester:
+
+Grundaufzeichnungen.
+
+Personalverrechnung:
+
+Besonderheiten in Betrieben der Tourismus- und Freizeitwirtschaft;
+
+Lohn- und Gehaltsabrechnung für laufende und sonstige Bezüge;
+
+Verbuchung der Löhne und Gehälter sowie Sozialabgaben.
+
+- 3. Semester:
+
+Jahresabschluss:
+
+Bewertung und Verbuchung des Vermögens und der Schulden; Jahresabschluss von Einzelunternehmen und Personengesellschaften.
+
+Theorie der Bilanz einschließlich internationaler Bewertungsvorschriften in Grundzügen.
+
+- 4. Semester:
+
+Kostenrechnung in Betrieben der Tourismus- und Freizeitwirtschaft:
+
+Voll- und Teilkostenrechnung; Direct-Costing;
+
+Kalkulationen;
+
+Abrechnungssysteme.
+
+Steuer und Abgaben:
+
+Gewinnabhängige und betriebliche Steuern und Abgaben in Grundzügen;
+
+Zusammenarbeit mit dem/der Steuerberater/in (Steuererklärung, Steuerbescheid, Einkommenssteuerberechnung, Zahlungsplan).
+
+Controlling:
+
+Operatives und strategisches Controlling;
+
+Erfolgs- und Liquiditätsbudget;
+
+Analyse des Jahresabschlusses;
+
+Kennzahlen, Benchmarking.
 
 Schularbeiten:
 
-  - 1. bis 4. Semester: Je eine ein- oder zweistündige Schularbeit.
+1.-4. Semester: je eine ein- oder zweistündige Schularbeit.
 
-FREMDSPRACHEN UND WIRTSCHAFT
+3.4. RECHT
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - eine signifikante Steigerung seiner allgemeinen sowie der berufsspezifischen sprachlichen Kompetenz erreichen;
+- - die Grundprinzipien der österreichischen Bundesverfassung verstehen und deren Wert kennen;
 
-- - im Sinne einer effizienten und realitätsbezogenen Vorbereitung auf die berufliche Praxis seine geistige wie sprachliche Flexibilität, interkulturelle Sensibilität sowie adäquates Kommunikationsverhalten entwickeln;
+- - die in der öffentlichen Berichterstattung gängigen Begriffe aus der österreichischen Rechtspraxis erklären und in einschlägigen Diskussionen korrekt gebrauchen können;
 
-- - den Anforderungen einer multikulturellen Gesellschaft und eines internationalen Marktes gerecht werden;
+- - für das Berufs- und Privatleben bedeutsame Rechtsvorschriften in Grundzügen kennen und die Wege der Rechtsdurchsetzung und außergerichtlichen Streitbeilegung kennen und nutzen können;
 
-- - über besondere rhetorische Fertigkeiten verfügen; vor allem beim Auftreten und Sprechen in der Öffentlichkeit Selbstvertrauen, Sicherheit und Flexibilität zeigen;
-
-- - einen Sachverhalt mit dem Ziel einer wirksamen Präsentation aufbereiten können;
-
-- - sich verbal und nonverbal auf Gesprächspartner einstellen können;
-
-- - Gesprächsziele festlegen und realisieren können;
-
-- - über eine sichere Gesprächs- und Verhandlungsführung verfügen.
+- - die für Tourismusbetriebe relevanten rechtlichen Bestimmungen kennen und anwenden können.
 
 Lehrstoff:
 
-Darstellung österreichischer/regionaler Verhältnisse in der Zielsprache.
+- 3. Semester:
 
-Begrüßung, Betreuung und Verabschiedung ausländischer Gäste.
+Rechtsstruktur Österreichs:
 
-Service, Food and Beverage, Rezeption.
+Staatselemente; Staatsfunktionen; Staatsorgane;
 
-Freizeitanimation, Führungen.
+Stufenbau der Rechtsordnung.
 
-Kommunikationstechnologien und -medien:
+Österreichische Bundesverfassung.
 
-Telekommunikation (Telefon, Telex, Telefax, E-mail); elektronische
+Gesetzgebung.
 
-Text- und Datenverarbeitung (exemplarische Anwendung im Rahmen von berufsspezifischen Fallbeispielen).
+Gerichtsbarkeit und Mediation.
 
-Präsentation von Datenmaterial.
+Verwaltung.
 
-Public Relations: Materialien und Strategien (Beispiele aus der beruflichen Praxis).
+Europäische Union.
 
-Wirtschaftssprache:
+Völkerrecht:
 
-Informations- und Datentransfer (orientiert an der beruflichen Praxis).
+Abschluss und Wirkung von internationalen Abkommen;
 
-Inhaltsadäquate Übertragung fremdsprachlicher Texte in die Muttersprache.
+Internationale Organisationen;
 
-Erstellung von Kurzberichten und Protokollen in der Muttersprache bzw. in Fremdsprachen.
+Friedenssicherung.
 
-Interpretation und Präsentation von graphischem und statistischem Datenmaterial.
+Strafrecht:
 
-Simulationen aus Kernbereichen der beruflichen Praxis.
+Allgemeine Grundsätze; Strafzweck; vorbeugende Maßnahmen; Diversion.
 
-Fremdsprache und Pflichtpraktikum:
+- 4. Semester:
 
-Intensive fremdsprachliche Vorbereitung des Praktikums. Das Gesamtstundenausmaß ist je zur Hälfte auf zwei lebende Fremdsprachen aufzuteilen.
+Allgemeines Privatrecht:
 
-Schularbeiten:
+Personen-, Familien-, Erb-, Sachen-, Vertrags- und Schadenersatzrecht;
 
-1 bis 4. Semester: Je eine ein- oder zweistündige Schularbeit.
+Konsumentenschutzrecht.
 
-HOTELMANAGEMENT
+Handelsrecht.
 
-Bildungs- und Lehraufgabe:
+Arbeits- und Sozialrecht:
 
-Der Schüler soll
+Individuelles und kollektives Arbeitsrecht;
 
-- - Aufgaben der Planung, Organisation, Finanzierung und Kontrolle in Verpflegungs- und Beherbergungsbetrieben unter verantwortungsbewusster Beachtung der ökonomischen und ökologischen Grundsätze selbständig lösen können;
+Sozialversicherung;
 
-- - die Grundsätze der Mitarbeiterführung in den betrieblichen Bereichen anwenden können.
+Arbeitslosenversicherung;
 
-Lehrstoff:
+Arbeits- und Sozialgerichtsbarkeit.
 
-Gastronomie und Umwelt:
+Gewerberecht:
 
-Food and Beverage-Management, Produktionsplanung, Auswahl, wirtschaftlicher Einkauf und Kontrolle der Betriebsausstattung. Umweltfreundliche Ver- und Entsorgungskonzepte unter Berücksichtigung der gesetzlichen Grundlagen.
+Arten der Gewerbe, Gewerbe im Tourismus, Zugangsvoraussetzungen;
 
-Housekeeping:
+Antritt und Ausübung eines Gewerbes;
 
-Haus- und Sicherheitstechnik. Umweltschutzbestimmungen,
+Behörden und Verfahren.
 
-Dienstplangestaltung.
+Vereinsrecht.
 
-Front Office:
+Insolvenzrecht:
 
-Management des Gästekontakts und aktiver Verkauf.
+Ausgleich; Konkurs.
 
-Geschäftsanbahnung, Guest-History;
+- 4. BERUFSFELDSPEZIFISCHE ALTERNATIVE PFLICHTGEGENSTANDSBEREICHE
 
-Check-in-Check-out-Kontrollsysteme.
+4.1. GASTRONOMIE UND HOTELLERIE
 
-Angewandtes Finanzmanagement:
+Bildungs- und Lehraufgabe
 
-Finanzplanung, Budgetierung, Investitionsplanung, -analyse,
+Die Schülerinnen und Schüler sollen
 
--entscheidung. Verhalten gegenüber Finanzierungspartnern.
+- - Serviceabläufe im Restaurant sowie im Outdoor und Indoor Catering planen, organisieren und betriebswirtschaftlich rationell umsetzen können;
 
-Veranstaltungsmanagement:
+- - den Gast fachlich kompetent beraten und betreuen können;
 
-Ferien-, Kur- und Stadthotellerie.
+- - die für die Beratung der Kunden und den Verkauf notwendigen Kenntnisse über Getränke haben;
 
-Betriebsgründung:
+- - über ein fundiertes Basiswissen für die Vor- und Zubereitung von Speisen verfügen;
 
-Gründung gastronomischer Betriebe (Pachtbetrieb, Franchising).
+- - Speisenfolgen unter Zugrundelegung ernährungsphysiologischer Grundsätze planen können;
 
-Unternehmensführung:
+- - Arbeitsabläufe organisatorisch richtig und nach gültigen Hygienestandards durchführen können;
 
-Interpretation von Kennzahlen und Controlling.
+- - Aufgaben in Eigenverantwortung sowohl selbstständig als auch im Team durchführen können;
 
-Kontrollwesen (arbeitsrechtliche, technische und innerbetriebliche Aspekte).
+- - qualitätsbewusst einkaufen und die Lagerführung adäquat durchführen können;
 
-Kooperation in der Hotellerie und Gastronomie (Ziele und Formen).
-
-Strategisches Personalmanagement:
-
-Planung, Auswahl, Schulung und Motivation.
-
-Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
-
-TOURISTISCHES MANAGEMENT
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- Aufgaben in den Bereichen
-
-allgemeine Tourismusverwaltung, Reiseveranstaltung und -vermittlung,
-
-touristische Personenbeförderung,
-
-Organisation und Durchführung von Tagungen und Ausstellungen,
-
-Verwaltung von Freizeitanlagen
-
-unter Berücksichtigung wirtschaftlicher und sozialer Erwägungen sowie der Erfordernisse des Umweltschutzes selbständig lösen können;
-
-- - Projekte mit der Methode des Projektmanagements EDV-unterstützt planen, abwickeln und kontrollieren können.
+- - die Arbeitsabläufe unter Berücksichtigung ökologischer und ökonomischer Gesichtspunkte organisieren können.
 
 Lehrstoff:
 
-Tourismus und Umwelt.
+- 1. Semester:
 
-Tourismus der Region:
+Berufsbild der Restaurantfachfrau/des Restaurantfachmannes; Berufsbild der Köchin/des Koches, Küchenbrigaden.
 
-Sehenswürdigkeiten und Veranstaltungen. Probeführungen.
+Hygienerichtlinien im Betrieb.
 
-Tourismusbüro:
+Unfallverhütung und Brandschutz.
 
-Örtliche und regionale Informationen.
+Einrichtung und Inventar;
 
-Unternehmungen:
+Mise en place.
 
-Beispiele aus der örtlichen und regionalen Freizeitwirtschaft.
+Einkauf und Küchenorganisation.
 
-Informationsmittel:
+Küchentechnische Vorbereitungsarbeiten;
 
-Österreichische Kursbücher.
+Grundfertigkeiten und Grundzubereitungsarten;
 
-Ausländische Bahnfahrpläne, Flugpläne, Tarife. Touristik- und Airline-Software.
+Zubereitung von nationalen und internationalen Speisen auch unter
 
-Tourismus-Geographie:
+Berücksichtigung saisonaler und regionaler Schwerpunkte und
 
-Gängige Destinationen, Reiseverkehrsmittel, Routen.
+aktueller Trends.
 
-Reiseleitung:
+Convenienceprodukte.
 
-Arten, Anforderungen, Ausbildung. Technisch-organisatorische
+Basiswissen über Ernährung und Getränke;
 
-Aufgaben, Führungsaufgaben.
+Geltende gesetzliche Bestimmungen für Herstellung, Verkauf und Ausschank von Getränken.
 
-Reisebüro:
+Manuelle Fertigkeiten für die Servierabläufe.
 
-Leistungsprogramm. Erstellung touristischer Packages (Incentives, Erlebnisaufenthalte, Sport- und Kulturangebote) für Einzel- und Gruppenreisende.
+- 2. Semester:
 
-Counter (Beratungs- und Abschlusstechniken, Ausstellen von Reisedokumenten, Verrechnung, Nachbetreuung).
+Hygienerichtlinien im Betrieb.
 
-Personal (Kollektivvertrag und Gehaltsermittlung).
+Unfallverhütung und Brandschutz.
 
-Touristikveranstaltungen:
+Einkauf und Küchenorganisation.
 
-Besuch, Teilnahme, Auswertung.
+Küchentechnische Vorbereitungsarbeiten;
 
-Tagungen, Seminare, Kongresse:
+Grundfertigkeiten und Grundzubereitungsarten;
 
-Räume und Technik, Organisationsstruktur, Mitarbeiter, nationale
+Zubereitung von nationalen und internationalen Speisen auch unter
 
-und internationale Organisationen.
+Berücksichtigung saisonaler und regionaler Schwerpunkte und
 
-Ausstellungen, Messen:
+aktueller Trends.
 
-Arten und Anlässe. Standortfaktoren, Infrastruktur,
+Convenience-Produkten.
 
-betriebswirtschaftliche Aspekte, Marketing.
+Basiswissen über Ernährung und Getränke;
 
-Tourismusmanagement:
+Geltende gesetzliche Bestimmungen für Herstellung, Verkauf und Ausschank von Getränken.
 
-Rechtliche, organisatorische und finanzielle Grundlagen der örtlichen Tourismuspolitik. Integrationsaufgaben im Ort. Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
+Mise en place.
 
-STÄDTETOURISMUS UND EVENTMANAGEMENT
+Servierarten und -systeme sowie tageszeitbezogene Servierabläufe;
+
+Manuelle Fertigkeiten für die Servierabläufe;
+
+Getränkeservice;
+
+Arbeiten am Tisch des Gastes.
+
+Buffet, Bankett und Catering.
+
+Tagungsbetreuung.
+
+- 3. Semester:
+
+Hygienerichtlinien im Betrieb.
+
+Unfallverhütung und Brandschutz.
+
+Einkauf und Küchenorganisation.
+
+Küchentechnische Vorbereitungsarbeiten;
+
+Grundfertigkeiten und Grundzubereitungsarten;
+
+Innovative Kochtechniken;
+
+Zubereitung von nationalen und internationalen Speisen auch unter
+
+Berücksichtigung saisonaler und regionaler Schwerpunkte und
+
+aktueller Trends.
+
+Convenienceprodukte.
+
+Mengen- und Wareneinsatzberechnung unter Nutzung aktueller
+
+Technologien.
+
+Basiswissen über Ernährung und Getränke;
+
+Geltende gesetzliche Bestimmungen für Herstellung, Verkauf und Ausschank von Getränken.
+
+Servierarten und -systeme sowie tageszeitbezogene Servierabläufe;
+
+Getränkeservice;
+
+Arbeiten am Tisch des Gastes.
+
+Gästebetreuung und aktiver Verkauf;
+
+Beschwerdemanagement.
+
+Buffet, Bankett und Catering.
+
+Arbeiten in der Bar.
+
+Verrechnung mit dem Gast.
+
+- 4. Semester:
+
+Hygienerichtlinien im Betrieb.
+
+Unfallverhütung und Brandschutz.
+
+Einkauf und Küchenorganisation.
+
+Küchentechnische Vorbereitungsarbeiten;
+
+Grundfertigkeiten und Grundzubereitungsarten;
+
+Innovative Kochtechniken;
+
+Zubereitung von nationalen und internationalen Speisen auch unter
+
+Berücksichtigung saisonaler und regionaler Schwerpunkte und
+
+aktueller Trends.
+
+Convenienceprodukte.
+
+Mengen- und Wareneinsatzberechnung unter Nutzung aktueller
+
+Technologien.
+
+Basiswissen über Ernährung und Getränke;
+
+Geltende gesetzliche Bestimmungen für Herstellung, Verkauf und Ausschank von Getränken.
+
+Servierarten und -systeme sowie tageszeitbezogene Servierabläufe;
+
+Getränkeservice;
+
+Arbeiten am Tisch des Gastes.
+
+Gästebetreuung und aktiver Verkauf;
+
+Beschwerdemanagement.
+
+Buffet, Bankett und Catering.
+
+Arbeiten in der Bar.
+
+4.2. TOURISMUSORGANISATIONEN
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - erfahren, dass der Wertewandel und die Urbanisierung in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führen;
+- - Organisationsformen, Organisationsstrukturen und deren Bedeutung für die betrieblichen Abläufe kennen;
 
-- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
+- - wissenschaftliche Methoden als Grundlage für Entscheidungen und Problemlösungen kennen;
 
-- - die kulturellen Traditionen und das Urlaubsverhalten von Gästen verschiedener Herkunftsländer kennen und diesen entsprechend begegnen können;
+- - die Notwendigkeit der Veränderung und Entwicklung von Organisationsstrukturen verstehen;
+
+- - die Bedeutung von Werthaltungen gegenüber Gästen, Mitarbeiterinnen und Mitarbeitern sowie Vorgesetzten als wesentlichen Bestandteil einer Tourismuskultur erkennen;
+
+- - die situationsbedingt besten Methoden der Kommunikationstechniken wählen und anwenden können;
+
+- - Aufgaben in den Bereiche allgemeiner Tourismusverwaltung, Organisation und Durchführung von Veranstaltungen und Verwaltung von Freizeitanlagen unter Berücksichtigung wirtschaftlicher und sozialer Erwägungen selbstständig lösen können;
 
 - - Handlungsstrategien und Programme für die Formen des urbanen Tourismus planen, entwickeln, vermitteln und durchführen können;
 
-- - sich in den verschiedenen Kulturbereichen (Darstellende und Bildende Kunst, Musik, Literatur, Malerei, Architektur) orientieren und eigene Standpunkte in Bezug auf die vielfältigen Erscheinungen des Kulturlebens entwickeln können;
+- - die Auswirkungen von Wertewandel und Urbanisierung in der Gesellschaft auf das Freizeitverhalten einschätzen können;
 
-- - die Bedeutung von Werthaltungen (Höflichkeit, Selbstbewusstsein und Einfühlungsvermögen) gegenüber dem Gast als wesentliche Bestandteile einer Tourismuskultur erkennen.
+- - touristische Veranstaltungen planen und durchführen können.
 
 Lehrstoff:
 
-Städtetourismus:
+- 1. Semester:
 
-Entwicklung, Strukturmerkmale und Perspektiven, Rahmenbedingungen und Erreichbarkeit, Zielgruppen und Reisemotive, touristisches, kulturelles und freizeitmäßiges Potential von Städten, Erstellung touristischer Städtepackages, Stadtführungen.
+Organisation:
 
-Tourismus in österreichischen, europäischen und außereuropäischen Städten:
+Grundlagen der Organisationsentwicklung;
 
-Regions- und Länderprofile, Kultur und Brauchtum, regionale Küche, natürliche und künstliche Attraktionen, touristische Packages und Stadtführungen, Betreuung österreichischer und ausländischer Gäste.
+Organisationsstrukturen im Tourismus (Aufbau-, Ablauforganisation);
 
-Geschäftstourismus:
+Bedeutung der Organisationskultur;
 
-Bedeutung und Entwicklung, Angebote, Zielgruppen und Infrastruktur, Arten des Geschäftstourismus (Kongress-, Tagungs- und Seminartourismus, Incentives, Messe- und Ausstellungstourismus).
+Führungskonzepte.
 
-Veranstaltungsorganisation:
+Verhandlungstechnik und PR:
 
-Zielsetzung, Planung und Durchführung, Finanzierung, Public
+Verhandlungs- und Argumentationstechnik (Vorbereitung, Verhandlungsstrategien, Argumentationsarten, Frage- und Antworttechnik);
 
-Relations, Erfolgskontrolle.
+- 2. Semester:
 
-Kulturtourismus:
+Verhandlungstechnik und PR:
 
-Bedeutung und Entwicklung, Angebote und Zielgruppen, Arten des Kulturtourismus (Event- und Festivaltourismus, Studien- und Sprachreisen, Thementourismus).
+Öffentlichkeitsarbeit (Zielgruppenanalyse, Rahmenbedingungen, Zusammenarbeit mit den Medien);
 
-Kulturmanagement:
+PR und Unternehmenswert.
 
-Rechtliche, wirtschaftliche und steuerliche Faktoren,
+Spezielle Tourismus- und Freizeitwirtschaft:
 
-Kulturpolitik und Kultursponsoring, Zusammenarbeit und Koordination
+Tourismuspolitik;
 
-mit Kulturträgern und Medien.
+Destinationsmanagement;
 
-Städtemarketing:
+Organisation des Tourismusbüros;
 
-Angebotsanalysen, Stärke- und Schwächeanalysen, Nachfrage-, Gästestruktur-, Motiv-, Image- und Konkurrenzanalysen, Public Relations, neue Tourismusentwicklungen.
+Trendforschung.
 
-Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
+- 3. Semester:
 
-WIRTSCHAFTSINFORMATIK
+Organisation:
+
+Strategieprozesse in Organisationen;
+
+Gruppen und Teams;
+
+Operations Research;
+
+Einsatz des Computers in der Organisationsarbeit.
+
+Verhandlungstechnik und PR:
+
+Kundenkommunikation;
+
+Checklisten für Verhandlungen und Besprechungen;
+
+Konferenztechnische Einrichtungen und Ausstattung von
+
+Tagungsräumen.
+
+- 4. Semester:
+
+Spezielle Tourismus- und Freizeitwirtschaft:
+
+Städtetourismus (besondere Rahmenbedingungen, Zielgruppen und Reisemotive, touristische Städtepackages, Städtemarketing);
+
+Kulturtourismus (Arten, rechtliche, wirtschaftliche und steuerliche Faktoren, Kulturpolitik und Kultursponsoring, Zusammenarbeit und Koordination mit Kulturträgern und Medien). Durchführung von Projekten (fächerübergreifend und im Team).
+
+5. BETRIEBSPRAKTIKUM
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - die Einsatzmöglichkeiten elektronischer Informationsverarbeitung im touristischen Bereich kennen;
+- - ihrem Ausbildungsniveau entsprechend in Betrieben der Tourismus- und Freizeitwirtschaft anfallende praktische und organisatorische Arbeiten ausführen können;
 
-- - entsprechende Geräte bedienen können;
+- - in Eigenverantwortung Aufgaben sowohl selbstständig als auch im Team durchführen können;
 
-- - Standardsoftware zur Lösung von Aufgaben der touristischen Berufspraxis auswählen und einsetzen können;
+- - Führungsaufgaben wahrnehmen können;
 
-- - auf elektronischem Weg Informationen beschaffen, auswerten und weitergeben können;
-
-- - die Auswirkungen des Einsatzes der elektronischen Informationsverarbeitung auf Mitarbeiter, Betrieb, Kultur und Gesellschaft kennen und dazu fundiert Stellung nehmen können.
+- - aufbauend auf erworbenem Basiswissen flexibel auf Herausforderungen reagieren und betriebsrelevante Entscheidungen treffen können.
 
 Lehrstoff:
 
-Servergestützte PC-Netzwerke und deren Einsatzmöglichkeiten im
+- 1. bis 4. Semester:
 
-touristischen Bereich.
+Betriebspraktische Übungen und Anwendungen aus ausgewählten Bereichen touristischer Leistungsträger in Akkordanz mit den dem Schulstandort spezifischen Ausbildungsschwerpunkten. Fachsprache.
 
-Tabellenkalkulation:
+Branchenübliche Software.
 
-Anwendungsprojekt aus dem Bereich Tourismus. Formeln und Funktionen. Formatieren, Gestaltung, Verknüpfung und Ausdruck von Arbeitsblättern, Datenaustausch mit anderen Programmen, statistische Auswertung von Datentabellen, Fragebogenerstellung und Auswertung.
+A.2. Schulautonomer Erweiterungsbereich
 
-Datenbank:
+(Schulautonome Pflichtgegenstände)
 
-Anwendungsprojekt aus dem Bereich Tourismus. Datenbankentwurf, Suchen, Sortieren, Abfragen; Berichte, Verknüpfungen, Datenaustausch (zB Direct Mailing und Tabellenkalkulation), Datensicherheit, Datenschutz; Einsatz von datenbankbasierenden Programmen zur Front-Office-Unterstützung.
+Im Bereich der schulautonomen Pflichtgegenstände ist ein Ausbildungsschwerpunkt zu führen, können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
 
-Präsentationsgrafik und Electronic Publishing:
+Nach Maßgabe der personellen, sachlichen und finanziellen Ressourcen sind im Sinne einer bestmöglichen Förderung der Schülerinnen und Schüler Inhalte festzulegen, die in den Pflichtgegenständen nicht erfasste Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, dass diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 
-Anwendungsprojekt aus dem Bereich Tourismus mit Präsentationsgrafik-Software und Desktop-Publishing-Programm darstellen - Grafiktypen, grafische Aufbereitung und Gestaltung von Zahlen und Texten, Erstellen von Folien, Gestaltung von Arbeitsunterlagen, Prospekten, Gästeinformation in Hotellerie und Touristik, Durchführung von Bildschirmpräsentationen, Datenaustausch mit anderen Programmen.
+Beim Ausbildungsschwerpunkt ohne vorgegebene Inhalte sind die Bezeichnung und der Lehrstoff schulautonom festzulegen, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zu Grunde zu legen ist, sowie die Bildungs- und Lehraufgabe gegebenenfalls zu ergänzen ist. In den Ausbildungsschwerpunkten ist mindestens ein Projekt – vorzugsweise im Team – durchzuführen.
 
-Informationssysteme:
+Die gewählten Seminare sind in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zu Grunde zu legen ist. Um das Unterrichtsprogramm auch für Schülerinnen und Schüler deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
 
-Anwendungsprojekt aus dem Bereich Tourismus -
+Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Semester oder auf mehrere erstrecken.
 
-Informationsbeschaffung, Informationsaufbereitung,
+Siehe auch Abschnitt III (schulautonome Lehrplanbestimmungen).
 
-Managementinformationssysteme.
+- 1. AUSBILDUNGSSCHWERPUNKTE
 
-Projektmanagement:
+Bildungs- und Lehraufgabe:
 
-Einsatz von Software zur Terminplanung, Planung und Abwicklung von Projekten im touristischen Bereich; Multimedia: Hard- und Software für den multimedialen Einsatz, Gästeinformationssystem; Übersicht über den aktuellen Stand der Soft- und Hardwareentwicklung. Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
+Die Schülerinnen und Schüler sollen
+
+- - aufbauend auf den Grundlagen des Stammbereiches über tiefer gehende Kenntnisse und Fertigkeiten verfügen;
+
+- - die Bedeutung wesentlicher Leistungsträger in der Tourismus- und Freizeitwirtschaft kennen;
+
+- - Aufgaben des Managements kennen und wahrnehmen können;
+
+- - theoretische Grundlagen selbstständig und im Team praktisch anwenden können;
+
+- - Projekte planen, durchführen, dokumentieren und in ihren Auswirkungen abschätzen und bewerten können;
+
+- - berufliche Netzwerke aufbauen, pflegen und nutzen können;
+
+- - den Grundsatz der Nachhaltigkeit in touristischen Projekten berücksichtigen.
+
+1.1. AUSBILDUNGSSCHWERPUNKTE MIT VORGEGEBENEN INHALTEN
+
+TOURISMUS- UND FREIZEITMANAGEMENT
+
+Lehrstoff:
+
+- 1. Semester:
+
+Touristisches Informationsmanagement.
+
+Analyse touristischer Konzepte.
+
+Umweltmanagement.
+
+Wechselwirkungen zwischen dem System Tourismus und seinen Umfeldern (ökonomisch, ökologisch, sozial, politisch, technologisch). Themenparks und Freizeitanlagen.
+
+- 2. Semester:
+
+Touristisches Informationsmanagement.
+
+Analyse touristischer Konzepte.
+
+Messemanagement.
+
+Beschwerdemanagement.
+
+- 3. Semester:
+
+Touristisches Informationsmanagement.
+
+Analyse touristischer Konzepte.
+
+Messemanagement: Auftritte planen und bewerten.
+
+Destinationsmanagement.
+
+Qualitätsmanagement.
+
+- 4. Semester:
+
+Touristisches Informationsmanagement.
+
+Analyse touristischer Konzepte.
+
+Berufsfeldbezogene Netzwerke.
+
+Destinationsmanagement.
+
+Benchmarking.
+
+Projekte:
+
+Durchführung mindestens eines Projektes (fächerübergreifend und im Team).
+
+HOTEL- UND GASTRONOMIEMANAGEMENT
+
+Lehrstoff:
+
+- 1. Semester:
+
+Trends in der Hotellerie und Gastronomie.
+
+Kooperationen in der Hotellerie.
+
+Instandhaltung und Umweltmanagement.
+
+- 2. Semester:
+
+Reservierungssysteme.
+
+Planung und Gründung eines Hotel- und Restaurantbetriebes. Veranstaltungsmanagement.
+
+- 3. Semester:
+
+Reservierungssysteme.
+
+Planung und Gründung eines Hotel- und Restaurantbetriebes. Qualitätsmanagement.
+
+- 4. Semester:
+
+Beschwerdemanagement.
+
+Revenue-Management.
+
+Berufsfeldbezogene Netzwerke.
+
+Projekte:
+
+Durchführung mindestens eines Projektes (fächerübergreifend und im Team).
+
+1.2. AUSBILDUNGSSCHWERPUNKTE OHNE VORGEGEBENE INHALTE
+
+Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen Kenntnisse und Fertigkeiten erwerben, die zu einer auf das allgemeine Bildungsziel abgestimmten berufsbezogenen Spezialisierung führen. Nähere Bestimmungen siehe Abschnitt III (schulautonome Lehrplanbestimmungen).
+
+Lehrstoff:
+
+Fremdsprachenschwerpunkt:
+
+Eine weitere lebende Fremdsprache oder Spezialisierung im Bereich
+
+der Fremdsprachen des Stammbereiches.
 
 Schularbeiten:
 
-  - 1. bis 4. Semester: Je eine ein- oder zweistündige Schularbeit.
+Pro Semester, in dem der Schwerpunkt geführt wird:
 
-KULTURELLE ANIMATION
+je eine einstündige Schularbeit.
+
+IT-Schwerpunkt:
+
+Spezialisierung im Bereich der Informations- und Kommunikationstechnologie.
+
+Fachtheoretischer Schwerpunkt:
+
+Spezialisierung im Bereich der berufsbezogenen Bildung.
+
+Projekte:
+
+Durchführung mindestens eines Projektes (fächerübergreifend und im Team).
+
+2. SEMINARE
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
-
-- - erfahren, dass der Wertewandel in der Gesellschaft weltweit zu einer immer größeren Bedeutung kultureller Freizeiterlebnisse führt;
-
-- - erkennen, dass die erlebnisorientierte Aufbereitung des Kulturpotentials eine zukunftsorientierte „sanfte und intelligente” Strategie der österreichischen Tourismuspolitik auf allen Ebenen darstellt;
-
-- - die kulturgeschichtlichen, psychologischen und soziologischen Hintergründe sowie die wirtschaftliche Bedeutung kultureller Erlebnisse in der Freizeit verstehen;
-
-- - die Anwendungsmöglichkeiten und Methoden der kulturellen Animation im Rahmen des touristischen Angebotes und des professionellen Kulturmanagements kennen;
-
-- - Freizeitbedürfnisse und Erlebnistrends analysieren können;
-
-- - entsprechende Handlungsstrategien und Programme planen, entwickeln, vermitteln und durchführen können.
-
-- - sich in den verschiedenen Kulturbereichen (bildende, darstellende Kunst, Musik, Literatur, multimediale Formen) orientieren und eigene Standpunkte in Bezug auf die vielfältigen Erscheinungen des Kulturlebens entwickeln können;
-
-- - die Bedeutung von Werthaltungen (Höflichkeit, Selbstbewusstsein und Einfühlungsvermögen) gegenüber dem Gast als wesentliche Bestandteile einer Tourismuskultur erkennen.
+Die Schülerinnen und Schüler sollen sich zusätzlich zu den im Stammbereich und im Ausbildungsschwerpunkt erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung des kreativen und kommunikativen Potenzials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluss der Schule im Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
 
 Lehrstoff:
 
-Soziologische, freizeitpädagogische und psychologische Grundlagen;
-
-Phasen der Animation (Anregung, Programm, Vorgang und Wirkung);
-
-Typen und Trends touristischer Motivations-, Bedürfnis- und Nachfragestrukturen. Kommunikationsverfahren zum Wirksamwerden der Animation (Gesprächsführung, Informationsträger).
-
-Bereiche:
-
-Kulturlandschaft; Musik; darstellende und bildende Kunst; Literatur; Film; Kunsthandwerk; Kleidung und Esskultur.
-
-Österreichisches Kulturangebot:
-
-Landschaftliche, historische, heimatkundliche, architektonische und soziale Besonderheiten einzelner Kulturlandschaften.
-
-Angebotselemente:
-
-Jour-Fixe-Programme, Veranstaltungskalender, Schlechtwetterprogramme, Pauschalangebote, Themenstraßen und Themenwege; Einbindung in eine kulturelle Informationsdatenbank; Vernetzung der kulturellen Angebotselemente.
-
-Kulturpflege und Kulturpolitik:
-
-Spannungsfeld von volkstümlicher, Volks- und Hochkultur sowie Jugend- und Subkultur; Denkmalschutz; Musik, Folklore, Brauchtum; Theater, Galerien, Ausstellungen. Kulturinitiativen. Museumspädagogische Animation.
-
-Musische und handwerkliche Animation:
-
-Musikprogramme, Werkstatt- und Atelierbesuche, Ausstellungen,
-
-Workshops, kreative Kursprogramme.
-
-Kulturhistorische Animation:
-
-„Zeitreisen”; historische und religiöse Feste im Jahreskreis;
-
-Festgestaltung, Festkalender;
-
-Stadt-, Kloster-, Kirchen-, Schloss- und Burgführungen. Regionale
-
-Küche.
-
-Kulturmanagement:
-
-Rahmenbedingungen für die Durchführung betrieblicher, örtlicher und regionaler kultureller Animationsprogramme. Rechtliche, wirtschaftliche und steuerliche Faktoren.
-
-Phasen des Projektmanagements (Zielsetzung, Planung, Durchführung und Erfolgskontrolle). Zusammenarbeit und Koordination mit Kulturträgern und Medien.
-
-Kulturmarketing:
-
-Angebotspolitisches Instrumentarium; Kulturdatenbank. Finanzierung und Kultursponsoring; Absatz- und Kommunikationspolitik. Projekte unter Berücksichtigung tourismusrelevanter Software und neuer Medien zu den Bereichen des jeweiligen Semesters.
-
-MEDIENINFORMATIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten der
-
-Informationstechnologien kennen und beschreiben können;
-
-- - entscheiden können, welche Hard- bzw. Software für vorgegebene
-
-Anforderungen eingesetzt werden soll;
-
-- - das Internet zu unternehmerischen und persönlichen Zwecken
-
-optimal nutzen können;
-
-- - unternehmerische Zielsetzungen unter Einsatz des Internet
-
-umsetzen können;
-
-- - den Einsatz von Multimedia beurteilen und an
-
-Multimediaproduktionen entscheidend mitarbeiten können;
-
-- - bei der Planung, Anschaffung und Installation von Informations-
-
-und Kommunikationssystemen mitarbeiten können;
-
-- - Grundlagenkenntnisse über Netze besitzen und Netze nutzen
-
-können;
-
-- - auftretende Störungen exakt beschreiben können und eine rasche
-
-und kostengünstige Behebung ermöglichen können;
-
-- - die mit der Informations- und Kommunikationstechnik
-
-zusammenhängenden gesellschaftlichen und ökonomischen Probleme
-
-verstehen;
-
-- - neue Entwicklungen verstehen und mit den Auswirkungen auf die
-
-Informationstechnik Schritt halten können.
-
-Lehrstoff:
-
-Internet:
-
-Zugang zu Telekommunikationsdiensten:
-
-Technische Möglichkeiten und Voraussetzungen für einen Zugang.
-
-Unterschiedliche Trägerdienste der Festnetz- und Mobiltelefonanbieter, sowie deren Kosten (analoger Wählzugang bis xDLS).
-
-Anbindungen eines Netzes (Installation, Betrieb, Sicherheit).
-
-Provider, Online- und Zusatzdienste.
-
-Kosten eines Internetanschlusses.
-
-Website Management und -Analyse.
-
-Telelearning (Internet Online Seminare, ....).
-
-Grundlagen zu Telemarketing, Data Ware House, Telebanking.
-
-Zahlungsmöglichkeiten im Internet.
-
-Internetdienste:
-
-Basisdienste (WWW, Mail, Newsgroups, FTP, ping, ...).
-
-Aktuelle Zusatzdienste (Netmeeting, Streaming Video und Audio, Video on demand, ....).
-
-Alternative Online-Dienste.
-
-Web-Design und Management:
-
-Beschaffung, Bearbeitung von Bild- und Informationsmaterial.
-
-Erstellung einfacher und fortgeschrittener Webseiten unter Verwendung aktueller Internet Standards.
-
-Anbindung von Datenbanken an Websites;
-
-Erstellen, Verwalten und Warten von Websites.
-
-Informationstechnologien:
-
-Datensicherheit: Risiken, Schutzmaßnahmen.
-
-Datenschutz (Schutz geistigen Eigentums).
-
-Telekommunikation:
-
-Kommunikations- und Datennetze, Organisation, Informationsmanagement in Unternehmen und Organisationen.
-
-Rechtsgrundlagen im Internet; Problematik der Inhaltskontrolle und ethische Probleme des Internets.
-
-Projektorganisation (Aufgabenanalyse, Planung, Projektpräsentation, Ausschreibung, Auftragserteilung).
-
-Auswirkungen der Informationsverarbeitung (ökonomische und gesellschaftliche Auswirkungen, Wandel in der Arbeitswelt und im persönlichen und sozialen Bereich).
-
-Multimedia:
-
-Erforderliche Hardware zum Erstellen von Multimedia-Produktionen.
-
-Multimediabeispiele für Computer Based Training.
-
-Die einzelnen Phasen einer Multimedia-Produktion (vom Drehbuch über Audio, Video, Animationen bis zum Endprodukt).
-
-Multimediaproduktion (Autorensysteme).
-
-Erstellung eines Multimediaproduktes in Gruppenarbeit (Definition des Zweckes der Produktion, Ideenfindung, Organisation der Arbeitsteilung, Regie, Management, Präsentation und zweckgerichteter Einsatz, Produktions- und Anwendungskritik, Evaluation).
-
-Interaktive Multimediasysteme (Einsatz und Aufgabe, Beispiele aus der Praxis).
-
-Projekt(e):
-
-Betreiben einer Website zu einem Thema aus dem Bereich der informationstechnischen Grundlagen und Projekte zu allen Bereichen des Lehrstoffes zum Teil mit ausführlicher Dokumentation.
-
-Schularbeiten:
-
-- 1. bis 4. Semester: Je 2 zwei- oder dreistündige Schularbeiten.
-
-  - c) Schulautonome Pflichtgegenstände
-
-PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
-
-Siehe auch Abschnitt III (Schulautonome Lehrplanbestimmungen).
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll im jeweiligen Pflichtgegenstand vertiefte und/oder erweiterte Kenntnisse und Fertigkeiten erwerben.
-
-Didaktische Grundsätze:
-
-Allfällige Zusätze in der Bildungs- und Lehraufgabe oder im Lehrstoff sind mit den entsprechenden Bestimmungen des jeweiligen Pflichtgegenstandes sorgfältig abzustimmen. Es ist darauf zu achten, dass im Lehrstoff der einzelnen Semester auch im Hinblick auf die übrigen Pflichtgegenstände keine Überschneidungen auftreten.
-
-Ein Pflichtgegenstand mit erhöhtem Stundenausmaß ist als Einheit auch im Sinne der Leistungsfeststellung und -beurteilung anzusehen.
-
-SEMINARE
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll sich zusätzlich zu den im Kernbereich, in der Fachrichtung und im Ausbildungsschwerpunkt erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung seines kreativen und kommunikativen Potentials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluss der Schule in seinem Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
-
-Lehrstoff:
-
-Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan enthaltener Pflichtgegenstände vermittelt werden können.
+Besondere zusätzliche Inhalte, die weder durch eine Vertiefung der Pflichtgegenstände des Stammbereiches noch durch den gewählten Ausbildungsschwerpunkt vermittelt werden können.
 
 Fremdsprachenseminar:
 
-Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
+Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß wie im Fremdsprachenunterricht des Stammbereichs.
 
-wie im Fremdsprachenunterricht des Kernbereichs.
+Schularbeiten:
+
+Pro Semester, in dem das Seminar geführt wird:
+
+je eine einstündige Schularbeit.
 
 Betriebsorganisatorisches Seminar:
 
-Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
+Simulation der Realsituation (Übungsfirma) zur Durchführung von in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software. Insbesondere sollen die Schülerinnen und Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbstständig erfüllen und im Team arbeiten.
+
+Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrenden anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung der von dort erworbenen Kenntnisse und Fertigkeiten zu halten ist. Im Bedarfsfall können zusätzliche Stundenkontingente aus anderen einschlägigen Pflichtgegenständen unter Einsatz der betreffenden Lehrenden mit einbezogen werden bzw. kann von der Möglichkeit der Blockung Gebrauch gemacht werden.
+
+IT-Seminar:
+
+Aktuelle Inhalte aus dem Bereich der Informations- und Kommunikationstechnologie.
 
 Allgemeinbildendes Seminar:
 
 Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit berufsrelevante Aspekte einzubeziehen sind.
+
+Naturwissenschaftliches Seminar:
+
+Inhalte, die die naturwissenschaftliche Bildung erweitern, wobei nach Möglichkeit berufsspezifische Aspekte einzubeziehen ist.
+
+Persönlichkeitsbildendes Seminar:
+
+Förderung der Sozialkompetenz, Konfliktkultur, Teamfähigkeit, Kommunikations- und Konfliktlösungskompetenz; Psychohygiene im Berufsleben.
 
 Fachtheoretisches Seminar:
 
@@ -1748,94 +1646,68 @@ Inhalte, die die berufsbezogene Bildung im Theoriebereich erweitern; auf die Anw
 
 Praxisseminar:
 
-Fachpraktische Inhalte in Verbindung mit fachtheoretischen
-
-Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu
-
-vermitteln sind.
-
-Didaktische Grundsätze:
-
-Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfasste Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, dass diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
-
-Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff durch schulautonome Lehrplanbestimmungen zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
-
-Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
-
-Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Semester oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für jeweils nachfolgende Schüler kann rasch erfolgen, ein Seminar kann aber auch über längere Zeit beibehalten werden.
-
-Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit anderen Schülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zulässt, ist auch hier Projektunterricht zu empfehlen.
-
-In Fremdsprachenseminaren ist eine einstündige Schularbeit pro Semester vorzusehen.
+Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu vermitteln sind.
 
 B. Pflichtpraktikum
 
 Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen
 
-- - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Tourismuswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventen der Schulart entspricht;
+- - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Tourismus- und Freizeitwirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventinnen und Absolventen der Schulart entspricht;
 
 - - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können;
 
 - - einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
 
-- - über Pflichten und Rechte eines Arbeitnehmers Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
+- - über Pflichten und Rechte der Arbeitnehmerinnen und Arbeitnehmer Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
 
-- - sich Vorgesetzten und Mitarbeitern gegenüber freundlich, korrekt, selbstsicher und effizient verhalten können;
+- - sich Vorgesetzten sowie Mitarbeiterinnen und Mitarbeitern gegenüber freundlich, korrekt und selbstsicher verhalten;
 
 - - aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen gewinnen.
 
 Zeitlicher und sachlicher Rahmen:
 
-Grundsätzlich zwischen dem 2. und 3. Semester im Ausmaß von insgesamt zwölf Wochen in Tourismusbetrieben (Hotel, gastgewerblicher Betrieb, Heilbäder- und Kurbetrieb, Reisebüro, Tourismusorganisationen, Tourismusverwaltung) in Akkordanz zu den vor dem Praktikum unterrichteten Sachgebieten.
+Vor Eintritt in das 3. Semester im Ausmaß von zwölf Wochen in Betrieben der Tourismus- und Freizeitwirtschaft in Akkordanz zu den vor dem jeweiligen Praktikum unterrichteten Sachgebieten.
 
-In begründeten Fällen sind im Rahmen der Gesamtpraktikumsdauer auch Praktika in den Semesterferien oder in anderen Ferien während des Semesters zulässig.
+Im Rahmen der Gesamtpraktikumsdauer sind auch Praktika in den Semesterferien oder in anderen Ferien während der Semester im Mindestausmaß von einer Woche zulässig.
 
 Didaktische Grundsätze:
 
-Das Pflichtpraktikum soll auf Grund einer möglichst präzise gefassten Vereinbarung zwischen einem dem Bildungsziel der Schulart entsprechenden, facheinschlägigen Betrieb und dem Schüler abgeleistet werden.
+Das Pflichtpraktikum ist auf Grund einer möglichst präzise gefassten Vereinbarung zwischen einem dem Bildungsziel der Schulart entsprechenden, facheinschlägigen Betrieb und den Schülerinnen und Schülern abzuleisten.
 
-Die Schule soll Hilfestellung für das Auffinden geeigneter Praxisstellen bieten; sie ist jedoch nicht dafür verantwortlich, dass solche in ausreichender Zahl zur Verfügung stehen.
+Die Schule hat Hilfestellung für das Auffinden geeigneter Praxisstellen zu bieten; sie ist jedoch nicht dafür verantwortlich, dass solche in ausreichender Zahl zur Verfügung stehen.
 
-Die Schule soll darauf hinwirken, dass beim Abschluss von Praktikumsverträgen die relevanten arbeits- und sozialrechtlichen Bestimmungen eingehalten werden. In der Regel sind Praktikantenverhältnisse mit Arbeitsverträgen, die nach den Vereinbarungen zwischen den Sozialpartnern gestaltet sind, abzusichern.
+Die Schule hat darauf hinzuwirken, dass beim Abschluss von Praktikumsverträgen die relevanten arbeits- und sozialrechtlichen Bestimmungen eingehalten werden. In der Regel sind Praktikantinnenverhältnisse und Praktikantenverhältnisse mit Arbeitsverträgen abzusichern, die nach den Vereinbarungen zwischen den Sozialpartnern gestaltet sind.
 
-Die Praktikanten sollen von der Schule veranlasst werden, in geeigneter Weise Aufzeichnungen über ihre Tätigkeit zu führen, die in den facheinschlägigen Unterrichtsgegenständen des folgenden Semesters ausgewertet werden können.
+Es empfiehlt sich auch für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 
-Die Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
+Praktika können im Inland und auch im Ausland durchgeführt werden. Auslandspraktika sind in Hinblick auf die sprachliche Kompetenz empfehlenswert, wobei v.a. die Eignung ausländischer Praxisstellen zu überprüfen ist.
 
-Es empfiehlt sich andererseits auch für die Schule, mit den Betrieben, an denen die Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
-
-Praktika können im Inland und auch im Ausland durchgeführt werden; bei Auslandspraktika obliegt es der Schule, die Schüler auf die damit verbundenen Besonderheiten hinzuweisen. Die Eignung von Praxisstellen im Ausland ist mit geeigneten Unterlagen glaubhaft zu machen.
-
-Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, dass dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen.
+Die sachkundige und vertrauensfördernde Beratung der Schülerinnen und Schüler durch Direktorin bzw.. Direktor, Fachvorständin bzw. Fachvorstand und die Lehrenden der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, dass dieses zu einem positiven Erlebnis wird und dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen.
 
 C. Freigegenstände und unverbindliche Übungen
 
 Bildungs- und Lehraufgabe, didaktische Grundsätze:
 
-Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Kernbereich oder Ausbildungsschwerpunkt oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schüler deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im Übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
+Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Stammbereich oder des Ausbildungsschwerpunkts oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schülerinnen und Schüler sowie Eltern deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im Übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
 
-Eine Blockung in bestimmten Teilen des Unterrichtssemesters ist möglich. Dem thematischen Schwerpunkt entsprechend kann die semester-, schulstufen- und schulartenübergreifende Führung sinnvoll sein.
+Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 
 D. Förderunterricht
 
 Bildungs- und Lehraufgabe:
 
-Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
+Vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schülerinnen und Schüler sollen jene Kenntnisse und Fertigkeiten aufweisen, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
 
 Lehrstoff:
 
-Wie im jeweiligen Semester des entsprechenden Pflichtgegenstandes
-
-unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen
-
-und Übungen erforderlich sind.
+Wie im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
 Didaktische Grundsätze:
 
-Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im Allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
+Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schülerinnen und Schüler im Allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 
-Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
+Ständige Kontaktnahme mit den Lehrenden des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
