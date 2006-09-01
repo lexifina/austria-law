@@ -60,7 +60,7 @@ Stundenausmaß Lehrver-
 
 (4-6 Semester) pflichtungs-
 
-gruppe
+gruppe *1a)
 
 Ausbildungsbereich A
 
@@ -131,6 +131,12 @@ c) Freigegenstände und unverbindliche
 ___________________________________________________________________
 
 *1) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe Abschnitt III.
+
+*1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung in die jeweiligen Lehrverpflichtungsgruppen grundsätzlich an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren und sind dabei folgende Kriterien anzuwenden:
+
+Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); Unterrichtsgegenstände der Heil- und Sonderpädagogik ohne Schularbeiten II;
+
+pädagogisch-geisteswissenschaftliche sowie didaktische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände der Informatik und der Betriebswirtschaft II; mit Kindergartenpraxis verwandte Unterrichtsgegenstände III; Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Unterrichtsgegenstände im Bereich Kommunikation und Persönlichkeitsbildung III; Unterrichtsgegenstände des Instrumentalunterrichts und der Rhythmisch-musikalischen Erziehung sowie gestalterisch-kreative Unterrichtsgegenstände (zB der Werkerziehung verwandte Unterrichtsgegenstände) IV; Unterrichtsgegenstände der Bewegungserziehung, Bildnerischen Erziehung und Musikerziehung IVa; Unterrichtsgegenstände mit starker praktischer Ausrichtung und hohem Übungsanteil, Unterrichtsgegenstände wie Darstellendes Spiel, Chorgesang, Spielmusik und Stimmbildung V. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 *2) Entsprechend der schulautonomen Zuordung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung aus dem Ausbildungsbereich A, B oder C.
 
