@@ -88,7 +88,7 @@ Werken *4) ..... ) 7-12 IV
 
 Textiles Werken *4) )
 
-Leibesübungen ...... 11-16 (IVa)
+Bewegung und Sport . 11-16 (IVa)
 
 --------------------------------------------------------------------
 
@@ -196,7 +196,7 @@ Textiles )
 
 Werken *3) .....) 2 2 2 2 8 IV
 
-Leibesübungen ... 4 4 3 3 14 (IVa)
+Bewegung und Sport 4 4 3 3 14 (IVa)
 
 Verbindliche
 
@@ -294,7 +294,7 @@ Bildnerische
 
 Erziehung ....... 2/6 2/6 -/2/5/7 -/2/4/6 (IVa) *2)
 
-Leibesübungen ... 2 2 2 2 8 (IVa)
+Bewegung und Sport 2 2 2 2 8 (IVa)
 
 ____________________________________________________________________
 

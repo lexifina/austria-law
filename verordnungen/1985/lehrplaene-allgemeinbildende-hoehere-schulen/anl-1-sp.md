@@ -12,7 +12,7 @@ ALLGEMEINES BILDUNGSZIEL
 
 Wie Anlage A.
 
-Darüber hinaus führt das Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertiefendem Verständnis der wesentlichen geistigen Grundlagen der Leibeserziehung und der Phänomene des Sports.
+Darüber hinaus führt das Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertiefendem Verständnis der wesentlichen geistigen Grundlagen der Bewegungserziehung und der Phänomene des Sports.
 
 ## ZWEITER TEIL
 
@@ -90,7 +90,7 @@ Technisches Werken )
 
 Textiles Werken *3) )
 
-Leibesübungen ...... 7 7 7 8 29 (IVa)
+Bewegung und Sport . 7 7 7 8 29 (IVa)
 
 --------------------------------------------------------------------
 
@@ -182,7 +182,7 @@ Textiles )
 
 Werken *3) .....) 2 2 4 IV
 
-Leibesübungen ... 7 7 7 8 29 (IVa)
+Bewegung und Sport 7 7 7 8 29 (IVa)
 
 ____________________________________________________________________
 
@@ -280,7 +280,7 @@ Bildnerische
 
 Erziehung ....... 2 2)
 
-Leibesübungen
+Bewegung und Sport
 
 *) .............. 7 7 7 5 26 (IVa)
 
@@ -348,13 +348,13 @@ WERKERZIEHUNG
 
 Wie Lehrplan des Gymnasiums, Anlage A.
 
-## LEIBESÜBUNGEN
+## BEWEGUNG UND SPORT
 
 Unterstufe
 
 Bildungs- und Lehraufgabe:
 
-Der Unterrichtsgegenstand Leibesübungen soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen:
+Der Unterrichtsgegenstand Bewegung und Sport soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen:
 
 vielseitiges Bewegungskönnen und vielfältige Bewegungserfahrung aber auch schwerpunktmäßige Spezialisierung; verantwortungsbewusstes Bewegungshandeln; handlungsleitendes und wertbezogenes Wissen; Fähigkeit der Wahrnehmung des eigenen Körpers und des eigenen Bewegungsverhaltens; Selbstvertrauen; Entfaltung von Leistungsbereitschaft, Spielgesinnung, Kreativität, Bewegungsfreude und Gesundheitsbewusstsein; Umgehen mit Geschlechterrollen im Sport und Berücksichtigung geschlechtsspezifischer Interessen und Bedürfnisse; partnerschaftliches Handeln; Übernehmen von Aufgaben;
 
@@ -412,7 +412,7 @@ Im Spitzensport gewinnt die Verantwortung für Körper und Gesundheit sowohl der
 
 Kreativität und Gestaltung:
 
-Zu den wesentlichen Anliegen des Unterrichtsgegenstands Leibesübungen zählen sowohl für Mädchen als auch für Burschen traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater; freie Gestaltung von Bewegungen und Bewegungserfindung
+Zu den wesentlichen Anliegen des Unterrichtsgegenstands Bewegung und Sport zählen sowohl für Mädchen als auch für Burschen traditionelle und zeitgenössische Formen der Bewegung und ihre Entwicklung in Tanz, Gymnastik und Bewegungstheater; freie Gestaltung von Bewegungen und Bewegungserfindung
 
 Didaktische Grundsätze:
 
@@ -624,7 +624,7 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 
 Oberstufe
 
-Siehe Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
+Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
 SPORTKUNDE
 
@@ -646,7 +646,7 @@ Die Schülerinnen und Schüler sollen
 
 Beitrag zu den Aufgabenbereichen der Schule:
 
-Die bereits im Lehrplan der Unterstufe definierten Beiträge im Gegenstand Leibesübungen sind altersadäquat weiter zu entwickeln und zu vertiefen.
+Die bereits im Lehrplan der Unterstufe definierten Beiträge im Gegenstand Bewegung und Sport sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
 Beiträge zu den Bildungsbereichen:
 
@@ -710,23 +710,23 @@ Bewegung und Bewegungslernen
 
   - - Bewegungsbeschreibung, Bewegungsphase
 
-  - - Erklärung von Bewegungsabläufen (Biologie und Umweltkunde/Physik/Informatik/Leibesübungen)
+  - - Erklärung von Bewegungsabläufen (Biologie und Umweltkunde/Physik/Informatik/Bewegung und Sport)
 
-  - - Motorisches Lernen, Üben und Trainieren (Psychologie und Philosophie/Leibesübungen)
+  - - Motorisches Lernen, Üben und Trainieren (Psychologie und Philosophie/Bewegung und Sport)
 
   - - Handlungs- und Sinnstruktur der Bewegung
 
 Training
 
-- - Grundkenntnisse über Leistungsoptimierung, Tests (Leibesübungen)
+- - Grundkenntnisse über Leistungsoptimierung, Tests (Bewegung und Sport)
 
-- - Grundformen des Trainings, der Trainingsplanung und -auswertung (Leibesübungen)
+- - Grundformen des Trainings, der Trainingsplanung und -auswertung (Bewegung und Sport)
 
-- - erweiterte Kenntnisse über Leistungsoptimierung und Trainingsformen, Sportverletzungen und -schäden (Biologie und Umweltkunde/Leibesübungen)
+- - erweiterte Kenntnisse über Leistungsoptimierung und Trainingsformen, Sportverletzungen und -schäden (Biologie und Umweltkunde/Bewegung und Sport)
 
-- - Training koordinativer und taktischer Fähigkeiten, leistungsdiagnostische Verfahren, erweiterte Kenntnisse über Trainingsplanung (Leibesübungen)
+- - Training koordinativer und taktischer Fähigkeiten, leistungsdiagnostische Verfahren, erweiterte Kenntnisse über Trainingsplanung (Bewegung und Sport)
 
-- - physische und psychische Leistungsfaktoren, Training und Leistung (Leibesübungen)
+- - physische und psychische Leistungsfaktoren, Training und Leistung (Bewegung und Sport)
 
 Organisation des Sports
 

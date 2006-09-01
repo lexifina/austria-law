@@ -18,7 +18,9 @@ ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
-Darüber hinaus ist die Teamarbeit der Lehrerinnen und Lehrer besonders zu pflegen, weil nur auf diesem Wege das Ziel der Durchdringung aller Unterrichtsgegenstände zum zentralen Bildungsziel dieser Sonderform werden kann: Einheit der Bildungsgestaltung und Bildungsentwicklung trotz der Fächerung des Bildungsgutes. Dabei soll ein harmonischer Ausgleich zwischen intuitivem Erkennen und spontanem Erleben bis hin zu analytisch-rationalem Denken, systematischem Ordnen, Erwerben einer gesicherten Überschau und positiv kritischem Abwägen angestrebt werden. So gesehen wird dieses musische Bildungsprinzip nicht nur von den künstlerischen und sprachlich-literarischen Unterrichtsgegenständen und den Leibesübungen vertreten, vielmehr haben sämtliche Unterrichtsgegenstände die Aufgabe, auf alle Aspekte der musischen Bildung Bezug zu nehmen. Vornehmste Mittel dieser musischen Bildung sind schöpferisch-freudebetontes Spiel und nachschöpferische Gestaltung im weitesten Rahmen, die den jungen Menschen befähigen, unter behutsamer Lenkung wissenschaftliche und künstlerische Entdeckungen selbstständig nachzuvollziehen und damit nachzuerleben.
+Darüber hinaus ist die Teamarbeit der Lehrerinnen und Lehrer besonders zu pflegen, weil nur auf diesem Wege das Ziel der Durchdringung aller Unterrichtsgegenstände zum zentralen Bildungsziel dieser Sonderform werden kann: Einheit der Bildungsgestaltung und Bildungsentwicklung trotz der Fächerung des Bildungsgutes. Dabei soll ein harmonischer Ausgleich zwischen intuitivem Erkennen und spontanem Erleben bis hin zu analytisch-rationalem Denken, systematischem Ordnen, Erwerben einer gesicherten Überschau und positiv kritischem Abwägen angestrebt werden.
+
+So gesehen wird dieses musische Bildungsprinzip nicht nur von den künstlerischen und sprachlich-literarischen Unterrichtsgegenständen und der Bewegungserziehung vertreten, vielmehr haben sämtliche Unterrichtsgegenstände die Aufgabe, auf alle Aspekte der musischen Bildung Bezug zu nehmen. Vornehmste Mittel dieser musischen Bildung sind schöpferisch-freudebetontes Spiel und nachschöpferische Gestaltung im weitesten Rahmen, die den jungen Menschen befähigen, unter behutsamer Lenkung wissenschaftliche und künstlerische Entdeckungen selbstständig nachzuvollziehen und damit nachzuerleben.
 
 ## DRITTER TEIL
 
@@ -88,7 +90,7 @@ Technisches Werken )
 
 Textiles Werken *4) )
 
-Leibesübungen ...... 11-16 (IVa)
+Bewegung und Sport . 11-16 (IVa)
 
 --------------------------------------------------------------------
 
@@ -184,7 +186,7 @@ Textiles )
 
 Werken/ .........) 2 2 2 2 8 IV
 
-Leibesübungen ... 3 3 3 3 12 (IVa)
+Bewegung und Sport 3 3 3 3 12 (IVa)
 
 ____________________________________________________________________
 
@@ -292,7 +294,7 @@ Textiles )
 
 Werken *) .......) 2 2 - - 4 IV
 
-Leibesübungen ... 3 2 2 2 9 (IVa)
+Bewegung und Sport 3 2 2 2 9 (IVa)
 
 ____________________________________________________________________
 
@@ -1298,17 +1300,15 @@ Die Aufgaben- und Themenstellungen aus dem Lehrplan der Unterstufe sind altersad
 
 - - Wohnen, Wohnerziehung, Wohnobjekte, Raumgestaltungen und Raumobjekte
 
-LEIBESÜBUNGEN
+BEWEGUNG UND SPORT
 
-Wie Anlage A, mit folgender Ergänzung:
+Wie Anlage A, mit folgenden Änderungen:
 
-Im Abschnitt “Bildungs- und Lehraufgabe” ist mit Wirksamkeit für die Unterstufe anzufügen:
-
-Die rhythmische und gymnastische Erziehung ist besonders zu berücksichtigen.
+Im Abschnitt „Bildungs- und Lehraufgabe“ ist mit Wirksamkeit für die Unterstufe anzufügen: „Die rhythmische und gymnastische Erziehung ist besonders zu berücksichtigen.“
 
 Die Stundensumme in der Unterstufe ist niedriger als in Anlage A. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
 
-- b. Wahlpflichtgegenstände
+  - b. Wahlpflichtgegenstände
 
 BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
 

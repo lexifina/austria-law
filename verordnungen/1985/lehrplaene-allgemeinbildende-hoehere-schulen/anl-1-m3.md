@@ -92,7 +92,7 @@ Technisches Werken )
 
 Textiles Werken *3) )
 
-Leibesübungen ...... 13-19 (IVa)
+Bewegung und Sport . 13-19 (IVa)
 
 --------------------------------------------------------------------
 
@@ -186,7 +186,7 @@ Textiles )
 
 Werken *3) .....) 2 2 2 2 8 IV
 
-Leibesübungen ... 4 4 3 3 14 (IVa)
+Bewegung und Sport 4 4 3 3 14 (IVa)
 
 ____________________________________________________________________
 
@@ -280,7 +280,7 @@ Musikerziehung
 
 *) .............. 5 5 5 5 5 25 III
 
-Leibesübungen ... 2 2 2 - - 6 (IVa)
+Bewegung und Sport 2 2 2 - - 6 (IVa)
 
 ____________________________________________________________________
 
@@ -340,7 +340,7 @@ Gemäß der Aufgabe dieser Sonderform sind die Bereiche der Musik und der Bedeut
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Lehrstoff:
 
@@ -366,7 +366,7 @@ Wie Anlage A für das Realgymnasium mit der Maßgabe, dass die allgemeine Schula
 
 ## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
 
-Kroatisch)
+Kroatisch, Slowakisch, Polnisch)
 
 Lehrstoff:
 
@@ -622,11 +622,11 @@ Ensemble bzw. Stimmbildung
 
 - - Stimmbildungs-Unterricht für den bewussten Umgang mit dem Instrument “Stimme” und aus persönlichkeitsbildenden Gründen
 
-LEIBESÜBUNGEN
+BEWEGUNG UND SPORT
 
-Siehe Verordnung BGBl. II Nr. 277/2004 mit folgender Ergänzung der Didaktischen Grundsätze:
+Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung mit folgender Ergänzung der didaktischen Grundsätze:
 
-„Der Lehrstoff ist nach den besonderen Verhältnissen der Schule auszuwählen, immer aber muß der Gesamterfolg einer vielseitigen Ausbildung gewährleistet sein. Der Übungsbedarf und im besonderen die individuelle Leistungsfähigkeit der Schüler(innen) sind zu berücksichtigen. Da es sich um Studierende der Musik handelt, müssen alle Übungen und Anforderungen vermieden werden, die die Ausübung ihres Musikstudiums gefährden könnten.”
+„Der Lehrstoff ist nach den besonderen Verhältnissen der Schule auszuwählen, immer aber muss der Gesamterfolg einer vielseitigen Ausbildung gewährleistet sein. Der Übungsbedarf und im Besonderen die individuelle Leistungsfähigkeit der Schülerinnen und Schüler sind zu berücksichtigen. Da es sich um Studierende der Musik handelt, müssen alle Übungen und Anforderungen vermieden werden, die die Ausübung ihres Musikstudiums gefährden könnten.“
 
 B. VERBINDLICHE ÜBUNGEN
 

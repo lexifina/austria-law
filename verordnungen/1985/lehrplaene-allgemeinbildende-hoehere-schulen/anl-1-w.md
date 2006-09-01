@@ -86,7 +86,7 @@ Technisches Werken ) 10 + 102a) IV
 
 Textiles Werken .. ) - -
 
-Leibesübungen ...... 13-19 (IVa)
+Bewegung und Sport . 13-19 (IVa)
 
 --------------------------------------------------------------------
 
@@ -180,7 +180,9 @@ Textiles ) 5 5
 
 Werken *2) .....) - - 10+10 IV
 
-Leibesübungen ... 4 4 3 3 13 (IVa)
+Bewegung und
+
+Sport ........... 4 4 3 3 13 (IVa)
 
 Verbindliche
 
@@ -274,7 +276,9 @@ Bildnerische ) - 2 *) 2 *) 2 *) 2 *) 8 (IVa)
 
 Erziehung ......)
 
-Leibesübungen ... 2 2 2 2 2 10 (IVa)
+Bewegung und
+
+Sport ........... 2 2 2 2 2 10 (IVa)
 
 ____________________________________________________________________
 
@@ -484,7 +488,7 @@ Didaktische Grundsätze:
 
 Im Hinblick auf die weiterführende Handwerksausbildung auf der Oberstufe soll die Designpädagogik durchgehendes Unterrichtsprinzip sein.
 
-LEIBESÜBUNGEN
+BEWEGUNG UND SPORT
 
 Didaktische Grundsätze:
 
@@ -496,7 +500,7 @@ a) Pflichtgegenstände
 
 Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
 
-Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung und Leibesübungen. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
+Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
 
 DEUTSCH
 
@@ -1438,11 +1442,11 @@ Einführung in die Handhabung der Werkzeuge und Ausführung verschiedener einfac
 
 Kenntnis der Hand- und Gemeinschaftswerkzeuge, Maschinen und Betriebsmittel. Eigenschaften und Behandlung der facheinschlägigen Werkund Hilfsstoffe. Kenntnis der Halbfabrikate.
 
-5. Klasse (2 Wochenstunden): Lehrstoff:
+- 5. K l a s s e (2 Wochenstunden): Lehrstoff:
 
 Einfache Handwerkzeuge, Kleinmaschinen und Geräte, Unfall- und Brandverhütung, Werkstättenräume. Vorkommen, Gewinnung und Eigenschaften des Holzes. Normungen im Holzhandel. Lagerung und Trocknung. Hilfsstoffe der Holzbearbeitung, zB Leime, Nägel, Schrauben usw.
 
-6. Klasse (2 Wochenstunden):
+- 6. K l a s s e (2 Wochenstunden):
 
 Unfallverhütung und rationelles Arbeiten an den Maschinen. Alle Maschinen in der Reihenfolge des Arbeitsablaufes werden durchgenommen (zB Ablängesäge, Besäumsäge, Kreissäge, Abrichthobelmaschine usw.).
 

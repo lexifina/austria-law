@@ -1,174 +1,124 @@
-Anlage B/m1
+### Anlage B/m1
 
-_______________
-
-## LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER
-
-## BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG
+## LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
 
 ## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
 
 ## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Wie Anlage A.
 
 ## VIERTER TEIL: STUNDENTAFEL
 
-a) PFLICHTGEGENSTÄNDE
+## a) PFLICHTGEGENSTÄNDE
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-gegenstände Ober- verpflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
 
-____________________________________________________________________
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Zweite lebende Fremdsprache / Latein | 4 | 3 | 3 | 3 | 13 | (I) |
 
-Deutsch ......... 4 3 3 3 13 (I)
+| Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
-Erste lebende
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Mathematik | 4 | 3 | 3 | 3 | 13 | (II) |
 
-Zweite lebende
+| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
 
-Fremdsprache/
+| Chemie | – | – | 2 | 2 | 4 | (III) |
 
-Latein .......... 4 3 3 3 13 (I)
+| Physik | – | 2 | 2 | 2 | 6 | (III) |
 
-Geschichte und
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-Sozialkunde/
+| 1) | 1) | 1) | 1) | I |
 
-Politische
+| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40082227/image001.png | (IVa) 3) |
 
-Bildung ......... 1 2 2 2 7 III
+| Instrumentalunterricht *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
 
-Geographie und
+| Bildnerische Erziehung *) | –/2/4/6 | –/2/5/7 | –/2/4/6 | –/2/3/5 | (IVa) 3) |
 
-Wirtschafts-
+| Werkerziehung *) | 2 | – | – | – | 2 | (IV) |
 
-kunde ........... 2 1 2 2 7 (III)
+| Informatik | 2 | – | – | – | 2 | II |
 
-Mathematik ...... 4 3 3 3 13 (II)
+| Bewegung und Sport *) | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-Biologie und
+| Summe der Pflichtgegenstände | 35 | 30 | 32 | 33 | 130 |
 
-Umweltkunde ..... 2 2 - 2 6 III
+| /Dokumente/Bundesnormen/NOR40082227/image002.png |
 
-Chemie .......... - - 2 2 4 (III)
+| bb) Wahlpflichtgegenstände | 6 | 6 |
 
-Physik .......... - 2 2 2 6 (III)
+| Gesamtwochenstundenzahl aa) + bb) | 136 |
 
-Psychologie und
-
-Philosophie ..... - - 2 2 4 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung *1) *1) *1) *1) )
-
-*) .............. 4/4/2/- 5/5/2/- 4/4/2/- 3/3/2/- ) (IVa) *3)
-
-Instrumental- )
-
-unterricht *) ... 2/-/-/- 2/-/-/- 2/-/-/- 2/-/-/- ) 24 *2) IV
-
-Bildnerische )
-
-Erziehung *)..... -/2/4/6 -/2/5/7 -/2/4/6 -/2/3/5 ) (IVa) *3)
-
-Werkerziehung
-
-*) .............. 2 - - - 2 (IV)
-
-Informatik ...... 2 - - - 2 II
-
-Leibesübungen ... 3 2 2 2 9 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflichtgegen-
-
-stände 35 30 32 33 130
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände ..... 6 6
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 136
-
-____________________________________________________________________
+_________________________
 
 *) Typenbildende Pflichtgegenstände.
 
-*1) Alternativ.
+1) Alternativ.
 
-*2) Summe in der 5. und 7. Klasse jeweils 6, in der 6. Klasse 7 und
+2) Summe in der 5. und 7. Klasse jeweils 6, in der 6. Klasse 7 und in der 8. Klasse 5 Wochenstunden.
 
-in der 8. Klasse 5 Wochenstunden.
-
-*3) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
+3) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
 
 Im übrigen wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalunterricht bzw. mit Bildnerischem Gestalten und Werkerziehung.
 
 ## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Wie Anlage A.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 Wie Anlage B, mit folgenden Abweichungen:
 
-MUSIKERZIEHUNG
+### MUSIKERZIEHUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Wie Lehrplan des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung, Anlage A/m2, wobei auf die Möglichkeiten eines Oberstufenrealgymnasiums Bedacht zu nehmen ist.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. bis 8. Klasse:
+### 5. bis 8. Klasse:
 
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
 
-INSTRUMENTALUNTERRICHT
+### INSTRUMENTALUNTERRICHT
 
 Wie Anlage A/m2.
 
-BILDNERISCHE ERZIEHUNG
+### BILDNERISCHE ERZIEHUNG
 
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
 
-WERKERZIEHUNG
+### WERKERZIEHUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Wie im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
 
@@ -176,55 +126,57 @@ Der Unterricht soll technisches Grundwissen und Technikverständnis sowie manuel
 
 Die praktische und theoretische Auseinandersetzung mit technischen Produkten und Bildungsinhalten soll:
 
-- - Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
+- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
 
-- - Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
+- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
 
-- - Sach- und Methodenkompetenz für Problemlösungsprozesse
+- – Sach- und Methodenkompetenz für Problemlösungsprozesse
 
-- - Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
+- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
 
-- - sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
+- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
 
-- - den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
+- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
 
-- - die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
+- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
 
-- - die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
+- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
 
-- - Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
+- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
 
-- - Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
+- – Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
 
-- - Gestaltungswillen und Freude an der eigenen Arbeit und Leistung entwickeln und fördern sowie einen wesentlichen Beitrag
+- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung
 
-- - zur Orientierung in der technischen Umwelt
+entwickeln und fördern sowie einen wesentlichen Beitrag
 
-- - zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
+- – zur Orientierung in der technischen Umwelt
 
-- - zur Identitätsfindung und Persönlichkeitsbildung
+- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
 
-- - für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
+- – zur Identitätsfindung und Persönlichkeitsbildung
 
-- - zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
+- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
 
-- - zur kompetenten Mitgestaltung des Lebensraums
+- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
 
-- - zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
+- – zur kompetenten Mitgestaltung des Lebensraums
 
-- - zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
+- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
 
-- - zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
+- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
 
-- - zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
+- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
+
+- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
 
 leisten.
 
-Beitrag zu den Aufgabenbereichen der Schule:
+### Beitrag zu den Aufgabenbereichen der Schule:
 
 Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
-Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen:
 
 Sprache und Kommunikation:
 
@@ -246,7 +198,7 @@ Gesundheit und Bewegung:
 
 Erkennen ergonomischer Aspekte bei Gebrauchsgegenständen und ihre Bedeutung in Architektur und Design; Steigern der Lebensqualität durch kompetenten Umgang mit technischen Einrichtungen; Entwickeln von elementaren technischen Kompetenzen und von Gesundheits- und Sicherheitsbewusstsein
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt “Lehrstoff” sind auf die Sachbereiche “Gebaute Umwelt”, “Technik”
 
@@ -262,58 +214,58 @@ Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geei
 
 Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. Klasse:
-
-Die Schülerinnen und Schüler sollen
-
-  - - sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
-
-  - - Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
-
-  - - Einsichten in Konstruktions- und Funktionsstrukturen von zweckgebundenen Gegenständen und Objekten (wie zB einfache Gebrauchsgegenstände, Architektur, Gebrauchskeramik, einfache Musikinstrumente, Spielzeug) gewinnen
-
-  - - funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen erkennen und gestalten (dreidimensionale Funktionsmodelle, Verständigungsmodelle, Modellbaukasten usw.)
-
-  - - funktionelle, räumliche und statische Zusammenhänge zeichnerisch darstellen (Ideenskizzen, Werkzeichnungen, Planzeichnungen, räumlich-perspektivische Darstellungsformen usw.)
-
-  - - zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
-
-  - - Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
-
-  - - funktionelle Zusammenhänge von technischen Systemen erfahren
-
-  - - klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
-
-  - - Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
-
-  - - Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
-
-  - - den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
+### 5. Klasse:
 
 Die Schülerinnen und Schüler sollen
 
-  - - sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
+- – sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
 
-  - - Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
+- – Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
 
-  - - klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
+- – Einsichten in Konstruktions- und Funktionsstrukturen von zweckgebundenen Gegenständen und Objekten (wie zB einfache Gebrauchsgegenstände, Architektur, Gebrauchskeramik, einfache Musikinstrumente, Spielzeug) gewinnen
 
-  - - Kenntnisse über Werkstoffe, Werkzeug und Maschinen erwerben
+- – funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen erkennen und gestalten (dreidimensionale Funktionsmodelle, Verständigungsmodelle, Modellbaukasten usw.)
 
-  - - Einblicke in Gegebenheiten und Entwicklungen in der technisch geprägten Umwelt sowie moderne Werkstoffe und Technologien erhalten
+- – funktionelle, räumliche und statische Zusammenhänge zeichnerisch darstellen (Ideenskizzen, Werkzeichnungen, Planzeichnungen, räumlich-perspektivische Darstellungsformen usw.)
 
-  - - Einsichten in den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung (Designprozess) gewinnen
+- – zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
 
-  - - die Bedeutung des Designs für die Produktentwicklung erkennen
+- – Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
 
-  - - Kenntnisse über die Verflechtung von Technik, Wirtschaft, Gesellschaft, Politik und Kultur erwerben
+- – funktionelle Zusammenhänge von technischen Systemen erfahren
 
-  - - manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
+- – klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
+
+- – Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
+
+- – Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
+
+- – den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
 
 Die Schülerinnen und Schüler sollen
 
-  - - sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
+- – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
 
-  - - mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
+- – Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
+
+- – klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
+
+- – Kenntnisse über Werkstoffe, Werkzeug und Maschinen erwerben
+
+- – Einblicke in Gegebenheiten und Entwicklungen in der technisch geprägten Umwelt sowie moderne Werkstoffe und Technologien erhalten
+
+- – Einsichten in den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung (Designprozess) gewinnen
+
+- – die Bedeutung des Designs für die Produktentwicklung erkennen
+
+- – Kenntnisse über die Verflechtung von Technik, Wirtschaft, Gesellschaft, Politik und Kultur erwerben
+
+- – manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
+
+Die Schülerinnen und Schüler sollen
+
+- – sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
+
+- – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
