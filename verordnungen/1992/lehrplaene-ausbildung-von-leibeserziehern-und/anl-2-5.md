@@ -1,6 +1,6 @@
 Anlage B.5
 
-REITTRAINERAUSBILDUNG FÜR DRESSUR, SPRINGEN ODER VIELSEITIGKEIT
+## REITTRAINERAUSBILDUNG FÜR DRESSUR, SPRINGEN ODER VIELSEITIGKEIT
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -42,11 +42,9 @@ Kaufmännisches
 
 Rechnen ............. - 7,5 - 7,5
 
-6. Geschichte der
+6. Geschichte von
 
-Leibesübungen (des
-
-Sports) ............. - 2,5 - 2,5
+Bewegung und Sport .. - 2,5 - 2,5
 
 7. Sportbiologie
 
@@ -154,7 +152,7 @@ Der Bildungsgang wird in drei Semestern durchgeführt. Um Spitzenleistungen vorz
 
 In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -176,9 +174,9 @@ Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 
 zu raffen.
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+## AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
 2. DEUTSCH
 
@@ -228,7 +226,7 @@ Lehrstoff:
 
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
 
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 6. GESCHICHTE VON BEWEGUNG UND SPORT
 
 Bildungs- und Lehraufgabe:
 

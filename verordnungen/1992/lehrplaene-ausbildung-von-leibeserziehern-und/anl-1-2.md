@@ -2,11 +2,11 @@ Anlage A.2
 
 ----------
 
-LEIBESERZIEHERAUSBILDUNG
+## LEIBESERZIEHERAUSBILDUNG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
-Der Lehrgang zur Ausbildung von Leibeserziehern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Leibeserziehers vertraut zu machen. Leibeserzieher im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Lehrer für den Unterricht im Fach Leibesübungen, der befähigt ist, einen den Lehrplänen entsprechenden Unterricht in Leibesübungen zu erteilen.
+Der Lehrgang zur Ausbildung von Leibeserziehern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Leibeserziehers vertraut zu machen. Leibeserzieher im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Lehrer für den Unterricht im Fach Bewegung und Sport, der befähigt ist, einen den Lehrplänen entsprechenden Unterricht in Bewegung und Sport zu erteilen.
 
 II. STUNDENTAFEL
 
@@ -52,7 +52,9 @@ wählbar)
 
 (siehe Anlage A. 1) .... - - 4 7 11
 
-IV. Spezialfach (Leibesübungen)
+IV. Spezialfach (Bewegung und
+
+Sport an Schulen)
 
 42. Schulrechtskunde und
 
@@ -62,11 +64,9 @@ Organisation des
 
 Schulwesens ......... - - 2 - 2
 
-43. Methodik der
+43. Methodik von Bewegung
 
-Leibesübungen an
-
-Schulen ............. - - 2 - 2
+und Sport an Schulen . - - 2 - 2
 
 44. Spezielle Pädagogik . - - 2 2 4
 
@@ -90,17 +90,17 @@ B. Freigegenstände
 
 Zusätzliches Spezialfach wie A/III (Siehe Anlage A.1).
 
-III. ALLGEMEINE BESTIMMUNGEN UND
+## III. ALLGEMEINE BESTIMMUNGEN UND
 
 DIDAKTISCHE GRUNDSÄTZE
 
-Das Fach „Leibeserziehung an Schulen'' darf nur von den Schülern besucht werden, die die Sportlehrerausbildung mit mindestens einem Spezialfach absolvieren und in der Ausbildung einen mindestens guten Studienfortgang aufweisen.
+Das Spezialfach „Bewegung und Sport an Schulen“ darf nur von den Schülern besucht werden, die die Sportlehrerausbildung mit mindestens einem Spezialfach absolvieren und in der Ausbildung einen mindestens guten Studienfortgang aufweisen.
 
 Die Ausbildung soll zur Erfüllung der Unterrichtsarbeit des Lehrers gem. § 17 Abs. 1 Schulunterrichtsgesetz, BGBl. Nr. 472/1986, in der geltenden Fassung befähigen.
 
 Zu Beginn der Ausbildung, die im 3. Semester einsetzt, ist den Schülern der Ausbildungsgang genau zu erklären, und es sind Hinweise auf die späteren Berufsmöglichkeiten zu geben. Der Unterricht in den einzelnen speziell schulischen Gegenständen hat auf die spätere Tätigkeit als Leibeserzieher Bedacht zu nehmen.
 
-Der Lehrstoff ist auf die Anforderungen der Leibesübungen in Schulen bezogen darzubieten, wobei Ergänzungen durch Anschauungsmaterial, Filme, Demonstrationen usw. zum besseren Verstehen des Gebotenen und zum leichteren Anwenden im Unterricht beitragen sollen. Auf Querverbindungen der Unterrichtsgegenstände zum Sport ist hinzuweisen.
+Der Lehrstoff ist auf die Anforderungen von Bewegung und Sport in Schulen bezogen darzubieten, wobei Ergänzungen durch Anschauungsmaterial, Filme, Demonstrationen usw. zum besseren Verstehen des Gebotenen und zum leichteren Anwenden im Unterricht beitragen sollen. Auf Querverbindungen der Unterrichtsgegenstände zum Sport ist hinzuweisen.
 
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
@@ -142,11 +142,11 @@ Lehrstoff:
 
 Einschlägige Teile des Schulunterrichtsrechtes, des Schulorganisationsrechtes, des Schulerhaltungsrechtes sowie des Schulaufsichtsrechtes; Aufsichtspflicht und Verantwortlichkeit des Lehrers.
 
-- 43. Methodik der Leibesübungen
+- 43. Methodik von Bewegung und Sport an Schulen
 
 Bildungs- und Lehraufgabe:
 
-Wissen und Kenntnisse in den fachdidaktischen Bereichen der schulischen Leibesübungen und der darauf aufbauenden methodischen Maßnahmen für einen schulgerechten Unterricht.
+Wissen und Kenntnisse in den fachdidaktischen Bereichen von Bewegung und Sport an Schulen und der darauf aufbauenden methodischen Maßnahmen für einen schulgerechten Unterricht.
 
 Lehrstoff:
 
@@ -214,6 +214,6 @@ Lehrstoff:
 
 - 4. Semester (3 Wochenstunden)
 
-Behandlung der im Gegenstand „Methodik der Leibesübungen an Schulen'' angeführten Lerninhalte an Hand aktueller Fachliteratur.
+Behandlung der im Gegenstand „Methodik von Bewegung und Sport an Schulen“ angeführten Lerninhalte an Hand aktueller Fachliteratur.
 
-Exemplarische Behandlung von methodischen Einzelfragen, soweit sie für die schulischen Leibesübungen relevant sind.
+Exemplarische Behandlung von methodischen Einzelfragen, soweit sie für Bewegung und Sport an Schulen relevant sind.

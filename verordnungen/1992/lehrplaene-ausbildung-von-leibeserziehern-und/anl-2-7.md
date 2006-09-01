@@ -2,7 +2,7 @@ Anlage B.7
 
 ---------------
 
-TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/PISTOLE
+## TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/PISTOLE
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -58,11 +58,9 @@ Organisationslehre ... 1,0 (5,0) - -
 
 Kaufmännisches Rechnen - - 1,0 (5,0)
 
-6. Geschichte der
+6. Geschichte von Bewegung
 
-Leibesübungen (des
-
-Sports) .............. 0,5 (2,5) - -
+und Sport ............. 0,5 (2,5) - -
 
 7. Sportbiologie
 
@@ -174,11 +172,9 @@ Kaufmännisches
 
 Rechnen ............ - - 1,0 (5,0)
 
-6. Geschichte der
+6. Geschichte von
 
-Leibesübungen
-
-(des Sports) ....... - - 0,5 (2,5)
+Bewegung und Sport . - - 0,5 (2,5)
 
 7. Sportbiologie
 
@@ -264,7 +260,7 @@ B. Pflichtpraktikum
 
 Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus.
 
-Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftpistole'' (Wintersaison) und „Feuerpistole'' (Sommersaison) beinhalten.
+Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftpistole” (Wintersaison) und „Feuerpistole” (Sommersaison) beinhalten.
 
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
@@ -278,7 +274,7 @@ In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf 
 
 In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 

@@ -1,6 +1,6 @@
 Anlage A.6
 
-AUSBILDUNG VON LEHRERN FÜR GESPANNFAHREN
+## AUSBILDUNG VON LEHRERN FÜR GESPANNFAHREN
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -42,11 +42,9 @@ Kaufmännisches
 
 Rechnen ............. 2,5 - - 2,5
 
-6. Geschichte der
+6. Geschichte von Bewegung
 
-Leibesübungen (des
-
-Sports) ............. 2,5 - - 2,5
+und Sport ........... 2,5 - - 2,5
 
 7. Sportbiologie
 
@@ -132,7 +130,7 @@ III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
 Der Bildungsgang wird in drei Semestern durchgeführt. In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen Fächern, ist auf die spätere Berufsausübung des Lehrers für Gespannfahren Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Gegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -206,7 +204,7 @@ Lehrstoff:
 
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
 
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 6. GESCHICHTE VON BEWEGUNG UND SPORT
 
 Bildungs- und Lehraufgabe:
 

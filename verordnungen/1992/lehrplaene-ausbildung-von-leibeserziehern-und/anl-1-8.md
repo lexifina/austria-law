@@ -1,6 +1,6 @@
 Anlage A.8
 
-SKILEHRER- UND SKIFÜHRERAUSBILDUNG
+## SKILEHRER- UND SKIFÜHRERAUSBILDUNG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -32,9 +32,9 @@ Organisationslehre .......... 3,0 0,0 3,0
 
 5. Betriebskunde ............... 5,0 5,0 10,0
 
-6. Geschichte der Leibesübungen
+6. Geschichte von Bewegung und
 
-und des Skilaufs ............ 0,0 6,0 6,0
+Sport sowie des Skilaufs .... 0,0 6,0 6,0
 
 7. Materialkunde und
 
@@ -148,7 +148,7 @@ Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächer
 
 Im Teil II, Praxis, sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntgabe gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -170,9 +170,9 @@ Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 
 zu raffen.
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+## AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
 1. RELIGION
 
@@ -240,7 +240,7 @@ Grundsätze des Arbeits- und Sozialrechtes; straf- und zivilrechtliche Folgen; V
 
 Grundbegriffe der Steuerlehre und des Rechnungswesens. Einführung in das Skischulmanagement und die Verhaltenstechnik zur Berufsausübung.
 
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (SKIGESCHICHTE)
+- 6. GESCHICHTE VON BEWEGUNG UND SPORT SOWIE DES SKILAUFS
 
 Bildungs- und Lehraufgabe:
 

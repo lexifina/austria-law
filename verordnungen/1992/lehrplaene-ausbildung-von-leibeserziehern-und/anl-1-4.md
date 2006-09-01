@@ -1,6 +1,6 @@
 Anlage A.4
 
-REITLEHRERAUSBILDUNG
+## REITLEHRERAUSBILDUNG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -38,11 +38,9 @@ Organisationslehre ..... 5,0 -- -- -- 5,0
 
 Kaufmännisches Rechnen . -- 7,5 -- -- 7,5
 
-6. Geschichte der
+6. Geschichte von Bewegung
 
-Leibesübungen (des
-
-Sports) ................ -- 2,5 -- -- 2,5
+und Sport .............. -- 2,5 -- -- 2,5
 
 7. Sportbiologie
 
@@ -144,7 +142,7 @@ III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
 Der Bildungsgang wird in vier Semestern durchgeführt. Um Spitzenleistungen vorzubereiten und zu erreichen, sind unter Verwendung moderner Erkenntnisse und Erfahrungen spezielle Methoden und Maßnahmen notwendig, mit denen die Lehrgangsteilnehmer eingehend vertraut zu machen sind. In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonderer Weise die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial, Filmen, Demonstrationen und die Durchführung von Exkursionen zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen sollen. Auf die Querverbindungen zwischen den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Teilnehmer sind zur Selbständigkeit anzuregen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -166,9 +164,9 @@ Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
 
 zu raffen.
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+## AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
 2. DEUTSCH
 
@@ -218,7 +216,7 @@ Lehrstoff:
 
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
 
-- 6. GESCHICHTE DER LEIBESÜBUNGEN (DES SPORTS)
+- 6. Geschichte von Bewegung und Sport
 
 Bildungs- und Lehraufgabe:
 

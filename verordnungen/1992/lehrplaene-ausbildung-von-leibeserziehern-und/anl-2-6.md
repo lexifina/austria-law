@@ -2,7 +2,7 @@ Anlage B.6
 
 --------------
 
-TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/GEWEHR
+## TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/GEWEHR
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -54,11 +54,9 @@ Kaufmännisches
 
 Rechnen ............ - - 1,0 (5,0)
 
-6. Geschichte der
+6. Geschichte von
 
-Leibesübungen (des
-
-Sports) ............ 0,5 (2,5) - -
+Bewegung und Sport . 0,5 (2,5) - -
 
 7. Sportbiologie
 
@@ -174,11 +172,9 @@ Kaufmännisches
 
 Rechnen ............ - - 1,0 (5,0)
 
-6. Geschichte der
+6. Geschichte von
 
-Leibesübungen
-
-(des Sports) ....... - - 0,5 (2,5)
+Bewegung und Sport . - - 0,5 (2,5)
 
 7. Sportbiologie
 
@@ -262,7 +258,7 @@ B. Pflichtpraktikum
 
 Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus.
 
-Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftgewehr'' (Wintersaison) und „Kleinkaliber-Dreistellungbewerbe'' (Sommersaison) beinhalten.
+Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftgewehr” (Wintersaison) und „Kleinkaliber-Dreistellungbewerbe” (Sommersaison) beinhalten.
 
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
@@ -368,7 +364,7 @@ Lehrstoff:
 
 Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing.
 
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 
 Bildungs- und Lehraufgabe:
 

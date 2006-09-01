@@ -2,7 +2,7 @@ Anlage A.1
 
 ----------
 
-SPORTLEHRERAUSBILDUNG
+## SPORTLEHRERAUSBILDUNG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -42,9 +42,9 @@ Organisationslehre............. 1 - - - 1
 
 Kaufmännisches Rechnen......... 1 1 - - 2
 
-7. Geschichte der Leibesübungen
+7. Geschichte von Bewegung
 
-(des Sports)................... 1 - - - 1
+und Sport...................... 1 - - - 1
 
 8. Gerätekunde und Sportstättenbau 1 - - - 1
 
@@ -190,7 +190,7 @@ Die Ausbildung in den fachdidaktischen Übungen (Ggst. 19-37) soll den künftige
 
 In den fachdidaktischen Übungen jener Sportarten, in denen meßbare Leistungen erbracht werden müssen, sind Limits zu erbringen, die den Schülern zu Beginn der Unterrichtsveranstaltung mitgeteilt werden müssen. Diese Anforderungen bilden eine der Grundlagen für einen positiven Abschluß.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -198,7 +198,7 @@ IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Bildungs- und Lehraufgaben:
 
-Unter Bedachtnahme auf die Aufgaben der Schulen gemäß dem Bundesgesetz über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern sowie unter Bedachtnahme auf die allgemeinen Bildungsziele in den Lehrplänen der einzelnen Lehrgänge soll auch der Religionsunterricht vor allem auf die spezielle berufliche Situation der zukünftigen Leibeserzieher und Sportlehrer ausgerichtet sein. Ausgangspunkt ist das Kulturphänomen „Sport''. Dieses gilt es hinsichtlich ethischer, philosophisch-anthropologischer und theologischer Grundlagen zu reflektieren, zu begründen und in seinen Problemen richtungsweisend aufzuarbeiten. Der Religionsunterricht hat ausgehend von einem anthropologischen Grundsatz die theologische Dimension, vor allem in den ethisch-anthropologischen Fragen sowie die Letztbegründung und ganzheitliche Einordnung in den christlichen Lebensentwurf aufzuzeigen und Jesus Christus als Sinnantwort für den Menschen zu verkünden. Der Unterricht soll in besonderer Weise gewissensbildend wirken sowie Erziehung zu Frieden und verantworteter Freizeit sein. Der Religionsunterricht soll darlegen, daß Sport kein Religionsersatz sein kann. In den Unterricht ist daher die zeitgemäße Begründung des Sonntagsgottesdienstes einzubauen. Probleme der Freizeit-, Wochenend- und Sportentwicklung müssen aufgezeigt werden. Die positiven Werte des Sports sind überzeugend herauszuarbeiten, und auf Fehlentwicklungen muß aufmerksam gemacht werden. Die Leiblichkeit des Menschen ist biblisch aufzuweisen, zu begründen und zu bewerten.
+Unter Bedachtnahme auf die Aufgaben der Schulen gemäß dem Bundesgesetz über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern sowie unter Bedachtnahme auf die allgemeinen Bildungsziele in den Lehrplänen der einzelnen Lehrgänge soll auch der Religionsunterricht vor allem auf die spezielle berufliche Situation der zukünftigen Leibeserzieher und Sportlehrer ausgerichtet sein. Ausgangspunkt ist das Kulturphänomen „Sport”. Dieses gilt es hinsichtlich ethischer, philosophisch-anthropologischer und theologischer Grundlagen zu reflektieren, zu begründen und in seinen Problemen richtungsweisend aufzuarbeiten. Der Religionsunterricht hat ausgehend von einem anthropologischen Grundsatz die theologische Dimension, vor allem in den ethisch-anthropologischen Fragen sowie die Letztbegründung und ganzheitliche Einordnung in den christlichen Lebensentwurf aufzuzeigen und Jesus Christus als Sinnantwort für den Menschen zu verkünden. Der Unterricht soll in besonderer Weise gewissensbildend wirken sowie Erziehung zu Frieden und verantworteter Freizeit sein. Der Religionsunterricht soll darlegen, daß Sport kein Religionsersatz sein kann. In den Unterricht ist daher die zeitgemäße Begründung des Sonntagsgottesdienstes einzubauen. Probleme der Freizeit-, Wochenend- und Sportentwicklung müssen aufgezeigt werden. Die positiven Werte des Sports sind überzeugend herauszuarbeiten, und auf Fehlentwicklungen muß aufmerksam gemacht werden. Die Leiblichkeit des Menschen ist biblisch aufzuweisen, zu begründen und zu bewerten.
 
 Didaktische Grundsätze:
 
@@ -220,7 +220,7 @@ Ehrlichkeit, Selbstbeherrschung, Selbstlosigkeit, verzeihen und sich entschuldig
 
 B. Fairneß:
 
-Abriß einer philosophischen Ethik über die Frage von „Gut und Böse'': Kant - Kategorischer Imperativ; Thomas von Aquin - Naturrechtsethik; Neues Testament - Goldene Regel. Die Schwächen europäischer Ethiken aufzeigen (Utilitarismus, Durchschnittsmoral, Erfolgsethik, Hedonismus ...). Darlegung der ethischen Problematik des reinen „Erfolgssports'' anhand des „taktischen Fouls''; Gegenkonzepte gegen Gewaltstrukturen aufzeigen und positive Möglichkeiten, die zum Erfolg führen können, aufzeigen. Bibeltexte (Bergpredigt, Rangstreit der Jünger, vom sinnlosen Reichtum ua.).
+Abriß einer philosophischen Ethik über die Frage von „Gut und Böse”: Kant - Kategorischer Imperativ; Thomas von Aquin - Naturrechtsethik; Neues Testament - Goldene Regel. Die Schwächen europäischer Ethiken aufzeigen (Utilitarismus, Durchschnittsmoral, Erfolgsethik, Hedonismus ...). Darlegung der ethischen Problematik des reinen „Erfolgssports” anhand des „taktischen Fouls”; Gegenkonzepte gegen Gewaltstrukturen aufzeigen und positive Möglichkeiten, die zum Erfolg führen können, aufzeigen. Bibeltexte (Bergpredigt, Rangstreit der Jünger, vom sinnlosen Reichtum ua.).
 
 C. Hochleistungs- und Berufssport:
 
@@ -228,7 +228,7 @@ Den positiven Sinn ua. am Gleichnis von den Talenten, Grenzen und Unsinn desselb
 
 D. Konflikte im Sport:
 
-Wert-, Normen-, Interessen- und Rollenkonflikte; damit im Zusammenhang der Konflikt zwischen Gottesdienstbesuch und Sportveranstaltungen am Sonntagvormittag (besonders für Jugendliche und Ministranten); richtige und falsche Konfliktlösungsstrategien. Orientierung an Jesus Christus bei Konfliktlösung: Kreuz auf sich nehmen (Grenze von Konfliktlösungen), Gleichnis vom verlorenen Sohn (verzeihen lernen); das Hohelied der Liebe nach Paulus ua. Bibeltexte; am Beispiel „Trainereffekt'' eine oftmalige falsche und „billige'' Konfliktlösung aufzeigen; der Trainer muß selbst lernen und lehren, vor allem in Kampfsportarten, verzeihen und vergessen können, Ungerechtigkeiten ertragen, sich entschuldigen lernen. Schuld und Vergebung.
+Wert-, Normen-, Interessen- und Rollenkonflikte; damit im Zusammenhang der Konflikt zwischen Gottesdienstbesuch und Sportveranstaltungen am Sonntagvormittag (besonders für Jugendliche und Ministranten); richtige und falsche Konfliktlösungsstrategien. Orientierung an Jesus Christus bei Konfliktlösung: Kreuz auf sich nehmen (Grenze von Konfliktlösungen), Gleichnis vom verlorenen Sohn (verzeihen lernen); das Hohelied der Liebe nach Paulus ua. Bibeltexte; am Beispiel „Trainereffekt” eine oftmalige falsche und „billige” Konfliktlösung aufzeigen; der Trainer muß selbst lernen und lehren, vor allem in Kampfsportarten, verzeihen und vergessen können, Ungerechtigkeiten ertragen, sich entschuldigen lernen. Schuld und Vergebung.
 
 E. Weitere Themen:
 
@@ -384,7 +384,7 @@ Begriff der Betriebsführung, der Güterverwaltung, des An- und Verkaufes; Grund
 
 Versicherungs- und Buchhaltungsfragen. Investitionsfinanzierung.
 
-- 7. Geschichte der Leibesübungen (des Sports)
+- 7. Geschichte von Bewegung und Sport
 
 Bildungs- und Lehraufgabe:
 

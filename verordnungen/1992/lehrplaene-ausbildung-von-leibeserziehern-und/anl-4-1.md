@@ -2,7 +2,7 @@ Anlage D.1
 
 --------------
 
-AUSBILDUNG VON SPORT-JUGENDLEITERN
+## AUSBILDUNG VON SPORT-JUGENDLEITERN
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -48,9 +48,9 @@ Organisationslehre ....... 0,5 (2,5)
 
 Kaufmännisches Rechnen ... 0,5 (2,5)
 
-5. Geschichte der
+5. Geschichte von Bewegung
 
-Leibesübungen (des Sports) 0,5 (2,5)
+und Sport ................ 0,5 (2,5)
 
 6. Sportbiologie (Funktionelle
 
@@ -124,7 +124,7 @@ Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden
 
 In den einzelnen Unterrichtsstunden ist die pädagogische und erzieherische Zielsetzung zu berücksichtigen. In allen Gegenständen, besonders in den theoretischen, ist auf die spätere Berufsausübung des Sport-Jugendleiters Bedacht zu nehmen. Der Lehrstoff ist zum besseren Verständnis und zur leichteren Anwendung in der Praxis unter Heranziehung von Anschauungsmaterial wie Filmen, Demonstrationen usw. darzubieten. Fächerübergreifender Unterricht ist anzustreben, und auf die Querverbindungen in den einzelnen Gegenstände ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben. Die Teilnehmer sind zur Selbständigkeit anzuregen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -186,7 +186,7 @@ Lehrstoff:
 
 Einfache Buchhaltung; Berechnungsarten bei Zeitnehmungssystemen; Einsatz elektronischer Hilfsmittel im Sport (Taschenrechner, EDV, PC); formelhafte Darstellung und einfache Testverrechnung in der Biomechanik.
 
-- 5. Geschichte der Leibesübungen (des Sports)
+- 5. Geschichte von Bewegung und Sport
 
 Bildungs- und Lehraufgabe:
 

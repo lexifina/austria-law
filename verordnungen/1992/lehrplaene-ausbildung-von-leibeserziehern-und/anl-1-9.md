@@ -1,6 +1,6 @@
 Anlage A.9
 
-SNOWBOARDLEHRER UND SNOWBOARDFÜHRERAUSBILDUNG
+## SNOWBOARDLEHRER UND SNOWBOARDFÜHRERAUSBILDUNG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -86,13 +86,11 @@ männisches
 
 Rechnen ..... 1,0 (0,5) 0,5 (2,5) 1,5 (7,5)
 
-7. Geschichte
+7. Geschichte von
 
-der
+Bewegung und
 
-Leibesübungen
-
-(des Sports) - - 1,0 (5,0) 1,0 (5,0)
+Sport ....... - - 1,0 (5,0) 1,0 (5,0)
 
 8. Gerätekunde
 
@@ -218,7 +216,7 @@ Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächer
 
 Im Teil II, Praxis, sind methodische Hinweise zu geben und sind die Schüler zu Selbständigkeit hinzuführen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -236,7 +234,7 @@ Lehrstoff:
 
 Siehe Anlage A.1 Abschnitt IV; der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und zu raffen.
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
@@ -312,7 +310,7 @@ Grundsätze des Arbeits- und Sozialrechtes; straf- und zivilrechtliche Grundlage
 
 Grundbegriffe des Steuerrechts und des Rechnungswesens. Einführung in das Betriebsmanagement und die Verhaltenstechniken zur Berufsausübung.
 
-- 7. Geschichte der Leibesübungen (des Sports)
+- 7. Geschichte von Bewegung und Sport
 
 Bildungs- und Lehraufgabe:
 
@@ -476,7 +474,7 @@ Spezielle Konditionsschulung im Bereich der leistungsbestimmenden Belastungskomp
 
 Die in den Lehrbereichen angesprochenen Lehrinhalte (in der Folge, der Österreichische Lehrplan genannt) sind als praktisches Eigenkönnen (spezielles Fertigkeitsniveau) sicherzustellen.
 
-In der vorliegenden Form zeigt dieser Lehrplan eine methodische Grundschule des Snowboardens mit einem möglichst offenen und neutralen Aufbau um das Gerüst des "Driftschwunges" und des "Geschnittenen Schwunges", wobei die Alpintechnik und die Freestyletechnik als absolut gleichwertig anzusehen sind. Erst in der Folge ist ein weiterer spartenspezifischer methodischer Aufbau angezeigt (Teilung in Alpin- und Freestyle, diverse Wettkampfformen).
+In der vorliegenden Form zeigt dieser Lehrplan eine methodische Grundschule des Snowboardens mit einem möglichst offenen und neutralen Aufbau um das Gerüst des “Driftschwunges” und des “Geschnittenen Schwunges”, wobei die Alpintechnik und die Freestyletechnik als absolut gleichwertig anzusehen sind. Erst in der Folge ist ein weiterer spartenspezifischer methodischer Aufbau angezeigt (Teilung in Alpin- und Freestyle, diverse Wettkampfformen).
 
 18.1 Lehrbereich: Vorbereitende Übungen und Gewöhnen an das Gerät
 
@@ -606,7 +604,7 @@ B. Praktische Lehrfächer:
 
   - a) Anlegen von Aufstiegsspuren.
 
-  - b) Snowboardtechnik nach dem bestehenden Lehrplan, jedoch mit besonderer Berücksichtigung des "hochalpinen" Snowboardens.
+  - b) Snowboardtechnik nach dem bestehenden Lehrplan, jedoch mit besonderer Berücksichtigung des “hochalpinen” Snowboardens.
 
 - 2. Anlegen einer Abfahrtsspur für schwächere Fahrer oder eine Gruppe in gutem und schlechtem Schnee.
 

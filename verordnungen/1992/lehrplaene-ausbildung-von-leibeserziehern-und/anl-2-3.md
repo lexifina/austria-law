@@ -2,7 +2,7 @@ Anlage B.3
 
 -------------
 
-AUSBILDUNG VON FUSSBALLTRAINERN
+## AUSBILDUNG VON FUSSBALLTRAINERN
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -13,6 +13,8 @@ Fußballtrainer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmun
 II. STUNDENTAFEL
 
 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand zuerst das Wochenstundenausmaß bei einem Unterricht während des gesamten Semesters, daneben ist in Klammern das gesamte Stundenausmaß im Falle der Einbeziehung von Formen des Fernunterrichts angegeben.) (Anm.: Stundentafel nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+
+Bundesgesetzblatt II Nr. 307/2006
 
 III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
@@ -120,7 +122,7 @@ Straf- und zivilrechtliche Haftung (Verein, Sportmanager/Trainer). Analysen aktu
 
 Versicherungsvertrag, Versicherungsbedingungen, Versicherungsschutz, Auswirkungen auf Vereine, Sportmanager und Trainer. (Fallbeispiels-Anwendung und Analysen in Form von Workshops.)
 
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 
 Bildungs- und Lehraufgabe:
 

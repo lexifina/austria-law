@@ -2,7 +2,7 @@ Anlage B.8
 
 --------------
 
-TRAINERAUSBILDUNG FÜR ALLGEMEINE KÖRPERAUSBILDUNG
+## TRAINERAUSBILDUNG FÜR ALLGEMEINE KÖRPERAUSBILDUNG
 
 I. ALLGEMEINES BILDUNGSZIEL
 
@@ -52,11 +52,9 @@ Kaufmännisches
 
 Rechnen ............ - - 1,0 (5,0)
 
-6. Geschichte der
+6. Geschichte von
 
-Leibesübungen
-
-(des Sports) ....... 0,5 (2,5) - -
+Bewegung und Sport . 0,5 (2,5) - -
 
 7. Sportbiologie
 
@@ -162,11 +160,9 @@ Kaufmännisches
 
 Rechnen ............ - - 1,0 (5,0)
 
-6. Geschichte der
+6. Geschichte von
 
-Leibesübungen
-
-(des Sports) ....... - - 0,5 (2,5)
+Bewegung und Sport . - - 0,5 (2,5)
 
 7. Sportbiologie
 
@@ -240,7 +236,7 @@ In den einzelnen Gegenständen und in den Unterrichtsstunden ist in ganz besonde
 
 In allen Gegenständen, besonders jedoch in den theoretischen Fächern, ist auf die spätere Berufsausübung Bedacht zu nehmen. Der Lehrstoff ist in Beziehung auf den Sport darzubieten, wobei das Verwenden von Anschauungsmaterial wie Filme, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zum leichteren Anwenden in der Praxis beitragen soll. Auf die Querverbindungen in den einzelnen Unterrichtsgegenständen ist hinzuweisen. In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler sind zur Selbständigkeit anzuregen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
@@ -318,7 +314,7 @@ Lehrstoff:
 
 Wirtschaftliche Vereinsführung; Geräte- und Sportstättenverwaltung; Grundsätze des Vertragswesens; Versicherungsfragen; Sportmanagement und Sportmarketing; Haftung bei Sportverletzungen und anderen Schäden.
 
-- 6. Geschichte der Leibesübungen (des Sports)
+- 6. Geschichte von Bewegung und Sport
 
 Bildungs- und Lehraufgabe:
 
