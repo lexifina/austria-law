@@ -611,3 +611,15 @@ Jazz-Instrumental 4
 Jazz-Gesang 4
 
 Jazz-Theorie 4
+
+12. Vienna Music Institute des Herrn Mag. Ernst Ritsch
+
+Hauptstudiengang Studiendauer
+
+(in Semestern)
+
+Jazz- und Popularmusik 8
+
+Instrumental(Gesangs)pädagogik für
+
+Jazz- und Popularmusik 8
