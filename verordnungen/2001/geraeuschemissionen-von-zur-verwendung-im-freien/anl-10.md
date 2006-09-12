@@ -1,612 +1,1072 @@
-Anhang 10
+### Anlage
 
-zu § 8
+## Verzeichnis der zugelassenen Prüfstellen für Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen
 
-Verzeichnis der zugelassenen Prüfstellen für Geräuschemissionen von
+(Stand: 20. Juli 2006)
 
-zur Verwendung im Freien vorgesehenen Geräten und Maschinen
+### Vorbemerkung:
 
-(Stand: 15. Februar 2003)
+Die nachfolgend angeführten Gemeldeten Stellen sind entsprechend ihrer Zuständigkeit für die Durchführung der in § 5 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 über Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen bzw. der in Artikel 14 Absatz 1 der Richtlinie 2000/14/EG vorgesehenen Prüfungen, Kontrollen und Überwachungen zugelassen.
 
-Die nachfolgend angeführten Stellen sind entsprechend ihrer Zuständigkeit für die Durchführung der in § 5 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 über Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen bzw. der in Artikel 14 Absatz 1 der Richtlinie 2000/14/EG vorgesehenen Prüfungen, Kontrollen und Überwachungen zugelassen.
+Die aktuelle Liste der Gemeldeten Stellen für Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen kann in der Internet-Seite der Europäischen Kommission in englischer Sprache unter folgender Adresse eingesehen und von dort abgerufen werden:
+
+http://ec.europa.eu/enterprise/newapproach/legislation/nb/ en2000-14-ec.pdf
 
 ÖSTERREICH
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0408
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Technischer Überwachungs-Verein Österreich, TÜV-Österreich Krugerstraße 16
+Technischer Überwachungs-Verein Österreich, TÜV-Österreich
 
-A-1015 Wien
+Krugerstraße 16
 
-Telefon: 0043(0)/1/514 07, Telefax: 0043(0)/1/514 07/60 05, E-Mail:
+1015 Wien
 
-office@tuev.or.at
+Telefon: +43:(0)1:51407.6201, Telefax: +43:(0)1:51407.6205, Email: sei@tuev.or.at
+
+Außenstelle Wels für Lärmmessungen:
+
+Tel.: +43:(0)7242:44177.8200, +43:(0)7242:44177.8205, Email: poi@tuev.or.at
+
+Kennnummer: 0408
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Allgemeine Unfallversicherungsanstalt Sicherheitstechnische Prüfstelle, AUVA-STP
+
+Adalbert Stifter Straße 65
+
+A-1200 Wien
+
+Telefon: +43:(0)1:33111.449 bzw. 534, Telefax: +43:(0)1:33111.347, Email: wolfgang.kunz@auva.at
+
+Kennnummer: 0511
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
 BELGIEN
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 1238
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-AIB-Vinçotte Ecosafer NV
+Vinçotte Environment (Ecosafer N.V.)
 
-Av. Drouart/Drouartlaan, 27-29
+Jan Olieslagerslaan 35 (Cross Point – Leuvensesteenweg 248-B)
 
-B-1160 Brüssel
+1800 Vilvoorde
 
-Telefon: 0032(0)/2/536 84 82, Telefax: 0032(0)/2/536 82 00, E-Mail:
+Telefon: +32:2:6745142, Telefax: +32:2:6745182, Email: environment@vincotte.be
 
-ecosafer@aib-vincotte.be
+Kennnummer: 1238
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 1265
-
-SGS Environmental Services NV
+SGS Belgium N.V.
 
 Haven 407, Polderdijkweg 16
 
-B-2030 Antwerpen
+2030 Antwerpen
 
-Telefon: 0032(0)/3/545 87 50, Telefax: 0032(0)/3/545 87 69, E-Mail:
+Telefon: +32:3:5458750, Telefax: +32:3:5458769, Email: be.environment@sgs.com
 
-be.environment@sgs.com
+Kennnummer: 1265
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
 BUNDESREPUBLIK DEUTSCHLAND
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0032
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-TÜV Nord CERT GmbH Co. KG
+TÜV Nord Cert GmbH Co. KG
 
 Am Tüv 1
 
-D-30519 Hannover
+30519 Hannover
 
-Telefon: 0049/511/986/25 01, Telefax: 0049/511/986/25 55 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Telefon: +49.511.986.2501, Telefax: +49.511.986.2555, Email: info.tncert@tuev-nord.de
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Kennnummer: 0032
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0036
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-TÜV Süddeutschland Bau und Betrieb GmbH
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+TÜV Industrie Service GmbH – TÜV Süd Gruppe
 
 Westendstraße 191
 
-D-80686 München
+80686 München
 
-Telefon: 0049/89/57 91/0, Telefax: 0049/89/57 91/2177 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Telefon: +49:89:51901018, Telefax: +49:89:51901194
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Kennnummer: 0036
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0044
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-RWTÜV Systems GmbH
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+RWTÜV Systems GmbH (TÜV Nord Cert GmbH)
 
 Langemarkstraße 20
 
-Postfach 103261
+45032 Essen
 
-D-45032 Essen
+Telefon: +49:511:986.1470, Telefax: +49:511:986.2555, Email: hstuerwold@tuev-nord.de
 
-Telefon: 0049/201/825/33 67, Telefax: 0049/201/825/33 77 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Kennnummer: 0044
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0125
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-LGA - Landesgewerbeanstalt Bayern
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+TÜV Technische Überwachung Hessen
+
+Rüdesheimer Straße 119
+
+64285 Darmstadt
+
+Telefon: +49:61:51600.0, Telefax: +49:61:51600.290, Email: rainer.weis@tuevhessen.de
+
+Kennnummer: 0091
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader (Ziffer/Anstrich 9)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Mobilkrane (Ziffer/Anstrich 17)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Germanischer Lloyd AG
+
+Vorsetzen 32
+
+20459 Hamburg
+
+Telefon: +49:40:328107.240, Telefax: +49:40:3611497.435, Email: brue@gl-group.com
+
+Kennnummer:0098
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3) Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20) Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+LGA Qualitest GmbH
 
 Tillystraße 2
 
-D-90431 Nürnberg
+90431 Nürnberg
 
-Telefon: 0049/911/655/57 80, Telefax: 0049/911/655/58 84 Hinsichtlich der folgenden im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Telefon: +49:911:655.5776, Telefax: +49:911:655.5777, Email : khoexer@lga.de
 
-- 1. Bauaufzüge für den Materialtransport (mit Verbrennungsmotor)
+Kennnummer: 0125
 
-- 2. Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer)
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- 3. Kompressoren ( 350 kW)
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
 
-- 4. Bauwinden (mit Verbrennungsmotor)
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
 
-- 5. Hydraulikaggregate
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
 
-- 6. Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
 
-Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist)
+Hydraulikaggregate (Ziffer/Anstrich 11)
 
-- 7. Rasentrimmer/Rasenkantenschneider
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
 
-- 8. Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-"sonstigen Gegengewichtsstaplern" gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t)
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
 
-- 9. Motorhacken ( 3 kW)
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
 
-- 10. Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle)
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
 
-- 11. Kraftstromerzeuger ( 400 kW)
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
 
-- 12. Schweißstromerzeuger
+Schweißstromerzeuger (Ziffer/Anstrich 22)
 
-  - - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-  - - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-  - - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0197
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
 TÜV Rheinland Product Safety GmbH
 
 Am Grauen Stein
 
-D- 51105 Köln
+51105 Köln
 
-Telefon: 0049/221/806/20 04, Telefax: 0049/221/806/39 35 Nur hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Kennnummer: 0197
 
-- 1. Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist)
+Telefon: +49:221:806.2004, Telefax: +49:221:806.3935, Email: medicalproducts@de.tuv.com
 
-- 2. Rasentrimmer/Rasenkantenschneider
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- 3. Motorhacken ( 3 kW)
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
 
-  - - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-  - - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
 
-  - - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0363
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-Deutsche Prüfstelle für Land- und Forsttechnik - DPLF, Prüf- und Zertifizierungsstelle
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-Weissensteinstraße 70-72
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Postfach 410356
+Deutsche Prüfstelle für Land- und Forsttechnik, DPLF
 
-D-34114 Kassel
+Weißensteinstraße 70/72
 
-Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen mit Ausnahme der Turmdrehkrane:
+34114 Kassel
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Kennnummer: 0363
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0366
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
 
-Verband der Elektrotechnik, Elektronik, Informationstechnik e.V. - VDE, Prüf- und Zertifizierungsstelle
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader (Ziffer/Anstrich 9)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Hydraulikaggregate (Ziffer/Anstrich 11)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Mobilkrane (Ziffer/Anstrich 17)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Verband der Elektrotechnik Elektronik Informationstechnik e.V., VDE
+
+VDE Prüf- und Zertifizierungsinstitut
 
 Merianstraße 28
 
-D-63060 Offenbach
+63069 Offenbach am Main
 
-Telefon: 0049/69/83 06/228, Telefax: 0049/69/83 06/855 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen außer Turmdrehkrane:
+Telefon: +49:69:8306.228, Telefax: +49:69:8306.855
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Kennnummer: 0366
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0494
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
 
-SLG Prüf- und Zertifizierungsstelle GmbH
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader (Ziffer/Anstrich 9)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Hydraulikaggregate (Ziffer/Anstrich 11)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Mobilkrane (Ziffer/Anstrich 17)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+SLG Prüf- und Zertifizierungs GmbH
 
 Burgstädter Straße 20
 
-D-09232 Hartmannsdorf
+09232 Hartmannsdorf
 
-Hinsichtlich der folgenden im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Telefon: +49:3722:7323.0, Telefax: +49:3722:7323.99, Email: slg@slg-pruef-zert.de
 
-- 1. Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer
+Kennnummer: 0494
 
-- 2. Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist)
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- 3. Rasentrimmer/Rasenkantenschneider
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
 
-- 4. Motorhacken ( 3 kW)
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist (Ziffer/Anstrich 13)
 
-  - - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-  - - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
 
-  - - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0515
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-Fachausschuss Tiefbau, Prüf- und Zertifizierungsstelle im BG-PRÜFZERT des Hauptverbandes der Gewerblichen
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-Berufsgenossenschaften
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Fachausschuss Tiefbau Prüf- und Zertifizierungsstelle im BG-Prüfzert
 
 Landsberger Straße 309
 
-D-80687 München
+80687 München
 
-Telefon: 0049/89/88 97/860, Telefax: 0049/89/88 97/859 Hinsichtlich der folgenden im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Telefon: +49:89:8897.860, Telefax: +49:89:8897.859
 
-- 1. Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer)
+Kennnummer: 0515
 
-- 2. Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- 3. Planiermaschinen ( 500 kW)
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
 
-- 4. Muldenfahrzeuge ( 500 kW)
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
 
-- 5. Hydraulik- und Seilbagger ( 500 kW)
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
 
-- 6. Baggerlader ( 500 kW)
+Muldenfahrzeuge ( 500 kW) (Ziffer/Anstrich 7)
 
-- 7. Grader ( 500 kW)
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
 
-- 8. Müllverdichter, der Bauart nach ein Lader mit Schaufel
+Baggerlader ( 500 kW) (Ziffer/Anstrich 9)
 
-( 500 kW)
+Grader ( 500 kW) (Ziffer/Anstrich 10)
 
-- 9. Lader ( 500 kW)
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
 
-- 10. Mobilkrane
+Lader ( 500 kW) (Ziffer/Anstrich 16)
 
-- 11. Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle)
+Mobilkrane (Ziffer/Anstrich 17)
 
-  - - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
 
-  - - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-  - - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-FINNLAND
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0504
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Maatalousteknologian tutkimus (MTT VAKOLA)
+DEKRA Umwelt GmbH
 
-Agricultural Research Centre of Finland
+Handwerkstraße 15
 
-Vakolantie 55
+70565 Stuttgart
 
-FIN-03400 Vihti
+Telefon: +49:180:1.4636.3375, Fax: +49:711:7861.2363, Email: umwelt@dekra.com
 
-Telefon: 00358/9/22 42 51, Telefax: 00358/9/224 62 10 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Kennnummer: 1533
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
 
-FRANKREICH
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0071
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
 
-Laboratoire National d`Essais (LNE)
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
 
-1, Rue Gaston Boissier
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
 
-F-75724 Paris Cedex 15
+Muldenfahrzeuge (Ziffer/Anstrich 7)
 
-Telefon: 0033/1/40 47 37 00, Telefax: 0033/1/40 47 37 37 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Baggerlader (Ziffer/Anstrich 9)
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Grader ( 500 kW) (Ziffer/Anstrich 10)
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Hydraulikaggregate (Ziffer/Anstrich 11)
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0388
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
 
-Centre National du Machinisme Agricole, du Genie Rural, des Eaux et
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
 
-Forets
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-Parc de Tourvoie
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
 
-Boite postale 44
+Lader ( 500 kW) (Ziffer/Anstrich 16)
 
-F-92163 Antony Cedex
+Mobilkrane (Ziffer/Anstrich 17)
 
-Telefon: 0033/1/40 96 62 20, Telefax: 0033/1/40 96 61 62 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Turmdrehkrane (Ziffer/Anstrich 21)
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0526
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Centre Technique des Industries Mecaniques (CETIM)
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-52, Rue Felix Louat
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-Boite postale 80067
+Schweißstromerzeuger (Ziffer/Anstrich 22)
 
-F-60304 Senlis
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-Telefon: 0033/3/44 67 30 00, Telefax: 0033/3/44 67 30 00 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+DÄNEMARK
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Akustiknet A/S
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Frederikssundsvej 179B
 
-ITALIEN
+2700 Brønshøj
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0066
+Telefon: +45:38:262200, Telefax: +45:38:262205
 
-Istituto Certificazione Europea Prodotti Industriali Srl (ICEPI) Via Emilia Parmese, 11A
-
-I-29010 Pontenure (PC)
-
-Telefon: 0039/05 23/51 75 01, Telefax: 0039/05 23/51 06 20 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0068
-
-Istituto di Ricerche e Collaudi M. Masini Srl
-
-Via Moscova, 11
-
-I-20017 Rho (MI)
-
-Telefon: 0039/02/930 15 17, Telefax: 0039/02/930 81 76 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0303
-
-Istituto Certificazione Europea Srl (ICE)
-
-Via Garibaldi, 20
-
-I-48011 Anzola Emilia (BO)
-
-Telefon: 0039/051/736/700, Telefax: 0039/051/736/701 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0397
-
-Organismo di Certificazione Europea Srl (OCE)
-
-Via Ancona, 21
-
-I-00198 Roma
-
-Telefon: 0039/06/44 23 05 70, Telefax: 0039/06/44 25 01 47 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0407
-
-Istituto Giordano Spa
-
-Via Rossini, 2
-
-I-47041 Bellaria Igea Marina (RN)
-
-Telefon: 0039/05 41/34 30 30, Telefax: 0039/05 41/34 49 18 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0425
-
-Istituto di Certificazione Industriale per la Meccanica Spa (ICIM SPA)
-
-Via G. Giardino, 4
-
-I-20123 Milano (MI)
-
-Telefon: 0039/02/72 53 41, Telefax: 0039/02/72 00 20 98 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0495
-
-Industrial Engineering Consultants Srl (IEC)
-
-Via Botticelli, 151
-
-I-10154 Torino (TO)
-
-Telefon: 0039/011/24 25/353, Telefax: 0039/011/24 25/200 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0496
-
-Consorzio DNV - Modulo Uno
-
-Via Paracelso, 20
-
-I-20041 Agrate Brianza (MI)
-
-Telefon: 0039/039/6056210, Telefax: 0039/039/6058324
-
-Via Cuorgnè, 21
-
-I-10156 Torino (TO)
-
-Telefon: 0039/011/222 22 25, Telefax: 0039/011/222 22 26 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0714
-
-European Certifying Organization Spa (ECO)
-
-Via Granarolo, 62
-
-I-48018 Faenza (RA)
-
-Telefon: 0039/05 46/67 03 40, Telefax: 0039/05 46/67 03 42 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0716
-
-Istituto per le Macchine Movimento Terra e Veicoli Fuoristrada
-
-(IMAMOTER)
-
-Via Canal Bianco, 28
-
-I-44044 Cassana (FE)
-
-Telefon: 0039/05 32/73 56 11, Telefax: 0039/05 32/73 56 66 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0723
-
-Novicon Sas di R. Castelli C.
-
-Via della Fontana
-
-I-23804 Monte Marenzo (Lecco)
-
-Telefon: 0039/03 41/63 46 36, Telefax: 0039/03 41/63 46 79 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0862
-
-PRO-CERT Srl
-
-Via Madrid, 12
-
-I-41049 Sassuolo (MO)
-
-Telefon: 0039/05 36/80 90 17, Telefax: 0039/05 36/80 77 56 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0865
-
-Istituto Servici Europei Tecnologici Srl (ISET)
-
-Via Ciro Menotti, 10
-
-I-41033 Concordia (MO)
-
-Telefon: 0039/051/86 09 95, Telefax: 0039/051/86 32 92 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 1232
-
-Centro Servici Meccanica per l`Agricoltura, Società Consortile Arl
-
-(CESMA)
-
-Via Gorizia, 49
-
-I-42100 Reggio Emilia
-
-Telefon: 0039/05 22/30 26 44, Telefax: 0039/05 22/30 26 46 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
-
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
-
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
-
-LUXEMBURG
-
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0499
-
-Societe Nationale de Certification et d`Homologation S.A.R.L. (SNCH) 11, Route de Sandweiler
-
-LUX-5230 Sandweiler
-
-Telefon: 00352/35 72 14/250, Telefax: 00352/35 72 14/244, E-Mail:
-
-rhubert@snch.lu
+Kennnummer: 1585
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Delta Dansk Elektronik Lys og Akustik
+
+Venlighedsvej 4
+
+2970 Hørsholm
+
+Telefon: +45:7219.4000, Telefax: +45:38:7219.4001, Email: delta@delta.dk
+
+Kennnummer: 0199
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+FINNLAND
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Agrifood Research Finland, Agricultural Engineering Research
+
+Vakolantie 55
+
+03400 Vihti
+
+Telefon: +0358:9:224.251, Telefax: +358:9:224.6210
+
+Kennnummer: 0504
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader (Ziffer/Anstrich 9)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+FRANKREICH
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Laboratoire National d’Essais, LNE
+
+1, rue Gaston Boissier
+
+75724 Paris Cedex 15
+
+Telefon: +33:1:4043.3816, Telefax: +33:1:4043.3737, Email: francois-xavier.ball@lne.fr
+
+Kennnummer: 0071
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Centre National du Machinisme Agricole, du Genie Rural, des Eaux et Forets
+
+Parc de Tourvoie, Boite postale 44
+
+92163 Antony Cedex
+
+Telefon: +33:1:40966220, Telefax: +33:1:40966162
+
+Kennnummer: 0388
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Centre Technique des Industries Mecaniques, CETIM
+
+52, Rue Felix Louat, Boite postale 80067
+
+60304 Senlis
+
+Telefon: +33:3:44673000, Telefax: +33:3:44673400, Email: michel.chotard@cetim.fr
+
+Kennnummer: 0526
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+ITALIEN
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Istituto di Certificazione Europeo Prodotti Industriali S.R.L.
+
+Via Emilia Parmense, 11A
+
+29010 Pontenure (PC)
+
+Telefon: +39:0523:517501, Telefax: +39.0523.510620
+
+Kennnummer: 0066
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+IRCM, Istituto di Ricerche e Collaudi Masini S.R.L.
+
+Via Moscova 11
+
+20017 Rho (Milano)
+
+Telefon: +39:02:9301517, Telefax: +39:02:9308176, Email: istitutomasini@istitutomasini.it
+
+Kennnummer: 0068
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Istituto Certificazione Europea S.R.L.
+
+Via Garibaldi, 20
+
+48011 Anzola Emilia (BO)
+
+Telefon: +39:051:736.700, Telefax: +39:051:736.701
+
+Kennnummer: 0303
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Organismo di Certificazione Europea S.R.L.
+
+Via Ancona, 21
+
+00198 Roma
+
+Telefon: +39:06:44234570, Telefax: +39:06:44250147, Email: info@ocesrl.com
+
+Kennnummer: 0397
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Istituto Giordano S.P.A.
+
+Via Rossini, 2
+
+47041 Bellaria Igea Marina (RN)
+
+Telefon: +39:0541:343030, Telefax: +39:0541:345540
+
+Kennnummer: 0407
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Istituto di Certificazione Industriale per la Meccanica S.P.A., ICIM
+
+Piazza A. Diaz 2
+
+20123 Milano
+
+Telefon: +39:02:725.241, Telefax: +39:02:7200.2098
+
+Kennnummer: 0425
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Industrial Engineering Consultants S.R.L.
+
+Via Botticelli, 51
+
+10154 Torino
+
+Telefon: +39:011:2425.353, Telefax: +39:011:2425.200
+
+Kennnummer: 0495
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Consorzio DNV SCRLS
+
+Via Paracelso 20, Palazzo Andromeda
+
+20041 Agrate Brianza (MI)
+
+Telefon: +39:039:6056210, Telefax: +39:039:6058324
+
+Kennnummer: 0496
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+European Certifying Organization S.P.A., ECO
+
+Via Mengolina, 33
+
+48018 Faenza (RA)
+
+Telefon: +39:0546:624911, Telefax: +39:0546:624922
+
+Kennnummer: 0714
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Istituto per le Macchine Movimento Terra e Veicoli Fuoristrada, IMAMOTER
+
+Via Canal Bianco, 28
+
+44044 Cassana (FE)
+
+Telefon: +39:0532:735611, Telefax: +39:0532:735666
+
+Kennnummer: 0716
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Novicon Sas di Federico Monti C.
+
+Via della Fontana
+
+23804 Monte Marenzo (Lecco)
+
+Telefon: +39:0341:634636, Telefax: +39:0341:634679
+
+Kennnummer: 0723
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+PRO-CERT S.R.L.
+
+Via Madrid, 12
+
+41049 Sassuolo (MO)
+
+Telefon: +39:0536:809017, Telefax: +39:0536:807756
+
+Kennnummer: 0862
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Istituto Servici Europei Tecnologici S.R.L.
+
+Via Ciro Menotti, 10
+
+41033 Concordia (MO)
+
+Telefon: +39:051:860995, Telefax: +39:051:863292
+
+Kennnummer: 0865
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Centro Servici Meccanica per l’Agricoltura, Società Consortile ARL
+
+Via Gorizia, 49
+
+42100 Reggio Emilia
+
+Telefon: +39:0522:302644, Telefax: +39:0522:302646
+
+Kennnummer: 1232
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Sviluppo Tecnologie Industriali S.R.L.
+
+Via Tofaro, 42/B
+
+03039 Frosinone
+
+Telefon: +39:0776:814606, Telefax: +39:0776:814169
+
+Kennnummer: 1659
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+TÜV Italia S.R.L.
+
+Via G. Carducci, 125, edificio 23
+
+20099 Milano
+
+Telefon: +39:0125:636911, Telefax: +39:0125:626999
+
+Kennnummer: 1660
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+LITAUEN
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Statybos Produkcijos Sertifikavimo Centras, SPSC
+
+Linkmenu 28
+
+08217 Vilnius
+
+Telefon: +370:5:2728077, Telefax: +370:5:2728075
+
+Kennnummer: 1401
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Hydraulikaggregate (Ziffer/Anstrich 11)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+LUXEMBURG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Societé Nationale de Certification et d’Homolgation S.A.R.L., SNCH
+
+11, Route de Sandweiler
+
+5230 Sandweiler
+
+Telefon: +352:357214.250, Telefax: +352:357214.244
+
+Kennnummer: 0499
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
 NIEDERLANDE
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0399
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
 ABOMA + KEBOMA BV
 
@@ -614,292 +1074,898 @@ Galvanistraat 1
 
 Postbus 141
 
-NL-6710 BC Ede
+6710 BC Ede
 
-Telefon: 0031(0)/8/63 14 81, Telefax: 0031(0)/8/63 20 13 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Telefon: +31:863:1481, Telefax: +31:863:2013, Email: info@aboma.nl
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Kennnummer: 0399
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Tätigkeit in diesem Bereich eingestellt
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
 NORWEGEN
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0470
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-NEMKO AS
+Nemko AS
 
-Sem Selandsvej 5
+Gaustadalleen 30
 
-N-7465 Trindheim
+PO Box 73 Blindern
 
-Telefon: 0047/73 59 13 70, Telefax: 0047/73 59 28 86 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+0314 Oslo
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Telefon: +47:2296:0330, Telefax: +47:2296:0550
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Kennnummer: 0434
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+POLEN
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Urzad Dozoru Technicznego, UDT
+
+ul. Szczesliwicka 34
+
+02353 Warsawa
+
+Telefon: +48:22:5722101, Telefax: +48:22:6227209
+
+Kennnummer: 1433
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Centralny Institut Ochrony Pracy Panstwowy Institut Badawczy, CIOP-PIB
+
+ul. Czerniakowska 16
+
+00701 Warszawa
+
+Telefon: +48:22:623.3698/4672, Telefax: +48:22:623. 3693/4667, Email: majed@ciop.pl
+
+Kennnummer: 1435
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
+
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Hydraulikaggregate (Ziffer/Anstrich 11)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Mobilkrane (Ziffer/Anstrich 17)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+Turmdrehkrane (Ziffer/Anstrich 21)
+
+Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Osrodek Badawczo – Rozwojowy Predom, OBR
+
+ul. Krakowiakow 53
+
+02255 Warszawa
+
+Telefon: +48:22:8461951, Telefax: +48:22:8461905
+
+Kennnummer: 1451
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Instytut Mechanizacji Budownictwa i Górnictwa Skalnego Imbigs
+
+ul. Racjonalizacji 6/8
+
+02673 Warszawa
+
+Telefon: +48:22:8432703, Telefax: +48:22:8432703, Email: imb@imbigs.org.pl
+
+Kennnummer: 1454
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Instytut Zaawansowanych Technologii Wytwarzania
+
+Ul. Wroclawska 37 A
+
+30011 Krakow
+
+Telefon: +48:12:6317100, Telefax: +48:12:6339490, Email: ios@ios.krakow.pl
+
+Kennnummer: 1455
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Przemyslowy Instytut Maszyn Budowlanych, PIMB
+
+ul. Napoleona 2
+
+05230 Kobylka
+
+Telefon: +48:22:7862326, Telefax: +48:22:7861830, Email: pimb@pimb.com.pl
+
+Kennnummer: 1457
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader ( 500 kW) (Ziffer/Anstrich 9)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Mobilkrane (Ziffer/Anstrich 17)
+
+Turmdrehkrane (Ziffer/Anstrich 21)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Instytut Budownictwa, Mechanizacji i Elektryfikacji Rolnictwa, IBMER
+
+ul. Rakowiecka 32
+
+02532 Warszawa
+
+Telefon: +48:32:8490936, Telefax: +48:32:8490936, Email: szajba@ibmer.waw.pl
+
+Kennnummer: 1459
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader ( 500 kW) (Ziffer/Anstrich 9)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Instytut Elektrotechniki, IEL
+
+ul. Pozaryskiego 28
+
+04703 Warszawa
+
+Telefon: +48:22:8120021, Telefax: +48:22:6157535, Email: iel@iel.waw.pl
+
+Kennnummer: 1460
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
 SCHWEDEN
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0404
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Svensk Maskinprovning AB (SMP)
+Svensk Maskinprovning AB, SMP
 
 Fyrisborgsgatan 3
 
-S-75450 Uppsala
+754 50 Uppsala
 
-Telefon: 0046/18/56 15 00, Telefax: 0046/18/12 72 44 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Telefon: +46:18:561500, Telefax: +46:18:127244
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Kennnummer: 0404
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-SPANIEN
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0099
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-Asociación Espanola de Normalización y Certificación (AENOR) C/Génova, 6
+SLOWAKISCHE REPUBLIK
 
-E-28004 Madrid
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Telefon: 0034/91/432 60 00, Telefax: 0034/91/310 49 76 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+SUDST S.R.O.
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Kvacalova 782/11
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+01004 Zilina
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Telefon: +421:41:7002600, Telefax: +421:41:7637570, Email: sudst@sudst.sk
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0099
+Kennnummer: 1294
 
-Laboratori General d`Assaigs e Investigacions (LGAI) Campus de la U.A.B., Apto Correos 18
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-E-80193 Bellaterra (Barcelona)
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Telefon: 0034/93/691 92 11, Telefax: 0034/93/691 59 11 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+Technicky Skusobny Ustav Piestany, S.P.
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+Krajinska cesta 2929/9
+
+921 24 Piestany
+
+Telefon: +421:33:7623503, Telefax: +421:33:7623503, Email: rtsu@tsu-py.sk
+
+Kennnummer: 1299
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Technicky a Skusobny Ustav Podohospodarsky Rovinka
+
+900 41 Rovinka
+
+Telefon: +421:2:4598 0283, Telefax: +421:2:4598 0524, Email: sktc_106@sktc-106.sk
+
+Kennnummer: 1300
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+SLOWENIEN
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Slovenian Institute of Quality and Metrology, SIQ
+
+Trzaska cesta 2
+
+1000 Ljubljana
+
+Telefon: +386:1:4778 100, Telefax: +386:1:4778 444, Email: info@siq.si
+
+Kennnummer: 1304
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+TSCHECHISCHE REPUBLIK
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Elektrotechnicky Zkusebni Ustav S.P.
+
+Pod Lisem 129
+
+17102 Praha 71 Troja
+
+Telefon: +420:266104111, Telefax: +420:284680037
+
+Kennnummer: 1014
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
+
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader (Ziffer/Anstrich 9)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Hydraulikaggregate (Ziffer/Anstrich 11)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Mobilkrane (Ziffer/Anstrich 17)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Strojirensky Zkusebni Ustav S.P.
+
+Hudcova 56B
+
+62100 Brno
+
+Telefon: +420:541120111, Telefax: +420:541211225
+
+Kennnummer: 1015
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Hydraulikaggregate (Ziffer/Anstrich 11)
+
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
+
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
+
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
+
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Statni Zkusebna Zemedelskych Potravinarskych a Lesnickych Stroju, Akciova
+
+Tranovskeho 622/11
+
+16304 Praha 6
+
+Telefon: +420:235018111, Telefax: +420:235315226
+
+Kennnummer: 1016
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+TUV CZ S.R.O.
+
+Novodvorska 994
+
+14221 Praha 4
+
+Telefon: +420:239046802, Telefax: +420:239046806
+
+Kennnummer: 1017
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Technicky a Zkusebni Ustav Stavebni Praha S.P.
+
+Prosecka 811/76a
+
+19000 Praha 9
+
+Telefon: +420:286019400, Telefax: +420:286891393
+
+Kennnummer: 1020
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+VOP-026 Sternberk S.P.
+
+Olomoucka 175
+
+78501 Sternberk
+
+Telefon: +420:5850:83.111, Telefax: +420:5850:83.115
+
+Kennnummer: 1380
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Technicke Laboratore Opava A.S.
+
+Tesinska 1652/79
+
+74641 Opava
+
+Telefon: +420:553872835, Telefax: +420:553872837
+
+Kennnummer: 1384
+
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
+
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
+
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
+
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
+
+Bauwinden (mit Verbrennungsmotor) (Ziffer/Anstrich 5)
+
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
+
+Muldenfahrzeuge (Ziffer/Anstrich 7)
+
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
+
+Baggerlader (Ziffer/Anstrich 9)
+
+Grader ( 500 kW) (Ziffer/Anstrich 10)
+
+Hydraulikaggregate (Ziffer/Anstrich 11)
+
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
+
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
+
+Lader ( 500 kW) (Ziffer/Anstrich 16)
+
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
+
+Schweißstromerzeuger (Ziffer/Anstrich 22)
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+UNGARN
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+TÜV Rheinland Intercert KFT.
+
+Paulay Ede u. 52
+
+1061 Budapest
+
+Telefon: +36:1:461.1100, Telefax: +36:1:461.1199, Email: agutassy@hu.tuv.com
+
+Kennnummer: 1008
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Kermi Minosegellenorzo es Szolgaltato KFT.
+
+József krt. 6
+
+1088 Budapest
+
+Telefon: +36:1:210 9445, Telefax: +36:1:314 3820, Email: papolczi@kermi.hu
+
+Kennnummer: 1420
+
+Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
 VEREINIGTES KÖNIGREICH
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0086
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-BSI Product Services
+British Standards Institution (BSI) Product Services
 
 Maylands Avenue
 
-UK-HP2 4SQ Hemel Hempstead, Hertfordshire
+HP2 4SQ Hemel Hempstead
 
-Telefon: 0044(0)/14 42/23 04 42, Telefax: 0044(0)/14 42/23 14 42,
+Telefon: +44:1442:230442, Telefax: +44:1442:231442, Email: Richard.Hardy@bsi-global.com
 
-E-Mail: richard.hardy@bsi-global.com
+Kennnummer: 0086
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0088
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Lloyd`s Register Quality Assurance Ltd, LRQA Centre Hiramford, Middlemarch Office Village
+LRQA, Lloyd’s Register Quality Assurance Ltd
+
+Hiramford Middlemarch Office Village
 
 Siskin Drive
 
-UK-CV3 4FJ Coventry
+CV3 4FJ Coventry
 
-Telefon: 0044(0)/24 76/88 23 69, Telefax: 0044(0)/24 76/30 60 55,
+Telefon: +44:.2476:882369, Telefax: +44:2476:306055, e-mail: ecdirectives@lrga.com
 
-E-Mail: ecdirectives@lrga.com
+Kennnummer: 0088
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0353
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-SGS UK Ltd International Electrical Approval
+SGS United Kingdom Ltd
 
-South Industrial Estate
+SGS House, Johns Lane-Tividale
 
-Bowburn
+B69 3HX OLDBURY
 
-UK-DH6 5AD Durham
+Telefon: +44:121:5206454, Telefax: +44:121:5224116
 
-Telefon: 0044(0)/14 25/47 99 79, Telefax: 0044(0)/14 25/48 06 37,
+Kennnummer: 0353
 
-E-Mail: mike@emc-project.co.uk
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-Nur hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
 
-- 1. Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist)
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-- 2. Rasentrimmer/Rasenkantenschneider
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
 
-- 3. Motorhacken ( 3 kW)
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-  - - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-  - - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0359
+Intertek Testing Certification Ltd
 
-ITS Testing Certification Ltd
+Intertek House, Cleeve Road
 
-Cleeve Road
+KT22 7SB Leatherhead, Surrey
 
-UK-KT22 7SB Leatherhead, Surrey
+Telefon: +44:1372:370900, Telefax: +44:1372:370999, e-mail: info.etls-uk@intertek.com
 
-Telefon: 0044(0)/13 72/37 09 00, Telefax: 0044(0)/13 72/37 09 99,
+Kennnummer: 0362
 
-E-Mail: info@its-etlsemko.co.uk
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-Nur hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
 
-- 1. Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist)
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-- 2. Rasentrimmer/Rasenkantenschneider
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
 
-  - - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Schweißstromerzeuger (Ziffer/Anstrich 22)
 
-  - - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0886
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
 EMC Projects Ltd
 
 Holly Grove Farm, Verwood Road
 
-UK-BH24 2DB Ashley, Ringwood, Hampshire
+BH24 2DB Ashley, Ringwood, Hampshire
 
-Telefon: 0044(0)/14 25/47 99 79, Telefax: 0044(0)/14 25/48 06 37,
+Telefon: +44:1425:479979, Telefax: +44:1425:480637, Email: mike@emc-project.co.uk
 
-E-Mail: mike@emc-project.co.uk
+Kennnummer: 0886
 
-Nur hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
+Tätigkeit eingestellt
 
-- 1. Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer)
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- 2. Kompressoren ( 350 kW)
+Verdichtungsmaschinen (nur Vibrationswalzen und nichtvibrierende Walzen, Rüttelplatten und Vibrationsstampfer) (Ziffer/Anstrich 2)
 
-- 3. Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
 
-- 4. Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist)
+Handgeführte Betonbrecher und Abbau-, Aufbruch- und Spatenhämmer (Ziffer/Anstrich 4)
 
-- 5. Rasentrimmer/Rasenkantenschneider
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
 
-- 6. Motorhacken ( 3 kW)
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-- 7. Kraftstromerzeuger ( 400 kW)
+Motorhacken ( 3 kW) (Ziffer/Anstrich 14)
 
-- 8. Schweißstromerzeuger ( 400 kW)
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
 
-  - - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+Schweißstromerzeuger ( 400 kW) (Ziffer/Anstrich 22)
 
-  - - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 0888
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-Motor Industry Research Association (MIRA)
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
+
+Motor Industry Research Association, MIRA
 
 Watling Street
 
-UK-CV10 0TV Nuneaton, Warwickshire
+CV10 0TU Nuneaton
 
-Telefon: 0044(0)/247/635 54 95, Telefax: 0044(0)/247/635 54 86,
+Telefon: +44:24:76355000, Telefax: +44:24:76355355, Email: terry.beadman@mira.co.uk
 
-E-Mail: terry.beadman@mira.co.uk
+Kennnummer: 0888
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-- - Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
+- – Umfassende Qualitätssicherung gemäß Anhang 8 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VIII der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 1067
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
 AV Technology Ltd.
 
 Avtech House, Birdhall Lane, Cheadle Heath
 
-UK-SK3 0XU Stockport, Cheshire
+SK3 0XU Stockport, Cheshire
 
-Telefon: 0044(0)/161/491 22 22, Telefax: 0044(0)/161/428 01 27,
+Telefon: +44:161:4912222, Telefax: +44:161:4280127, e-mail: alanmatthews@avtechnology.co.uk
 
-E-Mail: alanmatthews@avtechnology.co.uk
+Kennnummer: 1067
 
 Hinsichtlich aller im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- - Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
 
-- - Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
+- – Einzelprüfung gemäß Anhang 7 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VII der Richtlinie 2000/14/EG
 
-Name, Adresse und Zuständigkeit der Stelle Kennnummer: 1088
+### Name, Adresse, Kennnummer und Zuständigkeit der Stelle
 
-Sound Research Laboratories Ltd (SRL)
+Sound Research Laboratories Ltd, SRL
 
 Holbrook House, Little Waldingfield
 
-UK-CO10 0TH Sudbury, Suffolk
+CO10 0TH SUFFOLK
 
-Telefon: 0044(0)/17 87/24 75 95, Telefax: 0044(0)/17 87/24 84 20,
+Telefon: +44:1787:247595, Telefax: +44:1787:248420, Email: srl@soundresearch.co.uk
 
-E-Mail: srl@soundresearch.co.uk
+Kennnummer: 1088
 
-Hinsichtlich der folgenden im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen mit Ausnahme:
+Hinsichtlich folgender im § 10 Abs. 1 der Verordnung BGBl. II Nr. 249/2001 bzw. im Artikel 12 der Richtlinie 2000/14/EG angeführten Geräte und Maschinen:
 
-- 1. Bauaufzüge für den Materialtransport (mit Verbrennungsmotor)
+Bauaufzüge für den Materialtransport (mit Verbrennungsmotor) (Ziffer/Anstrich 1)
 
-- 2. Kompressoren ( 350 kW)
+Kompressoren ( 350 kW) (Ziffer/Anstrich 3)
 
-- 3. Planiermaschinen ( 500 kW)
+Planiermaschinen ( 500 kW) (Ziffer/Anstrich 6)
 
-- 4. Muldenfahrzeuge ( 500 kW)
+Muldenfahrzeuge ( 500 kW) (Ziffer/Anstrich 7)
 
-- 5. Hydraulik- und Seilbagger ( 500 kW)
+Hydraulik- und Seilbagger ( 500 kW) (Ziffer/Anstrich 8)
 
-- 6. Baggerlader ( 500 kW)
+Baggerlader ( 500 kW) (Ziffer/Anstrich 9)
 
-- 7. Grader ( 500 kW)
+Grader ( 500 kW) (Ziffer/Anstrich 10)
 
-- 8. Hydraulikaggregate
+Hydraulikaggregate (Ziffer/Anstrich 11)
 
-- 9. Müllverdichter, der Bauart nach ein Lader mit Schaufel
+Müllverdichter, der Bauart nach ein Lader mit Schaufel ( 500 kW) (Ziffer/Anstrich 12)
 
-( 500 kW)
+Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist) (Ziffer/Anstrich 13)
 
-- 10. Rasenmäher (mit Ausnahme von land- und forstwirtschaftlichen Geräten und von Mehrzweckgeräten, deren Hauptantrieb eine installierte Leistung von mehr als 20 kW aufweist)
+Rasentrimmer/Rasenkantenschneider (Ziffer/Anstrich 14)
 
-- 11. Rasentrimmer/Rasenkantenschneider
+Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von „sonstigen Gegengewichtsstaplern“ gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t) (Ziffer/Anstrich 15)
 
-- 12. Gegengewichtsstapler mit Verbrennungsmotor (mit Ausnahme von "sonstigen Gegengewichtsstaplern" gemäß Anhang 1 Nummer 36 zweiter Gedankenstrich mit einer Tragfähigkeit von höchstens 10 t)
+Lader ( 500 kW) (Ziffer/Anstrich 16)
 
-- 13. Lader ( 500 kW)
+Mobilkrane (Ziffer/Anstrich 17)
 
-- 14. Mobilkrane
+Motorhacken ( 3 kW) (Ziffer/Anstrich 18)
 
-- 15. Motorhacken ( 3 kW)
+Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle) (Ziffer/Anstrich 19)
 
-- 16. Straßenfertiger (mit Ausnahme von Straßenfertigern mit Hochverdichtungsbohle)
+Kraftstromerzeuger ( 400 kW) (Ziffer/Anstrich 20)
 
-- 17. Kraftstromerzeuger ( 400 kW)
+Turmdrehkrane (Ziffer/Anstrich 21)
 
-- 18. Turmdrehkrane
+Schweißstromerzeuger (Ziffer/Anstrich 22)
 
-- 19. Schweißstromerzeuger
-
-- Interne Fertigungskontrolle mit Begutachtung der technischen
-
-Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
+- – Interne Fertigungskontrolle mit Begutachtung der technischen Unterlagen und regelmäßiger Prüfung gemäß Anhang 6 der Verordnung BGBl. II Nr. 249/2001 bzw. Anhang VI der Richtlinie 2000/14/EG
