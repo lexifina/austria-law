@@ -138,6 +138,10 @@ Volksmusik-Pädagogik 8
 
 Gesang 12
 
+Kammermusik/Ensemble 12
+
+Schauspiel 8
+
 3. Josef Matthias-Hauer-Konservatorium der Stadt Wr. Neustadt
 
 Hauptstudiengang Studiendauer
