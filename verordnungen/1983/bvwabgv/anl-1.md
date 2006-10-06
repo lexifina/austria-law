@@ -28,35 +28,35 @@ Euro
 
 - 9. Ausstellung eines Sammelreisepasses (§ 30 Abs. 1 lit. b Paßgesetz 1969)
 
-- a) für jede in den Sammelreisepaß aufzunehmende Person 1,80
+  - a) für jede in den Sammelreisepaß aufzunehmende Person 1,80
 
-- b) mindestens jedoch 7,60
+  - b) mindestens jedoch 7,60
 
 - 10. Ausstellung oder Verlängerung der Gültigkeitsdauer eines Personalausweises (§ 30 Abs. 1 lit. a Paßgesetz 1969)
 
-- a) Ausstellung 2,10
+  - a) Ausstellung 2,10
 
-- b) Verlängerung der Gültigkeitsdauer 1
+  - b) Verlängerung der Gültigkeitsdauer 1
 
 - 11. Verlängerung der Gültigkeitsdauer oder Änderung von Reisepässen (§ 14 Abs. 2 und § 16 Abs. 1 Paßgesetz 1969 sowie Z 2, 4, 5 und 6 des Anhanges zur Konvention über die Rechtsstellung der Flüchtlinge)
 
-- a) Verlängerung der Gültigkeitsdauer eines gewöhnlichen Reisepasses, eines Fremdenpasses oder eines Reisedokumentes gemäß Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, jeweils unabhängig von der Anzahl der allenfalls miteingetragenen Kinder 3,20
+  - a) Verlängerung der Gültigkeitsdauer eines gewöhnlichen Reisepasses, eines Fremdenpasses oder eines Reisedokumentes gemäß Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, jeweils unabhängig von der Anzahl der allenfalls miteingetragenen Kinder 3,20
 
-- b) Erweiterung des räumlichen Geltungsbereiches eines gewöhnlichen Reisepasses, eines Fremdenpasses oder eines Reisedokumentes gemäß Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, jeweils unabhängig von der Anzahl der allenfalls miteingetragenen Kinder 1,80
+  - b) Erweiterung des räumlichen Geltungsbereiches eines gewöhnlichen Reisepasses, eines Fremdenpasses oder eines Reisedokumentes gemäß Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, jeweils unabhängig von der Anzahl der allenfalls miteingetragenen Kinder 1,80
 
-- c) Nachträgliche Miteintragung von Kindern in einen gewöhnlichen Reisepaß, Fremdenpaß oder in ein Reisedokument gemäß Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, jeweils unabhängig von der Anzahl der einzutragenden Kinder 1,80
+  - c) Nachträgliche Miteintragung von Kindern in einen gewöhnlichen Reisepaß, Fremdenpaß oder in ein Reisedokument gemäß Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, jeweils unabhängig von der Anzahl der einzutragenden Kinder 1,80
 
 - 12. Bewilligung zum Überschreiten der Grenze im Reiseverkehr in grenznahe Gebiete (§ 36 Abs. 1 Paßgesetz 1969)
 
-- a) Bewilligung zum einmaligen Grenzübertritt 1
+  - a) Bewilligung zum einmaligen Grenzübertritt 1
 
-- b) Bewilligung zum mehrmaligen Grenzübertritt
+  - b) Bewilligung zum mehrmaligen Grenzübertritt
 
-- 1. bei einer Gültigkeitsdauer bis zu einem halben Jahr 2,10
+    - 1. bei einer Gültigkeitsdauer bis zu einem halben Jahr 2,10
 
-- 2. bei einer Gültigkeitsdauer von mehr als einem halben Jahr 3,20
+    - 2. bei einer Gültigkeitsdauer von mehr als einem halben Jahr 3,20
 
-- c) Bewilligung zum mehrmaligen Grenzübertritt im Ausflugsverkehr für mehrere Personen (Sammelausflugsschein) je Person 1,80
+  - c) Bewilligung zum mehrmaligen Grenzübertritt im Ausflugsverkehr für mehrere Personen (Sammelausflugsschein) je Person 1,80
 
 - 13. Erteilung eines Sichtvermerkes (§ 23 Abs. 1 Paßgesetz 1969) 3,20
 
@@ -70,21 +70,21 @@ Euro
 
 - 17. Erteilung
 
-- a) einer Meldeauskunft unter Inanspruchnahme des lokalen Melderegisters (§ 18 in Verbindung mit § 14 Meldegesetz 1991) 2,10
+  - a) einer Meldeauskunft unter Inanspruchnahme des lokalen Melderegisters (§ 18 in Verbindung mit § 14 Meldegesetz 1991) 2,10
 
-- b) einer Meldebestätigung gemäß § 19 Abs. 1 und Abs. 2 erster Satz, Meldegesetz 1991 2,10
+  - b) einer Meldebestätigung gemäß § 19 Abs. 1 und Abs. 2 erster Satz, Meldegesetz 1991 2,10
 
   - c) einer Auskunft gemäß § 20 Abs. 1 Meldegesetz 1991
 
-- aa) für die erste in die Auskunft aufzunehmende Person 5,45
+    - aa) für die erste in die Auskunft aufzunehmende Person 5,45
 
-- bb) für jede weitere in die Auskunft aufzunehmende Person 2,10
+    - bb) für jede weitere in die Auskunft aufzunehmende Person 2,10
 
 - 18. Beurkundung eines im Ausland oder auf hoher See eingetretenen Personenstandsfalles (§ 2 Abs. 2 und 3 Personenstandsgesetz – PStG, BGBl. Nr. 60/1983) 3,20
 
 - 19. Berücksichtigung einer abweichenden Schreibweise des Familiennamens oder Vornamens (§ 11 PStG) 3,20
 
-- 20. Ausstellung einer Personenstandsurkunde (§ 31 PStG) .. 2,10
+- 20. Ausstellung einer Personenstandsurkunde (§ 31 PStG) 2,10
 
 - 21. Erteilung von Abschriften aus einem Personenstandsbuch oder einer Altmatrik mit Ausnahme von Abschriften aus dem früheren Familienbuch (§ 36 PStG) 2,10
 
@@ -92,9 +92,9 @@ Euro
 
 - 23. Einsichtgewährung in ein Personenstandsbuch oder eine Altmatrik (§ 37 PStG)
 
-- a) für einen Jahrgang 1,80
+  - a) für einen Jahrgang 1,80
 
-- b) bei gleichzeitiger Einsicht mehrerer Personenstandsbücher oder Altmatriken jedoch höchstens 3,20
+  - b) bei gleichzeitiger Einsicht mehrerer Personenstandsbücher oder Altmatriken jedoch höchstens 3,20
 
 - 24. Erteilung von wöchentlichen Verzeichnissen der beurkundeten Personenstandsfälle (§ 37 Abs. 4 PStG) .. 1,80
 
@@ -106,15 +106,15 @@ Die Verwaltungsabgabe beträgt S 5, wenn das wöchentliche Verzeichnis keinen be
 
 - 27. Trauung durch den Standesbeamten (§ 47 PStG) im Amtsraum
 
-- a) während der Dienststunden 5,45
+  - a) während der Dienststunden 5,45
 
-- b) außerhalb der Dienststunden 10,90
+  - b) außerhalb der Dienststunden 10,90
 
 - 28. Trauung durch den Standesbeamten (§ 47 PStG) außerhalb der Amtsräume
 
-- a) bei lebensgefährlicher Erkrankung eines Verlobten 5,45
+  - a) bei lebensgefährlicher Erkrankung eines Verlobten 5,45
 
-- b) in allen anderen Fällen 54,50
+  - b) in allen anderen Fällen 54,50
 
 - 29. Beurkundung und Beglaubigung von Erklärungen (§ 53 PStG), ausgenommen Erklärungen über die Anerkennung der Vaterschaft zu einem unehelichen Kind 3,20
 
@@ -126,43 +126,43 @@ Die Verwaltungsabgabe beträgt S 5, wenn das wöchentliche Verzeichnis keinen be
 
 Die Verwaltungsabgabe beträgt S 500, wenn die Partei oder deren für die Namensführung maßgebliche Vorfahren ursprünglich einen deutschen Familiennamen besessen haben, dieser Familienname aber vor Erlangung der österreichischen Staatsbürgerschaft durch die Partei geändert wurde und nunmehr in den ursprünglichen deutschen Namen rückgeführt wird.
 
-- 33. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+(Anm.: Z 33 aufgehoben durch BGBl. Nr. 740/1990)
 
 ## II. Waffen-, Schieß- und Sprengmittelwesen
 
 - 34. Bewilligung einer Ausnahme
 
-- 1. vom Verbot des Besitzes von Waffen, Munition oder Knallpatronen durch Jugendliche (§ 11 Abs. 2 des Waffengesetzes 1996 – WaffG, BGBl. I Nr. 12/1997) 43
+  - 1. vom Verbot des Besitzes von Waffen, Munition oder Knallpatronen durch Jugendliche (§ 11 Abs. 2 des Waffengesetzes 1996 – WaffG, BGBl. I Nr. 12/1997) 43
 
-- 2. von Verboten des § 18 Abs. 1 WaffG (§ 18 Abs. 2 WaffG) 109
+  - 2. von Verboten des § 18 Abs. 1 WaffG (§ 18 Abs. 2 WaffG) 109
 
 - 34a. Ausstellung
 
-- 1. einer Waffenbesitzkarte (§ 21 Abs. 1 WaffG) 43
+  - 1. einer Waffenbesitzkarte (§ 21 Abs. 1 WaffG) 43
 
-- a) sofern der Besitz von mehr als zwei Schußwaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich 43
+    - a) sofern der Besitz von mehr als zwei Schußwaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich 43
 
-- b) sofern dadurch eine Ausnahme von den Verboten des § 17 Abs. 1 oder 2 WaffG bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich 43
+    - b) sofern dadurch eine Ausnahme von den Verboten des § 17 Abs. 1 oder 2 WaffG bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich 43
 
-- 2. eines Waffenpasses (§ 21 Abs. 2 WaffG) 87
+  - 2. eines Waffenpasses (§ 21 Abs. 2 WaffG) 87
 
-- a) sofern der Besitz von mehr als zwei Schußwaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich 87
+    - a) sofern der Besitz von mehr als zwei Schußwaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich 87
 
-- b) sofern dadurch eine Ausnahme von den Verboten des § 17 Abs. 1 oder 2 WaffG bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich 87
+    - b) sofern dadurch eine Ausnahme von den Verboten des § 17 Abs. 1 oder 2 WaffG bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich 87
 
-- 3. einer Bestätigung über die Ablieferung oder Einziehung eines Waffenpasses, einer Waffenbesitzkarte oder eines Europäischen Feuerwaffenpasses (§ 27 Abs. 2 WaffG) 21,80
+  - 3. einer Bestätigung über die Ablieferung oder Einziehung eines Waffenpasses, einer Waffenbesitzkarte oder eines Europäischen Feuerwaffenpasses (§ 27 Abs. 2 WaffG) 21,80
 
 - 34b. Einwilligung zum Erwerb genehmigungspflichtiger Schußwaffen oder Munition (§ 28 Abs. 6 WaffG) 43
 
 - 34c. Ausstellung
 
-- 1. eines Waffenpasses für meldepflichtige oder sonstige Schußwaffen (§ 35 Abs. 3 WaffG) 87
+  - 1. eines Waffenpasses für meldepflichtige oder sonstige Schußwaffen (§ 35 Abs. 3 WaffG) 87
 
-- 2. eines Europäischen Feuerwaffenpasses (§ 36 Abs. 2 WaffG) 43
+  - 2. eines Europäischen Feuerwaffenpasses (§ 36 Abs. 2 WaffG) 43
 
-- 3. eines Erlaubnisscheines zum Verbringen von Schußwaffen oder Munition in einen anderen Mitgliedstaat der Europäischen Union (§ 37 Abs. 1 WaffG) 43
+  - 3. eines Erlaubnisscheines zum Verbringen von Schußwaffen oder Munition in einen anderen Mitgliedstaat der Europäischen Union (§ 37 Abs. 1 WaffG) 43
 
-- 4. einer Einwilligungserklärung für das Verbringen von Schußwaffen oder Munition aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet (§ 37 Abs. 3 WaffG) 43
+  - 4. einer Einwilligungserklärung für das Verbringen von Schußwaffen oder Munition aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet (§ 37 Abs. 3 WaffG) 43
 
 - 34d. Genehmigung des Verbringens von Schußwaffen oder Munition zu einem Gewerbetreibenden, der in einem anderen Mitgliedstaat der Europäischen Union ansässig ist (§ 37 Abs. 2 WaffG) 87
 
@@ -174,21 +174,21 @@ Die Verwaltungsabgabe beträgt S 500, wenn die Partei oder deren für die Namens
 
 - 36. Erteilung einer Berechtigung nach den §§ 6, 10 und 31 Schieß- und Sprengmittelgesetz, BGBl. Nr. 196/1935, in der Fassung des GBlÖ Nr. 483/1938
 
-- a) Erteilung einer Erzeugungsbefugnis 130
+  - a) Erteilung einer Erzeugungsbefugnis 130
 
-- b) Erteilung einer Verschleißbefugnis 32,70
+  - b) Erteilung einer Verschleißbefugnis 32,70
 
-- c) Ausstellung eines Sprengmittelbezugsbuches 21,80
+  - c) Ausstellung eines Sprengmittelbezugsbuches 21,80
 
-- d) Ausstellung eines Sprengmittelbezugsscheines 2,10
+  - d) Ausstellung eines Sprengmittelbezugsscheines 2,10
 
 - 37. Genehmigung von Betriebsanlagen und Verbrauchslagern nach den §§ 16 und 34 Schieß- und Sprengmittelgesetz
 
-- a) Genehmigung einer Erzeugungsanlage sowie der Änderung einer bestehenden Erzeugungsanlage oder ihres Betriebsvorganges 130
+  - a) Genehmigung einer Erzeugungsanlage sowie der Änderung einer bestehenden Erzeugungsanlage oder ihres Betriebsvorganges 130
 
-- b) Genehmigung von Verschleißräumen und Verschleißlagern sowie der Änderung bestehender Verschleißräume und Verschleißlager 65
+  - b) Genehmigung von Verschleißräumen und Verschleißlagern sowie der Änderung bestehender Verschleißräume und Verschleißlager 65
 
-- c) Genehmigung eines Verbrauchslagers 32,70
+  - c) Genehmigung eines Verbrauchslagers 32,70
 
 - 38. Anbringen von Beschußzeichen an Handfeuerwaffen gemäß § 15 Beschußgesetz, BGBl. Nr. 141/1951, in der Fassung des Bundesgesetzes BGBl. Nr. 233/1984:
 
@@ -202,29 +202,29 @@ B. Nach Endbeschuß (§ 5 Abs. 1 Beschußgesetz) in den Beschußämtern:
 
 - 1. Langwaffen:
 
-- a) je Büchsenlauf 10,90
+  - a) je Büchsenlauf 10,90
 
-- b) je Flintenlauf 8,70
+  - b) je Flintenlauf 8,70
 
 - 2. Kurzwaffen:
 
-- a) je Pistole (ein- oder mehrläufig) 7,60
+  - a) je Pistole (ein- oder mehrläufig) 7,60
 
-- b) je Revolver 8,70
+  - b) je Revolver 8,70
 
 - 3. Sonstige Schießgeräte:
 
-- a) je Viehbetäubungs- oder tötungsapparat, je Bolzensetzapparat u. dgl. 6,50
+  - a) je Viehbetäubungs- oder tötungsapparat, je Bolzensetzapparat u. dgl. 6,50
 
-- b) je Böllerkanone oder je Prangerstutzen uä. 10,90
+  - b) je Böllerkanone oder je Prangerstutzen uä. 10,90
 
 - 4. Vorderladerwaffen:
 
-- a) je Langwaffe pro Lauf 10,90
+  - a) je Langwaffe pro Lauf 10,90
 
-- b) je Pistole (ein- oder mehrläufig) 9,80
+  - b) je Pistole (ein- oder mehrläufig) 9,80
 
-- c) je Revolver 17,40
+  - c) je Revolver 17,40
 
 - 5. Höchstbeanspruchte
 
@@ -236,29 +236,29 @@ C. Nach Endbeschuß (§ 5 Abs. 1 Beschußgesetz) in Nebenstellen mit von der Par
 
 - 1. Langwaffen:
 
-- a) je Büchsenlauf 3,20
+  - a) je Büchsenlauf 3,20
 
-- b) je Flintenlauf 3,20
+  - b) je Flintenlauf 3,20
 
 - 2. Kurzwaffen:
 
-- a) je Pistole (ein- oder mehrläufig) 3,20
+  - a) je Pistole (ein- oder mehrläufig) 3,20
 
-- b) je Revolver 3,20
+  - b) je Revolver 3,20
 
 - 3. Sonstige Schießgeräte:
 
-- a) je Viehbetäubungs- oder tötungsapparat, je Bolzensetzapparat u. dgl. 3,20
+  - a) je Viehbetäubungs- oder tötungsapparat, je Bolzensetzapparat u. dgl. 3,20
 
-- b) je Böllerkanone oder je Prangerstutzen 4,35
+  - b) je Böllerkanone oder je Prangerstutzen 4,35
 
 - 4. Vorderladerwaffen:
 
-- a) je Langwaffe pro Lauf 4,35
+  - a) je Langwaffe pro Lauf 4,35
 
-- b) je Pistole (ein- oder mehrläufig) 3,20
+  - b) je Pistole (ein- oder mehrläufig) 3,20
 
-- c) je Revolver 5,45
+  - c) je Revolver 5,45
 
 - 5. Höchstbeanspruchte
 
@@ -270,19 +270,19 @@ D. Nach verstärktem Beschuß (§ 11 Abs. 1 Beschußgesetz):
 
 - 1. Langwaffen:
 
-- a) je Büchsenlauf 14,10
+  - a) je Büchsenlauf 14,10
 
-- b) je Flintenlauf 11,90
+  - b) je Flintenlauf 11,90
 
 - 2. Kurzwaffen:
 
-- a) je Pistole (ein- oder mehrläufig) 10,90
+  - a) je Pistole (ein- oder mehrläufig) 10,90
 
-- b) je Revolver 10,90
+  - b) je Revolver 10,90
 
 - 3. Sonstige Schießgeräte:
 
-- je Viehbetäubungs- oder tötungsapparat, je Bolzensetzapparat u. dgl. 9,80
+je Viehbetäubungs- oder tötungsapparat, je Bolzensetzapparat u. dgl. 9,80
 
 | E. Für das Anbringen der Protokollzahl als Rückgabezeichen bei Waffen, die den amtlichen Beschuß nicht bestanden haben (§ 7 Abs. 1 Beschußgesetz) | 3,20 |
 
@@ -294,43 +294,43 @@ D. Nach verstärktem Beschuß (§ 11 Abs. 1 Beschußgesetz):
 
   - 1. Kugelpatronen:
 
-- a) bei der Überprüfung mit der Mindestanzahl (§ 7 Abs. 2 der 6. Beschußverordnung) je Kaliber 65
+    - a) bei der Überprüfung mit der Mindestanzahl (§ 7 Abs. 2 der 6. Beschußverordnung) je Kaliber 65
 
-- b) bei der Überprüfung eines Loses (§ 6 Abs. 2 der 6. Beschußverordnung) je Kaliber 327
+    - b) bei der Überprüfung eines Loses (§ 6 Abs. 2 der 6. Beschußverordnung) je Kaliber 327
 
   - 2. Schrotpatronen:
 
-- a) bei der Überprüfung mit der Mindestanzahl (§ 7 Abs. 2 der 6. Beschußverordnung) je Kaliber 43
+    - a) bei der Überprüfung mit der Mindestanzahl (§ 7 Abs. 2 der 6. Beschußverordnung) je Kaliber 43
 
-- b) bei der Überprüfung eines Loses (§ 6 Abs. 2 der 6. Beschußverordnung) je Kaliber 185
+    - b) bei der Überprüfung eines Loses (§ 6 Abs. 2 der 6. Beschußverordnung) je Kaliber 185
 
 B. Für die Erteilung der Genehmigung zur Durchführung der Fabrikationskontrolle (§ 18 Abs. 3 der 6. Beschußverordnung):
 
 - 1. Kugelpatronen:
 
-- bei der Kontrolle der Prüfeinrichtungen (§ 18 Abs. 2 der 6. Beschußverordnung) je Kaliber 272
+bei der Kontrolle der Prüfeinrichtungen (§ 18 Abs. 2 der 6. Beschußverordnung) je Kaliber 272
 
 - 2. Schrotpatronen:
 
-- bei der Kontrolle der Prüfeinrichtungen (§ 18 Abs. 2 der 6. Beschußverordnung) je Kaliber 196
+bei der Kontrolle der Prüfeinrichtungen (§ 18 Abs. 2 der 6. Beschußverordnung) je Kaliber 196
 
 C. Für die Ausstellung der Bestätigung über die Durchführung der Inspektionskontrolle (§ 21 Abs. 3 der 6. Beschußverordnung):
 
 - 1. Kugelpatronen:
 
-- a) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 1 der 6. Beschußverordnung je Kaliber 250
+  - a) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 1 der 6. Beschußverordnung je Kaliber 250
 
-- b) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung je Kaliber 174
+  - b) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung je Kaliber 174
 
-- c) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung, bei vorhergegangener Patronentypenprüfung mit der Mindestanzahl, je Kaliber 54,50
+  - c) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung, bei vorhergegangener Patronentypenprüfung mit der Mindestanzahl, je Kaliber 54,50
 
 - 2. Schrotpatronen:
 
-- a) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 1 der 6. Beschußverordnung je Kaliber 141
+  - a) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 1 der 6. Beschußverordnung je Kaliber 141
 
-- b) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung je Kaliber 109
+  - b) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung je Kaliber 109
 
-- c) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung, bei vorhergegangener Patronentypenprüfung mit der Mindestanzahl, je Kaliber 32,70
+  - c) bei der Inspektionskontrolle gemäß § 21 Abs. 1 Z 2 der 6. Beschußverordnung, bei vorhergegangener Patronentypenprüfung mit der Mindestanzahl, je Kaliber 32,70
 
 ## III. Unterrichtswesen
 
@@ -340,9 +340,9 @@ C. Für die Ausstellung der Bestätigung über die Durchführung der Inspektions
 
 - 42. Verleihung des Öffentlichkeitsrechtes an eine Privatschule (§ 14 Privatschulgesetz) oder an eine land- und forstwirtschaftliche Privatschule
 
-- a) für jedes Schuljahr 21,80
+  - a) für jedes Schuljahr 21,80
 
-- b) für die Dauer der Erfüllung der gesetzlichen Bedingungen 54,50
+  - b) für die Dauer der Erfüllung der gesetzlichen Bedingungen 54,50
 
 Bei Verleihung des Öffentlichkeitsrechtes für unmittelbar aufeinanderfolgende Schuljahre ist die Verwaltungsabgabe insgesamt nur bis zum Höchstbetrag von S 500 zu entrichten.
 
@@ -352,19 +352,19 @@ Bei Verleihung des Öffentlichkeitsrechtes für unmittelbar aufeinanderfolgende 
 
 - 44. Erteilung der Konzession zum Betrieb der Vertragsversicherung (§§ 4 und 5 des Versicherungsaufsichtsgesetzes, BGBl. Nr. 569/1978)
 
-- a) an einen kleinen Versicherungsverein auf Gegenseitigkeit im Sinne des § 62 des Versicherungsaufsichtsgesetzes 25
+  - a) an einen kleinen Versicherungsverein auf Gegenseitigkeit im Sinne des § 62 des Versicherungsaufsichtsgesetzes 25
 
-- b) an ein anderes Versicherungsunternehmen 490
+  - b) an ein anderes Versicherungsunternehmen 490
 
 - 45. Genehmigung des Geschäftsplanes (§ 8 des Versicherungsaufsichtsgesetzes) und der Änderung des Geschäftsplanes (§ 10 des Versicherungsaufsichtsgesetzes)
 
-- a) eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 des Versicherungsaufsichtsgesetzes 6,50
+  - a) eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 des Versicherungsaufsichtsgesetzes 6,50
 
-- b) eines anderen Versicherungsunternehmens 32,70
+  - b) eines anderen Versicherungsunternehmens 32,70
 
 - 46. Zulassung einer ausländischen Gesellschaft m. b. H. (§ 109 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906) oder einer Aktiengesellschaft (§ 254 des Aktiengesetzes 1965, BGBl. Nr. 98) zum inländischen Geschäftsbetrieb 490
 
-- 47. Bewilligung zur Ausgabe von Schuldverschreibungen (§ 1 des Wertpapier-Emissionsgesetzes, BGBl. Nr. 65/1979) . 490
+- 47. Bewilligung zur Ausgabe von Schuldverschreibungen (§ 1 des Wertpapier-Emissionsgesetzes, BGBl. Nr. 65/1979) 490
 
 - 48. Genehmigung der besonderen Geschäfte nach § 93 Gesetz über die Erwerbs- und Wirtschaftsgenossenschaften, RGBl. Nr. 70/1873, soweit sie nicht bereits unter Tarifpost 47 fällt 49
 
@@ -378,9 +378,7 @@ Bei Verleihung des Öffentlichkeitsrechtes für unmittelbar aufeinanderfolgende 
 
 - 52. Genehmigung der Fondsbestimmungen nach § 21 Abs. 1 Investmentfondsgesetz, BGBl. Nr. 192/1963, der Bestellung der Depotbank nach § 22 Investmentfondsgesetz und Genehmigung nach § 15 Abs. 2 Investmentfondsgesetz 327
 
-- 53. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
-
-- 54. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+(Anm.: Z 53 und 54 aufgehoben durch BGBl. Nr. 740/1990)
 
 - 55. Erteilung einer Konzession zum Betrieb von Pensionskassengeschäften (§ 8 Abs. 1 Pensionskassengesetz) 490
 
@@ -394,13 +392,13 @@ Bei Verleihung des Öffentlichkeitsrechtes für unmittelbar aufeinanderfolgende 
 
 - 60. Bewilligung von sonstigen Ausspielungen (§ 36 Glücksspielgesetz, BGBl. Nr. 620/1989)
 
-- a) Juxausspielungen 2,10
+  - a) Juxausspielungen 2,10
 
-- b) Glückshäfen 3,20
+  - b) Glückshäfen 3,20
 
-- c) Tombolaspiele 21,80
+  - c) Tombolaspiele 21,80
 
-- d) sonstige Nummernlotterien 54,50
+  - d) sonstige Nummernlotterien 54,50
 
 - 61. Bewilligung zum Betrieb einer Spielbank (§ 21 Glücksspielgesetz) 490
 
@@ -418,9 +416,9 @@ Bei Verleihung des Öffentlichkeitsrechtes für unmittelbar aufeinanderfolgende 
 
 - 67. Genehmigung der Verlegung der Berufstätigkeit als selbständiger Dentist (§ 7 Abs. 5 Dentistengesetz)
 
-- a) außerhalb des bisherigen Niederlassungsortes 32,70
+  - a) außerhalb des bisherigen Niederlassungsortes 32,70
 
-- b) innerhalb des bisherigen Niederlassungsortes 13
+  - b) innerhalb des bisherigen Niederlassungsortes 13
 
 - 68. Erteilung einer Genehmigung zur Berufstätigkeit als selbständiger Dentist an einem zweiten Niederlassungsort (§ 7a Dentistengesetz) 32,70
 
@@ -448,17 +446,17 @@ Bei Verleihung des Öffentlichkeitsrechtes für unmittelbar aufeinanderfolgende 
 
 - 80. Genehmigung der Bestellung
 
-- a) eines verantwortlichen Leiters einer Apotheke (§§ 17 Abs. 1 und 37 Abs. 1 Apothekengesetz) 109
+  - a) eines verantwortlichen Leiters einer Apotheke (§§ 17 Abs. 1 und 37 Abs. 1 Apothekengesetz) 109
 
-- b) eines Stellvertreters des Konzessionsinhabers oder des verantwortlichen Leiters für die Dauer von mehr als sechs Wochen (§ 17 Abs. 4 Apothekengesetz) 54,50
+  - b) eines Stellvertreters des Konzessionsinhabers oder des verantwortlichen Leiters für die Dauer von mehr als sechs Wochen (§ 17 Abs. 4 Apothekengesetz) 54,50
 
 sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechnung der Masse während einer Konkurs- oder Verlassenschaftsabhandlung fortbetriebene Apotheke handelt.
 
 - 81. Bewilligung zur Errichtung
 
-- a) einer Filial(Saison)Apotheke oder einer Dispensieranstalt (§§ 24, 25 und 26 Apothekengesetz) 130
+  - a) einer Filial(Saison)Apotheke oder einer Dispensieranstalt (§§ 24, 25 und 26 Apothekengesetz) 130
 
-- b) einer ärztlichen Hausapotheke (§ 29 Apothekengesetz) 65
+  - b) einer ärztlichen Hausapotheke (§ 29 Apothekengesetz) 65
 
 - 82. Genehmigung zur Führung einer Realapotheke (§ 22 Abs. 1 Apothekengesetz) 327
 
@@ -470,19 +468,15 @@ sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechn
 
 - 86. Besondere Bewilligung zur Ein- und Ausfuhr von Suchtgiften (§ 18 Abs. 1 Suchtgiftverordnung 1979)
 
-- a) bis 100 kg 13
+  - a) bis 100 kg 13
 
-- b) über 100 kg 27,20
+  - b) über 100 kg 27,20
 
 - 87. Ausstellung eines Giftbezugsscheines (§ 29 Abs. 1 Z 1 Chemikaliengesetz, BGBl. Nr. 326/1987, § 2 Giftverordnung 1989, BGBl. Nr. 212) 3,20
 
 - 88. Ausstellung einer Giftbezugslizenz (§ 29 Abs. 1 Z 2 Chemikaliengesetz, § 2 Giftverordnung 1989) 32,70
 
-- 89. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
-
-- 90. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
-
-- 91. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+(Anm.: Z 89 bis 91 aufgehoben durch BGBl. Nr. 740/1990)
 
 - 92. Zulassung einer pharmazeutischen Spezialität (§§ 1 und 7 Verordnung BGBl. Nr. 99/1947) 27,20
 
@@ -512,9 +506,9 @@ sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechn
 
 - 105. Bewilligung der Errichtung oder des Betriebes von Hallenbädern und künstlichen Freibeckenbädern (§ 3 Abs. 1, § 4 Abs. 1 Bäderhygienegesetz, BGBl. Nr. 254/1976)
 
-- a) bei Anlagen mit einer Beckengröße bis 130 m² 65
+  - a) bei Anlagen mit einer Beckengröße bis 130 m² 65
 
-- b) bei Anlagen mit einer Beckengröße über 130 m² 130
+  - b) bei Anlagen mit einer Beckengröße über 130 m² 130
 
 - 106. Bewilligung des Betriebes von Bädern an Oberflächengewässern oder von Sauna-Anlagen (§ 5 Abs. 1 Bäderhygienegesetz) 65
 
@@ -530,45 +524,45 @@ sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechn
 
   - 1. Sofern es sich um umschlossene radioaktive Stoffe handelt,
 
-- a) bis einschließlich 0,2 Curie Gesamtaktivität 16,30
+    - a) bis einschließlich 0,2 Curie Gesamtaktivität 16,30
 
-- b) bis einschließlich 20 Curie Gesamtaktivität 32,70
+    - b) bis einschließlich 20 Curie Gesamtaktivität 32,70
 
-- c) bis einschließlich 200 Curie Gesamtaktivität 81,50
+    - c) bis einschließlich 200 Curie Gesamtaktivität 81,50
 
-- d) über 200 Curie Gesamtaktivität 163
+    - d) über 200 Curie Gesamtaktivität 163
 
   - 2. Sofern es sich um offene radioaktive Stoffe handelt,
 
-- a) bei Arbeitsplätzen der Type C 32,70
+    - a) bei Arbeitsplätzen der Type C 32,70
 
-- b) bei Arbeitsplätzen der Type B 109
+    - b) bei Arbeitsplätzen der Type B 109
 
-- c) bei Arbeitsplätzen der Type A 272
+    - c) bei Arbeitsplätzen der Type A 272
 
   - 3. Sofern es sich um Kernanlagen handelt:
 
     - a) bei Kernreaktoren
 
-- aa) bis einschließlich 20 Kilowatt thermischer Leistung (20 kW th) 272
+    - aa) bis einschließlich 20 Kilowatt thermischer Leistung (20 kW th) 272
 
-- bb) bis einschließlich 20 Megawatt thermischer Leistung (20 MW th) 435
+    - bb) bis einschließlich 20 Megawatt thermischer Leistung (20 MW th) 435
 
-- cc) über 20 Megawatt thermischer Leistung (20 MW th) 490
+    - cc) über 20 Megawatt thermischer Leistung (20 MW th) 490
 
-- b) bei sonstigen Kernanlagen 435
+    - b) bei sonstigen Kernanlagen 435
 
 - 110. Bewilligung der Errichtung oder des Betriebes von Anlagen für Strahleneinrichtungen (§ 5 Abs. 1, § 6 und § 7 Abs. 1 Strahlenschutzgesetz) und des sonstigen Betriebes von Strahleneinrichtungen (§ 10 Strahlenschutzgesetz):
 
-- 1. Sofern es sich um Röntgeneinrichtungen handelt, je Röntgeneinrichtung 32,70
+  - 1. Sofern es sich um Röntgeneinrichtungen handelt, je Röntgeneinrichtung 32,70
 
   - 2. Sofern es sich um Teilchenbeschleuniger oder Neutronengeneratoren handelt,
 
-- a) bis einschließlich 10 Megaelektronenvolt (10 MeV) 81,50
+    - a) bis einschließlich 10 Megaelektronenvolt (10 MeV) 81,50
 
-- b) bis einschließlich 50 Megaelektronenvolt (50 MeV) 272
+    - b) bis einschließlich 50 Megaelektronenvolt (50 MeV) 272
 
-- c) über 50 Megaelektronenvolt (50 MeV) 435
+    - c) über 50 Megaelektronenvolt (50 MeV) 435
 
 - 111. Bewilligung der Änderung oder Erweiterung von Anlagen für den Umgang mit radioaktiven Stoffen oder für Strahleneinrichtungen (§ 8 Strahlenschutzgesetz)
 
@@ -580,35 +574,35 @@ sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechn
 
 - 113. Zulassung von Bauarten
 
-- a) gemäß § 19 Strahlenschutzgesetz 163
+  - a) gemäß § 19 Strahlenschutzgesetz 163
 
-- b) gemäß § 20 Strahlenschutzgesetz 327
+  - b) gemäß § 20 Strahlenschutzgesetz 327
 
 - 114. Bewilligung zum Umgang mit Kernmaterial (§ 7 Abs. 1 Sicherheitskontrollgesetz BGBl. Nr. 408/1972) bei Mengen von
 
-- A. Plutonium oder Uran – 233:
+  - A. Plutonium oder Uran – 233:
 
-- 1. mehr als 5 g bis 500 g 163
+  - 1. mehr als 5 g bis 500 g 163
 
-- 2. mehr als 500 g, aber weniger als 2 kg 272
+  - 2. mehr als 500 g, aber weniger als 2 kg 272
 
-- 3. ab 2 kg 435
+  - 3. ab 2 kg 435
 
-- B. Uran – 235:
+  - B. Uran – 235:
 
 - 1. in Uran, dessen Uran 235-Gehalt auf 20 oder mehr Prozent angereichert wurde,
 
-- a) mehr als 10 g bis 1 kg 163
+  - a) mehr als 10 g bis 1 kg 163
 
-- b) mehr als 1 kg, aber weniger als 5 kg 272
+  - b) mehr als 1 kg, aber weniger als 5 kg 272
 
-- c) ab 5 kg 435
+  - c) ab 5 kg 435
 
 - 2. in Uran, dessen Uran 235-Gehalt auf 10 oder weniger als 20 Prozent angereichert wurde,
 
-- a) mehr als 100 g, aber weniger als 10 kg 163
+  - a) mehr als 100 g, aber weniger als 10 kg 163
 
-- b) ab 10 kg 272
+  - b) ab 10 kg 272
 
 - 3. in Uran, dessen Uran 235-Gehalt über den in natürlichem Uran, aber auf weniger als 10 Prozent angereichert wurde, ab 10 kg 163
 
@@ -622,7 +616,7 @@ sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechn
 
 ## VIII. Veterinärwesen
 
-- 117. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+(Anm.: Z 117 aufgehoben durch BGBl. Nr. 740/1990)
 
 - 118. Genehmigung der Ausfolgung eines vom Wasenmeister oder von Organen einer Tierkörperverwertungsanstalt eingefangenen Hundes (§ 41 Tierseuchengesetz) 9,80
 
@@ -634,45 +628,45 @@ sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechn
 
 - 121. Bewilligung der Benutzung der Gewässer zur Holztrift nach den wasserrechtlichen Vorschriften (§ 7 Wasserrechtsgesetz 1959, BGBl. Nr. 215)
 
-- a) bis zu 200 fm 1
+  - a) bis zu 200 fm 1
 
-- b) über 200 fm bis 1 000 fm 10,90
+  - b) über 200 fm bis 1 000 fm 10,90
 
-- c) über 1 000 fm bis 5 000 fm 54,50
+  - c) über 1 000 fm bis 5 000 fm 54,50
 
-- d) über 5 000 fm 109
+  - d) über 5 000 fm 109
 
 - 122. Wasserrechtliche Bewilligung für eine Anlage zur Ausnutzung der motorischen Kraft des Wassers (§ 9 Wasserrechtsgesetz 1959)
 
-- a) bis 25 kW 27,20
+  - a) bis 25 kW 27,20
 
-- b) über 25 bis 200 kW 65
+  - b) über 25 bis 200 kW 65
 
-- c) über 200 bis 2 000 kW 109
+  - c) über 200 bis 2 000 kW 109
 
-- d) über 2 000 kW 327
+  - d) über 2 000 kW 327
 
 - 123. Wasserrechtliche Bewilligung für Nutzwasserentnahmen (§§ 9 und 10 Wasserrechtsgesetz 1959) sowie für Einwirkungen auf die Beschaffenheit von Gewässern (§ 32 Wasserrechtsgesetz 1959) mit einer bewilligten täglichen Wassermenge
 
-- a) bis 50 m3 16,30
+  - a) bis 50 m3 16,30
 
-- b) über 50 bis 200 m3 43
+  - b) über 50 bis 200 m3 43
 
-- c) über 200 bis 1 000 m3 109
+  - c) über 200 bis 1 000 m3 109
 
-- d) darüber 327
+  - d) darüber 327
 
 - 124. Wasserrechtliche Bewilligung für eine über den Gemeingebrauch hinausgehende Gewinnung von Erde, Sand, Schotter und Steinen aus öffentlichen Gewässern oder öffentlichem Wassergut (§ 9 Wasserrechtsgesetz 1959) bei einer bewilligten Menge
 
-- a) bis 50 m3 6,50
+  - a) bis 50 m3 6,50
 
-- b) über 50 bis 500 m3 32,70
+  - b) über 50 bis 500 m3 32,70
 
-- c) über 500 bis 3 000 m3 65
+  - c) über 500 bis 3 000 m3 65
 
-- d) über 3 000 bis 10 000 m3 218
+  - d) über 3 000 bis 10 000 m3 218
 
-- e) darüber 435
+  - e) darüber 435
 
 - 125. Bewilligung für eine Staubeckenanlage (§ 9 Wasserrechtsgesetz 1959) 218
 
@@ -690,7 +684,7 @@ sofern es sich nicht um eine durch die Witwe, durch Deszendenten oder für Rechn
 
 wie lit. a
 
-- c) für eine sonstige nach § 38 Wasserrechtsgesetz 1959 genehmigungspflichtige Anlage 16,30
+  - c) für eine sonstige nach § 38 Wasserrechtsgesetz 1959 genehmigungspflichtige Anlage 16,30
 
 - 129. Erstreckung der Baufrist (§ 112 Wasserrechtsgesetz 1959) für eine Anlage der in den Tarifposten 122 und 123 sowie 125 bis 128 bezeichneten Art,
 
@@ -702,9 +696,9 @@ wie lit. a
 
 | die gleiche Abgabe wie im Falle der Bewilligung |
 
-- 130. a) Erklärung als bevorzugter Wasserbau gemäß § 100 Abs. 2 Wasserrechtsgesetz 1959 435
+  - 130. a) Erklärung als bevorzugter Wasserbau gemäß § 100 Abs. 2 Wasserrechtsgesetz 1959 435
 
-- b) Erstreckung der Gültigkeit einer Erklärung nach lit. a 163
+  - b) Erstreckung der Gültigkeit einer Erklärung nach lit. a 163
 
 - 131. Eintragung in das Wasserbuch (§ 125 Wasserrechtsgesetz 1959)
 
@@ -718,73 +712,69 @@ wie Tarifpost 123
 
   - c) eines sonstigen Wasserbenutzungsrechtes bei Herstellungskosten
 
-- 1. bis 10 000 S 6,50
+    - 1. bis 10 000 S 6,50
 
-- 2. über 10 000 bis 100 000 S 21,80
+    - 2. über 10 000 bis 100 000 S 21,80
 
-- 3. über 100 000 bis 1 000 000 S 65
+    - 3. über 100 000 bis 1 000 000 S 65
 
-- 4. über 1 000 000 S 327
+    - 4. über 1 000 000 S 327
 
   - d) von Änderungen eines Wasserbenutzungsrechtes
 
     - 1. Änderung oder Erweiterung des Wasserrechtes
 
-      - aa) innerhalb derselben Tarifpostenstufe die halbe Gebühr
+| aa) | innerhalb derselben Tarifpostenstufe | die halbe Gebühr |
 
-      - bb) bei Überschreitung der Tarifpostenstufe die Differenz zwischen den Stufen
-
-    - 2. Einschränkung oder Erlöschen des Wasserrechtes sowie Wechsel der
-
-Wasserberechtigung frei
+| bb) | bei Überschreitung der Tarifpostenstufe die Differenz zwischen den Stufen 2. Einschränkung oder Erlöschen des Wasserrechtes sowie Wechsel der Wasserberechtigung | frei |
 
 ## X. Angelegenheiten des Gewerbes und der Industrie
 
 - 132. Feststellungsbescheid über das Vorliegen der gesetzlichen Voraussetzungen für die Ausübung eines Anmeldungsgewerbes (§ 340 Abs. 1 GewO 1973)
 
-- a) bei juristischen Personen und Personengesellschaften des Handelsrechtes 54,50
+  - a) bei juristischen Personen und Personengesellschaften des Handelsrechtes 54,50
 
-- b) sonst 27,20
+  - b) sonst 27,20
 
 Bei Anwendung des § 340 Abs. 4 GewO 1973 tritt die Pflicht zur Entrichtung der Verwaltungsabgabe gemäß dieser Tarifpost mit der Ausfertigung des Gewerbescheines ein.
 
 - 133. Erteilung einer Konzession (§ 25 Abs. 1 GewO 1973)
 
-- a) an juristische Personen und Personengesellschaften des Handelsrechtes 109
+  - a) an juristische Personen und Personengesellschaften des Handelsrechtes 109
 
-- b) sonst 54,50
+  - b) sonst 54,50
 
 - 134. Gleichstellung von Ausländern oder Staatenlosen mit Inländern hinsichtlich der Gewerbeausübung (§ 14 Abs. 2 GewO 1973) 130
 
 - 135. Nachsichten
 
-- a) Nachsicht vom vorgeschriebenen Befähigungsnachweis (§ 28 Abs. 1 bis 5 und § 28a GewO 1973) 59,50
+  - a) Nachsicht vom vorgeschriebenen Befähigungsnachweis (§ 28 Abs. 1 bis 5 und § 28a GewO 1973) 59,50
 
-- b) Nachsicht von den Voraussetzungen für die Zulassung zur Meisterprüfung oder zu einer Prüfung im Sinne des § 22 Abs. 1 Z 3 GewO 1973 (§ 28 Abs. 6 GewO 1973) 21,80
+  - b) Nachsicht von den Voraussetzungen für die Zulassung zur Meisterprüfung oder zu einer Prüfung im Sinne des § 22 Abs. 1 Z 3 GewO 1973 (§ 28 Abs. 6 GewO 1973) 21,80
 
-- c) Nachsicht von der Vorlage eines vorgeschriebenen Zeugnisses (§ 28 Abs. 7 GewO 1973) 21,80
+  - c) Nachsicht von der Vorlage eines vorgeschriebenen Zeugnisses (§ 28 Abs. 7 GewO 1973) 21,80
 
-- d) Nachsicht vom Ausschluß von der Gewerbeausübung (§§ 26 und 27 GewO 1973) 32,70
+  - d) Nachsicht vom Ausschluß von der Gewerbeausübung (§§ 26 und 27 GewO 1973) 32,70
 
-- e) Nachsicht von der Bestellung eines Geschäftsführers für die Ausübung eines Fortbetriebsrechtes (§ 41 Abs. 4 GewO 1973) 21,80
+  - e) Nachsicht von der Bestellung eines Geschäftsführers für die Ausübung eines Fortbetriebsrechtes (§ 41 Abs. 4 GewO 1973) 21,80
 
-- f) Nachsicht gemäß § 59 der Betriebsordnung für den nichtlinienmäßigen Personenverkehr, BGBl. Nr. 289/1955 21,80
+  - f) Nachsicht gemäß § 59 der Betriebsordnung für den nichtlinienmäßigen Personenverkehr, BGBl. Nr. 289/1955 21,80
 
 - 136. Bewilligung zur Führung eines Nebenbetriebes (§ 37 Abs. 2 GewO 1973) 54,50
 
 - 137. Zurkenntnisnahme einer Anzeige
 
-- a) gemäß § 39 Abs. 4 oder § 40 Abs. 4 GewO 1973 über die Bestellung eines Geschäftsführers für die Ausübung eines Anmeldungsgewerbes (§ 345 Abs. 8 Z 1 GewO 1973) 7,60
+  - a) gemäß § 39 Abs. 4 oder § 40 Abs. 4 GewO 1973 über die Bestellung eines Geschäftsführers für die Ausübung eines Anmeldungsgewerbes (§ 345 Abs. 8 Z 1 GewO 1973) 7,60
 
-- b) gemäß § 40 Abs. 2 GewO 1973 über die Übertragung der Ausübung eines Anmeldungsgewerbes an einen Pächter (§ 345 Abs. 8 Z 1 GewO 1973) 7,60
+  - b) gemäß § 40 Abs. 2 GewO 1973 über die Übertragung der Ausübung eines Anmeldungsgewerbes an einen Pächter (§ 345 Abs. 8 Z 1 GewO 1973) 7,60
 
-- c) gemäß § 46 Abs. 3 GewO 1973 über die Ausübung eines Anmeldungsgewerbes in einer weiteren Betriebsstätte (§ 345 Abs. 8 Z 2 GewO 1973) 21,80
+  - c) gemäß § 46 Abs. 3 GewO 1973 über die Ausübung eines Anmeldungsgewerbes in einer weiteren Betriebsstätte (§ 345 Abs. 8 Z 2 GewO 1973) 21,80
 
-- d) gemäß § 47 Abs. 3 GewO 1973 über die Bestellung eines Filialgeschäftsführers für die Ausübung eines Anmeldungsgewerbes in einer weiteren Betriebsstätte (§ 345 Abs. 8 Z 2 GewO 1973) 7,60
+  - d) gemäß § 47 Abs. 3 GewO 1973 über die Bestellung eines Filialgeschäftsführers für die Ausübung eines Anmeldungsgewerbes in einer weiteren Betriebsstätte (§ 345 Abs. 8 Z 2 GewO 1973) 7,60
 
-- e) gemäß § 49 Abs. 1 GewO 1973 über die Verlegung des Betriebes eines Anmeldungsgewerbes in einen anderen Standort (§ 345 Abs. 8 Z 3 GewO 1973) 21,80
+  - e) gemäß § 49 Abs. 1 GewO 1973 über die Verlegung des Betriebes eines Anmeldungsgewerbes in einen anderen Standort (§ 345 Abs. 8 Z 3 GewO 1973) 21,80
 
-- f) gemäß § 49 Abs. 3 GewO 1973 über die Verlegung des Betriebes eines Anmeldungsgewerbes in einer weiteren Betriebsstätte in einen anderen Standort (§ 345 Abs. 8 Z 4 GewO 1973) 21,80
+  - f) gemäß § 49 Abs. 3 GewO 1973 über die Verlegung des Betriebes eines Anmeldungsgewerbes in einer weiteren Betriebsstätte in einen anderen Standort (§ 345 Abs. 8 Z 4 GewO 1973) 21,80
 
 - 138. Genehmigung der Bestellung eines Geschäftsführers für die Ausübung eines konzessionierten Gewerbes (§ 39 Abs. 5 oder § 40 Abs. 4 GewO 1973) 16,30
 
@@ -794,15 +784,15 @@ Bei Anwendung des § 340 Abs. 4 GewO 1973 tritt die Pflicht zur Entrichtung der 
 
 - 141. Besondere Bewilligung
 
-- a) zur Ausübung eines konzessionierten Gewerbes in einer weiteren Betriebsstätte (§ 46 Abs. 4 GewO 1973) 43
+  - a) zur Ausübung eines konzessionierten Gewerbes in einer weiteren Betriebsstätte (§ 46 Abs. 4 GewO 1973) 43
 
-- b) der Verlegung des Betriebes eines konzessionierten Gewerbes in einen anderen Standort (§ 49 Abs. 2 GewO 1973) 43
+  - b) der Verlegung des Betriebes eines konzessionierten Gewerbes in einen anderen Standort (§ 49 Abs. 2 GewO 1973) 43
 
-- c) der Verlegung des Betriebes eines konzessionierten Gewerbes in einer weiteren Betriebsstätte in einen anderen Standort (§ 49 Abs. 3 GewO 1973) 43
+  - c) der Verlegung des Betriebes eines konzessionierten Gewerbes in einer weiteren Betriebsstätte in einen anderen Standort (§ 49 Abs. 3 GewO 1973) 43
 
 - 142. Erteilung der Auszeichnung, im geschäftlichen Verkehr das Wappen der Republik Österreich (Bundeswappen) führen zu dürfen (§ 68 GewO 1973) 490
 
-- 142a. (Anm.: aufgehoben durch BGBl. II Nr. 190/1997)
+(Anm.: Z 142a aufgehoben durch BGBl. II Nr. 190/1997)
 
 - 143. Zulassung von Maßnahmen im Sinne des § 69 Abs. 1 GewO 1973, die von den Bestimmungen einer Verordnung gemäß § 69 Abs. 1 GewO 1973 abweichen (§ 69 Abs. 5 GewO 1973) 27,20
 
@@ -810,11 +800,11 @@ Bei Anwendung des § 340 Abs. 4 GewO 1973 tritt die Pflicht zur Entrichtung der 
 
 - 145. Genehmigung einer gewerblichen Betriebsanlage (§§ 77 Abs. 1 und 359b GewO 1973)
 
-- a) bei Verwendung von Motoren von mehr als 50 Kilowatt 490
+  - a) bei Verwendung von Motoren von mehr als 50 Kilowatt 490
 
-- b) bei Verwendung von Motoren von 20 Kilowatt bis einschließlich 50 Kilowatt 218
+  - b) bei Verwendung von Motoren von 20 Kilowatt bis einschließlich 50 Kilowatt 218
 
-- c) sonst 43
+  - c) sonst 43
 
 Maßgebend ist bei den Motoren die Gesamtzahl der Kilowatt, die zum Betrieb der Maschine notwendig sind. Umformaggregate sind nicht anzurechnen, wenn der umgeformte Strom zum Antrieb von Motoren verwendet wird.
 
@@ -828,11 +818,11 @@ Maßgebend ist bei den Motoren die Gesamtzahl der Kilowatt, die zum Betrieb der 
 
 - 149. Genehmigung der Änderung einer genehmigten gewerblichen Betriebsanlage (§ 81 Abs. 1 GewO 1973)
 
-- a) bei Verwendung von Motoren von mehr als 50 Kilowatt 130
+  - a) bei Verwendung von Motoren von mehr als 50 Kilowatt 130
 
-- b) bei Verwendung von Motoren von 20 Kilowatt bis einschließlich 50 Kilowatt 65
+  - b) bei Verwendung von Motoren von 20 Kilowatt bis einschließlich 50 Kilowatt 65
 
-- c) sonst 13
+  - c) sonst 13
 
 Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 durchzuführen, wobei die Zahl der Kilowatt der ganzen Betriebsanlage unter Berücksichtigung der Änderung zugrunde zu legen ist.
 
@@ -844,11 +834,11 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 153. Bewilligung einer früheren Aufsperrstunde oder einer späteren Sperrstunde durch die Bundespolizeibehörde (§ 198 Abs. 3 GewO 1973)
 
-- a) für einen oder zwei kalendermäßig bestimmte Tage 2,10
+  - a) für einen oder zwei kalendermäßig bestimmte Tage 2,10
 
-- b) für drei bis zehn Tage 10,90
+  - b) für drei bis zehn Tage 10,90
 
-- c) für mehr als zehn Tage 27,20
+  - c) für mehr als zehn Tage 27,20
 
 - 154. Zulassung von Abweichungen von den Vorschriften von auf Grund des § 199 Abs. 1 GewO 1973 erlassenen Verordnungen (§ 199 Abs. 3 GewO 1973) 27,20
 
@@ -868,27 +858,27 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 162. Bewilligung
 
-- a) zur vorübergehenden Ausübung des Mietwagengewerbes gemäß § 6 des Gelegenheitsverkehrs-Gesetzes, BGBl. Nr. 85/1952 21,80
+  - a) zur vorübergehenden Ausübung des Mietwagengewerbes gemäß § 6 des Gelegenheitsverkehrs-Gesetzes, BGBl. Nr. 85/1952 21,80
 
   - b) zur gewerbsmäßigen Beförderung von Personen oder Gütern mit Kraftfahrzeugen in oder durch das Bundesgebiet durch ausländische Unternehmer gemäß § 9 des Gelegenheitsverkehrs-Gesetzes oder § 7 des Güterbeförderungsgesetzes, BGBl. Nr. 63/1952,
 
-- 1. für Einzelfahrten 4,35
+    - 1. für Einzelfahrten 4,35
 
-- 2. auf Zeit 10,90
+    - 2. auf Zeit 10,90
 
-- c) Ausstellung eines Ausweises gemäß § 7a oder den §§ 33, 34 der Betriebsordnung für den nichtlinienmäßigen Personenverkehr, BGBl. Nr. 289/1955 21,80
+  - c) Ausstellung eines Ausweises gemäß § 7a oder den §§ 33, 34 der Betriebsordnung für den nichtlinienmäßigen Personenverkehr, BGBl. Nr. 289/1955 21,80
 
-- d) Verlängerung der Gültigkeit eines in lit. c angeführten Ausweises 10,90
+  - d) Verlängerung der Gültigkeit eines in lit. c angeführten Ausweises 10,90
 
 - 163. Genehmigung des Baues, der Erneuerung, der Erweiterung oder der Stillegung von Gasversorgungsanlagen eines Energieversorgungsunternehmens (§ 4 im Zusammenhalt mit § 15 Abs. 3 Z 2 des Energiewirtschaftsgesetzes, dRGBl. 1935 I S 1451, und in Verbindung mit der Verordnung dRGBl. 1939 I S 1950) 43
 
 - 164. Bewilligung der Ankündigung eines Ausverkaufes oder einer ausverkaufsähnlichen Veranstaltung (§ 2 des Ausverkaufsgesetzes 1985, BGBl. Nr. 51)
 
-- a) gültig bis zu drei Monaten 43
+  - a) gültig bis zu drei Monaten 43
 
-- b) gültig für mehr als drei Monate oder im Falle der Verlängerung einer schon für eine kürzere Verkaufsdauer erteilten Bewilligung über den Zeitraum von drei Monaten hinaus 81,50
+  - b) gültig für mehr als drei Monate oder im Falle der Verlängerung einer schon für eine kürzere Verkaufsdauer erteilten Bewilligung über den Zeitraum von drei Monaten hinaus 81,50
 
-- 165. (Anm.: aufgehoben durch BGBl. II Nr. 319/1997)
+(Anm.: Z 165 aufgehoben durch BGBl. II Nr. 319/1997)
 
 - 166. Bewilligung der Ausübung der entgeltlichen Arbeitsvermittlung, soweit diese für bestimmte Berufe gesetzlich vorgeschrieben ist (§ 18 Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969) 27,20
 
@@ -926,9 +916,9 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 182. Bewilligungen in den unter Art. 10 Abs. 1 Z 10 B-VG fallenden Angelegenheiten des Starkstromwegerechtes, und zwar
 
-- a) Bewilligung der Vornahme von Vorarbeiten für die Errichtung einer elektrischen Leitungsanlage 32,70
+  - a) Bewilligung der Vornahme von Vorarbeiten für die Errichtung einer elektrischen Leitungsanlage 32,70
 
-- b) Bewilligung der Errichtung, der Inbetriebnahme, der Änderung oder der Erweiterung elektrischer Leitungsanlagen, je Bewilligung 32,70
+  - b) Bewilligung der Errichtung, der Inbetriebnahme, der Änderung oder der Erweiterung elektrischer Leitungsanlagen, je Bewilligung 32,70
 
 - 183. Aufhebung von bei Gefährdung von Personen getroffenen behördlichen Verfügungen (§ 9 Elektrotechnikgesetz, BGBl. Nr. 57/1965) 32,70
 
@@ -938,11 +928,11 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 185. Erteilung einer Ausnahmebewilligung von den Bestimmungen über die Ausführung (Konstruktion und Fertigung: Werkstoffe, Bauart, Bauausführung), Ausrüstung, Erprobung oder Überwachung von Druckgefäßen und Druckbehältern (Art. 48 Punkte II, III und VIII Verwaltungsentlastungsgesetz, BGBl. Nr. 277/1925, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1948)
 
-- a) für ein Druckgefäß oder einen Druckbehälter 65
+  - a) für ein Druckgefäß oder einen Druckbehälter 65
 
-- b) für mehrere Druckgefäße oder Druckbehälter einer Anlage 109
+  - b) für mehrere Druckgefäße oder Druckbehälter einer Anlage 109
 
-- c) für eine bestimmte Gattung von Druckgefäßen oder Druckbehältern 218
+  - c) für eine bestimmte Gattung von Druckgefäßen oder Druckbehältern 218
 
 - 186. Erteilung einer Ausnahmebewilligung von den Bestimmungen über die Aufstellung von Dampfkesseln (Art. 48 Punkte II und VIII Verwaltungsentlastungsgesetz) 87
 
@@ -952,39 +942,39 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 189. Genehmigung der Errichtung und Inbetriebnahme von Dampfkesselanlagen (§ 4 Abs. 1 Luftreinhaltegesetz für Kesselanlagen, BGBl. Nr. 380/1988)
 
-- a) mit einer Brennstoffwärmeleistung von über 50 kW bis einschließlich 200 kW 54,50
+  - a) mit einer Brennstoffwärmeleistung von über 50 kW bis einschließlich 200 kW 54,50
 
-- b) mit einer Brennstoffwärmeleistung von über 200 kW bis einschließlich 600 kW 87
+  - b) mit einer Brennstoffwärmeleistung von über 200 kW bis einschließlich 600 kW 87
 
-- c) mit einer Brennstoffwärmeleistung von über 600 kW bis einschließlich 2 MW 130
+  - c) mit einer Brennstoffwärmeleistung von über 600 kW bis einschließlich 2 MW 130
 
-- d) mit einer Brennstoffwärmeleistung von über 2 MW bis einschließlich 10 MW 218
+  - d) mit einer Brennstoffwärmeleistung von über 2 MW bis einschließlich 10 MW 218
 
-- e) mit einer Brennstoffwärmeleistung von über 10 MW 327
+  - e) mit einer Brennstoffwärmeleistung von über 10 MW 327
 
 - 190. Bewilligung des Betriebes von Dampfkesselanlagen (§ 4 Abs. 10 und 11 Luftreinhaltegesetz für Kesselanlagen)
 
-- a) ohne Emissionsmessung gemäß § 8 Abs. 2 65
+  - a) ohne Emissionsmessung gemäß § 8 Abs. 2 65
 
-- b) mit Emissionsmessung gemäß § 8 Abs. 2 218
+  - b) mit Emissionsmessung gemäß § 8 Abs. 2 218
 
 - 191. Genehmigung von Änderungen an einer bereits genehmigten Dampfkesselanlage (§ 5 Abs. 1 Luftreinhaltegesetz für Kesselanlagen)
 
-- a) mit einer Brennstoffwärmeleistung bis einschließlich 500 kW 21,80
+  - a) mit einer Brennstoffwärmeleistung bis einschließlich 500 kW 21,80
 
-- b) mit einer Brennstoffwärmeleistung bis einschließlich 2 MW 54,50
+  - b) mit einer Brennstoffwärmeleistung bis einschließlich 2 MW 54,50
 
-- c) mit einer Brennstoffwärmeleistung über 2 MW 109
+  - c) mit einer Brennstoffwärmeleistung über 2 MW 109
 
 - 191a. Genehmigung von Sanierungsmaßnahmen (§ 12 Abs. 10 Luftreinhaltegesetz für Kesselanlagen) von Dampfkesselanlagen
 
-- a) mit einer Brennstoffwärmeleistung bis einschließlich 600 kW 21,80
+  - a) mit einer Brennstoffwärmeleistung bis einschließlich 600 kW 21,80
 
-- b) mit einer Brennstoffwärmeleistung von über 600 kW bis einschließlich 2 MW 65
+  - b) mit einer Brennstoffwärmeleistung von über 600 kW bis einschließlich 2 MW 65
 
-- c) mit einer Brennstoffwärmeleistung von über 2 MW bis einschließlich 10 MW 163
+  - c) mit einer Brennstoffwärmeleistung von über 2 MW bis einschließlich 10 MW 163
 
-- d) mit einer Brennstoffwärmeleistung über 10 MW 435
+  - d) mit einer Brennstoffwärmeleistung über 10 MW 435
 
 - 191b. Verlängerung der Sanierungsfrist einer Dampfkesselanlage gemäß § 12 Abs. 9 oder 12 Luftreinhaltegesetz für Kesselanlagen 218
 
@@ -1008,7 +998,7 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 198. Genehmigung von neuen Vorschriften (Anordnungen) (§ 21 Abs. 3 Eisenbahngesetz 1957) 87
 
-- 199. Genehmigung der Ände rung von bereits genehmigten Vorschriften (Anordnungen) (§ 21 Abs. 3 Eisenbahngesetz 1957) 13
+- 199. Genehmigung der Änderung von bereits genehmigten Vorschriften (Anordnungen) (§ 21 Abs. 3 Eisenbahngesetz 1957) 13
 
 - 200. Genehmigung des Betriebsleiters oder dessen Stellvertreters (§ 21 Abs. 1 Eisenbahngesetz 1957) 163
 
@@ -1032,25 +1022,25 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 210. Erteilung der Baugenehmigung (§ 35 Eisenbahngesetz 1957)
 
-- a) für den Bau neuer Eisenbahnanlagen 380
+  - a) für den Bau neuer Eisenbahnanlagen 380
 
-- b) für die Veränderung bestehender Eisenbahnanlagen 98
+  - b) für die Veränderung bestehender Eisenbahnanlagen 98
 
-- c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 30,10
+  - c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 30,10
 
-- d) für Umbauten an Fahrbetriebsmitteln oder eisenbahntechnischen Einrichtungen 17,40
+  - d) für Umbauten an Fahrbetriebsmitteln oder eisenbahntechnischen Einrichtungen 17,40
 
 - 211. Verlängerung der Baufrist (§ 35 Abs. 4 Eisenbahngesetz 1957) 65
 
 - 212. Erteilung der Betriebsbewilligung (§ 37 Eisenbahngesetz 1957)
 
-- a) für neu gebaute Eisenbahnanlagen (einschließlich Fahrbetriebsmittel) 380
+  - a) für neu gebaute Eisenbahnanlagen (einschließlich Fahrbetriebsmittel) 380
 
-- b) für veränderte bestehende Eisenbahnanlagen 98
+  - b) für veränderte bestehende Eisenbahnanlagen 98
 
-- c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 30,10
+  - c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 30,10
 
-- d) für umgebaute Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 17,40
+  - d) für umgebaute Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 17,40
 
 - 213. Erteilung einer Bewilligung nach den §§ 38 Abs. 4 und 39 Abs. 3 Eisenbahngesetz 1957 87
 
@@ -1086,25 +1076,25 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 227. Erteilung der Baugenehmigung (§ 35 Eisenbahngesetz 1957)
 
-- a) für den Bau neuer Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 272
+  - a) für den Bau neuer Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 272
 
-- b) für die Veränderung bestehender Seilbahnanlagen 59,50
+  - b) für die Veränderung bestehender Seilbahnanlagen 59,50
 
-- c) für die Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 22,80
+  - c) für die Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 22,80
 
-- d) für Umbauten an Fahrbetriebsmitteln oder seilbahntechnischen Einrichtungen 9,80
+  - d) für Umbauten an Fahrbetriebsmitteln oder seilbahntechnischen Einrichtungen 9,80
 
 - 228. Verlängerung der Baufrist (§ 35 Abs. 4 Eisenbahngesetz 1957) 32,70
 
 - 229. Erteilung der Betriebsbewilligung (§ 37 Eisenbahngesetz 1957)
 
-- a) für neu gebaute Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 272
+  - a) für neu gebaute Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 272
 
-- b) für veränderte bestehende Seilbahnanlagen 59,50
+  - b) für veränderte bestehende Seilbahnanlagen 59,50
 
-- c) für Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 22,80
+  - c) für Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 22,80
 
-- d) für umgebaute Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 9,80
+  - d) für umgebaute Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 9,80
 
 - 230. Erteilung einer Bewilligung nach den §§ 38 Abs. 4 und 39 Abs. 3 Eisenbahngesetz 1957 65
 
@@ -1138,25 +1128,25 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 244. Erteilung der Baugenehmigung (§ 35 Eisenbahngesetz 1957)
 
-- a) für den Bau neuer Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 190
+  - a) für den Bau neuer Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 190
 
-- b) für die Veränderung bestehender Seilbahnanlagen 43
+  - b) für die Veränderung bestehender Seilbahnanlagen 43
 
-- c) für Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 9,80
+  - c) für Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 9,80
 
-- d) für Umbauten an Fahrbetriebsmitteln oder seilbahntechnischen Einrichtungen 6,50
+  - d) für Umbauten an Fahrbetriebsmitteln oder seilbahntechnischen Einrichtungen 6,50
 
 - 245. Verlängerung der Baufrist (§ 35 Abs. 4 und § 52 Abs. 2 Eisenbahngesetz 1957) 21,80
 
 - 246. Erteilung der Betriebsbewilligung (§ 37 Eisenbahngesetz 1957)
 
-- a) für neu gebaute Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 190
+  - a) für neu gebaute Seilbahnanlagen (einschließlich Fahrbetriebsmittel) 190
 
-- b) für veränderte bestehende Seilbahnanlagen 43
+  - b) für veränderte bestehende Seilbahnanlagen 43
 
-- c) für Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 9,80
+  - c) für Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 9,80
 
-- d) für umgebaute Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 6,50
+  - d) für umgebaute Fahrbetriebsmittel oder seilbahntechnische Einrichtungen 6,50
 
 - 247. Erteilung einer Bewilligung nach den §§ 38 Abs. 4 und 39 Abs. 3 Eisenbahngesetz 1957 32,70
 
@@ -1166,27 +1156,27 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
 - 249. Erteilung
 
-- 1. der Genehmigung (§ 51 Abs. 1 Eisenbahngesetz 1957) 327
+  - 1. der Genehmigung (§ 51 Abs. 1 Eisenbahngesetz 1957) 327
 
   - 2. der Baugenehmigung (§§ 35 und 51 Eisenbahngesetz 1957)
 
-- a) für den Bau neuer Eisenbahnanlagen 174
+    - a) für den Bau neuer Eisenbahnanlagen 174
 
-- b) für die Veränderung bestehender Eisenbahnanlagen 27,20
+    - b) für die Veränderung bestehender Eisenbahnanlagen 27,20
 
-- c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 9,80
+    - c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 9,80
 
-- d) für Umbauten an Fahrbetriebsmitteln oder eisenbahntechnischen Einrichtungen 6,50
+    - d) für Umbauten an Fahrbetriebsmitteln oder eisenbahntechnischen Einrichtungen 6,50
 
 - 250. Erteilung der Betriebsbewilligung (§§ 37 und 51 Eisenbahngesetz 1957)
 
-- a) für neu gebaute Eisenbahnanlagen (einschließlich Fahrbetriebsmittel) 174
+  - a) für neu gebaute Eisenbahnanlagen (einschließlich Fahrbetriebsmittel) 174
 
-- b) für veränderte bestehende Eisenbahnanlagen 27,20
+  - b) für veränderte bestehende Eisenbahnanlagen 27,20
 
-- c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 9,80
+  - c) für Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 9,80
 
-- d) für umgebaute Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 6,50
+  - d) für umgebaute Fahrbetriebsmittel oder eisenbahntechnische Einrichtungen 6,50
 
 - 251. Genehmigung eines Werksverkehrs (§ 51 Abs. 3 Eisenbahngesetz 1957) oder eines beschränkt-öffentlichen Verkehrs (§ 51 Abs. 4 Eisenbahngesetz 1957) 327
 
@@ -1212,49 +1202,49 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
     - 1. mit Wasserfahrzeugen mit einer Tragfähigkeit über 500 t oder mit Personenschiffen, die zur Beförderung von 600 oder mehr Personen zugelassen sind
 
-- unbeschränkt 490
+unbeschränkt 490
 
-- beschränkt gemäß § 7 Abs. 1 und 2 Binnenschiffahrts-Konzessionsgesetz 327
+beschränkt gemäß § 7 Abs. 1 und 2 Binnenschiffahrts-Konzessionsgesetz 327
 
-- 2. mit Wasserfahrzeugen mit einer Tragfähigkeit unter 500 t oder mit Personenschiffen, die zur Beförderung von weniger als 600 Personen zugelassen sind 130
+    - 2. mit Wasserfahrzeugen mit einer Tragfähigkeit unter 500 t oder mit Personenschiffen, die zur Beförderung von weniger als 600 Personen zugelassen sind 130
 
   - B. auf anderen Gewässern
 
-- unbeschränkt 130
+unbeschränkt 130
 
-- beschränkt gemäß § 7 Abs. 1 und 2 Binnenschiffahrts-Konzessionsgesetz 65
+beschränkt gemäß § 7 Abs. 1 und 2 Binnenschiffahrts-Konzessionsgesetz 65
 
 - 260. Konzession zur gewerbsmäßigen Ausübung der Schiffahrt auf Binnengewässern mittels Fährschiffen gemäß § 4 Abs. 1 Z 4 Binnenschiffahrts-Konzessionsgesetz
 
   - a) auf Wasserstraßen
 
-- 1. Fährschiffe, einschließlich Seilfähren mit einfachem Tragkörper (Mutzen) 130
+    - 1. Fährschiffe, einschließlich Seilfähren mit einfachem Tragkörper (Mutzen) 130
 
-- 2. Seilfähren mit doppeltem Tragkörper 218
+    - 2. Seilfähren mit doppeltem Tragkörper 218
 
-- b) auf anderen Gewässern 65
+  - b) auf anderen Gewässern 65
 
 - 261. Bewilligungen zur Errichtung, Wiederverwendung und wesentlichen Änderung von Schiffahrtsanlagen gemäß § 3 Schiffahrtsanlagengesetz, BGBl. Nr. 12/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 534/1978 zur Mitbenutzung von Schiffahrtsanlagen gemäß § 19, zur vorübergehenden Inanspruchnahme von Grundstücken gemäß § 18 sowie Überprüfung von Schiffahrtsanlagen gemäß § 8, und zwar
 
   - A. Bewilligungen gemäß §§ 3 und 19 sowie Überprüfungen gemäß § 8 von Häfen (Hafenbecken oder Systemen von solchen)
 
-- a) gemäß §§ 3 und 8 je angefangene 30 000 m² Wasserfläche 490
+    - a) gemäß §§ 3 und 8 je angefangene 30 000 m² Wasserfläche 490
 
-- b) gemäß § 19 109
+    - b) gemäß § 19 109
 
   - B. Bewilligungen gemäß §§ 3 und 19 sowie Überprüfungen gemäß § 8 von Länden an Wasserstraßen
 
-- a) gemäß §§ 3 und 8 für je angefangene 50 m 54,50
+    - a) gemäß §§ 3 und 8 für je angefangene 50 m 54,50
 
-- b) gemäß § 19 für je angefangene 50 m 32,70
+    - b) gemäß § 19 für je angefangene 50 m 32,70
 
-- C. Bewilligungen zur vorübergehenden Inanspruchnahme von Grundstücken gemäß § 18 für je angefangene 50 m 32,70
+  - C. Bewilligungen zur vorübergehenden Inanspruchnahme von Grundstücken gemäß § 18 für je angefangene 50 m 32,70
 
   - D. Bewilligungen gemäß § 3 sowie Überprüfungen gemäß § 8 von Schiffahrtsschleusen mit einer Breite
 
-- a) bis einschließlich 15 m 163
+    - a) bis einschließlich 15 m 163
 
-- b) über 15 m 218
+    - b) über 15 m 218
 
 - 262. Feststellung des Erlöschens der Bewilligung einer Schiffahrtsanlage gemäß § 10 Abs. 5 Schiffahrtsanlagengesetz
 
@@ -1264,17 +1254,17 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
   - 1. für ein Fahrzeug mit Maschinenantrieb mit einer Länge
 
-- a) bis einschließlich 30 m 49
+    - a) bis einschließlich 30 m 49
 
-- b) von 30 bis einschließlich 50 m 65
+    - b) von 30 bis einschließlich 50 m 65
 
-- c) über 50 m 98
+    - c) über 50 m 98
 
   - 2. für einen Güter- bzw. Tankkahn, ein Ruderboot oder Segelfahrzeug mit einer Länge
 
-- a) von 10 bis einschließlich 50 m 32,70
+    - a) von 10 bis einschließlich 50 m 32,70
 
-- b) über 50 m 65
+    - b) über 50 m 65
 
 - 264. Änderung eines Schiffspatentes gemäß § 21 Schiffspatentverordnung sowie einer Zulassungsurkunde gemäß § 14.07 Abs. 1 und 3 Bodensee-Schiffahrts-Ordnung, sofern sie wesentlich im privaten Interesse der Partei liegt
 
@@ -1290,23 +1280,23 @@ Die Berechnung ist nach der Vorschrift des letzten Absatzes der Tarifpost 145 du
 
   - 1. für ein Schiff (Boot) ohne eigene Antriebskraft mit einer Länge
 
-- a) bis einschließlich 30 m 3,20
+    - a) bis einschließlich 30 m 3,20
 
-- b) über 30 m 6,50
+    - b) über 30 m 6,50
 
   - 2. für ein Schiff (Boot) mit eigener Antriebskraft mit einer Länge
 
-- a) bis einschließlich 30 m 6,50
+    - a) bis einschließlich 30 m 6,50
 
-- b) über 30 m 13
+    - b) über 30 m 13
 
 wobei die Länge über alles, ohne Bugspriet und Steuer, zu messen ist.
 
 - 268. Ausstellung eines Eichscheines gemäß § 11 Abs. 1 Schiffseichgesetz, BGBl. Nr. 206/1963, auf Grund der Neueichung eines Schiffes, welches
 
-- a) zur Güterbeförderung bestimmt ist 218
+  - a) zur Güterbeförderung bestimmt ist 218
 
-- b) nicht zur Güterbeförderung bestimmt ist 109
+  - b) nicht zur Güterbeförderung bestimmt ist 109
 
 Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz unterliegt nicht der Abgabepflicht.
 
@@ -1314,47 +1304,47 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 270. Ausstellung eines Eichscheines gemäß § 11 Abs. 1 Schiffseichgesetz, auf Grund der Nacheichung eines Schiffes, welches
 
-- a) zur Güterbeförderung bestimmt ist 218
+  - a) zur Güterbeförderung bestimmt ist 218
 
-- b) nicht zur Güterbeförderung bestimmt ist 109
+  - b) nicht zur Güterbeförderung bestimmt ist 109
 
 - 271. Bewilligung gemäß der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936,
 
-- 1. zur Errichtung und Führung einer privaten Lehranstalt für die Ausbildung von Schiffsführern der Binnenschiffahrt gemäß § 1 130
+  - 1. zur Errichtung und Führung einer privaten Lehranstalt für die Ausbildung von Schiffsführern der Binnenschiffahrt gemäß § 1 130
 
-- 2. zur Ausübung der Lehrtätigkeit an einer privaten Lehranstalt zur Ausbildung von Schiffsführern der Binnenschiffahrt gemäß § 4 Abs. 1 16,30
+  - 2. zur Ausübung der Lehrtätigkeit an einer privaten Lehranstalt zur Ausbildung von Schiffsführern der Binnenschiffahrt gemäß § 4 Abs. 1 16,30
 
 - 272. Genehmigung der Einrichtung von Feuerungsanlagen für flüssige Brennstoffe mit einem Entflammungspunkt bis 55° Celsius auf schwimmenden Geräten (§ 17 Abs. 1 Anlage A zur Schiffspatentverordnung) 43
 
 - 273. Zulassung gemäß § 13 der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerverordnung, BGBl. Nr. 134/1932, zur
 
-- a) Kapitänsprüfung 21,80
+  - a) Kapitänsprüfung 21,80
 
-- b) Schiffsführerprüfung 13
+  - b) Schiffsführerprüfung 13
 
-- c) Floßführerprüfung 6,50
+  - c) Floßführerprüfung 6,50
 
 - 274. Ausstellung eines Kapitänspatentes oder Schiffsführerpatentes für Dampf- oder Motorschiffe oder Schiffsführerpatentes für Ruder- oder Segelschiffe oder Floßführerpatentes gemäß § 26 Abs. 1 Schiffsführerverordnung sowie Ausstellung eines Schifferpatentes gemäß § 12.02 Bodensee-Schiffahrts-Ordnung 10,90
 
 - 275. Nachsichtserteilung (§ 9 Schiffsführerverordnung) von den Erfordernissen
 
-- a) des § 4 Schiffsführerverordnung 13
+  - a) des § 4 Schiffsführerverordnung 13
 
-- b) der §§ 5 bis 8 Schiffsführerverordnung 6,50
+  - b) der §§ 5 bis 8 Schiffsführerverordnung 6,50
 
 - 276. Ausstellung eines Seedienstbuches (§ 33 Seeschiffahrtsgesetz, BGBl. Nr. 174/1981) 13
 
 - 277. Zulassung zur Seeschiffahrt gemäß § 7 Seeschiffahrtsgesetz für Seeschiffe mit einem Bruttoraumgehalt
 
-- a) bis einschließlich 10 BRT 32,70
+  - a) bis einschließlich 10 BRT 32,70
 
-- b) über 10 bis einschließlich 50 BRT 65
+  - b) über 10 bis einschließlich 50 BRT 65
 
-- c) über 50 bis einschließlich 500 BRT 163
+  - c) über 50 bis einschließlich 500 BRT 163
 
-- d) über 500 bis einschließlich 5 000 BRT 327
+  - d) über 500 bis einschließlich 5 000 BRT 327
 
-- e) über 5 000 BRT 490
+  - e) über 5 000 BRT 490
 
 ## XVI. Kraftfahrlinienwesen
 
@@ -1386,227 +1376,227 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 289. Erteilung der Genehmigung einer Type von Kraftfahrzeugen oder Anhängern oder von Fahrgestellen solcher Fahrzeuge (§ 29 Abs. 2 KFG 1967), und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 228
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 228
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 425
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 425
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 327
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 327
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 435
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 435
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 174
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 174
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 196
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 196
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 130
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 130
 
 - 290. Erteilung der Genehmigung von mehreren Ausführungen einer Type von Kraftfahrzeugen oder Anhängern oder von Fahrgestellen solcher Fahrzeuge (§ 30 Abs. 1 KFG 1967) für die zweite und jede weitere Ausführung
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 22,80
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 22,80
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 42,50
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 42,50
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 32,70
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 32,70
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 43
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 43
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 17,40
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 17,40
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 19,60
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 19,60
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 13
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 13
 
 - 291. Erteilung der Genehmigung von nicht wesentliche technische Merkmale betreffende Änderungen einer genehmigten Type (§ 32 Abs. 3 KFG 1967)
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 54,50
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 54,50
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 109
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 109
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 87
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 87
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 109
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 109
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 43
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 43
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 54,50
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 54,50
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 32,70
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 32,70
 
 - 292. Erteilung der Genehmigung von nicht wesentliche technische Merkmale betreffende Änderungen einer genehmigten Type mit mehreren Ausführungen für die zweite und jede weitere Ausführung
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 5,45
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 5,45
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 10,90
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 10,90
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 8,70
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 8,70
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 10,90
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 10,90
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 4,35
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 4,35
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 5,45
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 5,45
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 3,20
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 3,20
 
 - 293. Erteilung der Genehmigung einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften des KFG 1967 oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht entsprechen – Ausnahmegenehmigung (§ 34 Abs. 1 KFG 1967) –, sowie einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften dieses Bundesgesetzes oder dieser Verordnungen nicht entsprechen, die jedoch den Bestimmungen internationaler Vereinbarungen entsprechen, die für Österreich gelten (§ 28 Abs. 7 KFG 1967), und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 305
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 305
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 490
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 490
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 435
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 435
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 490
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 490
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 228
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 228
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 260
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 260
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 174
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 174
 
 - 294. Erteilung der Genehmigung einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften des KFG 1967 oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht entsprechen – Ausnahmegenehmigung (§ 34 Abs. 1 KFG 1967) –, sowie einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften dieses Bundesgesetzes oder dieser Verordnungen nicht entsprechen, die jedoch den Bestimmungen internationaler Vereinbarungen entsprechen, die für Österreich gelten (§ 28 Abs. 7 KFG 1967), mit mehreren Ausführungsformen für die zweite und jede weitere Ausführungsform, und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 30,50
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 30,50
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 49
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 49
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22 a KFG 1967) 43
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22 a KFG 1967) 43
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 49
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 49
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 22,80
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 22,80
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 26
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 26
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 17,40
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 17,40
 
 - 294a. Erteilung der Genehmigung von nicht wesentliche technische Merkmale betreffenden Änderungen einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften des KFG 1967 oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen nicht entsprechen – Ausnahmegenehmigung (§ 34 Abs. 1 KFG 1967) –, sowie einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften dieses Bundesgesetzes oder dieser Verordnungen nicht entsprechen, die jedoch den Bestimmungen internationaler Vereinbarungen entsprechen, die für Österreich gelten (§ 28 Abs. 7 KFG 1967), und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 30,50
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 30,50
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 49
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 49
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 43
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 43
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 49
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 49
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 22,80
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 22,80
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 26
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 26
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 17,40
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 17,40
 
 - 294b. Erteilung der Genehmigung von nicht wesentliche technische Merkmale betreffenden Änderungen einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften des KFG 1967 oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen nicht entsprechen – Ausnahmegenehmigung (§ 34 Abs. 1 KFG 1967) –, sowie einer Type von Fahrzeugen oder Fahrgestellen, die den Vorschriften dieses Bundesgesetzes oder dieser Verordnungen nicht entsprechen, die jedoch den Bestimmungen internationaler Vereinbarungen entsprechen, die für Österreich gelten (§ 28 Abs. 7 KFG 1967), mit mehreren Ausführungsformen für die zweite und jede weitere Ausführungsform, und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 3,20
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 3,20
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 5
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 5
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 4,35
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 4,35
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 5
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 5
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 2,10
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 2,10
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 2,90
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 2,90
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 1,80
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 1,80
 
 - 295. Erteilung der Genehmigung oder Ausnahmegenehmigung einer Type von Teilen oder Ausrüstungsgegenständen von Kraftfahrzeugen oder Anhängern oder von Sturzhelmen für Kraftfahrer (§ 35 Abs. 1 KFG 1967) sowie Erteilung der Genehmigung einer Type von Teilen oder Ausrüstungsgegenständen, die nicht zur Feilbietung oder Verwendung im Inland bestimmt sind und die den Vorschriften des KFG 1967 oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen nicht entsprechen und für Österreich aufgrund internationaler Vereinbarungen die Verpflichtung zur Genehmigung besteht (§ 35 Abs. 6 KFG 1967), sowie Anerkennung einer ausländischen Genehmigung oder Kennzeichnung einer Type von Teilen oder Ausrüstungsgegenständen oder von Sturzhelmen für Kraftfahrer (§ 35 Abs. 4 KFG 1967), und zwar
 
-- a) eines Sicherheitsgurtes (§ 4 Abs. 5 KFG 1967) 43
+  - a) eines Sicherheitsgurtes (§ 4 Abs. 5 KFG 1967) 43
 
-- b) eines Sturzhelmes (§ 5 Abs. 1 zweiter Satz KFG 1967) 65
+  - b) eines Sturzhelmes (§ 5 Abs. 1 zweiter Satz KFG 1967) 65
 
-- c) eines Reifens (§ 7 Abs. 1 KFG 1967) 98
+  - c) eines Reifens (§ 7 Abs. 1 KFG 1967) 98
 
-- d) eines Stoffes gemäß § 10 Abs. 1 oder 2 KFG 1967 65
+  - d) eines Stoffes gemäß § 10 Abs. 1 oder 2 KFG 1967 65
 
-- e) von Sicherheitsglas (§ 10 Abs. 1 und 2 KFG 1967) 98
+  - e) von Sicherheitsglas (§ 10 Abs. 1 und 2 KFG 1967) 98
 
-- f) eines Scheinwerfers für Fernlicht oder für Abblendlicht (§ 14 Abs. 1 KFG 1967) 98
+  - f) eines Scheinwerfers für Fernlicht oder für Abblendlicht (§ 14 Abs. 1 KFG 1967) 98
 
-- g) einer Leuchte für eine Lichtart, auch wenn sie mit einem Scheinwerfer vereinigt ist 65
+  - g) einer Leuchte für eine Lichtart, auch wenn sie mit einem Scheinwerfer vereinigt ist 65
 
-- h) einer Leuchte für mehrere Lichtarten, auch wenn die Leuchte mit einem Scheinwerfer vereinigt ist, je Lichtart 43
+  - h) einer Leuchte für mehrere Lichtarten, auch wenn die Leuchte mit einem Scheinwerfer vereinigt ist, je Lichtart 43
 
-- i) eines Rückstrahlers (§ 14 Abs. 5, § 16 Abs. 1 und 2 und § 104 Abs. 5 lit. b KFG 1967) 43
+  - i) eines Rückstrahlers (§ 14 Abs. 5, § 16 Abs. 1 und 2 und § 104 Abs. 5 lit. b KFG 1967) 43
 
-- j) eines Rückstrahlers, der mit einer Leuchte eine gemeinsame Lichtaus- und Lichteintrittsfläche hat (§ 14 Abs. 8 letzter Satz KFG 1967) 21,80
+  - j) eines Rückstrahlers, der mit einer Leuchte eine gemeinsame Lichtaus- und Lichteintrittsfläche hat (§ 14 Abs. 8 letzter Satz KFG 1967) 21,80
 
-- k) eines Blinkgebers für einen Fahrtrichtungsanzeiger mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Blinkleuchten wirksam sind (§ 19 Abs. 1 KFG 1967) 98
+  - k) eines Blinkgebers für einen Fahrtrichtungsanzeiger mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Blinkleuchten wirksam sind (§ 19 Abs. 1 KFG 1967) 98
 
-- l) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit einem Schallerzeuger (§ 22 Abs. 1 KFG 1967) 65
+  - l) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit einem Schallerzeuger (§ 22 Abs. 1 KFG 1967) 65
 
-- m) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit mehreren Schallerzeugern (§ 22 Abs. 1 KFG 1967) je Schallerzeuger 43
+  - m) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit mehreren Schallerzeugern (§ 22 Abs. 1 KFG 1967) je Schallerzeuger 43
 
-- n) eines Blinkgebers für eine Alarmblinkanlage mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Alarmblinkanlage eingeschaltet ist (§ 22 Abs. 2 KFG 1967) 59,50
+  - n) eines Blinkgebers für eine Alarmblinkanlage mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Alarmblinkanlage eingeschaltet ist (§ 22 Abs. 2 KFG 1967) 59,50
 
-- o) einer Vorrichtung zum Abgeben von Warnzeichen mit aufeinanderfolgenden, verschieden hohen Tönen (§ 22 Abs. 5 oder 6 KFG 1967) 98
+  - o) einer Vorrichtung zum Abgeben von Warnzeichen mit aufeinanderfolgenden, verschieden hohen Tönen (§ 22 Abs. 5 oder 6 KFG 1967) 98
 
-- p) eines Rückblickspiegels (§ 23 Abs. 1 KFG 1967) 43
+  - p) eines Rückblickspiegels (§ 23 Abs. 1 KFG 1967) 43
 
-- q) einer Heizvorrichtung (§ 25 Abs. 1 KFG 1967) 65
+  - q) einer Heizvorrichtung (§ 25 Abs. 1 KFG 1967) 65
 
-- r) eines Sitzes für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 98
+  - r) eines Sitzes für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 98
 
-- s) einer Schutzvorrichtung für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 98
+  - s) einer Schutzvorrichtung für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 98
 
-- t) eines zusätzlichen Aufbaues, zusätzlichen Sitzes oder einer zusätzlichen Vorrichtung zur Beförderung von Gütern (§ 35 Abs. 3 KFG 1967) 163
+  - t) eines zusätzlichen Aufbaues, zusätzlichen Sitzes oder einer zusätzlichen Vorrichtung zur Beförderung von Gütern (§ 35 Abs. 3 KFG 1967) 163
 
-- u) eines sonstigen Teiles oder Ausrüstungsgegenstandes 98
+  - u) eines sonstigen Teiles oder Ausrüstungsgegenstandes 98
 
-- v) eines Motors von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Auspuffgase 218
+  - v) eines Motors von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Auspuffgase 218
 
-- w) von Kraftstoffanlagen von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Einhaltung der Bestimmungen des § 8a Abs. 1 KDV 87
+  - w) von Kraftstoffanlagen von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Einhaltung der Bestimmungen des § 8a Abs. 1 KDV 87
 
 - 295a. Erteilung der Genehmigung von Änderungen einer genehmigten Type von Teilen oder Ausrüstungsgegenständen von Kraftfahrzeugen oder Anhängern oder von Sturzhelmen für Kraftfahrer (§ 35 Abs. 1 KFG 1967) sowie Erteilung der Genehmigung einer Type von Teilen oder Ausrüstungsgegenständen, die nicht zur Feilbietung oder Verwendung im Inland bestimmt sind und die den Vorschriften des KFG 1967 oder der aufgrund dieses Bundesgesetzes erlassenen Verordnungen nicht entsprechen und für Österreich aufgrund internationaler Vereinbarungen die Verpflichtung zur Genehmigung besteht (§ 35 Abs. 6 KFG 1967), sowie Anerkennung einer ausländischen Genehmigung oder Kennzeichnung einer Type von Teilen oder Ausrüstungsgegenständen oder von Sturzhelmen für Kraftfahrer (§ 35 Abs. 4 KFG 1967), und zwar
 
-- a) eines Sicherheitsgurtes (§ 4 Abs. 5 KFG 1967) 4,35
+  - a) eines Sicherheitsgurtes (§ 4 Abs. 5 KFG 1967) 4,35
 
-- b) eines Sturzhelmes (§ 5 Abs. 1 zweiter Satz KFG 1967) 6,50
+  - b) eines Sturzhelmes (§ 5 Abs. 1 zweiter Satz KFG 1967) 6,50
 
-- c) eines Reifens (§ 7 Abs. 1 KFG 1967) 9,80
+  - c) eines Reifens (§ 7 Abs. 1 KFG 1967) 9,80
 
-- d) eines Stoffes gemäß § 10 Abs. 1 oder 2 KFG 1967 6,50
+  - d) eines Stoffes gemäß § 10 Abs. 1 oder 2 KFG 1967 6,50
 
-- e) von Sicherheitsglas (§ 10 Abs. 1 und 2 KFG 1967) 9,80
+  - e) von Sicherheitsglas (§ 10 Abs. 1 und 2 KFG 1967) 9,80
 
-- f) eines Scheinwerfers für Fernlicht oder für Abblendlicht (§ 14 Abs. 1 KFG 1967) 9,80
+  - f) eines Scheinwerfers für Fernlicht oder für Abblendlicht (§ 14 Abs. 1 KFG 1967) 9,80
 
-- g) einer Leuchte für eine Lichtart, auch wenn sie mit einem Scheinwerfer vereinigt ist 6,50
+  - g) einer Leuchte für eine Lichtart, auch wenn sie mit einem Scheinwerfer vereinigt ist 6,50
 
-- h) einer Leuchte für mehrere Lichtarten, auch wenn die Leuchte mit einem Scheinwerfer vereinigt ist, je Lichtart 4,35
+  - h) einer Leuchte für mehrere Lichtarten, auch wenn die Leuchte mit einem Scheinwerfer vereinigt ist, je Lichtart 4,35
 
-- i) eines Rückstrahlers (§ 14 Abs. 5, § 16 Abs. 1 und 2 und § 104 Abs. 5 lit. b KFG 1967) 4,35
+  - i) eines Rückstrahlers (§ 14 Abs. 5, § 16 Abs. 1 und 2 und § 104 Abs. 5 lit. b KFG 1967) 4,35
 
-- j) eines Rückstrahlers, der mit einer Leuchte eine gemeinsame Lichtaus- und Lichteintrittsfläche hat (§ 14 Abs. 8 letzter Satz KFG 1967) 2,10
+  - j) eines Rückstrahlers, der mit einer Leuchte eine gemeinsame Lichtaus- und Lichteintrittsfläche hat (§ 14 Abs. 8 letzter Satz KFG 1967) 2,10
 
-- k) eines Blinkgebers für einen Fahrtrichtungsanzeiger mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Blinkleuchten wirksam sind (§ 19 Abs. 1 KFG 1967) 9,80
+  - k) eines Blinkgebers für einen Fahrtrichtungsanzeiger mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Blinkleuchten wirksam sind (§ 19 Abs. 1 KFG 1967) 9,80
 
-- l) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit einem Schallerzeuger (§ 22 Abs. 1 KFG 1967) 6,50
+  - l) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit einem Schallerzeuger (§ 22 Abs. 1 KFG 1967) 6,50
 
-- m) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit mehreren Schallerzeugern (§ 22 Abs. 1 KFG 1967) je Schallerzeuger 4,35
+  - m) einer Vorrichtung zum Abgeben von akustischen Warnzeichen mit mehreren Schallerzeugern (§ 22 Abs. 1 KFG 1967) je Schallerzeuger 4,35
 
-- n) eines Blinkgebers für eine Alarmblinkanlage mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Alarmblinkanlage eingeschaltet ist (§ 22 Abs. 2 KFG 1967) 5,45
+  - n) eines Blinkgebers für eine Alarmblinkanlage mit einer Einrichtung, durch die der Lenker von seinem Platz aus erkennen kann, daß die Alarmblinkanlage eingeschaltet ist (§ 22 Abs. 2 KFG 1967) 5,45
 
-- o) einer Vorrichtung zum Abgeben von Warnzeichen mit aufeinanderfolgenden, verschieden hohen Tönen (§ 22 Abs. 5 oder 6 KFG 1967) 9,80
+  - o) einer Vorrichtung zum Abgeben von Warnzeichen mit aufeinanderfolgenden, verschieden hohen Tönen (§ 22 Abs. 5 oder 6 KFG 1967) 9,80
 
-- p) eines Rückblickspiegels (§ 23 Abs. 1 KFG 1967) 4,35
+  - p) eines Rückblickspiegels (§ 23 Abs. 1 KFG 1967) 4,35
 
-- q) einer Heizvorrichtung (§ 25 Abs. 1 KFG 1967) 6,50
+  - q) einer Heizvorrichtung (§ 25 Abs. 1 KFG 1967) 6,50
 
-- r) eines Sitzes für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 9,80
+  - r) eines Sitzes für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 9,80
 
-- s) einer Schutzvorrichtung für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 9,80
+  - s) einer Schutzvorrichtung für Zugmaschinen oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) 9,80
 
-- t) eines zusätzlichen Aufbaues, zusätzlichen Sitzes oder einer zusätzlichen Vorrichtung zur Beförderung von Gütern (§ 35 Abs. 3 KFG 1967) 16,30
+  - t) eines zusätzlichen Aufbaues, zusätzlichen Sitzes oder einer zusätzlichen Vorrichtung zur Beförderung von Gütern (§ 35 Abs. 3 KFG 1967) 16,30
 
-- u) eines sonstigen Teiles oder Ausrüstungsgegenstandes 9,80
+  - u) eines sonstigen Teiles oder Ausrüstungsgegenstandes 9,80
 
-- v) eines Motors von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Auspuffgase 21,80
+  - v) eines Motors von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Auspuffgase 21,80
 
-- w) von Kraftstoffanlagen von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Einhaltung der Bestimmungen des § 8a Abs. 1 KDV 8,70
+  - w) von Kraftstoffanlagen von Fahrzeugen gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich der Einhaltung der Bestimmungen des § 8a Abs. 1 KDV 8,70
 
 - 296. Erteilung der Genehmigung einer Type von Teilen oder Ausrüstungsgegenständen von Kraftfahrzeugen oder Anhänger oder Sturzhelmen für Kraftfahrer (§ 35 Abs. 1 KFG 1967) auf der Grundlage einer Regelung zum Übereinkommen über die Annahme einheitlicher Bedingungen für die Genehmigung von Ausrüstungsgegenständen und Teilen von Kraftfahrzeugen und die gegenseitige Anerkennung der Genehmigung (BGBl. Nr. 177/1971) 163
 
@@ -1614,93 +1604,93 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 298. Erteilung der Genehmigung eines einzelnen Kraftfahrzeuges oder Anhängers oder eines Fahrgestelles solcher Fahrzeuge (§ 31 Abs. 2 KFG 1967), und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 65
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 65
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 196
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 196
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 98
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 98
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 130
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 130
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 43
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 43
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder Sattelanhängers (§ 2 Z 12 KFG 1967) 130
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder Sattelanhängers (§ 2 Z 12 KFG 1967) 130
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 26
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 26
 
 - 299. Erteilung der Genehmigung von nicht wesentliche technische Merkmale betreffende Änderungen eines einzelnen zum Verkehr zugelassenen Fahrzeuges einer genehmigten Type (§ 33 Abs. 3 KFG 1967) sowie eines einzelnen zum Verkehr zugelassenen, nicht einer genehmigten Type angehörenden Fahrzeuges (§ 33 Abs. 5 KFG 1967), und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 17,40
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 17,40
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 54,50
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 54,50
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 26
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 26
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 32,70
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 32,70
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 10,90
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 10,90
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 32,70
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder eines Sattelanhängers (§ 2 Z 12 KFG 1967) 32,70
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 6,50
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 6,50
 
 - 300. Erteilung der Genehmigung eines einzelnen Fahrzeuges oder Fahrgestelles, das den Vorschriften des KFG 1967 oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht entspricht – Ausnahmegenehmigung (§ 34 Abs. 1 KFG 1967) –, sowie eines einzelnen Fahrzeuges oder Fahrgestelles, das den Vorschriften dieses Bundesgesetzes oder dieser Verordnungen nicht entspricht, das jedoch den Bestimmungen internationaler Vereinbarungen entspricht, die für Österreich gelten (§ 28 Abs. 7 KFG 1967), und zwar
 
-- a) eines Kraftrades (§ 2 Z 4 KFG 1967) 87
+  - a) eines Kraftrades (§ 2 Z 4 KFG 1967) 87
 
-- b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 260
+  - b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder Gelenkkraftfahrzeuges (§ 2 Z 13 KFG 1967) 260
 
-- c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 130
+  - c) eines nicht unter lit. b fallenden Kraftwagens (§ 2 Z 3 KFG 1967), eines Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967) oder eines Spezialkraftwagens (§ 2 Z 22a KFG 1967) 130
 
-- d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 174
+  - d) eines Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) 174
 
-- e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 56
+  - e) eines Sonderanhängers (§ 2 Z 27 KFG 1967) 56
 
-- f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder Sattelanhängers (§ 2 Z 12 KFG 1967) 174
+  - f) eines Omnibusanhängers (§ 2 Z 25a KFG 1967) oder Sattelanhängers (§ 2 Z 12 KFG 1967) 174
 
-- g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 34,80
+  - g) eines nicht unter lit. e oder f fallenden Anhängers (§ 2 Z 2 KFG 1967) 34,80
 
 - 301. Zulassung und vorübergehende Zulassung eines Kraftfahrzeuges oder Anhängers zum Verkehr (§ 37 Abs. 1 und § 38 Abs. 1 KFG 1967), und zwar
 
-- a) eines Personenkraftwagens (§ 2 Z 5 KFG 1967) oder Kombinationskraftwagens (§ 2 Z 6 KFG 1967) 19,60
+  - a) eines Personenkraftwagens (§ 2 Z 5 KFG 1967) oder Kombinationskraftwagens (§ 2 Z 6 KFG 1967) 19,60
 
-- b) eines nicht unter lit. a fallenden Kraftwagens (§ 2 Z 3 KFG 1967) 26
+  - b) eines nicht unter lit. a fallenden Kraftwagens (§ 2 Z 3 KFG 1967) 26
 
-- c) eines Kraftrades (§ 2 Z 4 KFG 1967), Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) oder Anhängers (§ 2 Z 2 KFG 1967) 9,80
+  - c) eines Kraftrades (§ 2 Z 4 KFG 1967), Sonderkraftfahrzeuges (§ 2 Z 23 KFG 1967) oder Anhängers (§ 2 Z 2 KFG 1967) 9,80
 
 - 302. Eingeschränkte Zulassung eines Kraftfahrzeuges oder Anhängers (§ 39 Abs. 1 KFG 1967)
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 32,70
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 32,70
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 65
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 65
 
 - 303. Eingeschränkte Zulassung eines Fahrzeuges, das in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern verwendet werden soll (§ 40 Abs. 4 KFG 1967)
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 304. Erteilung der Bewilligung zur Durchführung von Probefahrten (§ 45 Abs. 3 KFG 1967) 65
 
 - 305. Erteilung der Bewilligung zur Durchführung von Probefahrten mit nicht zum Verkehr zugelassenen Fahrzeugen, deren Abmessungen oder höchste zulässige Gesamtgewichte oder Achslasten die im § 4 Abs. 6 bis 8 KFG 1967 festgesetzten Höchstgrenzen überschreiten (§ 45 Abs. 5 KFG 1967)
 
-- I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 32,70
+  - I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 32,70
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 65
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 65
 
   - II. wenn jedoch die Probefahrten in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern durchgeführt werden sollen
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 306. Erteilung der Bewilligung zur Durchführung von Überstellungsfahrten (§ 46 Abs. 1 KFG 1967) 9,80
 
 - 307. Erteilung der Bewilligung zur Durchführung von Überstellungsfahrten mit Fahrzeugen, deren Abmessungen, Gesamtgewichte oder Achslasten die im § 4 Abs. 6 bis 8 KFG 1967 festgesetzten Höchstgrenzen überschreiten (§ 46 Abs. 3 KFG 1967)
 
-- I. für eine Überstellungsfahrt 43
+  - I. für eine Überstellungsfahrt 43
 
-- II. wenn jedoch die Überstellungsfahrt in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern durchgeführt werden soll 76
+  - II. wenn jedoch die Überstellungsfahrt in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern durchgeführt werden soll 76
 
 - 308. Bekanntgabe des Namens und der Anschrift des Zulassungsbesitzers oder des Besitzers der Bewilligung zur Durchführung von Probe- oder von Überstellungsfahrten und des Versicherers, bei dem für das Fahrzeug eine Kraftfahrzeug-Haftpflichtversicherung besteht (§ 47 Abs. 2 oder 3 KFG 1967) 1
 
@@ -1722,63 +1712,57 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 317. 1. Ermächtigung von Vereinen oder zur Reparatur von Kraftfahrzeugen berechtigten Gewerbetreibenden zur Prüfung von Fahrtschreiberanlagen (§ 24 Abs. 5 KFG 1967) oder zur Abgabe von Gutachten für wiederkehrende und besondere Überprüfungen (§ 57 Abs. 4 KFG 1967) 65
 
-- 2. Erweiterung einer gemäß Z 1 erteilten Ermächtigung auf eine oder mehrere Gruppe(n) von Kraftfahrzeugen 32,70
+  - 2. Erweiterung einer gemäß Z 1 erteilten Ermächtigung auf eine oder mehrere Gruppe(n) von Kraftfahrzeugen 32,70
 
-- 3. Genehmigung des Wechsels oder der Ummeldung oder der zusätzlichen Anmeldung der zur Vornahme der Überprüfung geeigneten Person, einschließlich der Feststellung, ob die Voraussetzungen der Eignung dieser Person vorliegen 21,80
+  - 3. Genehmigung des Wechsels oder der Ummeldung oder der zusätzlichen Anmeldung der zur Vornahme der Überprüfung geeigneten Person, einschließlich der Feststellung, ob die Voraussetzungen der Eignung dieser Person vorliegen 21,80
 
 - 318. 1. Ermächtigung von Vereinen oder zur Reparatur von Kraftfahrzeugen berechtigten Gewerbetreibenden zur wiederkehrenden Begutachtung (§ 57a Abs. 2 KFG 1967) 65
 
-- 2. Erweiterung einer gemäß Z 1 erteilten Ermächtigung auf eine oder mehrere Gruppe(n) von Kraftfahrzeugen 32,70
+  - 2. Erweiterung einer gemäß Z 1 erteilten Ermächtigung auf eine oder mehrere Gruppe(n) von Kraftfahrzeugen 32,70
 
-- 3. Genehmigung des Wechsels oder der Ummeldung oder der zusätzlichen Anmeldung der zur Vornahme der Überprüfung geeigneten Person, einschließlich der Feststellung, ob die Voraussetzungen der Eignung dieser Person vorliegen 21,80
+  - 3. Genehmigung des Wechsels oder der Ummeldung oder der zusätzlichen Anmeldung der zur Vornahme der Überprüfung geeigneten Person, einschließlich der Feststellung, ob die Voraussetzungen der Eignung dieser Person vorliegen 21,80
 
 - 319. Verleihung der Berechtigung zur Herstellung von Begutachtungsplaketten (§ 57a Abs. 7 KFG 1967) 327
 
-- 320. (Anm.: aufgehoben durch BGBl. II Nr. 319/1997)
-
-- 321. (Anm.: aufgehoben durch BGBl. II Nr. 319/1997)
-
-- 322. (Anm.: aufgehoben durch BGBl. II Nr. 319/1997)
-
-- 323. (Anm.: aufgehoben durch BGBl. II Nr. 319/1997)
+(Anm.: Z 320 bis 323 aufgehoben durch BGBl. II Nr. 319/1997)
 
 - 324. Ausstellung eines internationalen Zulassungsscheines (§ 81 Abs. 1 KFG 1967) 19,60
 
 - 325. Erteilung der Bewilligung der Verwendung von Fahrzeugen mit ausländischem Kennzeichen, deren Abmessungen, Gesamtgewichte oder Achslasten die im § 4 Abs. 6 bis 8 KFG 1967 festgesetzten Höchstgrenzen überschreiten (§ 82 Abs. 5 KFG 1967)
 
-- I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 32,70
+  - I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 32,70
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 65
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 65
 
   - II. wenn jedoch die Fahrzeuge in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern verwendet werden sollen
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 326. Erteilung der Bewilligung, mit Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen Transporte oder Langgutfuhren durchzuführen, bei denen die im § 101 Abs. 1 lit. a bis c und Abs. 6 KFG 1967 hinsichtlich der Beladung festgesetzten Voraussetzungen nicht erfüllt werden oder die Länge des Kraftfahrzeuges oder des letzten Anhängers samt der Ladung mehr als 16 m beträgt (§ 82 Abs. 5 KFG 1967)
 
-- I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
+  - I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
 
   - II. wenn jedoch die Fahrten in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern durchgeführt werden sollen
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 327. Erteilung der Bewilligung des Verwendens von Kraftfahrzeugen mit Anhängern mit ausländischem Kennzeichen, deren Gesamtgewichte oder Abmessungen die im § 104 Abs. 9 KFG 1967 festgesetzten Höchstgrenzen überschreiten (§ 82 Abs. 5 KFG 1967)
 
-- I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
+  - I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
 
   - II. wenn jedoch die Fahrzeuge in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern verwendet werden sollen
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 328. Ausstellung einer Bescheinigung darüber, daß ein Kraftfahrzeug eine Bauartgeschwindigkeit von nicht mehr als 10 km/h aufweist und daß das Fahrzeug den Bestimmungen des § 96 Abs. 1 und der auf Grund des § 96 Abs. 2 KFG 1967 erlassenen Verordnungen entspricht (§ 96 Abs. 3 KFG 1967) 32,70
 
@@ -1788,47 +1772,47 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 331. Erteilung der Bewilligung, mit Kraftfahrzeugen und Anhängern Transporte oder Langgutfuhren durchzuführen, bei denen die im § 101 Abs. 1 lit. a bis c und Abs. 6 KFG 1967 hinsichtlich der Beladung festgesetzten Voraussetzungen nicht erfüllt werden oder die Länge des Kraftfahrzeuges oder des letzten Anhängers samt der Ladung mehr als 16 m beträgt (§ 101 Abs. 5 KFG 1967)
 
-- I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
+  - I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
 
   - II. wenn jedoch die Fahrten in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern durchgeführt werden sollen
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 332. Enthebung von der Verpflichtung, auf einem Anhänger einen Bremser mitzuführen (§ 104 Abs. 4 KFG 1967) 13
 
 - 333. Erteilung der Bewilligung zum Ziehen nicht zum Verkehr zugelassener Anhänger, wenn die durch Verordnung hiefür festgesetzten Voraussetzungen nicht vorliegen (§ 104 Abs. 7 KFG 1967)
 
-- a) für eine einmalige Fahrt einschließlich einer allfälligen Rückfahrt 13
+  - a) für eine einmalige Fahrt einschließlich einer allfälligen Rückfahrt 13
 
-- b) für mehrmalige Fahrten 32,70
+  - b) für mehrmalige Fahrten 32,70
 
 - 334. Erteilung der Bewilligung für das Ziehen von Anhängern, wenn die für die Summe der höchsten zulässigen Gesamtgewichte oder die für die größte Länge oder die für die Summe der höchsten zulässigen Gesamtgewichte und für die größte Länge festgesetzten Höchstgrenzen überschritten werden (§ 104 Abs. 9 KFG 1967),
 
-- I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
+  - I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
 
   - II. wenn jedoch die Fahrzeuge in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern verwendet werden sollen
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 335. Erteilung der Bewilligung für das Abschleppen von Kraftfahrzeugen, die nur für bestimmte Straßenzüge zugelassen sind, auf anderen Straßenzügen sowie für das Abschleppen von nicht zugelassenen Fahrzeugen, deren Abmessungen, Gesamtgewichte oder Achslasten die im § 4 Abs. 6 bis 8 KFG 1967 festgesetzten Höchstgrenzen überschreiten (§ 105 Abs. 6 KFG 1967)
 
-- I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
+  - I. a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 21,80
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 43
 
   - II. wenn jedoch die Fahrzeuge in den örtlichen Wirkungsbereichen von zwei oder mehreren Landeshauptmännern verwendet werden sollen
 
-- a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
+  - a) für eine einmalige Fahrt auf bestimmten Straßenzügen einschließlich einer allfälligen Rückfahrt 76
 
-- b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
+  - b) für mehrmalige Fahrten auf bestimmten Straßenzügen 163
 
 - 336. Nachträgliche Abänderung eines in TP 302, 303, 305, 307, 325, 326, 327, 331, 334 oder 335 angeführten Bescheides auf Antrag der Partei 25 vH
 
@@ -1904,49 +1888,49 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 372. Erteilung der besonderen Genehmigung eines einzelnen Kraftfahrzeuges, Anhängers oder Tanks (§ 12 Abs. 1 GGSt.), und zwar
 
-- a) eines Kraftfahrzeuges 272
+  - a) eines Kraftfahrzeuges 272
 
-- b) eines Anhängers 163
+  - b) eines Anhängers 163
 
-- c) eines Tanks 87
+  - c) eines Tanks 87
 
 - 373. Erteilung der besonderen Genehmigung des Bauartmusters eines Kraftfahrzeuges, Anhängers oder Tanks (§ 12 Abs. 1 GGSt.), und zwar
 
-- a) eines Kraftfahrzeuges 380
+  - a) eines Kraftfahrzeuges 380
 
-- b) eines Anhängers 272
+  - b) eines Anhängers 272
 
-- c) eines Tanks 130
+  - c) eines Tanks 130
 
 - 374. Erteilung einer besonderen Ausnahmegenehmigung eines Kraftfahrzeuges, Anhängers oder Tanks (§ 14 Abs. 1 GGSt.) und zwar
 
-- a) eines Kraftfahrzeuges 327
+  - a) eines Kraftfahrzeuges 327
 
-- b) eines Anhängers 218
+  - b) eines Anhängers 218
 
-- c) eines Tanks 109
+  - c) eines Tanks 109
 
 - 375. Erteilung einer besonderen Zulassung eines Kraftfahrzeuges oder Anhängers (§ 17 Abs. 1 GGSt.) 21,80
 
 - 376. Erteilung einer besonderen Zulassung eines Kraftfahrzeuges oder Anhängers für bestimmte Arten von Straßen oder bestimmte Straßenstrecken (§ 17 Abs. 3 und 5 GGSt.)
 
-- a) im örtlichen Wirkungsbereich von nicht mehr als zwei Landeshauptmännern 43
+  - a) im örtlichen Wirkungsbereich von nicht mehr als zwei Landeshauptmännern 43
 
-- b) im örtlichen Wirkungsbereich von mehr als zwei Landeshauptmännern 87
+  - b) im örtlichen Wirkungsbereich von mehr als zwei Landeshauptmännern 87
 
 - 377. Ausstellung einer im Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) vorgeschriebenen, die Beschaffenheit des Fahrzeuges betreffenden kraftfahrrechtlichen behördlichen Bescheinigung (§ 17 Abs. 4 GGSt.) 65
 
 - 378. Erteilung einer Beförderungsbewilligung
 
-- a) im örtlichen Wirkungsbereich von nicht mehr als zwei Landeshauptmännern (§ 24 Abs. 2 GGSt.) 43
+  - a) im örtlichen Wirkungsbereich von nicht mehr als zwei Landeshauptmännern (§ 24 Abs. 2 GGSt.) 43
 
-- b) im örtlichen Wirkungsbereich von mehr als zwei Landeshauptmännern (§ 24 Abs. 3 GGSt.) 87
+  - b) im örtlichen Wirkungsbereich von mehr als zwei Landeshauptmännern (§ 24 Abs. 3 GGSt.) 87
 
 - 379. Erteilung einer Ausnahmebewilligung für die Beförderung eines gefährlichen Gutes (§ 25 GGSt.)
 
-- a) im örtlichen Wirkungsbereich von nicht mehr als zwei Landeshauptmännern 87
+  - a) im örtlichen Wirkungsbereich von nicht mehr als zwei Landeshauptmännern 87
 
-- b) im örtlichen Wirkungsbereich von mehr als zwei Landeshauptmännern 174
+  - b) im örtlichen Wirkungsbereich von mehr als zwei Landeshauptmännern 174
 
 - 380. Erteilung der Ermächtigung zur besonderen Ausbildung (§ 40 Abs. 6 GGSt.) 87
 
@@ -1968,47 +1952,47 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 381. Bewilligung zur Erprobung eines Zivilluftfahrzeuges (§ 7 bzw. § 20 Luftfahrtgesetz, BGBl. Nr. 253/1957) für Luftfahrzeuge
 
-- a) bis zu 500 kg Abfluggewicht 65
+  - a) bis zu 500 kg Abfluggewicht 65
 
-- b) über 500 kg Abfluggewicht 218
+  - b) über 500 kg Abfluggewicht 218
 
 - 382. Bewilligung von Außenlandungen und Außenabflügen (§ 9 Abs. 2 Luftfahrtgesetz), Bewilligung zur Unterschreitung der Mindestflughöhe (§ 7 Abs. 5 Luftverkehrsregeln, BGBl. Nr. 56/1967) oder zur Durchführung von Kunstflügen (§ 10 Abs. 4 Luftverkehrsregeln)
 
-- a) für eine unbestimmte Anzahl von Fällen 27,20
+  - a) für eine unbestimmte Anzahl von Fällen 27,20
 
-- b) für Einzelfälle 6,50
+  - b) für Einzelfälle 6,50
 
 - 383. Zulassung eines Zivilluftfahrzeuges (§ 13 Luftfahrtgesetz)
 
   - a) Motorluftfahrzeuge
 
-- 1. bis zu 5 700 kg Abfluggewicht 109
+    - 1. bis zu 5 700 kg Abfluggewicht 109
 
-- 2. bis zu 14 000 kg Abfluggewicht 218
+    - 2. bis zu 14 000 kg Abfluggewicht 218
 
-- 3. über 14 000 kg Abfluggewicht 435
+    - 3. über 14 000 kg Abfluggewicht 435
 
   - b) andere Luftfahrzeuge
 
-- 1. bis 500 kg Abfluggewicht 43
+    - 1. bis 500 kg Abfluggewicht 43
 
-- 2. über 500 kg Abfluggewicht 87
+    - 2. über 500 kg Abfluggewicht 87
 
-- 3. Fallschirme 10,90
+    - 3. Fallschirme 10,90
 
 - 384. Zuteilung eines Kennzeichens nach § 15 Abs. 2 Luftfahrtgesetz 43
 
 - 385. Erteilung einer Zwischenbewilligung (§ 20 Luftfahrtgesetz) zur Überstellung eines Luftfahrzeuges von einem Flugplatz auf einen anderen im Fluge
 
-- a) innerhalb des Bundesgebietes 32,70
+  - a) innerhalb des Bundesgebietes 32,70
 
-- b) sonst 65
+  - b) sonst 65
 
 - 386. Ausstellung eines Zivilluftfahrt-Personalausweises (§ 26 Luftfahrtgesetz, § 1 Zivilluftfahrt-Personalverordnung – ZLPV, BGBl. Nr. 219/1958)
 
-- a) mit Berechtigung zur Ausübung entgeltlicher Tätigkeiten 109
+  - a) mit Berechtigung zur Ausübung entgeltlicher Tätigkeiten 109
 
-- b) sonst 21,80
+  - b) sonst 21,80
 
 - 387. Ausstellung eines Anerkennungsscheines (§ 39 Luftfahrtgesetz, § 1 ZLPV), eines Flugschülerausweises (§ 51 Luftfahrtgesetz) oder Erteilung einer Erweiterung oder besonderen Berechtigung sowie Verlängerung oder Erneuerung der Gültigkeitsdauer eines Ausweises (ZLPV) 10,90
 
@@ -2016,9 +2000,9 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
   - a) Erteilung einer Ausbildungsbewilligung
 
-- 1. zur nichtgewerbsmäßigen Ausbildung 65
+    - 1. zur nichtgewerbsmäßigen Ausbildung 65
 
-- 2. zur gewerbsmäßigen Ausbildung 327
+    - 2. zur gewerbsmäßigen Ausbildung 327
 
   - b) Erweiterung einer Ausbildungsbewilligung
 
@@ -2028,21 +2012,21 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 390. Bewilligung von Vorarbeiten für einen Zivilflugplatz (§ 67 Luftfahrtgesetz) und zwar
 
-- a) für Flughäfen 327
+  - a) für Flughäfen 327
 
-- b) für Motorflugfelder 109
+  - b) für Motorflugfelder 109
 
-- c) sonst 21,80
+  - c) sonst 21,80
 
 - 391. Zivilflugplatz-Bewilligung (§ 68 Luftfahrtgesetz)
 
   - a) Erteilung einer Zivilflugplatz-Bewilligung für
 
-- 1. einen Flughafen 490
+    - 1. einen Flughafen 490
 
-- 2. ein Motorflugfeld 327
+    - 2. ein Motorflugfeld 327
 
-- 3. sonst 109
+    - 3. sonst 109
 
   - b) Änderung der Zivilflugplatz-Bewilligung
 
@@ -2052,11 +2036,11 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
   - a) Erteilung einer Betriebsaufnahmebewilligung für
 
-- 1. einen Flughafen 435
+    - 1. einen Flughafen 435
 
-- 2. ein Motorflugfeld 218
+    - 2. ein Motorflugfeld 218
 
-- 3. sonst 43
+    - 3. sonst 43
 
   - b) Erweiterung einer Betriebsaufnahmebewilligung nach einer wesentlichen Änderung
 
@@ -2070,29 +2054,29 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
   - b) Bewilligung von zivilen Bodeneinrichtungen (§ 78 Luftfahrtgesetz)
 
-- 1. Errichtungsbewilligung 218
+    - 1. Errichtungsbewilligung 218
 
-- 2. Änderungsbewilligung 109
+    - 2. Änderungsbewilligung 109
 
-- 3. Benützungsbewilligung nach der Errichtung 109
+    - 3. Benützungsbewilligung nach der Errichtung 109
 
-- 4. Benützungsbewilligung nach einer Änderung 54,50
+    - 4. Benützungsbewilligung nach einer Änderung 54,50
 
 - 394. Erteilung einer Ausnahmebewilligung
 
   - a) für ein Luftfahrthindernis (§§ 92 und 93 Luftfahrtgesetz) mit einer Höhe
 
-- 1. bis zu 100 m 109
+    - 1. bis zu 100 m 109
 
-- 2. über 100 m 380
+    - 2. über 100 m 380
 
-- b) für eine Anlage mit optischen oder elektrischen Störwirkungen (§ 94 Luftfahrtgesetz) 109
+  - b) für eine Anlage mit optischen oder elektrischen Störwirkungen (§ 94 Luftfahrtgesetz) 109
 
 - 395. Bewilligung von Luftbeförderungsunternehmen
 
-- a) Erteilung einer Beförderungsbewilligung (§ 107 Luftfahrtgesetz) 490
+  - a) Erteilung einer Beförderungsbewilligung (§ 107 Luftfahrtgesetz) 490
 
-- b) Erteilung einer Betriebsaufnahmebewilligung (§ 108 Luftfahrtgesetz) 435
+  - b) Erteilung einer Betriebsaufnahmebewilligung (§ 108 Luftfahrtgesetz) 435
 
 - 396. Erteilung einer Luftfahrzeug-Vermietungsbewilligung (§ 116 Luftfahrtgesetz) 380
 
@@ -2104,21 +2088,21 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 400. Bewilligung zur Verbreitung von Luftbildaufnahmen (§ 130 Abs. 1 Luftfahrtgesetz)
 
-- 1. a) sofern der Bewilligung nicht mehr als 40 Bilder zugrunde liegen 6,50
+  - 1. a) sofern der Bewilligung nicht mehr als 40 Bilder zugrunde liegen 6,50
 
-- b) sofern der Bewilligung mehr als 40 Bilder zugrunde liegen, zusätzlich ab dem 41. Bild, je Bild 0,35
+  - b) sofern der Bewilligung mehr als 40 Bilder zugrunde liegen, zusätzlich ab dem 41. Bild, je Bild 0,35
 
-- 2. a) sofern der Bewilligung Filmaufnahmen mit einer Spieldauer von nicht mehr als 10 Minuten zugrunde liegen 6,50
+  - 2. a) sofern der Bewilligung Filmaufnahmen mit einer Spieldauer von nicht mehr als 10 Minuten zugrunde liegen 6,50
 
-- b) sofern der Bewilligung Filmaufnahmen mit einer Spieldauer von mehr als 10 Minuten zugrunde liegen, zusätzlich je angefangener 10 Minuten ab der 11. Minute 5,45
+  - b) sofern der Bewilligung Filmaufnahmen mit einer Spieldauer von mehr als 10 Minuten zugrunde liegen, zusätzlich je angefangener 10 Minuten ab der 11. Minute 5,45
 
 - 401. Bewilligung zur besonderen Verwendung eines Zivilluftfahrzeuges (§ 132 Luftfahrtgesetz) 32,70
 
 - 402. Bewilligung des Abwerfens von Sachen (§ 133 Luftfahrtgesetz)
 
-- a) für eine unbestimmte Anzahl von Fällen 65
+  - a) für eine unbestimmte Anzahl von Fällen 65
 
-- b) für Einzelfälle 21,80
+  - b) für Einzelfälle 21,80
 
 ## XIX. Bergwesen
 
@@ -2170,27 +2154,27 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 426. Erteilung der Bewilligung zur Herstellung (Errichtung) einer Bergbauanlage (Anlage eines Hüttenwerkes) oder zum Bau einer Bergwerksbahn oder wesentlicher Änderungen an einer solchen Anlage (§§ 146, 147 und 211 des Berggesetzes 1975) bei veranschlagten Herstellungskosten
 
-- a) bis 15 000 S 21,80
+  - a) bis 15 000 S 21,80
 
-- b) über 15 000 S bis 50 000 S 65
+  - b) über 15 000 S bis 50 000 S 65
 
-- c) über 50 000 S bis 100 000 S 130
+  - c) über 50 000 S bis 100 000 S 130
 
-- d) über 100 000 S bis 1 000 000 S 435
+  - d) über 100 000 S bis 1 000 000 S 435
 
-- e) über 1 000 000 S 490
+  - e) über 1 000 000 S 490
 
 - 427. Erteilung der Bewilligung zum Betrieb (zur Benützung) einer Bergbauanlage (Anlage eines Hüttenwerkes) oder einer Bergwerksbahn oder einer wesentlich geänderten derartigen Anlage (§§ 146, 147 und 211 des Berggesetzes 1975) bei tatsächlichen Herstellungskosten
 
-- a) bis 15 000 S 21,80
+  - a) bis 15 000 S 21,80
 
-- b) über 15 000 S bis 50 000 S 65
+  - b) über 15 000 S bis 50 000 S 65
 
-- c) über 50 000 S bis 100 000 S 130
+  - c) über 50 000 S bis 100 000 S 130
 
-- d) über 100 000 S bis 1 000 000 S 435
+  - d) über 100 000 S bis 1 000 000 S 435
 
-- e) über 1 000 000 S 490
+  - e) über 1 000 000 S 490
 
 - 428. Zulassung einer Type oder einer Einzelausführung eines Betriebsfahrzeuges, Tagbaugerätes, einer Betriebseinrichtung oder dgl. oder Kenntnisnahme einer Änderung (§ 149 des Berggesetzes 1975) 109
 
@@ -2206,35 +2190,25 @@ Die Ausstellung eines Eichscheines in den Fällen des § 11 Abs. 2 letzter Satz 
 
 - 434. Bewilligung einer Ausnahme nach Bestimmungen von im § 217 Abs. 1 des Berggesetzes 1975 angeführten Verordnungen oder von auf Grund des Berggesetzes 1975 erlassenen Verordnungen 109
 
-## XIXa. Angelegenheiten des internationalen und gemeinschaftlichen Artenschutzes gemäß der Verordnungen über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, Verordnung (EG) 2307/97, ABl. Nr. L 325 vom 23. November 1997 sowie Verordnung (EG) Nr. 338/97, ABl. Nr. L 61 vom 3. März 1997 in der jeweils geltenden Fassung:
+## XIXa. Angelegenheiten des internationalen und gemeinschaftlichen Artenschutzes gemäß der Verordnungen über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, Verordnung (EG) Nr. 1332/2005, ABL. Nr. L 215 vom 19. August 2005 sowie Verordnung (EG) Nr. 338/97, ABL. Nr. L 61 vom 3. März 1997 in der jeweils geltenden Fassung:“
 
-Die Verwaltungsabgaben für die Positionen 434a. bis einschließlich 434l. für die Erteilung einer Genehmigung sind pro beantragte Art (Spezies), die Verwaltungsabgaben für Bescheinigungen pro beantragtes Exemplar (Stück) zu entrichten.
+Die Verwaltungsabgaben für die Positionen 434a. bis einschließlich 434f. für die Erteilung einer Genehmigung sind pro beantragter Art (Spezies), die Verwaltungsabgaben für Bescheinigungen sind pro beantragtem Exemplar (Stück) zu entrichten. Die Verwaltungsabgabe für die Position 434g. ist pro Genehmigung/Bescheinigung zu entrichten. Im Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft registrierte wissenschaftliche Einrichtungen sind von der Verpflichtung zur Entrichtung der Abgaben für die Positionen 434a. bis 434g. befreit.
 
-- 434a. Erteilung von Genehmigungen und Bescheinigungen für Jagdtrophäen 218
+€
 
-- 434b. Erteilung von Genehmigungen und Bescheinigungen für Antiquitäten im Sinne des Artikels 2 Buchstabe w der Verordnung (EG) Nr. 338/97 109
+- 434a. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Säugetiere und Vögel 40,-
 
-- 434c. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Säugetiere 109
+- 434b. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Reptilien 15,-
 
-- 434d. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Vögel, ausgenommen Genehmigungen und Bescheinigungen zum Zwecke der Beizjagd 109
+- 434c. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere und Pflanzen des Anhangs A: Amphibien, Fische, Insekten, Weichtiere und Pflanzen 10,-
 
-- 434e. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Reptilien 21,80
+- 434d. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere und Pflanzen des Anhangs B und C 10,-
 
-- 434f. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Amphibien 10,90
+- 434e. Erteilung von Genehmigungen und Bescheinigungen für tote Tiere und Pflanzen des Anhangs A, ihre Teile oder aus ihnen gewonnene Erzeugnisse, inklusive Jagdtrophäen und Antiquitäten im Sinne des Artikels 2 Buchstabe w der Verordnung (EG) Nr. 338/97 40,-
 
-- 434g. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Fische 10,90
+- 434f. Erteilung von Genehmigungen und Bescheinigungen für Exemplare des Anhangs B für Jagdtrophäen und Antiquitäten im Sinne des Artikels 2 Buchstabe w der Verordnung (EG) Nr. 338/97 40,-
 
-- 434h. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Insekten 10,90
-
-- 434i. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A: Weichtiere 10,90
-
-- 434j. Erteilung von Genehmigungen und Bescheinigungen für lebende Pflanzen des Anhangs A 10,90
-
-- 434k. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere des Anhangs A zum Zwecke der Beizjagd . 21,80
-
-- 434l. Erteilung von Genehmigungen und Bescheinigungen für lebende Tiere und Pflanzen des Anhangs B 10,90
-
-- 434m. Erteilung von Genehmigungen und Bescheinigungen für tote Tiere und tote Pflanzen, ihre Teile oder aus ihnen gewonnene Erzeugnisse, mit Ausnahme von Jagdtrophäen 7,25
+- 434g. 6b. Erteilung von Genehmigungen und Bescheinigungen für tote Tiere und tote Pflanzen des Anhangs B, ihre Teile oder aus ihnen gewonnene Erzeugnisse“ 7,-
 
 ## XX. Verschiedenes
 
@@ -2244,17 +2218,17 @@ Die Verwaltungsabgaben für die Positionen 434a. bis einschließlich 434l. für 
 
 - 437. Anbringung eines Pfandzeichens oder eines Tilgungszeichens nach den §§ 1 und 5 Mastkreditgesetz, BGBl. Nr. 210/1932 2,10
 
-- 438. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+(Anm.: Z 438 aufgehoben durch BGBl. Nr. 740/1990)
 
 - 439. Erteilung einer Genehmigung zur Erzeugung oder Inverkehrsetzung eines Pflanzenschutzmittels (§ 13 Pflanzenschutzgesetz, BGBl. Nr. 124/1948) 32,70
 
 - 440. Zulassung von Abweichungen von den Vorschriften des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, oder der auf Grund dieses Gesetzes erlassenen Vorschriften
 
-- a) wenn sich die Ausnahme auf motorisch angetriebene Maschinen von mehr als 40 Kilowatt bezieht 435
+  - a) wenn sich die Ausnahme auf motorisch angetriebene Maschinen von mehr als 40 Kilowatt bezieht 435
 
-- b) wenn sich die Ausnahme auf motorisch angetriebene Maschinen von 20 bis einschließlich 40 Kilowatt bezieht 218
+  - b) wenn sich die Ausnahme auf motorisch angetriebene Maschinen von 20 bis einschließlich 40 Kilowatt bezieht 218
 
-- c) wenn sich die Ausnahme auf sonstige motorisch angetriebene Maschinen bezieht 43
+  - c) wenn sich die Ausnahme auf sonstige motorisch angetriebene Maschinen bezieht 43
 
 Maßgebend ist bei den Motoren die Gesamtzahl der Kilowatt, die zum Betrieb der Maschine notwendig sind. Umformaggregate sind nicht anzurechnen, wenn der umgeformte Strom zum Antrieb von Motoren verwendet wird.
 
@@ -2262,11 +2236,11 @@ Maßgebend ist bei den Motoren die Gesamtzahl der Kilowatt, die zum Betrieb der 
 
 - 442. Bewilligung von Betrieben, bei deren Führung infolge der Art der Betriebseinrichtungen, der Betriebsmittel, der verwendeten Arbeitsstoffe oder der Arbeitsverfahren in besonderem Maße eine Gefährdung des Lebens und der Gesundheit der Arbeitnehmer auftreten kann (§ 27 Arbeitnehmerschutzgesetz)
 
-- a) bei Verwendung von Motoren von mehr als 40 Kilowatt 490
+  - a) bei Verwendung von Motoren von mehr als 40 Kilowatt 490
 
-- b) bei Verwendung von Motoren von 20 bis 40 Kilowatt . 218
+  - b) bei Verwendung von Motoren von 20 bis 40 Kilowatt 218
 
-- c) bei Verwendung sonstiger Motoren 43
+  - c) bei Verwendung sonstiger Motoren 43
 
 Die Berechtigung (Anm.: richtig: Berechnung) ist nach der Vorschrift des letzten Absatzes der Tarifpost 441 durchzuführen.
 
@@ -2288,13 +2262,13 @@ Die Berechtigung (Anm.: richtig: Berechnung) ist nach der Vorschrift des letzten
 
 - 451. Abfallrechtliche Bewilligung für die Ein- und Ausfuhr von Abfällen (§§ 34 und 35 AWG) bei einer bewilligten Menge
 
-- a) bis 500 Tonnen 43
+  - a) bis 500 Tonnen 43
 
-- b) bis 3 000 Tonnen 76
+  - b) bis 3 000 Tonnen 76
 
-- c) bis 10 000 Tonnen 272
+  - c) bis 10 000 Tonnen 272
 
-- d) über 10 000 Tonnen 490
+  - d) über 10 000 Tonnen 490
 
 - 452. Erteilung einer Zulassung nach §§ 17 ff Regionalradiogesetz – RRG, BGBl. Nr. 506/1993 490
 
