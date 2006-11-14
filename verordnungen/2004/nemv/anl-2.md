@@ -1,8 +1,6 @@
-Anlage 2
+### Anlage 2
 
-Formen von Vitaminen und Mineralstoffen der Anlage 1, die bei der
-
-Herstellung von Nahrungsergänzungsmitteln verwendet werden dürfen:
+Formen von Vitaminen und Mineralstoffen der Anlage 1, die bei der Herstellung von Nahrungsergänzungsmitteln verwendet werden dürfen:
 
 A. Vitamine
 
@@ -70,9 +68,11 @@ A. Vitamine
 
   - b) Pyridoxin-5`-phosphat
 
-- 10. FOLSÄURE
+- 10. FOLATE
 
   - a) Pteroylmonoglutaminsäure
+
+  - b) Calcium-L-methylfolat
 
 - 11. VITAMIN B12
 
@@ -161,6 +161,8 @@ Eisensaccharat
 elementares Eisen (Carbonyl + elektrolytisch +
 
 wasserstoffreduziert)
+
+Eisen-Bisglycinat
 
 Kupfercarbonat
 
