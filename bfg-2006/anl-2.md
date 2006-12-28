@@ -1,8 +1,8 @@
-STELLENPLAN 2006
+## STELLENPLAN 2006
 
-I. Allgemeiner Teil
+## I. Allgemeiner Teil
 
-1. Gliederung des Stellenplanes
+### 1. Gliederung des Stellenplanes
 
 (1) Der Stellenplan enthält folgende Verzeichnisse:
 
@@ -22,7 +22,7 @@ Lehrlinge nach Beendigung der gesetzlichen Behaltefrist, deren Übernahme auf ei
 
 Die Weiterbeschäftigung von Lehrlingen während der gesetzlichen Behaltefrist bedarf keiner Planstellenbindung.
 
-2. Besetzung von Planstellen
+### 2. Besetzung von Planstellen
 
 (1) Planstellen dürfen nur insoweit besetzt werden, als dadurch die Einhaltung des budgetierten Personalaufwandes gewährleistet ist.
 
@@ -32,9 +32,7 @@ Die Weiterbeschäftigung von Lehrlingen während der gesetzlichen Behaltefrist b
 
 (4) Bei der Besetzung von Planstellen in ausgegliederten Einrichtungen ist mit der im ANNEX/Teil 1 zum Stellenplan ausgewiesenen Anzahl und Qualität der Planstellen das Auslangen zu finden.
 
-3. Besetzung von Planstellen über den im Stellenplan
-
-festgesetzten Stand
+### 3. Besetzung von Planstellen über den im Stellenplan festgesetzten Stand
 
 (1) Personalaufnahmen, die eine Überschreitung der im Stellenplan festgelegten Anzahl der Planstellen oder der Gesamtjahresarbeitsleistungen erfordern (überplanmäßiger Personalbedarf), bedürfen der bundesfinanzgesetzlichen Bewilligung. Hievon ausgenommen sind die Fälle der Absätze 2 bis 4 und 7 bis 9 sowie des Punktes 8. Abs. 3.
 
@@ -52,7 +50,7 @@ festgesetzten Stand
 
 (5) Eine Überschreitung des im Stellenplan für die einzelnen Kapitel festgesetzten Standes an vorgegebener Personalkapazität ist im begrenzten Umfang (Höchstausmaß ist die zum 01. Jänner 2006 tatsächlich vorhandene Personalkapazität) unter der Voraussetzung zulässig, dass die Überschreitung bis spätestens zum Jahresende abgebaut und innerhalb der jeweiligen Kapitelsumme des Stellenplans wieder die Deckung gegeben ist. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
 
-(6) Über den im Stellenplan für das Bundesministerium für Landesverteidigung (Kapitel 40) festgesetzten Stand können auch Personen für die Erfüllung der Aufgaben gem. § 1 Z 1 KSE-BVG (Kräfte für Internationale Operationen - KIOP) aufgenommen werden. Die dafür erforderliche Anzahl an Planstellen ist vom Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
+(6) Über den im Stellenplan für das Bundesministerium für Landesverteidigung (Kapitel 40) festgesetzten Stand können auch Personen für die Erfüllung der Aufgaben gem. § 1 Z 1 KSE-BVG (Kräfte für Internationale Operationen – KIOP) aufgenommen werden. Die dafür erforderliche Anzahl an Planstellen ist vom Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
 
 (7) Gemäß Abs. 1 letzter Satz können in den Planstellenbereichen 1270 bis 1270 bis 1294 Vertragslehrer des Entlohnungsschemas II L, die ausschließlich in nicht gesicherter Verwendung gemäß § 42b Abs. 2 Vertragsbedienstetengesetz 1948 (VBG), stehen, aufgenommen werden. Die dafür erforderliche Anzahl der Gesamtjahresarbeitsleistungen ist vom Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen jährlich pauschal festzulegen. Die solcherart zur Verfügung stehenden Planstellen sind auch zur Abdeckung von Mehrdienstleistungen heranzuziehen. Fälle, die für gemäß Punkt 5 Vertragslehrer als Ersatzkräfte aufgenommen werden können, sind bei der Berechnung für die Gesamtarbeitsleistung nicht zu berücksichtigen. Die Einhaltung des budgetären Personalaufwandes muss jederzeit sichergestellt sein.
 
@@ -74,7 +72,7 @@ Im ersten Ausbildungsjahr sind alle Bediensteten in der Grundausbildung für den
 
 (12) Durch die Absätze 2 bis 11 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
 
-4. Bindung von Planstellen
+### 4. Bindung von Planstellen
 
 Innerhalb desselben Kapitels können freie Planstellen einer Verwendungs-/Entlohnungsgruppe immer dann gebunden werden, wenn der zu bindende Planstellenwert zumindest gleichwertig oder höherwertiger als der Arbeitsplatzwert des Bediensteten ist. Ein Anspruch auf Zuordnung zu einer bestimmten Verwendungs-/Entlohnungsgruppe und/oder Funktions-/Besoldungsgruppe ist daraus nicht ableitbar. Die Dienstzulagengruppe ist bei der Festlegung der Gleich- bzw. Höherwertigkeit mit zu berücksichtigen. Diese Bestimmungen gelten sinngemäß auch für Bereiche wie Richter, Staatsanwälte, im K-Schema oder im PT- und PF- Schema.
 
@@ -98,9 +96,9 @@ Innerhalb desselben Kapitels können freie Planstellen einer Verwendungs-/Entloh
 
 Diese Bestimmung ist nicht anzuwenden, wenn eine Person, die nicht im Bundesdienst steht, von einem Bundesministerium im Ausland zu Übersetzungsleistungen oder im konsularischen Bereich oder zu einer anderen als geistigen Arbeitsleistung herangezogen wird.
 
-Diese Bestimmung ist nicht anzuwenden, wenn Personen - in einer Höchstanzahl bis zu 200 - die nicht im Bundesdienst stehen, aber Bedienstete der Österreichischen Bundesbahn (ÖBB) sind, zur Arbeitsleistung dem Bundesministerium für Justiz überlassen werden.
+Diese Bestimmung ist nicht anzuwenden, wenn Personen – in einer Höchstanzahl bis zu 200 – die nicht im Bundesdienst stehen, aber Bedienstete der Österreichischen Bundesbahn (ÖBB) sind, zur Arbeitsleistung dem Bundesministerium für Justiz überlassen werden.
 
-Diese Bestimmung ist nicht anzuwenden, wenn Personen, die nicht im Bundesdienst stehen, aber Bedienstete der Österreichischen Bundesbahnen (ÖBB) sind, zur Arbeitsleistung dem Bundesministerium für Finanzen - dies im Rahmen der generellen Aufstockung der Betrugsbekämpfungseinheiten bis zu einer Höchstzahl von 200 - überlassen werden. Diese Bestimmung ist weiters nicht anzuwenden, wenn Personen - in einer Höchstanzahl bis zu 100 - die nicht im Bundesdienst stehen, aber Bedienstete der ÖBB sind, zur Arbeitsleistung dem Bundesministerium für Inneres überlassen werden.
+Diese Bestimmung ist nicht anzuwenden, wenn Personen, die nicht im Bundesdienst stehen, aber Bedienstete der Österreichischen Bundesbahnen (ÖBB) sind, zur Arbeitsleistung dem Bundesministerium für Finanzen – dies im Rahmen der generellen Aufstockung der Betrugsbekämpfungseinheiten bis zu einer Höchstzahl von 200 – überlassen werden. Diese Bestimmung ist weiters nicht anzuwenden, wenn Personen – in einer Höchstanzahl bis zu 100 – die nicht im Bundesdienst stehen, aber Bedienstete der ÖBB sind, zur Arbeitsleistung dem Bundesministerium für Inneres überlassen werden.
 
 (4) Für Verträge mit Einzelpersonen, die der Sozialversicherungspflicht unterliegen und einem Dienstvertrag oder freien Dienstvertrag entsprechen, ist eine dem Beschäftigungsausmaß und der Wertigkeit der Leistungen entsprechende freie Planstelle oder ein dementsprechender freier Planstellenanteil des betroffenen Planstellenbereiches zu binden.
 
@@ -116,7 +114,7 @@ Diese Bestimmung gilt nicht bei Dienststellen, die die Flexibilisierungsklausel 
 
 (7) Von den in den Teilen II.A des Stellenplanes festgesetzten Planstellen für Lehrer im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur dürfen insgesamt bis zu einer Gesamtjahresarbeitsleistung von 213 Planstellen für Auslandsverwendungen herangezogen werden.
 
-5. Aufnahme von Ersatzkräften
+### 5. Aufnahme von Ersatzkräften
 
 (1) Für einen Bundesbediensteten, der
 
@@ -154,23 +152,23 @@ Punkt 4 gilt sinngemäß. Unter der gleichen Voraussetzung kann für einen Richt
 
 (2) Für eine Vertragsbedienstete, die gemäß §§ 3 und 5 des Mutterschutzgesetzes 1979 nicht beschäftigt werden darf, kann für die Dauer des Beschäftigungsverbotes unter Bindung ihrer Planstelle ein Vertragsbediensteter aufgenommen werden. Punkt 4 gilt sinngemäß.
 
-(3) Für eine beamtete Lehrerin , die gemäß §§ 3 und 5 des Mutterschutzgesetzes 1979 nicht beschäftigt werden darf, kann für die Dauer des Beschäftigungsverbotes unter Bindung ihrer Planstelle ein Vertragslehrer aufgenommen werden.
+(3) Für eine beamtete Lehrerin, die gemäß §§ 3 und 5 des Mutterschutzgesetzes 1979 nicht beschäftigt werden darf, kann für die Dauer des Beschäftigungsverbotes unter Bindung ihrer Planstelle ein Vertragslehrer aufgenommen werden.
 
 (4) Unter den Voraussetzungen des Abs. 1 oder im Fall einer Teilauslastung nach § 23 des Mutterschaftsgesetzes 1979 oder nach § 10 des Väter-Karenzgesetzes oder einer Herabsetzung der Auslastung nach §§ 76a oder 76b des Richterdienstgesetzes (RDG) kann für die Dauer dieser Maßnahmen für einen Richter, Staatsanwalt oder Richteramtsanwärter ein Richteramtsanwärter aufgenommen werden.
 
-(5) Für einen Richter oder Staatsanwalt, der aus einem in Absatz 1 oder 4 angeführten Grund vom Dienst abwesend ist, kann über die im Teil II.A für das Kapitel "30 Justiz" festgelegte Zahl von übrigen Richtern und Staatsanwälten ein Richter eines Gerichtshofes erster Instanz (§ 77 Abs. 6 RDG) oder ein Richter eines Bezirksgerichtes (§ 77 Abs. 8 RDG) oder ein Staatsanwalt der Gehaltsgruppe St 1 ernannt werden. Betrifft ein derartiger Abwesenheitsfall einen Richter oder Staatsanwalt einer höheren Gehaltsgruppe, kann ein Richter oder Staatsanwalt der entsprechenden Gehaltsgruppe ernannt werden.
+(5) Für einen Richter oder Staatsanwalt, der aus einem in Absatz 1 oder 4 angeführten Grund vom Dienst abwesend ist, kann über die im Teil II.A für das Kapitel “30 Justiz” festgelegte Zahl von übrigen Richtern und Staatsanwälten ein Richter eines Gerichtshofes erster Instanz (§ 77 Abs. 6 RDG) oder ein Richter eines Bezirksgerichtes (§ 77 Abs. 8 RDG) oder ein Staatsanwalt der Gehaltsgruppe St 1 ernannt werden. Betrifft ein derartiger Abwesenheitsfall einen Richter oder Staatsanwalt einer höheren Gehaltsgruppe, kann ein Richter oder Staatsanwalt der entsprechenden Gehaltsgruppe ernannt werden.
 
 (6) Für ein Mitglied des Unabhängigen Bundesasylsenates sowie für ein Mitglied des Unabhängigen Finanzsenates, das aus einem in Absatz 1 angeführten Grund vom Dienst abwesend ist, kann ein weiteres sonstiges Mitglied ernannt werden, wenn dadurch die Zahl der festgesetzten Jahresarbeitsleistungen nicht überschritten wird.
 
-- 6. Ausgliederungsmaßnahmen
+### 6. Ausgliederungsmaßnahmen
 
 Planstellen, die in Folge von Ausgliederungsmaßnahmen in ANNEX/Teil 1 dargestellt werden, sind von einer Nachbesetzung (Neubesetzung bzw. Ersatzkraftaufnahme) ausgeschlossen. Mit dem Ausschneiden eines Beamten aus der ausgegliederten Einrichtung ist eine Planstelle im ANNEX/Teil 1 zu streichen.
 
-- 7. Umwandlung von Planstellen
+### 7. Umwandlung von Planstellen
 
 Eine freie Planstelle kann vom zuständigen Bundesminister in eine Planstelle der gleichen oder einer niedrigeren Dienstklasse (Dienststufe, Dienstzulagengruppe) oder niedrigeren Funktions- bzw. Bewertungsgruppe einer gleichen oder niedrigeren Verwendungs-/Entlohnungsgruppe desselben finanzgesetzlichen Ansatzes umgewandelt werden. Der Bundeskanzler ist hievon in Kenntnis zu setzen.
 
-- 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
+### 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
 
 (1) Die Personalbewirtschaftung der Vertragslehrer erfolgt auf der Grundlage des erforderlichen Lehrerwochenstundenaufwandes.
 
@@ -178,38 +176,34 @@ Eine freie Planstelle kann vom zuständigen Bundesminister in eine Planstelle de
 
 (3) Der zuständige Bundesminister ist verpflichtet, bei Änderung der Gegebenheiten, die für die Festsetzung der Gesamtjahresarbeitsleistungen maßgebend sind, eine Anpassung an die neuen Gegebenheiten vorzunehmen. Eine Überschreitung der festgesetzten Gesamtjahresarbeitsleistungen bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Diese Überschreitung darf nicht mehr als 2 vH der festgesetzten Gesamtjahresarbeitsleistungen betragen.
 
-- 9. Befugnisse bestimmter Oberster Organe
+### 9. Befugnisse bestimmter Oberster Organe
 
 Die dem Präsidenten des Nationalrates gemäß Art. 30 Abs. 4 B-VG, die dem Präsidenten des Rechnungshofes gemäß Art. 125 B-VG und die dem Vorsitzenden der Volksanwaltschaft gemäß Art. 148h B-VG zustehenden Rechte auf dem Gebiet der Diensthoheit über die Beamten und Angestellten der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft bleiben unberührt.
 
-- 10. Organisationsänderungen
+### 10. Organisationsänderungen
 
 Der Stellenplan kann vom Bundeskanzler im Einvernehmen mit dem zuständigen Bundesminister Organisationsänderungen, Änderungen der Geschäftseinteilung und Änderungen, die aus einem Bewertungsverfahren nach den §§ 137, 143 und 147 BDG 1979 resultieren angepasst werden, sofern sich daraus keine Kostenerhöhung als auch keine Planstellenvermehrung ergibt. Die Anpassung bedarf der Zustimmung der Bundesregierung.
 
-- 11. Sozialpläne für Bundesbedienstete
+### 11. Sozialpläne für Bundesbedienstete
 
 Bundesbedienstete, die einen Karenzurlaub vor Ruhestandsversetzung gemäß §§ 16 oder 22a des Bundesbediensteten-Sozialplangesetzes 1997 bzw. Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses gemäß §§ 20 oder 22c leg. cit. antreten, sind bis zu ihrer tatsächlichen Ruhestandsversetzung/Auflösung ihres Dienstverhältnisses im Teil II.A des Stellenplanes weiterzuführen. Bei den betroffenen Planstellenbereichen des jeweiligen Kapitels ist eine Fußnote beizufügen, dass in den ausgewiesenen Zahlen Bedienstete mit Sozialplanregelung enthalten sind. Die Wertigkeiten dieser Arbeitsplätze sind dem ANNEX/Teil 3 zu entnehmen. Auf diese Planstellen darf keine Ernennung oder Aufnahme mehr erfolgen und sie sind mit der Ruhestandsversetzung des karenzierten Beamten/mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten zu streichen.
 
-- 12. Sonderbestimmung für den Unabhängigen Bundesasylsenat und das Bundesasylamt
+### 12. Sonderbestimmung für den Unabhängigen Bundesasylsenat und das Bundesasylamt
 
-(1) Für Bundesbedienstete, die zu Mitgliedern des Unabhängigen Bundesasylsenates ernannt werden, hat diese Ernennung die Übertragung und Umwandlung der bisherigen Planstelle in den Planstellenbereich 1154 - Unabhängiger Bundesasylsenat (UBAS) zur Folge.
+(1) Für Bundesbedienstete, die zu Mitgliedern des Unabhängigen Bundesasylsenates ernannt werden, hat diese Ernennung die Übertragung und Umwandlung der bisherigen Planstelle in den Planstellenbereich 1154 – Unabhängiger Bundesasylsenat (UBAS) zur Folge.
 
-(2) Dies gilt auch für neue Übernahmen von Bundesbediensteten, die nicht zu Mitgliedern des Unabhängigen Bundesasylsenates gemäß Abs. 1 ernannt werden, und in den Planstellenbereich 1154 - Unabhängiger Bundesasylsenat (UBAS) oder in den Planstellenbereich 1152 - Bundesasylamt übernommen werden.
+(2) Dies gilt auch für neue Übernahmen von Bundesbediensteten, die nicht zu Mitgliedern des Unabhängigen Bundesasylsenates gemäß Abs. 1 ernannt werden, und in den Planstellenbereich 1154 – Unabhängiger Bundesasylsenat (UBAS) oder in den Planstellenbereich 1152 – Bundesasylamt übernommen werden.
 
 (3) Das Höchstausmaß der neuen Übernahmen gemäß Abs. 1 und 2 darf 140 Planstellen nicht übersteigen.
 
-Planstellenverzeichnis
+## Planstellenverzeichnis
 
-(Anm.: Planstellenverzeichnis nicht darstellbar.)
+(Anm.: Planstellenverzeichnis nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 
-Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
+BGBl. I Nr. 20/2005
 
-Bundesgesetzblatt I Nr. 20/2005
+BGBl. I Nr. 103/2005
 
-Bundesgesetzblatt I Nr. 103/2005
+BGBl. I Nr. 150/2005
 
-Bundesgesetzblatt I Nr. 103/2005
-
-Bundesgesetzblatt I Nr. 103/2005
-
-Bundesgesetzblatt I Nr. 150/2005
+BGBl. I Nr. 167/2005)
