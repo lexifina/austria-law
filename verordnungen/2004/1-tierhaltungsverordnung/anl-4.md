@@ -168,9 +168,13 @@ Für die kurzfristige Haltung von Ziegen während der Dauer von Absatzveranstalt
 
 2.11. EINGRIFFE
 
-Der einzige zulässige Eingriff ist die Kastration, sofern der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt, nach wirksamer Betäubung durchgeführt wird.
+Zulässige Eingriffe sind:
 
-3. ÜBERGANGSBESTIMMUNGEN
+- 1. die Kastration, sofern der Eingriff von einem Tierarzt oder Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. 194, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 84/2006, rechtmäßig ausübt, nach wirksamer Betäubung durchgeführt wird;
+
+- 2. die Enthornung von weiblichen Kitzen, die für die Nutzung als Milchziegen in einem überwiegend auf Milchproduktion ausgerichteten Betrieb bestimmt sind, bis zu einem Alter von vier Wochen bis 31. Dezember 2010, wenn der Eingriff von einem Tierarzt nach wirksamer Betäubung durchgeführt wird.
+
+- 3. ÜBERGANGSBESTIMMUNGEN
 
 Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung dürfen bis zum Ablauf des 31. Dezember 2009 nach Maßgabe der folgenden Bestimmungen weiterbetrieben werden:
 
