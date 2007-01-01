@@ -80,121 +80,71 @@ TARIFPOST 5 Ausstellung von Bescheinigungen
 
 (2) In anderen Angelegenheiten .................. 42 Euro
 
-(3) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder
-
-Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten.
+(3) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten.
 
 TARIFPOST 6 Reisedokumente
 
-(1) Ausstellung eines Reisepasses, Fremdenpasses oder
+(1) Ausstellung eines Reisepasses, Fremdenpasses, 70 Euro Konventionsreisepasses mit Datenträger oder Reisepasses ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass)
 
-Konventionsreisepasses .................................. 72 Euro
+(2) Ausstellung eines Reisepasses ohne Datenträger oder 25 Euro eines Reisepasses gemäß § 4a Passgesetz 1992 (Notpass) für Kinder unter 12 Jahren
 
-(2) Auf Antrag erfolgte Änderungen in einem Reisepass,
+(3) Auf Antrag erfolgte Änderungen in einem Reisepass, 25 Euro Fremdenpass, Konventionsreisepass ohne Rücksicht auf die Anzahl der Änderungen
 
-Fremdenpass, Konventionsreisepass ohne Rücksicht auf die
+(4) Ausstellung eines Rückkehrausweises für 25 Euro Staatsangehörige eines Mitgliedstaates der Europäischen Union
 
-Anzahl der Änderungen ................................... 24 Euro
-
-(3) Verlängerung der Gültigkeitsdauer eines
-
-Konventionsreisepasses .................................. 24 Euro
-
-(4) Ausstellung eines Rückkehrausweises für
-
-Staatsbürger eines Mitgliedstaates der Europäischen
-
-Union ................................................... 24 Euro
-
-TARIFPOST 7 Einreise- und Aufenthaltstitel
+TARIFPOST 7 Visa
 
 (1) Einbringung eines Antrages auf Erteilung eines Einreisetitels:
 
-1. Flugtransitvisum (Visum für den Flughafentransit,
+1. Flugtransitvisum (Visum für den Flughafentransit, 60 Euro
 
-Visum A) ........................................ 35 Euro
+Visum A), Durchreisevisum (Visum B), Reisevisum
 
-2. Durchreisevisum (Visum B) ....................... 35 Euro
+(Visum C)
 
-3. Reisevisum (Visum C) ............................ 35 Euro
+2. Sammelvisum für den Flughafentransit, die 60 Euro
 
-4. Sammelvisum für den Flughafentransit, die
+Durchreise oder als Reisevisum für 5 bis plus 1 Euro
 
-Durchreise oder als Reisevisum für 5 bis
+50 Personen pro Person
 
-50 Personen ..................................... 35 Euro
+3. Aufenthaltsvisum (Visum für den längerfristigen 75 Euro
 
-plus 1 Euro
+Aufenthalt, Visum D; Aufenthaltsvisum, das gleichzeitig als Visum für den kurzfristigen Aufenthalt Gültigkeit besitzt, Visum D+C)
 
-pro Person
+(2) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen betreffend eine Änderung der Visumgebühren geschlossen hat, wird für die unter Abs. 1 Z 1 genannten Visa durch diese Abkommen festgesetzt.
 
-5. Aufenthaltsvisum (Visum für den längerfristigen
+(3) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen – aufgrund eines Mandates des Rates, das vor dem 1. Jänner 2007 erteilt wurde – verhandelt, beträgt bis zum Ende dieser Verhandlungen, längstens aber bis zum 1. Jänner 2008 für die unter Abs. 1 Z 1 genannten Visa € 35,-.
 
-Aufenthalt, Visum D) ............................ 75 Euro
+(4) Gebührenfrei sind der Antrag auf und die Erteilung eines Visums für:
 
-- 6. Aufenthaltsvisum, das gleichzeitig als Visum für den kurzfristigen Aufenthalt Gültigkeit besitzt (Visum D+C) ..................................... 75 Euro
+- 1. Kinder unter 6 Jahren,
 
-(2) Gebührenfrei sind der Antrag auf und die Erteilung:
+- 2. Schüler, Studenten, postgraduierte Studenten und begleitende Lehrer im Rahmen einer Reise zu Studien- oder Ausbildungszwecken,
 
-- 1. eines Visums für Dienstreisen in Diplomatenpässen oder eines Diplomatenvisums in gewöhnliche Reisepässe,
+- 3. Forscher aus Drittstaaten im Sinne der Empfehlung 2005/761/EG (ABl. L 289/23 vom 3.11.2005) des Europäischen Parlaments und des Rates vom 28. September 2005 zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
 
-- 2. eines Visums in ein Laissez-passer der Vereinten Nationen oder eines Visums, das auf Grund einer völkerrechtlichen Verpflichtung kostenlos auszustellen ist,
+- 4. begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG, BGBl. I Nr. 100).
 
-- 3. eines Visums für Dienstreisen in Dienstpässe oder eines Dienstvisums in gewöhnliche Reisepässe,
+(5) Von der Gebühr für Antrag auf und Erteilung von Visa kann im Einzelfall Abstand genommen werden bei Beantragung eines Visums:
 
-- 4. eines Visums in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
+- 1. für Dienstreisen in Diplomatenpässe oder eines Diplomatenvisums in gewöhnliche Reisepässe,
 
-- 5. eines Visums für Studenten und Stipendiaten an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie für einen Studienaufenthalt bis zu sechs Monaten oder wenn ein Antrag auf Erteilung einer Aufenthaltserlaubnis bei einer Inlandsbehörde bereits eingebracht wurde,
+- 2. für Dienstreisen in Dienstpässe oder eines Dienstvisums in gewöhnliche Reisepässe,
 
-- 6. eines Visums an Vortragende und Gastforscher an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie, wenn ein Antrag auf Erteilung eines Aufenthaltstitels bei einer Inlandsbehörde bereits eingebracht wurde,
+- 3. in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
 
-- 7. eines Visums für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+- 4. für Studenten und Stipendiaten an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
 
-- 8. eines Visums für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
+- 5. für Ausländer hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
 
-- 9. eines Visums für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+- 6. für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
 
-- 10. eines Visums für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung,
+- 7. für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
 
-- 11. eines Visums für folgende Angehörige eines österreichischen Staatsbürgers oder eines in Österreich zum Aufenthalt berechtigten EWR-Bürgers, die selbst nicht österreichische Staatsbürger oder EWR-Bürger sind:
+- 8. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
 
-  - a) für seinen Ehegatten sowie die Verwandten in absteigender Linie, die noch nicht 21 Jahre alt sind oder denen Unterhalt gewährt wird,
-
-  - b) für seine Verwandten und die Verwandten seines Ehegatten in aufsteigender Linie, denen er Unterhalt gewährt.
-
-EWR-Bürger sind Fremde, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), BGBl. Nr. 909/1993 sind.
-
-(3) Erteilung eines Aufenthaltstitels, soweit die
-
-Berufsvertretungsbehörden nach den einschlägigen
-
-Bestimmungen des Fremdengesetzes 1997, BGBl. I
-
-Nr. 75/1997 in der geltenden Fassung zur Erteilung
-
-ermächtigt sind ......................................... 75 Euro
-
-(4) Ausfolgung eines durch eine Behörde mit Sitz im Inland
-
-erteilten Aufenthaltstitels
-
-1. befristeter Aufenthaltstitel ........................ 75 Euro
-
-2. unbefristeter Aufenthaltstitel ...................... 130 Euro
-
-(5) Gebührenfrei ist der Antrag auf und die Erteilung
-
-eines Aufenthaltstitels für Lehrer, Vortragende und
-
-Gastforscher für einen Aufenthalt bis zu sechs Monaten,
-
-wenn die Lehr-, Vortrags- oder Forschungstätigkeit von
-
-einem Rechtsträger im Sinne des § 1 Absatz 1 des
-
-Amtshaftungsgesetzes, BGBl. Nr. 20/1949, in der geltenden
-
-Fassung entgolten wird.
+- 9. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
 
 TARIFPOST 8 Vidierungen
 
