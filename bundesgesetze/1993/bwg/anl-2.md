@@ -1,12 +1,10 @@
-Anlage 2
+### Anlage 2
 
----------------
+### zu Art. I, § 22
 
-zu Art. I, § 22
+DERIVATE
 
-BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
-
-- 1. Zinssatzverträge
+- 1. Zinssatzderivate
 
   - a) Zinsswaps (mit einer einzigen Währung);
 
@@ -20,7 +18,7 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 
   - f) andere vergleichbare Verträge.
 
-- 2. Wechselkurs- und Goldverträge
+- 2. Wechselkursderivate und Geschäfte auf Goldbasis
 
   - a) Währungs- und Zinsswaps mit mehreren Währungen („Cross Currency Zinsswaps”);
 
@@ -62,4 +60,4 @@ BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 
   - d) andere vergleichbare Warengeschäfte.
 
-- 6. Sonstige Termingeschäfte, Terminkontrakte, gekaufte Optionen und vergleichbare Geschäfte, die nicht den Z 1 bis 5 zuzuordnen sind.
+- 6. Sonstige Termingeschäfte, Terminkontrakte, gekaufte Optionen und vergleichbare Geschäfte, die nicht den Z 1 bis 5 zuzuordnen sind; dazu gehören auch Instrumente gemäß Anhang I, Abschnitt C, Nummer 10 der Richtlinie 2004/39/EG (ABl. Nr. L 145/1 vom 21.4.2004).
