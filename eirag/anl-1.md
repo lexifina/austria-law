@@ -2,58 +2,62 @@
 
 ## Rechtsanwaltsberufe in den Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft
 
-| – in Belgien: | Avocat/Advocaat/Rechtsanwalt |
+| – | in Belgien: | Avocat/Advocaat/Rechtsanwalt |
 
-| – in Dänemark: | Advokat |
+| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40086304/hauptdokument.img1is.jpg |
 
-| – in Deutschland: | Rechtsanwalt |
+| – | in Dänemark: | Advokat |
 
-| – in Estland: | Vandeadvokaat |
+| – | in Deutschland: | Rechtsanwalt |
 
-| – in Finnland: | Asianajaja/Advokat |
+| – | in Estland: | Vandeadvokaat |
 
-| – in Frankreich: | Avocat |
+| – | in Finnland: | Asianajaja/Advokat |
 
-| – in Griechenland: | Dikigóros |
+| – | in Frankreich: | Avocat |
 
-| – in Großbritannien: | Advocate/Barrister/Solicitor |
+| – | in Griechenland: | Dikigóros |
 
-| – in Irland: | Barrister/Solicitor |
+| – | in Großbritannien: | Advocate/Barrister/Solicitor |
 
-| – in Italien: | Avvocato |
+| – | in Irland: | Barrister/Solicitor |
 
-| – in Lettland: | Zverinats advokats |
+| – | in Italien: | Avvocato |
 
-| – in Litauen: | Advokatas |
+| – | in Lettland: | Zverinats advokats |
 
-| – in Luxemburg: | Avocat |
+| – | in Litauen: | Advokatas |
 
-| – in Malta: | Avukat/Prokuratur Legali |
+| – | in Luxemburg: | Avocat |
 
-| – in den Niederlanden: | Advocaat |
+| – | in Malta: | Avukat/Prokuratur Legali |
 
-| – in Polen: | Adwokat/Radca prawny |
+| – | in den Niederlanden: | Advocaat |
 
-| – in Portugal: | Advogado |
+| – | in Polen: | Adwokat/Radca prawny |
 
-| – in Schweden: | Advokat |
+| – | in Portugal: | Advogado |
 
-| – in der Slowakei: | Advokát/Komercný právnik |
+| – | in Rumänien: | Avocat |
 
-| – in Slowenien: | Odvetnik/Odvetnica |
+| – | in Schweden: | Advokat |
 
-| – in Spanien: | Abogdo/Advocat/Avogado/Abokatu |
+| – | in der Slowakei: | Advokát/Komercný právnik |
 
-| – in der Tschechischen Republik: | Advokát |
+| – | in Slowenien: | Odvetnik/Odvetnica |
 
-| – in Ungarn: | Ügyvéd |
+| – | in Spanien: | Abogdo/Advocat/Avogado/Abokatu |
 
-| – in Zypern: | Dikigóros |
+| – | in der Tschechischen Republik: | Advokát |
 
-| – in Island: | Lögmaur |
+| – | in Ungarn: | Ügyvéd |
 
-| – in Liechtenstein: | Rechtsanwalt |
+| – | in Zypern: | Dikigóros |
 
-| – in Norwegen: | Advokat |
+| – | in Island: | Lögmaur |
 
-| – in der Schweiz: | Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech/Avocat/Avvocato |
+| – | in Liechtenstein: | Rechtsanwalt |
+
+| – | in Norwegen: | Advokat |
+
+| – | in der Schweiz: | Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech/Avocat/Avvocato |
