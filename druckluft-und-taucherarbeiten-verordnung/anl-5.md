@@ -1,7 +1,9 @@
-Anhang 5
-
-------------
+### Anhang 5
 
 NACHWEIS ÜBER TAUCHERARBEITEN
 
-(Anm.: Anhang nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen).
+(Anm.: Anlage 5 ist als PDF dokumentiert.
+
+Die Novellierungsanweisung Z 9 der Novelle BGBl. I Nr. 123/2004 konnte nicht eingearbeitet werden und lautet:
+
+9. In den §§ 30, 32 samt Überschrift, 33, 36, 37, 38, 39, 42, 44, 46 und in Anhang 5 und 7 werden die Worte „Signalmann“ bzw. „Signalmänner“ durch die Worte „Signalperson“ bzw. „Signalpersonen“ in der jeweiligen grammatikalisch entsprechenden Form ersetzt und die jeweiligen Artikelwörter grammatikalisch angepasst.)
