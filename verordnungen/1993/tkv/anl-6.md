@@ -42,7 +42,7 @@ chemischen Analyse von Fasergemischen
 
 I.1 Anwendungsbereich
 
-Unter dem „Anwendungsbereich'' jeder Methode werden die
+Unter dem „Anwendungsbereich” jeder Methode werden die
 
 Fasern aufgeführt, auf die sie anzuwenden ist.
 
@@ -300,9 +300,9 @@ des Gewichtsverlusts der unlöslichen Bestandteile
 
 im Reagenz bei der Analyse.
 
-Geeignete Werte für „d'' sind im entsprechenden Textteil der einzelnen Methoden anzugeben.
+Geeignete Werte für „d” sind im entsprechenden Textteil der einzelnen Methoden anzugeben.
 
-Selbstverständlich gelten die im Normalfall anwendbaren „d''-Werte nicht für chemisch angegriffene Fasern.
+Selbstverständlich gelten die im Normalfall anwendbaren „d”-Werte nicht für chemisch angegriffene Fasern.
 
 I.8.2. Berechnung des Prozentsatzes der unlöslichen Komponente nach
 
@@ -568,95 +568,111 @@ III.2.3. Angabe der Einzelergebnisse sowie des arithmetischen Mittels
 
 auf eine Dezimalstelle genau.
 
-2. EINZELVERFAHREN - ÜBERSICHTSTABELLE
+2. EINZELVERFAHREN – ÜBERSICHTSTABELLE
 
----------------------------------------------------------------------
+____________________________________________________________________
 
 Verfahren Anwendungsbereich Reagenz
 
----------------------------------------------------------------------
+____________________________________________________________________
 
-Nr. 1 Acetat Bestimmte andere Aceton
+Nr. 1 Acetat Bestimmte andere Fasern Aceton
 
-Fasern
+____________________________________________________________________
 
-Nr. 2 Bestimmte Bestimmte andere Natriumhypochlorit
+Nr. 2 Bestimmte Bestimmte andere Fasern Hypochlorit
 
-Eiweißfasern Fasern
+Eiweißfasern
 
-Nr. 3 Cupro, Viskose Baumwolle Ameisensäure-
+____________________________________________________________________
 
-und gewisse Zinkchlorid
+Nr. 3 Cupro, Viskose und Baumwolle Ameisensäure
 
-Typen von
+gewisse Typen von Zinkchlorid
 
 Modal
 
-Nr. 4 Polyamid oder Bestimmte andere 80%ige
+____________________________________________________________________
 
-Nylon Fasern Ameisensäure
+Nr. 4 Polyamid oder Bestimmte andere Fasern 80%ige
+
+Nylon Ameisensäure
+
+____________________________________________________________________
 
 Nr. 5 Acetat Triacetat Benzylalkohol
 
-Nr. 6 Triacetat Bestimmte andere Dichlormethan
+____________________________________________________________________
 
-Fasern
+Nr. 6 Triacetat oder Bestimmte andere Fasern Dichlormethan
 
-Nr. 7 Bestimmte Polyester 75%ige
+Polylactid
 
-Zellulose- Schwefelsäure
+____________________________________________________________________
 
-fasern
+Nr. 7 Bestimmte Polyester oder 75%ige
 
-Nr. 8 Polyacrylfasern, Bestimmte andere Dimethylformamid
+Zellulosefasern Elastomultiester Schwefelsäure
 
-bestimmte Fasern
+____________________________________________________________________
 
-Polychlorid-
+Nr. 8 Polyacrylfasern, Bestimmte andere Dimethyl-
 
-fasern oder
+bestimmte Fasern formamid
 
-bestimmte
+Polychloridfasern
+
+oder bestimmte
 
 Modacrylfasern
 
-Nr. 9 Bestimmte Bestimmte andere Schwefelkohlen-
+____________________________________________________________________
 
-Polychlorid- Fasern stoff/Azeton
+Nr. 9 Bestimmte Bestimmte andere Schwefel-
 
-fasern (55,5/44,5)
+Polychloridfasern Fasern kohlenstoff/
 
-Nr. 10 Acetat Bestimmte Poly- Essigsäure
+Azeton
 
-chloridfasern
+(55,5/44,5)
 
-Nr. 11 Seide Wolle oder 75%ige
+____________________________________________________________________
 
-Tierhaare Schwefelsäure
+Nr. 10 Acetat Bestimmte Eisessig
 
-Nr. 12 Jute Bestimmte Fasern Stickstoffbe-
+Polychloridfasern
 
-tierischen stimmungsver-
+____________________________________________________________________
 
-Ursprungs fahren
+Nr. 11 Seide Wolle oder Tierhaare 75%ige
 
-Nr. 13 Polypropylen Bestimmte andere Xylol
+Schwefelsäure
 
-Fasern
+____________________________________________________________________
 
-Nr. 14 Polychlorid- Bestimmte andere Konzentrierte
+Nr. 12 Jute Bestimmte Fasern Stickstoff-
 
-fasern (auf Fasern Schwefelsäure
+tierischen Ursprungs bestimmungs-
 
-Homopolymer-
+verfahren
 
-basis von
+____________________________________________________________________
 
-Vinylchlorid)
+Nr. 13 Polypropylen Bestimmte andere Fasern Xylol
 
-Nr. 15 Polychlorid- Bestimmte andere Cyclohexanon
+____________________________________________________________________
 
-fasern, Fasern
+Nr. 14 Polychloridfasern Bestimmte andere Fasern Konzentrierte
+
+(auf Schwefelsäure
+
+Homopolymerbasis
+
+von Vinylchlorid)
+
+____________________________________________________________________
+
+Nr. 15 Polychloridfasern, Bestimmte andere Fasern Cyclohexanon
 
 bestimmte
 
@@ -664,13 +680,11 @@ Modacryle,
 
 bestimmte
 
-Elasthane,
-
-Acetat,
+Elasthane, Acetat,
 
 Triacetat
 
----------------------------------------------------------------------
+____________________________________________________________________
 
 VERFAHREN Nr. 1
 
@@ -686,7 +700,7 @@ Das Verfahren eignet sich nach Entfernung der nichtfaserigen Bestandteile für b
 
 mit
 
-  - 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Flachs oder Leinen (7), Hanf (8), Jute (9), Manila (10), Alfa (11), Kokos (12), Ginster (13), Ramie (14), Sisal (15), Cupro (18), Modal (19), regenerierten Proteinfasern (20), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27) und Polyester (28).
+  - 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Flachs oder Leinen (7), Hanf (8), Jute (9), Manila (10), Alfa (11), Kokos (12), Ginster (13), Ramie (14), Sisal (15), Cupro (18), Modal (19), regenerierten Proteinfasern (20), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28) und Elastomultiester (39).
 
 Selbstverständlich ist diese Vorschrift nicht auf oberflächen-entacetylierte Acetatfasern anwendbar.
 
@@ -712,7 +726,7 @@ Der Probe, die sich in einem mit einem Glasschliffstopfen versehenen Erlenmeyerk
 
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Wert „d'' beträgt 1,00.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Wert „d” beträgt 1,00.
 
 - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -732,7 +746,7 @@ Das Verfahren eignet sich nach Entfernung der nichtfaserigen Bestandteile für b
 
 mit
 
-  - 2. Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polychlorid (24), Polyamid oder Nylon (27), Polyester (28), Polypropylen (30), Elasthan (36) und Glasfasern (37).
+  - 2. Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polychlorid (24), Polyamid oder Nylon (27), Polyester (28), Polypropylen (30), Elasthan (36), Glasfasern (37) und Elastomultiester (39).
 
 Sind unterschiedliche Eiweißfasern vorhanden, so liefert das Verfahren deren Gesamtmenge, jedoch nicht die prozentualen Anteile.
 
@@ -782,7 +796,7 @@ Nach 40 Minuten wird der Inhalt des Kolbens durch einen gewogenen Glasfiltertieg
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Berichtigungskoeffizient „d'' hat den Wert 1,00, für Baumwolle, Viskose und Modal den Wert 1,01 und für ungebleichte Baumwolle den Wert 1,03.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Berichtigungskoeffizient „d” hat den Wert 1,00, für Baumwolle, Viskose und Modal den Wert 1,01 und für ungebleichte Baumwolle den Wert 1,03.
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -832,7 +846,7 @@ Keinen Unterdruck anwenden, solange die Spülflüssigkeit nicht von selbst volls
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren ermittelt. Der Berichtigungsfaktor „d'' für Baumwolle beträgt 1,02.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren ermittelt. Der Berichtigungsfaktor „d” für Baumwolle beträgt 1,02.
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -852,7 +866,7 @@ Das Verfahren eignet sich nach Entfernung der nichtfaserigen Bestandteile für b
 
 mit
 
-- 2. Wolle (1), Tierhaaren (2 und 3), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polychlorid (24), Polyester (28), Polypropylen (30) und Glasfasern (37).
+- 2. Wolle (1), Tierhaaren (2 und 3), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polychlorid (24), Polyester (28), Polypropylen (30), Glasfasern (37) und Elastomultiester (39).
 
 Das Verfahren gilt wie vorstehend angegeben für wollhaltige Mischungen, doch ist bei einem Wollgehalt von über 25% das Verfahren Nr. 2 anzuwenden, dh. Auflösung der Wolle in einer Natriumhypochlorit-Lösung.
 
@@ -882,7 +896,7 @@ Die Probe wird in einem 200-ml-Erlenmeyerkolben mit 100 ml Ameisensäure je Gram
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren berechnet. Der Berichtigungsfaktor „d'' hat den Wert 1,00.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren berechnet. Der Berichtigungsfaktor „d” hat den Wert 1,00.
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -940,7 +954,7 @@ Dieser Spülvorgang ist zwei- oder dreimal zu wiederholen. Der Rückstand wird i
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil beschriebenen Verfahren berechnet. Der Berichtigungsfaktor „d'' hat den Wert 1,00.
+Die Ergebnisse werden nach dem im Allgemeinen Teil beschriebenen Verfahren berechnet. Der Berichtigungsfaktor „d” hat den Wert 1,00.
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -956,11 +970,9 @@ TRIACETATFASERN UND BESTIMMTE ANDERE FASERN
 
 Dieses Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre Mischungen von:
 
-- 1. Triacetatfasern (21)
+- 1. Triacetatfasern (21) und Polylactidfasern (27d) mit
 
-mit
-
-- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28) und Glasfasern (37).
+- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Glasfasern (37) und Elastomultiester (39).
 
 Anmerkung:
 
@@ -968,7 +980,7 @@ Triacetatfasern, die durch besondere Behandlung partiell verseift sind, sind im 
 
 - 2. GRUNDLAGE DES VERFAHRENS
 
-Die Triacetatfasern werden aus einer bekannten Trockenmasse mit Hilfe von Dichlormethan herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine - erforderlichenfalls berichtigte - Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenem Triacetat wird durch Differenzbildung erreicht.
+„Die Triacetat- oder Polylactidfasern werden aus einer bekannten Trockenmasse mit Hilfe von Dichlormethan herausgelöst. Der Rückstand wird gesammelt, gewaschen, getrocknet und gewogen; seine – erforderlichenfalls berichtigte – Masse wird in Prozentsätzen der Trockenmasse der Mischung ausgedrückt. Der Anteil an trockenem Triacetat oder Polylactid wird durch Differenzbildung erreicht.
 
 - 3. GERÄTE UND REAGENZIEN (neben den im Allgemeinen Teil genannten)
 
@@ -990,7 +1002,7 @@ Schließlich wird der Flüssigkeitsüberschuß unter Absaugen entfernt, der Rüc
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren berechnet. Der Berichtigungsfaktor „d'' beträgt 1,00, ausgenommen bei Polyester, für den der Berichtigungsfaktor 1,01 beträgt.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren berechnet. Der Berichtigungsfaktor „d“ beträgt bei Polyester und Elastomultiester 1,01, sonst aber 1.00.
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1010,7 +1022,7 @@ Das Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre 
 
 mit
 
-- 2. Polyester (28).
+- 2. Polyester (28) und Elastomultiester (39).
 
 - 2. GRUNDLAGE DES VERFAHRENS
 
@@ -1042,7 +1054,7 @@ Die in einem 500-ml-Erlenmeyerkolben mit Schliffstopfen befindliche Probe wird m
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren berechnet. Der Berichtigungsfaktor „d'' hat den Wert 1,00.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Berechnungsverfahren berechnet. Der Berichtigungsfaktor „d” hat den Wert 1,00.
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1062,7 +1074,7 @@ Dieses Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binä
 
 - 1. Polyacrylfasern (23), bestimmten Polychloridfasern (24) *4) oder bestimmten Modacrylfasern (26) mit
 
-- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyamid oder Nylon (27) und Polyester (28).
+- 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyamid oder Nylon (27), Polyester (28) und Elastomultiester (39).
 
 Es gilt ferner für Polyacryl- und bestimmte Modacrylfasern, die mit vormetallisierten Farbstoffen, jedoch nicht mit Nachchromierfarbstoffen behandelt sind.
 
@@ -1096,7 +1108,7 @@ Zum Schluß wird der Tiegel mit dem Rückstand getrocknet, abgekühlt und gewoge
 
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Berichtigungskoeffizient „d'' beträgt 1,00, für:
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Berichtigungskoeffizient „d“ beträgt 1,00, außer in den Fällen:
 
 Wolle: 1,01
 
@@ -1106,7 +1118,9 @@ Cupro: 1,01
 
 Modal: 1,01
 
-Polyester: 1,01.
+Polyester: 1,01
+
+Elastomultiester: 1,01
 
 - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1126,7 +1140,7 @@ Das Verfahren gilt nach Entfernung der nichtfaserigen Bestandteile für binäre 
 
 mit
 
-  - 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Glasfasern (37).
+  - 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Cupro (18), Modal (19), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Glasfasern (37), Elastomultiester (39).
 
 Ist der Gehalt an Wolle oder Seide größer als 25%, so ist Verfahren Nr. 2 anzuwenden. Ist der Gehalt an Polyamid oder Nylon größer als 25% in der Mischung, so wird Verwahren Nr. 4 angewendet.
 
@@ -1162,7 +1176,7 @@ Die Proben mancher Mischungen mit hohem Gehalt an Polyvinylchlorid schrumpfen be
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Berichtigungsfaktor „d'' beträgt 1,00.
+Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen Verfahren berechnet. Der Berichtigungsfaktor „d” beträgt 1,00.
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1208,7 +1222,7 @@ Die in einem 200-ml-Erlenmeyerkolben mit Schliffstopfen befindliche Probe wird m
 
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden in der im Allgemeinen Teil angegebenen Weise berechnet. Der Berichtigungsfaktor „d'' beträgt 1,00.
+Die Ergebnisse werden in der im Allgemeinen Teil angegebenen Weise berechnet. Der Berichtigungsfaktor „d” beträgt 1,00.
 
 - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1260,7 +1274,7 @@ Die in einem 200-ml-Erlenmeyerkolben mit Schliffstopfen befindliche Probe wird m
 
   - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden in der im Allgemeinen Teil beschriebenen Weise berechnet. Der Faktor „d'' hat den Wert 0,985 für Wolle *6).
+Die Ergebnisse werden in der im Allgemeinen Teil beschriebenen Weise berechnet. Der Faktor „d” hat den Wert 0,985 für Wolle *6).
 
   - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1400,7 +1414,7 @@ Diese Methode ist nach Abtrennung der nichtfaserigen Bestandteile auf binäre Te
 
 mit
 
-  - 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Acetat (16), Cupro (18), Modal (19), Triacetat (21), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28) und Glasfaser (37).
+  - 2. Wolle (1), Tierhaaren (2 und 3), Seide (4), Baumwolle (5), Acetat (16), Cupro (18), Modal (19), Triacetat (21), Viskose (22), Polyacryl (23), Polyamid oder Nylon (27), Polyester (28), Glasfasern (37) und Elastomultiester (39).
 
 - 2. GRUNDLAGE DES VERFAHRENS
 
@@ -1438,7 +1452,7 @@ Bemerkungen:
 
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden in der im Allgemeinen Teil beschriebenen Weise berechnet. Der Wert „d'' beträgt 1,00.
+Die Ergebnisse werden in der im Allgemeinen Teil beschriebenen Weise berechnet. Der Wert „d” beträgt 1,00.
 
 - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1460,7 +1474,7 @@ Diese Methode ist nach Abtrennung der nichtfaserigen Bestandteile auf binäre Te
 
   - 2. Baumwolle (5), Acetat (16), Cupro (18), Modal (19), Triacetat (21), Viskose (22), bestimmte Polyacryl- (23) und Modacryl-
 
-(26) Fasern, Polyamid oder Nylon (27) und Polyester (28).
+(26) Fasern, Polyamid oder Nylon (27), Polyester (28) und Elastomultiester (39).
 
 Die betreffenden Modacrylfasern sind diejenigen, die bei Behandlung in konzentrierter Schwefelsäure (d tief 20 = 1,84 g/ml) eine klare Lösung ergeben.
 
@@ -1498,7 +1512,7 @@ Zu der in den Erlenmeyerkolben (3.1 i)) eingegebenen Probe werden 100 ml Schwefe
 
 - 5. BERECHNUNG UND ERGEBNISDARSTELLUNG
 
-Die Ergebnisse werden in der im Allgemeinen Teil angegebenen Berechnungsweise ermittelt; der Wert „d'' beträgt 1,00.
+Die Ergebnisse werden in der im Allgemeinen Teil angegebenen Berechnungsweise ermittelt; der Wert „d” beträgt 1,00.
 
 - 6. GENAUIGKEIT DES VERFAHRENS
 
@@ -1568,7 +1582,7 @@ Zum Schluß wird der Tiegel mit dem Rückstand getrocknet, abgekühlt und gewoge
 
 Die Ergebnisse werden nach dem im Allgemeinen Teil angegebenen
 
-Verfahren berechnet. Der Berichtigungskoeffizient „d'' beträgt
+Verfahren berechnet. Der Berichtigungskoeffizient „d” beträgt
 
 1,00, jedoch bei
 

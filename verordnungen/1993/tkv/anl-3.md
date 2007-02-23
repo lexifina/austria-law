@@ -132,9 +132,9 @@ mit einem Durchmesser von 5 mym oder weniger 3,00
 
 Metallisierte Faser 2,00
 
-Asbestfaser 2,00
-
 Papiergarn 13,75
+
+39 Elastomultiester 1,50
 
 ---------------------------------------------------------------------
 

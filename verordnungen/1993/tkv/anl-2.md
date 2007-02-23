@@ -188,6 +188,8 @@ für elastische Fasern, die aus mindestens 85 Gewichtsprozent von segmentiertem 
 
 für Fasern aus Glas
 
-- 38. „Metall” („metallisch”, „metallisiert”), „Asbest”, „Papier” mit oder ohne Zusatz „Faser” oder „Garn”
+- 38. „Metall” („metallisch”, „metallisiert”), „Papier” mit oder ohne Zusatz „Faser” oder „Garn” als Beispiel für Fasern aus verschiedenen und neuartigen Stoffen, die vorstehend nicht angeführt sind
 
-als Beispiel für Fasern aus verschiedenen und neuartigen Stoffen, die vorstehend nicht angeführt sind.
+- 39. „Elastomultiester”
+
+für Fasern, die durch die Interaktion von zwei oder mehreren chemisch verschiedenen linearen Makromolekülen in zwei oder mehreren verschiedenen Phasen entstehen (von denen keine 85 Gewichtsprozent übersteigt), die als wichtigste funktionale Einheit Estergruppen enthalten (zu mindestens 85%) und die nach geeigneter Behandlung nach einer Dehnung um die anderthalbfache ursprüngliche Länge sofort wieder nahezu in ihre Ausgangslage zurückkehren, wenn sie entlastet werden.
