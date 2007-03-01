@@ -106,7 +106,7 @@ Angelegenheiten der Personalvertretungs-Aufsichtskommission sowie der Disziplina
 
 Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
 
-- 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für auswärtige Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
+- 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für europäische und internationale Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 
 - 8. Führung der Kanzleigeschäfte der Bundesregierung und sonstiger Kollegialorgane, in denen der Bundeskanzler den Vorsitz führt.
 
@@ -122,10 +122,10 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 
 - 13. Angelegenheiten der Archive.
 
-- 14. Angelegenheiten der Kunst; Bundestheater.
+- 14. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
 
-- 15. Angelegenheiten der Filmförderung, soweit es sich nicht um Schul- oder Kulturfilme handelt.
+- 15. Koordination in Angelegenheiten des Gender Mainstreaming.
 
-- 16. Angelegenheiten des Sports.
+- 16. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission und der Anwaltschaft für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
 
-- 17. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
+- 17. Angelegenheiten des Sports.
