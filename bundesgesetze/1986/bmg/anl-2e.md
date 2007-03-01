@@ -1,73 +1,79 @@
-E. Bundesministerium für Gesundheit und Frauen
+Anlage zu § 2
 
-- 1. Angelegenheiten des Gesundheitswesens.
+-------------
 
-Dazu gehören insbesondere auch:
+E. BUNDESMINISTERIUM FÜR INNERES
 
-Allgemeine Gesundheitspolitik.
-
-Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung einschließlich des überregionalen Gesundheitskrisenmanagements.
-
-Strukturpolitik und -planung, Gesundheitssystementwicklung. Leistungsorientierte Finanzierung von Gesundheitsdienstleistungen, Informations- und Klassifikationssysteme im Gesundheitswesen, Gesundheitsberichterstattung, Qualität im Gesundheitswesen, Gesundheitsinformatik und Gesundheitstelematik. Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
-
-Angelegenheiten des Mutter-Kind-Passes.
-
-Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend.
-
-Angelegenheiten der Arbeitsmedizin.
-
-Angelegenheiten der Sportmedizin.
-
-Hygienewesen und Impfwesen.
-
-Überwachung und Bekämpfung übertragbarer Krankheiten. Angelegenheiten der Strahlenhygiene, des medizinischen Strahlenschutzes und der medizinischen Radiologie; medizinische Beurteilung der Anwendung ionisierender und nichtionisierender Strahlen sowie der Radiopharmaka.
-
-Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens. Überwachung und Bekämpfung des Missbrauches von Alkohol und Suchtgiften einschließlich der bundesweiten Drogenkoordination. Apotheken- und Arzneimittelwesen; Preisregelung auf diesem Gebiet; Angelegenheiten der Unabhängigen Heilmittelkommission. Angelegenheiten des Gesundheitsschutzes in Bezug auf Heilbehelfe und Gebrauchsgegenstände.
-
-Angelegenheiten des Suchtgiftverkehrs.
-
-Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
-
-- 2. Angelegenheiten des Veterinärwesens.
+- 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten des Verkehrs mit tierärztlichen Mitteln, Desinfektionsmitteln und Tierimpfstoffen; Preisregelungen auf diesem Gebiet.
+Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit; Maßnahmen der Wiederherstellung der subjektiven und objektiven Sicherheit von Verbrechensopfern. Waffen-, Munitions- und Sprengmittelwesen, Schießwesen mit Ausnahme des militärischen Waffen-, Schieß- und Munitionswesens sowie des Spreng- und Schießmittelwesens im Bergbau.
 
-Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Tierkörperbeseitigung.
+Internationale polizeiliche Kooperation.
 
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
+Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus diesem; Ein- und Auswanderungswesen. Fremdenpolizei und Meldewesen einschließlich der Angelegenheiten der Einwohnerverzeichnisse.
 
-Angelegenheiten der Tierärzte und der sonstigen Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
+Untersuchung von Grenzzwischenfällen.
 
-Allgemeine Angelegenheiten des Tierschutzes.
+Abschiebung, Ausweisung; Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie nicht von Justizbehörden zu vollziehen sind.
 
-- 3. Angelegenheiten des Sanitäts- und Veterinärpersonals.
+Flüchtlingswesen, Angelegenheiten des unabhängigen
+
+Bundesasylsenates.
+
+Volkszählungswesen.
+
+Vereins- und Versammlungsangelegenheiten.
+
+Die nicht im Dienst der Strafrechtspflege zu besorgenden
+
+Angelegenheiten der Pressepolizei einschließlich solcher, die
+
+sich auf neue Medien beziehen.
+
+Wappenwesen.
+
+Veranstaltungswesen.
+
+Passangelegenheiten mit Ausnahme der Angelegenheiten der Diplomatenpässe.
+
+Hilfeleistung bei Elementarereignissen und Unglücksfällen einschließlich der Angelegenheiten des Rettungswesens und der Feuerwehr.
+
+Koordination in Angelegenheiten des staatlichen Krisenmanagements und des staatlichen Katastrophenschutzmanagements;
+
+Mitwirkung bei anlassbezogener Krisenbewältigung. Internationale Katastrophenhilfe.
+
+Angelegenheiten des Zivilschutzes, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fallen.
+
+Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei in Angelegenheiten der Straßenpolizei.
+
+- 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
+
+- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei und
+
+sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+
+- 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
+
+- 5. Personenstandsangelegenheiten, soweit sie nicht von Justizbehörden zu vollziehen sind.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Ärzte, Zahnärzte, Apotheker, Dentisten, Hebammen, klinische Psychologen, Gesundheitspsychologen, Psychotherapeuten und der sonstigen Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
+Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und administrative Eheangelegenheiten.
 
-Aus-, Fort- und Weiterbildung der Ärzte, Zahnärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
+- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen.
 
-- 4. Angelegenheiten der Nahrungsmittelkontrolle.
+- 7. Angelegenheiten der Organisation der inneren Verwaltung in den Ländern.
 
-Dazu gehören insbesondere auch:
+- 8. Angelegenheiten der Gemeinden und Gemeindeverbände, soweit sie nicht in den Wirkungsbereich des Bundeskanzleramtes fallen.
 
-Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+- 9. Angelegenheiten des Stiftungs- und Fondswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
-Nahrungsmittelhygiene.
+- 10. Angelegenheiten der Kriegsgräberfürsorge.
 
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen
+- 11. Angelegenheiten des Zivildienstes.
 
-Nahrungsmittelkontrolle.
+- 12. Führung der KZ-Gedenkstätte Mauthausen (Mauthausen Memorial).
 
-- 5. Allgemeine Angelegenheiten der Gentechnologie.
-
-- 6. Angelegenheiten der Krankenversicherung und der Unfallversicherung.
-
-Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelegenheiten.
-
-- 7. Koordination in Angelegenheiten der Frauenpolitik.
-
-- 8. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission und der Anwältin für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+- 13. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.

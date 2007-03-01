@@ -1,79 +1,55 @@
-Anlage zu § 2
+### Anlage zu § 2
 
--------------
+F. BUNDESMINISTERIUM FÜR JUSTIZ
 
-F. BUNDESMINISTERIUM FÜR INNERES
-
-- 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+- 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 Dazu gehören insbesondere auch:
 
-Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit; Maßnahmen der Wiederherstellung der subjektiven und objektiven Sicherheit von Verbrechensopfern. Waffen-, Munitions- und Sprengmittelwesen, Schießwesen mit Ausnahme des militärischen Waffen-, Schieß- und Munitionswesens sowie des Spreng- und Schießmittelwesens im Bergbau.
+Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
 
-Internationale polizeiliche Kooperation.
+Urheberrecht und verwandte Schutzrechte.
 
-Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus diesem; Ein- und Auswanderungswesen. Fremdenpolizei und Meldewesen einschließlich der Angelegenheiten der Einwohnerverzeichnisse.
+Vertragsversicherungsrecht.
 
-Untersuchung von Grenzzwischenfällen.
+Kartellrecht.
 
-Abschiebung, Ausweisung; Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie nicht von Justizbehörden zu vollziehen sind.
+Angelegenheiten der juristischen Personen des Privatrechts.
 
-Flüchtlingswesen, Angelegenheiten des unabhängigen
+Personenstandsangelegenheiten, die von Justizbehörden zu vollziehen sind.
 
-Bundesasylsenates.
+Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
 
-Volkszählungswesen.
+- 2. Angelegenheiten des gerichtlichen Strafrechts.
 
-Vereins- und Versammlungsangelegenheiten.
+- 3. Angelegenheiten des gerichtlichen Medienrechts.
 
-Die nicht im Dienst der Strafrechtspflege zu besorgenden
-
-Angelegenheiten der Pressepolizei einschließlich solcher, die
-
-sich auf neue Medien beziehen.
-
-Wappenwesen.
-
-Veranstaltungswesen.
-
-Passangelegenheiten mit Ausnahme der Angelegenheiten der Diplomatenpässe.
-
-Hilfeleistung bei Elementarereignissen und Unglücksfällen einschließlich der Angelegenheiten des Rettungswesens und der Feuerwehr.
-
-Koordination in Angelegenheiten des staatlichen Krisenmanagements und des staatlichen Katastrophenschutzmanagements;
-
-Mitwirkung bei anlassbezogener Krisenbewältigung. Internationale Katastrophenhilfe.
-
-Angelegenheiten des Zivilschutzes, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wirtschaft und Arbeit fallen.
-
-Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei in Angelegenheiten der Straßenpolizei.
-
-- 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
-
-- 3. Angelegenheiten der Organisation und des Dienstbetriebes der Bundespolizei, der Zollwache und
-
-sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
-
-- 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
-
-- 5. Personenstandsangelegenheiten, soweit sie nicht von Justizbehörden zu vollziehen sind.
+- 4. Angelegenheiten der Zivil- und Strafgerichtsbarkeit.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und administrative Eheangelegenheiten.
+Angelegenheiten der Organisation und des Verfahrens der ordentlichen Gerichte, der Kartellgerichte und des schiedsrichterlichen Verfahrens.
 
-- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen.
+- 5. Angelegenheiten der staatsanwaltschaftlichen Behörden sowie der Verfahren von Verwaltungsbehörden im Dienst der Strafrechtspflege.
 
-- 7. Angelegenheiten der Organisation der inneren Verwaltung in den Ländern.
+- 6. Angelegenheiten des Vollzuges der Entscheidungen und Verfügungen der Gerichte in Zivil- und Strafrechtssachen.
 
-- 8. Angelegenheiten der Gemeinden und Gemeindeverbände, soweit sie nicht in den Wirkungsbereich des Bundeskanzleramtes fallen.
+Dazu gehören insbesondere auch:
 
-- 9. Angelegenheiten des Stiftungs- und Fondswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
+Exekutionswesen.
 
-- 10. Angelegenheiten der Kriegsgräberfürsorge.
+Angelegenheiten des Vollzuges der Verwahrungs- und der Untersuchungshaft sowie von gerichtlichen Strafen, von vorbeugenden Maßnahmen und gerichtlichen Erziehungsmaßnahmen. Angelegenheiten der Resozialisierung einschließlich der Bewährungshilfe.
 
-- 11. Angelegenheiten des Zivildienstes.
+Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie von Justizbehörden zu vollziehen sind.
 
-- 12. Führung der KZ-Gedenkstätte Mauthausen (Mauthausen Memorial).
+- 7. Konkurs-, Ausgleichs- und Anfechtungsrecht.
 
-- 13. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
+- 8. Vorsorge für die Errichtung sowie die Organisation und der Betrieb von Anstalten zum Vollzug von Freiheitsstrafen und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen und ihre administrative Verwaltung.
+
+- 9. Angelegenheiten der Justizverwaltung der in Z 4 genannten Gerichte.
+
+- 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
+
+- 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
+
+- 12. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)

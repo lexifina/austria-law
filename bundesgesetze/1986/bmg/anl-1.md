@@ -4,7 +4,7 @@ TEIL 1
 
 - 1. Sekretariats(Kabinetts)angelegenheiten des Bundesministers und des Staatssekretärs, soweit ein solcher dem Bundesminister beigegeben ist.
 
-- 2. Repräsentationsangelegenheiten des Bundesministeriums, soweit es sich dabei nicht um Angelegenheiten handelt, die nach dem Teil 2 in den Wirkungsbereich des Bundeskanzleramtes oder des Bundesministeriums für Auswärtige Angelegenheiten fallen.
+- 2. Repräsentationsangelegenheiten des Bundesministeriums, soweit es sich dabei nicht um Angelegenheiten handelt, die nach dem Teil 2 in den Wirkungsbereich des Bundeskanzleramtes oder des Bundesministeriums für europäische und internationale Angelegenheiten fallen.
 
 - 3. Personalangelegenheiten, Aus- und Weiterbildung, Anwerbung, Angelegenheiten der beruflichen Vertretung der Bediensteten sowie Vorbereitung und Bewirtschaftung (Durchführung) des Stellenplanes des Bundesministeriums und der Verwaltungsbehörden, Ämter und sonstigen Verwaltungseinrichtungen des Ressortbereiches.
 

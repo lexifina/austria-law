@@ -1,69 +1,95 @@
-Anlage zu § 2
+### D. Bundesministerium für Gesundheit, Familie und Jugend
 
--------------
-
-D. BUNDESMINISTERIUM FÜR FINANZEN
-
-- 1. Angelegenheiten der Finanzverfassung einschließlich des Finanzausgleiches.
-
-- 2. Angelegenheiten der Bundesfinanzen.
+- 1. Angelegenheiten des Gesundheitswesens.
 
 Dazu gehören insbesondere auch:
 
-Erstellung des Bundesfinanzgesetzentwurfes samt Anlagen und Führung des Bundeshaushaltes.
+Allgemeine Gesundheitspolitik.
 
-Budgetäre Angelegenheiten der Europäischen Union. Angelegenheiten der öffentlichen Abgaben und Beiträge, soweit diese Abgaben und Beiträge von Abgabenbehörden des Bundes verwaltet werden.
+Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung einschließlich des überregionalen Gesundheitskrisenmanagements.
 
-Zollwesen.
+Strukturpolitik und -planung, Gesundheitssystementwicklung. Leistungsorientierte Finanzierung von Gesundheitsdienstleistungen, Informations- und Klassifikationssysteme im Gesundheitswesen, Gesundheitsberichterstattung, Qualität im Gesundheitswesen, Gesundheitsinformatik und Gesundheitstelematik. Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
 
-Angelegenheiten des Verfahrens, der Erhebung, der Vollstreckung, des Verwaltungsstrafrechts und des Verwaltungsstrafverfahrens auf dem Gebiet der in den Wirkungsbereich des Bundesministeriums für Finanzen fallenden Abgaben und Beiträge.
+Angelegenheiten des Mutter-Kind-Passes.
 
-Organisatorische Angelegenheiten der Abgaben(Zoll)verwaltung des Bundes.
+Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend.
 
-- 3. Angelegenheiten des Finanzwesens einschließlich der Finanzpolitik.
+Angelegenheiten der Arbeitsmedizin.
 
-Dazu gehören insbesondere auch:
+Angelegenheiten der Sportmedizin.
 
-Währungs-, Kredit-, Sparkassen-, Bank- und Börsewesen. Angelegenheiten des Kapital- und Zahlungsverkehrs. Angelegenheiten der Vertragsversicherungsaufsicht. Punzierungswesen.
+Hygienewesen und Impfwesen.
 
-Angelegenheiten der Österreichischen Postsparkasse.
+Überwachung und Bekämpfung übertragbarer Krankheiten. Angelegenheiten der Strahlenhygiene, des medizinischen Strahlenschutzes und der medizinischen Radiologie; medizinische Beurteilung der Anwendung ionisierender und nichtionisierender Strahlen sowie der Radiopharmaka.
 
-- 4. Angelegenheiten der Wirtschaftspolitik, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen, unbeschadet der Zuständigkeit des Bundeskanzleramtes zur wirtschaftlichen Koordination.
+Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens. Überwachung und Bekämpfung des Missbrauches von Alkohol und Suchtgiften einschließlich der bundesweiten Drogenkoordination. Apotheken- und Arzneimittelwesen; Preisregelung auf diesem Gebiet; Angelegenheiten der Unabhängigen Heilmittelkommission. Angelegenheiten des Gesundheitsschutzes in Bezug auf Heilbehelfe und Gebrauchsgegenstände.
 
-- 5. Angelegenheiten staatlicher Monopole einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die Zwecken der staatlichen Monopole gewidmet sind.
+Angelegenheiten des Suchtgiftverkehrs.
 
-- 6. Angelegenheiten des Bundesvermögens, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen.
+Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
 
-Dazu gehören insbesondere:
-
-Verfügung über Bundesvermögen.
-
-Verwaltung des Bundesvermögens, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fällt. Angelegenheiten der Staatskredite, der Bundeshaftungen und der Finanzschulden.
-
-Erfassung, Sicherung, Verwaltung und Verwertung von dem Bund verfallenen oder heimgefallenen oder herrenlosen Vermögenswerten.
-
-Finanzielle Angelegenheiten des Erwerbes und der Verwaltung von Anteilsrechten des Bundes an Gesellschaften und an Genossenschaften, soweit sie sich unmittelbar auf den Bundeshaushalt auswirken.
-
-Verwaltung der Anteilsrechte des Bundes an den auf Grund des Poststrukturgesetzes, BGBl. Nr. 201/1996, eingerichteten Gesellschaften.
-
-Angelegenheiten der ÖIAG und deren Beteiligungen.
-
-- 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen.
-
-- 8. Finanzielle Kriegsschadensangelegenheiten einschließlich der Rückstellungs- und Rückgabeangelegenheiten.
+- 2. Angelegenheiten des Veterinärwesens.
 
 Dazu gehören insbesondere auch:
 
-Kriegs-, Besatzungs- und Kriegsfolgeschäden am österreichischen Vermögen im In- und Ausland sowie an ausländischem Vermögen in Österreich.
+Angelegenheiten der Anwendung von veterinärmedizinischen Arzneimitteln und tierärztlichen Mitteln, Desinfektionsmitteln und Tierimpfstoffen.
 
-Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1955.
+Angelegenheiten der Tierkörperbeseitigung.
 
-- 9. Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Berichtswesens, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes.
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
 
-- 9a. Personal-, Budget- und Finanzcontrolling.
+Angelegenheiten der Tierärzte und der sonstigen Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
 
-Dazu gehört insbesondere auch das Finanzcontrolling für ausgegliederte Rechtsträger des Bundes.
+Allgemeine Angelegenheiten des Tierschutzes sowie Angelegenheiten des Schutzes von Tieren beim Transport.
 
-- 10. Angelegenheiten der öffentlichen Verwaltung von Unternehmungen und der öffentlichen Aufsicht über diese einschließlich der Verwertung unter öffentlicher Verwaltung oder öffentlicher Aufsicht stehender Vermögenschaften.
+- 3. Angelegenheiten des Sanitäts- und Veterinärpersonals.
 
-- 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
+Dazu gehören insbesondere auch:
+
+Angelegenheiten der Ärzte, Zahnärzte, Apotheker, Dentisten, Hebammen, klinischen Psychologen, Gesundheitspsychologen, Psychotherapeuten und der sonstigen Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
+
+Aus-, Fort- und Weiterbildung der Ärzte, Zahnärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitäts- und Veterinärpersonen.
+
+- 4. Angelegenheiten der Nahrungsmittelkontrolle.
+
+Dazu gehören insbesondere auch:
+
+Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+
+Angelegenheiten der Schlachttier- und Fleischuntersuchung. Nahrungsmittelhygiene.
+
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Nahrungsmittelkontrolle.
+
+- 5. Allgemeine Angelegenheiten der Gentechnologie.
+
+- 6. Angelegenheiten der Krankenversicherung und der Unfallversicherung.
+
+Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelegenheiten.
+
+- 7. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
+
+- 8. Angelegenheiten des Familienpolitischen Beirates.
+
+- 9. Angelegenheiten der Familienberatungsförderung.
+
+- 10. Angelegenheiten des Familienlastenausgleiches.
+
+- 11. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
+
+  - a) Wohnungswesen;
+
+  - b) öffentliche Abgaben;
+
+  - c) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschussrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
+
+  - d) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
+
+  - e) Volksbildung.
+
+- 12. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
+
+- 13. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
+
+Dazu gehören insbesondere auch:
+
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.

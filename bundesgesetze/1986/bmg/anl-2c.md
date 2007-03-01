@@ -1,39 +1,67 @@
-### Anlage zu § 2
+Anlage zu § 2
 
-### C. Bundesministerium für Bildung, Wissenschaft und Kultur
+-------------
 
-- 1. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfasst ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fällt; Kindergarten- und Hortwesen.
+C. BUNDESMINISTERIUM FÜR FINANZEN
 
-- 2. Angelegenheiten der Wissenschaften, insbesondere der wissenschaftlichen Forschung und Lehre.
+- 1. Angelegenheiten der Finanzverfassung einschließlich des Finanzausgleiches.
+
+- 2. Angelegenheiten der Bundesfinanzen.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Universitäten, einschließlich betriebswirtschaftlicher Angelegenheiten sowie Angelegenheiten der Kostenbeteiligung des Bundes an der Errichtung, Ausgestaltung und dem Betrieb von Universitätskliniken.
+Erstellung des Bundesfinanzgesetzentwurfes samt Anlagen und Führung des Bundeshaushaltes.
 
-Angelegenheiten der Fachhochschulen (Fachhochschul-Studiengänge).
+Budgetäre Angelegenheiten der Europäischen Union. Angelegenheiten der öffentlichen Abgaben und Beiträge, soweit diese Abgaben und Beiträge von Abgabenbehörden des Bundes verwaltet werden; Angelegenheiten der Bundesverwaltungsabgaben. Zollwesen.
 
-Angelegenheiten anderer wissenschaftlicher Anstalten und Forschungseinrichtungen einschließlich der österreichischen Akademie der Wissenschaften.
+Angelegenheiten des Verfahrens, der Erhebung, der Vollstreckung, des Verwaltungsstrafrechts und des Verwaltungsstrafverfahrens auf dem Gebiet der in den Wirkungsbereich des Bundesministeriums für Finanzen fallenden Abgaben und Beiträge.
 
-Angelegenheiten der wissenschaftlichen Berufsvorbildung, Berufsausbildung und Berufsfortbildung.
+Organisatorische Angelegenheiten der Abgaben(Zoll)verwaltung des Bundes.
 
-Angelegenheiten des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens.
+- 3. Angelegenheiten des Finanzwesens einschließlich der Finanzpolitik.
 
-Angelegenheiten der studentischen Interessenvertretung und der Studienbeihilfen und Stipendien.
+Dazu gehören insbesondere auch:
 
-Angelegenheiten der Studentenmensen sowie der Förderung des Baus von Studentenheimen.
+Währungs-, Kredit-, Sparkassen-, Bank- und Börsewesen. Angelegenheiten des Kapital- und Zahlungsverkehrs. Angelegenheiten der Vertragsversicherungsaufsicht. Punzierungswesen.
 
-Angelegenheiten der wissenschaftlichen Sammlungen und Einrichtungen.
+Angelegenheiten der Österreichischen Postsparkasse.
 
-Angelegenheiten der wissenschaftlichen Forschung und der internationalen Mobilitätsprogramme sowie europäischen Rahmenprogramme.
+- 4. Angelegenheiten der Wirtschaftspolitik, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen, unbeschadet der Zuständigkeit des Bundeskanzleramtes zur wirtschaftlichen Koordination.
 
-- 3. Lebenswissenschaften und Förderung von Ersatzmethoden zum Tierversuch.
+- 5. Angelegenheiten staatlicher Monopole einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die Zwecken der staatlichen Monopole gewidmet sind.
 
-- 4. Angelegenheiten der Museen, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Inneres oder des Bundesministeriums für Landesverteidigung fallen; Angelegenheiten des Denkmalschutzes; Angelegenheiten der Österreichischen Nationalbibliothek, der Österreichischen Phonothek und der Hofmusikkapelle.
+- 6. Angelegenheiten des Bundesvermögens, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen.
 
-- 5. Angelegenheiten des Kultus.
+Dazu gehören insbesondere:
 
-- 6. Angelegenheiten der Volksbildung.
+Verfügung über Bundesvermögen.
 
-- 7. Angelegenheiten der schulischen, wissenschaftlichen, kulturellen und kirchlichen Stiftungen und Fonds.
+Verwaltung des Bundesvermögens, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fällt. Angelegenheiten der Staatskredite, der Bundeshaftungen und der Finanzschulden.
 
-- 8. Angelegenheiten der Förderung der Schul- und Kulturfilme.
+Erfassung, Sicherung, Verwaltung und Verwertung von dem Bund verfallenen oder heimgefallenen oder herrenlosen Vermögenswerten.
+
+Finanzielle Angelegenheiten des Erwerbes und der Verwaltung von Anteilsrechten des Bundes an Gesellschaften und an Genossenschaften, soweit sie sich unmittelbar auf den Bundeshaushalt auswirken.
+
+Verwaltung der Anteilsrechte des Bundes an den auf Grund des Poststrukturgesetzes, BGBl. Nr. 201/1996, eingerichteten Gesellschaften.
+
+Angelegenheiten der ÖIAG und deren Beteiligungen.
+
+- 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen.
+
+- 8. Finanzielle Kriegsschadensangelegenheiten einschließlich der Rückstellungs- und Rückgabeangelegenheiten.
+
+Dazu gehören insbesondere auch:
+
+Kriegs-, Besatzungs- und Kriegsfolgeschäden am österreichischen Vermögen im In- und Ausland sowie an ausländischem Vermögen in Österreich.
+
+Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1955.
+
+- 9. Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Berichtswesens, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes.
+
+- 9a. Personal-, Budget- und Finanzcontrolling.
+
+Dazu gehört insbesondere auch das Finanzcontrolling für ausgegliederte Rechtsträger des Bundes.
+
+- 10. Angelegenheiten der öffentlichen Verwaltung von Unternehmungen und der öffentlichen Aufsicht über diese einschließlich der Verwertung unter öffentlicher Verwaltung oder öffentlicher Aufsicht stehender Vermögenschaften.
+
+- 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
