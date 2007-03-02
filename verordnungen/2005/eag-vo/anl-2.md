@@ -45,3 +45,31 @@ Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
 - 18. Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80% und weniger als 85% Blei
 
 - 19. Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen
+
+- 20. Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens
+
+- 21. Bleihalogenide als Strahlungszusatz in Hochdruck-Gasentladungslampen (HID-Lampen) für professionelle Reprografieanwendungen
+
+- 22. Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil von Blei von 1% oder weniger) von Gasentladungslampen bei Verwendung als Bräunungslampen mit Leuchtstoffen wie Bariumsilikat (BaSi2O5:Pb) oder Verwendung als Speziallampen für Reprografie auf Basis des Lichtpausverfahrens, Lithografie, Insektenfallen, fotochemische und Belichtungsprozesse mit Leuchtstoffen wie Magnesiumsilikat ((Sr,Ba)2MgSi2O7:Pb)
+
+- 23. Blei mit Blei-Wismut-Zinn-Amalgam (PbBiSn-Hg) und Blei-Indium-Zinn-Amalgam (PbInSn-Hg) in speziellen Verbindungen als Hauptamalgam und mit Blei-Zinn-Amalgam (PbSn-Hg) als Zusatzamalgam in superkompakten Energiesparlampen
+
+- 24. Bleioxid in Glasloten zur Verbindung der vorderen und hinteren Glasscheibe von flachen Leuchtstofflampen für Flüssigkristallanzeigen (LCD)
+
+- 25. Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Borosilicatglas
+
+- 26. Blei als Verunreinigung in Faraday-Rotatoren mit ferrimagnetischen, mit Seltenen Erden dotierten Eisengranatfilmen (Rare Earth Iron Granet), die in faseroptischen Kommunikationssystemen verwendet werden
+
+- 27. Blei in der Beschichtung von Fine-Pitch-Komponenten – anderen als Steckverbindern – mit einem Pitch von 0,65 mm oder weniger mit Eisen-Nickel-Leadframes oder Blei in der Beschichtung von Fine-Pitch-Komponenten – anderen als Steckverbindern – mit einem Pitch von 0,65 mm oder weniger mit Kupfer-Leadframes
+
+- 28. Blei in Lötmitteln für discoidale und Planar-Array-Vielschicht-Keramikkondensatoren mit metallisierten Löchern
+
+- 29. Bleioxid in Strukturelementen von Plasmadisplays (PDP) und SED-Displays (surface conduction electron emitter displays) wie der dielektrischen Schicht von Vorder- und Rückglas, der Bus-Elektrode, dem Black Stripe, der Adresselektrode, der Trenn-Barriere, der Glasfritte für die Befestigung (seal frit) und dem Glasfrittering (frit ring) sowie in Druckpasten
+
+- 30. Bleioxid im Glasmantel von BLB-Lampen (Schwarzlichtlampen)
+
+- 31. Bleilegierungen als Lötmittel für Wandler in leistungsstarken Lautsprechern (für mehrstündigen Betrieb bei einem Schalldruck von 125 dB-SPL und darüber)
+
+- 32. Sechswertiges Chrom in Korrosionsschutzschichten von unlackierten Blechverkleidungen und metallischen Befestigungsteilen zur Verhinderung von Korrosion und zur Abschirmung gegen elektromagnetische Störfelder in Geräten der Kategorie 3 des Anhangs 1 (IT- und Telekommunikationsgeräte). Diese Ausnahmeregelung gilt bis zum 1. Juli 2007.
+
+- 33. Gebundenes Blei in Hochbleikristall, Bleikristall und Kristallglas gemäß § 1 Abs. 2 Z 1 bis 3 der Verordnung über die Kennzeichnung von Kristallglaserzeugnissen (Kristallglaskennzeichnungsverordnung), BGBl. Nr. 89/1996.
