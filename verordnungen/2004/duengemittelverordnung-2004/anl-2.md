@@ -50,7 +50,7 @@ Zink * 3000
 
 ____________________________________________________________
 
-* ausgenommen mineralische Spurennährstoffdünger
+* Ausgenommen mineralische Spurennährstoffdünger. Sofern die mit der empfohlenen Aufwandmenge an Düngemitteln, Bodenhilfsstoffen oder Pflanzenhilfsmitteln ausgebrachten Kupfer- und Zinkfrachten ausdrücklich in der Kennzeichnung angegeben sind, dürfen die Werte für diese Elemente maximal das Doppelte der angeführten Werte betragen.
 
 II. Grenzwerte
 
@@ -172,17 +172,17 @@ Produkt Gehalt Kennzeichnung
 
 ____________________________________________________________________
 
-Düngemittel, Chlorid zwischen 2% "minderchloridhältig"
+Düngemittel, Chlorid zwischen 2% “minderchloridhältig”
 
 Bodenhilfsstoffe und 10%
 
 und ______________________________________________
 
-Pflanzenhilfsmittel Chlorid unter 2% "chloridarm"
+Pflanzenhilfsmittel Chlorid unter 2% “chloridarm”
 
 ______________________________________________
 
-Chlorid unter 0,5% "chloridfrei"
+Chlorid unter 0,5% “chloridfrei”
 
 ____________________________________________________________________
 
@@ -190,9 +190,9 @@ Düngemittel, Boreintrag mehr als Angabe des Borgehalts
 
 Bodenhilfsstoffe und 50 g/ha bezogen auf sowie des Hinweises
 
-Pflanzenhilfsmittel die maximale "Borgehalt des Produktes
+Pflanzenhilfsmittel die maximale “Borgehalt des Produktes
 
-ausgenommen jährliche beachten"
+ausgenommen jährliche beachten”
 
 Bordünger und Aufwandmenge
 
@@ -208,11 +208,11 @@ Bodenhilfsstoffe und mehr als 25 g/ha Molybdängehalts sowie
 
 Pflanzenhilfsmittel bezogen auf die des Hinweises
 
-ausgenommen maximale jährliche "Molybdängehalt des
+ausgenommen maximale jährliche “Molybdängehalt des
 
 Molybdändünger und Aufwandmenge Produktes
 
-molybdänhältige beachten"
+molybdänhältige beachten”
 
 Spurennährstoff-
 
@@ -222,37 +222,37 @@ ____________________________________________________________________
 
 IV. Sicherheitskennzeichnungen
 
-- - Mit dem Hinweis "Für Kinder und Haustiere unerreichbar aufbewahren" sind zu kennzeichnen:
+- - Mit dem Hinweis “Für Kinder und Haustiere unerreichbar aufbewahren” sind zu kennzeichnen:
 
   - i) flüssige Produkte;
 
   - ii) Produkte in Form von Tabletten oder Presslingen, insbesondere Stäbchen oder Keile;
 
-iii) Produkte, die als gefährlich im Sinne des § 3 Abs. 1 Z 8, 9, 10 und 11 ChemG 1996 und der darauf beruhenden Verordnungen einzustufen sind;
+iii) Produkte, die als gefährlich im Sinne des §3 Abs.1 Z8, 9, 10 und 11 ChemG1996 und der darauf beruhenden Verordnungen einzustufen sind;
 
   - iv) Produkte, die aus Magnesiumsulfat bestehen.
 
 - - Bei Produkten, die zur Aufbringung auf das Blatt bestimmt sind, ausgenommen Düngemittel für Zierpflanzen und Nadelbäume, ist die Wartezeit zwischen der letzten Applikation und der Ernte in Tagen anzugeben.
 
-- - Produkte, die einen Siebdurchgang von 10 Gewichtsprozent bei 0,063 mm aufweisen, sind mit dem Hinweis "Bei der Anwendung ist filtrierende Halbmaske/Feinstaubfilter erforderlich" zu versehen.
+- - Produkte, die einen Siebdurchgang von 10 Gewichtsprozent bei 0,063 mm aufweisen, sind mit dem Hinweis “Bei der Anwendung ist filtrierende Halbmaske/Feinstaubfilter erforderlich” zu versehen.
 
-- - Produkte, die bestimmungsgemäß mittels Spritz- oder Sprühverfahren ausgebracht werden, sind mit dem Hinweis "Spritz-/Sprühnebel nicht einatmen" zu kennzeichnen.
+- - Produkte, die bestimmungsgemäß mittels Spritz- oder Sprühverfahren ausgebracht werden, sind mit dem Hinweis “Spritz-/Sprühnebel nicht einatmen” zu kennzeichnen.
 
 - - Bei flüssigen Produkten ist ein Hinweis auf die Art der Lagerung und die Lagertemperatur zu geben.
 
-- - Düngemittel, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis "Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!" gekennzeichnet sind.
+- - Düngemittel, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis “Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!” gekennzeichnet sind.
 
 V. Verbote
 
-- - Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des § 3 Abs. 1 Z 1 bis 7 und 12 bis 15 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
+- - Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des §3 Abs.1 Z1 bis 7 und 12 bis 15 des Chemikaliengesetzes1996, BGBl.I Nr.53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
 
 - - Folgende Stoffe dürfen in Produkten nicht enthalten sein:
 
-  - i) Stoffe, die als krebserzeugend, fortpflanzungsgefährdend oder erbgutverändernd im Sinne des § 3 Abs. 1 Z 12 bis 14 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind;
+  - i) Stoffe, die als krebserzeugend, fortpflanzungsgefährdend oder erbgutverändernd im Sinne des §3 Abs.1 Z12 bis 14 des Chemikaliengesetzes1996, BGBl.I Nr.53/1997, und der darauf beruhenden Verordnungen einzustufen sind;
 
-  - ii) Material der Kategorien 1 und 2 gemäß Art. 4 und 5 der Verordnung (EG) 1774/2002 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr. L 273 vom 10.10.2002, S 1), ausgenommen Gülle im Sinne der Verordnung (EG) 1774/2002;
+  - ii) Material der Kategorien 1 und 2 gemäß Art.4 und 5 der Verordnung (EG) 1774/2002 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr.L273 vom 10.10.2002,S 1), ausgenommen Gülle und Magen- und Darminhalt gemäß Art.5 Abs.1 lit.a der Verordnung (EG) 1774/2002;
 
-iii) Stoffe, die in einer Verordnung gemäß § 17 des Pflanzenschutzmittelgesetzes 1997 angeführt sind;
+iii) Stoffe, die in einer Verordnung gemäß §17 des Pflanzenschutzmittelgesetzes1997 angeführt sind;
 
 - - chemisch behandeltes Holz;
 
