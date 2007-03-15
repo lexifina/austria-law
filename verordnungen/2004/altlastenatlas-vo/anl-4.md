@@ -78,17 +78,17 @@ Gemeinde: Attnang-Puchheim
 
 Katastralgemeinde: Attnang-Puchheim (50303)
 
-Grundstücksnummern: 2320/2, 2320/6, 2404, 2405,
+Grundstücksnummern: 2320/6, 2320/8, 2405, 2408, 2411,
 
-2408
+2412, 2420/1, 2420/2, 2420/3
 
 Gemeinde: Redlham
 
 Katastralgemeinde: Redlham (50212)
 
-Grundstücksnummern: 3206, 3207, 3208, 3209, 3210,
+Grundstücksnummern: 3202/2, 3203, 3205, 3206, 3207, 3208,
 
-3211, 3213, 3217, 3218, 3219
+3209, 3210, 3211, 3212, 3213, 3217
 
 ____________________________________________________________________
 
@@ -100,11 +100,13 @@ Datum der Altlastausweisung: 1.3.1990
 
 ____________________________________________________________________
 
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 13.5.1990
+Datum der
+
+Prioritätenklassifizierung: 15.3.2007
 
 ____________________________________________________________________
 
@@ -908,7 +910,7 @@ Gemeinde: Bad Ischl
 
 Katastralgemeinde: Ahorn (42001)
 
-Grundstücksnummern: 360, 361/1
+Grundstücksnummern: 360
 
 ____________________________________________________________________
 
@@ -920,11 +922,13 @@ Datum der Altlastausweisung: 25.1.1996
 
 ____________________________________________________________________
 
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 6.1.1998
+Datum der
+
+Prioritätenklassifizierung: 15.3.2007
 
 ____________________________________________________________________
 
@@ -1342,7 +1346,7 @@ Gemeinde: Ried im Innkreis
 
 Katastralgemeinde: Ried im Innkreis (46149)
 
-Grundstücksnummern: 646/9, 646/10, 646/11, 646/12
+Grundstücksnummern: 646/1
 
 ____________________________________________________________________
 
@@ -1354,11 +1358,13 @@ Datum der Altlastausweisung: 24.8.1998
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: saniert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 19.2.1999
+Datum der
+
+Prioritätenklassifizierung: 15.3.2007
 
 ____________________________________________________________________
 
