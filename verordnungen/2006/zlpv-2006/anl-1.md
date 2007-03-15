@@ -790,7 +790,7 @@ JAR-FCL 1.015 Gleichstellung von Lizenzen, Berechtigungen, Anerkennungen, Genehm
 
 JAR-FCL 1.016 Erleichterungen für Inhaber von Lizenzen, die von Nicht-JAA-Mitgliedstaaten erteilt wurden
 
-(a) Ein Bewerber für eine JAR-FCL-Lizenz (A) oder eine JAR-FCL-Lizenz mit Instrumentenflugberechtigung (Instrument Rating/IR(A)), soweit zutreffend, der bereits im Besitz einer mindestens gleichwertigen, von einem Nicht-JAA-Mitgliedstaat gemäß ICAO Anhang 1 erteilten Lizenz ist, muss alle Bestimmungen der JAR-FCL erfüllen; die Anforderungen an die Dauer der Ausbildung, Anzahl der Unterrichtsstunden der theoretischen sowie der praktischen Ausbildung können jedoch geringer sein. Erleichterungen können von der zuständigen Behörde gewährt werden, sofern die Sicherheit der Luftfahrt gewährleistet ist.
+(a) Ein Bewerber für eine JAR-FCL-Lizenz (A) oder eine JAR-FCL-Lizenz mit Instrumentenflugberechtigung (Instrument Rating/IR (A)), soweit zutreffend, der bereits im Besitz einer mindestens gleichwertigen, von einem Nicht-JAA-Mitgliedstaat gemäß ICAO Anhang 1 erteilten Lizenz ist, muss alle Bestimmungen der JAR-FCL erfüllen; die Anforderungen an die Dauer der Ausbildung, Anzahl der Unterrichtsstunden der theoretischen sowie der praktischen Ausbildung können jedoch geringer sein. Erleichterungen können von der zuständigen Behörde gewährt werden, sofern die Sicherheit der Luftfahrt gewährleistet ist und dies vom Antragsteller beziehungsweise von der ihn ausbildenden berechtigten Zivilluftfahrerschule gegenüber der zuständigen Behörde vor Beginn der Ausbildung dargelegt wurde.
 
 (b) Der Inhaber einer gemäß ICAO Anhang 1 erteilten ATPL(A), der die Anforderungen an die Flugerfahrung von 1500 Stunden als verantwortlicher Pilot oder Kopilot auf Flugzeugen mit zwei Piloten gemäß Anhang 1 zu JAR-FCL 1.015 erfüllt, kann von der Forderung befreit werden, sich vor der theoretischen und praktischen Prüfung einer genehmigten Ausbildung zu unterziehen, vorausgesetzt, dass seine Lizenz eine gültige Musterberechtigung für Flugzeuge mit zwei Piloten für das in der praktischen Prüfung zum Erwerb der ATPL(A) zu verwendende Flugzeug beinhaltet.
 
@@ -6012,17 +6012,17 @@ JAR-FCL 1.245 Klassen- und Musterberechtigungen - Gültigkeit, Verlängerung und
 
 (Siehe Anhang 1 bis 3 zu JAR-FCL 1.240)
 
-(a) Klassenberechtigungen und Musterberechtigungen für
+(a) Musterberechtigungen und Klassenberechtigungen für
 
 mehrmotorige Flugzeuge - Gültigkeit
 
-Die Gültigkeit von Klassen und Musterberechtigungen für mehrmotorige Flugzeuge beträgt ein Jahr, beginnend mit dem Ausstellungsdatum oder, bei einer Verlängerung der Berechtigung innerhalb der Gültigkeitsdauer, mit dem Ablauf der Gültigkeitsdauer.
+Die Gültigkeit von Musterberechtigungen und Klassenberechtigungen für mehrmotorige Flugzeuge beträgt ein Jahr, beginnend mit dem Ausstellungsdatum oder, bei einer Verlängerung der Berechtigung innerhalb der Gültigkeitsdauer, mit dem Ablauf der Gültigkeitsdauer.
 
-(b) Klassenberechtigungen und Musterberechtigungen für
+(b) Musterberechtigungen und Klassenberechtigungen für
 
-mehrmotorige Flugzeuge –Verlängerung
+mehrmotorige Flugzeuge - Verlängerung
 
-Für die Verlängerung von Klassen -berechtigungen und Musterberechtigungen für mehrmotorige Flugzeuge hat der Inhaber folgendes nachzuweisen:
+Für die Verlängerung von Musterberechtigungen und Klassenberechtigungen für mehrmotorige Flugzeuge hat der Inhaber folgendes nachzuweisen:
 
 (1) eine Befähigungsüberprüfung gemäß Anhang 1 zu JAR-FCL 1.240 auf einem Flugzeug der/des entsprechenden Klasse/Musters innerhalb der letzten drei Monate vor Ablauf der Gültigkeitsdauer der Berechtigung; und
 
@@ -7296,7 +7296,7 @@ JAR-FCL 1.355 FI(A) - Verlängerung und Erneuerung
 
 (a) Für die Verlängerung einer Lehrberechtigung (FI(A)) hat der Inhaber zwei der folgenden drei Voraussetzungen zu erfüllen:
 
-(1) Mindestens 100 Stunden Flugausbildungstätigkeit als FI, CRI, IRI oder als Prüfer auf Flugzeugen während der Gültigkeitsdauer der Berechtigung, darin enthalten mindestens 30 Stunden Flugausbildungstätigkeit während der letzten zwölf Monate vor Ablauf der Gültigkeitsdauer der Lehrberechtigung. Soll sich die Verlängerung der Lehrberechtigung auf die Lehrberechtigung für Instrumentenflug (IR) erstrecken, müssen von diesen 30 Stunden mindestens zehn Stunden Instrumentenflugausbildungstätigkeit sein;
+(1) Mindestens 50 Stunden Flugausbildungstätigkeit als FI, CRI,IRI oder als Prüfer auf Flugzeugen während der Gültigkeitsdauer der Berechtigung, darin enthalten mindestens 15 Stunden Flugausbildungstätigkeit während der letzten zwölf Monate vor Ablauf der Gültigkeitsdauer der Lehrberechtigung (FI). Soll sich die Verlängerung der Lehrberechtigung auf die Lehrberechtigung für Instrumentenflug (IR) erstrecken, müssen von diesen 15 Stunden mindestens zehn Stunden Instrumentenflugausbildungstätigkeit sein.
 
 (2) Teilnahme an einem von der zuständigen Behörde genehmigten FI-Fortbildungslehrgang innerhalb der Gültigkeitsdauer der Lehrberechtigung;
 

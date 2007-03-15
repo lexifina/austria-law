@@ -312,13 +312,7 @@ Wenn in ein Tauglichkeitszeugnisses mehr als nur eine Einschränkung einzutragen
 
 Anhang 1 zu JAR-FCL 3.100
 
-Einschränkungen des flugmedizinischen Tauglichkeitszeugnisses
-
-(Anm.: Zeichen nicht darstellbar)
-
-EINSCHRÄNKUNGEN, BEDINGUNGEN; ÄNDERUNGEN EINZUTRAGEN IN EIN
-
-FLUGMEDIZINISCHES TAUGLICHKEITSZEUGNIS
+Einschränkungen; Bedingungen und Abweichungen, die in das Tauglichkeitszeugnis einzutragen sind:
 
 ____________________________________________________________________
 
@@ -328,7 +322,7 @@ ABWEICHUNGEN VON VON
 
 ____________________________________________________________________
 
-TML GÜLTIG NUR FÜR..... MONATE AME/AMC/AMS AMS
+TML GÜLTIG NUR FÜR....... MONATE AME/AMC/AMS AMS
 
 ____________________________________________________________________
 
@@ -366,7 +360,7 @@ ____________________________________________________________________
 
 OML GÜLTIG ALS ODER MIT AMS AMS
 
-QUALIFIZIERTEM KOPILOTEN
+QUALFIZIERTEM KOPILOTEN
 
 ____________________________________________________________________
 
@@ -374,11 +368,13 @@ OCL GÜLTIG NUR ALS KOPILOT AMS AMS
 
 ____________________________________________________________________
 
-OSL GÜLTIG NUR MIT
+OSL GÜLTIG NUR MIT AMS AMS
 
-SICHERHEITSPILOT UND IN EINEM
+SICHERHEITSPILOT UND IN
 
-LUFTFAHRZEUG MIT DOPPELSTEUER
+EINEM LUFTFAHRZEUG MIT
+
+DOPPELSTEUER
 
 ____________________________________________________________________
 
@@ -400,13 +396,13 @@ ____________________________________________________________________
 
 AHL GÜLTIG NUR MIT GENEHMIGTEN AMS AMS
 
-HANDSTEUERUNGSKONTROLLEN DES
+HANDSTEURUNGSKONTROLLEN DES
 
 LUFTFAHRZEUGES
 
 ____________________________________________________________________
 
-AGL GÜLTIG NUR MIT GENEHMIGTEN AMS AMS
+AGL GÜLTIG NUR MIT GENEHMIGTEM AMS AMS
 
 AUGENSCHUTZ
 
@@ -436,7 +432,7 @@ DURCH DIE AMS MÖGLICH
 
 ____________________________________________________________________
 
-RXO ABKLÄRUNG DURCH EINEN AMS AMS
+RXO ABKLÄRUNG DURCH EINEN AME/AMC/AMS AMS
 
 AUGENFACHARZT ERFORDERLICH
 
@@ -1062,7 +1058,7 @@ JAR FCL 3.300 Blut und Blutbildung (Hämatologie)
 
 (a) Ein Bewerber oder Inhaber eines Tauglichkeitszeugnisses der Klasse 2 muss frei von allen hämatologischen Erkrankungen sein, welche die sichere Ausübung der mit der betreffenden Lizenz verbundenen Berechtigungen beinträchtigen können.
 
-(b) Der Hämoglobinwert muss bei jeder flugmedizinischen Untersuchung untersucht werden. In Fällen einer signifikanten Anämie mit einem Hämatokrit unter 32% muss der Proband als untauglich beurteilt werden (siehe Ziffer 1 des Anhanges 5 zu Unterabschnitt C).
+(b) Der Hämoglobinwert muss bei der Erstuntersuchung und wenn klinisch indiziert untersucht werden. In Fällen einer signifikanten Anämie mit einem Hämatokrit unter 32% muss der Proband als untauglich beurteilt werden (siehe Ziffer 1 des Anhanges 5 zu Unterabschnitt C).
 
 (c) Bewerber mit einer Sichelzellerkrankung des Blutes müssen als flugmedizinisch untauglich beurteilt werden (siehe Ziffer 1 Anhanges 5 zu Unterabschnitt C).
 
