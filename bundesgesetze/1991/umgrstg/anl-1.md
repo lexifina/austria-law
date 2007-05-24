@@ -59,3 +59,5 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 10. Artikel V und Artikel VI sind auch dann anzuwenden, wenn kein Teilbetrieb im Sinne des § 12 Abs. 2 Z 2 vorliegt und die Übertragung im Zusammenhang mit gesetzlichen Unvereinbarkeitsvorschriften erfolgt. Dies gilt für Umgründungen, die nach dem 31. Dezember 2004 beschlossen oder vertraglich unterfertigt werden.
 
 - 11. Die §§ 3, 5, 7 bis 9, 12 bis 20, 23, 25, 27, 30, 33, 34, 38d und 44, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005, sind auf Umgründungen anzuwenden, bei denen die Beschlüsse oder Verträge nach dem 31. Jänner 2006 bei dem zuständigen Firmenbuchgericht zur Eintragung angemeldet oder bei dem zuständigen Finanzamt gemeldet werden.
+
+- 12. Die §§ 5, 18, 20, 36 und 37, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007, sind auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 2006 zu Grunde liegt.

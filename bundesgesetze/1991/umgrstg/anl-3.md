@@ -1,147 +1,131 @@
-Anlage
+### Anlage
 
-(zu Art. I, II, III und VI)
+### (zu Art. I, II, III und VI)
 
-Gesellschaften im Sinne des Artikels 3 der Richtlinie 90/434/EWG ABl. Nr. L 225 vom 20.8.1990 S 1) über das gemeinsame Steuersystem für Fusionen, Spaltungen, die Einbringung von Unternehmensteilen und den Austausch von Anteilen, die Gesellschaften verschiedener Mitgliedstaaten betreffen, idF der Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik (ABl. Nr. L 236 vom 23.9.2003 S 33)
+Gesellschaften im Sinne des Artikels 3 der Richtlinie 90/434/EWG (ABl. Nr. L 225 vom 20.08.1990 S. 1) über das gemeinsame Steuersystem für Fusionen, Spaltungen, die Einbringung von Unternehmensteilen und den Austausch von Anteilen, die Gesellschaften verschiedener Mitgliedstaaten betreffen, in der Fassung der Richtlinie 2006/98/EG (ABl. Nr. L 363 vom 20.12.2006 S. 129), der Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik (ABl. Nr. L 236 vom 23.09.2003 S. 33) und der Akte über die Bedingungen des Beitritts der Bulgarischen Republik und Rumäniens (ABl. Nr. L 157 vom 21.06.2005 S. 203).
 
 Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellschaft, die
 
 - 1. eine der angeführten Formen aufweist:
 
-  - a) Die Gesellschaften belgischen Rechts mit der Bezeichnung:
+  - a) Die gemäß der Verordnung (EG) Nr. 2157/2001 des Rates vom 8. Oktober 2001 über das Statut der Europäischen Gesellschaft (SE) und der Richtlinie 2001/86/EG des Rates vom 8. Oktober 2001 zur Ergänzung des Statuts der Europäischen Gesellschaft hinsichtlich der Beteiligung der Arbeitnehmer gegründeten Gesellschaften sowie die gemäß der Verordnung (EG) Nr. 1435/2003 des Rates vom 22. Juli 2003 über das Statut der Europäischen Genossenschaft (SCE) und der Richtlinie 2003/72/EG des Rates vom 22. Juli 2003 zur Ergänzung des Statuts der Europäischen Genossenschaft hinsichtlich der Beteiligung der Arbeitnehmer gegründeten Genossenschaften;
 
-naamloze vennootschap/societe anonyme, commenditaire vennootschap op aandelen/societe en commandite par actions, besloten vennootschap mit beperkte aansprakelijkheid/societe privee a responsabilite limitiee sowie öffentlich-rechtliche Körperschaften, deren Tätigkeit unter das Privatrecht fällt;
+  - b) die Gesellschaften belgischen Rechts mit der Bezeichnung „société anonyme“/„naamloze vennootschap“, „société en commandite par actions“/„commanditaire vennootschap op aandelen“, „société privée à responsabilité limitée“/„besloten vennootschap met beperkte aansprakelijkheid“, „société coopérative à responsabilité limitée“/„coöperatieve vennootschap met beperkte aansprakelijkheid“, „société coopérative à responsabilité illimitée“/„coöperatieve vennootschap met onbeperkte aansprakelijkheid“, „société en nom collectif“/„vennootschap onder firma“, „société en commandite simple“/„gewone commanditaire vennootschap“, öffentliche Unternehmen, die eine der genannten Rechtsformen angenommen haben und andere nach belgischem Recht gegründete Gesellschaften, die der belgischen Körperschaftsteuer unterliegen;
 
-  - b) die Gesellschaften dänischen Rechts mit der Bezeichnung:
+  - c) die Gesellschaften tschechischen Rechts mit der Bezeichnung „akciová společnost“, „společnost s ručením omezeným“;
 
-aktieselskab, anpartsselskab;
+  - d) die Gesellschaften dänischen Rechts mit der Bezeichnung „aktieselskab“ und „anpartsselskab“; weitere nach dem Körperschaftsteuergesetz steuerpflichtige Unternehmen, soweit ihr steuerbarer Gewinn nach den allgemeinen steuerrechtlichen Bestimmungen für „aktieselskaber“ ermittelt und besteuert wird;
 
-  - c) die Gesellschaften deutschen Rechts mit der Bezeichnung:
+  - e) die Gesellschaften deutschen Rechts mit der Bezeichnung „Aktiengesellschaft“, „Kommanditgesellschaft auf Aktien“, „Gesellschaft mit beschränkter Haftung“, „Versicherungsverein auf Gegenseitigkeit“, „Erwerbs- und Wirtschaftsgenossenschaft“, „Betriebe gewerblicher Art von juristischen Personen des öffentlichen Rechts“ und andere nach deutschem Recht gegründete Gesellschaften, die der deutschen Körperschaftsteuer unterliegen;
 
-Aktiengesellschaft, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung, bergrechtliche Gewerkschaft;
+  - f) die Gesellschaften estnischen Rechts mit der Bezeichnung „täisühing“, „usaldusühing“, „osaühing“, „aktsiaselts“, „tulundusühistu“;
 
-  - d) die Gesellschaften griechischen Rechts mit der Bezeichnung „(Anm.: Zeichen nicht darstellbar);
+  - g) die Gesellschaften griechischen Rechts mit der Bezeichnung „ανώνυμη εταιρεία“, „εταιρεία περισμένης ευθύνης (Ε.Π.Ε.)“;
 
-  - e) die Gesellschaften spanischen Rechts mit der Bezeichnung:
+  - h) die Gesellschaften spanischen Rechts mit der Bezeichnung „sociedad anónima“, „sociedad comanditaria por acciones“ und „sociedad de responsabilidad limitada“ sowie die öffentlich-rechtlichen Körperschaften, deren Tätigkeit unter das Privatrecht fällt;
 
-sociedad amonima, sociedad comanditaria por acciones, sociedad de responsabilidad limitada sowie öffentlich-rechtliche Körperschaften, deren Tätigkeit unter das Privatrecht fällt;
+  - i) die Gesellschaften französischen Rechts mit der Bezeichnung „société anonyme“, „société en commandite par actions“ und „société à responsabilité limitée“, „sociétés par actions simplifiées“, „sociétés d“assurances mutuelles“, „caisses d“épargne et de prévoyance“, „sociétés civiles“, die automatisch der Körperschaftsteuer unterliegen, „coopératives“, „unions de coopératives“, die öffentlichen Industrie- und Handelsbetriebe und unternehmen und andere nach französischem Recht gegründete Gesellschaften, die der französischen Körperschaftsteuer unterliegen;
 
-  - f) die Gesellschaften französischen Rechts mit der Bezeichnung:
+  - j) nach irischem Recht gegründete oder eingetragene Gesellschaften, gemäß dem Industrial and Provident Societies Act eingetragene Körperschaften, gemäß den Building Societies Acts gegründete „building societies“ und „trustee savings banks“ im Sinne des Trustee Savings Banks Act von 1989;
 
-societe anonyme, societe en commandite par actions, societe a responsabilite limitiee sowie die staatlichen Industrie- und Handelsbetriebe und -unternehmen;
+  - k) die Gesellschaften italienischen Rechts mit der Bezeichnung „società per azioni“, „società in accomandita per azioni“, „società a responsabilità limitata“, „società cooperative“, „società di mutua assicurazione“ sowie öffentliche und private Körperschaften, deren Tätigkeit ganz oder überwiegend handelsgewerblicher Art ist;
 
-  - g) die Gesellschaften irischen Rechts mit der Bezeichnung:
+  - l) die nach zyprischem Recht gegründeten Gesellschaften „εταιρείες“ gemäß der Begriffsbestimmung in den Einkommensteuergesetzen;
 
-public companies limited by shares or by guarantee, private companies limited by shares or by guarantee, gemäß den Industrial and Provident Societies Acts eingetragene Einrichtungen oder gemäß den Building Societies Acts eingetragene „building societies“;
+  - m) die Gesellschaften lettischen Rechts mit der Bezeichnung „akciju sabiedrība“, „sabiedrība ar ierobežotu atbildību“;
 
-  - h) die Gesellschaften italienischen Rechts mit der Bezeichnung:
+  - n) die nach litauischem Recht gegründeten Gesellschaften;
 
-societa per azioni, societa in accomandita per azioni, societa a responsabilita limitata sowie die staatlichen und privaten Industrie- und Handelsunternehmen;
+  - o) die Gesellschaften luxemburgischen Rechts mit der Bezeichnung „société anonyme“, „société en commandite paractions“, ‚société à responsabilité limitée“, ‚société coopérative“, ‚société coopérative organisée comme une société anonyme“, „association d“assurances mutuelles“, „association d’épargne-pension“, ‚“entreprise de nature commerciale“, „industrielle ou minière de l’État“, „des communes“, „des syndicats de communes“, „des établissements publics et des autres personnes morales de droit public“ sowie andere nach luxemburgischem Recht gegründete Gesellschaften, die der luxemburgischen Körperschaftsteuer unterliegen;
 
-  - i) die Gesellschaften luxemburgischen Rechts mit der Bezeichnung: societe anonyme, societe en commandite par actions, societe a responsabilite limitiee;
+  - p) die Gesellschaften ungarischen Rechts mit der Bezeichnung „közkereseti társaság“, ‚“betéti társaság“, „közös vállalat“, „korlátolt felelősségű társaság“, „részvénytársaság“, „egyesülés“, „közhasznú társaság“, „szövetkezet“;
 
-  - j) die Gesellschaften niederländischen Rechts mit der Bezeichnung: naamloze vennootschap, besloten vennootschap met beperkte aansprakelijhkeid;
+  - q) die Gesellschaften maltesischen Rechts mit der Bezeichnung „Kumpaniji ta Responsabilita“‚ “Limitata“, „Soċjetajiet en commandite li l-kapital tagħhom maqsum f“azzjonijiet“;
 
-  - k) die Gesellschaften portugiesischen Rechts in Form von Handelsgesellschaften oder zivilrechtlichen Handelsgesellschaften oder andere nach portugiesischem Recht gegründete juristische Personen, die Industrie- und Handelsunternehmen sind;
+  - r) die Gesellschaften niederländischen Rechts mit der Bezeichnung „naamloze vennnootschap“, „besloten vennootschap met beperkte aansprakelijkheid“, „open commanditaire vennootschap“, „coöperatie“, „onderlinge waarborgmaatschappij“, „fonds voor gemene rekening“, „vereniging op coöperatieve grondslag“ und „vereniging welke op onderlinge grondslag als verzekeraar of kredietinstelling optreedt“ sowie andere nach niederländischem Recht gegründete Gesellschaften, die der niederländischen Körperschaftsteuer unterliegen;
 
-  - l) die nach dem Recht des Vereinigten Königreichs gegründeten Gesellschaften;
+  - s) die Gesellschaften österreichischen Rechts mit der Bezeichnung „Aktiengesellschaft“, „Gesellschaft mit beschränkter Haftung“, „Erwerbs- und Wirtschaftsgenossenschaft“;
 
-  - m) die Gesellschaften österreichischen Rechts mit der Bezeichnung: Aktiengesellschaft, Gesellschaft mit beschränkter Haftung;
+  - t) die Gesellschaften polnischen Rechts mit der Bezeichnung „spółka akcyjna“, „spółka z ograniczoną odpowiedzialnością“;
 
-  - n) die Gesellschaften finnischen Rechts mit der Bezeichnung:
+  - u) die nach portugiesischem Recht gegründeten Handelsgesellschaften und zivilrechtlichen Handelsgesellschaften sowie andere nach portugiesischem Recht gegründete juristische Personen, die Industrie- oder Handelsunternehmen sind;
 
-osakeyhtiö/aktiebolag, osuuskunta/andelslag, säästöpankki/sparbank und vakuutusyhtiö/försäkringsbolag;
+  - v) die Gesellschaften slowenischen Rechts mit der Bezeichnung „delniška družba“, „komanditna družba“, „družba z omejeno odgovornostjo“;
 
-  - o) die Gesellschaften schwedischen Rechts mit der Bezeichnung:
+  - w) die Gesellschaften slowakischen Rechts mit der Bezeichnung „akciová spoločnosť“‚ „spoločnost s ručením obmedzeným“, „komanditná spoločnosť“;
 
-aktiebolag, bankaktiebolag, försäkringsaktiebolag;
+  - x) die Gesellschaften finnischen Rechts mit der Bezeichnung „osakeyhtiö“/„aktiebolag“, „osuuskunta“/„andelslag“, „säästöpankki“/„sparbank“ und „vakuutusyhtiö“/„försäkringsbolag“;
 
-  - p) Gesellschaften tschechischen Rechts mit der Bezeichnung:
+  - y) die Gesellschaften schwedischen Rechts mit der Bezeichnung „aktiebolag“, „försäkringsaktiebolag“, „ekonomiska föreningar“, „sparbank“, „ömsesidiga försäkringsbolag“;
 
-„akciova spolecnost“, „spolecnost s rucenim omezenym;
+  - z) die nach dem Recht des Vereinigten Königreichs gegründeten Gesellschaften;
 
-  - q) Gesellschaften estnischen Rechts mit der Bezeichnung:
+  - aa) Gesellschaften bulgarischen Rechts mit der Bezeichnung „събирателнот дрүҗество“, „қомандитното дрүҗество“, дрүҗеството с ограничена отговорност“, „акционерното дрүҗество“ „қомандитното дрүҗество с акции“, неперсонифицирано дрүҗество“ кооперации“, „кооперативни съюзи“, „държавни предприятия“, die nach bulgarischem Recht gegründet wurden und gewerbliche Tätigkeiten ausüben;
 
-„täisühing“, „usaldusühing“, „osaühing“, „aktsiaselts“, „tulundusühistu“;
+  - ab) Gesellschaften rumänischen Rechts mit der Bezeichnung „societăţi pe acţiuni“, „societăţi în comandită pe acţiuni“, „societăţi cu răspundere limitată“;
 
-  - r) Gesellschaften zyprischen Rechts mit der Bezeichnung:
+- 2. nach dem Steuerrecht eines Mitgliedstaats der Europäischen Gemeinschaft als in diesem Staat ansässig und nicht auf Grund eines Doppelbesteuerungsabkommens mit einem dritten Staat als außerhalb der Gemeinschaft ansässig anzusehen ist und
 
-„(Anm.: Zeichen nicht darstellbar)“ im Sinne der Einkommensteuergesetze;
+- 3. ohne Wahlmöglichkeit einer der nachstehenden Steuern
 
-  - s) Gesellschaften lettischen Rechts mit der Bezeichnung:
+  - — vennootschapsbelasting/impôt des sociétés in Belgien,
 
-„akciju sabiedriba“, „sabiedriba ar ieobezotu atbildibu“;
+  - — selskabsskat in Dänemark,
 
-  - t) Gesellschaften litauischen Rechts;
+  - — Körperschaftsteuer in Deutschland,
 
-  - u) Gesellschaften ungarischen Rechts mit der Bezeichnung:
+  - — φόρος εισοδήματος νομικών προσώπων κερδοσκοπικού χαρακτήρα in Griechenland
 
-„közkereseti tarsasag“, „beteti tarsasag“, „közös vallalat“, „korlatolt felelössegü tarsasag“, „reszvenytarsasag“, „egyesüles“, „közhasznu tarsasag“, „szövetkezet“;
+  - — impuesto sobre sociedades in Spanien,
 
-  - v) Gesellschaften maltesischen Rechts mit der Bezeichnung:
+  - — impôt sur les sociétés in Frankreich,
 
-„Kumpaniji ta’ Responsabilita’ Limitata“, „Socjetajiet en commandite li l-kapital taghhom maqsum f’azzjonijiet”;
+  - — corporation tax in Irland,
 
-  - w) Gesellschaften polnischen Rechts mit der Bezeichnung:
+  - — imposta sul reddito delle società in Italien,
 
-„spolka akcyjna”, „spolka Z ograniczona odpowiedzialnoscia“;
+  - — impôt sur le revenu des collectivités in Luxemburg,
 
-  - x) Gesellschaften slowenischen Rechts mit der Bezeichnung:
+  - — vennootschapsbelasting in den Niederlanden,
 
-„delniska druzba“, „komanditna druzba“, „druzba Z omejeno odgovornostjo“;
+  - — imposto sobre o rendimento das pessoas colectivas in Portugal,
 
-  - y) Gesellschaften slowakischen Rechts mit der Bezeichnung:
+  - — corporation tax im Vereinigten Königreich,
 
-„akciova spolocnost“, „spolocnost’ s rucenim obmedzenym“, „verejna obchodna spolocnost“, „komanditna spolocnost“.
+  - — Körperschaftsteuer in Österreich,
 
-- 2. nach dem Steuerrecht eines Mitgliedstaats der Europäischen Gemeinschaften als in diesem Staat ansässig und nicht auf Grund eines Doppelbesteuerungsabkommens mit einem dritten Staat als außerhalb der Gemeinschaft ansässig anzusehen ist und
+  - — yhteisöjen tulovero/inkomstskatten för samfund in Finnland,
 
-- 3. ohne Wahlmöglichkeit einer der nachstehenden Steuern – vennootschapsbelasting/impot des societes in Belgien, – selskabsskat in Dänemark,
+  - — statlig inkomstskatt in Schweden,
 
-  - - Körperschaftsteuer in Deutschland,
+  - — Daň z příjmů právnických in der Tschechischen Republik,
 
-  - - (Anm.: Zeichen nicht darstellbar) in Griechenland,
+  - — Tulumaks in Estland,
 
-  - - impuesto sobre sociedades in Spanien,
+  - — φόρος Εισοδήματος in Zypern,
 
-  - - impot sur les societes in Frankreich,
+  - — uzņēmumu ienākuma nodoklis in Lettland,
 
-  - - corporation tax in Irland,
+  - — Pelno mokestis in Litauen,
 
-  - - imposta sul reddito delle persone giurdiche in Italien,
+  - — Társasági adó in Ungarn,
 
-  - - impot sur le revenu des collectivites in Luxemburg,
+  - — Taxxa fuq l-income in Malta,
 
-  - - vennootschapsbelasting in den Niederlanden,
+  - — Podatek dochodowy od osób prawnych in Polen,
 
-  - - imposto sobre o rendimento das pessoas colectivas in Portugal,
+  - — Davek od dobička pravnih oseb in Slowenien,
 
-  - - corporation tax im Vereinigten Königreich,
+  - — daň z príjmov právnických osôb in der Slowakei,
 
-  - - Körperschaftsteuer in Österreich,
+  - — корлоративен данък in Bulgarien,
 
-  - - Yhteisöjen tulovero/inkomstskatten för samfund in Finnland,
-
-  - - Statlig inkomstskatt in Schweden,
-
-  - - Dan Z prijmu pravnickych osob in der Tschechischen Republik,
-
-  - - Tulumaks in Estland,
-
-  - - (Anm.: Zeichen nicht darstellbar) in Zypern,
-
-  - - uznemumu ienäkuma nodoklis in Lettland,
-
-  - - Pelno mokestis in Litauen,
-
-  - - Tarsasagi ado in Ungarn,
-
-  - - Taxxa fuq l-income in Malta,
-
-  - - Podatek dochodowy od osob prawnych in Polen,
-
-  - - Davek od dobicka pravnih oseb in Slowenien,
-
-  - - dan Z prijmov pravnickych osob in der Slowakei
+  - — impozit pe profit in Rumänien
 
 oder irgendeiner Steuer, die eine dieser Steuern ersetzt, unterliegt, ohne davon befreit zu sein.
+
+Z 1 lit. a ist anzuwenden: soweit es sich um eine SE handelt, auf Umgründungen, wenn die zugrundeliegenden Beschlüsse nach dem 7. Oktober 2004 zustandegekommen sind, soweit es sich um eine SCE handelt, auf Umgründungen, wenn die zugrundeliegenden Beschlüsse nach dem 17. August 2006 zustandegekommen sind.
+
+Z 1 lit. c, f, l, m, n, p, q, t, v, w sind auf Umgründungen anzuwenden, wenn die zugrundeliegenden Beschlüsse nach dem 30. April 2004 zustandegekommen sind.
+
+Z 1 lit. aa und bb sind auf Umgründungen anzuwenden, wenn die zugrundliegenden Beschlüsse nach dem 31. Dezember 2006 zustandegekommen sind.
