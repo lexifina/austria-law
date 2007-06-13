@@ -1,10 +1,10 @@
 ### Anhang II
 
-### Überwachung
+## Überwachung
 
-### Teil A
+## Teil A
 
-## Zu analysierende Parameter
+Zu analysierende Parameter
 
 ### 1. Routinemäßige Kontrollen
 
@@ -150,9 +150,9 @@ Anmerkung 4: Bei Verwendung von Aluminiumverbindungen in der Wasseraufbereitung.
 
 Anmerkung 5: Bei Verwendung von Eisenverbindungen in der Wasseraufbereitung.
 
-### Teil B
+## Teil B
 
-### Untersuchungshäufigkeit
+Untersuchungshäufigkeit
 
 ### 1. Mindesthäufigkeit der Probenahmen und Analysen bei Wasser, das aus einem Verteilungsnetz oder einem Tankfahrzeug bereitgestellt oder in einem Lebensmittelbetrieb verwendet wird.
 
@@ -160,7 +160,7 @@ Bei der Probenahme und der Beurteilung der Probe sind die verschiedenen Stufen d
 
 | Menge des abgegebenen Wassers in m3 pro Tag (Anmerkung 1) | Routinemäßige Kontrollen Anzahl der Proben pro Jahr (Anmerkung 2) | Umfassende Kontrollen (Volluntersuchung) Anzahl der Proben pro Jahr |
 
-| ≤ 10 | – | 1 (Anmerkung 3 und 4) |
+| ≤ 10 | – | 1 (Anmerkung 3, 4 und 6) |
 
 | 10 bis ≤ 100 | 1 | 1 (Anmerkung 4) |
 
@@ -180,17 +180,17 @@ Anmerkung 1: Die Mengen werden als Mittelwerte über ein Jahr hinweg berechnet. 
 
 Anmerkung 2: Die Anzahl der Proben in der Tabelle kann für die verschiedenen Parameter in Anhang I – ausgenommen Wasserversorgungsanlagen, die ≤ 100 m3 Wasser pro Tag abgeben – von der zuständigen Behörde verringert werden, wenn
 
-– die Werte der in einem Zeitraum von mindestens zwei aufeinander folgenden Jahren durchgeführten Probenahmen konstant und erheblich besser als die in Anhang I angeführten Parameterwerte sind und
+– die Werte der in einem Zeitraum von mindestens zwei aufeinander folgenden Jahren durchgeführten Probenahmen konstant und erheblich besser als die in Anhang I angeführten Parameterwerte sind und – sich voraussichtlich kein Faktor negativ auf die Wasserqualität auswirken wird.
 
-– sich voraussichtlich kein Faktor negativ auf die Wasserqualität auswirken wird.
+Die Mindesthäufigkeit darf nicht weniger als 50% der in der Tabelle genannten Anzahl der Proben betragen.
 
-Die Mindesthäufigkeit darf nicht weniger als 50 % der in der Tabelle genannten Anzahl der Proben betragen.
-
-Anmerkung 3: Für nicht desinfiziertes Wasser, das nicht von Oberflächenwasser stammt oder von Oberflächenwasser beeinflusst wird und entsprechend den Bestimmungen des § 3 Abs. 2 dieser Verordnung ausschließlich zur Reinigung und im Zuge von Desinfektionsverfahren (zB Nachspülung) verwendet wird, gilt ein auf die mikrobiologischen Parameter des Anhangs II Teil A reduzierter Untersuchungsumfang.
+Anmerkung 3: Für nicht desinfiziertes Wasser, das nicht von Oberflächenwasser stammt oder von Oberflächenwasser beeinflusst wird und entsprechend den Bestimmungen des § 3 Abs. 2 dieser Verordnung ausschließlich zur Reinigung oder im Zuge von Desinfektionsverfahren (zB Nachspülung) verwendet wird, gilt ein auf die mikrobiologischen Parameter des Anhangs II Teil A reduzierter Untersuchungsumfang.
 
 Anmerkung 4: Es gilt der Untersuchungsumfang gemäß Teil A Z 3. Bei Neuerschließung sind vom Betreiber zusätzlich jene Parameter einzubeziehen, die nachteiligen Einfluss auf die Beschaffenheit des Wassers haben können.
 
 Anmerkung 5: Die Untersuchung auf Radioaktivität gilt nur für die fix vorgegebenen Untersuchungshäufigkeiten.
+
+Anmerkung 6: Wird weniger als 10 m³ Wasser pro Tag aus einer Wasserversorgungsanlage gemäß den Bestimmungen des § 3 Abs. 2 entnommen und wird aufgrund einer Untersuchung gemäß § 5 Z 2 festgestellt, dass das Wasser den Anforderungen dieser Verordnung entspricht, gilt ein Untersuchungsintervall von drei Jahren.
 
 ### 2. Mindesthäufigkeit der Probenahmen und Analysen bei Wasser, das dazu bestimmt ist, in Flaschen oder anderen Behältnissen in Verkehr gebracht zu werden, am Punkt der Abfüllung.
 
