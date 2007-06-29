@@ -1562,836 +1562,432 @@ ____________________________________________________________________
 
 ____________________________________________________________________
 
-2.1. Zwiebel Allium Vm, Z, S 1,00 0,50
+2.1. Zwiebel, Allium cepa L., Vm, Z, S 1,00 0,50
 
-cepa L.,
-
-Allium
-
-cepa
+Schalotte Allium cepa
 
 ____________________________________________________________________
 
-2.2. Porree Allium Vm, Z, S 0,50 0,10
+2.1.1. Zwiebel Allium cepa L., Vm, Z, S 1,00 0,50
 
-porrum L.,
-
-Allium
-
-porrum
+Cepa-Gruppe
 
 ____________________________________________________________________
 
-2.3. Kerbel Anthriscus Vm, Z, S 1,50 0,20
+2.1.2. Schalotte Allium cepa L., Vm, Z, S 1,00 0,50
 
-cerefolium
-
-(L.)
-
-Hoffm.,
-
-Anthriscus
-
-cerefolium
+Aggregatum-Gruppe
 
 ____________________________________________________________________
 
-2.4. Selle- Apium Vm, Z, S 0,03 0,01
+2.2. Winterhecken- Allium fistulosum L., Vm, Z, S 1,00 0,50
 
-rie graveolens
+zwiebel Allium fistulosum
+
+____________________________________________________________________
+
+2.3. Porree Allium porrum L., Vm, Z, S 0,50 0,10
+
+Allium porrum
+
+____________________________________________________________________
+
+2.4. Knoblauch Allium sativum L., Vm, Z, S 0,50 0,10
+
+Allium sativum
+
+____________________________________________________________________
+
+2.5. Schnittlauch Allium schoenoprasum Vm, Z, S 0,50 0,10
 
 L.,
 
-Apium
-
-graveolens
+Allium schoenoprasum
 
 ____________________________________________________________________
 
-2.5. Spargel Asparagus Vm, Z, S 0,50 0,10
+2.6. Kerbel Anthriscus cerefolium Vm, Z, S 1,50 0,20
 
-officina-
+(L.) Hoffm.,
 
-lis L.,
-
-Asparagus
-
-officina-
-
-lis
+Anthriscus cerefolium
 
 ____________________________________________________________________
 
-2.6. Rote Beta Vm, Z, S 1,50 0,50
+2.7. Sellerie Apium graveolens L., Vm, Z, S 0,03 0,01
 
-Rübe vulgaris
-
-L. var.
-
-conditiva
-
-Lef.,
-
-Beta
-
-vulgaris
-
-var.
-
-conditiva
+Apium graveolens
 
 ____________________________________________________________________
 
-2.7. Mangold Beta Vm, Z, S 1,50 0,50
-
-vulgaris
-
-L. var.
-
-vulgaris,
-
-Beta
-
-vulgaris
-
-var.
-
-vulgaris
-
-____________________________________________________________________
-
-2.8. Karfiol Brassica Vm, Z, S 0,15 0,04
-
-Blumen- oleracea
-
-kohl L. convar.
-
-botrytis
-
-(L.)
-
-Alef. var.
-
-botrytis
+2.8. Spargel Asparagus officinalis Vm, Z, S 0,50 0,10
 
 L.,
 
-Brassica
-
-oleracea
-
-convar.
-
-botrytis
-
-var.
-
-botrytis
+Asparagus officinalis
 
 ____________________________________________________________________
 
-2.9. Kohl Brassica Vm, Z, S 0,15 0,04
+2.9. Rote Rübe, Beta vulgaris L., Vm, Z, S 1,50 0,50
 
-(andere oleracea
-
-als L.
-
-Karfiol) Brassica
-
-oleracea
+Mangold Beta vulgaris
 
 ____________________________________________________________________
 
-2.9.1. Kohl- Brassica Vm, Z, S 0,15 0,04
+2.9.1. Rote Rübe Beta vulgaris L., Vm, Z, S 1,50 0,50
 
-rabi oleracea
-
-L. convar.
-
-acephala
-
-(DC.)
-
-Alef. var.
-
-gongy-
-
-lodes,
-
-Brassica
-
-oleracea
-
-convar.
-
-acephala
-
-var.
-
-gongy-
-
-lodes
+Beta vulgaris
 
 ____________________________________________________________________
 
-2.9.2. Kraus- Brassica Vm, Z, S 0,15 0,10
+2.9.2. Mangold Beta vulgaris L., Vm, Z, S 1,50 0,50
 
-kohl, oleracea
-
-Grün- L. convar.
-
-kohl acephala
-
-(DC.)
-
-Alef. var.
-
-sabellica
-
-L.,
-
-Brassica
-
-oleracea
-
-convar.
-
-acephala
-
-var.
-
-sabellica
+Beta vulgaris
 
 ____________________________________________________________________
 
-2.9.3. Brok- Brassica Vm, Z, S 0,15 0,10
+2.10. Kohlarten Brassica oleracea L., Vm, Z, S
 
-koli oleracea
-
-L. convar.
-
-botrytis
-
-(L.)
-
-Alef. var.
-
-cymosa
-
-Duch.,
-
-Brassica
-
-oleracea
-
-convar.
-
-botrytis
-
-var.
-
-cymosa
+Brassica oleracea
 
 ____________________________________________________________________
 
-2.9.4. Weiß- Brassica Vm, Z, S 0,15 0,10
+2.10.1 Karfiol, Brassica oleracea L., Vm, Z, S 0,15 0,04
 
-kraut, oleracea
-
-Weiß- L. convar.
-
-kohl capitata
-
-(L.)
-
-Alef. var.
-
-alba DC.,
-
-Brassica
-
-oleracea
-
-convar.
-
-capitata
-
-var. alba
+Blumenkohl Brassica oleracea
 
 ____________________________________________________________________
 
-2.9.5. Rot- Brassica Vm, Z, S 0,15 0,10
+2.10.2. Kohlrabi Brassica oleracea L., Vm, Z, S 0,15 0,04
 
-kraut, oleracea
-
-Rotkohl L. convar.
-
-capitata
-
-(L.)
-
-Alef. var.
-
-rubra DC.,
-
-Brassica
-
-oleracea
-
-convar.
-
-capitata
-
-var. rubra
+Brassica oleracea
 
 ____________________________________________________________________
 
-2.9.6. Wirsing, Brassica Vm, Z, S 0,15 0,10
+2.10.3. Krauskohl, Brassica oleracea L., Vm, Z, S 0,15 0,10
 
-Wirsing- oleracea
-
-kohl L. convar.
-
-capitata
-
-(L.)
-
-Alef. var.
-
-sabauda
-
-L.,
-
-Brassica
-
-oleracea
-
-convar.
-
-capitata
-
-var.
-
-sabauda
+Grünkohl Brassica oleracea
 
 ____________________________________________________________________
 
-2.9.7. Spros- Brassica Vm, Z, S 0,15 0,10
+2.10.4. Brokkoli Brassica oleracea L., Vm, Z, S 0,15 0,10
 
-senkohl, oleracea
-
-Rosen- (L.)
-
-kohl convar. oleracea
-
-var.
-
-gemmifera
-
-DC.,
-
-Brassica
-
-oleracea
-
-convar.
-
-oleracea
-
-var.
-
-gemmifera
+Brassica oleracea
 
 ____________________________________________________________________
 
-2.10. China- Brassica Vm, Z, S 0,25 0,10
+2.10.5. Weißkraut, Brassica oleracea L., Vm, Z, S 0,15 0,10
 
-kohl pekinensis
-
-(Lour.)
-
-Rupr.,
-
-Brassica
-
-pekinensis
+Weißkohl Brassica oleracea
 
 ____________________________________________________________________
 
-2.11. Stoppel- Brassica Vm, Z, S 1,50 0,20
+2.10.6. Rotkraut, Brassica oleracea L., Vm, Z, S 0,15 0,10
 
-rübe, rapa L.
-
-Herbst- var. rapa,
-
-rübe, Brassica
-
-Mairübe rapa var.
-
-rapa
+Rotkohl Brassica oleracea
 
 ____________________________________________________________________
 
-2.12. Paprika, Capsicum Vm, Z, S 0,03 0,01
+2.10.7. Wirsing, Brassica oleracea L., Vm, Z, S 0,15 0,10
 
-Pfeffe- annuum L.,
-
-roni Capsicum
-
-annuum
+Wirsingkohl Brassica oleracea
 
 ____________________________________________________________________
 
-2.13. Endivie, Cichorium Vm, Z, S 0,10 0,05
+2.10.8. Sprossenkohl, Brassica oleracea L., Vm, Z, S 0,15 0,10
 
-Winter- endivia
-
-endivie L., Cichorium
-
-endivia
+Rosenkohl Brassica oleracea
 
 ____________________________________________________________________
 
-2.14. Zicho- Cichorium Vm, Z, S 0,10 0,05
+2.11. Chinakohl, Brassica rapa L., Vm, Z, S
 
-rie intybus
+Stoppelrübe, Brassica rapa
 
-L.,
+Herbstrübe,
 
-Cichorium
-
-intybus
+Mairübe
 
 ____________________________________________________________________
 
-2.14.1. Gemüse-, Cichorium Vm, Z, S 0,10 0,05
+2.11.1. Chinakohl Brassica rapa L., Vm, Z, S 0,25 0,10
 
-Blatt- intybus L.
-
-zicho- (partim),
-
-rie Cichorium
-
-intybus
+Brassica rapa
 
 ____________________________________________________________________
 
-2.14.2. Wurzel-, Cichorium Vm, Z 0,10 0,05
+2.11.2. Stoppelrübe, Brassica rapa L., Vm, Z, S 1,50 0,20
 
-Indus- intybus L.
+Herbstrübe, Brassica rapa
 
-triezi- (partim),
-
-chorie Cichorium
-
-intybus
+Mairübe
 
 ____________________________________________________________________
 
-2.15. Wasser- Citrullus Vm, Z, S 0,30 0,10
+2.12. Paprika, Capsicum annuum L., Vm, Z, S 0,03 0,01
 
-melone lanatus
+Pfefferoni Capsicum annuum
 
-(Thunb.)
+____________________________________________________________________
 
-Matsum. et
+2.13. Endivie, Cichorium endivia L., Vm, Z, S 0,10 0,05
+
+Winterendivie Cichorium endivia
+
+____________________________________________________________________
+
+2.14. Zichorie Cichorium intybus L., Vm, Z, S 0,10 0,05
+
+Cichorium intybus
+
+____________________________________________________________________
+
+2.14.1. Gemüse-, Cichorium intybus L., Vm, Z, S 0,10 0,05
+
+Blattzichorie Cichorium intybus
+
+____________________________________________________________________
+
+2.14.2. Wurzel-, Cichorium intybus L., Vm, Z 0,10 0,05
+
+Industrie- Cichorium intybus
+
+zichorie
+
+____________________________________________________________________
+
+2.15. Wassermelone Citrullus lanatus Vm, Z, S 0,30 0,10
+
+(Thunb.) Matsum. et
 
 Nakai,
 
-Citrullus
-
-lanatus
+Citrullus lanatus
 
 ____________________________________________________________________
 
-2.16. Zucker- Cucumis Vm, Z, S 0,30 0,10
+2.16. Zuckermelone, Cucumis melo L., Vm, Z, S 0,30 0,10
 
-melone, melo L.,
-
-Melone Cucumis
-
-melo
+Melone Cucumis melo
 
 ____________________________________________________________________
 
-2.17. Gurke Cucumis Vm, Z, S 0,15 0,08
+2.17. Gurke Cucumis sativus L., Vm, Z, S 0,15 0,08
 
-sativus
-
-L.,
-
-Cucumis
-
-sativus
+Cucumis sativus
 
 ____________________________________________________________________
 
-2.18. Riesen- Cucurbita Vm, Z, S 0,30 0,10
-
-kürbis maxima
+2.18. Riesenkürbis Cucurbita maxima Vm, Z, S 0,30 0,10
 
 Duchesne,
 
-Cucurbita
-
-maxima
+Cucurbita maxima
 
 ____________________________________________________________________
 
-2.19. Garten- Cucurbita Vm, Z, S 0,30 0,10
+2.19. Gartenkürbis, Cucurbita pepo L., Vm, Z, S 0,30 0,10
 
-kürbis, pepo L.,
-
-Zuc- Cucurbita
-
-chini pepo
+Zucchini Cucurbita pepo
 
 ____________________________________________________________________
 
-2.19.1. Öl- Cucurbita Vm, Z 1,00 0,10
+2.19.1. Ölkürbis, Cucurbita pepo L., Vm, Z 1,00 0,10
 
-kürbis, pepo L.,
-
-Schalen- Cucurbita
-
-loser pepo
+Schalenloser Cucurbita pepo
 
 Kürbis
 
 ____________________________________________________________________
 
-2.20. Kardo- Cynara Vm, Z, S 3,00 0,50
+2.20. Kardonen- Cynara cardunculus L., Vm, Z, S 3,00 0,50
 
-nen- carduncu-
+Artischocke, Cynara cardunculus
 
-Arti- lus L.,
+Cardy,
 
-schocke, Cynara
+Kardonen-
 
-Cardy, carduncu-
-
-Kardo- lus
-
-nen-
-
-arti-
-
-schocke
+artischocke
 
 ____________________________________________________________________
 
-2.21. Karotte, Daucus Vm, Z, S 1,00 0,50
+2.21. Karotte, Daucus carota L., Vm, Z, S 1,00 0,50
 
-Möhre carota L.,
-
-Daucus
-
-carota
+Möhre Daucus carota
 
 ____________________________________________________________________
 
-2.22. Fenchel Foeniculum Vm, Z, S 1,50 0,20
+2.22. Fenchel Foeniculum vulgare Vm, Z, S 1,50 0,20
 
-vulgare
+Mill.,
 
-Miller,
-
-Foeniculum
-
-vulgare
+Foeniculum vulgare
 
 ____________________________________________________________________
 
-2.23. Salat Lactuca Vm, Z, S 0,10 0,03
+2.23. Salat Lactuca sativa L., Vm, Z, S 0,10 0,03
 
-sativa L.,
-
-Lactuca
-
-sativa
+Lactuca sativa
 
 ____________________________________________________________________
 
-2.23.1. Kopf- Lactuca Vm, Z, S 0,10 0,03
+2.23.1. Kopfsalat Lactuca sativa L., Vm, Z, S 0,10 0,03
 
-salat sativa
-
-var.
-
-capitata
-
-L.,
-
-Lactuca
-
-sativa
-
-var.
-
-capitata
+Lactuca sativa
 
 ____________________________________________________________________
 
-2.23.2. Schnitt- Lactuca Vm, Z, S 0,10 0,03
+2.23.2. Schnittsalat Lactuca sativa L., Vm, Z, S 0,10 0,03
 
-salat sativa
-
-var.
-
-crispa L.,
-
-Lactuca
-
-sativa
-
-var.
-
-crispa
+Lactuca sativa
 
 ____________________________________________________________________
 
-2.23.3. Koch- Lactuca Vm, Z, S 0,10 0,03
+2.23.3. Kochsalat Lactuca sativa L., Vm, Z, S 0,10 0,03
 
-salat sativa
-
-var.
-
-longifolia
-
-Lam.,
-
-Lactuca
-
-sativa
-
-var.
-
-longifolia
+Lactuca sativa
 
 ____________________________________________________________________
 
-2.24. Tomate Lycopersi- Vm, Z, S 0,03 0,01
+2.24. Tomate Lycopersicon Vm, Z, S 0,03 0,01
 
-con lyco-
+esculentum Mill.,
 
-persicum
+Lycopersicon
 
-(L.)
-
-Karsten ex
-
-Farw.,
-
-Lycopersi-
-
-con lyco-
-
-persicum
+esculentum
 
 ____________________________________________________________________
 
-2.25. Peter- Petro- Vm, Z, S 0,50 0,10
+2.25. Petersilie Petroselinum crispum Vm, Z, S 0,50 0,10
 
-silie selinum
-
-crispum
-
-(Miller)
-
-Nyman ex
-
-A. W.
+(Mill.) Nyman ex A. W.
 
 Hill,
 
-Petro-
-
-selinum
-
-crispum
+Petroselinum crispum
 
 ____________________________________________________________________
 
-2.26. Feuer- Phaseolus Vm, Z, S 5,00 2,00
-
-bohne, coccineus
-
-Prunk- L.,
-
-bohne Phaseolus
-
-coccineus
-
-____________________________________________________________________
-
-2.27. Garten- Phaseolus Vm, Z, S 5,00 2,00
-
-bohne vulgaris
+2.26. Feuerbohne, Phaseolus coccineus Vm, Z, S 5,00 2,00
 
 L.,
 
-Phaseolus
-
-vulgaris
+Prunkbohne Phaseolus coccineus
 
 ____________________________________________________________________
 
-2.27.1. Busch- Phaseolus Vm, Z, S 10,0 2,00
-
-bohne vulgaris
-
-var. nanus
-
-(L.)
-
-Aschers.,
-
-Phaseolus
-
-vulgaris
-
-var. nanus
-
-____________________________________________________________________
-
-2.27.2. Stangen- Phaseolus Vm, Z, S 5,00 2,00
-
-bohne vulgaris
-
-var.
-
-vulgaris
+2.27. Gartenbohne Phaseolus vulgaris Vm, Z, S
 
 L.,
 
-Phaseolus
-
-vulgaris
-
-var.
-
-vulgaris
+Phaseolus vulgaris
 
 ____________________________________________________________________
 
-2.28. Erbse Pisum Vm, Z, S 15,0 2,00
+2.27.1. Buschbohne Phaseolus vulgaris L., Vm, Z, S 10,0 2,00
 
-sativum L.
-
-sensu
-
-lato,
-
-Pisum
-
-sativum
+Phaseolus vulgaris
 
 ____________________________________________________________________
 
-2.29. Radies- Raphanus Vm, Z, S 5,00 2,00
+2.27.2. Stangenbohne Phaseolus vulgaris L., Vm, Z, S 5,00 2,00
 
-chen, sativus
-
-Rettich L., Raphanus
-
-sativus
+Phaseolus vulgaris
 
 ____________________________________________________________________
 
-2.29.1. Rettich Raphanus Vm, Z, S 5,00 2,00
+2.28. Erbse, Pisum sativum L. Vm, Z, S 15,0 2,00
 
-sativus L.
+(partim),
 
-var. niger
+Markerbse, Pisum sativum
 
-(Miller)
+Schalerbse,
 
-S. Kerner,
-
-Raphanus
-
-sativus
-
-var. niger
+Zuckererbse
 
 ____________________________________________________________________
 
-2.29.2. Radies- Raphanus Vm, Z, S 5,00 2,00
+2.29. Radieschen, Raphanus sativus L., Vm, Z, S 5,00 2,00
 
-chen sativus L.
-
-var.
-
-sativus,
-
-Raphanus
-
-sativus
-
-var.
-
-sativus
+Rettich Raphanus sativus
 
 ____________________________________________________________________
 
-2.30. Schwarz- Scorzonera Vm, Z, S 0,50 0,10
+2.29.1. Rettich Raphanus sativus L., Vm, Z, S 5,00 2,00
 
-wurzel hispanica
+Raphanus sativus
+
+____________________________________________________________________
+
+2.29.2. Radieschen Raphanus sativus L., Vm, Z, S 5,00 2,00
+
+Raphanus sativus
+
+____________________________________________________________________
+
+2.30. Rhabarber Rheum rhabarbarum L., Vm, Z, S 0,10 0,05
+
+Rheum rhabarbarum
+
+____________________________________________________________________
+
+2.31. Schwarzwurzel Scorzonera hispanica Vm, Z, S 0,50 0,10
 
 L.,
 
-Scorzonera
-
-hispanica
+Scorzonera hispanica
 
 ____________________________________________________________________
 
-2.31. Eier- Solanum Vm, Z, S 0,03 0,01
+2.32. Eierfrucht, Solanum melongena L., Vm, Z, S 0,03 0,01
 
-frucht, melongena
-
-Auber- L.,
-
-gine Solanum
-
-melongena
+Aubergine Solanum melongena
 
 ____________________________________________________________________
 
-2.32. Spinat Spinacia Vm, Z, S 10,0 2,00
+2.33. Spinat Spinacia oleracea L., Vm, Z, S 10,0 2,00
 
-oleracea
-
-L.,
-
-Spinacia
-
-oleracea
+Spinacia oleracea
 
 ____________________________________________________________________
 
-2.33. Feld- Valeria- Vm, Z, S 1,00 0,10
+2.34. Feldsalat, Valerianella locusta Vm, Z, S 1,00 0,10
 
-salat nella
+Rapunzel (L.) Laterr.,
 
-locusta
-
-(L.),
-
-Valeria-
-
-nella
-
-locusta
+Valerianella locusta
 
 ____________________________________________________________________
 
-2.34. Puff- Vicia faba Vm, Z, S 15,0 2,00
+2.35. Puffbohne, Vicia faba L. Vm, Z, S 15,0 2,00
 
-bohne, L.
+(partim),
 
-Dicke (partim),
+Dicke Bohne Vicia faba
 
-Bohne Vicia faba
+____________________________________________________________________
+
+2.36. Zuckermais, Zea mays L. (partim), Vm, Z, S 4 (2*)
+
+Puffmais Zea mays 0,4 (0,2*)
+
+____________________________________________________________________
+
+2.36.1 Zuckermais Zea mays L. (partim), Vm, Z, S 4 (2*)
+
+Zea mays 0,4 (0,2*)
+
+____________________________________________________________________
+
+2.36.2 Puffmais Zea mays L. (partim), Vm, Z, S 4 (2*)
+
+Zea mays 0,4 (0,2*)
+
+____________________________________________________________________
+
+*= Erbkomponenten
 
 ____________________________________________________________________
