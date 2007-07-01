@@ -1,6 +1,6 @@
 Anlage 6
 
-Papierfarbe; chamois
+Papierfarbe; beige
 
 Bitte beachten Sie!
 
@@ -24,7 +24,7 @@ Familiennamen des Wahlwerbers,
 
 erforderlichenfalls ein weiteres
 
-Unterscheidungsmerkmal (z. B.
+Unterscheidungsmerkmal (z.B.
 
 Vorname, Geburtsjahr, Beruf,
 

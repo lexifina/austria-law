@@ -1,5 +1,5 @@
-Anlage 3
+### Anlage 3
 
-(Anm: Anlage (Formular) nicht darstellbar, es wird daher auf die
+(Anm.: Anlage 3 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
 
-gedruckte Form des BGBl. verwiesen.)
+Bundesgesetzblatt I Nr.28/2007
