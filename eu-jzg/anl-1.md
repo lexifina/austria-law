@@ -1,69 +1,85 @@
-Anhang I
+### Anhang I
 
-Liste von Straftaten, bei denen die beiderseitige Strafbarkeit nicht
+## Liste von Straftaten, bei denen die beiderseitige Strafbarkeit nicht geprüft wird
 
-geprüft wird
+## Teil A
 
-- - Beteiligung an einer kriminellen Vereinigung,
+  - 1. Beteiligung an einer kriminellen Vereinigung,
 
-- - Terrorismus,
+  - 2. Terrorismus,
 
-- - Menschenhandel,
+  - 3. Menschenhandel,
 
-- - sexuelle Ausbeutung von Kindern und Kinderpornografie,
+  - 4. sexuelle Ausbeutung von Kindern und Kinderpornografie,
 
-- - illegaler Handel mit Drogen und psychotropen Stoffen,
+  - 5. illegaler Handel mit Drogen und psychotropen Stoffen,
 
-- - illegaler Handel mit Waffen, Munition und Sprengstoffen,
+  - 6. illegaler Handel mit Waffen, Munition und Sprengstoffen,
 
-- - Korruption,
+  - 7. Korruption,
 
-- - Betrugsdelikte, einschließlich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens vom 26. Juli 1995 über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften,
+  - 8. Betrugsdelikte, einschließlich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens vom 26. Juli 1995 über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften,
 
-- - Wäsche von Erträgen aus Straftaten,
+  - 9. Wäsche von Erträgen aus Straftaten,
 
-- - Geldfälschung, einschließlich der Euro-Fälschung,
+  - 10. Geldfälschung, einschließlich der Euro-Fälschung,
 
-- - Cyberkriminalität,
+  - 11. Cyberkriminalität,
 
-- - Umweltkriminalität, einschließlich des illegalen Handels mit bedrohten Tierarten oder mit bedrohten Pflanzen- und Baumarten,
+  - 12. Umweltkriminalität, einschließlich des illegalen Handels mit bedrohten Tierarten oder mit bedrohten Pflanzen- und Baumarten,
 
-- - Beihilfe zur illegalen Einreise und zum illegalen Aufenthalt,
+  - 13. Beihilfe zur illegalen Einreise und zum illegalen Aufenthalt,
 
-- - vorsätzliche Tötung, schwere Körperverletzung,
+  - 14. vorsätzliche Tötung, schwere Körperverletzung,
 
-- - illegaler Handel mit Organen und menschlichem Gewebe,
+  - 15. illegaler Handel mit Organen und menschlichem Gewebe,
 
-- - Entführung, Freiheitsberaubung und Geiselnahme,
+  - 16. Entführung, Freiheitsberaubung und Geiselnahme,
 
-- - Rassismus und Fremdenfeindlichkeit,
+  - 17. Rassismus und Fremdenfeindlichkeit,
 
-- - Diebstahl in organisierter Form oder mit Waffen,
+  - 18. Diebstahl in organisierter Form oder mit Waffen,
 
-- - illegaler Handel mit Kulturgütern, einschließlich Antiquitäten und Kunstgegenstände,
+  - 19. illegaler Handel mit Kulturgütern, einschließlich Antiquitäten und Kunstgegenstände,
 
-- - Betrug,
+  - 20. Betrug,
 
-- - Erpressung und Schutzgelderpressung,
+  - 21. Erpressung und Schutzgelderpressung,
 
-- - Nachahmung und Produktpiraterie,
+  - 22. Nachahmung und Produktpiraterie,
 
-- - Fälschung von amtlichen Dokumenten und Handel damit,
+  - 23. Fälschung von amtlichen Dokumenten und Handel damit,
 
-- - Fälschung von Zahlungsmitteln,
+  - 24. Fälschung von Zahlungsmitteln,
 
-- - illegaler Handel mit Hormonen und anderen Wachstumsförderern,
+  - 25. illegaler Handel mit Hormonen und anderen Wachstumsförderern,
 
-- - illegaler Handel mit nuklearen und radioaktiven Substanzen,
+  - 26. illegaler Handel mit nuklearen und radioaktiven Substanzen,
 
-- - Handel mit gestohlenen Kraftfahrzeugen,
+  - 27. Handel mit gestohlenen Kraftfahrzeugen,
 
-- - Vergewaltigung,
+  - 28. Vergewaltigung,
 
-- - Brandstiftung,
+  - 29. Brandstiftung,
 
-- - Verbrechen, die in die Zuständigkeit des Internationalen Strafgerichtshofs fallen,
+  - 30. Verbrechen, die in die Zuständigkeit des Internationalen Strafgerichtshofs fallen,
 
-- - Flugzeug- und Schiffsentführung,
+  - 31. Flugzeug- und Schiffsentführung,
 
-- - Sabotage.
+  - 32. Sabotage.
+
+## Teil B
+
+  - 1. Gegen die den Straßenverkehr regelnden Vorschriften verstoßende Verhaltensweise, einschließlich Verstößen gegen Vorschriften über Lenk- und Ruhezeiten und des Gefahrgutrechts,
+
+  - 2. Warenschmuggel,
+
+  - 3. Verletzung von Rechten an geistigem Eigentum,
+
+  - 4. Bedrohungen von Personen und Gewalttaten gegen sie, einschließlich Gewalttätigkeit bei Sportveranstaltungen,
+
+  - 5. Sachbeschädigung,
+
+  - 6. Diebstahl,
+
+  - 7. Straftatbestände, die vom Entscheidungsstaat festgelegt wurden und durch Verpflichtungen abgedeckt sind, die sich aus im Rahmen des EG-Vertrags oder des Titels VI des EU-Vertrags erlassenen Rechtsakten ergeben.
