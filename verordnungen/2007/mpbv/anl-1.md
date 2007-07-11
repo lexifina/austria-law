@@ -1,6 +1,6 @@
-Anhang 1
+### Anhang 1
 
-Produkte, für die besondere Sicherheitsvorkehrungen zu treffen sind
+### Produkte, für die besondere Sicherheitsvorkehrungen zu treffen sind
 
 - 1. aktive nicht implantierbare Medizinprodukte/Systeme zur/zum
 
@@ -10,7 +10,7 @@ Produkte, für die besondere Sicherheitsvorkehrungen zu treffen sind
 
   - c) Erzeugung und Anwendung jeglicher Energie zur unmittelbaren Koagulation, Gewebezerstörung oder Abtragung, Zertrümmerung von Ablagerungen in Organen oder im Blutkreislauf,
 
-  - d) unmittelbaren Einbringung von Substanzen und Flüssigkeiten (auch aufbereitete oder speziell behandelte körpereigene sein, deren Einbringen mit einer Entnahmefunktion direkt gekoppelt ist) in den Blutkreislauf unter potentiellem Druckaufbau. Substanzen und Flüssigkeiten können
+  - d) unmittelbaren Einbringung von Substanzen und Flüssigkeiten (auch aufbereitete oder speziell behandelte körpereigene, deren Einbringen mit einer Entnahmefunktion direkt gekoppelt ist) in den Blutkreislauf unter potentiellem Druckaufbau,
 
   - e) maschinellen Beatmung mit oder ohne Anästhesie,
 

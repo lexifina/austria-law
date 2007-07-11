@@ -1,6 +1,6 @@
-Anhang 3
+### Anhang 3
 
-Eignung für wiederkehrende sicherheitstechnische Prüfungen Anforderungen an die Prüferin/den Prüfer und Prüfstellen:
+### Eignung für wiederkehrende sicherheitstechnische Prüfungen Anforderungen an die Prüferin/den Prüfer und Prüfstellen:
 
 - 1. Ausbildung und Sachkenntnis der Prüferin/des Prüfers:
 
@@ -18,4 +18,4 @@ Eignung für wiederkehrende sicherheitstechnische Prüfungen Anforderungen an di
 
 - 3. Zuverlässigkeit
 
-- 4. Organisatorische Voraussetzungen für die Planung, Durchführung und Auswertung von Prüfungen sowie eine einschlägige Gewerbeberechtigung
+- 4. Organisatorische Voraussetzungen für die Planung, Durchführung und Auswertung von Prüfungen sowie gegebenenfalls eine einschlägige Gewerbeberechtigung

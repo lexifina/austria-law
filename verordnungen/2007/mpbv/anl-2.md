@@ -1,39 +1,29 @@
-Anhang 2
+### Anhang 2
 
-Medizinprodukte, die messtechnischen Kontrollen unterliegen
+### Medizinprodukte, die messtechnischen Kontrollen unterliegen
 
-Nach-
+| Nachprüffrist in Jahren |
 
-prüffrist
+| 1. Medizinprodukte zur akustischen Bestimmung der Hörfähigkeit (zB Ton- und Sprachaudiometer) | 1 |
 
-in Jahren
+| 2. Medizinprodukte zur Bestimmung der Körpertemperatur: |
 
-1. Medizinprodukte zur akustischen Bestimmung der 1
+| a) Elektrothermometer | 2 |
 
-Hörfähigkeit (zB Ton- und Sprachaudiometer)
+| b) Medizinprodukte mit austauschbaren Temperaturfühlern | 2 |
 
-2. Medizinprodukte zur Bestimmung der Körpertemperatur:
+| c) Infrarot-Strahlungsthermometer | 1 |
 
-a) Elektrothermometer 2
+| 3. Medizinprodukte zur Druckmessung: |
 
-b) Medizinprodukte mit austauschbaren Temperaturfühlern 2
+| a) Medizinprodukte zur nichtinvasiven Blutdruckmessung | 2 |
 
-c) Infrarot-Strahlungsthermometer 1
+| b) Medizinprodukte zur Bestimmung des Augeninnendrucks (Augentonometer) | 2 |
 
-3. Medizinprodukte zur Druckmessung:
+| 4. Diagnostische Tretkurbelergometer für Belastungsuntersuchungen an der Patientin/am Patienten | 2 |
 
-a) Medizinprodukte zur nichtinvasiven Blutdruckmessung 2
+| 5. Therapie- und Diagnostikdosimeter | gemäß Maß- und Eichgesetz |
 
-b) Medizinprodukte zur Bestimmung des Augeninnendrucks 2
+| 6. medizinische Personenwaagen (Waagen für Heilzwecke) | gemäß Maß- und Eichgesetz |
 
-(Augentonometer)
-
-4. Diagnostische Tretkurbelergometer für 2
-
-Belastungsuntersuchungen an der Patientin/am
-
-Patienten
-
-- 5. Therapie- und Diagnostikdosimeter
-
-- 6. medizinische Personenwaagen (Waagen für Heilzwecke)
+Die Nachprüffrist bei Medizinprodukten der Z 5 und 6 bestimmt sich nach dem Maß- und Eichgesetz, BGBl. Nr. 152/1950, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 137/2004 und BGBl. I Nr. 6/2007.

@@ -1,8 +1,8 @@
-Anhang 4
+### Anhang 4
 
-Eignung für messtechnische Kontrollen
+### Eignung für messtechnische Kontrollen
 
-Anforderungen an die Prüferin/den Prüfer und Stellen:
+### Anforderungen an die Prüferin/den Prüfer und Stellen:
 
 - 1. Ausbildung und Sachkenntnis der Prüferin/des Prüfers:
 
@@ -16,4 +16,4 @@ Anforderungen an die Prüferin/den Prüfer und Stellen:
 
 - 3. Zuverlässigkeit
 
-- 4. Organisatorische Voraussetzungen für Planung, Durchführung und Auswertung von Kalibrierungen und Prüfungen sowie eine einschlägige Gewerbeberechtigung
+- 4. Organisatorische Voraussetzungen für die Planung, Durchführung und Auswertung von Kalibrierungen und Prüfungen sowie gegebenenfalls eine einschlägige Gewerbeberechtigung
