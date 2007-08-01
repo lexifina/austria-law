@@ -400,9 +400,9 @@ Betracht kommenden
 
 Fachgebiet.
 
-4.2. Lehrer für Leibesübung Die erfolgreiche Ablegung der
+4.2. Lehrer für Bewegung und Die erfolgreiche Ablegung der
 
-a) Befähigungsprüfung für
+Sport a) Befähigungsprüfung für
 
 Leibeserzieher an
 
