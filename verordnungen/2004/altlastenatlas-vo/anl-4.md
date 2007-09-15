@@ -1796,7 +1796,7 @@ Gemeinde: Steyr
 
 Katastralgemeinde: Hinterberg (49210)
 
-Grundstücksnummern: 68/1
+Grundstücksnummern: 67
 
 ____________________________________________________________________
 
@@ -1808,11 +1808,11 @@ Datum der Altlastausweisung: 24.6.2002
 
 ____________________________________________________________________
 
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 16.9.2002
+Datum der Prioritätenklassifizierung: 15.9.2007
 
 ____________________________________________________________________
 
@@ -1840,11 +1840,11 @@ Datum der Altlastausweisung: 24.6.2002
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 16.9.2002
+Datum der Prioritätenklassifizierung: 15.9.2007
 
 ____________________________________________________________________
 
@@ -1860,7 +1860,7 @@ Gemeinde: Kirchdorf an der Krems
 
 Katastralgemeinde: Kirchdorf an der Krems (49105)
 
-Grundstücksnummern: .641, 753
+Grundstücksnummern: .641, .642, .643, 753
 
 ____________________________________________________________________
 
@@ -1872,11 +1872,11 @@ Datum der Altlastausweisung: 16.7.2002
 
 ____________________________________________________________________
 
-Prioritätenklasse: -
+Prioritätenklasse: 3
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: -
+Datum der Prioritätenklassifizierung: 15.9.2007
 
 ____________________________________________________________________
 
@@ -2166,11 +2166,11 @@ Datum der Altlastausweisung: 25.12.2003
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: saniert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 15.9.2004
+Datum der Prioritätenklassifizierung: 15.9.2007
 
 ____________________________________________________________________
 

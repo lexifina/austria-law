@@ -142,9 +142,11 @@ Bezirk: Gänserndorf
 
 Gemeinde: Aderklaa
 
-Katastralgemeinde: Aderklaa (6030)
+Katastralgemeinde: Aderklaa (06030)
 
-Grundstücksnummern: 198, 199/1, 200, 201
+Grundstücksnummern: 199/1, 200
+
+____________________________________________________________________
 
 Art der Altlast: Altablagerung
 
@@ -154,11 +156,11 @@ Datum der Altlastausweisung: 21.9.1990
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: saniert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 20.4.1992
+Datum der Prioritätenklassifizierung: 15.9.2007
 
 ____________________________________________________________________
 
@@ -1218,11 +1220,9 @@ Gemeinde: Wiener Neudorf
 
 Katastralgemeinde: Wiener Neudorf (16128)
 
-Grundstücksnummern: 433/11, 434/3, 435/3, 436/20,
+Grundstücksnummern: 434/3, 435/3, 436/20, 448/2,
 
-448/2, 448/18, 448/20, 448/21,
-
-448/22, 448/23, 448/24,
+448/21, 448/22, 448/24,
 
 448/26, 448/27, 895
 
@@ -1236,11 +1236,11 @@ Datum der Altlastausweisung: 13.3.2000
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: saniert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 21.6.2000
+Datum der Prioritätenklassifizierung: 15.9.2007
 
 ____________________________________________________________________
 
@@ -1288,9 +1288,13 @@ Gemeinde: Wiener Neudorf
 
 Katastralgemeinde: Wiener Neudorf (16128)
 
-Grundstücksnummern: 436/17, 436/19, 448/8, 448/11,
+Grundstücksnummern *1): 436/17, 436/19, 448/8,
 
-448/12, 448/13, 448/14, 448/15
+448/11, 448/12, 448/13,
+
+448/14, 448/15, 448/18,
+
+448/20, 448/23
 
 ____________________________________________________________________
 
@@ -1454,12 +1458,6 @@ Katastralgemeinde: Weitenegg (14170)
 
 Grundstücksnummern: 197/1, 197/3
 
-Gemeinde: Emmersdorf an der Donau
-
-Katastralgemeinde: St. Georgen (14182)
-
-Grundstücksnummern: 652
-
 ____________________________________________________________________
 
 Art der Altlast: Altablagerung
@@ -1470,11 +1468,11 @@ Datum der Altlastausweisung: 4.4.2001
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 28.8.2001
+Datum der Prioritätenklassifizierung: 15.9.2007
 
 ____________________________________________________________________
 
@@ -2101,3 +2099,41 @@ ____________________________________________________________________
 Datum der Prioritätenklassifizierung: 1.11.2006
 
 ____________________________________________________________________
+
+____________________________________________________________________
+
+ALTLAST N61: Deponie Rechte Kremszeile
+
+____________________________________________________________________
+
+Bezirk: Krems an der Donau
+
+Gemeinde: Krems an der Donau
+
+Katastralgemeinde: Krems (12114)
+
+Grundstücksnummern: 3369/10, 3395/2, 3503, 3504,
+
+3505
+
+____________________________________________________________________
+
+Art der Altlast: Altablagerung
+
+____________________________________________________________________
+
+Datum der Altlastausweisung: 15.9.2007
+
+____________________________________________________________________
+
+Prioritätenklasse: 2
+
+____________________________________________________________________
+
+Datum der Prioritätenklassifizierung: 15.9.2007
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+*1) Mit der Verordnung BGBl. II Nr. 207/2007 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 448/18, 448/20, 448/23 wurden bei der ALTLAST N37 (Datum der Altlastausweisung: 13.3.2000; Prioritätenklasse: 3; Datum der Prioritätenklassifizierung: 21.6.2000) gestrichen und bei der ALTLAST N39 ergänzt.
