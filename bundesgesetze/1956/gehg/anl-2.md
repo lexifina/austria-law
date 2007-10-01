@@ -1,10 +1,8 @@
-Anlage 2
+### Anlage 2
 
-------------
+## Nebenleistungen gemäß § 61b Abs. 1 Z 1 des Gehaltsgesetzes 1956
 
-Nebenleistungen gemäß § 61b Abs. 1 Z 1 des Gehaltsgesetzes 1956
-
-A. Die Verwaltung der
+- A. Die Verwaltung der
 
 - 1. Lehrerbücherei,
 
@@ -12,11 +10,11 @@ A. Die Verwaltung der
 
 - 3. Fachbücherei (soweit sie von der Lehrerbücherei getrennt verwaltet wird und mindestens 1 000 Bände umfaßt),
 
-- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen und Berufspädagogischen Akademien),
+- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen Hochschulen),
 
 - 5. Laboratorien an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen sowie an der Bundesfachschule für Technik.
 
-B. Die Verwaltung der Lehrmittelsammlung für
+- B. Die Verwaltung der Lehrmittelsammlung für
 
 - 1. Geographie einschließlich Wirtschaftsgeographie und Geschichte einschließlich Sozialkunde und Staatsbürgerkunde,
 
