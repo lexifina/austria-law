@@ -1,5 +1,7 @@
-### Anhang I/2003
+## Anhang I/2007
 
-STOFFLISTE
+## Stoffliste
 
-(Anm.: Anhang I/2003 und 1. und 2. Änderung als PDF dokumentiert)
+## (MAK-Werte und TRK-Werte)
+
+(Anm.: Anhang I/2007 als PDF dokumentiert)
