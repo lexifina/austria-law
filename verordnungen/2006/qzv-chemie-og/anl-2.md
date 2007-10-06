@@ -1,8 +1,8 @@
-Anlage B
+### Anlage B
 
-Umweltqualitätsnormen zur Beschreibung der chemischen Komponenten
+## Umweltqualitätsnormen zur Beschreibung der chemischen Komponenten
 
-des guten ökologischen Zustands gemäß § 4 Abs. 2
+des guten ökologischen Zustands gemäß §4 Abs.2
 
 Die in den nachstehenden Tabellen angegebenen Umweltqualitätsnormen beziehen sich auf die unfiltrierte Gesamtprobe, ausgenommen jene Parameter, für die in Spalte 5 (Anmerkungen) ausdrücklich angegeben ist, dass sich die Umweltqualitätsnorm auf die filtrierte Probe bezieht.
 
@@ -312,7 +312,7 @@ T Temperatur in °C
 
 Tabelle B.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
 
-Für die in Tabelle B.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß § 4 Abs. 3 aus der Summe der in Tabelle B.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
+Für die in Tabelle B.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß §4 Abs.3 aus der Summe der in Tabelle B.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
 
 ____________________________________________________________________
 
@@ -422,6 +422,112 @@ tief 3/l:
 
 ____________________________________________________________________
 
+B.3 Umweltqualitätsnormen für physikalisch-chemische Schadstoffe,
+
+bei denen die Qualitätsnorm unabhängig vom Gewässertyp festgelegt
+
+wird:
+
+Die in der nachstehenden Tabelle angegebene Umweltqualitätsnorm bezieht sich auf die unfiltrierte Gesamtprobe.
+
+_____________________________________________________________________
+
+Nummer Parameter CAS.Nr. Umweltqualitäts- Anmerkungen
+
+norm (mg/l)
+
+_____________________________________________________________________
+
+Der Wert kann
+
+überschritten
+
+werden, soweit
+
+die
+
+Überschreitung
+
+nicht über den
+
+Bereich
+
+hinausgeht,
+
+innerhalb dessen
+
+die von Chlorid
+
+abhängige die
+
+Fließ- 150 Funktionsfähig-
+
+gewässer keit des
+
+typspezifischen
+
+Ökosystems und
+
+die von Chlorid
+
+abhängige
+
+Einhaltung der
+
+Werte der
+
+biologischen
+
+Qualitäts-
+
+komponenten
+
+gewährleistet
+
+sind.
+
+1 Chlorid ______________________________________________________
+
+Der Wert darf
+
+nicht über den
+
+Bereich
+
+hinausgehen,
+
+innerhalb dessen
+
+die von Chlorid
+
+abhängige Funk-
+
+tionsfähigkeit des
+
+typspezifischen
+
+Seen Ökosystems und die
+
+von Chlorid
+
+abhängige
+
+Einhaltung der
+
+Werte der
+
+biologischen
+
+Qualitäts-
+
+komponenten
+
+gewährleistet
+
+sind.
+
+_____________________________________________________________________
+
 ____________________________________________________________________
 
-*1) Salmonidengewässer sind nach § 2 Abs. 2 Fischgewässerverordnung gemäß § 55b WRG 1959, Amtsblatt zur Wiener Zeitung Nr. 240 vom 15. Dezember 2000, jene Gewässer, in denen das Leben von Fischen solcher Art wie Lachse (Salmo salar), Forellen (Salmo trutta), Äschen (Thymallus thymallus) und Renken (Coregnus) erhalten wird oder erhalten werden könnte.
+*1) Salmonidengewässer sind nach §2 Abs.2 Fischgewässerverordnung gemäß §55b WRG1959, Amtsblatt zur Wiener Zeitung Nr.240 vom 15.Dezember 2000, jene Gewässer, in denen das Leben von Fischen solcher Art wie Lachse (Salmo salar), Forellen (Salmo trutta), Äschen (Thymallus thymallus) und Renken (Coregnus) erhalten wird oder erhalten werden könnte.
