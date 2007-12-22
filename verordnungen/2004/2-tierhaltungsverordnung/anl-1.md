@@ -1,14 +1,14 @@
-Anlage 1
+### Anlage 1
 
-Mindestanforderungen an die Haltung von Säugetieren
+## Mindestanforderungen an die Haltung von Säugetieren
 
-1. Mindestanforderungen für die Haltung von Hunden
+### 1. Mindestanforderungen für die Haltung von Hunden
 
-1.1. Allgemeine Anforderungen an das Halten von Hunden
+### 1.1. Allgemeine Anforderungen an das Halten von Hunden
 
 (1) Hunden muss mindestens einmal täglich, ihrem Bewegungsbedürfnis entsprechend, ausreichend Gelegenheit zum Auslauf gegeben werden.
 
-(2) Hunden, die vorwiegend in geschlossenen Räumen, z.B. Wohnungen, gehalten werden, muss mehrmals täglich die Möglichkeit zu Kot- und Harnabsatz im Freien ermöglicht werden.
+(2) Hunden, die vorwiegend in geschlossenen Räumen, z. B. Wohnungen, gehalten werden, muss mehrmals täglich die Möglichkeit zu Kot- und Harnabsatz im Freien ermöglicht werden.
 
 (3) Hunden muss mindestens zwei Mal täglich Sozialkontakt mit Menschen gewährt werden.
 
@@ -18,7 +18,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (6) Maulkörbe müssen der Größe und Kopfform des Hundes angepasst und luftdurchlässig sein; sie müssen dem Hund das Hecheln und die Wasseraufnahme ermöglichen.
 
-1.2. Anforderungen an das Halten von Hunden im Freien
+### 1.2. Anforderungen an das Halten von Hunden im Freien
 
 (1) Ein Hund darf nur dann im Freien gehalten werden, wenn sichergestellt ist, dass das Tier auf Grund seiner Rasse, seines Alters und seines Gesundheitszustandes dazu befähigt ist und ihm Gelegenheit gegeben wurde, sich an die Witterungsverhältnisse, die mit einer Haltung im Freien verbunden sind, anzupassen.
 
@@ -32,7 +32,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (4) Werden Hunde im Freien in Gruppen gehalten, so müssen die Hundehütten und Liegeplätze so dimensioniert und in so großer Zahl vorhanden sein, dass alle Tiere der Gruppe sie gleichzeitig konfliktfrei nützen können.
 
-1.3. Anforderungen an die Haltung von Hunden in Räumen
+### 1.3. Anforderungen an die Haltung von Hunden in Räumen
 
 (1) Ein Hund darf nur in Räumen gehalten werden, bei denen der Einfall von natürlichem Tageslicht sichergestellt ist. Die Flächen der Öffnungen für das Tageslicht müssen bei der Haltung in Räumen, die nach ihrer Zweckbestimmung nicht dem Aufenthalt von Menschen dienen, grundsätzlich 12,5% der Bodenfläche betragen; dies gilt nicht, wenn dem Hund ständig ein Auslauf ins Freie zur Verfügung steht. Bei geringem Tageslichteinfall sind die Räume entsprechend dem natürlichen Tag-/Nachtrhythmus zusätzlich zu beleuchten.
 
@@ -42,7 +42,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (4) Ein Hund darf in nicht beheizbaren Räumen nur gehalten werden, wenn diese mit einer Schutzhütte gemäß den Anforderungen an das Halten im Freien oder einem trockenen Liegeplatz, der ausreichend Schutz vor Zugluft und Kälte bietet, ausgestattet sind.
 
-1.4. Anforderungen an die Zwingerhaltung
+### 1.4. Anforderungen an die Zwingerhaltung
 
 (1) Eine dauernde Zwingerhaltung ist verboten. Hunden ist mindestens ein Mal täglich entsprechend ihrem Bewegungsbedürfnis die Möglichkeit zu geben, sich außerhalb des Zwingers zu bewegen.
 
@@ -62,7 +62,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (9) Werden mehrere Hunde auf einem Grundstück einzeln in einem Zwinger gehalten, so sind die Zwinger so anzuordnen, dass die Hunde Sichtkontakt zu anderen Hunden haben. Bei unverträglichen Hunden ist Sichtkontakt untereinander zu verhindern.
 
-1.5. Fütterung und Pflege
+### 1.5. Fütterung und Pflege
 
 (1) Der Halter hat dafür zu sorgen, dass dem Hund in seinem gewohnten Aufenthaltsbereich jederzeit Wasser in ausreichender Menge und Qualität zur Verfügung steht.
 
@@ -76,21 +76,21 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 - 3. den Aufenthaltsbereich des Hundes sauber und ungezieferfrei zu halten. Der Kot ist täglich zu entfernen.
 
-1.6. Hundeausbildung
+### 1.6. Hundeausbildung
 
 (1) Zur Ausbildung fremder Hunde sind nur solche Personen berechtigt, die nachweislich über die erforderlichen Kenntnisse und Fähigkeiten verfügen und die den Anforderungen des § 12 TSchG entsprechen.
 
-(2) Über die gemäß Abs. 1 erforderliche Sachkunde verfügen jedenfalls Diensthundeführer und Personen, die eine einschlägige Ausbildung und Prüfung durch einen anerkannten kynologischen Verein oder einer vergleichbaren in- oder ausländischen Organisation nachweisen.
+(2) Über die gemäß Abs. 1 erforderliche Sachkunde verfügen jedenfalls Diensthundeführer, Trainer des Österreichischen Kynologenverbandes, Trainer der Österreichischen Hundesportunion, Trainer des Österreichischen Jagdhundegebrauchsverbandes sowie Personen, die eine vergleichbare einschlägige Ausbildung und Prüfung durch eine sonstige in- oder ausländische Organisation nachweisen.
 
 (3) Eine Anforderung im Sinne des Abs. 1 liegt keinesfalls vor, wenn eine Person wegen tierquälerischen Verhaltens von einem Gericht oder einer Verwaltungsbehörde rechtskräftig verurteilt worden ist.
 
-1.7. Hundesport
+### 1.7. Hundesport
 
 (1) Sportausübung ist nur mit Hunden zulässig, die hierfür physiologisch und psychologisch geeignet sind. Durch die Sportausübung darf keine Beeinträchtigung des Gesundheitszustandes des Tieres erfolgen.
 
 (2) Schlittenhunde dürfen während des Trainings und der Wettkämpfe vorübergehend angebunden werden.
 
-2. Mindestanforderungen für die Haltung von Katzen
+### 2. Mindestanforderungen für die Haltung von Katzen
 
 (1) Katzen dürfen nicht in Käfigen. gehalten werden. Eine Ausnahme stellt die kurzfristige Unterbringung der Tiere zur veterinärmedizinischen Behandlung dar.
 
@@ -114,9 +114,9 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (11) Werden Tiere in Räumen gehalten, bei denen die Gefahr eines Fenstersturzes besteht, so sind die Fenster oder Balkone mit geeigneten Schutzvorrichtungen zu versehen.
 
-3. Mindestanforderungen für die Haltung von Kleinnagern
+### 3. Mindestanforderungen für die Haltung von Kleinnagern
 
-3.1. Allgemeine Haltungsbedingungen:
+### 3.1. Allgemeine Haltungsbedingungen:
 
 (1) Den Tieren ist ausreichend Beschäftigungsmaterial zur Verfügung zu stellen. Nagetieren muss Nagematerial in Form von gesundheitlich unbedenklichem Holz, Ästen und dergleichen ständig zur Verfügung stehen.
 
@@ -142,7 +142,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (12) Die Käfige sind in einer Mindesthöhe von 60 cm aufzustellen.
 
-3.2. Mindestanforderungen für die Haltung von Chinchillas (Chinchillidae):
+### 3.2. Mindestanforderungen für die Haltung von Chinchillas (Chinchillidae):
 
 (1) Die Tiere sind paarweise zu halten.
 
@@ -150,7 +150,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (3) Den Tieren sind eine Schlafhöhle, Sitzbretter in unterschiedlicher Höhe und täglich ein Sandbad mit Chinchillaspezialsand anzubieten.
 
-3.3. Mindestanforderungen für die Haltung von Gerbils:
+### 3.3. Mindestanforderungen für die Haltung von Gerbils:
 
 (1) Die Tiere sind gruppenweise in Familiengruppen oder gleichgeschlechtlichen Gruppen zu halten.
 
@@ -158,7 +158,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (3) Den Tieren sind Einstreu aus grabefähigem Substrat in einer Mindesthöhe von 10 cm und ein Sandbad anzubieten.
 
-3.4. Mindestanforderungen für die Haltung von Hamstern (Cricetini):
+### 3.4. Mindestanforderungen für die Haltung von Hamstern (Cricetini):
 
 (1) Goldhamster sind einzeln zu halten.
 
@@ -170,7 +170,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (5) Wird den Tieren ein Laufrad oder eine ähnliche Vorrichtung zur Verfügung gestellt, so muss diese verletzungssicher sein.
 
-3.5. Mindestanforderungen für die Haltung von Hausmäusen (Mus musculus):
+### 3.5. Mindestanforderungen für die Haltung von Hausmäusen (Mus musculus):
 
 (1) Die Tiere sind paarweise oder in Gruppen zu halten.
 
@@ -178,7 +178,7 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (3) Den Tieren sind eine Einstreu in einer Mindesthöhe von 5 cm und eine dreidimensionale Anordnung der Käfigeinrichtung anzubieten.
 
-3.6. Mindestanforderungen für die Haltung von Meerschweinchen (Caviinae):
+### 3.6. Mindestanforderungen für die Haltung von Meerschweinchen (Caviinae):
 
 (1) Die Tiere sind paarweise oder in Gruppen, jedoch nicht zusammen mit Kaninchen, zu halten.
 
@@ -186,11 +186,11 @@ Mindestanforderungen an die Haltung von Säugetieren
 
 (3) Den Tieren sind eine Schlafhöhle und erhöhte Liegeflächen anzubieten.
 
-3.7. Mindestanforderungen für die Haltung von Kaninchen (Oryctolagus):
+### 3.7. Mindestanforderungen für die Haltung von Kaninchen (Oryctolagus):
 
 siehe 1. Tierhaltungsverordnung
 
-3.8. Mindestanforderungen für die Haltung von Ratten (Rattus):
+### 3.8. Mindestanforderungen für die Haltung von Ratten (Rattus):
 
 (1) Die Tiere sind paarweise oder in Gruppen zu halten.
 
@@ -198,7 +198,7 @@ siehe 1. Tierhaltungsverordnung
 
 (3) Den Tieren sind eine dreidimensionale Anordnung der Käfigeinrichtung anzubieten.
 
-3.9. Mindestanforderungen für die Haltung von Degus (Octodon degus):
+### 3.9. Mindestanforderungen für die Haltung von Degus (Octodon degus):
 
 (1) Die Tiere sind paarweise oder in Gruppen zu halten.
 
@@ -206,15 +206,15 @@ siehe 1. Tierhaltungsverordnung
 
 (3) Den Tieren sind eine dreidimensionale Anordnung der Käfigstrukturen, eine Einstreuhöhe von mindestens 10 cm und ein Sandbad anzubieten.
 
-4. Mindestanforderungen für die Haltung von Frettchen (Mustela putorius furo)
+### 4. Mindestanforderungen für die Haltung von Frettchen (Mustela putorius furo)
 
-4.1. Allgemeine Bestimmungen:
+### 4.1. Allgemeine Bestimmungen:
 
 (1) Mit Ausnahme von permanenter Käfighaltung in Außengehegen muss Frettchen mindestens einmal täglich und über mehrere Stunden die Möglichkeit zur freien Bewegung außerhalb des Käfigs geboten werden.
 
 (2) Das Entfernen der Geruchsdrüsen ist, außer aus veterinärmedizinisch indizierten Gründen, verboten.
 
-4.2. Käfighaltung in geschlossenen Räumen:
+### 4.2. Käfighaltung in geschlossenen Räumen:
 
 (1) Der Käfig muss stabil konstruiert sein und über einen festen Boden verfügen. Gitter- und Rostböden sind verboten.
 
@@ -228,7 +228,7 @@ siehe 1. Tierhaltungsverordnung
 
 (7) Der Käfig ist mit einer Grabemöglichkeit mit einer Mindestfläche von 0,3 m2 auszustatten.
 
-4.3. Permanente Käfighaltung in einem Außengehege:
+### 4.3. Permanente Käfighaltung in einem Außengehege:
 
 (1) Die Grundfläche des Außengeheges hat für ein bis zwei Tiere mindestens 10 m2 zu betragen. Für jedes weitere Tier beträgt die zusätzliche Mindestgrundfläche 2,5 m2.
 
@@ -238,9 +238,9 @@ siehe 1. Tierhaltungsverordnung
 
 (4) Das Außengehege muss über eine ausreichende Anzahl gut isolierter und der Körpergröße der Tiere angepasster Schlafboxen verfügen.
 
-5. Mindestanforderung für die Haltung von Ratten (Rattus) und Mäusen (Mus) als Futtertiere zum Zwecke der Verfütterung in Tierheimen, Zoos sowie Tierhaltungen im Rahmen gewerblicher Tätigkeiten
+### 5. Mindestanforderung für die Haltung von Ratten (Rattus) und Mäusen (Mus) als Futtertiere zum Zwecke der Verfütterung in Tierheimen, Zoos sowie Tierhaltungen im Rahmen gewerblicher Tätigkeiten
 
-5.1. Allgemeine Bestimmungen:
+### 5.1. Allgemeine Bestimmungen:
 
 Abweichend von den Grundsätzen der Tierhaltung gemäß § 13 TSchG dürfen Ratten und Mäuse als Futtertiere unter den unten angeführten Mindestanforderungen gehalten werden, wenn zusätzlich sichergestellt ist, dass
 
@@ -250,33 +250,23 @@ Abweichend von den Grundsätzen der Tierhaltung gemäß § 13 TSchG dürfen Ratt
 
 - 3. den Tieren im ausreichenden Maße Beschäftigungsmöglichkeiten, Nistmaterial und Versteckmöglichkeiten angeboten werden.
 
-5.2. Käfiggrößen:
+### 5.2. Käfiggrößen:
 
 Die Käfiggrößen haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Tierart | Mindestgrundfläche des Käfigs in cm2 | Mindesthöhe des Käfigs in cm | Mindestplatzbedarf pro Tier in cm2 |
 
-Tierart Mindestgrund- Mindesthöhe Mindestplatz-
+| Maus (Mus) | 350 | 14 | 115 cm2 |
 
-fläche des des Käfigs bedarf pro
+| Ratte (Rattus) | 600 | 18 | 300 cm2 |
 
-Käfigs in cm2 in cm Tier in cm2
+### 6. Mindestanforderungen für die Haltung von Miniaturschweinen
 
-____________________________________________________________________
+siehe 1. Tierhaltungsverordnung
 
-Maus (Mus) 350 14 115 cm2
+### 7. Mindestanforderungen für die Haltung von Wildtieren
 
-____________________________________________________________________
-
-Ratte (Rattus) 600 18 300 cm2
-
-____________________________________________________________________
-
-- 6. Mindestanforderungen für die Haltung von Miniaturschweinen siehe 1. Tierhaltungsverordnung
-
-- 7. Mindestanforderungen für die Haltung von Wildtieren
-
-7.1. Kloakentiere (Monotremata): Schnabeligel (Tachyglossidae)
+### 7.1. Kloakentiere (Monotremata): Schnabeligel (Tachyglossidae)
 
 (1) Der Raumbedarf darf im Innenraum pro Paar 10 m2 nicht unterschreiten.
 
@@ -288,37 +278,17 @@ ____________________________________________________________________
 
 (5) Den Tieren sind Insekten und andere Wirbellose sowie Nahrung aus tierischem und pflanzlichem Eiweiß mit Vitamin- und Mineralstoffzusätzen anzubieten.
 
-7.2. Beuteltiere (Marsupialia)
+### 7.2. Beuteltiere (Marsupialia)
 
-7.2.1. Beutelratten (Didelphidae)
+### 7.2.1. Beutelratten (Didelphidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (pro Paar) | Gehegehöhe (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe
+| kleinere Arten, wie zB Spitzmausbeutelratten (Monodelphis), Zwergbeutelratten (Marmosa) | 1,5 m2 | 2,5 m |
 
-(Mindestmaße) (Mindestmaße)
-
-(pro Paar)
-
-____________________________________________________________________
-
-kleinere Arten, wie zB
-
-Spitzmausbeutelratten
-
-(Monodelphis), Zwergbeutelratten 1,5 m2 2,5 m
-
-(Marmosa)
-
-____________________________________________________________________
-
-größere Arten, wie zB Nordopossum
-
-(Didelphis marsupialis) 10 m2 2,5 m
-
-____________________________________________________________________
+| größere Arten, wie zB Nordopossum (Didelphis marsupialis) | 10 m2 | 2,5 m |
 
 (2) Beutelratten, die aus nördlicheren Gebieten stammen (Opossum), dürfen ganzjährig im Freien gehalten werden. Südliche Arten müssen bei einer Temperatur von mindestens 15°C unter erhöhter Luftfeuchtigkeit von mindestens 60% gehalten werden.
 
@@ -328,33 +298,17 @@ ____________________________________________________________________
 
 (5) Den allesfressenden Tieren ist Nahrung mit einem überwiegenden Anteil an tierischem Material anzubieten.
 
-7.2.2. Raubbeutler (Dasyuridae)
+### 7.2.2. Raubbeutler (Dasyuridae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (pro Paar) | Gehegehöhe (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe
+| kleinere Arten, wie zB Beutelmäuse (Phascogalinae) | 1,5 m2 | 2 m |
 
-(Mindestmaße) (Mindestmaße)
+| Beutelmarder (Dasyurinae) | 10 m2 | 2 m |
 
-(pro Paar)
-
-____________________________________________________________________
-
-kleinere Arten, wie zB Beutelmäuse
-
-(Phascogalinae) 1,5 m2 2 m
-
-____________________________________________________________________
-
-Beutelmarder (Dasyurinae) 10 m2 2 m
-
-____________________________________________________________________
-
-Beutelteufel (Sarcophilus harrisi) 40 m2 2 m
-
-____________________________________________________________________
+| Beutelteufel (Sarcophilus harrisi) | 40 m2 | 2 m |
 
 (2) Für die Haltung des Beutelteufels ist eine Außenanlage verpflichtend. Beutelteufel dürfen ganzjährig im Freigehege gehalten werden, sofern ein frostfreier und wettergeschützter Unterschlupfraum zur Verfügung steht.
 
@@ -366,35 +320,17 @@ ____________________________________________________________________
 
 (6) Den Tieren ist Nahrung mit einem überwiegenden Anteil an tierischem Material anzubieten.
 
-7.2.3. Kletterbeutler (Phalangeridae)
+### 7.2.3. Kletterbeutler (Phalangeridae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (pro Paar) | Gehegehöhe (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe
+| Kuskus (Phalanger) und Kusu (Trichosurus) | 16 m2 | 2,5 m |
 
-(Mindestmaße) (Mindestmaße)
+| Gleitbeutler (Petauridae) | 2 m2 | 3,5 m |
 
-(pro Paar)
-
-____________________________________________________________________
-
-Kuskus (Phalanger) und
-
-Kusu (Trichosurus) 16 m2 2,5 m
-
-____________________________________________________________________
-
-Gleitbeutler (Petauridae) 2 m2 3,5 m
-
-____________________________________________________________________
-
-Koala (Phascolartos cinereus)
-
-(pro Tier) 25 m2 4 m
-
-____________________________________________________________________
+| Koala (Phascolartos cinereus) (pro Tier) | 25 m2 | 4 m |
 
 (2) Die Temperaturen in den Innenanlagen dürfen nicht unter 15°C, bei tropischen Arten nicht unter 18°C, bei einer rel. Luftfeuchtigkeit über 60%. liegen
 
@@ -404,7 +340,7 @@ ____________________________________________________________________
 
 (5) Die Nahrung muss bei Kletterbeutlern aus gemischter Kost, bei Koalas aus Eukalyptus bestehen.
 
-7.2.4. Wombats (Vombatidae)
+### 7.2.4. Wombats (Vombatidae)
 
 (1) Die Größe der Außenanlage muss eine Mindestfläche von 100 m2 pro Tier, die Größe der Innenanlage eine Mindestfläche von 20 m2 pro Tier aufweisen. Eine Freianlage muss angeboten werden. Der ganzjährige Zugang zum Außengehege muss zumindest tagsüber gewährleistet sein.
 
@@ -416,67 +352,25 @@ ____________________________________________________________________
 
 (5) Neben Heu, Obst, Gemüse und Brot sind den Tieren laufend Zweige und Äste anzubieten.
 
-7.2.5. Kängurus (Macropodidae)
+### 7.2.5. Kängurus (Macropodidae)
 
 (1) Mit Ausnahme der Ratten- und Bennettkängurus, sind allen Känguruarten Außen- und Innengehege bereit zu stellen. Der ganzjährige Zugang ist zumindest tagsüber zu gewährleisten. Für das Rattenkänguru ist nur eine Innenanlage, für das Bennettkänguru nur eine Außenanlage notwendig.
 
 (2) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Innengehege (Mindestmaße) (bis höchstens 5 Tiere, jedes weitere Tier zusätzlich 10% der Fläche) | Außengehege (Mindestmaße) (bis höchstens 5 Tiere, jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Innengehege Außengehege
+| Rattenkängurus (Potoroinae) | 16 m2 | - |
 
-(Mindestmaße) (Mindestmaße)
+| Bennettkängurus (Wallabia rufogrisea) | - | 300 m2 |
 
-(bis höchstens (bis höchstens
+| große Känguruarten, Riesenkängurus (Macropus) wie Bergkängurus (Macopus robustus) | 25 m2 | 500 m2 |
 
-5 Tiere, jedes 5 Tiere, jedes
+| mittelgroße Arten, wie Felsenkänguru (Petrogasle), Arten der Gattung Wallabia | 20 m2 | 300 m2 |
 
-weitere Tier weitere Tier
+| kleinen Kängurus wie Filander (Thylogae) | 4 m2 | 200 m2 |
 
-zusätzlich 10% zusätzlich 10%
-
-der Fläche) der Fläche)
-
-___________________________________________________________________
-
-Rattenkängurus (Potoroinae) 16 m2 -
-
-____________________________________________________________________
-
-Bennettkängurus (Wallabia
-
-rufogrisea) - 300 m2
-
-____________________________________________________________________
-
-große Känguruarten,
-
-Riesenkängurus (Macropus) wie
-
-Bergkängurus (Macopus robustus) 25 m2 500 m2
-
-____________________________________________________________________
-
-mittelgroße Arten, wie
-
-Felsenkänguru (Petrogasle),
-
-Arten der Gattung Wallabia 20 m2 300 m2
-
-____________________________________________________________________
-
-kleinen Kängurus wie Filander
-
-(Thylogae) 4 m2 200 m2
-
-____________________________________________________________________
-
-Baumkängurus (Dendrolagus):
-
-pro Paar Raumhöhe mindestens 3 m 20 m2 20 m2
-
-____________________________________________________________________
+| Baumkängurus (Dendrolagus): pro Paar Raumhöhe mindestens 3 m | 20 m2 | 20 m2 |
 
 (3) Bennetkängurus dürfen ganzjährig im Freien gehalten werden, wenn geeignete Unterstände gegen Witterungseinflüsse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze, für alle Tiere gleichzeitig in einem Gehege zur Verfügung stehen. Bei den anderen Arten muss die Temperatur in den Innenanlagen zum Überwintern mindestens 15°C betragen.
 
@@ -486,35 +380,17 @@ ____________________________________________________________________
 
 (6) Den Tieren sind Obst, Gemüse, Heu, Rauhfutter, Kraftfutter, Blätter und Äste anzubieten.
 
-7.3. Insektenfresser (Insectivora)
+### 7.3. Insektenfresser (Insectivora)
 
-7.3.1. Igel (Erinaceidae)
+### 7.3.1. Igel (Erinaceidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (pro Tier, jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße)
+| Weißbauchigel (Atelerix albiventris) | 2 m2 |
 
-(pro Tier, jedes weitere Tier
-
-zusätzlich 10% der Fläche)
-
-____________________________________________________________________
-
-Weißbauchigel (Atelerix
-
-albiventris) 2 m2
-
-____________________________________________________________________
-
-(alle anderen Arten von Igel
-
-inklusive der europäischen Igel,
-
-Erinaceus europaeus) 6 m2
-
-____________________________________________________________________
+| (alle anderen Arten von Igel inklusive der europäischen Igel, Erinaceus europaeus) | 6 m2 |
 
 (2) Europäische Igel sind Winterschläfer und sind in entsprechenden Schutzhöhlen und Nestern im Freien zu überwintern. Bei den wärmebedürftigen Arten muss die Gehegetemperatur mindestens 15°C betragen.
 
@@ -524,31 +400,15 @@ ____________________________________________________________________
 
 (5) Neben tierischem Eiweiß ist den Tieren pflanzliche Kost anzubieten.
 
-7.3.2. Tanreks (Tanrecoidea)
+### 7.3.2. Tanreks (Tanrecoidea)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße)
+| Igeltanreks (Setifer, Echinops) (pro Paar) | 2 m2 |
 
-(jedes weitere Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Igeltanreks (Setifer, Echinops)
-
-(pro Paar) 2 m2
-
-____________________________________________________________________
-
-Große Tanreks (Tenrec ecaudatus)
-
-(pro Paar) 6 m2
-
-____________________________________________________________________
+| Große Tanreks (Tenrec ecaudatus) (pro Paar) | 6 m2 |
 
 (2) Die Temperatur der Innengehege muss mindestens 18°C betragen.
 
@@ -558,47 +418,17 @@ ____________________________________________________________________
 
 (5) Neben tierischem Eiweiß wie Fleisch und Insekten muss den Tieren Obst angeboten werden.
 
-7.4. Fledertiere (Chiroptera)
+### 7.4. Fledertiere (Chiroptera)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (Gruppe bis zu 20 Tieren, jedes weitere Tier zusätzlich 10% der Fläche) | Gehegehöhe (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe
+| Große Flughunde, wie der Gattung Pteropus | 100 m2 | 5 m |
 
-(Mindestmaße) (Mindestmaße)
+| kleineren Flughunden, wie Nilflughunde (Rousettus aegyptiacus) | 30 m2 | 3 m |
 
-(Gruppe bis zu
-
-20 Tieren,
-
-jedes weitere
-
-Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Große Flughunde, wie der Gattung
-
-Pteropus 100 m2 5 m
-
-____________________________________________________________________
-
-kleineren Flughunden, wie
-
-Nilflughunde (Rousettus
-
-aegyptiacus) 30 m2 3 m
-
-____________________________________________________________________
-
-Kleine tropische Fledermäuse, wie
-
-der Gattung Glossophaga 20 m2 2,5 m
-
-____________________________________________________________________
+| Kleine tropische Fledermäuse, wie der Gattung Glossophaga | 20 m2 | 2,5 m |
 
 (2) Die Temperaturen dürfen nicht unter 15°C liegen. Bei allen tropischen Fledermäusen darf die Temperatur von 21°C nicht unterschritten werden. Eine erhöhte Luftfeuchte von mind. 70% ist erforderlich.
 
@@ -608,61 +438,23 @@ ____________________________________________________________________
 
 (5) Flughunde und Fruchtvampire sind mit Obst zu ernähren. Vampiren müssen Rinderblut und Insekten angeboten werden. Fledermäusen müssen Insekten angeboten werden.
 
-7.5. Nagetiere (Rodentia)
+### 7.5. Nagetiere (Rodentia)
 
-7.5.1. Hörnchen (Sciuroidae)
+### 7.5.1. Hörnchen (Sciuroidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (jedes weitere Tier zusätzlich 10% der Fläche) | Gehegehöhe (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe
+| Kleine Hörnchen, wie zB Streifenhörnchen (Tamias), pro Paar | 2 m2 | 2 m |
 
-(Mindestmaße) (Mindestmaße)
+| Größere Arten, wie zB Eichhörnchen (Sciurus), Gleithörnchen (Pteromyinae), Borstenhörnchen (Xerini), pro Paar | 8 m2 | 2 m |
 
-(jedes weitere
+| großen Arten, wie Riesenhörnchen (Ratufini), pro Paar | 16 m2 | 2,5 m |
 
-Tier zusätzlich
+| Präriehunde (Cynomys), Ziesel (Spermophilus) bis zu 5 Tiere | 40 m2 | - |
 
-10% der Fläche)
-
-____________________________________________________________________
-
-Kleine Hörnchen, wie zB
-
-Streifenhörnchen (Tamias),
-
-pro Paar 2 m2 2 m
-
-____________________________________________________________________
-
-Größere Arten, wie zB Eichhörnchen
-
-(Sciurus), Gleithörnchen
-
-(Pteromyinae), Borstenhörnchen
-
-(Xerini), pro Paar 8 m2 2 m
-
-____________________________________________________________________
-
-großen Arten, wie Riesenhörnchen
-
-(Ratufini), pro Paar 16 m2 2,5 m
-
-____________________________________________________________________
-
-Präriehunde (Cynomys), Ziesel
-
-(Spermophilus) bis zu 5 Tiere 40 m2 -
-
-____________________________________________________________________
-
-Murmeltiere (Marmota), bis zu
-
-5 Tiere 80 m2 -
-
-____________________________________________________________________
+| Murmeltiere (Marmota), bis zu 5 Tiere | 80 m2 | - |
 
 (2) Winterharte Hörnchenarten wie Eichhörnchen, Flughörnchen und Murmeltier sowie winterschlafende Tiere wie Präriehunde und Murmeltiere dürfen ganzjährig im Außengehege gehalten werden, wenn frostfreie Schlafstellen und Nester vorhanden sind. Tropische Hörnchen wie Prevost-Hörnchen und Riesenhörnchen sind in der Winterzeit in Innenräumen zu halten. Bei tropischen Arten darf die Temperatur von 18°C nie unterschritten werden.
 
@@ -672,23 +464,13 @@ ____________________________________________________________________
 
 (5) Zur Abnutzung der Zähne sind den Tieren regelmäßig Äste und anderen Hartmaterialien anzubieten. Ein zusätzliches Angebot von tierischem Eiweiß ist notwendig.
 
-7.5.2. Springhasen (Pedetoidae)
+### 7.5.2. Springhasen (Pedetoidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Tiere | Gehegegröße (Mindestmaße) (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Tiere Gehegegröße (Mindestmaße)
-
-(jedes weitere Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Bis zu höchstens 5 adulte Tiere 20 m2
-
-____________________________________________________________________
+| Bis zu höchstens 5 adulte Tiere | 20 m2 |
 
 (2) Die Innenanlagen müssen eine Temperatur von mindestens 18°C aufweisen.
 
@@ -696,7 +478,7 @@ ____________________________________________________________________
 
 (4) Die Tiere sind in Gruppen zu halten. Eine Vergesellschaftung in Nachttierhäusern, zum Beispiel mit Erdferkeln, ist möglich.
 
-7.5.3. Biber (Castoridae)
+### 7.5.3. Biber (Castoridae)
 
 (1) Der Raumbedarf pro Paar mit Jungen hat aufzuweisen:
 
@@ -712,37 +494,15 @@ ____________________________________________________________________
 
 (5) Den Tieren sind Äste, Zweige und ergänzend Obst, Gemüse und Brot anzubieten.
 
-7.5.4. Mäuseartige (Muroidea)
+### 7.5.4. Mäuseartige (Muroidea)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) (Gruppenhaltung) |
 
-Arten Gehegegröße
+| kleinere Arten, wie Zwerghamster (Cricetini), Hausmäuse (Mus), Streifenmäuse (Sicista), Stachelmäuse (Acomys), Baumwollratten (Sigmodon) | 1 m2 |
 
-(Mindestmaße)
-
-(Gruppenhaltung)
-
-____________________________________________________________________
-
-kleinere Arten, wie Zwerghamster
-
-(Cricetini), Hausmäuse (Mus),
-
-Streifenmäuse (Sicista),
-
-Stachelmäuse (Acomys),
-
-Baumwollratten (Sigmodon) 1 m2
-
-____________________________________________________________________
-
-größere Arten, wie
-
-Riesenhamsterratten (Cricetomys) 4 m2
-
-____________________________________________________________________
+| größere Arten, wie Riesenhamsterratten (Cricetomys) | 4 m2 |
 
 (2) Arten aus kälteren Klimaten wie Zwerghamster und Wühlmäuse dürfen in der Winterzeit bei abgesenkten Temperaturen gehalten werden. Bei wärmeliebenden Arten darf die Temperatur 15°C nicht unterschreiten.
 
@@ -752,31 +512,15 @@ ____________________________________________________________________
 
 (5) Mäuseartigen sind zusätzliche Gaben von tierischem Eiweiß anzubieten.
 
-7.5.5. Stachelschweine (Hystricoidea)
+### 7.5.5. Stachelschweine (Hystricoidea)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) |
 
-Arten Gehegegröße
+| Stachelschweine (Hystricidae) (pro Paar) | 40 m2 |
 
-(Mindestmaße)
-
-____________________________________________________________________
-
-Stachelschweine (Hystricidae)
-
-(pro Paar) 40 m2
-
-____________________________________________________________________
-
-für kleinere Arten, wie
-
-Quastenstachler (Atherurus)
-
-(pro Paar) 15 m2
-
-____________________________________________________________________
+| für kleinere Arten, wie Quastenstachler (Atherurus) (pro Paar) | 15 m2 |
 
 (2) Stachelschweine der Gattung Hystrix dürfen mit Unterstand ganzjährig in der Freianlage gehalten werden. Tropische Arten, wie Quastenstachler und Zwergstachelschwein, sind zumindest zur Winterzeit in Innenräumen nicht unter 18°C zu halten.
 
@@ -786,7 +530,7 @@ ____________________________________________________________________
 
 (5) Stachelschweinen sind frische Pflanzenkost und Äste sowie Knochen zum Nagen mit Fleischresten anzubieten.
 
-7.5.6. Baum- oder Ferkelratten (Capromyidae)
+### 7.5.6. Baum- oder Ferkelratten (Capromyidae)
 
 (1) Innen- und Außengehege haben pro Tierpaar mindestens 20 m2 aufzuweisen.
 
@@ -798,13 +542,11 @@ ____________________________________________________________________
 
 (5) Den Tieren sind überwiegend Pflanzenkost und regelmäßig frische Äste anzubieten.
 
-7.5.7. Nutrias (Myocastoridae)
+### 7.5.7. Nutrias (Myocastoridae)
 
 (1) Gehege mit bis zu 20 Tieren haben folgende Maße aufzuweisen:
 
-- 1. Mindestfläche Außenanlage: 100 m2, davon Wasserfläche:
-
-mindestens 20 m2
+- 1. Mindestfläche Außenanlage: 100 m2, davon Wasserfläche: mindestens 20 m2
 
 - 2. Mindestfläche Innenboxen: 3 m2
 
@@ -818,29 +560,15 @@ Für jedes weitere Tier sind zusätzlich 10% der Mindestfläche vorzusehen.
 
 (5) Den Tieren sind Äste und Zweige sowie zusätzlich Obst, Gemüse und Brot anzubieten.
 
-7.5.8. Chinchillaartige (Chinchilloidea) als Wildarten
+### 7.5.8. Chinchillaartige (Chinchilloidea) als Wildarten
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße),
+| Chinchillas (Chinchilla) (pro Paar) | 8 m2 |
 
-(jedes weitere Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Chinchillas (Chinchilla)
-
-(pro Paar) 8 m2
-
-____________________________________________________________________
-
-Viscacha (Lagostomus) (pro Paar) 20 m2
-
-____________________________________________________________________
+| Viscacha (Lagostomus) (pro Paar) | 20 m2 |
 
 (2) Den Tieren sind sowohl ein Innen- als auch ein Außengehege bereit zu stellen. Die Raumhöhe muss mindestens 2 m betragen.
 
@@ -852,35 +580,15 @@ ____________________________________________________________________
 
 (6) Zur Zahnabnutzung ist für regelmäßige Gaben von Ästen und anderen Hartmaterialien zu sorgen.
 
-7.5.9. Meerschweinchen (Caviidae) als Wildarten
+### 7.5.9. Meerschweinchen (Caviidae) als Wildarten
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße),
+| Arten wie Wieselmeerschweinchen (Galea musteloides), Aperea (Caviinae aperea) und Bergmeerschweinchen (Keredon), bis 10 Tiere | 10 m2 |
 
-(jedes weitere Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Arten wie Wieselmeerschweinchen
-
-(Galea musteloides), Aperea
-
-(Caviinae aperea) und
-
-Bergmeerschweinchen (Keredon),
-
-bis 10 Tiere 10 m2
-
-____________________________________________________________________
-
-Maras (Dolichotinae), pro Paar 60 m2
-
-____________________________________________________________________
+| Maras (Dolichotinae), pro Paar | 60 m2 |
 
 (2) Pampashasen (Maras) dürfen ganzjährig im Freien gehalten werden, wenn ihnen entsprechende Unterschlupfmöglichkeiten und Wetterschutz geboten werden. Wilde Meerschweinchen sind an den frostigen Wintertagen in frostgeschützten Innenanlagen unterzubringen.
 
@@ -890,33 +598,13 @@ ____________________________________________________________________
 
 (5) Das Futter muss reich an tierischem Eiweiß sein. Zur Zahnabnutzung ist für regelmäßige Gaben von Ästen und anderen Hartmaterialien zu sorgen.
 
-7.5.10. Wasserschweine (Hydrochoeridae)
+### 7.5.10. Wasserschweine (Hydrochoeridae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Art | Außengehegegröße (Mindestmaße), (jedes weitere Tier zusätzlich 10% der Fläche) | Innengehege (Mindestmaße), (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Art Außengehege- Innengehege
-
-größe (Mindestmaße),
-
-(Mindestmaße), (jedes weitere
-
-(jedes weitere Tier zusätzlich
-
-Tier zusätzlich 10% der Fläche)
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Wasserschweine
-
-(Hydrochoerus hydrochaeris)
-
-(pro Paar) 100 m2 10 m2
-
-____________________________________________________________________
+| Wasserschweine (Hydrochoerus hydrochaeris) (pro Paar) | 100 m2 | 10 m2 |
 
 (2) Ein ganzjährig Zugang zum Außengehege muss gewährleistet sein.
 
@@ -930,29 +618,15 @@ Bei Kälte müssen sie wahlweise ein Innengehege mit einer Mindesttemperatur von
 
 (6) Das bereitzustellende Futter hat vor allem auch Äste zu enthalten.
 
-7.5.11. Agutis (Dasyproctidae)
+### 7.5.11. Agutis (Dasyproctidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße),
+| Agutis (Dasyproctidae) (Gruppe bis höchstens 5 Tiere) | 20 m2 |
 
-(jedes weitere Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Agutis (Dasyproctidae) (Gruppe bis
-
-höchstens 5 Tiere) 20 m2
-
-____________________________________________________________________
-
-Pakas (Cuniculinae) (pro Paar) 20 m2
-
-____________________________________________________________________
+| Pakas (Cuniculinae) (pro Paar) | 20 m2 |
 
 (2) Pakas und Agutis müssen im Winterhalbjahr in einem geheizten Haus untergebracht werden, dessen Temperatur 15°C nicht unterschreiten darf.
 
@@ -962,23 +636,13 @@ ____________________________________________________________________
 
 (5) Das Futter muss reich an tierischem Eiweiß sein. Zur Zahnabnutzung ist für regelmäßige Gaben von Ästen und anderen Hartmaterialien zu sorgen.
 
-7.5.12. Baumstachler (Erethizontoidea)
+### 7.5.12. Baumstachler (Erethizontoidea)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße),
-
-(jedes weitere Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-pro Paar 30 m2
-
-____________________________________________________________________
+| pro Paar | 30 m2 |
 
 (2) Tropische und subtropische Arten wie Greifstachler müssen im Winter in geheizten Häusern bei mindestens 18°C gehalten werden.
 
@@ -988,31 +652,15 @@ ____________________________________________________________________
 
 (5) Den Tieren sind überwiegend Pflanzenkost und frische Äste anzubieten.
 
-7.6. Hasenartige (Lagomorpha)
+### 7.6. Hasenartige (Lagomorpha)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (jedes weitere Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße),
+| Schneehase( Lepus timidus t.), Pfeifhasen (Ochotona) (pro Paar) | 20 m2 |
 
-(jedes weitere Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Schneehase( Lepus timidus t.),
-
-Pfeifhasen (Ochotona) (pro Paar) 20 m2
-
-____________________________________________________________________
-
-Wildkaninchen (Oryctolagus
-
-cuniculus) (Gruppe bis 5 Tiere) 20 m2
-
-____________________________________________________________________
+| Wildkaninchen (Oryctolagus cuniculus) (Gruppe bis 5 Tiere) | 20 m2 |
 
 (2) Schneehasen und Kaninchen dürfen ganzjährig im Freien gehalten werden wenn trockene Unterstände angeboten werden.
 
@@ -1022,9 +670,9 @@ ____________________________________________________________________
 
 (5) Den Tieren müssen hauptsächlich frisches Grünfutter und Heu sowie frische Äste und Zweige zur Abnützung der Zähne angeboten werden.
 
-7.7. Herrentiere (Primates)
+### 7.7. Herrentiere (Primates)
 
-7.7.1. Nachtaktive Affen
+### 7.7.1. Nachtaktive Affen
 
 (1) Als Nachtaktive Affen werden folgende Arten bezeichnet:
 
@@ -1036,47 +684,15 @@ Nachtaffen.
 
 (2) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) | Gehegehöhe*1) (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe *1)
+| Mausmakis (Microcebus murinus), Paar oder Familiengruppe | 3 m2 | 2 m |
 
-(Mindestmaße) (Mindestmaße)
+| Loris (Lorisidae), Galagos (Galagidae), Koboldmakis (Tasiidae), Fettschwanzmakis (Cheirogaleus medius), Paar oder Familiengruppe | 4 m2 | 2 m |
 
-____________________________________________________________________
+| Riesengalagos (Otolemur crassicaudatus) und Nachtaffen (Aotes trivirgatus), Paar oder Familiengruppe | 20 m2 | 3 m |
 
-Mausmakis (Microcebus murinus),
-
-Paar oder Familiengruppe 3 m2 2 m
-
-____________________________________________________________________
-
-Loris (Lorisidae), Galagos
-
-(Galagidae), Koboldmakis
-
-(Tasiidae), Fettschwanzmakis
-
-(Cheirogaleus medius), Paar oder
-
-Familiengruppe 4 m2 2 m
-
-____________________________________________________________________
-
-Riesengalagos (Otolemur
-
-crassicaudatus) und Nachtaffen
-
-(Aotes trivirgatus), Paar oder
-
-Familiengruppe 20 m2 3 m
-
-____________________________________________________________________
-
-Fingertiere (Daubentoniidae),
-
-Paar mit Jungtier 20 m2 3 m
-
-____________________________________________________________________
+| Fingertiere (Daubentoniidae), Paar mit Jungtier | 20 m2 | 3 m |
 
 (3) Die Temperaturen der Innenanlagen muss für nachtaktiven Primaten aus tropischen Ländern mindestens 20°C betragen. Die Luftfeuchtigkeit muss 50 bis 75% betragen. Es ist für eine Tageslichtlänge von 12 Stunden mit einem dem natürlichen Sonnenlicht entsprechenden Lichtspektrum zu sorgen.
 
@@ -1086,47 +702,17 @@ ____________________________________________________________________
 
 (6) Die Fütterung muss mehrmals, mindestens jedoch zweimal täglich erfolgen. Den Tieren sind vielseitige Obst- und Gemüse anzubieten, wobei die Fütterung tierisches Eiweiß zum Beispiel Heuschrecken, Grillen und neugeborene Mäuse, beinhalten muss.
 
-7.7.2. Spitzhörnchen (Scandentia) und Lemuren (Lemuriformes)
+### 7.7.2. Spitzhörnchen (Scandentia) und Lemuren (Lemuriformes)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Innenanlage (Mindestmaße), (Paar oder Familiengruppe) | Außenanlage (Mindestmaße), (Paar oder Familiengruppe) | Gehegehöhe*1) (Mindestmaße), |
 
-Arten Innenanlage Außenanlage Gehegehöhe *1)
+| Spitzhörnchen (Scandentia) | 5 m2 | - | 2 m |
 
-(Mindestmaße), (Mindestmaße), (Mindestmaße),
+| Arten aus der Familie der Lemurenartigen (Lemuridae) | 15 m2 | 40 m2 | 2,5 m |
 
-(Paar oder (Paar oder
-
-Familiengruppe) Familiengruppe)
-
-____________________________________________________________________
-
-Spitzhörnchen
-
-(Scandentia) 5 m2 - 2 m
-
-____________________________________________________________________
-
-Arten aus der
-
-Familie der
-
-Lemurenartigen
-
-(Lemuridae) 15 m2 40 m2 2,5 m
-
-____________________________________________________________________
-
-Arten aus der
-
-Familie der
-
-Indriartigen
-
-(Indriidae) 30 m2 60 m2 4 m
-
-____________________________________________________________________
+| Arten aus der Familie der Indriartigen (Indriidae) | 30 m2 | 60 m2 | 4 m |
 
 (2) Für Lemurenartige und Indriartige müssen sowohl Innen- und Außenanlagen vorhanden sein. Der ganzjährige Zugang zur Außenanlage mit mindestens 2 Aus- oder Eingängen, ist zumindest tagsüber zu gewähren.
 
@@ -1142,29 +728,15 @@ Beschäftigungsmaterialien und -futter sind anzubieten.
 
 (7) Die Fütterung soll mehrmals jedoch mindestens dreimal täglich erfolgen. Ein vielseitiges Angebot an Obst und Gemüse im jahreszeitlichen Wechsel, belaubte Äste sowie tierisches Eiweiß sind anzubieten.
 
-7.7.3. Springtamarine (Callimiconidae) und Krallenaffen (Callithricidae)
+### 7.7.3. Springtamarine (Callimiconidae) und Krallenaffen (Callithricidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (Paar oder Familiengruppe) | Gehegehöhe*1) (Mindestmaße), |
 
-Arten Gehegegröße Gehegehöhe *1)
+| Zwergseidenäffchen(Callithrix pygmaea) | 4 m2 | 2 m |
 
-(Mindestmaße), (Mindestmaße)
-
-Paar oder
-
-Familiengruppe)
-
-____________________________________________________________________
-
-Zwergseidenäffchen(Callithrix
-
-pygmaea) 4 m2 2 m
-
-____________________________________________________________________
-
-alle andere Arten 10 m2 2,5 m
+| alle andere Arten | 10 m2 | 2,5 m |
 
 ____________________________________________________________________
 
@@ -1176,55 +748,17 @@ ____________________________________________________________________
 
 (5) Den Tieren ist ein vielseitiges Angebot an Obst und Gemüse anzubieten. Das Futter muss reich an tierischem Eiweiß, Vitaminen und Mineralien sein. Während der Wintermonate sind den Tieren bei ausschließlicher Innenhaltung Zusätze von Vitamin D3 zu geben. Für eine Familie sind mehrere Futternäpfe im Gehege zu verteilen. Als Beschäftigungsfutter sind Obst, Holzstückchen mit Honig, lebende Insekten, Gummi Arabicum oder Ähnliches anzubieten.
 
-7.7.4. Kapuzinerartige (Cebidae): Springaffen (Callicebus), Sakis (Pithecia), Uakaris (Cacajao), Totenkopfäffchen (Saimiri sciureus), Kapuziner (Cebus), Brüllaffen (Alouattinae, Alouatta), Wollaffen (Lagothrix), Klammeraffen (Ateles)
+### 7.7.4. Kapuzinerartige (Cebidae): Springaffen (Callicebus), Sakis (Pithecia), Uakaris (Cacajao), Totenkopfäffchen (Saimiri sciureus), Kapuziner (Cebus), Brüllaffen (Alouattinae, Alouatta), Wollaffen (Lagothrix), Klammeraffen (Ateles)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), Paar oder Familiengruppe bis höchstens 5 Tiere, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe*1) (Mindestmaße), |
 
-Arten Gehegegröße Gehegehöhe *1)
+| Totenkopfäffchen (Saimiri sciureus), Springaffen (Callicebus), kleine Saki-Arten | 16 m2 | 2,5 m |
 
-(Mindestmaße), (Mindestmaße),
+| Saki-Arten (Pithecia), Uakaris (Cacajao), Kapuziner (Cebus), Brüllaffen (Alouattinae, Alouatta) | 20 m2 | 3 m |
 
-Paar oder
-
-Familiengruppe
-
-bis höchstens
-
-5 Tiere, jedes
-
-weitere adulte
-
-Tier zusätzlich
-
-10% der Fläche)
-
-____________________________________________________________________
-
-Totenkopfäffchen (Saimiri
-
-sciureus), Springaffen
-
-(Callicebus), kleine Saki-Arten 16 m2 2,5 m
-
-____________________________________________________________________
-
-Saki-Arten (Pithecia), Uakaris
-
-(Cacajao), Kapuziner (Cebus),
-
-Brüllaffen (Alouattinae,
-
-Alouatta) 20 m2 3 m
-
-____________________________________________________________________
-
-Wollaffen (Lagothrix),
-
-Klammeraffen (Ateles) 30 m2 3 m
-
-____________________________________________________________________
+| Wollaffen (Lagothrix), Klammeraffen (Ateles) | 30 m2 | 3 m |
 
 (2) Es sind sowohl Innen- und Außenanlagen erforderlich, jeweils mit den gleichen Mindestanforderungen an die Gehegefläche. Der ganzjährige Zugang zur Außenanlage mit mindestens 2 Aus- oder Eingängen, ist zumindest tagsüber zu gewähren.
 
@@ -1238,7 +772,7 @@ ____________________________________________________________________
 
 (7) Sakis, Brüllaffen, Klammeraffen und Wollaffen sind ein vielseitiges Obst- und Gemüseangebot sowie Getreide, Nüsse und zusätzlich tierisches Eiweiß anzubieten. Es sind mehrere Futterstellen einzurichten, damit auch rangniedere Tiere Futter erlangen können.
 
-7.7.5. Meerkatzen (Cercopithecus spp.)
+### 7.7.5. Meerkatzen (Cercopithecus spp.)
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
@@ -1258,7 +792,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Mehrmals, jedoch mindestens zweimal täglich, muss Futter in Form von vielseitiger Obst- und Gemüsenahrung, Getreide und ausreichend tierischem Eiweiß angeboten werden. Laubzweige und Maisstrünke sind als Beschäftigungsfutter erforderlich.
 
-7.7.6. Husarenaffen (Erythrocebus spp.) und Mangaben (Cercocebus spp.)
+### 7.7.6. Husarenaffen (Erythrocebus spp.) und Mangaben (Cercocebus spp.)
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
@@ -1280,7 +814,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Mehrmals, jedoch mindestens zweimal täglich, sind Futter in Form von vielseitiger Obst- und Gemüsenahrung, Getreide und ausreichend tierischem Eiweiß sowie Laubzweige als Beschäftigungsfutter anzubieten.
 
-7.7.7. Makaken (Macaca spp. und Cynopithecus sp.)
+### 7.7.7. Makaken (Macaca spp. und Cynopithecus sp.)
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
@@ -1304,7 +838,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche anzubieten.
 
 (7) Den Tieren sind mehrmals, mindestens jedoch zweimal täglich vielseitige Obst- und Gemüsenahrung, Getreide, ausreichend tierisches Eiweiß sowie Laubzweige oder Ähnliches als Beschäftigungsfutter anzubieten.
 
-7.7.8. Paviane (Papio spp.) und Dscheladas (Theropithecus sp.)
+### 7.7.8. Paviane (Papio spp.) und Dscheladas (Theropithecus sp.)
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
@@ -1326,7 +860,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Pavianen sind mehrmals, jedoch mindestens zweimal täglich sind vielseitige Obst- und Gemüsenahrung, Getreide, ausreichend tierisches Eiweiß sowie Laubzweige, Maisstrünke oder Ähnliches als Beschäftigungsfutter bereitzustellen. Dscheladas sind ausreichend Gras, Heu und frische Blätter anzubieten.
 
-7.7.9. Drill und Mandrill (Mandrillus spp.)
+### 7.7.9. Drill und Mandrill (Mandrillus spp.)
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
@@ -1348,7 +882,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Mehrmals, mindestens jedoch zweimal täglich, sind vielseitige Obst- und Gemüsenahrung, Getreide, ausreichend tierisches Eiweiß sowie Laubzweige oder Ähnliches als Beschäftigungsfutter bereitzustellen.
 
-7.7.10. Schlankaffen (Colobidae): Languren (Presbytis), Stummelaffen (Colobus), Kleideraffen (Pygathrix nemaeus) und Nasenaffen (Nasalis)
+### 7.7.10. Schlankaffen (Colobidae): Languren (Presbytis), Stummelaffen (Colobus), Kleideraffen (Pygathrix nemaeus) und Nasenaffen (Nasalis)
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
@@ -1370,41 +904,19 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (7) Die Fütterung muss mehrmals, jedoch mindestens dreimal täglich mit Laubmahlzeiten, Zusatzfutter mit Blattgemüse und anderen Gemüsearten erfolgen. Auch die Gabe von kleinen Mengen Obst ist vorzusehen. Das Ersatzfutter in Form von Gemüse, Obst und Getreide muss möglichst zellulose- und rohfasenreich sein. Nahrungsmittel wie Banane, Reis, Brot und Nüsse müssen mit größter Vorsicht gegeben werden. Frisches Laub muss in großen Mengen ganzjährig angeboten werden. Im Winter ist tiefgefrorenes und immergrünes Laub zu verwenden. Ergänzend müssen den Tieren tierisches Eiweiß und Beschäftigungsfutter angeboten werden.
 
-7.7.11. Menschenaffen (Pongidae)
+### 7.7.11. Menschenaffen (Pongidae)
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außengehege (Mindestmaße) | Innengehege (Mindestmaße) | Höhe*2) (Mindestmaße) |
 
-Arten Außengehege Innengehege Höhe *2)
+| Gorillas (Gorilla gorilla) | 500 m2 | 300 m2 | 5 m |
 
-(Mindestmaße) (Mindestmaße) (Mindestmaße)
+| Bonobos (Pan paniscus) | 400 m2 | 200 m2 | 6 m |
 
-____________________________________________________________________
+| Schimpansen (Pan troglodytes) | 400 m2 | 200 m2 | 6 m |
 
-Gorillas (Gorilla
-
-gorilla) 500 m2 300 m2 5 m
-
-____________________________________________________________________
-
-Bonobos (Pan
-
-paniscus) 400 m2 200 m2 6 m
-
-____________________________________________________________________
-
-Schimpansen (Pan
-
-troglodytes) 400 m2 200 m2 6 m
-
-____________________________________________________________________
-
-Orang Utans
-
-(Pongo pygmaeus) 300 m2 150 m2 6 m
-
-____________________________________________________________________
+| Orang Utans (Pongo pygmaeus) | 300 m2 | 150 m2 | 6 m |
 
 Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
@@ -1418,7 +930,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Mehrmals, mindestens jedoch dreimal täglich sind, entsprechend den artspezifischen Ansprüchen, vielseitige Obst- und Gemüsenahrung, ausreichend tierisches Eiweiß, Laub und Zweige (auch im Winter) sowie Beschäftigungsfutter in Form von verstreuten Getreidekörnern, künstlichen Termitenhügeln, Rosinenhölzern und Ähnlichem, anzubieten.
 
-7.7.12. Gibbons (Hylobatidae)
+### 7.7.12. Gibbons (Hylobatidae)
 
 (1) Die Gehege haben für ein Paar mit Jungtieren folgende Maße aufzuweisen:
 
@@ -1426,9 +938,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 - 2. Innenanlage (Mindestfläche): 30 m2
 
-- 3. Gehegehöhe (Mindestgröße - bei oben geschlossenen Anlagen):
-
-3,5 m (Innenanlage), 5 m (Außenanlage)
+- 3. Gehegehöhe (Mindestgröße - bei oben geschlossenen Anlagen): 3,5 m (Innenanlage), 5 m (Außenanlage)
 
 (2) Es sind Innen- und Außenanlagen erforderlich. Der ganzjährige freie Zugang zur Außenanlage mit mindestens 2 Aus- oder Eingängen, ist zumindest tagsüber bei geeigneter Witterung zu gewährleisten.
 
@@ -1440,29 +950,17 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Mehrmals, mindestens jedoch dreimal täglich, sind vielseitige Obst- und Gemüsenahrung, ausreichend tierisches Eiweiß sowie Beschäftigungsfutter anzubieten.
 
-7.8. Nebengelenktiere (Xenarthra)
+### 7.8. Nebengelenktiere (Xenarthra)
 
-7.8.1. Gürteltiere (Dasypodidae)
+### 7.8.1. Gürteltiere (Dasypodidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (pro Paar, jedes weitere adulte Tier zusätzlich 10% der Fläche) |
 
-Arten Gehegegröße (Mindestmaße),
+| Riesengürteltier (Priodontini) | 15 m2 |
 
-(pro Paar, jedes weitere adulte
-
-Tier zusätzlich 10% der Fläche)
-
-____________________________________________________________________
-
-Riesengürteltier (Priodontini) 15 m2
-
-____________________________________________________________________
-
-alle anderen Arten 10 m2
-
-____________________________________________________________________
+| alle anderen Arten | 10 m2 |
 
 (2) Die Temperatur muss laufend über 18°C liegen. Kalte Nässe ist zu vermeiden.
 
@@ -1472,31 +970,15 @@ ____________________________________________________________________
 
 (5) Bei einzelnen, insbesonders den aasfressenden Arten muss der tierische Anteil des Futters stark überwiegen. Das Futter des Borstengürteltieres muss zur Zahnabnutzung Festbestandteile wie Wurzeln enthalten.
 
-7.8.2. Ameisenbären (Myrmecophagidae)
+### 7.8.2. Ameisenbären (Myrmecophagidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Art | Außengehegegröße (Mindestmaße) | Innengehege (Mindestmaße) |
 
-Art Außengehege- Innengehege
+| Großer Ameisenbär (Myrmecophaga tridactyla) | 150 m2 pro Paar | 20 m2 pro Tier |
 
-größe (Mindestmaße)
-
-(Mindestmaße)
-
-____________________________________________________________________
-
-Großer Ameisenbär (Myrmecophaga
-
-tridactyla) 150 m2 pro Paar 20 m2 pro Tier
-
-____________________________________________________________________
-
-Tamandua (Tamandua
-
-tetradactyla) *3) 16 m2 pro Tier 16 m2 pro Tier
-
-____________________________________________________________________
+| Tamandua (Tamandua tetradactyla) *3) | 16 m2 pro Tier | 16 m2 pro Tier |
 
 (2) Die Temperatur im Innengelände darf beim Großen Ameisenbär 15°C und beim Tamandua 18°C nicht unterschreiten. Beim Großen Ameisenbär muss zumindest tagsüber ein freier Zugang zum Außengehege ganzjährig gewährleistet sein.
 
@@ -1508,7 +990,7 @@ ____________________________________________________________________
 
 (6) Ameisenbären sind als Zusatz Ameisen, Termiten u.ä. Insekten anzubieten. Tierisches Eiweiß in Form von Hackfleisch, Hundekuchen-Mehl, pflanzliche Produkte, Mineral- und Vitaminzusätze müssen in stark zerkleinerter Breiform dargereicht werden. Die Zugabe von Erde, Torf, Sand oder ähnlichen Ballaststoffen zu den Futtermitteln ist erforderlich.
 
-7.8.3. Faultiere (Bradypodidae)
+### 7.8.3. Faultiere (Bradypodidae)
 
 (1) Die Gehege haben pro Paar folgende Maße aufzuweisen:
 
@@ -1526,7 +1008,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (5) Als Nahrung sind ihnen verschiedenes Laub, Gemüse, gekochter Reis und Obst anzubieten.
 
-7.9. Erdferkel (Tubulidentata)
+### 7.9. Erdferkel (Tubulidentata)
 
 (1) Die Gehege haben pro Paar folgende Maße aufzuweisen:
 
@@ -1546,63 +1028,29 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Den Tiere sind Termiten anzubieten. Tierisches Eiweiß in Form von Hackfleisch, Hundekuchen-Mehl, pflanzliche Produkte, Mineral- und Vitaminzusätze müssen in stark zerkleinerter Breiform dargereicht werden. Die Zugabe von Erde, Torf, Sand oder ähnlichen Ballaststoffen zu den Futtermitteln ist erforderlich.
 
-7.10. Raubtiere (Carnivora)
+### 7.10. Raubtiere (Carnivora)
 
-7.10.1. Marder (Mustelidae)
+### 7.10.1. Marder (Mustelidae)
 
 (1) Die Mindestmaße für Außengehege gelten jeweils für ein erwachsenes Paar:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße) | Gehegehöhe*1) (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe *1)
+| Mauswiesel (Mustela nivalis) | 4 m2 | 2 m |
 
-(Mindestmaße) (Mindestmaße)
+| Hermelin (Mustela erminea) | 10 m2 | 2 m |
 
-____________________________________________________________________
+| Iltis (Pitorius), Nerz (Lutreola) *4) | 20 m2 | 2,5 m |
 
-Mauswiesel (Mustela nivalis) 4 m2 2 m
+| Baummarder (Martes martes), Steinmarder (Martes fiona) | 30 m2 | 2,5 m |
 
-____________________________________________________________________
+| Skunk (Mephitinae), Zwergotter (Amblonyx cinerea) *4) | 20 m2 | 2 m |
 
-Hermelin (Mustela erminea) 10 m2 2 m
+| Honigdachs (Mellivorinae), Dachs (Melinae), Europäischer Otter (Lutra lutra) *4) | 50 m2 | 2 m |
 
-____________________________________________________________________
+| Vielfraß (Gulo gulo) | 200 m2 | 2 m |
 
-Iltis (Pitorius), Nerz
-
-(Lutreola) *4) 20 m2 2,5 m
-
-____________________________________________________________________
-
-Baummarder (Martes martes),
-
-Steinmarder (Martes fiona) 30 m2 2,5 m
-
-____________________________________________________________________
-
-Skunk (Mephitinae), Zwergotter
-
-(Amblonyx cinerea) *4) 20 m2 2 m
-
-____________________________________________________________________
-
-Honigdachs (Mellivorinae), Dachs
-
-(Melinae), Europäischer Otter
-
-(Lutra lutra) *4) 50 m2 2 m
-
-____________________________________________________________________
-
-Vielfraß (Gulo gulo) 200 m2 2 m
-
-____________________________________________________________________
-
-Riesenotter *5) (Pteronura
-
-brasiliensis) 150 m2 2 m
-
-____________________________________________________________________
+| Riesenotter *5) (Pteronura brasiliensis) | 150 m2 | 2 m |
 
 (2) Eine Ausnahme von der Paarhaltung sind Mauswiesel, Hermelin und Nerz. Sie sind außerhalb der Paarungszeit einzeln zu halten.
 
@@ -1618,47 +1066,15 @@ ____________________________________________________________________
 
 (8) Den Tieren sind ganze, der Art entsprechende Futtertiere wie Mäuse, Tagesküken und Fische zu füttern. Vitamin- und Mineralstoff-Zusätze sowie Obst und Gemüse müssen angeboten werden.
 
-7.10.2. Kleinbären (Procyonidae) einschließlich Katzenbären (Ailurus sp.)
+### 7.10.2. Kleinbären (Procyonidae) einschließlich Katzenbären (Ailurus sp.)
 
 (1) Die Gehege haben pro Paar folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße), (pro adultes Paar mit Jungtieren, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe *1) (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe *1)
+| Katzenfrett (Bassariscus), Schlankbär (Bassaricyon gabbii), Wickelbär (Potos flavus) | 16 m2 | 2,5 m |
 
-(Mindestmaße), (Mindestmaße)
-
-(pro adultes
-
-Paar mit
-
-Jungtieren,
-
-jedes weitere
-
-adulte Tier
-
-zusätzlich 10%
-
-der Fläche)
-
-____________________________________________________________________
-
-Katzenfrett (Bassariscus),
-
-Schlankbär (Bassaricyon gabbii),
-
-Wickelbär (Potos flavus) 16 m2 2,5 m
-
-____________________________________________________________________
-
-Nasenbär (Nasua), Waschbär
-
-(Procyon), Kleiner Panda
-
-(Ailurus fulgens) 40 m2 3 m
-
-____________________________________________________________________
+| Nasenbär (Nasua), Waschbär (Procyon), Kleiner Panda (Ailurus fulgens) | 40 m2 | 3 m |
 
 (2) Bei kälteempfindlichen Arten, wie Katzenfrett, Schlankbär, Wickelbär gilt die Gehegegröße sowohl je für das Innen- als auch für das Außengehege. Das Außengehege muss ganzjährig zugängig sein.
 
@@ -1670,89 +1086,19 @@ ____________________________________________________________________
 
 (6) Den Tieren sind Fleisch, Obst und Gemüse anzubieten. Der Kleine Panda muss regelmäßig Bambus erhalten.
 
-7.10.3. Großbären (Ursidae) einschließlich Großer Panda (Ailuropoda sp.)
+### 7.10.3. Großbären (Ursidae) einschließlich Großer Panda (Ailuropoda sp.)
 
 (1) Die Gehege haben pro Paar folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außengehege (Mindestmaße/pro Paar) *6) | Innengehege (Mindestmaße/pro Paar) *6) | Bemerkung |
 
-Arten Außengehege Innengehege Bemerkung
+| Eisbär (Thalarctos) | 400 m2 | Überwinterungsbox 8 m2/Tier | Wasserbecken mit mittlerer Wassertiefe 2 m und Mindestgröße 60 m2 notwendig |
 
-(Mindestmaße/ (Mindestmaße/
+| Braunbär (Ursus arctos), Kragenbär (Ursus thibetanus), | 300 m2 | Überwinterungsraum 6 m2/Tier Wurfbox 6 m2/Tier | für Braunbären Wasserbecken mit Wassertiefe 1,5 m und Mindestgröße 20 m2 notwendig |
 
-pro Paar) *6) pro Paar) *6)
+| Großer Panda (Ailuropoda melanoleuca) | 600 m2 | 50 m2/Tier | Wasserbecken mit Wassertiefe von 1,5 m und Mindestgröße von 20 m2 notwendig |
 
-____________________________________________________________________
-
-Eisbär Überwinterungs- Wasserbecken
-
-(Thalarctos) 400 m2 box mit mittlerer
-
-8 m2/Tier Wassertiefe
-
-2 m und
-
-Mindestgröße
-
-60 m2
-
-notwendig
-
-____________________________________________________________________
-
-Braunbär (Ursus Überwinterungs- für Braunbären
-
-arctos), raum Wasserbecken
-
-Kragenbär 300 m2 6 m2/Tier mit
-
-(Ursus Wurfbox Wassertiefe
-
-thibetanus), 6 m2/Tier 1,5 m und
-
-Mindestgröße
-
-20 m2
-
-notwendig
-
-____________________________________________________________________
-
-Großer Panda Wasserbecken
-
-(Ailuropoda 600 m2 50 m2/Tier mit
-
-melanoleuca) Wassertiefe
-
-von 1,5 m und
-
-Mindestgröße
-
-von 20 m2
-
-notwendig
-
-____________________________________________________________________
-
-Malaienbär
-
-(Helarctos
-
-malayanus)
-
-Lippenbär
-
-(Melursus 300 m2 8 m2/Tier
-
-ursinus)
-
-Brillenbär
-
-(Tremarctos
-
-ornatus)
-
-____________________________________________________________________
+| Malaienbär (Helarctos malayanus) Lippenbär (Melursus rsinus) Brillenbär (Tremarctos ornatus) | 300 m2 | 8 m2/Tier |
 
 (2) Bei Malaien-, Lippen- und Brillenbären muss die Temperatur des Innengeheges mindestens 12°C betragen.
 
@@ -1762,41 +1108,17 @@ ____________________________________________________________________
 
 (5) Den Tieren sind Fleisch, Fisch, Obst, Gemüse und Wirbellose anzubieten. Für Lippenbären ist ein zusätzlich erhöhter Insektenanteil erforderlich, bei Großen Pandas überwiegend Bambus und zusätzlich wenig tierisches Eiweiß.
 
-7.10.4. Schleichkatzen (Viveridae)
+### 7.10.4. Schleichkatzen (Viveridae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außengehege (Mindestmaße/pro Paar) *6) |
 
-Arten Außengehege
+| Zwergmanguste (Mungo mungo) | 10 m2 |
 
-(Mindestmaße/pro Paar) *6)
+| Musang (Paradoxurus), Mungo (Herpestes), Zebramanguste (Mungos mungo), Erdmännchen (Suricata suricatta) | 16 m2 |
 
-____________________________________________________________________
-
-Zwergmanguste (Mungo mungo) 10 m2
-
-____________________________________________________________________
-
-Musang (Paradoxurus), Mungo
-
-(Herpestes), Zebramanguste
-
-(Mungos mungo), Erdmännchen 16 m2
-
-(Suricata suricatta)
-
-____________________________________________________________________
-
-Zibetkatzen (Viverrinae), Fossa
-
-(Cryptoprocta ferox), Binturong
-
-(Arctictis binturong), Ichneumon 30 m2
-
-(Galerella, Ichneumia, Atilax)
-
-____________________________________________________________________
+| Zibetkatzen (Viverrinae), Fossa (Cryptoprocta ferox), Binturong (Arctictis binturong), Ichneumon (Galerella, Ichneumia, Atilax) | 30 m2 |
 
 (2) Den Tieren ist sowohl ein Innen- als auch ein Außengehege einzurichten. Die Größe des Innengeheges muss mindestens 50% des Außengeheges betragen. Der Zugang zur Außenanlage ist zumindest tagsüber ganzjährig zu gewährleisten.
 
@@ -1808,7 +1130,7 @@ ____________________________________________________________________
 
 (6) Den Tieren sind Fleisch, Futtertiere, besonders auch Insekten sowie Obst und Gemüse anzubieten.
 
-7.10.5. Hyänen (Hyaenidae) und Erdwölfe (Protelidae)
+### 7.10.5. Hyänen (Hyaenidae) und Erdwölfe (Protelidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
@@ -1824,53 +1146,21 @@ ____________________________________________________________________
 
 (4) Als Nahrung ist Fleisch mit Knochen anzubieten. Dem Erdwolf als Termitenfresser ist tierisches Eiweiß in Form von Hackfleisch, Hundekuchen-Mehl, etc., pflanzlichen Produkten und Mineral- und Vitaminzusätzen in stark zerkleinerter Breiform anzubieten. Die Zugabe von Erde, Torf, Sand oder ähnlichen Ballaststoffen zu den Futtermitteln ist erforderlich.
 
-7.10.6. Hundeartige (Canidae)
+### 7.10.6. Hundeartige (Canidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße), (pro adultes Paar mit Jungtieren, jedes weitere adulte Tier zusätzlich 10% der Fläche) |
 
-Arten Außenanlage (Mindestmaße),
+| Wölfe (Canis lupus), Afrikanische Wildhunde (Lycaon) | 800 m2 |
 
-(pro adultes Paar mit
+| Rothunde (Cuon) | 400 m2 |
 
-Jungtieren, jedes weitere
+| Mähnenwölfe (Chrysocyon) | 400 m2 |
 
-adulte Tier zusätzlich 10% der
+| Schakal- u. Wolfsartige (Canis), Füchse (Vulpes), Marderhunde (Nyctereutes) | 300 m2 |
 
-Fläche)
-
-____________________________________________________________________
-
-Wölfe (Canis lupus), Afrikanische
-
-Wildhunde (Lycaon) 800 m2
-
-____________________________________________________________________
-
-Rothunde (Cuon) 400 m2
-
-____________________________________________________________________
-
-Mähnenwölfe (Chrysocyon) 400 m2
-
-____________________________________________________________________
-
-Schakal- u. Wolfsartige (Canis),
-
-Füchse (Vulpes), Marderhunde 300 m2
-
-(Nyctereutes)
-
-____________________________________________________________________
-
-Löffelhunde (Otocyon), Waldhunde
-
-(Speothos), Steppenfüchse 100 m2 *7)
-
-(Alopex), Fennek (Fennecus zerda)
-
-____________________________________________________________________
+| Löffelhunde (Otocyon), Waldhunde (Speothos), Steppenfüchse (Alopex), Fennek (Fennecus zerda) | 100 m2 *7) |
 
 (2) Winterharte Arten dürfen ganzjährig im Freien gehalten werden. Als Deckung zum Schutz gegen Witterungsverhältnisse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze sind natürliche Deckungen und Unterstände (Wetterschutz-Boxen) einzurichten. Hunde tropischer Herkunft dürfen nach einer Eingewöhnung ganzjährig in Freigehegen gehalten werden, wenn sie Zugang zu geheizten Innenanlagen mit einer Mindesttemperatur von 18°C haben.
 
@@ -1880,73 +1170,21 @@ ____________________________________________________________________
 
 (5) Als Futter sind Fleisch mit Knochen, frischgetötete ganze Futtertiere und für Mähnenwölfe und Waldhunde eine abwechslungsreiche Kost mit Fisch, Eiern, Obst und Gemüse anzubieten.
 
-7.10.7. Katzen (Felidae)
+### 7.10.7. Katzen (Felidae)
 
-7.10.7.1. Kleinkatzen (Felini)
+### 7.10.7.1. Kleinkatzen (Felini)
 
 (1) Die Außengehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Gehegegröße (Mindestmaße pro adultes Paar mit Jungtieren, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe *1) (Mindestmaße) |
 
-Arten Gehegegröße Gehegehöhe *1)
+| Schwarzfußkatze (Felis nigripes), Salzkatze (Leopardus geoffroyi), Bengalkatze (Prionailurus bengalensis) | 30 m2 | 2,5 m |
 
-(Mindestmaße (Mindestmaße)
+| Wildkatze (Felis silvestris), Manul (Otocolobus manul), Fischkatze (Prionailurus viverrinus), Rohrkatze (Felis chaus) | 30 m2 | 2,5 m |
 
-pro adultes
+| Serval (Leptailurus serval), Wüstenluchs (Caracal caracal), Ozelot (Leopardus pardalis), Jaguarundi oder Wieselkatze (Herpailurus yagouaroundi), Goldkatze (Profelis) | 50 m2 | 3 m |
 
-Paar mit
-
-Jungtieren,
-
-jedes weitere
-
-adulte Tier
-
-zusätzlich 10%
-
-der Fläche)
-
-____________________________________________________________________
-
-Schwarzfußkatze (Felis nigripes),
-
-Salzkatze (Leopardus geoffroyi),
-
-Bengalkatze (Prionailurus 30 m2 2,5 m
-
-bengalensis)
-
-____________________________________________________________________
-
-Wildkatze (Felis silvestris),
-
-Manul (Otocolobus manul),
-
-Fischkatze (Prionailurus 30 m2 2,5 m
-
-viverrinus), Rohrkatze (Felis
-
-chaus)
-
-____________________________________________________________________
-
-Serval (Leptailurus serval),
-
-Wüstenluchs (Caracal caracal),
-
-Ozelot (Leopardus pardalis),
-
-Jaguarundi oder Wieselkatze 50 m2 3 m
-
-(Herpailurus yagouaroundi),
-
-Goldkatze (Profelis)
-
-____________________________________________________________________
-
-Luchs (Lynx) 200 m2 3 m
-
-____________________________________________________________________
+| Luchs (Lynx) | 200 m2 | 3 m |
 
 (2) Bei tropischen Arten müssen das Innengehege mindestens 50% der Mindestanforderungsfläche der angegebenen Gehegegröße aufweisen. Bei wenig temperaturempfindlichen Arten, wie Serval und Wüstenluchs müssen die Innengehege mindestens 30% der Mindestanforderungsfläche der angegebenen Gehegegröße aufweisen. Der Zugang zu den Außengehegen muss ganzjährig zumindest tagsüber und witterungsabhängig gewährleistet werden.
 
@@ -1958,109 +1196,23 @@ ____________________________________________________________________
 
 (6) Als Futter sind ganze, frisch getötete Futtertiere und Fleisch mit Mineralstoff- und Vitaminzusatz anzubieten.
 
-7.10.7.2 Großkatzen (Pantherini)
+### 7.10.7.2 Großkatzen (Pantherini)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außengehege (Mindestmaße), je Paar oder je Weibchen mit Jungen abgetrennt, +10% zusätzliche Fläche für jedes weitere adulte Tier | Innengehege (Mindestmaße), je Paar oder je Weibchen mit Jungen abgetrennt, +10% zusätzliche Fläche für jedes weitere adulte Tier | Gehegehöhe *1) (Mindestmaße) |
 
-Arten Außengehege Innengehege Gehegehöhe *1)
+| Amur-Tiger (Panthera tigris altaica), Amur-Leopard (Panthera pardus orientalis) | 500 m2 | Wetterschutz mit Einstreu | 3,5 m |
 
-(Mindestmaße), (Mindestmaße), (Mindestmaße)
+| Löwe (Panthera leo) | 500 m2 | 10 m2/Tier | 3,5 m |
 
-je Paar oder je Paar oder
+| Tiger (Panthera tigris) (außer Amur-Tiger), Leopard (Panthera pardus) (außer Amur-Leopard), Jaguar (Panthera onca) | 500 m2 | 50 m2 | 3,5 m |
 
-je Weibchen mit je Weibchen mit
+| Puma (Puma concolor), Schneeleopard (Unica unica) | 500 m2 | Wetterschutz mit Einstreu | 3,5 m |
 
-Jungen Jungen
+| Nebelparder (Neofelis nebulosa) | 200 m2 | 50 m2 | 4 m |
 
-abgetrennt, abgetrennt,
-
-+10% +10%
-
-zusätzliche zusätzliche
-
-Fläche für Fläche für
-
-jedes weitere jedes weitere
-
-adulte Tier adulte Tier
-
-____________________________________________________________________
-
-Amur-Tiger
-
-(Panthera tigris
-
-altaica),
-
-Amur-Leopard 500 m2 Wetterschutz 3,5 m
-
-(Panthera pardus mit Einstreu
-
-orientalis)
-
-____________________________________________________________________
-
-Löwe (Panthera
-
-leo) 500 m2 10 m2/Tier 3,5 m
-
-____________________________________________________________________
-
-Tiger (Panthera
-
-tigris) (außer
-
-Amur-Tiger),
-
-Leopard (Panthera
-
-pardus) (außer 500 m2 50 m2 3,5 m
-
-Amur-Leopard),
-
-Jaguar (Panthera
-
-onca)
-
-____________________________________________________________________
-
-Puma (Puma
-
-concolor),
-
-Schneeleopard 500 m2 Wetterschutz
-
-(Unica unica) mit Einstreu 3,5 m
-
-____________________________________________________________________
-
-Nebelparder
-
-(Neofelis 200 m2 50 m2 4 m
-
-nebulosa)
-
-____________________________________________________________________
-
-*8) Gepard
-
-(Acinonyx jubatus)
-
-(je zwei Weibchen
-
-und ein Männchen,
-
-für Weibchen mit 800 m2 10 m2 2,5 m
-
-Jungen eigenes
-
-Gehege
-
-erforderlich)
-
-____________________________________________________________________
+| *8) Gepard (Acinonyx jubatus) (je zwei Weibchen und ein Männchen, für Weibchen mit Jungen eigenes Gehege erforderlich) | 800 m2 | 10 m2 | 2,5 m |
 
 (2) Winterharten Arten wie der Irbis, Amur-Leopard, Amur-Tiger und Puma sind wettergeschützte frostfeste Schlafboxen einzurichten. Für alle anderen Arten und Unterarten sind beheizte Innenräume mit einer Mindesttemperatur von 15°C erforderlich.
 
@@ -2072,53 +1224,17 @@ ____________________________________________________________________
 
 (6) Als Futter sind ganze Futtertiere, Muskelfleisch am Knochen mit Mineralstoff-Vitaminzusatz und gelegentlich Innereien anzubieten.
 
-7.10.8. Wasserraubtiere (Pinnipedia)
+### 7.10.8. Wasserraubtiere (Pinnipedia)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Wasserfläche (Mindestmaße) (für jedes weitere adulte Tier 10% mehr) | Wassertiefe (Mindestmaße) |
 
-Arten Wasserfläche Wassertiefe
+| Arten der Familie der Hundsrobben (Phocidae) und Seehunde (Phocinae), außer Elefantenrobben (Mirounga): bis höchstens 5 Tiere | 200 m2 | 1,5 m |
 
-(Mindestmaße) (Mindestmaße)
+| Arten der Familie der Ohrenrobben (Otariidae): bis höchstens 5 Tiere | 300 m2 | 2 m |
 
-(für jedes
-
-weitere
-
-adulte Tier
-
-10% mehr)
-
-____________________________________________________________________
-
-Arten der Familie der
-
-Hundsrobben (Phocidae) und
-
-Seehunde (Phocinae), außer 200 m2 1,5 m
-
-Elefantenrobben (Mirounga): bis
-
-höchstens 5 Tiere
-
-____________________________________________________________________
-
-Arten der Familie der Ohrenrobben
-
-(Otariidae): bis höchstens 300 m2 2 m
-
-5 Tiere
-
-____________________________________________________________________
-
-Walross (Odobenidae) und
-
-Elefantenrobben (Mirounga): pro 400 m2 3 m
-
-Paar mit Jungtier
-
-____________________________________________________________________
+| Walross (Odobenidae) und Elefantenrobben (Mirounga): pro Paar mit Jungtier | 400 m2 | 3 m |
 
 (2) Bei allen Arten ist darauf zu achten, dass ein Landteil zur Verfügung steht, der es allen Robben erlaubt, sich gleichzeitig am Land aufzuhalten. Neben dem Landteil müssen Absperrboxen vorhanden sein, deren Maße sich nach der Körpergröße der einzelnen Arten richtet, das heißt in einer Absperrbox muss sich eine erwachsene Robbe der jeweiligen Art ohne Mühe ausgestreckt hinlegen und umdrehen können. Zusätzliche Becken für Mutter und Kind oder kranke Tiere sind vorzusehen.
 
@@ -2130,9 +1246,9 @@ ____________________________________________________________________
 
 (6) Mehrmals, jedoch mindestens zweimal täglich ist Futter anzubieten. Als Hauptfutter ist Seefisch mit Zusätzen an Vitaminen und speziell Vitamin B1 (Thiamin) zu geben.
 
-7.11. Rüsseltiere (Proboscidea)
+### 7.11. Rüsseltiere (Proboscidea)
 
-7.11.1. Elefanten (Elephantidae)
+### 7.11.1. Elefanten (Elephantidae)
 
 (1) Die Haltungsansprüche von Afrikanischen (Loxodonta africana) und Asiatischen Elefanten (Elephas maximus) sind weitgehend gleich, sodass beide Arten gemeinsam geregelt sind.
 
@@ -2140,37 +1256,15 @@ ____________________________________________________________________
 
 (3) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Haltungsform | Außenanlage (Mindestmaße) | Innenanlage (Mindestmaße) |
 
-Haltungsform Außenanlage Innenanlage
+| Adulte Elefantenkühe (bis 3 Tiere, für jedes weitere adulte Tier zusätzliche 10% derFläche) | 3.000 m2 | 300 m2 |
 
-(Mindestmaße) (Mindestmaße)
+| Adulter Bulle, pro Tier | 700 m2 | 100 m2 |
 
-____________________________________________________________________
+| Einzelbox pro adulte Elefantenkuh | 40 m2 |
 
-Adulte Elefantenkühe
-
-(bis 3 Tiere, für jedes weitere
-
-adulte Tier zusätzliche 10% der 3.000 m2 300 m2
-
-Fläche)
-
-____________________________________________________________________
-
-Adulter Bulle, pro Tier 700 m2 100 m2
-
-____________________________________________________________________
-
-Einzelbox pro adulte Elefantenkuh 40 m2
-
-____________________________________________________________________
-
-Einzelbox pro adulten
-
-Elefantenbullen 50 m2
-
-____________________________________________________________________
+| Einzelbox pro adulten Elefantenbullen | 50 m2 |
 
 (4) Eine Außen- und eine Innenanlage sind erforderlich. Der Zugang zur Außenanlage muss ganzjährig gewährleistet werden.
 
@@ -2192,7 +1286,7 @@ ____________________________________________________________________
 
 (13) Als Hauptnahrung ist raufaserreiches Futter anzubieten. Zusätzlich müssen ganzjährig bis zu armdicke Äste angeboten werden. Ergänzend sind insbesondere bei trächtigen und im Wachstum befindlichen Tieren Obst, Gemüse, Vitamin- und Mineralstoffmischungen zu verabreichen. Der ständige Zugang zu sauberem Trinkwasser ist zu gewährleisten.
 
-7.11.2. Seekühe (Sirenia)
+### 7.11.2. Seekühe (Sirenia)
 
 (1) Seekühe werden, entsprechend den klimatischen Bedingungen, in Anlagen in beheizbaren Gebäuden bei Tageslicht gehalten. Die Anlage muss aus mindestens drei, durch Schieber abtrennbare, und wenn möglich um eine Insel angeordneten Wasserarealen bestehen, die ein Kreisschwimmen ermöglichen.
 
@@ -2208,7 +1302,7 @@ ____________________________________________________________________
 
 (7) Während der Vegetationsperiode sind den Tieren kultivierte Grassorten wie Weidegras und Knaulgras sowie Wildgräser, außerhalb der Vegetationsperiode Endivien- und Kopfsalat, mindestens viermal pro Tag anzubieten. Als zusätzliches Futter fungieren Wasserpflanzen (Helodea, Potamogeton, Eichhornia), Mais (grüne Pflanzen und Kolben), Gemüse jeglicher Art in kleineren Mengen roh oder in Salzwasser gekocht. Das Futter ist durch Gaben von Vitaminen (A,E) sowie Selen und Kochsalz zu ergänzen.
 
-7.11.3. Schliefer (Hyracoidea)
+### 7.11.3. Schliefer (Hyracoidea)
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
@@ -2226,9 +1320,9 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjä
 
 (5) Die Ernährung hat überwiegend mit pflanzlicher Kost zu erfolgen. Zusätzlich sind tierisches Eiweiß und Gaben von frischen Ästen und Laub erforderlich.
 
-7.12. Unpaarhufer (Perissodactyla)
+### 7.12. Unpaarhufer (Perissodactyla)
 
-7.12.1. Pferdartige Wildtiere (Equidea)
+### 7.12.1. Pferdartige Wildtiere (Equidea)
 
 (1) Die Gehege bis zu einer Gruppe von 5 Tieren haben folgende Maße aufzuweisen:
 
@@ -2244,7 +1338,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjä
 
 (5) Als Futter müssen Grünfutter, Heu, Kraftfutter auf Getreidebasis sowie Saftfutter in Form von Rüben und Möhren sowie Laub und Äste angeboten werden.
 
-7.12.2. Tapire (Tapiridae)
+### 7.12.2. Tapire (Tapiridae)
 
 (1) Die Gehege pro Paar haben folgende Maße aufzuweisen:
 
@@ -2262,7 +1356,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen. 
 
 (5) Den Tieren sind Gras, Heu, Obst, Gemüse, Laub, Äste und Kraftfutter anzubieten.
 
-7.12.3. Nashörner (Rhinocerotidae)
+### 7.12.3. Nashörner (Rhinocerotidae)
 
 (1) Die Gehege pro Paar haben folgende Maße aufzuweisen:
 
@@ -2282,49 +1376,17 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen. 
 
 (6) Den Tieren sind Gras, Heu, Kraftfutter, Obst und Laub anzubieten.
 
-7.13. Paarhufer (Artiodactyla)
+### 7.13. Paarhufer (Artiodactyla)
 
-7.13.1. Schweine (Suidae) und Pekaris (Tayassuidae)
+### 7.13.1. Schweine (Suidae) und Pekaris (Tayassuidae)
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße) (bis zu höchstens 5 adulte Tiere) | Innenanlage (Mindestmaße) (bis zu höchstens 5 adulte Tiere) |
 
-Arten Außenanlage Innenanlage
+| Tropische Arten, wie zB Warzenschwein (Phacochoerus aethiopicus), Buschschwein (Potamochoerus porcus pictus), Hirscheber (Babyrousa babyrussa) | 200 m2 (jedes weitere adulte Tier zusätzlich 10% der Fläche) | 30 m2 plus Wurfbox |
 
-(Mindestmaße) (Mindestmaße)
-
-(bis zu (bis zu
-
-höchstens höchstens
-
-5 adulte Tiere) 5 adulte Tiere)
-
-____________________________________________________________________
-
-Tropische Arten, wie zB 200 m2
-
-Warzenschwein (Phacochoerus (jedes weitere 30 m2
-
-aethiopicus), Buschschwein adulte Tier plus Wurfbox
-
-(Potamochoerus porcus pictus), zusätzlich 10%
-
-Hirscheber (Babyrousa babyrussa) der Fläche)
-
-____________________________________________________________________
-
-Pekaris (Tayassuidae) 100 m2
-
-(jedes weitere 2 m2
-
-adulte Tier (pro Tier)
-
-zusätzlich 10%
-
-der Fläche)
-
-____________________________________________________________________
+| Pekaris (Tayassuidae) | 100 m2 (jedes weitere adulte Tier zusätzlich 10% der Fläche) | 2 m2 (pro Tier) |
 
 (2) Der Zugang zum Außengehege muss für alle Arten ganzjährig gewährleistet sein.
 
@@ -2336,59 +1398,15 @@ ____________________________________________________________________
 
 (6) Den Tieren sind mindestens zweimal täglich, Kraftfutter wie Pellets und Getreide, gekochte Kartoffeln, Gemüse, Obst, Gras, Silage, Laub und wenig Heu anzubieten. Ergänzend ist dem Futter tierisches Eiweiß beizumengen.
 
-7.13.2. Flusspferde (Hippopotamidae)
+### 7.13.2. Flusspferde (Hippopotamidae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße) (pro Paar, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Innenanlage (Mindestmaße) (pro Paar, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Bemerkung |
 
-Arten Außenanlage Innenanlage Bemerkung
+| Zwergflusspferd (Choeropsis liberiensis) | 200 m2 *9) | 20 m2 pro adultes Tier | Ständig zugängiges Wasserbecken: 10 m2 pro Tier, Mindesttiefe 1 m |
 
-(Mindestmaße) (Mindestmaße)
-
-(pro Paar, (pro Paar,
-
-jedes weitere jedes weitere
-
-adulte Tier adulte Tier
-
-zusätzlich 10% zusätzlich 10%
-
-der Fläche) der Fläche)
-
-____________________________________________________________________
-
-Zwergflusspferd 20 m2 Ständig
-
-(Choeropsis 200 m2 *9) pro adultes zugängiges
-
-liberiensis) Tier Wasserbecken:
-
-10 m2 pro
-
-Tier,
-
-Mindesttiefe
-
-1 m
-
-____________________________________________________________________
-
-Flusspferd 20 m2 Ständig
-
-(Hippopotamus 500 m2 pro adultes zugängiges
-
-amphibius) Tier Wasserbecken:
-
-15 m2 pro
-
-Tier,
-
-Mindesttiefe
-
-1,5 m
-
-____________________________________________________________________
+| Flusspferd (Hippopotamus amphibius) | 500 m2 | 20 m2 pro adultes Tier | Ständig zugängiges Wasserbecken: 15 m2 pro Tier, Mindesttiefe 1,5 m |
 
 (2) Bei Flusspferden ist eine ganzjährige Haltung im Außenbereich bei Wassertemperaturen über 15°C möglich. Bei Zwergflusspferden müssen sowohl Wasser- und Lufttemperatur mindestens 18°C betragen.
 
@@ -2398,47 +1416,15 @@ ____________________________________________________________________
 
 (5) Den Tieren sind Gras, Heu, Silage, Kraftfutter, Obst und Gemüse anzubieten.
 
-7.13.3. Kamele (Camelidae)
+### 7.13.3. Kamele (Camelidae)
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße) (bis höchstens 5 adulte Tiere, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Unterstände (Mindestmaße) | Bemerkung |
 
-Arten Außenanlage Unterstände Bemerkung
+| Großkamele (Camelus) | 800 m2 | 6 m2 (pro Tier) |
 
-(Mindestmaße) (Mindestmaße)
-
-(bis höchstens
-
-5 adulte Tiere,
-
-jedes weitere
-
-adulte Tier
-
-zusätzlich 10%
-
-der Fläche)
-
-____________________________________________________________________
-
-Großkamele 6 m2
-
-(Camelus) 800 m2 (pro Tier)
-
-____________________________________________________________________
-
-Kleinkamele
-
-(Guanako, Lama 2 m2 stärkerer
-
-guanicoë und 800 m2 (pro Tier) Laufdrang
-
-Vikunja, Lama
-
-vicugna)
-
-____________________________________________________________________
+| Kleinkamele (Guanako, Lama guanicoë und Vikunja, Lama vicugna) | 800 m2 | 2 m2 (pro Tier) | stärkerer Laufdrang |
 
 (2) Kamelartige sind winterhart und sind ganzjährig in Außengehegen zu halten, wobei Unterstände zum Schutz gegen Witterungsverhältnisse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze, zur Verfügung stehen müssen, die allen Tieren gleichzeitig Platz bieten. Eine Ausnahme bilden Dromedare, ihnen ist eine Innenanlage mit einer Raumtemperatur über 10°C und einer Fläche von 15 m2 pro Tier einzurichten.
 
@@ -2450,7 +1436,7 @@ ____________________________________________________________________
 
 (6) Bei Kamelen ist regelmäßig Klauenpflege durchzuführen.
 
-7.13.4. Zwergböckchen (Tragulina)
+### 7.13.4. Zwergböckchen (Tragulina)
 
 (1) Die Gehege haben pro Paar in der Innenanlage eine Mindestfläche von 30 m2 aufzuweisen. Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
@@ -2462,29 +1448,15 @@ ____________________________________________________________________
 
 (5) Den Tieren sind blattreiches Heu, Grünfutter, frische Äste und Zweige, Obst und Gemüse, Haferflocken und tierisches Eiweiß in Form von Insekten anzubieten.
 
-7.13.5. Giraffen (Giraffinae)
+### 7.13.5. Giraffen (Giraffinae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+_
 
-Tiere Außenanlage Innenanlage Höhe
+| Tiere | Außenanlage (Mindestmaße) *10) | Innenanlage (Mindestmaße) *10) | Höhe (Mindestmaße) |
 
-(Mindestmaße) (Mindestmaße) (Mindestmaße)
-
-*10) *10)
-
-____________________________________________________________________
-
-Bis zu höchstens 30 m2 Innenanlage:
-
-5 Tiere 1000 m2 pro Tier 5,5 m
-
-Eingangstor:
-
-3,2 m
-
-____________________________________________________________________
+| Bis zu höchstens 5 Tiere | 1000 m2 | 30 m2 pro Tier | Innenanlage: 5,5 m Eingangstor: 3,2 m |
 
 (2) Die Temperatur im Innengehege muss mindestens 15°C betragen.
 
@@ -2492,21 +1464,13 @@ ____________________________________________________________________
 
 (4) Die Tiere sind paarweise oder in kleineren Gruppen zu halten.
 
-7.13.6. Okapis (Okapiinae)
+### 7.13.6. Okapis (Okapiinae)
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Tiere | Außenanlage (Mindestmaße) | Innenanlage (Mindestmaße) |
 
-Tiere Außenanlage Innenanlage
-
-(Mindestmaße) (Mindestmaße)
-
-____________________________________________________________________
-
-Pro Tier 150 m2 15 m2
-
-____________________________________________________________________
+| Pro Tier | 150 m2 | 15 m2 |
 
 Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjähriger Zugang zur Außenanlage ist zumindest tagsüber zu gewährleisten.
 
@@ -2518,93 +1482,19 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjä
 
 (5) Den Tieren sind blattreiches Heu, Luzerne, auch in der kalten Jahreszeit reiche Gaben von Ästen und Laub sowie Obst, Gemüse, Kraftfutter und Salzlecksteine anzubieten.
 
-7.13.7. Hirsche (Cervidae) mit Ausnahme von Schalenwild
+### 7.13.7. Hirsche (Cervidae) mit Ausnahme von Schalenwild
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße) (bis höchstens 5 adulte Tiere, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Bemerkung |
 
-Arten Außenanlage (Mindestmaße) Bemerkung
+| in Zoos | sonstige Haltung |
 
-(bis höchstens 5 adulte
+| Kleinhirsche, wie Wasserreh (Hydropotes inermis), Moschustier (Moschus moschiferus), Muntjak (Muntiacus muntjak), Schopfhirsch (Elaphodus cephalophus), Schweinshirsch (Axis porcinus) | 120 m2 | Außengehege ganzjährig zugängig |
 
-Tiere, jedes weitere
+| mittelgroße Arten, wie Weißwedel (Odocoileus virginianus)- und Maultierhirsch (Odocoileus hemionus), Axis (Axis axis), Pferdehirsch (Cervus unicolor), Leierhirsch (Cervus eldi), Sumpfhirsch (Odocoileus dichotomus), Pampashirsch (Odocoileus bezoarticus), Rentier (Rangifer tarandus), | 500 m2 | 5000 m2 in extensiver Haltung |
 
-adulte Tier zusätzlich
-
-10% der Fläche)
-
-___________________________
-
-in Zoos sonstige
-
-Haltung
-
-____________________________________________________________________
-
-Kleinhirsche, wie
-
-Wasserreh (Hydropotes
-
-inermis), Moschustier
-
-(Moschus moschiferus), 120 m2 Außengehege
-
-Muntjak (Muntiacus ganzjährig
-
-muntjak), Schopfhirsch zugängig
-
-(Elaphodus cephalophus),
-
-Schweinshirsch (Axis
-
-porcinus)
-
-____________________________________________________________________
-
-mittelgroße Arten, wie
-
-Weißwedel (Odocoileus
-
-virginianus)- und
-
-Maultierhirsch
-
-(Odocoileus hemionus),
-
-Axis (Axis axis),
-
-Pferdehirsch (Cervus 5000 m2 in
-
-unicolor), Leierhirsch 500 m2 extensiver
-
-(Cervus eldi), Haltung
-
-Sumpfhirsch (Odocoileus
-
-dichotomus),
-
-Pampashirsch (Odocoileus
-
-bezoarticus), Rentier
-
-(Rangifer tarandus),
-
-____________________________________________________________________
-
-Große Arten, wie Wapiti
-
-(Cervus elaphus),
-
-Weißlippenhirsch (Cervus 10000 m2 in
-
-albirostris), Barasingha 800 m2 extensiver
-
-(Cervus duvauceli), Elch Haltung,
-
-(Alces alces)
-
-____________________________________________________________________
+| Große Arten, wie Wapiti (Cervus elaphus), Weißlippenhirsch (Cervus albirostris), Barasingha (Cervus duvauceli), Elch (Alces alces) | 800 m2 | 10000 m2 in extensiver Haltung, |
 
 (2) Für alle Hirscharten sind Unterstände zum Schutz gegen Witterungsverhältnisse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze einzurichten, so dass alle Tiere gleichzeitig bei Bedarf Unterschlupf finden können. Tropischen Arten, wie zum Beispiel der Leierhirsch oder das Vietnam-Sika sind einen beheizter Stall mit einem Mindestausmaß von 4 m2 pro weibliches Tier und mit einer Mindesttemperatur von 10°C, der wahlweise aufgesucht werden kann, anzubieten.
 
@@ -2612,23 +1502,13 @@ ____________________________________________________________________
 
 (4) Den Tieren sind Heu ad libitum und zu jeder Tageszeit anzubieten. Die Gabe von Laub, Zweigen und Nadelbäumen sind ganzjährig bei allen Arten notwendig. Grünfutter beziehungsweise Heu, Kraftfutter auf Getreidebasis, Obst und Gemüse nach Saison und Salzlecksteine sind anzubieten. Kleinhirschen wie Schopfhirsche sind auch kleinere Mengen an tierischem Eiweiß zu füttern.
 
-7.13.8. Gabelhorntiere (Antilocapridae)
+### 7.13.8. Gabelhorntiere (Antilocapridae)
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Tiere | Außenanlage (Mindestmaße) *11) | Innenanlage (Mindestmaße) *11) |
 
-Tiere Außenanlage Innenanlage
-
-(Mindestmaße) *11) (Mindestmaße) *11)
-
-____________________________________________________________________
-
-bis zu höchstens 10 m2
-
-5 adulten Tieren 800 m2 pro Tier
-
-____________________________________________________________________
+| bis zu höchstens 5 adulten Tieren | 800 m2 | 10 m2 pro Tier |
 
 (2) Kalte Nässe ist zu vermeiden. Die Unterbringung muss in temperierten Innenanlagen von mindestens 10°C erfolgen.
 
@@ -2640,45 +1520,19 @@ Abtrennungen für männliche Tiere sind vorzusehen.
 
 (5) Den Tieren sind eiweißreiche Pflanzennahrung und Salzlecksteine anzubieten.
 
-7.13.9. Hornträger (Bovidae)
+### 7.13.9. Hornträger (Bovidae)
 
-7.13.9.1. Ducker (Cephalophinae) und Böckchen (Neotraginae)
+### 7.13.9.1. Ducker (Cephalophinae) und Böckchen (Neotraginae)
 
 (1) Die Gehege bis höchstens 5 erwachsene Tiere haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße) *10) | Innenanlage (Mindestmaße) *10) |
 
-Arten Außenanlage Innenanlage
+| für kleine Arten (wie zB die Dikdikarten [Madoquini]) | 100 m2 | 4 m2 pro Tier |
 
-(Mindestmaße) *10) (Mindestmaße) *10)
+| für mittelgroße Arten (wie zB Klippspringer [Oreotragus oreotragus]) | 200 m2 | 10 m2 pro Tier |
 
-____________________________________________________________________
-
-für kleine Arten (wie zB 4 m2
-
-die Dikdikarten 100 m2 pro Tier
-
-[Madoquini])
-
-____________________________________________________________________
-
-für mittelgroße Arten 10 m2
-
-(wie zB Klippspringer 200 m2 pro Tier
-
-[Oreotragus oreotragus])
-
-____________________________________________________________________
-
-für größere Arten (wie zB
-
-Gelbrückenducker 10 m2
-
-[Cephalophus 500 m2 pro Tier
-
-sylvicultor])
-
-____________________________________________________________________
+| für größere Arten (wie zB Gelbrückenducker [Cephalophus sylvicultor]) | 500 m2 | 10 m2 pro Tier |
 
 (2) Die Temperatur der Innenanlage muss mindestens 18°C betragen.
 
@@ -2688,43 +1542,15 @@ ____________________________________________________________________
 
 (5) Den Tieren sind Gräser, Laub, Obst und Gemüse, Körner sowie ein geringer Anteil an tierischem Eiweiß und Salzlecksteine anzubieten.
 
-7.13.9.2. Waldböcke (Tragelaphinae), Kuhantilopen (Alcephalinae), Pferdeböcke (Hippotraginae) Riedböcke (Reduncinae), Gazellenartige (Antilopinae) und Saigaartige (Saiginae)
+### 7.13.9.2. Waldböcke (Tragelaphinae), Kuhantilopen (Alcephalinae), Pferdeböcke (Hippotraginae) Riedböcke (Reduncinae), Gazellenartige (Antilopinae) und Saigaartige (Saiginae)
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße) *11) | Innenanlage (Mindestmaße) *11) |
 
-Arten Außenanlage Innenanlage
+| mittelgroße Arten, wie Ried- und Wasserböcke (Reduncinae), Impalas (Aepyceros melampus), etc. | 500 m2 | 4 m2 pro Tier |
 
-(Mindestmaße) *11) (Mindestmaße) *11)
-
-____________________________________________________________________
-
-mittelgroße Arten, wie
-
-Ried- und Wasserböcke 4 m2
-
-(Reduncinae), Impalas 500 m2 pro Tier
-
-(Aepyceros melampus),
-
-etc.
-
-____________________________________________________________________
-
-größere Arten, wie
-
-Oryx (Orynx gazella)-,
-
-Elen (Taurotragus orynx)- 5 m2
-
-und Nilgauantilopen 800 m2 pro Tier
-
-(Boselaphus
-
-tragocamelus), etc.
-
-____________________________________________________________________
+| größere Arten, wie Oryx (Orynx gazella)-, Elen (Taurotragus orynx)- und Nilgauantilopen (Boselaphus tragocamelus), etc. | 800 m2 | 5 m2 pro Tier |
 
 (2) Tropische Arten brauchen im Innengehege eine Temperatur von mindestens 10°C. Winterharten Formen wie der Kropfgazelle, Hirschziegenantilope und Saiga-Antilope sind Unterstände zum Schutz gegen Witterungsverhältnisse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze, so einzurichten, dass bei Bedarf alle Tiere gleichzeitig Unterschlupf finden können.
 
@@ -2736,45 +1562,15 @@ ____________________________________________________________________
 
 (6) Den Tieren sind jedenfalls Äste und Laub, Heu, Gras, Gemüse und Obst sowie Kraftfutter und Salzlecksteine anzubieten.
 
-7.13.9.3. Rinder (Bovinae) die nicht unter die
-
-1. Tierhaltungsverordnung fallen:
+### 7.13.9.3. Rinder (Bovinae) die nicht unter die 1. Tierhaltungsverordnung fallen:
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-____________________________________________________________________
+| Arten | Außenanlage (Mindestmaße) (bis zu höchstens 5 adulte Tiere, für jedes weitere adulte Tier zusätzlich 10% der Fläche) | Innenanlage (Mindestmaße) |
 
-Arten Außenanlage Innenanlage
+| Anoas (Bubalus depressicornis) (pro Paar) | 300 m2 | 8 m2 pro Tier |
 
-(Mindestmaße) (Mindestmaße)
-
-(bis zu höchstens
-
-5 adulte Tiere,
-
-für jedes weitere
-
-adulte Tier
-
-zusätzlich 10% der
-
-Fläche)
-
-____________________________________________________________________
-
-Anoas 8 m2
-
-(Bubalus depressicornis) 300 m2 pro Tier
-
-(pro Paar)
-
-____________________________________________________________________
-
-alle anderen Arten 10 m2
-
-800 m2 pro Tier
-
-____________________________________________________________________
+| alle anderen Arten | 800 m2 | 10 m2 pro Tier |
 
 Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 
@@ -2786,7 +1582,7 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 
 (5) Den Tieren sind Heu, Grünfutter, Kraftfutter auf Getreidebasis, Obst und Gemüse nach Saison, Laub, Äste und Salzlecksteine anzubieten.
 
-7.13.9.4. Ziegenartige (Caprinae), außer Arten der Gattung Budorcas und Ovibos
+### 7.13.9.4. Ziegenartige (Caprinae), außer Arten der Gattung Budorcas und Ovibos
 
 (1) Für Gruppen bis zu 10 erwachsene Tiere haben die Gehege eine Mindestfläche von 500 m2 aufzuweisen. Für jedes weitere erwachsene Tier ist die Grundfläche um 50 m2zu erweitern.
 
@@ -2798,7 +1594,7 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 
 (5) Den Tieren sind Heu, Grünfutter, Kraftfutter, Obst und Gemüse sowie reichlich Laub, Zweige, Nadelhölzer und Salzlecksteine anzubieten.
 
-7.13.9.5. Takine (Budorcas sp.) und Moschusochsen (Ovibos sp.)
+### 7.13.9.5. Takine (Budorcas sp.) und Moschusochsen (Ovibos sp.)
 
 (1) Für Gruppen bis zu zehn erwachsene Tiere haben die Gehege eine Mindestfläche von 500 m2 aufzuweisen. Für jedes weitere erwachsene Tier ist die Grundfläche um 50 m2 zu erweitern.
 
@@ -2810,7 +1606,7 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 
 (5) Den Tieren sind pflanzliche Nahrung in Form von Heu, Grünfutter, Kraftfutter, Obst und Gemüse und Salzlecksteine anzubieten. Laub und Zweige sind ad libitum anzubieten.
 
-____________________________________________________________________
+______________
 
 *1) bei oben geschlossenen Anlagen
 
