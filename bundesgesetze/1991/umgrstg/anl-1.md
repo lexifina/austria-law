@@ -61,3 +61,9 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 11. Die §§ 3, 5, 7 bis 9, 12 bis 20, 23, 25, 27, 30, 33, 34, 38d und 44, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005, sind auf Umgründungen anzuwenden, bei denen die Beschlüsse oder Verträge nach dem 31. Jänner 2006 bei dem zuständigen Firmenbuchgericht zur Eintragung angemeldet oder bei dem zuständigen Finanzamt gemeldet werden.
 
 - 12. Die §§ 5, 18, 20, 36 und 37, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007, sind auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 2006 zu Grunde liegt.
+
+- 13. § 1 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2007 ist erstmals auf Verschmelzungen anzuwenden, denen ein Stichtag nach dem 14. Dezember 2007 zugrunde liegt.
+
+- 14. § 5 Abs. 1 Z 5 und § 36 Abs. 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2007 sind erstmals auf Umgründungen anzuwenden, die nach dem 31. Dezember 2007 beschlossen werden.
+
+- 15. § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2007 ist erstmals auf Zuwendungen nach dem 31. Dezember 2007 anzuwenden.
