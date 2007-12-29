@@ -1,10 +1,8 @@
-Anlage 4
+### Anlage 4
 
-------------
+## Nebenleistungen gemäß § 61b Abs. 1 Z 3 und 4 des Gehaltsgesetzes 1956
 
-Nebenleistungen gemäß § 61b Abs. 1 Z 3 und 4 des Gehaltsgesetzes 1956
-
-A. An Praxisvolksschulen die Verwaltung der
+- A. An Praxisvolksschulen die Verwaltung der
 
 - 1. Lehrmittelsammlung für den Sachunterricht und die Bildnerische Erziehung,
 
@@ -16,7 +14,7 @@ A. An Praxisvolksschulen die Verwaltung der
 
 - 5. Turnsaaleinrichtung.
 
-B. An Übungshauptschulen die Verwaltung der
+- B. An Praxishauptschulen die Verwaltung der
 
 - 1. Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
 
@@ -36,7 +34,7 @@ B. An Übungshauptschulen die Verwaltung der
 
 - 9. Turnsaaleinrichtung einschließlich der Sportgeräte.
 
-C. An mittleren und höheren Schulen die Verwaltung, Vorbereitung (Zurichtung) und Ausgabe des Arbeitsmaterials, soweit dies für den betreffenden Unterrichtsgegenstand vorgesehen und diese Aufgabe nicht von einem anderen Bediensteten zu besorgen ist, durch einen Lehrer, der Unterrichtsgegenstände der Lehrverpflichtungsgruppe VI
+- C. An mittleren und höheren Schulen die Verwaltung, Vorbereitung (Zurichtung) und Ausgabe des Arbeitsmaterials, soweit dies für den betreffenden Unterrichtsgegenstand vorgesehen und diese Aufgabe nicht von einem anderen Bediensteten zu besorgen ist, durch einen Lehrer, der Unterrichtsgegenstände der Lehrverpflichtungsgruppe VI
 
 - 1. mit mehr als der Hälfte der Lehrverpflichtung oder
 
