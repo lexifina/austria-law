@@ -1,217 +1,197 @@
-Anlage 1
+### Anlage 1
 
-zu § 40
+### zu § 40
 
-Formblatt A - Bilanz der Mitarbeitervorsorgekasse
+Formblatt A Bilanz der Betriebliche Vorsorgekasse
 
 AKTIVA
 
-A. Anlagevermögen 1)
+- A. Anlagevermögen 1)
 
-I. Immaterielle Vermögensgegenstände
+  - I. Immaterielle Vermögensgegenstände
 
-II. Sachanlagen
+  - II. Sachanlagen
 
-III. Finanzanlagen
+  - III. Finanzanlagen
 
-B. Umlaufvermögen 1)
+- B. Umlaufvermögen 1)
 
-I. Vorräte
+  - I. Vorräte
 
-II. Forderungen
+  - II. Forderungen
 
-III. Wertpapiere und Anteile
+  - III. Wertpapiere und Anteile
 
-IV. Kassenbestand, Schecks, Guthaben bei Banken
+  - IV. Kassenbestand, Schecks, Guthaben bei Banken
 
-C. Rechnungsabgrenzungsposten
+- C. Rechnungsabgrenzungsposten
 
-D. Aktiva der Veranlagungsgemeinschaft
+- D. Aktiva der Veranlagungsgemeinschaft
 
-I. Bargeld und Guthaben auf Euro lautend
+  - I. Bargeld und Guthaben auf Euro lautend
 
-II. Bargeld und Guthaben auf ausländische Währungen lautend
+  - II. Bargeld und Guthaben auf ausländische Währungen lautend
 
-III. Darlehen und Kredite auf Euro lautend
+  - III. Darlehen und Kredite auf Euro lautend
 
-IV. Ausleihungen auf ausländische Währungen lautend
+  - IV. Ausleihungen auf ausländische Währungen lautend
 
-V. Forderungswertpapiere auf Euro lautend
+  - V. Forderungswertpapiere auf Euro lautend
 
-VI. Forderungswertpapiere auf ausländische Währungen lautend
+  - VI. Forderungswertpapiere auf ausländische Währungen lautend
 
-VII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
+  - VII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
 
-VIII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
+  - VIII. Sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
 
-IX. Anteilscheine von Immobilienfonds auf Euro lautend
+  - IX. Anteilscheine von Immobilienfonds auf Euro lautend
 
-X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
+  - X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
 
-XI. Forderungen
+  - XI. Forderungen
 
-XII. Aktive Rechnungsabgrenzungsposten
+  - XII. Aktive Rechnungsabgrenzungsposten
 
-XIII. Sonstige Aktiva
+  - XIII. Sonstige Aktiva
 
 PASSIVA
 
-A. Eigenkapital
+- A. Eigenkapital
 
-I. Grundkapital
+  - I. Grundkapital
 
-II. Kapitalrücklagen 1)
+  - II. Kapitalrücklagen 1)
 
-III. Gewinnrücklagen 1)
+  - III. Gewinnrücklagen 1)
 
-IV. Rücklage für die Erfüllung der Kapitalgarantie
+  - IV. Rücklage für die Erfüllung der Kapitalgarantie
 
-V. Rücklage für die Erfüllung der Zinsgarantie
+  - V. Rücklage für die Erfüllung der Zinsgarantie
 
-VI. Bilanzgewinn/Bilanzverlust
+  - VI. Bilanzgewinn/Bilanzverlust
 
-B. Unversteuerte Rücklagen 1)
+- B. Unversteuerte Rücklagen 1)
 
-C. Rückstellungen
+- C. Rückstellungen
 
-D. Verbindlichkeiten 1)
+- D. Verbindlichkeiten 1)
 
-E. Rechnungsabgrenzungsposten
+- E. Rechnungsabgrenzungsposten
 
-F. Passiva der Veranlagungsgemeinschaften
+- F. Passiva der Veranlagungsgemeinschaften
 
-I. Abfertigungsanwartschaft
+  - I. Abfertigungsanwartschaft
 
-II. Verbindlichkeiten
+  - II. Verbindlichkeiten
 
-III. Passive Rechnungsabgrenzungsposten
+  - III. Passive Rechnungsabgrenzungsposten
 
-IV. Sonstige Passiva
+  - IV. Sonstige Passiva
 
-Formblatt B - Gewinn- und Verlustrechnung der
+Formblatt B Gewinn- und Verlustrechnung der Betriebliche Vorsorgekasse
 
-Mitarbeitervorsorgekasse
+- A. Ergebnis der Veranlagungsgemeinschaft
 
-A. Ergebnis der Veranlagungsgemeinschaft
+  - I. Veranlagungserträge
 
-I. Veranlagungserträge
+  - II. Garantie
 
-II. Garantie
+  - III. Beiträge
 
-III. Beiträge
+  - IV. Kosten
 
-IV. Kosten
+  - V. Auszahlungen von Abfertigungsleistungen
 
-V. Auszahlungen von Abfertigungsleistungen
+  - VI. Ergebnis der Veranlagungsgemeinschaft
 
-VI. Ergebnis der Veranlagungsgemeinschaft
+  - VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
 
-VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
+- B. Erträge und Aufwendungen der BV-Kasse
 
-B. Erträge und Aufwendungen der MV-Kasse
+  - 1. Verwaltungskosten
 
-1. Verwaltungskosten
+  - 2. Betriebsaufwendungen
 
-2. Betriebsaufwendungen
+    - a) Personalaufwand
 
-a) Personalaufwand
+    - - Löhne
 
-- Löhne
+    - - Gehälter
 
-- Gehälter
+    - - Aufwendungen für Abfertigungen und Leistungen an betriebliche Betriebliche Vorsorgekassen
 
-- Aufwendungen für Abfertigungen und Leistungen an
+    - - Aufwendungen für Altersversorgung
 
-betriebliche Mitarbeitervorsorgekassen
+    - - Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge
 
-- Aufwendungen für Altersversorgung
+    - - Sonstige Sozialaufwendungen
 
-- Aufwendungen für gesetzlich vorgeschriebene Sozialabgaben
+    - b) Abschreibungen auf das Anlagevermögen
 
-sowie vom Entgelt abhängige Abgaben und Pflichtbeiträge
+    - c) Sonstige Betriebs-, Verwaltungs- und Vertriebsaufwendungen
 
-- Sonstige Sozialaufwendungen
+  - 3. Finanzerträge
 
-b) Abschreibungen auf das Anlagevermögen
+    - a) Erträge aus Beteiligungen
 
-c) Sonstige Betriebs-, Verwaltungs- und
+    - b) Zinsenerträge und sonstige laufende Erträge aus der Veranlagung der Eigenmittel und der nicht zu Veranlagungsgemeinschaften zugeordneten Fremdmittel
 
-Vertriebsaufwendungen
+    - c) Erträge aus dem Abgang von und der Zuschreibung zu Finanzanlagen, die nicht den Veranlagungsgemeinschaften zugeordnet sind
 
-3. Finanzerträge
+  - 4. Finanzaufwendungen
 
-a) Erträge aus Beteiligungen
+    - a) Aufwendungen aus Beteiligungen
 
-b) Zinsenerträge und sonstige laufende Erträge aus der
+    - b) Abschreibungen auf sonstige Finanzanlagen, die nicht den Veranlagungsgemeinschaften zugeordnet sind
 
-Veranlagung der Eigenmittel und der nicht zu
+    - c) Zinsen und ähnliche Aufwendungen
 
-Veranlagungsgemeinschaften zugeordneten Fremdmittel
+  - 5. Sonstige Erträge und Aufwendungen
 
-c) Erträge aus dem Abgang von und der Zuschreibung zu
+    - a) Erträge
 
-Finanzanlagen, die nicht den Veranlagungsgemeinschaften
+    - b) Aufwendungen
 
-zugeordnet sind
+  - 6. Ergebnis der gewöhnlichen Geschäftstätigkeit
 
-4. Finanzaufwendungen
+  - 7. Außerordentliches Ergebnis
 
-a) Aufwendungen aus Beteiligungen
+    - a) außerordentliche Erträge
 
-b) Abschreibungen auf sonstige Finanzanlagen, die nicht den
+    - b) außerordentliche Aufwendungen
 
-Veranlagungsgemeinschaften zugeordnet sind
+  - 8. Steuern vom Einkommen und vom Ertrag
 
-c) Zinsen und ähnliche Aufwendungen
+  - 9. Jahresüberschuss/Jahresfehlbetrag
 
-5. Sonstige Erträge und Aufwendungen
+  - 10. Veränderung von Rücklagen
 
-a) Erträge
+    - a) Zuweisungen
 
-b) Aufwendungen
+    - - zu unversteuerten Rücklagen
 
-6. Ergebnis der gewöhnlichen Geschäftstätigkeit
+    - - zu Gewinnrücklagen
 
-7. Außerordentliches Ergebnis
+    - - zur Kapitalgarantierücklage
 
-a) außerordentliche Erträge
+    - - zur Zinsgarantierücklage
 
-b) außerordentliche Aufwendungen
+    - b) Auflösungen
 
-8. Steuern vom Einkommen und vom Ertrag
+    - - unversteuerter Rücklagen
 
-9. Jahresüberschuss/Jahresfehlbetrag
+    - - von Kapitalrücklagen
 
-10. Veränderung von Rücklagen
+    - - von Gewinnrücklagen
 
-a) Zuweisungen
+    - - der Kapitalgarantierücklage
 
-- zu unversteuerten Rücklagen
+    - - der Zinsgarantierücklage
 
-- zu Gewinnrücklagen
+  - 11. Gewinn-/Verlustvortrag
 
-- zur Kapitalgarantierücklage
+  - 12. Bilanzgewinn/-verlust
 
-- zur Zinsgarantierücklage
+____________________
 
-b) Auflösungen
-
-- unversteuerter Rücklagen
-
-- von Kapitalrücklagen
-
-- von Gewinnrücklagen
-
-- der Kapitalgarantierücklage
-
-- der Zinsgarantierücklage
-
-11. Gewinn-/Verlustvortrag
-
-12. Bilanzgewinn/-verlust
-
-____________________________________________________________________
-
-- 1) Die mit Fußnote "1)" gekennzeichneten, mit Buchstaben oder
-
-römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.

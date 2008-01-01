@@ -1,211 +1,227 @@
-Anlage 2
+### Anlage 2
 
-zu § 40
+### zu § 40
 
-Formblatt A - Vermögensaufstellung der Veranlagungsgemeinschaft
+Formblatt A Vermögensaufstellung der Veranlagungsgemeinschaft
 
 AKTIVA
 
-I. Bargeld und Guthaben auf Euro lautend
+- I. Bargeld und Guthaben auf Euro lautend
 
-- 1. Bargeld
+  - 1. Bargeld
 
-- 2. Guthaben bei Kreditinstituten
+  - 2. Guthaben bei Kreditinstituten
 
-II. Bargeld und Guthaben auf ausländische Währungen lautend
+- II. Bargeld und Guthaben auf ausländische Währungen lautend
 
-- 1. Bargeld
+  - 1. Bargeld
 
-- 2. Guthaben bei Kreditinstituten
+  - 2. Guthaben bei Kreditinstituten
 
-III. Darlehen und Kredite auf Euro lautend
+- III. Darlehen und Kredite auf Euro lautend
 
-- 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
+  - 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
 
-- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
+  - 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
 
-- 3. Hypothekardarlehen
+  - 3. Hypothekardarlehen
 
-IV. Ausleihungen auf ausländische Währungen lautend
+- IV. Ausleihungen auf ausländische Währungen lautend
 
-- 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
+  - 1. Darlehen und Kredite mit Haftung der öffentlichen Hand
 
-- 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
+  - 2. Darlehen und Kredite mit Haftung eines Kreditinstitutes
 
-- 3. Hypothekardarlehen
+  - 3. Hypothekardarlehen
 
-V. Forderungswertpapiere auf Euro lautend
+- V. Forderungswertpapiere auf Euro lautend
 
-- 1. börsenotierte Forderungswertpapiere
+  - 1. börsenotierte Forderungswertpapiere
 
-- 2. nicht börsenotierte Forderungswertpapiere
+  - 2. nicht börsenotierte Forderungswertpapiere
 
-- 3. Anteilscheine von Kapitalanlagefonds
+  - 3. Anteilscheine von Kapitalanlagefonds
 
-VI. Forderungswertpapiere auf ausländische Währungen lautend
+- VI. Forderungswertpapiere auf ausländische Währungen lautend
 
-- 1. börsenotierte Forderungswertpapiere
+  - 1. börsenotierte Forderungswertpapiere
 
-- 2. nicht börsenotierte Forderungswertpapiere
+  - 2. nicht börsenotierte Forderungswertpapiere
 
-- 3. Anteilscheine von Kapitalanlagefonds
+  - 3. Anteilscheine von Kapitalanlagefonds
 
-VII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
+- VII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf Euro lautend
 
-- 1. börsenotierte Wertpapiere
+  - 1. börsenotierte Wertpapiere
 
-- 2. nicht börsenotierte Wertpapiere
+  - 2. nicht börsenotierte Wertpapiere
 
-- 3. Anteilscheine von Kapitalanlagefonds
+  - 3. Anteilscheine von Kapitalanlagefonds
 
-VIII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
+- VIII. sonstige Forderungswertpapiere und Beteiligungswertpapiere auf ausländische Währungen lautend
 
-- 1. börsenotierte Wertpapiere
+  - 1. börsenotierte Wertpapiere
 
-- 2. nicht börsenotierte Wertpapiere
+  - 2. nicht börsenotierte Wertpapiere
 
-- 3. Anteilscheine von Kapitalanlagefonds
+  - 3. Anteilscheine von Kapitalanlagefonds
 
-IX. Anteilscheine von Immobilienfonds auf Euro lautend
+- IX. Anteilscheine von Immobilienfonds auf Euro lautend
 
-X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
+- X. Anteilscheine von Immobilienfonds auf ausländische Währung lautend
 
-XI. Forderungen
+- XI. Forderungen
 
-- 1. für ausstehende Beiträge
+  - 1. für ausstehende Beiträge
 
-  - a) laufende Beiträge
+    - a) laufende Beiträge
 
-  - b) Beiträge aus einer Übertragung gemäß § 47
+    - b) Beiträge aus einer Übertragung gemäß § 47
 
-- 2. für Zinsen
+  - 2. für Zinsen
 
-  - a) abgegrenzte Zinsen
+    - a) abgegrenzte Zinsen
 
-  - b) Zinsforderungen aus einer Übertragung gemäß § 47
+    - b) Zinsforderungen aus einer Übertragung gemäß § 47
 
-- 3. gegenüber einer anderen Veranlagungsgemeinschaft
+  - 3. gegenüber einer anderen Veranlagungsgemeinschaft
 
-- 4. gegenüber der MV-Kasse AG
+  - 4. gegenüber der BV-Kasse AG
 
-- 5. Sonstige
+  - 5. Sonstige
 
-XII. Aktive Rechnungsabgrenzungsposten
+- XII. Aktive Rechnungsabgrenzungsposten
 
-XIII. Sonstige Aktiva
+- XIII. Sonstige Aktiva
 
 PASSIVA
 
-I. Abfertigungsanwartschaft
+- I. Abfertigungsanwartschaft (§ 3 Z 3)
 
-- 1. mit laufenden Beiträgen
+  - 1. mit laufenden Beiträgen
 
-- 2. beitragfreigestellt
+  - 2. beitragfreigestellt
 
-II. Verbindlichkeiten
+- II. Anwartschaft auf eine Selbstständigenvorsorge (§ 51 Z 2)
 
-- 1. aus dem Ankauf von Vermögenswerten
+  - 1. mit laufenden Beiträgen
 
-- 2. gegenüber Anwartschaftsberechtigten
+  - 2. beitragfreigestellt
 
-- 3. gegenüber Arbeitgebern
+- III. Anwartschaft auf eine Selbstständigenvorsorge (§ 63 Z 2)
 
-- 4. gegenüber Kreditinstituten
+  - 1. mit laufenden Beiträgen
 
-- 5. gegenüber einer anderen Veranlagungsgemeinschaft
+  - 2. beitragfreigestellt
 
-- 6. gegenüber der MV-Kasse AG
+- IV. Verbindlichkeiten
 
-- 7. Sonstige
+  - 1. aus dem Ankauf von Vermögenswerten
 
-III. Passive Rechnungsabgrenzungsposten
+  - 2. gegenüber Anwartschaftsberechtigten
 
-IV. Sonstige Passiva
+  - 3. gegenüber Arbeitgebern
 
-Formblatt B - Gewinn- und Verlustrechnung der Veranlagungsgemeinschaft
+  - 4. gegenüber Kreditinstituten
 
-I. Veranlagungserträge
+  - 5. gegenüber einer anderen Veranlagungsgemeinschaft
 
-- - Zinsenerträge aus Guthaben und Ausleihungen
+  - 6. gegenüber der BV-Kasse AG
 
-- - Zinsenerträge aus der Übertragung einer Altabfertigungsanwartschaft
+  - 7. sonstige
 
-- - Erträge aus Forderungswertpapieren
+- V. Passive Rechnungsabgrenzungsposten
 
-- - Erträge aus unbesicherten Forderungswertpapieren
+- VI. Sonstige Passiva
 
-- - Erträge aus Beteiligungspapieren
+Formblatt B Gewinn- und Verlustrechnung der Veranlagungsgemeinschaft
 
-- - Erträge aus Kapitalanlagefonds
+- I. Veranlagungserträge
 
-- - sonstige laufende Veranlagungserträge
+  - - Zinsenerträge aus Guthaben und Ausleihungen
 
-- - Zinsenaufwendungen
+  - - Zinsenerträge aus der Übertragung einer Altabfertigungsanwartschaft
 
-II. Garantie
+  - - Erträge aus Forderungswertpapieren
 
-- - Erfüllung einer Kapitalgarantie
+  - - Erträge aus unbesicherten Forderungswertpapieren
 
-- - Erfüllung einer Zinsgarantie
+  - - Erträge aus Beteiligungspapieren
 
-III. Beiträge
+  - - Erträge aus Kapitalanlagefonds
 
-- - laufende Abfertigungsbeiträge
+  - - sonstige laufende Veranlagungserträge
 
-- - Übertragung einer Abfertigungsanwartschaft aus einer anderen MV-Kasse
+  - - Zinsenaufwendungen
 
-- - Übertragung einer Altabfertigungsanwartschaft
+- II. Garantie
 
-IV. Kosten
+  - - Erfüllung einer Kapitalgarantie
 
-- - laufende Verwaltungskosten
+  - - Erfüllung einer Zinsgarantie
 
-- - Kostenbeitrag für die Übertragung einer Altabfertigungsanwartschaft
+- III. Beiträge
 
-- - Verwaltungskosten der Veranlagung
+  - - laufende Abfertigungsbeiträge gemäß §§ 6 und 7
 
-V. Auszahlungen von Abfertigungsleistungen
+  - - laufende Beiträge gemäß § 52
 
-- - Auszahlung als Kapitalbetrag
+  - - laufende Beiträge gemäß § 64
 
-- - Übertragung in eine andere MV-Kasse
+  - - Übertragung einer Abfertigungsanwartschaft aus einer anderen BV-Kasse
 
-- - Überweisung an ein Versicherungsunternehmen
+  - - Übertragung einer Altabfertigungsanwartschaft
 
-- - Überweisung an ein Kreditinstitut zum Erwerb von Anteilen an Pensionsinvestmentfonds
+- IV. Kosten
 
-- - Überweisung an eine Pensionskasse
+  - - laufende Verwaltungskosten
 
-VI. Ergebnis der Veranlagungsgemeinschaft
+  - - Kostenbeitrag für die Übertragung einer Altabfertigungsanwartschaft
 
-VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
+  - - Verwaltungskosten der Veranlagung
 
-- - Einstellung in die Abfertigungsanwartschaft
+- V. Auszahlungen von Abfertigungsleistungen
 
-- - Entnahme aus der Abfertigungsanwartschaft
+  - - Auszahlung als Kapitalbetrag
 
-Formblatt C - Anhang zur Vermögensaufstellung und Ertragsrechnung einer Veranlagungsgemeinschaft
+  - - Übertragung in eine andere BV-Kasse
 
-I. Eckdaten der Veranlagungsgemeinschaft
+  - - Überweisung an ein Versicherungsunternehmen
 
-II. Erläuterungen zur Vermögensaufstellung der Veranlagungsgemeinschaft nach Formblatt A
+  - - Überweisung an ein Kreditinstitut zum Erwerb von Anteilen an Pensionsinvestmentfonds
 
-III. Erläuterungen zur Ertragsrechnung der Veranlagungsgemeinschaft nach Formblatt B
+  - - Überweisung an eine Pensionskasse
 
-IV. Erläuterungen zur Bewertung
+- VI. Ergebnis der Veranlagungsgemeinschaft
 
-- 1. Allgemeines
+- VII. Verwendung des Ergebnisses der Veranlagungsgemeinschaft
 
-- 2. Berücksichtigung erkennbarer Risken und drohender Verluste sowie Vornahme notwendiger Wertberichtigungen (§ 31 Abs. 2)
+  - - Einstellung in die Abfertigungsanwartschaft
 
-V. Erläuterungen zur Führung der Konten
+  - - Entnahme aus der Abfertigungsanwartschaft
 
-VI. Erläuterungen zur Internen Kontrolle
+Formblatt C Anhang zur Vermögensaufstellung und Ertragsrechnung einer Veranlagungsgemeinschaft
 
-VII. Anzahl der
+- I. Eckdaten der Veranlagungsgemeinschaft
 
-- - Anwartschaftsberechtigten mit Beitragsleistung
+- II. Erläuterungen zur Vermögensaufstellung der Veranlagungsgemeinschaft nach Formblatt A
 
-- - beitragsfrei gestellten Anwartschaftsberechtigten
+- III. Erläuterungen zur Ertragsrechnung der Veranlagungsgemeinschaft nach Formblatt B
 
-VIII. Bestätigung des Bankprüfers
+- IV. Erläuterungen zur Bewertung
+
+  - 1. Allgemeines
+
+  - 2. Berücksichtigung erkennbarer Risken und drohender Verluste sowie Vornahme notwendiger Wertberichtigungen (§ 31 Abs. 2)
+
+- V. Erläuterungen zur Führung der Konten
+
+- VI. Erläuterungen zur Internen Kontrolle
+
+- VII. Anzahl der
+
+  - - Anwartschaftsberechtigten mit Beitragsleistung
+
+  - - beitragsfrei gestellten Anwartschaftsberechtigten
+
+- VIII. Bestätigung des Bankprüfers
