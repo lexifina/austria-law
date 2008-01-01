@@ -1,5 +1,3 @@
-Anlage 1
+### Anlage 1
 
-____________
-
-(Anm.: Der Plan ist nicht darstellbar.)
+(Anm.: Anlage ist als PDF dokumentiert.)

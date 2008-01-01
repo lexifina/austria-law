@@ -1,5 +1,5 @@
-Anlage 3
+### Anlage 3
 
-zu § 2
+### zu § 2
 
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage 3 ist als PDF dokumentiert.)

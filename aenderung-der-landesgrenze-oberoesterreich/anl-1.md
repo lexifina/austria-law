@@ -1,7 +1,5 @@
-Anlage
+### Anlage
 
---------------
+### zu § 1 Ziff. 1
 
-zu § 1 Ziff. 1
-
-(Anm.: Der Plan ist nicht darstellbar.)
+/Dokumente/Bundesnormen/NOR40097056/hauptdokument.img1is.jpg

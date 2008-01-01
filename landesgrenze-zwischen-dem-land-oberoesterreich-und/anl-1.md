@@ -2,4 +2,4 @@
 
 ### zu § 1
 
-/Dokumente/Bundesnormen/NOR12007282/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40097069/hauptdokument.img1is.jpg
