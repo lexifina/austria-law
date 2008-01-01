@@ -16,15 +16,15 @@ Internationale polizeiliche Kooperation.
 
 Untersuchung von Grenzzwischenfällen.
 
-Abschiebung, Ausweisung; Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie nicht von Justizbehörden zu vollziehen sind.
+Aufenthaltsverbot, Ausweisung und Abschiebung; Asyl;
 
-Flüchtlingswesen, Angelegenheiten des unabhängigen
+Angelegenheiten der Auslieferung, soweit sie nicht von
 
-Bundesasylsenates.
+Justizbehörden zu vollziehen sind.
 
 Volkszählungswesen.
 
-Vereins- und Versammlungsangelegenheiten.
+Vereins- und Versammlungsrecht.
 
 Die nicht im Dienst der Strafrechtspflege zu besorgenden
 

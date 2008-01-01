@@ -40,7 +40,7 @@ Exekutionswesen.
 
 Angelegenheiten des Vollzuges der Verwahrungs- und der Untersuchungshaft sowie von gerichtlichen Strafen, von vorbeugenden Maßnahmen und gerichtlichen Erziehungsmaßnahmen. Angelegenheiten der Resozialisierung einschließlich der Bewährungshilfe.
 
-Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung und der Durchlieferung, soweit sie von Justizbehörden zu vollziehen sind.
+Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung, soweit sie von Justizbehörden zu vollziehen sind.
 
 - 7. Konkurs-, Ausgleichs- und Anfechtungsrecht.
 
