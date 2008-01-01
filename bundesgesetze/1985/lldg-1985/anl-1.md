@@ -74,9 +74,23 @@ Universität für
 
 Bodenkultur Wien,
 
-b) überdies die
+b) überdies der Erwerb des
 
-Diplomprüfung für das
+akademischen Grades des
+
+Bachelor of Education
+
+(BEd) gemäß § 65 Abs. 1
+
+des Hochschulgesetzes
+
+2005 an der Hochschule
+
+für Agrar- und
+
+Umweltpädagogik Wien bzw.
+
+die Diplomprüfung für das
 
 Lehramt und die
 
@@ -194,9 +208,23 @@ forstwirtschaftlichen
 
 Lehranstalt,
 
-b) überdies die
+b) überdies der Erwerb des
 
-Diplomprüfung für das
+akademischen Grades des
+
+Bachelor of Education
+
+(BEd) gemäß § 65 Abs. 1
+
+des Hochschulgesetzes
+
+2005 an der Hochschule
+
+für Agrar- und
+
+Umweltpädagogik Wien bzw.
+
+die Diplomprüfung für das
 
 Lehramt und die
 
@@ -210,35 +238,81 @@ Beratungs- und
 
 Förderungsdienst.
 
-2.2. Lehrer für Religion in a) Die der Verwendung
+2.2. Lehrer für Religion in a) Die Lehramtsausbildung
 
-land- und forstwirtschaftlichen entsprechende
+land- und forstwirtschaftlichen für Religionslehrer
 
-Berufsschulen Lehrbefähigung,
+Berufs- und Fachschulen durch den Erwerb des
 
-erlangt auf Grund einer
+akademischen Grades des
 
-Ausbildung an einer
+Bachelor of Education
+
+(BEd) gemäß § 65 Abs. 1
+
+des Hochschulgesetzes
+
+2005 für das Lehramt
+
+für Religion bzw. ein
+
+der Verwendung
+
+entsprechendes Diplom
+
+gemäß AStG an einer
 
 Religionspädagogischen
 
-Akademie, oder
+Akademie oder
 
-b) durch den Erwerb eines
+b) die erfolgreiche
+
+Ablegung der Reife- und
+
+Diplomprüfung bzw.
+
+Reifeprüfung an einer
+
+höheren Schule und die
+
+der Verwendung
+
+entsprechende
+
+Lehrbefähigung auf Grund
+
+einer Ausbildung, die
+
+der Ausbildung an einer
+
+Pädagogischen Hochschule
+
+bzw. an einer
+
+Religionspädagogischen
+
+Akademie hinsichtlich
+
+Bildungshöhe und Dauer
+
+vergleichbar ist, oder
+
+c) durch den Erwerb eines
 
 Diplom- oder
 
-Magistergrades gemäß § 87
+Magistergrades gemäß
 
-Abs. 1 des
+§ 87 Abs. 1 des
 
-Universitätsgesetzes 2002
+Universitätsgesetzes
 
-bzw. § 66 Abs. 1 UniStG
+2002 bzw. § 66 Abs. 1
 
-der theologischen
+UniStG der theologischen
 
-Studienrichtung.
+Studien.
 
 2.3. Lehrer für einzelne Das den
 
@@ -246,7 +320,15 @@ Unterrichtsgegenstände an land- Unterrichtsgegenständen
 
 und forstwirtschaftlichen Berufs- entsprechende Lehramt bzw.
 
-und Fachschulen Diplom gemäß AStG an einer Land-
+und Fachschulen der Erwerb des akademischen
+
+Grades des Bachelor of Education
+
+(BEd) gemäß § 65 Abs. 1 des
+
+Hochschulgesetzes 2005 bzw.
+
+Diplom gemäß AStG an einer Land-
 
 und forstwirtschaftlichen
 
@@ -266,15 +348,27 @@ Vorschriften erworbene
 
 gleichwertige Lehrbefähigung.
 
-2.4. Lehrer für den Die Diplomprüfung für das
+2.4. Lehrer für den Der Erwerb des akademischen
 
-forstwirtschaftlichen Lehramt und die
+forstwirtschaftlichen Grades des Bachelor of Education
 
-Fachunterricht an land- und Befähigungsprüfung für den
+Fachunterricht an land- und (BEd) gemäß § 65 Abs. 1 des
 
-forstwirtschaftlichen Berufs- land- und forstwirtschaftlichen
+forstwirtschaftlichen Berufs- Hochschulgesetzes 2005 an der
 
-und Fachschulen Beratungs- und Förderungsdienst
+und Fachschulen Hochschule für Agrar- und
+
+Umweltpädagogik Wien bzw.
+
+Die Diplomprüfung für das
+
+Lehramt und die
+
+Befähigungsprüfung für den
+
+land- und forstwirtschaftlichen
+
+Beratungs- und Förderungsdienst
 
 und
 
@@ -306,17 +400,35 @@ Verwendung Erfordernis
 
 ____________________________________________________________________
 
-3.1. Lehrer für einzelne (1) Lehramt für Volksschulen an
+3.1. Lehrer für einzelne (1) Der Erwerb des akademischen
 
-Unterrichtsgegenstände an land- einer Pädagogischen
+Unterrichtsgegenstände an land- Grades des Bachelor of
 
-und forstwirtschaftlichen Berufs- Akademie oder die
+und forstwirtschaftlichen Berufs- Education (BEd) gemäß § 65
 
-und Fachschulen, soweit sie nicht Diplomprüfung für das
+und Fachschulen, soweit sie nicht Abs. 1 des
 
-die Erfordernisse für eine höhere Lehramt und die
+die Erfordernisse für eine höhere Hochschulgesetzes 2005 für
 
-Verwendungsgruppe erfüllen Befähigungsprüfung für den
+Verwendungsgruppe erfüllen das Lehramt an Volksschulen
+
+oder an der Hochschule für
+
+Agrar- und Umweltpädagogik
+
+Wien bzw. das
+
+Lehramt für Volksschulen an
+
+einer Pädagogischen
+
+Akademie oder die
+
+Diplomprüfung für das
+
+Lehramt und die
+
+Befähigungsprüfung für den
 
 land- und
 
@@ -346,7 +458,9 @@ theologischen Studien oder
 
 ein Lehramt an einer
 
-Religionspädagogischen
+Pädagogischen Hochschule
+
+bzw. Religionspädagogischen
 
 Akademie.
 
