@@ -1,52 +1,50 @@
-Anlage
-
-----------
+### Anlage
 
 Ernennungserfordernisse
 
-Artikel I
+### ArtikelI
 
 (1) Anstellungs- oder Definitivstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den vor dem Inkrafttreten der Anlage geltenden Bestimmungen erfüllt wurden, gelten auch nach den neuen Rechtsvorschriften als erfüllt, wenn die betreffende Verwendung in der Anlage nicht mehr vorgesehen ist.
 
-(2) Für Verwendungen gemäß Artikel II Z 1 bis 5 der Anlage gelten Anstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den Bestimmungen des Artikels II Z 1 bis 5 der Anlage in der am 31. Dezember 2004 geltenden Fassung erfüllt werden, auch nach den ab 1. Jänner 2005 geltenden Erfordernissen als erfüllt.
+(2) Für Verwendungen gemäß ArtikelII Z1 bis 5 der Anlage gelten Anstellungserfordernisse oder Teile von solchen Erfordernissen, die nach den Bestimmungen des Artikels II Z1 bis 5 der Anlage in der am 31.Dezember 2004 geltenden Fassung erfüllt werden, auch nach den ab 1.Jänner 2005 geltenden Erfordernissen als erfüllt.
 
 (3) Lehrer an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
 
 (4) Religionslehrer haben die kirchlich (religionsgesellschaftlich) erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen (religionsgesellschaftlichen) Vorschriften nachzuweisen. Eine Nachsicht von diesem Erfordernis ist ausgeschlossen.
 
-(5) Fremdsprachlehrer der Verwendungsgruppe L 3, die sich am 1. Jänner 1991 im Dienststand befunden haben, erfüllen die Ernennungserfordernisse für die Verwendungsgruppe L 2b 1, wenn sie eine Zusatzprüfung für Fremdsprachlehrer ablegen.
+(5) Fremdsprachlehrer der Verwendungsgruppe L 3, die sich am 1.Jänner 1991 im Dienststand befunden haben, erfüllen die Ernennungserfordernisse für die Verwendungsgruppe L 2b 1, wenn sie eine Zusatzprüfung für Fremdsprachlehrer ablegen.
 
-(6) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs. 7 bis 11.
+(6) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs.7 bis 11.
 
 (7) Personen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, erfüllen die entsprechenden besonderen Ernennungserfordernisse für eine Verwendung, die diesem Beruf im wesentlichen entspricht, wenn
 
-- 1. diese Entsprechung gemäß Abs. 9 festgestellt worden ist und
+- 1. diese Entsprechung gemäß Abs.9 festgestellt worden ist und
 
-  - 2. a) eine Anerkennung gemäß Abs. 9 ohne Festlegung von Ausgleichsmaßnahmen ausgesprochen worden ist oder
+  - 2. a) eine Anerkennung gemäß Abs.9 ohne Festlegung von Ausgleichsmaßnahmen ausgesprochen worden ist oder
 
-  - b) die in der Anerkennung gemäß Abs. 9 festgelegten Ausgleichsmaßnahmen erbracht worden sind.
+  - b) die in der Anerkennung gemäß Abs.9 festgelegten Ausgleichsmaßnahmen erbracht worden sind.
 
-(8) Ausbildungsnachweise nach Abs. 7 sind:
+(8) Ausbildungsnachweise nach Abs.7 sind:
 
-- 1. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 3 Abs. 1 Buchstabe c in Verbindung mit Art. 11 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22 oder
+- 1. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art.3 Abs.1 Buchstabe c in Verbindung mit Art.11 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr.L255 vom 30.09.2005S. 22 oder
 
-- 2. den in Z 1 angeführten nach Art. 3 Abs. 3 der Richtlinie 2005/36/EG gleichgestellte Ausbildungsnachweise oder
+- 2. den in Z1 angeführten nach Art.3 Abs.3 der Richtlinie 2005/36/EG gleichgestellte Ausbildungsnachweise oder
 
-- 3. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 9 des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/2002 S. 6 (BGBl. III Nr. 133/2002).
+- 3. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art.9 des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr.L114/2002S. 6 (BGBl.III Nr.133/2002).
 
-(9) Die landesgesetzlich hiezu berufene Behörde hat auf Antrag eines Bewerbers gemäß Abs. 6 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
+(9) Die landesgesetzlich hiezu berufene Behörde hat auf Antrag eines Bewerbers gemäß Abs.6 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
 
-- 1. ob ein im Abs. 7 genannter Beruf im öffentlichen Dienst des Herkunftslandes der angestrebten Verwendung im Wesentlichen entspricht und
+- 1. ob ein im Abs.7 genannter Beruf im öffentlichen Dienst des Herkunftslandes der angestrebten Verwendung im Wesentlichen entspricht und
 
-- 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung Ausgleichsmaßnahmen gemäß Art. 14 der Richtlinie 2005/36/EG festzulegen. Ausgleichsmaßnahmen sind ein Anpassungslehrgang gemäß Art. 3 Abs. 1 Buchstabe g in Verbindung mit Art. 14 der Richtlinie 2005/36/EG oder eine Eignungsprüfung gemäß Art. 3 Abs. 1 Buchstabe h in Verbindung mit Art. 14 der Richtlinie 2005/36/EG.
+- 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung Ausgleichsmaßnahmen gemäß Art.14 der Richtlinie 2005/36/EG festzulegen. Ausgleichsmaßnahmen sind ein Anpassungslehrgang gemäß Art.3 Abs.1 Buchstabe g in Verbindung mit Art.14 der Richtlinie 2005/36/EG oder eine Eignungsprüfung gemäß Art.3 Abs.1 Buchstabe h in Verbindung mit Art.14 der Richtlinie 2005/36/EG.
 
-(10) Bei der Entscheidung nach Abs. 9 Z 2 ist auf den Grundsatz der Verhältnismäßigkeit zu achten. Insbesondere ist zunächst zu prüfen, ob die vom Antragsteller im Rahmen seiner Berufspraxis in einem Mitgliedstaat oder einem Drittstaat erworbenen Kenntnisse die wesentlichen Unterschiede, aufgrund deren die Festlegung von Ausgleichsmaßnahmen notwendig wäre, ganz oder teilweise ausgleichen. Wird eine Ausgleichsmaßnahme verlangt, hat der Antragsteller, ausgenommen in den Fällen des Art. 14 Abs. 3 der Richtlinie 2005/36/EG, die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung. Bei Antragstellern, deren Berufsqualifikationen die Kriterien der auf Grundlage gemeinsamer Plattformen gemäß Art. 15 der Richtlinie 2005/36/EG standardisierten Ausgleichsmaßnahmen erfüllen, entfallen Ausgleichsmaßnahmen nach Art. 14 der Richtlinie 2005/36/EG.
+(10) Bei der Entscheidung nach Abs.9 Z2 ist auf den Grundsatz der Verhältnismäßigkeit zu achten. Insbesondere ist zunächst zu prüfen, ob die vom Antragsteller im Rahmen seiner Berufspraxis in einem Mitgliedstaat oder einem Drittstaat erworbenen Kenntnisse die wesentlichen Unterschiede, aufgrund deren die Festlegung von Ausgleichsmaßnahmen notwendig wäre, ganz oder teilweise ausgleichen. Wird eine Ausgleichsmaßnahme verlangt, hat der Antragsteller, ausgenommen in den Fällen des Art.14 Abs.3 der Richtlinie 2005/36/EG, die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung. Bei Antragstellern, deren Berufsqualifikationen die Kriterien der auf Grundlage gemeinsamer Plattformen gemäß Art.15 der Richtlinie 2005/36/EG standardisierten Ausgleichsmaßnahmen erfüllen, entfallen Ausgleichsmaßnahmen nach Art.14 der Richtlinie 2005/36/EG.
 
-(11) Auf das Verfahren gemäß Abs. 9 und 10 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Dem Antragsteller ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Bewerbers zu erlassen.
+(11) Auf das Verfahren gemäß Abs.9 und 10 ist das Allgemeine Verwaltungsverfahrensgesetz1991 (AVG), BGBl. Nr.51, anzuwenden. Dem Antragsteller ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von §73 Abs.1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Bewerbers zu erlassen.
 
-Artikel II
+## ArtikelII
 
-1. VERWENDUNGSGRUPPE L 1
+## 1. VERWENDUNGSGRUPPE L 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
@@ -70,11 +68,11 @@ eines Diplomgrades in zwei
 
 Unterrichtsfächern gemäß
 
-§ 87 Abs. 1 des
+§87 Abs.1 des
 
-Universitätsgesetzes 2002
+Universitätsgesetzes2002
 
-bzw. § 66 Abs. 1 UniStG und
+bzw. §66 Abs.1 UniStG und
 
 die Absolvierung eines für
 
@@ -82,9 +80,19 @@ die entsprechende
 
 Sonderschulart einschlägigen
 
+Lehrganges oder
+
+Hochschullehrganges gemäß
+
+§39 Abs.1 des
+
+Hochschulgesetzes2005 bzw.
+
+einschlägigen
+
 Akademielehrganges.
 
-(2) Die Erfordernisse des Abs. 1
+(2) Die Erfordernisse des Abs.1
 
 werden durch die Erfüllung
 
@@ -92,13 +100,31 @@ sämtlicher nachstehender
 
 Erfordernisse ersetzt:
 
-1. Diplom gemäß AStG für das
+1. Der Erwerb eines der
 
-Lehramt an Hauptschulen
+Verwendung entsprechenden
 
-und Polytechnischen
+akademischen Grades
 
-Schulen;
+Bachelor of Education
+
+(BEd) gemäß §65 Abs.1
+
+des Hochschulgesetzes
+
+2005 für das Lehramt an
+
+Hauptschulen und
+
+Polytechnische Schulen
+
+bzw. Diplom gemäß AStG
+
+für das Lehramt an
+
+Hauptschulen und
+
+Polytechnischen Schulen;
 
 2. die Absolvierung eines
 
@@ -106,7 +132,15 @@ für die entsprechende
 
 Sonderschulart
 
-einschlägigen
+einschlägigen Lehrganges
+
+oder Hochschullehrganges
+
+gemäß §39 Abs.1 des
+
+Hochschulgesetzes2005
+
+bzw. einschlägigen
 
 Akademielehrganges;
 
@@ -120,17 +154,17 @@ pädagogischen Leistungen.
 
 (3) Bei Religionslehrern wird
 
-das Erfordernis des Abs. 1
+das Erfordernis des Abs.1
 
 durch den Erwerb eines
 
 Diplom- oder Magistergrades
 
-gemäß § 87 Abs. 1 des
+gemäß §87 Abs.1 des
 
-Universitätsgesetzes 2002
+Universitätsgesetzes2002
 
-bzw. § 66 Abs. 1 UniStG
+bzw. §66 Abs.1 UniStG
 
 ersetzt.
 
@@ -144,11 +178,21 @@ Verwendung Erfordernis
 
 ____________________________________________________________________
 
-1. Lehrer an Hauptschulen, Das der Verwendung entsprechende
+1. Lehrer an Hauptschulen, Der Erwerb eines der Verwendung
 
-Sonderschulen und Polytechnischen Diplom gemäß AStG an einer
+Sonderschulen und Polytechnischen entsprechenden akademischen
 
-Schulen Pädagogischen oder
+Schulen Grades Bachelor of Education
+
+(BEd) gemäß §65 Abs.1 des
+
+Hochschulgesetzes2005 bzw. das
+
+der Verwendung entsprechende
+
+Diplom gemäß AStG an einer
+
+Pädagogischen oder
 
 Religionspädagogischen Akademie.
 
@@ -176,6 +220,10 @@ einer Ausbildung, die
 
 der Ausbildung an einer
 
+Pädagogischen Hochschule
+
+bzw. an einer
+
 Religionspädagogischen
 
 Akademie hinsichtlich
@@ -188,11 +236,11 @@ b) den Erwerb eines Diplom-
 
 oder Magistergrades
 
-gemäß § 87 Abs. 1 des
+gemäß §87 Abs.1 des
 
 Universitätsgesetzes
 
-2002 bzw. § 66 Abs. 1
+2002 bzw. §66 Abs.1
 
 UniStG in einem anderen
 
@@ -208,6 +256,20 @@ Bereich der
 
 Berufsgrundbildung durch
 
+den Erwerb eines der
+
+Verwendung entsprechenden
+
+akademischen Grades
+
+Bachelor of Education
+
+(BEd) gemäß §65 Abs.1 des
+
+Hochschulgesetzes2005 an
+
+Berufsschulen bzw. durch
+
 ein Diplom gemäß AStG für
 
 das Lehramt an
@@ -218,15 +280,37 @@ Berufspädagogischen
 
 Akademie.
 
-2. Lehrer an Volksschulen Das der Verwendung entsprechende
+2. Lehrer an Volksschulen Der Erwerb eines der Verwendung
+
+entsprechenden akademischen
+
+Grades Bachelor of Education
+
+(BEd) gemäß §65 Abs.1 des
+
+Hochschulgesetzes2005 bzw. das
+
+der Verwendung entsprechende
 
 Diplom gemäß AStG an einer
 
 Pädagogischen Akademie.
 
-3. Lehrer an Berufsschule Das der Verwendung entsprechende
+3. Lehrer an Berufsschule Der Erwerb eines der Verwendung
 
-Diplom gemäß AStG an einer
+entsprechenden akademischen
+
+Grades Bachelor of Education
+
+(BEd) gemäß §65 Abs.1 des
+
+Hochschulgesetzes2005 an
+
+Berufsschulen bzw. das der
+
+Verwendung entsprechende Diplom
+
+gemäß AStG an einer
 
 Berufspädagogischen Akademie.
 
@@ -234,9 +318,21 @@ Dieses Erfordernis wird ersetzt:
 
 1. Bei Religionslehrern durch
 
-ein Diplom gemäß AStG an
+den Erwerb eines der
 
-einer
+Verwendung entsprechenden
+
+akademischen Grades
+
+Bachelor of Education (BEd)
+
+gemäß §65 Abs.1 des
+
+Hochschulgesetzes2005 bzw.
+
+durch ein Diplom gemäß AStG
+
+an einer
 
 Religionspädagogischen
 
@@ -244,13 +340,13 @@ Akademie oder durch den
 
 Erwerb eines Diplom- oder
 
-Magistergrades gemäß § 87
+Magistergrades gemäß §87
 
-Abs. 1 des
+Abs.1 des
 
-Universitätsgesetzes 2002
+Universitätsgesetzes2002
 
-bzw. § 66 Abs. 1 UniStG in
+bzw. §66 Abs.1 UniStG in
 
 einem anderen dem
 
@@ -264,31 +360,55 @@ allgemein bildende
 
 Pflichtgegenstände durch
 
-ein Diplom gemäß AStG für
+den Erwerb eines der
 
-das Lehramt an Hauptschulen
+Verwendung entsprechenden
 
-und an Polytechnischen
+akademischen Grades
 
-Schulen.
+Bachelor of Education (BEd)
 
-4. Religionslehrer an Das der Verwendung entsprechende
+gemäß §65 Abs.1 des
 
-Volksschulen Diplom gemäß AStG an einer
+Hochschulgesetzes2005 an
 
-Religionspädagogischen
+Hauptschulen und an
 
-Akademieoderder Erwerb eines
+Polytechnischen Schulen
 
-Diplom- oder Magistergrades
+bzw. durch ein Diplom gemäß
 
-gemäß § 87 Abs. 1 des
+AStG für das Lehramt an
 
-Universitätsgesetzes 2002 bzw.
+Hauptschulen und an
 
-§ 66 Abs. 1 UniStG in einem
+Polytechnischen Schulen.
 
-anderen dem Fachgebiet
+4. Religionslehrer an Der Erwerb eines der Verwendung
+
+Volksschulen entsprechenden akademischen
+
+Grades Bachelor of Education
+
+(BEd) gemäß §65 Abs.1 des
+
+Hochschulgesetzes2005 bzw. das
+
+der Verwendung entsprechende
+
+Diplom gemäß AStG an einer
+
+Religionspädagogischen Akademie
+
+oder der Erwerb eines Diplom-
+
+oder Magistergrades gemäß §87
+
+Abs.1 des Universitätsgesetzes
+
+2002 bzw. §66 Abs.1 UniStG in
+
+einem anderen dem Fachgebiet
 
 entsprechenden Studium.
 
@@ -332,13 +452,13 @@ Sonderschulen und Polytechnischen Unterrichtsgegenstände durch den
 
 Schulen, soweit sie nicht die Erwerb eines Magistergrades
 
-Ernennungserfordernisse für eine gemäß § 87 Abs. 1 des
+Ernennungserfordernisse für eine gemäß §87 Abs.1 des
 
-der Verwendungsgruppen L 2a oder Universitätsgesetzes 2002 bzw.
+der Verwendungsgruppen L 2a oder Universitätsgesetzes2002 bzw.
 
 eine höhere Verwendungsgruppe der Erwerb eines Diplomgrades
 
-erfüllen und auch nicht in Z 2 gemäß § 66 Abs. 1 UniStG, eines
+erfüllen und auch nicht in Z2 gemäß §66 Abs.1 UniStG, eines
 
 erfasst werden einschlägigen Studiums an einer
 
@@ -354,9 +474,9 @@ Musiklehranstalt oder durch den
 
 Erwerb eines Bakkalaureatsgrades
 
-gemäß § 87 Abs. 1 des
+gemäß §87 Abs.1 des
 
-Universitätsgesetzes 2002 in den
+Universitätsgesetzes2002 in den
 
 Studien Instrumental(Gesangs)
 
@@ -430,4 +550,4 @@ Verwendungsgruppen L 2 oder eine dieses Erfordernis durch die
 
 höhere Verwendungsgruppe erfüllen Erfüllung der Erfordernisse des
 
-Art. I Abs. 4 erbracht.
+Art.I Abs.4 erbracht.
