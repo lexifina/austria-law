@@ -28,7 +28,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 
   - d) § 2 Abs. 4, § 3 Abs. 2 und 3, § 8 Abs. 4, § 9 Abs. 3 und 6, § 16 Abs. 5 Z 5, § 18 Abs. 5 und § 34 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
 
-- 5. (Verfassungsbestimmung) § 4 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
+- 5. § 4 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 ist erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1995 zugrunde gelegt wird.
 
   - 6. a) § 2 Abs. 5, § 3 Abs. 4, § 4 Z 1, § 5 Abs. 7 Z 1, § 8 Abs. 5, § 9 Abs. 4 Z 1, § 10 Z 1 lit. a, § 12, § 13 Abs. 1, § 16 Abs. 5 Z 3, § 17 Abs. 2, § 18 Abs. 3, § 18 Abs. 4 Z 1, § 19 Abs. 2 Z 5, § 20 Abs. 7, § 21 Z 1, § 23 Abs. 1, § 24 Abs. 1, § 28 und § 30 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996, sind erstmalig auf Umgründungen anzuwenden, denen ein Stichtag nach dem 31. Dezember 1996 zugrunde gelegt wird.
 
