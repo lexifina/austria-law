@@ -1,453 +1,187 @@
-Anlage
+### Anlage
 
-____________________________________________________________________
+| Erhebungsmerkmale gemäß § 4 |
 
-Erhebungsmerkmale gemäß § 4
+| Merkmale |
 
-____________________________________________________________________
+| 1. | Identifizierungsmerkmale |
 
-Merkmale
+| 1.1 | Name |
 
-____________________________________________________________________
+| 1.2 | Standort |
 
-1. Identifizierungsmerkmale
+| 1.3 | Tätigkeit(en) |
 
-____________________________________________________________________
+| 1.4 | Rechtsform |
 
-1.1 Name
+| 1.5 | Umsatzsteuernummer |
 
-____________________________________________________________________
+| 1.6 | Dienstgeberkontonummer inklusive Versicherungsträger |
 
-1.2 Standort
+| 1.7 | Firmenbuchnummer |
 
-____________________________________________________________________
+| 2. | Beschäftigte |
 
-1.3 Tätigkeit(en)
+| 2.1 | Zahl der Gesamtbeschäftigten – Eigenpersonal nach Geschlecht |
 
-____________________________________________________________________
+| 2.1.1 | Zahl der Selbständigen nach Geschlecht |
 
-1.4 Rechtsform
+| 2.1.1.1 | Zahl der tätigen Inhaber (auch Mitinhaber, Pächter) nach Geschlecht |
 
-____________________________________________________________________
+| 2.1.1.2 | Zahl der mithelfenden Familienangehörigen nach Geschlecht |
 
-1.5 Umsatzsteuernummer
+| 2.1.2 | Zahl der Lohn- und Gehaltsempfänger (unselbständig Beschäftigte) – ohne Heimarbeiter – nach Geschlecht |
 
-____________________________________________________________________
+| 2.1.2.1 | Zahl der Angestellten nach Geschlecht |
 
-1.6 Dienstgeberkontonummer inklusive Versicherungsträger
+| 2.1.2.2 | Zahl der kaufmännischen Lehrlinge nach Geschlecht |
 
-____________________________________________________________________
+| 2.1.2.3 | Zahl der Arbeiter nach Geschlecht |
 
-1.7 Firmenbuchnummer
+| 2.1.2.4 | Zahl der gewerblichen Lehrlinge nach Geschlecht |
 
-____________________________________________________________________
+| 2.1.3 | Zahl der Heimarbeiter nach Geschlecht |
 
-2. Beschäftigte
+| 2.1.4 | Zahl der teilzeitbeschäftigten Gehaltsempfänger nach Geschlecht |
 
-____________________________________________________________________
+| 2.1.5 | Zahl der teilzeitbeschäftigten Lohnempfänger nach Geschlecht |
 
-2.1 Zahl der Gesamtbeschäftigten - Eigenpersonal nach
+| 2.2 | Zahl des in der Einheit tätigen Fremdpersonals |
 
-Geschlecht
+| 2.2.1 | Zahl der Angestellten |
 
-____________________________________________________________________
+| 2.2.2 | Zahl der Arbeiter |
 
-2.1.1 Zahl der Selbständigen nach Geschlecht
+| 3. | Arbeitskosten und Verdienste |
 
-____________________________________________________________________
+| 3.1 | Arbeitskosten insgesamt |
 
-2.1.1.1 Zahl der tätigen Inhaber (auch
+| 3.1.1 | Bruttolöhne und -gehälter insgesamt |
 
-Mitinhaber, Pächter) nach Geschlecht
+| 3.1.1.1 | Bruttogehälter der Angestellten |
 
-____________________________________________________________________
+| 3.1.1.2 | Brutto-Entschädigung für kaufmännische Lehrlinge |
 
-2.1.1.2 Zahl der mithelfenden
+| 3.1.1.3 | Bruttolöhne der Arbeiter |
 
-Familienangehörigen nach Geschlecht
+| a) | Darunter: Dienstreisevergütungen gemäß dem Kollektivvertrag für Bauindustrie und Baugewerbe |
 
-____________________________________________________________________
+| 3.1.1.4 | Brutto-Entschädigung für gewerbliche Lehrlinge |
 
-2.1.2 Zahl der Lohn- und Gehaltsempfänger
+| 3.1.1.5 | Brutto-Heimarbeiterentgelte |
 
-(unselbständig Beschäftigte) - ohne Heimarbeiter
+| 3.1.2 | Brutto-Sonderzahlungen, -Prämien, -Gratifikationen, -Abfertigungen insgesamt |
 
-- nach Geschlecht
+| 3.1.2.1 | Brutto-Sonderzahlungen und Prämien für Angestellte |
 
-____________________________________________________________________
+| 3.1.2.2 | Brutto-Sonderzahlungen und Prämien für kaufmännische Lehrlinge |
 
-2.1.2.1 Zahl der Angestellten nach Geschlecht
+| 3.1.2.3 | Brutto-Sonderzahlungen und Prämien für Arbeiter |
 
-____________________________________________________________________
+| 3.1.2.4 | Brutto-Sonderzahlungen und Prämien für gewerbliche Lehrlinge |
 
-2.1.2.2 Zahl der kaufmännischen Lehrlinge nach
+| 3.1.2.5 | Brutto-Sonderzahlungen und Prämien für Heimarbeiter |
 
-Geschlecht
+| 3.1.2.6 | Brutto-Abfertigungen für Angestellte |
 
-____________________________________________________________________
+| 3.1.2.7 | Brutto-Abfertigungen für Arbeiter |
 
-2.1.2.3 Zahl der Arbeiter nach Geschlecht
+| 3.1.2.8 | Brutto-Abfertigungen für Heimarbeiter |
 
-____________________________________________________________________
+| 3.1.3 | Gesetzliche und freiwillige Sozialbeiträge des Arbeitgebers (plus Steuern minus Subventionen) insgesamt |
 
-2.1.2.4 Zahl der gewerblichen Lehrlinge nach
+| 3.1.3.1 | Gesetzliche Sozialbeiträge des Arbeitgebers |
 
-Geschlecht
+| 3.1.3.2 | Freiwillige Sozialleistungen des Arbeitgebers |
 
-____________________________________________________________________
+| 3.2 | Nettolöhne und -gehälter, insgesamt |
 
-2.1.3 Zahl der Heimarbeiter nach Geschlecht
+| 3.2.1 | Gehälter der Angestellten und kaufmännische Lehrlingsentschädigungen – netto |
 
-____________________________________________________________________
+| 3.2.2 | Löhne der Arbeiter, Heimarbeiterentgelte und gewerbliche Lehrlingsentschädigungen – netto |
 
-2.1.4 Zahl der teilzeitbeschäftigten Gehaltsempfänger
+| 4. | Arbeitsvolumen |
 
-nach Geschlecht
+| 4.1 | Zahl der von den Lohn- und Gehaltsempfängern geleisteten Arbeitsstunden insgesamt |
 
-____________________________________________________________________
+| 4.1.1 | Geleistete Arbeitsstunden der Gehaltsempfänger |
 
-2.1.5 Zahl der teilzeitbeschäftigten Lohnempfänger
+| 4.1.1.1 | Darunter: Geleistete Arbeitsstunden der teilzeitbeschäftigten Gehaltsempfänger |
 
-nach Geschlecht
+| 4.1.2 | Geleistete Arbeitsstunden der Lohnempfänger |
 
-____________________________________________________________________
+| 4.1.2.1 | Darunter: Geleistete Arbeitsstunden der teilzeitbeschäftigten Lohnempfänger |
 
-2.2 Zahl des in der Einheit tätigen Fremdpersonals
+| 4.2 | Zahl der von den Lohn- und Gehaltsempfängern bezahlten Arbeitsstunden insgesamt |
 
-____________________________________________________________________
+| 4.2.1 | bezahlte Arbeitsstunden der Gehaltsempfänger |
 
-2.2.1 Zahl der Angestellten
+| 4.2.2 | bezahlte Arbeitsstunden der Lohnempfänger |
 
-____________________________________________________________________
+| 5. | Auftragsvolumen |
 
-2.2.2 Zahl der Arbeiter
+| 5.1 | Auftragseingänge insgesamt |
 
-____________________________________________________________________
+| 5.1.1 | Auftragseingänge – Inlandsmarkt |
 
-3. Arbeitskosten und Verdienste
+| 5.1.1.1 | Darunter öffentliche Auftragseingänge – Inlandsmarkt |
 
-____________________________________________________________________
+| 5.1.2 | Auftragseingänge – Mitgliedstaaten in der Eurozone (ohne Österreich) |
 
-3.1 Arbeitskosten insgesamt
+| 5.1.2.1 | Darunter öffentliche Auftragseingänge – Mitgliedstaaten in der Eurozone (ohne Österreich) |
 
-____________________________________________________________________
+| 5.1.3 | Auftragseingänge – Mitgliedstaaten, nicht in der Eurozone und Drittstaaten |
 
-3.1.1 Bruttolöhne und -gehälter insgesamt
+| 5.1.3.1 | Darunter öffentliche Auftragseingänge – Mitgliedstaaten, nicht in der Eurozone und Drittstaaten |
 
-____________________________________________________________________
+| 5.2 | Auftragsstornierungen (-kürzungen) insgesamt |
 
-3.1.1.1 Bruttogehälter der Angestellten
+| 5.2.1 | Auftragsstornierungen (-kürzungen) – Inlandsmarkt |
 
-____________________________________________________________________
+| 5.2.2 | Auftragsstornierungen (-kürzungen) – Mitgliedstaaten in der Eurozone (ohne Österreich) |
 
-3.1.1.2 Brutto-Entschädigung für kaufmännische
+| 5.2.3 | Auftragsstornierungen (-kürzungen) – Mitgliedstaaten, nicht in der Eurozone und Drittstaaten |
 
-Lehrlinge
+| 5.3 | Gesamtauftragsbestand am Ende des Berichtsmonats insgesamt |
 
-____________________________________________________________________
+| 5.3.1 | Gesamtauftragsbestand am Ende des Berichtsmonats – Inlandsmarkt |
 
-3.1.1.3 Bruttolöhne der Arbeiter
+| 5.3.2 | Gesamtauftragsbestand am Ende des Berichtsmonats – Mitgliedstaaten in der Eurozone (ohne Österreich) |
 
-____________________________________________________________________
+| 5.3.3 | Gesamtauftragsbestand am Ende des Berichtsmonats – Mitgliedstaaten, nicht in der Eurozone und Drittstaaten |
 
-a) Darunter: Sondererstattungen im
+| 6. | Umsatz |
 
-Bauwesen
+| 6.1 | Umsatz, insgesamt |
 
-____________________________________________________________________
+| 6.1.1 | Umsatz – Inland |
 
-3.1.1.4 Brutto-Entschädigung für gewerbliche
+| 6.1.1.1 | Darunter: Handelswarenumsatz – Inland |
 
-Lehrlinge
+| 6.1.2 | Umsatz – Mitgliedstaaten in der Eurozone (ohne Österreich) |
 
-____________________________________________________________________
+| 6.1.2.1 | Darunter: Handelswarenumsatz – Mitgliedstaaten in der Eurozone (ohne Österreich) |
 
-3.1.1.5 Brutto-Heimarbeiterentgelte
+| 6.1.3 | Umsatz – Mitgliedstaaten, nicht in der Eurozone und Drittstaaten |
 
-____________________________________________________________________
+| 6.1.3.1 | Darunter: Handelswarenumsatz – Mitgliedstaaten, nicht in der Eurozone und Drittstaaten |
 
-3.1.2 Brutto-Sonderzahlungen, -Prämien,
+| 7. | Produktion |
 
--Gratifikationen, -Abfertigungen insgesamt
+| 7.1 | Eigenproduktion insgesamt |
 
-____________________________________________________________________
+| 7.1.1 | Eigenproduktion, für den Absatz bestimmt (EA) |
 
-3.1.2.1 Brutto-Sonderzahlungen und Prämien für
+| 7.1.2 | Eigenproduktion, für den Wiedereinsatz bestimmt (EW) |
 
-Angestellte
+| 7.1.3 | Eigenproduktion für unternehmensinterne Lieferungen und Leistungen (EI) |
 
-____________________________________________________________________
+| 7.2 | Lohnarbeit |
 
-3.1.2.2 Brutto-Sonderzahlungen und Prämien für
+| 7.2.1 | Durchgeführte Lohnarbeit (DL) |
 
-kaufmännische Lehrlinge
+| 7.2.2 | Vergebene Lohnarbeit (VL) |
 
-____________________________________________________________________
+| 7.3 | Abgesetzte Produktion (AP) |
 
-3.1.2.3 Brutto-Sonderzahlungen und Prämien für
-
-Arbeiter
-
-____________________________________________________________________
-
-3.1.2.4 Brutto-Sonderzahlungen und Prämien für
-
-gewerbliche Lehrlinge
-
-____________________________________________________________________
-
-3.1.2.5 Brutto-Sonderzahlungen und Prämien für
-
-Heimarbeiter
-
-____________________________________________________________________
-
-3.1.2.6 Brutto-Abfertigungen für Angestellte
-
-____________________________________________________________________
-
-3.1.2.7 Brutto-Abfertigungen für Arbeiter
-
-____________________________________________________________________
-
-3.1.2.8 Brutto-Abfertigungen für Heimarbeiter
-
-____________________________________________________________________
-
-3.1.3 Gesetzliche und freiwillige Sozialbeiträge des
-
-Arbeitgebers (plus Steuern minus Subventionen)
-
-insgesamt
-
-____________________________________________________________________
-
-3.1.3.1 Gesetzliche Sozialbeiträge des
-
-Arbeitgebers
-
-____________________________________________________________________
-
-3.1.3.2 Freiwillige Sozialleistungen des
-
-Arbeitgebers
-
-____________________________________________________________________
-
-3.2 Nettolöhne und -gehälter, insgesamt
-
-____________________________________________________________________
-
-3.2.1 Gehälter der Angestellten und kaufmännische
-
-Lehrlingsentschädigungen - netto
-
-____________________________________________________________________
-
-3.2.2 Löhne der Arbeiter, Heimarbeiterentgelte und
-
-gewerbliche Lehrlingsentschädigungen - netto
-
-____________________________________________________________________
-
-4. Arbeitsvolumen
-
-____________________________________________________________________
-
-4.1 Zahl der von den Lohn- und Gehaltsempfängern geleisteten
-
-Arbeitsstunden insgesamt
-
-____________________________________________________________________
-
-4.1.1 Geleistete Arbeitsstunden der Gehaltsempfänger
-
-____________________________________________________________________
-
-4.1.1.1 Darunter: Geleistete Arbeitsstunden
-
-der teilzeitbeschäftigten
-
-Gehaltsempfänger
-
-____________________________________________________________________
-
-4.1.2 Geleistete Arbeitsstunden der Lohnempfänger
-
-____________________________________________________________________
-
-4.1.2.1 Darunter: Geleistete Arbeitsstunden
-
-der teilzeitbeschäftigten
-
-Lohnempfänger
-
-____________________________________________________________________
-
-4.2 Zahl der von den Lohn- und Gehaltsempfängern bezahlten
-
-Arbeitsstunden insgesamt
-
-____________________________________________________________________
-
-4.2.1 bezahlte Arbeitsstunden der Gehaltsempfänger
-
-____________________________________________________________________
-
-4.2.2 bezahlte Arbeitsstunden der Lohnempfänger
-
-____________________________________________________________________
-
-5. Auftragsvolumen
-
-____________________________________________________________________
-
-5.1 Auftragseingänge insgesamt
-
-____________________________________________________________________
-
-5.1.1 Auftragseingänge - Inlandsmarkt
-
-____________________________________________________________________
-
-5.1.1.1 Darunter öffentliche Auftragseingänge
-
-- Inlandsmarkt
-
-____________________________________________________________________
-
-5.1.2 Auftragseingänge - Eurozone
-
-____________________________________________________________________
-
-5.1.2.1 Darunter öffentliche Auftragseingänge
-
-- Eurozone
-
-____________________________________________________________________
-
-5.1.3 Auftragseingänge - Nicht-Eurozone
-
-____________________________________________________________________
-
-5.1.3.1 Darunter öffentliche Auftragseingänge
-
-- Nicht-Eurozone
-
-____________________________________________________________________
-
-5.2 Auftragsstornierungen (-kürzungen) insgesamt
-
-____________________________________________________________________
-
-5.2.1 Auftragsstornierungen (-kürzungen) -
-
-Inlandsmarkt
-
-____________________________________________________________________
-
-5.2.2 Auftragsstornierungen (-kürzungen) - Eurozone
-
-____________________________________________________________________
-
-5.2.3 Auftragsstornierungen (-kürzungen) -
-
-Nicht-Eurozone
-
-____________________________________________________________________
-
-5.3 Gesamtauftragsbestand am Ende des Berichtsmonats
-
-insgesamt
-
-____________________________________________________________________
-
-5.3.1 Gesamtauftragsbestand am Ende des Berichtsmonats
-
-- Inlandsmarkt
-
-____________________________________________________________________
-
-5.3.2 Gesamtauftragsbestand am Ende des Berichtsmonats
-
-- Eurozone
-
-____________________________________________________________________
-
-5.3.3 Gesamtauftragsbestand am Ende des Berichtsmonats
-
-- Nicht-Eurozone
-
-____________________________________________________________________
-
-6. Umsatz
-
-____________________________________________________________________
-
-6.1 Umsatz, insgesamt
-
-____________________________________________________________________
-
-6.1.1 Umsatz - Inland
-
-____________________________________________________________________
-
-6.1.1.1 Darunter: Handelswarenumsatz - Inland
-
-____________________________________________________________________
-
-6.1.2 Umsatz - Eurozone
-
-____________________________________________________________________
-
-6.1.2.1 Darunter: Handelswarenumsatz -
-
-Eurozone
-
-____________________________________________________________________
-
-6.1.3 Umsatz - Nicht-Eurozone
-
-____________________________________________________________________
-
-6.1.3.1 Darunter: Handelswarenumsatz -
-
-Nicht-Eurozone
-
-____________________________________________________________________
-
-7. Produktion
-
-____________________________________________________________________
-
-7.1 Eigenproduktion insgesamt
-
-____________________________________________________________________
-
-7.1.1 Eigenproduktion, für den Absatz bestimmt (EA)
-
-____________________________________________________________________
-
-7.1.2 Eigenproduktion, für den Wiedereinsatz bestimmt
-
-(EW)
-
-____________________________________________________________________
-
-7.1.3 Eigenproduktion für unternehmensinterne
-
-Lieferungen und Leistungen (EI)
-
-____________________________________________________________________
-
-7.2 Durchgeführte Lohnarbeit (DL)
-
-____________________________________________________________________
-
-7.3 Abgesetzte Produktion (AP)
-
-____________________________________________________________________
-
-7.4 Unternehmensinterne Lieferungen und Leistungen (IL)
-
-____________________________________________________________________
+| 7.4 | Unternehmensinterne Lieferungen und Leistungen (IL) |
