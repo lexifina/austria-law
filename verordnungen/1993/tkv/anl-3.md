@@ -2,7 +2,7 @@ Anlage 3
 
 --------
 
-(§ 1 Abs. 8)
+(§1 Abs.8)
 
 Feuchtigkeitszuschläge
 
@@ -16,7 +16,7 @@ Anlage 2
 
 gekämmte Fasern 18,25
 
-gekrempelte Fasern 17,00 *1)
+gekrempelte Fasern 17,00 *)
 
 3 Haare:
 
@@ -136,6 +136,8 @@ Papiergarn 13,75
 
 39 Elastomultiester 1,50
 
+40 Elastolefin 1,50
+
 ---------------------------------------------------------------------
 
-*1) Der Zuschlag von 17,00% wird auch angewendet, wenn es nicht möglich ist festzustellen, ob das Textilerzeugnis, das Wolle und/oder Haare enthält, aus gekämmten oder gekrempelten Fasern besteht.
+*) Der Zuschlag von 17,00% wird auch angewendet, wenn es nicht möglich ist festzustellen, ob das Textilerzeugnis, das Wolle und/oder Haare enthält, aus gekämmten oder gekrempelten Fasern besteht.

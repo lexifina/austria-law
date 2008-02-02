@@ -1,10 +1,8 @@
-Anlage 2
+### Anlage 2
 
------------------------
+### (§§1 Abs.6 und 3 Z1)
 
-(§§ 1 Abs. 6 und 3 Z 1)
-
-Bezeichnung der textilen Rohstoffe
+## Bezeichnung der textilen Rohstoffe
 
 - 1. „Wolle”
 
@@ -96,9 +94,9 @@ für regenerierte Zellulosefasern nach dem Kupfer-Ammoniak-Verfahren
 
 - 19. „Modal” für nach einem geänderten Viskoseverfahren hergestellte regenerierte Zellulosefasern mit hoher Reißkraft und hohem Modul in feuchtem Zustand. Die Reißkraft (BC) in aufgemachtem Zustand und die Kraft (BM) erforderlich ist, um in feuchtem Zustand eine Dehnung von 5% zu erzielen, sind folgende:
 
-B tief C (Zentinewton) = 1,3 Wurzel T + 2T
+B tief C (Zentinewton) ≥ 1,3 Wurzel T + 2T
 
-B tief M (Zentinewton) = 0,5 Wurzel T,
+B tief M (Zentinewton) ≥ 0,5 Wurzel T,
 
 wobei T die mittlere längenbezogene Masse in Dezitex ist
 
@@ -132,15 +130,15 @@ für Fasern aus linearen Makromolekülen, deren Kette aus mehr als 50 und wenige
 
 - 27. „Polyamid” oder „Nylon” für Fasern aus synthetischen linearen Makromolekülen, deren Kette sich wiederholende Amidbindungen aufweist, von denen mindestens 85% an lineare aliphatische oder zykloaliphatische Einheiten gebunden sind
 
-27a.„Aramid” für Fasern aus synthetischen linearen
+- 27a. „Aramid” für Fasern aus synthetischen linearen
 
 Makromolekülen mit aromatischen Gruppen, deren Kette aus Amid- oder Imidbindungen besteht, von denen mindestens 85% direkt an zwei aromatische Kerne gebunden sind und deren Imidbindungen, wenn vorhanden, die Anzahl der Amidbindungen nicht übersteigen darf
 
-27b.„Polyimid” für Fasern aus synthetischen linearen
+- 27b. „Polyimid” für Fasern aus synthetischen linearen
 
 Makromolekülen, deren Kette sich wiederholende Imideinheiten aufweist
 
-27c.„Lyocell” für durch Auflösungs- und Spinnverfahren in
+- 27c. „Lyocell” für durch Auflösungs- und Spinnverfahren in
 
 organischem Lösungsmittel hergestellte regenerierte Zellulosefasern ohne Bildung von Derivaten, wobei unter organischem Lösungsmittel im wesentlichen ein Gemisch aus organischen Chemikalien und Wasser zu verstehen ist
 
@@ -192,4 +190,8 @@ für Fasern aus Glas
 
 - 39. „Elastomultiester”
 
-für Fasern, die durch die Interaktion von zwei oder mehreren chemisch verschiedenen linearen Makromolekülen in zwei oder mehreren verschiedenen Phasen entstehen (von denen keine 85 Gewichtsprozent übersteigt), die als wichtigste funktionale Einheit Estergruppen enthalten (zu mindestens 85%) und die nach geeigneter Behandlung nach einer Dehnung um die anderthalbfache ursprüngliche Länge sofort wieder nahezu in ihre Ausgangslage zurückkehren, wenn sie entlastet werden.
+für Fasern, die durch die Interaktion von zwei oder mehreren chemisch verschiedenen linearen Makromolekülen in zwei oder mehreren verschiedenen Phasen entstehen (von denen keine 85 Gewichtsprozent übersteigt), die als wichtigste funktionale Einheit Estergruppen enthalten (zu mindestens 85%) und die nach geeigneter Behandlung nach einer Dehnung um die anderthalbfache ursprüngliche Länge sofort wieder nahezu in ihre Ausgangslage zurückkehren, wenn sie entlastet werden
+
+- 40. „Elastolefin“
+
+für Fasern aus mindestens 95 Gewichtsprozent Makromolekülen, zum Teil quervernetzt, zusammengesetzt aus Ethylen und wenigstens einem anderen Olefin, und die, unter Einwirkung einer Zugkraft um die anderthalbfache ursprüngliche Länge gedehnt, nach Entlastung sofort wieder nahezu in ihre Ausgangslage zurückkehren.
