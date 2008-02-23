@@ -1,10 +1,8 @@
-Anlage 5
+### Anlage 5
 
-zu § 18 Abs. 2
+### zu § 18 Abs. 2
 
-Mindestanforderungen für Tausch- und Erwerbsbörsen mit Reptilien
-
-(Reptilienbörsen)
+## Mindestanforderungen für Tausch- und Erwerbsbörsen mit Reptilien (Reptilienbörsen)
 
 1. Anforderungen an Unterkünfte:
 
@@ -32,7 +30,7 @@ Mindestanforderungen für Tausch- und Erwerbsbörsen mit Reptilien
 
 2.2.2. die Mitnahme von Hunden in die Ausstellungsräume
 
-2.2.3. das Betreten der Ausstellungsräume mit Kinderwagen.
+(Anm.: 2.2.3. aufgehoben durch BGBl. II Nr. 70/2008)
 
 2.3. Die Entnahme von Tieren aus den Unterkünften darf ausschließlich durch den Anbieter erfolgen.
 
