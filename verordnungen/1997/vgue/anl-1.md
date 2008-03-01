@@ -1,84 +1,128 @@
-Anlage 1
+### Anlage 1
 
-zur Verordnung über die
+## Zeitabstände der ärztlichen Untersuchungen
 
-Gesundheitsüberwachung am Arbeitsplatz
+## (ausgenommen Verkürzungen nach Anlage 2)
 
-Zeitabstände der Untersuchungen
+Teil I: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 
 Zeitabstände
 
-Einwirkungen nach § 49 Abs. 1 (ausgenommen Verkürzungen nach
+(ausgenommen Verkürzungen
 
 Anlage 2)
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Blei, seine Legierungen oder 3 Monate
+1.1. Blei, seine Legierungen oder 3 Monate
 
-Verbindungen Rostschutzarbeiten *1): 4 Wochen
+Verbindungen Rostschutzarbeiten *1):
 
-Spritzlackierarbeiten: 6 Monate
+4 Wochen
 
-_____________________________________________________________________
+Spritzlackierarbeiten:
 
-Bleitetraethyl und 6 Monate
+6 Monate
+
+____________________________________________________________________
+
+1.2. Bleitetraethyl oder 6 Monate
 
 Bleitetramethyl
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Phosphorsäureester 6 Monate oder
-
-Ende der Saison *2)
-
-_____________________________________________________________________
-
-Quecksilber oder seine 6 Monate
+2. Quecksilber oder seine 6 Monate
 
 anorganischen Verbindungen
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Arsen oder seine Verbindungen 1 Jahr
+3. Arsen oder seine Verbindungen 1 Jahr
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Mangan oder seine Verbindungen 1 Jahr
+4. Mangan oder seine Verbindungen 6 Monate
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Cadmium oder seine Verbindungen 1 Jahr
+5. Cadmium oder seine Verbindungen 1 Jahr
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Chrom-VI-Verbindungen 1 Jahr,
+6. Chrom-VI-Verbindungen 1 Jahr
 
-für die Röntgenuntersuchung
+____________________________________________________________________
 
-6 Jahre
+7. Cobalt oder seine Verbindungen 1 Jahr
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Benzol 3 Monate, für die
+8. Nickel oder seine Verbindungen 1 Jahr
 
-Blutuntersuchung 6 Monate
+____________________________________________________________________
 
-_____________________________________________________________________
+9. Aluminiumstaub oder 1 Jahr
 
-Toluol, Xylole 6 Monate, für die
+aluminiumhältiger Schweißrauch
 
-Blutuntersuchung 1 Jahr
+____________________________________________________________________
 
-_____________________________________________________________________
+10. Quarz- oder asbesthaltiger Staub 2 Jahre
 
-Aromatische Nitro- und 6 Monate
+oder Hartmetallstaub für die
 
-Aminoverbindungen
+Röntgenuntersuchung:
 
-_____________________________________________________________________
+4 Jahre
 
-Trichlormethan (Chloroform), 6 Monate
+____________________________________________________________________
+
+11. Schweißrauch 2 Jahre
+
+____________________________________________________________________
+
+12. Fluor oder seine anorganischen 1 Jahr
+
+Verbindungen für die
+
+Röntgenuntersuchung:
+
+3 Jahre
+
+____________________________________________________________________
+
+13. Rohparaffin, Teer, Teeröle, 2 Jahre
+
+Anthracen, Pech oder Ruß *2)
+
+____________________________________________________________________
+
+14. Benzol 3 Monate
+
+für die Blutuntersuchung:
+
+1 Jahr, für
+
+hochexponierte Personen:
+
+6 Monate
+
+____________________________________________________________________
+
+15. Toluol 6 Monate
+
+für die Blutuntersuchung:
+
+1 Jahr
+
+____________________________________________________________________
+
+16. Xylole 6 Monate
+
+____________________________________________________________________
+
+17. Trichlormethan (Chloroform), 6 Monate
 
 Trichlorethen (Trichlorethylen),
 
@@ -86,158 +130,146 @@ Tetrachlormethan
 
 (Tetrachlorkohlenstoff),
 
-Tetrachlorethan,
+Tetrachlorethan, Tetrachlorethen
 
-Tetrachlorethen (Perchlorethylen)
+(Perchlorethylen) oder
 
-oder Chlorbenzole
+Chlorbenzole
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Ethylenglykoldinitrat 1 Jahr
+18. Kohlenstoffdisulfid 6 Monate
 
-(Nitroglykol), Glyzerintrinitrat
+(Schwefelkohlenstoff) für die Ergometrie:
+
+1 Jahr
+
+____________________________________________________________________
+
+19. Dimethylformamid 6 Monate
+
+____________________________________________________________________
+
+20. Ethylenglykoldinitrat 1 Jahr
+
+(Nitroglykol) oder
+
+Glyzerintrinitrat
 
 (Nitroglyzerin)
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Kohlenstoffdisulfid 6 Monate, für die
+21. Aromatische Nitro- und 6 Monate
 
-(Schwefelkohlenstoff) Ergometrie 1 Jahr
+Aminoverbindungen
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Rohparaffin, Teer, Teeröle, 2 Jahre
+22. Phosphorsäureester 6 Monate oder
 
-Anthracen, Pech, Ruß *3)
+am Ende der Saison *3)
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Quarz- (einschließl. Cristobalit 2 Jahre
+23. Rohbaumwoll-, Rohhanf- oder 1 Jahr
 
-oder Tridymit), Asbest- oder
+Rohflachsstaub
 
-Hartmetallstaub
+____________________________________________________________________
 
-_____________________________________________________________________
+24. Isocyanate 1 Jahr
 
-Schweißrauch, Aluminiumstaub 2 Jahre,
+____________________________________________________________________
 
-für die Röntgenuntersuchung
+25. Gasrettungsdienste, Grubenwehren 1 Jahr
 
-6 Jahre
+sowie deren ortskundige
 
-_____________________________________________________________________
+Führer/innen, Tragen schwerer
 
-Rohbaumwoll- oder Flachsstaub 1 Jahr
+Atemschutzgeräte (mehr als 5 kg)
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Fluor oder seine anorganischen 1 Jahr, für die
+26. Den Organismus besonders 2 Jahre
 
-Verbindungen Röntgenuntersuchung
+belastende Hitze
 
-3 Jahre
+____________________________________________________________________
 
-_____________________________________________________________________
+27. Herabgesetzte 2 Jahre
 
-Dimethylformamid 6 Monate
+Sauerstoffkonzentration (unter
 
-_____________________________________________________________________
+17 Vol%, nicht unter 15 Vol%)
 
-Isocyanate 1 Jahr
+____________________________________________________________________
 
-_____________________________________________________________________
+28. Arbeitnehmer/innen unter 21 Jahren 1 Jahr
 
-Zeitabstände
+unter Tage im Bergbau
 
-Einwirkungen nach § 49 Abs. 2 (ausgenommen Verkürzungen nach
+____________________________________________________________________
 
-Anlage 2)
-
-_____________________________________________________________________
-
-Den Organismus belastende 2 Jahre
-
-Hitze
-
-_____________________________________________________________________
-
-Tätigkeiten im Rahmen von 1 Jahr
-
-Gasrettungsdiensten,
-
-Grubenwehren, Gasschutzwehren
-
-sowie als deren ortskundige
-
-Führer
-
-_____________________________________________________________________
-
-Tragen von Atemschutzgeräten 1 Jahr
-
-_____________________________________________________________________
+Teil II: Untersuchungen bei Lärmeinwirkung (§ 4)
 
 Zeitabstände
 
-Einwirkungen nach § 50 (ausgenommen Verkürzungen nach
+(ausgenommen Verkürzungen
 
 Anlage 2)
 
-_____________________________________________________________________
+____________________________________________________________________
 
 Lärm 5 Jahre
 
-(bei Überschreitung des
+____________________________________________________________________
 
-Expositionsgrenzwertes)
-
-_____________________________________________________________________
+Teil III: Sonstige besondere Untersuchungen (§ 5)
 
 Zeitabstände
 
-Einwirkungen nach § 51 (ausgenommen Verkürzungen nach
+(ausgenommen Verkürzungen
 
 Anlage 2)
 
-_____________________________________________________________________
+____________________________________________________________________
 
-Nachtarbeit zwei Jahre, für Arbeitnehmer/innen
+1. Krebserzeugende Arbeitsstoffe 5 Jahre
+
+____________________________________________________________________
+
+2. Biologische Arbeitsstoffe der 1 Jahr
+
+Gruppen 2, 3 oder 4
+
+____________________________________________________________________
+
+3. Vibrationen (Hand-Arm-Vibrationen 4 Jahre
+
+oder Ganzkörpervibrationen)
+
+____________________________________________________________________
+
+4. Nachtarbeit 2 Jahre,
+
+für Arbeitnehmer/innen
 
 nach Vollendung des
 
-50. Lebensjahres oder nach zehn
+50. Lebensjahres oder
 
-Jahren als Nachtarbeitnehmer/innen
+nach 10 Jahren als
 
-ein Jahr
+Nachtarbeitnehmer/in
 
-_____________________________________________________________________
+1 Jahr
 
-Krebserzeugende Arbeitsstoffe 5 Jahre
+____________________________________________________________________
 
-_____________________________________________________________________
-
-Biologische Arbeitsstoffe 1 Jahr
-
-_____________________________________________________________________
-
-Lärm (bei Überschreitung 5 Jahre
-
-des Auslösewertes)
-
-_____________________________________________________________________
-
-Vibrationen (Hand-Arm-Vibrationen 4 Jahre
-
-oder Ganzkörper-Vibrationen)
-
-_____________________________________________________________________
+____________________________________________________________________
 
 *1) Rostschutzarbeiten einschließlich Trennen und Schneiden von rostschutzbeschichteten Teilen.
 
-*2) Bei zeitlich begrenzten Saisonarbeiten die kürzer als 6 Monate dauern.
-
-*3) Ruß mit hohem Anteil an polycyclischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, daß eine Gesundheitsgefährdung bestehen könnte.
+*2) Ruß mit hohem Anteil an polyzyklischen aromatischen Kohlenwasserstoffen, wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass eine Gesundheitsgefährdung bestehen könnte. *3) Bei zeitlich begrenzten Saisonarbeiten, die kürzer als 6 Monate dauern.
