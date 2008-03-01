@@ -484,11 +484,11 @@ Datum der Altlastausweisung: 3.9.1997
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 14.11.1997
+Datum der Prioritätenklassifizierung: 1.3.2008
 
 ____________________________________________________________________
 

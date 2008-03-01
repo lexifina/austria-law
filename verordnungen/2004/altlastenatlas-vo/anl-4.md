@@ -718,7 +718,7 @@ Gemeinde: Ried im Traunkreis
 
 Katastralgemeinde: Voitsdorf (51025)
 
-Grundstücksnummern: .129, 517/4, 517/6
+Grundstücksnummern *): .129, 517/4
 
 ____________________________________________________________________
 
@@ -737,6 +737,12 @@ ____________________________________________________________________
 Datum der Prioritätenklassifizierung: 4.5.2001
 
 ____________________________________________________________________
+
+*) Mit der Verordnung BGBl. II Nr. 73/2008 wurden die
+
+Grundstücksnummern aktualisiert. Die Grundstücksnummer 517/6 wurde
+
+gestrichen.
 
 ____________________________________________________________________
 
@@ -1126,11 +1132,11 @@ Datum der Altlastausweisung: 23.4.1997
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 21.6.2000
+Datum der Prioritätenklassifizierung: 1.3.2008
 
 ____________________________________________________________________
 
@@ -1258,11 +1264,11 @@ Datum der Altlastausweisung: 13.4.1998
 
 ____________________________________________________________________
 
-Prioritätenklasse: 2
+Prioritätenklasse: saniert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 27.8.1998
+Datum der Prioritätenklassifizierung: 1.3.2008
 
 ____________________________________________________________________
 
@@ -1904,11 +1910,11 @@ Datum der Altlastausweisung: 15.8.2002
 
 ____________________________________________________________________
 
-Prioritätenklasse: -
+Prioritätenklasse: 3
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: -
+Datum der Prioritätenklassifizierung: 1.3.2008
 
 ____________________________________________________________________
 
@@ -2469,5 +2475,37 @@ Prioritätenklasse: 1
 ____________________________________________________________________
 
 Datum der Prioritätenklassifizierung: 1.11.2006
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+ALTLAST O74: Klärschlammteiche Regionalkläranlage Asten
+
+____________________________________________________________________
+
+Bezirk: Linz-Land
+
+Gemeinde: Asten
+
+Katastralgemeinde: Raffelstetten (45110)
+
+Grundstücksnummern: 867/1
+
+____________________________________________________________________
+
+Art der Altlast: Altablagerung
+
+____________________________________________________________________
+
+Datum der Altlastausweisung: 1.3.2008
+
+____________________________________________________________________
+
+Prioritätenklasse: 3
+
+____________________________________________________________________
+
+Datum der Prioritätenklassifizierung: 1.3.2008
 
 ____________________________________________________________________
