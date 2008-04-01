@@ -150,6 +150,10 @@ Bei den betroffenen Planstellenbereichen des jeweiligen Kapitels ist eine Fußno
 
 STELLENPLAN 2008
 
-(Anm.: Stellenplan 2008 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+(Anm.: Stellenplan 2008 nicht darstellbar, es wird auf die
+
+Kundmachung des BGBl. im RIS verwiesen:)
 
 Bundesgesetzblatt I Nr. 23/2007
+
+Bundesgesetzblatt I Nr. 95/2007
