@@ -632,13 +632,13 @@ Zulieferung alkoholfreier Getränke in Ausflugsgebiete und zu Bädern vom 15. Ma
 
 - 20. Zustelldienst von Speiseeis
 
-Zulieferung von Speiseeis in Ausflugsgebiete und zu Bädern vom 1. Mai bis 30. September, während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes, BGBl. Nr. 193/1964, sowie zu behördlich genehmigten Veranstaltungen.
+Zulieferung von Speiseeis in Ausflugsgebiete und zu Bädern vom 1. Mai bis 30. September, während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes 1985, BGBl. Nr. 77, sowie zu behördlich genehmigten Veranstaltungen.
 
 - 21. Zustelldienst von Tiefkühlkost
 
   - a) Zulieferung von Tiefkühlkost zu behördlich genehmigten Veranstaltungen;
 
-  - b) Zulieferung von Tiefkühlkost zur Versorgung der Fremdenverkehrsbetriebe am Samstagnachmittag vom 1. Mai bis 30. September und während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes, BGBl. Nr. 193/1964.
+  - b) Zulieferung von Tiefkühlkost zur Versorgung der Fremdenverkehrsbetriebe am Samstagnachmittag vom 1. Mai bis 30. September und während der gesetzlichen Schulferien nach § 2 des Schulzeitgesetzes 1985, BGBl. Nr. 77.
 
 - 22. Äthylalkoholerzeugung
 
@@ -676,7 +676,7 @@ Einstoßen der Essigmaische in die Essigbildner, Überwachung des Gärprozesses 
 
 Transport der Flaschen zur Quelle (Brunnen), Füllen und Verschließen, Transport zum Lager. 15. Mai bis 31. August.
 
-- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 60 GewO 1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
+- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 40 GewO 1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
 
 - 28. Bandtabak
 
@@ -1234,7 +1234,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen
 
 Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden oder Gäste unbedingt erforderlich sind.
 
-- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 125/2003, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
+- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
 
 - 12. Kongresse, kongreßähnliche Veranstaltungen, Konferenzen, Seminare und Tagungen
 
@@ -1311,6 +1311,8 @@ Unaufschiebbare Arbeiten, die zur Erfüllung der sanitätspolizeilichen Vorschri
 Die Schädlingsbekämpfung (Desinfektion), soweit sich diese Arbeiten während des regelmäßigen Arbeitsablaufes des Auftraggeberbetriebes oder einer öffentlichen Stelle nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen und infolge ihres Umfanges nicht bis spätestens Samstag 15 Uhr abgeschlossen werden können.
 
 - 10. Ärzte für Allgemeinmedizin, Zahnärzte und Dentisten Alle Tätigkeiten in der Ordination bzw. Betriebsstätte, die zur Aufrechterhaltung von im Rahmen der gesetzlichen Interessenvertretungen für dringende Fälle organisierten Wochenend- und Feiertagsbereitschaftsdiensten unbedingt erforderlich sind, durch Arbeitnehmer gemäß § 22 Abs. 2 und 3 des Ärztegesetzes 1984, BGBl. Nr. 373, bzw. §§ 8 und 9 des Dentistengesetzes, BGBl. Nr. 90/1949.
+
+- 11. Aufbereitung von Medizinprodukten für den Operationsbereich Anlieferung in die Betriebsräumlichkeiten, Warenannahme, manuelle und maschinelle Reinigung, Freigabe, Kontrolle und Pflege sowie Reparaturaustausch, Packen, Chargenzusammenstellung, Sterilisieren, Freigeben, Kommissionieren und Ausliefern zu den Kunden (Instrumentenkreislauf).
 
 XVI. Dienstleistungen
 
@@ -1462,7 +1464,7 @@ Bankgeschäfte im Sinne des § 1 Abs. 2 des Bankwesengesetzes, BGBl. Nr. 532/199
 
 Die Kontrolle, Überprüfung und Genehmigung bzw. Ablehnung von Kreditkartenumsätzen, die Entgegennahme von Verlust- und Diebstahlsanzeigen von Kreditkarten einschließlich der entsprechenden Abhilfemaßnahmen.
 
-- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes, BGBl. Nr. 112/1936 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
+- 21. Verwertungsgesellschaften im Sinne des Verwertungsgesellschaftengesetzes 2006, BGBl. I Nr. 9 Tätigkeiten zur Erfassung von Daten über Aufführungen und Sendungen sowie Kontrolltätigkeiten im Außendienst zu diesem Zweck.
 
 - 22. Vereine zur Förderung der Verkehrssicherheit, die gemäß § 130 Abs. 2 Z II Z 6 Kraftfahrgesetz 1967 im Kraftfahrbeirat vertreten sind
 
