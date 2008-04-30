@@ -1,5 +1,3 @@
-Anm.: Anlage 4 wird nicht dargestellt, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
+### Anlage 4
 
-Bundesgesetzblatt II Nr. 253/2004
-
-Bundesgesetzblatt II Nr. 437/2006
+(Anm.: Anlage nicht darstellbar, es wird auf die Kundmachung des BGBl. II Nr. 134/2008 im RIS verwiesen:)

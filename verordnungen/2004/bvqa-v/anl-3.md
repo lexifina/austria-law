@@ -1,3 +1,3 @@
-Anm.: Anlage 3 wird nicht dargestellt, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
+### Anlage 3
 
-Bundesgesetzblatt II Nr. 253/2004
+(Anm.: Anlage wird nicht dargestellt , es wird auf die Kundmachung des BGBl. II Nr. 134/2008 im RIS verwiesen:)
