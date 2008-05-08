@@ -82,6 +82,8 @@ Tonsatz und Komposition 12
 
 Dirigieren 10
 
+Korrepetition 12
+
 Klavier 12
 
 Orgel 12
@@ -135,6 +137,8 @@ Instrumental- und Gesangspädagogik 8
 Jazz und Popularmusik-Pädagogik 8
 
 Volksmusik-Pädagogik 8
+
+Elementare Musikpädagogik 8
 
 Gesang 12
 
