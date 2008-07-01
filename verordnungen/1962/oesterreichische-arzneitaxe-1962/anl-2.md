@@ -2,11 +2,11 @@ Anlage B
 
 Gramm Cent
 
-Abrotani herba *) 10 35
+Abrotani herba *) 10 41
 
 Absinthii aetheroleum *) 1
 
-Absinthii herba 10 20
+Absinthii herba 10 22
 
 Absinthii herba (pulv.) 10 29
 
@@ -14,11 +14,11 @@ Absinthii tinctura *) 10 30
 
 Absinthii tinctura composita 10 32
 
-Acaciae gummi 10 75
+Acaciae gummi 10 85
 
 Acaciae gummi desenzymatum 10 206
 
-Acaciae gummi mucilago 10 35
+Acaciae gummi mucilago 10 38
 
 Aceton 10 15
 
@@ -40,13 +40,13 @@ Agar 10 149
 
 Agar (pulv.) 10 154
 
-Agrimoniae herba 10 19
+Agrimoniae herba 10 22
 
 Ajmalin 1
 
 Alaun/Gebrannter *) 10 71
 
-Alchemillae herba 10 28
+Alchemillae herba 10 31
 
 Allantoin 1 27
 
@@ -54,23 +54,23 @@ Allylsenföl 1 67
 
 Allylsenföllösung/Alkoholische recent.
 
-Aloe capensis (pulv.) 10 67
+Aloe capensis (pulv.) 10 79
 
 Aloes extractum siccum normatum 1 26
 
-Aloes tinctura *) 10 38
+Aloes tinctura *) 10 44
 
 Aloes tinctura composita *) 10 53
 
-Althaeae flos *) 10 99
+Althaeae flos *) 10 119
 
-Althaeae folium 10 20
+Althaeae folium 10 23
 
-Althaeae radix 10 43
+Althaeae radix 10 46
 
-Althaeae radix (pulv.) 10 62
+Althaeae radix (pulv.) 10 72
 
-Althaeae sirupus 10 18
+Althaeae sirupus 10 20
 
 Aluminiumacetattartrat *) 10
 
@@ -130,27 +130,27 @@ Amylnitrit (iso-Amyl...) 1
 
 Angelicae aetheroleum *) 1
 
-Angelicae radix 10 39
+Angelicae radix 10 46
 
-Angelicae tinctura *) 10 33
+Angelicae tinctura *) 10 37
 
 Anisi aetheroleum 1
 
 Anisi fructus 10 22
 
-Anisi fructus (pulv.) 10 33
+Anisi fructus (pulv.) 10 47
 
 Anisi spiritus (3‰) *) 10 10
 
-Anisi spiritus compositus 10 13
+Anisi spiritus compositus 10 15
 
 Anisi stellati aetheroleum 1 17
 
 Anisi stellati fructus 10 48
 
-Anserinae herba *) 10 26
+Anserinae herba *) 10 39
 
-Anserinae tinctura (1 : 5 ) *) 10 31
+Anserinae tinctura (1 : 5 ) *) 10 35
 
 Anthrarobin *) 1 466
 
@@ -170,9 +170,9 @@ Arnicae radix 10 753
 
 Arnicae tinctura 10 40
 
-Aromatische Salbe 10 71
+Aromatische Salbe 10 80
 
-Artemisiae herba *) 10 20
+Artemisiae herba *) 10 23
 
 Artemisiae radix *) 10 82
 
@@ -182,7 +182,7 @@ Asae foetidae tinctura *) 10 88
 
 Ascorbinsäure 1 5
 
-Asperulae herba (odoratae) *) 10 44
+Asperulae herba (odoratae) *) 10 54
 
 Atropinsulfat 0,1 99
 
@@ -194,11 +194,11 @@ Aurantii amari epicarpium et mesocarpium 10 30
 
 Aurantii amari extractum fluidum 10 158
 
-Aurantii amari floris aqua *) 10 19
+Aurantii amari floris aqua *) 10 20
 
 Aurantii amari flos 10 174
 
-Aurantii amari folium *) 10 51
+Aurantii amari folium *) 10 61
 
 Aurantii amari pericarpii aetheroleum *) 1 9
 
@@ -214,11 +214,11 @@ Balsamum Copaivae *) 10 264
 
 Balsamum peruvianum 1 14
 
-Bardanae radix *) 10 36
+Bardanae radix *) 10 44
 
 Bariumsulfat 100 139
 
-Basilici herba *) 10 31
+Basilici herba *) 10 37
 
 Basunguent 10 20
 
@@ -234,7 +234,7 @@ Belladonnae radix 10 68
 
 Belladonnae tinctura 10 107
 
-Bellidis flos *) 10 50
+Bellidis flos *) 10 59
 
 Bentonit 10 246
 
@@ -244,7 +244,7 @@ Benzalkoniumchlorid 0,1 4
 
 Benzin 100 122
 
-Benzocain 1 32
+Benzocain 1 36
 
 Benzoe 1 16
 
@@ -268,7 +268,7 @@ Benzylpenicillin-Procain 1
 
 Benzylsalicylat *) 1
 
-Berberidis radicis cortex *) 10 44
+Berberidis radicis cortex *) 10 51
 
 Bergamottae aetheroleum *) 1 68
 
@@ -280,9 +280,9 @@ Betamethason-V 1,22% Cordes (r) RK 1 85
 
 Betamethasonvalerat 0,01
 
-Betulae folium 10 20
+Betulae folium 10 22
 
-Betulae pix *) 10 62
+Betulae pix *) 10 69
 
 Bimsstein (pulv.) *) 10 5
 
@@ -300,11 +300,11 @@ Bitterorangenwein 100
 
 Blei(II)-oxid 10 102
 
-Bleipflaster/Einfaches *) 10 58
+Bleipflaster/Einfaches *) 10 64
 
 Bleipflastersalbe *) 10 97
 
-Boldi folium 10 23
+Boldi folium 10 26
 
 Boraginis officinalis oleum raffinatum 1 54
 
@@ -322,9 +322,9 @@ Bucco folium *) 10 217
 
 Bufexamac 1 244
 
-Bursae pastoris herba *) 10 20
+Bursae pastoris herba *) 10 22
 
-Cacao oleum 10 67
+Cacao oleum 10 75
 
 Cajeputi aetheroleum rectificatum *) 1 27
 
@@ -332,13 +332,13 @@ Calami aetheroleum *) 1 51
 
 Calami radix 10 30
 
-Calami radix (decorticata) *) 10 42
+Calami radix (decorticata) *) 10 46
 
-Calami radix (pulv.) 10 35
+Calami radix (pulv.) 10 44
 
-Calami tinctura 10 33
+Calami tinctura 10 37
 
-Calcatrippae flos *) 10 59
+Calcatrippae flos *) 10 69
 
 Calcium ascorbat 10 152
 
@@ -382,15 +382,15 @@ Calciumpantothenat 1 18
 
 Calciumphosphinat *) 1
 
-Calendulae extractum fluidum *) 10 201
+Calendulae extractum fluidum *) 10 224
 
 Calendulae flos 10 35
 
 Campher (D-Campher) 10 143
 
-Campher/Racemischer 10 30
+Campher/Racemischer 10 33
 
-Campherlösung/Alkoholische 10 21
+Campherlösung/Alkoholische 10 24
 
 Campherlösung/Ölige 10 73
 
@@ -398,13 +398,13 @@ Campheröl *) 10 64
 
 Camphersalbe *) 10 65
 
-Capilli veneris herba *) 10 49
+Capilli veneris herba *) 10 58
 
-Capsici extractum 1 275
+Capsici extractum 1 306
 
 Capsici fructus 10 39
 
-Capsici fructus (pulv.) 10 23
+Capsici fructus (pulv.) 10 26
 
 Capsici tinctura 10 29
 
@@ -420,7 +420,7 @@ Carbopol 940 (R) 10 147
 
 Cardamomi aetheroleum *) 1
 
-Cardui benedicti herba 10 18
+Cardui benedicti herba 10 22
 
 Cardui mariae fructus *) 10 21
 
@@ -432,15 +432,15 @@ Carrageen 10 68
 
 Carvi aetheroleum 1 53
 
-Carvi fructus 10 17
+Carvi fructus 10 20
 
-Carvi fructus (pulv.) 10 32
+Carvi fructus (pulv.) 10 44
 
 Carvi spiritus (3‰) *) 10 11
 
 Caryophylli floris aetheroleum 1 26
 
-Caryophylli flos 10 43
+Caryophylli flos 10 49
 
 Caryophylli flos (pulv.) 10 54
 
@@ -456,9 +456,9 @@ Castorei tinctura *) 1 22
 
 Castoreum *) 1 164
 
-Catechu *) 10 79
+Catechu *) 10 88
 
-Cedri ligni oleum *) 10 186
+Cedri ligni oleum *) 10 207
 
 Cefaloridin *) 1
 
@@ -478,13 +478,13 @@ Cetylpalmitat 10 32
 
 Cetylpyridiniumchlorid 0,1
 
-Cetylstearylalkohol (Typ A) / Emulgierender 10 35
+Cetylstearylalkohol (Typ A) / Emulgierender 10 39
 
 Chamaenerii herba angustifolii *) 10 36
 
-Chamomillae romanae flos 10 108
+Chamomillae romanae flos 10 121
 
-Chelidonii herba 10 32
+Chelidonii herba 10 41
 
 Chenopodii ambrosioidis herba *) 10 14
 
@@ -520,7 +520,7 @@ Chlorocresol 1
 
 Chlorophyll (alkohollöslich) *) 1 38
 
-Chlorophyll (fett- und etherlöslich) *) 1 103
+Chlorophyll (fett- und etherlöslich) *) 1 167
 
 Chlorophyll (wasserlöslich) *) 1
 
@@ -530,7 +530,7 @@ Chlortetracyclinhydrochlorid 1
 
 Cholesterol 1 126
 
-Cholinchlorid 1 20
+Cholinchlorid 1 22
 
 Choriongonadotropin 0,1
 
@@ -544,7 +544,7 @@ Cichorii radix *) 10 23
 
 Cinchocainhydrochlorid 0,1
 
-Cinchonae cortex 10 37
+Cinchonae cortex 10 44
 
 Cinchonae cortex (pulv.) 10 43
 
@@ -552,23 +552,23 @@ Cinchonae extractum 1
 
 Cinchonae extractum fluidum 10 271
 
-Cinchonae tinctura *) 10 33
+Cinchonae tinctura *) 10 37
 
-Cinchonae tinctura composita 10 33
+Cinchonae tinctura composita 10 37
 
 Cinnamomi cassiae aetheroleum 1
 
-Cinnamomi chinensis (Cassiae) cortex *) 10 36
+Cinnamomi chinensis (Cassiae) cortex *) 10 44
 
-Cinnamomi cortex 10 57
+Cinnamomi cortex 10 69
 
-Cinnamomi cortex (pulv.) 10 56
+Cinnamomi cortex (pulv.) 10 68
 
-Cinnamomi tinctura 10 37
+Cinnamomi corticis tinctura 10 42
 
 Cinnamomi zeylanici corticis aetheroleum 0,1 24
 
-Citri pericarpium *) 10 27
+Citri pericarpium *) 10 30
 
 Citronellae aetheroleum 1 14
 
@@ -620,9 +620,9 @@ Colchicin 0,01
 
 Colecalciferol 0,01
 
-Colombo radix *) 10 98
+Colombo radix *) 10 114
 
-Colophonium 100 169
+Colophonium 100 189
 
 Condurango cortex 10 30
 
@@ -630,7 +630,7 @@ Condurango extractum fluidum 10 204
 
 Condurango tinctura *) 10 33
 
-Convolvuli herba *) 10 39
+Convolvuli herba *) 10 47
 
 Cordes (R) Basis 10 65
 
@@ -638,31 +638,31 @@ Cordes (R) RK 10 92
 
 Coriandri aetheroleum *) 1
 
-Coriandri fructus 10 18
+Coriandri fructus 10 20
 
-Coriandri fructus (pulv.) 10 18
+Coriandri fructus (pulv.) 10 21
 
 Corticotropin 0,1
 
 Cortisonacetat 0,1
 
-Crataegi flos *) 10 59
+Crataegi flos *) 10 67
 
-Crataegi folium cum flore 10 21
+Crataegi folium cum flore 10 24
 
-Crataegi tinctura (1 : 5) *) 10 37
+Crataegi tinctura (1 : 5) *) 10 42
 
-Croci flos 1 430
+Croci flos 1 479
 
 Cubebae fructus *) 10 108
 
-Cucurbitae semen *) 10 21
+Cucurbitae semen *) 10 24
 
 Cupressi aetheroleum *) 1
 
-Curcumae xanthorrhizae rhizoma 10 40
+Curcumae xanthorrhizae rhizoma 10 48
 
-Curcumae xanthorrhizae rhizoma (pulv.) 10 48
+Curcumae xanthorrhizae rhizoma (pulv.) 10 61
 
 Cyani flos *) 10 210
 
@@ -712,7 +712,7 @@ Dimethylsulfoxid 10 91
 
 Dimeticon 10 101
 
-Diphenhydraminhydrochlorid 1 23
+Diphenhydraminhydrochlorid 1 25
 
 Dipropar (R) 10 33
 
@@ -728,13 +728,13 @@ Doritin (R) 10 24
 
 Dronabinol 0,1 7240
 
-Droserae herba *) 10 101
+Droserae herba *) 10 114
 
-Dulcamarae stipes *) 10 48
+Dulcamarae stipes *) 10 54
 
-Ebuli radix *) 10 21
+Ebuli radix *) 10 31
 
-Echinaceae angustifolii herba *) 10 42
+Echinaceae angustifolii herba *) 10 48
 
 Einfache Salbe 10 115
 
@@ -764,7 +764,7 @@ Eisenlösung/Aromatische 100 372
 
 Eisenzucker 10 37
 
-Eleutherococci radix 10 45
+Eleutherococci radix 10 51
 
 Emetindihydrochlorid-Pentahydrat 0,01
 
@@ -792,7 +792,7 @@ Ergotamintartrat 0,01
 
 Ericae herba *) 10 19
 
-Erucae semen *) 10 17
+Erucae semen *) 10 20
 
 Erythromycin 1 141
 
@@ -806,7 +806,7 @@ Essigsäure/Verdünnte 10 6
 
 Essigsäure 99% 10 25
 
-Essigsaure-weinsaure Tonerdelösung 100 221
+Essigsaure-weinsaure Tonerdelösung 100 258
 
 Estradiolbenzoat 0,1 174
 
@@ -818,7 +818,7 @@ Ethacridinlactat-Monohydrat 0,1 27
 
 Ethanol 70% 10 6
 
-Ethanol 96% 10 6
+Ethanol 96% 10 7
 
 Ethenzamid 1
 
@@ -844,7 +844,7 @@ Etofyllin 1
 
 Eucalypti aetheroleum 1 6
 
-Eucalypti folium 10 29
+Eucalypti folium 10 32
 
 Eucalypti tinctura *) 10 31
 
@@ -860,15 +860,15 @@ Eugenol 1 52
 
 Euphrasiae herba *) 10 37
 
-Excipial Hydrocreme (R) 10 29
+Excipial Hydrocreme (R) 10 32
 
-Excipial Lipocreme (R) 10 29
+Excipial Lipocreme (R) 10 32
 
-Excipial Liposalbe (R) 10 29
+Excipial Liposalbe (R) 10 32
 
-Excipial U Hydrolotio (R) 10 33
+Excipial U Hydrolotio (R) 10 36
 
-Excipial U Lipolotio (R) 10 33
+Excipial U Lipolotio (R) 10 36
 
 Faecis extractum 10
 
@@ -876,15 +876,15 @@ Faex medicinalis siccata 10
 
 Faex medicinalis siccata zur Pillenbereitung 10
 
-Fagi pix 10 12
+Fagi pix 10 14
 
 Flufenaminsäure *) 1
 
 Fluorescein-Natrium 0,1 14
 
-Foeniculi amari fructus 10 20
+Foeniculi amari fructus 10 22
 
-Foeniculi amari fructus (pulv.) 10 23
+Foeniculi amari fructus (pulv.) 10 29
 
 Foeniculi amari fructus aetheroleum 1 42
 
@@ -892,7 +892,7 @@ Foeniculi aqua 10 22
 
 Foeniculi sirupus *) 10 21
 
-Foeniculi spiritus (3‰) *) 10 11
+Foeniculi spiritus (3‰) *) 10 12
 
 Folsäure 0,1 72
 
@@ -910,19 +910,19 @@ Frangulae corticis extractum fluidum 10
 
 Frangulae corticis extractum siccum normatum 1
 
-Fructose 10 20
+Fructose 10 22
 
 Fuchsin *) 1
 
-Fucus 10 67
+Fucus 10 78
 
-Fumariae herba *) 10 23
+Fumariae herba *) 10 27
 
 Furosemid 0,1
 
 Galactose 10
 
-Galangae radix *) 10 39
+Galangae radix *) 10 46
 
 Galeopsidis herba *) 10 38
 
@@ -950,15 +950,15 @@ Gentianae tinctura 10 37
 
 Gentianaviolett 1 170
 
-Geranii aetheroleum *) 1 91
+Geranii aetheroleum *) 1 109
 
-Ginseng radix 10 373
+Ginseng radix 10 434
 
 Gips/Gebrannter 100 60
 
 Glucose/Wasserfreie 10
 
-Glucose-Monohydrat 100 80
+Glucose-Monohydrat 100 91
 
 Glutaminsäure 10
 
@@ -980,7 +980,7 @@ Glyceroltrinitrat-Lösung 1
 
 Glycin 1
 
-Graminis flos *) 100 121
+Graminis flos *) 100 146
 
 Graminis rhizoma 10 29
 
@@ -990,7 +990,7 @@ Guaiaci lignum *) 10 30
 
 Guaiaci resina *) 1 40
 
-Guaifenesin 1 37
+Guaifenesin 1 41
 
 Guajacol/Flüssiges *) 1
 
@@ -1002,17 +1002,17 @@ Guarana (pulv.) *) 1 7
 
 Halothan 1
 
-Hamamelidis cortex *) 10 84
+Hamamelidis cortex *) 10 94
 
 Hamamelidis corticis aqua *) 10 144
 
 Hamamelidis extractum fluidum *) 1 31
 
-Hamamelidis folium 10 67
+Hamamelidis folium 10 73
 
 Harnstoff 10 21
 
-Harpagophyti radix 10 44
+Harpagophyti radix 10 50
 
 Hartfett 10 28
 
@@ -1022,9 +1022,11 @@ Harunganae cortex *) 10 118
 
 Harunganae folium *) 10 64
 
-Hederae terrestris herba *) 10 30
+Hederae terrestris herba *) 10 35
 
 Helianthi annui oleum raffinatum 10 12
+
+Helichrysi flos *) 10 53
 
 Heparin-Natrium 0,1
 
@@ -1038,7 +1040,7 @@ Hippocastani extractum fluidum *) 10 158
 
 Hippocastani folium *) 10 23
 
-Hippocastani semen *) 10 21
+Hippocastani semen *) 10 27
 
 Hirudo *) 1 St.
 
@@ -1062,7 +1064,7 @@ Hydrocortisonacetat 0,1 48
 
 Hydroxychinolin-Kaliumsulfat 1
 
-Hydroxyethylcellulose 10 70
+Hydroxyethylcellulose 10 77
 
 Hydroxylaminhydrochlorid *) 1
 
@@ -1070,7 +1072,7 @@ Hyoscyami oleum *) 10 198
 
 Hyperici herba 10 17
 
-Hyperici oleum *) 10 99
+Hyperici oleum *) 10 112
 
 Ibuprofen 1
 
@@ -1088,7 +1090,7 @@ Iod 1 23
 
 Iod-Iodatlösung 10 31
 
-Iodlösung/Alkoholische 10 18
+Iodlösung/Alkoholische 10 20
 
 Iodlösung / Wässerige 10 10
 
@@ -1100,13 +1102,13 @@ Ipecacuanhae pulvis normatus 1
 
 Ipecacuanhae radix 1 47
 
-Ipecacuanhae sirupus *) 10 40
+Ipecacuanhae sirupus *) 10 48
 
-Ipecacuanhae tinctura normata 10 277
+Ipecacuanhae tinctura normata 10 347
 
 Iridis radix (pulv.) *) 10 98
 
-Iridis radix *) 10 85
+Iridis radix *) 10 96
 
 Isoniazid 1 155
 
@@ -1114,17 +1116,17 @@ Isoprenalinsulfat 0,01
 
 Isopropylmyristat 10 44
 
-Juglandis folium *) 10 20
+Juglandis folium *) 10 23
 
-Juniperi aetheroleum 1 98
+Juniperi aetheroleum 1 112
 
 Juniperi ligni aetheroleum pro usu externo *) 10 137
 
 Juniperi lignum *) 10 36
 
-Juniperi pseudo-fructus 10 20
+Juniperi pseudo-fructus 10 24
 
-Juniperi spiritus *) 10 12
+Juniperi spiritus *) 10 14
 
 Kaliseife 10 16
 
@@ -1144,7 +1146,7 @@ Kaliumdihydrogenphosphat 10 103
 
 Kaliumdisulfit *) 10
 
-Kaliumferricyanid *) 10 178
+Kaliumferricyanid *) 10 197
 
 Kaliumferrocyanid *) 10 123
 
@@ -1152,7 +1154,7 @@ Kaliumhydrogencarbonat 10 16
 
 Kaliumhydrogensulfat *) 10
 
-Kaliumhydrogentartrat 10 89
+Kaliumhydrogentartrat 10 98
 
 Kaliumhydroxid 10 29
 
@@ -1160,7 +1162,7 @@ Kaliumhydroxydlösung 10% 100 81
 
 Kaliumiodid 1 17
 
-Kaliummonohydrogenphosphat 10 146
+Kaliummonohydrogenphosphat 10 161
 
 Kalium-Natriumtartrat 10 48
 
@@ -1180,7 +1182,7 @@ Kaliumsorbat 1 4
 
 Kaliumsulfat 10 70
 
-Kaliumsulfid *) 100 694
+Kaliumsulfid *) 100 808
 
 Kalk/Gebrannter *) 100
 
@@ -1194,7 +1196,7 @@ Kollodium 10 78
 
 Kollodium/Elastisches 10 78
 
-Kölnischwasser *) 10 32
+Kölnischwasser *) 10 36
 
 Kondurangowein 100 324
 
@@ -1210,13 +1212,13 @@ Kupferacetat *) 1
 
 Kupferoxid *) 1
 
-Lacca 10 83
+Lacca 10 95
 
-Lactose-Monohydrat 10 11
+Lactose-Monohydrat 10 12
 
 Lamii albi flos *) 10 241
 
-Lauri folium *) 10 40
+Lauri folium *) 10 48
 
 Lauri fructus (pulv.) *) 10 51
 
@@ -1224,13 +1226,13 @@ Lauri fructus *) 10 39
 
 Lauri oleum 10 104
 
-Lavandulae aetheroleum 1 43
+Lavandulae aetheroleum 1 47
 
 Lavandulae flos 10 64
 
 Lavandulae spiritus *) 10 11
 
-Lebertran (Typ A) 10 21
+Lebertran (Typ A) 10 23
 
 Lebertran (Typ B) 10
 
@@ -1238,17 +1240,17 @@ Lebertran-Zinkpaste *) recent.
 
 Lecithinum vegetabile 1 5
 
-Ledi palustris herba *) 10 34
+Ledi palustris herba *) 10 38
 
-Leinkrautsalbe *) 10 28
+Leinkrautsalbe *) 10 31
 
-Leonuri cardiacae herba *) 10 19
+Leonuri cardiacae herba *) 10 23
 
 Levistici radix 10 32
 
 Levomenol *) 1
 
-Lichen islandicus 10 33
+Lichen islandicus 10 38
 
 Lidocainhydrochlorid 1 25
 
@@ -1262,13 +1264,13 @@ Lini oleum 10 24
 
 Lini oleum virginale 10 32
 
-Lini semen 10 8
+Lini semen 10 9
 
-Lini semen (pulv.) 10 14
+Lini semen (pulv.) 10 19
 
 Lini seminis placenta (pulv.) *) 100 204
 
-Liquibas (R) 10 59
+Liquibas (R) 10 68
 
 Liquiritiae extractum 10
 
@@ -1278,15 +1280,15 @@ Liquiritiae extractum fluidum ethanolicum 10 124
 
 normatum
 
-Liquiritiae pulvis compositus 10 21
+Liquiritiae pulvis compositus 10 25
 
 Liquiritiae radix 10 24
 
-Liquiritiae radix (decorticata) *) 10 36
+Liquiritiae radix (decorticata) 10 41
 
-Liquiritiae radix (pulv. decorticata) *) 10 55
+Liquiritiae radix (pulv. decorticata) 10 65
 
-Liquiritiae radix (pulv.) 10 42
+Liquiritiae radix (pulv.) 10 53
 
 Liquiritiae succus (in bacillis) *) 10 63
 
@@ -1300,7 +1302,7 @@ Lotio Cordes (R) 10 49
 
 Lupuli extractum *) 1
 
-Lupuli flos 10 43
+Lupuli flos 10 49
 
 Lupuli glandula *) 1 32
 
@@ -1320,7 +1322,7 @@ Magnesiumcarbonat/Leichtes basisches 10 26
 
 Magnesiumcarbonat/Schweres basisches 10
 
-Magnesiumchlorid-Hexahydrat 10 29
+Magnesiumchlorid-Hexahydrat 10 35
 
 Magnesiumcitrat *) 10 53
 
@@ -1340,11 +1342,11 @@ Magnesiumtrisilicat 10 126
 
 Majoranae aetheroleum *) 1 135
 
-Majoranae herba *) 10 30
+Majoranae herba *) 10 39
 
 Malagawein *) 100 155
 
-Malvae arboreae flos *) 10 45
+Malvae arboreae flos *) 10 53
 
 Malvae folium 10 22
 
@@ -1354,15 +1356,15 @@ Malzzucker *) 1
 
 Mandelölemulsion *) recent.
 
-Mangansulfat-Monohydrat 10 168
+Mangansulfat-Monohydrat 10 208
 
 Manna 10 111
 
-Mannae sirupus *) 10 21
+Mannae sirupus *) 10 23
 
 Mannitol 10 31
 
-Marrubii herba 10 32
+Marrubii herba 10 40
 
 Masticis solutio composita 10 222
 
@@ -1370,7 +1372,7 @@ Mastix 1 58
 
 Mate folium *) 10 26
 
-Matricariae aetheroleum 0,1 62
+Matricariae aetheroleum 0,1 69
 
 Matricariae aqua *) 10 32
 
@@ -1384,6 +1386,8 @@ Maydis amylum 10 13
 
 Melaleucae aetheroleum *) 1
 
+Melatonin 0.01 54
+
 Meliloti herba *) 10 21
 
 Melissae folium 10 35
@@ -1392,13 +1396,13 @@ Melissae spiritus compositus 10 12
 
 Menadion 0,1
 
-Menthae crispae folium *) 10 43
+Menthae crispae folium *) 10 49
 
 Menthae piperitae aetheroleum 1 38
 
 Menthae piperitae aqua 10 22
 
-Menthae piperitae folium 10 30
+Menthae piperitae folium 10 34
 
 Menthae piperitae spiritus 10 49
 
@@ -1408,7 +1412,7 @@ Menthol 1 22
 
 Menthol/Racemisches 1 15
 
-Menyanthidis trifoliatae folium 10 49
+Menyanthidis trifoliatae folium 10 55
 
 Mepacrinhydrochlorid 0,1
 
@@ -1430,7 +1434,7 @@ Methotrexat 0,1
 
 Methoxsalen 0,006% Cordes (R) RK 10 1 270
 
-Methyl-4-hydroxybenzoat 1 9
+Methyl-4-hydroxybenzoat 1 10
 
 Methylatropiniumbromid 0,01
 
@@ -1460,15 +1464,15 @@ Monobromcampher *) 1
 
 Morphinhydrochlorid 0,1 41
 
-Myristicae arillus *) 1 10
+Myristicae arillus *) 1 11
 
 Myristicae fragantis aetheroleum 1 74
 
 Myristicae semen *) 1 6
 
-Myrrha 10 31
+Myrrha 10 35
 
-Myrrhae tinctura 10 55
+Myrrhae tinctura 10 64
 
 Myrtilli folium *) 10 30
 
@@ -1478,7 +1482,7 @@ Naphazolinhydrochlorid 0,1 24
 
 Naphazolinnitrat 0,1
 
-Nasturtii herba *) 10 41
+Nasturtii herba *) 10 48
 
 Natrium Hyaluronat 0,25% RK 10 ml 1 730
 
@@ -1492,7 +1496,7 @@ Natriumalginat 10
 
 Natriumbenzoat 10 11
 
-Natriumbromid 10 48
+Natriumbromid 10 55
 
 Natriumcarbonat-Decahydrat 10 35
 
@@ -1542,7 +1546,7 @@ Natriummonohydrogenphosphat-Dodecahydrat 10 23
 
 Natriumnitrat *) 10 102
 
-Natriumnitrit 10 119
+Natriumnitrit 10 131
 
 Natriumsalicylat 10 131
 
@@ -1550,13 +1554,13 @@ Natriumsilicat *) 1
 
 Natriumsulfat/Wasserfreies 10 12
 
-Natriumsulfat-Decahydrat 10 8
+Natriumsulfat-Decahydrat 10 10
 
 Natriumsulfid *) 10 35
 
 Natriumsulfit-Heptahydrat 10
 
-Natriumtetraborat 10 22
+Natriumtetraborat 10 24
 
 Natriumthiosulfat 10 24
 
@@ -1602,7 +1606,7 @@ Opodeldok 100 287
 
 Opodeldok/Flüssiger *) 10 25
 
-Origani (vulgaris) herba *) 10 21
+Origani herba *) 10 24
 
 Origani cretici aetheroleum *) 1
 
@@ -1618,13 +1622,13 @@ Oxytetracyclin 1
 
 Oxytetracyclinhydrochlorid 1
 
-Paeoniae flos *) 10 65
+Paeoniae flos *) 10 73
 
 Pankreas-Pulver 1 52
 
 Papaverinhydrochlorid 0,1 14
 
-Papaveris rhoeados flos 10 86
+Papaveris rhoeados flos 10 100
 
 Paracetamol 1 7
 
@@ -1640,29 +1644,29 @@ Passiflorae herba 10 33
 
 Pasta Cordes (R) 10 73
 
-Pektin 1 17
+Pektin 1 19
 
 Pentaerythrityltetranitrat-Verreibung 1
 
 Pepsin 10 296
 
-Pepsinwein *) 100 239
+Pepsinwein *) 100 264
 
 Permethrin 25 % RK Infectopharm (R) 1 199
 
 Pethidinhydrochlorid 0,1
 
-Petrolether *) 10 38
+Petrolether *) 10 46
 
 Petroselini aetheroleum *) 1
 
 Petroselini fructus *) 10 20
 
-Petroselini radix *) 10 35
+Petroselini radix *) 10 41
 
 Phaseoli fructus sine seminibus *) 10 20
 
-Phenazon 1 15
+Phenazon 1 17
 
 Phenazon-Coffeincitrat 1 29
 
@@ -1714,7 +1718,7 @@ Pilocarpinhydrochlorid 0,1 160
 
 Pilocarpinnitrat 0,1
 
-Pimentae fructus *) 10 48
+Pimentae fructus *) 10 54
 
 Pimpinellae radix *) 10 68
 
@@ -1732,23 +1736,23 @@ Pini resina *) 10 113
 
 Pini turiones *) 10 33
 
-Piperis albi fructus *) 10 46
+Piperis albi fructus *) 10 51
 
-Piperis nigri fructus 10 32
+Piperis nigri fructus 10 39
 
-Piperis nigri fructus (pulv.) 10 33
+Piperis nigri fructus (pulv.) 10 40
 
 Piroxicam 0,1
 
 Plantaginis extractum fluidum *) 10 105
 
-Plantaginis folium 10 20
+Plantaginis lanceolatae folium 10 24
 
-Plantaginis ovatae semen 10 22
+Plantaginis ovatae semen 10 27
 
 Plantaginis ovatae seminis tegumentum 10 29
 
-Plantaginis sirupus 10 18
+Plantaginis sirupus 10 20
 
 Podophyllinum 1 350
 
@@ -1758,7 +1762,7 @@ Polygalae amarae herba *) 10 116
 
 Polygalae radix 1 30
 
-Polygoni herba 10 20
+Polygoni avicularis herba 10 25
 
 Polymyxin-B-sulfat 0,1
 
@@ -1768,9 +1772,11 @@ Polysorbat 20 1 7
 
 Polysorbat 60 1 13
 
-Polysorbat 80 1 6
+Polysorbat 80 1 7
 
 Polyvinylalkohol *) 1
+
+Prasteron 0.1 191
 
 Prednisolon 0,1 106
 
@@ -1778,11 +1784,11 @@ Prednison 0,1
 
 Primulae extractum 1 123
 
-Primulae extractum fluidum 10 886
+Primulae extractum fluidum 10 1008
 
-Primulae flos cum calycibus *) 10 60
+Primulae flos cum calycibus *) 10 68
 
-Primulae radix 10 44
+Primulae radix 10 54
 
 Primulae sirupus 10 35
 
@@ -1810,7 +1816,7 @@ Proxyphyllin 1
 
 Pruni spinosae flos *) 10 45
 
-Psyllii semen 10 26
+Psyllii semen 10 30
 
 Pulegii herba *) 10 35
 
@@ -1818,13 +1824,13 @@ Pulmonariae herba *) 10 32
 
 Pyrethri radix *) 10 85
 
-Pyridoxinhydrochlorid 1 51
+Pyridoxinhydrochlorid 1 57
 
 Quassiae lignum *) 10 37
 
-Quebracho cortex *) 10 69
+Quebracho cortex *) 10 84
 
-Quebracho tinctura *) 10 40
+Quebracho tinctura *) 10 45
 
 Quecksilber(II)-amidchlorid *) 1 127
 
@@ -1836,9 +1842,9 @@ Quecksilberoxycyanid *) 1
 
 Quecksilbersulfid/Rotes *) 1
 
-Quercus cortex 100 124
+Quercus cortex 100 148
 
-Quercus cortex (pulv.) 100 347
+Quercus cortex (pulv.) 100 455
 
 Quercus semen tostum (pulv.) *) 10 33
 
@@ -1848,9 +1854,9 @@ Quillajae cortex (pulv.) 10
 
 Rapae oleum raffinatum 10 15
 
-Ratanhiae radix 10 27
+Ratanhiae radix 10 33
 
-Ratanhiae tinctura 10 29
+Ratanhiae tinctura 10 34
 
 Reserpin 0,01
 
@@ -1866,7 +1872,7 @@ Rhamni purshianae extractum fluidum *) 10
 
 Rhei extractum 1 89
 
-Rhei radix 10 26
+Rhei radix 10 30
 
 Rhei radix (pulv.) 10 54
 
@@ -1878,11 +1884,11 @@ Rhoeados flos *) 10 67
 
 Rhois aromaticae tinctura *) 10 38
 
-Riboflavin 1 48
+Riboflavin 1 53
 
 Ricini oleum hydrogenatum 10
 
-Ricini oleum virginum 10 21
+Ricini oleum virginum 10 23
 
 Rifamycin-Natrium 1
 
@@ -1890,25 +1896,25 @@ Ringelblumensalbe *) 10 74
 
 Rizinusölemulsion *) recent.
 
-Rosae aqua *) 10 19
+Rosae aqua *) 10 20
 
 Rosae arteficiale aetheroleum *) 1 23
 
-Rosae pseudo-fructus 10 21
+Rosae pseudo-fructus 10 25
 
-Rosae pseudo-fructus cum seminibus *) 10 18
+Rosae pseudo-fructus cum seminibus *) 10 22
 
 Rosmarini aetheroleum 1 26
 
-Rosmarini folium 10 18
+Rosmarini folium 10 20
 
 Rosmarini spiritus *) 10 11
 
 Rosmarinsalbe *) 10 161
 
-Rubi fruticosi folium *) 10 19
+Rubi fruticosi folium *) 10 22
 
-Rubi Idaei folium *) 10 19
+Rubi Idaei folium *) 10 22
 
 Rubi Idaei sirupus *) 10 17
 
@@ -1920,7 +1926,7 @@ Rutin 0,1
 
 Rutin wasserlöslich *) 0,1 28
 
-Sabalis serulatae fructus *) 10 97
+Sabalis serulatae fructus *) 10 107
 
 Saccharin-Natrium 1 8
 
@@ -1960,7 +1966,7 @@ Salzsäure 36% 100 97
 
 Sambuci flos 10 42
 
-Sambuci fructus *) 10 38
+Sambuci fructus *) 10 46
 
 Sambuci succus inspissatus *) 10
 
@@ -1968,9 +1974,9 @@ Saniculae radix (Dentariae) *) 10
 
 Santali aetheroleum *) 1
 
-Santali rubri lignum *) 10 30
+Santali rubri lignum *) 10 37
 
-Saponariae radix *) 10 31
+Saponariae radix *) 10 39
 
 Saponin *) 1
 
@@ -1980,7 +1986,7 @@ Saturejae herba *) 10 37
 
 Schleimlösende Mixtur recent.
 
-Schwefel/Gereinigter 10 6
+Schwefel/Gereinigter 10 7
 
 Schwefel/Sublimierter *) 10 4
 
@@ -1992,7 +1998,7 @@ Schwefelsalbe/Zusammengesetzte 10 53
 
 Schwefelsäure 100 213
 
-Schwefelsäure/Verdünnte 100 48
+Schwefelsäure/Verdünnte 100 54
 
 Schweineschmalz 10 110
 
@@ -2014,21 +2020,21 @@ Senegae sirupus 10 29
 
 Senegae tinctura *) 10 94
 
-Sennae folium 10 20
+Sennae folium 10 31
 
 Sennae folium (pulv.) 10 26
 
 Sennae folium spiritu extractum *) 10 42
 
-Sennae fructus acutifoliae 10 24
+Sennae fructus acutifoliae 10 27
 
-Sennae fructus angustifoliae 10 23
+Sennae fructus angustifoliae 10 26
 
 Serpylli herba (pulv.) *) 10 39
 
-Serpylli herba *) 10 31
+Serpylli herba *) 10 39
 
-Sesami oleum raffinatum 10 27
+Sesami oleum raffinatum 10 30
 
 Silber/Kolloides 0,1 46
 
@@ -2048,13 +2054,15 @@ Silbernitrat-Ätzstift 1
 
 Silbernitrat-Kaliumnitrat-Ätzstift 1
 
-Siliciumdioxid/Hochdisperses 1 6
+Siliciumdioxid/Hochdisperses 1 7
+
+Silybi mariani 10 23
 
 Simmondsiae cera liquida *) 10 132
 
-Sinapis semen 10 17
+Sinapis semen 10 21
 
-Sinapis semen (pulv.) 10 29
+Sinapis semen (pulv.) 10 34
 
 Sirup/Einfacher 10 12
 
@@ -2078,13 +2086,13 @@ Sparteinsulfat *) 0,1
 
 Species Althaeae 10 34
 
-Species amaricantes 10 37
+Species amaricantes 10 41
 
 Species carminativae 10 28
 
-Species cholagogae 10 29
+Species cholagogae 10 33
 
-Species diureticae 10 28
+Species diureticae 10 32
 
 Species laxantes 10 36
 
@@ -2094,9 +2102,9 @@ Species majales 10 28
 
 Species pectorales 10 37
 
-Species sedativae 10 44
+Species sedativae 10 50
 
-Species urologicae 10 25
+Species urologicae 10 28
 
 Spicae aetheroleum *) 1 66
 
@@ -2104,11 +2112,11 @@ Spiraeae ulmariae herba *) 10 21
 
 Stearinsäure 10 24
 
-Stearylalkohol 1 4
+Stearylalkohol 1 5
 
 Steinkohlenteer 10 99
 
-Steinkohlenteerlösung 10 98
+Steinkohlenteerlösung 10 110
 
 Steinsalz *) 100 101
 
@@ -2134,7 +2142,7 @@ Sulfaguanidin 1
 
 Sulfanilacetamid 1
 
-Sulfanilamid 1 54
+Sulfanilamid 1 59
 
 Sulfathiazol 1 36
 
@@ -2158,15 +2166,15 @@ Talkum 10 6
 
 Tamarindorum pulpa depurata *) 10 28
 
-Tanaceti parthenii herba 10 85
+Tanaceti parthenii herba 10 100
 
-Tannin 1 9
+Tannin 1 10
 
 Tannin-Eiweiß 10
 
 Taraxaci extractum *) 1 22
 
-Taraxaci folium *) 10 22
+Taraxaci folium *) 10 24
 
 Taraxaci radix 10 25
 
@@ -2174,7 +2182,7 @@ Terebinthina *) 10 117
 
 Terebinthina laricina *) 10 232
 
-Terebinthinae rectificatum aetheroleum 10 30
+Terebinthinae rectificatum aetheroleum 10 33
 
 Testosteron 0,1 57
 
@@ -2186,7 +2194,7 @@ Tetracyclinhydrochlorid 0,1 9
 
 Teucrii herba 10 32
 
-Theae nigrae folium *) 10 23
+Theae nigrae folium *) 10 26
 
 Theobromin 1
 
@@ -2194,17 +2202,17 @@ Theobrominnatrium-Natriumsalicylat *) 1
 
 Theophyllin 1 54
 
-Theophyllin-Ethylendiamin 1 60
+Theophyllin-Ethylendiamin 1 67
 
 Theophyllin-Monohydrat 1
 
 Thiaminchloridhydrochlorid 1 25
 
-Thymi aetheroleum 1 87
+Thymi aetheroleum 1 99
 
 Thymi extractum fluidum 10 112
 
-Thymi herba 10 21
+Thymi herba 10 24
 
 Thymi sirupus 10 39
 
@@ -2214,9 +2222,9 @@ Thymol 1 43
 
 Tiliae flos 10 45
 
-Tinctura amara 10 34
+Tinctura amara 10 38
 
-Tinctura aromatica 10 35
+Tinctura aromatica 10 40
 
 Tinctura carminativa *) 10 102
 
@@ -2238,7 +2246,7 @@ Tormentillae tinctura 10 32
 
 Tosylchloramid-Natrium 10 150
 
-Tragant (pulv.) 1 29
+Tragant (pulv.) 1 33
 
 Triamcinolonacetonid 0,01
 
@@ -2248,9 +2256,9 @@ Trichloressigsäure 1 34
 
 Triglyceride/Mittelkettige 10 70
 
-Trigonella foenugraeci semen 10 18
+Trigonella foenugraeci semen 10 21
 
-Trigonella foenugraeci semen (pulv.) 10 19
+Trigonella foenugraeci semen (pulv.) 10 24
 
 Trimipraminhydrogenmaleat 0,1
 
@@ -2260,7 +2268,7 @@ Tritici aestivi oleum virginale 10
 
 Tritici amylum 10 26
 
-Tritici furfur *) 100 69
+Tritici furfur *) 100 87
 
 Trolamin 10 28
 
@@ -2290,7 +2298,7 @@ Urticae radix *) 10 23
 
 Urticae tinctura (1 : 5) *) 10 30
 
-Uvae ursi folium 10 27
+Uvae ursi folium 10 31
 
 Uvae ursi folium (pulv.) 10 43
 
@@ -2316,13 +2324,13 @@ Vanillin 1 22
 
 Vaselin/Gelbes 10 9
 
-Vaselin/Weißes 10 9
+Vaselin/Weißes 10 10
 
 Verbasci flos 10 51
 
 Verbenae herba *) 10 22
 
-Veronicae herba *) 10 22
+Veronicae herba *) 10 25
 
 Viburni prunifolii cortex *) 10 80
 
@@ -2332,13 +2340,13 @@ Vini gallici spiritus 60% *) 10 10
 
 Vini gallici spiritus 60% cum Mentholo 1% *) 10 16
 
-Violae herba cum floris 10 21
+Violae herba cum floris 10 24
 
 Violae odoratae flos *) 10
 
-Violae odoratae herba *) 10 64
+Violae odoratae herba *) 10 70
 
-Violae odoratae radix *) 10 89
+Violae odoratae radix *) 10 109
 
 Visci albi tinctura *) 10 30
 
@@ -2348,7 +2356,7 @@ Viskose Grundlösung (NRF S.20.) 10 14
 
 Vitamin A 0,1
 
-Vitis-idaeae folium 10 57
+Vitis-idaeae folium 10 63
 
 Wachs/Flüssiges 10 63
 
@@ -2394,11 +2402,11 @@ Zedoariae radix *) 10 20
 
 Zimtsäure *) 1
 
-Zingiberis rhizoma 10 33
+Zingiberis rhizoma 10 48
 
-Zingiberis rhizoma (pulv.) 10 35
+Zingiberis rhizoma (pulv.) 10 49
 
-Zingiberis tinctura *) 10 32
+Zingiberis tinctura *) 10 37
 
 Zinkchlorid 10 164
 
@@ -2448,7 +2456,7 @@ Cent
 
 500 g Inhalt, das Stück 171
 
-1 000 g Inhalt, das Stück 229
+1 000 g Inhalt, das Stück 254
 
 1. b) Gläser, rund, braun (mit weiter Öffnung)
 
@@ -2498,9 +2506,9 @@ Cent
 
 5. Pipettenflaschen
 
-10 g Inhalt, das Stück 95
+10 g Inhalt, das Stück 108
 
-20 g Inhalt, das Stück 100
+20 g Inhalt, das Stück 112
 
 30 g Inhalt, das Stück 111
 
@@ -2510,7 +2518,7 @@ Cent
 
 Hals)
 
-10 g Inhalt, das Stück 80
+10 g Inhalt, das Stück 89
 
 20 g Inhalt, das Stück 105
 
@@ -2518,7 +2526,7 @@ Hals)
 
 50 g Inhalt, das Stück 139
 
-100 g Inhalt, das Stück 167
+100 g Inhalt, das Stück 184
 
 6. b) Flaschen aus Neutralglas für entkeimte Lösungen (mit weitem
 
@@ -2532,15 +2540,15 @@ Hals)
 
 7. Ampullen, weiß
 
-1 ml Inhalt, das Stück 2
+1 ml Inhalt, das Stück
 
-2 ml Inhalt, das Stück 2
+2 ml Inhalt, das Stück
 
-5 ml Inhalt, das Stück 4
+5 ml Inhalt, das Stück
 
-10 ml Inhalt, das Stück 5
+10 ml Inhalt, das Stück
 
-20 ml Inhalt, das Stück 7
+20 ml Inhalt, das Stück
 
 8. Salbentiegel
 
@@ -2550,7 +2558,7 @@ Hals)
 
 30 g Inhalt, das Stück 30
 
-50 g Inhalt, das Stück 28
+50 g Inhalt, das Stück 31
 
 75 g Inhalt, das Stück 32
 
@@ -2598,7 +2606,7 @@ Aufnahme von
 
 6 Suppositorien Inhalt, das Stück 28
 
-12 Suppositorien Inhalt, das Stück 27
+12 Suppositorien Inhalt, das Stück 32
 
 13. Gießformen, Kunststoff (Suppositorien,
 
