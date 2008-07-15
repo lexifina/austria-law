@@ -1,10 +1,10 @@
-Anhang I
+### Anhang I
 
 Zeitaufwand bei der Fleischuntersuchung
 
 Für die routinemäßige Untersuchung der Schlachtkörper, der Nebenprodukte der Schlachtung und der Eingeweide müssen mindestens die unten angeführten Zeiten zur Verfügung stehen:
 
-I. Rinderuntersuchung (über 6 Wochen)
+I. Rinderuntersuchung (über 6 Monate)
 
 ____________________________________________________________________
 
@@ -37,6 +37,42 @@ Tierkörperkennzeichnung 20
 ____________________________________________________________________
 
 Insgesamt 300
+
+____________________________________________________________________
+
+Ia. Rinderuntersuchung ( über 6 Wochen bis unter 6 Monate)
+
+____________________________________________________________________
+
+Tätigkeit Zeit (sek)
+
+____________________________________________________________________
+
+Kopf 60
+
+____________________________________________________________________
+
+Körper 50
+
+____________________________________________________________________
+
+Organe 60
+
+____________________________________________________________________
+
+Darm 20
+
+____________________________________________________________________
+
+Reinigung und Desinfektion 10
+
+____________________________________________________________________
+
+Tierkörperkennzeichung 10
+
+____________________________________________________________________
+
+Insgesamt 210
 
 ____________________________________________________________________
 
@@ -154,4 +190,4 @@ VI. Anmerkungen zu den Tabellen
 
 Die hier angeführten Zeiten verstehen sich als Mindestuntersuchungszeiten für die Fleischuntersuchung, die je nach örtlicher Gegebenheit und technischer Ausstattung des Betriebes nach oben hin variieren können.
 
-Als zusätzlicher Zeitaufwand ist die Schlachttieruntersuchung, ein Zurichten des Schlachtkörpers, eine Eingabe von Befunden an der Schlachtlinie, eine eventuell erforderliche Probenentnahme zur BSE-Testung, eine Probenentnahme für eine mikrobiologische Untersuchung (MBU), eine Untersuchung auf Rückstände oder sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, das Schreiben der Schlachtprotokolle entsprechend der tatsächlich aufgewendeten Zeit zu berücksichtigen, sofern nicht im Bescheid gemäß § 7 Abs. 4 Durchschnittszeiten festgelegt werden.
+Als zusätzlicher Zeitaufwand ist die Schlachttieruntersuchung, ein Zurichten des Schlachtkörpers, eine Eingabe von Befunden an der Schlachtlinie, eine eventuell erforderliche Probenentnahme zur BSE-Testung, eine Probenentnahme für eine mikrobiologische Untersuchung (MBU), eine Untersuchung auf Rückstände oder sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, das Schreiben der Schlachtprotokolle entsprechend der tatsächlich aufgewendeten Zeit zu berücksichtigen, sofern nicht im Bescheid gemäß §7 Abs.4 Durchschnittszeiten festgelegt werden.
