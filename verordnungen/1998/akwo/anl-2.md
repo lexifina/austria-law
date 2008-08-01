@@ -1,10 +1,12 @@
-### Anlage 2 (zu § 30 Abs. 1 Z 3)
+| Anlage 2 |
 
-### Kammer für Arbeiter und Angestellte für ..............................................................................................
+| (zu § 30 Abs. 1 Z 3) |
 
-### Arbeiterkammerwahl .................................................................................................................................
+Kammer für Arbeiter und Angestellte für ..............................................................................................
 
-### Erklärung als Wahlwerber/in
+Arbeiterkammerwahl ................................................................................................................................
+
+## Erklärung als Wahlwerber/in
 
 | Name: ............................................................... | Wohnadresse: .............................................................. |
 
@@ -12,15 +14,15 @@
 
 | Staatsangehörigkeit: ........................................ |
 
-Ich bestätige durch meine eigenhändige Unterschrift, daß ich am ..........................................................
+Ich bestätige durch meine eigenhändige Unterschrift, daß ich am .............................................................
 
 - a) bei der Firma .......................................................................................................................................
 
-- in ........................................................................................................................................................
+in ...................................................................................................................................................
 
-- in einem die Kammerzugehörigkeit begründenden Arbeitsverhältnis stand oder nicht länger als 52 Wochen (bzw. über 52 Wochen hinaus bei Bezug einer fortdauernden Leistung aus der Arbeitslosenversicherung) arbeitslos war,
+in einem die Kammerzugehörigkeit begründenden Arbeits- oder Beschäftigungsverhältnis stand oder nicht länger als 52 Wochen (bzw. über 52 Wochen hinaus bei Bezug einer fortdauernden Leistung aus der Arbeitslosenversicherung) arbeitslos war,
 
-- b) in den letzten fünf Jahren insgesamt mindestens zwei Jahre in Österreich als Arbeitnehmer/in kammerzugehörig beschäftigt war
+- b) in den letzten 2 Jahren in Österreich insgesamt mindestens 6 Monate in einem Kammerzugehörigkeit begründeten Arbeits- oder Beschäftigungsverhältnis stand
 
 und daß
 
@@ -28,12 +30,12 @@ und daß
 
 Des weiteren erkläre ich, daß ich
 
-- d) mit der Aufnahme in den Wahlvorschlag ........................................................................................
+- d) mit der Aufnahme in den Wahlvorschlag ..............................................................................................
 
 einverstanden bin und
 
 - e) in keiner anderen Kammer für Arbeiter und Angestellte für die Arbeiterkammerwahl .......... kandidiere.
 
-| .................................................... | .................................................... |
+| ..................................................................... | ………………..................................................... |
 
 | Ort und Datum der Ausfertigung | eigenhändige Unterschrift |
