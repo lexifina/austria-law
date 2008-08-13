@@ -4,19 +4,19 @@
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der handwerklichen Ausbildung in der Oberstufe.
 
 ## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
 ## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Wie Anlage A.
 
@@ -24,453 +24,337 @@ Wie Anlage A.
 
 ## STUNDENTAFELN
 
-1. Unterstufe
+## 1. Unterstufe
 
-- 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
---------------------------------------------------------------------
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe1) Unterstufe | Lehrverpflich-tungsgruppe1a) |
 
-Lehrver-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
-Pflichtgegenstände Klassen und Wochenstunden Summe *1) pflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-Unter- tungs-
+| Deutsch | 15-21 | (I) 2) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe gruppe
+| Lebende Fremdsprache: Englisch | 12-18 | (I) 2) |
 
-*1a)
+| Latein | - | - | 7-11 | (I) |
 
---------------------------------------------------------------------
+| Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 
-Religion ........... 2 2 2 2 8 (III)
+| Geographie und Wirtschaftskunde | 7-12 | (III) |
 
-Deutsch ............ 15-21 (I) *2)
+| Mathematik | 13-18 | (II) 2) |
 
-Lebende
+| Geometrisches Zeichnen | 2-3 | (III) |
 
-Fremdsprache:
+| Biologie und Umweltkunde | 7-12 | III |
 
-Englisch ......... 12-18 (I) *2)
+| Chemie | 3-5 | (III) |
 
-Latein ............. - - 7-11 (I)
+| Physik | 5-9 | (III) |
 
-Geschichte und
+| Musikerziehung | 6-11 | (IVa) |
 
-Sozialkunde ...... 5-10 (III)
+| Bildnerische Erziehung | 7-12 | (IVa) |
 
-Geographie und
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40101284/image001.png | - | - | 10+102a) | IV |
 
-Wirtschaftskunde . 7-12 (III)
+| Textiles Werken | IV |
 
-Mathematik ......... 13-18 (II) *2)
+| Bewegung und Sport | 13-19 | (IVa) |
 
-Geometrisches
+| Verbindliche Übungen |
 
-Zeichnen ......... 2-3 (III)
+| Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 3) | III4) |
 
-Biologie und
+| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-Umweltkunde ...... 7-12 III
+| Gesamtwochenstundenzahl | 31-33 | 33-35 | 33-36 | 33-36 | 132-139 |
 
-Chemie ............. 3-5 (III)
+________________
 
-Physik ............. 5-9 (III)
+1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden abweichen.
 
-Musikerziehung ..... 6-11 (IVa)
+1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-Bildnerische
+2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-Erziehung ........ 7-12 (IVa)
+2a) In der 1. und 2. Klasse Technisches und Textiles Werken als alternativer Pflichtgegenstand mit zehn Wochenstunden, in der 3. und 4. Klasse nur Technisches Werken mit insgesamt zehn Wochenstunden.
 
-Technisches Werken ) 10 + 102a) IV
+3) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-Textiles Werken .. ) - -
-
-Bewegung und Sport . 13-19 (IVa)
-
---------------------------------------------------------------------
-
-Verbindliche Übungen
-
-Berufsorientierung .. - 0-1 0-1 1-2 1-4 *3) III
-
-sonstige ............ 0-1 0-1 0-1 0-1 0-4
-
---------------------------------------------------------------------
-
-Gesamtwochenstundenzahl 31-33 33-35 33-36 33-36 132-139
-
---------------------------------------------------------------------
-
-*1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden abweichen.
-
-*1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
-
-*2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
-
-*2a) In der 1. und 2. Klasse Technisches und Textiles Werken als alternativer Pflichtgegenstand mit zehn Wochenstunden, in der 3. und 4. Klasse nur Technisches Werken mit insgesamt zehn Wochenstunden.
-
-*3) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
-
-*4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
 
-- 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe Unterstufe | Lehrverpflich-tungsgruppe |
 
-Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
-gegenstände Unter- verpflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe tungsgruppe
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) 1) |
 
-____________________________________________________________________
+| Lebende Fremdsprache: Englisch | 4 | 4 | 3 | 3 | 14 | (I) 1) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Latein | - | - | 5 | 4 | 9 | (I) |
 
-Deutsch ......... 4 4 4 4 16 (I) *1)
+| Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | - | 2 | 6 | (III) |
 
-Lebende
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremdsprache:
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 
-Englisch ........ 4 4 3 3 14 (I) *1)
+| Geometrisches Zeichnen | - | - | - | 2 | 2 | (III) |
 
-Latein .......... - - 5 4 9 (I)
+| Biologie und Umweltkunde | 3 | 4 | - | - | 7 | III |
 
-Geschichte und
+| Chemie | - | - | 3 | - | 3 | (III) |
 
-Sozialkunde .... 2 2 - 2 6 (III)
+| Physik | - | 1 | 2 | 2 | 5 | (III) |
 
-Geographie und
+| Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 
-Wirtschafts-
+| Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-kunde ........... 2 1 2 2 7 (III)
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40101284/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 
-Mathematik ...... 4 4 3 3 14 (II) *1)
+| Textiles Werken 2) | - | - |
 
-Geometrisches
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 13 | (IVa) |
 
-Zeichnen ........ - - - 2 2 (III)
+| Verbindliche Übung |
 
-Biologie und
+| Berufsorientierung | x 3) | x 3) | III 4) |
 
-Umweltkunde ..... 3 4 - - 7 III
+| Gesamtwochenstundenzahl | 34 | 35 | 35 | 35 | 139 |
 
-Chemie .......... - - 3 - 3 (III)
+_________________
 
-Physik .......... - 1 2 2 5 (III)
+1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-Musikerziehung .. 2 2 2 1 7 (IVa)
+2) In der 1. und 2. Klasse als alternativer Pflichtgegenstand.
 
-Bildnerische
+3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
-Erziehung ....... 2 2 2 2 8 (IVa)
-
-Technisches )
-
-Werken *2) .....) 4 6
-
-Textiles ) 5 5
-
-Werken *2) .....) - - 10+10 IV
-
-Bewegung und
-
-Sport ........... 4 4 3 3 13 (IVa)
-
-Verbindliche
-
-Übung
-
-Berufs-
-
-orientierung .... x *3) x *3) III *4)
-
-____________________________________________________________________
-
-Gesamtwochen-
-
-stundenzahl ..... 34 35 35 35 139
-
----------------------------------------------------------------------
-
-*1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
-
-*2) In der 1. und 2. Klasse als alternativer Pflichtgegenstand. *3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
-
-*4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
 
-2. Oberstufe
+## 2. Oberstufe
 
-____________________________________________________________________
+| a) Pflichtgegenstände für die gymnasiale Ausbildung | Klassen und Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 
-a) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| 5. Kl. | 6. Kl. | 7. Kl. | 8 Kl. | 9. Kl. |
 
-gegenstände für ober- pflich-
+| Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
 
-die gymnasiale stufe tungs-
+| Deutsch | 3 | 3 | 2 | 3 | 3 | 14 | (I) |
 
-Ausbildung 5. Kl. 6. Kl. 7. Kl. 8. Kl. 9. Kl. gruppe
+| Lebende Fremdsprache: Englisch | 3 | 3 | 3 | 2 | 3 | 14 | (I) |
 
-____________________________________________________________________
+| Latein | 4 | 4 | 3 | - | - | 11 | (I) |
 
-Religion ........ 2 2 2 2 2 10 (III)
+| Geschichte und Sozialkunde/ Politische Bildung | - | 2 | 2 | - | 3 | 7 | III |
 
-Deutsch ......... 3 3 2 3 3 14 (I)
+| Geographie und Wirtschaftskunde | 3 | 2 | 2 | - | - | 7 | (III) |
 
-Lebende
+| Mathematik | 3 | 3 | 3 | 2 | 3 | 14 | (II) |
 
-Fremdsprache:
+| Biologie und Umweltkunde | 2 | 2 | 2 | - | - | 6 | III |
 
-Englisch ........ 3 3 3 2 3 14 (I)
+| Chemie | - | - | - | 2 | 2 | 4 | (III) |
 
-Latein .......... 4 4 3 - - 11 (I)
+| Physik | - | 2 | 2 | - | 3 | 7 | (III) |
 
-Geschichte und
+| Darstellende Geometrie | - | - | - | 1 | 3 | 4 | (II) |
 
-Sozialkunde/
+| Psychologie und Philosophie | - | - | - | 2 | 2 | 4 | III |
 
-Politische
+| Informatik | 2 | - | - | - | - | 2 | II |
 
-Bildung ......... - 2 2 - 3 7 III
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40101284/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 
-Geographie und
+| Bildnerische Erziehung |
 
-Wirtschafts-
+| Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | 10 | (IVa) |
 
-kunde ........... 3 2 2 - - 7 (III)
+| Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
 
-Mathematik ...... 3 3 3 2 3 14 (II)
+| /Dokumente/Bundesnormen/NOR40101284/image002.png |
 
-Biologie und
+| b) Wahlpflichtgegenstände | 8 | 8 |
 
-Umweltkunde ..... 2 2 2 - - 6 III
+### Gesamtwochenstundenzahl a) + b) 130
 
-Chemie .......... - - - 2 2 4 (III)
-
-Physik .......... - 2 2 - 3 7 (III)
-
-Darstellende
-
-Geometrie ....... - - - 1 3 4 (II)
-
-Psychologie und
-
-Philosophie ..... - - - 2 2 4 III
-
-Informatik ...... 2 - - - - 2 II
-
-Musikerziehung .)
-
-Bildnerische ) - 2 *) 2 *) 2 *) 2 *) 8 (IVa)
-
-Erziehung ......)
-
-Bewegung und
-
-Sport ........... 2 2 2 2 2 10 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflichtgegen-
-
-stände .......... 24 27 25 18 28 122
-
-----------------------
-
-____________________________________________________________________
-
-b) Wahlpflicht-
-
-gegenstände 8 8
-
-Gesamtwochenstundenzahl a) + b) 130
+_______________________
 
 *) Alternative Pflichtgegenstände
 
-____________________________________________________________________
+| b) Wahlpflichtgegenstände | Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 
-Lehrer-
+| 6. Kl. | 7. Kl. | 8 Kl. | 9. Kl. |
 
-Summe pflicht-
+| aa) Lebende Fremdsprache | - | - | 3 | 3 | 6 | (I) |
 
-Wochenstunden Ober- tungs-
+| Informatik | (2) | (2) | (2) | (2) | 6 | II |
 
-6. Kl. 7. Kl. 8. Kl. 9. Kl. stufe gruppe
+| Musikerziehung/ Bildnerische Erziehung | (2) | (2) | (2) | (2) | 6 | (IVa) |
 
-b) Wahlpflichtgegenstände
+| bb) Zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände: |
 
-_____________________________________________________________________
+| Religion | - | - | (2) | 2 | 4/2 | (III) |
 
-aa) Lebende
+| Deutsch | - | - | (2) | 2 | 4/2 | (I) |
 
-Fremd-
+| Englisch | - | - | (2) | 2 | 4/2 | (I) |
 
-sprache .... - - 3 3 6 (I)
+| Geschichte und Sozialkunde/ Politische Bildung | - | - | (2) | 2 | 4/2 | III |
 
-Informatik . (2) (2) (2) (2) 6 II
+| Mathematik | - | - | (2) | 2 | 4/2 | (II) |
 
-Musik-
+| Chemie | - | - | (2) | 2 | 4/2 | (III) |
 
-erziehung/
+| Physik | - | - | (2) | 2 | 4/2 | (III) |
 
-Bild-
+| Musikerziehung | - | - | (2) | 2 | 4/2 | (IV a) |
 
-nerische
+| Bildnerische Erziehung | - | - | (2) | 2 | 4/2 | (IV a) |
 
-Erziehung .. (2) (2) (2) (2) 6 (IVa)
+| Latein 1) | - | - | 2 | 2 | 4 | (I) |
 
-bb) (Anm: subb lit. bb) nicht darstellbar)
+| Geographie und Wirtschaftskunde 1) | - | - | 2 | 2 | 4 | (III) |
 
-____________________________________________________________________
+| Biologie und Umweltkunde 1) | - | - | 2 | 2 | 4 | III |
 
-*1) Für die Reifeprüfung müssen die Wahlpflichtgegenstände über zwei
+___________
 
-Jahre gewählt werden.
+1) Für die Reifeprüfung müssen die Wahlpflichtgegenstände über zwei Jahre gewählt werden.
 
-___________________________________________________________________
-
-c) Pflicht- Wochenstunden Lehr-
-
-gegenstände für verpflich-
-
-die Handwerks- 5. 6. 7. 8. tungs-
-
-ausbildung Klasse Klasse Klasse Klasse Summe gruppe
-
-____________________________________________________________________
-
-Werkstätte
-
-Elektronik ...... 10 11 15 13 49 (Va)
-
-Mechatronik ..... 10 10 15 14 49 (Va)
-
-Tischlerei ...... 11 11 15 15 52 (Va)
-
-Fachkunde
-
-Elektronik ...... 5 4 3 3 15 I
-
-Mechatronik ..... 4 3 2 1 10 I
-
-Tischlerei ...... 2 2 1 1 6 I
-
-Konstruktions-
-
-lehre
-
-Elektronik ...... 2 2 I
-
-Mechatronik ..... 2 2 2 1 7 I
-
-Tischlerei ...... 3 2 2 1 8 I
-
-Betriebswirt-
-
-schaftslehre .... 3 3 III
-
-____________________________________________________________________
-
-Summe 17/16/16 15/15/15 18/19/18 19/19/20 69
-
-- d) Freigegenstände
+d) Freigegenstände
 
 Wie Anlage A.
 
-- e) Unverbindliche Übungen
+e) Unverbindliche Übungen
 
 Wie Anlage A.
+
+| c) Pflichtgegenstände für die Handwerksausbildung | Wochenstunden | Summe | Lehrverpflich-tungsgruppe 1) |
+
+| 5. Kl. | 6. Kl. | 7 Kl. | 8. Kl. |
+
+| Werkstätte |
+
+| Elektronik | 10 | 11 | 15 | 13 | 49 | (Va) |
+
+| Mechatronik | 10 | 10 | 15 | 14 | 49 | (Va) |
+
+| Tischlerei | 11 | 11 | 15 | 15 | 52 | (Va) |
+
+| Fachkunde |
+
+| Elektronik | 5 | 4 | 3 | 3 | 15 | I |
+
+| Mechatronik | 4 | 3 | 2 | 1 | 10 | I |
+
+| Tischlerei | 2 | 2 | 1 | 1 | 6 | I |
+
+| Konstruktionslehre |
+
+| Elektronik | 2 | 2 | I |
+
+| Mechatronik | 2 | 2 | 2 | 1 | 7 | I |
+
+| Tischlerei | 3 | 2 | 2 | 1 | 8 | I |
+
+| Betriebswirtschaftslehre | 3 | 3 | III |
+
+| Summe | 17/16/16 | 15/15/15 | 18/19/18 | 19/19/20 | 69 |
 
 ## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage A.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
-
-Wie Anlage A für das Gynmasium, mit folgenden Abweichungen:
-
-## A. PFLICHTGEGENSTÄNDE
-
-1. Unterstufe
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
 
-GESCHICHTE UND SOZIALKUNDE
+## A. PFLICHTGEGENSTÄNDE
 
-Lehrstoff:
+## 1. Unterstufe
+
+Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
+
+## GESCHICHTE UND SOZIALKUNDE
+
+### Lehrstoff:
 
 Wie Anlage A für das Gymnasium, mit sinngemäßer Aufteilung des Lehrstoffes.
 
-LEBENDE FREMDSPRACHE (Englisch)
+## LEBENDE FREMDSPRACHE (Englisch)
 
-Didaktische Grundsätze:
-
-Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
-
-LATEIN
-
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
 
-GEOMETRISCHES ZEICHNEN
+## LATEIN
 
-Bildungs- und Lehraufgabe:
+### Didaktische Grundsätze:
+
+Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
+
+## GEOMETRISCHES ZEICHNEN
+
+### Bildungs- und Lehraufgabe:
 
 Wie Anlage A für das Realgymnasium.
 
-BIOLOGIE UND UMWELTKUNDE
+## BIOLOGIE UND UMWELTKUNDE
 
-Lehrstoff:
+### Lehrstoff:
 
 Wie Anlage A mit sinngemäßer Aufteilung des Lehrstoffes.
 
-CHEMIE
+## CHEMIE
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen und va. für Schülerexperimente zu nutzen.
 
-TECHNISCHES WERKEN/TEXTILES WERKEN
+## TECHNISCHES WERKEN/TEXTILES WERKEN
 
-Lehrstoff:
+### Lehrstoff:
 
-Entsprechnd der hohen Wochenstundenzahl und der Aufgabe des Werkschulheims sind umfangreiche und realitätsbezogene Projekte durchzuführen.
+Entsprechend der hohen Wochenstundenzahl und der Aufgabe des Werkschulheims sind umfangreiche und realitätsbezogene Projekte durchzuführen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Im Hinblick auf die weiterführende Handwerksausbildung soll die Designpädagogik durchlaufendes Unterrichtsprinzip sein.
 
-TECHNISCHES WERKEN
+## TECHNISCHES WERKEN
 
-Wie Anlage A für das Realymnasium mit folgender Abweichung:
+Wie Anlage A für das Realgymnasium mit folgender Abweichung:
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Klasse:
+### 3. Klasse:
 
 Schwerpunkte:
 
 Maschinentechnik und Produktgestaltung.
 
-- 4. Klasse:
+### 4. Klasse:
 
 Schwerpunkte:
 
@@ -484,103 +368,97 @@ Produktgestaltung:
 
 Bau eines Musikinstruments.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Im Hinblick auf die weiterführende Handwerksausbildung auf der Oberstufe soll die Designpädagogik durchgehendes Unterrichtsprinzip sein.
 
-BEWEGUNG UND SPORT
+## BEWEGUNG UND SPORT
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
 
 ## 2. OBERSTUFE
 
-a) Pflichtgegenstände
+## a) Pflichtgegenstände
 
 Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
 
 Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
 
-DEUTSCH
+## DEUTSCH
 
-Didaktische Grundsätze:
-
-Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
-
-LEBENDE FREMDSPRACHE (Englisch)
-
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
 
-GEOGRAPHIE UND WIRTSCHAFSKUNDE
+## LEBENDE FREMDSPRACHE (Englisch)
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
+
+Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
+
+## GEOGRAPHIE UND WIRTSCHAFSKUNDE
+
+### Didaktische Grundsätze:
 
 Auf die Querverbindungen zur Betriebswirtschaftslehre ist besonderes Augenmerk zu richten.
 
-MATHEMATIK
+## MATHEMATIK
 
-Lehrstoff:
+### Lehrstoff:
 
 Wie Anlage A für das Realgymnasium.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
 
-PHYSIK
+## PHYSIK
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Auf die Querverbindungen zur Fachkunde der einzelnen Ausbildungszweige ist besonderes Augenmerk zu richten.
 
-DARSTELLENDE GEOMETRIE
+## DARSTELLENDE GEOMETRIE
 
-Lehrstoff:
+### Lehrstoff:
 
 Wie Anlage A für das Realgymnasium.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die allgemeine Schularbeitenregelung 7. und 8. Klasse gilt hier sinngemäß für die 8. und 9. Klasse.
 
-b) Wahlpflichtgegenstände
+## b) Wahlpflichtgegenstände
 
-- aa) zusätzlich als alternative Pflichtgegenstände in der Oberstufe
+## aa) zusätzlich als alternative Pflichtgegenstände in der Oberstufe
 
 Wie Anlage A mit folgenden Abweichungen:
 
 ## LEBENDE FREMDSPRACHE
 
-## (Englisch, Französisch, Italienisch, Russisch, Spanisch,
+## (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch)
 
-## Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch,
-
-Kroatisch)
-
-Lehrstoff:
+### Lehrstoff:
 
 Nach dem 2. Lernjahr (9. Klasse):
 
 Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben, Lesen: A2
 
-- bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von
-
-Pflichtgegenständen
+## bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen
 
 Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und Wirtschaftskunde sowie Biologie und Umweltkunde ist nur für die 8. und 9. Klasse zulässig ist.
 
-- c) Pflichtgegenstände für die Handwerksausbildung
+## c) Pflichtgegenstände für die Handwerksausbildung
 
 ## aa) Elektronik
 
 ## ELEKTRONIK
 
-WERKSTÄTTE
+## WERKSTÄTTE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele erreichen:
 
@@ -604,9 +482,9 @@ Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele e
 
 - - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen können
 
-- - technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen und dokumentieren und andere Personen wie zb Kunden über Einsatz, Anwendung und Wartung von elektronischen Baugruppen, Geräten und Prozessleitsystemen beraten können
+- - technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen und dokumentieren und andere Personen wie zB Kunden über Einsatz, Anwendung und Wartung von elektronischen Baugruppen, Geräten und Prozessleitsystemen beraten können
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Anwendbarkeit in der Praxis ist das wichtigste Kriterium für die Unterrichtsgestaltung. Die Schülerinnen und Schüler sind zu Qualitätsbewusstsein zu führen, wobei auf Nachhaltigkeit bei der Entwicklung von neuen Produkten besonderes Augenmerk zu legen ist. Neben den fachlichen Kenntnissen und Fertigkeiten ist die Persönlichkeitsbildung der Schülerinnen und Schüler besonders zu beachten. Die für Fachkräfte erforderlichen Schlüsselqualifikationen sind daher durch entsprechende Kompetenzen zu unterstützen:
 
@@ -620,127 +498,127 @@ Die Anwendbarkeit in der Praxis ist das wichtigste Kriterium für die Unterricht
 
 - - mit Hilfe der Informations- und Kommunikationstechnologien neue Bauteile und Technologien kennen lernen (Recherchenkompetenz)
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. Klasse:
+### 5. Klasse:
 
-  - - Handhaben und Instandhalten der zu verwendenden Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe
+- - Handhaben und Instandhalten der zu verwendenden Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe
 
-  - - grundlegende Fertigkeiten in der Werkstoffbearbeitung wie Messen, Anreißen, Feilen, Sägen, Bohren, Senken, Gewindeschneiden, Nieten, Richten, Biegen, Löten, Schweißen, Kleben, maschinelles Gewindeschneiden, einfaches Drehen und Fräsen
+- - grundlegende Fertigkeiten in der Werkstoffbearbeitung wie Messen, Anreißen, Feilen, Sägen, Bohren, Senken, Gewindeschneiden, Nieten, Richten, Biegen, Löten, Schweißen, Kleben, maschinelles Gewindeschneiden, einfaches Drehen und Fräsen
 
-  - - Zurichten, Anschließen und Verlegen von Leitungen
+- - Zurichten, Anschließen und Verlegen von Leitungen
 
-  - - Herstellen von elektrischen Verbindungen
+- - Herstellen von elektrischen Verbindungen
 
-  - - Handhaben von Mess- und Prüfgeräten
+- - Handhaben von Mess- und Prüfgeräten
 
-  - - Anfertigung einfacher Baugruppen
+- - Anfertigung einfacher Baugruppen
 
-  - - Einsatz von CAD und CAM Systemen
+- - Einsatz von CAD und CAM Systemen
 
-  - - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik
+- - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik
 
-  - - Anfertigen von Mess- und Übernahmeprotokollen
+- - Anfertigen von Mess- und Übernahmeprotokollen
 
-  - - Grundkenntnisse über Herstellung und Reparatur von Leiterplatten
+- - Grundkenntnisse über Herstellung und Reparatur von Leiterplatten
 
-  - - Kenntnisse über SMD Technik
+- - Kenntnisse über SMD Technik
 
-  - - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
 
-  - - Grundkenntnisse des Qualitätsmanagements
+- - Grundkenntnisse des Qualitätsmanagements
 
-  - - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
 
-- 6. Klasse:
+### 6. Klasse:
 
-  - - Grundkenntnisse der Projektarbeit
+- - Grundkenntnisse der Projektarbeit
 
-  - - Anfertigung von Abschirmungen
+- - Anfertigung von Abschirmungen
 
-  - - Anfertigung von Prüfeinrichtungen
+- - Anfertigung von Prüfeinrichtungen
 
-  - - Messen von elektrischen und berufstypischen nichtelektrischen Größen
+- - Messen von elektrischen und berufstypischen nichtelektrischen Größen
 
-  - - Anfertigen, Lesen und Interpretieren von Montage-, Fertigungs-, Schalt-, Anschluss- und Stromlaufplänen sowie Schaltzeitdiagrammen
+- - Anfertigen, Lesen und Interpretieren von Montage-, Fertigungs-, Schalt-, Anschluss- und Stromlaufplänen sowie Schaltzeitdiagrammen
 
-  - - Kenntnisse der Bauelemente in Analog- und Digitaltechnik
+- - Kenntnisse der Bauelemente in Analog- und Digitaltechnik
 
-  - - Zusammenbauen, Justieren und Reparieren von elektromechanischen Bauelementen
+- - Zusammenbauen, Justieren und Reparieren von elektromechanischen Bauelementen
 
-  - - Herstellen, Inbetriebnahme und Reparatur analoger und digitaler Schaltungen
+- - Herstellen, Inbetriebnahme und Reparatur analoger und digitaler Schaltungen
 
-  - - technische Kenntnis und Handhabung von PCs
+- - technische Kenntnis und Handhabung von PCs
 
-  - - Grundkenntnisse über SPS
+- - Grundkenntnisse über SPS
 
-  - - Interpretation von Schaltungs- und Bauteilapplikationen
+- - Interpretation von Schaltungs- und Bauteilapplikationen
 
-  - - Anwendung von Simulationen im Analog- und Digitalbereich
+- - Anwendung von Simulationen im Analog- und Digitalbereich
 
-  - - Messungen mit dem Oszilloskop
+- - Messungen mit dem Oszilloskop
 
-  - - Grundlagen der Mikrokontrollerprogrammierung
+- - Grundlagen der Mikrokontrollerprogrammierung
 
-  - - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
 
-  - - Kenntnisse und Anwendung des Qualitätsmanagements
+- - Kenntnisse und Anwendung des Qualitätsmanagements
 
-  - - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
 
-- 7. Klasse:
+### 7. Klasse:
 
-  - - Anwendungen von Abschirmungen und EMV Messungen
+- - Anwendungen von Abschirmungen und EMV Messungen
 
-  - - Anfertigen von Prüfeinrichtungen
+- - Anfertigen von Prüfeinrichtungen
 
-  - - Leistungsmesstechnik
+- - Leistungsmesstechnik
 
-  - - Anfertigen, Inbetriebnahme und Reparatur von analogen und digitalen Schaltungen mit komplexen Halbleiterbauelementen
+- - Anfertigen, Inbetriebnahme und Reparatur von analogen und digitalen Schaltungen mit komplexen Halbleiterbauelementen
 
-  - - Projektarbeiten mit Mikrokontrollern
+- - Projektarbeiten mit Mikrokontrollern
 
-  - - systematisches Aufsuchen von Störungen an elektrischen und elektromechanischen Geräten
+- - systematisches Aufsuchen von Störungen an elektrischen und elektromechanischen Geräten
 
-  - - Anwendung der elektrischen Messtechnik, Steuerungstechnik und Regeltechnik
+- - Anwendung der elektrischen Messtechnik, Steuerungstechnik und Regeltechnik
 
-  - - Anwendung von Sensoren und Aktoren
+- - Anwendung von Sensoren und Aktoren
 
-  - - EMV und ESV Messungen
+- - EMV und ESV Messungen
 
-  - - Sicherheitsmessungen an elektrischen Anlagen
+- - Sicherheitsmessungen an elektrischen Anlagen
 
-  - - Programmierung von SPS und Regelanlagen
+- - Programmierung von SPS und Regelanlagen
 
-  - - Programmieren von Kontrollern in strukturierter Sprache
+- - Programmieren von Kontrollern in strukturierter Sprache
 
-  - - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
 
-  - - Kenntnisse und Anwendung des Qualitätsmanagements
+- - Kenntnisse und Anwendung des Qualitätsmanagements
 
-  - - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
 
-- 8. Klasse:
+### 8. Klasse:
 
-  - - einfache Schaltungsentwicklung
+- - einfache Schaltungsentwicklung
 
-  - - Testaufbau für die Hausarbeit im Technikerprojekt
+- - Testaufbau für die Hausarbeit im Technikerprojekt
 
-  - - strukturiertes Programmieren von SPS, Regelanlagen und Kontrollerschaltungen
+- - strukturiertes Programmieren von SPS, Regelanlagen und Kontrollerschaltungen
 
-  - - Arbeitsvorbereitung für das Technikerprojekt
+- - Arbeitsvorbereitung für das Technikerprojekt
 
-  - - Fertigung des Technikerprojektes nach der Hausarbeit
+- - Fertigung des Technikerprojektes nach der Hausarbeit
 
-  - - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
 
-  - - Kenntnisse und Anwendung des Qualitätsmanagements
+- - Kenntnisse und Anwendung des Qualitätsmanagements
 
-  - - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
 
-FACHKUNDE
+### FACHKUNDE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele erreichen:
 
@@ -764,7 +642,7 @@ Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele e
 
 - - einfache Problemlösungen strukturieren und mit Hilfe der Informatik verwirklichen können
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Praxisbezogenheit und die Anwendbarkeit im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung. Mittels Fachrechenübungen und Computersimulationen von diversen Schaltungen ist ein Praxisbezug herzustellen. Besonderes Augenmerk ist auf den Stand der Technik in der Elektronik zu legen. Die Schülerinnen und Schüler sind daher anzuhalten, sich durch eigene Recherchen mit Hilfe der Informationstechnologie einen guten Überblick zu verschaffen und auf dem neuesten Stand zu bleiben. Dazu haben die Schülerinnen und Schüler pro Semester mindestens über ein Thema ein Referat auszuarbeiten.
 
@@ -772,95 +650,95 @@ Bei der Umsetzung der Lehrziele muss auf alle Lerntypen Rücksicht genommen werd
 
 In der 5. bis 8. Klasse sind vier Schularbeiten (je Semester zwei zweistündige Schularbeiten) durchzuführen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. Klasse:
+### 5. Klasse:
 
-  - - Grundlagen der Gleichstromtechnik
+- - Grundlagen der Gleichstromtechnik
 
-  - - Grundlagen der Wechselstromtechnik
+- - Grundlagen der Wechselstromtechnik
 
-  - - Sicherheitsmaßnahmen gegen elektrische Unfälle
+- - Sicherheitsmaßnahmen gegen elektrische Unfälle
 
-  - - passive Bauelemente in der Elektronik
+- - passive Bauelemente in der Elektronik
 
-  - - Grundlagen der EMV und ESV
+- - Grundlagen der EMV und ESV
 
-  - - Grundlagen der Digitaltechnik
+- - Grundlagen der Digitaltechnik
 
-  - - Logikfamilien
+- - Logikfamilien
 
-- 6. Klasse:
+### 6. Klasse:
 
-  - - physikalische Grundlagen der Halbleiter
+- - physikalische Grundlagen der Halbleiter
 
-  - - Halbleiterbauelemente und deren Einsatz
+- - Halbleiterbauelemente und deren Einsatz
 
-  - - Übertragungsparameter diverser Schaltungen und Leitungen
+- - Übertragungsparameter diverser Schaltungen und Leitungen
 
-  - - CE-Zeichen, Qualitätsmanagement
+- - CE-Zeichen, Qualitätsmanagement
 
-  - - Grundschaltungen von Operationsverstärkern und deren Anwendung
+- - Grundschaltungen von Operationsverstärkern und deren Anwendung
 
-  - - Grundlagen Mikrokontroller
+- - Grundlagen Mikrokontroller
 
-  - - Schaltungsanalyse
+- - Schaltungsanalyse
 
-- 7. Klasse:
+### 7. Klasse:
 
-  - - Steuerungs- und Regelungstechnik mit Sensoren und Aktoren
+- - Steuerungs- und Regelungstechnik mit Sensoren und Aktoren
 
-  - - Schnittstellentechnik
+- - Schnittstellentechnik
 
-  - - PC Hardware und Konfiguration
+- - PC Hardware und Konfiguration
 
-  - - Netzwerktechnik
+- - Netzwerktechnik
 
-  - - BUS-Systeme
+- - BUS-Systeme
 
-  - - OSI 7 Schichtmodell
+- - OSI 7 Schichtmodell
 
-  - - DA und AD Wandler
+- - DA und AD Wandler
 
-  - - Schaltungen mit Mikrokontroller in Schaltungstechnik
+- - Schaltungen mit Mikrokontroller in Schaltungstechnik
 
-- 8. Klasse:
+### 8. Klasse:
 
-  - - Mehrfachausnützung von Leitungen und Kanälen
+- - Mehrfachausnützung von Leitungen und Kanälen
 
-  - - Netzwerktechnik
+- - Netzwerktechnik
 
-  - - Protokolle, Betriebssysteme
+- - Protokolle, Betriebssysteme
 
-  - - Auffrischung der Grundlagen aus dem Stoff der 5. und 6. Klasse
+- - Auffrischung der Grundlagen aus dem Stoff der 5. und 6. Klasse
 
-  - - Auffrischung des Stoffes aus der 7. Klasse
+- - Auffrischung des Stoffes aus der 7. Klasse
 
-KONSTRUKTIONSLEHRE
+## KONSTRUKTIONSLEHRE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Ziel des Unterrichts ist die normgerechte Erstellung einfacher technischer Zeichnungen mit einem CAD Programm. Die Schülerinnen und Schüler sollen dabei die Möglichkeiten der mechanischen Verbindungen und Oberflächenbehandlungen kennen lernen. Sie sollen bei der Konstruktion auf die Materialeigenschaften in Bezug auf Festigkeit, Leitwert und elektrische bzw. magnetische Schirmwirkung eingehen können.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Vielseitigkeit der Methoden, die Häufigkeit der Anwendungen in der Praxis sowie die vorhandene Werkstoffe und CAD-Programme sind die wichtigsten Kriterien für die Unterrichtsgestaltung. Es ist darauf zu achten, dass die Schülerinnen und Schüler selbstständig lernen auch mit anderen CAD-Programmen umzugehen. Die Schülerinnen und Schüler sind zu befähigen mit Hilfe von normierten Materialeigenschaften auch zukünftige neue Materialien für elektronische Geräte einsetzen und entsprechende Bearbeitungsmöglichkeiten veranlassen zu können. In diesem Zusammenhang ist es wichtig die Lehrinhalte dem Stand der Technik anzupassen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. Klasse:
+### 5. Klasse:
 
-  - - Einführung 3D-CAD
+- - Einführung 3D-CAD
 
-  - - Materialeigenschaften für den Einsatz in elektronischen Geräten
+- - Materialeigenschaften für den Einsatz in elektronischen Geräten
 
-  - - mechanische Bearbeitungsmöglichkeiten
+- - mechanische Bearbeitungsmöglichkeiten
 
 ## bb) MECHATRONIK
 
-WERKSTÄTTE
+## WERKSTÄTTE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Werkstättenunterricht hat folgende Ziele:
 
@@ -890,11 +768,9 @@ Der Werkstättenunterricht hat folgende Ziele:
 
 - - praktische Übungen zur Festigung fachtheoretischer und fachpraktischer Kenntnisse
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
-Die Lehrerinnen und Lehrer haben folgende fachdidaktischen
-
-Anliegen und Erfordernisse zu berücksichtigen:
+Die Lehrerinnen und Lehrer haben folgende fachdidaktischen Anliegen und Erfordernisse zu berücksichtigen:
 
 - - allmähliche Anhebung des Schwierigkeitsgrades
 
@@ -918,31 +794,31 @@ Anliegen und Erfordernisse zu berücksichtigen:
 
 - - praxisnahe und zeitgemäße Aufgabenstellungen sind entsprechend den fachtheoretischen und fachpraktischen Kenntnissen unter Verwendung moderner Unterrichtsmittel zur Erarbeitung und anschaulichen Darstellung von Zusammenhängen anzuwenden
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. Klasse:
+### 5. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
-  - - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften
+- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften
 
-  - - Ordnung am Arbeitsplatz
+- - Ordnung am Arbeitsplatz
 
-  - - Messen und Feilen
+- - Messen und Feilen
 
-  - - Anreißen, Körnen, Zentrieren, Bohren, Senken, Reiben, Gewindeschneiden
+- - Anreißen, Körnen, Zentrieren, Bohren, Senken, Reiben, Gewindeschneiden
 
-  - - Biegen, Richten, Treiben, Falzen, Strecken
+- - Biegen, Richten, Treiben, Falzen, Strecken
 
-  - - Schmieden
+- - Schmieden
 
-  - - einfache Dreh- und Fräsarbeiten
+- - einfache Dreh- und Fräsarbeiten
 
-  - - Stoßen
+- - Stoßen
 
-  - - einfache Schleifarbeiten
+- - einfache Schleifarbeiten
 
-Elektronischer Teil
+### Elektronischer Teil
 
 - - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften
 
@@ -954,9 +830,9 @@ Elektronischer Teil
 
 - - Benennen, Zurichten, Verlegen und Anschließen von Leitungen
 
-  - 6. Klasse:
+### 6. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
 - - einfaches Härten, Härteprüfung
 
@@ -964,19 +840,19 @@ Mechanischer Teil
 
 - - Elektroschweißen:
 
-- - Bedienung und Durchführung gängiger Schweißtechnologien
+  - - Bedienung und Durchführung gängiger Schweißtechnologien
 
-- - Ausführung verschiedener Schweißtechniken
+  - - Ausführung verschiedener Schweißtechniken
 
-- - Herstellen gängiger Nahtarten
+  - - Herstellen gängiger Nahtarten
 
-- - Schweißen von Stahl, Gusseisen und NE - Metallen
+  - - Schweißen von Stahl, Gusseisen und NE - Metallen
 
 - - Autogenschweißen:
 
-- - Einhalten der Sicherheitsvorschriften
+  - - Einhalten der Sicherheitsvorschriften
 
-- - Anwenden verschiedener Schweißtechniken und Nahtarten
+  - - Anwenden verschiedener Schweißtechniken und Nahtarten
 
 - - Brennschneiden von Hand und mittels Brennschneidgeräten
 
@@ -1000,41 +876,41 @@ Mechanischer Teil
 
 - - Stahlbau: Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten
 
-  - 7. Klasse:
+### 7. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
 - - Drehen:
 
-- - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Supportschleifer, Plan- und Aufspannscheibe
+  - - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Supportschleifer, Plan- und Aufspannscheibe
 
-- - Drehen genauer Passungen
+  - - Drehen genauer Passungen
 
-- - Stoßen von Passfedernabennuten
+  - - Stoßen von Passfedernabennuten
 
-- - Fein- und Außermittigdrehen
+  - - Fein- und Außermittigdrehen
 
-- - ein- und mehrgängige bzw. rechts- und linksgängige metrische und zöllige Gewinde drehen
+  - - ein- und mehrgängige bzw. rechts- und linksgängige metrische und zöllige Gewinde drehen
 
 - - Fräsen:
 
-- - Teilarbeiten
+  - - Teilarbeiten
 
-- - Stoßarbeiten
+  - - Stoßarbeiten
 
-- - Arbeiten mit Zentrikator und Ausdrehapparat
+  - - Arbeiten mit Zentrikator und Ausdrehapparat
 
-- - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
+  - - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
 
 - - CNC - Technik:
 
-- - Maschinenbedienung
+  - - Maschinenbedienung
 
-- - Vermessen von Werkzeug und Werkstück
+  - - Vermessen von Werkzeug und Werkstück
 
-- - Betriebsarten
+  - - Betriebsarten
 
-- - Programmierung einfacher Drehteile und 2 D - Frästeile
+  - - Programmierung einfacher Drehteile und 2 D - Frästeile
 
 - - Herstellen einfacher Schnittwerkzeuge
 
@@ -1042,7 +918,7 @@ Mechanischer Teil
 
 - - Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad
 
-Automatisierung
+### Automatisierung
 
 - - Steuer- und Regeltechnik
 
@@ -1050,7 +926,7 @@ Automatisierung
 
 - - Aufbau und Simulation pneumatischer, elektropneumatischer und SPS - Steuerungen
 
-Elektronischer Teil
+### Elektronischer Teil
 
 - - Ansteuerung elektromechanischer Bauelemente
 
@@ -1066,9 +942,9 @@ Elektronischer Teil
 
 - - Kennenlernen von Steuer- und Regelkreisen
 
-  - 8. Klasse:
+### 8. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
 - - Perfektion der Arbeitstechniken an konventionellen und CNC - gesteuerten Werkzeugmaschinen
 
@@ -1080,23 +956,23 @@ Mechanischer Teil
 
 - - am Ende der 8. Klasse: zweiwöchige praktische Klausur - Herstellung des Werkstückes des Technikerprojektes
 
-Automatisierung
+### Automatisierung
 
 - - Aufbau und Funktion von elektropneumatischen Steuerungen; analoge und digitale Steuerungstechnik
 
 - - Messtechnik: angewandte Labor - Messtechnik
 
-- - Arbeitsvorbereitung: PC - unterstützte Auftragsbearbeitung, Voru. Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
+- - Arbeitsvorbereitung: PC - unterstützte Auftragsbearbeitung, Vor- u. Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
 
-Elektronischer Teil
+### Elektronischer Teil
 
 - - Übungen an Maschinen und Geräten
 
 - - am Ende der 8. Klasse: zweiwöchige praktische Klausur - Herstellung eines komplexen Werkstückes (Technikerprojekt)
 
-FACHKUNDE
+## FACHKUNDE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
 
@@ -1106,7 +982,7 @@ Sie sollen Wissen über Qualitätsmanagement sowie über die berufseinschlägige
 
 Die Schülerinnen und Schüler sollen aufbauendes Grundlagenwissen in den Grundbeziehungen der einzelnen Teilbereiche an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 - - in Teilbereichen ist blockweiser Unterricht durchzuführen
 
@@ -1118,19 +994,19 @@ Didaktische Grundsätze:
 
 - - fachspezifische, mathematische Grundlagen sind an ausgewählten Unterrichtsbeispielen anzuwenden
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. Klasse:
+### 5. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
-  - - Messtechnik
+- - Messtechnik
 
   - - Grundlagen der Längen- und Winkelmessung
 
   - - Toleranzsysteme
 
-  - - Fertigungstechnik
+- - Fertigungstechnik
 
   - - maschinelle spanabhebende Bearbeitung: Bohren, Reiben, Gewindeschneiden, Fräsen, Stoßen, Drehen
 
@@ -1140,11 +1016,11 @@ Mechanischer Teil
 
   - - Grundlagen der händischen spanlosen Bearbeitung: Schmieden, Löten
 
-  - - Maschinenelemente
+- - Maschinenelemente
 
   - - Gewinde, Schrauben, Muttern, Sicherungselemente, Stifte, Bolzen, Nieten
 
-  - - Werkstoffkunde
+- - Werkstoffkunde
 
   - - Herstellung, Verarbeitung und Normung von Stahl
 
@@ -1154,39 +1030,39 @@ Mechanischer Teil
 
   - - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
 
-Elektronischer Teil
+### Elektronischer Teil
 
 - - elektronische Grundgrößen
 
-- - Ladung, Spannung, elektrischer Strom, elektrischer Widerstand, Ohmsches Gesetz, Widerstand und Temperatur, Stromdichte, einfache passive Bauteile
+  - - Ladung, Spannung, elektrischer Strom, elektrischer Widerstand, Ohmsches Gesetz, Widerstand und Temperatur, Stromdichte, einfache passive Bauteile
 
 - - Grundschaltungen
 
-- - Reihenschaltung, Parallelschaltung, gemischte Schaltungen, Spannungsteiler, Messbereichserweiterung bei Spannungs- und Strommessern
+  - - Reihenschaltung, Parallelschaltung, gemischte Schaltungen, Spannungsteiler, Messbereichserweiterung bei Spannungs- und Strommessern
 
 - - Leistung, Arbeit, Wärme
 
-- - elektrische Leistung, elektrische Arbeit, mechanische Leistung, Wirkungsgrad, Temperatur und Wärme
+  - - elektrische Leistung, elektrische Arbeit, mechanische Leistung, Wirkungsgrad, Temperatur und Wärme
 
 - - Spannungserzeuger
 
-- - Arten der Spannungserzeugung, belasteter Spannungserzeuger, Anpassung, Schaltung von Spannungserzeugern
+  - - Arten der Spannungserzeugung, belasteter Spannungserzeuger, Anpassung, Schaltung von Spannungserzeugern
 
 - - Wechselstromtechnik
 
-- - Wechselspannung, Wechselstrom
+  - - Wechselspannung, Wechselstrom
 
 - - Spannung und elektrisches Feld
 
-- - Kondensator, Kondensator im Gleichstromkreis, Kondensator im Wechselstromkreis
+  - - Kondensator, Kondensator im Gleichstromkreis, Kondensator im Wechselstromkreis
 
 - - Digitaltechnik
 
-- - Grundlagen der Schaltalgebra, Grundschaltungen, Binärcode, BCD-Code
+  - - Grundlagen der Schaltalgebra, Grundschaltungen, Binärcode, BCD-Code
 
-  - 6. Klasse:
+### 6. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
 - - Messtechnik
 
@@ -1236,7 +1112,7 @@ allgemeine Prüfverfahren
 
   - - Sinuslineal
 
-Elektronischer Teil
+### Elektronischer Teil
 
 - - Bauteile
 
@@ -1248,9 +1124,9 @@ Elektronischer Teil
 
   - - Analysieren von einfachen analogen und digitalen Schaltungen
 
-    - 7. Klasse:
+### 7. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
 - - Fertigungstechnik
 
@@ -1270,15 +1146,15 @@ Mechanischer Teil
 
   - - Sondergetriebe
 
-  - - Mechanik und Festigkeitslehre
+- - Mechanik und Festigkeitslehre
 
   - - Grundlagen der Festigkeitslehre
 
   - - Zug, Druck, Biegung, Torsion, Abscherung
 
-    - 8. Klasse:
+### 8. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
 - - Fertigungstechnik
 
@@ -1288,15 +1164,15 @@ Mechanischer Teil
 
 - - Wiederholung des gesamten Stoffgebietes und Vorbereitung zur Klausur
 
-KONSTRUKTIONSLEHRE
+## KONSTRUKTIONSLEHRE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Ziel des Unterrichts ist der Erwerb von Fähigkeiten und Kenntnissen zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD - Systemen bereits ab der 5. Klasse.
 
 Die Schülerinnen und Schüler sollen anhand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen können.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 - - projektartige Aufgabenstellungen mit bereichs- und fächerübergreifenden Themenstellungen und systematischer Darstellung sind an die Schülerinnen und Schüler zu richten
 
@@ -1304,149 +1180,189 @@ Didaktische Grundsätze:
 
 - - in der 5. bis 7. Klasse sind vier Schularbeiten (je Semester zwei zweistündige Schularbeiten) durchzuführen; in der 8. Klasse ist ein Technikerprojekt im Zeitausmaß von maximal 80 Stunden durchzuführen
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. Klasse:
+### 5. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
-  - - Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe
+- - Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe
 
-  - - Normalansicht und axonometrische Darstellungsarten
+- - Normalansicht und axonometrische Darstellungsarten
 
-  - - Skizzieren von Modellen
+- - Skizzieren von Modellen
 
-  - - Schnittdarstellungen
+- - Schnittdarstellungen
 
-  - - vereinfachte bzw. sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubverbindungen
+- - vereinfachte bzw. sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubverbindungen
 
-  - - Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken
+- - Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken
 
-  - - Toleranzsysteme und ihre Anwendung
+- - Toleranzsysteme und ihre Anwendung
 
-  - - Oberflächenangaben
+- - Oberflächenangaben
 
-  - - Konstruktion und Darstellung von Durchdringungen und Verschneidungen
+- - Konstruktion und Darstellung von Durchdringungen und Verschneidungen
 
-  - - Zeichnen von gebogenen bzw. abgewinkelten Blechteilen
+- - Zeichnen von gebogenen bzw. abgewinkelten Blechteilen
 
-  - - CAD - Technik
+- - CAD - Technik
 
-    - - Systemaufbau und Systemhandhabung, Datensicherung
+  - - Systemaufbau und Systemhandhabung, Datensicherung
 
-    - - grundlegende Zeichnungsmethoden
+  - - grundlegende Zeichnungsmethoden
 
-    - - Schraffieren und Bemaßen von Werkstücken
+  - - Schraffieren und Bemaßen von Werkstücken
 
-    - - Zeichnungstext und Stückliste
+  - - Zeichnungstext und Stückliste
 
-    - - Editieren von Zeichnungen und Texten
+  - - Editieren von Zeichnungen und Texten
 
-    - - Handhabung von Ausgabegeräten
+  - - Handhabung von Ausgabegeräten
 
-- 6. Klasse:
+### 6. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
-  - - Angaben zur Wärme- und Oberflächenbehandlung
+- - Angaben zur Wärme- und Oberflächenbehandlung
 
-  - - Textangaben in Zeichnungen
+- - Textangaben in Zeichnungen
 
-  - - Angaben von Form- und Lagetoleranzen
+- - Angaben von Form- und Lagetoleranzen
 
-  - - Tolerierung von Werkstücken
+- - Tolerierung von Werkstücken
 
-  - - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, Zahnräder- und Getrieben, Ketten, Kettenräder und -trieben, Riemen, Riemenscheiben und -trieben, Wälzlager, inklusive sinnbildlicher Darstellung, Gleitlagern, Seilrollen, Dichtungen
+- - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, Zahnräder- und Getrieben, Ketten, Kettenräder und -trieben, Riemen, Riemenscheiben und -trieben, Wälzlager, inklusive sinnbildlicher Darstellung, Gleitlagern, Seilrollen, Dichtungen
+
+- - 3 D - Zeichentechniken
+
+### 7. Klasse:
+
+### Mechanischer Teil
+
+- - Darstellung und Bemaßung von CNC - Dreh- und Fräswerkstücken
+
+- - Konstruktion einfacher
+
+  - - Schnitt- und Biegewerkzeuge
+
+  - - Schweiß- und Spannvorrichtungen
+
+  - - Kupplungen
+
+- - isometrische Darstellung von Rohrleitungsinstallationen
+
+- - Darstellung einfacher pneumatischer und elektrischer Schaltungen
+
+- - CAD - Technik
+
+  - - komplexe Konstruktionsaufgaben
 
   - - 3 D - Zeichentechniken
 
-- 7. Klasse:
+### 8. Klasse:
 
-Mechanischer Teil
+### Mechanischer Teil
 
-  - - Darstellung und Bemaßung von CNC - Dreh- und Fräswerkstücken
+- - Grundlagen der Projektorganisation
 
-  - - Konstruktion einfacher
+- - Systematik und Teamarbeit in der Konstruktionstechnik
 
-    - - Schnitt- und Biegewerkzeuge
+- - fertigungsbezogene Konstruktionen
 
-    - - Schweiß- und Spannvorrichtungen
+- - Erarbeiten und Konstruieren des Technikerprojektes
 
-    - - Kupplungen
+  - - Auswahl des Werkstückes
 
-  - - isometrische Darstellung von Rohrleitungsinstallationen
+  - - Erstellen der Zusammenstellungszeichnung mit Stückliste
 
-  - - Darstellung einfacher pneumatischer und elektrischer Schaltungen
-
-  - - CAD - Technik
-
-    - - komplexe Konstruktionsaufgaben
-
-    - - 3 D - Zeichentechniken
-
-- 8. Klasse:
-
-Mechanischer Teil
-
-  - - Grundlagen der Projektorganisation
-
-  - - Systematik und Teamarbeit in der Konstruktionstechnik
-
-  - - fertigungsbezogene Konstruktionen
-
-  - - Erarbeiten und Konstruieren des Technikerprojektes
-
-    - - Auswahl des Werkstückes
-
-    - - Erstellen der Zusammenstellungszeichnung mit Stückliste
-
-    - - Erstellen der Einzelteilzeichnungen
+  - - Erstellen der Einzelteilzeichnungen
 
 ## cc) TISCHLEREI
 
-WERKSTÄTTE
+## WERKSTÄTTE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schüler sollen die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instand halten können. Sie sollen die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen. Die Schüler sollen facheinschlägige Erzeugnisse herstellen können. Auch alte Handwerkstechniken aus den verschiedenen Stilepochen sollen die Schüler kennenlernen. Sie sollen die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache beschreiben und erklären können sowie die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. K l a s s e (11 Wochenstunden):
+5. Klasse:
 
-Kenntnisse und Anwendung der Sicherheitsvorschriften. Handhabung und Instandhaltung der Werkzeuge und Geräte. Führung eines Werkstattberichtsheftes. Grundkenntnisse in der Auswahl und Lagerung der Werk- und Hilfsstoffe. Anfertigung der entsprechenden Zeichnung nach ÖNORM und Brettaufriß. Holzliste oder Stückliste anfertigen. Herstellung von Holzverbindungen anhand von vorgegebenen Werkstücken (Truhe; Schlitzrahmen, Falzrahmen, Nutrahmen usw.), wobei hauptsächlich kleinere Massivholzmöbel in Frage kommen. Einfache Oberflächenbehandlung (beizen, wachsen, lackieren usw.).
+Kenntnisse und Anwendung der Sicherheitsvorschriften. Handhabung und Instandhaltung der Werkzeuge und Geräte. Führung eines Werkstattberichtsheftes. Grundkenntnisse in der Auswahl und Lagerung der Werk- und Hilfsstoffe.
 
-- 6. K l a s s e (11 Wochenstunden):
+Anfertigung der entsprechenden Zeichnung nach ÖNORM und Brettaufriß. Holzliste oder Stückliste anfertigen.
 
-Anfertigung von einfachen Einrichtungsgegenständen:
+Herstellung von Holzverbindungen anhand von vorgegebenen Werkstücken (Truhe; Schlitzrahmen, Falzrahmen, Nutrahmen usw.), wobei hauptsächlich kleinere Massivholzmöbel in Frage kommen. Einfache Oberflächenbehandlung (beizen, wachsen, lackieren usw.).
 
-Betten, Tische, Bänke, Küchenmöbel usw. Möbel einfacher Art aus Massivholz, einfache Fenster und Türen. Anfertigung von Brettaufrissen. Schärfen aller in der Werkstätte anfallenden Werkzeuge, Schärf- und Wartungsdienst. Anfertigung von Einlagebrettern (Kreissäge), einschneiden. Klotz (Bandsäge) usw. Oberflächenbehandlung mit verschiedenen Beizen und Lacken.
+6. Klasse:
 
-- 7. K l a s s e (15 Wochenstunden):
+Anfertigung von einfachen Einrichtungsgegenständen: Betten, Tische, Bänke, Küchenmöbel usw.
 
-Anfertigung von furnierten Einrichtungsgegenständen, zB Internatskästen, Anrichten, Schreibtische, Kommoden usw. Küchenmöbel in Kunststoffplatten. Tische schwieriger Bauart, Stühle. Verbundfenster, Türen, einfache Treppen. Zeichnen der Brettaufrisse. Rationelles und unfallfreies Arbeiten an den Maschinen.
+Möbel einfacher Art aus Massivholz, einfache Fenster und Türen.
 
-Oberflächenbehandlung: die verschiedenen Beiztechniken (Wasser-, Spiritus-, Spritz-, Strukturund Positivbeizen). Schellack, Nitrolack, SH-Lack, DD-Lack usw.
+Anfertigung von Brettaufrissen.
 
-- 8. K l a s s e (16 Wochenstunden):
+Schärfen aller in der Werkstätte anfallenden Werkzeuge, Schärf- und Wartungsdienst.
 
-Sicheres, selbständiges, unfallfreies Arbeiten an allen Maschinen. Beherrschung aller wesentlichen in der Tischlerei vorkommenden Arbeitstechniken. Entwurf- und Detailzeichnung, Brettaufriß. Alle Arten von Oberflächenbehandlung. Der Zeitfaktor soll bei allen Arbeiten berücksichtigt werden. Anfertigen des Lehrabschlußstückes (Gesellenstück).
+Anfertigung von Einlagebrettern (Kreissäge), einschneiden. Klotz (Bandsäge) usw.
 
-Didaktische Grundsätze:
+Oberflächenbehandlung mit verschiedenen Beizen und Lacken.
 
-Einführung in die Handhabung der Werkzeuge und Ausführung verschiedener einfacher Konstruktionen in Verbindung mit der Konstruktionslehre und unter Einbindung des Lehrstoffes aus dem Unterrichtsgegenstand ,Fachkunde`. Die Arbeitsvorgänge und der konstruktive Aufbau der Werkstücke sollen im Werkstättenberichtsheft in exakter Fachsprache und in Verbindung von technischen Skizzen und Zeichnungen protokolliert werden. Einführung und Ausbildung des Schülers im Werkstättenriß (Brettriß). Besonderes Augenmerk ist in allen Unterrichtsstufen auf die Unterweisung in der Unfallverhütung zu legen. Besonders anzustreben ist, daß die Schüler in den fachtheoretischen Fächern (Konstruktionslehre, Fachkunde) den jeweiligen Auftrag für die Werkstätte mitentwickeln und anschließend selbst bauen können. In diesem Fall wird den Schülern besonders klar, wie wichtig das Zusammenwirken von Theorie und Praxis ist; andererseits aber auch, wie schwierig es ist, die richtigen Voraussetzungen zu erstellen, um Funktion, Form und Wirtschaftlichkeit in Einklang zu bringen.
+7. Klasse:
+
+Anfertigung von furnierten Einrichtungsgegenständen, zB Internatskästen, Anrichten, Schreibtische, Kommoden usw.
+
+Küchenmöbel in Kunststoffplatten.
+
+Tische schwieriger Bauart, Stühle.
+
+Verbundfenster, Türen, einfache Treppen.
+
+Zeichnen der Brettaufrisse.
+
+Rationelles und unfallfreies Arbeiten an den Maschinen.
+
+Oberflächenbehandlung: die verschiedenen Beiztechniken (Wasser-, Spiritus-, Spritz-, Struktur- und Positivbeizen). Schellack, Nitrolack, SH-Lack, DD-Lack usw.
+
+8. Klasse:
+
+Sicheres, selbständiges, unfallfreies Arbeiten an allen Maschinen. Beherrschung aller wesentlichen in der Tischlerei vorkommenden Arbeitstechniken.
+
+Entwurf- und Detailzeichnung, Brettaufriß.
+
+Alle Arten von Oberflächenbehandlung.
+
+Der Zeitfaktor soll bei allen Arbeiten berücksichtigt werden.
+
+Anfertigen des Lehrabschlußstückes (Gesellenstück).
+
+### Didaktische Grundsätze:
+
+Einführung in die Handhabung der Werkzeuge und Ausführung verschiedener einfacher Konstruktionen in Verbindung mit der Konstruktionslehre und unter Einbindung des Lehrstoffes aus dem Unterrichtsgegenstand,Fachkunde`.
+
+Die Arbeitsvorgänge und der konstruktive Aufbau der Werkstücke sollen im Werkstättenberichtsheft in exakter Fachsprache und in Verbindung von technischen Skizzen und Zeichnungen protokolliert werden. Einführung und Ausbildung des Schülers im Werkstättenriß (Brettriß).
+
+Besonderes Augenmerk ist in allen Unterrichtsstufen auf die Unterweisung in der Unfallverhütung zu legen.
+
+Besonders anzustreben ist, daß die Schüler in den fachtheoretischen Fächern (Konstruktionslehre, Fachkunde) den jeweiligen Auftrag für die Werkstätte mitentwickeln und anschließend selbst bauen können. In diesem Fall wird den Schülern besonders klar, wie wichtig das Zusammenwirken von Theorie und Praxis ist; andererseits aber auch, wie schwierig es ist, die richtigen Voraussetzungen zu erstellen, um Funktion, Form und Wirtschaftlichkeit in Einklang zu bringen.
 
 ## FACHKUNDE
 
 ### Bildungs- und Lehraufgabe:
 
-Kenntnis der Hand- und Gemeinschaftswerkzeuge, Maschinen und Betriebsmittel. Eigenschaften und Behandlung der facheinschlägigen Werkund Hilfsstoffe. Kenntnis der Halbfabrikate.
+Kenntnis der Hand- und Gemeinschaftswerkzeuge, Maschinen und Betriebsmittel. Eigenschaften und Behandlung der facheinschlägigen Werk- und Hilfsstoffe. Kenntnis der Halbfabrikate.
 
-- 5. K l a s s e (2 Wochenstunden): Lehrstoff:
+5. Klasse: Lehrstoff:
 
-Einfache Handwerkzeuge, Kleinmaschinen und Geräte, Unfall- und Brandverhütung, Werkstättenräume. Vorkommen, Gewinnung und Eigenschaften des Holzes. Normungen im Holzhandel. Lagerung und Trocknung. Hilfsstoffe der Holzbearbeitung, zB Leime, Nägel, Schrauben usw.
+Einfache Handwerkzeuge, Kleinmaschinen und Geräte, Unfall- und Brandverhütung, Werkstättenräume.
 
-- 6. K l a s s e (2 Wochenstunden):
+Vorkommen, Gewinnung und Eigenschaften des Holzes. Normungen im Holzhandel. Lagerung und Trocknung.
+
+Hilfsstoffe der Holzbearbeitung, zB Leime, Nägel, Schrauben usw.
+
+6. Klasse:
 
 Unfallverhütung und rationelles Arbeiten an den Maschinen. Alle Maschinen in der Reihenfolge des Arbeitsablaufes werden durchgenommen (zB Ablängesäge, Besäumsäge, Kreissäge, Abrichthobelmaschine usw.).
 
