@@ -1,4 +1,4 @@
-Anhang B
+### Anhang B
 
 Probenahme und Probenuntersuchung
 
@@ -30,83 +30,31 @@ Bei in Käfigen gehaltenen Herden sind von sämtlichen Kotbändern, Bandkratzern
 
 Die zu untersuchenden Keime sind auf folgende mikrobiologische Parameter entsprechend den angegebenen Methoden zu untersuchen:
 
-____________________________________________________________________
+| Salmonella Enteritidis | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
 
-Salmonella Enteritidis Kulturversuch nach anerkannten Verfahren
+| Salmonella Typhimurium | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
 
-(validierte ISO/OIE-Methode) ISO 6579
+| Salmonella Gallinarum Pullorum | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) akkreditiertes Labor |
 
-Annex D, akkreditiertes Labor
+| Frischblutschnellagglutination (bei ungeimpften Herden) |
 
-____________________________________________________________________
+| Serumschnellagglutination (bei ungeimpften Herden) |
 
-Salmonella Typhimurium Kulturversuch nach anerkannten Verfahren
+| Salmonella Arizonae | Kulturversuch nach anerkannten Verfahren (validierte ISO/OIE-Methode) ISO 6579 Annex D, akkreditiertes Labor |
 
-(validierte ISO/OIE-Methode) ISO 6579
+| Mycoplasma Gallisepticum | Kulturversuch nach anerkannten Verfahren (validierte Methode) |
 
-Annex D, akkreditiertes Labor
+| Antigennachweis mittels PCR |
 
-____________________________________________________________________
+| Antikörper-ELISA |
 
-Salmonella Gallinarum Kulturversuch nach anerkannten Verfahren
+| Serumschnellagglutination |
 
-Pullorum (validierte ISO/OIE-Methode)
+| Mycoplasma Meleagridis | Kulturversuch nach anerkannten Verfahren (validierte Methode) |
 
-akkreditiertes Labor
+| Antikörper-ELISA |
 
-____________________________________________________________________
-
-Frischblutschnellagglutination (bei
-
-ungeimpften Herden)
-
-____________________________________________________________________
-
-Serumschnellagglutination (bei ungeimpften
-
-Herden)
-
-____________________________________________________________________
-
-Salmonella Arizonae Kulturversuch nach anerkannten Verfahren
-
-(validierte ISO/OIE-Methode) ISO 6579
-
-Annex D, akkreditiertes Labor
-
-____________________________________________________________________
-
-Mycoplasma Kulturversuch nach anerkannten Verfahren
-
-Gallisepticum (validierte Methode)
-
-____________________________________________________________________
-
-Antigennachweis mittels PCR
-
-____________________________________________________________________
-
-Antikörper-ELISA
-
-____________________________________________________________________
-
-Serumschnellagglutination
-
-____________________________________________________________________
-
-Mycoplasma Kulturversuch nach anerkannten Verfahren
-
-Meleagridis (validierte Methode)
-
-____________________________________________________________________
-
-Antikörper-ELISA
-
-____________________________________________________________________
-
-Serumschnellagglutination
-
-____________________________________________________________________
+| Serumschnellagglutination |
 
 - 5. Besondere Bestimmungen für die Untersuchung von Salmonellen
 
@@ -121,3 +69,13 @@ Die Fäkalienproben sind zusammenzulegen und gründlich durchzumischen. Dieser M
   - c) von jedem Positivbefund ist ein Isolat an das Nationale Referenzlabor für Salmonellen zu schicken und nach Kaufmann-White-Schema zu typisieren.
 
   - d) Die im Rahmen der amtlichen Kontrollen isolierten Stämme sind zur späteren Phagotypisierung oder Testung auf Empfindlichkeit gegenüber antimikrobiellen Mitteln nach den üblichen Methoden für Kulturensammlungen zu lagern; dabei ist die Unversehrtheit der Stämme für mindestens zwei Jahre zu gewährleisten.
+
+- 6. Besondere Bestimmungen für die Untersuchungen zum Nachweis von Antibiotika und antimikrobiellen Effekten aus Kotproben bei
+
+amtlichen Probenahmen
+
+Von verschiedenen Stellen der Kotprobe insgesamt 2 g Kot entnehmen und mit Peptonwasser 1:5 verdünnen, im Schüttler gut aufmischen, 30 min zum weiteren Lösen stehen lassen, dann nochmals aufschütteln.
+
+Mit steriler Pinzette 9 mm Filterblättchen in der Kotlösung tränken und auf die Hemmstoffagarplatten laut STAR-Protokoll auflegen.
+
+Analog dem STAR-Protokoll bebrüten, die Interpretation der Hemmzonen richtet sich nach den Werten für die Niere.
