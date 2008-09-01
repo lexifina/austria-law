@@ -1,28 +1,26 @@
-Anlage A/sl
-
-------------
+### Anlage A/sl
 
 ## LEHRPLAN DES BUNDESGYMNASIUMS FÜR SLOWENEN
 
 ## BUNDESGYMNASIUM FÜR SLOWENEN
 
-## (Gymnasium/Realgymnasium)
+### (Gymnasium/Realgymnasium)
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Wie Anlage A.
 
 ## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
 ## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Wie Anlage A.
 
@@ -32,509 +30,323 @@ Wie Anlage A.
 
 ## 1. Unterstufe
 
-(Gymnasium und Realgymnasium)
+### (Gymnasium und Realgymnasium)
 
-- 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-Pflichtgegenstände und verbindliche Übungen:
+### Pflichtgegenstände und verbindliche Übungen:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe | Lehrverpflich-tungsgruppe 3) |
 
-Pflichtgegenstände Klassen und Wochenstunden *1) Summe Lehr-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe 2) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. Unter- ver-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-stufe pflich-
+| Slowenisch | 15-21 | I |
 
-*2) tungs-
+| Deutsch | 15-21 | (I) |
 
-gruppe
+| Lebende Fremdsprache (Englisch) | 9-13 | (I) |
 
-*3)
+| Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 
-____________________________________________________________________
+| Geographie und Wirtschaftskunde | 7-12 | (III) |
 
-Religion ............... 2 2 2 2 8 (III)
+| Mathematik | 13-18 | (II) |
 
-Slowenisch ............. 15-21 I
+| Biologie und Umweltkunde | 7-12 | III |
 
-Deutsch ................ 15-21 (I)
+| Chemie | 2-4 | (III) |
 
-Lebende Fremdsprache
+| Physik | 5-9 | (III) |
 
-(Englisch) ............. 9-13 (I)
+| Musikerziehung | 6-11 | (IVa) |
 
-Geschichte und
+| Bildnerische Erziehung | 7-12 | (IVa) |
 
-Sozialkunde ............ 5-10 (III)
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40101289/image001.png | – | – | 3-6 | IV |
 
-Geographie und
+| Bewegung und Sport | 13-19 | (IVa) |
 
-Wirtschaftskunde ....... 7-12 (III)
+| Verbindliche Übungen |
 
-Mathematik ............. 13-18 (II)
+| Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
 
-Biologie und Umweltkunde 7-12 III
+| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-Chemie ................. 2-4 (III)
+| Gesamtwochenstundenzahl | 30-32 | 30-33 | 30-33 | 31-34 | 123-126 |
 
-Physik ................. 5-9 (III)
-
-Musikerziehung ......... 6-11 (IVa)
-
-Bildnerische Erziehung . 7-12 (IVa)
-
-Technisches Werken *4) . )
-
-Textiles Werken *4) .... ) - - 3-6 IV
-
-Bewegung und Sport ..... 13-19 (IVa)
-
-____________________________________________________________________
-
-Verbindliche Übungen
-
-Berufsorientierung .... - 0-1 0-1 1-2 1-4 *5) III *6)
-
-sonstige .............. 0-1 0-1 0-1 0-1 0-4
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl 30-32 30-33 30-33 31-34 123-126
-
-Freigegenstände und unverbindliche Übungen:
+### Freigegenstände und unverbindliche Übungen:
 
 Wie in Z 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die Bedürfnisse, Interessen, Begabungen und Neigungen der Schülerinnen und Schüler vorgesehen werden können.
 
-Förderunterricht:
+### Förderunterricht:
 
 Wie in Ziffer 2.
 
-____________________________________________________________________
+________________________
 
-*1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage A. *2) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte “Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden (unter Außerachtlassung der für die “Berufsorientierung” vorgesehenen Stundenzahl) vermehrt um die für “Berufsorientierung” vorgesehene Stundenanzahl abweichen. *3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage A.
 
-*4) Als alternativer Pflichtgegenstand.
+2) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte “Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden (unter Außerachtlassung der für die “Berufsorientierung” vorgesehenen Stundenzahl) vermehrt um die für “Berufsorientierung” vorgesehene Stundenanzahl abweichen.
 
-*5) Kann auch geblockt oder integriert in den Unterricht von
+3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-Pflichtgegenständen geführt werden.
+4) Als alternativer Pflichtgegenstand.
 
-*6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-- 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-Pflichtgegenstände und verbindliche Übung:
+### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+### Pflichtgegenstände und verbindliche Übung:
 
-Pflicht- Klassen und Wochenstunden *1) Summe Lehrver-
+| Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe | Lehrverpflichtungsgruppe |
 
-gegenstände Unter- verpflich-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe tungsgruppe
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-____________________________________________________________________
+| Slowenisch | 5 | 4 | 4 | 3 | 16 | I |
 
-Religion ........ 2 2 2 2 8 (III)
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
 
-Slowenisch ...... 5 4 4 3 16 I
+| Lebende Fremdsprache (Englisch) | 2 | 2 | 4 | 4 | 12 | (I) |
 
-Deutsch ......... 4 4 4 4 16 (I)
+| Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 
-Lebende
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremdsprache
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
 
-(Englisch) ...... 2 2 4 4 12 (I)
+| Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
-Geschichte und
+| Chemie | 2 | 2 | (III) |
 
-Sozialkunde ..... 2 2 2 6 (III)
+| Physik | 1 | 2 | 2 | 5 | (III) |
 
-Geographie und
+| Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 
-Wirtschafts-
+| Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-kunde ........... 2 1 2 2 7 (III)
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40101289/image001.png | 2 | 2 | – | – | 4 | IV |
 
-Mathematik ...... 4 4 3 3 14 (II)
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
-Biologie und
+| Verbindliche Übung |
 
-Umweltkunde ..... 2 2 1 2 7 III
+| Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
 
-Chemie .......... 2 2 (III)
+| Gesamtwochenstundenzahl | 31 | 32 | 31 | 32 | 126 |
 
-Physik .......... 1 2 2 5 (III)
-
-Musikerziehung .. 2 2 2 1 7 (IVa)
-
-Bildnerische
-
-Erziehung ....... 2 2 2 2 8 (IVa)
-
-Technisches )
-
-Werken *3) .....)
-
-Textiles )
-
-Werken *3) .....) 2 2 - - 4 IV
-
-Bewegung und Sport 4 4 3 3 14 (IVa)
-
-Verbindliche
-
-Übung
-
-Berufs-
-
-orientierung .... x *3) x *3) x *3) III *4)
-
-____________________________________________________________________
-
-Gesamtwochen-
-
-stundenzahl 31 32 31 32 126
-
-Freigegenstände und unverbindliche Übungen:
+### Freigegenstände und unverbindliche Übungen:
 
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung im Rahmen des Schulprogrammes ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 
-____________________________________________________________________
+| Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
-Freigegenstände und Klassen und Wochenstunden Summe Lehr-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Wochenstunden |
 
-unverbindliche Übungen 1. Kl. 2. Kl. 3. Kl. 4. Kl. Wo- ver-
+| Vertiefung bzw. Ergänzung eines Pflichtgegenstandes | Einstufung wie entsprechender Pflichtgegenstand |
 
-chen- pflich-
+| siehe Pflichtgegenstände | 2-8 |
 
-stun- tungs-
+| Allgemeine Interessen- und Begabungsförderung | Einstufung: siehe Fußnote 3 in Z 1 |
 
-den gruppe
+| Spezielle Interessen- und Begabungsförderung | 2-8 5) |
 
-____________________________________________________________________
+| Berufsorientierung | 2-8 5) |
 
-Vertiefung bzw. Einstu-
+| Chor | 2-8 5) |
 
-Ergänzung eines fung wie
+| Darstellendes Spiel | 2-8 5) |
 
-Pflichtgegenstandes entspre-
+| Einführung in die Informatik | 2-8 5) |
 
-chender
+| Ernährung und Haushalt | 2-8 5) |
 
-Pflicht-
+| Instrumentalunterricht | 2-8 5) |
 
-gegen-
+| Kurzschrift | 2-8 5) |
 
-stand
+| Maschinschreiben | 2-8 5) |
 
-siehe
+| Schach | 2-8 5) |
 
-Pflichtgegenstände ... 2-8
+| Spielmusik | 2-8 5) |
 
-Allgemeine Interessen- Einstu-
+| Technisches Werken bzw. Textiles Werken | 2-8 5) |
 
-und Begabungsförderung fung:
+| Verkehrserziehung | 2-8 5) |
 
-siehe
+| Freigegenstand Fremdsprachen | siehe Fußnote 3 in Z 1 |
 
-Fußnote
+| Englisch | 6-12 |
 
-3 in Z 1
+| Französisch | 6-12 |
 
-Spezielle Interessen-
+| Italienisch | 6-12 |
 
-und Begabungsförderung 2-8 *5)
+| Russisch | 6-12 |
 
-Berufsorientierung ... 2-8 *5)
+| Spanisch | 6-12 |
 
-Chor ................. 2-8 *5)
+| Tschechisch | 6-12 |
 
-Darstellendes Spiel .. 2-8 *5)
+| Slowenisch | 6-12 |
 
-Einführung in die
+| Bosnisch/Kroatisch/Serbisch | 6-12 |
 
-Informatik ........... 2-8 *5)
+| Ungarisch | 6-12 |
 
-Ernährung und Haushalt 2-8 *5)
+| Kroatisch | 6-12 |
 
-Instrumentalunterricht 2-8 *5)
+| Muttersprachlicher Unterricht | 8-21 | siehe Fußnote 3 in Z 1 |
 
-Kurzschrift .......... 2-8 *5)
+### Förderunterricht:
 
-Maschinschreiben ..... 2-8 *5)
+Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt “Förderunterricht” im zweiten Teil der Anlage A.
 
-Schach ............... 2-8 *5)
+___________________________
 
-Spielmusik ........... 2-8 *5)
+1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage A.
 
-Technisches Werken
+2) Als alternativer Pflichtgegenstand.
 
-bzw. Textiles Werken . 2-8 *5)
+3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
-Verkehrserziehung .... 2-8 *5)
+4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-Freigegenstand siehe
-
-Fremdsprachen Fußnote
-
-*3 in Z 1
-
-Englisch ............. 6-12
-
-Französisch .......... 6-12
-
-Italienisch .......... 6-12
-
-Russisch ............. 6-12
-
-Spanisch ............. 6-12
-
-Tschechisch .......... 6-12
-
-Slowenisch ........... 6-12
-
-Bosnisch/Kroatisch/
-
-Serbisch ............. 6-12
-
-Ungarisch ............ 6-12
-
-Kroatisch ............ 6-12
-
-Muttersprachlicher
-
-Unterricht ............. 8-21 siehe
-
-Fußnote
-
-*3 in Z 1
-
-Förderunterricht:
-
-Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt “Förderunterricht” im zweiten Teil der Anlage A. _____________________________________________________________________ *1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich
-
-siehe den entsprechenden Abschnitt im dritten Teil der Anlage A. *2) Als alternativer Pflichtgegenstand.
-
-*3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
-
-*4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand. *5) Es ist sowohl die ganzjährige als auch eine kürzere, auf
-
-aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
-
-b) FREIGEGENSTÄNDE
-
-Wie Anlage A.
-
-- c) UNVERBINDLICHE ÜBUNGEN
-
-Wie Anlage A.
-
-d) FÖRDERUNTERRICHT
-
-Wie Anlage A.
+5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
 ## Oberstufe
 
-a) PFLICHTGEGENSTÄNDE
+## a) PFLICHTGEGENSTÄNDE
 
-1. Gymnasium
+## 1. Gymnasium
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe | Lehrverpflichtungsgruppe |
 
-aa) Pflicht- Klassen und Wochenstunden *1) Summe Lehrver-
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-gegenstände Ober- verpflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Slowenisch | 3 | 3 | 3 | 3 | 12 | I |
 
-____________________________________________________________________
+| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Slowenisch *).... 3 3 3 3 12 I
+| Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Deutsch ......... 3 3 3 3 12 (I)
+| Geschichte und Sozialkunde | 1 | 2 | 2 | 2 | 7 | III |
 
-Lebende
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Mathematik | 3 | 3 | 3 | 3 | 12 | (II) |
 
-Latein .......... 3 3 3 3 12 (I)
+| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
 
-Geschichte und
+| Chemie | – | – | 2 | 2 | 4 | (III) |
 
-Sozialkunde ..... 1 2 2 2 7 III
+| Physik | – | 3 | 2 | 2 | 7 | (III) |
 
-Geographie und
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-Wirtschafts-
+| Informatik | 2 | – | – | – | 2 | II |
 
-kunde ........... 2 1 2 2 7 (III)
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40101289/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40101289/image002.png | +4 | (IVa) |
 
-Mathematik ...... 3 3 3 3 12 (II)
+| Bildnerische Erziehung | 2 | 1 | 3 |
 
-Biologie und
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-Umweltkunde ..... 2 2 - 2 6 III
+| Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-Chemie .......... - - 2 2 4 (III)
+| /Dokumente/Bundesnormen/NOR40101289/image003.png |
 
-Physik .......... - 3 2 2 7 (III)
+| bb) Wahlpflichtgegenstände | 6 | 6 |
 
-Psychologie und
+| Gesamtwochenstundenzahl aa) + bb) | 130 |
 
-Philosophie ..... - - 2 2 4 III
+## 2. Realgymnasium
 
-Informatik ...... 2 - - - 2 II
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 
-Musikerziehung .. 2 1) 3)
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-) 2 *1) 2 *1 ) +4
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-Bildnerische
+| Slowenisch *) | 3 | 3 | 3 | 3 | 12 | I |
 
-Erziehung ....... 2 1) 3) (IVa)
+| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Bewegung und Sport 3 2 2 2 9 (IVa)
+| Lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-____________________________________________________________________
+| Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Summe der
+| Geschichte und Sozialkunde | 1 | 2 | 2 | 2 | 7 | III |
 
-Pflichtgegen-
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-stände 31 29 31 33 124
+| Mathematik | 3 | 4 | 4 | 3 | 14 | (II) |
 
---------------------
+| Biologie und Umweltkunde | 2 | 3 | 2/– | 2 | 7/9 | III 2) |
 
-____________________________________________________________________
+| Chemie | – | – | 3 | 3/2 | 6/5 | (III) |
 
-bb) Wahlpflicht-
+| Physik | 2 | 3 | 2 | 3/2 | 9/10 | (III) 3) |
 
-gegenstände ..... 6 6
+| Darstellende Geometrie | – | – | –/2 | –/2 | -4 | (II) |
 
-____________________________________________________________________
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-Gesamtwochenstundenzahl aa) + bb) 130
+| Informatik | 2 | – | – | – | 2 | II |
 
-2. Realgymnasium
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40101289/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40101289/image002.png | +4 | (IVa) |
 
-____________________________________________________________________
+| Bildnerische Erziehung | 2 | 1 | 3 |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-gegenstände Ober- verpflich-
+| Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| /Dokumente/Bundesnormen/NOR40101289/image003.png |
 
-____________________________________________________________________
+| bb) Wahlpflichtgegenstände | 8 | 8 |
 
-Religion ........ 2 2 2 2 8 (III)
+| Gesamtwochenstundenzahl aa) + bb) | 130 |
 
-Slowenisch *).... 3 3 3 3 12 I
-
-Deutsch ......... 3 3 3 3 12 (I)
-
-Lebende
-
-Fremdsprache .... 3 3 3 3 12 (I)
-
-Latein .......... 3 3 3 3 12 (I)
-
-Geschichte und
-
-Sozialkunde ..... 1 2 2 2 7 III
-
-Geographie und
-
-Wirtschafts-
-
-kunde ........... 2 1 2 2 7 (III)
-
-Mathematik ...... 3 4 4 3 14 (II)
-
-Biologie und
-
-Umweltkunde ..... 2 3 2/- 2 7/9 III *2)
-
-Chemie .......... - - 3 3/2 6/5 (III)
-
-Physik .......... 2 3 2 3/2 9/10 (III) *3)
-
-Darstellende
-
-Geometrie ....... - - -/2 -/2 -/4 (II)
-
-Psychologie und
-
-Philosophie ..... - - 2 2 4 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung .. 2 1) 3)
-
-) 2 *1) 2 *1 ) +4 (IVa)
-
-Bildnerische
-
-Erziehung ....... 2 1) 3) (IVa)
-
-Bewegung und Sport 3 2 2 2 9 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflichtgegen-
-
-stände 30 28 32 32 122
-
---------------------
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände ..... 8 8
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 130
-
-____________________________________________________________________
+________________________
 
 *) Typenbildender Pflichtgegenstand.
 
-*1) Alternative Pflichtgegenstände.
+1) Alternative Pflichtgegenstände.
 
-*2) In der Schwerpunktform am Realgymnasiu jedoch II. *3) In der Schwerpunktform am Realgymnasiu jedoch (II).
+2) In der Schwerpunktform am Realgymnasiu jedoch II.
 
-  - bb) Wahlpflichtgegenstände:
+3) In der Schwerpunktform am Realgymnasiu jedoch (II).
+
+bb) Wahlpflichtgegenstände:
 
 Wie Anlage A, mit folgender Abweichung:
 
 Dem Wahlpflichtgegenstand Deutsch gemäß sublit. bb ist voranzustellen:
 
-“Slowenisch .................. - (2) (2) (2) 4/2 6) I”
+| "Slowenisch | – | (2) | (2) | (2) | 4/26) | I" |
 
-b) FREIGEGENSTÄNDE
-
-Wie Anlage A.
-
-- c) UNVERBINDLICHE ÜBUNGEN
+## b) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-d) FÖRDERUNTERRICHT
+## c) UNVERBINDLICHE ÜBUNGEN
 
-Wie Anlage A, mit folgender Abweichung:
+Wie Anlage A.
 
-Vor der Zeile Deutsch ist folgende Zeile einzufügen:
+## d) FÖRDERUNTERRICHT
 
-„Slowenisch. . . (2) - - - I”
+Wie Anlage A.
 
 ## FÜNFTER TEIL
 
@@ -544,25 +356,25 @@ Wie Anlage A.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 Alle Unterrichtsgegenstände wie im Lehrplan des Gymnasiums, Anlage A, außer:
 
 ## SLOWENISCH
 
-Unterstufe
+## Unterstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Slowenischunterricht hat die Aufgabe, die Kommunikations- und Handlungsfähigkeit der Schülerinnen und Schüler durch Lernen mit und über Sprache zu fördern.
 
 Im Besonderen sollen die Schülerinnen und Schüler befähigt werden,
 
-- - mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
+- – mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
 
-- - Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
+- – Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
 
-- - Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
+- – Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
 
 Die Schülerinnen und Schüler sollen Einblicke in Struktur und Funktion von Sprache gewinnen. Der mündliche und schriftliche Sprachgebrauch der Schülerinnen und Schüler soll frei von groben Verstößen gegen die Sprach- und Schreibrichtigkeit sein.
 
@@ -592,7 +404,7 @@ Gesundheit und Bewegung:
 
 Die Schülerinnen und Schüler sollen Sprech- und Atemtechnik üben.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die vielfältigen Aufgaben von Sprache (Sprache als Grundlage von Beziehungen, als Trägerin von Sachinformationen aus verschiedenen Bereichen, als Gestaltungsmittel) legen für den Slowenischunterricht sinnvolle Handlungszusammenhänge nahe. Damit fordern sie heraus zum fächerverbindenden und fächerübergreifenden Arbeiten und zum Lernen an Themen, die für die Einzelnen sowie für die Gesellschaft bedeutsam sind und Bedürfnisse der Schülerinnen und Schüler mit einbeziehen. Sprach- und Schreibnormen sollen in allen Verwendungszusammenhängen angemessen berücksichtigt und behandelt werden.
 
@@ -608,13 +420,13 @@ Gelegenheiten zum Sprechhandeln, auch in realen Situationen, sind so oft wie mö
 
 Schreiben im Slowenischunterricht muss zu wachsender Sicherheit und Bereitschaft führen, unterschiedliche Schreibformen zu gebrauchen. Das betrifft
 
-- - das handlungsbezogene Schreiben, das je nach der Situation stärker auf das Thema, die Schreibabsicht oder die Erwartungen der Leserinnen und Leser ausgerichtet sein kann,
+- – das handlungsbezogene Schreiben, das je nach der Situation stärker auf das Thema, die Schreibabsicht oder die Erwartungen der Leserinnen und Leser ausgerichtet sein kann,
 
-- - das Schreiben als Hilfsmittel zum Lernen,
+- – das Schreiben als Hilfsmittel zum Lernen,
 
-- - das Schreiben als Ausdruck des eigenen Wahrnehmens, Fühlens und Denkens,
+- – das Schreiben als Ausdruck des eigenen Wahrnehmens, Fühlens und Denkens,
 
-- - das spielerische und das schöpferische Schreiben.
+- – das spielerische und das schöpferische Schreiben.
 
 Das Verfassen von Texten ist als mehrschichtiger Prozess zu sehen, der vom Schreibvorhaben bis zum fertigen Text reicht. Je nach der Schreibentwicklung und den Fähigkeiten der Schülerinnen und Schüler sind geeignete Methoden und technische Hilfsmittel (zB Computer) gezielt einzusetzen um diesen Schreibprozess zu unterstützen. Durch die regelmäßige Beschäftigung mit eigenen und fremden schriftlichen Arbeiten sollen die Schülerinnen und Schüler lernen, Texte einzuschätzen, zu beurteilen und zu optimieren. Texte von Schülerinnen und Schülern sollen in geeigneter Weise zugänglich gemacht oder veröffentlicht werden.
 
@@ -640,13 +452,13 @@ Die Differenzierung und Individualisierung erfolgt durch den methodischen Zugang
 
 Der Zeitrahmen für Schularbeiten ist dem Abschnitt Leistungsfeststellung des dritten Teils der Anlage A zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist zu ermöglichen.
 
-Lehrstoff:
+### Lehrstoff:
 
-Kernbereich:
+### Kernbereich:
 
-- 1. Klasse:
+### 1. Klasse:
 
-Sprache als Grundlage von Beziehungen:
+### Sprache als Grundlage von Beziehungen:
 
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
 
@@ -654,9 +466,7 @@ Beziehungen aufnehmen und ausbauen, Vereinbarungen treffen und gemeinsames Hande
 
 Interessen wahrnehmen: Eigene Absichten und Absichten anderer wahrnehmen und mit eigenen Worten ausdrücken. Anliegen mündlich und schriftlich vorbringen; dafür einfache sprachliche Mittel sichern.
 
-Sprache als Trägerin von Sachinformationen aus verschiedenen
-
-Bereichen:
+### Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen:
 
 Informationsquellen erschließen: Personen befragen; Auskünfte einholen. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
 
@@ -666,7 +476,7 @@ Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich v
 
 Sich mit Sachthemen auseinander setzen: Zu einfachen Sachverhalten und Äußerungen mündlich und schriftlich Stellung nehmen lernen.
 
-Sprache als Gestaltungsmittel:
+### Sprache als Gestaltungsmittel:
 
 Literarische Textformen und Ausdrucksmittel kennen lernen:
 
@@ -676,19 +486,19 @@ Ausdrucksformen in verschiedenen Medien kennen lernen: Einfache Möglichkeiten k
 
 Kreative sprachliche Gestaltungsmittel kennen lernen: Schriftlich und mündlich erzählen; erzählerische Mittel einsetzen um Texte bewusst zu gestalten. Durch kreativen Umgang mit Lauten, Wörtern, Sätzen oder Texten Möglichkeiten sprachlicher Gestaltung erleben und erproben.
 
-Sprache als Mittel der kulturellen Praxis:
+### Sprache als Mittel der kulturellen Praxis:
 
 Kreativ-ästhetisch-künstlerische Betätigung in den Bereichen Literatur, darstellendes Spiel, Gestalten von Klassenzeitungen und bei verschiedenen Formen des geselligen Zusammenlebens (zB Kultur-, Klassen- und Schulfeste).
 
 Begegnungen (Einsatz neuer Technologien wie Internet und E-Mail, Briefkontakte, Exkursionen, Sprachwochen, Schüleraustausch usw.) mit vergleichbaren Schulen mit slowenischer Unterrichtssprache oder zweisprachigem Unterricht im benachbarten Ausland sind empfehlenswert. Dazu gehört auch die Einbeziehung von slowenischsprachigen Künstlerinnen und Künstlern, Literaturschaffenden und Fachleuten sowohl aus der Volksgruppe selbst als auch aus dem benachbarten Ausland. Projekthaftes Lernen ist anzustreben.
 
-Sprachbetrachtung und Rechtschreibung:
+### Sprachbetrachtung und Rechtschreibung:
 
 Siehe Abschnitt 1. bis 4. Klasse.
 
-- 2. Klasse:
+### 2. Klasse:
 
-Sprache als Grundlage von Beziehungen:
+### Sprache als Grundlage von Beziehungen:
 
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
 
@@ -698,9 +508,7 @@ Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen 
 
 Interessen wahrnehmen: Verschiedene Absichten beschreiben und vergleichen lernen. Anliegen mündlich und schriftlich vorbringen; weitere sprachliche Mittel kennen lernen und erproben.
 
-Sprache als Trägerin von Sachinformationen aus verschiedenen
-
-Bereichen:
+### Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen:
 
 Informationsquellen erschließen: Personen zu verschiedenen Themenbereichen befragen; Fragen vorbereiten und zielführend stellen. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
 
@@ -710,27 +518,25 @@ Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich v
 
 Sich mit Sachthemen auseinander setzen: Zu einfachen Sachverhalten und Äußerungen mündlich und schriftlich Stellung nehmen. Eigene Überlegungen äußern und begründen.
 
-Sprache als Gestaltungsmittel:
+### Sprache als Gestaltungsmittel:
 
-Literarische Textformen und Ausdrucksmittel kennen lernen:
-
-Persönliche Zugänge zu literarischen Texten finden, im Besonderen aus der Kinder- und Jugendliteratur. Einfache Gestaltungsmittel erkennen und als Anregung für eigene Texte nützen.
+Literarische Textformen und Ausdrucksmittel kennen lernen: Persönliche Zugänge zu literarischen Texten finden, im Besonderen aus der Kinder- und Jugendliteratur. Einfache Gestaltungsmittel erkennen und als Anregung für eigene Texte nützen.
 
 Ausdrucksformen in verschiedenen Medien kennen lernen: Einfache Möglichkeiten kennen lernen, wie in Medien Themen und Inhalte gezielt aufbereitet und gestaltet werden (auch durch eigenes Erproben). Deren Wirkung auf sich und andere wahrnehmen und beschreiben.
 
 Kreative sprachliche Gestaltungsmittel kennen lernen: Schriftlich und mündlich erzählen; erzählerische Mittel einsetzen um Texte bewusst zu gestalten. Durch kreativen Umgang mit Lauten, Wörtern, Sätzen oder Texten Möglichkeiten sprachlicher Gestaltung erleben und erproben.
 
-Sprache als Mittel der kulturellen Praxis:
+### Sprache als Mittel der kulturellen Praxis:
 
 Kreative künstlerische Betätigung in den Bereichen Literatur (zB Literatur- und Kunstkalender mit selbst geschriebenen Texten und Illustrationen), darstellendes Spiel (zB Puppentheater), in Ausstellungsprojekten, journalistischen Medienproduktionen (zB mit Fotografie und Tonband) usw. Begegnungen mit vergleichbaren Schulen im benachbarten Ausland sind empfehlenswert. Projekthaftes Lernen ist anzustreben.
 
-Sprachbetrachtung und Rechtschreibung:
+### Sprachbetrachtung und Rechtschreibung:
 
 Siehe Abschnitt 1. bis 4. Klasse.
 
-- 3. Klasse:
+### 3. Klasse:
 
-Sprache als Grundlage von Beziehungen:
+### Sprache als Grundlage von Beziehungen:
 
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
 
@@ -738,9 +544,7 @@ Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Den Gespr�
 
 Interessen wahrnehmen: Verschiedene, auch einander widersprechende Absichten beschreiben; Stellung beziehen. Anliegen sprachlich differenziert vorbringen; formale und mediale Möglichkeiten nützen.
 
-Sprache als Trägerin von Sachinformationen aus verschiedenen
-
-Bereichen:
+### Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen:
 
 Informationsquellen erschließen: Informationen von Personen gezielt einholen; entsprechende sprachliche und technische Mittel kennen lernen und erproben. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
 
@@ -750,75 +554,69 @@ Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich v
 
 Sich mit Sachthemen auseinander setzen: Zu Sachverhalten (auch aus Texten) und Äußerungen Argumente sammeln, ordnen und zu einfachen mündlichen und schriftlichen Stellungnahmen zusammenfassen.
 
-Sprache als Gestaltungsmittel:
+### Sprache als Gestaltungsmittel:
 
-Literarische Textformen und Ausdrucksmittel kennen lernen:
-
-Literarische Texte mit höherem Anspruchsniveau im Hinblick auf Thema, Form und Umfang erleben und verstehen, im Besonderen aus der Jugendliteratur. Grundlegende Einblicke in Entstehungs- und Wirkungszusammenhänge von Texten gewinnen. Gestaltungsmittel erkennen und als Anregung für eigene Texte nützen.
+Literarische Textformen und Ausdrucksmittel kennen lernen: Literarische Texte mit höherem Anspruchsniveau im Hinblick auf Thema, Form und Umfang erleben und verstehen, im Besonderen aus der Jugendliteratur. Grundlegende Einblicke in Entstehungs- und Wirkungszusammenhänge von Texten gewinnen. Gestaltungsmittel erkennen und als Anregung für eigene Texte nützen.
 
 Ausdrucksformen in verschiedenen Medien kennen lernen: Verstehen, wie in Medien Themen und Inhalte gezielt aufbereitet und gestaltet werden (auch durch eigenes Erproben).
 
 Kreative sprachliche Gestaltungsmittel kennen lernen: Schriftlich und mündlich erzählen; erzählerische Mittel einsetzen um Texte bewusst zu gestalten. Durch kreativen Umgang mit Lauten, Wörtern, Sätzen oder Texten Möglichkeiten sprachlicher Gestaltung erleben und erproben.
 
-Sprache als Mittel der kulturellen Praxis:
+### Sprache als Mittel der kulturellen Praxis:
 
 Künstlerische und journalistische Arbeit (zB Produktion einer Klassenzeitung, einer Reportage usw.), Vorbereitung von kulturellen Programmen (zB für besondere Zielgruppen wie Eltern, Nachbarschulen, Gästegruppen usw.). Projektartige Zusammenarbeit mit Klassen anderer slowenischer, zweisprachiger oder Volksgruppenschulen.
 
-Sprachbetrachtung und Rechtschreibung:
+### Sprachbetrachtung und Rechtschreibung:
 
 Siehe Abschnitt 1. bis 4. Klasse.
 
-- 4. Klasse:
+### 4. Klasse:
 
-Sprache als Grundlage von Beziehungen:
+### Sprache als Grundlage von Beziehungen:
 
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
 
-Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen - versuchsweise auch leitend - angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
+Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen – versuchsweise auch leitend – angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
 
 Interessen wahrnehmen: Verschiedene, auch versteckte Absichten erkennen und zuordnen; entsprechend reagieren. Anliegen sprachlich differenziert vorbringen; auch mit Anforderungen im öffentlichen und institutionellen Bereich vertraut werden.
 
-Sprache als Trägerin von Sachinformationen aus verschiedenen
-
-Bereichen:
+### Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen:
 
 Informationsquellen erschließen: Informationen von Personen gezielt einholen (auch in Form von Interviews); entsprechende sprachliche und technische Mittel einsetzen. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
 
-Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem - auch größeren Umfangs - Informationen entnehmen und gezielt Merkhilfen einsetzen.
+Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem – auch größeren Umfangs – Informationen entnehmen und gezielt Merkhilfen einsetzen.
 
 Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich vermitteln: Das Wesentliche aus Gehörtem, Gesehenem und Gelesenem wirkungsvoll und anschaulich mündlich und schriftlich präsentieren und erklären.
 
 Sich mit Sachthemen auseinander setzen: Zu Sachverhalten und Äußerungen (auch aus Texten) Argumente sammeln, ordnen und zu ausführlicheren mündlichen und schriftlichen Stellungnahmen zusammenfassen. Standpunkte anderer in zunehmendem Maß berücksichtigen.
 
-Sprache als Gestaltungsmittel:
+### Sprache als Gestaltungsmittel:
 
-Literarische Textformen und Ausdrucksmittel kennen lernen:
-
-Literarische Texte mit höherem Anspruchsniveau im Hinblick auf Thema, Form und Umfang erleben und verstehen, im Besonderen aus der Jugendliteratur. Grundlegende Einblicke in Entstehungs- und Wirkungszusammenhänge von Texten gewinnen. Gestaltungsmittel erkennen und als Anregung für eigene Texte nützen.
+Literarische Textformen und Ausdrucksmittel kennen lernen: Literarische Texte mit höherem Anspruchsniveau im Hinblick auf Thema, Form und Umfang erleben und verstehen, im Besonderen aus der Jugendliteratur. Grundlegende Einblicke in Entstehungs- und Wirkungszusammenhänge von Texten gewinnen. Gestaltungsmittel erkennen und als Anregung für eigene Texte nützen.
 
 Ausdrucksformen in verschiedenen Medien kennen lernen: Verstehen, wie in Medien Themen und Inhalte gezielt aufbereitet und gestaltet werden (auch durch eigenes Erproben).
 
 Kreative sprachliche Gestaltungsmittel kennen lernen: Schriftlich und mündlich erzählen; erzählerische Mittel einsetzen um Texte bewusst zu gestalten. Durch kreativen Umgang mit Lauten, Wörtern, Sätzen oder Texten Möglichkeiten sprachlicher Gestaltung erleben und erproben.
 
-Sprache als Mittel der kulturellen Praxis:
+### Sprache als Mittel der kulturellen Praxis:
 
 Angestrebt wird die kreative Eigentätigkeit der Schülerinnen und Schüler. Der Unterricht soll produktorientiert sein. Die soziale Handlungsfähigkeit und sprachliche Kommunikationsfähigkeit soll gefördert werden. Begegnungen mit dem schulischen Umfeld sollen Bestandteil des Unterricht sein. In Kunst-, Literatur- und Theaterprojekten sollen die Schülerinnen und Schüler ihre sprachlichen Fähigkeiten erweitern.
 
-Sprachbetrachtung und Rechtschreibung:
+### Sprachbetrachtung und Rechtschreibung:
 
 Siehe Abschnitt 1. bis 4. Klasse.
 
-- 1. bis 4. Klasse:
+### 1. bis 4. Klasse:
 
-Sprachbetrachtung und Rechtschreibung:
+### Sprachbetrachtung und Rechtschreibung:
 
 (bezieht sich auf die jeweils genannten Aufgabenbereiche)
 
-Sprachliche Erscheinungsformen betrachten und anwenden:
+### Sprachliche Erscheinungsformen betrachten und anwenden:
 
 Wissen über Sprache erwerben und anwenden, wie es für einen möglichst fehlerfreien Sprachgebrauch notwendig ist. Einblicke in Struktur und Funktion von Sprache gewinnen, und zwar aus den Bereichen der Pragmatik, der Semantik und der Text-, Satz- und Wortgrammatik. Maßgebend für die Auswahl sind der Entwicklungsstand, die Leistungsfähigkeit und der sprachliche Erfahrungsbereich der Schülerinnen und Schüler.
 
-Rechtschreiben:
+### Rechtschreiben:
 
 Den Gebrauchswortschatz entsprechend dem jeweiligen Thema stetig erweitern und orthographisch sichern. Die Regelhaftigkeit von Sprachformen und Schreibung in zunehmendem Maße erkennen und verstehen.
 
@@ -826,39 +624,39 @@ Neben anderen Hilfen Wortbedeutungen und Wortbildung zum Erschließen der richti
 
 Individuelle Rechtschreibschwächen herausfinden und durch regelmäßige Übungen abbauen. Hilfsmittel (Wörterbücher, elektronische Programme ua.) benützen lernen und regelmäßig verwenden.
 
-Erweiterungsbereich:
+### Erweiterungsbereich:
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil der Anlage A).
 
-Oberstufe
+### Oberstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Slowenischunterricht hat die Aufgabe, die Kommunikations-, Handlungs- und Reflexionsfähigkeit sowie die ästhetische Kompetenz der Schülerinnen und Schüler durch Lernen mit und über Sprache in einer zwei- und mehrsprachigen Gesellschaft zu fördern. Im Besonderen sollen die Schülerinnen und Schüler
 
-- - befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
+- – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
 
-- - befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen
+- – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen
 
-- - Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
+- – Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
 
-- - befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
+- – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
 
-- - befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
+- – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
 
-- - befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
+- – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
 
-- - einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur erhalten
+- – einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur erhalten
 
-- - befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional zu genießen
+- – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional zu genießen
 
 Der Slowenischunterricht ist mit den anderen Unterrichtsgegenständen verknüpft zu sehen. Er soll die sprachlichen Mittel sichern und erweitern, damit die Schülerinnen und Schüler sich über Sachthemen, über Beziehungen und über Sprache angemessen verständigen können. Er hat Methoden und Kompetenzen wissenschaftlichen Arbeitens zu vermitteln.
 
-Beitrag zu den Aufgabenbereichen der Schule:
+### Beitrag zu den Aufgabenbereichen der Schule:
 
 Textkompetenz und Medienkompetenz fördern die selbstständige aktive und kritische Aneignung des Wissens. Mündliche Kompetenz fördert die Sicherung einer differenzierten Dialog-, Kooperationsfähigkeit und Sozialkompetenz. Mittels ästhetischer Texte werden Orientierungswissen und Rezeptionsfähigkeiten ausgebildet, die zur Selbstfindung beitragen. Literatur ist ein wesentliches Medium des kollektiven Gedächtnisses, in dem elementare gesellschaftskonstituierende Ideen wie die der Humanität verankert sind.
 
-Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen:
 
 Sprache und Kommunikation:
 
@@ -880,15 +678,15 @@ Gesundheit und Bewegung:
 
 Sprachliche und mediale Bildung eröffnen eine bewusstere Wahrnehmung der Diskurse um die gesundheitlichen Auswirkungen von Freizeitgesellschaft, Gesundheitsindustrie, Spitzen- und Breitensport sowie die bewusstere Wahrnehmung von gesundheitlichen Interessen im privaten und beruflichen Leben.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die vielfältigen Aufgaben von Sprache legen für den Slowenischunterricht sinnvolle Handlungszusammenhänge nahe. Damit fordern sie zum fächerverbindenden und fächerübergreifenden Arbeiten und zum Lernen an Themen heraus, die für die Einzelnen sowie für die Gesellschaft bedeutsam sind und Bedürfnisse der Schülerinnen und Schüler einbeziehen. Die folgenden sechs Bereiche sind in vielfältiger Weise miteinander zu verflechten.
 
 Mündliche Kompetenz ist eine grundlegende Voraussetzung und ein Ziel jeder Bildung. Gesprächserziehung fördert die Entwicklung der Persönlichkeit und die Sprachhandlungskompetenz im privaten und im öffentlichen Bereich. In diesem Zusammenhang ist es notwendig, in die unterschiedlichen Bedingungen und Prozesse mündlicher Kommunikation Einblick zu gewinnen und situations-, personen- und sachgerecht zu agieren sowie die Möglichkeiten verschiedener Gesprächs- und Redeformen auszuloten. Dabei sind neben der Mündlichkeit in der persönlichen Kommunikation auch deren mediale Vermittlungsformen zu berücksichtigen.
 
-Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen übernehmen - vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel - auch in elektronischer Form - sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der Leistungsfeststellung.
+Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen übernehmen – vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel – auch in elektronischer Form – sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der Leistungsfeststellung.
 
-An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten - sowohl emotional als auch argumentativ - zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
+An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten – sowohl emotional als auch argumentativ – zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
 
 Literarische Bildung hat den Schülerinnen und Schülern möglichst vielfältige rezeptive, analytische, produktive und kreative Zugänge zu ästhetischen Texten aller Medienformate und unterschiedlicher Kulturen zu bieten. Die Schülerinnen und Schüler sollen Freude am Lesen finden und dabei lernen, mit Texten emotional, kognitiv und produktiv-handelnd umzugehen, eine eigenständige Interpretation und ästhetisches und kritisches Urteilsvermögen zu entwickeln und unterschiedliche Rezeptionshaltungen zu reflektieren. Die Analyse von Besonderheiten ästhetischer Texte und ihrer Entstehungsbedingungen sowie die Einordnung in den kulturellen und historischen Kontext sind anzustreben. Auszuwählen sind Texte, die repräsentativ für ihre Epoche sind, Bezüge zur Gegenwart aufweisen und das Interesse der Schülerinnen und Schüler erwecken. Die Komplexität der Texte und die Intensität ihrer Auslotung sind der pädagogischen Situation anzupassen. Der Schwerpunkt ist auf Begegnung mit slowenischsprachiger unter besonderer Berücksichtigung der Literatur der Kärntner Sloweninnen und Slowenen zu legen.
 
@@ -898,359 +696,361 @@ Sprachreflexion ist das Nachdenken über den Bau, die Funktionsweise und die Ver
 
 Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Schularbeiten können, wenn es die räumliche und technische Ausstattung erlaubt und die Schülerinnen und Schüler damit vertraut sind, auch elektronisch verfasst werden. Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen.
 
-Lehrstoff:
+### Lehrstoff:
 
-Mündliche Kompetenz
+### Mündliche Kompetenz
 
-- 5. und 6. Klasse:
+### 5. und 6. Klasse:
 
 Hörverständnis
 
-  - - Gesprächen folgen und in sie situationsangepasst eingreifen
+- – Gesprächen folgen und in sie situationsangepasst eingreifen
 
-  - - Inhalts- und Beziehungsebene unterscheiden
+- – Inhalts- und Beziehungsebene unterscheiden
 
 Sprechsituationen und Sprechanlässe
 
-- - in verschiedenen Kommunikationssituationen vorbereitet und unvorbereitet sprechen
+- – in verschiedenen Kommunikationssituationen vorbereitet und unvorbereitet sprechen
 
-- - auf die Angemessenheit des sprachlichen Ausdrucks achten
+- – auf die Angemessenheit des sprachlichen Ausdrucks achten
 
-- - Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten
+- – Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten
 
-- - Mittel der Gedächtnisunterstützung anwenden
+- – Mittel der Gedächtnisunterstützung anwenden
 
-- - Präsentationsformen anwenden
+- – Präsentationsformen anwenden
 
-- - Rollen innerhalb des Kommunikationsprozesse wahrnehmen
+- – Rollen innerhalb des Kommunikationsprozesse wahrnehmen
 
 Kommunikatives Verhalten
 
 Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten:
 
-- - Anlass und Intention bewusst machen; Redeumgebung erkennen
+- – Anlass und Intention bewusst machen; Redeumgebung erkennen
 
-- - Thema und Inhalt eines Gespräches festlegen und erfassen
+- – Thema und Inhalt eines Gespräches festlegen und erfassen
 
-- - symmetrische und asymmetrische Gesprächssituationen erfassen
+- – symmetrische und asymmetrische Gesprächssituationen erfassen
 
-- - die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
+- – die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
 
-  - 7. und 8. Klasse:
+### 7. und 8. Klasse:
 
 Hörverständnis
 
-- - medial vermittelter mündlicher Kommunikation folgen, das Wesentliche erfassen, aktiv zuhören, Fragen stellen und Feedback
+- – medial vermittelter mündlicher Kommunikation folgen, das Wesentliche erfassen, aktiv zuhören, Fragen stellen und Feedback
 
 geben und annehmen können
 
 Sprechsituationen und Sprechanlässe
 
-- - in freien und formalisierten Situationen vorbereitet und spontan sprechen
+- – in freien und formalisierten Situationen vorbereitet und spontan sprechen
 
-- - verschiedene sprachliche Register einschließlich der Standardsprache beherrschen
+- – verschiedene sprachliche Register einschließlich der Standardsprache beherrschen
 
-- - nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen
+- – nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen
 
-- - Mittel der Rhetorik nutzen
+- – Mittel der Rhetorik nutzen
 
-- - frei vortragen
+- – frei vortragen
 
-- - Präsentationstechniken allein und im Team zielorientiert einsetzen
+- – Präsentationstechniken allein und im Team zielorientiert einsetzen
 
-- - Kommunikationsorganisation wahrnehmen
+- – Kommunikationsorganisation wahrnehmen
 
 Kommunikatives Verhalten
 
 Bedingungen reflektieren, um sie kreativ mitgestalten zu können:
 
-- - Kontextbezogenheit erkennen
+- – Kontextbezogenheit erkennen
 
-- - Redeumgebung nützen
+- – Redeumgebung nützen
 
-- - mediengerechtes Verhalten einnehmen
+- – mediengerechtes Verhalten einnehmen
 
 Metakommunikation über geglücktes bzw. missglücktes Kommunikationsverhalten führen
 
-Schriftliche Kompetenz
+### Schriftliche Kompetenz
 
-- 5. und 6. Klasse:
-
-Schreibhaltungen und Textsorten
-
-  - - Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen
-
-  - - verschiedene Schreibhaltungen entwickeln
-
-  - - Schreiben für sich
-
-  - - durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln;
-
-  - - Schreiben als Instrument der Wissensaneignung einsetzen;
-
-  - - lernprozessunterstützende Textsorten verfassen, auch über Interaktionswege der Neuen Medien
-
-  - - Schreiben für andere
-
-  - - Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten;
-
-  - - Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
-
-Schreibprozess
-
-- - Planen
-
-- - verschiedene Techniken der Ideensammlung kennen und gezielt anwenden, Textaufbau erarbeiten
-
-- - Zeit einteilen
-
-- - Formulieren
-
-- - ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
-
-- - Überarbeiten
-
-- - eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
-
-- - Rechtschreiben
-
-- - eigene Rechtschreibschwächen erkennen und abbauen
-
-  - 7. und 8. Klasse:
+### 5. und 6. Klasse:
 
 Schreibhaltungen und Textsorten
 
-- - Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen; Schreibhaltungen weiterentwickeln
+- – Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen
 
-- - Schreiben für sich
+- – verschiedene Schreibhaltungen entwickeln
 
-  - - poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten
+- – Schreiben für sich
 
-  - - Schreiben als Instrument der Erkenntnisgewinnung
+- – durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln;
 
-  - - eigene und fremde Lernprozesse dokumentieren
+- – Schreiben als Instrument der Wissensaneignung einsetzen;
 
-  - - Verantwortung für den eigenen Lernprozess übernehmen
+- – lernprozessunterstützende Textsorten verfassen, auch über Interaktionswege der Neuen Medien
 
-- - Schreiben für andere
+- – Schreiben für andere
 
-  - - Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
+- – Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten;
+
+- – Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
 
 Schreibprozess
 
-- - Planen
+- – Planen
 
-  - - Gedanken strukturieren
+- – verschiedene Techniken der Ideensammlung kennen und gezielt anwenden, Textaufbau erarbeiten
 
-- - Formulieren
+- – Zeit einteilen
 
-  - - Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
+- – Formulieren
 
-- - Überarbeiten
+- – ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
 
-  - - eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+- – Überarbeiten
 
-  - - Qualität eigener und fremder Texte einschätzen und beurteilen
+- – eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
 
-- - Rechtschreiben
+- – Rechtschreiben
 
-  - - bei orthografischen Problemen zielführende Lösungen finden
+- – eigene Rechtschreibschwächen erkennen und abbauen
 
-  - - Einblicke in den Wandel der Schreibnormen gewinnen
+### 7. und 8. Klasse:
 
-Textkompetenz
+Schreibhaltungen und Textsorten
 
-- 5. und 6. Klasse:
+- – Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen; Schreibhaltungen weiterentwickeln
 
-  - - eigenes Leseinteresse artikulieren und begründen
+- – Schreiben für sich
 
-  - - Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen
+  - – poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten
 
-  - - Textinhalt erfassen, Textsinn verstehen, den Text reflektieren und bewerten
+  - – Schreiben als Instrument der Erkenntnisgewinnung
 
-  - - verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen
+  - – eigene und fremde Lernprozesse dokumentieren
 
-  - - äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen
+  - – Verantwortung für den eigenen Lernprozess übernehmen
 
-  - - Techniken der raschen und zielgerichteten Informationsentnahme anwenden
+- – Schreiben für andere
 
-  - - wichtige und unwichtige Informationen unterscheiden, Informationen themenorientiert entnehmen und verknüpfen
+  - – Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
 
-  - - den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen
+Schreibprozess
 
-  - - verschiedene Standpunkte zu einem Thema erkennen (zB Textvergleich)
+- – Planen
 
-  - - Bezüge zwischen Texten, auch medienübergreifend, herstellen
+  - – Gedanken strukturieren
 
-  - - Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
+- – Formulieren
 
-  - - Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen
+  - – Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
 
-  - - subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen
+- – Überarbeiten
 
-- 7. und 8. Klasse:
+  - – eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
 
-  - - den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen
+  - – Qualität eigener und fremder Texte einschätzen und beurteilen
 
-  - - Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; Phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
+- – Rechtschreiben
 
-  - - Wechselwirkung von Form und Inhalt aufzeigen
+  - – bei orthografischen Problemen zielführende Lösungen finden
 
-  - - Interpretationen entwickeln
+  - – Einblicke in den Wandel der Schreibnormen gewinnen
 
-  - - durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen
+### Textkompetenz
 
-  - - den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen
+### 5. und 6. Klasse:
 
-  - - die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern; moralische, ethische Fragen differenziert erfassen
+- – eigenes Leseinteresse artikulieren und begründen
 
-Literarische Bildung
+- – Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen
 
-- 5. und 6. Klasse:
+- – Textinhalt erfassen, Textsinn verstehen, den Text reflektieren und bewerten
+
+- – verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen
+
+- – äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen
+
+- – Techniken der raschen und zielgerichteten Informationsentnahme anwenden
+
+- – wichtige und unwichtige Informationen unterscheiden, Informationen themenorientiert entnehmen und verknüpfen
+
+- – den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen
+
+- – verschiedene Standpunkte zu einem Thema erkennen (zB Textvergleich)
+
+- – Bezüge zwischen Texten, auch medienübergreifend, herstellen
+
+- – Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
+
+- – Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen
+
+- – subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen
+
+### 7. und 8. Klasse:
+
+- – den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen
+
+- – Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; Phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
+
+- – Wechselwirkung von Form und Inhalt aufzeigen
+
+- – Interpretationen entwickeln
+
+- – durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen
+
+- – den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen
+
+- – die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern; moralische, ethische Fragen differenziert erfassen
+
+### Literarische Bildung
+
+### 5. und 6. Klasse:
 
 Texte und Kontexte
 
-  - - persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren und begründen
+- – persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren und begründen
 
-  - - ästhetische Texte im historischen und kulturellen Kontext erfassen:
+- – ästhetische Texte im historischen und kulturellen Kontext erfassen:
 
-  - - literarische Zeugnisse unterschiedlicher Kulturen aus der Antike und dem Mittelalter kennen und Bezüge zur Gegenwart herstellen; Beispiele slowenischsprachiger Literatur von Beginn der Neuzeit bis zum Ende der Aufklärung kennen und sie in den Kontext europäischer Literatur stellen Werkpoetik
-
-  - - Kennzeichen ästhetischer Texte kennen
-
-  - - Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen
-
-  - - Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen, Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen
-
-  - - Themen, Stoffe, Motive, Symbole, Mythen erkennen
-
-  - - sprachliche Verfahren in ästhetischen Texten aufzeigen, filmsprachliche Mittel erfassen
-
-Rezeption und Interpretation
-
-- - den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren
-
-- - Inhalte ästhetischer Texte wiedergeben
-
-- - Interpretationsversuche auf Basis von Textbeschreibung und Kontexten anstellen
-
-- - unterschiedliche Ansätze der Textanalyse erproben
-
-  - 7. und 8. Klasse:
-
-Texte und Kontexte
-
-- - ästhetische Texte im historischen, kulturellen, biografischen, psychologischen und philosophischen Kontext erfassen
-
-- - slowenischsprachige Literatur vom 19. Jahrhundert bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur sehen
-
-- - multikulturelle Bezüge (Vielvölkerstaat, ethnische Minderheiten, Migration usw.) kennen lernen
-
-- - Beispiele künstlerischer Filme kennen
-
-- - das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen
+- – literarische Zeugnisse unterschiedlicher Kulturen aus der Antike und dem Mittelalter kennen und Bezüge zur Gegenwart herstellen; Beispiele slowenischsprachiger Literatur von Beginn der Neuzeit bis zum Ende der Aufklärung kennen und sie in den Kontext europäischer Literatur stellen
 
 Werkpoetik
 
-- - unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen
+- – Kennzeichen ästhetischer Texte kennen
 
-- - Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen
+- – Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen
 
-- - Themen, Stoffe, Motiven, Symbole, Mythen in ihrer Aktualität erkennen
+- – Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen, Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen
 
-- - Beziehungen zwischen ästhetischer Welt und Realität problematisieren
+- – Themen, Stoffe, Motive, Symbole, Mythen erkennen
 
-- - Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen
-
-- - Wechselwirkungen literarischer und filmischer Erzählweisen aufzeigen, Filmsemiotik wahrnehmen
+- – sprachliche Verfahren in ästhetischen Texten aufzeigen, filmsprachliche Mittel erfassen
 
 Rezeption und Interpretation
 
-- - sich im aktuellen und historischen Textuniversum zurechtfinden
+- – den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren
 
-- - Rezeptionsverhalten als Identifikation, Projektion und Distanzierung erkennen
+- – Inhalte ästhetischer Texte wiedergeben
 
-- - unterschiedliche Ansätze der Textanalyse erproben
+- – Interpretationsversuche auf Basis von Textbeschreibung und Kontexten anstellen
 
-- - Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen
+- – unterschiedliche Ansätze der Textanalyse erproben
 
-- - verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird
+### 7. und 8. Klasse:
 
-- - zu einem eigenen begründeten Urteil kommen
+Texte und Kontexte
 
-Mediale Bildung
+- – ästhetische Texte im historischen, kulturellen, biografischen, psychologischen und philosophischen Kontext erfassen
 
-- 5. bis 8. Klasse:
+- – slowenischsprachige Literatur vom 19. Jahrhundert bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur sehen
+
+- – multikulturelle Bezüge (Vielvölkerstaat, ethnische Minderheiten, Migration usw.) kennen lernen
+
+- – Beispiele künstlerischer Filme kennen
+
+- – das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen
+
+Werkpoetik
+
+- – unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen
+
+- – Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen
+
+- – Themen, Stoffe, Motiven, Symbole, Mythen in ihrer Aktualität erkennen
+
+- – Beziehungen zwischen ästhetischer Welt und Realität problematisieren
+
+- – Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen
+
+- – Wechselwirkungen literarischer und filmischer Erzählweisen aufzeigen, Filmsemiotik wahrnehmen
+
+Rezeption und Interpretation
+
+- – sich im aktuellen und historischen Textuniversum zurechtfinden
+
+- – Rezeptionsverhalten als Identifikation, Projektion und Distanzierung erkennen
+
+- – unterschiedliche Ansätze der Textanalyse erproben
+
+- – Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen
+
+- – verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird
+
+- – zu einem eigenen begründeten Urteil kommen
+
+### Mediale Bildung
+
+### 5. bis 8. Klasse:
 
 Mediennutzungskompetenz entwickeln
 
-  - - Wissen aus Medien erfassen: Informationen aus verschiedenen Medienformaten entnehmen
+- – Wissen aus Medien erfassen: Informationen aus verschiedenen Medienformaten entnehmen
 
-  - - Daten aus komplexen konventionell oder elektronisch gespeicherten Datenmengen selektieren, analysieren, strukturieren, interpretieren und online oder offline präsentieren
+- – Daten aus komplexen konventionell oder elektronisch gespeicherten Datenmengen selektieren, analysieren, strukturieren, interpretieren und online oder offline präsentieren
 
-  - - Fertigkeiten des Informationslesens in den Neuen Medien anwenden: Querlesen, Parallellesen, Wahrscheinlichkeitslesen, Hypertextlesen, multimediales Lesen usw.
+- – Fertigkeiten des Informationslesens in den Neuen Medien anwenden: Querlesen, Parallellesen, Wahrscheinlichkeitslesen, Hypertextlesen, multimediales Lesen usw.
 
-  - - über Orientierungskompetenz, Strategiekompetenz und Entscheidungskompetenz verfügen
+- – über Orientierungskompetenz, Strategiekompetenz und Entscheidungskompetenz verfügen
 
-  - - die Neuen Medienformate rezeptiv und produktiv nützen
+- – die Neuen Medienformate rezeptiv und produktiv nützen
 
-  - - Medien zur Kommunikation nützen und als Basis multikultureller Kontakte fördern
+- – Medien zur Kommunikation nützen und als Basis multikultureller Kontakte fördern
 
 Medienkulturkompetenzen entwickeln
 
-- - unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, Neue Medien) kennen sowie ihre Organisationsstrukturen und wechselseitige Durchdringung erfassen
+- – unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, Neue Medien) kennen sowie ihre Organisationsstrukturen und wechselseitige Durchdringung erfassen
 
-- - historische Grundkenntnisse über die Entwicklung der Medien erwerben
+- – historische Grundkenntnisse über die Entwicklung der Medien erwerben
 
-- - gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
+- – gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
 
-- - Interessen und Absichten hinter (multi-)medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
+- – Interessen und Absichten hinter (multi-)medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
 
-- - Mediensprachen als semiotische Systeme verstehen
+- – Mediensprachen als semiotische Systeme verstehen
 
-- - sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
+- – sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
 
-- - künstlerische Ausdrucksformen in allen Medien (Buch und andere Printmedien, Theater; Film, Fernsehen, Video, Rundfunk, Neue Medien) rezipieren, vergleichen und zueinander in Beziehung setzen
+- – künstlerische Ausdrucksformen in allen Medien (Buch und andere Printmedien, Theater; Film, Fernsehen, Video, Rundfunk, Neue Medien) rezipieren, vergleichen und zueinander in Beziehung setzen
 
-Sprachreflexion
+### Sprachreflexion
 
-- 5. bis 8. Klasse:
+### 5. bis 8. Klasse:
 
 Sprachliche und grammatische Phänomene
 
-  - - grammatische Phänomene in ihrem Kontext reflektieren
+- – grammatische Phänomene in ihrem Kontext reflektieren
 
-  - - die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen
+- – die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen
 
-  - - Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen
+- – Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen
 
-  - - mit Sprachwandel in verschiedenen Formen als gesellschaftlichen Wandel vertraut werden:
+- – mit Sprachwandel in verschiedenen Formen als gesellschaftlichen Wandel vertraut werden:
 
-  - - historische Sprachentwicklung, gegenseitige Beeinflussung von Sprachen und Varietäten, Normenwandel als Auseinandersetzung mit dem Phänomen sprachlicher Normen
+- – historische Sprachentwicklung, gegenseitige Beeinflussung von Sprachen und Varietäten, Normenwandel als Auseinandersetzung mit dem Phänomen sprachlicher Normen
 
-  - - die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen
+- – die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen
 
-  - - den Zusammenhang zwischen Sprache und Denken überlegen
+- – den Zusammenhang zwischen Sprache und Denken überlegen
 
 Sprach- und Kommunikationsverhalten
 
-- - sprachliche Strategien in der persönlichen Kommunikation reflektieren
+- – sprachliche Strategien in der persönlichen Kommunikation reflektieren
 
-- - verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen
+- – verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen
 
-- - öffentlichen Sprachgebrauch analysieren und kritisieren
+- – öffentlichen Sprachgebrauch analysieren und kritisieren
 
-- - zu sprachkritischen Diskursen (feministische Sprachkritik, political correctness) beitragen
+- – zu sprachkritischen Diskursen (feministische Sprachkritik, political correctness) beitragen
 
 Beziehungen zwischen Sprachvarianten und Sprachen
 
-- sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen
+- – sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen
 
 Literarische Sprache
 
-- - literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
+- – literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
 
-Geschichte und Sozialkunde/Politische Bildung
+## Geschichte und Sozialkunde/Politische Bildung
 
 Wie im Lehrplan des Gymnasiums, Anlage A, jedoch mit folgendem Zusatz:
 
@@ -1258,46 +1058,46 @@ Im Abschnitt „Bildungs- und Lehraufgabe” ist anzufügen:
 
 „Als integrierender Bestandteil des Lehrplans ist auf allen Schulstufen auch die Geschichte der Slowenen zu behandeln.”
 
-MATHEMATIK
+## MATHEMATIK
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
-BIOLOGIE UND UMWELTKUNDE
+## BIOLOGIE UND UMWELTKUNDE
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
-CHEMIE
+## CHEMIE
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
-PHYSIK
+## PHYSIK
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
-DARSTELLENDE GEOMETRIE
+## DARSTELLENDE GEOMETRIE
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
 ## SLOWENISCH
 
-(als Wahlpflichtgegenstand)
+### (als Wahlpflichtgegenstand)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des Zweiten Teiles zu entnehmen.
 
 Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum fächerübergreifenden und handlungsorientierten Unterricht.
 
-Lehrstoff:
+### Lehrstoff:
 
 Wie Lehrplan des Pflichtgegenstandes Slowenisch. Darüber hinaus:
 
-- - Entwicklung spezieller Interessen auch in Hinblick auf die weitere Ausbildung und spätere Berufsziele
+- – Entwicklung spezieller Interessen auch in Hinblick auf die weitere Ausbildung und spätere Berufsziele
 
-- - Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Literatur-, Sprach- und Translationswissenschaft,
+- – Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Literatur-, Sprach- und Translationswissenschaft,
 
-- - kreative Bearbeitung verschiedener Bereiche des Slowenischunterrichts
+- – kreative Bearbeitung verschiedener Bereiche des Slowenischunterrichts

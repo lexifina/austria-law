@@ -1,326 +1,206 @@
-Anlage A/m 1
+### Anlage A/m 1
 
---------------
-
-## LEHRPLAN DES GYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER
-
-## MUSISCHEN AUSBILDUNG
+## LEHRPLAN DES GYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
 
 ## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A.
 
-Darüber hinaus ist die Teamarbeit der Lehrerinnen und Lehrer besonders zu pflegen, weil nur auf diesem Wege das Ziel der Durchdringung aller Unterrichtsgegenstände zum zentralen Bildungsziel dieser Sonderform werden kann: Einheit der Bildungsgestaltung und Bildungsentwicklung trotz der Fächerung des Bildungsgutes. Dabei soll ein harmonischer Ausgleich zwischen intuitivem Erkennen und spontanem Erleben bis hin zu analytisch-rationalem Denken, systematischem Ordnen, Erwerben einer gesicherten Überschau und positiv kritischem Abwägen angestrebt werden.
+Darüber hinaus ist die Teamarbeit der Lehrerinnen und Lehrer besonders zu pflegen, weil nur auf diesem Wege das Ziel der Durchdringung aller Unterrichtsgegenstände zum zentralen Bildungsziel dieser Sonderform werden kann: Einheit der Bildungsgestaltung und Bildungsentwicklung trotz der Fächerung des Bildungsgutes. Dabei soll ein harmonischer Ausgleich zwischen intuitivem Erkennen und spontanem Erleben bis hin zu analytisch-rationalem Denken, systematischem Ordnen, Erwerben einer gesicherten Überschau und positiv kritischem Abwägen angestrebt werden. So gesehen wird dieses musische Bildungsprinzip nicht nur von den künstlerischen und sprachlich-literarischen Unterrichtsgegenständen und der Bewegungserziehung vertreten, vielmehr haben sämtliche Unterrichtsgegenstände die Aufgabe, auf alle Aspekte der musischen Bildung Bezug zu nehmen. Vornehmste Mittel dieser musischen Bildung sind schöpferisch-freudebetontes Spiel und nachschöpferische Gestaltung im weitesten Rahmen, die den jungen Menschen befähigen, unter behutsamer Lenkung wissenschaftliche und künstlerische Entdeckungen selbstständig nachzuvollziehen und damit nachzuerleben.
 
-So gesehen wird dieses musische Bildungsprinzip nicht nur von den künstlerischen und sprachlich-literarischen Unterrichtsgegenständen und der Bewegungserziehung vertreten, vielmehr haben sämtliche Unterrichtsgegenstände die Aufgabe, auf alle Aspekte der musischen Bildung Bezug zu nehmen. Vornehmste Mittel dieser musischen Bildung sind schöpferisch-freudebetontes Spiel und nachschöpferische Gestaltung im weitesten Rahmen, die den jungen Menschen befähigen, unter behutsamer Lenkung wissenschaftliche und künstlerische Entdeckungen selbstständig nachzuvollziehen und damit nachzuerleben.
-
-## DRITTER TEIL
+### DRITTER TEIL
 
 SCHUL- UND UNTERRICHTSPLANUNG
 
 Wie Anlage A.
 
-## VIERTER TEIL
+### VIERTER TEIL
 
 ## STUNDENTAFEL
 
-Unterstufe
+## Unterstufe
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
---------------------------------------------------------------------
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe 1) | Lehrverpflich-tungsgruppe2a) |
 
-Lehrver-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 
-Pflichtgegenstände Klassen und Wochenstunden Summe *1) pflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-Unter- tungs-
+| Deutsch | 15-21 | (I) 2) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe gruppe
+| Erste lebende Fremdsprache | 12-18 | (I) 2) |
 
-*2a)
+| Latein | 7-11 | (I) |
 
---------------------------------------------------------------------
+| Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 
-Religion ........... 2 2 2 2 8 (III)
+| Geographie und Wirtschaftskunde | 7-12 | (III) |
 
-Deutsch ............ 15-21 (I) *2)
+| Mathematik | 13-18 | (II) 2) |
 
-Erste lebende
+| Biologie und Umweltkunde | 7-12 | III |
 
-Fremdsprache ..... 12-18 (I) *2)
+| Chemie | 2-4 | (III) |
 
-Latein ............. 7-11 (I)
+| Physik | 5-9 | (III) |
 
-Geschichte und
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40101285/image001.png | /Dokumente/Bundesnormen/NOR40101285/image002.png | /Dokumente/Bundesnormen/NOR40101285/image002.png | /Dokumente/Bundesnormen/NOR40101285/image002.png | /Dokumente/Bundesnormen/NOR40101285/image003.png | (IVa) (IVa) |
 
-Sozialkunde ...... 5-10 (III)
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40101285/image004.png | 7-12 | IV |
 
-Geographie und
+| Bewegung und Sport | 11-16 | (IVa) |
 
-Wirtschaftskunde . 7-12 (III)
+| Verbindliche Übungen |
 
-Mathematik ......... 13-18 (II) *2)
+| Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-45) | III6) |
 
-Biologie und
+| sonstige. | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-Umweltkunde ...... 7-12 III
+| Gesamtwochenstundenzahl | 30-32 | 30-32 | 31-35 | 33-36 | 124-132 |
 
-Chemie ............. 2-4 (III)
+_________________________
 
-Physik ............. 5-9 (III)
+1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
 
-Musikerziehung ..... 3) 2) 2) 2) 9) (IVa)
+2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-Bildnerische )2 *3) )2 *3) )2 *3) )2 *3) )8
+2a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-Erziehung ........ 3) 2) 2) 2) 9) (IVa)
+3) Alternativ: Chor oder Orchester oder Bildnerische Erziehung.
 
-Technisches Werken )
+4) Als alternativer Pflichtgegenstand.
 
-*4) ............ ) 7-12 IV
+5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-Textiles Werken *4) )
+6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-Bewegung und Sport . 11-16 (IVa)
-
---------------------------------------------------------------------
-
-Lehrver-
-
-Verbindliche Übungen Klassen und Wochenstunden Summe *1) pflich-
-
-Unter- tungs-
-
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe gruppe
-
---------------------------------------------------------------------
-
-Berufsorientierung .. - 0-1 0-1 1-2 1-4 *5) III *6)
-
-sonstige ............ 0-1 0-1 0-1 0-1 0-4
-
---------------------------------------------------------------------
-
-Gesamtwochenstundenzahl 30-32 30-32 31-35 33-36 124-132
-
---------------------------------------------------------------------
-
-*1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
-
-*2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
-
-*2a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
-
-*3) Alternativ: Chor oder Orchester oder Bildnerische Erziehung. *4) Als alternativer Pflichtgegenstand.
-
-*5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
-
-*6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-
-Freigegenstände, unverbindliche Übungen, Förderunterricht:
+### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrververpflich-tungsgruppe |
 
-Pflicht- Klassen und Wochenstunden Summe Lehrver
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 
-gegenstände Unter- verpflich-
+| Religion | 2 | 2 | 2 | 2 | 2 | (III) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe tungsgruppe
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) 1) |
 
-____________________________________________________________________
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) 1) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Latein | - | - | 4 | 3 | 7 | (I) |
 
-Deutsch ......... 4 4 4 4 16 (I) *1)
+| Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 
-Lebende Fremd-
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-sprache ......... 4 4 3 3 14 (I) *1)
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 
-Latein .......... - - 4 3 7 (I)
+| Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
-Geschichte und
+| Chemie | 2 | 2 | (III) |
 
-Sozialkunde ..... 2 2 2 6 (III)
+| Physik | 1 | 2 | 2 | 5 | (III) |
 
-Geographie und
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40101285/image005.png | /Dokumente/Bundesnormen/NOR40101285/image006.png | /Dokumente/Bundesnormen/NOR40101285/image006.png | /Dokumente/Bundesnormen/NOR40101285/image006.png | /Dokumente/Bundesnormen/NOR40101285/image007.png | (IVa) (IVa) |
 
-Wirtschafts-
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40101285/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
 
-kunde ........... 2 1 2 2 7 (III)
+| Bewegung und Sport | 3 | 3 | 3 | 3 | 12 | (IVa) |
 
-Mathematik ...... 4 4 3 3 14 (II) *1)
+| Verbindliche Übung |
 
-Biologie und
+| Berufsorientierung | x 4) | x 4) | III 5) |
 
-Umweltkunde ..... 2 2 1 2 7 III
+| Gesamtwochenstundenzahl | 31 | 31 | 34 | 36 | 132 |
 
-Chemie .......... 2 2 (III)
+_________________
 
-Physik .......... 1 2 2 5 (III)
+1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-Musikerziehung .. 3 2 2 2 9 (IVa)
+2) Alternativ: Chor oder Orchester oder Bildnerische Erziehung.
 
-Bildnerische
+3) Als alternativer Pflichtgegenstand.
 
-Erziehung ....... 3) 2*) 2) 2*) 2) 2*) 2) 2*) 9) 8 (IVa)
+4) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
-Technisches )
+5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-Werken/ .........)
-
-Textiles )
-
-Werken/ .........) 2 2 2 2 8 IV
-
-Bewegung und Sport 3 3 3 3 12 (IVa)
-
-____________________________________________________________________
-
-Verbindliche
-
-Übung
-
-Berufs-
-
-orientierung x 4) x 4) III *5)
-
-____________________________________________________________________
-
-Gesamtwochen-
-
-stundenzahl 31 31 34 36 132
-
---------------------------------------------------------------------
-
-*1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
-
-*2) Alternativ: Chor oder Orchester oder Bildnerische Erziehung. *3) Als alternativer Pflichtgegenstand.
-
-*4) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
-
-*5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-
-Freigegenstände :
+### Freigegenstände :
 
 Wie Anlage A für das Gymnasium, jedoch ohne die Freigegenstände Technisches Werken und Textiles Werken.
 
-Unverbindliche Übungen, Förderunterricht:
+### Unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A für das Gymnasium.
 
-Oberstufe
+## Oberstufe
 
-a) PFLICHTGEGENSTÄNDE
+## a) PFLICHTGEGENSTÄNDE
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrververpflich-tungsgruppe |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Unterstufe |
 
-gegenstände Unter- verpflich-
+| Religion | 2 | 2 | 2 | 8 | (III) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
-____________________________________________________________________
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Latein | 3 | 3 | 3 | 12 | (I) |
 
-Deutsch ......... 3 3 3 3 12 (I)
+| Geschichte und Sozialkunde | 1 | 2 | 2 | 2 | 7 | (III) |
 
-Erste
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-lebende Fremd-
+| Mathematik | 3 | 3 | 3 | 3 | 12 | (II) |
 
-sprache ......... 3 3 3 3 12 (I)
+| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
 
-Latein .......... 3 3 3 3 12 (I)
+| Chemie | – | – | 2 | 2 | 4 | (III) |
 
-Geschichte und
+| Physik | – | 3 | 2 | 2 | 7 | (III) |
 
-Sozialkunde/
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-Politische
+| Informatik | 2 | – | – | – | 2 | II |
 
-Bildung ......... 1 2 2 2 7 (III)
+| Musikerziehung *) | 4/2 | 3/2 | 4/2 | 3/2 | 14/8 | (IVa) 3) |
 
-Geographie und
+| Bildnerische Erziehung *) | 2/4 | 2/3 | 2/4 | 2/3 | 8/14 | (IVa) 3) |
 
-Wirtschafts-
+| Technisches Werken/Textiles Werken *) | 2 | 2 | – | – | 4 | IV |
 
-kunde ........... 2 1 2 2 7 (III)
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-Mathematik ...... 3 3 3 3 12 (II)
+| Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
 
-Biologie und
+| /Dokumente/Bundesnormen/NOR40101285/image008.png |
 
-Umweltkunde ..... 2 2 - 2 6 III
+| bb) Wahlpflichtgegenstände | 6 | 6 |
 
-Chemie .......... - - 2 2 4 (III)
+| Gesamtwochenstundenzahl aa) + bb) | 134 |
 
-Physik .......... - 3 2 2 7 (III)
-
-Psychologie und
-
-Philosophie ..... - - 2 2 4 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung
-
-*) .............. 4/2 3/2 4/2 3/2 14/8 (IVa) *3)
-
-Bildnerische
-
-Erziehung *) .... 2/4 2/3 2/4 2/3 8/14 (IVa) *3)
-
-Technisches )
-
-Werken ..........)
-
-Textiles )
-
-Werken *) .......) 2 2 - - 4 IV
-
-Bewegung und Sport 3 2 2 2 9 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflichtgegen-
-
-stände 32 31 32 33 128
-
---------------------
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände ..... 6 6
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 134
-
---------------------------------------------------------------------
+________________________
 
 *) Typenbildende Pflichtgegenstände.
 
-*1) Alternative Pflichtgegenstände.
+1) Alternative Pflichtgegenstände.
+
+3) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
 
 Wie Anlage A für das Gymnasium, mit folgender Abweichung:
 
@@ -328,23 +208,23 @@ Wie Anlage A für das Gymnasium, mit folgender Abweichung:
 
 Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Bildnerische Erziehung” ist folgende Zeile einzufügen:
 
-„Bildnerisches Gestalten und Werkerziehung ................ - (2) (2) 2 4/2 IV.
+| „Bildnerisches Gestalten und Werkerziehung .. | – | (2) | 2 | 2 | 4/2 | IV.“ |
 
-b) FREIGEGENSTÄNDE
-
-Wie Anlage A.
-
-- c) UNVERBINDLICHE ÜBUNGEN
+### b) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-d) FÖRDERUNTERRICHT
+### c) UNVERBINDLICHE ÜBUNGEN
+
+Wie Anlage A.
+
+### d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
 
 ## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage A.
 
@@ -356,37 +236,25 @@ Siehe Anlage A.
 
 ## a. Pflichtgegenstände
 
-DEUTSCH
+### DEUTSCH
 
 Wie Anlage A, mit folgenden Abweichungen:
 
 Im Abschnitt “Bildungs- und Lehraufgabe” ist mit Wirksamkeit für die Unterstufe anzufügen:
 
-Als vordringliche Aufgaben müssen gelten: Erhaltung und Stärkung
-
-der kindlichen Phantasie; Erziehung zu produktivem
-
-Denken, zu Selbständigkeit und Kritikfähigkeit; Weckung der
-
-Freude an der Dichtung, Förderung des Verständnisses ihrer
-
-Formen und Gehalte; Anleitung zu eigenen - wenn auch
-
-bescheidenen - schöpferischen Gestaltungsversuchen; Pflege
-
-der verschiedensten Arten des darstellenden Spieles.
+Als vordringliche Aufgaben müssen gelten: Erhaltung und Stärkung der kindlichen Phantasie; Erziehung zu produktivem Denken, zu Selbständigkeit und Kritikfähigkeit; Weckung der Freude an der Dichtung, Förderung des Verständnisses ihrer Formen und Gehalte; Anleitung zu eigenen – wenn auch bescheidenen – schöpferischen Gestaltungsversuchen; Pflege der verschiedensten Arten des darstellenden Spieles.
 
 ## ERSTE LEBENDE FREMDSPRACHE
 
-E n g l i s c h
+### Englisch
 
 Wie Anlage A.
 
-LATEIN
+### LATEIN
 
 Wie Anlage A für das Gymnasium.
 
-Geschichte und Sozialkunde/Politische Bildung
+### Geschichte und Sozialkunde/Politische Bildung
 
 Wie Anlage A, mit folgender Ergänzung:
 
@@ -394,97 +262,59 @@ Im Abschnitt “Didaktische Grundsätze” ist mit Wirksamkeit für die Unterstu
 
 Den kulturgeschichtlichen Aspekten und den Querverbindungen zu anderen Unterrichtsgegenständen ist besondere Bedeutung zuzumessen.
 
-GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+### GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
 Wie Anlage A.
 
-MATHEMATIK
+### MATHEMATIK
 
 Wie Anlage A, mit folgenden Ergänzungen:
 
 Im Abschnitt “Bildungs- und Lehraufgabe” ist mit Wirksamkeit für die Unterstufe anzufügen:
 
-Weckung der Freude an mathematischem Denken und an der
+Weckung der Freude an mathematischem Denken und an der Schönheit geometrischer Konstruktionen.
 
-Schönheit geometrischer Konstruktionen.
+Erlebnis der Mathematik als Herausforderung an schöpferische Phantasie, Verstandeskraft, Arbeitswillen, Ausdauer und Genauigkeit.
 
-Erlebnis der Mathematik als Herausforderung an
-
-schöpferische Phantasie, Verstandeskraft, Arbeitswillen, Ausdauer und Genauigkeit.
-
-Kenntnis einiger Querverbindungen zwischen Mathematik,
-
-Bildender Kunst, Musik und Kulturgeschichte.
+Kenntnis einiger Querverbindungen zwischen Mathematik, Bildender Kunst, Musik und Kulturgeschichte.
 
 Im Abschnitt “Didaktische Grundsätze” ist mit Wirksamkeit für die Unterstufe anzufügen:
 
-Wird auch der Einstieg in die mathematische Problematik meist
+Wird auch der Einstieg in die mathematische Problematik meist aus der Anschauung und Alltagserfahrung zu erfolgen haben, so ist doch früh das Verständnis für abstrakte Methoden und Modelle zu wecken, zunächst als Spiel mit selbstgegebenen Regeln (fallweise auch im Team), später als schrittweiser Aufbau eines umfassenden Systems.
 
-aus der Anschauung und Alltagserfahrung zu erfolgen haben, so ist
+Durch Pflege sinnvoller Querverbindungen zu anderen Unterrichtsgegenständen (insbesondere zu Musikerziehung, Bildnerischer Erziehung sowie Geschichte und Sozialkunde) soll jede Isolierung mathematischen Wissens und Könnens vermieden werden. Mit Beharrlichkeit soll auf sorgfältige Arbeitsweise, auf Genauigkeit und gefällige äußere Form, insbesondere der geometrischen Konstruktionen, geachtet werden, wobei die sinnvolle Verwendung von Farben stets willkommen ist.
 
-doch früh das Verständnis für abstrakte Methoden und Modelle zu
-
-wecken, zunächst als Spiel mit selbstgegebenen Regeln (fallweise
-
-auch im Team), später als schrittweiser Aufbau eines umfassenden
-
-Systems.
-
-Durch Pflege sinnvoller Querverbindungen zu
-
-anderen Unterrichtsgegenständen (insbesondere zu
-
-Musikerziehung, Bildnerischer Erziehung sowie Geschichte und
-
-Sozialkunde) soll jede Isolierung mathematischen Wissens und
-
-Könnens vermieden werden. Mit Beharrlichkeit soll auf sorgfältige
-
-Arbeitsweise, auf Genauigkeit und gefällige äußere Form,
-
-insbesondere der geometrischen Konstruktionen, geachtet werden,
-
-wobei die sinnvolle Verwendung von Farben stets willkommen ist.
-
-BIOLOGIE UND UMWELTKUNDE
+### BIOLOGIE UND UMWELTKUNDE
 
 Wie Anlage A.
 
-PHYSIK
+### PHYSIK
 
 Wie Anlage A, mit folgender Ergänzung:
 
 Im Abschnitt „Bildungs- und Lehraufgabe“ ist mit Wirksamkeit für die Unterstufe anzufügen:
 
-Querverbindungen zu anderen Unterrichtsgegenständen, insbesondere
+Querverbindungen zu anderen Unterrichtsgegenständen, insbesondere zu Musikerziehung (Klangerzeugung, Musikinstrumente, Tonintervalle) beziehungsweise zu Bildnerischer Erziehung (Farbenlehre), zu Geschichte und Sozialkunde sowie zu Geographie und Wirtschaftskunde sind zu pflegen.
 
-zu Musikerziehung (Klangerzeugung, Musikinstrumente, Tonintervalle)
-
-beziehungsweise zu Bildnerischer Erziehung (Farbenlehre),
-
-zu Geschichte und Sozialkunde sowie zu Geographie und
-
-Wirtschaftskunde sind zu pflegen.
-
-PSYCHOLOGIE UND PHILOSOPHIE
+### PSYCHOLOGIE UND PHILOSOPHIE
 
 Wie Anlage A für das Gymnasium.
 
-INFORMATIK
+### INFORMATIK
 
 Wie Anlage A.
 
-## MUSIKERZIEHUNG
+### MUSIKERZIEHUNG
 
-Unterstufe
+## Unterstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Musikunterricht soll einen selbstständigen, weiterführenden Umgang mit Musik unter Beachtung altersspezifischer Voraussetzungen auf der Basis von Handlungsorientiertheit, Aktualität, kultureller Tradition und Lebensnähe vermitteln. Dies soll in der aktiven Auseinandersetzung mit möglichst vielen musikalischen Bereichen, Epochen und Ausdrucksformen erfolgen. Dabei sollen ästhetische Wahrnehmungsfähigkeit, Vorstellungskraft, Ausdrucksfähigkeit und Fantasie der Schülerinnen und Schüler eine Erweiterung und Differenzierung erfahren.
 
-Die systematische und aufbauende - ausgehend von den Vorkenntnissen - Weiterentwicklung der musikalische Fertigkeiten der Schülerinnen und Schüler ist das Ziel. Im Laufe der vier Unterrichtsjahre ist ein Repertoire an Liedern, Tänzen, Instrumentalstücken und Hörbeispielen zu entwickeln und zu festigen. Durch die Beschäftigung mit Musik sollen Konzentrationsfähigkeit, Leistungsbereitschaft, Selbstdisziplin, Teamfähigkeit, Kommunikationsfähigkeit und Toleranz gefördert werden.
+Die systematische und aufbauende – ausgehend von den Vorkenntnissen – Weiterentwicklung der musikalische Fertigkeiten der Schülerinnen und Schüler ist das Ziel. Im Laufe der vier Unterrichtsjahre ist ein Repertoire an Liedern, Tänzen, Instrumentalstücken und Hörbeispielen zu entwickeln und zu festigen. Durch die Beschäftigung mit Musik sollen Konzentrationsfähigkeit, Leistungsbereitschaft, Selbstdisziplin, Teamfähigkeit, Kommunikationsfähigkeit und Toleranz gefördert werden.
 
-Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen - auch mit Hilfe von fächerübergreifendem Unterricht - erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
+Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen – auch mit Hilfe von fächerübergreifendem Unterricht – erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
 
 Kritikfähigkeit und Bewertung musikalischen Geschehens und künstlerischer Leistungen unter Anwendung fachkundiger Äußerung wird angestrebt. Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden.
 
@@ -492,17 +322,17 @@ Die Schülerinnen und Schüler sollen befähigt werden, am regionalen Kulturlebe
 
 Besonderer Wert ist auf die Bewusstmachung der musikalischen Identität Österreichs im historischen, regionalen und internationalen Kontext zu legen.
 
-Beitrag zu den Aufgabenbereichen der Schule:
+### Beitrag zu den Aufgabenbereichen der Schule:
 
-- - Musik als wesentlicher Bestandteil in Kult und Religion
+- – Musik als wesentlicher Bestandteil in Kult und Religion
 
-- - Religion und Weltanschauung als Impuls für kompositorisches Schaffen
+- – Religion und Weltanschauung als Impuls für kompositorisches Schaffen
 
-- - Musik als nonverbale, wertprägende Sprache, die auf Empfinden, Vitalität, Gemüt, Atmosphäre, Zusammengehörigkeitsgefühl, Gemeinschaftserlebnis wirkt
+- – Musik als nonverbale, wertprägende Sprache, die auf Empfinden, Vitalität, Gemüt, Atmosphäre, Zusammengehörigkeitsgefühl, Gemeinschaftserlebnis wirkt
 
-- - Musik als Spiegel und Former des Lebensgefühls und des Zeitgeistes
+- – Musik als Spiegel und Former des Lebensgefühls und des Zeitgeistes
 
-Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen:
 
 Sprache und Kommunikation:
 
@@ -510,7 +340,7 @@ Verständigungsmöglichkeiten über die Sprache hinaus; Textgestaltung mit musik
 
 Mensch und Gesellschaft:
 
-Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten - sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb - Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor - Musikland Österreich - Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit
+Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten – sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb – Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor – Musikland Österreich – Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit
 
 Natur und Technik:
 
@@ -518,17 +348,17 @@ Akustik und Instrumentenkunde, physiologische Grundlagen des Hörens und der Sti
 
 Gesundheit und Bewegung:
 
-künstlerische Komponente von Bewegung; Schulung der Motorik; sich Bewusstmachen von Raum-Zeit-Dynamikverbindungen; Vernetzung beider Gehirnhälften - musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung - Stimulierung; Schärfung der Sinne - Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung
+künstlerische Komponente von Bewegung; Schulung der Motorik; sich Bewusstmachen von Raum-Zeit-Dynamikverbindungen; Vernetzung beider Gehirnhälften – musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung – Stimulierung; Schärfung der Sinne – Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung
 
 Kreativität und Gestaltung:
 
-Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität - individuell und in Gemeinschaft; nonverbale Kommunikation; emotionale Intelligenz - emotionale Befindlichkeit mit Musik
+Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität – individuell und in Gemeinschaft; nonverbale Kommunikation; emotionale Intelligenz – emotionale Befindlichkeit mit Musik
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Lehrplanbereiche vokales Musizieren, instrumentales Musizieren, Bewegen, Gestalten, Hören, Grundwissen sind immer im Zusammenhang zu sehen und dem jeweiligen Lernziel entsprechend zu vernetzen. Dabei sind fächerübergreifende und fächerverbindende Aspekte besonders zu berücksichtigen.
 
-Grundlage für theoretisches Wissen hat das musikalische Handeln - auch mit improvisatorischen Mitteln - und der Zusammenhang mit dem musikalischen Werk zu sein. Die einzelnen Stufen: Kennenlernen - Erfahren und Erleben - Erlernen, Erarbeiten und Üben - Wissen und Anwenden (rezeptiv, reproduktiv, kreativ) sind zielorientiert einzusetzen. Ausgehend von den Erfahrungen der Schülerinnen und Schüler ist das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen vor allem praxisorientiert zu wecken und weiter zu entwickeln. Dabei sind auch regionale musikalische Traditionen zu berücksichtigen.
+Grundlage für theoretisches Wissen hat das musikalische Handeln – auch mit improvisatorischen Mitteln – und der Zusammenhang mit dem musikalischen Werk zu sein. Die einzelnen Stufen: Kennenlernen – Erfahren und Erleben – Erlernen, Erarbeiten und Üben – Wissen und Anwenden (rezeptiv, reproduktiv, kreativ) sind zielorientiert einzusetzen. Ausgehend von den Erfahrungen der Schülerinnen und Schüler ist das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen vor allem praxisorientiert zu wecken und weiter zu entwickeln. Dabei sind auch regionale musikalische Traditionen zu berücksichtigen.
 
 Instrumente, Materialien, Medien und aktuelle Technologien sind mit einzubeziehen. Durch selbstständiges Lernen in verschiedensten Sozialformen ist das Interesse zu fördern, der Lernerfolg zu sichern und zu partnerschaftlichem und kommunikativem Verhalten beizutragen.
 
@@ -540,101 +370,81 @@ Projekte und Veranstaltungen können die Schülerinnen und Schüler zu künstler
 
 Die Zusammenarbeit mit dem Instrumentalunterricht bzw. Chor oder Orchester hat zur notwendigen Verbindung von Musizierpraxis, theoretischem Wissen und Reflexion über Musik beizutragen.
 
-Lehrstoff:
+### Lehrstoff:
 
-Kernbereich:
+### Kernbereich:
 
-- 1. und 2. Klasse
+### 1. und 2. Klasse
 
-Vokales Musizieren:
+### Vokales Musizieren:
 
 Stimmbildung und Sprecherziehung in Gruppen und chorisch (Lockerung, Haltung, Atmung, Ansatz, Artikulation); Repertoireerwerb auch unter Berücksichtigung der Hörerfahrung und der regionalen musikalischen Traditionen; Erarbeiten und Üben ein- und mehrstimmiger Lieder und Sprechstücke im Hinblick auf musikalische und sprachliche Genauigkeit; Gestaltung von Liedern aus verschiedenen Stilrichtungen, Epochen und Kulturkreisen mit oder ohne Begleitung, auch in Verbindung mit Bewegung; Blattsingübungen im Oktavraum
 
-Instrumentales Musizieren:
+### Instrumentales Musizieren:
 
 Handhabung von Rhythmusinstrumenten und Stabspielen; Musizieren mit herkömmlichen, selbst gebauten, elektronischen und Körperinstrumenten; Gruppenimprovisationen und Erfindungsübungen als Anregung zu kreativem Gestalten; Erarbeiten von Begleitmustern; praktische Umsetzung von musikkundlichen Inhalten
 
-Bewegen:
+### Bewegen:
 
 Bewegung in Verbindung mit Stimmbildung; Erarbeiten und Üben von Körperhaltung und Bewegungsabläufen; gebundene und freie Bewegungsformen auch unter Einbeziehung von Materialien und Instrumenten; Erfahren von Metrum, Takt, Rhythmus, Melodie sowie Form, Klang und Stil durch Bewegung; Gruppentänze, vorgegebene und selbsterarbeitete Tanzformen, Tanzlieder
 
-Gestalten:
+### Gestalten:
 
 Textliches, darstellendes und bildnerisches Gestalten zur Musik; kreatives Spiel mit Rhythmen, Tönen und Klängen; Nutzung von Medien und neuen Technologien
 
-Hören:
+### Hören:
 
 Erfahren, Beschreiben und Bewerten der akustischen Umwelt; Entwicklung von emotionalen, aber auch kognitiven Bezügen zur Musik durch Hören ausgewählter Beispiele aus verschiedenen Epochen, Stilen, Funktionsbereichen und Kulturkreisen und beim vokalen und instrumentalen Musizieren
 
-Grundwissen:
+### Grundwissen:
 
-- 1. Klasse:
+### 1. Klasse:
 
-Grundbegriffe der Musiklehre vor allem in Zusammenhang mit dem Klassenrepertoire: grafische und traditionelle Notation als Basis für das Singen, Musizieren und Hören; Halbtonschritte, Ganztonschritte und Intervalle in Verbindung mit Tonleitern;
+Grundbegriffe der Musiklehre vor allem in Zusammenhang mit dem Klassenrepertoire: grafische und traditionelle Notation als Basis für das Singen, Musizieren und Hören; Halbtonschritte, Ganztonschritte und Intervalle in Verbindung mit Tonleitern; Pentatonik; Einführung in die Klangstrukturen neuer Musik; Dreiklänge (Dur, Moll); Metrum, Takt, Rhythmus; Tempobezeichnungen; dynamische Bezeichnungen; Entwicklung von zeitlichen und dynamischen Vorstellungen; Motiv, Thema; Wiederholung, Sequenz, Variierung; zwei- und dreiteilige Liedform; Einblicke in das Leben von Musikerinnen und Musikern in Zusammenhang mit ausgewählten Musikbeispielen; Aufbau eines musikalischen Fachvokabulars
 
-Pentatonik; Einführung in die Klangstrukturen neuer Musik;
+### 2. Klasse:
 
-Dreiklänge (Dur, Moll); Metrum, Takt, Rhythmus; Tempobezeichnungen;
+Molltonleitern; Feinbestimmung der Intervalle; Chromatik; Dreiklangsarten (Dur, Moll, vermindert, übermäßig); Dreiklangsumkehrungen; Klangstrukturen neuer Musik; Quintenzirkel; die menschliche Stimme: Funktionsweise, Gattungen; optisches und akustisches Erkennen der gebräuchlichen Instrumente und deren Spielweise; Variation, Reihenform, Rondo; Musikerinnen und Musiker in ihrem historisch-sozialen Umfeld in Verbindung mit ausgewählten Musikbeispielen
 
-dynamische Bezeichnungen; Entwicklung von zeitlichen und dynamischen Vorstellungen; Motiv, Thema; Wiederholung, Sequenz, Variierung; zwei- und dreiteilige Liedform; Einblicke in das Leben von Musikerinnen und Musikern in Zusammenhang mit ausgewählten Musikbeispielen; Aufbau eines musikalischen Fachvokabulars
+### 3. und 4. Klasse:
 
-- 2. Klasse:
-
-Molltonleitern; Feinbestimmung der Intervalle; Chromatik;
-
-Dreiklangsarten (Dur, Moll, vermindert, übermäßig);
-
-Dreiklangsumkehrungen; Klangstrukturen neuer Musik; Quintenzirkel;
-
-die menschliche Stimme: Funktionsweise, Gattungen; optisches und akustisches Erkennen der gebräuchlichen Instrumente und deren Spielweise; Variation, Reihenform, Rondo; Musikerinnen und Musiker in ihrem historisch-sozialen Umfeld in Verbindung mit ausgewählten Musikbeispielen
-
-- 3. und 4. Klasse:
-
-Vokales Musizieren:
+### Vokales Musizieren:
 
 Stimmbildung unter Berücksichtigung der körperlichen und entwicklungspsychologischen Voraussetzungen; stilgerechter Einsatz der Stimme; Wiederholung, Festigung und Erweiterung des Repertoires; Erarbeiten und Üben ein- und mehrstimmiger Lieder unter Berücksichtigung der mutierenden Stimmen und im Hinblick auf musikalische und sprachliche Genauigkeit; exemplarische Lieder zur Musikgeschichte und aus verschiedenen Kulturkreisen in möglichst stilgerechter Umsetzung; Sprechstücke
 
-Instrumentales Musizieren:
+### Instrumentales Musizieren:
 
-Ensemblebildung entsprechend dem instrumentalen Ausbildungsstand; Musizieren von Stücken verschiedener Epochen und Stilrichtungen in unterschiedlichen Notationsformen; Erarbeiten von Begleitmustern mit erweiterten technischen und musikalschen Ansprüchen; praktische Umsetzung der musikkundlichen Inhalte
+Ensemblebildung entsprechend dem instrumentalen Ausbildungsstand; Musizieren von Stücken verschiedener Epochen und Stilrichtungen in unterschiedlichen Notationsformen; Erarbeiten von Begleitmustern mit erweiterten technischen und musikalischen Ansprüchen; praktische Umsetzung der musikkundlichen Inhalte
 
-Bewegen:
+### Bewegen:
 
 Bewegung in Verbindung mit Stimmbildung; verschiedene Bewegungsformen und Tänze unter Berücksichtigung der aktuellen Musik; exemplarische Tänze zur Musikgeschichte und aus verschiedenen Kulturkreisen
 
-Gestalten:
+### Gestalten:
 
 Gestaltung von Musikstücken mit gegebenen oder selbst erfundenen rhythmischen und melodischen Motiven, Texten und Bewegungsabläufen; Einbeziehung aktueller Medien; musikalische Umsetzung von Stimmungen und Gefühlen und bildlichen Darstellungen; Gestaltung szenischer Abläufe
 
-Hören:
+### Hören:
 
 Hören von Musik in Bezug auf Formen, Gattungen und Stile aus verschiedenen Epochen und Kulturkreisen; kritische Auseinandersetzung mit den Wirkungen von Musik; fachliches Verbalisieren von Hörerfahrungen
 
-Grundwissen:
+### Grundwissen:
 
-- 3. Klasse:
+### 3. Klasse:
 
-Akkordverbindungen; Funktionsharmonik; Schlussformen; Septakkorde;
+Akkordverbindungen; Funktionsharmonik; Schlussformen; Septakkorde; modale Tonarten; Ganztonleiter; Lied, Oper, Oratorium, Musical; Suite, Konzert, Programmmusik; Grundlagen der Akustik und Instrumentenkunde; Ensembles und Besetzungen in verschiedenen Epochen und Kulturkreisen; Musik und Biografien von Musikerinnen und Musikern in ihrem historisch-sozialen Umfeld; Auseinandersetzung mit der akustischen Umwelt; Umgang mit Medien
 
-modale Tonarten; Ganztonleiter; Lied, Oper, Oratorium, Musical;
+### 4. Klasse:
 
-Suite, Konzert, Programmmusik; Grundlagen der Akustik und Instrumentenkunde; Ensembles und Besetzungen in verschiedenen Epochen und Kulturkreisen; Musik und Biografien von Musikerinnen und Musikern in ihrem historisch-sozialen Umfeld; Auseinandersetzung mit der akustischen Umwelt; Umgang mit Medien
+Polyphone Techniken; Sonatenhauptsatzform; Sonate und Symphonie; Kompositionstechniken des 20. Jahrhunderts; zeitgenössische Musik; die großen Entwicklungslinien der Musik und ihre bedeutenden Persönlichkeiten im historischen, sozialen und wirtschaftlichen Umfeld; Musik und Computer
 
-- 4. Klasse:
-
-Polyphone Techniken; Sonatenhauptsatzform; Sonate und Symphonie;
-
-Kompositionstechniken des 20. Jahrhunderts; zeitgenössische Musik;
-
-die großen Entwicklungslinien der Musik und ihre bedeutenden Persönlichkeiten im historischen, sozialen und wirtschaftlichen Umfeld; Musik und Computer
-
-Erweiterungsbereich:
+### Erweiterungsbereich:
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im Dritten Teil)
 
-Oberstufe
+## Oberstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Wie im Pflichtgegenstand Musikerziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
@@ -644,11 +454,11 @@ Ziel muss der Transfer vom Tun zum Wissen in musikpraktischer, musiktheoretische
 
 Der emotionale und intellektuelle Umgang mit Kunst- und Kultur soll zur individuellen und erfüllten Lebensgestaltung der Schülerinnen und Schüler wesentlich beitragen und mögliche Berufsperspektiven eröffnen. Die umfassende musikalische Ausbildung bildet Grundlagen für weiterführende Studien im musikalischen Bereich.
 
-Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen:
 
 Wie im Pflichtgegenstand Musikerziehung (Anlage A).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Wie im Pflichtgegenstand Musikerziehung (Anlage A); die Stundensumme in der Oberstufe ist höher als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist. Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
@@ -662,133 +472,133 @@ Spezifisch musikalische Aspekte sind mit dem gesamten künstlerischen Bereich (Q
 
 Für die Sicherung des Unterrichtsertrages sind Hausübungen vorzusehen. In der 7. Klasse sind vier Schularbeiten (je zwei pro Semester, davon zwei zweistündige), in der 8. Klasse drei Schularbeiten (zwei zweistündige im ersten Semester, eine dreistündige im zweiten Semester) durchzuführen.
 
-Lehrstoff:
+### Lehrstoff:
 
-Musikpraxis
+### Musikpraxis
 
 Singen und vokales Gestalten, instrumentales Musizieren, Improvisation, rhythmisches Gestalten, Bewegung und Körperausdruck, aktives Hören, Erwerb eines vielfältigen Musikrepertoires
 
-- 5. und 6. Klasse:
+### 5. und 6. Klasse:
 
-  - - rhythmische, melodische und harmonische Übungen mit Stimme, Körper und Instrument
+- – rhythmische, melodische und harmonische Übungen mit Stimme, Körper und Instrument
 
-  - - Stimmbildungsübungen im Hinblick auf Tonumfang, Registerausgleich, Klangentwicklung und -differenzierung
+- – Stimmbildungsübungen im Hinblick auf Tonumfang, Registerausgleich, Klangentwicklung und -differenzierung
 
-  - - Gehörtraining als Basis für das Erfassen formaler, melodischer, harmonischer und rhythmischer Klangabläufe
+- – Gehörtraining als Basis für das Erfassen formaler, melodischer, harmonischer und rhythmischer Klangabläufe
 
-  - - Verknüpfen von Sprache, Rhythmus, Klang und Bewegung
+- – Verknüpfen von Sprache, Rhythmus, Klang und Bewegung
 
-  - - Gestalten freier und programmatischer Improvisationen, Umsetzen von Musik in Tanz und Bewegungsgestaltungen, Klangexperimente
+- – Gestalten freier und programmatischer Improvisationen, Umsetzen von Musik in Tanz und Bewegungsgestaltungen, Klangexperimente
 
-  - - Erkennen, Nachvollziehen und Gestalten musikalischer Elemente und Formen
+- – Erkennen, Nachvollziehen und Gestalten musikalischer Elemente und Formen
 
-  - - Singen und Musizieren in unterschiedlichen Tonsystemen nach Gehör und Notation
+- – Singen und Musizieren in unterschiedlichen Tonsystemen nach Gehör und Notation
 
-  - - Singen in mehrstimmigen Sätzen - Repertoireerwerb österreichischer, europäischer und außereuropäischer Lieder sowie verschiedener Stile und Epochen in variablen Besetzungen
+- – Singen in mehrstimmigen Sätzen – Repertoireerwerb österreichischer, europäischer und außereuropäischer Lieder sowie verschiedener Stile und Epochen in variablen Besetzungen
 
-  - - Aktionen zur Vernetzung von Musik mit anderen künstlerischen Ausdrucksformen
+- – Aktionen zur Vernetzung von Musik mit anderen künstlerischen Ausdrucksformen
 
-  - - differenziertes und individuelles Einsetzen von Instrumenten und musikspezifischer Software
+- – differenziertes und individuelles Einsetzen von Instrumenten und musikspezifischer Software
 
-  - - Präsentieren des erarbeiteten Repertoires
+- – Präsentieren des erarbeiteten Repertoires
 
-- 7. und 8. Klasse:
+### 7. und 8. Klasse:
 
-  - - Weiterführung der Musikpraxis mit gesteigerten Anforderungen
+- – Weiterführung der Musikpraxis mit gesteigerten Anforderungen
 
-  - - Erweiterung des Repertoires unter Berücksichtigung stilistischer Gesichtspunkte
+- – Erweiterung des Repertoires unter Berücksichtigung stilistischer Gesichtspunkte
 
-Musikkunde
+### Musikkunde
 
 Theorie und Geschichte der Musik, akustische und instrumentenkundliche Grundlagen, Formenlehre und Werkkunde
 
-- 5. und 6. Klasse:
+### 5. und 6. Klasse:
 
-  - - anhand des instrumentalen und vokalen Repertoires zusammenfassende Wiederholung der allgemeinen Musiklehre
+- – anhand des instrumentalen und vokalen Repertoires zusammenfassende Wiederholung der allgemeinen Musiklehre
 
-  - - Notation als Schlüssel zum Musikverständnis, Kennenlernen historischer und aktueller Notationsformen, notieren und realisieren von Musik in bzw. nach verschiedenen Notationsformen
+- – Notation als Schlüssel zum Musikverständnis, Kennenlernen historischer und aktueller Notationsformen, notieren und realisieren von Musik in bzw. nach verschiedenen Notationsformen
 
-  - - Grundlagen des vierstimmigen Satzes ausgehend sowohl von der Bass- als auch von der Melodiestimme
+- – Grundlagen des vierstimmigen Satzes ausgehend sowohl von der Bass- als auch von der Melodiestimme
 
-  - - Grundtechniken der motivisch - thematischen Arbeit
+- – Grundtechniken der motivisch – thematischen Arbeit
 
-  - - zweistimmige polyphone Satztechniken
+- – zweistimmige polyphone Satztechniken
 
-  - - Tonsysteme
+- – Tonsysteme
 
-  - - Stimmphysiologie
+- – Stimmphysiologie
 
-  - - akustische Grundlagen, Instrumentenkunde
+- – akustische Grundlagen, Instrumentenkunde
 
-  - - Klang und Funktion von Instrumenten und Ensembles in verschiedenen Epochen und Kulturkreisen
+- – Klang und Funktion von Instrumenten und Ensembles in verschiedenen Epochen und Kulturkreisen
 
-  - - Systematik der vokalen und instrumentalen Formen und Gattungen aller Stilepochen unter Berücksichtigung der praktischen vokalen und instrumentalen Kenntnisse; ausgewählte Literatur im entsprechenden musikhistorischen und biographischen Kontext
+- – Systematik der vokalen und instrumentalen Formen und Gattungen aller Stilepochen unter Berücksichtigung der praktischen vokalen und instrumentalen Kenntnisse; ausgewählte Literatur im entsprechenden musikhistorischen und biographischen Kontext
 
-- 7. und 8. Klasse:
+### 7. und 8. Klasse:
 
-  - - Erweiterung homophoner und polyphoner Satztechniken
+- – Erweiterung homophoner und polyphoner Satztechniken
 
-  - - Anregung zu eigenen Arrangements und Kompositionsversuchen auch unter Einbeziehung musikspezifischer Software
+- – Anregung zu eigenen Arrangements und Kompositionsversuchen auch unter Einbeziehung musikspezifischer Software
 
-  - - Entwicklungslinien der abendländischen Musikgeschichte in Verbindung mit Werkkunde
+- – Entwicklungslinien der abendländischen Musikgeschichte in Verbindung mit Werkkunde
 
-  - - Erkennen und Vergleichen zeitbedingter musikalischer Gestaltungsprinzipien sowie typischer stilistischer Merkmale verschiedener Epochen und Kulturen
+- – Erkennen und Vergleichen zeitbedingter musikalischer Gestaltungsprinzipien sowie typischer stilistischer Merkmale verschiedener Epochen und Kulturen
 
-Musikrezeption:
+### Musikrezeption:
 
-Interpretation, Werkverständnis im kulturhistorischen Kontext, kritische Auseinandersetzung mit den vielfältigen Erscheinungsformen von Musik, Erwerb eines vielfältigen Hörrepertoires, Begegnung mit außerschulischen Kulturtragenden, Musikvermittlerinnen - und vermittlern sowie Künstlerinnen und Künstlern
+Interpretation, Werkverständnis im kulturhistorischen Kontext, kritische Auseinandersetzung mit den vielfältigen Erscheinungsformen von Musik, Erwerb eines vielfältigen Hörrepertoires, Begegnung mit außerschulischen Kulturtragenden, Musikvermittlerinnen – und vermittlern sowie Künstlerinnen und Künstlern
 
-- 5. und 6. Klasse:
+### 5. und 6. Klasse:
 
-  - - Erfassen motivisch-thematischer Strukturen in kleineren musikalischen Einheiten und in größeren Zusammenhängen
+- – Erfassen motivisch-thematischer Strukturen in kleineren musikalischen Einheiten und in größeren Zusammenhängen
 
-  - - Hören und Erkennen grundlegender musikalischer Formstrukturen und ihrer Entwicklung auch mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
+- – Hören und Erkennen grundlegender musikalischer Formstrukturen und ihrer Entwicklung auch mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
 
-  - - Erwerb eines grundlegenden Hörrepertoires aus allen Epochen und Musikrichtungen
+- – Erwerb eines grundlegenden Hörrepertoires aus allen Epochen und Musikrichtungen
 
-  - - kritische Auseinandersetzung mit Musikangebot und Musikkonsum
+- – kritische Auseinandersetzung mit Musikangebot und Musikkonsum
 
-- 7. und 8. Klasse:
+### 7. und 8. Klasse:
 
-  - - Hören und Erfassen komplexer motivisch-thematischer Strukturen sowie musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
+- – Hören und Erfassen komplexer motivisch-thematischer Strukturen sowie musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
 
-  - - Verstehen von Informations- und Aussagegehalt von Musik und ihren Wirkungen auf die Hörerin bzw. den Hörer
+- – Verstehen von Informations- und Aussagegehalt von Musik und ihren Wirkungen auf die Hörerin bzw. den Hörer
 
-  - - Unterscheiden von Möglichkeiten der Beeinflussung menschlichen Befindens durch Musik
+- – Unterscheiden von Möglichkeiten der Beeinflussung menschlichen Befindens durch Musik
 
-  - - Erkennen der Zusammenhänge zwischen Komposition und soziokulturellem, politischem, religiösem und philosophischem Umfeld
+- – Erkennen der Zusammenhänge zwischen Komposition und soziokulturellem, politischem, religiösem und philosophischem Umfeld
 
-  - - Vergleichen von Interpretationen
+- – Vergleichen von Interpretationen
 
-  - - Bewusstmachen und Interpretieren musikhistorischer Entwicklungen aus der Sicht der Gegenwart
+- – Bewusstmachen und Interpretieren musikhistorischer Entwicklungen aus der Sicht der Gegenwart
 
-  - - Entwickeln eines ästhetischen Bewusstseins in der Vernetzung von musikpraktischen und kognitiven Inhalten
+- – Entwickeln eines ästhetischen Bewusstseins in der Vernetzung von musikpraktischen und kognitiven Inhalten
 
-CHOR
+### CHOR
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Ziele des Unterrichts sind die Erschließung der eigenen Stimme und deren Gebrauch als Mittel gemeinsamer, musikalischer Äußerung; das Kennenlernen von Chorliteratur als Weg zum besseren Musikverständnis und die Förderung von musikalischen Gemeinschaftserlebnissen. Dabei sollen den Schülerinnen und Schülern vielfältige Möglichkeiten praktischen Musizierens im Chor- und Ensemblemusizieren eröffnet werden, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen.
 
 Im Besonderen sind zu fördern:
 
-- - richtige Atmung in Verbindung mit Körpergefühl und Körperbewusstsein
+- – richtige Atmung in Verbindung mit Körpergefühl und Körperbewusstsein
 
-- - ökonomischer Gebrauch der Stimme
+- – ökonomischer Gebrauch der Stimme
 
-- - reine Intonation
+- – reine Intonation
 
-- - klangvolles Singen und Sprechen
+- – klangvolles Singen und Sprechen
 
-- - die stimmliche Entwicklung (Registerausgleich, Tonumfang)
+- – die stimmliche Entwicklung (Registerausgleich, Tonumfang)
 
-- - stimmliche und sprachliche Ausdrucksfähigkeit
+- – stimmliche und sprachliche Ausdrucksfähigkeit
 
-- - Entwicklung der inneren Tonvorstellung
+- – Entwicklung der inneren Tonvorstellung
 
-- - die Wahrnehmungsfähigkeit zum Erfassen formaler Verläufe, harmonischer Bezüge und stilistischer Merkmale
+- – die Wahrnehmungsfähigkeit zum Erfassen formaler Verläufe, harmonischer Bezüge und stilistischer Merkmale
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Bei der Auswahl der Chorliteratur ist aus Gründen der Motivation auf Stilvielfalt zu achten und der Interessensbereich der Schülerinnen und Schüler mit einzubeziehen. Dabei ist besonderes Augenmerk auf den verantwortungsvollen Umgang mit der Kinder- und Jugendstimme zu legen. Unter diesem Gesichtspunkt ist auch die Schonung während der Mutationsphase bzw. bei Erkältung oder während der Regeltage zu verstehen.
 
@@ -798,33 +608,33 @@ Vielfältige Auftritte des Chores zB bei Gottesdiensten, Festen, Feiern und Wett
 
 Alle Möglichkeiten der Zusammenarbeit mit Lehrerinnen und Lehrern anderer Unterrichtsgegenstände sind zu nützen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. bis 4. Klasse:
+### 1. bis 4. Klasse:
 
-  - - spielerische Übungen zu Zwerchfellatmung und Atemreflex, zu weichem Einsatz und Registerausgleich, auch in Verbindung mit Körperlockerungs- und Körperhaltungsübungen
+- – spielerische Übungen zu Zwerchfellatmung und Atemreflex, zu weichem Einsatz und Registerausgleich, auch in Verbindung mit Körperlockerungs- und Körperhaltungsübungen
 
-  - - Vokalbildungs- und Artikulationsübungen
+- – Vokalbildungs- und Artikulationsübungen
 
-  - - Vokalausgleichsübungen
+- – Vokalausgleichsübungen
 
-  - - textierte Übungen
+- – textierte Übungen
 
-  - - Resonanzübungen
+- – Resonanzübungen
 
-  - - geistliche und weltliche Chor- und Ensembleliteratur aus allen Epochen und Stilrichtungen auch unter Einbeziehung von Instrumenten
+- – geistliche und weltliche Chor- und Ensembleliteratur aus allen Epochen und Stilrichtungen auch unter Einbeziehung von Instrumenten
 
-  - - Gestaltungsaufgaben im Zusammenhang mit Texten, Bewegung und Instrumentalspiel
+- – Gestaltungsaufgaben im Zusammenhang mit Texten, Bewegung und Instrumentalspiel
 
-ORCHESTER
+### ORCHESTER
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Unter Berücksichtigung des Lehrplans aus Musikerziehung soll das Musizieren im Ensemble zu einem fundierten Musikverständnis führen und darüber hinaus Freude am gemeinsamen Tun vermitteln. Ziel ist die Entwicklung differenzierten Hörens in Bezug auf das eigene Spiel und den Zusammenklang des Ensembles.
 
 Vielfältige Musiziermöglichkeiten sollen das Auftreten der Schülerinnen und Schüler schulen und so zu ihrer Persönlichkeitsbildung beitragen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Bei der Auswahl der Literatur ist auf Stilvielfalt unter Einbeziehung der Interessensbereiche und der Berücksichtigung des Entwicklungsstandes der Schülerinnen und Schüler zu achten. Dabei ist die ständige Verbindung zu den Lehrplaninhalten aus Musikerziehung und gegebenenfalls Chor herzustellen.
 
@@ -832,39 +642,37 @@ Besonders begabten Schülerinnen und Schülern sind im Rahmen des Orchesters auc
 
 Präsentationen sowohl in als auch außerhalb der Schule sind regelmäßig vorzusehen. Dabei soll auch die Kooperation mit örtlichen oder regionalen Kulturinstitutionen oder Partnerschulen bereichernd wirken und das Repertoire erweitern helfen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. bis 4. Klasse:
+### 1. bis 4. Klasse:
 
-  - - dem technischen Können angepasste Ensembleliteratur aus verschiedenen Epochen und möglichst vielen Stilrichtungen unter Berücksichtigung der zeitgenössischen Musik
+- – dem technischen Können angepasste Ensembleliteratur aus verschiedenen Epochen und möglichst vielen Stilrichtungen unter Berücksichtigung der zeitgenössischen Musik
 
-  - - Erwerb musikkundlichen Wissens anhand des Repertoires
+- – Erwerb musikkundlichen Wissens anhand des Repertoires
 
-  - - Tonbildung, Atmung, Haltung, Phrasierung, Artikulation, Dynamik und Agogik
+- – Tonbildung, Atmung, Haltung, Phrasierung, Artikulation, Dynamik und Agogik
 
-  - - Entwicklung von Stilbewusstsein und Klangempfindung
+- – Entwicklung von Stilbewusstsein und Klangempfindung
 
-  - - Schulung der musikalischen Vorstellungskraft
+- – Schulung der musikalischen Vorstellungskraft
 
-  - - Üben von Auftrittssituationen
+- – Üben von Auftrittssituationen
 
-## BILDNERISCHE ERZIEHUNG
+### BILDNERISCHE ERZIEHUNG
 
-Unterstufe
+## Unterstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer
-
-Berücksichtigung der musischen Ausbildung:
+Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
 Im Hinblick auf die besonderen Begabungen der Schülerinnen und Schüler, die sich aufgrund der Eignungsprüfung für die Sonderform unter besonderer Berücksichtigung der musischen Ausbildung qualifiziert haben, und auf Basis der höheren Wochenstundenanzahl ist eine entsprechend stärkere Intensität in der Auseinandersetzung mit den Inhalten des Lehrstoffs und eine höhere Leistungsanforderung das Ziel.
 
-Beitrag zu den Aufgabenbereichen der Schule und Beiträge zu den Bildungsbereichen:
+### Beitrag zu den Aufgabenbereichen der Schule und Beiträge zu den Bildungsbereichen:
 
 Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A); die Stundensumme in der Unterstufe ist höher als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist. Darüber hinaus ist zu beachten:
 
@@ -878,101 +686,97 @@ Themen und Inhalte aktueller Anlässe sind ebenso wie fächerübergreifende und 
 
 Außerschulischer Expertinnen und Experten sowie ergänzende Unterrichtsveranstaltungen, die sich an örtlichen Gegebenheiten und aktuellen Anlässen orientieren sollen, sind in die Unterrichtsarbeit einzubeziehen. Dazu gehören auch Lehrausgänge zur Kunstbetrachtung am Original.
 
-Die Selbstständigkeit und Eigenständigkeit der Schülerinnen und Schüler in der Auseinandersetzung mit den Bildungsinhalten ist zunehmend - zB über schriftliche Reflexionen, Referate und Präsentationen - zu entwickeln und zu fördern.
+Die Selbstständigkeit und Eigenständigkeit der Schülerinnen und Schüler in der Auseinandersetzung mit den Bildungsinhalten ist zunehmend – zB über schriftliche Reflexionen, Referate und Präsentationen – zu entwickeln und zu fördern.
 
-Sachgebiete:
-
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A).
-
-Lehrstoff:
+### Sachgebiete:
 
 Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A).
 
-Darüber hinaus:
+### Lehrstoff:
 
-Kernbereich:
+Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Darüber hinaus:
 
-1.-4. Klasse:
+### Kernbereich:
+
+### 1.-4. Klasse:
 
 Die Schülerinnen und Schüler sollen
 
-- - bildnerische Gestaltungsmittel aus allen Sachbereichen systematisch kennen und erproben lernen
+- – bildnerische Gestaltungsmittel aus allen Sachbereichen systematisch kennen und erproben lernen
 
-- - sich mit der Vielfalt an Ausdrucksformen der bildenden Kunst vertieft auseinandersetzen
+- – sich mit der Vielfalt an Ausdrucksformen der bildenden Kunst vertieft auseinandersetzen
 
-- - vertieftes und differenziertes Wissen über kunsthistorische Zusammenhänge und ihre gesellschaftlichen Ursachen erwerben
+- – vertieftes und differenziertes Wissen über kunsthistorische Zusammenhänge und ihre gesellschaftlichen Ursachen erwerben
 
-- - das Fachvokabular kennen und konsequent anwenden lernen
+- – das Fachvokabular kennen und konsequent anwenden lernen
 
-- - sich mit selbst gewählten bildnerischen Themen und Inhalten sowie mit einzelnen Techniken aus dem visuellen und haptischen Bereich vertieft auseinandersetzen
+- – sich mit selbst gewählten bildnerischen Themen und Inhalten sowie mit einzelnen Techniken aus dem visuellen und haptischen Bereich vertieft auseinandersetzen
 
-- - sich mit Gestaltungsaufgaben aus ihrem persönlichen Lebensbereich verstärkt auseinandersetzen
+- – sich mit Gestaltungsaufgaben aus ihrem persönlichen Lebensbereich verstärkt auseinandersetzen
 
-- - elementare Einsichten betreffend Einsatz der digitalen Medien im Dienste fachspezifischer Aufgaben gewinnen
+- – elementare Einsichten betreffend Einsatz der digitalen Medien im Dienste fachspezifischer Aufgaben gewinnen
 
-- - im Rahmen konkreter bildnerischer Gestaltungsaufgaben die Effizienz klassischer und digitaler Bild- und Schrifttechniken vergleichen und abschätzen lernen
+- – im Rahmen konkreter bildnerischer Gestaltungsaufgaben die Effizienz klassischer und digitaler Bild- und Schrifttechniken vergleichen und abschätzen lernen
 
-- - bildnerische Projekte mit angewandten Aufgabenstellungen im Rahmen von Wettbewerben, Ausstellungen, Schulveranstaltungen und anderen öffentlichkeitswirksamen Projekten durchführen lernen (Filmprojekte, Theater- und Musikveranstaltungen, Modeschauen, Feste und Feiern sowie andere ästhetisch geprägte Situationen)
+- – bildnerische Projekte mit angewandten Aufgabenstellungen im Rahmen von Wettbewerben, Ausstellungen, Schulveranstaltungen und anderen öffentlichkeitswirksamen Projekten durchführen lernen (Filmprojekte, Theater- und Musikveranstaltungen, Modeschauen, Feste und Feiern sowie andere ästhetisch geprägte Situationen)
 
-Erweiterungsbereich:
+### Erweiterungsbereich:
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im Dritten Teil).
 
-Oberstufe
+## Oberstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer
-
-Berücksichtigung der musischen Ausbildung:
+Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
 Im Hinblick auf die besonderen Begabungen der Schülerinnen und Schüler, die sich aufgrund der Eignungsprüfung für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung qualifiziert haben, und auf Basis der höheren Wochenstundenanzahl ist eine entsprechend stärkere Intensität in der Auseinandersetzung mit den Inhalten des Lehrstoffs und eine höhere Leistungsanforderung das Ziel.
 
 Der Unterricht in Bildnerischer Erziehung soll
 
-- - über die intensive, aufbauend strukturierte Aneignung technischer Fertigkeiten eine dem Zeitausmaß und der individuellen Leistungsfähigkeit entsprechende Sicherheit in der bildnerischen Praxis
+- – über die intensive, aufbauend strukturierte Aneignung technischer Fertigkeiten eine dem Zeitausmaß und der individuellen Leistungsfähigkeit entsprechende Sicherheit in der bildnerischen Praxis
 
-- - eine gesteigerte und differenzierte Fähigkeit zum Erfassen und Umsetzen von Gestaltqualitäten ästhetischer Produkte
+- – eine gesteigerte und differenzierte Fähigkeit zum Erfassen und Umsetzen von Gestaltqualitäten ästhetischer Produkte
 
-- - die Auseinandersetzung mit der Qualität der eigenen Arbeit ua. auch in Form öffentlichkeitsorientierter Präsentationen
+- – die Auseinandersetzung mit der Qualität der eigenen Arbeit ua. auch in Form öffentlichkeitsorientierter Präsentationen
 
-- - persönliche bildnerische Schwerpunkte
+- – persönliche bildnerische Schwerpunkte
 
-- - die Fähigkeit zur selbstständigen Durchführung komplexer, zeitintensiver Projekte
+- – die Fähigkeit zur selbstständigen Durchführung komplexer, zeitintensiver Projekte
 
-- - eine lebendige Beziehung zu allen Bereichen der bildenden und angewandten Kunst sowie die interdisziplinäre Vernetzung mit anderen Kunstarten wie Literatur, darstellender Kunst und Musik
+- – eine lebendige Beziehung zu allen Bereichen der bildenden und angewandten Kunst sowie die interdisziplinäre Vernetzung mit anderen Kunstarten wie Literatur, darstellender Kunst und Musik
 
-- - die Auseinandersetzung mit kunstwissenschaftlichen Aussagen und Theorien
+- – die Auseinandersetzung mit kunstwissenschaftlichen Aussagen und Theorien
 
-- - eigenverantwortliches und selbstständiges Nutzen von Medien und Einrichtungen der Kunstvermittlung
+- – eigenverantwortliches und selbstständiges Nutzen von Medien und Einrichtungen der Kunstvermittlung
 
-- - die schöpferischen Kräfte und Verständnis für künstlerische Leistungen
+- – die schöpferischen Kräfte und Verständnis für künstlerische Leistungen
 
-- - Freude an der eigenen Arbeit und Leistung
+- – Freude an der eigenen Arbeit und Leistung
 
 entwickeln und fördern sowie einen wesentlichen Beitrag
 
-- - zur Profilierung der persönlichen Ausdrucksfähigkeit
+- – zur Profilierung der persönlichen Ausdrucksfähigkeit
 
-- - zur Identitätsfindung und Persönlichkeitsentwicklung
+- – zur Identitätsfindung und Persönlichkeitsentwicklung
 
-- - zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
+- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
 
-- - für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
+- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
 
-- - zu sachkompetenter Mitwirkung bei der Gestaltung der Lebensumwelt
+- – zu sachkompetenter Mitwirkung bei der Gestaltung der Lebensumwelt
 
-- - zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
+- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
 
-- - zur Entwicklung von Grundlagen im Vorfeld professioneller bildnerisch-gestaltender Tätigkeit in facheinschlägigen Studien und Berufen
+- – zur Entwicklung von Grundlagen im Vorfeld professioneller bildnerisch-gestaltender Tätigkeit in facheinschlägigen Studien und Berufen
 
 leisten.
 
-Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:
+### Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:
 
 Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer
 
@@ -994,85 +798,79 @@ Durch regelmäßiges Arbeiten mit Fachliteratur und geeigneten Medien ist die in
 
 Hausübungen sind im erforderlichen Ausmaß zu geben und dienen der Verfestigung von praktischen und theoretischen Fähigkeiten und Kenntnissen, aber auch der Vorbereitung bzw. Durchführung von Teilen größerer Projektarbeiten.
 
-In der 7. und 8. Klasse sind Schularbeiten (7. Klasse zwei zweistündige je Semester, 8. Klasse eine zweistündige und eine dreistündige Schularbeit im 1. Semester sowie eine vierstündige im
+In der 7. und 8. Klasse sind Schularbeiten (7. Klasse zwei zweistündige je Semester, 8. Klasse eine zweistündige und eine dreistündige Schularbeit im 1. Semester sowie eine vierstündige im 2. Semester) durchzuführen. Bei jeder Schularbeit ist ein Bezug zur praktischen Tätigkeit der Schülerinnen und Schüler herzustellen.
 
-- 2. Semester) durchzuführen. Bei jeder Schularbeit ist ein Bezug zur
+### Lehrstoff:
 
-praktischen Tätigkeit der Schülerinnen und Schüler herzustellen.
+Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
-Lehrstoff:
+### Bildnerisches Gestalten
 
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer
-
-Berücksichtigung der musischen Ausbildung:
-
-Bildnerisches Gestalten
-
-- 5. bis 8. Klasse:
+### 5. bis 8. Klasse:
 
 Die Schülerinnen und Schüler sollen
 
-  - - Gestaltungsaufgaben in angewandten Zusammenhängen aus allen bildnerischen Bereichen, die eine zielorientierte Auseinandersetzung mit den bildnerischen Mitteln ermöglichen und Arbeitsfelder in den Bereichen Grafik, Malerei, Plastik, Architektur, Design, gestaltete Umwelt, Fotografie, Film, Typografie, Layout, digitale Medien erschließen, bearbeiten
+- – Gestaltungsaufgaben in angewandten Zusammenhängen aus allen bildnerischen Bereichen, die eine zielorientierte Auseinandersetzung mit den bildnerischen Mitteln ermöglichen und Arbeitsfelder in den Bereichen Grafik, Malerei, Plastik, Architektur, Design, gestaltete Umwelt, Fotografie, Film, Typografie, Layout, digitale Medien erschließen, bearbeiten
 
-  - - zur Entfaltung der schöpferischen Kräfte und zur Entwicklung der persönlichen Bildsprache freies Arbeiten praktizieren
+- – zur Entfaltung der schöpferischen Kräfte und zur Entwicklung der persönlichen Bildsprache freies Arbeiten praktizieren
 
-  - - thematisch gebundene Gestaltungsaufgaben, die eine bildnerische Umsetzung vorgegebener Inhalte zum Ziel haben (zB literarische Inhalte, Tagesthemen, Werbebotschaften, Signet) sowie zweckgebundene Gestaltungsaufgaben mit technischen Vorgaben (zB Denkmal, Werbespot, Architekturmodelle, Produktdesign) bearbeiten
+- – thematisch gebundene Gestaltungsaufgaben, die eine bildnerische Umsetzung vorgegebener Inhalte zum Ziel haben (zB literarische Inhalte, Tagesthemen, Werbebotschaften, Signet) sowie zweckgebundene Gestaltungsaufgaben mit technischen Vorgaben (zB Denkmal, Werbespot, Architekturmodelle, Produktdesign) bearbeiten
 
-  - - Arbeitsaufträge und individuelle Studien, die Material- und Gestaltungserfahrungen aufbauen und zu einer Perfektionierung im Einsatz der bildnerischen Mittel führen, realisieren
+- – Arbeitsaufträge und individuelle Studien, die Material- und Gestaltungserfahrungen aufbauen und zu einer Perfektionierung im Einsatz der bildnerischen Mittel führen, realisieren
 
-  - - gezieltes Naturstudium, das die intensive Auseinandersetzung mit bildnerischen Teilaspekten ermöglicht (zB auch Anatomiestudien unter besonderen Voraussetzungen) und gegebenenfalls im Zusammenhang mit einer größeren Arbeit steht (zB Themenzyklen), durchführen
+- – gezieltes Naturstudium, das die intensive Auseinandersetzung mit bildnerischen Teilaspekten ermöglicht (zB auch Anatomiestudien unter besonderen Voraussetzungen) und gegebenenfalls im Zusammenhang mit einer größeren Arbeit steht (zB Themenzyklen), durchführen
 
-  - - Sachzeichnungen und Werkzeichnungen im Dienste komplexer Projekte sowie Studien bzw. Skizzen zu bestimmten Gestaltungsaufgaben (Naturstudien, Personendarstellungen, Architekturstudien, Planzeichnungen, Darstellungsformen räumlicher Sachverhalte usw.) herstellen
+- – Sachzeichnungen und Werkzeichnungen im Dienste komplexer Projekte sowie Studien bzw. Skizzen zu bestimmten Gestaltungsaufgaben (Naturstudien, Personendarstellungen, Architekturstudien, Planzeichnungen, Darstellungsformen räumlicher Sachverhalte usw.) herstellen
 
-  - - sich mit Typografie, Schriftgestaltung, Layout in angewandten Zusammenhängen auseinandersetzen
+- – sich mit Typografie, Schriftgestaltung, Layout in angewandten Zusammenhängen auseinandersetzen
 
-  - - digitale Medien im Dienste fachspezifischer Aufgaben einsetzen und als Werkzeug der Produktion, Präsentation und Kommunikation kennen lernen
+- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen und als Werkzeug der Produktion, Präsentation und Kommunikation kennen lernen
 
-  - - die aktive Planung und Durchführung von öffentlichkeitswirksamen bildnerischen Projekten sowie die Teilnahme an Wettbewerben und Ausstellungen erproben
+- – die aktive Planung und Durchführung von öffentlichkeitswirksamen bildnerischen Projekten sowie die Teilnahme an Wettbewerben und Ausstellungen erproben
 
-Dokumentation und Präsentation
+### Dokumentation und Präsentation
 
-- 5. bis 8. Klasse:
-
-Die Schülerinnen und Schüler sollen
-
-  - - sowohl Ergebnisse ihrer praktischen Arbeit als auch theoretisch-reflektorische Auseinandersetzungen in repräsentativer und exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen adäquat dokumentieren zu lernen
-
-  - - unterschiedliche Formen der Präsentation ihrer Arbeit für sich und in der Gruppe durchführen können
-
-  - - ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
-
-Reflexion
-
-- 5. bis 8. Klasse:
+### 5. bis 8. Klasse:
 
 Die Schülerinnen und Schüler sollen
 
-  - - Kenntnisse über die Ausdrucksformen in der Kunst und Überblick über die Kunstgeschichte (zB bedeutende Künstlerinnen und Künstler und Werke, thematische und stilistische Besonderheiten, personenbezogene und zeitbedingte Schwerpunkte, chronologische Einordnung in den gesellschaftspolitischen Kontext) gewinnen
+- – sowohl Ergebnisse ihrer praktischen Arbeit als auch theoretisch-reflektorische Auseinandersetzungen in repräsentativer und exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen adäquat dokumentieren zu lernen
 
-  - - Kenntnisse über Werkstoffe und Arbeitsmittel erwerben
+- – unterschiedliche Formen der Präsentation ihrer Arbeit für sich und in der Gruppe durchführen können
 
-  - - Einblicke in das komplexe Zusammenwirken von geistigen, materiellen und ästhetischen Faktoren in der Kunst (zB Gestaltungsanlass, persönliche und zeitbedingte Formvorstellungen, Werkstoffe und Arbeitsverfahren, Einsatz der bildnerischen Mittel im Hinblick auf Inhalt und Form) erhalten
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
 
-  - - Funktion und Bedeutung der Kunst und der Bildmedien im gesellschaftlichen Kontext (zB hedonistische, therapeutische, kritische, kommunikative oder wirtschaftliche Funktion) erfahren
+### Reflexion
 
-  - - Kenntnisse über kunstwissenschaftliche Aussagen und Theorien gewinnen
+### 5. bis 8. Klasse:
 
-  - - praktische Erfahrungen im Vorfeld wissenschaftlichen Arbeitens erwerben
+Die Schülerinnen und Schüler sollen
 
-  - - Interpretationsversuche von Kunstwerken anstellen
+- – Kenntnisse über die Ausdrucksformen in der Kunst und Überblick über die Kunstgeschichte (zB bedeutende Künstlerinnen und Künstler und Werke, thematische und stilistische Besonderheiten, personenbezogene und zeitbedingte Schwerpunkte, chronologische Einordnung in den gesellschaftspolitischen Kontext) gewinnen
 
-  - - Einsichten in den Kunst- und Kulturbetrieb bekommen
+- – Kenntnisse über Werkstoffe und Arbeitsmittel erwerben
 
-## TECHNISCHES WERKEN
+- – Einblicke in das komplexe Zusammenwirken von geistigen, materiellen und ästhetischen Faktoren in der Kunst (zB Gestaltungsanlass, persönliche und zeitbedingte Formvorstellungen, Werkstoffe und Arbeitsverfahren, Einsatz der bildnerischen Mittel im Hinblick auf Inhalt und Form) erhalten
 
-Unterstufe
+- – Funktion und Bedeutung der Kunst und der Bildmedien im gesellschaftlichen Kontext (zB hedonistische, therapeutische, kritische, kommunikative oder wirtschaftliche Funktion) erfahren
+
+- – Kenntnisse über kunstwissenschaftliche Aussagen und Theorien gewinnen
+
+- – praktische Erfahrungen im Vorfeld wissenschaftlichen Arbeitens erwerben
+
+- – Interpretationsversuche von Kunstwerken anstellen
+
+- – Einsichten in den Kunst- und Kulturbetrieb bekommen
+
+### TECHNISCHES WERKEN
+
+## Unterstufe
 
 Wie Anlage A für das Realgymnasium.
 
-Oberstufe
+## Oberstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Wie im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
 
@@ -1080,55 +878,57 @@ Der Unterricht soll technisches Grundwissen und Technikverständnis sowie manuel
 
 Die praktische und theoretische Auseinandersetzung mit technischen Produkten und Bildungsinhalten soll:
 
-- - Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
+- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
 
-- - Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
+- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
 
-- - Sach- und Methodenkompetenz für Problemlösungsprozesse
+- – Sach- und Methodenkompetenz für Problemlösungsprozesse
 
-- - Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
+- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
 
-- - sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
+- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
 
-- - den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
+- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
 
-- - die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
+- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
 
-- - die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
+- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
 
-- - Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
+- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
 
-- - Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
+- – Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
 
-- - Gestaltungswillen und Freude an der eigenen Arbeit und Leistung entwickeln und fördern sowie einen wesentlichen Beitrag
+- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung
 
-- - zur Orientierung in der technischen Umwelt
+entwickeln und fördern sowie einen wesentlichen Beitrag
 
-- - zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
+- – zur Orientierung in der technischen Umwelt
 
-- - zur Identitätsfindung und Persönlichkeitsbildung
+- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
 
-- - für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
+- – zur Identitätsfindung und Persönlichkeitsbildung
 
-- - zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
+- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
 
-- - zur kompetenten Mitgestaltung des Lebensraums
+- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
 
-- - zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
+- – zur kompetenten Mitgestaltung des Lebensraums
 
-- - zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
+- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
 
-- - zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
+- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
 
-- - zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
+- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
+
+- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
 
 leisten.
 
-Beitrag zu den Aufgabenbereichen der Schule:
+### Beitrag zu den Aufgabenbereichen der Schule:
 
 Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
-Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen:
 
 Sprache und Kommunikation:
 
@@ -1150,7 +950,7 @@ Gesundheit und Bewegung:
 
 Erkennen ergonomischer Aspekte bei Gebrauchsgegenständen und ihre Bedeutung in Architektur und Design; Steigern der Lebensqualität durch kompetenten Umgang mit technischen Einrichtungen; Entwickeln von elementaren technischen Kompetenzen und von Gesundheits- und Sicherheitsbewusstsein
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt “Lehrstoff” sind auf die Sachbereiche “Gebaute Umwelt”, “Technik”
 
@@ -1166,71 +966,71 @@ Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geei
 
 Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. und 6. Klasse:
-
-Die Schülerinnen und Schüler sollen
-
-  - - sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
-
-  - - Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
-
-  - - Einsichten in Konstruktions- und Funktionsstrukturen von zweckgebundenen Gegenständen und Objekten (wie zB einfache Gebrauchsgegenstände, Architektur, Gebrauchskeramik, einfache Musikinstrumente, Spielzeug) gewinnen
-
-  - - funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen erkennen und gestalten (dreidimensionale Funktionsmodelle, Verständigungsmodelle, Modellbaukasten usw.)
-
-  - - funktionelle, räumliche und statische Zusammenhänge zeichnerisch darstellen (Ideenskizzen, Werkzeichnungen, Planzeichnungen, räumlich- perspektivische Darstellungsformen usw.)
-
-  - - zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
-
-  - - Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
-
-  - - funktionelle Zusammenhänge von technischen Systemen erfahren
-
-  - - klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
-
-  - - Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
-
-  - - Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
-
-  - - den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
+### 5. und 6. Klasse:
 
 Die Schülerinnen und Schüler sollen
 
-  - - sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
+- – sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
 
-  - - Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
+- – Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
 
-  - - klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
+- – Einsichten in Konstruktions- und Funktionsstrukturen von zweckgebundenen Gegenständen und Objekten (wie zB einfache Gebrauchsgegenstände, Architektur, Gebrauchskeramik, einfache Musikinstrumente, Spielzeug) gewinnen
 
-  - - Kenntnisse über Werkstoffe, Werkzeug und Maschinen erwerben
+- – funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen erkennen und gestalten (dreidimensionale Funktionsmodelle, Verständigungsmodelle, Modellbaukasten usw.)
 
-  - - Einblicke in Gegebenheiten und Entwicklungen in der technisch geprägten Umwelt sowie moderne Werkstoffe und Technologien erhalten
+- – funktionelle, räumliche und statische Zusammenhänge zeichnerisch darstellen (Ideenskizzen, Werkzeichnungen, Planzeichnungen, räumlich- perspektivische Darstellungsformen usw.)
 
-  - - Einsichten in den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung (Designprozess) gewinnen
+- – zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
 
-  - - die Bedeutung des Designs für die Produktentwicklung erkennen
+- – Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
 
-  - - Kenntnisse über die Verflechtung von Technik, Wirtschaft, Gesellschaft, Politik und Kultur erwerben
+- – funktionelle Zusammenhänge von technischen Systemen erfahren
 
-  - - manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
+- – klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
+
+- – Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
+
+- – Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
+
+- – den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
 
 Die Schülerinnen und Schüler sollen
 
-  - - sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
+- – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
 
-  - - mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
+- – Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
 
-## TEXTILES WERKEN
+- – klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
 
-Unterstufe
+- – Kenntnisse über Werkstoffe, Werkzeug und Maschinen erwerben
+
+- – Einblicke in Gegebenheiten und Entwicklungen in der technisch geprägten Umwelt sowie moderne Werkstoffe und Technologien erhalten
+
+- – Einsichten in den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung (Designprozess) gewinnen
+
+- – die Bedeutung des Designs für die Produktentwicklung erkennen
+
+- – Kenntnisse über die Verflechtung von Technik, Wirtschaft, Gesellschaft, Politik und Kultur erwerben
+
+- – manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
+
+Die Schülerinnen und Schüler sollen
+
+- – sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
+
+- – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
+
+### TEXTILES WERKEN
+
+## Unterstufe
 
 Wie Anlage A für das Realgymnasium.
 
-Oberstufe
+## Oberstufe
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Durch die Auseinandersetzung mit textilen Produkten und textiler Kultur verbindet der Unterricht aus Textilem Werken handlungsorientiertes mit kognitivem Lernen und vermittelt Kompetenzen und Qualifikationen, die auch in anderen Bildungsbereichen genutzt werden können.
 
@@ -1240,27 +1040,27 @@ Damit leistet der Unterrichtsgegenstand Textiles Werken einen wesentlichen Beitr
 
 Die Schülerinnen und Schüler sollen
 
-- - an Hand von Werken aus Vergangenheit und Gegenwart erkennen, dass Textiles ein wesentlicher Teil der Gesamtkultur ist (interkulturelle Bildung)
+- – an Hand von Werken aus Vergangenheit und Gegenwart erkennen, dass Textiles ein wesentlicher Teil der Gesamtkultur ist (interkulturelle Bildung)
 
-- - durch praktische und theoretische Auseinandersetzung textile Werke ästhetisch erleben können
+- – durch praktische und theoretische Auseinandersetzung textile Werke ästhetisch erleben können
 
-- - Einblicke in das vielfältige Zusammenwirken von textilen Materialien gewinnen, insbesondere durch Kombination von Techniken, Verfahren und Gestaltungsweisen
+- – Einblicke in das vielfältige Zusammenwirken von textilen Materialien gewinnen, insbesondere durch Kombination von Techniken, Verfahren und Gestaltungsweisen
 
-- - spezifische Eigenschaften wie Farbe und Textur an ausgewählten Materialien im Zusammenhang mit ihrer Anwendung und Verarbeitung, auch im Hinblick auf Funktion und Formgebung, einsetzen können
+- – spezifische Eigenschaften wie Farbe und Textur an ausgewählten Materialien im Zusammenhang mit ihrer Anwendung und Verarbeitung, auch im Hinblick auf Funktion und Formgebung, einsetzen können
 
-- - Einblicke in die Probleme und Möglichkeiten der Herstellung textiler Produkte gewinnen (Einzel-, Serien -und Massenproduktion), zu verantwortungsbewusstem Konsumverhalten, kritischer Auseinandersetzung mit der Alltagskultur sowie der Gestaltung ihrer persönlichen und auch beruflichen Umwelt fähig werden
+- – Einblicke in die Probleme und Möglichkeiten der Herstellung textiler Produkte gewinnen (Einzel-, Serien -und Massenproduktion), zu verantwortungsbewusstem Konsumverhalten, kritischer Auseinandersetzung mit der Alltagskultur sowie der Gestaltung ihrer persönlichen und auch beruflichen Umwelt fähig werden
 
-- - Probleme der Produktgestaltung erkennen und in Entwurfs-, Planungs- und Arbeitsprozessen Wege zu ihrer Lösung finden
+- – Probleme der Produktgestaltung erkennen und in Entwurfs-, Planungs- und Arbeitsprozessen Wege zu ihrer Lösung finden
 
-- - das räumliche Vorstellungsvermögen durch Werkzeichnungen, Schnitt und Entwurf trainieren
+- – das räumliche Vorstellungsvermögen durch Werkzeichnungen, Schnitt und Entwurf trainieren
 
-- - Arbeitsmittel wie Werkzeuge und Gerät, Materialien und Arbeitsverfahren fachgerecht und ökonomisch einsetzen können und so die zur Herstellung textiler Produkte nötigen Kenntnisse und Fertigkeiten festigen
+- – Arbeitsmittel wie Werkzeuge und Gerät, Materialien und Arbeitsverfahren fachgerecht und ökonomisch einsetzen können und so die zur Herstellung textiler Produkte nötigen Kenntnisse und Fertigkeiten festigen
 
-Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:
+### Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:
 
 Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Intentionen des Lehrplanes der Unterstufe sind als Grundlage für die Unterrichtstätigkeit an der Oberstufe heran zu ziehen. Bei der Vertiefung und Festigung der Lehrstoffinhalte ist der exemplarischen Konfrontation gegenüber einer überblicksmäßigen Gewichtung der Vorzug zu geben.
 
@@ -1284,23 +1084,23 @@ Die Schülerinnen und Schüler sind anzuleiten, sich mit einschlägiger Fachlite
 
 Zur Sicherung des Unterrichtsertrages sind die Ergebnisse der praktischen Arbeiten als auch deren theoretisch-reflektorische Aufarbeitung in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke vorzusehen. Die öffentliche Präsentation textiler Produkte ist zu unterstützen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 5. und 6. Klasse:
+### 5. und 6. Klasse:
 
 Die Aufgaben- und Themenstellungen aus dem Lehrplan der Unterstufe sind altersadäquat weiter zu entwickeln und zu vertiefen. Dafür stehen folgende Bereiche zur Verfügung:
 
-- - Faser-Faden-Textile Flächen bzw. Textiltechnologie
+- – Faser-Faden-Textile Flächen bzw. Textiltechnologie
 
-- - Design bzw. Gestaltungstechniken
+- – Design bzw. Gestaltungstechniken
 
-- - Kultur bzw. Textilgeschichte
+- – Kultur bzw. Textilgeschichte
 
-- - Kleidung, Mode und Bekleidungsphysiologie
+- – Kleidung, Mode und Bekleidungsphysiologie
 
-- - Wohnen, Wohnerziehung, Wohnobjekte, Raumgestaltungen und Raumobjekte
+- – Wohnen, Wohnerziehung, Wohnobjekte, Raumgestaltungen und Raumobjekte
 
-BEWEGUNG UND SPORT
+### BEWEGUNG UND SPORT
 
 Wie Anlage A, mit folgenden Änderungen:
 
@@ -1308,15 +1108,15 @@ Im Abschnitt „Bildungs- und Lehraufgabe“ ist mit Wirksamkeit für die Unters
 
 Die Stundensumme in der Unterstufe ist niedriger als in Anlage A. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
 
-  - b. Wahlpflichtgegenstände
+### b. Wahlpflichtgegenstände
 
-BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
+## BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Didaktische Hinweise sind dem Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des zweiten Teiles zu entnehmen.
 
@@ -1324,22 +1124,22 @@ Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besondere
 
 Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus den besonders interessierten und begabten Schülerinnen und Schülern Lern- und Arbeitsfelder zu erschließen, die zusätzliche Fachinhalte bieten und künstlerische Kompetenzen entwickeln. Weiters sind die Schülerinnen und Schüler anzuregen, eigene Schwerpunkte und Fragestellungen in den Unterricht einzubringen und sich damit auseinander zu setzen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Wie Lehrplan des Pflichtgegenstandes Bildnerisches Gestalten und Werkerziehung. Darüber hinaus:
 
-- - praktische Arbeiten aus den drei Fachbereichen des Pflichtgegenstandes (Anlage B)
+- – praktische Arbeiten aus den drei Fachbereichen des Pflichtgegenstandes (Anlage B)
 
-- - Reflexion unter besonderer Berücksichtigung österreichischer Kunstwerke und Künstlerpersönlichkeiten
+- – Reflexion unter besonderer Berücksichtigung österreichischer Kunstwerke und Künstlerpersönlichkeiten
 
-B. VERBINDLICHE ÜBUNGEN
+### B. VERBINDLICHE ÜBUNGEN
 
 Siehe Anlage A.
 
-C. FREIGEGENSTÄNDE
+### C. FREIGEGENSTÄNDE
 
 Wie Anlage A.
 
-D. UNVERBINDLICHE ÜBUNGEN
+### D. UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A ohne Darstellendes Spiel.

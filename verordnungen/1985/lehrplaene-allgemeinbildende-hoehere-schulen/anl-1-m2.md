@@ -1,26 +1,22 @@
-Anlage A/m2
+### Anlage A/m2
 
--------------
-
-## LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER
-
-## MUSISCHEN AUSBILDUNG
+## LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG
 
 ## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Wie Lehrplan des Realgymnasiums, Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
 
 ## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musischen Ausbildung.
 
 ## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Wie Anlage A.
 
@@ -28,371 +24,241 @@ Wie Anlage A.
 
 ## STUNDENTAFEL
 
-Unterstufe
+## Unterstufe
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
---------------------------------------------------------------------
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe 1) | Lehrverpflich-tungsgruppe 1a) |
 
-Lehrver-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 
-Pflichtgegenstände Klassen und Wochenstunden Summe *1) pflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-Unter- tungs-
+| Deutsch | 15-21 | (I) 2) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe gruppe
+| Erste lebende Fremdsprache | 12-18 | (I) 2) |
 
---------------------------------------------------------------------
+| Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 
-Religion ........... 2 2 2 2 8 (III)
+| Geographie und Wirtschaftskunde | 7-12 | (III) |
 
-Deutsch ............ 15-21 (I) *2)
+| Mathematik | 13-18 | (II) 2) |
 
-Erste lebende
+| Geometrisches Zeichnen | 2-5 | (III) |
 
-Fremdsprache ..... 12-18 (I) *2)
+| Biologie und Umweltkunde | 7-12 | III |
 
-Geschichte und
+| Chemie | 2-4 | (III) |
 
-Sozialkunde ...... 5-10 (III)
+| Physik | 5-9 | (III) |
 
-Geographie und
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40101286/image001.png | 30 3) | (IVa) IV (IVa) |
 
-Wirtschaftskunde . 7-12 (III)
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40101286/image002.png | 7-12 | IV |
 
-Mathematik ......... 13-18 (II) *2)
+| Bewegung und Sport | 11-16 | (IVa) |
 
-Geometrisches
+| Verbindliche Übungen | Klassen und Wochenstunden | Summe 1) | Lehrverpflich-tungsgruppe 1a) |
 
-Zeichnen ......... 2-5 (III)
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 
-Biologie und
+| Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
 
-Umweltkunde ...... 7-12 III
+| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-Chemie ............. 2-4 (III)
+| Gesamtwochenstundenzahl | 29-32 | 30-33 | 31-33 | 34-37 | 125-133 |
 
-Physik ............. 5-9 (III)
+___________________________
 
-Musikerziehung ........ 3/2 3/2 4/2 4/2 ) (IVa)
+1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
 
-Instrumental-
+1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-unterricht ............. 2/- 2/- 2/- 2/- ) 30 *3) IV
+2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-Bildnerische Erziehung . 2/5 2/5 2/6 2/6 (IVa)
+3) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 1. und 2. Klasse: jeweils 7, 3. und 4. Klasse: jeweils 8 Wochenstunden.
 
-Technisches )
+4) Als alternativer Pflichtgegenstand.
 
-Werken *4) ..... ) 7-12 IV
+5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-Textiles Werken *4) )
+6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-Bewegung und Sport . 11-16 (IVa)
-
---------------------------------------------------------------------
-
-Lehrver-
-
-Verbindliche Übungen Klassen und Wochenstunden Summe *1) pflich-
-
-Unter- tungs-
-
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe gruppe
-
-*1a)
-
---------------------------------------------------------------------
-
-Berufsorientierung .. - 0-1 0-1 1-2 1-4 *5) III *6)
-
-sonstige ............ 0-1 0-1 0-1 0-1 0-4
-
---------------------------------------------------------------------
-
-Gesamtwochenstundenzahl 29-32 30-33 31-33 34-37 125-133
-
----------------------------------------------------------------------
-
-*1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
-
-*1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
-
-*2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
-
-*3) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 1. und 2. Klasse: jeweils 7, 3. und 4. Klasse: jeweils 8 Wochenstunden.
-
-*4) Als alternativer Pflichtgegenstand.
-
-*5) Kann auch geblockt oder integriert in den Unterricht von
-
-Pflichtgegenständen geführt werden.
-
-*6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-
-Freigegenstände, unverbindliche Übungen, Förderunterricht:
+### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflich-tungsgruppe |
 
-Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 
-gegenstände Unter- verpflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe tungsgruppe
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) 1) |
 
-____________________________________________________________________
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) 1) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | 2 | 2 | 6 | (III) |
 
-Deutsch ......... 4 4 4 4 16 (I) *1)
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Lebende Fremd-
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 
-sprache ......... 4 4 3 3 14 (I) *1)
+| Geometrisches Zeichnen | – | – | – | 2 | 2 | III |
 
-Geschichte und
+| Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
-Sozialkunde ..... 2 2 2 6 (III)
+| Chemie | – | – | – | 2 | 2 | (III) |
 
-Geographie und
+| Physik | – | 1 | 2 | 2 | 5 | (III) |
 
-Wirtschafts-
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40101286/image001.png | 30 2) | (IVa) IV (IVa) |
 
-kunde ........... 2 1 2 2 7 (III)
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40101286/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
 
-Mathematik ...... 4 4 3 3 14 (II) *1)
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
-Geometrisches
+| Verbindliche Übung |
 
-Zeichnen ........ - - - 2 2 III
+| Berufsorientierung | x 4) | x 4) | III 5) |
 
-Biologie und
+| Gesamtwochenstundenzahl | 31 | 33 | 32 | 37 | 133 |
 
-Umweltkunde ..... 2 2 1 2 7 III
+____________________
 
-Chemie .......... - - - 2 2 (III)
+1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-Physik .......... - 1 2 2 5 (III)
+2) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 1. und 2. Klasse: jeweils 7, 3. und 4. Klasse: jeweils 8 Wochenstunden.
 
-Musikerziehung .. 3/2 3/2 4/2 4/2 ) (IVa)
+3) Als alternativer Pflichtgegenstand.
 
-Instrumental-
+4) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
-unterreicht ..... 2/- 2/- 2/- 2/- ) 30 *2) IV
+5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
-Bildnerische
-
-Erziehung ....... 2/5 2/5 2/6 2/6 ) (IVa)
-
-Technisches )
-
-Werken *3) .....)
-
-Textiles )
-
-Werken *3) .....) 2 2 2 2 8 IV
-
-Bewegung und Sport 4 4 3 3 14 (IVa)
-
-Verbindliche
-
-Übung
-
-Berufs-
-
-orientierung x *4) x *4) III *5)
-
-____________________________________________________________________
-
-Gesamtwochen-
-
-stundenzahl 31 33 32 37 133
-
---------------------------------------------------------------------
-
-*1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
-
-*2) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 1. und 2. Klasse: jeweils 7, 3. und 4. Klasse: jeweils 8 Wochenstunden.
-
-*3) Als alternativer Pflichtgegenstand.
-
-*4) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
-
-*5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-
-Freigegenstände, unverbindliche Übungen, Förderunterricht:
+### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
 
-Oberstufe
+### Oberstufe
 
-a) PFLICHTGEGENSTÄNDE
+## a) PFLICHTGEGENSTÄNDE
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflich-tungsgruppe |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-gegenstände Ober- verpflich-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Deutsch | 3 | 3 | 33 | 3 | 12 | (I) |
 
-____________________________________________________________________
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Zweite lebende Fremdsprache/ Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Deutsch ......... 3 3 3 3 12 (I)
+| Geschichte und Sozialkunde | 1 | 2 | 2 | 2 | 7 | (III) |
 
-Erste lebende
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Mathematik | 3 | 3 | 3 | 3 | 12 | (II) |
 
-Zweite lebende
+| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
 
-Fremdsprache/
+| Chemie | – | – | 2 | 2 | 4 | (III) |
 
-Latein .......... 3 3 3 3 12 (I)
+| Physik | – | 2 | 2 | 2 | 6 | (III) |
 
-Geschichte und
+| Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 
-Sozialkunde ..... 1 2 2 2 7 (III)
+| Informatik | 2 | – | – | – | 2 | II |
 
-Geographie und
+| Musikerziehung *) | 4/2 | 4/2 | 5/5/2/- | 4/4/2/– | (IVa) 2) |
 
-Wirtschafts-
+| Instrumentalunterricht | 2/- | 2/- | 2/-/-/- | 2/-/-/- | 29 1) | IV |
 
-kunde ........... 2 1 2 2 7 (III)
+| Bildnerische Erziehung | 2/6 | 2/6 | -/2/5/7 | -/2/4/6 | (IVa) 2) |
 
-Mathematik ...... 3 3 3 3 12 (II)
+| Bewegung und Sport | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-Biologie und
+| Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
 
-Umweltkunde ..... 2 2 - 2 6 III
+| /Dokumente/Bundesnormen/NOR40101286/image004.png |
 
-Chemie .......... - - 2 2 4 (III)
+| bb) Wahlpflichtgegenstände | 6 | 6 |
 
-Physik .......... - 2 2 2 6 (III)
+| Gesamtwochenstundenzahl aa) + bb) | 135 |
 
-Psychologie und
-
-Philosophie ..... - - 2 2 4 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung
-
-*) .............. 4/2 4/2 5/5/2/- 4/4/2/- (IVa) *2)
-
-Instrumental-
-
-unterreicht ..... 2/- 2/- 2/-/-/- 2/-/-/- 29 *1) IV
-
-Bildnerische
-
-Erziehung ....... 2/6 2/6 -/2/5/7 -/2/4/6 (IVa) *2)
-
-Bewegung und Sport 2 2 2 2 8 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflichtgegen-
-
-stände 31 31 33 34 129
-
---------------------
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände ..... 6 6
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 135
-
---------------------------------------------------------------------
+___________________
 
 *) Typenbildende Pflichtgegenstände.
 
-*1) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 5. und 6. Klasse: jeweils 8, 7. Klasse: 7, 8. Klasse:
+1) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 5. und 6. Klasse: jeweils 8, 7. Klasse: 7, 8. Klasse: 6 Wochenstunden.
 
-6 Wochenstunden.
-
-*2) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
+2) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
 
 ## b) FREIGEGENSTÄNDE
 
-bb) Wahlpflichtgegenstände
+## bb) Wahlpflichtgegenstände
 
 Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Musikerziehung” ist folgende Zeile einzufügen:
 
-„Instrumentalunterricht 7) ... - (2) (2) 2 4/2 IV”
+| „Instrumentalunterricht 7) | – | (2) | (2) | 2 | 4/2 | IV“ |
 
 Nach Fußnote 6) ist folgende Fußnote 7) anzufügen:
 
-- 7) Sofern vom Schüler als Pflichtgegenstand besucht.
+7) Sofern vom Schüler als Pflichtgegenstand besucht.
 
 Wie Anlage A.
 
-- c) UNVERBINDLICHE ÜBUNGEN
+## c) UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A.
 
-d) FÖRDERUNTERRICHT
+## d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
 
 ## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage A.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE:
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE:
 
 Wie Anlage A, mit folgenden Ausnahmen:
 
-MATHEMATIK
+### MATHEMATIK
 
 Wie Lehrplan des Gymnasiums, Anlage A.
 
-BIOLOGIE UND UMWELTKUNDE
+### BIOLOGIE UND UMWELTKUNDE
 
 Wie Lehrplan des Gymnasiums, Anlage A.
 
-CHEMIE
+### CHEMIE
 
 Wie Lehrplan des Gymnasiums, Anlage A.
 
-PHYSIK
+### PHYSIK
 
 Wie Lehrplan des Gymnasiums, Anlage A.
 
-MUSIKERZIEHUNG
+### MUSIKERZIEHUNG
 
 Wie Lehrplan des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung, Anlage A/m1.
 
-INSTRUMENTALUNTERRICHT
+### INSTRUMENTALUNTERRICHT
 
-(Instrumente: Klavier, ergänzend: Keyboard, Orgel, Akkordeon, Gitarre; E-Gitarre, E-Bass, Blockflöte, Querflöte, Oboe, Klarinette,
+### (Instrumente: Klavier, ergänzend: Keyboard, Orgel, Akkordeon, Gitarre; E-Gitarre, E-Bass, Blockflöte, Querflöte, Oboe, Klarinette, Saxophon, Fagott, Horn, Trompete, Flügelhorn, Posaune, Euphonium, Tuba, Schlagzeug, Violine, Viola, Violoncello, Kontrabass, Harfe, Volksharfe, Akkordeon, diatonische Harmonika, Zither, Hackbrett, Tamburizza, Vokalunterricht)
 
-Saxophon, Fagott, Horn, Trompete, Flügelhorn, Posaune, Euphonium, Tuba, Schlagzeug, Violine, Viola, Violoncello, Kontrabass, Harfe,
+### Unter- und Oberstufe
 
-Volksharfe, Akkordeon, diatonische Harmonika, Zither, Hackbrett,
-
-Tamburizza, Vokalunterricht)
-
-Unter- und Oberstufe
-
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Das Angebot im Instrumentalunterricht richtet sich nach den Schwerpunktsetzungen der jeweiligen Schule.
 
@@ -400,25 +266,25 @@ Der Instrumentalunterricht bzw. Vokalunterricht soll sowohl unter fachspezifisch
 
 Innerhalb dieser Aufgaben sind folgende Lehrziele zu berücksichtigen:
 
-- - Prozess- und zielorientierter Erwerb instrumentaltechnischer Fertigkeiten in Verbindung mit musikalischer Ausdrucksfähigkeit auf Grundlage der individuellen Voraussetzungen der Schülerinnen und Schüler
+- – Prozess- und zielorientierter Erwerb instrumentaltechnischer Fertigkeiten in Verbindung mit musikalischer Ausdrucksfähigkeit auf Grundlage der individuellen Voraussetzungen der Schülerinnen und Schüler
 
-- - Aneignung und Anwendung musikkundlicher Kenntnisse in ständiger Verbindung mit Musikerziehung
+- – Aneignung und Anwendung musikkundlicher Kenntnisse in ständiger Verbindung mit Musikerziehung
 
-- - bewusster und reflektierender Umgang mit Musik
+- – bewusster und reflektierender Umgang mit Musik
 
-- - kreativer und improvisatorischer Einsatz des Instruments bzw. der Stimme
+- – kreativer und improvisatorischer Einsatz des Instruments bzw. der Stimme
 
-- - Einblick in die vielfältigen Möglichkeiten des praktischen Musizierens in verschiedenen Stilen und Besetzungen
+- – Einblick in die vielfältigen Möglichkeiten des praktischen Musizierens in verschiedenen Stilen und Besetzungen
 
-- - Fähigkeit zu musikspezifischer Teamarbeit
+- – Fähigkeit zu musikspezifischer Teamarbeit
 
-- - über die Schule hinausgehende aktive Teilnahme am regionalen Musikleben
+- – über die Schule hinausgehende aktive Teilnahme am regionalen Musikleben
 
-Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen:
 
 Wie im Pflichtgegenstand Musikerziehung (Anlage A).
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die technisch -musikalischen Anforderungen für die einzelnen Instrumente sind den Voraussetzungen der Schülerinnen und Schüler entsprechend in einzelnen Leistungsstufen und Literatur-Schwierigkeitsgraden zu definieren.
 
@@ -432,47 +298,49 @@ Spielerische und kreative Elemente sind einzubringen. Bewegung, rhythmische Übu
 
 Interne und öffentliche Auftrittsmöglichkeiten fördern das Selbstbewusstein und die Präsentationskompetenz. Begegnungen mit Kunstschaffenden und die Zusammenarbeit mit Kulturinstitutionen sind wahrzunehmen. Schulveranstaltungen wie insbesondere Konzertbesuche, Exkursionen und Musik-Projektwochen oder -tage ergänzen die Unterrichtsarbeit.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. bis 8. Klasse:
+### 1. bis 8. Klasse:
 
-Allgemeiner Teil
+### Allgemeiner Teil
 
-  - - Erwerb und Erweiterung technischer Fertigkeiten unter Einbeziehung des musikalischen Grundwissens als Grundlage für Solo- und Ensembleliteratur
+- – Erwerb und Erweiterung technischer Fertigkeiten unter Einbeziehung des musikalischen Grundwissens als Grundlage für Solo- und Ensembleliteratur
 
-  - - Tonbildung, Atmung, Haltung, stilgerechte Phrasierung, Artikulation, Dynamik und Agogik; Stilkunde und Aufführungspraxis anhand der musizierten Literatur
+- – Tonbildung, Atmung, Haltung, stilgerechte Phrasierung, Artikulation, Dynamik und Agogik; Stilkunde und Aufführungspraxis anhand der musizierten Literatur
 
-  - - auswendiges Musizieren und Blattspiel bzw. Blattsingen
+- – auswendiges Musizieren und Blattspiel bzw. Blattsingen
 
-  - - rhythmische, melodische und harmonische Improvisation
+- – rhythmische, melodische und harmonische Improvisation
 
-  - - Musizieren in verschiedenen Notationsformen, Transponieren
+- – Musizieren in verschiedenen Notationsformen, Transponieren
 
-  - - dem technischen Können angepasste Solo- und Ensembleliteratur aus verschiedenen Epochen, Kulturkreisen und möglichst vielen Stilrichtungen unter besonderer Berücksichtigung der zeitgenössischen Musik
+- – dem technischen Können angepasste Solo- und Ensembleliteratur aus verschiedenen Epochen, Kulturkreisen und möglichst vielen Stilrichtungen unter besonderer Berücksichtigung der zeitgenössischen Musik
 
-  - - Aufbau eines persönlichen Repertoires
+- – Aufbau eines persönlichen Repertoires
 
-  - - Pflege des Instruments bzw. der Stimme
+- – Pflege des Instruments bzw. der Stimme
 
-  - - Bau und Entwicklung der jeweiligen Instrumente
+- – Bau und Entwicklung der jeweiligen Instrumente
 
-  - - physiologische Grundlagen der Stimme und historische Entwicklung des Gesangs
+- – physiologische Grundlagen der Stimme und historische Entwicklung des Gesangs
 
-  - - bewusstes und kritisches Hören des eigenen und gemeinsamen Musizierens
+- – bewusstes und kritisches Hören des eigenen und gemeinsamen Musizierens
 
-  - - Schulung der musikalischen Vorstellungskraft
+- – Schulung der musikalischen Vorstellungskraft
 
-  - - Hinführung zu selbstständiger und selbstbewusster Interpretation
+- – Hinführung zu selbstständiger und selbstbewusster Interpretation
 
-  - - Üben von Auftrittssituationen
+- – Üben von Auftrittssituationen
 
-  - - Haltungs-, Lockerungs- und Entspannungsübungen auch in Zusammenarbeit mit Bewegung
+- – Haltungs-, Lockerungs- und Entspannungsübungen auch in Zusammenarbeit mit Bewegung
 
-Instrumentenspezifischer Teil
+### Instrumentenspezifischer Teil
 
 Klavier
 
-Anschlagsdifferenzierung, Pedalgebrauch, Fingersatz, vierhändiges Spiel und Musizieren auf mehreren Tasteninstrumenten, Klavierkammermusik, Liedbegleitung, auch nach Gehör, Akkordsymbole Keyboard (nur in Verbindung mit Klavier)
+Anschlagsdifferenzierung, Pedalgebrauch, Fingersatz, vierhändiges Spiel und Musizieren auf mehreren Tasteninstrumenten, Klavierkammermusik, Liedbegleitung, auch nach Gehör, Akkordsymbole
+
+Keyboard (nur in Verbindung mit Klavier)
 
 Kennenlernen und Anwenden der technischen Möglichkeiten, eigene Arrangements, mehrstimmige Gestaltung, Klangfarben- und Rhythmusgestaltung, Liedbegleitung, auch nach Gehör, Akkordsymbole
 
@@ -498,9 +366,7 @@ Atemtechnik, Ansatzschulung auch im Hinblick auf Intonation, Besonderheiten der 
 
 Blechblasinstrumente: Waldhorn, Trompete, Flügelhorn, Posaune, Bassflügelhorn, Tuba
 
-Ansatzübungen (Stütze, Lippenbindung), bei transponierenden Instrumenten Transpositionsübungen, Zugkombinationen der Posaune,
-
-Artikulationstechniken
+Ansatzübungen (Stütze, Lippenbindung), bei transponierenden Instrumenten Transpositionsübungen, Zugkombinationen der Posaune, Artikulationstechniken
 
 Schlagzeug
 
@@ -524,7 +390,7 @@ Griffmuster, Transpositionsübungen, Pedaltechnik, Dämpftechnik, Akkordspiel dr
 
 Zither
 
-Anschlag - Griffbrett und Freisaiten getrennt, Lagenspiel, Begleittechnik, Dämpfen
+Anschlag – Griffbrett und Freisaiten getrennt, Lagenspiel, Begleittechnik, Dämpfen
 
 Hackbrett
 
@@ -538,17 +404,17 @@ Vokalunterricht
 
 Übungen zu Zwerchfellatmung und Atemreflex, weichem Einsatz, Register- und Vokalausgleich, Vokalbildungsübungen unter besonderer Berücksichtigung der individuellen Stimmentwicklung, textierte Übungen, Sprach-, Wort- und Klangspiele, selbstständiges Finden von Zusatzstimmen, Mikrofonsingen, Vocal-Percussion
 
-BILDNERISCHE ERZIEHUNG
+### BILDNERISCHE ERZIEHUNG
 
 Wie Lehrplan des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung, Anlage A/m1.
 
-INSTRUMENTALUNTERRICHT
+### INSTRUMENTALUNTERRICHT
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des zweiten Teiles zu entnehmen.
 
@@ -560,6 +426,6 @@ Besonderes Augenmerk ist auf die Qualität und die Vielfalt des musikalischen Ge
 
 Schulinterne und öffentliche Auftrittsmöglichkeiten fördern das Selbstbewusstein und die Präsentationskompetenz.
 
-Lehrstoff:
+### Lehrstoff:
 
 Wie Lehrplan des Pflichtgegenstandes Instrumentalunterricht.

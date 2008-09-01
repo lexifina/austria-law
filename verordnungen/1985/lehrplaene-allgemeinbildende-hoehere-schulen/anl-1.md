@@ -504,9 +504,9 @@ Erste lebende Fremdsprache 12–18 (I)
 
 Latein/Zweite lebende Fremdsprache 7–11 (I)
 
-Geschichte und
+Geschichte und Sozialkunde/
 
-Sozialkunde ............ 5-10 (III)
+Politische Bildung ... 5-10 (III)
 
 Geographie und
 
@@ -604,7 +604,9 @@ Fremdsprache .... - - 4 3 7 (I)
 
 Geschichte und
 
-Sozialkunde .... 2 2 2 6 (III)
+Sozialkunde/
+
+Politische Bildung 2 2 2 6 (III)
 
 Geographie und
 
@@ -826,9 +828,9 @@ Deutsch ................ 15-21 (I)
 
 Lebende Fremdsprache ... 12-18 (I)
 
-Geschichte und
+Geschichte und Sozialkunde/
 
-Sozialkunde ............ 5-10 (III)
+Politische Bildung ..... 5-10 (III)
 
 Geographie und
 
@@ -922,7 +924,9 @@ Fremdsprache .... 4 4 3 3 14 (I)
 
 Geschichte und
 
-Sozialkunde .... 2 2 2 6 (III)
+Sozialkunde/
+
+Politische Bildung 2 2 2 6 (III)
 
 Geographie und
 
@@ -1142,9 +1146,9 @@ Deutsch ............... 15-21 (I)
 
 Lebende Fremdsprache ... 12-18 (I)
 
-Geschichte und
+Geschichte und Sozialkunde/
 
-Sozialkunde ............ 5-10 (III)
+Politische Bildung ..... 5-10 (III)
 
 Geographie und
 
@@ -1232,7 +1236,9 @@ Fremdsprache .... 4 4 3 3 14 (I)
 
 Geschichte und
 
-Sozialkunde .... 2 2 2 6 (III)
+Sozialkunde/
+
+Politische Bildung 2 2 2 6 (III)
 
 Geographie und
 
@@ -1504,7 +1510,7 @@ Gesamtwochenstundenzahl 130
 
 ____________________________________________________________________
 
-*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mitdestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
 - 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle
 
@@ -1694,7 +1700,7 @@ ____________________________________________________________________
 
 Gesamtwochenstundenzahl 130
 
-*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mitdestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
 - 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle
 
@@ -1898,7 +1904,7 @@ ____________________________________________________________________
 
 Gesamtwochenstundenzahl 130
 
-*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mitdestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
 - 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle
 
@@ -2860,7 +2866,7 @@ Der israelitische Religionsunterricht an allen Lehranstalten,
 
 in allen Klassen, bei allen Altersstufen hat die Aufgabe, die
 
-jüdische Jugend religiössittlich zu erziehen, sie zur Teilname am
+jüdische Jugend religiössittlich zu erziehen, sie zur Teilnahme am
 
 religiösen Leben zu befähigen, von der Erhabenheit unseres
 
@@ -2968,7 +2974,7 @@ Waj`daber Mosche, Adonaj-Adonaj, Hallel, besonders die ersten zwei Psalmen Halle
 
   - b) Bibellektüre: Aus dem Pentateuch, H. B. M., Kapitel 19, Vers 3 bis 6, Kapitel 20, Vers 1 bis 3, 7, 8, 12 bis 17. Ferner Lesestoff: Auswahl aus „Sprüche der Väter”.
 
-  - c) Hebräisch: Jörn Kippur: Kol-Nidre, Mussaph, Neila im Zusammenhang mit besonderer Betonung folgender Stellen: Watiten lanu, Mechal, Aschamnu, einige „Al-Chet”, Awinu Malkenu (Chassmenu). Synagogengesang.
+  - c) Hebräisch: Jom Kippur: Kol-Nidre, Mussaph, Neila im Zusammenhang mit besonderer Betonung folgender Stellen: Watiten lanu, Mechal, Aschamnu, einige „Al-Chet”, Awinu Malkenu (Chassmenu). Synagogengesang.
 
   - d) Sprachliches: Wiederholung des durchgenommenen Lehrstoffes und Sprechübungen im Rahmen desselben.
 
@@ -2980,7 +2986,7 @@ G e b e t b u c h . Aus den Gebeten für das Neujahrsfest und den Versöhnungsta
 
 G e s c h i c h t e : Esra und Nehemia. Zeit- und Lebensbilder aus der Geschichte des Judentums mit besonderer Berücksichtigung der vaterländischen Geschichte.
 
-Zusammenfassung der Glaubens- und Pflichtenlehre des Judentums. Isrealkunde (Geographie).
+Zusammenfassung der Glaubens- und Pflichtenlehre des Judentums. Israelkunde (Geographie).
 
 Hebräische Grammatik und die lebendige hebräische Sprache je nach den Vorkenntnissen.
 
@@ -2990,7 +2996,7 @@ Bibel im Urtext: Psalmen, Kap. 3, 6, 19, 23, 33, 90, 91, 92, 93.
 
 G e s c h i c h t e : Zusammenfassung der Biblischen Geschichte von der Zerstörung des ersten bis zum Untergang des zweiten Tempels. Herzl.
 
-Isrealkunde (Geographie).
+Israelkunde (Geographie).
 
 Hebräische Grammatik und die lebendige hebräische Sprache je nach
 
@@ -3220,7 +3226,7 @@ Für die Arbeit mit österreichischen und zweisprachigen Wörterbüchern sollen 
 
 Sprachbetrachtung
 
-Grundsätzlich ist zwischen Erkennungsgrammatik für den muttersprachlichen Unterricht und Erzeugungsgrammatik für den Zweitund/oder Fremdsprachunterricht zu unterscheiden:
+Grundsätzlich ist zwischen Erkennungsgrammatik für den muttersprachlichen Unterricht und Erzeugungsgrammatik für den Zweit- und/oder Fremdsprachunterricht zu unterscheiden:
 
 Erlernt man eine Sprache als Zweitsprache, bedient man sich der Erzeugungsgrammatik, die das bestehende Regelsystem einer Sprache als gegeben annimmt. Dafür bieten Satzmuster oder nach kommunikativem Bedarf erworbene Teile der Formenlehre rasch die Möglichkeit, mit relativ einfachen Strukturen sprachrichtig zu kommunizieren.
 
@@ -3678,7 +3684,7 @@ common forms (e.g. with ever, never,
 
 already, just)*
 
-o Expressing prsent activities and prsent
+o Expressing present activities and present
 
 routines (present continuous)
 
@@ -3688,7 +3694,7 @@ o Expressing predictions and expectations
 
 expressing previously decided intention
 
-(be + “going to”) - some frquent forms *
+(be + “going to”) - some frequent forms *
 
 o Using the most important conjunctions
 
@@ -3700,7 +3706,7 @@ ____________________________________________
 
 Personen/Sachen/ o Singular and plural of nouns (some
 
-Tätigkeiten bezeichnen frequent iregular forms), articles and
+Tätigkeiten bezeichnen frequent irregular forms), articles and
 
 und beschreiben this/that; these/those - common uses and
 
@@ -3796,7 +3802,7 @@ Die mit * angeführten grammatischen Elemente, die über das Niveau der produkti
 
 Bereich vorkommen, wenn es für die Schülerinnen und Schüler möglich ist, die jeweilige Bedeutung der Strukturen aus dem Kontext zu erschließen. Diese sollten in der 4. Klasse jedoch im wesentlichen auch produktiv angewendet werden können.
 
-Den mit ** gekennzeichneten Elementen sollen die Schülerinnen und Schüler zwar begegnen, sie müssen sie aber nicht aktiv beherrschensollen aber nicht Gegenstand von Überprüfungen sein.
+Den mit ** gekennzeichneten Elementen sollen die Schülerinnen und Schüler zwar begegnen, sie sollen aber nicht Gegenstand von Überprüfungen sein.
 
 ____________________________________________________________________
 
@@ -3806,7 +3812,7 @@ ____________________________________________________________________
 
 Informationen geben o Expressing factuality with future time
 
-und erfragen reference (timetables etcand after if)
+und erfragen reference (timetables etc and after if)
 
 Sachverhalte und with present simple *
 
@@ -3826,7 +3832,7 @@ continuous)
 
 o Expressing the speaker`s present
 
-retrospectiveconnection between present
+retrospective connection between present
 
 view of events before a particular point
 
@@ -6744,105 +6750,105 @@ Erweiterungsbereich:
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 
-GESCHICHTE UND SOZIALKUNDE
+Geschichte und Sozialkunde/Politische Bildung
 
 Bildungs- und Lehraufgabe:
 
-Der Unterricht in Geschichte und Sozialkunde versteht sich als Begegnung mit der Vergangenheit des eigenen und anderer Kulturkreise. Er leistet somit einen wichtigen Beitrag zur Orientierung der Schülerinnen und Schüler in Zeit und Raum und zur Identitätsfindung in einer pluralistisch verfassten Gesellschaft. Das Kennenlernen verschiedener Modelle menschlicher Existenz in der Vergangenheit soll zu Verständnis und Toleranz dem Anderen gegenüber in der Gegenwart führen.
+Der Unterricht in Geschichte und Sozialkunde/Politische Bildung beschäftigt sich mit Vergangenheit, Gegenwart und Zukunftsperspektiven. Er leistet somit einen wichtigen Beitrag zur Orientierung der Schülerinnen und Schüler in Zeit und Raum, zur Identitätsfindung in einer pluralistisch verfassten Gesellschaft sowie zur Entwicklung selbständigen Denkens und Handelns. Kontroverse Interessen in Geschichte und Politik sind im Unterricht ebenso kontrovers darzustellen. Lehrkräfte haben darauf zu achten, dass Schülerinnen und Schüler eine kritisch-abwägende Distanz aufrecht erhalten können. Der Vermittlung von historischen und politischen Kompetenzen ist besondere Beachtung zu schenken. Das Kennenlernen verschiedener Modelle menschlichen Zusammenlebens in Vergangenheit und Gegenwart soll zu Verständnis der eigenen Situation und Toleranz gegenüber dem Anderen führen.
 
 Grundbereiche und Dimensionen:
 
-Der Unterricht soll sich mit folgenden Grundbereichen der Geschichte beschäftigen: Politik/Herrschaft, Gesellschaft, Wirtschaft und Kultur. Im besonderen Maße ist hierbei von der Erlebnis- und Erfahrungswelt der Schülerinnen und Schüler auszugehen, mit Alltags-, Mentalitäts- und Geschlechtergeschichte als gleichberechtigte Zugänge.
+Der Unterricht soll sich mit folgenden Grundbereichen der Geschichte, Sozialkunde und Politischen Bildung beschäftigen: Macht und Herrschaft, Gesellschaft und Individuum, Wirtschaft, Kultur und Religion. Im besonderen Maße ist hierbei von der Erlebnis- und Erfahrungswelt der Schülerinnen und Schüler auszugehen. Im Bereich des historischen Lernens stellen ua. Neue Kulturgeschichte/Geschlechtergeschichte, Umweltgeschichte oder Globalgeschichte gleichberechtigte Zugänge dar. Im Bereich des politischen Lernens sind Themen aus der Lebenswelt der Schülerinnen und Schüler (Schuldemokratie, Medien, Konsum, Migrationserfahrungen, Lebenswegentscheidungen etc.) aufzugreifen.
 
-Zeit und Themen:
+Themenwahl:
 
-Erst die Dimension der Zeit eröffnet den Zugang zum Verständnis von Geschichte. Das lässt eine genetisch-chronologische Betrachtungsweise sinnvoll erscheinen. Die Auswahl des Lehrstoffes sollte thematisch in Längs- und Querschnitten erfolgen, unter Berücksichtigung der Interessen und des Alters der Schülerinnen und Schüler.
+Für die Bearbeitung der historischen, sozialkundlichen und politischen Gegenwartsfragen, die auch die Interessen der Schüler und Schülerinnen berücksichtigen sollen, sind chronologische Zugänge (ua. Längs- und Querschnitte) oder Formen exemplarischen Lernens zu wählen.
 
-Universal - national - regional - lokal:
+Global - kontinental - national - regional - lokal
 
-Der Unterricht soll Einblick in die Geschichte Europas und der Welt sowie unter Berücksichtigung regionaler Entwicklungen in die Geschichte Österreichs geben, um die Herausbildung einer reflektierten Identität zu ermöglichen.
+Der Unterricht soll Einblick in die Geschichte und Politik unterschiedlicher räumlicher Dimensionen sowie ihrer Vernetzungen geben, um die Herausbildung einer reflektierten und (selbst) reflexiven Identität zu ermöglichen. Dabei sind besonders Interkulturelles und Globales Lernen in den Unterricht mit ein zu beziehen.
 
-Gegenwartsbezug und politische Bildung:
+Gegenwartsbezug
 
-Der Unterricht soll Einsichten in die Pluralität von politischen Leitbildern und Institutionen vermitteln. Durch die Konfrontation mit den Spannungsfeldern wie Ordnung - Freiheit, Herrschaft - Mitbestimmung und Krieg - Frieden soll ein wichtiger Beitrag zur Erziehung zu Demokratie und Rechtsstaatlichkeit geleistet werden. Ideologiekritische Haltung und Toleranz, Verständnisbereitschaft und Friedenswille sind wichtige Voraussetzungen für politisches Handeln.
+Der Unterricht soll Einsichten in die Pluralität von politischen Leitbildern vermitteln. Durch die Auseinandersetzung mit Feldern wie Autorität und Macht, privat und öffentlich, Gemeinwohl und Gerechtigkeit, Krieg - Frieden, Diktatur und Demokratie etc. soll ein wichtiger Beitrag zur Erziehung zu Demokratie und Rechtsstaatlichkeit geleistet werden. Ideologiekritische Haltung und Toleranz, Verständnisbereitschaft und Friedenswille sind wichtige Voraussetzungen für politisches Handeln.
 
-Einsichten und Haltungen:
+Historische und politische Einsichten
 
-Verstehen historischer Handlungsweisen aus der Zeit heraus und Aufbau eines historischen Bewusstseins.
+Verstehen historischer und politischer Handlungsweisen im Kontext der jeweiligen Zeit und Aufbau eines reflektierten und (selbst) reflexiven historischen und politischen Bewusstseins.
 
-Gewinnen einer differenzierten Betrachtungsweise durch Begegnungen mit dem räumlich und zeitlich Anderen.
+Gewinnen einer differenzierten Betrachtungsweise durch Begegnungen mit dem räumlich, kulturell und zeitlich Anderen.
 
-Erklären gegenwärtiger wirtschaftlicher, gesellschaftlicher, politischer und kultureller Phänomene aus der historischen Entwicklung.
+Erklären gegenwärtiger wirtschaftlicher, gesellschaftlicher, politischer und kultureller Phänomene, zB aus der historischen Entwicklung.
 
-Bewusstmachen der vielfältigen Ursachen historischer Ereignisse und der verschiedenen Möglichkeiten ihrer Deutung.
+Bewusstmachen der vielfältigen Ursachen historischer und politischer Ereignisse und Verläufe sowie der verschiedenen Möglichkeiten ihrer Deutung.
 
-Schulung multiperspektivischer Betrachtungsweise als Bestandteil eines kritischen politischen Bewusstseins.
-
-Fertigkeiten und Techniken:
-
-Orientierung in Zeit und Umwelt als Produkt menschlichen Wirkens - Zuordnen können (vorher - nachher) - Entwicklung eines Zeitbegriffs.
-
-Erwerben eines Begriffsinstrumentariums, um historische Informationen aufnehmen und beurteilen zu können.
-
-Selbstständiges Beschaffen, Aufnehmen und Bewerten von Informationen.
-
-Begründung und Vertretung eigener und Respektierung anderer Positionen als Basis von Dialogfähigkeit.
+Schulung multiperspektivischer Betrachtungsweise als Bestandteil eines kritischen historischen und politischen Bewusstseins.
 
 Beitrag zu den Aufgabenbereichen der Schule:
 
-Das Verstehen historischer Entwicklungen und Handlungsweisen unterstützt die Begründung von Toleranz und gegenseitiger Achtung und die Orientierung des eigenen Lebens an dauerhaften Werten und Normen. Beiträge zur Entwicklung der Religionen verstärken die Fähigkeit zu differenzierter Einschätzung von gesellschaftlichen und kulturellen Phänomenen. Die ethischen Normen in ihrer historischen und zeitgebundenen Ausprägung machen die Notwendigkeit persönlicher Auseinandersetzung deutlich.
+Das Verstehen historischer und politischer Entwicklungen, Situationen und Handlungsweisen soll zur Kenntnis, Verteidigung und Weiterentwicklung der den Grund- und Menschenrechten zugrunde liegenden Werte führen. Die Auseinandersetzung mit Religionen, Weltanschauungen und ethischen Normen verstärkt die Fähigkeit zu differenzierter Einschätzung von gesellschaftlichen und kulturellen Phänomenen.
 
 Beiträge zu den Bildungsbereichen:
 
 Sprache und Kommunikation:
 
-Arbeit mit (Quellen- und Autoren)Texten, Interpretation und Bewertung; Begriffsbildung und Anwendung; Sammeln und Anwenden von Argumenten im Diskurs.
+Arbeit mit Texten und Bildern (Quellen und Darstellungen der Vergangenheit bzw. der Gegenwart in unterschiedlichen Medien), Interpretation und Bewertung; Begriffsbildung und Anwendung; Sammeln und Anwenden von Argumenten im Diskurs.
 
 Natur und Technik:
 
-Historische Beispiele zu Naturwissenschaft und Technik;
-
-gesellschaftliche Folgen von technischen Innovationen;
-
-Arbeit mit Statistiken; Interpretation von Diagrammen;
-
-kritische Bewertung des naturwissenschaftlich-technischen Fortschritts.
+Historische und politische Beispiele zu naturwissenschaftlichen und technischen Entwicklungen im Spannungsfeld zwischen gesellschaftlichen Folgen und technischer Innovation; Arbeit mit Statistiken; Interpretation von Diagrammen; kritische Bewertung des naturwissenschaftlich-technischen Fortschritts unter Berücksichtigung des ökologischen Wandels.
 
 Kreativität und Gestaltung:
 
-Rollenspiele zu historischen Themen; künstlerische Gestaltungsmöglichkeiten zu historischen Themen (Grafik, Collage, Plastik); kultur- und kunstgeschichtliche Einblicke.
+Reflexion der Bedeutung von künstlerischen Gestaltungsmöglichkeiten als Ausdruck von Kreativität und Zeitgeist; Wahrnehmung und Gestaltung künstlerischer und kultureller Produkte als Medien der Kommunikation in ihrer historischen und/oder gesellschaftlichen Bedingtheit.
 
 Gesundheit und Bewegung:
 
-Bewegungskultur in historischen Zusammenhängen; Auswirkung des Ernährungs- und Hygienestandards; gesellschaftliche und politische Funktion des Sports in verschiedenen Kulturen.
+Bewegungskultur in historischen und gesellschaftlichen Zusammenhängen; Auswirkung des Ernährungs- und Hygienestandards; gesellschaftliche und politische Funktion des Sports in verschiedenen Kulturen.
 
 Mensch und Gesellschaft:
 
-Die Ziele und Aufgaben des Geschichte- und Sozialkunde-Unterrichts tragen in ihrer Gesamtheit zu diesem Bildungsbereich bei.
+Die Ziele und Aufgaben des Unterrichts tragen in ihrer Gesamtheit zu diesem Bildungsbereich bei.
 
 Didaktische Grundsätze:
 
-Bei der Bearbeitung der Themen sind die Relevanz für die zukünftige Lebenssituation, der exemplarische Charakter, der Beitrag zur politischen Bildung, der regionale Aspekt und fächerübergreifende Bezüge zu berücksichtigen.
+Der Unterricht in Geschichte und Sozialkunde/Politische Bildung ist so zu gestalten, dass es den Schülerinnen und Schülern ermöglicht wird, historische und politische Kompetenzen zu erwerben.
 
-Die Gliederung der Themen ist nach systematischen, längsschnittförmigen und chronologischen Gesichtspunkten möglich. Auf die chronologische und räumliche Verankerung der behandelten Phänomene ist zu achten.
+Dabei sind folgende Kompetenzbereiche zu berücksichtigen:
 
-Die Fragestellungen sollen den Erfahrungen, Problemen und Erkenntnisinteressen der Gegenwart entstammen. Historische Sachverhalte dürfen aber nicht mit gegenwartsorientierten Kriterien beurteilt werden, sondern müssen aus dem jeweiligen Kontext heraus erklärt und verstanden werden.
+Historische Kompetenzen
 
-Ein wichtiges Hilfsmittel ist der Vergleich. Die Ähnlichkeit zwischen zwei Phänomenen verführt oft zur Gleichsetzung, und es ist notwendig, die Unterschiede differenziert herauszuarbeiten. Auf diese Weise soll ein kritisches historisches Bewusstsein entwickelt werden.
+Geschichte gibt Antworten auf Fragen, die an die Vergangenheit gestellt werden. Im Unterricht sind vorhandene Fragestellungen in Geschichtsdarstellungen auf zu zeigen und die Schülerinnen und Schüler zu befähigen, Fragen an die Vergangenheit zu erkennen und zu formulieren (Historische Fragekompetenz).
 
-Im Unterricht dienen die fachwissenschaftlichen Begriffe zur Erfassung von historischen und sozialkundlichen Sachverhalten. Der altersgemäßen Konkretisierung dieser Begriffe ist dabei besondere Aufmerksamkeit zu schenken.
+Die Eigenständigkeit im Umgang mit historischen Quellen zum Aufbau einer Vorstellung über die Vergangenheit (Re-Konstruktion), sowie ein kritischer Umgang mit historischen Darstellungen (zB Ausstellungen, Spielfilme mit historischen Inhalten, Schul- und Fachbücher) sind zu fördern (Dekonstruktion). Dazu sind Methoden zu vermitteln, um Analysen und Interpretationen vornehmen zu können (Historische Methodenkompetenz).
 
-Es soll ein wichtiges Anliegen des Unterrichts sein, Eigenständigkeit in der Analyse und Interpretation von Textquellen, Bildern, Karten, Statistiken und Diagrammen zu entwickeln. Diese methodischen Fähigkeiten stellen eine wichtige Voraussetzung für politisch bewusstes Handeln dar. Dabei ist der Einsatz der neuen Technologien empfehlenswert.
+Bei der Bearbeitung von Begriffen und Konzepten ist darauf zu achten, dass sie in historischen Kontexten vermittelt werden und an das vorhandene Wissen anschließen. Im Unterricht dienen Begriffe und Konzepte zur Erfassung von historischen Sachverhalten. Der altersgemäßen Konkretisierung und Weiterentwicklung dieser Begriffe und Konzepte ist dabei besondere Aufmerksamkeit zu schenken. Neben allgemeinen Begriffen und Konzepten (zB Religion, Wirtschaft, Herrschaft) sowie jenen mit historischem Charakter (zB Polis, Ritter) dienen Prinzipien dem Aufbau von qualitätsvollen Darstellungen über die Vergangenheit (Multiperspektivität, Objektivität/Intersubjektivität, Perspektive, Standpunkt, Gegenwartsgebundenheit usw.) (Historische Sachkompetenz).
 
-Historisches Lernen schließt immer eine multiperspektivische Betrachtungsweise ein. Unterschiedliche Positionen können methodisch ua. durch historische Rollenspiele nachvollzogen werden. Einfühlungsvermögen und kritische Distanz sind für ein demokratisches Engagement wertvoll. Der Einsatz verschiedener Sozialformen soll dazu beitragen, Erkenntnisse individuell oder gemeinschaftlich zu gewinnen. Die kommunikative Kompetenz soll durch das Unterrichtsgespräch in seinen vielfältigen Formen gefördert werden. Die Entwicklung einer Diskussionskultur, in der die Meinung der anderen respektiert wird, ist anzustreben.
+Historisches Lernen soll zum besseren Verstehen von Gegenwartsphänomenen und von zukünftigen Herausforderungen beitragen. Da unterschiedliche Schlüsse aus der Geschichte gezogen werden können, ist im Unterricht auf die Pluralität in der Interpretation zu achten. Die sich daraus ergebenden Synergien mit der Politischen Bildung sind zu berücksichtigen (Historische Orientierungskompetenz).
 
-Historische Sachverhalte können auch vor Ort im Rahmen von Lehrausgängen und durch Museums- und Ausstellungsbesuche vermittelt werden. Der Einsatz von Medien und die Befragung von Zeitzeugen sind wichtige Möglichkeiten, um Geschichte zu veranschaulichen. Das dafür notwendige methodische Instrumentarium muss im Unterricht zugrunde gelegt werden. Es sollen Möglichkeiten eröffnet werden, durch die die Schülerinnen und Schüler in “freien Arbeitsphasen” und in Projekten forschendes und entdeckendes Lernen praktizieren können.
+Politische Kompetenzen
+
+Da das alltägliche Leben von politischen Entscheidungen und Kontroversen beeinflusst wird, soll Politische Bildung einerseits zu einer selbstständigen, begründeten und möglichst sach- und wertorientierten Beurteilung politischer Entscheidungen, Probleme und Kontroversen befähigen und es andererseits schrittweise ermöglichen, sich selbst (Teil)Urteile zu bilden und zu formulieren (Politische Urteilskompetenz).
+
+Der Unterricht soll die Bereitschaft und Fähigkeit zu politischem Handeln fördern. Dazu ist es erforderlich, eigene Positionen zu artikulieren, Positionen anderer zu verstehen und aufzugreifen, sowie an der gemeinsamen Entwicklung von Lösungen mitzuwirken. Diese für politisches Handeln zentralen Fähigkeiten sind anhand konkreter Beispiele, etwa durch Simulationsspiele und im Rahmen der Einrichtungen der Schuldemokratie zu vermitteln (Politische Handlungskompetenz).
+
+Politische Bildung soll dazu befähigen, Grundlagen und Informationen zu reflektieren und Manifestationen des Politischen zu entschlüsseln, indem ein Repertoire von Methoden zur Analyse von Daten, Bildern und Texten vermittelt wird. Gleichzeitig sollen Verfahren und Methoden vermittelt werden, die dazu befähigen, sich mündlich, schriftlich, visuell und/oder in modernen Medien politisch zu artikulieren (zB Beteiligung an Diskussionen zu politischen Fragen, Schülerinnen- und Schülervertreterwahl) (Politikbezogene Methodenkompetenz).
+
+Bei der Bearbeitung von Begriffen und Konzepten ist darauf zu achten, dass sie in politischen Kontexten vermittelt werden und an das vorhandene Wissen anschließen. Begriffe und die ihnen innewohnenden Konzepte des Politischen (wie zB Geschlecht, Schicht, Macht, Knappheit) dienen der Erfassung politischer Sachverhalte. Prinzipien wie etwa Kontroversität, Intersubjektivität und Vollständigkeit sind in der Unterrichtsgestaltung zu beachten. Der altersgemäßen Konkretisierung und Weiterentwicklung dieser Begriffe und Konzepte ist dabei besondere Aufmerksamkeit zu schenken (Politische Sachkompetenz).
+
+Die historischen und politischen Kompetenzen sind anhand konkreter Themen zu entwickeln. Es ist darauf zu achten, dass alle angeführten Kompetenzen in ausreichendem Maße im Unterricht berücksichtigt werden.
+
+Bei der Bearbeitung der Themen sind die Relevanz für die zukünftige Lebenssituation, der regionale Aspekt, der exemplarische Charakter und fächerübergreifende Bezüge zu berücksichtigen. Darüber hinaus sind auch die im allgemeinen Teil des Lehrplans angeführten Kompetenzen, wie zB Selbst- und Sozialkompetenz, anzubahnen. Zu diesem Zweck sind geeignete methodische Zugänge zu legen (ua. unterschiedliche Sozialformen, Plan- und Rollenspiele, Offene Lernformen, bilingualer Unterricht, entdeckendes und projektorientiertes Lernen, Lehrausgänge in Museen, zu historischen Stätten und politischen Einrichtungen).
+
+Die beschriebenen Kompetenzen sind als Ausgangspunkt der Unterrichtsplanung und –gestaltung heranzuziehen. Die Themenbereiche sind bezogen auf die zu erwerbenden Kompetenzen sorgfältig und begründet auszuwählen.
 
 Lehrstoff:
 
 Kernbereich:
 
-Menschliches Handeln vollzieht sich unter bestimmten gesellschaftlichen, wirtschaftlichen, politischen und kulturellen Rahmenbedingungen und verändert diese ständig. Die Analyse der einzelnen Faktoren und das Erkennen von deren Wechselwirkung sind ein wesentliches Anliegen des Unterrichts. An konkreten historischen Sachverhalten soll beispielhaft gezeigt werden, welche Probleme die Menschen in verschiedenen Epochen und Räumen zu bewältigen hatten und wie unterschiedlich oder ähnlich sie diese gelöst haben.
+Menschliches Handeln vollzieht sich unter bestimmten gesellschaftlichen, wirtschaftlichen, politischen und kulturellen Rahmenbedingungen und verändert diese ständig bzw. kann sie verändern. Die Analyse der einzelnen Faktoren und das Erkennen von deren Wechselwirkungen sind ein wesentliches Anliegen des Unterrichts. An konkreten historischen Sachverhalten soll beispielhaft gezeigt werden, welche Probleme die Menschen in verschiedenen Epochen und Räumen zu bewältigen hatten und haben, und auf welche Weise sie diese gelöst haben bzw. lösen.
+
+Im Unterricht sollen Gegenwartsbezüge im Bereich der Geschichtskultur und des Politischen hergestellt und über Orientierungsangebote reflektiert werden. Geschichtskulturelle Produkte sollen dekonstruiert (Spielfilme, Comics, Texte und Rekonstruktionszeichnungen in Schülerbüchern, etc.) und anhand von geeigneten Beispielen in unterschiedlichen historischen Zeitabschnitten soll der Unterschied zwischen Vergangenheit und Geschichte herausgearbeitet werden.
 
 - 2. Klasse:
 
@@ -6852,7 +6858,7 @@ Folgende Themenbereiche sind dabei zu behandeln:
 
 - - Die Auseinandersetzung des Menschen mit der Natur und ihre Auswirkungen auf die Organisation des menschlichen Zusammenlebens.
 
-- - Das Leben des Menschen in verschiedenen Gemeinschaften und Lebenswelten unter Berücksichtigung des Alltags und der Geschlechterverhältnisse (Nomadentum, Bauern und Dorf, ritterliches Leben und höfische Kultur).
+- - Das Leben der Menschen in verschiedenen Gemeinschaften und Lebenswelten/-räumen unter Berücksichtigung des Alltags sowie der Generationen- und der Geschlechterverhältnisse (Nomadentum, Bauern und Dorf, ritterliches Leben und höfische Kultur).
 
 - - Arbeitswelt, Entwicklung der Arbeitsteilung und Formen des Wirtschaftens (Naturalwirtschaft, Tauschwirtschaft, Sklavenwirtschaft, mittelalterliche Grundherrschaft, Entstehung des Marktes, Technikgeschichte).
 
@@ -6860,9 +6866,9 @@ Folgende Themenbereiche sind dabei zu behandeln:
 
 - - Soziale und militärische Konflikte, ihre Ursachen und Lösungsversuche an ausgewählten Beispielen.
 
-- - Charakteristika früher Hochkulturen und der griechischen und römischen Antike.
+- - Charakteristika früher Hochkulturen und der griechischen und römischen Antike - Bezüge zu außereuropäischen Kulturen.
 
-- - Die Entwicklung von Weltbildern unter Einbeziehung von magischen, mythischen und religiösen Vorstellungen (Entwicklung des Christentums in Spätantike und Mittelalter, Islam).
+- - Die Entwicklung von Weltbildern unter Einbeziehung von magischen, mythischen und religiösen Vorstellungen.
 
 - - Grenzen und Räume - Besiedlung und Integration des österreichischen Raumes bis zur Entwicklung einer politischen Einheit unter den Babenbergern und Habsburgern.
 
@@ -6876,27 +6882,27 @@ Folgende Themenbereiche sind zu behandeln:
 
 - - Neue Perspektiven am Beginn der Neuzeit - ein neues Welt- und Menschenbild (Humanismus und Renaissance).
 
-- - Begegnung und Konfrontation - Europa und die Welt von den Entdeckungen bis zur europäischen Expansion im Zeitalter des Imperialismus.
+- - Begegnung, Austausch und Konfrontation - Europa und die Welt von den Entdeckungen bis zur europäischen Expansion im Zeitalter des Imperialismus; unter Beachtung außereuropäischer Perspektiven.
 
 - - Reform und Revolution als Antwort auf Defizite in Kirche und Staat - von der Reformation über die Reformen Maria Theresias und Josefs II. bis zur Französischen Revolution.
 
-- - Wirtschaft und Gesellschaft - verschiedene Formen des Wirtschaftens und deren Auswirkungen auf die Arbeitswelt, Freizeit, Familie und die Stellung der Frau (vom Frühkapitalismus bis zur Industriellen Revolution).
+- - Wirtschaft und Gesellschaft - verschiedene Formen des Wirtschaftens und deren Auswirkungen auf die Arbeitswelt, Stellung der Geschlechter, Freizeit und Familie.
 
 - - Entwicklung des modernen Staates - Absolutismus, Verfassungsstaat und früher Parlamentarismus.
 
 - - Macht und Hegemonie: Die napoleonische Zeit und das europäische Ordnungssystem am Wiener Kongress.
 
-- - Menschenrechte und das Problem ihrer Durchsetzung.
+- - Menschen- und Kinderrechte und ihre Durchsetzung gestern und heute.
 
-- - Geschichte und Gesellschaft im Vergleich: Amerika und Asien.
+- - Kultur und Gesellschaft als Globalgeschichte, zB Afrika, Südamerika und Asien.
 
-- - Herausbildung verschiedener politischer Ordnungskonzeptionen - Liberalismus, Nationalismus, Sozialismus.
+- - Herausbildung verschiedener politischer Ordnungskonzeptionen; Liberalismus, Nationalismus, Sozialismus.
 
-- - Die Habsburgermonarchie als supranationales Gebilde - die Probleme des Zusammenlebens verschiedener Völker in einem Staat.
+- - Die Habsburgermonarchie als multikulturelle Gesellschaft und supranationales Gebilde.
 
-- - Staaten und Völker im Krieg - Kriegsursachen und Friedensbemühungen in der Neuzeit bis zum Ersten Weltkrieg.
+- - Staaten und Völker im Krieg - Kriegsursachen und Friedensbemühungen in der Neuzeit bis zum Ersten Weltkrieg; Entstehung und Grundzüge des humanitären Völkerrechtes.
 
-- - Kunst und Kultur als Ausdruck des Lebensgefühls einer Epoche - von der Renaissance über das Barock bis zum Jugendstil unter Berücksichtigung der Alltagskultur.
+- - Kunst und Kultur als Ausdruck des Lebensgefühls einer Epoche unter Berücksichtigung der Alltagskultur.
 
   - 4. Klasse:
 
@@ -6904,27 +6910,31 @@ Der Unterricht soll Einblick geben in die Geschichte vom Ende des Ersten Weltkri
 
 Folgende Themenbereiche sind zu behandeln:
 
-- - Wirtschaft und Gesellschaft im 20. Jahrhundert - Veränderungen in Arbeitswelt und Freizeit, Wirtschaftskrisen, Familie im Wandel, neues Selbstverständnis der Frau.
+- - Wirtschaft und Gesellschaft im 20. und 21. Jahrhundert – Veränderungen in Arbeitswelt und Freizeit, Wirtschaftskrisen.
 
-- - Demokratie und Diktatur in Europa - Krise der Demokratie, Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus.
+- - Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
 
-- - Der Nationalsozialismus als Beispiel eines totalitären Systems - Ideologie, Propaganda, Mobilisierung der Jugend, rassische Verfolgung, organisierter Massenmord, Widerstand.
+- - Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus; Bezüge zu modernen Formen des politischen Extremismus. Der Nationalsozialismus als Beispiel eines totalitären Systems - Ideologie, Propaganda, Mobilisierung der Jugend, Verfolgung, organisierter Massenmord, Widerstand.
 
 - - Entwicklung und Krise der Demokratie in Österreich - Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit.
 
-- - Der Zweite Weltkrieg und die internationale Politik nach 1945 - Kalter Krieg, Blockbildung und Entspannung, das Ende der bipolaren Welt, die UNO.
+- - Erinnerungskulturen und deren Wandel; Erinnerungen an jüdisches Leben vor und nach dem Holocaust.
 
-- - Die USA und die Sowjetunion - ein Vergleich verschiedener politischer und gesellschaftlicher Systeme.
+- - Der Zweite Weltkrieg und die internationale Politik nach 1945 – Kalter Krieg, Blockbildung und Entspannung, das Ende der bipolaren Welt, die UNO; Die USA und die Sowjetunion – ein Vergleich verschiedener politischer und gesellschaftlicher Systeme.
 
-- - Die Auflösung der Kolonialreiche und das Ende der europäischen Hegemonie; Nord-Süd-Konflikte.
+- - Die Auflösung der Kolonialreiche und neue Hegemonien; Globalisierung als kultureller, wirtschaftlicher, politischer Wandel (Migration, Konsumverhalten, Nichtregierungsorganisationen).
 
-- - Österreich - die Zweite Republik: politisches System, wirtschaftliche Entwicklung, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel, Möglichkeiten politischer Mitbestimmung und Mitverantwortung.
+- - Österreich - die Zweite Republik: politisches System, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
 
-- - Europa und seine Integration.
+- - Europa und die EU; politische Mitbestimmung und Mitverantwortung Österreichs in der EU.
+
+- - Medien und deren Auswirkung auf das Politische; Manifestationen des Politischen (mediale Berichterstattung, politische Inszenierungen, Wahlwerbung).
+
+- - Demokratie und Möglichkeiten ihrer Weiterentwicklung (Formen der Mitbestimmung, e-Democracy); Zukunftschancen im Spannungsfeld zwischen persönlichen und gesellschaftlichen Anliegen.
 
 Erweiterungsbereich:
 
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
+Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im Dritten Teil).
 
 GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
@@ -9320,7 +9330,7 @@ Rollbrett, Inline-Skater, (zB auch mit Einrad, Snowboard).
 
 Eislaufschuhe, Ski) gewinnen.
 
-Gemeinsam handeln und dabei an Maßnahmen zur Sichehrheit
+Gemeinsam handeln und dabei an Maßnahmen zur Sicherheit
 
 Sicherheit gewinnen. ergreifen. Selbst und in der
 
@@ -10340,7 +10350,7 @@ Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
 
 Die Schülerinnen und Schüler sollen folgende Ziele erreichen:
 
-  - - Kenntnisse der griechischen Morphologie (wichtige unregelmäßige Verba, Verba auf -my jota) und Syntax komplexere Satzstrukturen) erweitern und vertiefen; den Basiswortschatz festigen und erweitern und die effiziente Benutzung des Wörterbuchs lernen
+  - - Kenntnisse der griechischen Morphologie (wichtige unregelmäßige Verba, Verba auf -my jota) und Syntax (komplexere Satzstrukturen) erweitern und vertiefen; den Basiswortschatz festigen und erweitern und die effiziente Benutzung des Wörterbuchs lernen
 
   - - in der Lektürephase des zweiten Semesters die Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte vertiefen und erweitern
 
@@ -11146,7 +11156,7 @@ Integralrechnung
 
 - - Ermitteln von Stammfunktionen
 
-- - Definieren des bestimmten Ingetrals, Deuten einer Summe von “sehr kleinen Produkten” der Form f(x) .deltax als Nährungswert des bestimmten Integrals
+- - Definieren des bestimmten Integrals, Deuten einer Summe von “sehr kleinen Produkten” der Form f(x) .deltax als Nährungswert des bestimmten Integrals
 
 - - Kennen des Zusammenhangs zwischen Differenzieren und Integrieren sowie des Hauptsatzes der Differential- und Integralrechnung
 
@@ -12848,7 +12858,7 @@ Didaktische Grundsätze:
 
 Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des Zweiten Teiles zu entnehmen. Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden.
 
-Inhalte und Arbeitsweisen haben sich grundsätzlich am bisher erreichten Kompetenzniveau der teilnehmenden Schülerinnen und Schüler zu orientieren; die Auswahl nat nach Maßgabe des Unterrichtes die Interessen der Schülerinnen und Schülern zu berücksichtigen. Dabei sollen entweder ausgewählte Fertigkeitsbereiche eine vorzugsweise Vertiefung erfahren, inhaltliche Schwerpunktsetzungen erfolgen bzw. Fertigkeiten der nächst höheren Kompetenzstufe C1 des Europäischen Referenzrahmens (ERS) in die Fachziele einbezogen werden, falls in besonders fortgeschrittenen Lerngruppen in einem der Fertigkeitsbereiche bereits Niveau B2 erreicht ist.
+Inhalte und Arbeitsweisen haben sich grundsätzlich am bisher erreichten Kompetenzniveau der teilnehmenden Schülerinnen und Schüler zu orientieren; die Auswahl nur nach Maßgabe des Unterrichtes die Interessen der Schülerinnen und Schülern zu berücksichtigen. Dabei sollen entweder ausgewählte Fertigkeitsbereiche eine vorzugsweise Vertiefung erfahren, inhaltliche Schwerpunktsetzungen erfolgen bzw. Fertigkeiten der nächst höheren Kompetenzstufe C1 des Europäischen Referenzrahmens (ERS) in die Fachziele einbezogen werden, falls in besonders fortgeschrittenen Lerngruppen in einem der Fertigkeitsbereiche bereits Niveau B2 erreicht ist.
 
 Lehrstoff:
 
