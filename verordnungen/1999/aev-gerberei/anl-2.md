@@ -10,8 +10,10 @@ Methodenvorschriften gemäß § 4
 
 - 4. Der Emissionsbegrenzung des Parameters Nr. 11 der Anlage A liegt folgende oder gleichwertige Analysenmethode zugrunde. Für den Parameter Nr. 11 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze nicht größer ist als 0,5 mg/l (ber. als N).
 
-Nr. Parameter Analysenmethode
+- 5. Oberflächenspannung: Plattenmethode, ÖNORM EN 14370, 1. November 2004
 
-11 Gesamter gebundener DIN 38409-H27, Juli 1992
+| Nr. | Parameter | Analysenmethode |
 
-Stickstoff TNb
+| 11 | Gesamter gebundener | DIN 38409-H27, Juli 1992 |
+
+| Stickstoff TNb |

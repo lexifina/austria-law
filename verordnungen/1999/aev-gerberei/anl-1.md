@@ -1,116 +1,114 @@
-Anlage A
+### Anlage A
 
-Emissionsbegrenzungen gemäß § 1
+## Abschnitt 1 Emissionsbegrenzungen gemäß § 1 Abs. 1
 
-I) II)
+| I) | II) |
 
-Anforderungen an Anforderungen an
+| Anforderungen an | Anforderungen an |
 
-Einleitungen in ein Einleitungen in
+| Einleitungen in ein | Einleitungen in |
 
-Fließgewässer eine öffentliche
+| Fließgewässer | eine öffentliche |
 
-Kanalisation
+| Kanalisation |
 
-A 1 Allgemeine Parameter
+| A 1 Allgemeine Parameter |
 
-1. Temperatur 30 ºC 30 ºC
+| 1. | Temperatur | 30 ºC | 30 ºC |
 
-2. Fischtoxizität GF 4 keine Beein-
+| 2. | Fischtoxizität GF | 4 | keine Beein- |
 
-a) trächtigungen
+| a) | trächtigungen |
 
-der biologischen
+| der biologischen |
 
-Abbauvorgänge
+| Abbauvorgänge |
 
-3. Absetzbare Stoffe 0,3 ml/l 10 ml/l
+| 3. | Absetzbare Stoffe | 0,3 ml/l | 10 ml/l |
 
-b) c)
+| b) | c) |
 
-4. pH-Wert 6,5-8,5 6,0-9,5
+| 4. | pH-Wert | 6,5-8,5 | 6,0-9,5 |
 
-A 2 Anorganische Parameter
+| A 2 Anorganische Parameter |
 
-5. Aluminium 2,0 mg/l durch Absetzbare
+| 5. | Aluminium | 2,0 mg/l | durch Absetzbare |
 
-ber. als Al Stoffe begrenzt
+| ber. als Al | Stoffe begrenzt |
 
-6. Arsen 0,1 mg/l 0,1 mg/l
+| 6. | Arsen | 0,1 mg/l | 0,1 mg/l |
 
-ber. als As
+| ber. als As |
 
-7. Chrom - Gesamt 1,0 mg/l 3,0 mg/l
+| 7. | Chrom - Gesamt | 1,0 mg/l | 3,0 mg/l |
 
-ber. als Cr d) e)
+| ber. als Cr | d) | e) |
 
-8. Chrom - VI 0,1 mg/l 0,1 mg/l
+| 8. | Chrom - VI | 0,1 mg/l | 0,1 mg/l |
 
-ber. als Cr
+| ber. als Cr |
 
-f)
+| f) |
 
-9. Eisen 2,0 mg/l durch Absetzbare
+| 9. | Eisen | 2,0 mg/l | durch Absetzbare |
 
-ber. als Fe Stoffe begrenzt
+| ber. als Fe | Stoffe begrenzt |
 
-10. Ammonium 20 mg/l h)
+| 10. | Ammonium | 20 mg/l | h) |
 
-ber. als N g)
+| ber. als N | g) |
 
-11. Gesamter geb. j) -
+| 11. | Gesamter geb. | j) | - |
 
-Stickstoff TNb
+| Stickstoff TNb |
 
-ber. als N
+| ber. als N |
 
-i)
+| i) |
 
-12. Phosphor - Gesamt 2,0 mg/l -
+| 12. | Phosphor - Gesamt | 2,0 mg/l | - |
 
-ber. als P
+| ber. als P |
 
-13. Sulfat - k)
+| 13. | Sulfat | - | k) |
 
-ber. als SO4
+| ber. als SO4 |
 
-14. Sulfid 0,1 mg/l 2,0 mg/l
+| 14. | Sulfid | 0,1 mg/l | 2,0 mg/l |
 
-ber. als S
+| ber. als S |
 
-A 3 Organische Parameter
+| A 3 Organische Parameter |
 
-15. Gesamter org. geb. 70 mg/l -
+| 15. | Gesamter org. geb. | 70 mg/l | - |
 
-Kohlenstoff TOC l)
+| Kohlenstoff TOC | l) o) |
 
-ber. als C
+| 16. | Chemischer |
 
-16. Chemischer Sauer- 200 mg/l -
+| Sauerstoffbedarf CSB | 200 mg/l |
 
-stoffbedarf CSB m)
+| ber. als O2 | m) o) - |
 
-ber. als O2
+| 17. | Biochemischer Sauer- | 25 mg/l | - |
 
-17. Biochemischer Sauer- 25 mg/l -
+| stoffbedarf BSB5 |
 
-stoffbedarf BSB5
+| ber. als O2 |
 
-ber. als O2
+| 18. | Adsorbierbare org. | 0,5 mg/l | 0,5 mg/l |
 
-18. Adsorbierbare org. 0,5 mg/l 0,5 mg/l
+| geb. Halogene AOX |
 
-geb. Halogene AOX
+| ber. als Cl |
 
-ber. als Cl
+| 19. | Schwerflüchtige | 20 mg/l | 100 mg/l |
 
-19. Schwerflüchtige 20 mg/l 100 mg/l
+| lipophile Stoffe | n) |
 
-lipophile Stoffe n)
+| 20. | Summe der Kohlen- | 10 mg/l | 20 mg/l |
 
-20. Summe der Kohlen- 10 mg/l 20 mg/l
-
-wasserstoffe
+| wasserstoffe |
 
 - a) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung gemäß § 1 Abs. 1, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
@@ -130,7 +128,7 @@ wasserstoffe
 
 - i) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-- j) Liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der biologischen Stufe der Abwasserreinigungsanlage zufließende bzw. die aus der biologischen Stufe der Abwasserreinigungsanlage abfließende Fracht an TNb eines Tages.
+- j) Liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der biologischen Stufe der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an TNb eines Tages.
 
 - k) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, September 1992).
 
@@ -139,3 +137,37 @@ wasserstoffe
 - m) Bei einer CSB-Zulaufkonzentration der Tagesmischproben von größer als 2 000 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 90% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 
 - n) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, daß es nicht zur Ausbildung von störenden Fettablagerungen in der öffentlichen Kanalisations- und Abwasserreinigungsanlage und nicht zur Ausbildung störender Schwimmschlammdecken in den Klärbecken der öffentlichen Abwasserreinigungsanlage zufolge einer Einleitung gemäß § 1 Abs. 1 kommt.
+
+- o) Bei den Parametern TOC und CSB reicht es aus, wenn entweder der Parameter TOC oder der Parameter CSB überwacht wird.
+
+## Abschnitt 2 Zusätzliche oder abweichende Emissionsbegrenzungen gemäß § 1 Abs. 2
+
+## Anforderungen an Einleitungen in ein Fließgewässer
+
+| A 1 | Allgemeine Parameter |
+
+| Oberflächenspannung | -60 mN/m |
+
+| p) |
+
+| A 2 | Organische Parameter |
+
+| TOC (15.) | 70 mg/l |
+
+| q)r)u) |
+
+| CSB (16.) | 200 mg/l |
+
+| s)t)u) |
+
+- p) Die Emmissionsbegrenzung ist im Einzelfall in Abhängigkeit von einer Abflussssituation, bei der die Wasserführung des Vorfluters auf unter 75 m3 pro m3 des Bemessungswertes der Abwassereinleitungen gemäß § 1 Abs. 2 absinkt, mit -65 mN/m festzulegen. Solch eine Abflusssituation liegt ab jenem Tag vor, an dem an zwei der drei vergangenen Tage die definierten Abflussbedingungen aufgetreten sind. Als Bemessungswert ist die Summe der projektsgemäßen Einleitungen in ein Oberflächengewässer anzusetzen. Im Einzelfall ist eine niedrigere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass durch die kombinierte Wirkung der Verminderung von schaumrelevanten Stoffen gemeinsam mit der Änderung der Oberflächenspannung die gleiche Wirkung wie bei der alleinigen Erhöhung der Oberflächenspannung erreicht wird.
+
+- q) Bei einer TOC-Zulaufkonzentration der Tagesmischproben von größer als 1400 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 95% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf der biologischen Stufe der Abwasserreinigungsanlage bzw. im Ablauf der gesamten Reinigungsanlage.
+
+- r) Wenn es im Einzelfall aufgrund der Vorbelastung erforderlich ist, ist bei einer Abflusssituation, bei der die Wasserführung des Vorfluters auf unter 75 m3 pro m3 der Summe der Bemessungswerte der Abwassereinleitungen gemäß § 1 Abs. 2 absinkt, die sich gemäß q) ergebende Ablaufkonzentration mit maximal 100 mg/l TOC zu begrenzen. Als Bemessungswert ist die Summe der projektsgemäßen Einleitungen in ein Oberflächengewässer anzusetzen.
+
+- s) Bei einer CSB-Zulaufkonzentration der Tagesmischproben von größer als 4000 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 95% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf der biologischen Stufe der Abwasserreinigungsanlage bzw. im Ablauf der gesamten Reinigungsanlage.
+
+- t) Wenn es im Einzelfall aufgrund der Vorbelastung erforderlich ist, ist bei einer Abflusssituation, bei der die Wasserführung des Vorfluters auf unter 75 m3 pro m3 der Summe der Bemessungswerte der Abwassereinleitungen gemäß § 1 Abs. 2 absinkt, die sich gemäß s) ergebende Ablaufkonzentration mit maximal 275 mg/l CSB zu begrenzen. Als Bemessungswert ist die Summe der projektsgemäßen Einleitungen in ein Oberflächengewässer anzusetzen.
+
+- u) Bei den Parametern TOC und CSB reicht es aus, wenn entweder der Parameter TOC oder der Parameter CSB überwacht wird.
