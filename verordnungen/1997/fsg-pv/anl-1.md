@@ -1,5 +1,9 @@
 ### Anlage 1
 
-(Anm.: Formular (Prüfungsprotokoll) nicht darstellbar, es wird daher auf die gedruckte Form bzw. auf das PDF-Format im RIS verwiesen:
+/Dokumente/Bundesnormen/NOR40095620/image001.jpg
 
-Bundesgesetzblatt II Nr. 246/2000 )
+/Dokumente/Bundesnormen/NOR40095620/image002.png
+
+/Dokumente/Bundesnormen/NOR40095620/image003.png
+
+/Dokumente/Bundesnormen/NOR40095620/image004.png
