@@ -1,17 +1,25 @@
-Anlage
+### Anlage
 
-zur Beschaffungscontrolling-Verordnung
+### Zur Beschaffungscontrolling-Verordnung
 
-Musterformular für die Übersichtstabelle gemäß § 5
+Musterformular für die Übersichtstabelle gemäß §5
 
-(Anm.: Muster (Querformat) nicht darstellbar!)
+| Quartalsbericht … Quartal/20xx |
 
-Erläuterung zum Musterblatt:
+| haushaltsleitendes Organ bzw. Auftraggeber gemäß §3 Abs.3 BB-GmbH-G bzw. gesamt |
 
-Abrufwerte sind Istwerte; Kontraktwerte sind Sollwerte. Je haushaltsleitendes Organ wird eine Auswertung über alle Beschaffungsgruppen erstellt.
+| Be- schaffungs- gruppen | Quartale kumuliert | Geschäftsjahr |
 
-Über sämtliche haushaltsleitenden Organe wird ein Summenblatt erstellt.
+| 20xx-1 | 20xx | 20xx-1 | 20xx |
 
-Für die Auftraggeber gemäß § 3 Abs. 3 BB-GmbH-G wird ein gesondertes Berichtsblatt erstellt.
+| Abrufwert | Abweichung abs. | Abweichung in % | Einsparung | Abrufwert |
 
-Sämtliche haushaltsleitenden Organe und Auftraggeber gemäß § 3 Abs. 3 BB-GmbH-G werden in einem Summenblatt zusammengefasst.
+| Ist | Plan | Ist | zu 20xx-1 | zu Plan | zu 20xx-1 | zu Plan | absolut | in % | Ist | Plan | Pro- gnose |
+
+| BG 1 |
+
+| BG 2 |
+
+| … |
+
+| Summen | “ |
