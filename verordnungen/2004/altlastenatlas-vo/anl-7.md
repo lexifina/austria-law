@@ -14,7 +14,7 @@ Gemeinde: Lavant
 
 Katastralgemeinde: Lavant (85017)
 
-Grundstücksnummern: 763/2
+Grundstücksnummern: 763/4
 
 ____________________________________________________________________
 
@@ -26,11 +26,11 @@ Datum der Altlastausweisung: 21.9.1990
 
 ____________________________________________________________________
 
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 28.6.1991
+Datum der Prioritätenklassifizierung: 15.10.2008
 
 ____________________________________________________________________
 
@@ -356,11 +356,11 @@ Datum der Altlastausweisung: 31.3.1995
 
 ____________________________________________________________________
 
-Prioritätenklasse: 3
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 7.7.1995
+Datum der Prioritätenklassifizierung: 15.10.2008
 
 ____________________________________________________________________
 
@@ -420,11 +420,11 @@ Datum der Altlastausweisung: 26.4.1995
 
 ____________________________________________________________________
 
-Prioritätenklasse: 2
+Prioritätenklasse: gesichert
 
 ____________________________________________________________________
 
-Datum der Prioritätenklassifizierung: 19.2.1999
+Datum der Prioritätenklassifizierung: 15.10.2008
 
 ____________________________________________________________________
 

@@ -1,475 +1,171 @@
-Anhang 5
+### Anhang 5
 
-Salzburg
+## Salzburg
 
-____________________________________________________________________
+| ALTLAST S1: Deponie Anif |
 
-ALTLAST S1: Deponie Anif
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Anif Anif (56502) 1037/188, 1037/189, 1057/3, 1069/3, 1069/6, 1069/7, 1069/8, 1069/9, 1069/11, 1080, 1081, 1110/1, 1110/2, 1111/1, 1111/2, 1111/3, 1111/4, 1111/5, 1113/3, 1113/4, 1116/3, 1188 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Bezirk: Salzburg-Umgebung
+| Datum der Altlastausweisung: | 1.3.1990 |
 
-Gemeinde: Anif
+| Prioritätenklasse: | 2 |
 
-Katastralgemeinde: Anif (56502)
+| Datum der Prioritätenklassifizierung: | 13.5.1990 |
 
-Grundstücksnummern: 1037/188, 1037/189, 1057/3,
+| ALTLAST S2: Raab Karcher/Bhf. Saalfelden |
 
-1069/3, 1069/6, 1069/7,
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 726 |
 
-1069/8, 1069/9, 1069/11, 1080,
+| Art der Altlast: | Altstandort |
 
-1081, 1110/1, 1110/2, 1111/1,
+| Datum der Altlastausweisung: | 12.3.1990 |
 
-1111/2, 1111/3, 1111/4,
+| Prioritätenklasse: | saniert |
 
-1111/5, 1113/3, 1113/4,
+| Datum der Prioritätenklassifizierung: | 28.6.1995 |
 
-1116/3, 1188
+| ALTLAST S3: Deponie Saalfelden |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 1047/5, 1047/10, 1050/1 |
 
-Art der Altlast: Altablagerung
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 1.3.1990 |
 
-Datum der Altlastausweisung: 1.3.1990
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-Prioritätenklasse: 2
+| ALTLAST S4: Reststoffdeponie Siggerwiesen |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Bergheim Voggenberg (56543) 1646/6 |
 
-Datum der Prioritätenklassifizierung: 13.5.1990
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 12.3.1990 |
 
-____________________________________________________________________
+| Prioritätenklasse: | gesichert |
 
-ALTLAST S2: Raab Karcher/Bhf. Saalfelden
+| Datum der Prioritätenklassifizierung: | 16.6.1993 |
 
-____________________________________________________________________
+| ALTLAST S5: Deponie St. Veit-Grafenhof |
 
-Bezirk: Zell am See
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | St. Johann im Pongau Sankt Veit im Pongau Schwarzach II (55129) 1111/1, 1111/3, 1112/4, 1112/5, 1112/6 |
 
-Gemeinde: Saalfelden am Steinernen Meer
+| Art der Altlast: | Altablagerung |
 
-Katastralgemeinde: Lichtenberg (57116)
+| Datum der Altlastausweisung: | 6.3.1990 |
 
-Grundstücksnummern: 726
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 28.8.2002 |
 
-Art der Altlast: Altstandort
+| ALTLAST S6: Renova |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 698/2 |
 
-Datum der Altlastausweisung: 12.3.1990
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 18.6.1991 |
 
-Prioritätenklasse: saniert
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 27.10.1999 |
 
-Datum der Prioritätenklassifizierung: 28.6.1995
+| ALTLAST S7: Arsenikhalde Rotgülden |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tamsweg Muhr Hintermuhr (58005) 386/1, 386/2 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-ALTLAST S3: Deponie Saalfelden
+| Datum der Altlastausweisung: | 26.2.1993 |
 
-____________________________________________________________________
+| Prioritätenklasse: | gesichert |
 
-Bezirk: Zell am See
+| Datum der Prioritätenklassifizierung: | 28.9.1999 |
 
-Gemeinde: Saalfelden am Steinernen Meer
+| ALTLAST S8: Esse Mitterberghütten |
 
-Katastralgemeinde: Lichtenberg (57116)
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | St. Johann im Pongau Bischofshofen Haidberg (55505) 142/1, 142/2, 143/1, 143/3 |
 
-Grundstücksnummern: 1047/5, 1047/10, 1050/1
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 23.2.1995 |
 
-Art der Altlast: Altablagerung
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 3.7.2001 |
 
-Datum der Altlastausweisung: 1.3.1990
+| ALTLAST S9: Hauptbahnhof Salzburg - Remise I |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Salzburg (56537) 1089/1 |
 
-Prioritätenklasse: saniert
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 4.8.1995 |
 
-Datum der
+| Prioritätenklasse: | 3 |
 
-Prioritätenklassifizierung: 1.6.2005
+| Datum der Prioritätenklassifizierung: | 23.8.1996 |
 
-____________________________________________________________________
+| ALTLAST S10: Hausmülldeponie Urstein |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 1136 |
 
-ALTLAST S4: Reststoffdeponie Siggerwiesen
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 15.1.1997 |
 
-Bezirk: Salzburg-Umgebung
+| Prioritätenklasse: | saniert |
 
-Gemeinde: Bergheim
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-Katastralgemeinde: Voggenberg (56543)
+| ALTLAST S11: Deponie Herrenau |
 
-Grundstücksnummern: 1646/6
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 252/2, 252/11, 252/12, 259/11, 259/24, 259/26, 2549/4 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Art der Altlast: Altablagerung
+| Datum der Altlastausweisung: | 11.2.1999 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 3 |
 
-Datum der Altlastausweisung: 12.3.1990
+| Datum der Prioritätenklassifizierung: | 28.6.1999 |
 
-____________________________________________________________________
+| ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein |
 
-Prioritätenklasse: gesichert
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 1126/10 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Datum der Prioritätenklassifizierung: 16.6.1993
+| Datum der Altlastausweisung: | 26.11.2001 |
 
-____________________________________________________________________
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-ALTLAST S5: Deponie St. Veit-Grafenhof
+| ALTLAST S13: Gaswerk Roseggerstraße |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Salzburg (56537) 3352/4, 3352/5 |
 
-Bezirk: St. Johann im Pongau
+| Art der Altlast: | Altstandort |
 
-Gemeinde: Sankt Veit im Pongau
+| Datum der Altlastausweisung: | 27.1.2003 |
 
-Katastralgemeinde: Schwarzach II (55129)
+| Prioritätenklasse: | saniert |
 
-Grundstücksnummern: 1111/1, 1111/3, 1112/4,
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
 
-1112/5, 1112/6
+| ALTLAST S14: Salzachsee-Nord |
 
-____________________________________________________________________
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 2560/1, 2560/2, 2562/2, 2564/2, 2626 |
 
-Art der Altlast: Altablagerung
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 5.9.2003 |
 
-Datum der Altlastausweisung: 6.3.1990
+| Prioritätenklasse: | 3 |
 
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 28.8.2002
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S6: Renova
-
-____________________________________________________________________
-
-Bezirk: Zell am See
-
-Gemeinde: Saalfelden am Steinernen Meer
-
-Katastralgemeinde: Lichtenberg (57116)
-
-Grundstücksnummern: 698/2
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 18.6.1991
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 27.10.1999
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S7: Arsenikhalde Rotgülden
-
-____________________________________________________________________
-
-Bezirk: Tamsweg
-
-Gemeinde: Muhr
-
-Katastralgemeinde: Hintermuhr (58005)
-
-Grundstücksnummern: 386/1, 386/2
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 26.2.1993
-
-____________________________________________________________________
-
-Prioritätenklasse: gesichert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 28.9.1999
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S8: Esse Mitterberghütten
-
-____________________________________________________________________
-
-Bezirk: St. Johann im Pongau
-
-Gemeinde: Bischofshofen
-
-Katastralgemeinde: Haidberg (55505)
-
-Grundstücksnummern: 142/1, 142/2, 143/1, 143/3
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 23.2.1995
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 3.7.2001
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S9: Hauptbahnhof Salzburg - Remise I
-
-____________________________________________________________________
-
-Bezirk: Salzburg
-
-Gemeinde: Salzburg
-
-Katastralgemeinde: Salzburg (56537)
-
-Grundstücksnummern: 1089/1
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 4.8.1995
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 23.8.1996
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S10: Hausmülldeponie Urstein
-
-____________________________________________________________________
-
-Bezirk: Hallein
-
-Gemeinde: Puch bei Hallein
-
-Katastralgemeinde: Thurnberg (56225)
-
-Grundstücksnummern: 439/1, 1136
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 15.1.1997
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der
-
-Prioritätenklassifizierung: 1.6.2005
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S11: Deponie Herrenau
-
-____________________________________________________________________
-
-Bezirk: Salzburg
-
-Gemeinde: Salzburg
-
-Katastralgemeinde: Liefering II (56528)
-
-Grundstücksnummern: 252/2, 252/11, 252/12, 259/11,
-
-259/24, 259/26, 2549/4
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 11.2.1999
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 28.6.1999
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein
-
-____________________________________________________________________
-
-Bezirk: Hallein
-
-Gemeinde: Puch bei Hallein
-
-Katastralgemeinde: Thurnberg (56225)
-
-Grundstücksnummern: 439/1, 1126/10
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 26.11.2001
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der
-
-Prioritätenklassifizierung: 1.6.2005
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S13: Gaswerk Roseggerstraße
-
-____________________________________________________________________
-
-Bezirk: Salzburg
-
-Gemeinde: Salzburg
-
-Katastralgemeinde: Salzburg (56537)
-
-Grundstücksnummern: 3352/4, 3352/5
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 27.1.2003
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 5.9.2003
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST S14: Salzachsee-Nord
-
-____________________________________________________________________
-
-Bezirk: Salzburg
-
-Gemeinde: Salzburg
-
-Katastralgemeinde: Liefering II (56528)
-
-Grundstücksnummern: 2560/1, 2560/2, 2562/2,
-
-2564/2, 2626
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 5.9.2003
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 12.2.2004
-
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 12.2.2004 |
