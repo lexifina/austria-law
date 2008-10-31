@@ -1,13 +1,9 @@
 ### Anlage
 
-Technische Spezifikationen gemäß § 3 Abs. 1 Z 7 sind:
+Technische Spezifikationen gemäß § 3 Abs. 1 Z 7 sind
 
-- 1. die die Kommunikation zwischen Applikationen und Zustelldienst zur Übergabe von Sendungen und zur Übermittlung von Zustellnachweisen beschreibende Schnittstellenspezifikation “ZUSE Interface Spezifikation – Aufbau (ZUSEMSG)”,
+- 1. die Spezifikationen der elektronischen Zustellung für die gemäß § 29 Abs. 1 ZustG nach dem jeweiligen Stand der Technik zu erbringenden Leistungen eines Zustelldienstes,
 
-- 2. die Elektronische Zustellung – LDAP-Schemabeschreibung
+- 2. die Spezifikationen der Bürgerkarte für die in § 33, § 35 Abs. 3 und § 37a ZustG angeführten Verwendungen und
 
-(ZUSELDAP),
-
-- 3. die Spezifikation der Bürgerkarte für die in den §§ 32 und 35 ZustG genannte Inanspruchnahme der Bürgerkarte und
-
-- 4. serverseitig authentifizierte Verbindungen mit starker Verschlüsselung mit Schlüssellängen von mindestens 100 Bit (Server Sicherheitsstufe 1 im Sinne der Konvention “Sicherheitsstufen für die Kommunikation Bürger – Behörde im Bereich e-Government”).
+- 3. dem jeweiligen Stand der Technik entsprechende Algorithmen, Schlüssellängen und Parameter für serverseitig authentifizierte Verbindungen mit starker Verschlüsselung.
