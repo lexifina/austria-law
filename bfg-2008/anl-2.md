@@ -1,8 +1,8 @@
-STELLENPLAN 2008
+## STELLENPLAN 2008
 
-I. Allgemeiner Teil
+## I. Allgemeiner Teil
 
-1. Gliederung des Stellenplanes
+### 1. Gliederung des Stellenplanes
 
 (1) Der Stellenplan enthält folgende Verzeichnisse:
 
@@ -14,7 +14,7 @@ I. Allgemeiner Teil
 
 (2) In den Verzeichnissen werden die Bundesbediensteten grundsätzlich getrennt nach Beamten, nach Vertragsbediensteten (Entlohnungsschemata I und II) sowie gegebenenfalls nach Besoldungsmerkmalen ausgewiesen.
 
-2. Besetzung von Planstellen
+### 2. Besetzung von Planstellen
 
 (1) Planstellen dürfen nur insoweit besetzt werden, als dadurch die Einhaltung des budgetierten Personalaufwandes gewährleistet ist.
 
@@ -24,9 +24,7 @@ I. Allgemeiner Teil
 
 (4) Bei der Besetzung von Planstellen in ausgegliederten Einrichtungen ist mit der im ANNEX/Teil 1 zum Stellenplan ausgewiesenen Anzahl und Qualität der Planstellen das Auslangen zu finden.
 
-3. Besetzung von Planstellen über den im Stellenplan festgesetzten
-
-Stand
+### 3. Besetzung von Planstellen über den im Stellenplan festgesetzten Stand
 
 (1) Personalaufnahmen, die eine Überschreitung der im Stellenplan festgelegten Anzahl der Planstellen oder der Gesamtjahresarbeitsleistungen erfordern (überplanmäßiger Personalbedarf), bedürfen der bundesfinanzgesetzlichen Bewilligung, Hievon ausgenommen sind die Fälle der Absätze 2 bis 6 sowie des Punktes 8, Abs. 3.
 
@@ -44,7 +42,7 @@ Stand
 
 (7) Durch die Absätze 2 bis 6 werden die Bestimmungen über die Überschreitung von Ausgabenansätzen nicht berührt.
 
-4. Bindung von Planstellen
+### 4. Bindung von Planstellen
 
 Zwischen Planstellenbereichen können freie Planstellen einer Verwendungs-, Entlohnungsgruppe immer dann gebunden werden, wenn der zu bindende Planstellenwert zumindest gleichwertig oder höherwertiger als der Arbeitsplatzwert des Bediensteten ist. Ein Anspruch auf Zuordnung zu einer bestimmten Verwendungs-, Entlohnungsgruppe und/oder Funktions-/Besoldungsgruppe ist daraus nicht ableitbar. Die Dienstzulagengruppe ist bei der Festlegung der Gleich- bzw. Höherwertigkeit mit zu berücksichtigen. Diese Bestimmungen gelten sinngemäß auch für Bereiche wie Richter, Staatsanwälte, im K-Schema oder im PT- und PF- Schema.
 
@@ -72,7 +70,7 @@ Zwischen Planstellenbereichen können freie Planstellen einer Verwendungs-, Entl
 
 (6) Bindungen von freien Planstellen des Teiles II.A des Stellenplanes sind dem Bundeskanzler in geeigneter Form zur Kenntnis zu bringen.
 
-5. Aufnahme von Ersatzkräften
+### 5. Aufnahme von Ersatzkräften
 
 (1) Für einen Bundesbediensteten, der
 
@@ -118,15 +116,15 @@ Punkt 4 gilt sinngemäß. Unter der gleichen Voraussetzung kann für einen Richt
 
 (6) Für Bedienstete, die ein Sabbatical gemäß §§ 78e, 231a BDG 1979 bzw. §§ 20a, 47a VBG in Anspruch nehmen, können befristet für die Dauer der Freistellung Vertragsbedienstete als Ersatzkräfte aufgenommen werden. Das Beschäftigungsausmaß sowie die Arbeitsplatzwertigkeit der Ersatzkraft dürfen das Beschäftigungsausmaß sowie die Arbeitsplatzwertigkeit des Ersatzfalles nicht überschreiten.
 
-- 6. Ausgliederungsmaßnahmen
+### 6. Ausgliederungsmaßnahmen
 
 Planstellen, die in Folge von Ausgliederungsmaßnahmen im ANNEX/Teil 1 dargestellt werden, sind von einer Nachbesetzung (Neubesetzung bzw. Ersatzkraftaufnahme) ausgeschlossen. Mit dem Ausscheiden eines Beamten aus der ausgegliederten Einrichtung ist eine Planstelle im ANNEX/Teil 1 zu streichen.
 
-- 7. Umwandlung von Planstellen
+### 7. Umwandlung von Planstellen
 
 Eine freie Planstelle kann vom zuständigen Bundesminister in eine Planstelle der gleichen oder einer niedrigeren Dienstklasse (Dienststufe, Dienstzulagengruppe) oder niedrigeren Funktions- bzw. Bewertungsgruppe einer gleichen oder niedrigeren Verwendungs-, Entlohnungsgruppe desselben finanzgesetzlichen Ansatzes umgewandelt werden. Der Bundeskanzler ist hievon in Kenntnis zu setzen.
 
-- 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
+### 8. Bewirtschaftung nach Gesamtjahresarbeitsleistungen
 
 (1) Die Personalbewirtschaftung der Vertragslehrer erfolgt auf der Grundlage des erforderlichen Lehrerwochenstundenaufwandes.
 
@@ -134,26 +132,26 @@ Eine freie Planstelle kann vom zuständigen Bundesminister in eine Planstelle de
 
 (3) Der zuständige Bundesminister ist verpflichtet, bei Änderung der Gegebenheiten, die für die Festsetzung der Gesamtjahresarbeitsleistungen maßgebend sind, eine Anpassung an die neuen Gegebenheiten vorzunehmen. Eine Überschreitung der festgesetzten Gesamtjahresarbeitsleistungen bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen. Diese Überschreitung darf nicht mehr als 2 vH der festgesetzten Gesamtjahresarbeitsleistungen betragen.
 
-- 9. Befugnisse bestimmter Oberster Organe
+### 9. Befugnisse bestimmter Oberster Organe
 
 Die dem Präsidenten des Nationalrates gemäß Art. 30 Abs. 4 B-VG, die dem Präsidenten des Rechnungshofes gemäß Art. 125 B-VG und die dem Vorsitzenden der Volksanwaltschaft gemäß Art. 148h B-VG zustehenden Rechte auf dem Gebiet der Diensthoheit über die Beamten und Angestellten der Parlamentsdirektion, des Rechnungshofes und der Volksanwaltschaft bleiben unberührt.
 
-- 10. Organisationsänderungen
+### 10. Organisationsänderungen
 
 Der Stellenplan kann vom Bundeskanzler im Einvernehmen mit dem zuständigen Bundesminister Organisationsänderungen, Änderungen der Geschäftseinteilung und Änderungen, die aus einem Bewertungsverfahren nach den §§ 137, 143 und 147 BDG 1979 resultieren angepasst werden, sofern sich daraus keine Kostenerhöhung als auch keine Planstellenvermehrung ergibt. Die Anpassung bedarf der Zustimmung der Bundesregierung.
 
-- 11. Sozialpläne für Bundesbedienstete
+### 11. Sozialpläne für Bundesbedienstete
 
-Bundesbedienstete, die einen Karenzurlaub vor Ruhestandsversetzung gemäß §§ 16 oder 22a des Bundesbediensteten-Sozialplangesetzes 1997 bzw. Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses gemäß §§ 20 oder 22c leg. cit. antreten, sind bis zu ihrer tatsächlichen Ruhestandsversetzung/Auflösung ihres Dienstverhältnisses im Teil II.A des Stellenplanes weiterzuführen,
+Bundesbedienstete, die einen Karenzurlaub vor Ruhestandsversetzung gemäß §§ 16 oder 22a des Bundesbediensteten-Sozialplangesetzes 1997 bzw. Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses gemäß §§ 20 oder 22c leg. cit. antreten, sind bis zu ihrer tatsächlichen Ruhestandsversetzung/Auflösung ihres Dienstverhältnisses im Teil II.A des Stellenplanes weiterzuführen. Bei den betroffenen Planstellenbereichen des jeweiligen Kapitels ist eine Fußnote beizufügen, dass in den ausgewiesenen Zahlen Bedienstete mit Sozialplanregelung enthalten sind. Die Wertigkeiten dieser Arbeitsplätze sind dem ANNEX/Teil 3 zu entnehmen. Auf diese Planstellen darf keine Ernennung oder Aufnahme mehr erfolgen und sie sind mit der Ruhestandsversetzung des karenzierten Beamten/mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten zu streichen.
 
-Bei den betroffenen Planstellenbereichen des jeweiligen Kapitels ist eine Fußnote beizufügen, dass in den ausgewiesenen Zahlen Bedienstete mit Sozialplanregelung enthalten sind. Die Wertigkeiten dieser Arbeitsplätze sind dem ANNEX/Teil 3 zu entnehmen. Auf diese Planstellen darf keine Ernennung oder Aufnahme mehr erfolgen und sie sind mit der Ruhestandsversetzung des karenzierten Beamten/mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten zu streichen.
+## STELLENPLAN 2008
 
-STELLENPLAN 2008
+## Planstellenverzeichnis
 
-(Anm.: Stellenplan 2008 nicht darstellbar, es wird auf die
+(Anm.: Planstellenverzeichnis nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:
 
-Kundmachung des BGBl. im RIS verwiesen:)
+BGBl. I Nr. 23/2007
 
-Bundesgesetzblatt I Nr. 23/2007
+BGBl. I Nr. 95/2007
 
-Bundesgesetzblatt I Nr. 95/2007
+BGBl. I Nr. 139/2008)
