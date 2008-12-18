@@ -1,12 +1,10 @@
-Anlage
+### Anlage
 
-zu § 4
+### zu §4
 
-Verfahren zur Feststellung
+## Verfahren zur Feststellung
 
-der Angemessenheit einer Wohnung und der Höhe des
-
-Wohnkostenzuschusses
+der Angemessenheit einer Wohnung und der Höhe des Wohnkostenzuschusses
 
 Die Beurteilung der Angemessenheit einer Wohnung in Bezug auf ihre Art, Lage, Größe und Ausstattung erfolgt anhand des folgenden Bewertungsverfahrens, welches zur Gewährleistung einer größtmöglichen Objektivität und weltweiten Gleichbehandlung aller im Ausland verwendeten Beamten als reines Rechenverfahren ausgelegt ist. Um neben der Wohnfläche auch alle anderen Gesichtspunkte, die für eine umfassende Bewertung einer Wohnung maßgebend sind, auf einen gemeinsamen Nenner bringen zu können, gilt als Recheneinheit 1 Punkt. Dieser entspricht, soweit es sich um Wohnräume handelt, 1 m² Wohnfläche; in Relation dazu sind je nach ihrer Bedeutung auch alle übrigen Bewertungsaspekte in Punkten ausgedrückt:
 
@@ -18,13 +16,13 @@ Der objektivierte Wohnbedarf beträgt
 
 21 Punkte für seinen Ehegatten, für den er Anspruch auf
 
-Ehegattenzuschlag gemäß § 21a Z 7 GehG
+Ehegattenzuschlag gemäß §21a Z7 GehG
 
 hat, und
 
 12 Punkte für jedes Kind, für das er Anspruch auf Kinderzuschlag
 
-gemäß § 21a Z 8 GehG hat.
+gemäß §21a Z8 GehG hat.
 
 Hinzu treten auf Grund der besonderen Lebens- und Wohnverhältnisse am ausländischen Dienstort
 
@@ -32,29 +30,29 @@ Hinzu treten auf Grund der besonderen Lebens- und Wohnverhältnisse am ausländi
 
 nicht ausdrücklich einer höheren Ortsklasse zugeordnet sind;
 
-70 Punkte (Ortsklasse II) bei einer Verwendung in Ankara, Bangkok,
+70 Punkte (Ortsklasse II) bei einer Verwendung in Ankara, Astana,
 
-Bogotá, Brasilia, Buenos Aires, Bukarest, Caracas, Dakar, Guatemala, Hanoi, Havanna, Istanbul, Kairo, Kiew, Lima, Mexiko, Moskau, Peking, Rio de Janeiro, Santiago de Chile, Seoul, Shanghai, Sofia, Taipei, Tel Aviv, Tirana oder Tunis;
+Bangkok, Bogotá, Brasilia, Buenos Aires, Bukarest, Caracas, Dakar, Guatemala, Hanoi, Havanna, Istanbul, Kairo, Kiew, Lima, Mexiko, Moskau, Nikosia, Peking, Rio de Janeiro, Santiago de Chile, Seoul, Shanghai, Shkodra, Sofia, Taipei, Tel Aviv, Tirana oder Tunis;
 
-120 Punkte (Ortsklasse III) bei einer Verwendung in Abidjan, Abu
+120 Punkte (Ortsklasse III) bei einer Verwendung in Abu Dhabi,
 
-Dhabi, Addis Abeba, Algier, Amman, Bagdad, Beirut, Damaskus, Harare, Islamabad, Jakarta, Kapstadt, Kuala Lumpur, Kuwait, Lagos, Manila, Maskat, Nairobi, New Delhi, Pretoria, Rabat, Riyadh, Teheran oder Tripolis.
+Abuja, Addis Abeba, Algier, Amman, Bagdad, Beirut, Damaskus, Harare, Islamabad, Jakarta, Kapstadt, Kuala Lumpur, Kuwait, Manila, Maskat, Nairobi, New Delhi, Pretoria, Rabat, Riyadh, Teheran oder Tripolis.
 
 Die Zuordnung neu auftretender Dienstorte in die Ortsklasse kann nach Maßgabe der jeweiligen besonderen Lebens- und Wohnverhältnisse im Einzelfall erfolgen.
 
-Der objektivierte Wohnbedarf erhöht sich bei Zutreffen der Voraussetzungen des § 21c Abs. 1 Z 3 GehG
+Der objektivierte Wohnbedarf erhöht sich bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG
 
 weiters um
 
-90 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 1 und 2;
+90 Punkte für Verwendungen gemäß §2 Abs.3 Z1 und 2;
 
-45 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 3 und 4;
+45 Punkte für Verwendungen gemäß §2 Abs.3 Z3 und 4;
 
-40 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 5 lit. a bis e;
+40 Punkte für Verwendungen gemäß §2 Abs.3 Z5 lit.a bis e;
 
-25 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 5 lit. f bis k;
+25 Punkte für Verwendungen gemäß §2 Abs.3 Z5 lit.f bis k;
 
-20 Punkte für Verwendungen gemäß § 2 Abs. 3 Z 6 und 7 lit. a bis d. Im Falle einer anderen als im § 2 Abs. 3 Z 1 bis 12 aufgezählten Verwendung kann bei Zutreffen der Voraussetzungen des § 21c Abs. 1 Z 3 GehG ein allenfalls erforderlicher erweiterter Raumbedarf mit Bedacht auf die aufgezählten Verwendungen im Einzelfall festgesetzt werden.
+20 Punkte für Verwendungen gemäß §2 Abs.3 Z6 und 7 lit.a bis d. Im Falle einer anderen als im §2 Abs.3 Z1 bis 12 aufgezählten Verwendung kann bei Zutreffen der Voraussetzungen des §21c Abs.1 Z3 GehG ein allenfalls erforderlicher erweiterter Raumbedarf mit Bedacht auf die aufgezählten Verwendungen im Einzelfall festgesetzt werden.
 
 ____________________________________________________________________
 
@@ -74,9 +72,9 @@ Ortsklasse I, II oder III (30, 70 oder 120 Punkte) ___ Punkte
 
 ____________________________________________________________________
 
-allfälliger Raumbedarf gemäß § 21c
+allfälliger Raumbedarf gemäß §21c
 
-Abs. 1 Z 3 GehG (90, 45, 40, 25, 20
+Abs.1 Z3 GehG (90, 45, 40, 25, 20
 
 oder 0 Punkte) ___ Punkte
 
