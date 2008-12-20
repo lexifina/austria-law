@@ -1,6 +1,6 @@
-Anhang
+### Anhang
 
-- 1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+1.Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 
 Amobarbital
 
@@ -16,11 +16,9 @@ Glutethimid
 
 Pentobarbital
 
-die Salze der unter 1. angeführten Stoffe, falls das Bestehen
+die Salze der unter 1. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist sämtliche Zubereitungen der in diesem Anhang angeführten psychotropen Stoffe, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren dieser Verordnung unterliegenden psychotropen Stoffen jeweils den Prozentsatz von 0,01 nicht übersteigt
 
-solcher Salze möglich ist
-
-- 2. Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+2.Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 
 Allobarbital
 
@@ -146,4 +144,4 @@ Vinylbital
 
 Zolpidem
 
-die Salze der unter 2. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist
+die Salze der unter 2. angeführten Stoffe, falls das Bestehen solcher Salze möglich ist sämtliche Zubereitungen der in diesem Anhang angeführten psychotropen Stoffe, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren dieser Verordnung unterliegenden psychotropen Stoffen jeweils den Prozentsatz von 0,01 nicht übersteigt
