@@ -32,7 +32,7 @@ Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
 
 - 12. Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken
 
-- 13. Deca-Bromdiphenylether (Deca-BDE) in Polymerverwendungen
+- 13. (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
 
 - 14. Blei in Bleibronze-Lagerschalen und -buchsen
 
@@ -73,3 +73,9 @@ Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
 - 32. Sechswertiges Chrom in Korrosionsschutzschichten von unlackierten Blechverkleidungen und metallischen Befestigungsteilen zur Verhinderung von Korrosion und zur Abschirmung gegen elektromagnetische Störfelder in Geräten der Kategorie 3 des Anhangs 1 (IT- und Telekommunikationsgeräte). Diese Ausnahmeregelung gilt bis zum 1. Juli 2007.
 
 - 33. Gebundenes Blei in Hochbleikristall, Bleikristall und Kristallglas gemäß § 1 Abs. 2 Z 1 bis 3 der Verordnung über die Kennzeichnung von Kristallglaserzeugnissen (Kristallglaskennzeichnungsverordnung), BGBl. Nr. 89/1996.
+
+- 34. Cadmiumlegierungen als elektromechanische Lötmittel für elektrische Leiter, die direkt auf der voice coil in Wandlern in leistungsstarken Lautsprechern mit Schalldruck von 100 dB (A) und darüber verwendet werden
+
+- 35. Blei in Glasloten in quecksilberfreien flachen Leuchtstofflampen (beispielsweise für Flüssigkristallanzeigen (LCD), Designer- oder Industriebeleuchtung)
+
+- 36. Bleioxid in Glasfritten zur Befestigung von Glasscheiben für Argon- und Krypton-Laserröhren
