@@ -1,34 +1,34 @@
 ### ANHANG XVI
 
-### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen und von Sicherheitsbauteilen für Aufzüge
+### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
 
-### (Stand: 11. Oktober 2007)
+### (Stand: 28. Oktober 2008)
 
 ### Vorbemerkung
 
-Die Europäischen Normen werden in Technischen Komitees der Europäischen Normenorganisationen CEN, CENELEC oder ETSI erarbeitet und angenommen und durch Mitteilung der Europäischen Kommission im Amtsblatt der Europäischen Union harmonisiert. Die entsprechenden Referenzen dieser Mitteilungen werden bei den einzelnen Normen angeführt. Des weiteren werden bei den einzelnen Normen die zuständigen Technischen Komitees (TC) beim CEN bzw. CENELEC und die zuständigen Normenkomitees (ON-K) beim Österreichischen Normungsinstitut (ON) bzw. Fachnormenausschüsse (FNA) beim Österreichischen Verband für Elektrotechnik (ÖVE) angeführt, wo nähere Auskünfte zu den Normen eingeholt werden können.
+Die Europäischen Normen werden in Technischen Komitees der Europäischen Normenorganisationen CEN, CENELEC oder ETSI erarbeitet und angenommen und durch Mitteilung der Europäischen Kommission im Amtsblatt der Europäischen Gemeinschaften harmonisiert. Die entsprechenden Referenzen dieser Mitteilungen werden bei den einzelnen Normen angeführt. Des weiteren werden bei den einzelnen Normen die zuständigen Technischen Komitees (TC) beim CEN bzw. CENELEC und die zuständigen
 
-Die Normen ÖNORM EN, ÖVE/ÖNORM EN und ÖVE EN sind beim Österreichischen Normungsinstitut (ON), A-1021 Wien, Heinestraße 38, Postfach 130, Telefon: (01) 213 00-805, Telefax: (01) 213 00-818, e-mail: infostelle@on-norm.at, Internet: www.on-norm.at, zu beziehen.
+Fachnormenkomitees (ON-K) beim Österreichischen Normungsinstitut (ON) bzw. und die zuständigen Fachnormenausschüsse beim Österreichischen Verband für Elektrotechnik (ÖVE) angeführt, wo nähere Auskünfte zu den Normen eingeholt werden können. Die Normen ÖNORM EN, ÖVE/ÖNORM EN und ÖVE EN sind beim Österreichischen Normungsinstitut (ON), A-1021 Wien, Heinestraße 38, Postfach 130, Telefon: (01) 213 00-805, Telefax: (01) 213 00-818, email: sales@on-norm.at, Internet: www.onorm.at, zu beziehen. Die Normen ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (ÖVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail: ove@ove.at, Internet:
 
-Die Normen ÖVE/ÖNORM EN und ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (ÖVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail:
+www.ove.at, zu beziehen.
 
-ove@ove.at, Internet: www.ove.at, zu beziehen.
+Die aktuelle Liste der harmonisierten Europäischen Normen kann in englischer Sprache unter folgender Internet-Adresse der Europäischen Kommission eingesehen und abgerufen werden:
 
-Die aktuelle Liste der harmonisierten Europäischen Normen kann in englischer Sprache unter folgender Internet-Adresse der Europäischen Kommission eingesehen und von dort abgerufen werden: http://ec.europa.eu/enterprise/newapproach/standardization/harmstds/r eflist/lifts.html
+http://ec.europa.eu/enterprise/newapproach/standardization/harmstds/r eflist/lifts.html
 
 ### EN 81-1:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 (= ÖNORM EN 81-1:2006-04-01)
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge (konsolidierte Fassung)
 
-Safety rules for the construction and installation of lifts – Part 1: Electric lifts
+Safety rules for the construction and installation of lifts – Part 1: Electric lifts (consolidated version)
 
-Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 1: Ascenseurs électriques
+Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 1: Ascenseurs électriques (version consolidée) (CEN TC 010/ON-K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06)
 
-(CEN TC 010/ON-K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06)
+### EN 81-1:1998-08 + AC1:1999-09 + A2:2004-10 (= ÖNORM EN 81-1: 2005-05-01)
 
-### EN 81-1:1998-08 + AC1:1999-09 + A2:2004-10 (= ÖNORM EN 81-1:2005-05-01)
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen –
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge
+Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge
 
 Safety rules for the construction and installation of lifts – Part 1: Electric lifts
 
@@ -36,7 +36,7 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 (CEN TC 010/ON-K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2005/C 192/04 – 2005-08-06, Harmonisierung endet mit 2006-08-02)
 
-### EN 81-1:1998-08 + AC1:1999-09 (= ÖNORM EN 81-1:1999-04-01 + AC1:2000- 03-01)
+### EN 81-1:1998-08 + AC1:1999-09 (= ÖNORM EN 81-1:1999-04-01 + AC1: 2000-03-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge
 
@@ -48,15 +48,15 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 ### EN 81-2:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 (= ÖNORM EN 81-2:2006-04-01)
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge (konsolidierte Fassung)
 
-Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts
+Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts (consolidated version)
 
-Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques
+Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques (version consolidée)
 
-(CEN TC 010/ON-K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06)
+(CEN TC 010/ON-K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005- 08-06)
 
-### EN EN 81-2:1998-08 + AC1:1999-09 + A2:2004-10 (= ÖNORM EN 81-2:2005-05-01)
+### EN 81-2:1998-08 + AC1:1999-09 + A2:2004-10 (= ÖNORM EN 81-2: 2005-05-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
 
@@ -66,7 +66,7 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 (CEN TC 010/ON-K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2005/C 192/04 – 2005-08-06, Harmonisierung endet mit 2006-08-02)
 
-### EN EN 81-2:1998-08 (= ÖNORM EN 81-2:1999-04-01 + AC1:2000-03-01)
+### EN 81-2:1998-08 (= ÖNORM EN 81-2:1999-04-01 + AC1:2000-03-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
 
@@ -76,7 +76,7 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 (CEN TC 010/ON-K 017, angenommen 1998-02-21 bzw. 1999-09-22, harmonisiert 1999/C 90/04 – 1999-03-31, Harmonisierung endet mit 2005-08-06)
 
-### EN EN 81-28:2003-08 (= ÖNORM EN 81-28:2003-11-01)
+### EN 81-28:2003-08 (= ÖNORM EN 81-28:2003-11-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüge für den Personen- und Gütertransport – Teil 28: Fern-Notruf für Personen- und Lastenaufzüge
 
@@ -116,7 +116,7 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 (CEN TC 010/ON-K 017, angenommen 2004-12-17 bzw. 2006-10-19, harmonisiert 2007/C 239/03 – 2007-10-11 (Stammfassung und A1))
 
-### EN EN 81-72:2003-07 (= ÖNORM EN 81-72:2003-11-01)
+### EN 81-72:2003-07 (= ÖNORM EN 81-72:2003-11-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 72: Feuerwehraufzüge
 
@@ -126,7 +126,7 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 
 (CEN TC 010/ON-K 017, angenommen 2002-11-21, harmonisiert 2004/C 36/02 – 2004-02-10)
 
-### EN EN 81-73:2005-05 (= ÖNORM EN 81-73:2005-08-01)
+### EN 81-73:2005-05 (= ÖNORM EN 81-73:2005-08-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 73: Verhalten von Aufzügen im Brandfall
 
@@ -136,6 +136,16 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 
 (CEN TC 010/ON-K 017, angenommen 2004-10-27, harmonisiert 2006/C 180/05 – 2006-08-02)
 
+### EN 12016:2004-12 + A1:2008-09 (= ÖNORM EN 12016:2005-05-01 + A1: 2008-MM-01)
+
+Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahrtreppen und Fahrsteige – Störfestigkeit
+
+Electromagnetic compatibility – Product family standard for lifts, escalators and moving walks – Immunity
+
+Compatibilité électromagnétique – Norme famille de produits pour ascenseurs, escaliers mécaniques et trottoirs roulants – Immunité
+
+(CEN TC 010/ON-K 017, angenommen 2003-11-28 bzw. 2008-07-09, harmonisiert 2005/C 192/04 – 2005-08-06 bzw. 2008/C 273/09 – 2008-10-28)
+
 ### EN 12016:2004-12 (= ÖNORM EN 12016:2005-05-01)
 
 Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahrtreppen und Fahrsteige – Störfestigkeit
@@ -144,7 +154,7 @@ Electromagnetic compatibility – Product family standard for lifts, escalators 
 
 Compatibilité électromagnétique – Norme famille de produits pour ascenseurs, escaliers mécaniques et trottoirs roulants – Immunité
 
-(CEN TC 010/ON-K 017, angenommen 2003-11-28, harmonisiert 2005/C 192/04 – 2005-08-06)
+(CEN TC 010/ON-K 017, angenommen 2003-11-28, harmonisiert 2005/C 192/04 – 2005-08-06, Harmonisierung aufgehoben 2009-12-28)
 
 ### EN 12016:1998-05 (= ÖNORM EN 12016:1998-10-01)
 
@@ -156,6 +166,16 @@ Compatibilité électromagnétique – Norme famille de produits pour ascenseurs
 
 (CEN TC 010/ON-K 017, angenommen 1998-05-02, harmonisiert 1999/C 90/04 – 1999-03-31, Harmonisierung endet mit 2006-06-30)
 
+### EN 12385-3:2004-09 + A1:2008-03 (= ÖNORM EN 12385-3:2008-09-01)
+
+Drahtseile aus Stahldraht – Sicherheit – Teil 3: Informationen für Gebrauch und Instandhaltung
+
+Steel wire ropes – Safety – Part 3: Information for use and maintenance
+
+Câbles en acier – Sécurité – Partie 3: Informations pour l’utilisation et la maintenance
+
+(CEN TC 168/ON-K 027, angenommen 2004-07-22 bzw. 2008-02-14, harmonisiert 2007/C 239/03 – 2007-10-11 bzw. 2008/C 273/09 – 2008-10-28)
+
 ### EN 12385-3:2004-09 (= ÖNORM EN 12385-3:2004-12-01)
 
 Drahtseile aus Stahldraht – Sicherheit – Teil 3: Informationen für Gebrauch und Instandhaltung
@@ -164,17 +184,35 @@ Steel wire ropes – Safety – Part 3: Information for use and maintenance
 
 Câbles en acier – Sécurité – Partie 3: Informations pour l’utilisation et la maintenance
 
-(CEN TC 168/ON-K 027, angenommen 2004-07-22, harmonisiert 2007/C 239/03 – 2007-10-11)
+(CEN TC 168/ON-K 027, angenommen 2004-07-22, harmonisiert 2007/C 239/03 – 2007-10-11, Harmonisierung aufgehoben 2009-12-28)
+
+### EN 12385-5:2002-10 + AC:2005-10 (= ÖNORM EN 12385-5:2008-02-01)
+
+Drahtseile aus Stahldraht – Sicherheit – Teil 5: Litzenseile für Aufzüge (konsolidierte Fassung)
+
+Steel wire ropes – Safety – Part 5: Stranded ropes for lifts (consolidated version)
+
+Câbles en acier – Sécurité – Partie 5: Câbles à torons pour ascenseurs (version consolidée)
+
+(CEN TC 168/ON-K 027, angenommen 2001-11-12 bzw. 2005-10-19 (AC), harmonisiert 2005/C 192/04 – 2005-08-06 bzw. 2005-10-19)
 
 ### EN 12385-5:2002-10 (= ÖNORM EN 12385-5:2003-04-01)
 
 Drahtseile aus Stahldraht – Sicherheit – Teil 5: Litzenseile für Aufzüge
 
-Steel wire ropes – Safety – Part 5: Stranded ropes for lifts
+Steel wire ropes – Safety – Part 5: Stranded ropes for lifts Câbles en acier – Sécurité – Partie 5: Câbles à torons pour ascenseurs
 
-Câbles en acier – Sécurité – Partie 5: Câbles à torons pour ascenseurs
+(CEN TC 168/ON-K 027, angenommen 2001-11-12, harmonisiert 2005/C 192/04 – 2005-08-06, Harmonisierung aufgehoben 2005-10-19 (AC:2005-10))
 
-(CEN TC 168/ON-K 027, angenommen 2001-11-12, harmonisiert 2005/C 192/04 – 2005-08-06)
+### EN 13015:2001-09 + A1:2008-07 (= ÖNORM EN 13015:2002-02-01 + A1: 2008-MM-01)
+
+Instandhaltung von Aufzügen und Fahrtreppen – Regeln für Instandhaltungsanweisungen
+
+Maintenance for lifts and escalators – Rules for maintenance instructions
+
+Maintenance pour les ascenseurs et les escaliers mécaniques – Règles pour les instructions de maintenance
+
+(CEN TC 010/ON-K 017, angenommen 2001-06-21 bzw. 2008-06-29, harmonisiert 2004/C 36/02 – 2004-02-10 bzw. 2008/C 273/09 – 2008-10-28)
 
 ### EN 13015:2001-09 (= ÖNORM EN 13015:2002-02-01)
 
@@ -184,7 +222,7 @@ Maintenance for lifts and escalators – Rules for maintenance instructions
 
 Maintenance pour les ascenseurs et les escaliers mécaniques – Règles pour les instructions de maintenance
 
-(CEN TC 010/ON-K 017, angenommen 2001-06-21, harmonisiert 2004/C 36/02 – 2004-02-10)
+(CEN TC 010/ON-K 017, angenommen 2001-06-21, harmonisiert 2004/C 36/02 – 2004-02-10, Harmonisierung aufgehoben 2009-12-28)
 
 ### EN 13411-7:2006-06 (= ÖNORM EN 13411-7:2007-02-01)
 
