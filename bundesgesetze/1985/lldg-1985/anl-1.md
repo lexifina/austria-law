@@ -1,8 +1,6 @@
-Anlage
+### Anlage
 
-------
-
-Ernennungserfordernisse
+### Ernennungserfordernisse
 
 ### Artikel I
 
@@ -44,7 +42,7 @@ Ernennungserfordernisse
 
 ## Artikel II
 
-- 1. VERWENDUNGSGRUPPE L 1
+### 1. VERWENDUNGSGRUPPE L 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
@@ -162,9 +160,9 @@ entsprechende
 
 abgeschlossene
 
-Universitätsausbildung
+Hochschulbildung durch
 
-durch den Erwerb eines
+aa) den Erwerb eines
 
 Diplom- oder
 
@@ -174,9 +172,35 @@ Magistergrades gemäß
 
 Universitätsgesetzes
 
-2002 bzw. § 66 Abs. 1
+2002 bzw. § 66
 
-UniStG mit
+Abs. 1 UniStG oder
+
+bb) den Erwerb eines
+
+akademischen Grades
+
+gemäß § 5 Abs. 2 des
+
+Fachhochschul-
+
+Studiengesetzes
+
+aufgrund des
+
+Abschlusses eines
+
+Fachhochschul-
+
+Masterstudienganges
+
+oder eines
+
+Fachhochschul-
+
+Diplomstudienganges,
+
+jeweils mit
 
 b) einer vierjährigen
 
@@ -184,7 +208,7 @@ einschlägigen
 
 Berufspraxis.
 
-- 2. VERWENDUNGSGRUPPE L 2a 2
+### 2. VERWENDUNGSGRUPPE L 2a 2
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
@@ -390,7 +414,7 @@ sechsjährige
 
 Berufspraxis.
 
-- 3. VERWENDUNGSGRUPPE L 2a 1
+### 3. VERWENDUNGSGRUPPE L 2a 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
@@ -464,7 +488,7 @@ bzw. Religionspädagogischen
 
 Akademie.
 
-- 4. VERWENDUNGSGRUPPE L 2b 1
+### 4. VERWENDUNGSGRUPPE L 2b 1
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
@@ -540,7 +564,7 @@ an einer Schule zur Ausbildung
 
 von Leibeserziehern.
 
-- 5. VERWENDUNGSGRUPPE L 3
+### 5. VERWENDUNGSGRUPPE L 3
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
