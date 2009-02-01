@@ -1,6 +1,6 @@
 ### Anlage zu § 2
 
-### L. Bundesministerium für Wirtschaft und Arbeit
+### L. Bundesministerium für Wirtschaft, Familie und Jugend
 
 - 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Verkehr, Innovation und Technologie fallen.
 
@@ -92,7 +92,7 @@ Soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen,
 
   - h) die Erarbeitung eines Bedarfsplanes für die gesamte Raumnutzung des Bundes unter Zugrundelegung der Planungen der Fachressorts als Grundlage für die Mietenbudgetierung;
 
-  - i) die Bestimmungen der lit. g und h gelten für das Bundesministerium für Landesverteidigung nur insoweit, als dadurch die Erfüllung der Verpflichtungen gemäß § 23 Bundesimmobiliengesetz BGBl. I Nr. 141/2000 umfasst sind.
+  - i) die Bestimmungen der lit. g und h gelten für das Bundesministerium für Landesverteidigung und Sport nur insoweit, als dadurch die Erfüllung der Verpflichtungen gemäß § 23 Bundesimmobiliengesetz BGBl. I Nr. 141/2000 umfasst sind.
 
 Die Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H., der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H. und der Schönbrunner Tiergartengesellschaft m.b.H., solange der Bund Gesellschafter ist.
 
@@ -132,48 +132,34 @@ Angelegenheiten der Koordination der raumbezogenen Grundlagen im Krisenmanagemen
 
 - 33. Angelegenheiten staatseigener Unternehmen, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
-- 34. Angelegenheiten des Arbeitsrechts, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Justiz fallen.
+- 34. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
+
+- 35. Angelegenheiten des Familienpolitischen Beirates.
+
+- 36. Angelegenheiten der Familienberatungsförderung.
+
+- 37. Angelegenheiten des Familienlastenausgleiches.
+
+- 38. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
+
+  - a) Wohnungswesen;
+
+  - b) öffentliche Abgaben;
+
+  - c) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschussrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
+
+  - d) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
+
+  - e) Volksbildung.
+
+- 39. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
+
+- 40. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
 
 Dazu gehören insbesondere auch:
 
-  - a) Arbeitsvertragsrecht.
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik.
 
-Dazu gehören insbesondere auch:
+Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
 
-Arbeitsvertragsrechtliche Sonderregelungen für einzelne Arbeitnehmergruppen, wie Angelegenheiten des Urlaubes und der Schlechtwetterentschädigung für Bauarbeiter;
-
-Angelegenheiten der Heimarbeit und der Rechtsverhältnisse arbeitnehmerähnlicher Personen;
-
-hingegen nicht arbeitsvertragsrechtliche Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen.
-
-  - b) Arbeitnehmerschutzrecht.
-
-Dazu gehören insbesondere auch:
-
-Arbeitsmedizinische Angelegenheiten des Arbeitnehmerschutzes;
-
-Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
-
-Arbeitsinspektorate mit Ausnahme des Verkehrs-Arbeitsinspektorates.
-
-  - c) Arbeits- und Betriebsverfassungsrecht.
-
-Dazu gehören insbesondere auch:
-
-Gesetzliche Interessenvertretungen der Arbeitnehmer;
-
-Angelegenheiten des Schlichtungswesens;
-
-Angelegenheiten der Betriebsvertretung.
-
-  - d) Kollektive Rechtsgestaltung auf dem Gebiet des Arbeitsrechts.
-
-Dazu gehören insbesondere auch:
-
-Recht der Gesamtarbeitsverträge und der Festsetzung von
-
-Lohntarifen.
-
-- 35. Angelegenheiten des Arbeitsmarktes;
-
-Arbeitslosenversicherung.
+- 41. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz.
