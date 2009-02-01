@@ -1,67 +1,73 @@
-Anlage zu § 2
+### C. Bundesministerium für Arbeit, Soziales und Konsumentenschutz
 
--------------
-
-C. BUNDESMINISTERIUM FÜR FINANZEN
-
-- 1. Angelegenheiten der Finanzverfassung einschließlich des Finanzausgleiches.
-
-- 2. Angelegenheiten der Bundesfinanzen.
+- 1. Angelegenheiten des Arbeitsrechts, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Justiz fallen.
 
 Dazu gehören insbesondere auch:
 
-Erstellung des Bundesfinanzgesetzentwurfes samt Anlagen und Führung des Bundeshaushaltes.
-
-Budgetäre Angelegenheiten der Europäischen Union. Angelegenheiten der öffentlichen Abgaben und Beiträge, soweit diese Abgaben und Beiträge von Abgabenbehörden des Bundes verwaltet werden; Angelegenheiten der Bundesverwaltungsabgaben. Zollwesen.
-
-Angelegenheiten des Verfahrens, der Erhebung, der Vollstreckung, des Verwaltungsstrafrechts und des Verwaltungsstrafverfahrens auf dem Gebiet der in den Wirkungsbereich des Bundesministeriums für Finanzen fallenden Abgaben und Beiträge.
-
-Organisatorische Angelegenheiten der Abgaben(Zoll)verwaltung des Bundes.
-
-- 3. Angelegenheiten des Finanzwesens einschließlich der Finanzpolitik.
+  - a) Arbeitsvertragsrecht.
 
 Dazu gehören insbesondere auch:
 
-Währungs-, Kredit-, Sparkassen-, Bank- und Börsewesen. Angelegenheiten des Kapital- und Zahlungsverkehrs. Angelegenheiten der Vertragsversicherungsaufsicht. Punzierungswesen.
+Arbeitsvertragsrechtliche Sonderregelungen für einzelne Arbeitnehmergruppen, wie Angelegenheiten des Urlaubes und der Schlechtwetterentschädigung für Bauarbeiter;
 
-Angelegenheiten der Österreichischen Postsparkasse.
+Angelegenheiten der Heimarbeit und der Rechtsverhältnisse arbeitnehmerähnlicher Personen;
 
-- 4. Angelegenheiten der Wirtschaftspolitik, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen, unbeschadet der Zuständigkeit des Bundeskanzleramtes zur wirtschaftlichen Koordination.
+hingegen nicht arbeitsvertragsrechtliche Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen.
 
-- 5. Angelegenheiten staatlicher Monopole einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die Zwecken der staatlichen Monopole gewidmet sind.
-
-- 6. Angelegenheiten des Bundesvermögens, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fallen.
-
-Dazu gehören insbesondere:
-
-Verfügung über Bundesvermögen.
-
-Verwaltung des Bundesvermögens, soweit sie nicht in die Zuständigkeit eines anderen Bundesministeriums fällt. Angelegenheiten der Staatskredite, der Bundeshaftungen und der Finanzschulden.
-
-Erfassung, Sicherung, Verwaltung und Verwertung von dem Bund verfallenen oder heimgefallenen oder herrenlosen Vermögenswerten.
-
-Finanzielle Angelegenheiten des Erwerbes und der Verwaltung von Anteilsrechten des Bundes an Gesellschaften und an Genossenschaften, soweit sie sich unmittelbar auf den Bundeshaushalt auswirken.
-
-Verwaltung der Anteilsrechte des Bundes an den auf Grund des Poststrukturgesetzes, BGBl. Nr. 201/1996, eingerichteten Gesellschaften.
-
-Angelegenheiten der ÖIAG und deren Beteiligungen.
-
-- 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen.
-
-- 8. Finanzielle Kriegsschadensangelegenheiten einschließlich der Rückstellungs- und Rückgabeangelegenheiten.
+  - b) Arbeitnehmerschutzrecht.
 
 Dazu gehören insbesondere auch:
 
-Kriegs-, Besatzungs- und Kriegsfolgeschäden am österreichischen Vermögen im In- und Ausland sowie an ausländischem Vermögen in Österreich.
+Arbeitsmedizinische Angelegenheiten des Arbeitnehmerschutzes;
 
-Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1955.
+Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
 
-- 9. Allgemeine Angelegenheiten der Besoldung sowie des Personalinformations- und Berichtswesens, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes.
+Arbeitsinspektorate mit Ausnahme des Verkehrs-Arbeitsinspektorates.
 
-- 9a. Personal-, Budget- und Finanzcontrolling.
+  - c) Arbeits- und Betriebsverfassungsrecht.
 
-Dazu gehört insbesondere auch das Finanzcontrolling für ausgegliederte Rechtsträger des Bundes.
+Dazu gehören insbesondere auch:
 
-- 10. Angelegenheiten der öffentlichen Verwaltung von Unternehmungen und der öffentlichen Aufsicht über diese einschließlich der Verwertung unter öffentlicher Verwaltung oder öffentlicher Aufsicht stehender Vermögenschaften.
+Gesetzliche Interessenvertretungen der Arbeitnehmer;
 
-- 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
+Angelegenheiten des Schlichtungswesens;
+
+Angelegenheiten der Betriebsvertretung.
+
+  - d) Kollektive Rechtsgestaltung auf dem Gebiet des Arbeitsrechts.
+
+Dazu gehören insbesondere auch:
+
+Recht der Gesamtarbeitsverträge und der Festsetzung von Lohntarifen.
+
+- 2. Angelegenheiten des Arbeitsmarktes.
+
+- 3. Allgemeine Sozialpolitik.
+
+- 4. Angelegenheiten der Sozialversicherung einschließlich der Arbeitslosenversicherung, jedoch mit Ausschluss der Krankenversicherung und der Unfallversicherung.
+
+- 5. Angelegenheiten der allgemeinen und der besonderen Fürsorge.
+
+Dazu gehören insbesondere auch Angelegenheiten der Mutterschafts- und der Säuglingsfürsorge.
+
+- 6. Pflegevorsorge sowie Behinderten-, Versorgungs- und Sozialhilfeangelegenheiten.
+
+- 7. Koordination in Pflegeangelegenheiten.
+
+- 8. Allgemeine Bevölkerungspolitik.
+
+- 9. Angelegenheiten der Seniorenpolitik.
+
+- 10. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Wirtschaft, Familie und Jugend.
+
+- 11. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
+
+Dazu gehören insbesondere auch:
+
+Beschwerden in Konsumentenangelegenheiten.
+
+Förderung von Verbrauchervertretungen, insbesondere zur Sicherstellung der Beratung, Information und Rechtsdurchsetzung.
+
+Evaluierung der Konsumentenpolitik, Verbraucherforschung, Verbraucherbildung, Verbraucherinformation.
+
+Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.

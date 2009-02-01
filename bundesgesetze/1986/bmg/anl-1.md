@@ -6,7 +6,7 @@ TEIL 1
 
 - 2. Repräsentationsangelegenheiten des Bundesministeriums, soweit es sich dabei nicht um Angelegenheiten handelt, die nach dem Teil 2 in den Wirkungsbereich des Bundeskanzleramtes oder des Bundesministeriums für europäische und internationale Angelegenheiten fallen.
 
-- 3. Personalangelegenheiten, Aus- und Weiterbildung, Anwerbung, Angelegenheiten der beruflichen Vertretung der Bediensteten sowie Vorbereitung und Bewirtschaftung (Durchführung) des Stellenplanes des Bundesministeriums und der Verwaltungsbehörden, Ämter und sonstigen Verwaltungseinrichtungen des Ressortbereiches.
+- 3. Personalangelegenheiten, Aus- und Weiterbildung, Anwerbung, Angelegenheiten der beruflichen Vertretung der Bediensteten sowie Vorbereitung und Bewirtschaftung (Durchführung) des Personalplanes des Bundesministeriums und der Verwaltungsbehörden, Ämter und sonstigen Verwaltungseinrichtungen des Ressortbereiches.
 
 - 4. Angelegenheiten der Geschäftseinteilung des Bundesministeriums und der Verwaltungsbehörden, Ämter und sonstigen Verwaltungseinrichtungen des Ressortbereiches.
 
@@ -14,7 +14,7 @@ TEIL 1
 
 - 6. Angelegenheiten der Unterbringung des Bundesministeriums und der Verwaltungsbehörden, Ämter und sonstigen Verwaltungseinrichtungen des Ressortbereiches.
 
-- 7. Haushaltsangelegenheiten des Bundesministeriums einschließlich der Jahres- und Monatsvoranschläge, der Bewirtschaftung finanzgesetzlicher Ausgabenermächtigungen, des Buchhaltungs- und Kassendienstes sowie der Erlassung haushaltsrechtlicher Anweisungen für den Ressortbereich und Behandlung der den Ressortbereich betreffenden Einschauberichte des Rechnungshofes; Angelegenheiten des Beschaffungswesens für den Ressortbereich, soweit sich aus dem Teil 2 nicht anderes ergibt; Erwerb von Anteilsrechten an Gesellschaften und an Genossenschaften, soweit sie auf Sachgebieten tätig sind, die nach dem Teil 2 dem Bundesministerium zur Besorgung zugewiesen sind; Verwaltung solcher Anteilsrechte des Bundes.
+- 7. Haushaltsangelegenheiten des Bundesministeriums einschließlich der Jahres- und Monatsvoranschläge, der Bewirtschaftung finanzgesetzlicher Ausgabenermächtigungen, des Kassendienstes sowie der Erlassung haushaltsrechtlicher Anweisungen für den Ressortbereich und Behandlung der den Ressortbereich betreffenden Einschauberichte des Rechnungshofes; Angelegenheiten des Beschaffungswesens für den Ressortbereich, soweit sich aus dem Teil 2 nicht anderes ergibt; Erwerb von Anteilsrechten an Gesellschaften und an Genossenschaften, soweit sie auf Sachgebieten tätig sind, die nach dem Teil 2 dem Bundesministerium zur Besorgung zugewiesen sind; Verwaltung solcher Anteilsrechte des Bundes.
 
 - 8. Wahrnehmung des Leitungs- und Weisungsrechtes (Art. 20 Abs. 1 B-VG) gegenüber allen nachgeordneten Verwaltungsbehörden, Ämtern und sonstigen Verwaltungseinrichtungen, die Aufgaben auf Sachgebieten besorgen, die nach dem Teil 2 dem Bundesministerium zur Besorgung zugewiesen sind (Fachaufsicht).
 

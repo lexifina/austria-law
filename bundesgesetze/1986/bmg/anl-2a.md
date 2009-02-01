@@ -94,7 +94,7 @@ Dazu gehören insbesondere auch:
 
 Dienst- und Besoldungsrecht, Pensionsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen.
 
-Stellenplan des Bundes und Arbeitsplatzbewertung. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
+Personalplan des Bundes und Arbeitsplatzbewertung. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
 
 Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der beruflichen Vertretung von öffentlich Bediensteten.
 
@@ -128,4 +128,4 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 
 - 16. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission und der Anwaltschaft für Gleichbehandlungsfragen; Angelegenheiten der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
 
-- 17. Angelegenheiten des Sports.
+- 17. (Anm.: aufgehoben durch BGBl. I Nr. 3/2009).

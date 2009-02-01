@@ -1,8 +1,6 @@
-Anlage zu § 2
+### Anlage zu § 2
 
--------------
-
-K. Bundesministerium für Verkehr, Innovation und Technologie
+### K. Bundesministerium für Verkehr, Innovation und Technologie
 
 - 1. Verkehrspolitik.
 
@@ -52,6 +50,6 @@ Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspekto
 
 - 12. Angelegenheiten der Schwerpunktsetzung in den nationalen Forschungsprogrammen durch einen Rat für Forschung und Technologieentwicklung.
 
-- 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft und Forschung oder des Bundesministeriums für Wirtschaft und Arbeit fallen. Dazu gehören insbesondere auch die Angelegenheiten der Österreichischen Forschungsförderungsgesellschaft mbH und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung, und zwar jeweils im Einvernehmen mit dem Bundesministerium für Wirtschaft und Arbeit, die Angelegenheiten des Fonds zur Förderung der wissenschaftlichen Forschung, diese im Einvernehmen mit dem Bundesministerium für Wissenschaft und Forschung.
+- 13. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft und Forschung oder des Bundesministeriums für Wirtschaft, Familie und Jugend fallen. Dazu gehören insbesondere auch die Angelegenheiten der Österreichischen Forschungsförderungsgesellschaft mbH und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung, und zwar jeweils im Einvernehmen mit dem Bundesministerium für Wirtschaft, Familie und Jugend.
 
 - 14. Angelegenheiten des gewerblichen Rechtsschutzes, insbesondere des Patent- und Gebrauchsmusterwesens, einschließlich der Angelegenheiten der Patentanwälte und ihrer beruflichen Vertretung und des Schutzes von Mustern, Marken und anderen Warenbezeichnungen.

@@ -1,31 +1,55 @@
-Anlage zu § 2
+### Anlage zu § 2
 
--------------
+G. BUNDESMINISTERIUM FÜR JUSTIZ
 
-G. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
-
-Militärische Angelegenheiten.
+- 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Besorgung der verfassungsgesetzlich
+Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
 
-festgelegten Aufgaben des Bundesheeres.
+Urheberrecht und verwandte Schutzrechte.
 
-Angelegenheiten der operativen und taktischen Führung des Bundesheeres.
+Vertragsversicherungsrecht.
 
-Angelegenheiten der Militärluftfahrt.
+Kartellrecht.
 
-Angelegenheiten der Bewaffnung und Ausrüstung des Bundesheeres sowie der personellen und materiellen Ergänzung des Bundesheeres.
+Angelegenheiten der juristischen Personen des Privatrechts.
 
-Angelegenheiten des militärischen Waffen-, Schieß- und Munitionswesens.
+Personenstandsangelegenheiten, die von Justizbehörden zu vollziehen sind.
 
-Angelegenheiten der Wehrtechnik einschließlich der militär-technischen Forschung und Erprobung.
+Vorbereitung der Ehelicherklärung durch den Bundespräsidenten.
 
-Angelegenheiten der militärischen Sperrgebiete. Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres einschließlich der militärischen Krankenanstalten und der militärischen Arzneimittelversorgung. Angelegenheiten des militärischen Attachédienstes. Angelegenheiten der Errichtung, Instandhaltung und Verwaltung aller Bauten, Anlagen und Liegenschaften des Bundes, die dem Bundesministerium, der Heeresverwaltung oder dem Bundesheer dienen, einschließlich des Heeresgeschichtlichen Museums.
+- 2. Angelegenheiten des gerichtlichen Strafrechts.
 
-Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
+- 3. Angelegenheiten des gerichtlichen Medienrechts.
 
-Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig. Angelegenheiten der Verwaltung der Anteilsrechte des Bundes an der SIVBEG - Strategische Immobilien Verwertungs-, Beratungs- und Entwicklungsgesellschaft m. b. H., solange der Bund Gesellschafter ist, sowie die Aufsicht über diese Gesellschaft.
+- 4. Angelegenheiten der Zivil- und Strafgerichtsbarkeit.
 
-Angelegenheiten der Europäischen Verteidigungsagentur.
+Dazu gehören insbesondere auch:
+
+Angelegenheiten der Organisation und des Verfahrens der ordentlichen Gerichte, der Kartellgerichte und des schiedsrichterlichen Verfahrens.
+
+- 5. Angelegenheiten der staatsanwaltschaftlichen Behörden sowie der Verfahren von Verwaltungsbehörden im Dienst der Strafrechtspflege.
+
+- 6. Angelegenheiten des Vollzuges der Entscheidungen und Verfügungen der Gerichte in Zivil- und Strafrechtssachen.
+
+Dazu gehören insbesondere auch:
+
+Exekutionswesen.
+
+Angelegenheiten des Vollzuges der Verwahrungs- und der Untersuchungshaft sowie von gerichtlichen Strafen, von vorbeugenden Maßnahmen und gerichtlichen Erziehungsmaßnahmen. Angelegenheiten der Resozialisierung einschließlich der Bewährungshilfe.
+
+Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslieferung, soweit sie von Justizbehörden zu vollziehen sind.
+
+- 7. Konkurs-, Ausgleichs- und Anfechtungsrecht.
+
+- 8. Vorsorge für die Errichtung sowie die Organisation und der Betrieb von Anstalten zum Vollzug von Freiheitsstrafen und der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen und ihre administrative Verwaltung.
+
+- 9. Angelegenheiten der Justizverwaltung der in Z 4 genannten Gerichte.
+
+- 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
+
+- 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
+
+- 12. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)

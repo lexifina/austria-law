@@ -1,4 +1,4 @@
-M. Bundesministerium für Wissenschaft und Forschung
+### M. Bundesministerium für Wissenschaft und Forschung
 
 - 1. Angelegenheiten der Wissenschaften, insbesondere der wissenschaftlichen Forschung und Lehre.
 
@@ -26,4 +26,4 @@ Angelegenheiten der wissenschaftlichen Forschung und der internationalen Mobilit
 
 - 2. Lebenswissenschaften und Förderung von Ersatzmethoden zum Tierversuch.
 
-- 3. Angelegenheiten der wissenschaftlichen Stiftungen und Fonds. Dazu gehören insbesondere auch die Angelegenheiten des Fonds zur Förderung der wissenschaftlichen Forschung im Einvernehmen mit dem Bundesministerium für Verkehr, Innovation und Technologie.
+- 3. Angelegenheiten der wissenschaftlichen Stiftungen und Fonds. Dazu gehören insbesondere auch die Angelegenheiten des Fonds zur Förderung der wissenschaftlichen Forschung.
