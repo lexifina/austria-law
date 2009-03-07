@@ -1,11 +1,7 @@
-Anlage 2, Vorderseite
+Vorderseite:
 
-/Dokumente/Bundesnormen/NOR40088024/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40104424/hauptdokument.img1is.jpg
 
-Originalgröße: DIN E5 (200 x 280 mm)
+Rückseite:
 
-Anlage 2, Rückseite
-
-/Dokumente/Bundesnormen/NOR40088024/hauptdokument.img2is.jpg
-
-Originalgröße: DIN E5 (200 x 280 mm)
+/Dokumente/Bundesnormen/NOR40104424/hauptdokument.img2is.jpg

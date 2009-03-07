@@ -1,1 +1,1 @@
-/Dokumente/Bundesnormen/NOR40045303/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40104425/hauptdokument.img1is.jpg
