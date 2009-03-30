@@ -84,13 +84,37 @@ TARIFPOST 5 Ausstellung von Bescheinigungen
 
 TARIFPOST 6 Reisedokumente
 
-(1) Ausstellung eines Reisepasses, Fremdenpasses, 70 Euro Konventionsreisepasses mit Datenträger oder Reisepasses ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass)
+(1) Ausstellung eines Reisepasses, Fremdenpasses, 70 Euro
 
-(2) Ausstellung eines Reisepasses ohne Datenträger oder 25 Euro eines Reisepasses gemäß § 4a Passgesetz 1992 (Notpass) für Kinder unter 12 Jahren
+Konventionsreisepasses mit Datenträger oder Reisepasses
 
-(3) Auf Antrag erfolgte Änderungen in einem Reisepass, 25 Euro Fremdenpass, Konventionsreisepass ohne Rücksicht auf die Anzahl der Änderungen
+ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass)
 
-(4) Ausstellung eines Rückkehrausweises für 25 Euro Staatsangehörige eines Mitgliedstaates der Europäischen Union
+(2) Ausstellung eines Reisepasses ohne Datenträger oder 25 Euro
+
+eines Reisepasses gemäß § 4a Passgesetz 1992 (Notpass)
+
+für Kinder unter 12 Jahren
+
+(3) Auf Antrag erfolgte Änderungen in einem Reisepass, 25 Euro
+
+Fremdenpass, Konventionsreisepass ohne Rücksicht auf
+
+die Anzahl der Änderungen
+
+(4) Ausstellung eines Rückkehrausweises für 25 Euro
+
+Staatsangehörige eines Mitgliedstaates der
+
+Europäischen Union
+
+(5) Ausstellung eines Personalausweises gemäß § 19
+
+Abs. 2 Passgesetz 1992 57 Euro
+
+(6) Ausstellung eines Personalausweises gemäß § 19
+
+Abs. 3 Passgesetz 1992 27 Euro
 
 TARIFPOST 7 Visa
 
