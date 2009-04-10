@@ -1,791 +1,445 @@
-Anhang 6
+### Anhang 6
 
-Steiermark
+## Steiermark
 
-____________________________________________________________________
+| ALTLAST ST1: Teerfabrik Lederer-Mellitzer |
 
-ALTLAST ST1: Teerfabrik Lederer-Mellitzer
+| Bezirk: | Leibnitz |
 
-____________________________________________________________________
+| Gemeinde: | Stocking |
 
-Bezirk: Leibnitz
+| Katastralgemeinde: | Sukdull (66428) |
 
-Gemeinde: Stocking
+| Grundstücksnummern: | 37/1, 812/4, 812/11 |
 
-Katastralgemeinde: Sukdull (66428)
+| Art der Altlast: | Altstandort |
 
-Grundstücksnummern: .37/1, 812/4, 812/11
+| Datum der Altlastausweisung: | 25.7.1990 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 2 |
 
-Art der Altlast: Altstandort
+| Datum der Prioritätenklassifizierung: | 10.5.1994 |
 
-____________________________________________________________________
+| ALTLAST ST2: Glasfabrik Gösting |
 
-Datum der Altlastausweisung: 25.7.1990
+| Bezirk: | Graz |
 
-____________________________________________________________________
+| Gemeinde: | Graz |
 
-Prioritätenklasse: 2
+| Katastralgemeinde: | Algersdorf (63107) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 388 |
 
-Datum der Prioritätenklassifizierung: 10.5.1994
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 19.2.1991 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 2 |
 
-ALTLAST ST2: Ehemalige Glasfabrik
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
-____________________________________________________________________
+| ALTLAST ST3: Schlackenhalde Judenburg |
 
-Bezirk: Graz
+| Bezirk: | Judenburg |
 
-Gemeinde: Graz
+| Gemeinde: | Judenburg |
 
-Katastralgemeinde: Gösting (63112)
+| Katastralgemeinde: | Waltersdorf (65035) |
 
-Grundstücksnummern: 436/1
+| Grundstücksnummern: | 178/1, 178/2, 178/3, 178/4, .264 |
 
-Katastralgemeinde: Algersdorf (63107)
+| Art der Altlast: | Altablagerung |
 
-Grundstücksnummern: 388
+| Datum der Altlastausweisung: | 17.7.1991 |
 
-____________________________________________________________________
+| Prioritätenklasse: | gesichert |
 
-Art der Altlast: Altstandort
+| Datum der Prioritätenklassifizierung: | 29.12.1999 |
 
-____________________________________________________________________
+| ALTLAST ST4: Rigips-Deponie Eselsbach |
 
-Datum der Altlastausweisung: 19.2.1991
+| Bezirk: | Liezen |
 
-____________________________________________________________________
+| Gemeinde: | Bad Aussee |
 
-Prioritätenklasse: -
+| Katastralgemeinde: | Straßen (67010) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 1420/1, 1423/1, 1423/2, 1424/1, 1424/9, 1424/10, 1432/2, 1576/4 |
 
-Datum der Prioritätenklassifizierung: -
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 19.9.1991 |
 
-____________________________________________________________________
+| Prioritätenklasse: | gesichert |
 
-ALTLAST ST3: Schlackenhalde Judenburg
+| Datum der Prioritätenklassifizierung: | 26.9.1996 |
 
-____________________________________________________________________
+| ALTLAST ST5: Rösslergrube |
 
-Bezirk: Judenburg
+| Bezirk: | Leibnitz |
 
-Gemeinde: Judenburg
+| Gemeinde: | Lang |
 
-Katastralgemeinde: Waltersdorf (65035)
+| Katastralgemeinde: | Jöss (66127) |
 
-Grundstücksnummern: 178/1, 178/2, 178/3, 178/4,
+| Grundstücksnummern: | 780 |
 
-.264
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 18.11.1991 |
 
-Art der Altlast: Altablagerung
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-Datum der Altlastausweisung: 17.7.1991
+| ALTLAST ST6: Deponie Steirische Montanwerke AG |
 
-____________________________________________________________________
+| Bezirk: | Graz-Umgebung |
 
-Prioritätenklasse: gesichert
+| Gemeinde: | Deutschfeistritz |
 
-____________________________________________________________________
+| Katastralgemeinde: | Prenning (63021) |
 
-Datum der Prioritätenklassifizierung: 29.12.1999
+| Grundstücksnummern: | 555/1, 555/2, 557/1, 558/2, 559, 560, 566, 567, 568, 570/1, 570/2, 570/3, 574/1, 574/2 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 9.3.1992 |
 
-ALTLAST ST4: Rigips-Deponie Eselsbach
+| Prioritätenklasse: | 1 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-Bezirk: Liezen
+| ALTLAST ST7: Gärtnerei Thianich |
 
-Gemeinde: Bad Aussee
+| Bezirk: | Graz-Umgebung |
 
-Katastralgemeinde: Straßen (67010)
+| Gemeinde: | Zettling |
 
-Grundstücksnummern: 1420/1, 1423/1, 1423/2,
+| Katastralgemeinde: | Zettling (63294) |
 
-1424/1, 1424/9, 1424/10,
+| Grundstücksnummern: | 51/5 |
 
-1432/2, 1576/4
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 26.8.1992 |
 
-Art der Altlast: Altablagerung
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 6.11.1992 |
 
-Datum der Altlastausweisung: 19.9.1991
+| ALTLAST ST8: Bildröhrenwerk Lebring |
 
-____________________________________________________________________
+| Bezirk: | Leibnitz |
 
-Prioritätenklasse: gesichert
+| Gemeinde: | Lebring-Sankt Margarethen |
 
-____________________________________________________________________
+| Katastralgemeinde: | Lebring (66418) |
 
-Datum der Prioritätenklassifizierung: 26.9.1996
+| Grundstücksnummern: | 168, 188, 189, 191 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 4.11.1992 |
 
-ALTLAST ST5: Rösslergrube
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 1.4.1996 |
 
-Bezirk: Leibnitz
+| ALTLAST ST9: AGIP/St. Michael |
 
-Gemeinde: Lang
+| Bezirk: | Leoben |
 
-Katastralgemeinde: Jöss (66127)
+| Gemeinde: | Sankt Michael in |
 
-Grundstücksnummern: 780
+| Obersteiermark |
 
-____________________________________________________________________
+| Katastralgemeinde: | Liesingthal (60331) |
 
-Art der Altlast: Altablagerung
+| Grundstücksnummern: | 333/1 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-Datum der Altlastausweisung: 18.11.1991
+| Datum der Altlastausweisung: | 30.11.1992 |
 
-____________________________________________________________________
+| Prioritätenklasse: | saniert |
 
-Prioritätenklasse: 2
+| Datum der Prioritätenklassifizierung: | 20.11.1997 |
 
-____________________________________________________________________
+| ALTLAST ST10: Halde Donawitz |
 
-Datum der Prioritätenklassifizierung: 20.4.1992
+| Bezirk: | Leoben |
 
-____________________________________________________________________
+| Gemeinde: | Leoben |
 
-____________________________________________________________________
+| Katastralgemeinde: | Waasen (60365) |
 
-ALTLAST ST6: Deponie Steirische Montanwerke AG
+| Grundstücksnummern: | 277/11, 333, 366/2, 366/3, 368/1, 368/3, 383/1, 388, 392/1, 396, 397, 399, 400, 402, 403 |
 
-____________________________________________________________________
+| Katastralgemeinde: | Donawitz (60303) |
 
-Bezirk: Graz-Umgebung
+| Grundstücksnummern: | 614/1, 614/4, 622, 623 |
 
-Gemeinde: Deutschfeistritz
+| Katastralgemeinde: | Judendorf (60315) |
 
-Katastralgemeinde: Prenning (63021)
+| Grundstücksnummern: | 298, 302/1, 302/4, 304, 307/1, 308, 310, 316, 371 |
 
-Grundstücksnummern: 555/1, 555/2, 557/1, 558/2,
+| Art der Altlast: | Altablagerung |
 
-559, 560, 566, 567, 568,
+| Datum der Altlastausweisung: | 21.12.1992 |
 
-570/1, 570/2, 570/3, 574/1,
+| Prioritätenklasse: | 2 |
 
-574/2
+| Datum der Prioritätenklassifizierung: | 1.4.1993 |
 
-____________________________________________________________________
+| ALTLAST ST11: Deponie Alois-Gerstl-Weg |
 
-Art der Altlast: Altablagerung
+| Bezirk: | Feldbach |
 
-____________________________________________________________________
+| Gemeinde: | Feldbach |
 
-Datum der Altlastausweisung: 9.3.1992
+| Katastralgemeinde: | Feldbach (62111) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 111/1, 111/2, 111/4, 111/5, 111/7, 111/9, .831, .832, .833, .834, .835, .836, .837, .838, .839, .840 |
 
-Prioritätenklasse: 1
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 1.4.1993 |
 
-Datum der Prioritätenklassifizierung: 20.4.1992
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 13.2.2003 |
 
-____________________________________________________________________
+| ALTLAST ST12: Putzerei Pammer |
 
-ALTLAST ST7: Gärtnerei Thianich
+| Bezirk: | Feldbach |
 
-____________________________________________________________________
+| Gemeinde: | Fehring |
 
-Bezirk: Graz-Umgebung
+| Katastralgemeinde: | Fehring (62004) |
 
-Gemeinde: Zettling
+| Grundstücksnummern: | 976 |
 
-Katastralgemeinde: Zettling (63294)
+| Art der Altlast: | Altstandort |
 
-Grundstücksnummern: 51/5
+| Datum der Altlastausweisung: | 16.9.1993 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 2 |
 
-Art der Altlast: Altstandort
+| Datum der Prioritätenklassifizierung: | 10.11.1993 |
 
-____________________________________________________________________
+| ALTLAST ST13: Putzerei Andrea |
 
-Datum der Altlastausweisung: 26.8.1992
+| Bezirk: | Feldbach |
 
-____________________________________________________________________
+| Gemeinde: | Fehring |
 
-Prioritätenklasse: 2
+| Katastralgemeinde: | Fehring (62004) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 1023 |
 
-Datum der Prioritätenklassifizierung: 6.11.1992
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 15.9.1993 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 2 |
 
-ALTLAST ST8: Bildröhrenwerk Lebring
+| Datum der Prioritätenklassifizierung: | 10.11.1993 |
 
-____________________________________________________________________
+| ALTLAST ST14: Chemische Reinigung Rath |
 
-Bezirk: Leibnitz
+| Bezirk: | Deutschlandsberg |
 
-Gemeinde: Lebring-Sankt Margarethen
+| Gemeinde: | Eibiswald |
 
-Katastralgemeinde: Lebring (66418)
+| Katastralgemeinde: | Eibiswald (61112) |
 
-Grundstücksnummern: 168, 188, 189, 191
+| Grundstücksnummern: | 70, 923/3 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-Art der Altlast: Altstandort
+| Datum der Altlastausweisung: | 15.9.1993 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 2 |
 
-Datum der Altlastausweisung: 4.11.1992
+| Datum der Prioritätenklassifizierung: | 10.11.1993 |
 
-____________________________________________________________________
+| ALTLAST ST15: Alte Gemeindedeponie Frohnleiten |
 
-Prioritätenklasse: saniert
+| Bezirk: | Graz-Umgebung |
 
-____________________________________________________________________
+| Gemeinde: | Frohnleiten |
 
-Datum der Prioritätenklassifizierung: 1.4.1996
+| Katastralgemeinde: | Laas (63013) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 2/1, 2/4, .5, 8, 9, 10, 11, 18/1, 18/2, 19/1, 19/2, 19/3, 19/4, 19/5, 19/6, 20, 23, 24 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-ALTLAST ST9: AGIP/St. Michael
+| Datum der Altlastausweisung: | 6.12.1994 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 3 |
 
-Bezirk: Leoben
+| Datum der Prioritätenklassifizierung: | 27.8.1998 |
 
-Gemeinde: Sankt Michael in
+| ALTLAST ST16: Schwellenimprägnierung Stainach |
 
-Obersteiermark
+| Bezirk: | Liezen |
 
-Katastralgemeinde: Liesingthal (60331)
+| Gemeinde: | Stainach |
 
-Grundstücksnummern: 333/1
+| Katastralgemeinde: | Stainach (67315) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 289/4, 306/1, 320, 321/2, 638/1 |
 
-Art der Altlast: Altstandort
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 1.4.1996 |
 
-Datum der Altlastausweisung: 30.11.1992
+| Prioritätenklasse: | - |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | - |
 
-Prioritätenklasse: saniert
+| ALTLAST ST17: Frachtenbahnhof Mürzzuschlag |
 
-____________________________________________________________________
+| Bezirk: | Mürzzuschlag |
 
-Datum der Prioritätenklassifizierung: 20.11.1997
+| Gemeinde: | Mürzzuschlag |
 
-____________________________________________________________________
+| Katastralgemeinde: | Mürzzuschlag (60517) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 504/1, 653/1 |
 
-ALTLAST ST10: Halde Donawitz
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 27.5.1996 |
 
-Bezirk: Leoben
+| Prioritätenklasse: | - |
 
-Gemeinde: Leoben
+| Datum der Prioritätenklassifizierung: | - |
 
-Katastralgemeinde: Waasen (60365)
+| ALTLAST ST18: Putzerei Scherf |
 
-Grundstücksnummern: 277/11, 333, 366/2, 366/3,
+| Bezirk: | Graz-Umgebung |
 
-368/1, 368/3, 383/1, 388,
+| Gemeinde: | Frohnleiten |
 
-392/1, 396, 397, 399, 400,
+| Katastralgemeinde: | Frohnleiten (63004) |
 
-402, 403
+| Grundstücksnummern: | .46 |
 
-Katastralgemeinde: Donawitz (60303)
+| Art der Altlast: | Altstandort |
 
-Grundstücksnummern: 614/1, 614/4, 622, 623
+| Datum der Altlastausweisung: | 13.2.1998 |
 
-Katastralgemeinde: Judendorf (60315)
+| Prioritätenklasse: | - |
 
-Grundstücksnummern: 298, 302/1, 302/4, 304, 307/1,
+| Datum der Prioritätenklassifizierung: | - |
 
-308, 310, 316, 371
+| ALTLAST ST19: Gerbereideponie Schmidt |
 
-____________________________________________________________________
+| Bezirk: | Weiz |
 
-Art der Altlast: Altablagerung
+| Gemeinde: | Weiz |
 
-____________________________________________________________________
+| Katastralgemeinde: | Weiz (68266) |
 
-Datum der Altlastausweisung: 21.12.1992
+| Grundstücksnummern: | 740/1, 740/2, 785/1, 1367 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Prioritätenklasse: 2
+| Datum der Altlastausweisung: | 26.2.1998 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 1 |
 
-Datum der Prioritätenklassifizierung: 1.4.1993
+| Datum der Prioritätenklassifizierung: | 13.5.1998 |
 
-____________________________________________________________________
+| ALTLAST ST20: Gaswerk Rudersdorf |
 
-____________________________________________________________________
+| Bezirk: | Graz |
 
-ALTLAST ST11: Deponie Alois-Gerstl-Weg
+| Gemeinde: | Graz |
 
-____________________________________________________________________
+| Katastralgemeinde: | Rudersdorf (63118) |
 
-Bezirk: Feldbach
+| Grundstücksnummern: | 347/4, .350, 428/13, 573 |
 
-Gemeinde: Feldbach
+| Art der Altlast: | Altstandort |
 
-Katastralgemeinde: Feldbach (62111)
+| Datum der Altlastausweisung: | 11.3.1999 |
 
-Grundstücksnummern: 111/1, 111/2, 111/4, 111/5,
+| Prioritätenklasse: | 3 |
 
-111/7, 111/9, .831, .832,
+| Datum der Prioritätenklassifizierung: | 9.6.1999 |
 
-.833, .834, .835, .836, .837,
+| ALTLAST ST21: Putzerei Hlatky |
 
-.838, .839, .840
+| Bezirk: | Judenburg |
 
-____________________________________________________________________
+| Gemeinde: | Judenburg |
 
-Art der Altlast: Altablagerung
+| Katastralgemeinde: | Judenburg (65013) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 58/1, .949 |
 
-Datum der Altlastausweisung: 1.4.1993
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 26.3.2001 |
 
-Prioritätenklasse: saniert
+| Prioritätenklasse: | - |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | - |
 
-Datum der Prioritätenklassifizierung: 13.2.2003
+| ALTLAST ST22: Ventrex |
 
-____________________________________________________________________
+| Bezirk: | Graz |
 
-____________________________________________________________________
+| Gemeinde: | Graz |
 
-ALTLAST ST12: Putzerei Pammer
+| Katastralgemeinde: | Jakomini (63106) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 2236/4, 2241/2, 2241/17, 2241/23 |
 
-Bezirk: Feldbach
+| Art der Altlast: | Altstandort |
 
-Gemeinde: Fehring
+| Datum der Altlastausweisung: | 15.9.2007 |
 
-Katastralgemeinde: Fehring (62004)
+| Prioritätenklasse: | 2 |
 
-Grundstücksnummern: 976
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
 
-____________________________________________________________________
+| ALTLAST ST23: Alpenteer |
 
-Art der Altlast: Altstandort
+| Bezirk: | Graz |
 
-____________________________________________________________________
+| Gemeinde: | Graz |
 
-Datum der Altlastausweisung: 16.9.1993
+| Katastralgemeinde: | Gries (63105) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 1737/2, 1904/1, 1904/5, 1905/1, 1905/3, 1905/4, 1905/5, 1906/1, 1906/4 |
 
-Prioritätenklasse: 2
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 15.10.2008 |
 
-Datum der Prioritätenklassifizierung: 10.11.1993
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 15.10.2008 |
 
-____________________________________________________________________
+| ALTLAST ST24: Tankstelle Lorenzoni |
 
-ALTLAST ST13: Putzerei Andrea
+| Bezirk: | Feldbach |
 
-____________________________________________________________________
+| Gemeinde: | Fehring |
 
-Bezirk: Feldbach
+| Katastralgemeinde: | Fehring (62004) |
 
-Gemeinde: Fehring
+| Grundstücksnummern: | 1165/5 |
 
-Katastralgemeinde: Fehring (62004)
+| Art der Altlast: | Altstandort |
 
-Grundstücksnummern: 1023
+| Datum der Altlastausweisung: | 10.4.2009 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 3 |
 
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 15.9.1993
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 10.11.1993
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST14: Chemische Reinigung Rath
-
-____________________________________________________________________
-
-Bezirk: Deutschlandsberg
-
-Gemeinde: Eibiswald
-
-Katastralgemeinde: Eibiswald (61112)
-
-Grundstücksnummern: .70, 923/3
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 15.9.1993
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 10.11.1993
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST15: Alte Gemeindedeponie Frohnleiten
-
-____________________________________________________________________
-
-Bezirk: Graz-Umgebung
-
-Gemeinde: Frohnleiten
-
-Katastralgemeinde: Laas (63013)
-
-Grundstücksnummern: 2/1, 2/4, .5, 8, 9, 10, 11,
-
-18/1, 18/2, 19/1, 19/2, 19/3,
-
-19/4, 19/5, 19/6, 20, 23, 24
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 6.12.1994
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 27.8.1998
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST16: Schwellenimprägnierung Stainach
-
-____________________________________________________________________
-
-Bezirk: Liezen
-
-Gemeinde: Stainach
-
-Katastralgemeinde: Stainach (67315)
-
-Grundstücksnummern: 289/4, 306/1, 320, 321/2,
-
-638/1
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 1.4.1996
-
-____________________________________________________________________
-
-Prioritätenklasse: -
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: -
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST17: Frachtenbahnhof Mürzzuschlag
-
-____________________________________________________________________
-
-Bezirk: Mürzzuschlag
-
-Gemeinde: Mürzzuschlag
-
-Katastralgemeinde: Mürzzuschlag (60517)
-
-Grundstücksnummern: 504/1, 653/1
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 27.5.1996
-
-____________________________________________________________________
-
-Prioritätenklasse: -
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: -
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST18: Putzerei Scherf
-
-____________________________________________________________________
-
-Bezirk: Graz-Umgebung
-
-Gemeinde: Frohnleiten
-
-Katastralgemeinde: Frohnleiten (63004)
-
-Grundstücksnummern: .46
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 13.2.1998
-
-____________________________________________________________________
-
-Prioritätenklasse: -
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: -
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST19: Gerbereideponie Schmidt
-
-____________________________________________________________________
-
-Bezirk: Weiz
-
-Gemeinde: Weiz
-
-Katastralgemeinde: Weiz (68266)
-
-Grundstücksnummern: 740/1, 740/2, 785/1, 1367
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 26.2.1998
-
-____________________________________________________________________
-
-Prioritätenklasse: 1
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 13.5.1998
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST20: Gaswerk Rudersdorf
-
-____________________________________________________________________
-
-Bezirk: Graz
-
-Gemeinde: Graz
-
-Katastralgemeinde: Rudersdorf (63118)
-
-Grundstücksnummern: 347/4, .350, 428/13, 573
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 11.3.1999
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 9.6.1999
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST21: Putzerei Hlatky
-
-____________________________________________________________________
-
-Bezirk: Judenburg
-
-Gemeinde: Judenburg
-
-Katastralgemeinde: Judenburg (65013)
-
-Grundstücksnummern: .58/1, .949
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 26.3.2001
-
-____________________________________________________________________
-
-Prioritätenklasse: -
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: -
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST22: Ventrex
-
-____________________________________________________________________
-
-Bezirk: Graz
-
-Gemeinde: Graz
-
-Katastralgemeinde: Jakomini (63106)
-
-Grundstücksnummern: 2236/4, 2241/2, 2241/17,
-
-2241/23
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 15.9.2007
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 15.9.2007
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST ST23: Alpenteer
-
-____________________________________________________________________
-
-Bezirk: Graz
-
-Gemeinde: Graz
-
-Katastralgemeinde: Gries (63105)
-
-Grundstücksnummern: 1737/2, 1904/1, 1904/5,
-
-1905/1, 1905/3, 1905/4,
-
-1905/5, 1906/1, 1906/4
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 15.10.2008
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 15.10.2008
-
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |

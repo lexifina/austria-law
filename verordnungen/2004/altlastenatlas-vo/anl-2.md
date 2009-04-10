@@ -1,959 +1,495 @@
-Anhang 2
+### Anhang 2
 
-Kärnten
+## Kärnten
 
-____________________________________________________________________
+| ALTLAST K1: Deponie St. Veit an der Glan |
 
-ALTLAST K1: Deponie St. Veit an der Glan
+| Bezirk: | St. Veit an der Glan |
 
-____________________________________________________________________
+| Gemeinde: | St. Veit an der Glan |
 
-Bezirk: St. Veit an der Glan
+| Katastralgemeinde: | St. Veit an der Glan (74528) |
 
-Gemeinde: St. Veit an der Glan
+| Grundstücksnummern: | 1080/1, 1214, 1215, 1216, 1219, 1220, 1223, 1224, 1225, 1226, 1227, 1228 |
 
-Katastralgemeinde: St. Veit an der Glan (74528)
+| Art der Altlast: | Altablagerung |
 
-Grundstücksnummern: 1080/1, 1214, 1215, 1216,
+| Datum der Altlastausweisung: | 1.3.1990 |
 
-1219, 1220, 1223, 1224, 1225,
+| Prioritätenklasse: | gesichert |
 
-1226, 1227, 1228
+| Datum der Prioritätenklassifizierung: | 22.3.1999 |
 
-____________________________________________________________________
+| ALTLAST K2: Hörtendorf |
 
-Art der Altlast: Altablagerung
+| Bezirk: | Klagenfurt |
 
-____________________________________________________________________
+| Gemeinde: | Klagenfurt |
 
-Datum der Altlastausweisung: 1.3.1990
+| Katastralgemeinde: | Hörtendorf (72123) |
 
-____________________________________________________________________
+| Grundstücksnummern: | .173, .174, 720, 721, 722, 723/3, 1033/1, 1033/2, 1034, 1035, 1036, 1037, 1038/1, 1038/2, 1038/3, 1172, 1361, 1364, 1365, 1366, 1367, 1368, 1369, 1374, 1375, 1376 |
 
-Prioritätenklasse: gesichert
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 5.9.1990 |
 
-Datum der Prioritätenklassifizierung: 22.3.1999
+| Prioritätenklasse: | - |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | - |
 
-____________________________________________________________________
+| ALTLAST K3: Tauschitz-Gründe |
 
-ALTLAST K2: Hörtendorf
+| Bezirk: | Klagenfurt |
 
-____________________________________________________________________
+| Gemeinde: | Klagenfurt |
 
-Bezirk: Klagenfurt
+| Katastralgemeinde: | Hörtendorf (72123) |
 
-Gemeinde: Klagenfurt
+| Grundstücksnummern: | 49/1, 49/2, 83/2, 366, 367/1, 367/2, 367/3, 608/1, 608/2, 608/3, 608/4, 608/5, 608/6, 608/7, 1040/1, 1042/3, 1042/5, 1042/9, 1042/10, 1043/3, 1044, 1318, 1377/1, 1377/2, 1378, 1382, |
 
-Katastralgemeinde: Hörtendorf (72123)
+| Art der Altlast: | Altablagerung |
 
-Grundstücksnummern: .173, .174, 720, 721, 722,
+| Datum der Altlastausweisung: | 5.9.1990 |
 
-723/3, 1033/1, 1033/2, 1034,
+| Prioritätenklasse: | 2 |
 
-1035, 1036, 1037, 1038/1,
+| Datum der Prioritätenklassifizierung: | 28.6.1991 |
 
-1038/2, 1038/3, 1172, 1361,
+| ALTLAST K4: Flatschacherstraße-Lastenstraße |
 
-1364, 1365, 1366, 1367, 1368,
+| Bezirk: | Klagenfurt |
 
-1369, 1374, 1375, 1376
+| Gemeinde: | Klagenfurt |
 
-Art der Altlast: Altablagerung
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 558/2, 879, 947 |
 
-Datum der Altlastausweisung: 5.9.1990
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: 5.9.1990 |
 
-Prioritätenklasse: -
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-Datum der Prioritätenklassifizierung: -
+| ALTLAST K5: Donau Chemie Brückl |
 
-____________________________________________________________________
+| Bezirk: | St. Veit an der Glan |
 
-____________________________________________________________________
+| Gemeinde: | Brückl |
 
-ALTLAST K3: Tauschitz-Gründe
+| Katastralgemeinde: | Brückl (74102) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 718 |
 
-Bezirk: Klagenfurt
+| Art der Altlast: | Altstandort |
 
-Gemeinde: Klagenfurt
+| Datum der Altlastausweisung: | 27.7.1993 |
 
-Katastralgemeinde: Hörtendorf (72123)
+| Prioritätenklasse: | 1 |
 
-Grundstücksnummern: 49/1, 49/2, 83/2, 366, 367/1,
+| Datum der Prioritätenklassifizierung: | 19.2.1999 |
 
-367/2, 367/3, 608/1, 608/2,
+| ALTLAST K6: BBU Blei- und Zinkhütte Arnoldstein |
 
-608/3, 608/4, 608/5, 608/6,
+| Bezirk: | Villach Land |
 
-608/7, 1040/1, 1042/3, 1042/5,
+| Gemeinde: | Arnoldstein |
 
-1042/9, 1042/10, 1043/3, 1044,
+| Katastralgemeinde: | Arnoldstein (75402) |
 
-1318, 1377/1, 1377/2, 1378,
+| Grundstücksnummern: | 131, .159, 264/5, .346, 771, 777, 787/3, 808, 809, 811/2, 815/1, 815/4, 817/3, 817/4, 818/2, 836, 840/1, 840/2, 1051/2, 1053/1, 1053/2, 1056/1, 1056/3, 1057/1, 1057/16, 1057/17, 1057/18, 1057/19, 1057/20, 1057/21, 1057/22, 1057/23, 1057/24, 1057/25, 1057/26, 1057/27, 1057/28, 1057/29, 1057/30, 1057/31, 1057/32, 057/33, 1057/34, 1057/35, 1057/36, 1057/37, 1057/38, 1057/39, 1057/40, 1057/41, 1057/42, 1057/43, 1057/44, 1057/45, 1057/46, 1057/47, 1057/48, 1057/49, 1057/50, 1057/51, 1057/52, 1057/53, 1057/54, 1057/55, 1057/56, 1057/57, 1057/58, 1060, 1061, 1062/4, 1062/5, 1063/2, 1064, 1205/2, 1221/3, 1223/1, 1223/2, 1223/5, 1223/14, 1227/2, 1228, 1234/1, 1234/6, 1234/7, 1234/8, 1234/9, 1234/10, 1234/11, 1234/12, 1250 |
 
-1382,
+| Gemeinde: | Hohenthurn |
 
-____________________________________________________________________
+| Katastralgemeinde: | Hohenthurn (75419) |
 
-Art der Altlast: Altablagerung
+| Grundstücksnummern: | 1608/10, 1613/2, 1618 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-Datum der Altlastausweisung: 5.9.1990
+| Datum der Altlastausweisung: | 4.8.1993 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 1 |
 
-Prioritätenklasse: 2
+| Datum der Prioritätenklassifizierung: | 10.5.1994 |
 
-____________________________________________________________________
+| ALTLAST K7: Deponie Roßwiese |
 
-Datum der Prioritätenklassifizierung: 28.6.1991
+| Bezirk: | St. Veit an der Glan |
 
-____________________________________________________________________
+| Gemeinde: | Althofen |
 
-____________________________________________________________________
+| Katastralgemeinde: | Treibach (74017) |
 
-ALTLAST K4: Flatschacherstraße-Lastenstraße
+| Grundstücksnummern: | 59 |
 
-____________________________________________________________________
+| Art der Altlast: | Altablagerung |
 
-Bezirk: Klagenfurt
+| Datum der Altlastausweisung: | 10.1.1994 |
 
-Gemeinde: Klagenfurt
+| Prioritätenklasse: | 1 |
 
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
+| Datum der Prioritätenklassifizierung: | 23.8.1996 |
 
-(72175)
+| ALTLAST K8: ÖMV Tanklager St. Peterstraße |
 
-Grundstücksnummern: 558/2, 879, 947
+| Bezirk: | Klagenfurt |
 
-____________________________________________________________________
+| Gemeinde: | Klagenfurt |
 
-Art der Altlast: Altstandort
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 869, 1207 |
 
-Datum der Altlastausweisung: 5.9.1990
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 3.3.1994 |
 
-Prioritätenklasse: 2
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 7.11.2000 |
 
-Datum der Prioritätenklassifizierung: 20.4.1992
+| ALTLAST K9: Deponie Orterlache |
 
-____________________________________________________________________
+| Bezirk: | Villach Land |
 
-____________________________________________________________________
+| Gemeinde: | Feld am See |
 
-ALTLAST K5: Donau Chemie Brückl
+| Katastralgemeinde: | Rauth (75435) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 981/5, 981/6 |
 
-Bezirk: St. Veit an der Glan
+| Art der Altlast: | Altablagerung |
 
-Gemeinde: Brückl
+| Datum der Altlastausweisung: | 31.3.1994 |
 
-Katastralgemeinde: Brückl (74102)
+| Prioritätenklasse: | saniert |
 
-Grundstücksnummern: 718
+| Datum der Prioritätenklassifizierung: | 21.12.2000 |
 
-____________________________________________________________________
+| ALTLAST K10: Schüttbach |
 
-Art der Altlast: Altstandort
+| Bezirk: | Spittal an der Drau |
 
-____________________________________________________________________
+| Gemeinde: | Baldramsdorf |
 
-Datum der Altlastausweisung: 27.7.1993
+| Katastralgemeinde: | Baldramsdorf (73402) |
 
-____________________________________________________________________
+| Grundstücksnummern: | .151, .225, .226, 1629/1, 1632/1, 1632/4, 1637/1, 1637/3, 1637/4, 1638/1, 1639/1, 1639/2, 1639/3, 1639/4, 1640, 1642, 1665/5 |
 
-Prioritätenklasse: 1
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 11.5.1994 |
 
-Datum der Prioritätenklassifizierung: 19.2.1999
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 6.7.1994 |
 
-____________________________________________________________________
+| ALTLAST K11: ECO Wärmetauscher |
 
-ALTLAST K6: BBU Blei- und Zinkhütte Arnoldstein
+| Bezirk: | Hermagor |
 
-____________________________________________________________________
+| Gemeinde: | Kötschach-Mauthen |
 
-Bezirk: Villach Land
+| Katastralgemeinde: | Kötschach (75105) |
 
-Gemeinde: Arnoldstein
+| Grundstücksnummern: | 642/1 |
 
-Katastralgemeinde: Arnoldstein (75402)
+| Art der Altlast: | Altstandort |
 
-Grundstücksnummern: 131, .159, 264/5, .346, 771,
+| Datum der Altlastausweisung: | 5.9.1994 |
 
-777, 787/3, 808, 809, 811/2,
+| Prioritätenklasse: | saniert |
 
-815/1, 815/4, 817/3, 817/4,
+| Datum der Prioritätenklassifizierung: | 10.12.2001 |
 
-818/2, 836, 840/1, 840/2,
+| ALTLAST K12: Philips Haushaltsgerätewerk |
 
-1051/2, 1053/1, 1053/2,
+| Bezirk: | Klagenfurt |
 
-1056/1, 1056/3, 1057/1,
+| Gemeinde: | Klagenfurt |
 
-1057/16, 1057/17, 1057/18,
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
 
-1057/19, 1057/20, 1057/21,
+| Grundstücksnummern: | 941 |
 
-1057/22, 1057/23, 1057/24,
+| Art der Altlast: | Altstandort |
 
-1057/25, 1057/26, 1057/27,
+| Datum der Altlastausweisung: | 27.6.1994 |
 
-1057/28, 1057/29, 1057/30,
+| Prioritätenklasse: | 2 |
 
-1057/31, 1057/32, 057/33,
+| Datum der Prioritätenklassifizierung: | 22.3.2002 |
 
-1057/34, 1057/35, 1057/36,
+| ALTLAST K13: ÖCW Weißenstein |
 
-1057/37, 1057/38, 1057/39,
+| Bezirk: | Villach Land |
 
-1057/40, 1057/41, 1057/42,
+| Gemeinde: | Weißenstein |
 
-1057/43, 1057/44, 1057/45,
+| Katastralgemeinde: | Weißenstein (75217) |
 
-1057/46, 1057/47, 1057/48,
+| Grundstücksnummern: | 1016/4 |
 
-1057/49, 1057/50, 1057/51,
+| Art der Altlast: | Altstandort |
 
-1057/52, 1057/53, 1057/54,
+| Datum der Altlastausweisung: | 5.1.1995 |
 
-1057/55, 1057/56, 1057/57,
+| Prioritätenklasse: | 3 |
 
-1057/58, 1060, 1061, 1062/4,
+| Datum der Prioritätenklassifizierung: | 2.2.2000 |
 
-1062/5, 1063/2, 1064, 1205/2,
+| ALTLAST K14: Tauerngold |
 
-1221/3, 1223/1, 1223/2,
+| Bezirk: | Feldkirchen |
 
-1223/5, 1223/14, 1227/2, 1228,
+| Gemeinde: | Glanegg |
 
-1234/1, 1234/6, 1234/7,
+| Katastralgemeinde: | Glanegg (72309) |
 
-1234/8, 1234/9, 1234/10,
+| Grundstücksnummern: | 254/4 |
 
-1234/11, 1234/12, 1250
+| Art der Altlast: | Altstandort |
 
-Gemeinde: Hohenthurn
+| Datum der Altlastausweisung: | 4.5.1995 |
 
-Katastralgemeinde: Hohenthurn (75419)
+| Prioritätenklasse: | saniert |
 
-Grundstücksnummern: 1608/10, 1613/2, 1618
+| Datum der Prioritätenklassifizierung: | 14.12.2001 |
 
-____________________________________________________________________
+| ALTLAST K15: BBU Schlackendeponie neu |
 
-Art der Altlast: Altstandort
+| Bezirk: | Villach Land |
 
-____________________________________________________________________
+| Gemeinde: | Arnoldstein |
 
-Datum der Altlastausweisung: 4.8.1993
+| Katastralgemeinde: | Arnoldstein (75402) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 808, 842 |
 
-Prioritätenklasse: 1
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 18.10.1995 |
 
-Datum der Prioritätenklassifizierung: 10.5.1994
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 28.12.1995 |
 
-____________________________________________________________________
+| ALTLAST K16: Raiffeisenstraße 114 – Klagenfurt |
 
-ALTLAST K7: Deponie Roßwiese
+| Bezirk: | Klagenfurt |
 
-____________________________________________________________________
+| Gemeinde: | Klagenfurt |
 
-Bezirk: St. Veit an der Glan
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
 
-Gemeinde: Althofen
+| Grundstücksnummern: | 240/3 |
 
-Katastralgemeinde: Treibach (74017)
+| Art der Altlast: | Altstandort |
 
-Grundstücksnummern: 59
+| Datum der Altlastausweisung: | 20.8.1996 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 3 |
 
-Art der Altlast: Altablagerung
+| Datum der Prioritätenklassifizierung: | 9.6.1999 |
 
-____________________________________________________________________
+| ALTLAST K17: Filterwerk Knecht |
 
-Datum der Altlastausweisung: 10.1.1994
+| Bezirk: | Völkermarkt |
 
-____________________________________________________________________
+| Gemeinde: | Feistritz ob Bleiburg |
 
-Prioritätenklasse: 1
+| Katastralgemeinde: | St. Michael (76017) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 1114, 1123, 1124 |
 
-Datum der Prioritätenklassifizierung: 23.8.1996
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 21.1.1998 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 3 |
 
-ALTLAST K8: ÖMV Tanklager St. Peterstraße
+| Datum der Prioritätenklassifizierung: | 22.3.2002 |
 
-____________________________________________________________________
+| ALTLAST K18: Deponie Hart |
 
-Bezirk: Klagenfurt
+| Bezirk: | Wolfsberg |
 
-Gemeinde: Klagenfurt
+| Gemeinde: | Lavamünd |
 
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
+| Katastralgemeinde: | Lavamünd (77117) |
 
-(72175)
+| Grundstücksnummern: | 51, 52, 53, 58 |
 
-Grundstücksnummern: 869, 1207
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 28.1.1998 |
 
-Art der Altlast: Altstandort
+| Prioritätenklasse: | gesichert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 16.10.2000 |
 
-Datum der Altlastausweisung: 3.3.1994
+| ALTLAST K19: ELAN Tanklager Raiffeisenstraße |
 
-____________________________________________________________________
+| Bezirk: | Klagenfurt |
 
-Prioritätenklasse: saniert
+| Gemeinde: | Klagenfurt |
 
-____________________________________________________________________
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
 
-Datum der Prioritätenklassifizierung: 7.11.2000
+| Grundstücksnummern: | 197/10 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 25.8.2000 |
 
-ALTLAST K9: Deponie Orterlache
+| Prioritätenklasse: | saniert |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-Bezirk: Villach Land
+| ALTLAST K20: Kalkdeponie Brückl I/II |
 
-Gemeinde: Feld am See
+| Bezirk: | St. Veit an der Glan |
 
-Katastralgemeinde: Rauth (75435)
+| Gemeinde: | Brückl |
 
-Grundstücksnummern: 981/5, 981/6
+| Katastralgemeinde: | Brückl (74102) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 618/1, 624/2, 625, 626/3, 627 |
 
-Art der Altlast: Altablagerung
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 20.10.2000 |
 
-Datum der Altlastausweisung: 31.3.1994
+| Prioritätenklasse: | 1 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 12.2.2004 |
 
-Prioritätenklasse: saniert
+| ALTLAST K21: Betriebsdeponie Heraklithwerke Ferndorf |
 
-____________________________________________________________________
+| Bezirk: | Villach Land |
 
-Datum der Prioritätenklassifizierung: 21.12.2000
+| Gemeinde: | Ferndorf |
 
-____________________________________________________________________
+| Katastralgemeinde: | Ferndorf (75202) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 818, 819, 821, 824/2, 824/3, 827/2, 836/1, 836/2, 836/4, 840 |
 
-ALTLAST K10: Schüttbach
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 7.11.2000 |
 
-Bezirk: Spittal an der Drau
+| Prioritätenklasse: | gesichert |
 
-Gemeinde: Baldramsdorf
+| Datum der Prioritätenklassifizierung: | 1.3.2006 |
 
-Katastralgemeinde: Baldramsdorf (73402)
+| ALTLAST K22: Lederfabrik Neuner |
 
-Grundstücksnummern: .151, .225, .226, 1629/1,
+| Bezirk: | Klagenfurt |
 
-1632/1, 1632/4, 1637/1,
+| Gemeinde: | Klagenfurt |
 
-1637/3, 1637/4, 1638/1,
+| Katastralgemeinde: | Klagenfurt (72127) |
 
-1639/1, 1639/2, 1639/3,
+| Grundstücksnummern: | 365/3, 366/5, 366/6, 366/7, 366/9, 370/1, 370/3, 370/4, 383/3, 383/8, 383/9, 383/10, 383/11, 383/12, 462/5, .1795, .2608, .2609, .2610 |
 
-1639/4, 1640, 1642, 1665/5
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 28.11.2000 |
 
-Art der Altlast: Altablagerung
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 14.4.2003 |
 
-Datum der Altlastausweisung: 11.5.1994
+| ALTLAST K23: Pale |
 
-____________________________________________________________________
+| Bezirk: | Wolfsberg |
 
-Prioritätenklasse: 2
+| Gemeinde: | Wolfsberg |
 
-____________________________________________________________________
+| Katastralgemeinde: | St. Stefan (77247) |
 
-Datum der Prioritätenklassifizierung: 6.7.1994
+| Grundstücksnummern: | 11/10, 11/11, 12/7, 12/8, 301/1 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 24.6.2002 |
 
-ALTLAST K11: ECO Wärmetauscher
+| Prioritätenklasse: | 2 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 16.9.2002 |
 
-Bezirk: Hermagor
+| ALTLAST K24: BP-Tanklager Flatschacherstraße |
 
-Gemeinde: Kötschach-Mauthen
+| Bezirk: | Klagenfurt |
 
-Katastralgemeinde: Kötschach (75105)
+| Gemeinde: | Klagenfurt |
 
-Grundstücksnummern: 642/1
+| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 561/5 |
 
-Art der Altlast: Altstandort
+| Art der Altlast: | Altstandort |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 7.2.2003 |
 
-Datum der Altlastausweisung: 5.9.1994
+| Prioritätenklasse: | 3 |
 
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 5.9.2003 |
 
-Prioritätenklasse: saniert
+| ALTLAST K25: Deponie Tschinowitsch |
 
-____________________________________________________________________
+| Bezirk: | Villach |
 
-Datum der Prioritätenklassifizierung: 10.12.2001
+| Gemeinde: | Villach |
 
-____________________________________________________________________
+| Katastralgemeinde: | Maria Gail (75429) |
 
-____________________________________________________________________
+| Grundstücksnummern: | 1288, 1291, 1327, 1328, 1330, 1332, 1333, 1334, 1335, 1336, 1337, 1338/1, 1338/2, 1339, 1341, 1357/1, 1361, 1449/3 |
 
-ALTLAST K12: Philips Haushaltsgerätewerk
+| Art der Altlast: | Altablagerung |
 
-____________________________________________________________________
+| Datum der Altlastausweisung: | 26.11.2003 |
 
-Bezirk: Klagenfurt
+| Prioritätenklasse: | 2 |
 
-Gemeinde: Klagenfurt
+| Datum der Prioritätenklassifizierung: | 12.2.2004 |
 
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
+| ALTLAST K26: Holzimprägnierung Leitgeb |
 
-(72175)
+| Bezirk: | Völkermarkt |
 
-Grundstücksnummern: 941
+| Gemeinde: | Eberndorf |
 
-____________________________________________________________________
+| Katastralgemeinde: | Kühnsdorf (76108) |
 
-Art der Altlast: Altstandort
+| Grundstücksnummern: | .327, .328, 627, 628/2, 629/1, 629/3-4, 630, 631, 1195, 1196 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-Datum der Altlastausweisung: 27.6.1994
+| Datum der Altlastausweisung: | 15.9.2007 |
 
-____________________________________________________________________
+| Prioritätenklasse: | 2 |
 
-Prioritätenklasse: 2
+| Datum der Prioritätenklassifizierung: | 15.9.2007 |
 
-____________________________________________________________________
+| ALTLAST K27: Katz Klumpp |
 
-Datum der Prioritätenklassifizierung: 22.3.2002
+| Bezirk: | Villach-Land |
 
-____________________________________________________________________
+| Gemeinde: | Finkenstein am Faaker See |
 
-____________________________________________________________________
+| Katastralgemeinde: | Fürnitz (75413) |
 
-ALTLAST K13: ÖCW Weißenstein
+| Grundstücksnummern: | 96, 98/1, 111/1, 103/1, .239, .240, 256 |
 
-____________________________________________________________________
+| Art der Altlast: | Altstandort |
 
-Bezirk: Villach Land
+| Datum der Altlastausweisung: | 10.4.2009 |
 
-Gemeinde: Weißenstein
+| Prioritätenklasse: | 2 |
 
-Katastralgemeinde: Weißenstein (75217)
-
-Grundstücksnummern: 1016/4
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 5.1.1995
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 2.2.2000
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K14: Tauerngold
-
-____________________________________________________________________
-
-Bezirk: Feldkirchen
-
-Gemeinde: Glanegg
-
-Katastralgemeinde: Glanegg (72309)
-
-Grundstücksnummern: 254/4
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 4.5.1995
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 14.12.2001
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K15: BBU Schlackendeponie neu
-
-____________________________________________________________________
-
-Bezirk: Villach Land
-
-Gemeinde: Arnoldstein
-
-Katastralgemeinde: Arnoldstein (75402)
-
-Grundstücksnummern: 808, 842
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 18.10.1995
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 28.12.1995
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K16: Raiffeisenstraße 114 - Klagenfurt
-
-____________________________________________________________________
-
-Bezirk: Klagenfurt
-
-Gemeinde: Klagenfurt
-
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
-
-(72175)
-
-Grundstücksnummern: 240/3
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 20.8.1996
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 9.6.1999
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K17: Filterwerk Knecht
-
-____________________________________________________________________
-
-Bezirk: Völkermarkt
-
-Gemeinde: Feistritz ob Bleiburg
-
-Katastralgemeinde: St. Michael (76017)
-
-Grundstücksnummern: 1114, 1123, 1124
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 21.1.1998
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 22.3.2002
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K18: Deponie Hart
-
-____________________________________________________________________
-
-Bezirk: Wolfsberg
-
-Gemeinde: Lavamünd
-
-Katastralgemeinde: Lavamünd (77117)
-
-Grundstücksnummern: 51, 52, 53, 58
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 28.1.1998
-
-____________________________________________________________________
-
-Prioritätenklasse: gesichert
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 16.10.2000
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K19: ELAN Tanklager Raiffeisenstraße
-
-____________________________________________________________________
-
-Bezirk: Klagenfurt
-
-Gemeinde: Klagenfurt
-
-Katastralgemeinde: St. Ruprecht bei Klagenfurt (72175)
-
-Grundstücksnummern: 197/10
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 25.8.2000
-
-____________________________________________________________________
-
-Prioritätenklasse: saniert
-
-____________________________________________________________________
-
-Datum der
-
-Prioritätenklassifizierung: 1.6.2005
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K20: Kalkdeponie Brückl I/II
-
-____________________________________________________________________
-
-Bezirk: St. Veit an der Glan
-
-Gemeinde: Brückl
-
-Katastralgemeinde: Brückl (74102)
-
-Grundstücksnummern: 618/1, 624/2, 625, 626/3, 627
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 20.10.2000
-
-____________________________________________________________________
-
-Prioritätenklasse: 1
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 12.2.2004
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K21: Betriebsdeponie Heraklithwerke Ferndorf
-
-____________________________________________________________________
-
-Bezirk: Villach Land
-
-Gemeinde: Ferndorf
-
-Katastralgemeinde: Ferndorf (75202)
-
-Grundstücksnummern: 818, 819, 821, 824/2, 824/3, 827/2,
-
-836/1, 836/2, 836/4, 840
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 7.11.2000
-
-____________________________________________________________________
-
-Prioritätenklasse: gesichert
-
-____________________________________________________________________
-
-Datum der
-
-Prioritätenklassifizierung: 1.3.2006
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K22: Lederfabrik Neuner
-
-____________________________________________________________________
-
-Bezirk: Klagenfurt
-
-Gemeinde: Klagenfurt
-
-Katastralgemeinde: Klagenfurt (72127)
-
-Grundstücksnummern: 365/3, 366/5, 366/6, 366/7,
-
-366/9, 370/1, 370/3, 370/4,
-
-383/3, 383/8, 383/9, 383/10,
-
-383/11, 383/12, 462/5, .1795,
-
-.2608, .2609, .2610
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 28.11.2000
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 14.4.2003
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K23: Pale
-
-____________________________________________________________________
-
-Bezirk: Wolfsberg
-
-Gemeinde: Wolfsberg
-
-Katastralgemeinde: St. Stefan (77247)
-
-Grundstücksnummern: 11/10, 11/11, 12/7, 12/8,
-
-301/1
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 24.6.2002
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 16.9.2002
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K24: BP-Tanklager Flatschacherstraße
-
-____________________________________________________________________
-
-Bezirk: Klagenfurt
-
-Gemeinde: Klagenfurt
-
-Katastralgemeinde: St. Ruprecht bei Klagenfurt
-
-(72175)
-
-Grundstücksnummern: 561/5
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 7.2.2003
-
-____________________________________________________________________
-
-Prioritätenklasse: 3
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 5.9.2003
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K25: Deponie Tschinowitsch
-
-____________________________________________________________________
-
-Bezirk: Villach
-
-Gemeinde: Villach
-
-Katastralgemeinde: Maria Gail (75429)
-
-Grundstücksnummern: 1288, 1291, 1327, 1328, 1330,
-
-1332, 1333, 1334, 1335, 1336,
-
-1337, 1338/1, 1338/2, 1339,
-
-1341, 1357/1, 1361, 1449/3
-
-____________________________________________________________________
-
-Art der Altlast: Altablagerung
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 26.11.2003
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 12.2.2004
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-ALTLAST K26: Holzimprägnierung Leitgeb
-
-____________________________________________________________________
-
-Bezirk: Völkermarkt
-
-Gemeinde: Eberndorf
-
-Katastralgemeinde: Kühnsdorf (76108)
-
-Grundstücksnummern: .327, .328, 627, 628/2, 629/1,
-
-629/3-4, 630, 631, 1195, 1196
-
-____________________________________________________________________
-
-Art der Altlast: Altstandort
-
-____________________________________________________________________
-
-Datum der Altlastausweisung: 15.9.2007
-
-____________________________________________________________________
-
-Prioritätenklasse: 2
-
-____________________________________________________________________
-
-Datum der Prioritätenklassifizierung: 15.9.2007
-
-____________________________________________________________________
+| Datum der Prioritätenklassifizierung: | 10.4.2009 |
