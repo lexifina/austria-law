@@ -1,273 +1,157 @@
-Anlage
+### Anlage
 
-Erhebungsgegenstände und -merkmale gemäß § 4
+### Erhebungsgegenstände und -merkmale gemäß § 4
 
-1. Identifikationsmerkmale:
+- 1. Identifikationsmerkmale:
 
-1.1 Name;
+  - 1.1 Name;
 
-1.2 Adresse;
+  - 1.2 Adresse;
 
-1.3 Kennzahl;
+  - 1.3 Kennzahl;
 
-1.4 Firmenbuchnummer;
+  - 1.4 Firmenbuchnummer;
 
-1.5 Dienstgeberkontonummer inklusive Versicherungsträger;
+  - 1.5 Dienstgeberkontonummer inklusive Versicherungsträger;
 
-1.6 Hauptwirtschaftstätigkeit;
+  - 1.6 Hauptwirtschaftstätigkeit;
 
-1.7 Berichtszeitraum.
+  - 1.7 Berichtszeitraum.
 
-2. Unselbständig Beschäftigte im Durchschnitt des
+- 2. Unselbständig Beschäftigte im Durchschnitt des Berichtszeitraumes:
 
-Berichtszeitraumes:
+  - 2.1 Zahl der unselbständig Beschäftigten insgesamt;
 
-2.1 Zahl der unselbständig Beschäftigten insgesamt;
+  - 2.2 Zahl der Vollzeitbeschäftigten (ohne 2.5);
 
-2.2 Zahl der Vollzeitbeschäftigten (ohne 2.5), getrennt nach Arbeitern und Angestellten;
+  - 2.3 Zahl der Teilzeitbeschäftigten (ohne 2.5);
 
-2.3 Zahl der Teilzeitbeschäftigten (ohne 2.5), getrennt nach Arbeitern und Angestellten;
+  - 2.4 Zahl der Teilzeitbeschäftigten in Vollzeiteinheiten;
 
-2.4 Zahl der Teilzeitbeschäftigten in Vollzeiteinheiten, getrennt nach Arbeitern und Angestellten;
+  - 2.5 Zahl der Auszubildenden insgesamt:
 
-2.5 Zahl der Auszubildenden insgesamt:
+    - 2.5.1 Zahl der Lehrlinge;
 
-2.5.1 Zahl der Lehrlinge, getrennt nach kaufmännischen und gewerblichen Lehrlingen;
+    - 2.5.2 Zahl der sonstigen Auszubildenden;
 
-2.5.2 Zahl der sonstigen Auszubildenden, getrennt nach Arbeitern und Angestellten;
+  - 2.6 Zahl der teilzeitbeschäftigten Auszubildenden in Vollzeiteinheiten.
 
-2.6 Zahl der teilzeitbeschäftigten Auszubildenden in Vollzeiteinheiten.
+- 3. Arbeitsvolumen im Berichtszeitraum:
 
-3. Arbeitsvolumen im Berichtszeitraum:
+  - 3.1 Zahl der geleisteten Stunden insgesamt:
 
-3.1 Zahl der geleisteten Stunden insgesamt:
+    - 3.1.1 Zahl der geleisteten Stunden von Vollzeitbeschäftigten (ohne 3.1.3);
 
-3.1.1 Zahl der geleisteten Stunden von
+    - 3.1.2 Zahl der geleisteten Stunden von Teilzeitbeschäftigten (ohne 3.1.3);
 
-Vollzeitbeschäftigten (ohne 3.1.3), getrennt nach
+    - 3.1.3 Zahl der geleisteten Stunden von Auszubildenden;
 
-Arbeitern und Angestellten;
+  - 3.2 Zahl der bezahlten Stunden insgesamt:
 
-3.1.2 Zahl der geleisteten Stunden von
+    - 3.2.1 Zahl der bezahlten Stunden von Vollzeitbeschäftigten (ohne 3.2.3);
 
-Teilzeitbeschäftigten (ohne 3.1.3), getrennt nach
+    - 3.2.2 Zahl der bezahlten Stunden von Teilzeitbeschäftigten (ohne 3.2.3);
 
-Arbeitern und Angestellten;
+    - 3.2.3 Zahl der bezahlten Stunden von Auszubildenden;
 
-3.1.3 Zahl der geleisteten Stunden von Auszubildenden,
+  - 3.3 Wochenarbeitszeit und -tage, Arbeitsstunden und Ausfalltage:
 
-getrennt nach Arbeitern und Angestellten;
+    - 3.3.1 Durchschnittliche Wochenarbeitszeit:
 
-3.2 Zahl der bezahlten Stunden insgesamt:
+      - 3.3.1.1 Durchschnittliche Wochenarbeitszeit von Vollzeitbeschäftigten (ohne 3.3.1.3);
 
-3.2.1 Zahl der bezahlten Stunden von
+      - 3.3.1.2 Durchschnittliche Wochenarbeitszeit von Teilzeitbeschäftigten (ohne 3.3.1.3);
 
-Vollzeitbeschäftigten (ohne 3.2.3), getrennt nach
+      - 3.3.1.3 Durchschnittliche Wochenarbeitszeit von Auszubildenden;
 
-Arbeitern und Angestellten;
+    - 3.3.2 Durchschnittliche Zahl der Wochenarbeitstage:
 
-3.2.2 Zahl der bezahlten Stunden von
+      - 3.3.2.1 Durchschnittliche Zahl der Wochenarbeitstage von Vollzeitbeschäftigten (ohne 3.3.2.3);
 
-Teilzeitbeschäftigten (ohne 3.2.3), getrennt nach
+      - 3.3.2.2 Durchschnittliche Zahl der Wochenarbeitstage von Teilzeitbeschäftigten (ohne 3.3.2.3);
 
-Arbeitern und Angestellten;
+      - 3.3.2.3 Durchschnittliche Zahl der Wochenarbeitstage von Auszubildenden;
 
-3.2.3 Zahl der bezahlten Stunden von Auszubildenden,
+    - 3.3.3 Jährliche Zahl der bezahlten Mehr- und Überstunden insgesamt:
 
-getrennt nach Arbeitern und Angestellten;
+      - 3.3.3.1 Jährliche Zahl der bezahlten Mehr- und Überstunden von Vollzeitbeschäftigten (ohne 3.3.3.3);
 
-3.3 Wochenarbeitszeit und -tage, Arbeitsstunden und
+      - 3.3.3.2 Jährliche Zahl der bezahlten Mehr- und Überstunden von Teilzeitbeschäftigten (ohne 3.3.3.3);
 
-Ausfalltage:
+      - 3.3.3.3 Jährliche Zahl der bezahlten Mehr- und Überstunden von Auszubildenden;
 
-3.3.1 Durchschnittliche Wochenarbeitszeit:
+      - 3.3.4 Jährliche Zahl der unbezahlten Stunden insgesamt:
 
-3.3.1.1 Durchschnittliche Wochenarbeitszeit von
+      - 3.3.4.1 Jährliche Zahl der unbezahlten Stunden von Vollzeitbeschäftigten (ohne 3.3.4.3);
 
-Vollzeitbeschäftigten (ohne 3.3.1.3),
+      - 3.3.4.2 Jährliche Zahl der unbezahlten Stunden von Teilzeitbeschäftigten (ohne 3.3.4.3);
 
-getrennt nach Arbeitern und Angestellten;
+      - 3.3.4.3 Jährliche Zahl der unbezahlten Stunden von Auszubildenden;
 
-3.3.1.2 Durchschnittliche Wochenarbeitszeit von
+    - 3.3.5 Jährliche Zahl der Ausfalltage insgesamt:
 
-Teilzeitbeschäftigten (ohne 3.3.1.3),
+      - 3.3.5.1 Jährliche Zahl der Krankenstands- und Kuraufenthaltstage;
 
-getrennt nach Arbeitern und Angestellten;
+      - 3.3.5.2 Jährliche Zahl der Urlaubstage;
 
-3.3.1.3 Durchschnittliche Wochenarbeitszeit von
+      - 3.3.5.3 Jährliche Zahl der Berufsschul- und sonstigen Ausbildungstage der Auszubildenden;
 
-Auszubildenden, getrennt nach Arbeitern
+      - 3.3.5.4 Jährliche Zahl der sonstigen Fehltage.
 
-und Angestellten;
+- 4. Arbeitskosten im Berichtszeitraum:
 
-3.3.2 Durchschnittliche Zahl der Wochenarbeitstage:
+  - 4.1 Arbeitskosten ohne jene für Lehrlinge und sonstige Auszubildende:
 
-3.3.2.1 Durchschnittliche Zahl der
+    - 4.1.1 Summe der Bruttoentgelte (ohne 4.1.4):
 
-Wochenarbeitstage von
+      - 4.1.1.1 Darunter: Nicht mit den laufenden Bezügen ausbezahlte sonstige Bezüge (ohne 4.1.4);
 
-Vollzeitbeschäftigten (ohne 3.3.2.3),
+      - 4.1.1.2 Darunter: Entgeltfortzahlungen bei Krankheit;
 
-getrennt nach Arbeitern und Angestellten;
+      - 4.1.1.3 Darunter: Entgelte für sonstige Ausfallstunden;
 
-3.3.2.2 Durchschnittliche Zahl der
+      - 4.1.1.4 Darunter: Entgeltfortzahlungen bei Kurzarbeit;
 
-Wochenarbeitstage von
+      - 4.1.1.5 Darunter: Bezüge für Beamte des Bundes, der Länder und Gemeinden;
 
-Teilzeitbeschäftigten (ohne 3.3.2.3),
+    - 4.1.2 Summe der Leistungen zur Vermögensbildung;
 
-getrennt nach Arbeitern und Angestellten;
+    - 4.1.3 Summe der Sachbezüge:
 
-3.3.2.3 Durchschnittliche Zahl der
+      - 4.1.3.1 Darunter: Dienst(Firmen-)wohnungen;
 
-Wochenarbeitstage von Auszubildenden,
+      - 4.1.3.2 Darunter: Dienst(Firmen-)kraftfahrzeuge;
 
-getrennt nach Arbeitern und Angestellten;
+    - 4.1.4 Summe der Bezüge, die bei Beendigung des Arbeitsverhältnisses anfallen:
 
-3.3.3 Jährliche Zahl der bezahlten Mehr- und Überstunden
+      - 4.1.4.1 Gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
 
-insgesamt:
+      - 4.1.4.2 Nicht gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
 
-3.3.3.1 Jährliche Zahl der bezahlten Mehr- und
+    - 4.1.5. Summe der tatsächlichen Arbeitgeber-Sozialbeiträge:
 
-Überstunden von Vollzeitbeschäftigten
+      - 4.1.5.1 Gesetzliche Sozialbeiträge (ohne 4.1.5.2);
 
-(ohne 3.3.3.3), getrennt nach Arbeitern
+      - 4.1.5.2 Dienstgeberbeitrag zum Familienlastenausgleichsfonds (DB zum FLAF) inklusive Zuschlag zum Dienstgeberbeitrag (DZ);
 
-und Angestellten;
+      - 4.1.5.3 Kollektivvertragliche, vertragliche und freiwillige Sozialbeiträge;
 
-3.3.3.2 Jährliche Zahl der bezahlten Mehr- und
+    - 4.1.6 Summe der sonstigen unterstellten Arbeitgeber-Sozialbeiträge bzw. –aufwendungen;
 
-Überstunden von Teilzeitbeschäftigten
+  - 4.2 Arbeitskosten für Lehrlinge und sonstige Auszubildende:
 
-(ohne 3.3.3.3), getrennt nach Arbeitern
+    - 4.2.1 Summe aus: Bruttoentgelte (analog 4.1.1), Leistungen zur Vermögensbildung (analog 4.1.2), Sachbezüge (analog 4.1.3) und die nicht gesetzlich oder kollektivvertraglich geregelten Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.2);
 
-und Angestellten;
+    - 4.2.2 Summe aus: Arbeitgeber-Sozialbeiträge und -Sozialaufwendungen (analog 4.1.5 und 4.1.6) sowie gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.1);
 
-3.3.3.3 Jährliche Zahl der bezahlten Mehr- und
+  - 4.3 Arbeitskosten für alle unselbständig Beschäftigten:
 
-Überstunden von Auszubildenden, getrennt
+    - 4.3.1 Berufliche Aus- und Weiterbildung;
 
-nach Arbeitern und Angestellten;
+    - 4.3.2. Kommunalsteuern;
 
-3.3.4 Jährliche Zahl der unbezahlten Stunden insgesamt:
+    - 4.3.3 Sonstige Steuern und Abgaben;
 
-3.3.4.1 Jährliche Zahl der unbezahlten Stunden von
+    - 4.3.4 Sonstige Aufwendungen;
 
-Vollzeitbeschäftigten (ohne 3.3.4.3),
-
-getrennt nach Arbeitern und Angestellten;
-
-3.3.4.2 Jährliche Zahl der unbezahlten Stunden von
-
-Teilzeitbeschäftigten (ohne 3.3.4.3),
-
-getrennt nach Arbeitern und Angestellten;
-
-3.3.4.3 Jährliche Zahl der unbezahlten Stunden von
-
-Auszubildenden, getrennt nach Arbeitern
-
-und Angestellten;
-
-3.3.5 Jährliche Zahl der Ausfalltage insgesamt:
-
-3.3.5.1 Jährliche Zahl der Krankenstands- und
-
-Kuraufenthaltstage, getrennt nach
-
-Arbeitern und Angestellten;
-
-3.3.5.2 Jährliche Zahl der Urlaubstage, getrennt
-
-nach Arbeitern und Angestellten;
-
-3.3.5.3 Jährliche Zahl der Berufsschul- und
-
-sonstigen Ausbildungstage der
-
-Auszubildenden, getrennt nach Arbeitern
-
-und Angestellten;
-
-3.3.5.4 Jährliche Zahl der sonstigen Fehltage,
-
-getrennt nach Arbeitern und Angestellten.
-
-4. Arbeitskosten im Berichtszeitraum:
-
-4.1 Arbeitskosten ohne jene für Lehrlinge und sonstige Auszubildende:
-
-4.1.1 Summe der Bruttoentgelte (ohne 4.1.4), getrennt nach Arbeitern und Angestellten:
-
-4.1.1.1 Darunter: Nicht mit den laufenden Bezügen
-
-ausbezahlte sonstige Bezüge (ohne 4.1.4),
-
-getrennt nach Arbeitern und Angestellten;
-
-4.1.1.2 Darunter: Entgeltfortzahlungen bei
-
-Krankheit, getrennt nach Arbeitern und Angestellten;
-
-4.1.1.3 Darunter: Entgelte für sonstige
-
-Ausfallstunden, getrennt nach Arbeitern
-
-und Angestellten;
-
-4.1.1.4 Darunter: Entgeltfortzahlungen bei
-
-Kurzarbeit;
-
-4.1.1.5 Darunter: Bezüge für Beamte des Bundes,
-
-der Länder und Gemeinden;
-
-4.1.2 Summe der Leistungen zur Vermögensbildung;
-
-4.1.3 Summe der Sachbezüge:
-
-4.1.3.1 Darunter: Dienst(Firmen-)wohnungen;
-
-4.1.3.2 Darunter: Dienst(Firmen-)kraftfahrzeuge;
-
-4.1.4 Summe der Bezüge, die bei Beendigung des Arbeitsverhältnisses anfallen:
-
-4.1.4.1 Gesetzlich oder kollektivvertraglich
-
-geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
-
-4.1.4.2 Nicht gesetzlich oder kollektivvertraglich
-
-geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
-
-4.1.5 Summe der tatsächlichen Arbeitgeber-Sozialbeiträge:
-
-4.1.5.1 Gesetzliche Sozialbeiträge, getrennt nach
-
-Arbeitern und Angestellten;
-
-4.1.5.2 Kollektivvertragliche, vertragliche und
-
-freiwillige Sozialbeiträge, getrennt nach
-
-Arbeitern und Angestellten;
-
-4.1.6 Summe der sonstigen unterstellten Arbeitgeber-Sozialbeiträge bzw. –aufwendungen;
-
-4.2 Arbeitskosten für Lehrlinge und sonstige Auszubildende:
-
-4.2.1 Summe aus: Bruttoentgelte (analog 4.1.1), Leistungen zur Vermögensbildung (analog 4.1.2), Sachbezüge (analog 4.1.3) und die nicht gesetzlich oder kollektivvertraglich geregelten Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.2);
-
-4.2.2 Summe aus: Arbeitgeber-Sozialbeiträge und -Sozialaufwendungen (analog 4.1.5 und 4.1.6) sowie gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.1);
-
-4.3 Arbeitskosten für alle unselbständig Beschäftigten:
-
-4.3.1 Berufliche Aus- und Weiterbildung, getrennt nach Arbeitern und Angestellten;
-
-4.3.2 Steuern und Abgaben;
-
-4.3.3 Sonstige Aufwendungen, getrennt nach Arbeitern und Angestellten.
-
-4.4 Lohnkostenbezogene Zuschüsse.
+  - 4.4 Lohnkostenbezogene Zuschüsse.
