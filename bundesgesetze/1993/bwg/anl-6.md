@@ -2,7 +2,7 @@ Anlage 2
 
 -------------------------
 
-zu Artikel I § 43, Teil 2
+zu ArtikelI §43, Teil 2
 
 Gliederung der Gewinn- und Verlustrechnung
 
@@ -67,6 +67,8 @@ darunter:
 ---------------------------------------------------------------------
 
 III. BETRIEBSAUFWENDUNGEN
+
+darunter: fixe Gemeinkosten
 
 IV. BETRIEBSERGEBNIS
 
