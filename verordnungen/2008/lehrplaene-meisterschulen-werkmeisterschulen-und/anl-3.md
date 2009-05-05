@@ -1,164 +1,102 @@
-Anlage C
+### Anlage C
 
-LEHRPLAN DER BAUHANDWERKERSCHULE
+## LEHRPLAN DER BAUHANDWERKERSCHULE
 
-I. STUNDENTAFEL *1)
+## I. STUNDENTAFEL 1
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+### (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
-Unterrichtsgegenstände)
+| A. | Pflichtgegenstände | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
 
-____________________________________________________________________
+| 1. | 2. | 3. |
 
-Jahresstunden Lehrver-
+| 1. | Religion | 13 | 13 | 13 | 39 | (III) |
 
-A. Pflichtgegenstände Klasse pflichtungs-
+| 2. | Deutsch und Kommunikation | 39 | 26 | 26 | 91 | (I) |
 
-1. 2. 3. Summe gruppe
+| 3. | Wirtschaft und Recht | 26 | 26 | – | 52 | III |
 
-____________________________________________________________________
+| 4. | Angewandte Mathematik | 78 | 78 | – | 156 | I |
 
-1. Religion 13 13 13 39 (III)
+| 5. | Naturwissenschaftliche Grundlagen | 78 | – | – | 78 | II |
 
-2. Deutsch und
+| 6. | Angewandte darstellende Geometrie | 39 | 39 | – | 78 | I |
 
-Kommunikation 39 26 26 91 (I)
+| 7. | Angewandte Informatik | 26 | 26 | – | 52 | I |
 
-3. Wirtschaft und Recht 26 26 - 52 III
+| 8. | Mitarbeiterführung und –ausbildung | – | – | 65 | 65 | III |
 
-4. Angewandte Mathematik 78 78 - 156 I
+| 9. | Baukonstruktion | 78 | 78 | 78 | 234 | I |
 
-5. Naturwissenschaftliche
+| 10. | Statik | – | 52 | 52 | 104 | I |
 
-Grundlagen 78 - - 78 II
+| 11. | Baubetrieb | 39 | 39 | 26 | 104 | I |
 
-6. Angewandte darstellende
+| 12. | Konstruktionsübungen | 65 | 65 | 52 | 182 | II |
 
-Geometrie 39 39 - 78 I
+| Pflichtgegenstände der Ausbildungszweige (siehe A.1 bis A.3) | 104 | 143 | 273 | 520 |
 
-7. Angewandte Informatik 26 26 - 52 I
+| Gesamtstundenzahl | 585 | 585 | 585 | 1755 |
 
-8. Mitarbeiterführung und
+| A.1. | Pflichtgegenstände des Ausbildungszweiges für Maurer | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
 
-–ausbildung - - 65 65 III
+| 1. | 2. | 3. |
 
-9. Baukonstruktion 78 78 78 234 I
+| 1.1 | Stahl-, Stahlbeton- und Holzbau | – | 52 | 65 | 117 | I |
 
-10. Statik - 52 52 104 I
+| 1.2 | Technischer Ausbau | 39 | 26 | 65 | 130 | I |
 
-11. Baubetrieb 39 39 26 104 I
+| 1.3 | Vermessungswesen 2 | – | 26 | 39 | 65 | I |
 
-12. Konstruktionsübungen 65 65 52 182 II
+| 1.4 | Entwurfzeichnen | – | – | 104 | 104 | I |
 
-Pflichtgegenstände der
+| 1.5 | Laboratorium | – | 39 | – | 39 | I |
 
-Ausbildungszweige
+| 1.6 | Bautechnisches Praktikum und Produktionstechnik | 65 | – | – | 65 | IV |
 
-(siehe A.1 bis A.3) 104 143 273 520
+| A.2. | Pflichtgegenstände des Ausbildungszweiges für Zimmerer | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
 
-____________________________________________________________________
+| 1. | 2. | 3. |
 
-Gesamtstundenzahl 585 585 585 1755
+| 2.1 | Holzbau | 39 | 52 | 91 | 182 | I |
 
-____________________________________________________________________
+| 2.2 | Technischer Ausbau | – | 26 | 39 | 65 | I |
 
-Jahresstunden Lehrver-
+| 2.3 | Vermessungwesen 2 | – | – | 39 | 39 | I |
 
-A.1. Pflichtgegenstände des Klasse pflichtungs-
+| 2.4 | Entwurfzeichnen | – | – | 104 | 104 | I |
 
-Ausbildungszweiges für 1. 2. 3. Summe gruppe
+| 2.5 | Bautechnisches Praktikum und Produktionstechnik | 65 | 65 | – | 130 | IV |
 
-Maurer
+| A.3. | Pflichtgegenstände des Ausbildungszweiges für Steinmetze | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
 
-____________________________________________________________________
+| 1. | 2. | 3. |
 
-1.1 Stahl-, Stahlbeton- und
+| 3.1 | Steinbau | 39 | 52 | 130 | 221 | I |
 
-Holzbau - 52 65 117 I
+| 3.2 | Technologie | – | 39 | 39 | 78 | I |
 
-1.2 Technischer Ausbau 39 26 65 130 I
+| 3.3 | Restaurieren und Modellieren | – | 26 | 52 | 78 | Va |
 
-1.3 Vermessungswesen *2) - 26 39 65 I
+| 3.4 | Stilkunde und Schrift | – | 26 | 52 | 78 | IVb |
 
-1.4 Entwurfzeichnen - - 104 104 I
+| 3.5 | Bautechnisches Praktikum und Produktionstechnik | 65 | – | – | 65 | IV |
 
-1.5 Laboratorium - 39 - 39 I
+| B. | Freigegenstände | Jahresstunden Klasse | Summe | Lehrver-pflichtungs-gruppe |
 
-1.6 Bautechnisches Praktikum
+| 1. | 2. | 3. |
 
-und Produktionstechnik 65 - - 65 IV
+| Englisch | 26 | 26 | 26 | 78 | (I) |
 
-____________________________________________________________________
+| Zweitsprache Deutsch | 26 | – | – | 26 | I |
 
-Jahresstunden Lehrver-
+| CAD | 26 | – | – | 26 | I |
 
-A.2. Pflichtgegenstände des Klasse pflichtungs-
+1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt III abgewichen werden.
 
-Ausbildungszweiges für 1. 2. 3. Summe gruppe
+2 Mit Übungen im Ausmaß von 13 Jahresstunden in der 3. Klasse.
 
-Zimmerer
-
-____________________________________________________________________
-
-2.1 Holzbau 39 52 91 182 I
-
-2.2 Technischer Ausbau - 26 39 65 I
-
-2.3 Vermessungwesen *2) - - 39 39 I
-
-2.4 Entwurfzeichnen - - 104 104 I
-
-2.5 Bautechnisches Praktikum
-
-und Produktionstechnik 65 65 - 130 IV
-
-____________________________________________________________________
-
-Jahresstunden Lehrver-
-
-A.3. Pflichtgegenstände des Klasse pflichtungs-
-
-Ausbildungszweiges für 1. 2. 3. Summe gruppe
-
-Steinmetze
-
-____________________________________________________________________
-
-3.1 Steinbau 39 52 130 221 I
-
-3.2 Technologie - 39 39 78 I
-
-3.3 Restaurieren und
-
-Modellieren - 26 52 78 Va
-
-3.4 Stilkunde und Schrift - 26 52 78 IVb
-
-3.5 Bautechnisches Praktikum
-
-und Produktionstechnik 65 - - 65 IV
-
-____________________________________________________________________
-
-Jahresstunden Lehrver-
-
-B. Freigegenstände Klasse pflichtungs-
-
-1. 2. 3. Summe gruppe
-
-____________________________________________________________________
-
-Englisch 26 26 26 78 (I)
-
-Zweitsprache Deutsch 26 - - 26 I
-
-CAD 26 - - 26 I
-
-____________________________________________________________________
-
-*1) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt III abgewichen werden. *2) Mit Übungen im Ausmaß von 13 Jahresstunden in der 3. Klasse.
-
-II. ALLGEMEINES BILDUNGSZIEL
+### II. ALLGEMEINES BILDUNGSZIEL
 
 Die Bauhandwerkerschule hat im Sinne des § 59 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes der Erweiterung der Fachbildung von Personen mit abgeschlossener Berufsausbildung zu dienen, um sie zur Ausübung einer gehobenen Tätigkeit auf dem Gebiet des Bauwesens zu befähigen.
 
@@ -166,17 +104,17 @@ Die Absolventinnen und Absolventen sollen auf Grund ihrer Qualifikationen befäh
 
 Sie sollen
 
-- - Aufgaben in der Planung, Organisation und Kontrolle auf ihrem Fachgebiet selbstständig bewältigen können;
+- – Aufgaben in der Planung, Organisation und Kontrolle auf ihrem Fachgebiet selbstständig bewältigen können;
 
-- - Lehrlinge ausbilden und Mitarbeiter im Sinne moderner Managementmethoden führen und fördern können;
+- – Lehrlinge ausbilden und Mitarbeiter im Sinne moderner Managementmethoden führen und fördern können;
 
-- - Kostenbewusstsein besitzen und zeitgemäße Maßnahmen des Umweltschutzes sowie der Sicherheit und Gesundheit am Arbeitsplatz kennen;
+- – Kostenbewusstsein besitzen und zeitgemäße Maßnahmen des Umweltschutzes sowie der Sicherheit und Gesundheit am Arbeitsplatz kennen;
 
-- - die Fähigkeit besitzen, sich selbstständig im Fachgebiet und im betrieblichen Umfeld weiterzubilden und dadurch erworbenes Wissen ständig zu aktualisieren;
+- – die Fähigkeit besitzen, sich selbstständig im Fachgebiet und im betrieblichen Umfeld weiterzubilden und dadurch erworbenes Wissen ständig zu aktualisieren;
 
-- - kommunikativ und sozial berufliche Situationen bewältigen können;
+- – kommunikativ und sozial berufliche Situationen bewältigen können;
 
-- - interkulturelle Kompetenzen erwerben und in der Lage sein, sich mit ethischen und moralischen Werten sowie mit der religiösen Dimension des Lebens auseinanderzusetzen.
+- – interkulturelle Kompetenzen erwerben und in der Lage sein, sich mit ethischen und moralischen Werten sowie mit der religiösen Dimension des Lebens auseinanderzusetzen.
 
 Ziel der Ausbildung:
 
@@ -184,129 +122,125 @@ Die Bauhandwerkerschule für Maurer, Zimmerer und Steinmetze ist eine schwerpunk
 
 Die Ausbildung verfolgt primär das Ziel,
 
-- - die für den Beruf erforderliche Anwendungssicherheit durch praktische Arbeiten in Konstruktion und praxisbezogenen Projektarbeiten zu erreichen,
+- – die für den Beruf erforderliche Anwendungssicherheit durch praktische Arbeiten in Konstruktion und praxisbezogenen Projektarbeiten zu erreichen,
 
-- - ein ausreichendes Verständnis über Konstruktion sowie Ausführung und Ausstattung von Bauwerken sicher zu stellen,
+- – ein ausreichendes Verständnis über Konstruktion sowie Ausführung und Ausstattung von Bauwerken sicher zu stellen,
 
-- - eine angemessene allgemeine und betriebswirtschaftliche Bildung zu vermitteln.
+- – eine angemessene allgemeine und betriebswirtschaftliche Bildung zu vermitteln.
 
-Fachliche Kernkompetenzen:
+### Fachliche Kernkompetenzen:
 
 Die Absolventinnen und Absolventen der Bauhandwerkerschule verfügen über folgende technische Kompetenzen:
 
-- - Mitwirkung in der Planung, Konstruktion von Details sowie in der Bauausführung von Bauvorhaben,
+- – Mitwirkung in der Planung, Konstruktion von Details sowie in der Bauausführung von Bauvorhaben,
 
-- - ökologische und ökonomische Materialauswahl und Produktionsvorbereitung,
+- – ökologische und ökonomische Materialauswahl und Produktionsvorbereitung,
 
-- - Überwachung der Bauausführung und Baudurchführung,
+- – Überwachung der Bauausführung und Baudurchführung,
 
-- - Koordination der am Bau beteiligten Gewerbe einschließlich Qualitätssicherung,
+- – Koordination der am Bau beteiligten Gewerbe einschließlich Qualitätssicherung,
 
-- - Anwendung einschlägiger Bausoftware (einschließlich einfacher CAD-Anwendungen) und Vermessungsgeräte),
+- – Anwendung einschlägiger Bausoftware (einschließlich einfacher CAD-Anwendungen) und Vermessungsgeräte),
 
-- - Kenntnis der einschlägigen Vorschriften und Verfahren.
+- – Kenntnis der einschlägigen Vorschriften und Verfahren.
 
-Fachübergreifenden Kernkompetenzen:
+### Fachübergreifenden Kernkompetenzen:
 
 Im Bereich der persönlichen und sozialen Kompetenzen sollen die Absolventinnen und Absolventen der Bauhandwerkerschule insbesondere befähigt werden,
 
-- - praktische Aufgaben genau und systematisch nach technischen Vorgaben norm- und gesetzeskonform auszuführen,
+- – praktische Aufgaben genau und systematisch nach technischen Vorgaben norm- und gesetzeskonform auszuführen,
 
-- - Arbeitsaufträge sowohl eigenständig als auch im Team mit anderen Fachleuten zu erledigen,
+- – Arbeitsaufträge sowohl eigenständig als auch im Team mit anderen Fachleuten zu erledigen,
 
-- - sich in den für die Fachrichtung relevanten Bereichen selbstständig weiterzubilden,
+- – sich in den für die Fachrichtung relevanten Bereichen selbstständig weiterzubilden,
 
-- - Lehrlinge auszubilden sowie
+- – Lehrlinge auszubilden sowie
 
-- - mit Kunden und Lieferanten zu kommunizieren, relevante Dokumentationen zu verfassen, Beschreibungen und Fachliteratur zu verstehen.
+- – mit Kunden und Lieferanten zu kommunizieren, relevante Dokumentationen zu verfassen, Beschreibungen und Fachliteratur zu verstehen.
 
-Tätigkeitsfelder:
+### Tätigkeitsfelder:
 
 Die Einsatzgebiete der Absolventinnen und Absolventen liegen in der Mitplanung und Ausführung von Baukonstruktion und Bauinstallation, der Bauaufsicht einschließlich der Koordinierung aller am Bau beschäftigten Gewerbe in Erhaltung und Betrieb von baulichen Anlagen sowie Einmessungen.
 
 Die Dokumentation von Bauvorhaben (auch mittels einschlägiger Bausoftware und CAD), die Wartung von Baugeräten und Baumaschinen sowie das betriebliche Ausbildungswesen (im Besonderen auch Ausbildung von Lehrlingen) zählen zu den typischen Aufgabenbereichen. Die Anwendung einschlägiger Normen, der Bestimmungen über Gesundheit und Sicherheit am Arbeitsplatz und der Bauarbeiter-Schutzmaßnahmen sind Bestandteil aller Tätigkeiten.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+### III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 Siehe Anlage A, Abschnitt II:
 
-IV. DIDAKTISCHE GRUNDSÄTZE
+### IV. DIDAKTISCHE GRUNDSÄTZE
 
 Siehe Anlage A, Abschnitt III.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+### IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-- a) Katholischer Religionsunterricht
+a) Katholischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 id. Fassung der Bekanntmachung BGBl. II Nr. 283/2004
 
-- b) Evangelischer Religionsunterricht
+b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
-- c) Altkatholischer Religionsunterricht
+c) Altkatholischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 279/1965.
 
-- d) Islamischer Religionsunterricht
+d) Islamischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
 
-- e) Israelitischer Religionsunterricht
+e) Israelitischer Religionsunterricht
 
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
-- f) Neuapostolischer Religionsunterricht
+f) Neuapostolischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
-
-letzten Tage
+g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage
 
 Siehe die Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Orientalisch-orthodoxer Religionsunterricht
+h) Orientalisch-orthodoxer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
+i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 441/1991.
 
-- j) Buddhistischer Religionsunterricht
+j) Buddhistischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 241/2008.
 
-VI. BILDUNGS- UND LEHRAUFGABEN DER UNTERRICHTSGEGENSTÄNDE;
+## VI. BILDUNGS- UND LEHRAUFGABEN DER UNTERRICHTSGEGENSTÄNDE; AUFTEILUNG DES LEHRSTOFFES AUF DIE SCHULSTUFEN
 
-## AUFTEILUNG DES LEHRSTOFFES AUF DIE SCHULSTUFEN
+### A. Pflichtgegenstände
 
-A. Pflichtgegenstände
+## 2. DEUTSCH UND KOMMUNIKATION
 
-- 2. DEUTSCH UND KOMMUNIKATION
-
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die deutsche Standardsprache in Wort und Schrift im Alltag und bei beruflichen Anlässen unmissverständlich gebrauchen können;
+- – die deutsche Standardsprache in Wort und Schrift im Alltag und bei beruflichen Anlässen unmissverständlich gebrauchen können;
 
-- - die in der gewerblichen Praxis üblichen Schriftstücke sprachlich richtig, exakt formuliert und verständlich abfassen können;
+- – die in der gewerblichen Praxis üblichen Schriftstücke sprachlich richtig, exakt formuliert und verständlich abfassen können;
 
-- - mit Texten aus der Berufspraxis umgehen können;
+- – mit Texten aus der Berufspraxis umgehen können;
 
-- - um die Bedeutung des Zusammenhanges von Kommunikationszweck und Darstellungsform wissen;
+- – um die Bedeutung des Zusammenhanges von Kommunikationszweck und Darstellungsform wissen;
 
-- - Grundkenntnisse der Kommunikation, Rhetorik und Präsentation erwerben;
+- – Grundkenntnisse der Kommunikation, Rhetorik und Präsentation erwerben;
 
-- - verschiedene Lern- und Arbeitsmethoden anwenden sowie Informationen zielorientiert beschaffen (Nachschlagewerke, Internet) und erschließen können;
+- – verschiedene Lern- und Arbeitsmethoden anwenden sowie Informationen zielorientiert beschaffen (Nachschlagewerke, Internet) und erschließen können;
 
-- - Medien und ihre Funktion in der Gesellschaft verstehen und aus dem Medienangebot kritisch auswählen können.
+- – Medien und ihre Funktion in der Gesellschaft verstehen und aus dem Medienangebot kritisch auswählen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Sprachgestaltung:
 
@@ -328,7 +262,7 @@ Schriftverkehr:
 
 Formulierungen (Angebot, Bestellung, Auftragsbestätigung, Rechnung, Zahlungsbestätigung; Urgenz, Mahnung, Reklamation; Schriftverkehr mit Behörden; Werbung; Kauf-, Werk-, Bestands- und Darlehensvertrag).
 
-- 2. Klasse:
+2. Klasse:
 
 Sprachgestaltung:
 
@@ -350,7 +284,7 @@ Schriftverkehr:
 
 Zeugnisse und Bescheinigungen (Arbeitsbestätigung, Lehrzeugnis, Dienstzeugnis, Bescheinigung, Vollmacht).
 
-- 3. Klasse:
+3. Klasse:
 
 Sprachgestaltung:
 
@@ -374,25 +308,25 @@ Bewerbungen.
 
 Mindestens 2 Schularbeiten.
 
-- 3. WIRTSCHAFT UND RECHT
+### 3. WIRTSCHAFT UND RECHT
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die wesentlichen Rechtsvorschriften für die unternehmerische Tätigkeit kennen;
+- – die wesentlichen Rechtsvorschriften für die unternehmerische Tätigkeit kennen;
 
-- - die für die Unternehmensgründung relevanten Rechtsvorschriften kennen;
+- – die für die Unternehmensgründung relevanten Rechtsvorschriften kennen;
 
-- - die wesentlichen steuerrechtlichen Vorschriften für Arbeitgeber und Arbeitnehmer kennen;
+- – die wesentlichen steuerrechtlichen Vorschriften für Arbeitgeber und Arbeitnehmer kennen;
 
-- - wissen, welche Informationen dem betrieblichen Rechnungswesen entnommen werden können.;
+- – wissen, welche Informationen dem betrieblichen Rechnungswesen entnommen werden können.;
 
-- - volkswirtschaftliche Zusammenhänge kennen.
+- – volkswirtschaftliche Zusammenhänge kennen.
 
 Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Öffentliches Recht:
 
@@ -410,7 +344,7 @@ Volkswirtschaft:
 
 Marktmechanismen, magisches Vieleck.
 
-- 2. Klasse:
+2. Klasse:
 
 Grundzüge des Steuerrechts:
 
@@ -424,33 +358,29 @@ Einfache Fälle der Kalkulation.
 
 Grundzüge des Marketings. Grundzüge der Aufbau- und Ablauforganisation.
 
-4. ANGEWANDTE MATHEMATIK
+### 4. ANGEWANDTE MATHEMATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren kennen und nachhaltig anwenden können;
+- – die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren kennen und nachhaltig anwenden können;
 
-- - Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren können;
+- – Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren können;
 
-- - die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen können.
+- – die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
-Grundrechenoperationen; Umformung von Termen, Verhältnisse und Proportionen; direkte und indirekte Proportionalität;
-
-Prozentrechnung; Potenzen und Wurzeln; Überschlagsrechnung;
-
-Statistische Kennzahlen.
+Grundrechenoperationen; Umformung von Termen, Verhältnisse und Proportionen; direkte und indirekte Proportionalität; Prozentrechnung; Potenzen und Wurzeln; Überschlagsrechnung; Statistische Kennzahlen.
 
 Geometrie:
 
 Winkelmessung. Flächeninhalt und Umfang ebener Figuren. Satz des Pythagoras; Ähnlichkeit. Trigonometrie des rechtwinkeligen Dreiecks. Volumen- und Oberflächenberechnung.
 
-- 2. Klasse:
+2. Klasse:
 
 Funktionen und Gleichungen:
 
@@ -460,25 +390,23 @@ Analysis:
 
 Elemente der Differenzial- und Integralrechnung.
 
-Anwendungen aus dem Fachgebiet. Gebrauch der in der Praxis
-
-üblichen Rechenhilfsmittel.
+Anwendungen aus dem Fachgebiet. Gebrauch der in der Praxis üblichen Rechenhilfsmittel.
 
 In jeder Klasse zwei Schularbeiten.
 
-- 5. NATURWISSENSCHAFTLICHE GRUNDLAGEN
+### 5. NATURWISSENSCHAFTLICHE GRUNDLAGEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die für die Berufspraxis bedeutsamen physikalischen, chemischen und ökologischen Grundlagen kennen;
+- – die für die Berufspraxis bedeutsamen physikalischen, chemischen und ökologischen Grundlagen kennen;
 
-- - weiterführende Literatur mit Verständnis lesen können.
+- – weiterführende Literatur mit Verständnis lesen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Angewandte Physik:
 
@@ -494,19 +422,19 @@ Aufbau der Materie; chemische Reaktionen, Reaktionstypen, Elektrochemie; anorgan
 
 Anwendungen und Fallbeispiele im Umfeld des Fachgebietes.
 
-- 6. ANGEWANDTE DARSTELLENDE GEOMETRIE
+### 6. ANGEWANDTE DARSTELLENDE GEOMETRIE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - den geometrischen Aufbau von bautechnischen Objekten erfassen, in geeigneten Rissen darstellen und gegebenenfalls mit 3-D-Programmen modellieren können;
+- – den geometrischen Aufbau von bautechnischen Objekten erfassen, in geeigneten Rissen darstellen und gegebenenfalls mit 3-D-Programmen modellieren können;
 
-- - die in (Plan)Rissen enthaltenen geometrischen Informationen räumlich interpretieren und unter Anwendung geeigneter Abbildungsmethoden zur Konstruktion verwerten und räumliche Gegebenheiten auch in Handskizzen darstellen können.
+- – die in (Plan-)Rissen enthaltenen geometrischen Informationen räumlich interpretieren und unter Anwendung geeigneter Abbildungsmethoden zur Konstruktion verwerten und räumliche Gegebenheiten auch in Handskizzen darstellen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Gerade, Fläche, Körper:
 
@@ -516,7 +444,7 @@ Konstruieren in Normalrissen:
 
 Normalprojektion, Schnitt ebenflächig begrenzter Objekte und Seitenrisse als Konstruktionshilfsmittel für die Anwendung auf Bauteile, Dachausmittlung und Holzverbindungen; kotierte Projektion.
 
-- 2. Klasse:
+2. Klasse:
 
 Axonometrie ebenflächig begrenzter Objekte.
 
@@ -526,21 +454,21 @@ Zentralprojektion, Fern- und Fluchtpunkte, Fluchtgerade, Durchschnittverfahren b
 
 In jeder Klasse eine Schularbeit.
 
-- 7. ANGEWANDTE INFORMATIK
+### 7. ANGEWANDTE INFORMATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - den Aufbau, die Wirkungsweise und die Einsatzmöglichkeiten elektronischer Informationsverarbeitungsanlagen kennen;
+- – den Aufbau, die Wirkungsweise und die Einsatzmöglichkeiten elektronischer Informationsverarbeitungsanlagen kennen;
 
-- - Standardsoftware zur Lösung von Aufgaben des Fachgebietes auswählen und anwenden können;
+- – Standardsoftware zur Lösung von Aufgaben des Fachgebietes auswählen und anwenden können;
 
-- - Informationen auf elektronischem Wege beschaffen und weitergeben können.
+- – Informationen auf elektronischem Wege beschaffen und weitergeben können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Grundlagen der Informationsverarbeitung:
 
@@ -550,7 +478,7 @@ Arbeiten mit Softwarewerkzeugen:
 
 Textverarbeitung, Tabellenkalkulation.
 
-- 2. Klasse:
+2. Klasse:
 
 Arbeiten mit Softwarewerkzeugen:
 
@@ -560,25 +488,25 @@ Auswirkungen der Informationsverarbeitung:
 
 Datensicherheit, Datenschutz, Schutz geistigen Eigentums; Auswirkungen auf Gesellschaft und Arbeitswelt.
 
-- 8. MITARBEITERFÜHRUNG UND -AUSBILDUNG
+### 8. MITARBEITERFÜHRUNG UND -AUSBILDUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die Aufgaben der Führungskraft für die Erreichung der Unternehmensziele kennen;
+- – die Aufgaben der Führungskraft für die Erreichung der Unternehmensziele kennen;
 
-- - Managementmodelle und Führungsstile kennen;
+- – Managementmodelle und Führungsstile kennen;
 
-- - Konfliktsituationen zwischen Mitarbeitern/innen erkennen und Lösungsstrategien entwickeln können;
+- – Konfliktsituationen zwischen Mitarbeitern/innen erkennen und Lösungsstrategien entwickeln können;
 
-- - gruppendynamische Prozesse kennen und verstehen;
+- – gruppendynamische Prozesse kennen und verstehen;
 
-- - Personalentwicklungsmaßnahmen kennen.
+- – Personalentwicklungsmaßnahmen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Klasse:
+3. Klasse:
 
 Mitarbeiterführung:
 
@@ -594,19 +522,19 @@ Interessensvertretungen, Einteilung der Arbeitnehmer, Zustandekommen eines Arbei
 
 Lernpsychologie, Lerntheorien, Lehrverhalten; Lernmotivation, Planung, Organisation und Kontrolle von Lernprozessen, Aus- und Weiterbildungssysteme in Österreich.
 
-9. BAUKONSTRUKTION
+### 9. BAUKONSTRUKTION
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - bautechnische Verfahren und Konstruktionen kennen sowie Bausysteme und Baustoffe norm- und fachgerecht auswählen können;
+- – bautechnische Verfahren und Konstruktionen kennen sowie Bausysteme und Baustoffe norm- und fachgerecht auswählen können;
 
-- - einfache haustechnische Anlagen kennen.
+- – einfache haustechnische Anlagen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Bauplatz:
 
@@ -624,7 +552,7 @@ Mauerwerk:
 
 Massiv-, Leicht-, Holz- und Zwischenwände; Fänge; Arbeits- und Schutzgerüste.
 
-- 2. Klasse:
+2. Klasse:
 
 Deckenkonstruktionen:
 
@@ -642,7 +570,7 @@ Stiegen:
 
 Holz-, Massiv- und Stahlkonstruktionen; Stiegengeländer.
 
-- 3. Klasse:
+3. Klasse:
 
 Bauphysik:
 
@@ -660,19 +588,19 @@ Haustechnik:
 
 Heizung, Lüftung, Installation.
 
-10. STATIK
+### 10. STATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - einfache statische Aufgaben des Fachgebietes mit zeichnerischen und rechnerischen Methoden lösen sowie einfache Bauteile bemessen können;
+- – einfache statische Aufgaben des Fachgebietes mit zeichnerischen und rechnerischen Methoden lösen sowie einfache Bauteile bemessen können;
 
-- - praxisübliche Hilfsmittel, wie Tabellenwerke, elektronische Rechengeräte und, soweit vorhanden, Fachsoftware, anwenden können.
+- – praxisübliche Hilfsmittel, wie Tabellenwerke, elektronische Rechengeräte und, soweit vorhanden, Fachsoftware, anwenden können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Kräfte:
 
@@ -686,7 +614,7 @@ Fachwerke:
 
 Auflagerkräfte, Stabkräfte.
 
-- 3. Klasse:
+3. Klasse:
 
 Festigkeit:
 
@@ -696,25 +624,25 @@ Systeme:
 
 Gelenkträger, Durchlaufträger.
 
-11. BAUBETRIEB
+### 11. BAUBETRIEB
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - einfache Abrechnungen und Bauüberwachungen von Bauvorhaben mittlerer Größe norm- und fachgerecht durchführen können sowie die Einsatzmöglichkeiten und Wartungserfordernisse von Baumaschinen und Geräten kennen;
+- – einfache Abrechnungen und Bauüberwachungen von Bauvorhaben mittlerer Größe norm- und fachgerecht durchführen können sowie die Einsatzmöglichkeiten und Wartungserfordernisse von Baumaschinen und Geräten kennen;
 
-- - bei der Baubetriebsorganisation den Umweltschutz berücksichtigen.
+- – bei der Baubetriebsorganisation den Umweltschutz berücksichtigen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Rechtliche Grundlagen für die Errichtung von Bauwerken:
 
 Bauordnung, Flächenwidmung, Grundbuch, Bewilligungsverfahren, Bauvertrag, Normen und Richtlinien, Ziviltechnikergesetz, Bauarbeiterschutzverordnung, Bauarbeitenkoordinationsgesetz.
 
-- 2. Klasse:
+2. Klasse:
 
 Baumaschinen und -geräte:
 
@@ -724,7 +652,7 @@ Bauorganisation:
 
 Betriebsorganisation, Baustelleneinrichtung, Projektmanagement, Baustellendokumentation, Winterbaubetrieb, Umweltschutz.
 
-- 3. Klasse:
+3. Klasse:
 
 Vergabe:
 
@@ -734,15 +662,15 @@ Abrechnung:
 
 Teilrechnung, Schlussrechnung (auch EDV-gestützt).
 
-- 12. KONSTRUKTIONSÜBUNGEN
+### 12. KONSTRUKTIONSÜBUNGEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen einfache normgerechte Bau- und Konstruktionszeichnungen unter Anleitung anfertigen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Elemente:
 
@@ -756,33 +684,33 @@ Pläne:
 
 Grundrisse, Schnitte und einfache Details nach gegebenen Planunterlagen.
 
-- 2. Klasse:
+2. Klasse:
 
 Pläne:
 
 Einreich- und Ausführungszeichnungen (Polierplan) und einfache Detailzeichnungen eines kleineren Bauvorhabens nach Entwurfsvorlage.
 
-- 3. Klasse:
+3. Klasse:
 
 Pläne:
 
 Ausführungszeichnungen aus dem Ausbildungsschwerpunkt, gegebenenfalls unter CAD-Anwendung.
 
-A.1. Pflichtgegenstände des Ausbildungszweiges für Maurer
+## A.1. Pflichtgegenstände des Ausbildungszweiges für Maurer
 
-1.1 STAHL-, STAHLBETON- UND HOLZBAU
+### 1.1 STAHL-, STAHLBETON- UND HOLZBAU
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - einfache Aufgaben des Stahl-, Stahlbeton- und Holzbaues unter Anleitung statisch und konstruktiv bearbeiten können;
+- – einfache Aufgaben des Stahl-, Stahlbeton- und Holzbaues unter Anleitung statisch und konstruktiv bearbeiten können;
 
-- - Bewehrungs- und Schalungspläne erstellen und auswerten können.
+- – Bewehrungs- und Schalungspläne erstellen und auswerten können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Beton und Stahlbeton:
 
@@ -796,7 +724,7 @@ Bemessung:
 
 Fundamente, Stützen, Wände; Rechteckquerschnitt bei einfacher Biegung, Stahlbetonplatten, Plattenbalken; Schubsicherung.
 
-- 3. Klasse:
+3. Klasse:
 
 Stahlbau:
 
@@ -810,19 +738,19 @@ Erhaltung:
 
 Korrosions- und Brandschutz; Transport, Montage.
 
-1.2 TECHNISCHER AUSBAU
+### 1.2 TECHNISCHER AUSBAU
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - einfache haustechnische Aufgaben umsetzen können;
+- – einfache haustechnische Aufgaben umsetzen können;
 
-- - einfache Aufgaben des Tiefbaues lösen können.
+- – einfache Aufgaben des Tiefbaues lösen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Installation:
 
@@ -832,7 +760,7 @@ Heizung, Lüftung:
 
 Heizungsarten; Lüftungsarten; Klimatisierung; Solarnutzung.
 
-- 2. Klasse:
+2. Klasse:
 
 Renovation:
 
@@ -842,7 +770,7 @@ Außenanlagen:
 
 Oberflächengestaltung, Außenstiegen, Einfriedungen.
 
-- 3. Klasse:
+3. Klasse:
 
 Arbeitnehmer- und Bauarbeiterschutz:
 
@@ -854,19 +782,19 @@ Wasserversorgung (Bedarfsermittlung, Verteilung, Speicherung); Entsorgung (Kanal
 
 Straßenprofile.
 
-1.3 VERMESSUNGSWESEN
+### 1.3 VERMESSUNGSWESEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - einfache Methoden und Instrumente der Vermessungstechnik anwenden können;
+- – einfache Methoden und Instrumente der Vermessungstechnik anwenden können;
 
-- - die einschlägigen gesetzlichen Vorschriften kennen.
+- – die einschlägigen gesetzlichen Vorschriften kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Begriffe:
 
@@ -876,7 +804,7 @@ Vermessen:
 
 Direkte Distanzmessung, Nivellieren, Waagriss.
 
-- 3. Klasse:
+3. Klasse:
 
 Tachymetrieren (Messung und Auswertung); Absteckungsarbeiten (Gebäude, Geländeformen).
 
@@ -884,17 +812,17 @@ Flächenberechnung:
 
 Methoden, Auswertung.
 
-1.4 ENTWURFZEICHNEN
+### 1.4 ENTWURFZEICHNEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - Funktions- und Raumerfordernisse bei der Planung von Gebäuden unter Berücksichtigung von Material, Konstruktion, Form sowie der Gestaltungsmöglichkeiten des Hochbaues kennen und zeichnerisch umsetzen können;
+- – Funktions- und Raumerfordernisse bei der Planung von Gebäuden unter Berücksichtigung von Material, Konstruktion, Form sowie der Gestaltungsmöglichkeiten des Hochbaues kennen und zeichnerisch umsetzen können;
 
-- - bei Entwurfsarbeiten ökonomische und ökologische Aspekte berücksichtigen.
+- – bei Entwurfsarbeiten ökonomische und ökologische Aspekte berücksichtigen.
 
-  - 3. Klasse:
+3. Klasse:
 
 Gebäude:
 
@@ -908,15 +836,15 @@ Entwerfen:
 
 Kleines Bauvorhaben (Einfamilienhaus, kleingewerblicher Betrieb); Baubeschreibung.
 
-1.5 LABORATORIUM
+### 1.5 LABORATORIUM
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen die grundlegenden Verfahren zur Prüfung von Baustoffen und Baugrund kennen und deren praxisbezogene Anwendung bewerten können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Baustoffe:
 
@@ -926,25 +854,25 @@ Boden:
 
 Bestimmung von Arten, Aufbau, Festigkeit.
 
-1.6 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
+### 1.6 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die zur Herstellung von Produkten und zur Ausführung von Wartungs-, Instandhaltungs- und Serviceaufgaben notwendigen Arbeitstechniken unter Berücksichtigung von qualitätstechnischen, ökonomischen und ökologischen Gesichtspunkten einsetzen können;
+- – die zur Herstellung von Produkten und zur Ausführung von Wartungs-, Instandhaltungs- und Serviceaufgaben notwendigen Arbeitstechniken unter Berücksichtigung von qualitätstechnischen, ökonomischen und ökologischen Gesichtspunkten einsetzen können;
 
-- - im Rahmen von fächerübergreifenden Projekten Bauprodukte methodisch aktuell und rationell fertigen und Dienstleistungen auf schuleigenen Baustellen durchführen können;
+- – im Rahmen von fächerübergreifenden Projekten Bauprodukte methodisch aktuell und rationell fertigen und Dienstleistungen auf schuleigenen Baustellen durchführen können;
 
-- - grundlegende Kenntnisse und Erfahrungen über Qualitätsprüfung erwerben sowie Arbeitsvorgänge und Ergebnisse computerunterstützt dokumentieren können;
+- – grundlegende Kenntnisse und Erfahrungen über Qualitätsprüfung erwerben sowie Arbeitsvorgänge und Ergebnisse computerunterstützt dokumentieren können;
 
-- - die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Bau- und Hilfsstoffe kennen;
+- – die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Bau- und Hilfsstoffe kennen;
 
-- - die einschlägigen technischen Normen sowie Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+- – die einschlägigen technischen Normen sowie Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Maurerei-Handwerkstätte:
 
@@ -960,19 +888,19 @@ Materialbedarfsermittlung, Lagerplatzorganisation, Bautagesberichterstattung, ba
 
 ## A.2. Pflichtgegenstände des Ausbildungszweiges für Zimmerer
 
-2.1 HOLZBAU
+### 2.1 HOLZBAU
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - unter Anleitung Aufgaben des Holzbaues statisch und konstruktiv bearbeiten können;
+- – unter Anleitung Aufgaben des Holzbaues statisch und konstruktiv bearbeiten können;
 
-- - Konstruktions- und Werkstattpläne erstellen können.
+- – Konstruktions- und Werkstattpläne erstellen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Elemente:
 
@@ -982,7 +910,7 @@ Konstruktion:
 
 Wand-, Deckenkonstruktionen; Dachausmittlungen, Austragungen, Stiegen; einfache Bemessungen.
 
-- 2. Klasse:
+2. Klasse:
 
 Schalungen:
 
@@ -996,25 +924,25 @@ Konstruktion:
 
 Hallenkonstruktionen; Brücken; Holz-Wasserbauten; einfache Bemessungen.
 
-- 3. Klasse:
+3. Klasse:
 
 Konstruktion:
 
 Block-, Bohlen-, Fachwerks-, Tafelbauweise; Keller und Fundierungen; einfache Bemessungen.
 
-2.2 TECHNISCHER AUSBAU
+### 2.2 TECHNISCHER AUSBAU
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - einfache haustechnische Aufgaben umsetzen können;
+- – einfache haustechnische Aufgaben umsetzen können;
 
-- - einfache Aufgaben des Tiefbaues lösen können.
+- – einfache Aufgaben des Tiefbaues lösen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Installation:
 
@@ -1024,7 +952,7 @@ Heizung, Lüftung:
 
 Heizungsarten; Lüftungsarten; Klimatisierung; Solarnutzung.
 
-- 3. Klasse:
+3. Klasse:
 
 Renovation:
 
@@ -1038,19 +966,19 @@ Arbeitnehmer- und Bauarbeiterschutz:
 
 Anwendungen im Grund-, Roh- und Ausbau, Sicherheit am Bau.
 
-2.3 VERMESSUNGSWESEN
+### 2.3 VERMESSUNGSWESEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - einfache Methoden und Instrumente der Vermessungstechnik anwenden können;
+- – einfache Methoden und Instrumente der Vermessungstechnik anwenden können;
 
-- - die einschlägigen gesetzlichen Vorschriften kennen.
+- – die einschlägigen gesetzlichen Vorschriften kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Klasse:
+3. Klasse:
 
 Begriffe:
 
@@ -1064,19 +992,19 @@ Flächenberechnung:
 
 Methodenauswertung.
 
-2.4 ENTWURFZEICHNEN
+### 2.4 ENTWURFZEICHNEN
 
 Siehe Anlage C, A.1.4.
 
-2.5 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
+### 2.5 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Siehe Anlage C, A.1.6.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Holzkonstruktionswerkstätte:
 
@@ -1086,7 +1014,7 @@ Maurerei (Handwerkstätte, Beton- und Stahlbetonbau):
 
 Herstellen und fachgerechte Verarbeitung von Schalungen, Pölzungen, Beton, Bewehrung, Bauabdichtung.
 
-- 2. Klasse:
+2. Klasse:
 
 Holzkonstruktionswerkstätte:
 
@@ -1100,17 +1028,17 @@ Arbeitsvorbereitung:
 
 Materialbedarfsermittlung, Lagerplatzorganisation, Bautagesberichterstattung, Bau- und innerbetriebliche Abrechnung, Dokumentation, auch EDV-gestützt.
 
-A.3. Pflichtgegenstände des Ausbildungszweiges für Steinmetze
+## A.3. Pflichtgegenstände des Ausbildungszweiges für Steinmetze
 
-3.1 STEINBAU
+### 3.1 STEINBAU
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen steintechnische Verfahren und Konstruktionen kennen und norm- und fachgerecht einsetzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Steintechnik:
 
@@ -1120,27 +1048,27 @@ Steinmetzarbeiten:
 
 Steinmauerwerk, Bodenbeläge, Fußbodenaufbau, Maueröffnungen, Profile.
 
-- 2. Klasse:
+2. Klasse:
 
 Steinmetzarbeiten:
 
 Stiegen (Arten, Formen, Konstruktionen, Krümmling, Brüstung); Steinverkleidungen und Verankerungen (bauphysikalische Erfordernisse, Versetztechniken).
 
-- 3. Klasse:
+3. Klasse:
 
 Steinmetzarbeiten:
 
 Bögen, Gewölbe, Maßwerke, Balustraden, Wand- und Freibrunnen, Säulen, architektonische Gartengestaltungselemente, Denk- und Grabmalgestaltung; Steinfassaden (Material, Verankerung, Hinterlüftung, Dämmung).
 
-3.2 TECHNOLOGIE
+### 3.2 TECHNOLOGIE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen die im Fachgebiet verwendeten Werk- und Hilfsstoffe, Werkzeuge und Maschinen sowie die einschlägigen Normen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Natürliche Steine:
 
@@ -1150,7 +1078,7 @@ Künstliche Steine:
 
 Betonwerkstein, Kunstharzbindungen.
 
-- 3. Klasse:
+3. Klasse:
 
 Maschinen:
 
@@ -1160,21 +1088,21 @@ Hilfsstoffe:
 
 Ankermaterial, Steinkitte, Fliesenkleber, Schneid- und Schleifmittel.
 
-3.3 RESTAURIEREN UND MODELLIEREN
+### 3.3 RESTAURIEREN UND MODELLIEREN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen die grundlegenden Verfahren der Steinrestaurierung kennen und Modelle aus verschiedenen Werkstoffen und Abgüsse anfertigen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Modellwerkstätte:
 
 Modelle nach der Natur und aus der Vorstellung; Abformen in verschiedenen Werkstoffen; Herstellung ausführungsreifer Modelle.
 
-- 3. Klasse:
+3. Klasse:
 
 Theorie:
 
@@ -1184,21 +1112,21 @@ Restaurierwerkstätte:
 
 Restaurieren und Renovieren von Natursteinarbeiten nach herkömmlichen handwerklichen Steinmetzmethoden; Auftragstechniken; denkmalschutzgerechte Konservierung von Werkstücken.
 
-3.4 STILKUNDE UND SCHRIFT
+### 3.4 STILKUNDE UND SCHRIFT
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst, die Entstehung der Produkte und Techniken im Fachgebiet sowie das historische Fachvokabular kennen;
+- – die Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst, die Entstehung der Produkte und Techniken im Fachgebiet sowie das historische Fachvokabular kennen;
 
-- - typische Formelemente erfassen und zeichnerisch darstellen können;
+- – typische Formelemente erfassen und zeichnerisch darstellen können;
 
-- - die gebräuchlichsten Schriftarten schreiben, zeichnen und konstruieren können.
+- – die gebräuchlichsten Schriftarten schreiben, zeichnen und konstruieren können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Stilelemente:
 
@@ -1208,7 +1136,7 @@ Stilepochen:
 
 Altertum, frühchristliche Kunst; Romanik, Gotik, Renaissance, Barock, Rokoko.
 
-- 3. Klasse:
+3. Klasse:
 
 Stilepochen:
 
@@ -1222,15 +1150,15 @@ Fertigkeiten:
 
 Verbinden von Schrift und Ornament; Schriftbildgestaltung.
 
-3.5 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
+### 3.5 BAUTECHNISCHES PRAKTIKUM UND PRODUKTIONSTECHNIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Siehe Anlage C, A.1.6.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Handwerkstätte:
 
@@ -1246,15 +1174,15 @@ Schablonier- und Austragearbeiten.
 
 ## B. Freigegenstände
 
-ENGLISCH
+### ENGLISCH
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - auch unter Einsatz technischer Kommunikations- und Informationsmittel jene Sprachkompetenz entwickeln, die zur Bewältigung von einfachen Berufs- und Alltagssituationen benötigt wird;
+- – auch unter Einsatz technischer Kommunikations- und Informationsmittel jene Sprachkompetenz entwickeln, die zur Bewältigung von einfachen Berufs- und Alltagssituationen benötigt wird;
 
-- - in den sprachlichen Fertigkeiten folgende Ziele auf dem Niveau „Basic User A2“ des Gemeinsamen Europäischen Referenzrahmens für Sprachen sicher erreichen bzw. das Niveau „Independent User B1“ anstreben. In den Bereichen Sprechen und Schreiben ist Verständlichkeit über sprachliche Richtigkeit zu stellen.
+- – in den sprachlichen Fertigkeiten folgende Ziele auf dem Niveau „Basic User A2“ des Gemeinsamen Europäischen Referenzrahmens für Sprachen sicher erreichen bzw. das Niveau „Independent User B1“ anstreben. In den Bereichen Sprechen und Schreiben ist Verständlichkeit über sprachliche Richtigkeit zu stellen.
 
 Hörverstehen:
 
@@ -1266,15 +1194,15 @@ in Alltagssituationen und in beruflich relevanten Situationen an kurzen, struktu
 
 Lesen und Leseverständnis:
 
-Informationen einfacher Alltagstexte und berufsbezogener Texte zu vertrauten und konkreten Themen - auch unter Zuhilfenahme von Wörterbüchern - lesen und verstehen;
+Informationen einfacher Alltagstexte und berufsbezogener Texte zu vertrauten und konkreten Themen – auch unter Zuhilfenahme von Wörterbüchern – lesen und verstehen;
 
 Schreiben:
 
 einfache Informationen zur eigenen Person sowie zum beruflichen Umfeld in kurzer, auch zusammenhängender Form verfassen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Allgemeine und technische Kommunikationsthemen:
 
@@ -1284,7 +1212,7 @@ Wortschatz und sprachliche Strukturen:
 
 Wiederholung der relevanten Grundkenntnisse; Aufbau eines relevanten Wortschatzes.
 
-- 2. Klasse:
+2. Klasse:
 
 Allgemeine und technische Kommunikationsthemen:
 
@@ -1294,7 +1222,7 @@ Wortschatz und sprachliche Strukturen:
 
 Vertiefung der Grundkenntnisse; Erweiterung der inhaltlich erforderlichen Sprachstrukturen und des relevanten Wortschatzes.
 
-- 3. Klasse:
+3. Klasse:
 
 Allgemeine und technische Kommunikationsthemen:
 
@@ -1306,27 +1234,27 @@ Festigung und Erweiterung der inhaltlich erforderlichen Sprachstrukturen und des
 
 In jedem Semester ein bis zwei Schularbeiten, bei Bedarf auch mehrstündig.
 
-ZWEITSPRACHE DEUTSCH
+### ZWEITSPRACHE DEUTSCH
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - alters- und situationsgemäßes Hörverstehen und einen entsprechenden Wortschatz entwickeln;
+- – alters- und situationsgemäßes Hörverstehen und einen entsprechenden Wortschatz entwickeln;
 
-- - Aussprache und grammatikalische Strukturen für erfolgreiche Kommunikationsstrategien entwickeln;
+- – Aussprache und grammatikalische Strukturen für erfolgreiche Kommunikationsstrategien entwickeln;
 
-- - zunehmend komplexe Texte verstehen und situationsadäquate Lesetechniken anwenden können;
+- – zunehmend komplexe Texte verstehen und situationsadäquate Lesetechniken anwenden können;
 
-- - differenzierte, zusammenhängende und normgerechte Ausdrucksweise im Mündlichen wie im Schriftlichen beherrschen;
+- – differenzierte, zusammenhängende und normgerechte Ausdrucksweise im Mündlichen wie im Schriftlichen beherrschen;
 
-- - sich soziokultureller Unterschiede bewusst werden;
+- – sich soziokultureller Unterschiede bewusst werden;
 
-- - verschiedene Lerntechniken erwerben und sich Methoden des selbstständigen Arbeitens und selbsttätigen und selbstgesteuerten Lernens aneignen.
+- – verschiedene Lerntechniken erwerben und sich Methoden des selbstständigen Arbeitens und selbsttätigen und selbstgesteuerten Lernens aneignen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Mündliche Kommunikation und Hörverständnis:
 
@@ -1340,15 +1268,15 @@ Sprachnormen:
 
 Festigung und Ausbau der erforderlichen Rechtschreibung und Grammatik.
 
-CAD
+### CAD
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen einfache Objekte und Räume EDV-gestützt darstellen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Arbeiten mit Softwarewerkzeugen:
 

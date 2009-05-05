@@ -1,38 +1,32 @@
 ### Anlage B
 
-## ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME
+## ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME UNTERRICHTSGEGENSTÄNDE IN DER WERKMEISTERSCHULE
 
-## LEHRPLANBESTIMMUNGEN, DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME
+### I. ALLGEMEINES BILDUNGSZIEL
 
-## UNTERRICHTSGEGENSTÄNDE IN DER WERKMEISTERSCHULE
-
-I. ALLGEMEINES BILDUNGSZIEL
-
-Die Werkmeisterschule, auch für Berufstätige, hat im Sinne des § 59 des Schulorganisationsgesetzes (SchOG) unter Bedachtnahme auf die in § 2 des Schulorganisationsgesetzes formulierten Ziele der österreichischen Schule in einem mindestens
-
-1 040 Unterrichtseinheiten umfassenden Bildungsgang der Erweiterung der fachlichen und persönlichen Qualifikation von Personen mit abgeschlossener einschlägiger Berufsausbildung zu dienen.
+Die Werkmeisterschule, auch für Berufstätige, hat im Sinne des § 59 des Schulorganisationsgesetzes (SchOG) unter Bedachtnahme auf die in § 2 des Schulorganisationsgesetzes formulierten Ziele der österreichischen Schule in einem mindestens 1 040 Unterrichtseinheiten umfassenden Bildungsgang der Erweiterung der fachlichen und persönlichen Qualifikation von Personen mit abgeschlossener einschlägiger Berufsausbildung zu dienen.
 
 Die Absolventinnen und Absolventen sollen auf Grund ihrer Qualifikationen befähigt sein, als mittlere Führungskräfte in den einschlägigen Bereichen der Wirtschaft und Verwaltung zu wirken. Sie sollen
 
-- - Aufgaben in der Planung, Organisation und Kontrolle auf ihrem Fachgebiet selbstständig bewältigen können;
+- – Aufgaben in der Planung, Organisation und Kontrolle auf ihrem Fachgebiet selbstständig bewältigen können;
 
-- - Lehrlinge ausbilden und Mitarbeiter im Sinne moderner Managementmethoden führen und fördern können;
+- – Lehrlinge ausbilden und Mitarbeiter im Sinne moderner Managementmethoden führen und fördern können;
 
-- - Kostenbewusstsein besitzen und zeitgemäße Maßnahmen des Umweltschutzes sowie der Sicherheit und Gesundheit am Arbeitsplatz kennen;
+- – Kostenbewusstsein besitzen und zeitgemäße Maßnahmen des Umweltschutzes sowie der Sicherheit und Gesundheit am Arbeitsplatz kennen;
 
-- - die Fähigkeit besitzen, sich selbstständig im Fachgebiet und im betrieblichen Umfeld weiterzubilden und dadurch erworbenes Wissen ständig zu aktualisieren;
+- – die Fähigkeit besitzen, sich selbstständig im Fachgebiet und im betrieblichen Umfeld weiterzubilden und dadurch erworbenes Wissen ständig zu aktualisieren;
 
-- - kommunikativ und sozial berufliche Situationen bewältigen können;
+- – kommunikativ und sozial berufliche Situationen bewältigen können;
 
-- - interkulturelle Kompetenzen besitzen und in der Lage sein, sich mit ethischen und moralischen Werten sowie mit der religiösen Dimension des Lebens auseinanderzusetzen.
+- – interkulturelle Kompetenzen besitzen und in der Lage sein, sich mit ethischen und moralischen Werten sowie mit der religiösen Dimension des Lebens auseinanderzusetzen.
 
-II. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+### II. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-II a. Allgemeine Bestimmungen
+### II a. Allgemeine Bestimmungen
 
 Siehe Anlage A, Abschnitt II a.
 
-II b. Schulautonome Abweichungen von der Stundentafel
+### II b. Schulautonome Abweichungen von der Stundentafel
 
 Durch schulautonome Lehrplanbestimmungen können im Bereich der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand Religion) folgende Abweichungen von der Stundentafel vorgenommen werden:
 
@@ -48,93 +42,89 @@ Bei Anwendung der in Z 1 bis Z 3 genannten Maßnahmen ist die in der Stundentafe
 
 Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände zur Weiterqualifikation für (post)sekundäre Einstiege oder zur fachlichen und allgemein bildenden Weiterqualifikation festgelegt werden, wobei die schulautonomen Lehrplanbestimmungen jedenfalls auch die Bildungs- und Lehraufgabe und den Lehrstoff zu enthalten haben.
 
-II c. Bestimmungen bezüglich Lehrstoff und Einstufung in die Lehrverpflichtungsgruppen
+### II c. Bestimmungen bezüglich Lehrstoff und Einstufung in die Lehrverpflichtungsgruppen
 
 Siehe Anlage A, Abschnitt II c.
 
-II d. Fernunterricht
+### II d. Fernunterricht
 
 Siehe Anlage A, Abschnitt II d.
 
-III. DIDAKTISCHE GRUNDSÄTZE
+### III. DIDAKTISCHE GRUNDSÄTZE
 
 Siehe Anlage A, Abschnitt III.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+### IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-- a) Katholischer Religionsunterricht
+a) Katholischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 id. Fassung der Bekanntmachung BGBl. Nr. 283/2004.
 
-- b) Evangelischer Religionsunterricht
+b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
-- c) Altkatholischer Religionsunterricht
+c) Altkatholischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 279/1965.
 
-- d) Islamischer Religionsunterricht
+d) Islamischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
 
-- e) Israelitischer Religionsunterricht
+e) Israelitischer Religionsunterricht
 
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
-- f) Neuapostolischer Religionsunterricht
+f) Neuapostolischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
-
-letzten Tage
+g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage
 
 Siehe die Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Orientalisch-orthodoxer Religionsunterricht
+h) Orientalisch-orthodoxer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
+i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 441/1991.
 
-- j) Buddhistischer Religionsunterricht
+j) Buddhistischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 241/2008.
 
-## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
-
-## UND AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE UND AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
 ## A. Pflichtgegenstände
 
-KOMMUNIKATION UND SCHRIFTVERKEHR
+## KOMMUNIKATION UND SCHRIFTVERKEHR
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die deutsche Standardsprache in Wort und Schrift in Alltag und Beruf unmissverständlich gebrauchen können;
+- – die deutsche Standardsprache in Wort und Schrift in Alltag und Beruf unmissverständlich gebrauchen können;
 
-- - mündliche und schriftliche Kommunikationssituationen bewältigen (analysieren und strukturieren) können und Erfahrungen über ihre Sprech- und Verhaltensweisen sammeln;
+- – mündliche und schriftliche Kommunikationssituationen bewältigen (analysieren und strukturieren) können und Erfahrungen über ihre Sprech- und Verhaltensweisen sammeln;
 
-- - Rechtschreibkenntnisse, Wortschatz und Sprachstrukturen festigen und erweitern;
+- – Rechtschreibkenntnisse, Wortschatz und Sprachstrukturen festigen und erweitern;
 
-- - die anfallende innerbetriebliche Kommunikation abwickeln und die in der Praxis üblichen Schriftstücke exakt und verständlich abfassen können;
+- – die anfallende innerbetriebliche Kommunikation abwickeln und die in der Praxis üblichen Schriftstücke exakt und verständlich abfassen können;
 
-- - Informationen gezielt beschaffen und in der Berufspraxis kompetent und kritisch umsetzen können;
+- – Informationen gezielt beschaffen und in der Berufspraxis kompetent und kritisch umsetzen können;
 
-- - Grundkenntnisse der Kommunikation, Rhetorik und Präsentation erwerben und durch Übung festigen;
+- – Grundkenntnisse der Kommunikation, Rhetorik und Präsentation erwerben und durch Übung festigen;
 
-- - verschiedene Lern- und Arbeitsmethoden anwenden und Informationen zielorientiert beschaffen und erschließen können (Nachschlagewerke, Internet);
+- – verschiedene Lern- und Arbeitsmethoden anwenden und Informationen zielorientiert beschaffen und erschließen können (Nachschlagewerke, Internet);
 
-- - Medien und ihre Funktion in der Gesellschaft verstehen und aus dem Medienangebot kritisch auswählen können.
+- – Medien und ihre Funktion in der Gesellschaft verstehen und aus dem Medienangebot kritisch auswählen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. und 2. Semester:
+1. und 2. Semester:
 
 Sprachnormen:
 
@@ -158,25 +148,25 @@ Lern- und Arbeitstechniken:
 
 Zielgerichtetes Beschaffen und Bearbeiten von Informationen; Gebrauch von Nachschlagewerken; Benutzung von Bibliotheken und elektronischen Medien; Lesetechniken.
 
-WIRTSCHAFT UND RECHT
+### WIRTSCHAFT UND RECHT
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die wesentlichen Rechtsvorschriften für die unternehmerische Tätigkeit kennen;
+- – die wesentlichen Rechtsvorschriften für die unternehmerische Tätigkeit kennen;
 
-- - die für die Unternehmensgründung relevanten Rechtsvorschriften kennen;
+- – die für die Unternehmensgründung relevanten Rechtsvorschriften kennen;
 
-- - die wesentlichen steuerrechtlichen Vorschriften für Arbeitgeber und Arbeitnehmer kennen;
+- – die wesentlichen steuerrechtlichen Vorschriften für Arbeitgeber und Arbeitnehmer kennen;
 
-- - wissen, welche Informationen dem betrieblichen Rechnungswesen entnommen werden können;
+- – wissen, welche Informationen dem betrieblichen Rechnungswesen entnommen werden können;
 
-- - volkswirtschaftliche Zusammenhänge kennen.
+- – volkswirtschaftliche Zusammenhänge kennen.
 
-  - 3. und 4. Semester:
+3. und 4. Semester:
 
-Lehrstoff:
+### Lehrstoff:
 
 Öffentliches Recht:
 
@@ -204,25 +194,25 @@ Volkswirtschaft:
 
 Marktmechanismen, magisches Vieleck.
 
-MITARBEITERFÜHRUNG UND -AUSBILDUNG
+### MITARBEITERFÜHRUNG UND -AUSBILDUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die Aufgaben der Führungskraft für die Erreichung der Unternehmensziele kennen;
+- – die Aufgaben der Führungskraft für die Erreichung der Unternehmensziele kennen;
 
-- - Managementmodelle und Führungsstile kennen;
+- – Managementmodelle und Führungsstile kennen;
 
-- - Konfliktsituationen zwischen Mitarbeiterinnen und Mitarbeitern erkennen und Lösungsstrategien entwickeln können;
+- – Konfliktsituationen zwischen Mitarbeiterinnen und Mitarbeitern erkennen und Lösungsstrategien entwickeln können;
 
-- - gruppendynamische Prozesse kennen und verstehen;
+- – gruppendynamische Prozesse kennen und verstehen;
 
-- - Personalentwicklungsmaßnahmen kennen.
+- – Personalentwicklungsmaßnahmen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. und 4. Semester:
+3. und 4. Semester:
 
 Mitarbeiterführung:
 
@@ -238,29 +228,25 @@ Interessensvertretungen, Einteilung der Arbeitnehmer, Zustandekommen eines Arbei
 
 Lernpsychologie, Lerntheorien, Lehrverhalten; Lernmotivation, Planung, Organisation und Kontrolle von Lernprozessen, Aus- und Weiterbildungssysteme in Österreich.
 
-ANGEWANDTE MATHEMATIK
+### ANGEWANDTE MATHEMATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren kennen und nachhaltig anwenden können;
+- – die für die Berufspraxis notwendigen numerischen, algebraischen, geometrischen und statistischen Verfahren kennen und nachhaltig anwenden können;
 
-- - Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren können;
+- – Sachverhalte aus dem Fachgebiet mathematisch darstellen, durch Anwendung geeigneter Methoden Ergebnisse gewinnen und interpretieren können;
 
-- - die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen können.
+- – die für die Berufspraxis erforderliche Rechensicherheit erwerben und moderne Rechenhilfen praxisgerecht einsetzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. und 2. Semester:
+1. und 2. Semester:
 
 Vertiefung und Ergänzung von Vorkenntnissen:
 
-Grundrechenoperationen; Umformung von Termen, Verhältnisse und Proportionen; direkte und indirekte Proportionalität;
-
-Prozentrechnung; Potenzen und Wurzeln; Überschlagsrechnung;
-
-Statistische Kennzahlen.
+Grundrechenoperationen; Umformung von Termen, Verhältnisse und Proportionen; direkte und indirekte Proportionalität; Prozentrechnung; Potenzen und Wurzeln; Überschlagsrechnung; Statistische Kennzahlen.
 
 Geometrie:
 
@@ -274,25 +260,23 @@ Analysis:
 
 Elemente der Differenzial- und Integralrechnung.
 
-Anwendungen aus dem Fachgebiet. Gebrauch der in der Praxis
-
-üblichen Rechenhilfsmittel.
+Anwendungen aus dem Fachgebiet. Gebrauch der in der Praxis üblichen Rechenhilfsmittel.
 
 Je Semester ein bis zwei Schularbeiten.
 
-NATURWISSENSCHAFTLICHE GRUNDLAGEN
+### NATURWISSENSCHAFTLICHE GRUNDLAGEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die für die Berufspraxis bedeutsamen physikalischen, chemischen und ökologischen Grundlagenkennen;
+- – die für die Berufspraxis bedeutsamen physikalischen, chemischen und ökologischen Grundlagenkennen;
 
-- - weiterführende Literatur mit Verständnis lesen können.
+- – weiterführende Literatur mit Verständnis lesen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. und 2. Semester:
+1. und 2. Semester:
 
 Angewandte Physik:
 
@@ -308,21 +292,21 @@ Aufbau der Materie; chemische Reaktionen, Reaktionstypen, Elektrochemie; anorgan
 
 Anwendungen und Fallbeispiele im Umfeld des Fachgebietes.
 
-ANGEWANDTE INFORMATIK
+### ANGEWANDTE INFORMATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - den Aufbau, die Wirkungsweise und die Einsatzmöglichkeiten elektronischer Informationsverarbeitungsanlagen kennen;
+- – den Aufbau, die Wirkungsweise und die Einsatzmöglichkeiten elektronischer Informationsverarbeitungsanlagen kennen;
 
-- - Standardsoftware zur Lösung von Aufgaben des Fachgebietes auswählen und anwenden können;
+- – Standardsoftware zur Lösung von Aufgaben des Fachgebietes auswählen und anwenden können;
 
-- - Informationen auf elektronischem Wege beschaffen und weitergeben können.
+- – Informationen auf elektronischem Wege beschaffen und weitergeben können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Semester:
+1. Semester:
 
 Grundlagen der Informationsverarbeitung:
 
@@ -332,29 +316,29 @@ Arbeiten mit Softwarewerkzeugen:
 
 Textverarbeitung, Tabellenkalkulation, Präsentationssysteme, Projektmanagementsoftware, Internet, Mailsystem. Anwendungen und Fallbeispiele aus dem Fachbereich.
 
-PROJEKTSTUDIEN
+### PROJEKTSTUDIEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen Aufgaben aus dem Fachgebiet in Projektform umsetzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 4. Semester:
+4. Semester:
 
 Projektarbeit(en) aus den Themenbereichen der Pflichtgegenstände.
 
-B. Schulautonome Pflichtgegenstände
+## B. Schulautonome Pflichtgegenstände
 
-ENGLISCH
+## ENGLISCH
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - Englisch in routinemäßigen Situationen als gemeinschaftliches Verständigungs- und Informationsinstrument in einfachen Berufs- und Alltagssituationen einsetzen können;
+- – Englisch in routinemäßigen Situationen als gemeinschaftliches Verständigungs- und Informationsinstrument in einfachen Berufs- und Alltagssituationen einsetzen können;
 
-- - in den sprachlichen Fertigkeiten folgende Ziele auf dem Niveau „Basic User A2“ des Gemeinsamen Europäischen Referenzrahmens für Sprachen sicher erreichen bzw. das Niveau „Independent User B1“ anstreben, wobei in den Bereichen Sprechen und Schreiben
+- – in den sprachlichen Fertigkeiten folgende Ziele auf dem Niveau „Basic User A2“ des Gemeinsamen Europäischen Referenzrahmens für Sprachen sicher erreichen bzw. das Niveau „Independent User B1“ anstreben, wobei in den Bereichen Sprechen und Schreiben
 
 Verständlichkeit über sprachliche Richtigkeit zu stellen ist:
 
@@ -368,19 +352,17 @@ In Alltagssituationen und in beruflich relevanten Situationen an kurzen, struktu
 
 Lesen und Leseverständnis:
 
-Informationen einfacher Alltagstexte und berufsbezogener Texte zu vertrauten und konkreten Themen – auch unter Zuhilfenahme von Wörterbüchern - lesen und verstehen;
+Informationen einfacher Alltagstexte und berufsbezogener Texte zu vertrauten und konkreten Themen – auch unter Zuhilfenahme von Wörterbüchern – lesen und verstehen;
 
 Schreiben:
 
 Einfache Informationen zur eigenen Person und Situation sowie zum beruflichen Umfeld in kurzer, auch zusammenhängender Form verfassen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. und 2. Semester:
+1. und 2. Semester:
 
-Allgemeine und technisch-wirtschaftlich relevante
-
-Kommunikationsthemen:
+Allgemeine und technisch-wirtschaftlich relevante Kommunikationsthemen:
 
 Einfache Situationen aus dem allgemeinen und fachnahen Umfeld der Studierenden sowie aus dem fachpraktischen und fachtheoretischen Unterricht.
 
@@ -388,7 +370,7 @@ Wortschatz und sprachliche Strukturen:
 
 Wiederholung und Vertiefung der Grundkenntnisse; Aufbau eines relevanten Wortschatzes.
 
-- 3. und 4. Semester:
+3. und 4. Semester:
 
 Allgemeine und technisch-wirtschaftlich relevante Kommunikationsthemen:
 
@@ -400,11 +382,11 @@ Festigung und Erweiterung der inhaltlich erforderlichen Sprachstrukturen und des
 
 In jedem Semester ein bis zwei Schularbeiten, bei Bedarf auch mehrstündig.
 
-KOMMUNIKATION UND SCHRIFTVERKEHR
+### KOMMUNIKATION UND SCHRIFTVERKEHR
 
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt A mit folgender Ergänzung:
 
-- 3. und 4. Semester:
+3. und 4. Semester:
 
 Sprachnormen:
 
@@ -420,19 +402,19 @@ Lern- und Arbeitstechniken:
 
 Kritisches Bewerten von Informationen und Medieninhalten; Strukturieren und Aufbereiten von Informationen unter Einbeziehung von Fachliteratur; Zitieren.
 
-BETRIEBSTECHNIK
+### BETRIEBSTECHNIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - die Grundlagen der Planung und Steuerung gewerblicher und industrieller Betriebe kennen;
+- – die Grundlagen der Planung und Steuerung gewerblicher und industrieller Betriebe kennen;
 
-- - die gebräuchlichen Kostenrechnungssysteme einschließlich der Kalkulation kennen und durchführen können.
+- – die gebräuchlichen Kostenrechnungssysteme einschließlich der Kalkulation kennen und durchführen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. und 4. Semester:
+3. und 4. Semester:
 
 Kostenrechnung:
 
@@ -446,43 +428,43 @@ Aufgaben des betrieblichen Qualitätswesens. Technischer Arbeitsschutz. Maschine
 
 ## C. Freigegenstände
 
-UNTERNEHMENSFÜHRUNG
+## UNTERNEHMENSFÜHRUNG
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen anhand von Fallbeispielen den Gründungsprozess und die wichtigsten Aufgaben der Unternehmensführung kennen lernen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Semester:
+3. Semester:
 
 Phasen der Unternehmensgründung, Business-Plan. Einfache Fälle der Personalverrechnung.
 
-- 4. Semester:
+4. Semester:
 
 Kreativitätstechniken. Rechnungswesen. Erstellung und Bewertung von Angeboten.
 
-ZWEITSPRACHE DEUTSCH
+### ZWEITSPRACHE DEUTSCH
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - alters- und situationsgemäßes Hörverstehen und einen entsprechenden Wortschatz entwickeln;
+- – alters- und situationsgemäßes Hörverstehen und einen entsprechenden Wortschatz entwickeln;
 
-- - Aussprache und grammatikalische Strukturen für erfolgreiche Kommunikationsstrategien entwickeln;
+- – Aussprache und grammatikalische Strukturen für erfolgreiche Kommunikationsstrategien entwickeln;
 
-- - zunehmend komplexe Texte verstehen und situationsadäquate Lesetechniken anwenden können;
+- – zunehmend komplexe Texte verstehen und situationsadäquate Lesetechniken anwenden können;
 
-- - differenzierte, zusammenhängende und normgerechte Ausdrucksweise im Mündlichen wie im Schriftlichen beherrschen;
+- – differenzierte, zusammenhängende und normgerechte Ausdrucksweise im Mündlichen wie im Schriftlichen beherrschen;
 
-- - sich soziokultureller Unterschiede bewusst werden;
+- – sich soziokultureller Unterschiede bewusst werden;
 
-- - verschiedene Lerntechniken erwerben und sich Methoden des selbstständigen Arbeitens und selbsttätigen und selbst gesteuerten Lernens aneignen.
+- – verschiedene Lerntechniken erwerben und sich Methoden des selbstständigen Arbeitens und selbsttätigen und selbst gesteuerten Lernens aneignen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. und 2. Semester:
+1. und 2. Semester:
 
 Mündliche Kommunikation und Hörverständnis:
 
@@ -496,29 +478,25 @@ Sprachnormen:
 
 Festigung und Ausbau der erforderlichen Rechtschreibung und Grammatik; weiterführende Festigung und Ausbau der erforderlichen Rechtschreibung und Grammatik nach Bedarf.
 
-DEUTSCH
+### DEUTSCH
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - Informationsmittel zur Aussprache, Rechtschreibung, Grammatik und zum Ausdruck im Deutschen gewandt handhaben sowie allgemeine kulturelle und fachspezifische Informationen gezielt erschließen können;
+- – Informationsmittel zur Aussprache, Rechtschreibung, Grammatik und zum Ausdruck im Deutschen gewandt handhaben sowie allgemeine kulturelle und fachspezifische Informationen gezielt erschließen können;
 
-- - mündliche und schriftliche Kommunikationssituationen im persönlichen und beruflichen Bereich entwickeln und bewältigen, Sachverhalte adressatenadäquat und situationsgerecht dokumentieren und präsentieren sowie mit Texten aus der Berufspraxis selbstständig und kritisch umgehen können;
+- – mündliche und schriftliche Kommunikationssituationen im persönlichen und beruflichen Bereich entwickeln und bewältigen, Sachverhalte adressatenadäquat und situationsgerecht dokumentieren und präsentieren sowie mit Texten aus der Berufspraxis selbstständig und kritisch umgehen können;
 
-- - Medien als Institution und als Wirtschaftsfaktor sowie ihre Bildungs-, Unterhaltungs- und Informationsmöglichkeiten verstehen sowie in ihrem/seinem Lebensbereich zu bewusstem, kritischem und mitbestimmendem Umgang mit den Medien fähig sein.
+- – Medien als Institution und als Wirtschaftsfaktor sowie ihre Bildungs-, Unterhaltungs- und Informationsmöglichkeiten verstehen sowie in ihrem/seinem Lebensbereich zu bewusstem, kritischem und mitbestimmendem Umgang mit den Medien fähig sein.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. und 4. Semester:
+3. und 4. Semester:
 
 Mündliche und schriftliche Kommunikation:
 
-Argumentieren; Kommentieren; Fachreferat; Fachtexte; Statement;
-
-Interview; Gesprächs- und Diskussionsführung;
-
-Kommunikationstechniken; kreatives Schreiben.
+Argumentieren; Kommentieren; Fachreferat; Fachtexte; Statement; Interview; Gesprächs- und Diskussionsführung; Kommunikationstechniken; kreatives Schreiben.
 
 Sprachnormen:
 
@@ -530,13 +508,9 @@ Gestaltungskriterien und Manipulationsmittel der Massenmedien.
 
 Mündliche und schriftliche Kommunikation:
 
-Rede und Vortrag; Analysen und Stellungnahmen;
+Rede und Vortrag; Analysen und Stellungnahmen; Einstellungsgespräch; Verhandlung, Debatte; Facharbeit; Präsentationstechnik.
 
-Einstellungsgespräch; Verhandlung, Debatte; Facharbeit;
-
-Präsentationstechnik.
-
-- 4. Semester:
+4. Semester:
 
 Sprachnormen:
 
@@ -544,23 +518,19 @@ Festigung und Erweiterung; Rechtschreibung, Zeichensetzung, Wortschatz und Sprac
 
 Literatur, Kunst und Gesellschaft:
 
-Kultur- und geistesgeschichtliche Epochen des auslaufenden
-
-- 19. Jahrhunderts bis zur Gegenwart; Interpretieren und Werten von
-
-Texten; Bezüge zu anderen Kunstformen.
+Kultur- und geistesgeschichtliche Epochen des auslaufenden 19. Jahrhunderts bis zur Gegenwart; Interpretieren und Werten von Texten; Bezüge zu anderen Kunstformen.
 
 Medien:
 
 Analyse von Medieninhalten.
 
-ENGLISCH
+### ENGLISCH
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Studierenden sollen
 
-- - allgemeine und beruflich relevante Kommunikationssituationen in der Fremdsprache auf der Basis des Hörverstehens, des Leseverstehens, des Sprechens und des Schreibens bewältigen können.
+- – allgemeine und beruflich relevante Kommunikationssituationen in der Fremdsprache auf der Basis des Hörverstehens, des Leseverstehens, des Sprechens und des Schreibens bewältigen können.
 
 Es sollen dabei technische Kommunikations- und Informationsmittel situationsgerecht eingesetzt und moderne Arbeits-, Präsentations- und Moderationstechniken angewendet werden.
 
@@ -568,39 +538,37 @@ Bezugnehmend auf den Gemeinsamen Europäischen Referenzrahmen für Sprachen (GER
 
 Die Studierenden sollen im Bereich des Hörens:
 
-- - standardsprachliche Äußerungen zu allgemeinen Themen (auch im Radio, Kino und Fernsehen), sowie Fachdiskussionen im Spezialgebiet verstehen und auf den Kontext schließen können;
+- – standardsprachliche Äußerungen zu allgemeinen Themen (auch im Radio, Kino und Fernsehen), sowie Fachdiskussionen im Spezialgebiet verstehen und auf den Kontext schließen können;
 
-- - die Hauptaussagen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten Themen verstehen und verschiedene Hörverständnisstrategien anwenden können.
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten Themen verstehen und verschiedene Hörverständnisstrategien anwenden können.
 
 Die Studierenden sollen im Bereich des Lesens:
 
-- - allgemeine und fachliche schriftliche Äußerungen aus unterschiedlichen Textsorten (Nachrichten, Berichte, Artikel, Korrespondenz oder Anleitung), allenfalls unter Zuhilfenahme von Wörterbüchern, lesen und verstehen oder aus dem Kontext erschließen können; wobei bei Fachtexten aus dem eigenen beruflichen Umfeld ein höheres Detailverständnis erreicht werden soll;
+- – allgemeine und fachliche schriftliche Äußerungen aus unterschiedlichen Textsorten (Nachrichten, Berichte, Artikel, Korrespondenz oder Anleitung), allenfalls unter Zuhilfenahme von Wörterbüchern, lesen und verstehen oder aus dem Kontext erschließen können; wobei bei Fachtexten aus dem eigenen beruflichen Umfeld ein höheres Detailverständnis erreicht werden soll;
 
-- - verschiedene Lesetechniken beherrschen, wobei bei Fachtexten ein höheres Detailverständnis erreicht werden soll.
+- – verschiedene Lesetechniken beherrschen, wobei bei Fachtexten ein höheres Detailverständnis erreicht werden soll.
 
 Die Studierenden sollen im Bereich des Sprechens:
 
-- - aktiv an allgemeinen und fachspezifischen Gesprächen teilnehmen, Erfahrungen austauschen und sich an Diskussionen beteiligen können;
+- – aktiv an allgemeinen und fachspezifischen Gesprächen teilnehmen, Erfahrungen austauschen und sich an Diskussionen beteiligen können;
 
-- - Sprachfunktionen wie berichten, beschreiben, Stellungnahmen abgeben, erörtern, die Abfolge von Ereignissen darlegen und zusammenfassen, logisch argumentieren, Standpunkte vertreten können;
+- – Sprachfunktionen wie berichten, beschreiben, Stellungnahmen abgeben, erörtern, die Abfolge von Ereignissen darlegen und zusammenfassen, logisch argumentieren, Standpunkte vertreten können;
 
-- - Strategien zur Gesprächsführung, zur Fehlerkorrektur und zur Selbstkontrolle anwenden können;
+- – Strategien zur Gesprächsführung, zur Fehlerkorrektur und zur Selbstkontrolle anwenden können;
 
-- - sich in Bezug auf die Qualität der eingesetzten sprachlichen Mittel in Alltags- und Berufssituationen weitgehend fließend und korrekt ausdrücken können.
+- – sich in Bezug auf die Qualität der eingesetzten sprachlichen Mittel in Alltags- und Berufssituationen weitgehend fließend und korrekt ausdrücken können.
 
 Die Studierenden sollen im Bereich des Schreibens:
 
-- - klare, strukturierte und detaillierter ausgeführte Texte in Form von Aufsätzen, Berichten, Zusammenfassungen und Kommentaren in angemessenem Stil schreiben können;
+- – klare, strukturierte und detaillierter ausgeführte Texte in Form von Aufsätzen, Berichten, Zusammenfassungen und Kommentaren in angemessenem Stil schreiben können;
 
-- - einschlägige Korrespondenzen im Berufsfeld abwickeln können.
+- – einschlägige Korrespondenzen im Berufsfeld abwickeln können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. und 4. Semester:
+3. und 4. Semester:
 
-Allgemeine und technisch-wirtschaftlich relevante
-
-Kommunikationsthemen:
+Allgemeine und technisch-wirtschaftlich relevante Kommunikationsthemen:
 
 Aktuelle Themenkreise zu internationalen, allgemein politischen und umweltrelevanten Entwicklungen auf anspruchvollem Niveau. Technisch und wirtschaftlich relevante Themen des Berufsfeldes. Themen aus dem Feld der eigenen beruflichen Weiterentwicklung und Karriere. Kurzreferate und Präsentationen zu Themen aus den obigen Themenbereichen.
 
@@ -610,17 +578,17 @@ Ausbau und Festigung von Sprachstrukturen und Wortschatz, wie sie für die Ausdr
 
 Eine oder zwei Schularbeiten im Semester, bei Bedarf auch zweistündig.
 
-ANGEWANDTE MATHEMATIK
+### ANGEWANDTE MATHEMATIK
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt A und zusätzlich:
 
-- - mathematische Sachverhalte darstellen und Verfahren begründen können.
+- – mathematische Sachverhalte darstellen und Verfahren begründen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. und 4. Semester:
+3. und 4. Semester:
 
 Lineare Algebra und Geometrie:
 
