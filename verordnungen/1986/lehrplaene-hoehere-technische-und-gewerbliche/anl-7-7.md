@@ -222,7 +222,7 @@ ____________________________________________________________________
 
 II. ALLGEMEINES BILDUNGSZIEL
 
-Der Aufbaulehrgang für Tourismus hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf die §§ 2 und 73 Abs. 1 lit. b des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die Hotelfachschule, Tourismusfachschule, dreijährige Fachschule für wirtschaftliche Berufe, Fachschule für Mode und Bekleidungstechnik oder die Handelsschule erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Tourismus zu führen. Dies gilt auch für Absolventinnen und Absolventen einer Lehre in den Berufen Köchin bzw. Koch, Restaurantfachfrau bzw. Restaurantfachmann, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin bzw. Reisebüroassistent mit erfolgreich abgelegter Lehrabschlussprüfung, soweit sie einen Vorbereitungslehrgang gemäß § 59 Abs. 1 Z. 2 lit. a des Schulorganisationsgesetzes erfolgreich absolviert haben.
+Der Aufbaulehrgang für Tourismus hat im Sinne der §§65 und 72 unter Bedachtnahme auf die §§2 und 73 Abs.1 lit.b des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die Hotelfachschule, Tourismusfachschule, dreijährige Fachschule für wirtschaftliche Berufe, Fachschule für Mode und Bekleidungstechnik oder die Handelsschule erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Tourismus zu führen. Dies gilt auch für Absolventinnen und Absolventen einer Lehre in den Berufen Köchin bzw. Koch, Restaurantfachfrau bzw. Restaurantfachmann, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin bzw. Reisebüroassistent mit erfolgreich abgelegter Lehrabschlussprüfung, soweit sie einen Vorbereitungslehrgang gemäß §59 Abs.1 Z2 lit.a des Schulorganisationsgesetzes erfolgreich absolviert haben.
 
 Es sind insbesondere Denkmethoden sowie Arbeits- und Entscheidungshaltungen zu vermitteln, die die Schülerinnen und Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes in der Wirtschaft, insbesondere in der Tourismus- und Freizeitwirtschaft, als auch zur Aufnahme eines wissenschaftlichen Studiums befähigen.
 
@@ -268,11 +268,11 @@ III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 IIIa. Allgemeine Bestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Stamm- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichtes. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Schulautonome Lehrplanbestimmungen (§6 Abs.1 des Schulorganisationsgesetzes) eröffnen im Stamm- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichtes. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
 Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die personellen, räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
-Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
+Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
 
 Die Dauer der Schularbeiten ist durch den Schulgemeinschaftsausschuss innerhalb des vorgegebenen Rahmens für den gesamten Ausbildungsgang fest zu legen.
 
@@ -296,7 +296,7 @@ Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (I. bis I
 
 IIIc. Schulautonome Lehrstoffverteilung
 
-Die Aufteilung des Lehrstoffes auf die einzelnen Jahrgänge nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kund zu machen. Dieser Lehrstoffverteilung auf die einzelnen Schulstufen ist ein alle Jahrgänge umfassendes Gesamtkonzept der Schule zu Grunde zu legen, das auf Querverbindungen zwischen den Unterrichtsgegenständen und die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht nimmt.
+Die Aufteilung des Lehrstoffes auf die einzelnen Jahrgänge nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kund zu machen. Dieser Lehrstoffverteilung auf die einzelnen Schulstufen ist ein alle Jahrgänge umfassendes Gesamtkonzept der Schule zu Grunde zu legen, das auf Querverbindungen zwischen den Unterrichtsgegenständen und die Durchlässigkeit des österreichischen Schulsystems (§3 des Schulorganisationsgesetzes) Bedacht nimmt.
 
 IIId. Schulautonomer Erweiterungsbereich
 
@@ -368,51 +368,51 @@ V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 - a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl.II Nr.571/2003 idF BGBl.II Nr.283/2004.
 
 - b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl.II Nr.130/2009.
 
 - c) Altkatholischer Religionsunterricht
 
-Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemein bildenden höheren Schulen zu verwenden.
+Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß §7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemein bildenden höheren Schulen zu verwenden.
 
 - d) Islamischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+Siehe die Bekanntmachung BGBl. Nr.421/1983.
 
 - e) Israelitischer Religionsunterricht
 
-Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+Die Bekanntmachung BGBl. Nr.88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
 - f) Neuapostolischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
+Siehe die Bekanntmachung BGBl.II Nr.82/2006.
 
 - g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
 
 letzten Tage
 
-Siehe die Bekanntmachung BGBl. Nr. 239/1988.
+Siehe die Bekanntmachung BGBl. Nr.239/1988.
 
 - h) Orientalisch-orthodoxer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
+Siehe die Bekanntmachung BGBl.II Nr.201/2004.
 
 - i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+Siehe die Bekanntmachung BGBl. Nr.441/1991.
 
 - j) Buddhistischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 255/1992.
+Siehe die Bekanntmachung BGBl. Nr.255/1992.
 
-VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN
+## VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN
 
-UNTERRICHTSGEGENSTÄNDE
+## UNTERRICHTSGEGENSTÄNDE
 
-A. Pflichtgegenstände
+## A. Pflichtgegenstände
 
 A.1. Stammbereich
 
@@ -756,7 +756,7 @@ Rolle der Präsentatorin/des Präsentators, persönliche Wirkung der Präsentato
 
 Selbstpräsentation.
 
-3. ALLGEMEINBILDUNG
+## 3. ALLGEMEINBILDUNG
 
 3.1. DEUTSCH
 
@@ -1750,7 +1750,7 @@ Branchenübliche Software.
 
 - 7. BEWEGUNG UND SPORT; SPORTLICHE ANIMATION
 
-Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
+Siehe die Verordnung BGBl. Nr.37/1989 in der jeweils geltenden Fassung.
 
 Ergänzungen für den Bereich „Sportliche Animation“:
 
@@ -1766,7 +1766,7 @@ Die theoretischen Grundlagen der Animation sollten fächerübergreifend in die P
 
 Dem Grundsatz einer effektiven Unterrichtsführung soll durch die Vielfalt der Organisationsformen und Unterrichtsmethoden entsprochen werden, mit allen Möglichkeiten des klassen-, schulstufen- oder schulartenübergreifenden Unterrichts, zB in Gruppen mit Wahlsportarten. Dabei soll der Bereich der Animation verstärkt erarbeitet werden.
 
-A.2. Schulautonomer Erweiterungsbereich
+## A.2. Schulautonomer Erweiterungsbereich
 
 (Schulautonome Pflichtgegenstände)
 

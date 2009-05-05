@@ -196,11 +196,11 @@ Ausgestattet mit theoretischem Wissen und praktischem Können, soll der Schüler
 
 Der Schüler soll zu kreativem und selbsttätigem Handeln befähigt sein und die Notwendigkeit einer ständigen Weiterbildung erkennen.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 IIIa. Allgemeine Bestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand "Religion"), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Semester an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Semester an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
 Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
@@ -264,7 +264,7 @@ Siehe die Bekanntmachung BGBl. Nr. 416/1989.
 
 - b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
 - c) Altkatholischer Religionsunterricht
 
@@ -302,7 +302,7 @@ VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN
 
-A. Pflichtgegenstände
+## A. Pflichtgegenstände
 
 KERNBEREICH
 

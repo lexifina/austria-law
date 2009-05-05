@@ -240,7 +240,7 @@ CAD ................... (2) (2) (2) (2) (-) (8) II
 
 II. ALLGEMEINES BILDUNGSZIEL
 
-Die Höhere Lehranstalt für Mode und Bekleidungstechnik dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb höherer Bildung auf dem Gebiet der Bekleidungswirtschaft.
+Die Höhere Lehranstalt für Mode und Bekleidungstechnik dient im Sinne der §§65 und 72 unter Bedachtnahme auf §2 des Schulorganisationsgesetzes dem Erwerb höherer Bildung auf dem Gebiet der Bekleidungswirtschaft.
 
 Es sind insbesondere Denkmethoden sowie Arbeits- und Entscheidungshaltungen zu vermitteln, die den Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes in der Wirtschaft, insbesondere in der Bekleidungswirtschaft, als auch zur Aufnahme eines wissenschaftlichen Studiums befähigen.
 
@@ -256,15 +256,15 @@ Er soll sich mit der Gesellschaft, der Kultur und der Wirtschaft Österreichs un
 
 Der Schüler soll zu kreativem und selbsttätigem Handeln befähigt sein und die Notwendigkeit einer ständigen Weiterbildung erkennen.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 IIIa. Allgemeine Bestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand "Religion"), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Schulautonome Lehrplanbestimmungen (§6 Abs.1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
 Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
-Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
+Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
 
 IIIb. Schulautonome Abweichungen von der Stundentafel
 
@@ -272,7 +272,7 @@ In der Stundentafel ist für die einzelnen Jahrgänge im Bereich der Pflichtgege
 
 Die in der Stundentafel enthaltene Aufteilung der Wochenstunden der Pflichtgegenstände (Kern- und Erweiterungsbereich) kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
 
-- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Kernbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Abweichend davon kann schulautonom festgelegt werden, dass statt des Pflichtgegenstandes "Zweite Lebende Fremdsprache" das Stundenausmaß in "Deutsch" und/oder "Englisch" entsprechend erhöht wird. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Jahrgängen zu führen.
+- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Kernbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Abweichend davon kann schulautonom festgelegt werden, dass statt des Pflichtgegenstandes “Zweite Lebende Fremdsprache” das Stundenausmaß in “Deutsch” und/oder “Englisch” entsprechend erhöht wird. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Jahrgängen zu führen.
 
 - 2. Im Verlauf der gesamten Ausbildung können im Ausmaß von maximal zehn Wochenstunden im Bereich der schulautonomen Pflichtgegenstände Pflichtgegenstände vertieft und erweitert werden und/oder Seminare geführt werden.
 
@@ -320,51 +320,51 @@ V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 - a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
+Siehe die Bekanntmachung BGBl.II Nr.571/2003.
 
 - b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl.II Nr.130/2009.
 
 - c) Altkatholischer Religionsunterricht
 
-Der altkatholische Religionsunterricht wird im allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen zu verwenden.
+Der altkatholische Religionsunterricht wird im allgemeinen als Gruppenunterricht gemäß §7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen zu verwenden.
 
 - d) Islamischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+Siehe die Bekanntmachung BGBl. Nr.421/1983.
 
 - e) Israelitischer Religionsunterricht
 
-Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
+Die Bekanntmachung BGBl. Nr.88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
 - f) Neuapostolischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 269/1986.
+Siehe die Bekanntmachung BGBl. Nr.269/1986.
 
 - g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
 
 letzten Tage
 
-Siehe die Bekanntmachung BGBl. Nr. 239/1988.
+Siehe die Bekanntmachung BGBl. Nr.239/1988.
 
 - h) Syrisch-orthodoxer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 467/1988.
+Siehe die Bekanntmachung BGBl. Nr.467/1988.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr.441/1991.
 
 - j) Buddhistischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 255/1992.
+Siehe die Bekanntmachung BGBl. Nr.255/1992.
 
 VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
 
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN
 
-A. Pflichtgegenstände
+## A. Pflichtgegenstände
 
-KERNBEREICH
+## KERNBEREICH
 
 2. DEUTSCH
 
@@ -2098,11 +2098,11 @@ Kriterien der Qualitätskontrolle.
 
 23. BEWEGUNG UND SPORT
 
-Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
+Siehe die Verordnung BGBl. Nr.37/1989 in der jeweils geltenden Fassung.
 
-ERWEITERUNGSBEREICH
+## ERWEITERUNGSBEREICH
 
-a) Ausbildungsschwerpunkte
+## a) Ausbildungsschwerpunkte
 
 BEKLEIDUNGSTECHNIK
 
@@ -2610,7 +2610,7 @@ Formen geführt werden:
 
 - 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
 
-Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
+Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
 
 Soferne in der Bildungs- und Lehraufgabe oder im Lehrstoff Zusätze festgelegt werden, sind diese mit den entsprechenden Bestimmungen des jeweiligen Pflichtgegenstandes sorgfältig abzustimmen. Es ist darauf zu achten, daß im Lehrstoff der einzelnen Jahrgänge auch im Hinblick auf die übrigen Pflichtgegenstände keine Überschneidungen auftreten.
 
@@ -2722,7 +2722,7 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich. Dem thema
 
 - b) Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-Unverbindliche Übung
+## Unverbindliche Übung
 
 SPIELMUSIK
 
@@ -2734,7 +2734,7 @@ Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff
 
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 
-Unverbindliche Übung
+## Unverbindliche Übung
 
 CHORGESANG
 

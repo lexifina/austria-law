@@ -394,7 +394,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
 
 - b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
 - c) Altkatholischer Religionsunterricht
 
@@ -430,11 +430,11 @@ Siehe die Bekanntmachung BGBl. Nr. 441/1991.
 
 Siehe die Bekanntmachung BGBl. Nr. 255/1992.
 
-VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN
+## VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN
 
-UNTERRICHTSGEGENSTÄNDE
+## UNTERRICHTSGEGENSTÄNDE
 
-A. Pflichtgegenstände
+## A. Pflichtgegenstände
 
 A.1. Stammbereich
 
@@ -1440,7 +1440,7 @@ Betriebspraktische Übungen und Anwendungen aus ausgewählten Bereichen touristi
 
 Branchenübliche Software.
 
-A.2. Schulautonomer Erweiterungsbereich
+## A.2. Schulautonomer Erweiterungsbereich
 
 (Schulautonome Pflichtgegenstände)
 

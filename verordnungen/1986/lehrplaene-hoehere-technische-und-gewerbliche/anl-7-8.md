@@ -198,11 +198,11 @@ II. ALLGEMEINES BILDUNGSZIEL
 
 Der Aufbaulehrgang für Mode- und Bekleidungstechnik hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode und Bekleidungstechnik erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode und Bekleidungstechnik zu führen. Absolventen der vierjährigen Fachschule für Mode und Bekleidungstechnik sind berechtigt, unmittelbar in den II. Jahrgang des Aufbaulehrganges einzutreten, wobei bei Bedarf im Rahmen der Schulautonomie unterstützende Maßnahmen zu setzen sind.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 IIIa. Allgemeine Bestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand "Religion"), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
 Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
@@ -266,7 +266,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
 
 - b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
 - c) Altkatholischer Religionsunterricht
 
@@ -306,9 +306,9 @@ AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 
 GRUNDSÄTZE
 
-A. Pflichtgegenstände
+## A. Pflichtgegenstände
 
-KERNBEREICH
+## KERNBEREICH
 
 2. DEUTSCH
 
@@ -1314,9 +1314,9 @@ Kriterien der Qualitätskontrolle.
 
 Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
-ERWEITERUNGSBEREICH
+## ERWEITERUNGSBEREICH
 
-a) Ausbildungsschwerpunkte
+## a) Ausbildungsschwerpunkte
 
 BEKLEIDUNGSTECHNIK
 
@@ -1906,7 +1906,7 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich. Dem thema
 
 - b) Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-Unverbindliche Übung
+## Unverbindliche Übung
 
 SPIELMUSIK
 
@@ -1918,7 +1918,7 @@ Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff
 
 Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
 
-Unverbindliche Übung
+## Unverbindliche Übung
 
 CHORGESANG
 

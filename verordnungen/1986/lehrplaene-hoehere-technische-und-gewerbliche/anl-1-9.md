@@ -306,7 +306,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
 
   - b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
   - c) Altkatholischer Religionsunterricht
 
