@@ -1,4 +1,4 @@
-Anlage
+### Anlage
 
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
 
@@ -114,7 +114,7 @@ Vortrocknen und Zerkleinern des Rohmaterials, Aufbereiten einschließlich des Br
 
   - b) Bedienung der Tunnel-, Kammer- und Herdwagenöfen.
 
-- 12. Glashütten, Erzeugung von Steinwolle
+- 12. Glaserzeugung, Glasbe- und Glasverarbeitung, Erzeugung von Steinwolle
 
 Wannenöfen, Hafenöfen, Tageswannen, kontinuierlich betriebene Gesteinsschmelzöfen, Maschinen für die vollautomatische Glasverarbeitung und synchrongeschaltete Bearbeitungsmaschinen, Kühlöfen
 
@@ -992,7 +992,7 @@ Bedienen und Überwachen von automatischen Produktionsanlagen zum Abdichten von 
 
 Einziehen und Einknüpfen am Webstuhl, Bedienen der Webmaschine.
 
-- 55. Erzeugung von Rapsmethylester und der dabei anfallenden Zwischenprodukte:
+- 55. Erzeugung von Fettsäure-Methylester und der dabei anfallenden Zwischenprodukte:
 
 Kontroll-, Regelungs- und Steuertätigkeiten im Zuge des Produktionsprozesses einschließlich allenfalls erforderlicher Ein- und Auslagerungstätigkeiten.
 
