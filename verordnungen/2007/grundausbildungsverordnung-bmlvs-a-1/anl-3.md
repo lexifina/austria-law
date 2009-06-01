@@ -1,149 +1,21 @@
-Anlage 3
+### Anlage 3
 
-Lehr- und Stundenplan
+## Lehr- und Stundenplan
 
-„Basismodul A 1“
+## „Basismodul A 1“
 
-____________________________________________________________________
+| Ausbildungs- und Prüfungsfach | Richtstundenanzahl | Lehrinhalte – Schwerpunkte |
 
-Ausbildungs- und Richt-
+| Österreichisches Verfassungsrecht und Behördenorganisation sowie Recht der Europäischen Union | 30 | Grundprinzipien der Verfassung, Stufenbau der Rechtsordnung, Kompetenzverteilung zwischen Bund und Ländern, Weg der Bundesgesetzgebung, Organisation der Verwaltung und Gerichtsbarkeit, Selbstverwaltung, Rechtsschutz und Kontrolle, Grund- und Freiheitsrechte, Rechtsgrundlagen und Strukturen der Europäischen Union insbesondere im Bereich der Europäischen Sicherheits- und Verteidigungspolitik |
 
-Prüfungsfach stunden- Lehrinhalte - Schwerpunkte
+| Dienst- und Besoldungsrecht der Bundesbediensteten | 27 | Darstellung der Rahmenbedingungen des Öffentlichen Dienstes und Unterschiede zur Privatwirtschaft, Unterschiede der Dienstverhältnisse innerhalb des Öffentlichen Dienstes unter gezielter Berücksichtigung der Besonderheiten im Ressort, Rechte und Pflichten im Dienstverhältnis, Besoldungsrecht im Öffentlichen Dienst, Darstellung weiterer relevanter Rechtsbereiche insbesondere des Bundesgleichbehandlungsrechtes, des Bundesbedienstetenschutzes, der ressortbezogenen Aspekte der Lehrlingsausbildung sowie der Aspekte des Pensions- und Sozialversicherungsrechtes, Personalvertretungsrecht |
 
-anzahl
+| Verwaltungsverfahrensrecht I | 25 | Einführungsgesetz zu den Verwaltungsverfahrensgesetzen, Allgemeines Verwaltungsverfahrensgesetz, Verwaltungsstrafgesetz, Zustellgesetz |
 
-____________________________________________________________________
+| Wehrrecht I | 36 | Wehrverfassung, Wehrgesetz, Heeresdisziplinargesetz, Heeresgebührengesetz, Auslandseinsatzrecht, Militärbefugnisgesetz, Grundzüge des Sperrgebietsgesetzes, des Munitionslagergesetzes und des Militärauszeichnungsgesetzes |
 
-Verfassungsrecht und 32 Grundprinzipien der Verfassung,
+| Grundlagen des Haushaltsrechtes des Bundes | 20 | Grundlagen der Staatsverrechnung und der wichtigsten Haushaltsvorschriften des Bundes, Grundzüge der bundessportrechtlichen Förderungsverwaltung |
 
-Behördenorganisation Stufenbau der Rechtsordnung,
+| Zusätzliches Ausbildungsfach | Richtstundenanzahl | Lehrinhalte – Schwerpunkte |
 
-sowie Recht der Kompetenzverteilung zwischen Bund
-
-Europäischen Union und Ländern, Weg der
-
-Bundesgesetzgebung, Organisation
-
-der Verwaltung und
-
-Gerichtsbarkeit,
-
-Selbstverwaltung, Rechtsschutz
-
-und Kontrolle, Grund- und
-
-Freiheitsrechte, Rechtsgrundlagen
-
-und Strukturen der Europäischen
-
-Union insbesondere im Bereich der
-
-Europäischen Sicherheits- und
-
-Verteidigungspolitik
-
-____________________________________________________________________
-
-Dienst- und 27 Darstellung der Rahmenbedingungen
-
-Besoldungsrecht der des Öffentlichen Dienstes und
-
-Bundesbediensteten Unterschiede zur
-
-Privatwirtschaft, Unterschiede
-
-der Dienstverhältnisse innerhalb
-
-des Öffentlichen Dienstes unter
-
-gezielter Berücksichtigung der
-
-Besonderheiten im Ressort, Rechte
-
-und Pflichten im
-
-Dienstverhältnis, Besoldungsrecht
-
-im Öffentlichen Dienst,
-
-Darstellung weiterer relevanter
-
-Rechtsbereiche insbesondere des
-
-Bundesgleichbehandlungsrechtes,
-
-des Bundesbedienstetenschutzes,
-
-der ressortbezogenen Aspekte der
-
-Lehrlingsausbildung sowie der
-
-Aspekte des Pensions- und
-
-Sozialversicherungsrechtes,
-
-Personalvertretungsrecht
-
-____________________________________________________________________
-
-Verwaltungs- 25 Einführungsgesetz zu den
-
-verfahrensrecht I Verwaltungsverfahrensgesetzen,
-
-Allgemeines
-
-Verwaltungsverfahrensgesetz,
-
-Verwaltungsstrafgesetz,
-
-Zustellgesetz
-
-____________________________________________________________________
-
-Wehrrecht I 32 Wehrverfassung, Wehrgesetz,
-
-Heeresdisziplinargesetz,
-
-Heeresgebührengesetz,
-
-Auslandseinsatzrecht,
-
-Militärbefugnisgesetz, Erörterung
-
-aktueller rechtspolitischer
-
-Problemstellungen
-
-____________________________________________________________________
-
-Grundlagen des 16 Grundlagen der Staatsverrechnung
-
-Haushaltsrechtes des und der wichtigsten
-
-Bundes Haushaltsvorschriften des Bundes
-
-____________________________________________________________________
-
-Zusätzliches Richt-
-
-Ausbildungsfach stunden- Lehrinhalte - Schwerpunkte
-
-anzahl
-
-____________________________________________________________________
-
-Grundsätze der 24 Wahrnehmung, Körpersprache und
-
-Führung und der Kommunikation, Teamentwicklung
-
-Kommunikation sowie und Führungsstile, Grundlagen der
-
-Organisationslehre Argumentation, Grundsätze der
-
-Organisationsformen, „New Public
-
-Management“, „Gender
-
-Mainstreaming“
-
-____________________________________________________________________
+| Grundsätze der Führung und der Kommunikation sowie Organisationslehre | 24 | Wahrnehmung, Körpersprache und Kommunikation, Teamentwicklung und Führungsstile, Grundlagen der Argumentation, Grundsätze der Organisationsformen, „New Public Management“, „Gender Mainstreaming“ |
