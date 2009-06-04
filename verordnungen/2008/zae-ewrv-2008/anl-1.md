@@ -4,370 +4,60 @@
 
 | Land | Ausbildungs-nachweis | Ausstellende Stelle | Zusätzliche Bescheinigung | Stichtag |
 
-| 1. | Belgien | Diploma van | - De universiteiten/ |
+| 1. | Belgien | Diploma van tandarts/ Diplôme licencié en science dentaire | - De universiteiten/Les universités - De bevoegde Examencommissie van de Vlaamse Gemeenschap/Le Jury compétent d'enseignement de la Communauté française | 28. Jänner 1980 |
 
-| tandarts/ | Les universités |
+| 2. | Bulgarien | Диплома за Висше образование на образователно- квалифика- ционна степен „Магистър“ по „Дентална медицина“ с профе-сионална квалификация „Магистър- лекар по дентална медицина“ | Университет | 1. Jänner 2007 |
 
-| Diplôme licencié | - De bevoegde |
+| 3. | Dänemark | Bevis for tandlægeek-samen (odontologisk-kandidateksa-men) | Tandlægehøjskolerne, Sundhedsvidenskabe-ligt universitetsfakultet | - Autorisation som tandlæge, udstedt af Sundhedsstyrel-sen - Tilladelse til Selvstændig virke som tandlæge | 28. Jänner 1980 |
 
-| en science | Examencommissie |
+| 4. | Deutsch- land | Zeugnis über die Zahnärztliche Prüfung | Zuständige Behörden | 28. Jänner 1980 |
 
-| dentaire | van de Vlaamse | 28. Jänner 1980 |
+| 5. | Estland | Diplom hambaarstitea-duse õppekava läbimise kohta | Tartu Ülikool | 1. Mai 2004 |
 
-| Gemeenschap/Le |
+| 6. | Finnland | Hammaslääketie- Teen Lisensiaatin tutkinto/ Odontologie licentiatexamen | - Helsingin yliopisto/ Helsingfors universitet - Oulun yliopisto - Turun yliopisto | Terveydenhuol- lon oikeusturva- keskuksen päätös käytännön palvelun hyväksymisestä/ Beslut av Rättskyddscen- tralen för hälsovården om godkännande av praktisk tjänstgöring | 1. Jänner 1994 |
 
-| Jury compétent |
+| 7. | Frank-reich | Diplôme d'Etat de docteur en chirurgie dentaire | Universités | 28. Jänner 1980 |
 
-| d'enseignement de la |
+| 8. | Griechen-land | Πτυχίo Οδovτιατρικής | Παvεπιστήμιo | 1. Jänner 1981 |
 
-| Communauté |
+| 9. | Irland | - Bachelor in Dental Science (B.Dent.Sc.) - Bachelor of Dental Surgery (BDS) - Licentiate in Dental Surgery (LDS) | - Universities - Royal College of Surgeons in Ireland | 28. Jänner 1980 |
 
-| française |
+| 10. | Island | Próf frá Tannlæknadeild Háskóla Íslands | Tannlæknadeild Háskóla Íslands | 1. Jänner 1994 |
 
-| 2. | Bulgarien | Диплома за | Факултет по |
+| 11. | Italien | Diploma di laurea in Odontoiatria e Protesi Dentaria | Università | Diploma di Abilitazione all'esercizio della professione di odontoiatra | 28. Jänner 1980 |
 
-| висше | дентална |
+| 12. | Lettland | Zobārsta diploms | Universitātes tipa augstskola | Rezidenta diploms par zobārsta pēcdiploma izglītības programmas pabeigšanu, ko izsniedz universitātes tipa augstskola un „Sertifikāts“ – kompetentas iestādes izsniegts dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu zobārstniecībā | 1. Mai 2004 |
 
-| образование на | медицина към |
+| 13. | Litauen | Aukštojo mokslo diplomas, nurodantis suteiktą gydytojo odontologo kvalifikaciją | Universitetas | Internatūros pažymėjimas, nurodantis suteiktą gydytojo odontologo profesinę kvalifikaciją | 1. Mai 2004 |
 
-| образователнок | Медицински |
+| 14. | Luxem- burg | Diplôme d'Etat de docteur en médecine dentaire | Jury d'examen d'Etat | 28. Jänner 1980 |
 
-| валификацио | университет |
+| 15. | Malta | Lawrja fil- Kirurġija Dentali | Universita`ta' Malta | 1. Mai 2004 |
 
-| нна степен |
+| 16. | Nieder-lande | Universitair getuigschrift van een met goed gevolg afgelegd tandartsexamen | Faculteit Tandheelkunde | 28. Jänner 1980 |
 
-| ‚Магистър‘по |
+| 17. | Norwegen | Master i odontologi | Odontologisk universitetsfakultet | 1. Jänner 1994 |
 
-| ‚Дентална | 1. Jänner 2007 |
+| 18. | Polen | Dyplom Ukończenia Studiów wyższych z tytułem „lekarz dentysta“ | - Akademia Medyczna, - Uniwersytet Medyczny, - Collegium Medicum Uniwersytetu Jagiellońskiego | Lekarsko – Dentystyczny Egzamin Państwowy | 1. Mai 2004 |
 
-| мед-ицина‘ с |
+| 19. | Portugal | Carta de curso de licenciatura em medicina dentária | - Faculdades - Institutos Superiores | 1. Jänner 1986 |
 
-| професионална |
+| 20. | Rumänien | Diplomă de licenţă de medic dentist | Universităţi | 1. Jänner 2007 |
 
-| квалификация |
+| 21. | Schweden | Tandläkar- examen | - Universitetet i Umeå - Universitetet i Göteborg - Karolinska Institutet - Malmö Högskola | Endast för Examensbevis som erhållits före den 1 juli 1995, ett Utbildningsbevis som utfärdats av Socialstyrelsen | 1. Jänner 1994 |
 
-| ‚Магистър |
+| 22. | Schweize- rische Eidgenos- senschaft | Eidgenössisches Zahnarztdiplom/ Diplôme fédérale de médecin- dentiste/Diploma federale di medico-dentista | Eidgenössisches Departement des Innern/Départment fédéral de l´intérieur/ Dipartimento federale dell´interno | 1. Juni 2002 |
 
-| лекар по |
+| 23. | Slowakei | Vysokoškolský diplom o udelení akademického titulu „doktor zubného lekárstva“ („MDDr.“) | Vysoká škola | 1. Mai 2004 |
 
-| дентална |
+| 24. | Slowenien | Diploma, s katero se podeljuje strokovni naslov „doktor dentalne medicine/dokto- rica dentalne medicine“ | Univerza | Potrdilo o Opravljenem Strokovnem izpitu za poklic zobozdravnik/ zobozdravnica | 1. Mai 2004 |
 
-| медицина‘ |
+| 25. | Spanien | Título de Licenciado en Odontología | El rector de una universidad | 1. Jänner 1986 |
 
-| 3. | Dänemark | Bevis for | Tandlægehøjskolerne, | Autorisation som |
+| 26. | Tsche-chische Republik | Diplom o ukončení studia ve studijním programu zubní lékařství (doktor zubniho lékařství, MDDr.)) | Lékařská fakulta univerzity v České republice | 1. Mai 2004 |
 
-| tandlægeeksa- | Sundhedsvidenskabe- | tandlæge, udstedt |
+| 27. | Ungarn | Fogorvos oklevél (doctor Medicinae dentariae, röv.: dr. med. dent.) | Egyetem | 1. Mai 2004 |
 
-| men | ligt | af Sundheds- | 28. Jänner 1980 |
+| 28. | Vereinig-tes König- reich | - Bachelor of Dental Surgery (BDS or B.Ch.D.) - Licentiate in Dental Surgery | - Universities - Royal Colleges | 28. Jänner 1980 |
 
-| (odontologisk | universitetsfakultet | styrelsen |
-
-| kandidateksa- |
-
-| men) |
-
-| 4. | Deutsch- | Zeugnis über die | Zuständige Behörden |
-
-| land | Zahnärztliche | 28. Jänner 1980 |
-
-| Prüfung |
-
-| 5. | Estland | Diplom | Tartu Ülikool | 1. Mai 2004 |
-
-| hambaarstitea- |
-
-| duse õppekava |
-
-| läbimise kohta |
-
-| 6. | Finnland | Hammaslääketie- | - Helsingin yliopisto/ | Terveydenhuol- |
-
-| teen | Helsingfors universitet | lon oikeusturva- |
-
-| lisensiaatin | - Oulun yliopisto | keskuksen |
-
-| tutkinto/ | - Turun yliopisto | päätös käytännön |
-
-| Odontologie | palvelun |
-
-| licentiatexamen | hyväksymisestä/ |
-
-| Beslut av | 1. Jänner 1994 |
-
-| Rättskyddscen- |
-
-| tralen för |
-
-| hälsovården om |
-
-| godkännande av |
-
-| praktisk |
-
-| tjänstgöring |
-
-| 7. | Frank- | Diplôme | Universités |
-
-| reich | d'Etat de docteur |
-
-| en chirurgie | 28. Jänner 1980 |
-
-| dentaire |
-
-| 8. | Griechen- | Πτυχίo | Παvεπιστήμιo | 1. Jänner 1981 |
-
-| land | Οδovτιατρικής |
-
-| 9. | Irland | - Bachelor in | - Universities |
-
-| Dental Science | - Royal College of |
-
-| (B.Dent.Sc.) | Surgeons in Ireland |
-
-| - Bachelor of |
-
-| Dental Surgery | 28. Jänner 1980 |
-
-| (BDS) |
-
-| - Licentiate in |
-
-| Dental Surgery |
-
-| (LDS) |
-
-| 10. | Island | Próf frá | Tannlæknadeild |
-
-| tannlæknadeild | Háskóla Íslands | 1. Jänner 1994 |
-
-| Háskóla Íslands |
-
-| 11. | Italien | Diploma di | Università | Diploma di |
-
-| laurea in | abilitazione |
-
-| Odontoiatria e | all'esercizio della | 28. Jänner 1980 |
-
-| Protesi Dentaria | professione di |
-
-| odontoiatra |
-
-| 12. | Lettland | Zobārsta diploms | Universitātes tipa | Rezidenta |
-
-| augstskola | diploms par |
-
-| zobārsta |
-
-| pēcdiploma |
-
-| izglītības |
-
-| programmas |
-
-| pabeigšanu, ko |
-
-| izsniedz |
-
-| universitātes |
-
-| tipa augstskola |
-
-| un „Sertifikāts“ – | 1. Mai 2004 |
-
-| kompetentas |
-
-| iestādes |
-
-| izsniegts |
-
-| dokuments, |
-
-| kas apliecina, ka |
-
-| persona ir |
-
-| nokārtojusi |
-
-| sertifikācijas |
-
-| eksāmenu |
-
-| zobārstniecībā |
-
-| 13. | Litauen | Aukštojo mokslo | Universitetas | Internatūros |
-
-| diplomas, | pažymėjimas, |
-
-| nurodantis | nurodantis |
-
-| suteiktą gydytojo | suteiktą |
-
-| odontologo | gydytojo | 1. Mai 2004 |
-
-| kvalifikaciją | odontologo |
-
-| profesinę |
-
-| kvalifikaciją |
-
-| 14. | Luxem- | Diplôme d'Etat | Jury d'examen d'Etat |
-
-| burg | de docteur en |
-
-| médecine | 28. Jänner 1980 |
-
-| dentaire |
-
-| 15. | Malta | Lawrja fil- | Universita`ta' Malta |
-
-| Kirurġija Dentali | 1. Mai 2004 |
-
-| 16. | Nieder- | Universitair | Faculteit |
-
-| lande | getuigschrift van | Tandheelkunde |
-
-| een met goed | 28. Jänner 1980 |
-
-| gevolg afgelegd |
-
-| tandartsexamen |
-
-| 17. | Norwegen | Master i | Odontologisk |
-
-| odontologi | universitetsfakultet | 1. Jänner 1994 |
-
-| 18. | Polen | Dyplom | - Akademia Medyczna, | Lekarsko – |
-
-| ukończenia | - Uniwersytet | Dentystyczny |
-
-| studiów | Medyczny, | Egzamin |
-
-| wyższych z | - Collegium Medicum | Państwowy | 1. Mai 2004 |
-
-| tytułem „lekarz | Uniwersytetu |
-
-| dentysta“ | Jagiellońskiego |
-
-| 19. | Portugal | Carta de curso de | - Faculdades |
-
-| licenciatura em | - Institutos Superiores |
-
-| medicina | 1. Jänner 1986 |
-
-| dentária |
-
-| 20. | Rumänien | Diplomă de | Universităţi |
-
-| licenţă de medic | 1. Jänner 2007 |
-
-| dentist |
-
-| 21. | Schweden | Tandläkar- | - Universitetet i Umeå | Endast för |
-
-| examen | - Universitetet i | examensbevis |
-
-| Göteborg | som erhållits |
-
-| - Karolinska Institutet | före den 1 juli |
-
-| - Malmö Högskola | 1995, ett | 1. Jänner 1994 |
-
-| utbildningsbevis |
-
-| som utfärdats av |
-
-| Socialstyrelsen |
-
-| 22. | Schweize- | Eidgenössisches | Eidgenössisches |
-
-| rische | Zahnarztdiplom/ | Departement des |
-
-| Eidgenos- | Diplôme fédérale | Innern/Départment |
-
-| senschaft | de médecin- | fédéral de l´intérieur/ | 1. Juni 2002 |
-
-| dentiste/Diploma | Dipartimento federale |
-
-| federale di | dell´interno |
-
-| medico-dentista |
-
-| 23. | Slowakei | Vysokoškolský | Vysoká škola |
-
-| diplom o udelení |
-
-| akademického |
-
-| titulu „doktor | 1. Mai 2004 |
-
-| zubného |
-
-| lekárstva“ |
-
-| („MDDr.“) |
-
-| 24. | Slowenien | Diploma, s | Univerza | Potrdilo o |
-
-| katero se | opravljenem |
-
-| podeljuje | strokovnem |
-
-| strokovni naslov | izpitu za poklic |
-
-| „doktor dentalne | zobozdravnik/ | 1. Mai 2004 |
-
-| medicine/dokto- | zobozdravnica |
-
-| rica dentalne |
-
-| medicine“ |
-
-| 25. | Spanien | Título de | El rector de una |
-
-| Licenciado en | universidad | 1. Jänner 1986 |
-
-| Odontología |
-
-| 26. | Tsche- | Diplom o | Lékařská fakulta | Vysvědčení o |
-
-| chische | ukončení studia | univerzity v České | státní rigorózní |
-
-| Republik | ve studijním | republice | zkoušce |
-
-| programu zubní |
-
-| lékařství (doktor | 1. Mai 2004 |
-
-| zubniho |
-
-| lékařství, |
-
-| MDDr.)) |
-
-| 27. | Ungarn | Fogorvos oklevél | Egyetem |
-
-| (doctor |
-
-| medicinae | 1. Mai 2004 |
-
-| dentariae, röv.: |
-
-| dr. med. dent.) |
-
-| 28. | Vereinig- | - Bachelor of | - Universities |
-
-| tes König- | Dental Surgery | - Royal Colleges |
-
-| reich | (BDS or |
-
-| B.Ch.D.) | 28. Jänner 1980 |
-
-| - Licentiate in |
-
-| Dental Surgery |
-
-| 29. | Zypern | Πιστοποιητικό | Οδοντιατρικό |
-
-| Εγγραφής | Συμβούλιο | 1. Mai 2004 |
-
-| Οδοντιάτρου |
+| 29. | Zypern | Πιστοποιητικό Εγγραφής Οδοντιάτρου | Οδοντιατρικό Συμβούλιο | 1. Mai 2004 |
