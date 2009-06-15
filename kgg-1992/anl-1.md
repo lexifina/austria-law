@@ -1,10 +1,10 @@
-Anlage
+### Anlage
 
 ----------------------------------------
 
-zu § 1 des Konsulargebührengesetzes 1992
+zu §1 des Konsulargebührengesetzes1992
 
-KONSULARGEBÜHRENTARIF
+## KONSULARGEBÜHRENTARIF
 
 Bezeichnung der gebührenpflichtigen Amtshandlungen
 
@@ -16,13 +16,13 @@ Gebühr
 
 (1) Anbringen betreffend Dokumentenbeschaffungen,
 
-Nachlaßangelegenheiten oder Ausforschung .......... 24 Euro
+Nachlaßangelegenheiten oder Ausforschung .......... 24Euro
 
 (2) Zustellung oder Weiterleitung einer Schrift
 
-an eine Privatperson .............................. 18 Euro
+an eine Privatperson .............................. 18Euro
 
-(3) Für jede Beilage (Abs. 1 und 2) ............. 6 Euro
+(3) Für jede Beilage (Abs.1 und 2) ............. 6Euro
 
 (4) Werden mit einem Anbringen mehrere Ansuchen gestellt, so ist
 
@@ -40,9 +40,9 @@ dadurch veranlaßte Amtshandlung keine besondere Konsulargebühr
 
 festgesetzt ist,
 
-1. für den ersten Bogen ......................... 42 Euro
+1. für den ersten Bogen ......................... 42Euro
 
-2. für jeden weiteren Bogen ..................... 24 Euro
+2. für jeden weiteren Bogen ..................... 24Euro
 
 (2) Gebührenfrei sind Quittungen und Verpflichtungserklärungen
 
@@ -50,11 +50,11 @@ betreffend Unterstützungs- bzw. Heimsendungsdarlehen.
 
 TARIFPOST 3 Abschriften, Vervielfältigungen
 
-(1) Anfertigung einer Abschrift, für jeden Bogen. 36 Euro
+(1) Anfertigung einer Abschrift, für jeden Bogen. 36Euro
 
 (2) Anfertigung einer Vervielfältigung, für
 
-jeden Bogen ....................................... 12 Euro
+jeden Bogen ....................................... 12Euro
 
 TARIFPOST 4 Beglaubigungen
 
@@ -62,83 +62,83 @@ TARIFPOST 4 Beglaubigungen
 
 des Amtssiegels oder beides gemeinsam, oder der
 
-Unterschrift einer Privatperson ................... 30 Euro
+Unterschrift einer Privatperson ................... 30Euro
 
 (2) Beglaubigung der Richtigkeit einer Abschrift
 
 oder einer sonstigen Vervielfältigung, für jeden
 
-Bogen ............................................. 30 Euro
+Bogen ............................................. 30Euro
 
 TARIFPOST 5 Ausstellung von Bescheinigungen
 
 (1) In Staatsbürgerschaftsangelegenheiten
 
-1. Staatsbürgerschaftsnachweis .................. 48 Euro
+1. Staatsbürgerschaftsnachweis .................. 48Euro
 
-2. sonstige Bescheinigungen ..................... 42 Euro
+2. sonstige Bescheinigungen ..................... 42Euro
 
-(2) In anderen Angelegenheiten .................. 42 Euro
+(2) In anderen Angelegenheiten .................. 42Euro
 
 (3) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten.
 
 TARIFPOST 6 Reisedokumente
 
-(1) Ausstellung eines Reisepasses, Fremdenpasses, 70 Euro
+(1) Ausstellung eines Reisepasses, Fremdenpasses, 70Euro
 
 Konventionsreisepasses mit Datenträger oder Reisepasses
 
-ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass)
+ohne Datenträger gemäß §4a Passgesetz1992 (Notpass)
 
-(2) Ausstellung eines Reisepasses ohne Datenträger oder 25 Euro
+(2) Ausstellung eines Reisepasses gemäß §8 Abs.5 30Euro
 
-eines Reisepasses gemäß § 4a Passgesetz 1992 (Notpass)
+Passgesetz oder eines Reisepasses gemäß §4a
 
-für Kinder unter 12 Jahren
+Passgesetz1992 (Notpass) für Kinder unter 12 Jahren
 
-(3) Auf Antrag erfolgte Änderungen in einem Reisepass, 25 Euro
+(3) Auf Antrag erfolgte Änderungen in einem Reisepass, 25Euro
 
 Fremdenpass, Konventionsreisepass ohne Rücksicht auf
 
 die Anzahl der Änderungen
 
-(4) Ausstellung eines Rückkehrausweises für 25 Euro
+(4) Ausstellung eines Rückkehrausweises für 25Euro
 
 Staatsangehörige eines Mitgliedstaates der
 
 Europäischen Union
 
-(5) Ausstellung eines Personalausweises gemäß § 19
+(5) Ausstellung eines Personalausweises gemäß §19
 
-Abs. 2 Passgesetz 1992 57 Euro
+Abs.2 Passgesetz1992 57Euro
 
-(6) Ausstellung eines Personalausweises gemäß § 19
+(6) Ausstellung eines Personalausweises gemäß §19
 
-Abs. 3 Passgesetz 1992 27 Euro
+Abs.3 Passgesetz1992 27Euro
 
 TARIFPOST 7 Visa
 
 (1) Einbringung eines Antrages auf Erteilung eines Einreisetitels:
 
-1. Flugtransitvisum (Visum für den Flughafentransit, 60 Euro
+1. Flugtransitvisum (Visum für den Flughafentransit, 60Euro
 
 Visum A), Durchreisevisum (Visum B), Reisevisum
 
 (Visum C)
 
-2. Sammelvisum für den Flughafentransit, die 60 Euro
+2. Sammelvisum für den Flughafentransit, die 60Euro
 
-Durchreise oder als Reisevisum für 5 bis plus 1 Euro
+Durchreise oder als Reisevisum für 5 bis plus 1Euro
 
 50 Personen pro Person
 
-3. Aufenthaltsvisum (Visum für den längerfristigen 75 Euro
+3. Aufenthaltsvisum (Visum für den längerfristigen 75Euro
 
 Aufenthalt, Visum D; Aufenthaltsvisum, das gleichzeitig als Visum für den kurzfristigen Aufenthalt Gültigkeit besitzt, Visum D+C)
 
-(2) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen betreffend eine Änderung der Visumgebühren geschlossen hat, wird für die unter Abs. 1 Z 1 genannten Visa durch diese Abkommen festgesetzt.
+(2) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen betreffend eine Änderung der Visumgebühren geschlossen hat, wird für die unter Abs.1 Z1 genannten Visa durch diese Abkommen festgesetzt.
 
-(3) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen – aufgrund eines Mandates des Rates, das vor dem 1. Jänner 2007 erteilt wurde – verhandelt, beträgt bis zum Ende dieser Verhandlungen, längstens aber bis zum 1. Jänner 2008 für die unter Abs. 1 Z 1 genannten Visa € 35,-.
+(3) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen – aufgrund eines Mandates des Rates, das vor dem 1.Jänner 2007 erteilt wurde – verhandelt, beträgt bis zum Ende dieser Verhandlungen, längstens aber bis zum 1.Jänner 2008 für die unter Abs.1 Z1 genannten Visa€ 35,-.
 
 (4) Gebührenfrei sind der Antrag auf und die Erteilung eines Visums für:
 
@@ -146,9 +146,9 @@ Aufenthalt, Visum D; Aufenthaltsvisum, das gleichzeitig als Visum für den kurzf
 
 - 2. Schüler, Studenten, postgraduierte Studenten und begleitende Lehrer im Rahmen einer Reise zu Studien- oder Ausbildungszwecken,
 
-- 3. Forscher aus Drittstaaten im Sinne der Empfehlung 2005/761/EG (ABl. L 289/23 vom 3.11.2005) des Europäischen Parlaments und des Rates vom 28. September 2005 zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
+- 3. Forscher aus Drittstaaten im Sinne der Empfehlung 2005/761/EG (ABl. L 289/23 vom 3.11.2005) des Europäischen Parlaments und des Rates vom 28.September 2005 zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
 
-- 4. begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG, BGBl. I Nr. 100).
+- 4. begünstigte Drittstaatsangehörige im Sinne des §2 Abs.4 Z11 des Fremdenpolizeigesetzes2005 (FPG, BGBl.I Nr.100).
 
 (5) Von der Gebühr für Antrag auf und Erteilung von Visa kann im Einzelfall Abstand genommen werden bei Beantragung eines Visums:
 
@@ -156,7 +156,7 @@ Aufenthalt, Visum D; Aufenthaltsvisum, das gleichzeitig als Visum für den kurzf
 
 - 2. für Dienstreisen in Dienstpässe oder eines Dienstvisums in gewöhnliche Reisepässe,
 
-- 3. in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
+- 3. in Reisedokumente nach Art.28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr.55/1955,
 
 - 4. für Studenten und Stipendiaten an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
 
@@ -174,11 +174,11 @@ TARIFPOST 8 Vidierungen
 
 Erteilung einer Vidierung in anderen
 
-Angelegenheiten als Paßsachen ..................... 36 Euro
+Angelegenheiten als Paßsachen ..................... 36Euro
 
 TARIFPOST 9 Leichenpässe
 
-(1) Ausfertigung eines Leichenpasses ............ 96 Euro
+(1) Ausfertigung eines Leichenpasses ............ 96Euro
 
 (2) Gebührenfrei ist die Ausfertigung eines Leichenpasses für die
 
@@ -194,25 +194,25 @@ Dienstes oder einer öffentlichen Funktion im Ausland verstorbenen
 
 TARIFPOST 10 Vernehmungen im Rechts- und Amtshilfeverfahren
 
-für jede begonnene Stunde der Amtshandlung ...... 72 Euro
+für jede begonnene Stunde der Amtshandlung ...... 72Euro
 
 TARIFPOST 11 Verwahrnisse
 
 (1) Übernahme eines Verwahrstückes und Ausstellung
 
-einer Empfangsbestätigung ......................... 48 Euro
+einer Empfangsbestätigung ......................... 48Euro
 
 (2) Verwahrung und Ausfolgung
 
 1. wenn die Verwahrung nicht länger als sechs
 
-Monate gedauert hat .......................... 36 Euro
+Monate gedauert hat .......................... 36Euro
 
 2. wenn die Verwahrung länger als sechs, aber
 
-nicht länger als zwölf Monate gedauert hat ... 84 Euro
+nicht länger als zwölf Monate gedauert hat ... 84Euro
 
-3. für jedes weitere angefangene Jahr ........... 120 Euro
+3. für jedes weitere angefangene Jahr ........... 120Euro
 
 (3) Mehrere zu einem Paket verpackte Gegenstände gelten als ein
 
@@ -224,15 +224,15 @@ werden
 
 (1) 1. für jede begonnene Stunde der Amtshandlung
 
-einschließlich des Hin- und Rückweges .... 72 Euro
+einschließlich des Hin- und Rückweges .... 72Euro
 
 2. wenn die Abwesenheit vom Amt länger als
 
 sechs Stunden dauert, für jede weitere
 
-begonnene Stunde ......................... 48 Euro
+begonnene Stunde ......................... 48Euro
 
-(2) Die Gebühren nach Abs. 1 sind auch dann zu entrichten, wenn die
+(2) Die Gebühren nach Abs.1 sind auch dann zu entrichten, wenn die
 
 Amtshandlung nach einer anderen Tarifbestimmung einer Gebühr
 
@@ -242,13 +242,13 @@ TARIFPOST 13 Auszahlung von Geldbeträgen auf Grund von
 
 Depoterrichtungen (ausgenommen Haftunterstützung)
 
-je Depoterrichtung bis 120 Euro ....................... 6 Euro
+je Depoterrichtung bis 120Euro ....................... 6Euro
 
-je Depoterrichtung von mehr als 120 Euro und bis
+je Depoterrichtung von mehr als 120Euro und bis
 
-600 Euro .............................................. 12 Euro
+600Euro .............................................. 12Euro
 
-je Depoterrichtung über 600 Euro ...................... 24 Euro
+je Depoterrichtung über 600Euro ...................... 24Euro
 
 TARIFPOST 14 Weiterleitung von Rechtshilfeersuchen in bürgerlichen
 
@@ -258,4 +258,4 @@ Weiterleitung eines Rechtshilfeersuchens in bürgerlichen
 
 Rechtssachen, sofern nicht Tarifpost 1 Absatz 2 oder
 
-Tarifpost 10 zur Anwendung zu kommen hat .................. 72 Euro
+Tarifpost 10 zur Anwendung zu kommen hat .................. 72Euro
