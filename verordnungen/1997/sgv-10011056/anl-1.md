@@ -1,6 +1,6 @@
-Anhang
+### Anhang
 
-- 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997:
+- 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl.II Nr.374/1997:
 
 Substanz: Mengen in Gramm:
 
@@ -168,6 +168,8 @@ Normorphin 20,0
 
 Norpipanon 6,0
 
+Oripavin 20,0
+
 Oxycodon 20,0
 
 Oxymorphon 2,0
@@ -297,6 +299,8 @@ Substanz: Mengen in Gramm:
 N-Äthyl MDA 30,0
 
 Brolamfetamin, DOB 1,0
+
+Benzylpiperazin (BZP) 40,0
 
 Cathinon 4,0
 
