@@ -1,4 +1,4 @@
-Anlage
+### Anlage
 
 Die folgenden Listen für Humanarzneimittel und Veterinärarzneimittel enthalten unter Angabe des Rezeptpflichtstatus
 
@@ -38,11 +38,11 @@ A. HUMANARZNEIMITTEL
 
 Arzneimittel, welche zu Einspritzungen in und unter die Haut und Schleimhaut, in die Muskulatur und andere Organe, in die Blutbahn, in den Rückenmarkskanal, in geschlossene Körperhöhlen, zur Einverleibung durch Suppositorien, zur Aufbringung auf die Schleimhäute (insbesondere auch die Schleimhäute des Auges, des Mundes und der Vagina) dienen sollen, werden hinsichtlich der Rezeptpflicht den Arzneimitteln für den inneren Gebrauch gleichgestellt.
 
-Anhang I
+### Anhang I
 
 Ausnahmen von der Rezeptpflicht
 
-Anhang II
+### Anhang II
 
 Warnhinweise
 
@@ -295,6 +295,8 @@ Aluminiumphosphat RPF, W 9
 Aluminiumtriformiat RP, R 20
 
 AMANTADIN RP
+
+AMBRISENTAN NR
 
 AMBROXOL RP, R 66
 
@@ -588,7 +590,7 @@ BUTIZID RP
 
 n-Butyl-p-aminobenzoat RP
 
-Butylscopolaminiumbromid RP
+Butylscopolaminiumbromid RP, R96
 
 C1-Esterase-Inhibitor NR
 
@@ -763,6 +765,8 @@ Chromverbindungen RP
 Chrysarobin RP
 
 CICLOPIROX RP
+
+CICLOSENID NR
 
 CICLOSPORIN NR
 
@@ -1072,6 +1076,8 @@ DOPAMIN RP
 
 DOPEXAMIN RP
 
+DORIPENEM NR
+
 DORNASE ALFA NR
 
 DORZOLAMID RP
@@ -1150,7 +1156,7 @@ ENTACAPON NR
 
 ENTECAVIR NR
 
-Ephedrin (RACEPHEDRIN) RP, R 26
+Ephedrin (RACEPHEDRIN) RP, R94, W1
 
 EPINASTIN RP
 
@@ -1165,6 +1171,8 @@ EPOETIN ALFA NR
 EPOETIN BETA NR
 
 EPOETIN DELTA NR
+
+EPOETIN ZETA NR
 
 EPOPROSTENOL NR
 
@@ -1245,6 +1253,8 @@ ETONOGESTREL RP
 ETOPOSID NR
 
 ETORICOXIB NR
+
+ETRAVIRIN NR
 
 EVEROLIMUS NR
 
@@ -1379,6 +1389,8 @@ FORMESTAN NR
 FORMOTEROL RP
 
 FOSAMPRENAVIR NR
+
+FOSAPREPITANT NR
 
 FOSCARNET NR
 
@@ -1560,6 +1572,8 @@ W 10, R 64
 
 IBUTILID RP
 
+ICATIBANT NR
+
 IDARUBICIN NR
 
 IDURSULFASE NR
@@ -1714,6 +1728,8 @@ LABETALOL RP
 
 LACIDIPIN RP
 
+LACOSAMID RP
+
 LACTITOL RP, R 71
 
 Lanthancarbonat RP
@@ -1726,7 +1742,11 @@ LANREOTID NR
 
 LANSOPRAZOL RP
 
+LAPATINIB NR
+
 LARONIDASE NR
+
+LAROPIPRANT RP
 
 LATANOPROST RP
 
@@ -1838,6 +1858,8 @@ MEBENDAZOL RP
 
 MEBEVERIN RP
 
+MECASERMIN NR
+
 MECLOFENOXAT NR
 
 MECLOXAMIN RP
@@ -1855,6 +1877,8 @@ MEFLOQUIN RP
 MEGESTROL RP
 
 MELAGATRAN NR
+
+MELATONIN RP
 
 MELITRACEN NR
 
@@ -1925,6 +1949,8 @@ METHYLDOPA RP
 N-Methylephedrin RP
 
 METHYLERGOMETRIN RP
+
+METHYLNALTREXONBROMID NR
 
 METHYLPHENOBARBITAL NR
 
@@ -2036,7 +2062,9 @@ NALTREXON NR
 
 NANDROLON RP
 
-NAPHAZOLIN RP, R 82, R 86
+NAPHAZOLIN RP, R86, Ryy,
+
+W1
 
 2-Naphthol RP
 
@@ -2078,6 +2106,8 @@ NEOSTIGMIN BROMID RP
 
 NEOSTIGMIN METILSULFAT RP
 
+NEPAFENAC RP
+
 NETILMICIN NR
 
 NEVIRAPIN NR
@@ -2111,6 +2141,8 @@ NIFLUMINSÄURE RP
 NIFURATEL RP
 
 NILVADIPIN RP
+
+NILOTINIB NR
 
 NIMESULID NR
 
@@ -2234,7 +2266,7 @@ OXYBUTYNIN RP
 
 OXYFEDRIN RP
 
-OXYMETAZOLIN RP, R 4
+OXYMETAZOLIN RP, R92, W1
 
 OXYTETRACYCLIN NR
 
@@ -2251,6 +2283,8 @@ PALIVIZUMAB NR
 PALONOSETRON RP
 
 PAMIDRONSÄURE RP
+
+PANITUMUMAB NR
 
 PANTOPRAZOL RP
 
@@ -2338,7 +2372,9 @@ PHENTOLAMIN RP
 
 PHENYLBUTAZON NR
 
-PHENYLEPHRIN RP, R 4, R 32
+PHENYLEPHRIN RP, R32, R92,
+
+W1
 
 2-Phenylphenol RP, R 38
 
@@ -2462,7 +2498,7 @@ PROPRANOLOL RP
 
 PROPYLTHIOURACIL NR
 
-PROPYPHENAZON RPF, W 7
+PROPYPHENAZON RPF, W 7, W17
 
 PROTAMIN RP
 
@@ -2470,7 +2506,7 @@ Protein C NR
 
 Protein, gerinnbares (human) NR
 
-Protein S NR
+ProteinS NR
 
 PROTHIPENDYL RP
 
@@ -2484,7 +2520,9 @@ PROXYPHYLLIN RP
 
 PRULIFLOXACIN NR
 
-PSEUDOEPHEDRIN RP, R 76, W 12
+PSEUDOEPHEDRIN RP, R95, W1,
+
+W12
 
 PYRANTEL RP
 
@@ -2526,6 +2564,8 @@ RACEPHEDRIN RP, R 26
 
 RALOXIFEN NR
 
+RALTEGRAVIR NR
+
 RALTITREXED NR
 
 RAMIPRIL RP
@@ -2533,6 +2573,8 @@ RAMIPRIL RP
 RANIBIZUMAB NR
 
 RANITIDIN RP, R 66
+
+RANOLAZIN NR
 
 RASBURICASE NR
 
@@ -2585,6 +2627,8 @@ RISPERIDON RP
 RITONAVIR NR
 
 RITUXIMAB NR
+
+RIVAROXABAN RP
 
 RIVASTIGMIN RP
 
@@ -2660,6 +2704,8 @@ SIMVASTATIN RP
 
 SIROLIMUS NR
 
+SITAGLIPTIN NR
+
 SITAXENTAN NATRIUM NR
 
 Solutio Formaldehydi RP
@@ -2705,6 +2751,8 @@ g-Strophanthin RP
 Strychnin RP
 
 SUCRALFAT RPF, W 9
+
+SUGAMMADEX NR
 
 SULBACTAM NR
 
@@ -2752,6 +2800,8 @@ TACROLIMUS NR
 
 TADALAFIL NR
 
+TAFLUPROST RP
+
 TAMOXIFEN NR
 
 TAMSULOSIN RP
@@ -2780,6 +2830,8 @@ TEMOPORFIN NR
 
 TEMOZOLOMID NR
 
+TEMSIROLIMUS NR
+
 TENECTEPLASE NR
 
 TENIPOSID NR
@@ -2803,6 +2855,8 @@ TERIZIDON NR
 TERLIPRESSIN NR
 
 TESTOSTERON RP
+
+TETRABENAZIN RP
 
 TETRACAIN RP, NR für die
 
@@ -2910,7 +2964,7 @@ TOREMIFEN NR
 
 TRABECTEDIN NR
 
-TRAMAZOLIN RP, R 82
+TRAMAZOLIN RP, R93, W1
 
 TRANDOLAPRIL RP
 
@@ -3054,7 +3108,7 @@ XIMELAGATRAN NR
 
 XIPAMID RP
 
-XYLOMETAZOLIN RP, R 4
+XYLOMETAZOLIN RP, R92, W1
 
 Yohimbin Hydrochlorid RP
 
@@ -3326,7 +3380,7 @@ R 61 ausgenommen für innerliche Anwendung bis 0,4 g pro Dosis und 1,2 g pro Tag
 
 R 62 ausgenommen bis 0,01 mg pro Tag
 
-R 63 ausgenommen für innerliche Anwendung bis 5 000 I.E. pro Tag, sofern mit W 11 versehen
+R 63 ausgenommen für innerliche Anwendung bis 5000 I.E. pro Tag, sofern mit W 11 versehen
 
 R 64 ausgenommen für äußerliche Anwendung gegen Schmerzen und Schwellungen nach stumpfen Verletzungen, Muskelverspannungen und Hexenschuss
 
@@ -3378,7 +3432,17 @@ R 90 ausgenommen bis 200 mg pro Dosis und bis 800 mg pro Tag, sofern mit W17 ver
 
 R 91 ausgenommen bis 10 mg pro Tag, sofern mit W10 versehen
 
-Anhang II
+R 92 ausgenommen zur Behandlung der Nasenschleimhaut, sofern mit W1 versehen
+
+R 93 ausgenommen für die nasale Anwendung bis 0,1%, sofern mit W1 versehen
+
+R 94 ausgenommen für Nasensalben und Nasenöle, sofern mit W1 versehen, oder zur äußerlichen Anwendung bis 3%
+
+R 95 ausgenommen für Nasensalben, Nasenöle sofern mit W1 und W12 versehen und ausgenommen für die äußerliche Anwendung bis 3% und ausgenommen bis 60 mg pro Dosis, sofern mit W12 versehen
+
+R 96 ausgenommen bis 10 mg pro Dosis
+
+### Anhang II
 
 Warnhinweise
 
@@ -3436,7 +3500,7 @@ gesicherten Empfängnisschutz wegen der Gefahr von kindlichen
 
 Missbildungen sowie während der Stillperiode darf eine
 
-Tagesdosis von 5 000 I.E. Retinol prinzipiell nicht
+Tagesdosis von 5000 I.E. Retinol prinzipiell nicht
 
 überschritten werden.
 
@@ -3492,7 +3556,7 @@ W 17 Darf Kindern und Jugendlichen unter 18 Jahren nur über
 
 B. VETERINÄRARZNEIMITTEL
 
-Teil 1
+## Teil 1
 
 veterinär
 
@@ -3708,6 +3772,8 @@ CLOMIPRAMIN NR
 
 CLOPROSTENOL RP
 
+CLOSANTEL RP
+
 CLOTRIMAZOL RP
 
 CLOXACILLIN NR
@@ -3826,6 +3892,8 @@ FLUOCINOLON ACETONID NR
 
 Fluoride und Fluorkomplexe RP
 
+FLUOXETIN NR
+
 Fluvalinat RP
 
 FOLSÄURE RP
@@ -3837,6 +3905,8 @@ FURAZOLIDON RP
 FUROSEMID RP
 
 FUSIDINSÄURE NR
+
+GAMITHROMYCIN NR
 
 GENTAMICIN NR
 
@@ -3908,6 +3978,8 @@ MARBOFLOXACIN NR
 
 MAROPITANT RP
 
+MAVACOXIB RP
+
 MEBENDAZOL RP
 
 MEBEZONIUM JODID RP
@@ -3943,6 +4015,8 @@ MITRATAPIDE RP
 MOFEBUTAZON NR
 
 Molybdate RP
+
+MOMETASON NR
 
 MORANTEL RP
 
@@ -3984,9 +4058,11 @@ ORBIFLOXACIN NR
 
 ORGOTEIN RP
 
-Osateron RP
+OSATERON RP
 
 OXACILLIN NR
+
+OXANTEL RP
 
 OXFENDAZOL RP
 
@@ -4030,6 +4106,8 @@ POLICRESULEN RP
 
 POLYMYXIN B NR
 
+POSACONAZOL RP
+
 PRAZIQUANTEL RP
 
 PREDNISOLON NR
@@ -4051,6 +4129,8 @@ PROPOFOL RP
 PYRANTEL RP
 
 PYRIDOXIN RP
+
+PYRIPOL RP
 
 Pyriproxyfen RP
 
@@ -4089,6 +4169,8 @@ Silber und seine Verbindungen RP
 SPECTINOMYCIN NR
 
 SPIRAMYCIN NR
+
+SPIRONOLACTON NR
 
 STREPTOMYCIN NR
 
