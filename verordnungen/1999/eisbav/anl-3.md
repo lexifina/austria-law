@@ -1,47 +1,15 @@
-Anhang 3
+### Anhang 3
 
-Fachkenntnisse Ausbildungsgebiet gemäß § 49 Z 3
+## Fachkenntnisse Ausbildungsgebiet gemäß § 49 Z 3
 
-BETRIEBSLEITER ANSCHLUSSBAHN
+## BETRIEBSLEITER
 
-____________________________________________________________________
+| Ausbildungsinhalte | Unterrichtseinheiten |
 
-Ausbildungsinhalte Unterrichtseinheiten
+| Arbeitnehmerschutzvorschriften für Eisenbahnunternehmen (Grundsätze des ASchG, Eisenbahn-ArbeitnehmerInnenschutzverordnung, Unfalluntersuchung) | 4 UE |
 
-____________________________________________________________________
+| betriebliche Angelegenheiten des Arbeitnehmerschutzes bei Eisenbahnen (Betriebsführung, Baustellen, Umschlag, Ausbildung und Einsatz der Betriebsbediensteten) | 12 UE |
 
-Arbeitnehmerschutzvorschriften für
+| technische Angelegenheiten des Arbeitnehmerschutzes bei Eisenbahnen (Bautechnik, Maschinentechnik einschließlich Fahrzeugtechnik, Elektrotechnik, Instandhaltung) | 12 UE |
 
-Anschlussbahnen (Grundzüge des ASchG,
-
-Eisenbahn-ArbeitnehmerInnenschutzverordnung, 4 UE
-
-Betriebsvorschrift für Anschlussbahnen,
-
-Unfalluntersuchung)
-
-____________________________________________________________________
-
-Eisenbahnbetrieb auf Anschlussbahnen
-
-(Betriebsführung, Baustellen, Umschlag, 12 UE
-
-Ausbildung und Einsatz der
-
-Betriebsbediensteten)
-
-____________________________________________________________________
-
-Eisenbahntechnik für Anschlussbahnen
-
-(Bautechnik, Maschinentechnik einschließlich 12 UE
-
-Fahrzeugtechnik, Elektrotechnik,
-
-Instandhaltung)
-
-____________________________________________________________________
-
-Gesamtzahl der Unterrichtseinheiten 28 UE
-
-____________________________________________________________________
+| Gesamtzahl der Unterrichtseinheiten | 28 UE“ |
