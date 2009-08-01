@@ -14,7 +14,7 @@
 
 | 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
 
-| 3.1 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
+| 3.1 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank und Tätigkeiten nach § 2 Abs. 4 Z 10 GewO 1994 (Almausschank) unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
 
 | 3.2 | persönliche Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer/in im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant/in | § 23 Abs. 1 Z 3 |
 
@@ -67,3 +67,11 @@
 | sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdrücklichen Auftrag durch im Betrieb hauptberuflich beschäftigte Personen erfolgen, die Erträge aus der Tätigkeit als Betriebseinkommen dem land(forst)wirtschaftlichen Betrieb zufließen und die Ausübung kein Dienstverhältnis begründet |
 
 | 9. | Tätigkeit als land- und forstwirtschaftlicher Sachverständiger beispielsweise nach dem Anerben-, Landpacht- oder Liegenschaftsbewertungsgesetz bei gleichzeitiger Betriebsführung | § 23 Abs. 1 Z 3 |
+
+| 10. | Tätigkeiten nach § 5 Abs. 5 lit. g des Landarbeitsgesetzes 1984 | § 23 Abs. 1 Z 3 |
+
+| 11. | Verarbeitung von Wein zu Sekt (Obstschaumwein), wenn dies durch eine/n gewerblich befugte/n SchaumweinerzeugerIn im Lohnverfahren erfolgt (§ 2 Abs. 4 Z 2 GewO 1994) | § 23 Abs. 1 Z 3 |
+
+| 12. | Abbau der eigenen Bodensubstanz (§ 2 Abs. 4 Z 3 GewO 1994) | § 23 Abs. 1 Z 3 |
+
+| 13. | Betrieb von Anlagen zur Erzeugung und Lieferung von Wärme aus Biomasse mit einer Brennstoffwärmeleistung bis einschließlich 4 Megawatt unter den Voraussetzungen des § 2 Abs. 4 Z 9 GewO 1994 | § 23 Abs. 1 Z 3 |
