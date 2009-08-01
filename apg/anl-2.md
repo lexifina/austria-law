@@ -1,8 +1,20 @@
 ### Anlage 2
 
-| Jahr | Auf-wertungs-zahl | Bewertung der Zeiten für Kindererziehung sowie Präsenz- bzw. Zivildienst | Konto-prozent-satz | Bewertung der Studien- und Schulzeiten |
+| Jahr | Auf-wertungs-zahl | Bewertung der Zeiten für Kindererziehung sowie Präsenz- und Ausbildungsdienst bzw. Zivildienst | Konto-prozent-satz | Bewertung der Studien- und Schulzeiten |
 
 | monatlich | täglich | Studienzeiten | Schulzeiten |
+
+| 1950 | 1,146 | 44,33 | 1,48 | 1,78 | 79,47 | 39,73 |
+
+| 1951 | 1,275 | 56,52 | 1,88 | 1,78 | 101,33 | 50,65 |
+
+| 1952 | 1,136 | 64,21 | 2,14 | 1,78 | 115,11 | 57,54 |
+
+| 1953 | 0,993 | 63,76 | 2,13 | 1,78 | 114,30 | 57,14 |
+
+| 1954 | 1,026 | 65,42 | 2,18 | 1,78 | 117,27 | 58,63 |
+
+| 1955 | 1,025 | 67,06 | 2,24 | 1,78 | 120,20 | 60,10 |
 
 | 1956 | 1,063 | 71,28 € | 2,38 € | 1,78 | 127,77 € | 63,89 € |
 
