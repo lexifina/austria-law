@@ -1,6 +1,4 @@
-Anlage A
-
----------
+### Anlage A
 
 ## LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE
 
@@ -40,7 +38,7 @@ Die allgemein bildende höhere Schule hat im Sinne des § 2 des Schulorganisatio
 
 - 3. Leitvorstellungen
 
-Der Bildungs- und Erziehungsprozess erfolgt vor dem Hintergrund rascher gesellschaftlicher Veränderungen insbesondere in den Bereichen Kultur, Wissenschaft, Wirtschaft, Technik, Umwelt und Recht. Der europäische Integrationsprozess ist im Gange, die Internationalisierung der Wirtschaft schreitet voran, zunehmend stellen sich Fragen der interkulturellen Begegnung und Herausforderungen im Bereich Chancengleichheit und Gleichstellung der Geschlechter. In diesem Zusammenhang kommt der Auseinandersetzung mit der regionalen, österreichischen und europäischen Identität unter dem Aspekt der Weltoffenheit besondere Bedeutung zu. Akzeptanz, Respekt und gegenseitige Achtung sind wichtige Erziehungsziele insbesondere im Rahmen des interkulturellen Lernens und des Umgangs der Geschlechter miteinander. Wenn Schülerinnen und Schüler mit unterschiedlichen kulturellen Hintergründen - zB unterschiedlichen Muttersprachen - gemeinsam unterrichtet werden, ist neben der sicheren Verwendung der Unterrichtssprache der Begegnung der Kulturen im Alltagsleben besonderes Augenmerk zu widmen. Schulen sind im Zuge von “Gender Mainstreaming” und Gleichstellung der Geschlechter angehalten sich mit der Relevanz der Kategorie Geschlecht auf allen Ebenen des Lehrens und Lernens auseinanderzusetzen.
+Der Bildungs- und Erziehungsprozess erfolgt vor dem Hintergrund rascher gesellschaftlicher Veränderungen insbesondere in den Bereichen Kultur, Wissenschaft, Wirtschaft, Technik, Umwelt und Recht. Der europäische Integrationsprozess ist im Gange, die Internationalisierung der Wirtschaft schreitet voran, zunehmend stellen sich Fragen der interkulturellen Begegnung und Herausforderungen im Bereich Chancengleichheit und Gleichstellung der Geschlechter. In diesem Zusammenhang kommt der Auseinandersetzung mit der regionalen, österreichischen und europäischen Identität unter dem Aspekt der Weltoffenheit besondere Bedeutung zu. Akzeptanz, Respekt und gegenseitige Achtung sind wichtige Erziehungsziele insbesondere im Rahmen des interkulturellen Lernens und des Umgangs der Geschlechter miteinander. Wenn Schülerinnen und Schüler mit unterschiedlichen kulturellen Hintergründen – zB unterschiedlichen Muttersprachen – gemeinsam unterrichtet werden, ist neben der sicheren Verwendung der Unterrichtssprache der Begegnung der Kulturen im Alltagsleben besonderes Augenmerk zu widmen. Schulen sind im Zuge von “Gender Mainstreaming” und Gleichstellung der Geschlechter angehalten sich mit der Relevanz der Kategorie Geschlecht auf allen Ebenen des Lehrens und Lernens auseinanderzusetzen.
 
 Die Wahrnehmung von demokratischen Mitsprache- und Mitgestaltungsmöglichkeiten in den unterschiedlichen Lebens- und Gesellschaftsbereichen erfordert die Befähigung zur sach- und wertbezogenen Urteilsbildung und zur Übernahme sozialer Verantwortung. Zur Entwicklung dieser Fähigkeiten ist in hohem Maße Selbstsicherheit sowie selbstbestimmtes und selbst organisiertes Lernen und Handeln zu fördern.
 
@@ -88,7 +86,7 @@ Gesundheitserziehung, Erziehung zur Gleichstellung von Frauen und Männern, Medi
 
 Bildungsbereich Sprache und Kommunikation
 
-Ausdrucks-, Denk-, Kommunikations- und Handlungsfähigkeit sind in hohem Maße von der Sprachkompetenz abhängig. In jedem Unterrichtsgegenstand sind die Schülerinnen und Schüler mit und über Sprache - zB auch in Form von Bildsprache - zu befähigen, ihre kognitiven, emotionalen, sozialen und kreativen Kapazitäten zu nutzen und zu erweitern. Die Auseinandersetzung mit unterschiedlichen Sozialisationsbedingungen ermöglicht die Einsicht, dass Weltsicht und Denkstrukturen in besonderer Weise sprachlich und kulturell geprägt sind.
+Ausdrucks-, Denk-, Kommunikations- und Handlungsfähigkeit sind in hohem Maße von der Sprachkompetenz abhängig. In jedem Unterrichtsgegenstand sind die Schülerinnen und Schüler mit und über Sprache – zB auch in Form von Bildsprache – zu befähigen, ihre kognitiven, emotionalen, sozialen und kreativen Kapazitäten zu nutzen und zu erweitern. Die Auseinandersetzung mit unterschiedlichen Sozialisationsbedingungen ermöglicht die Einsicht, dass Weltsicht und Denkstrukturen in besonderer Weise sprachlich und kulturell geprägt sind.
 
 Wenn die Begegnung mit anderen Kulturen und Generationen sowie die sprachliche und kulturelle Vielfalt in unserer eigenen Gesellschaft als bereichernd erfahren wird, ist auch ein Grundstein für Offenheit und gegenseitige Achtung gelegt.
 
@@ -196,7 +194,7 @@ Der Förderunterricht kann in allen Schulstufen als Klassen-, Mehrklassen- oder 
 
 - 6. Stärken von Selbsttätigkeit und Eigenverantwortung
 
-Auch durch bloße Übernahme von Erfahrungen anderer können das Wissen, Können und Erleben erweitert werden. Im Unterricht ist durch das Schaffen einer entsprechenden Lernatmosphäre - nicht zuletzt auf Grund der wachsenden Bedeutung dynamischer Fähigkeiten - die selbsttätige und selbstständige Form des Lernens besonders zu fördern. Dafür bieten sich auch projektartige und offene Lernformen an.
+Auch durch bloße Übernahme von Erfahrungen anderer können das Wissen, Können und Erleben erweitert werden. Im Unterricht ist durch das Schaffen einer entsprechenden Lernatmosphäre – nicht zuletzt auf Grund der wachsenden Bedeutung dynamischer Fähigkeiten – die selbsttätige und selbstständige Form des Lernens besonders zu fördern. Dafür bieten sich auch projektartige und offene Lernformen an.
 
 Die Schülerinnen und Schüler sind ihrem Alter entsprechend zu kritischem und eigenverantwortlichem Denken zu führen. Es sind Impulse zu setzen, die die Entwicklung eigener Wert- und Normvorstellungen bei den Schülerinnen und Schülern anregen und fördern.
 
@@ -230,7 +228,7 @@ Unterricht in geschlechtshomogenen Gruppen kann zu einer Erweiterung des Verhalt
 
 Leistungsbeurteilung
 
-Für die Sicherstellung des Unterrichtsertrages sind im Unterricht ausreichende und gezielte Wiederholungen und Übungen vorzusehen, sodass eine außerschulische Lernunterstützung nicht nötig ist. Zur Festigung des Gelernten ist beizutragen, indem Zusammenhänge zwischen neu Gelerntem und bereits Bekanntem hergestellt werden und indem - soweit möglich - Neues in bekannte Systeme und Strukturen eingeordnet wird.
+Für die Sicherstellung des Unterrichtsertrages sind im Unterricht ausreichende und gezielte Wiederholungen und Übungen vorzusehen, sodass eine außerschulische Lernunterstützung nicht nötig ist. Zur Festigung des Gelernten ist beizutragen, indem Zusammenhänge zwischen neu Gelerntem und bereits Bekanntem hergestellt werden und indem – soweit möglich – Neues in bekannte Systeme und Strukturen eingeordnet wird.
 
 Hausübungen sollen durch besondere Intentionen, wie zB Sammeln von Materialien und Informationen, Erkundungen, zusätzliche Übung und Festigung die Unterrichtsarbeit ergänzen. Dabei ist auf die Belastbarkeit der Schülerinnen und Schüler zu achten (siehe auch § 17 Abs. 2 des Schulunterrichtsgesetzes).
 
@@ -284,7 +282,7 @@ Die Unterrichtsplanung umfasst die zeitliche Verteilung sowie die Gewichtung der
 
 Kern- und Erweiterungsbereich (5. bis 8. Schulstufe)
 
-Der Lehrplan unterscheidet in den Pflichtgegenständen und verbindlichen Übungen zwischen einem Kern- und einem Erweiterungsbereich. Für den Kernbereich sind zwei Drittel der in der subsidiären Stundentafel (siehe Z 2 im Vierten Teil - Stundentafeln) angegebenen Wochenstundenanzahlen vorzusehen. Neben dieser zeitlichen Begrenzung ist der Kernbereich auch inhaltlich definiert.
+Der Lehrplan unterscheidet in den Pflichtgegenständen und verbindlichen Übungen zwischen einem Kern- und einem Erweiterungsbereich. Für den Kernbereich sind zwei Drittel der in der subsidiären Stundentafel (siehe Z 2 im Vierten Teil – Stundentafeln) angegebenen Wochenstundenanzahlen vorzusehen. Neben dieser zeitlichen Begrenzung ist der Kernbereich auch inhaltlich definiert.
 
 Das Allgemeine Bildungsziel und die Allgemeinen Didaktischen Grundsätze sowie die Bildungs- und Lehraufgaben und die didaktischen Grundsätze der einzelnen Pflichtgegenstände und verbindlichen Übungen gelten für Kern- und Erweiterungsbereich. Der Abschnitt “Lehrstoff” legt zur Gewährleistung der Vergleichbarkeit und Durchlässigkeit den verbindlichen Kernbereich fest. Die Umsetzung der knapp und abstrakt formulierten Kernanliegen ist verbindliche Aufgabe der jeweiligen Lehrerinnen und Lehrer. Die zeitliche Gewichtung sowie die konkrete Umsetzung obliegen den jeweiligen Lehrerinnen und Lehrern.
 
@@ -344,7 +342,7 @@ Im Rahmen schulautonomer Lehrplanbestimmungen können in der 5. bis 8. Schulstuf
 
 - - Schwerpunkt zur Gesundheit und Ernährung.
 
-Wenn Unterrichtsgegenstände mit fächerübergreifendem Charakter geschaffen werden, kann es - um Stoffwiederholungen zu vermeiden - erforderlich sein, Teile aus den Kernbereichen bestehender Unterrichtsgegenstände in diese Unterrichtsgegenstände zu verlagern. In den schulautonomen Lehrplanbestimmungen sind diese Verlagerungen auszuweisen.
+Wenn Unterrichtsgegenstände mit fächerübergreifendem Charakter geschaffen werden, kann es – um Stoffwiederholungen zu vermeiden – erforderlich sein, Teile aus den Kernbereichen bestehender Unterrichtsgegenstände in diese Unterrichtsgegenstände zu verlagern. In den schulautonomen Lehrplanbestimmungen sind diese Verlagerungen auszuweisen.
 
 Wenn durch schulautonome Lehrplanbestimmungen die Stundenanzahl eines Pflichtgegenstandes bzw. einer verbindlichen Übung reduziert wird, geht dies zu Lasten des Zeitbudgets für den Erweiterungsbereich. Eine Verlagerung von Teilen des Kernbereiches in andere oder neue Pflichtgegenstände oder in eine andere Schulstufe desselben Unterrichtsgegenstandes ist möglich, im Falle einer zeitlichen Reduktion von mehr als einem Drittel verpflichtend.
 
@@ -394,7 +392,7 @@ mindestens eine Schularbeit je Semester; maximales Ausmaß je Schularbeit zwei U
 
 - - In der 8. Klasse insgesamt fünf bis sieben Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei, davon mindestens eine je Semester und mindestens eine dreistündige Schularbeit.
 
-Die Festlegung der Anzahl der Schularbeiten erfolgt - vorbehaltlich einer Regelung durch schulautonome Lehrplanbestimmungen - durch die jeweilige Lehrerin oder den jeweiligen Lehrer.
+Die Festlegung der Anzahl der Schularbeiten erfolgt – vorbehaltlich einer Regelung durch schulautonome Lehrplanbestimmungen – durch die jeweilige Lehrerin oder den jeweiligen Lehrer.
 
 - 5. Fächerverbindender und fächerübergreifender Unterricht
 
@@ -402,7 +400,7 @@ Die Tradition des Fachunterrichts trägt der Notwendigkeit zu systematischer Spe
 
 Im fächerverbindenden Unterricht haben Lehrerinnen und Lehrer im Rahmen ihres Fachunterrichts mögliche, die Fächergrenzen überschreitende Sinnzusammenhänge herzustellen. Die Organisation des nach Fächern getrennten Unterrichts bleibt hier bestehen.
 
-Bei fächerübergreifender Unterrichtsgestaltung steht ein komplexes, meist lebens- oder gesellschaftsrelevantes Thema oder Vorhaben im Mittelpunkt. Die einzelnen Unterrichtsgegenstände haben im integrativen Zusammenwirken - zB im Sinne des Projektunterrichts -
+Bei fächerübergreifender Unterrichtsgestaltung steht ein komplexes, meist lebens- oder gesellschaftsrelevantes Thema oder Vorhaben im Mittelpunkt. Die einzelnen Unterrichtsgegenstände haben im integrativen Zusammenwirken – zB im Sinne des Projektunterrichts -
 
 ihren themenspezifischen Beitrag zu leisten. Dies bedingt eine aufgabenbezogene besondere Organisation des Fachunterrichts und des Stundenplans. Die Organisation kann über längere Zeiträume sowie klassen- und schulstufenübergreifend erfolgen.
 
@@ -432,7 +430,7 @@ Die Schülerinnen und Schüler sollen
 
 - - durch gezielte individuelle Förderung, durch partnerschaftliche Lernformen sowie durch die Vermittlung von Lerntechniken in ihrer Lernbereitschaft und Lernmotivation gefördert werden,
 
-- - mehr Gelegenheit für soziales Lernen erhalten und die Kontakte untereinander intensivieren können - über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen u.ä. hinweg,
+- - mehr Gelegenheit für soziales Lernen erhalten und die Kontakte untereinander intensivieren können – über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen u.ä. hinweg,
 
 - - zusätzliche Möglichkeiten zur Entfaltung ihrer Kreativität erhalten,
 
@@ -452,15 +450,11 @@ Die individuelle Lernzeit umfasst vier Wochenstunden (sofern sich aus schulauton
 
 Durch schulautonome Lehrplanbestimmungen kann das Ausmaß der gegenstandsbezogenen Lernzeit und der individuellen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten entsprechend der nachfolgenden Tabelle festgesetzt werden:
 
-Lernzeiten Wochenstunde(n)
+| Lernzeiten | Wochenstunde(n) |
 
-____________________________________________________________________
+| Gegenstandsbezogene Lernzeit | 0 | 1 | 2 | 3 | 4 | 5 |
 
-Gegenstandsbezogene Lernzeit 0 1 2 3 4 5
-
-____________________________________________________________________
-
-Individuelle Lernzeit 10 8 6 4 2 0
+| Individuelle Lernzeit | 10 | 8 | 6 | 4 | 2 | 0 |
 
 Bei der Erstellung des Betreuungsplans ist die Abfolge von gegenstandsbezogener bzw. individueller Lernzeit so zu wählen, dass den Schülerinnen und Schülern täglich Freizeitphasen in ausreichendem Maße zur Verfügung stehen.
 
@@ -480,67 +474,43 @@ Unterstufe des Gymnasiums
 
 Pflichtgegenstände und verbindliche Übungen:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden *1) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Unter- stufe*2) | Lehr-ver-pflich-tungs-gruppe*3) |
 
-Pflichtgegenstände Klassen und Wochenstunden *1) Summe Lehr-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. Unter- ver-
+| Deutsch | 15-21 | (I) |
 
-stufe pflich-
+| Erste lebende Fremdsprache | 12–18 | (I) |
 
-*2) tungs-
+| Latein/Zweite lebende Fremdsprache | 7–11 | (I) |
 
-gruppe
+| Geschichte und Sozialkunde/Politische Bildung | 5-10 | (III) |
 
-*3)
+| Geographie und Wirtschaftskunde | 7-12 | (III) |
 
-____________________________________________________________________
+| Mathematik . | 13-18 | (II) |
 
-Religion ............... 2 2 2 2 8 (III)
+| Biologie und Umweltkunde | 7-12 | III |
 
-Deutsch ............... 15-21 (I)
+| Chemie | 2-4 | (III) |
 
-Erste lebende Fremdsprache 12–18 (I)
+| Physik | 5-9 | (III) |
 
-Latein/Zweite lebende Fremdsprache 7–11 (I)
+| Musikerziehung | 6-11 | (IVa) |
 
-Geschichte und Sozialkunde/
+| Bildnerische Erziehung | 7-12 | (IVa) |
 
-Politische Bildung ... 5-10 (III)
+| Technisches Werken *4) |
 
-Geographie und
+| Textiles Werken *4) | - | - | 3-6 | IV |
 
-Wirtschaftskunde ....... 7-12 (III)
+| Bewegung und Sport | 13-19 | (IVa) |
 
-Mathematik ............. 13-18 (II)
+| Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 *5) | III *6) |
 
-Biologie und Umweltkunde 7-12 III
+| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-Chemie ................. 2-4 (III)
-
-Physik ................. 5-9 (III)
-
-Musikerziehung ......... 6-11 (IVa)
-
-Bildnerische Erziehung . 7-12 (IVa)
-
-Technisches Werken *4) . )
-
-Textiles Werken *4) .... ) - - 3-6 IV
-
-Bewegung und Sport ..... 13-19 (IVa)
-
-____________________________________________________________________
-
-Verbindliche Übungen
-
-Berufsorientierung ..... - 0-1 0-1 1-2 1-4 *5) III *6)
-
-sonstige ............... 0-1 0-1 0-1 0-1 0-4
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl 26-30 29-32 29-33 29-33 120
+| Gesamtwochenstundenzahl | 26-30 | 29-32 | 29-33 | 29-33 | 120 |
 
 Freigegenstände und unverbindliche Übungen:
 
@@ -554,9 +524,9 @@ ____________________________________________________________________
 
 *1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich
 
-siehe den entsprechenden Abschnitt im dritten Teil. *2) In höchstens fünf Pflichtgegenständen ist bei Vorliegen
+siehe den entsprechenden Abschnitt im dritten Teil.
 
-folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+*2) In höchstens fünf Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
 - 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kernbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und
 
@@ -576,229 +546,123 @@ Pflichtgegenständen geführt werden.
 
 Pflichtgegenstände und verbindliche Übung:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden *1) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Unter- stufe | Lehr-ver-pflich-tungs-gruppe |
 
-Pflicht- Klassen und Wochenstunden *1) Summe Lehrver-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-gegenstände Unter- verpflich-
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
 
-stufe tungsgruppe
+| Erste lebende Fremdsprache | 4 | 4 | 4 | 3 | 15 | (I) |
 
-1.Kl. 2.Kl. 3.Kl. 4.Kl.
+| Latein/Zweite lebende Fremdsprache | - | - | 4 | 3 | 7 | (I) |
 
-____________________________________________________________________
+| Geschichte und Sozialkunde/Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Geographie und Wirtschaftskunde | 2 | 1 | 1 | 1 | 7 | (III) |
 
-Deutsch ......... 4 4 4 4 16 (I)
+| Mathematik . | 4 | 4 | 3 | 3 | 14 | (II) |
 
-Erste lebende
+| Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
-Fremdsprache .... 4 4 4 3 15 (I)
+| Chemie | 2 | 2 | (III) |
 
-Latein/Zweite
+| Physik | 1 | 2 | 2 | 5 | (III) |
 
-lebende
+| Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 
-Fremdsprache .... - - 4 3 7 (I)
+| Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-Geschichte und
+| Technisches Werken *2) |
 
-Sozialkunde/
+| Textiles Werken *2) | 2 | 2 | - | - | 4 | IV |
 
-Politische Bildung 2 2 2 6 (III)
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
-Geographie und
+| Verbindliche Übungen Berufsorientierung | x *3) | x *3) | x *3) | III *4) |
 
-Wirtschafts-
-
-kunde ........... 2 1 2 2 7 (III)
-
-Mathematik ...... 4 4 3 3 14 (II)
-
-Biologie und
-
-Umweltkunde ..... 2 2 1 2 7 III
-
-Chemie .......... 2 2 (III)
-
-Physik .......... 1 2 2 5 (III)
-
-Musikerziehung .. 2 2 2 1 7 (IVa)
-
-Bildnerische
-
-Erziehung ....... 2 2 2 2 8 (IVa)
-
-Technisches
-
-Werken *2) .....)
-
-Textiles
-
-Werken 2) ......) 2 2 - - 4 IV
-
-Bewegung und
-
-Sport ........... 4 4 3 3 14 (IVa)
-
-Verbindliche
-
-Übung
-
-Berufs-
-
-orientierung .... x *3) x *3) x *3) III *4)
-
-____________________________________________________________________
-
-Gesamtwochen-
-
-stundenzahl ..... 28 30 31 31 120
+| Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
 
 Freigegenstände und unverbindliche Übungen:
 
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 
-____________________________________________________________________
+| Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Wochenstunden | Lehrverpflichtungs-gruppe |
 
-Freigegenstände und Klassen und Wochenstunden Summe Lehr-
+| Vertiefung bzw. Ergänzung eines Pflichtgegenstandes | Einstufung wie ent- sprechender Pflichtgegen-stand |
 
-unverbindliche Übungen 1. Kl. 2. Kl. 3. Kl. 4. Kl. Wo- ver-
+| siehe Pflichtgegenstände Allgemeine Interessen-und Begabungsförderung | 2-8 | Einstufung:siehe Fußnote *3) in Z 1 |
 
-chen- pflich-
+| Spezielle Interessen-und Begabungsförderung | 2-8 *5) |
 
-stun- tungs-
+| Berufsorientierung | 2-8 *5) |
 
-den gruppe
+| Chor | 2-8 *5) |
 
-____________________________________________________________________
+| Darstellendes Spiel | 2-8 *5) |
 
-Vertiefung bzw. Ein-
+| Einführung in die Informatik | 2-8 *5) |
 
-Ergänzung eines stufung
+| Ernährung und Haushalt | 2-8 *5) |
 
-Pflichtgegenstandes wie ent-
+| Instrumentalunterricht | 2-8 *5) |
 
-spre-
+| Kurzschrift | 2-8 *5) |
 
-chender
+| Maschinschreiben | 2-8 *5) |
 
-Pflicht-
+| Schach | 2-8 *5) |
 
-gegen-
+| Spielmusik | 2-8 *5) |
 
-stand
+| Technisches Werken bzw. Textiles Werken | 2-8 *5) |
 
-siehe
+| Verkehrserziehung | 2-8 *5) |
 
-Pflichtgegenstände ... 2-8
+| Freigegenstand Fremdsprachen | siehe Fußnote *3) in Z 1 |
 
-Allgemeine Interessen-
+| Englisch | 6-12 |
 
-und Begabungsförderung Ein-
+| Französisch | 6-12 |
 
-stufung:
+| Italienisch | 6-12 |
 
-siehe
+| Russisch | 6-12 |
 
-Fußnote
+| Spanisch | 6-12 |
 
-*3) in Z 1
+| Tschechisch | 6-12 |
 
-Spezielle Interessen-
+| Slowenisch | 6-12 |
 
-und Begabungsförderung 2-8 *5)
+| Bosnisch/Kroatisch/Serbisch | 6-12 |
 
-Berufsorientierung ... 2-8 *5)
+| Ungarisch | 6-12 |
 
-Chor ................. 2-8 *5)
+| Kroatisch | 6-12 |
 
-Darstellendes Spiel .. 2-8 *5)
+| Slowakisch | 6–12 |
 
-Einführung in die
+| Polnisch | 6–12 |
 
-Informatik ........... 2-8 *5)
+| Freigegenstand Geometrisches Zeichnen | 3-6 | siehe Fußnote *3) in Z 1 |
 
-Ernährung und Haushalt 2-8 *5)
-
-Instrumentalunterricht 2-8 *5)
-
-Kurzschrift .......... 2-8 *5)
-
-Maschinschreiben ..... 2-8 *5)
-
-Schach ............... 2-8 *5)
-
-Spielmusik ........... 2-8 *5)
-
-Technisches Werken
-
-bzw. Textiles Werken . 2-8 *5)
-
-Verkehrserziehung .... 2-8 *5)
-
-Freigegenstand
-
-Fremdsprachen .......... siehe
-
-Fußnote
-
-*3) in Z 1
-
-Englisch ............. 6-12
-
-Französisch .......... 6-12
-
-Italienisch .......... 6-12
-
-Russisch ............. 6-12
-
-Spanisch ............. 6-12
-
-Tschechisch .......... 6-12
-
-Slowenisch ........... 6-12
-
-Bosnisch/Kroatisch/
-
-Serbisch ............. 6-12
-
-Ungarisch ............ 6-12
-
-Kroatisch ............ 6-12
-
-Slowakisch ........... 6–12
-
-Polnisch ............. 6–12
-
-Freigegenstand siehe
-
-Geometrisches Fußnote
-
-Zeichnen ............... 3-6 *3) in Z 1
-
-Muttersprachlicher
-
-Unterricht ............. 8-21 siehe
-
-Fußnote
-
-*3) in Z 1
+| Muttersprachlicher Unterricht | 8-21 | siehe Fußnote *3) in Z 1 |
 
 Förderunterricht:
 
 Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt “Förderunterricht” im zweiten Teil.
 
-____________________________________________________________________ *1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich
+____________________________________________________________________
 
-siehe den entsprechenden Abschnitt im dritten Teil. *2) Als alternativer Pflichtgegenstand.
+*1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich
+
+siehe den entsprechenden Abschnitt im dritten Teil.
+
+*2) Als alternativer Pflichtgegenstand.
 
 *3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
-*4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand. *5) Es ist sowohl die ganzjährige als auch eine kürzere, auf
-
-aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
+*4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand. *5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
 Unterstufe des Realgymnasiums
 
@@ -806,67 +670,43 @@ Unterstufe des Realgymnasiums
 
 Pflichtgegenstände und verbindliche Übungen:
 
-____________________________________________________________________
+| Pflichtgegenstände *1) *2) | Klassen und Wochenstunden *3) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Unter- stufe *4) | Lehr-ver-pflich-tungs-gruppe *5) |
 
-Pflichtgegenstände Klassen und Wochenstunden *3) Summe Lehr-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-*1) *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. Unter- ver-
+| Deutsch | 15-21 | (I) |
 
-stufe pflich-
+| Erste lebende Fremdsprache | 12-18 | (I) |
 
-*4) tungs-
+| Geschichte und Sozialkunde/Politische Bildung | 5-10 | (III) |
 
-gruppe
+| Geographie und Wirtschaftskunde | 7-12 | (III) |
 
-*5)
+| Mathematik . | 14-20 | (II) |
 
-____________________________________________________________________
+| Geometrisches Zeichnen | 2-5 | (III) |
 
-Religion ............... 2 2 2 2 8 (III)
+| Biologie und Umweltkunde | 7-12 | III |
 
-Deutsch ................ 15-21 (I)
+| Chemie | 2-4 | (III) |
 
-Lebende Fremdsprache ... 12-18 (I)
+| Physik | 5-9 | (III) |
 
-Geschichte und Sozialkunde/
+| Musikerziehung | 6-11 | (IVa) |
 
-Politische Bildung ..... 5-10 (III)
+| Bildnerische Erziehung | 7-12 | (IVa) |
 
-Geographie und
+| Technisches Werken *6) |
 
-Wirtschaftskunde ....... 7-12 (III)
+| Textiles Werken *6) | 6-12 | IV |
 
-Mathematik ............. 14-20 (II)
+| Bewegung und Sport | 13-19 | (IVa) |
 
-Geometrisches Zeichnen . 2-5 (III)
+| Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 *7) | III *8) |
 
-Biologie und Umweltkunde 7-12 III
+| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-Chemie ................. 2-4 (III)
-
-Physik ................. 5-9 (III)
-
-Musikerziehung ......... 6-11 (IVa)
-
-Bildnerische Erziehung . 7-12 (IVa)
-
-Technisches Werken *6) . )
-
-Textiles Werken *6) .... ) 6-12 IV
-
-Bewegung und Sport ..... 13-19 (IVa)
-
-____________________________________________________________________
-
-Verbindliche Übungen
-
-Berufsorientierung .... - 0-1 0-1 1-2 1-4 *7) III *8)
-
-sonstige .............. 0-1 0-1 0-1 0-1 0-4
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl 26-30 29-32 28-32 30-34 120
+| Gesamtwochenstundenzahl | 26-30 | 29-32 | 28-32 | 30-34 | 120 |
 
 Freigegenstände und unverbindliche Übungen:
 
@@ -904,219 +744,119 @@ Pflichtgegenständen geführt werden.
 
 Pflichtgegenstände und verbindliche Übung:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden *1) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Unter- stufe | Lehr-ver-pflich-tungs-gruppe |
 
-Pflicht- Klassen und Wochenstunden *1) Summe Lehrver-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-gegenstände Unter- verpflich-
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe tungsgruppe
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) |
 
-____________________________________________________________________
+| Geschichte und Sozialkunde/Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Deutsch ......... 4 4 4 4 16 (I)
+| Mathematik | 4 | 4 | 4 | 3 | 15 | (II) |
 
-Lebende
+| Geometrisches Zeichnen | 2 | (III) |
 
-Fremdsprache .... 4 4 3 3 14 (I)
+| Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 | III |
 
-Geschichte und
+| Chemie | 2 | 2 | (III) |
 
-Sozialkunde/
+| Physik | 1 | 2 | 2 | 5 | (III) |
 
-Politische Bildung 2 2 2 6 (III)
+| Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 
-Geographie und
+| Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-Wirtschafts-
+| Technisches Werken *2) |
 
-kunde ........... 2 1 2 2 7 (III)
+| Textiles Werken *2) | 2 | 2 | 2 | 2 | 8 | IV |
 
-Mathematik ...... 4 4 4 3 15 (II)
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
-Geometrisches
+| Verbindliche Übungen Berufsorientierung | x *3) | x *3) | x *3) | III *4) |
 
-Zeichnen ........ 2 2 (III)
-
-Biologie und
-
-Umweltkunde ..... 2 2 2 2 8 III
-
-Chemie .......... 2 2 (III)
-
-Physik .......... 1 2 2 5 (III)
-
-Musikerziehung .. 2 2 2 1 7 (IVa)
-
-Bildnerische
-
-Erziehung ....... 2 2 2 2 8 (IVa)
-
-Technisches
-
-Werken *2) .....)
-
-Textiles
-
-Werken 2) ......) 2 2 2 2 8 IV
-
-Bewegung und
-
-Sport ........... 4 4 3 3 14 (IVa)
-
-Verbindliche
-
-Übung
-
-Berufs-
-
-orientierung .... x *3) x *3) x *3) III *4)
-
-____________________________________________________________________
-
-Gesamtwochen-
-
-stundenzahl ..... 28 30 30 32 120
+| Gesamtwochenstundenzahl | 28 | 30 | 30 | 32 | 120 |
 
 Freigegenstände und unverbindliche Übungen:
 
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 
-____________________________________________________________________
+| Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Wochenstunden | Lehrverpflichtungs-gruppe |
 
-Freigegenstände und Klassen und Wochenstunden Summe Lehr-
+| Vertiefung bzw. Ergänzung eines Pflichtgegenstandes | Einstufung wie ent- sprechender Pflichtgegenstand |
 
-unverbindliche Übungen 1. Kl. 2. Kl. 3. Kl. 4. Kl. Wo- ver-
+| siehe Pflichtgegenstände Allgemeine Interessen-und Begabungsförderung | 2-8 | Einstufung:siehe Fußnote *5) in Z 1 |
 
-chen- pflich-
+| Spezielle Interessen-und Begabungsförderung | 2-8 *5) |
 
-stun- tungs-
+| Berufsorientierung | 2-8 *5) |
 
-den gruppe
+| Chor | 2-8 *5) |
 
-____________________________________________________________________
+| Darstellendes Spiel | 2-8 *5) |
 
-Vertiefung bzw. Ein-
+| Einführung in die Informatik | 2-8 *5) |
 
-Ergänzung eines stufung
+| Ernährung und Haushalt | 2-8 *5) |
 
-Pflichtgegenstandes wie ent-
+| Kurzschrift | 2-8 *5) |
 
-spre-
+| Maschinschreiben | 2-8 *5) |
 
-chender
+| Schach | 2-8 *5) |
 
-Pflicht-
+| Spielmusik | 2-8 *5) |
 
-gegen-
+| Technisches Werken bzw. Textiles Werken | 2-8 *5) |
 
-stand
+| Verkehrserziehung | 2-8 *5) |
 
-siehe
+| Freigegenstand Fremdsprachen | siehe Fußnote *5) in Z 1 |
 
-Pflichtgegenstände ... 2-8
+| Englisch | 6-12 |
 
-Allgemeine Interessen-
+| Französisch | 6-12 |
 
-und Begabungsförderung Ein-
+| Italienisch | 6-12 |
 
-stufung:
+| Russisch | 6-12 |
 
-siehe
+| Spanisch | 6-12 |
 
-Fußnote
+| Tschechisch | 6-12 |
 
-*5) in Z 1
+| Slowenisch | 6-12 |
 
-Spezielle Interessen-
+| Bosnisch/Kroatisch/Serbisch | 6-12 |
 
-und Begabungsförderung 2-8 *5)
+| Ungarisch | 6-12 |
 
-Berufsorientierung ... 2-8 *5)
+| Kroatisch | 6-12 |
 
-Chor ................. 2-8 *5)
+| Slowakisch | 6–12 |
 
-Darstellendes Spiel .. 2-8 *5)
+| Polnisch | 6–12 |
 
-Einführung in die
-
-Informatik ........... 2-8 *5)
-
-Ernährung und Haushalt 2-8 *5)
-
-Instrumentalunterricht 2-8 *5)
-
-Kurzschrift .......... 2-8 *5)
-
-Maschinschreiben ..... 2-8 *5)
-
-Schach ............... 2-8 *5)
-
-Spielmusik ........... 2-8 *5)
-
-Technisches Werken
-
-bzw. Textiles Werken . 2-8 *5)
-
-Verkehrserziehung .... 2-8 *5)
-
-Freigegenstand
-
-Fremdsprachen .......... siehe
-
-Fußnote
-
-*5) in Z 1
-
-Englisch ............. 6-12
-
-Französisch .......... 6-12
-
-Italienisch .......... 6-12
-
-Russisch ............. 6-12
-
-Spanisch ............. 6-12
-
-Tschechisch .......... 6-12
-
-Slowenisch ........... 6-12
-
-Bosnisch/Kroatisch/
-
-Serbisch ............. 6-12
-
-Ungarisch ............ 6-12
-
-Kroatisch ............ 6-12
-
-Slowakisch ........... 6–12
-
-Polnisch ............. 6–12
-
-Muttersprachlicher
-
-Unterricht ............. 8-21 siehe
-
-Fußnote
-
-*5) in Z 1
+| Muttersprachlicher Unterricht | 8-21 | siehe Fußnote *5) in Z 1 |
 
 Förderunterricht:
 
 Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt “Förderunterricht” im zweiten Teil.
 
-____________________________________________________________________ *1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich
+____________________________________________________
 
-siehe den entsprechenden Abschnitt im dritten Teil. *2) Als alternativer Pflichtgegenstand.
+*1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich
+
+siehe den entsprechenden Abschnitt im dritten Teil.
+
+*2) Als alternativer Pflichtgegenstand.
 
 *3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
-*4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand. *5) Es ist sowohl die ganzjährige als auch eine kürzere, auf
-
-aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
+*4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand. *5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
 Unterstufe des Wirtschaftskundlichen Realgymnasiums
 
@@ -1124,65 +864,41 @@ Unterstufe des Wirtschaftskundlichen Realgymnasiums
 
 Pflichtgegenstände und verbindliche Übungen:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden *1) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Unter- stufe | Lehr-ver-pflich-tungs-gruppe |
 
-Pflichtgegenstände Klassen und Wochenstunden *1) Summe Lehr-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. Unter- ver-
+| Deutsch | 15-21 | (I) |
 
-stufe pflich-
+| Lebende Fremdsprache | 12-18 | (I) |
 
-*2) tungs-
+| Geschichte und Sozialkunde/Politische Bildung | 5-10 | (III) |
 
-gruppe
+| Geographie und Wirtschaftskunde | 7-12 | (III) |
 
-*3)
+| Mathematik | 13-18 | (II) |
 
-____________________________________________________________________
+| Biologie und Umweltkunde | 7-12 | III |
 
-Religion ............... 2 2 2 2 8 (III)
+| Chemie | 3-6 | (III) |
 
-Deutsch ............... 15-21 (I)
+| Physik | 5-9 | (III) |
 
-Lebende Fremdsprache ... 12-18 (I)
+| Musikerziehung | 7-12 | (IVa) |
 
-Geschichte und Sozialkunde/
+| Bildnerische Erziehung | 7-12 | (IVa) |
 
-Politische Bildung ..... 5-10 (III)
+| Technisches Werken *4) |
 
-Geographie und
+| Textiles Werken *4) | 7-14 | IV |
 
-Wirtschaftskunde ....... 7-12 (III)
+| Bewegung und Sport | 13-19 | (IVa) |
 
-Mathematik ............. 13-18 (II)
+| Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 *5) | III *6) |
 
-Biologie und Umweltkunde 7-12 III
+| sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
-Chemie ................. 3-6 (III)
-
-Physik ................. 5-9 (III)
-
-Musikerziehung.......... 7–12 (IVa)
-
-Bildnerische Erziehung . 7-12 (IVa)
-
-Technisches Werken *4).. )
-
-Textiles Werken *4) .... ) 7-14 IV
-
-Bewegung und Sport ..... 13-19 (IVa)
-
-____________________________________________________________________
-
-Verbindliche Übungen
-
-Berufsorientierung ... - 0-1 0-1 1-2 1-4 *5) III *6)
-
-sonstige ............... 0-1 0-1 0-1 0-1 0-4
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl 26-30 29-32 29-33 29-33 120
+| Gesamtwochenstundenzahl | 26-30 | 29-32 | 29-33 | 29-33 | 120 |
 
 Freigegenstände und unverbindliche Übungen:
 
@@ -1216,201 +932,105 @@ Pflichtgegenständen geführt werden.
 
 Pflichtgegenstände und verbindliche Übung:
 
-____________________________________________________________________
+| Pflichtgegenstände | Klassen und Wochenstunden *1) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Unter- stufe | Lehr-ver-pflich-tungs-gruppe |
 
-Pflicht- Klassen und Wochenstunden *1) Summe Lehrver-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-gegenstände Unter- verpflich-
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
 
-1. Kl. 2. Kl. 3. Kl. 4. Kl. stufe tungsgruppe
+| Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 | (I) |
 
-____________________________________________________________________
+| Geschichte und Sozialkunde/Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Geographie und Wirtschaftskunde | 2 | 1 | 3 | 2 | 8 | (III) |
 
-Deutsch ......... 4 4 4 4 16 (I)
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
 
-Lebende
+| Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 
-Fremdsprache .... 4 4 3 3 14 (I)
+| Chemie | 2 | 2 | 4 | (III) |
 
-Geschichte und
+| Physik | 1 | 2 | 2 | 5 | (III) |
 
-Sozialkunde/
+| Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 
-Politische Bildung 2 2 2 6 (III)
+| Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-Geographie und
+| Technisches Werken *2) |
 
-Wirtschafts-
+| Textiles Werken *2) | 2 | 2 | 2 | 3 | 9 | IV |
 
-kunde ........... 2 1 3 2 8 (III)
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
-Mathematik ...... 4 4 3 3 14 (II)
+| Verbindliche Übungen Berufsorientierung | x *3) | x *3) | x *3) | III *4) |
 
-Biologie und
-
-Umweltkunde ..... 2 2 1 2 7 III
-
-Chemie .......... 2 2 4 (III)
-
-Physik .......... 1 2 2 5 (III)
-
-Musikerziehung .. 2 2 2 1 7 (IVa)
-
-Bildnerische
-
-Erziehung ....... 2 2 2 2 8 (IVa)
-
-Technisches
-
-Werken *2) .....)
-
-Textiles
-
-Werken *2) .....) 2 2 2 3 9 IV
-
-Bewegung und
-
-Sport ........... 4 4 3 3 14 (IVa)
-
-Verbindliche
-
-Übung
-
-Berufs-
-
-orientierung .... x *3) x *3) x *3) III *4)
-
-____________________________________________________________________
-
-Gesamtwochen-
-
-stundenzahl ..... 28 30 31 31 120
+| Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
 
 Freigegenstände und unverbindliche Übungen:
 
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 
-____________________________________________________________________
+| Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe Wochenstunden | Lehrverpflichtungs-gruppe |
 
-Freigegenstände und Klassen und Wochenstunden Summe Lehr-
+| Vertiefung bzw. Ergänzung eines Pflichtgegenstandes | Einstufung wie ent- sprechender Pflichtgegenstand |
 
-unverbindliche Übungen 1. Kl. 2. Kl. 3. Kl. 4. Kl. Wo- ver-
+| siehe Pflichtgegenstände Allgemeine Interessen-und Begabungsförderung | 2-8 | Einstufung: siehe Fußnote *3) in Z 1 |
 
-chen- pflich-
+| Spezielle Interessen- und Begabungsförderung | 2-8 *5) |
 
-stun- tungs-
+| Berufsorientierung | 2-8 *5) |
 
-den gruppe
+| Chor | 2-8 *5) |
 
-____________________________________________________________________
+| Darstellendes Spiel | 2-8 *5) |
 
-Vertiefung bzw. Einstu-
+| Einführung in die Informatik | 2-8 *5) |
 
-Ergänzung eines fung wie
+| Ernährung und Haushalt | 2-8 *5) |
 
-Pflichtgegenstandes entspre-
+| Instrumentalunterricht | 2-8 *5) |
 
-chender
+| Kurzschrift | 2-8 *5) |
 
-Pflicht-
+| Maschinschreiben | 2-8 *5) |
 
-gegen-
+| Schach | 2-8 *5) |
 
-stand
+| Spielmusik | 2-8 *5) |
 
-siehe
+| Technisches Werken bzw. Textiles Werken | 2-8 *5) |
 
-Pflichtgegenstände ... 2-8
+| Verkehrserziehung | 2-8 *5) |
 
-Allgemeine Interessen- Einstu-
+| Freigegenstand Fremdsprachen | siehe Fußnote *3) in Z 1 |
 
-und Begabungsförderung fung:
+| Englisch | 6-12 |
 
-siehe
+| Französisch | 6-12 |
 
-Fußnote
+| Italienisch | 6-12 |
 
-*3) in Z 1
+| Russisch | 6-12 |
 
-Spezielle Interessen-
+| Spanisch | 6-12 |
 
-und Begabungsförderung 2-8 *5)
+| Tschechisch | 6-12 |
 
-Berufsorientierung ... 2-8 *5)
+| Slowenisch | 6-12 |
 
-Chor ................. 2-8 *5)
+| Bosnisch/Kroatisch/Serbisch | 6-12 |
 
-Darstellendes Spiel .. 2-8 *5)
+| Ungarisch | 6-12 |
 
-Einführung in die
+| Kroatisch | 6-12 |
 
-Informatik ........... 2-8 *5)
+| Slowakisch | 6–12 |
 
-Ernährung und Haushalt 2-8 *5)
+| Polnisch | 6-12 |
 
-Instrumentalunterricht 2-8 *5)
+| Freigegenstand Geometrisches Zeichnen | 3-6 | siehe Fußnote *3) in Z 1 |
 
-Kurzschrift .......... 2-8 *5)
-
-Maschinschreiben ..... 2-8 *5)
-
-Schach ............... 2-8 *5)
-
-Spielmusik ........... 2-8 *5)
-
-Technisches Werken
-
-bzw. Textiles Werken . 2-8 *5)
-
-Verkehrserziehung .... 2-8 *5)
-
-Freigegenstand siehe
-
-Fremdsprachen Fußnote
-
-*3) in Z 1
-
-Englisch ............. 6-12
-
-Französisch .......... 6-12
-
-Italienisch .......... 6-12
-
-Russisch ............. 6-12
-
-Spanisch ............. 6-12
-
-Tschechisch .......... 6-12
-
-Slowenisch ........... 6-12
-
-Bosnisch/Kroatisch/
-
-Serbisch ............. 6-12
-
-Ungarisch ............ 6-12
-
-Kroatisch ............ 6-12
-
-Slowakisch ........... 6–12
-
-Polnisch ............. 6–12
-
-Freigegenstand 3-6 siehe
-
-Geometrisches Zeichnen . Fußnote
-
-*3) in Z 1
-
-Muttersprachlicher
-
-Unterricht ............. 8-21 siehe
-
-Fußnote
-
-*3) in Z 1
+| Muttersprachlicher Unterricht | 8-21 | siehe Fußnote *3) in Z 1 |
 
 Förderunterricht:
 
@@ -1434,79 +1054,53 @@ Oberstufe des Gymnasiums
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-____________________________________________________________________
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungsgruppe *1) |
 
-Pflichtgegenstände (Kernbereich) Summe Lehrverpflich-
+| Religion | 8 | (III) |
 
-Oberstufe *) tungsgruppe *1)
+| Deutsch | mindestens 11 *2) | (I) |
 
-____________________________________________________________________
+| Erste lebende Fremdsprache | mindestens 11 *2) | (I) |
 
-Religion ............................ 8 (III)
+| Latein | mindestens 10 *2) | (I) |
 
-Deutsch ............................. mindestens 11 *2) (I)
+| Griechisch/Zweite lebende Fremdsprache | mindestens 10 *2) | (I) |
 
-Erste lebende Fremdsprache .......... mindestens 11 *2) (I)
+| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
 
-Latein .............................. mindestens 10 *2) (I)
+| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
 
-Griechisch/Zweite lebende
+| Mathematik | mindestens 11 *2) | (II) |
 
-Fremdsprache ........................ mindestens 10 *2) (I)
+| Biologie und Umweltkunde | mindestens 6 | III |
 
-Geschichte und Sozialkunde/
+| Chemie | mindestens 4 | (III) |
 
-Politische Bildung .................. mindestens 6 III
+| Physik | mindestens 5 | (III) |
 
-Geographie und Wirtschaftskunde ..... mindestens 6 (III)
+| Psychologie und Philosophie | mindestens 4 | III |
 
-Mathematik .......................... mindestens 11 *2) (II)
+| Informatik | mindestens 2 | II |
 
-Biologie und Umweltkunde ............ mindestens 6 III
+| Musikerziehung | mindestens 3 | (IVa) |
 
-Chemie .............................. mindestens 4 (III)
+| Bildnerische Erziehung | mindestens 3 | (IVa) |
 
-Physik .............................. mindestens 5 (III)
+| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
 
-Psychologie und Philosophie ......... mindestens 4 III
+| Bewegung und Sport | mindestens 8 *2) | (IVa) |
 
-Informatik .......................... mindestens 2 II
+| Summe der Pflichtgegenstände - Kernbereich | 112 |
 
-Musikerziehung ...................... mindestens 3 (IVa)
+| schülerautonom: |
 
-Bildnerische Erziehung .............. mindestens 3 (IVa)
+| autonomer Bereich Wahlpflichtgegenstände | 4-10 |
 
-alternativ Musikerziehung oder
+| schulautonom *3) | höchstens 14 |
 
-Bildnerische Erziehung .............. mindestens 4 (IVa)
+| Summe autonomer Bereich | 18 |
 
-Bewegung und Sport .................. mindestens 8 *2) (IVa)
-
-____________________________________________________________________
-
-Summe der Pflichtgegenstände
-
-- Kernbereich 112
-
-____________________________________________________________________
-
-autonomer Bereich schülerautonom: 4-10
-
-Wahlpflicht-
-
-gegenstände
-
-schulautonom *3) . höchstens 14
-
-____________________________________________________________________
-
-Summe autonomer
-
-Bereich 18
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl 130
+| Gesamtwochenstundenzahl | 130 |
 
 ____________________________________________________________________
 
@@ -1532,91 +1126,47 @@ Erweiterung des Kernbereiches.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden *1) 5. Kl. 6. Kl. 7. Kl. 8. Kl. | Summe Ober- stufe | Lehr-ver-pflich-tungs-gruppe |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-gegenstände Ober- verpflich-
+| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-____________________________________________________________________
+| Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Griechisch/Zweite lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Deutsch ......... 3 3 3 3 12 (I)
+| Geschichte und Sozialkunde/Politische Bildung | 1 | 2 | 2 | 2 | 7 | (III) |
 
-Erste lebende
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Mathematik | 3 | 3 | 3 | 3 | 12 | (II) |
 
-Latein .......... 3 3 3 3 12 (I)
+| Biologie und Umweltkunde | 2 | 2 | - | 2 | 6 | III |
 
-Griechisch/
+| Chemie | - | - | 2 | 2 | 4 | (III) |
 
-Zweite lebende
+| Physik | - | 3 | 2 | 2 | 7 | (III) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 
-Geschichte und
+| Informatik | 2 | - | - | - | 2 | II |
 
-Sozialkunde/
+| Musikerziehung | 2 | 1) | 2 | 3) | (IVa) |
 
-Politische
+| Bildnerische | 2 *1) | 2 *1) | ) +4 | (IVa) |
 
-Bildung ......... 1 2 2 2 7 (III)
+| Erziehung | 2 | 1) | 3) |
 
-Geographie und
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-Wirtschafts-
+| Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 | III *4) |
 
-kunde ........... 2 1 2 2 7 (III)
+| bb) Wahlpflichtgegenstände *2) | 6 | 6 |
 
-Mathematik ...... 3 3 3 3 12 (II)
-
-Biologie und
-
-Umweltkunde ..... 2 2 - 2 6 III
-
-Chemie .......... - - 2 2 4 (III)
-
-Physik .......... - 3 2 2 7 (III)
-
-Psychologie und
-
-Philosophie ..... - - 2 2 4 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung .. 2 1) 2 3) (IVa)
-
-Bildnerische 2 *1) 2 *1) ) +4
-
-Erziehung ....... 2 1) 3) (IVa)
-
-Bewegung und
-
-Sport ........... 3 2 2 2 9 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflicht-
-
-gegenstände ..... 31 29 31 33 124
-
-----------------------
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände *2) .. 6 6
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 130
+| Gesamtwochenstundenzahl aa) + bb) 130 |
 
 --------------------------------------------------------------------
 
@@ -1630,75 +1180,53 @@ Oberstufe des Realgymnasiums
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-____________________________________________________________________
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungsgruppe *1) |
 
-Pflichtgegenstände (Kernbereich) Summe Lehrverpflich-
+| Religion | 8 | (III) |
 
-Oberstufe *) tungsgruppe *1)
+| Deutsch | mindestens 11 *5) | (I) |
 
-____________________________________________________________________
+| Erste lebende Fremdsprache | mindestens 11 *5) | (I) |
 
-Religion ............................ 8 (III)
+| Zweite lebende Fremdsprache/Latein | mindestens 10 *5) | (I) |
 
-Deutsch ............................. mindestens 11 *5) (I)
+| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
 
-Erste lebende Fremdsprache .......... mindestens 11 *5) (I)
+| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
 
-Zweite lebende Fremdsprache/Latein mindestens 10 *5) (I)
+| Mathematik | mindestens 13 *5) | (II) |
 
-Geschichte und Sozialkunde/
+| Biologie und Umweltkunde | mindestens 7 | III *2) |
 
-Politische Bildung .................. mindestens 6 III
+| Chemie | mindestens 5 | (III) |
 
-Geographie und Wirtschaftskunde ..... mindestens 6 (III)
+| Physik | mindestens 7 | (III) *3) |
 
-Mathematik .......................... mindestens 13 *5) (II)
+| Darstellende Geometrie *4) | (II) |
 
-Biologie und Umweltkunde ............ mindestens 7 III *2)
+| Psychologie und Philosophie | mindestens 4 | III |
 
-Chemie .............................. mindestens 5 (III)
+| Informatik | mindestens 2 | II |
 
-Physik .............................. mindestens 7 (III) *3)
+| Musikerziehung | mindestens 3 | (IVa) |
 
-Darstellende Geometrie *4) .......... (II)
+| Bildnerische Erziehung | mindestens 3 | (IVa) |
 
-Psychologie und Philosophie ......... mindestens 4 III
+| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
 
-Informatik .......................... mindestens 2 II
+| Bewegung und Sport | mindestens 8 *5) | (IVa) |
 
-Musikerziehung ...................... mindestens 3 (IVa)
+| Summe der Pflichtgegenstände - Kernbereich | 108 |
 
-Bildnerische Erziehung .............. mindestens 3 (IVa)
+| schülerautonom: |
 
-alternativ Musikerziehung oder
+| autonomer Bereich Wahlpflichtgegenstände | 4-10 |
 
-Bildnerische Erziehung .............. mindestens 4 (IVa)
+| schulautonom *6) | höchstens 18 |
 
-Bewegung und Sport .................. mindestens 8 *5) (IVa)
+| Summe autonomer Bereich | 22 |
 
-____________________________________________________________________
-
-Summe der Pflichtgegenstände
-
-- Kernbereich 108
-
-____________________________________________________________________
-
-schülerautonom:
-
-autonomer Bereich Wahlpflicht-
-
-gegenstände 4-10
-
-schulautonom *6) . höchstens 18
-
-____________________________________________________________________
-
-Summe autonomer Bereich 22
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl 130
+| Gesamtwochenstundenzahl | 130 |
 
 *) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
@@ -1728,93 +1256,47 @@ Erweiterung des Kernbereiches.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden *1) 5. Kl. 6. Kl. 7. Kl. 8. Kl. | Summe Ober- stufe | Lehr-ver-pflich-tungs-gruppe |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-gegenstände Ober- verpflich-
+| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-____________________________________________________________________
+| Zweite lebende Fremdsprache/Latein *1) | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Geschichte und Sozialkunde/Politische Bildung | 1 | 2 | 2 | 2 | 7 | (III) |
 
-Deutsch ......... 3 3 3 3 12 (I)
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
-Erste lebende
+| Mathematik *) | 4 | 4 | 3 | 3 | 14 | (II) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Biologie und Umweltkunde *) | 2 | 3 | -/2 | 2 | 7/9 | III *4) |
 
-Zweite lebende
+| Chemie *) | - | - | 3 | 2/3 | 5/6 | (III) |
 
-Fremdsprache/
+| Physik *) | 2 | 3 | 2 | 2/3 | 9/10 | (III) *5) |
 
-Latein *1)....... 3 3 3 3 12 (I)
+| Darstellende Geometrie *) | - | - | 2/- | 2/- | 4/- | II |
 
-Geschichte und
+| Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 
-Sozialkunde/
+| Informatik | 2 | - | - | - | 2 | II |
 
-Politische
+| Musikerziehung | 2 | 1) | 3) | (IVa) |
 
-Bildung ......... 1 2 2 2 7 (III)
+| Bildnerische | 2 *2) | 2 *2) | ) +4 |
 
-Geographie und
+| Erziehung | 2 | 1) | 3) | (IVa) |
 
-Wirtschafts-
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-kunde ........... 2 1 2 2 7 (III)
+| Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III *4) |
 
-Mathematik *).... 4 4 3 3 14 (II)
+| bb) Wahlpflichtgegenstände *2) | 8 | 8 |
 
-Biologie und
-
-Umweltkunde *)... 2 3 -/2 2 7/9 III *4)
-
-Chemie *)........ - - 3 2/3 5/6 (III)
-
-Physik *)........ 2 3 2 2/3 9/10 (III) *5)
-
-Darstellende
-
-Geometrie *) .... - - 2/- 2/- 4/- II
-
-Psychologie und
-
-Philosophie ..... - - 2 2 4 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung .. 2 1) 3) (IVa)
-
-Bildnerische 2 *2) 2 *2) ) +4
-
-Erziehung ....... 2 1) 3) (IVa)
-
-Bewegung und
-
-Sport ........... 3 2 2 2 9 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflicht-
-
-gegenstände ..... 31 28 31 32 122
-
-----------------------
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände *3) .. 8 8
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 130
+| Gesamtwochenstundenzahl aa) + bb) 130 |
 
 -------------------------------------------------------------------
 
@@ -1832,77 +1314,53 @@ Oberstufe des Wirtschaftskundlichen Realgymnasiums
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
-Pflichtgegenstände (Kernbereich) Summe Lehrverpflich-
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungsgruppe *1) |
 
-Oberstufe *) tungsgruppe *1)
+| Religion | 8 | (III) |
 
-____________________________________________________________________
+| Deutsch | mindestens 11 *2) | (I) |
 
-Religion ............................ 8 (III)
+| Erste lebende Fremdsprache | mindestens 11 *2) | (I) |
 
-Deutsch ............................. mindestens 11 *2) (I)
+| Zweite lebende Fremdsprache/Latein | mindestens 10 *2) | (I) |
 
-Erste lebende Fremdsprache .......... mindestens 11 *2) (I)
+| Geschichte und Sozialkunde/ Politische Bildung | mindestens 6 | III |
 
-Zweite lebende Fremdsprache/Latein .. mindestens 10 *2) (I)
+| Geographie und Wirtschaftskunde | mindestens 8 | (III) |
 
-Geschichte und Sozialkunde/
+| Mathematik | mindestens 11 *2) | (II) |
 
-Politische Bildung .................. mindestens 6 III
+| Biologie und Umweltkunde | mindestens 7 | III |
 
-Geographie und Wirtschaftskunde ..... mindestens 8 (III)
+| Chemie | mindestens 4 | (III) |
 
-Mathematik .......................... mindestens 11 *2)(II)
+| Physik | mindestens 5 | (III) |
 
-Biologie und Umweltkunde ............ mindestens 7 III
+| Haushaltsökonomie und Ernährung (Theorie) | mindestens 4 | III |
 
-Chemie .............................. mindestens 4 (III)
+| Psychologie und Philosophie (einschließlich Praktikum) | mindestens 4 | III |
 
-Physik .............................. mindestens 5 (III)
+| Informatik | mindestens 2 | II |
 
-Haushaltsökonomie und Ernährung
+| Musikerziehung | mindestens 3 | (IVa) |
 
-(Theorie) ........................... mindestens 4 III
+| Bildnerische Erziehung | mindestens 3 | (IVa) |
 
-Psychologie und Philosophie
+| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
 
-(einschließlich Praktikum) .......... mindestens 4 III
+| Bewegung und Sport | mindestens 8 *2) | (IVa) |
 
-Informatik .......................... mindestens 2 II
+| Summe der Pflichtgegenstände - Kernbereich | 109 |
 
-Musikerziehung ...................... mindestens 3 (IVa)
+| schülerautonom: |
 
-Bildnerische Erziehung .............. mindestens 3 (IVa)
+| autonomer Bereich Wahlpflichtgegenstände | 4-10 |
 
-alternativ Musikerziehung oder
+| schulautonom *3) | höchstens 17 |
 
-Bildnerische Erziehung .............. mindestens 4 (IVa)
+| Summe autonomer Bereich | 21 |
 
-Bewegung und Sport .................. mindestens 8 *2) (IVa)
-
-____________________________________________________________________
-
-Summe der Pflichtgegenstände
-
-- Kernbereich 109
-
-____________________________________________________________________
-
-schülerautonom:
-
-autonomer Bereich Wahlpflicht-
-
-gegenstände 4-10
-
-schulautonom *3) . höchstens 17
-
-____________________________________________________________________
-
-Summe autonomer Bereich 21
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl 130
+| Gesamtwochenstundenzahl | 130 |
 
 *) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
 
@@ -1930,99 +1388,47 @@ Erweiterung des Kernbereiches.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-____________________________________________________________________
+| aa) Pflichtgegenstände | Klassen und Wochenstunden 5. Kl. 6. Kl. 7. Kl. 8. Kl. | Summe Ober- stufe | Lehr-ver-pflich-tungs-gruppe |
 
-aa) Pflicht- Klassen und Wochenstunden Summe Lehrver-
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-gegenstände Ober- verpflich-
+| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
-5. Kl. 6. Kl. 7. Kl. 8. Kl. stufe tungsgruppe
+| Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 
-____________________________________________________________________
+| Zweite lebende Fremdsprache/Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 
-Religion ........ 2 2 2 2 8 (III)
+| Geschichte und Sozialkunde/Politische Bildung | 1 | 2 | 2 | 2 | 7 | (III) |
 
-Deutsch ......... 3 3 3 3 12 (I)
+| Geographie und Wirtschaftskunde *) | 2 | 1 | 3 | 3 | 9 | (III) |
 
-Erste lebende
+| Mathematik | 3 | 3 | 3 | 3 | 12 | (II) |
 
-Fremdsprache .... 3 3 3 3 12 (I)
+| Biologie und Umweltkunde *) | 2 | 3 | - | 2 | 7 | III |
 
-Zweite lebende
+| Chemie | - | - | 2 | 2 | 4 | (III) |
 
-Fremdsprache/
+| Physik | - | 3 | 2 | 2 | 7 | (III) |
 
-Latein .......... 3 3 3 3 12 (I)
+| Haushaltsökonomie und Ernährung (Theorie) *) | 2 | 2 | - | - | 4 | III |
 
-Geschichte und
+| Psychologie und Philosophie (einschließlich Praktikum) *) | - | 1 | 2 | 2 | 5 | III |
 
-Sozialkunde/
+| Informatik | 2 | - | - | - | 2 | II |
 
-Politische
+| Musikerziehung | 2 | 1) | 3) | (IVa) |
 
-Bildung ......... 1 2 2 2 7 (III)
+| Bildnerische | 2 *1) | 2 *1) | ) +4 |
 
-Geographie und
+| Erziehung | 2 | 1) | 3) | (IVa) |
 
-Wirtschafts-
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 
-kunde *)......... 2 1 3 3 9 (III)
+| Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
 
-Mathematik ...... 3 3 3 3 12 (II)
+| bb) Wahlpflichtgegenstände *2) | 10 | 10 |
 
-Biologie und
-
-Umweltkunde *)... 2 3 - 2 7 III
-
-Chemie .......... - - 2 2 4 (III)
-
-Physik .......... - 3 2 2 7 (III)
-
-Haushaltsökonomie
-
-und Ernährung
-
-(Theorie) *) .... 2 2 - - 4 III
-
-Psychologie und
-
-Philosophie
-
-(einschließlich
-
-Praktikum) *) ... - 1 2 2 5 III
-
-Informatik ...... 2 - - - 2 II
-
-Musikerziehung .. 2 1) 3) (IVa)
-
-Bildnerische 2 *1) 2 *1) ) +4
-
-Erziehung ....... 2 1) 3) (IVa)
-
-Bewegung und
-
-Sport ........... 3 2 2 2 9 (IVa)
-
-____________________________________________________________________
-
-Summe der
-
-Pflicht-
-
-gegenstände ..... 30 30 29 31 120
-
-----------------------
-
-____________________________________________________________________
-
-bb) Wahlpflicht-
-
-gegenstände *2) .. 10 10
-
-____________________________________________________________________
-
-Gesamtwochenstundenzahl aa) + bb) 130
+| Gesamtwochenstundenzahl aa) + bb) 130 |
 
 ____________________________________________________________________
 
@@ -2034,71 +1440,49 @@ ____________________________________________________________________
 
 Oberstufe des Gymnasiums, Realgymnasiums und Wirtschaftskundlichen Realgymnasiums
 
---------------------------------------------------------------------
+| Klassen und Wochenstunden | Lehrverpflich-tungsgruppe *2) |
 
-Klassen und Lehrver-
+| Wahlpflichtgegenstände *1) | 6.Kl | 7.Kl | 8.Kl. | Summe |
 
-Wochenstunden pflich-
+| aa) |
 
-Wahlpflichtgegenstände *1) tungs-
+| Lebende Fremdsprache *2) | 2 | 2 | 2 | 6 | (I) |
 
-6.Kl. 7.Kl. 8.Kl. Summe gruppe *2)
+| Darstellende Geometrie *3) | - | 2 | 2 | 4 | (II) |
 
---------------------------------------------------------------------
+| Informatik | 2 | 2 | 2 | 6 | II |
 
-aa)
+| Musikerziehung/Bildnerische Erziehung *4) | - | 2 | 2 | 4 | (IVa) |
 
-Lebende Fremdsprache *2)... 2 2 2 6 (I)
+| Ernährung und Haushalt (Praktikum) *5a) | (2) | (2) | (2) | 4/2 *5a) | Va |
 
-Darstellende Geometrie *3). - 2 2 4 (II)
+| bb) Zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände *7): |
 
-Informatik................ 2 2 2 6 II
+| Religion | (2) | (2) | (2) | 4/2 *6) | (III) |
 
-Musikerziehung/
+| Deutsch | (2) | (2) | (2) | 4/2 *6) | (I) |
 
-Bildnerische
+| Fremdsprachen *7) | (2) | (2) | (2) | 4/2 *6) | (I) |
 
-Erziehung *4)........... - 2 2 4 (IVa)
+| Geschichte und Sozialkunde/Politische Bildung | (2) | (2) | (2) | 4/2 *6) | III |
 
-Ernährung und Haushalt
+| Geographie und Wirtschaftskunde | (2) | (2) | (2) | 4/2 *6) | (III) |
 
-(Praktikum) *5a)........ (2) (2) (2) 4/2 *5a) Va
+| Mathematik | (2) | (2) | (2) | 4/2 *6) | (II) |
 
-bb) Zur Vertiefung und Erweiterung vom Schüler besuchter
+| Biologie und Umweltkunde | (2) | (2) | (2) | 4/2 *6) | III |
 
-Pflichtgegenstände *7):
+| Chemie | - | (2) | (2) | 4/2 *6) | (III) |
 
-Religion.................. (2) (2) (2) 4/2 *6) (III)
+| Physik | (2) | (2) | (2) | 4/2 *6) | (III) |
 
-Deutsch................... (2) (2) (2) 4/2 *6) (I)
+| Darstellende Geometrie | - | (2) | (2) | 4/2 *6) | (II) |
 
-Fremdsprachen *7)......... (2) (2) (2) 4/2 *6) (I)
+| Psychologie und Philosophie | (2) *5) | (2) | (2) | 4/2 *6) | III |
 
-Geschichte und Sozialkunde/
+| Musikerziehung | (2) | (2) | (2) | 4/2 *6) | (IVa) |
 
-Politische Bildung ..... (2) (2) (2) 4/2 *6) III
-
-Geographie und
-
-Wirtschaftskunde........ (2) (2) (2) 4/2 *6) (III)
-
-Mathematik................ (2) (2) (2) 4/2 *6) (II)
-
-Biologie und Umweltkunde.. (2) (2) (2) 4/2 *6) III
-
-Chemie.................... - (2) (2) 4/2 *6) (III)
-
-Physik.................... (2) (2) (2) 4/2 *6) (III)
-
-Darstellende Geometrie.... - (2) (2) 4/2 *6) (II)
-
-Psychologie und
-
-Philosophie .............. (2) *5) (2) (2) 4/2 *6) III
-
-Musikerziehung............ (2) (2) (2) 4/2 *6) (IVa)
-
-Bildnerische Erziehung.... (2) (2) (2) 4/2 *6) (IVa)
+| Bildnerische Erziehung | (2) | (2) | (2) | 4/2 *6) | (IVa) |
 
 *1) In der 6. Klasse dürfen höchstens insgesamt 4 Wochenstunden
 
@@ -2140,19 +1524,17 @@ Die Durchführung kann auch klassen-, schulstufen- und schulübergreifend erfolg
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-Freigegenstände Summe Lehrverpflichtungsgruppe
+| Freigegenstände | Summe Wochenstunden | Lehrverpflichtungsgruppe |
 
-Wochenstunden
+| Lebende Fremdsprache | mindestens 11 | (I) |
 
-Lebende Fremdsprache mindestens 11 (I)
+| Latein | mindestens 10 | (I) |
 
-Latein mindestens 10 (I)
+| Griechisch | mindestens 10 | (I) Darstellende |
 
-Griechisch mindestens 10 (I) Darstellende
+| Geometrie | mindestens 4 | (II) Muttersprachlicher |
 
-Geometrie mindestens 4 (II) Muttersprachlicher
-
-Unterricht 2-8 II
+| Unterricht | 2-8 | II |
 
   - c) Unverbindliche Übungen
 
@@ -2160,7 +1542,7 @@ Wie lit. b (Freigegenstände) mit folgender Ergänzung:
 
 Der Z 2 (Soweit keine schulautonomen Lehrplanbestimmungen bestehen) ist folgende Zeile anzufügen:
 
-„Deutsch als Zweitsprache 2 2 2 - II“
+„Deutsch als Zweitsprache 2 2 2 – II“
 
 d) FÖRDERUNTERRICHT
 
@@ -2200,15 +1582,15 @@ Das Leben ist der genuine Ort des Heilshandelns Gottes. Die folgenden Zielformul
 
 Religion/en
 
-- - Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil - Unheil; Erlösung
+- - Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil – Unheil; Erlösung
 
-- - In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit - Verantwortung
+- - In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit – Verantwortung
 
 - - In einer Welt, in der Ressourcen, Konsum- und Gestaltungsmöglichkeiten genützt und missbraucht werden, Position beziehen und dabei die Sehnsucht nach “einem Leben in Fülle” offen halten, sich als Geschöpf und die Welt als Schöpfung in Dankbarkeit und Verantwortlichkeit begreifen:
 
 Schöpfung/Geschöpflichkeit
 
-- - In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole - Rituale;
+- - In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole – Rituale;
 
 Sakramente
 
@@ -2304,7 +1686,7 @@ Kernbereich:
 
 Auf Sehnsüchte und vielfältige Gottesbilder aufmerksam werden und sich mit der eigenen Gottesahnung und dem dreieinen Gott auseinander setzen, wie er sich in der befreienden biblischen Botschaft offenbart: Gottesfrage
 
-- - In Weggeschichten die Zuwendung Gottes erahnen und Gott als einen, der mitgeht, kennen lernen: biblische Weggeschichten, biblisches Basiswissen - Schwerpunkt Neues Testament, Person und Umwelt Jesu, der Weg als Bild für menschliches Leben.
+- - In Weggeschichten die Zuwendung Gottes erahnen und Gott als einen, der mitgeht, kennen lernen: biblische Weggeschichten, biblisches Basiswissen – Schwerpunkt Neues Testament, Person und Umwelt Jesu, der Weg als Bild für menschliches Leben.
 
 Bewusst in einer Welt kultureller und religiöser Vielfalt leben und sich dabei mit unterschiedlichen Lebens- und Glaubensweisen auseinander setzen sowie Toleranz und Wertschätzung einüben:
 
@@ -2312,11 +1694,11 @@ Religion/en
 
 - - Die unterschiedlichen religiösen und kulturellen Lebensweisen in Klasse und Schule wahrnehmen: Zusammenleben, Feiern, Bräuche.
 
-Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil - Unheil; Erlösung
+Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil – Unheil; Erlösung
 
 - - Ängste zur Sprache bringen und im Erfahrungsaustausch (christliche) Wege der Bewältigung suchen: Gesprächs- und Konfliktkultur.
 
-In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit - Verantwortung
+In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit – Verantwortung
 
 - - Neubeginn in der Schule als Herausforderung für die Rollenfindung und persönliche Entfaltung wahrnehmen.
 
@@ -2330,7 +1712,7 @@ In einer Welt, in der Ressourcen, Konsum- und Gestaltungsmöglichkeiten genützt
 
 - - Eucharistie als Ausdruck von Verdanktsein und Dank sehen.
 
-In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole - Rituale; Sakramente
+In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole – Rituale; Sakramente
 
 - - Elementare Symbole wahrnehmen und deuten: Symbole im Alltag.
 
@@ -2348,7 +1730,7 @@ Auf Sehnsüchte und vielfältige Gottesbilder aufmerksam werden und sich mit der
 
 - - In Berufungserzählungen die Zuwendung Gottes erahnen und als Herausforderung für die persönliche Lebensgestaltung sehen:
 
-biblische Berufungserzählungen, biblisches Basiswissen - Schwerpunkt Altes Testament, Lebensträume.
+biblische Berufungserzählungen, biblisches Basiswissen – Schwerpunkt Altes Testament, Lebensträume.
 
 - - Biblische Gottesbilder als Ausdruck der Erfahrung sehen, dass Gott ein Freund des Lebens ist: Vielfalt der biblischen Gottesbilder, eigene Gottesvorstellungen.
 
@@ -2358,11 +1740,11 @@ Religion/en
 
 - - Menschen mit ihren unterschiedlichen Lebens- und Glaubensformen aus dem Geist der biblischen Botschaft heraus ernst nehmen und wertschätzen.
 
-Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil - Unheil; Erlösung
+Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil – Unheil; Erlösung
 
-- - Sich in der Erfahrung von Leid an die Mitmenschen und an Gott wenden: Klage - Psalmen, Hilfsinstitutionen.
+- - Sich in der Erfahrung von Leid an die Mitmenschen und an Gott wenden: Klage – Psalmen, Hilfsinstitutionen.
 
-In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit - Verantwortung
+In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit – Verantwortung
 
 - - In der Vielfalt gegenwärtiger Lebensweisen der Botschaft Jesu begegnen: sich an Jesu Umgang mit verschiedenen Menschen orientieren.
 
@@ -2374,7 +1756,7 @@ In einer Welt, in der Ressourcen, Konsum- und Gestaltungsmöglichkeiten genützt
 
 - - Die Sehnsucht nach einem Leben in Fülle, wie sie in der Reich Gottes Botschaft Jesu enthalten ist, stärken.
 
-In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole - Rituale; Sakramente
+In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole – Rituale; Sakramente
 
 - - Gesten und Rituale der Zusammengehörigkeit einüben.
 
@@ -2402,11 +1784,11 @@ Religion/en
 
 - Jüdischen und muslimischen Glaubenstraditionen begegnen.
 
-Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil - Unheil; Erlösung
+Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil – Unheil; Erlösung
 
 - - Unheilvolle Situationen wahrnehmen, eigene Verstrickungen einsehen und sich auf heilsame Veränderungen einlassen: Schuld, Formen der Vergebung, Versöhnung, Sakrament der Wiederversöhnung.
 
-In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit - Verantwortung
+In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit – Verantwortung
 
 - - Sensibel werden für die Stimme des Gewissens.
 
@@ -2420,7 +1802,7 @@ In einer Welt, in der Ressourcen, Konsum- und Gestaltungsmöglichkeiten genützt
 
 - - Die Verantwortung für die Gestaltung der Mit- und Umwelt wahrnehmen: Arbeit, Beruf, Freizeit.
 
-In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole - Rituale; Sakramente
+In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole – Rituale; Sakramente
 
 - - Den Einfluss von Kommunikationsmitteln und Medien auf Lebensstil und Gemeinschaft erforschen und kritisch bewerten.
 
@@ -2448,7 +1830,7 @@ Religion/en
 
 - - Lebensfreundliche und lebensfeindliche Formen von Religiosität unterscheiden: Grundfunktionen von Religion, Kennzeichen von religiösen Sondergemeinschaften und Sekten.
 
-Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil - Unheil; Erlösung
+Die Fragwürdigkeit des Lebens angesichts individueller und gesellschaftlicher Grenzsituationen wahrnehmen und dabei verschiedene Wege zur Bewältigung von Schuld, Leid und Tod kennen lernen: Heil – Unheil; Erlösung
 
 - - Größe und Ohnmacht menschlichen Lebens erkennen und positive
 
@@ -2458,7 +1840,7 @@ Wege der Lebensgestaltung suchen: Genusskultur, Abhängigkeiten.
 
 Botschaft der Auferweckung auseinandersetzen: Leben durch den Tod hindurch.
 
-In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit - Verantwortung
+In einer Gesellschaft, die einerseits eine Vielfalt von Lebensmöglichkeiten bietet, andererseits Lebenschancen entzieht, sich orientieren und dabei die eigene Würde und die der anderen entdecken, sowie Möglichkeiten solidarischen Lebens und Handelns entwickeln: Freiheit – Verantwortung
 
 - - Angesichts der Verletzung von Menschenrechten sich für Menschenwürde einsetzen.
 
@@ -2472,7 +1854,7 @@ In einer Welt, in der Ressourcen, Konsum- und Gestaltungsmöglichkeiten genützt
 
 - - Der christlichen Botschaft von einem “neuen Himmel und einer neuen Erde” begegnen.
 
-In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole - Rituale; Sakramente
+In der Bilder- und Medienwelt bewusst leben und sinnstiftende religiöse Ausdrucksformen erschließen: Symbole – Rituale; Sakramente
 
 - - Verbale und nonverbale Kommunikationsformen erproben.
 
@@ -2644,7 +2026,7 @@ Themenbereich 3: Religiöse Erziehung
 
   - b) Feste, Sitten und Bräuche als funktionale christliche Erziehungsmittel
 
-  - c) Ansprüche an die christliche Erziehung: Glaube - Befreiung oder Disziplinierung?
+  - c) Ansprüche an die christliche Erziehung: Glaube – Befreiung oder Disziplinierung?
 
 - 3. Christliche Erziehung als Dialog zwischen den Generationen
 
@@ -2816,7 +2198,7 @@ Unter Heranziehung der neutestamentlichen Zeitgeschichte ist dem Schüler Jesus 
 
 - 3. Klasse:
 
-Im Unterricht sind Bilder aus der Kirchengeschichte zu bieten, soweit sie in das Verständnis der heutigen christlichen Situation hineinführen: Die Kirche bis 313. - Östliches und westliches Christentum bis zur Trennung. - Die Entwicklung des Papsttums. - Kirchlicher Verfall und Reformversuche (Reformation. - Die Anglikanische Kirche. - Die Kirchenversammlung zu Trient). - Die kirchlichen Verhältnisse im 18. und 19. Jahrhundert. - Die Entstehung der altkatholischen Bewegung.
+Im Unterricht sind Bilder aus der Kirchengeschichte zu bieten, soweit sie in das Verständnis der heutigen christlichen Situation hineinführen: Die Kirche bis 313. – Östliches und westliches Christentum bis zur Trennung. – Die Entwicklung des Papsttums. – Kirchlicher Verfall und Reformversuche (Reformation. – Die Anglikanische Kirche. – Die Kirchenversammlung zu Trient). – Die kirchlichen Verhältnisse im 18. und 19. Jahrhundert. – Die Entstehung der altkatholischen Bewegung.
 
 - 4. Klasse:
 
@@ -2862,77 +2244,19 @@ Nachstehende Themen sind dabei vorgesehen:
 
 Lehrziel:
 
-Der israelitische Religionsunterricht an allen Lehranstalten,
-
-in allen Klassen, bei allen Altersstufen hat die Aufgabe, die
-
-jüdische Jugend religiössittlich zu erziehen, sie zur Teilnahme am
-
-religiösen Leben zu befähigen, von der Erhabenheit unseres
-
-Glaubens zu überzeugen, sie in ihrer Selbstachtung zu
-
-bestärken, schon im Hinblick auf die Größe unserer
-
-mehrtausendjährigen Geschichte, auf den unüberbietbaren Opfermut
-
-und Opferwillen des jüdischen Volkes, dessen Mentalität sich
-
-auch in unseren Tagen beim Werden des alt-neuen ISRAEL
-
-dokumentierte.
+Der israelitische Religionsunterricht an allen Lehranstalten, in allen Klassen, bei allen Altersstufen hat die Aufgabe, die jüdische Jugend religiössittlich zu erziehen, sie zur Teilnahme am religiösen Leben zu befähigen, von der Erhabenheit unseres Glaubens zu überzeugen, sie in ihrer Selbstachtung zu bestärken, schon im Hinblick auf die Größe unserer mehrtausendjährigen Geschichte, auf den unüberbietbaren Opfermut und Opferwillen des jüdischen Volkes, dessen Mentalität sich auch in unseren Tagen beim Werden des alt-neuen ISRAEL dokumentierte.
 
 Zur Erreichung dieses Lehrzieles dienen an der Unterstufe:
 
-1. Der Unterricht in biblischer und nachbiblischer Geschichte,
+1. Der Unterricht in biblischer und nachbiblischer Geschichte, die Einführung in die Literatur des Judentums der Vorzeit und der Gegenwart. Religions- und Sittenlehre in der Darstellung von G. Wolf.
 
-die Einführung in die Literatur des Judentums der Vorzeit
+2. Der Unterricht im Hebräischen soll in das Verständnis der Bibel und des Gebetbuches einführen, zur Teilnahme am öffentlichen Gemeindegottesdienst befähigen sowie die Voraussetzungen zur Erlernung des Hebräischen als Umgangssprache schaffen.
 
-und der Gegenwart. Religions- und Sittenlehre in der Darstellung
-
-von G. Wolf.
-
-2. Der Unterricht im Hebräischen soll in das Verständnis der
-
-Bibel und des Gebetbuches einführen, zur Teilnahme am
-
-öffentlichen Gemeindegottesdienst befähigen sowie die
-
-Voraussetzungen zur Erlernung des Hebräischen als Umgangssprache
-
-schaffen.
-
-3. Der Unterricht in der Religionslehre, der sowohl
-
-in systematischer Form als auch im Anschluß an den Unterricht in
-
-der Geschichte und im Hebräischen erteilt wird, soll die
-
-Grundgedanken des Judentums, den Gottesbegriff, die Lehren von
-
-der sittlichen Bestimmung des Menschen und seiner Pflichten
-
-entwickeln sowie die Jugend mit dem Werden des Staates ISRAEL
-
-vertraut machen.
+3. Der Unterricht in der Religionslehre, der sowohl in systematischer Form als auch im Anschluß an den Unterricht in der Geschichte und im Hebräischen erteilt wird, soll die Grundgedanken des Judentums, den Gottesbegriff, die Lehren von der sittlichen Bestimmung des Menschen und seiner Pflichten entwickeln sowie die Jugend mit dem Werden des Staates ISRAEL vertraut machen.
 
 Lehrstoffverteilung:
 
-Die nachstehende Lehrstoffverteilung hat in vollem Ausmaße nur
-
-an jenen Lehranstalten Geltung, an denen der
-
-israelitische Religionsunterricht klassenweise erteilt wird. In
-
-Abteilungen, die wegen Schülermangels zwei oder mehrere
-
-Klassengruppen umfassen, hat der Religionslehrer auf Grund der
-
-ihm von seiner Religionsbehörde erteilten Instruktion eine
-
-der Zusammensetzung der Schüler entsprechende Auswahl zu
-
-treffen.
+Die nachstehende Lehrstoffverteilung hat in vollem Ausmaße nur an jenen Lehranstalten Geltung, an denen der israelitische Religionsunterricht klassenweise erteilt wird. In Abteilungen, die wegen Schülermangels zwei oder mehrere Klassengruppen umfassen, hat der Religionslehrer auf Grund der ihm von seiner Religionsbehörde erteilten Instruktion eine der Zusammensetzung der Schüler entsprechende Auswahl zu treffen.
 
 - 1. K l a s s e:
 
@@ -3014,7 +2338,7 @@ Bis auf die Gegenwart mit besonderer Berücksichtigung der Geschichte der Juden 
 
 Bibelkunde.
 
-I s r a e l - K u n d e (Geographie).
+I s r a e l – K u n d e (Geographie).
 
 H e b r ä i s c h e G r a m m a t i k und die lebendige hebräische Sprache je nach den Vorkenntnissen.
 
@@ -3032,7 +2356,7 @@ Zusammenfassung der Lehren des Judentums.
 
 Der heutige Staat Israel.
 
-I s r a e l - K u n d e (Geographie).
+I s r a e l – K u n d e (Geographie).
 
 H e b r ä i s c h e G r a m m a t i k und die lebendige hebräische Sprache je nach den Vorkenntnissen.
 
@@ -3044,7 +2368,7 @@ Siehe die Bekanntmachung BGBl. Nr. 421/1983.
 
     - f) RELIGIONSUNTERRICHT DER NEUAPOSTOLISCHEN KIRCHE
 
-Siehe Bekanntmachung BGBl. Nr. 269/1986.
+Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
 
   - g) RELIGIONSUNTERRICHT DER KIRCHE JESU CHRISTI DER HEILIGEN DER
 
@@ -3052,9 +2376,17 @@ LETZTEN TAGE
 
 Siehe Bekanntmachung BGBl. Nr. 239/1988.
 
-  - h) SYRISCH-ORTHODOXER RELIGIONSUNTERRICHT
+- h) ORIENTALISCH-ORTHODOXER RELIGIONSUNTERRICHT
 
-Siehe Bekanntmachung BGBl. Nr. 467/1988.
+Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
+
+- i) GRIECHISCH-ORIENTALISCHER (ORTHODOXER) RELIGIONSUNTERRICHT
+
+Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+
+- j) BUDDHISTISCHER RELIGIONSUNTERRICHT
+
+Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
 
 ## SECHSTER TEIL
 
@@ -3346,7 +2678,7 @@ Sprache als Grundlage von Beziehungen
 
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
 
-Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen - versuchsweise auch leitend - angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
+Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen – versuchsweise auch leitend – angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
 
 Interessen wahrnehmen: Verschiedene, auch versteckte Absichten erkennen und zuordnen; entsprechend reagieren. Anliegen sprachlich differenziert vorbringen; auch mit Anforderungen im öffentlichen und institutionellen Bereich vertraut werden.
 
@@ -3354,7 +2686,7 @@ Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen
 
 Informationsquellen erschließen: Informationen von Personen gezielt einholen (auch in Form von Interviews); entsprechende sprachliche und technische Mittel einsetzen. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
 
-Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem - auch größeren Umfangs - Informationen entnehmen und gezielt Merkhilfen einsetzen.
+Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem – auch größeren Umfangs – Informationen entnehmen und gezielt Merkhilfen einsetzen.
 
 Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich vermitteln: Das Wesentliche aus Gehörtem, Gesehenem und Gelesenem wirkungsvoll und anschaulich mündlich und schriftlich präsentieren und erklären.
 
@@ -3534,7 +2866,7 @@ Das Erleben der Fremdsprache als authentisches Kommunikationsmittel in fächerü
 
 Leistungsfeststellung
 
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist – nach Maßgabe der Aufgabenstellung - zu ermöglichen.
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist – nach Maßgabe der Aufgabenstellung – zu ermöglichen.
 
 Lehrstoff:
 
@@ -3542,7 +2874,7 @@ Kernbereich:
 
 Kompetenzniveaus des Europäischen Referenzrahmens (GER)
 
-Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler von der 5. bis zur 8. Schulstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2 und teilweise B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen - GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen,
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler von der 5. bis zur 8. Schulstufe erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1, A2 und teilweise B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER und umfassen die Kann-Beschreibungen des Rasters zu den Fertigkeitsbereichen Hören, Lesen,
 
 An Gesprächen teilnehmen, Zusammenhängend Sprechen und Schreiben.
 
@@ -3646,151 +2978,21 @@ Die Zuordnung der grammatischen Strukturen und lexikalischen Einheiten zu den Fu
 
 Die mit * markierten grammatischen Elemente, die über das Niveau der produktiv beherrschten Strukturen hinausgehen, sollen können in der 1. Klasse vorwiegend gelegentlich im rezeptiven Bereich vorkommen, wenn es für die Schülerinnen und Schüler möglich ist, die jeweilige Bedeutung der Strukturen aus dem Kontext zu erschließen. Diese sollten in der 2. Klasse jedoch aber im wesentlichen auch produktiv angewendet werden können.
 
-____________________________________________________________________
+| Funktionen | Grammatische Elemente/lexikalische Einheiten |
 
-Funktionen Grammatische Elemente/lexikalische Einheiten
+| Informationen geben und erfragen Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen | o Expressing eternal truths, habits and frequency (adverbs of frequency) and facts (not about present, not about time) with Present present simple o Forming questions and negatives by using auxiliaries (including the `dummy auxiliary` “do”) and polite questions (using w |
 
-____________________________________________________________________
+| (Dauer von Aktivitäten ausdrücken) | o `wh`/`how` – questions o Expressing distance and factuality, referring to past events (Past past simple) * o Expressing the connection between present and past (present perfect simple) – some common forms (e.g. with ever, never, already, just)* o Expressing present activities and present routines (present continuous) o Expressing predictions and expectations (with modal auxiliary `will`) and expressing previously decided intention (be + “going to”) – some frequent forms * o Using the most important conjunctions (e.g. and, or, but, after *, then, because, if *) |
 
-Informationen geben o Expressing eternal truths, habits and
+| Personen/Sachen/Tätigkeiten bezeichnen und beschreiben | o Singular and plural of nouns (some frequent irregular forms), articles and this/that; these/those – common uses and collocations of nouns/adjectives and nouns/verbs o Adverbs (frequent forms) * o Personal pronouns (including objective case) o Prepositions of time and location (from a lexical perspective as they occur in texts) o Some frequently used phrasal verbs (lexical items) * |
 
-und erfragen frequency (adverbs of frequency) and facts
+| Besitzverhältnisse angeben Vergleichen | o Possessive pronouns, genitive and `of` construction * o Comparison of adjectives (irregulars: good, bad, many/much) and constructions with comparisons (than)* |
 
-Sachverhalte und (not about present, not about time) with
+| Mengen und Zahlen angeben | o Quantifiers and pronouns (e.g.: some, all, most,many, much, many, a lot, no, none, every, not anyany *, every, all) * o Numerals, ordinals (date) |
 
-Handlungen Present present simple
+| Kommunikation und Handlungen steuern Kommentare, Bestätigungen, Erlaubnis, Fähigkeit, Möglichkeit, Verbot, Verpflichtung ausdrücken | o Agreeing (Yes, I do; Yes, I have; Neither have I; So do I) * o Expressing ability, asking and refusing permission and expressing possibility (can, can`t, may) o Expressing internal (must) and external (have to, should) necessity * o Expressing prohibition (mustn`t), lack of obligation and necessity (don`t have to, should) * |
 
-(Routinen) als o Forming questions and negatives by using
-
-gegenwärtig, auxiliaries (including the `dummy
-
-vergangen und auxiliary` “do”) and polite questions
-
-zukünftig darstellen (using would)
-
-(Dauer von Aktivitäten o `wh`/`how` - questions
-
-ausdrücken) o Expressing distance and factuality,
-
-referring to past events (Past past
-
-simple) *
-
-o Expressing the connection between present
-
-and past (present perfect simple) - some
-
-common forms (e.g. with ever, never,
-
-already, just)*
-
-o Expressing present activities and present
-
-routines (present continuous)
-
-o Expressing predictions and expectations
-
-(with modal auxiliary `will`) and
-
-expressing previously decided intention
-
-(be + “going to”) - some frequent forms *
-
-o Using the most important conjunctions
-
-(e.g. and, or, but, after *, then,
-
-because, if *)
-
-____________________________________________
-
-Personen/Sachen/ o Singular and plural of nouns (some
-
-Tätigkeiten bezeichnen frequent irregular forms), articles and
-
-und beschreiben this/that; these/those - common uses and
-
-collocations of nouns/adjectives and
-
-nouns/verbs
-
-o Adverbs (frequent forms) *
-
-o Personal pronouns (including objective
-
-case)
-
-o Prepositions of time and location (from a
-
-lexical perspective as they occur in
-
-texts)
-
-o Some frequently used phrasal verbs
-
-(lexical items) *
-
-____________________________________________
-
-Besitzverhältnisse o Possessive pronouns, genitive and `of`
-
-angeben construction *
-
-Vergleichen o Comparison of adjectives (irregulars:
-
-good, bad, many/much) and constructions
-
-with comparisons (than) *
-
-____________________________________________
-
-Mengen und o Quantifiers and pronouns (e.g.: some, all,
-
-Zahlen angeben most,many, much, many, a lot, no, none,
-
-every, not anyany *, every, all) *
-
-o Numerals, ordinals (date)
-
-____________________________________________________________________
-
-Kommunikation und o Agreeing (Yes, I do; Yes, I have; Neither
-
-Handlungen steuern have I; So do I) *
-
-Kommentare, o Expressing ability, asking and refusing
-
-Bestätigungen, permission and expressing possibility
-
-Erlaubnis, Fähigkeit, (can, can`t, may)
-
-Möglichkeit,Verbot, o Expressing internal (must) and external
-
-Verpflichtung ausdrücken (have to, should) necessity *
-
-o Expressing prohibition (mustn`t), lack of
-
-obligation and necessity (don`t have to,
-
-should) *
-
-____________________________________________________________________
-
-Aufforderung, Warnung, o Use of imperative
-
-Bitte, Wunsch, o Expressing (polite) requests, offers and
-
-Angebote, Möglichkeit; possibilities with modal auxiliaries
-
-Bedingungen und Folgen (can and could/I`d like to .../would)
-
-ausdrücken o Expressing general conditions,
-
-instructions and advice (if + present
-
-simple, ... present simple) *
-
-____________________________________________________________________
+| Aufforderung, Warnung, Bitte, Wunsch, Angebote, Möglichkeit; Bedingungen und Folgen ausdrücken | o Use of imperative o Expressing (polite) requests, offers and possibilities with modal auxiliaries (can and could/I`d like to .../would) o Expressing general conditions, instructions and advice (if + present simple, ... present simple) * |
 
 - 3. und 4. Klasse:
 
@@ -3804,125 +3006,19 @@ Bereich vorkommen, wenn es für die Schülerinnen und Schüler möglich ist, die
 
 Den mit ** gekennzeichneten Elementen sollen die Schülerinnen und Schüler zwar begegnen, sie sollen aber nicht Gegenstand von Überprüfungen sein.
 
-____________________________________________________________________
+| Funktionen | Grammatische Elemente/lexikalische Einheiten |
 
-Funktionen Grammatische Elemente/lexikalische Einheiten
+| Informationen geben und erfragen Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen Dauer von Aktivitäten ausdrücken | o Expressing factuality with future time reference (timetables etc and after if) with present simple * o Talking about a process or a period of an activity in the past (past continuous) o Expressing the connection between present and past with emphasis on the period or process of the activity (present perfect continuous) o Expressing the speaker`s present retrospective connection between present view of events before a particular point in the past (past perfect) ** o More conjunctions (when, before, while, although, since) and relative (who, that, which) and reflexive (myself, yourself, ...) pro |
 
-____________________________________________________________________
+| Personen/Sachen/Tätigkeiten bezeichnen und beschreiben | o Word grammar (e.g. clean/verb; clean up, clean/adj.; cleanly; cleaner, cleanness, cleanliness, cleaning lady), word building (word fields) o Some frequent forms of phrasal verbs with: away, back, down, in, off, on, out, over, up and some other particles * o Prepositions from a lexical perspective as they occur in texts (e.g. at school, at the cinemain town etc.) |
 
-Informationen geben o Expressing factuality with future time
+| Bedingungen, Folgen und Abstraktheit ausdrücken | o Expressing likely conditions (if + present simple, will/won`t + base form) o Expressing unlikely conditions (if + past simple, would + base form) * o Expressing impossible conditions (if + past perfect, would have + third form) * |
 
-und erfragen reference (timetables etc and after if)
+| Über etwas berichten | o Reporting present situations (present simple) and reporting facts and activities (past simple and past continuous)) ** |
 
-Sachverhalte und with present simple *
+| Beschreibung von Prozessen | o Referring to situations and actions with general or unknown agents (Passive/present and past simple) only frequently used forms (not through transformation exercises) * |
 
-Handlungen (Routinen) o Talking about a process or a period
-
-als gegenwärtig, of an activity in the past (past
-
-vergangen und zukünftig continuous)
-
-darstellen Dauer o Expressing the connection between present
-
-von Aktivitäten and past with emphasis on the period or
-
-ausdrücken process of the activity (present perfect
-
-continuous)
-
-o Expressing the speaker`s present
-
-retrospective connection between present
-
-view of events before a particular point
-
-in the past (past perfect) **
-
-o More conjunctions (when, before, while,
-
-although, since) and relative (who, that,
-
-which) and reflexive (myself,
-
-yourself, ...) pronouns
-
-____________________________________________
-
-Personen/Sachen/ o Word grammar (e.g. clean/verb; clean up,
-
-Tätigkeiten bezeichnen clean/adj.; cleanly; cleaner, cleanness,
-
-und beschreiben cleanliness, cleaning lady), word building
-
-(word fields)
-
-o Some frequent forms of phrasal verbs with:
-
-away, back, down, in, off, on, out, over,
-
-up and some other particles *
-
-o Prepositions from a lexical perspective as
-
-they occur in texts (e.g. at school, at
-
-the cinemain town etc.)
-
-____________________________________________________________________
-
-Bedingungen, Folgen o Expressing likely conditions (if + present
-
-und Abstraktheit simple, will/won`t + base form)
-
-ausdrücken o Expressing unlikely conditions (if + past
-
-simple, would + base form) *
-
-o Expressing impossible conditions (if +
-
-past perfect, would have + third form) *
-
-____________________________________________________________________
-
-Über etwas berichten o Reporting present situations (present
-
-simple) and reporting facts and activities
-
-(past simple and past continuous)) **
-
-____________________________________________________________________
-
-Beschreibung von o Referring to situations and actions with
-
-Prozessen general or unknown agents (Passive/present
-
-and past simple) only frequently used
-
-forms (not through transformation
-
-exercises) *
-
-____________________________________________________________________
-
-Kommunikation und o Asking for comments or confirmation by
-
-Handlungen steuern using tags (most frequent forms in spoken
-
-Ausdruck von English)
-
-Vermutungen, o Expressing assumptions and uncertainty by
-
-Vorschlägen; using modal auxiliaries such as `could,
-
-Gewissheit, Fähigkeit might (possibility), may`
-
-und, Möglichkeit, o Expressing ability (be able to) and
-
-ausdrücken giving and refusing permission in past
-
-tense (be allowed to) *
-
-____________________________________________________________________
+| Kommunikation und Handlungen steuern Ausdruck von Vermutungen, Vorschlägen; Gewissheit, Fähigkeit und, Möglichkeit, ausdrücken | o Asking for comments or confirmation by using tags (most frequent forms in spoken English) o Expressing assumptions and uncertainty by using modal auxiliaries such as `could, might (possibility), may` o Expressing ability (be able to) and giving and refusing permission in past tense (be allowed to) * |
 
 Erweiterungsbereich:
 
@@ -3932,535 +3028,95 @@ Französisch
 
 - 1. Klasse:
 
-____________________________________________________________________
+| Kategorien | Unterkategorien | Beispiele |
 
-Kategorien Unterkategorien Beispiele
+| Die Satzarten | Aussagesatz: gerade Wortfolge | Jean est malade. |
 
-____________________________________________________________________
+| Frage und Antwortsatz: reine Intonationsfrage mit oder ohne Fragewort: | Tu viens! Jean vient? Quand tu viens? Tu viens quand? |
 
-Die Satzarten Aussagesatz:
+| Frage mit “est-ce que” mit und ohne Fragewort: | Est-ce que tu viens? Quand est-ce que tu viens? |
 
-gerade Wortfolge Jean est malade.
+| Aufforderungssatz (Imperativ) | Viens! Tais-toi! |
 
-____________________________________________________________________
+| Verneinung | mit “ne ... pas”, “ne ... personne” “ne ... rien” | Jean ne vient pas. Je ne vois personne. Jean ne fait rien. |
 
-Frage und Antwortsatz:
+| “personne”, “rien” in der Antwort | - Qui est là? - Personne. - Qu`est-ce que tu fais? – Rien. |
 
-reine Intonationsfrage
+| Die Nominalgruppe | Nomen: Genus, Numerus, einzelne zusammengesetzte Nomina Begleiter und Stellvertreter: best. und unbest. Artikel article partitif article partitif in der Verneinung adjectif demonstrative adjectif possessif adjectif indefini Grundzahlwörter Personalpronomina: Subjektspronomina tonique/atone, Objektspronomina le, la les, lui, leur, me/moi, te/toi, nous, vous, Reflexivpronomina. Stellung bei der Personalform Adjektiv: Genus, Numerus, Übereinstimmung, Stellung | beaucoup de chocolat beaucoup de pommes du chocolat/des pommes Je ne mange pas de chocolat/de pommes. Je viens. Toi, tu ne peux pas venir. Je le vois. |
 
-mit oder ohne Fragewort: Tu viens! Jean vient?
+| Präpositionen | Die wichtigsten Präpositionen und ihre Verwendung |
 
-Quand tu viens?
+| Das Verb | Konjugation der Verben auf -er, -ir: indicatif present, futur compose, imperatif, einige Formen des passe compose (vor allem als present accompli). Andere Verbklassen und unregelmäßige Verben nach Maßgabe der Kommunikationssituationen. Reflexive Verben. Übereinstimmung des passe compose der nichtrückbezüglichen Verben mit “etre” |
 
-Tu viens quand?
+| Erweiterungen des einfachen Satzes | Ergänzungen: complement d`objet direct/indirect, complement infinitif Attribute: complement de nom proposition relative mit “ou”, “qui”, “que” | J`aime jouer au football. Dis-lui de venir. la porte de la salle |
 
-____________________________________________________________________
+| Adverbiale Bestimmungen: ursprüngliches Adverb abgeleitetes Adverb | alors, puis .../le matin, le soir ... |
 
-Frage mit “est-ce que” Est-ce que tu viens?
+| Pour/sans + infinitif | Il m`a telephone pour m`inviter. Il s`en va sans saluer. |
 
-mit und ohne Fragewort: Quand est-ce que tu
-
-viens?
-
-____________________________________________________________________
-
-Aufforderungssatz Viens! Tais-toi!
-
-(Imperativ)
-
-____________________________________________________________________
-
-Verneinung mit “ne ... pas”, Jean ne vient pas.
-
-“ne ... personne”
-
-“ne ... rien” Je ne vois personne.
-
-Jean ne fait rien.
-
-____________________________________________________________________
-
-“personne”, “rien” - Qui est là? -
-
-in der Antwort Personne.
-
-- Qu`est-ce que tu
-
-fais? - Rien.
-
-____________________________________________________________________
-
-Die Nominalgruppe Nomen: Genus, Numerus,
-
-einzelne zusammengesetzte
-
-Nomina
-
-Begleiter und
-
-Stellvertreter:
-
-best. und unbest. Artikel beaucoup de chocolat
-
-article partitif beaucoup de pommes
-
-article partitif in der
-
-Verneinung du chocolat/des pommes
-
-adjectif demonstratif Je ne mange pas de
-
-adjectif possessif chocolat/de pommes.
-
-adjectif indefini Je viens. Toi, tu ne
-
-Grundzahlwörter peux pas venir.
-
-Personalpronomina:
-
-Subjektspronomina Je le vois.
-
-tonique/atone,
-
-Objektspronomina le,
-
-la les, lui, leur,
-
-me/moi, te/toi, nous,
-
-vous,
-
-Reflexivpronomina.
-
-Stellung bei der
-
-Personalform
-
-Adjektiv: Genus,
-
-Numerus,
-
-Übereinstimmung,
-
-Stellung
-
-____________________________________________________________________
-
-Präpositionen Die wichtigsten
-
-Präpositionen und ihre
-
-Verwendung
-
-____________________________________________________________________
-
-Das Verb Konjugation der Verben
-
-auf -er, -ir: indicatif
-
-present, futur compose,
-
-imperatif, einige Formen
-
-des passe compose (vor
-
-allem als present
-
-accompli).
-
-Andere Verbklassen und
-
-unregelmäßige Verben
-
-nach Maßgabe der
-
-Kommunikations-
-
-situationen.
-
-Reflexive Verben.
-
-Übereinstimmung des
-
-passe compose der
-
-nichtrückbezüglichen
-
-Verben mit “etre”
-
-____________________________________________________________________
-
-Erweiterungen des Ergänzungen: complement J`aime jouer au
-
-einfachen Satzes d`objet direct/indirect, football.
-
-complement infinitif Dis-lui de venir.
-
-Attribute: complement de la porte de la salle
-
-nom proposition relative
-
-mit “ou”, “qui”, “que”
-
-____________________________________________________________________
-
-Adverbiale Bestimmungen:
-
-ursprüngliches Adverb alors, puis .../le
-
-matin, le soir ...
-
-abgeleitetes Adverb
-
-____________________________________________________________________
-
-Pour/sans + infinitif Il m`a telephone pour
-
-m`inviter. Il s`en va
-
-sans saluer.
-
-____________________________________________________________________
-
-Der zusammen- Beiordnung: “et”, “ou”,
-
-gesetzte Satz “mais”
-
-Unterordnung: “que”,
-
-“si”, “parce que”,
-
-“quand”, “pendant que”,
-
-“lorsque”, “comme”.
-
-____________________________________________________________________
+| Der zusammengesetzte Satz | Beiordnung: “et”, “ou”, “mais” Unterordnung: “que”, “si”, “parce que”, “quand”, “pendant que”, “lorsque”, “comme”. |
 
 - 2. Klasse:
 
 Die grammatischen Elemente der 1. Klasse sind wieder aufzunehmen, weiterzuführen und zu ergänzen.
 
-____________________________________________________________________
+| Kategorien | Unterkategorien | Beispiele |
 
-Kategorien Unterkategorien Beispiele
+| Die Satzarten | Aussagesatz: extraposition du sujet: extraposition de l`objet: | Jean, il est malade. Jean, tu le vois? |
 
-____________________________________________________________________
+| Frage und Antwortsatz: Einfache Inversion: | Ou vas-tu? Que fais ton pere? |
 
-Die Satzarten Aussagesatz:
+| Frage mit “Qu`est-ce qui”, “Qui est-ce que?” Frage mit prep.+qui/quoi | Qui est-ce que tu vois? Qu`est-ce qui se passe? A qui/quoi penses-tu? |
 
-extraposition du sujet: Jean, il est malade.
+| Verneinung | “ne ... jamais”, “ne ... plus” | Jean ne vient jamais/plus. |
 
-extraposition de
+| Die Nominalgruppe | Personalpronomina: Objektspronomina: y, en Reflexivpronomina. Stellung beim Infinitiv Adjektiv: Vergleichsformen | Je veux le voir. Jean est plus grand que Jacques. Il est le plus grand. |
 
-l`objet: Jean, tu le vois?
+| Das Verb | Konjugation der Verben auf -er, -ir: Weitere Formen des passe compose, imparfait, futur simple, conditionnel I | Je dormais. Tout a coup, le telephone a sonne. |
 
-____________________________________________________________________
-
-Frage und Antwortsatz:
-
-Einfache Inversion: Ou vas-tu?
-
-Que fais ton pere?
-
-____________________________________________________________________
-
-Frage mit “Qu`est-ce Qui est-ce que tu
-
-qui”, “Qui est-ce que?” vois?
-
-Qu`est-ce qui se
-
-passe?
-
-Frage mit prep.
-
-+qui/quoi A qui/quoi penses-tu?
-
-____________________________________________________________________
-
-Verneinung “ne ... jamais”, Jean ne vient
-
-“ne ... plus” jamais/plus.
-
-____________________________________________________________________
-
-Die Nominalgruppe Personalpronomina:
-
-Objektspronomina: y, en
-
-Reflexivpronomina. Je veux le voir.
-
-Stellung beim Infinitiv
-
-Adjektiv:
-
-Vergleichsformen Jean est plus grand
-
-que Jacques. Il est le
-
-plus grand.
-
-____________________________________________________________________
-
-Das Verb Konjugation der Verben
-
-auf -er, -ir:
-
-Weitere Formen des passe Je dormais. Tout a
-
-compose, imparfait, coup, le telephone
-
-futur simple, a sonne.
-
-conditionnel I
-
-____________________________________________________________________
-
-Erweiterungen des Adverbiale Bestimmungen: Jean parle plus
-
-einfachen Satzes Vergleichsformen des lentement que son
-
-Adverbs frere. Jean parle le
-
-Hervorhebung plus lentement.
-
-C`est moi qui l`ai
-
-fait.
-
-____________________________________________________________________
+| Erweiterungen des einfachen Satzes | Adverbiale Bestimmungen: Vergleichsformen des Adverbs Hervorhebung | Jean parle plus lentement que son frere. Jean parle le plus lentement. C`est moi qui l`ai fait. |
 
 - 3. Klasse:
 
 Die grammatischen Elemente der 2. Klasse sind wieder aufzunehmen, weiterzuführen und zu ergänzen.
 
-____________________________________________________________________
+| Kategorien | Unterkategorien | Beispiele |
 
-Kategorien Unterkategorien Beispiele
+| Die Satzarten | Aussagesatz: Passivsatz | La souris est mangee par le chat.Jean parle plus |
 
-____________________________________________________________________
+| Aufforderungssatz | Ohne imperatif | Tu viens, enfin! Entrer sans frapper! Tu ne recommenceras pas! |
 
-Die Satzarten Aussagesatz:
+| Verneinung | Restriktion mit “ne ... que”, “Rien ne” und “personne ne” in Kopfstellung | Je ne connais que son ami. Rien ne me manque. Personne n`est venu. |
 
-Passivsatz La souris est mangee
+| Die Nominalgruppe | Nomen: noms composes: genre, pluriel Begleiter und Stellvertreter: article partitif nach Verben mit “de” und vor Adjektiv + Nomen Zahlwörter: Bruchzahlen, Sammelzahlen Pronomina: pronomdemonstratif, possessif, indefini; kombinierte Objektspronomina Adjektiv: Nomen als Adjektiv; näher bestimmte Adjektive, Adjektive mit Objekt | On a besoin de pain (aber: Il nous faut du pain.) Nous buvons du bon lait. Nous buvons de(s) bonnes boissons. une dizaine, une quinzaine etc. Je le lui donne. des cheveux marron; ca fait tres femme; des yeux bleu clair; il est content de son travail |
 
-par le chat.Jean parle
+| Präpositionen | Weitere wichtige Präpositionen und ihre Verwendung |
 
-plus
+| Das Verb | Konjugation: weitere häufige unregelmäßige Verben; Tempora: plus-que-parfait; participe present in adjektivischer und in satzwertiger Verwendung; Zeitenfolge in der indirekten Rede. Subjonctif present in häufigen Verwendungen | une campagne riante Il me faut une secretaire sachant l`anglais. |
 
-____________________________________________________________________
+| Erweiterungen des einfachen Satzes | Attribute: proposition relative mit “dont” und mit “preposition + qui” |
 
-Aufforderungssatz Ohne imperatif Tu viens, enfin!
+| Adverbiale Bestimmungen: weitere Adverbien |
 
-Entrer sans frapper!
+| Der zusammengesetzte Satz | Unterordnung: Adverbialsätze mit indicatif und mit subjonctif; Bedingungssatz mit “si” in den wichtigsten Formen Gerondif Satzwertige Infinitivkonstruktionen: “apres + inf. passe”, “avant de + inf.” Hervorhebung | Pendant que je mange, mon frere regarde toujours la television. J`irai a l`ecole bien que je sois malade. Si tu ne viens pas, je suis/serai fache. Si tu venais, je serais content. Si tu etais venu, j`aurais ete content. C`est aux voleurs qu`il faut faire attention. |
 
-Tu ne recommenceras
-
-pas!
-
-____________________________________________________________________
-
-Verneinung Restriktion mit Je ne connais que son
-
-“ne ... que”, ami.
-
-“Rien ne” und “personne Rien ne me manque.
-
-ne” in Kopfstellung Personne n`est venu.
-
-____________________________________________________________________
-
-Die Nominalgruppe Nomen: noms composes:
-
-genre, pluriel
-
-Begleiter und On a besoin de pain
-
-Stellvertreter: article (aber: Il nous faut du
-
-partitif nach Verben mit pain.)
-
-“de” und vor
-
-Adjektiv + Nomen Nous buvons du bon
-
-lait.
-
-Zahlwörter: Bruchzahlen, Nous buvons de(s)
-
-Sammelzahlen bonnes boissons.
-
-Pronomina: pronom
-
-demonstratif, possessif,
-
-indefini; kombinierte une dizaine, une
-
-Objektspronomina quinzaine etc.
-
-Adjektiv: Nomen als Je le lui donne.
-
-Adjektiv; näher bestimmte des cheveux marron;
-
-Adjektive, Adjektive mit ca fait tres femme;
-
-Objekt des yeux bleu clair;
-
-il est content de son
-
-travail
-
-____________________________________________________________________
-
-Präpositionen Weitere wichtige
-
-Präpositionen und ihre
-
-Verwendung
-
-____________________________________________________________________
-
-Das Verb Konjugation: weitere
-
-häufige unregelmäßige
-
-Verben;
-
-Tempora: une campagne riante
-
-plus-que-parfait;
-
-participe present in Il me faut une
-
-adjektivischer und in secretaire sachant
-
-satzwertiger Verwendung; l`anglais.
-
-Zeitenfolge in der
-
-indirekten Rede.
-
-Subjonctif present
-
-in häufigen Verwendungen
-
-____________________________________________________________________
-
-Erweiterungen des Attribute: proposition
-
-einfachen Satzes relative mit “dont” und mit
-
-“preposition + qui”
-
-____________________________________________________________________
-
-Adverbiale Bestimmungen:
-
-weitere Adverbien
-
-____________________________________________________________________
-
-Der zusammen- Unterordnung: Pendant que je mange,
-
-gesetzte Satz Adverbialsätze mit mon frere regarde
-
-indicatif und mit toujours la
-
-subjonctif; television.
-
-Bedingungssatz mit “si” J`irai a l`ecole bien
-
-in den wichtigsten Formen que je sois malade.
-
-Gerondif Si tu ne viens pas,
-
-Satzwertige je suis/serai fache.
-
-Infinitivkonstruktionen:
-
-“apres + inf. passe”, Si tu venais, je
-
-“avant de + inf.” serais content.
-
-Hervorhebung Si tu etais venu,
-
-j`aurais ete content.
-
-C`est aux voleurs
-
-qu`il faut faire
-
-attention.
-
-____________________________________________________________________
-
-Zeichensetzung Grundregeln
-
-____________________________________________________________________
+| Zeichensetzung | Grundregeln |
 
 - 4. Klasse:
 
 Die grammatischen Elemente der 3. Klasse sind wieder aufzunehmen, weiterzuführen und zu ergänzen.
 
-____________________________________________________________________
+| Kategorien | Unterkategorien | Beispiele |
 
-Kategorien Unterkategorien Beispiele
+| Die Satzarten | Frage und Antwortsatz: Fragesatz mit komplexer Inversion: | (Quand) les elections auront-elles lieu? |
 
-____________________________________________________________________
+| Passivsatz | “on” und rückbezügliche Verben mit passiver Bedeutung | Cette boisson se boit frais. On vous demande au telephone. |
 
-Die Satzarten Frage und Antwortsatz:
+| Verneinung | Restriktion mit “ne ... guere” mehrfache Verneinung: “ne .. ni .. ni” | Il ne parle guere. Je ne bois ni biere ni vin. |
 
-Fragesatz mit komplexer (Quand) les elections
+| Das Verb | Tempora: passe simple (nur rezeptiv) Übereinstimmung des participe passe mit avoir und der rückbezüglichen Verben |
 
-Inversion: auront-elles lieu?
-
-____________________________________________________________________
-
-Passivsatz “on” und rückbezügliche Cette boisson se boit
-
-Verben mit passiver frais.
-
-Bedeutung On vous demande au
-
-telephone.
-
-____________________________________________________________________
-
-Verneinung Restriktion mit Il ne parle guere.
-
-“ne ... guere”
-
-mehrfache Verneinung: Je ne bois ni biere
-
-“ne .. ni .. ni” ni vin.
-
-____________________________________________________________________
-
-Das Verb Tempora: passe simple
-
-(nur rezeptiv)
-
-Übereinstimmung des
-
-participe passe mit avoir
-
-und der rückbezüglichen
-
-Verben
-
-____________________________________________________________________
-
-Bedingungssatz mit “si” Si tu etais venu,
-
-+plus-que-parfait j`aurais ete content.
-
-Bedingungssatz ohne “si” Tu me donnerais
-
-1000 francs que je ne
-
-le ferais pas.
-
-____________________________________________________________________
+| Bedingungssatz mit “si” +plus-que-parfait Bedingungssatz ohne “si” | Si tu etais venu, j`aurais ete content. Tu me donnerais 1000 francs que je ne le ferais pas. |
 
 Erweiterungsbereich:
 
@@ -4470,273 +3126,53 @@ Italienisch
 
 - 1. und 2. Klasse:
 
-____________________________________________________________________
+| Grammatische Kategorien und Strukturen | Beispiele |
 
-Grammatische Kategorien und Strukturen Beispiele
+| Proposizione enunciativa Proposizione interrogativa Negazione e restrizione | Maria e tedesca. Maria e tedesca? E tedesca Maria? non + verbo non ... ancora, non ... piu, non ... mai ... |
 
-____________________________________________________________________
+| Nomi: forma singolare e plurale, maschile e femminil | libro – libri; casa – case |
 
-Proposizione enunciativa Maria e tedesca.
+| Articoli: determinativi e indeterminativi articolo partitivo * | il, la, l`, lo, i, le, gli, un, una, un`, uno di + articolo determinativ |
 
-Proposizione interrogativa Maria e tedesca?
+| Pronomi e pronomi-aggettivi: pronomi personali soggetto pronomi personali complemento diretto e indiretto, forme toniche e atone * frasi ideomatiche con “ce”, “ne”, “lo”, “ci”, “la” pronomi e aggettivi possessivi * pronomi e aggettivi dimostrativi pronomi e aggettivi indefinite pronomi e aggettivi interrogative pronome relativo “che” | io, tu, lui ... lo incontro oggi; oggi incontro lui; gli scrivo una lettera; scrivo una lettera a lui non lo so; che ne pensi; farcela, c`e, ci sono, quanti ne abbiamo oggi ... E questa la mia penna? No, e la sua. questo, quello molto, poco, troppo, tanto, alcuni, niente, qualche, qualcosa, nessuno, qualcuno, ognuno ... che, che cosa, chi, quanto, come, dove, perche, a chi, con chi ... Il ragazzo che ho visto ieri ... |
 
-E tedesca Maria?
+| Aggettivi qualificativi: concordanza dell`aggettivo col nome gradi dell`aggettivo: * comparative * superlativo relativo * superlativo assoluto | le mele rosse piu bello il piu bello bellissimo |
 
-Negazione e restrizione non + verbo
+| Verbi: Le forme del verbo: le 3 coniugazioni verbi irregolari frequenti verbi riflessivi * L`uso dei tempi: Presente passato prossimo * Modi del verbo: Indicativo alcune forme del condizionale imperativo * | Verbi in -are, -ere, -ire nell`indicativo presente fare, andare, venire, essere, avere, uscire, potere, sapere, volere ... alzarsi, pettinarsi ... avere + participio passato essere + participio passato vorrei, vorresti, potrei, mi piacerebbe ... parla! scrivi! va`! non + infinito |
 
-non ... ancora, non ... piu,
+| Avverbi * | Franco parla velocemente |
 
-non ... mai ...
+| Preposizioni e preposizioni articolate | di, a, da, in ... + articolo determinativo |
 
-____________________________________________________________________
-
-Nomi:
-
-forma singolare e plurale, libro - libri; casa - case
-
-maschile e femminile
-
-____________________________________________________________________
-
-Articoli:
-
-determinativi e indeterminativi il, la, l`, lo, i, le, gli,
-
-un, una, un`, uno
-
-articolo partitivo * di + articolo determinativo
-
-____________________________________________________________________
-
-Pronomi e pronomi-aggettivi:
-
-pronomi personali soggetto io, tu, lui ...
-
-pronomi personali complemento diretto lo incontro oggi; oggi
-
-e indiretto, forme toniche e atone * incontro lui; gli scrivo una
-
-lettera; scrivo una lettera
-
-a lui
-
-frasi ideomatiche con “ce”, “ne”, non lo so; che ne pensi;
-
-“lo”, “ci”, “la” farcela,
-
-c`e, ci sono, quanti ne
-
-abbiamo oggi ...
-
-pronomi e aggettivi possessivi * E questa la mia penna?
-
-No, e la sua.
-
-pronomi e aggettivi dimostrativi questo, quello
-
-pronomi e aggettivi indefiniti molto, poco, troppo, tanto,
-
-alcuni, niente, qualche,
-
-qualcosa, nessuno, qualcuno,
-
-ognuno ...
-
-pronomi e aggettivi interrogativi che, che cosa, chi, quanto,
-
-come, dove, perche, a chi,
-
-con chi ...
-
-pronome relativo “che” Il ragazzo che ho visto ieri
-
-...
-
-____________________________________________________________________
-
-Aggettivi qualificativi:
-
-concordanza dell`aggettivo col nome le mele rosse
-
-gradi dell`aggettivo: * comparativo piu bello
-
-* superlativo il piu bello
-
-relativo
-
-* superlativo bellissimo
-
-assoluto
-
-____________________________________________________________________
-
-Verbi:
-
-Le forme del verbo:
-
-le 3 coniugazioni Verbi in -are, -ere, -ire
-
-nell`indicativo presente
-
-verbi irregolari fare, andare, venire,
-
-frequenti essere, avere, uscire,
-
-potere, sapere, volere ...
-
-verbi riflessivi * alzarsi, pettinarsi ...
-
-L`uso dei tempi:
-
-Presente
-
-passato prossimo * avere + participio passato
-
-essere + participio passato
-
-Modi del verbo:
-
-Indicativo
-
-alcune forme del condizionale vorrei, vorresti, potrei,
-
-mi piacerebbe ...
-
-imperativo * parla! scrivi! va`! non +
-
-infinito
-
-____________________________________________________________________
-
-Avverbi * Franco parla velocemente
-
-____________________________________________________________________
-
-Preposizioni e preposizioni articolate di, a, da, in ... + articolo
-
-determinativo
-
-____________________________________________________________________
-
-Numerali: cardinali, ordinali, uno, due ..., primo,
-
-frazionali secondo ..., un mezzo, un
-
-quarto ...
-
-____________________________________________________________________
+| Numerali: cardinali, ordinali, frazionali | uno, due ..., primo, secondo ..., un mezzo, un quarto ... |
 
 Die mit * angeführten grammatischen Elemente sollen in der 1. Klasse nur im rezeptiven Bereich vorkommen, in der 2. Klasse jedoch auch produktiv angewendet werden können.
 
 - 3. und 4. Klasse:
 
-____________________________________________________________________
+| Grammatische Kategorien und Strukturen | Beispiele |
 
-Grammatische Kategorien und Strukturen Beispiele
+| Übung, Vertiefung und Weiterführung der Strukturen der 1. und 2. Klasse |
 
-____________________________________________________________________
+| Pronomi e pronomi-aggettivi: pronomi personali combinati | Me lo dici? Non gliela (la casa) vende. |
 
-Übung, Vertiefung und Weiterführung der Strukturen der 1. und
+| Verbi: Le forme del verbo: forma attiva e passiva | Il cane morde il bambino. Il bambino e (viene) morso dal cane. Il cane ha morso il bambino. Il bambino e stato morso dal cane. |
 
-2. Klasse
+| L`uso dei tempi: passato prossimo | pronome diretto + avere + part. passato Hai comprato le mele? Si, le ho comprate. |
 
-____________________________________________________________________
+| imperfetto * | Coniugazione e uso. Ogni estate andavo al mare. |
 
-Pronomi e pronomi-aggettivi:
+| passato remoto ** | solo ricettivo |
 
-pronomi personali combinati Me lo dici?
+| futuro semplice | L`anno prossimo andro in montagna. |
 
-Non gliela (la casa) vende.
+| Modi del verbo: imperativo | scrivi! scriva! scrivete! imperativo + pronome complemento scrivigli! lascialo! diglielo! |
 
-____________________________________________________________________
+| condizionale * | coniugazione modo per chiedere un favore, per esprimere un dubbio, una possibilita eventuale ecc. Le dispiacerebbe chiudere la finestra? Che farei senza di te? |
 
-Verbi:
+| congiuntivo * | coniugazione modo per esprimere la soggettivita, un desiderio, un dubbio, un`esortazione ecc. E meglio che tu stia a casa. Mi dispiace che non abbiate accettato l`invito. |
 
-Le forme del verbo:
-
-forma attiva e passiva Il cane morde il bambino.
-
-Il bambino e (viene) morso
-
-dal cane.
-
-Il cane ha morso il bambino.
-
-Il bambino e stato morso dal
-
-cane.
-
-L`uso dei tempi:
-
-passato prossimo pronome diretto + avere +
-
-part. passato
-
-Hai comprato le mele? Si, le
-
-ho comprate.
-
-imperfetto * Coniugazione e uso.
-
-Ogni estate andavo al mare.
-
-passato remoto ** solo ricettivo
-
-futuro semplice L`anno prossimo andro in
-
-montagna.
-
-Modi del verbo:
-
-imperativo scrivi! scriva! scrivete!
-
-imperativo + pronome
-
-complemento
-
-scrivigli! lascialo!
-
-diglielo!
-
-condizionale * coniugazione
-
-modo per chiedere un favore,
-
-per esprimere un dubbio, una
-
-possibilita eventuale ecc.
-
-Le dispiacerebbe chiudere la
-
-finestra?
-
-Che farei senza di te?
-
-congiuntivo * coniugazione
-
-modo per esprimere la
-
-soggettivita, un desiderio,
-
-un dubbio,
-
-un`esortazione ecc.
-
-E meglio che tu stia a casa.
-
-Mi dispiace che non abbiate
-
-accettato l`invito.
-
-periodo ipotetico ** Se avessi una macchina
-
-gerundio andando, scrivendo, dormendo
-
-andrei in vacanza.
-
-stare + gerundio
-
-____________________________________________________________________
+| periodo ipotetico ** gerundio | Se avessi una macchina andando, scrivendo, dormendo andrei in vacanza. stare + gerundio |
 
 Die mit * angeführten grammatischen Elemente sollen in der 3. Klasse nur im rezeptiven Bereich vorkommen, in der 4. Klasse jedoch auch produktiv angewendet werden können.
 
@@ -4750,111 +3186,21 @@ Russisch
 
 - 1. Klasse:
 
-____________________________________________________________________
+| Kategorien | Strukturen | Beispiele |
 
-Kategorien Strukturen Beispiele
+| Satzarten | Aussagesatz, Fragesatz, einfache Gliedsätze *Verneinung | On citaet knigu. Citaet li on knigu? |
 
-____________________________________________________________________
+| Nomen | Geschlechtsregeln, nominale Deklination häufige unregelmäßige Formen * | goroda *, v uglu * |
 
-Satzarten Aussagesatz, Fragesatz, On citaet knigu.
+| Pronomen | pronominale Deklination (Personal-, Possessiv-, Demonstrativ-, Interrogativ-, Reflexivpronomen *) | ja, ty, ...; moj, tvoj, ..., ego ee, ich; etot, eta, eto; kto, cto, ka |
 
-einfache Gliedsätze *
+| Adjektiv | Deklination der Adjektiva (in allen Fällen *) häufige Kurzformen der Adjektiva | bolen, zdorov, nuzen |
 
-Citaet li on knigu?
+| Verb | regelmäßige Konjugation im Präsens Präteritum und Futur vollendeter und unvollendeter Verben häufige modale Strukturen häufige Imperativformen “haben” und “nicht haben” häufigste Verben mit schwieriger Konjugation* | citaju, -aes`, budu citat` pro/cital (-a, -i) pri/sel (-sla, -sli) * nado, nuzno, mozno skazi/te, napisi/te, otvet`/te u menja (est`), net u menja byl (-a, -o, -i), ne bylo * brat`, vzjat`, pit`, est`, iditi, echat` * |
 
-Verneinung
+| Numerale | Grundzahlwörter (bis 1000 *) und ihre Rektion Deklination der Ordnungszahlwörter (bis 100 *) Alters- und Datumsangaben | 2 brata, 20 ucenikov pervyj, pjatyj mne 12 let 27 marta ... goda |
 
-____________________________________________________________________
-
-Nomen Geschlechtsregeln,
-
-nominale Deklination
-
-häufige unregelmäßige
-
-Formen * goroda *, v uglu *
-
-____________________________________________________________________
-
-Pronomen pronominale Deklination ja, ty, ...; moj,
-
-(Personal-, Possessiv-, tvoj, ..., ego
-
-Demonstrativ-, ee, ich; etot, eta,
-
-Interrogativ-, eto; kto, cto, kakoj
-
-Reflexivpronomen *)
-
-____________________________________________________________________
-
-Adjektiv Deklination der
-
-Adjektiva (in allen
-
-Fällen *)
-
-häufige Kurzformen der
-
-Adjektiva bolen, zdorov, nuzen
-
-____________________________________________________________________
-
-Verb regelmäßige Konjugation citaju, -aes`, budu
-
-im Präsens citat`
-
-Präteritum und Futur pro/cital (-a, -i)
-
-vollendeter und
-
-unvollendeter Verben pri/sel (-sla, -sli) *
-
-häufige modale Strukturen nado, nuzno, mozno
-
-häufige Imperativformen skazi/te, napisi/te,
-
-otvet`/te
-
-“haben” und “nicht haben” u menja (est`), net
-
-u menja byl (-a, -o,
-
--i), ne
-
-bylo *
-
-häufigste Verben mit brat`, vzjat`, pit`,
-
-schwieriger Konjugation* est`, iditi, echat` *
-
-____________________________________________________________________
-
-Numerale Grundzahlwörter 2 brata, 20 ucenikov
-
-(bis 1000 *) und ihre
-
-Rektion
-
-Deklination der pervyj, pjatyj
-
-Ordnungszahlwörter
-
-(bis 100 *)
-
-Alters- und Datumsangaben mne 12 let
-
-27 marta ... goda
-
-____________________________________________________________________
-
-Darüber hinausgehende Strukturen können chotet`, moc`, kak ...
-
-lexikalisch geboten werden. zovut?
-
-dvoe detej *
-
-____________________________________________________________________
+| Darüber hinausgehende Strukturen können lexikalisch geboten werden. | chotet`, moc`, kak ... zovut? dvoe detej * |
 
 - 2. Klasse:
 
@@ -4864,115 +3210,19 @@ Dabei gilt wiederum, dass darüber hinausgehende Strukturen lexikalisch geboten 
 
 - 3. Klasse:
 
-____________________________________________________________________
+| Kategorien | Strukturen | Beispiele |
 
-Kategorien Strukturen Beispiele
+| Nomen | Besonderheiten der Deklination, Deklination der Familiennamen, einige Ausnahmen * | mat`, doc, ljudi; Ivanov; deti, imja, vremja: anglicanin-anglicane *, derevo-derev`ja *, ... |
 
-____________________________________________________________________
+| Pronomen | Besonderheiten, einige Negativpronomen Indefinitpronomen | nikto, nicego; -to, -nibud` |
 
-Nomen Besonderheiten der mat`, doc, ljudi;
+| Adjektiv | weiche Adjektiva, Steigerung, weitere Kurzformen | niznij; bystree, - vsego, - vsech, bolee bystryj samyj bystryj; bol`sij * |
 
-Deklination, Deklination Ivanov;
+| Verb | Verbalaspekt in Präteritum, Futur, Imperativ und Infinitiv, Verben und Fortbewegung, einige präfigierte Verben der Fortbewegung häufige schwierigere Verben * modale Strukturen und unpersönliche Wendungen Konjunktiv in häufigen Wendungen (im Konditionalsatz *) Wiedergabe der russischen (Adverbial) – Partizipien im Deutschen * häufige passivische und unpersönliche Konstruktionen | pisal/napisal pis`mo; idti-chodit`, echat` -ezdit`; prijti-prichodit`, uechat` – uezzat`; po/blagodarit`; nel`zja, dolzen, chotet` chotel by; nuzno-nado-vazno-chotet`, ctoby * ...; citaja *, otkryt(yj) dom stroitsja, dom byl postroen; tam mnogo strojat eslo vojti v komnatu * ... |
 
-der Familiennamen, deti, imja, vremja:
+| Numerale | Deklination der Grundzahlwörter in wichtigen Wendungen Sammelzahlwörter | s dvuch do trech, okolo desjati; oba, obe, troe, cetvero * |
 
-einige Ausnahmen * anglicanin-anglicane
-
-*,
-
-derevo-derev`ja *, ...
-
-____________________________________________________________________
-
-Pronomen Besonderheiten, einige nikto, nicego;
-
-Negativpronomen
-
-Indefinitpronomen -to, -nibud`
-
-____________________________________________________________________
-
-Adjektiv weiche Adjektiva, niznij; bystree, -
-
-Steigerung, weitere vsego, -
-
-Kurzformen vsech, bolee bystryj
-
-samyj bystryj;
-
-bol`sij *
-
-____________________________________________________________________
-
-Verb Verbalaspekt in pisal/napisal pis`mo;
-
-Präteritum, Futur, idti-chodit`, echat`
-
-Imperativ und Infinitiv, -ezdit`;
-
-Verben und Fortbewegung, prijti-prichodit`,
-
-einige präfigierte uechat` -
-
-Verben der Fortbewegung uezzat`;
-
-häufige schwierigere po/blagodarit`;
-
-Verben * nel`zja, dolzen,
-
-modale Strukturen und chotet`
-
-unpersönliche Wendungen
-
-Konjunktiv in häufigen chotel by; nuzno-nado-
-
-Wendungen vazno-chotet`,
-
-(im Konditionalsatz *) ctoby * ...;
-
-Wiedergabe der russischen citaja *, otkryt(yj)
-
-(Adverbial) - Partizipien
-
-im Deutschen *
-
-häufige passivische dom stroitsja,
-
-und unpersönliche dom byl
-
-Konstruktionen postroen; tam mnogo
-
-strojat
-
-eslo vojti v
-
-komnatu * ...
-
-____________________________________________________________________
-
-Numerale Deklination der s dvuch do trech,
-
-Grundzahlwörter in okolo desjati;
-
-wichtigen Wendungen
-
-Sammelzahlwörter oba, obe, troe,
-
-cetvero *
-
-____________________________________________________________________
-
-Darüber hinausgehende Strukturen können chocetsja, pridetsja:
-
-lexikalisch geboten werden. procitav *; lucsij,
-
-men`sij;
-
-nekogo *; davajte
-
-posmotrim
-
-____________________________________________________________________
+| Darüber hinausgehende Strukturen können lexikalisch geboten werden. | chocetsja, pridetsja: procitav *; lucsij, men`sij; nekogo *; davajte posmotrim |
 
 - 4. Klasse:
 
@@ -4988,301 +3238,47 @@ Spanisch
 
 - 1. und 2. Klasse:
 
-____________________________________________________________________
+| Kategorien | Strukturen | Beispiele |
 
-Kategorien Strukturen Beispiele
+| Satzarten | Oraciones enunciativas e interrogativas | Carlos lee el libro. Como estas? |
 
-____________________________________________________________________
+| Verneinung | Negacion | Juan no viene. No, no me llamo Carlos, yo soy Pedro. |
 
-Satzarten Oraciones enunciativas e Carlos lee el libro.
+| Nomen | Genero y numero Articulo definido e indefinido | el tren; las mujeres; unos chicos |
 
-interrogativas Como estas?
+| Pronomen | Pronombres personales: uso y posicion respecto al verbo; a + personas * respecto al verbo; a + personas * Pronombres demostrativos Posesivos interrogativos relativos | tu, a mi me gusta, levantate! Tengo que decirte una cosa. esta, este, aquel, aquella, esta chica tu manzana, un amigo mio Que haces?, Donde vives? La maestra que esta alli i .. |
 
-____________________________________________________________________
+| Adjektiv | Concordancia de los nombres y adjetivos Grados de la comparacion * | un vaso pequeno Es mas grande que tu. Es el mas caro. Mi hermano mayor/menor ... Este libro es tan interesante como ... |
 
-Verneinung Negacion Juan no viene.
+| Verb | Conjugacion de los verbos regulares en -ar, -er, -ir Conjugacion de los verbos irregulares mas usados y de los auxiliares haber, ser y estar Verbos modales: poder, querer, tener Tiempos simples y compuestos: - Presente - Futuro compuesto - Condicional ** - Imperativo en afirmacion - Preterito perfecto, indefinido, imperfecto de los verbos mas frecuentes Verbos reflexivos * | Hay fresas. El parque esta cerrado, el parque es grande. Voy a ver. Toma!, lavate! Me llamo ... Se levanta a las 6. |
 
-No, no me llamo
+| Adverb | Adverbios de lugar - de tiempo - de modo - de cantitad - de afirmacion, negacion, duda * Adverbios en – mente * | Ven aca! Ya lo se! Casi no lo veo! Cuanto quieres? A lo mejor viene. felizmen |
 
-Carlos, yo soy Pedro.
+| Präpositionen | Preposiciones * | de, a, entre ... |
 
-____________________________________________________________________
-
-Nomen Genero y numero el tren; las mujeres;
-
-Articulo definido e unos chicos
-
-indefinido
-
-____________________________________________________________________
-
-Pronomen Pronombres personales: tu, a mi me gusta,
-
-uso y posicion respecto levantate!
-
-al verbo; a + personas * Tengo que decirte una
-
-respecto al verbo; a cosa.
-
-+ personas *
-
-Pronombres demostrativos esta, este, aquel,
-
-aquella, esta chica
-
-Posesivos tu manzana, un amigo
-
-mio
-
-interrogativos Que haces?, Donde
-
-vives?
-
-relativos La maestra que esta
-
-alli i ...
-
-____________________________________________________________________
-
-Adjektiv Concordancia de los un vaso pequeno
-
-nombres y adjetivos
-
-Grados de la Es mas grande que tu.
-
-comparacion * Es el mas caro. Mi
-
-hermano
-
-mayor/menor ...
-
-Este libro es tan
-
-interesante como ...
-
-____________________________________________________________________
-
-Verb Conjugacion de los
-
-verbos regulares en
-
--ar, -er, -ir
-
-Conjugacion de los
-
-verbos irregulares mas
-
-usados y de los
-
-auxiliares haber,
-
-ser y estar Hay fresas. El
-
-parque esta cerrado,
-
-el parque es grande.
-
-Verbos modales: poder,
-
-querer, tener
-
-Tiempos simples y
-
-compuestos:
-
-- Presente
-
-- Futuro compuesto Voy a ver.
-
-- Condicional **
-
-- Imperativo en Toma!, lavate!
-
-afirmacion
-
-- Preterito perfecto,
-
-indefinido, imperfecto
-
-de los verbos mas
-
-frecuentes
-
-Verbos reflexivos * Me llamo ... Se
-
-levanta a las 6.
-
-____________________________________________________________________
-
-Adverb Adverbios de lugar Ven aca!
-
-- de tiempo Ya lo se!
-
-- de modo Casi no lo veo!
-
-- de cantitad Cuanto quieres?
-
-- de afirmacion, A lo mejor viene.
-
-negacion, duda *
-
-Adverbios en - mente * felizmente
-
-____________________________________________________________________
-
-Präpositionen Preposiciones * de, a, entre ...
-
-____________________________________________________________________
-
-Numerale Numerales; la hora y la Uno, dos; primero,
-
-fecha segundo ...
-
-____________________________________________________________________
+| Numerale | Numerales; la hora y la fecha | Uno, dos; primero, segundo ... |
 
 Die mit * angeführten grammatischen Elemente sollen in der 1. Klasse vorwiegend im rezeptiven Bereich vorkommen, in der 2. Klasse jedoch auch produktiv angewendet werden können. Den mit ** gekennzeichneten Elementen sollen die Schülerinnen und Schüler zwar begegnen, sie sollten aber nicht Gegenstand von Überprüfungen sein.
 
 - 3. und 4. Klasse:
 
-____________________________________________________________________
+| Kategorien | Strukturen | Beispiele |
 
-Kategorien Strukturen Beispiele
+| Satzarten | Oraciones complejas y subordinadas (relativas, temporales, causales, condicionales ...) * Oraciones pasivas * | Sera ella quien contestara. Cuando llueve, la gente no sale. Si hiciera buen tiempo, saldriamos a pasear. Esta casa se va a vender. La casa ha sido vendida. |
 
-____________________________________________________________________
+| Verneinung | Negacion con no, ni . ni, nunca, nadie/ninguno, en absoluto ... | Ni el ni sus hermanos lo saben. Nadie ha dicho eso. |
 
-Satzarten Oraciones complejas y Sera ella quien
+| Nomen | Particularidades: Genero y numero Articulo definido e indefinido: lo/unos Desaparicion del articulo | la senora Perez; el hambre, el ala ... Lo que mas me gusta ... El chico tendra unos 15 anos. Ya tengo piso. He hablado con otro senor. |
 
-subordinadas contestara.
+| Pronomen | Pronombres personales: le/lo; se lo Pronombres relativos: el que/el cual; cuyo * | El senor Lopez? – No lo/le veo. Le doy el coche. Se lo doy. el que mejor trabaja; la fiesta a que me invitaron; una amiga cuya madre ... |
 
-(relativas, temporales, Cuando llueve, la
+| Adjektiv | Grados de la comparacion | Ya es mayor. Es interesantisimo. Cuesta mas de 5 000 pesetas. |
 
-causales, gente no sale. Si
+| Verb | Conjugacion de los verbos irregulares mas usados Tiempos: - Preterito pluscuamperfecto - Presente y preterito ** de subjuntivo - Imperativo con pronombre compuesto * Verbos reflexivos * Perifrasis verbales con infinitivo * con gerundio ** estar + gerundio * | Creia que habia llegado. Ojala (que) tenga suerte! Si tuvieses tiempo! Espero que vengas. Damelo! Digasela! Me olvide de tu recado. No me muevo de aqui. Siempre se pelean. Tengo que ir a la escuela. Sigo estudiando ... Estoy cantando canciones. |
 
-condicionales ...) * hiciera buen
+| Präpositionen | Preposiciones | Por Vd., para mi trabajo, segun el ... |
 
-tiempo, saldriamos
-
-a pasear.
-
-Oraciones pasivas * Esta casa se va a
-
-vender. La casa ha
-
-sido vendida.
-
-____________________________________________________________________
-
-Verneinung Negacion con no, Ni el ni sus hermanos
-
-ni ... ni, nunca, lo saben.
-
-nadie/ninguno, en Nadie ha dicho eso.
-
-absoluto ...
-
-____________________________________________________________________
-
-Nomen Particularidades: la senora Perez; el
-
-Genero y numero hambre, el ala ...
-
-Articulo definido e Lo que mas me gusta
-
-indefinido: ... El chico tendra
-
-lo/unos unos 15 anos.
-
-Ya tengo piso. He
-
-Desaparicion del hablado con otro
-
-articulo senor.
-
-____________________________________________________________________
-
-Pronomen Pronombres personales: El senor Lopez? - No
-
-le/lo; se lo lo/le veo.
-
-Le doy el coche. Se
-
-lo doy.
-
-Pronombres relativos: el que mejor trabaja;
-
-el que/el cual; la fiesta a que me
-
-cuyo * invitaron; una amiga
-
-cuya madre ...
-
-____________________________________________________________________
-
-Adjektiv Grados de la comparacion Ya es mayor. Es
-
-interesantisimo.
-
-Cuesta mas de
-
-5 000 pesetas.
-
-____________________________________________________________________
-
-Verb Conjugacion de los
-
-verbos irregulares mas
-
-usados
-
-Tiempos:
-
-- Preterito Creia que habia
-
-pluscuamperfecto llegado.
-
-- Presente y preterito Ojala (que) tenga
-
-** de subjuntivo suerte! Si tuvieses
-
-tiempo! Espero que
-
-vengas.
-
-- Imperativo con Damelo! Digasela!
-
-pronombre compuesto *
-
-Verbos reflexivos * Me olvide de tu
-
-recado. No me muevo
-
-de aqui. Siempre
-
-se pelean.
-
-Perifrasis verbales con Tengo que ir a
-
-infinitivo * la escuela.
-
-con gerundio ** Sigo estudiando ...
-
-estar + gerundio * Estoy cantando
-
-canciones.
-
-____________________________________________________________________
-
-Präpositionen Preposiciones Por Vd., para mi
-
-trabajo, segun el ...
-
-____________________________________________________________________
-
-Numerale Numerales mas complejos Una docena, una
-
-quincena.
-
-____________________________________________________________________
+| Numerale | Numerales mas complejos | Una docena, una quincena. |
 
 Die mit * angeführten grammatischen Elemente sollen in der 3. Klasse vorwiegend im rezeptiven Bereich vorkommen, in der 4. Klasse jedoch auch produktiv angewendet werden können. Den mit ** gekennzeichneten Elementen sollen die Schülerinnen und Schüler zwar begegnen, sie sollten aber nicht Gegenstand von Überprüfungen sein.
 
@@ -5294,109 +3290,25 @@ Tschechisch
 
 - 1. Klasse:
 
-____________________________________________________________________
+| Kategorien | Strukturen | Beispiele |
 
-Kategorien Strukturen Beispiele
+| Satzarten | Aussagesatz, Fragesatz Verneinung | Hleda papiry., Hleda papiry? Nehleda papiry. |
 
-____________________________________________________________________
+| Satzglieder | Kongruenz Rektion * | Petr a Jana sli, rozumim tomu, zavolam ti |
 
-Satzarten Aussagesatz, Fragesatz Hleda papiry., Hleda
+| Wortbildung * | Grundprinzipien der Suffigierung, Präfigierung, Komposition | boj – bojovat; skocit – vyskocit; vo |
 
-Verneinung papiry? Nehleda
+| Nomen | Genus der Nomina, nominale Deklination (Abweichungen und Besonderheiten *) | hrad, stroj; mesto, more; zena, duse, dlan, kost; starosta; psani; kure |
 
-papiry.
+| Pronomen | Pronominale Deklination der verschiedenen Typen der Pronomina* | ja, ty, my vy; on; muj, moje; ten; kdo, co; vsechen; jenz, tentyz; nikdo, nic; nekdo, neco |
 
-____________________________________________________________________
+| Adjektiv | Deklination der qualitativen Adjektiva Steigerung der Adjektiva | mlady, cizi; mily – milejsi; hezky – hezci |
 
-Satzglieder Kongruenz Petr a Jana sli,
+| Numerale | Deklination der Ordinalia, Kardinalia | jeden, dva, tri, ctyri, pet, sto, tisic; prvni, druhy |
 
-Rektion * rozumim tomu, zavolam
+| Verbum | Grundprinzipien des Verbalaspekts * Präsenskonjugation * Präteritum unvoll. und voll. Futurum * Imperativ Modale Strukturen * Passivpartizipien * | nese, bere pece, maze, umre; tiskne, mine; kryje, kupuje; prosi, trpi, sazi; dela; byt, vzit delal, prosil, tiskl budu cist – prectu Delej! Jdi! Tiskni! lze, musi se, smi se, ma se, je treba nesen, tisknut/tisten |
 
-ti
-
-____________________________________________________________________
-
-Wortbildung * Grundprinzipien der boj - bojovat; skocit
-
-Suffigierung, - vyskocit; vodovod
-
-Präfigierung, Komposition
-
-____________________________________________________________________
-
-Nomen Genus der Nomina, hrad, stroj; mesto,
-
-nominale Deklination more; zena, duse,
-
-(Abweichungen und dlan, kost; starosta;
-
-Besonderheiten *) psani; kure
-
-____________________________________________________________________
-
-Pronomen Pronominale Deklination ja, ty, my vy; on;
-
-der verschiedenen Typen muj, moje; ten; kdo,
-
-der Pronomina * co; vsechen; jenz,
-
-tentyz; nikdo, nic;
-
-nekdo, neco
-
-____________________________________________________________________
-
-Adjektiv Deklination der mlady, cizi;
-
-qualitativen Adjektiva
-
-Steigerung der Adjektiva mily - milejsi; hezky
-
-- hezci
-
-____________________________________________________________________
-
-Numerale Deklination der jeden, dva, tri,
-
-Ordinalia, Kardinalia ctyri, pet, sto,
-
-tisic;
-
-prvni, druhy
-
-____________________________________________________________________
-
-Verbum Grundprinzipien des nese, bere pece, maze,
-
-Verbalaspekts * umre; tiskne, mine;
-
-Präsenskonjugation * kryje, kupuje; prosi,
-
-trpi, sazi; dela; byt,
-
-vzit
-
-Präteritum delal, prosil, tiskl
-
-unvoll. und voll. budu cist - prectu
-
-Futurum *
-
-Imperativ Delej! Jdi! Tiskni!
-
-Modale Strukturen * lze, musi se, smi se,
-
-ma se, je treba
-
-Passivpartizipien * nesen, tisknut/tisten
-
-____________________________________________________________________
-
-Darüber hinausgehende Strukturen können chtit, moci
-
-lexikalisch geboten werden.
-
-____________________________________________________________________
+| Darüber hinausgehende Strukturen können lexikalisch geboten werden. | chtit, moci |
 
 - 2. Klasse:
 
@@ -5406,117 +3318,25 @@ Dabei gilt wiederum, dass darüber hinausgehende Strukturen lexikalisch geboten 
 
 - 3. Klasse:
 
-____________________________________________________________________
+| Kategorien | Strukturen | Beispiele |
 
-Kategorien Strukturen Beispiele
+| Satzarten | Nebensätze und ihre Einleitung * | kudy, kdyz, kdykoli, jak, jakmile, dokud, nez, abych |
 
-____________________________________________________________________
+| Satzglieder * | Wortstellung und ihre Funktionen * spezielle Konstruktionen mit Numeralia, Indefinitpronomina | Dnes se mi to vsak nepodarilo. To nemuze vedet nikdo – To nikdo nemuze vedet – Nikdo to nemuze vedet. prisli jen dva, bylo nas pet, prislo jich nekolik |
 
-Satzarten Nebensätze und ihre kudy, kdyz, kdykoli,
+| Kasus | Gebrauch der Kasus, Präpositionen * | byt lekarem, jit lesem, po ulici |
 
-Einleitung * jak, jakmile, dokud,
+| Wortbildung * | Suffigierung, Präfigierung von Verben (im Zusammenhang mit der Aspektbildung) * | tvorit – pretvaret, psat – dopsat – napsat – popsat – prepsat – z |
 
-nez, abych
+| Nomen | Deklination der Ortsnamen * | v Ceskych Budejovicich, v Breclavi, z Vysocan |
 
-____________________________________________________________________
+| Pronomen | Besonderheiten einiger Pronomina * | jenz, tentyz; lec-, kde-, -koli |
 
-Satzglieder * Wortstellung und ihre Dnes se mi to vsak
+| Adjektiv | Deklination der possessiven Adjektiva prädikative Form der Adjektiva | mamincin, bratruv; zdrav, nemocen |
 
-Funktionen * nepodarilo. To nemuze
+| Numerale | Deklination der Gattungszahlwörter | dvoje, troje, ctvero/dvoji, troji, ctvery |
 
-vedet nikdo - To nikdo
-
-nemuze vedet - Nikdo
-
-to nemuze vedet.
-
-spezielle Konstruktionen prisli jen dva, bylo
-
-mit Numeralia, nas pet, prislo jich
-
-Indefinitpronomina nekolik
-
-____________________________________________________________________
-
-Kasus Gebrauch der Kasus, byt lekarem, jit
-
-Präpositionen * lesem, po ulici
-
-____________________________________________________________________
-
-Wortbildung * Suffigierung, tvorit - pretvaret,
-
-Präfigierung von Verben psat - dopsat - napsat
-
-(im Zusammenhang mit der - popsat - prepsat -
-
-Aspektbildung) * zapsat
-
-____________________________________________________________________
-
-Nomen Deklination der v Ceskych
-
-Ortsnamen * Budejovicich, v
-
-Breclavi, z Vysocan
-
-____________________________________________________________________
-
-Pronomen Besonderheiten einiger jenz, tentyz; lec-,
-
-Pronomina * kde-, -koli
-
-____________________________________________________________________
-
-Adjektiv Deklination der mamincin, bratruv;
-
-possessiven Adjektiva
-
-prädikative Form der zdrav, nemocen
-
-Adjektiva
-
-____________________________________________________________________
-
-Numerale Deklination der dvoje, troje,
-
-Gattungszahlwörter ctvero/dvoji, troji,
-
-ctvery
-
-____________________________________________________________________
-
-Verbum unvollend. Futurum von ponesu;
-
-Bewegungsverben mit po- *
-
-unpersönliche rika se; dum
-
-Konstruktionen, Passiv je postaven -
-
-stavi se dum
-
-Konjunktiv hledal bych
-
-Bildung von prinest - prinaset
-
-Aspektpaaren *
-
-Aktionsarten *, smat se - rozesmat se
-
-bestimmte und
-
-unbestimmte Verben *,
-
-Iterativa * jit - chodit;
-
-chodiv(av)at
-
-Transgressiv * nesa, (do)nessi
-
-Verbaladjektiva * studujici, praci
-
-____________________________________________________________________
+| Verbum | unvollend. Futurum von Bewegungsverben mit po- * unpersönliche Konstruktionen, Passiv Konjunktiv Bildung von Aspektpaaren * Aktionsarten *, bestimmte und unbestimmte Verben *, Iterativa * Transgressiv * Verbaladjektiva * | ponesu; rika se; dum je postaven - stavi se dum hledal bych prinest – prinaset smat se – rozesmat se jit – chodit; chodiv(av)at nesa, (do)nessi studujici, praci |
 
 - 4. Klasse:
 
@@ -5534,225 +3354,23 @@ Die Zuordnung der grammatischen Strukturen und lexikalischen Einheiten zu den Fu
 
 - 1. und 2. Klasse:
 
-____________________________________________________________________
+| Funktionen | Grammatische Strukturen/lexikalische Einheiten |
 
-Funktionen Grammatische Strukturen/lexikalische Einheiten
+| Information geben und erfragen | o Pripovedna in vprasalna poved v trdilni in nikalni obliki o Samostalnik: spol; 1., 4. in 2. sklon v ednini, dvojini in mnozini; najpogostejse mnozinske besede (vrata, ocala, hlace ipd.) |
 
-____________________________________________________________________
+| Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen Personen/Sachen/ Tätigkeiten bezeichnen und beschreiben Besitzverhältnisse angeben Vergleichen Mengen angeben | o Ujemanje pridevnika in pridevniskih besed (vprasalni in svojilni zaimki, vrstilni stevniki), stopnjevanje z bolj/najbolj oz. manj/najmanj o Osnovni stevniki: vezava (sklon in stevilo povedka) o Osebni zaimek: 1., 4. in 2. sklon v vseh osebah in stevilih, naglasene in naslonske oblike, stava naslonk, izpust osebnega zaimka kot nepoudarjenega osebka o Glagol: trdilne in nikalne oblike sedanjika od biti; sedanjik, preteklik in prihodnjik (ujemanje pri delezniku na – l); povratni glagol (stava naslonke se); osnovno uporabno znanje o glagolskem vidu (zakljucenost pri dovrsniku, neizrazanje zakljucenosti pri nedovrsniku); tikanje in vikanje o Prislov: izpeljava prislovov nacina iz kakovostnih pridevnikov, stava v trdilnem in nikalnem stavku, ujemanje pri rad, stopnjevanjc z bolj/najbolj in manj/najmanj o Predlog: vezava s 4. in 2. sklonom o Vprasalnica ali (zborno), a (pogovorno) oz. izpust pri odlocevalnih vprasanjih; vprasalnice (k-/c-) pri dopolnjevalnih vprasanjih (kdo, kaj, kaksen, kateri, cigav, koliko, kam, kdaj, kako, zakaj ipd.) o Kolicinski izrazi: vezava (2. sklon, povedek v ednini) o Veckratno zanikanje ob nikalnih zaimkih (nihce. nic itd.) o Naslonske glagolske oblike in besede |
 
-Information geben o Pripovedna in vprasalna poved v trdilni in
+| Kommunikation und Handlungen steuern und Stellungnahmen abgeben; Erlaubnis, Fähigkeit, Möglichkeit, Verbot, Verpflichtung ausdrücken | o lahko, smem o moram, ne smem, naj o (ne) znam, lahko – ne morem |
 
-und erfragen nikalni obliki
-
-o Samostalnik: spol; 1., 4. in 2. sklon v
-
-ednini, dvojini in mnozini; najpogostejse
-
-mnozinske besede (vrata, ocala, hlace ipd.)
-
-____________________________________________________________________
-
-Sachverhalte und o Ujemanje pridevnika in pridevniskih
-
-Handlungen (Rou- besed (vprasalni in svojilni
-
-tinen) als zaimki, vrstilni stevniki), stopnjevanje
-
-gegenwärtig, z bolj/najbolj oz. manj/najmanj
-
-vergangen o Osnovni stevniki: vezava (sklon in stevilo
-
-und zukünftig povedka)
-
-darstellen o Osebni zaimek: 1., 4. in 2. sklon v vseh
-
-osebah in stevilih, naglasene in naslonske
-
-oblike, stava naslonk, izpust osebnega zaimka
-
-kot nepoudarjenega osebka
-
-Personen/Sachen/ o Glagol: trdilne in nikalne oblike sedanjika
-
-Tätigkeiten od biti; sedanjik, preteklik in
-
-bezeichnen und prihodnjik (ujemanje pri delezniku na - l);
-
-beschreiben povratni glagol (stava naslonke se); osnovno
-
-uporabno znanje o glagolskem vidu
-
-(zakljucenost pri dovrsniku, neizrazanje
-
-zakljucenosti pri nedovrsniku); tikanje in
-
-vikanje
-
-o Prislov: izpeljava prislovov nacina iz
-
-kakovostnih pridevnikov, stava v trdilnem in
-
-nikalnem stavku, ujemanje pri rad,
-
-stopnjevanjc z bolj/najbolj in manj/najmanj
-
-o Predlog: vezava s 4. in 2. sklonom
-
-Besitzverhältnisse o Vprasalnica ali (zborno), a (pogovorno) oz.
-
-angeben izpust pri odlocevalnih vprasanjih;
-
-vprasalnice (k-/c-) pri dopolnjevalnih
-
-vprasanjih (kdo, kaj, kaksen, kateri, cigav,
-
-koliko, kam, kdaj, kako, zakaj ipd.)
-
-Vergleichen o Kolicinski izrazi: vezava (2. sklon, povedek v
-
-ednini)
-
-o Veckratno zanikanje ob nikalnih zaimkih
-
-(nihce. nic itd.)
-
-Mengen angeben o Naslonske glagolske oblike in besede
-
-____________________________________________________________________
-
-Kommunikation und o lahko, smem
-
-Handlungen steuern o moram, ne smem, naj
-
-und Stellungnahmen o (ne) znam, lahko - ne morem
-
-abgeben;
-
-Erlaubnis,
-
-Fähigkeit,
-
-Möglichkeit,
-
-Verbot,
-
-Verpflichtung
-
-ausdrücken
-
-____________________________________________________________________
-
-Aufforderung, o Velelnik, velelna poved
-
-Bitte, Wunsch o Vprasalna poved, prosim, zelim, rad bi +
-
-deleznik na - l
-
-____________________________________________________________________
+| Aufforderung, Bitte, Wunsch | o Velelnik, velelna poved o Vprasalna poved, prosim, zelim, rad bi + deleznik na – l |
 
 - 3. und 4. Klasse:
 
 Die aufgelisteten Bereiche sind als Ergänzung zu den in der 1. und 2. Klasse erlernten Teilbereichen zu sehen. Die bereits erlernten Formen sind immer wieder zu verwenden und zu festigen. Im Vordergrund steht die Funktion der grammatischen Struktur.
 
-____________________________________________________________________
+| Funktionen | Grammatische Strukturen/lexikalische Einheiten |
 
-Funktionen Grammatische Strukturen/lexikalische Einheiten
-
-____________________________________________________________________
-
-Informationen geben o Samostalnik: moska, srednja, zenska a-jevska
-
-und erfragen in zenska i-jevska sklanjatev; najpogostejse
-
-posebnosti (clovek, otrok, mati, mnozinske
-
-besede ipd.)
-
-o Sklanjatev ter ujemanje pridevnika in
-
-Sachverhalte und pridevniskih besed (vprasalni, svojilni in
-
-Handlungen kazalni zaimki, vrstilni stevniki), dolocna
-
-(Routinen) als in nedolocna oblika (tudi velik/veliki in
-
-gegenwärtig, majhen/mali), priponsko stopnjevanje, svojilni
-
-vergangen und pridevniki na -ov/-ev in -in (bratov, ucencev,
-
-zukünftig sestrin)
-
-darstellen o Osnovni stevniki: vezava oz. ujemanje v vseh
-
-sklonih
-
-o Osebni zaimek: sklanjatev, naglasene,
-
-naslonske in navezne (zame ipd.) oblike; stava
-
-naslonk
-
-Dauer von o Glagol: namenilnik pri glagolih premikanja;
-
-Aktivitäten pogojnik; uporabno znanje o glagolskem vidu
-
-ausdrücken (zakljucenost pri dovrsniku, neizrazanje
-
-zakljucenosti pri nedovrsniku); deleznik
-
-na -n/-t za izrazanje stanja (in trpnika);
-
-posebnosti (grem, vem, jem, dam, ipd.)
-
-Personen/Sachen/ o Prislov: priponsko stopnjevanje
-
-Tätigkeiten o Predlog: v, na, ob (4. in 5. sklon); pred,
-
-bezeichnen und pod, nad, med, za (4. in 6. sklon); iz,
-
-beschreiben z/s, od (2. sklon); v - iz, na - z/s,
-
-ob - stran od; k/h (3. sklon); z/s (6. sklon);
-
-idr.
-
-o Veznik: priredni in podredni vezniki po
-
-potrebi
-
-o Besedni red (navadni, posebni, izredni),
-
-naslonski niz (stava naslonk)
-
-Bedingungen, Folgen o Intonacija (povedna, vprasalna, velelna) in
-
-und Abstraktheit poudarjanje
-
-ausdrücken o Zapletenejsi kolicinski izrazi (pol kile
-
-kruha ipd.)
-
-Über etwas o Naklonski glagoli in besede ob pogojniku;
-
-berichten lahko bi, ne bi mogel/mogla, (ne) smel/a bi
-
-o hocem, hotel bi; moram, moral bi; treba je,
-
-Beschreibung von treba bi bilo; ipd.
-
-Prozessen
-
-Ausdruck von
-
-Vermutungen und
-
-Spekulationen, von
-
-Absichten und
-
-äußeren Zwängen
-
-____________________________________________________________________
+| Informationen geben und erfragen Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen Dauer von Aktivitäten ausdrücken Personen/Sachen/ Tätigkeiten bezeichnen und beschreiben Bedingungen, Folgen und Abstraktheit ausdrücken Über etwas berichten Beschreibung von Prozessen Ausdruck von Vermutungen und Spekulationen, von Absichten und äußeren Zwängen | o Samostalnik: moska, srednja, zenska a-jevska in zenska i-jevska sklanjatev; najpogostejse posebnosti (clovek, otrok, mati, mnozinske besede ipd.) o Sklanjatev ter ujemanje pridevnika in pridevniskih besed (vprasalni, svojilni in kazalni zaimki, vrstilni stevniki), dolocna in nedolocna oblika (tudi velik/veliki in majhen/mali), priponsko stopnjevanje, svojilni pridevniki na -ov/-ev in -in (bratov, ucencev, sestrin) o Osnovni stevniki: vezava oz. ujemanje v vseh sklonih o Osebni zaimek: sklanjatev, naglasene, naslonske in navezne (zame ipd.) oblike; stava naslonk o Glagol: namenilnik pri glagolih premikanja; pogojnik; uporabno znanje o glagolskem vidu (zakljucenost pri dovrsniku, neizrazanje zakljucenosti pri nedovrsniku); deleznik na -n/-t za izrazanje stanja (in trpnika); posebnosti (grem, vem, jem, dam, ipd.) o Prislov: priponsko stopnjevanje o Predlog: v, na, ob (4. in 5. sklon); pred, pod, nad, med, za (4. in 6. sklon); iz, z/s, od (2. sklon); v – iz, na – z/s, ob – stran od; k/h (3. sklon); z/s (6. sklon); idr. o Veznik: priredni in podredni vezniki po potrebi o Besedni red (navadni, posebni, izredni), naslonski niz (stava naslonk) o Intonacija (povedna, vprasalna, velelna) in poudarjanje o Zapletenejsi kolicinski izrazi (pol kile kruha ipd.) o Naklonski glagoli in besede ob pogojniku; lahko bi, ne bi mogel/mogla, (ne) smel/a bi o hocem, hotel bi; moram, moral bi; treba je, treba bi bilo; ipd. |
 
 Erweiterungsbereich:
 
@@ -5764,153 +3382,25 @@ Die Unterschiede zwischen Bosnisch, Kroatisch und Serbisch sollen im Rahmen von 
 
 - 1. und 2. Klasse:
 
-____________________________________________________________________
+| Grammatische Kategorien und Strukturen | Beispiele |
 
-Grammatische Kategorien und Strukturen Beispiele
+| Satzarten Einfacher Satz – Aussagesatz, Fragesatz Verneinung, Befehlssatz | Mila ima knjigu. Ima li Mila knjigu?// Da li Mila ima knjigu? Sto//Sta ima Mila? Mila nema knjigu. Daj, Mila, knjigu! |
 
-____________________________________________________________________
+| Nomen Geschlechtsregeln, Deklination regelmäßige und häufige unregelmäßige Pluralformen * | otac, majka, dijete//dete; sin, sina, sinu ... mladic-mladici, knjiga-knjige, selo-sela; otac-ocevil, * covjek//covek-ljudi * |
 
-Satzarten Mila ima knjigu. Ima li Mila
+| Pronomen Personal-, Possesiv-, Demonstrativ-, Interrogativ-, Reflexivpronomen, das Pronomen sebe, se, Relativpronomen | ja, ti; moj, tvoh, svoj; ovaj, ova, ovo; onaj, ona, ono; tko//ko, sto//sta; kakav, kakva, kakvo; ciji, cija, cije; koji, koja, koj |
 
-knjigu?//
+| Adjektiv Adjektivdeklination (bestimmte und unbestimmte Form) * Komparation (regelmäßige und unregelmäßige) | lijep//lep grad, lijepa//lepa zemlja, lijepo//lepo dijete//dete; nov-novi *, jasan-jasniji-najjasniji, dobar-bolji-najbolji |
 
-Einfacher Satz - Aussagesatz, Da li Mila ima knjigu?
+| Verb regelmäßige Konjunktion im Präsens (-im, -am, -em), Verneinung unregelmäßige Verben im Präsens Konsonantenveränderungen im Präsens (Jotierung und Palatalisieru | vidim, gledam, kupujem (ne vidim) biti (jesam/nisam), htjeti//hteti (hocu, necu), imati, ici, doci, moci, pisati-pisem, plakati-placem * |
 
-Sto//Sta ima Mila?
+| reflexive Verben Imperativ von häufig gebrauchten Verben Konjugation im Perfekt und Futur Konditional (Potenzialis I) Wunsch, Möglichkeit * Verbalaspekt (imperfektive und perfektive Verben; Präfigierung und Suffigierung) * se – Passiv | zvati se, kupati se, sjecati se//secati se Cuj! Cujte! Dodi! Dodite! ja sam citao, ja cu citati//citacu ja bih pisao, pisala ... lsao bih kuci Lijepo//lepo bismo se odmorili * Kuca se gradi. |
 
-Fragesatz Verneinung, Befehlssatz Mila nema knjigu. Daj, Mila,
+| Numerale Grundzahlen und ihre Deklination, Sammelzahlwörter * | (dvoje, troje) -oje; * -ero, -oro (cetvero, cetvoro) * |
 
-knjigu!
+| Partikeln häufig gebrauchte Modal-, Konversationspartikeln und Partikeln des Grades | sigurno, mozda, nikako, svakako, slobodno, valjda, dosta, gotovo, malo, mongo, jos nesto |
 
-____________________________________________________________________
-
-Nomen
-
-Geschlechtsregeln, Deklination otac, majka, dijete//dete;
-
-sin, sina, sinu ...
-
-regelmäßige und häufige unregelmäßige mladic-mladici,
-
-Pluralformen * knjiga-knjige, selo-sela;
-
-otac-ocevil, *
-
-covjek//covek-ljudi *
-
-____________________________________________________________________
-
-Pronomen
-
-Personal-, Possesiv-, Demonstrativ-, ja, ti; moj, tvoh, svoj;
-
-Interrogativ-, Reflexivpronomen, das ovaj, ova, ovo; onaj, ona,
-
-Pronomen sebe, se, Relativpronomen ono; tko//ko, sto//sta;
-
-kakav, kakva, kakvo; ciji,
-
-cija, cije; koji, koja, koje
-
-____________________________________________________________________
-
-Adjektiv
-
-Adjektivdeklination (bestimmte und lijep//lep grad,
-
-unbestimmte Form) * lijepa//lepa
-
-Komparation (regelmäßige und zemlja, lijepo//lepo
-
-unregelmäßige) dijete//dete;
-
-nov-novi *,
-
-jasan-jasniji-najjasniji,
-
-dobar-bolji-najbolji
-
-____________________________________________________________________
-
-Verb
-
-regelmäßige Konjunktion im Präsens vidim, gledam, kupujem
-
-(-im, -am, -em), Verneinung (ne vidim)
-
-unregelmäßige Verben im Präsens biti (jesam/nisam),
-
-htjeti//hteti (hocu, necu),
-
-imati, ici, doci, moci,
-
-pisati-pisem,
-
-plakati-placem *
-
-Konsonantenveränderungen im Präsens
-
-(Jotierung und Palatalisierung) *
-
-____________________________________________________________________
-
-reflexive Verben zvati se, kupati se,
-
-sjecati se//secati se
-
-Imperativ von häufig gebrauchten Cuj! Cujte! Dodi! Dodite!
-
-Verben
-
-Konjugation im Perfekt und Futur ja sam citao, ja cu
-
-citati//citacu
-
-Konditional (Potenzialis I) Wunsch, ja bih pisao, pisala ...
-
-Möglichkeit * lsao bih kuci
-
-Verbalaspekt (imperfektive und Lijepo//lepo bismo se
-
-perfektive Verben; Präfigierung und odmorili *
-
-Suffigierung) *
-
-se - Passiv Kuca se gradi.
-
-____________________________________________________________________
-
-Numerale
-
-Grundzahlen und ihre Deklination, (dvoje, troje) -oje;
-
-Sammelzahlwörter * * -ero, -oro (cetvero,
-
-cetvoro) *
-
-____________________________________________________________________
-
-Partikeln
-
-häufig gebrauchte Modal-, sigurno, mozda, nikako,
-
-Konversationspartikeln und Partikeln svakako, slobodno, valjda,
-
-des Grades dosta, gotovo, malo, mongo,
-
-jos nesto
-
-Präpositionen
-
-(in adverbialen Bestimmungen des na(ulici), u (gradu), od
-
-Ortes und der Zeit) (jutra) do(mraka),
-
-prije//pre, poslije//posle,
-
-u ponedjeljak //ponedeljak),
-
-u ozujku//martu) *
+| Präpositionen (in adverbialen Bestimmungen des Ortes und der Zeit) | na(ulici), u (gradu), od (jutra) do(mraka), prije//pre, poslije//posle, u ponedjeljak //ponedeljak), u ozujku//martu) * |
 
 - 2. Klasse:
 
@@ -5918,109 +3408,19 @@ Der Lehrstoff der 1. Klasse soll wiederholt und gefestigt werden. Die mit * geke
 
 - 3. und 4. Klasse:
 
-____________________________________________________________________
+| Grammatische Kategorien und Strukturen | Beispiele |
 
-Grammatische Kategorien und Strukturen Beispiele
+| Textstrukturen (sprachlichen Handlungen zugeordnet) (indirekte und direkte Rede) | Biste li bili tako ljubazni da ... Uzela bih na tvom mjestu//mestu ... Rekla je da/neka je on nazove. Rekao je da ce doci. |
 
-____________________________________________________________________
+| Der komplexe Satz Wortfolge, Gliedsätze, Haupttypen der Nebensätze | Igram tenis kad imam vremena. Kad imam vremena, igram tenis. Nije dosao u skolu stoga//zato sto je bolestan. |
 
-Textstrukturen Biste li bili tako ljubazni
+| Verb Verbalaspekt (Erweiterung) Verben mit Konsonantenveränderungen * Plusquamperfekt, Konditional I und II und der Gebrauch in Konditionalsätzen * Passiv, Partizip Passiv Modalverben | mahati-mahnuti; baciti-bacati; moci, leci, peci, zeci, reci * Govorio je onako kako je bio naucio. Da je dosao, ne bismo imali problema. * Cesta je izgradena. Cesta Ce biti izgradena. htjeti//hteti, imati, morati, smjeti//smeti, trebati, znati, zeljeti//zeleti On smije doci.//On sme da dode. |
 
-(sprachlichen Handlungen zugeordnet) da ...
+| Nomen Bildung (Präfigierung und Suffigierung) * Erweiterung (Flexion, Stammerweiterung) Lehnwörter (Unterschiede S/B/K) | meduvrijeme//meduvreme *, prijatelj * stol//sto-stolovi, brod-brodovi sportas//sportist(a) |
 
-(indirekte und direkte Rede) Uzela bih na tvom
+| Pronomen Erweiterung und indefinite Pronomen Pronominalphrasen * | netko//neko, nesto, nitko//niko, svatko//svako; ni od koga, ni s kim; ni o cemu pametnom, s ovakvima kao Vi |
 
-mjestu//mestu ... Rekla je
-
-da/neka je on nazove. Rekao
-
-je da ce doci.
-
-____________________________________________________________________
-
-Der komplexe Satz Igram tenis kad imam
-
-Wortfolge, Gliedsätze, Haupttypen vremena. Kad imam vremena,
-
-der Nebensätze igram tenis. Nije dosao u
-
-skolu stoga//zato sto je
-
-bolestan.
-
-____________________________________________________________________
-
-Verb mahati-mahnuti;
-
-baciti-bacati;
-
-Verbalaspekt (Erweiterung) moci, leci, peci, zeci,
-
-reci *
-
-Verben mit Konsonantenveränderungen * Govorio je onako kako je bio
-
-naucio.
-
-Plusquamperfekt, Konditional I und II Da je dosao, ne bismo imali
-
-und der Gebrauch in problema. *
-
-Konditionalsätzen * Cesta je izgradena. Cesta
-
-Passiv, Partizip Passiv Ce biti izgradena.
-
-Modalverben htjeti//hteti, imati,
-
-morati, smjeti//smeti,
-
-trebati, znati,
-
-zeljeti//zeleti
-
-On smije doci.//On sme da
-
-dode.
-
-____________________________________________________________________
-
-Nomen
-
-Bildung (Präfigierung und meduvrijeme//meduvreme *,
-
-Suffigierung) * prijatelj *
-
-Erweiterung (Flexion, stol//sto-stolovi,
-
-Stammerweiterung) brod-brodovi
-
-Lehnwörter (Unterschiede S/B/K) sportas//sportist(a)
-
-____________________________________________________________________
-
-Pronomen netko//neko, nesto,
-
-Erweiterung und indefinite Pronomen nitko//niko,
-
-Pronominalphrasen * svatko//svako; ni od koga,
-
-ni s kim;
-
-ni o cemu pametnom, s
-
-ovakvima kao Vi
-
-____________________________________________________________________
-
-Adjektiv
-
-weitere Steigerungsformen, Steigerung brz-brzi-najbrzi
-
-durch Wortbildung * prelijepa//prelepa,
-
-preskup *
-
-____________________________________________________________________
+| Adjektiv weitere Steigerungsformen, Steigerung durch Wortbildung * | brz-brzi-najbrzi prelijepa//prelepa, preskup * |
 
 - 4. Klasse:
 
@@ -6042,139 +3442,15 @@ Die mit * angeführten grammatischen Elemente können in der
 
 - 2. Klasse produktiv angewendet werden.
 
-____________________________________________________________________
+| Funktionen | Grammatische Strukturen/lexikalische Einheiten |
 
-Funktionen Grammatische Strukturen/lexikalische Einheiten
+| Informationen geben und erfragen Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen | Nevelö: o Hatarozott, hatarozatlan Ige: o Kijelentö mod jelen idö alanyi ragozas o Kijelentö mod mult es jövö idö alanyi es targyas ragozas * o Modbeli segedigek kijelentö mod jelen idöben: tud, akar, szeret o Szeretne o Modbeli segedigek kijelentö mod mult es jövö idöben * o ikes igek kijelentö mod jelen idöben o ikes igek kijelentö mod mult es jövö idöben * o igekötös igek kijelentö mod jelen, mult es jövö idöben * o letige allito es tagado alakja kijelentö mod jelen idöben o letige allito es tagado alakja kijelentö mod mult es jövö idöben * o igevonzatok o felszolitas: legyen/legy szives! |
 
-____________________________________________________________________
+| Personen/Sachen/ Tätigkeiten bezeichnen und beschreiben Besitzverhältnisse angeben Vergleichen | Nevszok: o a többes szam jele (-k), a targy ragja (fönev, melleknev, szamnev) o a helyhatarozo ragjai, az idöhatarozo ragjai, a reszeshatarozo ragja (-nak/-nek) o az eszközhatarozo ragjai o mod- es allapothatarozo ragjai: -ul/-ül, -an/-en *o a birtokos jelzö ragja (-nak/- nek) o a birtokos szemelyjelek *, a birtokjel -e o a melleknev fokozasa, hasonlitas * o szamnevek (hatarozatlan, hatarozott, töszamnev, sorszamnev, keltezes) Hatarozoszo: o helyhatarozoszok, idöhatarozoszok Nevmasok: o szemelyes (alany- es targy * esetben), birtokos, mutato, kerdö |
 
-Nevelö:
+| Mengen angeben | Nevutok: o alatt, fölött, mellett, mögött, elött, között, utan, mulva o a szemelyes nevmas nevutos alakjai *(alattam, stb.) |
 
-Informationen geben o Hatarozott, hatarozatlan
-
-und erfragen
-
-Ige:
-
-Sachverhalte und o Kijelentö mod jelen idö alanyi ragozas
-
-Handlungen o Kijelentö mod mult es jövö idö alanyi es
-
-(Routinen) als targyas ragozas *
-
-gegenwärtig, o Modbeli segedigek kijelentö mod jelen idöben:
-
-vergangen tud, akar, szeret
-
-und zukünftig o Szeretne
-
-darstellen o Modbeli segedigek kijelentö mod mult es jövö
-
-idöben *
-
-o ikes igek kijelentö mod jelen idöben
-
-o ikes igek kijelentö mod mult es jövö idöben *
-
-o igekötös igek kijelentö mod jelen, mult es
-
-jövö idöben *
-
-o letige allito es tagado alakja kijelentö mod
-
-jelen idöben
-
-o letige allito es tagado alakja kijelentö mod
-
-mult es jövö idöben *
-
-o igevonzatok
-
-o felszolitas: legyen/legy szives!
-
-____________________________________________________________________
-
-Personen/Sachen/ Nevszok:
-
-Tätigkeiten o a többes szam jele (-k), a targy ragja (fönev,
-
-bezeichnen und melleknev, szamnev)
-
-beschreiben o a helyhatarozo ragjai, az idöhatarozo ragjai,
-
-a reszeshatarozo ragja (-nak/-nek)
-
-o az eszközhatarozo ragjai
-
-o mod- es allapothatarozo ragjai: -ul/-ül,
-
--an/-en *
-
-Besitzverhältnisse o a birtokos jelzö ragja (-nak/-nek)
-
-angeben o a birtokos szemelyjelek *, a birtokjel -e
-
-o a melleknev fokozasa, hasonlitas *
-
-Vergleichen o szamnevek (hatarozatlan, hatarozott,
-
-töszamnev, sorszamnev, keltezes)
-
-Hatarozoszo:
-
-o helyhatarozoszok, idöhatarozoszok
-
-Nevmasok:
-
-o szemelyes (alany- es targy * esetben),
-
-birtokos, mutato, kerdö
-
-____________________________________________________________________
-
-Mengen angeben Nevutok:
-
-o alatt, fölött, mellett, mögött, elött, között,
-
-utan, mulva
-
-o a szemelyes nevmas nevutos alakjai *(alattam,
-
-stb.)
-
-____________________________________________________________________
-
-Kommunikation und Kötöszok:
-
-Handlungen o es, hanem, is, de, mert *, vagy, ezert, tehat
-
-steuern/ *, hogy, amikor, azert ... mert *, ha *
-
-Stellungnahmen
-
-abgeben Szoalkotas:
-
-Erlaubnis, o szoösszetetel,
-
-Fähigkeit, o szokepzes: -z, -l, -kodik/-kedik/-ködik,
-
-Möglichkeit, -as/-es, -s *, -tlan/-tlen*, -u/-ü *, -i,-dik,
-
-Verbot, -sag/-seg *
-
-Verpflichtung
-
-ausdrücken Mondattan:
-
-o kijelentö, kerdö, allito, tagado (kettös
-
-Aufforderung, tagadas), tömondatok, bövitett mondatok,
-
-Bitte, Wunsch összetett mondatok
-
-o szorend
-
-____________________________________________________________________
+| Kommunikation und Handlungen steuern/ Stellungnahmen abgeben Erlaubnis, Fähigkeit, Möglichkeit, Verbot, Verpflichtung ausdrücken Aufforderung, Bitte, Wunsch | Kötöszok: o es, hanem, is, de, mert *, vagy, ezert, tehat *, hogy, amikor, azert ... mert *, ha * Szoalkotas: o szoösszetetel, o szokepzes: -z, -l, -kodik/-kedik/-ködik, -as/-es, -s *, -tlan/-tlen*, -u/-ü *, -i,-dik, -sag/-seg * Mondattan: o kijelentö, kerdö, allito, tagado (kettös tagadas), tömondatok, bövitett mondatok, összetett mondatok o szorend |
 
 - 3. und 4. Klasse:
 
@@ -6186,119 +3462,11 @@ Die mit * angeführten grammatischen Elemente können in der
 
 - 4. Klasse produktiv angewendet werden.
 
-____________________________________________________________________
+| Funktionen | Grammatische Strukturen/lexikalische Einheiten |
 
-Funktionen Grammatische Strukturen/lexikalische Einheiten
+| Informationen geben und erfragen Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen Dauer von Aktivitäten ausdrücken Personen/Sachen/ Tätigkeiten bezeichnen und beschreiben Bedingungen/Folgen und Abstraktheit ausdrücken Über etwas berichten Beschreibung von Prozessen | Ige: o felszolito mod alanyi es targyas ragozas o a “visz” tipusu igek ragozasa o felteteles mod jelen es mult idö alanyi es targyas ragozas * o szabad, kell , lehet, erdemes stb. + fönevi igenev * o igekötös igek, helyük a a mondatban o igevonzatok Nevszo: o a modhatarozo ragjai: -kent *, -keppen * o az ok- es celhatarozo ragjai: -ert, * o az eredet- es eredmenyhatarozo ragjai: -bol/-böl; -tol/-töl, -va/-ve * o a szamhatarozo ragja: -szor/-szer/-ször o a birtokos szemelyjelek több birtok eseten o a tulajdonnevek helyesirasa * o a melleknevi vonzatok o a törtszamnevek Hatarozoszo: o helyhatarozoszok, idöhatarozo-szok, modhatarozoszok, allapothatarozo-szok Igenev: (Anm.: richtig: Ingenev Z 5. BGBl. II Nr. 232/2002) fönevi-, melleknevi- * es hatarozoi igenev * Nevmas: o visszahato, kölcsönös, mutato, kerdö, vonatkozo, hatarozatlan, altalanos * Nevuto: o a helyhatarozo nevutoi a honnan es hova kerdesre (alol, ala stb.) o az idöhatarozo nevutoi (alatt, utan, ...), ragos nevutos formai * (-tol fogva, -on at) |
 
-____________________________________________________________________
-
-Informationen Ige:
-
-geben und erfragen o felszolito mod alanyi es targyas ragozas
-
-o a “visz” tipusu igek ragozasa
-
-Sachverhalte und o felteteles mod jelen es mult idö alanyi es
-
-Handlungen targyas ragozas *
-
-(Routinen) als o szabad, kell , lehet, erdemes stb. + fönevi
-
-gegenwärtig, igenev *
-
-vergangen und o igekötös igek, helyük a a mondatban
-
-zukünftig o igevonzatok
-
-darstellen
-
-Nevszo:
-
-Dauer von o a modhatarozo ragjai: -kent *, -keppen *
-
-Aktivitäten o az ok- es celhatarozo ragjai: -ert, *
-
-ausdrücken o az eredet- es eredmenyhatarozo ragjai:
-
--bol/-böl; -tol/-töl, -va/-ve *
-
-Personen/Sachen/ o a szamhatarozo ragja: -szor/-szer/-ször
-
-Tätigkeiten o a birtokos szemelyjelek több birtok eseten
-
-bezeichnen und o a tulajdonnevek helyesirasa *
-
-beschreiben o a melleknevi vonzatok
-
-o a törtszamnevek
-
-Bedingungen/Folgen
-
-und Abstraktheit Hatarozoszo:
-
-ausdrücken o helyhatarozoszok, idöhatarozo-szok,
-
-modhatarozoszok, allapothatarozo-szok
-
-Über etwas
-
-berichten Igenev: (Anm.: richtig: Ingenev Z 5. BGBl. II
-
-Nr. 232/2002)
-
-fönevi-, melleknevi- * es hatarozoi igenev *
-
-Beschreibung von
-
-Prozessen Nevmas:
-
-o visszahato, kölcsönös, mutato, kerdö,
-
-vonatkozo, hatarozatlan, altalanos *
-
-Nevuto:
-
-o a helyhatarozo nevutoi a honnan es hova
-
-kerdesre (alol, ala stb.)
-
-o az idöhatarozo nevutoi (alatt, utan, ...),
-
-ragos nevutos formai * (-tol fogva, -on at)
-
-____________________________________________________________________
-
-Ausdruck von o a modhatarozo nevutoi: nelkül, szerint
-
-Vermutungen und o az ok- es celhatarozo nevutoi: miatt, vegett *
-
-Spekulationen, von o a szemelyes nevmasok nevutos alakjai *
-
-Absichten und (bennem, elem, hozzam, stb.)
-
-äußeren Zwängen
-
-Kötöszo:
-
-o melle- es alarendelö mondatok kötöszoi, paros
-
-kötöszok
-
-Szoalkotas:
-
-o szoösszetetelek
-
-o szokepzes: a leggyakoribb es legproduktivabb
-
-kepzök
-
-Mondattan:
-
-o mellerendelö összetett mondatok elmelyitese,
-
-alarendelö összetett mondatok
-
-____________________________________________________________________
+| Ausdruck von Vermutungen und Spekulationen, von Absichten und äußeren Zwängen | o a modhatarozo nevutoi: nelkül, szerint o az ok- es celhatarozo nevutoi: miatt, vegett * o a szemelyes nevmasok nevutos alakjai * (bennem, elem, hozzam, stb.) Kötöszo: o melle- es alarendelö mondatok kötöszoi, paros kötöszok Szoalkotas: o szoösszetetelek o szokepzes: a leggyakoribb es legproduktivabb kepzök Mondattan: o mellerendelö összetett mondatok elmelyitese, alarendelö összetett mondatok |
 
 Erweiterungsbereich:
 
@@ -6310,185 +3478,19 @@ Die Zuordnung der grammatischen Strukturen und lexikalischen Einheiten zu den Fu
 
 - 1. und 2. Klasse:
 
-____________________________________________________________________
+| Funktionen | Grammatische Strukturen/lexikalische Einheiten |
 
-Funktionen Grammatische Strukturen/lexikalische Einheiten
+| Informationen geben und erfragen Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen Personen/Sachen/ Tätigkeiten bezeichnen und beschreiben Besitzverhältnisse angeben Vergleichen Mengen angeben Kommunikation und Handlungen steuern und Stellungnahmen abgeben Erlaubnis, Fähigkeit, Möglichkeit, Verbot, Verpflichtung ausdrücken | o Izjavna i upitna recenica u potvrdnom i nijecnom obliku o Imenice: rod; padezi u jednini i mnozini; najgusce mnozinske rici (vrata, ocalji, hlace). o Sloznost pridjeva (upitne i posvojne zamjenice, redni broji) o Glavni broji: konstrukcija padeza i upotribljavanje predikata o Licna zamjenica: deklinacija u svi lici i broji, naglaseni i enkliticni obliki o Glagoli: potvrdni i nijecni obliki sadasnjosti od “biti”; sadasnjost, proslost i buducnost (srocnost kod glagolskog pridjeva na -o, -la, -lo); povratni glagol (polozaj enklitike “se”); osnovno znanje upotribljavanja glagolskoga vida (zakljucenost kod dovrsene radnje, neizrazavanje zakljucenosti kod nedovrsene radnje); “ti”kanje i “vi”kanje. o Prilogi: izvedba prilogov iz pridjevov, polozaj u potvrdnoj i nijecnoj recenici o Prijedlogi: s razlicnimi padezi o Upitna cestica “li” kot znak odlucnog pitanja o Kolicinski izrazi: u vezi s genetivom, predikat u jednini o Veckratno nijekanje kod nijecnih namjenic (nista itd.) o Smim o Moram, ne smim, neka o (ne) znam, (ne) more |
 
-____________________________________________________________________
-
-Informationen o Izjavna i upitna recenica u potvrdnom i
-
-geben und nijecnom obliku
-
-erfragen o Imenice: rod; padezi u jednini i mnozini;
-
-najgusce mnozinske rici (vrata, ocalji,
-
-hlace).
-
-Sachverhalte und o Sloznost pridjeva (upitne i posvojne
-
-Handlungen zamjenice, redni broji)
-
-(Routinen) als o Glavni broji: konstrukcija padeza i
-
-gegenwärtig, upotribljavanje predikata
-
-vergangen und o Licna zamjenica: deklinacija u svi lici i
-
-zukünftig broji, naglaseni i enkliticni obliki
-
-darstellen
-
-Personen/Sachen/ o Glagoli: potvrdni i nijecni obliki sadasnjosti
-
-Tätigkeiten od “biti”; sadasnjost, proslost i buducnost
-
-bezeichnen und (srocnost kod glagolskog pridjeva na -o, -la,
-
-beschreiben -lo); povratni glagol (polozaj enklitike
-
-“se”); osnovno znanje upotribljavanja
-
-glagolskoga vida (zakljucenost kod dovrsene
-
-radnje, neizrazavanje zakljucenosti kod
-
-nedovrsene radnje); “ti”kanje i “vi”kanje.
-
-Besitzverhältnisse o Prilogi: izvedba prilogov iz pridjevov,
-
-angeben polozaj u potvrdnoj i nijecnoj recenici
-
-Vergleichen o Prijedlogi: s razlicnimi padezi
-
-Mengen angeben o Upitna cestica “li” kot znak odlucnog pitanja
-
-o Kolicinski izrazi: u vezi s genetivom,
-
-predikat u jednini
-
-o Veckratno nijekanje kod nijecnih namjenic
-
-(nista itd.)
-
-Kommunikation und o Smim
-
-Handlungen steuern o Moram, ne smim, neka
-
-und Stellungnahmen o (ne) znam, (ne) morem
-
-abgeben
-
-Erlaubnis,
-
-Fähigkeit,
-
-Möglichkeit,
-
-Verbot,
-
-Verpflichtung
-
-ausdrücken
-
-____________________________________________________________________
-
-Aufforderung, o Zapovid, zapovidna recenica
-
-Bitte, Wunsch o Upitna recenica, prosim, zeljim, rado bi +
-
-glagolski pridjev na -o, -la, -lo
-
-____________________________________________________________________
+| Aufforderung, Bitte, Wunsch | o Zapovid, zapovidna recenica o Upitna recenica, prosim, zeljim, rado bi + glagolski pridjev na -o, -la, -lo |
 
 - 3. und 4. Klasse:
 
 Die aufgelisteten Bereiche sind als Ergänzung zu den in der 1. und 2. Klasse erlernten Teilbereichen zu sehen. Die bereits erlernten Formen sind immer wieder zu verwenden und zu festigen. Im Vordergrund steht die Funktion der grammatischen Struktur.
 
-____________________________________________________________________
+| Funktionen | Grammatische Strukturen/lexikalische Einheiten |
 
-Funktionen Grammatische Strukturen/lexikalische Einheiten
-
-____________________________________________________________________
-
-Informationen o Imenice: nepravilne deklinacije (muski rod na
-
-geben und - a; zenski rod na - i) najgusce iznimke
-
-erfragen (clovik, dite, mati)
-
-o Deklinacija i sloznost pridjeva (upitne,
-
-Sachverhalte und posvojne i pokazne zamjenice, redni broji),
-
-Handlungen odredjeni i neodredjeni oblik
-
-(Routinen) als (crljeni/crljen), stupnjevanje, posvojni
-
-gegenwärtig, pridjevi na -ov/-ev i -in (bratov, ocev,
-
-vergangen und sestrin)
-
-zukünftig o Broji: opci pregled; srocnost u svi padezi,
-
-darstellen redni broji i njihova deklinacija
-
-o Zamjenice: sve vrsti zamjenic i njihova
-
-Dauer von deklinacija
-
-Aktivitäten o Glagoli: kondicional; poznavanje upotrebe
-
-ausdrücken glagolskoga vida (zakljucenost kod dovrsene
-
-radnje, neizrazavanje zaklijucenosti kod
-
-Personen/Sachen/ nedovrsene radnje); glagolski pridjev na -n/-t
-
-Tätigkeiten za izrazavanje stanja (i pasiva)
-
-bezeichnen und o Prilogi: stupnjevanje prilogov
-
-beschreiben o Prijedlogi: u, na, po (akuzativ + lokativ);
-
-pred, pod, nad, med, za (akuzativ +
-
-Bedingungen, instrumental); s (genetiv + instrumental)
-
-Folgen und o Vezniki: priredni i zavisni po potrebi
-
-Abstraktheit o Red rici (obicni, posebni, vanredni),
-
-ausdrücken redoslijed enklitikov
-
-o Intonacija (izjavna, upitna, zapovidna) i
-
-Über etwas naglasak
-
-berichten o Komplicirani kolicinski izrazi (pola kile
-
-kruha)
-
-o Enkliticni glagoli i rici kod kondicionala; ne
-
-Beschreibung von bih mogao
-
-Prozessen o hocu, htio bih; moram, morao bih
-
-o Nepostojno “-a-” i regresivna asimilacija
-
-Ausdruck von
-
-Vermutungen und
-
-Spekulationen, von
-
-Absichten und
-
-äußeren Zwängen
-
-____________________________________________________________________
+| Informationen geben und erfragen Sachverhalte und Handlungen (Routinen) als gegenwärtig, vergangen und zukünftig darstellen Dauer von Aktivitäten ausdrücken Personen/Sachen/ Tätigkeiten bezeichnen und beschreiben Bedingungen, Folgen und Abstraktheit ausdrücken Über etwas berichten Beschreibung von Prozessen Ausdruck von Vermutungen und Spekulationen, von Absichten und äußeren Zwängen | o Imenice: nepravilne deklinacije (muski rod na – a; zenski rod na – i) najgusce iznimke (clovik, dite, mati) o Deklinacija i sloznost pridjeva (upitne, posvojne i pokazne zamjenice, redni broji), odredjeni i neodredjeni oblik (crljeni/crljen), stupnjevanje, posvojni pridjevi na -ov/-ev i -in (bratov, ocev, sestrin) o Broji: opci pregled; srocnost u svi padezi, redni broji i njihova deklinacija o Zamjenice: sve vrsti zamjenic i njihova deklinacija o Glagoli: kondicional; poznavanje upotrebe glagolskoga vida (zakljucenost kod dovrsene radnje, neizrazavanje zaklijucenosti kod nedovrsene radnje); glagolski pridjev na -n/-t za izrazavanje stanja (i pasiva) o Prilogi: stupnjevanje prilogov o Prijedlogi: u, na, po (akuzativ + lokativ); pred, pod, nad, med, za (akuzativ + instrumental); s (genetiv + instrumental) o Vezniki: priredni i zavisni po potrebi o Red rici (obicni, posebni, vanredni), redoslijed enklitikov o Intonacija (izjavna, upitna, zapovidna) i naglasak o Komplicirani kolicinski izrazi (pola kile kruha) o Enkliticni glagoli i rici kod kondicionala; ne bih mogao o hocu, htio bih; moram, morao bih o Nepostojno “-a-” i regresivna asimilacija |
 
 Erweiterungsbereich:
 
@@ -6554,7 +3556,7 @@ Es sind sollen möglichst Originaltexte herangezogen werden bzw. solche, die die
 
 Der Einsatz verschiedener Lernformenmethoden (offenes, soziales, selbsttätiges Lernen) und Unterrichtsmethoden soll zu einer Steigerung des Unterrichtsertrages führen. Die Motivation soll durch Hinweise auf Fremdwörter, Redewendungen und Lehnübersetzungen aus dem Lateinischen, die den Schülerinnen und Schülern bekannt sind und ihrer Interessenslage entsprechen, erhöht werden.
 
-Dazu soll auch ein Unterricht beitragen, der andere Fächer integriert, historische und aktuelle Bezüge herstellt und - auch in ganzheitlich-kreativer Form - kulturelle und künstlerische Aspekte nahe bringt.
+Dazu soll auch ein Unterricht beitragen, der andere Fächer integriert, historische und aktuelle Bezüge herstellt und – auch in ganzheitlich-kreativer Form – kulturelle und künstlerische Aspekte nahe bringt.
 
 Selbstevaluation im Lateinunterricht (eigene Fehler erkennen, sie analysieren und vermeiden lernen) ist auf Grund der stark ausgeprägten grammatikalischen Struktur der lateinischen Sprache leicht zu erreichen und soll ebenfalls motivationsfördernd wirken.
 
@@ -6568,151 +3570,49 @@ Kernbereich:
 
 Grammatische Formen und ihre Verwendung in den Sprachfunktionen
 
-Anrede: Kontakt herstellen, beenden
+| Anrede: Kontakt herstellen, beenden |
 
-____________________________________________________________________
+| Imperativ: salve, salvete, vale, valete (und vergleichbare Imperative) |
 
-Imperativ: salve, salvete, vale,
+| Vokativ: alle Dekl. |
 
-valete (und vergleichbare
+| Sachbezug: darstellende Funktion |
 
-Imperative)
+| Einfacher Satz |
 
-____________________________________________________________________
+| Kasus und Kongruenz: Nomina Adjektiva Steigerung der Adjektiva häufige Pronomina Numeralia (häufigste Kardinalia und Ordinalia) | Adverb Steigerung des Adverbs Pronomina (Vertiefung) |
 
-Vokativ: alle Dekl.
+| Präpositionen (alle beim Abl., häufigste beim Akk.) |
 
-____________________________________________________________________
+| Verb: Indikativ (Aktiv und Passiv) Infinitiv Partizi | Deponentia Konjunktiv (aktiv und passiv; im Hauptsatz) |
 
-Sachbezug: darstellende Funktion
+| Komplexer Satz |
 
-____________________________________________________________________
+| Verb: Indikativ (im Nebensatz) Infinitiv Partizip | Konjunktiv (im Nebensatz) Gerundium/Gerundivum |
 
-Einfacher Satz
+| Steuerung des Verhaltens: regulative Funktion |
 
-____________________________________________________________________
+| Konjunktiv in Befehlen, Wünschen und Aufforderung |
 
-Kasus und Kongruenz:
+| Gerundivum |
 
-Nomina
+| Abhängige Wunschsätze: ut/ne |
 
-Adjektiva Adverb
+| Fragesätze: direkt | Fragesätze: indirekt |
 
-Steigerung der Adjektiva Steigerung des Adverbs
+| Ausrufe: expressive Funktion |
 
-häufige Pronomina Pronomina (Vertiefung)
+| Ausrufsatz (quam ... ! quantus ... !) | irreale Wunschsätze |
 
-Numeralia (häufigste
+| Sprachreflexion und kontrastiver Sprachvergleich: metalinguistische Funktion |
 
-Kardinalia und Ordinalia)
+| Sprachreflexion: Latein – Deutsch |
 
-____________________________________________________________________
+| kontrastiver Sprachvergleich a) sprachliche Kategorien Wortstellung, Artikel b) Wortschatz c) Fortleben in den jeweils unterrichteten Sprachen (Englisch, romanische Sprachen) |
 
-Präpositionen (alle beim Abl.,
+| Poetische Funktion |
 
-häufigste beim Akk.)
-
-____________________________________________________________________
-
-Verb:
-
-Indikativ (Aktiv und Passiv) Deponentia
-
-Konjunktiv (aktiv und passiv; im
-
-Hauptsatz)
-
-Infinitiv
-
-Partizip
-
-____________________________________________________________________
-
-Komplexer Satz
-
-____________________________________________________________________
-
-Verb:
-
-Indikativ (im Nebensatz) Konjunktiv (im Nebensatz)
-
-Infinitiv
-
-Partizip Gerundium/Gerundivum
-
-____________________________________________________________________
-
-Steuerung des Verhaltens: regulative Funktion
-
-____________________________________________________________________
-
-Konjunktiv in Befehlen, Wünschen
-
-und Aufforderungen
-
-____________________________________________________________________
-
-Gerundivum
-
-____________________________________________________________________
-
-Abhängige Wunschsätze: ut/ne
-
-____________________________________________________________________
-
-Fragesätze: direkt Fragesätze: indirekt
-
-____________________________________________________________________
-
-Ausrufe: expressive Funktion
-
-____________________________________________________________________
-
-Ausrufsatz (quam ... ! irreale Wunschsätze
-
-quantus ... !)
-
-____________________________________________________________________
-
-Sprachreflexion und kontrastiver Sprachvergleich: metalinguistische
-
-Funktion
-
-____________________________________________________________________
-
-Sprachreflexion: Latein - Deutsch
-
-____________________________________________________________________
-
-kontrastiver Sprachvergleich
-
-a) sprachliche Kategorien
-
-Wortstellung, Artikel
-
-b) Wortschatz
-
-c) Fortleben in den jeweils
-
-unterrichteten Sprachen
-
-(Englisch, romanische
-
-Sprachen)
-
-____________________________________________________________________
-
-Poetische Funktion
-
-____________________________________________________________________
-
-Sprichwörter Aufzeigen rhetorischer und
-
-metrischer Erscheinungen anhand
-
-von einfachen Originalzitaten
-
-____________________________________________________________________
+| Sprichwörter | Aufzeigen rhetorischer und metrischer Erscheinungen anhand von einfachen Originalzitaten |
 
 Fertigkeiten
 
@@ -6726,7 +3626,7 @@ Produktive Fertigkeiten:
 
 - - Entwicklung der Fähigkeit, alle Textsorten in gutes, angemessenes Deutsch zu übersetzen;
 
-- - Fähigkeit, einen Text sachkundig - je nach Alter und Interessenslage - zu interpretieren;
+- - Fähigkeit, einen Text sachkundig – je nach Alter und Interessenslage – zu interpretieren;
 
 - - Fähigkeit zur Reflexion über sprachliche Phänomene durch den bewussten Umgang mit einem Text.
 
@@ -6764,13 +3664,13 @@ Themenwahl:
 
 Für die Bearbeitung der historischen, sozialkundlichen und politischen Gegenwartsfragen, die auch die Interessen der Schüler und Schülerinnen berücksichtigen sollen, sind chronologische Zugänge (ua. Längs- und Querschnitte) oder Formen exemplarischen Lernens zu wählen.
 
-Global - kontinental - national - regional - lokal
+Global – kontinental – national – regional – lokal
 
 Der Unterricht soll Einblick in die Geschichte und Politik unterschiedlicher räumlicher Dimensionen sowie ihrer Vernetzungen geben, um die Herausbildung einer reflektierten und (selbst) reflexiven Identität zu ermöglichen. Dabei sind besonders Interkulturelles und Globales Lernen in den Unterricht mit ein zu beziehen.
 
 Gegenwartsbezug
 
-Der Unterricht soll Einsichten in die Pluralität von politischen Leitbildern vermitteln. Durch die Auseinandersetzung mit Feldern wie Autorität und Macht, privat und öffentlich, Gemeinwohl und Gerechtigkeit, Krieg - Frieden, Diktatur und Demokratie etc. soll ein wichtiger Beitrag zur Erziehung zu Demokratie und Rechtsstaatlichkeit geleistet werden. Ideologiekritische Haltung und Toleranz, Verständnisbereitschaft und Friedenswille sind wichtige Voraussetzungen für politisches Handeln.
+Der Unterricht soll Einsichten in die Pluralität von politischen Leitbildern vermitteln. Durch die Auseinandersetzung mit Feldern wie Autorität und Macht, privat und öffentlich, Gemeinwohl und Gerechtigkeit, Krieg – Frieden, Diktatur und Demokratie etc. soll ein wichtiger Beitrag zur Erziehung zu Demokratie und Rechtsstaatlichkeit geleistet werden. Ideologiekritische Haltung und Toleranz, Verständnisbereitschaft und Friedenswille sind wichtige Voraussetzungen für politisches Handeln.
 
 Historische und politische Einsichten
 
@@ -6866,11 +3766,11 @@ Folgende Themenbereiche sind dabei zu behandeln:
 
 - - Soziale und militärische Konflikte, ihre Ursachen und Lösungsversuche an ausgewählten Beispielen.
 
-- - Charakteristika früher Hochkulturen und der griechischen und römischen Antike - Bezüge zu außereuropäischen Kulturen.
+- - Charakteristika früher Hochkulturen und der griechischen und römischen Antike – Bezüge zu außereuropäischen Kulturen.
 
 - - Die Entwicklung von Weltbildern unter Einbeziehung von magischen, mythischen und religiösen Vorstellungen.
 
-- - Grenzen und Räume - Besiedlung und Integration des österreichischen Raumes bis zur Entwicklung einer politischen Einheit unter den Babenbergern und Habsburgern.
+- - Grenzen und Räume – Besiedlung und Integration des österreichischen Raumes bis zur Entwicklung einer politischen Einheit unter den Babenbergern und Habsburgern.
 
 - - Kunst und Kultur als Ausdrucksform einer Epoche.
 
@@ -6880,15 +3780,15 @@ Der Unterricht soll Einblick geben in die Geschichte vom Beginn der Neuzeit bis 
 
 Folgende Themenbereiche sind zu behandeln:
 
-- - Neue Perspektiven am Beginn der Neuzeit - ein neues Welt- und Menschenbild (Humanismus und Renaissance).
+- - Neue Perspektiven am Beginn der Neuzeit – ein neues Welt- und Menschenbild (Humanismus und Renaissance).
 
-- - Begegnung, Austausch und Konfrontation - Europa und die Welt von den Entdeckungen bis zur europäischen Expansion im Zeitalter des Imperialismus; unter Beachtung außereuropäischer Perspektiven.
+- - Begegnung, Austausch und Konfrontation – Europa und die Welt von den Entdeckungen bis zur europäischen Expansion im Zeitalter des Imperialismus; unter Beachtung außereuropäischer Perspektiven.
 
-- - Reform und Revolution als Antwort auf Defizite in Kirche und Staat - von der Reformation über die Reformen Maria Theresias und Josefs II. bis zur Französischen Revolution.
+- - Reform und Revolution als Antwort auf Defizite in Kirche und Staat – von der Reformation über die Reformen Maria Theresias und Josefs II. bis zur Französischen Revolution.
 
-- - Wirtschaft und Gesellschaft - verschiedene Formen des Wirtschaftens und deren Auswirkungen auf die Arbeitswelt, Stellung der Geschlechter, Freizeit und Familie.
+- - Wirtschaft und Gesellschaft – verschiedene Formen des Wirtschaftens und deren Auswirkungen auf die Arbeitswelt, Stellung der Geschlechter, Freizeit und Familie.
 
-- - Entwicklung des modernen Staates - Absolutismus, Verfassungsstaat und früher Parlamentarismus.
+- - Entwicklung des modernen Staates – Absolutismus, Verfassungsstaat und früher Parlamentarismus.
 
 - - Macht und Hegemonie: Die napoleonische Zeit und das europäische Ordnungssystem am Wiener Kongress.
 
@@ -6900,7 +3800,7 @@ Folgende Themenbereiche sind zu behandeln:
 
 - - Die Habsburgermonarchie als multikulturelle Gesellschaft und supranationales Gebilde.
 
-- - Staaten und Völker im Krieg - Kriegsursachen und Friedensbemühungen in der Neuzeit bis zum Ersten Weltkrieg; Entstehung und Grundzüge des humanitären Völkerrechtes.
+- - Staaten und Völker im Krieg – Kriegsursachen und Friedensbemühungen in der Neuzeit bis zum Ersten Weltkrieg; Entstehung und Grundzüge des humanitären Völkerrechtes.
 
 - - Kunst und Kultur als Ausdruck des Lebensgefühls einer Epoche unter Berücksichtigung der Alltagskultur.
 
@@ -6914,9 +3814,9 @@ Folgende Themenbereiche sind zu behandeln:
 
 - - Selbstverständnis der Geschlechter (Analyse von unterschiedlichen Zugängen zu Weiblichkeit und Männlichkeit) und Generationen (Familie im Wandel).
 
-- - Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus; Bezüge zu modernen Formen des politischen Extremismus. Der Nationalsozialismus als Beispiel eines totalitären Systems - Ideologie, Propaganda, Mobilisierung der Jugend, Verfolgung, organisierter Massenmord, Widerstand.
+- - Entstehung und Bedingungen diktatorischer Systeme, Methoden totalitärer Herrschaft: Faschismus, Nationalsozialismus, Kommunismus; Bezüge zu modernen Formen des politischen Extremismus. Der Nationalsozialismus als Beispiel eines totalitären Systems – Ideologie, Propaganda, Mobilisierung der Jugend, Verfolgung, organisierter Massenmord, Widerstand.
 
-- - Entwicklung und Krise der Demokratie in Österreich - Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit.
+- - Entwicklung und Krise der Demokratie in Österreich – Verfassung, Parteien, Wehrverbände, autoritäres System, Bürgerkrieg, NS-Zeit.
 
 - - Erinnerungskulturen und deren Wandel; Erinnerungen an jüdisches Leben vor und nach dem Holocaust.
 
@@ -6924,7 +3824,7 @@ Folgende Themenbereiche sind zu behandeln:
 
 - - Die Auflösung der Kolonialreiche und neue Hegemonien; Globalisierung als kultureller, wirtschaftlicher, politischer Wandel (Migration, Konsumverhalten, Nichtregierungsorganisationen).
 
-- - Österreich - die Zweite Republik: politisches System, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
+- - Österreich – die Zweite Republik: politisches System, außenpolitische Orientierung, Wirtschafts- und Sozialpolitik im Wandel; Neue Soziale Bewegungen (Umweltbewegung, Frauenbewegung).
 
 - - Europa und die EU; politische Mitbestimmung und Mitverantwortung Österreichs in der EU.
 
@@ -7068,7 +3968,7 @@ Erwerben grundlegender Informationen und Fertigkeiten für die richtige Wahl von
 
 Erfassen, wie Regionen durch Verkehrseinrichtungen unterschiedlich erschlossen und belastet werden.
 
-Die Erde als Lebens- und Wirtschaftsraum des Menschen - eine Zusammenschau:
+Die Erde als Lebens- und Wirtschaftsraum des Menschen – eine Zusammenschau:
 
 Zusammenfassende Einordnung der bisher behandelten Beispiele in Staaten, Landschaftsgürtel und Wirtschaftszonen der Erde.
 
@@ -7114,7 +4014,7 @@ Erfassen von Möglichkeiten für die Wahrung von Verbraucherinteressen in der Ma
 
 Erarbeiten der Vorteile und Herausforderungen einer gemeinsamen europäischen Währung für die Verbraucherinnen und Verbraucher.
 
-Volkswirtschaftliche Zusammenhänge: Österreich - Europa:
+Volkswirtschaftliche Zusammenhänge: Österreich – Europa:
 
 Erfassen grundlegender Zusammenhänge der Marktprozesse.
 
@@ -7126,9 +4026,9 @@ Erkennen der weltweiten Verflechtung der österreichischen Wirtschaft und ihrer 
 
 - 4. Klasse:
 
-Gemeinsames Europa - vielfältiges Europa:
+Gemeinsames Europa – vielfältiges Europa:
 
-Die Vielfalt Europas - Landschaft, Kultur, Bevölkerung und Wirtschaft - erfassen.
+Die Vielfalt Europas – Landschaft, Kultur, Bevölkerung und Wirtschaft – erfassen.
 
 Informationen über ausgewählte Regionen und Staaten gezielt sammeln und strukturiert auswerten.
 
@@ -7148,7 +4048,7 @@ Erfassen der kulturellen, sozialen und politischen Differenzierung in unterschie
 
 Bereitschaft anbahnen, sich mit “dem Anderen” vorurteilsfrei auseinander zu setzen.
 
-Leben in der “Einen Welt” - Globalisierung:
+Leben in der “Einen Welt” – Globalisierung:
 
 Zunehmende Verflechtungen und Abhängigkeiten in der Weltwirtschaft und deren Auswirkungen auf die Gesellschaft erkennen. Die Bedeutung der “neuen Mächtigen”, wie multinationaler Unternehmen, internationaler Organisationen und anderer “global players”, erfassen.
 
@@ -7254,7 +4154,7 @@ Ein konstruktives Verhältnis der Schülerinnen und Schüler zur Mathematik soll
 
 Unterrichtsformen:
 
-Einzelarbeit, Partnerarbeit, Gruppenarbeit und projektorientierter Unterricht sollen die bestimmenden Unterrichtsformen des Mathematikunterrichts sein. Schriftliche Darstellungen von Lösungswegen sollen erst dann angeboten werden, wenn sich die Schülerinnen und Schüler mit einer Aufgabe - zumindest teilweise - auseinander gesetzt haben. Auch bei leistungsstärkeren Schülerinnen und Schülern ist handlungsorientiert vorzugehen. Keinesfalls darf der Unterricht auf das Erlernen von Verfahren und Fertigkeiten beschränkt werden.
+Einzelarbeit, Partnerarbeit, Gruppenarbeit und projektorientierter Unterricht sollen die bestimmenden Unterrichtsformen des Mathematikunterrichts sein. Schriftliche Darstellungen von Lösungswegen sollen erst dann angeboten werden, wenn sich die Schülerinnen und Schüler mit einer Aufgabe – zumindest teilweise – auseinander gesetzt haben. Auch bei leistungsstärkeren Schülerinnen und Schülern ist handlungsorientiert vorzugehen. Keinesfalls darf der Unterricht auf das Erlernen von Verfahren und Fertigkeiten beschränkt werden.
 
 Motivierung der Schülerinnen und Schüler:
 
@@ -7384,7 +4284,7 @@ Die Abfolge der Stoffangaben ist nicht als Hinweis auf die Reihenfolge für die 
 
 1.4 Arbeiten mit Modellen, Statistik
 
-- - direkte Proportionalitäten erkennen (zB Warenmenge - Geld, Zeit - Weg),
+- - direkte Proportionalitäten erkennen (zB Warenmenge – Geld, Zeit – Weg),
 
 - - entsprechende Fragestellungen finden und Berechnungen durchführen können,
 
@@ -7634,7 +4534,7 @@ Bei der Behandlung von Raumobjekten sollen Aussagen über geometrische Inhalte u
 
 Bei der Abbildung von Raumobjekten soll stets exakt zwischen einer Betrachtung der Raumsituation und einer Beschreibung des Bildes unterschieden werden.
 
-Es ist größter Wert auf Genauigkeit und Sauberkeit zu legen. Der graphischen Gestaltung der Arbeiten kommt - abgestimmt auf die jeweils verwendete Ausfertigungstechnik - besondere Bedeutung zu. Auf Anwendung der Fachsprache ist zu achten.
+Es ist größter Wert auf Genauigkeit und Sauberkeit zu legen. Der graphischen Gestaltung der Arbeiten kommt – abgestimmt auf die jeweils verwendete Ausfertigungstechnik – besondere Bedeutung zu. Auf Anwendung der Fachsprache ist zu achten.
 
 Die Schülerinnen und Schüler sind zu einer geeigneten Form der Dokumentation der Unterrichtsarbeit anzuhalten.
 
@@ -7724,7 +4624,7 @@ Beiträge zu den Bildungsbereichen:
 
 Mensch und Gesellschaft:
 
-Mensch als biologisches und soziales Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen; Arbeitswelt, Friedenserziehung; Verhältnis Mensch - Natur, Ökologie - Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse.
+Mensch als biologisches und soziales Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen; Arbeitswelt, Friedenserziehung; Verhältnis Mensch – Natur, Ökologie – Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse.
 
 Natur und Technik:
 
@@ -7768,7 +4668,7 @@ Mensch und Gesundheit:
 
 Aufbauend auf den in der Volksschule erworbenen Kenntnissen ist ein Überblick über Bau und Funktion des menschlichen Körpers, insbesondere der Organsysteme, zu geben. Gleichzeitig ist eine Vertiefung des Verständnisses für den eigenen Körper anhand der Schwerpunkte Bewegung und Sexualität anzustreben.
 
-Bewegung: Grundlagen der Bewegung, daran beteiligte Organe, Bewegung - Gesundheit - Wohlbefinden.
+Bewegung: Grundlagen der Bewegung, daran beteiligte Organe, Bewegung – Gesundheit – Wohlbefinden.
 
 Sexualität: Unter Einbeziehung der Interessen der Schülerinnen und Schüler sind folgende Themen zu behandeln: Bau und Funktion der Geschlechtsorgane, Menstruation, Empfängnis, Schwangerschaft und Geburt, körperliche, psychische Entwicklung und Befindlichkeit in der Pubertät, Aufklärung über sexuellen Missbrauch/Prophylaxe.
 
@@ -7798,7 +4698,7 @@ Die Schwerpunkte bilden Wirbellose und weitere ausgewählte Blütenpflanzen, Spo
 
 Ökologie und Umwelt:
 
-Anhand der Ökosysteme Wald und heimisches Gewässer sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent) zu erarbeiten und zu vertiefen.
+Anhand der Ökosysteme Wald und heimisches Gewässer sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent) zu erarbeiten und zu vertiefen.
 
 Positive wie negative Folgen menschlichen Wirkens sind hinsichtlich ihrer Auswirkungen auf die Ökosysteme Wald und heimisches Gewässer zu analysieren und zu hinterfragen. Umweltprobleme, deren Ursache und Lösungsvorschläge sind zu erarbeiten. Umwelt-, Natur- und Biotopschutz sollen an konkreten Beispielen demonstriert werden.
 
@@ -7818,7 +4718,7 @@ Weiters ist die Entwicklungsgeschichte der Erde und des Lebens, einschließlich 
 
 Ökologie und Umwelt:
 
-Anhand des Ökosystems Boden und eines landwirtschaftlich genutzten Ökosystems (zB Acker, Wiese) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent, Stoffkreisläufe) zu erarbeiten und zu vertiefen. Grundlegende geologische Kenntnisse sollen dem Verständnis des Bodens und des Zusammenwirkens von belebter und unbelebter Natur dienen.
+Anhand des Ökosystems Boden und eines landwirtschaftlich genutzten Ökosystems (zB Acker, Wiese) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent, Stoffkreisläufe) zu erarbeiten und zu vertiefen. Grundlegende geologische Kenntnisse sollen dem Verständnis des Bodens und des Zusammenwirkens von belebter und unbelebter Natur dienen.
 
 Positive wie negative Folgen menschlichen Wirkens sind hinsichtlich ihrer Auswirkungen auf das Ökosystem Boden zu analysieren und zu hinterfragen. Umweltprobleme, deren Ursachen und Lösungsvorschläge sind zu erarbeiten. Umwelt-, Natur- und Biotopschutz sollen an konkreten Beispielen demonstriert werden.
 
@@ -7840,7 +4740,7 @@ Weiters sind Grundlagen der Vererbung zu erarbeiten und deren Anwendungsmöglich
 
 Ökologie und Umwelt:
 
-Anhand von Stadtökologie und einem Ökosystem einer anderen Region (zB Meer, Regenwald) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent - Konsument - Destruent, Stoffkreisläufe) zu vertiefen.
+Anhand von Stadtökologie und einem Ökosystem einer anderen Region (zB Meer, Regenwald) sind ökologische Grundbegriffe (biologisches Gleichgewicht, Nahrungsbeziehungen, ökologische Nische, Produzent – Konsument – Destruent, Stoffkreisläufe) zu vertiefen.
 
 Positive wie negative Folgen menschlichen Wirkens sind hinsichtlich ihrer Auswirkungen zu analysieren und zu hinterfragen. Umweltprobleme, deren Ursachen und Lösungsvorschläge sind zu erarbeiten. Umwelt-, Natur- und Biotopschutz sollen an konkreten Beispielen demonstriert werden.
 
@@ -7870,7 +4770,7 @@ Der Chemieunterricht hat weiters die Aufgabe, die Schülerinnen und Schüler in 
 
 Dies geschieht durch:
 
-- - Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie - Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
+- - Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie – Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
 
 - - Kritische Auseinandersetzung mit den Gefahren der Anwendung naturwissenschaftlicher Erkenntnisse sowie mit technikfeindlichen und unwissenschaftlichen Vorurteilen.
 
@@ -7896,7 +4796,7 @@ Unterschied zwischen Alltags- und Fachsprache bzw. Symbolsprache, präziser Spra
 
 Mensch und Gesellschaft:
 
-Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft - Technik - Wertung - Verantwortung - Ethik.
+Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft – Technik – Wertung – Verantwortung – Ethik.
 
 Kreativität und Gestaltung:
 
@@ -8004,7 +4904,7 @@ Die Aufgabe des Chemieunterrichtes im wirtschaftskundlichen Realgymnasium ist es
 
 Der Chemieunterricht hat weiters die Aufgabe, die Schülerinnen und Schüler in die Lage zu versetzen, die volkswirtschaftliche und gesellschaftliche Bedeutung der Chemie in Haushalt, Wirtschaft, Alltag, Umwelt und Technik altersgemäß einzuschätzen sowie auf die Berufs- und Arbeitswelt vorzubereiten. Dies geschieht durch:
 
-- - Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie - Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
+- - Hinführen zu einem Verständnis für Stoffkreisläufe, für die Wechselbeziehung Ökonomie – Ökologie und damit zu umweltbewusstem Handeln sowie zu Energie- und Rohstoffsparen;
 
 - - kritische Auseinandersetzung mit den Gefahren der Anwendung naturwissenschaftlicher Erkenntnisse und ihrer Umsetzung bei Produktionsabläufen sowie mit technikfeindlichen und unwissenschaftlichen Vorurteilen;
 
@@ -8032,7 +4932,7 @@ Unterschied zwischen Alltags- und Fachsprache/Symbolsprache sowie präziser Spra
 
 Mensch und Gesellschaft:
 
-Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft - Technik - Wertung - Verantwortung - Ethik.
+Bedeutung der Naturwissenschaften für den Lauf der Geschichte und die gesellschaftlichen Bedingungen, Verknüpfung der Begriffe Wirtschaft – Technik – Wertung – Verantwortung – Ethik.
 
 Kreativität und Gestaltung:
 
@@ -8050,7 +4950,7 @@ Der Unterricht soll auch durch moderne Lern- und Sozialformen (zB Teamarbeit) da
 
 Bei der Unterrichtsgestaltung ist ein ausgewogenes Verhältnis von exemplarischer Vertiefung (zB durch Projektunterricht, Lehrausgänge und Exkursionen) und informierender Darbietung (womöglich unterstützt durch Experimente oder Formen des Medieneinsatzes) anzustreben.
 
-Chemieunterricht ist Sicherheitserziehung im weitesten Sinne. Daher muss hier ganz besonders auf Gefahren, die von Stoffen und Reaktionen ausgehen, hingewiesen werden, ohne zu dramatisieren oder zu verniedlichen. Durch den vorschriftsmäßigen Gebrauch von Sicherheitsausstattung und - Hilfen sind die Schülerinnen und Schüler beim Experimentieren auch aktiv an die Sicherheitsstandards zu gewöhnen. Die Entsorgung ist vor allem wegen der Vorbildfunktion demonstrativ sorgfältig durchzuführen.
+Chemieunterricht ist Sicherheitserziehung im weitesten Sinne. Daher muss hier ganz besonders auf Gefahren, die von Stoffen und Reaktionen ausgehen, hingewiesen werden, ohne zu dramatisieren oder zu verniedlichen. Durch den vorschriftsmäßigen Gebrauch von Sicherheitsausstattung und – Hilfen sind die Schülerinnen und Schüler beim Experimentieren auch aktiv an die Sicherheitsstandards zu gewöhnen. Die Entsorgung ist vor allem wegen der Vorbildfunktion demonstrativ sorgfältig durchzuführen.
 
 Lehrstoff:
 
@@ -8076,7 +4976,7 @@ Kennenlernen der chemischen Symbol- und Formelsprache.
 
 Erkennen der chemischen Bindung als Ursache für die Vielfalt der Stoffe.
 
-Erwerb von Basiswissen über die Strukturen ausgewählter anorganischer und organischer Stoffe und einfachster Struktur - Wirkungsbeziehungen.
+Erwerb von Basiswissen über die Strukturen ausgewählter anorganischer und organischer Stoffe und einfachster Struktur – Wirkungsbeziehungen.
 
 Grundmuster chemischer Reaktionen:
 
@@ -8160,7 +5060,7 @@ Bildungs- und Lehraufgabe:
 
 Ausgehend von fachspezifischen Aspekten wird die enge Verflechtung der Physik mit anderen Naturwissenschaften bearbeitet: Der Unterrichtsgegenstand trägt zu allen Bildungsbereichen bei und soll sich keinesfalls nur auf die Darstellung physikalischer Inhalte beschränken.
 
-Der Unterricht hat das Ziel, den Schülerinnen und Schülern das Modelldenken der Physik (Realwelt - Modell - Modelleigenschaften - Realwelt) zu vermitteln und physikalisches Wissen in größere Zusammenhänge zu stellen.
+Der Unterricht hat das Ziel, den Schülerinnen und Schülern das Modelldenken der Physik (Realwelt – Modell – Modelleigenschaften – Realwelt) zu vermitteln und physikalisches Wissen in größere Zusammenhänge zu stellen.
 
 Dies geschieht durch:
 
@@ -8366,7 +5266,7 @@ Der Musikunterricht soll einen selbstständigen, weiterführenden Umgang mit Mus
 
 Ausgehend von den Vorkenntnissen der Schülerinnen und Schüler sind deren musikalische Fertigkeiten systematisch und aufbauend weiterzuentwickeln. Dabei soll im Laufe der vier Unterrichtsjahre ein Repertoire an Liedern, Tänzen und Hörbeispielen entwickelt und gefestigt werden. Durch die Beschäftigung mit Musik sollen Konzentrationsfähigkeit, Leistungsbereitschaft, Selbstdisziplin, Teamfähigkeit, Kommunikationsfähigkeit und Toleranz gefördert werden.
 
-Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen - auch mit Hilfe von fächerübergreifendem Unterricht - erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
+Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen – auch mit Hilfe von fächerübergreifendem Unterricht – erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
 
 Kritikfähigkeit und Bewertung musikalischen Geschehens und künstlerischer Leistungen sollen unter Anwendung fachkundiger Äußerung geschult werden. Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. In die Wechselwirkungen von Musik und Wirtschaft soll anhand regionaler und überregionaler Gegebenheiten Einsicht gewonnen werden.
 
@@ -8390,7 +5290,7 @@ Verständigungsmöglichkeiten über die Sprache hinaus; Textgestaltung mit musik
 
 Mensch und Gesellschaft:
 
-Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten - sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb - Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor - Musikland Österreich - Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit.
+Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten – sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb – Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor – Musikland Österreich – Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit.
 
 Natur und Technik:
 
@@ -8398,17 +5298,17 @@ Akustik und Instrumentenkunde; physiologische Grundlagen des Hörens und der Sti
 
 Gesundheit und Bewegung:
 
-Künstlerische Komponente von Bewegung; Schulung der Motorik; Sich-Bewusstmachen von Raum-Zeit-Dynamik-Verbindungen; Vernetzung beider Gehirnhälften - musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung - Stimulierung; Schärfung der Sinne - Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung.
+Künstlerische Komponente von Bewegung; Schulung der Motorik; Sich-Bewusstmachen von Raum-Zeit-Dynamik-Verbindungen; Vernetzung beider Gehirnhälften – musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung – Stimulierung; Schärfung der Sinne – Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung.
 
 Kreativität und Gestaltung:
 
-Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität - individuell und in Gemeinschaft; nonverbale Kommunikation; emotionale Intelligenz - emotionale Befindlichkeit mit Musik.
+Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität – individuell und in Gemeinschaft; nonverbale Kommunikation; emotionale Intelligenz – emotionale Befindlichkeit mit Musik.
 
 Didaktische Grundsätze:
 
 Die Lehrplanbereiche vokales Musizieren, instrumentales Musizieren, Bewegen, Gestalten, Hören und Grundwissen sind immer im Zusammenhang zu sehen und sollen dem jeweiligen Lernziel entsprechend vernetzt werden. Dabei sind fächerübergreifende und fächerverbindende Aspekte besonders zu berücksichtigen.
 
-Grundlage für theoretisches Wissen soll das musikalische Handeln - auch mit improvisatorischen Mitteln - und der Zusammenhang mit dem musikalischen Werk sein. Die einzelnen Stufen: Kennenlernen - Erfahren und Erleben - Erlernen, Erarbeiten und Üben - Wissen und Anwenden (rezeptiv, reproduktiv, kreativ) sind zielorientiert einzusetzen. Ausgehend von den Erfahrungen der Schülerinnen und Schüler soll das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen vor allem praxisorientiert geweckt und weiterentwickelt werden. Dabei sind auch regionale musikalische Traditionen zu berücksichtigen.
+Grundlage für theoretisches Wissen soll das musikalische Handeln – auch mit improvisatorischen Mitteln – und der Zusammenhang mit dem musikalischen Werk sein. Die einzelnen Stufen: Kennenlernen – Erfahren und Erleben – Erlernen, Erarbeiten und Üben – Wissen und Anwenden (rezeptiv, reproduktiv, kreativ) sind zielorientiert einzusetzen. Ausgehend von den Erfahrungen der Schülerinnen und Schüler soll das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen vor allem praxisorientiert geweckt und weiterentwickelt werden. Dabei sind auch regionale musikalische Traditionen zu berücksichtigen.
 
 Instrumente, Materialien, Medien und aktuelle Technologien sind mit einzubeziehen. Durch selbstständiges Lernen in verschiedensten Sozialformen soll das Interesse gefördert, der Lernerfolg gesichert und zu partnerschaftlichem und kommunikativem Verhalten beigetragen werden.
 
@@ -8522,7 +5422,7 @@ Förderung von motorischen und sensorischen Fähigkeiten; der menschliche Körpe
 
 Didaktische Grundsätze:
 
-Themen und Aufgabenstellungen müssen auf jeder Schulstufe die drei Bereiche bildende Kunst - visuelle Medien - Umweltgestaltung und Alltagsästhetik behandeln. Im Unterabschnitt Sachgebiete gibt der Lehrplan stichwortartig Hinweise auf eine mögliche Aufgliederung. Auswahl und Schwerpunktsetzung liegen in der Verantwortung der Lehrenden, müssen sich für den Kernbereich aber an den im Unterabschnitt Lehrstoff genannten Zielen orientieren. Durch entsprechende Themenwahl und Akzentuierung können auch mehrere der drei Bereiche gleichzeitig angesprochen werden (zB: Architektur als Kunstwerk, Propagandamedium und gestalteter Lebensraum).
+Themen und Aufgabenstellungen müssen auf jeder Schulstufe die drei Bereiche bildende Kunst – visuelle Medien – Umweltgestaltung und Alltagsästhetik behandeln. Im Unterabschnitt Sachgebiete gibt der Lehrplan stichwortartig Hinweise auf eine mögliche Aufgliederung. Auswahl und Schwerpunktsetzung liegen in der Verantwortung der Lehrenden, müssen sich für den Kernbereich aber an den im Unterabschnitt Lehrstoff genannten Zielen orientieren. Durch entsprechende Themenwahl und Akzentuierung können auch mehrere der drei Bereiche gleichzeitig angesprochen werden (zB: Architektur als Kunstwerk, Propagandamedium und gestalteter Lebensraum).
 
 Die vertiefende und mehrdimensionale Auseinandersetzung mit ausgewählten Themen- und Problemstellungen sowie Vernetzungs- und Transferleistungen sind wichtiger als die Behandlung einer möglichst großen Anzahl von Aufgaben.
 
@@ -8596,7 +5496,7 @@ Themen und Aufgabenstellungen zielen auf die Aneignung grundlegender Erfahrungen
 
 - 1. Klasse:
 
-Im spielerischen Umgang mit den bildnerischen Mitteln unterschiedliche Gestaltungsweisen und Techniken kennen und zur Visualisierung altersgemäßer Themenstellungen anwenden lernen; visuelle Wahrnehmungen sprachlich mitteilen können; erste Erfahrungen im Umgang mit neuen Bildmedien erwerben; Werke der bildenden Kunst kennen lernen - nach Möglichkeit im Zusammenhang mit der eigenen bildnerischen Tätigkeit; Situationen der Umweltgestaltung im persönlichen Umfeld wahrnehmen, eigene Ansprüche formulieren und visuell darstellen lernen.
+Im spielerischen Umgang mit den bildnerischen Mitteln unterschiedliche Gestaltungsweisen und Techniken kennen und zur Visualisierung altersgemäßer Themenstellungen anwenden lernen; visuelle Wahrnehmungen sprachlich mitteilen können; erste Erfahrungen im Umgang mit neuen Bildmedien erwerben; Werke der bildenden Kunst kennen lernen – nach Möglichkeit im Zusammenhang mit der eigenen bildnerischen Tätigkeit; Situationen der Umweltgestaltung im persönlichen Umfeld wahrnehmen, eigene Ansprüche formulieren und visuell darstellen lernen.
 
 - 2. Klasse:
 
@@ -8746,7 +5646,7 @@ Das Wohnen:
 
 Entwickeln von Konzepten für das Wohnen von Menschen mit ähnlichen oder unterschiedlichen Bedürfnissen. Auseinandersetzung mit Ausstattung und Funktionalität von Wohnräumen.
 
-Produktgestaltung - Design:
+Produktgestaltung – Design:
 
 Bei der Auseinandersetzung mit den Inhalten “Gebrauchsgut” und “Werkzeug” sollen die Schülerinnen und Schüler Einsichten und Kompetenzen für die Herstellung und Nutzung von Produkten gewinnen. Durch das Erarbeiten eines Anforderungskatalogs am Beginn jeder Aufgabe sollen sie Kriterien für die Beurteilung von Produkten entwickeln. Beim Erstellen einer Produktanalyse sollen Zusammenhänge zwischen Form, Funktion, Werkstoff, Ökologie und Ökonomie hergestellt werden und zu konsumkritischem Verhalten führen.
 
@@ -8786,7 +5686,7 @@ Durch Fertigung von Flug- oder Schiffsmodellen, Wind- oder Wasserrädern sollen 
 
 Elektrotechnik:
 
-Gewinnen von Einsichten in einfache elektrische Schaltungen oder Anlagen und Erarbeiten einfacher Schaltpläne; Anwendung verschiedener Arten von Stromquellen und Verbrauchern - vor allem auch in Verbindung mit Aufgaben aus anderen Lehrplanbereichen.
+Gewinnen von Einsichten in einfache elektrische Schaltungen oder Anlagen und Erarbeiten einfacher Schaltpläne; Anwendung verschiedener Arten von Stromquellen und Verbrauchern – vor allem auch in Verbindung mit Aufgaben aus anderen Lehrplanbereichen.
 
 - 3. und 4. Klasse
 
@@ -8796,7 +5696,7 @@ Gewinnen von Einsichten in verschiedene Antriebs-, Lenkungs- und Steuerungssyste
 
 Strömungstechnik:
 
-Erweitern und Vertiefen des Verständnisses für verschiedene Funktionsweisen aus dem Bereich der Hydro- und Aerodynamik. Einsatz verschiedener Antriebs- und Steuerungssysteme bei Schiffs- und Flugmodellen, Kraft- und Energiemaschinen - gegebenenfalls unter Einbeziehung der Elektrotechnik.
+Erweitern und Vertiefen des Verständnisses für verschiedene Funktionsweisen aus dem Bereich der Hydro- und Aerodynamik. Einsatz verschiedener Antriebs- und Steuerungssysteme bei Schiffs- und Flugmodellen, Kraft- und Energiemaschinen – gegebenenfalls unter Einbeziehung der Elektrotechnik.
 
 Elektrotechnik:
 
@@ -8832,7 +5732,7 @@ Das kann unter anderem erreicht werden durch:
 
 - - Erleben von eigenen Werthaltungen und Wertentscheidungen, Begründung von Werturteilen;
 
-- - Fertigkeiten in den textilen Grundtechniken unter Berücksichtigung funktionaler, soziologischer, ökologischer und ökonomischer Gesichtspunkte in den Bereichen Kleidung - Mode, Raumgestaltung - Wohnen, Produktgestaltung - Produktanalyse;
+- - Fertigkeiten in den textilen Grundtechniken unter Berücksichtigung funktionaler, soziologischer, ökologischer und ökonomischer Gesichtspunkte in den Bereichen Kleidung – Mode, Raumgestaltung – Wohnen, Produktgestaltung – Produktanalyse;
 
 - - Kenntnisse der Eigenschaften, Einsatzmöglichkeiten und Gestaltungskriterien textiler Materialien sowie Kenntnisse bezüglich textilen Kulturgutes der eigenen und anderer Kulturen.
 
@@ -8894,7 +5794,7 @@ Lehrstoff:
 
 Kernbereich:
 
-Faser - Faden - Textile Flächen/Textiltechnologie:
+Faser – Faden – Textile Flächen/Textiltechnologie:
 
 Erwerb von grundlegenden Kenntnissen über die Herstellung und Gewinnung textiler Rohstoffe, textile Verfahrens-, Fertigungs- und Produktionstechniken, manuelle und maschinelle Techniken, Eigenschaften und Pflege der Fasern; Gewinnen von Einsichten in ökonomische und ökologische Zusammenhänge.
 
@@ -9052,11 +5952,11 @@ Didaktische Grundsätze:
 
 Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Setzen von alters- und entwicklungsgemäßen Schwerpunkten zu erfüllen. Diese Schwerpunkte sind den Teilbereichen des Lehrstoffes (Bewegungshandlungen) gleichmäßig zuzuordnen und auch unter Beachtung geschlechtsspezifischer Anliegen festzulegen. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschließen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
 
-Bei der Wahl der Lehrwege sowie bei der Festlegung der Anforderungen ist das motorische Entwicklungs- bzw. Leistungsniveau durch Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und - durchführung herangezogen werden.
+Bei der Wahl der Lehrwege sowie bei der Festlegung der Anforderungen ist das motorische Entwicklungs- bzw. Leistungsniveau durch Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und – durchführung herangezogen werden.
 
 Die Vermittlung der motorischen Grundlagen hat in jedem Fall unter Berücksichtung gesundheitsorientierter und motorisch fördernder Gesichtspunkte zu erfolgen. Dazu gehören vielfältige Bewegungsangebote unter Bedachtnahme auf die individuelle gesundheitliche und physiologische Reizsetzung, wobei auf die unteren und oberen Grenzen der Wirksamkeit Bedacht zu nehmen ist.
 
-Die Lernbereitschaft kann durch Einbeziehung der Bewegungswelt der Schülerinnen und Schüler und entsprechender Trends im freizeitlichen Bewegungshandeln gesteigert werden. Eine weitere mögliche Motivation zum Sporttreiben sind die Vorbereitung und Teilnahme an jugendgemäßen Vorführungen und Wettkämpfen (Schulvorführungen und - wettkämpfe, Vereins- und Verbandswettkämpfe) sowie das Erwerben von Leistungsabzeichen (ÖGA, ÖJSTA, ÖSA, ÖLTA, Helferschein, ...).
+Die Lernbereitschaft kann durch Einbeziehung der Bewegungswelt der Schülerinnen und Schüler und entsprechender Trends im freizeitlichen Bewegungshandeln gesteigert werden. Eine weitere mögliche Motivation zum Sporttreiben sind die Vorbereitung und Teilnahme an jugendgemäßen Vorführungen und Wettkämpfen (Schulvorführungen und – wettkämpfe, Vereins- und Verbandswettkämpfe) sowie das Erwerben von Leistungsabzeichen (ÖGA, ÖJSTA, ÖSA, ÖLTA, Helferschein, ...).
 
 Auf eine sinnvolle Verteilung (zB Vielfalt, Ergänzung, Kontrast) der Lehrinhalte über die vier Schulstufen hinweg ist zu achten. Dabei sollen die Inhalte des Unterrichts nicht nur von den Rahmenbedingungen am jeweiligen Schulstandort abhängen, sondern auch von den Möglichkeiten bei Schulveranstaltungen und Schulwettkämpfen, sowie von einer Kooperation mit außerschulischen Partnern. Für wesentliche Inhalte (zB das Erlernen und Verbessern des Schwimmkönnens) ist auch die Abwicklung des Unterrichts in Kurs- oder Blockform an geeigneten Übungsstätten vorzusehen, um so den Unterrichtsertrag zu sichern.
 
@@ -9072,115 +5972,31 @@ Lehrstoff:
 
 Kernbereich:
 
-1. und 2. Klasse: 3. und 4. Klasse:
+| 1. und 2. Klasse: | 3. und 4. Klasse: |
 
-Grundlagen zum Bewegungshandeln:
+| Grundlagen zum Bewegungshandeln: |
 
-Vielfältige motorische Erweitern der vielfältigen
+| Vielfältige motorische Aktivitäten. | Erweitern der vielfältigen motorischen Aktivitäten |
 
-Aktivitäten. motorischen Aktivitäten.
+| Grundlegendes Verbessern der konditionellen Fähigkeiten: Schnelligkeit, Kraft, Ausdauer (vorwiegend im aeroben Bereich), Beweglichkeit. | Weiterer Ausbau der konditionellen Fähigkeiten: Schnelligkeit; Kraft (auch Verwendung angemessener Geräte und allenfalls Einsatz von Fitnessgeräten), Ausdauer (sowohl im aeroben Bereich als auch im anaeroben Bereich), Beweglichkeit. |
 
-Grundlegendes Verbessern der Weiterer Ausbau der
+| Stabilisieren der koordinativen Fähigkeiten: Gleichgewicht, Raumwahrnehmung und Orientierung, Rhythmusfähigkeit, Reaktionsfähigkeit und kinästhetische Differenzierungsfähigkei | Verbessern der koordinativen Fähigkeiten; Bewusstmachen des eigenen Bewegungsverhaltens hinsichtlich Bewegungsqualität und Bewegungsökonomie. |
 
-konditionellen Fähigkeiten: konditionellen Fähigkeiten:
-
-Schnelligkeit, Kraft, Ausdauer Schnelligkeit; Kraft (auch
-
-(vorwiegend im aeroben Bereich), Verwendung angemessener Geräte
-
-Beweglichkeit. und allenfalls Einsatz von
-
-Fitnessgeräten), Ausdauer (sowohl
-
-im aeroben Bereich als auch im
-
-anaeroben Bereich),
-
-Beweglichkeit.
-
-Stabilisieren der koordinativen Verbessern der koordinativen
-
-Fähigkeiten: Gleichgewicht, Fähigkeiten; Bewusstmachen des
-
-Raumwahrnehmung und Orientierung, eigenen Bewegungsverhaltens
-
-Rhythmusfähigkeit, hinsichtlich Bewegungsqualität
-
-Reaktionsfähigkeit und und Bewegungsökonomie.
-
-kinästhetische
-
-Differenzierungsfähigkeit.
-
-Gewinnen von Körper- und Gewinnen von Körper- und
-
-Bewegungserfahrung und Aufbau von Bewegungserfahrung;
-
-sportartspezifischen Sportartspezifische
-
-Grundstrukturen. Grundstrukturen verfeinern und
-
-daraus komplexe
-
-Bewegungsfertigkeiten entwickeln.
+| Gewinnen von Körper- und Bewegungserfahrung und Aufbau von sportartspezifischen Grundstrukturen. | Gewinnen von Körper- und Bewegungserfahrung; Sportartspezifische Grundstrukturen verfeinern und daraus komplexe Bewegungsfertigkeiten entwickeln. |
 
 Könnens- und leistungsorientierte Bewegungshandlungen:
 
-Vielfältiges Bewegen und Schnell und ausdauernd in einer
+| Vielfältiges Bewegen und Spielen im Wasser; Schwimmen können in einer Schwimmlage. Einfache Sprünge. | Schnell und ausdauernd in einer Lage auch in Wettkampfform schwimmen; Allenfalls Kennenlernen einer weiteren Lage. Sprünge. |
 
-Spielen im Wasser; Schwimmen Lage auch in Wettkampfform
+| Bewegungsfertigkeiten ohne, mit und an Geräten erlernen, üben und zu kurzen Bewegungsfolgen verbinden. | Anspruchsvollere Bewegungsfertigkeiten ohne, mit und an Geräten erlernen und üben; Bewegungsverbindungen erarbeiten und nach räumlich-zeitlichen sowie ästhetischen Kriterien gestalten. |
 
-können in einer Schwimmlage. schwimmen; Allenfalls
+| Leichte Kunststücke allein und in der Kleingruppe (er)finden, Gruppe und im Klassenverband erproben, üben und einander präsentieren. | Kunststücke allein, in der (er)finden, erproben, üben und gemeinsam präsentieren. |
 
-Einfache Sprünge. Kennenlernen einer weiteren Lage.
+| Schnell, ausdauernd und über Hindernisse laufen. Weit, hoch und über Hindernisse springen. In die Weite und auf Ziele werfen, schleudern und stoßen. |
 
-Sprünge.
+| Erlernen, Üben und Anwenden von leichtathletischen (Grund)Formen. | Verbessern und vielfältiges Anwenden von leichtathletischen (Grund)Formen. |
 
-Bewegungsfertigkeiten ohne, mit Anspruchsvollere
-
-und an Geräten erlernen, üben und Bewegungsfertigkeiten ohne, mit
-
-zu kurzen Bewegungsfolgen und an Geräten erlernen und üben;
-
-verbinden. Bewegungsverbindungen erarbeiten
-
-und nach räumlich-zeitlichen
-
-sowie ästhetischen Kriterien
-
-gestalten.
-
-Leichte Kunststücke allein und Kunststücke allein, in der
-
-in der Kleingruppe (er)finden, Gruppe und im Klassenverband
-
-erproben, üben und einander (er)finden, erproben, üben und
-
-präsentieren. gemeinsam präsentieren.
-
-Schnell, ausdauernd und über
-
-Hindernisse laufen. Weit, hoch
-
-und über Hindernisse springen. In
-
-die Weite und auf Ziele werfen,
-
-schleudern und stoßen.
-
-Erlernen, Üben und Anwenden von Verbessern und vielfältiges
-
-leichtathletischen (Grund)Formen. Anwenden von leichtathletischen
-
-(Grund)Formen.
-
-Entwicklung von Entwicklung der
-
-sportspielübergreifenden Sportspielfähigkeit (allein,
-
-Fähigkeiten und Fertigkeiten. miteinander und gegeneinander)
-
-unter technikrelevanten Aspekten.
+| Entwicklung von sportspielübergreifenden Fähigkeiten und Fertigkeiten. | Entwicklung der Sportspielfähigkeit (allein, miteinander und gegeneinander) unter technikrelevanten Aspekten. |
 
 Spielorganisation übernehmen.
 
@@ -9192,149 +6008,41 @@ Angemessener Aufbau kognitiver Grundlagen zu sportlicher Leistung und Leistungsv
 
 Spielerische Bewegungshandlungen:
 
-Entwickeln von Spielfähigkeit Weiterentwicklung der
+| Entwickeln von Spielfähigkeit und vielseitigem Spielkönnen durch spontanes und kreatives Spiel in verschiedenen Situationen mit Gegenständen, mit Geräten und ohne Geräte, durch kooperative Spiele, Spiele ohne Verlierer und durch regelgebundene Spiele | Weiterentwicklung der Spielfähigkeit unter verstärkt technikrelevanten Aspekten. |
 
-und vielseitigem Spielkönnen Spielfähigkeit unter verstärkt
+| Entwickeln von Regelbewusstsein als Fähigkeit, Spielvereinbarungen und Spielregeln anzuerkennen, situativ abzuändern und neu zu gestalte | Zunehmend genaue Regelauslegung. Spielleitungen übernehmen. |
 
-durch spontanes und kreatives technikrelevanten Aspekten.
+| Taktische Maßnahmen setzen können. | Taktische Einzelentscheidungen treffen bzw. gruppen- und mannschaftstaktische Maßnahmen umsetzen können. |
 
-Spiel in verschiedenen
+| Gestaltende und darstellende Bewegungshandlungen: |
 
-Situationen mit Gegenständen, mit
+| Aufbau von Körperwahrnehmung; Entwicklung von Sensibilität für verschiedene Sinne und von ästhetischer Erfahrung in Ausdruck und Bewegung. | Entwicklung eines differenzierten Bewegungsgefühls und von Verständnis für Bewegungsqualität. |
 
-Geräten und ohne Geräte, durch
+| Entwickeln der Fähigkeit, Erlebnisse, Stimmungen und Gefühle in Bewegung zum Ausdruck zu bringen. | Eigenständiges und kreatives Variieren, Kombinieren und Erfinden von Bewegungen mit und ohne Materialien. |
 
-kooperative Spiele, Spiele ohne
+| Umsetzen von Musik und Rhythmus in Bewegung und Tanz. | Umsetzen von Musik und Rhythmus in Bewegung und Tanz. |
 
-Verlierer und durch
+| Gymnastische Grundformen ohne Geräte und mit Geräten und deren räumlich-zeitliche Gestaltung als Einzel- und Gruppenarbeit. | Erweiterung der gymnastischen Grundformen ohne Geräte und mit Geräten; Koordination von Raum, Zeit und Dynamik erfahren; als Einzel- und Gruppengestaltung umsetzen. |
 
-regelgebundene Spiele.
+| Einfache akrobatische und gauklerische Fertigkeiten. | Akrobatische und gauklerische Fertigkeiten. |
 
-Entwickeln von Regelbewusstsein Zunehmend genaue
+| Gesundheitsorientiert-ausgleichende Bewegungshandlungen: |
 
-als Fähigkeit, Regelauslegung. Spielleitungen
+| Bedeutung der Bewegung für das physische, psychische und soziale Wohlbefinden erfassen. | Einfluss der Körperfunktionen und Bewegungswirkungen auf das physische, psychische und soziale Wohlbefinden (zB Verbessern der organischen Leistungsfähigkeit, aktive Erholung und ausgleichende Bewegung) verstehen. |
 
-Spielvereinbarungen und übernehmen.
+| Bewusstes und eigenverantwortliches Umgehen mit dem Körper. | Körpergefühl entwickeln und Körperwahrnehmung verbessern; Reaktionen des Körpers erfahren. |
 
-Spielregeln anzuerkennen,
-
-situativ abzuändern und neu zu
-
-gestalten.
-
-Taktische Maßnahmen setzen Taktische Einzelentscheidungen
-
-können. treffen bzw. gruppen- und
-
-mannschaftstaktische Maßnahmen
-
-umsetzen können.
-
-Gestaltende und darstellende Bewegungshandlungen:
-
-Aufbau von Körperwahrnehmung; Entwicklung eines
-
-Entwicklung von Sensibilität für differenzierten Bewegungsgefühls
-
-verschiedene Sinne und von und von Verständnis für
-
-ästhetischer Erfahrung in Bewegungsqualität.
-
-Ausdruck und Bewegung.
-
-Entwickeln der Fähigkeit, Eigenständiges und kreatives
-
-Erlebnisse, Stimmungen und Variieren, Kombinieren und
-
-Gefühle in Bewegung zum Ausdruck Erfinden von Bewegungen mit und
-
-zu bringen. ohne Materialien.
-
-Umsetzen von Musik und Rhythmus Umsetzen von Musik und Rhythmus
-
-in Bewegung und Tanz. in Bewegung und Tanz.
-
-Gymnastische Grundformen ohne Erweiterung der gymnastischen
-
-Geräte und mit Geräten und deren Grundformen ohne Geräte und mit
-
-räumlich-zeitliche Gestaltung als Geräten; Koordination von Raum,
-
-Einzel- und Gruppenarbeit. Zeit und Dynamik erfahren; als
-
-Einzel- und Gruppengestaltung
-
-umsetzen.
-
-Einfache akrobatische und Akrobatische und gauklerische
-
-gauklerische Fertigkeiten. Fertigkeiten.
-
-Gesundheitsorientiert-ausgleichende Bewegungshandlungen:
-
-Bedeutung der Bewegung für das Einfluss der Körperfunktionen
-
-physische, psychische und soziale und Bewegungswirkungen auf das
-
-Wohlbefinden erfassen. physische, psychische und soziale
-
-Wohlbefinden (zB Verbessern der
-
-organischen Leistungsfähigkeit,
-
-aktive Erholung und ausgleichende
-
-Bewegung) verstehen.
-
-Bewusstes und Körpergefühl entwickeln und
-
-eigenverantwortliches Umgehen mit Körperwahrnehmung verbessern;
-
-dem Körper. Reaktionen des Körpers erfahren.
-
-Erfahren, Ausgleichen und Fachspezifische Informationen
-
-Vermeiden allfälliger muskulärer über Körperstatik (zB
-
-Dysbalancen und ebenso Wirbelsäule) und Körperfunktionen
-
-motorischer Defizite in den (zB Muskelfunktion, Ermüdung,
-
-Bereichen Ausdauer, Kraft und Pulsfrequenz usw.) beschaffen.
-
-Beweglichkeit unter besonderer
-
-Berücksichtigung der Haltung.
+| Erfahren, Ausgleichen und Vermeiden allfälliger muskulärer Dysbalancen und ebenso motorischer Defizite in den Bereichen Ausdauer, Kraft und Beweglichkeit unter besonderer Berücksichtigung der Haltung | Fachspezifische Informationen über Körperstatik (zB Wirbelsäule) und Körperfunktionen (zB Muskelfunktion, Ermüdung, Pulsfrequenz usw.) beschaffen. |
 
 Erlernen der Gefahrenvermeidung, des richtigen Verhaltens in Gefahrensituationen und bei Unfällen.
 
 Erlebnisorientierte Bewegungshandlungen:
 
-Entdecken und Erschließen von Entdecken und Erschließen von
+| Entdecken und Erschließen von einfachen Bewegungen in unterschiedlichen Umgebungen (vorzugsweise in der Natur: zB Schnee, Wasser, Eis) und Situationen. | Entdecken und Erschließen von komplexen Bewegungen in unterschiedlichen Umgebungen (vorzugsweise in der Natur: zB Schnee, Wasser, Eis) und Situationen. |
 
-einfachen Bewegungen in komplexen Bewegungen in
+| Erfahrungen mit rollenden und gleitenden Geräten (zB Fahrrad, Rollbrett, Inline-Skater, Eislaufschuhe, Ski) gewinnen. | Erweiterung der Erfahrung mit rollenden und gleitenden Geräten (zB auch mit Einrad, Snowboard). |
 
-unterschiedlichen Umgebungen unterschiedlichen Umgebungen
-
-(vorzugsweise in der Natur: zB (vorzugsweise in der Natur: zB
-
-Schnee, Wasser, Eis) und Schnee, Wasser, Eis) und
-
-Situationen. Situationen.
-
-Erfahrungen mit rollenden und Erweiterung der Erfahrung mit
-
-gleitenden Geräten (zB Fahrrad, rollenden und gleitenden Geräten
-
-Rollbrett, Inline-Skater, (zB auch mit Einrad, Snowboard).
-
-Eislaufschuhe, Ski) gewinnen.
-
-Gemeinsam handeln und dabei an Maßnahmen zur Sicherheit
-
-Sicherheit gewinnen. ergreifen. Selbst und in der
-
-Gruppe Gefahren erkennen.
+| Gemeinsam handeln und dabei an Sicherheit gewinnen. | Maßnahmen zur Sicherheit ergreifen. Selbst und in der Gruppe Gefahren erkennen. |
 
 Altersgemäße fachspezifische Kenntnisse zu Art, Aufbau und Wartung von Geräten sowie zu Gefahren bei Natursportarten erwerben.
 
@@ -9404,9 +6112,9 @@ Die vielfältigen Aufgaben von Sprache legen für den Deutschunterricht sinnvoll
 
 Mündliche Kompetenz ist eine grundlegende Voraussetzung und ein Ziel jeder Bildung. Über Gesprächserziehung ist die Entwicklung der Persönlichkeit und die Sprachhandlungskompetenz im privaten und im öffentlichen Bereich zu fördern. In diesem Zusammenhang ist es notwendig, Schülerinnen und Schüler in die unterschiedlichen Bedingungen und Prozesse mündlicher Kommunikation Einblick gewinnen und situations-, personen- und sachgerecht agieren sowie die Möglichkeiten verschiedener Gesprächs- und Redeformen ausloten zu lassen. Dabei sind neben der Mündlichkeit in der persönlichen Kommunikation auch deren mediale Vermittlungsformen zu berücksichtigen.
 
-Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen lernen, Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen zu übernehmen - vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel - auch in elektronischer Form - sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der schriftlichen Leistungsfeststellung. Ihr Einsatz bei Diktaten ist nach Maßgabe der Aufgabenstellung abzuwägen.
+Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen lernen, Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen zu übernehmen – vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel – auch in elektronischer Form – sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der schriftlichen Leistungsfeststellung. Ihr Einsatz bei Diktaten ist nach Maßgabe der Aufgabenstellung abzuwägen.
 
-An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten - sowohl emotional als auch argumentativ - zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
+An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten – sowohl emotional als auch argumentativ – zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
 
 Literarische Bildung hat den Schülerinnen und Schülern möglichst vielfältige rezeptive, analytische, produktive und kreative Zugänge zu ästhetischen Texten aller Medienformate und unterschiedlicher Kulturen zu bieten. Die Schülerinnen und Schüler sollen zur Freude am Lesen geführt werden und dabei lernen, mit Texten emotional, kognitiv und produktiv-handelnd umzugehen, eine eigenständige Interpretation und ästhetisches und kritisches Urteilsvermögen zu entwickeln und unterschiedliche Rezeptionshaltungen zu reflektieren. Die Analyse von Besonderheiten ästhetischer Texte und ihrer Entstehungsbedingungen sowie die Einordnung von Texten in den kulturellen und historischen Kontext sind anzustreben. Auszuwählen sind Texte, die repräsentativ für ihre Epoche sind, Bezüge zur Gegenwart aufweisen und das Interesse der Schülerinnen und Schüler erwecken. Die Komplexität der Texte und die Intensität ihrer Auslotung sind der pädagogischen Situation anzupassen. Der Schwerpunkt ist auf die Begegnung mit deutschsprachiger unter besonderer Berücksichtigung der österreichischen Literatur zu legen.
 
@@ -9464,7 +6172,7 @@ Sprechsituationen und Sprechanlässe
 
 - - in freien und formalisierten Situationen vorbereitet und spontan sprechen
 
-- - verschiedene sprachliche Register einschließlich der - österreichischen - Standardsprache beherrschen
+- - verschiedene sprachliche Register einschließlich der – österreichischen – Standardsprache beherrschen
 
 - - nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen
 
@@ -9790,7 +6498,7 @@ Darüber hinaus kommt dem Fremdsprachenunterricht die Aufgabe zu, einen wesentli
 
 Interkulturelle Kompetenz
 
-Durch interkulturelle Themenstellungen ist die Sensibilisierung der Schülerinnen und Schüler für die Sprachenvielfalt Europas und der Welt zu verstärken, Aufgeschlossenheit gegenüber Nachbarsprachen - bzw. gegenüber Sprachen von autochthonen Minderheiten und Arbeitsmigrantinnen und -migranten des eigenen Landes - zu fördern und insgesamt das Verständnis für andere Kulturen und Lebensweisen zu vertiefen. Die vorurteilsfreie Beleuchtung kultureller Stereotypen und Klischees, die bewusste Wahrnehmung von Gemeinsamkeiten und Verschiedenheiten sowie die kritische Auseinandersetzung mit eigenen Erfahrungen bzw. mit österreichischen Gegebenheiten sind dabei anzustreben.
+Durch interkulturelle Themenstellungen ist die Sensibilisierung der Schülerinnen und Schüler für die Sprachenvielfalt Europas und der Welt zu verstärken, Aufgeschlossenheit gegenüber Nachbarsprachen – bzw. gegenüber Sprachen von autochthonen Minderheiten und Arbeitsmigrantinnen und -migranten des eigenen Landes – zu fördern und insgesamt das Verständnis für andere Kulturen und Lebensweisen zu vertiefen. Die vorurteilsfreie Beleuchtung kultureller Stereotypen und Klischees, die bewusste Wahrnehmung von Gemeinsamkeiten und Verschiedenheiten sowie die kritische Auseinandersetzung mit eigenen Erfahrungen bzw. mit österreichischen Gegebenheiten sind dabei anzustreben.
 
 Wenn sich Schülerinnen und Schüler im Klassenverband befinden, denen Fremdsprachen als Muttersprachen bzw. als Zweitsprachen innerhalb der Familie dienen, sind deren besondere Kenntnisse und Fähigkeiten im Unterricht sowohl individuell zu fördern als auch in der Klassengemeinschaft zu nutzen.
 
@@ -9872,7 +6580,7 @@ Im Fremdsprachenunterricht ist höchstmögliche Authentizität der zum Einsatz k
 
 Fächerübergreifende Aktivitäten
 
-Grundlegende Charakteristika von Sprache und Kommunikation sind - im Sinne eines Gesamtsprachenkonzepts - in fächerübergreifender Kooperation mit anderen (klassischen und lebenden) Fremdsprachen sowie mit dem Unterrichtsgegenstand Deutsch zu behandeln.
+Grundlegende Charakteristika von Sprache und Kommunikation sind – im Sinne eines Gesamtsprachenkonzepts – in fächerübergreifender Kooperation mit anderen (klassischen und lebenden) Fremdsprachen sowie mit dem Unterrichtsgegenstand Deutsch zu behandeln.
 
 Zum Einsatz von Fremdsprachen als Arbeitssprachen in nicht-sprachenspezifischen Fächern siehe § 16 des Schulunterrichtsgesetzes.
 
@@ -9888,7 +6596,7 @@ Grammatik ist im Fremdsprachenunterricht vorrangig unter funktionalem Aspekt zu 
 
 Komplexität und Vielfalt der sprachlichen Mittel zur Bewältigung kommunikativer Aufgaben sind im Laufe der Oberstufe stetig zu intensivieren. Die entsprechenden grammatischen Strukturen sind begleitend dazu in zyklischer Progression zu erarbeiten.
 
-Bei fortschreitendem Lernzuwachs auf höheren Lernstufen ist - über das Lehr- und Lernziel der erfolgreichen Kommunikation hinaus - dem Prinzip der Sprachrichtigkeit zunehmende Bedeutung beizumessen.
+Bei fortschreitendem Lernzuwachs auf höheren Lernstufen ist – über das Lehr- und Lernziel der erfolgreichen Kommunikation hinaus – dem Prinzip der Sprachrichtigkeit zunehmende Bedeutung beizumessen.
 
 Erwerb pragmatischer Kompetenzen
 
@@ -10198,7 +6906,7 @@ Rhetorik, Propaganda, Manipulation
 
 “Religio”
 
-- - Grundzüge der Entwicklung der antik-heidnischen Religionen und des Christentums nachvollziehen und deren bis in die Gegenwart reichende, Kultur und Politik prägende Wirkung erkennen; im Sinn der Erziehung zu Toleranz sowohl die Auseinandersetzungen zwischen den Religionen (antike Religionen - Christentum - Judentum - Islam) als auch ihr Zusammenwirken verstehen
+- - Grundzüge der Entwicklung der antik-heidnischen Religionen und des Christentums nachvollziehen und deren bis in die Gegenwart reichende, Kultur und Politik prägende Wirkung erkennen; im Sinn der Erziehung zu Toleranz sowohl die Auseinandersetzungen zwischen den Religionen (antike Religionen – Christentum – Judentum – Islam) als auch ihr Zusammenwirken verstehen
 
 Fachsprachen und Fachtexte
 
@@ -10486,7 +7194,7 @@ Didaktische Grundsätze:
 
 Die Themenbereiche sind durch exemplarische Fallstudien, Quer- oder Längsschnitte, Gegenwartsbezüge und chronologische Darstellungen zu behandeln.
 
-Bei der Bearbeitung sind regionale Aspekte zu beachten: die lokale und regionale Ebene soll als nahe liegendes Erfahrungs- und Erprobungsfeld herangezogen werden. Sozialkundliche, alltagsgeschichtliche und politische Inhalte sind interdisziplinär; sie sollen verstärkt im fächerverbindenden und fächerübergreifenden Unterricht - unter Bezug auf das Unterrichtsprinzip Politische Bildung - umgesetzt werden.
+Bei der Bearbeitung sind regionale Aspekte zu beachten: die lokale und regionale Ebene soll als nahe liegendes Erfahrungs- und Erprobungsfeld herangezogen werden. Sozialkundliche, alltagsgeschichtliche und politische Inhalte sind interdisziplinär; sie sollen verstärkt im fächerverbindenden und fächerübergreifenden Unterricht – unter Bezug auf das Unterrichtsprinzip Politische Bildung – umgesetzt werden.
 
 Breiter Raum ist dem Dialog zu geben. Was in Wissenschaft und Politik kontrovers ist, ist auch im Unterricht kontrovers darzustellen. Unterschiedliche Standpunkte, verschiedene Optionen und Alternativen sind sichtbar zu machen und zu erörtern. Lehrerinnen und Lehrer haben den Schülerinnen und Schülern ausreichend Platz zu lassen für gegensätzliche Meinungen, für die auch Argumente und Materialien eingebracht werden sollen. Unterschiedliche Ansichten und Auffassungen dürfen nicht zu Diskreditierungen führen; kritisch abwägende Distanzen zu persönlichen Stellungnahmen sollen möglich sein. Auf diese Weise ist ein wichtiges Anliegen des Unterrichts, die Schülerinnen und Schüler zu selbstständigem Urteil, zur Kritikfähigkeit und zur politischen Mündigkeit zu führen, umzusetzen.
 
@@ -10518,7 +7226,7 @@ Von der griechisch-römischen Antike bis zum Ende des Mittelalters
 
   - - Expansion und Migration und deren soziokulturelle Auswirkungen (griechische und römische Expansionen; Barbarei; Völkerwanderungen; Zerfall des Römischen Reiches)
 
-  - - die Entwicklung des Rechts im Spannungsfeld von Herrschaft und Zusammenleben (Formen und Modelle der politischen Beteiligung - Gegenüberstellung mit gegenwärtigen Demokratiemodellen;
+  - - die Entwicklung des Rechts im Spannungsfeld von Herrschaft und Zusammenleben (Formen und Modelle der politischen Beteiligung – Gegenüberstellung mit gegenwärtigen Demokratiemodellen;
 
 Ständegesellschaft; Frauen und Männer im jeweiligen System;
 
@@ -10570,7 +7278,7 @@ Demokratisierungswellen; Friedens- und Anti-Atom-Bewegung;
 
 Neokonservativismus, Neoliberalismus)
 
-- - politisches Alltagsverständnis - die verschiedenen Dimensionen und Ebenen von Politik, Formen und Grundwerte der Demokratie und der Menschenrechte, Motivationen und Möglichkeiten politischer Beteiligungs-, Entscheidungs- und Konfliktlösungsprozesse
+- - politisches Alltagsverständnis – die verschiedenen Dimensionen und Ebenen von Politik, Formen und Grundwerte der Demokratie und der Menschenrechte, Motivationen und Möglichkeiten politischer Beteiligungs-, Entscheidungs- und Konfliktlösungsprozesse
 
   - 8. Klasse:
 
@@ -10606,7 +7314,7 @@ Neben diesen allgemeinen Bildungsaufgaben zielt der Unterricht aus Geographie un
 
 Methodenkompetenz
 
-- - geographisch - wirtschaftskundliche Informationen mit Hilfe bewährter und auch mit dem Einsatz computergestützter Verfahren gewinnen, analysieren und zielgruppenorientiert darstellen können
+- - geographisch – wirtschaftskundliche Informationen mit Hilfe bewährter und auch mit dem Einsatz computergestützter Verfahren gewinnen, analysieren und zielgruppenorientiert darstellen können
 
 - - Nutzung und Auswertung topographischer und thematischer Karten sowie von Weltraumbildern
 
@@ -10668,7 +7376,7 @@ Die im Abschnitt Lehrstoff formulierten Lernziele und Themenbereiche umschreiben
 
 Aus den Zielstellungen haben die Lehrerinnen und Lehrer die Lerninhalte eigenverantwortlich und begründet abzuleiten. Dabei sind folgende Kriterien zu beachten: die Schüler- und Klassensituation, der aktuelle Bezug, die exemplarische Bedeutung, die Transferfähigkeit, die fächerübergreifenden Aspekte.
 
-Die Themen sind einheitlich für alle Schulstufen durchstrukturiert. Das jeweils erste Thema bietet einen allgemeinen Einstieg in die Problematik der Raumstrukturierung. Es folgen Themen die den Kompetenzbereichen Umwelt - Wirtschaft - Gesellschaft zugeordnet werden können.
+Die Themen sind einheitlich für alle Schulstufen durchstrukturiert. Das jeweils erste Thema bietet einen allgemeinen Einstieg in die Problematik der Raumstrukturierung. Es folgen Themen die den Kompetenzbereichen Umwelt – Wirtschaft – Gesellschaft zugeordnet werden können.
 
 Im jeweils letzten Einzelthema und in den Themen der 8. Klasse wird verstärkt die Synthesekompetenz, beim letzten Einzelthema in der 7. Klasse verstärkt Berufsorientierung eingefordert.
 
@@ -10712,7 +7420,7 @@ Nutzungskonflikte an regionalen Beispielen
 
 - - Erfassen, wie sich Naturereignisse aufgrund des sozialen und ökonomischen Gefüges unterschiedlich auswirken
 
-Vielfalt und Einheit - Das neue Europa
+Vielfalt und Einheit – Das neue Europa
 
 Raumbegriff und Strukturierung Europas
 
@@ -10720,7 +7428,7 @@ Raumbegriff und Strukturierung Europas
 
 - - die wichtigsten räumlichen und ökonomischen Auswirkungen des Integrationsprozesses der Europäischen Union kennen
 
-Produktionsgebiete im Wandel - Außerwert- und Inwertsetzung als sozioökonomische Problemstellungen
+Produktionsgebiete im Wandel – Außerwert- und Inwertsetzung als sozioökonomische Problemstellungen
 
 - - die Abhängigkeit landwirtschaftlicher Nutzung vom Naturraumpotential und den agrarsozialen Verhältnissen erkennen
 
@@ -10748,7 +7456,7 @@ Regionale Entwicklungspfade im Vergleich
 
 Die kursiv gesetzten Lernziele stellen die verbindlichen zusätzlichen Bereiche des Wirtschaftskundlichen Realgymnasiums dar.
 
-Österreich - Raum - Gesellschaft - Wirtschaft
+Österreich – Raum – Gesellschaft – Wirtschaft
 
 Veränderungen der geopolitischen Lage Österreichs
 
@@ -10774,7 +7482,7 @@ Demographische Entwicklung und gesellschaftspolitische Implikationen
 
 - - die gesellschaftspolitischen Herausforderungen einer alternden und multikulturellen Gesellschaft erfassen
 
-Gesamtwirtschaftliche Leistungen und Probleme - Wirtschafts- und Sozialpolitik
+Gesamtwirtschaftliche Leistungen und Probleme – Wirtschafts- und Sozialpolitik
 
 - - aus dem Magischen Vieleck Zielkonflikte der Wirtschaftspolitik ableiten und unterschiedliche Positionen formulieren
 
@@ -10796,7 +7504,7 @@ Wirtschaftsstandort Österreich
 
 Unternehmen und Berufsorientierung
 
-- - von der Produkt- oder Geschäftsidee zum eigenen Unternehmen - ein fiktives Unternehmen gründen
+- - von der Produkt- oder Geschäftsidee zum eigenen Unternehmen – ein fiktives Unternehmen gründen
 
 - - die Einnahmen- und Ausgabenrechnung bei Unternehmen und privaten Haushalten in ihren Grundprinzipien verstehen
 
@@ -10814,9 +7522,9 @@ Unternehmen und Berufsorientierung
 
 Die kursiv gesetzten Lernziele stellen die verbindlichen zusätzlichen Bereiche des Wirtschaftskundlichen Realgymnasiums dar.
 
-Lokal -regional - global: Vernetzungen - Wahrnehmungen - Konflikte
+Lokal -regional – global: Vernetzungen – Wahrnehmungen – Konflikte
 
-Globalisierung - Chancen und Gefahren
+Globalisierung – Chancen und Gefahren
 
 - - die Prozesse der Globalisierung und ihre unterschiedlichen Interpretationen erkennen und bewerten
 
@@ -10882,17 +7590,17 @@ Sie äußern sich in der Fähigkeit, mathematische Begriffe mit adäquaten Grund
 
 Kompetenzen, die sich auf mathematische Fertigkeiten und Fähigkeiten beziehen, äußern sich im Ausführen der folgenden mathematischen Aktivitäten:
 
-- - Darstellend - interpretierendes Arbeiten umfasst alle Aktivitäten, die mit der Übersetzung von Situationen, Zuständen und Prozessen aus der Alltagssprache in die Sprache der Mathematik und zurück zu tun haben; auch der innermathematische Wechsel von Darstellungsformen gehört zu diesen Aktivitäten
+- - Darstellend – interpretierendes Arbeiten umfasst alle Aktivitäten, die mit der Übersetzung von Situationen, Zuständen und Prozessen aus der Alltagssprache in die Sprache der Mathematik und zurück zu tun haben; auch der innermathematische Wechsel von Darstellungsformen gehört zu diesen Aktivitäten
 
-- - Formal - operatives Arbeiten umfasst alle Aktivitäten, die auf Kalkülen bzw. Algorithmen beruhen, also das Anwenden von Verfahren, Rechenmethoden oder Techniken
+- - Formal – operatives Arbeiten umfasst alle Aktivitäten, die auf Kalkülen bzw. Algorithmen beruhen, also das Anwenden von Verfahren, Rechenmethoden oder Techniken
 
-- - Experimentell - heuristisches Arbeiten umfasst alle Aktivitäten, die etwa mit zielgerichtetem Suchen nach Gesetzmäßigkeiten, mit Variation von Parametern oder dem Aufstellen von induktiv gewonnenen Vermutungen zu tun haben; auch das Ausführen von Simulationen, das Untersuchen von Grenz- und Spezialfällen sowie das Übergehen zu Verallgemeinerungen gehören in der experimentellen Phase zu diesen Aktivitäten
+- - Experimentell – heuristisches Arbeiten umfasst alle Aktivitäten, die etwa mit zielgerichtetem Suchen nach Gesetzmäßigkeiten, mit Variation von Parametern oder dem Aufstellen von induktiv gewonnenen Vermutungen zu tun haben; auch das Ausführen von Simulationen, das Untersuchen von Grenz- und Spezialfällen sowie das Übergehen zu Verallgemeinerungen gehören in der experimentellen Phase zu diesen Aktivitäten
 
-- - Kritisch - argumentatives Arbeiten umfasst alle Aktivitäten, die mit Argumentieren, Hinterfragen, Ausloten von Grenzen und Begründen zu tun haben; das Beweisen heuristisch gewonnener Vermutungen ist ein Schwerpunkt dieses Tätigkeitsbereichs
+- - Kritisch – argumentatives Arbeiten umfasst alle Aktivitäten, die mit Argumentieren, Hinterfragen, Ausloten von Grenzen und Begründen zu tun haben; das Beweisen heuristisch gewonnener Vermutungen ist ein Schwerpunkt dieses Tätigkeitsbereichs
 
 Aspekte der Mathematik
 
-Schöpferisch - kreativer Aspekt:
+Schöpferisch – kreativer Aspekt:
 
 Mathematik ist eine Schulung des Denkens, in der Arbeitstechniken vermittelt, Strategien aufgebaut, Phantasie angeregt und Kreativität gefördert werden
 
@@ -10910,9 +7618,9 @@ Mathematik ist ein nützliches Werkzeug und Methodenreservoir für viele Diszipl
 
 Autonomer Aspekt:
 
-Mathematische Gegenstände und Sachverhalte bilden als geistige Schöpfungen eine deduktiv geordnete Welt eigener Art, in der Aussagen - von festgelegten Prämissen ausgehend - stringent abgeleitet werden können; Mathematik befähigt damit, dem eigenen Denken mehr zu vertrauen als fremden Meinungsmachern und fördert so den demokratischen Prozess
+Mathematische Gegenstände und Sachverhalte bilden als geistige Schöpfungen eine deduktiv geordnete Welt eigener Art, in der Aussagen – von festgelegten Prämissen ausgehend – stringent abgeleitet werden können; Mathematik befähigt damit, dem eigenen Denken mehr zu vertrauen als fremden Meinungsmachern und fördert so den demokratischen Prozess
 
-Kulturell - historischer Aspekt:
+Kulturell – historischer Aspekt:
 
 Die maßgebliche Rolle mathematischer Erkenntnisse und Leistungen in der Entwicklung des europäischen Kultur- und Geisteslebens macht Mathematik zu einem unverzichtbaren Bestandteil der Allgemeinbildung
 
@@ -10948,7 +7656,7 @@ Im Mathematikunterricht soll verständnisvolles Lernen als individueller, aktive
 
 Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen.
 
-Im Sinne der Methodenvielfalt ist bei jedem der folgenden Grundsätze eine Bandbreite der Umsetzung angegeben, innerhalb der eine konkrete Realisierung - angepasst an die jeweilige Unterrichtssituation - zu erfolgen hat. Wenn von minimaler und maximaler Realisierung die Rede ist, ist dies nicht im Sinne einer Wertung zu verstehen.
+Im Sinne der Methodenvielfalt ist bei jedem der folgenden Grundsätze eine Bandbreite der Umsetzung angegeben, innerhalb der eine konkrete Realisierung – angepasst an die jeweilige Unterrichtssituation – zu erfolgen hat. Wenn von minimaler und maximaler Realisierung die Rede ist, ist dies nicht im Sinne einer Wertung zu verstehen.
 
 Lernen in anwendungsorientierten Kontexten Anwendungsorientierte Kontexte verdeutlichen die Nützlichkeit der Mathematik in verschiedenen Lebensbereichen und motivieren so dazu, neues Wissen und neue Fähigkeiten zu erwerben. Vernetzungen der Inhalte innerhalb der Mathematik und durch geeignete fächerübergreifende Unterrichtssequenzen sind anzustreben. Die minimale Realisierung besteht in der Thematisierung mathematischer Anwendungen bei ausgewählten Inhalten, die maximale Realisierung in der ständigen Einbeziehung anwendungsorientierter Aufgaben- und Problemstellungen zusammen mit einer Reflexion des jeweiligen Modellbildungsprozesses hinsichtlich seiner Vorteile und seiner Grenzen.
 
@@ -10966,7 +7674,7 @@ Einzelne Inhalte und Probleme sind aus verschiedenen Blickwinkeln zu sehen und a
 
 Lernen mit instruktionaler Unterstützung
 
-Lernen ohne instruktionale Unterstützung ist in der Regel - insbesondere in Mathematik - ineffektiv und führt leicht zur Überforderung. Lehrerinnen und Lehrer müssen Schülerinnen und Schüler anleiten und insbesondere bei Problemen gezielt unterstützen. Die minimale Realisierung besteht in der Bereitstellung von schüleradäquaten Lernumgebungen und Lernangeboten, die maximale Realisierung in Differenzierungsmaßnahmen, durch die individuelle Begabungen, Fähigkeiten, Neigungen, Bedürfnisse und Interessen gefördert werden.
+Lernen ohne instruktionale Unterstützung ist in der Regel – insbesondere in Mathematik – ineffektiv und führt leicht zur Überforderung. Lehrerinnen und Lehrer müssen Schülerinnen und Schüler anleiten und insbesondere bei Problemen gezielt unterstützen. Die minimale Realisierung besteht in der Bereitstellung von schüleradäquaten Lernumgebungen und Lernangeboten, die maximale Realisierung in Differenzierungsmaßnahmen, durch die individuelle Begabungen, Fähigkeiten, Neigungen, Bedürfnisse und Interessen gefördert werden.
 
 Lernen mit medialer Unterstützung
 
@@ -11192,9 +7900,9 @@ Der Unterrichtsgegenstand Biologie und Umweltkunde sieht in der Oberstufe die Be
 
 Der Biologie- und Umweltkundeunterricht hat, aufbauend auf dem Wissen und den Kompetenzen, die die Schülerinnen und Schüler in der Unterstufe erworben haben, folgende Ziele:
 
-Die Schülerinnen und Schüler sollen - im Sinne biologischer Grundbildung - zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten in lebenden Systemen sehen lernen und damit Grundzüge eines biologischen bzw. naturwissenschaftlichen Weltverständnisses erwerben.
+Die Schülerinnen und Schüler sollen – im Sinne biologischer Grundbildung – zentrale biologische Erkenntnisse gewinnen, Prinzipien, Zusammenhänge, Kreisläufe und Abhängigkeiten in lebenden Systemen sehen lernen und damit Grundzüge eines biologischen bzw. naturwissenschaftlichen Weltverständnisses erwerben.
 
-Die Schülerinnen und Schüler sollen Einblicke in ausgewählte Forschungsschwerpunkte der modernen Biowissenschaften erhalten und damit auch Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben. Sie sollen - auch im Sinne einer Studienvorbereitung für naturwissenschaftliche Fachrichtungen - verstehen, welche Aussagekraft biologische bzw. naturwissenschaftliche Experimente besitzen und wo deren Grenzen liegen.
+Die Schülerinnen und Schüler sollen Einblicke in ausgewählte Forschungsschwerpunkte der modernen Biowissenschaften erhalten und damit auch Verständnis für biologische bzw. naturwissenschaftliche Denk- und Arbeitsweisen erwerben. Sie sollen – auch im Sinne einer Studienvorbereitung für naturwissenschaftliche Fachrichtungen – verstehen, welche Aussagekraft biologische bzw. naturwissenschaftliche Experimente besitzen und wo deren Grenzen liegen.
 
 Die Schülerinnen und Schüler sollen ihr Verständnis und die Wahrnehmung für den eigenen Körper vertiefen und damit zu einem verantwortungsvollen Umgang mit sich selbst und anderen befähigt werden (Akzeptanz des eigenen Körpers, der eigenen Sexualität; Gesundheitsförderung, Suchtprophylaxe, Umgang mit behinderten Menschen, Humangenetik).
 
@@ -11214,7 +7922,7 @@ Beiträge zu den Bildungsbereichen:
 
 Mensch und Gesellschaft:
 
-Menschen als biologische und soziale Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen, Arbeitswelt, Gestaltung von Freizeit, Friedenserziehung; Verhältnis Mensch - Natur, Ökologie - Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse, lebenslanges Lernen
+Menschen als biologische und soziale Wesen, Sexualität/Partnerschaft/Familie, Gesundheit/Krankheit als biologisches und soziales Phänomen, Arbeitswelt, Gestaltung von Freizeit, Friedenserziehung; Verhältnis Mensch – Natur, Ökologie – Ökonomie, Energie, Nachhaltigkeit; Anwendung biologischer Erkenntnisse, lebenslanges Lernen
 
 Natur und Technik:
 
@@ -11336,7 +8044,7 @@ Einblick in die Stellung der Erde im Weltall, Wissen um Aufbau und Struktur der 
 
 Ökologie und Umwelt
 
-Vertiefung und Erweiterung des Wissens über Ökosysteme (Stoff- und Energiekreisläufe, Umweltfaktoren, Sukzession, Konvergenzerscheinungen); Umweltprobleme und deren Ursachen am Beispiel Klimawandel diskutieren und Lösungsmöglichkeiten im Sinne einer nachhaltigen Entwicklung aufzeigen; Einblick in das Spannungsfeld Ökologie - Ökonomie
+Vertiefung und Erweiterung des Wissens über Ökosysteme (Stoff- und Energiekreisläufe, Umweltfaktoren, Sukzession, Konvergenzerscheinungen); Umweltprobleme und deren Ursachen am Beispiel Klimawandel diskutieren und Lösungsmöglichkeiten im Sinne einer nachhaltigen Entwicklung aufzeigen; Einblick in das Spannungsfeld Ökologie – Ökonomie
 
 - 7. Klasse (nur am Realgymnasium und Oberstufenrealgymnasium mit
 
@@ -11852,11 +8560,11 @@ Ausgehend von bekannten räumlichen Objekten aus der Vorstellungswelt der Schül
 
 Dreidimensionale Objekte sind hinsichtlich ihrer Formen, Strukturen und geometrischen Gesetzmäßigkeiten zu analysieren und durch die zur Festlegung notwendigen Parameter zu beschreiben. Dies bildet die Grundlage für die konstruktive Erfassung und die 3D-Modellierung von Raumobjekten.
 
-Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn die Lösungsstrategien anhand der räumlichen Gegebenheiten - nach Möglichkeit am Originalobjekt oder an einem Modell - entwickelt werden. Durch die Beschäftigung mit raumgeometrischen Aufgaben ist die algorithmische Denk- und Problemlösefähigkeit zu fördern. Zur Stützung der Raumanschauung sind axonometrische Risse und Handskizzen zu verwenden.
+Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn die Lösungsstrategien anhand der räumlichen Gegebenheiten – nach Möglichkeit am Originalobjekt oder an einem Modell – entwickelt werden. Durch die Beschäftigung mit raumgeometrischen Aufgaben ist die algorithmische Denk- und Problemlösefähigkeit zu fördern. Zur Stützung der Raumanschauung sind axonometrische Risse und Handskizzen zu verwenden.
 
 Freihandzeichnungen haben den gesamten Unterricht zu begleiten. Dabei ist auf das Einhalten der Proportionen und der geometrischen Abbildungsregeln zu achten. Das computerunterstützte Modellieren von Raumobjekten ist durch die Anfertigung geometrisch richtiger Handskizzen vorzubereiten.
 
-Bei Konstruktionen in den Hauptrissen ist ein dazu paralleles Arbeiten in einem axonometrischen Bild anzustreben. Das Erarbeiten der Grundprinzipien räumlicher Konstruktionen ist in einfachster Aufstellung durchzuführen - die Umsetzung in aufwändigen Projekten ist mit Unterstützung geeigneter 3D-CAD-Software durchzuführen.
+Bei Konstruktionen in den Hauptrissen ist ein dazu paralleles Arbeiten in einem axonometrischen Bild anzustreben. Das Erarbeiten der Grundprinzipien räumlicher Konstruktionen ist in einfachster Aufstellung durchzuführen – die Umsetzung in aufwändigen Projekten ist mit Unterstützung geeigneter 3D-CAD-Software durchzuführen.
 
 Bei der Lösung der Aufgaben und Beispiele ist auf eine ausgewogene Aufteilung klassisch-konstruktiver und computerunterstützter Methoden zu achten. Strukturiertes Dokumentieren der wesentlichen Arbeitsschritte unterstützt den Transfer von Informationen.
 
@@ -11962,7 +8670,7 @@ Die Verantwortlichkeit des Menschen für seine Lebensumwelten und Möglichkeiten
 
 Gesundheit und Bewegung:
 
-Der gesundheitsbezogene Bereich ist in Haushaltsökonomie und Ernährung als wichtiger Schwerpunkt evident. Gesundheitsverhalten und - im Sinne einer selbstverantwortlichen Gestaltung - Gesundheitskompetenz stehen im Mittelpunkt: Erhaltung von Gesundheit und Leistungsfähigkeit; Ernährung bei besonderen Anforderungen;
+Der gesundheitsbezogene Bereich ist in Haushaltsökonomie und Ernährung als wichtiger Schwerpunkt evident. Gesundheitsverhalten und – im Sinne einer selbstverantwortlichen Gestaltung – Gesundheitskompetenz stehen im Mittelpunkt: Erhaltung von Gesundheit und Leistungsfähigkeit; Ernährung bei besonderen Anforderungen;
 
 praktische Anwendung von ernährungsphysiologischen Erkenntnissen;
 
@@ -12102,7 +8810,7 @@ Lehrerinnen und Lehrer haben zur Förderung einer toleranten Grundhaltung auch i
 
 Bei der Organisation des Lernprozesses ist auf eine Vielfalt der Methoden zu achten. Grundsätzlich sind Schülerinnen und Schüler in ihrer Selbsttätigkeit und Eigenverantwortung durch offene, selbst organisierte Lernformen unter Einbeziehung verschiedener Medien und Informationstechnologien zu stärken. Geeignete Umsetzungsmöglichkeiten sind beispielsweise selbstständiges Strukturieren von Arbeitsphasen, Recherche, Planung und Durchführung von Experimenten sowie Interviews und deren Auswertung. Dies soll zur Erweiterung in Kompetenzen wie Teamarbeit und Präsentationstechnik beitragen. Weiters ist die umfassende Kommunikationsfähigkeit der Schülerinnen und Schüler durch das sokratische Gespräch, das Üben des logisch richtigen Argumentierens und das Training des aktiven Zuhörens zu fördern. Die Schülerinnen und Schüler sind zur selbstständigen exemplarischen Lektüre von Originaltexten zu ermutigen. Zur Festigung von Lernprozessen eignen sich das Verfassen von Exzerpten und Protokollen, das Führen eines psychologischen oder philosophischen Tagebuchs und Reflexionsphasen mit Rückmeldungen zur Gruppensituation.
 
-Zur Förderung des kreativen Potentials sind - im Sinne der Methodenvielfalt - Rollenspiele, Fantasiereisen, Gedankenexperimente, Zeichnungen und andere künstlerische Darstellungen, meditative Betrachtungen von Kunstwerken, Arbeiten mit audio-visuellen Impulsen und den Informationstechnologien einzusetzen.
+Zur Förderung des kreativen Potentials sind – im Sinne der Methodenvielfalt – Rollenspiele, Fantasiereisen, Gedankenexperimente, Zeichnungen und andere künstlerische Darstellungen, meditative Betrachtungen von Kunstwerken, Arbeiten mit audio-visuellen Impulsen und den Informationstechnologien einzusetzen.
 
 Je nach Möglichkeit ist ein Bezug zur Lebenswelt durch Einladen von Fachleuten, durch Besuche außerschulischer Institutionen usw. herzustellen. Dabei sind psychologische und philosophische Fragestellungen im Kontext zu anderen Wissenschaften und Lebensbereichen zu erörtern.
 
@@ -12338,7 +9046,7 @@ Musikrezeption: Bewusstes Hören bildet die Grundlage für ein ganzheitliches Er
 
 Die drei Lehrplanbereiche sind immer im Zusammenhang zu sehen und sind, dem jeweiligen Lernziel entsprechend, zu vernetzen. Dabei sind fächerverbindende, interdisziplinäre und interkulturelle Aspekte zu berücksichtigen. Schulische und außerschulische Projekte und Veranstaltungen sollen die Schülerinnen und Schüler zu künstlerischer Tätigkeit anregen, Gemeinschaftserlebnisse fördern und über den schulischen Rahmen hinaus öffentlichkeitswirksam sein. Besonderes Augenmerk ist dabei auf die Zusammenarbeit mit regionalen Kulturinstitutionen zu legen. Die Begegnung mit Ausdrucksformen anderer Kulturen soll zu Respekt und kritischem Verständnis führen.
 
-Die Zugänge zur Musik sollen entsprechend dem geistigen und körperlichen Entwicklungsstand der Schülerinnen und Schüler auditiv, visuell, kinästhetisch und emotional vermittelt werden. Dabei sind durch gezielte Kombination unterschiedlicher Lernzugänge die einzelnen Lernebenen Kennen lernen - Erfahren und Erleben - Erlernen, Erarbeiten und Üben - Wissen und Anwenden zielorientiert einzusetzen. Dem Lernziel entsprechende Unterrichtsformen sind anzuwenden.
+Die Zugänge zur Musik sollen entsprechend dem geistigen und körperlichen Entwicklungsstand der Schülerinnen und Schüler auditiv, visuell, kinästhetisch und emotional vermittelt werden. Dabei sind durch gezielte Kombination unterschiedlicher Lernzugänge die einzelnen Lernebenen Kennen lernen – Erfahren und Erleben – Erlernen, Erarbeiten und Üben – Wissen und Anwenden zielorientiert einzusetzen. Dem Lernziel entsprechende Unterrichtsformen sind anzuwenden.
 
 In allen drei Lehrplanbereichen sind neue Technologien adäquat einzusetzen und zur Unterstützung individueller Lernprozesse zu nutzen. Unterschiedliche Interaktionsmöglichkeiten sind durch die multimediale Aufbereitung und Rezeption von Musik sowie den Einsatz von Medien beim aktiven Musizieren zu ermöglichen.
 
@@ -12480,7 +9188,7 @@ Die für die Unterstufe formulierte Bildungsaufgabe dient auch als Grundlage fü
 
 - - vielfältige Methoden und Strategien für Problemlösungen erschließen und dazu befähigen, innovativ zu denken und zu handeln
 
-- - durch die strukturierte Beschäftigung mit der eigenen Persönlichkeit einen wesentlichen Beitrag zur Identitätsfindung leisten und durch die Entwicklung und Pflege der individuellen schöpferischen Ressourcen - in Form eines kontinuierlichen, lebensbegleitenden Prozesses - kreative und emotionale Intelligenz ausbilden
+- - durch die strukturierte Beschäftigung mit der eigenen Persönlichkeit einen wesentlichen Beitrag zur Identitätsfindung leisten und durch die Entwicklung und Pflege der individuellen schöpferischen Ressourcen – in Form eines kontinuierlichen, lebensbegleitenden Prozesses – kreative und emotionale Intelligenz ausbilden
 
 - - neben der fachspezifischen Sach- und Methodenkompetenz auch zur Entwicklung von Selbst- und Sozialkompetenz beitragen (Selbsterfahrung, Zielstrebigkeit, Engagement, Selbstorganisation, Flexibilität, Kommunikationsfähigkeit, Reflexionsbereitschaft, Kritik- und Konfliktfähigkeit, Fähigkeit und Bereitschaft zu Initiative und Kooperation und zur Übernahme von sozialer Verantwortung) und zu emanzipatorischem, solidarischem und verantwortungsbewusstem Handeln führen
 
@@ -13082,7 +9790,7 @@ Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eig
 
 Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
 
-Der Schwerpunkt ist auf das praktische Arbeiten zu legen. Neben der angeleiteten Durchführung von Untersuchungen, Experimenten und Synthesen ist mit zunehmender Erfahrung der Schülerinnen und Schüler vermehrt Gelegenheit zu bieten, durch die Notwendigkeit des kombinierten Einsatzes von bereits erworbenen Kenntnissen und Fertigkeiten den eigenen Kompetenzzuwachs zu erfahren. Arbeiten mit fremdsprachigen Unterlagen und weitgehend selbst organisiertes Planen, Durchführen und Auswerten von praktischen Arbeiten ist - auch im Hinblick auf eine eventuelle Fachbereichsarbeit - anzustreben (“Forschungsprojekt”).
+Der Schwerpunkt ist auf das praktische Arbeiten zu legen. Neben der angeleiteten Durchführung von Untersuchungen, Experimenten und Synthesen ist mit zunehmender Erfahrung der Schülerinnen und Schüler vermehrt Gelegenheit zu bieten, durch die Notwendigkeit des kombinierten Einsatzes von bereits erworbenen Kenntnissen und Fertigkeiten den eigenen Kompetenzzuwachs zu erfahren. Arbeiten mit fremdsprachigen Unterlagen und weitgehend selbst organisiertes Planen, Durchführen und Auswerten von praktischen Arbeiten ist – auch im Hinblick auf eine eventuelle Fachbereichsarbeit – anzustreben (“Forschungsprojekt”).
 
 Damit sollen günstige Ausgangsbedingungen für ein fachbezogenes Universitätsstudium geschaffen werden.
 
@@ -13090,7 +9798,7 @@ Lehrstoff:
 
 Wie Lehrplan des Pflichtgegenstandes Chemie.
 
-Darüber hinaus sollen die Schülerinnen und Schüler bei allen praktischen Arbeiten mit Chemikalien und Geräten elaboriert und sicher - entsprechend den Sicherheitsrichtlinien - umgehen, mit in der Schule zur Verfügung stehenden experimentellen Methoden Daten generieren, dokumentieren, interpretieren und präsentieren können.
+Darüber hinaus sollen die Schülerinnen und Schüler bei allen praktischen Arbeiten mit Chemikalien und Geräten elaboriert und sicher – entsprechend den Sicherheitsrichtlinien – umgehen, mit in der Schule zur Verfügung stehenden experimentellen Methoden Daten generieren, dokumentieren, interpretieren und präsentieren können.
 
 PHYSIK
 
@@ -13252,7 +9960,7 @@ Lehrstoff:
 
 Kernbereich:
 
-Im Folgenden werden die Lernziele der Berufsorientierung angeführt - sie sind jedenfalls zu gewährleisten. Die aufgezählten Themenbereiche zeigen einen Weg zur Umsetzung.
+Im Folgenden werden die Lernziele der Berufsorientierung angeführt – sie sind jedenfalls zu gewährleisten. Die aufgezählten Themenbereiche zeigen einen Weg zur Umsetzung.
 
 Die Berufsorientierung soll dazu führen, dass die Schülerinnen und Schüler
 
@@ -13278,7 +9986,7 @@ eigene und die Erfahrung anderer mit Arbeit (3. und 4. Klasse);
 
 Vergleich von Arbeit in verschiedenen Lebens- und Wirtschaftsräumen; Weltwirtschaft und globale Entwicklungen, volkswirtschaftliche Zusammenhänge (Lohn- und Preisentwicklung, Wirtschafts- und Sozialpolitik), europäische Entwicklungen (4. Klasse);
 
-die vielfältigen Formen von Arbeit, zB: unbezahlte Arbeit (Hausarbeit, Arbeit für Gemeinschaft und Familie, informeller Sektor) - Erwerbsarbeit, selbstbestimmte Arbeit - fremdbestimmte Arbeit (3. Klasse);
+die vielfältigen Formen von Arbeit, zB: unbezahlte Arbeit (Hausarbeit, Arbeit für Gemeinschaft und Familie, informeller Sektor) – Erwerbsarbeit, selbstbestimmte Arbeit – fremdbestimmte Arbeit (3. Klasse);
 
 Arbeit und Gesundheit, Arbeitsbedingungen und Gesundheitssicherung (4. Klasse).
 
@@ -13308,7 +10016,7 @@ Veränderungen und Weiterentwicklung von Arbeit und Berufen unter historischen, 
 
 Auswirkungen neuer Technologien auf die verschiedenen Berufs- und Lebensbereiche im Zusammenhang mit Arbeit erforschen (3. Klasse);
 
-Arbeitslosigkeit als strukturelles Phänomen - mögliche persönliche Strategien und Fördermaßnahmen am Arbeitsmarkt (4. Klasse);
+Arbeitslosigkeit als strukturelles Phänomen – mögliche persönliche Strategien und Fördermaßnahmen am Arbeitsmarkt (4. Klasse);
 
 Interessenvertretungen und Grundlagen des Arbeits- und Sozialrechts (4. Klasse);
 
@@ -13400,7 +10108,7 @@ Im Folgenden werden die grundsätzlichen Zielstellungen der in Frage kommenden U
 
 Spezielle Interessen- und Begabungsförderung:
 
-Anlass- und bedarfsorientiert sind - entsprechend den Interessen und Begabungen der Schülerinnen und Schüler - Schwerpunkte aus folgenden Zielstellungen zu wählen:
+Anlass- und bedarfsorientiert sind – entsprechend den Interessen und Begabungen der Schülerinnen und Schüler – Schwerpunkte aus folgenden Zielstellungen zu wählen:
 
 Die Schülerinnen und Schüler sollen ihre grundlegenden kommunikativen und kreativen Fähigkeiten erproben und erweitern und dabei die vielfältigen Möglichkeiten der persönlichen Ausdrucksfähigkeit entdecken.
 
@@ -13506,7 +10214,7 @@ Da die Beherrschung der Muttersprache die Basis für den Erwerb von Fremdsprache
 
 Inhaltliches Reproduzieren von verschiedenen Textsorten in der Muttersprache sowie in Deutsch (schriftlich wie mündlich) sind geeignet, für Interferenzen zu sensibilisieren und sie schließlich zu vermeiden.
 
-Die Vermittlung eines grundlegenden philosophischen Rüstzeugs - Einführung in die Verwendung von Wörterbüchern, morphologischen Tabellen und Nachschlagewerken - bereits vom Beginn des muttersprachlichen Unterrichts an ist geeignet, die Selbstständigkeit und Sicherheit vor allem bei schriftlichen Arbeiten und beim (inhaltsbezogenen) Lesen zu fördern.
+Die Vermittlung eines grundlegenden philosophischen Rüstzeugs – Einführung in die Verwendung von Wörterbüchern, morphologischen Tabellen und Nachschlagewerken – bereits vom Beginn des muttersprachlichen Unterrichts an ist geeignet, die Selbstständigkeit und Sicherheit vor allem bei schriftlichen Arbeiten und beim (inhaltsbezogenen) Lesen zu fördern.
 
 Lehrstoff:
 
