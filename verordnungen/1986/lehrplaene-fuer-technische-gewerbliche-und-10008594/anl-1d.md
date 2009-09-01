@@ -1,232 +1,144 @@
-Anlage 1D
+### Anlage 1D
 
-HOTELFACHSCHULE
+### HOTELFACHSCHULE
 
-Stundentafel *1)
+### STUNDENTAFEL1
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+| (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände) |
 
-Unterrichtsgegenstände)
+| Wochenstunden | Lehrver-pflichtungs- |
 
-____________________________________________________________________
+| A. Pflichtgegenstände | pflich- |
 
-Wochenstunden Lehrver-
+| Klasse | Summe | tungs- |
 
-A. Pflichtgegenstände pflich-
+| 1 | 2. | 3. | gruppe |
 
-Klasse Summe tungs-
+| A.1. | Stammbereich |
 
-1. 2. 3. gruppe
+| 1. | Religion | 2 | 2 | 2 | 6 | (III) |
 
-____________________________________________________________________
+| 2. | Sprache und Kommunikation: |
 
-A.1. Stammbereich
+| 2.1 Englisch | 3 | 3 | 3 | 9 | (I) |
 
-1. Religion 2 2 2 6 (III)
+| 2.2 Informations- und Officemanagement2 | 2 | 2 | – | 4 | III |
 
-2. Sprache und Kommunikation:
+| 2.3 Angewandte Informatik | – | – | 2 | 2 | I |
 
-2.1. Englisch 3 3 3 9 (I)
+| 2.4 Kommunikation und Präsentation3 | – | 1 | – | 1 | III |
 
-2.2. Informations- und
+| 3. | Allgemeinbildung: |
 
-Officemanagement *2) 2 2 - 4 III
+| 3.1 Deutsch | 3 | 3 | 2 | 8 | (I) |
 
-2.3. Angewandte Informatik - - 2 2 I
+| 3.2 Geschichte und Kultur | – | 3 | 3 | III |
 
-2.4. Kommunikation und
+| 3.3 Biologie und Ökologie | 2 | – | 2 | III |
 
-Präsentation *3) - 1 - 1 III
+| 4. | Tourismus, Wirtschaft und Recht: |
 
-3. Allgemeinbildung:
+| 4.1 Tourismusgeografie | – | – | 3 | 3 | III |
 
-3.1. Deutsch 3 3 2 8 (I)
+| 4.2 Tourismus und Marketing | – | 2 | 1 | 3 | II |
 
-3.2. Geschichte und Kultur - 3 3 III
+| 4.3 Betriebs- und Volkswirtschaft | 2 | 2 | 2 | 6 | II |
 
-3.3. Biologie und Ökologie 2 - 2 III
+| 4.4 Rechnungswesen4 | 3 | 3 | 2 | 8 | I |
 
-4. Tourismus, Wirtschaft und
+| 4.5.Politische Bildung und Recht | – | 2 | – | 2 | III |
 
-Recht:
+| 5. | Ernährung und Gastronomie: |
 
-4.1. Tourismusgeografie - - 3 3 III
+| 5.1 Ernährung | 2 | – | – | 2 | III |
 
-4.2. Tourismus und
+| 5.2 Küchenorganisation und Kochen | 4 | 3 | 3 | 10 | IV |
 
-Marketing - 2 1 3 II
+| 5.3 Getränke | – | 2 | – | 2 | III |
 
-4.3. Betriebs- und
+| 5.4 Serviceorganisation und Servieren | 3 | 3 | 2 | 8 | IV |
 
-Volkswirtschaft 2 2 2 6 II
+| 6. | Betriebspraktikum: | 3 | 3 | 2 | 8 | (Va) |
 
-4.4. Rechnungswesen *4) 3 3 2 8 I
+| 7. | Bewegung und Sport; Sportliche Animation: | 2 | 2 | 2 | 6 | IVa |
 
-4.5. Politische Bildung
+| Wochenstundenzahl Stammbereich | 31 | 33 | 29 | 93 |
 
-und Recht - 2 - 2 III
+| Pflichtgegenstände des schulautonomen Erweiterungsbereiches gemäß Abschnitt A.2. | 12 |
 
-5. Ernährung und Gastronomie:
+| Gesamtwochenstundenzahl | 105 |
 
-5.1. Ernährung 2 - - 2 III
+| A.2. | Schulautonomer Erweiterungsbereich5 (schulautonome Pflichtgegenstände) |
 
-5.2. Küchenorganisation und
+| 1. | Ausbildungsschwerpunkte:6 | – | 3–6 | 3–6 |
 
-Kochen 4 3 3 10 IV
+| 1.1. Ausbildungsschwerpunkte mit vorgegebenen |
 
-5.3. Getränke - 2 - 2 III
+| Inhalten: |
 
-5.4. Serviceorganisation
+| Hotel und Gastronomie | III |
 
-und Servieren 3 3 2 8 IV
+| Gastronomie und Ernährung | IV |
 
-6. Betriebspraktikum: 3 3 2 8 (Va)
+| 1.2. Ausbildungsschwerpunkte ohne vorgegebene | 0 | 8 | 8 | 16 | III |
 
-7. Bewegung und Sport;
+| Inhalte:7 |
 
-Sportliche Animation: 2 2 2 6 IVa
+| Fremdsprachenschwerpunkt | I |
 
-Wochenstundenzahl Stammbereich 31 33 29 93
+| IT-Schwerpunkt | I |
 
-____________________________________________________________________
+| Fachtheoretischer Schwerpunkt | III |
 
-Pflichtgegenstände des
+| Fachpraktischer Schwerpunkt | IV |
 
-schulautonomen
+| Wochenstundenzahl Ausbildungsschwerpunkte | – | 3–6 | 3–6 |
 
-Erweiterungsbereiches gemäß
+| 2. | Seminare:7 | 2 | 2 | 2 | 6 |
 
-Abschnitt A.2. 12
+| Fremdsprachenseminar | I |
 
-____________________________________________________________________
+| Betriebsorganisatorisches Seminar | I |
 
-Gesamtwochenstundenzahl 105
+| IT-Seminar | I |
 
-____________________________________________________________________
+| Allgemein bildendes Seminar | III |
 
-A.2. Schulautonomer
+| Naturwissenschaftliches Seminar | III |
 
-Erweiterungsbereich *5)
+| Persönlichkeitsbildendes Seminar | III |
 
-(Schulautonome
+| Fachtheoretisches Seminar | III |
 
-Pflichtgegenstände)
+| Praxisseminar | IV |
 
-1. Ausbildungsschwer-
+| Wochenstundenzahl Seminar | 0–6 |
 
-punkte: *6) - 3-6 3-6
+| Wochenstundenzahl Erweiterungsbereich | 12 |
 
-1.1. Ausbildungsschwer-
+| B. Pflichtpraktikum InsInsgesamt 24 Wochen vor Eintritt in die 3. Klasse |
 
-punkte mit
+| C. Freigegenstände und unverbindliche Übungen5 |
 
-vorgegebenen Inhalten:
+| D. Förderunterricht5 |
 
-Hotel und Gastronomie III
+_______________________________
 
-Gastronomie und
+1 Die Stundentafel kann nach den Bestimmungen des Abschnittes III schulautonom abgeändert werden.
 
-Ernährung IV
+2 Mit computerunterstützter Textverarbeitung.
 
-1.2. Ausbildungsschwer-
+3 Mit elektronischer Datenverarbeitung.
 
-punkte ohne
+4 Mit Computerunterstützung.
 
-vorgegebene
+5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
-Inhalte: *7)
+6 Im Verlauf der gesamten Ausbildung ist ein Ausbildungsschwerpunkt im Ausmaß von zumindest sechs Wochenstunden zu führen.
 
-Fremdsprachenschwer-
+7 In Amtsschriften ist die nähere Bezeichnung des Ausbildungsschwerpunktes ohne vorgegebene Inhalte bzw. des Seminars anzuführen.
 
-punkt I
-
-IT-Schwerpunkt I
-
-Fachtheoretischer
-
-Schwerpunkt III
-
-Fachpraktischer
-
-Schwerpunkt IV
-
-____________________________________________________________________
-
-Wochenstundenzahl
-
-Ausbildungsschwerpunkte - 3-6 3-6
-
-____________________________________________________________________
-
-2. Seminare: *7)
-
-Fremdsprachenseminar I
-
-Betriebsorganisatorisches
-
-Seminar I
-
-IT-Seminar I
-
-Allgemein bildendes Seminar III
-
-Naturwissenschaftliches
-
-Seminar III
-
-Persönlichkeitsbildendes
-
-Seminar III
-
-Fachtheoretisches Seminar III
-
-Praxisseminar IV
-
-____________________________________________________________________
-
-Wochenstundenzahl Seminare 0-6
-
-____________________________________________________________________
-
-Wochenstundenzahl
-
-Erweiterungsbereich 12
-
-____________________________________________________________________
-
-B. Pflichtpraktikum
-
-Insgesamt 24 Wochen vor Eintritt
-
-in die 3. Klasse
-
-____________________________________________________________________
-
-C. Freigegenstände und
-
-unverbindliche Übungen *5)
-
-____________________________________________________________________
-
-D. Förderunterricht *5)
-
-____________________________________________________________________
-
-*1) Die Stundentafel kann nach den Bestimmungen des Abschnittes III schulautonom abgeändert werden.
-
-*2) Mit computerunterstützter Textverarbeitung.
-
-*3) Mit elektronischer Datenverarbeitung.
-
-*4) Mit Computerunterstützung.
-
-*5) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
-
-*6) Im Verlauf der gesamten Ausbildung ist ein Ausbildungsschwerpunkt im Ausmaß von zumindest sechs Wochenstunden zu führen.
-
-*7) In Amtsschriften ist die nähere Bezeichnung des Ausbildungsschwerpunktes ohne vorgegebene Inhalte bzw. des Seminars anzuführen.
-
-II. ALLGEMEINES BILDUNGSZIEL
+## II. ALLGEMEINES BILDUNGSZIEL
 
 Die Hotelfachschule dient im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb von Bildung unter besonderer Berücksichtigung der Tourismus- und Freizeitwirtschaft, insbesondere der Hotellerie und Gastronomie.
 
@@ -238,21 +150,21 @@ Das wesentliche Ziel des Bildungsganges ist der Erwerb von Sach- und Sozialkompe
 
 Die Schülerinnen und Schüler sollen in ihren Lebensbereichen
 
-- - mobil und flexibel sein
+- – mobil und flexibel sein
 
-- - kritikfähig sein sowie
+- – kritikfähig sein sowie
 
-- - eigenverantwortlich,
+- – eigenverantwortlich,
 
-- - sozial engagiert,
+- – sozial engagiert,
 
-- - kreativ,
+- – kreativ,
 
-- - geschlechtergerecht,
+- – geschlechtergerecht,
 
-- - selbsttätig und
+- – selbsttätig und
 
-- - unter Bereitschaft zur permanenten Weiterbildung handeln können.
+- – unter Bereitschaft zur permanenten Weiterbildung handeln können.
 
 Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Organisationsabläufe unter Bedachtnahme auf ökonomische, ökologische und soziale Gesichtspunkte unter Einsatz technischer Hilfsmittel sowie unter Bedachtnahme auf aktuelle Sicherheits- und Qualitätsstandards durchzuführen, im Team zu arbeiten sowie Mitarbeiterinnen und Mitarbeiter zu führen.
 
@@ -260,9 +172,9 @@ Die Schülerinnen und Schüler sind mit dem österreichischen Kultur- und Wirtsc
 
 Das Kennen lernen anderer Kulturen soll zu Weltoffenheit und Toleranz unter Wahrung der Werte der Demokratie führen.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-IIIa. Allgemeine Bestimmungen
+## IIIa. Allgemeine Bestimmungen
 
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Stamm- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichtes. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
@@ -272,7 +184,7 @@ Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene al
 
 Die Dauer der Schularbeiten ist durch den Schulgemeinschaftsausschuss innerhalb des vorgegebenen Rahmens für den gesamten Ausbildungsgang fest zu legen.
 
-IIIb. Schulautonome Abweichungen von der Stundentafel
+## IIIb. Schulautonome Abweichungen von der Stundentafel
 
 Zur Optimierung der Abstimmung der Lehrinhalte des Stamm- und des Erweiterungsbereiches kann die in der Stundentafel enthaltene Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Klassen nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
 
@@ -290,11 +202,11 @@ Wird das Wochenstundenausmaß von Pflichtgegenständen des Stammbereiches erhöh
 
 Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 3. Klasse) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
 
-IIIc. Schulautonome Lehrstoffverteilung
+## IIIc. Schulautonome Lehrstoffverteilung
 
 Die Aufteilung des Lehrstoffes auf die einzelnen Klassen nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kund zu machen. Dieser Lehrstoffverteilung auf die einzelnen Schulstufen ist ein alle Klassen umfassendes Gesamtkonzept der Schule zu Grunde zu legen, das auf Querverbindungen zwischen den Unterrichtsgegenständen und die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht nimmt.
 
-IIId. Schulautonomer Erweiterungsbereich
+## IIId. Schulautonomer Erweiterungsbereich
 
 Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden, wobei auf die (voraussichtliche) Anzahl der Schülerinnen und Schüler sowie der Klassen insbesondere in den höheren Stufen der Ausbildung Bedacht zu nehmen ist.
 
@@ -306,11 +218,11 @@ Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmunge
 
 Werden an der Schule (in den einzelnen Klassen) ein oder mehrere Seminar/e geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen.
 
-IIIe. Freigegenstände, unverbindliche Übungen und Förderunterricht
+## IIIe. Freigegenstände, unverbindliche Übungen und Förderunterricht
 
 Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 
-IV. DIDAKTISCHE GRUNDSÄTZE
+## IV. DIDAKTISCHE GRUNDSÄTZE
 
 Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft, Kultur und Wissenschaft zu berücksichtigen.
 
@@ -358,101 +270,101 @@ Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rec
 
 Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 
-V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-- a) Katholischer Religionsunterricht
+a) Katholischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
 
-- b) Evangelischer Religionsunterricht
+b) Evangelischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
-- c) Altkatholischer Religionsunterricht
+c) Altkatholischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 279/1965.
 
-- d) Islamischer Religionsunterricht
+d) Islamischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
 
-- e) Israelitischer Religionsunterricht
+e) Israelitischer Religionsunterricht
 
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
-- f) Neuapostolischer Religionsunterricht
+f) Neuapostolischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
+g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
 
 letzten Tage
 
 Siehe die Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Orientalisch-orthodoxer Religionsunterricht
+h) Orientalisch-orthodoxer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
+i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 441/1991.
 
-- j) Buddhistischer Religionsunterricht
+j) Buddhistischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 255/1992.
 
-VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN
-
-## UNTERRICHTSGEGENSTÄNDE
+## VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 ## A. Pflichtgegenstände
 
-A.1. Stammbereich
+## A.1. Stammbereich
 
-  - 2. SPRACHE UND KOMMUNIKATION
+## 2. SPRACHE UND KOMMUNIKATION
 
-2.1 ENGLISCH
+| 2.1 ENGLISCH |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - gehörte und gelesene Informationen aus dem privaten, öffentlichen und beruflichen Bereich verstehen, das Wesentliche darin erkennen und sie zielgruppenorientiert anwenden können;
+- – gehörte und gelesene Informationen aus dem privaten, öffentlichen und beruflichen Bereich verstehen, das Wesentliche darin erkennen und sie zielgruppenorientiert anwenden können;
 
-- - selbst in der Lage sein, Informationen für den privaten und beruflichen Bereich zu erstellen;
+- – selbst in der Lage sein, Informationen für den privaten und beruflichen Bereich zu erstellen;
 
-- - über den für das Zielniveau erforderlichen allgemeinen und berufsspezifischen Wortschatz aktiv und passiv verfügen;
+- – über den für das Zielniveau erforderlichen allgemeinen und berufsspezifischen Wortschatz aktiv und passiv verfügen;
 
-- - Geschäftsfälle des Tourismus, insbesondere der Hotellerie, unter Einbeziehung des in anderen Unterrichtsgegenständen erworbenen Wissens in einfacher Form sprachlich und inhaltlich korrekt abwickeln können;
+- – Geschäftsfälle des Tourismus, insbesondere der Hotellerie, unter Einbeziehung des in anderen Unterrichtsgegenständen erworbenen Wissens in einfacher Form sprachlich und inhaltlich korrekt abwickeln können;
 
-- - über Österreich als Tourismusdestination informieren können;
+- – über Österreich als Tourismusdestination informieren können;
 
-- - kulturelle, wirtschaftliche, soziale, politische und ökologische Besonderheiten ausgewählter Länder des englischen Sprachraumes kennen;
+- – kulturelle, wirtschaftliche, soziale, politische und ökologische Besonderheiten ausgewählter Länder des englischen Sprachraumes kennen;
 
-- - über interkulturelle Kompetenz und Kundenorientierung verfügen;
+- – über interkulturelle Kompetenz und Kundenorientierung verfügen;
 
-- - sich der Bedeutung der ständigen Übung für die aktive Sprachbeherrschung und den Nutzen der Kenntnis weiterer Fremdsprachen in Privat- und Berufsleben bewusst sein.
+- – sich der Bedeutung der ständigen Übung für die aktive Sprachbeherrschung und den Nutzen der Kenntnis weiterer Fremdsprachen in Privat- und Berufsleben bewusst sein.
 
 Das erreichte Niveau entspricht zumindest dem Niveau des Independent Users B1 (Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6).
 
 Das heißt, die Schülerinnen und Schüler können zumindest
 
-- - die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht;
+- – die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht;
 
-- - die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet;
+- – die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet;
 
-- - sich einfach und zusammenhängend über vertraute Themen und persönliche Interessensgebiete äußern;
+- – sich einfach und zusammenhängend über vertraute Themen und persönliche Interessensgebiete äußern;
 
-- - über Erfahrungen und Ereignisse berichten, Träume, Hoffnungen und Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben.
+- – über Erfahrungen und Ereignisse berichten, Träume, Hoffnungen und Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Persönliches Umfeld:
 
-Situationen aus dem Alltag und Themen aus dem persönlichen Erfahrungsbereich wie zB Familie und Freunde, soziale Beziehungen, persönliche Interessen und Freizeit, Vorlieben und Abneigungen; Notizen, Kurzberichte über Erlebnisse.
+Situationen aus dem Alltag und Themen aus dem persönlichen Erfahrungsbereich wie zB Familie und Freunde, soziale Beziehungen, persönliche Interessen und Freizeit, Vorlieben und Abneigungen;
+
+Notizen, Kurzberichte über Erlebnisse.
 
 Berufliches Umfeld:
 
@@ -460,13 +372,17 @@ Alltäglichen Situationen als Touristin bzw. Tourist (zB Einkaufen, Essen und Tr
 
 Allgemeine Themen:
 
-Die wichtigsten Sehenswürdigkeiten der eigenen Stadt/Region; Vereinfachte kurze Texte zu aktuellen Themen.
+Die wichtigsten Sehenswürdigkeiten der eigenen Stadt/Region;
 
-- 2. Klasse:
+Vereinfachte kurze Texte zu aktuellen Themen.
+
+2. Klasse:
 
 Persönliches Umfeld:
 
-Gespräche über Erlebtes, Vorkommnisse des Alltags, Interessen, persönliche Erfahrungen; Einfache schriftliche persönliche Mitteilungen.
+Gespräche über Erlebtes, Vorkommnisse des Alltags, Interessen, persönliche Erfahrungen;
+
+Einfache schriftliche persönliche Mitteilungen.
 
 Berufliches Umfeld:
 
@@ -486,7 +402,7 @@ Wesentliche Aspekte der interkulturellen Kommunikation;
 
 Kurzberichte und Mitteilungen zu allgemeinen oder beruflichen Themen.
 
-- 3. Klasse:
+3. Klasse:
 
 Persönliches Umfeld:
 
@@ -522,117 +438,109 @@ Gespräche über interkulturelle Themen.
 
 Schularbeiten:
 
-1.- 3. Klasse: je zwei ein- oder zweistündige Schularbeiten.
+1.– 3. Klasse: je zwei ein- oder zweistündige Schularbeiten.
 
-2.2. INFORMATIONS- UND OFFICEMANAGEMENT
+### 2.2. Informations- und Officemanagement
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - den gegenwärtigen Stand der touristischen Informations- und Kommunikationstechnologie kennen und deren Einsatzmöglichkeiten in der Tourismus- und Freizeitwirtschaft abschätzen können;
+- – den gegenwärtigen Stand der touristischen Informations- und Kommunikationstechnologie kennen und deren Einsatzmöglichkeiten in der Tourismus- und Freizeitwirtschaft abschätzen können;
 
-- - die Bedeutung ergonomischer Faktoren und deren Auswirkungen kennen;
+- – die Bedeutung ergonomischer Faktoren und deren Auswirkungen kennen;
 
-- - über das aktuelle Angebot der Hardwarekomponenten in der Informationstechnologie Bescheid wissen;
+- – über das aktuelle Angebot der Hardwarekomponenten in der Informationstechnologie Bescheid wissen;
 
-- - die grundlegenden Funktionen eines Betriebssystems beherrschen;
+- – die grundlegenden Funktionen eines aktuellen Betriebssystems beherrschen;
 
-- - Standard-Office-Software mit Schwerpunkten aus den Bereichen Textverarbeitung und Präsentation zur Lösung von Aufgaben der touristischen Berufspraxis einsetzen können;
+- – Standardsoftware aus den Bereichen Textverarbeitung, Tabellenkalkulation und Präsentation zur Lösung von Aufgaben der touristischen Berufspraxis einsetzen können;
 
-- - das touristische Potenzial des Internets erkennen und optimal nutzen können;
+- – das Internet und Internetdienste optimal nutzen können;
 
-- - selbstständig tourismusspezifische Textsorten formal und sprachlich richtig erstellen und gestalten können;
+- – tourismusspezifische Textsorten formal und sprachlich richtig unter Nutzung der gängigen Eingabemethoden erstellen und gestalten können;
 
-- - die aktuellen Mittel der Büro- und Kommunikationstechnologie einsetzen können.
+- – die aktuellen Mittel der Büro- und Kommunikationstechnologie einsetzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Grundlagen der Informationstechnologie:
 
-Wesentliche Hardwarekomponenten;
+Aufbau eines Computers, wesentliche Hardwarekomponenten;
 
-Grundlegende Funktionen eines Betriebssystems;
+grundlegende Funktionen eines Betriebssystems;
 
-Unterschiedliche Eingabemöglichkeiten.
+aktuelle Eingabemöglichkeiten.
 
 Standardsoftware:
 
 Textverarbeitungs- und Präsentationsprogramme;
 
-Verknüpfung mit anderen Programmen, zB Serienbriefe,
-
-Direct-mailing.
+Verknüpfung mit anderen Programmen, zB Serienbriefe (auch unter Verwendung von Datenbanken).
 
 Textgestaltung:
 
 Richtlinien (Normen) der Texterstellung;
 
-Selbstständige Formulierung und Gestaltung inner- und
+Formulierung und Gestaltung inner- und außerbetrieblicher Schriftstücke;
 
-außerbetrieblicher Schriftstücke;
+Erstellen und Gestalten umfassender Dokumente.
 
-Rationelles Erstellen und Gestalten umfassender Dokumente.
+2. Klasse:
 
-- 2. Klasse:
+Standardsoftware:
 
-Publishing:
+Tabellenkalkulations- und Publishing-Programm;
 
-Einführung in ein Publishing-Programm;
-
-Texteingabe und Verarbeitung unter Verwendung von Mustervorlagen
-
-inklusive Einbindung von Graphiken;
-
-Druckgestaltung, Erstellen von Druckdateien.
-
-Persönliches Informationsmanagement:
-
-Aufgaben- und Terminverwaltung;
-
-Formale und inhaltliche Richtlinien der elektronischen
-
-Kommunikation.
+Erstellen von Druckdateien.
 
 Internet:
 
-Nutzung des World Wide Web.
+Nutzung des World Wide Web; E-Mail;
+
+Formale und inhaltliche Richtlinien der elektronischen Kommunikation.
+
+Persönliches Informationsmanagement:
+
+Adress-, Aufgabe- und Terminverwaltung;
+
+Formale und inhaltliche Richtlinien der elektronischen Kommunikation.
 
 Schularbeiten:
 
-1.-2. Klasse: je zwei ein- oder zweistündige Schularbeiten.
+1. und 2. Klasse: je zwei ein- oder zweistündige Schularbeiten.
 
-2.3. ANGEWANDTE INFORMATIK
+### 2.3. Angewandte Informatik
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - Informationen beschaffen, analysieren, aufbereiten und sichern können;
+- – Informationen beschaffen, analysieren, aufbereiten und sichern können;
 
-- - über Kenntnisse hinsichtlich Datenschutz und Urheberrecht verfügen;
+- – über Kenntnisse hinsichtlich Datenschutz und Urheberrecht verfügen;
 
-- - Standard-Software aus den Bereichen Tabellenkalkulation und Datenbanken zur Lösung von Aufgaben der touristischen Berufspraxis einsetzen können;
+- – Standard-Software aus den Bereichen Tabellenkalkulation und Datenbanken zur Lösung von Aufgaben der touristischen Berufspraxis einsetzen können;
 
-- - digitale Online-Inhalte erstellen und warten können;
+- – digitale Online-Inhalte erstellen und warten können;
 
-- - tourismusspezifische Online Content Management Systeme benutzen können;
+- – tourismusspezifische Online Content Management Systeme benutzen können;
 
-- - die Vorteile von Netzwerken kennen;
+- – die Vorteile von Netzwerken kennen;
 
-- - tourismusspezifische Projekte durchführen können.
+- – tourismusspezifische Projekte durchführen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Klasse:
+3. Klasse:
 
 Informationsanalyse:
 
 Informationsrecherche und Informationsprüfung;
 
-Analyse und Verdichtung von Informationen.
+Analyse und Verdichtung von Informationen;
 
 Datenschutz und Urheberrecht;
 
@@ -662,31 +570,31 @@ Grundlagen.
 
 Schularbeiten:
 
-- 3. Klasse: zwei ein- oder zweistündige Schularbeiten.
+3. Klasse: zwei ein- oder zweistündige Schularbeiten.
 
-2.4. KOMMUNIKATION UND PRÄSENTATION
+| 2.4. KOMMUNIKATION UND PRÄSENTATION |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - die verschiedenen Kommunikationsebenen kennen;
+- – die verschiedenen Kommunikationsebenen kennen;
 
-- - Argumente, Gespräche und Präsentationen sowie Reden aufbauen, strukturieren und in unterschiedlichen Situationen praxisgerecht umsetzen können;
+- – Argumente, Gespräche und Präsentationen sowie Reden aufbauen, strukturieren und in unterschiedlichen Situationen praxisgerecht umsetzen können;
 
-- - zielgerichtete Gespräche mit Gästen (zB Verkaufsgespräche) führen können;
+- – zielgerichtete Gespräche mit Gästen (zB Verkaufsgespräche) führen können;
 
-- - sich der Bedürfnisse unterschiedlicher Zielgruppen bewusst sein;
+- – sich der Bedürfnisse unterschiedlicher Zielgruppen bewusst sein;
 
-- - eigene Stärken erkennen und einsetzen können;
+- – eigene Stärken erkennen und einsetzen können;
 
-- - angemessenes Feedback geben und annehmen können;
+- – angemessenes Feedback geben und annehmen können;
 
-- - mit Lampenfieber und Redeangst umgehen können.
+- – mit Lampenfieber und Redeangst umgehen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Kommunikation:
 
@@ -700,7 +608,9 @@ Kommunikation mit Gruppen (Diskussionsführung).
 
 Gesprächsführung:
 
-Gesprächsführung in schwierigen Situationen (zB Umgang mit Stress und Ärger); Verkaufs- und Beschwerdegespräch.
+Gesprächsführung in schwierigen Situationen (zB Umgang mit Stress und Ärger);
+
+Verkaufs- und Beschwerdegespräch.
 
 Präsentation:
 
@@ -720,35 +630,33 @@ Selbstpräsentation (Bewerbungsgespräch).
 
 ## 3. ALLGEMEINBILDUNG
 
-3.1. DEUTSCH
+| 3.1. DEUTSCH |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - sich im persönlichen und beruflichen Alltag unmittelbar, klar und unmissverständlich artikulieren;
+- – sich im persönlichen und beruflichen Alltag unmittelbar, klar und unmissverständlich artikulieren;
 
-- - schriftliche Äußerungen erfassen, verarbeiten, wiedergeben und kritisch beurteilen können;
+- – schriftliche Äußerungen erfassen, verarbeiten, wiedergeben und kritisch beurteilen können;
 
-- - Texte, insbesondere mit touristischem Anwendungsbereich, verfassen und adäquat gestalten können;
+- – Texte, insbesondere mit touristischem Anwendungsbereich, verfassen und adäquat gestalten können;
 
-- - sprachliche Kreativität textsortenspezifisch entwickeln und anwenden können;
+- – sprachliche Kreativität textsortenspezifisch entwickeln und anwenden können;
 
-- - mit ausgewählten Werken der deutschsprachigen, insbesondere der österreichischen Literatur vertraut sein;
+- – mit ausgewählten Werken der deutschsprachigen, insbesondere der österreichischen Literatur vertraut sein;
 
-- - Rechtschreibung, Grammatik und Ausdruck gesichert anwenden können;
+- – Rechtschreibung, Grammatik und Ausdruck gesichert anwenden können;
 
-- - Nachschlagewerke, einschlägige berufsbezogene Informationsquellen und die neuen Medien, insbesondere das Internet, kritisch nutzen und Quellen angeben können.
+- – Nachschlagewerke, einschlägige berufsbezogene Informationsquellen und die neuen Medien, insbesondere das Internet, kritisch nutzen und Quellen angeben können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Mündliche und schriftliche Kommunikation:
 
-Analysieren, Argumentieren, Dokumentieren, Charakterisieren,
-
-Diskutieren;
+Analysieren, Argumentieren, Dokumentieren, Charakterisieren, Diskutieren;
 
 Berufsorientierte Textsorten;
 
@@ -760,15 +668,15 @@ Arten und Funktionen.
 
 Sprachrichtigkeit und Sprachreflexion:
 
-Anwendung der Rechtschreib- und Zeichensetzungsregeln; Grammatische Strukturen.
+Anwendung der Rechtschreib- und Zeichensetzungsregeln;
 
-- 2. Klasse:
+Grammatische Strukturen.
+
+2. Klasse:
 
 Mündliche und schriftliche Kommunikation:
 
-Analysieren, Argumentieren, Dokumentieren, Kommentieren,
-
-Diskutieren;
+Analysieren, Argumentieren, Dokumentieren, Kommentieren, Diskutieren;
 
 Adressatenorientierte Sprachverwendung;
 
@@ -776,9 +684,7 @@ Berufsorientierte Textsorten;
 
 Journalistische Textsorten.
 
-Behandlung von gesellschaftsrelevanten Themenkreisen anhand
-
-ausgewählter literarischer Beispiele.
+Behandlung von gesellschaftsrelevanten Themenkreisen anhand ausgewählter literarischer Beispiele.
 
 Medien:
 
@@ -792,13 +698,11 @@ Schreibung und Bedeutung häufiger Fremdwörter und touristischer Fachausdrücke
 
 Grammatische Strukturen.
 
-- 3. Klasse:
+3. Klasse:
 
 Mündliche und schriftliche Kommunikation:
 
-Analysieren, Argumentieren, Dokumentieren, Appellieren,
-
-Kommentieren, Diskutieren, Debattieren;
+Analysieren, Argumentieren, Dokumentieren, Appellieren, Kommentieren, Diskutieren, Debattieren;
 
 Adressatenorientierte Sprachverwendung;
 
@@ -808,9 +712,7 @@ Journalistische Textsorten;
 
 Interpretation von Texten.
 
-Behandlung von gesellschaftsrelevanten Themenkreisen anhand
-
-ausgewählter literarischer Beispiele.
+Behandlung von gesellschaftsrelevanten Themenkreisen anhand ausgewählter literarischer Beispiele.
 
 Medien:
 
@@ -826,35 +728,37 @@ Grammatische Strukturen.
 
 Schularbeiten:
 
-1.-2. Klasse: je zwei ein- oder zweistündige Schularbeiten;
+1.–2. Klasse: je zwei ein- oder zweistündige Schularbeiten;
 
-- 3. Klasse: zwei zweistündige Schularbeiten.
+3. Klasse: zwei zweistündige Schularbeiten.
 
-3.2. GESCHICHTE UND KULTUR
+| 3.2. GESCHICHTE UND KULTUR |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - Informationen, die für das Verständnis der gegenwärtigen Weltlage und der Wechselbeziehungen zwischen Politik, Wirtschaft und Kultur erforderlich sind, beschaffen und auswerten können;
+- – Informationen, die für das Verständnis der gegenwärtigen Weltlage und der Wechselbeziehungen zwischen Politik, Wirtschaft und Kultur erforderlich sind, beschaffen und auswerten können;
 
-- - aktuelle politische, soziale, wirtschaftliche und kulturelle Situationen und Vorgänge unter Heranziehung historischer Modelle analysieren und kritisch beurteilen können;
+- – aktuelle politische, soziale, wirtschaftliche und kulturelle Situationen und Vorgänge unter Heranziehung historischer Modelle analysieren und kritisch beurteilen können;
 
-- - zur aktiven Teilnahme am öffentlichen und kulturellen Leben und zur Übernahme von politischer und sozialer Verantwortung fähig sein;
+- – zur aktiven Teilnahme am öffentlichen und kulturellen Leben und zur Übernahme von politischer und sozialer Verantwortung fähig sein;
 
-- - Veränderungen der Lebenssituationen und der Geschlechterrollen im Laufe der geschichtlichen Entwicklung kennen und kritisch beurteilen können;
+- – Veränderungen der Lebenssituationen und der Geschlechterrollen im Laufe der geschichtlichen Entwicklung kennen und kritisch beurteilen können;
 
-- - die demokratischen Prinzipien bejahen, zur interkulturellen Begegnung und zur friedlichen Konfliktkultur fähig und bereit sein;
+- – die demokratischen Prinzipien bejahen, zur interkulturellen Begegnung und zur friedlichen Konfliktkultur fähig und bereit sein;
 
-- - über die historische Entwicklung des Tourismus Bescheid wissen;
+- – über die historische Entwicklung des Tourismus Bescheid wissen;
 
-- - das kulturelle Erbe als Grundlage für den österreichischen Tourismus erkennen und nutzen können.
+- – das kulturelle Erbe als Grundlage für den österreichischen Tourismus erkennen und nutzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Klasse:
+3. Klasse:
 
-Stellenwert der Geschichte (Aufgaben und Methoden). Soziale, kulturelle, politische und ökonomische Entwicklungen von den Anfängen bis zum Beginn des 20. Jahrhunderts.
+Stellenwert der Geschichte (Aufgaben und Methoden).
+
+Soziale, kulturelle, politische und ökonomische Entwicklungen von den Anfängen bis zum Beginn des 20. Jahrhunderts.
 
 Die Welt im 20. und 21. Jahrhundert unter besonderer Berücksichtigung von Österreich.
 
@@ -864,29 +768,29 @@ Genozide und Holocaust.
 
 Aktuelle zeitgeschichtliche und kulturelle Themen.
 
-3.3. BIOLOGIE UND ÖKOLOGIE
+| 3.3. BIOLOGIE UND ÖKOLOGIE |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - die Rolle des Menschen im System Natur und im System Gesellschaft verstehen;
+- – die Rolle des Menschen im System Natur und im System Gesellschaft verstehen;
 
-- - den Wert eines gesunden menschlichen Körpers kennen und Maßnahmen zur Gesunderhaltung setzen können;
+- – den Wert eines gesunden menschlichen Körpers kennen und Maßnahmen zur Gesunderhaltung setzen können;
 
-- - Hygienemaßnahmen und Gesundheitsvorsorge im persönlichen und betrieblichen Umfeld setzen können;
+- – Hygienemaßnahmen und Gesundheitsvorsorge im persönlichen und betrieblichen Umfeld setzen können;
 
-- - die Bedeutung des Kur- und Gesundheitstourismus kennen;
+- – die Bedeutung des Kur- und Gesundheitstourismus kennen;
 
-- - über eine umfassende Gesundheitsvorsorge für den Reisetourismus informieren können;
+- – über eine umfassende Gesundheitsvorsorge für den Reisetourismus informieren können;
 
-- - über Grundkenntnisse der Ökologie verfügen sowie sinnvolle ökologische Maßnahmen im Tourismus umsetzen können;
+- – über Grundkenntnisse der Ökologie verfügen sowie sinnvolle ökologische Maßnahmen im Tourismus umsetzen können;
 
-- - für aktuelle gesellschaftspolitische Probleme und Anliegen in den Bereichen Gesundheit und Ökologie sensibilisiert sein und dazu begründet Stellung nehmen können.
+- – für aktuelle gesellschaftspolitische Probleme und Anliegen in den Bereichen Gesundheit und Ökologie sensibilisiert sein und dazu begründet Stellung nehmen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Grundlagen:
 
@@ -904,11 +808,7 @@ Wellness, Gesundheit und Gesunderhaltung:
 
 Ausgewählte Funktionen menschlicher Organsysteme;
 
-Vorsorgemaßnahmen bei besonderen Problemfeldern sowie Zivilisationserkrankungen (Suchtprävention;
-
-Stoffwechselerkrankungen; Essstörungen, Diabetes; Krebs;
-
-Psychohygiene);
+Vorsorgemaßnahmen bei besonderen Problemfeldern sowie Zivilisationserkrankungen (Suchtprävention; Stoffwechselerkrankungen; Essstörungen, Diabetes; Krebs; Psychohygiene);
 
 Ergonomie;
 
@@ -920,9 +820,7 @@ Besondere Maßnahmen zur Gesundheitsvorsorge (Kuren; Wellness).
 
 Grundbegriffe;
 
-Wechselwirkung zwischen Natur-/Kulturlandschaften und Tourismus;
-
-nachhaltiger Tourismus;
+Wechselwirkung zwischen Natur-/Kulturlandschaften und Tourismus; nachhaltiger Tourismus;
 
 Spezielle Aspekte der Ökologie.
 
@@ -930,27 +828,27 @@ Genetik:
 
 Grundbegriffe.
 
-- 4. TOURISMUS, WIRTSCHAFT UND RECHT
+## 4. TOURISMUS, WIRTSCHAFT UND RECHT
 
-4.1. TOURISMUSGEOGRAFIE
+| 4.1. TOURISMUSGEOGRAFIE |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - wesentliche topografische Elemente nationaler und internationaler Tourismusdestinationen kennen;
+- – wesentliche topografische Elemente nationaler und internationaler Tourismusdestinationen kennen;
 
-- - geografische Informationen von Reisekatalogen und Reiseführern erläutern können;
+- – geografische Informationen von Reisekatalogen und Reiseführern erläutern können;
 
-- - typische Angebote ausgewählter Destinationen kennen;
+- – typische Angebote ausgewählter Destinationen kennen;
 
-- - die ökologische, wirtschaftliche und soziale Wechselwirkung zwischen touristischem Angebot und touristischer Nachfrage erkennen können;
+- – die ökologische, wirtschaftliche und soziale Wechselwirkung zwischen touristischem Angebot und touristischer Nachfrage erkennen können;
 
-- - die Begrenztheit landschaftlicher Ressourcen in touristischen Destinationen kennen.
+- – die Begrenztheit landschaftlicher Ressourcen in touristischen Destinationen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Klasse:
+3. Klasse:
 
 Physiogeografische und humangeografische Gliederungen der Regionen der Erde.
 
@@ -960,29 +858,29 @@ Ausgewählte touristische Reisedestinationen.
 
 Österreich.
 
-4.2. TOURISMUS UND MARKETING
+| 4.2. TOURISMUS UND MARKETING |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - die kulturelle, gesellschaftliche und wirtschaftliche Bedeutung des Tourismus verstehen;
+- – die kulturelle, gesellschaftliche und wirtschaftliche Bedeutung des Tourismus verstehen;
 
-- - die Betriebe und Organisationen der Tourismus- und Freizeitwirtschaft auf Orts-, Landes- und Bundesebene sowie die internationalen Vernetzungen kennen;
+- – die Betriebe und Organisationen der Tourismus- und Freizeitwirtschaft auf Orts-, Landes- und Bundesebene sowie die internationalen Vernetzungen kennen;
 
-- - die Funktionen des Marketings in touristischen Betrieben und Organisationen verstehen und die Vorteile und Notwendigkeit von Kooperationen erkennen;
+- – die Funktionen des Marketings in touristischen Betrieben und Organisationen verstehen und die Vorteile und Notwendigkeit von Kooperationen erkennen;
 
-- - die Methoden des Marketings kennen;
+- – die Methoden des Marketings kennen;
 
-- - die Themen der aktuellen Tourismusdiskussion kennen, fähig sein sich eine eigene Meinung zu bilden und Standpunkte zu vertreten;
+- – die Themen der aktuellen Tourismusdiskussion kennen, fähig sein sich eine eigene Meinung zu bilden und Standpunkte zu vertreten;
 
-- - kundenorientiert denken können;
+- – kundenorientiert denken können;
 
-- - im Verkaufsgespräch überzeugen können.
+- – im Verkaufsgespräch überzeugen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Tourismus:
 
@@ -1012,7 +910,7 @@ Marktforschung; touristische Quellmärkte;
 
 Markenentwicklung.
 
-- 3. Klasse:
+3. Klasse:
 
 Reisebüro;
 
@@ -1020,33 +918,33 @@ Gestaltung und Vermarktung touristischer Angebote;
 
 Salestechniken und moderne Marketingtechniken, E-Business.
 
-4.3. BETRIEBS- UND VOLKSWIRTSCHAFT
+| 4.3. BETRIEBS- UND VOLKSWIRTSCHAFT |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - Ziele, Struktur, Aufbau und Ablauforganisation hotel- und gastgewerblicher Betriebe kennen;
+- – Ziele, Struktur, Aufbau und Ablauforganisation hotel- und gastgewerblicher Betriebe kennen;
 
-- - unternehmerische Funktionen im Hinblick auf Investition, Finanzierung, Unternehmensgründung und Unternehmensführung in Grundzügen kennen;
+- – unternehmerische Funktionen im Hinblick auf Investition, Finanzierung, Unternehmensgründung und Unternehmensführung in Grundzügen kennen;
 
-- - die Grundsätze der Mitarbeiterinnen- und Mitarbeiterführung sowie des Qualitätsmanagements anwenden können;
+- – die Grundsätze der Mitarbeiterinnen- und Mitarbeiterführung sowie des Qualitätsmanagements anwenden können;
 
-- - Instrumente der Personalpolitik und ihre Bedeutung für die Unternehmensführung kennen;
+- – Instrumente der Personalpolitik und ihre Bedeutung für die Unternehmensführung kennen;
 
-- - den Wert der beruflichen Tätigkeit und die soziale Verantwortung der wirtschaftlich tätigen Menschen verstehen;
+- – den Wert der beruflichen Tätigkeit und die soziale Verantwortung der wirtschaftlich tätigen Menschen verstehen;
 
-- - sich der Bedeutung der Betriebe der Tourismus- und Freizeitwirtschaft für die Wirtschaft bewusst sein;
+- – sich der Bedeutung der Betriebe der Tourismus- und Freizeitwirtschaft für die Wirtschaft bewusst sein;
 
-- - die politische und wirtschaftliche Bedeutung der Europäischen Union für Österreich kennen;
+- – die politische und wirtschaftliche Bedeutung der Europäischen Union für Österreich kennen;
 
-- - ein betriebswirtschaftliches Projekt im Team durchführen können;
+- – ein betriebswirtschaftliches Projekt im Team durchführen können;
 
-- - sich praxisgerecht bewerben können.
+- – sich praxisgerecht bewerben können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Grundlagen der Wirtschaft;
 
@@ -1066,25 +964,21 @@ Vorbereitung auf die Berufstätigkeit:
 
 Richtige Bewerbung, Stellenauswahl, Rechte und Pflichten von Arbeitgebern und Arbeitnehmer/innen, Mitarbeiterinnen- und Mitarbeitergespräch, Unfallverhütung.
 
-- 2. Klasse:
+2. Klasse:
 
-Organisation von Hotels und gastronomischen Betrieben (Beherbergung, Verpflegung, Verwaltung, Nebenbetriebe und andere Dienstleistungen;
-
-Ausstattungsrichtlinien, Klassifizierung);
+Organisation von Hotels und gastronomischen Betrieben (Beherbergung, Verpflegung, Verwaltung, Nebenbetriebe und andere Dienstleistungen; Ausstattungsrichtlinien, Klassifizierung);
 
 Hotelvertragsbedingungen.
 
 Kaufvertrag:
 
-Rechtsgrundlagen, Abschluss, Erfüllung – Nichterfüllung,
-
-Vertragsgestaltung;
+Rechtsgrundlagen, Abschluss, Erfüllung – Nichterfüllung, Vertragsgestaltung;
 
 Konsumentenschutz.
 
 Inner- und außerbetriebliche Kontrollinstrumente.
 
-- 3. Klasse:
+3. Klasse:
 
 Unternehmen:
 
@@ -1100,31 +994,31 @@ Grundbegriffe, Ziele;
 
 Wirtschaftsstruktur Österreichs.
 
-4.4. RECHNUNGSWESEN
+| 4.4. RECHNUNGSWESEN |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - die Aufgaben des betrieblichen Rechnungswesens kennen;
+- – die Aufgaben des betrieblichen Rechnungswesens kennen;
 
-- - die wirtschaftlichen Rechenverfahren einschließlich der Kalkulationen in Hotel- und Gastgewerbebetrieben durchführen können;
+- – die wirtschaftlichen Rechenverfahren einschließlich der Kalkulationen in Hotel- und Gastgewerbebetrieben durchführen können;
 
-- - für Hotel- und Gastgewerbebetriebe praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der doppelten Buchführung führen und unter Berücksichtigung der Umsatzsteuer verbuchen können;
+- – für Hotel- und Gastgewerbebetriebe praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der doppelten Buchführung führen und unter Berücksichtigung der Umsatzsteuer verbuchen können;
 
-- - die Systeme und Methoden der für Hotel- und Gastgewerbebetriebe spezifischen Kostenrechnung kennen;
+- – die Systeme und Methoden der für Hotel- und Gastgewerbebetriebe spezifischen Kostenrechnung kennen;
 
-- - die in der betrieblichen Praxis bedeutsamen Vorschriften über die Bewertung des betrieblichen Vermögens und der Schulden in Grundzügen kennen und in einfachen Beispielen anwenden können;
+- – die in der betrieblichen Praxis bedeutsamen Vorschriften über die Bewertung des betrieblichen Vermögens und der Schulden in Grundzügen kennen und in einfachen Beispielen anwenden können;
 
-- - die Bilanz sowie die Veränderungen der Bilanz auf Grund von Geschäftsfällen darstellen können;
+- – die Bilanz sowie die Veränderungen der Bilanz auf Grund von Geschäftsfällen darstellen können;
 
-- - die Personalverrechnung unter Berücksichtigung hotel- und gastgewerblicher Entlohnungsformen in einfacher Form durchführen können;
+- – die Personalverrechnung unter Berücksichtigung hotel- und gastgewerblicher Entlohnungsformen in einfacher Form durchführen können;
 
-- - die für den Hotel- und Gastgewerbebetrieb wesentlichen Steuern in Grundzügen kennen.
+- – die für den Hotel- und Gastgewerbebetrieb wesentlichen Steuern in Grundzügen kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Grundlagen des Rechnungswesens.
 
@@ -1132,13 +1026,11 @@ System der doppelten Buchführung:
 
 Bilanz, Bilanzzerlegung, Eröffnung, Verbuchung und Abschluss von Konten, Kontenrahmen und Kontenplan, Bilanz- und Erfolgsrechnung; Veränderungen der Bilanz.
 
-Erfassung und Verbuchung branchentypischer Geschäftsfälle mit
-
-Umsatzsteuer auf Grund von Belegen.
+Erfassung und Verbuchung branchentypischer Geschäftsfälle mit Umsatzsteuer auf Grund von Belegen.
 
 Grundaufzeichnungen.
 
-- 2. Klasse:
+2. Klasse:
 
 Personalverrechnung:
 
@@ -1152,13 +1044,11 @@ Voll- und Teilkostenrechnung, Direct-Costing;
 
 Kalkulationen.
 
-- 3. Klasse:
+3. Klasse:
 
 Jahresabschluss:
 
-Einfache Beispiele der Bewertung und Verbuchung des Vermögens und
-
-der Schulden;
+Einfache Beispiele der Bewertung und Verbuchung des Vermögens und der Schulden;
 
 Jahresabschluss von Einzelunternehmen.
 
@@ -1168,31 +1058,31 @@ Gewinnabhängige und betriebliche Steuern und Abgaben in Grundzügen.
 
 Schularbeiten:
 
-1.-2. Klasse: je zwei einstündige Schularbeiten;
+1.– 2. Klasse: je zwei einstündige Schularbeiten;
 
-- 3. Klasse: zwei zweistündige Schularbeiten.
+3. Klasse: zwei zweistündige Schularbeiten.
 
-4.5. POLITISCHE BILDUNG UND RECHT
+| 4.5. POLITISCHE BILDUNG UND RECHT |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - die Grundprinzipien der österreichischen Bundesverfassung verstehen und deren Wert kennen;
+- – die Grundprinzipien der österreichischen Bundesverfassung verstehen und deren Wert kennen;
 
-- - mit den in der öffentlichen Berichterstattung gängigen Begriffen aus der österreichischen Politik und Rechtspraxis vertraut sein;
+- – mit den in der öffentlichen Berichterstattung gängigen Begriffen aus der österreichischen Politik und Rechtspraxis vertraut sein;
 
-- - über die zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Grundkenntnisse verfügen;
+- – über die zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Grundkenntnisse verfügen;
 
-- - für das Berufs- und Privatleben bedeutsame Rechtsvorschriften in Grundzügen kennen und die Wege der Rechtsdurchsetzung und außergerichtlichen Streitbeilegung kennen und nutzen können;
+- – für das Berufs- und Privatleben bedeutsame Rechtsvorschriften in Grundzügen kennen und die Wege der Rechtsdurchsetzung und außergerichtlichen Streitbeilegung kennen und nutzen können;
 
-- - die Bedeutung der persönlichen Teilnahme am öffentlichen und kulturellen Leben sowie der Übernahme von politischer und sozialer Verantwortung erkennen;
+- – die Bedeutung der persönlichen Teilnahme am öffentlichen und kulturellen Leben sowie der Übernahme von politischer und sozialer Verantwortung erkennen;
 
-- - die für Tourismusbetriebe relevanten rechtlichen Bestimmungen kennen und anwenden können.
+- – die für Tourismusbetriebe relevanten rechtlichen Bestimmungen kennen und anwenden können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Rechtsstruktur Österreichs:
 
@@ -1250,27 +1140,27 @@ Ausgleich; Konkurs.
 
 Strafrecht.
 
-- 5. ERNÄHRUNG, GASTRONOMIE UND HOTELLERIE
+## 5. ERNÄHRUNG, GASTRONOMIE UND HOTELLERIE
 
-5.1. ERNÄHRUNG
+| 5.1. ERNÄHRUNG |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - die Bedeutung der Ernährung für die Gesundheit kennen;
+- – die Bedeutung der Ernährung für die Gesundheit kennen;
 
-- - die Zusammensetzung ausgewählter Lebens- und Genussmittel und deren Auswirkung auf die Ernährung kennen;
+- – die Zusammensetzung ausgewählter Lebens- und Genussmittel und deren Auswirkung auf die Ernährung kennen;
 
-- - im Einkaufsprozess ökonomischen und ökologischen Grundsätzen folgen können;
+- – im Einkaufsprozess ökonomischen und ökologischen Grundsätzen folgen können;
 
-- - die wesentlichen Grundlagen der Diätetik kennen;
+- – die wesentlichen Grundlagen der Diätetik kennen;
 
-- - fachspezifische Software anwenden und Ergebnisse interpretieren können.
+- – fachspezifische Software anwenden und Ergebnisse interpretieren können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Funktionen und Bestandteile der Nahrung.
 
@@ -1278,9 +1168,7 @@ Verdauung und Stoffwechsel.
 
 Energie- und Nährstoffbedarf.
 
-Arten, Zusammensetzung, ernährungsphysiologische,
-
-volkswirtschaftliche und ökonomische Bedeutung der Lebens- und Genussmittel.
+Arten, Zusammensetzung, ernährungsphysiologische, volkswirtschaftliche und ökonomische Bedeutung der Lebens- und Genussmittel.
 
 Einkaufen, Bevorraten und Lagern.
 
@@ -1304,29 +1192,29 @@ Aktuelle Ernährungstrends.
 
 Grundzüge der Diätetik.
 
-5.2. KÜCHENORGANISATION UND KOCHEN
+| 5.2. KÜCHENORGANISATION UND KOCHEN |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - über ein fundiertes Basiswissen für die Vor- und Zubereitung von Speisen verfügen;
+- – über ein fundiertes Basiswissen für die Vor- und Zubereitung von Speisen verfügen;
 
-- - Arbeitsabläufe organisatorisch und ergonomisch richtig und nach geltenden Hygienestandards durchführen können;
+- – Arbeitsabläufe organisatorisch und ergonomisch richtig und nach geltenden Hygienestandards durchführen können;
 
-- - die Küchenabläufe unter Berücksichtigung ökologischer und ökonomischer Gesichtspunkte organisieren können;
+- – die Küchenabläufe unter Berücksichtigung ökologischer und ökonomischer Gesichtspunkte organisieren können;
 
-- - Speisenfolgen unter Zugrundelegung ernährungsphysiologischer Grundsätze planen können;
+- – Speisenfolgen unter Zugrundelegung ernährungsphysiologischer Grundsätze planen können;
 
-- - die erforderlichen Maschinen und Geräte rationell und sicherheitsbewusst handhaben können;
+- – die erforderlichen Maschinen und Geräte rationell und sicherheitsbewusst handhaben können;
 
-- - in Eigenverantwortung Aufgaben sowohl selbstständig als auch im Team durchführen können;
+- – in Eigenverantwortung Aufgaben sowohl selbstständig als auch im Team durchführen können;
 
-- - qualitätsbewusst einkaufen und eine entsprechende Lagerführung durchführen können.
+- – qualitätsbewusst einkaufen und eine entsprechende Lagerführung durchführen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Berufsbild des Kochs.
 
@@ -1352,7 +1240,7 @@ Grundteige und -massen.
 
 Nationale Speisen. Frühstücksspeisen.
 
-- 2. Klasse
+2. Klasse
 
 Einkauf und Lagerung.
 
@@ -1372,7 +1260,7 @@ Mengen- und Wareneinsatzberechnung unter Nutzung aktueller
 
 Technologien.
 
-- 3. Klasse:
+3. Klasse:
 
 Menüplanung.
 
@@ -1386,21 +1274,21 @@ Buffet, Bankett und Catering.
 
 Küchenorganisation und Zeitmanagement.
 
-5.3. GETRÄNKE
+| 5.3. GETRÄNKE |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - über grundlegende Kenntnisse über handelsübliche Getränke verfügen;
+- – über grundlegende Kenntnisse über handelsübliche Getränke verfügen;
 
-- - die ernährungsphysiologische Bedeutung der Getränke kennen;
+- – die ernährungsphysiologische Bedeutung der Getränke kennen;
 
-- - die rechtlichen Rahmenbedingungen für Produktion, Verkauf und Ausschank von Getränken kennen.
+- – die rechtlichen Rahmenbedingungen für Produktion, Verkauf und Ausschank von Getränken kennen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Alkoholfreie Getränke.
 
@@ -1420,21 +1308,21 @@ Spirituosen.
 
 Geltende gesetzliche Bestimmungen für Herstellung, Verkauf und Ausschank von Getränken.
 
-5.4. SERVICEORGANISATION UND SERVIEREN
+| 5.4. SERVICEORGANISATION UND SERVIEREN |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - dem Berufsbild Restaurantfachfrau bzw. Restaurantfachmann entsprechend die Serviceabläufe planen, organisieren und betriebswirtschaftlich rationell umsetzen können;
+- – dem Berufsbild Restaurantfachfrau bzw. Restaurantfachmann entsprechend die Serviceabläufe planen, organisieren und betriebswirtschaftlich rationell umsetzen können;
 
-- - den Gast fachlich kompetent beraten und betreuen können;
+- – den Gast fachlich kompetent beraten und betreuen können;
 
-- - Aufgaben in Eigenverantwortung sowohl selbstständig als auch im Team durchführen können.
+- – Aufgaben in Eigenverantwortung sowohl selbstständig als auch im Team durchführen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Klasse:
+1. Klasse:
 
 Berufsbild der Restaurantfachfrau/des Restaurantfachmannes. Hygienerichtlinien im Betrieb.
 
@@ -1460,7 +1348,7 @@ Menüservice.
 
 Service von offenen Getränken.
 
-- 2. Klasse:
+2. Klasse:
 
 Speisen-, Menü- und Getränkekarten.
 
@@ -1480,7 +1368,7 @@ Bonier- und Abrechnungssysteme.
 
 Ess- und Trinkgewohnheiten in verschiedenen Kulturen.
 
-- 3. Klasse:
+3. Klasse:
 
 Service von Spezialgerichten.
 
@@ -1498,37 +1386,39 @@ Kostenkalkulation und Preisgestaltung.
 
 Verrechnung mit dem Gast.
 
-6. BETRIEBSPRAKTIKUM
+## 6. BETRIEBSPRAKTIKUM
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - ihrem Ausbildungsniveau entsprechend in Betrieben der Tourismus- und Freizeitwirtschaft anfallende praktische und organisatorische Arbeiten ausführen können;
+- – ihrem Ausbildungsniveau entsprechend in Betrieben der Tourismus- und Freizeitwirtschaft anfallende praktische und organisatorische Arbeiten ausführen können;
 
-- - in Eigenverantwortung sowohl selbstständig als auch im Team Aufgaben durchführen können;
+- – in Eigenverantwortung sowohl selbstständig als auch im Team Aufgaben durchführen können;
 
-- - aufbauend auf erworbenem Basiswissen flexibel auf Herausforderungen reagieren und betriebsrelevante Entscheidungen treffen können.
+- – aufbauend auf erworbenem Basiswissen flexibel auf Herausforderungen reagieren und betriebsrelevante Entscheidungen treffen können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. bis 3. Klasse:
+1. bis 3. Klasse:
 
-Betriebspraktische Übungen und Anwendungen aus ausgewählten Bereichen touristischer Leistungsträger in Akkordanz mit den dem Schulstandort spezifischen Ausbildungsschwerpunkten. Fachsprache.
+Betriebspraktische Übungen und Anwendungen aus ausgewählten Bereichen touristischer Leistungsträger in Akkordanz mit den dem Schulstandort spezifischen Ausbildungsschwerpunkten.
+
+Fachsprache.
 
 Branchenübliche Software.
 
-- 7. BEWEGUNG UND SPORT; SPORTLICHE ANIMATION
+## 7. BEWEGUNG UND SPORT; SPORTLICHE ANIMATION
 
 Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
 Ergänzungen für den Bereich „Sportliche Animation“:
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen zielgruppenspezifische Freizeitaktivitäten unter Berücksichtigung regionaler Gegebenheiten planen, organisieren und durchführen können.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Es sind praktisch-methodische Übungen durchzuführen.
 
@@ -1538,7 +1428,7 @@ Dem Grundsatz einer effektiven Unterrichtsführung soll durch die Vielfalt der O
 
 ## A.2. Schulautonomer Erweiterungsbereich
 
-(Schulautonome Pflichtgegenstände)
+## (Schulautonome Pflichtgegenstände)
 
 Im Bereich der schulautonomen Pflichtgegenstände ist ein Ausbildungsschwerpunkt zu führen, können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
 
@@ -1552,33 +1442,33 @@ Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist
 
 Siehe auch Abschnitt III (schulautonome Lehrplanbestimmungen).
 
-- 1. AUSBILDUNGSSCHWERPUNKTE
+## 1. AUSBILDUNGSSCHWERPUNKTE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - aufbauend auf den Grundlagen des Stammbereiches über tiefer gehende Kenntnisse und Fertigkeiten verfügen;
+- – aufbauend auf den Grundlagen des Stammbereiches über tiefer gehende Kenntnisse und Fertigkeiten verfügen;
 
-- - die Bedeutung wesentlicher Leistungsträger in der Tourismus- und Freizeitwirtschaft kennen;
+- – die Bedeutung wesentlicher Leistungsträger in der Tourismus- und Freizeitwirtschaft kennen;
 
-- - Aufgaben des Managements kennen;
+- – Aufgaben des Managements kennen;
 
-- - theoretische Grundlagen selbstständig und im Team praktisch anwenden können;
+- – theoretische Grundlagen selbstständig und im Team praktisch anwenden können;
 
-- - Projekte durchführen und dokumentieren können;
+- – Projekte durchführen und dokumentieren können;
 
-- - die Bedeutung des Aufbaues und der Nutzung von Netzwerken kennen;
+- – die Bedeutung des Aufbaues und der Nutzung von Netzwerken kennen;
 
-- - den Grundsatz der Nachhaltigkeit in touristischen Projekten berücksichtigen.
+- – den Grundsatz der Nachhaltigkeit in touristischen Projekten berücksichtigen.
 
-1.1. AUSBILDUNGSSCHWERPUNKTE MIT VORGEGEBENEN INHALTEN
+## 1.1. AUSBILDUNGSSCHWERPUNKTE MIT VORGEGEBENEN INHALTEN
 
-HOTEL UND GASTRONOMIE
+| HOTEL UND GASTRONOMIE |
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Trends in der Hotellerie und Gastronomie.
 
@@ -1590,7 +1480,7 @@ Instandhaltung und Umweltmanagement.
 
 Veranstaltungsmanagement.
 
-- 3. Klasse:
+3. Klasse:
 
 Reservierungssysteme.
 
@@ -1606,17 +1496,17 @@ Projekte:
 
 Durchführung mindestens eines Projektes (fächerübergreifend und im Team).
 
-GASTRONOMIE UND ERNÄHRUNG
+| GASTRONOMIE UND ERNÄHRUNG |
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Ergänzend zur allgemeinen Bildungs- und Lehraufgabe der Ausbildungsschwerpunkte sollen die Schülerinnen und Schüler
 
-- - selbstständig und in Teamarbeit verkaufswirksame Speisen und Speisefolgen routiniert herstellen und diese mit korrespondierenden Getränken verkaufen und fachgerecht servieren können.
+- – selbstständig und in Teamarbeit verkaufswirksame Speisen und Speisefolgen routiniert herstellen und diese mit korrespondierenden Getränken verkaufen und fachgerecht servieren können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Klasse:
+2. Klasse:
 
 Trends in der Gastronomie.
 
@@ -1628,7 +1518,7 @@ Menüplanung und Zubereitung von Speisen unter besonderer Berücksichtigung sais
 
 Gästebetreuung und aktiver Verkauf.
 
-- 3. Klasse:
+3. Klasse:
 
 Menüplanung und Zubereitung von Speisen unter besonderer Berücksichtigung saisonaler und regionaler Schwerpunkte und aktueller Trends.
 
@@ -1640,19 +1530,17 @@ Personalorganisation und Dienstplangestaltung.
 
 Berufliche Netzwerke.
 
-1.2. AUSBILDUNGSSCHWERPUNKTE OHNE VORGEGEBENE INHALTE
+## 1.2. AUSBILDUNGSSCHWERPUNKTE OHNE VORGEGEBENE INHALTE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen Kenntnisse und Fertigkeiten erwerben, die zu einer auf das allgemeine Bildungsziel abgestimmten berufsbezogenen Spezialisierung führen. Nähere Bestimmungen siehe Abschnitt III (schulautonome Lehrplanbestimmungen).
 
-Lehrstoff:
+### Lehrstoff:
 
 Fremdsprachenschwerpunkt:
 
-Eine weitere lebende Fremdsprache oder Spezialisierung im Bereich
-
-der Fremdsprachen des Stammbereiches.
+Eine weitere lebende Fremdsprache oder Spezialisierung im Bereich der Fremdsprachen des Stammbereiches.
 
 Schularbeiten:
 
@@ -1672,21 +1560,19 @@ Fachpraktischer Schwerpunkt:
 
 Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen.
 
-Bei allen Schwerpunkten mit Ausnahme des fachpraktischen
-
-Schwerpunktes:
+Bei allen Schwerpunkten mit Ausnahme des fachpraktischen Schwerpunktes:
 
 Projekte:
 
 Durchführung mindestens eines Projektes (fächerübergreifend und im Team).
 
-2. SEMINARE
+## 2. SEMINARE
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen sich zusätzlich zu den im Stammbereich und im Ausbildungsschwerpunkt erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung des kreativen und kommunikativen Potenzials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluss der Schule im Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
 
-Lehrstoff:
+### Lehrstoff:
 
 Besondere zusätzliche Inhalte, die weder durch eine Vertiefung der Pflichtgegenstände des Stammbereiches noch durch den gewählten Ausbildungsschwerpunkt vermittelt werden können.
 
@@ -1730,31 +1616,31 @@ Praxisseminar:
 
 Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu vermitteln sind.
 
-B. Pflichtpraktikum
+## B. Pflichtpraktikum
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler sollen
 
-- - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Tourismuswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventinnen und Absolventen der Schulart entspricht;
+- – ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Tourismuswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventinnen und Absolventen der Schulart entspricht;
 
-- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können;
+- – die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können;
 
-- - einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
+- – einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
 
-- - über Pflichten und Rechte der Arbeitnehmerinnen und Arbeitnehmer Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
+- – über Pflichten und Rechte der Arbeitnehmerinnen und Arbeitnehmer Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
 
-- - sich Vorgesetzten sowie Mitarbeiterinnen und Mitarbeitern gegenüber freundlich, korrekt und selbstsicher verhalten;
+- – sich Vorgesetzten sowie Mitarbeiterinnen und Mitarbeitern gegenüber freundlich, korrekt und selbstsicher verhalten;
 
-- - aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen gewinnen.
+- – aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen gewinnen.
 
-Zeitlicher und sachlicher Rahmen:
+### Zeitlicher und sachlicher Rahmen:
 
 Vor Eintritt in die 3. Klasse im Ausmaß von 24 Wochen in Betrieben der Tourismus- und Freizeitwirtschaft in Akkordanz zu den vor dem jeweiligen Praktikum unterrichteten Sachgebieten.
 
 Im Rahmen der Gesamtpraktikumsdauer sind auch Praktika in den Semesterferien oder in anderen Ferien während der Semester im Mindestausmaß von einer Woche zulässig.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Das Pflichtpraktikum ist auf Grund einer möglichst präzise gefassten Vereinbarung zwischen einem dem Bildungsziel der Schulart entsprechenden, facheinschlägigen Betrieb und den Schülerinnen und Schülern abzuleisten.
 
@@ -1768,25 +1654,25 @@ Praktika können im Inland und auch im Ausland durchgeführt werden. Auslandspra
 
 Die sachkundige und vertrauensfördernde Beratung der Schülerinnen und Schüler durch Direktorin bzw.. Direktor, Fachvorständin bzw. Fachvorstand und die Lehrenden der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, dass dieses zu einem positiven Erlebnis wird und dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen.
 
-C. Freigegenstände und unverbindliche Übungen
+## C. Freigegenstände und unverbindliche Übungen
 
-Bildungs- und Lehraufgabe, didaktische Grundsätze:
+### Bildungs- und Lehraufgabe, didaktische Grundsätze:
 
 Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Stammbereich oder des Ausbildungsschwerpunkts oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schülerinnen und Schüler sowie Eltern deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im Übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
 
 Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 
-D. Förderunterricht
+## D. Förderunterricht
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schülerinnen und Schüler sollen jene Kenntnisse und Fertigkeiten aufweisen, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Wie in der jeweiligen Klasse des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schülerinnen und Schüler im Allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 
