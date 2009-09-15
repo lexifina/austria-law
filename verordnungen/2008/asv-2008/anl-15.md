@@ -2,7 +2,7 @@
 
 ### Verzeichnis der Benannten Stellen für Aufzüge und für Sicherheitsbauteile für Aufzüge
 
-### (Stand: Juni 2008)
+### (Stand: 2. September 2009)
 
 ### Vorbemerkung:
 
@@ -12,64 +12,78 @@ Das aktuelle Verzeichnis der Benannten Stellen für Aufzüge und für Sicherheit
 
 http://ec.europa.eu/enterprise/newapproach/nando/
 
-### ÖSTERREICH
+## ÖSTERREICH
 
-Name, Kennnummer, Adresse, Aufgaben und Produkte der Benannten Stelle:
+### Name, Kennnummer, Adresse, Aufgaben und Produkte der Benannten Stelle:
 
 TÜV-Austria Services GmbH
 
 Kenn-Nr. 0408
 
-A-1015 Wien, Krugerstraße 16
+1015 Wien, Krugerstraße 16
 
 Telefon: (01) 51407, Telefax: (01) 51407.6005, e-mail: office@tuev.at
 
 Geschäftsbereich Aufzugstechnik:
 
-A-1200, Höchstädtplatz 3/3
+1200, Höchstädtplatz 3/3
 
-Telefon: (01) 332481.6922, Telefax: (01) 3324281.6905, e-mail:
-
-at@tuev.at
+Telefon: (01) 332481.6922, Telefax: (01) 3324281.6905, e-mail: at@tuev.at
 
 Aufgaben:
 
-- 1. Baumusterprüfung für alle Sicherheitsbauteile von Aufzügen
+- 1. EG-Baumusterprüfung für alle Sicherheitsbauteile von Aufzügen (Anhang V ASV 2008 bzw. Anhang V Aufzüge-Richtlinie)
 
-(Anhang V ASV 2008 bzw. Anhang V Aufzüge-Richtlinie)
+- 2. EG-Baumusterprüfung für Aufzüge (Anhang V ASV 2008 bzw. Anhang V Aufzüge-Richtlinie)
 
-- 2. Baumusterprüfung für Aufzüge
+- 3. Endabnahme für Aufzüge (Anhang VI ASV 2008 bzw. Anhang VI Aufzüge-Richtlinie)
 
-(Anhang V ASV 2008 bzw. Anhang V Aufzüge-Richtlinie)
+- 4. Qualitätssicherung Produkt für alle Sicherheitsbauteile für Aufzüge (Anhang VIII ASV 2008 bzw. Anhang VIII Aufzüge-Richtlinie)
 
-- 3. Endabnahme für Aufzüge
+- 5. Umfassende Qualitätssicherung für alle Sicherheitsbauteile für Aufzüge (Anhang IX ASV 2008 bzw. Anhang IX Aufzüge-Richtlinie)
 
-(Anhang VI ASV 2008 bzw. Anhang VI Aufzüge-Richtlinie)
+- 6. Einzelprüfung für Aufzüge (Anhang X ASV 2008 bzw. Anhang X Aufzüge-Richtlinie)
 
-- 4. Qualitätssicherung Produkt für alle Sicherheitsbauteile für Aufzüge
+- 7. Konformität mit der Bauart mit stichprobenartiger Prüfung für alle Sicherheitsbauteile für Aufzüge (Anhang XI ASV 2008 bzw. Anhang XI Aufzüge-Richtlinie)
 
-(Anhang VIII ASV 2008 bzw. Anhang VIII Aufzüge-Richtlinie)
+- 8. Qualitätssicherung Produkt für Aufzüge (Anhang XII ASV 2008 bzw. Anhang XII Aufzüge-Richtlinie)
 
-- 5. Umfassende Qualitätssicherung für alle Sicherheitsbauteile für Aufzüge
+- 9. Umfassende Qualitätssicherung für Aufzüge (Anhang XIII ASV 2008 bzw. Anhang XIII Aufzüge-Richtlinie)
 
-(Anhang IX ASV 2008 bzw. Anhang IX Aufzüge-Richtlinie)
+- 10. Qualitätssicherung Produktion für Aufzüge (Anhang XIV ASV 2008 bzw. Anhang XIV Aufzüge-Richtlinie)
 
-- 6. Einzelprüfung für Aufzüge
+### Name, Kennnummer, Adresse, Aufgaben und Produkte der Benannten Stelle:
 
-(Anhang X ASV 2008 bzw. Anhang X Aufzüge-Richtlinie)
+POTA-Prüf-Organisation Technischer Anlagen
 
-- 7. Konformität mit der Bauart mit stichprobenartiger Prüfung für alle Sicherheitsbauteile für Aufzüge
+Kenn-Nr. 2187
 
-(Anhang XI ASV 2008 bzw. Anhang XI Aufzüge-Richtlinie)
+6370 Kitzbühel, Hornweg 31
 
-- 8. Qualitätssicherung Produkt für Aufzüge
+Telefon: (05356) 73085, Telefax: (05356) 73085, e-mail: office@wunderer.co.at
 
-(Anhang XII ASV 2008 bzw. Anhang XII Aufzüge-Richtlinie)
+Zweigstelle Linz: 4020 Linz, Bockgasse 27
 
-- 9. Umfassende Qualitätssicherung für Aufzüge
+Telefon: (0732) 653512, Telefax: (0732) 604712, e-mail: buero@jurycz.at
 
-(Anhang XIII ASV 2008 bzw. Anhang XIII Aufzüge-Richtlinie)
+Zeitliche Beschränkung: bis 30.09.2010
 
-- 10. Qualitätssicherung Produktion für Aufzüge
+Aufgaben:
 
-(Anhang XIV ASV 2008 bzw. Anhang XIV Aufzüge-Richtlinie)
+- 1. EG-Baumusterprüfung für Sicherheitsbauteile von Aufzügen eingeschränkt auf Geschwindigkeitsbegrenzer (Anhang V ASV 2008 bzw. Anhang V Aufzüge-Richtlinie)
+
+- 2. Endabnahme für Aufzüge (Anhang VI ASV 2008 bzw. Anhang VI Aufzüge-Richtlinie)
+
+- 3. Qualitätssicherung Produkt für Sicherheitsbauteile für Aufzüge eingeschränkt auf Geschwindigkeits-begrenzer (Anhang VIII ASV 2008 bzw. Anhang VIII Aufzüge-Richtlinie)
+
+- 4. Umfassende Qualitätssicherung für Sicherheitsbauteile für Aufzüge eingeschränkt auf Geschwindigkeitsbegrenzer (Anhang IX ASV 2008 bzw. Anhang IX Aufzüge-Richtlinie)
+
+- 5. Einzelprüfung für Aufzüge (Anhang X ASV 2008 bzw. Anhang X Aufzüge-Richtlinie)
+
+- 6. Konformität mit der Bauart mit stichprobenartiger Prüfung für Sicherheitsbauteile für Aufzüge eingeschränkt auf Geschwindigkeitsbegrenzer (Anhang XI ASV 2008 bzw. Anhang XI Aufzüge-Richtlinie)
+
+- 7. Qualitätssicherung Produkt für Aufzüge (Anhang XII ASV 2008 bzw. Anhang XII Aufzüge-Richtlinie)
+
+- 8. Umfassende Qualitätssicherung für Aufzüge (Anhang XIII ASV 2008 bzw. Anhang XIII Aufzüge-Richtlinie)
+
+- 9. Qualitätssicherung Produktion für Aufzüge (Anhang XIV ASV 2008 bzw. Anhang XIV Aufzüge-Richtlinie)
