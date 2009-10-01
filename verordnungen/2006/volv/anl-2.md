@@ -1,57 +1,59 @@
-ANHANG B
+### ANHANG B
 
-Definition und Bewertung: Vibrationsgrößen
+### Definition und Bewertung: Vibrationsgrößen
 
-Hand-Arm-Vibrationen:
+### Hand-Arm-Vibrationen:
 
-Die Bewertung des Ausmaßes der Exposition gegenüber Hand-Arm-Vibrationen erfolgt anhand der Berechnung des auf einen Bezugszeitraum von 8 Stunden normierten Tagesexpositionswertes a tief hw,8h; dieser wird ausgedrückt als die Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der bewerteten Beschleunigung in den drei orthogonalen Richtungen a tief hwx, a tief hwy, a tief hwz gemäß Kapitel 4 und 5 sowie Anhang A ÖNORM EN ISO 5349-1:2001.
+Die Bewertung des Ausmaßes der Exposition gegenüber Hand-Arm-Vibrationen erfolgt anhand der Berechnung des auf einen Bezugszeitraum von 8 Stunden normierten Tagesexpositionswertes ahw,8h; dieser wird ausgedrückt als die Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der bewerteten Beschleunigung in den drei orthogonalen Richtungen ahwx, ahwy, ahwz gemäß Kapitel 4 und 5 sowie Anhang A ÖNORM EN ISO 5349-1:2001.
 
-a tief hw = Wurzel a 2 tief hwx + a 2 tief hwy + a 2
+/Dokumente/Bundesnormen/NOR40110595/image001.png
 
-tief hwz und a tief hw,8h = a tief hw,Te . Wurzel T tief e/T tief o
+und
 
-mit T tief e als tatsächlicher Expositionsdauer
+/Dokumente/Bundesnormen/NOR40110595/image002.png
 
-zum Beurteilungszeitraum T tief o von 8 h.
+mit Te als tatsächlicher Expositionsdauer zum Beurteilungszeitraum To von 8 h.
 
-Zusammengesetzte Exposition bei Hand-Arm-Vibrationen:
+### Zusammengesetzte Exposition bei Hand-Arm-Vibrationen:
 
-Setzt sich Ausmaß und Dauer der Einwirkung von Hand-Arm-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt-Expositionszeitraum T tief e aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
+Setzt sich Ausmaß und Dauer der Einwirkung von Hand-Arm-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt-Expositionszeitraum Te aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
 
-n
+/Dokumente/Bundesnormen/NOR40110595/image003.png
 
-a tief hw, T tief e = Wurzel(1/T tief e) . Sigma a 2
+mit
 
-i=1
+/Dokumente/Bundesnormen/NOR40110595/image004.png
 
-n
+als gesamte Expositionsdauer, Te,i als i-te Teilexpositionsdauer von n und mit
 
-tief hw, T tief e,i . T tief e,i mit T tief e = Sigma T tief e,i
+/Dokumente/Bundesnormen/NOR40110595/image005.png
 
-i=1
+als i-te Teilexposition von n.
 
-als gesamte Expositionsdauer, T tief e,i als i-te Teilexpositionsdauer von n und mit a tief hw,Te,i als i-te Teilexposition von n.
+### Ganzkörper-Vibrationen:
 
-Ganzkörper-Vibrationen:
+Die Bewertung des Ausmaßes der Exposition gegenüber Ganzkörper-Vibrationen erfolgt anhand der Berechnung des auf den Bezugszeitraum von 8 Stunden normierten Tagesexpositionswertes aw,8h; dieser wird ausgedrückt als Quadratwurzel aus der Summe der Quadrate (Gesamtwert) der Effektivwerte der bewerteten Beschleunigung in den drei orthogonalen Richtungen 1,4.awx, 1,4.awy, awz, gemäß Abschnitt 5, 6 und 7 sowie Anhängen A und B der ÖNORM ISO 2631-1:2005 mit der Maßgabe, dass für sitzende oder stehende Arbeitnehmer/innen die Vektorsumme heranzuziehen ist:
 
-Die Bewertung des Ausmaßes der Exposition gegenüber Ganzkörper-Vibrationen erfolgt anhand der Berechnung der Tagesexposition a tief w,8h; diese wird ausgedrückt als die äquivalente Dauerbeschleunigung für einen Zeitraum von 8 Stunden, berechnet als der höchste Wert der Effektivwerte der bewerteten Beschleunigungen in den drei orthogonalen Richtungen (1,4 a tief wx, 1,4 a tief wy, a tief wz) für eine/n sitzende/n oder stehende/n Arbeitnehmer/in gemäß Abschnitt 5, 6 und 7 sowie Anhängen A und B ISO 2631-1:1997.
+/Dokumente/Bundesnormen/NOR40110595/image006.png
 
-a tief w = Wurzel 1,4 2 . a 2 tief wx + 1,4 2 . a 2 tief wy + a 2 tief wz und a tief w,8h = a tief w,Te . Wurzel T tief e/T tief o mit T tief e als tatsächlicher Expositionsdauer zum Beurteilungszeitraum T tief o von 8 h.
+und
 
-Zusammengesetzte Exposition bei Ganzkörper-Vibrationen:
+/Dokumente/Bundesnormen/NOR40110595/image007.png
 
-Setzt sich Ausmaß und Dauer der Einwirkung von Ganzkörper-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt - Expositionszeitraum T tief e aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
+mit Te als tatsächlicher Expositionsdauer zum Beurteilungszeitraum To von 8 h.
 
-n
+### Zusammengesetzte Exposition bei Ganzkörper-Vibrationen:
 
-a tief w,Te = Wurzel(1/T tief e) . Sigma a 2 tief w,Te,i .
+Setzt sich Ausmaß und Dauer der Einwirkung von Ganzkörper-Vibrationen während eines Arbeitstages aus zwei oder mehreren verschiedenen Anteilen zusammen, so ist die Vibrationsexposition mit dem Gesamt – Expositionszeitraum Te aus den i-ten verschiedenen Anteilen wie folgt zu berechnen:
 
-i=1
+/Dokumente/Bundesnormen/NOR40110595/image008.png
 
-n
+mit
 
-T tief e,i mit T tief e = Sigma T tief e,i als gesamte
+/Dokumente/Bundesnormen/NOR40110595/image004.png
 
-i=1
+als gesamte Expositionsdauer, Te,i als i-te Teilexpositionsdauer von n und mit
 
-Expositionsdauer, T tief e,i als i-te Teilexpositionsdauer von n und mit a tief w,Te,i als i-te Teilexposition von n.
+/Dokumente/Bundesnormen/NOR40110595/image009.png
+
+als i-te Teilexposition von n.
