@@ -1,14 +1,14 @@
 ### Anlage 2
 
-Ausbildungsrahmenplan für amtliche Tierärzte
+## Ausbildungsrahmenplan für amtliche Tierärzte
 
 (Schlachttier- und Fleischuntersuchung sowie Hygienekontrollen)
 
 Die in der Verordnung (EG) Nr. 854/2004 Anhang I Abschnitt III Kapitel IV Teil A genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
 
-Ausbildungsdauer insgesamt: 256 UE
+Ausbildungsdauer insgesamt: 274 UE
 
-Praktische Ausbildung
+## Praktische Ausbildung
 
 Ausbildungsdauer: 200 UE (80 UE im Falle der vertieften Ausbildung im Bereich der Lebensmittelsicherheit im Rahmen des Veterinärmedizinischen Studiums)
 
@@ -16,28 +16,28 @@ Ausbildungsinhalte:
 
 Praktische Anwendung in Schlachtbetrieben, Zerlegungsbetrieben, Wildbearbeitungsbetrieben,Kühlhäusern und Fleischverarbeitungsbetrieben der im theoretischen Teil vermittelten Wissensinhalte.
 
-Theoretische Ausbildung
+## Theoretische Ausbildung
 
-Ausbildungsdauer: 56 UE
+Ausbildungsdauer 74 UE
 
 Ausbildungsinhalte:
 
-- 1. Rechtsbestimmungen
+1. Rechtsbestimmungen
 
-- 2. Internationale Organisationen
+2. Internationale Organisationen
 
-- 3. Lebensmitteltechnologie und -verarbeitung
+3. Lebensmitteltechnologie und -verarbeitung
 
-- 4. Lebensmittelsicherheit
+4. Lebensmittelsicherheit
 
-- 5. Überwachung und Statistik
+5. Überwachung und Statistik
 
-- 6. TSE und tierische Nebenprodukte
+6. TSE und tierische Nebenprodukte
 
-- 7. Tierschutz
+7. Tierschutz
 
-- 8. Lebensmittelbedingte Krankheitsausbrüche
+8. Lebensmittelbedingte Krankheitsausbrüche
 
-- 9. Amtliche Kontrollen
+9. Amtliche Kontrollen
 
 Die theoretische Ausbildung kann durch die Absolvierung der vertieften Ausbildung im Rahmen des veterinärmedizinischen Studiums ganz oder teilweise ersetzt werden.
