@@ -56,23 +56,17 @@
 
 | Datum der Prioritätenklassifizierung: | 28.6.1991 |
 
-| ALTLAST K4: Flatschacherstraße-Lastenstraße |
+| ALTLAST K4: Flatschacherstraße/Lastenstraße |
 
-| Bezirk: | Klagenfurt |
-
-| Gemeinde: | Klagenfurt |
-
-| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
-
-| Grundstücksnummern: | 558/2, 879, 947 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt Klagenfurt St. Ruprecht bei Klagenfurt (72175) 879, 886, .947 |
 
 | Art der Altlast: | Altstandort |
 
-| Datum der Altlastausweisung: 5.9.1990 |
+| Datum der Altlastausweisung: | 5.9.1990 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 20.4.1992 |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
 | ALTLAST K5: Donau Chemie Brückl |
 

@@ -584,21 +584,15 @@
 
 | ALTLAST N33: Werft Korneuburg |
 
-| Bezirk: | Korneuburg |
-
-| Gemeinde: | Korneuburg |
-
-| Katastralgemeinde: | Korneuburg (11006) |
-
-| Grundstücksnummern: | 533/10, 533/15, 533/17, 533/24, 533/49, 533/50, 533/56, 533/57, 916/1, 916/2, .1325, .1326, .1327, .1328, 1334/2, 1334/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Korneuburg Korneuburg (11006) 533/17, 533/49, 533/57, 533/62, 533/63, 533/64, 533/65, 533/66, 533/67, 533/68, 533/69, 533/70, 533/71, 533/72, 533/73, 533/74, 533/75, 533/76, 533/77, .768, .769, 916/1, 916/2, 917, 1264/1, 1264/2, 1334/2, 1334/4, 1334/5, 1334/6 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 6.7.1999 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 2.2.2000 |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
 | ALTLAST N34: Neunkirchner Schraubenwerke |
 
@@ -1141,3 +1135,27 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2008 |
+
+| ALTLAST N64: Industriegelände Moosbierbaum – Teilfläche Nord |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Tulln Zwentendorf an der Donau Erpersdorf (20121) 502/2 Dürnrohr (20115) 414/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.10.2009 |
+
+| Prioritätenklasse: | - |
+
+| Datum der Prioritätenklassifizierung: | - |
+
+| ALTLAST N65: Deponie OMV – Zwölfaxing |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Zwölfaxing Zwölfaxing (05224) 641/3, 646/5 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.10.2009 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |

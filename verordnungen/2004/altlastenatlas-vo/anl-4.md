@@ -1351,3 +1351,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+
+| ALTLAST O76: Kokerei Linz |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz St. Peter (45208) 146/12, 147/4, 179/1, 324/4, 366, 1063/3, 1063/4 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.10.2009 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |

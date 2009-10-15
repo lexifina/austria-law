@@ -10,7 +10,7 @@
 
 | Katastralgemeinde: | Sukdull (66428) |
 
-| Grundstücksnummern: | 37/1, 812/4, 812/11 |
+| Grundstücksnummern: | .37/1, 812/4, 812/11 |
 
 | Art der Altlast: | Altstandort |
 
@@ -112,21 +112,15 @@
 
 | ALTLAST ST7: Gärtnerei Thianich |
 
-| Bezirk: | Graz-Umgebung |
-
-| Gemeinde: | Zettling |
-
-| Katastralgemeinde: | Zettling (63294) |
-
-| Grundstücksnummern: | 51/5 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Zettling Zettling (63294) 51/5 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 26.8.1992 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 6.11.1992 |
+| Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
 | ALTLAST ST8: Bildröhrenwerk Lebring |
 
@@ -254,7 +248,7 @@
 
 | Katastralgemeinde: | Eibiswald (61112) |
 
-| Grundstücksnummern: | 70, 923/3 |
+| Grundstücksnummern: | .70, 923/3 |
 
 | Art der Altlast: | Altstandort |
 
@@ -380,7 +374,7 @@
 
 | Katastralgemeinde: | Judenburg (65013) |
 
-| Grundstücksnummern: | 58/1, .949 |
+| Grundstücksnummern: | .58/1, .949 |
 
 | Art der Altlast: | Altstandort |
 
