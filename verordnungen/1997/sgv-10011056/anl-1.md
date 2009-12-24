@@ -1,379 +1,365 @@
 ### Anhang
 
-- 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl.II Nr.374/1997:
+| 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl.II Nr.374/1997: |
 
-Substanz: Mengen in Gramm:
+| Substanz: | Mengen in Gramm: |
 
-Acetorphin 20,0
+| Acetorphin | 20,0 |
 
-Acetyl-alpha-methylfentanyl 1,0
+| Acetyl-alpha-methylfentanyl | 1,0 |
 
-Acetylmethadol 20,0
+| Acetylmethadol | 20,0 |
 
-Alfentanil 1,0
+| Alfentanil | 1,0 |
 
-Allylprodin 24,0
+| Allylprodin | 24,0 |
 
-Alphacetylmethadol 20,0
+| Alphacetylmethadol | 20,0 |
 
-Alphameprodin 24,0
+| Alphameprodin | 24,0 |
 
-Alphamethadol 20,0
+| Alphamethadol | 20,0 |
 
-Alpha-methylfentanyl 0,5
+| Alpha-methylfentanyl | 0,5 |
 
-Alpha-methylthiofentanyl 0,1
+| Alpha-methylthiofentanyl | 0,1 |
 
-Alphaprodin 24,0
+| Alphaprodin | 24,0 |
 
-Anileridin 13,0
+| Anileridin | 13,0 |
 
-Benzethidin 13,0
+| Benzethidin | 13,0 |
 
-Benzylmorphin 20,0
+| Benzylmorphin | 20,0 |
 
-Betacetylmethadol 20,0
+| Betacetylmethadol | 20,0 |
 
-Beta-hydroxyfentanyl 1,0
+| Beta-hydroxyfentanyl | 1,0 |
 
-Beta-hydroxy-3-methylfentanyl 0,1
+| Beta-hydroxy-3-methylfentanyl | 0,1 |
 
-Betameprodin 24,0
+| Betameprodin | 24,0 |
 
-Betamethadol 20,0
+| Betamethadol | 20,0 |
 
-Betaprodin 24,0
+| Betaprodin | 24,0 |
 
-Bezitramid 3,0
+| Bezitramid | 3,0 |
 
-Clonitazen 3,0
+| Clonitazen | 3,0 |
 
-Cocain 15,0
+| Cocain | 15,0 |
 
-Codein-N-oxid 20,0
+| Codein-N-oxid | 20,0 |
 
-Codoxim 20,0
+| Codoxim | 20,0 |
 
-Desomorphin 20,0
+| Desomorphin | 20,0 |
 
-Dextromoramid 10,0
+| Dextromoramid | 10,0 |
 
-Diampromid 24,0
+| Diampromid | 24,0 |
 
-Diethylthiambuten 10,0
+| Diethylthiambuten | 10,0 |
 
-Difenoxin 0,6
+| Difenoxin | 0,6 |
 
-Dihydromorphin 20,0
+| Dihydromorphin | 20,0 |
 
-Dimenoxadol 20,0
+| Dimenoxadol | 20,0 |
 
-Dimepheptanol 20,0
+| Dimepheptanol | 20,0 |
 
-Dimethylthiambuten 10,0
+| Dimethylthiambuten | 10,0 |
 
-Dioxaphetylbutyrat 10,0
+| Dioxaphetylbutyrat | 10,0 |
 
-Diphenoxylat 3,0
+| Diphenoxylat | 3,0 |
 
-Dipipanon 1,5
+| Dipipanon | 1,5 |
 
-Drotebanol 20,0
+| Drotebanol | 20,0 |
 
-Ecgonin, seine Ester und Derivate, die in
+| Ecgonin, seine Ester und Derivate, die in Ecgonin und Cocain umgewandelt werden können | 20,0 |
 
-Ecgonin und Cocain umgewandelt werden
+| Ethylmethylthiambuten | 10,0 |
 
-können 20,0
+| Etonitazen | 3,0 |
 
-Ethylmethylthiambuten 10,0
+| Etorphin | 20,0 |
 
-Etonitazen 3,0
+| Etoxeridin | 3,0 |
 
-Etorphin 20,0
+| Fentanyl | 0,5 |
 
-Etoxeridin 3,0
+| Furethidin | 3,0 |
 
-Fentanyl 0,5
+| Heroin, Diacetylmorphin | 3,0 |
 
-Furethidin 3,0
+| Hydrocodon | 20,0 |
 
-Heroin, Diacetylmorphin 3,0
+| Hydromorphinol | 20,0 |
 
-Hydrocodon 20,0
+| Hydromorphon | 3,0 |
 
-Hydromorphinol 20,0
+| Hydroxypethidin | 20,0 |
 
-Hydromorphon 3,0
+| Isomethadon | 10,0 |
 
-Hydroxypethidin 20,0
+| Ketobemidon | 2,0 |
 
-Isomethadon 10,0
+| Levacetylmethadol | 20,0 |
 
-Ketobemidon 2,0
+| Levomethorphan, ausgenommen Dextromethorphan | 1,2 |
 
-Levacetylmethadol 20,0
+| Levomoramid | 10,0 |
 
-Levomethorphan, ausgenommen
+| Levophenacylmorphan | 1,2 |
 
-Dextromethorphan 1,2
+| Levorphanol | 1,2 |
 
-Levomoramid 10,0
+| Metazocin | 0,6 |
 
-Levophenacylmorphan 1,2
+| Methadon | 10,0 |
 
-Levorphanol 1,2
+| Methadon-Zwischenprodukt | 20,0 |
 
-Metazocin 0,6
+| Methyldesorphin | 20,0 |
 
-Methadon 10,0
+| Methyldihydromorphin | 20,0 |
 
-Methadon-Zwischenprodukt 20,0
+| 3-Methylfentanyl | 0,1 |
 
-Methyldesorphin 20,0
+| 3-Methylthiofentanyl | 0,1 |
 
-Methyldihydromorphin 20,0
+| Metopon | 3,0 |
 
-3-Methylfentanyl 0,1
+| Monoacetylmorphin, 6-Acetyl-Morphin | 3,0 |
 
-3-Methylthiofentanyl 0,1
+| Moramid-Zwischenprodukt | 20,0 |
 
-Metopon 3,0
+| Morpheridin | 13,0 |
 
-Moramid-Zwischenprodukt 20,0
+| Morphin | 10,0 |
 
-Morpheridin 13,0
+| Morphinmethobromid und andere quartäre Salze des Morphins | 20,0 |
 
-Morphin 10,0
+| Morphin-N-oxid | 20,0 |
 
-Morphinmethobromid und andere quartäre
+| MPPP | 2,0 |
 
-Salze des Morphins 20,0
+| Myrophin | 0,6 |
 
-Morphin-N-oxid 20,0
+| Nicomorphin | 20,0 |
 
-MPPP 2,0
+| Noracymethadol | 20,0 |
 
-Myrophin 0,6
+| Norlevorphanol | 1,2 |
 
-Nicomorphin 20,0
+| Normethadon | 15,0 |
 
-Noracymethadol 20,0
+| Normorphin | 20,0 |
 
-Norlevorphanol 1,2
+| Norpipanon | 6,0 |
 
-Normethadon 15,0
+| Oripavin | 20,0 |
 
-Normorphin 20,0
+| Oxycodon | 20,0 |
 
-Norpipanon 6,0
+| Oxymorphon | 2,0 |
 
-Oripavin 20,0
+| Para-fluorofentanyl | 0,5 |
 
-Oxycodon 20,0
+| PEPAP | 2,0 |
 
-Oxymorphon 2,0
+| Pethidin | 20,0 |
 
-Para-fluorofentanyl 0,5
+| Pethidin-Zwischenprodukt A | 40,0 |
 
-PEPAP 2,0
+| Pethidin-Zwischenprodukt B | 40,0 |
 
-Pethidin 20,0
+| Pethidin-Zwischenprodukt C | 40,0 |
 
-Pethidin-Zwischenprodukt A 40,0
+| Phenadoxon | 1,5 |
 
-Pethidin-Zwischenprodukt B 40,0
+| Phenampromid | 1,0 |
 
-Pethidin-Zwischenprodukt C 40,0
+| Phenazocin | 0,6 |
 
-Phenadoxon 1,5
+| Phenomorphan | 1,2 |
 
-Phenampromid 1,0
+| Phenoperidin | 3,0 |
 
-Phenazocin 0,6
+| Piminodin | 3,0 |
 
-Phenomorphan 1,2
+| Piritramid | 15,0 |
 
-Phenoperidin 3,0
+| Proheptazin | 20,0 |
 
-Piminodin 3,0
+| Properidin | 3,0 |
 
-Piritramid 15,0
+| Racemethorphan | 1,2 |
 
-Proheptazin 20,0
+| Racemoramid | 10,0 |
 
-Properidin 3,0
+| Racemorphan | 1,2 |
 
-Racemethorphan 1,2
+| Remifentanil | 0,1 |
 
-Racemoramid 10,0
+| Sufentanil | 0,01 |
 
-Racemorphan 1,2
+| Thebacon | 3,0 |
 
-Remifentanil 0,1
+| Thebain | 15,0 |
 
-Sufentanil 0,01
+| Thiofentanyl | 0,5 |
 
-Thebacon 3,0
+| Tilidin | 36,0 |
 
-Thebain 15,0
+| Trimeperidin | 40,0 |
 
-Thiofentanyl 0,5
+| 2. Suchtgifte gemäß Anhang II der Suchtgiftverordnung: |
 
-Tilidin 36,0
+| Substanz: | Mengen in Gramm: |
 
-Trimeperidin 40,0
+| Acetyldihydrocodein | 30,0 |
 
-2. Suchtgifte gemäß Anhang II der Suchtgiftverordnung:
+| Äthylmorphin | 20,0 |
 
-Substanz: Mengen in Gramm:
+| Codein | 30,0 |
 
-Acetyldihydrocodein 30,0
+| Dextropropoxyphen | 40,0 |
 
-Äthylmorphin 20,0
+| Dihydrocodein | 30,0 |
 
-Codein 30,0
+| Ethylmorphin | 20,0 |
 
-Dextropropoxyphen 40,0
+| Nicocodin | 6,0 |
 
-Dihydrocodein 30,0
+| Nicodicodin | 6,0 |
 
-Ethylmorphin 20,0
+| Norcodein | 30,0 |
 
-Nicocodin 6,0
+| Pholcodin | 10,0 |
 
-Nicodicodin 6,0
+| Propiram | 20,0 |
 
-Norcodein 30,0
+| 3. Suchtgifte gemäß Anhang IV der Suchtgiftverordnung: |
 
-Pholcodin 10,0
+| Substanz: | Mengen in Gramm: |
 
-Propiram 20,0
+| Amphetamin | 10,0 |
 
-3. Suchtgifte gemäß Anhang IV der Suchtgiftverordnung:
+| Buprenorphin | 1,0 |
 
-Substanz: Mengen in Gramm:
+| Dexamphetamin | 10,0 |
 
-Amphetamin 10,0
+| Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten | 20,0 |
 
-Buprenorphin 1,0
+| Fenetyllin | 25,0 |
 
-Dexamphetamin 10,0
+| Levamfetamin | 10,0 |
 
-Delta-9-Tetrahydrocannabinol und dessen
+| Levomethamphetamin | 10,0 |
 
-stereochemischen Varianten 20,0
+| Mecloqualon | 40,0 |
 
-Fenetyllin 25,0
+| Methamphetamin | 10,0 |
 
-Levamfetamin 10,0
+| Methamphetamin-Razemat | 10,0 |
 
-Levomethamphetamin 10,0
+| Methaqualon | 40,0 |
 
-Mecloqualon 40,0
+| Methylphenidat | 10,0 |
 
-Methamphetamin 10,0
+| Pentazocin | 50,0 |
 
-Methamphetamin-Razemat 10,0
+| Phencyclidin | 1,0 |
 
-Methaqualon 40,0
+| Phenmetrazin | 30,0 |
 
-Methylphenidat 10,0
+| Secobarbital | 10,0 |
 
-Pentazocin 50,0
+| Tramadol | 40,0 |
 
-Phencyclidin 1,0
+| Zipeprol | 40,0 |
 
-Phenmetrazin 30,0
+| 4. Suchtgifte gemäß Anhang V der Suchtgiftverordnung: |
 
-Secobarbital 10,0
+| Substanz: | Mengen in Gramm: |
 
-Tramadol 40,0
+| N-Äthyl MDA | 30,0 |
 
-Zipeprol 40,0
+| Brolamfetamin, DOB | 1,0 |
 
-4. Suchtgifte gemäß Anhang V der Suchtgiftverordnung:
+| Benzylpiperazin (BZP) | 40,0 |
 
-Substanz: Mengen in Gramm:
+| Cathinon | 4,0 |
 
-N-Äthyl MDA 30,0
+| 2C-B | 12,0 |
 
-Brolamfetamin, DOB 1,0
+| 2C-I | 12,0 |
 
-Benzylpiperazin (BZP) 40,0
+| 2C-T-2 | 12,0 |
 
-Cathinon 4,0
+| 2C-T-7 | 12,0 |
 
-2C-B 12,0
+| DET | 3,0 |
 
-2C-I 12,0
+| DMA | 30,0 |
 
-2C-T-2 12,0
+| DMHP | 30,0 |
 
-2C-T-7 12,0
+| DMT | 3,0 |
 
-DET 3,0
+| DOET | 30,0 |
 
-DMA 30,0
+| Eticyclidin, PCE | 2,0 |
 
-DMHP 30,0
+| Etryptamin | 3,0 |
 
-DMT 3,0
+| N-Hydroxy MDA | 30,0 |
 
-DOET 30,0
+| (+)-Lysergid, LSD, LSD-25 | 0,01 |
 
-Eticyclidin, PCE 2,0
+| MBDB | 30,0 |
 
-Etryptamin 3,0
+| MDE | 30,0 |
 
-N-Hydroxy MDA 30,0
+| MDMA | 30,0 |
 
-(+)-Lysergid, LSD, LSD-25 0,01
+| Mescalin | 120,0 |
 
-MBDB 30,0
+| Methcathinon | 4,0 |
 
-MDE 30,0
+| 4-Methylaminorex | 10,0 |
 
-MDMA 30,0
+| MMDA | 30,0 |
 
-Mescalin 120,0
+| 4-MTA | 10,0 |
 
-Methcathinon 4,0
+| Parahexyl | 20,0 |
 
-4-Methylaminorex 10,0
+| PMA | 30,0 |
 
-MMDA 30,0
+| PMMA | 30,0 |
 
-4-MTA 10,0
+| Psilocin, Psilotin | 3,0 |
 
-Parahexyl 20,0
+| Psilocybin | 3,0 |
 
-PMA 30,0
+| Rolicyclidin, PHP, PCPY | 2,0 |
 
-PMMA 30,0
+| STP, DOM | 1,0 |
 
-Psilocin, Psilotin 3,0
+| Tenamfetamin, MDA | 30,0 |
 
-Psilocybin 3,0
+| Tenocyclidin, TCP | 2,0 |
 
-Rolicyclidin, PHP, PCPY 2,0
+| Tetrahydrocannabinol, die folgenden Isomere Delta 6a (10a), Delta 6a (7), Delta 7, Delta 8, Delta 9, Delta 10, Delta 9 (11) und deren stereochemischen Varianten 20,0 |
 
-STP, DOM 1,0
+| THCA | 40,0 |
 
-Tenamfetamin, MDA 30,0
+| TMA | 30,0 |
 
-Tenocyclidin, TCP 2,0
-
-Tetrahydrocannabinol, die folgenden Isomere
-
-Delta 6a (10a), Delta 6a (7), Delta 7,
-
-Delta 8, Delta 9, Delta 10, Delta 9 (11)
-
-und deren stereochemischen Varianten 20,0
-
-THCA 40,0
-
-TMA 30,0
-
-TMA-2 18,0
+| TMA-2 | 18,0 |
