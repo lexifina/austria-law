@@ -1,6 +1,6 @@
 ### Anlage
 
-### Ernennungserfordernisse
+## Ernennungserfordernisse
 
 ### Artikel I
 
@@ -40,576 +40,96 @@
 
 (10) Auf das Verfahren gemäß Abs. 8 und 9 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Dem Antragsteller ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Bewerbers zu erlassen.
 
-## Artikel II
+### Artikel II
 
-### 1. VERWENDUNGSGRUPPE L 1
+| 1. VERWENDUNGSGRUPPE L 1 |
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-____________________________________________________________________
+| Verwendung | Erfordernis |
 
-Verwendung Erfordernis
+| 1.1. Lehrer an land- und forstwirtschaftlichen Fachschulen, facheinschlägiges soweit sie nicht in den folgenden Diplom- oder Verwendungen erfasst werden | a) Ein abgeschlossenesMagisterstudium gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG an der Universität für Bodenkultur Wien, |
 
-____________________________________________________________________
+| b) überdies der Erwerb des akademischen Grades des Bachelor of Education (BEd) gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 an der Hochschule für Agrar- und Umweltpädagogik Wien bzw. die Diplomprüfung für das Lehramt und die Befähigungsprüfung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst. |
 
-1.1. Lehrer an land- und a) Ein abgeschlossenes
+| 1.2. Lehrer für Religion an land- und forstwirtschaftlichen Fachschulen | Ein abgeschlossenes theologisches Universitätsstudium durch den Erwerb eines Diplom- oder Magisterstudiums gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG. |
 
-forstwirtschaftlichen Fachschulen, facheinschlägiges
+| 1.3. Lehrpersonen für einzelne Unterrichtsgegenstände an den in Z 1.1 angeführten Schulen. | (1) Eine den Unterrichtsgegenständen entsprechende abgeschlossene Universitätsausbildung (Lehramt) durch den Erwerb eines Diplomgrades in zwei Unterrichtsfächern gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG. |
 
-soweit sie nicht in den folgenden Diplom- oder
+| (2) Bei Lehrpersonen für Unterrichtsgegenstände im Bereich der Wirtschaft eine nach Erwerb eines Diplom- oder Magistergrades gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG des Studiums der Wirtschaftspädagogik zurückgelegte zweijährige facheinschlägige Berufspraxis. |
 
-Verwendungen erfasst werden Magisterstudium gemäß
+| (3) Soweit keine den Unterrichtsgegenständen entsprechende universitäre Lehramtsausbildung vorgesehen ist oder für die Unterrichtsgegenstände im Bereich der Mathematik, Physik, Chemie, Informatik oder Wirtschaft, werden die Erfordernisse des Abs. 1 auch erfüllt durch |
 
-§ 87 Abs. 1 des
+| a) eine den Unterrichtsgegenständen entsprechende abgeschlossene Hochschulbildung durch |
 
-Universitätsgesetzes
+| aa) den Erwerb eines Diplom- oder Magistergrades gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG oder |
 
-2002 bzw. § 66 Abs. 1
+| bb) den Erwerb eines akademischen Grades gemäß § 5 Abs. 2 des Fachhochschul-Studiengesetzes aufgrund des Abschlusses eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges, |
 
-UniStG an der
+| jeweils mit |
 
-Universität für
+| b) dem Erwerb des akademischen Grades des Bachelor of Education (BEd) gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 an der Hochschule für Agrar- und Umweltpädagogik Wien bzw. die Diplomprüfung für das Lehramt und die Befähigungsprüfung für den land- und forstwirtschaftlichen Förderungsdienst oder |
 
-Bodenkultur Wien,
+| c) einer vierjährigen einschlägigen Berufspraxis. |
 
-b) überdies der Erwerb des
-
-akademischen Grades des
-
-Bachelor of Education
-
-(BEd) gemäß § 65 Abs. 1
-
-des Hochschulgesetzes
-
-2005 an der Hochschule
-
-für Agrar- und
-
-Umweltpädagogik Wien bzw.
-
-die Diplomprüfung für das
-
-Lehramt und die
-
-Befähigungsprüfung für
-
-den land- und
-
-forstwirtschaftlichen
-
-Beratungs- und
-
-Förderungsdienst.
-
-1.2. Lehrer für Religion an Ein abgeschlossenes
-
-land- und forstwirtschaftlichen theologisches
-
-Fachschulen Universitätsstudium durch den
-
-Erwerb eines Diplom- oder
-
-Magisterstudiums gemäß § 87
-
-Abs. 1 des Universitätsgesetzes
-
-2002 bzw. § 66 Abs. 1 UniStG.
-
-1.3. Lehrer für einzelne (1) Eine den
-
-Unterrichtsgegenstände an den in Unterrichtsgegenständen
-
-Z 1.1 angeführten Schulen. entsprechende
-
-abgeschlossene
-
-Universitätsausbildung
-
-(Lehramt) durch den Erwerb
-
-eines Diplomgrades in zwei
-
-Unterrichtsfächern gemäß
-
-§ 87 Abs. 1 des
-
-Universitätsgesetzes 2002
-
-bzw. § 66 Abs. 1 UniStG.
-
-(2) Soweit keine den
-
-Unterrichtsgegenständen
-
-entsprechende universitäre
-
-Lehramtsausbildung
-
-vorgesehen ist, werden die
-
-Erfordernisse des Abs. 1
-
-ersetzt durch
-
-a) eine den
-
-Unterrichtsgegenständen
-
-entsprechende
-
-abgeschlossene
-
-Hochschulbildung durch
-
-aa) den Erwerb eines
-
-Diplom- oder
-
-Magistergrades gemäß
-
-§ 87 Abs. 1 des
-
-Universitätsgesetzes
-
-2002 bzw. § 66
-
-Abs. 1 UniStG oder
-
-bb) den Erwerb eines
-
-akademischen Grades
-
-gemäß § 5 Abs. 2 des
-
-Fachhochschul-
-
-Studiengesetzes
-
-aufgrund des
-
-Abschlusses eines
-
-Fachhochschul-
-
-Masterstudienganges
-
-oder eines
-
-Fachhochschul-
-
-Diplomstudienganges,
-
-jeweils mit
-
-b) einer vierjährigen
-
-einschlägigen
-
-Berufspraxis.
-
-### 2. VERWENDUNGSGRUPPE L 2a 2
+| 2. VERWENDUNGSGRUPPE L 2a 2 |
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-____________________________________________________________________
+| Verwendung | Erfordernis |
 
-Verwendung Erfordernis
+| 2.1. Lehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen, soweit sie nicht in den folgenden Verwendungen erfasst werden | a) Die erfolgreiche Ablegung der Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt, |
 
-____________________________________________________________________
+| b) überdies der Erwerb des akademischen Grades des Bachelor of Education (BEd) gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 an der Hochschule für Agrar- und Umweltpädagogik Wien bzw. die Diplomprüfung für das Lehramt und die Befähigungsprüfung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst |
 
-2.1. Lehrer an land- und a) Die erfolgreiche
+| 2.2. Lehrpersonen für Religion in land- und forstwirtschaftlichen Berufs- und Fachschulen, soweit sie nicht von Z 1.2 erfasst werden | a) Die Lehramtsausbildung für Religionslehrer durch den Erwerb des akademischen Grades des Bachelor of Education (BEd) gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 für das Lehramt für Religion bzw. ein der Verwendung entsprechendes Diplom gemäß AStG an einer Religionspädagogischen Akademie oder |
 
-forstwirtschaftlichen Berufs- und Ablegung der
+| b) die erfolgreiche Ablegung der Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule und die der Verwendung entsprechende Lehrbefähigung auf Grund einer Ausbildung, die der Ausbildung an einer Pädagogischen Hochschule bzw. an einer Religionspädagogischen Akademie hinsichtlich Bildungshöhe und Dauer vergleichbar ist, oder |
 
-Fachschulen, soweit sie nicht in Reife- und Diplomprüfung
+| c) durch den Erwerb eines Diplom- oder Magistergrades gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG der theologischen Studien. |
 
-den folgenden Verwendungen erfasst bzw. Reifeprüfung an
+| 2.3. Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen | Das den Unterrichtsgegenständen entsprechende Lehramt bzw. der Erwerb des akademischen Grades des Bachelor of Education (BEd) gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 bzw. Diplom gemäß AStG an einer Land- und forstwirtschaftlichen berufspädagogischen, Pädagogischen oder Berufspädagogischen Akademie oder eine nach der Reife- und Diplomprüfung bzw. Reifeprüfung nach schulrechtlichen Vorschriften erworbene gleichwertige Lehrbefähigung. |
 
-werden einer höheren land- und
+| 2.4. Lehrer für den forstwirtschaftlichen Fachunterricht an land- und forstwirtschaftlichen Berufs- und Fachschulen | Der Erwerb des akademischen Grades des Bachelor of Education (BEd) gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 an der Hochschule für Agrar- undUmweltpädagogik Wien bzw. die Diplomprüfung für das Lehramt und die Befähigungsprüfung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst und |
 
-forstwirtschaftlichen
+| a) die erfolgreiche Absolvierung einer höheren Lehranstalt für Forstwirtschaft, oder |
 
-Lehranstalt,
+| b) die erfolgreiche Absolvierung einer Försterschule und eine sechsjährige Berufspraxis. |
 
-b) überdies der Erwerb des
-
-akademischen Grades des
-
-Bachelor of Education
-
-(BEd) gemäß § 65 Abs. 1
-
-des Hochschulgesetzes
-
-2005 an der Hochschule
-
-für Agrar- und
-
-Umweltpädagogik Wien bzw.
-
-die Diplomprüfung für das
-
-Lehramt und die
-
-Befähigungsprüfung für
-
-den land- und
-
-forstwirtschaftlichen
-
-Beratungs- und
-
-Förderungsdienst.
-
-2.2. Lehrer für Religion in a) Die Lehramtsausbildung
-
-land- und forstwirtschaftlichen für Religionslehrer
-
-Berufs- und Fachschulen durch den Erwerb des
-
-akademischen Grades des
-
-Bachelor of Education
-
-(BEd) gemäß § 65 Abs. 1
-
-des Hochschulgesetzes
-
-2005 für das Lehramt
-
-für Religion bzw. ein
-
-der Verwendung
-
-entsprechendes Diplom
-
-gemäß AStG an einer
-
-Religionspädagogischen
-
-Akademie oder
-
-b) die erfolgreiche
-
-Ablegung der Reife- und
-
-Diplomprüfung bzw.
-
-Reifeprüfung an einer
-
-höheren Schule und die
-
-der Verwendung
-
-entsprechende
-
-Lehrbefähigung auf Grund
-
-einer Ausbildung, die
-
-der Ausbildung an einer
-
-Pädagogischen Hochschule
-
-bzw. an einer
-
-Religionspädagogischen
-
-Akademie hinsichtlich
-
-Bildungshöhe und Dauer
-
-vergleichbar ist, oder
-
-c) durch den Erwerb eines
-
-Diplom- oder
-
-Magistergrades gemäß
-
-§ 87 Abs. 1 des
-
-Universitätsgesetzes
-
-2002 bzw. § 66 Abs. 1
-
-UniStG der theologischen
-
-Studien.
-
-2.3. Lehrer für einzelne Das den
-
-Unterrichtsgegenstände an land- Unterrichtsgegenständen
-
-und forstwirtschaftlichen Berufs- entsprechende Lehramt bzw.
-
-und Fachschulen der Erwerb des akademischen
-
-Grades des Bachelor of Education
-
-(BEd) gemäß § 65 Abs. 1 des
-
-Hochschulgesetzes 2005 bzw.
-
-Diplom gemäß AStG an einer Land-
-
-und forstwirtschaftlichen
-
-berufspädagogischen,
-
-Pädagogischen oder
-
-Berufspädagogischen Akademie
-
-oder eine nach der Reife- und
-
-Diplomprüfung bzw. Reifeprüfung
-
-nach schulrechtlichen
-
-Vorschriften erworbene
-
-gleichwertige Lehrbefähigung.
-
-2.4. Lehrer für den Der Erwerb des akademischen
-
-forstwirtschaftlichen Grades des Bachelor of Education
-
-Fachunterricht an land- und (BEd) gemäß § 65 Abs. 1 des
-
-forstwirtschaftlichen Berufs- Hochschulgesetzes 2005 an der
-
-und Fachschulen Hochschule für Agrar- und
-
-Umweltpädagogik Wien bzw.
-
-Die Diplomprüfung für das
-
-Lehramt und die
-
-Befähigungsprüfung für den
-
-land- und forstwirtschaftlichen
-
-Beratungs- und Förderungsdienst
-
-und
-
-a) die erfolgreiche
-
-Absolvierung einer
-
-höheren Lehranstalt für
-
-Forstwirtschaft, oder
-
-b) die erfolgreiche
-
-Absolvierung einer
-
-Försterschule und eine
-
-sechsjährige
-
-Berufspraxis.
-
-### 3. VERWENDUNGSGRUPPE L 2a 1
+| 3. VERWENDUNGSGRUPPE L 2a 1 |
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-____________________________________________________________________
+| Verwendung | Erfordernis |
 
-Verwendung Erfordernis
+| 3.1. Lehrer für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Berufs- und Fachschulen, soweit sie nicht die Erfordernisse für eine höhere Verwendungsgruppe erfüllen | (1) Der Erwerb des akademischen Grades des Bachelor of Education (BEd) gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 für das Lehramt an Volksschulen oder an der Hochschule für Agrar- und Umweltpädagogik Wien bzw. das Lehramt für Volksschulen an einer Pädagogischen Akademie oder die Diplomprüfung für das Lehramt und die Befähigungsprüfung für den land- und forstwirtschaftlichen Beratungs- und Förderungsdienst. |
 
-____________________________________________________________________
+| (2) Die Erfordernisse des Abs. 1 werden bei Religionslehrern ersetzt durch den Erwerb eines Diplom- oder Magistergrades gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 bzw. § 66 Abs. 1 UniStG der theologischen Studien oder ein Lehramt an einer Pädagogischen Hochschule bzw. Religionspädagogischen Akademie. |
 
-3.1. Lehrer für einzelne (1) Der Erwerb des akademischen
-
-Unterrichtsgegenstände an land- Grades des Bachelor of
-
-und forstwirtschaftlichen Berufs- Education (BEd) gemäß § 65
-
-und Fachschulen, soweit sie nicht Abs. 1 des
-
-die Erfordernisse für eine höhere Hochschulgesetzes 2005 für
-
-Verwendungsgruppe erfüllen das Lehramt an Volksschulen
-
-oder an der Hochschule für
-
-Agrar- und Umweltpädagogik
-
-Wien bzw. das
-
-Lehramt für Volksschulen an
-
-einer Pädagogischen
-
-Akademie oder die
-
-Diplomprüfung für das
-
-Lehramt und die
-
-Befähigungsprüfung für den
-
-land- und
-
-forstwirtschaftlichen
-
-Beratungs- und
-
-Förderungsdienst.
-
-(2) Die Erfordernisse des
-
-Abs. 1 werden bei
-
-Religionslehrern ersetzt
-
-durch den Erwerb eines
-
-Diplom- oder Magistergrades
-
-gemäß § 87 Abs. 1 des
-
-Universitätsgesetzes 2002
-
-bzw. § 66 Abs. 1 UniStG der
-
-theologischen Studien oder
-
-ein Lehramt an einer
-
-Pädagogischen Hochschule
-
-bzw. Religionspädagogischen
-
-Akademie.
-
-### 4. VERWENDUNGSGRUPPE L 2b 1
+| 4. VERWENDUNGSGRUPPE L 2b 1 |
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-____________________________________________________________________
+| Verwendung | Erfordernis |
 
-Verwendung Erfordernis
+| 4.1. Lehrpersonen für einzelne Unterrichtsgegenstände an land- und forstwirtschaftlichen Fachschulen, soweit sie nicht die Erfordernisse für eine der Verwendungsgruppen L 2a oder eine höhere Verwendungsgruppe erfüllen | (1) Die erfolgreiche Ablegung der Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren land- und forstwirtschaftlichen oder sonstigen höheren berufsbildenden Lehranstalt oder die erfolgreiche Ablegung der Berufsreifeprüfung. |
 
-____________________________________________________________________
+| (2) Die Erfordernisse des Abs. 1 werden ersetzt durch die Erlernung eines einschlägigen Lehrberufes, überdies eine nach Vollendung des 18. Lebensjahres zurückgelegte sechsjährige Berufspraxis mit besonderen Leistungen auf dem in Betracht kommenden Fachgebiet. |
 
-4.1. Lehrer für einzelne (1) Die erfolgreiche
+| 4.2. Lehrer für Bewegung und Sport | Die erfolgreiche Ablegung der |
 
-Unterrichtsgegenstände an land- Ablegung der Reife- und
+| a) Befähigungsprüfung für Leibeserzieher an Schulen oder |
 
-und forstwirtschaftlichen Diplomprüfung bzw.
+| b) Abschlussprüfungen der staatlichen Sportlehrerausbildung mit dem Spezialfach Leibeserziehung an Schulen an einer Schule zur Ausbildung von Leibeserziehern. |
 
-Fachschulen, soweit sie nicht die Reifeprüfung an einer
-
-Erfordernisse für eine der höheren land- und
-
-Verwendungsgruppen L 2a oder eine forstwirtschaftlichen oder
-
-höhere Verwendungsgruppe erfüllen sonstigen höheren
-
-berufsbildenden
-
-Lehranstalt.
-
-(2) Die Erfordernisse des
-
-Abs. 1 werden ersetzt durch
-
-die Erlernung eines
-
-einschlägigen Lehrberufes,
-
-überdies eine nach
-
-Vollendung des
-
-18. Lebensjahres
-
-zurückgelegte sechsjährige
-
-Berufspraxis mit besonderen
-
-Leistungen auf dem in
-
-Betracht kommenden
-
-Fachgebiet.
-
-4.2. Lehrer für Bewegung und Die erfolgreiche Ablegung der
-
-Sport a) Befähigungsprüfung für
-
-Leibeserzieher an
-
-Schulen oder
-
-b) Abschlussprüfungen der
-
-staatlichen
-
-Sportlehrerausbildung
-
-mit dem Spezialfach
-
-Leibeserziehung an
-
-Schulen
-
-an einer Schule zur Ausbildung
-
-von Leibeserziehern.
-
-### 5. VERWENDUNGSGRUPPE L 3
+| 5. VERWENDUNGSGRUPPE L 3 |
 
 Ernennungserfordernisse: Eine der nachstehend angeführten Verwendungen und die Erfüllung der für die betreffende Verwendung vorgeschriebenen Erfordernisse.
 
-____________________________________________________________________
+| Verwendung | Erfordernis |
 
-Verwendung Erfordernis
+| 5.1. Lehrer an land- und forstwirtschaftlichen Fachschulen, soweit sie nicht die Erfordernisse für eine der Verwendungsgruppen L 2 oder eine höhere Verwendungsgruppe erfüllen | (1) Die der Verwendung einschlägige Lehrbefähigung oder sonstige einschlägige Befähigung nach den schulrechtlichen Vorschriften. |
 
-____________________________________________________________________
+| (2) Die Erfordernisse des Abs. 1 werden ersetzt durch die erfolgreiche Absolvierung einer mittleren Schule gemeinsam mit einer nach dem 18. Lebensjahr zurückgelegten dreijährigen Berufspraxis. |
 
-5.1. Lehrer an land- und (1) Die der Verwendung
-
-forstwirtschaftlichen Fachschulen, einschlägige Lehrbefähigung
-
-soweit sie nicht die Erfordernisse oder sonstige einschlägige
-
-für eine der Befähigung nach den
-
-Verwendungsgruppen L 2 oder eine schulrechtlichen
-
-höhere Verwendungsgruppe erfüllen Vorschriften.
-
-(2) Die Erfordernisse des
-
-Abs. 1 werden ersetzt durch
-
-die erfolgreiche
-
-Absolvierung einer
-
-mittleren Schule gemeinsam
-
-mit einer nach dem
-
-18. Lebensjahr
-
-zurückgelegten dreijährigen
-
-Berufspraxis.
-
-(3) Bei Lehrern für Religion an
-
-Stelle der Erfordernisse
-
-des Abs. 1 die Erfüllung
-
-der Erfordernisse des
-
-Artikels I Abs. 4.
+| (3) Bei Lehrern für Religion an Stelle der Erfordernisse des Abs. 1 die Erfüllung der Erfordernisse des Artikels I Abs. 4. |
