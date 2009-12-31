@@ -1,40 +1,36 @@
-Anlage 2
+### Anlage 2
 
--------------------------
-
-zu ArtikelI §43, Teil 2
+### zu Artikel I § 43, Teil 2
 
 Gliederung der Gewinn- und Verlustrechnung
 
-1. Zinsen und ähnliche Erträge
+- 1. Zinsen und ähnliche Erträge
 
 darunter:
 
 aus festverzinslichen Wertpapieren
 
-2. Zinsen und ähnliche Aufwendungen
+- 2. Zinsen und ähnliche Aufwendungen
 
 ---------------------------------------------------------------------
 
 I. NETTOZINSERTRAG
 
-3. Erträge aus Wertpapieren und Beteiligungen
+- 3. Erträge aus Wertpapieren und Beteiligungen
 
-a) Erträge aus Aktien, anderen Anteilsrechten und nicht
+- a) Erträge aus Aktien, anderen Anteilsrechten und nicht festverzinslichen Wertpapieren
 
-festverzinslichen Wertpapieren
+  - b) Erträge aus Beteiligungen
 
-b) Erträge aus Beteiligungen
+  - c) Erträge aus Anteilen an verbundenen Unternehmen
 
-c) Erträge aus Anteilen an verbundenen Unternehmen
+- 4. Provisionserträge
 
-4. Provisionserträge
+- 5. Provisionsaufwendungen
 
-5. Provisionsaufwendungen
+- 6. Erträge/Aufwendungen aus Finanzgeschäften
 
-6. Erträge/Aufwendungen aus Finanzgeschäften
-
-7. Sonstige betriebliche Erträge
+- 7. Sonstige betriebliche Erträge
 
 ---------------------------------------------------------------------
 
@@ -67,8 +63,6 @@ darunter:
 ---------------------------------------------------------------------
 
 III. BETRIEBSAUFWENDUNGEN
-
-darunter: fixe Gemeinkosten
 
 IV. BETRIEBSERGEBNIS
 
