@@ -1,5 +1,7 @@
 ### Anlage D
 
-Hauptwohnsitzbestätigung
+Die Novellierungsanweisung Z 7der Novelle BGBl. I Nr. 135/2009 kann nicht eingearbeitet werden und lautet:
 
-(Anm.: Anlage (Querformat) wird nicht dargestellt, es wird auf die gedruckte Form des BGBl. I Nr. 28/2001 bzw. auf das PDF-Format im RIS verwiesen.
+7. In Anlage A und D wird jeweils die Wendung „FAMILIENNAME (in Blockschrift)“ durch die Wendung „FAMILIENNAME oder NACHNAME (in Blockschrift)“ ersetzt.
+
+/Dokumente/Bundesnormen/NOR40113366/hauptdokument.img1is.png
