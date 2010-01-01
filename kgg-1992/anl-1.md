@@ -10,23 +10,35 @@ TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
 | Höhe der Gebühr |
 
-| (1) Anbringen betreffend Dokumentenbeschaffungen, Nachlaßangelegenheiten oder Ausforschung ............................................................................................................................... | 24 Euro |
+| (1) Anbringen betreffend Dokumentenbeschaffungen, Nachlaßangelegenheiten oder Ausforschung 24 Euro |
 
-| (2) Zustellung oder Weiterleitung einer Schrift an eine Privatperson ................................. | 18 Euro |
+| (2) Zustellung oder Weiterleitung einer Schrift an eine Privatperson 18 Euro |
 
-| (3) Für jede Beilage (Abs. 1 und 2) ..................................................................................... | 6 Euro |
+| (3) Für jede Beilage (Abs. 1 und 2) 6 Euro |
 
 (4) Werden mit einem Anbringen mehrere Ansuchen gestellt, so ist für jedes Ansuchen die Gebühr zu entrichten.
 
 (5) Gebührenfrei ist die Entgegennahme von Abschriften oder sonstigen Vervielfältigungen einer Eingabe oder Beilage.
 
+TARIFPOST 1a Aufenthaltstitel
+
+  - (1) Anbringen zur Erlangung eines Aufenthaltstitels …………………………..80Euro
+
+  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für einen Minderjährigen.....50Euro
+
+  - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs.1 und 2 entrichtete Gebühr als Gebühr gemäß §14 Tarifpost 6 Abs.3 lit.a Gebührengesetz 1957, BGBl. Nr.267, in der Fassung des Bundesgesetzes BGBl.I Nr.79/2009.
+
+  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§19 Abs.4 Niederlassungs- und Aufenthaltsgesetz2005, BGBl.I Nr.100, in der Fassung des Bundesgesetzes BGBl.I Nr.38/2009) ….…………...…………………………………..……………10Euro
+
+(5) Sind weitere erkennungsdienstliche Maßnahmen (Beauftragung von DNA-Analysen) zur Identitätsfeststellung erforderlich, sind die Auslagen gemäß §1 Abs.2 vom Antragsteller zu ersetzen.
+
 TARIFPOST 2 Protokolle (Niederschriften)
 
 (1) Aufnahme eines Protokolls (einer Niederschrift), wenn für die dadurch veranlaßte Amtshandlung keine besondere Konsulargebühr festgesetzt ist,
 
-| 1. für den ersten Bogen .................................................................................................... | 42 Euro |
+| 1. für den ersten Bogen ................................................................................................. | 42 Euro |
 
-| 2. für jeden weiteren Bogen ............................................................................................. | 24 Euro |
+| 2. für jeden weiteren Bogen .......................................................................................... | 24 Euro |
 
 (2) Gebührenfrei sind Quittungen und Verpflichtungserklärungen betreffend Unterstützungs- bzw. Heimsendungsdarlehen.
 
@@ -34,7 +46,7 @@ TARIFPOST 2 Protokolle (Niederschriften)
 
 TARIFPOST 3 Abschriften, Vervielfältigungen
 
-| (1) Anfertigung einer Abschrift, für jeden Bogen ............................................................... | 36 Euro |
+| (1) Anfertigung einer Abschrift, für jeden Bogen ........................................................... | 36 Euro |
 
 | (2) Anfertigung einer Vervielfältigung, für jeden Bogen .................................................... | 12 Euro |
 
@@ -42,19 +54,19 @@ TARIFPOST 3 Abschriften, Vervielfältigungen
 
 TARIFPOST 4 Beglaubigungen
 
-| (1) Beglaubigung einer behördlichen Unterschrift, des Amtssiegels oder beides gemeinsam, oder der Unterschrift einer Privatperson ................................................................. | 30 Euro |
+| (1) Beglaubigung einer behördlichen Unterschrift, des Amtssiegels oder beides gemeinsam, oder der Unterschrift einer Privatperson ............................................................ | 30 Euro |
 
-| (2) Beglaubigung der Richtigkeit einer Abschrift oder einer sonstigen Vervielfältigung, für jeden Bogen ........................................................................................................................... | 30 Euro |
+| (2) Beglaubigung der Richtigkeit einer Abschrift oder einer sonstigen Vervielfältigung, für jeden Bogen .................................................................................................................. | 30 Euro |
 
 TARIFPOST 5 Ausstellung von Bescheinigungen
 
 (1) In Staatsbürgerschaftsangelegenheiten
 
-| 1. Staatsbürgerschaftsnachweis ........................................................................................ | 48 Euro |
+| 1. Staatsbürgerschaftsnachweis ...................................................................................... | 48 Euro |
 
 | 2. sonstige Bescheinigungen ............................................................................................ | 42 Euro |
 
-| (2) In anderen Angelegenheiten .......................................................................................... | 42 Euro |
+| (2) In anderen Angelegenheiten ................................................................................... | 42 Euro |
 
 (3) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten sowie Bescheinigungen, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden.
 
@@ -70,7 +82,7 @@ TARIFPOST 6 Reisedokumente
 
 | (5) Ausstellung eines Personalausweises gemäß § 19 Abs. 2 Passgesetz 1992 | 57 Euro |
 
-| (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat | 27 Euro |
+| (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat …………………………………………………………………………………… | 27 Euro |
 
 TARIFPOST 7 Visa
 
@@ -78,7 +90,7 @@ TARIFPOST 7 Visa
 
 | 1. Flugtransitvisum (Visum für den Flughafentransit, Visum A), Durchreisevisum (Visum B), Reisevisum (Visum C) | 60 Euro |
 
-| 2. Sammelvisum für den Flughafentransit, die Durchreise oder als Reisevisum für 5 bis 50 Personen | 60 Euro plus 1 Euro pro Person |
+| 2. Sammelvisum für den Flughafentransit, die Durchreise oder als Reisevisum für 5 bis 50 Personen | 60 Euro plus 1Euro pro Person |
 
 | 3. Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D; Aufenthaltsvisum, das gleichzeitig als Visum für den kurzfristigen Aufenthalt Gültigkeit besitzt, Visum D+C) | 75 Euro |
 
@@ -122,13 +134,13 @@ TARIFPOST 8 Vidierungen
 
 TARIFPOST 9 Leichenpässe
 
-| (1) Ausfertigung eines Leichenpasses ........................................................................... | 96 Euro |
+| (1) Ausfertigung eines Leichenpasses ................................................................................. | 96 Euro |
 
 (2) Gebührenfrei ist die Ausfertigung eines Leichenpasses für die Überführung der sterblichen Überreste von Kriegsopfern, Opfern des Kampfes um ein freies, demokratisches Österreich oder von Opfern der politischen oder rassischen Verfolgung oder von in Ausübung des Dienstes oder einer öffentlichen Funktion im Ausland verstorbenen Österreichern.
 
 TARIFPOST 10 Vernehmungen im Rechts- und Amtshilfeverfahren
 
-| für jede begonnene Stunde der Amtshandlung ............................................................... | 72 Euro |
+| für jede begonnene Stunde der Amtshandlung ................................................................ | 72 Euro |
 
 TARIFPOST 11 Verwahrnisse
 
@@ -163,3 +175,7 @@ TARIFPOST 13 Auszahlung von Geldbeträgen auf Grund von Depoterrichtungen (ausge
 TARIFPOST 14 Weiterleitung von Rechtshilfeersuchen in bürgerlichen Rechtssachen
 
 | Weiterleitung eines Rechtshilfeersuchens in bürgerlichen Rechtssachen, sofern nicht Tarifpost 1 Absatz 2 oder Tarifpost 10 zur Anwendung zu kommen hat ................................... | 72 Euro |
+
+TARIFPOST 15 Amtshandlungen, deren Vornahme außerhalb der regulären Dienstzeiten einer Vertretungsbehörde erforderlich wird
+
+Zuschlag von 50% auf die jeweils zur Anwendung kommende Tarifpost.
