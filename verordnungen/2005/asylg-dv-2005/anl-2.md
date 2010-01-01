@@ -1,9 +1,19 @@
 ### Anlage B
 
-Verfahrenskarte während des Zulassungsverfahrens
+## Verfahrenskarte während des Zulassungsverfahrens mit Gebietsbeschränkung
 
-/Dokumente/Bundesnormen/NOR40073008/image001.gif
+## Vorderseite und Rückseite
 
-Verfahrenskarte nach Entzug des Aufenthaltsrechts gemäß § 62 FPG
+/Dokumente/Bundesnormen/NOR40114217/image001.png
 
-/Dokumente/Bundesnormen/NOR40073008/image002.gif
+## Verfahrenskarte während des Zulassungsverfahrens ohne Gebietsbeschränkung
+
+## Vorderseite und Rückseite
+
+/Dokumente/Bundesnormen/NOR40114217/image002.png
+
+## Verfahrenskarte nach Entzug des Aufenthaltsrechts gemäß § 62 FPG
+
+## Vorderseite und Rückseite
+
+/Dokumente/Bundesnormen/NOR40114217/image003.png
