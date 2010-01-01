@@ -1,1617 +1,799 @@
-II. Abschnitt
+## II. Abschnitt
 
-Gebühr
+| Gebühr |
 
-I. Ziviles Luftfahrtpersonal (inklusive Flugmedizin)
+| I. Ziviles Luftfahrtpersonal (inklusive Flugmedizin) |
 
-1. Erteilung von Lizenzen und Berechtigungen
+| 1. Erteilung von Lizenzen und Berechtigungen (inklusive der gleichzeitig einzutragenden Klassen- und Musterberechtigungen und IR)/erstmalige Autorisierung |
 
-(inklusive der gleichzeitig einzutragenden
+| a) PPL (gemäß ZLPV) | € | 180 |
 
-Klassen- und Musterberechtigungen und IR)
+| b) PPL (gemäß JAR-FCL 1 oder 2) | € | 225 |
 
-a) PPL (gemäß ZLPV) ............................ € 120
+| c) CPL (gemäß JAR-FCL 1 oder 2) | € | 405 |
 
-b) PPL (gemäß JAR-FCL 1 oder 2) ................ € 150
+| d) ATPL oder MPL (gemäß JAR-FCL 1 oder 2) | € | 630 |
 
-c) CPL (gemäß JAR-FCL 1 oder 2) ................ € 270
+| e) PHPL (nicht gemäß JAR FCL) | € | 225 |
 
-d) ATPL oder MPL (gemäß JAR-FCL 1 oder 2) ...... € 420
+| f) CHPL (nicht gemäß JAR FCL) | € | 405 |
 
-e) PHPL (nicht gemäß JAR FCL) .................. € 150
+| g) Sonstige (z.B. Luftschiff, Bordtechniker, Sonderpiloten) | € | 315 |
 
-f) CHPL (nicht gemäß JAR FCL) .................. € 270
+| h) Klassenberechtigungen | € | 90 |
 
-g) Sonstige (z. B. Luftschiff, Bordtechniker,
+| i) Musterberechtigungen für |
 
-Sonderpiloten) .............................. € 210
+| i) Luftfahrzeuge bis einschließlich 5.700 kg | € | 405 |
 
-h) Klassenberechtigungen ....................... € 60
+| ii) Luftfahrzeuge bis einschließlich 20.000 kg | € | 540 |
 
-i) Musterberechtigungen SPA / SPH .............. € 90
+| iii) Luftfahrzeuge über 20.000 kg | € | 675 |
 
-j) Musterberechtigungen MPA / MPH .............. € 120
+| k) IR | € | 180 |
 
-k) IR (SE/ME, Hubschrauber) .................... € 120
+| l) Lehrberechtigungen für |
 
-l) Lehrberechtigungen für
+| i) FI, SFI | € | 270 |
 
-i) FI, SFI ................................ € 180
+| ii) CRI, IRI, STI | € | 225 |
 
-ii) CRI, IRI, STI .......................... € 150
+| iii) TRI | € | 360 |
 
-iii) TRI .................................... € 240
+| iv) MCCI | € | 180 |
 
-iv) MCCI ................................... € 120
+| v) Hubschrauber (nicht gemäß JAR FCL) | € | 270 |
 
-v) Hubschrauber (nicht gemäß JAR FCL) ..... € 180
+| vi) Sonstige | € | 225 |
 
-vi) Sonstige ............................... € 150
+| m) Prüfer |
 
-m) Prüfer
+| i) TRE | € | 270 |
 
-i) TRE .................................... € 180
+| ii) CRE, SFE, FE, IRE | € | 225 |
 
-ii) CRE, SFE, FE, IRE ..................... € 150
+| iii) FIE | € | 360 |
 
-iii) FIE ................................... € 240
+| n) Sprechfunk | € | 135 |
 
-n) Sprechfunk .................................. € 90
+| o) Freigabeberechtigtes Personal gemäß JAR-66/Part-66 der VO (EG) Nr. 2042/2003 | € | 540 |
 
-o) Freigabeberechtigtes Personal gemäß
+| p) Luftfahrzeugwarte, Luftfahrzeugwarte 1. Klasse | € | 405 |
 
-JAR-66/Part-66 der VO (EG) Nr. 2042/2003 .... € 360
+| 2. Erteilung einer Erweiterung in Bezug auf |
 
-p) Luftfahrzeugwarte, Luftfahrzeugwarte
+| a) Lizenzen und Berechtigungen gemäß TP 1 lit. a–d (Schlepp- und Kunstflug) | € | 90 |
 
-1. Klasse ................................... € 270
+| b) Lizenzen und Berechtigungen gemäß TP 1 lit. e | € | 75 |
 
-2. Erteilung einer Erweiterung in Bezug auf
+| c) Lizenzen und Berechtigungen gemäß TP 1 lit. f | € | 135 |
 
-a) Lizenzen und Berechtigungen gemäß TP 1
+| d) Lizenzen und Berechtigungen gemäß TP 1 lit. g | € | 105 |
 
-lit. a–d (Schlepp- und Kunstflug) ........... € 60
+| e) Berechtigungen gemäß TP 1 lit. l (zusätzliche Muster) | € | 90 |
 
-b) Lizenzen und Berechtigungen gemäß TP 1
+| f) Berechtigungen gemäß TP 1 lit. m (zusätzliche Muster) | € | 75 |
 
-lit. e ...................................... € 50
+| g) Berechtigungen gemäß TP 1 lit. n (Sprechfunk in anderen Sprachen) | € | 45 |
 
-c) Lizenzen und Berechtigungen gemäß TP 1
+| h) Lizenzen und Berechtigungen gemäß TP 1 lit. o | € | 300 |
 
-lit. f ...................................... € 90
+| i) Lizenzen und Berechtigungen gemäß TP 1 lit. p | € | 150 |
 
-d) Lizenzen und Berechtigungen gemäß TP 1
+| 3. Autorisierung/Verlängerung in Bezug auf Lizenzen und Berechtigungen gemäß TP 1 jeweils die Hälfte der in TP 1 genannten Beträge. |
 
-lit. g ...................................... € 70
+| 4. Verlängerung in Bezug auf eine Schleppflugberechtigung ein Drittel des in TP 2 lit. a genannten Betrages. |
 
-e) Berechtigungen gemäß TP 1 lit. l
+| 5. Erneuerung in Bezug auf Lizenzen und Berechtigungen gemäß TP 1 jeweils zwei Drittel der in TP 1 genannten Beträge. |
 
-(zusätzliche Muster) ........................ € 60
+| 6. Ausstellung einer Lizenz (Konvertierung gemäß JAR-FCL 1 oder 2: Lizenz aufgrund eines österreichischen Zivilluftfahrerscheines) |
 
-f) Berechtigungen gemäß TP 1 lit. m
+| a) PPL | € | 135 |
 
-(zusätzliche Muster) ........................ € 50
+| b) CPL | € | 270 |
 
-g) Berechtigungen gemäß TP 1 lit. n
+| c) ATPL | € | 360 |
 
-(Sprechfunk in anderen Sprachen) ............ € 30
+| 7. Übertragung der Lizenz nach Österreich (FCL 1.065 (d) und FCL 2.065 (d)) für Lizenzen und Berechtigungen gemäß TP 1 lit. b – d jeweils zwei Drittel der in TP 1 genannten Beträge. |
 
-h) Lizenzen und Berechtigungen gemäß TP 1
+| 8. Anerkennung ausländischer Lizenzen und Berechtigungen |
 
-lit. o ...................................... € 200
+| a) gemäß TP 1 lit. a, b und e | € | 180 |
 
-i) Lizenzen und Berechtigungen gemäß TP 1
+| b) gemäß TP 1 lit. c, d, f, g und p | € | 360 |
 
-lit. p ...................................... € 100
+| 9. Sammelanerkennungen Pro Stück | € | 90 |
 
-3. Verlängerung in Bezug auf
+| 10. Sonstige Amtshandlungen |
 
-a) Lizenzen und Berechtigungen gemäß TP 1
+| a) Ausstellung einer Zweitausfertigung (Duplikat) | € | 60 |
 
-lit. e – g und p jeweils ein Drittel der
+| b) Eintragung einer ATPL-Theorieprüfung | € | 60 |
 
-in TP 1 genannten Beträge.
+| c) Zuweisung eines Prüfers | € | 120 |
 
-b) Lizenzen und Berechtigungen gemäß TP 1
+| 11. Erstmalige Autorisierung eines flugmedizinischen Sachverständigen | € | 1500 |
 
-lit. l und m jeweils die Hälfte der in
+| 12. Autorisierung eines flugmedizinischen Sachverständigen | € | 600 |
 
-TP 1 genannten Beträge.
+| 13. Überprüfung der flugmedizinischen Tauglichkeit in Sonderfällen zuzüglich des Aufwandes gemäß TP 92 | € | 150 |
 
-c) Lizenzen und Berechtigungen gemäß TP 1
+| 14. Ausstellung eines Tauglichkeitszeugnisses | € | 105 |
 
-lit. o ...................................... € 290
+| 15. Ausstellung eines Duplikates eines Tauglichkeitszeugnisses | € | 90 |
 
-d) Schleppflugberechtigung ein Drittel des
+| 16. Eintragung von Fachärzten (§ 7 Abs. 7 ZLPV 2006) | € | 300 |
 
-in TP 2 lit. a genannten Betrages.
+| 16a. Bescheinigung der Sprachkompetenz |
 
-4. Verlängerung in Bezug auf
+| a) Level 4 | € | 120 |
 
-a) Klassenberechtigung (TP 1 lit. h) ........... € 20
+| b) Level 5 | € | 120 |
 
-b) alle Berechtigungen gemäß TP 1 lit. i ....... € 30
+| c) Level 6 | € | 120 |
 
-c) alle Berechtigungen gemäß TP 1 lit. j und k . € 40
+| II. Zivilluftfahrerschulen |
 
-5. Erneuerung in Bezug auf
+| 17. Genehmigung oder Registrierung einer Zivilluftfahrerschule zuzüglich des Aufwandes gemäß TP 93 (davon ausgenommen TP 17 lit. a) |
 
-a) Lizenzen und Berechtigungen gemäß TP 1
+| a) Registrierte Zivilluftfahrerschule | € | 400 |
 
-lit. e – g jeweils die Hälfte der in TP 1
+| b) TRTO gemäß JAR-FCL 1.055/2.055 | € | 2400 |
 
-genannten Beträge.
+| c) FTO gemäß JAR-FCL 1.055/2.055 | € | 4000 |
 
-b) Lizenzen und Berechtigungen gemäß TP 1
+| d) Flugschulen, die nicht gemäß JAR-FCL zu genehmigen sind | € | 2000 |
 
-lit. h – m und p jeweils zwei Drittel
+| 18. Genehmigung von zusätzlichen Luftfahrzeugen zur Verwendung im Rahmen einer FTO oder TRTO zuzüglich des Aufwandes gemäß TP 93 für |
 
-der in TP 1 genannten Beträge.
+| a) Luftfahrzeuge bis 1.200 kg | € | 300 |
 
-c) Lizenzen und Berechtigungen gemäß TP 1
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 500 |
 
-lit. o jeweils der in TP 1 genannte Betrag.
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 1000 |
 
-6. Ausstellung einer Lizenz (Konvertierung gemäß
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 2000 |
 
-JAR-FCL 1 oder 2: Lizenz aufgrund eines
+| e) Luftfahrzeuge über 20.000 kg | € | 5000 |
 
-österreichischen Zivilluftfahrerscheines)
+| 18a. Genehmigung von zusätzlichen Lehrgängen und Ausbildungs-/Trainingsprogrammen zuzüglich des Aufwandes gemäß TP 92 |
 
-a) PPL ......................................... € 90
+| a) pro Lehrgang | € | 300 |
 
-b) CPL ......................................... € 180
+| b) pro Ausbildungs-/Trainingsprogramm | € | 300 |
 
-c) ATPL ........................................ € 240
+| 18b. Änderungen der unter TP 18a genannten Lehrgänge und Ausbildungs-/Trainingsprogramme zuzüglich des Aufwandes gemäß TP 93 |
 
-7. Übertragung der Lizenz nach Österreich
+| a) pro Lehrgang | € | 150 |
 
-(FCL 1.065 (d) und FCL 2.065 (d)) für
+| b) pro Ausbildungs-/Trainingsprogramm | € | 150 |
 
-Lizenzen und Berechtigungen gemäß TP 1
+| 19. Sonstige Änderungen einer Registrierung oder Genehmigung zuzüglich des Aufwandes gemäß TP 93 (davon ausgenommen TP 19 lit. a) |
 
-lit. b – d jeweils zwei Drittel der in
+| a) Registrierte Zivilluftfahrerschule | € | 200 |
 
-TP 1 genannten Beträge.
+| b) TRTO gemäß JAR-FCL 1.055/2.055 | € | 1200 |
 
-8. Anerkennung ausländischer Lizenzen und
+| c) FTO gemäß JAR-FCL 1.055/2.055 | € | 2000 |
 
-Berechtigungen
+| d) Flugschulen, die nicht gemäß JAR-FCL zu genehmigen sind | € | 1000 |
 
-a) gemäß TP 1 lit. a, b und e .................. € 120
+| 20. Verlängerung von Genehmigungen gemäß TP 17 zuzüglich des Aufwandes gemäß TP 93 | € | 1200 |
 
-b) gemäß TP 1 lit. c, d, f, g und p ............ € 240
+| 20a. Erteilung einer Anwendungsgenehmigung für synthetisches Übungsgerät (user approval) zuzüglich des Aufwandes gemäß TP 92 | € | 800 |
 
-9. Sammelanerkennungen
+| III. Luftfahrtunternehmen |
 
-Pro Stück ...................................... € 60
+| 21. Erstmalige Ausstellung bzw. Neuausstellung nach Betriebseinstellung eines Air Operator's Certificate (AOC) zuzüglich des Aufwandes gemäß TP 92 |
 
-10. Sonstige Amtshandlungen
+| a) für den Betrieb ausschließlich nach Sichtflugregeln 1. von Flugzeugen der Performance Class B |
 
-a) Ausstellung einer Zweitausfertigung
+| i) bis einschließlich 5.700 kg | € | 2.000 |
 
-(Duplikat) .................................. € 60
+| ii) von 5.701 bis 20.000 kg | € | 3.000 |
 
-b) Eintragung einer ATPL-Theorieprüfung ........ € 60
+| iii) über 20.000 kg | € | 4.000 |
 
-11. Autorisierung eines flugmedizinischen
+| 2. von Hubschraubern der Performance Class 3 |
 
-Sachverständigen ............................... € 1.000
+| i) bis einschließlich 3.175 kg | € | 2.000 |
 
-12. Verlängerung der Autorisierung eines
+| ii) über 3.175 kg | € | 3.000 |
 
-flugmedizinischen Sachverständigen ............. € 400
+| b) für den Betrieb nach Instrumentenflug- und gegebenenfalls Sichtflugregeln 1. von Flugzeugen der Performance Class B und/oder C |
 
-13. Überprüfung der flugmedizinischen Tauglichkeit
+| i) bis einschließlich 5.700 kg | € | 7.000 |
 
-in Sonderfällen zuzüglich des Aufwandes gemäß
+| ii) von 5.701 bis 20.000 kg | € | 9.000 |
 
-TP 93 .......................................... € 100
+| iii) über 20.000 kg | € | 11.000 |
 
-14. Ausstellung eines Tauglichkeitszeugnisses ...... € 70
+| 2. von Hubschraubern der Performance Class 2 |
 
-15. Ausstellung eines Duplikates eines
+| i) bis einschließlich 3.175 kg | € | 7.000 |
 
-Tauglichkeitszeugnisses ........................ € 60
+| ii) über 3.175 kg | € | 9.000 |
 
-16. Eintragung von Fachärzten (§ 7 Abs. 7
+| c) für den Betrieb 1. von Flugzeugen der Performance Class A |
 
-ZLPV 2006) ..................................... € 200
+| i) bis einschließlich 5.700 kg | € | 8.000 |
 
-II. Zivilluftfahrerschulen
+| ii) von 5.701 bis 20.000 kg | € | 10.000 |
 
-17. Genehmigung oder Registrierung einer
+| iii) von 20.001 bis 50.000 kg | € | 15.000 |
 
-Zivilluftfahrerschule bzw. von Lehrgängen
+| iv) von 50.001 bis 150.000 kg | € | 25.000 |
 
-gemäß JAR-OPS
+| v) über 150.000 kg | € | 35.000 |
 
-a) Registrierte Zivilluftfahrerschule .......... € 200
+| 2. von Hubschraubern der Performance Class 1 |
 
-b) FTO/TRTO gemäß JAR-FCL 1.055/2.055, für
+| i) bis einschließlich 3.175 kg | € | 8.000 |
 
-Luftfahrzeuge mit einem Piloten ............. € 1.200
+| ii) über 3.175 kg | € | 10.000 |
 
-c) FTO/TRTO gemäß JAR-FCL 1.055/2.055, für
+| 22. Änderung des AOC und/oder des Anhangs zum AOC – pro Tatbestand - jeweils ein Viertel der in TP 21 vorgesehenen Gebühr zuzüglich des Aufwandes gemäß TP 92. |
 
-Luftfahrzeuge mit mehr Piloten .............. € 2.000
+| 23. Genehmigung oder Änderung eines Operations Manuals gemäß EU-OPS 1 und JAR-OPS 3 bzw. eines Teiles davon jeweils ein Viertel der in TP 21 vorgesehenen Gebühr zuzüglich des Aufwandes gemäß TP 92. |
 
-d) Flugschulen, nicht gemäß JAR-FCL genehmigt
+| 24. Genehmigung von Lease zuzüglich des Aufwandes gemäß TP 92 | € | 200 |
 
-sind ........................................ € 1.000
+| 25. Verlängerung der Gültigkeitsdauer eines AOC jeweils die Hälfte von TP 21 zuzüglich des Aufwandes gemäß TP 92. |
 
-e) Sonstige Ausbildungen und Schulungen gemäß
+| 26. Bewilligung der Verwendung von Ausbildungspersonal aus Nicht-EU-Staaten | € | 500 |
 
-JAR-OPS ..................................... € 300
+| 27. Bewilligung für die Weitergabe eines im Betrieb eines österreichischen Luftfahrtunternehmens eingesetzten Luftfahrzeuges an Dritte (§ 10 AOCV) | € | 1.200 |
 
-18. Erweiterung der unter TP 17 genannten
+| 27a. Erteilung einer Anwendungsgenehmigung für synthetisches Übungsgerät (user approval) zuzüglich des Aufwandes gemäß TP 92. | € | 400 |
 
-Berechtigungen
+| IV. Zivilluftfahrzeuge und ziviles Luftfahrtgerät |
 
-a) Registrierte Zivilluftfahrerschule .......... € 100
+| 28. Zuteilung des Kennzeichens für Luftfahrzeuge | € | 90 |
 
-b) FTO/TRTO gemäß JAR-FCL 1.055/2.055,
+| 29. Reservierung eines Kennzeichens für jeweils 12 Kalendermonate, sofern es nicht innerhalb dieses Zeitraumes zu einer Zuteilung des reservierten Kennzeichens kommt | € | 90 |
 
-Luftfahrzeuge mit einem Piloten ............. € 600
+| 30. Eintragung im Luftfahrzeugregister und Ausstellung des Eintragungsscheines für |
 
-c) FTO/TRTO gemäß JAR-FCL 1.055/2.055, für
+| a) Luftfahrzeuge bis 1.200 kg | € | 150 |
 
-Luftfahrzeuge mit mehr Piloten .............. € 1.000
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 250 |
 
-d) Flugschulen, nicht gemäß JAR-FCL genehmigt
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 500 |
 
-sind ........................................ € 500
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 1.000 |
 
-e) Sonstige Ausbildungen und Schulungen gemäß
+| e) Luftfahrzeuge über 20.000 kg | € | 2.500 |
 
-JAR-OPS ..................................... € 150
+| 31. Änderung der Eintragungsvoraussetzungen oder Änderung des Kennzeichens eines bereits im österreichischen Luftfahrzeugregister eingetragenen Luftfahrzeuges samt Änderung des Eintragungsscheines die Hälfte der in TP 30 genannten Beträge. |
 
-19. Sonstige Änderungen einer Registrierung oder
+| 32. Löschung der Eintragung und Ausstellung der Löschungsbescheinigung |
 
-Genehmigung gemäß TP 17
+| a) Luftfahrzeuge bis 1.200 kg | € | 90 |
 
-a) Registrierte Zivilluftfahrerschule .......... € 50
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 150 |
 
-b) FTO/TRTO gemäß JAR-FCL 1.055/2.055,
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 210 |
 
-Luftfahrzeuge mit einem Piloten ............. € 300
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 450 |
 
-c) FTO/TRTO gemäß JAR-FCL 1.055/2.055, für
+| e) Luftfahrzeuge über 20.000 kg | € | 1.200 |
 
-Luftfahrzeuge mit mehr Piloten .............. € 500
+| 33. Ausstellung einer Nichteintragungsbescheinigung jeweils ein Drittel der in TP 32 genannten Beträge. |
 
-d) Flugschulen, nicht gemäß JAR-FCL genehmigt
+| 34. Ausnahmebewilligung betreffend Kennzeichen und Schriftzeichen oder Führung der Farben und des Wappens der Republik Österreich | € | 200 |
 
-sind ........................................ € 250
+| 35. Fluggenehmigungen, Zwischenbewilligungen und Erprobungsbewilligungen ("Permit to fly") inklusive Zeitaufwand einschließlich der Reisezeiten bis drei Stunden, darüber hinausgehender Aufwand wird gemäß TP 92 verrechnet, für |
 
-e) Sonstige Ausbildungen und Schulungen gemäß
+| a) Luftfahrzeuge bis 1.200 kg | € | 200 |
 
-JAR-OPS ..................................... € 75
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 400 |
 
-20. Verlängerung von Genehmigungen gemäß
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 500 |
 
-JAR-FCL 1.055/2.055
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 600 |
 
-a) für Luftfahrzeuge mit einem Piloten ......... € 600
+| e) Luftfahrzeuge über 20.000 kg | € | 800 |
 
-b) für Luftfahrzeuge mit mehr Piloten .......... € 1.000
+| 36. Wenn im Zusammenhang mit einer Fluggenehmigung eine Vorab-Genehmigung der Flugbedingungen durch die EASA oder durch eine DOA vorliegt, jeweils die Hälfte der in TP 35 genannten Beträge. |
 
-III. Luftfahrtunternehmen
+| 37. Ausstellung einer Baubewilligung für die Herstellung im Amateurbau | € | 400 |
 
-21. Erstmalige Ausstellung bzw. Neuausstellung
+| 38. Ausstellung einer Übereinstimmungserklärung (Statement of Conformity) oder Feststellung, dass die Bauurkunden zur Herstellung des Baumusters geeignet sind, inklusive Zeitaufwand einschließlich der Reisezeiten bis insgesamt drei Stunden, darüber hinausgehender Aufwand wird gemäß TP 92 verrechnet, für |
 
-nach Betriebseinstellung eines Air Operator`s
+| a) Luftfahrzeuge bis 1.200 kg | € | 100 |
 
-Certificate (AOC) zuzüglich des Aufwandes
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 150 |
 
-gemäß TP 93
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 200 |
 
-a) für den Betrieb ausschließlich nach
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 250 |
 
-Sichtflugregeln von Flugzeugen der
+| e) Luftfahrzeuge über 20.000 kg | € | 300 |
 
-Performance Class B und von
+| f) Sonstiges Luftfahrtgerät | € | 100 |
 
-Hubschraubern der Performance Class 3 ...... € 2.000
+| 39. Anerkennung ausländischer Bestätigungen der „Zulässigen Verwendung“ und Ausstellung der „Bewilligung zur besonderen Verwendung“ von Zivilluftfahrzeugen (§ 18 und 132 LFG) inklusive Zeitaufwand einschließlich der Reisezeiten bis insgesamt drei Stunden, darüber hinausgehender Aufwand wird gemäß TP 92 verrechnet, für |
 
-b) für den Betrieb nach Instrumentenflug-
+| a) Luftfahrzeuge bis 1.200 kg | € | 200 |
 
-und gegebenenfalls Sichtflugregeln von
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 400 |
 
-Flugzeugen der Performance Class B
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 800 |
 
-und/oder C bzw. von Hubschraubern der
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 1.000 |
 
-Performance Class 2 ........................ € 7.000
+| e) Luftfahrzeuge über 20.000 kg | € | 1.200 |
 
-c) für den Betrieb von Flugzeugen der
+| 40. Beurkundung synthetischer Flugübungsgeräte nach JAR-FSTD für |
 
-Performance Class A und von Hubschraubern
+| a) BITD | € | 780 |
 
-der Performance Class 1 .................... € 7.000
+| b) FNPT1 | € | 1.500 |
 
-22. Änderung des AOC und/oder des Anhangs zum
+| c) FNPT2 und FNPT3 jeweils ohne MCC | € | 3.000 |
 
-AOC – pro Tatbestand - jeweils ein Viertel
+| d) FNPT2 und FNPT3 jeweils mit MCC | € | 6.000 |
 
-der in TP 21 vorgesehenen Gebühr zuzüglich
+| e) FTD | € | 9.900 |
 
-des Aufwandes gemäß TP 93.
+| f) FFS | € | 15.000 |
 
-23. Genehmigung oder Änderung eines Operations
+| 41. Verlängerungen oder Änderungen von Beurkundungen nach TP 40 jeweils ein Drittel der in TP 40 vorgegebenen Gebühr. |
 
-Manuals gemäß JAR-OPS 1 und 3 bzw. eines
+| 42. Prüfung der Lärmzulässigkeit, sofern nicht TP 44 bis 46 zur Anwendung kommt, jeweils zuzüglich des Aufwandes gemäß TP 92, für |
 
-Teiles davon jeweils ein Viertel der in
+| a) Luftfahrzeuge bis 1.200 kg | € | 200 |
 
-TP 21 vorgesehenen Gebühr zuzüglich des
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 300 |
 
-Aufwandes gemäß TP 93.
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 400 |
 
-24. Genehmigung von Leasingverträgen
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 600 |
 
-zuzüglich des Aufwandes gemäß TP 93 ........... € 100
+| e) Luftfahrzeuge über 20.000 kg | € | 1.200 |
 
-25. Verlängerung der Gültigkeitsdauer eines
+| 43. Ausstellung bzw. Änderung oder Ergänzung des Lärmzeugnisses, sofern nicht TP 47 zur Anwendung kommt, für |
 
-AOC jeweils die Hälfte von TP 21
+| a) Luftfahrzeuge bis 1.200 kg | € | 150 |
 
-zuzüglich des Aufwandes gemäß TP 93.
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 200 |
 
-26. Bewilligung der Verwendung von
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 300 |
 
-Ausbildungspersonal aus Nicht-EU-Staaten ...... € 200
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 450 |
 
-27. Bewilligung für die Weitergabe eines im
+| e) Luftfahrzeuge über 20.000 kg | € | 600 |
 
-Betrieb eines österreichischen
+| 44. Musterprüfung, eingeschränkte Musterprüfung ausgenommen Luftfahrzeuge im Amateurbau und Anerkennung von Musterprüfungen von Luftfahrzeugen und Luftfahrtgerät (Luftfahrzeuge gemäß Annex II der VO (EG) Nr. 216/2008) samt Ausstellung des Musterzulassungsscheines, Musteranerkennungsscheines oder der Bescheinigung gemäß § 35 Abs. 2 ZLLV 2005, jeweils zuzüglich des Aufwandes gemäß TP 92 für |
 
-Luftfahrtunternehmens eingesetzten
+| a) Luftfahrzeuge bis 472,5 kg | € | 1.000 |
 
-Luftfahrzeuges an Dritte (§ 10 AOCV) .......... € 1.200
+| b) Luftfahrzeuge von 472,6 bis 2.730 kg | € | 2.000 |
 
-IV. Zivilluftfahrzeuge und ziviles Luftfahrtgerät
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 4.000 |
 
-28. Zuteilung des Kennzeichens für Luftfahrzeuge .. € 90
+| d) Luftfahrzeuge über 5.701 bis 20.000 kg | € | 8.000 |
 
-29. Reservierung eines Kennzeichens für jeweils
+| e) Luftfahrzeuge über 20.000 kg | € | 12.000 |
 
-12 Kalendermonate, sofern es nicht innerhalb
+| f) Turbinentriebwerke | € | 6.000 |
 
-dieses Zeitraumes zu einer Zuteilung des
+| g) Sonstiges Luftfahrtgerät | € | 800 |
 
-reservierten Kennzeichens kommt ............... € 90
+| 44a. Eingeschränkte Musterprüfung für Luftfahrzeuge im Amateurbau | € | 2.000 |
 
-30. Eintragung im Luftfahrzeugregister und
+| 45. Zusatzmusterprüfungen, Genehmigung von großen Änderungen und großen Reparaturen (Luftfahrzeuge gemäß Annex II der VO (EG) Nr. 216/2008) sowie deren Anerkennung, oder große Änderungen am Einzelstück, wenn nicht TP 48 verrechnet wird, zuzüglich des Aufwandes gemäß TP 92 für |
 
-Ausstellung des Eintragungsscheines für
+| a) Luftfahrzeuge bis 472,5 kg | € | 100 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 150
+| b) Luftfahrzeuge von 472,6 bis 2.730 kg | € | 150 |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 250
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 300 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 500
+| d) Luftfahrzeuge über 5.701 bis 20.000 kg | € | 600 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 1.000
+| e) Luftfahrzeuge über 20.000 kg | € | 1.200 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 2.500
+| f) Turbinentriebwerke | € | 600 |
 
-31. Änderung der Eintragungsvoraussetzungen oder
+| g) Sonstiges Luftfahrtgerät | € | 100 |
 
-Änderung des Kennzeichens eines bereits im
+| 46. Genehmigung von kleinen Änderungen und kleinen Reparaturen (Luftfahrzeuge gemäß Annex II der VO (EG) Nr. 216/2008), sowie deren Anerkennung oder kleine Änderungen am Einzelstück, wenn TP 48 nicht verrechnet wird, zuzüglich des Aufwandes gemäß TP 92 für |
 
-österreichischen Luftfahrzeugregister
+| a) Luftfahrzeuge bis 472,5 kg | € | 50 |
 
-eingetragenen Luftfahrzeuges samt Änderung
+| b) Luftfahrzeuge von 472,6 bis 2.730 kg | € | 80 |
 
-des Eintragungsscheines die Hälfte der in
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 150 |
 
-TP 30 genannten Beträge.
+| d) Luftfahrzeuge über 5.701 bis 20.000 kg | € | 300 |
 
-32. Löschung der Eintragung und Ausstellung der
+| e) Luftfahrzeuge über 20.000 kg | € | 600 |
 
-Löschungsbescheinigung
+| f) Turbinentriebwerke | € | 300 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 90
+| g) Sonstiges Luftfahrtgerät | € | 80 |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 150
+| 47. Erstmalige Ausstellung des Lufttüchtigkeitszeugnisses, des eingeschränkten Lufttüchtigkeitszeugnisses, des Sonder-Lufttüchtigkeitszeugnisses bzw. des Prüfscheines, jeweils einschließlich der Ausstellung einer Verwendungsbescheinigung, der Nachprüfungsbescheinigung oder des Lufttüchtigkeitsfolgezeugnisses (Airworthiness Review Certificate) sowie gegebenenfalls des Lärmzeugnisses; - wenn eine Stückprüfung oder eine Überprüfung der Lufttüchtigkeit durch die Austro Control GmbH durchgeführt werden muss, zuzüglich des Aufwandes gemäß TP 92 -, für |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 210
+| a) Luftfahrzeuge bis 1.200 kg ausgenommen Segelflugzeuge und Ballone sowie Luftfahrzeuge, welche vom Antragsteller als Amateurbauer hergestellt wurden, wenn TP 44 nicht verrechnet wurde | € | 300 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 450
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 600 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 1.200
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 2.400 |
 
-33. Ausstellung einer
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 9.200 |
 
-Nichteintragungsbescheinigung jeweils ein
+| e) Luftfahrzeuge über 20.000 kg | € | 18.400 |
 
-Drittel der in TP 32 genannten Beträge.
+| f) Sonstiges Luftfahrtgerät | € | 400 |
 
-34. Ausnahmebewilligung betreffend Kennzeichen
+| g) Segelflugzeuge, Freiballone, Fesselballone und Flugmodelle | € | 200 |
 
-und Schriftzeichen oder Führung der Farben
+| 48. Nachprüfungen bzw. Prüfung der Lufttüchtigkeit von Luftfahrzeugen jeweils einschließlich der Ausstellung der Nachprüfungsbescheinigung oder des Lufttüchtigkeitsfolgezeugnisses (Airworthiness Review Certificate), einer Verwendungsbescheinigung, oder der Ausstellung eines Lufttüchtigkeitszeugnisses für die Ausfuhr (sofern keine Übereinstimmungserklärung eines berechtigten Herstellerbetriebes vorliegt), zuzüglich des Aufwandes gemäß TP 92 |
 
-und des Wappens der Republik Österreich ....... € 200
+| a) Luftfahrzeuge bis 1.200 kg | € | 200 |
 
-35. Fluggenehmigungen, Zwischenbewilligungen
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 400 |
 
-und Erprobungsbewilligungen (“Permit to fly”)
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 1.600 |
 
-inklusive Zeitaufwand einschließlich der
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 3.200 |
 
-Reisezeiten bis drei Stunden, darüber
+| e) Luftfahrzeuge über 20.000 kg | € | 6.400 |
 
-hinausgehender Aufwand wird gemäß TP 93
+| 49. Änderung einer Eintragung in der Verwendungsbescheinigung, Ausstellung eines Lufttüchtigkeitszeugnisses oder einer gleichwertigen Bescheinigung für die Ausfuhr, jeweils zuzüglich des Aufwandes gemäß TP 92, wenn TP 47 oder 48 für die Durchführung der Nachprüfung nicht zur Anwendung kommt; für |
 
-verrechnet, für
+| a) Luftfahrzeuge bis 1.200 kg | € | 100 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 200
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 200 |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 400
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 800 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 500
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 1.600 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 600
+| e) Luftfahrzeuge über 20.000 kg | € | 3.200 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 800
+| 50. Ausstellung eines Lufttüchtigkeitsfolgezeugnisses (Airworthiness Review Certificate) - sofern nicht TP 47 zur Anwendung kommt - aufgrund der vorgelegten Empfehlung durch eine Organisation zur Aufrechterhaltung der Lufttüchtigkeit („CAMO“) zuzüglich des Aufwandes gemäß TP 92 für |
 
-36. Wenn im Zusammenhang mit einer Fluggenehmigung
+| a) Luftfahrzeuge bis 1.200 kg | € | 100 |
 
-eine Vorab-Genehmigung der Flugbedingungen
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 150 |
 
-durch die EASA oder durch eine DOA vorliegt,
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 300 |
 
-jeweils die Hälfte der in TP 35 genannten
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 450 |
 
-Beträge.
+| e) Luftfahrzeuge über 20.000 kg | € | 600 |
 
-37. Ausstellung einer Baubewilligung für die
+| 51. Genehmigung einer „Master Minimum Equipment List“ (Luftfahrzeuge gemäß Annex II der VO (EG) Nr. 216/2008) zuzüglich des Aufwandes gemäß TP 92 | € | 600 |
 
-Herstellung im Amateurbau ..................... € 400
+| 52. Erteilung von Ausnahmegenehmigungen im Sinn der europarechtlichen Vorschriften (z.B. Art. 14 der VO (EG) Nr. 216/2008, Art. 8 der VO (EWG) Nr. 3922/91) zuzüglich des Aufwandes gemäß TP 92 | € | 300 |
 
-38. Ausstellung einer Übereinstimmungserklärung
+| 53. Erteilung einer Bewilligung von Abweichungen von den Bestimmungen der Mindestausrüstung zuzüglich des Aufwandes gemäß TP 92für |
 
-(Statement of Conformity) oder Feststellung,
+| a) Segelflugzeuge, Freiballone und Luftfahrzeuge bis 1.200 kg | € | 100 |
 
-dass die Bauurkunden zur Herstellung des
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 150 |
 
-Baumusters geeignet sind, inklusive
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 300 |
 
-Zeitaufwand einschließlich der Reisezeiten
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 450 |
 
-bis drei Stunden, darüber hinausgehender
+| e) Luftfahrzeuge über 20.000 kg | € | 600 |
 
-Aufwand wird gemäß TP 93 verrechnet, für
+| 54. Genehmigung und Änderungen des Instandhaltungsprogramms für Luftfahrzeuge bis 5.700 kg, die nicht im gewerblichen Luftverkehr eingesetzt werden (Standardinstandhaltungsprogramm) | € | 30 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 100
+| 55a. Genehmigung des Instandhaltungsprogramms für Luftfahrzeuge, die nicht im gewerblichen Luftverkehr eingesetzt werden (individuelles Instandhaltungsprogramm) zuzüglich des Aufwandes gemäß TP 93 für |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 150
+| a) Luftfahrzeuge bis 5.700 kg | € | 150 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 200
+| b) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 450 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 250
+| c) Luftfahrzeuge über 20.000 kg | € | 600 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 300
+| 55b. Genehmigung des Instandhaltungsprogramms für sämtliche gewerblich eingesetzte Luftfahrzeuge (Luftfahrtunternehmen), zuzüglich des Aufwandes gemäß TP 93 für |
 
-f) Sonstiges Luftfahrtgerät ................... € 100
+| a) Luftfahrzeuge bis 5.700 kg | € | 300 |
 
-39. Anerkennung ausländischer Bestätigungen der
+| b) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 500 |
 
-„Zulässigen Verwendung“ und Ausstellung der
+| c) Luftfahrzeuge über 20.000 kg | € | 700 |
 
-„Bewilligung zur besonderen Verwendung“ von
+| 56. Bewilligung von Änderungen und Nachträgen zum Instandhaltungsprogramm gemäß TP 55a und TP 55b ein Drittel der in TP 55a und TP 55b genannten Beträge, zuzüglich des Aufwandes gemäß TP 92. |
 
-Zivilluftfahrzeugen (§ 18 und 132 LFG)
+| 57. Genehmigung der Überprüfung der Betriebstüchtigkeit von Bau- und Bestandteilen an Luftfahrzeugen mit historischer Bedeutung durch Luftfahrzeugwarte inklusive Zeitaufwand einschließlich der Reisezeiten bis insgesamt drei Stunden, darüber hinausgehender Aufwand wird gemäß TP 92 verrechnet, für |
 
-inklusive Zeitaufwand einschließlich der
+| a) Luftfahrzeuge bis 1.200 kg | € | 100 |
 
-Reisezeiten bis drei Stunden, darüber
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 150 |
 
-hinausgehender Aufwand wird gemäß TP 93
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 300 |
 
-verrechnet, für
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 450 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 200
+| e) Luftfahrzeuge über 20.000 kg | € | 600 |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 400
+| 58. Bewilligung zur Durchführung von Instandhaltungsarbeiten im Ausland für |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 800
+| a) Luftfahrzeuge bis 1.200 kg | € | 200 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 1.000
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 300 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 1.200
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 400 |
 
-40. Beurkundung synthetischer Flugübungsgeräte
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 600 |
 
-(gemäß § 30 Abs. 9 ZLLV 2005), jeweils
+| e) Luftfahrzeuge über 20.000 kg | € | 800 |
 
-zuzüglich des Aufwandes gemäß TP 93
+| 59. Ausstellung eines Duplikates für Luftfahrzeug- und Luftfahrtgeräturkunden | € | 100 |
 
-a) nach JAR-STD 4A und 4H (BITD) .............. € 860
+| V. Luftfahrttechnische Betriebe |
 
-b) nach JAR-STD 3A und 3H (FNPT1) ............. € 1.700
+| 60. Erteilung der Betriebsbewilligung von Instandhaltungshilfsbetrieben zuzüglich des Aufwandes gemäß TP 92 für |
 
-c) nach JAR-STD 3A und 3H (FNPT2 und FNPT3
+| a) Betriebe bis fünf Bedienstete | € | 400 |
 
-ohne MCC) .................................. € 2.560
+| b) Betriebe zwischen sechs und zehn Bediensteten | € | 600 |
 
-d) nach JAR-STD 3A und 3H (FNPT2 und FNPT3
+| c) Betriebe zwischen elf und fünfzig Bediensteten | € | 800 |
 
-mit MCC) ................................... € 3.200
+| d) Betriebe über fünfzig Bediensteten | € | 1.200 |
 
-e) nach JAR-STD 2A und 2H (FTD) ............... € 3.200
+| 61. Erteilung einer Bewilligung für einen nationalen Instandhaltungs-, Herstellungs- oder Entwicklungsbetrieb zuzüglich des Aufwandes gemäß TP 92 für |
 
-f) nach JAR-STD 1A und 1H (FS) ................ € 4.800
+| a) Betriebe bis fünf Bedienstete | € | 600 |
 
-41. Verlängerungen oder Änderungen von
+| b) Betriebe zwischen sechs und zehn Bediensteten | € | 1.200 |
 
-Beurkundungen nach TP 40 jeweils ein Viertel
+| c) Betriebe zwischen elf und fünfzig Bediensteten | € | 1.600 |
 
-der in TP 40 vorgegebenen Gebühr zuzüglich
+| d) Betriebe über fünfzig Bediensteten | € | 2.000 |
 
-des Aufwandes gemäß TP 93.
+| 62. Änderung der Betriebsbewilligung von einem nationalen Instandhaltungs-, Instandhaltungshilfs-, Herstellungs- oder Entwicklungsbetrieb und Ergänzungen des Betriebshandbuches jeweils ein Viertel der Gebühr gemäß TP 60 bzw. 61 zuzüglich des Aufwandes gemäß TP 92. |
 
-42. Prüfung der Lärmzulässigkeit, sofern nicht
+| 63. Verlängerung der Betriebsbewilligung von einem nationalen Instandhaltungs-, Instandhaltungshilfs-, Herstellungs- oder Entwicklungsbetrieb die Hälfte der jeweiligen Gebühr gemäß TP 60 bzw. 61. |
 
-TP 44 bis 46 zur Anwendung kommt, jeweils
+| 64. Erteilung einer Bewilligung für einen Herstellungsbetrieb gemäß Annex Part 21, Subpart G der VO (EG) Nr. 1702/2003, zuzüglich des Aufwandes gemäß TP 93 für |
 
-zuzüglich des Aufwandes gemäß TP 93, für
+| a) Betriebe bis fünf Bedienstete | € | 1.200 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 200
+| b) Betriebe zwischen sechs und zwanzig Bediensteten | € | 1.800 |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ...... € 300
+| c) Betriebe zwischen einundzwanzig und vierzig Bediensteten | € | 2.200 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 400
+| d) Betriebe zwischen einundvierzig und achtzig Bediensteten | € | 2.600 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 600
+| e) Betriebe zwischen einundachtzig und einhundertzwanzig Bediensteten | € | 3.200 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 1.200
+| f) Betriebe zwischen einhunderteinundzwanzig und zweihundertvierzig Bediensteten | € | 4.000 |
 
-43. Ausstellung bzw. Änderung oder Ergänzung des
+| g) Betriebe mit mehr als zweihunderteinundvierzig Bediensteten | € | 5.000 |
 
-Lärmzeugnisses, sofern nicht TP 47 zur
+| 65. Genehmigung von Änderungen eines Herstellungsbetriebes gemäß Annex Part 21, Subpart G der VO (EG) Nr. 1702/2003 und Ergänzungen des Betriebshandbuches jeweils ein Viertel der Gebühr gemäß TP 64 zuzüglich des Aufwandes gemäß TP 92. |
 
-Anwendung kommt, für
+| 66. Erteilung der Bewilligung für die Herstellung von Produkten und Bauteilen gemäß Annex Part 21, Subpart F der VO (EG) Nr. 1702/2003, der Aufwand für die Amtshandlung gemäß TP 93. |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 150
+| 67. Erteilung der Genehmigung für die Führung einer Organisation zur Aufrechterhaltung der Lufttüchtigkeit („CAMO“) mit der Berechtigung gemäß Annex I, Part-M, Subpart G der VO (EG) Nr. 2042/2003, zuzüglich des Aufwandes gemäß TP 92 für |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 200
+| a) Betriebe für Luftfahrzeuge bis einschließlich 2.000 kg | € | 1.000 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 300
+| b) Betriebe für Luftfahrzeuge bis einschließlich 5.700 kg | € | 1.400 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 450
+| c) Betriebe für Luftfahrzeuge bis einschließlich 20.000 kg | € | 2.000 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 600
+| d) Betriebe für Luftfahrzeuge über 20.000 kg | € | 2.600 |
 
-44. Musterprüfung, eingeschränkte Musterprüfung
+| 68. Erteilung der Genehmigung für die Durchführung der Prüfung der Lufttüchtigkeit (Lufttüchtigkeitsfolgezeugnis/Airworthiness Review Certificate) gemäß Annex I, Part M, Subpart G der VO (EG) Nr. 2042/2003, zuzüglich des Aufwandes gemäß TP 92 für |
 
-und Anerkennung von Musterprüfungen von
+| a) Luftfahrzeuge bis einschließlich 2.000 kg | € | 600 |
 
-Luftfahrzeugen und Luftfahrtgerät
+| b) Luftfahrzeuge bis einschließlich 5.700 kg | € | 1.000 |
 
-(Luftfahrzeuge gemäß Annex II der VO (EG)
+| c) Luftfahrzeuge bis einschließlich 20.000 kg | € | 1.400 |
 
-Nr. 1592/2002) samt Ausstellung des
+| d) Luftfahrzeuge über 20.000 kg | € | 2.000 |
 
-Musterzulassungsscheines,
+| 69. Genehmigung von Änderungen der Bewilligung gemäß Annex I, Part-M, Subpart G der VO (EG) Nr. 2042/2003 ausgenommen Erhöhung der Gewichtsklasse, und/oder Ergänzungen des Handbuches für die Führung einer Organisation zur Aufrechterhaltung der Lufttüchtigkeit zuzüglich des Aufwandes gemäß TP 92 | € | 300 |
 
-Musteranerkennungsscheines oder der
+| 69a. Genehmigung einer höheren Gewichtsklasse einer bereits gemäß Annex I, Part-M, Subpart G der VO (EG) Nr. 2042/2003 erteilten Bewilligung einschließlich der damit verbundenen Genehmigung des Handbuches für die Führung einer Organisation zur Aufrechterhaltung der Lufttüchtigkeit zuzüglich des Aufwandes gemäß TP 93 für |
 
-Bescheinigung gemäß § 35 Abs. 2 ZLLV 2005,
+| a) Luftfahrzeuge von einschließlich 2.000 kg auf Luftfahrzeuge von einschließlich 5.700 kg | € | 400 |
 
-jeweils zuzüglich des Aufwandes gemäß TP 93
+| b) Luftfahrzeuge von einschließlich 2.000 kg auf Luftfahrzeuge von einschließlich 20.000 kg | € | 800 |
 
-für
+| c) Luftfahrzeuge von einschließlich 2.000 kg auf Luftfahrzeuge über 20.000 kg | € | 1.400 |
 
-a) Luftfahrzeuge bis 472,5 kg ................. € 1.000
+| d) Luftfahrzeuge von einschließlich 5.700 kg auf Luftfahrzeuge einschließlich 20.000 kg | € | 400 |
 
-b) Luftfahrzeuge von 472,6 bis 2.730 kg ....... € 2.000
+| e) Luftfahrzeuge von einschließlich 5.700 kg auf Luftfahrzeuge über 20.000 kg | € | 1.000 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 4.000
+| f) Luftfahrzeuge von einschließlich 20.000 kg auf Luftfahrzeuge über 20.00 kg | € | 400 |
 
-d) Luftfahrzeuge über 5.701 bis 20.000 kg ..... € 8.000
+| 70. Genehmigung bzw. Änderungen eines Instandhaltungsvertrages, sofern diese Änderungen nicht gleichzeitig mit einer Änderung des Handbuches für die Führung einer Organisation zur Aufrechterhaltung der Lufttüchtigkeit (TP 69) verbunden sind, zuzüglich des Aufwandes gemäß TP 93 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 12.000
+| a) Betriebe für Luftfahrzeuge bis einschließlich 2.000 kg | € | 100 |
 
-f) Turbinentriebwerke ......................... € 6.000
+| b) Betriebe für Luftfahrzeuge bis einschließlich 5.700 kg | € | 150 |
 
-g) Sonstiges Luftfahrtgerät ................... € 800
+| c) Betriebe für Luftfahrzeuge bis einschließlich 20.000 kg | € | 200 |
 
-45. Zusatzmusterprüfungen, Genehmigung von großen
+| d) Betriebe für Luftfahrzeuge über 20.000 kg | € | 270 |
 
-Änderungen und großen Reparaturen
+| 71. Erteilung einer Bewilligung für einen Instandhaltungsbetrieb gemäß Annex I, Part-M, Subpart F der VO (EG) Nr. 2042/2003 zuzüglich des Aufwandes gemäß TP 92 für |
 
-(Luftfahrzeuge gemäß Annex II der VO (EG)
+| a) Betriebe bis fünf Bedienstete | € | 600 |
 
-Nr. 1592/2002) sowie deren Anerkennung,
+| b) Betriebe zwischen sechs und zwanzig Bediensteten | € | 800 |
 
-Änderung am Einzelstück, wenn nicht TP 48
+| c) Betriebe zwischen einundzwanzig und vierzig Bediensteten | € | 1.200 |
 
-verrechnet wird, zuzüglich des Aufwandes
+| d) Betriebe zwischen einundvierzig und achtzig Bediensteten | € | 1.600 |
 
-gemäß TP 93 für
+| e) Betriebe zwischen einundachtzig und einhundertzwanzig Bediensteten | € | 2.400 |
 
-a) Luftfahrzeuge bis 472,5 kg ................. € 100
+| f) Betriebe zwischen einhunderteinundzwanzig und zweihundertvierzig Bediensteten | € | 3.400 |
 
-b) Luftfahrzeuge von 472,6 bis 2.730 kg ....... € 150
+| g) Betriebe mit mehr als zweihundertvierzig Bediensteten | € | 4.800 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 300
+| 72. Genehmigung von Änderungen der Bewilligung für Instandhaltungsbetriebe gemäß Annex I, Part-M, Subpart F der VO (EG) Nr. 2042/2003 und Ergänzungen des Instandhaltungsbetriebshandbuches jeweils ein Viertel der in TP 71 genannten Beträge zuzüglich des Aufwandes gemäß TP 92. |
 
-d) Luftfahrzeuge über 5.701 bis 20.000 kg ..... € 600
+| 73. Erteilung einer Bewilligung für einen Instandhaltungsbetrieb gemäß Annex II, Part-145 der VO (EG) Nr. 2042/2003, zuzüglich des Aufwandes gemäß TP 92 für |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 1.200
+| a) Betriebe bis fünf Bedienstete | € | 800 |
 
-f) Turbinentriebwerke ......................... € 600
+| b) Betriebe zwischen sechs und zwanzig Bediensteten | € | 1.000 |
 
-g) Sonstiges Luftfahrtgerät ................... € 100
+| c) Betriebe zwischen einundzwanzig und vierzig Bediensteten | € | 1.600 |
 
-46. Genehmigung von kleinen Änderungen und
+| d) Betriebe zwischen einundvierzig und achtzig Bediensteten | € | 2.400 |
 
-kleinen Reparaturen (Luftfahrzeuge gemäß
+| e) Betriebe zwischen einundachtzig und einhundertzwanzig Bediensteten | € | 3.600 |
 
-Annex II der VO (EG) Nr. 1592/2002), sowie
+| f) Betriebe zwischen einhunderteinundzwanzig und zweihundertvierzig Bediensteten | € | 4.800 |
 
-deren Anerkennung, Änderungen am Einzelstück,
+| g) Betriebe mit mehr als zweihundertvierzig Bediensteten | € | 6.000 |
 
-wenn TP 48 nicht verrechnet wird, zuzüglich
+| 74. Genehmigung von Änderungen der Bewilligung für Instandhaltungsbetriebe gemäß Annex II, Part-145 der VO (EG) Nr. 2042/2003 und Ergänzungen des Instandhaltungsbetriebshandbuches jeweils ein Viertel der in TP 73 genannten Beträge zuzüglich des Aufwandes gemäß TP 92. |
 
-des Aufwandes gemäß TP 93 für
+| 75. Erteilung einer Betriebsbewilligung gemäß Annex IV, Part-147 der VO (EG) Nr. 2042/2003 zur Ausbildung von freigabeberechtigtem Personal gemäß JAR-66 oder Annex III, Part-66 der VO (EG) Nr. 2042/2003, zuzüglich des Aufwandes gemäß TP 92 für |
 
-a) Luftfahrzeuge bis 472,5 kg ................. € 50
+| a) Betriebe bis fünf Bedienstete, die in die Ausbildung involviert sind | € | 260 |
 
-b) Luftfahrzeuge von 472,6 bis 2.730 kg ....... € 80
+| b) Betriebe zwischen sechs und zwanzig Bediensteten, die in die Ausbildung involviert sind | € | 600 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 150
+| c) Betriebe zwischen einundzwanzig und vierzig Bediensteten, die in die Ausbildung involviert sind | € | 900 |
 
-d) Luftfahrzeuge über 5.701 bis 20.000 kg ..... € 300
+| d) Betriebe zwischen einundvierzig und achtzig Bediensteten, die in die Ausbildung involviert sind | € | 1.800 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 600
+| e) Betriebe zwischen einundachtzig und einhundertzwanzig Bediensteten, die in die Ausbildung involviert sind | € | 2.700 |
 
-f) Turbinentriebwerke ......................... € 300
+| f) Betriebe über einhundertzwanzig Bediensteten, die in die Ausbildung involviert sind | € | 3.600 |
 
-g) Sonstiges Luftfahrtgerät ................... € 80
+| 76. Genehmigung von Änderungen der Bewilligung für Betriebe gemäß Annex IV, Part-147 der VO (EG) Nr. 2042/2003 und Ergänzungen des Betriebshandbuches jeweils ein Viertel der in TP 75 genannten Beträge zuzüglich des Aufwandes gemäß TP 92. |
 
-47. Erstmalige Ausstellung des
+| 77. Erteilung einer Genehmigung zur Ausbildung für einen Typenlehrgang von freigabeberechtigtem Personal gemäß JAR-66/Part-66 außerhalb eines Part147-Betriebes zuzüglich des Aufwandes gemäß TP 92 für |
 
-Lufttüchtigkeitszeugnisses, des
+| a) Betriebe bis fünf Bedienstete, die in die Ausbildung involviert sind | € | 260 |
 
-eingeschränkten Lufttüchtigkeitszeugnisses,
+| b) Betriebe zwischen sechs und zwanzig Bediensteten, die in die Ausbildung involviert sind | € | 600 |
 
-des Sonder-Lufttüchtigkeitszeugnisses bzw.
+| c) Betriebe zwischen einundzwanzig und vierzig Bediensteten, die in die Ausbildung involviert sind | € | 900 |
 
-des Prüfscheines, jeweils einschließlich der
+| d) Betriebe zwischen einundvierzig und achtzig Bediensteten, die in die Ausbildung involviert sind | € | 1.800 |
 
-Ausstellung einer Verwendungsbescheinigung,
+| e) Betriebe zwischen einundachtzig und einhundertzwanzig Bediensteten, die in die Ausbildung involviert sind | € | 2.700 |
 
-der Nachprüfungsbescheinigung oder des
+| f) Betriebe über einhundertzwanzig Bediensteten, die in die Ausbildung involviert sind | € | 3.600 |
 
-Lufttüchtigkeitsfolgezeugnisses sowie
+| 78. Änderungen von Genehmigungen nach TP 77 jeweils ein Viertel der in TP 77 genannten Beträge zuzüglich des Aufwandes nach TP 92. |
 
-gegebenenfalls des Lärmzeugnisses zuzüglich
+| 79. Erteilung einer Genehmigung des Überleitungsberichtes für Inhaber einer Qualifikation betreffend Freigabe berechtigtes Personal, ausgestellt von genehmigten Instandhaltungsbetrieben zuzüglich des Aufwandes gemäß TP 92 für die Bearbeitung von Beanstandungen und die Überprüfung von Zulieferbetrieben und zusätzlichen Betriebsorten für |
 
-des Aufwandes gemäß TP 93 für die
+| a) Betriebe bis fünf Bedienstete | € | 260 |
 
-Bearbeitung von Beanstandungen und wenn
+| b) Betriebe zwischen sechs und zwanzig Bediensteten | € | 600 |
 
-eine Stückprüfung oder eine Überprüfung der
+| c) Betriebe zwischen einundzwanzig und vierzig Bediensteten | € | 900 |
 
-Lufttüchtigkeit durch die Austro Control
+| d) Betriebe zwischen einundvierzig und achtzig Bediensteten | € | 1.800 |
 
-GmbH durchgeführt werden muss, für
+| e) Betriebe zwischen einundachtzig und einhundertzwanzig Bediensteten | € | 2.700 |
 
-a) Luftfahrzeuge bis 1.200 kg ausgenommen
+| f) Betriebe über einhundertzwanzig Bediensteten | € | 3.600 |
 
-Segelflugzeuge und Ballone sowie
+| 80. Erteilung einer Genehmigung von Bonuspunkten für eine Berufs/Schulausbildung für Freigabe berechtigtes Personal jeweils der Aufwand gemäß TP 92 für die Bearbeitung von Beanstandungen und die Überprüfung. |
 
-Luftfahrzeuge, welche vom Antragsteller
+| 81. Ausstellung eine Duplikates für Betriebsgenehmigungen | € | 400 |
 
-als Amateurbauer hergestellt wurden,
+| VI. Besondere Bewilligungen |
 
-wenn TP 44 nicht verrechnet wurde .......... € 300
+| 82. Bewilligungen für die gewerbliche Beförderung im Linienflugverkehr gemäß dem Bundesgesetz über den zwischenstaatlichen Luftverkehr für |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 600
+| a) Erstbewilligung | € | 300 |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 2.400
+| b) Änderung | € | 75 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 9.200
+| 83. Bewilligungen für die gewerbliche Beförderung im Bedarfsflugverkehr gemäß dem Bundesgesetz über den zwischenstaatlichen Luftverkehr für |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 18.400
+| a) Erstbewilligung | € | 300 |
 
-f) Sonstiges Luftfahrtgerät ................... € 400
+| b) Änderung | € | 75 |
 
-g) Segelflugzeuge, Freiballone,
+| 84. Erteilung einer Lärmausnahmebewilligung für sonstige in- und ausländische Luftfahrzeuge ohne Lärmzeugnis für |
 
-Fesselballone und Flugmodelle .............. € 200
+| a) Luftfahrzeuge bis 1.200 kg | € | 100 |
 
-48. Nachprüfungen bzw. Prüfung der
+| b) Luftfahrzeuge von 1.201 bis 2.730 kg | € | 200 |
 
-Lufttüchtigkeit von Luftfahrzeugen jeweils
+| c) Luftfahrzeuge von 2.731 bis 5.700 kg | € | 400 |
 
-einschließlich der Ausstellung der
+| d) Luftfahrzeuge von 5.701 bis 20.000 kg | € | 600 |
 
-Nachprüfungsbescheinigung oder des
+| e) Luftfahrzeuge über 20.000 kg | € | 800 |
 
-Lufttüchtigkeitsfolgezeugnisses, einer
+| 85. Erteilung einer Ausnahmebewilligung für Anlagen mit optischen oder elektrischen Störwirkungen für eine Betriebsdauer der Anlage |
 
-Verwendungsbescheinigung, oder der
+| a) Bis zu 3 Tagen | € | 300 |
 
-Ausstellung eines Lufttüchtigkeitszeugnisses
+| b) Über 3 Tage | € | 600 |
 
-für die Ausfuhr (sofern keine
+| 86. Bewilligung zur Durchführung von besonderen An- und Abflugverfahren pro Luftfahrzeug unterschiedlicher Leistung und pro Verfahren | € | 525 |
 
-Übereinstimmungserklärung eines berechtigten
+| 87. Bewilligung zur Unterschreitung der Mindestflughöhe oder zur Durchführung von Kunstflügen, Bewilligung zum Betrieb von selbständig im Fluge verwendbarem zivilem Luftfahrtgerät, Bewilligung zum Einflug in ein Flugbeschränkungsgebiet, zuzüglich des Aufwandes gemäß TP 92 |
 
-Herstellerbetriebes vorliegt), zuzüglich des
+| a) Für den Einzelfall | € | 120 |
 
-Aufwandes gemäß TP 93
+| b) Für mehrere Fälle | € | 330 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 200
+| 88. Bewilligung von Modellflügen innerhalb von Sicherheitszonen bei Flughäfen zuzüglich des Aufwandes gemäß TP 92 | € | 100 |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 400
+| 89. Bewilligung für den Einflug, Ausflug und den landungslosen Überflug ausländischer Privatluftfahrzeuge, Ausnahmebewilligung gem. § 8 Abs. 2 lit. b. LFG (§ 3 GÜV) |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 1.600
+| Für den Einzelfall |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 3.200
+| a) Luftfahrzeuge bis 2.000 kg | € | 45 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 6.400
+| b) Luftfahrzeuge von 2.001 bis 5.700 kg | € | 90 |
 
-49. Änderung einer Eintragung in der
+| c) Luftfahrzeuge über 5.700 kg | € | 180 |
 
-Verwendungsbescheinigung, Ausstellung eines
+| Für mehrere Fälle |
 
-Lufttüchtigkeitszeugnisses oder einer
+| a) Luftfahrzeuge bis 2.000 kg | € | 90 |
 
-gleichwertigen Bescheinigung für die Ausfuhr,
+| b) Luftfahrzeuge von 2.001 bis 5.700 kg | € | 180 |
 
-jeweils zuzüglich des Aufwandes gemäß TP 93,
+| c) Luftfahrzeuge über 5.700 kg | € | 360 |
 
-wenn TP 47 oder 48 für die Durchführung der
+| 90. Bewilligung für den Außenabflug im Fall einer Notlandung (§ 10 Abs. 2 LFG) | € | 100 |
 
-Nachprüfung nicht zur Anwendung kommt; für
+| 91. Übernahme der Aufsicht eines im Ausland registrierten Luftfahrzeuges oder Übertragung der Aufsicht eines in Österreich registrierten Luftfahrzeuges an eine ausländische Luftfahrtbehörde | € | 600 |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 100
+| VII. Gebühr nach Zeitaufwand, für Reisezeiten und Auslagenersätze |
 
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 200
+| 92. Amtshandlungen am Sitz der Behörde oder außerhalb des Behördensitzes zwischen 07:00 Uhr und 18:00 Uhr, wenn eine Verrechnung des Aufwandes in der jeweiligen Tarifpost angeführt ist |
 
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... e 800
+| a) pro Organ und angefangener halber Stunde der Amtshandlung | € | 60 |
 
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 1.600
+| b) zusätzlich Reisezeitvergütung pro Organ und angefangener halber Stunde für Reisen im In- und im Ausland | € | 60 |
 
-e) Luftfahrzeuge über 20.000 kg ............... € 3.200
+| c) zusätzlich Reise- und Aufenthaltskosten nach tatsächlichem Anfall. |
 
-50. Ausstellung eines
+| 93. Bei Amtshandlungen, die aus nicht im Bereich der Behörde liegenden Gründen zum festgesetzten Termin nicht oder nicht rechtzeitig stattfinden können und der Antragsteller nicht nachweisen kann, dass ihn an der Absage/Verzögerung kein Verschulden trifft, ist der Ersatz des Aufwandes – soweit angefallen – gemäß TP 92 zu verrechnen, wobei als Beginn der Amtshandlung der im festgesetzten Termin enthaltene Zeitpunkt gilt. |
 
-Lufttüchtigkeitsfolgezeugnisses (sofern
+| 94. TP 92 kommt nur dann zur Anwendung, wenn in einer TP auf diese Bezug genommen wird. |
 
-nicht TP 47 zur Anwendung kommt) aufgrund der
+| VIII. Sonstige Gebühren |
 
-vorgelegten Empfehlung durch eine
+| 95. Alle sonstigen Amtshandlungen infolge eines Parteienansuchens, die nicht unter eine andere Tarifpost fallen, zuzüglich des Aufwandes gemäß TP 92 | € | 150 |
 
-Organisation zur Aufrechterhaltung der
+| 96. Für die Verlängerung einer Bewilligung, die nicht unter eine andere Tarifpost fällt | € | 200 |
 
-Lufttüchtigkeit („CAMO“) zuzüglich des
+| 97. Ausstellung von Abschriften, Bescheinigungen, Legitimationen, Zeugnissen und sonstigen Bestätigungen (jedoch nicht auch von einfachen kanzleimäßigen Übernahmsbestätigungen, wie Präsentationsrubriken oder dergleichen), sofern die Amtshandlung wesentlich im Privatinteresse der Partei gelegen ist und nicht unter eine andere Tarifpost fällt | € | 50 |
 
-Aufwandes für die Bearbeitung von
+| 98. Behördliche Überprüfung von verspäteten, unzureichenden oder mangelhaften Abhilfemaßnahmen, welche zur Behebung von Mängeln, Beanstandungen oder Verstößen vorgelegt werden, jeweils der Aufwand gemäß TP 92. |
 
-Beanstandungen gemäß TP 93 für
+| 99. Überprüfungen im Zuge der Aufsichtspflicht im Ausland für Aufwendungen für Inspektionen (wie z.B. Produktaudits, Außenstellenaudits, Subcontractor-Inspektionen udgl.), wenn eine Durchführung im Inland nicht zweckmäßig oder nicht möglich ist, jeweils der Aufwand gemäß TP 92. |
 
-a) Luftfahrzeuge bis 1.200 kg ................. € 100
-
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 150
-
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 300
-
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 450
-
-e) Luftfahrzeuge über 20.000 kg ............... € 600
-
-51. Genehmigung einer „Master Minimum Equipment
-
-List“ (Luftfahrzeuge gemäß Annex II der VO
-
-(EG) Nr. 1592/2002) zuzüglich des Aufwandes
-
-gemäß TP 93 ................................... € 600
-
-52. Erteilung von Ausnahmegenehmigungen im Sinn
-
-der europarechtlichen Vorschriften
-
-(zB Art. 10 der VO (EG) Nr. 1592/2002,
-
-Art. 8 der VO (EWG) Nr. 3922/91) zuzüglich
-
-des Aufwandes gemäß TP 93 ..................... € 300
-
-53. Erteilung einer Bewilligung von Abweichungen
-
-von den Bestimmungen der Mindestausrüstung
-
-zuzüglich des Aufwandes gemäß TP 93 für
-
-a) Segelflugzeuge, Freiballone und
-
-Luftfahrzeuge bis 1.200 kg ................. € 100
-
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 150
-
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 300
-
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 450
-
-e) Luftfahrzeuge über 20.000 kg ............... € 600
-
-54. Genehmigung und Änderungen des
-
-Instandhaltungsprogramms für Luftfahrzeuge
-
-bis 5.700 kg, die nicht im gewerblichen
-
-Luftverkehr eingesetzt werden
-
-(Standardinstandhaltungsprogramm) ............. € 20
-
-55. Genehmigung des Instandhaltungsprogramms
-
-1. für Luftfahrzeuge bis 5.700 kg, die nicht
-
-im gewerblichen Luftverkehr eingesetzt
-
-werden (individuelles
-
-Instandhaltungsprogramm) und ............... € 150
-
-2. für sämtliche gewerblich eingesetzte
-
-Luftfahrzeuge (Luftfahrtunternehmen),
-
-a) bis 5.700 kg ............................ € 300
-
-b) von 5.701 bis 20.000 kg ................. € 450
-
-c) über 20.000 kg .......................... € 600
-
-jeweils zuzüglich des Aufwandes gemäß
-
-TP 93.
-
-56. Bewilligung von Änderungen und Nachträgen zum
-
-Instandhaltungsprogramm gemäß TP 55 ein
-
-Drittel der in TP 55 genannten Beträge,
-
-zuzüglich des Aufwandes gemäß TP 93.
-
-57. Genehmigung der Überprüfung der
-
-Betriebstüchtigkeit von Bau- und
-
-Bestandteilen an Luftfahrzeugen mit
-
-historischer Bedeutung durch
-
-Luftfahrzeugwarte
-
-a) Luftfahrzeuge bis 1.200 kg ................. € 100
-
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 150
-
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 300
-
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 450
-
-e) Luftfahrzeuge über 20.000 kg ............... € 600
-
-58. Bewilligung zur Durchführung von
-
-Instandhaltungsarbeiten im Ausland für
-
-a) Luftfahrzeuge bis 1.200 kg ................. € 200
-
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 300
-
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 400
-
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 600
-
-e) Luftfahrzeuge über 20.000 kg ............... € 800
-
-59. Ausstellung eines Duplikates für
-
-Luftfahrzeug- und Luftfahrtgeräturkunden ...... € 100
-
-V. Luftfahrttechnische Betriebe
-
-60. Erteilung der Betriebsbewilligung von
-
-Instandhaltungshilfsbetrieben zuzüglich des
-
-Aufwandes gemäß TP 93 für
-
-a) Betriebe bis fünf Bedienstete .............. € 400
-
-b) Betriebe zwischen sechs und zehn
-
-Bediensteten ............................... € 600
-
-c) Betriebe zwischen elf und fünfzig
-
-Bediensteten ............................... € 800
-
-d) Betriebe über fünfzig Bediensteten ......... € 1.200
-
-61. Erteilung einer Bewilligung für einen
-
-nationalen Instandhaltungs-, Herstellungs-
-
-oder Entwicklungsbetrieb zuzüglich des
-
-Aufwandes gemäß TP 93 für
-
-a) Betriebe bis fünf Bedienstete .............. € 600
-
-b) Betriebe zwischen sechs und zehn
-
-Bediensteten ............................... € 1.200
-
-c) Betriebe zwischen elf und fünfzig
-
-Bediensteten ............................... € 1.600
-
-d) Betriebe über fünfzig Bediensteten ......... € 2.000
-
-62. Änderung der Betriebsbewilligung von einem
-
-nationalen Instandhaltungs-,
-
-Instandhaltungshilfs-, Herstellungs- oder
-
-Entwicklungsbetrieb und Ergänzungen des
-
-Betriebshandbuches jeweils ein Viertel der
-
-Gebühr gemäß TP 60 bzw. 61 zuzüglich des
-
-Aufwandes gemäß TP 93.
-
-63. Verlängerung der Betriebsbewilligung von
-
-einem nationalen Instandhaltungs-,
-
-Instandhaltungshilfs-, Herstellungs- oder
-
-Entwicklungsbetrieb die Hälfte der jeweiligen
-
-Gebühr gemäß TP 60 bzw. 61.
-
-64. Erteilung einer Bewilligung für einen
-
-Herstellungsbetrieb gemäß Annex Part 21,
-
-Subpart G der VO (EG) Nr. 1702/2003,
-
-zuzüglich des Aufwandes gemäß TP 93 für
-
-a) Betriebe bis fünf Bedienstete .............. € 1.000
-
-b) Betriebe zwischen sechs und zwanzig
-
-Bediensteten ............................... € 1.600
-
-c) Betriebe zwischen einundzwanzig und
-
-vierzig Bediensteten ....................... € 2.000
-
-d) Betriebe zwischen einundvierzig und
-
-achtzig Bediensteten ....................... € 2.400
-
-e) Betriebe zwischen einundachtzig und
-
-einhundertzwanzig Bediensteten ............. € 3.000
-
-f) Betriebe zwischen einhunderteinundzwanzig
-
-und zweihundertvierzig Bediensteten ........ € 3.800
-
-g) Betriebe mit mehr als
-
-zweihunderteinundvierzig Bediensteten ...... € 4.800
-
-- 65. Genehmigung von Änderungen eines Herstellungsbetriebes gemäß Annex Part 21,
-
-Subpart G der VO (EG) Nr. 1702/2003 und Ergänzungen des Betriebshandbuches jeweils
-
-ein Viertel der Gebühr gemäß TP 64 zuzüglich
-
-des Aufwandes gemäß TP 93.
-
-- 66. Erteilung der Bewilligung für die Herstellung von Produkten und Bauteilen gemäß Annex
-
-Part 21, Subpart F der VO (EG) Nr. 1702/2003, der Aufwand für die Amtshandlung gemäß TP 93.
-
-67. Erteilung der Genehmigung für die Führung
-
-einer Organisation zur Aufrechterhaltung der
-
-Lufttüchtigkeit („CAMO“) mit der Berechtigung
-
-gemäß Annex I, Part-M, Subpart G der VO (EG)
-
-Nr. 2042/2003, zuzüglich des Aufwandes gemäß
-
-TP 93 für
-
-a) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 2.000 kg .................... € 800
-
-b) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 5700 kg ..................... € 1.200
-
-c) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 20.000 kg ................... € 1.800
-
-d) Betriebe für Luftfahrzeuge mit MTOW über
-
-20.000 kg .................................. € 2.400
-
-68. Erteilung der Genehmigung für die
-
-Durchführung der Prüfung der Lufttüchtigkeit
-
-(Lufttüchtigkeitsfolgezeugnis/Airworthiness
-
-Review) gemäß Annex I, Part M, Subpart G der
-
-VO (EG) Nr. 2042/2003, zuzüglich des
-
-Aufwandes gemäß TP 93 für
-
-a) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 2.000 kg .................... € 600
-
-b) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 5700 kg ..................... € 1.000
-
-c) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 20.000 kg ................... € 1.400
-
-d) Betriebe für Luftfahrzeuge mit MTOW über
-
-20.000 kg .................................. € 2.000
-
-69. Genehmigung von Änderungen der Bewilligung
-
-gemäß Annex I, Part-M, Subpart G der VO (EG)
-
-Nr. 2042/2003, und Ergänzungen des Handbuches
-
-für die Führung einer Organisation zur
-
-Aufrechterhaltung der Lufttüchtigkeit
-
-zuzüglich des Aufwandes gemäß TP 93 ........... € 200
-
-70. Genehmigung bzw. Änderungen eines
-
-Instandhaltungsvertrages zuzüglich des
-
-Aufwandes gemäß TP 93
-
-a) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 2.000 kg .................... € 80
-
-b) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 5700 kg ..................... € 130
-
-c) Betriebe für Luftfahrzeuge mit MTOW bis
-
-einschließlich 20.000 kg ................... € 180
-
-d) Betriebe für Luftfahrzeuge mit MTOW über
-
-20.000 kg .................................. € 250
-
-71. Erteilung einer Bewilligung für einen
-
-Instandhaltungsbetrieb gemäß Annex I, Part-M,
-
-Subpart F der VO (EG) Nr. 2042/2003 zuzüglich
-
-des Aufwandes gemäß TP 93 für
-
-a) Betriebe bis fünf Bedienstete .............. € 600
-
-b) Betriebe zwischen sechs und zwanzig
-
-Bediensteten ............................... € 800
-
-c) Betriebe zwischen einundzwanzig und
-
-vierzig Bediensteten ....................... € 1.200
-
-d) Betriebe zwischen einundvierzig und
-
-achtzig Bediensteten ....................... € 1.600
-
-e) Betriebe zwischen einundachtzig und
-
-einhundertzwanzig Bediensteten ............. € 2.400
-
-f) Betriebe zwischen einhunderteinundzwanzig
-
-und zweihundertvierzig Bediensteten ........ € 3.400
-
-g) Betriebe mit mehr als zweihundertvierzig
-
-Bediensteten ............................... € 4.800
-
-72. Genehmigung von Änderungen der Bewilligung
-
-für Instandhaltungsbetriebe gemäß Annex I,
-
-Part-M, Subpart F der VO (EG) Nr. 2042/2003
-
-und Ergänzungen des
-
-Instandhaltungsbetriebshandbuches jeweils
-
-ein Viertel der in TP 71 genannten Beträge
-
-zuzüglich des Aufwandes gemäß TP 93.
-
-73. Erteilung einer Bewilligung für einen
-
-Instandhaltungsbetrieb gemäß Annex II,
-
-Part-145 der VO (EG) Nr. 2042/2003,
-
-zuzüglich des Aufwandes gemäß TP 93 für
-
-a) Betriebe bis fünf Bedienstete .............. € 800
-
-b) Betriebe zwischen sechs und zwanzig
-
-Bediensteten ............................... € 1.000
-
-c) Betriebe zwischen einundzwanzig und
-
-vierzig Bediensteten ....................... € 1.600
-
-d) Betriebe zwischen einundvierzig und
-
-achtzig Bediensteten ....................... € 2.400
-
-e) Betriebe zwischen einundachtzig und
-
-einhundertzwanzig Bediensteten ............. € 3.600
-
-f) Betriebe zwischen einhunderteinundzwanzig
-
-und zweihunderteinundvierzig Bediensteten .. € 4.800
-
-g) Betriebe mit mehr als
-
-zweihunderteinundvierzig Bediensteten ...... € 6.000
-
-74. Genehmigung von Änderungen der Bewilligung
-
-für Instandhaltungsbetriebe gemäß Annex II,
-
-Part-145 der VO (EG) Nr. 2042/2003 und
-
-Ergänzungen des
-
-Instandhaltungsbetriebshandbuches jeweils
-
-ein Viertel der in TP 73 genannten Beträge
-
-zuzüglich des Aufwandes gemäß TP 93.
-
-75. Erteilung einer Betriebsbewilligung gemäß
-
-Annex IV, Part-147 der VO (EG) Nr. 2042/2003
-
-zur Ausbildung von freigabeberechtigtem
-
-Personal gemäß JAR-66 oder Annex III,
-
-Part-66 der VO (EG) Nr. 2042/2003, zuzüglich
-
-des Aufwandes gemäß TP 93 für
-
-a) Betriebe bis fünf Bedienstete, die in die
-
-Ausbildung involviert sind ................. € 260
-
-b) Betriebe zwischen sechs und zwanzig
-
-Bediensteten, die in die Ausbildung
-
-involviert sind ............................ € 600
-
-c) Betriebe zwischen einundzwanzig und
-
-vierzig Bediensteten, die in die
-
-Ausbildung involviert sind ................. € 900
-
-d) Betriebe zwischen einundvierzig und
-
-achtzig Bediensteten, die in die
-
-Ausbildung involviert sind ................. € 1.800
-
-e) Betriebe zwischen einundachtzig und
-
-einhundertzwanzig Bediensteten, die in die
-
-Ausbildung involviert sind ................. € 2.700
-
-f) Betriebe über einhundertzwanzig
-
-Bediensteten, die in die Ausbildung
-
-involviert sind ............................ € 3.600
-
-76. Genehmigung von Änderungen der Bewilligung
-
-für Betriebe gemäß Annex IV, Part-147 der VO
-
-(EG) Nr. 2042/2003 und Ergänzungen des
-
-Betriebshandbuches jeweils ein Viertel der
-
-in TP 75 genannten Beträge zuzüglich des
-
-Aufwandes gemäß TP 93.
-
-77. Erteilung einer Genehmigung zur Ausbildung
-
-für einen Typenlehrgang von
-
-freigabeberechtigtem Personal gemäß
-
-JAR-66/Part-66 außerhalb eines
-
-Part-147-Betriebes zuzüglich des Aufwandes
-
-gemäß TP 93 für
-
-a) Betriebe bis fünf Bedienstete, die in die
-
-Ausbildung involviert sind ................. € 260
-
-b) Betriebe zwischen sechs und zwanzig
-
-Bediensteten, die in die Ausbildung
-
-involviert sind ............................ € 600
-
-c) Betriebe zwischen einundzwanzig und
-
-vierzig Bediensteten, die in die
-
-Ausbildung involviert sind ................. € 900
-
-d) Betriebe zwischen einundvierzig und
-
-achtzig Bediensteten, die in die
-
-Ausbildung involviert sind ................. € 1.800
-
-e) Betriebe zwischen einundachtzig und
-
-einhundertzwanzig Bediensteten, die in
-
-die Ausbildung involviert sind ............. € 2.700
-
-f) Betriebe über einhundertzwanzig
-
-Bediensteten, die in die Ausbildung
-
-involviert sind ............................ € 3.600
-
-78. Änderungen von Genehmigungen nach TP 77
-
-jeweils ein Viertel der in TP 77 genannten
-
-Beträge zuzüglich des Aufwandes gemäß TP 93.
-
-79. Erteilung einer Genehmigung des
-
-Überleitungsberichtes für Inhaber einer
-
-Qualifikation betreffend Freigabe
-
-berechtigtes Personal, ausgestellt von
-
-genehmigten Instandhaltungsbetrieben
-
-zuzüglich des Aufwandes gemäß TP 93 für die
-
-Bearbeitung von Beanstandungen und die
-
-Überprüfung von Zulieferbetrieben und
-
-zusätzlichen Betriebsorten für
-
-a) Betriebe bis fünf Bedienstete .............. € 260
-
-b) Betriebe zwischen sechs und zwanzig
-
-Bediensteten ............................... € 600
-
-c) Betriebe zwischen einundzwanzig und
-
-vierzig Bediensteten ....................... € 900
-
-d) Betriebe zwischen einundvierzig und
-
-achtzig Bediensteten ....................... € 1.800
-
-e) Betriebe zwischen einundachtzig und
-
-einhundertzwanzig Bediensteten ............. € 2.700
-
-f) Betriebe über einhundertzwanzig
-
-Bediensteten ............................... € 3.600
-
-80. Erteilung einer Genehmigung von Bonuspunkten
-
-für eine Berufs/Schulausbildung für Freigabe
-
-berechtigtes Personal jeweils der Aufwand
-
-gemäß TP 93 für die Bearbeitung von
-
-Beanstandungen und die Überprüfung.
-
-81. Überprüfung der Abhilfemaßnahmen, die von
-
-Organisationen zur Behebung von Mängeln,
-
-Beanstandungen und Verstößen vorgelegt
-
-werden sowie Überprüfungen im Ausland zur
-
-Aufrechterhaltung von Außenstationen
-
-luftfahrttechnischer Organisationen jeweils
-
-der Aufwand gemäß TP 93.
-
-82. Ausstellung eine Duplikates für
-
-Betriebsgenehmigungen jeweils ein Fünftel
-
-der für die Genehmigung festgelegten
-
-Grundgebühr.
-
-VI. Besondere Bewilligungen
-
-83. Bewilligungen für die gewerbliche
-
-Beförderung im Linienflugverkehr gemäß dem
-
-Bundesgesetz über den zwischenstaatlichen
-
-Luftverkehr für
-
-a) Erstbewilligung ............................ € 200
-
-b) Änderung ................................... € 50
-
-84. Bewilligungen für die gewerbliche Beförderung
-
-im Bedarfsflugverkehr gemäß dem Bundesgesetz
-
-über den zwischenstaatlichen Luftverkehr für
-
-a) Erstbewilligung ............................ € 200
-
-b) Änderung ................................... € 50
-
-85. Erteilung einer Lärmausnahmebewilligung für
-
-sonstige in- und ausländische Luftfahrzeuge
-
-ohne Lärmzeugnis für
-
-a) Luftfahrzeuge bis 1.200 kg ................. € 100
-
-b) Luftfahrzeuge von 1.201 bis 2.730 kg ....... € 200
-
-c) Luftfahrzeuge von 2.731 bis 5.700 kg ....... € 400
-
-d) Luftfahrzeuge von 5.701 bis 20.000 kg ...... € 600
-
-e) Luftfahrzeuge über 20.000 kg ............... € 800
-
-86. Erteilung einer Ausnahmebewilligung für
-
-Anlagen mit optischen oder elektrischen
-
-Störwirkungen für eine Betriebsdauer der
-
-Anlage
-
-a) Bis zu 3 Tagen ............................. € 300
-
-b) Über 3 Tage ................................ € 600
-
-87. Bewilligung zur Durchführung von besonderen
-
-An- und Abflugverfahren pro Luftfahrzeug
-
-unterschiedlicher Leistung und pro Verfahren .. € 350
-
-88. Bewilligung zur Unterschreitung der
-
-Mindestflughöhe oder zur Durchführung von
-
-Kunstflügen, Bewilligung zum Betrieb von
-
-selbständig im Fluge verwendbarem zivilem
-
-Luftfahrtgerät, Bewilligung zum Einflug in
-
-ein Flugbeschränkungsgebiet, zuzüglich des
-
-Aufwandes gemäß TP 93
-
-a) Für den Einzelfall ......................... € 80
-
-b) Für mehrere Fälle .......................... € 220
-
-89. Bewilligung von Modellflügen innerhalb von
-
-Sicherheitszonen bei Flughäfen zuzüglich des
-
-Aufwandes gemäß TP 93 ......................... € 50
-
-90. Bewilligung für den Einflug, Ausflug und den
-
-landungslosen Überflug ausländischer
-
-Privatluftfahrzeuge, Ausnahmebewilligung
-
-gem. § 8 Abs. 2 lit. b. LFG (§ 3 GÜV):
-
-1. Für den Einzelfall
-
-a) Luftfahrzeuge bis 2.000 kg ................. € 30
-
-b) Luftfahrzeuge von 2.001 bis 5.700 kg ....... € 60
-
-c) Luftfahrzeuge über 5.700 kg ................ € 120
-
-2. Für mehrere Fälle
-
-a) Luftfahrzeuge bis 2.000 kg ................. € 60
-
-b) Luftfahrzeuge von 2.001 bis 5.700 kg ....... € 120
-
-c) Luftfahrzeuge über 5.700 kg ................ € 240
-
-91. Bewilligung für den Außenabflug im Fall einer
-
-Notlandung (§ 10 Abs. 2 LFG) .................. € 50
-
-92. Übernahme der Aufsicht eines im Ausland
-
-registrierten Luftfahrzeuges, soferne dieses
-
-im Inland betrieben wird und keine Aufnahme
-
-dieses Luftfahrzeuges in ein
-
-Luftverkehrsbetreiberzeugnis (AOC) erfolgt .... € 500
-
-VII. Gebühr nach Zeitaufwand, für Reisezeiten und Auslagenersätze
-
-93. Amtshandlungen am Sitz der Behörde oder
-
-außerhalb des Behördensitzes, wenn eine
-
-Verrechnung des Aufwandes in der jeweiligen
-
-Tarifpost angeführt ist
-
-a) pro Organ und angefangener halber Stunde
-
-der Amtshandlung ........................... € 55
-
-b) zusätzlich Reisezeitvergütung pro Organ
-
-und angefangener halber Stunde für Reisen
-
-im In- und im Ausland ...................... € 55
-
-c) zusätzlich Reise- und Aufenthaltskosten
-
-nach tatsächlichem Anfall.
-
-94. Amtshandlungen, die aus nicht im Bereich der
-
-Behörde liegenden Gründen zum festgesetzten
-
-Termin nicht oder nicht rechtzeitig
-
-stattfinden können und der Antragsteller
-
-nicht nachweisen kann, dass ihn an der
-
-Absage/Verzögerung kein Verschulden trifft
-
-Ersatz des Aufwandes – soweit angefallen –
-
-gemäß TP 93, wobei als Beginn der
-
-Amtshandlung der im festgesetzten Termin
-
-enthaltene Zeitpunkt gilt.
-
-95. Die TP 93 kommt nur dann zur Anwendung,
-
-wenn in einer TP auf diese Bezug genommen
-
-wird.
-
-VIII. Sonstige Gebühren
-
-96. Alle sonstigen Amtshandlungen infolge
-
-eines Parteienansuchens, die nicht unter
-
-eine andere Tarifpost fallen, zuzüglich
-
-des Zeitaufwandes einschließlich der
-
-Reisezeiten bis insgesamt 3 Stunden.
-
-Ein darüber hinausgehender Aufwand wird
-
-gemäß TP 93 verrechnet ........................ € 200
-
-97. Für die Verlängerung einer Bewilligung,
-
-die nicht unter eine andere Tarifpost fällt ... € 200
-
-98. Ausstellung von Abschriften, Bescheinigungen,
-
-Legitimationen, Zeugnissen und sonstigen
-
-Bestätigungen (jedoch nicht auch von
-
-einfachen kanzleimäßigen
-
-Übernahmsbestätigungen, wie
-
-Präsentationsrubriken oder dergleichen),
-
-sofern die Amtshandlung wesentlich im
-
-Privatinteresse der Partei gelegen ist und
-
-nicht unter eine andere Tarifpost fällt ....... € 40
-
-- 99. Bei Antragsrückziehung oder rechtskräftiger Zurückweisung eines Antrages aus anderen
-
-Gründen als wegen Unzuständigkeit der Behörde, jeweils ein Drittel der für die Amtshandlung vorgesehenen Gebühr zuzüglich
-
-des Aufwandes gemäß TP 93, sofern dieser in
-
-der Grundgebühr vorgesehen ist.
+| 100. Bei Antragsrückziehung oder rechtskräftiger Zurückweisung eines Antrages aus anderen Gründen als wegen Unzuständigkeit der Behörde, jeweils ein Drittel der für die Amtshandlung vorgesehenen Gebühr zuzüglich des Aufwandes gemäß TP 92, sofern dieser in der Grundgebühr vorgesehen ist. |
