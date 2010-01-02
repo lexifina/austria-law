@@ -1,7 +1,3 @@
-Anlage 7
+### Anlage 7
 
-------------
-
-zu §4
-
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage 7 ist als PDF dokumentiert.)

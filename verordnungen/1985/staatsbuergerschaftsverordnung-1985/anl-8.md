@@ -1,7 +1,3 @@
-Anlage 8
+### Anlage 8
 
-------------
-
-zu §4
-
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage 8 ist als PDF dokumentiert.)

@@ -1,7 +1,3 @@
-Anlage 2
+### Anlage 2
 
-------------
-
-zu §4
-
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage 2 ist als PDF dokumentiert.)

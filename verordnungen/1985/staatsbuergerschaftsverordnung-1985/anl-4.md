@@ -1,7 +1,3 @@
-Anlage 4
+### Anlage 4
 
-------------
-
-zu §4
-
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage ist als PDF dokumentiert.)
