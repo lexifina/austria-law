@@ -1,19 +1,3 @@
-Anlage 15
+### Anlage 15
 
--------------
-
-Vorderseite
-
-(Anm.: Anlage 15 (Vorderseite) nicht darstellbar, es wird daher auf
-
-die gedruckte Form des BGBl. verwiesen.)
-
-Anlage 15
-
--------------
-
-Rückseite
-
-(Anm.: Anlage 15 (Rückseite) nicht darstellbar, es wird daher auf
-
-die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage ist als PDF dokumentiert.)

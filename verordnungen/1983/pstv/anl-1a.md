@@ -1,11 +1,3 @@
-Anlage 1a
+### Anlage 1a
 
-Vorderseite
-
-(Anm.: Anlage (Formular) nicht darstellbar!)
-
-Anlage 1a
-
-Rückseite
-
-(Anm.: Anlage (Formular) nicht darstellbar!)
+(Anm.: Anlage ist als PDF dokumentiert.)

@@ -1,18 +1,18 @@
 ### Anlage 10a
 
-## MERKBLATT
+### MERKBLATT
 
-für die Verlassenschaftsabhandlung
+| Für die Verlassenschaftsabhandlung |
 
 Die Personenstandsbehörden sind verpflichtet, das für den Wohnort eines Verstorbenen zuständige Bezirksgericht vom Todesfall zu verständigen.
 
 Die Todesfallsaufnahme wird durch den hiefür zuständigen öffentlichen Notar als Gerichtskommissär errichtet.
 
-Es empfiehlt sich, zur Todesfallsaufnahme - soweit vorhanden - folgende Unterlagen vorzubereiten und mitzubringen:
+Es empfiehlt sich, zur Todesfallsaufnahme – soweit vorhanden – folgende Unterlagen vorzubereiten und mitzubringen:
 
-- 1. Namen, Adressen, Stand und Geburtsdaten der nächsten Verwandten,
+- 1. Namen, Adresse, Stand und Geburtsdaten der nächsten Verwandten,
 
-- 2. Standesdokumente*1) des Verstorbenen,
+- 2. Standesdokumente* des Verstorbenen,
 
 - 3. letztwillige Verfügungen,
 
@@ -20,12 +20,10 @@ Es empfiehlt sich, zur Todesfallsaufnahme - soweit vorhanden - folgende Unterlag
 
 - 5. letzte Pensionsabschnitte des Verstorbenen,
 
-- 6. kurze Aufstellung und Belege über den Nachlass, Bank-, Spar- und Wertpapierkonten, Versicherungsbelege, insbesondere Lebensversicherungspolizzen, Grundbuchsauszüge, Grundbesitzbögen und Einheitswertbescheide, Übergabsverträge, Firmenbuchauszüge, KFZ-Papiere, etc.
+- 6. kurze Aufstellung und Belege über den Nachlass, Bank-, Spar- und Wertpapierkonten, Versicherungsbelege, insbesondere Lebensversicherungspolizzen, Grundbuchsauszüge, Grundbesitzbögen und Einheitswertbescheide, Übergabeverträge, Firmenbuchauszüge, KFZ-Papiere etc.
 
 - 7. Aufstellung und Belege über Schulden sowie Auslagen anlässlich der letzten Krankheit, des Todesfalles und des Begräbnisses.
 
 Eine sorgfältige Vorbereitung der Todesfallsaufnahme vereinfacht das Verlassenschaftsverfahren.
 
----------------------------------------------------------------------
-
-*1) Vor allem Abschrift aus dem Sterbebuch, Geburtsurkunde, ggf. Heiratsurkunde, Staatsbürgerschaftsnachweis, Meldezettel.
+* Vor allem Abschrift aus dem Sterbebuch, Geburtsurkunde, ggf. Heiratsurkunde oder Partnerschaftsurkunde, Staatsbürgerschaftsnachweis.

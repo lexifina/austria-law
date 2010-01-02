@@ -1,11 +1,3 @@
-Anlage 18
+### Anlage 18
 
-Vorderseite
-
-(Anm.: Anlage (Formular) nicht darstellbar!)
-
-Anlage 18
-
-Rückseite
-
-(Anm.: Anlage (Formular) nicht darstellbar!)
+(Anm.: Anlage ist als PDF dokumentiert.)

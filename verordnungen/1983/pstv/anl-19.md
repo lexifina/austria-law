@@ -1,3 +1,3 @@
 ### Anlage 19
 
-(Anm.: Anlage (Formular) nicht darstellbar!)
+(Anm.: Anlage ist als PDF dokumentiert.)

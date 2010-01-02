@@ -1,5 +1,3 @@
-Anlage 5
+### Anlage 5
 
---------
-
-(Anm.: Die Anlage ist nicht darstellbar.)
+(Anm.: Anlage ist als PDF dokumentiert.)

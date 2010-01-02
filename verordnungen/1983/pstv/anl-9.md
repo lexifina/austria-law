@@ -1,15 +1,3 @@
-Anlage 9
+### Anlage 9
 
--------------
-
-Vorderseite
-
-(Anm.: Anlage 9 (Vorderseite) nicht darstellbar!)
-
-Anlage 9
-
--------------
-
-Rückseite
-
-(Anm.: Anlage 9 (Rückseite) nicht darstellbar!)
+(Anm.: Anlage ist als PDF dokumentiert.)
