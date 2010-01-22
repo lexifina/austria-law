@@ -1,193 +1,93 @@
 ### Anhang I
 
-Zeitaufwand bei der Fleischuntersuchung
+## Zeitaufwand bei der Fleischuntersuchung
 
-Für die routinemäßige Untersuchung der Schlachtkörper, der Nebenprodukte der Schlachtung und der Eingeweide müssen mindestens die unten angeführten Zeiten zur Verfügung stehen:
+Für die routinemäßige Untersuchung der Schlachtkörper, der Nebenprodukte der Schlachtung und der Eingeweide sind folgende Mindestzeiten vorzusehen, die unter den nachstehenden Bedingungen reduziert werden können:
 
-I. Rinderuntersuchung (über 6 Monate)
+### I. Rinderuntersuchung (ab 8 Monate)
 
-____________________________________________________________________
+| Tätigkeit | Zeit in Sekunden | Maximale Reduktion um (Sek) | Bedingung für die Reduktion |
 
-Tätigkeit Zeit (sek.)
+| Kopf, Körper | 120 | 10 | Wenn die Datenbankeingabe direkt am Untersuchungsplatz erfolgt und beim Darmkonvolut zumindest ein direkter Kontakt zu einer Untersuchungsperson mit Eingabemöglichkeit gegeben ist und das Schlachtband jederzeit stoppbar ist. |
 
-____________________________________________________________________
+| Organe, Darm | 150 | 40 |
 
-Kopf 60
+| Reinigung und Desinfektion | 10 |
 
-____________________________________________________________________
+| Tierkörperkennzeichnung | 20 | 20 | Wenn die Kennzeichnung durch Schlachthofpersonal vorgenommen wird. |
 
-Körper 60
+| Insgesamt | 300 |
 
-____________________________________________________________________
+### Ia. Rinderuntersuchung (von 6 Wochen bis 8 Monate)
 
-Organe 120
+| Tätigkeit | Zeit in Sekunden | Maximale Reduktion um (Sek) | Bedingung für die Reduktion |
 
-____________________________________________________________________
+| Kopf, Körper | 100 | 20 | Wenn die Datenbankeingabe direkt am Untersuchungsplatz erfolgt und beim Darmkonvolut zumindest ein direkter Kontakt zu einer Untersuchungsperson mit Eingabemöglichkeit gegeben ist und das Schlachtband jederzeit stoppbar ist. |
 
-Darm 30
+| Organe, Darm | 90 | 10 |
 
-____________________________________________________________________
+| Reinigung und Desinfektion | 10 |
 
-Reinigung und Desinfektion 10
+| Tierkörperkennzeichnung | 20 | 20 | Wenn die Kennzeichnung durch Schlachthofpersonal vorgenommen wird. |
 
-____________________________________________________________________
+| Insgesamt | 220 |
 
-Tierkörperkennzeichnung 20
+### II. Kälberuntersuchung (bis 6 Wochen)
 
-____________________________________________________________________
+| Tätigkeit | Zeit in Sekunden | Maximale Reduktion um (Sek) | Bedingung für die Reduktion |
 
-Insgesamt 300
+| Kopf, Körper | 80 | 15 | Wenn die Datenbankeingabe direkt am Untersuchungsplatz erfolgt und beim Darmkonvolut zumindest ein direkter Kontakt zu einer Untersuchungsperson mit Eingabemöglichkeit gegeben ist und das Schlachtband jederzeit stoppbar ist. Zusätzlich: Wenn die Organe nicht zum menschlichen Genuss verwendet werden. |
 
-____________________________________________________________________
+| Organe, Darm | 80 | 10 |
 
-Ia. Rinderuntersuchung ( über 6 Wochen bis unter 6 Monate)
+| 15 |
 
-____________________________________________________________________
+| Reinigung und Desinfektion | 10 |
 
-Tätigkeit Zeit (sek)
+| Tierkörperkennzeichnung | 10 | 10 | Wenn die Kennzeichnung durch Schlachthofpersonal vorgenommen wird. |
 
-____________________________________________________________________
+| Insgesamt | 180 |
 
-Kopf 60
+### III. Schaf-, Ziegen- und Lämmeruntersuchung
 
-____________________________________________________________________
+| Tätigkeit | Zeit in Sekunden | Maximale Reduktion um (Sek) | Bedingung für die Reduktion |
 
-Körper 50
+| Kopf, Körper, Organe, Darm | 30 | 5 5 | Wenn die Datenbankeingabe direkt am Untersuchungsplatz erfolgt und beim Darmkonvolut zumindest ein direkter Kontakt zu einer Untersuchungsperson mit Eingabemöglichkeit gegeben ist und das Schlachtband jederzeit stoppbar ist. Zusätzlich: Wenn Kopf und Organe nicht zum menschlichen Genuss verwendet werden. |
 
-____________________________________________________________________
+| Reinigung und Desinfektion | 10 |
 
-Organe 60
+| Tierkörperkennzeichnung | 10 | 10 | Wenn die Kennzeichnung durch Schlachthofpersonal vorgenommen wird. |
 
-____________________________________________________________________
+| Insgesamt | 50 |
 
-Darm 20
+### IV. Schweineuntersuchung
 
-____________________________________________________________________
+| Tätigkeit | Zeit in Sekunden | Maximale Reduktion um (Sek) | Bedingung für die Reduktion |
 
-Reinigung und Desinfektion 10
+| Schlachtkörper | 25 | 5 | Wenn die Datenbankeingabe direkt am Untersuchungsplatz erfolgt und das Schlachtband jederzeit stoppbar ist. Zusätzlich: Wenn die Organe nicht zum menschlichen Genuss verwendet werden. |
 
-____________________________________________________________________
+| Innereien, Darm | 25 | 5 5 |
 
-Tierkörperkennzeichung 10
+| Probenahme Trichinen | 2 | 2 | Wenn die Probenahme durch Schlachthofpersonal vorgenommen wird. |
 
-____________________________________________________________________
+| Reinigung und Desinfektion | 10 |
 
-Insgesamt 210
+| Tierkörperkennzeichnung | 10 | 10 | Wenn die Kennzeichnung durch Schlachthofpersonal vorgenommen wird. |
 
-____________________________________________________________________
+| Insgesamt | 72 |
 
-II. Kälberuntersuchung (bis 6 Wochen)
+### V. Geflügeluntersuchung
 
-____________________________________________________________________
+| Tätigkeit | Zeit in Sekunden |
 
-Tätigkeit Zeit (sek.)
+| Schlachtkörper | 2,5 |
 
-____________________________________________________________________
+| Reinigung und Desinfektion | 0,5 |
 
-Kopf 30
+| Insgesamt | 3 |
 
-____________________________________________________________________
+### VI. Anmerkungen zu den Tabellen
 
-Körper 50
+Die in den Tabellen angegebenen Zeiten inkludieren auch geringfügig wechselnde Bandgeschwindigkeiten und geringfügige zusätzliche Zuputzarbeiten bei einzelnen Tieren (ausgenommen Geflügel) im Ausmaß von maximal 5 Sekunden an bis zu 10 % der Tiere einer Schlachtpartie.
 
-____________________________________________________________________
-
-Organe 60
-
-____________________________________________________________________
-
-Darm 20
-
-____________________________________________________________________
-
-Reinigung und Desinfektion 10
-
-____________________________________________________________________
-
-Tierkörperkennzeichnung 10
-
-____________________________________________________________________
-
-Insgesamt 180
-
-____________________________________________________________________
-
-III. Schaf-, Ziegen – und Lämmeruntersuchung
-
-____________________________________________________________________
-
-Tätigkeit Zeit (sek.)
-
-____________________________________________________________________
-
-Kopf, Körper, Organe, Darm 30
-
-____________________________________________________________________
-
-Reinigung und Desinfektion 10
-
-____________________________________________________________________
-
-Tierkörperkennzeichnung 10
-
-____________________________________________________________________
-
-Insgesamt 50
-
-____________________________________________________________________
-
-IV. Schweineuntersuchung
-
-____________________________________________________________________
-
-Tätigkeit Zeit (sek.)
-
-____________________________________________________________________
-
-Schlachtkörper 25
-
-____________________________________________________________________
-
-Innereien 15
-
-____________________________________________________________________
-
-Darm 10
-
-____________________________________________________________________
-
-Probenahme Trichinen 2
-
-____________________________________________________________________
-
-Tierkörperkennzeichnung 10
-
-____________________________________________________________________
-
-Reinigung und Desinfektion 10
-
-____________________________________________________________________
-
-Insgesamt 72
-
-____________________________________________________________________
-
-V. Geflügeluntersuchung
-
-____________________________________________________________________
-
-Tätigkeit Zeit (sek.)
-
-____________________________________________________________________
-
-Schlachtkörper 2,5
-
-____________________________________________________________________
-
-In dieser Zeit sind Waschen und Desinfektion nicht enthalten. Hierfür werden im Durchschnitt 0,5 sec. veranschlagt, sodass sich die Untersuchungszeit pro Tier auf 3 sec. erhöht. Dies entspricht einer maximal möglichen Untersuchung von 1200 Schlachtkörpern pro Stunde.
-
-VI. Anmerkungen zu den Tabellen
-
-Die hier angeführten Zeiten verstehen sich als Mindestuntersuchungszeiten für die Fleischuntersuchung, die je nach örtlicher Gegebenheit und technischer Ausstattung des Betriebes nach oben hin variieren können.
-
-Als zusätzlicher Zeitaufwand ist die Schlachttieruntersuchung, ein Zurichten des Schlachtkörpers, eine Eingabe von Befunden an der Schlachtlinie, eine eventuell erforderliche Probenentnahme zur BSE-Testung, eine Probenentnahme für eine mikrobiologische Untersuchung (MBU), eine Untersuchung auf Rückstände oder sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, das Schreiben der Schlachtprotokolle entsprechend der tatsächlich aufgewendeten Zeit zu berücksichtigen, sofern nicht im Bescheid gemäß §7 Abs.4 Durchschnittszeiten festgelegt werden.
+Als zusätzlicher Zeitaufwand sind die Schlachttieruntersuchung, ein mehr als geringfügiges Zurichten des Schlachtkörpers, eine Probenahme zur BSE-Testung, eine Probenahme für die mikrobiologische Untersuchung (MFU), eine Probenahme für die Untersuchung auf Rückstände oder für sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, die Zusammenfassung und die Eingabe der Befunde in das Register der Schlachttier- und Fleischuntersuchung, soweit die Eingabe nicht direkt am Untersuchungsplatz erfolgte, sowie die Organisation der Schlachttier-und Fleischuntersuchung gemäß § 7 Abs. 6 entsprechend der tatsächlich durch den amtlichen Tierarzt oder amtlichen Fachassistenten aufgewendeten Zeit zu verrechnen, sofern nicht vom Landeshauptmann im Untersuchungsplan gemäß § 7 Abs. 4 hierfür Fixzeiten festgelegt sind.
