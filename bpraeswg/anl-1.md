@@ -1,5 +1,3 @@
 ### Anlage 1
 
-(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
-
-gedruckte Form des BGBl. verwiesen.)
+/Dokumente/Bundesnormen/NOR40116325/image001.jpg

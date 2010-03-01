@@ -1,13 +1,7 @@
 Anlage 4, Vorderseite
 
-Papierfarbe: weiß
-
-(Anm.: Anlage 4 nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40116327/image001.jpg
 
 Anlage 4, Rückseite
 
-Papierfarbe: weiß
-
-(Anm.: Anlage 4 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
-
-Bundesgesetzblatt I Nr.28/2007
+/Dokumente/Bundesnormen/NOR40116327/image002.jpg

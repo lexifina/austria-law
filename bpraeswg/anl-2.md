@@ -1,11 +1,3 @@
-Anlage 2
+### Anlage 2
 
---------
-
----------------------------------------------------------------------
-
-Anlage nicht darstellbar!
-
-Es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+/Dokumente/Bundesnormen/NOR40116326/hauptdokument.img1is.jpg

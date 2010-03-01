@@ -1,5 +1,3 @@
-Anlage 4
+### Anlage 4
 
---------
-
-(Anm.: Anlage 4 (Muster) nicht darstellbar)
+/Dokumente/Bundesnormen/NOR40116280/hauptdokument.img1is.jpg

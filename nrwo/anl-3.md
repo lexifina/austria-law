@@ -1,5 +1,7 @@
-### Anlage 3
+### Anlage 3, Vorderseite
 
-(Anm.: Anlage 3 nicht darstellbar, es wird auf die Kundmachung des BGBl. im RIS verwiesen:)
+/Dokumente/Bundesnormen/NOR40116279/image001.jpg
 
-Bundesgesetzblatt I Nr.28/2007
+### Anlage 3, Rückseite
+
+/Dokumente/Bundesnormen/NOR40116279/image002.jpg
