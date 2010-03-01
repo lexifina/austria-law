@@ -1,3 +1,3 @@
 ### Anlage 1
 
-/Dokumente/Bundesnormen/NOR12015745/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40116115/image001.jpg
