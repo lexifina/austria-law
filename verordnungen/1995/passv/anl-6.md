@@ -1,3 +1,3 @@
 ### Anlage F
 
-(Anm.: Anlage F ist als PDF dokumentiert.)
+/Dokumente/Bundesnormen/NOR40116039/image001.png
