@@ -52,7 +52,7 @@
 
 | ALTLAST T5: Dachpappenfabrik Rum |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Arzl (81103) 858/2 Innsbruck Land Rum Rum (81014) 651/1, 660/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Arzl (81103) .387, .388, 856, 857/2, 858/2, 2351 Rum Rum (81014) 651/1, 660/1 |
 
 | Art der Altlast: | Altstandort |
 
@@ -61,6 +61,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
+
+*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .387, .388, 856, 857/2 und 2351 wurden ergänzt.
 
 | ALTLAST T6: PAM/Troppacher |
 

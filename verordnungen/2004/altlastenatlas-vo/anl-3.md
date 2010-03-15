@@ -308,23 +308,17 @@
 
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
 
-| ALTLAST N18: ÖMV-Raffinerie Schwechat |
+| ALTLAST N18: OMV-Raffinerie Schwechat |
 
-| Bezirk: | Wien-Umgebung |
-
-| Gemeinde: | Schwechat |
-
-| Katastralgemeinde: | Mannswörth (5211) |
-
-| Grundstücksnummern: | 751 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Schwechat Mannswörth (05211) 751, 428/6, 429/1 Schwechat (05220) 978/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 30.11.1992 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST N19: Mülldeponie Purgstall-Süd |
 
@@ -368,21 +362,15 @@
 
 | ALTLAST N21: VOEST-Schredderanlage Laxenburg |
 
-| Bezirk: | Mödling |
-
-| Gemeinde: | Laxenburg |
-
-| Katastralgemeinde: | Laxenburg (16117) |
-
-| Grundstücksnummern: | 455/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Laxenburg Laxenburg (16117) 455/3 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.6.1993 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 26.7.1993 |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST N22: Schmid Schraubenwerke Landsthal |
 
@@ -494,21 +482,15 @@
 
 | ALTLAST N28: Linoleumfabrik Brunn am Gebirge |
 
-| Bezirk: | Mödling |
-
-| Gemeinde: | Brunn am Gebirge |
-
-| Katastralgemeinde: | Brunn am Gebirge (16105) |
-
-| Grundstücksnummern: | 1741/2, 1741/3, 1741/10, 1741/11, 1741/12 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Brunn am Gebirge Brunn am Gebirge (16105) 1741/2, 1741/3, 1741/10, 1741/11, 1741/12 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 13.10.1998 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert ( 1741/3, 1741/11) saniert (1741/2, 1741/10, 1741/12) |
 
-| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST N29: MKE Heidenreichstein |
 
@@ -814,21 +796,15 @@
 
 | ALTLAST N46: Tanklager Mare |
 
-| Bezirk: | Korneuburg |
-
-| Gemeinde: | Korneuburg |
-
-| Katastralgemeinde: | Korneuburg (11006) |
-
-| Grundstücksnummern: | .1330, .1331, .1332, .1333, 1340 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Korneuburg Korneuburg (11006) .1329, .1330, .1331, .1332, .1333, 1340 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 27.8.2001 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST N47: Wilhelmsburger Eisenwerke |
 

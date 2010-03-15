@@ -4,15 +4,15 @@
 
 | ALTLAST S1: Deponie Anif |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Anif Anif (56502) 1037/188, 1037/189, 1057/3, 1069/3, 1069/6, 1069/7, 1069/8, 1069/9, 1069/11, 1080, 1081, 1110/1, 1110/2, 1111/1, 1111/2, 1111/3, 1111/4, 1111/5, 1113/3, 1113/4, 1116/3, 1188 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Anif Anif (56502) 1037/188, 1037/189, 1057/3, 1068, 1069/1, 1069/3, 1069/6, 1069/7, 1069/8, 1069/9, 1069/11, 1080, 1081, 1110/1, 1110/2, 1111/1, 1111/2, 1111/3, 1111/4, 1111/5, 1111/6, 1113/4, 1115, 1116/3, 1188 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 1.3.1990 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 13.5.1990 |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST S2: Raab Karcher/Bhf. Saalfelden |
 
@@ -124,7 +124,7 @@
 
 | ALTLAST S11: Deponie Herrenau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 252/2, 252/11, 252/12, 259/11, 259/24, 259/26, 2549/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Salzburg Salzburg Liefering II (56528) 252/2, 252/13, 259/11, 259/24, 2549/4 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -133,6 +133,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 28.6.1999 |
+
+*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 252/11, 252/12 und 259/26 wurden gestrichen, die Grundstücksnummer 252/13 wurde ergänzt.
 
 | ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein |
 

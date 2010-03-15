@@ -40,15 +40,15 @@
 
 | ALTLAST W4: Lackenjöchel |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Breitenlee (1652) 365/1, 367, 370 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Breitenlee (01652) 366, 367, 368/2, 368/3, 369/3, 787 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 1.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 13.5.1990 |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST W5: Löwy Grube-Bitterlichstraße |
 
@@ -150,15 +150,15 @@
 
 | ALTLAST W13: Spitzau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Breitenlee (1652) 346, 347, 348, 349/1, 349/2, 350/1, 350/2, 351/1, 351/2, 351/3, 351/4, 352/1, 352/2, 779, 780, 781, 782 Eßling (1654) 640/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Breitenlee (01652) 346, 347, 348, 349/1, 349/2, 350/1, 350/2, 351/1, 351/2, 351/3, 351/4, 352/1, 352/2, 781 Eßling (01654) 640/1 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 13.5.1991 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST W14: Mineralöllände Hafen Freudenau I |
 

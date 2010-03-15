@@ -448,13 +448,7 @@
 
 | ALTLAST O25: OKA-Mastlager |
 
-| Bezirk: | Gmunden |
-
-| Gemeinde: | Gmunden |
-
-| Katastralgemeinde: | Gmunden (42116) |
-
-| Grundstücksnummern: | 288/1, .548 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Gmunden Gmunden Ort-Gmunden (42150) 288/1, 288/3, 288/4, 288/5, 350/4, .548, 674/6 |
 
 | Art der Altlast: | Altstandort |
 
@@ -463,6 +457,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 9.6.1999 |
+
+*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 288/3, 288/4, 288/5, 350/4 und 674/6 wurden ergänzt.
 
 | ALTLAST O26: Redtenbacher Präzisionsteile |
 
@@ -866,13 +862,7 @@
 
 | ALTLAST O48: Spattgrube |
 
-| Bezirk: | Linz-Land |
-
-| Gemeinde: | Enns |
-
-| Katastralgemeinde: | Enns (45102) |
-
-| Grundstücksnummern: | 1143/15, 1149/1, 1149/6, 1149/7, 1149/8, 1149/9, 1149/10, 1149/11, 1149/12, 1149/20, 1149/22, 1149/23, 1149/24, 1149/25, 1149/26, 1149/29, 1149/31, 1149/32, 1149/33, 1149/34, 1149/35, 1149/36, 1149/37, 1149/38, 1149/39, 1149/40, 1149/41, 1149/42, 1149/43, 1149/44, 1149/45, 1149/46, 1149/47, 1149/48, 1149/49, 1149/50, 1149/51, 1149/52, 1149/53, 1149/54, 1149/55, 1149/56, 1149/57, 1149/58, 1149/59, 1149/60, 1149/61 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Linz-Land Enns Enns (45102) 1143/15, 1149/1, 1149/6, 1149/7, 1149/8, 1149/9, 1149/10, 1149/12, 1149/20, 1149/22, 1149/23, 1149/24, 1149/25, 1149/26, 1149/29, 1149/31, 1149/32, 1149/33, 1149/34, 1149/35, 1149/36, 1149/37, 1149/38, 1149/39, 1149/40, 1149/41, 1149/42, 1149/43, 1149/44, 1149/45, 1149/46, 1149/47, 1149/48, 1149/49, 1149/50, 1149/51, 1149/52, 1149/53, 1149/54, 1149/55, 1149/56, 1149/57, 1149/58, 1149/59, 1149/60, 1149/61, 1149/62, 1149/63, 1149/64 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -881,6 +871,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 28.8.2001 |
+
+*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1149/11 wurde gestrichen, die Grundstücksnummern 1149/62, 1149/63 und 1149/64 wurden ergänzt.
 
 | ALTLAST O49: Zwidl Grube |
 
@@ -920,21 +912,15 @@
 
 | ALTLAST O51: Hausmülldeponie Hollaberergraben |
 
-| Bezirk: | Linz |
-
-| Gemeinde: | Linz |
-
-| Katastralgemeinde: | Lustenau (45204) |
-
-| Grundstücksnummern: | 650/7, 658/1, 658/2, 658/4, 658/5, 658/6, 979/1, 979/2, 1464/1, 1464/5, 1464/6, 1464/7, 1464/8, 1464/14, 1464/15, 1464/16 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Lustenau (45204) 658/1, 658/2, 658/4, 658/5, 658/6, 691/1, 979/1, 979/2, 1450/3, 1462/4, 1464/1, 1464/6, 1464/7, 1464/8, 1464/14, 1464/15, 1464/16, 1465/1 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 8.10.2001 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
 | ALTLAST 052: (Anm.: aufgehoben durch BGBl. II Nr. 73/2006) |
 
@@ -1066,13 +1052,7 @@
 
 | ALTLAST O60: Putzerei Exclusiv Schwab |
 
-| Bezirk: | Linz |
-
-| Gemeinde: | Linz |
-
-| Katastralgemeinde: | Urfahr (45212) |
-
-| Grundstücksnummern: | .318/7 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Linz Linz Urfahr (45212) 552 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1081,6 +1061,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 15.9.2004 |
+
+*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 318/7 wurde durch die Grundstücksnummer 552 ersetzt.
 
 | ALTLAST O61: Putzerei Szöts |
 
@@ -1102,13 +1084,7 @@
 
 | ALTLAST O62: Putzerei Schwab-Norge |
 
-| Bezirk: | Linz |
-
-| Gemeinde: | Linz |
-
-| Katastralgemeinde: | Urfahr (45212) |
-
-| Grundstücksnummern: | .466 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Linz Linz Urfahr (45212) 1016 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1117,6 +1093,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 15.9.2004 |
+
+*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 466 wurde durch die Grundstücksnummer 1016 ersetzt.
 
 | ALTLAST O63: Lokomotivfabrik Krauss – Trafoölschaden |
 
