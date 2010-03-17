@@ -1,3 +1,3 @@
 ## BUNDESVORANSCHLAG2010
 
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage 1 samt Änderungen ist als PDF dokumentiert.)
