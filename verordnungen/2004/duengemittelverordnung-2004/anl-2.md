@@ -1,224 +1,110 @@
-Anlage 2
+### Anlage 2
 
-Besondere Anforderungen
+### Besondere Anforderungen
 
 Abkürzungen:
 
 TM = Trockenmasse
 
-OS = Organische Substanz (Glühverlust)
+OS = Organische Substanz
 
 TE = Toxizitätsäquivalente
 
 Bq = Becquerel
 
-I. Schwermetall-Frachtenregelung
+### I. Schwermetall-Frachtenregelung
 
 Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verkehr gebracht werden, wenn folgende Schwermetallfrachten gemäß der in der Kennzeichnung angegebenen maximalen Aufwandmenge auf landwirtschaftlichen Nutzflächen nicht überschritten werden:
 
-____________________________________________________________
+| Schwermetall | g/ha in einem Zeitraum von zwei Jahren |
 
-Schwermetall g/ha in einem Zeitraum von zwei Jahren
+| Blei | 600 |
 
-____________________________________________________________
+| Cadmium | 10 |
 
-Blei 600
+| Chrom | 600 |
 
-____________________________________________________________
+| Kupfer * | 700 |
 
-Cadmium 10
+| Nickel | 400 |
 
-____________________________________________________________
+| Quecksilber | 10 |
 
-Chrom 600
-
-____________________________________________________________
-
-Kupfer * 700
-
-____________________________________________________________
-
-Nickel 400
-
-____________________________________________________________
-
-Quecksilber 10
-
-____________________________________________________________
-
-Zink * 3000
-
-____________________________________________________________
+| Zink * | 3000 |
 
 * Ausgenommen mineralische Spurennährstoffdünger. Sofern die mit der empfohlenen Aufwandmenge an Düngemitteln, Bodenhilfsstoffen oder Pflanzenhilfsmitteln ausgebrachten Kupfer- und Zinkfrachten ausdrücklich in der Kennzeichnung angegeben sind, dürfen die Werte für diese Elemente maximal das Doppelte der angeführten Werte betragen.
 
 II. Grenzwerte
 
-1. Schwermetalle
+### 1. Schwermetalle
 
-____________________________________________________________________
+| wermetall | Einheit | Grenzwert |
 
-Schwermetall Einheit Grenzwert
+| Düngemittel*, Bodenhilfsstoffe, Pflanzenhilfsmittel | Mineralische Düngemittel mit mehr als 5% P2O5 | Kultursubstrate |
 
-____________________________________________________________________
+| Blei | mg/kg TM | 100 | 100 | 50 |
 
-Dünge- Mineralische Kultur-
+| Cadmium | mg/kg TM | 3 | 75 mg/kg P2O5 | 1 |
 
-mittel*, Düngemittel substrate
+| Chrom | mg/kg TM | 100 | 2500 | 70 |
 
-Boden- mit mehr
+| Nickel | mg/kg TM | 100 | 100 | 70 |
 
-hilfs- als 5%
+| Quecksilber | mg/kg TM | 1 | 1 | 0,5 |
 
-stoffe, P tief 2
+| Vanadium | mg/kg TM | - | 4000 | - |
 
-Pflanzen- O tief 5
+* ausgenommen mineralische Düngemittel mit mehr als 5% P2 O5
 
-hilfs-
+### 2. Organische Schadstoffe und Radioaktivität
 
-mittel
+| Parameter | Einheit | Grenzwert |
 
-____________________________________________________________________
+| Polycyklische aromatische Kohlenwasserstoffe: Summe von Benzo(a)pyren Benzo(b)fluoranthen, Benzo(k)fluoranthen, Benzo(g,h,i)perylen, Fluoranthen, Indeno-(1,2,3-c,d)pyren | mg/kg TM | 6 |
 
-Blei mg/kg TM 100 100 50
+| Organochlorpestizide: Summe von Aldrin, Dieldrin, Endrin, Heptachlor, Produkt Heptachlorepoxid, Summe Hexachlorhexan (alpha-, beta-, gamma-, delta-HCH), DDT, DDE, Chlordan und Hexachlorbenzol | mg/kg | 0,5 |
 
-____________________________________________________________________
+| Polychlorierte Biphenyle Summe der Kongenere 28, 52, 101, 138, 153 und 180 | mg/kg TM | 0,2 |
 
-Cadmium mg/kg TM 3 75 mg/kg 1
+| Polychlorierte Dibenzodioxine/Dibenzofurane Toxizitätsäquivalent des 2-,3-,7-,8-TCDD | ng TE/kg | 20 |
 
-P tief 2 O tief 5
+| Aktivität der Summe von Cäsium-134 und Cäsium-137 | Bq/g Produkt | 0,5 |
 
-____________________________________________________________________
+| AOX Adsorbierbare organisch gebundene Halogene | mg/kg TM | 500 |
 
-Chrom mg/kg TM 100 2500 70
+3. Rückstände von Desinfektionsmitteln
 
-____________________________________________________________________
+| Parameter | Einheit | Grenzwert |
 
-Nickel mg/kg TM 100 100 70
+| Perfluorierte Tenside (PFT) als Summe aus Perfluoroctansäure (PFOA) und Perfluoroctansulfonat (PFOS) | mg/kg TM | 0,1 |
 
-____________________________________________________________________
+4. Hygienische Parameter
 
-Quecksilber mg/kg TM 1 1 0,5
+| Escherichia coli O157:H7 (EHEC) | nicht nachweisbar in 50g Probe |
 
-____________________________________________________________________
+| Salmonella sp. | nicht nachweisbar in 50g Probe |
 
-Vanadium mg/kg TM - 4000 -
+| Campylobacter sp. | nicht nachweisbar in 50g Probe |
 
-____________________________________________________________________
+| Yersinien sp. | nicht nachweisbar in 50g Probe |
 
-* ausgenommen mineralische Düngemittel mit mehr als
+| Listeria monocytogenes | nicht nachweisbar in 50g Probe |
 
-5% P tief 2 O tief 5
+| Clostridium perfringens | nicht nachweisbar in 50g Probe |
 
-2. Organische Schadstoffe und Radioaktivität
+### III. Besondere Kennzeichnungsbestimmungen für Chlorid, Bor und Molybdän
 
-____________________________________________________________________
+| Produkt | Gehalt | Kennzeichnung |
 
-Parameter Einheit Grenzwert
+| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel | Chlorid zwischen 2% und 10% | “minderchloridhältig” |
 
-____________________________________________________________________
+| Chlorid unter 2% | “chloridarm” |
 
-Polycyklische aromatische mg/kg TM 6
+| Chlorid unter 0,5% | “chloridfrei” |
 
-Kohlenwasserstoffe: Summe von Benzo(a)pyren
+| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel ausgenommen Bordünger und borhältige Spurennährstoff-Dünger | Boreintrag mehr als 50 g/ha bezogen auf die maximale jährliche Aufwandmenge | Angabe des Borgehalts sowie des Hinweises “Borgehalt des Produktes beachten” |
 
-Benzo(b)fluoranthen, Benzo(k)fluoranthen,
-
-Benzo(g,h,i)perylen, Fluoranthen,
-
-Indeno-(1,2,3-c,d)pyren
-
-____________________________________________________________________
-
-Organochlorpestizide: Summe von Aldrin, mg/kg 0,5
-
-Dieldrin, Endrin, Heptachlor, Produkt
-
-Heptachlorepoxid, Summe Hexachlorhexan
-
-(alpha-, beta-, gamma-, delta-HCH), DDT,
-
-DDE, Chlordan und Hexachlorbenzol
-
-____________________________________________________________________
-
-Polychlorierte Biphenyle mg/kg TM 0,2
-
-Summe der Kongenere 28, 52, 101, 138, 153
-
-und 180
-
-____________________________________________________________________
-
-Polychlorierte Dibenzodioxine/Dibenzofurane ng TE/kg 20
-
-Toxizitätsäquivalent des 2-,3-,7-,8-TCDD
-
-____________________________________________________________________
-
-Aktivität der Summe von Cäsium-134 und Bq/g 0,5
-
-Cäsium-137 Produkt
-
-____________________________________________________________________
-
-III. Besondere Kennzeichnungsbestimmungen für Chlorid, Bor und
-
-Molybdän
-
-____________________________________________________________________
-
-Produkt Gehalt Kennzeichnung
-
-____________________________________________________________________
-
-Düngemittel, Chlorid zwischen 2% “minderchloridhältig”
-
-Bodenhilfsstoffe und 10%
-
-und ______________________________________________
-
-Pflanzenhilfsmittel Chlorid unter 2% “chloridarm”
-
-______________________________________________
-
-Chlorid unter 0,5% “chloridfrei”
-
-____________________________________________________________________
-
-Düngemittel, Boreintrag mehr als Angabe des Borgehalts
-
-Bodenhilfsstoffe und 50 g/ha bezogen auf sowie des Hinweises
-
-Pflanzenhilfsmittel die maximale “Borgehalt des Produktes
-
-ausgenommen jährliche beachten”
-
-Bordünger und Aufwandmenge
-
-borhältige Spuren-
-
-nährstoff-Dünger
-
-____________________________________________________________________
-
-Düngemittel, Molybdäneintrag Angabe des
-
-Bodenhilfsstoffe und mehr als 25 g/ha Molybdängehalts sowie
-
-Pflanzenhilfsmittel bezogen auf die des Hinweises
-
-ausgenommen maximale jährliche “Molybdängehalt des
-
-Molybdändünger und Aufwandmenge Produktes
-
-molybdänhältige beachten”
-
-Spurennährstoff-
-
-Dünger
-
-____________________________________________________________________
+| Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel ausgenommen Molybdändünger und molybdänhältige Spurennährstoff-Dünger | Molybdäneintrag mehr als 25 g/ha bezogen auf die maximale jährliche Aufwandmenge | Angabe des Molybdängehalts sowie des Hinweises “Molybdängehalt des Produktes beachten” |
 
 IV. Sicherheitskennzeichnungen
 
@@ -228,7 +114,7 @@ IV. Sicherheitskennzeichnungen
 
   - ii) Produkte in Form von Tabletten oder Presslingen, insbesondere Stäbchen oder Keile;
 
-iii) Produkte, die als gefährlich im Sinne des §3 Abs.1 Z8, 9, 10 und 11 ChemG1996 und der darauf beruhenden Verordnungen einzustufen sind;
+  - iii) Produkte, die als gefährlich im Sinne des § 3 Abs. 1 Z 8, 9, 10 und 11 ChemG 1996 und der darauf beruhenden Verordnungen einzustufen sind;
 
   - iv) Produkte, die aus Magnesiumsulfat bestehen.
 
@@ -240,19 +126,19 @@ iii) Produkte, die als gefährlich im Sinne des §3 Abs.1 Z8, 9, 10 und 11 ChemG
 
 - - Bei flüssigen Produkten ist ein Hinweis auf die Art der Lagerung und die Lagertemperatur zu geben.
 
-- - Düngemittel, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis “Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!” gekennzeichnet sind.
+- - Produkte, die Rizinusschrot enthalten, dürfen nur in Verpackungen in Verkehr gebracht werden, die mit dem Hinweis “Vorsicht beim Ausstreuen, Reizwirkungen bei empfindlichen Personen sind möglich!” gekennzeichnet sind.
 
 V. Verbote
 
-- - Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des §3 Abs.1 Z1 bis 7 und 12 bis 15 des Chemikaliengesetzes1996, BGBl.I Nr.53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
+- - Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des § 3 Abs. 1 Z 1 bis 7 und 12 bis 15 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
 
 - - Folgende Stoffe dürfen in Produkten nicht enthalten sein:
 
-  - i) Stoffe, die als krebserzeugend, fortpflanzungsgefährdend oder erbgutverändernd im Sinne des §3 Abs.1 Z12 bis 14 des Chemikaliengesetzes1996, BGBl.I Nr.53/1997, und der darauf beruhenden Verordnungen einzustufen sind;
+  - i) Stoffe, die als krebserzeugend, fortpflanzungsgefährdend oder erbgutverändernd im Sinne des § 3 Abs. 1 Z 12 bis 14 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind;
 
-  - ii) Material der Kategorien 1 und 2 gemäß Art.4 und 5 der Verordnung (EG) 1774/2002 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr.L273 vom 10.10.2002,S 1), ausgenommen Gülle und Magen- und Darminhalt gemäß Art.5 Abs.1 lit.a der Verordnung (EG) 1774/2002;
+  - ii) Material der Kategorien 1 und 2 gemäß Art. 4 und 5 der Verordnung (EG) 1774/2002 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr. L 273 vom 10.10.2002, S 1), ausgenommen Gülle und Magen- und Darminhalt gemäß Art. 5 Abs. 1 lit. a der Verordnung (EG) 1774/2002;
 
-iii) Stoffe, die in einer Verordnung gemäß §17 des Pflanzenschutzmittelgesetzes1997 angeführt sind;
+  - iii) Stoffe, die in einer Verordnung gemäß § 17 des Pflanzenschutzmittelgesetzes 1997 angeführt sind;
 
 - - chemisch behandeltes Holz;
 

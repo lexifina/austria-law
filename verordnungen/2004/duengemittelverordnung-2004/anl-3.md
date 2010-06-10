@@ -1,39 +1,49 @@
-Anlage 3
+### Anlage 3
 
-Probenahme für Kultursubstrate, Bodenhilfsstoffe und
+## Probenahme für Kultursubstrate, Bodenhilfsstoffe und Pflanzenhilfsmittel
 
-Pflanzenhilfsmittel
+### 1. Bildung und Anzahl der Endproben verpackter Produkte
 
-1. Bildung und Anzahl der Endproben
+| Produkt | Anzahl der Endproben |
 
-____________________________________________________________________
+| Kultursubstrate und Bodenhilfsstoffe | 3 Originalpackungen als Endproben; jede Endprobe mindestens 5 Liter |
 
-Produkt Anzahl der Endproben
+| Pflanzenhilfsmittel | 3 Originalpackungen als Endproben |
 
-____________________________________________________________________
+### 2. Probenahme für Biogasgülle sowie lose Kultursubstrate und Bodenhilfsstoffe:
 
-Kultursubstrate und Bodenhilfsstoffe, 3 Originalpackungen als
+2.1. Allgemeines
 
-verpackt Endproben; jede Endprobe
+Bei der Probenahme ist jedwede Beeinflussung des zu beprobenden Produktes und der Einzel- bzw. Endproben zu vermeiden; es sind die für den jeweiligen Betrieb geltenden Arbeitsschutz- und Betriebsanweisungen zu beachten.
 
-mindestens 25 Liter
+Das Probenahmeverfahren ist in ausreichend kurzer Zeit so durchzuführen, dass eine Änderung der Eigenschaften des gelieferten Produktes oder der Proben vermieden wird. Während der Probenahme sind alle Einzelproben so aufzubewahren, dass ihre Eigenschaften erhalten bleiben.
 
-____________________________________________________________________
+2.2. Probenahmegeräte
 
-Kultursubstrate und Bodenhilfsstoffe, Gemäß ÖNORM EN 12579
+Die Geräte zur Entnahme und Bildung von Proben müssen aus einem Material bestehen, das die qualitative Beschaffenheit der Proben nicht beeinflusst. Zur Entnahme und Bildung der Proben sind insbesondere Probenstecher, Schaufeln, bei flüssigen Produkten Stechheber und Schöpfbecher und zur Probenahme aus bewegten Produkten mechanische Vorrichtungen zu verwenden. Für die Probenahme zur Untersuchung auf hygienische Parameter ist eine Sekundärkontamination soweit als möglich zu vermeiden.
 
-lose
+2.3. Umfang der beprobten Partie
 
-____________________________________________________________________
+Ist eine Partie so groß oder so gelagert, dass ihr nicht an jeder Stelle Einzelproben entnommen werden können, so gilt für die Probenahme nur der Teil als Partie, dem die Einzelproben entnommen worden sind.
 
-Pflanzenhilfsmittel, verpackt 3 Originalpackungen als
+3.4. Probenahmeverfahren
 
-Endprobe
+| Biogasgülle flüssig (15%TS) | Biogasgülle fest (15%TS), Kultursubstrate und Bodenhilfsstoffe lose |
 
-____________________________________________________________________
+| Homogenisierung | Die Repräsentativität der Probe muss durch Rühren oder sonstige zuverlässige Homogenisierungsmaßnahmen (durch den Betrieb) gewährleistet sein. | Die Repräsentativität der Probe wird durch eine gleichmäßig verteilte Ziehung der Einzelproben bei Probenahmepunkten erzielt. |
 
-- 2. Behandlung der Endproben
+| Anzahl der Einzelproben | bis 1000m3: 10 1000 bis 3000m3: 20 3000 bis 5000m3: 30 über 5000m3: 40 | Anzahl der Probenahmepunkte (mindestens 12 und höchstens 30) beträgt _____________________________ /Dokumente/Bundesnormen/NOR40118374/image001.png |
 
-Die Endproben sind in sauberen, trockenen, feuchtigkeitsundurchlässigen und nach Möglichkeit verschließbaren Behältnissen aufzubewahren und zu verschließen. Der Verschluss ist durch Plombe, Siegel, Verschlussstreifen oder eine Kombination daraus so zu sichern, dass ein Öffnen ohne Verletzung der Sicherung nicht möglich ist.
+| Umfang der Einzelproben | Umfang: mindestens 0,5 Liter |
 
-Eine Endprobe ist der Untersuchung zuzuführen, eine Endprobe ist 6 Monate lang aufzubewahren; eine Endprobe ist einem über das Produkt Verfügungsberechtigten unter Beifügung des Probenahmeprotokolls auszufolgen.
+| Entnahme der Einzelproben | Vor Entnahme der ersten Einzelprobe muss mindestens das dreifache Volumen des sichtbaren Rohres (abhängig von der Entnahmevorrichtung) verworfen werden. | Die beprobte Menge wird visuell in die gleiche Anzahl gleicher Teile wie die geforderte Anzahl der Probenahmepunkte unterteilt. Einzelproben werden über die Materialhöhe verteilt entnommen, wobei Material, das sich bis 50 mm unterhalb der Oberfläche befindet, nicht berücksichtigt wird. |
+
+| Bildung und Umfang der Sammelprobe | Die Einzelproben werden in einem mindestens 50 l fassenden Behältnis zu einer Sammelprobe vereint und unter ständigem Rühren wird die Sammelprobe durch Umschöpfen (je 1l) in ein 15l Gefäß reduziert. | Einzelproben werden zu einer Sammelprobe vereinigt. Die gut durchmischte Sammelprobe wird durch Vierteilung oder mit einem Gerät für die Probenteilung reduziert. |
+
+| Entnahme und Bildung von Endproben | Die reduzierte Sammelprobe wird gut durchmischt bzw. immer wieder gerührt und daraus drei äquivalente Endproben mit je 1l gebildet. | Die reduzierte Sammelprobe wird gut durchmischt und daraus werden drei Endproben mit je 1l gebildet. |
+
+| Anzahl und Umfang der Endproben | 3 mal 1 Liter |
+
+| Behandlung der Endproben | Die Endproben sind in sauberen, trockenen, feuchtigkeitsundurchlässigen und verschließbaren Behältnissen aufzubewahren und zu verschließen. Der Verschluss ist durch Plombe, Siegel, Verschlussstreifen oder eine Kombination daraus so zu sichern, dass ein Öffnen ohne Verletzung der Sicherung nicht möglich ist. |
+
+| Verwendung der Endproben | Die Behältnisse der Endproben sind deutlich und haltbar mit der Nummer des Probenahmeprotokolls, der Probenahmestelle und des Probenahmedatums zu versehen. Eine Endprobe ist der Untersuchung zuzuführen; eine Endprobe ist aufzubewahren; eine Endprobe ist einem über das Produkt Verfügungsberechtigten unter Beifügung des Probenahmeprotokolls auszufolgen. Für die Untersuchung auf den hygienischen Zustand sind die Endproben gekühlt zu lagern und zu transportieren und unverzüglich der Prüfung zuzuführen. |

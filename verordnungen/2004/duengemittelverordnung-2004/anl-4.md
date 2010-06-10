@@ -8,7 +8,7 @@ Für mineralische Stickstoffdünger beträgt die Toleranz 1% (absoluter Wert in 
 
 ### 2. Mineralische Phosphatdünger
 
-Für mineralische Phosphatdünger beträgt die Toleranz 1,5% (absoluter Wert in Gewichtsprozent) des angegebenen Phosphatgehaltes. Wird in der Kennzeichnung mehr als eine Phosphatlöslichkeit angegeben, so beträgt die Toleranz für den Gehalt jeder Phosphatlöslichkeit 1/10 des angegebenen gesamten Gehaltes der Phosphatlöslichkeit. Die für P2 O5 insgesamt festgesetzte Toleranz darf aber nicht überschritten werden. Für andere zugesetzte Nährstoffe beträgt die Toleranz 1/5 des angegebenen Nährstoffgehaltes.
+Für mineralische Phosphatdünger beträgt die Toleranz 1,5% (absoluter Wert in Gewichtsprozent) des angegebenen Phosphatgehaltes. Wird in der Kennzeichnung mehr als eine Phosphatlöslichkeit angegeben, so beträgt die Toleranz für den Gehalt jeder Phosphatlöslichkeit 1/10 des angegebenen gesamten Gehaltes der Phosphatlöslichkeit. Die für P2O5 insgesamt festgesetzte Toleranz darf aber nicht überschritten werden. Für andere zugesetzte Nährstoffe beträgt die Toleranz 1/5 des angegebenen Nährstoffgehaltes.
 
 ### 3. Mineralische Kalidünger
 
@@ -56,7 +56,9 @@ negative Abweichungen vom angegebenen Gehalt an Primärnährstoffen insgesamt h�
 
 | NPK-Dünger | 1,9 |
 
-Für Gehalte an Stickstoffformen und Phosphatlöslichkeiten beträgt die Toleranz je Nährstoffform oder Nährstofflöslichkeit 1/10 des Gehaltes des Düngemittels am Nährstoffgesamtgehalt, höchstens 2 Gewichtsprozente. Die für die Gehalte der einzelnen Nährstoffe und für die Summe der Nährstoffgehalte festgesetzten Toleranzen dürfen aber nicht überschritten werden.
+Für Gehalte an Stickstoffformen und Phosphatlöslichkeiten beträgt die Toleranz je Nährstoffform oder Nährstofflöslichkeit 1/10 des Gehaltes des Düngemittels am Nährstoffgesamtgehalt, höchstens 2 Gewichtsprozente.
+
+Die für die Gehalte der einzelnen Nährstoffe und für die Summe der Nährstoffgehalte festgesetzten Toleranzen dürfen aber nicht überschritten werden.
 
 ### 7. Organische und organisch-mineralische Dünger
 
@@ -68,10 +70,22 @@ Für den einzelnen Nährstoff beträgt die Toleranz 1/5 des angegebenen Nährsto
 
 | Phosphat | 2,0 P2O5 |
 
-| Kaliumoxid | 1,2 K2 O |
+| Kaliumoxid | 1,2 K2O |
 
 | Calciumoxid | 3,0 CaO |
 
 | Magnesiumoxid | 1,0 MgO |
 
 | Maximale Abweichungen vom angegebenen Gehalt nach der wertvermindernden Seite für N, P2O5 und K2O insgesamt | 3 |
+
+8. Biogasgülle
+
+Für Biogasgülle beträgt die Toleranz die Hälfte des angegebenen Nährstoffgehaltes, höchstens jedoch:
+
+| Nährstoff | Absolute Werte in Gewichtsprozenten |
+
+| Stickstoff | 0,1 |
+
+| Phosphat | 0,05 |
+
+| Kaliumoxid | 0,1 |
