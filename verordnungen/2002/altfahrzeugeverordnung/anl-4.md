@@ -1,64 +1,42 @@
 ### Anlage 4
 
-## Meldungen von Herstellern, Importeuren, Altfahrzeugeverwertern,
+## Meldungen von Herstellern, Importeuren, Altfahrzeugeverwertern, sonstigen Altfahrzeugeübernehmern und anderen Anfallstellen
 
-sonstigen Altfahrzeugeübernehmern und anderen Anfallstellen
-
-Allgemeines
+### Allgemeines
 
 Die jeweils Verpflichteten haben die Meldungen in dem vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festgelegten (digitalen) Format elektronisch zu übermitteln. Die Übermittlung der Daten hat nach Maßgabe der Verfügbarkeit elektronischer Register und der technischen Möglichkeiten direkt an das Register zu erfolgen.
 
-Die digitalen Vorgaben gemäß dieser Anlage und die Schnittstellendefinitionen werden jedenfalls auf den Homepages der Umweltbundesamt GmbH und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellt. Sofern der jeweils Meldepflichtige über eine GLN (global location number) verfügt, ist diese anstelle der Stammdaten jeder Meldung voranzustellen. Verfügen auch die Übernehmer über eine GLN so ist auch diese anstelle der Stammdaten der Übernehmer anzugeben.
+Die digitalen Vorgaben gemäß dieser Anlage und die Schnittstellendefinitionen werden jedenfalls auf den Homepages der Umweltbundesamt GmbH und des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Verfügung gestellt.
+
+Sofern der jeweils Meldepflichtige über eine GLN (global location number) verfügt, ist diese anstelle der Stammdaten jeder Meldung voranzustellen. Verfügen auch die Übernehmer über eine GLN so ist auch diese anstelle der Stammdaten der Übernehmer anzugeben.
 
 Für alle Tabellen gilt: Die unterlegten Stellen sind je nach Bedarf zu wiederholen.
 
-- 1. Meldung gemäß § 5 Abs. 1 Z 1
+### 1. Meldung gemäß § 5 Abs. 1 Z 1
 
 Hersteller oder Importeure haben gemäß § 5 Abs. 1 Z 1 eine ausreichende Anzahl von Rücknahmestellen einzurichten und diese dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft binnen vier Wochen nach In-Kraft-Treten dieser Verordnung unter Angabe des jeweiligen Namens, der Adresse, der Telefonnummer und, sofern zugeteilt, einer Identifizierung nachzuweisen und in geeigneter Form zu veröffentlichen.
 
-____________________________________________________________________
+| Aufstellung der Rücknahmestellen gemäß § 5 Abs. 1 Z 1 |
 
-Aufstellung der Rücknahmestellen gemäß § 5 Abs. 1 Z 1
+| GLN | oder | Name |
 
-____________________________________________________________________
+| Straße | Nr. |
 
-GLN oder Name
+| PLZ | Ort | Staat |
 
-______________________________________
+| GLN | oder | Name |
 
-Straße Nr.
+| Straße | Nr. |
 
-______________________________________
+| PLZ | Ort | Staat |
 
-PLZ Ort Staat
+| GLN | oder | Name |
 
-____________________________________________________________________
+| Straße | Nr. |
 
-GLN oder Name
+| PLZ | Ort | Staat |
 
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-- 2. Meldung gemäß § 5 Abs. 1 Z 4
+### 2. Meldung gemäß § 5 Abs. 1 Z 4
 
 Hersteller oder Importeure haben gemäß § 5 Abs. 1 Z 4 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen oder angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 
@@ -66,622 +44,302 @@ Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer 
 
 Eine Meldung hat für jedes einzelne übernommene Altfahrzeug zu erfolgen.
 
-____________________________________________________________________
+| Herstellerübernahmemeldung gemäß § 5 Abs. 1 Z 4 |
 
-Herstellerübernahmemeldung gemäß § 5 Abs. 1 Z 4
+| Hersteller/Importeur/System |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Hersteller/Importeur/System
+| Straße | Nr. |
 
-______________________________________
+| PLZ | Ort | Staat |
 
-GLN oder Name
+| Übergeber (Halter/Eigentümer) |
 
-______________________________________
+| Name |
 
-Straße Nr.
+| Straße | Nr. |
 
-______________________________________
+| PLZ | Ort | Staat |
 
-PLZ Ort Staat
+| Art des Fahrzeuges | Marke | Type |
 
-____________________________________________________________________
+| Fahrzeugidentifizierungsnummer |
 
-Übergeber (Halter/Eigentümer)
+| Übernahmedatum | Tag | Monat | Jahr |
 
-______________________________________
+| Übergeber (Halter/Eigentümer) |
 
-Name
+| Name |
 
-______________________________________
+| Straße | Nr. |
 
-Straße Nr.
+| PLZ | Ort | Staat |
 
-______________________________________
+| Art des Fahrzeuges | Marke | Type |
 
-PLZ Ort Staat
+| Fahrzeugidentifizierungsnummer |
 
-____________________________________________________________________
+| Übernahmedatum | Tag | Monat | Jahr |
 
-Art des Fahrzeuges Marke Type
+| Übergeber (Halter/Eigentümer) |
 
-____________________________________________________________________
+| Name |
 
-Fahrzeugidentifizierungs-
+| Straße | Nr. |
 
-nummer
+| PLZ | Ort | Staat |
 
-____________________________________________________________________
+| Art des Fahrzeuges | Marke | Type |
 
-Übernahmedatum Tag Monat Jahr
+| Fahrzeugidentifizierungsnummer |
 
-____________________________________________________________________
+| Übernahmedatum | Tag | Monat | Jahr |
 
-Übergeber (Halter/Eigentümer)
-
-______________________________________
-
-Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Art des Fahrzeuges Marke Type
-
-____________________________________________________________________
-
-Fahrzeugidentifizierungs-
-
-nummer
-
-____________________________________________________________________
-
-Übernahmedatum Tag Monat Jahr
-
-____________________________________________________________________
-
-Übergeber (Halter/Eigentümer)
-
-______________________________________
-
-Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Art des Fahrzeuges Marke Type
-
-____________________________________________________________________
-
-Fahrzeugidentifizierungs-
-
-nummer
-
-____________________________________________________________________
-
-Übernahmedatum Tag Monat Jahr
-
-____________________________________________________________________
-
-- 3. Meldung gemäß § 9 Abs. 3 Z 1
+### 3. Meldung gemäß § 9 Abs. 3 Z 1
 
 Hersteller oder Importeure haben gemäß § 9 Abs. 3 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2002 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln. Diese Pflicht kann an ein Sammel- und Verwertungssystem übertragen werden.
 
 Dieser Bericht hat ua. Angaben über die Anzahl der im Berichtszeitraum zurückgenommenen Altfahrzeuge unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern und die Masse der (entweder selbst oder auf nachgelagerten Verwertungsstufen) wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten und nach Übernehmer zu enthalten.
 
-____________________________________________________________________
+| Meldung gemäß § 9 Abs. 3 Z 1 |
 
-Meldung gemäß § 9 Abs. 3 Z 1
+| Hersteller/Importeur/System |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Hersteller/Importeur/System
+| Straße | Nr. |
 
-______________________________________
+| PLZ | Ort | Staat |
 
-GLN oder Name
+| Anzahl zurückgenommener Fahrzeuge | Stück |
 
-______________________________________
+| Fahrzeugidentifizierungsnummern | Nr. |
 
-Straße Nr.
+| Nr. |
 
-______________________________________
+| Nr. |
 
-PLZ Ort Staat
+| Gesamtmasse zurückgenommener Altfahrzeuge | kg |
 
-____________________________________________________________________
+| Gesamtmasse wieder verwendeter oder verwerteter Abfallfraktionen |
 
-Anzahl zurückgenommener Fahrzeuge Stück
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Fahrzeugidentifizierungsnummern Nr.
+| Straße | Nr. |
 
-_____________________________
+| PLZ | Ort | Staat |
 
-Nr.
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-_____________________________
+| GLN | oder | Name |
 
-Nr.
+| Straße | Nr. |
 
-____________________________________________________________________
+| PLZ | Ort | Staat |
 
-Gesamtmasse zurückgenommener Altfahrzeuge kg
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Gesamtmasse wieder verwendeter oder verwerteter
+| Straße | Nr. |
 
-Abfallfraktionen
+| PLZ | Ort | Staat |
 
-____________________________________________________________________
+### 4. Meldung gemäß § 10 Abs. 1 Z 1
 
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-- 4. Meldung gemäß § 10 Abs. 1 Z 1
-
-Jeder Altfahrzeugverwerter hat gemäß § 10 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
+Jeder Behandler von Altfahrzeugen hat gemäß § 10 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse des Übergebers, Marke, Type, Fahrzeugidentifizierungsnummer und Datum der Übernahme von jedem übernommenen und angefallenen Altfahrzeug gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 
 Diese Meldung hat jedes einzelne übernommene Altfahrzeug zu umfassen und hat gegliedert nach Übergeber zu erfolgen.
 
-____________________________________________________________________
+| Meldung gemäß § 10 Abs. 1 Z 1 (Verwerter, Shredder, Erstübernehmer) |
 
-Meldung gemäß § 10 Abs. 1 Z 1
+| Übergeber |
 
-(Verwerter, Shredder, Erstübernehmer)
+| GLN | oder | Name |
 
-____________________________________________________________________
+| Straße | Nr. |
 
-Übergeber
+| PLZ | Ort | Staat |
 
-______________________________________
+| Art des Fahrzeuges | Marke | Type |
 
-GLN oder Name
+| Fahrzeugidentifizierungsnummer |
 
-______________________________________
+| Übernahmedatum | Tag | Monat | Jahr |
 
-Straße Nr.
+| Art des Fahrzeuges | Marke | Type |
 
-______________________________________
+| Fahrzeugidentifizierungsnummer |
 
-PLZ Ort Staat
+| Übernahmedatum | Tag | Monat | Jahr |
 
-____________________________________________________________________
+| Art des Fahrzeuges | Marke | Type |
 
-Art des Fahrzeuges Marke Type
+| Fahrzeugidentifizierungsnummer |
 
-____________________________________________________________________
+| Übernahmedatum | Tag | Monat | Jahr |
 
-Fahrzeugidentifizierungs-
+### 5. Meldung gemäß § 10 Abs. 1 Z 2
 
-nummer
+Jeder Behandler von Altfahrzeugen hat gemäß § 10 Abs. 1 Z 2 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Gesamtmasse der sowohl einer Wiederverwendung als auch einer Verwertung zugeführten Abfallfraktionen, gegliedert nach den Abfallarten und den Übernehmern, zu melden.
 
-____________________________________________________________________
+| Meldung gemäß § 10 Abs. 1 Z 2 (Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile) |
 
-Übernahmedatum Tag Monat Jahr
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Art des Fahrzeuges Marke Type
+| Straße | Nr. |
 
-____________________________________________________________________
+| PLZ | Ort | Staat |
 
-Fahrzeugidentifizierungs-
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-nummer
+| GLN | oder | Name |
 
-____________________________________________________________________
+| Straße | Nr. |
 
-Übernahmedatum Tag Monat Jahr
+| PLZ | Ort | Staat |
 
-____________________________________________________________________
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-Art des Fahrzeuges Marke Type
+| GLN | oder | Name |
 
-____________________________________________________________________
+| Straße | Nr. |
 
-Fahrzeugidentifizierungs-
-
-nummer
-
-____________________________________________________________________
-
-Übernahmedatum Tag Monat Jahr
-
-____________________________________________________________________
-
-- 5. Meldung gemäß § 10 Abs. 1 Z 2
-
-Jeder Altfahrzeugverwerter hat gemäß § 10 Abs. 1 Z 2 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Gesamtmasse der sowohl einer Wiederverwendung als auch einer Verwertung zugeführten Abfallfraktionen, gegliedert nach den Abfallarten und den Übernehmern, zu melden.
-
-____________________________________________________________________
-
-Meldung gemäß § 10 Abs. 1 Z 2
-
-(Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile)
-
-____________________________________________________________________
-
-Übergeber Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
+| PLZ | Ort | Staat |
 
 Es ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
 
-- 6. Meldung gemäß § 10 Abs. 3
+### 6. Meldung gemäß § 10 Abs. 3
 
 Inhaber von Shredderanlagen haben gemäß § 10 Abs. 3 zusätzlich zu den Verpflichtungen gemäß § 10 Abs. 1
 
-  - 1. die Gesamtmasse der übernommenen Altfahrzeuge und
+- 1. die Gesamtmasse der übernommenen Altfahrzeuge und
 
-  - 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug gegliedert nach den einzelnen Abfallarten aus dem Shredderprozess auf Basis einer einmal jährlich durchzuführenden statistisch repräsentativen Bilanzierung, die durch eine befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
+- 2. die durchschnittliche wieder verwendete und verwertete Masse pro Altfahrzeug gegliedert nach den einzelnen Abfallarten aus dem Shredderprozess auf Basis einer einmal jährlich durchzuführenden statistisch repräsentativen Bilanzierung, die durch eine befugte Fachperson oder Fachanstalt zu überprüfen und zu bestätigen ist,
 
 zu ermitteln.
 
 Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 
-____________________________________________________________________
+| Shreddermeldung gemäß § 10 Abs. 3 |
 
-Shreddermeldung gemäß § 10 Abs. 3
+| Shredder |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Shredder
+| Straße | Nr. |
 
-______________________________________
+| PLZ | Ort | Staat |
 
-GLN oder Name
+| Gesamtmasse übernommene Altfahrzeuge | kg |
 
-______________________________________
+| Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile auf Basis der hochgerechneten Materialbilanz |
 
-Straße Nr.
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-______________________________________
+| GLN | oder | Name |
 
-PLZ Ort Staat
+| Straße | Nr. |
 
-____________________________________________________________________
+| PLZ | Ort | Staat |
 
-Gesamtmasse übernommene Altfahrzeuge kg
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Gesamtmasse wieder verwendeter und verwerteter Fahrzeugteile auf
+| Straße | Nr. |
 
-Basis der hochgerechneten Materialbilanz
+| PLZ | Ort | Staat |
 
-____________________________________________________________________
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-Übernehmer Schlüssel-/Fraktions-
+| GLN | oder | Name |
 
-nummer gem. Anlage 5 kg
+| Straße | Nr. |
 
-______________________________________
+| PLZ | Ort | Staat |
 
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-- 7. Meldung gemäß § 11 Abs. 1
+### 7. Meldung gemäß § 11 Abs. 1
 
 Erstübernehmer haben gemäß § 11 Abs. 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft beginnend mit dem Kalenderjahr 2003 jährlich bis spätestens 21. April des darauf folgenden Kalenderjahres einen Bericht über die Erfüllung der Verpflichtungen dieser Verordnung zu übermitteln.
 
 Diese Meldung hat ua. Angaben über die Anzahl der im Berichtszeitraum zurückgenommenen Altfahrzeuge unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern und die Masse der (entweder selbst oder auf nachgelagerten Verwertungsstufen) wieder verwendeten und verwerteten Fahrzeugteile, gegliedert nach den Abfallarten und nach Übernehmer, zu enthalten.
 
-____________________________________________________________________
+| Meldung gemäß § 11 Abs. 1 |
 
-Meldung gemäß § 11 Abs. 1
+| Erstübernehmer |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Erstübernehmer
+| Straße | Nr. |
 
-______________________________________
+| PLZ | Ort | Staat |
 
-GLN oder Name
+| Anzahl zurückgenommener Fahrzeuge | Stück |
 
-______________________________________
+| Fahrzeugidentifizierungsnummern | Nr. |
 
-Straße Nr.
+| Nr. |
 
-______________________________________
+| Nr. |
 
-PLZ Ort Staat
+| Gesamtmasse zurückgenommener Altfahrzeuge | kg |
 
-____________________________________________________________________
+| Gesamtmasse wieder verwendeter oder verwerteter Abfallfraktionen |
 
-Anzahl zurückgenommener Fahrzeuge Stück
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Fahrzeugidentifizierungsnummern Nr.
+| Straße | Nr. |
 
-_____________________________
+| PLZ | Ort | Staat |
 
-Nr.
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-_____________________________
+| GLN | oder | Name |
 
-Nr.
+| Straße | Nr. |
 
-____________________________________________________________________
+| PLZ | Ort | Staat |
 
-Gesamtmasse zurückgenommener Altfahrzeuge kg
+| Übernehmer | Schlüssel-/Fraktionsnummer gem. Anlage 5 | kg |
 
-____________________________________________________________________
+| GLN | oder | Name |
 
-Gesamtmasse wieder verwendeter oder verwerteter Abfallfraktionen
+| Straße | Nr. |
 
-____________________________________________________________________
+| PLZ | Ort | Staat |
 
-Übernehmer Schlüssel-/Fraktions-
+### 8. Meldung gemäß § 12 Abs. 1 Z 1
 
-nummer gem. Anlage 5 kg
+Inhaber von Anfallstellen haben gemäß § 12 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der angefallenen Altfahrzeuge gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden.
 
-______________________________________
+Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
 
-GLN oder Name
+| Anfallstellenmeldung gemäß § 12 Abs. 1 Z 1 |
 
-______________________________________
+| Anfallstelle |
 
-Straße Nr.
+| Name |
 
-______________________________________
+| Straße | Nr. |
 
-PLZ Ort Staat
+| PLZ | Ort | Staat |
 
-____________________________________________________________________
+| Art des Fahrzeuges | Marke | Type |
 
-Übernehmer Schlüssel-/Fraktions-
+| Fahrzeugidentifizierungsnummer |
 
-nummer gem. Anlage 5 kg
+| Art des Fahrzeuges | Marke | Type |
 
-______________________________________
+| Fahrzeugidentifizierungsnummer |
 
-GLN oder Name
+| Art des Fahrzeuges | Marke | Type |
 
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Übernehmer Schlüssel-/Fraktions-
-
-nummer gem. Anlage 5 kg
-
-______________________________________
-
-GLN oder Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-- 8. Meldung gemäß § 12 Abs. 1 Z 1
-
-Inhaber von Anfallstellen haben gemäß § 12 Abs. 1 Z 1 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Name und Adresse der Anfallstelle, Marke, Type, Fahrzeugidentifizierungsnummer und Datum des Anfalls der angefallenen Altfahrzeuge gesammelt pro Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres zu melden. Weiters ist sicherzustellen, dass die erfolgte Verwertung von Altfahrzeugen in einer Shredderanlage unter Angabe der jeweiligen Fahrzeugidentifizierungsnummern dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft je Kalenderjahr binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemeldet wird.
-
-____________________________________________________________________
-
-Anfallstellenmeldung gemäß § 12 Abs. 1 Z 1
-
-____________________________________________________________________
-
-Anfallstelle
-
-______________________________________
-
-Name
-
-______________________________________
-
-Straße Nr.
-
-______________________________________
-
-PLZ Ort Staat
-
-____________________________________________________________________
-
-Art des Fahrzeuges Marke Type
-
-____________________________________________________________________
-
-Fahrzeugidentifizierungs-
-
-nummer
-
-____________________________________________________________________
-
-Art des Fahrzeuges Marke Type
-
-____________________________________________________________________
-
-Fahrzeugidentifizierungs-
-
-nummer
-
-____________________________________________________________________
-
-Art des Fahrzeuges Marke Type
-
-____________________________________________________________________
-
-Fahrzeugidentifizierungs-
-
-nummer
-
-____________________________________________________________________
+| Fahrzeugidentifizierungsnummer |
