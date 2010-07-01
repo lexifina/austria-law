@@ -76,7 +76,7 @@
 
 | Aluminiumchlorid Hexahydrat | 10 | 56 |
 
-| Aluminiumkaliumsulfat (krist.) | 10 | 13 |
+| Aluminiumkaliumsulfat (krist.) | 10 | 14 |
 
 | Aluminiumkaliumsulfat (pulv.) | 10 | 24 |
 
@@ -86,15 +86,15 @@
 
 | Ambroxolhydrochlorid | 1 |
 
-| Ameisensäure 26 % | 10 | 36 |
+| Ameisensäure 26 % | 10 | 25 |
 
-| Ameisensäure 98 % | 10 | 127 |
+| Ameisensäure 98 % | 10 | 83 |
 
 | Ameisensäurelösung / Alkoholische | 10 | 16 |
 
 | Aminobenzoesäure / (4-Amino...) | 10 |
 
-| Ammoniakemulsion | 100 | 952 |
+| Ammoniakemulsion | 100 | 812 |
 
 | Ammoniak-Kampferemulsion | 100 | 1060 |
 
@@ -142,9 +142,9 @@
 
 | Anisi spiritus compositus | 10 | 17 |
 
-| Anisi spiritus (3 %o) *) | 10 | 10 |
+| Anisi spiritus (3 %o) *) | 10 | 12 |
 
-| Anisi stellati aetheroleum | 1 | 29 |
+| Anisi stellati aetheroleum | 1 | 32 |
 
 | Anisi stellati fructus | 10 | 48 |
 
@@ -162,13 +162,13 @@
 
 | Arachidis oleum hydrogenatum | 10 | 44 |
 
-| Arachidis oleum raffinatum | 10 | 52 |
+| Arachidis oleum raffinatum | 10 | 40 |
 
-| Arnicae flos | 10 | 142 |
+| Arnicae flos | 10 | 185 |
 
 | Arnicae radix | 10 | 753 |
 
-| Arnicae tinctura | 10 | 40 |
+| Arnicae tinctura | 10 | 47 |
 
 | Aromatische Salbe | 10 | 90 |
 
@@ -190,7 +190,7 @@
 
 | Aurantii amari epicarpium et mesocarpium | 10 | 30 |
 
-| Aurantii amari extractum fluidum | 10 | 124 |
+| Aurantii amari extractum fluidum | 10 | 83 |
 
 | Aurantii amari floris aetheroleum / siehe Neroli aetheroleum | 0,1 |
 
@@ -200,7 +200,7 @@
 
 | Aurantii amari folium *) | 10 | 61 |
 
-| Aurantii amari pericarpii aetheroleum *) | 1 | 10 |
+| Aurantii amari pericarpii aetheroleum *) | 1 | 8 |
 
 | Aurantii amari sirupus | 10 | 27 |
 
@@ -220,9 +220,9 @@
 
 | Basunguent | 10 | 20 |
 
-| Belladonnae folii extractum siccum normatum | 1 | 201 |
+| Belladonnae folii extractum siccum normatum | 1 | 312 |
 
-| Belladonnae folii tinctura normata | 10 | 280 |
+| Belladonnae folii tinctura normata | 10 | 344 |
 
 | Belladonnae folium | 10 | 60 |
 
@@ -236,7 +236,7 @@
 
 | Benzaldehyd *) | 10 |
 
-| Benzalkoniumchlorid | 0,1 | 12 |
+| Benzalkoniumchlorid | 0,1 | 17 |
 
 | Benzin | 100 | 168 |
 
@@ -244,11 +244,11 @@
 
 | Benzoe tonkinensis | 1 | 16 |
 
-| Benzoesäure | 10 | 58 |
+| Benzoesäure | 10 | 67 |
 
 | Benzois tonkinensis tinctura | 10 | 61 |
 
-| Benzylalkohol | 1 | 22 |
+| Benzylalkohol | 1 | 16 |
 
 | Benzylbenzoat | 10 | 146 |
 
@@ -266,11 +266,11 @@
 
 | Berberidis radicis cortex *) | 10 | 51 |
 
-| Bergamottae aetheroleum *) | 1 | 103 |
+| Bergamottae aetheroleum *) | 1 | 90 |
 
 | Betacarotin | 0,1 |
 
-| Betainhydrochlorid | 1 | 49 |
+| Betainhydrochlorid | 1 | 54 |
 
 | Betamethasonvalerat | 0,01 |
 
@@ -314,7 +314,7 @@
 
 | Cacao oleum | 10 | 75 |
 
-| Cajeputi aetheroleum rectificatum *) | 1 | 44 |
+| Cajeputi aetheroleum rectificatum *) | 1 | 50 |
 
 | Calami aetheroleum *) | 1 | 382 |
 
@@ -354,7 +354,7 @@
 
 | Calciumglycerophosphat | 10 | 264 |
 
-| Calciumhydrogenphosphat-Dihydrat | 10 | 42 |
+| Calciumhydrogenphosphat-Dihydrat | 10 | 53 |
 
 | Calciumhydroxid | 10 | 17 |
 
@@ -416,7 +416,7 @@
 
 | Carvi fructus | 10 | 22 |
 
-| Carvi fructus (pulv.) | 10 | 44 |
+| Carvi fructus (pulv.) | 10 | 49 |
 
 | Carvi spiritus (3 %o) *) | 10 | 13 |
 
@@ -548,13 +548,13 @@
 
 | Cinnamomi corticis tinctura | 10 | 42 |
 
-| Cinnamomi zeylanici corticis aetheroleum | 0,1 | 27 |
+| Cinnamomi zeylanici corticis aetheroleum | 0,1 | 24 |
 
 | Citri pericarpium *) | 10 | 30 |
 
 | Citronellae Spiritus (3 %o) *) | 10 | 10 |
 
-| Citronellae aetheroleum | 1 | 27 |
+| Citronellae aetheroleum | 1 | 24 |
 
 | Citronensäure-Monohydrat | 10 | 11 |
 
@@ -566,7 +566,7 @@
 
 | Clotrimazol 10 % Cordes (R) RK | 1 | 47 |
 
-| Cocainhydrochlorid | 0,1 | 364 |
+| Cocainhydrochlorid | 0,1 | 448 |
 
 | Coccionella *) | 10 | 438 |
 
@@ -574,7 +574,7 @@
 
 | Codein | 0,1 |
 
-| Codeinhydrochlorid-Dihydrat | 0,1 | 41 |
+| Codeinhydrochlorid-Dihydrat | 0,1 | 45 |
 
 | Codeinphosphat-Hemihydrat | 0,1 | 36 |
 
@@ -590,7 +590,7 @@
 
 | Colae extractum | 1 | 45 |
 
-| Colae extractum fluidum | 10 | 972 |
+| Colae extractum fluidum | 10 | 1282 |
 
 | Colae semen | 10 | 29 |
 
@@ -608,7 +608,7 @@
 
 | Condurango cortex | 10 | 40 |
 
-| Condurango extractum fluidum | 10 | 566 |
+| Condurango extractum fluidum | 10 | 701 |
 
 | Condurango tinctura *) | 10 | 33 |
 
@@ -718,7 +718,7 @@
 
 | Echinaceae angustifolii herba *) | 10 | 48 |
 
-| Einfache Salbe | 10 | 154 |
+| Einfache Salbe | 10 | 187 |
 
 | Eisen / Gepulvertes *) | 10 | 84 |
 
@@ -728,7 +728,7 @@
 
 | Eisenlactat *) | 10 |
 
-| Eisenlösung / Aromatische | 100 | 508 |
+| Eisenlösung / Aromatische | 100 | 385 |
 
 | Eisenzucker | 10 | 53 |
 
@@ -762,7 +762,7 @@
 
 | Epinephrinhydrogentartrat-Lösung 0,1 % | 1 | 40 |
 
-| Equiseti herba | 10 | 16 |
+| Equiseti herba | 10 | 18 |
 
 | Ergocalciferol | 0,01 |
 
@@ -862,13 +862,13 @@
 
 | Flufenaminsäure *) | 1 |
 
-| Fluorescein-Natrium | 0,1 | 21 |
+| Fluorescein-Natrium | 0,1 | 24 |
 
 | Foeniculi amari fructus | 10 | 25 |
 
-| Foeniculi amari fructus aetheroleum | 1 | 62 |
+| Foeniculi amari fructus aetheroleum | 1 | 53 |
 
-| Foeniculi amari fructus (pulv.) | 10 | 29 |
+| Foeniculi amari fructus (pulv.) | 10 | 36 |
 
 | Foeniculi aqua | 10 | 22 |
 
@@ -886,7 +886,7 @@
 
 | Frangulae cortex | 10 | 23 |
 
-| Frangulae cortex (pulv.) | 10 | 33 |
+| Frangulae cortex (pulv.) | 10 | 40 |
 
 | Frangulae corticis extractum fluidum | 10 |
 
@@ -908,9 +908,9 @@
 
 | Galeopsidis herba *) | 10 | 38 |
 
-| Galla | 10 | 76 |
+| Galla | 10 | 102 |
 
-| Gallae tinctura | 10 | 41 |
+| Gallae tinctura | 10 | 49 |
 
 | Gaultheriae aetheroleum *) | 1 | 242 |
 
@@ -926,11 +926,11 @@
 
 | Gentianae radix | 10 | 58 |
 
-| Gentianae radix (pulv.) | 10 | 77 |
+| Gentianae radix (pulv.) | 10 | 85 |
 
 | Gentianae tinctura | 10 | 37 |
 
-| Geranii aetheroleum *) | 1 | 170 |
+| Geranii aetheroleum *) | 1 | 152 |
 
 | Ginseng radix | 10 | 434 |
 
@@ -960,7 +960,7 @@
 
 | Glycin | 1 |
 
-| Graminis flos *) | 100 | 146 |
+| Graminis flos *) | 100 | 167 |
 
 | Graminis rhizoma | 10 | 29 |
 
@@ -1070,9 +1070,9 @@
 
 | Iodlösung / Wässerige | 10 | 12 |
 
-| Iodoform | 1 | 81 |
+| Iodoform | 1 | 90 |
 
-| Iod-Iodatlösung | 10 | 34 |
+| Iod-Iodatlösung | 10 | 574 |
 
 | Iod-Lösung / Ethanolhaltige | 10 | 20 |
 
@@ -1080,11 +1080,11 @@
 
 | Ipecacuanhae pulvis normatus | 1 |
 
-| Ipecacuanhae radix | 1 | 47 |
+| Ipecacuanhae radix | 1 | 59 |
 
 | Ipecacuanhae sirupus *) | 10 | 60 |
 
-| Ipecacuanhae tinctura normata | 10 | 465 |
+| Ipecacuanhae tinctura normata | 10 | 512 |
 
 | Iridis radix (pulv.) *) | 10 | 98 |
 
@@ -1140,7 +1140,7 @@
 
 | Kaliumhydroxydlösung 10 % | 100 | 95 |
 
-| Kaliumiodid | 1 | 24 |
+| Kaliumiodid | 1 | 27 |
 
 | Kaliummonohydrogenphosphat | 10 | 161 |
 
@@ -1168,7 +1168,7 @@
 
 | Kieselerde / Gereinigte *) | 10 | 18 |
 
-| Kölnischwasser *) | 10 | 40 |
+| Kölnischwasser *) | 10 | 34 |
 
 | Kohlegranulat | 10 | 147 |
 
@@ -1176,7 +1176,7 @@
 
 | Kollodium / Elastisches | 10 | 90 |
 
-| Kondurangowein | 100 | 748 |
+| Kondurangowein | 100 | 899 |
 
 | Kühlsalbe | 10 | 53 |
 
@@ -1278,7 +1278,7 @@
 
 | Lycopodium | 10 | 89 |
 
-| Macrogol 400 | 10 | 59 |
+| Macrogol 400 | 10 | 52 |
 
 | Macrogol 1500 | 10 | 30 |
 
@@ -1336,7 +1336,7 @@
 
 | Marrubii herba | 10 | 40 |
 
-| Masticis solutio composita | 10 | 526 |
+| Masticis solutio composita | 10 | 589 |
 
 | Mastix | 1 | 58 |
 
@@ -1346,7 +1346,7 @@
 
 | Matricariae aqua *) | 10 | 36 |
 
-| Matricariae extractum fluidum | 10 | 408 |
+| Matricariae extractum fluidum | 10 | 449 |
 
 | Matricariae flos | 10 | 26 |
 
@@ -1368,13 +1368,13 @@
 
 | Menthae crispae folium *) | 10 | 49 |
 
-| Menthae piperitae aetheroleum | 1 | 46 |
+| Menthae piperitae aetheroleum | 1 | 36 |
 
 | Menthae piperitae aqua | 10 | 22 |
 
 | Menthae piperitae folium | 10 | 34 |
 
-| Menthae piperitae spiritus | 10 | 58 |
+| Menthae piperitae spiritus | 10 | 47 |
 
 | Menthae piperitae tinctura *) | 10 | 33 |
 
@@ -1438,13 +1438,13 @@
 
 | Myristicae arillus *) | 1 | 11 |
 
-| Myristicae fragantis aetheroleum | 1 | 116 |
+| Myristicae fragantis aetheroleum | 1 | 91 |
 
 | Myristicae semen *) | 1 | 6 |
 
 | Myrrha | 10 | 35 |
 
-| Myrrhae tinctura | 10 | 64 |
+| Myrrhae tinctura | 10 | 72 |
 
 | Myrtilli folium *) | 10 | 34 |
 
@@ -1470,7 +1470,7 @@
 
 | Natriumcarbonat-Decahydrat | 10 | 35 |
 
-| Natriumcarbonat-Monohydrat | 10 | 68 |
+| Natriumcarbonat-Monohydrat | 10 | 57 |
 
 | Natriumcetylstearylsulfat | 10 |
 
@@ -1494,7 +1494,7 @@
 
 | Natriumglycocholat *) | 1 |
 
-| Natriumhydrogencarbonat | 100 | 32 |
+| Natriumhydrogencarbonat | 100 | 36 |
 
 | Natriumhydrogensulfit / Getrocknetes | 10 | 7 |
 
@@ -1504,7 +1504,7 @@
 
 | Natriumhydroxydlösung 7 % | 100 | 58 |
 
-| Natriumiodid | 1 | 28 |
+| Natriumiodid | 1 | 45 |
 
 | Natriummetabisulfit | 10 |
 
@@ -1522,7 +1522,7 @@
 
 | Natriumsulfat / Wasserfreies | 10 | 16 |
 
-| Natriumsulfat-Decahydrat | 10 | 14 |
+| Natriumsulfat-Decahydrat | 10 | 17 |
 
 | Natriumsulfid *) | 10 | 35 |
 
@@ -1570,7 +1570,7 @@
 
 | Ononidis radix | 10 | 24 |
 
-| Opii tinctura normata | 10 | 648 |
+| Opii tinctura normata | 10 | 716 |
 
 | Opodeldok | 100 | 367 |
 
@@ -1580,7 +1580,7 @@
 
 | Origani herba | 10 | 24 |
 
-| Orthosiphonis folium | 10 | 28 |
+| Orthosiphonis folium | 10 | 33 |
 
 | Oryzae amylum | 10 | 30 |
 
@@ -1626,7 +1626,7 @@
 
 | Pethidinhydrochlorid | 0,1 |
 
-| Petrolether *) | 10 | 58 |
+| Petrolether *) | 10 | 109 |
 
 | Petroselini aetheroleum *) | 1 |
 
@@ -1636,7 +1636,7 @@
 
 | Phaseoli fructus sine seminibus *) | 10 | 23 |
 
-| Phenazon | 1 | 17 |
+| Phenazon | 1 | 23 |
 
 | Phenazonsalicylat | 1 |
 
@@ -1698,13 +1698,13 @@
 
 | Pini abietis aetheroleum *) | 1 | 89 |
 
-| Pini pumilionis aetheroleum | 1 | 48 |
+| Pini pumilionis aetheroleum | 1 | 43 |
 
 | Pini resina *) | 10 | 113 |
 
-| Pini silvestris aetheroleum | 1 | 40 |
+| Pini silvestris aetheroleum | 1 | 29 |
 
-| Pini turiones *) | 10 | 33 |
+| Pini turiones *) | 10 | 37 |
 
 | Piperis albi fructus *) | 10 | 51 |
 
@@ -1714,7 +1714,7 @@
 
 | Piroxicam | 0,1 |
 
-| Plantaginis extractum fluidum *) | 10 | 100 |
+| Plantaginis extractum fluidum *) | 10 | 84 |
 
 | Plantaginis lanceolatae folium | 10 | 24 |
 
@@ -1778,7 +1778,7 @@
 
 | Propyl-4-hydroxybenzoat | 1 | 11 |
 
-| Propyphenazon (gran.) | 1 | 15 |
+| Propyphenazon (gran.) | 1 | 20 |
 
 | Propyphenazon (pulv.) | 1 | 22 |
 
@@ -1820,7 +1820,7 @@
 
 | Reserpin | 0,01 |
 
-| Resorcin | 1 | 19 |
+| Resorcin | 1 | 22 |
 
 | Rhamni catharticae fructus *) | 10 |
 
@@ -1830,11 +1830,11 @@
 
 | Rhamni purshianae extractum *) | 1 |
 
-| Rhei extractum | 1 | 154 |
+| Rhei extractum | 1 | 219 |
 
 | Rhei radix | 10 | 33 |
 
-| Rhei radix (pulv.) | 10 | 54 |
+| Rhei radix (pulv.) | 10 | 60 |
 
 | Rhei tinctura aquosa *) | 10 | 28 |
 
@@ -1850,7 +1850,7 @@
 
 | Rifamycin-Natrium | 1 |
 
-| Ringelblumensalbe *) | 10 | 74 |
+| Ringelblumensalbe *) | 10 | 88 |
 
 | Rizinusölemulsion *) | 100 |
 
@@ -1870,7 +1870,7 @@
 
 | Rosmarinsalbe *) | 10 | 212 |
 
-| Rubi Idaei folium *) | 10 | 22 |
+| Rubi Idaei folium *) | 10 | 24 |
 
 | Rubi Idaei sirupus *) | 10 | 17 |
 
@@ -1894,7 +1894,7 @@
 
 | Salicis cortex (pulv.) | 10 | 24 |
 
-| Salicylsäure | 10 | 42 |
+| Salicylsäure | 10 | 48 |
 
 | Salicylsäureamid | 10 | 285 |
 
@@ -1908,9 +1908,9 @@
 
 | Salpetersäure | 100 | 277 |
 
-| Salviae aetheroleum *) | 1 | 112 |
+| Salviae aetheroleum *) | 1 | 74 |
 
-| Salviae extractum fluidum *) | 10 | 275 |
+| Salviae extractum fluidum *) | 10 | 314 |
 
 | Salviae officinalis folium | 10 | 18 |
 
@@ -1952,9 +1952,9 @@
 
 | Schwefelsäure 9 % | 100 | 54 |
 
-| Schwefelsalbe / Zusammengesetzte | 10 | 66 |
+| Schwefelsalbe / Zusammengesetzte | 10 | 75 |
 
-| Schweineschmalz | 10 | 152 |
+| Schweineschmalz | 10 | 189 |
 
 | Scolopendrii herba *) | 10 | 77 |
 
@@ -1986,7 +1986,7 @@
 
 | Serpylli herba | 10 | 39 |
 
-| Serpylli herba (pulv.) | 10 | 48 |
+| Serpylli herba (pulv.) | 10 | 57 |
 
 | Sesami oleum raffinatum | 10 | 30 |
 
@@ -2046,7 +2046,7 @@
 
 | Species laxantes | 10 | 40 |
 
-| Species laxantes St. Germain *) | 10 | 47 |
+| Species laxantes St. Germain *) | 10 | 51 |
 
 | Species majales | 10 | 32 |
 
@@ -2054,7 +2054,7 @@
 
 | Species sedativae | 10 | 50 |
 
-| Species urologicae | 10 | 28 |
+| Species urologicae | 10 | 31 |
 
 | Spicae aetheroleum *) | 1 | 88 |
 
@@ -2080,7 +2080,7 @@
 
 | Süßwein (weißer) | 100 | 100 |
 
-| Süßwein / Südlicher | 100 | 222 |
+| Süßwein / Südlicher | 100 | 263 |
 
 | Sulfadiazin | 1 | 90 |
 
@@ -2156,13 +2156,13 @@
 
 | Thymi aetheroleum | 1 | 99 |
 
-| Thymi extractum fluidum | 10 | 83 |
+| Thymi extractum fluidum | 10 | 46 |
 
 | Thymi herba | 10 | 24 |
 
-| Thymi sirupus | 10 | 33 |
+| Thymi sirupus | 10 | 26 |
 
-| Thymi sirupus compositus | 10 | 35 |
+| Thymi sirupus compositus | 10 | 27 |
 
 | Thymol | 1 | 47 |
 
@@ -2176,7 +2176,7 @@
 
 | Titandioxid | 10 | 116 |
 
-| Tocopherolacetat / (alpha-Tocoph....) | 1 | 59 |
+| Tocopherolacetat / (alpha-Tocoph....) | 1 | 69 |
 
 | Tolazolinhydrochlorid | 1 |
 
@@ -2184,21 +2184,21 @@
 
 | Ton / Roter *) | 10 | 20 |
 
-| Ton / Weißer | 10 | 22 |
+| Ton / Weißer | 10 | 25 |
 
 | Tormentillae rhizoma | 10 | 46 |
 
 | Tormentillae tinctura | 10 | 37 |
 
-| Tosylchloramid-Natrium | 10 | 265 |
+| Tosylchloramid-Natrium | 10 | 442 |
 
-| Tragant (pulv.) | 1 | 33 |
+| Tragant (pulv.) | 1 | 38 |
 
 | Triamcinolonacetonid | 0,01 |
 
 | Tricalciumphosphat | 10 | 43 |
 
-| Trichloressigsäure | 1 | 38 |
+| Trichloressigsäure | 1 | 42 |
 
 | Triglyceride / Mittelkettige | 10 | 80 |
 
@@ -2214,7 +2214,7 @@
 
 | Tritici amylum | 10 | 29 |
 
-| Tritici furfur *) | 100 | 109 |
+| Tritici furfur *) | 100 | 126 |
 
 | Trolamin | 10 | 34 |
 
@@ -2244,7 +2244,7 @@
 
 | Urticae tinctura (1 : 5) *) | 10 | 30 |
 
-| Uvae ursi folium | 10 | 31 |
+| Uvae ursi folium | 10 | 36 |
 
 | Uvae ursi folium (pulv.) | 10 | 43 |
 
@@ -2268,11 +2268,11 @@
 
 | Vanillin | 1 | 26 |
 
-| Vaselin / Gelbes | 10 | 13 |
+| Vaselin / Gelbes | 10 | 12 |
 
 | Vaselin / Weißes | 10 | 11 |
 
-| Verbasci flos | 10 | 69 |
+| Verbasci flos | 10 | 78 |
 
 | Verbenae herba | 10 | 22 |
 
@@ -2290,7 +2290,7 @@
 
 | Violae odoratae flos *) | 10 |
 
-| Violae odoratae herba *) | 10 | 70 |
+| Violae odoratae herba *) | 10 | 78 |
 
 | Violae odoratae radix *) | 10 | 124 |
 
