@@ -1,87 +1,113 @@
-Anlage 9
+### Anlage 9
 
-MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON KANINCHEN
+## MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON KANINCHEN
 
-1. BEGRIFFSBESTIMMUNGEN
+### 1. BEGRIFFSBESTIMMUNGEN
 
-___________________________________________________________
+| Jungtiere | Kaninchen ab dem Absetzen oder spätestens ab dem 35. Lebenstag bis zur Geschlechtsreife bzw. bis zum ersten Decken |
 
-Jungtiere Tiere bis zur Geschlechtsreife
+| Adulte Kaninchen | Kaninchen ab der Geschlechtsreife oder ab dem ersten Decken |
 
-___________________________________________________________
+| Bodenfläche | Die gesamte den Kaninchen zur Verfügung stehende Fläche, ausgenommen die Nestkammer. Erhöhte Flächen sind Teil der Bodenfläche. |
 
-2. HALTUNGSANFORDERUNGEN
+| Erhöhte Flächen | Flächen, die eine lichte Höhe von mindestens 20,00 cm bei Jungtieren und mindestens 25,00 cm bei adulten Tieren über der darunter liegenden Fläche aufweisen. |
 
-2.1. STALLEINRICHTUNG
+### 2. HALTUNGSANFORDERUNGEN
 
-Trächtige Zuchthäsinnen müssen spätestens ab Mitte der
+### 2.1.Allgemeine Bedingungen:
 
-Trächtigkeitsdauer bis zum Absetzen der Jungtiere Zugang zu
+2.1.1. Bodengestaltung
 
-einer abgedunkelten Nestkammer haben. Die Anzahl der
+Die Verwendung von Drahtgitterböden ist verboten. Die Böden müssen der Größe und dem Gewicht der Tiere angepasst sein.
 
-Nestkammern muss mindestens der Anzahl der trächtigen
+2.1.2. Haltung in nicht klimatisierten Haltungssystemen
 
-weiblichen Tiere entsprechen. Die Tiere müssen die
+Bei Temperaturen unter 10°C ist den Tieren trockene und saubere Einstreu zur Verfügung zu stellen. Es sind ausreichender Wind- und Witterungsschutz (wie z. B. Überdachung) und ein isolierter Rückzugsbereich vorzusehen.
 
-Nestkammern mit geeignetem Nestmaterial auspolstern können.
+2.1.3. Strukturierung und Rückzugsmöglichkeiten
 
-Die Muttertiere müssen die Möglichkeit haben, sich vor ihren Jungen zurückziehen zu können.
+Den Tieren sind:
 
-In nicht beheizbaren Räumen muss den Tieren Einstreu zur Verfügung stehen.
+    - – Haltungssysteme mit erhöhten Flächen oder
 
-Spalten-, Loch- oder Gitterböden müssen der Größe und dem Gewicht der Tiere angepasst sein.
+    - – ein zusätzlicher, räumlich getrennter und abgedunkelter Bereich
 
-2.2. BEWEGUNGSFREIHEIT
+zur Verfügung zu stellen.
 
-Jungtiere bis 8 Wochen dürfen mit Ausnahme kranker oder
+2.1.4. Sozialkontakt
 
-verletzter Tiere nicht in Einzelhaltung gehalten werden.
+Ist Gruppenhaltung bei der Haltung mehrerer Tiere nicht möglich, muss zumindest geruchlicher, akustischer und visueller Kontakt zu anderen Kaninchen möglich sein. Jungtiere dürfen mit Ausnahme kranker oder verletzter Tiere nicht in Einzelhaltung gehalten werden.
 
-Mindestmaße für die Kaninchenhaltung:
+2.1.5. Nagematerial und Raufutter sowie Zugang zu Wasser
 
-____________________________________________________________________
+Kaninchen müssen dauernd Zugang zu Nagematerial (Holz, Äste etc.) und zu Stroh oder Heu in einer Raufe haben.
 
-Jungtiere *1) Zuchtkaninchen *2)
+Es muss ständiger Zugang zu Wasser vorhanden sein.
 
-____________________________________________________________________
+2.1.6. Licht
 
-bis über bis bis über
+Steht den Tieren kein ständiger Zugang ins Freie zur Verfügung, müssen die Ställe Fenster oder sonstige offene oder transparente Flächen durch die Tageslicht einfallen kann im Ausmaß von mindestens drei Prozent der Stallbodenfläche aufweisen. Im Tierbereich des Stalles ist über acht Stunden pro Tag eine Lichtstärke von mindestens 20 Lux zu erreichen.
 
-1,5 kg 1,5 kg 4,0 kg 5,5 kg 5,5 kg
+### 2.2. Spezielle Anforderungen:
 
-____________________________________________________________________
+2.2.1. Kaninchen zur Fleischgewinnung
 
-Höhe *3) 40 cm 40 cm 50 cm 55 cm 60cm
+Kaninchen zur Fleischgewinnung müssen in Buchten oder Freigehegen gehalten werden. Mehrere Haltungseinrichtungen dürfen nicht übereinander positioniert werden.
 
-____________________________________________________________________
+2.2.2. Jungtiere
 
-Boden- *4,5) 650 cm2/ 1300 cm2/ 3500 cm2/ 5000 cm2/ 6500 cm2/
+Bei perforierten Böden darf eine maximale Spaltenbreite von 10 mm nicht überschritten und eine minimale Auftrittsbreite von 8 mm nicht unterschritten werden. Bei Lochböden mit kreisrunden Löchern dürfen die Öffnungen einen Durchmesser von 12 mm nicht überschreiten.
 
-fläche Tier Tier Tier Tier Tier
+Geschlossene Bodenbereiche müssen eingestreut sein.
 
-____________________________________________________________________
+Der Anteil an erhöhten Fläche muss mindestens 25 Prozent der Mindestbodenfläche gemäß Tabelle unter Punkt 2.3. betragen.
 
-Zusatz- ---- ---- 1000 cm2/ 1000 cm2/ 1000 cm2/
+2.2.3. Adulte Kaninchen
 
-fläche Tier Tier Tier
+In Haltungssystemen für adulte Kaninchen ist pro Tier eine erhöhte Fläche von mindestens 1500 cm² oder ein separater zusätzlicher Bereich von mindestens 40 Prozent der Mindestbodenfläche gemäß Tabelle unter Punkt 2.3. vorzusehen. Erhöhte Flächen müssen eine Mindestbreite von 27 cm haben.
 
-Nest-
+Trächtige Häsinnen müssen spätestens eine Woche vor dem Geburtstermin bis zum Absetzen der Jungen Zugang zu einer Nestkammer haben. Die Anzahl der Nestkammern muss mindestens der Anzahl der trächtigen weiblichen Tiere entsprechen. Die Tiere müssen die Nestkammern mit geeignetem Nestmaterial auspolstern können. Die Muttertiere müssen die Möglichkeit haben, sich vor ihren Jungen zurückziehen zu können (erhöhte Flächen, separater Bereich mit einer Abtrennung von 20 cm Höhe).
 
-kammer
+Nestkammern müssen mindestens 25 cm hoch sein. Die kürzeste Seite muss mindestens 25 cm lang sein.
 
-____________________________________________________________________
+### 2.3. Bewegungsfreiheit:
 
-*1) für Jungtiere gilt eine Mindestbodenfläche von 3000 cm2 *2) gilt auch für Muttertiere mit Jungen
+Haltungssysteme für Kaninchen müssen zumindest die Vorgaben der Tabelle 2.3. einhalten.
 
-*3) diese Höhe muss auf mindestens 35% der Bodenfläche
+Bei Häsinnen, Rammlern und Jungtieren darf eine Kantenlänge der Haltungseinrichtung von mindestens 0,5 m nicht unterschritten werden.
 
-vorhanden sein
+Haltungssysteme für Häsinnen, Rammler und Jungtiere müssen eine Mindestbodenfläche von 6000 cm² je Haltungseinheit aufweisen.
 
-*4) erhöhte Flächen können mit eingerechnet werden, wenn
+### Tabelle zu 2.3. Mindestmaße für die Kaninchenhaltung:
 
-sie sich mindestens 20,00 cm über der Bodenfläche befinden und ein ausgestrecktes Liegen der Tiere ermöglichen
+| Mindest-höhe1) | Mindestbodenfläche | Mindestzusatz-fläche Nestkammer |
 
-*5) Bei Haltung von Kaninchen zur Fleischgewinnung müssen
+| Jungtiere |
 
-die Bodenflächen mindestens 60% dieser Werte betragen
+| In Gruppen bis zu 40 Tieren |
+
+| bis 1,5 kg | 50 cm | 1000 cm²/Tier | – |
+
+| über 1,5 kg | 50 cm | 1500 cm²/Tier | – |
+
+| In Gruppen über 40 Tieren |
+
+| bis 1,5 kg | 50 cm | 800 cm²/Tier | – |
+
+| über 1,5 kg | 50 cm | 1200 cm²/Tier | – |
+
+| adulte Kaninchen2) |
+
+| bis 5,5 kg | 60 cm | 6000 cm²/Tier | 1000 cm²/Tier |
+
+| über 5,5 kg | 60 cm | 7800 cm²/Tier | 1200 cm²/Tier |
+
+1) diese Höhe muss auf mindestens 50 Prozent der Bodengrundfläche vorhanden sein
+
+2) gilt auch für Muttertiere mit Jungen bis zum Absetzen oder bis zum 35. Lebenstag
+
+### 2.4. Übergangsfrist:
+
+2.4.1. Für vor dem 1. August 2010 bestehende Anlagen und Haltungseinrichtungen für Kaninchen zur Fleischgewinnung gelten die Anforderungen des Punkt 2.1. bis 2.3. – ausgenommen in den Fällen des § 44 Abs. 5 Z 4 lit. d TSchG – ab 1. Jänner 2012.
+
+2.4.2. Anlagen und Haltungseinrichtungen für andere Kaninchen, die vor dem 1. August 2010 den bis dahin geltenden Anforderungen entsprechend errichtet und betrieben wurden, haben den Haltungsanforderungen gemäß Punkt 2.1. bis 2.3. ab dem 1. Jänner 2020 – auch im Falle der Notwendigkeit baulicher Maßnahmen – zu entsprechen.
