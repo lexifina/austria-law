@@ -66,13 +66,13 @@ III. im Exekutionsverfahren:
 
 - h) Forderungsanmeldungen;
 
-IV. im Konkurs- und Ausgleichsverfahren:
+IV. im Insolvenzverfahren:
 
-Konkurseröffnungsanträge und Forderungsanmeldungen, sofern sie nicht unter Tarifpost 3 fallen:
+Anträge auf Eröffnung eines Insolvenzverfahrens und Forderungsanmeldungen, sofern sie nicht unter Tarifpost 3 fallen:
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich 40 Euro 2,70 Euro (Anm. 1)
+bis einschließlich 40 Euro 2,70 Euro, (Anm. 1)
 
 über 40 Euro bis einschließlich 70 Euro 3,80 Euro, (Anm. 2)
 
@@ -102,7 +102,7 @@ für je angefangene weitere 1 450 Euro um 2,70 Euro (Anm. 1) mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um 2,70 Euro (Anm. 1) mehr,
+um 2,70 Euro (Anm. 1)mehr
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -116,41 +116,65 @@ um 2,70 Euro (Anm. 1) mehr,
 
 über 363 360 Euro 0,05 vT,
 
-jedoch nie mehr als 208,20 Euro (Anm. 13).
+jedoch nie mehr als 208,20 Euro. (Anm. 13).
 
 Anmerkung zu Tarifpost 1:
 
 In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 3,10 Euro
 
-Anm. 1: 3,10 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
 
-Anm. 2: 4,30 Euro
+Anm. 2: ab 1.1.2008: 4,30 Euro
 
-Anm. 3: 5,50 Euro
+ab 1.1.2016: 4,90 Euro
 
-Anm. 4: 6,20 Euro
+Anm. 3: ab 1.1.2008: 5,50 Euro
 
-Anm. 5: 6,70 Euro
+ab 1.1.2016: 6,20 Euro
 
-Anm. 6: 8,20 Euro
+Anm. 4: ab 1.1.2008: 6,20 Euro
 
-Anm. 7: 10,90 Euro
+ab 1.1.2016: 7,00 Euro
 
-Anm. 8: 11,90 Euro
+Anm. 5: ab 1.1.2008: 6,70 Euro
 
-Anm. 9: 13,30 Euro
+ab 1.1.2016: 7,60 Euro
 
-Anm. 10: 15,90 Euro
+Anm. 6: ab 1.1.2008: 8,20 Euro
 
-Anm. 11: 19,70 Euro
+ab 1.1.2016: 9,20 Euro
 
-Anm. 12: 26,00 Euro
+Anm. 7: ab 1.1.2008: 10,90 Euro
 
-Anm. 13: 232,20 Euro)
+ab 1.1.2016: 12,30 Euro
+
+Anm. 8: ab 1.1.2008: 11,90 Euro
+
+ab 1.1.2016: 13,40 Euro
+
+Anm. 9: ab 1.1.2008: 13,30 Euro
+
+ab 1.1.2016: 14,90 Euro
+
+Anm. 10: ab 1.1.2008: 15,90Euro
+
+ab 1.1.2016: 17,90 Euro
+
+Anm. 11: ab 1.1.2008: 19,70 Euro
+
+ab 1.1.2016: 22,10 Euro
+
+Anm. 12: ab 1.1.2008: 26,00 Euro
+
+ab 1.1.2016: 29,20 Euro
+
+Anm. 13: ab 1.1.2008: 232,20 Euro
+
+ab 1.1.2016: 260,10 Euro)
 
 ### Tarifpost 2
 
@@ -186,7 +210,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
   - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
-- 4. im Konkurs- und Ausgleichsverfahren:
+- 4. im Insolvenzverfahren:
 
 für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 
@@ -218,13 +242,11 @@ bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 
 über 10 170 Euro bis einschließlich 34 820 Euro
 
-für je angefangene weitere 1 450 Euro
-
-um 11,90 Euro (Anm. 1) mehr,
+für je angefangene weitere 1 450 Euro um 11,90 Euro (Anm. 1)mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um 11,90 Euro (Anm. 1) mehr,
+um 11,90 Euro (Anm. 1)mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -238,7 +260,7 @@ um 11,90 Euro (Anm. 1) mehr,
 
 über 363 360 Euro 0,25 vT,
 
-jedoch nie mehr als 1 039,70 Euro (Anm. 13);
+jedoch nie mehr als 1 039,70 Euro; (Anm. 13)
 
 II. für folgende Tagsatzungen:
 
@@ -268,7 +290,7 @@ II. für folgende Tagsatzungen:
 
   - c) Tagsatzungen vor dem ersuchten oder beauftragten Richter, bei denen die Durchführung der Beweisaufnahme wegen Nichterscheinens der zu vernehmenden Personen unterblieben ist;
 
-- 4. im Konkurs- und Ausgleichsverfahren:
+- 4. im Insolvenzverfahren:
 
 Tagsatzungen, bei denen der Rechtsanwalt als Vertreter des Gläubigers auftritt:
 
@@ -276,45 +298,73 @@ für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnun
 
 Anmerkungen zu Tarifpost 2:
 
-(Anm.: Z 2 aufgehoben durch BGBl. Nr. 519/1995)
+(Anm.: Z 1 aufgehoben durch BGBl. Nr. 519/1995)
 
 - 2. Für die Zeit des Zuwartens zu einer in Tarifpost 2 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 6 Euro (Anm. 15) für die halbe Stunde.
 
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 2 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro (Anm. 1).
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 13,30 Euro
 
-Anm. 1: 13,30 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
 
-Anm. 2: 19,70 Euro
+Anm. 2: ab 1.1.2008: 19,70 Euro
 
-Anm. 3: 26,00 Euro
+ab 1.1.2016: 22,10 Euro
 
-Anm. 4: 28,70 Euro
+Anm. 3: ab 1.1.2008: 26,00 Euro
 
-Anm. 5: 32,50 Euro
+ab 1.1.2016: 29,20 Euro
 
-Anm. 6: 39,00 Euro
+Anm. 4: ab 1.1.2008: 28,70 Euro
 
-Anm. 7: 51,80 Euro
+ab 1.1.2016: 32,20 Euro
 
-Anm. 8: 58,40 Euro
+Anm. 5: ab 1.1.2008: 32,50 Euro
 
-Anm. 9: 64,70 Euro
+ab 1.1.2016: 36,40 Euro
 
-Anm. 10: 77,70 Euro
+Anm. 6: ab 1.1.2008: 39,00 Euro
 
-Anm. 11: 96,80 Euro
+ab 1.1.2016: 43,70 Euro
 
-Anm. 12: 129,20 Euro
+Anm. 7: ab 1.1.2008: 51,80 Euro
 
-Anm. 13: 1 159,30 Euro
+ab 1.1.2016: 58,10 Euro
 
-Anm. 14: 579,80 Euro
+Anm. 8: ab 1.1.2008: 58,40 Euro
 
-Anm. 15: 6,70 Euro)
+ab 1.1.2016: 65,50 Euro
+
+Anm. 9: ab 1.1.2008: 64,70 Euro
+
+ab 1.1.2016: 72,50 Euro
+
+Anm. 10: ab 1.1.2008: 77,70Euro
+
+ab 1.1.2016: 87,10 Euro
+
+Anm. 11: ab 1.1.2008: 96,80 Euro
+
+ab 1.1.2016: 108,50 Euro
+
+Anm. 12: ab 1.1.2008: 129,20 Euro
+
+ab 1.1.2016: 144,80 Euro
+
+Anm. 13: ab 1.1.2008: 1 159,30 Euro
+
+ab 1.1.2016: 1 298,50 Euro
+
+Anm. 14: ab 1.1.2008: 579,80 Euro
+
+ab 1.1.2016: 649,40 Euro
+
+Anm. 15: ab 1.1.2008: 6,70 Euro
+
+ab 1.1.2016: 7,60 Euro)
 
 ### Tarifpost 3
 
@@ -346,9 +396,9 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
 
   - c) aufgetragene Schriftsätze und Schriftsätze, die Sachvorbringen enthalten, soweit nicht jeweils eine kurze Darstellung des Sachverhalts möglich ist oder sich das Vorbringen auf die bloße Bestreitung und den Antrag auf Abweisung beschränkt;
 
-- 4. im Konkurs- und Ausgleichsverfahren:
+- 4. im Insolvenzverfahren:
 
-  - a) Anträge auf Eröffnung eines Ausgleichsverfahrens;
+  - a) Anträge auf Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung;
 
   - b) Schriftsätze, in denen ein Absonderungs- oder ein Aussonderungsrecht geltend gemacht wird;
 
@@ -360,7 +410,7 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
 
 bei einer Bemessungsgrundlage
 
-bis einschließlich40 Euro 23,30 Euro, (Anm. 1)
+bis einschließlich 40 Euro 23,30 Euro, (Anm. 1)
 
 über 40 Euro bis einschließlich 70 Euro 34,90 Euro, (Anm. 2)
 
@@ -422,37 +472,63 @@ für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnun
 
 III. Für die Teilnahme an der Befundaufnahme durch Sachverständige gebührt in allen Verfahren die im Abschnitt II festgesetzte Entlohnung, sofern die Beiziehung der Parteienvertreter über ausdrücklichen Auftrag des Gerichts erfolgt.
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 26,00 Euro
 
-Anm. 1: 26,00 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 29,20 Euro
 
-Anm. 2: 39,00 Euro
+Anm. 2: ab 1.1.2008: 39,00 Euro
 
-Anm. 3: 51,80 Euro
+ab 1.1.2016: 43,70 Euro
 
-Anm. 4: 57,10 Euro
+Anm. 3: ab 1.1.2008: 51,80 Euro
 
-Anm. 5: 64,70 Euro
+ab 1.1.2016: 58,10 Euro
 
-Anm. 6: 77,70 Euro
+Anm. 4: ab 1.1.2008: 57,10 Euro
 
-Anm. 7: 103,40 Euro
+ab 1.1.2016: 64,00 Euro
 
-Anm. 8: 116,10 Euro
+Anm. 5: ab 1.1.2008: 64,70 Euro
 
-Anm. 9: 129,20 Euro
+ab 1.1.2016: 72,50 Euro
 
-Anm. 10: 154,90 Euro
+Anm. 6: ab 1.1.2008: 77,70 Euro
 
-Anm. 11: 193,50 Euro
+ab 1.1.2016: 87,10 Euro
 
-Anm. 12: 257,80 Euro
+Anm. 7: ab 1.1.2008: 103,40 Euro
 
-Anm. 13: 15 454,20 Euro
+ab 1.1.2016: 115,90 Euro
 
-Anm. 14: 7 727,20 Euro)
+Anm. 8: ab 1.1.2008: 116,10 Euro
+
+ab 1.1.2016: 130,10 Euro
+
+Anm. 9: ab 1.1.2008: 129,20 Euro
+
+ab 1.1.2016: 144,80 Euro
+
+Anm. 10: ab 1.1.2008: 154,90 Euro
+
+ab 1.1.2016: 173,50 Euro
+
+Anm. 11: ab 1.1.2008: 193,50 Euro
+
+ab 1.1.2016: 216,80 Euro
+
+Anm. 12: ab 1.1.2008: 257,80 Euro
+
+ab 1.1.2016: 288,80 Euro
+
+Anm. 13: ab 1.1.2008: 15 454,20 Euro
+
+ab 1.1.2016: 17 308,80 Euro
+
+Anm. 14: ab 1.1.2008: 7 727,20 Euro
+
+ab 1.1.2016: 8 654,50 Euro)
 
 ## B
 
@@ -514,37 +590,63 @@ für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte En
 
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 32,50 Euro
 
-Anm. 1: 32,50 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 36,40 Euro
 
-Anm. 2: 48,60 Euro
+Anm. 2: ab 1.1.2008: 48,60 Euro
 
-Anm. 3: 64,70 Euro
+ab 1.1.2016: 54,50 Euro
 
-Anm. 4: 71,40 Euro
+Anm. 3: ab 1.1.2008: 64,70 Euro
 
-Anm. 5: 80,80 Euro
+ab 1.1.2016: 72,50 Euro
 
-Anm. 6: 96,80 Euro
+Anm. 4: ab 1.1.2008: 71,40 Euro
 
-Anm. 7: 129,20 Euro
+ab 1.1.2016: 80,00 Euro
 
-Anm. 8: 145,10 Euro
+Anm. 5: ab 1.1.2008: 80,80 Euro
 
-Anm. 9: 161,30 Euro
+ab 1.1.2016: 90,50 Euro
 
-Anm. 10: 193,50 Euro
+Anm. 6: ab 1.1.2008: 96,80 Euro
 
-Anm. 11: 241,70 Euro
+ab 1.1.2016: 108,50 Euro
 
-Anm. 12: 322,30 Euro
+Anm. 7: ab 1.1.2008: 129,20 Euro
 
-Anm. 13: 19 317,80 Euro
+ab 1.1.2016: 144,80 Euro
 
-Anm. 14: 9 659,00 Euro)
+Anm. 8: ab 1.1.2008: 145,10 Euro
+
+ab 1.1.2016: 162,60 Euro
+
+Anm. 9: ab 1.1.2008: 161,30 Euro
+
+ab 1.1.2016: 180,70 Euro
+
+Anm. 10: ab 1.1.2008: 193,50 Euro
+
+ab 1.1.2016: 216,80 Euro
+
+Anm. 11: ab 1.1.2008: 241,70 Euro
+
+ab 1.1.2016: 270,80 Euro
+
+Anm. 12: ab 1.1.2008: 322,30 Euro
+
+ab 1.1.2016: 361,00 Euro
+
+Anm. 13: ab 1.1.2008: 19 317,80 Euro
+
+ab 1.1.2016: 21 636,00 Euro
+
+Anm. 14: ab 1.1.2008: 9 659,00 Euro
+
+ab 1.1.2016: 10 818,10 Euro)
 
 ## C
 
@@ -618,41 +720,71 @@ Anmerkungen zu Tarifpost 3:
 
 - 5. Bei Verbindung der Anregung auf Einholung einer Vorabentscheidung durch den Gerichtshof der Europäischen Gemeinschaften mit einem Rechtsmittelschriftsatz gebührt, wenn die Anregung eingehend rechtlich begründet ist, eine Erhöhung um 50 vH der auf den Schriftsatz entfallenden Entlohnung.
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 39,00 Euro
 
-Anm. 1: 39,00 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 43,70 Euro
 
-Anm. 2: 58,40 Euro
+Anm. 2: ab 1.1.2008: 58,40 Euro
 
-Anm. 3: 77,70 Euro
+ab 1.1.2016: 65,50 Euro
 
-Anm. 4: 85,50 Euro
+Anm. 3: ab 1.1.2008: 77,70 Euro
 
-Anm. 5: 96,80 Euro
+ab 1.1.2016: 87,10 Euro
 
-Anm. 6: 116,10 Euro
+Anm. 4: ab 1.1.2008: 85,50 Euro
 
-Anm. 7: 154,90 Euro
+ab 1.1.2016: 95,80 Euro
 
-Anm. 8: 174,30 Euro
+Anm. 5: ab 1.1.2008: 96,80 Euro
 
-Anm. 9: 193,50 Euro
+ab 1.1.2016: 108,50 Euro
 
-Anm. 10: 232,20 Euro
+Anm. 6: ab 1.1.2008: 116,10 Euro
 
-Anm. 11: 290,10 Euro
+ab 1.1.2016: 130,10 Euro
 
-Anm. 12: 386,60 Euro
+Anm. 7: ab 1.1.2008: 154,90 Euro
 
-Anm. 13: 23 181,30 Euro
+ab 1.1.2016: 173,50 Euro
 
-Anm. 14: 11 590,70 Euro
+Anm. 8: ab 1.1.2008: 174,30 Euro
 
-Anm. 15: 13,30 Euro
+ab 1.1.2016: 195,30 Euro
 
-Anm. 16: 26,00 Euro)
+Anm. 9: ab 1.1.2008: 193,50 Euro
+
+ab 1.1.2016: 216,80 Euro
+
+Anm. 10: ab 1.1.2008: 232,20 Euro
+
+ab 1.1.2016: 260,10 Euro
+
+Anm. 11: ab 1.1.2008: 290,10 Euro
+
+ab 1.1.2016: 325,00 Euro
+
+Anm. 12: ab 1.1.2008: 386,60 Euro
+
+ab 1.1.2016: 433,00 Euro
+
+Anm. 13: ab 1.1.2008: 23 181,30 Euro
+
+ab 1.1.2016: 25 963,10 Euro
+
+Anm. 14: ab 1.1.2008: 11 590,70 Euro
+
+ab 1.1.2016: 12 981,60 Euro
+
+Anm. 15: ab 1.1.2008: 13,30 Euro
+
+ab 1.1.2016: 14,90 Euro
+
+Anm. 16: ab 1.1.2008: 26,00 Euro
+
+ab 1.1.2016: 29,20 Euro)
 
 ### Tarifpost 4
 
@@ -696,11 +828,11 @@ für die erste halbe Stunde das Eineinhalbfache der für Anklagen (Anträge nach
 
 II.) für die Vertretung von Privatbeteiligten:
 
-  - a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
+- a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
 
 die Hälfte der im Abschnitt I Z 1 lit. a und Z 3 bis 6 festgesetzten Entlohnung;
 
-  - b) bei anderen Vergehen und bei Verbrechen:
+- b) bei anderen Vergehen und bei Verbrechen:
 
 die Hälfte der im Abschnitt 1 Z 1 lit. b und Z 3 bis 6 festgesetzten Entlohnung;
 
@@ -714,19 +846,27 @@ Anmerkungen zu Tarifpost 4:
 
 - 3. Wird ein wegen eines Verbrechens oder eines nicht in die Zuständigkeit der Bezirksgerichte fallenden Vergehens Angeklagter nur eines Vergehens, das in die Zuständigkeit der Bezirksgerichte fällt, für schuldig erkannt, so gebührt im Kostenersatzverfahren nur eine Entlohnung nach Abschnitt I Z 1 lit. a dieser Tarifpost.
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 137,30 Euro
 
-Anm. 1: 137,30 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 153,80 Euro
 
-Anm. 2: 228,80 Euro
+Anm. 2: ab 1.1.2008: 228,80 Euro
 
-Anm. 3: 6,70 Euro
+ab 1.1.2016: 256,30 Euro
 
-Anm. 4: 13,30 Euro
+Anm. 3: ab 1.1.2008: 6,70 Euro
 
-Anm. 5: 26,00 Euro)
+ab 1.1.2016: 7,60 Euro
+
+Anm. 4: ab 1.1.2008: 13,30 Euro
+
+ab 1.1.2016: 14,90 Euro
+
+Anm. 5: ab 1.1.2008: 26,00 Euro
+
+ab 1.1.2016: 29,20 Euro)
 
 ### Tarifpost 5
 
@@ -748,29 +888,43 @@ bis einschließlich 70 Euro 2,70 Euro, (Anm. 1)
 
 über 2 910 Euro
 
-für je angefangene weitere 1 450 Euro um 2,10Euro (Anm. 7)mehr,
+für je angefangene weitere 1 450 Euro um 2,10 Euro (Anm. 7) mehr,
 
 jedoch nie mehr als 69,60 Euro. (Anm. 8)
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 3,10 Euro
 
-Anm. 1: 3,10 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
 
-Anm. 2: 4,10 Euro
+Anm. 2: ab 1.1.2008: 4,10 Euro
 
-Anm. 3: 4,60 Euro
+ab 1.1.2016: 4,60 Euro
 
-Anm. 4: 5,50 Euro
+Anm. 3: ab 1.1.2008: 4,60 Euro
 
-Anm. 5: 6,70 Euro
+ab 1.1.2016: 5,20 Euro
 
-Anm. 6: 8,00 Euro
+Anm. 4: ab 1.1.2008: 5,50 Euro
 
-Anm. 7: 2,40 Euro
+ab 1.1.2016: 6,20 Euro
 
-Anm. 8: 77,70 Euro)
+Anm. 5: ab 1.1.2008: 6,70 Euro
+
+ab 1.1.2016: 7,60 Euro
+
+Anm. 6: ab 1.1.2008: 8,00 Euro
+
+ab 1.1.2016: 9,00 Euro
+
+Anm. 7: ab 1.1.2008: 2,40 Euro
+
+ab 1.1.2016: 2,70 Euro
+
+Anm. 8: ab 1.1.2008: 77,70 Euro
+
+ab 1.1.2016: 87,10 Euro)
 
 ### Tarifpost 6
 
@@ -782,9 +936,11 @@ Anmerkung zu den Tarifposten 5 und 6:
 
 Als Entlohnung für die Information aus den Akten oder mit der Partei gebührt überdies die Hälfte der Entlohnung nach diesen Tarifposten.
 
-(_____________
+(___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 154,90 Euro)
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 154,90 Euro
+
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro)
 
 ### Tarifpost 7
 
@@ -794,13 +950,15 @@ Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 154,90 Euro)
 
 (3) Nach Abs. 1 letzter Satz sind auch solche außerhalb der Kanzlei verrichteten Geschäfte zu entlohnen, die unter keine andere Tarifpost fallen und regelmäßig durch einen Rechtsanwalt oder durch einen Rechtsanwaltsanwärter vorgenommen werden, z. B. Aktenstudium bei Behörden, Kommissionen zum Referenten, Vornahme eines außergerichtlichen Augenscheins zu Informationszwecken u. dgl.
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 154,90 Euro
 
-Anm. 1: 154,90 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro
 
-Anm. 2: 309,50 Euro)
+Anm. 2: ab 1.1.2008: 309,50 Euro
+
+ab 1.1.2016: 346,70 Euro)
 
 ### Tarifpost 8
 
@@ -838,27 +996,43 @@ Anmerkung zu Tarifpost 8:
 
 Sehr kurze Mitteilungen im Fernsprechwege, mit Ausschluß von Rechtsbelehrungen, sind nach Tarifpost 5 zu entlohnen.
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 10,90 Euro
 
-Anm. 1: 10,90 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 12,30 Euro
 
-Anm. 2: 15,90 Euro
+Anm. 2: ab 1.1.2008: 15,90 Euro
 
-Anm. 3: 21,10 Euro
+ab 1.1.2016: 17,90 Euro
 
-Anm. 4: 26,00 Euro
+Anm. 3: ab 1.1.2008: 21,10 Euro
 
-Anm. 5: 39,00 Euro
+ab 1.1.2016: 23,70 Euro
 
-Anm. 6: 8,20 Euro
+Anm. 4: ab 1.1.2008: 26,00 Euro
 
-Anm. 7: 4,30 Euro
+ab 1.1.2016: 29,20 Euro
 
-Anm. 8: 515,50 Euro
+Anm. 5: ab 1.1.2008: 39,00 Euro
 
-Anm. 9: 206,30 Euro)
+ab 1.1.2016: 43,70 Euro
+
+Anm. 6: ab 1.1.2008: 8,20 Euro
+
+ab 1.1.2016: 9,20 Euro
+
+Anm. 7: ab 1.1.2008: 4,30 Euro
+
+ab 1.1.2016: 4,90 Euro
+
+Anm. 8: ab 1.1.2008: 515,50 Euro
+
+ab 1.1.2016: 577,40 Euro
+
+Anm. 9: ab 1.1.2008: 206,30 Euro
+
+ab 1.1.2016: 231,10 Euro)
 
 ### Tarifpost 9
 
@@ -884,10 +1058,12 @@ Anmerkungen zu Tarifpost 9:
 
 - 2. Bei Benützung eines eigenen Kraftfahrzeuges (Wagens) gebührt die gleiche Vergütung wie nach Z 1 dieser Tarifpost.
 
-(_____________
+(___________
 
-gemäß BGBl. II Nr. 379/2007 ab 1.1.2008:
+Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 13,30 Euro
 
-Anm. 1: 13,30 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
 
-Anm. 2: 25,10 Euro)
+Anm. 2: ab 1.1.2008: 25,10 Euro
+
+ab 1.1.2016: 28,20 Euro)
