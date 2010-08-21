@@ -1,6 +1,6 @@
 ### Anhang V
 
-V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§2 Abs.2 Suchtmittelgesetz):
+### V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):
 
 N-Äthyl MDA
 
@@ -62,15 +62,13 @@ TMA
 
 die Isomere der unter V.1. angeführten Suchtgifte
 
-die Ester, Äther und Molekülverbindungen der unter V.1. angeführten
-
-Suchtgifte
+die Ester, Äther und Molekülverbindungen der unter V.1. angeführten Suchtgifte
 
 die Salze der unter V.1. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 
 sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
 
-V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§2 Abs.3 Suchtmittelgesetz):
+### V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
 
 2C-I
 
@@ -84,6 +82,8 @@ MBDB
 
 MDE
 
+4-Methyl-Methcathinon
+
 4-MTA
 
 PMMA
@@ -94,9 +94,7 @@ THCA
 
 die Isomere der unter V.2. angeführten Suchtgifte
 
-die Ester, Äther und Molekülverbindungen der unter V.2. angeführten
-
-Suchtgifte
+die Ester, Äther und Molekülverbindungen der unter V.2. angeführten Suchtgifte
 
 die Salze der unter V.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 
