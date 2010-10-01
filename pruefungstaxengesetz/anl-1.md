@@ -1,4 +1,4 @@
-### Anlage I
+### Anlage 1
 
 | I. | Allgemein bildende und berufsbildende Pflichtschulen |
 
@@ -252,7 +252,7 @@
 
 | für den mündlichen Teil (für das Prüfungsgebiet "Schwerpunktfach") ……………..….. | 7,0 |
 
-| Schriftführer ………………………………………………………………………..…… | 2,1 |
+| Schriftführer | 2,1 |
 
 | 2. Vorprüfung (§§ 34 ff. SchUG): |
 
@@ -560,6 +560,6 @@
 
 | Schriftführer ………………………………………….…………………….…………… | 1,1 |
 
-| VI. | Pädagogische Hochschulen: |
+| VI. | VI. Pädagogische Hochschulen: |
 
-| Das Rektorat einer Pädagogischen Hochschule gemäß § 1 Abs. 1 und § 4 Abs. 1 Z 1 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, kann im Einvernehmen mit dem zuständigen Dienststellenausschuss im Rahmen eines zur Verfügung stehenden Betrages Lehrern an der Pädagogischen Hochschule für die Begutachtung der Bachelorarbeit sowie Lehrern an der Pädagogischen Hochschule, die im Studienjahr 2009/2010 besondere Leistungen im Rahmen der Prüfungstätigkeit im Bereich eines Studienganges gemäß § 38 des Hochschulgesetzes 2005 erbracht haben, eine jederzeit widerrufbare besondere Prüfungsprämie gewähren. Der zuständige Bundesminister gemäß § 7 stellt für die Gewährung der besonderen Prüfungsprämien für das Studienjahr 2009/2010 für jeden für das betreffende Studienjahr im Bereich eines Studienganges inskribierten Studierenden einen der Anwendung des § 5 nicht zu unterziehenden Betrag von 110 Euro zur Verfügung. |
+| Das Rektorat einer Pädagogischen Hochschule gemäß § 1 Abs. 1 und § 4 Abs. 1 Z 1 sowie die Studiengangsleitung eines privaten Studienganges gemäß § 4 Abs. 1 Z 2 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, können im Einvernehmen mit dem zuständigen Dienststellenausschuss im Rahmen eines zur Verfügung stehenden Betrages Lehrerinnen und Lehrern an der Pädagogischen Hochschule für die Begutachtung der Bachelorarbeit sowie Lehrerinnen und Lehrern an der Pädagogischen Hochschule, die im Studienjahr 2010/2011 besondere Leistungen im Rahmen der Prüfungstätigkeit im Bereich eines Studienganges gemäß § 38 des Hochschulgesetzes 2005 erbracht haben, eine besondere Prüfungsprämie gewähren. Die zuständige Bundesministerin gemäß § 7 stellt für die Gewährung der besonderen Prüfungsprämien für das Studienjahr 2010/2011 für jeden für das betreffende Studienjahr im Bereich eines Studienganges inskribierten Studierenden einen der Anwendung des § 5 nicht zu unterziehenden Betrag von 110 Euro zur Verfügung. |
