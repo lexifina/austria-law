@@ -1,6 +1,6 @@
 ### Anlage 2
 
-### (§§1 Abs.6 und 3 Z1)
+### (§§ 1 Abs. 6 und 3 Z 1)
 
 ## Bezeichnung der textilen Rohstoffe
 
@@ -194,4 +194,8 @@ für Fasern, die durch die Interaktion von zwei oder mehreren chemisch verschied
 
 - 40. „Elastolefin“
 
-für Fasern aus mindestens 95 Gewichtsprozent Makromolekülen, zum Teil quervernetzt, zusammengesetzt aus Ethylen und wenigstens einem anderen Olefin, und die, unter Einwirkung einer Zugkraft um die anderthalbfache ursprüngliche Länge gedehnt, nach Entlastung sofort wieder nahezu in ihre Ausgangslage zurückkehren.
+für Fasern aus mindestens 95 Gewichtsprozent Makromolekülen, zum Teil quervernetzt, zusammengesetzt aus Ethylen und wenigstens einem anderen Olefin, und die, unter Einwirkung einer Zugkraft um die anderthalbfache ursprüngliche Länge gedehnt, nach Entlastung sofort wieder nahezu in ihre Ausgangslage zurückkehren
+
+- 41. „Melamin“
+
+für Fasern, die zu mindestens 85 Gewichtsprozent aus vernetzten Makromolekülen aus Melaminderivaten bestehen.
