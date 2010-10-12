@@ -1,4 +1,4 @@
-### Anlage 1
+### Anhang 1
 
 | Codes | Anlagenname | Kostenlose Zuteilung 2008 – 2012 |
 
@@ -476,6 +476,10 @@
 
 | IMS200 | Energie-Contracting Steyr | 120.255 |
 
-________________________________
+| Anlagen gemäß § 4a („Opt-in“) | 719 940 |
+
+| ICH227 | Borealis Agrolinz Melamine Salpetersäureanlage | 719 940 |
+
+___________________
 
 1 Zuteilung nach Antrag aus Reserve gemäß § 6
