@@ -202,13 +202,7 @@
 
 | ALTLAST N12: Kapellerfeld |
 
-| Bezirk: | Wien-Umgebung |
-
-| Gemeinde: | Gerasdorf bei Wien |
-
-| Katastralgemeinde: | Gerasdorf (1708) |
-
-| Grundstücksnummern: | 2781/1, 2781/2, 2819/1, 2819/2, 2844/1, 2844/2, 2905/1, 2905/2, 2921/2, 2921/3, 2935/1, 2935/2, 2944/1, 2944/2, 2944/3, 2944/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Wien-Umgebung Gerasdorf bei Wien Gerasdorf (1708) 2781/2, 2819/2, 2844/2, 2905/2, 2921/3, 2935/2, 2944/3, 2944/4 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -217,6 +211,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
+
+*) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2781/1, 2819/1, 2844/1, 2905/1, 2921/2. 2935/1, 2944/1 und 2944/2 wurden gestrichen.
 
 | ALTLAST N13: Gipsdeponie Jungbunzlauer |
 
@@ -566,7 +562,7 @@
 
 | ALTLAST N33: Werft Korneuburg |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Korneuburg Korneuburg (11006) 533/17, 533/49, 533/57, 533/62, 533/63, 533/64, 533/65, 533/66, 533/67, 533/68, 533/69, 533/70, 533/71, 533/72, 533/73, 533/74, 533/75, 533/76, 533/77, .768, .769, 916/1, 916/2, 917, 1264/1, 1264/2, 1334/2, 1334/4, 1334/5, 1334/6 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Korneuburg Korneuburg Korneuburg (11006) 533/17, 533/49, 533/57, 533/62, 533/63, 533/64, 533/65, 533/66, 533/67, 533/68, 533/69, 533/70, 533/71, 533/72, 533/73, 533/74, 533/75, 533/76, 533/77, 533/78, 533/79, .768, .769, 915/1, 916/1, 916/2, 917, 1264/1, 1264/2, 1334/2, 1334/4, 1334/5, 1334/6 |
 
 | Art der Altlast: | Altstandort |
 
@@ -575,6 +571,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
+
+*) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 533/78, 533/79 und 915/1 wurden ergänzt.
 
 | ALTLAST N34: Neunkirchner Schraubenwerke |
 

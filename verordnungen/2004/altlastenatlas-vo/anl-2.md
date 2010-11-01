@@ -487,3 +487,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+
+| ALTLAST K28: Jungfer Akkumulatorenfabrik |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt-Land Feistritz im Rosental Feistritz im Rosental (72001) .49/1, .49/2, .51/1, .51/2, .53, .56, .57, 514/1, 517/1, 518/1, 518/2, 518/3, 521/1, 525/1, 527, 549/30, 733 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.11.2010 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2010 |
