@@ -4,7 +4,7 @@
 
 | ABSTIMMUNGSVERZEICHNIS |
 
-| für die am ______________________________ stattfindende Wahl der Vertrauensperson der Zivildienstleistenden und dessen Stellvertreter |
+| für die am ___________________________ stattfindende Wahl der Vertrauensperson der Zivildienstleistenden und dessen Stellvertreter |
 
 Wahlbereich (Einrichtung bzw. Einsatzstelle):
 
@@ -12,4 +12,4 @@ Einrichtung:
 
 Rechtsträger:
 
-| Laufende Nr. | Familien- und Vorname | Nr. in der Wählerliste |
+| Laufende Nr. | Familien- oder Nachname und Vorname | Nr. in der Wählerliste |
