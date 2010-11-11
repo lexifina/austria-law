@@ -1,6 +1,6 @@
 ### Anhang
 
-| 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl.II Nr.374/1997: |
+| 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
 
 | Substanz: | Mengen in Gramm: |
 
@@ -115,6 +115,8 @@
 | Levomoramid | 10,0 |
 
 | Levophenacylmorphan | 1,2 |
+
+| Levo-(R(-)) Methadon (Polamidon) | 5,0 |
 
 | Levorphanol | 1,2 |
 
@@ -333,6 +335,8 @@
 | Methcathinon | 4,0 |
 
 | 4-Methylaminorex | 10,0 |
+
+| 4-Methyl-Methcathinon | 60,0 |
 
 | MMDA | 30,0 |
 
