@@ -1,213 +1,99 @@
-ANLAGE
+### ANLAGE 1
 
-BESONDERE VORSCHRIFTEN FÜR FRUCHTNEKTAR
+### BESONDERE VORSCHRIFTEN FÜR FRUCHTNEKTAR
 
-____________________________________________________________________
+| Fruchtnektar aus | Mindestgehalt an Fruchtsaft und/oder Fruchtmark (in % des fertigen Erzeugnisses |
 
-Mindestgehalt an
+| I. Früchten mit saurem Saft, die zum unmittelbaren Genuss nicht geeignet sind: |
 
-Fruchtsaft
+| Passionsfrucht | 25 |
 
-und/oder
+| Quito-Orangen | 25 |
 
-Fruchtnektar aus Fruchtmark (in%
+| schwarze Johannisbeeren/Ribiseln | 25 |
 
-des fertigen
+| weiße Johannisbeeren/Ribiseln | 25 |
 
-Erzeugnisses
+| rote Johannisbeeren/Ribiseln | 25 |
 
-____________________________________________________________________
+| Stachelbeeren | 30 |
 
-I. Früchten mit saurem Saft, die zum unmittelbaren Genuss nicht
+| Sanddorn | 25 |
 
-geeignet sind:
+| Schlehen | 30 |
 
-____________________________________________________________________
+| Pflaumen | 30 |
 
-Passionsfrucht 25
+| Zwetschgen | 30 |
 
-____________________________________________________________________
+| Ebereschen | 30 |
 
-Quito-Orangen 25
+| Hagebutten | 40 |
 
-____________________________________________________________________
+| Sauerkirschen/Weichseln | 35 |
 
-schwarze Johannisbeeren/Ribiseln 25
+| andere Kirschen | 40 |
 
-____________________________________________________________________
+| Heidelbeeren | 40 |
 
-weiße Johannisbeeren/Ribiseln 25
+| Holunderbeeren | 50 |
 
-____________________________________________________________________
+| Himbeeren | 40 |
 
-rote Johannisbeeren/Ribiseln 25
+| Aprikosen/Marillen | 40 |
 
-____________________________________________________________________
+| Erdbeeren | 40 |
 
-Stachelbeeren 30
+| Brombeeren | 40 |
 
-____________________________________________________________________
+| Preiselbeeren | 30 |
 
-Sanddorn 25
+| Quitten | 50 |
 
-____________________________________________________________________
+| Zitronen und Limetten | 25 |
 
-Schlehen 30
+| andere Früchte dieser Kategorie | 25 |
 
-____________________________________________________________________
+| II. säurearmen oder sehr aromatischen Früchten oder Früchten, die viel Fruchtfleisch enthalten, und die zum unmittelbaren Genuss nicht geeignet sind: |
 
-Pflaumen 30
+| Mangos | 25 |
 
-____________________________________________________________________
+| Bananen | 25 |
 
-Zwetschgen 30
+| Guaven | 25 |
 
-____________________________________________________________________
+| Papayas | 25 |
 
-Ebereschen 30
+| Litschis | 25 |
 
-____________________________________________________________________
+| Acerolas | 25 |
 
-Hagebutten 40
+| Stachelannonen | 25 |
 
-____________________________________________________________________
+| Netzannonen | 25 |
 
-Sauerkirschen/Weichseln 35
+| Cherimoyas | 25 |
 
-____________________________________________________________________
+| Granatäpfel | 25 |
 
-andere Kirschen 40
+| Kaschuäpfel | 25 |
 
-____________________________________________________________________
+| Mombinpflaumen | 25 |
 
-Heidelbeeren 40
+| Imbus | 25 |
 
-____________________________________________________________________
+| andere Früchte dieser Kategorie | 25 |
 
-Holunderbeeren 50
+| III. Früchten mit zum unmittelbaren Genuss geeignetem Saft: |
 
-____________________________________________________________________
+| Äpfel | 50 |
 
-Himbeeren 40
+| Birnen | 50 |
 
-____________________________________________________________________
+| Pfirsiche | 50 |
 
-Aprikosen/Marillen 40
+| Zitrusfrüchte, außer Zitronen und Limetten | 50 |
 
-____________________________________________________________________
+| Ananas | 50 |
 
-Erdbeeren 40
-
-____________________________________________________________________
-
-Brombeeren 40
-
-____________________________________________________________________
-
-Preiselbeeren 30
-
-____________________________________________________________________
-
-Quitten 50
-
-____________________________________________________________________
-
-Zitronen und Limetten 25
-
-____________________________________________________________________
-
-andere Früchte dieser Kategorie 25
-
-____________________________________________________________________
-
-II. säurearmen oder sehr aromatischen Früchten oder Früchten, die
-
-viel Fruchtfleisch enthalten, und die zum unmittelbaren Genuss nicht
-
-geeignet sind:
-
-____________________________________________________________________
-
-Mangos 25
-
-____________________________________________________________________
-
-Bananen 25
-
-____________________________________________________________________
-
-Guaven 25
-
-____________________________________________________________________
-
-Papayas 25
-
-____________________________________________________________________
-
-Litschis 25
-
-____________________________________________________________________
-
-Acerolas 25
-
-____________________________________________________________________
-
-Stachelannonen 25
-
-____________________________________________________________________
-
-Netzannonen 25
-
-____________________________________________________________________
-
-Cherimoyas 25
-
-____________________________________________________________________
-
-Granatäpfel 25
-
-____________________________________________________________________
-
-Kaschuäpfel 25
-
-____________________________________________________________________
-
-Mombinpflaumen 25
-
-____________________________________________________________________
-
-Imbus 25
-
-____________________________________________________________________
-
-andere Früchte dieser Kategorie 25
-
-____________________________________________________________________
-
-III. Früchten mit zum unmittelbaren Genuss geeignetem Saft:
-
-____________________________________________________________________
-
-Äpfel 50
-
-____________________________________________________________________
-
-Birnen 50
-
-____________________________________________________________________
-
-Pfirsiche 50
-
-____________________________________________________________________
-
-Zitrusfrüchte, außer Zitronen und Limetten 50
-
-____________________________________________________________________
-
-Ananas 50
-
-____________________________________________________________________
-
-andere Früchte dieser Kategorie 50
-
-____________________________________________________________________
+| andere Früchte dieser Kategorie | 50 |
