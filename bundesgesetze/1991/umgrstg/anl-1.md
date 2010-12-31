@@ -69,3 +69,5 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 15. § 18 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2007 ist erstmals auf Zuwendungen nach dem 31. Dezember 2007 anzuwenden.
 
 - 16. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2010 ist erstmals auf Umgründungen anzuwenden, die nach dem 30. Juni 2010 beschlossen werden.
+
+- 17. § 9 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist erstmals auf Umwandlungen anzuwenden, die nach dem 31. Dezember 2010 beschlossen werden.
