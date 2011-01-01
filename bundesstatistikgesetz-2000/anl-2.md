@@ -22,7 +22,7 @@
 
 | Baupreisindex für Hoch- und Tiefbau | vierteljährlich |
 
-| Begutachtung §57a Kraftfahrgesetz | jährlich |
+| Begutachtung gemäß § 57a Kraftfahrgesetz 1967 | jährlich bis 2012 |
 
 | Bestand und Zulassung von Kraftfahrzeugen | monatlich |
 
@@ -62,17 +62,19 @@
 
 | Europäischer Arbeitskostenindex (LCI) | vierteljährlich |
 
-| Forschung- und Entwicklungsstatistik (FE) | im Unternehmenssektor |
+| Forschung- und Entwicklungsstatistik (FE)im Unternehmenssektor |
 
 | (Firmeneigener Bereich) | 2-Jahres-Zyklus |
 
-| Forschung- und- Entwicklungsstatistik (FE) | - in allen volkswirtschaftlichen Sektoren (mit Ausnahme des Unternehmenssektors, firmeneigener Bereich) | 2-Jahres-Zyklus |
+| Forschung- und- Entwicklungsstatistik (FE) in allen volkswirtschaftlichen Sektoren |
+
+| (mit Ausnahme des Unternehmens-sektors, firmeneigener Bereich) | 2-Jahres-Zyklus |
 
 | Forschung- und Entwicklungsstatistik (FE) | -Jahresauswertungen | jährlich |
 
 | Futtermittelbilanzen | jährlich |
 
-| Gebarungsstatistik - öffentlichen Sektor | jährlich |
+| Gebarungsstatistik öffentlichen Sektor | jährlich |
 
 | Gebäude- und Wohnbaustatistik | vierteljährlich |
 
@@ -118,7 +120,7 @@
 
 | Luftverkehrsstatistik | monatlich |
 
-| Milcherzeugung und -verwendung | monatlich |
+| Milcherzeugung und verwendung | monatlich |
 
 | Mikrozensus: | Grundprogramm | vierteljährlich |
 
@@ -138,17 +140,21 @@
 
 | Register: |
 
-| Unternehmensregister | laufend |
+| Unternehmensregister (§ 25) | Errichtung |
+
+| Register der statistischen Einheiten (§ 25a) | laufend |
 
 | INTRASTAT Unternehmensregister | laufend |
 
-| Gebäuderegister | laufend |
+| Gebäude- und Wohnungsregister | laufend |
 
 | Land- und forstwirtschaftliches Register | laufend |
 
-| Bildungsstandregister | laufend |
+| Informationsverpflichtungsdatenbank gemäß § 6 USPG | Errichtung |
 
-| Registerzählung - Großzählung 2011 (Vorbereitung und Probezählung) | laufend |
+| Volks-, Arbeitsstätten-, Gebäude- und Wohnungszählung 2011 | Durchführung |
+
+| Volks-, Arbeitsstätten-, Gebäude- und Wohnungszählung 2021 (Vorbereitung) | laufend |
 
 | Rinderzählung (Stichprobe) | halbjährlich |
 
