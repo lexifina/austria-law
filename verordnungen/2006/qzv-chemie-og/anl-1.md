@@ -1,325 +1,177 @@
 ### Anlage A
 
-Umweltqualitätsnormen zur Beschreibung des guten chemischen Zustands
+## Umweltqualitätsnormen zur Beschreibung des guten chemischen Zustands für unionsrechtlich geregelte Schadstoffe gemäß § 4 Abs. 1
 
-für gemeinschaftsrechtlich geregelte Schadstoffe gemäß §4 Abs.1
+## Tabelle A.1: Umweltqualitätsnormen für synthetische Schadstoffe
 
-Die in der nachstehenden Tabelle angegebenen Umweltqualitätsnormen beziehen sich auf die unfiltrierte Gesamtprobe, ausgenommen jene Parameter, für die in Spalte 5 (Anmerkungen) ausdrücklich angegeben ist, dass sich die Umweltqualitätsnorm auf die filtrierte Probe bezieht.
+| Nr. | Parameter | CAS.Nr. 1) | JD-UQN 2) (μg/l) | ZHK-UQN 3) (μg/l) | Fuß-note |
 
-Tabelle A.1: Umweltqualitätsnormen für synthetische Schadstoffe
+| 1 | Alachlor | 15972-60-8 | 0,3 | 0,7 |
 
-(einschließlich Cadmium und Quecksilber)
+| 2 | Aldrin | 309-00-2 | Σ 0,01 | n. a. | 4) |
 
-____________________________________________________________________
+| 3 | Anthracen | 120-12-7 | 0,1 | 0,4 |
 
-Umwelt-
+| 4 | Atrazin | 1912-24-9 | 0,6 | 2,0 |
 
-Nummer Parameter CAS. Nr. qualitäts- Anmerkungen
+| 5 | Benzol | 71-43-2 | 10 | 50 |
 
-norm
+| 6 | Bromierte Diphenylether | 32534-81-9 | 0,0005 | n. a. | 5) |
 
-(myg/l)
+| 7 | C10-13 Chloralkane | 85535-84-8 | 0,4 | 1,4 |
 
-____________________________________________________________________
+| 8 | Chlorfenvinphos | 470-90-6 | 0,1 | 0,3 |
 
-1 Alachlor 15972-60-8 3
+| 9 | Chlorpyrifos | 2921-88-2 | 0,03 | 0,1 |
 
-____________________________________________________________________
+| 10 | p,p´-DDT | 50-29-3 | 0,01 | n. a. | 6) |
 
-2 Aldrin 309-00-2 0,01
+| 11 | DDT insgesamt | 0,025 | n. a. | 7) |
 
-____________________________________________________________________
+| 12 | 1,2-Dichlorethan | 107-06-2 | 10 | n. a. |
 
-3 Anthracen 120-12-7 0,2
+| 13 | Dichlormethan | 75-09-2 | 20 | n. a. |
 
-____________________________________________________________________
+| 14 | Dieldrin | 60-57-1 | Σ 0,01 | n. a. | 4) |
 
-4 Atrazin 1912-24-9 1
+| 15 | Di-(2-ethyl-hexyl)phthalat (DEHP) | 117-81-7 | 1,3 | n. a. |
 
-____________________________________________________________________
+| 16 | Diuron | 330-54-1 | 0,2 | 1,8 |
 
-5 Benzol 71-43-2 80
+| 17 | Endosulfan | 115-29-7 | 0,005 | 0,01 | 8) |
 
-____________________________________________________________________
+| 18 | Endrin | 72-20-7 | Σ 0,01 | n. a. | 4) |
 
-6 Bromierte 32534-81-9 0,5 Die Umwelt-
+| 19 | Fluoranthen | 206-44-0 | 0,1 | 1 |
 
-Diphenylether qualitätsnorm
+| 20 | Hexachlorbenzol | 118-74-1 | 0,01 | 0,05 | 9) |
 
-bezieht sich auf
+| 21 | Hexachlorbutadien | 87-68-3 | 0,1 | 0,6 | 9) |
 
-die technische
+| 22 | Hexachlorcyclohexan | 608-73-1 | 0,02 | 0,04 | 10) |
 
-Mischung des
+| 23 | Isodrin | 465-73-6 | Σ 0,01 | n. a. | 4) |
 
-Pentabromdiphenyl-
+| 24 | Isoproturon | 34123-59-6 | 0,3 | 1,0 |
 
-ethers *1)
+| 25 | Naphthalin | 91-20-3 | 2,4 | n. a. |
 
-____________________________________________________________________
+| 26 | Nonylphenol (4-Nonylphenol) | 104-40-5 | 0,3 | 2,0 |
 
-7 Cadmium 1
+| 27 | Octylphenol ((4-(1,1’,3,3’-Tetra-methylbutyl)phenol)) | 140-66-9 | 0,1 | n. a. |
 
-____________________________________________________________________
+| 28 | Pentachlorbenzol | 608-93-5 | 0,007 | n. a. |
 
-8 Chlorfen- 470-90-6 0,1
+| 29 | Pentachlorphenol | 87-86-5 | 0,4 | 1 |
 
-vinphos
+| Polyzyklische aromatische Kohlenwasserstoffe (PAK) | 11) |
 
-____________________________________________________________________
+| 30 | Benzo(a)pyren | 50-32-8 | 0,05 | 0,1 |
 
-9 Chlorpyrifos 2921-88-2 0,03
+| 31 | Benzo(b)fluoranthen | 205-99-2 | Σ 0,03 | n. a. | 12) |
 
-____________________________________________________________________
+| 32 | Benzo(k)fluoranthen | 207-08-9 | Σ 0,03 | n. a. | 12) |
 
-10 p,p´-DDT 50-29-3 0,01 Der Wert gilt für
+| 33 | Benzo(g,h,i)-perylen | 191-24-2 | Σ 0,002 | n. a. | 13) |
 
-das Isomere
+| 34 | Indeno(1,2,3-c,d)pyren | 193-39-5 | Σ 0,002 | n. a. | 13) |
 
-p,p´-DDT (1,1,1-
+| 35 | Simazin | 122-34-9 | 1 | 4 |
 
-Trichlor-2,2-
+| 36 | Tetrachlorethen | 127-18-4 | 10 | n. a. |
 
-bis(4-chlorphenyl)
+| 37 | Tetrachlormethan | 56-23-5 | 12 | n. a. |
 
-ethan
+| 38 | Tributylzinnverbindungen (Tributylzinn-Kation) | 36643-28-4 | 0,0002 | 0,0015 |
 
-____________________________________________________________________
+| 39 | Trichlorbenzole | 12002-48-1 | 0,4 | n. a. | 14) |
 
-11 DDT 0,025 Die Umweltquali-
+| 40 | Trichlorethen | 79-01-6 | 10 | n. a. |
 
-tätsnorm bezieht
+| 41 | Trichlormethan | 67-66-3 | 2,5 | n. a. |
 
-sich auf die Summe
+| 42 | Trifluralin | 1582-09-8 | 0,03 | n. a. |
 
-der Verbindungen
+n. a. nicht anwendbar
 
-p,p´-DDT,
+- 1) CAS: Chemical Abstracts Service
 
-o,p´-DDT,
+- 2) Sofern nicht anders angegeben, gilt die JD-UQN für die Gesamtkonzentration aller Einzelstoffe, Isomere oder Kongenere und bezieht sich auf die unfiltrierte Wasserprobe.
 
-p,p´-DDE und
+- 3) Sofern nicht anders angegeben, gilt die ZHK-UQN für die Gesamtkonzentration aller Isomere und bezieht sich auf die unfiltrierte Wasserprobe. Ist für die ZHK-UQN „nicht anwendbar“ angegeben, so gelten die JD-UQN-Werte auch bei kurzfristigen Verschmutzungsspitzenwerten bei kontinuierlicher Einleitung als ausreichendes Schutzniveau, da sie deutlich niedriger sind als die auf der Grundlage der akuten Toxizität gewonnenen Werte.
 
-p,p´-DDD
+- 4) Die Umweltqualitätsnorm bezieht sich auf die Summe der Cyclodien-Pestizide Aldrin, Dieldrin, Endrin und Isodrin.
 
-____________________________________________________________________
+- 5) Die Umweltqualitätsnorm bezieht sich auf die technische Mischung des Pentabromdiphenylethers. Die Umweltqualitätsnorm bezieht sich auf die Summe der 6 Kongenere:
 
-12 1,2-Dichlo- 107-06-2 10
+2,4,4´-Tribromdiphenylether (PBDE-28)
 
-rethan
+2,2´,4,4´-Tetrabromdiphenylether (PBDE-47)
 
-____________________________________________________________________
+2,2´,4,4´,5-Pentabromdiphenylether (PBDE-99)
 
-13 Dichlormethan 75-09-2 20
+2,2´,4,4´,6-Pentabromdiphenylether (PBDE-100)
 
-____________________________________________________________________
+2,2´,4,4´5,5´-Hexabromdiphenylether (PBDE-153)
 
-14 Dieldrin 60-57-1 0,01
+2,2´,4,4´5,6´-Hexabromdiphenylether (PBDE-154)
 
-____________________________________________________________________
+- 6) Der Wert gilt für das Isomer p,p´-DDT (1,1,1-Trichlor-2,2-bis(4-chlorphenyl)ethan.
 
-15 Di-(2-ethyl- 117-81-7 8
+- 7) Die Umweltqualitätsnorm für „DDT insgesamt“ bezieht sich auf die Summe der Isomere und Metaboliten des DDT:
 
-hexyl)phthalat
+1,1,1-Trichlor-2,2-bis-(p-chlorphenyl)ethan (p,p´-DDT, CAS-Nr. 50-29-3; EU-Nr. 200-024-3)
 
-(DEHP)
+1,1,1-Trichlor-2-(o-chlorphenyl)-2-(p-chlorphenyl)ethan (o,p´-DDT, CAS-Nr. 789-02-6; EU-Nr. 212-332-5)
 
-____________________________________________________________________
+1,1-Dichlor-2,2-bis-(p-chlorphenyl)ethylen (p,p´-DDE, CAS-Nr. 72-55-9; EU-Nr. 200-784-6)
 
-16 Diuron 330-54-1 0,2
+1,1-Dichlor-2,2-bis-(p-chlorphenyl)ethan (p,p´-DDD, CAS-Nr. 72-54-8; EU-Nr. 200-783-0)
 
-____________________________________________________________________
+- 8) Die Umweltqualitätsnorm bezieht sich auf die Summe der Isomere α-Endosulfan und βEndosulfan.
 
-17 Endosulfan 115-29-7 0,005 Die Umweltquali-
+- 9) Zur Berücksichtigung von indirekten Wirkungen und Sekundärvergiftung wird ergänzend zur Umweltqualitätsnorm für Oberflächengewässer ein Wert für Biota von 10 μg/kg für Hexachlorbenzol und 55 μg/kg für Hexachlorbutadien angegeben.
 
-tätsnorm bezieht
+- 10) Die Umweltqualitätsnorm bezieht sich auf die Summe der Isomere α-HCH, β-HCH, γ-HCH und δ-HCH.
 
-sich auf die Summe
+- 11) Bei der Gruppe der polyzyklischen aromatischen Kohlenwasserstoffe (PAK) gilt jede Umweltqualitätsnorm, d.h. die Umweltqualitätsnorm für Benzo(a)pyren, die Umweltqualiätsnorm für die Summe von Benzo(b)fluoranthen und Benzo(k)fluoranthen und die Umweltqualitätsnorm für die Summe von Benzo(g,h,i)perylen und Indeno(1,2,3-cd)pyren müssen eingehalten werden.
 
-der Isomeren
+- 12) Gilt für die Summe Benzo(b)fluoranthen und Benzo(k)fluoranthen.
 
-alpha-Endosulfan
+- 13) Gilt für die Summe Benzo(g,h,i)perylen und Indeno(1,2,3-cd)pyren.
 
-und
+- 14) Die Umweltqualitätsnorm bezieht sich auf die Summe der Isomere 1,2,3-Trichlorbenzol, 1,2,4-Trichlorbenzol und 1,3,5-Trichlorbenzol.
 
-beta-Endosulfan
+## Tabelle A.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
 
-____________________________________________________________________
+Für die in Tabelle A.2 angegebenen Parameter ergibt sich die JD-UQN gemäß § 4 Abs. 3 aus der Summe der in Tabelle A.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
 
-18 Endrin 72-20-8 0,005
+| Nr. | Parameter | CAS.Nr. 1) | Zulässige Zusatzkon-zentration 2) (μg/l) | ZHK-UQN 3) (μg/l) | Fuß-note |
 
-____________________________________________________________________
+| 1 | Blei und Bleiverbindungen | 7439-92-1 | 7,2 | n.a. |
 
-19 Hexachlor- 118-74-1 0,03
+| 2 | Cadmium und Cadmiumverbindungen (je nach Wasserhärteklasse) | 7440-43-9 | ≤0,08 (Klasse 1) 0,08 (Klasse 2) 0,09 (Klasse 3) 0,15 (Klasse 4) 0,25 (Klasse 5) | ≤0,45 (Klasse 1) 0,45 (Klasse 2) 0,60 (Klasse 3) 0,90 (Klasse 4) 1,50 (Klasse 5) | 4) |
 
-benzol
+| 3 | Nickel und Nickelverbindungen | 7440-02-0 | 20 | n.a. |
 
-____________________________________________________________________
+| 4 | Quecksilber und Quecksilberverbindungen | 7439-97-6 | 0,05 | 0,07 | 5) |
 
-20 Hexachlor- 87-68-3 0,1
+- 1) CAS: Chemical Abstracts Service
 
-butadien
+- 2) Die aus der zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration ermittelte JD-UQN bezieht sich auf die durch Filtration über ein 0,45 µm Filter oder eine vergleichbare Behandlungsmethode erhaltene Wasserprobe.
 
-____________________________________________________________________
+- 3) Die Umweltqualitätsnorm bezieht sich auf die durch Filtration über ein 0,45 µm Filter oder eine vergleichbare Behandlungsmethode erhaltene Wasserprobe. Ist für die ZHK-UQN „nicht anwendbar“ angegeben, so gelten die JD-UQN-Werte auch bei kurzfristigen Verschmutzungsspitzenwerten bei kontinuierlicher Einleitung als ausreichendes Schutzniveau, da sie deutlich niedriger sind als die auf der Grundlage der akuten Toxizität gewonnenen Werte.
 
-21 Hexachlor- 608-73-1 0,05 Die Umweltquali-
+- 4) Bei Cadmium und Cadmiumverbindungen hängt die UQN von der Wasserhärte ab, die in fünf Klassenkategorien abgebildet wird:
 
-cyclohexan tätsnorm bezieht
+Klasse 1: 40 mg CaCO3/l,
 
-sich auf die Summe
+Klasse 2: 40 bis 50 mg CaCO3/l,
 
-der Isomeren
+Klasse 3: 50 bis 100 mg CaCO3/l,
 
-alpha-HCH,
+Klasse 4: 100 bis 200 mg CaCO3/l,
 
-beta-HCH,
+Klasse 5: ≥ 200 mg CaCO3/l.
 
-gamma-HCH und
-
-delta-HCH
-
-____________________________________________________________________
-
-22 Isodrin 465-73-6 0,005
-
-____________________________________________________________________
-
-23 Isoproturon 34123-59-6 0,3
-
-____________________________________________________________________
-
-24 Naphthalin 91-20-3 2,4
-
-____________________________________________________________________
-
-25 Nonylphenole 25154-52-3 0,3 Die Umweltquali-
-
-tätsnorm bezieht
-
-sich auf die
-
-technische
-
-Mischung des
-
-4-Nonylphenol *2)
-
-____________________________________________________________________
-
-26 Octylphenole 140-66-9 1 Die Umweltquali-
-
-tätsnorm bezieht
-
-sich auf das
-
-Isomere
-
-4-(1,1,3,3-Tetra-
-
-methyl-butyl)
-
-phenol *3)
-
-____________________________________________________________________
-
-27 Pentachlor- 608-93-5 1
-
-benzol
-
-____________________________________________________________________
-
-28 Pentachlor- 87-86-5 2
-
-phenol
-
-____________________________________________________________________
-
-29 Quecksilber - 1
-
-____________________________________________________________________
-
-30 Simazin 122-34-9 1
-
-____________________________________________________________________
-
-31 Tetra- 127-18-4 10
-
-chlorethen
-
-____________________________________________________________________
-
-32 Tetrachlor- 56-23-5 12
-
-methan
-
-____________________________________________________________________
-
-33 Trichlor- 12002-48-1 0,4 Die Umweltquali-
-
-benzole tätsnorm bezieht
-
-sich auf die Summe
-
-der Isomeren
-
-1,2,3-Trichlor-
-
-benzol, 1,2,4-
-
-Trichlorbenzol und
-
-1,3,5-Trichlor-
-
-benzol
-
-____________________________________________________________________
-
-34 Trichlorethen 79-01-6 10
-
-____________________________________________________________________
-
-35 Trichlormethan 67-66-3 12
-
-____________________________________________________________________
-
-36 Trifluralin 1582-09-8 0,1
-
-____________________________________________________________________
-
-Tabelle A.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
-
-Für die in Tabelle A.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß §4 Abs.3 aus der Summe der in Tabelle A.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
-
-____________________________________________________________________
-
-Zulässige
-
-Nummer Parameter CAS. Nr. Zusatzkon- Anmerkungen
-
-zentration
-
-(myg/l)
-
-____________________________________________________________________
-
-1 Blei - 10,8 Die Umweltquali-
-
-tätsnorm bezieht
-
-sich auf die
-
-Konzentration in
-
-der filtrierten
-
-Probe
-
-____________________________________________________________________
-
-____________________________________________________________________
-
-*1) Bei der Analyse sind folgende Hauptkomponenten zu erfassen:
-
-2,2´,4,4´-Tetrabromdiphenylether, 2,2´,4,4´,5-Pentabromdiphenylether, 2,2´,4,4´,6-Pentabromdiphenylether, 2,2´,4,4´5,5´-Hexabromdiphenylether, 2,2´,4,4´5,6´-Hexabromdiphenylether
-
-*2) Zu erfassen ist die Summe aller quantifizierbaren Strukturisomeren des 4-Nonylphenol und des 2-Nonylphenol *3) 4-tert-Octylphenol
+- 5) Zur Berücksichtigung von indirekten Wirkungen und Sekundärvergiftung wird ergänzend zur Umweltqualitätsnorm für Oberflächengewässer ein Wert für Biota von 20 μg/kg für Quecksilber und Quecksilberverbindungen angegeben.

@@ -1,49 +1,31 @@
 ### Anlage C
 
-## Allgemeine Hintergrundkonzentrationen für nicht-synthetische
+## Allgemeine Hintergrundkonzentrationen für nicht-synthetische Schadstoffe gemäß § 4 Abs. 3 und 4
 
-Schadstoffe gemäß §4 Abs.3 und 4
+Die folgende Tabelle enthält die zur Ermittlung der JD-UQN gemäß § 4 Abs. 3 und 4 anzuwendenden Hintergrundkonzentrationen.
 
-Die folgenden Tabellen enthalten die zur Ermittlung der Umweltqualitätsnorm gemäß §4 Abs.3 und 4 anzuwendenden Hintergrundkonzentrationen.
+| Nr. | Parameter | CAS.Nr. 1) | Hintergrundkonzentration (µg/l) |
 
-_________________________________________________________
+| 1 | Arsen | 7440-38-2 | 2) |
 
-Hintergrund
+| 2 | Blei | 7439-92-1 | 0,2 |
 
-Nummer Parameter CAS. Nr. konzentration
+| 3 | Cadmium | 7440-43-9 | 0,012) |
 
-(myg/l)
+| 4 | Chrom | 7440-47-3 | 0,5 |
 
-_________________________________________________________
+| 5 | Kupfer | 7440-50-8 | 0,5 |
 
-1 Arsen - *1)
+| 6 | Nickel | 7440-02-0 | 0,3 |
 
-_________________________________________________________
+| 7 | Quecksilber | 7439-97-6 | 0,005 |
 
-2 Blei - 0,2
+| 8 | Selen | 7782-49-2 | 2) |
 
-_________________________________________________________
+| 9 | Silber | 7440-22-4 | 2) |
 
-3 Chrom - 0,5
+| 10 | Zink | 7440-66-6 | 1,0 |
 
-_________________________________________________________
+- 1) CAS: Chemical Abstracts Service
 
-4 Kupfer - 0,5
-
-_________________________________________________________
-
-5 Selen - *1)
-
-_________________________________________________________
-
-6 Silber - *1)
-
-_________________________________________________________
-
-7 Zink - 1,0
-
-_________________________________________________________
-
-_________________________________________________________
-
-*1) Für diese Parameter kann derzeit keine Hintergrundkonzentration angegeben werden. Bis zur Festlegung eines Wertes ist als Hintergrundkonzentration der Wert 0,0 myg/l anzusetzen.
+- 2) Für diese Parameter kann derzeit keine Hintergrundkonzentration angegeben werden. Bis zur Festlegung eines Wertes ist als Hintergrundkonzentration der Wert 0,0 µg/l anzusetzen.

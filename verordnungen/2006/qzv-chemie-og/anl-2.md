@@ -1,533 +1,121 @@
 ### Anlage B
 
-## Umweltqualitätsnormen zur Beschreibung der chemischen Komponenten
+## Umweltqualitätsnormen zur Beschreibung der chemischen Komponenten des guten ökologischen Zustands gemäß § 4 Abs. 2
 
-des guten ökologischen Zustands gemäß §4 Abs.2
+Die in den nachstehenden Tabellen angegebenen JD-UQN beziehen sich auf die unfiltrierte Gesamtprobe, ausgenommen jene Parameter, für die in der Fußnote ausdrücklich angegeben ist, dass sich die Umweltqualitätsnorm auf die filtrierte Probe bezieht.
 
-Die in den nachstehenden Tabellen angegebenen Umweltqualitätsnormen beziehen sich auf die unfiltrierte Gesamtprobe, ausgenommen jene Parameter, für die in Spalte 5 (Anmerkungen) ausdrücklich angegeben ist, dass sich die Umweltqualitätsnorm auf die filtrierte Probe bezieht.
+## Tabelle B.1: Umweltqualitätsnormen für synthetische Schadstoffe
 
-Tabelle B.1: Umweltqualitätsnormen für synthetische Schadstoffe
+| Nr. | Parameter | CAS.Nr. 1) | JD-UQN 2) (µg/l) | Fuß-note |
 
-____________________________________________________________________
+| 1 | Ammonium | 7664-41-7 | siehe Gleichung in Fußnote 3) |
 
-Umwelt-
+| 2 | AOX | - | 50 | 4) |
 
-Nummer Parameter CAS. Nr. qualitäts- Anmerkungen
+| 3 | Benzidin | 92-87-5 | 0,1 |
 
-norm
+| 4 | Benzylchlorid | 100-44-7 | 10 |
 
-(myg/l)
+| 5 | Bisphenol A | 80-05-7 | 1,6 |
 
-____________________________________________________________________
+| 6 | Chlordan | 57-74-9 | 0,002 | 5) |
 
-1 Ammonium – siehe Die Umweltquali-
+| 7 | Chloressigsäure | 79-11-8 | 0,6 |
 
-Gleichung tätsnorm bezieht
+| 8 | Cyanid | - | 5 | 6) |
 
-(1) sich auf
+| 9 | Dibutylzinnverbindungen | - | 0,01 | 7) |
 
-N-NH tief 4 und
+| 10 | 1,2-Dichlorethen | 540-59-0 | 10 | 5) |
 
-ist im Filtrat zu
+| 11 | 2,4-Dichlorphenol | 120-83-2 | 2 |
 
-bestimmen
+| 12 | 2,5-Dichlorphenol | 583-78-8 | 20 |
 
-____________________________________________________________________
+| 13 | 1,3-Dichlor-2-propanol | 96-23-1 | 10 |
 
-2 AOX - 50 Die Umweltquali-
+| 14 | Dimethylamin | 124-40-3 | 10 |
 
-tätsnorm bezieht
+| 15 | EDTA | 60-00-4 | 50 | 8) |
 
-sich auf die
+| 16 | Ethylbenzol | 100-41-4 | 10 |
 
-Gesamtheit der
+| 17 | Fluorid | 7681-49-4 | 1000 |
 
-adsorbierbaren,
+| 18 | Heptachlor | 76-44-8 | 0,004 |
 
-organisch
+| 19 | Isopropylbenzol | 98-82-8 | 22 |
 
-gebundenen
+| 20 | LAS (Lineare Alkylbenzolsulfonate) | - | 270 | 9) |
 
-Halogene,
+| 21 | Mevinphos | 7786-34-7 | 0,01 | 5) |
 
-anzugeben als
+| 22 | Nitrit | - | 0-3 mg Cl-/l: 10/20 3-7,5 mg Cl-/l: 50/100 7,5-15mg Cl-/l: 90/180 15-30 mg Cl-/l: 120/240 30 mg Cl-/l: 150/300 | 10) |
 
-Chlorid
+| 23 | Nitrilotriessigsäure | 139-13-9 | 50 | 11) |
 
-____________________________________________________________________
+| 24 | Omethoat | 1113-02-6 | 0,01 |
 
-3 Benzidin 92-87-5 0,1
+| 25 | Pentachlornitrobenzol | 82-68-8 | 0,4 |
 
-____________________________________________________________________
+| 26 | Phosalon | 2310-17-0 | 0,1 |
 
-4 Benzylchlorid 100-44-7 10
+| 27 | Sebuthylazin | - | 0,01 |
 
-____________________________________________________________________
+| 28 | Trichlorfon | 52-68-6 | 0,01 |
 
-5 Bisphenol A 80-05-7 1,6
+| 29 | Xylole | 1330-20-7 | 10 | 12) |
 
-____________________________________________________________________
+- 1) CAS: Chemical Abstracts Service
 
-6 Chlordan 57-74-9 0,002 Die Umweltquali-
+- 2) Sofern nicht anders angegeben, gilt die JD-UQN für die Gesamtkonzentration aller Einzelstoffe, Isomere oder Kongenere und bezieht sich auf die unfiltrierte Wasserprobe.
 
-tätsnorm bezieht
-
-sich auf die Summe
-
-des cis- und
-
-trans-Isomeren.
-
-____________________________________________________________________
-
-7 Chloressig- 79-11-8 0,6
-
-säure
-
-____________________________________________________________________
-
-8 Cyanid - 5 Die Umweltquali-
-
-tätsnorm gilt für
-
-leicht
-
-freisetzbares
-
-Cyanid gemäß
-
-ÖN M 6285. Der
-
-Wert bezieht sich
-
-auf CN.
-
-____________________________________________________________________
-
-9 Dibutylzinn- - 0,01 Die Umweltquali-
-
-verbindungen tätsnorm bezieht
-
-sich auf das
-
-Dibutylzinnkation.
-
-____________________________________________________________________
-
-10 1,2-Di- 540-59-0 10 Die Umweltquali-
-
-chlorethen tätsnorm bezieht
-
-sich auf die Summe
-
-des cis- und
-
-trans-Isomeren.
-
-____________________________________________________________________
-
-11 2,4-Dichlor- 120-83-2 2
-
-phenol
-
-____________________________________________________________________
-
-12 2,5-Dichlor- 583-78-8 20
-
-phenol
-
-____________________________________________________________________
-
-13 1,3-Dichlor-2- 96-23-1 10
-
-propanol
-
-____________________________________________________________________
-
-14 Dimethylamin 124-40-3 10
-
-____________________________________________________________________
-
-15 Ethylendiamin- 60-00-4 50 Die Umweltquali-
-
-tetraessig- tätsnorm bezieht
-
-säure (EDTA) sich auf
-
-H tief 4 EDTA.
-
-____________________________________________________________________
-
-16 Ethylbenzol 100-41-4 10
-
-____________________________________________________________________
-
-17 Fluorid - 1000
-
-____________________________________________________________________
-
-18 Heptachlor 76-44-8 0,004
-
-____________________________________________________________________
-
-19 Isopropyl- 98-82-8 22
-
-benzol
-
-____________________________________________________________________
-
-20 Lineare Alkyl- 68411-30-3 270 Die Umweltquali-
-
-benzol- tätsnorm bezieht
-
-sulfonate sich auf die Summe
-
-(LAS) der Isomeren der
-
-linearen Alkylben-
-
-zolsulfonate mit
-
-Kettenlängen
-
-zwischen 10 bis 13
-
-Kohlenstoffatomen.
-
-____________________________________________________________________
-
-21 Mevinphos 7786-34-7 0,01 Die Umweltquali-
-
-tätsnorm bezieht
-
-sich auf die Summe
-
-von cis- und
-
-trans-Isomeren.
-
-____________________________________________________________________
-
-22 Nitrit - 0 – 3 mg Die Umweltquali-
-
-Cl-/l: tätsnorm wird in
-
-10/20 Abhängigkeit von
-
-3-7,5 mg der Chlorid-
-
-Cl-/l: konzentration
-
-50/100 festgelegt. Der
-
-7,5-15mg jeweils erste
-
-Cl-/l: angegebene Wert
-
-90/180 gilt für Salmo-
-
-15-30 mg nidengewässer *1),
-
-Cl-/l: der zweite Wert
-
-120/240 alle übrigen
-
-30 mg Gewässer.
-
-Cl-/l:
-
-150/300 Die Werte beziehen
-
-sich auf
-
-NO tief 2-N, und
-
-sind im Filtrat zu
-
-bestimmen
-
-____________________________________________________________________
-
-23 Nitrilotri- 139-13-9 50 Die Umweltquali-
-
-essigsäure tätsnorm bezieht
-
-(NTA) sich auf
-
-H tief 3 NTA.
-
-____________________________________________________________________
-
-24 Omethoat 1113-02-6 0,01
-
-____________________________________________________________________
-
-25 Pentachlorni- 82-68-8 0,4
-
-trobenzol
-
-____________________________________________________________________
-
-26 Phosalon 2310-17-0 0,1
-
-____________________________________________________________________
-
-27 Sebuthylazin 7286-69-3 0,01
-
-____________________________________________________________________
-
-28 Trichlorfon 52-68-6 0,01
-
-____________________________________________________________________
-
-29 Xylole 1330-20-7 10 Die Umweltquali-
-
-tätsnorm bezieht
-
-sich auf die Summe
-
-von o-, m- und
-
-p-Isomeren.
-
-____________________________________________________________________
-
-Gleichung (1):
-
-UQN N-NH tief 4 =
-
-= (14.425/(1+10 hoch (7.688-pH)) + 621.75/(1+10
-
-hoch (pH-7.688)))·min(2.85, 1.45·10 hoch 0.028·(25-T))
+- 3) UQN N-NH4 = (14.425/(1+10(7.688-pH)) + 621.75/(1+10(pH-7.688)))∙min(2.85, 1.45∙100.028∙(25-T))
 
 Darin bedeuten:
 
-UQN N-NH tief 4 Umweltqualitätsnorm für Ammonium
-
-(als N-NH tief 4 in myg/l)
+UQN N-NH4 Umweltqualitätsnorm für Ammonium (als N-NH4 in µg/l)
 
 pH pH-Wert
 
 T Temperatur in °C
 
-Tabelle B.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
+- 4) Die Umweltqualitätsnorm bezieht sich auf die Gesamtheit der adsorbierbaren, organisch gebundenen Halogene, anzugeben als Chlorid. Der Wert kann überschritten werden, soweit keine toxische Wirkung im Oberflächenwasserkörper (ermittelt mit Hilfe des chronischen Daphnientests) vorliegt.
 
-Für die in Tabelle B.2 angegebenen Parameter ergibt sich die Umweltqualitätsnorm gemäß §4 Abs.3 aus der Summe der in Tabelle B.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
+- 5) Die Umweltqualitätsnorm bezieht sich auf die Summe der cis- und trans-Isomere.
 
-____________________________________________________________________
+- 6) Die Umweltqualitätsnorm gilt für leicht freisetzbares Cyanid gemäß ÖN M 6285. Der Wert bezieht sich auf CN.
 
-Zulässige
+- 7) Die Umweltqualitätsnorm bezieht sich auf das Dibutylzinnkation.
 
-Nummer Parameter CAS. Nr. Zusatzkon- Anmerkungen
+- 8) Die Umweltqualitätsnorm bezieht sich auf H4EDTA.
 
-zentration
+- 9) Die Umweltqualitätsnorm bezieht sich auf die Summe der Isomere der linearen Alkylbenzolsulfonate mit Kettenlängen zwischen 10 bis 13 Kohlenstoffatomen.
 
-(myg/l)
+- 10) Die Umweltqualitätsnorm wird in Abhängigkeit von der Chloridkonzentration und der biozönotischen Fischregion festgelegt. Der jeweils erste angegebene Wert gilt für Rithralgewässer (umfasst die Fischlebensräume Epirithral, Metarithral, Hyporithral), der zweite Wert für Potamalgewässer (umfasst die Fischlebensräume Epipotamal und Metapotamal). Die Werte beziehen sich auf NO2-N, und sind im Filtrat zu bestimmen.
 
-____________________________________________________________________
+- 11) Die Umweltqualitätsnorm bezieht sich auf H3NTA.
 
-1 Arsen - 24 Der Wert bezieht
+- 12) Die Umweltqualitätsnorm bezieht sich auf die Summe von o-, m- und p-Isomeren.
 
-sich auf die
+## Tabelle B.2:Umweltqualitätsnormen für nicht-synthetische Schadstoffe
 
-filtrierte Probe.
+Für die in Tabelle B.2 angegebenen Parameter ergibt sich die JD-UQN gemäß § 4 Abs. 3 aus der Summe der in Tabelle B.2 angeführten zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration.
 
-____________________________________________________________________
+| Nr. | Parameter | CAS.Nr. 1) | Zulässige Zusatzkonzentration 2) (µg/l) |
 
-2 Chrom - 8,5 Der Wert bezieht
+| 1 | Arsen | 7440-38-2 | 24 |
 
-sich auf die
+| 2 | Chrom | 7440-47-3 | 8,5 |
 
-filtrierte Probe
+| 3 | Kupfer | 7440-50-8 | 50 mg CaCO3/l: 1,1 50–100mg CaCO3/l: 4,8 100 mg CaCO3/l: 8,8 |
 
-____________________________________________________________________
+| 4 | Selen | 7782-49-2 | 5,3 |
 
-3 Kupfer - 50 mg Die Umweltquali-
+| 5 | Silber | 7440-22-4 | 0,1 |
 
-CaCO tätsnorm bezieht
+| 6 | Zink | 7440-66-6 | 50 mg CaCO3/l: 7,8 50–100mg CaCO3/l: 35,1 100mg CaCO3/l: 52,0 |
 
-tief 3/l: sich auf die
+- 1) CAS: Chemical Abstracts Service
 
-1,1 Konzentration in
-
-50–100mg der filtrierten
-
-Ca-CO Probe.
-
-tief 3/l:
-
-4,8
-
-100 mg
-
-CaCO
-
-tief 3/l:
-
-8,8
-
-____________________________________________________________________
-
-4 Selen - 5,3 Die Umweltquali-
-
-tätsnorm bezieht
-
-sich auf die
-
-Konzentration in
-
-der filtrierten
-
-Probe.
-
-____________________________________________________________________
-
-5 Silber - 0,1 Die Umweltquali-
-
-tätsnorm bezieht
-
-sich auf die
-
-Konzentration in
-
-der filtrierten
-
-Probe.
-
-____________________________________________________________________
-
-6 Zink - 50 mg Die Zusatzkonzen-
-
-CaCO tration bezieht
-
-tief 3/l: sich auf die
-
-7,8 Konzentration in
-
-50–100mg der filtrierten
-
-Ca-CO Probe.
-
-tief 3/l:
-
-35,1
-
-100mg
-
-CaCO
-
-tief 3/l:
-
-52,0
-
-____________________________________________________________________
-
-B.3 Umweltqualitätsnormen für physikalisch-chemische Schadstoffe,
-
-bei denen die Qualitätsnorm unabhängig vom Gewässertyp festgelegt
-
-wird:
-
-Die in der nachstehenden Tabelle angegebene Umweltqualitätsnorm bezieht sich auf die unfiltrierte Gesamtprobe.
-
-_____________________________________________________________________
-
-Nummer Parameter CAS.Nr. Umweltqualitäts- Anmerkungen
-
-norm (mg/l)
-
-_____________________________________________________________________
-
-Der Wert kann
-
-überschritten
-
-werden, soweit
-
-die
-
-Überschreitung
-
-nicht über den
-
-Bereich
-
-hinausgeht,
-
-innerhalb dessen
-
-die von Chlorid
-
-abhängige die
-
-Fließ- 150 Funktionsfähig-
-
-gewässer keit des
-
-typspezifischen
-
-Ökosystems und
-
-die von Chlorid
-
-abhängige
-
-Einhaltung der
-
-Werte der
-
-biologischen
-
-Qualitäts-
-
-komponenten
-
-gewährleistet
-
-sind.
-
-1 Chlorid ______________________________________________________
-
-Der Wert darf
-
-nicht über den
-
-Bereich
-
-hinausgehen,
-
-innerhalb dessen
-
-die von Chlorid
-
-abhängige Funk-
-
-tionsfähigkeit des
-
-typspezifischen
-
-Seen Ökosystems und die
-
-von Chlorid
-
-abhängige
-
-Einhaltung der
-
-Werte der
-
-biologischen
-
-Qualitäts-
-
-komponenten
-
-gewährleistet
-
-sind.
-
-_____________________________________________________________________
-
-____________________________________________________________________
-
-*1) Salmonidengewässer sind nach §2 Abs.2 Fischgewässerverordnung gemäß §55b WRG1959, Amtsblatt zur Wiener Zeitung Nr.240 vom 15.Dezember 2000, jene Gewässer, in denen das Leben von Fischen solcher Art wie Lachse (Salmo salar), Forellen (Salmo trutta), Äschen (Thymallus thymallus) und Renken (Coregnus) erhalten wird oder erhalten werden könnte.
+- 2) Die aus der zulässigen Zusatzkonzentration und der in Anlage C angegebenen Hintergrundkonzentration ermittelte JD-UQN bezieht sich auf die durch Filtration über ein 0,45 µm Filter oder eine vergleichbare Behandlungsmethode erhaltene Wasserprobe.
