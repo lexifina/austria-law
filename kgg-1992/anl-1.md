@@ -2,15 +2,15 @@
 
 ### zu § 1 des Konsulargebührengesetzes 1992
 
-## KONSULARGEBÜHRENTARIF
+## KONSULARGEBÜHRENTARIF UND BESTIMMTE AUSLAGENERSÄTZE
 
-### Bezeichnung der gebührenpflichtigen Amtshandlungen
+### Bezeichnung der gebührenpflichtigen Amtshandlungen und damit verbundener bestimmter Auslagenersätze
 
 TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
 | Höhe der Gebühr |
 
-| (1) Anbringen betreffend Dokumentenbeschaffungen, Nachlaßangelegenheiten oder Ausforschung 24 Euro |
+| (1) Anbringen betreffend Dokumentenbeschaffungen, Einholung von Beglaubigungsvermerken, Nachlassangelegenheiten oder Ausforschung.....................................................................24 Euro |
 
 | (2) Zustellung oder Weiterleitung einer Schrift an eine Privatperson 18 Euro |
 
@@ -22,15 +22,15 @@ TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
 TARIFPOST 1a Aufenthaltstitel
 
-  - (1) Anbringen zur Erlangung eines Aufenthaltstitels …………………………..80Euro
+  - (1) Anbringen zur Erlangung eines Aufenthaltstitels …………………………..80 Euro
 
-  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für einen Minderjährigen.....50Euro
+  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für einen Minderjährigen.....50 Euro
 
-  - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs.1 und 2 entrichtete Gebühr als Gebühr gemäß §14 Tarifpost 6 Abs.3 lit.a Gebührengesetz 1957, BGBl. Nr.267, in der Fassung des Bundesgesetzes BGBl.I Nr.79/2009.
+  - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs. 1 und 2 entrichtete Gebühr als Gebühr gemäß § 14 Tarifpost 6 Abs. 3 lit. a Gebührengesetz 1957, BGBl. Nr. 267, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009.
 
-  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§19 Abs.4 Niederlassungs- und Aufenthaltsgesetz2005, BGBl.I Nr.100, in der Fassung des Bundesgesetzes BGBl.I Nr.38/2009) ….…………...…………………………………..……………10Euro
+  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) ….…………...…………………………………..……………10 Euro
 
-(5) Sind weitere erkennungsdienstliche Maßnahmen (Beauftragung von DNA-Analysen) zur Identitätsfeststellung erforderlich, sind die Auslagen gemäß §1 Abs.2 vom Antragsteller zu ersetzen.
+(5) Sind weitere erkennungsdienstliche (ua. Beauftragung von DNA-Analysen) oder sonstige Maßnahmen (ua. Beauftragung von Dokumentenüberprüfungen) zur Identitätsfeststellung erforderlich, so sind die Auslagen gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
 
 TARIFPOST 2 Protokolle (Niederschriften)
 
@@ -54,9 +54,9 @@ TARIFPOST 3 Abschriften, Vervielfältigungen
 
 TARIFPOST 4 Beglaubigungen
 
-| (1) Beglaubigung einer behördlichen Unterschrift, des Amtssiegels oder beides gemeinsam, oder der Unterschrift einer Privatperson ............................................................ | 30 Euro |
+| (1) Beglaubigung einer behördlichen Unterschrift, des Amtssiegels oder beides gemeinsam, oder der Unterschrift einer Privatperson ............................................................ | 40 Euro |
 
-| (2) Beglaubigung der Richtigkeit einer Abschrift oder einer sonstigen Vervielfältigung, für jeden Bogen .................................................................................................................. | 30 Euro |
+| (2) Beglaubigung der Richtigkeit einer Abschrift oder einer sonstigen Vervielfältigung, für jeden Bogen .................................................................................................................. | 40 Euro |
 
 TARIFPOST 5 Ausstellung von Bescheinigungen
 
@@ -82,33 +82,33 @@ TARIFPOST 6 Reisedokumente
 
 | (5) Ausstellung eines Personalausweises gemäß § 19 Abs. 2 Passgesetz 1992 | 57 Euro |
 
-| (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat …………………………………………………………………………………… | 27 Euro |
+| (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat …………………………………………………………………………… | 27 Euro |
+
+| (7) Zusätzlich zu der in Abs. 1 genannten Konsulargebühr sind vom Antragsteller gemäß § 1 Abs. 2 und 5 folgende Auslagen zu ersetzen: 1. Auslagen, die im Zusammenhang mit der Ausstellung von Reisepässen durch die Befassung von zur Abnahme biometrischer Merkmale ermächtigten Honorarkonsulaten oder ausländischen Behörden erwachsen, und 2. Auslagen, die im Zusammenhang mit der Ausstellung von Personalausweisen, die im Wege von hiezu ermächtigten Honorarkonsulaten beantragt werden, durch die Einschaltung dieser Honorarkonsulate erwachsen. |
+
+| (8) Ausstellung eines Expresspasses …………………………………………..………… | 100 Euro |
+
+| (9) Ausstellung eines Expresspasses bis zur Vollendung des zwölften Lebensjahres …… | 45 Euro |
+
+| (10) Ausstellung eines Ein-Tages-Expresspasses ………………………………………… | 220 Euro |
+
+| (11) Ausstellung eines Ein-Tages-Expresspasses bis zur Vollendung des zwölften Lebensjahres | 165 Euro |
 
 TARIFPOST 7 Visa
 
-(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels:
+(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D).........................................................................................100 Euro
 
-| 1. Flugtransitvisum (Visum für den Flughafentransit, Visum A), Durchreisevisum (Visum B), Reisevisum (Visum C) | 60 Euro |
+(2) Gebührenfrei ist der Antrag auf und die Erteilung eines Visum D für:
 
-| 2. Sammelvisum für den Flughafentransit, die Durchreise oder als Reisevisum für 5 bis 50 Personen | 60 Euro plus 1Euro pro Person |
+- 1. Kinder unter sechs Jahren,
 
-| 3. Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D; Aufenthaltsvisum, das gleichzeitig als Visum für den kurzfristigen Aufenthalt Gültigkeit besitzt, Visum D+C) | 75 Euro |
+- 2. Forscher aus Drittstaaten im Sinne der Empfehlung 2005/761/EG des Europäischen Parlaments und des Rates vom 28. September 2005, ABl. Nr. L 289 vom 03.11.2005 S. 23, zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
 
-(2) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen betreffend eine Änderung der Visumgebühren geschlossen hat, wird für die unter Abs. 1 Z 1 genannten Visa durch diese Abkommen festgesetzt.
+- 3. Vertreter gemeinnütziger Organisationen bis zum Alter von 25 Jahren, die an Seminaren, Konferenzen, Sport-, Kultur- oder Lehrveranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden,
 
-(3) Die Visumgebühr für Drittstaatsangehörige von Staaten, mit denen die Europäische Union ein Sichtvermerksabkommen – aufgrund eines Mandates des Rates, das vor dem 1. Jänner 2007 erteilt wurde – verhandelt, beträgt bis zum Ende dieser Verhandlungen, längstens aber bis zum 1. Jänner 2008 für die unter Abs. 1 Z 1 genannten Visa € 35,-.
+- 4. begünstigte Drittstaatsangehörige und Familienangehörige im Sinne des § 2 Abs. 4 Z 11 und 12 des Fremdenpolizeigesetzes 2005 – FPG, BGBl. I Nr. 100.
 
-(4) Gebührenfrei sind der Antrag auf und die Erteilung eines Visums für:
-
-- 1. Kinder unter 6 Jahren,
-
-- 2. Schüler, Studenten, postgraduierte Studenten und begleitende Lehrer im Rahmen einer Reise zu Studien- oder Ausbildungszwecken,
-
-- 3. Forscher aus Drittstaaten im Sinne der Empfehlung 2005/761/EG (ABl. L 289/23 vom 3.11.2005) des Europäischen Parlaments und des Rates vom 28. September 2005 zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
-
-- 4. begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG, BGBl. I Nr. 100).
-
-(5) Von der Gebühr für Antrag auf und Erteilung von Visa kann im Einzelfall Abstand genommen werden bei Beantragung eines Visums:
+(3) Von der Gebühr für Antrag auf und Erteilung eines Visum D kann im Einzelfall Abstand genommen werden bei Beantragung eines Visums:
 
 - 1. für Dienstreisen in Diplomatenpässe oder eines Diplomatenvisums in gewöhnliche Reisepässe,
 
@@ -116,17 +116,19 @@ TARIFPOST 7 Visa
 
 - 3. in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
 
-- 4. für Studenten und Stipendiaten an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
+- 4. für Schüler, Studenten, postgraduierte Studenten, Teilnehmer an Aufbaustudiengängen und Stipendiaten an österreichischen Schulen, Universitäten und Hochschulen sowie an der Diplomatischen Akademie, insbesondere dann, wenn Gegenseitigkeit vorliegt,
 
-- 5. für Ausländer hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
+- 5. für Ausländer hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
 
 - 6. für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
 
-- 7. für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
+- 7. für Personen bis zum Alter von 25 Jahren, die an Seminaren, Konferenzen, Sport-, Kultur- oder Lehrveranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden,
 
-- 8. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+- 8. für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
 
-- 9. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
+- 9. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist, und
+
+- 10. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
 
 TARIFPOST 8 Vidierungen
 
@@ -178,4 +180,4 @@ TARIFPOST 14 Weiterleitung von Rechtshilfeersuchen in bürgerlichen Rechtssachen
 
 TARIFPOST 15 Amtshandlungen, deren Vornahme außerhalb der regulären Dienstzeiten einer Vertretungsbehörde erforderlich wird
 
-Zuschlag von 50% auf die jeweils zur Anwendung kommende Tarifpost.
+Zuschlag von 50 % auf die jeweils zur Anwendung kommende Tarifpost.
