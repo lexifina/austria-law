@@ -1,6 +1,6 @@
 ### Anlage
 
-### Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß §5 Abs.3 des Studienförderungsgesetzes1992 erfüllen:
+### Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:
 
 ### 1. Josef Haydn-Konservatorium des Landes Burgenland
 
@@ -176,7 +176,7 @@
 
 | Gesang: Musikdramatische Darstellung | 8 |
 
-| Dramatische Darstellung | 8 |
+| Musikdramatische Darstellung | 8 |
 
 | Instrumentalpädagogik | 8 |
 
@@ -214,45 +214,15 @@
 
 | Instrumental- bzw. Gesangspädagogik (IGP) | 8 |
 
-### 6. Konservatorium Wien der Konservatorium Wien GmbH
+6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien
 
-| Hauptstudiengang | Studiendauer (in Semestern) |
+| Hauptstudiengang | Studiendauer (in Semester) |
 
-| Komposition | 10 |
+| Musiktheorie und Komposition | 12 |
 
-| Dirigieren | 10 |
+| Dirigieren | 12 |
 
-| Instrumentalkorrepetition | 12 |
-
-| Vokalkorrepetition Lied u. Oratorium | 12 |
-
-| Vokalkorrepetition Oper | 12 |
-
-| Klavier | 12 |
-
-| Kammermusik Klavier | 12 |
-
-| Orgel | 12 |
-
-| Akkordeon | 12 |
-
-| Violine | 12 |
-
-| Kammermusik- Violine | 12 |
-
-| Viola | 12 |
-
-| Kammermusik- Viola | 12 |
-
-| Violoncello | 12 |
-
-| Kammermusik- Violoncello | 12 |
-
-| Kontrabass | 12 |
-
-| Harfe | 12 |
-
-| Gitarre | 12 |
+| Blockflöte | 12 |
 
 | Querflöte | 12 |
 
@@ -262,9 +232,99 @@
 
 | Fagott | 12 |
 
+| Trompete | 12 |
+
 | Horn | 12 |
 
+| Posaune | 12 |
+
+| Violine | 12 |
+
+| Viola (Bratsche) | 12 |
+
+| Violoncello | 12 |
+
+| Kontrabass | 12 |
+
+| Gitarre | 12 |
+
+| Laute | 12 |
+
+| Harfe | 12 |
+
+| Schlagwerk | 12 |
+
+| Klavier | 12 |
+
+| Cembalo | 12 |
+
+| Orgel | 12 |
+
+| Akkordeon | 12 |
+
+| Sologesang | 12 |
+
+| Lied und Oratorium | 12 |
+
+| Jazztheorie-Jazzkomposition und Arrangement | 8 |
+
+| Jazz-Saxophon | 8 |
+
+| Jazz-Trompete | 8 |
+
+| Jazz-Posaune | 8 |
+
+| Jazz-Gitarre | 8 |
+
+| Jazz-Bass | 8 |
+
+| Jazz-Piano | 8 |
+
+| Jazz-Drums | 8 |
+
+| Jazz-Gesang | 8 |
+
+| Musical/Musikalisches Unterhaltungstheater | 8 |
+
+| Schauspiel | 8 |
+
+| Instrumental- und Gesangspädagogik | 8 |
+
+| Instrumental- und Gesangspädagogik- Jazz | 8 |
+
+7. Prayner Konservatorium für Musik und Dramatische Kunst
+
+| Hauptstudiengang | Studiendauer (in Semester) |
+
+| Violine | 12 |
+
+| Viola | 12 |
+
+| Violoncello | 12 |
+
+| Kontrabass | 12 |
+
+| Instrumentalpädagogik (Streichinstrumente) | 8 |
+
+| Tonsatz und Komposition | 8 |
+
+| Songwriting | 8 |
+
+| Dirigieren | 8 |
+
+| Querflöte | 12 |
+
+| Oboe | 12 |
+
+| Klarinette | 12 |
+
+| Saxophon | 12 |
+
+| Fagott | 12 |
+
 | Trompete | 12 |
+
+| Horn | 12 |
 
 | Posaune | 12 |
 
@@ -272,209 +332,79 @@
 
 | Blockflöte | 12 |
 
-| Schlagwerk | 12 |
+| Instrumentalpädagogik (Blasinstrumente) | 8 |
 
-| Pädagogik für Kindersingschullehrer | 8 |
+| Klavier | 12 |
 
-| Elementare Musikpädagogik | 8 |
+| Akkordeon | 12 |
 
-| Theorie (Jazz) | 10 |
-
-| Klavier (Jazz) | 10 |
-
-| Gitarre (Jazz) | 10 |
-
-| Bass, E-Bass (Jazz) | 10 |
-
-| Trompete (Jazz) | 10 |
-
-| Posaune (Jazz) | 10 |
-
-| Saxophon (Jazz) | 10 |
-
-| Schlagzeug (Jazz) | 10 |
-
-| Alte Musik (Historische Tasteninstrumente, Cembalo, Barockvioline, Barockcello, Violone, Viola da gamba, Laute, Blockflöte, Flauto traverso, Historische Oboeninstrumente, Historische Fagottinstrumente) | 12 |
+| Instrumentalpädagogik (Tasteninstrumente) | 8 |
 
 | Sologesang | 12 |
 
-| Oper | 8 |
+| Gesangspädagogik | 8 |
 
-| Musikalisches Unterhaltungstheater | 8 |
+| Elementarerziehung | 8 |
+
+| Gitarre | 12 |
+
+| Harfe | 12 |
+
+| Instrumentalpädagogik (Gitarre) | 8 |
+
+| Musical | 8 |
+
+| Modern Dance | 8 |
+
+| Operette | 8 |
+
+| Oper | 8 |
 
 | Schauspiel | 8 |
 
-| Pädagogik f. modernen Tanz | 8 |
+| Sprechen | 6 |
 
-| Ballett | 8 |
+| Jazz-Klavier | 8 |
 
-| Instrumentalpädagogik | 8 |
+| Jazz-Gitarre | 8 |
 
-| Gesangspädagogik | 8 |
+| Jazz-Kontrabass und E-Bass | 8 |
 
-| Pädagogik für Jazz | 8 |
+| Jazz-Violine | 8 |
 
-### 7. Franz Schubert-Konservatorium für Musik und darstellende Kunst in Wien
+| Jazz-Klarinette | 8 |
 
-| Hauptstudiengang | Studiendauer (in Jahren) |
+| Jazz-Saxophon | 8 |
 
-| Musiktheorie und Komposition | 8 |
+| Jazz-Trompete | 8 |
 
-| Dirigieren | 6 |
+| Jazz-Posaune | 8 |
 
-| Blockflöte | 8 |
+| Jazz-Schlagzeug | 8 |
 
-| Querflöte | 8 |
+| Jazz-Gesang | 8 |
 
-| Oboe | 8 |
+| Jazz-Theorie | 8 |
 
-| Klarinette | 8 |
+| Instrumental/Gesangspädagogik (Jazz) | 8 |
 
-| Fagott | 8 |
+8. Vienna Konservatorium
 
-| Trompete | 8 |
+| Hauptstudiengang | Studiendauer (in Semester) |
 
-| Horn | 8 |
+| Streichinstrumente (Violin, Viola, Violoncello, Contrabass) | 12 |
 
-| Posaune | 8 |
+| Tonsatz, Komposition, Songwriting, Dirigieren (Streichinstrumente) | 8 |
 
-| Violine | 8 |
+| Instrumentalpädagogik (Streichinstrumente) | 8 |
 
-| Viola | 8 |
-
-| Violoncello | 8 |
-
-| Kontrabass | 7 |
-
-| Gitarre | 8 |
-
-| Laute | 8 |
-
-| Harfe | 8 |
-
-| Schlagwerk | 6 |
-
-| Klavier | 8 |
-
-| Orgel | 8 |
-
-| Akkordeon | 8 |
-
-| Sologesang | 8 |
-
-| Lied und Oratorium | 8 |
-
-| Jazztheorie-Jazzkomposition und Arrangement | 4 |
-
-| Jazz-Saxophon | 4 |
-
-| Jazz-Trompete | 4 |
-
-| Jazz-Posaune | 4 |
-
-| Jazz-Gitarre | 4 |
-
-| Jazz-Bass | 4 |
-
-| Jazz-Piano | 4 |
-
-| Jazz-Drums | 4 |
-
-| Jazz-Gesang | 4 |
-
-| Musical | 4 |
-
-| Schauspiel | 4 |
-
-| Instrumentalpädagogik | 4 |
-
-| Gesangspädagogik | 4 |
-
-| Instrumental- und Gesangspädagogik - Jazz | 4 |
-
-### 8. Prayner-Konservatorium für Musik und Dramatische Kunst
-
-| Hauptstudiengang | Studiendauer (in Jahren) |
-
-| Gesang | 8 |
-
-| Klavier | 8 |
-
-| Opernschule | 4 |
-
-| Gitarre | 8 |
-
-| Querflöte | 8 |
-
-| Trompete | 8 |
-
-| Schauspiel | 4 |
-
-| Jazz-Klavier | 4 |
-
-| Jazz-Gitarre | 4 |
-
-| Jazz-Saxophon | 4 |
-
-| Jazz-Kontrabass und E-Bass | 4 |
-
-| Jazz-Trompete | 4 |
-
-| Jazz-Posaune | 4 |
-
-| Jazz-Schlagwerk | 4 |
-
-| Jazz-Gesang | 4 |
-
-| Jazz-Theorie | 4 |
-
-| Orgel | 8 |
-
-| Akkordeon | 8 |
-
-| Violine | 8 |
-
-| Viola | 8 |
-
-| Violoncello | 8 |
-
-| Kontrabass | 7 |
-
-| Schlagwerk | 4 |
-
-| Korrepetition | 4 |
-
-| Klarinette | 8 |
-
-| Posaune | 8 |
-
-| Saxophon | 8 |
-
-| Horn | 8 |
-
-| Oboe | 8 |
-
-| Fagott | 8 |
-
-| Tuba | 8 |
-
-| Tonsatz und Komposition | 8 |
-
-### 9. Vienna Konservatorium
-
-| Hauptstudiengang | Studiendauer (in Semestern) |
-
-| Streichinstrumente (Violine, Viola, Violoncello, Kontrabass) und Tonsatz, Komposition, Songwriting, Dirigieren | 12 |
-
-| Instrumentalpädagogik (Streicher) | 8 |
-
-| Blasinstrumente (Querflöte, Oboe, Klarinette, Fagott, Saxophon, Trompete, Horn, Posaune, Tuba) u. Schlagwerk | 12 |
+| Blasinstrumente (Querflöte, Oboe, Klarinette, Fagott, Saxophon, Trompete, Horn, Posaune, Tuba, Blockflöte,) und Schlagwerk | 12 |
 
 | Instrumentalpädagogik (Blasinstrumente) | 8 |
 
 | Tasteninstrumente (Klavier, Akkordeon) | 12 |
 
-| Instrumentalpädagogik | 8 |
+| Instrumentalpädagogik (Tasteninstrumente) | 8 |
 
 | Sologesang | 12 |
 
@@ -482,19 +412,19 @@
 
 | Gesangspädagogik | 8 |
 
+| Elementarmusikerziehung | 8 |
+
 | Gitarre, Harfe | 12 |
 
-| Instrumentalpädagogik | 8 |
+| Instrumentalpädagogik (Gitarre) | 8 |
 
 | Musical, Modern Dance, Operette, Oper, Schauspiel | 8 |
 
-| Jazz (Jazzinstrumente, Jazzgesang und Jazztheorie) | 12 |
+| Jazz (JazzIntrumente, Jazzgesang und Jazztheorie) | 8 |
 
 | Instrumental/Gesangspädagogik für Jazz | 8 |
 
-| Elementarmusikerziehung | 8 |
-
-### 10. Johann-Joseph-Fux-Konservatorium
+### 9. Johann-Joseph-Fux-Konservatorium
 
 | Hauptstudiengang | Studiendauer (in Semestern) |
 
@@ -510,69 +440,71 @@
 
 | Alte Musik-Diplom | 12 |
 
-### 11. Gustav Mahler Konservatorium
+10. Gustav Mahler Konservatorium
 
-| Hauptstudiengang | Studiendauer (in Jahren) |
+| Hauptstudiengang | Studiendauer (in Semester) |
 
-| Orgel | 8 |
+| Tonsatz | 8 |
 
-| Klavier | 8 |
+| Komposition | 8 |
 
-| Akkordeon | 8 |
+| Klavier | 12 |
 
-| Cembalo | 8 |
+| Korrepetition | 8 |
 
-| Violine | 8 |
+| Orgel | 12 |
 
-| Viola | 8 |
+| Cembalo | 12 |
 
-| Violoncello | 8 |
+| Akkordeon | 12 |
 
-| Kontrabass | 7 |
+| Violine | 12 |
 
-| Gitarre | 8 |
+| Viola | 12 |
 
-| Querflöte | 8 |
+| Violinchello | 12 |
 
-| Trompete | 8 |
+| Kontrabass | 12 |
 
-| Klarinette | 8 |
+| Gitarre | 12 |
 
-| Posaune | 8 |
+| Fagott | 12 |
 
-| Saxophon | 8 |
+| Klarinette | 12 |
 
-| Horn | 8 |
+| Oboe | 12 |
 
-| Oboe | 8 |
+| Querflöte | 12 |
 
-| Fagott | 8 |
+| Horn | 12 |
 
-| Tuba | 8 |
+| Posaune | 12 |
 
-| Blockflöte | 6 |
+| Saxophon | 12 |
 
-| Sologesang | 8 |
+| Tuba | 12 |
 
-| Opernschule | 4 |
+| Trompete | 12 |
 
-| Schauspiel | 4 |
+| Blockflöte | 12 |
 
-| Korrepetition | 4 |
+| Schlagwerk | 8 |
 
-| Tonsatz | 4 |
+| Sologesang | 12 |
 
-| Komposition | 4 |
+| Lied und Oratorium | 8 |
 
-| Schlagwerk | 4 |
+| Oper | 8 |
 
-| Jazz-Instrumental | 4 |
+| Schauspiel | 8 |
 
-| Jazz-Gesang | 4 |
+| Jazz-Intrumental | 8 |
 
-| Jazz-Theorie | 4 |
+| Jazz-Gesang | 8 |
 
-### 12. Vienna Music Institute des Herrn Mag. Ernst Ritsch
+| Jazztheorie/Arrangement | 8 |
+
+### 11. Vienna Music Institute des Herrn Mag. Ernst Ritsch
 
 | Hauptstudiengang | Studiendauer (in Semestern) |
 
