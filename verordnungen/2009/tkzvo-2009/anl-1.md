@@ -1,23 +1,27 @@
 ### Anhang 1
 
-### Daten zur Tierhaltung
+## Daten zur Tierhaltung
 
-### Betriebstypen, z. B:
+### Betriebstypen
 
-Landwirtschaft / Tierhalter / Pferd
+(z. B: Landwirtschaft / Tierhalter / Pferd;
 
-Landwirtschaft / Alm
+Landwirtschaft / Alm;
 
-Landwirtschaft / Tierhalter / Schafe / Herdebuchbetrieb oder
+Landwirtschaft / Tierhalter / Schafe / Herdebuchbetrieb;
 
-Landwirtschaft / Tierhalter / Ziegen / Mastbetrieb bzw. Fleischproduktion:
+Haushalt bzw. Privat / Tierhalter / Geflügel)
 
 Datum der Aufnahme bzw. Beendigung des jeweiligen Betriebstyps
 
 ### Tierhaltungsdaten:
 
-Datum der bzw. der Aufgabe der Haltung der jeweiligen meldepflichtigen Tierart
+Datum der Aufnahme bzw. der Aufgabe der Haltung der jeweiligen meldepflichtigen Tierart
 
 ### Bestandsdaten:
 
-Stichtagsdatum sowie Zahl je Kategorie der zum Stichtag (Tag der Meldung) gehaltenen meldepflichtigen Tiere sowie Zahl je Kategorie der durchschnittlich gehaltenen meldepflichtigen Tiere.
+Stichtagsdatum;
+
+Zahl je Kategorie der zum Stichtag (Tag der Meldung) gehaltenen meldepflichtigen Tiere beziehungsweise Fischbesatz in Kilogramm;
+
+Zahl je Kategorie der durchschnittlich gehaltenen meldepflichtigen Tiere beziehungsweise durchschnittlicher Fischbesatz in Kilogramm.
