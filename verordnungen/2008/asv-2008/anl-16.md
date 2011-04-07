@@ -2,7 +2,7 @@
 
 ### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
 
-### (Stand: 02. März 2010)
+### (Stand: 11. März 2011)
 
 ### Vorbemerkung
 
@@ -16,7 +16,7 @@ Die aktuelle Liste der harmonisierten Europäischen Normen kann in englischer Sp
 
 http://ec.europa.eu/enterprise/sectors/mechanical/documents/standardization/lifts/standards/index_en.htm
 
-### EN 81-1:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 + A3:2009-12 (= ÖNORM EN 81-1:2010-04-15)
+### EN 81-1:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 + A3:2009-12 (= ÖNORM EN 81-1:2010-08-15)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge
 
@@ -26,7 +26,7 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 (CEN TC 010/K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22 bzw. 2009-08-13, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010/C 52/04 – 2010-03-02)
 
-Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 im Hinblick auf Notrufsysteme; die Norm EN 81-1 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
+Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 im Hinblick auf Notrufsysteme; die Norm EN 81-1 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
 
 ### EN 81-1:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 (= ÖNORM EN 81-1:2006-04-01)
 
@@ -36,7 +36,7 @@ Safety rules for the construction and installation of lifts – Part 1: Electric
 
 Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 1: Ascenseurs électriques (version consolidée)
 
-(CEN TC 010/K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06, Harmonisierung aufgehoben 2011-06-30)
+(CEN TC 010/K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06, Harmonisierung aufgehoben 2011-12-31)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 im Hinblick auf Notrufsysteme; die Norm EN 81-1 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
 
@@ -60,7 +60,7 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 (CEN TC 010/K 017, angenommen 1998-02-21 bzw. 1999-09-22, harmonisiert 1999/C 90/04 – 1999-03-31, Harmonisierung endet mit 2005-08-06)
 
-### EN 81-2:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 + A3:2009-12 (= ÖNORM EN 81-2:2010-05-15)
+### EN 81-2:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 + A3:2009-12 (= ÖNORM EN 81-2:2010-08-15)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
 
@@ -70,7 +70,7 @@ Règles de sécurité pour la construction et l’installation des ascenseurs �
 
 (CEN TC 010/K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22 Bzw. 2009-08-13, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010-03-02)
 
-Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
+Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
 
 ### EN 81-2:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 (= ÖNORM EN 81-2:2006-04-01)
 
@@ -80,7 +80,7 @@ Safety rules for the construction and installation of lifts – Part 2: Hydrauli
 
 Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques (version consolidée)
 
-(CEN TC 010/K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06, Harmonisierung aufgehoben 2011-06-30)
+(CEN TC 010/K 017, angenommen 1998-02-21 bzw. 1999-09-22 bzw. 2005-05-13 bzw. 2004-04-22, harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06, Harmonisierung aufgehoben 2011-12-31)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
 
