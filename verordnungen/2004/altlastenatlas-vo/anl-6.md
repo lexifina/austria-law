@@ -162,29 +162,17 @@
 
 | ALTLAST ST10: Halde Donawitz |
 
-| Bezirk: | Leoben |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leoben Leoben Waasen (60365) 275/1, 330, 333, 366/3, 368/1, 368/3, 373, 388, 396, 399, 402, 403, 420/1, 422/2 |
 
-| Gemeinde: | Leoben |
-
-| Katastralgemeinde: | Waasen (60365) |
-
-| Grundstücksnummern: | 277/11, 333, 366/2, 366/3, 368/1, 368/3, 383/1, 388, 392/1, 396, 397, 399, 400, 402, 403 |
-
-| Katastralgemeinde: | Donawitz (60303) |
-
-| Grundstücksnummern: | 614/1, 614/4, 622, 623 |
-
-| Katastralgemeinde: | Judendorf (60315) |
-
-| Grundstücksnummern: | 298, 302/1, 302/4, 304, 307/1, 308, 310, 316, 371 |
+| Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Donawitz (60303) 592, 593, 622, 635/1, 808 Judendorf (60315) 302/4, 304, 316, 371, 674 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 21.12.1992 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.4.1993 |
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 | ALTLAST ST11: Deponie Alois-Gerstl-Weg |
 
@@ -437,3 +425,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+
+| ALTLAST ST25: Putzerei Plachy |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Geidorf (63103) 2453 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.4.2011 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |

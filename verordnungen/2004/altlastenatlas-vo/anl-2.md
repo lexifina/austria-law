@@ -46,15 +46,15 @@
 
 | Katastralgemeinde: | Hörtendorf (72123) |
 
-| Grundstücksnummern: | 49/1, 49/2, 83/2, 366, 367/1, 367/2, 367/3, 608/1, 608/2, 608/3, 608/4, 608/5, 608/6, 608/7, 1040/1, 1042/3, 1042/5, 1042/9, 1042/10, 1043/3, 1044, 1318, 1377/1, 1377/2, 1378, 1382, |
+| Grundstücksnummern | 365, 1040/6, 1042/4, 1038/2, 1378/1, 1378/2, 1378/3 |
 
-| Art der Altlast: | Altablagerung |
+| Art der Altlast: | Altstandort |
 
-| Datum der Altlastausweisung: | 5.9.1990 |
+| Datum der Altlastausweisung: | 5.09.1990 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 | ALTLAST K4: Flatschacherstraße/Lastenstraße |
 
@@ -242,7 +242,7 @@
 
 | Gemeinde: | Glanegg |
 
-| Katastralgemeinde: | Glanegg (72309) |
+| Katastralgemeinde: | Maria Feicht (72320) *) |
 
 | Grundstücksnummern: | 254/4 |
 
@@ -253,6 +253,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 14.12.2001 |
+
+*) Mit der Verordnung BGBl. II Nr. 113/2011 wurde die Katastralgemeinde aktualisiert. Die Katastralgemeinde Glanegg (72309) wurde durch die Katastralgemeinde Maria Feicht (72320) ersetzt.
 
 | ALTLAST K15: BBU Schlackendeponie neu |
 

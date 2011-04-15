@@ -216,21 +216,15 @@
 
 | ALTLAST N13: Gipsdeponie Jungbunzlauer |
 
-| Bezirk: | Mistelbach |
-
-| Gemeinde: | Großharras |
-
-| Katastralgemeinde: | Zwingendorf (13056) |
-
-| Grundstücksnummern: | 1364, 1380 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mistelbach Großharras Zwingendorf (13056) 1364, 1380 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 18.12.1991 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 | ALTLAST N14: Deponie Waggonreparaturwerkstätte |
 
@@ -340,13 +334,7 @@
 
 | ALTLAST N20: Raffinerie Vösendorf |
 
-| Bezirk: | Mödling |
-
-| Gemeinde: | Vösendorf |
-
-| Katastralgemeinde: | Vösendorf (16126) |
-
-| Grundstücksnummern: | .310, .785, 878/3, 878/5, 878/10, 878/11, 878/12 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Mödling Vösendorf Vösendorf (16126) 878/5, 878/10, 878/11, 878/12 |
 
 | Art der Altlast: | Altstandort |
 
@@ -355,6 +343,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 2.2.2000 |
+
+*) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .310, .785, 878/3 wurden gestrichen.
 
 | ALTLAST N21: VOEST-Schredderanlage Laxenburg |
 
@@ -490,13 +480,7 @@
 
 | ALTLAST N29: MKE Heidenreichstein |
 
-| Bezirk: | Gmünd |
-
-| Gemeinde: | Heidenreichstein |
-
-| Katastralgemeinde: | Heidenreichstein (7111) |
-
-| Grundstücksnummern: | .299/6, 300/1, 300/3, 300/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Gmünd Heidenreichstein Heidenreichstein (7111) 299/6, 302/1 |
 
 | Art der Altlast: | Altstandort |
 
@@ -505,6 +489,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 19.2.1999 |
+
+*) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 300/1, 300/3, 300/4 wurden durch die Grundstücksnummer 302/1 ersetzt.
 
 | ALTLAST N30: Deponie Glasfabrik Moosbrunn |
 
@@ -896,21 +882,15 @@
 
 | ALTLAST N52: Angerler Grube |
 
-| Bezirk: | Wiener Neustadt Land |
-
-| Gemeinde: | Theresienfeld |
-
-| Katastralgemeinde: | Theresienfeld (23436) |
-
-| Grundstücksnummern: | 473 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wiener Neustadt Land Theresienfeld Theresienfeld (23436) 473 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 2.6.2003 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 | ALTLAST N53: Teerfabrik Rütgers – Angern |
 
@@ -1133,3 +1113,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
+
+| ALTLAST N66: Wienersdorfer Dachpappenfabrik |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Baden Traiskirchen Oeynhausen (04022) 17/4, 17/5, 17/8 Wienersdorf (04038) 1189, 1405, .163/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.4.2011 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |

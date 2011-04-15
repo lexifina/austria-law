@@ -190,13 +190,7 @@
 
 | ALTLAST O11: Putzerei Gassl |
 
-| Bezirk: | Linz |
-
-| Gemeinde: | Linz |
-
-| Katastralgemeinde: | Katzbach (45214) |
-
-| Grundstücksnummern: | 274 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Linz Linz Katzbach (45214) .274 |
 
 | Art der Altlast: | Altstandort |
 
@@ -205,6 +199,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+
+*) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 274 wurde durch die Grundstücksnummer .274 ersetzt.
 
 | ALTLAST O12: Büromöbelfabrik Hali |
 
@@ -1134,21 +1130,15 @@
 
 | ALTLAST O65: Rappersberger Chemikalien |
 
-| Bezirk: | Linz |
-
-| Gemeinde: | Linz |
-
-| Katastralgemeinde: | Urfahr (45212) |
-
-| Grundstücksnummern: | 482/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Urfahr (45212) 482/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.9.2004 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 | ALTLAST O66: Putzerei Käferböck |
 
@@ -1206,21 +1196,15 @@
 
 | ALTLAST O69: Deponie Freistadt |
 
-| Bezirk: | Freistadt |
-
-| Gemeinde: | Freistadt |
-
-| Katastralgemeinde: | Freistadt (41002) |
-
-| Grundstücksnummern: | 252/3, 253, 262, 263/1, 263/2, 263/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Freistadt Freistadt Freistadt (41002) 252/1, 252/3, 253, 262, 263/1, 263/2, 263/3 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 1.6.2005 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 | ALTLAST O70: Trilager Lederfabrik |
 
@@ -1341,3 +1325,15 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
+
+| ALTLAST O77: Altreifen- und Altgummilager Ohlsdorf |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmunden Ohlsdorf Ohlsdorf (42147) 1621, 1625, 1626, 1628 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.4.2011 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |

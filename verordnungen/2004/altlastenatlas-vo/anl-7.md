@@ -162,15 +162,15 @@
 
 | ALTLAST T14: Deponie Ochsentanne |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Land Leutasch Leutasch (81118) 2880/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Land Leutasch Leutasch (81118) 2880/1, 2880/152 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 7.5.2001 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
 | ALTLAST T15: Deponie Erpfendorf |
 
