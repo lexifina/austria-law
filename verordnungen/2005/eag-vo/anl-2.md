@@ -1,81 +1,165 @@
 ### Anhang 2
 
-Von den Anforderungen des § 4 Abs. 1 ausgenommene Verwendungen
+## Von den Anforderungen des § 4 ausgenommene Verwendungen
 
-- 1. Quecksilber in Kompaktleuchtstofflampen in einer Höchstmenge von 5 mg je Lampe
+| Ausnahme | Anwendungsbereich und Gültigkeitsdaten |
 
-- 2. Quecksilber in stabförmigen Leuchtstofflampen für allgemeine Verwendungszwecke in folgenden Höchstmengen:
+| 1 | Quecksilber in einseitig gesockelten (Kompakt-) Leuchtstofflampen, die folgende Werte (je Brennstelle) nicht übersteigen: |
 
-– Halophosphat ...............................10 mg
+| 1a. | Für allgemeine Beleuchtungszwecke 30 W: 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen bis zum 31. Dezember 2012 3,5 mg je Brennstelle verwendet werden; nach dem 31. Dezember 2012 dürfen 2,5 mg je Brennstelle verwendet werden. |
 
-– Triphosphat mit normaler Lebensdauer ....... 5 mg
+| 1b. | Für allgemeine Beleuchtungszwecke ≥ 30 W und 50 W: 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 3,5 mg je Brennstelle verwendet werden. |
 
-– Triphosphat mit langer Lebensdauer ......... 8 mg
+| 1c. | Für allgemeine Beleuchtungszwecke ≥ 50 W und 150 W: 5 mg |
 
-- 3. Quecksilber in stabförmigen Leuchtstofflampen für besondere Verwendungszwecke
+| 1d. | Für allgemeine Beleuchtungszwecke ≥ 150 W: 15 mg |
 
-- 4. Quecksilber in anderen Lampen, die in diesem Anhang nicht gesondert genannt sind
+| 1e. | Für allgemeine Beleuchtungszwecke mit runder oder quadratischer Bauform und einem Röhrendurchmesser von ≤ 17 mm | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 7 mg je Brennstelle verwendet werden. |
 
-- 5. Blei im Glas von Kathodenstrahlröhren, elektronischen Bauteilen und Leuchtstoffröhren
+| 1f. | Für besondere Verwendungszwecke: 5 mg |
 
-- 6. Blei als Legierungselement in Stahl mit einem Bleianteil von bis zu 0,35 Gewichtsprozent, in Aluminium mit einem Bleianteil von bis zu 0,4 Gewichtsprozent und in Kupferlegierungen mit einem Bleianteil von bis zu 4 Gewichtsprozent
+| 2a. | Quecksilber in beidseitig gesockelten linearen Leuchtstofflampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Lampe) nicht übersteigen: |
 
-- 7. Blei in hochschmelzenden Loten (dh. Lötlegierungen auf Bleibasis mit einem Massenanteil von mindestens 85% Blei)
+| 2a. I | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 9 mm (z. B. T2): 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 4 mg je Lampe verwendet werden. |
 
-- 8. Blei in Loten für Server, Speichersysteme und Speicherarrays sowie Netzinfrastrukturausrüstungen für Vermittlung, Signalweiterleitung, Übertragung und Netzmanagement im Telekommunikationsbereich
+| 2a. II | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von ≥ 9 mm und ≤ 17 mm (z. B. T5): 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 3 mg je Lampe verwendet werden. |
 
-- 9. (Anm.: aufgehoben durch BGBl. II Nr. 183/2006)
+| 2a. III | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 17 mm und ≤ 28 mm (z. B. T8): 5 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 3,5 mg je Lampe verwendet werden. |
 
-- 10. Blei in keramischen Elektronikbauteilen (zB piezoelektronische Bauteile)
+| 2a. IV | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 28 mm (z. B. T12): 5 mg | Läuft am 31. Dezember 2012 ab; nach dem 31. Dezember 2012 dürfen 3,5 mg je Lampe verwendet werden. |
 
-- 11. Cadmium und Cadmiumverbindungen in elektrischen Kontakten sowie Cadmiumbeschichtungen, ausgenommen Verwendungen, die gemäß der Richtlinie 91/338/EWG zur zehnten Änderung der Richtlinie 76/769/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für Beschränkungen des Inverkehrsetzens und der Verwendung gewisser gefährlicher Stoffe und Zubereitungen, ABl. Nr. L 186 vom 12.07.1991 S. 59, verboten sind
+| 2a. V | Tri-Phosphor-Lampen mit langer Lebensdauer (≥ 25 000 Std.): 8 mg | Läuft am 31. Dezember 2011 ab; nach dem 31. Dezember 2011 dürfen 5 mg je Lampe verwendet werden. |
 
-- 12. Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken
+| 2b. | Quecksilber in anderen Leuchtstofflampen, die folgende Werte (je Lampe) nicht übersteigen: |
 
-- 13. (Anm.: aufgehoben durch BGBl. II Nr. 496/2008)
+| 2b. I | Lineare Halophosphatlampen mit Röhrendurchmesser von 28 mm (z. B. T10 und T12): 10 mg | Läuft am 13. April 2012 ab. |
 
-- 14. Blei in Bleibronze-Lagerschalen und -buchsen
+| 2b. II | Nichtlineare Halophosphatlampen (alle Durchmesser): 15 mg | Läuft am 13. April 2016 ab. |
 
-- 15. Blei in Einpresssteckverbindungen mit flexibler Zone
+| 2b. III | Nichtlineare Tri-Phosphor-Lampen mit einem Röhrendurchmesser von 17 mm (z. B. T9) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 15 mg je Lampe verwendet werden. |
 
-- 16. Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul
+| 2b. IV | Lampen für andere allgemeine Beleuchtungszwecke und für besondere Verwendungszwecke (z. B. Induktionslampen) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 15 mg je Lampe verwendet werden. |
 
-- 17. Blei und Cadmium in optischen Gläsern und Glasfiltern
+| 3. | Quecksilber in CCFL- (cold cathode fluorescent lamps) und EEFL-Lampen (external electrode fluorescent lamps) für besondere Verwendungszwecke, die folgende Werte (je Lampe) nicht übersteigen |
 
-- 18. Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80% und weniger als 85% Blei
+| 3a. | Kurze Lampen (≤ 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 3,5 mg je Lampe verwendet werden. |
 
-- 19. Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen
+| 3b. | Mittellange Lampen ( 500 mm und ≤ 1 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 5 mg je Lampe verwendet werden. |
 
-- 20. Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens
+| 3c. | Lange Lampen ( 1 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 13 mg je Lampe verwendet werden. |
 
-- 21. Bleihalogenide als Strahlungszusatz in Hochdruck-Gasentladungslampen (HID-Lampen) für professionelle Reprografieanwendungen
+| 4a. | Quecksilber in anderen Niederdruckentladungslampen (je Lampe) | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 15 mg je Lampe verwendet werden. |
 
-- 22. Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil von Blei von 1% oder weniger) von Gasentladungslampen bei Verwendung als Bräunungslampen mit Leuchtstoffen wie Bariumsilikat (BaSi2O5:Pb) oder Verwendung als Speziallampen für Reprografie auf Basis des Lichtpausverfahrens, Lithografie, Insektenfallen, fotochemische und Belichtungsprozesse mit Leuchtstoffen wie Magnesiumsilikat ((Sr,Ba)2MgSi2O7:Pb)
+| 4b. | Quecksilber in Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die bei Lampen mit verbessertem Farbwiedergabeindex Ra 60 folgende Werte (je Brennstelle) nicht übersteigen: |
 
-- 23. Blei mit Blei-Wismut-Zinn-Amalgam (PbBiSn-Hg) und Blei-Indium-Zinn-Amalgam (PbInSn-Hg) in speziellen Verbindungen als Hauptamalgam und mit Blei-Zinn-Amalgam (PbSn-Hg) als Zusatzamalgam in superkompakten Energiesparlampen
+| 4b. I | P ≤ 155 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 30 mg je Brennstelle verwendet werden. |
 
-- 24. Bleioxid in Glasloten zur Verbindung der vorderen und hinteren Glasscheibe von flachen Leuchtstofflampen für Flüssigkristallanzeigen (LCD)
+| 4b. II | 155 W P ≤ 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 40 mg je Brennstelle verwendet werden. |
 
-- 25. Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Borosilicatglas
+| 4b. III | P 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 40 mg je Brennstelle verwendet werden. |
 
-- 26. Blei als Verunreinigung in Faraday-Rotatoren mit ferrimagnetischen, mit Seltenen Erden dotierten Eisengranatfilmen (Rare Earth Iron Granet), die in faseroptischen Kommunikationssystemen verwendet werden
+| 4c. | Quecksilber in anderen Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Brennstelle) nicht übersteigen: |
 
-- 27. Blei in der Beschichtung von Fine-Pitch-Komponenten – anderen als Steckverbindern – mit einem Pitch von 0,65 mm oder weniger mit Eisen-Nickel-Leadframes oder Blei in der Beschichtung von Fine-Pitch-Komponenten – anderen als Steckverbindern – mit einem Pitch von 0,65 mm oder weniger mit Kupfer-Leadframes
+| 4c. I | P ≤ 155 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 25 mg je Brennstelle verwendet werden. |
 
-- 28. Blei in Lötmitteln für discoidale und Planar-Array-Vielschicht-Keramikkondensatoren mit metallisierten Löchern
+| 4c. II | 155 W P ≤ 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 30 mg je Brennstelle verwendet werden. |
 
-- 29. Bleioxid in Strukturelementen von Plasmadisplays (PDP) und SED-Displays (surface conduction electron emitter displays) wie der dielektrischen Schicht von Vorder- und Rückglas, der Bus-Elektrode, dem Black Stripe, der Adresselektrode, der Trenn-Barriere, der Glasfritte für die Befestigung (seal frit) und dem Glasfrittering (frit ring) sowie in Druckpasten
+| 4c. III | P 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; nach dem 31. Dezember 2011 dürfen 40 mg je Brennstelle verwendet werden. |
 
-- 30. Bleioxid im Glasmantel von BLB-Lampen (Schwarzlichtlampen)
+| 4d. | Quecksilber in Hochdruckquecksilber(dampf)lampen (HPMV) | Läuft am 13. April 2015 ab. |
 
-- 31. Bleilegierungen als Lötmittel für Wandler in leistungsstarken Lautsprechern (für mehrstündigen Betrieb bei einem Schalldruck von 125 dB-SPL und darüber)
+| 4e. | Quecksilber in Metallhalidlampen (MH) |
 
-- 32. Sechswertiges Chrom in Korrosionsschutzschichten von unlackierten Blechverkleidungen und metallischen Befestigungsteilen zur Verhinderung von Korrosion und zur Abschirmung gegen elektromagnetische Störfelder in Geräten der Kategorie 3 des Anhangs 1 (IT- und Telekommunikationsgeräte). Diese Ausnahmeregelung gilt bis zum 1. Juli 2007.
+| 4f. | Quecksilber in anderen Entladungslampen für besondere Verwendungszwecke, die in diesem Anhang nicht gesondert aufgeführt sind |
 
-- 33. Gebundenes Blei in Hochbleikristall, Bleikristall und Kristallglas gemäß § 1 Abs. 2 Z 1 bis 3 der Verordnung über die Kennzeichnung von Kristallglaserzeugnissen (Kristallglaskennzeichnungsverordnung), BGBl. Nr. 89/1996.
+| 5a. | Blei im Glas von Kathodenstrahlröhren |
 
-- 34. Cadmiumlegierungen als elektromechanische Lötmittel für elektrische Leiter, die direkt auf der voice coil in Wandlern in leistungsstarken Lautsprechern mit Schalldruck von 100 dB (A) und darüber verwendet werden
+| 5b. | Blei im Glas von Leuchtstoffröhren mit einem Massenanteil von höchstens 0,2 % Blei |
 
-- 35. Blei in Glasloten in quecksilberfreien flachen Leuchtstofflampen (beispielsweise für Flüssigkristallanzeigen (LCD), Designer- oder Industriebeleuchtung)
+| 6a. | Blei als Legierungselement in Stahl für Bearbeitungszwecke und in verzinktem Stahl mit einem Massenanteil von höchstens 0,35 % Blei |
 
-- 36. Bleioxid in Glasfritten zur Befestigung von Glasscheiben für Argon- und Krypton-Laserröhren
+| 6b. | Blei als Legierungselement in Aluminium mit einem Massenanteil von höchstens 0,4 % Blei |
+
+| 6c. | Kupferlegierung mit einem Massenanteil von bis zu 4 % Blei |
+
+| 7a. | Blei in hochschmelzenden Loten (d. h. Lötlegierungen auf Bleibasis mit einem Massenanteil von mindestens 85 % Blei) |
+
+| 7b. | Blei in Loten für Server, Speichersysteme und Speicherarrays sowie Netzinfrastrukturausrüstungen für Vermittlung, Signalweiterleitung, Übertragung und Netzmanagement im Telekommunikationsbereich |
+
+| 7c. I | Blei enthaltende elektrische und elektronische Bauteile in Glas oder Keramikwerkstoffen außer dielektrischer Keramik in Kondensatoren, z. B. piezoelektronische Geräte, oder in einer Glas- oder Keramikmatrixverbindung |
+
+| 7c. II | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von 125 V AC oder 250 V DC oder darüber |
+
+| 7c. III | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC | Läuft am 1. Januar 2013 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2013 in Verkehr gebracht wurden. |
+
+| 8a. | Cadmium und Cadmiumverbindungen in Thermosicherungen vom Typ ‚one shot pellet‘ | Läuft am 1. Januar 2012 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2012 in Verkehr gebracht wurden. |
+
+| 8b. | Cadmium und Cadmiumverbindungen in elektrischen Kontakten |
+
+| 9. | Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken bis zu einem Massenanteil von 0,75 % in der Kühllösung |
+
+| 9b. | Blei in Lagerschalen und -buchsen für Kältemittel enthaltende Kompressoren für Heiz-, Belüftungs-, Klima- und Kühlanwendungen (HVACR) |
+
+| 11a. | Blei in ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden |
+
+| 11b. | Blei in anderen als ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Läuft am 1. Januar 2013 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2013 in Verkehr gebracht wurden. |
+
+| 12. | Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul. | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden |
+
+| 13a. | Blei in Weißglas für optische Anwendungen |
+
+| 13b. | Cadmium und Blei in Filterglas und Glas für Reflexionsstandards |
+
+| 14. | Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80 % und weniger als 85 % Blei | Läuft am 1. Januar 2011 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Januar 2011 in Verkehr gebracht wurden. |
+
+| 15. | Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen |
+
+| 16. | Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens | Läuft am 1. September 2013 ab. |
+
+| 17. | Bleihalogenide als Strahlungszusatz in Hochdruck-Gasentladungslampen (HID-Lampen) für professionelle Reprografieanwendungen |
+
+| 18a. | Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil Blei von 1 % oder weniger) von Gasentladungslampen bei Verwendung als Speziallampen für Reprografie auf Basis des Lichtpausverfahrens, Lithografie, Insektenfallen, fotochemische und Belichtungsprozesse mit Leuchtstoffen wie Magnesiumsilikat ((Sr,Ba)2MgSi2O7:Pb) | Läuft am 1. Januar 2011 ab. |
+
+| 18b. | Blei als Aktivator im Leuchtstoffpulver (davon Massenanteil Blei von 1 % oder weniger) von Gasentladungslampen bei Verwendung als Bräunungslampen mit Leuchtstoffen wie Bariumsilikat (BaSi 2 O 5 :Pb) |
+
+| 19. | Blei mit PbBiSn-Hg und PbInSn-Hg in speziellen Verbindungen als Hauptamalgam und mit PbSn-Hg als Zusatzamalgam in superkompakten Energiesparlampen | Läuft am 1. Juni 2011 ab. |
+
+| 20. | Bleioxid in Glasloten zur Verbindung der vorderen und hinteren Glasscheibe von flachen Leuchtstofflampen für Flüssigkristallanzeigen (LCD) | Läuft am 1. Juni 2011 ab. |
+
+| 21. | Blei und Cadmium in Druckfarben zum Aufbringen von Emails auf Glas wie Borosilicatglas und Kalk-Natron-Glas |
+
+| 23. | Blei in der Beschichtung von Fine-Pitch-Komponenten — anderen als Steckverbindern — mit einem Pitch von 0,65 mm oder weniger | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden. |
+
+| 24. | Blei in Loten für discoidale und Planar-Array-Vielschicht-Keramikkondensatoren mit metallisierten Löchern |
+
+| 25. | Bleioxid in Strukturelementen von SED-Displays (surface conduction electron emitter displays (SED), insbesondere in der Glasfritte für die Befestigung (seal frit) und dem Glasfrittering (frit ring) |
+
+| 26. | Bleioxid im Glasmantel von BLB-Lampen (Schwarzlichtlampen) | Läuft am 1. Juni 2011 ab. |
+
+| 27. | Bleilegierungen als Lote für Wandler in leistungsstarken Lautsprechern (für mehrstündigen Betrieb bei einem Schalldruck von 125 dB/SPL und darüber) | Am 24. September 2010 abgelaufen. |
+
+| 29. | Gebundenes Blei in Kristallglas gemäß Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie 69/493/EWG des Rates1 |
+
+| 30. | Cadmiumlegierungen als elektrische/mechanische Lötmittel für elektrische Leiter, die direkt auf der Schwingspule in Wandlern in leistungsstarken Lautsprechern mit Schalldruck von 100 dB (A) und darüber verwendet werden |
+
+| 31. | Blei in Lötmitteln in quecksilberfreien flachen Leuchtstofflampen (z. B. für Flüssigkristallanzeigen, Design- oder Industriebeleuchtung) |
+
+| 32. | Bleioxid in Glasfritten zur Befestigung von Glasscheiben für Argon- und Krypton- Laserröhren |
+
+| 33. | Blei in Loten für das Löten von dünnen Kupferdrähten mit höchstens 100 μm Durchmesser in Leistungstransformatoren |
+
+| 34. | Blei in Trimmpotentiometern auf Cermet-Basis. |
+
+| 36. | Quecksilber als Inhibitor zur Vermeidung von Kathodensputtering bei DC-Plasmadisplays mit einem Gehalt von bis zu 30 mg pro Display | Läuft am 1. Juli 2010 ab. |
+
+| 37. | Blei in der Beschichtung von Hochspannungsdioden auf der Grundlage eines Zinkborat-Glasgehäuses |
+
+| 38. | Cadmium und Cadmiumoxid in Dickschichtpasten, die auf Aluminium-gebundenem Berylliumoxid eingesetzt werden |
+
+| 39. | Cadmium in farbkonvertierenden II–VI-basierten LEDs ( 10 μg Cd je mm2 Licht emittierende Fläche) zur Verwendung in Halbleiter-Beleuchtungen oder Display-Systemen | Läuft am 1. Juli 2014 ab. |
+
+Anmerkung: Für die Zwecke von Artikel 5 Absatz 1 Buchstabe a der Richtlinie 2002/95/EG wird als Konzentrationshöchstwert ein Massenanteil von jeweils 0,1 % Blei, Quecksilber, sechswertigem Chrom, polybromierten Biphenylen (PBB) oder polybromierten Diphenylethern (PBDE) je homogenem Werkstoff und von 0,01 % Cadmium je homogenem Werkstoff toleriert.
+
+________________________
+
+1 ABl. L 326 vom 29.12.1969, S. 36

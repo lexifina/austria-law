@@ -1,231 +1,57 @@
-Anhang 3
+### Anhang 3
 
-Einteilung der Geräte
+## Einteilung der Geräte
 
-____________________________________________________________________
+| Sammel- und Behandlungs-kategorien | Gerätekategorien gemäß Anhang 1 | Verwertungsziele des durchschnittlichen Gewichts je Gerät | Mengen-schwellen in kg für die Meldung eines Abhol-bedarfs |
 
-Sammel- und Gerätekategorien Verwertungsziele Mengen-
+| Verwertungs-quote in % | Quote der Wiederverwen-dung und der stofflichen Verwertung für Bauteile, Werkstoffe und Substanzen in % |
 
-Behandlungs- gemäß Anhang 1 des durchschnitt- schwellen
+| Großgeräte* | Haushaltsgroßgeräte (exkl. Kühl-, Gefrier- und Klimageräte | 80 | 75 | 4000 |
 
-kategorien lichen Gewichts in kg für
+| ITT-Geräte (exkl. Bildschirmgeräte | 75 | 65 |
 
-je Gerät die
+| Beleuchtungskörper – groß (exkl. Gasentladungslampen | 70 | 50 |
 
-_____________________ Meldung
+| Elektrische und elektronische Werkzeuge - groß | 70 | 50 |
 
-Quote der eines
+| Spiel-, Sport- und Freizeitgeräte - groß | 70 | 50 |
 
-Wieder- Abhol-
+| Automatische Ausgabegeräte ohne Kühlvorrichtung | 80 | 75 |
 
-ver- bedarfs
+| Medizinische Geräte - groß | - | - |
 
-wendung und der
+| Überwachungs- und Kontrollinstrumente - groß | 70 | 50 |
 
-Verwer- und der
+| Kühl- und Gefriergeräte | Kühl- und Gefriergeräte und Klimageräte | 80 | 75 | 2000 |
 
-tungs- stoff-
+| Automatische Ausgabegeräte mit Kühlvorrichtung | 80 | 75 |
 
-quote lichen
+| Bildschirmgeräte einschließlich Bildröhrengeräte | ITT-Geräte – Monitore (Kathodenstrahlröhre, LCD- und Plasmamonitore | 75 | 65 | 1500 |
 
-in % Ver-
+| Unterhaltungselektronik- Fernsehgeräte (Kathodenstrahlröhre, LCD- und Plasmamonitore | 75 | 65 |
 
-wertung
+| Überwachungs- und Kontrollinstrumente - Monitore | 70 | 50 |
 
-für
+| Elektrokleingeräte * | Haushaltskleingeräte | 70 | 50 | 1500 |
 
-Bauteile,
+| ITT-Geräte (exkl. Bildschirmgeräte) | 75 | 65 |
 
-Werkstoffe
+| Unterhaltungselektronik (exkl. Bildschirmgeräte) | 75 | 65 |
 
-und
+| Beleuchtungskörper – klein (exkl. Gasentladungslampen) | 70 | 50 |
 
-Substanzen
+| Elektrische und elektronische Werkzeuge - klein | 70 | 50 |
 
-in %
+| Spiel-, Sport- und Freizeitgeräte - klein | 70 | 50 |
 
-____________________________________________________________________
+| Medizinische Geräte - klein | - | - |
 
-Haushaltsgroßgeräte
+| Überwachungs- und Kontrollinstrumente - klein | 70 | 50 |
 
-(exkl. Kühl-,
+| Gasentladungs-lampen | Beleuchtungskörper (Gasentladungslampen) | - | 80 | 500 |
 
-Gefrier- und 80 75
+| Beleuchtungskörper – klein (LED-Lampen mit standardisierter Fassung) | 70 | 50 |
 
-Klimageräte)
+_______________________________
 
-__________________________________________
-
-ITT-Geräte (exkl.
-
-Bildschirmgeräte) 75 65
-
-__________________________________________
-
-Beleuchtungskörper
-
-– groß (exkl. 70 50
-
-Gasentladungslampen)
-
-__________________________________________
-
-Elektrische und
-
-Großgeräte*1) elektronische 70 50 4000
-
-Werkzeuge – groß
-
-__________________________________________
-
-Spiel-, Sport- und
-
-Freizeitgeräte – 70 50
-
-groß
-
-__________________________________________
-
-Automatische
-
-Ausgabegeräte ohne 80 75
-
-Kühlvorrichtung
-
-__________________________________________
-
-Medizinische Geräte
-
-– groß - -
-
-__________________________________________
-
-Überwachungs- und
-
-Kontrollinstrumente 70 50
-
-– groß
-
-____________________________________________________________________
-
-Kühl- und Kühl- und
-
-Gefriergeräte Gefriergeräte und 80 75
-
-Klimageräte
-
-__________________________________________ 2000
-
-Automatische
-
-Ausgabegeräte mit 80 75
-
-Kühlvorrichtung
-
-____________________________________________________________________
-
-ITT-Geräte –
-
-Monitore
-
-(Kathodenstrahl- 75 65
-
-röhre, LCD- und
-
-Plasmamonitore)
-
-__________________________________________
-
-Bildschirm- Unterhaltungs-
-
-geräte elektronik –
-
-einschließlich Fernsehgeräte
-
-Bildröhren- (Kathodenstrahl- 75 65 1500
-
-geräte röhre, LCD- und
-
-Plasmamonitore)
-
-__________________________________________
-
-Überwachungs- und
-
-Kontroll-
-
-instrumente – 70 50
-
-Monitore
-
-____________________________________________________________________
-
-Elektroklein- Haushaltsklein-
-
-geräte*1) geräte 70 50 1500
-
-__________________________________________
-
-ITT-Geräte (exkl.
-
-Bildschirmgeräte) 75 65
-
-__________________________________________
-
-Unterhaltungs-
-
-elektronik (exkl. 75 65
-
-Bildschirmgeräte)
-
-__________________________________________
-
-Beleuchtungskörper
-
-– klein (exkl.
-
-Gasentladungs- 70 50
-
-lampen)
-
-__________________________________________
-
-Elektrische und
-
-elektronische 70 50
-
-Werkzeuge – klein
-
-__________________________________________
-
-Spiel-, Sport- und
-
-Freizeitgeräte – 70 50
-
-klein
-
-__________________________________________
-
-Medizinische Geräte
-
-– klein - -
-
-__________________________________________
-
-Überwachungs- und
-
-Kontrollinstrumente 70 50
-
-– klein
-
-____________________________________________________________________
-
-Gasentla- Beleuchtungskörper
-
-dungslampen (Gasentladungs- - 80 500
-
-lampen)
-
-____________________________________________________________________
-
-*1) Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer oder gleich 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner als 50 cm ist.
+* Als „große Geräte“ werden Geräte angesehen, deren größte Kantenlänge größer oder gleich 50 cm ist, als „kleine Geräte“ solche, deren größte Kantenlänge kleiner als 50 cm ist.
