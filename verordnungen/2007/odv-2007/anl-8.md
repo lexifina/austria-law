@@ -1,6 +1,6 @@
 ### Anlage VIII
 
-### Selbstregulierungsinitiativen (gemäß § 16)
+### Selbstregulierung (gemäß § 16)
 
 Zusätzlich zu der grundlegenden rechtlichen Anforderung, dass Selbstregulierungsinitiativen mit sämtlichen Bestimmungen des Vertrags von Nizza, BGBl. III Nr. 4/2003, insbesondere des Binnenmarkt- und des Wettbewerbsrechts, sowie mit den internationalen Verpflichtungen der EU einschließlich der multilateralen Handelsbestimmungen in Einklang stehen müssen, kann folgende nicht erschöpfende Liste von Orientierungskriterien zur Beurteilung der Zulässigkeit von Selbstregulierungsinitiativen als Alternative zu einer Durchführungsmaßnahme im Rahmen der Richtlinie 2005/32/EG dienen:
 
@@ -32,10 +32,10 @@ Selbstregulierungsinitiativen müssen ein gründlich konzipiertes Überwachungss
 
 Die Kosten der Verwaltung von Selbstregulierungsinitiativen, besonders was die Überwachung angeht, dürfen keine gegenüber den Zielen der Initiative und den sonstigen verfügbaren politischen Instrumenten unverhältnismäßige administrative Belastung mit sich bringen.
 
-### 8. Nachhaltigkeit
+8. Nachhaltigkeit
 
-Selbstregulierungsinitiativen haben der politischen Zielsetzung der Richtlinie 2005/32/EG einschließlich des integrierten Ansatzes Rechnung zu tragen und im Einklang mit den wirtschafts- und sozialpolitischen Aspekten einer nachhaltigen Entwicklung zu stehen. Die Belange der Verbraucher (Gesundheit, Lebensqualität und wirtschaftliche Belange) sind zu wahren.
+Selbstregulierungsinitiativen tragen der politischen Zielsetzung der Richtlinie 2009/125/EG einschließlich des integrierten Ansatzes Rechnung und stehen im Einklang mit den wirtschafts- und sozialpolitischen Aspekten einer nachhaltigen Entwicklung. Die Belange der Verbraucher, nämlich solche der Gesundheit und Lebensqualität und wirtschaftliche Belange, sind zu wahren.
 
-### 9. Kompatibilität von Anreizen
+9. Kompatibilität von Anreizen
 
-Selbstregulierungsinitiativen sind nicht dazu angetan, die erwarteten Ergebnisse zu erbringen, wenn sonstige Faktoren und Anreize – beispielsweise der Druck des Marktes – den an der Aktion Beteiligten widersprüchliche Signale senden.
+Selbstregulierungsinitiativen sind nicht dazu angetan, die erwarteten Ergebnisse zu erbringen, wenn sonstige Faktoren und Anreize – Druck des Marktes, Besteuerung und nationales Recht – den an der Selbstregulierungsinitiative Beteiligten widersprüchliche Signale senden. Politische Konsequenz ist in dieser Hinsicht von entscheidender Bedeutung und muss bei der Bewertung der Wirksamkeit der Initiative berücksichtigt werden.

@@ -1,17 +1,25 @@
 ### Anlage IV
 
-### Konformitätserklärung (gemäß § 5 Abs. 3)
+### Interne Entwurfskontrolle (gemäß § 8)
 
-Die EG-Konformitätserklärung muss folgende Angaben enthalten:
+- 1. In dieser Anlage wird das Verfahren beschrieben, nach dem der Hersteller oder sein Bevollmächtigter, der den in Z 2 genannten Verpflichtungen nachkommt, gewährleistet und erklärt, dass ein energiebetriebenes Produkt die Anforderungen der jeweils geltenden ergänzenden Rechtsvorschrift erfüllt. Die Konformitätserklärung kann für ein Produkt oder mehrere Produkte ausgestellt werden und ist vom Hersteller aufzubewahren.
 
-- 1. Name und Anschrift des Herstellers oder seines Bevollmächtigten;
+- 2. Der Hersteller muss technische Unterlagen zusammenstellen, anhand deren es möglich ist, die Übereinstimmung des energiebetriebenen Produkts mit den Anforderungen der jeweils geltenden ergänzenden Rechtsvorschrift zu beurteilen. Die technischen Unterlagen haben insbesondere zu umfassen:
 
-- 2. eine für die eindeutige Bestimmung des Produkts hinreichend ausführliche Beschreibung;
+  - a) eine allgemeine Beschreibung des Produkts und der Verwendung, für die es vorgesehen ist;
 
-- 3. gegebenenfalls die Fundstellen der angewandten harmonisierten Normen;
+  - b) die Ergebnisse der vom Hersteller durchgeführten Analysen der Umweltauswirkungen und/oder Verweise auf einschlägige Literatur oder Fallstudien, auf die der Hersteller sich bei der Bewertung und Dokumentierung der Lösungen für die Gestaltung des Produkts und bei seinen diesbezüglichen Entscheidungen gestützt hat;
 
-- 4. gegebenenfalls die sonstigen angewandten technischen Normen und Spezifikationen;
+  - c) das ökologische Profil, sofern in der ergänzenden Rechtsvorschrift vorgeschrieben;
 
-- 5. gegebenenfalls die Erklärung der Übereinstimmung mit anderen einschlägigen Rechtsvorschriften der EU, die die CE-Kennzeichnung vorsehen;
+  - d) die Beschreibung der Umweltaspekte der Gestaltung des Produkts;
 
-- 6. Name und Unterschrift der für den Hersteller oder seinen Bevollmächtigten zeichnungsberechtigten Person.
+  - e) eine Liste der in § 10 genannten Normen, die ganz oder
+
+teilweise angewandt wurden, und eine Beschreibung der Lösungen, mit denen den Anforderungen der jeweils geltenden ergänzenden Rechtsvorschrift entsprochen wird, falls keine Normen nach § 10 angewandt wurden oder falls die Normen den Anforderungen der ergänzenden Rechtsvorschrift nicht vollständig Rechnung tragen;
+
+  - f) die Angaben nach Anlage I Teil 2 zu den umweltrelevanten Gestaltungsmerkmalen des Produkts;
+
+  - g) die Ergebnisse der Messungen zur Prüfung der Übereinstimmung des Produkts mit den Ökodesign-Anforderungen einschließlich Angaben zur Konformität dieser Messungen im Vergleich zu den Ökodesign-Anforderungen der jeweils geltenden ergänzenden Rechtsvorschrift.
+
+- 3. Der Hersteller hat den Fertigungsprozess so zu gestalten und zu überwachen, dass das Produkt den in Z 2 genannten Angaben entspricht und die Anforderungen der jeweils geltenden ergänzenden Rechtsvorschrift erfüllt.
