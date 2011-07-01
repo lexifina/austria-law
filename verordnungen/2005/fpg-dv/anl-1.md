@@ -1,3 +1,3 @@
 ### Anlage A
 
-/Dokumente/Bundesnormen/NOR40114142/image001.png
+/Dokumente/Bundesnormen/NOR40129669/hauptdokument.img1is.png
