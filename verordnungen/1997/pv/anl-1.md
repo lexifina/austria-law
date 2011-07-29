@@ -28,7 +28,7 @@ Amfepramon
 
 Aminorex
 
-Barbital
+Barbital,ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen, und je Packungseinheit nicht mehr als 20g Barbital, berechnet als Säure, enthalten.
 
 Benzfetamin
 
