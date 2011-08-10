@@ -1,20 +1,18 @@
-### Anhang
+## Anhang
 
-A. Zu erhebende Merkmale für Personen, für die ein Lohnzettel ausgestellt wurde:
+## A. Zu erhebende Merkmale für Personen, für die ein Lohnzettel ausgestellt wurde:
 
 Alle im Lohnzettel ausgewiesenen Beträge (Art und Höhe)
-
-Name
-
-Adresse
 
 Ort
 
 Postleitzahl
 
-Sozialversicherungsnummer
+Geburtsjahr
 
-Subjektidentifikationsnummer des Bundesministeriums für Finanzen
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen, falls kein bPK für diese
+
+Person verfügbar ist
 
 Geschlecht
 
@@ -24,15 +22,17 @@ Soziale Stellung
 
 Finanzamts- und Steuernummer des Lohnzettelausstellers
 
-Beginn und Ende des (Lohn)zahlungszeitraums
+Beginn und Ende des (Lohn)Zahlungszeitraums
 
 sowie alle sonstigen im Lohnzettel ausgewiesenen und EDV-mäßig gespeicherten Merkmale
 
-B. Zu erhebende Merkmale für Lohnzettelaussteller:
+außer Name, Adresse und Sozialversicherungsnummer
+
+## B. Zu erhebende Merkmale für Lohnzettelaussteller:
 
 Name
 
-Indikation zum Abgabepflichtigen (“Firma”, Titel usw.)
+Anrede wie z. B. „Firma“, Titel usw.
 
 Adresse
 
@@ -40,25 +40,25 @@ Postleitzahl
 
 Gemeindekennziffer des Wohnortes
 
-Klassifizierung (dh. zugehöriger Code) laut ÖNACE
+Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 
 Rechtsform
 
-Firmenbuchnummer (falls vorhanden) Umsatzsteuer-Identifikationsnummer (falls vorhanden) Subjektidentifikationsnummer des Bundesministeriums für Finanzen Finanzamts- und Steuernummer (mit Referatsnummer)
+Firmenbuchnummer (falls vorhanden)
 
-Aktenkennzeichnung
+Umsatzsteuer-Identifikationsnummer (falls vorhanden)
 
-Einhebungsschlüssel I
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
-Einhebungsschlüssel II
+Finanzamts- und Steuernummer (mit Referatsnummer)
 
-C. Zu erhebende Merkmale für Personen, für die ein Einkommensteuerbescheid ausgestellt wird:
+## C. Zu erhebende Merkmale für Personen, für die ein Einkommensteuerbescheid ausgestellt wurde:
 
 Alle ausgewiesenen Beträge (Art und Höhe)
 
 Name
 
-Indikation zum Abgabepflichtigen (Titel usw.)
+Anrede wie z. B. Titel usw.
 
 Adresse
 
@@ -70,23 +70,21 @@ Geschlecht
 
 Familienstand
 
-Sozialversicherungsnummer
+Geburtsjahr
 
-Branchenkennzeichnung
+Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 
-Klassifizierung (dh. zugehöriger Code) laut ÖNACE Subjektidentifikationsnummer des Bundesministeriums für Finanzen Finanzamts- und Steuernummer
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
-sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig gespeicherten Merkmale
+Finanzamts- und Steuernummer
 
-D. Zu erhebende Merkmale für Personen, für die ein Arbeitnehmerveranlagungsbescheid ausgestellt wird:
+sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig
+
+gespeicherten Merkmale außer Sozialversicherungsnummer und Branchenkennzeichnung
+
+## D. Zu erhebende Merkmale für Personen, für die ein Arbeitnehmerveranlagungs-Bescheid ausgestellt wurde:
 
 Alle ausgewiesenen Beträge (Art und Höhe)
-
-Name
-
-Indikation zum Abgabepflichtigen (Titel usw.)
-
-Adresse
 
 Postleitzahl
 
@@ -96,37 +94,41 @@ Geschlecht
 
 Familienstand
 
-Sozialversicherungsnummer
+Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 
-Branchenkennzeichnung
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen, falls kein bPK für diese
 
-Klassifizierung (dh. zugehöriger Code) laut ÖNACE Subjektidentifikationsnummer des Bundesministeriums für Finanzen Finanzamts- und Steuernummer
+Person verfügbar ist
 
 sowie alle sonstigen im Bescheid ausgewiesenen und EDV-mäßig gespeicherten Merkmale
 
-E. Zu erhebende Merkmale für Personen, die eine Transferzahlung bezogen haben:
+außer Name, Anrede wie z. B. Titel etc., Adresse, Sozialversicherungsnummer,
 
-Name
+Branchenkennzeichnung und Finanzamts- und Steuernummer
 
-Adresse
+## E. Zu erhebende Merkmale für Personen, die eine Transferzahlung bezogen haben:
 
 Postleitzahl
+
+Staatencode (bei ausländischer Postleitzahl)
 
 Die Art und Höhe der bezogenen Transferzahlung
 
 Datum des Beginns und des Endes des Bezugs der Transferzahlung
 
-Sozialversicherungsnummer
+Geburtsjahr
 
-Subjektidentifikationsnummer des Bundesministeriums für Finanzen (falls vorhanden)
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen (falls vorhanden und falls
 
-F. Zu erhebende Merkmale für Unternehmer oder sonstige juristische Personen, für die ein Umsatzsteuerbescheid ausgestellt wird:
+kein bPK für diese Person verfügbar ist)
+
+## F. Zu erhebende Merkmale für Unternehmer oder sonstige juristische Personen, für die ein Umsatzsteuerbescheid ausgestellt wurde:
 
 Alle ausgewiesenen Beträge (Art und Höhe)
 
 Name
 
-Indikation zum Abgabepflichtigen (Titel, “Firma”, “Verein” usw.)
+Anrede wie z. B. Titel, „Firma“, „Verein“ usw.
 
 Adresse
 
@@ -134,9 +136,7 @@ Postleitzahl
 
 Gemeindekennziffer
 
-Branchenkennzeichnung
-
-Klassifizierung (dh. zugehöriger Code) laut ÖNACE
+Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 
 Rechtsform
 
@@ -146,17 +146,19 @@ Umsatzsteuer-Identifikationsnummer (falls vorhanden)
 
 Finanzamts- und Steuernummer
 
-Bezugskonto II
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
-Subjektidentifikationsnummer des Bundesministeriums für Finanzen sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig gespeicherten Merkmale
+sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig
 
-G. Zu erhebende Merkmale für Unternehmer oder sonstige juristische Personen, für die ein Körperschaftsteuerbescheid ausgestellt wurde:
+gespeicherten Merkmale außer Branchenkennzeichnung und Bezugskonto II
+
+## G. Zu erhebende Merkmale für Unternehmer oder sonstige juristische Personen, für die ein Körperschaftsteuerbescheid ausgestellt wurde:
 
 Alle im Zusammenhang mit der Steuerfestsetzung ausgewiesenen Beträge (Art und Höhe)
 
 Name
 
-Indikation zum Abgabepflichtigen (“Firma”, “Verein” usw.)
+Anrede wie z. B. „Firma“, „Verein“ usw.
 
 Adresse
 
@@ -164,17 +166,23 @@ Postleitzahl
 
 Gemeindekennziffer
 
-Branchenkennzeichnung
-
-Klassifizierung (dh. zugehöriger Code) laut ÖNACE
+Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 
 Rechtsform
 
-Firmenbuchnummer (falls vorhanden) Umsatzsteuer-Identifikationsnummer (falls vorhanden) Finanzamts- und Steuernummer
+Firmenbuchnummer (falls vorhanden)
 
-Subjektidentifikationsnummer des Bundesministeriums für Finanzen sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig gespeicherten Merkmale
+Umsatzsteuer-Identifikationsnummer (falls vorhanden)
 
-H. Zu erhebende Merkmale für Steuerpflichtige, deren Finanzamtsoder/und Steuernummer sich seit der jeweils vorigen Datenlieferung an die Statistik Österreich geändert hat:
+Finanzamts- und Steuernummer
+
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen
+
+sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig
+
+gespeicherten Merkmale außer Branchenkennzeichnung
+
+## H. Zu erhebende Merkmale für Steuerpflichtige, deren Finanzamts- oder/und Steuernummer sich seit der jeweils vorigen Datenlieferung an die Bundesanstalt Statistik Österreich geändert hat:
 
 Nummer des früheren Finanzamts
 
@@ -191,3 +199,33 @@ Datum der Löschung der alten Steuernummer
 Indikation zur Änderung der Steuernummer
 
 UID-Nummer (falls vorhanden)
+
+## I. Zu erhebende Merkmale für alle zur Abgabe einer Umsatzsteuervoranmeldung Verpflichteten:
+
+Alle ausgewiesenen Beträge (Art und Höhe)
+
+Name
+
+Anrede wie z. B. „Firma“, „Verein“ usw.
+
+Adresse
+
+Postleitzahl
+
+Gemeindekennziffer
+
+Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
+
+Rechtsform
+
+Firmenbuchnummer (falls vorhanden)
+
+Umsatzsteuer-Identifikationsnummer
+
+Finanzamts- und Steuernummer
+
+Subjektidentifikationsnummer des Bundesministeriums für Finanzen
+
+sowie alle sonstigen in der Umsatzsteuervoranmeldung ausgewiesenen und EDV-mäßig
+
+gespeicherten Merkmale
