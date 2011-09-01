@@ -120,17 +120,45 @@
 
 | Investmentfondsgesetz | Euro |
 
-| 27. | Bewilligung der Zusammenlegung von Fondsvermögen von Kapitalanlagefonds (§ 3 Abs. 2 des Investmentfondsgesetzes - InvFG, BGBl. Nr. 532/1993 Art. II, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 80/2003) ……………….. | 175 |
+| 27. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungs-gesellschaft (§ 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 InvFG 2011, BGBl. I Nr. 77) .................................................................................................... | 4000 |
 
-| 28. | Bewilligung der Beendigung der Verwaltung (§ 14 InvFG) ……………...…….. | 175 |
+| 27a. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) …………… | 750 |
 
-| 29. | Bewilligung der Übertragung der Verwaltung eines Kapitalanlagefonds auf eine andere Kapitalanlagegesellschaft (§ 15 Abs. 2 InvFG) ……………….……..….. | 175 |
+| 28. | Bewilligung der Bestellung der Depotbank (§ 41 Abs. 1 und § 50 Abs. 2 Z 3 InvFG 2011) ........................................................................................................ | 220 |
 
-| 30. | Bewilligung der Fondsbestimmungen (§ 22 Abs. 1 InvFG) ………………….… | 330 |
+| 28a. | Bewilligung des Wechsels der Depotbank (§ 61 Abs. 2 InvFG 2011) ................ | 220 |
 
-| 31. | Bewilligung der Änderung der Fondsbestimmungen (§ 22 Abs. 3 InvFG) | 175 |
+| 29. | Bewilligung der Fondsbestimmungen (§ 50 Abs. 2 Z 1 und § 53 Abs. 2 InvFG 2011) ................................................................................................................... | 220 |
 
-| 32. | Bewilligung der Bestellung und des Wechsels der Depotbank (§ 23 Abs. 1 InvFG) ……………………………………………………………………..……. | 330 |
+| 29a. | Bewilligung der Änderung der Fondsbestimmungen (§ 53 Abs. 4 InvFG 2011).................................................................................................................... | 220 |
+
+| 30. | Bewilligung der Verwaltung des OGAW durch die antragstellende Verwaltungsgesellschaft (§ 50 Abs. 2 Z 2 InvFG 2011) ……………………… | 220 |
+
+| 30a. | Bewilligung der Kündigung der Verwaltung eines OGAW (§ 60 Abs. 1 InvFG 2011) ................................................................................................................... | 175 |
+
+| 30b. | Bewilligung der Übertragung der Verwaltung eines OGAW auf eine andere Verwaltungsgesellschaft (§ 61 Abs. 1 InvFG 2011) ............................................ | 175 |
+
+| 30c. | Bewilligung der Übertragung der Verwaltung eines OGAW von der Depotbank auf eine andere Verwaltungsgesellschaft (§ 62 Abs. 2 InvFG 2011) .................. | 175 |
+
+| 31. | Bewilligung der Abspaltung (§ 65 Abs. 1 InvFG 2011) ..................................... | 220 |
+
+| 31a. | Bewilligung der Verschmelzung eines in Österreich bewilligten übertragenden OGAW (§ 115 Abs. 1 InvFG 2011) .................................................................... | 1 000 |
+
+| 31b. | Bewilligung der Beendung der Verwaltung eines OGAW durch Übertragung oder der Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) ...................................................... | 175 |
+
+| 32. | Bewilligung der Master-Feeder-Struktur (§ 95 Abs. 1 InvFG 2011) ................... | 1 000 |
+
+| 32a. | Bewilligung der Anlage des Vermögens eines Feeder-OGAW in Anteile eines anderen Master-OGAW im Falle einer Abwicklung des Master-OGAW (§ 101 Abs. 1 Z 1 InvFG 2011) ...................................................................................... | 1 000 |
+
+| 32b. | Bewilligung der Umwandlung eines Feeder-OGAW in einen OGAW, der kein Feeder-OGAW ist, im Falle einer Abwicklung des Master-OGAW (§ 101 Abs. 1 Z 2 InvFG 2011) ....................................................................................... | 220 |
+
+| 32c. | Bewilligung des Verbleibs eines Feeder-OGAW im Master-OGAW im Falle einer Verschmelzung oder Spaltung des Master-OGAW oder des Verbleibs des Feeder-OGAW in einem anderen OGAW, der aus der Verschmelzung oder Spaltung des Master-OGAW hervorgeht (§ 104 Abs. 1 Z 1 InvFG 2011) ….….. | 220 |
+
+| 32d. | Bewilligung des Wechsels eines Feeder-OGAW in einen anderen Master-OGAW im Falle einer Verschmelzung oder Spaltung des Master OGAW (§ 104 Abs. 1 Z 2 InvFG 2011) ...................................................................................... | 1 000 |
+
+| 32e. | Bewilligung der Umwandlung eines Feeder-OGAW in einen OGAW, der kein Feeder-OGAW ist, im Falle einer Verschmelzung oder Umwandlung des Master-OGAW (§ 104 Abs. 1 Z 3 InvFG 2011) .................................................. | 220 |
+
+| 32f. | Ausstellung einer Bescheinigung gemäß Art. 2 der Verordnung (EU) Nr. 584/2010 (§ 139 Abs. 2 InvFG) ) .................................................................. | 150 |
 
 | Pfandbriefgesetz | Euro |
 
@@ -147,6 +175,20 @@
 | 33d. | Bewilligung für die Änderung der Rechtsform; Bewilligung für die Spaltung von Zahlungsinstituten; Bewilligung für die Verschmelzung oder Vereinigung von Zahlungsinstituten oder von Zahlungsinstituten mit sonstigen Unternehmen (§ 11 Abs. 2 ZaDiG in Verbindung mit § 21 Abs. 1a bis 3 BWG)………..………………………………………..… | 900 |
 
 | 33e. | Bewilligung einer Änderung der Methode gemäß § 16 Abs. 1 ZaDiG zur Berechnung der Eigenmittel (§ 16 Abs. 3 ZaDiG).............................................. | 500 |
+
+| EGeldgesetz 2010 | Euro |
+
+| 33f. | Erteilung der Konzession zur Ausgabe von E-Geld (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010) ....................... | 3 200 |
+
+| 33g. | Erweiterung der Konzession eines E-Geld-Institutes zur Erbringung von Zahlungsdiensten (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 E-Geldgesetz 2010) ............................................................................................................................... | 650 |
+
+| 33h. | Bewilligung einer Änderung der Methode gemäß § 16 Abs. 1 ZaDiG zur Berechnung der Eigenmittel (§ 11 Abs. 3 Z 1 E-Geldgesetz 2010 in Verbindung mit § 16 Abs. 3 und 4 ZaDiG) …..…..….…..…..…..…..…..….. | 500 |
+
+| 33i. | Bewilligung einer Ermittlung des Eigenmittelerfordernisses für die Ausgabe von E-Geld aufgrund von Schätzung (§ 11 Abs. 4 E-Geldgesetz 2010) …..….... | 500 |
+
+| 33j. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 8 Abs. 1 EGeldgesetz 2010 in Verbindung mit § 20a Abs. 2 BWG) ................................ | 400 |
+
+| 33k. | Bewilligung der Änderung der Rechtsform; Bewilligung der Spaltung von E-Geld-Instituten; Bewilligung der Verschmelzung oder Vereinigung von E-Geld-Instituten oder von E-Geld-Instituten mit sonstigen Unternehmen (§ 8 Abs. 4 E-Geldgesetz 2010 in Verbindung mit § 21 Abs. 1a bis 3 BWG). | 900 |
 
 | Rechnungskreis 2 (Versicherungsaufsicht) |
 
