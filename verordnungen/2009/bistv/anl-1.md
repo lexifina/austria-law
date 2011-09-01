@@ -6,7 +6,7 @@ Bildungsstandards legen konkrete Lernergebnisse fest. Diese Lernergebnisse basie
 
 Kompetenzmodelle strukturieren die Bildungsstandards innerhalb eines Unterrichtsgegenstandes. Von den möglichen Gliederungsebenen werden in den folgenden Bestimmungen zwei angesprochen:
 
-- - die übergeordneten Kompetenzbereiche (wie zB „Operieren; Modellbilden“ bzw. „Geometrische Figuren und Körper; Zahlen und Maße“ in Mathematik; „Lesen – Umgang mit Texten und Medien“ bzw. „Schreiben/Verfassen von Texten“ in Deutsch und in Lebender Fremdsprache/Englisch).
+- - die übergeordneten Kompetenzbereiche (wie zB „Operieren; Modellbilden“ bzw. „Geometrische Figuren und Körper; Zahlen und Maße“ in Mathematik; „Lesen – Umgang mit Texten und Medien“ bzw. „Schreiben/Verfassen von Texten“ in Deutsch und in (Erster) Lebender Fremdsprache/Englisch).
 
 - - Kompetenzen als unterste Gliederungsebene werden als angestrebtes Verhalten bzw. beobachtbare Handlungen („Die Schülerinnen und Schüler können ...“) beschrieben und stellen die Bildungsstandards dar.
 
@@ -208,9 +208,7 @@ Kompetenzen: Die Schülerinnen und Schüler können
 
 - - beim Ab- und Aufschreiben orthografische Regelhaftigkeiten erfassen.
 
-Regelungen für normgerechtes Schreiben kennen und anwenden
-
-Kompetenzen: Die Schülerinnen und Schüler
+Regelungen für normgerechtes Schreiben kennen und anwenden Kompetenzen: Die Schülerinnen und Schüler
 
 - - kennen die wichtigsten Regeln der Rechtschreibung und können sie anwenden,
 
@@ -280,7 +278,7 @@ Kompetenzen: Die Schülerinnen und Schüler können
 
 ## 2. Abschnitt
 
-### Mathematik
+## Mathematik
 
 ### Allgemeine mathematische Kompetenzen
 
@@ -684,7 +682,7 @@ Kompetenzen: Die Schülerinnen und Schüler
 
 ## 2. Abschnitt
 
-### Lebende Fremdsprache (Englisch)
+### (Erste) Lebende Fremdsprache (Englisch)
 
 ### Kompetenzbereich: Hören
 
