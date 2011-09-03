@@ -2,9 +2,9 @@
 
 ### (Änderung von Anhang XIV MSV 2010)
 
-## Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Maschinen und von Sicherheitsbauteilen für Maschinen
+### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Maschinen und von Sicherheitsbauteilen für Maschinen
 
-| (Stand: 08. April 2011) |
+| (Stand: 20. Juli 2011) |
 
 ### Vorbemerkung
 
@@ -14,9 +14,7 @@ Die Normen ÖNORM EN, ÖVE/ÖNORM EN und ÖVE EN sind beim Österreichischen Nor
 
 Die Normen ÖVE/ÖNORM EN und ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (ÖVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail: verkauf@ove.at, Internet: www.ove.at, zu beziehen.
 
-Die aktuelle Liste der harmonisierten Europäischen Normen kann in englischer Sprache unter folgender Internet-Adresse der Europäischen Kommission eingesehen und abgerufen werden:
-
-http://ec.europa.eu/enterprise/newapproach/standardization/harmstds/reflist/machines.html
+Die aktuelle Liste der harmonisierten Europäischen Normen kann in englischer Sprache unter folgender Internet-Adresse der Europäischen Kommission eingesehen und abgerufen werden: http://ec.europa.eu/enterprise/newapproach/standardization/harmstds/reflist/machines.html
 
 ### EN 81-3:2000-11 + A1:2008-07 + AC:2009-07 (= ÖNORM EN 81-3:2010-02-01)
 
@@ -126,17 +124,15 @@ Sicherheit von Verpackungsmaschinen – Teil 7: Sammelpackmaschinen
 
 (CEN TC 146/K 068, angenommen 2006-04-20 bzw. 2008-05-25, harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 415-8:2008-01 (= ÖNORM EN 415-8:2008-10-01)
+### EN 415-8:2008-01 (= ÖNORM EN 415-8:2011-07-01)
 
-Sicherheit von Verpackungsmaschinen – Teil 8: Umreifungs-Verschließmaschinen
+Sicherheit von Verpackungsmaschinen – Teil 8: Umreifungsmaschinen
 
 (CEN TC 146/K 068, angenommen 2007-12-14, harmonisiert 2009/C 214/01 – 2009-09-08)
 
 ### EN 415-9:2009-08 (= ÖNORM EN 415-9:2010-02-01)
 
-Sicherheit von Verpackungsmaschinen – Teil 9: Verfahren zur Geräuschmessung bei
-
-Verpackungsmaschinen, Verpackungslinien und Hilfseinrichtungen – Genauigkeitsklassen 2 und 3
+Sicherheit von Verpackungsmaschinen – Teil 9: Verfahren zur Geräuschmessung bei Verpackungsmaschinen, Verpackungslinien und Hilfseinrichtungen – Genauigkeitsklassen 2 und 3
 
 (CEN TC 146/K 068, angenommen 2009-07-10, harmonisiert 2009/C 309/02 – 2009-12-18)
 
@@ -232,11 +228,15 @@ Bewegliche Straßenbaumaschinen – Sicherheit – Teil 2: Besondere Anforderung
 
 ### EN 500-3:2006-10 + A1:2008-10 (= ÖNORM EN 500-3:2009-04-15)
 
-Bewegliche Straßenbaumaschinen – Sicherheit – Teil 3: Besondere Anforderungen an
-
-Bodenstabilisierungsmaschinen und Recyclingmaschinen
+Bewegliche Straßenbaumaschinen – Sicherheit – Teil 3: Besondere Anforderungen an Bodenstabilisierungsmaschinen und Recyclingmaschinen
 
 (CEN TC 151/K 193, angenommen 2006-08-17 bzw. 2008-09-11, harmonisiert 2009/C 214/01 – 2009-09-08)
+
+### EN 500-4:2011-02 (= ÖNORM EN 500-4:2011-05-01)
+
+Bewegliche Straßenbaumaschinen – Sicherheit – Teil 4: Besondere Anforderungen an Vewrdichtungsmaschinen
+
+(CEN TC 151/K 193, angenommen 2011-01-09, harmonisiert 2011/C 210/01 – 2011-07-20)
 
 ### EN 500-6:2006-10 + A1:2008-10 (= ÖNORM EN 500-6:2009-04-15)
 
@@ -368,7 +368,7 @@ Landmaschinen – Maschinen zum Laden, Mischen und/oder Zerkleinern und Verteile
 
 Landmaschinen – Sammelpressen – Sicherheit
 
-(CEN TC 144/K 181, angenommen 1999-02-20 bzw. 2009-05-23, harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2011-06-30, Nachfolgenorm ist EN ISO 4254-11:2010-12)
+(CEN TC 144/K 181, angenommen 1999-02-20 bzw. 2009-05-23, harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2011-06-30, Nachfolgenorm ist EN ISO 4254-11:2010-10-12)
 
 ### EN 706:1996-08 + A1:2009-07 (= ÖNORM EN 706:2009-10-01)
 
@@ -382,7 +382,7 @@ Landmaschinen – Flüssigmisttankwagen – Sicherheit
 
 (CEN TC 144/K 181, angenommen 1999-01-26 bzw. 2009-05-23, harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN 709:1997-04 + A1:1999-07 + A2:2009-05 + A4:2009-10 (= ÖNORM EN 709:2010-07-15)
+### EN 709:1997-04 + A1:1999-07 + A2:2009-05 + A4:2009-10 (= ÖNORM EN 709:2011-07-01)
 
 Maschinen für die Land- und Forstwirtschaft – Einachstraktoren mit angebauter Fräse, Motorhacken, Triebradhacken – Sicherheit
 
@@ -952,23 +952,23 @@ Explosionsfähige Atmosphären – Explosionsschutz – Teil 2: Grundlagen und M
 
 (CEN TC 305/K 052, angenommen 2001-08-31 bzw. 2008-03-18, harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 1175-1:1998-01 + A1:2010-MM (= ÖNORM EN 1175-1:2011-07-01)
+### EN 1175-1:1998-01 + A1:2010-11 (= ÖVE/ÖNORM EN 1175-1:2011-07-01)
 
 Sicherheit von Flurförderzeugen – Elektrische Anforderungen – Teil 1: Allgemeine Anforderungen für Flurförderzeuge mit batterieelektrischem Antrieb
 
-(CEN TC 150/K 151, angenommen 1997-11-23 bzw. 2010-09-26, harmonisiert 2011/C 110/01 – 2011-04-08)
+(CEN TC 150/K 151/ÖVE-K TM, angenommen 1997-11-23 bzw. 2010-09-26, harmonisiert 2011/C 110/01 – 2011-04-08)
 
-### EN 1175-2:1998-01 + A1:2010-MM (= ÖNORM EN 1175-2:2011-07-01)
+### EN 1175-2:1998-01 + A1:2010-11 (= ÖNORM EN 1175-2:2011-07-01)
 
 Sicherheit von Flurförderzeugen – Elektrische Anforderungen – Teil 2: Allgemeine Anforderungen für Flurförderzeuge mit Verbrennungsmotoren
 
-(CEN TC 150/K 151, angenommen 1997-11-23 bzw. 2010-09-26, harmonisiert 2011/C 110/01 – 2011-04-08)
+(CEN TC 150/K 151/ÖVE-K TM, angenommen 1997-11-23 bzw. 2010-09-26, harmonisiert 2011/C 110/01 – 2011-04-08)
 
-### EN 1175-3:1998-01 + A1:2010-MM (= ÖNORM EN 1175-3:2011-07-01)
+### EN 1175-3:1998-01 + A1:2010-11 (= ÖNORM EN 1175-3:2011-07-01)
 
 Sicherheit von Flurförderzeugen – Elektrische Anforderungen – Teil 3: Besondere Anforderungen für elektrische Kraftübertragungssysteme von Flurförderzeugen mit Verbrennungsmotoren
 
-(CEN TC 150/K 151, angenommen 1997-11-23 bzw. 2010-09-26, harmonisiert 2011/C 110/01 – 2011-04-08)
+(CEN TC 150/K 151/ÖVE-K TM, angenommen 1997-11-23 bzw. 2010-09-26, harmonisiert 2011/C 110/01 – 2011-04-08)
 
 ### EN 1218-1:1999-08 + A1: 2009-08 (= ÖNORM EN 1218-1:2010-01-15)
 
@@ -1214,6 +1214,12 @@ Nahrungsmittelmaschinen – Gemüseschneidemaschinen – Sicherheits- und Hygien
 
 (CEN TC 153/K 052, angenommen 1998-02-28 bzw. 2010-04-09, harmonisiert 2010/C 284/01 – 2010-10-20)
 
+### EN 1679-1:1998-02 + A1:2011-01 (= ÖNORM EN 1679-1:2011-09-15)
+
+Hubkolben-Verbrennungsmotoren – Sicherheit – Teil 1: Dieselmotoren
+
+(CEN TC 270/K 038, angenommen 1998-01-12 bzw. 2011-11-28, harmonisiert 2011/C 210/01 – 2011-07-20)
+
 ### EN 1710:2005-11 + A1:2008-04 (= ÖNORM EN 1710:2008-09-01)
 
 Geräte und Komponenten für den Einsatz in schlagwettergefährdeten Bereichen von untertägigen Bergwerken
@@ -1228,7 +1234,7 @@ Sicherheit von Flurförderzeugen – Einsatz in explosionsgefährdeten Bereichen
 
 ### EN 1756-1:2001-11 +A1:2008-03 (= ÖNORM EN 1756-1:2008-10-01)
 
-Hubladebühnen – Plattformlifte für die Anbringung an Radfahrzeugen – Sicherheitsanforderungen – Teil 1: Hubladebühnen für Güter
+Hubladebühnen – Plattformlifte für die Anbringung an Radfahrzeugen – Sicherheitsanforderungen –Teil 1: Hubladebühnen für Güter
 
 (CEN TC 098/K 027, angenommen 2001-09-30 bzw. 2008-01-05, harmonisiert 2009/C 214/01 – 2009-09-08)
 
@@ -1366,7 +1372,7 @@ Sicherheit von Holzbearbeitungsmaschinen – Kreissägemaschinen – Teil 4: Meh
 
 ### EN 1870-5:2002-04 + A1:2009-09 (= ÖNORM EN 1870-5:2010-02-15)
 
-Sicherheit von Holzbearbeitungsmaschinen – Kreissägemaschinen – Teil 5: KombinierteTischkreissägemaschinen / von unten schneidende Kappsägemaschinen
+Sicherheit von Holzbearbeitungsmaschinen – Kreissägemaschinen – Teil 5: Kombinierte Tischkreissägemaschinen / von unten schneidende Kappsägemaschinen
 
 (CEN TC 142/K 028, angenommen 2001-11-08 bzw. 2009-07-30, harmonisiert 2009/C 309/02 – 2009-12-18)
 
@@ -1392,7 +1398,7 @@ Sicherheit von Holzbearbeitungsmaschinen – Kreissägemaschinen – Teil 8: Ein
 
 Sicherheit von Holzbearbeitungsmaschinen – Kreissägemaschinen – Teil 9: Doppelgehrungskreissägemaschinen mit mechanischem Vorschub und Handbeschickung und/oder Handentnahme
 
-(CEN TC 142/ON-K 028, angenommen 2000-03-01 bzw. 2009-08-06, harmonisiert 2009/C 309/02 –2009-12-18)
+(CEN TC 142/ON-K 028, angenommen 2000-03-01 bzw. 2009-08-06, harmonisiert 2009/C 309/02 – 2009-12-18)
 
 ### EN 1870-10:2003-11 + A1:2009-09 (= ÖNORM EN 1870-10:2010-05-01)
 
@@ -1674,7 +1680,7 @@ Landmaschinen – Sicherheit – Teil 10: Kreiselzetter und Schwader (ISO 4254-1
 
 Landmaschinen – Sicherheit – Teil 11: Sammelpressen (ISO:2010)
 
-(CEN TC 144/K 181, WG3, angenommen 2010-12-14, harmonisiert 2011/C 110/01 – 2011-04-08, Nachfolgenorm für EN 704:1999-03 + A1:2009-07)
+(CEN TC 144/K 181, angenommen 2010-12-14, harmonisiert 2011/C 110/01 – 2011-04-08, Nachfolgenorm für EN 704:1999-03 + A1:2009-07)
 
 ### EN ISO 4413:2010-11 (= ÖNORM EN ISO 4413:2011-04-15)
 
@@ -1762,7 +1768,7 @@ Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalli
 
 ### EN ISO 9614-3:2009-08 (= ÖNORM EN ISO 9614-3:2010-01-01)
 
-Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schallintensitätsmessungen –Teil 3: Scanning-Verfahren der Genauigkeitsklasse 1 (ISO 9614-3:2002)
+Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schallintensitätsmessungen – Teil 3: Scanning-Verfahren der Genauigkeitsklasse 1 (ISO 9614-3:2002)
 
 (CEN TC 211/K 138, angenommen 2009-07-20, harmonisiert 2009/C 309/02 – 2009-12-18)
 
@@ -2220,7 +2226,7 @@ Sicherheit von Maschinen – Grundbegriffe, allgemeine Gestaltungsleitsätze –
 
 Sicherheit von Maschinen – Grundbegriffe, allgemeine Gestaltungsleitsätze – Teil 2: Technische Leitsätze (ISO 12100-2:2003 + Amd 1:2009)
 
-(CEN TC 114/ON-K 052, angenommen 2003-06-09 bzw. 2009-05-13, harmonisiert 2009/C 3009/02 –2009-12-18, Harmonisierung aufgehoben 2013-11-30, Nachfolgenorm ist EN ISO 12100:2010-11)
+(CEN TC 114/ON-K 052, angenommen 2003-06-09 bzw. 2009-05-13, harmonisiert 2009/C 3009/02 – 2009-12-18, Harmonisierung aufgehoben 2013-11-30, Nachfolgenorm ist EN ISO 12100:2010-11)
 
 ### EN 12110:2002-10 + A1:2008-08 (= ÖNORM EN 12110:2009-12-01)
 
@@ -2234,7 +2240,7 @@ Tunnelbaumaschinen – Teilschnittmaschinen, Continuous miners und Schlagkopfmas
 
 (CEN TC 151/K 193, angenommen 2002-10-09 bzw. 2009-05-28, harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN 12158-1:2000-09 + A1:2010-07 (= ÖNORM EN 12158-1:2011-MM-TT)
+### EN 12158-1:2000-09 + A1:2010-07 (= ÖNORM EN 12158-1:2011-09-01)
 
 Bauaufzüge für den Materialtransport – Teil 1: Aufzüge mit betretbarer Plattform
 
@@ -2518,11 +2524,17 @@ Steintrennmaschinen für den Baustelleneinsatz – Sicherheit
 
 (CEN TC 151/K 193, angenommen 2000-05-03 bzw, 2009-02-15, harmonisiert 2009/C 214/01 – 2009-09-08)
 
+### EN 12463:2004-08 + A1:2011-02 (= ÖNORM EN 12463:2011-09-15)
+
+Nahrungsmittelmaschinen – Füllmaschinen und Vorsatzmaschinen – Sicherheits- und Hygieneanforderungen
+
+(CEN TC 153/K 052, angenommen 2004-02-02 bzw. 2010-12-08, harmonisiert 2011/C 210/01 – 2011-07-20)
+
 ### EN 12505:2000-08 + A1:2009-10 (= ÖNORM EN 12505:2010-11-01)
 
 Nahrungsmittelmaschinen – Zentrifugen zur Verarbeitung von essbaren Ölen und Fetten – Sicherheits- und Hygieneanforderungen
 
-(CEN TC 153/K 052, angenommen 2000-04-21 bzw. 2009-07-23, harmonisiert 2009/C 309/02 – 2009-12-18
+(CEN TC 153/K 052, angenommen 2000-04-21 bzw. 2009-07-23, harmonisiert 2009/C 309/02 – 2009-12-18)
 
 ### EN 12525:2000-01 + A1:2006-04 + A2:2010-03 (= ÖNORM EN 12525:2010-07-15)
 
@@ -2534,7 +2546,7 @@ Landmaschinen – Frontlader – Sicherheit
 
 Maschinen zur Herstellung von Leder- und Kunstlederwaren und Schuhwerk – Geräuschmessung – Allgemeine Anforderungen
 
-(CEN TC 201/K 052, angenommen 2000-02-18 bzw. 2009-04-17, harmonisiert 2009/C 214/01 – 2009- 09-08)
+(CEN TC 201/K 052, angenommen 2000-02-18 bzw. 2009-04-17, harmonisiert 2009/C 214/01 – 2009-09-08)
 
 ### EN 12547:1999-01 + A1:2009-03 (= ÖNORM EN 12547:2009-08-01)
 
@@ -2560,7 +2572,7 @@ Stromerzeugungsaggregate mit Hubkolben-Verbrennungsmotoren – Sicherheit
 
 (CEN TC 270/K 038, angenommen 2010-10-23, harmonisiert 2011/C 110/01 – 2011-04-08)
 
-### EN 12621:2006-01 + A1:2010-06 (= ÖNORM EN 12621:2010-12-15)
+### EN 12621:2006-01 + A1:2010-06 (= ÖNORM EN 12621:2011-07-01)
 
 Förder- und Umlaufanlagen für Beschichtungsstoffe unter Druck – Sicherheitsanforderungen
 
@@ -2686,7 +2698,7 @@ Sicherheit von Werkzeugmaschinen – Bohrmaschinen
 
 (CEN TC 143/K 028, angenommen 2001-03-07 bzw. 2008-12-29, harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 12733:2001-05 + AC:2003-10 + A1:2009-03 (= ÖNORM EN 12733:2004-02-01 + A1:2011-MMTT)
+### EN 12733:2001-05 + AC:2003-10 + A1:2009-03 (= ÖNORM EN 12733:2011-09-01)
 
 Land- und forstwirtschaftliche Maschinen – Handgeführte Motormäher – Sicherheit
 
@@ -3028,7 +3040,7 @@ Krane – Ausrüstungen – Teil 1: Elektrotechnische Ausrüstungen
 
 (CEN TC 147/K 027, angenommen 2003-09-01 bzw. 2006-06-07 bzw. 2010-04-16, harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 13135-2:2004-10 + AC:2005-10 + A1:2010-08 (= ÖNORM EN 13135-2:2011-02-15)
+### EN 13135-2:2004-10 + AC:2005-10 + A1:2010-08 (= ÖNORM EN 13135-2:2011-07-01)
 
 Krane – Ausrüstungen – Teil 2: Nicht-elektrotechnische Ausrüstungen
 
@@ -3068,7 +3080,7 @@ Werkzeugmaschinen – Sicherheit – Ortsfeste Schleifmaschinen
 
 Nahrungsmittelmaschinen – Hub- und Kippeinrichtungen für Bottiche – Sicherheits- und Hygieneanforderungen
 
-CEN TC 153/K 052, angenommen 2005-08-01 bzw. 2009-11-01, harmonisiert 2010/C 136/01 – 2010-05-26)
+### CEN TC 153/K 052, angenommen 2005-08-01 bzw. 2009-11-01, harmonisiert 2010/C 136/01 – 2010-05-26)
 
 ### EN 13355:2004-12 + A1:2009-04 (= ÖNORM EN 13355:2010-01-01)
 
@@ -3112,17 +3124,23 @@ Endverbindungen für Stahldrahtseile – Sicherheit – Teil 2: Spleißen von Se
 
 (CEN TC 168/K 027, angenommen 2001-04-20 bzw. 2008-09-18, harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 13411-3:2004-06 + AC:2005-10 + A1:2008-10 (= ÖNORM EN 13411-3:2009-03-01)
+### EN 13411-3:2004-06 + AC:2005-10 + A1:2008-10 (= ÖNORM EN 13411-3:2011-07-01)
 
 Endverbindungen für Drahtseile aus Stahldraht – Sicherheit – Teil 3: Pressklemmen und Verpressen
 
 (CEN TC 168/K 027, angenommen 2004-04-16 bzw. 2005-10-19 bzw. 2008-09-18, harmonisiert 2009/C 214/01 – 2009-09-08)
 
+### EN 13411-4:2011-03 (= ÖNORM EN 13411-4:2011-07-01)
+
+Endverbindungen für Drahtseile aus Stahldraht – Sicherheit – Teil 4: Vergießen mit Metall und Kunstharz
+
+(CEN TC 168/K 027, angenommen 2011-02-19, harmonisiert 2011/C 210/01 – 2011-07-20)
+
 ### EN 13411-4:2002-02 + A1:2008-10 (= ÖNORM EN 13411-4:2009-03-01)
 
-Endverbindungen für Stahldrahtseile – Sicherheit – Teil 4: Vergießen mit Metall und Kunstharz
+Endverbindungen für Drahtseile aus Stahldraht – Sicherheit – Teil 4: Vergießen mit Metall und Kunstharz
 
-(CEN TC 168/K 027, angenommen 2001-11-11 bzw. 2008-09-18, harmonisiert 2009/C 214/01 – 2009-09-08)
+(CEN TC 168/K 027, angenommen 2001-11-11 bzw. 2008-09-18, harmonisiert 2009/C 214/01 – 2009-09-08, Harmonisierung aufgehoben 2011-09-30)
 
 ### EN 13411-5:2003-05 + A1: 2008-10 (= ÖNORM EN 13411-5:2009-03-01)
 
@@ -3218,9 +3236,7 @@ Nahrungsmittelmaschinen – Pöckelspritzmaschinen – Sicherheits- und Hygienea
 
 Krane – Stellteile und Steuerstände
 
-(CEN TC 147/K 027, angenommen 2003-09-01 bzw. 2005-09-26 bzw. 2008-03-04, harmonisiert
-
-2009/C 214/01 – 2009-09-08)
+(CEN TC 147/K 027, angenommen 2003-09-01 bzw. 2005-09-26 bzw. 2008-03-04, harmonisiert 2009/C 214/01 – 2009-09-08)
 
 ### EN 13561:2004-05 + A1:2008-10 (= ÖNORM EN 13561:2009-01-01)
 
@@ -3270,7 +3286,13 @@ Sicherheit von Maschinen – Sicherheitsanforderungen an Rohrform- und -walzwerk
 
 (CEN TC 322/K 052, angenommen 2004-04-01 bzw. 2010-02-21, harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 13684:2004-06 + A2:2009-07 + A3:2010-12 (= ÖNORM EN 13684:2010-03-01)
+### EN 13683:2003-11 +A1:2009-04 + A2:2011-03 (= ÖNORM EN 13683:2009-08-01 + A2:2011-MM-TT)
+
+Gartengeräte – Motorgetriebene Schredder/Zerkleinerer – Sicherheit
+
+(CEN TC 144/K 181, angenommen 2003-09-08 bzw. 2009-03-14 bzw. 2010-12-03, harmonisiert 2011/C 210/01 – 2011-07-20
+
+EN 13684:2004-06 + A2:2009-07 + A3:2010-12 (= ÖNORM EN 13684:2010-03-01)
 
 Gartengeräte – Handgeführte Rasen-Bodenbelüfter und Vertikutierer – Sicherheit
 
@@ -3328,7 +3350,7 @@ Sicherheit von Maschinen – Sicherheitsbezogene Teile von Steuerungen – Teil 
 
 Sicherheit von Maschinen – Sicherheitsbezogene Teile von Steuerungen – Teil 1: Allgemeine Gestaltungsleitsätze (ISO 13849-1:2006)
 
-(CEN TC 114/K 052, angenommen 2006-10-02, harmonisiert 2009/C 321/09 – 2009-12-29, Harmonisierung endet 2011-12-31, Nachfolgenorm ist EN ISO 13849-1:2008-06 + AC:2009-03 (=ÖNORM EN ISO 13849-1:2009-09-01)
+(CEN TC 114/K 052, angenommen 2006-10-02, harmonisiert 2009/C 321/09 – 2009-12-29, Harmonisierung endet 2011-12-31, Nachfolgenorm ist EN ISO 13849-1:2008-06 + AC:2009-03 (= ÖNORM EN ISO 13849-1:2009-09-01)
 
 ### EN ISO 13849-2:2008-06 (= ÖNORM EN ISO 13849-2:2009-05-15)
 
@@ -3413,6 +3435,12 @@ Flüssigkeitspumpen – Sicherheitsanforderungen – Nahrungsmittelausrüstungen
 Nahrungsmittelmaschinen – Brotschneidemaschinen – Sicherheits- und Hygieneanforderungen
 
 (CEN TC 153/K 052, angenommen 2005-08-08 bzw. 2010-01-17, harmonisiert 2010/C 136/01 – 2010-05-26)
+
+### EN 13977:2011-02 (= ÖNORM EN 13977:2011-05-01)
+
+Bahnanwendungen – Oberbau – Sicherheitsanforderungen an tragbare Maschinen und Rollwagen für Bau und Instandhaltung
+
+(CEN TC 256/K 213, angenommen 2010-12-24, harmonisiert 2011/C 210/01 – 2011-07-20
 
 ### EN 13985:2003-01 + A1:2009-02 (= ÖNORM EN 13985:2009-10-15)
 
@@ -3702,6 +3730,12 @@ Sicherheit von Flurförderzeugen – Kraftbetriebene Stapler mit veränderlicher
 
 (CEN TC 150/K 151, angenommen 2008-07-25, harmonisiert 2009/C 214/01 – 2009-09-08)
 
+### EN 15011:2011-01 (= ÖNORM EN 15011:2011-05-01)
+
+Krane – Brücken und Portalkrane
+
+(CEN TC 147/K 027, angenommen 2010-12-18, harmonisiert 2011/C 210/01 – 2011-07-20)
+
 ### EN 15027: 2007-11 + A1:2009-03 (= ÖNORM EN 15027:2009-12-15)
 
 Transportable Wand- und Seilsägen für den Baustelleneinsatz – Sicherheit
@@ -3816,7 +3850,7 @@ Bahnanwendungen – Oberbau – Zwei-Wege-Maschinen und zugehörige Ausstattung 
 
 (CEN TC 256/K 213, angenommen 2010-03-11, harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 15774:2010-11 (= ÖNORM EN 15774:2011-MM-TT)
+### EN 15774:2010-11 (= ÖNORM EN 15774:2011-09-15)
 
 Nahrungsmittelmaschinen – Maschinen zur Herstellung von frischen und gefüllten Teigwaren (Tagliatelle, Cannelloni, Ravioli, Tortellini, Orechiette und Gnocchi) – Sicherheits- und Hygieneanforderungen
 
@@ -3852,11 +3886,17 @@ Forstwirtschaftliche Maschinen – Schwingungsmessnorm für handgehaltene Maschi
 
 (CEN TC 144/K 181, angenommen 2008-10-15, harmonisiert 2009/C 214/01 – 2009-09-08)
 
+### EN ISO 22868:2011-03 (= ÖNORM EN ISO 22868:2011-06-01)
+
+Forst- und Gartenmaschinen – Geräuschmessnorm für handgehaltene Maschinen mit Verbrennungsmotor – Verfahren der Genauigkeitsklasse 2 (ISO 22868:2011)
+
+(CEN TC 144/ON-K 181, angenommen 2011-01-15, harmonisiert 2011/C 210/01 – 2011-07-20)
+
 ### EN ISO 22868:2008-11 (= ÖNORM EN ISO 22868:2009-02-01)
 
 Forstwirtschaftliche Maschinen – Geräuschmessnorm für handgehaltene Maschinen mit Verbrennungsmotor – Verfahren der Genauigkeitsklasse 2 (ISO 22868:2005)
 
-(CEN TC 144/K 181, angenommen 2008-10-15, harmonisiert 2009/C 214/01 – 2009-09-08)
+(CEN TC 144/K 181, angenommen 2008-10-15, harmonisiert 2009/C 214/01 – 2009-09-08, Harmonisierung aufgehoben 2011-09-30)
 
 ### EN ISO 23125:2010-05 (= ÖNORM EN ISO 23125:2011-06-01)
 
@@ -3874,7 +3914,7 @@ Land- und Forstmaschinen – Rückentragbare, verbrennungsmotorbetriebene Sprüh
 
 Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 1: Winkelschleifer und Vertikalschleifer (ISO 28927-1:2009)
 
-(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26) BGBl. II -
+(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26)
 
 ### EN ISO 28927-2:2009-12 (= ÖNORM EN 28927-2:2010-05-01)
 
@@ -3904,25 +3944,31 @@ Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Sch
 
 Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 6: Stampfer (ISO 28927-6:2009)
 
-(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26
+(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26)
 
 ### EN ISO 28927-7:2009-12 (= ÖNORM EN 28927-7:2010-05-01)
 
 Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 7: Blechscheren und Knabber (ISO 28927-7:2009)
 
-(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26
+(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26)
 
 ### EN ISO 28927-8:2009-12 (= ÖNORM EN 28927-8:2010-05-01)
 
 Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 8: Sägen, Feilen und Maschinen für Poliernadeln mit hin- und hergehender Bewegung sowie kleine Sägen mit Schwing- oder Drehbewegung (ISO 28927-8:2009)
 
-(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26
+(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26)
 
 ### EN ISO 28927-9:2009-12 (ÖNORM EN 28927-9:2010-05-01)
 
 Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 9: Abklopfer und Nadelentroster (ISO 28927-9:2009)
 
-(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26
+(CEN TC 231/K 170, angenommen 2009-12-14, harmonisiert 2010/C 136/01 – 2010-05-26)
+
+### EN ISO 28927-11:2011-02 (= ÖNORM EN 28927-11:2011-05-15
+
+Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 11: Steinbearbeitungsmaschinen (ISO 28927-11:2011)
+
+(CEN TC 231/K 170, angenommen 2011-01-29, harmonisiert 2011/C 210/01 – 2011-07-20)
 
 ### EN 30326-1:1994-05 + A1:2007-09 (= ÖNORM EN 30326-1:2008-01-01)
 
@@ -3966,7 +4012,7 @@ Sicherheit von Maschinen – Elektrische Ausrüstung von Maschinen – Teil 32: 
 
 (CENELEC/IEC TC 44/TK E, angenommen 2008-07-01, harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN 60335-1:2002-10 + A11:2004-02 + A1:2004-12 + A12:2006 -03+ A13:2008-11 + A14:2010-07 (=ÖVE/ÖNORM EN 60335-1:2010-12-01)
+### EN 60335-1:2002-10 + A11:2004-02 + A1:2004-12 + A12:2006 -03+ A13:2008-11 + A14:2010-07 (= ÖVE/ÖNORM EN 60335-1:2010-12-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 1: Allgemeine Anforderungen (IEC 60335-1:2001, modifiziert + Corr 1:202 + A1:2004 + Corr 1:2005 + A2:2006 + Corr 1:2006)
 
@@ -4080,11 +4126,17 @@ Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-12: Bes
 
 (CENELEC TC 61F/TK G, angenommen 2009-07-01, harmonisiert 2009/C 309/02 – 2009-12-18)
 
+### EN 60745-2-13:2009-07 + A1:2010-12 (= ÖVE/ÖNORM EN 60745-2-13:2011-09-01)
+
+Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-13: Besondere Anforderungen für Kettensägen (IEC 60745-2-13:2006, modifiziert)
+
+(CENELEC TC 61F/TK G, angenommen 2009-06-01 bzw. 2010-12-01, harmonisiert 2011/C 210/01 – 2011-07-20)
+
 ### EN 60745-2-13:2009-07 (= ÖVE/ÖNORM EN 60745-2-13:2010-02-01)
 
 Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-13: Besondere Anforderungen für Kettensägen (IEC 60745-2-13:2006, modifiziert)
 
-(CENELEC TC 61F/TK G, angenommen 2009-06-01, harmonisiert 2009/C 309/02 – 2009-12-18)
+(CENELEC TC 61F/TK G, angenommen 2009-06-01, harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2013-12-01)
 
 ### EN 60745-2-14:2009-09 + A2:2010-06 (= ÖVE/ÖNORM EN 60745-2-14:2011-03-01)
 
@@ -4140,11 +4192,17 @@ Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-20: Bes
 
 (CENELEC TC 61F/TK G, angenommen 2009-07-01, harmonisiert 2009/C 309/02 – 2009-12-18)
 
+### EN 60745-2-21:2009-07 + A1:2010-12 (= ÖVE/ÖNORM EN 60745-2-21:2010-06-01 + A1:2011-MM-TT)
+
+Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-21: Besondere Anforderungen für Rohrreinigungsgeräte (IEC 60745-2-21:2002, modifiziert)
+
+(CENELEC TC 61F/TK G, angenommen 2009-07-01 bzw. 2010-12-01, harmonisiert 2011/C 210/01 – 2011-07-20)
+
 ### EN 60745-2-21:2009-07 (= ÖVE/ÖNORM EN 60745-2-21:2010-06-01)
 
 Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-21: Besondere Anforderungen für Rohrreinigungsgeräte (IEC 60745-2-21:2002, modifiziert)
 
-(CENELEC TC 61F/TK G, angenommen 2009-07-01, harmonisiert 2009/C 309/02 – 2009-12-18)
+(CENELEC TC 61F/TK G, angenommen 2009-07-01, harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2013-12-01)
 
 ### EN 61029-1:2009-07 + AC:2009-12 + A11:2010-11 (= ÖVE/ÖNORM EN 61029-1:2011-11-01)
 
