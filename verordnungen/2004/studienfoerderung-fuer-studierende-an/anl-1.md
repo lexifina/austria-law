@@ -214,7 +214,7 @@
 
 | Instrumental- bzw. Gesangspädagogik (IGP) | 8 |
 
-6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien
+### 6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien
 
 | Hauptstudiengang | Studiendauer (in Semester) |
 
@@ -292,7 +292,7 @@
 
 | Instrumental- und Gesangspädagogik- Jazz | 8 |
 
-7. Prayner Konservatorium für Musik und Dramatische Kunst
+### 7. Prayner Konservatorium für Musik und Dramatische Kunst
 
 | Hauptstudiengang | Studiendauer (in Semester) |
 
@@ -388,7 +388,7 @@
 
 | Instrumental/Gesangspädagogik (Jazz) | 8 |
 
-8. Vienna Konservatorium
+### 8. Vienna Konservatorium
 
 | Hauptstudiengang | Studiendauer (in Semester) |
 
@@ -440,7 +440,7 @@
 
 | Alte Musik-Diplom | 12 |
 
-10. Gustav Mahler Konservatorium
+### 10. Gustav Mahler Konservatorium
 
 | Hauptstudiengang | Studiendauer (in Semester) |
 
@@ -511,3 +511,9 @@
 | Jazz- und Popularmusik | 8 |
 
 | Instrumental(Gesangs)pädagogik für Jazz- und Popularmusik | 8 |
+
+### 12. Konservatorium Sunrise_Studios des Herrn Mike Loewenrosen
+
+| Hauptstudiengang | Studiendauer (in Semester) |
+
+| Musical | 8 |
