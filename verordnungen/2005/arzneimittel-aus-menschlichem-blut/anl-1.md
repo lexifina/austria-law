@@ -4,151 +4,47 @@
 
 - 1. BLUTBESTANDTEILE
 
-____________________________________________________________________
+| 1. Erythrozytenzubereitungen | Die unter 1.1 bis 1.8 aufgeführten Blutbestandteile können in Blutspendeeinrichtungen weiterverarbeitet werden und sind entsprechend zu kennzeichnen. |
 
-1. Erythrozytenzubereitungen Die unter 1.1 bis 1.8 aufgeführten
+| 1.1 | Erythrozyten |
 
-Blutbestandteile können in
+| 1.2 | Erythrozyten, buffy-coat-frei |
 
-Blutspendeeinrichtungen
+| 1.3 | Erythrozyten, leukozytendepletiert |
 
-weiterverarbeitet werden und sind
+| 1.4 | Erythrozyten, in Additivlösung |
 
-entsprechend zu kennzeichnen.
+| 1.5 | Erythrozyten, buffy-coat-frei, in Additivlösung |
 
-____________________________________________________________________
+| 1.6 | Erythrozyten, leukozytendepletiert, in Additivlösung |
 
-1.1 Erythrozyten
+| 1.7 | Apherese-Erythrozyten |
 
-____________________________________________________________________
+| 1.8 | Vollblut |
 
-1.2 Erythrozyten, buffy-coat-frei
+| 2. Thrombozytenzubereitungen | Die unter 2.1 bis 2.6 aufgeführten Bestandteile können in Blutspendeeinrichtungen weiterverarbeitet werden und sind entsprechend zu kennzeichnen. |
 
-____________________________________________________________________
+| 2.1 | Apherese-Thrombozyten |
 
-1.3 Erythrozyten, leukozytendepletiert
+| 2.2 | Apherese-Thrombozyten, leukozytendepletiert |
 
-____________________________________________________________________
+| 2.3 | Pool-Thrombozyten, rückgewonnen |
 
-1.4 Erythrozyten, in Additivlösung
+| 2.4 | Pool-Thrombozyten, rückgewonnen, leukozytendepletiert |
 
-____________________________________________________________________
+| 2.5 | Thrombozyten, rückgewonnen, Einzelspende |
 
-1.5 Erythrozyten, buffy-coat-frei, in
+| 2.6 | Thrombozyten, rückgewonnen, Einzelspende, leukozytendepletiert |
 
-Additivlösung
+| 3. Plasmazubereitungen | Die unter 3.1 bis 3.3 aufgeführten Bestandteile können in Blutspendeeinrichtungen weiterverarbeitet werden und sind entsprechend zu kennzeichnen. |
 
-____________________________________________________________________
+| 3.1 | Gefrorenes Frischplasma |
 
-1.6 Erythrozyten,
+| 3.2 | Gefrorenes Frischplasma, kryopräzipitatarm |
 
-leukozytendepletiert, in
+| 3.3 | Kryopräzipitat |
 
-Additivlösung
-
-____________________________________________________________________
-
-1.7 Apherese-Erythrozyten
-
-____________________________________________________________________
-
-1.8 Vollblut
-
-____________________________________________________________________
-
-2. Thrombozytenzubereitungen Die unter 2.1 bis 2.6 aufgeführten
-
-Bestandteile können in
-
-Blutspendeeinrichtungen
-
-weiterverarbeitet werden und sind
-
-entsprechend zu kennzeichnen.
-
-____________________________________________________________________
-
-2.1 Apherese-Thrombozyten
-
-____________________________________________________________________
-
-2.2 Apherese-Thrombozyten,
-
-leukozytendepletiert
-
-____________________________________________________________________
-
-2.3 Pool-Thrombozyten, rückgewonnen
-
-____________________________________________________________________
-
-2.4 Pool-Thrombozyten, rückgewonnen,
-
-leukozytendepletiert
-
-____________________________________________________________________
-
-2.5 Thrombozyten, rückgewonnen,
-
-Einzelspende
-
-____________________________________________________________________
-
-2.6 Thrombozyten, rückgewonnen,
-
-Einzelspende, leukozytendepletiert
-
-____________________________________________________________________
-
-3. Plasmazubereitungen Die unter 3.1 bis 3.3 aufgeführten
-
-Bestandteile können in
-
-Blutspendeeinrichtungen
-
-weiterverarbeitet werden und sind
-
-entsprechend zu kennzeichnen.
-
-____________________________________________________________________
-
-3.1 Gefrorenes Frischplasma
-
-____________________________________________________________________
-
-3.2 Gefrorenes Frischplasma,
-
-kryopräzipitatarm
-
-____________________________________________________________________
-
-3.3 Kryopräzipitat
-
-____________________________________________________________________
-
-4. Apherese-Granulozyten
-
-____________________________________________________________________
-
-5. Neue Bestandteile Die Qualitäts- und
-
-Sicherheitsanforderungen an neue
-
-Blutbestandteile sind von der
-
-zuständigen nationalen Behörde zu
-
-regeln. Die neuen Bestandteile
-
-sind bei der Europäischen
-
-Kommission im Hinblick auf ein
-
-Tätigwerden der Gemeinschaft zu
-
-melden.
-
-____________________________________________________________________
+| 4. | Apherese-Granulozyten |
 
 - 2. QUALITÄTSKONTROLLMERKMALE FÜR BLUT UND BLUTBESTANDTEILE
 
@@ -160,612 +56,122 @@ ____________________________________________________________________
 
 2.4. Als Einheit wird die von einem Spender bei einer Abnahme gewonnene Menge an Blut oder Blutbestandteilen bezeichnet.
 
-____________________________________________________________________
+| Bestandteil | Qualitätsmessungen erforderlich Die erforderliche Probenahmehäufigkeit für alle Messungen ist anhand der statistischen Prozessüberwachung zu bestimmen | Annehmbare Ergebnisse bei der Qualitätsmessung |
 
-Qualitätsmessungen
+| Erythrozyten | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten |
 
-erforderlich
+| Hämoglobin (*) | Mindestens 45 g je Einheit |
 
-Bestandteil Die erforderliche Annehmbare Ergebnisse bei
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-Probenahmehäufigkeit der Qualitätsmessung
+| Erythrozyten, buffy-coatfrei | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten |
 
-für alle Messungen
+| Hämoglobin (*) | Mindestens 43 g je Einheit |
 
-ist anhand der
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-statistischen
+| Erythrozyten, leukozytendepletiert | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten |
 
-Prozessüberwachung
+| Hämoglobin (*) | Mindestens 40 g je Einheit |
 
-zu bestimmen
+| Leukozytengehalt | 1 × 106/Einheit |
 
-____________________________________________________________________
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-Erythrozyten Volumen Entsprechend den
+| Erythrozyten in Additivlösung | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten |
 
-Lagermerkmalen, um das
+| Hämoglobin (*) | Mindestens 45 g je Einheit |
 
-Produkt innerhalb der
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-Spezifikationen für
+| Erythrozyten, buffy-coatfrei, in Additivlösung | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten |
 
-Hämoglobin und Hämolyse
+| Hämoglobin (*) | Mindestens 43 g je Einheit |
 
-zu halten
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-_________________________________________________
+| Erythrozyten, leukozytendepletiert, in Additivlösung | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten |
 
-Hämoglobin (*) Mindestens 45 g je
+| Hämoglobin (*) | Mindestens 40 g je Einheit |
 
-Einheit
+| Leukozytengehalt | 1 × 106/Einheit |
 
-_________________________________________________
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-Hämolyse Weniger als 0,8% der
+| Apherese-Erythrozyten | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten |
 
-Erythrozytenmasse am Ende
+| Hämoglobin (*) | Mindestens 40 g je Einheit |
 
-der Haltbarkeit
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-____________________________________________________________________
+| Vollblut | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für Hämoglobin und Hämolyse zu halten 450 ml +/- 50 ml Bei pädiatrischen autologen Vollblutentnahmen – höchstens 10,5 ml je kg Körpergewicht |
 
-Erythrozyten, Volumen Entsprechend den
+| Hämoglobin (*) | Mindestens 45 g je Einheit |
 
-buffy-coatfrei Lagermerkmalen, um das
+| Hämolyse | Weniger als 0,8 % der Erythrozytenmasse am Ende der Haltbarkeit |
 
-Produkt innerhalb der
+| Apherese-Thrombozyten | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für den pH-Wert zu halten |
 
-Spezifikationen für
+| Thrombozytenzahl | Schwankungen bei der Thrombozytenzahl je Einzelspende sind innerhalb der Grenzen zulässig, die validierten Verarbeitungs- und Konservierungsbedingungen entsprechen |
 
-Hämoglobin und Hämolyse
+| pH | Mindestens 6,4 bereinigt für 22 °C bei Ablauf der Haltbarkeit |
 
-zu halten
+| Apherese-Thrombozyten, leukozytendepletiert | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für den pH-Wert zu halten |
 
-_________________________________________________
+| Thrombozytenzahl | Schwankungen bei der Thrombozytenzahl je Einzelspende sind innerhalb der Grenzen zulässig, die validierten Verarbeitungs- und Konservierungsbedingungen entsprechen |
 
-Hämoglobin (*) Mindestens 43 g je
+| Leukozytengehalt | 1 × 106/Einheit |
 
-Einheit
+| pH | Mindestens 6,4 bereinigt für 22 °C bei Ablauf der Haltbarkeit |
 
-_________________________________________________
+| Pool-Thrombozyten, rückgewonnen | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für den pH-Wert zu halten |
 
-Hämolyse Weniger als 0,8% der
+| Thrombozytenzahl | Schwankungen bei der Thrombozytenzahl je Einzelspende sind innerhalb der Grenzen zulässig, die validierten Verarbeitungs- und Konservierungsbedingungen entsprechen |
 
-Erythrozytenmasse am Ende
+| Leukozytengehalt | 0,2 × 109/Einzelspende (PRP-Methode) 0,05 × 109/Einzelspende (Buffy-Coat-Methode) |
 
-der Haltbarkeit
+| pH | Mindestens 6,4 bereinigt für 22 °C bei Ablauf der Haltbarkeit |
 
-____________________________________________________________________
+| Pool-Thrombozyten, rückgewonnen, leukozytendepletiert | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für den pH-Wert zu halten |
 
-Erythrozyten, Volumen Entsprechend den
+| Thrombozytenzahl | Schwankungen bei der Thrombozytenzahl je Einzelspende sind innerhalb der Grenzen zulässig, die validierten Verarbeitungs- und Konservierungsbedingungen entsprechen |
 
-leukozyten- Lagermerkmalen, um das
+| Leukozytengehalt | 1 × 106/Pool |
 
-depletiert Produkt innerhalb der
+| pH | Mindestens 6,4 bereinigt für 22 °C bei Ablauf der Haltbarkeit |
 
-Spezifikationen für
+| Thrombozyten, rückgewonnen, Einzelspende | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für den pH-Wert zu halten |
 
-Hämoglobin und Hämolyse
+| Thrombozytenzahl | Schwankungen bei der Thrombozytenzahl je Einzelspende sind innerhalb der Grenzen zulässig, die validierten Verarbeitungs- und Konservierungsbedingungen entsprechen |
 
-zu halten
+| Leukozytengehalt | 0,2 × 109/Einzelspende (PRP-Methode) 0,05 × 109/Einzelspende (Buffy-Coat-Methode) |
 
-_________________________________________________
+| pH | Mindestens 6,4 bereinigt für 22 °C bei Ablauf der Haltbarkeit |
 
-Hämoglobin (*) Mindestens 40 g je
+| Thrombozyten, rückgewonnen, Einzelspende, leukozytendepletiert | Volumen | Entsprechend den Lagermerkmalen, um das Produkt innerhalb der Spezifikationen für den pH-Wert zu halten |
 
-Einheit
+| Thrombozytenzahl | Schwankungen bei der Thrombozytenzahl je Einzelspende sind innerhalb der Grenzen zulässig, die validierten Verarbeitungs- und Konservierungsbedingungen entsprechen |
 
-_________________________________________________
+| Leukozytengehalt | 1 × 106/Einheit |
 
-Leukozytengehalt 1 × 10 hoch 6/Einheit
+| pH | Mindestens 6,4 bereinigt für 22 °C bei Ablauf der Haltbarkeit |
 
-_________________________________________________
+| Gefrorenes Frischplasma | Volumen | Angegebenes Volumen +/- 10 % |
 
-Hämolyse Weniger als 0,8% der
+| Faktor VIIIc (*) | Durchschnitt (nach Tiefgefrieren und Auftauen): mindestens 70 % des Wertes der frisch entnommenen Plasmaeinheit |
 
-Erythrozytenmasse am Ende
+| Gesamtprotein (*) | Mindestens 50 g/l |
 
-der Haltbarkeit
+| Restliche Zellen (*) | Erythrozyten: 6,0 × 109/l Leukozyten: 0,1 × 109/l Thrombozyten: 50 × 109/l |
 
-____________________________________________________________________
+| Gefrorenes Frischplasma, kryopräzipitatarm | Volumen | Angegebenes Volumen +/- 10 % |
 
-Erythrozyten in Volumen Entsprechend den
+| Restliche Zellen (*) | Erythrozyten: 6,0 × 109/l Leukozyten: 0,1 × 109/l Thrombozyten: 50 × 109/l |
 
-Additivlösung Lagermerkmalen, um das
+| Kryopräzipitat | Fibrinogengehalt (*) | ≥ 140 mg je Einheit |
 
-Produkt innerhalb der
+| Gehalt an Faktor VIIIc (*) | ≥ 70 internationale Einheiten/Einheit |
 
-Spezifikationen für
+| Apherese-Granulozyten | Volumen | 500 ml |
 
-Hämoglobin und Hämolyse
-
-zu halten
-
-_________________________________________________
-
-Hämoglobin (*) Mindestens 45 g je
-
-Einheit
-
-_________________________________________________
-
-Hämolyse Weniger als 0,8% der
-
-Erythrozytenmasse am Ende
-
-der Haltbarkeit
-
-____________________________________________________________________
-
-Erythrozyten, Volumen Entsprechend den
-
-buffy-coatfrei, Lagermerkmalen, um das
-
-in Additivlösung Produkt innerhalb der
-
-Spezifikationen für
-
-Hämoglobin und Hämolyse
-
-zu halten
-
-_________________________________________________
-
-Hämoglobin (*) Mindestens 43 g je
-
-Einheit
-
-_________________________________________________
-
-Hämolyse Weniger als 0,8% der
-
-Erythrozytenmasse am Ende
-
-der Haltbarkeit
-
-____________________________________________________________________
-
-Erythrozyten, Volumen Entsprechend den
-
-leukozyten- Lagermerkmalen, um das
-
-depletiert, Produkt innerhalb der
-
-in Additivlösung Spezifikationen für
-
-Hämoglobin und Hämolyse
-
-zu halten
-
-_________________________________________________
-
-Hämoglobin (*) Mindestens 40 g je
-
-Einheit
-
-_________________________________________________
-
-Leukozytengehalt 1 × 10 hoch 6/Einheit
-
-_________________________________________________
-
-Hämolyse Weniger als 0,8% der
-
-Erythrozytenmasse am Ende
-
-der Haltbarkeit
-
-____________________________________________________________________
-
-Apherese- Volumen Entsprechend den
-
-Erythrozyten Lagermerkmalen, um das
-
-Produkt innerhalb der
-
-Spezifikationen für
-
-Hämoglobin und Hämolyse
-
-zu halten
-
-_________________________________________________
-
-Hämoglobin (*) Mindestens 40 g je
-
-Einheit
-
-_________________________________________________
-
-Hämolyse Weniger als 0,8% der
-
-Erythrozytenmasse am Ende
-
-der Haltbarkeit
-
-____________________________________________________________________
-
-Vollblut Volumen Entsprechend den
-
-Lagermerkmalen, um das
-
-Produkt innerhalb der
-
-Spezifikationen für
-
-Hämoglobin und Hämolyse
-
-zu halten
-
-450 ml +/-50 ml
-
-Bei pädiatrischen
-
-autologen
-
-Vollblutentnahmen -
-
-höchstens 10,5 ml je kg
-
-Körpergewicht
-
-_________________________________________________
-
-Hämoglobin (*) Mindestens 45 g je
-
-Einheit
-
-_________________________________________________
-
-Hämolyse Weniger als 0,8% der
-
-Erythrozytenmasse am Ende
-
-der Haltbarkeit
-
-____________________________________________________________________
-
-Apherese- Volumen Entsprechend den
-
-Thrombozyten Lagermerkmalen, um das
-
-Produkt innerhalb der
-
-Spezifikationen für den
-
-pH-Wert zu halten
-
-_________________________________________________
-
-Thrombozytenzahl Schwankungen bei der
-
-Thrombozytenzahl je
-
-Einzelspende sind
-
-innerhalb der Grenzen
-
-zulässig, die validierten
-
-Verarbeitungs- und
-
-Konservierungsbedingungen
-
-entsprechen
-
-_________________________________________________
-
-pH 6,4–7,4 bereinigt für
-
-22°C bei Ablauf der
-
-Haltbarkeit
-
-____________________________________________________________________
-
-Apherese- Volumen Entsprechend den
-
-Thrombozyten, Lagermerkmalen, um das
-
-leukozyten- Produkt innerhalb der
-
-depletiert Spezifikationen für den
-
-pH-Wert zu halten
-
-_________________________________________________
-
-Thrombozytenzahl Schwankungen bei der
-
-Thrombozytenzahl je
-
-Einzelspende sind
-
-innerhalb der Grenzen
-
-zulässig, die validierten
-
-Verarbeitungs- und
-
-Konservierungsbedingungen
-
-entsprechen
-
-_________________________________________________
-
-Leukozytengehalt 1 × 10 hoch 6/Einheit
-
-_________________________________________________
-
-pH 6,4–7,4 bereinigt für
-
-22°C bei Ablauf der
-
-Haltbarkeit
-
-____________________________________________________________________
-
-Pool-Thrombozyten, Volumen Entsprechend den
-
-rückgewonnen Lagermerkmalen, um das
-
-Produkt innerhalb der
-
-Spezifikationen für den
-
-pH-Wert zu halten
-
-_________________________________________________
-
-Thrombozytenzahl Schwankungen bei der
-
-Thrombozytenzahl je
-
-Einzelspende sind
-
-innerhalb der Grenzen
-
-zulässig, die validierten
-
-Verarbeitungs- und
-
-Konservierungsbedingungen
-
-entsprechen
-
-_________________________________________________
-
-Leukozytengehalt 0,2 × 10 hoch 9/
-
-Einzelspende
-
-(PRP-Methode)
-
-0,05 × 10 hoch 9/
-
-Einzelspende
-
-(Buffy-Coat-Methode)
-
-_________________________________________________
-
-pH 6,4–7,4 bereinigt für
-
-22°C bei Ablauf der
-
-Haltbarkeit
-
-____________________________________________________________________
-
-Pool-Thrombozyten, Volumen Entsprechend den
-
-rückgewonnen, Lagermerkmalen, um das
-
-leukozyten- Produkt innerhalb der
-
-depletiert Spezifikationen für den
-
-pH-Wert zu halten
-
-_________________________________________________
-
-Thrombozytenzahl Schwankungen bei der
-
-Thrombozytenzahl je
-
-Einzelspende sind
-
-innerhalb der Grenzen
-
-zulässig, die validierten
-
-Verarbeitungs- und
-
-Konservierungsbedingungen
-
-entsprechen
-
-_________________________________________________
-
-Leukozytengehalt 1 × 10 hoch 6/Pool
-
-_________________________________________________
-
-pH 6,4–7,4 bereinigt für
-
-22°C bei Ablauf der
-
-Haltbarkeit
-
-____________________________________________________________________
-
-Thrombozyten, Volumen Entsprechend den
-
-rückgewonnen, Lagermerkmalen, um das
-
-Einzelspende Produkt innerhalb der
-
-Spezifikationen für den
-
-pH-Wert zu halten
-
-_________________________________________________
-
-Thrombozytenzahl Schwankungen bei der
-
-Thrombozytenzahl je
-
-Einzelspende sind
-
-innerhalb der Grenzen
-
-zulässig, die validierten
-
-Verarbeitungs- und
-
-Konservierungsbedingungen
-
-entsprechen
-
-_________________________________________________
-
-Leukozytengehalt 0,2 × 10 hoch 9/
-
-Einzelspende
-
-(PRP-Methode)
-
-0,05 × 10 hoch 9/
-
-Einzelspende
-
-(Buffy-Coat-Methode)
-
-_________________________________________________
-
-pH 6,4–7,4 bereinigt für
-
-22°C bei Ablauf der
-
-Haltbarkeit
-
-____________________________________________________________________
-
-Thrombozyten, Volumen Entsprechend den
-
-rückgewonnen, Lagermerkmalen, um das
-
-Einzelspende, Produkt innerhalb der
-
-leukozyten- Spezifikationen für den
-
-depletiert pH-Wert zu halten
-
-_________________________________________________
-
-Thrombozytenzahl Schwankungen bei der
-
-Thrombozytenzahl je
-
-Einzelspende sind
-
-innerhalb der Grenzen
-
-zulässig, die validierten
-
-Verarbeitungs- und
-
-Konservierungsbedingungen
-
-entsprechen
-
-_________________________________________________
-
-Leukozytengehalt 1 × 10 hoch 6/Einheit
-
-_________________________________________________
-
-pH 6,4–7,4 bereinigt für
-
-22°C bei Ablauf der
-
-Haltbarkeit
-
-____________________________________________________________________
-
-Gefrorenes Volumen Angegebenes Volumen
-
-Frischplasma +/-10%
-
-_________________________________________________
-
-Faktor VIIIc (*) Durchschnitt (nach
-
-Tiefgefrieren und
-
-Auftauen): mindestens 70%
-
-des Wertes der frisch
-
-entnommenen Plasmaeinheit
-
-_________________________________________________
-
-Gesamtprotein (*) Mindestens 50 g/l
-
-_________________________________________________
-
-Restliche Zellen (*) Erythrozyten: 6,0 ×
-
-10 hoch 9/l
-
-Leukozyten: 0,1 ×
-
-10 hoch 9/l
-
-Thrombozyten: 50 ×
-
-10 hoch 9/l
-
-____________________________________________________________________
-
-Gefrorenes Volumen Angegebenes Volumen
-
-Frischplasma, +/-10%
-
-kryopräzipitatarm _________________________________________________
-
-Restliche Zellen (*) Erythrozyten: 6,0 ×
-
-10 hoch 9/l
-
-Leukozyten: 0,1 ×
-
-10 hoch 9/l
-
-Thrombozyten: 50 ×
-
-10 hoch 9/l
-
-____________________________________________________________________
-
-Kryopräzipitat Fibrinogengehalt (*) ≥ 140 mg je Einheit
-
-____________________________________________________________________
-
-Gehalt an ≥ 70 internationale
-
-Faktor VIIIc (*) Einheiten/Einheit
-
-____________________________________________________________________
-
-Apherese- Volumen 500 ml
-
-Granulozyten _________________________________________________
-
-Granulozytenzahl 1 × 10 hoch 10
-
-Granulozyten je Einheit
-
-____________________________________________________________________
+| Granulozytenzahl | 1 × 1010 Granulozyten je Einheit |
