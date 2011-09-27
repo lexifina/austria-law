@@ -1,5 +1,9 @@
-Anlage I
+### Anlage I
 
---------
+## ANZEIGE gemäß § 2 Abs. 1 des EPIDEMIEGESETZES 1950
 
-(Anm.: Anlage nicht darstellbar.)
+## INNERHALB VON 24 STUNDEN
+
+## DER ZUSTÄNDIGEN BEZIRKSVERWALTUNGSBEHÖRDE ANZUZEIGEN
+
+(Anm.: Anlage I ist als PDF dokumentiert.)

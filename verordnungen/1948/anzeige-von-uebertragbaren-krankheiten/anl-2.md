@@ -1,5 +1,5 @@
-Anlage II
+### Anlage II
 
----------
+## SCHLUSSANZEIGE
 
-(Anm.: Anlage nicht darstellbar.)
+(Anm.: Anlage II ist als PDF dokumentiert.)
