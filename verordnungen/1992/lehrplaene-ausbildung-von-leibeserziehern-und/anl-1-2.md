@@ -1,98 +1,52 @@
-Anlage A.2
+### Anlage A.2
 
-----------
+### LEHRGANG ZUR AUSBILDUNG VON LEHRERINNEN UND LEHRERN FÜR BEWEGUNG UND SPORT AN SCHULEN
 
-## LEIBESERZIEHERAUSBILDUNG
-
-I. ALLGEMEINES BILDUNGSZIEL
+## I. ALLGEMEINES BILDUNGSZIEL
 
 Der Lehrgang zur Ausbildung von Leibeserziehern hat in einem viersemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Leibeserziehers vertraut zu machen. Leibeserzieher im Sinne dieser Verordnung ist ein nach den folgenden Bestimmungen ausgebildeter und qualifizierter Lehrer für den Unterricht im Fach Bewegung und Sport, der befähigt ist, einen den Lehrplänen entsprechenden Unterricht in Bewegung und Sport zu erteilen.
 
-II. STUNDENTAFEL
+## II. STUNDENTAFEL
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Wenn nicht gesondert angegeben, so haben die Gegenstände und die Anzahl der Wochenstunden für Frauen und Männer gleiche Gültigkeit.)
 
-Unterrichtsgegenstände. Wenn nicht gesondert angegeben, so haben die
+| Wochenstunden Semester | Summe |
 
-Gegenstände und die Anzahl der Wochenstunden für Frauen und Männer
+| 1. | 2. | 3. | 4. |
 
-gleiche Gültigkeit.)
+| A. Pflichtgegenstände |
 
----------------------------------------------------------------------
+| I. Theorie |
 
-Wochenstunden Summe
+| 1. bis 18. (siehe Anlage A.1) ……………………….. | 20 | 15 | 14 | 9 | 58 |
 
-Semester
+| II. Praktische Übungen |
 
-1. 2. 3. 4.
+| 19. bis 37 (siehe Anlage A.1) ………………………. | 18 | 21 | 16 | 15 | 70 |
 
----------------------------------------------------------------------
+| III. Spezialfach (eine Sportart vom Schüler wählbar) |
 
-A. Pflichtgegenstände
+| 38. bis 41. (siehe Anlage A. 1) …………………….. | - | - | 4 | 7 | 11 |
 
-I. Theorie
+| IV. Spezialfach (Bewegung und Sport an Schulen) |
 
-1. bis 18.
+| 42. Schulrechtskunde und Organisation des österreichischen Schulwesens …………………….... | - | - | 2 | - | 2 |
 
-(siehe Anlage A.1) ..... 20 15 14 9 58
+| 43. Methodik von Bewegung und Sport an Schulen .. | - | - | 2 | - | 2 |
 
-II. Praktische Übungen
+| 44. Spezielle Pädagogik ……………………………. | - | - | 2 | 2 | 4 |
 
-19. bis 37.
+| 45. Praktisch-methodische Übungen mit Schulkindern | - | - | 3 | 3 | 6 |
 
-(siehe Anlage A.1) ..... 18 21 16 15 70
+| 46. Fachdidaktisches Seminar …………………….. | - | - | - | 3 | 3 |
 
-III. Spezialfach (eine
+| 38 | 36 | 43 | 39 | 156 |
 
-Sportart vom Schüler
-
-wählbar)
-
-38. bis 41.
-
-(siehe Anlage A. 1) .... - - 4 7 11
-
-IV. Spezialfach (Bewegung und
-
-Sport an Schulen)
-
-42. Schulrechtskunde und
-
-Organisation des
-
-österreichischen
-
-Schulwesens ......... - - 2 - 2
-
-43. Methodik von Bewegung
-
-und Sport an Schulen . - - 2 - 2
-
-44. Spezielle Pädagogik . - - 2 2 4
-
-45. Praktisch-methodische
-
-Übungen mit
-
-Schulkindern ........ - - 3 3 6
-
-46. Fachdidaktisches
-
-Seminar ............. - - - 3 3
-
-----------------------------------------
-
-38 36 43 39 156
-
-========================================
-
-B. Freigegenstände
+### B. Freigegenstände
 
 Zusätzliches Spezialfach wie A/III (Siehe Anlage A.1).
 
-## III. ALLGEMEINE BESTIMMUNGEN UND
-
-DIDAKTISCHE GRUNDSÄTZE
+## III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
 Das Spezialfach „Bewegung und Sport an Schulen“ darf nur von den Schülern besucht werden, die die Sportlehrerausbildung mit mindestens einem Spezialfach absolvieren und in der Ausbildung einen mindestens guten Studienfortgang aufweisen.
 
@@ -102,55 +56,53 @@ Zu Beginn der Ausbildung, die im 3. Semester einsetzt, ist den Schülern der Aus
 
 Der Lehrstoff ist auf die Anforderungen von Bewegung und Sport in Schulen bezogen darzubieten, wobei Ergänzungen durch Anschauungsmaterial, Filme, Demonstrationen usw. zum besseren Verstehen des Gebotenen und zum leichteren Anwenden im Unterricht beitragen sollen. Auf Querverbindungen der Unterrichtsgegenstände zum Sport ist hinzuweisen.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-- a) Katholischer Religionsunterricht
+### a) Katholischer Religionsunterricht
 
 Die Bestimmungen des Lehrplanes in Anlage A.1 sind sinngemäß anzuwenden.
 
-- b) Evangelischer Religionsunterricht
+### b) Evangelischer Religionsunterricht
 
-Bildungs- und Lehraufgabe:
-
-Wie Anlage A.1
-
-Lehrstoff:
+### Bildungs- und Lehraufgabe:
 
 Wie Anlage A.1
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+### Lehrstoff:
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+Wie Anlage A.1
 
-- 1. Religion
+## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+
+1. Religion
 
 Siehe Abschnitt IV.
 
-- 2. bis 41:
+2. bis 41:
 
 Unterrichtsgegenstände 2 bis 41 siehe Sportlehrerausbildung (Anlage A.1).
 
-- 42. Schulrechtskunde und Organisation des österreichischen Schulwesens
+42. Schulrechtskunde und Organisation des österreichischen Schulwesens
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Wissen über die Stellung der Schule in der Rechtsordnung und Kenntnis der einschlägigen rechtlichen Bestimmungen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Semester (2 Wochenstunden)
+3. Semester (2 Wochenstunden)
 
 Einschlägige Teile des Schulunterrichtsrechtes, des Schulorganisationsrechtes, des Schulerhaltungsrechtes sowie des Schulaufsichtsrechtes; Aufsichtspflicht und Verantwortlichkeit des Lehrers.
 
-- 43. Methodik von Bewegung und Sport an Schulen
+43. Methodik von Bewegung und Sport an Schulen
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Wissen und Kenntnisse in den fachdidaktischen Bereichen von Bewegung und Sport an Schulen und der darauf aufbauenden methodischen Maßnahmen für einen schulgerechten Unterricht.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Semester (2 Wochenstunden)
+3. Semester (2 Wochenstunden)
 
 Aufgaben und Grundsätze;
 
@@ -166,53 +118,51 @@ Sichern und Helfen als methodische Mittel, Intensivierung des Unterrichts,
 
 Schulwettkämpfe,
 
-Zusammenarbeit Schule und Sportverein, unterrichtsrelevante
+Zusammenarbeit Schule und Sportverein, unterrichtsrelevante Gesetze, Verordnungen und Erlässe.
 
-Gesetze, Verordnungen und Erlässe.
+44. Spezielle Pädagogik
 
-- 44. Spezielle Pädagogik
-
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Wissen um die Grundlagen für die Gestaltung des Unterrichts; spezielle Fragen der Pädagogik; Schule und Gesellschaft.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Semester (2 Wochenstunden)
+3. Semester (2 Wochenstunden)
 
 Methoden des Unterrichts - Unterrichtsformen - Sozialformen des Unterrichts, Lernziele - Lernzielbestimmungen - Lernzielkontrolle.
 
-- 4. Semester (2 Wochenstunden)
+4. Semester (2 Wochenstunden)
 
 Gruppenbeziehungen im Erziehungsprozeß - Verfahren zur Erfassung von Gruppenstrukturen. Eigenart der sozialen Schichten - Gesellschaft und Erziehung.
 
-- 45. Praktisch-methodische Übungen mit Schulkindern
+45. Praktisch-methodische Übungen mit Schulkindern
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Der Gegenstand soll zur Entwicklung der Schülerpersönlichkeit anregen, die Bewegungsfreude, das Spielverlangen, das Leistungsstreben und das Formempfinden fördern, die Fähigkeit und Bereitschaft zu sinnvoller Zusammenarbeit in der Gruppe herbeiführen und einen Beitrag zur Gesundheitserziehung leisten.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 3. Semester (3 Wochenstunden)
+3. Semester (3 Wochenstunden)
 
 Gestalten von Unterrichtsstunden, wobei den didaktischen und methodischen Prinzipien Rechnung getragen wird.
 
 Lehrverfahren (Lehr- und Lernhilfen), Aufstellungs- und Betriebsformen, Sichern und Helfen.
 
-- 4. Semester (3 Wochenstunden)
+4. Semester (3 Wochenstunden)
 
 Intensivieren des Unterrichtes, Wettspiele und Wettkämpfe.
 
-- 46. Fachdidaktisch-methodisches Seminar
+46. Fachdidaktisch-methodisches Seminar
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Einsicht in wichtige Bereiche der Fachdidaktik und deren Wertung.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 4. Semester (3 Wochenstunden)
+4. Semester (3 Wochenstunden)
 
 Behandlung der im Gegenstand „Methodik von Bewegung und Sport an Schulen“ angeführten Lerninhalte an Hand aktueller Fachliteratur.
 

@@ -1,268 +1,80 @@
-Anlage B.7
+### Anlage B.7
 
----------------
+## LEHRGANG ZUR AUSBILDUNG VON TRAINERINNEN UND TRAINERN FÜR SPORTSCHIESSEN/PISTOLE
 
-## TRAINERAUSBILDUNG FÜR SPORTSCHIESSEN/PISTOLE
-
-I. ALLGEMEINES BILDUNGSZIEL
+## I. ALLGEMEINES BILDUNGSZIEL
 
 Der Lehrgang zur Ausbildung von Trainern für Sportschießen/Pistole hat in einem dreisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Trainers für Sportschießen/Pistole vertraut zu machen. Trainer für Sportschießen/Pistole im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, im Grundlagen-, Aufbau- und Hochleistungstraining zu unterweisen und Leistungs- bzw. Spitzensportler vor, in und nach dem Wettkampf zu betreuen.
 
-II. STUNDENTAFEL
+## II. STUNDENTAFEL
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand zuerst das Wochenstundenausmaß bei einem Unterricht während des gesamten Semesters, daneben in Klammern das gesamte Stundenausmaß im Falle einer Einbeziehung von Formen des Fernunterrichtes angegeben.)
 
-Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand
+| 1. Semester | 2. Semester | 3. Semester | Summe |
 
-zuerst das Wochenstundenausmaß bei einem Unterricht während des
+| Wochen-stunden | (Gesamt-ausmaß bei Einbeziehung des Fernunter-richtes) | Wochen-stunden | (Gesamt-ausmaß bei Einbeziehung des Fernunter-richtes) | Wochen-stunden | (Gesamt-ausmaß bei Einbeziehung des Fernunter-richtes) |
 
-gesamten Semesters, daneben in Klammern das gesamte Stundenausmaß im
+| A Pflichtgegenstände |
 
-Falle einer Einbeziehung von Formen des Fernunterrichtes angegeben.)
+| I Theorie |
 
----------------------------------------------------------------------
+| 1. Religion | 1,0 | (5,0) | 1,0 | (5,0) | - | - | 2,0 | (10,0) |
 
-1. Semester 2. Semester
+| 2. Deutsch | 1,0 | (5,0) | 1,0 | (5,0) | 1,0 | (5,0) | 3,0 | (15,0) |
 
-(Gesamt- (Gesamt-
+| 3. Lebende Fremdsprache | 2,0 | (10,0) | 1,0 | (5,0) | - | - | 3,0 | (15,0) |
 
-Wochen- ausmaß bei Wochen- ausmaß bei
+| 4. Politische Bildung und Organisationslehre | 1,0 | (5,0) | - | - | - | - | 1,0 | (5,0) |
 
-stunden Einbe- stunden Einbe-
+| 5. Betriebskunde und Kaufmännisches Rechnen | - | - | 1,0 | (5,0) | - | - | 1,0 | (5,0) |
 
-ziehung ziehung
+| 6. Geschichte von Bewegung und Sport | 0,5 | (2,5) | - | - | - | - | 0,5 | (2,5) |
 
-des des
+| 7. Sportbiologie (Funktionelle Anatomie, Physiologie und Gesundheitserziehung) | 3,5 | (17,5) | 3,0 | (15,0) | 1,0 | (5,0) | 7,5 | (37,5) |
 
-Fernunter- Fernunter-
+| 8. Erste Hilfe | - | - | 2,0 | (10,0) | - | - | 2,0 | (10,0) |
 
-richtes) richtes)
+| 9. Sportpsychologie und Lebenskunde | 2,0 | (10,0) | 1,0 | (5,0) | - | - | 3,0 | (15,0) |
 
----------------------------------------------------------------------
+| 10. Pädagogik, Didaktik und Methodik | 2,0 | (10,0) | 1,0 | (5,0) | - | - | 3,0 | (15,0) |
 
-A. Pflichtgegenstände
+| 11. Bewegungslehre und Biomechanik | 2,0 | (10,0) | 2,0 | (10,0) | - | - | 4,0 | (20,0) |
 
-I. Theorie
+| 12. Trainingslehre | 4,0 | (20,0) | 4,0 | (20,0) | - | - | 8,0 | (40,0) |
 
-1. Religion ............. 1,0 (5,0) 1,0 (5,0)
+| 13. Spezielle Bewegungslehre und Biomechanik | - | - | - | - | 1,0 | (5,0) | 1,0 | (5,0) |
 
-2. Deutsch .............. 1,0 (5,0) 1,0 (5,0)
+| 14. Spezielle Trainingslehre | - | - | - | - | 5,0 | (25,0) | 5,0 | (25,0) |
 
-3. Lebende Fremdsprache 2,0 (10,0) 1,0 (5,0)
+| 15. Trainings- und Wettkampfpsychologie | - | - | - | - | 2,0 | (10,0) | 2,0 | (10,0) |
 
-4. Politische Bildung und
+| 16. Seminar für Fachfragen | - | - | - | - | 1,0 | (5,0) | 1,0 | (5,0) |
 
-Organisationslehre ... 1,0 (5,0) - -
+| 17. Wettkampfbestimmungen und Regelkunde | - | - | - | - | 1,0 | (5,0) | 1,0 | (5,0) |
 
-5. Betriebskunde und
+| 18. Audiovisuelle Hilfsmittel und Fachliteratur | 0,5 | (2,5) | - | - | 0,5 | (2,5) | 1,0 | (5,0) |
 
-Kaufmännisches Rechnen - - 1,0 (5,0)
+| 19. Gerätekunde und Sportstättenbau | - | - | - | - | 1,0 | (5,0) | 1,0 | (5,0) |
 
-6. Geschichte von Bewegung
+| II. Praxis |
 
-und Sport ............. 0,5 (2,5) - -
+| 20. Praktisch-methodische Übungen | 3,0 | (15,0) | 3,0 | (15,0) | 5,0 | (25,0) | 11,0 | (55,0) |
 
-7. Sportbiologie
+| 21. Spezielle praktisch-methodische Übungen | - | - | - | - | 3,0 | (15,0) | 3,0 | (15,0) |
 
-(Funktionelle Anatomie,
+| 22. Massage*) | - | - | 3,0 | (15,0) | - | - | 3,0 | (15,0) |
 
-Physiologie und
+| 22,5 | (112,5) | 23,0 | (115,0) | 21,5 | (107,5) | 67,0 | (335,0) |
 
-Gesundheitserziehung) 3,5 (17,5) 3,0 (15,0)
+| B. Pflichtpraktikum |
 
-8. Erste Hilfe .......... - - 2,0 (10,0)
+| Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftpistole” (Wintersaison) und „Feuerpistole” (Sommersaison) beinhalten. |
 
-9. Sportpsychologie und
+_______________________
 
-Lebenskunde .......... 2,0 (10,0) 1,0 (5,0)
+*) Wird in Kursform durchgeführt.
 
-10. Pädagogik, Didaktik und
-
-Methodik ............. 2,0 (10,0) 1,0 (5,0)
-
-11. Bewegungslehre und
-
-Biomechanik .......... 2,0 (10,0) 2,0 (10,0)
-
-12. Trainingslehre ....... 4,0 (20,0) 4,0 (20,0)
-
-13. Spezielle
-
-Bewegungslehre und
-
-Biomechanik .......... - - - -
-
-14. Spezielle
-
-Trainingslehre ....... - - - -
-
-15. Trainings- und
-
-Wettkampfpsychologie - - - -
-
-16. Seminar für Fachfragen - - - -
-
-17. Wettkampfbestimmungen
-
-und Regelkunde ....... - - - -
-
-18. Audiovisuelle
-
-Hilfsmittel und
-
-Fachliteratur ........ 0,5 (2,5) - -
-
-19. Gerätekunde und
-
-Sportstättenbau ...... - - - -
-
-II. Praxis
-
-20. Praktisch-methodische
-
-Übungen .............. 3,0 (15,0) 3,0 (15,0)
-
-21. Spezielle
-
-praktisch-methodische
-
-Übungen .............. - - - -
-
-22. Massage *1) .......... - - 3,0 (15,0)
-
--------------------------------------------
-
-22,5 (112,5) 23,0 (115,0)
-
-===========================================
-
----------------------------------------------------------------------
-
-3. Semester
-
-(Gesamtausmaß
-
-Wochen- bei Einbeziehung Summe
-
-stunden des
-
-Fernunter-
-
-richtes)
-
----------------------------------------------------------------------
-
-A. Pflichtgegenstände
-
-I. Theorie
-
-1. Religion ........... - - 2,0 (10,0)
-
-2. Deutsch ............ 1,0 (5,0) 3,0 (15,0)
-
-3. Lebende Fremdsprache - - 3,0 (15,0)
-
-4. Politische Bildung
-
-und Organisationslehre - - 1,0 (5,0)
-
-5. Betriebskunde und
-
-Kaufmännisches
-
-Rechnen ............ - - 1,0 (5,0)
-
-6. Geschichte von
-
-Bewegung und Sport . - - 0,5 (2,5)
-
-7. Sportbiologie
-
-(Funktionelle
-
-Anatomie,
-
-Physiologie und
-
-Gesundheitserziehung) 1,0 (5,0) 7,5 (37,5)
-
-8. Erste Hilfe ........ - - 2,0 (10,0)
-
-9. Sportpsychologie und
-
-Lebenskunde ........ - - 3,0 (15,0)
-
-10. Pädagogik, Didaktik
-
-und Methodik .......
-
-Fachliteratur ...... - - 3,0 (15,0)
-
-11. Bewegungslehre und
-
-Biomechanik ........ - - 4,0 (20,0)
-
-12. Trainingslehre ..... - - 8,0 (40,0)
-
-13. Spezielle
-
-Bewegungslehre und
-
-Biomechanik ........ 1,0 (5,0) 1,0 (5,0)
-
-14. Spezielle
-
-Trainingslehre ..... 5,0 (25,0) 5,0 (25,0)
-
-15. Trainings- und
-
-Wettkampfpsychologie 2,0 (10,0) 2,0 (10,0)
-
-16. Seminar für
-
-Fachfragen ......... 1,0 (5,0) 1,0 (5,0)
-
-17. Wettkampfbestimmungen
-
-und Regelkunde ..... 1,0 (5,0) 1,0 (5,0)
-
-18. Audiovisuelle
-
-Hilfsmittel und
-
-Fachliteratur ...... 0,5 (2,5) 1,0 (5,0)
-
-19. Gerätekunde und
-
-Sportstättenbau .... 1,0 (5,0) 1,0 (5,0)
-
-II. Praxis
-
-20. Praktisch-methodische
-
-Übungen ............ 5,0 (25,0) 11,0 (55,0)
-
-21. Spezielle
-
-praktisch-methodische
-
-Übungen ............ 3,0 (15,0) 3,0 (15,0)
-
-22. Massage *1) ........ - - 3,0 (15,0)
-
----------------------------------------------
-
-21,5 (107,5) 67,0 (335,0)
-
-=============================================
-
-B. Pflichtpraktikum
-
-Außerhalb des Unterrichtes im Ausmaß eines Jahrestrainingszyklus.
-
-Dieser Jahrestrainingszyklus muß die Praxis in den Disziplinen „Luftpistole” (Wintersaison) und „Feuerpistole” (Sommersaison) beinhalten.
-
-III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+## III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
 Der dreisemestrige Bildungsgang gliedert sich in zwei Abschnitte. Im 1. und 2. Semester ist eine allgemeine Grundlage zu geben.
 
@@ -276,38 +88,30 @@ In den praktischen Übungen sind methodische Hinweise zu geben, und die Schüler
 
 ## IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+### (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
-- a) Katholischer Religionsunterricht
+### a) Katholischer Religionsunterricht
 
 Der Lehrplan für den Religionsunterricht am Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 
-- b) Evangelischer Religionsunterricht
+### b) Evangelischer Religionsunterricht
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Siehe Sportlehrerausbildung (Anlage A.1)
 
-Lehrstoff:
+### Lehrstoff:
 
 Siehe Sportlehrerausbildung (Anlage A. 1)
 
-Der in Anlage A. 1 angegebene Lehrstoff ist zu kürzen und zu
+Der in Anlage A. 1 angegebene Lehrstoff ist zu kürzen und zu raffen.
 
-raffen.
+## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
-
-- 1. Religion
+1. Religion
 
 Siehe Abschnitt IV.
 
 Gegenstände 2-22:
 
 Wie Anlage B.6, jedoch unter besonderer Berücksichtigung der Sportart Sportschießen/Pistole.
-
----------------------------------------------------------------------
-
-*1) Wird in Kursform durchgeführt.

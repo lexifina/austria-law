@@ -1,409 +1,449 @@
-Anlage A.3
+### Anlage A.3
 
-## TENNISLEHRERAUSBILDUNG
+### LEHRGANG ZUR AUSBILDUNG VON TENNISLEHRERINNEN UND TENNISLEHRERN
 
-I. ALLGEMEINES BILDUNGSZIEL
+### I. ALLGEMEINES BILDUNGSZIEL
 
-Der Lehrgang zur Ausbildung von Tennislehrern hat in einem zweisemestrigen Bildungsgang unter Bezugnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben eines Tennislehrers vertraut zu machen.
+Der Lehrgang zur Ausbildung von Tennislehrerinnen und Tennislehrern hat in einem zweisemestrigen Bildungsgang unter Bedachtnahme auf § 1 des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern zur Aufgabe, die Teilnehmerinnen und Teilnehmer eingehend mit den erzieherischen und fachlichen Aufgaben einer Tennislehrerin bzw. eines Tennislehrers vertraut zu machen.
 
-Tennislehrer im Sinne dieser Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, sowohl den planmäßigen Aufbau der Grundschule im Tennisunterricht zu gestalten als auch die Betreuung und Unterweisung von Fortgeschrittenen und Leistungssportlern im Tennis durchzuführen.
+Tennislehrerin bzw. Tennislehrer im Sinne der Verordnung ist eine nach den folgenden Bestimmungen ausgebildete und qualifizierte Person, die befähigt ist, den Unterricht in einer Tennisschule zu leiten und den Übungsbetrieb in einem Leistungszentrum unter Anleitung durchzuführen sowie die Betreuung und Unterweisung von Leistungssportlern im Tennis vorzunehmen.
 
-II. STUNDENTAFEL
+### II. STUNDENTAFEL
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände. Hiebei ist bei jedem Unterrichtsgegenstand das gesamte Sonderausmaß im Fall der Einbeziehung von Formen des Blended learnings angegeben.)
 
-Unterrichtsgegenstände. Die Aufteilung der Stunden innerhalb der
+| 1.Semester Stunden | 2.Semester Stunden | Gesamtaus-maß bei Ein-beziehung von Formen des Blended learnings |
 
-einzelnen Semester erfolgt durch den Schulleiter.)
+| A. | Pflichtgegenstände |
 
-____________________________________________________________________
+| I. | Theorie |
 
-1. Semester 2. Semester Summe
+| 1. | Religion | 2,5 | - | 2,5 |
 
-____________________________________________________________________
+| 2. | Deutsch | 2,5 | - | 2,5 |
 
-A. Pflichtgegenstände
+| 3. | Lebende Fremdsprache | - | 5 | 5 |
 
-I. Theorie
+| 4. | Organisation des Sports | 2,5 | - | 2,5 |
 
-1. Religion ................... 5 - 5
+| 5. | Organisationskunde und Recht | 5 | 2,5 | 7,5 |
 
-2. Deutsch .................... - 2,5 2,5
+| 6. | Geschichte des Sports | 2,5 | - | 2,5 |
 
-3. Lebende Fremdsprache ....... 5 - 5
+| 7. | Sportbiologie | 10 | 5 | 15 |
 
-4. Betriebskunde und
+| 8. | Sportverletzungen und Maßnahmen | 5 | - | 5 |
 
-Kaufmännisches Rechnen ..... - 5 5
+| 9. | Sportpsychologie | 7,5 | 5 | 12,5 |
 
-5. Sportbiologie (Funktionelle
+| 10. | Allgemeine Pädagogik, Didaktik und Methodik | 5 | 2,5 | 7,5 |
 
-Anatomie, Physiologie und
+| 11. | Spezielle Pädagogik, Didaktik und Methodik | 15 | 10 | 25 |
 
-Gesundheitserziehung) ...... 7,5 - 7,5
+| 12. | Allgemeine Bewegungslehre und Biomechanik | 5 | 2,5 | 7,5 |
 
-6. Erste Hilfe ................ - 5 5
+| 13. | Spezielle Bewegungslehre und Biomechanik | 10 | 15 | 25 |
 
-7. Sportpsychologie und
+| 14. | Allgemeine Trainingslehre | 10 | 10 | 20 |
 
-Lebenskunde ................ - 5 5
+| 15. | Spezielle Trainingslehre | 10 | 15 | 25 |
 
-8. Allgemeine Pädagogik,
+| 16. | Medieneinsatz | 2,5 | - | 2,5 |
 
-Didaktik und Methodik ...... 2,5 - 2,5
+| 17. | Geräte und Materialkunde | 2,5 | - | 2,5 |
 
-9. Spezielle Methodik und
+| 18. | Antidoping | 2,5 | - | 2,5 |
 
-Didaktik ................... 12,5 - 12,5
+| 19. | Wettkampfbestimmungen und Regelkunde | 2,5 | 2,5 | 5 |
 
-10. Allgemeine Bewegungslehre
+| 20. | Spezielle Organisationslehre | - | 5 | 5 |
 
-und Biomechanik ............ 2,5 - 2,5
+| Zwischensumme | 102,5 | 80 | 182,5 |
 
-11. Spezielle Bewegungslehre und
+| II. | Praxis |
 
-Biomechanik ................ 7,5 7,5 15
+| 21. | Allgemeine praktisch-methodische Übungen | 15 | 10 | 25 |
 
-12. Allgemeine Trainingslehre .. 7,5 - 7,5
+| 22. | Spezielle praktische Übungen | 15 | 20 | 35 |
 
-13. Spezielle Trainingslehre ... 7,5 15 22,5
+| 23. | Spezielle praktisch-methodische Übungen | 30 | 35 | 65 |
 
-14. Seminar für Fachfragen ..... 5 5 10
+| Zwischensumme | 60 | 65 | 125 |
 
-15. Spezielle Organisationslehre 7,5 - 7,5
+| SUMME | 162,5 | 145 | 307,5 |
 
-16. Wettkampfbestimmungen und
+| B. | Pflichtpraktikum |
 
-Regelkunde ................. - 2,5 2,5
+| Nachweis einer Praxiszeit | - | 20 | 20 |
 
-____________________________________________________________________
+| C. | Freigegenstände |
 
-70 47,5 117,5
+| Aktuelle Fachgebiete | 10 | 10 | 20 |
 
-II. Praxis
+### III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
 
-17. Allgemeine praktisch –
+Sollte der Lehrgang unter Einbeziehung des Fernunterrichtes durchgeführt werden, ist zu Beginn des Bildungsganges bei Ausgabe des Lehrmaterials eine entsprechende und ausreichende Erklärung zu geben. Die Unterlagen für den Fernunterricht sind so zu gestalten, dass deren Inhalt und Umfang auf einen normal laufenden Ausbildungslehrgang Bedacht nehmen. Das festgelegte Lehrziel muss auch bei Einbeziehung des Fernunterrichtes erreicht werden.
 
-methodische Übungen ........ 10 7,5 17,5
+Im Unterricht ist in allen Gegenständen, sowohl in den theoretischen als auch praktischen Fächern, auf die spätere Berufsausbildung des Tennislehrers Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll. Praxisübergreifender Unterricht ist anzustreben und auf Querverbindungen in den einzelnen Gegenständen ist hinzuweisen.
 
-18. Spezielle praktische Übungen 5 7,5 12,5
+### IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-19. Spezielle praktisch –
+### (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
-methodische Übungen ........ 25 30 55
+### a) Katholischer Religionsunterricht
 
-20. Massage .................... - 12,5 12,5
+Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrerinnen und Sportlehrern (Anlage A.1) ist sinngemäß anzuwenden, wobei die Religionslehrerin bzw. der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
 
-____________________________________________________________________
+### b) Evangelischer Religionsunterricht
 
-40,0 57,5 97,5
+### Bildungs- und Lehraufgabe:
 
-____________________________________________________________________
+Siehe Anlage A. 1, Abschnitt IV.
 
-Summe: 110 105 215
+### Lehrstoff:
 
-____________________________________________________________________
+Siehe Anlage A. 1, Abschnitt IV. Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und zu raffen.
 
-III. Unterrichtspraxis
+### V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
-Zwischen dem 1. und dem 2. Semester sind 20 Stunden Praxis bei einem staatlich geprüften Tennislehrer zu erbringen.
+### A. Pflichtgegenstände
 
-III. ALLGEMEINE BESTIMMUNGEN UND DIDAKTISCHE GRUNDSÄTZE
+### 1. Religion
 
-Im Unterricht ist in allen Gegenständen, besonders in den theoretischen Fächern, auf die spätere Tätigkeit des Tennislehrers Bedacht zu nehmen. Der Lehrstoff ist sportbezogen darzubieten, wobei die Verwendung von Anschauungsmaterial wie Filmen, Demonstrationen usw. zum besseren Verständnis des Gebotenen und zur leichteren Anwendung in der Praxis beitragen soll. Fächerübergreifender Unterricht ist anzustreben und auf Querverbindungen zwischen einzelnen Gegenständen ist hinzuweisen.
+Siehe Abschnitt IV.
 
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+### 2. Deutsch
 
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+### Bildungs- und Lehraufgabe:
 
-- a) Katholischer Religionsunterricht
+Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse. Einführung in die Sportterminologie.
 
-Der Lehrplan für den Religionsunterricht im Lehrgang zur Ausbildung von Sportlehrern (Anlage A.1 Abschnitt IV) ist sinngemäß anzuwenden, wobei der Religionslehrer nach pädagogischen und methodischen Gesichtspunkten auszuwählen hat.
+### Lehrstoff:
 
-- b) Evangelischer Religionsunterricht
+1. Semester
 
-Bildungs- und Lehraufgabe:
+Sprecherziehung und Referate zu sportrelevanten Themen; Bewegungsbeschreibungen; Schreibung der wichtigsten Fremdwörter, die im Sport häufig Verwendung finden; Berichte über spezielle Themen des Tennissports.
 
-Siehe Anlage A. 1 Abschnitt IV.
+### 3. Lebende Fremdsprache
 
-Lehrstoff:
+### Bildungs- und Lehraufgabe:
 
-Siehe Anlage A. 1 Abschnitt IV.
+Verbesserung der Sprachfertigkeit; Einführung in die Sportsprache.
 
-Der Lehrstoff ist entsprechend der Ausbildungsdauer zu kürzen und
+### Lehrstoff:
 
-zu raffen.
+2. Semester
 
-## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+Einfachste Konversation im Hinblick auf die spätere Unterrichtserteilung; Alltagssprache mit Bezug zum fachspezifischen Sport.
 
-## AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+### 4. Organisation des Sports
 
-2. DEUTSCH
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Hinführen zum Verständnis für sportpolitische Institutionen.
 
-Gewandtheit im mündlichen und schriftlichen Ausdruck im Hinblick auf die beruflichen Erfordernisse.
+### Lehrstoff:
 
-Lehrstoff:
+1. Semester
 
-- 2. Semester
+Stellung des Staates zum Sport, Kompetenzfrage im österreichischen Sport; Aufbau des Sportwesens mit besonderer Berücksichtigung des Tennissports und seiner Stellung im EU-Raum. Einrichtungen des Sportes auf Bundes-, Landes-, Bezirks- und Gemeindeebene.
 
-Referate und Präsentationen zu sportrelevanten Themen; Diskussionen; Verhalten bei Interviews.
+### 5. Organisationskunde und Recht
 
-3. LEBENDE FREMDSPRACHE
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und sportlichen Betrieb erforderlich sind. Kenntnisse über Zivilrecht insbesondere Haftung.
 
-Verbesserung der Sprachfertigkeit und Einführung in die Sportsprache.
+### Lehrstoff:
 
-Lehrstoff:
+1. und 2. Semester
 
-- 1. Semester
+Wirtschaftliche Vereinsführung; Utensilien- und Sportstättenverwaltung; Grundsätze des Vertragswesens, vertiefende Versicherungsfragen; Marketing für Vereine.
 
-Konversation im Hinblick auf die spätere Unterrichtserteilung; Erweiterung des sportspezifischen Wortschatzes; Übungen zur Verbesserung des Lese- und Hörverständnisses mit Hilfe einfachster Texte bzw. Tonbandaufnahmen aus dem Bereich des Sports; Übersetzen von leichten Sporttexten, Sportreportagen, aktuellen Zeitungsartikeln usw.
+### 6. Geschichte des Sports
 
-- 4. BETRIEBSKUNDE UND KAUFMÄNNISCHES RECHNEN
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Vermittlung der historischen und gesellschaftlichen Grundlagen des Tennissports.
 
-Wissen um die Organisation und Verwaltung eines Vereines, Betriebes, einer Sportstätte. Wirtschaftliches Denken, Vermitteln mathematischer Kenntnisse, die zur Lösung von Aufgaben im wirtschaftlichen und sportlichen Betrieb erforderlich sind.
+### Lehrstoff:
 
-Lehrstoff:
+1. Semester
 
-- 2. Semester
+Überblick über die Entwicklung des Sports mit besonderer Berücksichtigung der Sparte.
 
-Wirtschaftliche Betriebsführung; Versicherungsfragen; Sportmanagement; Sportmarketing; Steuerfragen.
+### 7. Sportbiologie
 
-- 5. SPORTBIOLOGIE (FUNKTIONELLE ANATOMIE, PHYSIOLOGIE UND GESUNDHEITSERZIEHUNG)
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Genaue Kenntnis des menschlichen Körpers und seiner Funktionen, Wissen um die Eigengesetzlichkeit des organischen Lebens und Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Tennislehrberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene.
 
-Kenntnis des menschlichen Körpers und seiner Funktionen, um das Training nach den biologischen Grundsätzen gestalten zu können. Wissen um die Eigengesetzlichkeit des organischen Lebens und Verständnis für die Grenzen der menschlichen Leistungsfähigkeit, damit im Tennislehrberuf darauf Rücksicht genommen werden kann. Wissen um grundsätzliche Fragen der Hygiene. Verstehen der Problematik des Dopings.
+### Lehrstoff:
 
-Lehrstoff:
+1. Semester
 
-- 1. Semester
+Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herz- und Kreislauf; Atmung; Nervensystem; physiologische Besonderheiten der Altersgruppen; Schäden am Bewegungsapparat.
 
-Aufbau und Funktion der Zelle; Gewebelehre; Gelenke und Knochenverbindungen; Entstehung einer Bewegung; Muskel und Muskelstoffwechsel; Herzanatomie; Kreislauf; Atmung; Ernährung und Verdauung; Nervensystem; Niere; Harnwege (Anatomie, Physiologie);
+2. Semester
 
-Hormonsystem; Doping: Bestimmungen, Arten, Auswirkungen;
+Wiederholung wichtiger Teilgebiete; Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Spezialthemen (Wiederherstellung, Massage, Sauna, Therapieformen); Grundlage der Sporthygiene und ihre Anwendung in der Praxis.
 
-Leistungsdiagnostik; Wirkung verschiedener Trainingsbelastungen (übergreifend); Testverfahren und Interpretation; Spezialthemen (Wiederherstellung, Massage, Sauna); Grundlage der Sporthygiene und ihre Anwendung in der Praxis.
+### 8. Sportverletzungen und Maßnahmen
 
-6. ERSTE HILFE
-
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Vermittlung von Kenntnissen, die notwendig sind, um Erste Hilfe leisten zu können.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Semester
+1. Semester
 
-Erkennen von Sportverletzungen und lebensbedrohlichen Zuständen (Unterkühlung, Schock, Hitzschlag, Sonnenstich usw. ) sowie die richtige Versorgung mit besonderer Berücksichtigung der Herzmassage und Atemspende; praktische Durchführung von Maßnahmen in der Ersten Hilfe; Verbandslehre; Versorgung sportspezifischer Verletzungen.
+Sofortmaßnahmen bei Verletzungen im Übungsbetrieb.
 
-- 7. SPORTPSYCHOLOGIE UND LEBENSKUNDE
+### 9. Sportpsychologie
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Einführung in die psychologischen Grundbegriffe aus dem Bereich der Verhaltens-, Lern- und Entwicklungspsychologie. Übertragung auf das Gebiet des sportlichen Trainings und der einzelnen Trainingsphasen. Wissen um eine sinnvolle Lebensgestaltung.
+Einführung in eine adäquate Betreuung vor, in und nach dem Übungsbetrieb sowie bei Wettkämpfen.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 2. Semester
+1. Semester
 
-Gruppendynamik und Führungsverhalten; psychoregulative Maßnahmen (Stress, Angst, Aggression); Konfliktlösung und Gesprächsführung.
+Stellenwert und Möglichkeiten der Sportpsychologie. Motivation und Einstellung; Lernen; Gruppendynamik und Führungsverhalten; Einführung in die Wettkampfbetreuung.
 
-- 8. ALLGEMEINE PÄDAGOGIK, DIDAKTIK UND METHODIK
+2. Semester
 
-Bildungs- und Lehraufgabe:
+Psychoregulative Maßnahmen (Stress, Angst, Aggression); Konfliktlösung und Gesprächsführung.
+
+### 10. Allgemeine Pädagogik, Didaktik und Methodik
+
+### Bildungs- und Lehraufgabe:
 
 Verstehen der Grundsätze der Didaktik und Methodik des Sports sowie Wissen um die Erkenntnisse zur kritischen Wertbestimmung des Sports und einer sinnvollen und zielführenden Trainingsgestaltung.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Semester
+1. Semester
 
-Methoden des Unterrichts; Führungsstile, Schulungsmethoden für verschiedene leistungsbestimmende Faktoren.
+Grundbegriffe der Pädagogik, Didaktik und Methodik mit Hinweisen auf die Sparte; Ziele der Erziehung; methodische Hilfsmittel; Gliederung einer Trainingseinheit.
 
-- 9. SPEZIELLE METHODIK UND DIDAKTIK
+2. Semester
 
-Bildungs- und Lehraufgabe:
+Kurzwiederholung sowie vertiefende Spezialthemen im Bereich der allgemeinen Pädagogik, Didaktik und Methodik (Lehr- und Lernformen, soziale Kompetenz, usw.)
 
-Vermittlung der Grundsätze der Lehrmethode.
+### 11. Spezielle Pädagogik, Didaktik und Methodik
 
-Lehrstoff:
+### Bildungs- und Lehraufgabe:
 
-- 1. Semester
+Vermittlung der Grundsätze der österreichischen Lehrmethode.
 
-Unterrichtsplanung; Organisation des Gruppenunterrichts; Aufstellungs- und Betriebsformen im Gruppenunterricht (Schule und Verein); Tennis im Seniorenalter; Tennisvariationen (Beach-, Snow- und Streettennis).
+### Lehrstoff:
 
-- 10. ALLGEMEINE BEWEGUNGSLEHRE UND BIOMECHANIK
+1. Semester
 
-Bildungs- und Lehraufgabe:
+Grundsätze und Methoden des österreichischen Tennisunterrichts im Grundlagenbereich; Einführung in breiten- und freizeitsportliche Maßnahmen.
 
-Verstehen von allgemeinen Bewegungsabläufen sowie ihre kritische Beurteilung. Wissen um die spartenspezifischen Bewegungen und deren Beeinflussung sowie ihre kritische Beurteilung im Hinblick auf ein erfolgreiches Wirken im Tennissport.
+2. Semester
 
-Lehrstoff:
+Grundsätze und Methoden des österreichischen Tennisunterrichts im Leistungsbereich; Leitung und breitensportliche Maßnahmen im Bereich der Tennisschule.
 
-- 1. Semester
+### 12. Allgemeine Bewegungslehre und Biomechanik
 
-Allgemeine Gesetze und Prinzipien der Sportmotorik; sportmotorische Grundeigenschaften und komplexe sportmotorische Eigenschaften sowie deren Beurteilung aus der Sicht der Bewegungslehre; Bewegungseigenschaften; Einführung in die Biomechanik sportlicher Bewegungen; Bewegungsanalysen; Testverfahren.
+### Bildungs- und Lehraufgabe:
 
-- 11. SPEZIELLE BEWEGUNGSLEHRE UND BIOMECHANIK
+Verstehen von allgemeinen Bewegungsabläufen sowie ihre kritische Beurteilung. Wissen um die spartenspezifischen Bewegungen und um Möglichkeiten ihrer Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken im Tennissport.
 
-Bildungs- und Lehraufgabe:
+### Lehrstoff:
 
-Vermittlung der Bewegungslehre der Grund- und Spezialschläge.
+1. Semester
 
-Lehrstoff:
+Allgemeine Gesetze und Prinzipien der Sportmotorik sowie deren Beurteilung aus der Sicht der Bewegungslehre.
 
-- 1. Semester
+2. Semester
 
-Bewegungsmöglichkeiten in den Gelenken und Gelenkbeanspruchungen bei den einzelnen Schlag- und Bewegungstechniken;
+Kurzwiederholung sowie vertiefende Spezialthemen im Bereich der allgemeinen Bewegungslehre.
 
-Variationsmöglichkeiten innerhalb der einzelnen Schlagtechniken;
+### 13. Spezielle Bewegungslehre und Biomechanik
 
-Möglichkeiten der Schlagoptimierung (Ansatzpunkte und Methoden).
+### Bildungs- und Lehraufgabe:
 
-- 2. Semester
+Vermittlung der Bewegungslehre der Basisschläge. Verstehen der spartenspezifischen Bewegungsabläufe und ihre Beeinflussung sowie ihre kritische Beurteilung für ein erfolgreiches Wirken.
 
-Schlaganalyse; Funktionsanalyse; Bewegungsanalyse; Korrekturmethoden; Schlaganalysen im Leistungstraining anhand von Fallbeispielen; Bewegungsstruktur im Leistungstraining anhand von Fallbeispielen.
+### Lehrstoff:
 
-- 12. ALLGEMEINE TRAININGSLEHRE
+1. Semester
 
-Bildungs- und Lehraufgabe:
+Einführung in das Lernen von tennisspezifischen Bewegungen, Bewegungsbeobachtung und korrektur im Grundlagenbereich; Bewegungsanalysen im Grundlagenbereich.
 
-Erreichen der Fähigkeit, selbständig ein wirksames und sachgemäßes Training vorzubereiten und durchzuführen.
+2. Semester
 
-Lehrstoff:
+Lernen von tennisspezifischen Bewegungen und deren Variationsmöglichkeiten, Bewegungsbeobachtung und -korrektur im Leistungsbereich; Bewegungsanalysen im Leistungsbereich; Videoanalysen im Leistungsbereich und im Bereich der Tennisschule.
 
-- 1. Semester
+Analyse von komplexen Bewegungsabläufen; sportmotorische Eigenarten und spezielle Bewegungseigenschafen der Sparte. Spezielle Fragen und Probleme der Biomechanik; spezielle Testverfahren und Probleme der Technikschulung.
 
-Faktoren der sportlichen Leistungsfähigkeit; Setzen von Trainingsreizen - Belastungsmerkmale; Anpassungsvermögen; Trainingsbelastungsmethoden; Trainingsgrundsätze; allgemeine und spezielle Trainingsmittel; Planung und Kontrolle des Trainings (Trainingsbuch, Trainingsplan, Tests usw.); Belastungsfähigkeit bei Kindern und Jugendlichen.
+### 14. Allgemeine Trainingslehre
 
-- 13. SPEZIELLE TRAININGSLEHRE
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Die Fähigkeit erwerben, selbstständig ein wirksames und sachgemäßes Training vorzubereiten und durchzuführen.
 
-Vermittlung des Grund- und Spezialwissens über Leistungsentwicklung; Trainings- und Wettkampfplanung. Trainingsinhalte der Trainingsabschnitte und Trainingsmethoden.
+### Lehrstoff:
 
-Lehrstoff:
+1. Semester
 
-- 1. Semester
+Leistungsbestimmende Faktoren, funktionelle Anpassung; Belastungskomponenten; Trainingsziele, inhalte, -mittel und -methoden; Training der motorischen Eigenschaften; Entwicklung der sportlichen Leistungsfähigkeit; Besonderheit im Übungsbetrieb mit Jugendlichen; Trainingsplanung; Regeneration, Testverfahren.
 
-Aufbau des Modelltrainings; das Drilltraining; Schlagoptimierung; taktisches Spezialwissen anhand von Modellsituationen; Einführung ins Coaching; tennisspezifisches Konditionstraining im Nachwuchsbereich; tennisspezifische Konditionstests.
+2. Semester
 
-- 2. Semester
+Planung und Kontrolle des Trainings (Trainingsbuch, Trainingsplan, Tests usw.); Eignungsdiagnostik, Nachwuchstraining – Belastungsfähigkeit bei Kindern, Jugendlichen und Senioren; Kinder- und jugendadäquates Training; Training mit Senioren.
 
-Spezielle leistungsbestimmende psychische Faktoren; Methoden des mentalen Trainings; Trainings- und Wettkampfplanung; Trainings- und Wettkampfaufzeichnungen (Trainingsbuch); Wettkampftraining für Leistungsspieler in Vereinen; Kinder- und Jugendtraining.
+### 15. Spezielle Trainingslehre
 
-- 14. SEMINAR FÜR FACHFRAGEN
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Einführung in die Vermittlung des Grund- und Spezialwissens über Trainings- und Wettkampfplanung. Trainingsinhalte der Trainingsabschnitte und Trainingsmethoden. Erarbeiten der speziellen trainingsmethodischen Kenntnisse und Ausbilden von methodischen Fähigkeiten zur Trainingsplanung und -gestaltung im Tennis.
 
-Verarbeitung von aktuellen und spartenspezifischen Themen als Vorbereitung auf die Unterrichtstätigkeit.
+### Lehrstoff:
 
-Lehrstoff:
+1. Semester
 
-- 1. Semester
+Einführung in die Inhalte der einzelnen konditionellen, taktischen sowie wettkampfspezifischen Trainingsbereiche im Grundlagenbereich.
 
-Spartenspezifische aktuelle Themen.
+2. Semester
 
-- 2. Semester
+Eingehen auf spezielle Fragen und Probleme der Trainingslehre in der Sparte Tennis; konkrete Maßnahmen für das spartenspezifische Training; Trainingsgestaltung mit besonderer Berücksichtigung des spezifischen Konditionstrainings; Erkennen von Fehlern und Maßnahmen zur Korrektur; Analyse der Trainingsplanung; Leistungskontrolle – Testprotokolle; Schulungsmethoden der trainierbaren, leistungsbestimmenden Faktoren (Kondition, Technik, Taktik); Schwerpunktarbeit; taktische Grundsätze unter verschiedenen Bedingungen; das Wettspiel – seine Vorbereitung – Lenkung und Auswertung; Wechselbeziehung von Technik und Kondition.
 
-Spartenspezifische aktuelle Themen.
+### 16. Medieneinsatz
 
-- 15. SPEZIELLE ORGANISATIONSLEHRE
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Wissen um einen sinnvollen Gebrauch audiovisueller Hilfsmittel und Werten der entsprechenden Fachliteratur.
 
-Vermittlung des Wissens über grundlegende und effiziente Organisationsformen in modernen Vereinen und Tennisschulen unter Berücksichtigung der verschiedensten Wirkungsebenen.
+### Lehrstoff:
 
-Lehrstoff:
+1. Semester
 
-- 1. Semester
+Handhabung audiovisueller Hilfsmittel (Videorecorder, Film usw.) und der einschlägigen Fachliteratur.
 
-Moderne Vereinsarbeit; Kinder- und Jugendarbeit in Vereinen; Tennisschulen und Tenniscamps; Systeme zur Abwicklung von Turnieren auf Vereinsebene und im Campbetrieb; Ranglistensysteme.
+### 17. Geräte- und Materialkunde
 
-- 2. Semester
+### Bildungs- und Lehraufgabe:
 
-Marketing und Sponsoring; Zusammenarbeit Tennisschule-Verein-Schule; Tennislehrer im Tourismus; Tennislehrer im Breitensport.
+Vermittlung des Grundwissens über Platzbau, Platzpflege, Beläge und Ausrüstung.
 
-- 16. WETTKAMPFBESTIMMUNGEN UND REGELKUNDE
+### Lehrstoff:
 
-Bildungs- und Lehraufgabe:
+1. Semester
 
-Vermittlung der aktuellen Regelkunde und Wettspielordnung.
+Der Sand- und Hartplatz (Bau und Pflege); Schläger; Bälle; Bespannung; Ausrüstung.
 
-Lehrstoff:
+### 18. Antidoping
 
-Tennisregeln und Wettspielordnung.
+### Bildungs- und Lehraufgabe:
 
-- 17. ALLGEMEINE PRAKTISCH - METHODISCHE ÜBUNGEN
+Wissen um die Gefahren des Dopings. Antidopingbestimmungen und Gesetz.
 
-Bildungs- und Lehraufgabe:
+### Lehrstoff:
+
+1. Semester
+
+Information zur Dopingprävention.
+
+### 19. Wettkampfbestimmungen und Regelkunde
+
+### Bildungs- und Lehraufgabe:
+
+Einführung in die Vermittlung der aktuellen Regelkunde und Wettspielordnung. Sicherheit in der Anwendung des Regelwissens auch im Hinblick auf taktische Maßnahmen.
+
+### Lehrstoff:
+
+1. Semester
+
+Einführend Tennisregeln und Grundsätze der Wettspielordnung.
+
+2. Semester
+
+Vertiefende Bestimmungen und Vorschriften der Sparte Tennis im Detail und ihre Anwendung im Wettkampf; Organisationsfragen für die Durchführung von Wettkämpfen (Spiele, Turnier usw.).
+
+### 20. Spezielle Organisationslehre
+
+### Bildungs- und Lehraufgabe:
+
+Einführung und Vermittlung der spezifischen Organisation im Bereich des Leistungstennis und des Tennisschulwesens.
+
+### Lehrstoff:
+
+2. Semester
+
+Tennisschulkonzepte; Leistungstrainingskonzepte.
+
+### 21. Allgemeine praktisch-methodische Übungen
+
+### Bildungs- und Lehraufgabe:
 
 Einführung in die diversen Formen der allgemeinen und speziellen Konditionsschulung.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Semester
+1. Semester
 
-Schulung von bestimmten Konditionselementen; Schaffung bestimmter psycho-physischer Voraussetzungen.
+Ausgewählte Unterrichtsverfahren in den sportlichen Grundtätigkeiten; Betriebs- und Organisationsformen im konditionellen sportlichen Training.
 
-- 2. Semester
+2. Semester
 
-Konditionsschulung im Bereich der leistungsbestimmenden konditionellen Belastungskomponenten für den Tennissport; tennisspezifische sportmotorische Tests.
+Konditionsschulung im Bereich der leistungsbestimmenden konditionellen Belastungskomponenten für den Tennissport.
 
-- 18. SPEZIELLE PRAKTISCHE ÜBUNGEN
+### 22. Spezielle praktische Übungen
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Verbesserung der Demonstrationsfähigkeit und Schlagsicherheit (Tests).
+Vermittlung des praktischen Basiswissens und Basiskönnens im Grundlagen-, Leistungs- und Tennisschulbereich.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Semester
+1. Semester
 
-Funktionstests (Aufschlag, Vorhand Topspin, Rückhand Slice, Vorhand und Rückhand Volley); Fähigkeit, alle geschnittenen Schläge und Spezialschläge zu demonstrieren.
+Grundlagentraining; Tennisspezifische Tests und Verbesserung des Eigenkönnens im Grundlagenbereich.
 
-- 2. Semester
+2. Semester
 
-Weiterführung der im 1. Semester begonnenen Inhalte.
+Leistungsbereich und Tennisschulwesen; Tennisspezifische Tests und Verbesserung des Eigenkönnens im Leistungsbereich und Tennisschulwesen.
 
-- 19. SPEZIELLE PRAKTISCH – METHODISCHE ÜBUNGEN
+### 23. Spezielle praktisch-methodische Übungen
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Vermittlung des praktisch-methodischen Grund- und Spezialwissens im Anfänger-, Fortgeschrittenen- und Hochleistungstraining.
+Vermittlung des praktisch-methodischen Basiswissens im Grundlagen-, Leistungs- und Tennisschulbereich.
 
-Lehrstoff:
+### Lehrstoff:
 
-- 1. Semester
+1. Semester
 
-Trainerbeurteilungen; Einsatz von methodischen Hilfsmitteln; das Zuspiel; Bewegungsanalysen. Leistungstraining: Methoden der Schlagoptimierung; Methoden und Belastungen im Drilltraining;
+Grundlagentraining; Lehrmethoden; Trainingsaufbau in der Praxis; tennisspezifische Unterrichtsverfahren unter Berücksichtigung der einzelnen Altersstufen; Lehrproben. Fehlerdiagnose und Therapie.
 
-Steigerung der Trainingsanforderungen anhand einer Trainingstabelle (Systematik); Aufbau des Modelltrainings anhand der 6 Grundmodelle;
+2. Semester
 
-tennisspezifisches Schnelligkeits- und Schnellkrafttraining (praktische Beispiele); tennisspezifisches Schnelligkeitsausdauertraining (praktische Beispiele);
+Leistungsbereich und Tennisschulwesen.
 
-tennisspezifisches Gewandtheitstraining; tennisspezifisches Ausdauertraining; taktisches Training; Einführung ins Coaching;
+Wissen um ein methodisch einwandfreies und auf den letzten Erkenntnissen beruhendes Tennistraining im Leistungsbereich und Tennisschulwesen; Wettkampftraining und Möglichkeiten der Trainingsintensivierung.
 
-Funktionsanalysen (anhand einer Tabelle) und Bewegungsanalysen (Videoanalysen); Matchanalysen.
+### B. Pflichtpraktikum
 
-- 2. Semester
+### Bildungs- und Lehraufgabe:
 
-Weiterführung der im 1. Semester begonnen Inhalte.
+Festigung und Erweiterung der Kompetenzen einer Tennislehrerin bzw. eines Tennislehrers; Festigung des sportartenspezifischen Eigenkönnens.
 
-20. MASSAGE
+### Lehrstoff:
 
-Bildungs- und Lehraufgabe:
+Übungen zur Verbesserung der Kompetenzen der Instruktorin bzw. des Instruktors sowie des Eigenkönnens in der Sparte.
 
-Vermittlung von theoretischen und praktischen Kenntnissen zur Durchführung der Massage.
+### C. Freigegenstände
 
-Lehrstoff:
+### Bildungs- und Lehraufgabe:
 
-- 2. Semester
+Erweiterung der Kompetenzen der Tennislehrerin bzw. des Tennislehrers.
 
-Theoretische Einführung in die Grundbegriffe (Wirkungsmechanismus, Verbote, Mittel usw.); Vertrautmachen mit den einzelnen Massagegriffen; Erlernen der Ganzmassage durch Aneinanderreihen der Griffe; Kurzmassage; Teilmassage; Selbstmassage; regenerative Maßnahmen.
+### Lehrstoff:
+
+Aktuelle Fachgebiete.
