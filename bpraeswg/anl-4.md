@@ -1,7 +1,7 @@
-Anlage 4, Vorderseite
+Anlage 4, Vorderseite Papierfarbe: weiß
 
-/Dokumente/Bundesnormen/NOR40116327/image001.jpg
+/Dokumente/Bundesnormen/NOR40129394/image001.jpg
 
 Anlage 4, Rückseite
 
-/Dokumente/Bundesnormen/NOR40116327/image002.jpg
+/Dokumente/Bundesnormen/NOR40129394/image002.jpg

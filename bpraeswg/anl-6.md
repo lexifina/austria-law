@@ -2,4 +2,4 @@
 
 Papierfarbe: beige
 
-/Dokumente/Bundesnormen/NOR40116329/image001.jpg
+/Dokumente/Bundesnormen/NOR40129396/hauptdokument.img1is.jpg

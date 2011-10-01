@@ -1,7 +1,7 @@
-### Anlage 3, Vorderseite
+Anlage 3, Vorderseite Papierfarbe: weiß
 
-/Dokumente/Bundesnormen/NOR40116279/image001.jpg
+/Dokumente/Bundesnormen/NOR40129376/image001.png
 
 ### Anlage 3, Rückseite
 
-/Dokumente/Bundesnormen/NOR40116279/image002.jpg
+/Dokumente/Bundesnormen/NOR40129376/image002.jpg
