@@ -517,3 +517,49 @@
 | Hauptstudiengang | Studiendauer (in Semester) |
 
 | Musical | 8 |
+
+### 13. Internationales Musikkonservatorium (IMUK) Graz des Herrn Che-Chu Chen
+
+| Hauptstudiengang | Studiendauer (in Semester) |
+
+| Klavier | 12 |
+
+| Cembalo | 12 |
+
+| Orgel | 12 |
+
+| Violine | 12 |
+
+| Viola | 12 |
+
+| Vioilincello | 12 |
+
+| Kontrabass | 12 |
+
+| Gitarre | 12 |
+
+| Harfe | 12 |
+
+| Blockflöte | 12 |
+
+| Flöte | 12 |
+
+| Oboe | 12 |
+
+| Klarinette | 12 |
+
+| Saxofon | 12 |
+
+| Fagott | 12 |
+
+| Horn | 12 |
+
+| Trompete | 12 |
+
+| Posaune | 12 |
+
+| Tuba, Basstuba-Kontrabasstuba-Cimbasso | 12 |
+
+| Schlagwerk | 12 |
+
+| Gesang | 12 |
