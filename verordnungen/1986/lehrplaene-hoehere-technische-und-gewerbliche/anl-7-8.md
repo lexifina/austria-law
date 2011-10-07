@@ -1,464 +1,476 @@
-Anlage 7.8
+### Anlage 7.8
 
---------------
+### AUFBAULEHRGANG FÜR MODE
 
-AUFBAULEHRGANG FÜR MODE UND BEKLEIDUNGSTECHNIK
+### I. STUNDENTAFEL1
 
-I. STUNDENTAFEL
+(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
+| Wochenstunden | Lehrver-pflichtungs- |
 
-Unterrichtsgegenstände)
+| A. Pflichtgegenstände | pflich- |
 
----------------------------------------------------------------------
+| Jahrgang | Summe | tungs- |
 
-Lehr-
+| I. | II. | III. | gruppe |
 
-Wochenstunden ver-
+| A.1. | Stammbereich |
 
-A. Pflichtgegenstände Summe pflich-
+| 1. | Religion | 2 | 2 | 2 | 6 | (III) |
 
-Jahrgang tungs-
+| 2. | Sprache und Kommunikation |
 
-gruppe
+| 2.1. | Deutsch | 2 | 2 | 2 | 6 | (I) |
 
-I. II. III.
+| 2.2. | Englisch | 2 | 2 | 2 | 6 | (I) |
 
----------------------------------------------------------------------
+| 2.3. | Zweite lebende Fremdsprache2 | 2 | 2 | 2 | 6 | (I) |
 
-KERNBEREICH
+| 3. | Human- und Naturwissenschaften |
 
-1. Religion ................... 2 2 2 6 (III)
+| 3.1. | Geschichte, Kultur und politische Bildung | 2 | 1 | 0 | 3 | III |
 
-2. Deutsch .................... 2 2 2 (I)
+| 3.2. | Naturwissenschaften | 2 | 1 | 1 | 4 | III |
 
-3. Englisch ................... 2 2 2 (I)
+| 3.3. | Mathematik und angewandte Mathematik | 4 | 3 | 3 | 10 | (I) |
 
-4. Zweite lebende Fremdsprache
+| 4. | Wirtschaft |
 
-*2) ........................ 2 2 2 (I)
+| 4.1. | Wirtschaftsgeographie | 1 | 0 | 0 | 1 | III |
 
-5. Geschichte und Kultur ...... - 2 - III
+| 4.2. | Betriebswirtschaft, Modemarketing und Verkaufsmanagement3 | 1 | 2 | 2 | 5 | I |
 
-6. Wirtschaftsgeographie ...... 2 - - III
+| 4.3. | Rechnungswesen | 2 | 1 | 2 | 5 | I |
 
-7. Mathematik und angewandte
+| 4.4. | Betriebswirtschaftliche Übungen3 | 0 | 2 | 0 | 2 | I |
 
-Mathematik ................. 3 2 3 (I)
+| 5. | Produktentwicklung und Produktion |
 
-8. Physik ..................... - 2 - (III)
+| 5.1. | Designtheorie, Modegeschichte und Trendforschung | 1 | 1 | 1 | 3 | III |
 
-9. Chemie ..................... 2 - - (III)
+| 5.2. | Prozessgestaltung, Prozessdatenmanagement und Qualitätsmanagement | 1 | 2 | 0 | 3 | II |
 
-10. Kommunikation und Marketing - - 2 III
+| 5.3. | Textiltechnologie und Textilchemie | 0 | 1 | 1 | 2 | III |
 
-11. Betriebswirtschaft ......... - - 2 II
+| 5.4. | Schnittkonstruktion und Modellgestaltung3 | 2 | 1 | 2 | 5 | II |
 
-12. Rechnungswesen *1) ......... 2 2 2 I
+| 5.6. | Fertigungsverfahren und Verarbeitungstechniken3 | 4 | 4 | 4 | 12 | IV |
 
-13. Fertigungsplanung und
+| 6. | Bewegung und Sport | 2 | 2 | 1 | 5 | (IVa) |
 
-Arbeitsorganisation ........ - 2 - II
+| Wochenstundenzahl Stammbereich | 30 | 29 | 25 | 84 |
 
-14. Textiltechnologie .......... 1 1 1 III
+| Pflichtgegenstände des schulautonomen Erweiterungsbereiches (A.2.) | 3 | 8 | 7 | 18 |
 
-15. Schnittkonstruktion,
+| Gesamtwochenstundenzahl | 33 | 37 | 32 | 102 |
 
-Gradieren und
+| Wochenstunden | Lehrver-pflichtungs- |
 
-Modellgestaltung mit CAD ... 2 2 2 II
+| pflich- |
 
-16. Werkstätte und
+| Summe | tungs- |
 
-Fertigungstechnik .......... 6 - - V
+| 1 | 2 | 3 | gruppe |
 
-17. Bewegung und Sport.......... 2 2 2 (IVa)
+| A.2. | Schulautonomer Erweiterungsbereich3 (Schulautonome Pflichtgegenstände) |
 
----------------------------------------------------------------------
+| 1. | Ausbildungsschwerpunkte4 |
 
-Lehr-
+| Angewandte Betriebsführung |
 
-Wochenstunden ver-
+| Angewandtes Projektmanagement3 | 2 | 3 | 3 | 8 | II |
 
-A. Pflichtgegenstände Summe pflich-
+| Projektwerkstätte | 0 | 4 | 4 | 8 | IV |
 
-Jahrgang tungs-
+| Mode und Produktionstechniken |
 
-gruppe
+| Angewandtes Projektmanagement3 | 2 | 3 | 3 | 8 | II |
 
-I. II. III.
+| Projektwerkstätte | 0 | 4 | 4 | 8 | IV |
 
----------------------------------------------------------------------
+| Modemarketing und Visual Merchandising |
 
-ERWEITERUNGSBEREICH
+| Angewandtes Projektmanagement3 | 2 | 3 | 3 | 8 | II |
 
-a) Ausbildungsschwerpunkte *3)
+| Projektwerkstätte | 0 | 4 | 4 | 8 | IV |
 
-Bekleidungstechnik
+| Modedesign und Grafik |
 
-Projektmanagement ......... 4 4 4 II
+| Modegrafik3 | 2 | 3 | 3 | 8 | II |
 
-Projektwerkstätte ......... - 8 8 V
+| Experimentelles Design | 0 | 4 | 4 | 8 | IV |
 
-Modedesign
+| Wochenstundenzahl Ausbildungsschwerpunkte | 2 | 7 | 7 | 16 |
 
-Projektmanagement ......... 4 4 4 II
+| 2. | Schulautonome Pflichtgegenstände |
 
-Projektwerkstätte ......... - 8 8 V
+| Seminare5 | 1 | 1 | 0 | 2 |
 
-Modemarketing
+| Fremdsprachenseminar | I |
 
-Wirtschaftssprache ........ 2 2 2 I
+| IT-Seminar | I |
 
-Projektmanagement ......... 2 5 5 II
+| Allgemein bildendes Seminar | III |
 
-Projektwerkstätte ......... - 5 5 V
+| Naturwissenschaftliches Seminar | III |
 
-b) Schulautonome
+| Persönlichkeitsbildendes Seminar | III |
 
-Pflichtgegenstände *3) ...... 2 2 2
+| Fachtheoretisches Seminar | III |
 
-Pflichtgegenstände mit
+| Praxisseminar | IV |
 
-erhöhtem Stundenausmaß ...... I-V *4)
+| Künstlerisch-kreatives Seminar | IVa |
 
-Seminare:
+| Wochenstundenzahl Erweiterungsbereich | 3 | 8 | 7 | 18 |
 
-Fremdsprachenseminar *2) .. I
+| B. Freigegenstände und unverbindliche Übungen |
 
-Betriebsorganisatorisches
+| C. Fakultatives Praktikum 4 Wochen Betriebspraxis vor Eintritt in den III. Jahrgang. |
 
-Seminar ................... I
+| D. Förderunterricht |
 
-Allgemeinbildendes Seminar III
+___________________________
 
-Fachtheoretisches Seminar . III
+1 Die Stundentafel kann gemäß den Bestimmungen des Abschnittes III schulautonom abgeändert werden.
 
-Praxisseminar ............. IV
+2 In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 
----------------------------------------------------------------------
+3 Mit Computerunterstützung.
 
-Gesamtwochenstundenzahl 32-37 32-37 32-37 104 *3)
+4 Im Verlauf der gesamten Ausbildung ist ein Ausbildungsschwerpunkt im Gesamtausmaß von 42 Wochenstunden zu führen.
 
----------------------------------------------------------------------
+5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
-B. Freigegenstände und unverbindliche Übungen *3)
+6 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 
-Soweit dafür keine schulautonomen Lehrplanbestimmungen bestehen:
+7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 
----------------------------------------------------------------------
+### II. ALLGEMEINES BILDUNGSZIEL
 
-Spielmusik ..................... 1 1 1 3 V
+Der Aufbaulehrgang für Mode dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes. der Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode (bzw. Mode und Bekleidungstechnik) erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode zu führen.
 
-Chorgesang ..................... 1 1 1 3 V
+Auf Grundlage des ganzheitlich ausgerichteten Curriculums sind insbesondere Arbeitshaltungen und Denkmethoden sowie Fertigkeiten und Kompetenzen zu vermitteln, die Schülerinnen und Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes oder einer selbstständigen Tätigkeit in der Wirtschaft, insbesondere in der Mode und Textilwirtschaft, als auch zur Aufnahme eines Studiums befähigen.
 
----------------------------------------------------------------------
+Zentrales Qualitätsmerkmal ist, die Schülerinnen und Schüler mit Vertrauen in die eigene Kreativität auszustatten, und sie zu befähigen, im Wirtschaftsleben innovativ tätig zu sein. Insbesondere sollen sich die Schülerinnen und Schüler mit der Gesellschaft, Kultur und Wirtschaft des nationalen und internationalen Raumes auseinandersetzen. Sie sollen die wechselseitige Abhängigkeit von Wirtschaft und Umwelt im Sinne einer nachhaltigen Entwicklung reflektieren können.
 
-C. Fakultatives Praktikum
+Die Säulen des Curriculums bilden die Allgemeinbildung, die wirtschaftliche Bildung und die fachliche Bildung. Der Lehrplan umfasst konkret die Ausbildung in den Bereichen Sprache und Kommunikation, Human- und Naturwissenschaften, Wirtschaft sowie Produktentwicklung und Produktion.
 
-4 Wochen Betriebspraxis vor Eintritt in den III. Jahrgang.
+Ziel der Ausbildung ist es, dass die Absolventinnen und Absolventen betriebliche Organisationsabläufe in ihren Zusammenhängen und Abhängigkeiten von der Idee bis zur Vermarktung erfassen und praktisch umsetzen können, vernetzt denken, im Team arbeiten und Führungsaufgaben übernehmen können.
 
----------------------------------------------------------------------
+Die Schülerinnen und Schüler sollen Methoden und Werkzeuge beherrschen, um Trends aufspüren, erkennen und nützen zu können, sowie die eigene Kreativität entwickeln und innovativ handeln können.
 
-D. Förderunterricht *3)
+Die Schülerinnen und Schüler sollen Kompetenzen im sprachlichen Bereich, im kundenorientierten Arbeiten, in der Kommunikation und Präsentation unter Nutzung zeitgemäßer Techniken erwerben.
 
-Soweit dafür keine schulautonomen Lehrplanbestimmungen bestehen:
+Die Absolventinnen und Absolventen sollen in ihren Lebensbereichen
 
----------------------------------------------------------------------
+- – mobil,
 
-Deutsch ........................ (2) (2) (2) (6) (I)
+- – flexibel,
 
-Englisch ....................... (2) (2) (2) (6) (I)
+- – kritisch und kritikfähig sein sowie
 
-Zweite lebende Fremdsprache .... (2) (2) (2) (6) (I)
+- – kreativ und innovativ,
 
-Mathematik und angewandte
+- – eigenverantwortlich,
 
-Mathematik ..................... (2) (2) (2) (6) (I)
+- – sozial und ökologisch engagiert,
 
-Rechnungswesen und
+- – geschlechtergerecht,
 
-Controlling *1) ................ (2) (2) (2) (6) I
+- – selbsttätig und
 
----------------------------------------------------------------------
+- – problemlösungsorientiert
 
----------------------------------------------------------------------
+- – unter Bereitschaft zur Weiterbildung
 
-*1) Mit Computerunterstützung.
+- – die Folgen ihres Handelns abschätzend
 
-*2) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
+handeln können.
 
-*3) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Abschnitt III.
+Das Kennenlernen anderer Kulturen soll zu Weltoffenheit und Toleranz unter Wahrung der Werte der Demokratie und der Menschenrechte führen.
 
-*4) Wie der jeweilige Pflichtgegenstand.
+### III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
----------------------------------------------------------------------
+### IIIa. Allgemeine Bestimmungen
 
-II. ALLGEMEINES BILDUNGSZIEL
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Stamm- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichtes. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
-Der Aufbaulehrgang für Mode- und Bekleidungstechnik hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode und Bekleidungstechnik erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode und Bekleidungstechnik zu führen. Absolventen der vierjährigen Fachschule für Mode und Bekleidungstechnik sind berechtigt, unmittelbar in den II. Jahrgang des Aufbaulehrganges einzutreten, wobei bei Bedarf im Rahmen der Schulautonomie unterstützende Maßnahmen zu setzen sind.
-
-## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-
-IIIa. Allgemeine Bestimmungen
-
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
-
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die personellen, räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
 Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
 
-IIIb. Schulautonome Abweichungen von der Stundentafel
+Die Dauer der Schularbeiten ist durch den Schulgemeinschaftsausschuss innerhalb des vorgegebenen Rahmens für den gesamten Ausbildungsgang festzulegen.
 
-In der Stundentafel ist für die einzelnen Jahrgänge im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände in den einzelnen Jahrgängen innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplanes und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
+### IIIb. Schulautonome Abweichungen von der Stundentafel
 
-Die in der Stundentafel enthaltene Aufteilung der Wochenstunden der Pflichtgegenstände (Kern- und Erweiterungsbereich) kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+Zur Optimierung der Abstimmung der Lehrinhalte des Stamm- und des Erweiterungsbereiches kann die in der Stundentafel enthaltene Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Jahrgänge nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
 
-- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Kernbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Jahrgängen zu führen.
+- 1. Das Wochenstundenausmaß in einzelnen Pflichtgegenständen des Stammbereiches kann im Verlauf der gesamten Ausbildung um insgesamt bis zu sechs Wochenstunden vermindert werden, um – im Ausmaß der Verminderung – das Wochenstundenausmaß anderer Pflichtgegenstände des Stammbereiches und/oder des schulautonomen Erweiterungsbereiches zu erhöhen.
 
-- 2. Im Verlauf der gesamten Ausbildung können im Ausmaß von maximal sechs Wochenstunden im Bereich der schulautonomen Pflichtgegenstände Pflichtgegenstände vertieft und erweitert werden und/oder Seminare geführt werden.
+- 2. Ein Pflichtgegenstand des Stammbereiches mit drei bis vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Stammbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden.
 
-- 3. Der schulautonom gewählte Ausbildungsschwerpunkt darf im Verlauf der gesamten Ausbildung nicht weniger als 25 Wochenstunden betragen.
+- 3. Überdies kann das Wochenstundenausmaß des Stammbereiches im Verlauf der gesamten Ausbildung um insgesamt bis zu zwei Wochenstunden aus dem schulautonomen Erweiterungsbereich vermehrt werden.
 
-Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+- 4. Der schulautonom gewählte Ausbildungsschwerpunkt darf im Verlauf der gesamten Ausbildung nicht weniger als 16 Wochenstunden betragen.
+
+- 5. Die Wochenstundenzahl aller Pflichtgegenstände in den einzelnen Jahrgängen (Stammbereich und Erweiterungsbereich) darf 38 Wochenstunden nicht überschreiten.
+
+- 6. Die Gesamtwochenstundenzahl aller Pflichtgegenstände von 102 Wochenstunden darf nicht über- oder unterschritten werden.
+
+Wird das Wochenstundenausmaß von Pflichtgegenständen des Stammbereiches erhöht oder vermindert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
 
 Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (I. bis III. Jahrgang) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
 
-IIIc. Schulautonomer Erweiterungsbereich
+### IIIc. Schulautonome Lehrstoffverteilung
 
-Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden.
+Die Aufteilung des Lehrstoffes auf die einzelnen Jahrgänge nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kundzumachen. Dieser Lehrstoffverteilung auf die einzelnen Schulstufen ist ein alle Jahrgänge umfassendes Gesamtkonzept der Schule zu Grunde zu legen, das auf Querverbindungen zwischen den Unterrichtsgegenständen und die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht nimmt.
 
-Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
+### IIId. Schulautonomer Erweiterungsbereich
 
-Werden an der Schule (den einzelnen Jahrgängen) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen.
+Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden, wobei auf die (voraussichtliche) Anzahl der Schülerinnen und Schüler sowie der Jahrgänge insbesondere in den höheren Stufen der Ausbildung Bedacht zu nehmen ist.
 
-Die schulautonome Blockung von Wochenstunden im Bereich der Seminare ist zulässig.
+Wird das Wochenstundenausmaß eines Ausbildungsschwerpunktes mit vorgegebenem Inhalt erhöht, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
 
-IIId. Freigegenstände, unverbindliche Übungen und Förderunterricht
+Das/Die Seminar/e (eines oder mehrere) dient/dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
 
-Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Soweit im Rahmen der schulautonomen Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Freigegenstände, unverbindliche Übungen sowie ein Förderunterricht geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Bildungs- und Lehraufgabe, den Lehrstoff und die didaktischen Grundsätze zu enthalten. Sofern durch schulautonome Lehrplanbestimmungen ein geändertes Stundenausmaß vorgesehen wird, können die Bildungs- und Lehraufgabe, der Lehrstoff und die didaktischen Grundsätze schulautonom entsprechend geändert werden.
+Wird/Werden an der Schule (in den einzelnen Jahrgängen) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung der Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und des Stundenausmaßes schulautonom zu erfolgen.
 
-IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+### IIIe. Freigegenstände, unverbindliche Übungen und Förderunterricht
 
-Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Ebenso sind die unterschiedlichen Vorkenntnisse der Schüler zu berücksichtigen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
+Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 
-Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den allgemeinbildenden und kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zur Bekleidungswirtschaft herzustellen.
+### IV. DIDAKTISCHE GRUNDSÄTZE
 
-Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
+Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft, Kultur und Wissenschaft zu berücksichtigen.
 
-Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
+Der Unterricht ist fächerverbindend auszurichten und hat eine ganzheitliche Bildungswirkung zu erzielen.
 
-Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
+Wesentliche Unterrichtsprinzipien wie zB die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein sowie die Gleichstellung von Frauen und Männern sind in allen Unterrichtsgegenständen zu beachten.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
+Das Unterrichtsprinzip Entrepreneurship Education (Erziehung zu Unternehmergeist), welches sich quer durch alle Gegenstände zieht, beinhaltet das Erarbeiten einer speziellen Haltung unternehmerischen Denkens und Handelns sowie eines unternehmerisch ganzheitlichen Verständnisses von Betriebsabläufen. Die Umsetzung der Unterrichtsprinzipien im Schulalltag erfordert eine wirksame Koordination der Unterrichtsgegenstände unter Ausnützung aller Querverbindungen.
 
-Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
+Der Unterricht hat regionale Besonderheiten und aktuelle Gegebenheiten sowie die Ziele des Gender Mainstreaming zu berücksichtigen. Maßnahmen der Schulentwicklung des jeweiligen Standortes sind im Unterricht umzusetzen.
 
-Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
+Da Geschichte das Ergebnis politischer Entscheidungen und Prozesse ist, ist der Aspekt der politischen Bildung und des Rechtsbegriffes besonders im Unterrichtsgegenstand Geschichte, Kultur und politische Bildung, aber auch in allen anderen Unterrichtsgegenständen, als Unterrichtsprinzip besonders zu berücksichtigen. Weiters ist den Entwicklungen und Herausforderungen der Globalisierung in allen geeigneten Gegenständen Beachtung zu schenken.
 
-In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Gegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
+Im Sinne der Chancengleichheit und Gleichstellung der Geschlechter sind die Schülerinnen und Schüler in ihrer Individualität bei der Unterrichtsgestaltung zu berücksichtigen. Es ist eine bewusste Auseinandersetzung mit geschlechtsspezifischen Bildern und Vorurteilen sowie mit der Relevanz der Kategorie Geschlecht auf allen Ebenen des Lehren und Lernens zu führen.
 
-V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Nach Lernjahren gegliederte Lernziele sind festzulegen. Besonders am Beginn des Ausbildungsganges sind alle Möglichkeiten individueller Fördermaßnahmen auszuschöpfen, um ein einheitliches Niveau zu erreichen.
 
-- a) Katholischer Religionsunterricht
+Die Aufteilung des Lehrstoffes auf die einzelnen Jahrgänge nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kund zu machen. Eine Abänderung der im Lehrplan vorgesehenen Lehrstoffverteilung auf die einzelnen Unterrichtsjahre ist für jeden Pflichtgegenstand einheitlich und für alle Lehrenden verbindlich vorzunehmen und hat die inhaltliche Ausrichtung und die zu vermittelnden Grundkompetenzen zu berücksichtigen.
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003.
+Die Unterrichtsplanung hat auf vielfältige Lehr- und Lernmethoden sowie Sozialformen Bedacht zu nehmen. Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Qualität des Unterrichts und die Evaluierung sicherzustellen. Die Ziele des Unterrichts und die Kriterien der Leistungsbeurteilung sind für alle Schülerinnen und Schüler transparent zu machen.
 
-- b) Evangelischer Religionsunterricht
+Der Lehrstoff ist auf Basis der aktuellen Lehre sowie der beruflichen und gesellschaftlichen Entwicklungen und anhand anschaulicher Beispiele sowie unter Heranziehung des einschlägigen Fachvokabulars zu vermitteln. Im Sinne einer ganzheitlichen Orientierung sind fächerverbindende Aspekte und die Ausrichtung auf das allgemeine Bildungsziel in allen Unterrichtsgegenständen zu berücksichtigen. Die Koordination zwischen den Lehrerinnen und Lehrern der einzelnen Unterrichtsgegenstände ist für einen sinnvollen fächerübergreifenden Unterricht notwendig, um den Schülerinnen und Schülern Querverbindungen aufzuzeigen und Vernetzungen zu vermitteln.
+
+Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben.
+
+Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen. Die Lehrenden haben daher die Methode ihres Unterrichtes so zu wählen, dass die Schülerinnen und Schüler Neues mit Interesse aufnehmen und lernen, das Wesentliche zu erkennen. Zur Verstärkung praxisbezogenen Lernens empfehlen sich die Durchführung von Lehrausgängen und Exkursionen mit entsprechender Vor- und Nachbereitung sowie das Verwenden von geeignetem Anschauungsmaterial.
+
+Problem- und handlungsorientiertes Arbeiten sowie die Mitarbeit an Projekten, Fallstudien und Simulationen soll zu logischem, kreativem und vernetztem Denken und zu verantwortungsbewusstem Entscheiden und Handeln führen. Projektorientierte Arbeit stellt eine Möglichkeit zur Anwendung von in verschiedenen Unterrichtsgegenständen erworbenen Grundkenntnissen, von Lern- und Arbeitstechniken sowie zur Weiterentwicklung der kommunikativen Fähigkeiten und der Arbeit im Team dar. In den Ausbildungsschwerpunkten ist von jeder Schülerin bzw. jedem Schüler mindestens ein Projekt – vorzugsweise im Team – durchzuführen. Die Kooperation mit Betrieben ist zu suchen.
+
+Im Rahmen der laufenden Qualitätsinitiative im humanberuflichen Schulwesen ist bei der Unterrichtsgestaltung und Wissensvermittlung auf Aspekte des Qualitätskreislaufes, insbesondere auf Regelkreisdenken und zielorientierte Arbeitsweise besonders Wert zu legen.
+
+Im Sinne der Entrepreneurship Education sollen die Schülerinnen und Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in den verschiedenen Unterrichtsgegenständen erworbenen Kenntnisse selbstständig erfüllen und im Team arbeiten. Hierzu eignen sich insbesondere die Betriebswirtschaftlichen Übungen, der Konnex ist jedoch in allen geeigneten Unterrichtsgegenständen herzustellen. Weiters empfiehlt sich die Kooperation mit ausgewählten Leistungsträgern aus der Mode und Textilwirtschaft.
+
+Die Schülerinnen und Schüler sind durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit und dem Einsatz kooperativer offener Lernformen, in die Lage zu versetzen, die Stoffbereiche in der Kooperation mit Mitschülerinnen und -schülern und Lehrenden weitestgehend selbst zu erarbeiten und kreative Lösungsansätze zu finden.
+
+Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
+
+Auf den korrekten Gebrauch der gehobenen Umgangssprache ist in allen Unterrichtsgegenständen zu achten. Die Schülerinnen und Schüler sind auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen.
+
+Im Sprachunterricht sind allgemeine Strategien des Spracherwerbes zu vermitteln, die den Schülerinnen und Schülern das Erlernen weiterer Sprachen erleichtern und ihre selbstständige sprachliche Weiterentwicklung fördern. Dazu eignet sich besonders der Einsatz des Sprachenportfolios. Bei Vorhandensein entsprechender Ressourcen eignet sich besonders der Einsatz von Fremdsprachen als Arbeitssprache in einzelnen Unterrichtssequenzen in allen Unterrichtsgegenständen; insbesondere aber im Bereich Verkaufsmanagement und Marketing.
+
+Sprachstruktur, Idiomatik und Wortschatz sind in allen Jahrgängen prinzipiell integrativ und nach Maßgabe der Bedürfnisse der Schülerinnen und Schüler zu vermitteln.
+
+In der schriftlichen und mündlichen Kommunikation sind zeitgemäße Kommunikationstechnologien einzusetzen.
+
+Zur Informationsbeschaffung sind alle verfügbaren Medien heranzuziehen.
+
+Unterrichtsgegenstände können alternierend auch von mehreren Lehrenden entsprechend ihrer Vorbildung und ihres Fachwissens unterrichtet werden. Die Leistungsbeurteilung hat gemäß gemeinsam festgelegter Kriterien in enger Kooperation der Unterrichtenden zu erfolgen.
+
+Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in Form eines Blockunterrichtes erfüllt werden, um eine vertiefte Behandlung der Lehrstoffinhalte zu ermöglichen. Die Einhaltung des in der Stundentafel vorgesehenen Gesamtstundenausmaßes ist sicherzustellen. Der Blockunterricht ist so zu organisieren, dass bei allfälligem Fernbleiben von Schülerinnen und Schülern jedenfalls eine sichere Beurteilung getroffen werden kann.
+
+### V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+
+a) Katholischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+
+b) Evangelischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
-- c) Altkatholischer Religionsunterricht
+c) Altkatholischer Religionsunterricht
 
-Der altkatholische Religionsunterricht wird im allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen zu verwenden.
+Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemein bildenden höheren Schulen zu verwenden.
 
-- d) Islamischer Religionsunterricht
+d) Islamischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011.
 
-- e) Israelitischer Religionsunterricht
+e) Israelitischer Religionsunterricht
 
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
-- f) Neuapostolischer Religionsunterricht
+f) Neuapostolischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 269/1986.
+Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
-
-letzten Tage
+g) Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage
 
 Siehe die Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Syrisch-orthodoxer Religionsunterricht
+h) Orientalisch-orthodoxer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 467/1988.
+Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
-- j) Buddhistischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. II Nr. 225/2011.
 
-Siehe die Bekanntmachung BGBl. Nr. 255/1992.
+j) Buddhistischer Religionsunterricht
 
-VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+### VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
-GRUNDSÄTZE
+### A. Pflichtgegenstände
 
-## A. Pflichtgegenstände
+### A.1. Stammbereich
 
-## KERNBEREICH
+### 2. SPRACHE UND KOMMUNIKATION
 
-2. DEUTSCH
+### 2.1. Deutsch
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - am kulturellen und öffentlichen Leben teilhaben und es mitgestalten können;
+- – die Bedeutung der Sprache in der Gesellschaft und im inter- und intrakulturellen Bereich begreifen;
 
-- - die ästhetischen Qualitäten eines literarischen Werkes und dessen Zusammenhang mit soziokulturellen Rahmenbedingungen erfassen können und zu dessen Bewertung fähig sein;
+- – ausgewählte literarische Werke zu Themen aus dem Umfeld der Schülerinnen und Schüler lesen und verstehen können;
 
-- - mündliche und schriftliche Kommunikationssituationen im persönlichen und beruflichen Bereich bewältigen können;
+- – am kulturellen, wirtschaftlichen und politischen Leben teilhaben und es mitgestalten können;
 
-- - sich insbesondere unmittelbar, klar und unmißverständlich artikulieren und schriftliche Äußerungen erfassen, verarbeiten und folgerichtig wiedergeben können;
+- – mündliche und schriftliche Kommunikationssituationen im persönlichen und beruflichen Bereich bewältigen können;
 
-- - sprachliche Kreativität unter Beachtung der Sprech- und Schreibrichtigkeit entwickeln;
+- – sich unmittelbar, klar und unmissverständlich artikulieren und schriftliche Äußerungen erfassen, verarbeiten und folgerichtig wiedergeben können;
 
-- - Hilfsmittel für die Aussprache, die Rechtschreibung, die Grammatik und den Ausdruck im Deutschen handhaben können;
+- – sprachliche Kreativität entwickeln;
 
-- - Informationen aus allgemeinen, kulturellen und fachspezifischen Nachschlagwerken erschließen können;
+- – Hilfsmittel für die Rechtschreibung, die Grammatik und den Ausdruck handhaben können;
 
-- - Medien als Institution und als Wirtschaftsfaktor begreifen sowie die Bildungs-, Unterhaltungs- und Informationsmöglichkeiten der Medien verstehen und in seinem Lebensbereich zu aktivem, bewußtem und kritischem Umgang mit Medien fähig sein.
+- – Medien kritisch nutzen können.
 
-Lehrstoff:
+### Lehrstoff:
 
 I. Jahrgang:
 
-Normative Sprachrichtigkeit:
+Sprachrichtigkeit und Sprachreflexion:
 
-Anwendung der Rechtschreib- und Zeichensetzungsregeln.
+Anwendung der Rechtschreib- und Zeichensetzungsregeln. Schreibung und Bedeutung häufiger Fremdwörter und fachspezifischer Ausdrücke. Strukturen der Gegenwartssprache.
 
-Schreibung und Bedeutung häufiger Fremdwörter und fachsprachlicher Ausdrücke.
+Mündlich und schriftliche Kommunikation:
 
-Strukturen der Gegenwartssprache, Sprachschichten, Sprachwandel.
+Mündliche und schriftlich kommunizieren aus dem persönlichen und praxisnahen Bereich unter Einbeziehung der Medien. Charakterisierung und Beschreibung. Exzerpt. Protokoll. Grundlagen des Argumentierens. Lesen und Vortragen. Referat. Rede. Kreative Kommunikationsformen.
 
-Mündliche Kommunikation:
+Literatur und Kultur:
 
-Lesen und Vortragen von Texten.
-
-Referat. Diskussion.
-
-Darstellung von problemorientierten Standpunkten.
-
-Schriftliche Kommunikation:
-
-Praxisnahe Textformen (Bericht, Kurzfassung, Protokoll, Exzerpt).
-
-Analysieren, Argumentieren, Appellieren.
-
-Kreatives Schreiben.
-
-Literarische Texte und kulturelle Bezüge:
-
-Formale Aspekte von Texten.
-
-Behandlung von deutschsprachigen Werken bis zur Klassik in Themenkreisen mit Bezug zur Gegenwart; bei Bedarf Einbeziehung
-
-wesentlicher Werke der Weltliteratur.
+Altersgemäße deutschsprachige literarische Werke mit Bezug zur gegenwärtigen Gesellschaft und zum soziokulturellen Hintergrund.
 
 Medien:
 
-Massenmedien (Arten und Funktionen der Printmedien und der audiovisuellen Medien).
-
-Informationsquellen (Werke, Institutionen; Bibliotheksnutzung).
+Grundlagen und Verwendung der Medien. Kritische Betrachtung der Medien.
 
 II. Jahrgang:
 
-Mündliche Kommunikation:
+Sprachrichtigkeit und Sprachreflexion:
 
-Referat. Diskussion. Moderation. Rede und Vortrag. Statement.
+Ausgewählte Beispiele in Bezug auf die Sprachrichtigkeit und inter- und intrakulturelle Sprachreflexion.
 
-Kommunikationstechniken (Rollenspiel, nonverbale Kommunikation, Einstellungsgespräch).
+Mündliche und schriftliche Kommunikation:
 
-Schriftliche Kommunikation:
+Mündlich und schriftlich kommunizieren aus dem persönlichen und praxisnahen Bereich unter Einbeziehung der Medien. Argumentieren und Appellieren. Dokumentation. Interview. Moderation. Vortrag. Präsentation. Diskussion. Kreative Kommunikationsformen.
 
-Facharbeit.
+Literatur und Kultur:
 
-Analysieren, Argumentieren, Appellieren, Dokumentieren,
-
-Kommentieren.
-
-Kreatives Schreiben.
-
-Literarische Texte und kulturelle Bezüge:
-
-Behandlung von deutschsprachigen Werken von der Romantik bis einschließlich Naturalismus in Themenkreisen mit Bezug zur Gegenwart. Bei Bedarf Einbeziehung wesentlicher Werke der Weltliteratur.
+Altersgemäße literarische Werke in Themenkreisen unter Einbeziehung der Weltliteratur mit Bezug zur gegenwärtigen Gesellschaft und zum soziokulturellen Hintergrund.
 
 Medien:
 
-Mediale Präsentationstechniken und Kommunikationsmöglichkeiten.
-
-Gestalten von und mit Medien (Erstellung von Videoclips, Herstellung einer Schülerzeitung; Nachrichtensendung).
+Medien als Informationsquellen. Gestalten von und mit Medien.
 
 III. Jahrgang:
 
-Mündliche Kommunikation:
+Sprachrichtigkeit und Sprachreflexion:
 
-Referat. Diskussion. Interview.
+Ausgewählte Beispiele in Bezug auf die Sprachrichtigkeit und inter- und intrakulturelle Sprachreflexion.
 
-Präsentation.
+Mündliche und schriftliche Kommunikation:
 
-Gesprächs- und Fragetechnik.
+Anspruchsvolle mündliche und schriftliche Kommunikationsformen unter Einbeziehung der Medien. Analyse. Interpretation. Kritik. Argumentieren und Appellieren. Diskussion. Kommentieren. Präsentation. Kreative Kommunikationsformen.
 
-Schriftliche Kommunikation:
+Literatur und Kultur:
 
-Analysieren, Argumentieren, Appellieren, Dokumentieren,
+Altersgemäße literarische Werke in Themenkreisen unter Einbeziehung der Weltliteratur mit Bezug zur gegenwärtigen Gesellschaft und zum soziokulturellen Hintergrund.
 
-Kommentieren.
+Medien:
 
-Interpretation und Textkritik.
-
-Freies Gestalten.
-
-Literarische Texte und kulturelle Bezüge:
-
-Deutschsprachige Literatur des 20. Jahrhunderts in Themenkreisen;
-
-bei Bedarf Einbeziehung wesentlicher Werke der Weltliteratur.
+Medien als Informationsquellen. Kritische Betrachtung der Medien.
 
 Schularbeiten:
 
-I. und II. Jahrgang: je 2 ein- oder zweistündige Schularbeiten;
+I. und II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
-III. Jahrgang: 2 zwei- oder dreistündige Schularbeiten.
+III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
-3. ENGLISCH
+### 2.2. Englisch
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - die Fertigkeiten des Hörverstehens, des Sprechens, des Lesens und des Schreibens im Kommunikationsprozeß in englischer Sprache situationsgerecht einsetzen und dabei auch technische Kommunikationsmittel sowie in anderen Unterrichtsgegenständen erworbene Kenntnisse einsetzen können;
+- – die Fertigkeiten des Hörverstehens, des Sprechens, des Lesens und des Schreibens im Kommunikationsprozess in der Zielsprache in Alltag und Beruf situations- und niveaugerecht einsetzen und dabei auch technische Kommunikationsmittel sowie in anderen Unterrichtsgegenständen erworbene Fertigkeiten, Kenntnisse und Problemlösungsstrategien einsetzen können;
 
-- - Geschäftsfälle unter Berücksichtigung der in der Berufspraxis üblichen Kommunikationsformen mündlich und schriftlich abwickeln können;
+- – einfache Geschäftsfälle mündlich und schriftlich abwickeln können;
 
-- - das nach einem gegebenen Kriterium Wesentliche eines in englischer Sprache dargestellten Sachverhalts in deutscher Sprache wiedergeben können und umgekehrt;
+- – sowohl in Alltags- als auch Berufssituationen das – nach einem vorgegebenen bzw. selbst gewählten Kriterium – Wesentliche eines in der Zielsprache dargestellten Sachverhalts in deutscher Sprache wiedergeben können;
 
-- - Sachverhalte in der englischen Sprache erweiternd interpretieren und adäquat darauf reagieren können;
+- – zur Selbsttätigkeit und Eigeninitiative im Erwerb von sprachlichen Fertigkeiten und Sachkompetenz fähig sein und entsprechende Instrumente (Fremdsprachenportfolio) handhaben können;
 
-- - wirtschaftliche, politische, ökologische, soziale und kulturelle Gegebenheiten englischsprachiger Länder kennen, deren Kenntnis für ein entsprechendes soziales Verhalten und für die Kommunikation im In- und Ausland erforderlich ist;
+- – im Prozess des Fremdsprachenerwerbs wirtschaftliche, politische, ökologische, soziale und kulturelle Gegebenheiten des Landes/der Länder, in dem/denen die Zielsprache gesprochen wird, kennen und verstärkt für Gemeinsamkeiten und Unterschiede sensibilisiert sein;
 
-- - zur Selbsttätigkeit und Eigeninitiative im Erwerb von sprachlichen Fertigkeiten und Sachkompetenz fähig sein;
+- – ihr Verständnis für die Vielfalt von Kulturen in einer globalisierten Welt vertiefen;
 
-- - zu internationaler Verständigung und Zusammenarbeit bereit sein.
+- – an der europäischen Integration sowie an der internationalen Verständigung auf Basis der persönlichen Mehrsprachigkeit teilnehmen;
 
-Lehrstoff:
+- – das Erlernen einer Fremdsprache als persönliche Bereicherung erfahren;
+
+- – Gemeinsamkeiten und Unterschiede in Kulturen feststellen und eine weltoffene Lebenseinstellung entwickeln;
+
+- – die Fremdsprache in ihren Grundzügen parallel zur Muttersprache und in Verbindung mit anderen Sprachen als System erkennen;
+
+- – allgemeine Strategien des Spracherwerbs sowie vernetztes Denken entwickeln;
+
+- – Strategien entwickeln, die befähigen, nach Abschluss der Schule die Fremdsprachenkenntnisse weiter auszubauen;
+
+- – das Niveau des Independent Users B26 erreichen. Das heißt, die Schülerinnen und Schüler können (insbesondere zu branchenbezogenen Inhalten und in entsprechenden berufsrelevanten Situationen) zumindest
+
+  - – die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen; verstehen im eigenen Spezialgebiet auch Fachdiskussionen;
+
+  - – sich spontan und fließend verständigen, sodass ein Gespräch mit Muttersprachlerinnen und Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist;
+
+  - – sich zu einem breiten Themenspektrum klar ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
-Die englischsprachige Welt, kulturelle und soziale Besonderheiten. Aktuelle Themen.
+Integration der Vorkenntnisse.
+
+Die englischsprachige Welt. Kulturelle und soziale Besonderheiten. Aktuelle Themen.
 
 Standardsituationen der beruflichen Praxis.
 
@@ -468,75 +480,75 @@ Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
 II. Jahrgang:
 
-Themen mit Bezug auf österreichische und internationale Aspekte in den Bereichen Kultur und Gesellschaft.
+Themen aus dem sozialen Umfeld.
 
-Themen im Zusammenhang mit dem Bereich Mode.
-
-Aktuelle Themen.
-
-Fallbeispiele aus der beruflichen Praxis.
+Themen mit Österreichbezug. Themen aus dem Bereich Mode und Bekleidung. Kulturleben. Aktuelle Themen. Fallbeispiele aus der beruflichen Praxis.
 
 Sprachstrukturen:
 
-Die für die Kommunikationsthemen erforderlichen Strukturen.
-
-Fachsprache (Wort- und Phrasenschatz).
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
 III. Jahrgang:
 
-Themen mit vorwiegendem Bezug auf soziale und ökologische Gegenwartsprobleme und deren Lösungsversuche.
-
-Themen im Zusammenhang mit dem Bereich Mode.
-
-Wirtschaft und Politik der englischsprachigen Welt.
-
-Wirtschaftsräume, internationale Organisationen.
-
-Aktuelle Themen.
-
-Fallbeispiele - Public Relations, Marketing.
+Themen mit Bezug auf internationale Aspekte in den Bereichen Kunst, Kultur und Gesellschaft. Themen mit Bezug auf politische und sozioökonomische Gegenwartsprobleme und deren Lösungsversuche. Aktuelle Themen. Fallbeispiele aus dem kreativwirtschaftlichen Bereich.
 
 Sprachstrukturen:
 
-Auf die Kommunikationsthemen bezogene Fachsprache.
-
-Strukturen, Wort- und Phrasenschatz.
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
 Schularbeiten:
 
-I. und II. Jahrgang: je 2 einstündige Schularbeiten;
+I. Jahrgang: zwei einstündige Schularbeiten;
 
-III. Jahrgang: 2 zwei- oder dreistündige Schularbeiten.
+II. Jahrgang: zwei ein- oder zweistündige Schularbeiten;
 
-- 4. ZWEITE LEBENDE FREMDSPRACHE
+III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
-Bildungs- und Lehraufgabe:
+### 2.3. Zweite lebende Fremdsprache
 
-Der Schüler soll
+### Bildungs- und Lehraufgabe:
 
-- - einfache gehörte und gelesene Informationen aus dem privaten und beruflichen Bereich in der Zielsprache verstehen können;
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - die Zielsprache in Alltags- und Berufssituationen aktiv in Wort und Schrift - auch unter Verwendung von Kenntnissen, die in anderen Pflichtgegenständen erworben wurden - situationsgemäß anwenden können;
+- – die Fertigkeiten des Hörverstehens, des Sprechens, des Lesens und des Schreibens im Kommunikationsprozess in der Zielsprache in Alltag und Beruf situations- und niveaugerecht einsetzen und dabei auch technische Kommunikationsmittel sowie in anderen Unterrichtsgegenständen erworbene Fertigkeiten, Kenntnisse und Problemlösungsstrategien einsetzen können;
 
-- - das nach einem gegebenen Kriterium Wesentliche eines berufsrelevanten fremdsprachigen Textes in deutscher Sprache wiedergeben können;
+- – einfache Geschäftsfälle mündlich und schriftlich abwickeln können;
 
-- - politische, wirtschaftliche; ökologische, soziale und kulturelle Gegebenheiten jener Länder kennen, in denen die Zielsprache gesprochen wird, soweit sie für die Kommunikation im Alltags- und Berufsleben relevant sind;
+- – sowohl in Alltags- als auch Berufssituationen das – nach einem vorgegebenen bzw. selbst gewählten Kriterium – Wesentliche eines in der Zielsprache dargestellten Sachverhalts in deutscher Sprache wiedergeben können;
 
-- - gängige Fragen über österreichische Verhältnisse in der Zielsprache beantworten und Vergleiche mit dem Kulturkreis der Zielsprache anstellen können;
+- – zur Selbsttätigkeit und Eigeninitiative im Erwerb von sprachlichen Fertigkeiten und Sachkompetenz fähig sein und entsprechende Instrumente (Fremdsprachenportfolio) handhaben können;
 
-- - Hilfsmittel für die Sprachübertragung gewandt handhaben können;
+- – im Prozess des Fremdsprachenerwerbs wirtschaftliche, politische, ökologische, soziale und kulturelle Gegebenheiten des Landes/der Länder, in dem/denen die Zielsprache gesprochen wird, kennen und verstärkt für Gemeinsamkeiten und Unterschiede sensibilisiert sein;
 
-- - die Besonderheiten des Lebens und der Kultur des Sprachraumes der Zielsprache achten;
+- – ihr Verständnis für die Vielfalt von Kulturen in einer globalisierten Welt vertiefen;
 
-- - berufsbezogenes Vokabular und Phraseologie der Zielsprache situationsgemäß in Wort und Schrift anwenden können.
+- – an der europäischen Integration sowie an der internationalen Verständigung auf Basis der persönlichen Mehrsprachigkeit teilnehmen;
 
-Lehrstoff:
+- – das Erlernen einer Fremdsprache als persönliche Bereicherung erfahren;
+
+- – Gemeinsamkeiten und Unterschiede in Kulturen feststellen und eine weltoffene Lebenseinstellung entwickeln;
+
+- – die Fremdsprache in ihren Grundzügen parallel zur Muttersprache und in Verbindung mit anderen Sprachen als System erkennen;
+
+- – allgemeine Strategien des Spracherwerbs sowie vernetztes Denken entwickeln;
+
+- – Strategien entwickeln, die befähigen, nach Abschluss der Schule die Fremdsprachenkenntnisse weiter auszubauen;
+
+- – zumindest das Niveau des Elementary Users A27 erreichen. Das heißt, die Schülerinnen und Schüler können zumindest
+
+  - – Sätze und häufig gebrauchte Ausdrücke verstehen, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen (zB Informationen zur Person, Familie, Arbeit);
+
+  - – sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht;
+
+  - – mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
 Kommunikationsthemen:
 
-Einfache Situationen aus dem Alltag und aus dem Beruf.
+Einfache Situationen aus dem Alltag.
 
 Aktuelle Themen.
 
@@ -548,1448 +560,1186 @@ II. Jahrgang:
 
 Kommunikationsthemen:
 
-Sachverhalte aus dem Leben in der Gemeinschaft sowie aus dem
-
-beruflichen Umfeld.
+Verschiedene Situationen aus dem sozialen und beruflichen Umfeld.
 
 Aktuelle Themen.
 
-Fallbeispiele aus der beruflichen Praxis.
-
 Sprachstrukturen:
 
-Die für die Kommunikationsthemen erforderlichen Strukturen.
-
-Fachsprache (Wort- und Phrasenschatz).
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
 III. Jahrgang:
 
 Kommunikationsthemen:
 
-Österreichspezifische politische, wirtschaftliche, ökologische,
-
-soziale und kulturelle Themen.
-
-Arbeitswelt.
-
-Themen im Zusammenhang mit dem Bereich Mode.
-
-Berufsspezifische und aktuelle Themen.
+Themen aus dem Bereich Mode, berufsspezifische und aktuelle Themen.
 
 Fallbeispiele aus der beruflichen Praxis.
 
+Aktuelle Themen. Komplexe Situationen im Alltag.
+
 Sprachstrukturen:
 
-Die für die Kommunikationsthemen erforderlichen Strukturen.
-
-Fachsprache (Wort- und Phrasenschatz).
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
 Schularbeiten:
 
-I. bis III. Jahrgang: je 2 einstündige Schularbeiten.
+I. und II. Jahrgang: je zwei einstündige Schularbeiten;
 
-- 5. GESCHICHTE UND KULTUR
+III. Jahrgang: zwei ein- oder zweistündige Schularbeiten.
 
-Bildungs- und Lehraufgabe:
+### 3. HUMAN- UND NATURWISSENSCHAFTEN
 
-Der Schüler soll
+### 3.1. Geschichte, Kultur und politische Bildung
 
-- - über im Alltag und im Beruf benötigtes historisches Wissen unter besonderer Berücksichtigung der österreichischen Geschichte sicher verfügen und dieses für politisches und soziales Handeln nutzen können;
+### Bildungs- und Lehraufgabe:
 
-- - Informationen, die für das Verständnis der gegenwärtigen Weltlage und der Wechselbeziehungen zwischen Politik, Wirtschaft und Kultur erforderlich sind, beschaffen und auswerten können;
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - aktuelle politische, soziale, wirtschaftliche und kulturelle Situationen und Vorgänge unter Heranziehung historischer Modelle analysieren und kritisch beurteilen können;
+- – über im Alltag und im Beruf benötigtes historisches Wissen unter besonderer Berücksichtigung der österreichischen Geschichte sicher verfügen und dieses für politisches und soziales Handeln nutzen können;
 
-- - die Bewahrung des kulturellen Erbes bejahen;
+- – sich Informationen, die für das Verständnis der gegenwärtigen Weltlage und der Wechselbeziehungen zwischen Politik, Wirtschaft und Kultur erforderlich sind, beschaffen und diese auswerten können;
 
-- - zur aktiven Teilnahme am öffentlichen und kulturellen Leben und zur Übernahme von politischer und sozialer Verantwortung bereit sein;
+- – aktuelle politische, soziale, wirtschaftliche und kulturelle Situationen und Vorgänge unter Heranziehung historischer Modelle analysieren und kritisch beurteilen können;
 
-- - die demokratischen Prinzipien bejahen, zur interkulturellen Begegnung und zur friedlichen Konfliktbewältigung bereit sein.
+- – über grundlegende kulturpolitische Kenntnisse verfügen, um Bekleidung in ihrer historischen Entwicklung zu verstehen;
 
-Lehrstoff:
+- – Veränderungen der Lebenssituation und der Geschlechterrollen im Laufe der geschichtlichen Entwicklung kennen und kritisch beurteilen können;
+
+- – zur aktiven Teilnahme am öffentlichen und kulturellen Leben und zur Übernahme von politischer und sozialer Verantwortung befähigt sein;
+
+- – die demokratischen Prinzipien bejahen, zur interkulturellen Begegnung und zur friedlichen Konfliktbewältigung befähigt sein.
+
+### Lehrstoff:
+
+I. Jahrgang:
+
+Frühe Neuzeit:
+
+Erfindungen und Entdeckungen – Bedingungen und Auswirkungen.
+
+Aufeinanderprallen unterschiedlicher Kulturen. Frühkapitalismus. Renaissance. Humanismus. Reformation und Gegenreformation. Soziale Unruhen.
+
+Absolutismus und Aufklärung:
+
+Politische und ökonomische Zentralisierungsbestrebungen. Kunst (Barock und Rokoko). Lebenskultur. Gesellschaft. Aufgeklärter Absolutismus (Schwerpunkt Österreich). Aufklärung als geistige Grundlage von Revolutionen und als wichtiges Fundament des modernen Europas (zB Entstehung der USA, Französische Revolution, bürgerliche Revolution in England). Napoleon und die Neuordnung Europas.
+
+Wichtige Strömungen und Entwicklungen im 19. Jahrhundert:
+
+Nationalismus und nationale Einigungsbestrebungen; Liberalismus. Industrielle Revolution und soziale Fragen (Arbeiterbewegung, Sozialismus, Kommunismus und die christliche Soziallehre). Entstehung politischer Parteien. Emanzipationsbestrebungen der Frau. Wissenschaftliche und technische Neuerungen. Österreich im 19. Jahrhundert. Imperialismus und Europäisierung der Welt. Der Übergang zum 20. Jahrhundert.
 
 II. Jahrgang:
 
-Stellenwert der Geschichte (Aufgaben, Themen, Methoden).
-
-Bedeutende kulturelle, politische, ökonomische und soziale Faktoren der historischen Entwicklung vom Frühmittelalter bis zum Beginn der Aufklärung.
-
-Zeitalter der Aufklärung und der bürgerlichen Revolutionen:
-
-Geistige Grundlagen. Staatslehren. Entstehung der USA. Napoleon und Europa. Restauration und Revolution.
-
-Nationalismus und Liberalismus. Industrielle Revolution und soziale Frage; Arbeiterbewegung.
-
-Gesellschaft, Wirtschaft, Kultur (Klassizismus, Biedermeier), Mode,
-
-Wissenschaft und Technik.
-
-Entwicklungen in Österreich.
-
-Zeitalter des Imperialismus:
-
-Nationale Einigungsbestrebungen. Europäisierung der Welt. Europa vor dem Ersten Weltkrieg; Erster Weltkrieg.
-
-Gesellschaft (Großbürgertum, Industriegesellschaft, Emanzipationsbestrebungen der Frau).
-
-Ideologien und politische Bewegungen.
-
-Wirtschaft, Wissenschaft, Kultur. Mode.
-
-Entwicklungen in Österreich.
+Bedeutende soziale, kulturelle, politische und ökonomische Faktoren für die Entwicklung der Gesellschaft im 20. und 21. Jahrhundert.
 
 Aktuelle zeitgeschichtliche Themen.
 
-6. WIRTSCHAFTSGEOGRAPHIE
+Österreich und Europa:
 
-Bildungs- und Lehraufgabe:
+Österreich als Mitgliedsland. EU-Organe und Kompetenzen.
 
-Der Schüler soll
+Aktuelle politische Entwicklungen und Tendenzen in Österreich und weltweit.
 
-- - über topographische Kenntnisse und regionale und globale Raumvorstellungen für Beruf und Alltag sicher verfügen;
+### 3.2. Naturwissenschaften
 
-- - die zur Untersuchung und Beurteilung von Lebensräumen notwendigen Informationen beschaffen, auswerten und darstellen können;
+### Bildungs- und Lehraufgabe:
 
-- - über wirtschaftsgeographische Kenntnisse sicher verfügen;
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - die Natur- und Humanfaktoren auf der Erde erklären und ihre Vernetzung in Öko- und Wirtschaftssystemen erläutern können;
+- – naturwissenschaftliche Denk- und Arbeitsweisen kennen und verstehen;
 
-- - über die Begrenztheit der Ressourcen der Erde Bescheid wissen und Konflikte um ihre Nutzung und Verteilung analysieren können;
+- – zu aktuellen naturwissenschaftlichen Themen Stellung nehmen können und für naturwissenschaftliche Entwicklungen aufgeschlossen sein;
 
-- - individuelle und gesellschaftliche Ansprüche an den geographischen Raum analysieren können;
+- – jene chemischen und physikalischen Sachverhalte, Arbeitsmethoden und Phänomene kennen, deren Kenntnis und Verständnis für den privaten und beruflichen sowie den Umweltbereich notwendig sind;
 
-- - die Bedeutung der Raumordnung zur Sicherung der Lebensqualität erläutern können;
+- – Vorgänge und Erscheinungen in Natur und Technik mittels physikalischer Gesetze verstehen und beschreiben können;
 
-- - bereit sein, an der Gestaltung und Erhaltung, des Lebensraumes verantwortungsbewußt mitzuwirken.
+- – gesundheitliche, ökonomische und ökologische Faktoren bei der Nutzung und Entsorgung von Chemikalien in Beruf und Alltag verantwortungsbewusst berücksichtigen können;
 
-Lehrstoff:
+- – jene biologischen und ökologischen Sachverhalte, Arbeitsmethoden und Phänomene kennen, deren Kenntnis zum Verständnis der belebten und unbelebten Umwelt sowie der Beziehungen und Abhängigkeiten der verschiedenen Systemteile notwendig sind;
 
-I. Jahrgang:
+- – die Bedeutung der körperlichen, geistigen und seelischen Gesundheit für das Wohlergehen verstehen und Verantwortung für die eigene Gesundheit und für die Gesundheit anderer übernehmen können;
 
-Regionalisierung der Erde:
+- – bedeutende ergonomische Zusammenhänge erkennen;
 
-Physiogeographische, landschaftsökologische, sozioökonomische und kulturelle Gliederungen; Problematik der Typisierung.
+- – Erste Hilfe leisten können und sich bei Unfällen am Arbeitsplatz richtig verhalten können;
 
-Wirtschaftsstrukturen und -prozesse:
+- – das vermittelte Wissen fächerübergreifend einsetzen können.
 
-Strukturen und Veränderungen in Land- und Forstwirtschaft, Bergbau, Energie, Gewerbe und Industrie, Handel, sozialen Dienstleistungen, im quartären und quintären Sektor. Strukturen des Arbeitsmarktes.
-
-Weltwirtschaft und Weltpolitik:
-
-Globalisierung und Regionalisierung;
-
-Integrations- und Desintegrationsprozesse.
-
-Umwelt-, Natur- und Landschaftsschutz.
-
-- 7. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - Mathematik in ihren logischen Zusammenhängen begreifen und die von ihr bereitgestellten Algorithmen bei der Lösung von Problemen der Berufspraxis anwenden können;
-
-- - Vorgänge in Natur, Technik und Wirtschaft mit Hilfe von geeigneten mathematischen Modellen beschreiben können und Einsicht in die Wichtigkeit dieser Vorgangsweise für den außermathematischen Bereich haben;
-
-- - Kenntnisse, Fähigkeiten und Fertigkeiten in den mathematischen Fachgebieten besitzen sowie die dafür notwendigen algebraischen Methoden und numerischen Verfahren beherrschen, soweit sie für seine Berufspraxis und für das Studium an einer Universität erforderlich sind;
-
-- - über das notwendige mathematische Wissen verfügen, um zeitgemäße Hilfsmittel zielführend einsetzen zu können;
-
-- - bereit und interessiert sein, mathematische Verfahren in seiner Berufspraxis einzusetzen.
-
-Lehrstoff:
+### Lehrstoff:
 
 I. Jahrgang:
 
-Integration von Vorkenntnissen:
+Allgemeine und anorganische Chemie:
 
-Logik, Mengenlehre, Zahlenmengen, Relations- und Funktionsbegriff, lineare Funktion, Grundrechnungsarten und ganzzahliges Potenzieren mit Termen, numerisches Rechnen.
+Aufbau der Materie (Atome; Periodensystem; Formelsprache). Chemische Bindungen. Chemische Reaktionsarten (Oxidation, Reduktion). Säuren und Basen. Kohlenhydrate. Zellulose.
 
-Gleichungen und Ungleichungen:
+Organische Chemie:
 
-Lineare Gleichungen und Ungleichungen.
+Kohlenwasserstoffe und Kohlenwasserstoffderivate (Erdöl, Erdgas, Kohle). Reaktionstypen der organischen Chemie. Elemente (zB Luft. Wasser).
 
-Lineare Gleichungssysteme.
+Alkohole und ihre Oxidationsprodukte.
 
-Quadratische Gleichungen und Ungleichungen. Wurzelgleichungen.
-
-Exponentialgleichungen.
-
-Funktionen:
-
-Allgemeine Eigenschaften.
-
-Geometrie:
-
-Planimetrie.
+Fette. Seifen. Waschmittel.
 
 II. Jahrgang:
 
-Funktionen:
+Mechanik:
 
-Rationale Funktionen.
-
-Kreis- und Arkusfunktionen (Einheitskreis und Graph, Auflösung des rechtwinkeligen Dreiecks, Auflösung des allgemeinen Dreiecks);
-
-Exponentialfunktionen, logarithmische Funktionen.
-
-Geometrie:
-
-Stereometrie.
-
-Komplexe Zahlen:
-
-Darstellungen. Grundrechenoperationen.
-
-Wirtschaftsmathematik:
-
-Finanzmathematik.
-
-Kosten- und Preistheorie.
-
-Lineare Optimierung.
-
-III. Jahrgang:
-
-Differentialrechnung:
-
-Unendliche Zahlenfolgen. Grenzwert, Stetigkeit und Differenzierbarkeit. Differenzen- und Differentialquotient. Differentiationsregeln.
-
-Kurvendiskussionen, Extremwertaufgaben.
-
-Integralrechnung:
-
-Unbestimmtes und bestimmtes Integral. Integrationsregeln.
-
-Wahrscheinlichkeit und Statistik:
-
-Klassischer und statistischer Wahrscheinlichkeitsbegriff. Rechnen
-
-mit Wahrscheinlichkeiten.
-
-Verteilungen (Darstellungen, Kenngrößen).
-
-Statistische Tests (Stichprobenkenngrößen, Zufallsstreubereiche, Vertrauensintervalle).
-
-Regression und Korrelation.
-
-Schularbeiten:
-
-I. bis III. Jahrgang: je 2 einstündige Schularbeiten.
-
-8. PHYSIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - Vorgange und Erscheinungen in der Natur exakt beobachten und beschreiben können;
-
-- - physikalische Methoden beherrschen und kausale Zusammenhänge beschreiben können;
-
-- - die physikalischen Gesetze, die für die Herstellung und Anwendung der in der Berufspraxis gebräuchlichen Werkstoffe, Geräte, Maschinen, Anlagen und Verfahren bedeutsam sind, kennen und anwenden können;
-
-- - die Plausibilität von Aussagen zu physikalischen Themen, insbesondere im Bereich der Berufspraxis, abschätzen und unter allfälliger Heranziehung von Hilfsmitteln hinterfragen können;
-
-- - die Denk- und Arbeitsweise der Physik kennen, sich der Natur von Modellvorstellungen und ihrer Grenzen bewußt sein und zu aktuellen naturwissenschaftlichen Themen Stellung nehmen können;
-
-- - die Möglichkeiten und Grenzen der technischen, ökonomischen und ökologischen Bewertungen von Produkten kennen;
-
-- - seine Kenntnisse und Fertigkeiten fächerübergreifend einsetzen können.
-
-Lehrstoff:
-
-II. Jahrgang:
-
-Mechanik starrer Körper:
-
-Bewegungsgrößen der Translation und Rotation, Newtonsche Grundgesetze der Mechanik; Erhaltungssätze von Energie, Impuls und Drehimpuls; Arbeit und Leistung.
-
-Mechanik von Flüssigkeiten und Gasen:
-
-Zwischenmolekulare Kräfte; Druck; Strömungen.
+Bewegungsgrößen der Translation und Rotation. Newtonsche Grundgesetze. Erhaltungssätze von Energie. Impuls und Drehimpuls. Arbeit und Leistung. Druck. Strömungen.
 
 Wärme und Energie:
 
-Thermische Bewegung und Temperatur, Temperaturabhängigkeit von Stoffeigenschaften, Wärmeübertragung; Wärme und Arbeit, Energieumwandlung in Natur und Technik; Umweltbelastung. Grundlagen der Akustik und Optik.
+Thermische Bewegung und Temperatur. Temperaturmessgeräte. Temperaturabhängigkeit von Stoffeigenschaften. Wärmeübertragung. Wärme und Arbeit. Energieumwandlung in Natur und Technik. Bionik. Umweltbelastung.
+
+Optik:
+
+Elektromagnetisches Spektrum. Geometrische Optik. Spiegel und Linsen. Farbenlehre.
 
 Elektrizität:
 
-Elektrische Ladungen und ihre Wirkungen aufeinander.
+Elektrische Ladungen und ihre Wirkungen aufeinander. Leiter. Nichtleiter. Halbleiter. Kenngrößen des elektrischen Stromes. Elektrizität in Haushalt und Industrie. Gefahren des elektrischen Stromes.
 
-Kenngrößen des elektrischen Stromes; Elektrizität in Haushalt und Industrie.
+Akustik. (Lärm und Lärmschutz).
 
-Elektromagnetische Schwingungen und Wellen:
+III. Jahrgang:
 
-Entstehung und Eigenschaften; elektromagnetisches Spektrum und Anwendungen.
+Radioaktivität und Strahlenschutz:
 
-Kernphysik:
+Atomkraft und Kernenergie.
 
-Radioaktivität und Strahlenschutz; Kernenergie.
+Erste Hilfe.
 
-Elementarteilchen.
+Mikrobiologie:
 
-9. CHEMIE
+Krankheitserreger (Viren, Bakterien, Pilze). Vorbeugung und Bekämpfung von Infektionskrankheiten und Allergien.
 
-Bildungs- und Lehraufgabe:
+Genetik:
 
-Der Schüler soll
+Mendelsche Regeln. Anwendung der Erbgesetzmäßigkeiten. Mutation und Modifikation (Karzinom: Erkennung und Behandlung). Humangenetik. Gentechnologie. Gentransfer. Eugenik.
 
-- - die Vorgänge und Erscheinungen in der Natur und in der Technik beobachten und beschreiben können;
+Aktuelle Entwicklungen in den Naturwissenschaften.
 
-- - die für den persönlichen Lebensraum und die Berufspraxis bedeutsamen Gesetzmäßigkeiten und Methoden der Chemie kennen und Größenordnungen abschätzen können;
+### 3.3. Mathematik und angewandte Mathematik
 
-- - die wichtigsten chemischen Produktions- und Entsorgungstechniken kennen, ihre Auswirkungen auf die Umwelt abschätzen und in Stoffkreisläufen denken können;
+### Bildungs- und Lehraufgabe:
 
-- - die Denk- und Arbeitsweise der Chemie kennen und zu aktuellen naturwissenschaftlichen Themen Stellung nehmen können;
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - bei der Nutzung von Stoffen gesundheitliche und ökologische Faktoren verantwortungsbewußt berücksichtigen;
+- – die grundlegenden, allgemeinen mathematischen Strukturen kennen;
 
-- - seine Kenntnisse und Fertigkeiten fachübergreifend einsetzen können.
+- – selbstständig logisch denken und mathematische Methoden anwenden können;
 
-Lehrstoff:
+- – sprachlich formulierte Probleme in mathematische Symbole umsetzen können;
+
+- – allgemeine Rechenverfahren mit algebraischen oder grafischen Ergebnissen anwenden können;
+
+- – mit modernen Technologien praxisbezogene Beispiele und Projekte aus dem Wirtschaftsbereich, aus den Naturwissenschaften, insbesondere in gestalterischen und künstlerischen Bereichen der Kreativwirtschaft numerisch lösen können und mathematische Zusammenhänge grafisch visualisieren können;
+
+- – Schritt-für-Schritt-Analysen durchführen können und über innovative, selbstständige Problemlösungsstrategien unter Anwendung mathematischer Kenntnisse verfügen;
+
+- – in der Lage sein, verantwortungsbewusst, mathematisch ganzheitlich und vernetzt zu denken und im Team zu arbeiten;
+
+- – sich der wechselseitigen Abhängigkeit von Wirtschafts- und Umweltentwicklung bewusst sein und verantwortungsbewusst und nachhaltig handeln können.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
-Grundbegriffe anhand ausgewählter Kapitel der organischen und anorganischen Chemie.
+Zahlen und Maße, Mengen.
 
-Aufbau der Materie:
+Rechengesetze für Grundrechenarten in N, Z, Q und R.
 
-Atome; Periodensystem, Formelsprache. Chemische Bindungen.
+Prozentrechnung.
 
-Chemische Reaktionen:
+Rechnen mit Termen.
 
-Reaktionsgleichungen.
+Lineare Gleichungen, Ungleichungen, Gleichungssysteme.
 
-Energie-, Stoff- und Ökobilanz, Kreisläufe.
+Proportionen (Schlussrechnung).
 
-Reaktionsarten.
+Lineare Funktionen.
 
-Kohlenwasserstoffe und Kohlenwasserstoffderivate.
+Lineare Optimierung.
 
-Alkohole und ihre Oxidationsprodukte:
+Rechengesetze für Potenzen mit ganzzahligen und rationalen Exponenten.
 
-Alkoholische Gärung, Aldehyde, Ketone, Carbonsäuren und deren
+Potenz- und Wurzelfunktionen, Lösen von quadratischen Gleichungen und von einfachen Potenz- und Wurzelgleichungen.
 
-Derivate.
+Elementare Geometrie (Lehrsätze für ebene Figuren, Berechnung von Flächen und Volumen).
 
-Kohlenhydrate.
+Facheinschlägiger Technologieeinsatz.
 
-Amine, Aminosäuren, Proteine.
+II. Jahrgang:
 
-Kunststoffe.
+Exponential- und Logarithmusfunktionen, Lösen von einfachen Exponential- und Logarithmusgleichungen.
 
-Oberflächentechniken:
+Untersuchung von Wachstumsprozessen in Wirtschaft und Natur.
 
-Beschichtungsstoffe, Vorbehandlung des Untergrundes (Textilien, Leder), Applikation und Prüfung.
+Winkelfunktionen und Dreiecksberechnung.
 
-- 10. KOMMUNIKATION UND MARKETING
+Einführung in Vektoren und Matrizen. Anwendung von Matrizen in der Wirtschaft.
 
-Bildungs- und Lehraufgabe:
+Einführung in Folgen und Reihen. Anwendung (Finanzmathematik, Zinseszins und Renten).
 
-Der Schüler soll
+Einführung in die Differentialrechnung an einfachen Funktionen.
 
-- - das eigene Kommunikationsverhalten kennen und mit dem Kommunikationsverhalten anderer in Alltags-, Konflikt- und Geschäftssituationen umgehen können;
-
-- - einfache Lerntechniken beherrschen und pädagogisches und psychologisches Wissen auf Probleme der Organisation und Kommunikation anwenden können;
-
-- - sein Verhalten und das Verhalten anderer beurteilen können;
-
-- - adressatenadäquat und situationsgerecht kommunizieren können;
-
-- - Bedingungen für Motivation schaffen, Motivation beeinflussen und Konflikte handhaben können
-
-- - die Möglichkeiten der Anwendung von Managementtechniken kennen und die Unternehmenskultur positiv mitgestalten;
-
-- - Methoden kreativen Denkens und Arbeitens produktiv einsetzen können;
-
-- - Bedeutung des Marketings für den Erfolg wirtschaftlicher Unternehmen erkennen;
-
-- - mit Funktion, Aufgaben und Zielen des Marketings im künstlerischen Bereich vertraut sein;
-
-- - verschiedene Marketingstrategien kennen und anwenden können.
-
-Lehrstoff:
+Facheinschlägiger Technologieeinsatz.
 
 III. Jahrgang:
 
-Individuum:
+Anwendungen der Differenzialrechnung.
 
-Bedürfnis, Motiv, Persönlichkeit, Qualifikation. Erleben des Menschen.
+Kosten- und Preistheorie.
 
-Werte, Einstellungen.
+Extremwertprobleme aus Wirtschaft und Naturwissenschaft.
 
-Herstellen von Beziehungsgefügen.
+Statistik:
 
-Lerntechniken.
+Statistische Auswertungen.
 
-Gruppe:
+Trendberechnung in Wirtschaft und Naturwissenschaft.
 
-Ziele, Normen, Rollen. Konfliktsteuerung. Gruppendynamik.
+Einführung in die Wahrscheinlichkeitsrechnung.
 
-Rhetorik:
+Einführung in die Integralrechnung. Flächen- und Volumenberechnungen.
 
-Techniken, Führungsstile.
+Facheinschlägiger Technologieeinsatz.
 
-Kommunikation:
+Schularbeiten:
 
-Strukturen, Modelle, Muster, Störungen, Kommunikationsverhalten.
+I. und II. Jahrgang: je zwei einstündige Schularbeiten;
 
-Persönlichkeitstypen.
+III. Jahrgang: je zwei zweistündige Schularbeiten.
 
-Moderation. Informationsmanagement.
+### 4. WIRTSCHAFT
 
-Interaktion:
+### 4.1. Wirtschaftsgeographie
 
-Motivation (Eigen-, Mitarbeitermotivation). Manipulation.
+### Bildungs- und Lehraufgabe:
 
-Kreativität:
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-Kreativitätstechniken, Umsetzung.
+- – über topografische Kenntnisse und regionale und globale Raumvorstellungen für Beruf und Alltag sicher verfügen;
 
-Managementtechniken:
+- – die zur Untersuchung von Lebensräumen notwendigen Informationen beschaffen, auswerten und darstellen können;
 
-Time Management, Präsentations-, Entscheidungstechniken.
+- – wirtschaftsgeografische Kenntnisse aktiv umsetzen können;
 
-Marktwirtschaftliche Prozesse:
+- – die Natur- und Humanfaktoren auf der Welt erklären und ihre Vernetzung in Wirtschafts- und Ökosystemen unter besonderer Berücksichtigung der Textilwirtschaft erläutern können;
 
-Unternehmensphilosophie, Corporate Identity.
+- – die Ressourcen der Erde und deren Nutzungspotentiale kennen und die ganzheitlichen Zusammenhänge der Nutzungsansprüche und deren Auswirkungen erläutern können;
 
-Marktforschung.
+- – über die Vielfalt der Kulturen Bescheid wissen, globale Zusammenhänge erkennen können und über Verständnis für entwicklungspolitische Fragen verfügen;
 
-Beschaffungsmarketing:
+- – befähigt sein, nachhaltig an der Gestaltung und Erhaltung des Lebensraumes mitzuwirken.
 
-Beschaffungsprogramm, -organisation, -methoden.
+### Lehrstoff:
 
-Absatzplanung:
+I. Jahrgang:
 
-Zielmarktfestlegung, Marktsegmentierung, Positionierung.
+Orientierung im Raum.
 
-Projektorganisation:
+Humangeografie:
 
-Netzplantechnik, Kosten-, Präsentationsplanung,
+Urbanisierung im globalen Vergleich.
 
-Öffentlichkeitsarbeit.
+Ressourcen:
 
-Marketing-Mix:
+Nutzungspotentiale und -konflikte.
 
-Produktprogramm, Preis- und Konditionenpolitik, Absatzwege,
+Wirtschaftsräume:
 
-Verkaufsförderung, Public Relations.
+Wirtschaftsstrukturen und -prozesse. Wirtschaftsregionen im ausgewählten Vergleich unter besonderer Berücksichtigung der EU. Globalisierung und Regionalisierung. Integrations- und Desintegrationsprozesse.
 
-Werbung:
+### 4.2. Betriebswirtschaft, Modemarketing und Verkaufsmanagement
 
-Werbepsychologie, Planung und Gestaltung der Werbung.
+### Bildungs- und Lehraufgabe:
 
-Verkauf:
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-Verkaufspsychologie, -gespräch, Direct Marketing.
+- – wirtschaftliche Grundbegriffe verstehen;
 
-11. BETRIEBSWIRTSCHAFT
+- – betriebswirtschaftliche Zusammenhänge erfassen können;
 
-Bildungs- und Lehraufgabe:
+- – die Bedeutung der Unternehmens- und Mitarbeiterführung erläutern können;
 
-Der Schüler soll
+- – Kenntnis von Leistungen der Handels- und Dienstleistungsbetriebe haben;
 
-- - grundsätzliche wirtschaftliche Zusammenhänge verstehen und deren Auswirkungen auf die Gesellschaft beurteilen können;
+- – die für den betriebswirtschaftlichen Zusammenhang relevanten rechtlichen Grundlagen kennen und die wesentlichen Bestimmungen anwenden können;
 
-- - die Rechtsformen von Unternehmungen, den Aufbau, die Leistungsfaktoren und die Leistungsbereiche von Betrieben, das Betriebsgeschehen einschließlich der Beziehungen des Betriebes nach außen kennen;
+- – Unterschiede in den Finanzierungsformen begreifen und Investitionsentscheidungen vorbereiten und beurteilen können;
 
-- - die unternehmerischen Funktionen, insbesondere im Hinblick auf Investitions- und Finanzierungsentscheidungen, die für die Betriebsführung bedeutsamen Rechtsvorschriften sowie die Grundsätze der Unternehmens- und Mitarbeiterführung kennen;
+- – relevante Fragestellungen hinsichtlich der Gründung eines Unternehmens beantworten können und diese in einem Businessplan umsetzen können;
 
-- - betriebswirtschaftliche Probleme kritisch betrachten und Lösungsvorschläge selbständig erarbeiten können;
+- – Ziele, Aufgaben und Probleme im Modemarketing sach- und zielorientiert beurteilen und Entscheidungen ergebnisorientiert treffen können;
 
-- - die im Wirtschaftsleben üblichen Schriftstücke formulieren können;
+- – die Gestaltungsmöglichkeiten des Verkaufsmanagements kennen und praxisgerecht anwenden können;
 
-- - sich des Wertes der Berufsarbeit und der Verantwortung des wirtschaftlich Tätigen bewußt sein.
+- – in betriebswirtschaftlichen Situationen angemessen kommunizieren können;
 
-Lehrstoff:
+- – Instrumente zur Steuerung und Kontrolle der Mitarbeiterinnen und Mitarbeiter im Verkaufsmanagement kennen;
 
-III. Jahrgang:
+- – betriebliche Abläufe verstehen sowie flexibel auf Marktveränderungen reagieren können;
+
+- – über die soziale und ökologische Verantwortung von Unternehmen als wichtige Managementaufgabe Bescheid wissen;
+
+- – aktuelle wirtschaftliche Medienberichte beurteilen und kritisch dazu Stellung nehmen können.
+
+### Lehrstoff:
+
+I. Jahrgang:
+
+Volkswirtschaftliche Grundbegriffe.
+
+Wirtschaftspolitik im europäischen Wirtschaftsraum.
 
 Leistungserstellung:
 
-Produktion von Waren und Dienstleistungen; Produktionsfaktoren;
-
-Wirtschaftlichkeit; Rentabilität; Produktivität.
-
-Absatz:
-
-Absatzmarkt.
-
-Marktbeobachtung und -analyse, absatzpolitisches Instrumentarium.
-
-Finanzierung und Investition:
-
-Finanzierung und Kapital; Finanzierungsgrundsätze und -fehler. Investitionsplanung und -entscheidung; Investitionsförderung. Wirtschaftlichkeitsvorschau (Rentabilität und Liquidität); Investition und Vermögen (Arten, Funktionen); Investitionsrechnung. Verfahren der Unternehmensbewertung.
+Produktion von Waren und Dienstleistungen. Produktionsfaktoren. Wirtschaftlichkeit. Rentabilität. Produktivität.
 
 Außenhandel:
 
-Arten, Bedeutung, Kooperationsformen. Besondere Zahlungsarten
+Zahlungsarten. Risikoabsicherung. Incoterms. Zölle.
 
-(Akkreditiv, Dokumenteninkasso, Wechsel); Risikoabsicherung
+Personalwesen:
 
-(Kursrisiko, Dubiosenrisiko). Incoterms. Zölle.
-
-Unternehmensführung:
-
-Zielsetzung, Planung, Aufbau- und Ablauforganisation, Disposition, Kontrolle. Entscheidungsprozesse und -regeln. Managementkonzeptionen.
+Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter. Betriebliche und überbetriebliche Interessensvertretungen. Arbeitsverträge und Dienstverhältnisse. Kollektivvertrag. Schriftverkehr.
 
 Mitarbeiterführung:
 
-Mitarbeiterorientierte Führungsfunktionen; Bedürfnisstruktur der Mitarbeiter; Führungsstile; Personalbedarfsplanung, Personalentwicklung; Arbeitsmarkt; Anwerbung und Auswahl;
+Führungsstile. Personalbedarfsplanung. Personalauswahl. Personalentwicklung. Mitarbeitermotivation.
 
-Arbeitsvertrag, Kollektivvertrag; Einführung, Anweisung und Kontrolle; Beenden des Arbeitsverhältnisses; betriebliche Aus- und Weiterbildung; Beurteilung und Entlohnung; Mitarbeitermotivation;
+Unternehmensführung:
 
-Humanisierung der Arbeitswelt.
+Managementkonzeptionen. Soziale Verantwortung (Corporate Social Responsibility).
 
-12. RECHNUNGSWESEN
+Aktuelle Medienberichte.
 
-Bildungs- und Lehraufgabe:
+II. Jahrgang:
 
-Der Schüler soll
+Marketing:
 
-- - die Aufgaben des betrieblichen Rechnungswesens kennen;
+Grundlagen. Terminologie. Aufgaben und Funktionen des Marketings.
 
-- - insbesondere für Handels- und Produktionsbetriebe praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der Einnahmen- und Ausgabenrechnung und der doppelten Buchführung führen und unter Berücksichtigung der Umsatzsteuer verbuchen können;
+Strategisches Modemarketing:
 
-- - in einem Klein- oder Mittelbetrieb die Buchführung selbständig aufbauen und die Aufgaben des mittleren Managements im Bereich des betrieblichen Rechnungswesens ausführen können;
+Strukturen und Entwicklungen. Marketingkonzeption.
 
-- - Bilanzen erstellen, analysieren und kritisieren können;
+Operatives Modemarketing:
 
-- - die Kostenrechnung als unternehmerisches Entscheidungsinstrument anwenden können;
+Modemarketing-Mix (Design- und Kollektionspolitik, Kommunikationspolitik, Kontrahierungspolitik, Distributionspolitik).
 
-- - die in der betrieblichen Praxis bedeutsamen Vorschriften über die Bewertung des betrieblichen Vermögens und der Schulden sowie die Bilanzierungsgrundsätze und abgabenrechtlichen Vorschriften kennen und bei der Erstellung von Jahresabschlüssen von Einzel- und Gesellschaftsunternehmen praxisgerecht anwenden können;
+Kaufentscheidungsprozess:
 
-- - die wirtschaftlichen Rechenverfahren einschließlich der Kalkulation unter Berücksichtigung der einschlägigen Steuern und Abgaben sowie der Personalverrechnung durchführen können;
+Zielgruppenmodelle (Modegrad, Anspruchsniveau, Tragegewohnheiten, Markenbewusstsein, Kaufanlässe, Kaufstättenpräferenzen, Qualitätsansprüche).
 
-- - Aufgaben der Finanzbuchführung mit Hilfe von Standardprogrammen lösen und die Ergebnisse präsentieren können.
+Vertriebscontrolling:
 
-Lehrstoff:
+Analyse der Kundenzufriedenheit. Portfolio-Analyse.
+
+Verkaufsmanagement.
+
+Verkaufskonzept. Verkaufsstrategie. Absatzkonzept. Verkaufscontrolling.
+
+Kundenmanagement:
+
+Akquisition. Beratung. Zufriedenheit. Bindung. CRM. Key Account Management. Vergütungssysteme.Motivationssysteme. Verkaufshilfen. Erkennung von Kundentypen und angemessene Vorgehensweise. Gesprächsführung und Verhandlung. Einwand- und Abschlusstechnik. Reklamationsbehandlung. Call Center Einsatz. Interkulturelle Aspekte in Verkaufsgesprächen.
+
+Aktuelle Medienberichte.
+
+III. Jahrgang:
+
+Arten von Betrieben:
+
+Überblick über Handel. Transport. Versicherung. Kreditinstitute. Produktionsbetriebe. Wertpapiere und Börse.
+
+Gewerbe:
+
+Einteilung der Gewerbe. Gewerbebehörden und Verfahren.
+
+Finanzierung und Investition:
+
+Arten. Sonderformen. Investitionsentscheidungen. Investitionsrechnungen. Kennzahlen.
+
+Aktuelle Medienberichte.
+
+### 4.3. Rechnungswesen
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
+
+- – die Aufgaben des betrieblichen Rechnungswesens kennen;
+
+- – praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der Einnahmen- und Ausgabenrechnung und der doppelten Buchführung führen können;
+
+- – über grundlegende Kenntnisse hinsichtlich Steuern und Abgaben verfügen;
+
+- – die Finanzbuchführung und Kostenrechnung in einem Klein- und Mittelbetrieb aufbauen können;
+
+- – selbstständig Informationen der Betriebsstatistik verwerten können;
+
+- – die Kostenrechnung als unternehmerisches Entscheidungsinstrument anwenden können;
+
+- – die in der betrieblichen Praxis bedeutsamen Vorschriften über die Bewertung des betrieblichen Vermögens und der Schulden sowie die Bilanzierungsgrundsätze und abgabenrechtlichen Vorschriften kennen und bei der Erstellung von Jahresabschlüssen praxisgerecht anwenden können;
+
+- – die wirtschaftlichen Rechenverfahren unter Berücksichtigung der einschlägigen Steuern und Abgaben und die Personalverrechnung durchführen können;
+
+- – Aufgaben der Finanzbuchführung, Kostenrechnung und Personalverrechnung mit Hilfe von Standardsoftware lösen und die Ergebnisse beurteilen können.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
-Jahresabschluß:
+System der doppelten Buchführung:
 
-Summen- und Saldenbilanz; Waren- und Materialbewertung; Anlagenabschreibung; Rechnungsabgrenzung; Rückstellungen; Bewertung von Forderungen und Verbindlichkeiten; Jahresabschluß der Einzelunternehmung.
+Verbuchung von laufenden Geschäftsfällen mit Umsatzsteuer (inkl. Verbuchung von Löhnen und Gehältern, Ermittlung und Verbuchung von Lohnnebenkosten) auf Grund von Belegen.
 
-Abrechnung und Verbuchung von Wechselgeschäften.
+Waren und Zahlungsverkehr mit dem Ausland:
 
-Organisation:
+Abrechnung von Valuten und Devisen. Verbuchung von Import- und Exportgeschäften.
 
-Organisation der Buchführung in Klein- und Mittelbetrieben (insbesondere bei EDV-Einsatz); Zusammenarbeit mit dem Steuerberater.
+Personalverrechnung:
+
+Abrechnung laufender Bezüge. Zulagen. Zuschläge. Aufwandsentschädigungen. Sonderzahlungen. Personalverrechnung mit entsprechender Standardsoftware.
 
 II. Jahrgang:
 
 Kostenrechnung:
 
-Voll- und Teilkostenrechnung (Kostenarten, Kostenstellen-, Kostenträgerrechnung).
+Teilkostenrechnung. Deckungsbeitragsrechnung mit unternehmerischer Entscheidung. Kalkulation in Handels- und Produktionsbetrieben.
 
-Deckungsbeitragsrechnung mit unternehmerischer Entscheidung.
+Kostenrechnung mit entsprechender Software.
 
-Kalkulation in Handels- und Produktionsbetrieben.
+Jahresabschluss:
 
-Computerunterstütztes Rechnungswesen:
-
-EDV-Einsatz in der Finanzbuchführung.
-
-EDV-Einsatz in der Personalverrechnung und in der Kostenrechnung. Auswertung der Daten des betrieblichen Rechnungswesens.
+Saldenbilanz. Grundzüge der Waren- und Materialbewertung. Anlagenabschreibung. Steuerliche Investitionsbegünstigungen.
 
 III. Jahrgang:
 
-Waren- und Zahlungsverkehr mit dem Ausland:
+Jahresabschluss:
 
-Abrechnung von Valuten und Devisen.
+Rechnungsabgrenzung. Rückstellungen. Bewertung von Forderungen und Verbindlichkeiten. Jahresabschluss von Einzelunternehmen und Personengesellschaften.
 
-Verbuchung von Import- und Exportgeschäften.
+Bilanz:
 
-Bilanzlehre:
+Bilanzierungsgrundsätze. Bewertungsgrundsätze. Ermittlung des handels- und steuerrechtlichen Erfolges. Analyse des Jahresabschlusses. Kennzahlen. Betriebsstatistik.
 
-Bilanzierungsgrundsätze. Bewertungsgrundsätze. Ermittlung des
+Steuern und Abgaben:
 
-handels- und steuerrechtlichen Erfolges.
-
-Auswertung der Zahlen des Rechnungswesens für unternehmerische Entscheidungen (Betriebsstatistik, Errechnung und Interpretation von Kennzahlen; Bilanzanalyse; Bilanzkritik).
-
-Steuern:
-
-Einteilung; Steuerermittlung, Steuerentrichtung. Steuerliche
-
-Investitionsbegünstigungen.
-
-Jahresabschlüsse:
-
-Grundzüge des Jahresabschlusses von Personengesellschaften.
-
-Abschlüsse unter Berücksichtigung von Bewertungsproblemen und
-
-steuerlichen Investitionsbegünstigungen.
+Einteilung. Steuerermittlung. Steuerentrichtung
 
 Schularbeiten:
 
-I. und II. Jahrgang: je 2 einstündige Schularbeiten;
+I. und II. Jahrgang: je zwei einstündige Schularbeiten;
 
-III. Jahrgang: 2 zwei- oder dreistündige Schularbeiten.
+III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
-- 13. FERTIGUNGSPLANUNG UND ARBEITSORGANISATION
+### 4.4. Betriebswirtschaftliche Übungen
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - Einblick in die Zusammenhänge der betrieblichen Aufgaben und die Tätigkeiten der Führungskräfte in der Bekleidungsindustrie erhalten;
+- – betriebswirtschaftliche Zielstrategien entwerfen und verfolgen können;
 
-- - die unterschiedlichen Arbeitsverfahren und Methoden kennen, um die Fertigungs- und Arbeitsplanung durchführen zu können;
+- – organisatorische Strukturen und Arbeitsabläufe in ihrem Gesamtzusammenhang erkennen und den spezifischen Aufgabenstellungen anpassen können;
 
-- - Kenntnis über die Grundlagen der Methodenlehre des Arbeitsstudiums besitzen, um die Zusammenhänge einer menschengerechten Arbeitsgestaltung und einer wirtschaftlichen Betriebsführung zu begreifen;
+- – ihre persönlichen Erfahrungen und ihre in anderen Unterrichtsgegenständen erworbenen Kenntnisse und Fertigkeiten erweitern und auf praxisorientierte Aufgabenstellungen anwenden können;
 
-- - die wesentlichsten Bereiche der Datenermittlung so weit kennen und anwenden können, daß er diese nach einer entsprechenden Einarbeitungszeit im Betrieb anwenden kann;
+- – Verantwortung für eigene Arbeiten übernehmen sowie Eigenständigkeit, Flexibilität und Kreativität entwickeln und vernetzt anwenden können;
 
-- - computerunterstützte Arbeitsvorbereitung, Analyse und Synthese praxisbezogen anwenden können.
+- – Teamfähigkeit erlangen;
 
-Lehrstoff:
+- – Kommunikationstechniken situationsspezifisch beurteilen und anwenden können;
+
+- – zeitgemäße Kommunikationstechnologien situationsgerecht einsetzen können;
+
+- – Konfliktsituationen erkennen und bewältigen können;
+
+- – das Berufsbild der Projektmanagerin/des Projektmanagers kennen.
+
+### Lehrstoff:
 
 II. Jahrgang:
 
-Arbeitsplatzgestaltung.
+Arbeiten in der Übungsfirma in verschiedenen Funktionen unter Einsatz der in der Praxis verwendeten aktuellen Büro-, Informations- und Kommunikationstechnologien. Angewandtes Projekt- und/oder Qualitätsmanagement anhand von ausgewählten Beispielen. Angewandte Unternehmensorganisation anhand von ausgewählten Beispielen. Techniken und Arten der Kommunikation und Präsentation und Kommunikationsmanagement anhand von praxisorientierten Aufgabenstellungen. Kreativitätstechniken in den unterschiedlichen Phasen des Prozessmanagements. Entwicklung absatzorientierter Lösungsansätze. Teammanagement und Gruppenführung. Time Management. Kalkulation und Abrechnung. Planung und Durchführung konkreter Projekte. Case support.
 
-Arbeitsablaufgestaltung:
+### 5. PRODUKTENTWICKLUNG UND PRODUKTION
 
-Bewegungsstudium.
+### 5.1. Designtheorie, Modegeschichte und Trendforschung
 
-Analyse. Synthese.
+### Bildungs- und Lehraufgabe:
 
-Computerunterstützte Datenauswertung (1 Wochenstunde). Erfassen, Bearbeiten und Auswerten von Daten zur Fertigungsplanung und Arbeitsorganisation.
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-14. TEXTILTECHNOLOGIE
+- – den Begriff Design ganzheitlich definieren können;
 
-Bildungs- und Lehraufgabe:
+- – über grundlegendes Wissen über den historischen Hintergrund von Design verfügen;
 
-Der Schüler soll
+- – Arbeitsstrukturen trendprägender Designerinnen und Designer verstehen und auf eigene Ideen übertragen können;
 
-- - über die Verarbeitungs-, Trage- und Pflegeeigenschaften handelsüblicher Stoffe Bescheid wissen;
+- – die theoretische Grundlagen mit anderen Bereichen, insbesondere Schnittkonstruktion und Fertigungsverfahren, vernetzen können;
 
-- - Kenntnisse über Faserstoffaufbau und Faserstoffeigenschaften, Garneigenschaften und Eigenschaften textiler Flächen haben;
+- – einen Überblick über die Geschichte des Kostüms und die Entwicklung der Mode haben;
 
-- - die Herstellung textiler Zwischen- und Fertigprodukte beschreiben können;
+- – zu einer kritischen Auseinandersetzung mit Schönheitsidealen und Modetrends, vor allem im Zusammenhang mit gesellschaftlichen Geschlechterbildern, fähig sein;
 
-- - Veredlungen und deren Auswirkungen auf die Eigenschaften des Fertigproduktes unterscheiden können;
+- – die Charakteristik einer Epoche in aktuellen Modetrends wieder erkennen können;
 
-- - sein Wissen über Systemvernetzung zwischen Ökologie und Ökonomie umsetzen können;
+- – die historische Entwicklung als Grundlage für die Trendforschung erkennen;
 
-- - seine Kenntnisse fachübergreifend einsetzen können.
+- – Basiswissen über gesellschaftliche Strukturen erwerben und dieses für die Trendforschung anwenden können;
 
-Lehrstoff:
+- – die Verbindung von Theorie und Praxis in der Trendforschung herstellen können.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
-Textile Fasern.
-
-Material- und Stoffsammlung.
+Grundlagen der Designtheorie. Designgrundsätze – Form, Material, Funktion und Gestaltung. Designgeschichte.
 
 II. Jahrgang:
 
-Textile Fäden und Flächen:
+Arbeitsstrukturen prägender bzw. aktueller Designerinnen und Designer. Kostümkunde.
 
-Material- und Stoffsammlung.
+Modegeschichte. Modeentwicklung. Moderhythmus. Wahrnehmungstheorie – visuelle, auditive, kinästhetische und haptische Bereiche. Passive und aktive Wahrnehmung. Praktische Aufbereitung für Trends. Trendwahrnehmung.
 
 III. Jahrgang:
 
-Veredelung.
+Gesellschaftsstrukturen aus soziologischer Sicht. Grundlagen der allgemeinen Trendforschung. Exemplarische Trendanalysen. Trendforschungsbereiche.
 
-Qualitätsbestimmung.
+### 5.2. Prozessgestaltung, Prozessdatenmanagement und Qualitätsmanagement
 
-Material- und Stoffsammlung.
+### Bildungs- und Lehraufgabe:
 
-- 15. SCHNITTKONSTRUKTION, GRADIEREN UND MODELLGESTALTUNG MIT CAD
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-Bildungs- und Lehraufgabe:
+- – Einblick in die vernetzten Zusammenhänge der betrieblichen Aufgaben und Tätigkeiten der Textilwirtschaft haben;
 
-Der Schüler soll
+- – unterschiedliche Methoden zur Prozessdatenerfassung und des Prozessdatenmanagements anwenden können;
 
-- - die Schnitterstellung und -gestaltung für unterschiedliche Bekleidungsstücke erfassen;
+- – Grundlagen der Methodenlehre des Arbeitsstudiums kennen;
 
-- - fähig sein, Entwürfe und Modebilder in Schnittbilder umzusetzen, um daraus Schnittschablonen entwickeln zu können;
+- – die Zusammenhänge von Arbeitsgestaltung und wirtschaftlicher Betriebsführung kennen;
 
-- - Verständnis für gute Linienführung und Proportionen bei der Gestaltung von Modellen entwickeln;
+- – die systematische Vorgangsweise im Rahmen der Prozessgestaltung und des Prozessmanagements kennen und in der wirtschaftlichen Praxis anwenden können;
 
-- - Schnitte unter fertigungstechnischen und wirtschaftlichen Gesichtspunkten gestalten können;
+- – Arbeitsvorbereitung computerunterstützt durchführen können und die dafür erforderlichen Arbeitspapiere erstellen können;
 
-- - Schnitte konstruieren, modifizieren, gradieren und auswerten können;
+- – in selbst organisierter Teamarbeit übergreifende Projekte vernetzt mit den Bereichen Betriebswirtschaftliche Übungen und/oder Fertigungsverfahren und Verarbeitungstechniken ausführen können.
 
-- - optimale Schnittlagenbilder erstellen können;
+- – die verschiedenen Qualitätsbegriffe unterscheiden und beschreiben können;
 
-- - serienreife Größensätze entwickeln können;
+- – die Methoden des Qualitätsmanagements kennen;
 
-- - die Anwendungsbereiche der CAD in die Praxis der Bekleidungswirtschaft umsetzen können;
+- – die Auswirkungen des Qualitätsmanagements auf betriebliche sowie überbetriebliche Strukturen und Abläufe kennen und beurteilen können;
 
-- - die Fachsprache beherrschen.
+- – die operativen Methoden des Qualitätsmanagements kennen und kostenbewusst anwenden können – vernetzt zu den Gegenständen Fertigungsverfahren und Betriebswirtschaftliche Übungen;
 
-Lehrstoff:
+- – über Normenreihen, das QM-Handbuch und Audits Bescheid wissen;
+
+### Lehrstoff:
 
 I. Jahrgang:
 
-Schnittkonstruktion mit CAD-Unterstützung:
+Organisation der Arbeit. Prozesse in Unternehmen. Grundlagen der Prozessgestaltung. Planungssystematik von Prozessen. Gestaltung menschengerechter Arbeit. Computerunterstütztes Erstellen der erforderlichen Arbeitsunterlagen im Rahmen der Arbeitsvorbereitung (Arbeitsplanung, Arbeitsoptimierung).
 
-Schnitte für DOB und HAKA.
-
-Gradieren mit CAD-Unterstützung:
-
-Gradieren und Modellieren für DOB und HAKA.
+Prozessanalyse. Prozesssynthese. Überblick über die Prozessdatenermittlung. Prozessdatenermittlung durch Zeitaufnahme und MTM-Verfahren. Prozesszeiten. Gruppen- und Mehrstellenarbeit.
 
 II. Jahrgang:
 
-Schnittkonstruktion mit CAD-Unterstützung:
+Qualitätsmanagement:
 
-Schnitte für DOB und HAKA.
+Qualitätsbegriffe. Normenreihen. QM-Systeme. Qualitätsplanung. Qualitätssteuerung. Qualitätskontrolle. Qualitätsprozesse (inner-, zwischen- und außerbetrieblich) Dokumentation im Qualitätswesen. (QM–Handbuch, Verfahrens- Arbeits- und Prüfanweisungen) (in Kombination mit dem Unterrichtsgegenstand Betriebswirtschaftliche Übungen bzw. im Bereich Produktentwicklung und Produktion).
 
-Gradieren mit CAD-Unterstützung:
+### 5.3. Textiltechnologie und Textilchemie
 
-Gradieren und Modellieren für DOB und HAKA.
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
+
+- – über ganzheitliche Wahrnehmungen im textilen Bereich verfügen und diese zielorientiert anwenden können;
+
+- – den Aufbau, die Eigenschaften und Behandlungsmöglichkeiten von Textilfasern kennen und dieses Wissen im Arbeitsbereich anwenden können;
+
+- – textile Flächen nach Rohstoffen analysieren, zuordnen und beurteilen können;
+
+- – aktuelle Technologien der textilen Flächengestaltung und Veredelungsmaßnahmen verstehen, erklären und zuordnen können;
+
+- – Kenntnisse über die Eigenschaften, Pflege und Funktionalität von Textilien haben;
+
+- – umwelttechnologische und ökonomische Überlegungen vernetzen und selbstständig einordnen und beurteilen können;
+
+- – textiltechnologische Kenntnisse auf vielfältige Bereiche der textilen Produktentwicklung übertragen können.
+
+### Lehrstoff:
+
+II. Jahrgang:
+
+Grundlagen der Natur- und Chemiefasern. Pflege und Funktionalität.
+
+Spezialfasern. High-Tech-Fasern.
+
+Anlegen einer Material- und Stoffsammlung.
+
+Textile Flächen – Faden-, Faserverbundstoffe und Kombinationen. Flächenschichtstoffe. Stoff- und Materialanalysen.
 
 III. Jahrgang:
 
-Schnittkonstruktion mit CAD-Unterstützung:
+Aktuelle Textilentwicklungen.
 
-Erstellen und Gestalten von Modellschnitten.
+Textilveredelung:
 
-Schnittschablonen, Größensatz und Schnittlagebilder.
+Farbgebung. Nassappreturen. Trockenappreturen.
 
-Gradieren mit CAD-Unterstützung:
+Entsorgung und Recycling. Umweltproblematik.
 
-Aktuelle Modellschnitte.
+Gesundheitsgefährdung der Arbeiterinnen/Arbeiter.
+
+Chemiefasern aus anorganischen Stoffen. Synthetische Chemiefasern (zB Plastomere, Elastomere, Duromere).
+
+Chemiefasern aus natürlichen Polymeren (zB Viskose, Modal, Cupro, Acetat, Lyocell).
+
+Proteine:
+
+Eiweißfasern (Wolle, Seide).
+
+Farbstoffe.
+
+Oberflächentechniken.
+
+### 5.4. Schnittkonstruktion und Modellgestaltung
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
+
+- – Schnitterstellung und -gestaltung für unterschiedliche Bekleidungsstücke durchführen können;
+
+- – zwei- und dreidimensionales Denken als Basis für die Schnitterstellung nutzen und praktisch anwenden können;
+
+- – Verständnis für Linienführung und Proportionen bei der Gestaltung von Modellen haben;
+
+- – über Größensätze und Schnittlagenbilder Bescheid wissen;
+
+- – CAD unterstützt konstruieren und gradieren können;
+
+- – innovative und kreative Schnittlösungen entwickeln können;
+
+- – Modellbilder und technische Zeichnung analysieren und schnitttechnisch übertragen können;
+
+- – die Fachsprache beherrschen;
+
+- – das Wissen fächerübergreifend mit Fertigungsverfahren und Verarbeitungstechniken anwenden können;
+
+- – fachspezifische Anwendersoftware nutzen können.
+
+### Lehrstoff:
+
+I. Jahrgang:
+
+Schnittentwicklung vom Grundschnitt zum Modellschnitt.
+
+Grundschnitte für verschiedene Produktsparten mit entsprechenden Detailschnitten. Schnittentwicklungen.
+
+CAD-Grundfunktionen und Anwendungen.
+
+II. Jahrgang:
+
+Auftragsbezogene Modellschnitte. Schnittentwicklungen in DOB. Ärmelanlagen.
+
+CAD:
+
+Gradieren. Modellschnitte. Schnittlagenbilder.
+
+III. Jahrgang:
+
+Modellschnitte. Komplexe Schnittlösungen. Selbstständige Problemlösungen.
+
+Unterstützung mit CAD.
 
 Schularbeiten:
 
-I. bis III. Jahrgang: je 3 zwei- oder dreistündige Schularbeiten.
+I. bis III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
 
-- 16. WERKSTÄTTE UND FERTIGUNGSTECHNIK
+### 5.6. Fertigungsverfahren und Verarbeitungstechniken
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-Der Schüler soll
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - die Werkstücke sowohl in Einzel- als auch in industrieller Fertigung zielgerecht vorbereiten und fertigen können;
+- – Eigenkreationen, Modelle und/oder Serien nach aktuellen, rationellen Verfahren für DOB und/oder HAKA vorbereiten und fertigen können;
 
-- - die richtige Wahl der Materialien für die Anfertigung von Kleidungsstücken treffen können;
+- – Verarbeitungstechniken und Arbeitsmethoden qualitätsbewusst anwenden können;
 
-- - den Materialbedarf für die Werkstücke erstellen können;
+- – die Produktionspapiere unter Einbeziehung von Prozessgestaltung und Prozessdatenmanagement erstellen können;
 
-- - die erforderlichen Arbeitspapiere selbständig vorbereiten können;
+- – Betriebsmittel und Geräte material- und modellgerecht einsetzen und unter Beachtung aktueller Sicherheitsrichtlinien handhaben können;
 
-- - die Fertigungsmethoden bei technischen Detailarbeiten, Einzel- und industrieller Fertigung anwenden können;
+- – über technisches Fachwissen verfügen und die Fachsprache einsetzen können;
 
-- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen zweckentsprechend und sicherheitsbewußt handhaben können;
+- – die in anderen Unterrichtsgegenständen erworbenen Kenntnisse und Fertigkeiten auf praxisorientierte Aufgaben anwenden können.
 
-- - die Fachsprache beherrschen.
-
-Lehrstoff:
+### Lehrstoff:
 
 I. Jahrgang:
 
-Werkstücke aus anspruchsvolleren Stoffen mit höheren technischen
+Entwürfe für Fertigungsverfahren und Verarbeitungstechnik.
 
-Anforderungen in Einzel- und industrieller Fertigung:
-
-Detailarbeiten zu den Werkstücken.
-
-Fertigungstechnik:
-
-Verarbeitungstechniken der Werkstücke.
-
-Erkennen und Beheben von Paßfehlern.
-
-Verwendung von Einlagestoffen, Futterstoffen und Nähfäden.
-
-Materialbedarfs- und Arbeitsablaufplanung für die Werkstücke.
-
-Verarbeitung schwieriger Stoffe.
-
-Fixier- und Bügeltechniken.
-
-Kriterien der Qualitätskontrolle.
-
-17. BEWEGUNG UND SPORT
-
-Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
-
-## ERWEITERUNGSBEREICH
-
-## a) Ausbildungsschwerpunkte
-
-BEKLEIDUNGSTECHNIK
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - Kleidungsstücke in industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsverfahren und -methoden unter Berücksichtigung ergonomischer, technischer und wirtschaftlicher Erfordernisse herstellen können;
-
-- - Produktionsgestaltung von Modellentwurf, Materialauswahl über Grundschnitt und Modifikation bis zur Produktionsreife durchführen können;
-
-- - die bekleidungstechnischen Produktionsmethoden an technischen Detailarbeiten, Modellstücken und Serienstücken verstehen und anwenden können;
-
-- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen rationell und sicherheitsbewußt handhaben können;
-
-- - die praktischen Kenntnisse an Maschinen, entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit in der Bekleidungsfertigung anwenden können;
-
-- - die Fachsprache beherrschen;
-
-- - den Zusammenhang zwischen Auftragsbearbeitung und Produktionsplanung verstehen können;
-
-- - nach technischen, wirtschaftlichen und ergonomischen Gesichtspunkten sowie nach zeitgemäßen Arbeitsmethoden planen können;
-
-- - Qualitätsanforderungen erstellen und nachvollziehen können.
-
-Lehrstoff:
-
-I. Jahrgang:
-
-Projektmanagement:
-
-Auftragsbearbeitung, Produktionsplanung und -steuerung mit EDV:
-
-Logistik, Verfahrenstechnik im Zuschnitt, Einrichterei und Fertigung.
-
-Erstellen von Produktionspapieren.
-
-Technologie der Bekleidungsmaschinen:
-
-Steuerungstechnik.
-
-Installierung und Einsatz von Zusatzgeräten im Nähprozeß.
-
-Justier- und Umrüstarbeiten.
-
-Erfassung und Auswertung von Betriebsmitteldaten.
-
-Arbeitssicherheit und Unfallverhütung.
-
-Entwurf- und Modezeichnen:
-
-Entwürfe und Werkzeichnungen für die Werkstätte.
-
-Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD.
+Werkstücke aus verschiedenen Materialien in anspruchsvolleren Verarbeitungstechniken. Detailarbeiten im erforderlichen Ausmaß. Computerunterstützte Erstellung der erforderlichen Produktionspapiere. Schnitterstellung mit CAD (fächerübergreifend mit Schnittkonstruktion und Modellgestaltung).
 
 II. Jahrgang:
 
-Projektmanagement:
-
-Auftragsbearbeitung, Produktionsplanung und -steuerung mit EDV:
-
-Organisation der Stammdaten.
-
-Produktionsplanung und Logistik, Lagerverwaltung,
-
-Kundenauftragsbearbeitung.
-
-Technologie der Bekleidungsmaschinen:
-
-Schaltpläne und Programmierung von Näh- und Bügelmaschinen.
-
-Fördertechnik.
-
-Arbeitssicherheit und Unfallverhütung.
-
-Entwurf- und Modezeichnen:
-
-Entwürfe und Werkzeichnungen für die Projektwerkstätte.
-
-Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD:
-
-Erstellen von Modellschnitten, Schnittentwicklung und Schnittschablonen für die Projektwerkstätte.
-
-Projektwerkstätte:
-
-Werkstücke der DOB und HAKA in industrieller Fertigung unter
-
-Anwendung zeitgemäßer Arbeitstechniken und bekleidungs- und
-
-maschinentechnischer Grundlagen.
-
-Projekte:
-
-Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+Werkstücke aus anspruchsvollen Materialien. Zeitgemäße Fertigungsverfahren. Detailarbeiten im erforderlichen Ausmaß. Computerunterstützte Erstellung der erforderlichen Produktionspapiere. Schnitterstellung mit CAD (fächerübergreifend mit Schnittkonstruktion und Modellgestaltung).
 
 III. Jahrgang:
 
-Projektmanagement:
+Komplexe Schnittlösungen und Verarbeitungstechniken. Optimierung von Fertigungsprozessen.
 
-Auftragsbearbeitung, Produktionsplanung und Steuerung mit EDV:
+Detailarbeiten im erforderlichen Ausmaß. Computerunterstützte Erstellung der erforderlichen Produktionspapiere. Schnitterstellung mit CAD (fächerübergreifend mit Schnittkonstruktion und Modellgestaltung).
 
-Erstellen von Produktionsunterlagen für Arbeitsplanung und Steuerung sowie für die Materialdisposition.
+### 6. BEWEGUNG UND SPORT
 
-Technologie der Bekleidungsmaschinen:
+Siehe Verordnung BGBl. Nr. 37/1989 idgF.
 
-Technischer und wirtschaftlicher Betriebsmitteleinsatz.
+### A. 2. Schulautonomer Erweiterungsbereich
 
-Verfahrensvergleiche.
+### (Schulautonome Pflichtgegenstände)
 
-Entwurf- und Modezeichnen:
+Im Bereich der schulautonomen Pflichtgegenstände ist ein Ausbildungsschwerpunkt zu führen, können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
 
-Entwürfe und Werkzeichnungen für die Projektwerkstätte.
+Der durch die Stundentafel vorgegebene Rahmen ist von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schülerinnen und Schüler mit Inhalten zu erfüllen, die in den Pflichtgegenständen nicht erfasste Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, dass diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 
-Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD:
+In den Ausbildungsschwerpunkten ist mindestens ein Projekt – vorzugsweise im Team – durchzuführen.
 
-Schnitte, Schnittschablonen für eine Entwurfskollektion.
+Die gewählten Seminare sind in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zu Grunde zu legen ist. Um das Unterrichtsprogramm auch für Schülerinnen und Schüler deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
 
-Projektwerkstätte:
+Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf einen Jahrgang oder auf mehrere erstrecken.
 
-Werkstücke der DOB in industrieller Fertigung, ausgehend vom Entwurf bis zur Ausfertigung, auf Basis einer Entwurfskollektion unter Anwendung bekleidungs- und maschinentechnischer Grundlagen in Produktion, Planung und Steuerung sowie Qualitätssicherung.
+Siehe auch Abschnitt III (schulautonome Lehrplanbestimmungen).
 
-Projekte:
+### 1. AUSBILDUNGSSCHWERPUNKTE
 
-Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+### Bildungs- und Lehraufgabe aller Ausbildungsschwerpunkte:
 
-MODEDESIGN
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-Bildungs- und Lehraufgabe:
+- – aufbauend auf den Grundlagen des Stammbereiches über tiefer gehende Kenntnisse und Fertigkeiten verfügen;
 
-Der Schüler soll
+- – Aufgaben des Managements kennen und wahrnehmen können;
 
-- - nach künstlerischen, technischen, wirtschaftlichen und ergonomischen Gesichtspunkten planen können;
+- – theoretische Grundlagen selbstständig und im Team praktisch anwenden können;
 
-- - seine modischen Ideen im Entwurf von Modellwerkstücken und Kollektionen unter Anwendung seiner zeichnerischen und gestalterischen Fähigkeiten und zeitgemäßer Arbeitsmethoden umsetzen können;
+- – Projekte planen, durchführen, dokumentieren und in ihren Auswirkungen abschätzen und bewerten können;
 
-- - den Produktionsablauf von Modellentwurf, Materialauswahl über Grundschnitt und Modifikation bis zur Produktionsreife organisieren können
+- – berufliche Netzwerke aufbauen, pflegen und nutzen können;
 
-- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit handhaben können;
+- – den Grundsatz der Nachhaltigkeit berücksichtigen.
 
-- - die Fachsprache beherrschen;
+### Angewandte Betriebsführung
 
-- - Qualitätsanforderungen erstellen und nachvollziehen können;
+### Ergänzende Bildungs- und Lehraufgabe:
 
-- - fachspezifisch mit CAD arbeiten können;
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-- - Modepräsentationen vorbereiten und durchführen können.
+- – im Rahmen eines organisierten Projektunterrichtes den Ablauf betrieblicher Prozesse verstehen;
 
-Lehrstoff:
+- – das Zusammenwirken betrieblicher Leistungsbereiche vernetzt praktisch umsetzen können;
+
+- – über eine fundierte Grundlage für unternehmerische Entscheidungen verfügen;
+
+- – einen Auftrag in den entsprechenden Abteilungen (PMA, Design, Schnitttechnik, AV, BWL, Präsentation) eines Betriebes bearbeiten können;
+
+- – die Abwicklung des Auftrages auf eine gegebene betriebliche Situation ausrichten können; der Kundin/dem Kunden Teil- oder Endresultate präsentieren können;
+
+- – die erforderlichen Betriebsmittel ökonomisch und ökologisch richtig einsetzen können.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
-Projektmanagement:
+Angewandtes Projektmanagement:
 
-Entwurf- und Modezeichnen mit CAD:
-
-Angewandte Farbenlehre.
-
-Entwürfe und Werkzeichnungen für die Werkstätte.
-
-Kollektionserstellung unter dem Aspekt der betrieblichen
-
-Umsetzbarkeit.
-
-Historische Entwicklung der Mode.
-
-Schnittkonstruktion, Gradieren, Modellgestaltung mit CAD:
-
-Modifizieren von Grundformen.
-
-Modellieren.
-
-Modepräsentation:
-
-Präsentation von Kollektionen.
-
-Vorführtechnik.
+Bearbeitung eines Auftrages in den Grundlagen in den entsprechenden Abteilungen (PMA, Design, Schnitttechnik, AV, Betriebswirtschaft, Präsentation) unter Nutzung von EDV und CAD. Rationeller Betriebsmitteleinsatz.
 
 II. Jahrgang:
 
+Angewandtes Projektmanagement:
+
+Bearbeitung eines Auftrages mit gesteigerten Anforderungen in den entsprechenden Abteilungen (PMA, Design, Schnitttechnik, AV, Betriebswirtschaft, Präsentation) unter Nutzung von EDV und CAD. Präsentation von Teil- und Endergebnissen. Rationeller Betriebsmitteleinsatz.
+
 Projektmanagement:
 
-Entwurf- und Modezeichnen mit CAD:
+Projektdokumentation.
 
-Aktuelle Farbkompositionen.
-
-Kollektionserstellung unter dem Aspekt der betrieblichen
-
-Umsetzbarkeit: Damenoberbekleidung; Herren- und Knabenbekleidung.
-
-Entwürfe und Werkzeichnungen für die Projektwerkstätte.
-
-Auswertung der Kostümgeschichte im Hinblick auf aktuelle Trends.
-
-Schnittkonstruktion, Gradieren und Modellgestaltung mit CAD:
-
-Modellschnitte, Schablonenerstellung.
-
-Modellieren.
-
-Modepräsentation:
-
-Präsentation von Kollektionen.
-
-Vorführtechnik.
+Projekthandbuch.
 
 Projektwerkstätte:
 
-Fertigung von Werkstücken (DOB und HAKA), vorwiegend als
+Produktion auf Grundlage der erstellten Arbeitsunterlagen.
 
-Kollektion.
-
-Industrielle Fertigung.
-
-Erstellen erforderlicher Planungsunterlagen.
-
-Adäquate technische Detailarbeiten.
-
-Kriterien der Qualitätssicherung.
-
-Projekte:
-
-Erstellung einer Kollektion oder Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+Praxisbezogene Projekte.
 
 III. Jahrgang:
 
-Projektmanagement:
+Angewandtes Projektmanagement:
 
-Entwurf- und Modezeichnen mit CAD:
-
-Entwürfe und Werkzeichnungen für die Projektwerkstätte.
-
-Kollektionsgestaltung.
-
-Schnittkonstruktion, Gradieren, Modellgestaltung mit CAD:
-
-Modifizieren und Gradieren von Schnittschablonen.
-
-Schnittlagenbild-Erstellung.
+Selbstständige Bearbeitung eines Auftrages unter Berücksichtigung einer gegebenen betrieblichen Situation in den entsprechenden Abteilungen (PMA, Design, Schnitttechnik, AV, Betriebswirtschaft, Präsentation) unter Nutzung von EDV und CAD. Rationeller Betriebsmitteleinsatz. Präsentation von Teil- und Endergebnissen.
 
 Projektwerkstätte:
 
-Fertigung von Werkstücken aus einer Entwurfskollektion.
+Produktion auf Grundlage der erstellten Arbeitsunterlagen.
 
-Industrielle Fertigung.
+Praxisbezogene Projekte.
 
-Umfassende Arbeitsplanung.
+### Mode und Produktionstechniken
 
-Adäquate technische Detailarbeiten.
+### Ergänzende Bildungs- und Lehraufgabe:
 
-Projekte:
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-Erstellung einer Kollektion oder Durchführung von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+- – anspruchsvolle Kleidungsstücke schnitttechnisch umsetzen können;
 
-MODEMARKETING
+- – Schnitte zur Produktionsreife bringen können;
 
-Bildungs- und Lehraufgabe:
+- – industrielle Verarbeitungstechniken produktgerecht anwenden können;
 
-Wirtschaftssprache:
+- – Kenntnisse über Fertigungsverfahren anwenden können;
 
-Der Schüler soll
+- – Qualitätskriterien festlegen und kontrollieren können;
 
-- - gehörte und gelesene Informationen aus dem beruflichen Bereich in der Fremdsprache verstehen, verarbeiten und anwenden können;
+- – Werkzeichnungen mit CAD erstellen können;
 
-- - die Fremdsprache in Alltags- und Berufssituationen aktiv in Wort und Schrift situationsgemäß anwenden können;
+- – Zusammenhänge der Arbeitsvorbereitung erkennen;
 
-- - das nach einem gegebenen Kriterium Wesentliche eines berufsrelevanten fremdsprachigen Textes in deutscher Sprache wiedergeben und einen deutschsprachigen Text in der Fremdsprache zusammenfassen können;
+- – Mitarbeiterinnen und Mitarbeiter fachlich anleiten können.
 
-- - einen Überblick über die politischen, wirtschaftlichen, kulturellen und sozialen Gegebenheiten jener Länder haben, in denen die Fremdsprache gesprochen wird;
-
-- - die für das Modemarketing erforderlichen fremdsprachliche Kompetenz erwerben.
-
-In Wirtschaftssprache sind zwei einstündige Schularbeiten pro
-
-Lernjahr vorzusehen.
-
-Projektmanagement:
-
-Der Schüler soll
-
-- - Marktstrategien kennen und anwenden können;
-
-- - die Funktion von Logistik und Marketing und deren Aufgaben und Ziele in Betrieben der Bekleidungsbranche kennen;
-
-- - Marketingstrategien entwickeln und anwenden können;
-
-- - die Bedeutung der richtigen Sortimentsgestaltung und des Einkaufs für die erfolgreiche Betriebsführung kennen;
-
-- - die Organisation und Planung des Einkaufs in einem Bekleidungsbetrieb durchführen können;
-
-- - die wirtschaftlichen, rechtlichen, psychologischen und fertigungstechnischen Zusammenhänge und deren Auswirkungen auf den Betrieb im Hinblick auf die Vorbereitung betrieblicher Entscheidungen analysieren können;
-
-- - verschiedene Präsentationstechniken anwenden können;
-
-- - Einzel- und Gruppenvorführungen vorbereiten und durchführen können;
-
-- - Veranstaltungen organisieren können;
-
-- - über Auswahl, Herstellung und Einsatz entsprechender Werbemittel Bescheid wissen;
-
-- - Kenntnisse über die Gestaltung von Accessoires haben und anwenden können;
-
-- - in der Lage sein, selbständig Vitrinen, Schaufenster, Ausstellungen, Messestände, Modeschauen zu arrangieren.
-
-- - den Zusammenhang zwischen Produktionsplanung und der Auftragsbearbeitung mit EDV erkennen können.
-
-Projektwerkstätte:
-
-Der Schüler soll
-
-- - Kleidungsstücke in industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsverfahren und -methoden unter Berücksichtigung ergonomischer, technischer und wirtschaftlicher Erfordernisse herstellen können;
-
-- - Produktionsgestaltung vom Modellentwurf, Materialauswahl über Grundschnitt und Modifikation bis zur Produktionsreife durchführen können;
-
-- - die bekleidungstechnischen Produktionsmethoden an technischen Detailarbeiten, Modellstücken und Serienstücken verstehen und anwenden können;
-
-- - die hiezu erforderlichen Einrichtungen, Geräte und Maschinen rationell und sicherheitsbewußt handhaben können;
-
-- - die praktischen Kenntnisse an Maschinen, entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit in der Bekleidungsfertigung anwenden können;
-
-- - die Fachsprache beherrschen;
-
-- - nach technischen, wirtschaftlichen und ergonomischen Gesichtspunkten sowie nach zeitgemäßen Arbeitsmethoden planen können.
-
-Lehrstoff:
+### Lehrstoff:
 
 I. Jahrgang:
 
-Wirtschaftssprache:
+Angewandtes Projektmanagement:
 
-Mündliche und schriftliche Bearbeitung berufsbezogener Texte:
+Schnittkonstruktion mit CAD. Produktionspapiere mit EDV. Schnittlagenbilder. Werkzeichnungen mit CAD.
 
-Bericht und Zusammenfassung. Situative Sprachbeherrschung (berufsrelevante Gesprächsmodelle).
+Projektwerkstätte:
 
-Übertragung von berufsbezogenen Texten aus der und in die Fremdsprache unter Beachtung der betrieblichen Verwertbarkeit.
-
-Projektmanagement:
-
-Marketing:
-
-Gesellschaftliche Grundlagen und Umfeld des Marketing.
-
-Ablauf marktwirtschaftlicher Prozesse.
-
-Standortwahl; Entscheidung über Inlands- oder Auslandsproduktion.
-
-Beschaffungspolitik der Modebranche:
-
-Festlegung des Beschaffungsprogramms; ABC-Analyse. Preis- und Konditionenpolitik, Vertragsgestaltung. Beschaffungsmethoden und -organisation.
-
-Optimale Bestellmengen und -termine: Vorrats-, Einzel-, „Just-in-time”-Beschaffung.
-
-Logistik der Lagerhaltung; Ermittlung und Interpretation von Kennzahlen des Lagerbereichs.
-
-Besonderheiten der Beschaffungspolitik im Modehandel:
-
-Analyse der Beschaffungsquellen (zB Modemessen, -zentren), Sortimentsplanung, Umfang und Komplexität der Kollektion.
-
-Modepräsentation:
-
-Gestaltung von Accessoires.
-
-Arrangieren von Vitrinen, Schaufenstern, Verkaufsräumen und Ausstellungen.
-
-Vorführtechnik.
+Modelle aus verschiedenen Produktgruppen.
 
 II. Jahrgang:
 
-Wirtschaftssprache:
+Angewandtes Projektmanagement:
 
-Mündliche und schriftliche Bearbeitung berufsbezogener Texte:
-
-Exzerpt und Verarbeitung für betriebsbedingte Erfordernisse.
-
-Situative Sprachbeherrschung (anspruchsvollere berufsrelevante Gesprächsmodelle).
-
-Übertragung von schwierigeren berufsbezogenen Texten aus der und in die Fremdsprache unter Beachtung der betrieblichen Verwertbarkeit.
-
-Projektmanagement:
-
-Marketing:
-
-Innerbetriebliche Logistik:
-
-Fertigungsstruktur; Auslastungsplanung; Qualitätssicherung.
-
-Absatzpolitik der Modebranche:
-
-Marktforschung und Analyse von Modetrends.
-
-Absatzplanung (Ziele, Strategien; Zielmarktfestlegung;
-
-Marktsegmentierung; Positionierung).
-
-Produktentwicklung; Design- und Kollektionspolitik (unter Berücksichtigung der Saison-Problematik).
-
-Preispolitik; Festlegung vertraglicher Konditionen. Distribution, Marketing-Logistik.
-
-Planung und Gestaltung der Werbung: Ziele, Objekte, Subjekte, Mittel, Träger, Periode, Budget, Erfolgskontrolle.
-
-Unternehmenskultur und -philosophie, Corporate Identity.
-
-Verkaufsförderung, Public Relations.
-
-Verkaufsmanagement, Direct Marketing.
-
-Entwicklung des Marketing Mix.
-
-Internationales Marketing: Export, Joint Venture.
-
-Modepräsentation:
-
-- - aktions- und produktbezogene Gestaltung von Werbemitteln;
-
-- - Plazierung von Werbemitteln;
-
-- - Produktpräsentation.
-
-Produktionsplanung mit EDV:
-
-Erstellen der erforderlichen Produktionsunterlagen für die Arbeitsplanung und -steuerung.
+Schnittkonstruktion mit CAD. Computerunterstützte Produktionspapiere. Schnittlagenbilder. Technische Zeichnungen mit CAD. Qualitätskontrolle. Methodik des Arbeitstrainings (technisch – pädagogische Methoden).
 
 Projektwerkstätte:
 
-Produktion insbesonders industrieller Erzeugnisse, welche durch
+Anspruchsvolle Modelle aus verschiedenen Produktgruppen.
 
-Modellgestaltung vorbereitet wurden.
-
-Erstellen der erforderlichen Produktionspapiere.
-
-Projekte:
-
-Durchführung von Veranstaltungen aus dem Bereich Modepräsentation oder von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+Praxisbezogene Projekte.
 
 III. Jahrgang:
 
-Wirtschaftssprache:
+Angewandtes Projektmanagement:
 
-Mündliche und schriftliche Bearbeitung berufsbezogener Texte.
-
-Erstellen von Kurzberichten, Protokollen ua. in der Mutter- bzw. Fremdsprache.
-
-Übertragung von schwierigeren berufsbezogenen Texten aus der bzw. in die Fremdsprache unter Beachtung der betrieblichen Verwendbarkeit.
-
-Kommunikationsthemen: Mode und Wirtschaft.
-
-Projektmanagement:
-
-EDV-unterstütztes Marketing:
-
-EDV-unterstützter Einsatz absatzpolitischer Instrumente:
-
-Fallstudien, Planspiele. Erstellung von Marketing-Plänen,
-
-Simulation konkreter Entscheidungssituationen.
-
-Kreativitätstechniken (zB Brainstorming).
-
-Kommunikationstechniken; Verkaufspsychologie; Führung von
-
-Verkaufsgesprächen.
-
-Innovative Marketing-Instrumente (zB Telemarketing, Franchising, Öko-Marketing).
-
-Präsentationstechniken, Einsatz der EDV im Marketing-Bereich:
-
-Graphiken, Tabellenkalkulation, Desktop-Publishing, Marketing-Kontrolle mittels Kennzahlenanalyse.
-
-Modepräsentation:
-
-- - Organisation von Veranstaltungen;
-
-- - Moderation;
-
-- - Präsentation von Produkten;
-
-- - Präsentationstechniken.
-
-Produktionsplanung mit EDV:
-
-Erstellen der erforderlichen Produktionsunterlagen für die Arbeitsplanung und -steuerung sowie für die Materialdisposition unter Berücksichtigung von Kundenaufträgen.
+Schnittkonstruktion mit CAD. Computerunterstützte Produktionspapiere. Schnittlagenbilder. Werkzeichnungen mit CAD.
 
 Projektwerkstätte:
 
-Werkstücke der DOB (englischer und französischer Machart) in vorwiegend industrieller Fertigung unter Anwendung zeitgemäßer Fertigungsmethoden.
+Komplexe Modelle aus verschiedenen Produktgruppen.
 
-Erstellen von Materialbedarfsstücklisten und Arbeitsplänen.
+Praxisbezogene Projekte.
 
-Projekte:
+### Modemarketing und Visual Merchandising
 
-Durchführung von Veranstaltungen aus dem Bereich Modepräsentation oder von Produktionsprogrammen entsprechend den Betriebsabläufen der Bekleidungswirtschaft auf Grundlage der Daten des Projektmanagements.
+### Ergänzende Bildungs- und Lehraufgabe:
 
-  - b) Schulautonome Pflichtgegenstände
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
+- – alle Elemente des Modemarketing(mix) computerunterstützt umsetzen und anwenden können;
 
-Folgende Varianten können vorgesehen werden:
+- – fächerübergreifend und marketingtechnisch im Bereich der Modewirtschaft denken können;
 
-- 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Jahrgang oder
+- – Marketingstrategien kennen, entwickeln und anwenden können und Marketingkonzepte umsetzen können;
 
-- 2. ein oder zwei Seminare mit insgesamt zwei Wochenstunden je Jahrgang oder
+- – zu Selbstorganisation und Zeitmanagement fähig sein;
 
-- 3. ein Seminar mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Jahrgang.
+- – soziale Kompetenz und die Fähigkeit zur Teamarbeit besitzen;
 
-PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
+- – die Bedeutung der richtigen Sortimentsgestaltung und des Einkaufs für die erfolgreiche Betriebsführung kennen;
 
-Bildungs- und Lehraufgabe:
+- – die Organisation und Planung des Einkaufs in einem Bekleidungsbetrieb durchführen können;
 
-Der Schüler soll im jeweiligen Pflichtgegenstand vertiefte und/oder erweiterte Kenntnisse und Fertigkeiten erwerben.
+- – die Funktion von Logistik und deren Aufgaben und Ziele in Bereichen der globalen Modewirtschaft kennen;
 
-Didaktische Grundsätze:
+- – über Auswahl, Herstellung und Einsatz entsprechender Werbemittel Bescheid wissen;
 
-Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden
+- – eine Fremdsprache als Fachsprache bezogen auf den Ausbildungsschwerpunkt verwenden können;
 
-Formen geführt werden:
+- – Eventmanagement im Mode- und Textilbereich planen und durchführen können;
 
-- 1. durch Erhöhung der Wochenstundenanzahl in jenen Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
+- – Öffentlichkeitsarbeit und Corporate Identity umsetzen können;
 
-- 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Jahrgängen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
+- – Gestaltungsprojekte im Bereich des Visual Merchandisings (Schauräume, Messestände, Ausstellungsräume, …) planen und durchführen können;
 
-Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
+- – innerbetriebliche Produktionsunterlagen erstellen können;
 
-Sofern in der Bildungs- und Lehraufgabe oder im Lehrstoff Zusätze festgelegt werden, sind diese mit den entsprechenden Bestimmungen des jeweiligen Pflichtgegenstandes sorgfältig abzustimmen. Es ist darauf zu achten, daß im Lehrstoff der einzelnen Jahrgänge auch im Hinblick auf die übrigen Pflichtgegenstände keine Überschneidungen auftreten.
+- – Projekte unter Einsatz fächerübergreifenden Wissens entsprechend den Grundsätzen des Projektmanagements umsetzen können;
 
-Ein Pflichtgegenstand mit erhöhtem Stundenausmaß ist als Einheit auch im Sinne der Leistungsfeststellung und -beurteilung anzusehen.
+- – Kleidungsstücke in industrieller Fertigung unter Anwendung aktueller Fertigungsverfahren und methoden unter Berücksichtigung ergonomischer, technischer und wirtschaftlicher Erfordernisse herstellen können;
 
-SEMINARE
+- – Produktionsgestaltung unter Einbeziehung von Design und Trends, Materialauswahl über Grundschnitt und Modifikation bis zur Produktionsreife durchführen können;
 
-Bildungs- und Lehraufgabe:
+- – Betriebsmittel entsprechend ihrer Funktion, Einsetzbarkeit, Wirtschaftlichkeit und Arbeitssicherheit in der Produktion anwenden können;
 
-Der Schüler soll sich zusätzlich zu den im Kernbereich und im Ausbildungsschwerpunkt erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung seines kreativen und kommunikativen Potentials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluß der Schule in seinem Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
+- – die Betriebsmittel und Geräte unter Beachtung aktueller Sicherheitsrichtlinien einsetzen können;
 
-Lehrstoff:
+- – Fertigungspläne und Materialbedarf unter Einbeziehung von Prozessgestaltung und Prozessdatenmanagement erstellen bzw. festlegen können.
 
-Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan enthaltener Pflichtgegenstände vermittelt werden können.
+### Lehrstoff:
 
-Fremdsprachenseminar:
+I. Jahrgang:
 
-Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
+Angewandtes Projektmanagement:
 
-wie im Fremdsprachenunterricht des Kernbereichs.
+Unternehmensziele und Modemarketing (Unternehmensleitbild, Corporate Identity). Marktforschung. Trendforschung. Positionierung am Markt. Erstellung von Marketing-Plänen.
 
-Betriebsorganisatorisches Seminar:
+Fallstudien.
 
-Simulation der Realsituation (Übungsfirma) um dem Schüler zu ermöglichen, die in Betrieben der Wirtschaft anfallenden praktischen und organisatorischen Arbeiten unter Verwendung der Fachsprache mit Hilfe branchenüblicher Software auszuführen. Insbesondere soll der Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in anderen Gegenständen erworbenen Kenntnisse selbständig erfüllen und im Team arbeiten.
+Visual Merchandising – Grundbegriffe.
 
-Allgemeinbildendes Seminar:
+Wirtschaftssprache:
 
-Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit
+Anspruchsvolle berufsbezogene Kommunikationssituationen. Berufsbezogene Texte. Projektwerkstätte:
 
-berufsrelevante Aspekte einzubeziehen sind.
+Kleidungsstücke in vorwiegend industrieller Fertigung unter Anwendung aktueller Fertigungsmethoden und Verarbeitungstechniken. Für den Arbeitsprozess erforderliche Produktionspapiere.
 
-Fachtheoretisches Seminar:
+II. Jahrgang:
 
-Inhalte, die die berufsbezogene Bildung im Theoriebereich
+Angewandtes Projektmanagement:
 
-erweitern; auf die Anwendungsorientiertheit ist besonders Bedacht zu
+Gestaltung von Werbebotschaften mit aktueller Software.
 
-nehmen.
+Visual Merchandising:
 
-Praxisseminar:
+Produktpräsentation Gestaltung des Point of Sale (POS). Verkaufsraum- und Ausstellungsplanung.
+
+Marketing im Internet. Erstellung von Marketing-Plänen. Fallstudien, Planspiele, Simulation konkreter Entscheidungssituationen. Kreativitätstechniken. Modepräsentation. Einfache Produktionsunterlagen für die Auftragsplanung und Fertigungssteuerung unter Anwendung branchenspezifischer Software.
+
+Projekt:
+
+Organisation und Durchführung einer Veranstaltung/eines Projektes nach den Grundsätzen des Projektmanagements.
+
+Projektwerkstätte:
+
+Kleidungsstücke der DOB (englischer und französischer Ausfertigung) in vorwiegend industrieller Fertigung unter Anwendung aktueller Fertigungsmethoden und Verarbeitungstechniken. Für den Arbeitsprozess erforderliche Produktionspapiere.
+
+III. Jahrgang:
+
+Angewandtes Projektmanagement:
+
+Spezialgebiete des Marketings (zB Non-Profit-Marketing, Öko-Marketing). Innovative Marketinginstrumente. Marketing im internationalen Bereich. Fallstudien. Planspiele. Personal Selling. Führung von Verkaufsgesprächen. Produktionsunterlagen mit gesteigerten Anforderungen für die Auftragsplanung und Fertigungssteuerung unter Anwendung branchenspezifischer Software.
+
+Projekte zu Themen des I., II. oder III. Jahrgangs unter Berücksichtigung der Richtlinien des Projektmanagements vorrangig mit externem Auftraggeber und im Team.
+
+Projektwerkstätte:
+
+Erstellen einer Kollektion in vorwiegend industrieller Fertigung unter Anwendung aktueller Fertigungsmethoden und Verarbeitungstechniken. Für den Arbeitsprozess erforderliche Produktionspapiere.
+
+### Modedesign und Grafik
+
+### Ergänzende Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
+
+- – innovative Ideen (Material – Form – Technik) entwickeln und als Werkstücke realisieren;
+
+- – verschiedenste textile Techniken an textilen Produkten anwenden können;
+
+- – Kollektionsideen nach künstlerischen, technischen und wirtschaftlichen Aspekten umsetzen können;
+
+- – themenorientierte, experimentelle Gestaltungen durchführen können;
+
+- – kreative Lösungen entwickeln können;
+
+- – unterschiedliche Grafik- und Illustrationstechniken anwenden können;
+
+- – die Ergebnisse der Arbeiten in geeigneter Form dokumentieren und präsentieren können;
+
+- – Entwurfsarbeiten aus dem Bereich Grafik eigenständig erstellen können;
+
+- – das Spektrum neuer Technologien für Kommunikation und Präsentation nutzen können;
+
+- – Kenntnisse aus dem Bereich der visuellen und medialen Kommunikation umsetzen können;
+
+- – Informationen digitalisieren und aufbereiten können;
+
+- – fachspezifisch mit CAD arbeiten können;
+
+- – die Grundlagen digitaler Fotografie und Bildbearbeitung kennen und anwenden können;
+
+- – die Besonderheiten der Mode- und Objektfotografie kennen;
+
+- – sich urheberrechtlicher Problemstellungen bewusst sein;
+
+- – Mitarbeiterinnen und Mitarbeiter fachlich anleiten können.
+
+### Lehrstoff:
+
+I. Jahrgang:
+
+Experimentelles Design:
+
+Oberflächengestaltung. Formen und Gestalten von Modellen nach Themen mit Bezug auf das Designmodell.
+
+Modegrafik:
+
+Modetrendinformationen. Designerinnen bzw. Designer und Modeschöpferinnen bzw. Modeschöpfer.
+
+Bildbearbeitung:
+
+Anwendung eines Grafikprogramms. Aufbereitung von digitalem Bildmaterial. Theoretische Grundlagen der Bildbearbeitung (Grafikformate. Bildauflösung. Farbtiefe).
+
+II. Jahrgang:
+
+Experimentelles Design:
+
+Gestalten mit verschiedenen Werkstoffen und Techniken unter Berücksichtigung modischer Trends.
+
+Modegrafik:
+
+Auswerten der Kostümgeschichte in Hinblick auf aktuelle Trends. Technische Zeichnungen. Detailzeichnungen und Entwürfe für das Designmodell. Visuelle Gestaltung mit CAD.
+
+Fotografie:
+
+Fototechnik. Analoge und digitale Fotografie. Modefotografie. Fachspezifische CAD-Programme; Computergrafik. Werbegrafik.
+
+Praxisbezogene Projekte.
+
+III. Jahrgang:
+
+Experimentelles Design:
+
+Modische Accessoires (Taschen, Hüte, Gürtel, Schmuck etc.). Freies Gestalten und Modellieren mit anspruchsvollen Materialien.
+
+Modegrafik:
+
+Projektorientierte Entwürfe. CAD.
+
+Praxisbezogene Projekte.
+
+### 2) Schulautonome Pflichtgegenstände
+
+### SEMINARE
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen sich zusätzlich zu den im Stammbereich und im Ausbildungsschwerpunkt erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung ihres kreativen und kommunikativen Potenzials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluss der Schule in ihrem Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
+
+### Lehrstoff:
+
+Besondere zusätzliche Inhalte, die weder durch eine Vertiefung der Pflichtgegenstände des Stammbereiches noch durch den gewählten Ausbildungsschwerpunkt vermittelt werden können.
+
+### Fremdsprachenseminar:
+
+Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß wie im Fremdsprachenunterricht des Stammbereichs.
+
+Schularbeiten:
+
+Pro Jahrgang, in dem das Seminar geführt wird: je eine einstündige Schularbeit.
+
+### IT-Seminar:
+
+Aktuelle Inhalte aus dem Bereich der Informations- und Kommunikationstechnologie.
+
+### Allgemein bildendes Seminar:
+
+Inhalte, die die Allgemeinbildung erweitern, wobei nach Möglichkeit berufsrelevante Aspekte einzubeziehen sind.
+
+### Naturwissenschaftliches Seminar:
+
+Inhalte, die die naturwissenschaftliche Bildung erweitern, wobei nach Möglichkeit berufsrelevante Aspekte einzubeziehen sind.
+
+### Künstlerisch-kreatives Seminar:
+
+Förderung der Kreativität durch künstlerische Aktivitäten, wobei nach Möglichkeit berufsrelevante Aspekte einzubeziehen sind.
+
+### Persönlichkeitsbildendes Seminar:
+
+Förderung der Sozialkompetenz, Konfliktkultur, Teamfähigkeit, Kommunikations- und Konfliktlösungskompetenz, Psychohygiene im Berufsleben.
+
+### Fachtheoretisches Seminar:
+
+Inhalte, die die berufsbezogene Bildung im Theoriebereich erweitern; auf die Anwendungsorientiertheit ist besonders Bedacht zu nehmen.
+
+### Praxisseminar:
 
 Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu vermitteln sind.
 
-Didaktische Grundsätze:
+### B. Freigegenstände und unverbindliche Übungen
 
-Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
+### Bildungs- und Lehraufgabe:
 
-Das gewählte Seminar ist in der Bildungs- und Lehraufgabe und im Lehrstoff im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
+Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer mit dem allgemeinen Bildungsziel in Einklang stehender Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Stammbereich oder Ausbildungsschwerpunkt oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schülerinnen und Schüler sowie Eltern deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im Übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
 
-Betriebsorganisatorisches Seminar: Für jede Übungsfirma ist ein Organisationsmodell auszuarbeiten, wobei Absprache mit den Lehrern anderer einschlägiger Unterrichtsgegenstände betreffend die Anwendung von dort erworbenen Kenntnissen und Fertigkeiten zu halten ist. Im Bedarfsfall kann ein Bezug zu anderen einschlägigen Pflichtgegenständen hergestellt werden.
+Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 
-Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Jahrgänge beibehalten werden.
+### C. Fakultatives Praktikum
 
-Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
+### Bildungs- und Lehraufgabe:
 
-In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-B. Freigegenstände und Unverbindliche Übungen
+- – ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Mode und Textilwirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventinnen und Absolventen der Schulart entspricht;
 
-- a) Im schulautonomen Bereich:
+- – die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können;
 
-Bildungs- und Lehraufgabe, didaktische Grundsätze:
+- – einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
 
-Freigegenstände und unverbindliche Übungen können bestehende Pflichtgegenstände ergänzen oder Inhalte anderer mit dem allgemeinen Bildungsziel in Einklang stehender Fachgebiete vermitteln. Als Bezeichnung ist der Name des entsprechenden Pflichtgegenstandes im Kernbereich oder Ausbildungsschwerpunkt oder des entsprechenden Seminars zu wählen. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist gegebenenfalls eine Zusatzbezeichnung festzulegen, die den konkreten Lehrinhalt angibt. Im übrigen gelten die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß.
+- – über Pflichten und Rechte der Arbeitnehmerinnen und Arbeitnehmer Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
 
-Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich. Dem thematischen Schwerpunkt entsprechend kann die jahrgangs-, schulstufen- und schulartenübergreifende Führung sinnvoll sein.
+- – sich Vorgesetzten und Mitarbeiterinnen und Mitarbeitern gegenüber freundlich, korrekt und selbstsicher verhalten können;
 
-- b) Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+- – aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen gewinnen.
 
-## Unverbindliche Übung
+### Zeitlicher und sachlicher Rahmen:
 
-SPIELMUSIK
+Das fakultative Praktikum kann vor Eintritt in den III. Jahrgang in der Dauer von vier Wochen in einem der Bildungs- und Lehraufgabe des jeweiligen Ausbildungsschwerpunktes entsprechenden Betrieb abgeleistet werden.
 
-Bildungs- und Lehraufgabe, Lehrstoff:
+Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Reife- und Diplomprüfungszeugnis aufzunehmen.
 
-I. bis III. Jahrgang:
+### Didaktische Grundsätze:
 
-Die Zusammensetzung der Spielgruppe richtet sich nach den Gegebenheiten (zB Orff-Instrumentarium), demgemäß auch die Auswahl der Literatur aus den folgenden Gebieten: Volksmusik (vor allem aus Österreich), Jugendmusik, „Alte Musik” (vom Mittelalter bis zum Barock), Originalwerke und geeignete Bearbeitungen aus den Epochen von der Klassik bis zur Gegenwart.
+Das fakultative Praktikum ist auf Grund einer möglichst präzise gefassten Vereinbarung zwischen einem dem Bildungsziel der Schulart entsprechenden, facheinschlägigen Betrieb und den Schülerinnen und Schülern bzw. den Erziehungsberechtigten abzuleisten.
 
-Gelegentliche Zusammenarbeit mit dem Schulchor. Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Orchesteraufgaben für die Schülergottesdienste.
+Die Schule hat Hilfestellung für das Auffinden geeigneter Praxisstellen zu bieten; sie ist jedoch nicht dafür verantwortlich, dass solche in ausreichender Zahl zur Verfügung stehen.
 
-## Unverbindliche Übung
+Die Schule hat darauf hinzuwirken, dass beim Abschluss von Praktikumsverträgen die relevanten arbeits- und sozialrechtlichen Bestimmungen eingehalten werden. In der Regel sind Praktikantinnen- und Praktikantenverhältnisse mit Arbeitsverträgen abzusichern, die nach den Vereinbarungen zwischen den Sozialpartnern gestaltet sind.
 
-CHORGESANG
+Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikantinnen und Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
 
-Bildungs- und Lehraufgabe, Lehrstoff:
+Es empfiehlt sich andererseits auch für die Schule, mit den Betrieben, in denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 
-I. bis III. Jahrgang:
+Praktika können im Inland und auch im Ausland durchgeführt werden. Auslandspraktika sind in Hinblick auf die sprachliche Kompetenz empfehlenswert, wobei va. die Eignung ausländischer Praxisstellen zu überprüfen ist.
 
-Singen geeigneter Chorsätze aus folgenden Gebieten:
+Die sachkundige und vertrauensfördernde Beratung der Schülerinnen und Schüler durch Direktorin bzw. Direktor, Fachvorständin bzw. Fachvorstand und die Lehrenden der Schule ist gerade im Zusammenhang mit der Gestaltung des Praktikums von entscheidender Bedeutung dafür, dass dieses zu einem positiven Erlebnis wird und die Schülerinnen und Schüler dazu veranlasst, sich dem Berufsfeld auch nach Abschluss der Schule innerlich verbunden zu fühlen.
 
-Österreichisches und ausländisches Volkslied, Jugendlied, Kanon, Gregorianik und mehrstimmige originale Chormusik aus allen Epochen.
+### D. Förderunterricht
 
-Fallweise Einbeziehung von Instrumenten, nach Möglichkeit auch der gesamten Spielmusikgruppe der Schule.
+### Bildungs- und Lehraufgabe:
 
-Vorbereitung auf die Mitwirkung bei Festen und Feiern der Schule und auf eine allfällige Übernahme der Aufgaben eines Kirchenchores für die Schülergottesdienste.
+Vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schülerinnen und Schüler sollen jene Kenntnisse und Fertigkeiten aufweisen, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
 
-C. Fakultatives Praktikum
-
-Bildungs- und Lehraufgabe:
-
-Der Schüler soll
-
-- - ergänzend zu den Kenntnissen und Fertigkeiten, die durch die facheinschlägigen Unterrichtsgegenstände vermittelt werden, in einem Betrieb der Bekleidungswirtschaft jene Gewandtheit der Berufsausübung erlangen, die den Anforderungen des jeweiligen Berufsfeldes an Absolventen der Schulart entspricht;
-
-- - die in der Schule erworbenen Sachkompetenzen in der Berufsrealität umsetzen können;
-
-- - einen umfassenden Einblick in die Organisation von Betrieben gewinnen;
-
-- - über Pflichten und Rechte eines Arbeitnehmers Bescheid wissen und die unmittelbare berufliche Situation daraufhin überprüfen können;
-
-- - sich Vorgesetzten und Mitarbeitern gegenüber freundlich, korrekt, selbstsicher und effizient verhalten können;
-
-- - aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im besonderen gewinnen.
-
-Zeitlicher und sachlicher Rahmen:
-
-Das fakultative Praktikum kann vor dem III. Jahrgang in der Dauer von vier Wochen in einem der Bildungs- und Lehraufgabe des jeweiligen Ausbildungsschwerpunktes entsprechenden Betrieb abgeleistet werden.
-
-Didaktische Grundsätze:
-
-Das fakultative Praktikum soll auf Grund einer möglichst präzise gefaßten Vereinbarung zwischen einem dem Bildungsziel der Schulart entsprechenden, facheinschlägigen Betrieb und dem Schüler bzw. seinen Erziehungsberechtigten abgeleistet werden.
-
-Die Schule soll Hilfestellung für das Auffinden geeigneter Praxisstellen bieten; sie ist jedoch nicht dafür verantwortlich, daß solche in ausreichender Zahl zur Verfügung stehen.
-
-Die Schule soll darauf hinwirken, daß beim Abschluß von Praktikumsverträgen die relevanten arbeits- und sozialrechtlichen Bestimmungen eingehalten werden. In der Regel sind Praktikantenverhältnisse mit Arbeitsverträgen, die nach den Vereinbarungen zwischen den Sozialpartnern gestaltet sind, abzusichern.
-
-Die Praktikanten sollen von der Schule veranlaßt werden, in geeigneter Weise Aufzeichnungen über ihre Tätigkeit zu führen, die in den facheinschlägigen Unterrichtsgegenständen des folgenden Schuljahres ausgewertet werden können.
-
-Die Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
-
-Es empfiehlt sich andererseits auch für die Schule, mit den Betrieben, an denen die Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
-
-Praktika können im Inland und auch im Ausland durchgeführt werden; bei Auslandspraktika obliegt es der Schule, die Schüler auf die damit verbundenen Besonderheiten hinzuweisen. Die Eignung von Praxisstellen im Ausland ist mit geeigneten Unterlagen glaubhaft zu machen.
-
-Die sachkundige und vertrauensfördernde Beratung der Schüler durch den Direktor, den Fachvorstand und die Lehrer der Schule ist gerade im Zusammenhang mit der Gestaltung des Pflichtpraktikums von entscheidender Bedeutung dafür, daß dieses für die Schüler zu einem positiven Erlebnis wird und sie dazu veranlaßt, sich dem Berufsfeld auch nach Abschluß der Schule innerlich verbunden zu fühlen.
-
-Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Reifeprüfungszeugnis aufzunehmen.
-
-D. Förderunterricht
-
-Bildungs- und Lehraufgabe:
-
-Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
-
-Lehrstoff:
+### Lehrstoff:
 
 Wie im jeweiligen Jahrgang des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
-Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
+Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schülerinnen und Schüler im Allgemeinen in verschiedenen Bereichen liegen, kommt einer individuellen Gestaltung des Unterrichts und der Gruppenarbeit besondere Bedeutung zu.
 
-Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
+Ständige Kontaktnahme mit dem Lehrenden des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.

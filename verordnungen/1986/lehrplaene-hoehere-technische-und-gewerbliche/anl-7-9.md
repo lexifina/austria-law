@@ -1,477 +1,701 @@
-Anlage 7.9
+### Anlage 7.9
 
---------------
+### AUFBAULEHRGANG FÜR MODE
 
-## AUFBAULEHRGANG FÜR MODE UND BEKLEIDUNGSTECHNIK FÜR HÖRBEHINDERTE
+### FÜR HÖRBEHINDERTE
 
-## I. STUNDENTAFEL
+### I. STUNDENTAFEL1
 
-## (Gesamtstundenzahl und Stundenausmaß der einzelnen
+Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
-Unterrichtsgegenstände)
+| Wochenstunden | Lehrver-pflichtungs- |
 
----------------------------------------------------------------------
+| A. Pflichtgegenstände | pflich- |
 
-Lehr-
+| Jahrgang | Summe | tungs- |
 
-Wochenstunden ver-
+| I. | II. | III. | gruppe |
 
-A. Pflichtgegenstände Summe pflich-
+| A.1. | Stammbereich |
 
-Jahrgang tungs-
+| 1. | Religion | 2 | 2 | 2 | 6 | (III) |
 
-gruppe
+| 2. | Sprache und Kommunikation |
 
-I. II. III.
+| 2.1. | Deutsch | 3 | 2 | 3 | 8 | (I) |
 
----------------------------------------------------------------------
+| 2.2. | Englisch | 3 | 2 | 3 | 8 | (I) |
 
-KERNBEREICH
+| 3. | Human- und Naturwissenschaften |
 
-1. Religion ................... 2 2 2 6 (III)
+| 3.1. | Geschichte, Kultur und politische Bildung | 2 | 1 | 0 | 3 | III |
 
-2. Deutsch .................... 3 3 3 (I)
+| 3.2. | Naturwissenschaften | 2 | 1 | 1 | 4 | III |
 
-3. Englisch ................... 3 3 3 (I)
+| 3.3. | Mathematik und angewandte Mathematik | 4 | 3 | 3 | 10 | (I) |
 
-4. Geschichte und Kultur ...... - 2 - III
+| 4. | Wirtschaft |
 
-5. Wirtschaftsgeographie ...... 2 - - III
+| 4.1. | Wirtschaftsgeographie | 1 | 0 | 0 | 1 | III |
 
-6. Mathematik und angewandte
+| 4.2. | Betriebswirtschaft, Modemarketing und Verkaufsmanagement2 | 1 | 2 | 2 | 5 | I |
 
-Mathematik ................. 3 2 3 (I)
+| 4.3. | Rechnungswesen2 | 2 | 1 | 2 | 5 | I |
 
-7. Physik ..................... - 2 - (III)
+| 4.4. | Betriebswirtschaftliche Übungen2 | 0 | 2 | 0 | 2 | I |
 
-8. Chemie ..................... 2 - - (III)
+| 5. | Produktentwicklung und Produktion |
 
-9. Kommunikation und Marketing - - 2 III
+| 5.1. | Designtheorie, Modegeschichte und Trendforschung | 1 | 1 | 1 | 3 | III |
 
-10. Betriebswirtschaft ......... - - 2 II
+| 5.2. | Prozessgestaltung, Prozessdatenmanagement und Qualitätsmanagement | 1 | 2 | 0 | 3 | II |
 
-11. Rechnungswesen *1) ......... 2 2 2 I
+| 5.3. | Textiltechnologie und Textilchemie | 0 | 1 | 1 | 2 | III |
 
-12. Fertigungsplanung und
+| 5.4. | Schnittkonstruktion und Modellgestaltung (CAD)2 | 2 | 1 | 2 | 5 | II |
 
-Arbeitsorganisation *1) .... - 2 - II
+| 5.5. | Fertigungsverfahren und Verarbeitungstechniken2 | 4 | 4 | 4 | 12 | IV |
 
-13. Textiltechnologie .......... 1 1 1 III
+| 6. | Bewegung und Sport | 2 | 2 | 1 | 5 | (IVa) |
 
-14. Schnittkonstruktion,
+| Wochenstundenzahl Stammbereich | 30 | 27 | 25 | 82 |
 
-Gradieren und
+| Pflichtgegenstände des schulautonomen Erweiterungsbereiches (A.2.) | 2 | 7 | 7 | 16 |
 
-Modellgestaltung mit CAD ... 2 2 2 II
+| Gesamtwochenstundenzahl | 32 | 34 | 32 | 98 |
 
-15. Werkstätte und
+| Wochenstunden | Lehrver-pflichtungs- |
 
-Fertigungstechnik .......... 6 - - V
+| pflich- |
 
-16. Bewegung und Sport ......... 2 2 2 (IVa)
+| Summe | tungs- |
 
----------------------------------------------------------------------
+| I. | II. | III. | gruppe |
 
-ERWEITERUNGSBEREICH
+| A.2. | Schulautonomer Erweiterungsbereich (Schulautonome Pflichtgegenstände) |
 
-a) Ausbildungsschwerpunkte *2)
+| Ausbildungsschwerpunkte3 |
 
-Bekleidungstechnik
+| Angewandte Betriebsführung |
 
-Projektmanagement ......... 2 2 2 6 II
+| Angewandtes Projektmanagement2 | 2 | 3 | 3 | 8 | II |
 
-Projektwerkstätte ......... - 5 5 10 V
+| Projektwerkstätte | 0 | 4 | 4 | 8 | IV |
 
-Modedesign
+| Mode und Produktionstechniken |
 
-Projektmanagement ......... 2 2 2 6 II
+| Angewandtes Projektmanagement2 | 2 | 3 | 3 | 8 | II |
 
-Projektwerkstätte ......... - 5 5 10 V
+| Projektwerkstätte | 0 | 4 | 4 | 8 | IV |
 
-Modemarketing
+| Modemarketing und Visual Merchandising |
 
-Wirtschaftssprache ........ - 2 2 4 I
+| Angewandtes Projektmanagement2 | 2 | 3 | 3 | 8 | II |
 
-Projektmanagement ......... 2 2 2 6 II
+| Projektwerkstätte | 0 | 4 | 4 | 8 | IV |
 
-Projektwerkstätte ......... - 3 3 6 V
+| Modedesign und Grafik |
 
-b) Schulautonome
+| Modegrafik2 | 2 | 3 | 3 | 8 | II |
 
-Pflichtgegenstände *2) ...... 2 2 2 6
+| Experimentelles Design | 0 | 4 | 4 | 8 | IV |
 
-Pflichtgegenstände mit
+| Wochenstundenzahl Ausbildungsschwerpunkte | 2 | 7 | 7 | 16 |
 
-erhöhtem Stundenausmaß ...... I-V *3)
+| Wochenstundenzahl Erweiterungsbereich | 2 | 7 | 7 | 16 |
 
-Seminare:
+| B. Freigegenstände und unverbindliche Übungen |
 
-Fremdsprachenseminar *4) .. I
+| C. Fakultatives Praktikum 4 Wochen Betriebspraxis vor Eintritt in den III. Jahrgang. |
 
-Betriebsorganisatorisches
+| D. Förderunterricht |
 
-Seminar ................... I
+________________________
 
-Allgemeinbildendes Seminar III
+1 Die Stundentafel kann gemäß den Bestimmungen des Abschnittes III schulautonom abgeändert werden.
 
-Fachtheoretisches Seminar . III
+2 Mit Computerunterstüzung.
 
-Praxisseminar ............. IV
+3 Im Verlauf der gesamten Ausbildung ist ein Ausbildungsschwerpunkt im Gesamtausmaß von 16 Wochenstunden zu führen.
 
----------------------------------------------------------------------
+4 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 
-Gesamtwochenstundenzahl 28-32 28-32 28-32 92 *2)
+### II. ALLGEMEINES BILDUNGSZIEL
 
----------------------------------------------------------------------
+Der Aufbaulehrgang für Mode für Hörbehinderte dient im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf § 2 und 72 des Schulorganisationsgesetzes dem Erwerb höherer Bildung für Absolventinnen und Absolventen der dreijährigen Fachschule für Mode für Hörbehinderte mit besonderer Ausrichtung auf Mode und Textilwirtschaft.
 
-B. Freigegenstände und Unverbindliche Übungen *2)
+Auf Grundlage des ganzheitlich ausgerichteten Curriculums sind insbesondere Arbeitshaltungen und Denkmethoden sowie Fertigkeiten und Kompetenzen zu vermitteln, die Schülerinnen und Schüler sowohl zur unmittelbaren Ausübung eines gehobenen Berufes oder einer selbstständigen Tätigkeit in der Wirtschaft, insbesondere in der Mode und Textilwirtschaft, als auch zur Aufnahme eines Studiums befähigen.
 
----------------------------------------------------------------------
+Zentrales Qualitätsmerkmal ist, die Schülerinnen und Schüler mit Vertrauen in die eigene Kreativität auszustatten, und sie zu befähigen, im Wirtschaftsleben innovativ tätig zu sein. Insbesondere sollen sich die Schülerinnen und Schüler mit der Gesellschaft, Kultur und Wirtschaft des nationalen und internationalen Raumes auseinandersetzen. Sie sollen die wechselseitige Abhängigkeit von Wirtschaft und Umwelt im Sinne einer nachhaltigen Entwicklung reflektieren können.
 
-C. Fakultatives Praktikum
+Die Säulen des Curriculums bilden die Allgemeinbildung, die wirtschaftliche Bildung und die fachliche Bildung. Der Lehrplan umfasst konkret die Ausbildung in den Bereichen Sprache und Kommunikation, Human- und Naturwissenschaften, Wirtschaft sowie Produktentwicklung und Produktion.
 
-Vier Wochen Betriebspraxis vor Eintritt in den III. Jahrgang.
+Ziel der Ausbildung ist es, dass die Absolventinnen und Absolventen betriebliche Organisationsabläufe in ihren Zusammenhängen und Abhängigkeiten von der Idee bis zur Vermarktung erfassen und praktisch umsetzen können, vernetzt denken, im Team arbeiten und Führungsaufgaben übernehmen können.
 
----------------------------------------------------------------------
+Die Schülerinnen und Schüler sollen Methoden und Werkzeuge beherrschen, um Trends aufspüren, erkennen und nützen zu können, sowie die eigene Kreativität entwickeln und innovativ handeln können.
 
-D. Förderunterricht *3)
+Die Schülerinnen und Schüler erwerben Kompetenzen im sprachlichen Bereich und im kundenorientierten Arbeiten, in der Kommunikation und Präsentation unter Nutzung zeitgemäßer Techniken.
 
-Soweit dafür keine schulautonomen Lehrplanbestimmungen bestehen:
+Die Absolventinnen und Absolventen sollen in ihren Lebensbereichen
 
-Deutsch ........................ (2) (2) (-) (4) (I)
+- - mobil,
 
-Englisch ....................... (2) (2) (-) (4) (I)
+- - flexibel,
 
-Mathematik und angewandte
+- - kritisch und kritikfähig sein sowie
 
-Mathematik ..................... (2) (2) (-) (4) (I)
+- - kreativ und innovativ,
 
-Rechnungswesen und
+- - eigenverantwortlich,
 
-Controlling *1) ................ (2) (2) (-) (4) I
+- - sozial und ökologisch engagiert,
 
----------------------------------------------------------------------
+- - geschlechtergerecht,
 
-*1) Mit Computerunterstützung.
+- - selbsttätig,
 
-*2) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Abschnitt III.
+- - problemlösungsorientiert
 
-*3) Wie der jeweilige Pflichtgegenstand.
+- - unter Bereitschaft zur Weiterbildung
 
-*4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache
+- - die Folgen ihres Handelns abschätzend
 
-anzuführen.
+handeln können.
 
----------------------------------------------------------------------
+Das Kennenlernen anderer Kulturen soll zu Weltoffenheit und Toleranz unter Wahrung der Werte der Demokratie und der Menschenrechte führen.
 
-II. ALLGEMEINES BILDUNGSZIEL
+### III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
-Der Aufbaulehrgang für Mode- und Bekleidungstechnik für Hörbehinderte hat im Sinne der §§ 65 und 73 Abs. 1 lit. b unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode- und Bekleidungstechnik für Hörbehinderte erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode und Bekleidungstechnik zu führen.
+### IIIa. Allgemeine Bestimmungen
 
-Absolventen der vierjährigen Fachschule für Mode und Bekleidungstechnik für Hörbehinderte sind berechtigt, unmittelbar in den II. Jahrgang des Aufbaulehrganges einzutreten, wobei bei Bedarf im Rahmen der Schulautonomie unterstützende Maßnahmen zu setzen sind.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Stamm- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichtes. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die personellen, räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
-siehe Anlage 7.8
+Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
 
-IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Die Dauer der Schularbeiten ist durch den Schulgemeinschaftsausschuss innerhalb des vorgegebenen Rahmens für den gesamten Ausbildungsgang festzulegen.
 
-Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Ebenso sind die unterschiedlichen Vorkenntnisse der Schüler zu berücksichtigen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
+### IIIb. Schulautonome Abweichungen von der Stundentafel
 
-Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird. In den allgemeinbildenden und kaufmännischen Unterrichtsgegenständen ist dort, wo es die Unterrichtsinhalte zulassen, der Bezug zur Bekleidungswirtschaft herzustellen.
+Zur Optimierung der Abstimmung der Lehrinhalte des Stamm- und des Erweiterungsbereiches kann die in der Stundentafel enthaltene Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Jahrgänge nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
 
-Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
+- 1. Das Wochenstundenausmaß in einzelnen Pflichtgegenständen des Stammbereiches kann im Verlauf der gesamten Ausbildung um insgesamt bis zu sechs Wochenstunden vermindert werden, um – im Ausmaß der Verminderung – das Wochenstundenausmaß anderer Pflichtgegenstände des Stammbereiches und/oder des schulautonomen Erweiterungsbereiches zu erhöhen.
 
-Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
+- 2. Ein Pflichtgegenstand des Stammbereiches mit drei bis vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Stammbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden.
 
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein und zur Gleichstellung von Frauen und Männern.
+- 3. Überdies kann das Wochenstundenausmaß des Stammbereiches im Verlauf der gesamten Ausbildung um insgesamt bis zu zwei Wochenstunden aus dem schulautonomen Erweiterungsbereich vermehrt werden.
 
-Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
+- 4. Der schulautonom gewählte Ausbildungsschwerpunkt darf im Verlauf der gesamten Ausbildung nicht weniger als 16 Wochenstunden betragen.
 
-Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
+- 5. Die Wochenstundenzahl aller Pflichtgegenstände in den einzelnen Jahrgängen (Stammbereich und Erweiterungsbereich) darf 38 Wochenstunden nicht überschreiten.
 
-In die Unterrichtsgestaltung, insbesondere in den fachtheoretischen und fachpraktischen Unterrichtsgegenständen, sind nach Möglichkeit die neuesten technischen Entwicklungen (zB CAD) einzubeziehen.
+- 6. Die Gesamtwochenstundenzahl aller Pflichtgegenstände von 102 Wochenstunden darf nicht über- oder unterschritten werden.
 
-Der Unterricht ist nach den individuellen Möglichkeiten der Schüler und auf weitgehende individuelle Förderung auszurichten. Wegen der gradmäßig verschieden schweren Hörschädigung und der sich daraus ergebenden Sprach- und Sprechmängel sind analoge Lehr-, Lern- und Prüfungsvorgänge wie bei Hörenden nur beschränkt übertragbar. Es sind daher behinderungsspezifische methodisch-didaktische Überlegungen anzustellen, die dem Erreichen des Bildungsziels dienen sollen.
+Wird das Wochenstundenausmaß von Pflichtgegenständen des Stammbereiches erhöht oder vermindert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
 
-V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (I. bis III. Jahrgang) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
 
-siehe Anlage 7.8
+### IIIc. Schulautonome Lehrstoffverteilung
 
-VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+Die Aufteilung des Lehrstoffes auf die einzelnen Jahrgänge nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kundzumachen. Dieser Lehrstoffverteilung auf die einzelnen Schulstufen ist ein alle Jahrgänge umfassendes Gesamtkonzept der Schule zu Grunde zu legen, das auf Querverbindungen zwischen den Unterrichtsgegenständen und die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht nimmt.
 
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
+### IIId. Schulautonomer Erweiterungsbereich
 
-GRUNDSÄTZE
+Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden, wobei auf die (voraussichtliche) Anzahl der Schülerinnen und Schüler sowie der Jahrgänge insbesondere in den höheren Stufen der Ausbildung Bedacht zu nehmen ist.
 
-## A. Pflichtgegenstände
+Wird das Wochenstundenausmaß eines Ausbildungsschwerpunktes mit vorgegebenem Inhalt erhöht, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
 
-## KERNBEREICH
+Das Seminar/Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
 
-2. DEUTSCH
+Wird/Werden an der Schule (in den einzelnen Jahrgängen) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung der Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und des Stundenausmaßes schulautonom zu erfolgen.
 
-Bildungs- und Lehraufgabe:
+### IIIe. Freigegenstände, unverbindliche Übungen und Förderunterricht
 
-siehe Anlage 7.8
+Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
 
-Lehrstoff:
+### IV. DIDAKTISCHE GRUNDSÄTZE
+
+Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft, Kultur und Wissenschaft zu berücksichtigen.
+
+Der Unterricht ist fächerverbindend auszurichten und hat eine ganzheitliche Bildungswirkung zu erzielen.
+
+Wesentliche Unterrichtsprinzipien wie zB die politische Bildung, die Gesundheitserziehung, die Medienerziehung, die Erziehung zu Umweltbewusstsein sowie die Gleichstellung von Frauen und Männern sind in allen Unterrichtsgegenständen zu beachten. Das Unterrichtsprinzip Entrepreneurship Education (Erziehung zu Unternehmergeist), welches sich quer durch alle Gegenstände zieht, beinhaltet das Erarbeiten einer speziellen Haltung unternehmerischen Denkens und Handelns sowie eines unternehmerisch ganzheitlichen Verständnisses von Betriebsabläufen. Die Umsetzung der Unterrichtsprinzipien im Schulalltag erfordert eine wirksame Koordination der Unterrichtsgegenstände unter Ausnützung aller Querverbindungen.
+
+Der Unterricht hat regionale Besonderheiten und aktuelle Gegebenheiten sowie die Ziele des Gender Mainstreaming zu berücksichtigen. Maßnahmen der Schulentwicklung des jeweiligen Standortes sind im Unterricht umzusetzen.
+
+Da Geschichte das Ergebnis politischer Entscheidungen und Prozesse ist, ist der Aspekt der politischen Bildung und des Rechtsbegriffes besonders im Unterrichtsgegenstand Geschichte und Kultur, aber auch in allen anderen Unterrichtsgegenständen, als Unterrichtsprinzip besonders zu berücksichtigen. Weiters ist den Entwicklungen und Herausforderungen der Globalisierung in allen geeigneten Gegenständen Beachtung zu schenken.
+
+Im Sinne der Chancengleichheit und Gleichstellung der Geschlechter sind die Schülerinnen und Schüler in ihrer Individualität bei der Unterrichtsgestaltung zu berücksichtigen. Es ist eine bewusste Auseinandersetzung mit geschlechtsspezifischen Bildern und Vorurteilen sowie mit der Relevanz der Kategorie Geschlecht auf allen Ebenen des Lehren und Lernens zu führen.
+
+Nach Lernjahren gegliederte Lernziele sind festzulegen. Besonders am Beginn des Ausbildungsganges sind alle Möglichkeiten individueller Fördermaßnahmen auszuschöpfen, um ein einheitliches Niveau zu erreichen.
+
+Die Aufteilung des Lehrstoffes auf die einzelnen Jahrgänge nach evaluierbaren Lernzielen kann am Beginn eines Ausbildungsganges in Absprache mit den Lehrenden verwandter Unterrichtsgegenstände abweichend von Abschnitt VI abgeändert werden und ist in geeigneter Form kund zu machen. Eine Abänderung der im Lehrplan vorgesehenen Lehrstoffverteilung auf die einzelnen Unterrichtsjahre ist für jeden Pflichtgegenstand einheitlich und für alle Lehrenden verbindlich vorzunehmen und hat die inhaltliche Ausrichtung und die zu vermittelnden Grundkompetenzen zu berücksichtigen.
+
+Die Unterrichtsplanung hat auf vielfältige Lehr- und Lernmethoden sowie Sozialformen Bedacht zu nehmen. Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Qualität des Unterrichts und die Evaluierung sicherzustellen. Die Ziele des Unterrichts und die Kriterien der Leistungsbeurteilung sind für alle Schülerinnen und Schüler transparent zu machen.
+
+Der Lehrstoff ist auf Basis der aktuellen Lehre sowie der beruflichen und gesellschaftlichen Entwicklungen und anhand anschaulicher Beispiele sowie unter Heranziehung des einschlägigen Fachvokabulars zu vermitteln. Im Sinne einer ganzheitlichen Orientierung sind fächerverbindende Aspekte und die Ausrichtung auf das allgemeine Bildungsziel in allen Unterrichtsgegenständen zu berücksichtigen. Die Koordination zwischen den Lehrerinnen und Lehrern der einzelnen Unterrichtsgegenstände ist für einen sinnvollen fächerübergreifenden Unterricht notwendig, um den Schülerinnen und Schülern Querverbindungen aufzuzeigen und Vernetzungen zu vermitteln.
+
+Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben.
+
+Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen. Die Lehrenden haben daher die Methode ihres Unterrichtes so zu wählen, dass die Schülerinnen und Schüler Neues mit Interesse aufnehmen und lernen, das Wesentliche zu erkennen. Zur Verstärkung praxisbezogenen Lernens empfehlen sich die Durchführung von Lehrausgängen und Exkursionen mit entsprechender Vor- und Nachbereitung, die Durchführung von wissenschaftlichen Experimenten und Versuchen sowie das Verwenden von geeignetem Anschauungsmaterial.
+
+Problem- und handlungsorientiertes Arbeiten sowie die Mitarbeit an Projekten, Fallstudien und Simulationen soll zu logischem, kreativem und vernetztem Denken und zu verantwortungsbewusstem Entscheiden und Handeln führen. Projektorientierte Arbeit stellt eine Möglichkeit zur Anwendung von in verschiedenen Unterrichtsgegenständen erworbenen Grundkenntnissen, von Lern- und Arbeitstechniken sowie zur Weiterentwicklung der kommunikativen Fähigkeiten und der Arbeit im Team dar. In den Ausbildungsschwerpunkten ist von jeder Schülerin bzw. jedem Schüler mindestens ein Projekt – vorzugsweise im Team – durchzuführen. Die Kooperation mit Betrieben ist zu suchen.
+
+Im Rahmen der laufenden Qualitätsinitiative im humanberuflichen Schulwesen ist bei der Unterrichtsgestaltung und Wissensvermittlung auf Aspekte des Qualitätskreislaufes, insbesondere auf Regelkreisdenken und zielorientierte Arbeitsweise besonders Wert zu legen.
+
+Im Sinne der Entrepreneurship Education sollen die Schülerinnen und Schüler Betriebsabläufe erkennen, Verantwortung übernehmen, fachliche Aufgaben durch den Einsatz der in den verschiedenen Unterrichtsgegenständen erworbenen Kenntnisse selbstständig erfüllen und im Team arbeiten. Hierzu eignen sich insbesondere die Betriebswirtschaftlichen Übungen, der Konnex ist jedoch in allen geeigneten Unterrichtsgegenständen herzustellen. Weiters empfiehlt sich die Kooperation mit ausgewählten Leistungsträgern aus der Mode und Textilwirtschaft.
+
+Die Schülerinnen und Schüler sind durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit und dem Einsatz kooperativer offener Lernformen, in die Lage zu versetzen, die Stoffbereiche in der Kooperation mit Mitschülerinnen und -schülern und Lehrenden weitestgehend selbst zu erarbeiten und kreative Lösungsansätze zu finden.
+
+Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
+
+Auf den korrekten Gebrauch der gehobenen Umgangssprache ist in allen Unterrichtsgegenständen zu achten. Die Schülerinnen und Schüler sind auf Fehler der Schreibung, Grammatik und Wortwahl aufmerksam zu machen.
+
+Im Sprachunterricht sind allgemeine Strategien des Spracherwerbes zu vermitteln, die den Schülerinnen und Schülern das Erlernen von Sprachen erleichtern und ihre selbstständige sprachliche Weiterentwicklung fördern. Dazu eignet sich besonders der Einsatz des Sprachenportfolios.
+
+Sprachstruktur, Idiomatik und Wortschatz sind in allen Jahrgängen prinzipiell integrativ und nach Maßgabe der Bedürfnisse der Schülerinnen und Schüler zu vermitteln.
+
+In der Kommunikation sind zeitgemäße Kommunikationstechnologien einzusetzen.
+
+Zur Informationsbeschaffung sind alle verfügbaren Medien heranzuziehen.
+
+Unterrichtsgegenstände können alternierend auch von mehreren Lehrenden entsprechend ihrer Vorbildung und ihres Fachwissens unterrichtet werden. Die Leistungsbeurteilung hat gemäß gemeinsam festgelegter Kriterien in enger Kooperation der Unterrichtenden zu erfolgen.
+
+Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in Form eines Blockunterrichtes erfüllt werden, um eine vertiefte Behandlung der Lehrstoffinhalte zu ermöglichen. Die Einhaltung des in der Stundentafel vorgesehenen Gesamtstundenausmaßes ist sicherzustellen. Der Blockunterricht ist so zu organisieren, dass bei allfälligem Fernbleiben von Schülerinnen und Schülern jedenfalls eine sichere Beurteilung getroffen werden kann.
+
+Der Unterricht ist nach den individuellen Möglichkeiten der Schülerinnen und Schüler und auf weitgehende individuelle Förderung auszurichten. Wegen der gradmäßig unterschiedlich schweren Hörschädigung und der sich daraus ergebenden Sprach- und Sprechbeeinträchtigungen sind analoge Lehr-, Lern- und Prüfungsvorgänge wie bei Hörenden nur beschränkt übertragbar. Es sind daher behinderungsspezifische methodisch-didaktische Überlegungen anzustellen, die dem Erreichen des Bildungszieles dienen sollen.
+
+### V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+
+Siehe Anlage 7.8.
+
+### VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+
+### A. Pflichtgegenstände
+
+### A.1. Stammbereich
+
+### 2. SPRACHE UND KOMMUNIKATION
+
+### 2.1. Deutsch
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
+
+- - die Bedeutung der Sprache in der Gesellschaft und im inter- und intrakulturellen Bereich begreifen;
+
+- - ausgewählte literarische Werke zu Themen aus dem Umfeld der Schülerinnen und Schüler lesen und verstehen können;
+
+- - am kulturellen, wirtschaftlichen und politischen Leben teilhaben und es mitgestalten können;
+
+- - Kommunikationssituationen im persönlichen und beruflichen Bereich bewältigen können;
+
+- - Äußerungen erfassen, verarbeiten und folgerichtig wiedergeben können;
+
+- - sprachliche Kreativität entwickeln;
+
+- - Hilfsmittel für die Rechtschreibung, die Grammatik und den Ausdruck handhaben können;
+
+- - Medien kritisch nutzen können.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
+Sprachrichtigkeit und Sprachreflexion:
+
+Anwendung der Rechtschreib- und Zeichensetzungsregeln. Schreibung und Bedeutung häufiger Fremdwörter und fachspezifischer Ausdrücke. Strukturen der Gegenwartssprache.
+
+Kommunikation:
+
+Kommunizieren aus dem persönlichen und praxisnahen Bereich unter Einbeziehung der Medien. Charakterisierung und Beschreibung. Exzerpt. Protokoll. Grundlagen des schriftlichen Argumentierens. Lesen. Kreative Kommunikationsformen.
+
+Literatur und Kultur:
+
+Altersgemäße deutschsprachige literarische Werke mit Bezug zur gegenwärtigen Gesellschaft und zum soziokulturellen Hintergrund.
+
+Medien:
+
+Grundlagen und Verwendung der Medien. Kritische Betrachtung der Medien.
+
 II. Jahrgang:
+
+Sprachrichtigkeit und Sprachreflexion:
+
+Ausgewählte Beispiele in Bezug auf die Sprachrichtigkeit und inter- und intrakulturelle Sprachreflexion.
+
+Kommunikation:
+
+Kommunizieren aus dem persönlichen und praxisnahen Bereich unter Einbeziehung der Medien. Argumentieren und Appellieren. Dokumentation. Präsentation. Kreative Kommunikationsformen.
+
+Literatur und Kultur:
+
+Altersgemäße literarische Werke in Themenkreisen unter Einbeziehung der Weltliteratur mit Bezug zur gegenwärtigen Gesellschaft und zum soziokulturellen Hintergrund.
+
+Medien:
+
+Medien als Informationsquellen. Gestalten von und mit Medien.
 
 III. Jahrgang:
 
-siehe Anlage 7.8
+Sprachrichtigkeit und Sprachreflexion:
 
-3. ENGLISCH
+Ausgewählte Beispiele in Bezug auf die Sprachrichtigkeit und inter- und intrakulturelle Sprachreflexion.
 
-Bildungs- und Lehraufgabe:
+Kommunikation:
 
-siehe Anlage 7.8
+Anspruchsvolle schriftliche Kommunikationsformen unter Einbeziehung der Medien. Analyse. Interpretation. Kritik. Argumentieren und Appellieren. Präsentation. Kreative Kommunikationsformen.
 
-Lehrstoff:
+Literatur und Kultur:
+
+Altersgemäße literarische Werke in Themenkreisen unter Einbeziehung der Weltliteratur mit Bezug zur gegenwärtigen Gesellschaft und zum soziokulturellen Hintergrund.
+
+Medien:
+
+Medien als Informationsquellen. Kritische Betrachtung der Medien.
+
+Schularbeiten:
+
+I. und II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+
+III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
+
+### 2.2. Englisch
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
+
+- - die Fertigkeiten des Hörverstehens, des Lesens und des Schreibens im Kommunikationsprozess in der Zielsprache in Alltag und Beruf situations- und niveaugerecht einsetzen und dabei auch technische Kommunikationsmittel sowie in anderen Unterrichtsgegenständen erworbene Fertigkeiten, Kenntnisse und Problemlösungsstrategien einsetzen können;
+
+- - einfache Geschäftsfälle abwickeln können;
+
+- - sowohl in Alltags- als auch Berufssituationen das – nach einem vorgegebenen bzw. selbst gewählten Kriterium – Wesentliche eines in der Zielsprache dargestellten Sachverhalts in deutscher Sprache wiedergeben können;
+
+- - zur Selbsttätigkeit und Eigeninitiative im Erwerb von sprachlichen Fertigkeiten und Sachkompetenz fähig sein und entsprechende Instrumente (Fremdsprachenportfolio) handhaben können;
+
+- - im Prozess des Fremdsprachenerwerbs wirtschaftliche, politische, ökologische, soziale und kulturelle Gegebenheiten des Landes/der Länder, in dem/denen die Zielsprache gesprochen wird, kennen und verstärkt für Gemeinsamkeiten und Unterschiede sensibilisiert sein;
+
+- - ihr Verständnis für die Vielfalt von Kulturen in einer globalisierten Welt vertiefen;
+
+- - an der europäischen Integration sowie an der internationalen Verständigung auf Basis der persönlichen Mehrsprachigkeit teilnehmen;
+
+- - das Erlernen einer Fremdsprache als persönliche Bereicherung erfahren;
+
+- - Gemeinsamkeiten und Unterschiede in Kulturen feststellen und eine weltoffene Lebenseinstellung entwickeln;
+
+- - die Fremdsprache in ihren Grundzügen parallel zur Muttersprache und in Verbindung mit anderen Sprachen als System erkennen;
+
+- - allgemeine Strategien des Spracherwerbs sowie vernetztes Denken entwickeln;
+
+- - Strategien entwickeln, die befähigen, nach Abschluss der Schule die Fremdsprachenkenntnisse weiter auszubauen;
+
+- - in der Lese- und Schreibkompetenz zumindest das Niveau des Independent Users B14 gemäß den in den Richtlinien des Europarats (European Framework of Reference – gemeinsamer europäischer Referenzrahmen für Sprachen) festgelegten Standards für Sprachkompetenz erreichen.
+
+Das heißt, die Schülerinnen und Schüler können zumindest
+
+- - die Hauptpunkte verstehen, wenn klare Standardsprache verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule, Freizeit usw. geht;
+
+- - die meisten Situationen bewältigen, denen man auf Reisen im Sprachgebiet begegnet;
+
+- - sich einfach und zusammenhängend über vertraute Themen und persönliche Interessensgebiete äußern;
+
+- - über Erfahrungen und Ereignisse berichten, Träume, Hoffnungen und Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben.
+
+### Lehrstoff:
 
 I. Jahrgang:
 
+Integration der Vorkenntnisse.
+
+Die englischsprachige Welt. Kulturelle und soziale Besonderheiten. Aktuelle Themen.
+
+Standardsituationen der beruflichen Praxis.
+
+Sprachstrukturen:
+
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
+
 II. Jahrgang:
+
+Themen aus dem sozialen Umfeld.
+
+Themen mit Österreichbezug. Themen aus dem Bereich Mode und Bekleidung. Kulturleben. Aktuelle Themen. Fallbeispiele aus der beruflichen Praxis.
+
+Sprachstrukturen:
+
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
 III. Jahrgang:
 
-siehe Anlage 7.8
+Themen mit Bezug auf internationale Aspekte in den Bereichen Kunst, Kultur und Gesellschaft. Themen mit Bezug auf politische und sozioökonomische Gegenwartsprobleme und deren Lösungsversuche. Aktuelle Themen. Fallbeispiele aus dem kreativwirtschaftlichen Bereich.
 
-- 4. GESCHICHTE UND KULTUR
+Sprachstrukturen:
 
-Bildungs- und Lehraufgabe:
+Die für die kommunikative Kompetenz erforderlichen Strukturen.
 
-siehe Anlage 7.8
+Schularbeiten:
 
-Lehrstoff:
+I. Jahrgang: zwei einstündige Schularbeiten;
 
-II. Jahrgang:
+II. Jahrgang: zwei ein- oder zweistündige Schularbeiten;
 
-siehe Anlage 7.8
+III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
-- 5. WIRTSCHAFTSGEOGRAPHIE
+### 3. HUMAN- UND NATURWISSENSCHAFTEN
 
-Bildungs- und Lehraufgabe:
+### 3.1. Geschichte, Kultur und politische Bildung
 
-siehe Anlage 7.8
+### Bildungs- und Lehraufgabe:
 
-Lehrstoff:
+Siehe Anlage 7.8.
 
-I. Jahrgang:
+### Lehrstoff:
 
-siehe Anlage 7.8
+I. Jahrgang und II. Jahrgang:
 
-- 6. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+Siehe Anlage 7.8.
 
-Bildungs- und Lehraufgabe:
+### 3.2. Naturwissenschaften
 
-siehe Anlage 7.8
+### Bildungs- und Lehraufgabe:
 
-Lehrstoff:
+Siehe Anlage 7.8.
 
-I. Jahrgang:
+### Lehrstoff:
 
-II. Jahrgang:
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
 
-III. Jahrgang:
+Siehe Anlage 7.8.
 
-siehe Anlage 7.8
+### 3.3. Mathematik und angewandte Mathematik
 
-7. PHYSIK
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgabe:
+Siehe Anlage 7.8.
 
-siehe Anlage 7.8
+### Lehrstoff:
 
-Lehrstoff:
+I. Jahrgang. II. Jahrgang und III. Jahrgang:
 
-II. Jahrgang:
+Siehe Anlage 7.8.
 
-siehe Anlage 7.8
+### 4. WIRTSCHAFT
 
-8. CHEMIE
+### 4.1. Wirtschaftsgeographie
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-siehe Anlage 7.8
+Siehe Anlage 7.8.
 
-Lehrstoff:
-
-I. Jahrgang:
-
-siehe Anlage 7.8
-
-- 9. KOMMUNIKATION UND MARKETING
-
-Bildungs- und Lehraufgabe:
-
-siehe Anlage 7.8
-
-Lehrstoff:
-
-V. Jahrgang:
-
-siehe Anlage 7.8
-
-10. BETRIEBSWIRTSCHAFT
-
-Bildungs- und Lehraufgabe:
-
-siehe Anlage 7.8
-
-Lehrstoff:
-
-III. Jahrgang:
-
-siehe Anlage 7.8
-
-11. RECHNUNGSWESEN
-
-Bildungs- und Lehraufgabe:
-
-siehe Anlage 7.8
-
-Lehrstoff:
+### Lehrstoff:
 
 I. Jahrgang:
 
-II. Jahrgang:
+Siehe Anlage 7.8.
 
-III. Jahrgang:
+### 4.2. Betriebswirtschaft, Modemarketing und Verkaufsmanagement
 
-siehe Anlage 7.8
+### Bildungs- und Lehraufgabe:
 
-- 12. FERTIGUNGSPLANUNG UND ARBEITSORGANISATION
+Siehe Anlage 7.8.
 
-Bildungs- und Lehraufgabe:
+### Lehrstoff:
 
-siehe Anlage 7.8
+I. Jahrgang. II. Jahrgang und III. Jahrgang:
 
-Lehrstoff:
+Siehe Anlage 7.8.
 
-II. Jahrgang:
+### 4.3. Rechnungswesen
 
-siehe Anlage 7.8
+### Bildungs- und Lehraufgabe:
 
-13. TEXTILTECHNOLOGIE
+Siehe Anlage 7.8.
 
-Bildungs- und Lehraufgabe:
+### Lehrstoff:
 
-siehe Anlage 7.8
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
 
-Lehrstoff:
+Siehe Anlage 7.8.
 
-I. Jahrgang:
+### 4.4. Betriebswirtschaftliche Übungen
 
-II. Jahrgang:
+### Bildungs- und Lehraufgabe:
 
-III. Jahrgang:
+Siehe Anlage 7.8.
 
-siehe Anlage 7.8
-
-- 14. SCHNITTKONSTRUKTION, GRADIEREN UND MODELLGESTALTUNG MIT CAD
-
-Bildungs- und Lehraufgabe:
-
-siehe Anlage 7.8
-
-Lehrstoff:
-
-I. Jahrgang:
+### Lehrstoff:
 
 II. Jahrgang:
 
-III. Jahrgang:
+Siehe Anlage 7.8.
 
-siehe Anlage 7.8
+### 5. PRODUKTENTWICKLUNG UND PRODUKTION
 
-- 15. WERKSTÄTTE UND FERTIGUNGSTECHNIK
+### 5.1. Designtheorie, Modegeschichte und Trendforschung
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-siehe Anlage 7.8
+Siehe Anlage 7.8.
 
-Lehrstoff:
+### Lehrstoff:
 
-I. Jahrgang:
+I. Jahrgang. II. Jahrgang und III. Jahrgang:
 
-siehe Anlage 7.8
+Siehe Anlage 7.8.
 
-16. BEWEGUNG UND SPORT
+### 5.2. Prozessgestaltung, Prozessdatenmanagement und Qualitätsmanagement
 
-Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
+### Bildungs- und Lehraufgabe:
 
-## ERWEITERUNGSBEREICH
+Siehe Anlage 7.8.
 
-## a) Ausbildungsschwerpunkte
+### Lehrstoff:
 
-BEKLEIDUNGSTECHNIK
+I. Jahrgang und II. Jahrgang:
 
-Bildungs- und Lehraufgabe:
+Siehe Anlage 7.8.
 
-siehe Anlage 7.8
+### 5.3. Textiltechnologie und Textilchemie
 
-Lehrstoff:
+### Bildungs- und Lehraufgabe:
 
-I. Jahrgang:
+Siehe Anlage 7.8.
 
-II. Jahrgang:
+### Lehrstoff:
 
-III. Jahrgang:
+II. Jahrgang und III. Jahrgang:
 
-siehe Anlage 7.8
+Siehe Anlage 7.8.
 
-MODEDESIGN
+### 5.4. Schnittkonstruktion und Modellgestaltung (CAD)
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
-siehe Anlage 7.8
+Siehe Anlage 7.8.
 
-Lehrstoff:
+### Lehrstoff:
 
-I. Jahrgang:
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
 
-II. Jahrgang:
+Siehe Anlage 7.8.
 
-III. Jahrgang:
+### 5.5. Fertigungsverfahren und Verarbeitungstechniken
 
-siehe Anlage 7.8
+### Bildungs- und Lehraufgabe:
 
-MODEMARKETING
+Siehe Anlage 7.8.
 
-Bildungs- und Lehraufgabe:
+### Lehrstoff:
 
-siehe Anlage 7.8
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
 
-Lehrstoff:
+Siehe Anlage 7.8.
 
-I. Jahrgang:
+### 6. BEWEGUNG UND SPORT
 
-II. Jahrgang:
+Siehe Verordnung BGBl. Nr. 37/1989 idgF.
 
-III. Jahrgang:
+### A. 2. Schulautonomer Erweiterungsbereich
 
-siehe Anlage 7.8
+### (Schulautonome Pflichtgegenstände)
 
-- b) Schulautonome Pflichtgegenstände
+Im Bereich der schulautonomen Pflichtgegenstände ist ein Ausbildungsschwerpunkt zu führen.
 
-## PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
+Der durch die Stundentafel vorgegebene Rahmen ist von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schülerinnen und Schüler mit Inhalten zu erfüllen, die in den Pflichtgegenständen nicht erfasste Fachgebiete vermitteln können. Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, dass diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
 
-SEMINARE
+In den Ausbildungsschwerpunkten ist mindestens ein Projekt – vorzugsweise im Team – durchzuführen.
 
-siehe Anlage 7.8
+Siehe auch Abschnitt III (schulautonome Lehrplanbestimmungen).
 
-B. Freigegenstände und Unverbindliche Übungen
+### AUSBILDUNGSSCHWERPUNKTE
 
-siehe Anlage 7.8
+### Bildungs- und Lehraufgabe aller Ausbildungsschwerpunkte:
 
-C. Fakultatives Praktikum
+Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
-siehe Anlage 7.8
+- - aufbauend auf den Grundlagen des Stammbereiches über tiefer gehende Kenntnisse und Fertigkeiten verfügen;
 
-D. Förderunterricht
+- - Aufgaben des Managements kennen und wahrnehmen können;
 
-siehe Anlage 7.8
+- - theoretische Grundlagen selbstständig und im Team praktisch anwenden können;
+
+- - Projekte planen, durchführen, dokumentieren und in ihren Auswirkungen abschätzen und bewerten können;
+
+- - berufliche Netzwerke aufbauen, pflegen und nutzen können;
+
+- - den Grundsatz der Nachhaltigkeit berücksichtigen.
+
+### Angewandte Betriebsführung
+
+### Bildungs- und Lehraufgabe:
+
+Siehe Anlage 7.8.
+
+### Lehrstoff:
+
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
+
+Siehe Anlage 7.8.
+
+### Mode und Produktionstechniken
+
+### Bildungs- und Lehraufgabe:
+
+Siehe Anlage 7.8.
+
+### Lehrstoff:
+
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
+
+Siehe Anlage 7.8.
+
+### Modedesign und Grafik
+
+### Bildungs- und Lehraufgabe:
+
+Siehe Anlage 7.8.
+
+### Lehrstoff:
+
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
+
+Siehe Anlage 7.8.
+
+### B. Freigegenstände und unverbindliche Übungen
+
+### Bildungs- und Lehraufgabe:
+
+Siehe Anlage 7.8.
+
+### Lehrstoff:
+
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
+
+Siehe Anlage 7.8.
+
+### C. Fakultatives Praktikum
+
+### Bildungs- und Lehraufgabe:
+
+Siehe Anlage 7.8.
+
+### Lehrstoff:
+
+I. Jahrgang. II. Jahrgang und III. Jahrgang:
+
+Siehe Anlage 7.8.
+
+### D. Förderunterricht
+
+### Bildungs- und Lehraufgabe:
+
+Siehe Anlage 7.8.
+
+### Lehrstoff:
+
+I. Jahrgang, II. Jahrgang und III. Jahrgang:
+
+Siehe Anlage 7.8.
