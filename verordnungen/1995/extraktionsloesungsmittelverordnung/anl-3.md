@@ -1,12 +1,12 @@
 ### Anlage 3
 
-### Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen
+## Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen
 
 | Bezeichnung | Restgehalte im verzehrfertigen aromatisierten Lebensmittel oder Verzehrprodukt |
 
 | Diethylether | 2 mg/kg |
 
-| Hexan *) | 1 mg/kg |
+| Hexan * | 1 mg/kg |
 
 | Cyclohexan | 1 mg/kg |
 
@@ -23,6 +23,10 @@
 | Propan-1-ol | 1 mg/kg |
 
 | 1,1,1,2-Tetrafluorethan | 0,02 mg/kg |
+
+| Methanol | 1,5 mg/kg |
+
+| Propan-2-ol | 1 mg/kg |
 
 ___________
 

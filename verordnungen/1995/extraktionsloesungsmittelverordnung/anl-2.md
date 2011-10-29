@@ -1,6 +1,6 @@
 ### Anlage 2
 
-### Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen und Rückstandshöchstwerten
+## Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen und Rückstandshöchstwerten
 
 | Bezeichnung | Verwendungsbedingungen | Rückstandshöchstwerte |
 
@@ -23,6 +23,10 @@
 | Methanol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
 
 | Propan-2-ol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
+
+| Dimethylether | Herstellung von entfetteten tierischen Proteinerzeugnissen | 0,009 mg/kg im entfetteten Proteinerzeugnis |
+
+_____________________________
 
 1) Erzeugnis, das hauptsächlich aus aliphatischen gesättigten Kohlenwasserstoffen mit 6 Kohlenstoffatomen besteht, die zwischen 64 ºC und 70 ºC destillieren.
 
