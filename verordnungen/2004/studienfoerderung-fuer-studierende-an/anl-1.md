@@ -532,7 +532,7 @@
 
 | Viola | 12 |
 
-| Vioilincello | 12 |
+| Violincello | 12 |
 
 | Kontrabass | 12 |
 
@@ -563,3 +563,29 @@
 | Schlagwerk | 12 |
 
 | Gesang | 12 |
+
+### 14. Jam Music Lab – Conservatory for Jazz and Popular Music Vienna der Jam Music Lab GmbH
+
+| Hauptstudiengang | Studiendauer (in Semester) |
+
+| Gesang | 8 |
+
+| Klavier | 8 |
+
+| Gitarre | 8 |
+
+| Bass | 8 |
+
+| Schlagzeug | 8 |
+
+| Saxofon | 8 |
+
+| Trompete | 8 |
+
+| Posaune | 8 |
+
+| Violine | 8 |
+
+| Theorie/Arrangement/Komposition | 8 |
+
+| Instrumental(Gesangs)pädagogik | 8 |
