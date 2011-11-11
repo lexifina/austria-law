@@ -1,5 +1,5 @@
-### Muster A/1
+### Anlage
 
-| (§ 4, Absatz 3.) |
+## Zeugnis über die Ablegung der Prüfung für den Apothekerberuf
 
-(Anm.: Muster A/1 wird nicht dargestellt, es wird auf das BGBl. Nr. 380/1936 verwiesen.)
+(Anm.: Anlage als PDF dokumentiert)
