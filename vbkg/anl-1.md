@@ -47,3 +47,7 @@ Art. 10 – 21 der Richtlinie 89/552/EWG zur Koordinierung bestimmter Rechts- un
 ### 5.
 
 Art. 86 – 100 der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28. November 2001, S. 67, zuletzt geändert durch die Richtlinie 2004/27/EG, ABl. Nr. L 136 vom 30. April 2004, S. 34.
+
+### 6.
+
+Art 13 der Richtlinie 2002/58/EG über die Verarbeitung personenbezogener Daten und den Schutz der Privatsphäre in der elektronischen Kommunikation (Datenschutzrichtlinie für elektronische Kommunikation, ABl. Nr. L 201 vom 31.7.2002, S. 37).
