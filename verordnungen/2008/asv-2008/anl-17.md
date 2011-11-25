@@ -2,7 +2,7 @@
 
 ### Verzeichnis der österreichischen Normen und technischen Spezifikationen für die Sicherheit von Aufzügen und von Sicherheitsbauteilen für Aufzüge
 
-### (Stand: 15. März 2011)
+### (Stand: 15. November 2011)
 
 ### Vorbemerkung
 
@@ -22,11 +22,17 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 
 (CEN TC 010/ON-K 017, angenommen 2003-11-03)
 
+### ÖNORM B 1600:2011-04-01
+
+Barrierefreies Bauen – Planungsgrundlagen
+
+(K 011)
+
 ### ÖNORM B 1600:2005-05-01
 
 Barrierefreies Bauen – Planungsgrundlagen
 
-(ON-K 011)
+(ON-K 011, Harmonisierung aufgehoben 2011-11-15)
 
 ### ÖNORM B 1601:2003-12-01
 
@@ -50,7 +56,7 @@ Barrierefreie Tourismuseinrichtungen – Planungsgrundlagen
 
 Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 1: Ergänzende Bestimmungen zur ÖNORM EN 81-80
 
-(K 017)
+(ON-K 017)
 
 ### ÖNORM B 2454-1:2005-01-01
 
@@ -62,7 +68,7 @@ Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änd
 
 Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 2: Modernisierung von Aufzügen
 
-(K 017)
+(ON-K 017)
 
 ### ÖNORM B 2454-2:2005-01-01
 
@@ -94,11 +100,23 @@ Brandschutztechnische Maßnahmen bei Schachtzugängen von Aufzügen
 
 (ON-K 017)
 
+### ÖNORM B 2474: 2011-11-15
+
+Brandfallsteuerungen bei Personen- und Lastenaufzügen – Ergänzende Bestimmungen zur ÖNORM EN 81-73
+
+(ON-K 017, angenommen 2011-10-13)
+
+### ÖNORM B 8115-1:2011-06-01
+
+Schallschutz und Raumakustik im Hochbau – Teil 1: Begriffe und Einheiten
+
+(K 208)
+
 ### ÖNORM B 8115-1:2002-02-01
 
 Schallschutz und Raumakustik im Hochbau – Teil 1: Begriffe und Einheiten
 
-(ON-K 208)
+(ON-K 208, Harmonisierung aufgehoben 2011-11-15)
 
 ### ÖNORM B 8115-2:2006-12-01
 
@@ -112,23 +130,37 @@ Schallschutz und Raumakustik im Hochbau – Teil 4: Maßnahmen zur Erfüllung de
 
 (ON-K 208)
 
-### ONR CEN/TS 81-11:2009-10-15
+### ONR CEN/TS 81-11:2011-07-15
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Grundlagen und Auslegungen – Teil 11: Auslegungen zur Normenreihe EN 81 (CEN/TS 81-11.2009)
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Grundlagen und Auslegungen – Teil 11: Auslegungen zur Normenreihe EN 81 (CEN/TS 81-11:2011)
 
 (K 017)
+
+### ONR CEN/TS 81-11:2009-10-15
+
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Grundlagen und Auslegungen – Teil 11: Auslegungen zur Normenreihe EN 81 (CEN/TS 81-11:2009)
+
+(ON-K 017, Harmonisierung aufgehoben 2011-11-15)
 
 ### ÖNORM CEN/TS 81-29:2005-01-01
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüge für den Personen- und Gütertransport – Teil 29: Auslegungen zu EN 81-20 bis EN 81-28 (einschließlich EN 81-1:1998 und EN 81-2:1998)
 
-(K 017, Harmonisierung aufgehoben 2009-10-15, Nachfolgedokument ist ONR CEN/TS 81-11:2009-10-15)
+(ON-K 017, Harmonisierung aufgehoben 2009-10-15, Nachfolgedokument ist ONR CEN/TS 81-11:2009-10-15)
+
+### ONR CEN/TS 81-76:2011-09-15
+
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 76: Personenaufzüge für die Evakuierung von Personen mit Behinderungen
+
+(CEN/TS 81-76:2011)
+
+(K 017, angenommen 2011-05-14)
 
 ### ÖNORM CEN/TS 81-82:2008-09-01
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Bestehende Aufzüge – Teil 82: Erhöhung der Zugänglichkeit von bestehenden Aufzügen für Personen einschließlich Personen mit Behinderung
 
-(K 017)
+(ON-K 017)
 
 ### ONR 22000:2007-03-01
 
@@ -146,7 +178,7 @@ Sicherheit von Aufzügen – Teil 1: Maßnahmen zur Erhöhung der Sicherheit von
 
 Sicherheit von Aufzügen – Teil 3: Änderung eines Aufzuges zur Beförderung von Personen und Lasten auf einen betretbaren Aufzug ohne Personenbeförderung
 
-### (ON-K 017)
+(ON-K 017)
 
 ### ONR 200081:2003-07-01
 
@@ -164,7 +196,7 @@ Ascenseurs, escaliers mécaniques et trottoirs roulants – Méthodologie de l�
 
 ### ISO/TS 14798:2006 02 01
 
-Lifts (elevators), escalators and moving walks -- Risk assessment and reduction methodology
+Lifts (elevators), escalators and moving walks – Risk assessment and reduction methodology
 
 Ascenseurs, escaliers mécaniques et trottoirs roulants – Méthodologie de l’évaluation et de la réduction du risque
 
@@ -172,7 +204,7 @@ Ascenseurs, escaliers mécaniques et trottoirs roulants – Méthodologie de l�
 
 ### TRVB A 150:05
 
-Sicherheitsaufzüge (Aufzüge für die Feuerwehr)
+Feuerwehraufzüge, Ergänzende Bestimmungen zur EN 81-72:2003 – Feuerwehraufzüge
 
 (siehe Prüfstelle für Brandschutztechnik des österreichischen Bundesfeuerwehrverbandes GesmbH. unter http://www.pruefstelle.at/main.html)
 
