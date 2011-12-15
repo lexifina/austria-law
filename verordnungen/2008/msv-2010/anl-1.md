@@ -22,7 +22,7 @@ Bei den vorgenannten iterativen Verfahren der Risikobeurteilung und Risikominder
 
 3. Die in diesem Anhang aufgeführten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen sind bindend. Es kann jedoch sein, dass die damit gesetzten Ziele aufgrund des Stands der Technik nicht erreicht werden können. In diesem Fall muss die Maschine so weit wie möglich auf diese Ziele hin konstruiert und gebaut werden.
 
-4. Dieser Anhang ist in mehrere Teile gegliedert. Der erste Teil hat einen allgemeinen Anwendungsbereich und gilt für alle Arten von Maschinen. Die weiteren Teile beziehen sich auf bestimmte spezifische Gefährdungen. Dieser Anhang ist jedoch stets in seiner Gesamtheit durchzusehen, damit die Gewissheit besteht, dass alle jeweils relevanten grundlegenden Anforderungen erfüllt werden. Bei der Konstruktion einer Maschine sind in Abhängigkeit von den Ergebnissen der Risikobeurteilung gemäß Nummer 1 der vorliegenden allgemeinen Grundsätze die Anforderungen des allgemeinen Teils und die Anforderungen eines oder mehrerer der anderen Teile zu berücksichtigen.
+4. Dieser Anhang ist in mehrere Teile gegliedert. Der erste Teil hat einen allgemeinen Anwendungsbereich und gilt für alle Arten von Maschinen. Die weiteren Teile beziehen sich auf bestimmte spezifische Gefährdungen. Dieser Anhang ist jedoch stets in seiner Gesamtheit durchzusehen, um sicher zu gehen, dass alle jeweils relevanten grundlegenden Anforderungen erfüllt werden. Bei der Konstruktion einer Maschine sind in Abhängigkeit von den Ergebnissen der Risikobeurteilung gemäß Nummer 1 dieser Allgemeinen Grundsätze die Anforderungen des allgemeinen Teils und die Anforderungen eines oder mehrerer der anderen Teile zu berücksichtigen. Die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen hinsichtlich des Schutzes der Umwelt sind nur auf die in Nummer 2.4 genannten Maschinen anwendbar.
 
 ### 1. GRUNDLEGENDE SICHERHEITS- UND GESUNDHEITSSCHUTZANFORDERUNGEN
 
@@ -52,17 +52,17 @@ Im Sinne dieses Anhangs bezeichnet der Ausdruck
 
 1.1.2. Grundsätze für die Integration der Sicherheit
 
-- a) Die Maschine ist so zu konstruieren und zu bauen, dass sie ihrer Funktion gerecht wird und unter den vorgesehenen Bedingungen – aber auch unter Berücksichtigung einer vernünftigerweise vorhersehbaren Fehlanwendung der Maschine - Betrieb, Einrichten und Wartung erfolgen kann, ohne dass Personen einer Gefährdung ausgesetzt sind.
+- a) Die Maschine ist so zu konstruieren und zu bauen, dass sie ihrer Funktion gerecht wird und unter den vorgesehenen Bedingungen – aber auch unter Berücksichtigung einer vernünftigerweise vorhersehbaren Fehlanwendung der Maschine – Betrieb, Einrichten und Wartung erfolgen kann, ohne dass Personen einer Gefährdung ausgesetzt sind.
 
 Die getroffenen Maßnahmen müssen darauf abzielen, Risiken während der voraussichtlichen Lebensdauer der Maschine zu beseitigen, einschließlich der Zeit, in der die Maschine transportiert, montiert, demontiert, außer Betrieb gesetzt und entsorgt wird.
 
 - b) Bei der Wahl der angemessensten Lösungen muss der Hersteller oder sein Bevollmächtigter folgende Grundsätze anwenden, und zwar in der angegebenen Reihenfolge:
 
-- - Beseitigung oder Minimierung der Risiken so weit wie möglich (Integration der Sicherheit in Konstruktion und Bau der Maschine);
+- – Beseitigung oder Minimierung der Risiken so weit wie möglich (Integration der Sicherheit in Konstruktion und Bau der Maschine);
 
-- - Ergreifen der notwendigen Schutzmaßnahmen gegen Risiken, die sich nicht beseitigen lassen;
+- – Ergreifen der notwendigen Schutzmaßnahmen gegen Risiken, die sich nicht beseitigen lassen;
 
-- - Unterrichtung der Benutzer über die Restrisiken aufgrund der nicht vollständigen Wirksamkeit der getroffenen Schutzmaßnahmen; Hinweis auf eine eventuell erforderliche spezielle Ausbildung oder Einarbeitung und persönliche Schutzausrüstung.
+- – Unterrichtung der Benutzer über die Restrisiken aufgrund der nicht vollständigen Wirksamkeit der getroffenen Schutzmaßnahmen; Hinweis auf eine eventuell erforderliche spezielle Ausbildung oder Einarbeitung und persönliche Schutzausrüstung.
 
 - c) Bei der Konstruktion und beim Bau der Maschine sowie bei der Ausarbeitung der Betriebsanleitung muss der Hersteller oder sein Bevollmächtigter nicht nur die bestimmungsgemäße Verwendung der Maschine, sondern auch jede vernünftigerweise vorhersehbare Fehlanwendung der Maschine in Betracht ziehen.
 
@@ -314,13 +314,13 @@ Kann aufgrund der Form oder der vorgesehenen Installation der Maschine keine aus
 
 Die verschiedenen Teile der Maschine und ihre Verbindungen untereinander müssen den bei der Verwendung der Maschine auftretenden Belastungen standhalten.
 
-Die verwendeten Materialien müssen - entsprechend der vom Hersteller oder seinem Bevollmächtigten vorgesehenen Arbeitsumgebung der Maschine - eine geeignete Festigkeit und Beständigkeit insbesondere in Bezug auf Ermüdung, Alterung, Korrosion und Verschleiß aufweisen.
+Die verwendeten Materialien müssen – entsprechend der vom Hersteller oder seinem Bevollmächtigten vorgesehenen Arbeitsumgebung der Maschine – eine geeignete Festigkeit und Beständigkeit insbesondere in Bezug auf Ermüdung, Alterung, Korrosion und Verschleiß aufweisen.
 
 In der Betriebsanleitung ist anzugeben, welche Inspektionen und Wartungsarbeiten in welchen Abständen aus Sicherheitsgründen durchzuführen sind. Erforderlichenfalls ist anzugeben, welche Teile dem Verschleiß unterliegen und nach welchen Kriterien sie auszutauschen sind.
 
 Wenn trotz der ergriffenen Maßnahmen das Risiko des Berstens oder des Bruchs von Teilen weiter besteht, müssen die betreffenden Teile so montiert, angeordnet und/oder gesichert sein, dass Bruchstücke zurückgehalten werden und keine Gefährdungssituationen entstehen.
 
-Starre oder elastische Leitungen, die Fluide - insbesondere unter hohem Druck - führen, müssen den vorgesehenen inneren und äußeren Belastungen standhalten; sie müssen sicher befestigt und/oder geschützt sein, so dass ein Bruch kein Risiko darstellt.
+Starre oder elastische Leitungen, die Fluide – insbesondere unter hohem Druck – führen, müssen den vorgesehenen inneren und äußeren Belastungen standhalten; sie müssen sicher befestigt und/oder geschützt sein, so dass ein Bruch kein Risiko darstellt.
 
 Bei automatischer Zuführung des Werkstücks zum Werkzeug müssen folgende Bedingungen erfüllt sein, um Risiken für Personen zu vermeiden:
 
@@ -606,7 +606,7 @@ Wenn Sicherheit und Gesundheit der gefährdeten Personen durch Funktionsstörung
 
 Ist die Maschine mit Warneinrichtungen ausgestattet, so müssen deren Signale eindeutig zu verstehen und leicht wahrnehmbar sein. Das Bedienungspersonal muss über Möglichkeiten verfügen, um die ständige Funktionsbereitschaft dieser Warneinrichtungen zu überprüfen.
 
-Die Vorschriften der speziellen Gemeinschaftsrichtlinien über Sicherheitsfarben und -zeichen sind anzuwenden.
+Die Vorschriften der speziellen Gemeinschaftsrichtlinien über Sicherheitsfarben und zeichen sind anzuwenden.
 
 1.7.2. Warnung vor Restrisiken
 
@@ -700,11 +700,11 @@ Jede Betriebsanleitung muss erforderlichenfalls folgende Mindestangaben enthalte
 
 - u) folgende Angaben zur Luftschallemission der Maschine:
 
-  - - der A-bewertete Emissionsschalldruckpegel an den Arbeitsplätzen, sofern er 70 dB(A) übersteigt; ist dieser Pegel kleiner oder gleich 70 dB(A), so ist dies anzugeben;
+- – der A-bewertete Emissionsschalldruckpegel an den Arbeitsplätzen, sofern er 70 dB(A) übersteigt; ist dieser Pegel kleiner oder gleich 70 dB(A), so ist dies anzugeben;
 
-  - - der Höchstwert des momentanen C-bewerteten Emissionsschalldruckpegels an den Arbeitsplätzen, sofern er 63 Pa (130 dB bezogen auf 20 µPa) übersteigt;
+- – der Höchstwert des momentanen C-bewerteten Emissionsschalldruckpegels an den Arbeitsplätzen, sofern er 63 Pa (130 dB bezogen auf 20 µPa) übersteigt;
 
-  - - der A-bewertete Schallleistungspegel der Maschine, wenn der A-bewertete Emissionsschalldruckpegel an den Arbeitsplätzen 80 dB(A) übersteigt.
+- – der A-bewertete Schallleistungspegel der Maschine, wenn der A-bewertete Emissionsschalldruckpegel an den Arbeitsplätzen 80 dB(A) übersteigt.
 
 Diese Werte müssen entweder an der betreffenden Maschine tatsächlich gemessen oder durch Messung an einer technisch vergleichbaren, für die geplante Fertigung repräsentativen Maschine ermittelt worden sein.
 
@@ -724,7 +724,7 @@ Verkaufsprospekte, in denen die Maschine beschrieben wird, dürfen in Bezug auf 
 
 2. ZUSÄTZLICHE GRUNDLEGENDE SICHERHEITS- UND GESUNDHEITSSCHUTZANFORDERUNGEN AN BESTIMMTE MASCHINENGATTUNGEN
 
-Nahrungsmittelmaschinen, Maschinen für kosmetische oder pharmazeutische Erzeugnisse, handgehaltene und/oder handgeführte Maschinen, tragbare Befestigungsgeräte und andere Schussgeräte sowie Maschinen zur Bearbeitung von Holz und von Werkstoffen mit ähnlichen physikalischen Eigenschaften müssen alle in diesem Kapitel genannten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen erfüllen (siehe Allgemeine Grundsätze, Nummer 4).
+Nahrungsmittelmaschinen, Maschinen für kosmetische oder pharmazeutische Erzeugnisse, handgehaltene und/oder handgeführte Maschinen, tragbare Befestigungsgeräte und andere Schussgeräte sowie Maschinen zur Bearbeitung von Holz und von Werkstoffen mit ähnlichen physikalischen Eigenschaften sowie Maschinen zur Ausbringung von Pestiziden müssen alle in diesem Kapitel genannten grundlegenden Sicherheits-und Gesundheitsschutzanforderungen erfüllen (siehe Allgemeine Grundsätze, Nummer 4).
 
 2.1. NAHRUNGSMITTELMASCHINEN UND MASCHINEN FÜR KOSMETISCHE ODER PHARMAZEUTISCHE ERZEUGNISSE
 
@@ -738,11 +738,11 @@ Folgende Anforderungen sind zu beachten:
 
 - b) Alle mit Lebensmitteln, kosmetischen oder pharmazeutischen Erzeugnissen in Berührung kommenden Flächen mit Ausnahme der Flächen von Einwegteilen müssen
 
-  - - glatt sein und dürfen keine Erhöhungen und Vertiefungen aufweisen, an denen organische Stoffe zurückbleiben können; das Gleiche gilt für Verbindungsstellen zwischen Flächen,
+- – glatt sein und dürfen keine Erhöhungen und Vertiefungen aufweisen, an denen organische Stoffe zurückbleiben können; das Gleiche gilt für Verbindungsstellen zwischen Flächen,
 
-  - - so gestaltet und gefertigt sein, dass Vorsprünge, Kanten und Aussparungen an Bauteilen auf ein Minimum reduziert werden,
+- – so gestaltet und gefertigt sein, dass Vorsprünge, Kanten und Aussparungen an Bauteilen auf ein Minimum reduziert werden,
 
-  - - leicht zu reinigen und zu desinfizieren sein, erforderlichenfalls nach Abnehmen leicht demontierbarer Teile; die Innenflächen müssen Ausrundungen mit ausreichendem Radius aufweisen, damit sie vollständig gereinigt werden können.
+- – leicht zu reinigen und zu desinfizieren sein, erforderlichenfalls nach Abnehmen leicht demontierbarer Teile; die Innenflächen müssen Ausrundungen mit ausreichendem Radius aufweisen, damit sie vollständig gereinigt werden können.
 
 - c) Von Lebensmitteln, kosmetischen und pharmazeutischen Erzeugnissen sowie von Reinigungs-, Desinfektions- und Spülmitteln stammende Flüssigkeiten, Gase und Aerosole müssen vollständig aus der Maschine abgeleitet werden können (möglichst in Reinigungsstellung).
 
@@ -752,7 +752,7 @@ Folgende Anforderungen sind zu beachten:
 
 2.1.2. Betriebsanleitung
 
-In der Betriebsanleitung für Nahrungsmittelmaschinen und für Maschinen zur Verwendung mit kosmetischen oder pharmazeutischen Erzeugnissen müssen die empfohlenen Reinigungs-, Desinfektions- und Spülmittel und -verfahren angegeben werden, und zwar nicht nur für die leicht zugänglichen Bereiche, sondern auch für Bereiche, zu denen ein Zugang unmöglich oder nicht ratsam ist.
+In der Betriebsanleitung für Nahrungsmittelmaschinen und für Maschinen zur Verwendung mit kosmetischen oder pharmazeutischen Erzeugnissen müssen die empfohlenen Reinigungs-, Desinfektions- und Spülmittel und verfahren angegeben werden, und zwar nicht nur für die leicht zugänglichen Bereiche, sondern auch für Bereiche, zu denen ein Zugang unmöglich oder nicht ratsam ist.
 
 2.2. HANDGEHALTENE UND/ODER HANDGEFÜHRTE TRAGBARE MASCHINEN
 
@@ -824,6 +824,94 @@ Maschinen zur Bearbeitung von Holz und von Werkstoffen mit ähnlichen physikalis
 
 - d) Ist das Werkzeug in eine nicht vollautomatisch arbeitende Maschine eingebaut, so ist diese Maschine so zu konstruieren und zu bauen, dass das Risiko von Verletzungen ausgeschaltet oder verringert wird.
 
+### 2.4. MASCHINEN ZUR AUSBRINGUNG VON PESTIZIDEN
+
+### 2.4.1. Begriffsbestimmung
+
+‚Maschinen zur Ausbringung von Pestiziden‘: Maschinen, die speziell zur Ausbringung von Pflanzenschutzmitteln im Sinne des Artikels 2 Absatz 1 der Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln (ABl. L 309 vom 24. 11. 2009, S. 1) bestimmt sind.
+
+### 2.4.2. Allgemeines
+
+Der Hersteller einer Maschine zur Ausbringung von Pestiziden oder sein Bevollmächtigter hat sicher zu stellen, dass im Einklang mit dem Verfahren der Risikobeurteilung und Risikominderung gemäß den Allgemeinen Grundsätzen Nummer 1 eine Beurteilung der Risiken einer unbeabsichtigten Exposition der Umwelt gegenüber Pestiziden vorgenommen wird.
+
+Maschinen zur Ausbringung von Pestiziden sind unter Berücksichtigung der Ergebnisse der in Absatz 1 genannten Risikobeurteilung so zu konstruieren und zu bauen, dass sie ohne unbeabsichtigte Exposition der Umwelt gegenüber Pestiziden betrieben, eingerichtet und gewartet werden können.
+
+Undichtigkeiten sind stets zu verhüten.
+
+### 2.4.3. Bedienung und Überwachung
+
+Es muss möglich sein, die Ausbringung der Pestizide von den Bedienungsplätzen aus einfach und präzise zu steuern, zu überwachen und sofort abzubrechen.
+
+### 2.4.4. Füllung und Entleerung
+
+Die Maschine ist so zu konstruieren und zu bauen, dass das präzise Füllen mit der erforderlichen Pestizidmenge erleichtert und das einfache und vollständige Entleeren gewährleistet wird und dabei das Verschütten von Pestiziden vermieden und die Kontamination der Entnahmestellen für Wasser verhindert wird.
+
+### 2.4.5. Ausbringung von Pestiziden
+
+2.4.5.1. Ausbringungsrate
+
+Die Maschine muss mit Vorrichtungen zur einfachen, präzisen und zuverlässigen Einstellung der Ausbringungsrate ausgestattet sein.
+
+2.4.5.2. Verteilung, Anlagerung und Abdrift von Pestiziden
+
+Die Maschine ist so zu konstruieren und zu bauen, dass sichergestellt ist, dass das Pestizid auf den Zielflächen angelagert wird, unbeabsichtigte Freisetzungen auf anderen Flächen möglichst gering gehalten werden und die Abdrift von Pestiziden in die Umgebung vermieden wird. Wo dies angemessen ist, muss eine gleichmäßige Verteilung und homogene Anlagerung des Pestizids sichergestellt sein.
+
+2.4.5.3. Prüfungen
+
+Um festzustellen, ob die entsprechenden Teile der Maschine die unter 2.4.5.1 und 2.4.5.2 genannten Anforderungen erfüllen, hat der Hersteller oder sein Bevollmächtigter für jeden Maschinentyp die entsprechenden Prüfungen durchzuführen oder durchführen zu lassen.
+
+2.4.5.4. Unbeabsichtigte Freisetzungen während und nach der Abschaltung
+
+Die Maschine ist so zu konstruieren und zu bauen, dass unbeabsichtigte Freisetzungen von Pestiziden während und nach der Abschaltung der Ausbringungsfunktion vermieden werden.
+
+### 2.4.6. Wartung
+
+2.4.6.1. Reinigung
+
+Die Maschine ist so zu konstruieren und zu bauen, dass sie einfach und gründlich gereinigt werden kann, ohne dass dabei die Umwelt kontaminiert wird.
+
+2.4.6.2. Instandhaltung
+
+Die Maschine ist so zu konstruieren und zu bauen, dass der Austausch verschlissener Teile ungehindert möglich ist, ohne dass dabei die Umwelt kontaminiert wird.
+
+### 2.4.7. Kontrollen
+
+Es muss möglich sein, die erforderlichen Messinstrumente einfach an die Maschine anzuschließen, um das ordnungsgemäße Funktionieren der Maschine zu überprüfen.
+
+### 2.4.8. Kennzeichnung von Düsen, Sieben und Filtern
+
+Düsen, Siebe und Filter sind so zu kennzeichnen, dass ihr Typ und ihre Größe klar erkennbar sind.
+
+### 2.4.9. Angabe des verwendeten Pestizids
+
+Wo dies angemessen ist, muss die Maschine mit einer besonderen Vorrichtung versehen sein, an der das Bedienungspersonal die Bezeichnung des verwendeten Pestizids anbringen kann.
+
+### 2.4.10. Betriebsanleitung
+
+Die Betriebsanleitung muss folgende Angaben enthalten:
+
+- a) die Vorkehrungen, die beim Mischen, Einfüllen, Anwenden, Entleeren, Reinigen, Warten und Transport zu treffen sind, um die Kontamination der Umwelt zu vermeiden;
+
+- b) ausführliche Bedingungen für die Verwendung in den verschiedenen vorgesehenen Betriebsumgebungen, einschließlich der dazugehörigen notwendigen Vorbereitung und Einstellung, durch die die Anlagerung des Pestizids auf den Zielflächen bei gleichzeitiger Minimierung der unbeabsichtigten Freisetzungen auf anderen Flächen, die Verhinderung der Abdrift in die Umgebung und, wo dies angemessen ist, die gleichmäßige Verteilung und homogene Anlagerung des Pestizids sichergestellt wird;
+
+- c) die Bandbreite der Typen und Größen der Düsen, Siebe und Filter, mit denen die Maschine betrieben werden kann;
+
+- d) in Bezug auf Verschleißteile, die Auswirkungen auf den ordnungsgemäßen Betrieb der Maschine haben, wie Düsen, Siebe und Filter, Angaben dazu, in welchen Abständen sie zu überprüfen sind, und die Kriterien und das Verfahren für ihren Austausch;
+
+- e) Spezifikation der Kalibrierung, täglichen Wartung, Vorbereitung für das Überwintern und anderer Überprüfungen, die zur Gewährleistung des ordnungsgemäßen Funktionierens der Maschine erforderlich sind;
+
+- f) Arten von Pestiziden, die Fehlfunktionen der Maschine hervorrufen können;
+
+- g) einen Hinweis darauf, dass das Bedienungspersonal stets die Bezeichnung des gerade verwendeten Pestizids in der unter Nummer 2.4.9. genannten besonderen Vorrichtung aktualisieren sollte;
+
+- h) Anschluss und Verwendung von Spezialausrüstungen und Zubehörteilen und die Vorkehrungen, die zu treffen sind;
+
+- i) einen Hinweis darauf, dass die Maschine nationalen Vorschriften für eine regelmäßige Überprüfung durch bezeichnete Stellen, wie in der Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden (ABl. L 309 vom 24. 11. 2009, S. 71) vorgesehen, unterliegen kann;
+
+- j) die Merkmale der Maschine, die zur Gewährleistung ihres ordnungsgemäßen Betriebs überprüft werden müssen;
+
+- k) eine Anleitung für den Anschluss der erforderlichen Messinstrumente.
+
 3. ZUSÄTZLICHE GRUNDLEGENDE SICHERHEITS- UND GESUNDHEITSSCHUTZANFORDERUNGEN ZUR AUSSCHALTUNG DER GEFÄHRDUNGEN, DIE VON DER BEWEGLICHKEIT VON MASCHINEN AUSGEHEN
 
 Maschinen, von denen aufgrund ihrer Beweglichkeit Gefährdungen ausgehen, müssen alle in diesem Kapitel genannten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen erfüllen (siehe Allgemeine Grundsätze, Nummer 4).
@@ -834,9 +922,9 @@ Maschinen, von denen aufgrund ihrer Beweglichkeit Gefährdungen ausgehen, müsse
 
 - a) Eine „Maschine, von der aufgrund ihrer Beweglichkeit Gefährdungen ausgehen“, ist:
 
-- - eine Maschine, die bei der Arbeit entweder beweglich sein muss oder kontinuierlich oder halbkontinuierlich zu aufeinander folgenden festen Arbeitsstellen verfahren werden muss, oder
+- – eine Maschine, die bei der Arbeit entweder beweglich sein muss oder kontinuierlich oder halbkontinuierlich zu aufeinander folgenden festen Arbeitsstellen verfahren werden muss, oder
 
-- - eine Maschine, die während der Arbeit nicht verfahren wird, die aber mit Einrichtungen ausgestattet werden kann, mit denen sie sich leichter an eine andere Stelle bewegen lässt.
+- – eine Maschine, die während der Arbeit nicht verfahren wird, die aber mit Einrichtungen ausgestattet werden kann, mit denen sie sich leichter an eine andere Stelle bewegen lässt.
 
 - b) Ein „Fahrer“ ist eine Bedienungsperson, die mit dem Verfahren einer Maschine betraut ist. Der Fahrer kann auf der Maschine aufsitzen, sie zu Fuß begleiten oder fernsteuern.
 
@@ -852,7 +940,7 @@ Sofern dies das Risiko nicht erhöht und es die Abmessungen zulassen, ist der Fa
 
 3.2.2. Sitze
 
-Besteht das Risiko, dass das Bedienungspersonal oder andere auf der Maschine beförderte Personen beim Überrollen oder Umkippen der Maschine - insbesondere bei Maschinen, die mit dem in den Nummern 3.4.3 oder 3.4.4 genannten Schutzaufbau ausgerüstet sind - zwischen Teilen der Maschine und dem Boden eingequetscht werden können, so müssen die Sitze so konstruiert oder mit einer Rückhaltevorrichtung ausgestattet sein, dass die Personen auf ihrem Sitz gehalten werden, ohne dass die notwendigen Bedienungsbewegungen behindert oder von der Sitzaufhängung hervorgerufene Bewegungen eingeschränkt werden. Rückhaltevorrichtungen dürfen nicht eingebaut werden, wenn sich dadurch das Risiko erhöht.
+Besteht das Risiko, dass das Bedienungspersonal oder andere auf der Maschine beförderte Personen beim Überrollen oder Umkippen der Maschine – insbesondere bei Maschinen, die mit dem in den Nummern 3.4.3 oder 3.4.4 genannten Schutzaufbau ausgerüstet sind – zwischen Teilen der Maschine und dem Boden eingequetscht werden können, so müssen die Sitze so konstruiert oder mit einer Rückhaltevorrichtung ausgestattet sein, dass die Personen auf ihrem Sitz gehalten werden, ohne dass die notwendigen Bedienungsbewegungen behindert oder von der Sitzaufhängung hervorgerufene Bewegungen eingeschränkt werden. Rückhaltevorrichtungen dürfen nicht eingebaut werden, wenn sich dadurch das Risiko erhöht.
 
 3.2.3. Plätze für andere Personen
 
@@ -876,7 +964,7 @@ Eine ferngesteuerte Maschine muss so konstruiert und gebaut sein, dass sie nur a
 
 Der Fahrer muss vom Fahrerplatz aus alle für den Betrieb der Maschine erforderlichen Stellteile betätigen können; ausgenommen sind Funktionen, die nur über an anderer Stelle befindliche Stellteile sicher ausgeführt werden können. Zu diesen Funktionen gehören insbesondere diejenigen, für die anderes Bedienungspersonal als der Fahrer zuständig ist oder für die der Fahrer seinen Fahrerplatz verlassen muss, um sie sicher steuern zu können. Gegebenenfalls vorhandene Pedale müssen so gestaltet, ausgeführt und angeordnet sein, dass sie vom Fahrer mit möglichst geringem Fehlbedienungsrisiko sicher betätigt werden können; sie müssen eine rutschhemmende Oberfläche haben und leicht zu reinigen sein.
 
-Kann die Betätigung von Stellteilen Gefährdungen, insbesondere gefährliche Bewegungen verursachen, so müssen diese Stellteile - ausgenommen solche mit mehreren vorgegebenen Stellungen - in die Neutralstellung zurückkehren, sobald die Bedienungsperson sie loslässt.
+Kann die Betätigung von Stellteilen Gefährdungen, insbesondere gefährliche Bewegungen verursachen, so müssen diese Stellteile – ausgenommen solche mit mehreren vorgegebenen Stellungen – in die Neutralstellung zurückkehren, sobald die Bedienungsperson sie loslässt.
 
 Bei Maschinen auf Rädern muss die Lenkung so konstruiert und ausgeführt sein, dass plötzliche Ausschläge des Lenkrades oder des Lenkhebels infolge von Stößen auf die gelenkten Räder gedämpft werden.
 
@@ -986,7 +1074,7 @@ Befinden sich in der Nähe der abnehmbaren Gelenkwelle Zugänge zu den Arbeitspl
 
 3.5.1. Batterien
 
-Das Batteriefach muss so konstruiert und ausgeführt sein, dass ein Verspritzen von Elektrolyt auf das Bedienungspersonal - selbst bei Überrollen oder Umkippen - verhindert und eine Ansammlung von Dämpfen an den Bedienungsplätzen vermieden wird.
+Das Batteriefach muss so konstruiert und ausgeführt sein, dass ein Verspritzen von Elektrolyt auf das Bedienungspersonal – selbst bei Überrollen oder Umkippen – verhindert und eine Ansammlung von Dämpfen an den Bedienungsplätzen vermieden wird.
 
 Die Maschine muss so konstruiert und gebaut sein, dass die Batterie mit Hilfe einer dafür vorgesehenen und leicht zugänglichen Vorrichtung abgeklemmt werden kann.
 
@@ -1128,7 +1216,7 @@ Ferner gilt Folgendes:
 
 - b) Werden Ketten aus verschweißten Gliedern verwendet, so müssen die Kettenglieder kurz sein. Der Betriebskoeffizient von Ketten muss so gewählt werden, dass er ein angemessenes Sicherheitsniveau gewährleistet; er hat in der Regel den Wert 4.
 
-- c) Der Betriebskoeffizient von Textilfaserseilen oder -gurten ist abhängig von Werkstoff, Fertigungsverfahren, Abmessungen und Verwendungszweck. Er muss so gewählt werden, dass er ein angemessenes Sicherheitsniveau gewährleistet; er hat in der Regel den Wert 7, sofern die verwendeten Werkstoffe von nachweislich sehr guter Qualität sind und das Fertigungsverfahren den vorgesehenen Einsatzbedingungen entspricht. Andernfalls ist der Betriebskoeffizient in der Regel höher zu wählen, wenn ein vergleichbares Sicherheitsniveau gewährleistet sein soll. Textilfaserseile oder -gurte dürfen außer an den Enden bzw. bei Endlosschlingen an den Ringschlussteilen keine Knoten, Spleiße oder Verbindungsstellen aufweisen.
+- c) Der Betriebskoeffizient von Textilfaserseilen oder gurten ist abhängig von Werkstoff, Fertigungsverfahren, Abmessungen und Verwendungszweck. Er muss so gewählt werden, dass er ein angemessenes Sicherheitsniveau gewährleistet; er hat in der Regel den Wert 7, sofern die verwendeten Werkstoffe von nachweislich sehr guter Qualität sind und das Fertigungsverfahren den vorgesehenen Einsatzbedingungen entspricht. Andernfalls ist der Betriebskoeffizient in der Regel höher zu wählen, wenn ein vergleichbares Sicherheitsniveau gewährleistet sein soll. Textilfaserseile oder gurte dürfen außer an den Enden bzw. bei Endlosschlingen an den Ringschlussteilen keine Knoten, Spleiße oder Verbindungsstellen aufweisen.
 
 - d) Der Betriebskoeffizient sämtlicher Metallteile eines Anschlagmittels oder der mit einem Anschlagmittel verwendeten Metallteile wird so gewählt, dass er ein angemessenes Sicherheitsniveau gewährleistet; er hat in der Regel den Wert 4.
 
@@ -1224,13 +1312,13 @@ Diese Erklärung muss mindestens folgende Angaben enthalten:
 
 - b) die Beschreibung der Kette, des Seils oder des Gurtes mit folgenden Angaben:
 
-- - Nennabmessungen,
+- – Nennabmessungen,
 
-- - Aufbau,
+- – Aufbau,
 
-- - Werkstoff und
+- – Werkstoff und
 
-- - eventuelle metallurgische Sonderbehandlung;
+- – eventuelle metallurgische Sonderbehandlung;
 
 - c) Angabe der verwendeten Prüfmethode;
 
@@ -1250,7 +1338,7 @@ Lassen sich die erforderlichen Angaben nicht auf dem Lastaufnahmemittel selbst a
 
 Auf der Maschine muss durch eine Kennzeichnung an gut sichtbarer Stelle die maximale Tragfähigkeit angegeben werden. Diese Angabe muss gut leserlich und dauerhaft in nicht verschlüsselter Form angebracht sein.
 
-Wenn die maximale Tragfähigkeit vom jeweiligen Betriebszustand der Maschine abhängig ist, muss jeder Bedienungsplatz mit einem Tragfähigkeitsschild versehen sein, auf dem die zulässigen Tragfähigkeiten für die einzelnen Betriebszustände - vorzugsweise in Form von Diagrammen oder von Tragfähigkeitstabellen – angegeben sind.
+Wenn die maximale Tragfähigkeit vom jeweiligen Betriebszustand der Maschine abhängig ist, muss jeder Bedienungsplatz mit einem Tragfähigkeitsschild versehen sein, auf dem die zulässigen Tragfähigkeiten für die einzelnen Betriebszustände – vorzugsweise in Form von Diagrammen oder von Tragfähigkeitstabellen – angegeben sind.
 
 Maschinen, die nur zum Heben von Lasten bestimmt sind und mit einem Lastträger ausgerüstet sind, der auch von Personen betreten werden kann, müssen einen deutlichen und dauerhaft angebrachten Hinweis auf das Verbot der Personenbeförderung tragen. Dieser Hinweis muss an allen Stellen sichtbar sein, an denen ein Zugang möglich ist.
 
@@ -1274,11 +1362,11 @@ Jeder Maschine zum Heben von Lasten muss eine Betriebsanleitung beiliegen, die f
 
 - a) technische Kenndaten der Maschine, insbesondere Folgendes:
 
-- - maximale Tragfähigkeit und gegebenenfalls eine Wiedergabe des in Nummer 4.3.3 Absatz 2 genannten Tragfähigkeitsschilds oder der dort genannten Tragfähigkeitstabelle,
+- – maximale Tragfähigkeit und gegebenenfalls eine Wiedergabe des in Nummer 4.3.3 Absatz 2 genannten Tragfähigkeitsschilds oder der dort genannten Tragfähigkeitstabelle,
 
-- - Belastung an den Auflagern oder Verankerungen und gegebenenfalls Kenndaten der Laufbahnen,
+- – Belastung an den Auflagern oder Verankerungen und gegebenenfalls Kenndaten der Laufbahnen,
 
-- - gegebenenfalls Angaben über Ballastmassen und die Mittel zu ihrer Anbringung;
+- – gegebenenfalls Angaben über Ballastmassen und die Mittel zu ihrer Anbringung;
 
 - b) Inhalt des Wartungsheftes, falls ein solches nicht mitgeliefert wird;
 
@@ -1378,7 +1466,7 @@ Der Anhaltevorgang darf ungeachtet der Belastungsbedingungen keine für die bef�
 
 6.4.2. Befehlseinrichtungen an den Haltestellen
 
-Die Befehlseinrichtungen an den Haltestellen - ausgenommen die für die Verwendung in Notfällen bestimmten Befehlseinrichtungen - dürfen keine Bewegung des Lastträgers einleiten, wenn
+Die Befehlseinrichtungen an den Haltestellen – ausgenommen die für die Verwendung in Notfällen bestimmten Befehlseinrichtungen – dürfen keine Bewegung des Lastträgers einleiten, wenn
 
 - - die Stellteile im Lastträger zu diesem Zeitpunkt gerade betätigt werden,
 
