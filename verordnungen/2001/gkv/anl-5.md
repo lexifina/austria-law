@@ -1,10 +1,8 @@
-### ANHANG V/2003
+### Anhang V/2011
 
-| HARTHOLZ-LISTE |
+| LISTE VON HÖLZERN, DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN |
 
-| (gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
-
-### Harthölzer sind insbesondere:
+| (Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
 
 Afrikanisches Mahagony (Khaya)
 
