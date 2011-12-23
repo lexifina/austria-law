@@ -31,5 +31,3 @@ für die Güter:
 - - Art - Bruttogewicht
 
 - - Ein- und Ausladeort
-
-- - Herkunfts- und Bestimmungsland
