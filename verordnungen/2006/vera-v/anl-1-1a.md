@@ -2,7 +2,7 @@
 
 ## Vermögensausweis
 
-## Unkonsolidiert
+## unkonsolidiert
 
 ## gemäß § 1 Abs. 1 VERA-V
 

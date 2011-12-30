@@ -1,4 +1,4 @@
-### Anlage B3d und C3d
+### Anlage B3d/C3d
 
 ## Risikoausweis konsolidiert
 
@@ -6,4 +6,4 @@
 
 ## gemäß § 9 Abs. 1 Z 4 VERA-V
 
-(Anm.: Anlage B3d und C3d als PDF dokumentiert)
+(Anm.: Anlage B3d/C3d als PDF dokumentiert)
