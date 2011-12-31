@@ -8,7 +8,7 @@
 
 - 2. Die Vergütungspolitik steht mit der Geschäftsstrategie, den Zielen, Werten und langfristigen Interessen des Kreditinstitutes in Einklang und beinhaltet Vorkehrungen zur Vermeidung von Interessenkonflikten.
 
-- 3. Der Aufsichtsrat oder ein sonst nach Gesetz oder Satzung zuständiges Aufsichtsorgan des Kreditinstitutes genehmigt die allgemeinen Grundsätze der Vergütungspolitik, überprüft sie regelmäßig und ist für ihre Umsetzung verantwortlich. Bei Kreditinstituten, bei denen gemäß § 39c (Anm.: wurde vom Parlament nicht beschlossen) ein Vergütungsausschuss eingerichtet ist, können diese Aufgaben vom Vergütungsausschuss wahrgenommen werden.
+- 3. Der Aufsichtsrat oder ein sonst nach Gesetz oder Satzung zuständiges Aufsichtsorgan des Kreditinstitutes genehmigt die allgemeinen Grundsätze der Vergütungspolitik, überprüft sie regelmäßig und ist für ihre Umsetzung verantwortlich. Bei Kreditinstituten, bei denen gemäß § 39c ein Vergütungsausschuss eingerichtet ist, können diese Aufgaben vom Vergütungsausschuss wahrgenommen werden.
 
 - 4. Im Rahmen einer zentralen und unabhängigen internen Überprüfung wird mindestens einmal jährlich festgestellt, ob die Vergütungspraxis gemäß der vom Aufsichtsrat oder von einem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan festgelegten Vergütungspolitik umgesetzt wurde.
 
@@ -56,4 +56,4 @@ Die genannten Instrumente unterliegen einer geeigneten Zurückstellungspolitik, 
 
   - d) Variable Vergütungen werden nicht durch Instrumente oder Verfahren gezahlt, die eine Umgehung der Anforderungen dieses Bundesgesetzes ermöglichen.
 
-- 13. Die genannten Grundsätze werden von den Kreditinstituten auf der Ebene des Mutterunternehmens, der Tochterunternehmen und Zweigstellen auch in Offshore-Finanzzentren angewandt.
+- 13. Die genannten Grundsätze werden von den Kreditinstituten auf Ebene der Gruppe, des Mutterunternehmens, der Tochterunternehmen und Zweigstellen auch in Offshore-Finanzzentren angewandt; im Fall von Tochterunternehmen mit Sitz in einem Mitgliedstaat sind die Vorschriften des betreffenden Mitgliedstaates maßgeblich.
