@@ -248,21 +248,15 @@
 
 | ALTLAST ST15: Alte Gemeindedeponie Frohnleiten |
 
-| Bezirk: | Graz-Umgebung |
-
-| Gemeinde: | Frohnleiten |
-
-| Katastralgemeinde: | Laas (63013) |
-
-| Grundstücksnummern: | 2/1, 2/4, .5, 8, 9, 10, 11, 18/1, 18/2, 19/1, 19/2, 19/3, 19/4, 19/5, 19/6, 20, 23, 24 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Frohnleiten Laas (63013) 11/1, 11/2 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 6.12.1994 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 27.8.1998 |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 
 | ALTLAST ST16: Schwellenimprägnierung Stainach |
 
@@ -302,21 +296,15 @@
 
 | ALTLAST ST18: Putzerei Scherf |
 
-| Bezirk: | Graz-Umgebung |
-
-| Gemeinde: | Frohnleiten |
-
-| Katastralgemeinde: | Frohnleiten (63004) |
-
-| Grundstücksnummern: | .46 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Frohnleiten Frohnleiten (63004) .46 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 13.2.1998 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 
 | ALTLAST ST19: Gerbereideponie Schmidt |
 
@@ -356,21 +344,15 @@
 
 | ALTLAST ST21: Putzerei Hlatky |
 
-| Bezirk: | Judenburg |
-
-| Gemeinde: | Judenburg |
-
-| Katastralgemeinde: | Judenburg (65013) |
-
-| Grundstücksnummern: | .58/1, .949 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Judenburg Judenburg Judenburg (65013) .58/1, .949 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 26.3.2001 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 
 | ALTLAST ST22: Ventrex |
 

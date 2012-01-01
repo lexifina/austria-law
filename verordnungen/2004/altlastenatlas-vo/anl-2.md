@@ -456,13 +456,7 @@
 
 | ALTLAST K26: Holzimprägnierung Leitgeb |
 
-| Bezirk: | Völkermarkt |
-
-| Gemeinde: | Eberndorf |
-
-| Katastralgemeinde: | Kühnsdorf (76108) |
-
-| Grundstücksnummern: | .327, .328, 627, 628/2, 629/1, 629/3-4, 630, 631, 1195, 1196 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Völkermarkt Eberndorf Kühnsdorf (76108) .327, 624/1, 627, 628/2, 629/4, 629/5, 630, 631 |
 
 | Art der Altlast: | Altstandort |
 
@@ -471,6 +465,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.9.2007 |
+
+| *) Mit der Verordnung BGBl. II Nr. 442/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .328, 629/3, 1195 und 1196 wurden gestrichen, die Grundstücksnummern 624/1 und 629/5 wurden ergänzt. |
 
 | ALTLAST K27: Katz Klumpp |
 

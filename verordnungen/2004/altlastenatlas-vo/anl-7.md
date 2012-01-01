@@ -144,9 +144,9 @@
 
 | Datum der Altlastausweisung: | 24.2.1997 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.5.1997 |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 
 | ALTLAST T13: Deponie Kleinsöll-Unterholzen |
 

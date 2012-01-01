@@ -184,21 +184,15 @@
 
 | ALTLAST N11: Mülldeponie St. Valentin VA 01 |
 
-| Bezirk: | Amstetten |
-
-| Gemeinde: | Sankt Valentin |
-
-| Katastralgemeinde: | Rems (3128) |
-
-| Grundstücksnummern: | 671 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Amstetten Sankt Valentin Rems (03128) 671 |
 
 | Art der Altlast: | Altablagerung |
 
-| Datum der Altlastausweisung: | 13.5.1991 |
+| Datum der Altlastausweisung: | 13.05.1991 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| Datum der Prioritätenklassifizierung: | 1.01.2012 |
 
 | ALTLAST N12: Kapellerfeld |
 

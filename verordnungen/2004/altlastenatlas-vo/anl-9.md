@@ -307,3 +307,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.9.2007 |
+
+| ALTLAST W26: Frachtenbahnhof Praterstern – Bereich Werkstätte |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/54, 1502/3 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.10.2011 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.0.2012 |
