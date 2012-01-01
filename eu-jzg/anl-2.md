@@ -2,4 +2,4 @@
 
 ## EUROPÄISCHER HAFTBEFEHL
 
-(Anm.: Anhang II ist als PDF dokumentiert.)
+(Anm.: Anhang II und die Änderung BGBl. I Nr. 134/2011 sind als PDF dokumentiert.)
