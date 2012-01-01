@@ -1,12 +1,12 @@
 ### Anlage 2
 
-### Dem Amateurfunkdienst gemäß § 11 zugewiesene Frequenzbereiche
+## Dem Amateurfunkdienst gemäß § 11 zugewiesene Frequenzbereiche
 
 | zugelassene |
 
 | Bereich | Status | Bewilligungs-klasse | Leistungs-stufe | Bemerkungen, Einschränkungen |
 
-| 135,7 - 137,8 kHz | S | 1 | A | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) max.ERP 1W |
+| 135,7 – 137,8 kHz | S | 1 | A | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) max.ERP 1W |
 
 | 1810 – 1830 kHz | S | 1, 4 | A | nur Sendearten Morsetelegraphie (A1A) Fernschreibtelegraphie (A1B) |
 
@@ -44,27 +44,27 @@
 
 | 4 | A |
 
-| 50 - 52 MHz | S | 1 | A |
+| 50 – 52 MHz | S | 1 | A |
 
 | 144 – 146 MHz | Pex | 1 | A,B,C,D | SAT |
 
 | 3, 4 | A |
 
-| 430 - 439,1 MHz | P | 1 | A,B | ISM-Bereich |
+| 430 – 439,1 MHz | P | 1 | A,B | ISM-Bereich |
 
-| 3, 4 | A | 433,05 - 434,79 MHz; SAT: 435 - 438 MHz; Weitere Bestimmungen: siehe Fußnoten 2 und 3 |
+| 3, 4 | A | 433,05 – 434,79 MHz; SAT: 435 – 438 MHz; Weitere Bestimmungen: siehe Fußnoten 2 und 3 |
 
 | 439,1 – 440 MHz | S | 1, 3, 4 | nur Empfangsbetrieb |
 
-| 1,240 - 1,300 GHz | S | 1 | A,B | SAT: 1,260-1,270 GHz (Erde-Weltraum) |
+| 1,240 – 1,300 GHz | S | 1 | A,B | SAT: 1,260-1,270 GHz (Erde-Weltraum) |
 
-| 2,304 - 2,310 GHz | S | 1 | A |
+| 2,304 – 2,310 GHz | S | 1 | A |
 
-| 2,320 - 2,322 GHz | S | 1 | A |
+| 2,320 – 2,322 GHz | S | 1 | A |
 
-| 2,400 - 2,450 GHz | S | 1 | A | ISM-Bereich SAT |
+| 2,400 – 2,450 GHz | S | 1 | A | ISM-Bereich SAT |
 
-| 5,650 - 5,850 GHz | S | 1 | A | ISM-Bereich 5,725-5,875 GHz; SAT: 5,650-5,670 GHz (Erde-Weltraum) SAT: 5,830-5,850 GHz (Weltraum-Erde) |
+| 5,650 – 5,850 GHz | S | 1 | A | ISM-Bereich 5,725-5,875 GHz; SAT: 5,650-5,670 GHz (Erde-Weltraum) SAT: 5,830-5,850 GHz (Weltraum-Erde) |
 
 | 10,368-10,370 GHz | S | 1 | A | max.EIRP 40 dBW |
 
@@ -92,13 +92,11 @@
 
 | 248,000-250,000 GHz | P | 1 | A | SAT |
 
-Auf Frequenzen über 275,00 GHZ können auf sekundärer Basis durch Inhaber einer Bewilligung der Klasse1 Aussendungen durchgeführt werden.
+– Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
 
-- Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
+– Fußnote 2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig,wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
 
-- Fußnote 2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig,wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
-
-- Fußnote 3) Im Frequenzbereich 430-439,1 MHz ist der Betrieb von Amateurfunkstellen mit den Leistungsstufen C und D für den Erde-Mond-Erde- und den Meteorscatter-Betrieb für Inhaber von Amateurfunkbewilligungen der Bewilligungsklasse 1 unter den nachfolgenden Bedingungen zulässig:
+– Fußnote 3) Im Frequenzbereich 430-439,1 MHz ist der Betrieb von Amateurfunkstellen mit den Leistungsstufen C und D für den Erde-Mond-Erde- und den Meteorscatter-Betrieb für Inhaber von Amateurfunkbewilligungen der Bewilligungsklasse 1 unter den nachfolgenden Bedingungen zulässig:
 
 Zulässige technische Merkmale:
 
