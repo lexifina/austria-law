@@ -1310,7 +1310,11 @@ Unaufschiebbare Arbeiten, die zur Erfüllung der sanitätspolizeilichen Vorschri
 
 Die Schädlingsbekämpfung (Desinfektion), soweit sich diese Arbeiten während des regelmäßigen Arbeitsablaufes des Auftraggeberbetriebes oder einer öffentlichen Stelle nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen und infolge ihres Umfanges nicht bis spätestens Samstag 15 Uhr abgeschlossen werden können.
 
-- 10. Ärzte für Allgemeinmedizin, Zahnärzte und Dentisten Alle Tätigkeiten in der Ordination bzw. Betriebsstätte, die zur Aufrechterhaltung von im Rahmen der gesetzlichen Interessenvertretungen für dringende Fälle organisierten Wochenend- und Feiertagsbereitschaftsdiensten unbedingt erforderlich sind, durch Arbeitnehmer gemäß § 22 Abs. 2 und 3 des Ärztegesetzes 1984, BGBl. Nr. 373, bzw. §§ 8 und 9 des Dentistengesetzes, BGBl. Nr. 90/1949.
+- 10. Ärzte für Allgemeinmedizin, Zahnärzte und Dentisten Alle Tätigkeiten in der Ordination bzw. Betriebsstätte, die zur Aufrechterhaltung von im Rahmen der gesetzlichen Interessenvertretungen für dringende Fälle organisierten Wochenend- und Feiertagsbereitschaftsdiensten unbedingt erforderlich sind, durch Arbeitnehmer gemäß § 49 Abs. 2 und 3 des Ärztegesetzes 1998, BGBl. I Nr. 169, bzw. § 24 Abs. 2 und 3 des Zahnärztegesetzes, BGBl. I Nr. 126/2005.
+
+- 10a. Gruppenpraxen von Ärzten, Zahnärzten und Dentisten im Sinne des § 52a des Ärztegesetzes 1998 bzw. des § 26 des Zahnärztegesetzes
+
+Alle Tätigkeiten in Ordinationen bzw. Betriebsstätten und von diesen ausgehenden Tätigkeiten, die zur Aufrechterhaltung des Betriebs unbedingt erforderlich sind.
 
 - 11. Aufbereitung von Medizinprodukten für den Operationsbereich Anlieferung in die Betriebsräumlichkeiten, Warenannahme, manuelle und maschinelle Reinigung, Freigabe, Kontrolle und Pflege sowie Reparaturaustausch, Packen, Chargenzusammenstellung, Sterilisieren, Freigeben, Kommissionieren und Ausliefern zu den Kunden (Instrumentenkreislauf).
 
