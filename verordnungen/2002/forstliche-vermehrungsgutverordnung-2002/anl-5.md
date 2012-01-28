@@ -1,6 +1,6 @@
 ### Anhang V
 
-### MINDESTANFORDERUNGEN FÜR DIE ZULASSUNG VON AUSGANGSMATERIAL, DAS ZUR ERZEUGUNG VON VERMEHRUNGSGUT BESTIMMT IST, DAS ALS “GEPRÜFT” ZERTIFIZIERT WERDEN SOLL
+## MINDESTANFORDERUNGEN FÜR DIE ZULASSUNG VON AUSGANGSMATERIAL, DAS ZUR ERZEUGUNG VON VERMEHRUNGSGUT BESTIMMT IST, DAS ALS „GEPRÜFT“ ZERTIFIZIERT WERDEN SOLL
 
 - 1. ANFORDERUNGEN FÜR ALLE PRÜFUNGEN
 
@@ -18,7 +18,7 @@ Die Prüfungen für die Zulassung von Ausgangsmaterial werden gemäß internatio
 
 - c) Dokumentation
 
-Über die Prüforte sind Aufzeichnungen zu führen, die Aufschluss geben über standörtliche und klimatische Bedingungen, Boden, Vornutzung, Bestandsbegründung, Bewirtschaftung und Schäden durch abiotische/biotische Faktoren; diese Aufzeichnungen sind dem Bundesamt und Forschungszentrum für Wald zur Verfügung zu stellen. Das Alter des Materials und die Ergebnisse zum Zeitpunkt der Prüfung sind beim Bundesamt und Forschungszentrum für Wald aufzuzeichnen.
+Über die Prüforte sind Aufzeichnungen zu führen, die Aufschluss geben über standörtliche und klimatische Bedingungen, Boden, Vornutzung, Bestandsbegründung, Bewirtschaftung und Schäden durch abiotische/biotische Faktoren; diese Aufzeichnungen sind dem Bundesamt für Wald zur Verfügung zu stellen. Das Alter des Materials und die Ergebnisse zum Zeitpunkt der Prüfung sind beim Bundesamt für Wald aufzuzeichnen.
 
 - d) Versuchsanstellung
 
@@ -56,7 +56,7 @@ Folgende Anforderungen sind zu erfüllen:
 
   - ii) Die geschätzte Überlegenheit des in den Verkehr zu bringenden Vermehrungsguts ist auf der Grundlage dieses genetischen Werts und des speziellen Kreuzungsplans zu ermitteln.
 
-  - iii) Bewertungsprüfungen und genetische Bewertungen sind vom Bundesamt und Forschungszentrum für Wald zuzulassen.
+  - iii) Bewertungsprüfungen und genetische Bewertungen sind vom Bundesamt für Wald zuzulassen.
 
 - d) Auswertung
 
@@ -68,17 +68,17 @@ Folgende Anforderungen sind zu erfüllen:
 
 - a) Beprobung von Vermehrungsgut
 
-  - i) Die Stichprobe des Vermehrungsguts für Vergleichsprüfungen muss wirklich repräsentativ sein für das von dem zugelassenen Ausgangsmaterial stammenden Vermehrungsgut.
+  - i) Die Stichprobe des Vermehrungsguts für Vergleichsprüfungen muss hinreichend repräsentativ sein für das von dem zugelassenen Ausgangsmaterial stammenden Vermehrungsgut.
 
   - ii) Generativ erzeugtes Vermehrungsgut für Vergleichsprüfungen muss
 
-    - - in Jahren mit üppiger Blüte und gutem Frucht-/Samenansatz geerntet worden sein; künstliche Bestäubung ist zulässig;
+    - - in Jahren mit ausreichender Blüte und gutem Frucht-/Samenansatz geerntet worden sein; künstliche Bestäubung ist zulässig;
 
     - - mit Methoden geerntet worden sein, bei denen sichergestellt ist, dass die gewonnenen Stichproben repräsentativ sind.
 
 - b) Standards
 
-  - i) Die Leistungsfähigkeit der zu Vergleichsprüfungen verwendeten Standards sollte nach Möglichkeit bereits lange genug in dem Prüfungsgebiet bekannt sein. Die Standards sollen im Prinzip für Material repräsentativ sein, das sich bei Versuchsbeginn und unter den ökologischen Bedingungen, für das es zur Zertifizierung vorgeschlagen wurde, bereits als nützlich für die Forstwirtschaft erwiesen hat. Sie sollen nach Möglichkeit aus Beständen stammen, die nach dem Kriterium des Anhangs III ausgewählt wurden, oder aber von Ausgangsmaterial, das zur Erzeugung von Ausgangsmaterial der Kategorie “geprüft” durch das Bundesamt und Forschungszentrum für Wald zugelassen wurde.
+  - i) Die Leistungsfähigkeit der zu Vergleichsprüfungen verwendeten Standards sollte nach Möglichkeit bereits lange genug in dem Prüfungsgebiet bekannt sein. Die Standards sollen im Prinzip für Material repräsentativ sein, das sich bei Versuchsbeginn und unter den ökologischen Bedingungen, für das es zur Zertifizierung vorgeschlagen wurde, bereits als nützlich für die Forstwirtschaft erwiesen hat. Sie sollen nach Möglichkeit aus Beständen stammen, die nach dem Kriterium des Anhangs III ausgewählt wurden, oder aber von Ausgangsmaterial, das zur Erzeugung von Ausgangsmaterial der Kategorie „geprüft“ durch das Bundesamt für Wald zugelassen wurde.
 
   - ii) Zur Vergleichsprüfung künstlicher Hybriden müssen nach Möglichkeit beide Eltern durch Standards vertreten sein.
 
@@ -98,4 +98,4 @@ Die frühzeitige Bewertung junger Versuchsstadien kann als Grundlage für die vo
 
 - 5. FRÜHTESTS
 
-Für die vorläufige oder die endgültige Zulassung kann das Bundesamt und Forschungszentrum für Wald Versuche in Baumschulen, Gewächshäusern und Laboratorien anerkennen, wenn nachgewiesen werden kann, dass zwischen dem gemessenen Merkmal und den Merkmalen, wie sie normalerweise in forstlichen Feldversuchen geprüft worden wären, ein enger Zusammenhang besteht. Die anderen zu prüfenden Merkmale müssen die Anforderungen von Ziffer 3 erfüllen.
+Für die vorläufige oder die endgültige Zulassung kann das Bundesamt für Wald Versuche in Baumschulen, Gewächshäusern und Laboratorien anerkennen, wenn nachgewiesen werden kann, dass zwischen dem gemessenen Merkmal und den Merkmalen, wie sie normalerweise in forstlichen Feldversuchen geprüft worden wären, ein enger Zusammenhang besteht. Die anderen zu prüfenden Merkmale müssen die Anforderungen von Ziffer 3 erfüllen.

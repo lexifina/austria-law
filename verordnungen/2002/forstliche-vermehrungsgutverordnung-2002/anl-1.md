@@ -1,6 +1,6 @@
 ### Anhang I
 
-### LISTE DER BAUMARTEN UND KÜNSTLICHEN HYBRIDEN
+## LISTE DER BAUMARTEN UND KÜNSTLICHEN HYBRIDEN
 
 | Abies alba Mill. | Pinus canariensis C. Smith |
 
@@ -22,7 +22,7 @@
 
 | Betula pubescens Ehrh. | Pinus sylvestris L. |
 
-| Carpinus betulus L. | Populus ssp. und künstliche Hybriden zwischen diesen Arten |
+| Carpinus betulus L. | Populus spp. und künstliche Hybriden zwischen diesen Arten |
 
 | Castanea sativa Mill. | Prunus avium L. |
 

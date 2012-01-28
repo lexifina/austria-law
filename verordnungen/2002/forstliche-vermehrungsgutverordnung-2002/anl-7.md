@@ -1,40 +1,40 @@
 ### Anhang VII
 
-TEIL A
+## TEIL A
 
-### Anforderungen an Partien von Früchten und Samen der in Anhang I angeführten Arten
+## Anforderungen an Partien von Früchten und Samen der in Anhang I angeführten Arten
 
 - 1. Partien von Früchten und Samen der in Anhang I angeführten Arten dürfen nur in den Verkehr gebracht werden, wenn die Partien von Früchten bzw. Samen eine Artreinheit von mindestens 99% aufweisen.
 
 - 2. Unbeschadet der Ziffer 1 ist im Falle eng verwandter, in Anhang I angeführter Arten mit Ausnahme künstlicher Hybriden die Artreinheit der Partie von Früchten oder Samen anzugeben, wenn sie weniger als 99% beträgt.
 
-TEIL B
+## TEIL B
 
-### Anforderungen an Pflanzenteile der in Anhang I angeführten Arten und künstlicher Hybriden
+## Anforderungen an Pflanzenteile der in Anhang I angeführten Arten und künstlicher Hybriden
 
-Pflanzenteile der in Anhang I angeführten Arten und künstlichen Hybriden müssen von handelsüblicher Beschaffenheit sein. Die handelsübliche Beschaffenheit wird anhand der allgemeinen Merkmale, des Gesundheitszustands und der geeigneten Größe bestimmt. Im Falle von Populus ssp. kann angegeben werden, dass die in Anhang VII Teil C angeführten Zusatzanforderungen erfüllt sind.
+Pflanzenteile der in Anhang I angeführten Arten und künstlichen Hybriden müssen von handelsüblicher Beschaffenheit sein. Die handelsübliche Beschaffenheit wird anhand der allgemeinen Merkmale, des Gesundheitszustands und der geeigneten Größe bestimmt. Im Falle von Populus spp. kann angegeben werden, dass die in Anhang VII Teil C angeführten Zusatzanforderungen erfüllt sind.
 
-TEIL C
+## TEIL C
 
-### Mindestanforderungen an die äußere Qualität von Vermehrungsgut von Populus ssp., das durch Stecklinge oder Setzstangen vermehrt wird
+## Mindestanforderungen an die äußere Qualität von Vermehrungsgut von Populus spp., das durch Steckhölzer oder Setzstangen vermehrt wird
 
-- 1. Stecklinge
+- 1. Steckhölzer
 
-- a) Stecklinge, die einen der folgenden Mängel aufweisen, gelten nicht als von handelsüblicher Beschaffenheit:
+- a) Steckhölzer, die einen der folgenden Mängel aufweisen, gelten nicht als von handelsüblicher Beschaffenheit:
 
-  - - ihr Holz ist über zwei Jahre alt;
+  - – ihr Holz ist über zwei Jahre alt;
 
-  - - sie tragen weniger als zwei gut ausgeprägte Knospen;
+  - – sie tragen weniger als zwei gut ausgeprägte Knospen;
 
-  - - sie weisen Nekrosen oder andere schaderregerbedingte Schäden auf;
+  - – sie weisen Nekrosen oder andere schaderregerbedingte Schäden auf;
 
-  - - sie zeigen Anzeichen von Dürre, Überhitzung, Fäulnis oder Welke.
+  - – sie zeigen Anzeichen von Dürre, Überhitzung, Fäulnis oder Welke.
 
-- b) Mindestabmessungen von Stecklingen
+- b) Mindestabmessungen von Steckhölzern
 
-  - - Mindestlänge: 20 cm,
+  - – Mindestlänge: 20 cm,
 
-  - - Mindestdurchmesser der Spitze EG-Klasse 1: 8 mm
+  - – Mindestdurchmesser der Spitze EG-Klasse 1: 8 mm
 
 EG-Klasse 2: 10 mm
 
@@ -42,21 +42,21 @@ EG-Klasse 2: 10 mm
 
 - a) Setzstangen, die einen der folgenden Mängel aufweisen, gelten nicht als von handelsüblicher Beschaffenheit:
 
-  - - ihr Holz ist über drei Jahre alt,
+  - – ihr Holz ist über drei Jahre alt,
 
-  - - sie tragen weniger als fünf gut ausgeprägte Knospen,
+  - – sie tragen weniger als fünf gut ausgeprägte Knospen,
 
-  - - sie weisen Nekrosen oder andere schaderregerbedingte Schäden auf,
+  - – sie weisen Nekrosen oder andere schaderregerbedingte Schäden auf,
 
-  - - sie zeigen Anzeichen von Dürre, Überhitzung, Fäulnis oder Welke,
+  - – sie zeigen Anzeichen von Dürre, Überhitzung, Fäulnis oder Welke,
 
-  - - sie weisen andere Verletzungen als Schnittwunden vom Formschnitt auf,
+  - – sie weisen andere Verletzungen als Schnittwunden vom Formschnitt auf,
 
-  - - sie umfassen mehrere Triebe,
+  - – sie umfassen mehrere Triebe,
 
-  - - sie zeigen eine zu starke Triebkrümmung.
+  - – sie zeigen eine zu starke Triebkrümmung.
 
-  - b) Größenklassen für Setzstangen
+- b) Größenklassen für Setzstangen
 
 | Klasse | Minimaler Mittendurchmesser (mm) | Mindesthöhe (m) |
 
@@ -72,15 +72,15 @@ EG-Klasse 2: 10 mm
 
 | S2 | 30 | 4,00 |
 
-TEIL D
+## TEIL D
 
-### Anforderungen an Pflanzgut der in Anhang I angeführten Arten und künstlichen Hybriden
+## Anforderungen an Pflanzgut der in Anhang I angeführten Arten und künstlichen Hybriden
 
 Das Pflanzgut muss von handelsüblicher Beschaffenheit sein. Die handelsübliche Beschaffenheit wird bestimmt anhand der allgemeinen Merkmale, des Gesundheitszustands, der Wüchsigkeit und der physiologischen Qualität.
 
-TEIL E
+## TEIL E
 
-### Anforderungen an Pflanzgut, das in Regionen mit mediterranem Klima an den Endverbraucher abgegeben werden soll
+## Anforderungen an Pflanzgut, das in Regionen mit mediterranem Klima an den Endverbraucher abgegeben werden soll
 
 Das Pflanzgut wird nur dann in Verkehr gebracht, wenn 95% jeder Partie von handelsüblicher Beschaffenheit sind.
 
