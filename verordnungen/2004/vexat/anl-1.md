@@ -1,8 +1,10 @@
 ### Anhang
 
-### Elektrische Anlagen in explosionsgefährdeten Bereichen
+### (gemäß § 15 Abs. 1)
 
-### Kabel und Leitungen
+## Elektrische Anlagen in explosionsgefährdeten Bereichen
+
+## Kabel und Leitungen
 
 ### Allgemeines
 
@@ -56,9 +58,7 @@
 
 - 18. Innerhalb von Schränken, in denen die Gefahr der Verwechslung von Kabeln und Leitungen eigensicherer und nichteigensicherer Stromkreise besteht (wenn zB ein blauer Neutralleiter vorhanden ist), müssen andere Maßnahmen getroffen werden, wie:
 
-* Verlegung der Adern in einem gemeinsamen hellblauen
-
-Kabelbaum
+* Verlegung der Adern in einem gemeinsamen hellblauen Kabelbaum
 
 * besonders sorgfältige Beschriftung
 
@@ -72,7 +72,13 @@ Kabelbaum
 
 ### Für Kabel und Leitungen eigensicherer Stromkreise gilt in Zone 0 und 20 zusätzlich:
 
-- 21. Leiter bzw. Aderleitungen von eigensicheren Stromkreisen der Zone 0 und 1 dürfen in Kabeln, Leitungen, Rohren und Leiterbündeln nicht gemeinsam geführt werden.
+### 21. Für vor dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+
+Leiter bzw. Aderleitungen von eigensicheren Stromkreisen der Zone 0 und 1 dürfen in Kabeln, Leitungen, Rohren und Leiterbündeln nicht gemeinsam geführt werden.
+
+Für nach dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+
+„Ungeschirmte Leiter bzw. ungeschirmte Aderleitungen von eigensicheren Stromkreisen der Zone 0 oder Zone 20 (eigensichere Kreise der Kategorie „ia“) dürfen in Kabeln, Leitungen, Rohren oder Leiterbündeln nicht gemeinsam mit Leitungen oder Aderleitungen der Zone 1 oder Zone 21 (eigensichere Kreise der Kategorie „ib“) geführt werden.
 
 - 22. Eigensichere Stromkreise für die Zone 0 oder 20 dürfen außerhalb von Geräten nicht mit anderen Stromkreisen galvanisch verbunden werden.
 
@@ -80,18 +86,36 @@ Kabelbaum
 
 - 24. Bei Verwendung von Leitungen in eigensicheren Stromkreisen der Zone 0 oder 20 ist die zulässige Betriebsspannung aus der größtmöglichen Leitungskapazität zu ermitteln.
 
-- 25. An Anlagenteilen der Zone 0 (wie Lagertanks für brennbare Flüssigkeiten, Destillationskolonnen in petrochemischen Fabriken, Kläranlagen usw.) sowie in Anlagenteilen der Zone 20 (wie Silos), in denen eigensichere Stromkreise in das Innere geführt werden, gilt zum Schutz gegen Eindringen von gefährlichen Überspannungen (zB Blitzschlag, Schaltüberspannungen):
+25. Für vor dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
 
-  - a. Installation einer Überspannungsschutzeinrichtung möglichst nahe an der Einführung in die Zone 0 bzw. 20.
+An Anlagenteilen der Zone 0 (wie Lagertanks für brennbare Flüssigkeiten, Destillationskolonnen, in petrochemischen Fabriken, Kläranlagen usw.) sowie in Anlagenteilen der Zone 20 (wie Silos), in denen eigensichere Stromkreise in das Innere geführt werden, gilt zum Schutz gegen Eindringen von gefährlichen Überspannungen (z. B. Blitzschlag, Schaltüberspannungen):
 
-  - b. Besonderer Schutz der eigensicheren Kreise durch Abdeckungen.
+- a) Installation einer Überspannungsschutzeinrichtung möglichst nahe an der Einführung in die Zone 0 bzw. Zone 20.
 
-  - c. Verlegung der Leitungen im Stahlpanzerrohr.
+- b) Besonderer Schutz der eigensicheren Kreise durch Abdeckungen.
+
+- c) Verlegung der Leitungen im Stahlpanzerrohr.
+
+Für nach dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+
+An Anlagenteilen der Zone 0 (z. B. Lagertanks für brennbare Flüssigkeiten, Destillationskolonnen in petrochemischen Fabriken, Kläranlagen usw.) sowie in Anlagenteilen der Zone 20 (z. B. Silos), in denen eigensichere Stromkreise in das Innere geführt werden und die Gefahr von gefährlichen Überspannungen (z. B. Blitzschlag, Schaltüberspannungen) besteht, müssen folgende Maßnahmen zum Schutz gegen Eindringen von gefährlichen Überspannungen angewendet werden:
+
+- a) Installation einer Überspannungsschutzeinrichtung möglichst nahe an der Einführung in die Zone 0 bzw. Zone 20, und
+
+- b) Verlegung der Leitungen in durchgehend verbundenen Stahlrohren. In technisch begründeten notwendigen Ausnahmefällen (z. B. zur Vermeidung von Kondensatbildung, Zonenverschleppung, Schaffung von Detonationsgebilden usw.), wo die Durchgängigkeit der Stahlrohre unterbrochen sein kann, muss ein besonderer mechanischer Schutz der eigensicheren Kreise und geeignete Schirmungsmaßnahmen zur Abwehr von gefährlichen Überspannungen angewendet werden.
+
+- c) Von der Anwendung der Maßnahme in a) kann abgewichen werden, soweit dies in Baumusterprüfbescheinigungen und/oder Sicherheitsanweisungen des Herstellers/der Herstellerin des eigensicheren Gerätes angegeben wird.
 
 ### Für Kabel und Leitungen nicht eigensicherer Stromkreise gilt in Zone 0 und 20 zusätzlich:
 
-- 26. Für feste Verlegung sind nur Kabel und Leitungen mit Metallmantel, Metallgeflecht aus Kupfer oder mit einem Schirm zulässig. Sie müssen zusätzlich einen flammwidrigen äußeren Mantel aus Gummi oder Kunststoff haben. Diese Kabel und Leitungen müssen ständig auf den Isolationszustand der Leiter gegen die metallenen Umhüllungen überwacht werden. Sinkt der Isolationswiderstand unter 100 Omega/V Nennspannung, so muss der betreffende Stromkreis selbsttätig und allpolig abgeschaltet werden. Einschalten darf nur möglich sein, wenn der Isolationswiderstand mindestens 100 Omega/V Nennspannung beträgt (Wiedereinschaltsperre). Der Messstromkreis der Isolationseinrichtung muss eigensicher nach Kategorie „ia“ sein. Die Funktionsfähigkeit der Isolationseinrichtung muss überprüfbar sein.
+- 26. Für feste Verlegung sind nur Kabel und Leitungen mit Metallmantel, Metallgeflecht aus Kupfer oder mit einem Schirm zulässig. Sie müssen zusätzlich einen flammwidrigen äußeren Mantel aus Gummi oder Kunststoff haben. Diese Kabel und Leitungen müssen ständig auf den Isolationszustand der Leiter gegen die metallenen Umhüllungen überwacht werden. Sinkt der Isolationswiderstand unter 100 Ω/V Nennspannung, so muss der betreffende Stromkreis selbsttätig und allpolig abgeschaltet werden. Einschalten darf nur möglich sein, wenn der Isolationswiderstand mindestens 100 Ω/V Nennspannung beträgt (Wiedereinschaltsperre). Der Messstromkreis der Isolationseinrichtung muss eigensicher nach Kategorie „ia“ sein. Die Funktionsfähigkeit der Isolationseinrichtung muss überprüfbar sein.
 
 - 27. Im Kurzschlussfall muss der betreffende Stromkreis innerhalb von 0,25 s abgeschaltet sein.
 
 - 28. Abzweige und Verbindungen sind im Zuge der Kabel- und Leitungsführung nicht zulässig.
+
+### Verbindungen durch Gießharzmuffen und Schrumpfschläuche:
+
+29. Für nach dem 1. März 2012 errichtete elektrische Anlagen gilt Folgendes:
+
+In Zone 0 und Zone 20 sind solche Verbindungen nicht erlaubt. In allen anderen Zonen dürfen zum Verbinden von Kabeln und Leitungen auch Gießharzmuffen und Schrumpfschläuche verwendet werden, wenn diese nicht mechanisch beansprucht sind.
