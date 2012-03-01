@@ -78,11 +78,7 @@
 
 ### 1.6. Hundeausbildung
 
-(1) Zur Ausbildung fremder Hunde sind nur solche Personen berechtigt, die nachweislich über die erforderlichen Kenntnisse und Fähigkeiten verfügen und die den Anforderungen des § 12 TSchG entsprechen.
-
-(2) Über die gemäß Abs. 1 erforderliche Sachkunde verfügen jedenfalls Diensthundeführer, Trainer des Österreichischen Kynologenverbandes, Trainer der Österreichischen Hundesportunion, Trainer des Österreichischen Jagdhundegebrauchsverbandes sowie Personen, die eine vergleichbare einschlägige Ausbildung und Prüfung durch eine sonstige in- oder ausländische Organisation nachweisen.
-
-(3) Eine Anforderung im Sinne des Abs. 1 liegt keinesfalls vor, wenn eine Person wegen tierquälerischen Verhaltens von einem Gericht oder einer Verwaltungsbehörde rechtskräftig verurteilt worden ist.
+(Anm.: aufgehoben durch BGBl. II Nr. 57/2012)
 
 ### 1.7. Hundesport
 
@@ -360,9 +356,9 @@ siehe 1. Tierhaltungsverordnung
 
 | Arten | Innengehege (Mindestmaße) (bis höchstens 5 Tiere, jedes weitere Tier zusätzlich 10% der Fläche) | Außengehege (Mindestmaße) (bis höchstens 5 Tiere, jedes weitere Tier zusätzlich 10% der Fläche) |
 
-| Rattenkängurus (Potoroinae) | 16 m2 | - |
+| Rattenkängurus (Potoroinae) | 16 m2 | – |
 
-| Bennettkängurus (Wallabia rufogrisea) | - | 300 m2 |
+| Bennettkängurus (Wallabia rufogrisea) | – | 300 m2 |
 
 | große Känguruarten, Riesenkängurus (Macropus) wie Bergkängurus (Macopus robustus) | 25 m2 | 500 m2 |
 
@@ -452,9 +448,9 @@ siehe 1. Tierhaltungsverordnung
 
 | großen Arten, wie Riesenhörnchen (Ratufini), pro Paar | 16 m2 | 2,5 m |
 
-| Präriehunde (Cynomys), Ziesel (Spermophilus) bis zu 5 Tiere | 40 m2 | - |
+| Präriehunde (Cynomys), Ziesel (Spermophilus) bis zu 5 Tiere | 40 m2 | – |
 
-| Murmeltiere (Marmota), bis zu 5 Tiere | 80 m2 | - |
+| Murmeltiere (Marmota), bis zu 5 Tiere | 80 m2 | – |
 
 (2) Winterharte Hörnchenarten wie Eichhörnchen, Flughörnchen und Murmeltier sowie winterschlafende Tiere wie Präriehunde und Murmeltiere dürfen ganzjährig im Außengehege gehalten werden, wenn frostfreie Schlafstellen und Nester vorhanden sind. Tropische Hörnchen wie Prevost-Hörnchen und Riesenhörnchen sind in der Winterzeit in Innenräumen zu halten. Bei tropischen Arten darf die Temperatur von 18°C nie unterschritten werden.
 
@@ -684,7 +680,7 @@ Nachtaffen.
 
 (2) Die Gehege haben folgende Maße aufzuweisen:
 
-| Arten | Gehegegröße (Mindestmaße) | Gehegehöhe*1) (Mindestmaße) |
+| Arten | Gehegegröße (Mindestmaße) | Gehegehöhe* (Mindestmaße) |
 
 | Mausmakis (Microcebus murinus), Paar oder Familiengruppe | 3 m2 | 2 m |
 
@@ -693,6 +689,8 @@ Nachtaffen.
 | Riesengalagos (Otolemur crassicaudatus) und Nachtaffen (Aotes trivirgatus), Paar oder Familiengruppe | 20 m2 | 3 m |
 
 | Fingertiere (Daubentoniidae), Paar mit Jungtier | 20 m2 | 3 m |
+
+* bei oben geschlossenen Anlagen
 
 (3) Die Temperaturen der Innenanlagen muss für nachtaktiven Primaten aus tropischen Ländern mindestens 20°C betragen. Die Luftfeuchtigkeit muss 50 bis 75% betragen. Es ist für eine Tageslichtlänge von 12 Stunden mit einem dem natürlichen Sonnenlicht entsprechenden Lichtspektrum zu sorgen.
 
@@ -706,13 +704,15 @@ Nachtaffen.
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-| Arten | Innenanlage (Mindestmaße), (Paar oder Familiengruppe) | Außenanlage (Mindestmaße), (Paar oder Familiengruppe) | Gehegehöhe*1) (Mindestmaße), |
+| Arten | Innenanlage (Mindestmaße), (Paar oder Familiengruppe) | Außenanlage (Mindestmaße), (Paar oder Familiengruppe) | Gehegehöhe*) (Mindestmaße), |
 
-| Spitzhörnchen (Scandentia) | 5 m2 | - | 2 m |
+| Spitzhörnchen (Scandentia) | 5 m2 | – | 2 m |
 
 | Arten aus der Familie der Lemurenartigen (Lemuridae) | 15 m2 | 40 m2 | 2,5 m |
 
 | Arten aus der Familie der Indriartigen (Indriidae) | 30 m2 | 60 m2 | 4 m |
+
+*) bei oben geschlossenen Anlagen
 
 (2) Für Lemurenartige und Indriartige müssen sowohl Innen- und Außenanlagen vorhanden sein. Der ganzjährige Zugang zur Außenanlage mit mindestens 2 Aus- oder Eingängen, ist zumindest tagsüber zu gewähren.
 
@@ -732,13 +732,13 @@ Beschäftigungsmaterialien und -futter sind anzubieten.
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-| Arten | Gehegegröße (Mindestmaße), (Paar oder Familiengruppe) | Gehegehöhe*1) (Mindestmaße), |
+| Arten | Gehegegröße (Mindestmaße), (Paar oder Familiengruppe) | Gehegehöhe*) (Mindestmaße), |
 
 | Zwergseidenäffchen(Callithrix pygmaea) | 4 m2 | 2 m |
 
 | alle andere Arten | 10 m2 | 2,5 m |
 
-____________________________________________________________________
+*) bei oben geschlossenen Anlagen
 
 (2) Die Temperaturen im Innengehege müssen mindestens 15°C betragen. Bei Zwergseidenäffchen sind 20°C erforderlich. Zusätzlich müssen punktuell höher temperierte Wärmeplätze mit Strahlungswärme angeboten werden. Für eine Tageslichtlänge von zwölf Stunden, mit einem dem natürlichen Sonnenlicht entsprechenden Lichtspektrum, muss gesorgt werden.
 
@@ -752,13 +752,15 @@ ____________________________________________________________________
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-| Arten | Gehegegröße (Mindestmaße), Paar oder Familiengruppe bis höchstens 5 Tiere, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe*1) (Mindestmaße), |
+| Arten | Gehegegröße (Mindestmaße), Paar oder Familiengruppe bis höchstens 5 Tiere, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe*) (Mindestmaße), |
 
 | Totenkopfäffchen (Saimiri sciureus), Springaffen (Callicebus), kleine Saki-Arten | 16 m2 | 2,5 m |
 
 | Saki-Arten (Pithecia), Uakaris (Cacajao), Kapuziner (Cebus), Brüllaffen (Alouattinae, Alouatta) | 20 m2 | 3 m |
 
 | Wollaffen (Lagothrix), Klammeraffen (Ateles) | 30 m2 | 3 m |
+
+*) bei oben geschlossenen Anlagen
 
 (2) Es sind sowohl Innen- und Außenanlagen erforderlich, jeweils mit den gleichen Mindestanforderungen an die Gehegefläche. Der ganzjährige Zugang zur Außenanlage mit mindestens 2 Aus- oder Eingängen, ist zumindest tagsüber zu gewähren.
 
@@ -908,7 +910,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (1) Die Gehege haben bis zu einer Zahl von höchstens 5 Tieren folgende Maße aufzuweisen:
 
-| Arten | Außengehege (Mindestmaße) | Innengehege (Mindestmaße) | Höhe*2) (Mindestmaße) |
+| Arten | Außengehege (Mindestmaße) | Innengehege (Mindestmaße) | Höhe*) (Mindestmaße) |
 
 | Gorillas (Gorilla gorilla) | 500 m2 | 300 m2 | 5 m |
 
@@ -917,6 +919,8 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 | Schimpansen (Pan troglodytes) | 400 m2 | 200 m2 | 6 m |
 
 | Orang Utans (Pongo pygmaeus) | 300 m2 | 150 m2 | 6 m |
+
+*) bei geschlossenen Anlagen
 
 Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
@@ -938,7 +942,7 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 - 2. Innenanlage (Mindestfläche): 30 m2
 
-- 3. Gehegehöhe (Mindestgröße - bei oben geschlossenen Anlagen): 3,5 m (Innenanlage), 5 m (Außenanlage)
+- 3. Gehegehöhe (Mindestgröße – bei oben geschlossenen Anlagen): 3,5 m (Innenanlage), 5 m (Außenanlage)
 
 (2) Es sind Innen- und Außenanlagen erforderlich. Der ganzjährige freie Zugang zur Außenanlage mit mindestens 2 Aus- oder Eingängen, ist zumindest tagsüber bei geeigneter Witterung zu gewährleisten.
 
@@ -978,7 +982,9 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 | Großer Ameisenbär (Myrmecophaga tridactyla) | 150 m2 pro Paar | 20 m2 pro Tier |
 
-| Tamandua (Tamandua tetradactyla) *3) | 16 m2 pro Tier | 16 m2 pro Tier |
+| Tamandua (Tamandua tetradactyla) *) | 16 m2 pro Tier | 16 m2 pro Tier |
+
+*) Raumhöhe bei oben geschlossenen Anlagen mindestens 2,5 m
 
 (2) Die Temperatur im Innengelände darf beim Großen Ameisenbär 15°C und beim Tamandua 18°C nicht unterschreiten. Beim Großen Ameisenbär muss zumindest tagsüber ein freier Zugang zum Außengehege ganzjährig gewährleistet sein.
 
@@ -1034,23 +1040,29 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (1) Die Mindestmaße für Außengehege gelten jeweils für ein erwachsenes Paar:
 
-| Arten | Gehegegröße (Mindestmaße) | Gehegehöhe*1) (Mindestmaße) |
+| Arten | Gehegegröße (Mindestmaße) | Gehegehöhe*) (Mindestmaße) |
 
 | Mauswiesel (Mustela nivalis) | 4 m2 | 2 m |
 
 | Hermelin (Mustela erminea) | 10 m2 | 2 m |
 
-| Iltis (Pitorius), Nerz (Lutreola) *4) | 20 m2 | 2,5 m |
+| Iltis (Pitorius), Nerz (Lutreola) **) | 20 m2 | 2,5 m |
 
 | Baummarder (Martes martes), Steinmarder (Martes fiona) | 30 m2 | 2,5 m |
 
-| Skunk (Mephitinae), Zwergotter (Amblonyx cinerea) *4) | 20 m2 | 2 m |
+| Skunk (Mephitinae), Zwergotter (Amblonyx cinerea) **) | 20 m2 | 2 m |
 
-| Honigdachs (Mellivorinae), Dachs (Melinae), Europäischer Otter (Lutra lutra) *4) | 50 m2 | 2 m |
+| Honigdachs (Mellivorinae), Dachs (Melinae), Europäischer Otter (Lutra lutra) **) | 50 m2 | 2 m |
 
 | Vielfraß (Gulo gulo) | 200 m2 | 2 m |
 
-| Riesenotter *5) (Pteronura brasiliensis) | 150 m2 | 2 m |
+| Riesenotter ***) (Pteronura brasiliensis) | 150 m2 | 2 m |
+
+*) bei oben geschlossenen Anlagen
+
+**) bei diesen Tieren ist 50% der Mindestgehegegröße für eine Wasserfläche mit einer Mindesttiefe von 0,5m vorgesehen
+
+***) für diese Tiere ist 50% der Mindestgehegegröße für eine Wasserfläche mit einer Mindesttiefe von 1m vorzusehen
 
 (2) Eine Ausnahme von der Paarhaltung sind Mauswiesel, Hermelin und Nerz. Sie sind außerhalb der Paarungszeit einzeln zu halten.
 
@@ -1062,7 +1074,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (6) Als Gehegeeinrichtung sind außer beim Riesenotter Naturboden mit Grabemöglichkeiten und mindestens zwei Schlafboxen oder –höhlen erforderlich. Die Gehegestrukturierung muss mit Kletterästen, hohlen Baumstämmen, Wurzeln, Strohballen, Steinen, Felsen und natürlicher Vegetationen erfolgen. Für alle Otterarten und auch für Nerze muss sowohl ein Land- als auch ein Wasserteil in etwa gleicher Größe vorhanden sein. Es sind langgestreckte Becken mit strukturiertem Ufer zu errichten. Für die übrige Arten sind Wasserbecken ausreichend.
 
-(7) Die Tiere sind - mit Ausnahme von Mauswiesel, Hermelin und Nerz die überwiegend getrennt gehalten werden müssen – paarweise zu halten. Beim Honigdachs, Dachs, Skunk und einigen anderen Otterarten ist die Haltung vom Familiengruppen möglich.
+(7) Die Tiere sind – mit Ausnahme von Mauswiesel, Hermelin und Nerz die überwiegend getrennt gehalten werden müssen – paarweise zu halten. Beim Honigdachs, Dachs, Skunk und einigen anderen Otterarten ist die Haltung vom Familiengruppen möglich.
 
 (8) Den Tieren sind ganze, der Art entsprechende Futtertiere wie Mäuse, Tagesküken und Fische zu füttern. Vitamin- und Mineralstoff-Zusätze sowie Obst und Gemüse müssen angeboten werden.
 
@@ -1070,11 +1082,13 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (1) Die Gehege haben pro Paar folgende Maße aufzuweisen:
 
-| Arten | Gehegegröße (Mindestmaße), (pro adultes Paar mit Jungtieren, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe *1) (Mindestmaße) |
+| Arten | Gehegegröße (Mindestmaße), (pro adultes Paar mit Jungtieren, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe *) (Mindestmaße) |
 
 | Katzenfrett (Bassariscus), Schlankbär (Bassaricyon gabbii), Wickelbär (Potos flavus) | 16 m2 | 2,5 m |
 
 | Nasenbär (Nasua), Waschbär (Procyon), Kleiner Panda (Ailurus fulgens) | 40 m2 | 3 m |
+
+*) bei oben geschlossenen Anlagen
 
 (2) Bei kälteempfindlichen Arten, wie Katzenfrett, Schlankbär, Wickelbär gilt die Gehegegröße sowohl je für das Innen- als auch für das Außengehege. Das Außengehege muss ganzjährig zugängig sein.
 
@@ -1090,7 +1104,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (1) Die Gehege haben pro Paar folgende Maße aufzuweisen:
 
-| Arten | Außengehege (Mindestmaße/pro Paar) *6) | Innengehege (Mindestmaße/pro Paar) *6) | Bemerkung |
+| Arten | Außengehege (Mindestmaße/pro Paar) *) | Innengehege (Mindestmaße/pro Paar) *) | Bemerkung |
 
 | Eisbär (Thalarctos) | 400 m2 | Überwinterungsbox 8 m2/Tier | Wasserbecken mit mittlerer Wassertiefe 2 m und Mindestgröße 60 m2 notwendig |
 
@@ -1099,6 +1113,8 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 | Großer Panda (Ailuropoda melanoleuca) | 600 m2 | 50 m2/Tier | Wasserbecken mit Wassertiefe von 1,5 m und Mindestgröße von 20 m2 notwendig |
 
 | Malaienbär (Helarctos malayanus) Lippenbär (Melursus rsinus) Brillenbär (Tremarctos ornatus) | 300 m2 | 8 m2/Tier |
+
+*) Für jedes weitere adulte Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (2) Bei Malaien-, Lippen- und Brillenbären muss die Temperatur des Innengeheges mindestens 12°C betragen.
 
@@ -1112,13 +1128,15 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-| Arten | Außengehege (Mindestmaße/pro Paar) *6) |
+| Arten | Außengehege (Mindestmaße/pro Paar) *) |
 
 | Zwergmanguste (Mungo mungo) | 10 m2 |
 
 | Musang (Paradoxurus), Mungo (Herpestes), Zebramanguste (Mungos mungo), Erdmännchen (Suricata suricatta) | 16 m2 |
 
 | Zibetkatzen (Viverrinae), Fossa (Cryptoprocta ferox), Binturong (Arctictis binturong), Ichneumon (Galerella, Ichneumia, Atilax) | 30 m2 |
+
+*) Für jedes weitere adulte Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (2) Den Tieren ist sowohl ein Innen- als auch ein Außengehege einzurichten. Die Größe des Innengeheges muss mindestens 50% des Außengeheges betragen. Der Zugang zur Außenanlage ist zumindest tagsüber ganzjährig zu gewährleisten.
 
@@ -1160,7 +1178,9 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 | Schakal- u. Wolfsartige (Canis), Füchse (Vulpes), Marderhunde (Nyctereutes) | 300 m2 |
 
-| Löffelhunde (Otocyon), Waldhunde (Speothos), Steppenfüchse (Alopex), Fennek (Fennecus zerda) | 100 m2 *7) |
+| Löffelhunde (Otocyon), Waldhunde (Speothos), Steppenfüchse (Alopex), Fennek (Fennecus zerda) | 100 m2 *) |
+
+*) Bei diesen Arten (Löffelhunde, Waldhunde, Steppenfüchse, Fennek) sind sowohl Innen- und Außenanlagen erforderlich. Innenanlagen haben einen Raumbedarf von mindestens 50% der Mindestanforderungen der Außenanlage. Ein ganzjähriger Zugang zur Außenanlage ist zumindest tagsüber zu gewährleisten. Wetterschutz-Boxen sind einzurichten.
 
 (2) Winterharte Arten dürfen ganzjährig im Freien gehalten werden. Als Deckung zum Schutz gegen Witterungsverhältnisse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze sind natürliche Deckungen und Unterstände (Wetterschutz-Boxen) einzurichten. Hunde tropischer Herkunft dürfen nach einer Eingewöhnung ganzjährig in Freigehegen gehalten werden, wenn sie Zugang zu geheizten Innenanlagen mit einer Mindesttemperatur von 18°C haben.
 
@@ -1176,7 +1196,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (1) Die Außengehege haben folgende Maße aufzuweisen:
 
-| Arten | Gehegegröße (Mindestmaße pro adultes Paar mit Jungtieren, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe *1) (Mindestmaße) |
+| Arten | Gehegegröße (Mindestmaße pro adultes Paar mit Jungtieren, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Gehegehöhe *) (Mindestmaße) |
 
 | Schwarzfußkatze (Felis nigripes), Salzkatze (Leopardus geoffroyi), Bengalkatze (Prionailurus bengalensis) | 30 m2 | 2,5 m |
 
@@ -1185,6 +1205,8 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 | Serval (Leptailurus serval), Wüstenluchs (Caracal caracal), Ozelot (Leopardus pardalis), Jaguarundi oder Wieselkatze (Herpailurus yagouaroundi), Goldkatze (Profelis) | 50 m2 | 3 m |
 
 | Luchs (Lynx) | 200 m2 | 3 m |
+
+*) bei oben geschlossenen Anlagen
 
 (2) Bei tropischen Arten müssen das Innengehege mindestens 50% der Mindestanforderungsfläche der angegebenen Gehegegröße aufweisen. Bei wenig temperaturempfindlichen Arten, wie Serval und Wüstenluchs müssen die Innengehege mindestens 30% der Mindestanforderungsfläche der angegebenen Gehegegröße aufweisen. Der Zugang zu den Außengehegen muss ganzjährig zumindest tagsüber und witterungsabhängig gewährleistet werden.
 
@@ -1200,7 +1222,7 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-| Arten | Außengehege (Mindestmaße), je Paar oder je Weibchen mit Jungen abgetrennt, +10% zusätzliche Fläche für jedes weitere adulte Tier | Innengehege (Mindestmaße), je Paar oder je Weibchen mit Jungen abgetrennt, +10% zusätzliche Fläche für jedes weitere adulte Tier | Gehegehöhe *1) (Mindestmaße) |
+| Arten | Außengehege (Mindestmaße), je Paar oder je Weibchen mit Jungen abgetrennt, +10% zusätzliche Fläche für jedes weitere adulte Tier | Innengehege (Mindestmaße), je Paar oder je Weibchen mit Jungen abgetrennt, +10% zusätzliche Fläche für jedes weitere adulte Tier | Gehegehöhe **) (Mindestmaße) |
 
 | Amur-Tiger (Panthera tigris altaica), Amur-Leopard (Panthera pardus orientalis) | 500 m2 | Wetterschutz mit Einstreu | 3,5 m |
 
@@ -1212,7 +1234,11 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen.
 
 | Nebelparder (Neofelis nebulosa) | 200 m2 | 50 m2 | 4 m |
 
-| *8) Gepard (Acinonyx jubatus) (je zwei Weibchen und ein Männchen, für Weibchen mit Jungen eigenes Gehege erforderlich) | 800 m2 | 10 m2 | 2,5 m |
+| *) Gepard (Acinonyx jubatus) (je zwei Weibchen und ein Männchen, für Weibchen mit Jungen eigenes Gehege erforderlich) | 800 m2 | 10 m2 | 2,5 m |
+
+*) Längsstreckung der Anlage.
+
+**) bei oben geschlossenen Anlagen
 
 (2) Winterharten Arten wie der Irbis, Amur-Leopard, Amur-Tiger und Puma sind wettergeschützte frostfeste Schlafboxen einzurichten. Für alle anderen Arten und Unterarten sind beheizte Innenräume mit einer Mindesttemperatur von 15°C erforderlich.
 
@@ -1404,9 +1430,11 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen. 
 
 | Arten | Außenanlage (Mindestmaße) (pro Paar, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Innenanlage (Mindestmaße) (pro Paar, jedes weitere adulte Tier zusätzlich 10% der Fläche) | Bemerkung |
 
-| Zwergflusspferd (Choeropsis liberiensis) | 200 m2 *9) | 20 m2 pro adultes Tier | Ständig zugängiges Wasserbecken: 10 m2 pro Tier, Mindesttiefe 1 m |
+| Zwergflusspferd (Choeropsis liberiensis) | 200 m2 *) | 20 m2 pro adultes Tier | Ständig zugängiges Wasserbecken: 10 m2 pro Tier, Mindesttiefe 1 m |
 
 | Flusspferd (Hippopotamus amphibius) | 500 m2 | 20 m2 pro adultes Tier | Ständig zugängiges Wasserbecken: 15 m2 pro Tier, Mindesttiefe 1,5 m |
+
+*) die Anlage muss sich für ein Paar in zumindest zwei einzelne zusammenhängende Abteilungen trennen lassen. Die Innenanlage muss eine Einzelaufstallung zulassen.
 
 (2) Bei Flusspferden ist eine ganzjährige Haltung im Außenbereich bei Wassertemperaturen über 15°C möglich. Bei Zwergflusspferden müssen sowohl Wasser- und Lufttemperatur mindestens 18°C betragen.
 
@@ -1452,11 +1480,11 @@ Für jedes weitere erwachsene Tier sind zusätzlich 10% der Fläche vorzusehen. 
 
 (1) Die Gehege haben folgende Maße aufzuweisen:
 
-_
-
-| Tiere | Außenanlage (Mindestmaße) *10) | Innenanlage (Mindestmaße) *10) | Höhe (Mindestmaße) |
+| Tiere | Außenanlage (Mindestmaße) *) | Innenanlage (Mindestmaße) *) | Höhe (Mindestmaße) |
 
 | Bis zu höchstens 5 Tiere | 1000 m2 | 30 m2 pro Tier | Innenanlage: 5,5 m Eingangstor: 3,2 m |
+
+*) Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjähriger Zugang zur Außenanlage ist zumindest tagsüber zu gewährleisten.
 
 (2) Die Temperatur im Innengehege muss mindestens 15°C betragen.
 
@@ -1506,9 +1534,11 @@ Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjä
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
-| Tiere | Außenanlage (Mindestmaße) *11) | Innenanlage (Mindestmaße) *11) |
+| Tiere | Außenanlage (Mindestmaße) *) | Innenanlage (Mindestmaße) *) |
 
 | bis zu höchstens 5 adulten Tieren | 800 m2 | 10 m2 pro Tier |
+
+*) Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 
 (2) Kalte Nässe ist zu vermeiden. Die Unterbringung muss in temperierten Innenanlagen von mindestens 10°C erfolgen.
 
@@ -1526,13 +1556,15 @@ Abtrennungen für männliche Tiere sind vorzusehen.
 
 (1) Die Gehege bis höchstens 5 erwachsene Tiere haben folgende Maße aufzuweisen:
 
-| Arten | Außenanlage (Mindestmaße) *10) | Innenanlage (Mindestmaße) *10) |
+| Arten | Außenanlage (Mindestmaße) *) | Innenanlage (Mindestmaße) *) |
 
 | für kleine Arten (wie zB die Dikdikarten [Madoquini]) | 100 m2 | 4 m2 pro Tier |
 
 | für mittelgroße Arten (wie zB Klippspringer [Oreotragus oreotragus]) | 200 m2 | 10 m2 pro Tier |
 
 | für größere Arten (wie zB Gelbrückenducker [Cephalophus sylvicultor]) | 500 m2 | 10 m2 pro Tier |
+
+*) Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjähriger Zugang zur Außenanlage ist zumindest tagsüber zu gewähren.
 
 (2) Die Temperatur der Innenanlage muss mindestens 18°C betragen.
 
@@ -1546,11 +1578,13 @@ Abtrennungen für männliche Tiere sind vorzusehen.
 
 (1) Die Gehege bis höchstens 5 Tiere haben folgende Maße aufzuweisen:
 
-| Arten | Außenanlage (Mindestmaße) *11) | Innenanlage (Mindestmaße) *11) |
+| Arten | Außenanlage (Mindestmaße) *) | Innenanlage (Mindestmaße) *) |
 
 | mittelgroße Arten, wie Ried- und Wasserböcke (Reduncinae), Impalas (Aepyceros melampus), etc. | 500 m2 | 4 m2 pro Tier |
 
 | größere Arten, wie Oryx (Orynx gazella)-, Elen (Taurotragus orynx)- und Nilgauantilopen (Boselaphus tragocamelus), etc. | 800 m2 | 5 m2 pro Tier |
+
+*) Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 
 (2) Tropische Arten brauchen im Innengehege eine Temperatur von mindestens 10°C. Winterharten Formen wie der Kropfgazelle, Hirschziegenantilope und Saiga-Antilope sind Unterstände zum Schutz gegen Witterungsverhältnisse, wie Regen, Schnee, Wind, Sonneneinstrahlung und Hitze, so einzurichten, dass bei Bedarf alle Tiere gleichzeitig Unterschlupf finden können.
 
@@ -1584,7 +1618,7 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 
 ### 7.13.9.4. Ziegenartige (Caprinae), außer Arten der Gattung Budorcas und Ovibos
 
-(1) Für Gruppen bis zu 10 erwachsene Tiere haben die Gehege eine Mindestfläche von 500 m2 aufzuweisen. Für jedes weitere erwachsene Tier ist die Grundfläche um 50 m2zu erweitern.
+(1) Für Gruppen bis zu 10 erwachsene Tiere haben die Gehege eine Mindestfläche von 500 m2 aufzuweisen. Für jedes weitere erwachsene Tier ist die Grundfläche um 50 m2 zu erweitern.
 
 (2) Unterstände zum Schutz gegen Witterungsverhältnisse wie Regen, Wind, Sonneneinstrahlung und Hitze sind einzurichten, so dass alle Tiere bei Bedarf gleichzeitig Unterschlupf finden können.
 
@@ -1605,25 +1639,3 @@ Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
 (4) Die Haltung hat in kleinen Herden mit einem erwachsenen Bullen zu erfolgen.
 
 (5) Den Tieren sind pflanzliche Nahrung in Form von Heu, Grünfutter, Kraftfutter, Obst und Gemüse und Salzlecksteine anzubieten. Laub und Zweige sind ad libitum anzubieten.
-
-______________
-
-*1) bei oben geschlossenen Anlagen
-
-*2) bei geschlossenen Anlagen
-
-*3) Raumhöhe bei oben geschlossenen Anlagen mindestens 2,5 m *4) bei diesen Tieren ist 50% der Mindestgehegegröße für eine Wasserfläche mit einer Mindesttiefe von 0,5 m vorgesehen
-
-*5) für diese Tiere ist 50% der Mindestgehegegröße für eine Wasserfläche mit einer Mindesttiefe von 1 m vorzusehen
-
-*6) Für jedes weitere adulte Tier sind zusätzlich 10% der Fläche vorzusehen.
-
-*7) Bei diesen Arten (Löffelhunde, Waldhunde, Steppenfüchse, Fennek) sind sowohl Innen- und Außenanlagen erforderlich. Innenanlagen haben einen Raumbedarf von mindestens 50% der Mindestanforderungen der Außenanlage. Ein ganzjähriger Zugang zur Außenanlage ist zumindest tagsüber zu gewährleisten. Wetterschutz-Boxen sind einzurichten.
-
-*8) Längsstreckung der Anlage.
-
-*9) die Anlage muss sich für ein Paar in zumindest zwei einzelne zusammenhängende Abteilungen trennen lassen. Die Innenanlage muss eine Einzelaufstallung zulassen.
-
-*10) Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjähriger Zugang zur Außenanlage ist zumindest tagsüber zu gewährleisten.
-
-*11) Für jedes weitere Tier sind zusätzlich 10% der Fläche vorzusehen. Ein ganzjähriger Zugang zur Außenanlage ist zu gewährleisten.
