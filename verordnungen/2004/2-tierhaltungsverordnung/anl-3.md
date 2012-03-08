@@ -12,7 +12,7 @@
 
 (3) Die Notwendigkeit eines natürlichen Lichteinfalls oder künstlicher Beleuchtung sind artgemäß zu berücksichtigen um den Tieren den Tag-Nacht-Rhythmus und die jahreszeitliche Schwankungen zwischen Kurztag und Langtag zu signalisieren. Notwendigen Ruhephasen, verbunden mit Lichtentzug und Temperaturabsenkung, im Extremfall Hibernation ist Rechnung zu tragen. Lokale Strahlungswärme ist für viele Schildkrötenarten zur Erreichung einer optimalen Körpertemperatur anzubieten.
 
-(4) Im saisonalen Hauptaktivitätszeitraum der Schildkröten muss die Tagestemperatur von Luft/ Wasser für die meisten Arten bei mindestens 23-bis 26 Grad C liegen.
+(4) Im saisonalen Hauptaktivitätszeitraum der Schildkröten muss die Tagestemperatur von Luft/ Wasser für die meisten Arten bei mindestens 23-bis 26 °C liegen.
 
 (5) Die nachfolgenden Angaben sind Mindestmaße die das Terrarium in denen die Tiere gehalten werden aufweisen muss.
 
@@ -822,7 +822,7 @@ Freilandterrarium
 
 | Temperatur: | sollte nicht für längere Zeit unter 20 °C sinken |
 
-### 1.2.24. Kinosternon subrubrum (Pennsylvania-Klappschidlkröte)
+### 1.2.24. Kinosternon subrubrum (Pennsylvania-Klappschidlkröte (Anm.: richtig: Klappschildkröte))
 
 Terrarium/Mindestmaße
 
@@ -1174,7 +1174,7 @@ Freilandterrarium
 
 | Lage: | sonnige, windgeschützte Lage; |
 
-| Einrichtung: | Schatten durch dichten Staudenbewuchs; feuchte Zonen; Versteckplätze und Rinden - oder Holzstücken |
+| Einrichtung: | Schatten durch dichten Staudenbewuchs; feuchte Zonen; Versteckplätze und Rinden – oder Holzstücken |
 
 | Bodengrund: | Mischung aus feinem Sand, Erde und Rindenmulch, der sich zum Eingraben eignet |
 
@@ -1202,7 +1202,7 @@ Gehege/Mindestmaße
 
 Innengehege
 
-| Einrichtung: | Fußbodenheizung mit Oberflächentemperaturen von 22° bis 26°C; Futterplatz auf Stein- oder Betonplatte; lokale Wärmestrahlung von oben bis 35°C; - Lampen mit Tageslichtspektrum; täglich 2 Stunden UV- Bestrahlung mit Ultra-Vita-Lux 300 W in 2 m Höhe; beheiztes Wasserbecken zum Baden mit mind. 30 cm Wasserstand und 25°c Wassertemperatur |
+| Einrichtung: | Fußbodenheizung mit Oberflächentemperaturen von 22° bis 26°C; Futterplatz auf Stein- oder Betonplatte; lokale Wärmestrahlung von oben bis 35°C; – Lampen mit Tageslichtspektrum; täglich 2 Stunden UV- Bestrahlung mit Ultra-Vita-Lux 300 W in 2 m Höhe; beheiztes Wasserbecken zum Baden mit mind. 30 cm Wasserstand und 25°c Wassertemperatur |
 
 | Bodengrund: | Sand mind. 20 cm hoch |
 
@@ -2374,7 +2374,7 @@ Terrarium/Mindestmaße
 
 Terrarium/Ausstattung
 
-| Einrichtung: | Versteckplatz; Wasserbecken zum Baden; feuchtes Moos; Lichtquelle - die auch die notwendige Wärme produziert; Zusatzheizung; Bodenheizung, Wasserbecken zum Baden. |
+| Einrichtung: | Versteckplatz; Wasserbecken zum Baden; feuchtes Moos; Lichtquelle – die auch die notwendige Wärme produziert; Zusatzheizung; Bodenheizung, Wasserbecken zum Baden. |
 
 | Bodengrund: | Torf, Erde, Moos |
 
@@ -2878,7 +2878,7 @@ Terrarium/Mindestmaße
 
 Terrarium/Ausstattung
 
-| Einrichtung: | Geräumiges Wasserbecken ; Raumstrukturen mit Wurzeln, Steinen und starken Hölzern. Licht kombiniert mit Wärmestrahlung; in Teilbereichen Bodenheizung mit Oberflächentemperaturen von 22° bis 25° C |
+| Einrichtung: | Geräumiges Wasserbecken; Raumstrukturen mit Wurzeln, Steinen und starken Hölzern. Licht kombiniert mit Wärmestrahlung; in Teilbereichen Bodenheizung mit Oberflächentemperaturen von 22° bis 25° C |
 
 | Bodengrund: | Torf, Torf-Sand-Gemisch oder Erde |
 
@@ -2908,7 +2908,7 @@ Terrarium/Ausstattung
 
 | Bodengrund: | Torf, Sand-Torf-Gemisch oder Erde |
 
-| Temperatur: | 24° bis 30° C ; im Strahlungsbereich bis 35°C |
+| Temperatur: | 24° bis 30° C; im Strahlungsbereich bis 35°C |
 
 | Beleuchtungsdauer: | 12 bis 14 Stunden |
 
@@ -2956,7 +2956,7 @@ Terrarium/Ausstattung
 
 | Bodengrund: | Torf, Sand-Torf-Gemisch oder Erde |
 
-| Temperatur: | 24° bis 30° ; im Strahlungsbereich bis 35°C |
+| Temperatur: | 24° bis 30°; im Strahlungsbereich bis 35°C |
 
 | Beleuchtungsdauer: | 12 bis 14 Stunden |
 
@@ -2978,11 +2978,11 @@ Terrarium/Mindestmaße
 
 Terrarium/Ausstattung
 
-| Einrichtung: | Raumstrukturen mit Steinen und Ästen; Leuchten mit Tageslichtspektrum und lokaler Wärmestrahler ;Trinkgefäß |
+| Einrichtung: | Raumstrukturen mit Steinen und Ästen; Leuchten mit Tageslichtspektrum und lokaler Wärmestrahler;Trinkgefäß |
 
 | Bodengrund: | Sand oder Sand-Torf-Gemisch |
 
-| Temperatur: | 22°bis 25° ; im Strahlungsbereich bis 35°C |
+| Temperatur: | 22°bis 25°; im Strahlungsbereich bis 35°C |
 
 | Beleuchtungsdauer: | 10 bis 14 Stunden |
 
@@ -3032,7 +3032,7 @@ Terrarium/Ausstattung
 
 | Bodengrund: | Sand oder Sand-Torf-Gemisch |
 
-| Temperatur: | 22° bis 28°C ; im Strahlungsbereich bis 35°C |
+| Temperatur: | 22° bis 28°C; im Strahlungsbereich bis 35°C |
 
 | Beleuchtungsdauer: | 10 bis 14 Stunden |
 
@@ -3058,7 +3058,7 @@ Terrarium/Ausstattung
 
 | Bodengrund: | Sand-Torf-Gemisch oder Torf mit Laubeinstreu |
 
-| Temperatur: | 24° bis 28°C ; im Strahlungsbereich bis 35°C |
+| Temperatur: | 24° bis 28°C; im Strahlungsbereich bis 35°C |
 
 | Beleuchtungsdauer: | 12 bis 14 Stunden |
 
@@ -3082,9 +3082,9 @@ Terrarium/Ausstattung
 
 | Einrichtung: | Wenig Raumstrukturen mit Steinen oder Rinden; Leuchten mit Tageslichtspektrum; lokale Wärmestrahlung; |
 
-| Bodengrund: | lockerer Sand , mind. 10 cm hoch |
+| Bodengrund: | lockerer Sand, mind. 10 cm hoch |
 
-| Temperatur: | 20° bis 28° C , Nachtabsenkung auf 18 ° bis 22° |
+| Temperatur: | 20° bis 28° C, Nachtabsenkung auf 18 ° bis 22° |
 
 | Beleuchtungsdauer: | 10 bis 14 Stunden |
 
@@ -3108,7 +3108,7 @@ Terrarium/Ausstattung
 
 | Einrichtung: | Raumstrukturen mit Steinen und Ästen; Leuchten mit Tageslichtspektrum und lokale Wärmestrahlung Trinkbecken; |
 
-| Bodengrund: | Sand oder Sand-Torf-Gemisch ; |
+| Bodengrund: | Sand oder Sand-Torf-Gemisch; |
 
 | Temperatur: | 24° bis 28° C |
 
@@ -3784,7 +3784,7 @@ Terrarium/Ausstattung
 
 | Bodengrund: | Sand |
 
-| Temperatur: | 24° bis 30° C ,im Strahlungsbereich bis 35°C |
+| Temperatur: | 24° bis 30° C,im Strahlungsbereich bis 35°C |
 
 | Beleuchtungsdauer: | 12 bis 14 Stunden |
 
@@ -3794,29 +3794,7 @@ Terrarium/Ausstattung
 
 Besondere Hinweise: Jungtieren müssen Klettermöglichkeiten angeboten werden
 
-### 3.2.22. Varanus niloticus (Nilwaran)
-
-Terrarium/Mindestmaße
-
-| Anzahl und Größe der Tiere | Grundfläche m² | Höhe m | zusätzliche Fläche für jedes weitere Tier m² |
-
-| 1-2 Tiere, bis 50 cm | 0,60 | 0,80 | 0,30 |
-
-| jedes adulte Tier | 2,00 | 1,50 |
-
-Terrarium/Ausstattung
-
-| Einrichtung: | Raumstrukturen mit Steinen, Wurzeln oder Hölzern; in Teilbereichen Bodenheizung mit Oberflächentemperaturen von 22° bis 25°C; Leuchten mit Tageslichtspektrum und lokale Wärmestrahlung; UV-Strahler geräumiges Badebecken |
-
-| Bodengrund: | Torf-Erde-Sand-Gemisch |
-
-| Temperatur: | 24° bis 30°,im Strahlungsbereich 35° |
-
-| Beleuchtungsdauer: | 12 bis 14 Stunden |
-
-| Luftfeuchtigkeit: | 60 bis 80 % |
-
-| Bodenfeuchtigkeit: | Boden muss stets leicht feucht sein |
+### 3.2.22. Varanus niloticus (Nilwaran) (Anm.: aufgehoben durch BGBl. II NR. 57/2012)
 
 ### 3.2.23. Varanus griseus (Wüstenwaran)
 
@@ -3860,7 +3838,7 @@ Terrarium/Ausstattung
 
 | Bodengrund: | Sand |
 
-| Temperatur: | 24° bis 30° ; im Strahlungsbereich bis 35°C |
+| Temperatur: | 24° bis 30°; im Strahlungsbereich bis 35°C |
 
 | Beleuchtungsdauer: | 12 bis 14 Stunden |
 
@@ -3874,11 +3852,11 @@ Terrarium/Ausstattung
 
 (1) Die nachfolgenden Empfehlungen gelten für die Pflege erwachsener Tiere. Sie sind sinngemäß für die Aufzucht junger Tiere anzuwenden, deren Ansprüche jedoch deutlich abweichen können.
 
-(2) Chamäleons sind für einen “Einstieg” in die Reptilienhaltung nicht geeignet.
+(2) Chamäleons sind für einen „Einstieg“ in die Reptilienhaltung nicht geeignet.
 
 (3) Für die meisten Arten sind Tagestemperaturen zwischen 20°C und 30°C erforderlich. Sehr wichtig ist für zahlreiche Chamäleon-Arten eine starke Nachtabsenkung um 5°C bis 8°C. Ruhephasen verbunden mit Lichtentzug und Temperaturabsenkung sind bei einigen Arten Voraussetzung für eine Reproduktion. Für viele Arten ist lokale Strahlungswärme erforderlich.
 
-(4) Einige Arten von Chamäleons reagieren sehr empfindlich auf die sich leicht in einem Terrarium bildende „stehende“ Luft. Dabei handelt es sich meist um ostafrikanische Hochlandarten oder um südafrikanische Arten. Sie benötigen ständig “Frischluft” und werden deshalb am günstigsten in Drahtkäfigen oder in Terrarien mit großen Lüftungsflächen gepflegt. Ausreichende Frischluft ist in einem Terrarium vorhanden, wenn etwa zwei Stunden nach Überbrausen des gesamten Terrariums die Feuchtigkeit nahezu vollständig verdunstet ist.
+(4) Einige Arten von Chamäleons reagieren sehr empfindlich auf die sich leicht in einem Terrarium bildende „stehende“ Luft. Dabei handelt es sich meist um ostafrikanische Hochlandarten oder um südafrikanische Arten. Sie benötigen ständig „Frischluft“ und werden deshalb am günstigsten in Drahtkäfigen oder in Terrarien mit großen Lüftungsflächen gepflegt. Ausreichende Frischluft ist in einem Terrarium vorhanden, wenn etwa zwei Stunden nach Überbrausen des gesamten Terrariums die Feuchtigkeit nahezu vollständig verdunstet ist.
 
 (5) Die meisten Chamäleons sind Einzelgänger. Dem muss auch bei der Pflege Rechnung getragen werden. Nur wenige Arten können dauerhaft in Paarhaltung verbleiben. Die Verträglichkeit der Tiere untereinander ist unter Aufsicht zu testen.
 
@@ -4214,7 +4192,7 @@ Terrarium/Mindestmaße
 
 | Für 1-2 Tiere | Landteil | Wasserteil |
 
-| m² | Höhe/m | m² | Tiefe/cm |
+| m² | Höhe/m | m² | Tiefe/m |
 
 | adulte Tiere | 15 m² | 1,80 | 20 m² | 1,20 |
 
@@ -4222,7 +4200,7 @@ Terrarium/Mindestmaße
 
 Terrarium/Ausstattung
 
-| Einrichtung: | Landteil mit Strukturen als Sichtschutz; Liegeflächen mit Bodenheizung für Oberflächentemperaturen von 35 °C Leuchten mit tageslichtähnlichem Spektrum ; UV-Strahler |
+| Einrichtung: | Landteil mit Strukturen als Sichtschutz; Liegeflächen mit Bodenheizung für Oberflächentemperaturen von 35 °C Leuchten mit tageslichtähnlichem Spektrum; UV-Strahler |
 
 | Bodengrund: | Sand oder Kies |
 
@@ -4240,11 +4218,11 @@ Terrarium/Mindestmaße
 
 | Größe | Landteil | Wasserteil |
 
-| m² | Höhe/m | m² | Tiefe/cm |
+| m² | Höhe/m | m² | Tiefe/m |
 
 | adulte Tiere | 15 m² | 1,80 | 20 m² | 1,20 |
 
-| jedes weitere Tiere | 5 m² | 5 m² |
+| jedes weitere Tier | 5 m² | 5 m² |
 
 Terrarium/Ausstattung
 
@@ -4264,17 +4242,17 @@ Terrarium/Mindestmaße
 
 | Größe | Landteil | Wasserteil |
 
-| m² | Höhe/m | m² | Tiefe/cm |
+| m² | Höhe/m | m² | Tiefe/m |
 
 | adulte Tiere | 12 m² | 1,50 | 15 m² | 0,80 |
 
-| jedes weitere Tiere | 3 m² | 3 m² |
+| jedes weitere Tier | 3 m² | 3 m² |
 
 Terrarium/Ausstattung
 
 | Einrichtung: | Landteil mit Raumstrukturen als Sichtschutz; Liegeflächen mit Bodenheizung für Oberflächentemperaturen von 35°C Leuchten mit tageslichtähnlichem Spektrum, UV-Strahler |
 
-| Bodengrund: | Sand oder Kies , in der Fortpflanzungszeit Laubeinstreu |
+| Bodengrund: | Sand oder Kies, in der Fortpflanzungszeit Laubeinstreu |
 
 | Temperatur: | Luft 24° bis 30° C; Wasser 24° bis 26°C |
 
@@ -4288,11 +4266,11 @@ Terrarium/Mindestmaße
 
 | Größe | Landteil | Wasserteil |
 
-| m² | Höhe/m | m² | Tiefe/cm |
+| m² | Höhe/m | m² | Tiefe/m |
 
 | adulte Tiere | 12 m² | 1,80 | 15 m² | 1,00 |
 
-| jedes weitere Tiere | 3 m² | 3 m² |
+| jedes weitere Tier | 3 m² | 3 m² |
 
 Terrarium/Ausstattung
 
