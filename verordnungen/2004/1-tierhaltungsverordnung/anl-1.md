@@ -2,29 +2,27 @@
 
 ## MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON PFERDEN UND PFERDEARTIGEN (EQUIDEN)
 
-1. BEGRIFFSBESTIMMUNGEN
+| 1. | BEGRIFFSBESTIMMUNGEN |
 
 | Pferdeartige | Esel, Maultiere und Maulesel |
 
 | Stockmaß (STM) | Größe eines Tieres gemessen vom ebenen Boden bis zur höchsten Stelle des Widerristes |
 
-2. ALLGEMEINE HALTUNGSVORSCHRIFTEN
+| 2. | ALLGEMEINE HALTUNGSVORSCHRIFTEN |
 
-2.1. GEBÄUDE UND STALLEINRICHTUNGEN
+| 2.1. | GEBÄUDE UND STALLEINRICHTUNGEN |
 
 | Die Böden müssen rutschfest sein und so gestaltet und unterhalten werden, dass die Tiere keine Verletzungen oder Schmerzen erleiden. Die Liegeflächen der Tiere müssen eingestreut, trocken und so gestaltet sein, dass alle Tiere gleichzeitig und ungehindert liegen können. Boxentrennwände müssen einen direkten Sichtkontakt mit Artgenossen ermöglichen. Bei Hengsten können Boxentrennwände geschlossen ausgeführt sein, wenn sonstiger Sichtkontakt zu anderen Pferden besteht. Die Höhe der Abtrennungen muss bei Hengsten mindestens 1,3 x STM und bei anderen Tieren mindestens 0,8 x STM betragen. |
 
-2.2. BEWEGUNGSFREIHEIT
+| 2.2. | BEWEGUNGSFREIHEIT |
 
-2.2.1. Anbindehaltung
+| 2.2.1. | Anbindehaltung |
 
-| Die Anbindehaltung ist verboten. |
+| Die Anbindehaltung ist verboten. Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, während des Deckens, bei sportlichen Anlässen und bei sonstigen Veranstaltungen zulässig. |
 
-| Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, während des Deckens, bei sportlichen Anlässen und bei sonstigen Veranstaltungen zulässig. |
+| 2.2.2. | Einzelboxenhaltung |
 
-2.2.2. Einzelboxenhaltung
-
-Für die Haltung in Einzelboxen betragen die Mindestmaße:
+| Für die Haltung in Einzelboxen betragen die Mindestmaße: |
 
 | Größe der Tiere | Boxenfläche 1 | Kürzeste Seite |
 
@@ -44,9 +42,9 @@ Für die Haltung in Einzelboxen betragen die Mindestmaße:
 
 | 1 Diese Fläche gilt auch für Stuten mit Fohlen bis zum Absetzen oder für zwei Fohlen bis zu einem Alter von einem Jahr. |
 
-2.2.3. Gruppenhaltung
+| 2.2.3. | Gruppenhaltung |
 
-Bei Gruppenhaltung betragen die Mindestmaße:
+| Bei Gruppenhaltung betragen die Mindestmaße: |
 
 | Größe der Tiere 1 | Boxenfläche für das erste und zweite Tier 2 | Boxenfläche für jedes weitere Tier 2 |
 
@@ -68,7 +66,7 @@ Bei Gruppenhaltung betragen die Mindestmaße:
 
 | Bei Gruppenhaltung müssen in ausreichendem Ausmaß Absonderungsboxen zur Verfügung stehen. |
 
-2.2.4. Auslauf
+| 2.2.4. | Auslauf |
 
 | Mehrmals wöchentlich ist eine ausreichende Bewegungsmöglichkeit wie freier Auslauf, sportliches Training oder eine vergleichbare Bewegungsmöglichkeit sicherzustellen. |
 
@@ -76,19 +74,19 @@ Bei Gruppenhaltung betragen die Mindestmaße:
 
 | Die Umzäunung von Pferdekoppeln und Pferdeausläufen ist so zu gestalten, dass spitze Winkel vermieden werden. Die Verwendung von Stacheldraht oder weitmaschigen Knotengitterzäunen ist bei Pferdekoppeln und bei Pferdeausläufen verboten. |
 
-2.3. STALLKLIMA
+| 2.3. | STALLKLIMA |
 
 | In geschlossenen Ställen müssen natürliche oder mechanische Lüftungsanlagen vorhanden sein. Diese sind dauernd entsprechend zu bedienen oder zu regeln und so zu warten, dass ihre Funktion gewährleistet ist. In geschlossenen Ställen muss für einen dauernden und ausreichenden Luftwechsel gesorgt werden, ohne dass es im Tierbereich zu schädlichen Zuglufterscheinungen kommt. |
 
-2.4. LICHT
+| 2.4. | LICHT |
 
 | Steht den Tieren kein ständiger Zugang ins Freie zur Verfügung, müssen Ställe offene oder transparente Flächen, durch die Tageslicht einfallen kann, im Ausmaß von mindestens 3% der Stallbodenfläche aufweisen. Im Tierbereich des Stalles ist über mindestens acht Stunden pro Tag eine Lichtstärke von mindestens 40 Lux zu gewährleisten. |
 
-2.5. LÄRM
+| 2.5. | LÄRM |
 
 | Der Lärmpegel ist so gering wie möglich zu halten. Dauernder oder plötzlicher Lärm ist zu vermeiden. Die Konstruktion, die Aufstellung, die Wartung und der Betrieb der Belüftungsgebläse, Fütterungsmaschinen oder anderer Maschinen sind so zu gestalten, dass sie so wenig Lärm wie möglich verursachen. |
 
-2.6. ERNÄHRUNG
+| 2.6. | ERNÄHRUNG |
 
 | Die Fütterungs- und Tränkvorrichtungen sind so zu gestalten und anzuordnen, dass die Tiere ungehindert fressen und trinken können. |
 
@@ -98,7 +96,7 @@ Bei Gruppenhaltung betragen die Mindestmaße:
 
 | Werden Tiere in Gruppenhaltung ad libitum bei ganztägiger Futtervorlage gefüttert, darf ein Tier-Fressplatz-Verhältnis von 1,5 : 1 nicht überschritten werden. |
 
-Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen:
+| Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen: |
 
 | Größe der Tiere 1 | Fressplatzbreite |
 
@@ -118,9 +116,11 @@ Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen:
 
 | 1 im Durchschnitt der Gruppe |
 
-2.7. BETREUUNG
+| 2.7. | BETREUUNG |
 
 | Bei Verwendung von Tieren als Zugtiere oder Lasttiere oder zu sonstiger Arbeit unter dem Sattel, an der Hand oder im Geschirr ist sicherzustellen, dass die Tiere ausreichende Ruhepausen haben und nicht überfordert werden. Innerhalb eines Zeitraumes von 24 Stunden ist jedenfalls eine durchgängige Ruhepause von mindestens acht Stunden zu gewähren. Bei rationierter Fütterung muss im Anschluss an die Fütterung eine Ruhepause von mindestens einer Stunde eingehalten werden. |
+
+| Werden Pferde regelmäßig mehr als sechs Stunden pro Tag zur Personenbeförderung in einem Gespann eingesetzt, sind ihnen innerhalb einer Woche an mindestens zwei nicht aufeinander folgenden Tagen Ruhetage mit freiem Auslauf zu gewähren. Weiters muss sichergestellt werden, dass das Gesamtgewicht des voll beladenen Gespannes bei ebener Strecke und glattem Untergrund das Dreifache der Summe der Körpergewichte aller vorgespannten Pferde nicht überschreitet. |
 
 | Dabei sollte die Arbeitsbelastung in einem angemessenen Verhältnis zur Leistungsfähigkeit des Tieres stehen. Kranke oder sonst beeinträchtigte Tiere dürfen zur Arbeit nicht herangezogen werden. |
 
@@ -132,7 +132,7 @@ Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen:
 
 | Das Clippen der Tasthaare (Fibrissen) um Augen, Nüstern und Maul ist verboten. |
 
-2.8. GANZJÄHRIGE HALTUNG IM FREIEN
+| 2.8. | GANZJÄHRIGE HALTUNG IM FREIEN |
 
 | Für jedes Tier muss eine überdachte, trockene und eingestreute Liegefläche mit Windschutz in einem Ausmaß zur Verfügung stehen, das allen Tieren ein gleichzeitiges ungestörtes Liegen ermöglicht. |
 
@@ -142,15 +142,15 @@ Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen:
 
 | Kranke und verletzte Tiere sind gesondert und geschützt unterzubringen. |
 
-2.9. ALMWIRTSCHAFT
+| 2.9. | ALMWIRTSCHAFT |
 
 | Sofern bei der Haltung auf Almen, Asten, Vorsäßen und dergleichen ein täglicher Weidegang erfolgt, finden die Bestimmungen hinsichtlich der Anforderungen an Ställe keine Anwendung. |
 
-2.10. 2.10. ABSATZVERANSTALTUNGEN, TIERSCHAUEN UND SPORTLICHE ANLÄSSE
+| 2.10. | ABSATZVERANSTALTUNGEN, TIERSCHAUEN UND SPORTLICHE ANLÄSSE |
 
 | Für die kurzfristige Haltung während der Dauer von Absatzveranstaltungen, Tierschauen oder sportlichen Anlässen finden die Bestimmungen hinsichtlich der Anforderungen an Ställe keine Anwendung. |
 
-2.11. EINGRIFFE
+| 2.11. | EINGRIFFE |
 
 | Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
 
@@ -160,12 +160,8 @@ Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen:
 
 | 2. Die Kennzeichnung durch Brand. |
 
-3. ÜBERGANGSBESTIMMUNGEN
+| 3. | ÜBERGANGSBESTIMMUNGEN |
 
 | Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung dürfen bis zum Ablauf des 31. Dezember 2009 nach Maßgabe der folgenden Bestimmungen weiter betrieben werden: |
 
-  - 1. Die Anbindehaltung ist jedenfalls verboten bei Tieren bis zu einem Alter von 30 Monaten, Stuten beim Abfohlen sowie Stuten mit Fohlen bei Fuß.
-
-  - 2. In Anbindung gehaltenen Tieren muss täglich freier Auslauf gewährt werden. Sportbetätigung, Training oder andere nicht freie Bewegungsmöglichkeiten gelten nicht als freier Auslauf.
-
-  - 3. Die Stände und Anbindevorrichtungen müssen dem Tier in der Längs- und Querrichtung sowie in der Vertikalen ausreichend Bewegungsfreiheit bieten, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Liegen, Fressen und Zurücktreten möglich ist.
+| 1. Die Anbindehaltung ist jedenfalls verboten bei Tieren bis zu einem Alter von 30 Monaten, Stuten beim Abfohlen sowie Stuten mit Fohlen bei Fuß. 2. In Anbindung gehaltenen Tieren muss täglich freier Auslauf gewährt werden. Sportbetätigung, Training oder andere nicht freie Bewegungsmöglichkeiten gelten nicht als freier Auslauf. 3. Die Stände und Anbindevorrichtungen müssen dem Tier in der Längs- und Querrichtung sowie in der Vertikalen ausreichend Bewegungsfreiheit bieten, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Liegen, Fressen und Zurücktreten möglich ist. |
