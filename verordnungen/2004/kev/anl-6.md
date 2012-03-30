@@ -1,63 +1,13 @@
-Anlage 6
+### Anlage 6
 
-Erhebungsbereich: Portierung
+## Erhebungsbereich: Kennzahlen zu Mitarbeitern und Investitionen im Telekomsektor
 
-____________________________________________________________________
+| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs-zeitraum | Anmerkungen / Detaillierungen |
 
-Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+| Mitarbeiter (in Ganztagskräften) | Anzahl | Vierteljährlich | Unterschieden in eigene Mitarbeiter sowie Leasingpersonal und freie Mitarbeiter |
 
-Einheit zeitraum Detaillierungen
+| Investitionen in technische Infrastruktur | Euro | Jährlich |
 
-____________________________________________________________________
+| Investitionen in Frequenzen | Euro | Jährlich |
 
-Anzahl zum Anzahl Vierteljährlich
-
-Kommunikations-
-
-dienstebetreiber
-
-portierter
-
-Teilnehmer Mobil
-
-nach Herkunfts-
-
-netzbetreiber
-
-____________________________________________________________________
-
-Anzahl zum Anzahl Vierteljährlich
-
-Kommunikations-
-
-dienstebetreiber
-
-portierter
-
-Teilnehmer Fest
-
-(geografische
-
-Nummern)– nach
-
-Herkunftsnetz-
-
-betreiber
-
-____________________________________________________________________
-
-Anzahl zum Anzahl Vierteljährlich
-
-Kommunikations-
-
-dienstebetreiber
-
-portierter
-
-Dienstenummern
-
-Herkunftsnetz-
-
-betreiber
-
-____________________________________________________________________
+| Investitionen in Vertrieb und Kundenservice (Call Center, Shops) | Euro | Jährlich |

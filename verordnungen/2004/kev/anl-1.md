@@ -1,255 +1,33 @@
-Anlage 1
+### Anlage 1
 
-Erhebungsbereich: öffentliche Sprachtelefonie an festen Standorten
+## Erhebungsbereich: öffentliche Sprachtelefonie an festen Standorten
 
-____________________________________________________________________
+| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs-zeitraum | Anmerkungen / Detaillierungen |
 
-Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+| Umsätze aus Grundentgelten für öffentliche Sprachtelephonie an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) |
 
-Einheit zeitraum Detaillierungen
+| Umsätze aus Entgelten für die Errichtung von Teilnehmeranschlüssen zum öffentlichen Telefonnetz an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) |
 
-____________________________________________________________________
+| Anzahl der Anschlüsse für den Zugang zum öffentlichen Telefonnetz an festen Standorten | Anzahl | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und nach Teilnehmeranschlussart (POTS, ISDN, Multi-ISDN, VoB, Funk/drahtlose Anschlussleitung) |
 
-Umsätze aus Euro Vierteljährlich Unterschieden
+| Umsätze aus Verbindungsentgelten für Gespräche über das öffentliche Telefonnetz an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und nach Gesprächsdistanz (Inland Festnetz, Inland Mobilnetz, Ausland, Diensterufnummern und Auskunftsdienste) |
 
-Grundentgelten für nach Kundengruppe
+| Gesprächsdauer (technische Minuten) von Gesprächen über das öffentliche Telefonnetz an festen Standorten | Minuten | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und nach Gesprächsdistanz (Inland Festnetz, Inland Mobilnetz, Ausland, Diensterufnummern und Auskunftsdienste) |
 
-öffentliche (Privatkunden/
+| Anzahl der Preselected Anschlüsse | Anzahl | Vierteljährlich |
 
-Sprachtelefonie an Nicht-
+| Anzahl der Call by Call Kunden | Anzahl | Vierteljährlich |
 
-festen Standorten Privatkunden)
+| Anzahl öffentlicher Sprechstellen | Anzahl | Vierteljährlich | Unterschieden nach Münze und Karte |
 
-____________________________________________________________________
+| Umsätze aus Originierung | Euro | Vierteljährlich |
 
-Umsätze aus Euro Vierteljährlich Unterschieden
+| Gesprächsdauer (Verkehrswerte) aus Originierung | Minuten | Vierteljährlich |
 
-Entgelten für die nach Kundengruppe
+| Umsätze aus Terminierung | Euro | Vierteljährlich |
 
-Errichtung von (Privatkunden/
+| Gesprächsdauer (Verkehrswerte) aus Terminierung | Minuten | Vierteljährlich |
 
-Teilnehmeran- Nicht-
+| Umsätze aus (ungebündelten) Transitdiensten im festen öffentlichen Telefonnetz | Euro | Vierteljährlich |
 
-schlüssen zum Privatkunden)
-
-öffentlichen
-
-Telefonnetz an
-
-festen Standorten
-
-____________________________________________________________________
-
-Anzahl der Anzahl Vierteljährlich Unterschieden
-
-Anschlüsse für den nach Kundengruppe
-
-Zugang zum (Privatkunden/
-
-öffentlichen Nicht-
-
-Telefonnetz an Privatkunden) und
-
-festen Standorten nach Teilnehmer-
-
-anschlussart
-
-(POTS, ISDN,
-
-Multi-ISDN)
-
-____________________________________________________________________
-
-Anzahl genutzter Anzahl Vierteljährlich
-
-geografischer
-
-Rufnummern
-
-____________________________________________________________________
-
-Umsätze aus Euro Vierteljährlich Unterschieden
-
-Verbindungs- nach Kundengruppe
-
-entgelten für (Privatkunden/
-
-Gespräche über Nicht-
-
-das öffentliche Privatkunden) und
-
-Telefonnetz an nach
-
-festen Standorten Gesprächsdistanz
-
-(Lokal, Inland,
-
-(Österreich),
-
-Mobil, Ausland,
-
-Diensterufnummern
-
-und
-
-Auskunftsdienste,
-
-Dial-up)
-
-____________________________________________________________________
-
-Gesprächsdauer Minuten Vierteljährlich Unterschieden
-
-(technische nach Kundengruppe
-
-Minuten) von (Privatkunden/
-
-Gesprächen über Nicht-
-
-das öffentliche Privatkunden) und
-
-Telefonnetz an nach
-
-festen Standorten Gesprächsdistanz
-
-(Lokal, Inland,
-
-(Österreich),
-
-Mobil, Ausland,
-
-Diensterufnummern
-
-und
-
-Auskunftsdienste,
-
-Dial-up)
-
-____________________________________________________________________
-
-Anzahl der Anzahl Vierteljährlich
-
-Preselected
-
-Anschlüsse
-
-____________________________________________________________________
-
-Anzahl der Call Anzahl Vierteljährlich
-
-by Call Kunden
-
-____________________________________________________________________
-
-Anzahl Anzahl Vierteljährlich Unterschieden
-
-öffentlicher nach Münze und
-
-Sprechstellen Karte
-
-____________________________________________________________________
-
-Umsätze aus Euro Vierteljährlich Unterschieden in
-
-Originierung lokale bzw.
-
-ungebündelte
-
-Originierung und
-
-Bündelprodukt
-
-Originierung
-
-(inklusive
-
-Transit)
-
-____________________________________________________________________
-
-Gesprächsdauer Minuten Vierteljährlich Unterschieden in
-
-(Verkehrswerte) lokale bzw.
-
-aus Originierung ungebündelte
-
-Originierung und
-
-Bündelprodukt
-
-Originierung
-
-(inklusive
-
-Transit)
-
-____________________________________________________________________
-
-Umsätze aus Euro Vierteljährlich Unterschieden in
-
-Terminierung lokale bzw.
-
-ungebündelte
-
-Terminierung und
-
-Bündelprodukt
-
-Terminierung
-
-(inklusive
-
-Transit)
-
-____________________________________________________________________
-
-Gesprächsdauer Minuten Vierteljährlich Unterschieden in
-
-(Verkehrswerte) lokale bzw.
-
-aus Terminierung ungebündelte
-
-Terminierung und
-
-Bündelprodukt
-
-Terminierung
-
-(inklusive
-
-Transit)
-
-____________________________________________________________________
-
-Umsätze aus Euro Vierteljährlich
-
-(ungebündelten)
-
-Transitdiensten im
-
-festen
-
-öffentlichen
-
-Telefonnetz
-
-____________________________________________________________________
-
-Gesprächsdauer Minuten Vierteljährlich
-
-(Verkehrswerte)
-
-aus
-
-(ungebündelten)
-
-Transitdiensten
-
-im festen
-
-öffentlichen
-
-Telefonnetz
-
-____________________________________________________________________
+| Gesprächsdauer (Verkehrswerte) aus (ungebündelten) Transitdiensten im festen öffentlichen Telefonnetz | Minuten | Vierteljährlich |

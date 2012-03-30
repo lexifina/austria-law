@@ -1,71 +1,7 @@
-Anlage 5
+### Anlage 5
 
-Erhebungsbereich: Entbündelung
+## Erhebungsbereich: Portierung
 
-____________________________________________________________________
+| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs-zeitraum | Anmerkungen / Detaillierungen |
 
-Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
-
-Einheit zeitraum Detaillierungen
-
-____________________________________________________________________
-
-Umsätze Euro Vierteljährlich
-
-entbündelte
-
-Leitungen
-
-____________________________________________________________________
-
-Anzahl der Anzahl Vierteljährlich Unterschieden
-
-entbündelten nach Entbünde-
-
-Leitungen lungsvariante
-
-(vollständig
-
-entbündelte
-
-Leitungen, shared
-
-use sowie
-
-Teilentbündelung)
-
-____________________________________________________________________
-
-Anzahl der Anzahl Vierteljährlich Unterschieden
-
-entbündelten nach Art (POTS,
-
-Leitungen ISDN, ADSL, SDSL,
-
-HDSL) und je Ent-
-
-bündelungspartner
-
-____________________________________________________________________
-
-Angabe der Namentliche Vierteljährlich Unterschieden
-
-Hauptverteiler mit Aufzählung nach Entbünde-
-
-Kollokation lungsvariante
-
-(vollständig
-
-entbündelte
-
-Leitungen, shared
-
-use sowie
-
-Teilentbündelung)
-
-und je Entbünde-
-
-lungspartner
-
-____________________________________________________________________
+| Anzahl der Portiervorgänge nach Rufnummernbereichen | Anzahl | Vierteljährlich | Unterschieden nach Bereich (geografische Rufnummern, mobile Rufnummern, Diensterufnummern) sowie nach Anzahl Rufnummern und Anzahl Teilnehmer |

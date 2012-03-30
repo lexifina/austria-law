@@ -1,203 +1,31 @@
-Anlage 2
+### Anlage 2
 
-Erhebungsbereich: öffentlicher Mobilfunk
+## Erhebungsbereich: öffentlicher Mobilfunk
 
-____________________________________________________________________
+| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs-zeitraum | Anmerkungen / Detaillierungen |
 
-Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+| Gesamtumsätze Endkundenmarkt | Euro | Vierteljährlich | Unterschieden nach Umsatzkategorie (Sprachdienste, SMS, Datendienste; Bündelprodukte und Grundentgelte, davon Umsätze aus Datendiensten; Sonstige Umsätze) |
 
-Einheit zeitraum Detaillierungen
+| Gesprächsdauer (technische Minuten) Endkundenmarkt | Minuten | Vierteljährlich |
 
-____________________________________________________________________
+| Anzahl an SMS gesendet (technisch) Endkundenmarkt | Anzahl | Vierteljährlich | vom Endkunden gesendet |
 
-Gesamtumsätze Euro Vierteljährlich
+| Datenvolumen up- und download (ohne SMS und MMS) Endkundenmarkt | Gbyte | Vierteljährlich |
 
-Endkundenmarkt
+| Anzahl der genutzten SIM-Karten | Anzahl | Vierteljährlich | Unterschieden nach 4G, 3G und 2G sowie nach Vertragskunde und Prepaid |
 
-____________________________________________________________________
+| Anzahl der genutzten M2M SIM Karten | Anzahl | Vierteljährlich | Unterschieden nach Vertragskunde und Prepaid |
 
-Davon Umsätze Euro Vierteljährlich
+| Umsätze aus Terminierung – verkehrsabhängiges Entgelt | Euro | Vierteljährlich | Unterschieden nach Sprache und SMS |
 
-Daten und Daten-
+| Verkehrswerte Terminierung | Minuten | Vierteljährlich | Unterschieden nach Sprache und SMS |
 
-mehrwertdienste
+| Umsätze Originierung zu Diensterufnummern (Vorleistung) für Sprache – verkehrsabhängiges Entgelt | Euro | Vierteljährlich |
 
-(inkl. SMS und
+| Verkehrswerte Originierung zu Diensterufnummern (Vorleistung) für Sprache | Minuten | Vierteljährlich |
 
-MMS)
+| Umsätze aus International Roaming (Visitor roaming) | Euro | Vierteljährlich |
 
-____________________________________________________________________
+| Umsätze aus dem Verkauf von Airtime an Wiederverkäufer | Euro | Vierteljährlich |
 
-Gesprächsdauer Minuten Vierteljährlich
-
-(technische
-
-Minuten)
-
-Endkundenmarkt
-
-____________________________________________________________________
-
-Anzahl an SMS Anzahl Vierteljährlich vom Endkunden
-
-gesendet gesendet
-
-(technisch)
-
-Endkundenmarkt
-
-____________________________________________________________________
-
-Anzahl an MMS Anzahl Vierteljährlich vom Endkunden
-
-gesendet gesendet
-
-(technisch)
-
-Endkundenmarkt
-
-____________________________________________________________________
-
-Datenvolumen up- Mbyte Vierteljährlich
-
-und download
-
-(ohne SMS und
-
-MMS)
-
-Endkundenmarkt
-
-____________________________________________________________________
-
-Anzahl aller Anzahl Vierteljährlich Unterschieden
-
-genutzten nach Vertrags-
-
-Teilnehmernummern und Pre-paid
-
-Kunden
-
-____________________________________________________________________
-
-Anzahl der Anzahl Vierteljährlich Unterschieden
-
-genutzten nach 3G und 2G
-
-SIM-Karten
-
-____________________________________________________________________
-
-Umsätze aus Euro Vierteljährlich
-
-Terminierung für
-
-Sprache –
-
-verkehrsabhängiges
-
-Entgelt
-
-____________________________________________________________________
-
-Umsätze aus Euro Vierteljährlich
-
-Terminierung für
-
-SMS – verkehrs-
-
-abhängiges Entgelt
-
-____________________________________________________________________
-
-Verkehrswerte Minuten Vierteljährlich
-
-Terminierung für
-
-Sprache –
-
-Gesprächsdauer
-
-____________________________________________________________________
-
-Verkehrswerte Anzahl Vierteljährlich
-
-Terminierung für
-
-SMS – Anzahl SMS
-
-____________________________________________________________________
-
-Umsätze Euro Vierteljährlich
-
-Originierung zu
-
-Diensterufnummern
-
-(Vorleistung) für
-
-Sprache und SMS–
-
-verkehrsabhängiges
-
-Entgelt
-
-____________________________________________________________________
-
-Verkehrswerte Minuten Vierteljährlich
-
-Originierung zu
-
-Diensterufnummern
-
-(Vorleistung) für
-
-Sprache –
-
-Gesprächsdauer
-
-____________________________________________________________________
-
-Verkehrswerte Anzahl Vierteljährlich
-
-Originierung zu
-
-Diensterufnummern
-
-(Vorleistung) für
-
-SMS – Anzahl SMS
-
-____________________________________________________________________
-
-Umsätze aus Euro Vierteljährlich
-
-International
-
-Roaming (Visitor
-
-roaming)
-
-____________________________________________________________________
-
-Umsätze aus dem Euro Vierteljährlich
-
-Verkauf von
-
-Airtime an
-
-Wiederverkäufer
-
-____________________________________________________________________
-
-Umsätze aus dem Euro Vierteljährlich
-
-Verkauf von
-
-National Roaming
-
-(inkl. MVNO
-
-Zugang)
-
-____________________________________________________________________
+| Umsätze aus dem Verkauf von National Roaming (inkl. MVNO Zugang) | Euro | Vierteljährlich |

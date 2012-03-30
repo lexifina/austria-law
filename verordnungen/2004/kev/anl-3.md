@@ -1,65 +1,19 @@
-Anlage 3
+### Anlage 3
 
-Erhebungsbereich: öffentliches Anbieten von Mietleitungen
+## Erhebungsbereich: öffentliches Anbieten von Mietleitungen
 
-____________________________________________________________________
+| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs-zeitraum | Anmerkungen / Detaillierungen |
 
-Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+| Umsätze nationale Endkundenmietleitungen | Euro | Vierteljährlich | Unterschieden nach Datenrate ( 2 Mbit/s, = 2 Mbit/s, 2 Mbit/s bis = 155 Mbit/s, 155 Mbit/s) |
 
-Einheit zeitraum Detaillierungen
+| Anzahl der 64 kbit/s-Äquivalente (Kapazitäten) nationale Endkundenmietleitungen | Anzahl | Vierteljährlich | Unterschieden nach Datenrate ( 2 Mbit/s, = 2 Mbit/s, 2 Mbit/s bis = 155 Mbit/s, 155 Mbit/s)t |
 
-____________________________________________________________________
+| Anzahl nationale Endkundenmietleitungen | Anzahl | Vierteljährlich | Unterschieden nach Datenrate ( 2 Mbit/s, = 2 Mbit/s, 2 Mbit/s bis = 155 Mbit/s, 155 Mbit/s) |
 
-Umsätze nationale Euro Vierteljährlich Unterschieden
+| Umsätze nationale Trunk-Segmente Mietleitungen | Euro | Vierteljährlich | Unterschieden nach Datenrate ( 2 Mbit/s, = 2 Mbit/s, 2 Mbit/s bis = 155 Mbit/s, 155 Mbit/s bis = 1 Gbit/s, 1 Gbit/s) |
 
-Endkunden- nach Datenrate
+| Umsätze nationale terminierende Segmente Mietleitungen und Ethernetdienste | Euro | Vierteljährlich | Unterschieden nach Datenrate ( 2 Mbit/s, = 2 Mbit/s, 2 Mbit/s bis = 155 Mbit/s, 155 Mbit/s bis = 1 Gbit/s, 1 Gbit/s) und Mietleitung/Ethernetdienst |
 
-Mietleitungen (≤ 2 Mbit/s und
+| Anzahl der 64 kbit/s-Äquivalente nationale terminierende Segmente Mietleitungen und Ethernetdienste | Anzahl | Vierteljährlich | Unterschieden nach Datenrate ( 2 Mbit/s, = 2 Mbit/s, 2 Mbit/s bis = 155 Mbit/s, 155 Mbit/s bis = 1 Gbit/s, 1 Gbit/s) und Mietleitung/Ethernetdienst |
 
-2 Mbit/s)
-
-____________________________________________________________________
-
-Anzahl der Anzahl Vierteljährlich Unterschieden
-
-64 kbit/s- nach Datenrate
-
-Äquivalente (≤ 2 Mbit/s und
-
-(Kapazitäten) 2 Mbit/s)
-
-nationale Endkun-
-
-denmietleitungen
-
-____________________________________________________________________
-
-Anzahl nationale Anzahl Vierteljährlich Unterschieden
-
-Endkunden- nach Datenrate
-
-Mietleitungen (≤ 2 Mbit/s und
-
-2 Mbit/s)
-
-____________________________________________________________________
-
-Umsätze nationale Euro Vierteljährlich Unterschieden
-
-Trunk-Segmente nach Datenrate
-
-(≤ 2 Mbit/s und
-
-2 Mbit/s)
-
-____________________________________________________________________
-
-Umsätze nationale Euro Vierteljährlich Unterschieden
-
-terminierende nach Datenrate
-
-Segmente (≤ 2 Mbit/s und
-
-2 Mbit/s)
-
-____________________________________________________________________
+| Anzahl nationale terminierende Segmente Mietleitungen und Ethernetdienste | Anzahl | Viertelährlich | Unterschieden nach Datenrate ( 2 Mbit/s, = 2 Mbit/s, 2 Mbit/s bis = 155 Mbit/s, 155 Mbit/s bis = 1 Gbit/s, 1 Gbit/s) und Mietleitung/Ethernetdienst |
