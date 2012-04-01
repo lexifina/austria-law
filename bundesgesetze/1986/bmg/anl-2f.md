@@ -58,7 +58,7 @@ Dazu gehören insbesondere auch:
 
 Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und administrative Eheangelegenheiten.
 
-- 6. Angelegenheiten der auf Grund der Bundesverfassung vorgesehenen Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen.
+- 6. Angelegenheiten der Wahlen, Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung sowie Angelegenheiten der Wahlen zum Europäischen Parlament und der Europäischen Bürgerinitiativen.
 
 - 7. Angelegenheiten der Organisation der inneren Verwaltung in den Ländern.
 
