@@ -58,7 +58,7 @@
 
 | 6 G | Steiermark Nord-West | die politischen Bezirke: Leoben, Liezen |
 
-| 6 H | Steiermark West | die politischen Bezirke: Judenburg, Knittelfeld, Murau |
+| 6 H | Steiermark West | die politischen Bezirke: Murau, Murtal |
 
 | Tirol | 7 A | Innsbruck | die Stadt Innsbruck |
 
