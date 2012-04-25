@@ -30,7 +30,7 @@ Koordination in kulturellen Angelegenheiten.
 
 Dazu gehören insbesondere auch:
 
-Angelegenheiten der Information der Regierung; Information der Öffentlichkeit über die Arbeit der Regierung. Pressedienst mit Ausnahme der Angelegenheiten der Presseattachés; Verbindungsdienst zu den allgemeinen Informationsmitteln Presse, Hörfunk und Fernsehen. Angelegenheiten der Wiener Zeitung GmbH; Organisations- und Personalangelegenheiten des Amtes der Österreichischen Staatsdruckerei.
+Angelegenheiten der Information der Regierung; Information der Öffentlichkeit über die Arbeit der Regierung. Pressedienst mit Ausnahme der Angelegenheiten der Presseattachés; Verbindungsdienst zu den allgemeinen Informationsmitteln Presse, Hörfunk und Fernsehen sowie audiovisuelle Berichterstattung. Angelegenheiten der Wiener Zeitung GmbH; Organisations- und Personalangelegenheiten des Amtes der Österreichischen Staatsdruckerei.
 
 - 3. Angelegenheiten der staatlichen Verfassung.
 
@@ -104,7 +104,7 @@ Hinwirken auf eine gleichwertige Entwicklung des Dienstrechtes, des Personalvert
 
 Angelegenheiten der Personalvertretungs-Aufsichtskommission sowie der Disziplinaroberkommission und der Berufungskommission.
 
-Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
+Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes und Setzung von Maßnahmen zur Förderung der Mobilität im Bundesdienst (Mobilitätsmanagement).
 
 - 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für europäische und internationale Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 
@@ -121,6 +121,10 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 - 12. Angelegenheiten der Information über Fragen der gemeinsamen europäischen Währung.
 
 - 13. Angelegenheiten der Archive.
+
+Dazu gehören insbesondere auch:
+
+Führung des Österreichischen Staatsarchivs; Koordination und Zusammenarbeit mit Bundesmuseen.
 
 - 14. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
 
