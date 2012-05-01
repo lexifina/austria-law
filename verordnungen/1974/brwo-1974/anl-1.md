@@ -1,7 +1,21 @@
 ### Anlage 1
 
-### (Zu § 15 der Vdg.)
+### (Zu § 15 der Verordnung)
 
-## Muster der Wählerliste
+## Muster für die Wähler/innen/liste
 
-(Anm.: Anlage wird nicht dargestellt, es wird auf das BGBl. Nr. 319/1974 verwiesen.)
+## WÄHLER/INNEN/LISTE
+
+### für die Wahl des Betriebsrates der Arbeiterinnen/Arbeiter*) oder Angestellten*) im Betrieb
+
+### ………………………………………………………………………………………………..........
+
+| Fortl. Zahl | Familien-/Nach- und Vorname | Geburts-datum | Beschäftigt im Betrieb seit | Anmerkung |
+
+| Die/Der Vorsitzende des Wahlvorstandes: |
+
+| ........................................, | den ............................ | .................................................................... |
+
+| (Ort) | (Datum) | (Unterschrift) |
+
+*) Nichtzutreffendes streichen

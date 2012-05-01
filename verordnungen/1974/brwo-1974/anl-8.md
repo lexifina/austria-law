@@ -1,7 +1,23 @@
 ### Anlage 8
 
-### (Zu § 57 der Vdg.)
+### (Zu § 57 der Verordnung)
 
-## Muster für die Wählerliste
+## Muster für die Wähler/innen/liste
 
-(Anm.: Anlage wird nicht dargestellt, es wird auf das BGBl. Nr. 319/1974 verwiesen.)
+## WÄHLER/INNEN/LISTE
+
+### für die Wahl des Jugendvertrauensrates im Betrieb
+
+### ………………………………………………………………………………………………..........
+
+### Arbeiterinnen/Arbeiter*) oder Angestellte*)
+
+| Fortl. Zahl | Familien-/Nach- und Vorname | Geburts-datum | Beschäftigt im Betrieb seit | Anmerkung |
+
+| Die/Der Vorsitzende des Wahlvorstandes: |
+
+| ........................................, | den ............................ | .................................................................... |
+
+| (Ort) | (Datum) | (Unterschrift) |
+
+*) Nichtzutreffendes streichen

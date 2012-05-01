@@ -1,7 +1,21 @@
 ### Anlage 2
 
-### (Zu § 24 der Vdg.)
+### (Zu § 24 der Verordnung)
 
 ## Muster für das Abstimmungsverzeichnis
 
-(Anm.: Anlage wird nicht dargestellt, es wird auf das BGBl. Nr. 319/1974 verwiesen.)
+## ABSTIMMUNGSVERZEICHNIS
+
+### für die Wahl des Betriebsrates der Arbeiterinnen/Arbeiter*) oder Angestellten*) im Betrieb
+
+### ………………………………………………………………………………………………..........
+
+| Fortl. Zahl | Familien-/Nach- und Vorname | Fortl. Zahl der Wähler/innen/liste | Anmerkung |
+
+| Die/Der Vorsitzende des Wahlvorstandes: |
+
+| ........................................, | den ............................ | .................................................................... |
+
+| (Ort) | (Datum) | (Unterschrift) |
+
+*) Nichtzutreffendes streichen
