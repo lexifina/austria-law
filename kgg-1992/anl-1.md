@@ -28,7 +28,7 @@ TARIFPOST 1a Aufenthaltstitel
 
   - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs. 1 und 2 entrichtete Gebühr als Gebühr gemäß § 14 Tarifpost 6 Abs. 3 lit. a Gebührengesetz 1957, BGBl. Nr. 267, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009.
 
-  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) ….…………...…………………………………..……………10 Euro
+  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) ….…………...…………………………………..……………20 Euro
 
 (5) Sind weitere erkennungsdienstliche (ua. Beauftragung von DNA-Analysen) oder sonstige Maßnahmen (ua. Beauftragung von Dokumentenüberprüfungen) zur Identitätsfeststellung erforderlich, so sind die Auslagen gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
 
@@ -58,6 +58,8 @@ TARIFPOST 4 Beglaubigungen
 
 | (2) Beglaubigung der Richtigkeit einer Abschrift oder einer sonstigen Vervielfältigung, für jeden Bogen .................................................................................................................. | 40 Euro |
 
+(3) Sind für Beglaubigungen weitere Maßnahmen zur Prüfung der Echtheit und inhaltlichen Richtigkeit von Dokumenten erforderlich, so sind die Auslagen hiefür gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
+
 TARIFPOST 5 Ausstellung von Bescheinigungen
 
 (1) In Staatsbürgerschaftsangelegenheiten
@@ -72,15 +74,15 @@ TARIFPOST 5 Ausstellung von Bescheinigungen
 
 TARIFPOST 6 Reisedokumente
 
-| (1) Ausstellung eines Reisepasses, Fremdenpasses, Konventionsreisepasses mit Datenträger oder Reisepasses ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass) | 70 Euro |
+| (1) Ausstellung eines Reisepasses, Fremdenpasses, Konventionsreisepasses mit Datenträger oder Reisepasses ohne Datenträger gemäß § 4a Passgesetz 1992 (Notpass) | 76 Euro |
 
 | (2) Ausstellung eines Reisepasses gemäß § 8 Abs. 5 Passgesetz oder eines Reisepasses gemäß § 4a Passgesetz 1992 (Notpass) für Kinder unter 12 Jahren | 30 Euro |
 
-| (3) Auf Antrag erfolgte Änderungen in einem Reisepass, Fremdenpass, Konventionsreisepass ohne Rücksicht auf die Anzahl der Änderungen | 25 Euro |
+| (3) Auf Antrag erfolgte Änderungen in einem Reisepass, Fremdenpass, Konventionsreisepass ohne Rücksicht auf die Anzahl der Änderungen | 29 Euro |
 
-| (4) Ausstellung eines Rückkehrausweises für Staatsangehörige eines Mitgliedstaates der Europäischen Union | 25 Euro |
+| (4) Ausstellung eines Rückkehrausweises für Staatsangehörige eines Mitgliedstaates der Europäischen Union | 29 Euro |
 
-| (5) Ausstellung eines Personalausweises gemäß § 19 Abs. 2 Passgesetz 1992 | 57 Euro |
+| (5) Ausstellung eines Personalausweises gemäß § 19 Abs. 2 Passgesetz 1992 | 62 Euro |
 
 | (6) Personalausweis für eine Person, die bei Antragstellung das 16. Lebensjahr noch nicht vollendet hat …………………………………………………………………………… | 27 Euro |
 
