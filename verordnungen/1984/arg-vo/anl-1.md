@@ -1,6 +1,6 @@
 ### Anlage
 
-Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
+## Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
 
 I. Urproduktion
 
@@ -1465,6 +1465,10 @@ zu gesetzgebenden Körperschaften, Bundespräsidenten- und Gemeinderatswahlen, W
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung von Wahlen, Volksabstimmungen und Volksbegehren unbedingt notwendig sind.
 
 - 17. Überwachungstätigkeiten der gesetzlichen Interessenvertretungen Überwachung der Einhaltung der arbeitsrechtlichen und gewerberechtlichen Bestimmungen durch die gesetzlichen Interessenvertretungen, soweit dies zu deren gesetzlichen Aufgaben gehört.
+
+- 17a. Bauarbeiter-Urlaubs- und Abfertigungskasse
+
+Baustellenkontrollen zur Durchführung von Erhebungen über die Einhaltung der Bestimmungen des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972, und der einschlägigen Bestimmungen des Arbeitsvertragsrechts-Anpassungsgesetzes – AVRAG, BGBl. Nr. 459/1993.
 
 - 18. Kreditunternehmungen und deren Rechenzentren Unaufschiebbare Rechnungs- und Postarbeiten zur Erstellung des Jahresabschlusses in den hiefür zuständigen organisatorischen Einheiten am 1. und 6. Jänner.
 
