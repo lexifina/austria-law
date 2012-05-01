@@ -1,11 +1,9 @@
 ### Anlage 4
 
-Muster IV
+### Muster IV
 
----------------------------------------------------------------------
+## Register für Lehrlingsentschädigungen
 
-Anlagen nicht darstellbar!
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 
-Es wird auf die gedruckte Form des BGBl. verwiesen.
-
----------------------------------------------------------------------
+| Fortl. Zl. | Tag des Antrages | Antragsteller/in | Geltungsbereich der Festsetzung der Lehrlings- entschädigung | Tag des Beschlusses | Tag des Wirksam- keitsbeginnes | Nummer der Verlautbarung im BGBl. II | Außerkraftsetzung der Lehrlings- entschädigung | Nummer des Katasters | Anmerkungen |
