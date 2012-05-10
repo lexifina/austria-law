@@ -1,14 +1,14 @@
 ### Anhang Ia
 
-### Berechnung der Großvieheinheiten gemäß § 7 Abs. 5
+## Berechnung der Großvieheinheiten gemäß § 7 Abs. 5
 
 | Tiergattung | GVE |
 
 | Rinder bis 6 Wochen | 0.15 |
 
-| Rinder von 6 Wochen bis 6 Monate | 0.4 |
+| Rinder von 6 Wochen bis 8 Monate | 0.4 |
 
-| Rinder von 6 Monate bis 2 Jahre | 0.6 |
+| Rinder von 8 Monate bis 2 Jahre | 0.6 |
 
 | Rinder über 2 Jahre | 1.0 |
 
