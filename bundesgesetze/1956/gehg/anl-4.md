@@ -14,7 +14,7 @@
 
 - 5. Turnsaaleinrichtung.
 
-- B. An Praxishauptschulen die Verwaltung der
+- B. An Pädagogischen Hochschulen eingegliederten Neuen Mittelschulen oder an Praxishauptschulen die Verwaltung der
 
 - 1. Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
 

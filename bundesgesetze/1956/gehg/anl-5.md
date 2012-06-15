@@ -22,7 +22,7 @@ die Verwaltung
 
 wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden. Die in Z 1.4 und 1.6 angeführten Tätigkeiten sollen nur jenen Lehrern zugewiesen werden, die einen entsprechenden Unterricht erteilen.
 
-- 2. Für Lehrer an Hauptschulen, ferner für Lehrer an Sonderschulen an Klassen mit einem dem Hauptschulunterricht vergleichbaren Fachunterricht
+- 2. Für Lehrpersonen an Neuen Mittelschulen oder an Hauptschulen, ferner für Lehrer an Sonderschulen an Klassen mit einem dem Unterricht an der Neuen Mittelschule oder Hauptschule vergleichbaren Fachunterricht
 
 die Verwaltung
 
@@ -42,7 +42,7 @@ die Verwaltung
 
 - 2.8 der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
 
-- 2.9 der Sammlung für Musikerziehung an Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung,
+- 2.9 der Sammlung für Musikerziehung an Neuen Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung,
 
 - 2.10 der Turnsaaleinrichtung einschließlich der Sportgeräte,
 
@@ -50,9 +50,9 @@ die Verwaltung
 
 wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden.
 
-- 2.12 An Hauptschulen unter besonderer Berücksichtigung des sportlichen Schwerpunktes gebührt die Vergütung für die Verwaltung der Turnsaaleinrichtung einschließlich der Sportgeräte (Z 2.10) im Ausmaß von 200%.
+- 2.12 An Neuen Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung des sportlichen Schwerpunktes gebührt die Vergütung für die Verwaltung der Turnsaaleinrichtung einschließlich der Sportgeräte (Z 2.10) im Ausmaß von 200%.
 
-- 2.13 Sind die für die besondere Berücksichtigung der sportlichen Ausbildung zusätzlich erforderlichen Sportgeräte in einer eigenen Sammlung zusammengefasst und wird diese nicht von einem anderen Bediensteten besorgt, kann anstelle der Erhöhung auf 200% die Verwaltung einem anderen Lehrer übertragen werden, dem hiefür ebenfalls eine Vergütung nach § 61d gebührt. Als Hauptschulen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung gelten auch Hauptschulen mit mindestens drei Klassen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung.
+- 2.13 Sind die für die besondere Berücksichtigung der sportlichen Ausbildung zusätzlich erforderlichen Sportgeräte in einer eigenen Sammlung zusammengefasst und wird diese nicht von einem anderen Bediensteten besorgt, kann anstelle der Erhöhung auf 200% die Verwaltung einem anderen Lehrer übertragen werden, dem hiefür ebenfalls eine Vergütung nach § 61d gebührt. Als Neue Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung gelten auch Hauptschulen mit mindestens drei Klassen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung.
 
 - 3. Für Lehrer an Sonderschulen, soweit sie nicht unter Z 2 fallen, die Verwaltung
 
@@ -70,9 +70,9 @@ wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsäc
 
 wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden. Die in Z 3.4 bis 3.6 angeführten Tätigkeiten sollen nur jenen Lehrern zugewiesen werden, die einen entsprechenden Unterricht erteilen.
 
-- 4. Für die für Kinder mit sonderpädagogischem Förderbedarf an Volksschulen, Hauptschulen und in der Unterstufe der allgemeinbildenden höheren Schulen zusätzlich eingesetzten Lehrer
+- 4. Für die für Kinder mit sonderpädagogischem Förderbedarf an Volksschulen, Neuen Mittelschulen, Hauptschulen und in der Unterstufe der allgemeinbildenden höheren Schulen zusätzlich eingesetzten Lehrer
 
-die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich vorhandenen Sammlung von sonderpädagogischen Unterrichtsmitteln an Hauptschulen mit mindestens drei Klassen mit Kindern mit sonderpädagogischem Förderbedarf.
+die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich vorhandenen Sammlung von sonderpädagogischen Unterrichtsmitteln an Neuen Mittelschulen oder Hauptschulen mit mindestens drei Klassen mit Kindern mit sonderpädagogischem Förderbedarf.
 
 - 5. Für Lehrer an Polytechnischen Schulen
 
@@ -88,7 +88,7 @@ die Verwaltung
 
 - 5.5 der Schulwerkstätte Bau (Materialien, Werkzeuge, Maschinen für den Fachbereich Bau),
 
-- 5.6 der Lehrbüroeinrichtungen (Materialien, Geräte für den Fachbereich Handel - Büro),
+- 5.6 der Lehrbüroeinrichtungen (Materialien, Geräte für den Fachbereich Handel Büro),
 
 - 5.7 der Lehrküche (inklusive Materialien, Geräte für den Fachbereich Tourismus),
 
