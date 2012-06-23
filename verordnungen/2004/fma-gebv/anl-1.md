@@ -360,4 +360,4 @@
 
 | 75. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) .………………………………………….…………. | 75 |
 
-| 76. | Billigung von Prospekten (§ 8a Abs. 1 KMG, § 74 BörseG) ……………….….. | 800 |
+| 76. | (Anm.: aufgehoben durch BGBl. II Nr. 211/2012) |
