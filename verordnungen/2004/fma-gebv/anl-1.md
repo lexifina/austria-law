@@ -74,7 +74,13 @@
 
 | 9x. | Bewilligung der Verwendung eines alternativen Indikators für die Berechnung des Mindesteigenmittelerfordernisses für die Geschäftsfelder Privatkundengeschäft und Firmenkundengeschäft (§ 22k Abs. 8 BWG) ……..… | 5 500 |
 
+| 9y. | Bewilligung der Kündigung oder vorzeitigen Rückzahlung des hybriden Kapitals (§ 23 Abs. 4b BWG) ............................................................................................. | 500 |
+
+| 9z. | Bewilligung der nachträglichen Ersatzbeschaffung (§ 23 Abs. 7 Z 5 und Abs. 8 Z 1 BWG) ............................................................................................................. | 500 |
+
 | 10. | Bewilligung für Gewicht 20 vH für andere als auf Veranlagungen gegebene Garantien, die auf Rechts- und Verwaltungsvorschriften beruhen und die von Kreditgarantiegemeinschaften, die den Status eines Kreditinstitutes besitzen, den ihnen angeschlossenen Kunden geboten werden (§ 27 Abs. 3 Z 2 lit. e BWG)………..…………………………………………………………………... | 500 |
+
+| 10a. | Bewilligung der Bildung eines Kreditinstitute-Verbundes (§ 30a Abs. 3 BWG).... | 3 000 |
 
 | Bausparkassengesetz | Euro |
 
