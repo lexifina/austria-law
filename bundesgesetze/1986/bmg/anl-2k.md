@@ -42,9 +42,7 @@ Die Verwaltung der Anteilsrechte des Bundes an der Autobahnen- und Schnellstraß
 
 - 9. Angelegenheiten der Österreichischen Bundesbahnen einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die Zwecken der Österreichischen Bundesbahnen gewidmet sind; Angelegenheiten der Verwaltung der Anteilsrechte des Bundes an sonstigen Eisenbahnunternehmungen und an der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH; Angelegenheiten von Gesellschaften, die für Belange der Schieneninfrastruktur bestehen, solange der Bund Gesellschafter ist.
 
-- 10. Angelegenheiten des Arbeitnehmerschutzes für Arbeitnehmer der Verkehrsbetriebe.
-
-Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspektorates.
+- 10. (Anm.: aufgehoben durch BGBl. I Nr. 35/2012)
 
 - 11. Die Regulierung des Post- und Telekommunikationswesens. Dazu gehören insbesondere auch die fernmeldetechnischen Angelegenheiten des Hörfunks und des Fernsehens.
 

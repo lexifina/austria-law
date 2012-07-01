@@ -22,7 +22,7 @@ Arbeitsmedizinische Angelegenheiten des Arbeitnehmerschutzes;
 
 Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
 
-Arbeitsinspektorate mit Ausnahme des Verkehrs-Arbeitsinspektorates.
+Arbeitsinspektorate.
 
   - c) Arbeits- und Betriebsverfassungsrecht.
 
