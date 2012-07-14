@@ -1,3 +1,3 @@
 ### Anlage zur Einschätzungsverordnung
 
-(Anm.: Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage samt Änderung als PDF dokumentiert)
