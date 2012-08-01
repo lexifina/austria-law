@@ -2,7 +2,7 @@
 
 ### Bestimmungen betreffend die Tauglichkeit (JAR-FCL 3)
 
-### UNTERABSCHNITT A - Allgemeine Anforderungen
+### UNTERABSCHNITT A – Allgemeine Anforderungen
 
 ### JAR-FCL 3.015 Anerkennung von Lizenzen, Berechtigungen, Anerkennungen, Genehmigungen oder Zeugnissen
 
@@ -40,7 +40,7 @@ Nach Abschluss der flugmedizinischen Untersuchung durch eine flugmedizinische St
 
   - (2) Der andere Pilot muss über die entsprechende Musterberechtigung verfügen, darf höchstens 60 Jahre alt sein und muss Inhaber eines Tauglichkeitszeugnisses ohne die Einschränkung OML sein.
 
-(e) Operationelle Multicrew Einschränkung für Prüfer (Operational Multicrew Limitation für FE - nur Klasse 1)
+(e) Operationelle Multicrew Einschränkung für Prüfer (Operational Multicrew Limitation für FE – nur Klasse 1)
 
   - (1) Die Einschränkung OML für einen FE hat zu erfolgen, wenn er nicht völlig den Anforderungen des Tauglichkeitszeugnisses der Klasse 1 entspricht, jedoch von der zuständigen Behörde als tauglich beurteilt wird, weil sich die verminderte Tauglichkeit im Rahmen des akzeptierten Ausfallsrisikos befindet. Eine solche Einschränkung wird von der zuständigen Behörde durch einen Vermerk auf dem Tauglichkeitszeugnis festgelegt und kann nur von dieser wieder aufgehoben werden.
 
@@ -172,7 +172,7 @@ Die zuständige Behörde hat das Flugmedizinische Zentrum hinsichtlich des Fortb
 
 (g) Übergangsbestimmung. Vor dem 1. Juni 2006 gemäß § 9 ZLPV bestellte fliegerärztliche Sachverständige gelten gemäß § 7 Abs. 2 als flugmedizinische Sachverständige auch ohne vollständige Erfüllung der Voraussetzungen gemäß JAR-FCL 3.090(d) (1) und (2).
 
-### JAR-FCL 3.091 Flugmedizinische Tauglichkeitsuntersuchung und Beurteilung - Allgemein
+### JAR-FCL 3.091 Flugmedizinische Tauglichkeitsuntersuchung und Beurteilung – Allgemein
 
 (a) Erfüllung der Erfordernisse der JAR-FCL. Flugmedizinische Tauglichkeitsuntersuchungen und Beurteilungen sind gemäß den Bestimmungen dieser Anlage (JAR-FCL 3) durchzuführen.
 
@@ -232,7 +232,7 @@ Die zuständige Behörde hat das Flugmedizinische Zentrum hinsichtlich des Fortb
 
   - (13) die Unterschrift des Untersuchten.
 
-(b) Erstausstellung eines Tauglichkeitszeugnisses. Die Erstausstellung eines Tauglichkeitszeugnisses der Klasse 1 hat durch die zuständige Behörde zu erfolgen. Die Erstausstellung eines Tauglichkeitszeugnisses der Klasse 2 hat durch eine flugmedizinische Stelle zu erfolgen. Sofern jedoch die Beurteilung der Tauglichkeit eines Piloten gemäß den Bestimmungen dieser Anlage (JAR-FCL 3) durch die zuständige Behörde zu erfolgen hat, kann die Ausstellung des entsprechenden Tauglichkeitszeugnisses durch die zuständige Behörde oder die flugmedizinische Stelle nach Rücksprache mit der zuständigen Behörde erfolgen.
+(b) Erstausstellung eines Tauglichkeitszeugnisses. Die Erstausstellung eines Tauglichkeitszeugnisses der Klasse 1 hat durch ein flugmedizinisches Zentrum zu erfolgen. Die Erstausstellung eines Tauglichkeitszeugnisses der Klasse 2 hat durch eine flugmedizinische Stelle zu erfolgen. Sofern jedoch die Beurteilung der Tauglichkeit eines Piloten gemäß den Bestimmungen dieser Anlage (JAR-FCL 3) durch die zuständige Behörde zu erfolgen hat, kann die Ausstellung des entsprechenden Tauglichkeitszeugnisses durch die zuständige Behörde oder die flugmedizinische Stelle nach Rücksprache mit der zuständigen Behörde erfolgen.
 
 (c) Verlängerung und Erneuerung eines Tauglichkeitszeugnisses. Die Verlängerung oder Erneuerung der Gültigkeit eines Tauglichkeitszeugnisses der Klasse 1 oder 2 hat durch eine flugmedizinische Stelle durch Ausstellung eines entsprechenden neuen Tauglichkeitszeugnisses zu erfolgen. Sofern jedoch die Beurteilung der Tauglichkeit eines Piloten gemäß den Bestimmungen dieser Anlage (JAR-FCL 3) durch die zuständige Behörde zu erfolgen hat, kann die Ausstellung des entsprechenden Tauglichkeitszeugnisses durch die zuständige Behörde oder die flugmedizinische Stelle nach Rücksprache mit der zuständigen Behörde erfolgen.
 
@@ -426,7 +426,7 @@ Eine erweiterte flugmedizinische Tauglichkeitsuntersuchung muss immer auch eine 
 
 ### Unterabschnitt B. Medizinische Anforderungen der Klasse 1
 
-### JAR-FCL 3.130 Herz-Kreislauf System - Untersuchung
+### JAR-FCL 3.130 Herz-Kreislauf System – Untersuchung
 
 (a) Der Bewerber um ein Tauglichkeitszeugnis der Klasse 1 oder der Inhaber eines solchen darf weder angeborene noch erworbene Veränderungen am Herz-Kreislauf-System aufweisen, welche die sichere Ausübung der mit der betreffenden Lizenz verbundenen Berechtigungen beeinträchtigen können.
 
@@ -458,7 +458,7 @@ Eine erweiterte flugmedizinische Tauglichkeitsuntersuchung muss immer auch eine 
 
 (c) Bewerber mit durchgemachtem ischämischen Ereignis (definiert als Myokardinfarkt, Angina pectoris, signifikante Rhythmusstörung, Herzinsuffizienz durch Ischämie oder jede Art der kardiovaskulären Revaskularisation) müssen anlässlich einer Erstuntersuchung Klasse 1 als untauglich beurteilt werden. Bei Erfüllung der Voraussetzungen gemäß Ziffer 6 des Anhanges 1 zu Unterabschnitt B kann bei Verlängerungs- oder Erneuerungsuntersuchungen die zuständige Behörde den Bewerber als tauglich beurteilen.
 
-### JAR-FCL 3.145 Herz-Kreislauf-System - Rhythmus- und Überleitungsstörungen
+### JAR-FCL 3.145 Herz-Kreislauf-System – Rhythmus- und Überleitungsstörungen
 
 (a) Bewerber mit intermittierenden oder permanenten Vorhofrhythmusstörungen einschließlich sinuatrialer Funktionsstörungen müssen als untauglich beurteilt werden. Die zuständige Behörde kann jedoch den Bewerber gemäß Ziffer 7 des Anhanges 1 zu Unterabschnitt B als tauglich beurteilen.
 
@@ -668,7 +668,7 @@ Ein Bewerber um ein Tauglichkeitszeugnis der Klasse 1 oder der Inhaber eines sol
 
   - (2) Bestimmung des unkorrigierten und wenn erforderlich bestkorrigierten Nah-, Intermediär- und Fernvisus;
 
-  - (3) Objektive Refraktionsbestimmung - bei hyperopischen Bewerbern, die das 25. Lebensjahr noch nicht vollendet haben, ist diese Untersuchung in Zykloplegie durchzuführen;
+  - (3) Objektive Refraktionsbestimmung – bei hyperopischen Bewerbern, die das 25. Lebensjahr noch nicht vollendet haben, ist diese Untersuchung in Zykloplegie durchzuführen;
 
   - (4) Prüfung der Bulbusmotilität und des Binokularsehens;
 
@@ -900,7 +900,7 @@ Bei Zweifeln über Auswirkungen auf die Tauglichkeit ist der Bewerber von der zu
 
 (c) Bewerber mit durchgemachtem ischämischen Ereignis (definiert als Myokardinfarkt, Angina pectoris, signifikante Rhythmusstörung, Herzinsuffizienz durch Ischämie oder jede Art der kardiovaskulären Revaskularisation) kann die zuständige Behörde bei Erfüllung der Voraussetzungen gemäß Ziffer 6 des Anhanges 1 zu Unterabschnitt C als tauglich beurteilen.
 
-### JAR-FCL 3.265 Herz-Kreislauf-System - Rhythmus- und Überleitungsstörungen
+### JAR-FCL 3.265 Herz-Kreislauf-System – Rhythmus- und Überleitungsstörungen
 
 (a) Bewerber mit intermittierenden oder permanenten Vorhofrhythmusstörungen einschließlich sinuatrialer Funktionsstörungen müssen als untauglich beurteilt werden. Die zuständige Behörde kann jedoch den Bewerber gemäß Ziffer 7 des Anhanges 1 zu Unterabschnitt C als tauglich beurteilen.
 
@@ -1220,7 +1220,7 @@ Ein Bewerber um ein Tauglichkeitszeugnis der Klasse 2 oder der Inhaber eines sol
 
 (b) Reintonaudiometrie (siehe Ziffer 1 des Anhanges 16 zu Unterabschnitt C) ist für den Bewerber um oder Inhaber einer Instrumentenflugberechtigung (IR) bei der Erstuntersuchung, danach bis zum 40. Geburtstag alle fünf Jahre und danach alle zwei Jahre notwendig.
 
-  - (1) Es darf der Hörverlust - auf beiden Ohren getrennt getestet - nicht mehr als 35 dB (HL) in den Frequenzen 500, 1000 und 2000 Hz oder mehr als 50 dB (HL) bei 3000 Hz betragen.
+  - (1) Es darf der Hörverlust – auf beiden Ohren getrennt getestet – nicht mehr als 35 dB (HL) in den Frequenzen 500, 1000 und 2000 Hz oder mehr als 50 dB (HL) bei 3000 Hz betragen.
 
   - (2) Ein Bewerber mit Hypacusis kann bei der Verlängerungs- oder Erneuerungsuntersuchung von der zuständigen Behörde als tauglich beurteilt werden, wenn der Sprachdiskriminationstest ein zufrieden stellendes Hörvermögen im Einklang mit Ziffer 2 des Anhanges 16 zu Unterabschnitt C nachweist.
 
