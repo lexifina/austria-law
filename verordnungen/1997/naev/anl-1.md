@@ -32,7 +32,7 @@ Ergeht an:
 
 ◻ Mitteilung an die Staatsbürgerschaftsevidenzstelle ( § 3 Abs. 1 Z 3 NÄV)
 
-◻ Mitteilung an die örtlich zuständige Sicherheitsdirektion, in Wien an die Bundespolizeidirektion Wien (§ 3 Abs. 1 Z 5 NÄV)
+◻ Mitteilung an die örtlich zuständige Landespolizeidirektion (§ 3 Abs. 1 Z 5 NÄV)
 
 ◻ Mitteilung an das Militärkommando (§ 3 Abs. 1 Z 6 NÄV)
 
