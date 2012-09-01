@@ -80,7 +80,7 @@
 
 | 10. | Bewilligung für Gewicht 20 vH für andere als auf Veranlagungen gegebene Garantien, die auf Rechts- und Verwaltungsvorschriften beruhen und die von Kreditgarantiegemeinschaften, die den Status eines Kreditinstitutes besitzen, den ihnen angeschlossenen Kunden geboten werden (§ 27 Abs. 3 Z 2 lit. e BWG)………..…………………………………………………………………... | 500 |
 
-| 10a. | Bewilligung der Bildung eines Kreditinstitute-Verbundes (§ 30a Abs. 3 BWG).... | 3 000 |
+| 10a. | Bewilligung der Bildung eines Kreditinstitute-Verbundes (§ 30a Abs. 3 BWG)... | 3 000 |
 
 | Bausparkassengesetz | Euro |
 
@@ -360,10 +360,10 @@
 
 | Billigung von Prospekten gemäß Kapitalmarktgesetz und Börsegesetz | Euro |
 
-| 73. | Zulassung als qualifizierter Anleger (§ 1 Abs. 1 Z 5a lit. d und e des Kapitalmarktgesetzes – KMG, BGBl. Nr. 625/1991 Art. I, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 78/2005) …………………………………. | 200 |
+| 73. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 KMG, § 74 BörseG) ….... | 500 |
 
-| 74. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 KMG, § 74 BörseG) …... | 250 |
+| 74. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) .…………………………………………………… | 100 |
 
-| 75. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) .………………………………………….…………. | 75 |
+| 75. | Billigungsverfahren (§ 8a Abs. 1 KMG, § 74 BörseG) ……………….………… | 2 500 |
 
 | 76. | (Anm.: aufgehoben durch BGBl. II Nr. 211/2012) |
