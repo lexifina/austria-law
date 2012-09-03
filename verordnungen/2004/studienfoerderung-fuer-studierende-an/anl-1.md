@@ -360,8 +360,6 @@
 
 | Oper | 8 |
 
-| Schauspiel | 8 |
-
 | Sprechen | 6 |
 
 | Jazz-Klavier | 8 |
