@@ -198,4 +198,8 @@ für Fasern aus mindestens 95 Gewichtsprozent Makromolekülen, zum Teil quervern
 
 - 41. „Melamin“
 
-für Fasern, die zu mindestens 85 Gewichtsprozent aus vernetzten Makromolekülen aus Melaminderivaten bestehen.
+für Fasern, die zu mindestens 85 Gewichtsprozent aus vernetzten Makromolekülen aus Melaminderivaten bestehen
+
+- 42. „Polypropylen/Polyamid-Bikomponentenfaser”
+
+für Bikomponentenfasern, die zu 10 bis 25 Masseprozent aus in eine Polypropylenmatrix eingebetteten Polyamidfibrillen bestehen.
