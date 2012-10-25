@@ -58,7 +58,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40101284/image001.png | - | - | 10+102a) | IV |
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | - | 10+102a) | IV |
 
 | Textiles Werken | IV |
 
@@ -122,7 +122,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40101284/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40145155/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 
 | Textiles Werken 2) | - | - |
 
@@ -180,7 +180,7 @@ Wie Anlage A.
 
 | Informatik | 2 | - | - | - | - | 2 | II |
 
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40101284/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 
 | Bildnerische Erziehung |
 
@@ -188,7 +188,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40101284/image002.png |
+| /Dokumente/Bundesnormen/NOR40145155/image002.png |
 
 | b) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -238,6 +238,42 @@ ___________
 
 1) Für die Reifeprüfung müssen die Wahlpflichtgegenstände über zwei Jahre gewählt werden.
 
+| c) Pflichtgegenstände für die Handwerksausbildung | Klassen- und Wochenstunden | Summe | LVG |
+
+| 5. Klasse | 6. Klasse | 7. Klasse | 8. Klasse |
+
+| aa) Maschinenbautechnik |
+
+| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | VI |
+
+| Fachkunde | 4 | 5 | 3 | 2 | 14 | I |
+
+| Konstruktionslehre | 2 | 2 | 2 | 1 | 7 | I |
+
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+
+| bb) Mechatronik |
+
+| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | VI |
+
+| Fachkunde | 7 | 5 | 3 | 3 | 18 | I |
+
+| Werkstättenlabor | - | 4 | 4 | 4 | 12 | III |
+
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+
+| cc) Tischlereitechnik |
+
+| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | VI |
+
+| Fachkunde (Werkzeug-, Material- und Stilkunde) | 2 | 3 | 1 | 1 | 7 | I |
+
+| Fachzeichnen und Konstruktionslehre | 3 | 2 | 3 | 1 | 9 | I |
+
+| Betriebswirtschaftslehre | - | - | - | 3 | 3 | III |
+
+| Summe | 16/17/16 | 17/16/16 | 18/17/18 | 18/19/19 | 69 |
+
 d) Freigegenstände
 
 Wie Anlage A.
@@ -246,37 +282,13 @@ e) Unverbindliche Übungen
 
 Wie Anlage A.
 
-| c) Pflichtgegenstände für die Handwerksausbildung | Wochenstunden | Summe | Lehrverpflich-tungsgruppe 1) |
+| „f) Pflichtpraktikum für die Handwerksausbildung |
 
-| 5. Kl. | 6. Kl. | 7 Kl. | 8. Kl. |
+| aa) Maschinenbautechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
 
-| Werkstätte |
+| bb) Mechatronik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
 
-| Elektronik | 10 | 11 | 15 | 13 | 49 | (Va) |
-
-| Mechatronik | 10 | 10 | 15 | 14 | 49 | (Va) |
-
-| Tischlerei | 11 | 11 | 15 | 15 | 52 | (Va) |
-
-| Fachkunde |
-
-| Elektronik | 5 | 4 | 3 | 3 | 15 | I |
-
-| Mechatronik | 4 | 3 | 2 | 1 | 10 | I |
-
-| Tischlerei | 2 | 2 | 1 | 1 | 6 | I |
-
-| Konstruktionslehre |
-
-| Elektronik | 2 | 2 | I |
-
-| Mechatronik | 2 | 2 | 2 | 1 | 7 | I |
-
-| Tischlerei | 3 | 2 | 2 | 1 | 8 | I |
-
-| Betriebswirtschaftslehre | 3 | 3 | III |
-
-| Summe | 17/16/16 | 15/15/15 | 18/19/18 | 19/19/20 | 69 |
+| cc) Tischlereitechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
 
 ## FÜNFTER TEIL
 
@@ -452,207 +464,273 @@ Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie u
 
 ## c) Pflichtgegenstände für die Handwerksausbildung
 
-## aa) Elektronik
+## aa) Maschinenbautechnik
 
-## ELEKTRONIK
-
-## WERKSTÄTTE
+## WERKSTÄTTE UND PRODUKTIONSTECHNIK
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele erreichen:
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
 
-- - technische Unterlagen verständnisvoll lesen und anwenden können
+- - technische Unterlagen lesen, beschreiben und anwenden.
 
-- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden können
+- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
 
-- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen können
+- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
 
-- - die erforderlichen Materialien auswählen und überprüfen können
+- - die erforderlichen Materialien auswählen und überprüfen.
 
-- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen können
+- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
 
-- - Leiterplatten entwerfen, herstellen, bestücken, zusammenbauen, prüfen und instand setzen können
+- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
 
-- - Messanlagen, Steueranlagen, Regelanlagen und Signalanlagen zusammenbauen, verdrahten, prüfen und instand setzen können
-
-- - Computer und elektrische Prozessleitsysteme für Geräte, Maschinen und Anlagen programmieren, prüfen, in Betrieb nehmen und warten können
-
-- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können Fehler, Mängel und Störungen an elektronischen Bauteilen, Baugruppen, Geräten und Prozessleitsystemen aufsuchen, eingrenzen und beseitigen können
-
-- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen können
-
-- - technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen und dokumentieren und andere Personen wie zB Kunden über Einsatz, Anwendung und Wartung von elektronischen Baugruppen, Geräten und Prozessleitsystemen beraten können
+- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
 
 ### Didaktische Grundsätze:
 
-Die Anwendbarkeit in der Praxis ist das wichtigste Kriterium für die Unterrichtsgestaltung. Die Schülerinnen und Schüler sind zu Qualitätsbewusstsein zu führen, wobei auf Nachhaltigkeit bei der Entwicklung von neuen Produkten besonderes Augenmerk zu legen ist. Neben den fachlichen Kenntnissen und Fertigkeiten ist die Persönlichkeitsbildung der Schülerinnen und Schüler besonders zu beachten. Die für Fachkräfte erforderlichen Schlüsselqualifikationen sind daher durch entsprechende Kompetenzen zu unterstützen:
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei stets die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
 
-- - Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit (Sozialkompetenz)
+Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
 
-- - Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit (Selbstkompetenz)
+- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
 
-- - Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit in der Fremdsprache Englisch (Methodenkompetenz)
+- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
 
-- - selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien (Lernkompetenz)
+- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
 
-- - mit Hilfe der Informations- und Kommunikationstechnologien neue Bauteile und Technologien kennen lernen (Recherchenkompetenz)
+- - Lernkompetenz (wie Selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+
+- - Recherchenkompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
 
 ### Lehrstoff:
 
-### 5. Klasse:
+5. Klasse:
 
-- - Handhaben und Instandhalten der zu verwendenden Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe
+Mechanischer Teil
 
-- - grundlegende Fertigkeiten in der Werkstoffbearbeitung wie Messen, Anreißen, Feilen, Sägen, Bohren, Senken, Gewindeschneiden, Nieten, Richten, Biegen, Löten, Schweißen, Kleben, maschinelles Gewindeschneiden, einfaches Drehen und Fräsen
+- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
 
-- - Zurichten, Anschließen und Verlegen von Leitungen
+- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden
 
-- - Herstellen von elektrischen Verbindungen
+- - Biegen, Richten, Treiben, Falzen, Strecken
 
-- - Handhaben von Mess- und Prüfgeräten
+- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine, einfaches Härten, Härteprüfung
 
-- - Anfertigung einfacher Baugruppen
+Elektrotechnischer Teil
 
-- - Einsatz von CAD und CAM Systemen
+- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen, Handhaben von Mess- und Prüfgeräten.
 
-- - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik
+- - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik sowie Anschließen und Inbetriebnahme von elektrischen Geräten.
 
-- - Anfertigen von Mess- und Übernahmeprotokollen
+- - Einfache Reparaturen von elektrischen und elektronischen Geräten und Kenntnisse von facheinschlägigen englischen Fachausdrücken.
 
-- - Grundkenntnisse über Herstellung und Reparatur von Leiterplatten
+- - Grundkenntnisse des Qualitätsmanagements und Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards.
 
-- - Kenntnisse über SMD Technik
+6. Klasse:
 
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+Mechanischer Teil
 
-- - Grundkenntnisse des Qualitätsmanagements
+- - Weichlöten, Hartlöten, Kunststoffbearbeitung, Wärmebehandlung von Stahl.
 
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+Elektroschweißen:
 
-### 6. Klasse:
+- - Bedienung und Wartung der SG-Schweißgeräte, Elektrodenschweißen Sicherheitsvorschriften
 
-- - Grundkenntnisse der Projektarbeit
+- - Vermeiden von Schweißspannungen, Schweißnahtvorbereitung
 
-- - Anfertigung von Abschirmungen
+- - Üben verschiedener Nahtarten, Schweißen von Stahl, Gusseisen und NE-Metallen
 
-- - Anfertigung von Prüfeinrichtungen
+Autogenschweißen:
 
-- - Messen von elektrischen und berufstypischen nichtelektrischen Größen
+- - Sicherheitsvorschriften, Bedienung und Wartung der Schweißanlage, Schweißnahtvorbereitung
 
-- - Anfertigen, Lesen und Interpretieren von Montage-, Fertigungs-, Schalt-, Anschluss- und Stromlaufplänen sowie Schaltzeitdiagrammen
+- - Üben verschiedener Nahtarten
 
-- - Kenntnisse der Bauelemente in Analog- und Digitaltechnik
+Brennschneiden:
 
-- - Zusammenbauen, Justieren und Reparieren von elektromechanischen Bauelementen
+- - Handgeführter Schneidbrenner, Einstellen der Schneidflamme, Brennschneiden mit dem Brennschneidgerät
 
-- - Herstellen, Inbetriebnahme und Reparatur analoger und digitaler Schaltungen
+Plasmaschneiden:
 
-- - technische Kenntnis und Handhabung von PCs
+- - Bedienung und Wartung des Schneidgerätes
 
-- - Grundkenntnisse über SPS
+Winkelschleifer:
 
-- - Interpretation von Schaltungs- und Bauteilapplikationen
+- - Fachgerechte Handhabung, Unfallverhütung
 
-- - Anwendung von Simulationen im Analog- und Digitalbereich
+Kleben von Metallen:
 
-- - Messungen mit dem Oszilloskop
+- - Klebstoffe, Reinigungsmittel, Schadensverhütung
 
-- - Grundlagen der Mikrokontrollerprogrammierung
+Drehen mit konventionellen Drehmaschinen:
 
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Einstechen, Abstechen, Rändeln, Schneiden eingängiger metrischer Innen- und Außengewinde, Kegel und Formdrehen, zwischen Spitzen drehen, Schleifen von HSS-Drehmeißeln
 
-- - Kenntnisse und Anwendung des Qualitätsmanagements
+Flächenschleifen:
 
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+- - Wartung und Bedienung der Flächenschleifmaschine
 
-### 7. Klasse:
+Rundschleifen:
 
-- - Anwendungen von Abschirmungen und EMV Messungen
+- - Wartung und Bedienung der Flächenschleifmaschine
 
-- - Anfertigen von Prüfeinrichtungen
+Stahlbau:
 
-- - Leistungsmesstechnik
+- - Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten, Schmieden
 
-- - Anfertigen, Inbetriebnahme und Reparatur von analogen und digitalen Schaltungen mit komplexen Halbleiterbauelementen
+7. Klasse
 
-- - Projektarbeiten mit Mikrokontrollern
+Mechanischer Teil
 
-- - systematisches Aufsuchen von Störungen an elektrischen und elektromechanischen Geräten
+Drehen:
 
-- - Anwendung der elektrischen Messtechnik, Steuerungstechnik und Regeltechnik
+- - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Plan- und Aufspannscheibe
 
-- - Anwendung von Sensoren und Aktoren
+- - Toleranzen drehen, Stoßen von Passfedernuten
 
-- - EMV und ESV Messungen
+- - Außermittigdrehen, ein- und mehrgängige metrische und zöllige Gewinde drehen
 
-- - Sicherheitsmessungen an elektrischen Anlagen
+Fräsen:
 
-- - Programmierung von SPS und Regelanlagen
+- - Teilarbeiten, Stoßarbeiten
 
-- - Programmieren von Kontrollern in strukturierter Sprache
+- - Arbeiten mit dem Zentrikator und Ausdrehapparat
 
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
 
-- - Kenntnisse und Anwendung des Qualitätsmanagements
+- - Verzahnungen fräsen
 
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+CNC-Technik:
 
-### 8. Klasse:
+- - Bedienung und Wartung von CNC-Maschinen
 
-- - einfache Schaltungsentwicklung
+- - Vermessen von Werkzeug und Werkstück
 
-- - Testaufbau für die Hausarbeit im Technikerprojekt
+- - Programmierung verschiedener Betriebsarten und Fertigung einfacher Drehwerkstücke, und 2DFräswerkstücke
 
-- - strukturiertes Programmieren von SPS, Regelanlagen und Kontrollerschaltungen
+CAD/CAM:
 
-- - Arbeitsvorbereitung für das Technikerprojekt
+- - Erstellen eines Werkstück-Programmes mittels eines CAM-Systems
 
-- - Fertigung des Technikerprojektes nach der Hausarbeit
+Werkzeugbau:
 
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- - Herstellen einfacher Schnittwerkzeuge
 
-- - Kenntnisse und Anwendung des Qualitätsmanagements
+Installationstechnik:
 
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards
+- - Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserleitungsinstallation
 
-### FACHKUNDE
+Arbeitsvorbereitung:
+
+- - PC-gestützte Auftragsbearbeitung
+
+- - Vor- und Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
+
+Stahlbau:
+
+- - Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad
+
+Automatisierungstechnik:
+
+- - Steuer- und Regeltechnik, Aufbau und Funktion von pneumatischen, elektropneumatischen und elektrohydraulischen Steuerungen
+
+- - Grundlegendes zum Schaltplanlesen und Schaltplanentwerfen
+
+- - Aufbau und Funktion von elektropneumatischen Steuerungen
+
+8. Klasse
+
+Mechanischer Teil
+
+- - Perfektion der Arbeitstechniken an konventionellen und CNC-gesteuerten Werkzeugmaschinen
+
+CNC-Technik:
+
+- - Herstellen komplexer mehrachsiger Werkstücke, Wartung und Instandhaltung von Werkzeugmaschinen
+
+- - Montage und Inbetriebnahme einfacher selbstgefertigter Maschinen, Geräte und Werkzeugen
+
+- - Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden
+
+## FACHKUNDE
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler sollen im Werkstättenunterricht folgende Ziele erreichen:
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Fachkundeunterricht erwerben und diese auch fächerübergreifend anwenden können:
 
-- - die Grundlagen der Elektrotechnik und Elektronik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen können
+- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
 
-- - die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können insbesondere die Vorschriften bezüglich Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden können
+- - sich das für den Beruf der Maschinenbautechnikerin oder des Maschinenbautechnikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von Anlagen und Maschinen aneignen.
 
-- - die gebräuchlichsten Bauelemente kennen, die dazu notwendigen Recherchen anstellen, diese Bauelemente beschreiben und die notwendigsten Datenblätter auch in englischer Sprache lesen können
+- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Maschinen und Geräten erwerben.
 
-- - die dazu notwendigen einschlägigen Berechnungen durchführen können
+- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
 
-- - die Grundlagen der Nachrichtentechnik sicher beherrschen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen
+- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
 
-- - die dazu notwendigen Hilfsmittel der Informationstechnologie einsetzen können
+- - Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
 
-- - Steuerungs- und Regelaufgaben mit den dazu nötigen Sensoren und Aktoren mit elektronischen Mitteln lösen können
+- - die notwendigen einschlägigen Berechnungen durchführen.
 
-- - die Gesetze der Digitaltechnik, Mikrokontrollertechnik und PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen können
-
-- - Normen und Protokolle der wichtigsten Schnittstellen kennen und solche Vorschriften aus diversen Recherchenquellen selbstständig finden können
-
-- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik verwirklichen können
+- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
 
 ### Didaktische Grundsätze:
 
-Die Praxisbezogenheit und die Anwendbarkeit im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung. Mittels Fachrechenübungen und Computersimulationen von diversen Schaltungen ist ein Praxisbezug herzustellen. Besonderes Augenmerk ist auf den Stand der Technik in der Elektronik zu legen. Die Schülerinnen und Schüler sind daher anzuhalten, sich durch eigene Recherchen mit Hilfe der Informationstechnologie einen guten Überblick zu verschaffen und auf dem neuesten Stand zu bleiben. Dazu haben die Schülerinnen und Schüler pro Semester mindestens über ein Thema ein Referat auszuarbeiten.
+Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht.
 
-Bei der Umsetzung der Lehrziele muss auf alle Lerntypen Rücksicht genommen werden. Weiters ist eigenständiges Lernen mittels moderner Technologien (e-Learning) zu fördern.
+Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
 
-In der 5. bis 8. Klasse sind vier Schularbeiten (je Semester zwei zweistündige Schularbeiten) durchzuführen.
+Eigenständige Lern- und Arbeitstechniken wie e-Learning sollen gefördert werden.
+
+Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände, die Anschaulichkeit und Praxisnähe sind anzustreben.
+
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8.Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
 
 ### Lehrstoff:
 
-### 5. Klasse:
+5. Klasse:
+
+Mechanischer Teil
+
+Messtechnik:
+
+- - Grundlagen der Längen und Winkelmessung
+
+- - Toleranzsysteme
+
+- - Oberflächenprüfung
+
+Fertigungstechnik:
+
+- - Spanende Formgebung von Hand: Feilen, Reiben, Gewindeschneiden, Körnen, Anreißen, Sägen
+
+- - Spanende Formgebung mit Maschinen: Bohren, Drehen, Fräsen, Stoßen
+
+- - Schneidwerkstoffe
+
+- - Grundlagen der spanlosen Bearbeitung: Schmieden, Biegen
+
+Maschinen- und Gerätetechnik, Maschinenelemente:
+
+- - Gewinden, Schrauben, Muttern, Sicherungselementen, Stiften, Bolzen, Nieten
+
+Werkstoffkunde:
+
+- - Verarbeitung und Normung von Stahl
+
+- - Eigenschaften und Normung von Gusswerkstoffen
+
+- - Herstellung und Verwendung von Sinterwerkstoffen
+
+- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
+
+- - Fertigungstechnische Eigenschaften der Eisenwerkstoffe
+
+Wärmebehandlung von Stählen:
+
+- - Gefügearten, Glühen, Härten, Anlassen, Vergüten
+
+Elektrotechnischer Teil
 
 - - Grundlagen der Gleichstromtechnik
 
@@ -660,541 +738,191 @@ In der 5. bis 8. Klasse sind vier Schularbeiten (je Semester zwei zweistündige 
 
 - - Sicherheitsmaßnahmen gegen elektrische Unfälle
 
-- - passive Bauelemente in der Elektronik
+- - Schaltung von Widerständen
 
-- - Grundlagen der EMV und ESV
+- - Fehler an elektrischen Anlagen und Schutzmaßnahmen
 
-- - Grundlagen der Digitaltechnik
+- - Grundlagen der Messtechnik
 
-- - Logikfamilien
+6. Klasse:
 
-### 6. Klasse:
+Mechanischer Teil
 
-- - physikalische Grundlagen der Halbleiter
+Messtechnik:
 
-- - Halbleiterbauelemente und deren Einsatz
+- - mechanische, pneumatische und elektronische Feinmessgeräte
 
-- - Übertragungsparameter diverser Schaltungen und Leitungen
+- - Qualitätsmanagement
 
-- - CE-Zeichen, Qualitätsmanagement
+Thermisches Fügen:
 
-- - Grundschaltungen von Operationsverstärkern und deren Anwendung
+- - Schweißverfahren: MIG, MAG, WIG und Elektrodenschweißen
 
-- - Grundlagen Mikrokontroller
+- - Plasmaschneiden, autogenes Brennschneiden
 
-- - Schaltungsanalyse
+- - Kleben
 
-### 7. Klasse:
+- - Grundregeln für Schweißkonstruktionen
 
-- - Steuerungs- und Regelungstechnik mit Sensoren und Aktoren
+- - Prüfen von Schweißverbindungen
 
-- - Schnittstellentechnik
+- - Weichlöten, Hartlöten, Hochtemperaturlöten
 
-- - PC Hardware und Konfiguration
+Maschine und Gerätekunde Maschinenelemente:
 
-- - Netzwerktechnik
+- - Arten, Berechnung und Herstellung von Schraubenfedern
 
-- - BUS-Systeme
+- - Fügen, Fügeverfahren, Press- und Schnappverbindungen
 
-- - OSI 7 Schichtmodell
+- - Fördertechnik
 
-- - DA und AD Wandler
+- - Führungen
 
-- - Schaltungen mit Mikrokontroller in Schaltungstechnik
+Werkstoffkunde:
 
-### 8. Klasse:
+- - Korrosionsschutz
 
-- - Mehrfachausnützung von Leitungen und Kanälen
+Mechanik und Festigkeitslehre:
 
-- - Netzwerktechnik
+- - Grundlagen der Mechanik
 
-- - Protokolle, Betriebssysteme
+- - Grundlagen der Festigkeitslehre
 
-- - Auffrischung der Grundlagen aus dem Stoff der 5. und 6. Klasse
+- - Grundlagen der Statik, Kinematik und Dynamik
 
-- - Auffrischung des Stoffes aus der 7. Klasse
+Umformen:
+
+- - Umformverfahren, Biegeumformen, Zugdruckumformen, Druckumformen
+
+Kunststoffe:
+
+- - Arten, Herstellung
+
+- - Eigenschaften und Verwendung Verbundwerkstoffe
+
+- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
+
+Elektrotechnischer Teil
+
+- - Antriebseinheiten
+
+- - Elektromotoren, Drehstrommotoren, Gleichstrommotoren und Universalmotoren
+
+- - Elektrische Antriebe von Werkzeugmaschinen
+
+- - Automatisierungstechnik
+
+- - Steuerungen und Regelungen
+
+- - Grundlagen für die Lösung von Steuerungsaufgaben
+
+- - Funktionspläne
+
+- - Sensoren und Aktoren
+
+7. Klasse:
+
+Mechanischer Teil
+
+Maschinen- und Gerätetechnik:
+
+- - Innerer Aufbau von Maschinen
+
+- - Funktionseinheiten einer CNC-Maschine
+
+- - Ketten, Kettenräder, Kettentriebe
+
+- - Riemen, Riemenscheiben und Riementriebe
+
+- - Zahnräder und Zahnradgetriebe
+
+- - Gleit- und Wälzlager
+
+- - Gleit- und Wälzlagerdichtungen
+
+- - Wellen- und Nabenverbindungen
+
+Fertigungstechnik:
+
+- - Schleifen, Feinstbearbeitung
+
+Festigkeitslehre:
+
+- - Knickung
+
+- - Zusammengesetzte Beanspruchung (Torsion und Biegung)
+
+Maschinenelemente:
+
+- - Arten von Kupplungen und deren Berechnungsgrundlagen
+
+- - Wälzführungen, Wälzgewindetriebe
+
+- - Fertigungseinrichtungen, Handhabungseinrichtungen
+
+CE-Kennzeichnung und Maschinensicherheitsverordnung:
+
+- - Maschinen und Geräte sicher gestalten beziehungsweise planen
+
+Elektrotechnischer Teil
+
+- - PC-Grundlagen: Hardware, Schnittstellenüberblick, BUS-Systeme, Netzwerke
+
+- - Steuerungs- und Regelungstechnik
+
+- - elektrische Steuerungen
+
+- - Robotik
+
+8. Klasse:
+
+Mechanischer Teil
+
+Maschinen- und Gerätetechnik:
+
+- - Wiederholung und Verknüpfung konkreter Anwendungen des gesamten Fachkundestoffes im Zuge der Entwicklung des Technikerprojektes
+
+- - Vorbereitung auf den theoretischen Teil der fachlichen Abschlussprüfung
+
+Elektrotechnischer Teil
+
+- - Automatisierungstechnik
 
 ## KONSTRUKTIONSLEHRE
 
 ### Bildungs- und Lehraufgabe:
 
-Ziel des Unterrichts ist die normgerechte Erstellung einfacher technischer Zeichnungen mit einem CAD Programm. Die Schülerinnen und Schüler sollen dabei die Möglichkeiten der mechanischen Verbindungen und Oberflächenbehandlungen kennen lernen. Sie sollen bei der Konstruktion auf die Materialeigenschaften in Bezug auf Festigkeit, Leitwert und elektrische bzw. magnetische Schirmwirkung eingehen können.
+Die Schülerinnen und Schüler sollen folgende Kompetenzen der Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
+
+- - die Fähigkeit und Kenntnis zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen erlangen.
+
+- - unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD-Systemen, aber auch von Hand ab der 5. Klasse Zeichnungen erstellen.
+
+- - an Hand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen.
+
+- - die verschiedensten mechanischen Verbindungen und Oberflächenbehandlungen konstruktiv anwenden.
 
 ### Didaktische Grundsätze:
 
-Die Vielseitigkeit der Methoden, die Häufigkeit der Anwendungen in der Praxis sowie die vorhandene Werkstoffe und CAD-Programme sind die wichtigsten Kriterien für die Unterrichtsgestaltung. Es ist darauf zu achten, dass die Schülerinnen und Schüler selbstständig lernen auch mit anderen CAD-Programmen umzugehen. Die Schülerinnen und Schüler sind zu befähigen mit Hilfe von normierten Materialeigenschaften auch zukünftige neue Materialien für elektronische Geräte einsetzen und entsprechende Bearbeitungsmöglichkeiten veranlassen zu können. In diesem Zusammenhang ist es wichtig die Lehrinhalte dem Stand der Technik anzupassen.
+Die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der Praxis sowie die verwendeten Werkstoffe und CAD-Programme sind die wichtigsten Kriterien für die Unterrichtsgestaltung.
+
+Die Vielseitigkeit der Methoden soll durch projektartige Aufgabenstellungen mit bereichs- und fächerübergreifenden Themenstellungen gewährleistet werden.
+
+Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8. Klasse ist pro Schuljahr eine zweistündige Schularbeit durchzuführen.
+
+In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen.
 
 ### Lehrstoff:
 
-### 5. Klasse:
-
-- - Einführung 3D-CAD
-
-- - Materialeigenschaften für den Einsatz in elektronischen Geräten
-
-- - mechanische Bearbeitungsmöglichkeiten
-
-## bb) MECHATRONIK
-
-## WERKSTÄTTE
-
-### Bildungs- und Lehraufgabe:
-
-Der Werkstättenunterricht hat folgende Ziele:
-
-- - Herstellen facheinschlägiger Werkstücke
-
-- - fachgerechte und fürsorgliche Handhabung der Maschinen und Werkzeuge
-
-- - fachgerechter und ökonomischer Einsatz der Werk- und Hilfsstoffe
-
-- - richtige Wahl der geeigneten Bearbeitungsverfahren
-
-- - Anwendung der Fachsprache
-
-- - Beachtung der facheinschlägigen Sicherheitsvorschriften
-
-- - Ordnung am Arbeitsplatz
-
-- - Erstellen von Arbeitsplänen und eines wöchentlichen Werkberichtes
-
-- - Einhaltung vorgegebener Toleranzen
-
-- - Maßnahmen zur Qualitätssicherung
-
-- - erforderliche Grundlagen der Steuer- und Regeltechnik, insbesondere der analogen und digitalen Steuerungstechnik
-
-- - Kenntnisse über mechatronische Systeme
-
-- - praktische Übungen zur Festigung fachtheoretischer und fachpraktischer Kenntnisse
-
-### Didaktische Grundsätze:
-
-Die Lehrerinnen und Lehrer haben folgende fachdidaktischen Anliegen und Erfordernisse zu berücksichtigen:
-
-- - allmähliche Anhebung des Schwierigkeitsgrades
-
-- - Förderung der Selbstständigkeit der Schülerinnen und Schüler durch Verringerung der Anweisungen
-
-- - Einbeziehung der Schülerinnen und Schüler in die Werkstätten- und Arbeitsorganisation
-
-- - Praxisbezug ist durch vorrangige Herstellung nutzbarer und funktioneller Werkstücke herzustellen
-
-- - Koordination mit dem Konstruktionslehre-Unterricht zur Mitgestaltung der herzustellenden Werkstücke
-
-- - die Schülerinnen und Schüler haben einen wöchentlichen Werkbericht zu erstellen
-
-- - Hinführung der Schülerinnen und Schüler auf eine praktische Klausurarbeit (Gesellenstück) zwischen 60 und 80 Stunden am Ende der 8. Klasse
-
-- - in Teilbereichen ist blockweiser Unterricht durchzuführen
-
-- - Einzel- und Gruppenarbeiten zur Förderung selbstständigen Arbeitens, sozialen Verhaltens und gruppendynamischer Prozesse sind in den Unterricht einzubauen
-
-- - die Schülerinnen und Schüler sind zum Anfertigen von Prüfprotokollen und Laborberichten anzuhalten
-
-- - praxisnahe und zeitgemäße Aufgabenstellungen sind entsprechend den fachtheoretischen und fachpraktischen Kenntnissen unter Verwendung moderner Unterrichtsmittel zur Erarbeitung und anschaulichen Darstellung von Zusammenhängen anzuwenden
-
-### Lehrstoff:
-
-### 5. Klasse:
-
-### Mechanischer Teil
-
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften
-
-- - Ordnung am Arbeitsplatz
-
-- - Messen und Feilen
-
-- - Anreißen, Körnen, Zentrieren, Bohren, Senken, Reiben, Gewindeschneiden
-
-- - Biegen, Richten, Treiben, Falzen, Strecken
-
-- - Schmieden
-
-- - einfache Dreh- und Fräsarbeiten
-
-- - Stoßen
-
-- - einfache Schleifarbeiten
-
-### Elektronischer Teil
-
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften
-
-- - Ordnung am Arbeitsplatz
-
-- - Kennenlernen von Schaltzeichen
-
-- - Löten
-
-- - Benennen, Zurichten, Verlegen und Anschließen von Leitungen
-
-### 6. Klasse:
-
-### Mechanischer Teil
-
-- - einfaches Härten, Härteprüfung
-
-- - Lötarbeiten mit erhöhtem Schwierigkeitsgrad
-
-- - Elektroschweißen:
-
-  - - Bedienung und Durchführung gängiger Schweißtechnologien
-
-  - - Ausführung verschiedener Schweißtechniken
-
-  - - Herstellen gängiger Nahtarten
-
-  - - Schweißen von Stahl, Gusseisen und NE - Metallen
-
-- - Autogenschweißen:
-
-  - - Einhalten der Sicherheitsvorschriften
-
-  - - Anwenden verschiedener Schweißtechniken und Nahtarten
-
-- - Brennschneiden von Hand und mittels Brennschneidgeräten
-
-- - Plasmaschneiden
-
-- - fachgerechte Verwendung und Handhabung des Winkelschleifers
-
-- - Kleben von Metallen
-
-- - Handhabung von Präzisionsmessgeräten
-
-- - Dreharbeiten: Abstechen, Rändeln, Schneiden einfacher metrischer Innen- und Außengewinde, Kegel- und Formdrehen, zwischen Spitzen drehen, Schleifen einfacher Drehmeißel
-
-- - Planschleifarbeiten
-
-- - händische und maschinelle Herstellung von Zug- und Druckfedern
-
-- - Kunststoffbearbeitung
-
-- - Wärmebehandlung von Stahl
-
-- - Stahlbau: Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten
-
-### 7. Klasse:
-
-### Mechanischer Teil
-
-- - Drehen:
-
-  - - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Supportschleifer, Plan- und Aufspannscheibe
-
-  - - Drehen genauer Passungen
-
-  - - Stoßen von Passfedernabennuten
-
-  - - Fein- und Außermittigdrehen
-
-  - - ein- und mehrgängige bzw. rechts- und linksgängige metrische und zöllige Gewinde drehen
-
-- - Fräsen:
-
-  - - Teilarbeiten
-
-  - - Stoßarbeiten
-
-  - - Arbeiten mit Zentrikator und Ausdrehapparat
-
-  - - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
-
-- - CNC - Technik:
-
-  - - Maschinenbedienung
-
-  - - Vermessen von Werkzeug und Werkstück
-
-  - - Betriebsarten
-
-  - - Programmierung einfacher Drehteile und 2 D - Frästeile
-
-- - Herstellen einfacher Schnittwerkzeuge
-
-- - Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserinstallation
-
-- - Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad
-
-### Automatisierung
-
-- - Steuer- und Regeltechnik
-
-- - Aufbau und Funktion von pneumatischen, hydraulischen und elektrohydraulischen Steuerungen
-
-- - Aufbau und Simulation pneumatischer, elektropneumatischer und SPS - Steuerungen
-
-### Elektronischer Teil
-
-- - Ansteuerung elektromechanischer Bauelemente
-
-- - Ansteuerung pneumatischer und hydraulischer Bauelemente
-
-- - Sensorik und Aktorik
-
-- - SPS Programmierung
-
-- - Mikrokontrollertechnik, Programmieren von Mikrokontrollern
-
-- - PC Schnittstellen, Ansteuerung elektrischer und elektromechanischer Baugruppen
-
-- - Kennenlernen von Steuer- und Regelkreisen
-
-### 8. Klasse:
-
-### Mechanischer Teil
-
-- - Perfektion der Arbeitstechniken an konventionellen und CNC - gesteuerten Werkzeugmaschinen
-
-- - CNC - Technik: Herstellen komplexer mehrachsiger Werkstücke
-
-- - Wartung und Instandhaltung von Werkzeugmaschinen
-
-- - Montage und Inbetriebnahme einfacher selbstgefertigter Maschinen, Geräte und Werkzeuge
-
-- - am Ende der 8. Klasse: zweiwöchige praktische Klausur - Herstellung des Werkstückes des Technikerprojektes
-
-### Automatisierung
-
-- - Aufbau und Funktion von elektropneumatischen Steuerungen; analoge und digitale Steuerungstechnik
-
-- - Messtechnik: angewandte Labor - Messtechnik
-
-- - Arbeitsvorbereitung: PC - unterstützte Auftragsbearbeitung, Vor- u. Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
-
-### Elektronischer Teil
-
-- - Übungen an Maschinen und Geräten
-
-- - am Ende der 8. Klasse: zweiwöchige praktische Klausur - Herstellung eines komplexen Werkstückes (Technikerprojekt)
-
-## FACHKUNDE
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler sollen sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
-
-Sie sollen sich das für den Beruf der Mechatronikerin bzw. des Mechatronikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von mechatronischen Anlagen und Maschinen aneignen.
-
-Sie sollen Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie, erwerben.
-
-Die Schülerinnen und Schüler sollen aufbauendes Grundlagenwissen in den Grundbeziehungen der einzelnen Teilbereiche an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
-
-### Didaktische Grundsätze:
-
-- - in Teilbereichen ist blockweiser Unterricht durchzuführen
-
-- - globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden ist durch Projektarbeiten zu fördern
-
-- - die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände ist herzustellen
-
-- - die Darlegung der Anwendbarkeit durch Anschaulichkeit und Praxisnähe ist anzustreben
-
-- - fachspezifische, mathematische Grundlagen sind an ausgewählten Unterrichtsbeispielen anzuwenden
-
-### Lehrstoff:
-
-### 5. Klasse:
-
-### Mechanischer Teil
-
-- - Messtechnik
-
-  - - Grundlagen der Längen- und Winkelmessung
-
-  - - Toleranzsysteme
-
-- - Fertigungstechnik
-
-  - - maschinelle spanabhebende Bearbeitung: Bohren, Reiben, Gewindeschneiden, Fräsen, Stoßen, Drehen
-
-  - - händische spanabhebende Bearbeitung: Feilen, Anreißen, Körnen, Nieten
-
-  - - Schneidwerkstoffe
-
-  - - Grundlagen der händischen spanlosen Bearbeitung: Schmieden, Löten
-
-- - Maschinenelemente
-
-  - - Gewinde, Schrauben, Muttern, Sicherungselemente, Stifte, Bolzen, Nieten
-
-- - Werkstoffkunde
-
-  - - Herstellung, Verarbeitung und Normung von Stahl
-
-  - - Eigenschaften und Normung von Gusswerkstoffen
-
-  - - Herstellung und Verwendung von Sinterwerkstoffen
-
-  - - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
-
-### Elektronischer Teil
-
-- - elektronische Grundgrößen
-
-  - - Ladung, Spannung, elektrischer Strom, elektrischer Widerstand, Ohmsches Gesetz, Widerstand und Temperatur, Stromdichte, einfache passive Bauteile
-
-- - Grundschaltungen
-
-  - - Reihenschaltung, Parallelschaltung, gemischte Schaltungen, Spannungsteiler, Messbereichserweiterung bei Spannungs- und Strommessern
-
-- - Leistung, Arbeit, Wärme
-
-  - - elektrische Leistung, elektrische Arbeit, mechanische Leistung, Wirkungsgrad, Temperatur und Wärme
-
-- - Spannungserzeuger
-
-  - - Arten der Spannungserzeugung, belasteter Spannungserzeuger, Anpassung, Schaltung von Spannungserzeugern
-
-- - Wechselstromtechnik
-
-  - - Wechselspannung, Wechselstrom
-
-- - Spannung und elektrisches Feld
-
-  - - Kondensator, Kondensator im Gleichstromkreis, Kondensator im Wechselstromkreis
-
-- - Digitaltechnik
-
-  - - Grundlagen der Schaltalgebra, Grundschaltungen, Binärcode, BCD-Code
-
-### 6. Klasse:
-
-### Mechanischer Teil
-
-- - Messtechnik
-
-  - - Fein- u. Oberflächenmesstechnik
-
-allgemeine Prüfverfahren
-
-- - Fertigungstechnik
-
-  - - Schweißen: Autogen-, MIG/MAG-, WIG- und Elektrodenschweißen, Plasmaschneiden, autogenes Brennschneiden
-
-  - - Kleben, Stoßen, Schleifen, Feinstbearbeitung
-
-- - Maschinenelemente
-
-  - - Arten, Berechnung und Herstellung von Stahlfedern
-
-  - - Elemente des Wellenstranges
-
-  - - Gleit- und Wälzlager, Dichtungen
-
-  - - Zahnräder und Zahnradgetriebe
-
-  - - Ketten, Kettenräder und Kettentriebe
-
-  - - Riemen, Riemenscheiben und Riementriebe
-
-  - - Seile und Zubehör
-
-- - Werkstoffkunde
-
-  - - Korrosionsschutz, Wärme- u. Oberflächenbehandlung von Stahl und NE - Metallen
-
-  - - Kunststoffe und deren Verarbeitung
-
-- - Mechanik und Festigkeitslehre
-
-  - - Grundlagen der Mechanik
-
-  - - Grundlagen der Reibungswärme
-
-  - - Grundlagen der Statik, Kinematik und Dynamik
-
-- - Messtechnik
-
-  - - pneumatische und elektrische Messgeräte
-
-  - - Sinuslineal
-
-### Elektronischer Teil
-
-- - Bauteile
-
-  - - Kenntnisse aller aktiven Bauteile
-
-  - - Sensorik und Aktorik
-
-- - Schaltungstechnik
-
-  - - Analysieren von einfachen analogen und digitalen Schaltungen
-
-### 7. Klasse:
-
-### Mechanischer Teil
-
-- - Fertigungstechnik
-
-  - - CNC - Technik: Maschinen, Bedienung, Programmiertechnik
-
-  - - Werkzeug- und Vorrichtungsbau - Grundlagen
-
-  - - Installationstechnik - Grundlagen
-
-  - - Stahlbau - Grundlagen
-
-- - Maschinenelemente
-
-  - - Kupplungen - Konstruktionsprinzipien, Berechnungsgrundlagen
-
-  - - Wälzführungen
-
-  - - Sondergetriebe
-
-- - Mechanik und Festigkeitslehre
-
-  - - Grundlagen der Festigkeitslehre
-
-  - - Zug, Druck, Biegung, Torsion, Abscherung
-
-### 8. Klasse:
-
-### Mechanischer Teil
-
-- - Fertigungstechnik
-
-  - - Fertigungssteuerungssysteme
-
-  - - Gestaltungsrichtlinien von Serien und Massenprodukten, von wartungs-, montage- und bedienungsfreundlichen Produkten sowie von optisch hochwertigen und lebensdaueroptimierten Produkten
-
-- - Wiederholung des gesamten Stoffgebietes und Vorbereitung zur Klausur
-
-## KONSTRUKTIONSLEHRE
-
-### Bildungs- und Lehraufgabe:
-
-Ziel des Unterrichts ist der Erwerb von Fähigkeiten und Kenntnissen zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD - Systemen bereits ab der 5. Klasse.
-
-Die Schülerinnen und Schüler sollen anhand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen können.
-
-### Didaktische Grundsätze:
-
-- - projektartige Aufgabenstellungen mit bereichs- und fächerübergreifenden Themenstellungen und systematischer Darstellung sind an die Schülerinnen und Schüler zu richten
-
-- - praxisübliche Unterlagen und Behelfe sowie CAD - Systeme sind zu verwenden
-
-- - in der 5. bis 7. Klasse sind vier Schularbeiten (je Semester zwei zweistündige Schularbeiten) durchzuführen; in der 8. Klasse ist ein Technikerprojekt im Zeitausmaß von maximal 80 Stunden durchzuführen
-
-### Lehrstoff:
-
-### 5. Klasse:
-
-### Mechanischer Teil
+5. Klasse:
 
 - - Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe
 
-- - Normalansicht und axonometrische Darstellungsarten
-
-- - Skizzieren von Modellen
+- - Darstellung in 3D-Ansichten und axonometrische Darstellungsarten
 
 - - Schnittdarstellungen
 
-- - vereinfachte bzw. sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubverbindungen
+- - Vereinfachte beziehungsweise sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubenverbindungen
 
 - - Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken
 
@@ -1204,27 +932,13 @@ Die Schülerinnen und Schüler sollen anhand von Plänen und Zeichnungen berufss
 
 - - Konstruktion und Darstellung von Durchdringungen und Verschneidungen
 
-- - Zeichnen von gebogenen bzw. abgewinkelten Blechteilen
+- - Zeichnen von gebogenen beziehungsweise abgewinkelten Blechteilen
 
-- - CAD - Technik
+- - Einführung in das CAD-System und Handhabung von Ausgabegeräten
 
-  - - Systemaufbau und Systemhandhabung, Datensicherung
+6. Klasse
 
-  - - grundlegende Zeichnungsmethoden
-
-  - - Schraffieren und Bemaßen von Werkstücken
-
-  - - Zeichnungstext und Stückliste
-
-  - - Editieren von Zeichnungen und Texten
-
-  - - Handhabung von Ausgabegeräten
-
-### 6. Klasse:
-
-### Mechanischer Teil
-
-- - Angaben zur Wärme- und Oberflächenbehandlung
+- - Angaben zur Wärme und Oberflächenbehandlung
 
 - - Textangaben in Zeichnungen
 
@@ -1232,204 +946,866 @@ Die Schülerinnen und Schüler sollen anhand von Plänen und Zeichnungen berufss
 
 - - Tolerierung von Werkstücken
 
-- - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, Zahnräder- und Getrieben, Ketten, Kettenräder und -trieben, Riemen, Riemenscheiben und -trieben, Wälzlager, inklusive sinnbildlicher Darstellung, Gleitlagern, Seilrollen, Dichtungen
+- - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, 3DZeichentechniken
 
-- - 3 D - Zeichentechniken
+- - Blechwerkstücke
 
-### 7. Klasse:
+7. Klasse
 
-### Mechanischer Teil
+- - Darstellung und Bemaßung von CNC-Dreh- und Fräswerkstücken
 
-- - Darstellung und Bemaßung von CNC - Dreh- und Fräswerkstücken
+- - Konstruktion einfacher Schnitt- und Biegewerkzeuge
 
-- - Konstruktion einfacher
+- - Schweiß- und Spannvorrichtungen
 
-  - - Schnitt- und Biegewerkzeuge
+- - Zahnräder und Getriebe, Ketten, Kettenräder und Kettentriebe, Riemen, Riemenscheiben und Riementriebe, Wälzlager, Gleitlager, Seilrollen, Dichtungen
 
-  - - Schweiß- und Spannvorrichtungen
+- - Kupplungen
 
-  - - Kupplungen
+- - Isometrische Darstellung von Rohrleitungsinstallationen
 
-- - isometrische Darstellung von Rohrleitungsinstallationen
+- - CAD-Technik
 
-- - Darstellung einfacher pneumatischer und elektrischer Schaltungen
+- - Komplexe Konstruktionsaufgaben
 
-- - CAD - Technik
+- - Festigen der 3D-Zeichentechniken
 
-  - - komplexe Konstruktionsaufgaben
+- - Planen und Steuern von Arbeitsabläufen mit Hilfe des Projektmanagement-Systems
 
-  - - 3 D - Zeichentechniken
-
-### 8. Klasse:
-
-### Mechanischer Teil
+8. Klasse
 
 - - Grundlagen der Projektorganisation
 
 - - Systematik und Teamarbeit in der Konstruktionstechnik
 
-- - fertigungsbezogene Konstruktionen
-
 - - Erarbeiten und Konstruieren des Technikerprojektes
 
-  - - Auswahl des Werkstückes
+- - Erstellen der Zusammenstellungszeichnung mit Stückliste
 
-  - - Erstellen der Zusammenstellungszeichnung mit Stückliste
+- - Erstellen der Detailzeichnungen
 
-  - - Erstellen der Einzelteilzeichnungen
-
-## cc) TISCHLEREI
-
-## WERKSTÄTTE
+## BETRIEBSWIRTSCHAFTSLEHRE
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schüler sollen die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instand halten können. Sie sollen die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen. Die Schüler sollen facheinschlägige Erzeugnisse herstellen können. Auch alte Handwerkstechniken aus den verschiedenen Stilepochen sollen die Schüler kennenlernen. Sie sollen die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache beschreiben und erklären können sowie die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Die Schülerinnen und Schüler sollen
+
+- - wirtschaftliche Zusammenhänge erkennen
+
+- - Einsicht in betriebliche Abläufe gewinnen
+
+- - geschult werden, zu betriebswirtschaftlichen Problemen kritisch Stellung zu nehmen.
+
+### Didaktische Grundsätze:
+
+Praxisnahe Vermittlung und Diskussion des Lehrstoffs.
+
+### Lehrstoff:
+
+8. Klasse:
+
+Aufgaben der Wirtschaft; Grundlagen:
+
+- - Querverbindungen zur Volkswirtschaftslehre
+
+- - Arbeitsteilung – Interessenvertretungen
+
+- - Der Markt
+
+- - Produktionsfaktoren, insbesondere Personalpolitik und Menschenführung
+
+- - Unternehmensziele
+
+- - Betriebsarten
+
+- - Betriebliche Organisation
+
+- - Unternehmensrechtsformen
+
+Betriebliches Rechnungswesen:
+
+- - Finanzbuchhaltung: Grundbegriffe, Einnahmen-Ausgaben-Rechnung, Doppelte Buchhaltung mit Verbuchung laufender Geschäftsfälle und Abschluss
+
+- - Kostenrechnung: Kostenarten-, Kostenstellen- und Kostenträgerrechnung in Handels- und Produktionsbetrieben
+
+- - Statistik (Kennzahlen)
+
+- - Planungsrechnung
+
+- - Bilanz- und Erfolgsanalyse
+
+Beschaffung, Einkauf:
+
+- - Kaufvertrag, Schriftverkehr, Lagerkennzahlen, ABC-Analyse
+
+- - Zahlungsverkehr
+
+- - Wechsel
+
+Finanzen:
+
+- - Arten der Finanzierung
+
+- - Finanzplanung, Liquidität, Finanzkennzahlen
+
+- - Investition, Investitionsrechnung
+
+Absatz und Marketing:
+
+- - Marktforschung
+
+- - Marketing-Mix
+
+Kostenlehre und Preispolitik:
+
+- - Kosten- und Ertragskurven, kritische Punkte, fixe und variable Kosten
+
+- - Deckungsbeitragsrechnung
+
+Steuerlehre:
+
+- - Steuerkarten, Steuerermittlung, Steuerentrichtung, Steuertermine
+
+Rechtskunde:
+
+- - Grundzüge, Querverbindungen
+
+Geldanlage und Wertpapiere
+
+## bb) Mechatronik
+
+## WERKSTÄTTE UND PRODUKTIONSTECHNIK
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+
+- - technische Unterlagen lesen und anwenden.
+
+- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
+
+- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
+
+- - die erforderlichen Materialien nach technischen und wirtschaftlichen Kriterien auswählen und überprüfen.
+
+- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
+
+- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
+
+- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
+
+- - die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache auch in Englisch analysieren und präsentieren.
+
+### Didaktische Grundsätze:
+
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
+
+Ab der 6. Klasse werden Kenntnisse und Arbeitsabläufe an Projekten erprobt.
+
+Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
+
+- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
+
+- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
+
+- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
+
+- - Lernkompetenz (wie selbst gesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+
+- - Recherchekompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
+
+Um den Lernerfolg zu sichern, ist für jeden Werkstättenunterricht ein Lerntagebuch in Form eines Lernjournals oder eines Werkstättenwochenbuches zu führen.
 
 ### Lehrstoff:
 
 5. Klasse:
 
-Kenntnisse und Anwendung der Sicherheitsvorschriften. Handhabung und Instandhaltung der Werkzeuge und Geräte. Führung eines Werkstattberichtsheftes. Grundkenntnisse in der Auswahl und Lagerung der Werk- und Hilfsstoffe.
+Mechanik
 
-Anfertigung der entsprechenden Zeichnung nach ÖNORM und Brettaufriß. Holzliste oder Stückliste anfertigen.
+- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
 
-Herstellung von Holzverbindungen anhand von vorgegebenen Werkstücken (Truhe; Schlitzrahmen, Falzrahmen, Nutrahmen usw.), wobei hauptsächlich kleinere Massivholzmöbel in Frage kommen. Einfache Oberflächenbehandlung (beizen, wachsen, lackieren usw.).
+- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden Biegen
+
+- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine
+
+- - Kenntnisse CNC-Bearbeitungsmaschinen
+
+- - Kenntnisse der Oberflächenbearbeitung
+
+Elektrotechnik
+
+- - Kenntnisse der einschlägigen Sicherheitsvorschriften, von Normen und Umweltstandards
+
+- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen
+
+- - Anschließen und Inbetriebnahme von elektrischen Geräten
+
+Elektronik
+
+- - Kenntnisse der elektronischen Bauelemente der Digital- und Analogtechnik
+
+- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+
+- - Umgang mit technischen PC-Programmen
+
+- - Grundlagen der Programmierung von SPS
+
+Mess-, Steuerungs- und Regeltechnik
+
+- - Handhaben von Mess- und Prüfgeräten
+
+- - Messen von elektrischen Größen
 
 6. Klasse:
 
-Anfertigung von einfachen Einrichtungsgegenständen: Betten, Tische, Bänke, Küchenmöbel usw.
+Mechanik
 
-Möbel einfacher Art aus Massivholz, einfache Fenster und Türen.
+- - Kenntnisse von einfachen mechatronischen Geräten
 
-Anfertigung von Brettaufrissen.
+- - Einstellen und Überprüfen von mechanischen Parametern
 
-Schärfen aller in der Werkstätte anfallenden Werkzeuge, Schärf- und Wartungsdienst.
+- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Geräten
 
-Anfertigung von Einlagebrettern (Kreissäge), einschneiden. Klotz (Bandsäge) usw.
+- - Zurichten, Verlegen und Reparieren von Druckmittel führenden Leitungen
 
-Oberflächenbehandlung mit verschiedenen Beizen und Lacken.
+Elektrotechnik
 
-7. Klasse:
+- - Arbeiten mit elektrischen Bauelementen
 
-Anfertigung von furnierten Einrichtungsgegenständen, zB Internatskästen, Anrichten, Schreibtische, Kommoden usw.
+Elektronik
 
-Küchenmöbel in Kunststoffplatten.
+- - Fertigung, Bestückung und Prüfung von Leiterplatten
 
-Tische schwieriger Bauart, Stühle.
+- - Aufbau von Verstärkerschaltungen
 
-Verbundfenster, Türen, einfache Treppen.
+- - Anfertigung von Schaltplänen mit CAD
 
-Zeichnen der Brettaufrisse.
+Mess-, Steuerungs- und Regeltechnik
 
-Rationelles und unfallfreies Arbeiten an den Maschinen.
+- - Messen von elektrischen Parametern
 
-Oberflächenbehandlung: die verschiedenen Beiztechniken (Wasser-, Spiritus-, Spritz-, Struktur- und Positivbeizen). Schellack, Nitrolack, SH-Lack, DD-Lack usw.
+- - Erstellen von einfachen SPS-Programmen
 
-8. Klasse:
+7. Klasse
 
-Sicheres, selbständiges, unfallfreies Arbeiten an allen Maschinen. Beherrschung aller wesentlichen in der Tischlerei vorkommenden Arbeitstechniken.
+Mechanik
 
-Entwurf- und Detailzeichnung, Brettaufriß.
+- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Anlagen
 
-Alle Arten von Oberflächenbehandlung.
+Elektrotechnik
 
-Der Zeitfaktor soll bei allen Arbeiten berücksichtigt werden.
+- - Funktionskontrollen mit Dokumentation von mechatronischen Anlagen
 
-Anfertigen des Lehrabschlußstückes (Gesellenstück).
+- - Störungsbehebung von mechatronischen Anlagen
 
-### Didaktische Grundsätze:
+Elektronik
 
-Einführung in die Handhabung der Werkzeuge und Ausführung verschiedener einfacher Konstruktionen in Verbindung mit der Konstruktionslehre und unter Einbindung des Lehrstoffes aus dem Unterrichtsgegenstand,Fachkunde`.
+- - Bau von mechatronischen Geräten auf Grund von Schaltplänen
 
-Die Arbeitsvorgänge und der konstruktive Aufbau der Werkstücke sollen im Werkstättenberichtsheft in exakter Fachsprache und in Verbindung von technischen Skizzen und Zeichnungen protokolliert werden. Einführung und Ausbildung des Schülers im Werkstättenriß (Brettriß).
+Mess-, Steuerungs- und Regeltechnik
 
-Besonderes Augenmerk ist in allen Unterrichtsstufen auf die Unterweisung in der Unfallverhütung zu legen.
+- - Erstellen von Programmen für SPS und Mikrokontroller
 
-Besonders anzustreben ist, daß die Schüler in den fachtheoretischen Fächern (Konstruktionslehre, Fachkunde) den jeweiligen Auftrag für die Werkstätte mitentwickeln und anschließend selbst bauen können. In diesem Fall wird den Schülern besonders klar, wie wichtig das Zusammenwirken von Theorie und Praxis ist; andererseits aber auch, wie schwierig es ist, die richtigen Voraussetzungen zu erstellen, um Funktion, Form und Wirtschaftlichkeit in Einklang zu bringen.
+8. Klasse
+
+Mechanik
+
+- - Systematische mechanische Fehlersuche an komplexen mechatronischen Anlagen
+
+- - Inbetriebnahme und Einstellen von komplexen mechatronischen Fertigungsanlagen
+
+Elektrotechnik
+
+- - Systematische elektrische Fehlerbehebung an Sensoren, Aktoren und Verkabelung von komplexen mechatronischen Anlagen
+
+- - Systematische Fehlerbehebung an Programmen von komplexen mechatronischen Anlagen
+
+Elektronik
+
+- - Reparieren von elektronischen Platinen
+
+Mess-, Steuerungs- und Regeltechnik
+
+- - Strukturierte anwenderspezifische Programmierung von SPS
+
+- - Arbeiten mit Regelstrecken und Regelkreisgliedern
 
 ## FACHKUNDE
 
 ### Bildungs- und Lehraufgabe:
 
-Kenntnis der Hand- und Gemeinschaftswerkzeuge, Maschinen und Betriebsmittel. Eigenschaften und Behandlung der facheinschlägigen Werk- und Hilfsstoffe. Kenntnis der Halbfabrikate.
+Die Schülerinnen und Schüler sollen im Fachkundeunterricht folgende Kompetenzen erwerben und diese auch fächerübergreifend anwenden können:
 
-5. Klasse: Lehrstoff:
+- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe, elektronischen und elektrischen Bauteile erwerben und die zur Bauteil- oder Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
 
-Einfache Handwerkzeuge, Kleinmaschinen und Geräte, Unfall- und Brandverhütung, Werkstättenräume.
+- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie erwerben.
 
-Vorkommen, Gewinnung und Eigenschaften des Holzes. Normungen im Holzhandel. Lagerung und Trocknung.
+- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
 
-Hilfsstoffe der Holzbearbeitung, zB Leime, Nägel, Schrauben usw.
+- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
+
+- - die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können. Insbesondere sollen sie die Vorschriften bezüglich Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden.
+
+- - elektrische, elektronische und mechatronische Bauelemente auswählen und diese fachgerecht einsetzen.
+
+- - über ITK Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
+
+- - die notwendigen einschlägigen Berechnungen durchführen können.
+
+- - Grundlagen der Elektro-Magnetischen-Verträglichkeit (EMV) und der Elektrostatischen Entladung (ESD) verstehen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen.
+
+- - Gesetze der Digitaltechnik, der Mikrokontrollertechnik und des PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen.
+
+- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
+
+- - mit Steuerungen und Regelungen und den dazu nötigen Sensoren und Aktoren umgehen.
+
+- - mechatronische Lösungen und Probleme auf Deutsch und Englisch präsentieren.
+
+### Didaktische Grundsätze:
+
+Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht. Besonderes Interesse ist auf den Stand der Technik in der Mechatronik zu legen.
+
+Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
+
+Eigenständige Lern- und Arbeitstechniken wie zB e-Learning sollen gefördert werden.
+
+Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände und die Anschaulichkeit und Praxisnähe ist anzustreben.
+
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+
+### Lehrstoff:
+
+5. Klasse:
+
+Konstruktionstechnik
+
+- - Kenntnisse von CAD-Systemen
+
+- - Werkzeichnungen von Bauteilen und einfachen Baugruppen
+
+- - Lesen von technischen Zeichnungen
+
+Messtechnik Mechanik
+
+- - Kenntnisse der Längen und Winkelmessung
+
+- - Toleranzsysteme
+
+Werkzeugtechnik
+
+- - Werkzeuge in der Mechatronik
+
+- - Maschinen in der Mechatronik
+
+Werkstoffkunde
+
+- - Eigenschaften und Normung von Stahl
+
+- - Herstellung und Verwendung von Sinterwerkstoffen
+
+- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
+
+- - Eigenschaften und Verwendung von Kunststoffen
+
+- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
+
+Elektrotechnik
+
+- - Kenntnisse der Gleichstromtechnik
+
+- - Sicherheitsmaßnahmen gegen elektrische Unfälle
+
+- - Grundlagen der elektromagnetischen Verträglichkeit und elektrostatischen Entladung
+
+- - Grundlagen der Messtechnik
+
+Elektronik
+
+- - Grundlagen der Digitaltechnik
+
+- - Passive Bauelemente in der Elektronik
 
 6. Klasse:
 
-Unfallverhütung und rationelles Arbeiten an den Maschinen. Alle Maschinen in der Reihenfolge des Arbeitsablaufes werden durchgenommen (zB Ablängesäge, Besäumsäge, Kreissäge, Abrichthobelmaschine usw.).
+Konstruktionstechnik
 
-Pflege der Maschinen und Werkzeuge. Das Schärfen der Werkzeuge (Kreissäge und Bandsägeblatt, Streifenhobelmesser, Profilmesser usw.).
+- - Konstruktionen von Baugruppen und einfachen Geräten
 
-Antriebsarten, Kraftübertragung, Übersetzungen, Faktoren der Zerspannung;
+- - Technische Beschreibung und Dokumentation
 
-Druckluftanlagen, Spritzanlagen, Absauganlagen, Montagetechnik, Trockenkammer.
+Mechanik
+
+- - Kraft, Drehmoment Gewindetriebe
+
+- - Freimachen von Bauteilen
+
+- - Zerlegung von Kräften in Komponenten
+
+- - Bestimmung von Lagerkräften. Schwerpunkt
+
+- - Beanspruchungsarten, Spannungsarten, Belastungsfälle und Festigkeitswerte
+
+- - Haft- und Gleitreibung, Seilreibung, Rollwiderstand
+
+- - Achsen und Wellen, Gleitlager, Wälzlager, Führungen
+
+Elektrotechnik
+
+- - Grundlagen der Schaltungsanalyse
+
+Elektronik
+
+- - Kenntnisse der Wechselstromtechnik
+
+- - Schaltvorgänge an RL- und RC-Gliedern
+
+- - Grundlagen der Halbleitertechnik und Funktion und Anwendung der Halbleiterbauelemente
+
+- - Transistor als Schalter
+
+- - Operationsverstärker
+
+Mess-, Steuerungs- und Regeltechnik
+
+- - Messtechnik in Schaltungen
+
+- - Typen und Anwendungen von Sensoren
+
+- - Typen und Anwendungen von Aktoren
+
+- - Merkmale und Grundstrukturen von Steuerungen (SPS) und deren Anwendung
+
+Arbeitsvorbereitung
+
+- - Einführung in einfaches Projektmanagement
 
 7. Klasse:
 
-Furniere, Plattenarten, Kunststoffe, Glas, Beschläge aller Art, Innenausbau, Treppen, Bauarbeiten. Oberflächenbehandlung.
+Elektrotechnik
+
+- - Grundlagen von Prozessmesstechnik
+
+Elektronik
+
+- - Analog-Digitalwandler
+
+- - Mikrokontroller
+
+Mess-, Steuerungs- und Regeltechnik
+
+- - Schnittstellen und deren Normung
+
+- - Grundlagen und Anwendung von Netzwerken und BUS-Systemen
+
+- - Begriffe, Regelkreisglieder
 
 8. Klasse:
 
-Die Stilepochen von der Vorgeschichte bis zur Gegenwart, mit besonderem Bezug auf den Möbelbau in Konstruktion und Technik.
+Elektrotechnik
 
-Wiederholung des Fachkundestoffes zur Vorbereitung auf die Lehrabschlußprüfung.
+- - Aufbau und Funktion von PCs
 
-### Didaktische Grundsätze:
+- - Wiederholen und festigen grundlegender Kenntnisse bezüglich Gleichstrom, Wechselstrom
 
-Praktische Übungen ergänzen den theoretischen Unterricht. Querverbindungen zur Chemie sind zu beachten. Die Behandlung des Lehrstoffes wird ergänzt durch Anschauungsmaterial, Lichtbilder sowie Lehrausgänge und Exkursionen.
+Elektronik
 
-Im Stoffgebiet Kunstgeschichte soll die Entwicklung des Fachgebietes und seiner Techniken erörtert werden. Eine Abstimmung mit ,Geschichte und Sozialkunde' und ,Deutsch' ist sicherzustellen.
+- - Wiederholen und festigen grundlegender Kenntnisse bezüglich elektronischer Komponenten
 
-Gegen Ende der Ausbildung soll durch entsprechende Projektarbeiten das Überschauen von Gesamtproblemen und damit das Denken in größeren Zusammenhängen geübt werden.
+Mess-, Steuerungs- und Regeltechnik
 
-Für das in der praktischen Klausurarbeit zu erstellende Werkstück (Gesellenstück) sind vom Schüler in Form einer Hausarbeit die erforderlichen Planungsarbeiten (normgerechte Werkzeichnungen, Funktionsberechnungen) am Beginn des 2. Semesters der 8. Klasse durchzuführen.
+- - Netzwerk und BUS-Technik
 
-## KONSTRUKTIONSLEHRE
+- - Sicherheitssysteme
+
+- - Protokolle und Betriebssysteme (Überblick)
+
+- - Sicherung der Grundkenntnisse Steuerung, Regelung, Sensoren, Aktoren
+
+- - Sicherung der Grundkenntnisse Netzwerk BUS-Systeme, Schnittstellen
+
+## WERKSTÄTTENLABOR
 
 ### Bildungs- und Lehraufgabe:
 
-Vermittlung der Fähigkeit zur technisch richtigen, maßstab-, normgerechten und sauberen Ausführung von einfachen Skizzen und Werkzeichnungen über Einzelheiten von Arbeiten sowie von einfachen, ganzen Objekten des Gewerbes.
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenlabor erwerben und diese auch fächerübergreifend anwenden können:
 
-Befähigung, Zeichnungen sowie Pläne zu lesen, um danach zu arbeiten und die damit verbundenen Berechnungen anstellen zu können.
+- - anfallende Mess- und Prüfaufgaben sowie Sonderprobleme der Fertigung die über die Werkstättenausbildung hinausgehen lösen und dokumentieren.
 
-5. Klasse: Lehrstoff:
-
-Linienordnung, Materialsymbole, Schnittordnung, Darstellen der Schnitte, Entwurfskizze, einfaches Möbelstück, Entwurfszeichnen, Verbindungen, Schrägriß-Schnitte, Bogenkonstruktionen, Profilkonstruktionen.
-
-Schriftliche Arbeiten:
-
-Zwei zweistündige Schularbeiten, je eine im Semester.
-
-6. Klasse:
-
-Grundkonstruktionen (Möbelbauarten). Einfache Möbel- und Fensterarten, Türen, konstruktive Durchbildung von gegebenen Entwürfen. Platte als Konstruktionselement, Beschläge, umwandelbare Tische.
-
-Schriftliche Arbeiten:
-
-Zwei zweistündige Schularbeiten, je eine im Semester.
-
-7. Klasse:
-
-Wohnungsplan, Ansichten von Räumen (Küche, Wohnraum), Zentralperspektive eines Raumes, Maßpunktperspektive an einem Einzelmöbel, schwierige Bauarbeiten, Treppenbau, Schaufensterportal.
-
-Entwurf eines Einzelmöbels und dessen konstruktive Durchbildung.
-
-Schriftliche Arbeiten:
-
-Eine zweistündige Schularbeit im ersten Semester, eine dreistündige im zweiten.
+- - praxisnahe Projekte mit den Instrumenten der Planung, des Projektmanagements und der Fertigungs- und Qualitätssicherung abwickeln.
 
 ### Didaktische Grundsätze:
 
-Die Schüler sind zuerst mit den Zeichengeräten, den Zeichenvorteilen, der Normung und den in der ÖNORM üblichen Beschriftungen vertraut zu machen.
+Das Werkstättenlabor ist eine Vertiefung des Werkstättenunterrichts. Es soll mit Hilfe von technischen Hilfsmitteln den Lehrstoff aus der Praxis veranschaulichen. Auf die Dokumentation der einzelnen Arbeitsprozesse soll besonderer Wert gelegt werden.
 
-Der Lehrstoff ist so aufzubauen, daß die Schüler die Grundbegriffe des Fachzeichnens weit genug beherrschen, um die Möglichkeit zur selbständigen zeichnerischen Weiterbildung auf fachtechnischem Gebiet nach Beendigung der Ausbildungszeit zu haben.
+Bei den Arbeiten in der Arbeitsvorbereitung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten.
 
-Ferner ist ihnen das Verständnis für die wichtigsten Konstruktionen zu vermitteln, indem durch Zeichnen und Lesen von Zeichnungen nach und nach die bei den Erzeugnissen vorkommenden Konstruktionen behandelt werden.
+### Lehrstoff:
+
+6. Klasse:
+
+Mechanik
+
+- - Arbeiten mit pneumatischen Systemen und deren Dokumentation
+
+Elektronik
+
+- - Kenntnisse von CAD-Programmen in der Elektronik zur Erstellung von Leiterplatten
+
+- - Kenntnisse von Simulationsprogrammen für elektronische Schaltungen
+
+Mess-, Steuerungs- und Regeltechnik
+
+- - Messen von elektrischen Größen in elektronischen Schaltungen und deren Analyse
+
+- - Entwerfen und Dokumentieren von SPS-Programmen in diversen Programmiersprachen
+
+Arbeitsvorbereitung
+
+- - Rechnerunterstützte Arbeitsplanung
+
+- - Erstellen von Wartungs- und Messplänen
+
+- - Erstellen von Produktionslisten und Beschaffung der Teile
+
+7. Klasse
+
+Mechanik
+
+- - Einstellen und Wartung von mechatronischen Systemen und deren Dokumentation
+
+Elektronik
+
+- - Entwerfen, Herstellen und Prüfen komplexer elektronischer Systeme
+
+- - Messen von komplexen elektronischen Vorgängen (Prozessmesstechnik)
+
+- - Programmierung von Mikrokontrollern in mechatronischen Systemen
+
+Mess-, Steuerungs- und Regeltechnik
+
+- - Aufbau, Inbetriebnahme und Reparatur einfacher Steuerungen und Regelkreise
+
+- - Erstellen von SPS-Programmen in strukturierten Programmiersprachen
+
+- - Erstellen von Steuerungen auf BUS-Systemen
+
+8. Klasse
+
+Mechanik
+
+- - Analyse und Behebung von Fehlern in mechatronischen Systemen
+
+Elektronik
+
+- - Simulation von Mikrokontrollerprogrammen
+
+Mess-, Steuerungs- und Regeltechnik
+
+- - Analyse von SPS-Programmen und deren Dokumentation
+
+- - Erstellen von Arbeitsabläufen von Roboterprogrammen
+
+- - Anwendung von Prozessmesstechnik und Simulationen in Anlagen
+
+## BETRIEBSWIRTSCHAFTSLEHRE
+
+Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.
+
+## cc) Tischlereitechnik
+
+## WERKSTÄTTE UND PRODUKTIONSTECHNIK
+
+### Bildungs- und Lehraufgaben:
+
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+
+- - die Werk- und Hilfsstoffe beurteilen, fachgerecht auswählen, bearbeiten, sachgemäß lagern und gegebenenfalls umweltgerecht entsorgen.
+
+- - in der Lage sein, Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Bedachtnahme der Unfallverhütung zu rüsten, zu bedienen und zu warten.
+
+- - im Bereich Arbeitsvorbereitung sowohl auf CAD als auch in Form eines Brettaufrisses das Werkstück planen und eine Materialliste erstellen.
+
+- - nach handwerklichen Regeln das Werkstück selbstständig herstellen und in exakter Fachsprache analysieren und präsentieren.
+
+- - durch wiederholte Gefahrenunterweisung mit der Unfallverhütung und den notwendigen Schutzmaßnahmen vertraut sein.
+
+### Didaktische Grundsätze:
+
+Der fachtheoretische und fachpraktische Unterricht ist übergreifend aufeinander abgestimmt und eng miteinander verbunden, damit die Schülerinnen und Schüler logische Schlussfolgerungen ziehen und Theorie und Praxis zusammen führen können.
+
+Das Hauptkriterium für die Auswahl und Schwerpunktsetzung des Lehrstoffes ist auf die Anwendbarkeit der beruflichen Praxis abzustimmen.
+
+Zu Beginn der Ausbildung in der 5. Klasse fertigen die Schülerinnen und Schüler das gleiche Stück. Sie sollen die Grundbegriffe der Möbelkonstruktion Schritt für Schritt nach Anleitung der Lehrkraft kennen lernen. Das vorzugsweise aus Massivholz hergestellte Möbel (zB Zirbentruhe) dürfen die Schülerinnen und Schüler nach der Fertigung für sich behalten. Dies soll zusätzlich die Motivation erhöhen.
+
+Auch in der 6. Klasse sollten die Schülerinnen und Schüler das gleiche Möbel (zB Schreibtisch) fertigen. Da in dieser Klasse die Schülerinnen und Schüler das erstmals an Maschinen arbeiten, muss die Lehrkraft nach dem eigenen Vorzeigen die Schülerinnen und Schüler einzeln bezüglich richtiger Handhabung einweisen, gewissenhaft kontrollieren und wenn nötig korrigieren. Die richtige Körperhaltung bei der Bedienung der Maschine hat elementare Bedeutung. Es erweist sich als sinnvoll, dass jede Schülerin und jeder Schüler ein kleines Werkstück (zB Blumentischchen), an dem möglichst alle Standardmaschinengänge vorkommen, fertigen.
+
+Bei jeder Gelegenheit ist auf die geltenden Vorschriften zum Schutze des Lebens und der Umwelt hinzuweisen. Um Unfälle zu verhindern, sollte die Lehrkraft einen guten Überblick über die Fähigkeiten der Schülerinnen und Schüler haben.
+
+In der 7. Klasse werden praxisorientierte Auftragsarbeiten übernommen. Die Lehrkraft entscheidet, ob die herangetragenen Aufträge in das Ausbildungsbild passen. Die Schülerinnen und Schüler sollen in diesem Ausbildungsstadium bereits eigenverantwortlich arbeiten. Die Lehrkraft wirkt beratend mit, weist auf Probleme hin und greift nur bei schwierigen Situationen manuell ein.
+
+Prinzipiell sollten im Handwerksunterricht Fehler und Mängel an Arbeiten mit den Schülerinnen und Schülern sachlich besprochen werden, wobei auf gut durchgeführte Arbeitsgänge mit Lob hinzuweisen ist.
+
+Jede Werkstätteneinheit ist zu beurteilen. Beurteilungskriterien sind fachgerechtes, präzises Arbeiten, der sorgsame Umgang mit Materialien, Werkzeugen und Maschinen.
+
+Zur besseren Absicherung des erlernten, ist ein Werkstättenwochenbuch zu führen.
+
+In der 8. Klasse wird das Lehrabschlussstück („Gesellenstück“) im Rahmen des Technikerprojektes vorbereitet. Entwurf und Planung stammen von der jeweiligen Schülerin oder vom jeweiligen Schüler. Die Handwerkslehrkraft sollte nur mehr beratend beistehen, die Fertigungszeit (maximal 80 Stunden) ist von dieser festzulegen. Auf Fehler und voraussichtliche Probleme muss hingewiesen werden, jedoch sollte die Lehrkraft nicht mehr in den Arbeitsprozess manuell eingreifen. Nach der Abgabe des Stückes darf nicht mehr daran gearbeitet werden.
+
+### Lehrstoff:
+
+5. Klasse:
+
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Werkzeugen und Geräten
+
+- - Handhabung und Instandhaltung der Handwerkzeuge, Handmaschinen und Geräte
+
+- - Herstellen eines Kleinmöbels von Hand, an dem folgende Lehrinhalte vermittelt werden: Auswahl des Holzes, Messen und Reißen sowie Schneiden, Stemmen, Bohren, Schleifen und Verleimen von Hölzern
+
+- - Schlitz und Zapfen (einfacher Rahmen, Falzrahmen, Nutrahmen), Zinkenverbindung, Gratverbindung, Lamello- und Dübelverbindung
+
+- - Einfache Furnierarbeiten sowie Oberflächenbehandlungen (Wachsen, Lackieren)
+
+6. Klasse:
+
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Maschinen und Geräten
+
+- - Einführung an den Standardmaschinen und Grundkenntnisse der CNC-Technik
+
+- - Vertiefte Kenntnisse in Wartung der Maschinen sowie Pflege und Schärfen von Werkzeugen
+
+- - Herstellen von einfachen Möbelstücken, Planung mit CAD Unterstützung oder in Form eines Bretteraufrisses
+
+- - Herstellen von Eck-, Korpus und Holzverbindungen, Holzauswahl, Furniertechniken
+
+- - Oberflächenbehandlung: mechanisch, chemisch
+
+- - Anschlagen von Möbeltüren mit Standardbeschlägen
+
+7. Klasse:
+
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an Maschinen und Geräten
+
+- - Vertiefung der Ausbildung an Standard- und CNC gesteuerten Maschinen
+
+- - Säge-, Hobel- und Fräsarbeiten mit erhöhtem Schwierigkeitsgrad, Bohren, Schleifen und Furnieren, Herstellen und Verleimen von Holzverbindungen, Anschlagen von diversen Möbelbeschlägen
+
+- - Naturmaße nehmen und übertragen in eine CAD-Werkzeichnung sowie Erarbeiten einer Materialliste
+
+- - Erstellen eines Arbeits- und Einsatzplanes anhand eines Auftragprojektes (zB Schulinternat), Fertigung dieses Projektes in Form einer Teamarbeit
+
+- - Herstellen von einzelnen Werkstücken mit höherem Schwierigkeitsgrad im Bereich Möbel, Innenausbau bzw. Bauarbeiten
+
+- - Programmieren von elementaren CNC-Arbeitsabläufen und dazugehörigen Datentransfer mit fachspezifischer Software
+
+- - Behandeln von Oberflächen (mechanische, physikalische und chemische Oberflächenbehandlung)
+
+8. Kasse:
+
+- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an den Maschinen und Geräten
+
+- - Eigenständige Herstellung eins selbst entworfenen und konzipierten Werkstückes/Möbelstücks mit gehobenem Schwierigkeitsgrad
+
+- - Organisation des Arbeitsablaufes: Auswahl und Beschaffung der Materialien, sowie Kommunikation mit Geschäftspartnern
+
+- - CNC-Technologie vertiefen, Optimieren der Programme
+
+- - Durchführung der Funktionsprüfung, Qualitätskontrolle und Qualitätssicherung
+
+- - Präsentation und Analyse des selbst entworfenen und gefertigten Werkstückes in exakter Fachsprache, vorzugsweise anhand des Gesellenstückes
+
+## FACHKUNDE (Werkzeug-, Material- und Stilkunde)
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+
+- - Kenntnisse über den Rohstoff Holz und Holzwerkstoffe haben.
+
+- - Kenntnisse über die in der Tischlerei üblichen Werk- und Hilfsstoffe sowie über die Halbfabrikate und Oberflächenmittel aneignen.
+
+- - die berufsspezifischen Werkzeuge, Vorrichtung und Geräte nach dem Stand der Technik kennen, ihre Anwendung verstehen und über die Gefahren Bescheid wissen.
+
+- - mit der Ausstattung und Ergonomie des Arbeitsplatzes vertraut sein.
+
+- - die zeitgemäßen Arbeitsverfahren und -techniken kennen, und mit den Themenbereichen Möbel-, Türen- und Fensterbau, sowie wie Innenaus- und Stiegenbau vertraut sein.
+
+- - über die Bauphysik sowie über die Grundlagen der Mess- und Prüftechniken Bescheid wissen.
+
+- - Kenntnisse über Automatisierungs- und Steuerungstechnik haben und vertieft zu einzelnen Lehrstoffinhalten fächerübergreifend komplexe Aufgaben lösen.
+
+- - sich Kenntnisse über Wesenszüge der Stilepochen insbesondere im Möbelbau aneignen, über deren Konstruktion Bescheid wissen und Stilmöbel analysieren.
+
+- - im Rahmen der Gefahrenunterweisung mit den Sicherheits-, Bau-, Umwelt- und Brandschutzvorschriften vertraut sein.
+
+### Didaktische Grundsätze:
+
+Der fachtheoretische Unterricht wird mit dem Handwerksunterricht abgestimmt, die Inhalte werden analog vermittelt, damit das Verstehen des Sachverhaltes den Schülerinnen und Schülern erleichtert wird.
+
+Moderne Unterrichtsmittel wie Computer, Beamer und fachspezifische Software erhöhen den Anschauungsfaktor und sollten im angemessen Ausmaß eingesetzt werden.
+
+Querverbindungen sollten bei der Holzoberflächenbehandlung (Säuren, Laugen, Bleichmittel, Lacke) zum Fach Chemie, im Bautechnischen Bereich mit dem Fach Physik und im Stilkundeunterricht mit dem Fach Geschichte hergestellt werden.
+
+In Maschinen- und Oberflächenkunde ist zum Schutze der Gesundheit und zur Achtung auf die Umwelt auf diverse Vorschriften und Gefahren hinzuweisen und vorzugsweise mit exemplarischen Beispielen zu hinterlegen.
+
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+
+### Lehrstoff:
+
+5. Klasse:
+
+Berufsbild, Tischlerwerkstätte, Arbeitsablauf, Arbeitsplatz:
+
+- - Sicherheitsvorschriften, Unfallgefahren, Ergonomie und Ausstattung in der Tischlerei
+
+- - Handwerkzeuge und Arbeitsgeräte
+
+- - Rohstoff Holz, Bedeutung und Wirkungen des Waldes
+
+- - Holzentstehung, Aufbau und Bestandteile des Holzes
+
+- - Arbeiten des Holzes und konstruktive Maßnahmen
+
+- - Technische und ästhetische Eigenschaften, Holzfehler und Holzkrankheiten
+
+- - Holzerkennen
+
+- - Leime in natürlicher und synthetischer Form
+
+- - Grundkonstruktionsarten im Möbelbau
+
+6. Klasse:
+
+Werkstoffkunde (1 Wochenstunde)
+
+- - Furniere und ihre Herstellung
+
+- - Plattenwerkstoffe
+
+- - Mechanische und chemische Oberflächenbehandlung
+
+- - Befestigungstechnik bei der Montage
+
+- - Hilfsstoffe in der Tischlerei
+
+Maschinenkunde (2 Wochenstunden)
+
+- - Technologische Grundbegriffe: Strom, Elektromotore, elektrische Schutzmaßnahmen, Wartung und Pflege von Holzbearbeitungsmaschinen
+
+- - Der Aufbau, Einsatzbereich, Handhabung und Unfallverhütung von Elektrohandmaschinen, Standardmaschinen und Spezialmaschinen
+
+- - CNC-Maschinen
+
+- - Maschinen für die spanlose Bearbeitung
+
+- - Maschinen, Geräte und Anlagen zur Oberflächenbehandlung
+
+- - Holztrocknungsanlagen, Druckluftanlagen, Maschinen und Geräte zur Abfallbeseitigung
+
+7. Klasse:
+
+Allgemeine Bauarbeiten des Tischlers: Bauvorschriften, Normen, Bauphysik
+
+Fenster und Fenstertüren:
+
+- - Konstruktionen, Gütemerkmale und Beanspruchungsklassen, Beschlag, Verglasung, konstruktiver Holzschutz
+
+Fensterladenkonstruktion:
+
+- - Bretter-, Rahmen-, Jalousie-, Rollläden
+
+Innen- und Außentüren
+
+Innenausbau:
+
+- - Wand- und Deckenverkleidung, Trennwände und Holzfußböden
+
+Treppenbau:
+
+- - Maße und Vorschriften, diverse Konstruktionsarten
+
+Vertiefung:
+
+- - Komplexe Aufgaben in der Bauphysik (zB U-Wert Berechnung von mehrschaligen Baukörpern mit Lambdagröße und Wärmeleitzahl)
+
+8. Klasse:
+
+- - Die Stilepochen von der Antike bis zur Gegenwart. Zierformen, Stilelemente, Oberflächen und Techniken des Möbelbaus sind schwerpunktmäßig von der Gotik bis zur Moderne zu behandeln
+
+- - Wiederholen und Festigen des gesamten Lehrstoffes in Hinblick auf die Lehrabschlussprüfung
+
+## FACHZEICHNEN UND KONSTRUKTIONSLEHRE
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+
+- - die Grundlagen von holztechnischen Zeichnungen verstehen und in der Lage sein, normgetreue Zeichnungen zu erstellen.
+
+- - das selbstständige Entwerfen beherrschen, Freihandskizzen anfertigen und bis zur Detailplanung ein ausführungsreifes Werkstück mit praxisnahen CAD-Softwaresystemen zeichnen können.
+
+- - um die räumliche Vorstellung zu erhöhen, den Entwurf in dreidimensionaler und perspektivischer Ansicht darstellen.
+
+### Didaktische Grundsätze:
+
+Die Schülerinnen und Schüler sind mit der CAD-Software und deren Bedienung vertraut zu machen.
+
+Die holzspezifische Zeichennorm, vor allem im Bereich der Rissanordnung, Liniendarstellung, Bemaßung, Schraffur und Beschriftung ist Basiswissen. Sie ist als Voreinstellung im Zeichenprogramm zu definieren.
+
+Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiters ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Bildnerische Erziehung bzw. Design anzustreben.
+
+In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen. Das Projekt umfasst: die Übersichtszeichnung, Schnitt- und Detailzeichnungen sowie eine perspektivische Darstellung. Die technische Beschreibung und ein Ablaufplan sind zu verfassen. Für das Technikerprojekt sind maximal 80 Stunden vorgesehen.
+
+Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8 Klasse ist pro Schuljahr eine zweistündige Schularbeit durchzuführen.
+
+### Lehrstoff:
+
+5. Klasse:
+
+- - Vertraut machen mit den Bedienungselementen des fachspezifischen CAD-Programms
+
+- - Grundlagen des Zeichnens: Zeichnungshilfen, Zeichennormen
+
+- - Technisches Zeichnen: Darstellung von Werkstücken
+
+- - Konstruktionslehre: Rahmenverbindungen, Korpusverbindungen, Breitenverbindungen, Längsverbindungen, Gratverbindungen
+
+- - Möbeldetails: Sockel- Rückwand-, Laden-, Möbeltürkonstruktionen sowie Türanschläge
+
+- - Darstellung des Lehrstückes welches in der Werkstätte gefertigt wird. Übersichtszeichnung, Schnittzeichnung, Details
+
+6. Klasse:
+
+Möbelbaugrundkonstruktionen:
+
+- - Bretterbau, Rahmenbau, Stollenbau, Plattenbau
+
+- - Konstruktive Erarbeitung von vorgegebenen Entwürfen: Freihandskizze, Entwurf und Übersichtszeichnungen, Schnitt- und Detailzeichnungen
+
+- - Einfache Fensterarten, Türen
+
+- - Grundlagen des Projektmanagements
+
+7. Klasse:
+
+- - Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege)
+
+- - Grundrisse von Küchen und aus ihnen resultierenden Ansichten
+
+- - Isolierglasfenster (Ansicht, Grundrissschnitt, Kreuzrissschnitt)
+
+- - Innen- und Außentüren
+
+- - Stiegen: Grundkonstruktionen, Steigungsverhältnis, gewendelte Treppe
+
+- - Dreidimensionale und perspektivische Darstellung von Möbel
+
+- - Selbstentwurf eines Möbels als Vorübung auf das Gesellenstück. Selbstständiges Durchkonstruieren von der Übersichtszeichnung bis hin zur perspektivischen Darstellung
+
+8. Klasse:
+
+- - Planung des Gesellenstückes
+
+## BETRIEBSWIRTSCHAFTSLEHRE
+
+Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.

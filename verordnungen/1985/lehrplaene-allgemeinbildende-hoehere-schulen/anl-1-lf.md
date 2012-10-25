@@ -64,7 +64,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40082218/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40082218/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40143600/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40143600/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -72,7 +72,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40082218/image002.png |
+| /Dokumente/Bundesnormen/NOR40143600/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -124,7 +124,7 @@ Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache (Erste, Zweite).
 
 Die im Umgang mit der ersten, gegebenenfalls auch mit einer zweiten lebenden Fremdsprache gewonnenen Erfahrungen und erworbenen Lernstrategien sind für die dritte Fremdsprache zu nutzen (Tertiärspracheneffekt).
 
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist nach Maßgabe der Aufgabenstellungen zu ermöglichen.
+Für jene Klassen, an welchen die teilzentrale standardisierte Reifeprüfung (gemäß § 78b, § 82c bzw. § 82 Abs. 5p Z 2 lit. a und b SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012) durchgeführt werden wird, findet für den Zeitrahmen von Schularbeiten der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den standardisierten Fremdsprachen ist die Verwendung von Hilfsmitteln nicht zulässig. In nicht standardisierten Fremdsprachen ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ### Lehrstoff:
 
