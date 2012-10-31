@@ -210,6 +210,8 @@
 
 | Sufentanil | 0,01 |
 
+| Tapentadol | 20,0 |
+
 | Thebacon | 3,0 |
 
 | Thebain | 15,0 |
