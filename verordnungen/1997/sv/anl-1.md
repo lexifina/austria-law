@@ -6,19 +6,19 @@
 
 Cannabis (Marihuana)
 
-Blüten- oder Fruchtstände der zur Gattung Cannabis gehörenden Pflanzen, denen das Harz nicht entzogen worden ist ausgenommen sind
+Blüten- oder Fruchtstände der zur Gattung Cannabis gehörenden Pflanzen, denen das Harz nicht entzogen worden ist
 
-- - jene der Verwendung für gewerbliche Zwecke dienenden Blüten- und Fruchtstände jener Hanfsorten, die
+ausgenommen sind
 
-  - 1. im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten gemäß Artikel 18 der Richtlinie 70/457/EWG des Rates vom 29. September 1970, ABl. Nr. L 225 S 1, in der geltenden Fassung oder
+- – jene der Verwendung für gewerbliche Zwecke dienenden Blüten- und Fruchtstände jener Hanfsorten, die
 
-  - 2. in der geltenden Fassung des Anhangs B zu Artikel 3 Abs. 1 der Verordnung (EWG) Nr. 1164/1989 der Kommission vom 28. April 1989, ABl. Nr. L 121 S 4, oder
+  - 1. im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten gemäß Artikel 17 der Richtlinie 2002/53/EG des Rates vom 13. Juni 2002, ABl. Nr. L 193/2002 S. 1, oder
 
-  - 3. in der Sortenliste gemäß § 65 Saatgutgesetz 1997, BGBl. I Nr. 72/1997, in der geltenden Fassung,
+  - 2. in der österreichischen Sortenliste gemäß § 65 Saatgutgesetz 1997, BGBl. I Nr. 72/1997, in der geltenden Fassung,
 
-angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt, sofern ein Mißbrauch als Suchtgift ausgeschlossen ist, sowie
+angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt, sofern ein Missbrauch als Suchtgift ausgeschlossen ist, sowie
 
-- - die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehördenden (Anm.: richtig: gehörenden) Pflanzen
+- – die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehördenden (Anm.: richtig: gehörenden) Pflanzen
 
 Cannabisharz (Haschisch)
 
@@ -269,6 +269,8 @@ Levacetylmethadol
 Monoacetylmorphin, 6-Acetyl-Morphin
 
 Remifentanil
+
+Tapentadol
 
 die Isomere der unter I.2. angeführten Suchtgifte
 

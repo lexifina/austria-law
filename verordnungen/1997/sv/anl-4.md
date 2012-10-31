@@ -44,6 +44,8 @@ sämtliche Zubereitungen der unter IV.1. angeführten Suchtgifte, wenn sie nicht
 
 Buprenorphin
 
+Cannabis nur in Form von Zubereitungen aus Cannabisextrakten, die als Arzneispezialitäten zugelassen sind
+
 Pentazocin
 
 Tramadol
