@@ -66,7 +66,25 @@ UV-Bestrahlung:
 
 Alle Parameter des Anhangs I
 
-Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte, Säurekapazität bis pH 4,3, Kalzium, Kalium, Magnesium).
+Je nach Art des eingesetzten Desinfektionsverfahrens:
+
+Chlorung:
+
+– Konzentration an Chlorverbindungen
+
+Ozonung:
+
+– Konzentration an Ozon
+
+UV-Bestrahlung:
+
+– UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
+
+– Durchfluss des Wassers
+
+– Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
+
+Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium).
 
 ### 3. Kontrollen für kleine Wasserversorgungsanlagen (Abgabe von ≤ 100 m3 Wasser pro Tag bzw. Versorgung von ≤ 500 Personen) (Mindestuntersuchung)
 
@@ -138,7 +156,7 @@ UV-Bestrahlung:
 
 – Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
 
-Zusätzlich werden jene Parameter aufgenommen, deren regelmäßige Untersuchung erforderlich ist, um eine mögliche Nichteinhaltung eines Parameterwertes rechtzeitig zu erkennen. Insbesondere werden solche Parameter einbezogen, die nachteiligen Einfluss auf die Beschaffenheit des dem Verbraucher gelieferten Wassers haben können. Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte, Säurekapazität bis pH 4,3, Kalzium, Kalium, Magnesium, Natrium). Die Probenahme erfolgt an ausgewählten – in § 5 Z 3 festgelegten – Probenahmestellen und in solchen Zeitabständen, die erforderlich sind, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen.
+Zusätzlich werden jene Parameter aufgenommen, deren regelmäßige Untersuchung erforderlich ist, um eine mögliche Nichteinhaltung eines Parameterwertes rechtzeitig zu erkennen. Insbesondere werden solche Parameter einbezogen, die nachteiligen Einfluss auf die Beschaffenheit des dem Verbraucher gelieferten Wassers haben können. Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium, Natrium). Die Probenahme erfolgt an ausgewählten – in § 5 Z 3 festgelegten – Probenahmestellen und in solchen Zeitabständen, die erforderlich sind, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen.
 
 Anmerkung 1: Dieser Parameter muss nur bei Wässern, die in Flaschen oder anderen Behältnissen in Verkehr gebracht werden (am Punkt der Abfüllung) und bei Wässern, welche chemischtechnisch (zB Ionenaustausch, Aktivkohlefilter) aufbereitet wurden, untersucht werden. Weiters ist dieser Parameter im Rahmen der Wirksamkeitskontrolle von Desinfektionsverfahren bei Proben vor und unmittelbar nach Abschluss der Desinfektion zu untersuchen.
 
@@ -188,7 +206,7 @@ Anmerkung 3: Für nicht desinfiziertes Wasser, das nicht von Oberflächenwasser 
 
 Anmerkung 4: Es gilt der Untersuchungsumfang gemäß Teil A Z 3. Bei Neuerschließung sind vom Betreiber zusätzlich jene Parameter einzubeziehen, die nachteiligen Einfluss auf die Beschaffenheit des Wassers haben können.
 
-Anmerkung 5: Die Untersuchung auf Radioaktivität gilt nur für die fix vorgegebenen Untersuchungshäufigkeiten.
+Anmerkung 5: Die Indikatorparameter für die Radioaktivität sind nur einmalig zu ermitteln. Bei Änderungen an der Wasserversorgungsanlage, die eine relevante Erhöhung der Radioaktivität bewirken können (jedenfalls bei Neuerschließungen von Wasserspendern), ist eine neuerliche Untersuchung durchzuführen. Im Fall einer Überschreitung von Indikatorparameterwerten kann die zuständige Behörde im Einzelfall weitere Untersuchungen auf Radioaktivität vorschreiben.
 
 Anmerkung 6: Wird weniger als 10 m³ Wasser pro Tag aus einer Wasserversorgungsanlage gemäß den Bestimmungen des § 3 Abs. 2 entnommen und wird aufgrund einer Untersuchung gemäß § 5 Z 2 festgestellt, dass das Wasser den Anforderungen dieser Verordnung entspricht, gilt ein Untersuchungsintervall von drei Jahren.
 

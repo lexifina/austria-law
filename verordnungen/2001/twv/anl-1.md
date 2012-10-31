@@ -96,6 +96,8 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | Trihalomethane insgesamt | 30 | µg/l | Summe der Konzentrationen der spezifizierten Verbindungen; Anm. 10 |
 
+| Uran | 15 | µg/l |
+
 | Vinylchlorid | 0,50 | µg/l | Anm. 1 |
 
 | Anmerkung 1: | Der Parameter bezieht sich auf die Restmonomerkonzentration im Wasser, berechnet aus den Spezifikationen der maximalen Freisetzung aus dem entsprechenden Polymer in Berührung mit dem Wasser. |
@@ -126,7 +128,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | - organische Schleimbekämpfungsmittel, |
 
-| - verwandte Produkte (ua. Wachstumsregulatoren) und die entsprechenden Metaboliten, Abbau- und Reaktionsprodukte. |
+| - verwandte Produkte (ua. Wachstumsregulatoren) und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. |
 
 | Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide ist anzunehmen: |
 
@@ -160,7 +162,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | 15. Cyanazin |
 
-| 16. Deltametrin |
+| 16. Deltamethrin |
 
 | 17. Desethylatrazin |
 
@@ -278,13 +280,13 @@ Chemische und physikalische Indikatorparameter
 
 | Indikatorparameter | Wert | Einheit | Anmerkungen |
 
-| Aluminium | 0,2 | mg/l |
+| Aluminium | 200 | µg/l |
 
 | Ammonium | 0,50 | mg/l | Geogen bedingte Überschreitungen bleiben bis zu 5 mg/l NH4 außer Betracht. Ab einem Gehalt von mehr als 0,2 mg/l NH4 dürfen Chlorungsverfahren nicht angewendet werden. |
 
 | Chlorid | 200 | mg/l | Das Wasser sollte nicht korrosiv wirken. |
 
-| Eisen | 0,2 | mg/l |
+| Eisen | 200 | µg/l |
 
 | Färbung spektraler Absorptionskoeffizient bei 436 nm | Für den Verbraucher annehmbar und ohne anormale Veränderung 0,5 | m-1 | Messung nur erforderlich, wenn grobsinnlich wahrnehmbar. |
 
@@ -294,7 +296,7 @@ Chemische und physikalische Indikatorparameter
 
 | Leitfähigkeit | 2 500 | µS cm-1 bei 20°C | Das Wasser sollte nicht korrosiv wirken. |
 
-| Mangan | 0,05 | mg/l |
+| Mangan | 50 | µg/l |
 
 | Natrium | 200 | mg/l |
 

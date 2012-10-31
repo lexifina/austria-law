@@ -128,6 +128,8 @@ Unabhängig von der Empfindlichkeit des verwendeten Analyseverfahrens ist das Er
 
 | Trihalo- methane insgesamt | 25 | 25 | 10 | Anm. 6 |
 
+| Uran | 10 | 10 | 10 |
+
 | Vinylchlorid | Anhand der Produkt- spezifikation zu kontrollieren |
 
 - 2.2. Für die Wasserstoffionen-Konzentration sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das verwendete Analyseverfahren geeignet ist, dem Parameterwert entsprechende Konzentrationen mit einer Richtigkeit von 0,2 pH-Einheiten und einer Präzision von 0,2 pH-Einheiten zu messen.
