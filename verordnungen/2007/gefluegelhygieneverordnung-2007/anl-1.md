@@ -1,23 +1,15 @@
 ### Anhang A
 
-## Von der Bundesministerin für Gesundheit, Familie und Jugend
-
-zugelassene Laboratorien zur Untersuchung amtlicher Proben:
-
-alle zugelassenen Laboratorien der Gebietskörperschaften
+## Vom Bundesminister für Gesundheit zugelassene Laboratorien zur Untersuchung amtlicher Proben:
 
 alle zugelassenen Laboratorien der AGES
 
-## Von der Bundesministerin für Gesundheit, Familie und Jugend
+Landesanstalt für veterinärmedizinische Untersuchungen Klagenfurt
 
-zugelassenen Laboratorien zur Untersuchung auf Salmonella spp.:
+## Vom Bundesminister für Gesundheit zugelassenen Laboratorien zur Untersuchung auf Salmonella spp.:
 
 alle zugelassenen Laboratorien der AGES
 
-das Labor der Geflügelklinik der Veterinärmedizinischen
+das Labor der Geflügelklinik der Veterinärmedizinischen Universität Wien
 
-Universität Wien
-
-die Landesuntersuchungsanstalt Ehrental
-
-das Untersuchungslabor des Magistrates St.Pölten
+Landesanstalt für veterinärmedizinische Untersuchungen Klagenfurt
