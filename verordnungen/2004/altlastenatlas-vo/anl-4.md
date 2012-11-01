@@ -100,13 +100,7 @@
 
 | ALTLAST O6: Mülldeponie Blankenbach |
 
-| Bezirk: | Braunau am Inn |
-
-| Gemeinde: | Braunau am Inn |
-
-| Katastralgemeinde: | Ranshofen (40014) |
-
-| Grundstücksnummern: | 1853/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Braunau am Inn Braunau am Inn Ranshofen (40014) 1853/11 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -115,6 +109,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2006 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1853/1 wurde durch die Grundstücksnummer 1853/11 ersetzt.
 
 | ALTLAST O7: Kinderspielplatz Poschacherstraße |
 
@@ -642,21 +638,15 @@
 
 | ALTLAST O36: Fural Metalldecken |
 
-| Bezirk: | Gmunden |
-
-| Gemeinde: | Gmunden |
-
-| Katastralgemeinde: | Schlagen (42156) |
-
-| Grundstücksnummern: | 18/1, .118 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmunden Gmunden Schlagen (42156) 18/1, .118 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 16.2.1998 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST O37: Reindlmühl |
 
@@ -1048,17 +1038,15 @@
 
 | ALTLAST O60: Putzerei Exclusiv Schwab |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Linz Linz Urfahr (45212) 552 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Urfahr (45212) 552 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 29.8.2003 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
-
-*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 318/7 wurde durch die Grundstücksnummer 552 ersetzt.
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST O61: Putzerei Szöts |
 

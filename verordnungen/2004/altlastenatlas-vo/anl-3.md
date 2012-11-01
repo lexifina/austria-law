@@ -276,21 +276,15 @@
 
 | ALTLAST N17: Gaswerk Wiener Neustadt |
 
-| Bezirk: | Wiener Neustadt |
-
-| Gemeinde: | Wiener Neustadt |
-
-| Katastralgemeinde: | Wiener Neustadt (23443) |
-
-| Grundstücksnummern: | 3650/4, 3650/80 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wiener Neustadt Wiener Neustadt Wiener Neustadt (23443) 3650/4, 3650/80 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 13.7.1992 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 12.2.2004 |
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST N18: OMV-Raffinerie Schwechat |
 
@@ -888,21 +882,15 @@
 
 | ALTLAST N53: Teerfabrik Rütgers – Angern |
 
-| Bezirk: | Gänserndorf |
-
-| Gemeinde: | Angern an der March |
-
-| Katastralgemeinde: | Angern (6001) |
-
-| Grundstücksnummern: | 616/1, 616/2, 616/3, 616/4, 620/2, 621, 715, 716/1, .716/2, .716/3, 716/4, 716/5, 716/8, 716/12, 716/13, 716/14, 716/15, .716/16, 716/17, 716/18, 716/19, 716/20, .716/21, 716/22, 716/24, .716/26, 716/27, 716/28, 716/29, .716/30, 716/31, 716/32, 716/33, 716/34, .716/35, .716/36, 716/37, 716/38, .716/39, .716/40, 716/41, 716/42, 716/43, 716/45, 716/46, 716/47, 716/48, 716/49, 716/50, .716/51, 716/52, 716/53, 716/54, 716/55, 716/61, 716/62, 716/65, 716/69, 716/70, 716/73, 716/74, 716/78, 716/79, 716/80, 716/81, .716/82, 716/83, 716/84, 716/85, .716/86, 716/89, 716/90, 716/91, 716/92, 716/93, 716/94, .716/95, 716/96, 716/97, 716/98, 716/99, 716/100, 716/101, 716/102, 716/104, 716/105, 716/106, 716/107, 716/108, .717, 718/1, .719/3, 721/2, 721/3, 721/4, 721/8, 723/1, 723/2, 723/3, 723/5, 723/7, 723/8, 723/9, 723/10, 723/12, .723/13, .723/14, .723/15, 723/16, 793/1, 793/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gänserndorf Angern an der March Angern (6001) 616/2, 620/3, 621, 625, 626, 627, 711, 712/1, 712/2, 713, 714, 715, 716/1, 716/2, 716/3, 716/4, 716/5, 716/8, 716/9, 716/10, 716/11, 716/12, 716/13, 716/15, 716/16, 716/17, 716/18, 716/19, 716/20, 716/21, 716/22, 716/24, 716/26, 716/27, 716/28, 716/29, 716/30, 716/31, 716/32, 716/33, 716/34, 716/35, 716/36, 716/37, 716/38, 716/39, 716/40, 716/41, 716/42, 716/43, 716/45, 716/46, 716/47, 716/48, 716/49, 716/50, 716/51, 716/52, 716/53, 716/54, 716/55, 716/61, 716/62, 716/65, 716/69, 716/70, 716/73, 716/74, 716/78, 716/79, 716/80, 716/81, 716/82, 716/83, 716/84, 716/85, 716/86, 716/89, 716/90, 716/91, 716/92, 716/93, 716/94, 716/95, 716/96, 716/97, 716/98, 716/99, 716/100, 716/101, 716/102, 716/104, 716/105, 716/106, 716/107, 716/108, 716/109, 717, 718/1, 719/3, 721/2, 721/3, 721/4, 721/8, 723/1, 723/2, 723/3, 723/5, 723/7, 723/8, 723/9, 723/10, 723/12, 723/13, 723/14, 723/15, 723/16, 723/17, 724/4, 724/5, 724/6, 724/7, 755, 793/1, 793/2 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.9.2003 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 1 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST N54: Beizschlammdeponie Ternitz |
 
@@ -1119,3 +1107,51 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
+
+| ALTLAST N67: Fabrik elektrischer Apparate Schrems |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmünd Schrems Schrems (07226) 1483 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.11.2012 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| ALTLAST N68: Dachpappenfabrik Krinninger |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Brunn am Gebirge Brunn am Gebirge (16105) .218/2, 1176/3, 1179/10, 1221/2, .1343/1, .1343/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.11.2012 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| ALTLAST N69: Stolllack |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Guntramsdorf Guntramsdorf (16111) 171/1 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.11.2012 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| ALTLAST N70: Deponie Rannersdorf |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Schwechat Rannersdorf (05217) 66/8, 66/9, 66/16, 66/17, 66/18, 66/19, 81/2, 81/3, 81/4, 87/14, 87/15, 87/16, 87/17, 87/19 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.11.2012 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |

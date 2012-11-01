@@ -4,7 +4,7 @@
 
 | ALTLAST S1: Deponie Anif |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Anif Anif (56502) 1037/188, 1037/189, 1057/3, 1068, 1069/1, 1069/3, 1069/6, 1069/7, 1069/8, 1069/9, 1069/11, 1080, 1081, 1110/1, 1110/2, 1111/1, 1111/2, 1111/3, 1111/4, 1111/5, 1111/6, 1113/4, 1115, 1116/3, 1188 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Salzburg-Umgebung Anif Anif (56502) 1037/188, 1037/189, 1057/3, 1068, 1069/1, 1069/3, 1069/6, 1069/7, 1069/8, 1069/9, 1069/11, 1080, 1081, 1110/1, 1110/2, 1111/1, 1111/2, 1111/3, 1111/4, 1111/6, 1113/4, 1116/3, 1188 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -13,6 +13,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/5 und 1115 wurden gestrichen.
 
 | ALTLAST S2: Raab Karcher/Bhf. Saalfelden |
 
@@ -52,7 +54,7 @@
 
 | ALTLAST S5: Deponie St. Veit-Grafenhof |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | St. Johann im Pongau Sankt Veit im Pongau Schwarzach II (55129) 1111/1, 1111/3, 1112/4, 1112/5, 1112/6 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | St. Johann im Pongau Sankt Veit im Pongau Schwarzach II (55129) 1112/6 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -62,9 +64,11 @@
 
 | Datum der Prioritätenklassifizierung: | 28.8.2002 |
 
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/1, 1111/3, 1112/4 und 1112/5 wurden gestrichen.
+
 | ALTLAST S6: Renova |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 698/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Zell am See Saalfelden am Steinernen Meer Lichtenberg (57116) 698/2, 698/3, 698/4 |
 
 | Art der Altlast: | Altstandort |
 
@@ -73,6 +77,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 27.10.1999 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 698/3 und 698/4 wurden ergänzt.
 
 | ALTLAST S7: Arsenikhalde Rotgülden |
 
@@ -88,7 +94,7 @@
 
 | ALTLAST S8: Esse Mitterberghütten |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | St. Johann im Pongau Bischofshofen Haidberg (55505) 142/1, 142/2, 143/1, 143/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | St. Johann im Pongau Bischofshofen Haidberg (55505) 142/1, 142/2, 142/4, 143/1, 143/3, .383 |
 
 | Art der Altlast: | Altstandort |
 
@@ -97,6 +103,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 3.7.2001 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 142/4 und .383 wurden ergänzt.
 
 | ALTLAST S9: Hauptbahnhof Salzburg - Remise I |
 
@@ -112,7 +120,7 @@
 
 | ALTLAST S10: Hausmülldeponie Urstein |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 1136 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 439/66, 439/68, 439/69, 439/70, 439/73, 439/74, 439/75, 439/76, 439/77, 439/82, 439/83, 439/84, 439/85, 1136/1, 1136/3, 1136/5, 1136/7 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -121,6 +129,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1136 wurde gestrichen, die Grundstücksnummern 439/66, 439/68, 439/69, 439/70, 439/73, 439/74, 439/75, 439/76, 439/77, 439/82, 439/83, 439/84, 439/85, 1136/1, 1136/3, 1136/5 und 1136/7 wurden ergänzt.
 
 | ALTLAST S11: Deponie Herrenau |
 
@@ -138,7 +148,7 @@
 
 | ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 1126/10 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 439/22, 439/40, 439/41, 439/44, 439/50, 439/58, 1126/10 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -147,6 +157,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 439/22, 439/40, 439/41, 439/44, 439/50 und 439/58 wurden ergänzt.
 
 | ALTLAST S13: Gaswerk Roseggerstraße |
 

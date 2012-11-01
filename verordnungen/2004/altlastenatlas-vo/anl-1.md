@@ -40,15 +40,17 @@
 
 | ALTLAST B4: Bauschuttdeponie Unterpetersdorf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Oberpullendorf Horitschon Unterpetersdorf (33061) 774, 775/1, 775/2, 775/3, 777 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Oberpullendorf Horitschon Unterpetersdorf (33061) 774, 775/2, 775/3, 777 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 22.3.1994 |
 
-| Prioritätenklasse | : saniert |
+| Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 18.8.1999 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 775/1 wurde gestrichen.
 
 | ALTLAST B5: Deponie Pamhagen |
 

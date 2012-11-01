@@ -16,15 +16,15 @@
 
 | ALTLAST W2: Hasswellgasse |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Floridsdorf Wien, Floridsdorf Stammersdorf (1616) 440/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Floridsdorf Wien, Floridsdorf Stammersdorf (01616) 440/1 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 1.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 13.5.1990 |
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST W3: Himmelteich |
 
@@ -66,15 +66,15 @@
 
 | ALTLAST W6: Mobil |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Kagran (1660) 593/3, 595/1, 599/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Kagran (01660) 593/3, 595/1, 599/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 6.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.7.1990 |
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST W7: SHELL - Pilzgasse |
 
@@ -88,17 +88,21 @@
 
 | Datum der Prioritätenklassifizierung: | 5.7.1990 |
 
+| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+
 | ALTLAST W8: Siebenhirten |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Liesing (1805) 232, 233, 234, 235, 236, 239, 248/1, 249/1, 249/2, 249/4, 249/5, 249/6, 249/7, 249/8, 249/9, 249/10, 249/11, 249/14, 249/15, 249/16, 249/17, 249/21, 249/23, 249/24, 249/25, 249/26, 249/27, 249/30, 249/31, 249/32, 249/33, 249/34, 249/35, 249/38, 249/39, 249/41, 254/1, 254/2, 254/3, 255/3, 256/4, 256/5, 256/6, 256/7, 655/7, 661/1, 662/6, 662/14, 668/2, 670, 674 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Liesing (01805) 144/2, 156/1, 162/1, 162/6, 162/7, 162/8, 164/2, 164/4, 164/5, 164/6, 164/8, 164/9, 219/6, 232, 233, 234, 235, 236, 239, 245/1, 245/3, 246, 247/2, 248/1, 249/1, 249/2, 249/4, 249/5, 249/6, 249/7, 249/8, 249/9, 249/10, 249/11, 249/14, 249/15, 249/16, 249/21, 249/23, 249/24, 249/25, 249/26, 249/27, 249/30, 249/31, 249/32, 249/33, 249/34, 249/35, 249/38, 249/39, 249/41, 249/46, 249/47, 249/48, 249/49, 249/50, 249/51, 249/52, 254/1, 254/2, 254/3, 255/3, 256/4, 256/5, 256/6, 256/7, 256/8, 275/2, 275/3, 655/3, 655/7, 655/8, 656/2, 656/3, 661/1, 661/4, 662/1, 662/4, 662/5, 662/6, 662/10, 662/11, 662/13, 662/14, 668/2, 670, 674, 682/1, 682/9 |
+
+| Katastralgemeinde: Grundstücksnummern: | Atzgersdorf (01801) 414/3, 1145/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 6.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST W9: Wienerberg-West |
 
@@ -250,15 +254,15 @@
 
 | ALTLAST W21: Teerag-Asdag-Simmering |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: . | Simmering Wien, Simmering Simmering (1107) 898, .904/1, 1416/1, 1416/5, 1416/6, .1561/1, .1562 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Simmering Wien, Simmering Simmering (01107) .361/4, .898, .904/1, .904/2, 1402/1, 1406/1, 1408/5, 1408/6, 1409/3, 1416/1, 1416/5, 1416/6, 1418, 1428/8, 1439/3, 1439/4, 1453/1, 1453/10, 1453/12, 1453/22, 1453/23, 1453/27, 1453/32, 1453/36, 1453/39, .1561/1, .1561/2, .1562, 1936/6, 1936/7, 1965/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 28.11.2000 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 4.5.2001 |
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
 
 | ALTLAST W22: MEWA Hütteldorfer Straße |
 
@@ -310,12 +314,12 @@
 
 | ALTLAST W26: Frachtenbahnhof Praterstern – Bereich Werkstätte |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/54, 1502/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/3, 1502/54 |
 
 | Art der Altlast: | Altstandort |
 
-| Datum der Altlastausweisung: | 1.10.2011 |
+| Datum der Altlastausweisung: | 1.1.2012 |
 
 | Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 1.0.2012 |
+| Datum der Prioritätenklassifizierung: | 1.1.2012 |

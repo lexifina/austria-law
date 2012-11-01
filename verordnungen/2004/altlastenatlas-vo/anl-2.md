@@ -4,13 +4,7 @@
 
 | ALTLAST K1: Deponie St. Veit an der Glan |
 
-| Bezirk: | St. Veit an der Glan |
-
-| Gemeinde: | St. Veit an der Glan |
-
-| Katastralgemeinde: | St. Veit an der Glan (74528) |
-
-| Grundstücksnummern: | 1080/1, 1214, 1215, 1216, 1219, 1220, 1223, 1224, 1225, 1226, 1227, 1228 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | St. Veit an der Glan St. Veit an der Glan St. Veit an der Glan (74528) 1216 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -19,6 +13,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 22.3.1999 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1080/1, 1214, 1215, 1219, 1220, 1223, 1224, 1225, 1226, 1227 und 1228 wurden gestrichen.
 
 | ALTLAST K2: Hörtendorf |
 
@@ -130,13 +126,7 @@
 
 | ALTLAST K8: ÖMV Tanklager St. Peterstraße |
 
-| Bezirk: | Klagenfurt |
-
-| Gemeinde: | Klagenfurt |
-
-| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
-
-| Grundstücksnummern: | 869, 1207 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Klagenfurt St. Ruprecht bei Klagenfurt (72175) 869 |
 
 | Art der Altlast: | Altstandort |
 
@@ -145,6 +135,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 7.11.2000 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1207 wurde gestrichen.
 
 | ALTLAST K9: Deponie Orterlache |
 
@@ -238,13 +230,7 @@
 
 | ALTLAST K14: Tauerngold |
 
-| Bezirk: | Feldkirchen |
-
-| Gemeinde: | Glanegg |
-
-| Katastralgemeinde: | Maria Feicht (72320) *) |
-
-| Grundstücksnummern: | 254/4 |
+| Bezirk: Gemeinde: Katastralgemeinde *): Grundstücksnummern**): | Feldkirchen Glanegg Maria Feicht (72320) .202, 254/4, 254/7 |
 
 | Art der Altlast: | Altstandort |
 
@@ -255,6 +241,8 @@
 | Datum der Prioritätenklassifizierung: | 14.12.2001 |
 
 *) Mit der Verordnung BGBl. II Nr. 113/2011 wurde die Katastralgemeinde aktualisiert. Die Katastralgemeinde Glanegg (72309) wurde durch die Katastralgemeinde Maria Feicht (72320) ersetzt.
+
+**) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .202 und 254/7 wurden ergänzt.
 
 | ALTLAST K15: BBU Schlackendeponie neu |
 
@@ -312,13 +300,7 @@
 
 | ALTLAST K18: Deponie Hart |
 
-| Bezirk: | Wolfsberg |
-
-| Gemeinde: | Lavamünd |
-
-| Katastralgemeinde: | Lavamünd (77117) |
-
-| Grundstücksnummern: | 51, 52, 53, 58 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Wolfsberg Lavamünd Lavamünd (77117) 53, 58, 838/1 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -327,6 +309,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 16.10.2000 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 51 und 52 wurden gestrichen, die Grundstücksnummer 838/1 wurde ergänzt.
 
 | ALTLAST K19: ELAN Tanklager Raiffeisenstraße |
 
@@ -384,13 +368,9 @@
 
 | ALTLAST K22: Lederfabrik Neuner |
 
-| Bezirk: | Klagenfurt |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Klagenfurt Klagenfurt (72127) 365/3, 366/5, 366/6, 366/9, 370/1, 370/3, 370/4, 383/3, 383/8, 383/9, 383/10, 383/11, 383/12, 819, 820, .1795, .2608, .2609, .2610, .2611 |
 
-| Gemeinde: | Klagenfurt |
-
-| Katastralgemeinde: | Klagenfurt (72127) |
-
-| Grundstücksnummern: | 365/3, 366/5, 366/6, 366/7, 366/9, 370/1, 370/3, 370/4, 383/3, 383/8, 383/9, 383/10, 383/11, 383/12, 462/5, .1795, .2608, .2609, .2610 |
+| Katastralgemeinde**): Grundstücksnummern**): | Welzenegg (72198) 462/5, 513/16 |
 
 | Art der Altlast: | Altstandort |
 
@@ -399,6 +379,10 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 14.4.2003 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 366/7 und 462/5 wurden gestrichen, die Grundstücksnummern 819, 820 und .2611 wurden ergänzt.
+
+**) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Welzenegg (72198) und die Grundstücksnummern 462/5 und 513/16 wurden ergänzt.
 
 | ALTLAST K23: Pale |
 
@@ -420,13 +404,7 @@
 
 | ALTLAST K24: BP-Tanklager Flatschacherstraße |
 
-| Bezirk: | Klagenfurt |
-
-| Gemeinde: | Klagenfurt |
-
-| Katastralgemeinde: | St. Ruprecht bei Klagenfurt (72175) |
-
-| Grundstücksnummern: | 561/5 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Klagenfurt St. Ruprecht bei Klagenfurt (72175) 561/5, .827, .1208 |
 
 | Art der Altlast: | Altstandort |
 
@@ -436,15 +414,11 @@
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
 
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .827 und .1208 wurden ergänzt.
+
 | ALTLAST K25: Deponie Tschinowitsch |
 
-| Bezirk: | Villach |
-
-| Gemeinde: | Villach |
-
-| Katastralgemeinde: | Maria Gail (75429) |
-
-| Grundstücksnummern: | 1288, 1291, 1327, 1328, 1330, 1332, 1333, 1334, 1335, 1336, 1337, 1338/1, 1338/2, 1339, 1341, 1357/1, 1361, 1449/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Villach Villach Maria Gail (75429) 1327, 1328, 1330, 1332, 1334, 1335, 1336, 1341 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -453,6 +427,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1288, 1291, 1333, 1337, 1338/1, 1338/2, 1339, 1357/1, 1361 und 1449/3 wurden gestrichen.
 
 | ALTLAST K26: Holzimprägnierung Leitgeb |
 
@@ -497,3 +473,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2010 |
+
+| ALTLAST K29: BBU Miniumfabrik Saag |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt Land Techelsberg am Wörther See Tibitsch (72185) 193, 196, 213/10, 216, 674/1, 1025/158, 1053 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.11.2012 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |

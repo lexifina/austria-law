@@ -40,13 +40,7 @@
 
 | ALTLAST ST3: Schlackenhalde Judenburg |
 
-| Bezirk: | Judenburg |
-
-| Gemeinde: | Judenburg |
-
-| Katastralgemeinde: | Waltersdorf (65035) |
-
-| Grundstücksnummern: | 178/1, 178/2, 178/3, 178/4, .264 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Judenburg Judenburg Waltersdorf (65035) 178/2, 178/3, 178/4, 178/10, 178/11, 178/12, 264 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -56,15 +50,11 @@
 
 | Datum der Prioritätenklassifizierung: | 29.12.1999 |
 
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 178/1 und .264 wurden gestrichen, die Grundstücksnummern 178/10, 178/11, 178/12 und 264 wurden ergänzt.
+
 | ALTLAST ST4: Rigips-Deponie Eselsbach |
 
-| Bezirk: | Liezen |
-
-| Gemeinde: | Bad Aussee |
-
-| Katastralgemeinde: | Straßen (67010) |
-
-| Grundstücksnummern: | 1420/1, 1423/1, 1423/2, 1424/1, 1424/9, 1424/10, 1432/2, 1576/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Liezen Bad Aussee Straßen (67010) .663, 1420/3, 1423/1, 1423/2, 1424/1, 1424/9, 1424/10, 1432/2 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -74,15 +64,11 @@
 
 | Datum der Prioritätenklassifizierung: | 26.9.1996 |
 
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1420/1 und 1576/4 wurden gestrichen, die Grundstücksnummern .663 und 1420/3 wurden ergänzt.
+
 | ALTLAST ST5: Rösslergrube |
 
-| Bezirk: | Leibnitz |
-
-| Gemeinde: | Lang |
-
-| Katastralgemeinde: | Jöss (66127) |
-
-| Grundstücksnummern: | 780 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leibnitz Lang Jöss (66127) 780, 783 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -91,6 +77,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 783 wurde ergänzt.
 
 | ALTLAST ST6: Deponie Steirische Montanwerke AG |
 
@@ -124,13 +112,7 @@
 
 | ALTLAST ST8: Bildröhrenwerk Lebring |
 
-| Bezirk: | Leibnitz |
-
-| Gemeinde: | Lebring-Sankt Margarethen |
-
-| Katastralgemeinde: | Lebring (66418) |
-
-| Grundstücksnummern: | 168, 188, 189, 191 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leibnitz Lebring-Sankt Margarethen Lebring (66418) 187, 191/1 |
 
 | Art der Altlast: | Altstandort |
 
@@ -139,6 +121,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.4.1996 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 168, 188, 189 und 191 wurden gestrichen, die Grundstücksnummern 187 und 191/1 wurden ergänzt.
 
 | ALTLAST ST9: AGIP/St. Michael |
 
@@ -419,3 +403,27 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
+
+| ALTLAST ST26: Deponie Schotthof Brucknerstraße |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Jakomini (63106) 2423/2, 2425/1 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.11.2012 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| ALTLAST ST27: Schlackenhalde Münichthal |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leoben Eisenerz Münichthal (60105) 173/4, 173/12 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.11.2012 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.11.2012 |

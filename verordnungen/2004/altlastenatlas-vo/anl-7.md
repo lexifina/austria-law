@@ -16,7 +16,7 @@
 
 | ALTLAST T2: Deponie Jochberg Wald |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: . | Kitzbühel Jochberg Jochberg (82105) 424, 1553, 1554 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Kitzbühel Jochberg Jochberg (82105) 1553, 1554 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -26,9 +26,11 @@
 
 | Datum der Prioritätenklassifizierung: | 29.12.1999 |
 
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .424 wurde gestrichen.
+
 | ALTLAST T3: Ahrental |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Vill (81134) 612/1, 614/1, 614/2, 616, 618/1, 618/2, 623/1, 624, 625, 626, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643/1, 644, 694/1, 694/3, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706/1, 706/2, 706/3, 707, 754/1, 754/5, 754/6, 756, 757 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Innsbruck Innsbruck Vill (81134) 612/1, 614/2, 625, 626, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643/1, 644, 694/1, 694/3, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706/1, 706/2, 706/3, 707, 754/1, 754/5, 754/6, 756 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -38,9 +40,11 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 614/1, 616, 618/1, 618/2, 623/1, 624 und 757 wurden gestrichen.
+
 | ALTLAST T4: Aral-Flyggen/St. Bartlmä |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Wilten (81136) 616/1, 616/2, 616/10, 616/11, 628/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Innsbruck Innsbruck Wilten (81136) 616/11 |
 
 | Art der Altlast: | Altstandort |
 
@@ -49,6 +53,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 11.12.1997 |
+
+*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 616/1, 616/2, 616/10 und 628/1 wurden gestrichen.
 
 | ALTLAST T5: Dachpappenfabrik Rum |
 
