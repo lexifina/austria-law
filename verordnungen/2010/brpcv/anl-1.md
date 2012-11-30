@@ -120,7 +120,7 @@ Die Prüfungswerberinnen und Prüfungswerber sollen folgende Kompetenzen entwick
 
 | 15.2. Begriffe text- und situationsangemessen anwenden (Synonyme, Fachtermini, Fremdwörter) |
 
-| 15.3. Wörterbücher und andere Hilfsmittel verwenden (Etymologie, Bedeutung, Synoyme) |
+| 15.3. Wörterbücher und andere Hilfsmittel verwenden (Etymologie, Bedeutung, Synonyme) |
 
 | 16. Mit Fehlern konstruktiv umgehen | 16.1. Häufige Fehlerquellen erkennen (falsche Verwendung des Superlativs, Fallfehler) |
 
@@ -142,7 +142,7 @@ Die Prüfungswerberinnen und Prüfungswerber sollen folgende Kompetenzen entwick
 
 | 21. Zu Problemen aus dem Spannungsfeld von Individuum, Gesellschaft, Politik und Wirtschaft Stellung nehmen (Zeitgeschichte, aktuelle politische Ereignisse, kulturelle Ausdrucksformen) |
 
-| 22. Über Aspekte der Berufs- und Arbeitswelt reflektieren (Arbeitwelt, Arbeitsmarkt, Auswirkungen der Globalisierung) |
+| 22. Über Aspekte der Berufs- und Arbeitswelt reflektieren (Arbeitswelt, Arbeitsmarkt, Auswirkungen der Globalisierung) |
 
 | 23. Populärkulturelle Phänomene wahrnehmen, kommentieren und bewerten (Fernsehserien, populäre Musik, Ausdrucksformen gesellschaftlicher Gruppierungen, Computerspiele) |
 

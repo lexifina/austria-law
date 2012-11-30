@@ -1,10 +1,10 @@
 ### Anlage 4
 
-## IV. Kompetenzbasiertes Curriculum zum Fachbereich
+## Kompetenzbasiertes Curriculum zum Fachbereich
 
-Das Prüfungsgebiet „Fachbereich“ hat gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung ein Thema aus dem Berufsfeld der Prüfungskandidatin bzw. des Prüfungskandidaten auf höherem Niveau zu beinhalten (dh. das Niveau liegt bezüglich des Umfang und der Abstraktion deutlich über dem Niveau der Lehrabschlussprüfung Lehrberufen oder Abschlussprüfungen von bis zu dreijährigen berufsbildenden mittleren Schulen).
+Das Prüfungsgebiet „Fachbereich“ hat gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung ein Thema aus dem Berufsfeld der Prüfungskandidatin bzw. des Prüfungskandidaten auf höherem Niveau zu beinhalten (dh. das Niveau liegt bezüglich des Umfanges und der Abstraktion deutlich über dem Niveau der Lehrabschlussprüfung von Lehrberufen oder Abschlussprüfungen von bis zu dreijährigen berufsbildenden mittleren Schulen).
 
-Die Prüfungswerberinnen und Prüfungswerber sollen mit den folgenden Bereichen der Handlungs- und Inhaltsbereichen des Prüfungsgebietes „Fachbereich“ vertraut sein:
+Die Prüfungswerberinnen und Prüfungswerber sollen mit den folgenden Bereichen der Handlungs- und Inhaltsbereiche des Prüfungsgebietes „Fachbereich“ vertraut sein:
 
 1. Handlungsbereich:
 
@@ -164,7 +164,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
     - 3.8.6. Entsorgung, Recycling, Wiederverwertung, Kreislaufwirtschaft
 
-- - Das Fachgebiet kann, ohne die obige Systematik zu ändern, auf „Kunststoffe“ oder „Metalle(inkl. Schweißtechnik)“ eingeschränkt werden.
+- - Das Fachgebiet kann, ohne die obige Systematik zu ändern, auf „Kunststoffe“ oder „Metalle (inkl. Schweißtechnik)“ eingeschränkt werden.
 
 - - Qualifikation der Prüfenden: Lehrkräfte mit facheinschlägigem Universitäts- oder Fachhochschulstudium sowie einschlägiger Praxis in der Wirtschaft
 
@@ -188,7 +188,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
     - 3.10.1. Betriebs- und Volkswirtschaft, Wirtschaftssysteme, Wirtschaftspolitik, öffentliche Wirtschaft - Privatwirtschaft
 
-    - 3.10.2. Kaufvertrag, Rechtliche Grundlagen.
+    - 3.10.2. Kaufvertrag, Rechtliche Grundlagen
 
     - 3.10.3. Betriebliche Leistungserstellung, Material- und Warenwirtschaft, betriebliche Leistungsverwertung (Absatz) – Marketing, internationale Geschäftstätigkeit
 
@@ -196,7 +196,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
     - 3.10.5. Personalmanagement, Mitarbeiterin bzw. Mitarbeiter im Betrieb, Personalverrechnung
 
-    - 3.10.6. Rechnungswesen – Buchführung, Bilanz, Steuerlehre, Kostenrechnung.
+    - 3.10.6. Rechnungswesen – Buchführung, Bilanz, Steuerlehre, Kostenrechnung
 
     - 3.10.7. Finanzierung und Investition, Controlling
 
@@ -222,7 +222,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
     - 3.11.8. Finanzierung und Investition, Controlling
 
-    - 3.11.9. Personalmanagement, Personalverrechnung, Persönlichkeitsbildung.
+    - 3.11.9. Personalmanagement, Personalverrechnung, Persönlichkeitsbildung
 
     - 3.11.10. Projekt- und Qualitätsmanagement
 
@@ -258,7 +258,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
     - 3.13.6. Touristik und Umwelt, Qualitätsmanagement
 
-- - Qualifikation der Prüfenden: Lehramt für fachtheoretische Unterrichtsgegenstände im Bereich „Tourismus“ oder Lehramt „Wirtschaftspädagogik“ oder betriebwirtschaftliches Studium, beide mit einschlägiger Berufpraxis
+- - Qualifikation der Prüfenden: Lehramt für fachtheoretische Unterrichtsgegenstände im Bereich „Tourismus“ oder Lehramt „Wirtschaftspädagogik“ oder betriebswirtschaftliches Studium, jeweils mit einschlägiger Berufspraxis
 
 - 3.14. Kulturtouristik
 
@@ -306,7 +306,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
     - 3.16.6. Kreativitäts- und Kommunikationstechniken
 
-- - Qualifikation der Prüfenden: Lehramt für „Wirtschaftspädagogik“ und entsprechende Berufspraxis oder Lehramt für fachpraktische Unterrichtsgegenstände in „Mode und Bekleidungstechnik“.
+- - Qualifikation der Prüfenden: Lehramt für „Wirtschaftspädagogik“ und entsprechende Berufspraxis oder Lehramt für fachpraktische Unterrichtsgegenstände in „Mode und Bekleidungstechnik“
 
 - 3.17. Kunst und Design
 
@@ -322,7 +322,7 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
     - 3.17.6. Wahrnehmung von Form, Farbe und Raum, Illusion, Abstraktion, Imagination
 
-- - Qualifikation der Prüfenden: Lehramt für „Bildnerische Erziehung“ oder verwandte einschlägige Ausbildungen.
+- - Qualifikation der Prüfenden: Lehramt für „Bildnerische Erziehung“ oder verwandte einschlägige Ausbildungen
 
 - 3.18. Land- und Forstwirtschaft
 
@@ -374,9 +374,9 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
 
 - - Qualifikation der Prüfenden: Facheinschlägiges Universitäts-, Fachhochschul-, Hochschul- oder Akademienstudium
 
-- 3.21. „Politische Bildung und Recht“
+- 3.21. Politische Bildung und Recht
 
-    - 3.21.1. Aktive Staatsbürgerschaft. Menschenrechte und gesellschaftliche Werte.
+    - 3.21.1. Aktive Staatsbürgerschaft. Menschenrechte und gesellschaftliche Werte
 
     - 3.21.2. Europäische und österreichische Rechtsordnung, Staatliche Strukturen, Internationale Organisationen
 
@@ -389,6 +389,46 @@ Die Verknüpfung der angeführten Handlungsbereiche mit den Inhaltsbereichen erg
     - 3.21.6. Zivilgesellschaft und Staat, gemeinwirtschaftliche Ansätze, politische Partizipation
 
 - - Qualifikation der Prüfenden: Lehrbefähigung für „Politische Bildung und Recht“ an berufsbildenden höheren Schulen oder rechtswissenschaftliches Studium
+
+- 3.22. Sportmanagement
+
+    - 3.22.1. Organisation des Sports
+
+    - 3.22.2. Rechtskunde
+
+    - 3.22.3. Marketing
+
+    - 3.22.4. Finanzwesen
+
+    - 3.22.5. Sportbiologie
+
+    - 3.22.6. Soziale und wirtschaftliche Bedeutung des Sports
+
+- - Qualifikation der Prüfenden: Lehrkräfte mit facheinschlägigem Universitäts- oder Fachhochschulstudium sowie einschlägiger Praxis im Bereich „Sportmanagement“
+
+- 3.23. Installations- und Gebäudetechnik
+
+    - 3.23.1. Thermodynamik und Strömungslehre in der Haustechnik
+
+    - 3.23.2. Gas- und Sanitärtechnik
+
+    - 3.23.3. Heizungstechnik
+
+    - 3.23.4. Lüftungs- und Klimatechnik
+
+    - 3.23.5. ein Wahlfach aus
+
+      - - Sanitärtechnik,
+
+      - - Ökoenergietechnik,
+
+      - - Steuer- und Regeltechnik,
+
+      - - Haustechnikplanung
+
+    - 3.23.6. Alternative Energieformen in der Haustechnik
+
+- - Qualifikation der Prüfenden: Lehrkräfte mit facheinschlägigem Universitäts- oder Fachhochschulstudium sowie einschlägiger Praxis in der Wirtschaft
 
 4. Didaktische Richtlinien für unterschiedliche Zielgruppen
 
