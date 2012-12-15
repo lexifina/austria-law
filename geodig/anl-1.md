@@ -16,7 +16,7 @@ Namen von Gebieten, Regionen, Orten, Großstädten, Vororten, Städten oder Sied
 
 - 4. Verwaltungseinheiten
 
-Lokale, regionale und nationale Verwaltungseinheiten, die die Gebiete abgrenzen, in denen die Mitgliedstaaten Hoheitsbefugnisse haben und/oder ausüben und die durch Verwaltungsgrenzen voneinander getrennt sind.
+Lokale, regionale und nationale Verwaltungseinheiten, die die Gebiete abgrenzen, in denen die Republik Österreich Hoheitsbefugnisse hat und/oder ausübt und die durch Verwaltungsgrenzen voneinander getrennt sind.
 
 - 5. Adressen
 
@@ -36,4 +36,4 @@ Elemente des Gewässernetzes, einschließlich Meeresgebieten und allen sonstigen
 
 - 9. Schutzgebiete
 
-Gebiete, die im Rahmen des internationalen, gemeinschaftlichen Rechts oder innerstaatlichen Rechts ausgewiesen sind oder verwaltet werden, um spezifische Erhaltungsziele zu erreichen.
+Gebiete, die im Rahmen des internationalen, unionalen Rechts oder innerstaatlichen Rechts ausgewiesen sind oder verwaltet werden, um spezifische Erhaltungsziele zu erreichen.

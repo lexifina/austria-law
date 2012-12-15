@@ -28,11 +28,11 @@ Versorgungseinrichtungen wie Abwasser- und Abfallentsorgung, Energieversorgung u
 
 - 7. Umweltüberwachung
 
-Standort und Betrieb von Umweltüberwachungseinrichtungen einschließlich Beobachtung und Messung von Schadstoffen, des Zustands von Umweltmedien und anderen Parametern des Ökosystems (Artenvielfalt, ökologischer Zustand der Vegetation usw.) durch oder im Auftrag von öffentlichen Behörden.
+Standort und Betrieb von Umweltüberwachungseinrichtungen einschließlich Beobachtung und Messung von Schadstoffen, des Zustands von Umweltmedien und anderen Parametern des Ökosystems (Artenvielfalt, ökologischer Zustand der Vegetation usw.) durch oder im Auftrag von öffentlichen Geodatenstellen.
 
 - 8. Produktions- und Industrieanlagen
 
-Standorte für industrielle Produktion, einschließlich durch die Richtlinie 96/61/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 257 vom 10. Oktober 1996 S. 26, zuletzt geändert durch die Verordnung (EG) Nr. 166/2006, ABl. Nr. L 33 vom 4. Februar 2006 S. 1, erfasste Anlagen und Einrichtungen zur Wasserentnahme sowie Bergbau- und Lagerstandorte.
+Standorte für industrielle Produktion, einschließlich durch die Richtlinie 2008/1/EG über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, ABl. Nr. L 24 vom 29. Jänner 2008 S. 8, erfasste Anlagen und Einrichtungen zur Wasserentnahme sowie Bergbau- und Lagerstandorte.
 
 - 9. Landwirtschaftliche Anlagen und Aquakulturanlagen
 
