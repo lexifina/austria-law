@@ -60,6 +60,6 @@ Zielflugplätze innerhalb der Kurzstrecke sind Flugplätze in folgenden Staaten 
 
 | Libanesische Republik (Libanon) | Republik Belarus (Weißrussland) |
 
-| Sozialistische Libysch-Arabische Volks-Dschamahirija (Libyen) | Republik Zypern |
+| Libyen | Republik Zypern |
 
 | Republik Malta |

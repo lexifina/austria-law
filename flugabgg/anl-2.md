@@ -1,6 +1,6 @@
 ### Anlage 2
 
-### Zielflugplätze innerhalb der Mittelstrecke
+## Zielflugplätze innerhalb der Mittelstrecke
 
 Zielflugplätze innerhalb der Mittelstrecke sind Flugplätze in folgenden Staaten und Gebieten:
 
@@ -40,20 +40,20 @@ Zielflugplätze innerhalb der Mittelstrecke sind Flugplätze in folgenden Staate
 
 | Republik Irak | Republik Sudan |
 
-| Islamische Republik Iran | Republik Tadschikistan |
+| Islamische Republik Iran | Republik Südsudan |
 
-| Island | Republik Togo |
+| Island | Republik Tadschikistan |
 
-| Republik Jemen | Republik Tschad |
+| Republik Jemen | Republik Togo |
 
-| Republik Kamerun | Turkmenistan |
+| Republik Kamerun | Republik Tschad |
 
-| Republik Kap Verde | Republik Uganda |
+| Republik Kap Verde | Turkmenistan |
 
-| Republik Kasachstan | Republik Usbekistan |
+| Republik Kasachstan | Republik Uganda |
 
-| Staat Katar | Vereinigte Arabische Emirate |
+| Staat Katar | Republik Usbekistan |
 
-| Republik Kenia | Zentralafrikanische Republik |
+| Republik Kenia | Vereinigte Arabische Emirate |
 
-| Kirgisische Republik (Kirgistan) |
+| Kirgisische Republik (Kirgistan) | Zentralafrikanische Republik |
