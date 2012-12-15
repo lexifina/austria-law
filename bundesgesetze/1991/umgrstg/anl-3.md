@@ -2,7 +2,7 @@
 
 ### (zu Art. I, II, III und VI)
 
-Gesellschaften im Sinne des Artikels 3 der Richtlinie 90/434/EWG (ABl. Nr. L 225 vom 20.08.1990 S. 1) über das gemeinsame Steuersystem für Fusionen, Spaltungen, die Einbringung von Unternehmensteilen und den Austausch von Anteilen, die Gesellschaften verschiedener Mitgliedstaaten betreffen, in der Fassung der Richtlinie 2006/98/EG (ABl. Nr. L 363 vom 20.12.2006 S. 129), der Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik (ABl. Nr. L 236 vom 23.09.2003 S. 33) und der Akte über die Bedingungen des Beitritts der Bulgarischen Republik und Rumäniens (ABl. Nr. L 157 vom 21.06.2005 S. 203).
+Gesellschaften im Sinne des Artikels 3 der Richtlinie 2009/133/EG über das gemeinsame Steuersystem für Fusionen, Spaltungen, Abspaltungen, die Einbringung von Unternehmensteilen und den Austausch von Anteilen, die Gesellschaften verschiedener Mitgliedstaaten betreffen, sowie für die Verlegung des Sitzes einer Europäischen Gesellschaft oder einer Europäischen Genossenschaft von einem Mitgliedstaat in einen anderen Mitgliedstaat, ABl. Nr. L 310 vom 25.11.2009 S. 34.
 
 Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellschaft, die
 
@@ -56,11 +56,11 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
 
   - x) die Gesellschaften finnischen Rechts mit der Bezeichnung „osakeyhtiö“/„aktiebolag“, „osuuskunta“/„andelslag“, „säästöpankki“/„sparbank“ und „vakuutusyhtiö“/„försäkringsbolag“;
 
-  - y) die Gesellschaften schwedischen Rechts mit der Bezeichnung „aktiebolag“, „försäkringsaktiebolag“, „ekonomiska föreningar“, „sparbank“, „ömsesidiga försäkringsbolag“;
+  - y) die Gesellschaften schwedischen Rechts mit der Bezeichnung „aktiebolag“, „bankaktiebolag“, „försäkringsaktiebolag“, „ekonomiska föreningar“, „sparbanker“ und „ömsesidiga försäkringsbolag“;
 
   - z) die nach dem Recht des Vereinigten Königreichs gegründeten Gesellschaften;
 
-  - aa) Gesellschaften bulgarischen Rechts mit der Bezeichnung „събирателнот дрүҗество“, „қомандитното дрүҗество“, дрүҗеството с ограничена отговорност“, „акционерното дрүҗество“ „қомандитното дрүҗество с акции“, неперсонифицирано дрүҗество“ кооперации“, „кооперативни съюзи“, „държавни предприятия“, die nach bulgarischem Recht gegründet wurden und gewerbliche Tätigkeiten ausüben;
+  - aa) Gesellschaften bulgarischen Rechts mit der Bezeichnung „събирателнот дрүҗество“, „қомандитното дрүҗество“, дрүҗеството с ограничена отговорност“, „акционерното дрүҗество“ „қомандитното дрүҗество с акции“, кооперации“, „кооперативни съюзи“, „държавни предприятия“, die nach bulgarischem Recht gegründet wurden und gewerbliche Tätigkeiten ausüben;
 
   - ab) Gesellschaften rumänischen Rechts mit der Bezeichnung „societăţi pe acţiuni“, „societăţi în comandită pe acţiuni“, „societăţi cu răspundere limitată“;
 
@@ -98,7 +98,7 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
 
   - — statlig inkomstskatt in Schweden,
 
-  - — Daň z příjmů právnických in der Tschechischen Republik,
+  - — daň z příjmů právnických osob in der Tschechischen Republik,
 
   - — Tulumaks in Estland,
 
