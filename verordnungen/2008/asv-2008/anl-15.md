@@ -2,7 +2,7 @@
 
 ### Verzeichnis der Benannten Stellen für Aufzüge und für Sicherheitsbauteile für Aufzüge
 
-(Stand: 01.12.2011)
+(Stand: 10.12.2012)
 
 ### Vorbemerkung:
 
@@ -84,7 +84,7 @@ Telefon: (05356) 73085, Telefax: (05356) 7308520, e-mail: office.kitz@pota.at
 
 Zweigstelle Linz: 4020 Linz, Bockgasse 27
 
-Telefon: (0732) 653512, Telefax: (0732) 604712, e-mail: buero@jurycz.at
+Telefon: (0732) 653512, Telefax: (0732) 604712, e-mail: office@aufzug.co.at
 
 Aufgaben:
 
@@ -110,9 +110,9 @@ Dipl.-Ing. Pietsch Ing. Dr. Weindorfer Prüfgesellschaft m.b.H.
 
 Kenn-Nr. 2345
 
-A-4910 Ried im Innkreis, Kapuzinerberg 13
+A-4910 Ried im Innkreis, Brauhausgasse 4
 
-Tel.:( 07752) 800 20, Telefax: (07752) 800 21, e-mail: info@dieaufzugspruefer.at
+Tel.:( 07752) 800 20, Telefax: (07752) 800 20-21, e-mail: info@dieaufzugspruefer.at
 
 Zeitliche Beschränkung: bis 31.12.2012
 
