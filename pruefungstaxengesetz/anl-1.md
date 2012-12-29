@@ -82,7 +82,45 @@
 
 | fachkundiger Beisitzer als Schriftführer ……………………………….…………..……. | 1,1 |
 
-| II. | Allgemein bildende höhere Schulen sowie die entsprechenden Schulen für Berufstätige |
+| II. | Allgemein bildende höhere Schulen |
+
+| 1. Hauptprüfung der Reifeprüfung (§§ 34 ff SchUG): |
+
+| Vorsitzender …………………………………………………………………….….…… | 4,1 |
+
+| Schulleiter oder ein vom Schulleiter zu bestellender Lehrer……..……………….…… | 3,5 |
+
+| Klassenvorstand oder ein vom Schulleiter zu bestellender fachkundiger Lehrer…..….. | 2,1 |
+
+| Prüfer: |
+
+| für den schriftlichen Teil bei standardisierten Prüfungen..………………………..…… | 3,5 |
+
+| für den schriftlichen Teil bei nicht standardisierten Prüfungen..……...……...…..……. | 6,3 |
+
+| für den praktischen Teil ……………………………………………………………..….. | 3,5 |
+
+| für den mündlichen Teil………………………………..……………………………….. | 3,5 |
+
+| Beisitzer…………………………………………………………………………………. | 1,8 |
+
+| mündliche Kompensationsprüfung…………………..…………………. | 3,5 |
+
+| Korrektur der abschließenden (vorwissenschaftlichen) Arbeit einschließlich Präsentation und Diskussion ………………………………………………………….. | 9,7 |
+
+| 2. Vorprüfung der Reifeprüfung (§§ 34 ff SchUG): |
+
+| Vorsitzender …………………………………………………………………………….. | 2,8 |
+
+| Schriftführer …………………………………………………………………………….. | 2,1 |
+
+| Prüfer: |
+
+| für den mündlichen Teil ………………………………………..………………..……… | 3,5 |
+
+| für den schriftlichen oder praktischen Teil ……………..……..……………………….. | 6,3 |
+
+| IIa. | Allgemein bildende höhere Schulen sowie die entsprechenden Schulen für Berufstätige |
 
 | 1. Hauptprüfung der Reifeprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 
@@ -228,7 +266,43 @@
 
 | fachkundiger Beisitzer als Schriftführer ………………………………...………………. | 1,1 |
 
-| III. | Berufsbildende mittlere und höhere Schulen einschließlich der land- und forstwirtschaftlichen Schulen sowie der entsprechenden Schulen für Berufstätige: |
+| III. | Berufsbildende mittlere und höhere Schulen einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten: |
+
+| 1. Hauptprüfung der Reife- und Diplomprüfung (§§ 34 ff SchUG): |
+
+| Vorsitzender …………………………………………………………..………………… | 4,1 |
+
+| Schulleiter oder ein vom Schulleiter zu bestellender Abteilungsvorstand oder Lehrer... | 3,5 |
+
+| Jahrgangsvorstand oder ein vom Schulleiter zu bestellender fachkundiger Lehrer……………………………….…………………………………………..……….. | 3,5 |
+
+| Prüfer: |
+
+| für den schriftlichen Teil bei standardisierten Prüfungen..…………………...…..……. | 3,5 |
+
+| für den schriftlichen, grafischen oder praktischen Teil bei nicht standardisierten Prüfungen..…………………………………………………………………......…..……. | 6,3 |
+
+| für den mündlichen Teil………………………………..……………………………….. | 3,5 |
+
+| Beisitzer…………………………………………………………………………………. | 1,8 |
+
+| mündliche Kompensationsprüfung…………………..…………………. | 3,5 |
+
+| Korrektur der abschließenden Arbeit (Diplomarbeit) einschließlich Präsentation und Diskussion…………...................................................... | 9,7 |
+
+| 2. Vorprüfung (§§ 34 ff SchUG): |
+
+| Vorsitzender ………………………………………………………………..…………… | 2,8 |
+
+| Schriftführer ………………………………………………………………………..…… | 2,1 |
+
+| Prüfer: |
+
+| für den mündlichen Teil ……………………………………………………………..….. | 3,5 |
+
+| für den praktischen Teil ……………...……………………………………...……..…… | 6,3 |
+
+| IIIa. | Berufsbildende mittlere und höhere Schulen einschließlich der land- und forstwirtschaftlichen Schulen sowie der entsprechenden Schulen für Berufstätige: |
 
 | 1. Reife- und Diplomprüfung, Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 
@@ -441,6 +515,30 @@
 | für die schriftliche, graphische oder praktische Prüfung …………………………...…… | 2,1 |
 
 | IV. | Bildungsanstalten für Kindergartenpädagogik und für Sozialpädagogik: |
+
+| 1. Reife- und Diplomprüfung sowie Diplomprüfung (§§ 34 ff SchUG): |
+
+| Vorsitzender …………………………………………………………..………………… | 4,1 |
+
+| Schulleiter oder ein vom Schulleiter zu bestellender Abteilungsvorstand oder Lehrer …………………………....................................................…………..………... | 3,5 |
+
+| Klassenvorstand oder ein vom Schulleiter zu bestellender fachkundiger Lehrer ..….. | 2,1 |
+
+| Prüfer: |
+
+| für den schriftlichen Teil bei standardisierten Prüfungen …………………………… | 3,5 |
+
+| für den schriftlichen Teil bei nicht standardisierten Prüfungen .…………......…..……. | 6,3 |
+
+| für den praktischen Teil ……………………………………………………………..….. | 4,1 |
+
+| für den mündlichen Teil ……………………………..……………………………….. | 3,5 |
+
+| Beisitzer ………………………………………………………………………………. | 1,8 |
+
+| mündliche Kompensationsprüfung………………..…………………. | 3,5 |
+
+| Korrektur der abschließenden Arbeit (Diplomarbeit) einschließlich Präsentation und Diskussion …………………………………………………………………………….. | 9,7 |
 
 | 1. a) Reife- und Diplomprüfung sowie Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 
