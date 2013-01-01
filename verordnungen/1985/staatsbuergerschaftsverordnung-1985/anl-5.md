@@ -1,3 +1,5 @@
 ### Anlage 5
 
-(Anm.: Anlage 5 ist als PDF dokumentiert.)
+## Bescheid über den Verzicht auf die Staatsbürgerschaft
+
+(Anm.: Anlage 5 als PDF dokumentiert.)
