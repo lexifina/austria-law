@@ -44,21 +44,13 @@
 
 | 5 C | Lungau/Pinzgau/Pongau | die politischen Bezirke: St. Johann im Pongau, Tamsweg, Zell am See |
 
-| Steiermark | 6 A | Graz | die Stadt Graz |
+| Steiermark | 6 A | Graz und Umgebung | die Stadt Graz und den politischen Bezirk Graz-Umgebung |
 
-| 6 B | Steiermark Mitte | die politischen Bezirke: Graz-Umgebung, Voitsberg |
+| 6 B | Oststeiermark | die politischen Bezirke: Hartberg-Fürstenfeld, Südoststeiermark und Weiz |
 
-| 6 C | Steiermark Süd | die politischen Bezirke: Deutschlandsberg, Leibnitz |
+| 6 C | Weststeiermark | die politischen Bezirke: Deutschlandsberg, Leibnitz und Voitsberg |
 
-| 6 D | Steiermark Süd-Ost | die politischen Bezirke: Feldbach, Fürstenfeld, Radkersburg |
-
-| 6 E | Steiermark Ost | die politischen Bezirke: Hartberg, Weiz |
-
-| 6 F | Steiermark Nord | die politischen Bezirke: Bruck a. d. Mur, Mürzzuschlag |
-
-| 6 G | Steiermark Nord-West | die politischen Bezirke: Leoben, Liezen |
-
-| 6 H | Steiermark West | die politischen Bezirke: Murau, Murtal |
+| 6 D | Obersteiermark | die politischen Bezirke: Bruck-Mürzzuschlag, Leoben, Liezen, Murau und Murtal |
 
 | Tirol | 7 A | Innsbruck | die Stadt Innsbruck |
 
