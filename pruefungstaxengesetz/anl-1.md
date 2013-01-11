@@ -614,6 +614,8 @@
 
 | Schriftführer …………………………………………………………………..………… | 1,1 |
 
+| Prüfer: |
+
 | für den mündlichen Teil ……………………………………………………...…………. | 2,1 |
 
 | für den schriftlichen Teil ……………………………………………………...………… | 2,8 |
