@@ -18,7 +18,9 @@
 
   - b. Weigerung, Bestellungen dafür anzunehmen oder innerhalb einer vertretbaren Zeit zu liefern, oder
 
-  - c. Vorführung eines fehlerhaften Exemplars in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
+  - c. Vorführung eines fehlerhaften Exemplars
+
+  - in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
 
 - 7. Die unrichtige Behauptung, dass das Produkt nur eine sehr begrenzte Zeit oder nur eine sehr begrenzte Zeit zu bestimmten Bedingungen verfügbar sein werde, um so den Verbraucher zu einer sofortigen Entscheidung zu verleiten, so dass er weder Zeit noch Gelegenheit hat, eine informierte Entscheidung zu treffen.
 
