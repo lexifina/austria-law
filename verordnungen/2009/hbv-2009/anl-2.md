@@ -2,7 +2,7 @@
 
 ### Verzeichnis der Internationalen Normen, der Europäischen Normen und der österreichischen Normen und technischen Spezifikationen für die Sicherheit von überwachungsbedürftigen Hebeanlagen
 
-### (Stand: 15. November 2011)
+(Stand: 8. Jänner 2013)
 
 ### Vorbemerkung
 
@@ -40,32 +40,20 @@ Sécurité des escaliers mécaniques et trottoirs roulants – Partie 2: Règles
 
 (CEN TC 010/K 017, angenommen 2010-06-12)
 
+### ÖNORM B 2450-1:2012-08-15
+
+Aufzüge, Fahrtreppen und Fahrsteige – Teil 1:Allgemeine Bestimmungen
+
+(ON-K 017, angenommen 2012-06-26)
+
 ### ÖNORM B 2454-1:2010-11-01
 
 Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 1: Ergänzende Bestimmungen zur ÖNORM EN 81-80
 
 (K 017)
 
-### ÖNORM B 2454-1:2005-01-01
-
-Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 1: Ergänzende Bestimmungen zur ÖNORM EN 81-80
-
-(ON-K 017, zurückgezogen am 2010-11-01, Harmonisierung endet 2010-11-01)
-
 ### ÖNORM B 2476-1:2011-11-15
 
-Prüfumfang der Aufzugsprüfer und Inspektionsstellen für überwachungsbedürftige Hebeanlagen - Teil 1: Prüfungen von Aufzügen, Hebeeinrichtungen für Personen, Treppenschrägaufzügen, Güteraufzügen, Kleingüteraufzügen und Hubtischen
+Prüfumfang der Aufzugsprüfer und Inspektionsstellen für überwachungsbedürftige Hebeanlagen – Teil 1: Prüfungen von Aufzügen, Hebeeinrichtungen für Personen, Treppenschrägaufzügen, Güteraufzügen, Kleingüteraufzügen und Hubtischen
 
 (ON-K 017, angenommen 2011-10-13)
-
-### ONR 200115:2003-07-01
-
-Abstände im Bereich der Handläufe von Fahrtreppen und Fahrsteigen
-
-(ON-K 017, angenommen 2003, zurückgezogen 2010-09-01, Harmonisierung aufgehoben 2011-11-15, Nachfolgenorm ist EN 115-2:2010-07)
-
-### ONR 200115-1:2005-12-01
-
-Erhöhung der Sicherheit bestehender Fahrtreppen – Teil 1: Sockelabweiser
-
-(ON-K 017, angenommen 2005, zurückgezogen 2010-09-01, Harmonisierung aufgehoben 2011-11-15, Nachfolgenorm ist EN 115-2:2010-07)
