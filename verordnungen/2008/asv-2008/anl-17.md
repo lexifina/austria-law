@@ -2,7 +2,7 @@
 
 ### Verzeichnis der österreichischen Normen und technischen Spezifikationen für die Sicherheit von Aufzügen und von Sicherheitsbauteilen für Aufzüge
 
-### (Stand: 15. November 2011)
+(Stand: 8. Jänner 2013)
 
 ### Vorbemerkung
 
@@ -22,17 +22,11 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 
 (CEN TC 010/ON-K 017, angenommen 2003-11-03)
 
-### ÖNORM B 1600:2011-04-01
+### ÖNORM B 1600:2012-02-15
 
 Barrierefreies Bauen – Planungsgrundlagen
 
-(K 011)
-
-### ÖNORM B 1600:2005-05-01
-
-Barrierefreies Bauen – Planungsgrundlagen
-
-(ON-K 011, Harmonisierung aufgehoben 2011-11-15)
+(ON-K 011)
 
 ### ÖNORM B 1601:2003-12-01
 
@@ -52,35 +46,23 @@ Barrierefreie Tourismuseinrichtungen – Planungsgrundlagen
 
 (ON-K 011)
 
+### ÖNORM B 2450-1:2012-08-15
+
+Aufzüge, Fahrtreppen und Fahrsteige – Teil 1:Allgemeine Bestimmungen
+
+(ON-K 017)
+
 ### ÖNORM B 2454-1:2010-11-01
 
 Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 1: Ergänzende Bestimmungen zur ÖNORM EN 81-80
 
 (ON-K 017)
 
-### ÖNORM B 2454-1:2005-01-01
-
-Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 1: Ergänzende Bestimmungen zur ÖNORM EN 81-80
-
-(ON-K 017, zurückgezogen am 2010-11-01, Harmonisierung endet 2010-11-01)
-
 ### ÖNORM B 2454-2:2010-11-01
 
 Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 2: Modernisierung von Aufzügen
 
 (ON-K 017)
-
-### ÖNORM B 2454-2:2005-01-01
-
-Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 2: Modernisierung von Aufzügen
-
-(ON-K 017, zurückgezogen am 2010-11-01, Harmonisierung endet 2010-11-01)
-
-### ÖNORM B 2454-3:2005-12-01
-
-Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 3: Umbau von Aufzügen
-
-(ON-K 017, zurückgezogen am 2009-10-15, Harmonisierung endet 2009-10-15)
 
 ### ÖNORM B 2458:2005-04-01
 
@@ -104,19 +86,13 @@ Brandschutztechnische Maßnahmen bei Schachtzugängen von Aufzügen
 
 Brandfallsteuerungen bei Personen- und Lastenaufzügen – Ergänzende Bestimmungen zur ÖNORM EN 81-73
 
-(ON-K 017, angenommen 2011-10-13)
+(ON-K 017)
 
 ### ÖNORM B 8115-1:2011-06-01
 
 Schallschutz und Raumakustik im Hochbau – Teil 1: Begriffe und Einheiten
 
 (K 208)
-
-### ÖNORM B 8115-1:2002-02-01
-
-Schallschutz und Raumakustik im Hochbau – Teil 1: Begriffe und Einheiten
-
-(ON-K 208, Harmonisierung aufgehoben 2011-11-15)
 
 ### ÖNORM B 8115-2:2006-12-01
 
@@ -136,25 +112,11 @@ Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Grundla
 
 (K 017)
 
-### ONR CEN/TS 81-11:2009-10-15
-
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Grundlagen und Auslegungen – Teil 11: Auslegungen zur Normenreihe EN 81 (CEN/TS 81-11:2009)
-
-(ON-K 017, Harmonisierung aufgehoben 2011-11-15)
-
-### ÖNORM CEN/TS 81-29:2005-01-01
-
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüge für den Personen- und Gütertransport – Teil 29: Auslegungen zu EN 81-20 bis EN 81-28 (einschließlich EN 81-1:1998 und EN 81-2:1998)
-
-(ON-K 017, Harmonisierung aufgehoben 2009-10-15, Nachfolgedokument ist ONR CEN/TS 81-11:2009-10-15)
-
 ### ONR CEN/TS 81-76:2011-09-15
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 76: Personenaufzüge für die Evakuierung von Personen mit Behinderungen
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 76: Personenaufzüge für die Evakuierung von Personen mit Behinderungen (CEN/TS 81-76:2011)
 
-(CEN/TS 81-76:2011)
-
-(K 017, angenommen 2011-05-14)
+(K 017)
 
 ### ÖNORM CEN/TS 81-82:2008-09-01
 
@@ -194,15 +156,7 @@ Ascenseurs, escaliers mécaniques et trottoirs roulants – Méthodologie de l�
 
 (ISO TC 178/K 017)
 
-### ISO/TS 14798:2006 02 01
-
-Lifts (elevators), escalators and moving walks – Risk assessment and reduction methodology
-
-Ascenseurs, escaliers mécaniques et trottoirs roulants – Méthodologie de l’évaluation et de la réduction du risque
-
-(ISO TC 178/ON-K 017, zurückgezogen 2009-03-01, Harmonisierung endet 2009-03-01, Nachfolgenorm ist ISO 14798:2009-03-01)
-
-### TRVB A 150:05
+### TRVB 150 A:2012
 
 Feuerwehraufzüge, Ergänzende Bestimmungen zur EN 81-72:2003 – Feuerwehraufzüge
 
