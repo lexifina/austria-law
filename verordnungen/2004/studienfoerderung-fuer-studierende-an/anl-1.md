@@ -396,7 +396,7 @@
 
 | Instrumentalpädagogik (Streichinstrumente) | 8 |
 
-| Blasinstrumente (Querflöte, Oboe, Klarinette, Fagott, Saxophon, Trompete, Horn, Posaune, Tuba, Blockflöte,) und Schlagwerk | 12 |
+| Blasinstrumente (Querflöte, Oboe, Klarinette, Fagott, Saxophon, Trompete, Horn, Posaune, Tuba, Blockflöte) und Schlagwerk | 12 |
 
 | Instrumentalpädagogik (Blasinstrumente) | 8 |
 
@@ -418,9 +418,11 @@
 
 | Musical, Modern Dance, Operette, Oper, Schauspiel | 8 |
 
-| Jazz (JazzIntrumente, Jazzgesang und Jazztheorie) | 8 |
+| Jazz (Jazzinstrumente, Jazzgesang und Jazztheorie) | 8 |
 
 | Instrumental/Gesangspädagogik für Jazz | 8 |
+
+| Popmusik (Popinstrumente, Pop-Gesang, Songwriting, Instrumental-/Gesangspädagogik) | 8 |
 
 ### 9. Johann-Joseph-Fux-Konservatorium
 
@@ -578,12 +580,20 @@
 
 | Saxofon | 8 |
 
+| Flöte | 8 |
+
 | Trompete | 8 |
 
 | Posaune | 8 |
 
+| Tuba | 8 |
+
+| Chromatische Mundharmonika | 8 |
+
 | Violine | 8 |
 
 | Theorie/Arrangement/Komposition | 8 |
+
+| Medienmusik | 8 |
 
 | Instrumental(Gesangs)pädagogik | 8 |
