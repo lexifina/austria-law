@@ -14,17 +14,17 @@
 
 - 5. Artikel 8 in Verbindung mit Anhang V der Verordnung (EG) Nr. 999/2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. Nr. L 147 vom 31. Mai 2001) im Hinblick auf Maßnahmen im Zusammenhang mit spezifizierten Risikomaterialien in Lebensmittelunternehmen;
 
-- 6. Verordnung (EG) Nr. 1829/2003 über genetisch veränderte Lebensmittel und Futtermittel (ABl. Nr. L 268 vom 18. Oktober 2003), soweit diese nicht im Rahmen des Gentechnikgesetzes - GTG, BGBl. Nr. 510/1994, oder des Futtermittelgesetzes 1999 - FMG 1999, BGBl. I Nr. 139/1999, zu vollziehen ist;
+- 6. Verordnung (EG) Nr. 1829/2003 über genetisch veränderte Lebensmittel und Futtermittel (ABl. Nr. L 268 vom 18. Oktober 2003), soweit diese nicht im Rahmen des Gentechnikgesetzes – GTG, BGBl. Nr. 510/1994, oder des Futtermittelgesetzes 1999 – FMG 1999, BGBl. I Nr. 139/1999, zu vollziehen ist;
 
 - 7. Verordnung (EG) Nr. 1830/2003 über die Rückverfolgbarkeit und Kennzeichnung von genetisch veränderten Organismen und über die Rückverfolgbarkeit von aus genetisch veränderten Organismen hergestellten Lebensmitteln und Futtermitteln sowie zur Änderung der Richtlinie 2001/18/EG (ABl. Nr. L 268 vom 18. Oktober 2003), soweit diese Lebensmittel betrifft;
 
-- 8. Verordnung (EG) Nr. 1831/2003 über Zusatzstoffe zur Verwendung in der Tierernährung (ABl. Nr. L 268 vom 18. Oktober 2003), soweit diese nicht im Rahmen des Futtermittelgesetzes 1999 - FMG 1999 zu vollziehen ist;
+- 8. Verordnung (EG) Nr. 1831/2003 über Zusatzstoffe zur Verwendung in der Tierernährung (ABl. Nr. L 268 vom 18. Oktober 2003), soweit diese nicht im Rahmen des Futtermittelgesetzes 1999 – FMG 1999 zu vollziehen ist;
 
 - 9. Verordnung (EG) Nr. 2065/2003 über Raucharomen zur tatsächlichen oder beabsichtigten Verwendung in oder auf Lebensmitteln (ABl. Nr. L 309 vom 26. November 2003);
 
 - 10. Verordnung (EG) Nr. 608/2004 über die Etikettierung von Lebensmitteln und Lebensmittelzutaten mit Phytosterin-, Phytosterinester-, Phytostanol- und/oder Phytostanolesterzusatz (ABl. Nr. L 97 vom 1. April 2004);
 
-- 11. Verordnung (EG) Nr. 1935/2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (ABl. Nr. L 338 vom 13. November 2004), soweit diese nicht im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 - UWG, BGBl. Nr. 448/1984, zu vollziehen ist;
+- 11. Verordnung (EG) Nr. 1935/2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (ABl. Nr. L 338 vom 13. November 2004), soweit diese nicht im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG, BGBl. Nr. 448/1984, zu vollziehen ist;
 
 - 12. Verordnung (EG) Nr. 37/2005 zur Überwachung der Temperaturen von tiefgefrorenen Lebensmitteln in Beförderungsmitteln sowie Einlagerungs- und Lagereinrichtungen (ABl. Nr. L 10 vom 13. Jänner 2005);
 
@@ -36,7 +36,7 @@
 
 - 16. Verordnung (EG) Nr. 1925/2006 über den Zusatz von Vitaminen und Mineralstoffen sowie bestimmten anderen Stoffen zu Lebensmitteln (ABl. Nr. L 404 vom 30. Dezember 2006);
 
-- 17. Verordnung (EG) Nr. 884/2007 über Dringlichkeitsmaßnahmen zur Aussetzung der Verwendung von E 128 Rot 2G als Lebensmittelfarbstoff (ABl. Nr. L 195 vom 27. Juli 2007) ;
+- 17. Verordnung (EG) Nr. 884/2007 über Dringlichkeitsmaßnahmen zur Aussetzung der Verwendung von E 128 Rot 2G als Lebensmittelfarbstoff (ABl. Nr. L 195 vom 27. Juli 2007);
 
 - 18. Artikel 113b in Verbindung mit Anhang XIa der Verordnung (EG) Nr. 1234/2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO) (ABl. Nr. L 299 vom 16. November 2007), ausgenommen die Vorschriften über die Einstufung der bis zu zwölf Monate alten Rinder im Schlachthof;
 
@@ -54,13 +54,13 @@
 
 - 25. Verordnung (EG) Nr. 41/2009 zur Zusammensetzung und Kennzeichnung von Lebensmitteln, die für Menschen mit einer Glutenunverträglichkeit geeignet sind (ABl. Nr. L 16 vom 21. Jänner 2009, berichtigt durch ABl. Nr. L 171 vom 1. Juli 2009);
 
-- 26. Verordnung (EG) Nr. 470/2009 über die Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Rückstände pharmakologisch wirksamer Stoffe in Lebensmitteln tierischen Ursprungs, zur Aufhebung der Verordnung (EWG) Nr. 2377/90 des Rates und zur Änderung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates (ABl. Nr. L 152 vom 16. Juni 2009), soweit diese nicht in den Geltungsbereich des Arzneimittelgesetzes, BGBl. Nr. 185/1983, oder des Tierarzneimittelkontrollgesetzes - TAKG, BGBl. I Nr. 28/2002, fällt;
+- 26. Verordnung (EG) Nr. 470/2009 über die Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Rückstände pharmakologisch wirksamer Stoffe in Lebensmitteln tierischen Ursprungs, zur Aufhebung der Verordnung (EWG) Nr. 2377/90 des Rates und zur Änderung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates (ABl. Nr. L 152 vom 16. Juni 2009), soweit diese nicht in den Geltungsbereich des Arzneimittelgesetzes, BGBl. Nr. 185/1983, oder des Tierarzneimittelkontrollgesetzes – TAKG, BGBl. I Nr. 28/2002, fällt;
 
 - 27. Verordnung (EG) Nr. 669/2009 zur Durchführung der Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates im Hinblick auf verstärkte amtliche Kontrollen bei der Einfuhr bestimmter Futtermittel und Lebensmittel nicht tierischen Ursprungs und zur Änderung der Entscheidung 2006/504/EG (ABl. Nr. L 194 vom 25. Juli 2009);
 
 - 28. Verordnung (EG) Nr. 953/2009 über Stoffe, die Lebensmitteln für eine besondere Ernährung zu besonderen Ernährungszwecken zugefügt werden dürfen (ABl. Nr. L 269 vom 14. Oktober 2009);
 
-- 29. Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte) (ABl. Nr. L 300 vom 14. November 2009), soweit diese in Lebensmittelunternehmen anzuwenden ist und nicht in den Geltungsbereich des Tiermaterialiengesetzes - TMG, BGBl. I Nr. 141/2003, fällt;
+- 29. Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte) (ABl. Nr. L 300 vom 14. November 2009), soweit diese in Lebensmittelunternehmen anzuwenden ist und nicht in den Geltungsbereich des Tiermaterialiengesetzes – TMG, BGBl. I Nr. 141/2003, fällt;
 
 - 30. Verordnung (EG) Nr. 1135/2009 mit Sondervorschriften für die Einfuhr von bestimmten Erzeugnissen, deren Ursprung oder Herkunft China ist, und zur Aufhebung der Entscheidung 2008/798/EG (ABl. Nr. L 311 vom 26. November 2009);
 
@@ -68,9 +68,9 @@
 
 - 32. Verordnung (EG) Nr. 1152/2009 mit Sondervorschriften für die Einfuhr bestimmter Lebensmittel aus bestimmten Drittländern wegen des Risikos einer Aflatoxin-Kontamination und zur Aufhebung der Entscheidung 2006/504/EG (ABl. Nr. L 313 vom 28. November 2009);
 
-- 33. Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel (ABl. Nr. L 342 vom 22. Dezember 2009), soweit diese nicht im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 - UWG zu vollziehen ist;
+- 33. Verordnung (EG) Nr. 1170/2009 zur Änderung der Richtlinie 2002/46/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates hinsichtlich der Listen von Vitaminen und Mineralstoffen sowie ihrer Aufbereitungsformen, die Lebensmitteln zugesetzt bzw. bei der Herstellung von Nahrungsergänzungsmitteln verwendet werden dürfen (ABl. Nr. L 314 vom 1. Dezember 2009, berichtigt durch ABl. Nr. L 203 vom 5. August 2010);
 
-- 34. Verordnung (EG) Nr. 1170/2009 zur Änderung der Richtlinie 2002/46/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates hinsichtlich der Listen von Vitaminen und Mineralstoffen sowie ihrer Aufbereitungsformen, die Lebensmitteln zugesetzt bzw. bei der Herstellung von Nahrungsergänzungsmitteln verwendet werden dürfen (ABl. Nr. L 314 vom 1. Dezember 2009, berichtigt durch ABl. Nr. L 203 vom 5. August 2010);
+- 34. Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel (ABl. Nr. L 342 vom 22. Dezember 2009), soweit diese nicht im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG zu vollziehen ist;
 
 - 35. Verordnung (EU) Nr. 115/2010 zur Festlegung der Bedingungen für die Verwendung von aktiviertem Aluminiumoxid zur Entfernung von Fluorid aus natürlichen Mineralwässern und Quellwässern (ABl. Nr. L 37 vom 10. Februar 2010);
 
@@ -78,7 +78,11 @@
 
 - 37. Verordnung (EU) Nr. 284/2011 mit besonderen Bedingungen und detaillierten Verfahren für die Einfuhr von Polyamid- und Melamin-Kunststoffküchenartikeln, deren Ursprung oder Herkunft die Volksrepublik China bzw. die Sonderverwaltungsregion Hongkong, China, ist (ABl. Nr. L 77 vom 23. März 2011);
 
-- 38. Durchführungsverordnung (EU) Nr. 297/2011 zum Erlass von Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima (ABl. Nr. L 80 vom 26. März 2011), soweit diese Lebensmittel betrifft.
+- 38. Durchführungsverordnung (EU) Nr. 844/2011 vom 23. August 2011 zur Genehmigung der Prüfungen hinsichtlich Ochratoxin A, die Kanada vor der Ausfuhr von Weizen und Weizenmehl durchführt (ABl. Nr. L 218 vom 24. August 2011);
+
+- 39. Verordnung (EU) Nr. 1169/2011 vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. Nr. L 304 vom 22. November 2011);
+
+- 40. Durchführungsverordnung (EU) Nr. 996/2012 vom 26. Oktober 2012 mit besonderen Bedingungen für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU) Nr. 284/2012 (ABl. Nr. L 299 vom 27. Oktober 2012), soweit diese Lebensmittel betrifft.
 
 ### Teil 2
 
@@ -86,4 +90,6 @@
 
 - 2. Verordnung (EG) Nr. 853/2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004);
 
-- 3. Verordnung (EG) Nr. 1235/2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern (ABl. Nr. L 334 vom 12. Dezember 2008).
+- 3. Verordnung (EG) Nr. 854/2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004);
+
+- 4. Verordnung (EG) Nr. 1235/2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern (ABl. Nr. L 334 vom 12. Dezember 2008).
