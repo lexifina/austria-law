@@ -1,6 +1,6 @@
 ### Anlage zu § 2
 
-### I. Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft
+## I. Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft
 
 - 1. Angelegenheiten der Agrarpolitik und des Landwirtschaftsrechts, Ernährungswesen ausgenommen Nahrungsmittelkontrolle.
 
@@ -38,7 +38,7 @@ Vorratshaltung.
 
 - 5. Weinrecht und Weinaufsicht.
 
-- 6. Angelegenheiten der Bodenreform und der Agrarbehörden; Verkehr mit land- und forstwirtschaftlichen Grundstücken; Entschuldung der Land- und Forstwirtschaft.
+- 6. Angelegenheiten der Bodenreform und Verfahren der Agrarbehörden; Verkehr mit land- und forstwirtschaftlichen Grundstücken; Entschuldung der Land- und Forstwirtschaft.
 
 - 7. Angelegenheiten des Wasserrechts und der Wasserwirtschaft mit Ausnahme der wasserbautechnischen Angelegenheiten der Wasserstraßen sowie der Wasserversorgung und Kanalisation.
 
