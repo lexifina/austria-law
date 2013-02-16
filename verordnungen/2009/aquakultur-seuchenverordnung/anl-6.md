@@ -26,7 +26,11 @@ Derzeit keine Gebiet, Zonen oder Kompartimente.
 
 | 7 | Peter Hartl | Teichanlage Nöfing Hagenau 12 A-4963 St. Peter am Hart |
 
-| 8 | Herbert Piringer | Forellenzucht Herbert Piringer Sonnleiten 11 A-2640 Gloggnitz |
+| 8 | Herbert Piringer | Forellenzucht Herbert Piringer Sonnleiten 11 A-2640 Gloggnitz“ |
+
+| 9 | Alois Weinberger | Bruthaus Höft Aham 17a A-4962 |
+
+| 10 | Andreas Hofer | Fischzucht Obir Ebriach A-9135 Bad Eisenkappel |
 
 ### 3. Besondere Schutzmaßnahmen zur Erhaltung der Seuchenfreiheit in Gebieten (Zonen, Kompartimenten) gemäß Pkt. 2:
 

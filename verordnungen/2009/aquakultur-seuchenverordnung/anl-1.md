@@ -6,8 +6,6 @@
 
 | FISCHE | Epizootische Hämatopoetische Nekrose | Regenbogenforelle (Oncorhynchus mykiss) und Flussbarsch (Perca fluviatilis) |
 
-| Epizootisches Ulzeratives Syndrom | Genera: Catla, Channa, Labeo, Mastacembelus, Mugil, Puntius und Trichogaster |
-
 | WEICHTIERE | Infektion mit Bonamia exitiosa | Australische Flachauster (Crassostrea angasi) und Chilenische Flachauster (Crassostrea chilensis) |
 
 | Infektion mit Perkinsus marinus | Pazifische Auster (Crassostrea gigas) und Amerikanische Auster (Crassostrea virginica) |
@@ -20,9 +18,9 @@
 
 | 2. Nicht exotische Seuchen |
 
-| FISCHE | Virale hämorrhagische Septikämie | Hering (Clupea spp.), Coregonen (Coregonus spp.), Hecht (Esox lucius), Schellfisch (Gadus aeglefinus), Pazifischer Kabeljau (Gadus macrocephalus), Dorsch (Gadus morhua), Pazifischer Lachs (Oncorhynchus-Arten), Regenbogenforelle (Oncorhynchus mykiss), Seequappe (Onos mustelus), Forelle (Salmo trutta), Steinbutt (Scophthalmus maximus), Sprotte (Sprattus sprattus), und Äsche (Thymallus thymallus) |
+| FISCHE | Virale hämorrhagische Septikämie (VHS) | Hering (Clupea spp.), Fellchen (Coregonus sp.), Hecht (Esox lucius), Schellfisch (Gadus aeglefinus), Pazifischer Kabeljau (G. macrocephalus), Dorsch (G. morhua), Pazifischer Lachs (Oncorhynchus spp.), Regenbogenforelle (O. mykiss), Seequappe (Onos mustelus), Forelle (Salmo trutta), Steinbutt (Scophthalmus maximus), Sprotte (Sprattussprattus), Äsche (Thymallus thymallus) und japanische Flunder (Paralichthys olivaceus) |
 
-| Infektiöse hämatopoetische Nekrose | Keta-Lachs (Oncorhynchus keta), Silberlachs (O. kisutch), Japan-Lachs (O. masou), Regenbogenforelle (O. mykiss), Rotlachs (O. nerka), Biwa-Forelle (O. rhodurus), Königslachs (O. tshawytscha) und Atlantischer Lachs (Salmo salar) |
+| Infektiöse hämatopoetische Nekrose (IHN) | Keta-Lachs (Oncorhynchus keta), Silberlachs (O. kisutch), Japan-Lachs (O. masou), Regenbogenforelle (O. mykiss), Rotlachs (O. nerka), Biwa-Forelle (O. rhodurus), Königslachs (O. tshawytscha) und Atlantischer Lachs (Salmo salar) |
 
 | Koi-Herpes-Viruserkrankung | Karpfen (Cyprinus carpio) |
 
@@ -32,4 +30,4 @@
 
 | Infektion mit Bonamia ostreae | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Westamerikanische Auster (Ostrea conchaphila), Asiatische Auster (Ostrea denselammellosa), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana) |
 
-| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda |
+| KREBSTIERE | White spot disease | Alle Krebse der Ordnung Dekapoda“ |
