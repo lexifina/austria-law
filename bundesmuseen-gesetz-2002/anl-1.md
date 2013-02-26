@@ -30,9 +30,7 @@
 
 | Österreichische | 01006 | Landstraße | 1302 | Teile |
 
-| Galerie Belvedere | 01006 | Landstraße | 4158 | Zur Gänze |
-
-| 01006 | Landstraße | 4159 | Zur Gänze |
+| Galerie Belvedere | 01006 | Landstraße | 4159 | Zur Gänze |
 
 | 01657 | Leopoldstadt | 5805 | Zur Gänze |
 
@@ -59,3 +57,5 @@
 | 01004 | Innere Stadt | 448 | Zur Gänze |
 
 | 01004 | Innere Stadt | 1747 | Teile |
+
+| 01004 | Innere Stadt | 1779 | Teile |
