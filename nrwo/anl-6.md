@@ -1,3 +1,3 @@
 ### Anlage 6
 
-/Dokumente/Bundesnormen/NOR12014032/image001.jpg
+/Dokumente/Bundesnormen/NOR40148890/image001.png
