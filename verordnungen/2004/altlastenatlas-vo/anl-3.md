@@ -40,13 +40,7 @@
 
 | ALTLAST N3: Deponie beim Geschirrwasser |
 
-| Bezirk: | Wien-Umgebung |
-
-| Gemeinde: | Klosterneuburg |
-
-| Katastralgemeinde: | Kritzendorf (1705) |
-
-| Grundstücksnummern: | 1104/2, 1144/20 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Wien-Umgebung Klosterneuburg Kritzendorf (1705) 1103/7, 1104/2 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -55,16 +49,12 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1144/20 wurde gestrichen, die Grundstücksnummer 1103/7 wurde ergänzt.
 
 | ALTLAST N4: Grünabfalldeponie |
 
-| Bezirk: | Wien-Umgebung |
-
-| Gemeinde: | Klosterneuburg |
-
-| Katastralgemeinde: | Kritzendorf (1705) |
-
-| Grundstücksnummern: | 1105/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Wien-Umgebung Klosterneuburg Kritzendorf (1705) 1145/1 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -73,6 +63,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1105/4 wurde gestrichen, die Grundstücksnummer 1145/1 wurde ergänzt.
 
 | ALTLAST N5: Gemeindedeponie Aderklaa |
 
@@ -130,13 +122,7 @@
 
 | ALTLAST N8: St. Georgi Stollen |
 
-| Bezirk: | Neunkirchen |
-
-| Gemeinde: | Pitten |
-
-| Katastralgemeinde: | Pitten (23327) |
-
-| Grundstücksnummern: | 94/1, 107/1, 108/2, 109 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Neunkirchen Pitten Pitten (23327) .30, 94/1, 107/1, 108/2, 109 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -145,6 +131,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 22.12.2003 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1105/4 wurde gestrichen, die Grundstücksnummer 1145/1 wurde ergänzt.
 
 | ALTLAST N9: Mülldeponie Helene Berger |
 
@@ -258,21 +246,15 @@
 
 | ALTLAST N16: Tuttendorfer Breite |
 
-| Bezirk: | Korneuburg |
-
-| Gemeinde: | Korneuburg |
-
-| Katastralgemeinde: | Korneuburg (11006) |
-
-| Grundstücksnummern: | 476/2, 476/3, 476/4, 476/14, 656/12, 656/15, 656/16, 656/17, 656/19, 656/38, 656/41, 656/47, 656/51, 656/53, 656/55, 673/1, .758, .759, .873, 1373, .1375 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Korneuburg Korneuburg (11006) 476/2, 476/3, 476/4, 476/14, 656/12, 656/15, 656/16, 656/17, 656/19, 656/38, 656/41, 656/47, 656/51, 656/55, 673/1, .758, .759, .873, 1373 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 13.4.1992 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 6.11.1992 |
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |
 
 | ALTLAST N17: Gaswerk Wiener Neustadt |
 
@@ -366,13 +348,7 @@
 
 | ALTLAST N23: Mülldeponie Horn |
 
-| Bezirk: | Horn |
-
-| Gemeinde: | Horn |
-
-| Katastralgemeinde: | Horn (10027) |
-
-| Grundstücksnummern: | 451/1, 458, 1919, 1924/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Horn Horn Horn (10027) 451/1, 2304 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -381,6 +357,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 458, 1919, 1924/3 wurden gestrichen, die Grundstücksnummer 2304 wurde ergänzt.
 
 | ALTLAST N24: Paukner |
 
@@ -500,13 +478,7 @@
 
 | ALTLAST N31: Deponie Metran |
 
-| Bezirk: | Amstetten |
-
-| Gemeinde: | Kematen an der Ybbs |
-
-| Katastralgemeinde: | Niederhausleiten (3337) |
-
-| Grundstücksnummern: | 93/1, 93/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Amstetten Kematen an der Ybbs Niederhausleiten (3337) 93/4 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -515,6 +487,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 93/1 wurde gestrichen.
 
 | ALTLAST N32: Deponie Ortmann |
 
@@ -550,13 +524,7 @@
 
 | ALTLAST N34: Neunkirchner Schraubenwerke |
 
-| Bezirk: | Neunkirchen |
-
-| Gemeinde: | Neunkirchen |
-
-| Katastralgemeinde: | Neunkirchen (23321) |
-
-| Grundstücksnummern: | .288/22, .288/29 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Neunkirchen Neunkirchen Neunkirchen (23321) .288/29, .288/30, .444, 1367, 1368/1, 1636, 1638/2, 1638/3, 1638/4, 1638/5, 1639, 1640, 1641/1, 1641/2, 1641/3, 1642, 1643 |
 
 | Art der Altlast: | Altstandort |
 
@@ -565,6 +533,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .288/22 wurde gestrichen, die Grundstücksnummern .288/30, .444, 1367, 1368/1, 1636, 1638/2, 1638/3, 1638/4, 1638/5, 1639, 1640, 1641/1, 1641/2, 1641/3, 1642, 1643 wurden ergänzt.
 
 | ALTLAST N35: Glanzstoff - Deponie Nord |
 
@@ -1155,3 +1125,39 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| ALTLAST N71: Putzerei Svrcek |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Maria Enzersdorf Maria Enzersdorf (16118) .62 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.5.2013 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |
+
+| ALTLAST N72: Putzerei Heilmeier |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Lilienfeld Hainfeld Hainfeld (19009) 282/4 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.5.2013 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |
+
+| ALTLAST N73: Holzimprägnierung Rütgers Gerasdorf |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Gerasdorf bei Wien (32404) Kapellerfeld (01709) 744/3 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.5.2013 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |

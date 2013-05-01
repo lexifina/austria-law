@@ -108,13 +108,7 @@
 
 | ALTLAST K7: Deponie Roßwiese |
 
-| Bezirk: | St. Veit an der Glan |
-
-| Gemeinde: | Althofen |
-
-| Katastralgemeinde: | Treibach (74017) |
-
-| Grundstücksnummern: | 59 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): Katastralgemeinde**): Grundstücksnummern**): | St. Veit an der Glan Althofen Treibach (74017) 59/4 Althofen (74001) 812 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -123,6 +117,10 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 23.8.1996 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 59 wurde gestrichen, die Grundstücksnummer 59/4 wurde ergänzt.
+
+**) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Althofen (74001) und die Grundstücksnummer 812 wurden ergänzt.
 
 | ALTLAST K8: ÖMV Tanklager St. Peterstraße |
 
@@ -418,17 +416,15 @@
 
 | ALTLAST K25: Deponie Tschinowitsch |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Villach Villach Maria Gail (75429) 1327, 1328, 1330, 1332, 1334, 1335, 1336, 1341 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Villach Villach Maria Gail (75429) 1327, 1328, 1330, 1332, 1334, 1335, 1336, 1341 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 26.11.2003 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 12.2.2004 |
-
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1288, 1291, 1333, 1337, 1338/1, 1338/2, 1339, 1357/1, 1361 und 1449/3 wurden gestrichen.
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |
 
 | ALTLAST K26: Holzimprägnierung Leitgeb |
 

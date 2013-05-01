@@ -4,21 +4,15 @@
 
 | ALTLAST ST1: Teerfabrik Lederer-Mellitzer |
 
-| Bezirk: | Leibnitz |
-
-| Gemeinde: | Stocking |
-
-| Katastralgemeinde: | Sukdull (66428) |
-
-| Grundstücksnummern: | .37/1, 812/4, 812/11 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leibnitz Stocking Sukdull (66428) .37/1, 812/4, 812/11 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 25.7.1990 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 10.5.1994 |
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |
 
 | ALTLAST ST2: Glasfabrik Gösting |
 
@@ -427,3 +421,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| ALTLAST ST28: Gaswerk Jakomini |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz (60101) Jakomini (63106) 653/1, 2774 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.5.2013 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |

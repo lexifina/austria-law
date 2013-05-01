@@ -40,19 +40,7 @@
 
 | ALTLAST O3: Bezirksmülldeponie Kröpfel |
 
-| Bezirk: | Vöcklabruck |
-
-| Gemeinde: | Attnang-Puchheim |
-
-| Katastralgemeinde: | Attnang-Puchheim (50303) |
-
-| Grundstücksnummern: | 2320/6, 2320/8, 2405, 2408, 2411, 2412, 2420/1, 2420/2, 2420/3 |
-
-| Gemeinde: | Redlham |
-
-| Katastralgemeinde: | Redlham (50212) |
-
-| Grundstücksnummern: | 3202/2, 3203, 3205, 3206, 3207, 3208, 3209, 3210, 3211, 3212, 3213, 3217 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): Gemeinde: Katastralgemeinde: Grundstücksnummern**): | Vöcklabruck Attnang-Puchheim Attnang-Puchheim (50303) 2418/2 Redlham Redlham (50212) 3202/2, 3240/2 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -61,6 +49,10 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 15.3.2007 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2320/6, 2320/8, 2405, 2408, 2411, 2412, 2420/1, 2420/2, 2420/3 wurden gestrichen, die Grundstücksnummer 2418/2 wurde ergänzt.
+
+**) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 3203, 3205, 3206, 3207, 3208, 3209, 3210, 3211, 3212, 3213, 3217 wurden gestrichen, die Grundstücksnummer 3240/2 wurde ergänzt.
 
 | ALTLAST O4: Wageneder Schottergrube |
 
@@ -132,13 +124,7 @@
 
 | ALTLAST O8: Mülldeponie Steyr |
 
-| Bezirk: | Steyr-Stadt |
-
-| Gemeinde: | Steyr |
-
-| Katastralgemeinde: | Gleink (49207) |
-
-| Grundstücksnummern: | 1077/1, 1077/2, 1080, 1081, 1082, 1083, 1084, 1085/1, 1085/2, 1086, 1088, 1089, 1092/2, 1094/1, 1094/2, 1094/3, 1097 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Steyr-Stadt Steyr Gleink (49207) 1077/1, 1080, 1081, 1082, 1083, 1084, 1085/1, 1085/2, 1086, 1089, 1092/2, 1094/1, 1094/2, 1237/1 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -147,6 +133,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2002 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1077/2, 1088, 1094/3, 1097 wurden gestrichen, die Grundstücksnummer 1237/1 wurde ergänzt.
 
 | ALTLAST O9: UNITECH |
 
@@ -562,13 +550,7 @@
 
 | ALTLAST O32: Betriebsdeponie Merckens |
 
-| Bezirk: | Freistadt |
-
-| Gemeinde: | Tragwein |
-
-| Katastralgemeinde: | Mistlberg (41109) |
-
-| Grundstücksnummern: | 2182, 2183, 126/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Freistadt Tragwein Mistlberg (41109) .126/1, 2182 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -578,15 +560,11 @@
 
 | Datum der Prioritätenklassifizierung: | 22.3.2004 |
 
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2183, 126/1 wurden gestrichen, die Grundstücksnummer .126/1 wurde ergänzt.
+
 | ALTLAST O33: Rohrbacher Lederfabrik |
 
-| Bezirk: | Rohrbach |
-
-| Gemeinde: | Rohrbach in Oberösterreich |
-
-| Katastralgemeinde: | Rohrbach (47320) |
-
-| Grundstücksnummern: | .53/1, .53/2, .53/3, 3427, 3428 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Rohrbach Rohrbach in Oberösterreich Rohrbach (47320) 47/2, .53/1, .53/2, 3424, 3426, 3427, 3428 |
 
 | Art der Altlast: | Altstandort |
 
@@ -595,6 +573,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .53/3 wurde gestrichen, die Grundstücksnummern 47/2, 3424, 3426 wurden ergänzt.
 
 | ALTLAST O34: Deponie Gradinger |
 
@@ -830,13 +810,7 @@
 
 | ALTLAST O47: Krötzl-Grube |
 
-| Bezirk: | Wels-Land |
-
-| Gemeinde: | Edt bei Lambach |
-
-| Katastralgemeinde: | Kreisbichl (51115) |
-
-| Grundstücksnummern: | 460, 461 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Wels-Land Edt bei Lambach Kreisbichl (51115) 453 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -845,6 +819,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 27.3.2001 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 460, 461 wurden gestrichen, die Grundstücksnummer 453 wurde ergänzt.
 
 | ALTLAST O48: Spattgrube |
 
@@ -1002,13 +978,7 @@
 
 | ALTLAST O58: Putzerei Gruber |
 
-| Bezirk: | Rohrbach |
-
-| Gemeinde: | Rohrbach in Oberösterreich |
-
-| Katastralgemeinde: | Rohrbach (47320) |
-
-| Grundstücksnummern: | 34/2, .351 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Rohrbach Rohrbach in Oberösterreich Rohrbach (47320) 34/2 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1017,6 +987,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .351 wurde gestrichen.
 
 | ALTLAST O59: BP-Tanklager Linz 2 |
 
@@ -1166,13 +1138,7 @@
 
 | ALTLAST O68: Textilreinigung Britta |
 
-| Bezirk: | Linz |
-
-| Gemeinde: | Linz |
-
-| Katastralgemeinde: | Urfahr (45212) |
-
-| Grundstücksnummern: | 155/19 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Linz Linz Urfahr (45212) .155/19 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1182,9 +1148,11 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 155/19 wurde gestrichen, die Grundstücksnummer .155/19 wurde ergänzt.
+
 | ALTLAST O69: Deponie Freistadt |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Freistadt Freistadt Freistadt (41002) 252/1, 252/3, 253, 262, 263/1, 263/2, 263/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Freistadt Freistadt Freistadt (41002) 252/1, 252/3, 253, 262, 263/2, 263/3, 282/3 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -1193,6 +1161,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
+
+*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 263/1 wurde gestrichen, die Grundstücksnummer 282/3 wurde ergänzt.
 
 | ALTLAST O70: Trilager Lederfabrik |
 
@@ -1325,3 +1295,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
+
+| ALTLAST O78: Fischer Ried |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Ried im Innkreis Ried im Innkreis Ried im Innkreis (46149) 1630, 1662 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.5.2013 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.5.2013 |
