@@ -1,3 +1,9 @@
-### Anlage
+### Anlage 1
 
-(Anm.: Anlage ist als PDF dokumentiert.)
+Vorderseite:
+
+/Dokumente/Bundesnormen/NOR40150676/image001.png
+
+Rückseite:
+
+/Dokumente/Bundesnormen/NOR40150676/image002.png
