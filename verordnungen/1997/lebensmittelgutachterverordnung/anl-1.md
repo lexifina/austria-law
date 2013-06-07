@@ -34,10 +34,8 @@
 
 ### Gruppe E
 
-- 12. Mikrobiologie/Hygiene der Waren, die dem Lebensmittelgesetz 1975 unterliegen
+- 12. Mikrobiologie/Hygiene der Waren, die dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG unterliegen
 
 ### Gruppe F
 
-- 13. Toxikologische Bewertung von Waren, die dem Lebensmittelgesetz 1975 unterliegen
-
-Anmerkung: Das jeweilige Teilgebiet umfaßt auch entsprechende Verzehrprodukte.
+- 13. Toxikologische Bewertung von Waren, die dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG unterliegen
