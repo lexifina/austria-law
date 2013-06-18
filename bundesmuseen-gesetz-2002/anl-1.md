@@ -34,6 +34,8 @@
 
 | 01657 | Leopoldstadt | 5805 | Zur Gänze |
 
+| 01004 | Innere Stadt | 464 | Teile |
+
 | MAK - Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
 
 | Museum für angewandte | Flakturm Arenberg | 3404 | Superädifikat |
@@ -44,9 +46,9 @@
 
 | Technisches Museum |
 
-| Wien mit Österrei- | 01210 | Penzing | 1846 | Zur Gänze |
+| Wien mit Österreichischer Mediathek | 01210 | Penzing | 1846 | Zur Gänze |
 
-| chischer Mediathek | 01009 | Mariahilf | 1190 | Teile |
+| 01009 | Mariahilf | 1190 | Teile |
 
 | Österreichische | 01004 | Innere Stadt | 1 | Teile |
 
