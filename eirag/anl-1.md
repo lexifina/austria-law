@@ -4,7 +4,7 @@
 
 | – | in Belgien: | Avocat/Advocaat/Rechtsanwalt |
 
-| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40086304/hauptdokument.img1is.jpg |
+| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40154443/hauptdokument.img1is.jpg |
 
 | – | in Dänemark: | Advokat |
 
@@ -23,6 +23,8 @@
 | – | in Irland: | Barrister/Solicitor |
 
 | – | in Italien: | Avvocato |
+
+| – | in Kroatien: | Odvjetnik/Odvjetnica |
 
 | – | in Lettland: | Zverinats advokats |
 
