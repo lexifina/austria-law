@@ -22,7 +22,7 @@ Badegewässer sind als „ausreichend“ einzustufen, wenn
 
   - b) es werden angemessene Bewirtschaftungsmaßnahmen getroffen, um die Ursachen der Verschmutzung zu vermeiden, zu verringern oder zu beseitigen und
 
-  - c) höchstens eine Probe je Badesaison bei kurzzeitiger Verschmutzung während des letzten Bewertungszeitraums außer Acht gelassen wurde (§ 5 Abs. 3).
+  - c) höchstens eine Probe je Badesaison bei kurzzeitiger Verschmutzung während des letzten Bewertungszeitraums außer Acht gelassen wurde (§ 5 Abs. 7).
 
 - 3. Gute Qualität
 
@@ -36,7 +36,7 @@ Badegewässer sind als „gut“ einzustufen, wenn
 
   - b) es werden angemessene Bewirtschaftungsmaßnahmen getroffen, um die Ursachen der Verschmutzung zu vermeiden, zu verringern oder zu beseitigen und
 
-  - c) höchstens eine Probe je Badesaison bei kurzzeitiger Verschmutzung während des letzten Bewertungszeitraums außer Acht gelassen wurde (§ 5 Abs. 3).
+  - c) höchstens eine Probe je Badesaison bei kurzzeitiger Verschmutzung während des letzten Bewertungszeitraums außer Acht gelassen wurde (§ 5 Abs. 7).
 
 - 4. Ausgezeichnete Qualität
 
@@ -50,9 +50,9 @@ Badegewässer sind als „ausgezeichnet“ einzustufen, wenn
 
   - b) es werden angemessene Bewirtschaftungsmaßnahmen getroffen, um die Ursachen der Verschmutzung zu vermeiden, zu verringern oder zu beseitigen und
 
-  - c) höchstens eine Probe je Badesaison bei kurzzeitiger Verschmutzung während des letzten Bewertungszeitraums außer Acht gelassen wurde (§ 5 Abs. 3).
+  - c) höchstens eine Probe je Badesaison bei kurzzeitiger Verschmutzung während des letzten Bewertungszeitraums außer Acht gelassen wurde (§ 5 Abs. 7).
 
-Anmerkungen:
+### Anmerkungen:
 
 a „Letzter Bewertungszeitraum“ bezeichnet die letzten vier Badesaisonen.
 
