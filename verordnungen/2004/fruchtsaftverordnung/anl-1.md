@@ -1,8 +1,8 @@
 ### ANLAGE 1
 
-### BESONDERE VORSCHRIFTEN FÜR FRUCHTNEKTAR
+## BESONDERE VORSCHRIFTEN FÜR FRUCHTNEKTAR
 
-| Fruchtnektar aus | Mindestgehalt an Fruchtsaft und/oder Fruchtmark (in % des fertigen Erzeugnisses |
+| Fruchtnektar aus | Mindestgehalt an Fruchtsaft und/oder Fruchtmark (in % vol. des fertigen Erzeugnisses) |
 
 | I. Früchten mit saurem Saft, die zum unmittelbaren Genuss nicht geeignet sind: |
 
@@ -10,11 +10,11 @@
 
 | Quito-Orangen | 25 |
 
-| schwarze Johannisbeeren/Ribiseln | 25 |
+| Schwarze Johannisbeeren/Ribiseln | 25 |
 
-| weiße Johannisbeeren/Ribiseln | 25 |
+| Weiße Johannisbeeren/Ribiseln | 25 |
 
-| rote Johannisbeeren/Ribiseln | 25 |
+| Rote Johannisbeeren/Ribiseln | 25 |
 
 | Stachelbeeren | 30 |
 
@@ -46,7 +46,7 @@
 
 | Brombeeren | 40 |
 
-| Preiselbeeren | 30 |
+| Kranbeeren/Cranberries | 30 |
 
 | Quitten | 50 |
 
@@ -54,7 +54,7 @@
 
 | andere Früchte dieser Kategorie | 25 |
 
-| II. säurearmen oder sehr aromatischen Früchten oder Früchten, die viel Fruchtfleisch enthalten, und die zum unmittelbaren Genuss nicht geeignet sind: |
+| II. säurearmen oder sehr aromatischen Früchten oder Früchten, die viel Fruchtfleisch enthalten, mit Saft, der zum unmittelbaren Genuss nicht geeignet ist: |
 
 | Mangos | 25 |
 
@@ -66,13 +66,13 @@
 
 | Litschis | 25 |
 
-| Acerolas | 25 |
+| Azarolen | 25 |
 
 | Stachelannonen | 25 |
 
 | Netzannonen | 25 |
 
-| Cherimoyas | 25 |
+| Cherimoyas, Zimtäpfel | 25 |
 
 | Granatäpfel | 25 |
 
@@ -80,7 +80,7 @@
 
 | Mombinpflaumen | 25 |
 
-| Imbus | 25 |
+| Umbu | 25 |
 
 | andere Früchte dieser Kategorie | 25 |
 
@@ -95,5 +95,7 @@
 | Zitrusfrüchte, außer Zitronen und Limetten | 50 |
 
 | Ananas | 50 |
+
+| Tomaten/Paradeiser | 50 |
 
 | andere Früchte dieser Kategorie | 50 |
