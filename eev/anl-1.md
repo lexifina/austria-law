@@ -2,7 +2,7 @@
 
 ## Inhalt der Emissionserklärung
 
-gemäß §§ 3 Abs. 1 und 4 Abs. 1 EEV
+## gemäß §§ 3 Abs. 1 und 4 Abs. 1 EEV
 
 Für die Emissionserklärungen sind folgende Stamm- und Bewegungsdaten anzugeben:
 
@@ -28,7 +28,7 @@ A Stammdaten
 
   - b) ab 1. Jänner 2009 die Grundfläche der jeweiligen Anlage mit den zugehörigen Anlagenteilen durch Angabe der Koordinaten der Eckpunkte
 
-  - c) Kennzeichnung als Berichtseinheit mit Angabe des Typs der Berichtseinheit (Berichtseinheit für Emissionen - BE_EEV)
+  - c) Kennzeichnung als Berichtseinheit mit Angabe des Typs der Berichtseinheit (Berichtseinheit für Emissionen BE_EEV)
 
 - 10. Darstellung der Beziehungen der Anlagen gemäß Z 7 und 8 untereinander und zur gesamten Betriebsanlage gemäß Z 6 durch Verwendung der Attribute „gehört zu“ und „besteht aus“
 
