@@ -1,6 +1,8 @@
 ### Anhang
 
-## Irreführende Geschäftspraktiken
+## Geschäftspraktiken, die unter allen Umständen als unlauter gelten
+
+### Irreführende Geschäftspraktiken
 
 - 1. Die unrichtige Behauptung eines Unternehmers, zu den Unterzeichnern eines Verhaltenskodex zu gehören.
 
@@ -20,7 +22,7 @@
 
   - c. Vorführung eines fehlerhaften Exemplars
 
-  - in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
+in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch“-Technik).
 
 - 7. Die unrichtige Behauptung, dass das Produkt nur eine sehr begrenzte Zeit oder nur eine sehr begrenzte Zeit zu bestimmten Bedingungen verfügbar sein werde, um so den Verbraucher zu einer sofortigen Entscheidung zu verleiten, so dass er weder Zeit noch Gelegenheit hat, eine informierte Entscheidung zu treffen.
 
@@ -36,7 +38,7 @@
 
 - 13. Die Werbung für ein Produkt, das einem Produkt eines bestimmten Herstellers ähnlich ist, in einer Weise, die den Umworbenen absichtlich dazu verleitet, zu glauben, das Produkt sei von jenem Hersteller hergestellt worden, obwohl dies nicht der Fall ist.
 
-- 14. Einführung, Betrieb oder Förderung eines Schneeballsystems (§ 27) zur Verkaufsförderung, bei dem der Verbraucher die Möglichkeit vor Augen hat, eine Vergütung zu erzielen, die überwiegend durch das Einführen neuer Verbraucher in ein solches System und weniger durch den Verkauf oder Verbrauch von Produkten zu erzielen ist.
+- 14. Einführung, Betrieb oder Förderung eines Schneeballsystems zur Verkaufsförderung, bei dem der Verbraucher die Möglichkeit vor Augen hat, eine Vergütung zu erzielen, die überwiegend durch das Einführen neuer Verbraucher in ein solches System und weniger durch den Verkauf oder Verbrauch von Produkten zu erzielen ist.
 
 - 15. Die unrichtige Behauptung, der Unternehmer werde demnächst sein Geschäft aufgeben oder seine Geschäftsräume verlegen.
 
@@ -56,7 +58,7 @@
 
 - 23. Das Erwecken des unrichtigen Eindrucks, dass der Kundendienst im Zusammenhang mit einem Produkt in einem anderen Mitgliedstaat verfügbar sei als demjenigen, in dem das Produkt verkauft wird.
 
-## Aggressive Geschäftspraktiken
+### Aggressive Geschäftspraktiken
 
 - 24. Das Erwecken des Eindrucks, der Umworbene könne die Räumlichkeiten ohne Vertragsabschluss nicht verlassen.
 
@@ -76,4 +78,4 @@
 
   - a) es in Wirklichkeit keinen Preis oder sonstigen Vorteil gibt, oder
 
-  - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten über Post- oder Telefongebühren zum Standardtarif hinaus durch den Verbraucher abhängig gemacht wird.
+  - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten durch den Verbraucher abhängig gemacht wird.
