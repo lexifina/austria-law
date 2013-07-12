@@ -12,11 +12,13 @@
 
 - – für Deutschland das „Handelsregister“ und die „Handwerksrolle“;
 
-- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ - MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
+- – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
 
 - – für Spanien das „Registro oficial de Empresas Clasificadas del Ministerio de Hacienda“;
 
 - – für Frankreich das „Registre du commerci et des sociétés“ und das „Répertoire des métiers“;
+
+- – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
 
 - – im Fall Irlands kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder des „Registrar of Friendly Societies“ oder über die von ihm abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firmenbezeichnung ausübt;
 
@@ -84,6 +86,8 @@ _________________
 
 - – für Frankreich das „Registre du commerce et des sociétés“ und das „Répertoire des métiers“;
 
+- – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
+
 - – im Fall Irlands kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder des „Registrar of Friendly Societies“ vorzulegen, aus der hervorgeht, dass die Lieferfirma „incorporated“ oder „registered“ ist, oder anderenfalls eine Bescheinigung über die von dem Betreffenden abgegebene eidesstattliche Erklärung, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 
 - – für Italien das „Registro della Camera di commercio, industria, agricoltura e artigianato“ und das „Registro delle Commissioni provinciali per l’artigianato“;
@@ -146,6 +150,8 @@ _________________
 
 - – für Frankreich das „Registre du commerce“ und das „Répertoire des métiers“;
 
+- – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
+
 - – im Fall Irlands kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder des „Registrar of Friendly Societies“ oder über die von dem Betreffenden abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firma ausübt;
 
 - – für Italien das „Registro della Camera di commercio, industria, agricoltura e artigianato“, das „Registro delle Commissioni provinciali per l’artigianato“ oder der „Consiglio nazionale degli ordini professionali“;
@@ -168,7 +174,7 @@ _________________
 
 - – für Island die „Firmaskrá“ und die „Hlutafélagaskrá“;
 
-- – für Liechtenstein das “Gewerberegister“;
+- – für Liechtenstein das „Gewerberegister“;
 
 - – für Norwegen das „Foretaksregisteret“;
 
