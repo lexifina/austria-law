@@ -1,6 +1,6 @@
 ### Anlage
 
-### Ernennungserfordernisse
+## Ernennungserfordernisse
 
 ### Artikel I
 
@@ -47,6 +47,10 @@ ausgesprochen worden ist oder
 (12) Werklehrer, die vor dem 1. Oktober 2007 ein Lehramtsstudium für das Lehramt für Hauptschulen für Werklehrer begonnen haben und dieses Studium nach dem Hochschulgesetz 2005 abgeschlossen haben, erfüllen bei einer Verwendung an einer Neuen Mittelschule sowie an einer Hauptschule die besonderen Ernennungserfordernisse für die Verwendungsgruppe L 2a 2, bei einer Verwendung an einer Volksschule, Sonderschule oder Polytechnischen Schule die besonderen Ernennungserfordernisse für die Verwendungsgruppe L 2a 1. Für diese an einer allgemein bildenden Pflichtschule verwendeten Lehrer gilt für die Unterrichtsverpflichtung § 43 Abs. 1 vorletzter Satz.
 
 (13) Die Ernennungsvoraussetzungen für die Verwendung an einer Heilstättenschule gelten auch durch ein einschlägiges Lehramt an Volksschulen, Neuen Mittelschulen, Hauptschulen oder Polytechnischen Schulen als erfüllt.
+
+(14) Die Ernennungserfordernisse für die Verwendung an einer Polytechnischen Schule gelten auch durch ein Lehramt an Neuen Mittelschulen oder an Hauptschulen als erfüllt.
+
+(15) Die Ernennungserfordernisse für die Leitung mehrerer Schulen gelten durch ein einschlägiges Lehramt an einer der gemeinsam geleiteten Schulen als erfüllt.
 
 ### Artikel II
 
