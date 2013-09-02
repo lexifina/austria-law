@@ -216,7 +216,7 @@
 
 ### 6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Musiktheorie und Komposition | 12 |
 
@@ -416,7 +416,7 @@
 
 | Instrumentalpädagogik (Gitarre) | 8 |
 
-| Musical, Modern Dance, Operette, Oper, Schauspiel | 8 |
+| Musical, Operette, Oper | 8 |
 
 | Jazz (Jazzinstrumente, Jazzgesang und Jazztheorie) | 8 |
 
@@ -442,7 +442,7 @@
 
 ### 10. Gustav Mahler Konservatorium
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Tonsatz | 8 |
 
@@ -514,13 +514,13 @@
 
 ### 12. Konservatorium Sunrise_Studios des Herrn Mike Loewenrosen
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Musical | 8 |
 
 ### 13. Internationales Musikkonservatorium (IMUK) Graz des Herrn Che-Chu Chen
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Klavier | 12 |
 
@@ -566,7 +566,7 @@
 
 ### 14. Jam Music Lab – Conservatory for Jazz and Popular Music Vienna der Jam Music Lab GmbH
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Gesang | 8 |
 
