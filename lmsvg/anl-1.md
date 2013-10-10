@@ -2,7 +2,7 @@
 
 ## Verordnungen der Europäischen Union gemäß § 4 Abs. 1
 
-### Teil 1
+## Teil 1
 
 - 1. Verordnung (EWG) Nr. 315/93 zur Festlegung von gemeinschaftlichen Verfahren zur Kontrolle von Kontaminanten in Lebensmitteln (ABl. Nr. L 37 vom 13. Februar 1993);
 
@@ -10,7 +10,7 @@
 
 - 3. Verordnung (EG) Nr. 258/97 über neuartige Lebensmittel und neuartige Lebensmittelzutaten (ABl. Nr. L 43 vom 14. Februar 1997);
 
-- 4. Titel II der Verordnung (EG) Nr. 1760/2000 zur Einführung eines Systems zur Kennzeichnung und Registrierung von Rindern und über die Etikettierung von Rindfleisch und Rindfleischerzeugnissen sowie zur Aufhebung der Verordnung (EG) Nr. 820/97 des Rates (ABl. Nr. L 204 vom 11. August 2000), soweit dieser gemäß dem Rindfleisch-Etikettierungsgesetz, BGBl. I Nr. 80/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2001 nicht von der "Agrarmarkt Austria" (AMA) zu vollziehen ist;
+- 4. Titel II der Verordnung (EG) Nr. 1760/2000 zur Einführung eines Systems zur Kennzeichnung und Registrierung von Rindern und über die Etikettierung von Rindfleisch und Rindfleischerzeugnissen sowie zur Aufhebung der Verordnung (EG) Nr. 820/97 des Rates (ABl. Nr. L 204 vom 11. August 2000), soweit dieser gemäß dem Rindfleisch-Etikettierungsgesetz, BGBl. I Nr. 80/1998 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2001, nicht von der „Agrarmarkt Austria“ (AMA) zu vollziehen ist;
 
 - 5. Artikel 8 in Verbindung mit Anhang V der Verordnung (EG) Nr. 999/2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. Nr. L 147 vom 31. Mai 2001) im Hinblick auf Maßnahmen im Zusammenhang mit spezifizierten Risikomaterialien in Lebensmittelunternehmen;
 
@@ -30,9 +30,9 @@
 
 - 13. Verordnung (EG) Nr. 396/2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates (ABl. Nr. L 70 vom 16. März 2005), soweit diese Lebensmittel betrifft;
 
-- 14. Verordnung (EG) Nr. 509/2006 über die garantiert traditionellen Spezialitäten bei Agrarerzeugnissen und Lebensmitteln (ABl. Nr. L 93 vom 31. März 2006);
+- 14. Verordnung (EG) Nr. 1924/2006 über nährwert- und gesundheitsbezogene Angaben über Lebensmittel (ABl. Nr. L 404 vom 30. Dezember 2006, berichtigt durch ABl. Nr. L 12 vom 18. Jänner 2007);
 
-- 15. Verordnung (EG) Nr. 1924/2006 über nährwert- und gesundheitsbezogene Angaben über Lebensmittel (ABl. Nr. L 404 vom 30. Dezember 2006, berichtigt durch ABl. Nr. L 12 vom 18. Jänner 2007);
+- 15. Verordnung (EG) Nr. 1907/2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Chemikalienagentur, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission (ABl. Nr. L 396 vom 30. Dezember 2006, berichtigt durch ABl. Nr. L 136 vom 29. Mai 2007), soweit diese Azofarbstoffe für Gebrauchsgegenstände gemäß § 3 Z 7 lit. d und e LMSVG sowie Weichmacher für Gebrauchsgegenstände gemäß § 3 Z 7 lit. a und lit. c bis e LMSVG betrifft;
 
 - 16. Verordnung (EG) Nr. 1925/2006 über den Zusatz von Vitaminen und Mineralstoffen sowie bestimmten anderen Stoffen zu Lebensmitteln (ABl. Nr. L 404 vom 30. Dezember 2006);
 
@@ -44,7 +44,7 @@
 
 - 20. Verordnung (EG) Nr. 1243/2008 zur Änderung der Anhänge III und VI der Richtlinie 2006/141/EG hinsichtlich der Anforderungen an die Zusammensetzung bestimmter Säuglingsanfangsnahrung (ABl. Nr. L 335 vom 13. Dezember 2008);
 
-- 21. Verordnung (EG) Nr. 1331/2008 über ein einheitliches Zulassungsverfahren für Lebensmittelzusatzstoffe, -enzyme und -aromen (ABl. Nr. L 354 vom 31. Dezember 2008), soweit diese nicht im Rahmen des Weingesetzes 2009, BGBl. I Nr. 111/2009, zu vollziehen ist;
+- 21. Verordnung (EG) Nr. 1331/2008 über ein einheitliches Zulassungsverfahren für Lebensmittelzusatzstoffe, enzyme und aromen (ABl. Nr. L 354 vom 31. Dezember 2008), soweit diese nicht im Rahmen des Weingesetzes 2009, BGBl. I Nr. 111/2009, zu vollziehen ist;
 
 - 22. Verordnung (EG) Nr. 1332/2008 über Lebensmittelenzyme und zur Änderung der Richtlinie 83/417/EWG des Rates, der Verordnung (EG) Nr. 1493/1999 des Rates, der Richtlinie 2000/13/EG, der Richtlinie 2001/112/EG des Rates sowie der Verordnung (EG) Nr. 258/97 (ABl. Nr. L 354 vom 31. Dezember 2008). soweit diese nicht im Rahmen des Weingesetzes 2009 zu vollziehen ist;
 
@@ -70,7 +70,7 @@
 
 - 33. Verordnung (EG) Nr. 1170/2009 zur Änderung der Richtlinie 2002/46/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates hinsichtlich der Listen von Vitaminen und Mineralstoffen sowie ihrer Aufbereitungsformen, die Lebensmitteln zugesetzt bzw. bei der Herstellung von Nahrungsergänzungsmitteln verwendet werden dürfen (ABl. Nr. L 314 vom 1. Dezember 2009, berichtigt durch ABl. Nr. L 203 vom 5. August 2010);
 
-- 34. Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel (ABl. Nr. L 342 vom 22. Dezember 2009), soweit diese nicht im Rahmen des Bundesgesetzes gegen den unlauteren Wettbewerb 1984 – UWG zu vollziehen ist;
+- 34. Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel (ABl. Nr. L 342 vom 22. Dezember 2009);
 
 - 35. Verordnung (EU) Nr. 115/2010 zur Festlegung der Bedingungen für die Verwendung von aktiviertem Aluminiumoxid zur Entfernung von Fluorid aus natürlichen Mineralwässern und Quellwässern (ABl. Nr. L 37 vom 10. Februar 2010);
 
@@ -78,13 +78,21 @@
 
 - 37. Verordnung (EU) Nr. 284/2011 mit besonderen Bedingungen und detaillierten Verfahren für die Einfuhr von Polyamid- und Melamin-Kunststoffküchenartikeln, deren Ursprung oder Herkunft die Volksrepublik China bzw. die Sonderverwaltungsregion Hongkong, China, ist (ABl. Nr. L 77 vom 23. März 2011);
 
-- 38. Durchführungsverordnung (EU) Nr. 844/2011 vom 23. August 2011 zur Genehmigung der Prüfungen hinsichtlich Ochratoxin A, die Kanada vor der Ausfuhr von Weizen und Weizenmehl durchführt (ABl. Nr. L 218 vom 24. August 2011);
+- 38. Durchführungsverordnung (EU) Nr. 844/2011 zur Genehmigung der Prüfungen hinsichtlich Ochratoxin A, die Kanada vor der Ausfuhr von Weizen und Weizenmehl durchführt (ABl. Nr. L 218 vom 24. August 2011);
 
-- 39. Verordnung (EU) Nr. 1169/2011 vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. Nr. L 304 vom 22. November 2011);
+- 39. Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. Nr. L 304 vom 22. November 2011);
 
-- 40. Durchführungsverordnung (EU) Nr. 996/2012 vom 26. Oktober 2012 mit besonderen Bedingungen für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU) Nr. 284/2012 (ABl. Nr. L 299 vom 27. Oktober 2012), soweit diese Lebensmittel betrifft.
+- 40. Durchführungsverordnung (EU) Nr. 996/2012 mit besonderen Bedingungen für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung der Durchführungsverordnung (EU) Nr. 284/2012 (ABl. Nr. L 299 vom 27. Oktober 2012), soweit diese Lebensmittel betrifft;
 
-### Teil 2
+- 41. Verordnung (EU) Nr. 1151/2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel (ABl. Nr. L 343 vom 13. Dezember 2012), soweit diese garantiert traditionelle Spezialitäten gemäß Titel III betrifft;
+
+- 42. Durchführungsverordnung (EU) Nr. 91/2013 zur Festlegung besonderer Bedingungen für die Einfuhr von Erdnüssen aus Ghana und Indien, Okra und Curryblättern aus Indien sowie Wassermelonenkernen aus Nigeria und zur Änderung der Verordnungen (EG) Nr. 669/2009 und (EG) Nr. 1152/2009 (ABl. Nr. L 33 vom 2. Februar 2013);
+
+- 43. Durchführungsverordnung (EU) Nr. 208/2013 über die Anforderungen an die Rückverfolgbarkeit von Sprossen und von Samen zur Erzeugung von Sprossen (ABl. Nr. L 68 vom 12. März 2013), soweit diese Lebensmittel betrifft;
+
+- 44. Verordnung (EU) Nr. 609/2013 über Lebensmittel für Säuglinge und Kleinkinder, Lebensmittel für besondere medizinische Zwecke und Tagesrationen für gewichtskontrollierende Ernährung und zur Aufhebung der Richtlinie 92/52/EWG des Rates, der Richtlinien 96/8/EG, 1999/21/EG, 2006/125/EG und 2006/141/EG der Kommission, der Richtlinie 2009/39/EG des Europäischen Parlaments und des Rates sowie der Verordnungen (EG) Nr. 41/2009 und (EG) Nr. 953/2009 des Rates und der Kommission (ABl. Nr. L 181 vom 29. Juni 2013).
+
+## Teil 2
 
 - 1. Verordnung (EG) Nr. 852/2004 über Lebensmittelhygiene (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004);
 
@@ -92,4 +100,4 @@
 
 - 3. Verordnung (EG) Nr. 854/2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs (ABl. Nr. L 139 vom 30. April 2004, berichtigt durch ABl. Nr. L 226 vom 25. Juni 2004);
 
-- 4. Verordnung (EG) Nr. 1235/2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern (ABl. Nr. L 334 vom 12. Dezember 2008).
+- 4. Verordnung (EG) Nr. 1235/2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr 834/2007 des Rates hinsichtlich der Regelung der Einfuhren von ökologischen/biologischen Erzeugnissen aus Drittländern (ABl. Nr. L 334 vom 12. Dezember 2008).
