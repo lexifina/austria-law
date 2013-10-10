@@ -1,6 +1,6 @@
 ### Anhang II
 
-### Sicherheitshinweise für Fahrradkindersitze
+## Sicherheitshinweise für Fahrradkindersitze
 
 Nach der Montage des Kindersitzes sollten Sie nochmals überprüfen, ob alle Bauteile gemäß der Montageanleitung montiert und solide befestigt worden sind.
 
@@ -12,6 +12,6 @@ Um zu vermeiden, dass sich das Kind mit den Fingern in die Stahlfedern des Satte
 
 Transportieren Sie das Kind niemals, ohne den Sicherheitsgurt und den Fußriemen zu befestigen.
 
-Da Kinder auf dem Fahrradsitz bei einem Unfall (Sturz) einem besonderen Risiko ausgesetzt sind, sollten Sie diese niemals ohne Fahrradhelm transportieren.
+Beachten Sie die Helmpflicht für Kinder.
 
 Lassen Sie das Kind niemals alleine im Kindersitz. Schon durch eine kleine Bewegung des Kindes kann das Fahrrad umstürzen.

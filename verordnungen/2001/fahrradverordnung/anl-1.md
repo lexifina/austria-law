@@ -1,8 +1,8 @@
 ### Anhang I
 
-### Sicherheitshinweise für Fahrradanhänger zum Personentransport
+## Sicherheitshinweise für Fahrradanhänger zum Personentransport
 
-Da Kinder im Fahrradanhänger bei einem Unfall (Sturz) einem besonderen Risiko ausgesetzt sind, sollten Sie diese niemals ohne Fahrradhelm oder unangegurtet transportieren.
+Da Kinder in einem Fahrradanhänger bei einem Unfall (Sturz) einem besonderen Risiko ausgesetzt sind, sollten Sie diese niemals unangegurtet transportieren; beachten Sie die Helmpflicht für Kinder unter 12 Jahren.
 
 Achten Sie darauf, dass die Kinder nicht in die Speichen greifen können, sich nicht hinausbeugen und mit den Beinen nicht mit der Fahrbahn in Kontakt kommen können.
 
