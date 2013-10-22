@@ -28,15 +28,19 @@
 
 | 4. Πτυχίο Αδελφών Νοσοκόμων πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας | 4. Υπουργείο Υγείας και Πρόνοιας |
 
-| 5. Πτυχίο Αδελφών Νοσοκόμων και Επισκεπτριών πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας | 5. Υπουργείο Υγείας και Πρόνοιας 6. ΚΑΤΕΕ Υπουργείου Εθνικής Παι- δείας και Θρησκευμάτων |
+| 5. Πτυχίο Αδελφών Νοσοκόμων και Επισκεπτριών πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας | 5. Υπουργείο Υγείας και Πρόνοιας |
 
-| 6. Πτυχίο Τμήματος Νοσηλευτικής |
+| 6. Πτυχίο Τμήματος Νοσηλευτικής | 6. ΚΑΤΕΕ Υπουργείου Εθνικής Παιδείας και Θρησκευμάτων |
+
+| 7. Πτυχίο Τμήματος Νοσηλευτικής Πανεπιστήμιου Πελοποννήσου | 7. Πανεπιστήμιο Πελοποννήσου |
 
 | 9. | Irland | Certificate of Registered General Nurse | An Bord Altranais (The Nursing Board) | 29. Juni 1979 |
 
 | 10. | Island | 1. B.Sc. í hjúkrunarfræði 2. B.Sc. í hjúkrunarfræði 3. Hjúkrunarpróf | 1. Háskóli Íslands 2. Háskólinn á Akureyri 3. Hjúkrunarskóli Íslands | 1. Jänner 1994 |
 
 | 11. | Italien | Diploma di infermiere professionale | Scuole riconosciute dallo Stato | 29. Juni 1979 |
+
+| 11a. | Kroatien | 1. Svjedodžba ‚medicinska sestra opće njege/medicinski tehničar opće njege‘ 2. Svjedodžba ‚prvostupnik (baccalaureus) sestrinstva/ prvostupnica (baccalaurea) sestrinstva‘ | 1. Srednje strukovne škole koje izvode program za stjecanje kvalifikacije ‚medicinska sestra opće njege/medicinski tehničar opće njege‘ 2. Medicinski fakulteti sveučilišta u Republici Hrvatskoj Sveučilišta u Republici Hrvatskoj Veleučilišta u Republici Hrvatskoj | 1. Juli 2013 |
 
 | 12. | Lettland | 1. Diploms par māsas kvalifikācijas iegūšanu | 1. Māsu skolas | 1. Mai 2004 |
 
@@ -80,7 +84,7 @@
 
 | 21. | Schweden | Sjuksköterskeexamen | Universitet eller högskola | 1. Jänner 1994 |
 
-| 22. | Schweizerische Eidgenossenschaft | 1. Diplomierte Pflegefachfrau / Diplomierter Pflegefachmann, Infirmière diplômée / Infirmier diplômé , Infermiera diplomata / Infermiere diplomato 2. Bachelor of Science in nursing | Schulen, die staatlich anerkannte Bildungsgänge durchführen | 1. Juni 2002 |
+| 22. | Schweizerische Eidgenossenschaft | 1. Diplomierte Pflegefachfrau / Diplomierter Pflegefachmann, Infirmière diplômée / Infirmier diplômé, Infermiera diplomata / Infermiere diplomato 2. Bachelor of Science in nursing | Schulen, die staatlich anerkannte Bildungsgänge durchführen | 1. Juni 2002 |
 
 | 23. | Slowakei | 1. Vysokoškolský diplom o udelení akademického titulu „magister z ošetrovateľstva“ („Mgr.“) | 1. Vysoká škola | 1. Mai 2004 |
 
@@ -96,8 +100,14 @@
 
 | 2. Diplom o ukončení studia ve studijním oboru diplomovaná všeobecná sestra (diplomovaný specialista, DiS.), zusammen mit folgender Bescheinigung: Vysvědčení o absolutoriu | 2. Vyšší odborná škola zřízená nebo uznaná státem |
 
-| 27. | Ungarn | 1. Ápoló bizonyítvány 2. Diplomás ápoló oklevél 3. Egyetemi okleveles ápoló oklevél | 1. Iskola 2. Egyetem/főiskola 3. Egyetem | 1. Mai 2004 |
+| 27. | Ungarn | 1. Ápoló bizonyítvány 2. Ápoló oklevél 3. Okleveles ápoló oklevél | 1. Szakképző iskola 2. Felsőoktatási intézmény 3. Felsőoktatási intézmény | 1. Mai 2004 |
 
 | 28. | Vereinigtes Königreich | Statement of Registration as a Registered General Nurse in part 1 or part 12 of the register kept by the United Kingdom Central Council for Nursing, Midwifery and Health Visiting | Various | 29. Juni 1979 |
 
-| 29. | Zypern | Δίπλωμα Γενικής Νοσηλευτικής | Νοσηλευτική Σχολή | 1. Mai 2004 |
+| 29. | Zypern | 1. Δίπλωμα Γενικής Νοσηλευτικής | 1. Νοσηλευτική Σχολή | 1. Mai 2004 |
+
+| 2. Πτυχίο Νοσηλευτικής Ευρωπαϊκού Πανεπιστημίου Κύπρου | 2. Ευρωπαϊκό Πανεπιστήμιο Κύπρου |
+
+| 3. Πτυχίο Νοσηλευτικής Πανεπιστημίου Λευκωσίας — BSc in Nursing | 3. Πανεπιστήμιο Λευκωσίας University of Nicosia |
+
+| 4. Πτυχίο Γενικής Νοσηλευτικής | 4. Σχολή Επισκεπτριών Υγείας, Πανεπιστήμιο Frederick |
