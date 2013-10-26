@@ -30,6 +30,8 @@
 
 | 11. | Italien | Diploma d'ostetrica | Scuole riconosciute dallo Stato | 29. Juni 1979 |
 
+| 11a. | Kroatien | Svjedodžba ‚prvostupnik (baccalaureus) primaljstva/sveučilišna prvostupnica (baccalaurea) primaljstva‘ | — Medicinski fakulteti sveučilišta u Republici Hrvatskoj — Sveučilišta u Republici Hrvatskoj — Veleučilišta i visoke škole u Republici Hrvatskoj | 1. Juli 2013 |
+
 | 12. | Lettland | Diploms par vecmātes kvalifikācijas iegūšanu | Māsu skola | 1. Mai 2004 |
 
 | 13. | Litauen | 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją - Pažymėjimas, liudijantis profesinę praktiką akušerijoje | 1. Universitetas | 1. Mai 2004 |
@@ -68,9 +70,7 @@
 
 | 25. | Spanien | - Título de Matrona - Título de Asistente obstétrico (matrona) - Título de Enfermería obstétricaginecológica | Ministerio de Educación y Cultura | 1. Jänner 1986 |
 
-| 26. | Tschechische Republik | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru porodní asistentka (bakalář, Bc.) | 1. Vysoká škola zřízená nebo uznaná státem | 1. Mai 2004 |
-
-| - Vysvědčení o státní závěrečné zkoušce 2. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.) - Vysvědčení o absolutoriu | 2. Vyšší odborná škola zřízená nebo uznaná státem |
+| 26. | Tschechische Republik | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru porodní asistentka (bakalář, Bc.) 2. Diplom o ukončení studia ve studijním programu porodní asistence ve studijním oboru porodní asistentka (bakalář,Bc.) 3. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.) | 1. Vysoká škola zřízená nebo uznaná státem 2. Vysoká škola zřízená nebo uznaná státem 3. Vyšší odborná škola zřízená nebo uznaná státem | 1. Mai 2004 |
 
 | 27. | Ungarn | Szülésznő bizonyítvány | Iskola/főiskola | 1. Mai 2004 |
 
