@@ -1,9 +1,5 @@
-### Anlage 1
+### (Anm.: Anlage 1)
 
-/Dokumente/Bundesnormen/NOR40095620/image001.jpg
+| PRÜFUNGSPROTOKOLL | Gemäß FSG § 11 Abs. 7 |
 
-/Dokumente/Bundesnormen/NOR40095620/image002.png
-
-/Dokumente/Bundesnormen/NOR40095620/image003.png
-
-/Dokumente/Bundesnormen/NOR40095620/image004.png
+(Anm.: Prüfungsprotokolle als PDF dokumentiert)
