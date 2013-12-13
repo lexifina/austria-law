@@ -1,7 +1,5 @@
 ### Anlage 1
 
-### Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend Eigenmittel beim Betrieblichen Vorsorgekassengeschäft
+## Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend Eigenmittel beim Betrieblichen Vorsorgekassengeschäft (Teil 2 der Verordnung (EU) Nr. 575/2013, § 20 BMSVG)
 
-### (§ 23 BWG, § 20 BMSVG)
-
-(Anm.: Anlage 1 ist als PDF dokumentiert.)
+(Anm.: Anlage 1 als PDF dokumentiert)

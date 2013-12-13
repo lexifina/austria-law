@@ -1,7 +1,5 @@
 ### Anlage 3
 
-### Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 Abs. 3 BMSVG) für das Betriebliche Vorsorgekassengeschäft
+## Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 Abs. 3 BMSVG) für das Betriebliche Vorsorgekassengeschäft – Einzelpositionen
 
-### – Einzelpositionen
-
-(Anm.: Anlage 3 ist als PDF dokumentiert.)
+(Anm.: Anlage 3 als PDF dokumentiert)
