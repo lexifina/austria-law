@@ -1,8 +1,8 @@
-### Anhangs XVII
+### Anhang XVII
 
-### Verzeichnis der österreichischen Normen und technischen Spezifikationen für die Sicherheit von Aufzügen und von Sicherheitsbauteilen für Aufzüge
+## Verzeichnis der österreichischen Normen und technischen Spezifikationen für die Sicherheit von Aufzügen und von Sicherheitsbauteilen für Aufzüge
 
-(Stand: 8. Jänner 2013)
+### (Stand: 1. Dezember 2013)
 
 ### Vorbemerkung
 
@@ -22,25 +22,25 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 
 (CEN TC 010/ON-K 017, angenommen 2003-11-03)
 
-### ÖNORM B 1600:2012-02-15
+### ÖNORM B 1600:2013-10-01
 
-Barrierefreies Bauen – Planungsgrundlagen
+Barrierefreies Bauen - Planungsgrundlagen
 
 (ON-K 011)
 
-### ÖNORM B 1601:2003-12-01
+### ÖNORM B 1601:2013-10-01
 
 Spezielle Baulichkeiten für behinderte oder alte Menschen – Planungsgrundsätze
 
 (ON-K 011)
 
-### ÖNORM B 1602:2001-06-01
+### ÖNORM B 1602:2013-10-01
 
 Barrierefreie Schul- und Ausbildungsstätten und Begleiteinrichtungen
 
 (ON-K 011)
 
-### ÖNORM B 1603:2005-02-01
+### ÖNORM B 1603:2013-10-01
 
 Barrierefreie Tourismuseinrichtungen – Planungsgrundlagen
 
@@ -48,7 +48,7 @@ Barrierefreie Tourismuseinrichtungen – Planungsgrundlagen
 
 ### ÖNORM B 2450-1:2012-08-15
 
-Aufzüge, Fahrtreppen und Fahrsteige – Teil 1:Allgemeine Bestimmungen
+Aufzüge, Fahrtreppen und Fahrsteige - Teil 1:Allgemeine Bestimmungen
 
 (ON-K 017)
 
@@ -118,17 +118,11 @@ Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besonde
 
 (K 017)
 
-### ÖNORM CEN/TS 81-82:2008-09-01
+### ÖNORM CEN/TS 81-82:2013-10-01
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Bestehende Aufzüge – Teil 82: Erhöhung der Zugänglichkeit von bestehenden Aufzügen für Personen einschließlich Personen mit Behinderung
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Bestehende Aufzüge – Teil 82: Regeln für die Erhöhung der Zugänglichkeit von bestehenden Aufzügen für Personen einschließlich Personen mit Behinderung
 
 (ON-K 017)
-
-### ONR 22000:2007-03-01
-
-Gebäude mit besonderen brandschutztechnischen Anforderungen (Hochhäuser)
-
-(ON-K 011)
 
 ### ONR 22450-1:2008-05-01
 
@@ -148,13 +142,11 @@ Abstand zwischen Fahrkorb- und Schachttüren – Erhöhung der Sicherheit besteh
 
 (ON-K 017)
 
-### ISO 14798:2009-03-01
+### ÖNORM EN ISO 14798:2013-02-15
 
-Lifts (elevators), escalators and moving walks – Risk assessment and reduction methodology
+Aufzüge, Fahrtreppen und Fahrsteige – Verfahren zur Risikobeurteilung und -minderung
 
-Ascenseurs, escaliers mécaniques et trottoirs roulants – Méthodologie de l’évaluation et de la réduction du risque
-
-(ISO TC 178/K 017)
+(ISO 14798:2009)
 
 ### TRVB 150 A:2012
 
