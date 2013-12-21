@@ -1,10 +1,10 @@
 ### Anhang XVI
 
-### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
+## Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
 
-### (Stand: 31. Oktober 2012)
+### (Stand: 8. November 2013)
 
-Vorbemerkung
+### Vorbemerkung
 
 Die Europäischen Normen werden in Technischen Komitees der Europäischen Normenorganisationen CEN, CENELEC oder ETSI erarbeitet und angenommen und durch Mitteilung der Europäischen Kommission im Amtsblatt der Europäischen Gemeinschaften harmonisiert. Die entsprechenden Referenzen dieser Mitteilungen werden bei den einzelnen Normen angeführt.
 
@@ -22,7 +22,9 @@ Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 1:
 
 Safety rules for the construction and installation of lifts – Part 1: Electric lifts
 
-Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 1: Ascenseurs électriques (harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 –2005-08-06 bzw. 2010/C 52/04 – 2010-03-02)
+Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 1: Ascenseurs électriques
+
+(harmonisiert 2010/C 52/04 – 2010-03-02)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 im Hinblick auf Notrufsysteme; die Norm EN 81-1 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
 
@@ -32,23 +34,17 @@ Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2:
 
 Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts
 
-Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques (harmonisiert 1999/C 90/04 – 1999-03-31 bzw. 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010/C 52/04 –2010-03-02)
+Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques
+
+(harmonisiert 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010-03-02)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
 
-### EN 81-21:2009+A1:2012-08 (= ÖNORM EN (81-21:2012-10-15)
+### EN 81-21:2009-09 + A1:2012-08 (= ÖNORM EN (81-21:2012-10-15)
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen — Aufzüge für den Personen- und Gütertransport — Teil 21: Neue Personen- und Lastenaufzüge in bestehenden Gebäuden (harmonisiert 2012/C 334/04 – 2012-10-31)
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen — Aufzüge für den Personen- und Gütertransport — Teil 21: Neue Personen- und Lastenaufzüge in bestehenden Gebäuden
 
-### EN 81-21:2009-09 (= ÖNORM EN 81-21:2009-11-01)
-
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüge für den Personen- und Gütertransport – Teil 21: Neue Personen- und Lastenaufzüge in bestehenden Gebäuden
-
-Safety rules for the construction and installation of lifts – Lifts for the transport of persons and goods –Part 21: New passenger and goods passenger lifts in existing buildings
-
-Règles de sécurité pour la construction et l’installation des élévateurs – Elévateurs pour le transport de personnes et d'objets – Partie 21: Ascenseurs de personnes et ascenseurs de charge neufs dans les bâtiments existants
-
-(harmonisiert 2009/C 263/03 – 2009-11-05, Harmonisierung endet mit 2013-02-28)
+(harmonisiert 2012/C 334/04 – 2012-10-31)
 
 ### EN 81-28:2003-08 (= ÖNORM EN 81-28:2003-11-01)
 
@@ -112,6 +108,12 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 
 (harmonisiert 2006/C 180/05 – 2006-08-02)
 
+### EN 12016:2013-08 (= ÖNORM EN 12016:2013-10-01)
+
+Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahrtreppen und Fahrsteige – Störfestigkeit
+
+(harmonisiert 2013/C 323/02 – 2013-11-08)
+
 ### EN 12016:2004-12 + A1:2008-09 (= ÖNORM EN 12016:2009-01-01)
 
 Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahrtreppen und Fahrsteige – Störfestigkeit
@@ -120,7 +122,7 @@ Electromagnetic compatibility – Product family standard for lifts, escalators 
 
 Compatibilité électromagnétique – Norme famille de produits pour ascenseurs, escaliers mécaniques et trottoirs roulants – Immunité
 
-(harmonisiert 2005/C 192/04 – 2005-08-06 bzw. 2008/C 273/09 – 2008-10-28 (ARL) und 2005/C 336/05 – 2005-12-31 bzw. 2009/C 22/01 – 2009-01-28 (MRL))
+(harmonisiert 2009/C 22/01 – 2009-01-28 (MRL), Harmonisierung aufgehoben 2014-02-28)
 
 ### EN 12385-3:2004-09 + A1:2008-03 (= ÖNORM EN 12385-3:2008-09-01)
 
@@ -130,7 +132,7 @@ Steel wire ropes – Safety – Part 3: Information for use and maintenance
 
 Câbles en acier – Sécurité – Partie 3: Informations pour l’utilisation et la maintenance
 
-(harmonisiert 2007/C 239/03 – 2007-10-11 bzw. 2008/C 273/09 – 2008-10-28)
+(harmonisiert 2008/C 273/09 – 2008-10-28)
 
 ### EN 12385-5:2002-10 + AC:2005-10 (= ÖNORM EN 12385-5:2008-02-01)
 
@@ -160,4 +162,4 @@ Terminations for steel wire ropes – Safety – Part 7: Symmetric wedge socket
 
 Terminaisons pour câbles en acier – Sécurité – Partie 7: Boîte à coin symétrique
 
-(harmonisiert 2006/C 303/27 – 2006-12-13 bzw. 2009/C 214/02 – 2009-09-08)
+(harmonisiert 2009/C 214/02 – 2009-09-08)
