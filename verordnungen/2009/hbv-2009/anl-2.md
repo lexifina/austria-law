@@ -1,8 +1,8 @@
 ### Anhang 2
 
-### Verzeichnis der Internationalen Normen, der Europäischen Normen und der österreichischen Normen und technischen Spezifikationen für die Sicherheit von überwachungsbedürftigen Hebeanlagen
+## Verzeichnis der Internationalen Normen, der Europäischen Normen und der österreichischen Normen und technischen Spezifikationen für die Sicherheit von überwachungsbedürftigen Hebeanlagen
 
-(Stand: 8. Jänner 2013)
+### (Stand: 1. Dezember 2013)
 
 ### Vorbemerkung
 
@@ -12,13 +12,9 @@ Die Internationalen Normen und die Normen ÖNORM EN, ÖVE/ÖNORM EN, ÖVE EN und
 
 Die Normen ÖVE/ÖNORM EN und ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (ÖVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail: ove@ove.at, Internet: www.ove.at, zu beziehen.
 
-### ISO 14798:2009-03-01
+### EN ISO 14798-01 (= ÖNORM EN ISO 14798:2013-02-15
 
-Lifts (elevators), escalators and moving walks – Risk assessment and reduction methodology
-
-Ascenseurs, escaliers mécaniques et trottoirs roulants – Méthodologie de l’appréciation et de la réduction du risque
-
-(K 017, ISO TC 178/ON-K 017, angenommen 2009, first edition)
+Aufzüge, Fahrtreppen – Fahrsteige – Verfahren zur Risikobeurteilung und -minderung
 
 ### EN 81-80:2003-12 (= ÖNORM EN 81-80:2004-05-01)
 
