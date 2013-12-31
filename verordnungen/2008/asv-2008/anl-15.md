@@ -2,7 +2,7 @@
 
 ### Verzeichnis der Benannten Stellen für Aufzüge und für Sicherheitsbauteile für Aufzüge
 
-(Stand: 01.01.2013)
+(Stand: 17.12.2013)
 
 ### Vorbemerkung:
 
@@ -113,8 +113,6 @@ Kenn-Nr. 2345
 A-4910 Ried im Innkreis, Brauhausgasse 4
 
 Tel.:( 07752) 800 20, Telefax: (07752) 800 20-21, e-mail: info@dieaufzugspruefer.at
-
-Zeitliche Beschränkung: bis 31.12.2013
 
 Aufgaben:
 
