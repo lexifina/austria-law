@@ -34,11 +34,11 @@
 
 § 8. Das Prüfungsergebnis ist mit dem Vorstand eingehend zu erörtern, wobei alle wesentlichen Prüfungsfeststellungen bekanntzugeben sind. Zur Schlußbesprechung hat der Vorstand den Vorsitzenden des Sparkassenrats und den Staatskommissär schriftlich einzuladen.
 
-§ 9. (1) Der Bericht über den Jahresabschluß ist von der Prüfungsstelle mit dem Bestätigungsvermerk, soweit dieser in uneingeschränkter oder eingeschränkter Form erteilt werden kann, und mit einer allfälligen Ergänzung des Bestätigungsvermerks gemäß § 274 Abs. 2 HGB abzuschließen.
+§ 9. (1) Der Bericht über den Jahresabschluß ist von der Prüfungsstelle mit dem Bestätigungsvermerk, soweit dieser in uneingeschränkter oder eingeschränkter Form erteilt werden kann, und mit einer allfälligen Ergänzung des Bestätigungsvermerks gemäß § 274 Abs. 2 UGB abzuschließen.
 
-(2) Der uneingeschränkte Bestätigungsvermerk ist gemäß § 274 Abs. 1 HGB zu erteilen, wenn keine Einwendungen zu erheben sind.
+(2) Der uneingeschränkte Bestätigungsvermerk ist gemäß § 274 Abs. 1 UGB zu erteilen, wenn keine Einwendungen zu erheben sind.
 
-(3) Sind Einwendungen zu erheben, ist der Bestätigungsvermerk einzuschränken oder zu versagen; § 274 Abs. 3 HGB ist anzuwenden. Wurde der Bestätigungsvermerk versagt, ist die FMA unverzüglich schriftlich zu benachrichtigen.
+(3) Sind Einwendungen zu erheben, ist der Bestätigungsvermerk einzuschränken oder zu versagen; § 274 Abs. 3 UGB ist anzuwenden. Wurde der Bestätigungsvermerk versagt, ist die FMA unverzüglich schriftlich zu benachrichtigen.
 
 (4) Der Bestätigungsvermerk ist in der von der Prüfungsstelle verwendeten Fassung in alle Veröffentlichungen und Vervielfältigungen des Jahresabschlusses und des Lageberichts aufzunehmen.
 
