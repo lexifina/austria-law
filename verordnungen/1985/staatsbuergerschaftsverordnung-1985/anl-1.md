@@ -1,3 +1,5 @@
 ### Anlage 1
 
-(Anm.: Anlage 1 ist als PDF dokumentiert.)
+## Bescheid über die Verleihung der Staatsbürgerschaft
+
+(Anm.: Anlage 1 als PDF dokumentiert.)

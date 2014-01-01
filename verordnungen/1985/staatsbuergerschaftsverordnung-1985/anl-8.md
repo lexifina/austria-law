@@ -1,3 +1,5 @@
 ### Anlage 8
 
-(Anm.: Anlage 8 ist als PDF dokumentiert.)
+## Bescheid über den Wiedererwerb der Staatsbürgerschaft durch Anzeige
+
+(Anm.: Anlage 8 als PDF dokumentiert.)

@@ -1,3 +1,5 @@
 ### Anlage 3
 
-(Anm.: Anlage 3 ist als PDF dokumentiert.)
+## Bescheid über die Beibehaltung der Staatsbürgerschaft
+
+(Anm.: Anlage 3 als PDF dokumentiert.)
