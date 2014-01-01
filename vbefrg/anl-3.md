@@ -1,3 +1,3 @@
-/Dokumente/Bundesnormen/NOR40143421/image001.jpg
+### Anlage 3
 
-Für den ausgewählten Lösungsvorschlag bitte im dazu gehörenden Kreis ein X setzen.
+/Dokumente/Bundesnormen/NOR40152923/hauptdokument.img1is.jpg
