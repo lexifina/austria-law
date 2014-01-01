@@ -1,6 +1,6 @@
 ### Anhang 4
 
-## Oberösterreich
+| Oberösterreich |
 
 | ALTLAST O1: Werksdeponie Klostermühle |
 
@@ -50,9 +50,7 @@
 
 | Datum der Prioritätenklassifizierung: | 15.3.2007 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2320/6, 2320/8, 2405, 2408, 2411, 2412, 2420/1, 2420/2, 2420/3 wurden gestrichen, die Grundstücksnummer 2418/2 wurde ergänzt.
-
-**) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 3203, 3205, 3206, 3207, 3208, 3209, 3210, 3211, 3212, 3213, 3217 wurden gestrichen, die Grundstücksnummer 3240/2 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2320/6, 2320/8, 2405, 2408, 2411, 2412, 2420/1, 2420/2, 2420/3 wurden gestrichen, die Grundstücksnummer 2418/2 wurde ergänzt. **) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 3203, 3205, 3206, 3207, 3208, 3209, 3210, 3211, 3212, 3213, 3217 wurden gestrichen, die Grundstücksnummer 3240/2 wurde ergänzt. |
 
 | ALTLAST O4: Wageneder Schottergrube |
 
@@ -102,7 +100,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.11.2006 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1853/1 wurde durch die Grundstücksnummer 1853/11 ersetzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1853/1 wurde durch die Grundstücksnummer 1853/11 ersetzt. |
 
 | ALTLAST O7: Kinderspielplatz Poschacherstraße |
 
@@ -134,7 +132,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.11.2002 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1077/2, 1088, 1094/3, 1097 wurden gestrichen, die Grundstücksnummer 1237/1 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1077/2, 1088, 1094/3, 1097 wurden gestrichen, die Grundstücksnummer 1237/1 wurde ergänzt. |
 
 | ALTLAST O9: UNITECH |
 
@@ -184,7 +182,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-*) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 274 wurde durch die Grundstücksnummer .274 ersetzt.
+| *) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 274 wurde durch die Grundstücksnummer .274 ersetzt. |
 
 | ALTLAST O12: Büromöbelfabrik Hali |
 
@@ -438,7 +436,7 @@
 
 | Datum der Prioritätenklassifizierung: | 9.6.1999 |
 
-*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 288/3, 288/4, 288/5, 350/4 und 674/6 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 288/3, 288/4, 288/5, 350/4 und 674/6 wurden ergänzt. |
 
 | ALTLAST O26: Redtenbacher Präzisionsteile |
 
@@ -560,7 +558,7 @@
 
 | Datum der Prioritätenklassifizierung: | 22.3.2004 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2183, 126/1 wurden gestrichen, die Grundstücksnummer .126/1 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2183, 126/1 wurden gestrichen, die Grundstücksnummer .126/1 wurde ergänzt. |
 
 | ALTLAST O33: Rohrbacher Lederfabrik |
 
@@ -574,7 +572,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .53/3 wurde gestrichen, die Grundstücksnummern 47/2, 3424, 3426 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .53/3 wurde gestrichen, die Grundstücksnummern 47/2, 3424, 3426 wurden ergänzt. |
 
 | ALTLAST O34: Deponie Gradinger |
 
@@ -774,21 +772,15 @@
 
 | ALTLAST O45: Imprägnieranstalt Enns |
 
-| Bezirk: | Linz-Land |
-
-| Gemeinde: | Enns |
-
-| Katastralgemeinde: | Lorch (45107) |
-
-| Grundstücksnummern: | 387/1, 387/3, 390/1, 390/4, 390/6, 390/7, 525/1, 525/2, 1700/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz-Land Enns Lorch (45107) .236, 343/6, 343/7, 344/1, 357, 358, 359, 360/1, 360/3, 361/2, 361/5, 361/9, 365/1, 365/6, 387/1, 387/3, 390/1, 390/6, 1700/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 2.2.2000 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST O46: Deponie Piesslinger |
 
@@ -820,7 +812,7 @@
 
 | Datum der Prioritätenklassifizierung: | 27.3.2001 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 460, 461 wurden gestrichen, die Grundstücksnummer 453 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 460, 461 wurden gestrichen, die Grundstücksnummer 453 wurde ergänzt. |
 
 | ALTLAST O48: Spattgrube |
 
@@ -834,7 +826,7 @@
 
 | Datum der Prioritätenklassifizierung: | 28.8.2001 |
 
-*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1149/11 wurde gestrichen, die Grundstücksnummern 1149/62, 1149/63 und 1149/64 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1149/11 wurde gestrichen, die Grundstücksnummern 1149/62, 1149/63 und 1149/64 wurden ergänzt. |
 
 | ALTLAST O49: Zwidl Grube |
 
@@ -988,7 +980,7 @@
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .351 wurde gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .351 wurde gestrichen. |
 
 | ALTLAST O59: BP-Tanklager Linz 2 |
 
@@ -1040,17 +1032,15 @@
 
 | ALTLAST O62: Putzerei Schwab-Norge |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Linz Linz Urfahr (45212) 1016 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Urfahr (45212) 1016 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 10.9.2003 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
-
-*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 466 wurde durch die Grundstücksnummer 1016 ersetzt.
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST O63: Lokomotivfabrik Krauss – Trafoölschaden |
 
@@ -1148,7 +1138,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 155/19 wurde gestrichen, die Grundstücksnummer .155/19 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 155/19 wurde gestrichen, die Grundstücksnummer .155/19 wurde ergänzt. |
 
 | ALTLAST O69: Deponie Freistadt |
 
@@ -1162,7 +1152,7 @@
 
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 263/1 wurde gestrichen, die Grundstücksnummer 282/3 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 263/1 wurde gestrichen, die Grundstücksnummer 282/3 wurde ergänzt. |
 
 | ALTLAST O70: Trilager Lederfabrik |
 

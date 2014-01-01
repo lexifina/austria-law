@@ -1,6 +1,6 @@
 ### Anhang 6
 
-## Steiermark
+| Steiermark |
 
 | ALTLAST ST1: Teerfabrik Lederer-Mellitzer |
 
@@ -44,7 +44,7 @@
 
 | Datum der Prioritätenklassifizierung: | 29.12.1999 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 178/1 und .264 wurden gestrichen, die Grundstücksnummern 178/10, 178/11, 178/12 und 264 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 178/1 und .264 wurden gestrichen, die Grundstücksnummern 178/10, 178/11, 178/12 und 264 wurden ergänzt. |
 
 | ALTLAST ST4: Rigips-Deponie Eselsbach |
 
@@ -58,7 +58,7 @@
 
 | Datum der Prioritätenklassifizierung: | 26.9.1996 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1420/1 und 1576/4 wurden gestrichen, die Grundstücksnummern .663 und 1420/3 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1420/1 und 1576/4 wurden gestrichen, die Grundstücksnummern .663 und 1420/3 wurden ergänzt. |
 
 | ALTLAST ST5: Rösslergrube |
 
@@ -72,7 +72,7 @@
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 783 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 783 wurde ergänzt. |
 
 | ALTLAST ST6: Deponie Steirische Montanwerke AG |
 
@@ -116,15 +116,13 @@
 
 | Datum der Prioritätenklassifizierung: | 1.4.1996 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 168, 188, 189 und 191 wurden gestrichen, die Grundstücksnummern 187 und 191/1 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 168, 188, 189 und 191 wurden gestrichen, die Grundstücksnummern 187 und 191/1 wurden ergänzt. |
 
 | ALTLAST ST9: AGIP/St. Michael |
 
 | Bezirk: | Leoben |
 
-| Gemeinde: | Sankt Michael in |
-
-| Obersteiermark |
+| Gemeinde: | Sankt Michael in Obersteiermark |
 
 | Katastralgemeinde: | Liesingthal (60331) |
 
@@ -238,21 +236,15 @@
 
 | ALTLAST ST16: Schwellenimprägnierung Stainach |
 
-| Bezirk: | Liezen |
-
-| Gemeinde: | Stainach |
-
-| Katastralgemeinde: | Stainach (67315) |
-
-| Grundstücksnummern: | 289/4, 306/1, 320, 321/2, 638/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Liezen Stainach Stainach (67315) 306/1, 306/2, 307/2, 320, 638/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.4.1996 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST ST17: Frachtenbahnhof Mürzzuschlag |
 
@@ -433,3 +425,27 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.5.2013 |
+
+| ALTLAST ST29: Deponie Schwarzl |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Umgebung Unterpremstätten Unterpremstätten (63288) 237, 238, 239, 241, 244/1 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.1.2014 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
+
+| ALTLAST ST30: Lederfabrik Schmidt |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leibnitz Leibnitz Leibnitz (66138) 138 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.1.2014 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |

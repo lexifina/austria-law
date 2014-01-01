@@ -1,6 +1,6 @@
 ### Anhang 3
 
-## Niederösterreich
+| Niederösterreich |
 
 | ALTLAST N1: Fischer-Deponie |
 
@@ -50,7 +50,7 @@
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1144/20 wurde gestrichen, die Grundstücksnummer 1103/7 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1144/20 wurde gestrichen, die Grundstücksnummer 1103/7 wurde ergänzt. |
 
 | ALTLAST N4: Grünabfalldeponie |
 
@@ -64,7 +64,7 @@
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1105/4 wurde gestrichen, die Grundstücksnummer 1145/1 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1105/4 wurde gestrichen, die Grundstücksnummer 1145/1 wurde ergänzt. |
 
 | ALTLAST N5: Gemeindedeponie Aderklaa |
 
@@ -132,7 +132,7 @@
 
 | Datum der Prioritätenklassifizierung: | 22.12.2003 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1105/4 wurde gestrichen, die Grundstücksnummer 1145/1 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1105/4 wurde gestrichen, die Grundstücksnummer 1145/1 wurde ergänzt. |
 
 | ALTLAST N9: Mülldeponie Helene Berger |
 
@@ -194,7 +194,7 @@
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-*) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2781/1, 2819/1, 2844/1, 2905/1, 2921/2. 2935/1, 2944/1 und 2944/2 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2781/1, 2819/1, 2844/1, 2905/1, 2921/2. 2935/1, 2944/1 und 2944/2 wurden gestrichen. |
 
 | ALTLAST N13: Gipsdeponie Jungbunzlauer |
 
@@ -314,7 +314,7 @@
 
 | Datum der Prioritätenklassifizierung: | 2.2.2000 |
 
-*) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .310, .785, 878/3 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .310, .785, 878/3 wurden gestrichen. |
 
 | ALTLAST N21: VOEST-Schredderanlage Laxenburg |
 
@@ -358,7 +358,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 458, 1919, 1924/3 wurden gestrichen, die Grundstücksnummer 2304 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 458, 1919, 1924/3 wurden gestrichen, die Grundstücksnummer 2304 wurde ergänzt. |
 
 | ALTLAST N24: Paukner |
 
@@ -446,17 +446,15 @@
 
 | ALTLAST N29: MKE Heidenreichstein |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Gmünd Heidenreichstein Heidenreichstein (7111) 299/6, 302/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmünd Heidenreichstein Heidenreichstein (7111) 299/6, 302/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 23.11.1998 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 19.2.1999 |
-
-*) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 300/1, 300/3, 300/4 wurden durch die Grundstücksnummer 302/1 ersetzt.
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST N30: Deponie Glasfabrik Moosbrunn |
 
@@ -488,7 +486,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 93/1 wurde gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 93/1 wurde gestrichen. |
 
 | ALTLAST N32: Deponie Ortmann |
 
@@ -520,7 +518,7 @@
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
-*) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 533/78, 533/79 und 915/1 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 533/78, 533/79 und 915/1 wurden ergänzt. |
 
 | ALTLAST N34: Neunkirchner Schraubenwerke |
 
@@ -534,7 +532,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .288/22 wurde gestrichen, die Grundstücksnummern .288/30, .444, 1367, 1368/1, 1636, 1638/2, 1638/3, 1638/4, 1638/5, 1639, 1640, 1641/1, 1641/2, 1641/3, 1642, 1643 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .288/22 wurde gestrichen, die Grundstücksnummern .288/30, .444, 1367, 1368/1, 1636, 1638/2, 1638/3, 1638/4, 1638/5, 1639, 1640, 1641/1, 1641/2, 1641/3, 1642, 1643 wurden ergänzt. |
 
 | ALTLAST N35: Glanzstoff - Deponie Nord |
 
@@ -1161,3 +1159,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.5.2013 |
+
+| ALTLAST N74: Glanzstoff Austria – Teilbereich Spinnerei |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | St. Pölten St. Pölten St. Pölten (19544) .845 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.1.2014 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |

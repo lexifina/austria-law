@@ -1,6 +1,6 @@
 ### Anhang 2
 
-## Kärnten
+| Kärnten |
 
 | ALTLAST K1: Deponie St. Veit an der Glan |
 
@@ -14,7 +14,7 @@
 
 | Datum der Prioritätenklassifizierung: | 22.3.1999 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1080/1, 1214, 1215, 1219, 1220, 1223, 1224, 1225, 1226, 1227 und 1228 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1080/1, 1214, 1215, 1219, 1220, 1223, 1224, 1225, 1226, 1227 und 1228 wurden gestrichen. |
 
 | ALTLAST K2: Hörtendorf |
 
@@ -84,27 +84,17 @@
 
 | ALTLAST K6: BBU Blei- und Zinkhütte Arnoldstein |
 
-| Bezirk: | Villach Land |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Villach Land Arnoldstein Arnoldstein (75402) 264/5, 771/1, 771/2, 775/2, 777, 785/2, 808/1, 808/3, 809, 815/4, 817/3, 817/4, 841, 963/1, 1051/2, 1053/1, 1053/3, 1053/4, 1053/5, 1056/1, 1056/3, 1056/4, 1056/5, 1056/6, 1056/8, 1057/1, 1057/16, 1057/17, 1057/18, 1057/19, 1057/20, 1057/21, 1057/22, 1057/23, 1057/24, 1057/25, 1057/26, 1057/27, 1057/28, 1057/29, 1057/30, 1057/31, 1057/32, 1057/33, 1057/34, 1057/35, 1057/36, 1057/37, 1057/38, 1057/39, 1057/40, 1057/42, 1057/43, 1057/44, 1057/45, 1057/46, 1057/47, 1057/48, 1057/49, 1057/50, 1057/51, 1057/52, 1057/53, 1057/54, 1057/57, 1057/58, 1057/59, 1057/60, 1057/62, 1057/63, 1057/64, 1057/65, 1057/66, 1057/67, 1057/68, 1060/1, 1060/2, 1060/3, 1060/4, 1060/5, 1060/6, 1061, 1062/4, 1063/2, 1064, 1205/8, 1213/3, 1223/1, 1223/2, 1223/5, 1223/14, 1227/2, 1228, 1234/1, 1234/6, 1234/7, 1234/8, 1234/9, 1234/10, 1234/11, 1234/12, 1234/13, 1234/14, 1234/15, 1234/16, 1234/17, 1234/18, 1234/19, 1234/20, 1234/21, 1234/22, 1250/1, 1250/2 |
 
-| Gemeinde: | Arnoldstein |
-
-| Katastralgemeinde: | Arnoldstein (75402) |
-
-| Grundstücksnummern: | 131, .159, 264/5, .346, 771, 777, 787/3, 808, 809, 811/2, 815/1, 815/4, 817/3, 817/4, 818/2, 836, 840/1, 840/2, 1051/2, 1053/1, 1053/2, 1056/1, 1056/3, 1057/1, 1057/16, 1057/17, 1057/18, 1057/19, 1057/20, 1057/21, 1057/22, 1057/23, 1057/24, 1057/25, 1057/26, 1057/27, 1057/28, 1057/29, 1057/30, 1057/31, 1057/32, 057/33, 1057/34, 1057/35, 1057/36, 1057/37, 1057/38, 1057/39, 1057/40, 1057/41, 1057/42, 1057/43, 1057/44, 1057/45, 1057/46, 1057/47, 1057/48, 1057/49, 1057/50, 1057/51, 1057/52, 1057/53, 1057/54, 1057/55, 1057/56, 1057/57, 1057/58, 1060, 1061, 1062/4, 1062/5, 1063/2, 1064, 1205/2, 1221/3, 1223/1, 1223/2, 1223/5, 1223/14, 1227/2, 1228, 1234/1, 1234/6, 1234/7, 1234/8, 1234/9, 1234/10, 1234/11, 1234/12, 1250 |
-
-| Gemeinde: | Hohenthurn |
-
-| Katastralgemeinde: | Hohenthurn (75419) |
-
-| Grundstücksnummern: | 1608/10, 1613/2, 1618 |
+| Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hohenthurn Hohenthurn (75419) 1608/1, 1608/10, 1613/2, 1618 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 4.8.1993 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 10.5.1994 |
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST K7: Deponie Roßwiese |
 
@@ -118,9 +108,7 @@
 
 | Datum der Prioritätenklassifizierung: | 23.8.1996 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 59 wurde gestrichen, die Grundstücksnummer 59/4 wurde ergänzt.
-
-**) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Althofen (74001) und die Grundstücksnummer 812 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 59 wurde gestrichen, die Grundstücksnummer 59/4 wurde ergänzt. **) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Althofen (74001) und die Grundstücksnummer 812 wurden ergänzt. |
 
 | ALTLAST K8: ÖMV Tanklager St. Peterstraße |
 
@@ -134,7 +122,7 @@
 
 | Datum der Prioritätenklassifizierung: | 7.11.2000 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1207 wurde gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1207 wurde gestrichen. |
 
 | ALTLAST K9: Deponie Orterlache |
 
@@ -238,9 +226,7 @@
 
 | Datum der Prioritätenklassifizierung: | 14.12.2001 |
 
-*) Mit der Verordnung BGBl. II Nr. 113/2011 wurde die Katastralgemeinde aktualisiert. Die Katastralgemeinde Glanegg (72309) wurde durch die Katastralgemeinde Maria Feicht (72320) ersetzt.
-
-**) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .202 und 254/7 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 113/2011 wurde die Katastralgemeinde aktualisiert. Die Katastralgemeinde Glanegg (72309) wurde durch die Katastralgemeinde Maria Feicht (72320) ersetzt. **) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .202 und 254/7 wurden ergänzt. |
 
 | ALTLAST K15: BBU Schlackendeponie neu |
 
@@ -308,7 +294,7 @@
 
 | Datum der Prioritätenklassifizierung: | 16.10.2000 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 51 und 52 wurden gestrichen, die Grundstücksnummer 838/1 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 51 und 52 wurden gestrichen, die Grundstücksnummer 838/1 wurde ergänzt. |
 
 | ALTLAST K19: ELAN Tanklager Raiffeisenstraße |
 
@@ -366,9 +352,7 @@
 
 | ALTLAST K22: Lederfabrik Neuner |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Klagenfurt Klagenfurt (72127) 365/3, 366/5, 366/6, 366/9, 370/1, 370/3, 370/4, 383/3, 383/8, 383/9, 383/10, 383/11, 383/12, 819, 820, .1795, .2608, .2609, .2610, .2611 |
-
-| Katastralgemeinde**): Grundstücksnummern**): | Welzenegg (72198) 462/5, 513/16 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Klagenfurt Klagenfurt (72127) 383/3, .1795 |
 
 | Art der Altlast: | Altstandort |
 
@@ -378,9 +362,7 @@
 
 | Datum der Prioritätenklassifizierung: | 14.4.2003 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 366/7 und 462/5 wurden gestrichen, die Grundstücksnummern 819, 820 und .2611 wurden ergänzt.
-
-**) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Welzenegg (72198) und die Grundstücksnummern 462/5 und 513/16 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 438/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Grundstücksnummern 365/3, 366/5, 366/6, 366/9, 370/1, 370/3, 370/4, 383/8, 383/9, 383/10, 383/11, 383/12, 819, 820, .2608, .2609, .2610 und .2611 in der Katstralgemeinde Klagenfurt (72127) wurden gestrichen. Die Katastralgemeinde Welzenegg (72198) wurde samt den Grundstücksnummern 462/5 und 513/16 gestrichen. |
 
 | ALTLAST K23: Pale |
 
@@ -412,7 +394,7 @@
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .827 und .1208 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .827 und .1208 wurden ergänzt. |
 
 | ALTLAST K25: Deponie Tschinowitsch |
 
@@ -481,3 +463,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| ALTLAST K30: Deponie Kautscheleweg – Mageregger Straße |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt Klagenfurt Ehrenthal (72106) 389/2, 392/1, 392/3, 416/2 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.1.2014 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |

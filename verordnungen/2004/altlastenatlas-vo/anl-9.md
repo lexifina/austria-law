@@ -1,20 +1,18 @@
 ### Anhang 9
 
-## Wien
+| Wien |
 
 | ALTLAST W1: EBS-BP-TKV |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Simmering Wien, Simmering Kaiserebersdorf (01103) 360/5, 360/8, 368/1, 368/11, 368/14, 369/10, 396/8, 396/36 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Simmering Wien, Simmering Kaiserebersdorf (01103) 360/5, 360/8, 368/1, 368/11, 368/14, 369/10 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 6.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.7.1990 |
-
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Albern (1109) und die Grundstücksnummern 360/1, 366/3, 368/2, 1735/7, 1735/28 wurden gestrichen, die Katastralgemeinde Kaiserebersdorf (01103) und die Grundstücksnummern 360/5, 360/8, 368/14, 396/8, 396/36 wurden ergänzt.
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST W2: Hasswellgasse |
 
@@ -90,7 +88,7 @@
 
 | Datum der Prioritätenklassifizierung: | 5.7.1990 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 84, 88, 89, 90/1, 90/2, 92, 93, 1428/1, 1428/2, 1428/4, 1428/5 wurden gestrichen, die Grundstücksnummern 1428/9, 1428/10, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/36, 1461/37, 1542/1, 1595, 1598 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 84, 88, 89, 90/1, 90/2, 92, 93, 1428/1, 1428/2, 1428/4, 1428/5 wurden gestrichen, die Grundstücksnummern 1428/9, 1428/10, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/36, 1461/37, 1542/1, 1595, 1598 wurden ergänzt. |
 
 | ALTLAST W8: Siebenhirten |
 
@@ -118,7 +116,7 @@
 
 | Datum der Prioritätenklassifizierung: | 5.7.1990 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 574/1, 575/2, 575/3, 575/4, 575/5, 575/7, 575/8, 575/9, 579/1, 579/5, 579/7, 579/8, 584/2, 618/2, 618/10, 618/11, 618/29, 618/31, 618/33, 618/34, 618/35, 618/39, 618/43, 618/44, 618/48, 618/49, 618/50, 618/51, 618/52, 618/56, 624/18, 624/25, 624/26, 627/7, 627/13, 627/20, 641, 642, 643/10, 643/11, 643/13, 646, 1741/1, 1741/20, 1741/22 wurden gestrichen, die Grundstücksnummern 624/30, 627/32, 627/33, 627/42, 627/43, 627/49, 627/51, 627/55, 627/57, 627/75, 627/89, 627/90, 627/91, 627/92, 627/93, 627/108, 634/6, 634/7, 634/8, 648/21, 648/22, 1701/7 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 574/1, 575/2, 575/3, 575/4, 575/5, 575/7, 575/8, 575/9, 579/1, 579/5, 579/7, 579/8, 584/2, 618/2, 618/10, 618/11, 618/29, 618/31, 618/33, 618/34, 618/35, 618/39, 618/43, 618/44, 618/48, 618/49, 618/50, 618/51, 618/52, 618/56, 624/18, 624/25, 624/26, 627/7, 627/13, 627/20, 641, 642, 643/10, 643/11, 643/13, 646, 1741/1, 1741/20, 1741/22 wurden gestrichen, die Grundstücksnummern 624/30, 627/32, 627/33, 627/42, 627/43, 627/49, 627/51, 627/55, 627/57, 627/75, 627/89, 627/90, 627/91, 627/92, 627/93, 627/108, 634/6, 634/7, 634/8, 648/21, 648/22, 1701/7 wurden ergänzt. |
 
 | ALTLAST W10: WIG 64 (Donaupark - Bruckhaufen) |
 
@@ -134,11 +132,7 @@
 
 | Datum der Prioritätenklassifizierung: | 5.7.1990 |
 
-*) Mit der Verordnung BGBl. II Nr. 113/2011 wurde die Katastralgemeinde aktualisiert. Die Katastralgemeinde Floridsdorf (01605) wurde durch die Katastralgemeinde Donaufeld (01603) ersetzt.
-
-**) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1760/15, 1760/23, 1768/1, 1835/2, 1900/3, 1924/2, 1949/1, 2011, 2021, 2028/1, 2051/1, 2065, 2091, 2100, 2108/1, 2132/2, 2136/2, 2141, 2151, 2153, 2155, 2156/1, 2156/2, 2168, 2169/1, 2169/2, 2190/10, 2190/22, 2190/23, 2190/24, 2190/27, 2190/7, 2190/8, 2190/9, 2205, 2214, 2226, 2237/2, 2238/2, 2239, 2245/1, 2248/1, 2248/2, 2254/1, 2254/2, 2257/2, 2259, 2261/1, 2265, 2272/2, 2276/2, 2276/4, 2287, 2288, 2289, 2290, 2293, 2310, 2316, 2326, 2328, 2344, 2347, 2348, 2355, 2370 wurden gestrichen, die Grundstücksnummern 1744/3, 1744/4, 1744/5, 1745/3, 1913/4, 1935/4, 2011/1, 2011/2, 2021/1, 2021/2, 2033/1, 2065/1, 2065/2, 2091/1, 2091/2, 2100/1, 2100/2, 2141/1, 2141/2, 2151/1, 2151/2, 2153/1, 2153/2, 2155/1, 2155/2, 2161/1, 2168/1, 2168/2, 2176/4, 2190/86, 2205/1, 2205/2, 2214/1, 2214/2, 2226/1, 2226/2, 2231, 2235/3, 2237/3, 2238/3, 2239/1, 2239/2, 2259/1, 2259/2, 2265/1, 2265/2, 2272/3, 2272/4, 2276/5, 2276/6, 2276/7, 2288/1, 2288/2, 2290/1, 2290/2, 2370/2, 2380/1, 2380/2, 2381, 2382, 2383, 2384, 2385 wurden ergänzt.
-
-***) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1193, 2189/2, 2467, 2467/1, 2467/6, 2473/14, 2473/15, 2473/7, 2478/1, 2478/11, 2478/12, 2478/13, 2478/15, 2478/16, 2478/18, 2478/19, 2478/2, 2478/20, 2478/21, 2478/22, 2478/23, 2478/24, 2478/25, 2478/3, 2478/7, 2478/8, 2479/6, 2495/1, 2495/11, 2495/13, 2495/17, 2495/19, 2495/2, 2495/20, 2495/23, 2495/24, 2495/25, 2495/28, 2495/30, 2495/31, 2495/32, 2495/34, 2495/35, 2495/36, 2495/38, 2495/39, 2495/40, 2495/41, 2495/42, 2495/43, 2495/44, 2495/45, 2495/46, 2495/47, 2495/49, 2495/5, 2495/50, 2495/51, 2495/52, 2495/53, 2495/54, 2495/55, 2495/56, 2495/57, 2495/58, 2495/59, 2495/60, 2495/61, 2495/8, 2500/1, 2500/13, 2500/14, 2500/15, 2500/2, 2500/4, 2500/5, 2500/6, 2500/8, 2501, 2506/1, 2518/1, 2518/2, 2525/1, 2525/2, 2525/3, 2525/4, 2525/5, 2525/6, 2526, 2530, 2530/1, 2531, 2537, 2574, 4099/4, 4099/5, 4099/6, 4099/7, 4111/13, 4112/11, 4112/5, 4113/2, 4114, 4115, 4288, 4290, 4291, 4292, 4314, 4317 wurden gestrichen, die Grundstücksnummern 2189/3, 2474/20, 2474/21, 2474/22, 2474/23, 2474/24, 2474/27, 2474/30, 2474/31, 2474/32, 2474/33, 2474/34, 2474/35, 2474/36, 2474/37, 2474/38, 2474/39, 2474/40, 2474/41, 2474/42, 2474/43, 2478/26, 2478/28, 2509/3, 2509/4, 2509/5, 2526/1, 2526/2, 2530/8, 2531/1, 2537/1, 2537/2, 2537/3, 2540, 2541/3, 2541/4, 2574/4, 2574/5, 2574/6, 4098/7, 4111/17, 4114/1, 4114/2, 4115/1, 4277/103, 4277/104, 4277/105, 4277/106, 4277/107, 4277/113, 4277/114, 4277/115, 4277/116, 4277/117, 4277/118, 4277/119, 4277/120, 4277/121, 4277/123, 4277/127, 4277/128, 4277/31, 4277/32, 4277/35, 4277/38, 4277/39, 4277/40, 4277/41, 4277/42, 4277/44, 4277/45, 4277/46, 4277/47, 4277/48, 4277/49, 4277/50, 4277/51, 4277/52, 4277/53, 4277/55, 4277/56, 4277/57, 4277/58, 4277/59, 4277/60, 4277/61, 4277/63, 4277/66, 4277/67, 4277/68, 4277/70, 4317/2, 4319 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 113/2011 wurde die Katastralgemeinde aktualisiert. Die Katastralgemeinde Floridsdorf (01605) wurde durch die Katastralgemeinde Donaufeld (01603) ersetzt. **) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1760/15, 1760/23, 1768/1, 1835/2, 1900/3, 1924/2, 1949/1, 2011, 2021, 2028/1, 2051/1, 2065, 2091, 2100, 2108/1, 2132/2, 2136/2, 2141, 2151, 2153, 2155, 2156/1, 2156/2, 2168, 2169/1, 2169/2, 2190/10, 2190/22, 2190/23, 2190/24, 2190/27, 2190/7, 2190/8, 2190/9, 2205, 2214, 2226, 2237/2, 2238/2, 2239, 2245/1, 2248/1, 2248/2, 2254/1, 2254/2, 2257/2, 2259, 2261/1, 2265, 2272/2, 2276/2, 2276/4, 2287, 2288, 2289, 2290, 2293, 2310, 2316, 2326, 2328, 2344, 2347, 2348, 2355, 2370 wurden gestrichen, die Grundstücksnummern 1744/3, 1744/4, 1744/5, 1745/3, 1913/4, 1935/4, 2011/1, 2011/2, 2021/1, 2021/2, 2033/1, 2065/1, 2065/2, 2091/1, 2091/2, 2100/1, 2100/2, 2141/1, 2141/2, 2151/1, 2151/2, 2153/1, 2153/2, 2155/1, 2155/2, 2161/1, 2168/1, 2168/2, 2176/4, 2190/86, 2205/1, 2205/2, 2214/1, 2214/2, 2226/1, 2226/2, 2231, 2235/3, 2237/3, 2238/3, 2239/1, 2239/2, 2259/1, 2259/2, 2265/1, 2265/2, 2272/3, 2272/4, 2276/5, 2276/6, 2276/7, 2288/1, 2288/2, 2290/1, 2290/2, 2370/2, 2380/1, 2380/2, 2381, 2382, 2383, 2384, 2385 wurden ergänzt. ***) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1193, 2189/2, 2467, 2467/1, 2467/6, 2473/14, 2473/15, 2473/7, 2478/1, 2478/11, 2478/12, 2478/13, 2478/15, 2478/16, 2478/18, 2478/19, 2478/2, 2478/20, 2478/21, 2478/22, 2478/23, 2478/24, 2478/25, 2478/3, 2478/7, 2478/8, 2479/6, 2495/1, 2495/11, 2495/13, 2495/17, 2495/19, 2495/2, 2495/20, 2495/23, 2495/24, 2495/25, 2495/28, 2495/30, 2495/31, 2495/32, 2495/34, 2495/35, 2495/36, 2495/38, 2495/39, 2495/40, 2495/41, 2495/42, 2495/43, 2495/44, 2495/45, 2495/46, 2495/47, 2495/49, 2495/5, 2495/50, 2495/51, 2495/52, 2495/53, 2495/54, 2495/55, 2495/56, 2495/57, 2495/58, 2495/59, 2495/60, 2495/61, 2495/8, 2500/1, 2500/13, 2500/14, 2500/15, 2500/2, 2500/4, 2500/5, 2500/6, 2500/8, 2501, 2506/1, 2518/1, 2518/2, 2525/1, 2525/2, 2525/3, 2525/4, 2525/5, 2525/6, 2526, 2530, 2530/1, 2531, 2537, 2574, 4099/4, 4099/5, 4099/6, 4099/7, 4111/13, 4112/11, 4112/5, 4113/2, 4114, 4115, 4288, 4290, 4291, 4292, 4314, 4317 wurden gestrichen, die Grundstücksnummern 2189/3, 2474/20, 2474/21, 2474/22, 2474/23, 2474/24, 2474/27, 2474/30, 2474/31, 2474/32, 2474/33, 2474/34, 2474/35, 2474/36, 2474/37, 2474/38, 2474/39, 2474/40, 2474/41, 2474/42, 2474/43, 2478/26, 2478/28, 2509/3, 2509/4, 2509/5, 2526/1, 2526/2, 2530/8, 2531/1, 2537/1, 2537/2, 2537/3, 2540, 2541/3, 2541/4, 2574/4, 2574/5, 2574/6, 4098/7, 4111/17, 4114/1, 4114/2, 4115/1, 4277/103, 4277/104, 4277/105, 4277/106, 4277/107, 4277/113, 4277/114, 4277/115, 4277/116, 4277/117, 4277/118, 4277/119, 4277/120, 4277/121, 4277/123, 4277/127, 4277/128, 4277/31, 4277/32, 4277/35, 4277/38, 4277/39, 4277/40, 4277/41, 4277/42, 4277/44, 4277/45, 4277/46, 4277/47, 4277/48, 4277/49, 4277/50, 4277/51, 4277/52, 4277/53, 4277/55, 4277/56, 4277/57, 4277/58, 4277/59, 4277/60, 4277/61, 4277/63, 4277/66, 4277/67, 4277/68, 4277/70, 4317/2, 4319 wurden ergänzt. |
 
 | ALTLAST W11: Rudolf Zeller Gasse |
 
@@ -154,21 +148,21 @@
 
 | ALTLAST W12: Tanklager Lobau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Donaustadt Wien, Donaustadt Kaiserebersdorf Herrschaft (1661) 14/26, 14/40, 134/4, 137/6, 220/4, 369/6, 369/9, 369/10, 369/11, 369/14, 369/15, 369/16, 369/17, 369/18, 369/19, 369/20 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Kaiserebersdorf Herrschaft (01661) 14/26, 14/40, 134/4, 137/6, 220/4, 369/6, 369/9, 369/10, 369/11, 369/14, 369/15, 369/16, 369/17, 369/18, 369/19, 369/20, 369/21, 369/22, 369/23, 369/24, 369/25 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 6.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.7.1990 |
-
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 14/7, 14/20, 14/44, 14/46, 14/47, 368/14 wurden gestrichen, die Grundstücksnummern 369/17, 369/18, 369/19, 369/20 wurden ergänzt.
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST W13: Spitzau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Breitenlee (01652) 346, 347, 348, 349/1, 349/2, 350/1, 350/2, 351/1, 351/2, 351/3, 351/4, 352/1, 352/2, 781 Eßling (01654) 640/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Breitenlee (01652) 346, 347, 348, 349/1, 349/2, 350/1, 350/2, 351/1, 351/2, 351/3, 351/4, 352/1, 352/2, 781 |
+
+| Katastralgemeinde: Grundstücksnummern: | Eßling (01654) 640/1 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -190,7 +184,7 @@
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 5179, 5180, 5183 wurden gestrichen, die Grundstücksnummern 5179/1, 5179/5, 5180/1, 5180/2, 5180/4, 5180/5, 5180/6, 5180/11, 5180/12, 5180/15, 5180/16, 5180/17 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 5179, 5180, 5183 wurden gestrichen, die Grundstücksnummern 5179/1, 5179/5, 5180/1, 5180/2, 5180/4, 5180/5, 5180/6, 5180/11, 5180/12, 5180/15, 5180/16, 5180/17 wurden ergänzt. |
 
 | ALTLAST W15: Langes Feld |
 
@@ -204,7 +198,7 @@
 
 | Datum der Prioritätenklassifizierung: | 6.11.1992 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 3469 wurde gestrichen, die Grundstücksnummer 2449 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 3469 wurde gestrichen, die Grundstücksnummer 2449 wurde ergänzt. |
 
 | ALTLAST W16: Rembrandtin Donaufelderstraße |
 
@@ -218,9 +212,7 @@
 
 | Datum der Prioritätenklassifizierung: | 26.7.1993 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1559/2 wurde gestrichen.
-
-**) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Donaufeld (01603) und die Grundstücksnummer 1559/2 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1559/2 wurde gestrichen. **) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Donaufeld (01603) und die Grundstücksnummer 1559/2 wurden ergänzt. |
 
 | ALTLAST W17: VCF-Perstorp |
 
@@ -246,7 +238,7 @@
 
 | Datum der Prioritätenklassifizierung: | 2.2.2000 |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .1193/1, 1516/5, 1518/1, 1570, 1916/4, 1916/6, 1924, 1931/2 wurden gestrichen, die Grundstücksnummern .1193/16, .1193/17, .1193/18, .1193/19, .1193/20, .1193/21, .1193/22, .1193/23, .1193/24, .1193/27, .1193/29, .1193/30, .1193/34, .1193/35, .1193/37, .1193/38, .1193/39, .1193/40, .1193/41, .1193/42, .1193/43, .1193/44 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .1193/1, 1516/5, 1518/1, 1570, 1916/4, 1916/6, 1924, 1931/2 wurden gestrichen, die Grundstücksnummern .1193/16, .1193/17, .1193/18, .1193/19, .1193/20, .1193/21, .1193/22, .1193/23, .1193/24, .1193/27, .1193/29, .1193/30, .1193/34, .1193/35, .1193/37, .1193/38, .1193/39, .1193/40, .1193/41, .1193/42, .1193/43, .1193/44 wurden ergänzt. |
 
 | ALTLAST W19: Fahrversuchsanlage Arsenal |
 
@@ -262,17 +254,15 @@
 
 | ALTLAST W20: Gaswerk Leopoldau |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Floridsdorf Wien, Floridsdorf Leopoldau (1613) 1643/1, 1643/2, 1643/3, 1643/4, 1643/5, 1643/6, 1643/7, 1643/8, 1643/9, 1643/10, 1643/11, 1643/12, 1643/18, 1643/22, 1643/24, 1643/25, 1643/26, 1643/27, 1643/28, 1643/29, 1643/30, 1643/31, 1643/32, 1643/33, 1809, 1810/2, 1812 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Floridsdorf Wien, Floridsdorf Leopoldau (01613) 1643/1, 1643/2, 1643/3, 1643/4, 1643/5, 1643/6, 1643/7, 1643/8, 1643/9, 1643/10, 1643/11, 1643/12, 1643/18, 1643/22, 1643/24, 1643/25, 1643/26, 1643/27, 1643/28, 1643/29, 1643/30, 1643/31, 1643/32, 1643/33, 1809, 1810/2, 1812 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 19.10.2000 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 22.3.2002 |
-
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1643/24, 1643/25, 1643/26, 1643/27, 1643/28, 1643/29, 1643/30, 1643/31, 1643/32, 1643/33 wurden ergänzt.
+| Datum der Prioritätenklassifizierung: | 1.1.2014 |
 
 | ALTLAST W21: Teerag-Asdag-Simmering |
 
@@ -298,7 +288,7 @@
 
 | Datum der Prioritätenklassifizierung: | - |
 
-*) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 423/4, 423/5, 423/6 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 423/4, 423/5, 423/6 wurden gestrichen. |
 
 | ALTLAST W23: Borfabrik Gotramgasse – Teilbereich Ost |
 
