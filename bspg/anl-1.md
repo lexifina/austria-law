@@ -142,9 +142,13 @@ darunter:
 
 - 9. Nachrangige Verbindlichkeiten
 
-- 10. Ergänzungskapital
+- 10. Ergänzungskapital gemäß Teil 2 Titel II Kapitel 4 der Verordnung (EU) Nr. 575/2013
 
-- 11. Partizipationskapital
+- 10a. Zusätzliches Kernkapital gemäß Teil 2 Titel II Kapitel 3 der Verordnung (EU) Nr. 575/2013
+
+- 10b. Pflichtwandelschuldverschreibungen gemäß § 26 BWG
+
+- 11. Instrumente ohne Stimmrecht gemäß § 26a BWG
 
 - 12. Gezeichnetes Kapital
 
@@ -162,7 +166,7 @@ darunter:
 
   - c) andere Rücklagen
 
-- 15. Haftrücklage gemäß § 23 Abs. 6 BWG
+- 15. Haftrücklage gemäß § 57 Abs. 5 BWG
 
 - 16. unversteuerte Rücklagen
 
@@ -194,12 +198,8 @@ darunter:
 
 Verbindlichkeiten aus Pensionsgeschäften
 
-- 3. Anrechenbare Eigenmittel gemäß § 23 Abs. 14 BWG darunter:
+- 3. Anrechenbare Eigenmittel gemäß Teil 2 der Verordnung (EU) Nr. 575/2013, darunter Ergänzungskapital gemäß Teil 2 Titel II Kapitel 4 der Verordnung (EU) Nr. 575/2013
 
-Eigenmittel gemäß § 23 Abs. 14 Z 7 BWG
-
-- 4. Erforderliche Eigenmittel gemäß § 22 Abs. 1 BWG darunter:
-
-erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4 BWG
+- 4. Eigenmittelanforderungen gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 darunter: Eigenmittelanforderungen gemäß Art. 92 Abs. 1 lit. a bis c der Verordnung (EU) Nr. 575/2013
 
 - 5. Auslandspassiva
