@@ -1,33 +1,25 @@
-Anlage
+### Anlage
 
-Tarif
+## Tarif
 
-Behörde Pauschalbetrag für jede
+| Behörde | Pauschalbetrag für jede angefangene halbe Stunde und für jedes teilnehmende Amtsorgan in Euro |
 
-angefangene halbe Stunde
+| Bundesministerium | 13,80 |
 
-und für jedes teilnehmende
+| Landesschulrat | 9,40 |
 
-Amtsorgan in Euro
+| Bezirksschulrat | 5,40 |
 
-____________________________________________________________________
+| Militärkommando | 9,40 |
 
-Bundesministerium 13,80
+| Postbüro | 9,40 |
 
-Landesschulrat 9,40
+| Fernmeldebüro | 9,40 |
 
-Bezirksschulrat 5,40
+| Büro für Funkanlagen und Telekommunikationsendeinrichtungen | 9,40 |
 
-Militärkommando 9,40
+| Landespolizeidirektion |
 
-Postbüro 9,40
+| soweit diese im Gebiet einer Gemeinde, für das sie zugleich Sicherheitsbehörde erster Instanz ist, in erster Instanz sachlich zuständig ist | 8,70 |
 
-Fernmeldebüro 9,40
-
-Büro für Funkanlagen und
-
-Telekommunikationsendeinrichtungen 9,40
-
-Sicherheitsdirektion 10,90
-
-Bundespolizeidirektion 8,70
+| im Übrigen | 10,90 |
