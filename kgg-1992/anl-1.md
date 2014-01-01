@@ -4,7 +4,7 @@
 
 ## KONSULARGEBÜHRENTARIF UND BESTIMMTE AUSLAGENERSÄTZE
 
-### Bezeichnung der gebührenpflichtigen Amtshandlungen und damit verbundener bestimmter Auslagenersätze
+## Bezeichnung der gebührenpflichtigen Amtshandlungen und damit verbundener bestimmter Auslagenersätze
 
 TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
@@ -22,13 +22,13 @@ TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
 TARIFPOST 1a Aufenthaltstitel
 
-  - (1) Anbringen zur Erlangung eines Aufenthaltstitels …………………………..80 Euro
+  - (1) Anbringen zur Erlangung eines Aufenthaltstitels 80 Euro
 
-  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für einen Minderjährigen.....50 Euro
+  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für einen Minderjährigen 50 Euro
 
   - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs. 1 und 2 entrichtete Gebühr als Gebühr gemäß § 14 Tarifpost 6 Abs. 3 lit. a Gebührengesetz 1957, BGBl. Nr. 267, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009.
 
-  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) ….…………...…………………………………..……………20 Euro
+  - (4) Abnahme der gesamten erkennungsdienstlichen Daten bei Antragstellung, die zur Herstellung eines Aufenthaltstitels erforderlich sind (§ 19 Abs. 4 Niederlassungs- und Aufenthaltsgesetz 2005, BGBl. I Nr. 100, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2009) 20 Euro
 
 (5) Sind weitere erkennungsdienstliche (ua. Beauftragung von DNA-Analysen) oder sonstige Maßnahmen (ua. Beauftragung von Dokumentenüberprüfungen) zur Identitätsfeststellung erforderlich, so sind die Auslagen gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
 
@@ -131,6 +131,8 @@ TARIFPOST 7 Visa
 - 9. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist, und
 
 - 10. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
+
+(4) Einbringung einer Beschwerde gegen Bescheide von Vertretungsbehörden in Visaangelegenheiten……………………………….110 Euro.
 
 TARIFPOST 8 Vidierungen
 
