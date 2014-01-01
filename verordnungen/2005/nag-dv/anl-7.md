@@ -1,3 +1,3 @@
 ### Anlage G
 
-/Dokumente/Bundesnormen/NOR40115160/image001.png
+/Dokumente/Bundesnormen/NOR40160276/image001.png
