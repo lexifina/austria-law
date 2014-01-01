@@ -6,4 +6,4 @@ Für die Formulare 1 und 9 bestehen folgende technische Spezifikationen:
 
 - 2. Der linke Papierrand und die obere Papierkante des Formulars haben eine Abschrägung aufzuweisen. Die Abschrägung ist durch Wegstanzen der linken oberen Ecke des Formulars vorzunehmen, wobei von dieser Ecke jeweils 10 mm nach rechts und nach unten gemessen werden.
 
-(Anm.: Die Formulare 1 - 9 sind als PDF dokumentiert.)
+(Anm.: Die Formulare 1 – 9 sind als PDF dokumentiert.)
