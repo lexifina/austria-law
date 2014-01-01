@@ -122,11 +122,15 @@ darunter:
 
   - d) sonstige
 
-- 6. A Fonds für allgemeine Bankrisiken
+- 6a. Fonds für allgemeine Bankrisiken
 
-- 7. Nachrangige Verbindlichkeiten
+- 7. Ergänzungskapital gemäß Teil 2 Titel I Kapitel 4 der Verordnung (EU) Nr. 575/2013
 
-- 8. Ergänzungskapital
+- 8. Zusätzliches Kernkapital gemäß Teil 2 Titel I Kapitel 3 der Verordnung (EU) Nr. 575/2013
+
+- 8a. Pflichtwandelschuldverschreibungen gemäß § 26 BWG
+
+- 8b. Instrumente ohne Stimmrecht gemäß § 26a BWG
 
 - 9. Gezeichnetes Kapital
 
@@ -144,7 +148,7 @@ darunter:
 
   - c) andere Rücklagen
 
-- 12. Haftrücklage gemäß § 23 Abs. 6 BWG
+- 12. Haftrücklage gemäß § 57 Abs. 5 BWG
 
 - 13. Bilanzgewinn/Bilanzverlust
 
@@ -188,14 +192,10 @@ Verbindlichkeiten aus Pensionsgeschäften
 
 - 3. Verbindlichkeiten aus Treuhandgeschäften
 
-- 4. Anrechenbare Eigenmittel gemäß § 23 Abs. 14 darunter:
+- 4. Anrechenbare Eigenmittel gemäß Teil 2 der Verordnung (EU) Nr. 575/2013, darunter Ergänzungskapital gemäß Teil 2 Titel I Kapitel 4 der Verordnung (EU) Nr. 575/2013
 
-Eigenmittel gemäß § 23 Abs. 14 Z 7
-
-- 5. Erforderliche Eigenmittel gemäß § 22 Abs. 1 darunter:
-
-erforderliche Eigenmittel gemäß § 22 Abs. 1 Z 1 und 4
+- 5. Eigenmittelanforderungen gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 darunter: Eigenmittelanforderungen gemäß Art. 92 Abs. 1 lit. a bis c der Verordnung (EU) Nr. 575/2013
 
 - 6. Auslandspassiva
 
-- 7. Hybrides Kapital gemäß § 24 Abs. 2 Z 5 und 6
+- 7. (Anm.: aufgehoben durch BGBl. I Nr. 184/2013)
