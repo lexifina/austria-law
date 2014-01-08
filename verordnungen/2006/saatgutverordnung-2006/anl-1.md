@@ -348,7 +348,7 @@
 
 | 2.23.3. | Kochsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 
-| 2.24. | Tomate | Lycopersicon esculentum Mill., Lycopersicon esculentum | Vm, Z, S | 0,03 | 0,01 |
+| 2.24. | Tomate | Solanum lycopersicum L. | Vm, Z, S | 0,03 | 0,01 |
 
 | 2.25. | Petersilie Hill, | Petroselinum crispum (Mill.) Nyman ex A. W. Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
 
