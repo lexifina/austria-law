@@ -64,7 +64,7 @@ Specifications (CS), JAA Leaflets bzw. LTH.
 
 Grundausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
-- a) Einsatz im Rahmen von Luftverkehrsunternehmen im Sinne des § 101 LFG :
+  - a) Einsatz im Rahmen von Luftverkehrsunternehmen im Sinne des § 101 LFG :
 
 gemäß der AOCV 2008
 
@@ -108,7 +108,7 @@ gemäß ICAO Annex 6 Part II
 
 gemäß ICAO Annex 6 Part II
 
-- c) Flüge bei Tag nach Instrumentenflugregeln:
+  - c) Flüge bei Tag nach Instrumentenflugregeln:
 
 gemäß ICAO Annex 6 Part II
 
@@ -758,7 +758,7 @@ gemäß LTH.
 
     - - für Höhenflüge gemäß ICAO Annex 6 Part II.
 
-### 7. Hänge und Paragleiter:
+### 7. Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter:
 
 ### 7.1 Hängegleiter:
 
@@ -768,7 +768,7 @@ gemäß LTH.
 
     - - ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
 
-    - - ein geeigneter Rettungsschirm,
+    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
     - - ein Kopfschutz für jeden Insassen.
 
@@ -776,23 +776,13 @@ gemäß LTH.
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) (Reserviert)
-
-  - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+keine.
 
 - 3. Ausbildung:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
-
-keine
-
-  - b) Grundschulungsflüge:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+keine.
 
 - 4. (Reserviert)
 
@@ -816,33 +806,21 @@ keine
 
     - - ein Zündschalter für den Motor,
 
-    - - ein geeigneter Rettungsschirm,
+    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
     - - ein Kopfschutz für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) (Reserviert)
-
-  - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+keine.
 
 - 3. Ausbildung:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
-
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen für den Lehrer vorhanden und betriebsbereit sein
-
-  - b) Grundschulungsflüge:
-
-Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen für den Lehrer vorhanden und betriebsbereit sein.
 
 - 4. (Reserviert)
 
@@ -862,31 +840,21 @@ Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
     - - ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
 
-    - - ein geeigneter Rettungsschirm,
+    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
     - - ein Kopfschutz für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) (Reserviert)
-
-  - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+keine.
 
 - 3. Ausbildung:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
-
-keine
-
-  - b) Grundschulungsflüge:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+keine.
 
 - 4. (Reserviert)
 
@@ -896,7 +864,7 @@ keine
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+  - - für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 7.2.2 Motorisierte Paragleiter:
 
@@ -904,37 +872,27 @@ keine
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
+    - - ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
 
-eine Kraftstoffvorratsanzeige,
+    - - eine Kraftstoffvorratsanzeige,
 
-ein Zündschalter für den Motor,
+    - - ein Zündschalter für den Motor,
 
-ein geeigneter Rettungsschirm,
+    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
-ein Kopfschutz für jeden Insassen.
+    - - ein Kopfschutz für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) (Reserviert)
-
-  - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+keine.
 
 - 3. Ausbildung:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
-
-keine
-
-  - b) Grundschulungsflüge:
-
-    - - ein Rettungsgerät oder ein Rettungsfallschirm für jede Person.
+keine.
 
 - 4. (Reserviert)
 
@@ -944,7 +902,7 @@ keine
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+  - - für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 8. Freiballone und Luftschiffe:
 
@@ -1298,17 +1256,13 @@ ein Höhenmesser oder akustischer Höhenwarner
 
 - 2. Beförderung von Personen und Sachen:
 
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
+Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - a) (Reserviert)
+  - - ein Reservefallschirm tragfähig für beide Personen
 
-  - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
+  - - ein Öffnungsautomat für den Reservefallschirm
 
-ein Reservefallschirm tragfähig für beide Personen
-
-ein Öffnungsautomat für den Reservefallschirm
-
-ein Kopfschutz für den Passagier
+  - - ein Kopfschutz für den Passagier.
 
 - 3. Ausbildung:
 
@@ -1586,4 +1540,4 @@ Für die Verwendung gemäß Z 1:
 
 ### 13. Sonderbestimmungen und Ausnahmen:
 
-Die obigen Anforderungen gelten für Luftfahrzeuge, die keiner Kategorie entsprechen, sinngemäß.
+Die obigen Anforderungen gelten für Luftfahrzeuge, die keiner Kategorie entsprechen, sinngemäß. Die zuständige Behörde kann auf Antrag in begründeten Fällen Abweichungen von den Bestimmungen der Anlage D bewilligen, wenn nachgewiesen wurde, dass keine Beeinträchtigung der Verkehrssicherheit zu erwarten ist.
