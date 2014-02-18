@@ -882,9 +882,9 @@ Verwaltung der Anteilsrechte des Bundes an den Unternehmungen im Sinne des Bunde
 
 - 15. Unbeschadet Art. 65 Abs. 1 B-VG Vertretung der Republik Österreich in den in den Z 14 genannten Angelegenheiten gegenüber ausländischen Staaten und anderen Völkerrechtssubjekten einschließlich zwischenstaatlicher Organisationen mit Ausnahme der Europäischen Union und der Europäischen Gemeinschaften, des Europarates und der OECD sowie der Vereinten Nationen einschließlich UNCTAD und ECE.
 
-- 16. Angelegenheiten der österreichischen Vertretungsbehörde bei der WTO, wobei jedoch mit dieser im Wege des Bundesministeriums für europäische und internationale Angelegenheiten zu verkehren ist.
+- 16. Angelegenheiten der österreichischen Vertretungsbehörde bei der WTO, wobei jedoch mit dieser im Wege des Bundesministeriums für Europa, Integration und Äußeres zu verkehren ist.
 
-- 17. Verkehr auch mit anderen österreichischen Vertretungsbehörden als der in Z 16 genannten im Ausland in Angelegenheiten der Z 14 im Wege des Bundesministeriums für europäische und internationale Angelegenheiten.
+- 17. Verkehr auch mit anderen österreichischen Vertretungsbehörden als der in Z 16 genannten im Ausland in Angelegenheiten der Z 14 im Wege des Bundesministeriums für Europa, Integration und Äußeres.
 
 (Anm.: Z 18 und 19 aufgehoben durch BGBl. I Nr. 17/2003)
 
