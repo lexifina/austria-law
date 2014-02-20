@@ -1,6 +1,6 @@
 ### Anlage B1
 
-## Vermögens- und Erfolgsausweis für Konzerne nach § 59 BWG
+## Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59 BWG
 
 ## konsolidiert
 

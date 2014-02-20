@@ -2,7 +2,7 @@
 
 ## Erfolgsausweis
 
-## Unkonsolidiert
+## unkonsolidiert
 
 ## gemäß § 3 Abs. 1 VERA-V
 

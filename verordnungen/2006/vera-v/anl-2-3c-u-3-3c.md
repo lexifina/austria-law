@@ -1,9 +1,9 @@
-### Anlage B3c und C3c
+### Anlage B3d und C3d
 
 ## Risikoausweis konsolidiert
 
-## Aktienpositionsrisiko
+## Länderrisiko
 
-## gemäß § 9 Abs. 1 Z 3 VERA-V
+## gemäß § 9 Abs. 1 Z 4 VERA-V
 
-(Anm.: Anlage B3c und C3c als PDF dokumentiert)
+(Anm.: Anlage B3d und C3d als PDF dokumentiert)

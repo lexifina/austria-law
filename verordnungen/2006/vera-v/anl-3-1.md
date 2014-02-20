@@ -1,8 +1,8 @@
 ### Anlage C1
 
-## Vermögens- und Erfolgsausweis für Konzerne nach § 59a BWG
+## Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59a BWG
 
-## IFRS/FINREP
+## (IFRS/FINREP)
 
 ## gemäß § 7 Abs. 1 VERA-V
 
