@@ -40,7 +40,7 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
 
   - p) die Gesellschaften ungarischen Rechts mit der Bezeichnung „közkereseti társaság“, ‚“betéti társaság“, „közös vállalat“, „korlátolt felelősségű társaság“, „részvénytársaság“, „egyesülés“, „közhasznú társaság“, „szövetkezet“;
 
-  - q) die Gesellschaften maltesischen Rechts mit der Bezeichnung „Kumpaniji ta Responsabilita“‚ “Limitata“, „Soċjetajiet en commandite li l-kapital tagħhom maqsum f“azzjonijiet“;
+  - q) die Gesellschaften maltesischen Rechts mit der Bezeichnung „Kumpaniji ta Responsabilita“‚ „Limitata“, „Soċjetajiet en commandite li l-kapital tagħhom maqsum f“azzjonijiet“;
 
   - r) die Gesellschaften niederländischen Rechts mit der Bezeichnung „naamloze vennnootschap“, „besloten vennootschap met beperkte aansprakelijkheid“, „open commanditaire vennootschap“, „coöperatie“, „onderlinge waarborgmaatschappij“, „fonds voor gemene rekening“, „vereniging op coöperatieve grondslag“ und „vereniging welke op onderlinge grondslag als verzekeraar of kredietinstelling optreedt“ sowie andere nach niederländischem Recht gegründete Gesellschaften, die der niederländischen Körperschaftsteuer unterliegen;
 
@@ -48,7 +48,7 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
 
   - t) die Gesellschaften polnischen Rechts mit der Bezeichnung „spółka akcyjna“, „spółka z ograniczoną odpowiedzialnością“;
 
-  - u) die nach portugiesischem Recht gegründeten Handelsgesellschaften und zivilrechtlichen Handelsgesellschaften sowie andere nach portugiesischem Recht gegründete juristische Personen, die Industrie- oder Handelsunternehmen sind;
+  - u) die nach portugiesischem Recht gegründeten „Handelsgesellschaften“ und zivilrechtlichen Handelsgesellschaften sowie andere nach portugiesischem Recht gegründete juristische Personen, die Industrie- oder Handelsunternehmen sind;
 
   - v) die Gesellschaften slowenischen Rechts mit der Bezeichnung „delniška družba“, „komanditna družba“, „družba z omejeno odgovornostjo“;
 
@@ -63,6 +63,8 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
   - aa) Gesellschaften bulgarischen Rechts mit der Bezeichnung „събирателнот дрүҗество“, „қомандитното дрүҗество“, дрүҗеството с ограничена отговорност“, „акционерното дрүҗество“ „қомандитното дрүҗество с акции“, кооперации“, „кооперативни съюзи“, „държавни предприятия“, die nach bulgarischem Recht gegründet wurden und gewerbliche Tätigkeiten ausüben;
 
   - ab) Gesellschaften rumänischen Rechts mit der Bezeichnung „societăţi pe acţiuni“, „societăţi în comandită pe acţiuni“, „societăţi cu răspundere limitată“;
+
+  - ac) Gesellschaften kroatischen Rechts mit der Bezeichnung ‚dioničko društvo‘ oder ‚društvo s ograničenom odgovornošću‘ und andere nach kroatischem Recht gegründete Gesellschaften, die der kroatischen Gewinnsteuer unterliegen;
 
 - 2. nach dem Steuerrecht eines Mitgliedstaats der Europäischen Gemeinschaft als in diesem Staat ansässig und nicht auf Grund eines Doppelbesteuerungsabkommens mit einem dritten Staat als außerhalb der Gemeinschaft ansässig anzusehen ist und
 
@@ -120,7 +122,9 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
 
   - — корлоративен данък in Bulgarien,
 
-  - — impozit pe profit in Rumänien
+  - — impozit pe profit in Rumänien,
+
+  - — porez na dobit in Kroatien
 
 oder irgendeiner Steuer, die eine dieser Steuern ersetzt, unterliegt, ohne davon befreit zu sein.
 
@@ -129,3 +133,5 @@ Z 1 lit. a ist anzuwenden: soweit es sich um eine SE handelt, auf Umgründungen,
 Z 1 lit. c, f, l, m, n, p, q, t, v, w sind auf Umgründungen anzuwenden, wenn die zugrundeliegenden Beschlüsse nach dem 30. April 2004 zustandegekommen sind.
 
 Z 1 lit. aa und bb sind auf Umgründungen anzuwenden, wenn die zugrundliegenden Beschlüsse nach dem 31. Dezember 2006 zustandegekommen sind.
+
+Die Anlage (zu Art. I, II, III und VI) in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 ist auf Umgründungen anzuwenden, wenn die zugrundeliegenden Beschlüsse nach dem 30. Juni 2013 zustande gekommen sind.
