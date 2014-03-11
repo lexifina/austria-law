@@ -597,3 +597,39 @@
 | Medienmusik | 8 |
 
 | Instrumental(Gesangs)pädagogik | 8 |
+
+### 15. Richard Wagner Konservatorium des Herrn Mirza Kapetanovic
+
+| Hauptstudiengang | Studiendauer (in Semestern) |
+
+| Tonsatz und Komposition | 12 |
+
+| Sologesang | 12 |
+
+| Klavier | 12 |
+
+| Orgel | 12 |
+
+| Akkordeon | 12 |
+
+| Violine | 12 |
+
+| Viola | 12 |
+
+| Violoncello | 12 |
+
+| Gitarre | 12 |
+
+| Querflöte | 12 |
+
+| Blockflöte | 12 |
+
+| Fagott | 12 |
+
+| Saxophon | 12 |
+
+| Klarinette | 12 |
+
+| Tuba | 12 |
+
+| Instrumental- und Gesangspädagogik/IGP | 8 |
