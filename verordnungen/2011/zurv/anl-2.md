@@ -66,6 +66,8 @@ Die im Folgenden angeführten NACE- und PRODCOM-Codes beruhen auf ÖNACE 2003 un
 
 | 2613 | Herstellung von Hohlglas |
 
+| 2614 | Herstellung von Glasfasern und Waren daraus |
+
 | 2630 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
 
 | 2721 | Herstellung von Rohren aus Gusseisen |
@@ -322,6 +324,10 @@ Die im Folgenden angeführten NACE- und PRODCOM-Codes beruhen auf ÖNACE 2003 un
 
 | PRODCOM | Bezeichnung |
 
+| 15311230 | Mehl, Grieß, Flocken, Granulat und Pellets aus Kartoffeln, nicht zubereitet oder haltbar gemacht |
+
+| 15311250 | Verarbeitete Kartoffeln, ohne Essig zubereitet oder haltbar gemacht, gefroren |
+
 | 15331427 | Konzentrierte Tomaten |
 
 | 155120 | Milch und Rahm in fester Form |
@@ -329,6 +335,8 @@ Die im Folgenden angeführten NACE- und PRODCOM-Codes beruhen auf ÖNACE 2003 un
 | 155153 | Casein |
 
 | 155154 | Lactose und Lactosesirup |
+
+| 15515533 | Molke in Form von Pulver und Granulat oder in anderer fester Form, auch gesüßt |
 
 | 15841100 | Kakaomasse |
 
@@ -348,11 +356,13 @@ Die im Folgenden angeführten NACE- und PRODCOM-Codes beruhen auf ÖNACE 2003 un
 
 | 24621030 | Gelatine und ihre Derivate |
 
-| 261411 | Glaswaren aus Filamenten, Rovings, Glasstapelfasern |
-
 | 26821400 | Künstlicher Graphit, kolloider oder halbkolloider Graphit und Zubereitungen auf der Grundlage von Graphit |
 
+| 26821610 | Hüttenwolle, Steinwolle und ähnliche mineralische Wollen, auch miteinander gemischt, lose, in Platten oder in Rollen |
+
 | 26821620 | Geblähter Vermiculit, geblähter Ton, Schaumschlacke und ähnliche geblähte mineralische Erzeugnisse, auch miteinander gemischt |
+
+| 28401133 | Freiformschmiedestücke aus Stahl, Wellen |
 
 - 3. Auf NACE-4-Ebene auf der Grundlage der qualitativen Kriterien von Artikel 10a Abs. 17 der Richtlinie 2003/87/EG
 
@@ -365,6 +375,10 @@ Die im Folgenden angeführten NACE- und PRODCOM-Codes beruhen auf ÖNACE 2003 un
 | 2416 | Herstellung von Kunststoffen in Primärformen |
 
 | 2640 | Herstellung von Ziegeln und sonstiger Baukeramik |
+
+| 2653 | Herstellung von gebranntem Gips |
+
+| 2662 | Herstellung von Gipserzeugnissen für den Bau |
 
 | 2751 | Eisengießereien |
 

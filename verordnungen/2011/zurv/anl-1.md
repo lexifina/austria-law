@@ -4,7 +4,7 @@
 
 ## Referenzwerte
 
-### Abschnitt 1: Produkt-Referenzwerte
+## Abschnitt 1: Produkt-Referenzwerte
 
 - 1. Festlegung von Produkt-Referenzwerten und Systemgrenzen ohne Berücksichtigung der Austauschbarkeit von Brennstoffen und Strom
 
@@ -24,9 +24,9 @@
 
 | Aluminium | Nichtlegiertes flüssiges Aluminium in Rohform aus der Elektrolyse | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Produktionsstufe Elektrolyse in Zusammenhang stehen. | Ja | 1,514 |
 
-| Grauzementklinker | Grauzementklinker als insgesamt produzierte Klinkermenge | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von Grauzementklinker in Zusammenhang stehen. | Ja | 0,766 |
+| Grauzement-klinker | Grauzementklinker als insgesamt produzierte Klinkermenge | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von Grauzementklinker in Zusammenhang stehen. | Ja | 0,766 |
 
-| Weißzementklinker | Weißzementklinker für den Einsatz als Hauptbindemittel in der Formulierung von Materialien wie Fugenfüller, Fliesenkleber, Dämmmittel und Verankerungsmörtel, Industriebodenmörtel, Verputz-Fertigmischung, Reparaturmörtel und wasserdichte Beschichtungen mit einem Durchschnittsanteil von höchstens 0,4 Massen-% Fe2O3, 0,003 Massen-% Cr2O3 und 0,03 Massen-% Mn2O3 | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von Weißzementklinker in Zusammenhang stehen. | Ja | 0,987 |
+| Weißzement-klinker | Weißzementklinker für den Einsatz als Hauptbindemittel in der Formulierung von Materialien wie Fugenfüller, Fliesenkleber, Dämmmittel und Verankerungsmörtel, Industriebodenmörtel, Verputz-Fertigmischung, Reparaturmörtel und wasserdichte Beschichtungen mit einem Durchschnittsanteil von höchstens 0,4 Massen-% Fe2O3, 0,003 Massen-% Cr2O3 und 0,03 Massen-% Mn2O3 | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von Weißzementklinker in Zusammenhang stehen. | Ja | 0,987 |
 
 | Kalk | Branntkalk: Durch Brennen von Kalkstein (CaCO3) gewonnenes Calciumoxid (CaO) als Kalk in Standardreinheit mit einem Gehalt an freiem CaO von 94,5%. Kalk, der in ein und derselben Anlage hergestellt und für Reinigungsverfahren verbraucht wird, fällt nicht unter diese Produkt-Referenzwert. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von Kalk in Zusammenhang stehen. | Ja | 0,954 |
 
@@ -40,7 +40,7 @@
 
 | Flaschen und Behälter aus Farbglas | Flaschen für Nahrungsmittel und Getränke aus Farbglas mit einem Nenninhalt von 2,5 l (keine Flaschen mit einem Überzug aus Leder oder rekonstituiertem Leder, keine Babyflaschen), ausgedrückt in Tonnen verpacktes Erzeugnis | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Materialhandhabung, Schmelzen, Formen, Weiterverarbeitung, Verpackung und sonstigen Tätigkeiten in Zusammenhang stehen. | Ja | 0,306 |
 
-| Produkte aus Endlosglasfasern | Geschmolzenes Glas für die Herstellung von Produkten aus Endlosglasfasern, namentlich Kurzglasfasern (chopped strands), Fasersträngen (Rovings), Glasgarnen und Glasstapelfasern sowie Glasfasermatten (ausgedrückt in Tonnen Glasschmelze im Vorherd). Mineralwolle-produkte für Wärme- und Schalldämmung sowie Brandschutz sind nicht einbezogen. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsprozessen Schmelzen von Glas in den Schmelzöfen und Glaskonditionierung in den Vorherden in Zusammenhang stehen. Die weitere Verarbeitung der Fasern in marktfähige Produkte fällt nicht unter diese Produkt-Referenzwert. | Ja | 0,406 |
+| Produkte aus Endlosglas-fasern | Geschmolzenes Glas für die Herstellung von Produkten aus Endlosglasfasern, namentlich Kurzglasfasern (chopped strands), Fasersträngen (Rovings), Glasgarnen und Glasstapelfasern sowie Glasfasermatten (ausgedrückt in Tonnen Glasschmelze im Vorherd). Mineralwolle-produkte für Wärme- und Schalldämmung sowie Brandschutz sind nicht einbezogen. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsprozessen Schmelzen von Glas in den Schmelzöfen und Glaskonditionierung in den Vorherden in Zusammenhang stehen. Die weitere Verarbeitung der Fasern in marktfähige Produkte fällt nicht unter diese Produkt-Referenzwert. | Ja | 0,406 |
 
 | Vormauer-ziegel | Vormauerziegel mit einer Dichte von mehr als 1000 kg/m3 für Mauerwerk gemäß EN 771-1, ausgenommen Pflasterziegel, Klinker und blaugedämpfte Vormauerziegel. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsprozessen Aufbereiten und Mischen der Rohstoffe, Formen, Trocknen der Rohlinge, Brennen der Ziegel, Fertigstellung des Produkts und Abgaswäsche in Zusammenhang stehen. | Ja | 0,139 |
 
@@ -48,21 +48,21 @@
 
 | Dachziegel | Tondachziegel gemäß EN 1304:2005, ausgenommen blaugedämpfte Dachziegel und Zubehör. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsprozessen Aufbereiten und Mischen der Rohstoffe, Formen, Trocknen der Rohlinge, Brennen der Ziegel, Fertigstellung des Produkts und Abgaswäsche in Zusammenhang stehen. | Ja | 0,144 |
 
-| Sprühgetrocknetes Pulver | Sprühgetrocknetes Pulver für die Herstellung von trockengepressten Wand- und Bodenfliesen, in Tonnen erzeugtes Pulver. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von sprühgetrocknetem Pulver in Zusammenhang stehen. | Ja | 0,076 |
+| Sprüh-getrocknetes Pulver | Sprühgetrocknetes Pulver für die Herstellung von trockengepressten Wand- und Bodenfliesen, in Tonnen erzeugtes Pulver. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von sprühgetrocknetem Pulver in Zusammenhang stehen. | Ja | 0,076 |
 
-| Gips | Gips aus gebranntem Gipsstein oder Calciumsulfat (einschließlich für Bauzwecke, zum Appretieren von Geweben und Papier, für zahnärztliche Zwecke und für die Bodenmelioration) in Tonnen Stuckgips. Alphagips fällt nicht unter diese Referenzwert. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Zermahlen, Trocknen und Brennen in Zusammenhang stehen. | Nein | 0,048 |
+| Gips | Gips aus gebranntem Gipsstein oder Calciumsulfat (einschließlich für Bauzwecke, zum Appretieren von Geweben und Papier, für zahnärztliche Zwecke und für die Bodenmelioration) in Tonnen Stuckgips. Alphagips fällt nicht unter diese Referenzwert. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Zermahlen, Trocknen und Brennen in Zusammenhang stehen. | Ja (ab 2014) | 0,048 |
 
-| Getrockneter Sekundärgips | Getrockneter Sekundärgips (synthetischer Gips, der als recyceltes Nebenprodukt der Stromindustrie oder als Recyclingmaterial aus Bauabfällen und -schutt anfällt), ausgedrückt in Tonnen des Produkts. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit dem Trocknen von Sekundärgips in Zusammenhang stehen. | Nein | 0,017 |
+| Getrockneter Sekundärgips | Getrockneter Sekundärgips (synthetischer Gips, der als recyceltes Nebenprodukt der Stromindustrie oder als Recyclingmaterial aus Bauabfällen und schutt anfällt), ausgedrückt in Tonnen des Produkts. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit dem Trocknen von Sekundärgips in Zusammenhang stehen. | Ja (ab 2014) | 0,017 |
 
-| Kurzfaser-Sulfatzellstoff | Kurzfaser-Sulfatzellstoff ist ein Faserstoff, der mit dem auf dem Einsatz von Kochlauge basierenden Sulfatverfahren gewonnen wird und eine Faserlänge von 1-1,5 mm aufweist. Er wird überwiegend für Produkte verwendet, für die eine besondere Glätte und Grammatur erforderlich ist, wie Tissuepapier und Druckpapier. Die Referenzwert wird ausgedrückt als marktfähige Nettoproduktion in Adt (Air dried tonnes - luftgetrocknete Tonnen). | Einbezogen sind sämtliche Prozesse, die Teil des Zellstoffproduktionsprozesses sind (insbesondere Aufschlussanlage, Laugenrückgewinnungskessel, Zellstofftrocknung und Kalkofen sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC - precipitated calcium carbonate), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,12 |
+| Kurzfaser-Sulfatzellstoff | Kurzfaser-Sulfatzellstoff ist ein Faserstoff, der mit dem auf dem Einsatz von Kochlauge basierenden Sulfatverfahren gewonnen wird und eine Faserlänge von 1-1,5 mm aufweist. Er wird überwiegend für Produkte verwendet, für die eine besondere Glätte und Grammatur erforderlich ist, wie Tissuepapier und Druckpapier. Die Referenzwert wird ausgedrückt als marktfähige Nettoproduktion in Adt (Air dried tonnes luftgetrocknete Tonnen). | Einbezogen sind sämtliche Prozesse, die Teil des Zellstoffproduktionsprozesses sind (insbesondere Aufschlussanlage, Laugenrückgewinnungskessel, Zellstofftrocknung und Kalkofen sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC precipitated calcium carbonate), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,12 |
 
 | Langfaser-Sulfatzellstoff | Langfaser-Sulfatzellstoff ist ein Faserstoff, der mit dem auf dem Einsatz von Kochlauge basierenden Sulfatverfahren gewonnen wird und eine Faserlänge von 3-3,5 mm aufweist. Er wird überwiegend für Produkte verwendet, für die Festigkeit erforderlich ist, wie Packpapier. Der Referenzwert wird ausgedrückt als marktfähige Nettoproduktion in Adt. | Einbezogen sind sämtliche Prozesse, die Teil des Zellstoffproduktionsprozesses sind (insbesondere Aufschlussanlage, Laugenrückgewinnungskessel, Zellstofftrocknung und Kalkofen sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,06 |
 
 | Sulfitzellstoff, thermo-mechanischer und mechanischer Holzstoff | Durch ein besonderes Aufschlussverfahren, z. B. durch Kochen von Hackschnitzeln mit Bisulfitlauge unter Druck gewonnener Zellstoff (Sulfitzellstoff), ausgedrückt als marktfähige Nettoproduktion in Adt. Sulfitzellstoff kann gebleicht oder ungebleicht sein. Qualitäten von mechanischem Holzstoff: TMP (thermomechanischer Holzstoff) und Holzschliff als marktfähige Nettoproduktion in Adt. Mechanischer Holzstoff kann gebleicht oder ungebleicht sein. Nicht unter diese Gruppe fallen die kleineren Untergruppen halbchemischer Zellstoff und CTMP (chemisch-thermomechanischer Zellstoff) und Chemiezellstoff. | Einbezogen sind sämtliche Prozesse, die Teil des Zellstoffproduktionsprozesses sind (insbesondere Aufschlussanlage, Laugenrückgewinnungskessel, Zellstofftrocknung und Kalkofen sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,02 |
 
-| Faserstoff aus Altpapier | Faserstoff aus Fasern, die aus wieder aufbereitetem Papier oder Pappe (Altpapier bzw. -pappe und Ausschuss) oder anderen cellulosehaltigen Faserstoffen gewonnen wurden, ausgedrückt als marktfähige Nettoproduktion in Adt. | Einbezogen sind sämtliche Prozesse, die Teil der Zellstoffproduktion aus wieder aufbereitetem Papier sind, sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,039 |
+| Faserstoff aus Altpapier | Faserstoff aus Fasern, die aus wieder aufbereitetem Papier oder Pappe (Altpapier bzw. pappe und Ausschuss) oder anderen cellulosehaltigen Faserstoffen gewonnen wurden, ausgedrückt als marktfähige Nettoproduktion in Adt. | Einbezogen sind sämtliche Prozesse, die Teil der Zellstoffproduktion aus wieder aufbereitetem Papier sind, sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,039 |
 
-| Zeitungsdruckpapier | Besondere Papierart (in Rollen oder Bögen) für den Druck von Zeitungen, ausgedrückt als marktfähige Nettoproduktion in Adt. Das Papier wird aus Holzschliff oder mechanischem Zellstoff oder recycelten Fasern oder einer beliebigen Kombination aus beidem hergestellt. Die Grammatur liegt in der Regel zwischen 40 und 52 g/m2, kann jedoch auch 65 g/m2 erreichen. Zeitungsdruckpapier ist maschinenglatt oder leicht kalandriert, weiß oder leicht farbig und wird in Rollen für Hoch-, Offset- oder Flexodruck verwendet. | Einbezogen sind sämtliche Prozesse, die Teil der Papierherstellung sind (insbesondere Papier- oder Kartonmaschine sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK) und direkt für den Produktionsprozess verwendeter Brennstoff). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,298 |
+| Zeitungsdruck-papier | Besondere Papierart (in Rollen oder Bögen) für den Druck von Zeitungen, ausgedrückt als marktfähige Nettoproduktion in Adt. Das Papier wird aus Holzschliff oder mechanischem Zellstoff oder recycelten Fasern oder einer beliebigen Kombination aus beidem hergestellt. Die Grammatur liegt in der Regel zwischen 40 und 52 g/m2, kann jedoch auch 65 g/m2 erreichen. Zeitungsdruckpapier ist maschinenglatt oder leicht kalandriert, weiß oder leicht farbig und wird in Rollen für Hoch-, Offset- oder Flexodruck verwendet. | Einbezogen sind sämtliche Prozesse, die Teil der Papierherstellung sind (insbesondere Papier- oder Kartonmaschine sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK) und direkt für den Produktionsprozess verwendeter Brennstoff). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,298 |
 
 | Ungestrichenes Feinpapier | Ungestrichenes Feinpapier (umfasst sowohl ungestrichenes mechanisches als auch ungestrichenes holzfreies Papier), ausgedrückt als marktfähige Nettoproduktion in Adt: 1. Ungestrichenes holzfreies Papier, das für Druck- und andere Grafikzwecke geeignet ist und aus verschiedenen überwiegend aus Frischfasern bestehenden Mischungen hergestellt wird, in unterschiedlichem Maße mineralische Füllstoffe enthält und unterschiedlich nachbehandelt wird. Zu dieser Papierart gehören die meisten Büropapiere wie Geschäftsdrucksachen, Kopier-, Computer-, Brief- und Werkdruckpapier. 2. Ungestrichenes mechanisches Papier ist aus mechanischem Zellstoff hergestelltes Papier, das für Verpackungen, Grafikzwecke oder Zeitschriften verwendet wird. | Einbezogen sind sämtliche Prozesse, die Teil der Papierherstellung sind (insbesondere Papier- oder Kartonmaschine sowie angeschlossene Anlagen zur Energieumwandlung (Kessel/KWK) und direkt für den Produktionsprozess verwendeter Brennstoff). Andere Tätigkeiten am Anlagenstandort, die nicht Teil dieses Prozesses sind, wie Sägereiarbeiten, Holzverarbeitung, Erzeugung von für den Verkauf bestimmten Chemikalien, Abfallbehandlung (interne statt externer Abfallbehandlung (Trocknen, Pelletieren, Verbrennen, Einlagern in Deponie), Erzeugung von synthetischem Calciumcarbonat (PCC), Behandlung übelriechender Gase und Fernwärme sind nicht einbezogen. | Ja | 0,318 |
 
@@ -80,9 +80,9 @@
 
 | Adipinsäure | Adipinsäure, zu erfassen als Tonnen getrocknete gereinigte Adipinsäure in Speichersilos oder in Bigbags oder Säcke verpackt. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Erzeugung des Produkts, für das die Referenzwert gilt, sowie mit der Zerstörung von N2O in Zusammenhang stehen. | Ja | 2,79 |
 
-| Vinylchloridmonomer (VCM) | Vinylchlorid (Chlorethylen) | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Direktchlorierung, Oxychlorierung und Cracken von Ethylendichlorid zu VCM in Zusammenhang stehen. | Ja | 0,204 |
+| Vinylchlorid-monomer (VCM) | Vinylchlorid (Chlorethylen) | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Direktchlorierung, Oxychlorierung und Cracken von Ethylendichlorid zu VCM in Zusammenhang stehen. | Ja | 0,204 |
 
-| Phenol / Aceton | Gesamtproduktion von Phenol, Aceton und dem Nebenprodukt Alphamethylstyrol (AMS) zusammen. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von Phenol und Aceton in Zusammenhang stehen. Dazu gehören namentlich Drucklufterzeugung, Hydroperoxidierung, Cumolrückgewinnung aus der Abluft, Aufkonzentration und Spaltung, Fraktionierung und Reinigung, Teercracking, Rückgewinnung und Reinigung von Acetophenon, Rückgewinnung von AMS zur Abgabe aus der Anlage, AMS-Hydrierung zwecks Recycling innerhalb der Systemgrenzen, erste Abwasserreinigung (1. Wasserwäsche), Kühlwassererzeugung (z. B. Kühltürme), Kühlwassereinsatz (Umlaufpumpen), Fackeln und Verbrennungsanlagen (auch physisch außerhalb de Systemgrenzen gelegene) sowie Brennstoffverbrauch für Hilfstätigkeiten. | Ja | 0,266 |
+| Phenol / -Aceton | Gesamtproduktion von Phenol, Aceton und dem Nebenprodukt Alphamethylstyrol (AMS) zusammen. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Herstellung von Phenol und Aceton in Zusammenhang stehen. Dazu gehören namentlich Drucklufterzeugung, Hydroperoxidierung, Cumolrückgewinnung aus der Abluft, Aufkonzentration und Spaltung, Fraktionierung und Reinigung, Teercracking, Rückgewinnung und Reinigung von Acetophenon, Rückgewinnung von AMS zur Abgabe aus der Anlage, AMS-Hydrierung zwecks Recycling innerhalb der Systemgrenzen, erste Abwasserreinigung (1. Wasserwäsche), Kühlwassererzeugung (z. B. Kühltürme), Kühlwassereinsatz (Umlaufpumpen), Fackeln und Verbrennungsanlagen (auch physisch außerhalb de Systemgrenzen gelegene) sowie Brennstoffverbrauch für Hilfstätigkeiten. | Ja | 0,266 |
 
 | S-PVC | Polyvinylchlorid; nicht gemischt mit anderen Stoffen, bestehend aus PVC-Partikeln mit einer mittleren Größe von 50-200 µm. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Produktion von S-PVC in Zusammenhang stehen, ausgenommen die Erzeugung von VCM. | Ja | 0,085 |
 
@@ -98,17 +98,17 @@
 
 | Produkt-Referenzwert | Einbezogene Produkte | Einbezogene Verfahren und Emissionen (Systemgrenzen) | Für die Jahre 2013 und 2014 festgestelltes Risiko der Verlagerung von Kohlenstoffdioxid-Emissionen | Referenz-wert (Zertifikate pro Tonne) |
 
-| Raffinerieprodukte | Gemisch von Raffinerieprodukten mit über 40% leichten Produkten (Motorenbenzin (Ottokraftstoff), einschließlich Flugbenzin, leichtem Flugturbinenkraftstoff, anderen Leichtölen, Spezialbenzin, Leuchtöl (Kerosin), einschließlich Flugturbinenkraftstoff auf Petroleumbasis, Gasöl), ausgedrückt als CWT (CO2-gewichtete Tonne). | Einbezogen sind sämtliche Raffinerieprozesse, die der Definition einer der zur Berechnung der CWT einbezogenen Prozesseinheiten entsprechen, sowie nicht prozessbezogene Hilfseinrichtungen innerhalb des Raffineriegeländes, wie Tanklager, Mischanlagen und Kläranlagen usw. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 0,0295 |
+| Raffinerie-produkte | Gemisch von Raffinerieprodukten mit über 40% leichten Produkten (Motorenbenzin (Ottokraftstoff), einschließlich Flugbenzin, leichtem Flugturbinenkraftstoff, anderen Leichtölen, Spezialbenzin, Leuchtöl (Kerosin), einschließlich Flugturbinenkraftstoff auf Petroleumbasis, Gasöl), ausgedrückt als CWT (CO2-gewichtete Tonne). | Einbezogen sind sämtliche Raffinerieprozesse, die der Definition einer der zur Berechnung der CWT einbezogenen Prozesseinheiten entsprechen, sowie nicht prozessbezogene Hilfseinrichtungen innerhalb des Raffineriegeländes, wie Tanklager, Mischanlagen und Kläranlagen usw. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 0,0295 |
 
-| Im Elektrolichtbogenverfahren gewonnener Kohlenstoffstahl | Stahl mit einem Gehalt an metallischen Legierungselementen von weniger als 8% und einem Stahlbegleitergehalt in einem Umfang, der den Einsatz auf die Verwendungen beschränkt, für die keine hohe Oberflächenqualität und Verarbeitbarkeit erforderlich sind. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit folgenden Prozessanlagen bzw. Prozessen in Zusammenhang stehen: Elektrolichtbogenofen, Sekundärmetallurgie, Gießen und Schneiden, Nachverbrennungskammer, Entstaubungsanlage, Behälterheizung, Vorwärmeinrichtungen für gegossene Blöcke, Schrotttrocknung und Schrottvorwärmung. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 0,283 |
+| Im Elektrolicht-bogenverfahren gewonnener Kohlenstoffstahl | Stahl mit einem Gehalt an metallischen Legierungselementen von weniger als 8% und einem Stahlbegleitergehalt in einem Umfang, der den Einsatz auf die Verwendungen beschränkt, für die keine hohe Oberflächenqualität und Verarbeitbarkeit erforderlich sind. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit folgenden Prozessanlagen bzw. Prozessen in Zusammenhang stehen: Elektrolichtbogenofen, Sekundärmetallurgie, Gießen und Schneiden, Nachverbrennungskammer, Entstaubungsanlage, Behälterheizung, Vorwärmeinrichtungen für gegossene Blöcke, Schrotttrocknung und Schrottvorwärmung. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 0,283 |
 
-| Im Elektrolichtbogenverfahren gewonnener hochlegierter Stahl | Stahl mit einem Gehalt an metallischen Legierungselementen von 8% oder mehr oder für Verwendungen, für die hohe Oberflächenqualität und Verarbeitbarkeit erforderlich sind. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit folgenden Prozessanlagen bzw. Prozessen in Zusammenhang stehen: Elektrolichtbogenofen, Sekundärmetallurgie, Gießen und Schneiden, Nachverbrennungskammer, Entstaubungsanlage, Behälterheizung, Vorwärmeinrichtung für gegossene Blöcke, Grube für langsames Abkühlen, Schrotttrocknung und Schrottvorwärmung. Die Prozesseinheiten Ferrochrom-Konverter und Kryolager für Industriegase sind nicht einbezogen. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 0,352 |
+| Im Elektrolicht-bogenverfahren gewonnener hochlegierter Stahl | Stahl mit einem Gehalt an metallischen Legierungselementen von 8% oder mehr oder für Verwendungen, für die hohe Oberflächenqualität und Verarbeitbarkeit erforderlich sind. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit folgenden Prozessanlagen bzw. Prozessen in Zusammenhang stehen: Elektrolichtbogenofen, Sekundärmetallurgie, Gießen und Schneiden, Nachverbrennungskammer, Entstaubungsanlage, Behälterheizung, Vorwärmeinrichtung für gegossene Blöcke, Grube für langsames Abkühlen, Schrotttrocknung und Schrottvorwärmung. Die Prozesseinheiten Ferrochrom-Konverter und Kryolager für Industriegase sind nicht einbezogen. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 0,352 |
 
 | Eisenguss | Gusseisen, ausgedrückt in Tonnen fertig legiertes, umgeschmolzenes und gießfertiges Flüssigeisen. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Prozessschritten Schmelzofen, Gießanlage, Kernmacherei und Endbearbeitung in Zusammenhang stehen. Für die Bestimmung der indirekten Emissionen wird lediglich der Stromverbrauch von Schmelzprozessen innerhalb der Systemgrenzen betrachtet. | Ja | 0,325 |
 
-| Mineralwolle | Aus Glas, Gestein oder Schlacke hergestellte Dämmstoffe aus Mineralwolle für Wärme- und Schalldämmung sowie Brandschutz. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Schmelzen, Zerfaserung und Aufsprühen von Bindemitteln, Erhärten und Formen in Zusammenhang stehen. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Nein | 0,682 |
+| Mineralwolle | Aus Glas, Gestein oder Schlacke hergestellte Dämmstoffe aus Mineralwolle für Wärme- und Schalldämmung sowie Brandschutz. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Schmelzen, Zerfaserung und Aufsprühen von Bindemitteln, Erhärten und Formen in Zusammenhang stehen. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 0,682 |
 
-| Gipskarton | Der Referenzwert umfasst Platten, Tafeln, Dielen, Fliesen und dergleichen aus Gips oder aus Mischungen auf der Grundlage von Gips, (nicht) mit Papier oder Pappe überzogen oder verstärkt, ausgenommen gipsgebundene, verzierte Waren (in Tonnen Stuckgips). Hochdichte Gipsfaserplatten fallen nicht unter diesen Produkt-Referenzwert. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Zermahlen, Trocknen, Brennen und Trocknen des Kartonmantels in Zusammenhang stehen. Für die Bestimmung der indirekten Emissionen wird lediglich der Stromverbrauch der Wärmepumpen in der Trocknungsphase betrachtet. | Nein | 0,131 |
+| Gipskarton | Der Referenzwert umfasst Platten, Tafeln, Dielen, Fliesen und dergleichen aus Gips oder aus Mischungen auf der Grundlage von Gips, (nicht) mit Papier oder Pappe überzogen oder verstärkt, ausgenommen gipsgebundene, verzierte Waren (in Tonnen Stuckgips). Hochdichte Gipsfaserplatten fallen nicht unter diesen Produkt-Referenzwert. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit den Produktionsschritten Zermahlen, Trocknen, Brennen und Trocknen des Kartonmantels in Zusammenhang stehen. Für die Bestimmung der indirekten Emissionen wird lediglich der Stromverbrauch der Wärmepumpen in der Trocknungsphase betrachtet. | Ja (ab 2014) | 0,131 |
 
 | Industrieruß („Carbon Black“) | Furnace-Ruß. Gas- und Flammruß fallen nicht unter diesen Referenzwert. | Einbezogen sind sämtliche Prozesse, die direkt oder indirekt mit der Erzeugung von Furnace-Ruß sowie mit der Endbearbeitung, der Verpackung und dem Abfackeln in Zusammenhang stehen. Für die Bestimmung der indirekten Emissionen wird der Gesamtstromverbrauch innerhalb der Systemgrenzen betrachtet. | Ja | 1,954 |
 
@@ -132,7 +132,7 @@
 
 | Brennstoff-Referenzwert | 56,1 Emissionszertifikate pro Terajoule |
 
-### Abschnitt 2: Produktspezifische Referenzwerte
+## Abschnitt 2: Produktspezifische Referenzwerte
 
 - 1. Referenzwert „Raffinerieprodukte“: CWT-Funktionen
 
@@ -274,11 +274,11 @@ Bezug der CWT-Faktoren: Nettomenge frische Einsatzstoffe (F), Reaktoreinsatz (R,
 
 Bezug der CWT-Faktoren: Nettomenge frische Einsatzstoffe (F), Produktstrom (P)
 
-### Abschnitt 3: Historische Aktivitätsraten für bestimmte Produkt-Referenzwerte gemäß § 6 Abs. 7
+## Abschnitt 3: Historische Aktivitätsraten für bestimmte Produkt-Referenzwerte gemäß § 6 Abs. 7
 
 - 1. Für Produkte, für die der Produkt-Referenzwert „Raffinerieprodukte“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum auf der Grundlage der verschiedenen CWT-Funktionen und deren Definitionen, des Durchsatzes sowie der in Abschnitt 2 aufgeführten CWT-Faktoren nach folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image001.png
+/Dokumente/Bundesnormen/NOR40162098/image001.png
 
 Dabei ist
 
@@ -292,9 +292,9 @@ Dabei ist
 
 - 2. Für Produkte, für die der Produkt-Referenzwert „Kalk“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum anhand folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image002.png
+/Dokumente/Bundesnormen/NOR40162098/image002.png
 
-/Dokumente/Bundesnormen/NOR40134863/image003.png
+/Dokumente/Bundesnormen/NOR40162098/image003.png
 
 Dabei ist
 
@@ -308,7 +308,7 @@ Dabei ist
 
 - 3. Für Produkte, für die der Produkt-Referenzwert „Dolomitkalk“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum nach folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image004.png
+/Dokumente/Bundesnormen/NOR40162098/image004.png
 
 Dabei ist
 
@@ -322,7 +322,7 @@ Dabei ist
 
 - 4. Für Produkte, für die der Produkt-Referenzwert „Steamcracken“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum nach folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image005.png
+/Dokumente/Bundesnormen/NOR40162098/image005.png
 
 Dabei ist
 
@@ -338,7 +338,7 @@ Dabei ist
 
 - 5. Für Produkte, für die der Produkt-Referenzwert „Aromaten“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum auf der Grundlage der verschiedenen CWT-Funktionen und deren Definitionen, des Durchsatzes sowie der in Abschnitt 2 aufgeführten CWT-Faktoren nach folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image006.png
+/Dokumente/Bundesnormen/NOR40162098/image006.png
 
 Dabei ist
 
@@ -350,7 +350,7 @@ Dabei ist
 
 - 6. Für Produkte, für die der Produkt-Referenzwert „Wasserstoff“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum nach folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image007.png
+/Dokumente/Bundesnormen/NOR40162098/image007.png
 
 Dabei ist
 
@@ -362,7 +362,7 @@ Dabei ist
 
 - 7. Für Produkte, für die der Produkt-Referenzwert „Synthesegas“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum nach folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image008.png
+/Dokumente/Bundesnormen/NOR40162098/image008.png
 
 Dabei ist
 
@@ -374,9 +374,9 @@ Dabei ist
 
 - 8. Für Produkte, für die der Produkt-Referenzwert „Ethylenoxid/Ethylenglycole“ gemäß Abschnitt 1 gilt, ist die produktbezogene historische Aktivitätsrate im Bezugszeitraum nach folgender Formel zu bestimmen:
 
-/Dokumente/Bundesnormen/NOR40134863/image003.png
+/Dokumente/Bundesnormen/NOR40162098/image003.png
 
-/Dokumente/Bundesnormen/NOR40134863/image009.png
+/Dokumente/Bundesnormen/NOR40162098/image009.png
 
 Dabei ist
 
