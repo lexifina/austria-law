@@ -1,8 +1,8 @@
 ### Anlage
 
-## Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
+### Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
 
-I. Urproduktion
+### I. Urproduktion
 
 - 1. Bergbau
 
@@ -44,7 +44,7 @@ getrockneten und geschwefelten Hopfens.
 
 Ernten sowie die Einbringung und Lagerung der Ernte, wenn dies mit Rücksicht auf die Verderblichkeit der Produkte und die Witterung erforderlich ist.
 
-- 7. Forstaufsicht, Forst-, Jagd- und Fischereibetriebs- und -schutzdienst
+- 7. Forstaufsicht, Forst-, Jagd- und Fischereibetriebs- und schutzdienst
 
 Alle Tätigkeiten, die in diesem Zusammenhang unbedingt erforderlich sind.
 
@@ -52,7 +52,7 @@ Alle Tätigkeiten, die in diesem Zusammenhang unbedingt erforderlich sind.
 
 Schlägerungs- und Bringungsarbeiten (Auszeige) in Forstbetrieben des Bundes an Samstagen bis 18 Uhr, sofern diese während der Woche infolge Nutzung der Forstfläche als Truppenübungsplatz nicht durchgeführt werden können.
 
-II. Steine, Erden, Ton und Glas
+### II. Steine, Erden, Ton und Glas
 
 - 1. Steinbrüche
 
@@ -74,7 +74,7 @@ Beschicken der Öfen, Überwachen des Brennprozesses und Ziehen des Materials.
 
 - 5. Gipsbrennereien
 
-Kontinuierlich betriebene Gipsbrenn- und -trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
+Kontinuierlich betriebene Gipsbrenn- und trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
 
 - 5a. Gipskartonplattenerzeugung
 
@@ -126,9 +126,9 @@ Magazinieren und Reinigen auf der Palettenstation; Transport und Reinigung der P
 
 - 14. Faserzementplattenerzeugung
 
-Aufbereiten der Rohstoffe und Herstellung der Materialmischung; Beschicken der Faserzementplattenmaschine mit dem Rohstoffgemisch; Abnehmen, Ablängen, Stanzen, Beschichten, Pressen, Lösen von der Form (Ausblechen) - jeweils im kontinuierlichen Stofffluss; Transporte und Nachbehandlung.
+Aufbereiten der Rohstoffe und Herstellung der Materialmischung; Beschicken der Faserzementplattenmaschine mit dem Rohstoffgemisch; Abnehmen, Ablängen, Stanzen, Beschichten, Pressen, Lösen von der Form (Ausblechen) jeweils im kontinuierlichen Stofffluss; Transporte und Nachbehandlung.
 
-III. Hüttenwerke und Metallverarbeitung
+### III. Hüttenwerke und Metallverarbeitung
 
 - 1. Eisenhüttenwerke
 
@@ -164,7 +164,7 @@ Schweiß- und Schneidearbeiten an Großgußstücken und legierten Gußstücken, 
 
   - a) Beschicken und Bedienen der Anlagen, Entnahme, Löschen sowie die unbedingt notwendige Prüfung des Produktes;
 
-  - b) Bedienung der Massegalvanikanlagen in Verbindung mit Zinktrommelstraßen, bei denen die Abwasserentgiftung und -neutralisation durch eine automatische Kontrolle über PH-Schreiber erfolgt.
+  - b) Bedienung der Massegalvanikanlagen in Verbindung mit Zinktrommelstraßen, bei denen die Abwasserentgiftung und neutralisation durch eine automatische Kontrolle über PH-Schreiber erfolgt.
 
 - 3. Metallurgische Produkte
 
@@ -254,7 +254,7 @@ Sofern der Vorrat an gebrauchsfähigem Lagergut wegen des starken Anfalls von ve
 
 Bedienung der Dosenfertigungsanlage, die unmittelbar anschließende Verpackung des fertigen Produktes und der Abtransport ins Zwischenlager, Auslieferung des Produktes zum Konservenabfüller: 1. Juni bis 31. Oktober und an zwei Samstagen im November.
 
-- 14. Fertigung von Antriebselementen und Zahnrädern Arbeiten an Antriebselementen und Zahnrädern - Endverzahnung, Schlichtspan, Schleifen des Zahnrades, Härtevorgang -, sofern diese aus technologischen Gründen vollkontinuierlich durchgeführt werden müssen.
+- 14. Fertigung von Antriebselementen und Zahnrädern Arbeiten an Antriebselementen und Zahnrädern Endverzahnung, Schlichtspan, Schleifen des Zahnrades, Härtevorgang , sofern diese aus technologischen Gründen vollkontinuierlich durchgeführt werden müssen.
 
 - 15. Integrierte Schaltungen
 
@@ -286,7 +286,7 @@ Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Bla
 
 Bestücken von Printplatten in Verbindung mit elektromechanischen Großkomponenten (Laufwerken) unter Verwendung der Spitzenfertigungstechnologien des Wellen- und Reflowlötens (Feinstleitertechnik) in Größtserienfertigung.
 
-IV. Holzverarbeitung
+### IV. Holzverarbeitung
 
 - 1. Spanplattenerzeugung
 
@@ -306,7 +306,7 @@ Die für mehrtägige Holztrocknungsprozesse unbedingt erforderlichen Arbeiten be
 
 - 4. Brettschichtholzerzeugung im Durchlaufpressverfahren Beschicken und Bedienen der Vorhobelanlage, der Beleimung und der Durchlaufleimpresse und der Nachhobelung einschließlich Lagerung des fertigen Produktes.
 
-V. Bauwirtschaft
+### V. Bauwirtschaft
 
 - 1. Vermessungen
 
@@ -332,7 +332,7 @@ sofern alle diese Arbeiten aus Gründen der Sicherheit der Allgemeinheit bzw. de
 
 Belieferung von während der Wochenend- und Feiertagsruhe durchgeführten gesetzlich erlaubten öffentlichen Bauvorhaben, der Betrieb der Mischanlage und das Abfüllen in die Fahrmischer.
 
-VI. Leder und Textil
+### VI. Leder und Textil
 
 - 1. Gerberei
 
@@ -408,7 +408,7 @@ Einlegen der Kette und/oder Mustertrommel, Einziehen und Anknüpfen an den Stric
 
   - b) unbedingt notwendige Arbeiten an zwölf Wochenenden im Kalenderjahr, wenn die Fortführung der am Freitag eingeleiteten Chargenprozesse einen ununterbrochenen Fortgang erfordern.
 
-VII. Zellstoff und Papier
+### VII. Zellstoff und Papier
 
 - 1. Zellstofferzeugung
 
@@ -426,7 +426,7 @@ Bedienen der im kontinuierlichen Produktionsfluß unmittelbar vorgeschalteten Ro
 
 Bedienen der Holzschleifereianlagen mit Wasserantrieb oder solcher, die Kraftstrom ausschließlich von Wasserkraftwerken beziehen, bei eingetretenem Wassermangel an 15 Sonntagen im Kalenderjahr.
 
-VIII. Lebensmittel (Nahrungs- und Genußmittel)
+### VIII. Lebensmittel (Nahrungs- und Genußmittel)
 
 - 1. Getreide
 
@@ -476,7 +476,7 @@ Während der Zeit der Zuckerrüben- und Raffinationskampagne
 
   - a) Rohmilch, Rohrahm, Babymilch und molkereimäßig behandelte Milch
 
-Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby” zusätzlich noch die Abfüllung;
+Sammlung, Übernahme, Qualitätskontrolle, molkereimäßige Behandlung, Versand an Be- und Verarbeitungsbetriebe; für Frischmilch „Baby“ zusätzlich noch die Abfüllung;
 
   - b) Milchprodukte
 
@@ -524,23 +524,23 @@ Lagern und Wenden der Ware, Überwachung und Steuerung des Trocknungsprozesses.
 
 Übernahme der frisch geernteten Ware, die erforderliche Verarbeitung einschließlich Abfüllen und Einlagern in das Tiefkühllager
 
-  - a) Kochsalat - 1. Juni bis 15. August
+  - a) Kochsalat 1. Juni bis 15. August
 
-  - b) Erdbeeren - 1. Juni bis 15. Juli
+  - b) Erdbeeren 1. Juni bis 15. Juli
 
-  - c) Erbsen - 1. Juni bis 31. Juli
+  - c) Erbsen 1. Juni bis 31. Juli
 
-  - d) grüne und gelbe Bohnen - 4 Wochenenden während der Erntezeit und am 15. August
+  - d) grüne und gelbe Bohnen 4 Wochenenden während der Erntezeit und am 15. August
 
-  - e) Blattspinat - 10. April bis 15. Juni, 16. August bis 15. November
+  - e) Blattspinat 10. April bis 15. Juni, 16. August bis 15. November
 
-  - f) Tomatenmark - 1 Wochenende und 1 Feiertag im August
+  - f) Tomatenmark 1 Wochenende und 1 Feiertag im August
 
-  - g) sonstige Tiefgefrierwaren - insgesamt 5 Wochenenden und 1 Feiertag während der Erntezeit
+  - g) sonstige Tiefgefrierwaren insgesamt 5 Wochenenden und 1 Feiertag während der Erntezeit
 
 - 14. Gemüse- und Obstkonserven
 
-    - a) aa) Erbsen
+  - a) aa) Erbsen
 
 1. Juni bis 31. Juli;
 
@@ -690,7 +690,7 @@ Die im Zusammenhang mit der Produktion stehenden Überwachungs-, Kontroll- und E
 
 Entnahme der Rohstoffe aus den Lagern, Zubereitung der Teig-, Creme- und Schokolademassen, Bedienung und Überwachung des Back- und Verarbeitungsprozesses, Kontrolle, Verpackung und Lagerung der anfallenden Erzeugnisse.
 
-IX. Chemie
+### IX. Chemie
 
 - 1. Schwefelsäure, schwefelige Säure, deren Anhydride und Salze
 
@@ -970,7 +970,7 @@ Zuleitungen von Einsatzstoffen, Bedienung und Wartung von Anlagen zum Destillier
 
 Die Bedienung der Blähöfen, der Mischstationen, der Schüttstationen und des Formstranges einschließlich Abnahme, Schneiden, Schleifen und Lagern.
 
-- 49. Herstellung von elastomeren Hochleistungsindustriewalzenbezügen Fertigung des Walzenunter- und -überbaues und alle im vollkontinuierlichen Betrieb damit verbundenen Fertigungsstufen.
+- 49. Herstellung von elastomeren Hochleistungsindustriewalzenbezügen Fertigung des Walzenunter- und überbaues und alle im vollkontinuierlichen Betrieb damit verbundenen Fertigungsstufen.
 
 - 50. Herstellen von Compact-Discs
 
@@ -1004,7 +1004,7 @@ Wartung der Dampftrocknungsanlage und Qualitätskontrolle der in dieser Anlage d
 
 Bedienen und Überwachen von Anlagen zum Aufschwefeln (Sulfidieren) und Schmelzen von Reaktionsgemischen, einschließlich diesen Verfahren vor- und nachgeschalteten und unbedingt notwendigen Prozessen, wie Kühlen, Trocknen, Mahlen, Mischen und Verpacken.
 
-X. Energieerzeugungs-, Versorgungs- und Entsorgungsanlagen
+### X. Energieerzeugungs-, Versorgungs- und Entsorgungsanlagen
 
 - 1. Anlagen zur Erzeugung, Fortleitung oder Verteilung von elektrischer Energie,
 
@@ -1016,7 +1016,7 @@ Anlagen zur Wasserversorgung
 
   - a) Unbedingt erforderliche Arbeiten zur Aufrechterhaltung des kontinuierlichen Betriebes dieser Anlagen;
 
-  - b) Arbeiten, die aus technischen Gründen nur bei einer Betriebseinschränkung oder -abschaltung durchgeführt werden können.
+  - b) Arbeiten, die aus technischen Gründen nur bei einer Betriebseinschränkung oder abschaltung durchgeführt werden können.
 
 - 2. Fernleitungssysteme zum Transport von Erdöl, Erdölprodukten Arbeiten zur Aufrechterhaltung des kontinuierlichen Betriebes dieser Fernleitungssysteme.
 
@@ -1028,7 +1028,7 @@ Müllabfuhr, sofern diese Tätigkeit während der Wochenend- und Feiertagsruhe d
 
 Unaufschiebbare Arbeiten zur Behebung von Störungen und Gebrechen der Kanalsysteme, Bedienen und Überwachen von Kläranlagen.
 
-XI. Verkehr
+### XI. Verkehr
 
   - 1. a) Eisenbahnen im Sinne des Eisenbahngesetzes 1957:
 
@@ -1122,7 +1122,7 @@ Erteilung des Fahrunterrichtes an Samstagen bis 16 Uhr.
 
   - c) erteilt der Landeshauptmann für Sonderfälle eine Ausnahmebewilligung nach den einschlägigen Bestimmungen der Straßenverkehrsordnung, so ist in diesen Sonderfällen die Beschäftigung von Arbeitnehmern im erforderlichen zeitlichen Ausmaß, längstens jedoch bis 22 Uhr zulässig.
 
-XII. Fernmeldewesen, Nachrichtenmedien, Datenverarbeitung und Informationstechnik
+### XII. Fernmeldewesen, Nachrichtenmedien, Datenverarbeitung und Informationstechnik
 
 - 1. Herstellung und Vertrieb von Tageszeitungen, tagesaktuellen Sonntagszeitungen und Montagfrühblättern:
 
@@ -1156,7 +1156,7 @@ sofern diese Arbeiten zur Aufrechterhaltung der Funktionsfähigkeit des Anwender
 
 Sämtliche Tätigkeiten, die zur Herstellung und Auslieferung unbedingt notwendig sind, soweit diese nicht außerhalb der Wochenend- und Feiertagsruhe durchgeführt werden können.
 
-XIII. Fremdenverkehr, Freizeitgestaltung, Kongresse, Konferenzen
+### XIII. Fremdenverkehr, Freizeitgestaltung, Kongresse, Konferenzen
 
 - 1. Betriebe des Gastgewerbes
 
@@ -1222,7 +1222,7 @@ Badeaufsicht; Betreuung der technischen Anlagen; Wartung der Sauna; Reinigung; V
 
 Fußpflege, Kosmetik und Massage während der zulässigen Betriebszeiten.
 
-- 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und -verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
+- 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
 
 - 8. Veranstaltungen im öffentlichen Interesse zur Förderung der Verkehrssicherheit und des Umweltschutzes
 
@@ -1234,13 +1234,13 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen
 
 Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden oder Gäste unbedingt erforderlich sind.
 
-- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
+- 11. Ausspielungen nach dem Glücksspielgesetz GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
 
 - 12. Kongresse, kongreßähnliche Veranstaltungen, Konferenzen, Seminare und Tagungen
 
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Teilnehmer unbedingt erforderlich sind.
 
-XIV. Kunst, Kultur, Wissenschaft, Bildung
+### XIV. Kunst, Kultur, Wissenschaft, Bildung
 
   - 1. a) Variete, Kabarett, Zirkus
 
@@ -1260,7 +1260,7 @@ an Sonn- und Feiertagen von 10.00 Uhr bis 19.00 Uhr Alle Tätigkeiten, die zur A
 
   - a) Filmproduktionsunternehmung und Filmaufnahmeateliervermietung
 
-Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwicklung und -zusammenstellung; die Filmvorführung und die Arbeit des administrativen Aufsichtspersonals mit Beschränkung auf die hiebei unumgänglich notwendigen Personen; dies gilt auch für die Magnetbandtechnik.
+Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwicklung und zusammenstellung; die Filmvorführung und die Arbeit des administrativen Aufsichtspersonals mit Beschränkung auf die hiebei unumgänglich notwendigen Personen; dies gilt auch für die Magnetbandtechnik.
 
   - b) Filmleihanstalt
 
@@ -1274,7 +1274,7 @@ Bedienung der Vorführanlage sowie die Beschäftigung des für die Durchführung
 
 Alle Tätigkeiten, die zur Betreuung der Teilnehmer dieser Studiengänge unbedingt erforderlich sind, an Samstagen bis 18.00 Uhr sowie im Rahmen von Wochenend-Blockseminaren an höchstens zwei Sonntagen im Semester pro Studiengang von 8.00 bis 16.00 Uhr. Jedoch darf ein einzelner Arbeitnehmer zur Betreuung mehrerer Studiengänge insgesamt nur an höchstens sechs Sonntagen pro Jahr beschäftigt werden.
 
-XV. Gesundheitswesen und Sanitärdienste
+### XV. Gesundheitswesen und Sanitärdienste
 
 - 1. Heil- und Pflegeanstalten (Krankenanstalten), Kuranstalten Alle Tätigkeiten in Gesundheitsberufen und sonstige Tätigkeiten, die aus medizinischen Gründen zur Fortführung der Therapien und zur Aufrechterhaltung des Betriebes unbedingt erforderlich sind.
 
@@ -1318,7 +1318,7 @@ Alle Tätigkeiten in Ordinationen bzw. Betriebsstätten und von diesen ausgehend
 
 - 11. Aufbereitung von Medizinprodukten für den Operationsbereich Anlieferung in die Betriebsräumlichkeiten, Warenannahme, manuelle und maschinelle Reinigung, Freigabe, Kontrolle und Pflege sowie Reparaturaustausch, Packen, Chargenzusammenstellung, Sterilisieren, Freigeben, Kommissionieren und Ausliefern zu den Kunden (Instrumentenkreislauf).
 
-XVI. Dienstleistungen
+### XVI. Dienstleistungen
 
 - 1. Pastorale Dienste in Einrichtungen der gesetzlich anerkannten Religionsgesellschaften
 
@@ -1516,7 +1516,19 @@ Alle Tätigkeiten, die zur Betreuung der Gäste oder Kunden erforderlich sind, i
 
 Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zur Beschaffung (Aufbringung), Verarbeitung, Analyse und Freigabe von Wetter- und Umweltdaten.
 
-XVII. Handel
+- 28. Besuchsmittlung und Erhebungen im Rahmen der Familiengerichtshilfe
+
+  - a) Die unbedingt erforderliche Vorbereitung der persönlichen Kontakte des Kindes zu dem Elternteil, der mit dem Kind nicht im gemeinsamen Haushalt lebt;
+
+  - b) die Verständigung mit Eltern und Kind über die konkrete Ausübung der persönlichen Kontakte sowie die Vermittlung bei Konflikten;
+
+  - c) die Teilnahme an der Übergabe des Kindes an den Elternteil, der mit dem Kind nicht im gemeinsamen Haushalt lebt, und an der Rückgabe des Kindes an den anderen Elternteil;
+
+  - d) die Anleitung der Eltern zur Abwicklung der Übergabe und Rückgabe des Kindes, wenn diese Anleitung außerhalb der Wochenend- bzw. Feiertagsruhe nicht möglich ist;
+
+  - e) die Kontaktaufnahme und die Kontaktbeobachtung im Rahmen von Erhebungen aufgrund eines richterlichen Auftrags oder infolge besonderer Lebensumstände, wie etwa Fremdunterbringung des Kindes oder auswärtiger Wohnumgebung des Elternteils, der mit dem Kind nicht im gemeinsamen Haushalt lebt.
+
+### XVII. Handel
 
 - 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
 
