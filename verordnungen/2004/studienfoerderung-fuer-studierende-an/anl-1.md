@@ -598,6 +598,16 @@
 
 | Instrumental(Gesangs)pädagogik | 8 |
 
+| Vibraphon und Mallet-Instrumente | 8 |
+
+| Akkordeon | 8 |
+
+| Harfe | 8 |
+
+| Improvisation | 8 |
+
+| lnstrumental(Gesangs)pädagogik - Improvisation | 8 |
+
 ### 15. Richard Wagner Konservatorium des Herrn Mirza Kapetanovic
 
 | Hauptstudiengang | Studiendauer (in Semestern) |
