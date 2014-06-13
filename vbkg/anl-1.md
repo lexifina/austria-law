@@ -4,7 +4,7 @@ Richtlinien und Verordnungen nach § 3:
 
 1.
 
-- a) Richtlinie 85/577/EWG betreffend den Verbraucherschutz im Falle von außerhalb von Geschäftsräumen geschlossenen Verträgen, ABl. Nr. L 372 vom 31. Dezember 1985, S. 31;
+- a) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22. November 2011, S. 64;
 
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai. 2008, S. 66, soweit diese Richtlinie nicht die in Z 3 lit. b angeführten Bereiche betrifft.
 
@@ -14,7 +14,7 @@ Richtlinien und Verordnungen nach § 3:
 
 - e) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. L 33 vom 3. Februar 2009, S. 10;
 
-- f) Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S. 19, geändert durch die Richtlinie 2002/65/EG, ABl. Nr. L 271 vom 9. Oktober 2002, S. 16;
+- f) (Anm.: aufgehoben durch BGBl. I Nr. 33/2014)
 
 - g) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S. 12;
 
