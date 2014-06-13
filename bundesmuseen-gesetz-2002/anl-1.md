@@ -14,15 +14,15 @@
 
 | 01004 | Innere Stadt | 1747 | Teile |
 
-| Kunsthistorisches | 01004 | Innere Stadt | 10 | Zur Gänze |
+| KHM-Museumsverband | 01004 | Innere Stadt | 10 | Zur Gänze |
 
-| Museum mit Museum | 01004 | Innere Stadt | 1 | Teile |
+| 01004 | Innere Stadt | 1 | Teile |
 
-| für Völkerkunde und | 01004 | Innere Stadt | 5 | Teile |
+| 01004 | Innere Stadt | 5 | Teile |
 
-| Österreichischem | 01004 | Innere Stadt | 1839 | Teile |
+| 01004 | Innere Stadt | 1839 | Teile |
 
-| Theatermuseum | 81102 | Ambras | 105 | Teile |
+| 81102 | Ambras | 105 | Teile |
 
 | Naturhistorisches |
 
@@ -36,7 +36,7 @@
 
 | 01004 | Innere Stadt | 464 | Teile |
 
-| MAK - Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
+| MAK Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
 
 | Museum für angewandte | Flakturm Arenberg | 3404 | Superädifikat |
 
@@ -46,9 +46,9 @@
 
 | Technisches Museum |
 
-| Wien mit Österreichischer Mediathek | 01210 | Penzing | 1846 | Zur Gänze |
+| Wien mit Österrei- | 01210 | Penzing | 1846 | Zur Gänze |
 
-| 01009 | Mariahilf | 1190 | Teile |
+| chischer Mediathek | 01009 | Mariahilf | 1190 | Teile |
 
 | Österreichische | 01004 | Innere Stadt | 1 | Teile |
 
