@@ -4,13 +4,15 @@
 
 | Aluminiumkaliumsulfat; Alaun (Alumen) | Ph. Eur. | Zur äußerlichen Anwendung bei übermäßiger Schweißbildung. Für Waschungen 1 bis 2 Teelöffel in 1/4 Liter Wasser lösen. Nicht einnehmen! Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Andornkraut (Herba Marrubii) | ÖAB | Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
+| Andornkraut (Herba Marrubii) | ÖAB | Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2 – bis 3mal täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Angelikawurzel (Angelicae radix) | Ph. Eur. | Bei Völlegefühl, Blähungen und leichten, krampfartigen Magen-Darm- Beschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse Tee mäßig warm 1/2 Stunde vor den Mahlzeiten trinken. Für die Dauer der Anwendung sollte auf längere Sonnenbäder oder intensive UV-Bestrahlung verzichtet werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
+| Anguraté Tee (Mentzeliae cordifoliae herba) | Wichtl – Teedrogen S. 394 | Zur Teezubereitung bei leichten Magen-Darm-Beschwerden. 1 Esslöffel Droge mit 250ml kochendem Wasser übergießen, 7-8 Minuten schwach kochen lassen und abseihen. 3mal täglich, möglichst warm, vor dem Essen trinken. Für Kinder unerreichbar aufbewahren. |
+
 | Anis (Anisi fructus) | Ph. Eur. | Zur Förderung der Schleimlösung bei Katarrhen der Atemwege; bei Blähungen und leichten, krampfartigen Magen-Darm-Beschwerden. Für eine Tasse Tee 1 bis 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Zur Förderung der Schleimlösung morgens nach dem Aufstehen und abends vor dem Schlafengehen eine Tasse frisch bereiteten Tee trinken. Bei Magen- und Darmbeschwerden mehrmals täglich 1 Essöffel voll Tee einnehmen. Säuglinge und Kleinkinder erhalten jeweils 1 Teelöffel voll. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Anisöl (Anisi aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Anisöl (Anisi aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Anisspiritus, zusammengesetzter (Spiritus Anisi compositus) | ÖAB | Zur Förderung der Schleimlösung bei Katarrhen der Atemwege. 2- bis 3mal täglich, jedenfalls aber morgens nach dem Aufstehen und abends vor dem Schlafengehen, 15 Tropfen mit etwas heißer Flüssigkeit einnehmen. Warnhinweis: Zusammengesetzter Anisspiritus enthält pro Einzeldosis etwa 0,35 g Alkohol. Für Alkoholkranke nicht geeignet. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -28,6 +30,8 @@
 
 | Ascorbinsäure (Acidum ascorbicum) | Ph. Eur. | Bei Ascorbinsäuremangel, wie zB bei starker körperlicher Belastung, während der Schwangerschaft und Stillzeit, bei Erkältungs- und Infektionskrankheiten. 1 bis 2 Messerspitzen voll täglich in etwas Flüssigkeit gelöst einnehmen. Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
+| Augentrostkraut (Euphrasiae herba) | HMPC Wichtl – Teedrogen S. 204 | Zur äußerlichen Anwendung in Form von lauwarmen Augenkompressen bei leichtemAugenbrennen und Juckreiz. 1-2 Teelöffel fein zerschnittene Droge mit 200ml kochendem Wasser übergießen oder mit kaltem Wasser ansetzen und kurz aufkochen, nach 5-10 Minuten abseihen. Für Kinder unerreichbar aufbewahren. Bei infektiösen Augenerkrankungen ist ein Arzt aufzusuchen. |
+
 | Baldriantinktur (Tinctura Valerianae) | ÖAB | Bei Erregungszuständen sowie bei Einschlafstörungen. 2- bis 3mal täglich bis zu 30 Tropfen einnehmen. Bei Einschlafstörungen 1/2 Stunde vor dem Schlafengehen 30 Tropfen einnehmen. Die angegebene Menge Baldriantinktur wird zweckmäßig mit 1/2 Glas Wasser verdünnt eingenommen. Kindern kann die halbe Menge verabreicht werden. Warnhinweis: Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen. Baldriantinktur enthält pro Einzeldosis etwa 0,35 g Alkohol. Für Alkoholkranke nicht geeignet. Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Baldrianwurzel (Valerianae radix) | Ph. Eur. | Bei Erregungszuständen, bei Einschlafstörungen sowie bei nervös bedingten, krampfartigen Schmerzen im Magen-Darm-Bereich. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich und vor dem Schlafengehen eine Tasse frisch bereiteten Tee trinken. Warnhinweis: Zubereitungen aus Baldrianwurzel können die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
@@ -40,7 +44,7 @@
 
 | Beifußkraut (Herba Artemisiae) | Die während der Blütezeit gesammelten, vorsichtig getrockneten Zweigspitzen von Artemisia vulgaris L. | Zur Anregung des Appetits. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Benzalkoniumchlorid (Benzalkonii chloridum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Benzalkoniumchlorid (Benzalkonii chloridum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Benzoetinktur (Tinctura Benzoes) | ÖAB | Bei Entzündungen von Zahnfleisch und Mundschleimhaut. Zur Mundspülung 10 Tropfen Benzoetinktur mit 1 Glas Wasser verdünnt anwenden. Nicht trinken! Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -48,7 +52,7 @@
 
 | Bibernellwurzel (Radix Pimpinellae) | Die getrocknete Wurzel von Pimpinella major (L.) HUDS. und Pimpinella saxifraga L. | Bei Katarrhen der oberen Atemwege. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Biotin (Biotinum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Biotin (Biotinum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Birkenblätter (Betulae folium) | Ph. Eur. | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege, bei Harngrieß und zur Vorbeugung von Harnsteinen. Für eine Tasse Tee 1 bis 2 Esslöffel voll mit kochendem Wasser übergießen und nach 15 Minuten abseihen. 3- bis 4mal täglich eine Tasse frisch bereiteten Tee trinken. Warnhinweis: Der Tee darf nicht bei Wasseransammlungen (Ödemen) in Folge eingeschränkter Herz- oder Nierentätigkeit angewendet werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -62,7 +66,7 @@
 
 | Bitterorangenblüten (Aurantii amari flos) | Ph. Eur. | Bei Erregungszuständen und Einschlafstörungen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich und vor dem Schlafengehen eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Bitterorangenblütenöl (Aurantii amari floris aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Bitterorangenblütenöl (Aurantii amari floris aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Bitterorangenschale (Aurantii amari epicarpium et mesocarpium) | Ph. Eur. | Zur Anregung des Appetits. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse Tee kalt oder mäßig warm 1/2 Stunde vor den Mahlzeiten trinken. Warnhinweis: Bitterorangenschalentee darf bei Magen- und Darmgeschwüren nicht eingenommen werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -78,7 +82,7 @@
 
 | Bohnenkraut (Herba Saturejae) | Die während der Blütezeit gesammelten, getrockneten oberirdischen Teile von Satureja hortensis L. | Zur Förderung der Verdauung. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Brennesselblätter (Folium Urticae) | Die getrockneten Laubblätter von Urtica dioica L. und Urtica urens L. sowie deren Hybriden. | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege, bei Harngrieß und zur Vorbeugung von Harnsteinen. Für eine Tasse Tee 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 3 - 4 mal täglich eine Tasse eines frisch bereiteten Teeaufgusses trinken. Warnhinweis: Brennesselblätter dürfen nicht bei Wasseransammlungen (Ödemen) infolge eingeschränkter Herz- und Nierentätigkeit getrunken werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
+| Brennesselblätter (Folium Urticae) | Die getrockneten Laubblätter von Urtica dioica L. und Urtica urens L. sowie deren Hybriden. | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege, bei Harngrieß und zur Vorbeugung von Harnsteinen. Für eine Tasse Tee 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 3 – 4 mal täglich eine Tasse eines frisch bereiteten Teeaufgusses trinken. Warnhinweis: Brennesselblätter dürfen nicht bei Wasseransammlungen (Ödemen) infolge eingeschränkter Herz- und Nierentätigkeit getrunken werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Brennesselkraut (Herba Urticae) | Die während der Blütezeit gesammelten, getrockneten oberirdischen Teile von Urtica dioica L. und Urtica urens L. sowie deren Hybriden. | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege, bei Harngrieß und zur Vorbeugung von Harnsteinen. Für eine Tasse Tee 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 3- bis 4mal täglich eine Tasse eines frisch bereiteten Teeaufgusses trinken. Warnhinweis: Brennesselkrauttee darf nicht bei Wasseransammlungen (Ödemen) infolge eingeschränkter Herz- oder Nierentätigkeit getrunken werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -88,35 +92,37 @@
 
 | Bruchkraut (Herba Herniariae) | ÖAB | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege. Für eine Tasse Tee 1 Teelöffel voll mit Wasser 15 Minuten lang kochen und anschließend abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Brunnenkressekraut (Herba Nasturtii) | Die während der Blütezeit gesammelten, getrockneten oberirdischen Teile von Nasturtium officinale (DC.) R. BR. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Brunnenkressekraut (Herba Nasturtii) | Die während der Blütezeit gesammelten, getrockneten oberirdischen Teile von Nasturtium officinale (DC.) R. BR. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Brusttee (Species pectorales) | ÖAB | Zur Förderung der Schleimsekretion bei Katarrhen der Atemwege. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich, besonders morgens nach dem Aufwachen und abends vor dem Schlafengehen, eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Buchweizenkraut (Herba Fagopyri) | Die getrockneten oberirdischen Teile von Fagopyrum esculentum MOENCH. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Buchweizenkraut (Herba Fagopyri) | Die getrockneten oberirdischen Teile von Fagopyrum esculentum MOENCH. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Calciumcarbonat (Calcii carbonas) | Ph. Eur. | Bei Sodbrennen 1 Teelöffel voll in Wasser aufgeschlämmt einnehmen. Bei länger andauernden Beschwerden ist ein Arzt aufzusuchen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Calciumpantothenat (Calcii pantothenas) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Calciumpantothenat (Calcii pantothenas) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Campher, racemischer (Camphora racemica) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Campher, racemischer (Camphora racemica) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Campherlösung, alkoholische (Kampfergeist) (Solutio Camphorae spirituosa) | ÖAB | Zur äußerlichen Anwendung bei Zerrungen, Prellungen, Verstauchungen, Muskel- und Gelenkschmerzen, Frostbeulen. Ein- bis mehrmals täglich auf die betroffenen Körperstellen auftragen und bis zur Verdunstung des Alkohols einmassieren. Nicht in die Augen, auf Schleimhäute und offene Wunden bringen. Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
+| Cayennepfeffer (Capsici fructus) | Ph.Eur. | nur zur äußeren Anwendung | Zubereitung ausschließlich zur äußerlichen Anwendung in Form von Umschlägen bei rheumatischen Beschwerden und schmerzhaften Muskelverspannungen. Für Kinder unerreichbar aufbewahren. Maximal 2 Tage anwenden und nicht auf geschädigter Haut anwenden. Bei Auftreten von starken Hautreizungen oder Blasen die Anwendung sofort abbrechen und einen Arzt aufsuchen. Nicht mit Augen oder Schleimhäuten in Berührung bringen. Herstellung: Eine Messerspitze mit 500ml Wasser mischen. |
+
 | Cetylpalmitat (Cetylis palmitas) | Ph. Eur. | Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Chinarinde (Cinchonae cortex) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Chinarinde (Cinchonae cortex) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Chinawein (Vinum Chinae) | ÖAB | Zur Anregung des Appetits. 1 bis 2 Esslöffel voll 1/2 Stunde vor den Mahlzeiten einnehmen. Warnhinweis: Chinawein enthält pro Einzeldosis (1 Esslöffel) etwa 3 g Alkohol. Für Alkoholkranke, Epileptiker, Schwangere und Kinder nicht geeignet. Chinawein kann ferner die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Citronellöl (Citronellae aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Citronellöl (Citronellae aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Citronenöl (Limonis aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Citronenöl (Limonis aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Citronensäure (Acidum citricum) | Ph. Eur. | Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| D-Campher (D-Camphora) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| D-Campher (D-Camphora) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Dexpanthenol (Dexpanthenolum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Dexpanthenol (Dexpanthenolum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Dostenkraut (Herba Origani) | Die während der Blütezeit gesammelten, getrockneten und von den dickeren Stengeln befreiten oberirdischen Teile von Origanum vulgare L. | Zur Förderung der Verdauung. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich eine Tasse frisch bereiteten Tee zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -156,19 +162,19 @@
 
 | Eucalyptusblätter (Folium Eucalypti) | Die von älteren Bäumen gesammelten, getrockneten Laubblätter von Eucalyptus globulus LABILL. | Zur Inhalation bei Katarrhen der oberen Atemwege. 2 Teelöffel voll mit 1/2 Liter kochendem Wasser übergießen, die Dämpfe des noch heißen Teeaufgusses tief einatmen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Eucalyptusöl (Eucalypti aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Eucalyptusöl (Eucalypti aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Feigen (Fructus Caricae) | Die reifen, getrockneten Fruchtstände von Ficus carica L. | Bei Verstopfung. 2 Esslöffel voll mit 1/8 Liter kochendem Wasser 5 Minuten lang kochen und auskühlen lassen. Anschließend mit einer Mahlzeit einnehmen. Nach Entnahme wieder gut verschließen. |
 
 | Fenchel, bitterer (Foeniculi amari fructus) | Ph. Eur. | Bei Blähungen und leichten, krampfartigen Magen-Darm- Beschwerden, sowie zur Schleimlösung bei Katarrhen der Atemwege. Für eine Tasse Tee 1 bis 3 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 4mal täglich eine Tasse frisch bereiteten Tee warm zwischen den Mahlzeiten trinken. Bei Säuglingen und Kleinkindern kann der Tee auch zum Verdünnen von Milch oder Breinahrung verwendet werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Fenchelöl, ätherisches (Aetheroleum Foeniculi) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | - |
+| Fenchelöl, ätherisches (Aetheroleum Foeniculi) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Flohsamen (Psyllii semen) | Ph.Eur. | Bei Verstopfung: 1 Esslöffel voll Flohsamen 2- bis 3mal täglich unzerkleinert mit wenig Wasser vorquellen lassen und mit reichlich Flüssigkeit zu den Mahlzeiten einnehmen. Die Wirkung tritt nach 12 - 24 Stunden ein. Warnhinweis: Bei unklaren Bauchbeschwerden mit Verdacht auf Darmverschluss nicht anwenden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
+| Flohsamen (Psyllii semen) | Ph.Eur. | Bei Verstopfung: 1 Esslöffel voll Flohsamen 2- bis 3mal täglich unzerkleinert mit wenig Wasser vorquellen lassen und mit reichlich Flüssigkeit zu den Mahlzeiten einnehmen. Die Wirkung tritt nach 12 – 24 Stunden ein. Warnhinweis: Bei unklaren Bauchbeschwerden mit Verdacht auf Darmverschluss nicht anwenden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Flohsamen, indische (Plantaginis ovatae semen) | Ph.Eur. | Bei Verstopfung: 1 Esslöffel voll Indischer Flohsamen 2- bis 3mal täglich unzerkleinert mit wenig Wasser vorquellen lassen und mit reichlich Flüssigkeit zu den Mahlzeiten einnehmen. Die Wirkung tritt nach 12 - 24 Stunden ein. Warnhinweis: Bei unklaren Bauchbeschwerden mit Verdacht auf Darmverschluss nicht anwenden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
+| Flohsamen, indische (Plantaginis ovatae semen) | Ph.Eur. | Bei Verstopfung: 1 Esslöffel voll Indischer Flohsamen 2- bis 3mal täglich unzerkleinert mit wenig Wasser vorquellen lassen und mit reichlich Flüssigkeit zu den Mahlzeiten einnehmen. Die Wirkung tritt nach 12 – 24 Stunden ein. Warnhinweis: Bei unklaren Bauchbeschwerden mit Verdacht auf Darmverschluss nicht anwenden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Folsäure (Acidum folicum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten, bis zu einer Tagesdosis von 0,5 mg | - |
+| Folsäure (Acidum folicum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten, bis zu einer Tagesdosis von 0,5 mg | – |
 
 | Frauenhaarfarn (Herba Capilli veneris) | Die getrockneten Farnwedel von Capillus veneris L. | Zur Schleimlösung bei Katarrhen der Atemwege. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -188,15 +194,17 @@
 
 | Gewürznelken (Caryophylli flos) | Ph. Eur. | Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Ginsengwurzel (Ginseng radix) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Ginsengwurzel (Ginseng radix) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
+
+| Ginsengwurzel (Ginseng radix) | Ph.Eur. | Anwendung zur Stärkung und Kräftigung bei Müdigkeits- und Schwächegefühlen als Tonikum und als Teeaufguss. Für eine Tasse Tee 1 Teelöffel fein geschnittene Droge mit kochendem Wasser übergießen, 5-10 Minuten zugedeckt stehen lassen und abseihen. Einnahme 1- bis 3mal täglich. Für Kinder unerreichbar aufbewahren. |
 
 | Glucose (Glucosum) | Ph. Eur. | Zur Energiezufuhr und bei Erschöpfungszuständen. Mehrmals täglich 1 Teelöffel voll mit Flüssigkeit einnehmen. Für Diabetiker nicht geeignet. Nach Entnahme wieder gut verschließen. |
 
 | Glycerol (Glycerolum) | Ph.Eur. | Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Guaifenesin (Guaifenesinum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Guaifenesin (Guaifenesinum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Guajazulen (Guajazulenum) | 7-Isopropyl-1,4-dimethylazulen; C15H18; Mr = 198,31 | Nur als Bestandteil von Arzneispezialitäten | - |
+| Guajazulen (Guajazulenum) | 7-Isopropyl-1,4-dimethylazulen; C15H18; Mr = 198,31 | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Hagebuttenschalen (Rosae pseudo-fructus) | Ph.Eur. | Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -226,7 +234,7 @@
 
 | Hopfenzapfen (Lupuli flos) | Ph. Eur. | Bei Erregungszuständen und Einschlafstörungen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich und vor dem Schlafengehen eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Hydroxyethylsalicylat (Hydroxyethylis salicylas) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Hydroxyethylsalicylat (Hydroxyethylis salicylas) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Ingwerwurzelstock (Zingiberis rhizoma) | Ph. Eur. | Zur Vorbeugung gegen die Symptome der Reisekrankheit, wie Schwindel, Übelkeit und Erbrechen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 15 Minuten abseihen. Mehrmals täglich 1 Tasse Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -234,11 +242,13 @@
 
 | Isländisches Moos / Isländische Flechte (Lichen islandicus) | Ph. Eur. | Zur Schleimlösung bei Katarrhen der Atemwege. Für eine Tasse Tee 1 Teelöffel voll mit Wasser 10 Minuten lang kochen und anschließend abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
+| Johanniskrautöl (Hyperici oleum) | HMPC Wichtl – Teedrogen S.305 Phytokodex | nur zur äußeren Anwendung | Zur äußeren Behandlung von leichten Entzündungen der Haut und zur Unterstützung der Heilung oberflächlicher Wunden. Nach der Anwendung Sonneneinstrahlung meiden. Für Kinder unerreichbar aufbewahren. |
+
 | Kakaobutter (Oleum Cacao) | ÖAB | Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Kaliseife (Sapo kalinus) | ÖAB | Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Kaliumguaiacolsulfonat; Sulfogaiacolum (Kalium guajacolsulfonicum) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | - |
+| Kaliumguaiacolsulfonat; Sulfogaiacolum (Kalium guajacolsulfonicum) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Kalmuswurzel (Radix Calami) | ÖAB | Zur Anregung des Appetits. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 15 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -246,27 +256,27 @@
 
 | Kamillenblüten (Matricariae flos) | Ph. Eur. | Bei Völlegefühl, Blähungen und leichten, krampfartigen Magen-Darm-Beschwerden, sowie bei Entzündungen im Mund- und Rachenraum und bei Katarrhen der oberen Atemwege. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Zur Inhalation 1 bis 2 Esslöffel voll mit kochendem Wasser übergießen. Bei Erkrankungen im Magen-Darm-Bereich 3- bis 4mal täglich eine Tasse frisch bereiteten Tee warm zwischen den Mahlzeiten trinken. Bei Entzündungen der Schleimhaut im Mund- und Rachenbereich mit einem frisch bereiteten Teeaufguss mehrmals täglich spülen und gurgeln. Bei Katarrhen der oberen Atemwege die Dämpfe eines frisch bereiteten Teeaufgusses einatmen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Kamillenöl, ätherisches (Aetheroleum Chamomillae) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | - |
+| Kamillenöl, ätherisches (Aetheroleum Chamomillae) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Kamillentinktur (Tinctura Chamomillae) | ÖAB | Bei Verdauungsbeschwerden. 3- bis 4mal täglich 15 Tropfen, zweckmäßig mit etwas warmer Flüssigkeit verdünnt, zwischen den Mahlzeiten einnehmen. Warnhinweis: Kamillentinktur enthält pro Einzeldosis etwa 0,35 g Alkohol. Für Alkoholkranke nicht geeignet. Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Kardamomen (Fructus Cardamomi) | Die getrockneten, ungebleichten Kapselfrüchte von Elettaria cardamomum (L.) WHITE et MATON. | Zur Appetitanregung. Für eine Tasse Tee 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Kardamomöl, ätherisches (Aetheroleum Cardamomi) | Das durch Wasserdampfdestillation aus den Früchten von Elettaria cardamomum (L.) WHITE et MATON gewonnene ätherische Öl | Nur als Bestandteil von Arzneispezialitäten | - |
+| Kardamomöl, ätherisches (Aetheroleum Cardamomi) | Das durch Wasserdampfdestillation aus den Früchten von Elettaria cardamomum (L.) WHITE et MATON gewonnene ätherische Öl | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Kardobenediktenkraut (Herba Cardui benedicti) | ÖAB | Zur Appetitanregung. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Katzenpfötchenblüten (Flos Stoechados) | Der getrocknete Blütenstand von Helichrysum arenarium (L.) MOENCH. | Bei leichten Gallenbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Kiefernnadelöl, ätherisches (Aetheroleum Pini silvestris) | Das durch Wasserdampfdestillation der frischen Nadeln und Zweigspitzen von Pinus silvestris L. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Kiefernnadelöl, ätherisches (Aetheroleum Pini silvestris) | Das durch Wasserdampfdestillation der frischen Nadeln und Zweigspitzen von Pinus silvestris L. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Klatschmohnblüten (Papaveris rhoeados flos) | Ph. Eur. | Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Klettenwurzel (Radix Bardanae) | Die im Herbst des ersten oder im Frühjahr des zweiten Jahres gesammelten, getrockneten Wurzeln von Arctium lappa L. | Schweißtreibend bei Erkältungskrankheiten. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Knoblauchöl, Ätherisches (Aetheroleum Allii sativi) | Das durch Wasserdampfdestillation aus den Zwiebeln von Allium sativum L. gewonnene ätherische Öl | Nur als Bestandteil von Arzneispezialitäten | - |
+| Knoblauchöl, Ätherisches (Aetheroleum Allii sativi) | Das durch Wasserdampfdestillation aus den Zwiebeln von Allium sativum L. gewonnene ätherische Öl | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Knoblauchzwiebel (Bulbus Allii sativi) | Die Zwiebel von Allium sativum L. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Knoblauchzwiebel (Bulbus Allii sativi) | Die Zwiebel von Allium sativum L. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Kohle, medizinische (Carbo activatus) | Ph. Eur. | Bei Durchfall bis zur Normalisierung des Stuhlganges. Bis 3mal täglich 1 Esslöffel voll mit Flüssigkeit einnehmen. Warnhinweis: Darf nicht bei fieberhaftem Durchfall angewendet werden. Tierkohle soll nicht mit anderen Arzneimitteln eingenommen werden, da deren Wirksamkeit vermindert werden kann. Sollten die Durchfälle länger als 3 Tage anhalten, ist ein Arzt aufzusuchen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -286,15 +296,17 @@
 
 | Kümmel (Carvi fructus) | Ph. Eur. | Bei Völlegefühl, Blähungen und leichten, krampfartigen Magen-Darm-Beschwerden. Für eine Tasse Tee 1 bis 2 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 4mal täglich eine Tasse frisch bereiteten Tee warm zwischen den Mahlzeiten trinken. Säuglinge und Kleinkinder erhalten 1 Teelöffel voll Teeaufguss, eventuell in der Flasche. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Kümmelöl, ätherisches (Aetheroleum Carvi) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | - |
+| Kümmelöl, ätherisches (Aetheroleum Carvi) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | – |
+
+| Kürbissamenöl (Cucurbitae oleum) | HMPC Wichtl – Teedrogen S. 163 | Zur Stärkung und Kräftigung der Blasenfunktion. Für Kinder unerreichbar aufbewahren. |
 
 | Lactose (Lactosum) | Ph. Eur. | Bei Verstopfung. Für Säuglinge und Kleinkinder 1 bis 3 Teelöffel voll in Breinahrung verrühren. Erwachsene nehmen 2 bis 3 Esslöffel voll ein. Warnhinweis: Milchzucker ist nicht anzuwenden bei Milchzuckerunverträglichkeit, bei Störungen des Milchzuckerstoffwechsels und bei Diabetes mellitus (Zuckerkrankheit). Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Latschenkieferöl, ätherisches (Aetheroleum Pini pumilionis) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | - |
+| Latschenkieferöl, ätherisches (Aetheroleum Pini pumilionis) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Lavendelblüten (Lavandulae flos) | Ph. Eur. | Bei Erregungszuständen, Einschlafstörungen und Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich, besonders abends vor dem Schlafengehen, eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Lavendelöl (Lavandulae aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Lavendelöl (Lavandulae aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Leinkraut (Herba Linariae) | Die getrockneten oberirdischen Teile von Linaria vulgaris MILL. | Bei Verstopfung. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -306,7 +318,7 @@
 
 | Lindenblüten (Tiliae flos) | Ph. Eur. | Zur Milderung des Hustenreizes bei Katarrhen der Atemwege. Schweißtreibend bei Erkältungskrankheiten. Für eine Tasse Tee 1 bis 2 Teelöffel voll mit kochendem Wasser übergießen und nach 5 Minuten abseihen. Mehrmals täglich, besonders in der zweiten Tageshälfte, 1 bis 2 Tassen frisch bereiteten Tee heiß trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Linolensäure (Acidum linolenicum) | Octadecantriensäure; C18H30O2;Mr 278,440 | Nur als Bestandteil von Arzneispezialitäten | - |
+| Linolensäure (Acidum linolenicum) | Octadecantriensäure; C18H30O2;Mr 278,440 | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Lorbeerblätter (Folium Lauri) | Die getrockneten Laubblätter von Laurus nobilis L. | Zur Förderung der Verdauung. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 1- bis 2mal täglich eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -318,7 +330,7 @@
 
 | Majorankraut (Herba Majoranae) | Die während der Blütezeit gesammelten und von den Stängeln abgestreiften, getrockneten Blätter und Blüten von Origanum majorana L. (Majorana hortensis MOENCH.). | Bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich 1 Tasse frisch bereiteten Tee 1/2 Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Majoranöl, ätherisches (Aetheroleum Majoranae) | Das durch Wasserdampfdestillation aus den Früchten von Origanum majorana L. (Majorana hortensis MOENCH.) gewonnene ätherische Öl | Nur als Bestandteil von Arzneispezialitäten | - |
+| Majoranöl, ätherisches (Aetheroleum Majoranae) | Das durch Wasserdampfdestillation aus den Früchten von Origanum majorana L. (Majorana hortensis MOENCH.) gewonnene ätherische Öl | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Malvenblätter, Käsepappelblätter (Folium Malvae) | ÖAB | Bei Katarrhen der oberen Atemwege sowie bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich und abends vor dem Schlafengehen 1 Tasse Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -330,21 +342,23 @@
 
 | Mariendistelfrüchte (Fructus Cardui Mariae) | Die reifen, vom Pappus befreiten Früchte von Silybum marianum GAERTNER. | Bei Verdauungsbeschwerden. Für eine Tasse Tee wird 1 Teelöffel voll Mariendistelfrüchte zerstoßen und mit kochendem Wasser übergossen. Nach 10 Minuten wird abgeseiht. 3- bis 4mal täglich eine Tasse frisch bereiteten Tee mäßig warm eine halbe Stunde vor den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
+| Mariendistelkraut (Cardui mariae herba) | Wichtl – Teedrogen S. 112 | Anwendung als Tee zur Unterstützung der Verdauung. ½ Teelöffel fein zerschnittener Droge mit siedendem Wasser übergießen und nach 5-10 Minuten abseihen. Täglich 2-3 Tassen. Für Kinder unerreichbar aufbewahren. |
+
 | Mateblätter (Folium Mate) | Die getrockneten Laubblätter von Ilex paraguariensis SAINT-HILAIRE. | Zur Anregung bei Müdigkeit. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 5 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Meisterwurzel (Radix Imperatoriae) | Der im Frühjahr oder Herbst gesammelte, getrocknete von den Wurzeln befreite Wurzelstock von Peucedanum ostruthium L. | Zur Förderung der Verdauung. Für eine Tasse Tee 1 Teelöffel voll mit Wasser kochen und nach 15 Minuten abseihen. Alle 2 Stunden 1 Esslöffel voll einnehmen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Melissenblätter (Melissae folium) | Ph. Eur. | Bei Einschlafstörungen und bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich 1 Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Melissenöl, ätherisches (Aetheroleum Melissae) | Das durch Wasserdampfdestillation aus den Blättern von Melissa officinalis L. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Melissenöl, ätherisches (Aetheroleum Melissae) | Das durch Wasserdampfdestillation aus den Blättern von Melissa officinalis L. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Menthol (Levomentholum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Menthol (Levomentholum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Menthol, racemisches (Mentholum racemicum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Menthol, racemisches (Mentholum racemicum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Minzöl (Aetheroleum Menthae arvensis) | Das durch Wasserdampfdestillation und anschließender teilweiser Abtrennung des Menthols sowie Rektifizierung aus dem frischen, blühenden Kraut von Mentha arvensis L. var. piperascens HOLMES ex CHRISTY gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Minzöl (Aetheroleum Menthae arvensis) | Das durch Wasserdampfdestillation und anschließender teilweiser Abtrennung des Menthols sowie Rektifizierung aus dem frischen, blühenden Kraut von Mentha arvensis L. var. piperascens HOLMES ex CHRISTY gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Mistelkraut (Herba Visci) | Die vor der Fruchtbildung gesammelten, getrockneten Blätter und Zweige von Viscum album L. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Mistelkraut (Herba Visci) | Die vor der Fruchtbildung gesammelten, getrockneten Blätter und Zweige von Viscum album L. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Myrrhe (Myrrha) | Ph. Eur. | Nicht zum Einnehmen. Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -352,11 +366,11 @@
 
 | Natriumhydrogencarbonat (Natrii hydrogenocarbonas) | Ph. Eur. | Bei Sodbrennen 1 Teelöffel voll in Wasser gelöst einnehmen. Hinweis: Bei Einnahme größerer Mengen wird der Magensaft alkalisch, wodurch vorübergehend die Verdauung aufgehoben wird. Bei länger andauernden Beschwerden ist ein Arzt aufzusuchen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Nelkenöl (Caryophylli floris aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Nelkenöl (Caryophylli floris aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Nerventee (Species sedativae) | ÖAB | Bei Erregungszuständen und Einschlafstörungen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 2- bis 3mal täglich und vor dem Schlafengehen eine Tasse frisch bereiteten Tee trinken. Warnhinweis: Nerventee enthält 60 % Baldrianwurzel. Dieses Arzneimittel kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Nicotinamid (Nicotinamidum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Nicotinamid (Nicotinamidum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Odermennigkraut (Agrimoniae herba) | Ph. Eur. | Bei Entzündungen der Mund- und Rachenschleimhaut. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich mit frisch bereitetem Tee spülen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -370,7 +384,9 @@
 
 | Paraffin, Flüssiges (Paraffinum liquidum) | Ph.Eur. | Nicht zum Einnehmen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Pepsin (Pepsini pulvis) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Passionsblumenkraut (Passiflorae herba) | HMPC Wichtl – Teedrogen S. 430 Phytokodex | Anwendung als Teeaufguss bei Einschlafstörungen und nervösen Unruhezuständen. 1 Teelöffel fein geschnittene Droge mit kochendem Wasser übergießen, nach 5-10 Minuten abseihen. Täglich 1-2 Tassen. Warnhinweis: Zubereitung kann die Reaktionsfähigkeit und Verkehrstüchtigkeit beeinträchtigen. Für Kinder unerreichbar aufbewahren. |
+
+| Pepsin (Pepsini pulvis) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Petersilienwurzel (Radix Petroselini) | Die im Frühjahr gesammelte, getrocknete Wurzel, von Petroselinum crispum MILL. | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege, bei Harngrieß und zur Vorbeugung von Harnsteinen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -380,7 +396,7 @@
 
 | Pfefferminzblätter (Menthae piperitae folium) | Ph. Eur. | Bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 3- bis 4mal täglich 1 Tasse frisch bereiteten Tee warm zwischen den Mahlzeiten trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Pfefferminzöl (Menthae piperitae aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Pfefferminzöl (Menthae piperitae aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Pfefferminzspiritus (Spiritus Menthae) | ÖAB | Bei Verdauungsbeschwerden. 3- bis 4 mal täglich 15 Tropfen, zweckmäßig mit etwas Flüssigkeit verdünnt, zwischen den Mahlzeiten einnehmen. Warnhinweis: Pfefferminzspiritus enthält pro Einzeldosis etwa 0,35 g Alkohol. Für Alkoholkranke nicht geeignet. Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -396,9 +412,9 @@
 
 | Primelwurzel (Primulae radix) | Ph. Eur. | Zur Förderung der Schleimbildung bei Katarrhen der oberen Atemwege. Für eine Tasse Tee 1/2 Teelöffel voll mit kaltem Wasser ansetzen, zum Sieden erhitzen, 5 Minuten lang stehen lassen und anschließend abseihen. Mehrmals täglich, besonders morgens nach dem Aufstehen und abends vor dem Schlafengehen, 1 Tasse frisch bereiteten Tee möglichst heiß trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Propanol (Propanolum) | n-Propanol; C3H8O; Mr = 60,09 | Nur als Bestandteil von Arzneispezialitäten | - |
+| Propanol (Propanolum) | n-Propanol; C3H8O; Mr = 60,09 | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Pyridoxinhydrochlorid (Pyridoxini hydrochloridum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Pyridoxinhydrochlorid (Pyridoxini hydrochloridum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Queckenwurzelstock (Graminis rhizoma) | Ph. Eur. | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege, bei Harngrieß und zur Vorbeugung von Harnsteinen sowie bei Katarrhen der oberen Atemwege. Für eine Tasse Tee 4 Teelöffel voll mit Wasser 15 Minuten lang kochen und anschließend abseihen. Bis zu 4mal täglich 1 Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -410,9 +426,9 @@
 
 | Ratanhiawurzel (Ratanhiae radix) | Ph. Eur. | Bei Entzündungen von Zahnfleisch und Mundschleimhaut. Für eine Tasse Zubereitung 1 Teelöffel voll Ratanhiawurzel mit Wasser 15 Minuten lang kochen und anschließend abseihen. 2- bis 3mal täglich mit der frisch bereiteten Abkochung spülen oder gurgeln. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Rautenkraut (Herba Rutae) | Die zur Blütezeit gesammelten, getrockneten oberirdischen Teile von Ruta graveolens L. var. vulgaris WILLIK. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Rautenkraut (Herba Rutae) | Die zur Blütezeit gesammelten, getrockneten oberirdischen Teile von Ruta graveolens L. var. vulgaris WILLIK. | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Riboflavin (Riboflavinum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Riboflavin (Riboflavinum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Riesengoldrutenkraut (Solidaginis herba) | Ph. Eur. | Zur Erhöhung der Harnmenge bei Katarrhen der ableitenden Harnwege, bei Harngrieß und zur Vorbeugung von Harnsteinen. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -420,11 +436,13 @@
 
 | Rosmarinblätter (Rosmarini folium) | Ph. Eur. | Bei Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 15 Minuten abseihen. 2- bis 3mal täglich eine Tasse frisch bereiteten Tee trinken. Warnhinweis: Zubereitungen aus Rosmarinblättern sollen während der Schwangerschaft nicht eingenommen werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Rosmarinöl (Rosmarini aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Rosmarinöl (Rosmarini aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
+
+| Rosskastanientinktur (Hippocastani tinctura) | HMPC Wichtl – Teedrogen S. 300 | nur als Bestandteil von Arzneispezialitäten und nur zur äußeren Anwendung | Zur äußerlichen Behandlung bei Erkrankungen der Beinvenen. Für Kinder unerreichbar aufbewahren. |
 
 | Salbeiblätter (Salviae officinalis folium) | Ph. Eur. | Bei Entzündungen von Zahnfleisch, Mund- und Rachenschleimhaut sowie bei Verdauungsbeschwerden. Zur Behandlung von Verdauungsbeschwerden für eine Tasse Tee 1/2 Teelöffel voll, zur Behandlung von Entzündungen im Bereich der Mundhöhle 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Bei Entzündungen der Schleimhaut im Mund- und Rachenbereich mehrmals täglich mit einem noch warmen Teeaufguss spülen oder gurgeln. Zur Behandlung von Verdauungsbeschwerden mehrmals täglich 1 Tasse warmen Tee 1/2 Stunde vor den Mahlzeiten trinken. Salbeitee soll nicht über längere Zeit eingenommen werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Salbeiöl, ätherisches (Aetheroleum Salviae) | Das durch Wasserdampfdestillation aus dem Kraut von Salvia officinalis L. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Salbeiöl, ätherisches (Aetheroleum Salviae) | Das durch Wasserdampfdestillation aus dem Kraut von Salvia officinalis L. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Salbeitinktur (Salviae tinctura) | Ph. Eur. | Bei Entzündungen von Zahnfleisch, Mund- und Rachenschleimhaut. Zur Mundspülung 1 Teelöffel voll auf 1 Glas Wasser verdünnt anwenden. Nicht trinken! Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -448,7 +466,7 @@
 
 | Sonnentaukraut (Herba Droserae) | Die getrockneten, oberirdischen Teile von Drosera ramentacea BURCH. ex HARV. et SOND. | Zur Linderung von Krampf- und Reizhusten. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. 3- bis 4mal täglich eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Spiköl, ätherisches (Aetheroleum Spicae) | Das durch Wasserdampfdestillation der Blüten von Lavandula latifolia MEDIK. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Spiköl, ätherisches (Aetheroleum Spicae) | Das durch Wasserdampfdestillation der Blüten von Lavandula latifolia MEDIK. gewonnene ätherische Öl. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Spitzwegerichblätter (Folium Plantaginis) | ÖAB | Bei Katarrhen der oberen Luftwege und bei Entzündungen der Mund- und Rachenschleimhaut. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich 1 Tasse frisch bereiteten Tee langsam trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -460,23 +478,29 @@
 
 | Stockrosenblüten (Flos Malvae arboreae) | Die mit den Kelchen gesammelten, völlig entwickelten, gut getrockneten Blüten von Althaea rosea L. | Innerlich: Bei Entzündungen von Zahnfleisch und Mundschleimhaut, Katarrhen der oberen Atemwege sowie bei Verdauungsbeschwerden. 2 gehäufte Teelöffel Stockrosenblüten mit 1/4 Liter lauwarmem Wasser übergießen, 5 bis 10 Stunden ziehen lassen und gelegentlich umrühren. Tee erwärmen und dreimal täglich eine Tasse trinken; bei Zahnfleischentzündungen gurgeln. Äußerlich: Als Umschlag bei Furunkeln, Hautrötungen, Juckreiz und leichten Verbrennungen. Für einen Umschlag 2 Teelöffel Stockrosenblüten mit 250 ml Wasser 10 bis 15 Minuten leicht aufkochen. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Süßholzwurzel (Liquiritiae radix) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Süßholzwurzel (Liquiritiae radix) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
+
+| Taigawurzel (Eleutherococci radix) | Ph.Eur. | Anwendung als Tee zur Stärkung und Kräftigung bei Müdigkeits- und Schwächegefühlen. 1 Teelöffel Droge mit 150ml kochendem Wasser übergießen, 5-10 Minuten ziehen lassen und abseihen. 1-3 Tassen Tee über den Tag verteilt trinken. Für Kinder unerreichbar aufbewahren. |
 
 | Tausendgüldenkraut (Centaurii herba) | Ph. Eur. | Zur Anregung des Appetits. Für eine Tasse Tee ein Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Eine Tasse frisch bereiteten Tee mäßig warm 1/2 Stunde vor den Mahlzeiten trinken. Warnhinweis: Tausendgüldenkrauttee darf nicht bei Magen- und Darmgeschwüren angewendet werden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Teeblätter (Folium Theae) | Die fermentierten und getrockneten jungen Laubblätter nebst der Blätterknospe von Camellia sinensis (L.) O. KUNZE (Thea sinensis L.). | Zur Anregung bei Müdigkeit: Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 2 bis 5 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee trinken. Bei leichten Durchfällen: Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Terpentinöl, gereinigtes ätherisches (Aetheroleum Terebinthinae rectificatum) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | - |
+| Terpentinöl, gereinigtes ätherisches (Aetheroleum Terebinthinae rectificatum) | ÖAB | Nur als Bestandteil von Arzneispezialitäten | – |
 
-| Thiaminchloridhydrochlorid (Thiamini hydrochloridum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Teufelskrallenwurzel (Harpagophyti radix) | Ph.Eur. | Anwendung als Tee bei Gelenksschmerzen. Bei Gelenksschmerzen 1 Teelöffel mit 300-500 ml kochendem Wasser übergießen und 8 Stunden bei Raumtemperatur stehen lassen, dann abseihen. In 3 Portionen über den Tag verteilt trinken. Für Kinder unerreichbar aufbewahren. |
+
+| Thiaminchloridhydrochlorid (Thiamini hydrochloridum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Thymian (Thymi herba) | Ph. Eur. | Bei Katarrhen der oberen Atemwege. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Mehrmals täglich eine Tasse frisch bereiteten Tee trinken. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Thymianöl (Thymi aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Thymianöl (Thymi aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
+
+| Thymianöl (Thymi aetheroleum) | Ph.Eur. | Nur zur äußerlichen Anwendung als Badezusatz bei Katarrhen der oberen Atemwege. 4-5 Tropfen dem Badewasser zusetzen. Nicht geeignet für Kinder unter 12 Jahren. Für Kinder unerreichbar aufbewahren. |
 
 | Thymiansirup (Sirupus Thymi) | ÖAB | Bei Katarrhen der oberen Atemwege. 3- bis 4mal täglich 1 Esslöffel (Kinder 1 Teelöffel) voll einnehmen. Für Diabetiker nicht geeignet. Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| /Dokumente/Bundesnormen/NOR40050856/image001.png -Tocopherol und /Dokumente/Bundesnormen/NOR40050856/image001.png -Tocopherolacetat ( /Dokumente/Bundesnormen/NOR40050856/image001.png -Tocopherolum und /Dokumente/Bundesnormen/NOR40050856/image001.png Tocopherylis acetas) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| /Dokumente/Bundesnormen/NOR40162912/hauptdokument.img1is.png -Tocopherol und /Dokumente/Bundesnormen/NOR40162912/hauptdokument.img2is.png -Tocopherolacetat ( /Dokumente/Bundesnormen/NOR40162912/hauptdokument.img3is.png -Tocopherolum und /Dokumente/Bundesnormen/NOR40162912/hauptdokument.img4is.png Tocopherylis acetas) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Trockenhefe (Faex medicinalis siccata) | ÖAB | Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
@@ -522,13 +546,13 @@
 
 | Wollwachs (Adeps lanae) | Ph.Eur. | Nach Entnahme wieder dicht verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Zimtöl (Cinnamomi zeylanici corticis aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Zimtöl (Cinnamomi zeylanici corticis aetheroleum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Zimtrinde (Cinnamomi cortex) | Ph. Eur. | Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Warnhinweis: Bei Magen- oder Darmgeschwüren und in der Schwangerschaft sind Zimtrindenzubereitungen nicht anzuwenden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
 | Zimtrinde, chinesische (Cortex Cinnamomi chinensis) | Die getrocknete Rinde 2-3 cm dicker Zweige von Cinnamomum aromaticum NEES (= C. cassia BLUME). | Bei leichten Verdauungsbeschwerden. Für eine Tasse Tee 1 Teelöffel voll mit kochendem Wasser übergießen und nach 10 Minuten abseihen. Warnhinweis: Bei Magen- oder Darmgeschwüren und in der Schwangerschaft sind Zimtrindenzubereitungen nicht anzuwenden. Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
-| Zinkoxid (Zinci oxidum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | - |
+| Zinkoxid (Zinci oxidum) | Ph. Eur. | Nur als Bestandteil von Arzneispezialitäten | – |
 
 | Zinkoxydsalbe (Unguentum Zinci oxydati) | ÖAB | Bei Wundsein der Haut durch Scheuern oder Feuchtigkeit sowie bei rissiger Haut. Zinkoxydsalbe ein- bis mehrmals täglich auf die betroffenen Hautpartien auftragen und mit Mull abdecken. Vor der Anwendung anderer Salben ist die Zinkoxydsalbe vollständig zu entfernen. Nicht bei Überempfindlichkeit gegenüber Wollwachsalkoholen anwenden! Nach Entnahme wieder gut verschließen. Für Kinder unerreichbar aufbewahren. |
 
