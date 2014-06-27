@@ -2,17 +2,17 @@
 
 ## Bezugslinien
 
-### Bild 1: Bezugslinie G2
+### Bild 1: kinematische Bezugslinie G2
 
 ### für Schienenfahrzeuge, die nicht freizügig im grenzüberschreitenden Verkehr eingesetzt werden (Maße in mm)
 
-/Dokumente/Bundesnormen/NOR40102561/image001.png
+/Dokumente/Bundesnormen/NOR40163573/image001.png
 
 ### Bild 2: Unterer Teil der Bezugslinie für Schienenfahrzeuge, die Gleisbremsen in Bremsstellung oder sonstige aktivierte Verschub- oder Abbremsvorrichtungen befahren dürfen.
 
 ### (Maße in mm)
 
-/Dokumente/Bundesnormen/NOR40102561/image002.png
+/Dokumente/Bundesnormen/NOR40163573/image002.png
 
 (a) Bereich nicht in unmittelbarer Nähe der Räder
 
@@ -50,7 +50,7 @@ anliegt. (Abhängig von der Spurerweiterung)
 
 ### (Maße in mm)
 
-/Dokumente/Bundesnormen/NOR40102561/image003.png
+/Dokumente/Bundesnormen/NOR40163573/image003.png
 
 (a) Bereich nicht in unmittelbarer Nähe der Räder
 
@@ -74,14 +74,14 @@ anliegt. (Abhängig von der Spurerweiterung)
 
 (5) Rollebene
 
-### Bild 4: Bezugslinie für Stromabnehmer
+### Bild 4: kinematische Bezugslinie für Stromabnehmer
 
 ### (Maße in mm)
 
-/Dokumente/Bundesnormen/NOR40102561/image004.png
+/Dokumente/Bundesnormen/NOR40163573/image004.png
 
-### Bild 5: Bezugslinie G1
+### Bild 5: kinematische Bezugslinie G1
 
 ### für Schienenfahrzeuge, die freizügig im grenzüberschreitenden Verkehr eingesetzt werden
 
-/Dokumente/Bundesnormen/NOR40102561/image005.png
+/Dokumente/Bundesnormen/NOR40163573/image005.png
