@@ -4,6 +4,6 @@
 
 ## Zinsrisiko
 
-## gemäß § 13 Abs. 1 Z 2 VERA-V
+## gemäß § 13 Abs. 1 Z 2 und Abs. 2 VERA-V
 
-(Anm.: Anlagen D3b und E3b als PDF dokumentiert)
+(Anm.: Anlage D3b und E3b als PDF dokumentiert)
