@@ -6,29 +6,31 @@
 
 | 1. | Quecksilber in einseitig gesockelten (Kompakt-) Leuchtstofflampen, die folgende Werte (je Brennstelle) nicht übersteigen: |
 
-| 1a. | Für allgemeine Beleuchtungszwecke 30 W: 5 mg | Am 31. Dezember 2011 abgelaufen; nach dem 31. Dezember 2011 durften bis zum 31. Dezember 2012 3,5 mg je Brennstelle verwendet werden; ab dem 1. Jänner 2013 dürfen 2,5 mg je Brennstelle verwendet werden. |
+| 1a. | Für allgemeine Beleuchtungszwecke 30 W: 2,5 mg |
 
-| 1b. | Für allgemeine Beleuchtungszwecke ≥ 30 W und 50 W: 5 mg | Am 31. Dezember 2011 abgelaufen; ab dem 1. Jänner 2012 dürfen 3,5 mg je Brennstelle verwendet werden. |
+| 1b. | Für allgemeine Beleuchtungszwecke ≥ 30 W und 50 W: 3,5 mg |
 
 | 1c. | Für allgemeine Beleuchtungszwecke ≥ 50 W und 150 W: 5 mg |
 
 | 1d. | Für allgemeine Beleuchtungszwecke ≥ 150 W: 15 mg |
 
-| 1e. | Für allgemeine Beleuchtungszwecke mit runder oder quadratischer Bauform und einem Röhrendurchmesser von ≤ 17 mm | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 7 mg je Brennstelle verwendet werden. |
+| 1e. | Für allgemeine Beleuchtungszwecke mit runder oder quadratischer Bauform und einem Röhrendurchmesser von ≤ 17 mm: 7 mg |
 
 | 1f. | Für besondere Verwendungszwecke: 5 mg |
 
+| 1g. | Für allgemeine Beleuchtungszwecke 30W mit einer Lebensdauer von 20 000 Stunden oder mehr: 3,5 mg | Läuft am 31. Dezember 2017 ab. |
+
 | 2a. | Quecksilber in beidseitig gesockelten linearen Leuchtstofflampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Lampe) nicht übersteigen: |
 
-| 2a. I | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 9 mm (zB T2): 5 mg | Am 31. Dezember 2011 abgelaufen; ab dem 1. Jänner 2012 dürfen 4 mg je Lampe verwendet werden. |
+| 2a. I | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 9 mm (zB T2): 4 mg |
 
-| 2a. II | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von ≥ 9 mm und ≤ 17 mm (zB T5): 5 mg | Am 31. Dezember 2011 abgelaufen; ab dem 1. Jänner 2012 dürfen 3 mg je Lampe verwendet werden. |
+| 2a. II | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von ≥ 9 mm und ≤ 17 mm (zB T5): 3 mg |
 
-| 2a. III | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 17 mm und ≤ 28 mm (zB T8): 5 mg | Am 31. Dezember 2011 abgelaufen; ab dem 1. Jänner 2012 dürfen 3,5 mg je Lampe verwendet werden. |
+| 2a. III | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 17 mm und ≤ 28 mm (zB T8): 3,5 mg |
 
-| 2a. IV | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 28 mm (zB T12): 5 mg | Am 31. Dezember 2012 abgelaufen; ab dem 1. Jänner 2013 dürfen 3,5 mg je Lampe verwendet werden. |
+| 2a. IV | Tri-Phosphor-Lampen mit normaler Lebensdauer und einem Röhrendurchmesser von 28 mm (zB T12): 3,5 mg |
 
-| 2a. V | Tri-Phosphor-Lampen mit langer Lebensdauer (≥ 25 000 Std.): 8 mg | Am 31. Dezember 2011 abgelaufen; ab dem 1. Jänner 2012 dürfen 5 mg je Lampe verwendet werden. |
+| 2a. V | Tri-Phosphor-Lampen mit langer Lebensdauer (≥ 25 000 Std.): 5 mg |
 
 | 2b. | Quecksilber in anderen Leuchtstofflampen, die folgende Werte (je Lampe) nicht übersteigen: |
 
@@ -36,41 +38,43 @@
 
 | 2b. II | Nichtlineare Halophosphatlampen (alle Durchmesser): 15 mg | Läuft am 13. April 2016 ab. |
 
-| 2b. III | Nichtlineare Tri-Phosphor-Lampen mit einem Röhrendurchmesser von 17 mm (zB T9) | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 15 mg je Lampe verwendet werden. |
+| 2b. III | Nichtlineare Tri-Phosphor-Lampen mit einem Röhrendurchmesser von 17 mm (zB T9): 15 mg |
 
-| 2b. IV | Lampen für andere allgemeine Beleuchtungszwecke und für besondere Verwendungszwecke (zB Induktionslampen) | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 15 mg je Lampe verwendet werden. |
+| 2b. IV | Lampen für andere allgemeine Beleuchtungszwecke und für besondere Verwendungszwecke (zB Induktionslampen): 15 mg |
 
 | 3. | Quecksilber in CCFL- (cold cathode fluorescent lamps) und EEFL-Lampen (external electrode fluorescent lamps) für besondere Verwendungszwecke, die folgende Werte (je Lampe) nicht übersteigen |
 
-| 3a. | Kurze Lampen (≤ 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 3,5 mg je Lampe verwendet werden. |
+| 3a. | Kurze Lampen (≤ 500 mm): 3,5 mg |
 
-| 3b. | Mittellange Lampen ( 500 mm und ≤ 1 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 5 mg je Lampe verwendet werden. |
+| 3b. | Mittellange Lampen ( 500 mm und ≤ 1 500 mm): 5 mg |
 
-| 3c. | Lange Lampen ( 1 500 mm) | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 13 mg je Lampe verwendet werden. |
+| 3c. | Lange Lampen ( 1 500 mm): 13 mg |
 
-| 4a. | Quecksilber in anderen Niederdruckentladungslampen (je Lampe) | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 15 mg je Lampe verwendet werden. |
+| 4a. | Quecksilber in anderen Niederdruckentladungslampen (je Lampe): 15 mg |
 
 | 4b. | Quecksilber in Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die bei Lampen mit verbessertem Farbwiedergabeindex Ra 60 folgende Werte (je Brennstelle) nicht übersteigen: |
 
-| 4b. I | P ≤ 155 W | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 30 mg je Brennstelle verwendet werden. |
+| 4b. I | P ≤ 155 W: 30 mg |
 
-| 4b. II | 155 W P ≤ 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 40 mg je Brennstelle verwendet werden. |
+| 4b. II | 155 W P ≤ 405 W: 40 mg |
 
-| 4b. III | P 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 40 mg je Brennstelle verwendet werden. |
+| 4b. III | P 405 W: 40 mg |
 
 | 4c. | Quecksilber in anderen Hochdrucknatrium(dampf)lampen für allgemeine Beleuchtungszwecke, die folgende Werte (je Brennstelle) nicht übersteigen: |
 
-| 4c. I | P ≤ 155 W | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 25 mg je Brennstelle verwendet werden. |
+| 4c. I | P ≤ 155 W: 25 mg |
 
-| 4c. II | 155 W P ≤ 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 30 mg je Brennstelle verwendet werden. |
+| 4c. II | 155 W P ≤ 405 W: 30 mg |
 
-| 4c. III | P 405 W | Unbegrenzte Verwendung bis 31. Dezember 2011; ab dem 1. Jänner 2012 dürfen 40 mg je Brennstelle verwendet werden. |
+| 4c. III | P 405 W: 40 mg |
 
 | 4d. | Quecksilber in Hochdruckquecksilber(dampf)lampen (HPMV) | Läuft am 13. April 2015 ab. |
 
 | 4e. | Quecksilber in Metallhalidlampen (MH) |
 
 | 4f. | Quecksilber in anderen Entladungslampen für besondere Verwendungszwecke, die in diesem Anhang nicht gesondert aufgeführt sind |
+
+| 4g. | Quecksilber in handgefertigten Leuchtstoffentladungsröhren zur Verwendung in Anzeigen, Dekorations-, Architektur- und Spezialbeleuchtungen und in Lichtkunstwerken, wobei der Quecksilbergehalt folgende Mengen nicht überschreiten darf: a) 20 mg je Elektrodenpaar + 0,3 mg je cm Röhrenlänge, jedoch nicht mehr als 80 mg, für Anwendungen im Freien sowie für Anwendungen in Innenräumen bei Temperaturen unter 20°C; b) 15 mg je Elektrodenpaar + 0,24 mg je cm Röhrenlänge, jedoch nicht mehr als 80 mg, für alle anderen Anwendungen in Innenräumen | Läuft am 31. Dezember 2018 ab. |
 
 | 5a. | Blei im Glas von Kathodenstrahlröhren |
 
@@ -90,7 +94,9 @@
 
 | 7c. II | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von 125 V AC oder 250 V DC oder darüber |
 
-| 7c. III | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC | Läuft am 1. Jänner 2013 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2013 in Verkehr gebracht wurden. |
+| 7c. III | Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC | Am 1. Jänner 2013 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2013 in Verkehr gebracht wurden. |
+
+| 7c IV | Blei in PZT-basierten dielektrischen Keramikwerkstoffen für Kondensatoren, die Teiol integrierter Schaltkreise oder diskreter Halbleiter sind. | Läuft am 21. Juli 2016 ab. |
 
 | 8a. | Cadmium und Cadmiumverbindungen in Thermosicherungen vom Typ ‚one shot pellet‘ | Am 1. Jänner 2012 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2012 in Verkehr gebracht wurden. |
 
@@ -102,7 +108,7 @@
 
 | 11a. | Blei in ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden |
 
-| 11b. | Blei in anderen als ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Läuft am 1. Jänner 2013 ab. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2013 in Verkehr gebracht wurden. |
+| 11b. | Blei in anderen als ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Am 1. Jänner 2013 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2013 in Verkehr gebracht wurden. |
 
 | 12. | Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul. | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden. |
 
@@ -114,7 +120,7 @@
 
 | 15. | Blei in Loten zum Herstellen einer stabilen elektrischen Verbindung zwischen dem Halbleiterchip und dem Schaltungsträger in integrierten Flip-Chip-Baugruppen |
 
-| 16. | Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens | Läuft am 1. September 2013 ab. |
+| 16. | Blei in stabförmigen Glühlampen mit eingeschmolzener Innenbeschichtung des Kolbens | Am 1. September 2013 abgelaufen. |
 
 | 17. | Bleihalogenide als Strahlungszusatz in Hochdruck-Gasentladungslampen (HID-Lampen) für professionelle Reprografieanwendungen |
 
@@ -157,3 +163,7 @@
 | 38. | Cadmium und Cadmiumoxid in Dickschichtpasten, die auf Aluminium-gebundenem Berylliumoxid eingesetzt werden |
 
 | 39. | Cadmium in farbkonvertierenden II–VI-basierten LEDs ( 10 μg Cd je mm2 Licht emittierende Fläche) zur Verwendung in Halbleiter-Beleuchtungen oder Display-Systemen | Läuft am 1. Juli 2014 ab. |
+
+| 40. | Cadmium in Fotowiderständen für analoge Optokoppler in professionellen Audioanlagen | Am 31. Dezember 2013 abgelaufen. |
+
+| 41. | Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, die aus technischen Gründen direkt auf dem oder im Kurbelgehäuse oder Zylinder von handgeführten Verbrennungsmotoren (Klassen SH:1, SH:2, SH:3 der Richtlinie 97/68/EG des Europäischen Parlaments und des Rates) angebracht werden müssen | Läuft am 31. Dezember 2018 ab.“ |

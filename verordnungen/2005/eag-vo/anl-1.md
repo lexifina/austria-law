@@ -1,6 +1,6 @@
 ### Anhang 1
 
-### Von dieser Verordnung erfasste Gerätekategorien
+## Gerätekategorien (bis 14. August 2018)
 
 ### 1. Haushaltsgroßgeräte
 
@@ -18,13 +18,13 @@ Laptops (einschließlich CPU, Maus, Bildschirm und Tastatur);
 
 Notebooks; elektronische Notizbücher; Drucker; Kopiergeräte;
 
-elektrische und elektronische Schreibmaschinen; Taschen- und Tischrechner; sonstige Produkte und Geräte zur Erfassung, Speicherung, Verarbeitung, Darstellung oder Übermittlung von Informationen mit elektronischen Mitteln; Benutzerendgeräte und - systeme; Faxgeräte; Telexgeräte; Telefone; Münz- und Kartentelefone;
+elektrische und elektronische Schreibmaschinen; Taschen- und Tischrechner; sonstige Produkte und Geräte zur Erfassung, Speicherung, Verarbeitung, Darstellung oder Übermittlung von Informationen mit elektronischen Mitteln; Benutzerendgeräte und systeme; Faxgeräte; Telexgeräte; Telefone; Münz- und Kartentelefone;
 
 schnurlose Telefone; Mobiltelefone; Anrufbeantworter; sonstige Produkte oder Geräte zur Übertragung von Tönen, Bildern oder sonstigen Informationen mit Telekommunikationsmitteln
 
-### 4. Geräte der Unterhaltungselektronik
+### 4. Geräte der Unterhaltungselektronik und Photovoltaikmodule
 
-zB Radiogeräte; Fernsehgeräte; Videokameras; Videorekorder; Hi-Fi-Anlagen; Audio-Verstärker; Musikinstrumente; sonstige Produkte oder Geräte zur Aufnahme oder Wiedergabe von Tönen oder Bildern, einschließlich Signalen, oder andere Technologien zur Übertragung von Tönen und Bildern mit anderen als Telekommunikationsmitteln
+zB Radiogeräte; Fernsehgeräte; Videokameras; Videorekorder; Hi-Fi-Anlagen; Audio-Verstärker; Musikinstrumente; sonstige Produkte oder Geräte zur Aufnahme oder Wiedergabe von Tönen oder Bildern, einschließlich Signalen, oder andere Technologien zur Übertragung von Tönen und Bildern mit anderen als Telekommunikationsmitteln, Photovoltaikmodule
 
 ### 5. Beleuchtungskörper
 
@@ -32,7 +32,7 @@ zB Leuchten für Leuchtstofflampen; Leuchtstofflampen: stabförmige Leuchtstoffl
 
 sonstige Gasentladungslampen: Natriumdampflampe-Niederdruck, Natriumdampflampe-Hochdruck, Quecksilberlampen, Metalldampflampen;
 
-Betriebsgeräte/Geräte für die Ausbreitung oder Steuerung von Licht mit Ausnahme von Leuchten für Glühlampen: zB Regelungsgeräte
+Betriebsgeräte/Geräte für die Ausbreitung oder Steuerung von Licht mit Ausnahme von Leuchten für Glühlampen:
 
 ### 6. Elektrische und elektronische Werkzeuge (mit Ausnahme ortsfester industrieller Großwerkzeuge)
 

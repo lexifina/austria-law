@@ -4,7 +4,7 @@
 
 ### 1. Massenanteil an Elektro- und Elektronikgeräten
 
-Für die Berechnung des Massenanteils sind die seit Beginn des Kalenderjahres als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte je Sammel- und Behandlungskategorie heranzuziehen.
+Für die Berechnung des Massenanteils sind die seit Beginn eines Kalenderquartals von Sammel- und Verwertungssystemen als in Verkehr gesetzt oder zum Eigengebrauch importiert gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte je Sammel- und Behandlungskategorie heranzuziehen.
 
 Der Massenanteil ist getrennt für jedes Sammel- und Verwertungssystem je Kalenderquartal zu ermitteln und ist jeweils bis spätestens zwei Wochen nach Ablauf der Meldefrist gemäß § 23 festzusetzen und wird für die Berechnung des Verpflichtungsanteils des nächstfolgenden Kalenderquartals wirksam.
 
@@ -30,9 +30,7 @@ Die im Rahmen der eigenen Sammelleistung gesammelten Massen werden erst berücks
 
 Die Koordinierungsstelle prüft die eingelangten Meldungen gemäß § 17 Abs. 3 unverzüglich auf Plausibilität und berechnet entsprechend den gemeldeten Massen den Verpflichtungsanteil des Sammel- und Verwertungssystems neu.
 
-### 3. Bestimmung des Anteils der vor dem 13. August 2005 in Verkehr gesetzten und als Abfall anfallenden Elektro- und Elektronikgeräte für private Haushalte an den Elektro- und Elektronik-Altgeräten aus privaten Haushalten
-
-Die Koordinierungsstelle hat mindestens einmal jährlich durch geeignete Methoden (Müllanalysen, Marktanalysen, fundierte Schätzungen) je Sammel- und Behandlungskategorie den Anteil der vor dem 13. August 2005 in Verkehr gesetzten Elektro- und Elektronikgeräte für private Haushalte, die in einem Kalenderjahr als Abfall anfallen, an den in diesem Kalenderjahr insgesamt anfallenden Elektro- und Elektronik-Altgeräten aus privaten Haushalten zu bestimmen.
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 193/2014)
 
 ### 4. Auswahlkriterien für die Weiterleitung eines Abholbedarfs
 
@@ -66,7 +64,7 @@ Der Abholanteil wird für die Berechnung des Verpflichtungsanteils herangezogen.
 
 Der Verpflichtungsanteil ist für die Koordinierungsstelle die Grundlage für die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem.
 
-Der Verpflichtungsanteil ist der Zahlenwert in Prozent, der die Höhe der Verpflichtung eines Sammel- und Verwertungssystems zur Abholung von bereitgestellten Elektro- und Elektronik-Altgeräten einer Sammel- und Behandlungskategorie in den Sammelstellen gemäß § 3 Z 13 darstellt. Der Verpflichtungsanteil entspricht am 1. April 2007 und in der Folge zu Beginn jedes Kalenderjahres dem jeweiligen Massenanteil.
+Der Verpflichtungsanteil ist der Zahlenwert in Prozent, der die Höhe der Verpflichtung eines Sammel- und Verwertungssystems zur Abholung von bereitgestellten Elektro- und Elektronik-Altgeräten einer Sammel- und Behandlungskategorie in den Sammelstellen gemäß § 3 Z 13 darstellt. Der Verpflichtungsanteil entspricht zu Beginn jedes Kalenderjahres dem jeweiligen Massenanteil.
 
 Nach jeder Änderung des Abholanteils ist der Verpflichtungsanteil neu zu berechnen und dem jeweiligen System elektronisch bekannt zu geben und auf der Internetseite der Koordinierungsstelle zu veröffentlichen.
 
@@ -92,7 +90,7 @@ Eine Änderung des Verpflichtungsanteils nach Weiterleitung einer Abholung beein
 
 ### 6. Jahresausgleich
 
-Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme zu vermeiden. Der Jahresausgleich ist bis zum Ende des zweiten Quartals des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
+Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme zu vermeiden. Der Jahresausgleich ist bis zum 30. April des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
 
 - 6.1. Addition der im Kalenderjahr insgesamt angefallenen und zur Abholung bereitgestellten Elektro- und Elektronik-Altgeräte aus privaten Haushalten einer Sammel- und Behandlungskategorie in den Sammelstellen gemäß § 3 Z 13 und der nach Punkt 2. berücksichtigten eigenen Sammelleistungen (SLgesamt).
 
@@ -104,9 +102,9 @@ Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen au
 
 SLS = SLgesamt x MAS_Jahr
 
-- 6.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz zu Beginn des dritten Quartals des der Berechnung folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich des nächstfolgenden Kalenderjahres als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
+- 6.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz mit 1. Mai des der Berechnung folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich des nächstfolgenden Kalenderjahres als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
 
-- 6.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab Beginn des dritten Quartals des der Berechnung folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
+- 6.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab 1. Mai des der Berechnung folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
 
 ### 7. Beendigung eines Systems
 
