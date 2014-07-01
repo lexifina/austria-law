@@ -1,5 +1,3 @@
 ### Anlage 3
 
-/Dokumente/Bundesnormen/NOR40142349/image001.png
-
-/Dokumente/Bundesnormen/NOR40142349/image002.png
+(Anm.: Anlage 3 – Europäischer Feuerwaffenpass – als PDF dokumentiert)
