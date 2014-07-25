@@ -422,7 +422,7 @@
 
 | Katastralgemeinde: | Neunkirchen (23321) |
 
-| Grundstücksnummern: | 314/3 |
+| Grundstücksnummern*): | 314/3, 397/12 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -431,6 +431,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 13.5.1998 |
+
+| *) Mit der Verordnung BGBl. II Nr. 188/2014 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 397/12 wurde ergänzt. |
 
 | ALTLAST N28: Linoleumfabrik Brunn am Gebirge |
 
@@ -614,17 +616,15 @@
 
 | Katastralgemeinde: | Wiener Neudorf (16128) |
 
-| Grundstücksnummern *1): | 436/17, 436/19, 448/8, 448/11, 448/12, 448/13, 448/14, 448/15, 448/18, 448/20, 448/23 |
+| Grundstücksnummern: | 436/17, 436/19, 448/8, 448/11, 448/12, 448/13, 448/14, 448/15, 448/18, 448/20, 448/22, 448/23 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 13.4.2000 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 21.6.2000 |
-
-| *) Mit der Verordnung BGBl. II Nr. 207/2007 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 448/18, 448/20, 448/23 wurden bei der ALTLAST N37 (Datum der Altlastausweisung: 13.3.2000; Prioritätenklasse: 3; Datum der Prioritätenklassifizierung: 21.6.2000) gestrichen und bei der ALTLAST N39 ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 | ALTLAST N40: Gaswerk Stockerau |
 
@@ -892,9 +892,9 @@
 
 | Datum der Altlastausweisung: | 1.6.2005 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 | ALTLAST N56: Betongrubenfelder – Grube 2 |
 
@@ -910,9 +910,9 @@
 
 | Datum der Altlastausweisung: | 1.6.2005 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.6.2005 |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 | ALTLAST N57: Deponie Wienerberger |
 

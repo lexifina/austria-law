@@ -236,15 +236,15 @@
 
 | Katastralgemeinde: | Arnoldstein (75402) |
 
-| Grundstücksnummern: | 808, 842 |
+| Grundstücksnummern: | 842/1, 843, 1262 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 18.10.1995 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.12.1995 |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 | ALTLAST K16: Raiffeisenstraße 114 – Klagenfurt |
 

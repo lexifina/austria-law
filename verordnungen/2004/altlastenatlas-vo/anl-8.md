@@ -25,3 +25,15 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 28.6.1995 |
+
+| ALTLAST V3: Mineralölkontamination Riedgasse Dornbirn |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Dornbirn Dornbirn (92001) .533, .534, .535, .536, .541, .542, .543, .544, .545, .547, .550/1, .550/2, .551, .628/1, .628/2, .628/3, .629/1, 640, 643, 649, .2526, .3404, 6651, 6654, 6659, 6660/1, 6684, 6756/1, 6756/3, 6760, 6761, 6762, 6765, 6770/2, 6772, 19693/1, 19698/1, 19698/2, 19699, 19700/2, 19700/9, 19883, 20294 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.8.2014 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |

@@ -688,15 +688,15 @@
 
 | Katastralgemeinde: | Kleinmünchen (45202) |
 
-| Grundstücksnummern: | 409/5, 434/60 |
+| Grundstücksnummern: | 434/60 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 26.5.1998 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 27.8.1998 |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 | ALTLAST O41: Ehemaliges Tanklager Seifriedsberger |
 
@@ -1104,11 +1104,11 @@
 
 | Datum der Altlastausweisung: | 15.9.2004 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
-| ALTLAST O67: BP-Tanklager Linz 1 alt - Schadensfall SF2A |
+| ALTLAST O67: BP-Tanklager Linz 1 alt – Schadensfall SF2A |
 
 | Bezirk: | Linz |
 

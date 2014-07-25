@@ -380,15 +380,15 @@
 
 | ALTLAST ST25: Putzerei Plachy |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Geidorf (63103) 2453 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Geidorf (63103) 2453, 2456 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.4.2011 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | 15.4.2011 |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 | ALTLAST ST26: Deponie Schotthof Brucknerstraße |
 

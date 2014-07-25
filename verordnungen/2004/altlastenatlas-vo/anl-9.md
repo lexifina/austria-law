@@ -28,7 +28,7 @@
 
 | ALTLAST W3: Himmelteich |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Eßling (1654) 425/2, 425/4, 425/5, 426, 427/1, 427/2, 428/1, 428/2, 429/43, 430/2, 430/4, 431, 606 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Donaustadt Wien, Donaustadt Eßling (1654) 425/2, 426, 427/1, 427/2, 428/1, 428/2, 431, 606 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -37,6 +37,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 29.7.2002 |
+
+| *) Mit der Verordnung BGBl. II Nr. 188/2014 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 425/4, 425/5, 429/43, 430/2 und 430/4 wurden gestrichen. |
 
 | ALTLAST W4: Lackenjöchel |
 
@@ -106,17 +108,15 @@
 
 | ALTLAST W9: Wienerberg-West |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Favoriten Wien, Favoriten Inzersdorf Stadt (1102) 575/1, 624/27, 624/30, 627/1, 627/2, 627/3, 627/4, 627/5, 627/8, 627/9, 627/10, 627/11, 627/12, 627/14, 627/15, 627/16, 627/17, 627/18, 627/19, 627/21, 627/22, 627/32, 627/33, 627/42, 627/43, 627/49, 627/51, 627/55, 627/57, 627/75, 627/89, 627/90, 627/91, 627/92, 627/93, 627/108, 633, 634/1, 634/2, 634/3, 634/4, 634/5, 634/6, 634/7, 634/8, 643/12, 647, 648/12, 648/13, 648/15, 648/16, 648/17, 648/18, 648/19, 648/21, 648/22, 1698, 1701/7 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Favoriten Wien, Favoriten Inzersdorf Stadt (1102) 627/1, 627/10, 627/16, 627/18, 627/75 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 12.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.7.1990 |
-
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 574/1, 575/2, 575/3, 575/4, 575/5, 575/7, 575/8, 575/9, 579/1, 579/5, 579/7, 579/8, 584/2, 618/2, 618/10, 618/11, 618/29, 618/31, 618/33, 618/34, 618/35, 618/39, 618/43, 618/44, 618/48, 618/49, 618/50, 618/51, 618/52, 618/56, 624/18, 624/25, 624/26, 627/7, 627/13, 627/20, 641, 642, 643/10, 643/11, 643/13, 646, 1741/1, 1741/20, 1741/22 wurden gestrichen, die Grundstücksnummern 624/30, 627/32, 627/33, 627/42, 627/43, 627/49, 627/51, 627/55, 627/57, 627/75, 627/89, 627/90, 627/91, 627/92, 627/93, 627/108, 634/6, 634/7, 634/8, 648/21, 648/22, 1701/7 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.8.2014 |
 
 | ALTLAST W10: WIG 64 (Donaupark - Bruckhaufen) |
 
@@ -242,7 +242,7 @@
 
 | ALTLAST W19: Fahrversuchsanlage Arsenal |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Landstraße Wien, Landstraße Landstraße (1006) 3400, 3403, 3404 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Landstraße Wien, Landstraße Landstraße (1006) 3382/1, 3382/4, 3382/5, 3382/6 |
 
 | Art der Altlast: | Altstandort |
 
@@ -251,6 +251,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+
+| *) Mit der Verordnung BGBl. II Nr. 188/2014 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 3400, 3403 und 3404 wurden durch die Grundstücksnummern 3382/1, 3382/4, 3382/5 und 3382/6 ersetzt. |
 
 | ALTLAST W20: Gaswerk Leopoldau |
 
