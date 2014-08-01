@@ -24,9 +24,7 @@ Jeder Lehrer hat seiner Arbeit in der Vorschulklasse eine Planung zugrunde zu le
 
 Die Planung der Jahresarbeit für eine Vorschulklasse verlangt vom Lehrer besondere Überlegungen hinsichtlich flexibler Gestaltung von Lernsituationen und individueller Fördermaßnahmen. In dieser Planung sind sowohl die Inhalte der einzelnen verbindlichen Übungen aufzunehmen, die allen Kindern angeboten werden sollen, als auch die speziellen Lernangebote zur differenzierenden und individualisierenden Förderung einzelner Schüler und Schülergruppen. Hiebei ist auf die Bedeutung der Sprachförderung ausreichend Bedacht zu nehmen.
 
-### 4. Vorschulgruppen
-
-(Anm.: aufgehoben durch BGBl. II Nr. 136/2000)
+(Anm.: 4. Vorschulgruppen aufgehoben durch BGBl. II Nr. 136/2000)
 
 ### 5. Lernorganisation auf der Vorschulstufe
 
@@ -88,7 +86,7 @@ Die je einem Schuljahr entsprechenden Schulstufen werden im Lehrplan der Volkssc
 
 Innerhalb einer Grundstufe sind die im Lehrplan angegebenen Jahresziele als Richtmaß anzusehen. Die Zusammenfassung von Schulstufen ermöglicht die Verlängerung der Lernzeit durch einen sich über zwei Unterrichtsjahre erstreckenden Zeitraum, wenn dies aus didaktischen Gründen erforderlich ist.
 
-Erforderlichenfalls kann die Schulkonferenz mit Zustimmung des Bezirksschulrates und des Landesschulrates einzelne Teilaufgaben von einer Schulstufe auf die andere verlegen.
+Erforderlichenfalls kann die Schulkonferenz mit Zustimmung des Landesschulrates einzelne Teilaufgaben von einer Schulstufe auf die andere verlegen.
 
 Zum Schuleingangsbereich vergleiche auch Punkt 9.
 
@@ -344,7 +342,7 @@ Ausgangspunkte für methodisch-didaktische Überlegungen sind daher einerseits d
 
 ### a) Stundentafel der Vorschulstufe
 
-| Verbindliche Übungen/Obavezne vje /Dokumente/Bundesnormen/NOR40041604/image001.png be | Klasse |
+| Verbindliche Übungen/Obavezne vje /Dokumente/Bundesnormen/NOR40164385/image001.png be | Klasse |
 
 | Religion/Vjeronauk ..................................................... | 2 |
 
@@ -352,25 +350,25 @@ Ausgangspunkte für methodisch-didaktische Überlegungen sind daher einerseits d
 
 | Verkehrserziehung/Prometni odgoj ............................. | 0,5 |
 
-| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Jezik i govor, Pripravljanje na /Dokumente/Bundesnormen/NOR40041604/image002.png itanje i pisanje .......................................................................... |
+| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Jezik i govor, Pripravljanje na /Dokumente/Bundesnormen/NOR40164385/image002.png itanje i pisanje .......................................................................... |
 
 | 3,5 |
 
-| Mathematische Früherziehung/Rani matemati /Dokumente/Bundesnormen/NOR40041604/image002.png ki |
+| Mathematische Früherziehung/Rani matemati /Dokumente/Bundesnormen/NOR40164385/image002.png ki |
 
 | odgoj ............................................................................ | 1,5 |
 
 | Singen und Musizieren/Pjevanje i muziciranje ........... | 1,5 |
 
-| Rhythmisch-musikalische Erziehung/ Ritmi /Dokumente/Bundesnormen/NOR40041604/image002.png ko-muzi /Dokumente/Bundesnormen/NOR40041604/image002.png ki odgoj ............................................................. |
+| Rhythmisch-musikalische Erziehung/ Ritmi /Dokumente/Bundesnormen/NOR40164385/image002.png ko-muzi /Dokumente/Bundesnormen/NOR40164385/image002.png ki odgoj ............................................................. |
 
 | 1-1,5 1) |
 
 | Bildnerisches Gestalten/Likovno oblikovanje ............ | 1 |
 
-| Werkerziehung/Ru /Dokumente/Bundesnormen/NOR40041604/image002.png ni rad .......................................... | 1 |
+| Werkerziehung/Ru /Dokumente/Bundesnormen/NOR40164385/image002.png ni rad .......................................... | 1 |
 
-| Leibesübungen/Tjelovjeba .................................... | /Dokumente/Bundesnormen/NOR40041604/image003.png |
+| Leibesübungen/Tjelovjeba .................................... | /Dokumente/Bundesnormen/NOR40164385/image003.png |
 
 | Spiel/Igranje .......................................................... | 6-7 1) |
 
@@ -402,9 +400,9 @@ _______________
 
 | Sachunterricht/Predmetna nastava ..................... | 3 | 3 | 3 | 3 |
 
-| Deutsch, Lesen, Schreiben/Nim /Dokumente/Bundesnormen/NOR40041604/image004.png ki, /Dokumente/Bundesnormen/NOR40041604/image005.png itanje, pisanje ................................................................ | 5 | 5 | 6 | 6 |
+| Deutsch, Lesen, Schreiben/Nim /Dokumente/Bundesnormen/NOR40164385/image004.png ki, /Dokumente/Bundesnormen/NOR40164385/image005.png itanje, pisanje ................................................................ | 5 | 5 | 6 | 6 |
 
-| Kroatisch, Lesen, Schreiben/Hrvatski, /Dokumente/Bundesnormen/NOR40041604/image005.png itanje, pisanje | 3 | 3 | 3 | 3 |
+| Kroatisch, Lesen, Schreiben/Hrvatski, /Dokumente/Bundesnormen/NOR40164385/image005.png itanje, pisanje | 3 | 3 | 3 | 3 |
 
 | Mathematik/Matematika .................................... | 4 | 4 | 4 | 4 |
 
@@ -412,25 +410,25 @@ _______________
 
 | Bildnerische Erziehung/ Likovni odgoj ............ | 1 | 1 | 1 | 1 |
 
-| Technisches Werken/ Tehni /Dokumente/Bundesnormen/NOR40041604/image005.png ki odgoj ... | /Dokumente/Bundesnormen/NOR40041604/image006.png |
+| Technisches Werken/ Tehni /Dokumente/Bundesnormen/NOR40164385/image005.png ki odgoj ... | /Dokumente/Bundesnormen/NOR40164385/image006.png |
 
-| Textiles Werken/Ru /Dokumente/Bundesnormen/NOR40041604/image005.png ni rad .................... | 1 | 1 | 1 | 1 |
+| Textiles Werken/Ru /Dokumente/Bundesnormen/NOR40164385/image005.png ni rad .................... | 1 | 1 | 1 | 1 |
 
-| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40041604/image007.png ba .............. | 2 | 2 | 2 | 2 |
+| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40164385/image007.png ba .............. | 2 | 2 | 2 | 2 |
 
-| Verbindliche Übung/ Obavezna vje /Dokumente/Bundesnormen/NOR40041604/image008.png ba |
+| Verbindliche Übung/ Obavezna vje /Dokumente/Bundesnormen/NOR40164385/image008.png ba |
 
 | Verkehrserziehung/ Prometni odgoj ................. | x 2) | x 2) | x 2) | x 2) |
 
-| Gesamtwochenstundenzahl *1 | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
+| Gesamtwochenstundenzahl 1) | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
 
 | Förderunterricht/ Dopunska nastava 3) |
 
-| - fächerübergreifend/ za razli /Dokumente/Bundesnormen/NOR40041604/image002.png ne predmete | 1 | 1 | 1 | 1 |
+| - fächerübergreifend/ za razli /Dokumente/Bundesnormen/NOR40164385/image002.png ne predmete | 1 | 1 | 1 | 1 |
 
 | - Kroatisch/Hrvatski | 1 | 1 | 1 | 1 |
 
-| Unverbindliche Übungen/ Neobavezne vje /Dokumente/Bundesnormen/NOR40041604/image009.png be |
+| Unverbindliche Übungen/ Neobavezne vje /Dokumente/Bundesnormen/NOR40164385/image008.png be |
 
 | 1. | Ermächtigung für schulautonome Lehrplanbestimmungen 4): |
 
@@ -438,11 +436,11 @@ _______________
 
 | Spielmusik/ Muziciranje ........................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40041604/image010.png ba ..................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40164385/image009.png ba ..................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Darstellendes Spiel/ Dramske vje /Dokumente/Bundesnormen/NOR40041604/image010.png be ........ | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Darstellendes Spiel/ Dramske vje /Dokumente/Bundesnormen/NOR40164385/image009.png be ........ | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Musikalisches Gestalten/ Muzi /Dokumente/Bundesnormen/NOR40041604/image005.png ko oblikovanje ............................................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Musikalisches Gestalten/ Muzi /Dokumente/Bundesnormen/NOR40164385/image005.png ko oblikovanje ............................................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
 | Bildnerisches Gestalten/ Likovno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
@@ -458,11 +456,11 @@ _______________
 
 | Spielmusik/Muziciranje ............................. | 1 | 1 | 1 | 1 |
 
-| Leibesübungen/Tjelovje /Dokumente/Bundesnormen/NOR40041604/image010.png ba ....................... | 2 | 2 | 2 | 2 |
+| Leibesübungen/Tjelovje /Dokumente/Bundesnormen/NOR40164385/image009.png ba ....................... | 2 | 2 | 2 | 2 |
 
-| Darstellendes Spiel/Dramske vje /Dokumente/Bundesnormen/NOR40041604/image010.png be ......... | 1 | 1 | 1 | 1 |
+| Darstellendes Spiel/Dramske vje /Dokumente/Bundesnormen/NOR40164385/image009.png be ......... | 1 | 1 | 1 | 1 |
 
-| Musikalisches Gestalten/Muzi /Dokumente/Bundesnormen/NOR40041604/image005.png ko oblikovanje ................................................ | 2 | 2 | 2 | 2 |
+| Musikalisches Gestalten/Muzi /Dokumente/Bundesnormen/NOR40164385/image005.png ko oblikovanje ................................................ | 2 | 2 | 2 | 2 |
 
 | Bildnerisches Gestalten/Likovno oblikovanje | 2 | 2 | 2 | 2 |
 
@@ -570,7 +568,7 @@ Der Kroatischunterricht gliedert sich in folgende Teilbereiche:
 
 - – Lesen/
 
-/Dokumente/Bundesnormen/NOR40041604/image011.png
+/Dokumente/Bundesnormen/NOR40164385/image010.png
 
   itanje
 
@@ -582,7 +580,7 @@ Der Kroatischunterricht gliedert sich in folgende Teilbereiche:
 
 - – Sprachbetrachtung/Razmi
 
-/Dokumente/Bundesnormen/NOR40041604/image012.png
+/Dokumente/Bundesnormen/NOR40164385/image011.png
 
   ljanje o jeziku.
 
@@ -596,7 +594,7 @@ Alle Schüler sollen bis zum Ende der Grundschule in der Lage sein, sich in kroa
 
 Lesen/
 
-/Dokumente/Bundesnormen/NOR40041604/image013.png
+/Dokumente/Bundesnormen/NOR40164385/image012.png
 
 itanje:
 
@@ -616,7 +614,7 @@ Das richtige Schreiben soll von Anfang an geübt und das Rechtschreibkönnen kon
 
 Sprachbetrachtung/Razmi
 
-/Dokumente/Bundesnormen/NOR40041604/image014.png
+/Dokumente/Bundesnormen/NOR40164385/image013.png
 
 ljanje o jeziku:
 
@@ -696,7 +694,7 @@ Bis zum Ende der 2. Schulstufe sollen auch die Aussprache und das Schreiben der 
 
 Lesen/
 
-/Dokumente/Bundesnormen/NOR40041604/image013.png
+/Dokumente/Bundesnormen/NOR40164385/image012.png
 
 itanje
 
@@ -712,7 +710,7 @@ Den nachfolgend genannten Grundleistungen kommt als Voraussetzung für den Erstl
 
 | Sprechmotorik | Artikulierendes Sprechen, Beobachten der Lautbildung (Vokale, Konsonanten, individuelle Fehlerkorrektur, diphtongfreies Sprechen), richtige Satzintonation |
 
-| Akustische Gliederungs- und Merkfähigkeit | Gehörte Sprache in Wörter gliedern; Wörter von ähnlich klingenden anderen unterscheiden und später wiedererkennen (muka – muka); Einzellaute erkennen, von anderen unterscheiden und später wiedererkennen; stimmhafte und stimmlose Konsonantenpaare (zB p-b, k-g, ...) sowie das z-s; /Dokumente/Bundesnormen/NOR40041604/image007.png - /Dokumente/Bundesnormen/NOR40041604/image015.png ; /Dokumente/Bundesnormen/NOR40041604/image002.png - /Dokumente/Bundesnormen/NOR40041604/image002.png ; d /Dokumente/Bundesnormen/NOR40041604/image007.png -dj; j; nj; l-lj; die Aussprache des h (kruh), des vokalen r (vrt) und des aus dem Konsonanten l abgeleiteten Vokals o am Silben- oder Wortende (zB rekao, ...); einfache Reime erkennen, sich merken, selbst bilden |
+| Akustische Gliederungs- und Merkfähigkeit | Gehörte Sprache in Wörter gliedern; Wörter von ähnlich klingenden anderen unterscheiden und später wiedererkennen (muka – muka); Einzellaute erkennen, von anderen unterscheiden und später wiedererkennen; stimmhafte und stimmlose Konsonantenpaare (zB p-b, k-g, ...) sowie das z-s; /Dokumente/Bundesnormen/NOR40164385/image014.png - /Dokumente/Bundesnormen/NOR40164385/image015.png ; /Dokumente/Bundesnormen/NOR40164385/image016.png - /Dokumente/Bundesnormen/NOR40164385/image016.png ; d /Dokumente/Bundesnormen/NOR40164385/image014.png -dj; j; nj; l-lj; die Aussprache des h (kruh), des vokalen r (vrt) und des aus dem Konsonanten l abgeleiteten Vokals o am Silben- oder Wortende (zB rekao, ...); einfache Reime erkennen, sich merken, selbst bilden |
 
 | Visuelle Gliederungs- und Merkfähigkeit | Auf Bildern Einzelheiten erkennen und später wiedererkennen; die Gliederung von gedruckten und geschriebenen Texten in Wörter wahrnehmen, einige Wörter von anderen unterscheiden und später wiedererkennen |
 
@@ -724,63 +722,25 @@ Erstleseunterricht (Lehrgang):
 
 Unabhängig von der gewählten Methode und Ausgangsschrift umfaßt der Erstleseunterricht im eigentlichen Sinn der Grundstufe I mehrere Teilschritte, wobei ihre Reihenfolge keine bindende methodische Abfolge ausdrückt.
 
-| Übungen zum akustischen, sprechmotorischen und visuellen Durchgliedern von Sätzen und Wörtern | Durchgliedern von Sätzen in Wörter |
-
-| Ähnlich klingende Wörter sprechen, vergleichen und unterscheiden |
-
-| Laute und Lautgruppen heraushören und sprechen |
-
-| Gleiche Buchstabengruppen in verschiedenen Wörtern feststellen, von anderen unterscheiden und kennzeichnen |
-
-| Durchgliedern von Wörtern durch Ab- und Aufbauübungen |
-
-| Laute und Buchstaben austauschen und neue Wörter entstehen lassen |
+| Übungen zum akustischen, sprechmotorischen und visuellen Durchgliedern von Sätzen und Wörtern | Durchgliedern von Sätzen in Wörter Ähnlich klingende Wörter sprechen, vergleichen und unterscheiden Laute und Lautgruppen heraushören und sprechen Gleiche Buchstabengruppen in verschiedenen Wörtern feststellen, von anderen unterscheiden und kennzeichnen Durchgliedern von Wörtern durch Ab- und Aufbauübungen Laute und Buchstaben austauschen und neue Wörter entstehen lassen |
 
 | Erfassen der Laut-Buchstaben-Zuordnung in ihren verschiedenen Varianten und Qualitäten; Beherrschen der Buchstaben | In vielseitigen Übungen jedem Buchstaben den ihm entsprechenden Buchstaben den ihm entsprechenden (zB Buchstaben suchen, feststellen, benennen, sortieren, unterscheiden) |
 
-| Kennenlernen der spezifischen Laute und Buchstaben der kroatischen Sprache | z-s, /Dokumente/Bundesnormen/NOR40041604/image002.png - /Dokumente/Bundesnormen/NOR40041604/image002.png , /Dokumente/Bundesnormen/NOR40041604/image007.png - /Dokumente/Bundesnormen/NOR40041604/image015.png , d /Dokumente/Bundesnormen/NOR40041604/image007.png -dj, l-lj, n-nj |
+| Kennenlernen der spezifischen Laute und Buchstaben der kroatischen Sprache | z-s, /Dokumente/Bundesnormen/NOR40164385/image016.png - /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image014.png - /Dokumente/Bundesnormen/NOR40164385/image015.png , d /Dokumente/Bundesnormen/NOR40164385/image014.png -dj, l-lj, n-nj |
 
-| Speichern und Wiedergeben von Wörtern und Buchstabengruppen | Einprägen von ausgewählten Wörtern durch oftmaliges Anbieten ihres Schrift- und Klangbildes und sprechmotorisches Wiedergeben |
+| Speichern und Wiedergeben von Wörtern und Buchstabengruppen | Einprägen von ausgewählten Wörtern durch oftmaliges Anbieten ihres Schrift- und Klangbildes und sprechmotorisches Wiedergeben Übungen zum raschen Wiedererkennen von Wörtern und Wortgruppen |
 
-| Übungen zum raschen Wiedererkennen von Wörtern und Wortgruppen |
-
-| Aufbauendes Zusammenlesen | Aufbauendes Zusammenlesen zunächst von bekannten, dann von unbekannten Wörtern, Erfassen ihrer Bedeutung |
-
-| Vielfältige Auf- und Abbauübungen |
-
-| Durch Austauschen, Weglassen und Hinzufügen von Buchstaben bei bekannten und später bei unbekannten Wörtern, die Bedeutung eines Wortes verändern (zB kost-gost-most-radost-dosta) |
-
-| In neuen Wörtern bekannte Elemente erkennen und als Lesehilfe verwenden |
-
-| Sätze mit bekannten und neu gelernten Wörtern bauen und umbauen |
-
-| Erfassen ihrer Bedeutung bzw. ihrer Bedeutungsänderung |
+| Aufbauendes Zusammenlesen | Aufbauendes Zusammenlesen zunächst von bekannten, dann von unbekannten Wörtern, Erfassen ihrer Bedeutung Vielfältige Auf- und Abbauübungen Durch Austauschen, Weglassen und Hinzufügen von Buchstaben bei bekannten und später bei unbekannten Wörtern, die Bedeutung eines Wortes verändern (zB kost-gost-most-radost-dosta) In neuen Wörtern bekannte Elemente erkennen und als Lesehilfe verwenden Sätze mit bekannten und neu gelernten Wörtern bauen und umbauen Erfassen ihrer Bedeutung bzw. ihrer Bedeutungsänderung |
 
 | Weiterführendes Lesen: |
 
-| Steigerung der Lesesicherheit und der Lesegeläufigkeit | Vielfältige Übungen zur guten Aussprache |
+| Steigerung der Lesesicherheit und der Lesegeläufigkeit | Vielfältige Übungen zur guten Aussprache Überschauendes Lesen von Texten in immer größeren Sinnschritten; zB durch Übungen im „Blitzlesen” Beachtung der wichtigsten Satzzeichen |
 
-| Überschauendes Lesen von Texten in immer größeren Sinnschritten; zB durch Übungen im „Blitzlesen” |
+| Übungen zum sinnerfassenden Lesen | Vom lauten zum stillen Lesen von Texten Beantworten von Fragen zum gelesenen Text Unterscheiden von Wesentlichem und Unwesentlichem Schriftliche Anweisungen, Aufforderungen und ähnliches verstehen |
 
-| Beachtung der wichtigsten Satzzeichen |
+| Begegnung mit literarischen Texten in möglichst natürlichen Lesesituationen | Umweltgeschichten, Märchen, Kinderlyrik, kurze dramatische Szenen usw. Einbeziehung von Privatlektüre |
 
-| Übungen zum sinnerfassenden Lesen | Vom lauten zum stillen Lesen von Texten |
-
-| Beantworten von Fragen zum gelesenen Text |
-
-| Unterscheiden von Wesentlichem und Unwesentlichem |
-
-| Schriftliche Anweisungen, Aufforderungen und ähnliches verstehen |
-
-| Begegnung mit literarischen Texten in möglichst natürlichen Lesesituationen | Umweltgeschichten, Märchen, Kinderlyrik, kurze dramatische Szenen usw. |
-
-| Einbeziehung von Privatlektüre |
-
-| Erste Übungen zum partnerbezogenen sinngestaltenden Lesen(Vorlesen) von vorgeübten Texten in natürlichen Lesesituationen | Literarische Texte |
-
-| Gebrauchstexte (zB Anleitungen Einladungen, Aufforderungen, Hinweise, Anordnungen, Anfragen, Listen, Notizen |
-
-| Eigene Niederschriften und Niederschriften von Mitschülern lesen |
+| Erste Übungen zum partnerbezogenen sinngestaltenden Lesen(Vorlesen) von vorgeübten Texten in natürlichen Lesesituationen | Literarische Texte Gebrauchstexte (zB Anleitungen Einladungen, Aufforderungen, Hinweise, Anordnungen, Anfragen, Listen, Notizen Eigene Niederschriften und Niederschriften von Mitschülern lesen |
 
 Schreiben/Pisanje
 
@@ -802,25 +762,19 @@ Bis zum Ende der 2. Schulstufe
 
 - – sollen Wünsche, Fragen, Antworten u. dgl. niedergeschrieben werden können.
 
-| Vorbereitende Übungen zum Verfassen von Texten | Das mündliche Erzählen und Mitteilen der Schüler allmählich in die Form kurzer schriftlicher Texte lenken |
+| Vorbereitende Übungen zum Verfassen von Texten | Das mündliche Erzählen und Mitteilen der Schüler allmählich in die Form kurzer schriftlicher Texte lenken Vorgegebene kurze Texte, aber auch einzelne Sätze und Wortgruppen abschreiben |
 
-| Vorgegebene kurze Texte, aber auch einzelne Sätze und Wortgruppen abschreiben |
+| – | Wesentliches von weniger Wesentlichem bzw. Unwesentlichem unterscheiden | Ungeordnet vorgegebene Sätze zu einem sinnvollen Text ordnen, allenfalls ungeordnet vorgegebene Wörter zu einem Satz ordnen Passende Überschriften zu einfachen Geschichten, zu Bildern finden und schreiben Die inhaltlichen Aussagen einer Bildfolge in Sätzen ausdrücken |
 
-| - Wesentliches von weniger Wesentlichem bzw. Unwesentlichem unterscheiden | Ungeordnet vorgegebene Sätze zu einem sinnvollen Text ordnen, allenfalls ungeordnet vorgegebene Wörter zu einem Satz ordnen |
+| – | Vorgegebene Textteile ergänzen | ZB zu einer Geschichte einen Schluß finden |
 
-| Passende Überschriften zu einfachen Geschichten, zu Bildern finden und schreiben |
-
-| Die inhaltlichen Aussagen einer Bildfolge in Sätzen ausdrücken |
-
-| - Vorgegebene Textteile ergänzen | ZB zu einer Geschichte einen Schluß finden |
-
-| - Gemeinsames Erarbeiten eines Textes | ZB zu einem Ereignis, Bild – oder zu Bildern |
+| – | Gemeinsames Erarbeiten eines Textes | ZB zu einem Ereignis, Bild – oder zu Bildern |
 
 | Texte verfassen | Selbständig verfaßte Niederschriften können anfangs nur aus einem Wort, einer Wortgruppe oder einem kurzen Satz bestehen. Sie werden im allgemeinen erst allmählich (so lange wie nötig durch das gemeinsame Verfassen von Texten) auf zwei oder mehrere kurze Sätze erweitert. Einzelne Schüler können zu kurzen selbständigen Niederschriften (Textverfassungen) ermutigt werden: |
 
-| – andere informieren (zB durch Mitteilungen, durch einfache Beschreibungen von Personen, Tieren, Gegenständen) |
+| – | andere informieren (zB durch Mitteilungen, durch einfache Beschreibungen von Personen, Tieren, Gegenständen) |
 
-| – an andere appellieren (zB durch Bitten, Wünsche, Anfragen, Einladungen) |
+| – | an andere appellieren (zB durch Bitten, Wünsche, Anfragen, Einladungen) |
 
 Rechtschreiben/Pravopis
 
@@ -832,21 +786,19 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2.
 
 | Motivation | Die Verantwortung für richtiges Schreiben wecken und fördern |
 
-| Erarbeitung und Sicherung eines begrenzten Wortschatzes | Einen sorgfältig ausgewählten Bestand an Wörtern möglichst sicher schreiben und anwenden (Auswahlkriterien: aktiver Wortschatz, Häufigkeit, exemplarischer Wert im Hinblick auf spätere Analogiebildungen) |
-
-| Wörter auch akustisch, sprechmotorisch und optisch durchgliedern und visuell und schreibmotorisch gut einüben Wörter, Wortgruppen und kurze Sätze abschreiben und allenfalls aufschreiben |
+| Erarbeitung und Sicherung eines begrenzten Wortschatzes | Einen sorgfältig ausgewählten Bestand an Wörtern möglichst sicher schreiben und anwenden (Auswahlkriterien: aktiver Wortschatz, Häufigkeit, exemplarischer Wert im Hinblick auf spätere Analogiebildungen) Wörter auch akustisch, sprechmotorisch und optisch durchgliedern und visuell und schreibmotorisch gut einüben Wörter, Wortgruppen und kurze Sätze abschreiben und allenfalls aufschreiben |
 
 | Besonderheiten der Rechtschreibung: | Aus vielen Analogiebildungen erfassen, |
 
-| – Großschreibung | – daß man Eigennamen (Mirko, Golubic, Pinkovac) groß schreibt, |
+| – | Großschreibung | – | daß man Eigennamen (Mirko, Golubic, Pinkovac) groß schreibt, |
 
-| – daß das erste Wort im Satz und das erste Wort einer Überschrift groß zu schreiben sind |
+| – | daß das erste Wort im Satz und das erste Wort einer Überschrift groß zu schreiben sind |
 
-| – Interpunktion | Die Satzschlußzeichen Punkt, Fragezeichen und Rufzeichen in leicht erfaßbaren Beispielen richtig anwenden |
+| – | Interpunktion | Die Satzschlußzeichen Punkt, Fragezeichen und Rufzeichen in leicht erfaßbaren Beispielen richtig anwenden |
 
 Sprachbetrachtung/Razmi
 
-/Dokumente/Bundesnormen/NOR40041604/image014.png
+/Dokumente/Bundesnormen/NOR40164385/image013.png
 
 ljanje o jeziku
 
@@ -854,21 +806,13 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2.
 
 - – Interesse am bewußten Umgang mit Sprache entwickeln.
 
-| Einsicht in Sprache durch Entdecken, Vergleichen und Betrachten | Im Zusammenhang mit dem Erstleseunterricht können viele sprachliche Erscheinungen (in den Bereichen Satz, Wort, Buchstabe bzw. Laut) bewußt gemacht werden, zB die Gliederung von gedruckten oder geschriebenen Texten in Wörter; Buchstaben in verschiedenen Positionen eines Wortes |
-
-| Wiederholtes Vergleichen und Betrachten am anschaulich vorliegenden Sprachmaterial führen zunehmend zum Erfassen (in Teilbereichen zum Benennen) sprachlicher Erscheinungen |
+| Einsicht in Sprache durch Entdecken, Vergleichen und Betrachten | Im Zusammenhang mit dem Erstleseunterricht können viele sprachliche Erscheinungen (in den Bereichen Satz, Wort, Buchstabe bzw. Laut) bewußt gemacht werden, zB die Gliederung von gedruckten oder geschriebenen Texten in Wörter; Buchstaben in verschiedenen Positionen eines Wortes Wiederholtes Vergleichen und Betrachten am anschaulich vorliegenden Sprachmaterial führen zunehmend zum Erfassen (in Teilbereichen zum Benennen) sprachlicher Erscheinungen |
 
 | Einsicht in Sprache durch spielerischen Umgang mit sprachlichen Elementen | Neue Wörter durch Weglassen, Hinzufügen oder Austauschen eines Buchstabens oder eines Lautes bilden Reimwörter |
 
-| Der Satz als Sinneinheit | Sätze bauen und umbauen |
+| Der Satz als Sinneinheit | Sätze bauen und umbauen Unvollständige Sätze ergänzen bzw. Lückensätze vervollständigen Satzschlußzeichen anwenden: Punkt, Fragezeichen, Rufzeichen |
 
-| Unvollständige Sätze ergänzen bzw. Lückensätze vervollständigen Satzschlußzeichen anwenden: |
-
-| Punkt, Fragezeichen, Rufzeichen |
-
-| Die Wortart „Namenwort” | Sammeln und Ordnen von Namen aus der Lebenswelt des Schülers (Namen von Menschen, Tieren, Pflanzen, Dingen) |
-
-| Suchen von Namenwörtern in Sätzen |
+| Die Wortart „Namenwort” | Sammeln und Ordnen von Namen aus der Lebenswelt des Schülers (Namen von Menschen, Tieren, Pflanzen, Dingen) Suchen von Namenwörtern in Sätzen |
 
 | Sprachbezogene Begriffe | Die Begriffe „Buchstabe”, „Laut”, „Wort”, „Satz” anhand von Beispielen verstehen (nicht definieren) und im Umgang mit Sprache anwenden |
 
@@ -898,81 +842,39 @@ Ebenso sind die in der Schule erworbenen Sprech- und Sprachformen im Gespräch a
 
 | Beim Erzählen wesentliche Einzelheiten berücksichtigen | Kurze gelesene, gehörte oder ausgedachte Geschichten anderen erzählen |
 
-| Andere informieren | Einfache Sachverhalte und Handlungsabläufe möglichst genau sprachlich darstellen allenfalls: |
+| Andere informieren | Einfache Sachverhalte und Handlungsabläufe möglichst genau sprachlich darstellen allenfalls: Wesentliche Merkmale von Gegenständen, Tieren, Personen kurz und treffend beschreiben Sachinformationen weitergeben (zB von sachlichen Zusammenhängen mit Hilfe von Texten, Bildern, Tafelbildern ... berichten) Wünsche anderen mitteilen |
 
-| Wesentliche Merkmale von Gegenständen, Tieren, Personen kurz und treffend beschreiben Sachinformationen weitergeben (zB von sachlichen Zusammenhängen mit Hilfe von Texten, Bildern, Tafelbildern ... berichten) |
-
-| Wünsche anderen mitteilen |
-
-| Aufmerksam zuhören | Sprachangeboten verschiedener Art (auch Medien) eine Zeitlang aufmerksam zuhören |
-
-| Wesentliches erfassen und wiedergeben |
-
-| Zu Gehörtem eventuell Stellung nehmen |
+| Aufmerksam zuhören | Sprachangeboten verschiedener Art (auch Medien) eine Zeitlang aufmerksam zuhören Wesentliches erfassen und wiedergeben Zu Gehörtem eventuell Stellung nehmen |
 
 | Verschiedenartige Sprechhandlungs-situationen sprachlich allmählich bewältigen | ZB |
 
-| – Kontakt aufnehmen |
+| – | Kontakt aufnehmen |
 
-| – trösten, wünschen, richtigstellen, ermuntern |
+| – | trösten, wünschen, richtigstellen, ermuntern |
 
-| – zustimmen |
+| – | zustimmen |
 
-| – die eigene Meinung begründen |
+| – | die eigene Meinung begründen |
 
-| Weitergehende Schulung des Zuhörens, Aufeinander-Hörens und Verstehens | ZB durch verschiedene kommunikative Spiele |
-
-| Unterscheiden von Wesentlichem und Unwesentlichem |
-
-| Zusammenfassen wichtiger Ergebnisse eines kurzen Gesprächs |
+| Weitergehende Schulung des Zuhörens, Aufeinander-Hörens und Verstehens | ZB durch verschiedene kommunikative Spiele Unterscheiden von Wesentlichem und Unwesentlichem Zusammenfassen wichtiger Ergebnisse eines kurzen Gesprächs |
 
 | Wichtige Redeelemente für das Gespräch | ZB Einleitung, Anknüpfung, Weiterführung |
 
-| Erweitern der Gesprächsregeln | ZB beim Thema bleiben |
+| Erweitern der Gesprächsregeln | ZB beim Thema bleiben Seine Meinung vertreten Seine Meinung ändern, wenn man überzeugt worden ist Anteilnehmen durch Rückfragen, Zustimmen, Ablehnen Stichwort-Notizen machen |
 
-| Seine Meinung vertreten |
+| Beherrschen einfacher Gesprächsformen | Partner-, Gruppen- und Kreisgespräche zu Sachthemen aus dem Erfahrungs- und Interessensbereich der Kinder oder aus Sachbegegnungen in verschiedenen Lernbereichen Über den Gesprächsablauf (zB anhand einer kroatischen Rundfunk- bzw. Fernsehsendung) miteinander sprechen |
 
-| Seine Meinung ändern, wenn man überzeugt worden ist |
+| Wortschatz erweitern und differenzieren | Gegenstände und Bilder besprechen oder beschreiben Beobachtungen und Vorgänge sprachlich darstellen Verschiedene Möglichkeiten der Wortbildung erproben Sicherung des normgerechten Gebrauchs von Zeit-, Namen- und Eigenschaftswörtern in der burgenländisch-kroatischen gehobenen Umgangssprache Wortbedeutungen durch Ordnen, Vergleichen und Anwenden unterscheiden |
 
-| Anteilnehmen durch Rückfragen, Zustimmen, Ablehnen |
+| Satzmuster üben und erweitern | Vorwörter mit dem richtigen Fall gebrauchen Üben von Satzmustern und Wortwendungen, die häufig fehlerhaft verwendet werden (zB Germanismen) |
 
-| Stichwort-Notizen machen |
+| Ausdrucksvoll und deutlich sprechen | Verschiedene Ausdrucksmöglichkeiten sprachlichen Handelns für bestimmte Situationen erproben (Rollenspiele) Übungen zur Schulung der Artikulation: Wörter und Texte bewußt artikuliert sprechen (Sprechspiele) Erhöhte Anforderungen bei der Schulung der Artikulation (Flüstersprache) Übungen zum sicheren Gebrauch unterschiedlicher Mittel des ausdrucksvollen Sprechens (Lautstärke, Tempo, Pause, Mimik, Gestik) Sicherung der Lautbildung und Übungen zur Lautunterscheidung |
 
-| Beherrschen einfacher Gesprächsformen | Partner-, Gruppen- und Kreisgespräche zu Sachthemen aus dem Erfahrungs- und Interessensbereich der Kinder oder aus Sachbegegnungen in verschiedenen Lernbereichen |
-
-| Über den Gesprächsablauf (zB anhand einer kroatischen Rundfunk- bzw. Fernsehsendung) miteinander sprechen |
-
-| Wortschatz erweitern und differenzieren | Gegenstände und Bilder besprechen oder beschreiben |
-
-| Beobachtungen und Vorgänge sprachlich darstellen |
-
-| Verschiedene Möglichkeiten der Wortbildung erproben |
-
-| Sicherung des normgerechten Gebrauchs von Zeit-, Namen- und Eigenschaftswörtern in der burgenländisch-kroatischen gehobenen Umgangssprache |
-
-| Wortbedeutungen durch Ordnen, Vergleichen und Anwenden unterscheiden |
-
-| Satzmuster üben und erweitern | Vorwörter mit dem richtigen Fall gebrauchen |
-
-| Üben von Satzmustern und Wortwendungen, die häufig fehlerhaft verwendet werden (zB Germanismen) |
-
-| Ausdrucksvoll und deutlich sprechen | Verschiedene Ausdrucksmöglichkeiten sprachlichen Handelns für bestimmte Situationen erproben (Rollenspiele) |
-
-| Übungen zur Schulung der Artikulation: Wörter und Texte bewußt artikuliert sprechen (Sprechspiele) |
-
-| Erhöhte Anforderungen bei der Schulung der Artikulation (Flüstersprache) |
-
-| Übungen zum sicheren Gebrauch unterschiedlicher Mittel des ausdrucksvollen Sprechens (Lautstärke, Tempo, Pause, Mimik, Gestik) |
-
-| Sicherung der Lautbildung und Übungen zur Lautunterscheidung |
-
-| Texte nachgestaltend und umgestaltend sprechen | Durch unterschiedliches Sprechen von Texten (fröhlich, weinerlich...) |
-
-| verschiedene Stimmungen ausdrücken |
+| Texte nachgestaltend und umgestaltend sprechen | Durch unterschiedliches Sprechen von Texten (fröhlich, weinerlich...) verschiedene Stimmungen ausdrücken |
 
 Lesen/
 
-/Dokumente/Bundesnormen/NOR40041604/image013.png
+/Dokumente/Bundesnormen/NOR40164385/image012.png
 
 itanje
 
@@ -988,37 +890,17 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 ### 3. und 4. Schulstufe
 
-| Förderung und Unterstützung der Lesebereitschaft und der individuellen Leseinteressen | Möglichst oft auf aktuelle, altersgemäße Texte hinweisen |
+| Förderung und Unterstützung der Lesebereitschaft und der individuellen Leseinteressen | Möglichst oft auf aktuelle, altersgemäße Texte hinweisen Altersgemäße Texte anbieten (Klassenbibliothek, Schulbibliothek, Gemeindebibliothek, Privatlektüre) Zum Entlehnen von kroatischen Büchern motivieren |
 
-| Altersgemäße Texte anbieten (Klassenbibliothek, Schulbibliothek, Gemeindebibliothek, Privatlektüre) |
+| Erfahren, daß man aus Texten Sinn entnehmen kann | Geeignete Lesestoffe sind Volks- und Kunstmärchen, Sagen, Fabeln, Legenden, Geschichten über Tier und Pflanzen, Erzählungen, Umweltgeschichten usw. Handlungszusammenhänge erleben und erkennen Einfache Handlungsabläufe richtig wiedergeben (zB erzählen, spielen) Gemeinsam über Texte und ihre unterschiedliche Wirkung sprechen Zu Texten die eigene Meinung äußern und begründen, Texte phantasievoll weiterführen |
 
-| Zum Entlehnen von kroatischen Büchern motivieren |
+| Steigerung der Lesefertigkeit | Überschauendes Lesen in immer größeren Sinnschritten Lesen von Texten verschiedener Druckgrößen und Schriftarten Übungen zur guten Aussprache Lesen einfacher Texte unter Beachtung der Leseflüssigkeit Lesen einfacher Texte in zunehmend steigendem Tempo |
 
-| Erfahren, daß man aus Texten Sinn entnehmen kann | Geeignete Lesestoffe sind Volks- und Kunstmärchen, Sagen, Fabeln, Legenden, Geschichten über Tier und Pflanzen, Erzählungen, Umweltgeschichten usw. |
+| Vorbereitung und Übung textgerechten Vorlesens und Vortragens | Vielfältiges Üben sinnentsprechenden und sinngestaltenden Lesens und Vortragens |
 
-| Handlungszusammenhänge erleben und erkennen |
+| – | Lesen und Vortragen von Kinderreimen, Gedichten ua. unter besonderer Beachtung der Klangstruktur und der Sprechpausen |
 
-| Einfache Handlungsabläufe richtig wiedergeben (zB erzählen, spielen) |
-
-| Gemeinsam über Texte und ihre unterschiedliche Wirkung sprechen |
-
-| Zu Texten die eigene Meinung äußern und begründen, Texte phantasievoll weiterführen |
-
-| Steigerung der Lesefertigkeit | Überschauendes Lesen in immer größeren Sinnschritten |
-
-| Lesen von Texten verschiedener Druckgrößen und Schriftarten |
-
-| Übungen zur guten Aussprache Lesen einfacher Texte unter Beachtung der Leseflüssigkeit |
-
-| Lesen einfacher Texte in zunehmend steigendem Tempo |
-
-| Vorbereitung und Übung textgerechten Vorlesens und Vortragens | Vielfältiges Üben sinnentsprechenden und sinngestaltenden |
-
-| Lesens und Vortragens |
-
-| – Lesen und Vortragen von Kinderreimen, Gedichten ua. unter besonderer Beachtung der Klangstruktur und der Sprechpausen |
-
-| – Auswendiglernen und Vortragen von Gedichten |
+| – | Auswendiglernen und Vortragen von Gedichten |
 
 Schrift und Typografie (Schreiben) / Pisanje i tipografija (pisanje)
 
@@ -1050,41 +932,25 @@ Als Schwerpunkt bis zum Ende der 4. Schulstufe gelten:
 
 ### 3. und 4. Schulstufe
 
-Begleitende Übungen zum Verfassen von Texten:
+| Begleitende Übungen zum Verfassen von Texten: |
 
-| – Wesentliches von weniger Wesentlichem bzw. Unwesentlichem unterscheiden | ZB passende Überschriften zu Bildern und Texten finden |
+| – | Wesentliches von weniger Wesentlichem bzw. Unwesentlichem unterscheiden | ZB passende Überschriften zu Bildern und Texten finden In Texten das Wichtigste unterstreichen Stichworte zu Gelesenem und Gehörtem aufschreiben |
 
-| In Texten das Wichtigste unterstreichen |
+| – | Gedanken ordnen und damit Möglichkeiten des Textaufbaus erkennen und finden | ZB vorgegebene Bildfolgen und Textteile ordnen und ergänzen Anfang, Höhepunkt, Abschluß von Texten erkennen und formulieren |
 
-| Stichworte zu Gelesenem und Gehörtem aufschreiben |
+| – | Gedanken möglichst klar, genau, anschaulich und folgerichtig ausdrücken | ZB Dinge, Tätigkeiten, Eigenschaften, Sachverhalte, Geschehnisse, Ereignisse, Situationen usw. immer angemessener sprachlich darstellen: treffende Wörter; Aufforderungen, Ausrufe, Fragen; Anrede-, Einleitungs- und Schlußformel in Briefen; Verwenden der wörtlichen Rede Die entsprechenden Zeitformen wählen |
 
-| – Gedanken ordnen und damit Möglichkeiten des Textaufbaus erkennen und finden | ZB vorgegebene Bildfolgen und Textteile ordnen und ergänzen |
-
-| Anfang, Höhepunkt, Abschluß von Texten erkennen und formulieren |
-
-| – Gedanken möglichst klar, genau, anschaulich und folgerichtig ausdrücken | ZB Dinge, Tätigkeiten, Eigenschaften, Sachverhalte, Geschehnisse, Ereignisse, Situationen usw. immer angemessener sprachlich darstellen: treffende Wörter; Aufforderungen, Ausrufe, Fragen; Anrede-, Einleitungs- und Schlußformel in Briefen; Verwenden der wörtlichen Rede |
-
-| Die entsprechenden Zeitformen wählen |
-
-| – Texte zu einer Erfahrungsgrundlage gemeinsam erarbeiten | Texte zu einem gemeinsamen Erlebnis, zu einem Bild, zu Bildern und ähnliches in kleinen Gruppen oder im Klassengespräch erarbeiten |
+| – | Texte zu einer Erfahrungsgrundlage gemeinsam erarbeiten | Texte zu einem gemeinsamen Erlebnis, zu einem Bild, zu Bildern und ähnliches in kleinen Gruppen oder im Klassengespräch erarbeiten |
 
 | Texte verfassen: |
 
-| – um andere zu unterhalten | ZB durch das Erzählen von eigenen Erlebnissen, Träumen, einfachen Geschichten zu Bildern, zu Reizwörtern, zu einem Erzählkern |
+| – | um andere zu unterhalten | ZB durch das Erzählen von eigenen Erlebnissen, Träumen, einfachen Geschichten zu Bildern, zu Reizwörtern, zu einem Erzählkern Sprechblasentexte Collage von Wörtern und Sätzen |
 
-| Sprechblasentexte |
+| – | um andere zu informieren | ZB durch das Beschreiben von Personen, Tieren, Gegenständen, Handlungsabläufen und Sachverhalten Nacherzählen einfacher Texte Einladungen, Briefe und Karten |
 
-| Collage von Wörtern und Sätzen |
+| – | um an andere zu appellieren | ZB durch Einladungen, einfache Werbetexte |
 
-| – um andere zu informieren | ZB durch das Beschreiben von Personen, Tieren, Gegenständen, Handlungsabläufen und Sachverhalten |
-
-| Nacherzählen einfacher Texte |
-
-| Einladungen, Briefe und Karten |
-
-| – um an andere zu appellieren | ZB durch Einladungen, einfache Werbetexte |
-
-| – um etwas für sich zu notieren | ZB (telefonische) Mitteilungen, Einkaufswaren, Liedtexte |
+| – | um etwas für sich zu notieren | ZB (telefonische) Mitteilungen, Einkaufswaren, Liedtexte |
 
 Rechtschreiben/Pravopis
 
@@ -1100,19 +966,19 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 - – die Konsonantenangleichung folgender Paare beachten: b-p, d-t, g-k, z-s,
 
-/Dokumente/Bundesnormen/NOR40041604/image016.png
+/Dokumente/Bundesnormen/NOR40164385/image017.png
 
   -
 
-/Dokumente/Bundesnormen/NOR40041604/image017.png
+/Dokumente/Bundesnormen/NOR40164385/image018.png
 
   , d
 
-/Dokumente/Bundesnormen/NOR40041604/image016.png
+/Dokumente/Bundesnormen/NOR40164385/image017.png
 
   -
 
-/Dokumente/Bundesnormen/NOR40041604/image012.png
+/Dokumente/Bundesnormen/NOR40164385/image011.png
 
   .
 
@@ -1120,41 +986,23 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 | Ständige Pflege der Rechtschreibhaltung | Die Verantwortung für richtiges Schreiben erhalten und festigen; sich in Zweifelsfällen des Wörterbuches bedienen |
 
-| Erarbeitung und Sicherung eines begrenzten Wortschatzes | Einen sorgfältig ausgewählten Bestand an Wörtern sicher schreiben und in verschiedenen sprachlichen Zusammenhängen anwenden (Auswahlkriterien: aktiver Schreibwortschatz, Häufigkeit, exemplarischer Wert im Hinblick auf spätere Ableitung usw.) |
-
-| Jedes Wort optisch erfassen, akustisch, sprechmotorisch und optisch durchgliedern und visuell-schreibmotorisch gut einüben |
-
-| Wörter, Wortgruppen, Sätze und kurze Texte abschreiben und aufschreiben |
-
-| Einfache Wortfamilien; der Wortstamm als Hilfe |
+| Erarbeitung und Sicherung eines begrenzten Wortschatzes | Einen sorgfältig ausgewählten Bestand an Wörtern sicher schreiben und in verschiedenen sprachlichen Zusammenhängen anwenden (Auswahlkriterien: aktiver Schreibwortschatz, Häufigkeit, exemplarischer Wert im Hinblick auf spätere Ableitung usw.) Jedes Wort optisch erfassen, akustisch, sprechmotorisch und optisch durchgliedern und visuell-schreibmotorisch gut einüben Wörter, Wortgruppen, Sätze und kurze Texte abschreiben und aufschreiben Einfache Wortfamilien; der Wortstamm als Hilfe |
 
 | Besonderheiten der Rechtschreibung: |
 
-| – Großschreibung | Großschreibung von Namenwörtern, des ersten Wortes im Satz und des ersten Wortes einer Überschrift |
+| – | Großschreibung | Großschreibung von Namenwörtern, des ersten Wortes im Satz und des ersten Wortes einer Überschrift Großschreibung der Anredefürwörter in Briefen |
 
-| Großschreibung der Anredefürwörter |
+| – | Häufungen von aufeinanderfolgenden Konsonantenzeichen | Wörter üben, bei denen eine Häufung von aufeinanderfolgenden Mitlautzeichen auftritt (zB krt, skrbiti) |
 
-| in Briefen |
+| – | Wörter mit „h” | Wörter mit „h” üben (zB kruh, hvala, suho) |
 
-| – Häufungen von aufeinanderfolgenden Konsonantenzeichen | Wörter üben, bei denen eine Häufung von aufeinanderfolgenden Mitlautzeichen auftritt (zB krt, skrbiti) |
+| – | Palatale | Wörter mit Palatallauten besonders üben ( /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image015.png , /Dokumente/Bundesnormen/NOR40164385/image014.png , lj, nj, ...) |
 
-| – Wörter mit „h” | Wörter mit „h” üben (zB kruh, hvala, suho) |
+| – | Aussprache von s und z | Gegenüberstellung der Schreibung und Aussprache von s und z im Deutschen und Kroatischen (Vase, vaza; Nasen, nosi) |
 
-| – Palatale | Wörter mit Palatallauten besonders üben ( /Dokumente/Bundesnormen/NOR40041604/image002.png , /Dokumente/Bundesnormen/NOR40041604/image002.png , /Dokumente/Bundesnormen/NOR40041604/image015.png , /Dokumente/Bundesnormen/NOR40041604/image007.png , lj, nj, ...) |
+| – | Interpunktion | Sichere Anwendung der Satzschlußzeichen Punkt, Fragezeichen und Rufzeichen in einfachen Fällen Einfache Fälle der Beistrichsetzung zB in Aufzählungen Zeichen bei der einfachsten Form der wörtlichen Rede (zB Eva pita: „_____________?”) |
 
-| – Aussprache von s und z | Gegenüberstellung der Schreibung und Aussprache von s und z im Deutschen und Kroatischen (Vase, vaza; Nasen, nosi) |
-
-| – Interpunktion | Sichere Anwendung der Satzschlußzeichen Punkt, Fragezeichen und Rufzeichen in einfachen Fällen |
-
-| Einfache Fälle der Beistrichsetzung zB in Aufzählungen |
-
-| Zeichen bei der einfachsten Form der wörtlichen Rede (zB Eva pita: „_____________?”) |
-
-| Hilfen für das Rechtschreiben | Wörter alphabetisch ordnen, auch nach dem zweiten und dritten Buchstaben |
-
-| Übungen im Gebrauch des Wörterbuches |
-
-| Verwendung des Wörterbuches bei allen schriftlichen Arbeiten, auch bei den Schularbeiten |
+| Hilfen für das Rechtschreiben | Wörter alphabetisch ordnen, auch nach dem zweiten und dritten Buchstaben Übungen im Gebrauch des Wörterbuches Verwendung des Wörterbuches bei allen schriftlichen Arbeiten, auch bei den Schularbeiten |
 
 Sprachbetrachtung/Razmisljanje o jeziku
 
@@ -1170,87 +1018,47 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 | Ersten Einblick in Funktion und Bau von Sätzen gewinnen: |
 
-| – Der Satz als Sinneinheit | Sinnvolles Ergänzen von Satzfragmenten |
+| – | Der Satz als Sinneinheit | Sinnvolles Ergänzen von Satzfragmenten Durch die Betonung verschiedener Wörter den Sinn eines Satzes etwas ändern |
 
-| Durch die Betonung verschiedener Wörter den Sinn eines Satzes etwas ändern |
+| – | Satzarten unterscheiden | Sätze nach ihren Leistungen unterscheiden; aussagen, fragen, auffordern, ausrufen Den Satz in gleichen Wortfolgen mit verschiedener Intonation sprechen Die entsprechenden Satzschlußzeichen anwenden |
 
-| – Satzarten unterscheiden | Sätze nach ihren Leistungen unterscheiden; aussagen, fragen, auffordern, ausrufen |
-
-| Den Satz in gleichen Wortfolgen mit verschiedener Intonation sprechen |
-
-| Die entsprechenden Satzschlußzeichen anwenden |
-
-| – Satzglieder als umstellbare Elemente erkennen | Umstellung erproben und dabei Unterschiede hinsichtlich Bedeutung oder Wirkung angeben („zerschnittene” Sätze) |
+| – | Satzglieder als umstellbare Elemente erkennen | Umstellung erproben und dabei Unterschiede hinsichtlich Bedeutung oder Wirkung angeben („zerschnittene” Sätze) |
 
 | Die wichtigsten Wortarten kennen: |
 
-| – Zeitwörter als Wörter zur Benennung von Tätigkeiten, Vorgängen und Zuständen | ZB Tätigkeiten ausführen und benennen |
+| – | Zeitwörter als Wörter zur Benennung von Tätigkeiten, Vorgängen und Zuständen | ZB Tätigkeiten ausführen und benennen Zu bestimmten Sachbereichen Tätigkeiten finden Hinführen zu den Zeitstufen (Gegenwärtiges, Vergangenes, Zukünftiges) in möglichst natürlichen Situationen |
 
-| Zu bestimmten Sachbereichen Tätigkeiten finden |
+| – | Namenwörter als Wörter zur Benennung von Menschen, Tieren, Pflanzen, Dingen, Gedanken und Vorstellungen | Wortreihen aus verschiedenen Sachbereichen zusammenstellen (Benennung von Tieren, Pflanzen und Dingen) Abstraktes mit Namenwörtern bezeichnen, zB radost, strah, sri /Dokumente/Bundesnormen/NOR40164385/image016.png a Namenwörter nach Einzahl und Mehrzahl unterscheiden und ordnen Namenwörter in die Mehrzahl setzen Namenwörter in die Einzahl setzen Namenwörter nach dem Geschlecht ordnen Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
 
-| Hinführen zu den Zeitstufen (Gegenwärtiges, Vergangenes, Zukünftiges) in möglichst natürlichen Situationen |
-
-| – Namenwörter als Wörter zur Benennung von Menschen, Tieren, Pflanzen, Dingen, Gedanken und Vorstellungen | Wortreihen aus verschiedenen Sachbereichen zusammenstellen (Benennung von Tieren, Pflanzen und Dingen) |
-
-| Abstraktes mit Namenwörtern bezeichnen, zB radost, strah, sri /Dokumente/Bundesnormen/NOR40041604/image002.png a |
-
-| Namenwörter nach Einzahl und Mehrzahl unterscheiden und ordnen |
-
-| Namenwörter in die Mehrzahl setzen Namenwörter in die Einzahl setzen |
-
-| Namenwörter nach dem Geschlecht ordnen |
-
-| Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen |
-
-| Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
-
-| – Eigenschaftswörter zur Kennzeichnung von Eigenschaften | Eigenschaftswörter als Mittel zur genaueren Beschreibung von Eigenschaften von Lebewesen und Dingen |
-
-| Zu Namenwörtern inhaltlich passende Eigenschaftswörter suchen |
+| – | Eigenschaftswörter zur Kennzeichnung von Eigenschaften | Eigenschaftswörter als Mittel zur genaueren Beschreibung von Eigenschaften von Lebewesen und Dingen Zu Namenwörtern inhaltlich passende Eigenschaftswörter suchen |
 
 ### 4. Schulstufe
 
 | Einsichten in Funktion und Bau von Sätzen gewinnen: |
 
-| – Die Stellung des Zeitwortes in verschiedenen Satzarten | Mit Satzgliedern spielerisch umgehen (Satzstreifen) |
+| – | Die Stellung des Zeitwortes in verschiedenen Satzarten | Mit Satzgliedern spielerisch umgehen (Satzstreifen) Entdecken, wo das Zeitwort in einzelnen Satzarten steht |
 
-| Entdecken, wo das Zeitwort in einzelnen Satzarten steht |
+| – | Verfahren zur Ermittlung von Satzgliedern | Sätze mit Hilfe der Verschiebeprobe untersuchen Information durch Austausch eines Satzgliedes verändern Ausgebaute Sätze verkürzen Kurze Sätze durch Ergänzungen erweitern und die auf diese Weise veränderte Information besprechen |
 
-| – Verfahren zur Ermittlung von Satzgliedern | Sätze mit Hilfe der Verschiebeprobe untersuchen |
-
-| Information durch Austausch eines Satzgliedes verändern |
-
-| Ausgebaute Sätze verkürzen |
-
-| Kurze Sätze durch Ergänzungen erweitern und die auf diese Weise veränderte Information besprechen |
-
-| – Satzteile (Subjektsteil, Prädikatsteil) | Ausgebaute Sätze bis auf den Subjekts- und Prädikatsteil verkürzen |
-
-| Zusätzliche Information durch Ergänzungen feststellen |
+| – | Satzteile (Subjektsteil, Prädikatsteil) | Ausgebaute Sätze bis auf den Subjekts- und Prädikatsteil verkürzen Zusätzliche Information durch Ergänzungen feststellen |
 
 | Die wichtigsten Wortarten kennen: |
 
-| – Zeitwörter | Die Zeitformen Gegenwart, Vergangenheit und Zukunft einander gegenüberstellen, Formveränderungen besprechen |
+| – | Zeitwörter | Die Zeitformen Gegenwart, Vergangenheit und Zukunft einander gegenüberstellen, Formveränderungen besprechen |
 
-| – Namenwörter | Verschiedene Formen (Fälle) des Namenwortes in Texten entdecken Namenwörter in Ein- und Mehrzahl erkennen |
+| – | Namenwörter | Verschiedene Formen (Fälle) des Namenwortes in Texten entdecken Namenwörter in Ein- und Mehrzahl erkennen |
 
-| – Fürwörter als Stellvertreter für Namenwörter | In Spielen und Gesprächen Fürwörter durch Gesten ersetzen |
+| – | Fürwörter als Stellvertreter für Namenwörter | In Spielen und Gesprächen Fürwörter durch Gesten ersetzen Namenwörter durch Fürwörter ersetzen |
 
-| Namenwörter durch Fürwörter ersetzen |
-
-| – Eigenschaftswörter | Lebewesen und Dingen bestimmte Eigenschaften zuordnen |
-
-| Gleichheit und Unterschiede mit Hilfe von Eigenschaftswörtern feststellen |
-
-| Veranschaulichen der Vergleichsformen (Grundstufe, Mehrstufe, Meiststufe) |
+| – | Eigenschaftswörter | Lebewesen und Dingen bestimmte Eigenschaften zuordnen Gleichheit und Unterschiede mit Hilfe von Eigenschaftswörtern feststellen Veranschaulichen der Vergleichsformen (Grundstufe, Mehrstufe, Meiststufe) |
 
 | Einblick in Wortbildung und Wortbedeutung: |
 
-| – Vor- und Nachsilben | Neue Wörter durch Nachsilben bzw. Vorsilben bilden |
+| – | Vor- und Nachsilben | Neue Wörter durch Nachsilben bzw. Vorsilben bilden |
 
-| – Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln und nach schon bekannten Wortarten ordnen |
+| – | Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln und nach schon bekannten Wortarten ordnen |
 
-| – Wortfelder | Allenfalls sinnverwandte Wörter sammeln (zB hoditi, bi /Dokumente/Bundesnormen/NOR40041604/image007.png ati, pa /Dokumente/Bundesnormen/NOR40041604/image018.png iti se, ...) |
+| – | Wortfelder | Allenfalls sinnverwandte Wörter sammeln (zB hoditi, bi /Dokumente/Bundesnormen/NOR40164385/image014.png ati, pa /Dokumente/Bundesnormen/NOR40164385/image019.png iti se, ...) |
 
 ### Elementarer Spracherwerb
 
@@ -1310,13 +1118,13 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Kontakteaufnehmen | Grüßen |
 
-| Dobro jutro! Dobar dan! Dobar ve /Dokumente/Bundesnormen/NOR40041604/image019.png er! |
+| Dobro jutro! Dobar dan! Dobar ve /Dokumente/Bundesnormen/NOR40164385/image016.png er! |
 
-| Hvaljen budi Jezu /Dokumente/Bundesnormen/NOR40041604/image020.png Kristu /Dokumente/Bundesnormen/NOR40041604/image020.png ! |
+| Hvaljen budi Jezu /Dokumente/Bundesnormen/NOR40164385/image015.png Kristu /Dokumente/Bundesnormen/NOR40164385/image015.png ! |
 
 | Sich verabschieden |
 
-| Zbogom! Dovidjenja! Laku no /Dokumente/Bundesnormen/NOR40041604/image021.png ! |
+| Zbogom! Dovidjenja! Laku no /Dokumente/Bundesnormen/NOR40164385/image020.png ! |
 
 | Zdravo! Zdravi bili! |
 
@@ -1326,9 +1134,7 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Ja stanujem ... Ja sam ... ljet star(a) |
 
-| Ja sam di /Dokumente/Bundesnormen/NOR40041604/image022.png ak ( /Dokumente/Bundesnormen/NOR40041604/image014.png kolar), Ja sam divi /Dokumente/Bundesnormen/NOR40041604/image022.png ica |
-
-| ( /Dokumente/Bundesnormen/NOR40041604/image014.png kolarica) |
+| Ja sam di /Dokumente/Bundesnormen/NOR40164385/image016.png ak ( /Dokumente/Bundesnormen/NOR40164385/image015.png kolar), Ja sam divi /Dokumente/Bundesnormen/NOR40164385/image016.png ica ( /Dokumente/Bundesnormen/NOR40164385/image015.png kolarica) |
 
 | Andere vorstellen |
 
@@ -1336,19 +1142,19 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Einladen |
 
-| More /Dokumente/Bundesnormen/NOR40041604/image014.png dojti ...? Da, rado. Ne, ne morem. |
+| More /Dokumente/Bundesnormen/NOR40164385/image015.png dojti ...? Da, rado. Ne, ne morem. |
 
 | Befinden erfragen |
 
-| Kako Ti (Vam) ide? Kako si? Kako se ima /Dokumente/Bundesnormen/NOR40041604/image014.png ? |
+| Kako Ti (Vam) ide? Kako si? Kako se ima /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
 
 | Über ein Befinden Auskunft geben |
 
-| Dobro! /Dokumente/Bundesnormen/NOR40041604/image013.png emerno! |
+| Dobro! /Dokumente/Bundesnormen/NOR40164385/image021.png emerno! |
 
 | Jemanden ansprechen |
 
-| Prosim, more /Dokumente/Bundesnormen/NOR40041604/image014.png (morete) mi pomo /Dokumente/Bundesnormen/NOR40041604/image021.png ? |
+| Prosim, more /Dokumente/Bundesnormen/NOR40164385/image015.png (morete) mi pomo /Dokumente/Bundesnormen/NOR40164385/image020.png ? |
 
 | Kamo pelja ova cesta? |
 
@@ -1364,13 +1170,13 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Hilfe anbieten |
 
-| Kako Ti (Vam) morem pomo /Dokumente/Bundesnormen/NOR40041604/image023.png ? |
+| Kako Ti (Vam) morem pomo /Dokumente/Bundesnormen/NOR40164385/image020.png ? |
 
 | Jemanden ersuchen, etwas zu tun |
 
 | Prosim, daj mi ... |
 
-| Poka /Dokumente/Bundesnormen/NOR40041604/image024.png i(te) mi ... |
+| Poka /Dokumente/Bundesnormen/NOR40164385/image014.png i(te) mi ... |
 
 | Prosim(te), donesi(te) mi ... |
 
@@ -1378,15 +1184,15 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Informationen einholen und geben | Identifizieren eines bestimmten Gegenstandes |
 
-| Je ovo tvoje ...? /Dokumente/Bundesnormen/NOR40041604/image013.png a ( /Dokumente/Bundesnormen/NOR40041604/image025.png to) je ovo? |
+| Je ovo tvoje ...? /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) je ovo? |
 
-| /Dokumente/Bundesnormen/NOR40041604/image013.png iji ( /Dokumente/Bundesnormen/NOR40041604/image013.png ija, /Dokumente/Bundesnormen/NOR40041604/image013.png ije) je ovo ...? |
+| /Dokumente/Bundesnormen/NOR40164385/image021.png iji ( /Dokumente/Bundesnormen/NOR40164385/image021.png ija, /Dokumente/Bundesnormen/NOR40164385/image021.png ije) je ovo ...? |
 
 | Bedeutung, Schreibweise und Aussprache eines |
 
 | kroatischen Wortes erfragen |
 
-| Kako je to po hrvatsku? Kako se to pi /Dokumente/Bundesnormen/NOR40041604/image014.png e? |
+| Kako je to po hrvatsku? Kako se to pi /Dokumente/Bundesnormen/NOR40164385/image015.png e? |
 
 | Je ovako dobro? |
 
@@ -1398,27 +1204,21 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Imam ... |
 
-| Angaben über Alter, Namen usw. vom Partner oder |
-
-| über eine dritte Person erfragen |
+| Angaben über Alter, Namen usw. vom Partner oder über eine dritte Person erfragen |
 
 | Gdo/Ki si? Gdo/Ki je to? |
 
-| Gdje/Kade djela /Dokumente/Bundesnormen/NOR40041604/image014.png ? |
+| Gdje/Kade djela /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
 
-| Ima /Dokumente/Bundesnormen/NOR40041604/image014.png brata (sestru)? Kako star(a) si? |
+| Ima /Dokumente/Bundesnormen/NOR40164385/image015.png brata (sestru)? Kako star(a) si? |
 
-| /Dokumente/Bundesnormen/NOR40041604/image013.png a ( /Dokumente/Bundesnormen/NOR40041604/image025.png to) se rado igra /Dokumente/Bundesnormen/NOR40041604/image014.png ? |
+| /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) se rado igra /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
 
 | Sagen, daß man etwas nicht weiß |
 
 | Neznam! |
 
-| Auskünfte über Lieblingstiere, Spielsachen, |
-
-| Kleidungsstücke usw. geben bzw. erfragen |
-
-| Fragen bzw. feststellen, wo sich etwas befindet |
+| Auskünfte über Lieblingstiere, Spielsachen, Kleidungsstücke usw. geben bzw. erfragen Fragen bzw. feststellen, wo sich etwas befindet |
 
 | u, na, za, pred, uz, blizu ... |
 
@@ -1426,21 +1226,19 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Koliko uri je? Kada ...? |
 
-| jutro, otpodne, napodne, dopodne, nave /Dokumente/Bundesnormen/NOR40041604/image022.png er |
+| jutro, otpodne, napodne, dopodne, nave /Dokumente/Bundesnormen/NOR40164385/image016.png er |
 
 | Angaben über Tätigkeiten erfragen bzw. machen |
 
-| /Dokumente/Bundesnormen/NOR40041604/image013.png a ( /Dokumente/Bundesnormen/NOR40041604/image025.png to) djela /Dokumente/Bundesnormen/NOR40041604/image014.png ? Pi /Dokumente/Bundesnormen/NOR40041604/image014.png em. |
+| /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) djela /Dokumente/Bundesnormen/NOR40164385/image015.png ? Pi /Dokumente/Bundesnormen/NOR40164385/image015.png em. |
 
 | Fragen nach dem Preis |
 
 | Koliko stoji? |
 
-| Sagen, daß man etwas nicht versteht/um |
+| Sagen, daß man etwas nicht versteht/um Wiederholung ersuchen |
 
-| Wiederholung ersuchen |
-
-| Ne razumim! Prosim, reci(te) jo /Dokumente/Bundesnormen/NOR40041604/image014.png jedno /Dokumente/Bundesnormen/NOR40041604/image022.png ! |
+| Ne razumim! Prosim, reci(te) jo /Dokumente/Bundesnormen/NOR40164385/image015.png jedno /Dokumente/Bundesnormen/NOR40164385/image016.png ! |
 
 | Stellungnahmen abgeben | Zustimmung bzw. Ablehnung äußern |
 
@@ -1450,7 +1248,7 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Etwas verneinen |
 
-| Nimam! Ne /Dokumente/Bundesnormen/NOR40041604/image021.png u! Ne morem! |
+| Nimam! Ne /Dokumente/Bundesnormen/NOR40164385/image020.png u! Ne morem! |
 
 | Um Erlaubnis bitten und darauf reagieren |
 
@@ -1466,13 +1264,13 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Wünsche äußern und danach fragen |
 
-| /Dokumente/Bundesnormen/NOR40041604/image026.png eljim ... Ne vidi mi se ... Prosim ... |
+| /Dokumente/Bundesnormen/NOR40164385/image023.png eljim ... Ne vidi mi se ... Prosim ... |
 
-| /Dokumente/Bundesnormen/NOR40041604/image026.png ivio, /Dokumente/Bundesnormen/NOR40041604/image026.png ivila, /Dokumente/Bundesnormen/NOR40041604/image026.png ivili! |
+| /Dokumente/Bundesnormen/NOR40164385/image023.png ivio, /Dokumente/Bundesnormen/NOR40164385/image023.png ivila, /Dokumente/Bundesnormen/NOR40164385/image023.png ivili! |
 
-| Sri /Dokumente/Bundesnormen/NOR40041604/image021.png an put! Na zdravlje! /Dokumente/Bundesnormen/NOR40041604/image013.png estitam! |
+| Sri /Dokumente/Bundesnormen/NOR40164385/image020.png an put! Na zdravlje! /Dokumente/Bundesnormen/NOR40164385/image021.png estitam! |
 
-| Sve dobro! Dobro ra /Dokumente/Bundesnormen/NOR40041604/image022.png enje! |
+| Sve dobro! Dobro ra /Dokumente/Bundesnormen/NOR40164385/image016.png enje! |
 
 | Bog Vam blagoslovi! |
 
@@ -1482,41 +1280,29 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Mitleid, Bedauern ausdrücken |
 
-| /Dokumente/Bundesnormen/NOR40041604/image026.png ao mi je! Moje su /Dokumente/Bundesnormen/NOR40041604/image024.png alovanje! |
+| /Dokumente/Bundesnormen/NOR40164385/image023.png ao mi je! Moje su /Dokumente/Bundesnormen/NOR40164385/image014.png alovanje! |
 
 | Äußerungen anderer verstehen: |
 
-| Anweisungen verstehen | Anweisungen für Tätigkeiten am eigenen Platz |
-
-| verstehen und darauf reagieren |
+| Anweisungen verstehen | Anweisungen für Tätigkeiten am eigenen Platz verstehen und darauf reagieren |
 
 | Stani(te) se! Sjedi(te) se! |
 
-| Zami(te) knjigu! Poka /Dokumente/Bundesnormen/NOR40041604/image024.png i(te)! Slu /Dokumente/Bundesnormen/NOR40041604/image014.png aj(te)! |
+| Zami(te) knjigu! Poka /Dokumente/Bundesnormen/NOR40164385/image014.png i(te)! Slu /Dokumente/Bundesnormen/NOR40164385/image015.png aj(te)! |
 
 | Pozdravi(te)! Ponovi(te)! |
 
-| Allgemeine Anweisungen für den Arbeitsrahmen |
+| Allgemeine Anweisungen für den Arbeitsrahmen sowie Ermahnungen verstehen und darauf reagieren |
 
-| sowie Ermahnungen verstehen und darauf |
-
-| reagieren |
-
-| Tiho! Govori(te) [ /Dokumente/Bundesnormen/NOR40041604/image013.png itaj(te)] glasnije! |
+| Tiho! Govori(te) [ /Dokumente/Bundesnormen/NOR40164385/image021.png itaj(te)] glasnije! |
 
 | Digni ruku! Dojdi k tabli! Pomozi! |
 
-| Pazi! Poslu /Dokumente/Bundesnormen/NOR40041604/image014.png aj! Svi skupa! |
+| Pazi! Poslu /Dokumente/Bundesnormen/NOR40164385/image015.png aj! Svi skupa! |
 
-| Umiri(te) se! Pro /Dokumente/Bundesnormen/NOR40041604/image022.png itaj, /Dokumente/Bundesnormen/NOR40041604/image022.png a si napisao! Izbri /Dokumente/Bundesnormen/NOR40041604/image014.png i |
+| Umiri(te) se! Pro /Dokumente/Bundesnormen/NOR40164385/image016.png itaj, /Dokumente/Bundesnormen/NOR40164385/image016.png a si napisao! Izbri /Dokumente/Bundesnormen/NOR40164385/image015.png i plo /Dokumente/Bundesnormen/NOR40164385/image016.png u! Djelaj(te) po dva (svi skupa)! Zatvori(te) knjigu! Otvori(te) knjigu! |
 
-| plo /Dokumente/Bundesnormen/NOR40041604/image022.png u! Djelaj(te) po dva (svi skupa)! Zatvori(te) |
-
-| knjigu! Otvori(te) knjigu! |
-
-| Allgemeine Anweisungen zur Klassenordnung |
-
-| verstehen und darauf reagieren |
+| Allgemeine Anweisungen zur Klassenordnung verstehen und darauf reagieren |
 
 | Otpri(te) vrata! Zapri(te) vrata! |
 
@@ -1524,13 +1310,11 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Razdili(te) pisanke! Ugasi(te) svitlo! |
 
-| Na /Dokumente/Bundesnormen/NOR40041604/image024.png gi(te) [upali(te)] svitlo! |
+| Na /Dokumente/Bundesnormen/NOR40164385/image014.png gi(te) [upali(te)] svitlo! |
 
-| Fragen verstehen | Gdo/Ki fali! Gdo/Ki zna ...? Gdo/Ki jo /Dokumente/Bundesnormen/NOR40041604/image014.png nije |
+| Fragen verstehen | Gdo/Ki fali! Gdo/Ki zna ...? Gdo/Ki jo /Dokumente/Bundesnormen/NOR40164385/image015.png nije gotov? |
 
-| gotov? |
-
-| Gdo/Ki /Dokumente/Bundesnormen/NOR40041604/image021.png e ...? Si popravio/popravila? |
+| Gdo/Ki /Dokumente/Bundesnormen/NOR40164385/image020.png e ...? Si popravio/popravila? |
 
 Sprachbetrachtung:
 
@@ -1544,23 +1328,11 @@ Gehörschulung und Aussprache:
 
 Eine wichtige Voraussetzung für die Entwicklung der beiden Fertigkeiten Hörverstehen und Sprechen sind die Schulung des Gehörs und die Pflege der Aussprache. Im Sinne einer intensiven Ausspracheschulung ist auf die individuellen Schwierigkeiten einzugehen.
 
-| Vor- und Nachsprechen | Mit Berücksichtigung der für das Kroatische |
+| Vor- und Nachsprechen | Mit Berücksichtigung der für das Kroatische charakteristischen Laute |
 
-| charakteristischen Laute |
+| Übungen zur Lautunterscheidung | Soweit der vorgesehene Wortschatz dies erlaubt, sowie einfache Reime, Sprüche und rhythmische Sprechübungen |
 
-| Übungen zur Lautunterscheidung | Soweit der vorgesehene Wortschatz dies erlaubt, |
-
-| sowie einfache Reime, Sprüche und |
-
-| rhythmische Sprechübungen |
-
-| Phonetische Übungen | Laute und Lautgruppen in ihren Eigenschaften |
-
-| wahrnehmen,unterscheiden und bilden, zB |
-
-| ähnlich klingende Laute, besonders |
-
-| charakteristische Laute |
+| Phonetische Übungen | Laute und Lautgruppen in ihren Eigenschaften wahrnehmen,unterscheiden und bilden, zB ähnlich klingende Laute, besonders charakteristische Laute |
 
 ### Didaktische Grundsätze:
 
