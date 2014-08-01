@@ -8,8 +8,6 @@
 
 | Landesschulrat | 9,40 |
 
-| Bezirksschulrat | 5,40 |
-
 | Militärkommando | 9,40 |
 
 | Postbüro | 9,40 |
