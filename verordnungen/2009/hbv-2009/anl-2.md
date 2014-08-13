@@ -2,7 +2,7 @@
 
 ## Verzeichnis der Internationalen Normen, der Europäischen Normen und der österreichischen Normen und technischen Spezifikationen für die Sicherheit von überwachungsbedürftigen Hebeanlagen
 
-### (Stand: 1. Dezember 2013)
+### (Stand: 1. Juli 2014)
 
 ### Vorbemerkung
 
@@ -10,11 +10,13 @@ Bei den einzelnen Normen werden die zuständigen Normenkomitees beim Österreich
 
 Die Internationalen Normen und die Normen ÖNORM EN, ÖVE/ÖNORM EN, ÖVE EN und ÖNORM sowie die ON-Regeln ONR sind beim Österreichischen Normungsinstitut (ASI bzw. ON), A-1021 Wien, Heinestraße 38, Postfach 130, Telefon: (01) 213 00-444, Telefax: (01) 213 00-818, e-mail: office@as-plus.at, Internet: www.as-plus.at, zu beziehen.
 
-Die Normen ÖVE/ÖNORM EN und ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (ÖVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail: ove@ove.at, Internet: www.ove.at, zu beziehen.
+Die Normen ÖVE/ÖNORM EN und ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (OVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail: ove@ove.at, Internet: www.ove.at, Normenvorschau: https://www.ove.at/webshop/, zu beziehen.
 
-### EN ISO 14798-01 (= ÖNORM EN ISO 14798:2013-02-15
+### EN ISO 14798:2013-01 (= ÖNORM EN ISO 14798:2013-02-15)
 
-Aufzüge, Fahrtreppen – Fahrsteige – Verfahren zur Risikobeurteilung und -minderung
+Aufzüge, Fahrtreppen – Fahrsteige – Verfahren zur Risikobeurteilung und minderung (ISO 14798:2009)
+
+(CEN TC 010/Komitee 017)
 
 ### EN 81-80:2003-12 (= ÖNORM EN 81-80:2004-05-01)
 
@@ -24,7 +26,7 @@ Safety rules for the construction and installation of lifts –Existing lifts �
 
 Règles de sécurité pour la construction et l’installation des élévateurs – Ascenseurs existants – Partie 80: Règles pour l’amélioration de la sécurité des ascenseurs et des ascenseurs de charge existants
 
-(CEN TC 010/ON-K 017, angenommen 2003-11-03)
+(CEN TC 010/Komitee 017, angenommen 2003-11-03)
 
 ### EN 115-2:2010-07 (= ÖNORM EN 115-2:2010-09-01)
 
@@ -34,22 +36,22 @@ Safety of escalators and passenger conveyors – Part 2: Rules for the improveme
 
 Sécurité des escaliers mécaniques et trottoirs roulants – Partie 2: Règles pour l’amélioration de la sécurité des escaliers mécaniques et des trottoirs roulants
 
-(CEN TC 010/K 017, angenommen 2010-06-12)
+(CEN TC 010/Komitee 017, angenommen 2010-06-12)
 
 ### ÖNORM B 2450-1:2012-08-15
 
 Aufzüge, Fahrtreppen und Fahrsteige – Teil 1:Allgemeine Bestimmungen
 
-(ON-K 017, angenommen 2012-06-26)
+(Komitee 017, angenommen 2012-06-26)
 
 ### ÖNORM B 2454-1:2010-11-01
 
 Sicherheitsprüfung an bestehenden Aufzügen und Sicherheitsregeln für die Änderung bestehender Aufzüge – Teil 1: Ergänzende Bestimmungen zur ÖNORM EN 81-80
 
-(K 017)
+(Komitee 017)
 
 ### ÖNORM B 2476-1:2011-11-15
 
 Prüfumfang der Aufzugsprüfer und Inspektionsstellen für überwachungsbedürftige Hebeanlagen – Teil 1: Prüfungen von Aufzügen, Hebeeinrichtungen für Personen, Treppenschrägaufzügen, Güteraufzügen, Kleingüteraufzügen und Hubtischen
 
-(ON-K 017, angenommen 2011-10-13)
+(Komitee 017, angenommen 2011-10-13)
