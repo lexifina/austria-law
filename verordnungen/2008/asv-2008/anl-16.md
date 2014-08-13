@@ -2,7 +2,7 @@
 
 ## Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
 
-### (Stand: 8. November 2013)
+### (Stand: 11. April 2014)
 
 ### Vorbemerkung
 
@@ -10,7 +10,7 @@ Die Europäischen Normen werden in Technischen Komitees der Europäischen Normen
 
 Die Normen ÖNORM EN, ÖVE/ÖNORM EN und ÖVE EN sind beim Österreichischen Normungsinstitut (ON), A-1021 Wien, Heinestraße 38, Postfach 130, Telefon: (01) 213 00-444, Telefax: (01) 213 00-818, e-mail: office@as-plus.at, Internet: www.as-plus.at, zu beziehen.
 
-Die Normen ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (ÖVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail: ove@ove.at, Internet: www.ove.at, zu beziehen.
+Die Normen ÖVE EN sind auch beim Österreichischen Verband für Elektrotechnik (OVE), A-1010 Wien, Eschenbachgasse 9, Telefon: (01) 587 63 73, Telefax: (01) 586 74 08, e-mail: ove@ove.at, Internet: www.ove.at, Normenvorschau: https://www.ove.at/webshop/, zu beziehen.
 
 Die aktuelle Liste der harmonisierten Europäischen Normen kann in englischer Sprache unter folgender Internet-Adresse der Europäischen Kommission eingesehen und abgerufen werden:
 
@@ -30,17 +30,17 @@ Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 
 
 ### EN 81-2:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 + A3:2009-12 (= ÖNORM EN 81-2:2010-08-15)
 
-Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
+### Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
 
-Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts
+### Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts
 
-Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques
+### Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques
 
-(harmonisiert 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010-03-02)
+### (harmonisiert 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010-03-02)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
 
-### EN 81-21:2009-09 + A1:2012-08 (= ÖNORM EN (81-21:2012-10-15)
+### EN 81-21:2009-09 + A1:2012-08 (= ÖNORM EN (81-21:2014-01-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen — Aufzüge für den Personen- und Gütertransport — Teil 21: Neue Personen- und Lastenaufzüge in bestehenden Gebäuden
 
@@ -108,21 +108,17 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 
 (harmonisiert 2006/C 180/05 – 2006-08-02)
 
+### EN 81-77:2013-11 (= ÖNORM EN 81-77:2013-12-15)
+
+Sicherheitsregeln für die Konstruktion und Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 77: Aufzüge unter Erdbebenbedingungen
+
+(harmonisiert 2014/C 110/04 – 2014-04-11)
+
 ### EN 12016:2013-08 (= ÖNORM EN 12016:2013-10-01)
 
 Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahrtreppen und Fahrsteige – Störfestigkeit
 
 (harmonisiert 2013/C 323/02 – 2013-11-08)
-
-### EN 12016:2004-12 + A1:2008-09 (= ÖNORM EN 12016:2009-01-01)
-
-Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahrtreppen und Fahrsteige – Störfestigkeit
-
-Electromagnetic compatibility – Product family standard for lifts, escalators and moving walks – Immunity
-
-Compatibilité électromagnétique – Norme famille de produits pour ascenseurs, escaliers mécaniques et trottoirs roulants – Immunité
-
-(harmonisiert 2009/C 22/01 – 2009-01-28 (MRL), Harmonisierung aufgehoben 2014-02-28)
 
 ### EN 12385-3:2004-09 + A1:2008-03 (= ÖNORM EN 12385-3:2008-09-01)
 
