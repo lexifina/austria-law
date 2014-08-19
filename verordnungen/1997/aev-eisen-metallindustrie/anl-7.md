@@ -1,111 +1,65 @@
 ### Anlage G
 
-### Emissionsbegrenzungen gemäß § 1 Abs. 7
+## Emissionsbegrenzungen gemäß § 1 Abs. 7
 
-### (Kontinuierliche Oberflächenveredelung)
+## (Kontinuierliche Oberflächenveredelung)
 
 | I) | II) |
 
-| Anforderungen an | Anforderung an |
+| Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| Einleitungen in | Einleitungen in |
+| G.1 Allgemeine Parameter |
 
-| ein Fließgewässer | eine öffentliche Kanalisation |
+| Temperatur | 30 ºC | 35 ºC |
 
-| G.1 | Allgemeine Parameter |
+| Fischtoxizität GF a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
-| 1. | Temperatur | 30 °C | 35 °C |
+| Abfiltrierbare Stoffe b) | 50 mg/l c) | 200 mg/l |
 
-| 2 | Fischtoxizität GF | 4 | keine Beeinträchtigungen der |
+| pH-Wert | 6,5-9,0 | 6,5-9,5 |
 
-| a) | biologischen Abbauvorgänge |
+| G.2 Anorganische Parameter |
 
-| 3. | Abfiltrierbare Stoffe | 50 mg/l | 200 mg/l |
+| Blei ber. als Pb | 0,5 mg/l | 0,5 mg/l |
 
-| b) |
+| Chrom-Gesamt ber. als Cr | 0,5 mg/l | 0,5 mg/l |
 
-| 4. | pH-Wert | 6,5–9,0 | 6,5–9,5 |
+| Chrom-VI ber. als Cr | 0,1 mg/l | 0,1 mg/l |
 
-| G.2 | Anorganische Parameter |
+| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 
-| 6. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Kupfer ber. als Cu | 0,5 mg/l | 0,5 mg/l |
 
-| ber. als Pb |
+| Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 
-| 8. | Chrom-gesamt | 0,5 mg/l | 0,5 mg/l |
+| Zink ber. als Zn | 2,0 mg/l | 2,0 mg/l |
 
-| ber. als Cr |
+| Zinn ber. als Sn | 1,0 mg/l | 1,0 mg/l |
 
-| 9. | Chrom-VI | 0,1 mg/l | 0,1 mg/l |
+| Cyanid, leicht freisetzbar ber. als CN | 0,1 mg/l | 0,1 mg/l |
 
-| ber. als Cr |
+| Fluorid ber. als F | 20 mg/l | 20 mg/l |
 
-| 10. | Eisen | 2,0 mg/l | 2,0 mg/l |
+| Nitrat ber. als N | 40 mg/l | – |
 
-| ber. als Fe |
+| Nitrit ber. als N | 1,5 mg/l | 10 mg/l |
 
-| 11. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Phosphor-Gesamt ber. als P | 2,0 mg/l | – |
 
-| ber. als Cu |
+| G.3 Organische Parameter |
 
-| 12. | Nickel | 0,5 mg/l | 0,5 mg/l |
+| Chem. Sauerstoffbedarf (CSB) ber. als O2 d) | 200 mg/l | – |
 
-| ber. als Ni |
+| Adsorb org. geb. Halogene (AOX) ber. als Cl e) | 1,0 mg/l | 1,0 mg/l |
 
-| 14. | Zink | 2,0 mg/l | 2,0 mg/l |
-
-| ber. als Zn |
-
-| 15. | Zinn | 1,0 mg/l | 1,0 mg/l |
-
-| ber. als Sn |
-
-| 17. | Cyanid, leicht freisetzbar | 0,1 mg/l | 0,1 mg/l |
-
-| ber. als CN |
-
-| 18. | Fluorid | 20 mg/l | 20 mg/l |
-
-| ber. als F |
-
-| 19. | Nitrat | 40 mg/l | - |
-
-| ber. als N |
-
-| 20. | Nitrit | 1,5 mg/l | 10 mg/l |
-
-| ber. als N |
-
-| 21. | Gesamt-Phosphor | 2,0 mg/l |
-
-| ber. als P |
-
-| G.3 | Organische Parameter |
-
-| 23. | Chem. Sauerstoffbedarf, | 200 mg/l | - |
-
-| CSB |
-
-| ber. als O2 |
-
-| c) |
-
-| 24. | Adsorb org. geb. | 1,0 mg/l | 1,0 mg/l |
-
-| Halogene, (AOX) |
-
-| ber. als Cl |
-
-| d) |
-
-| 25. | Summe der | 5,0 mg/l | 5,0 mg/l |
-
-| Kohlenwasserstoffe |
+| Kohlenwasserstoff-Index | 5 mg/l | 5 mg/l |
 
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- c) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
 
-- d) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
+- d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+
+- e) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.

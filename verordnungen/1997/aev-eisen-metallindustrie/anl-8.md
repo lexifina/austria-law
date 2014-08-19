@@ -1,105 +1,65 @@
 ### Anlage H
 
-### Emissionsbegrenzungen gemäß § 1 Abs. 8
+## Emissionsbegrenzungen gemäß § 1 Abs. 8
 
-### (Eisen-, Stahl- und Temperguß)
+## (Eisen-, Stahl- und Temperguss)
 
 | I) | II) |
 
-| Anforderungen an | Anforderung an |
+| Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| Einleitungen in | Einleitungen in |
+| H.1 Allgemeine Parameter |
 
-| ein Fließgewässer | eine öffentliche Kanalisation |
+| Temperatur | 35 ºC | 35 ºC |
 
-| H.1 | Allgemeine Parameter |
+| Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
-| 1. | Temperatur | 35 °C | 35 °C |
+| Abfiltrierbare Stoffe b) | 50 mg/l c) | 250 mg/l |
 
-| 2 | Fischtoxizität GF | 2 | keine Beeinträchtigungen der |
+| pH-Wert | 6,5-8,5 d) | 6,5-9,5 |
 
-| a) | biologischen Abbauvorgänge |
+| H.2 Anorganische Parameter |
 
-| 3. | Abfiltrierbare Stoffe | 50 mg/l | 250 mg/l |
+| Arsen ber. als As | 0,1 mg/l | 0,1 mg/l |
 
-| b) |
+| Blei ber. als Pb | 0,5 mg/l | 0,5 mg/l |
 
-| 4. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
+| Cadmium ber. als Cd | 0,1 mg/l | 0,1 mg/l |
 
-| H.2 | Anorganische Parameter |
+| Chrom-Gesamt ber. als Cr | 0,5 mg/l | 0,5 mg/l |
 
-| 5. | Arsen | 0,1 mg/l | 0,1 mg/l |
+| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 
-| ber. als As |
+| Kupfer ber. als Cu | 0,5 mg/l | 0,5 mg/l |
 
-| 6. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 
-| ber. als Pb |
+| Zink ber. als Zn | 2,0 mg/l | 2,0 mg/l |
 
-| 7. | Cadmium | 0,1 mg/l | 0,1 mg/l |
+| Ammonium ber. als N | 10 mg/l | – |
 
-| ber. als Cd |
+| Cyanid, leicht freisetzbar ber. als CN | 0,1 mg/l | 0,5 mg/l e) |
 
-| 8. | Chrom-gesamt | 0,5 mg/l | 0,5 mg/l |
+| H.3 Organische Parameter |
 
-| ber. als Cr |
+| Chem. Sauerstoffbedarf (CSB) ber. als O2 f) | 200 mg/l | – |
 
-| 10. | Eisen | 2,0 mg/l | 2,0 mg/l |
+| Adsorb org. geb. Halogene (AOX) ber. als Cl g) | 1,0 mg/l | 1,0 mg/l |
 
-| ber. als Fe |
+| Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
-| 11. | Kupfer | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Cu |
-
-| 12. | Nickel | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Ni |
-
-| 14. | Zink | 2,0 mg/l | 2,0 mg/l |
-
-| ber. als Zn |
-
-| 16. | Ammonium | 10 mg/l |
-
-| ber. als N |
-
-| 17. | Cyanid, leicht freisetzbar | 0,1 mg/l | 0,5 mg/l |
-
-| ber. als CN | c) |
-
-| H.3 | Organische Parameter |
-
-| 23. | Chem. Sauerstoffbedarf, | 200 mg/l | - |
-
-| CSB |
-
-| ber. als O2 |
-
-| d) |
-
-| 24. | Adsorb. org. geb. | 1,0 mg/l | 1,0 mg/l |
-
-| Halogene, (AOX) |
-
-| ber. als Cl |
-
-| e) |
-
-| 25. | Summe der | 10 mg/l | 20 mg/l |
-
-| Kohlenwasserstoffe |
-
-| 26. | Phenolindex | 2,5 mg/l | 25 mg/l |
-
-| ber. als Phenol | c) |
+| Phenolindex ber. als Phenol | 2,5 mg/l | 25 mg/l e) |
 
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- c) Im Einzelfall ist ein höherer Emissionswert zulässig, sofern es zu keiner Beeinträchtigung des Betriebes der öffentlichen Kanalisation und der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage kommt.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 2 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
 
-- d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- d) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
 
-- e) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
+- e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern es zu keiner Beeinträchtigung des Betriebes der öffentlichen Kanalisation und der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage kommt.
+
+- f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+
+- g) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.

@@ -1,93 +1,61 @@
 ### Anlage D
 
-### Emissionsbegrenzungen gemäß § 1 Abs. 4
+## Emissionsbegrenzungen gemäß § 1 Abs. 4
 
-### (Stahlherstellung)
+## (Stahlherstellung)
 
 | I) | II) |
 
-| Anforderungen an | Anforderung an |
+| Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
-| Einleitungen in | Einleitungen in |
+| D.1 Allgemeine Parameter |
 
-| ein Fließgewässer | eine öffentliche Kanalisation |
+| Temperatur | 30 ºC | 35 ºC |
 
-| D.1 | Allgemeine Parameter |
+| Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
-| 1. | Temperatur | 30 °C | 35 °C |
+| Abfiltrierbare Stoffe b) | 50 mg/l c), d) | 200 mg/l e) |
 
-| 2 | Fischtoxizität GF | 2 | keine Beeinträchtigungen der |
+| pH-Wert | 6,5-8,5 f) | 6,5-9,5 |
 
-| a) | biologischen Abbauvorgänge |
+| D.2 Anorganische Parameter |
 
-| 3. | Abfiltrierbare Stoffe | 50 mg/l | 200 mg/l |
+| Blei ber. als Pb | 0,5 mg/l | 0,5 mg/l |
 
-| d) | b) | c) |
+| Chrom-Gesamt ber. als Cr | 0,5 mg/l | 0,5 mg/l |
 
-| 4. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
+| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 
-| D.2 | Anorganische Parameter |
+| Kupfer ber. als Cu g) | 0,5 mg/l | 0,5 mg/l |
 
-| 6. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 
-| ber. als Pb |
+| Quecksilber ber. als Hg | 0,005 mg/l | 0,005 mg/l |
 
-| 8. | Chrom-gesamt | 0,5 mg/l | 0,5 mg/l |
+| Zink ber. als Zn | 1,0 mg/l | 1,0 mg/l |
 
-| ber. als Cr |
+| Fluorid ber. als F | 30 mg/l | 30 mg/l |
 
-| 10. | Eisen | 2,0 mg/l | 2,0 mg/l |
+| Phosphor-Gesamt ber. als P | 2,0 mg/l | – |
 
-| ber. als Fe |
+| D.3 Organische Parameter |
 
-| 11. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Chem. Sauerstoffbedarf (CSB) ber. als O2 h) | 50 mg/l | – |
 
-| ber. als Cu |
-
-| e) |
-
-| 12. | Nickel | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Ni |
-
-| 13. | Quecksilber | 0,005 mg/l | 0,005 mg/l |
-
-| ber. als Hg |
-
-| 14. | Zink | 1,0 mg/l | 1,0 mg/l |
-
-| ber. als Zn |
-
-| 18. | Fluorid | 30 mg/l | 30 mg/l |
-
-| ber. als F |
-
-| 21. | Gesamt-Phosphor | 2,0 mg/l |
-
-| ber. als P |
-
-| D.3 | Organische Parameter |
-
-| 23. | Chem. Sauerstoffbedarf, | 50 mg/l |
-
-| CSB |
-
-| ber. als O2 |
-
-| f) |
-
-| 25. | Summe der | 10 mg/l | 10 mg/l |
-
-| Kohlenwasserstoffe |
+| Kohlenwasserstoff-Index | 5 mg/l | 5 mg/l |
 
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-- b) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 12 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionswert die Summe aus 50 mg/l und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- c) Im Einzelfall ist ein höherer Emissionswert zulässig, sofern sichergestellt ist, daß es zu keinen Ablagerungen kommt, die den Betrieb der öffentlichen Kanalisation oder Abwasserreinigungsanlage stören.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
 
-- d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- d) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, gilt eine Emissionsbegrenzung von 20 mg/l für die Tätigkeit Strangguss.
 
-- e) Vorschreibung nur erforderlich bei überwiegendem Einsatz von eisenhaltigen Sekundärmaterialien bei der Rohstahlherstellung.
+- e) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen kommt, die den Betrieb der öffentlichen Kanalisation oder Abwasserreinigungsanlage stören.
 
-- f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- f) Liegt der gemäß § 4 Abs. 2 Z 4 ermittelte pH-Wert des Nutzwassers vor Verwendung im Prozess bei pH-Wert 8,3 oder höher, so gilt die Emissionsbegrenzung erst dann als überschritten, wenn der pH-Wert im Ablauf der Anlage mehr als 0,2 Einheiten über dem des verwendeten Nutzwassers liegt. Die Emissionsbegrenzung gilt bei Anwendung dieser Regel jedenfalls als überschritten, wenn der pH-Wert von 9,0 erreicht oder überschritten wird.
+
+- g) Vorschreibung nur erforderlich bei überwiegendem Einsatz von eisenhaltigen Sekundärmaterialien bei der Rohstahlherstellung.
+
+- h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
