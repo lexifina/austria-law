@@ -1,99 +1,77 @@
-### ANLAGE B
+### Anlage B
 
 ## Emissionsbegrenzungen gemäß § 1 Abs. 2
 
-| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleifen, Polieren, Fräsen) von Flachglas, Spezialglas, optischem Glas oder Bleiglas.
+
+| I) | II) |
+
+| Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
 | B.1 Allgemeine Parameter |
 
-| 1. | Temperatur | 30 ºC | 30 ºC |
+| Temperatur | 30 ºC | 30 ºC |
 
-| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Abfiltrierbare Stoffe a) | 30 mg/l | 150 mg/l b) |
 
-| Stoffe | b) |
-
-| a) |
-
-| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| pH-Wert | 6,5-8,5 | 6,5-9,5 |
 
 | B.2 Anorganische Parameter |
 
-| 4. | Antimon | 0,3 mg/l | 0,3 mg/l |
+| Summe Antimon (ber. als Sb) und Arsen (ber. als As) | 0,5 mg/l c) | 0,5 mg/l c) |
 
-| ber. als Sb |
+| Barium ber. als Ba | 3,0 mg/l | 3,0 mg/l |
 
-| 5. | Arsen | 0,3 mg/l | 0,3 mg/l |
+| Blei ber. als Pb | 0,5 mg/l d) | 0,5 mg/l d) |
 
-| ber. als As |
+| Cadmium ber. als Cd | 0,1 mg/l e) | 0,1 mg/l e) |
 
-| 6. | Barium | 3,0 mg/l | 3,0 mg/l |
+| Chrom-Gesamt ber. als Cr | 0,5 mg/l f) | 0,5 mg/l f) |
 
-| ber. als Ba |
+| Kupfer ber. als Cu | 0,5 mg/l g) | 0,5 mg/l g) |
 
-| 7. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Nickel ber. als Ni | 0,5 mg/l | 0,5 mg/l |
 
-| ber. als Pb |
+| Bor ber. als B | h) | h) |
 
-| 8. | Cadmium | 0,1 mg/l | 0,1 mg/l |
+| Fluorid-Gesamt ber. als F | 30 mg/l i) | 30 mg/l i) |
 
-| ber. als Cd |
+| Phosphor-Gesamt ber. als P | 2,0 mg/l | – |
 
-| 9. | Chrom-gesamt | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Cr |
-
-| 10. | Kupfer | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Cu |
-
-| 11. | Nickel | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Ni |
-
-| 15. | Fluorid | 30 mg/l | 30 mg/l |
-
-| ber. als F |
-
-| 16. | Gesamt- | 2,0 mg/l | - |
-
-| Phosphor |
-
-| ber. als P |
-
-| 17. | Sulfat | 3 000 mg/l | c) |
-
-| ber. als SO4 |
+| Sulfat ber. als SO4 | 3 000 mg/l j) | k) |
 
 | B.3 Organische Parameter |
 
-| 18. | Chem. Sauer- | 130 mg/l | - |
+| Gesamter org. geb. Kohlenstoff (TOC) l) | 45 mg/l | – |
 
-| stoffbedarf, CSB |
+| Chem. Sauerstoffbedarf (CSB) ber. als O2 l) | 130 mg/l | – |
 
-| ber. als O2 |
+| Adsorb. org. geb. Halogene (AOX) ber. als Cl m) | 0,5 mg/l | 0,5 mg/l |
 
-| d) |
-
-| 19. | Adsorb. |
-
-| org. geb. | 0,5 mg/l | 0,5 mg/l |
-
-| Halogene, (AOX) |
-
-| ber. als Cl |
-
-| e) |
-
-| 20. | Summe d. Kohlen- | 10 mg/l | 20 mg/l |
-
-| wasserstoffe |
+| Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
+- b) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 
-- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- c) Der Konzentrationsanteil an Arsen (ber. als As) in der Summe darf 0,3 mg/l nicht überschreiten.
 
-- d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- d) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Blei eine Emissionsbegrenzung von 0,05 mg/l festzulegen. Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen und Bleiglas und Verpackungsglas bearbeiten, ist für den Parameter Blei eine Emissionsbegrenzung von 0,3 mg/l festzulegen.
 
-- e) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Der Emissionswert für den Parameter AOX gilt im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn der Wasserrechtsbehörde nachgewiesen wird, daß die eingesetzten Hilfs- oder Zusatzstoffe (zB Kühlschmiermittel) keine halogenierten Kohlenwasserstoffe enthalten.
+- e) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Cadmium eine Emissionsbegrenzung von 0,05 mg/l festzulegen.
+
+- f) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Chrom-Gesamt eine Emissionsbegrenzung von 0,3 mg/l festzulegen.
+
+- g) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Kupfer eine Emissionsbegrenzung von 0,3 mg/l festzulegen.
+
+- h) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Bor eine Emissionsbegrenzung von 3,0 mg/l festzulegen. Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen und Borosilikatglas bearbeiten, ist für den Parameter Bor eine Emissionsbegrenzung von 6,0 mg/l festzulegen.
+
+- i) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Fluorid-Gesamt eine Emissionsbegrenzung von 6,0 mg/l festzulegen.
+
+- j) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Sulfat eine Emissionsbegrenzung von 1 000 mg/l festzulegen.
+
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+
+- l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
+
+- m) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Die Emissionsbegrenzung für den Parameter AOX gilt im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn der Wasserrechtsbehörde nachgewiesen wird, dass die eingesetzten Hilfs- oder Zusatzstoffe (zB Kühlschmiermittel) keine halogenierten Kohlenwasserstoffe enthalten.

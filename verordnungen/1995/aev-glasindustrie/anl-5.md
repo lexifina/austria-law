@@ -1,41 +1,41 @@
-### ANLAGE E
+### Anlage E
 
 ## Emissionsbegrenzungen gemäß § 1 Abs. 5
 
-| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+- 1. Weiterverarbeiten von Glasfasern oder künstlichen Mineralfasern zu Textilglaserzeugnissen oder Dämmstoffen;
+
+- 2. Reinigen der Abluft aus Tätigkeiten gemäß Z 1 unter Einsatz von wässrigen Medien
+
+| I) | II) |
+
+| Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
 | E.1 Allgemeine Parameter |
 
-| 1. | Temperatur | 30 ºC | 30 ºC |
+| Temperatur | 30 ºC | 35 ºC |
 
-| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Abfiltrierbare Stoffe a) | 30 mg/l | 150 mg/l b) |
 
-| Stoffe | b) |
+| pH-Wert | 6,5-8,5 | 6,5-9,5 |
 
-| a) |
+| E.2 Anorganische Parameter |
 
-| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| Ammonium ber. als N | 10,0 mg/l | c) |
 
 | E.3 Organische Parameter |
 
-| 18. | Chem. Sauer- | 130 mg/l | - |
+| Gesamter org. geb. Kohlenstoff (TOC) d) | 45 mg/l | – |
 
-| stoffbedarf, CSB |
+| Chem. Sauerstoffbedarf (CSB) ber. als O2 d) | 130 mg/l | – |
 
-| ber. als O2 |
+| Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
-| c) |
-
-| 20. | Summe d. Kohlen- | 10 mg/l | 20 mg/l |
-
-| wasserstoffe |
-
-| 21. | Phenolindex | 0,1 mg/l | 10 mg/l |
-
-| ber. als Phenol |
+| Phenolindex ber. als Phenol | 0,1 mg/l | 10 mg/l |
 
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 5 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
+- b) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keinen Ablagerungen infolge einer Einleitung gemäß § 1 Abs. 5 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 
-- c) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.
+- c) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+
+- d) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.

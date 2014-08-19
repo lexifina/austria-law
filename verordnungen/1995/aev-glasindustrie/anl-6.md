@@ -1,21 +1,19 @@
-### ANLAGE F
+### Anlage F
 
-Methodenvorschriften gemäß § 4
+## Methodenvorschriften gemäß § 4
 
-- 1. Ein Parameter Nr. 4 bis 21 der Anlagen A bis E ist anhand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei der Entleerung von Stapelbehältern gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
+- 1. Die Parameter Summe Antimon und Arsen, Barium, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Silber, Zink, Zinn, Ammonium, Bor, Fluorid-Gesamt, Phosphor-Gesamt, Sulfat, TOC, CSB, AOX, Kohlenwasserstoff-Index und Phenolindex der Anlagen A bis E sind anhand einer mengenproportionalen nicht abgesetzten homogenisierten Tagesmischprobe zu bestimmen. Bei der Entleerung von Stapelbehältern gilt die Stichprobe als mengenproportionale Probenahme für das entleerte Abwasservolumen.
 
-- 2. Ein Parameter Nr. 1 bis 3 der Anlagen A bis E ist anhand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
+- 2. Die Parameter Temperatur, Abfiltrierbare Stoffe und pH-Wert der Anlagen A bis E sind anhand einer Stichprobe zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
 
-- 3. Die Parameter Nr. 2, Nr. 4 bis 13, Nr. 16 und Nr. 18 bis 21 der Anlagen A bis E beziehen sich auf Gesamtgehalte.
+- 3. Die Parameter Abfiltrierbare Stoffe, Summe Antimon und Arsen, Barium, Blei, Cadmium, Chrom-Gesamt, Kupfer, Nickel, Silber, Zink, Zinn, Bor, Fluorid-Gesamt, Phosphor-Gesamt, TOC, CSB, AOX, Kohlenwasserstoff-Index und Phenolindex der Anlagen A bis E beziehen sich auf Gesamtgehalte.
 
-- 4. Den Emissionswerten der Parameter Nr. 4 und 15 der Anlagen A bis
+- 4. Den Emissionsbegrenzungen der Parameter Summe Antimon und Arsen und Fluorid-Gesamt der Anlagen A bis E liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Antimon (Summe Antimon und Arsen) oder Fluorid-Gesamt der Anlagen A bis E gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter der Emissionsbegrenzung liegt.
 
-E liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 4 oder 15 der Anlagen A bis E gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze unter dem Emissionswert liegt.
+| Parameter | Analysenmethode |
 
-| Nr. | Parameter | Analysenmethode |
+| Antimon (Summe Antimon und Arsen) | ÖNORM EN ISO 11885:2009 11 01 ÖNORM EN ISO 17294-2:2005 02 01 |
 
-| 4 | Antimon | DIN 38406-E22, März 1988 |
+| Fluorid-Gesamt | DIN 38405-D4-2:1985 07 01 |
 
-| ÖNORM M 6279, Okt. 1991 |
-
-| 15 | Fluorid | DIN 38405-D4-2, Juli 1985 |
+| Kohlenwasserstoff-Index | ÖNORM EN ISO 9377-2:2001 06 01 |

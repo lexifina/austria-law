@@ -1,65 +1,47 @@
-### ANLAGE D
+### Anlage D
 
 ## Emissionsbegrenzungen gemäß § 1 Abs. 4
 
-| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+- 1. Versilbern und Verkupfern von Flachglas (Spiegelherstellen);
+
+- 2. Versilbern von kleinstückigen Glaskörpern
+
+| I) | II) |
+
+| Anforderungen an Einleitungen in ein Fließgewässer | Anforderungen an Einleitungen in eine öffentliche Kanalisation |
 
 | D.1 Allgemeine Parameter |
 
-| 1. | Temperatur | 30 ºC | 30 ºC |
+| Temperatur | 30 ºC | 30 ºC |
 
-| 2. | Abfiltrierbare | 30 mg/l | 150 mg/l |
+| Abfiltrierbare Stoffe a) | 30 mg/l | 150 mg/l |
 
-| Stoffe |
-
-| a) |
-
-| 3. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| pH-Wert | 6,5-8,5 | 6,5-9,5 |
 
 | D.2 Anorganische Parameter |
 
-| 10. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Kupfer ber. als Cu | 0,5 mg/l 6 mg/m2 b) 4 g/kg c) | 0,5 mg/l 6 mg/m2 b) 4 g/kg c) |
 
-| ber. als Cu | 6 mg/m2 b) | 6 mg/m2 | b) |
+| Silber ber. als Ag | 0,5 mg/l 3 mg/m2 b) 2 g/kg c) | 0,5 mg/l 3 mg/m2 b) 2 g/kg c) |
 
-| 4 g/kg c) | 4 g/kg | c) |
+| Zink ber. als Zn | 2,0 mg/l 30 mg/m2 b) 20 g/kg c) | 2,0 mg/l 30 mg/m2 b) 20 g/kg c) |
 
-| 12. | Silber | 0,5 mg/l | 0,5 mg/l |
+| Ammonium ber. als N | 10,0 mg/l | d) |
 
-| ber. als Ag | 3 mg/m2 b) | 3 mg/m2 | b) |
-
-| 2 g/kg c) | 2 g/kg | c) |
-
-| 13. | Zink | 2,0 mg/l | 2,0 mg/l |
-
-| ber. als Zn | 30 mg/m2 b) | 30 mg/m2 | b) |
-
-| 20 g/kg c) | 20 g/kg | c) |
-
-| 14. | Ammonium | 10 mg/l | d) |
-
-| ber. als N |
-
-| 17. | Sulfat | 3 000 mg/l | d) |
-
-| ber. als SO4 |
+| Sulfat ber. als SO4 | 3 000 mg/l | d) |
 
 | D.3 Organische Parameter |
 
-| 18. | Chem. Sauer- | 130 mg/l | - |
+| Gesamter org. geb. Kohlenstoff (TOC) e) | 45 mg/l | – |
 
-| stoffbedarf, CSB |
-
-| ber. als O2 |
-
-| e) |
+| Chem. Sauerstoffbedarf (CSB) ber. als O2 e) | 130 mg/l | – |
 
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- b) Der Emissionswert für die spezifische Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf den Quadratmeter installierte Produktionskapazität verspiegelte Glasfläche.
+- b) Die Emissionsbegrenzung für die spezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf den Quadratmeter installierte Produktionskapazität verspiegelte Glasfläche.
 
-- c) Der Emissionswert für die spezifische Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf das Kilogramm installierte Einsatzkapazität für Silber bei der Versilberung von kleinstückigen Glaskörpern.
+- c) Die Emissionsbegrenzung für die spezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf das Kilogramm installierte Einsatzkapazität für Silber bei der Versilberung von kleinstückigen Glaskörpern.
 
-- d) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- d) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
 
-- e) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- e) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
