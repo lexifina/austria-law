@@ -8,9 +8,9 @@
 
 | Merkmal (1) | Einheit | Mindestwert | Höchstwert |
 
-| Research - Oktanzahl | 95 (3) | -- |
+| Research Oktanzahl | 95 (3) | -- |
 
-| Motor - Oktanzahl | 85 | -- |
+| Motor Oktanzahl | 85 | -- |
 
 | Dampfdruck, |
 
@@ -54,12 +54,12 @@
 
 | Bleigehalt | g/l | -- | 0,005 |
 
-(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, genannten Verfahren.
+(1) Die Prüfverfahren sind die in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, genannten Verfahren.
 
-(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ISO-Norm 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
+(2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
 
-(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, in Verkehr gebracht werden.
+(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, in Verkehr gebracht werden.
 
 (4) Das Sommerhalbjahr beginnt spätestens am 1. Mai und endet nicht vor dem 30. September.
 
-(5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2009, angegeben.
+(5) Andere Monoalkohole und Ether, deren Siedepunkt nicht höher liegt als in ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, angegeben.

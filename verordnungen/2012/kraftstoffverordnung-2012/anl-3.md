@@ -22,8 +22,8 @@
 
 | FAME-Gehalt – EN 14078 | % v/v | - | 7,0 (3) |
 
-(1) Die Prüfverfahren sind die in ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. Mai 2010 genannten Verfahren.
+(1) Die Prüfverfahren sind die in ÖNORM EN 590 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1. Dezember 2013 genannten Verfahren.
 
-(2) Die in den Spezifikationen angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ISO-Norm 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
+(2) Die in den Spezifikationen angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4259 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R = Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf der Grundlage der in ISO 4259 beschriebenen Kriterien ausgewertet.
 
-(3) FAME erfüllt die Anforderungen der ÖNORM 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. November 2012.
+(3) FAME erfüllt die Anforderungen der ÖNORM 14214 „Kraftstoffe für Kraftfahrzeuge – Fettsäure-Methylester (FAME) für Dieselmotoren – Anforderungen und Prüfverfahren“ vom 1. April 2014.

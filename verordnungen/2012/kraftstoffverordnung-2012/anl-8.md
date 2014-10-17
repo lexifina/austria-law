@@ -1,77 +1,63 @@
 ### Anhang VIII
 
-## Kraftstoffspezifikationen für Superethanol E 85
+### Kraftstoffspezifikationen für Superethanol E 85
 
-Tabelle 1: Anforderungen und Prüfverfahren für Superethanol E85
+Tabelle 1 – Anforderungen und Prüfverfahren für Superethanol E 85
 
-| Eigenschaft | Einheit | Grenzwerte | Prüfverfahren gemäß |
+| Eigenschaft | Einheit | Grenz-werte | Grenz-werte | Prüfverfahren a | Veröffentlichung |
 
-| min. | max. | Verfahren | Veröffentlichung |
+| min. | max. |
 
-| Research-Octanzahl, RON | 95,0 | - | ÖNORM EN ISO 5164 | 1. August 2012 |
+| Dichte (bei 15°C) | kg/m3 | 760,0 | 800,0 | ÖNORM EN ISO 12185 | 1. Dezember 1997 |
 
-| Motor-Octanzahl, MON | 85,0 | - | ÖNORM EN ISO 5163 | 1. August 2012 |
+| Oxidationsstabilität | min | 360 | - | ÖNORM EN ISO 7536 | 1. Juli 1996 |
 
-| Schwefelgehalt | Mg/kg | - | 10 | ÖNORM EN ISO 20846 | 1. Februar 2012 |
+| Abdampfrückstand (gewaschen) | mg/100ml | - | 5 | ÖNORM EN ISO 6246 | 1. April 1998 |
 
-| ÖNORM EN ISO 20884 | 1. Juli 2011 |
+| Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosions-grad | Klasse 1 | Klasse 1 | ÖNORM EN ISO 2160 | 1. März 1999 |
 
-| Oxidationsstabilität | Minuten | 360 | - | ÖNORM EN ISO 7536 | 1. Juli 1996 |
+| Gesamtsäurezahl (angegeben als Essigsäure) | %(m/m) | - | 0,005 | ÖNORM EN 15491 | 1. Dezember 2007 |
 
-| Abdampfrückstand, (gewaschen) | mg/100 ml | - | 5 | ÖNORM EN ISO 6246 | 1. April 1998 |
+| elektrische Leitfähigkeitb | µS/cm | - | 1,5 | ÖNORM EN 15938 | 1. November 2010 |
 
-| Aussehen | klar und trübungsfrei | visuell |
+| Methanolgehalt | % (V/V) | - | 1,0 | ÖNORM EN 1601 | 1. September 2012 |
 
-| Höhere Alkohole (C3 bis C8) | % (v/v) | - | 2,0 | ÖNORM EN 1601 | 1. September 2012 |
+| Höhere gesättigte Monoalkohole (C3-C5) | % (V/V) | - | 6,0 | ÖNORM EN 1601 | 1. September 2012 |
 
-| ÖNORM EN 13132 | 1. Mai 2002 |
+| Ether (5 oder mehr C-Atome) | % (V/V) | - | 11,0 | ÖNORM EN 1601 | 1. September 2012 |
 
-| Methanol | % (v/v) | - | 1,0 |
+| Wassergehaltc | % (m/m) | - | 0,400 | ÖNORM EN 15489 ÖNORM EN 15692 | 1. Dezember 2007 1. Juli 2009 |
 
-| Ether (5 oder mehr C-Atome) | % (v/v) | - | 5,2 |
+| Anorganisches Chlor | mg/kg | - | 1,2 | ÖNORM EN 15492 | 1. März 2012 |
 
-| Phosphor | mg/l | nicht nachweisbar | ASTM D 3231 | 2011 |
+| Kupferc | mg/kg | - | 0,10 | ÖNORM EN 15488 ÖNORM EN 15837 | 1. Dezember 2007 1. März 2010 |
 
-| Wassergehalt | % (v/v) | - | 0,3 | ASTM E 1064 | 2012 |
+| Phosphorc | mg/l | - | 0,15 | ÖNORM EN 15487 ÖNORM EN 15837 | 1. Dezember 2007 1. März 2010 |
 
-| Anorganisches Chlor | mg/l | - | 1 | ISO 6227 | 1. September 1982 |
+| Schwefelc | mg/kg | - | 10,0 | ÖNORM EN 15485 ÖNORM EN 15486 | 1. Dezember 2007 1. Dezember 2007 |
 
-| pHe | - | 6,5 | 9,0 | ASTM D 6423 | 2008 |
+| Sulfat | mg/kg | - | 4,0 | ÖNORM EN 15492 | 1. März 2012 |
 
-| Korrisionswirkung auf Kupfer (3 h bei 50°C) | Korrosionsgrad | Klasse 1 | ÖNORM EN ISO 2160 | 1. März 1999 |
+| a) Für alle genannten Prüfverfahren sind die im Streitfall die in Abschnitt 5.7.1 der ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge ―Ethanolkraftstoff (E 85) für Kraftfahrzeuge ― Anforderungen und Prüfverfahren“ vom 1. Mai 2014 angegebenen Verfahren anzuwenden. b) Wenn der geforderte Grenzwert überschritten wird, dann soll geprüft werden, ob Korrosionsinhibitoren die Leitfähigkeit beeinflusst haben. In einem solchen Fall kann der Probe die Einhaltung des Grenzwertes bescheinigt werden, wenn durch Messungen nach EN 15490 oder ASTM D 6423 ein pHe-Wert der Probe zwischen 6,5 und 0,9 ermittelt wird. c) Bei einem Streitfall sind die unter 5.7.2. ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge ―Ethanolkraftstoff (E85) für Kraftfahrzeuge ― Anforderungen und Prüfverfahren“ vom 1. Mai 2014 angegebenen Verfahren anzuwenden. |
 
-| Säure (als Essigsäure) | % (m/m) | - | 0,005 | ASTM D 1613 | 2006 |
-
-| (mg/l) | - | (40) |
-
-### Flüchtigkeitsanforderungen
+Flüchtigkeitsanforderungen:
 
 Vom 1. Mai bis 30. September sind bei der Überprüfung die Werte der Klasse A (Sommerware) heranzuziehen.
 
 Vom 1. November bis 28. Februar (in einem Schaltjahr bis 29. Februar) sind bei der Überprüfung die Werte für Klasse B (Winterware) heranzuziehen.
 
-Vom 1. Oktober bis 31. Oktober und vom 1. März bis 30. April sind bei der Überprüfung ausgenommen Ethanol und höheren Alkohole die Werte der Tabelle 2 heranzuziehen, wobei die unteren Grenzwerte der Klasse A nicht unterschritten und die oberen Grenzwerte der Klasse B nicht überschritten werden dürfen. Der Gehalt an Ethanol und höhere Alkohole darf den unteren Grenzwert der Klasse B nicht unterschreiten und den oberen Grenzwert der Klasse A nicht überschreiten.
+Vom 1. Oktober bis 31. Oktober und vom 1. März bis 30. April sind bei der Überprüfung die Werte der Tabelle 2 heranzuziehen, wobei die unteren Grenzwerte der Klasse A nicht unterschritten und die oberen Grenzwerte der Klasse B nicht überschritten werden dürfen.
 
-Tabelle 2: Flüchtigkeitsklassen und Prüfmethoden
+Tabelle 2 – Flüchtigkeitsklassen und Prüfmethoden
 
-| Eigenschaften | Einheit | Klasse A | Klasse B | Prüfverfahren |
+| Eigenschaften | Einheit | Klasse A | Klasse B | Prüfverfahrena) |
 
 | Verfahren | Veröffentlichung |
 
-| Ethanol und höhere Alkohole | % (v/v), min. | 75 | 65 | ÖNORM EN 1601 | 1. September 2012 |
+| Ethanol und höhere Alkohole | % (v/v), min. % (v/v), max. | 70 85 | 70 85 | ÖNORM EN 1601 | 1. September 2012 |
 
-| % (v/v), max. | 85 | 75 | ÖNORM EN 13132 | 1. Mai 2002 |
+| Dampfdruck | kPa, min kPa, max. | 35,0 60,0 | 50,0 80,0 | ÖNORM EN 13016-1b) | 1. Februar 2008 |
 
-| Unverbleiter Ottokraftstoff nach ÖNORM EN 228 | % (v/v) | 15 bis 25 | 25 bis 35 | a) |
+a): Für alle genannten Prüfverfahren sind die im Streitfall die in Abschnitt 5.7.1 der ONR CEN/TS 15293:2014 „Kraftstoff für Kraftfahrzeuge ―Ethanolkraftstoff (E 85) für Kraftfahrzeuge ― Anforderungen und Prüfverfahren“ vom 1. Mai 2014 angegebenen Verfahren anzuwenden.
 
-| Dampfdruck | kPa, min. | 35,0 | 50,0 | ÖNORM EN 13016-1 b) | 1. Februar 2008 |
-
-| kPa, max. | 60,0 | 90,0 |
-
-| Siedeende | °C, max. | 210 | 210 | ÖNORM EN ISO 3405 | 1. Mai 2011 |
-
-| Destillationsrückstand | % (v/v), max. | 2 | 2 | ÖNORM EB ISO 3405 | 1. Mai 2011 |
-
-a) Der Gehalt an unverbleiten Ottokraftstoff kann auch als 100 minus der Summe aus dem Prozentgehalt von Wasser und den Alkoholen bestimmt werden.
-
-b) Dry Vapour Pressure Equivalent (DVPE) ist anzugeben.
+b): Dry Vapour Pressure Equivalent (DVPE) ist anzugeben.
