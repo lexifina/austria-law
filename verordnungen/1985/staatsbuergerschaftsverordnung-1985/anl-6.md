@@ -1,3 +1,5 @@
 ### Anlage 6
 
-(Anm.: Anlage ist als PDF dokumentiert.)
+## Staatsbürgerschaftsnachweis
+
+(Anm.: Anlage 6 ist als PDF dokumentiert)
