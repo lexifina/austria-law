@@ -24,7 +24,7 @@
 
 | 7. | Angewandte Informatik | 26 | 26 | – | 52 | I |
 
-| 8. | Mitarbeiterführung und –ausbildung | – | – | 65 | 65 | III |
+| 8. | Mitarbeiterführung und -ausbildung | – | – | 65 | 65 | III |
 
 | 9. | Baukonstruktion | 78 | 78 | 78 | 234 | I |
 
@@ -91,6 +91,8 @@
 | Zweitsprache Deutsch | 26 | – | – | 26 | I |
 
 | CAD | 26 | – | – | 26 | I |
+
+__________________________
 
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel gemäß Abschnitt III abgewichen werden.
 
@@ -176,7 +178,7 @@ Siehe Anlage A, Abschnitt III.
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 id. Fassung der Bekanntmachung BGBl. II Nr. 283/2004
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 

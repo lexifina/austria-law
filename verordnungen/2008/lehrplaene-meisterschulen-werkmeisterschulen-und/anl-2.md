@@ -58,7 +58,7 @@ Siehe Anlage A, Abschnitt III.
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 id. Fassung der Bekanntmachung BGBl. Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 
