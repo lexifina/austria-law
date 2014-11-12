@@ -144,10 +144,6 @@ ________________________________
 
 6 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
-7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
-
-8 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
-
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die Höhere Lehranstalt für künstlerische Gestaltung dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb einer umfassenden Allgemeinbildung als Voraussetzung für ein Studium an Fachhochschulen, Hochschulen und Universitäten und vermittelt in einem ganzheitlich ausgerichteten Curriculum Kenntnisse und Fertigkeiten, die zur Ausübung von – auch selbständigen – Tätigkeiten in der Wirtschaft, insbesondere in gestalterischen und künstlerischen Bereichen/der Kreativwirtschaft befähigen.
@@ -308,7 +304,7 @@ Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 
@@ -548,11 +544,11 @@ Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
 - – das Niveau des Independent Users B27 erreichen. Das heißt, die Schülerinnen und Schüler können (insbesondere zu branchenbezogenen Inhalten und in entsprechenden berufsrelevanten Situationen) zumindest
 
-    - – die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen; verstehen im eigenen Spezialgebiet auch Fachdiskussionen;
+  - – die Hauptinhalte komplexer Texte zu konkreten und abstrakten Themen verstehen; verstehen im eigenen Spezialgebiet auch Fachdiskussionen;
 
-    - – sich spontan und fließend verständigen, sodass ein Gespräch mit Muttersprachlerinnen und Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist;
+  - – sich spontan und fließend verständigen, sodass ein Gespräch mit Muttersprachlerinnen und Muttersprachlern ohne größere Anstrengung auf beiden Seiten gut möglich ist;
 
-    - – sich zu einem breiten Themenspektrum klar ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.
+  - – sich zu einem breiten Themenspektrum klar ausdrücken, einen Standpunkt zu einer aktuellen Frage erläutern und die Vor- und Nachteile verschiedener Möglichkeiten angeben.
 
 ### Lehrstoff:
 
@@ -606,6 +602,10 @@ IV. Jahrgang: zwei ein- oder zweistündige Schularbeiten;
 
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
+___________________________
+
+7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
+
 ### 2.4. Zweite lebende Fremdsprache
 
 ### Bildungs- und Lehraufgabe:
@@ -638,11 +638,11 @@ Die Schülerinnen und Schüler sollen folgende Lernziele erreichen:
 
 - – zumindest das Niveau des Elementary Users A28 erreichen. Das heißt, die Schülerinnen und Schüler können zumindest
 
-    - – Sätze und häufig gebrauchte Ausdrücke verstehen, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen (zB Informationen zur Person, Familie, Arbeit)
+  - – Sätze und häufig gebrauchte Ausdrücke verstehen, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen (zB Informationen zur Person, Familie, Arbeit)
 
-    - – sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht
+  - – sich in einfachen, routinemäßigen Situationen verständigen, in denen es um einen einfachen und direkten Austausch von Informationen über vertraute und geläufige Dinge geht
 
-    - – mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben.
+  - – mit einfachen Mitteln die eigene Herkunft und Ausbildung, die direkte Umgebung und Dinge im Zusammenhang mit unmittelbaren Bedürfnissen beschreiben.
 
 ### Lehrstoff:
 
@@ -689,6 +689,10 @@ Schularbeiten:
 III. und IV. Jahrgang: je zwei einstündige Schularbeiten;
 
 V. Jahrgang: zwei ein- oder zweistündige Schularbeiten.
+
+__________________________
+
+8 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 
 ### 3. NATURWISSENSCHAFTEN
 
@@ -3180,7 +3184,7 @@ Gestaltungsprojekt:
 
 V. Jahrgang:
 
-Kreativitätstheorien und –modelle.
+Kreativitätstheorien und -modelle.
 
 Ästhetik und Kunsttheorie:
 

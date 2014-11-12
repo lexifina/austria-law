@@ -94,7 +94,7 @@
 
 | (Schulautonome Pflichtgegenstände) |
 
-| 1. | Ausbildungsschwerpunkte: 6 | – | – | 2-5 | 3-6 | 3-6 |
+| 1. | Ausbildungsschwerpunkte: 6 | – | – | 2–5 | 3–6 | 3–6 |
 
 | 1.1. Ausbildungsschwerpunkte mit |
 
@@ -118,7 +118,7 @@
 
 | Wochenstundenzahl Ausbildungsschwerpunkte |
 
-| – | – | 2-5 | 3-6 | 3-6 | 8-17 |
+| – | – | 2–5 | 3–6 | 3–6 | 8–17 |
 
 | Seminare: 7 |
 
@@ -138,7 +138,7 @@
 
 | Praxisseminar | IV |
 
-| Wochenstundenzahl Seminare | 0-9 |
+| Wochenstundenzahl Seminare | 0–9 |
 
 | Wochenstundenzahl Erweiterungsbereich | 17 |
 
@@ -300,13 +300,15 @@ Auslandspraktika sind in Hinblick auf sprachliche Kompetenzen empfehlenswert, wo
 
 Die Schülerinnen und Schüler sind von der Schule zu veranlassen, in geeigneter Weise Aufzeichnungen über ihre Tätigkeit als Praktikantinnen und Praktikanten zu führen, die in den facheinschlägigen Unterrichtsgegenständen des folgenden Semesters ausgewertet werden können.
 
-Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikantinnen und Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen. Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
+Die Schülerinnen und Schüler sind vor dem Beginn des Praktikums über ihre Rechte und Pflichten als Praktikantinnen und Praktikanten und auch darüber zu informieren, welche Schritte sie bei gravierenden Problemen während des Praktikums setzen sollen.
+
+Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen und Schüler ihre Praxis ableisten, ebenso wie mit Arbeitgeber- und Arbeitnehmervertretungen im zumutbaren Rahmen Kontakt zu halten.
 
 ### V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 
@@ -524,7 +526,7 @@ Wesentliche Inhalte aus anspruchsvollen Medienberichten.
 
 Schularbeiten:
 
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
@@ -730,7 +732,7 @@ Statistiken.
 
 Schularbeiten:
 
-I.–IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
@@ -742,7 +744,7 @@ Wie bei einer weiteren lebenden Fremdsprache unter Anpassung an das Sprachniveau
 
 Schularbeiten:
 
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
@@ -1152,7 +1154,7 @@ Aktuelle gesellschaftsrelevante Themenkreise.
 
 Schularbeiten:
 
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
 V. Jahrgang: zwei dreistündige Schularbeiten.
 
@@ -1374,7 +1376,7 @@ Anwendungsbeispiele und Projekte in funktionalen Zusammenhängen mit Wirtschaft 
 
 Schularbeiten:
 
-II.-V. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
+II. – V. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
 
 ### 4. TOURISMUS, WIRTSCHAFT UND RECHT
 
@@ -1738,7 +1740,7 @@ Controlling im Reisebüro.
 
 Schularbeiten:
 
-I.-IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – IV. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
 V. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 

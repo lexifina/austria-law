@@ -70,7 +70,7 @@
 
 | A.2. | Schulautonomer Erweiterungsbereich4 (Schulautonome Pflichtgegenstände) |
 
-| 1. | Ausbildungsschwerpunkte:5 | 2-5 | 3-5 | 3-6 |
+| 1. | Ausbildungsschwerpunkte:5 | 2 – 5 | 3 – 5 | 3 – 6 |
 
 | 1.1. | Ausbildungsschwerpunkte mit vorgegebenen Inhalten: |
 
@@ -86,7 +86,7 @@
 
 | Fachtheoretischer Schwerpunkt | II |
 
-| Wochenstundenzahl Ausbildungsschwerpunkte | 2-5 | 3-5 | 3-6 | 8-16 |
+| Wochenstundenzahl Ausbildungsschwerpunkte | 2 – 5 | 3 – 5 | 3 – 6 | 8 – 16 |
 
 | 2. | Seminare: 6 Fremdsprachenseminar Betriebsorganisatorisches Seminar IT-Seminar Allgemein bildendes Seminar Naturwissenschaftliches Seminar Persönlichkeitsbildendes Seminar Fachtheoretisches Seminar Praxisseminar |
 
@@ -106,7 +106,7 @@
 
 | IV |
 
-| Wochenstundenzahl Seminare | 0-8 |
+| Wochenstundenzahl Seminare | 0 – 8 |
 
 | Wochenstundenzahl Erweiterungsbereich | 16 |
 
@@ -278,7 +278,7 @@ Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 
@@ -462,7 +462,7 @@ Kulturelle, wirtschaftliche, soziale, politische und ökologische Gegebenheiten 
 
 Schularbeiten:
 
-I.-II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
 III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
@@ -588,7 +588,7 @@ Aktuelle Themen.
 
 Schularbeiten:
 
-I.-III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
+I. - III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
 
 | 2.3. KOMMUNIKATION UND PRÄSENTATION |
 
@@ -778,7 +778,7 @@ Aktuelle gesellschaftsrelevante Themenkreise.
 
 Schularbeiten:
 
-I.-II. Jahrgang: je zwei zweistündige Schularbeiten;
+I. - II. Jahrgang: je zwei zweistündige Schularbeiten;
 
 III. Jahrgang: zwei dreistündige Schularbeiten.
 
@@ -974,7 +974,7 @@ Anwendungsbeispiele und Projekte in funktionalen Zusammenhängen mit Wirtschaft 
 
 Schularbeiten:
 
-I.-III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
+I. – III. Jahrgang: je zwei ein- oder zweistündige Schularbeiten.
 
 ### 4. TOURISMUS, WIRTSCHAFT UND RECHT
 
@@ -1298,7 +1298,7 @@ Controlling im Reisebüro.
 
 Schularbeiten:
 
-I.-II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
+I. – II. Jahrgang: je zwei ein- oder zweistündige Schularbeiten;
 
 III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 

@@ -142,10 +142,6 @@ ___________________________
 
 5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
-6 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
-
-7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
-
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Der Aufbaulehrgang für Mode dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes. der Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode (bzw. Mode und Bekleidungstechnik) erfolgreich abgeschlossen haben, zum Bildungsziel der fünfjährigen Höheren Lehranstalt für Mode zu führen.
@@ -296,7 +292,7 @@ Das in der Stundentafel vorgesehene Stundenausmaß kann ganz oder teilweise in F
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 
@@ -504,6 +500,10 @@ II. Jahrgang: zwei ein- oder zweistündige Schularbeiten;
 
 III. Jahrgang: zwei zwei- oder dreistündige Schularbeiten.
 
+__________________________
+
+6 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
+
 ### 2.3. Zweite lebende Fremdsprache
 
 ### Bildungs- und Lehraufgabe:
@@ -587,6 +587,10 @@ Schularbeiten:
 I. und II. Jahrgang: je zwei einstündige Schularbeiten;
 
 III. Jahrgang: zwei ein- oder zweistündige Schularbeiten.
+
+________________________
+
+7 Gemeinsamer europäischer Referenzrahmen für Sprachen, Kapitel 3, Gemeinsame Referenzniveaus: Globalskala; Europarat, Straßburg 2001, ISBN 3-46849469-6.
 
 ### 3. HUMAN- UND NATURWISSENSCHAFTEN
 
