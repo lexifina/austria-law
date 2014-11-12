@@ -1,25 +1,19 @@
 ### Anlage 3
 
-## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN SONDERFORMEN
+## Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen (ausgenommen den Lehrplan für Kollegs)
 
-## DER BERUFSBILDENDEN HÖHEREN SCHULEN
+### 1. Bildungs- und Lehraufgabe
 
-(AUSGENOMMEN DEN LEHRPLAN FÜR KOLLEGS)
+Siehe Anlage 2 Z 1.
 
-- 1. Bildungs- und Lehraufgabe:
+### 2. Didaktische Grundsätze
 
-Siehe Anlage 2.
+Die in Anlage 2 Z 2 angeführten didaktischen Grundsätze gelten sinngemäß und in analoger Interpretation. Diese sind auf die Situation von Schülerinnen und Schülern, gegebenenfalls Studierenden, unter Einbeziehung der verschiedenen Arbeitsweisen der Erwachsenenbildung anzuwenden.
 
-- 2. Didaktische Grundsätze:
+An berufsbildenden höheren Schulen für Berufstätige soll auch die Familiensituation der Studierenden, die zum Teil selbst schon Eltern sind, Beachtung finden.
 
-Es gelten sinngemäß und in analoger Interpretation die im zweiten Abschnitt dieses Lehrplans angeführten didaktischen Grundsätze. Diese sind auf die Situation von SchülerInnen, gegebenenfalls Studierenden, unter Einbeziehung der verschiedenen Arbeitweisen der Erwachsenenbildung anzuwenden.
+### 3. Themenbereiche und an Kompetenzen orientierte Einzelthemen
 
-An berufsbildenden höheren Schulen für Berufstätige soll auch die Familiensituation der Schülerinnen und Schüler/Studierenden, die zum Teil selbst schon Eltern sind, Beachtung finden.
-
-- 3. Ziele, Themenbereiche und an den Zielen orientierte Einzelthemen
-
-(Lehrstoff):
-
-Es gelten die im dritten und vierten Abschnitt dieses Lehrplans angeführten Ziele, Themenbereiche und an den Zielen orientierte Einzelthemen.
+Es gelten die in Anlage 2 Z 3 und 4 angeführten Kompetenzen, Themenbereiche und an den Kompetenzen orientierten Einzelthemen.
 
 Die Themenbereiche sind in Schulen für Berufstätige sowie in Sonderformen, in denen Religion nicht im Ausmaß von fünf Jahren unterrichtet wird, in einer der Schulart und der Schuldauer entsprechenden Lehrstoffverteilung auszuwählen und aufzuteilen.

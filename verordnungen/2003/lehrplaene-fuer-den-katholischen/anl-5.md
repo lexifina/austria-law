@@ -1,140 +1,124 @@
 ### Anlage 5
 
-## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN EINJÄHRIGEN
+## LEHRPLAN FÜR DEN Katholischen Religionsunterricht aN EINJÄHRIGEN BERUFSBILDENDEN MITTLEREN SCHULEN
 
-BERUFSBILDENDEN MITTLEREN SCHULEN
+## Präambel
 
-1. Bildungs- und Lehraufgabe:
+Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2004 entspricht.
 
-1.1 Katholischer Religionsunterricht im Rahmen der schulischen Bildung
+Dem Charakter des Lehrplans als Rahmenlehrplan entspricht, dass die Formulierung von inhaltsbezogenen Teilkompetenzen bzw. die damit verbundene thematische Schwerpunktsetzung (vgl. die im Lehrplan genannten Einzelthemen) Aufgabe der Lehrerinnen und Lehrer ist.
+
+### 1. Bildungs- und Lehraufgabe
+
+### 1.1 Katholischer Religionsunterricht im Rahmen der schulischen Bildung
 
 Im Religionsunterricht verwirklicht die Schule in Form eines eigenen Unterrichtsgegenstandes in besonderer Weise ihre Aufgabe, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten mitzuwirken (§ 2 Schulorganisationsgesetz). Der Religionsunterricht versteht sich als Dienst an den Schülerinnen und Schülern und an der Schule.
 
-Der Religionsunterricht ist konfessionell geprägt und gewinnt aus seiner Orientierung an der biblischen
+Der Religionsunterricht ist konfessionell geprägt und gewinnt aus seiner Orientierung an der biblischen Offenbarung und der kirchlichen Tradition seinen Standpunkt.
 
-Offenbarung und der kirchlichen Tradition seinen Standpunkt.
+Er nimmt das unterschiedliche Ausmaß kirchlicher Sozialisation bzw. religiöser Erfahrungen der Schülerinnen und Schüler durch Differenzierung und Individualisierung ernst und will alle Schülerinnen und Schüler ansprechen, wie unterschiedlich ihre religiösen Einstellungen auch sein mögen.
 
-nimmt das unterschiedliche Ausmaß kirchlicher Sozialisation bzw. religiöser Erfahrungen der Schülerinnen und Schüler durch Differenzierung und Individualisierung ernst und will alle Schülerinnen und Schüler ansprechen, wie unterschiedlich ihre religiösen Einstellungen auch sein mögen.
+Im Sinne ganzheitlicher Bildung hat der Religionsunterricht kognitive, affektive und handlungsorientierte Ziele, die, entsprechend dem christlichen Menschenbild, davon ausgehen, dass der Mensch auf Transzendenz ausgerichtet ist. So erhalten die zu behandelnden Grundfragen nach Herkunft, Zukunft und Sinn eine religiöse Dimension.
 
-Im Sinne ganzheitlicher Bildung hat der Religionsunterricht kognitive, affektive und handlungsorientierte
+### 1.2 Inhalt und Anliegen des Religionsunterrichts
 
-Ziele, die, entsprechend dem christlichen Menschenbild, davon ausgehen, dass der Mensch auf Transzendenz ausgerichtet ist. So erhalten die zu behandelnden Grundfragen nach Herkunft, Zukunft und Sinn eine religiöse Dimension.
-
-1.2 Inhalt und Anliegen des Religionsunterrichts
-
-In der Mitte des Religionsunterrichts stehen die Schülerinnen und Schüler, ihr Leben und ihr Glaube.
-
-Daher sind Inhalt des Religionsunterrichts sowohl das menschliche Leben als auch der christliche Glaube, wie er sich im Laufe der Geschichte entfaltet hat und in den christlichen Gemeinden gelebt wird. Lebens-, Glaubens- und Welterfahrungen der Schülerinnen und Schüler, Lehrerinnen und Lehrer werden dabei aus der Perspektive des christlichen Glaubens reflektiert und gedeutet. Dieser Glaube hat in Jesus Christus seine Mitte.
+In der Mitte des Religionsunterrichts stehen die Schülerinnen und Schüler, ihr Leben und ihr Glaube. Daher sind Inhalt des Religionsunterrichts sowohl das menschliche Leben als auch der christliche Glaube, wie er sich im Laufe der Geschichte entfaltet hat und in den christlichen Gemeinden gelebt wird. Lebens, Glaubens- und Welterfahrungen der Schülerinnen und Schüler, Lehrerinnen und Lehrer werden dabei aus der Perspektive des christlichen Glaubens reflektiert und gedeutet. Dieser Glaube hat in Jesus Christus seine Mitte.
 
 Zugleich werden junge Menschen ermutigt, ihre persönlichen Glaubensentscheidungen zu treffen und dementsprechend ihr Leben und ihren Glauben zu gestalten. Damit leistet der Religionsunterricht einen wesentlichen Beitrag zur Sinnfindung, zu religiöser Sachkompetenz und zur Werteerziehung. So trägt er auch zur Gestaltung des Schullebens bei.
 
-1.3 Bedeutung des Religionsunterrichts für die Gesellschaft
+### 1.3 Bedeutung des Religionsunterrichts für die Gesellschaft
 
 Der Religionsunterricht zielt darauf ab, dass die Schülerinnen und Schüler besser mit sich selbst und mit der eigenen Religion und Konfession vertraut werden. Die Auseinandersetzung mit der eigenen Herkunft und der Zugehörigkeit zur katholischen Glaubensgemeinschaft soll einen Beitrag zur Bildung von Identität leisten, die eine unvoreingenommene und angstfreie Öffnung gegenüber dem Anderen erleichtert.
 
-Das erfordert eine Beschäftigung mit anderen Kulturen, Religionen, Weltanschauungen und Trends,
-
-die heute vielfach konkurrierend unsere pluralistische Welt prägen. Es geht sowohl um eine Befähigung zu Respekt gegenüber Menschen mit unterschiedlichen Überzeugungen als auch gegebenenfalls um die Kompetenz zu sachlich begründetem Einspruch.
+Das erfordert eine Beschäftigung mit anderen Kulturen, Religionen, Weltanschauungen und Trends, die heute vielfach konkurrierend unsere pluralistische Welt prägen. Es geht sowohl um eine Befähigung zu Respekt gegenüber Menschen mit unterschiedlichen Überzeugungen als auch gegebenenfalls um die Kompetenz zu sachlich begründetem Einspruch.
 
 Die Thematisierung der gesellschaftlichen Bedeutung von christlichem Glauben soll zum Einsatz für ein menschenwürdiges Leben aller, für Gerechtigkeit, Frieden und Bewahrung der Schöpfung ermutigen und befähigen. Damit verbunden ist die Einladung an die Schülerinnen und Schüler, sich in Kirche und Gesellschaft, sowie in ihrer Berufs- und Arbeitswelt zu engagieren.
 
-1.4 Stellung des Religionsunterrichts an berufsbildenden mittleren Schulen
+### 1.4 Stellung des Religionsunterrichts an berufsbildenden mittleren Schulen
 
-Der Religionsunterricht ist Teil des Bildungs- und Erziehungsauftrages der betreffenden Schulart. In
+Der Religionsunterricht ist Teil des Bildungs- und Erziehungsauftrages der betreffenden Schularten. In den berufsbildenden mittleren Schulen besteht eine große Typenvielfalt mit sehr unterschiedlichen Zielen. Diese Besonderheit ist eine ihrer Stärken. Die Unterschiede im Hinblick auf Ausbildungsdauer, Stundenausmaß, Zielsetzung, Alter der Schülerinnen und Schüler etc. wirken sich auf den Religionsunterricht aus. Er berücksichtigt diese Situation und beachtet die allgemeinen Bestimmungen der Lehrpläne der jeweiligen Schulart.
 
-den berufsbildenden mittleren Schulen besteht eine große Typenvielfalt mit sehr unterschiedlichen Zielen. Diese Besonderheit ist eine ihrer Stärken. Die Unterschiede im Hinblick auf Ausbildungsdauer, Stundenausmaß, Zielsetzung, Alter der Schülerinnen und Schüler etc. wirken sich auf den Religionsunterricht aus. Er berücksichtigt diese Situation und beachtet die allgemeinen Bestimmungen der Lehrpläne der jeweiligen Schulart.
-
-Religiöse Bildung ist unverzichtbarer Bestandteil der Allgemeinbildung sowie der beruflichen Bildung.
-
-Sie fördert insbesondere die Reflexion und Mitgestaltung der beruflichen Lebenswelt.
+Religiöse Bildung ist unverzichtbarer Bestandteil der Allgemeinbildung sowie der beruflichen Bildung. Sie fördert insbesondere die Reflexion und Mitgestaltung der beruflichen Lebenswelt.
 
 Die Schülerinnen und Schüler werden in ihrem Fühlen, Denken und Handeln, in ihren Hoffnungen, Freuden und Ängsten ernst genommen und zur selbstständigen Lebensbewältigung ermutigt. Der Religionsunterricht will der Erweiterung des geistigen Horizonts dienen, zur Kritikfähigkeit und Relativierung unberechtigter Absolutheitsansprüche und zu einer empathischen Grundeinstellung hinführen. Dadurch sollen die Schülerinnen und Schüler zu verantwortungsbewusstem Engagement befähigt werden. Der Religionsunterricht übernimmt damit Aufgaben der Persönlichkeitsbildung und fördert soziale Kompetenz.
 
-Durch seine Themenvielfalt ermöglicht der Religionsunterricht die Verbindung zwischen den Unterrichtsgegenständen
+Durch seine Themenvielfalt ermöglicht der Religionsunterricht die Verbindung zwischen den Unterrichtsgegenständen und ist interessiert an der Zusammenarbeit mit ihnen.
 
-und ist interessiert an der Zusammenarbeit mit ihnen.
-
-Er bietet Raum für das Gespräch zwischen den am Unterricht Beteiligten und für das Aufgreifen aktueller
-
-Situationen im Schulalltag.
+Er bietet Raum für das Gespräch zwischen den am Unterricht Beteiligten und für das Aufgreifen aktueller Situationen im Schulalltag.
 
 Religionslehrerinnen und Religionslehrer können schulpastorale Aufgaben im Rahmen der schulischen und persönlichen Möglichkeiten wahrnehmen.
 
 Religiöse Übungen ermöglichen religiöse Erfahrungen und fördern Gemeinschaft und Solidarität.
 
-2. Didaktische Grundsätze:
+### 2. Didaktische Grundsätze
 
 Der Lehrplan ist ein Rahmenlehrplan. Dieser ermöglicht den Religionslehrerinnen und Religionslehrern, die einzelnen Lehrplaninhalte den schulspezifischen Zielsetzungen gemäß zu gewichten.
 
-Der Lehrplan weist im Lehrstoff grundlegende Themenfelder, Ziele und dazugehörende Themen auf.
+Der Lehrplan weist im Lehrstoff grundlegende Themenfelder, Kompetenzen und dazugehörende Themen auf. Die Kompetenzen sind für die Auswahl und Behandlung der Themen verbindlich. Themenauswahl, Themenanzahl bzw. Intensität der Behandlung hängen von der Anzahl der Wochenstunden, der Schulart und der konkreten Klasse ab.
 
-Die Ziele sind für die Auswahl und Behandlung der Themen verbindlich. Themenauswahl, Themenanzahl
-
-bzw. Intensität der Behandlung hängen von der Anzahl der Wochenstunden, der Schulart und der konkreten
-
-Klasse ab.
-
-Auf Grund von aktuellen Ereignissen, schulspezifischen
-
-Gegebenheiten, Projekten und Ähnlichem
-
-kann von der Klassenzuordnung der Ziele und Themen abgewichen werden. Interessen von Lehrerinnen
-
-und Lehrern, Schülerinnen und Schülern sowie regionale Anliegen können durch Ergänzen von Themen berücksichtigt werden.
+Interessen von Lehrerinnen und Lehrern, Schülerinnen und Schülern sowie regionale Anliegen können durch Ergänzen von Themen berücksichtigt werden.
 
 Neben den gewohnten Formen des Unterrichts kann fächerverbindend, fächerübergreifend und projektorientiert gearbeitet werden. Schulorganisatorische Maßnahmen wie Blockunterricht oder Ähnliches können dies unterstützen. Methodenvielfalt ist anzustreben.
 
-2.1 Allgemeindidaktische Prinzipien
+### 2.1 Allgemeindidaktische Prinzipien
 
-Der Religionsunterricht hat als Unterrichtsgegenstand an einer berufsbildenden mittleren Schule seinen
-
-Beitrag zu den Erziehungs- und Bildungsaufgaben der österreichischen Schule zu leisten.
+Der Religionsunterricht hat als Unterrichtsgegenstand an einer berufsbildenden mittleren Schule seinen Beitrag zu den Erziehungs- und Bildungsaufgaben der österreichischen Schule zu leisten.
 
 Im Besonderen nimmt er diese Aufgabe wahr, indem er
 
-- - die Selbsttätigkeit,
+- – die Selbsttätigkeit,
 
-- - die Kommunikations- und Teamfähigkeit,
+- – die Kommunikations- und Teamfähigkeit,
 
-- - die Sensibilität für künstlerische und ästhetische Ausdrucksformen sowie
+- – die Sensibilität für künstlerische und ästhetische Ausdrucksformen sowie
 
-- - die Wahrnehmungs-, Erlebnis- und Urteilsfähigkeit der Schülerinnen und Schüler fördert.
+- – die Wahrnehmungs-, Erlebnis- und Urteilsfähigkeit
+
+der Schülerinnen und Schüler fördert.
 
 Außerdem verwirklicht er diese Aufgabe, indem im Religionsunterricht
 
-- - der Erfahrungsbezug der Schülerinnen und Schüler,
+- – der Erfahrungsbezug der Schülerinnen und Schüler,
 
-- - die Erziehung zu einem geschlechtergerechten Denken und Handeln (Gender-Aspekt),
+- – die Erziehung zu einem geschlechtergerechten Denken und Handeln (Gender-Aspekt),
 
-- - die geschichtliche Dimension und der soziale Aspekt der Themen sowie
+- – die geschichtliche Dimension und der soziale Aspekt der Themen sowie
 
-- - die Berufsbezogenheit des Unterrichts besonders berücksichtigt werden.
+- – die Berufsbezogenheit des Unterrichts
 
-2.2 Religionsdidaktische Prinzipien
+besonders berücksichtigt werden.
+
+### 2.2 Religionsdidaktische Prinzipien
 
 Darüber hinaus hat der Religionsunterricht spezifische religionsdidaktische Prinzipien unter besonderer Berücksichtigung der Korrelation und der Elementarisierung zu beachten. Er soll
 
-- - die Lebens- und Glaubenserfahrung,
+- – die Lebens- und Glaubenserfahrung,
 
-- - das Leben der Kirche und die Feste des Kirchenjahres,
+- – das Leben der Kirche und die Feste des Kirchenjahres,
 
-- - die spirituelle Dimension sowie
+- – die spirituelle Dimension sowie
 
-- - den ökumenischen, interreligiösen und interkulturellen Dialog mit einbeziehen.
+- – den ökumenischen, interreligiösen und interkulturellen Dialog
+
+mit einbeziehen.
 
 Die Schülerinnen und Schüler sollen die Möglichkeit haben,
 
-- - ihre Berufserfahrungen zu reflektieren,
+- – ihre Berufserfahrungen zu reflektieren,
 
-- - im Umgang mit der Bibel zu lernen und Orientierung für ihr Leben zu finden,
+- – im Umgang mit der Bibel zu lernen und Orientierung für ihr Leben zu finden,
 
-- - die besondere Sprache von Bildern und Symbolen kennen zu lernen und
+- – die besondere Sprache von Bildern und Symbolen kennen zu lernen und
 
-- - sich in musisch-kreativen Formen auszudrücken.
+- – sich in musisch-kreativen Formen auszudrücken.
 
-  - 3. Lehrstoff:
+### 3. Lehrstoff
 
-Grundlegende Themenfelder
+Grundlegende Themenfelder benennen die gemeinsamen Inhalte des Religionsunterrichts aller Schularten der berufsbildenden mittleren Schule.
+
+Kompetenzen und Themen konkretisieren diese für die jeweilige Schulart.
+
+### Grundlegende Themenfelder
 
 Frage nach Gott
 
@@ -158,9 +142,7 @@ Gelebtes Christsein der Schülerinnen und Schüler zeigt sich in ihrem verantwor
 
 Arbeit und Beruf
 
-Schülerinnen und Schüler stehen an der Schwelle zur eigenen Berufstätigkeit oder erlebten diese bereits.
-
-Die christliche Soziallehre ermutigt dazu, wirtschaftliche Strukturen zu hinterfragen und soziale und ökologische Zusammenhänge zu erkennen. Sie zeigt Wege zum Gestalten einer menschenwürdigen Arbeitswelt.
+Schülerinnen und Schüler stehen an der Schwelle zur eigenen Berufstätigkeit oder erlebten diese bereits. Die christliche Soziallehre ermutigt dazu, wirtschaftliche Strukturen zu hinterfragen und soziale und ökologische Zusammenhänge zu erkennen. Sie zeigt Wege zum Gestalten einer menschenwürdigen Arbeitswelt.
 
 Kirche als Werk des Geistes Gottes
 
@@ -170,82 +152,70 @@ Religionen, Konfessionen und Weltanschauungen
 
 Schülerinnen und Schüler begegnen unterschiedlichen Lebens- und Glaubensformen. Wissen und Verstehen von Gemeinsamkeiten und Unterschieden tragen zu Dialogfähigkeit bei. Gegenseitige Achtung sowie gelebte Ökumene sind Grundlagen für ein friedliches Miteinander.
 
-Ziele und Themen
+### Kompetenzen und Themen
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen und Schüler ...
+Die Schülerinnen und Schüler …
 
-... sich selbst als wertvoll und von Gott angenommen erkennen.
+… können den Menschen als wertvoll und von Gott angenommen beschreiben und deuten.
 
-- Würde des Menschen als Geschöpf und Ebenbild Gottes
+- – Würde des Menschen als Geschöpf und Ebenbild Gottes
 
-- Grundbedürfnisse
+- – Grundbedürfnisse
 
-- Persönlichkeitsentwicklung
+- – Persönlichkeitsentwicklung
 
-- Sinnsuche – Sinn erleben
+- – Sinnsuche – Sinn erleben
 
-- Gottes Ja zu jedem Menschen
+- – Gottes Ja zu jedem Menschen
 
-- Menschwerdung Gottes in Jesus Christus
+- – Menschwerdung Gottes in Jesus Christus
 
-... sich in ihren sozialen Beziehungen zurecht finden und diese im
+… können ihr Leben in sozialen Bezügen beschreiben und Perspektiven im Sinne der lebensfördernden Botschaft Jesu Christi entwickeln.
 
-Sinne Jesu Christi lebensfördernd gestalten.
+- – Klasse/Schule/Freundinnen und Freunde
 
-- Klasse/Schule/Freundinnen und Freunde
+- – Familie
 
-- Familie
+- – Partnerschaft
 
-- Partnerschaft
+- – Jugendkulturen
 
-- Jugendkulturen
+- – Begegnung mit anderen Kulturen im Alltag
 
-- Begegnung mit anderen Kulturen im Alltag
+- – Konfliktkultur
 
-- Konfliktkultur
+… können sich mit dem christlichen Glauben auseinandersetzen und darlegen, inwiefern in ihm Halt gefunden werden kann.
 
-... im christlichen Glauben Halt finden.
+- – Befreiende und erlösende Botschaft Jesu Christi
 
-- Befreiende und erlösende Botschaft Jesu Christi
+- – Rhythmus des Lebens/Kirchenjahr/Sakramente
 
-- Rhythmus des Lebens/Kirchenjahr/Sakramente
+- – Persönlicher Glaube – Glaubensgeschichten in der Bibel – Glaube der Kirche
 
-- Persönlicher Glaube – Glaubensgeschichten in der Bibel –
+- – Kirchliche und soziale Aktivitäten
 
-Glaube der Kirche
+- – Begegnung mit anderen Religionen und Konfessionen im Alltag
 
-- Kirchliche und soziale Aktivitäten
+… können sich als Mitgestalterinnen und Mitgestalter ihrer Zukunft beschreiben und verstehen.
 
-- Begegnung mit anderen Religionen und Konfessionen im Alltag
+- – Gesellschaft/Politik/Wirtschaft/Kultur
 
-... sich als Mitgestalterinnen und Mitgestalter ihrer Zukunft
+- – Verschiedene Lebensentwürfe
 
-verstehen.
+- – Träume und Visionen
 
-- Gesellschaft/Politik/Wirtschaft/Kultur
+- – Leben: Zukunft über den Tod hinaus, christlicher Auferstehungsglaube
 
-- Verschiedene Lebensentwürfe
+- – Beruf/Arbeit
 
-- Träume und Visionen
+- – Umwelt/Nachhaltigkeit
 
-- Leben: Zukunft über den Tod hinaus, christlicher
+… können Erscheinungsformen von Religiosität wahrnehmen, reflektieren und kritisch beurteilen.
 
-Auferstehungsglaube
+- – Erscheinungsformen von Religiosität in Werbung, Film, Musik, Sport, Computerspielen, Internet ...
 
-- Beruf/Arbeit
+- – Religiöse Sondergemeinschaften
 
-- Umwelt/Nachhaltigkeit
+- – Okkulte Phänomene und Praktiken
 
-... Erscheinungsformen von Religiosität wahrnehmen, reflektieren und
-
-sich kritisch mit ihnen auseinander setzen.
-
-- - Erscheinungsformen von Religiosität in Werbung, Film, Musik, Sport, Computerspielen, Internet
-
-...
-
-- - Religiöse Sondergemeinschaften
-
-- - Okkulte Phänomene und Praktiken
-
-- - Sehnsucht nach Heil
+- – Sehnsucht nach Heil

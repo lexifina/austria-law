@@ -1,8 +1,6 @@
 ### Anlage 1
 
-## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN HAUPTSCHULEN
-
-UND AN DER UNTERSTUFE ALLGEMEIN BILDENDER HÖHERER SCHULEN
+## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN HAUPTSCHULEN, AN NEUEN MITTELSCHULEN UND AN DER UNTERSTUFE ALLGEMEIN BILDENDER HÖHERER SCHULEN
 
 ### 1. Bildungs- und Lehraufgabe:
 
@@ -42,7 +40,7 @@ So leistet der Religionsunterricht einen wesentlichen und eigenständigen Beitra
 
 Das Leben ist der genuine Ort des Heilshandelns Gottes. Die folgenden Zielformulierungen lenken in ihrer Doppelstruktur die Aufmerksamkeit auf wesentliche Aspekte des Lebens. Diese Ziele gelten sowohl für den Kern- als auch für den Erweiterungsbereich.
 
-Vielfältige Gottesbilder - der sich in Jesus Christus offenbarende Gott
+Vielfältige Gottesbilder – der sich in Jesus Christus offenbarende Gott
 
 Sehnsüchte und vielfältige Gottesbilder wahrnehmen, sich mit der persönlichen Gottesahnung auseinander setzen und diese in Beziehung zur christlichen Botschaft von Vater, Sohn und Heiliger Geist setzen
 
@@ -58,15 +56,15 @@ Würde des Menschen in Freiheit und Verantwortung
 
 Die eigene Würde und die der anderen schätzen, was sie im Zusammenleben fördert und gefährdet kritisch sehen und reflektieren lernen und sich im solidarischen Handeln am Beispiel Jesu orientieren
 
-Welt und Mensch - Schöpfung Gottes
+Welt und Mensch – Schöpfung Gottes
 
 Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als Geschöpf und Schöpfung in Dankbarkeit und Verantwortung begreifen und die Sehnsucht nach der Vollendung offen halten
 
-Symbole - Rituale - Sakramente
+Symbole – Rituale – Sakramente
 
 Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen und deuten, religiöse Ausdrucksformen erschließen und mit Sakramenten vertraut werden
 
-Christentum in Kultur und Geschichte - Kirche, Ökumene
+Christentum in Kultur und Geschichte – Kirche, Ökumene
 
 Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des Alltags verstehen, kirchliches Leben in seinen vielfältigen Formen und Traditionen begreifen
 
@@ -144,7 +142,7 @@ Religiöse Übungen bieten im Rahmen der Schule einen Raum, der für religiöse 
 
 1. Klasse:
 
-Vielfältige Gottesbilder - der sich in Jesus Christus offenbarende Gott
+Vielfältige Gottesbilder – der sich in Jesus Christus offenbarende Gott
 
 Sehnsüchte und vielfältige Gottesbilder wahrnehmen, sich mit der persönlichen Gottesahnung auseinander setzen und diese in Beziehung zur christlichen Botschaft von Vater, Sohn und Heiliger Geist setzen
 
@@ -182,7 +180,7 @@ Die eigene Würde und die der anderen schätzen, was sie im Zusammenleben förde
 
 | Die Goldene Regel |
 
-Welt und Mensch - Schöpfung Gottes
+Welt und Mensch – Schöpfung Gottes
 
 Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als Geschöpf und Schöpfung in Dankbarkeit und Verantwortung begreifen und die Sehnsucht nach der Vollendung offen halten
 
@@ -196,11 +194,11 @@ Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als G
 
 | Elementare Inhalte: | Die gemeinschaftsstiftende Dimension des Essens |
 
-| Jesu Mahlgemeinschaften - Das Letzte Abendmahl |
+| Jesu Mahlgemeinschaften – Das Letzte Abendmahl |
 
 | Die Feier der Heiligen Messe (Wortgottesdienst, Danksagung, Opfer und Mahl) |
 
-Symbole - Rituale - Sakramente
+Symbole – Rituale – Sakramente
 
 Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen und deuten, religiöse Ausdrucksformen erschließen und mit Sakramenten vertraut werden
 
@@ -214,7 +212,7 @@ Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen u
 
 | Kreuzzeichen und Grundgebete |
 
-Christentum in Kultur und Geschichte - Kirche, Ökumene
+Christentum in Kultur und Geschichte – Kirche, Ökumene
 
 Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des Alltags verstehen, kirchliches Leben in seinen vielfältigen Formen und Traditionen begreifen
 
@@ -234,7 +232,7 @@ Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des 
 
 2. Klasse:
 
-Vielfältige Gottesbilder - der sich in Jesus Christus offenbarende Gott
+Vielfältige Gottesbilder – der sich in Jesus Christus offenbarende Gott
 
 Sehnsüchte und vielfältige Gottesbilder wahrnehmen, sich mit der persönlichen Gottesahnung auseinander setzen und diese in Beziehung zur christlichen Botschaft von Vater, Sohn und Heiliger Geist setzen
 
@@ -294,19 +292,19 @@ Die eigene Würde und die der anderen schätzen, was sie im Zusammenleben förde
 
 | Elementare Inhalte: | Meine Persönlichkeit: Stärken und Schwächen |
 
-| Frauenrollen - Männerrollen |
+| Frauenrollen – Männerrollen |
 
 | Biblische Frauen- und Männergestalten |
 
-Welt und Mensch - Schöpfung Gottes
+Welt und Mensch – Schöpfung Gottes
 
 Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als Geschöpf und Schöpfung in Dankbarkeit und Verantwortung begreifen und die Sehnsucht nach der Vollendung offen halten
 
 | Grundanliegen: | Die Sehnsucht nach einem Leben in Fülle stärken, wie es in der Reich Gottes Botschaft Jesu zugesagt ist |
 
-| Elementare Inhalte: | Lebensträume - Lebensglück Bilder und Gleichnisse vom Reich Gottes |
+| Elementare Inhalte: | Lebensträume – Lebensglück Bilder und Gleichnisse vom Reich Gottes |
 
-Symbole - Rituale - Sakramente
+Symbole – Rituale – Sakramente
 
 Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen und deuten, religiöse Ausdrucksformen erschließen und mit Sakramenten vertraut werden
 
@@ -316,11 +314,11 @@ Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen u
 
 | Grundanliegen: | Sakramente als Zeichen der Liebe und Nähe Gottes im Leben der Menschen verstehen |
 
-| Elementare Inhalte: | Die 7 Sakramente - eine Zusammenschau |
+| Elementare Inhalte: | Die 7 Sakramente – eine Zusammenschau |
 
 | Das Sakrament der Taufe |
 
-Christentum in Kultur und Geschichte - Kirche, Ökumene
+Christentum in Kultur und Geschichte – Kirche, Ökumene
 
 Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des Alltags verstehen, kirchliches Leben in seinen vielfältigen Formen und Traditionen begreifen
 
@@ -338,7 +336,7 @@ Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des 
 
 3. Klasse:
 
-Vielfältige Gottesbilder - der sich in Jesus Christus offenbarende Gott
+Vielfältige Gottesbilder – der sich in Jesus Christus offenbarende Gott
 
 Sehnsüchte und vielfältige Gottesbilder wahrnehmen, sich mit der persönlichen Gottesahnung auseinander setzen und diese in Beziehung zur christlichen Botschaft von Vater, Sohn und Heiliger Geist setzen
 
@@ -362,7 +360,7 @@ Unterschiedliche Lebens- und Glaubensformen in Kulturen und Religionen kennen le
 
 | Elementare Inhalte: | Islam: Kultur, religiöse Praxis und Grundüberzeugungen |
 
-| Grundanliegen: | Das Verhältnis Christentum - Judentum - Islam kennen lernen |
+| Grundanliegen: | Das Verhältnis Christentum – Judentum – Islam kennen lernen |
 
 | Elementare Inhalte: | Jesus der Jude, der Prophet, der Christus Abraham in den monotheistischen Religionen |
 
@@ -372,7 +370,7 @@ Schuld, Leid und Tod im persönlichen Leben und in der Gesellschaft wahrnehmen, 
 
 | Grundanliegen: | Unheilvolle Situationen wahrnehmen, eigene Verstrickungen und Schuld einsehen und sich auf heilsame Veränderungen einlassen |
 
-| Elementare Inhalte: | Schuldig werden - sich schuldig fühlen |
+| Elementare Inhalte: | Schuldig werden – sich schuldig fühlen |
 
 | Persönliche und strukturelle Schuld (Erbsünde) |
 
@@ -386,7 +384,7 @@ Die eigene Würde und die der anderen schätzen, was sie im Zusammenleben förde
 
 | Grundanliegen: | Sensibel werden für die Stimme des Gewissens |
 
-| Elementare Inhalte: | Gewissen - entscheiden in Verantwortung |
+| Elementare Inhalte: | Gewissen – entscheiden in Verantwortung |
 
 | Menschen, die nach ihrem Gewissen handeln |
 
@@ -396,7 +394,7 @@ Die eigene Würde und die der anderen schätzen, was sie im Zusammenleben förde
 
 | Elementare Inhalte: | Dekalog, Bergpredigt |
 
-Welt und Mensch - Schöpfung Gottes
+Welt und Mensch – Schöpfung Gottes
 
 Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als Geschöpf und Schöpfung in Dankbarkeit und Verantwortung begreifen und die Sehnsucht nach der Vollendung offen halten
 
@@ -422,7 +420,7 @@ Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als G
 
 | Ökologie und Nachhaltigkeit |
 
-Symbole - Rituale - Sakramente
+Symbole – Rituale – Sakramente
 
 Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen und deuten, religiöse Ausdrucksformen erschließen und mit Sakramenten vertraut werden
 
@@ -440,7 +438,7 @@ Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen u
 
 | Menschenbild, Christusbild, Gottesbild |
 
-Christentum in Kultur und Geschichte - Kirche, Ökumene
+Christentum in Kultur und Geschichte – Kirche, Ökumene
 
 Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des Alltags verstehen, kirchliches Leben in seinen vielfältigen Formen und Traditionen begreifen
 
@@ -448,9 +446,9 @@ Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des 
 
 | Elementare Inhalte: | Geschichte, Dimensionen und Feier des Sonntags |
 
-| Sonntag - Fest der Auferstehung Jesu |
+| Sonntag – Fest der Auferstehung Jesu |
 
-| Arbeitszeit - Freizeit - Zeit des Feierns |
+| Arbeitszeit – Freizeit – Zeit des Feierns |
 
 | Grundanliegen: | Sich mit der Geschichte der Kirche und ihren prägenden Gestalten auseinander setzen |
 
@@ -460,7 +458,7 @@ Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des 
 
 4. Klasse:
 
-Vielfältige Gottesbilder - der sich in Jesus Christus offenbarende Gott
+Vielfältige Gottesbilder – der sich in Jesus Christus offenbarende Gott
 
 Sehnsüchte und vielfältige Gottesbilder wahrnehmen, sich mit der persönlichen Gottesahnung auseinander setzen und diese in Beziehung zur christlichen Botschaft von Vater, Sohn und Heiliger Geist setzen
 
@@ -514,7 +512,7 @@ Schuld, Leid und Tod im persönlichen Leben und in der Gesellschaft wahrnehmen, 
 
 | Elementare Inhalte: | Befreiungserzählungen im NT (zB Dämonenaustreibung) |
 
-| Spuren der Auferstehung in unserem Alltag - Symbole von Tod und Auferstehung |
+| Spuren der Auferstehung in unserem Alltag – Symbole von Tod und Auferstehung |
 
 | Passionsgeschichte und Osterevangelium |
 
@@ -536,7 +534,7 @@ Die eigene Würde und die der anderen schätzen, was sie im Zusammenleben förde
 
 | Option für die Armen |
 
-Welt und Mensch - Schöpfung Gottes
+Welt und Mensch – Schöpfung Gottes
 
 Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als Geschöpf und Schöpfung in Dankbarkeit und Verantwortung begreifen und die Sehnsucht nach der Vollendung offen halten
 
@@ -550,7 +548,7 @@ Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als G
 
 | Apokalyptische Vorstellungen und Endzeiterwartungen |
 
-Symbole - Rituale - Sakramente
+Symbole – Rituale – Sakramente
 
 Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen und deuten, religiöse Ausdrucksformen erschließen und mit Sakramenten vertraut werden
 
@@ -564,7 +562,7 @@ Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen u
 
 | Biblische Sprachformen |
 
-Christentum in Kultur und Geschichte - Kirche, Ökumene
+Christentum in Kultur und Geschichte – Kirche, Ökumene
 
 Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des Alltags verstehen, kirchliches Leben in seinen vielfältigen Formen und Traditionen begreifen
 
@@ -584,7 +582,7 @@ Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des 
 
 ### Ziel 1
 
-Vielfältige Gottesbilder - der sich in Jesus Christus offenbarende Gott
+Vielfältige Gottesbilder – der sich in Jesus Christus offenbarende Gott
 
 Sehnsüchte und vielfältige Gottesbilder wahrnehmen, sich mit der persönlichen Gottesahnung auseinander setzen und diese in Beziehung zur christlichen Botschaft von Vater, Sohn und Heiliger Geist setzen
 
@@ -610,7 +608,7 @@ Unterschiedliche Lebens- und Glaubensformen in Kulturen und Religionen kennen le
 
 | 2. Klasse | Gott als den sehen, der das Heil aller Menschen will und in diesem Geist Menschen mit ihren unterschiedlichen Lebens- und Glaubensformen ernst nehmen und wertschätzen | Konflikt, Toleranz und Wertschätzung in der Lebenswelt der Schülerinnen und Schüler (vgl. II. Vatikanum, Nostra atetae) Gebete verschiedener Religionen Erzählungen (zB Jona) und Bilder (zB Propheten) vom Heilswillen Gottes |
 
-| 3. Klasse | Judentum kennen und wertschätzen lernen Islam kennen und wertschätzen lernen Das Verhältnis Christentum - Judentum - Islam kennen lernen | Judentum: Kultur, religiöse Praxis und Grundüberzeugungen Islam: Kultur, religiöse Praxis und Grundüberzeugungen Jesus der Jude, der Prophet, der Christus Abraham in den monotheistischen Religionen |
+| 3. Klasse | Judentum kennen und wertschätzen lernen Islam kennen und wertschätzen lernen Das Verhältnis Christentum – Judentum – Islam kennen lernen | Judentum: Kultur, religiöse Praxis und Grundüberzeugungen Islam: Kultur, religiöse Praxis und Grundüberzeugungen Jesus der Jude, der Prophet, der Christus Abraham in den monotheistischen Religionen |
 
 | 4. Klasse | Östliche Glaubenstraditionen kennen und wertschätzen lernen Sich der Ambivalenz religiöser Phänomene bewusst werden | Hinduismus: Kultur, religiöse Praxis und Grundüberzeugungen Buddhismus: Kultur, religiöse Praxis und Grundüberzeugungen Chinesische Traditionen Lebensförderliche und lebensfeindliche Formen von Religiosität Kennzeichen von religiösen Sondergruppen |
 
@@ -628,7 +626,7 @@ Schuld, Leid und Tod im persönlichen Leben und in der Gesellschaft wahrnehmen, 
 
 | 3. Klasse | Unheilvolle Situationen wahrnehmen, eigene Verstrickungen und Schuld einsehen und sich auf heilsame Veränderungen einlassen | Schuldig werden – sich schuldig fühlen Persönliche und strukturelle Schuld (Erbsünde) Formen der Vergebung und Versöhnung im Alltag, in der Bibel und im Leben der Kirche Das Sakrament der Versöhnung |
 
-| 4. Klasse | Sinnangebote in der Gesellschaft kritisch wahrnehmen und positive Wege der Lebensgestaltung suchen Sich mit der befreienden Botschaft der Auferweckung Jesu für unser Leben auseinander setzen | Kultur des Genießens und der Askese Selbstentfaltung und Engagement versus Abhängigkeiten (Drogen und Süchte) Befreiungserzählungen im NT (zB Dämonenaustreibung) Spuren der Auferstehung in unserem Alltag - Symbole von Tod und Auferstehung Passionsgeschichte und Osterevangelium |
+| 4. Klasse | Sinnangebote in der Gesellschaft kritisch wahrnehmen und positive Wege der Lebensgestaltung suchen Sich mit der befreienden Botschaft der Auferweckung Jesu für unser Leben auseinander setzen | Kultur des Genießens und der Askese Selbstentfaltung und Engagement versus Abhängigkeiten (Drogen und Süchte) Befreiungserzählungen im NT (zB Dämonenaustreibung) Spuren der Auferstehung in unserem Alltag – Symbole von Tod und Auferstehung Passionsgeschichte und Osterevangelium |
 
 ### Ziel 4
 
@@ -642,19 +640,19 @@ Die eigene Würde und die der anderen schätzen, was sie im Zusammenleben förde
 
 | 2. Klasse | Die Erfahrung der Freundschaft bedenken In der Pluralität der Lebensorientierungen sich an der Botschaft Jesu ausrichten Sich selbst als Mädchen oder Bub annehmen und andere sich entfalten lassen | Freundschaft: Grundbedürfnis, Gefährdung, Gelingen, ... Die Menschenfreundlichkeit Gottes in der Lebenspraxis Jesu Jesu Umgang mit Menschen am Rande Meine Persönlichkeit: Stärken und Schwächen Frauenrollen – Männerrollen Biblische Frauen- und Männergestalten |
 
-| 3. Klasse | Sensibel werden für die Stimme des Gewissens Christliche Grundregeln des Zusammenlebens kennen und anwenden lernen | Gewissen - entscheiden in Verantwortung Menschen, die nach ihrem Gewissen handeln Gewissenskonflikte Dekalog, Bergpredigt |
+| 3. Klasse | Sensibel werden für die Stimme des Gewissens Christliche Grundregeln des Zusammenlebens kennen und anwenden lernen | Gewissen – entscheiden in Verantwortung Menschen, die nach ihrem Gewissen handeln Gewissenskonflikte Dekalog, Bergpredigt |
 
 | 4. Klasse | Angesichts der Verletzung von Menschenrechten sich für die Menschenwürde einsetzen Die Botschaft der Propheten und ihren Ruf nach Gerechtigkeit kennen | Kinderrechte, Menschenrechte, Menschenrechtsorganisationen Biblische Propheten (zB Amos) Prophetische Menschen heute Zivilcourage Option für die Armen |
 
 ### Ziel 5
 
-Welt und Mensch - Schöpfung Gottes
+Welt und Mensch – Schöpfung Gottes
 
 Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als Geschöpf und Schöpfung in Dankbarkeit und Verantwortlichkeit begreifen und die Sehnsucht nach der Vollendung offen halten
 
 | Grundanliegen | Elementare Inhalte |
 
-| 1. Klasse | Lebensschätze und Lebensquellen wahrnehmen und persönliche Fähigkeiten als Gabe und Aufgabe erkennen Sich verdankt wissen: Eucharistie als Dank an Gott verstehen | Lob und Dank, Glaube und Gebet (Psalmen) Gaben, Begabungen, Grenzen Die gemeinschaftsstiftende Dimension des Essens Jesu Mahlgemeinschaften - Das Letzte Abendmahl Die Feier der Heiligen Messe (Wortgottesdienst, Danksagung, Opfer und Mahl) |
+| 1. Klasse | Lebensschätze und Lebensquellen wahrnehmen und persönliche Fähigkeiten als Gabe und Aufgabe erkennen Sich verdankt wissen: Eucharistie als Dank an Gott verstehen | Lob und Dank, Glaube und Gebet (Psalmen) Gaben, Begabungen, Grenzen Die gemeinschaftsstiftende Dimension des Essens Jesu Mahlgemeinschaften – Das Letzte Abendmahl Die Feier der Heiligen Messe (Wortgottesdienst, Danksagung, Opfer und Mahl) |
 
 | 2. Klasse | Die Sehnsucht nach einem Leben in Fülle stärken, wie es in der Reich Gottes Botschaft Jesu zugesagt ist | Lebensträume – Lebensglück Bilder und Gleichnisse vom Reich Gottes |
 
@@ -664,7 +662,7 @@ Sich selbst und die Welt als entwicklungsfähig und gefährdet wahrnehmen, als G
 
 ### Ziel 6
 
-Symbole - Rituale - Sakramente
+Symbole – Rituale – Sakramente
 
 Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen und deuten, religiöse Ausdrucksformen erschließen und mit den Sakramenten vertraut werden
 
@@ -680,7 +678,7 @@ Symbole und Rituale in Kommunikation, in der Bilder- und Medienwelt wahrnehmen u
 
 ### Ziel 7
 
-Christentum in Kultur und Geschichte - Kirche, Ökumene
+Christentum in Kultur und Geschichte – Kirche, Ökumene
 
 Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des Alltags verstehen, kirchliches Leben in seinen vielfältigen Formen und Traditionen begreifen
 
@@ -690,6 +688,6 @@ Zeugnisse des Christlichen in der Kultur entdecken, Feste als Unterbrechung des 
 
 | 2. Klasse | Mit christlichem Brauchtum und kirchlichem Leben vertraut werden Dem Christlichen in Kultur und Gesellschaft nachgehen | Christliches Brauchtum in regionaler Ausformung Leben der Pfarrgemeinde, ... Aufgaben und Struktur der Diözese Kirche in Österreich (Persönlichkeiten, soziale Einrichtungen, Bauten, Geschichte, ...) |
 
-| 3. Klasse | Die Bedeutung des Sonntags für das Leben des Einzelnen und der Gemeinschaft erkennen Sich mit der Geschichte der Kirche und ihren prägenden Gestalten auseinander setzen | Geschichte, Dimensionen und Feier des Sonntags Sonntag - Fest der Auferstehung Jesu Arbeitszeit - Freizeit - Zeit des Feierns Anfänge der Kirche (Apostelgeschichte, Paulus, ...) Kirchengeschichte in Auswahl |
+| 3. Klasse | Die Bedeutung des Sonntags für das Leben des Einzelnen und der Gemeinschaft erkennen Sich mit der Geschichte der Kirche und ihren prägenden Gestalten auseinander setzen | Geschichte, Dimensionen und Feier des Sonntags Sonntag – Fest der Auferstehung Jesu Arbeitszeit – Freizeit – Zeit des Feierns Anfänge der Kirche (Apostelgeschichte, Paulus, ...) Kirchengeschichte in Auswahl |
 
 | 4. Klasse | In das Leben der Orts- und Weltkirche Einblick gewinnen Die Entwicklung der Kirchen kennen und anderen Konfessionen begegnen | Verschiedene Formen gelebten Glaubens (Ordensgemeinschaften, Basisgemeinden, Erneuerungsbewegungen, ...) Aufgaben und Struktur der Weltkirche Das Sakrament des Ordo (Bischof, Priester, Diakon) Ökumenische Bewegung Christliche Kirchen (Besonderheiten, Gemeinsamkeiten, Trennendes) |

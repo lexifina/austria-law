@@ -1,251 +1,363 @@
-Anlage 7
+### Anlage 7
 
-LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN DREIJÄHRIGEN
+## LEHRPLAN FÜR DEN Katholischen Religionsunterricht an DREIJÄHRIGEN BERUFSBILDENDEN MITTLEREN SCHULEN
 
-BERUFSBILDENDEN MITTLEREN SCHULEN
+## Präambel
 
-1. Bildungs- und Lehraufgabe:
+Der adaptierte Lehrplan benennt Kompetenzen und ordnet diese den Themenbereichen und Einzelthemen zu. Dabei wird gewährleistet, dass die Übersetzung der bisherigen Ziele in Kompetenzen den Inhalten und Intentionen des Lehrplanes 2004 entspricht. Die Themenbereiche sind ab der 2. Klasse auf Semester aufgeteilt.
 
-Siehe Anlage 5.
+Dem Charakter des Lehrplans als Rahmenlehrplan entspricht, dass die Formulierung von inhaltsbezogenen Teilkompetenzen bzw. die damit verbundene thematische Schwerpunktsetzung (vgl. die im Lehrplan genannten Einzelthemen) Aufgabe der Lehrerinnen und Lehrer ist.
 
-2. Didaktische Grundsätze:
+### 1. Bildungs- und Lehraufgabe
 
-Siehe Anlage 5.
+### 1.1 Katholischer Religionsunterricht im Rahmen der schulischen Bildung
 
-3. Lehrstoff:
+Im Religionsunterricht verwirklicht die Schule in Form eines eigenen Unterrichtsgegenstandes in besonderer Weise ihre Aufgabe, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten mitzuwirken (§ 2 Schulorganisationsgesetz). Der Religionsunterricht versteht sich als Dienst an den Schülerinnen und Schülern und an der Schule.
 
-Grundlegende Themenfelder
+Der Religionsunterricht ist konfessionell geprägt und gewinnt aus seiner Orientierung an der biblischen Offenbarung und der kirchlichen Tradition seinen Standpunkt.
 
-Siehe Anlage 5.
+Er nimmt das unterschiedliche Ausmaß kirchlicher Sozialisation bzw. religiöser Erfahrungen der Schülerinnen und Schüler durch Differenzierung und Individualisierung ernst und will alle Schülerinnen und Schüler ansprechen, wie unterschiedlich ihre religiösen Einstellungen auch sein mögen.
 
-Ziele und Themen
+Im Sinne ganzheitlicher Bildung hat der Religionsunterricht kognitive, affektive und handlungsorientierte Ziele, die, entsprechend dem christlichen Menschenbild, davon ausgehen, dass der Mensch auf Transzendenz ausgerichtet ist. So erhalten die zu behandelnden Grundfragen nach Herkunft, Zukunft und Sinn eine religiöse Dimension.
 
-1. Klasse:
+### 1.2 Inhalt und Anliegen des Religionsunterrichts
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen
+In der Mitte des Religionsunterrichts stehen die Schülerinnen und Schüler, ihr Leben und ihr Glaube. Daher sind Inhalt des Religionsunterrichts sowohl das menschliche Leben als auch der christliche Glaube, wie er sich im Laufe der Geschichte entfaltet hat und in den christlichen Gemeinden gelebt wird. Lebens-, Glaubens- und Welterfahrungen der Schülerinnen und Schüler, Lehrerinnen und Lehrer werden dabei aus der Perspektive des christlichen Glaubens reflektiert und gedeutet. Dieser Glaube hat in Jesus Christus seine Mitte.
 
-und Schüler ...
+Zugleich werden junge Menschen ermutigt, ihre persönlichen Glaubensentscheidungen zu treffen und dementsprechend ihr Leben und ihren Glauben zu gestalten. Damit leistet der Religionsunterricht einen wesentlichen Beitrag zur Sinnfindung, zu religiöser Sachkompetenz und zur Werteerziehung. So trägt er auch zur Gestaltung des Schullebens bei.
 
-... sich als wertvoll erfahren und lernen, ihr Leben positiv zu
+### 1.3 Bedeutung des Religionsunterrichts für die Gesellschaft
 
-gestalten.
+Der Religionsunterricht zielt darauf ab, dass die Schülerinnen und Schüler besser mit sich selbst und mit der eigenen Religion und Konfession vertraut werden. Die Auseinandersetzung mit der eigenen Herkunft und der Zugehörigkeit zur katholischen Glaubensgemeinschaft soll einen Beitrag zur Bildung von Identität leisten, die eine unvoreingenommene und angstfreie Öffnung gegenüber dem Anderen erleichtert.
 
-- Veränderungen im Leben: Entwicklung, Krise/Chance
+Das erfordert eine Beschäftigung mit anderen Kulturen, Religionen, Weltanschauungen und Trends, die heute vielfach konkurrierend unsere pluralistische Welt prägen. Es geht sowohl um eine Befähigung zu Respekt gegenüber Menschen mit unterschiedlichen Überzeugungen als auch gegebenenfalls um die Kompetenz zu sachlich begründetem Einspruch.
 
-- Identität
+Die Thematisierung der gesellschaftlichen Bedeutung von christlichem Glauben soll zum Einsatz für ein menschenwürdiges Leben aller, für Gerechtigkeit, Frieden und Bewahrung der Schöpfung ermutigen und befähigen. Damit verbunden ist die Einladung an die Schülerinnen und Schüler, sich in Kirche und Gesellschaft, sowie in ihrer Berufs- und Arbeitswelt zu engagieren.
 
-- Würde des Menschen als Geschöpf und Ebenbild Gottes
+1.4 Stellung des Religionsunterrichts an berufsbildenden mittleren Schulen
 
-- Verantwortung für das eigene Leben
+Der Religionsunterricht ist Teil des Bildungs- und Erziehungsauftrages der betreffenden Schularten. In den berufsbildenden mittleren Schulen besteht eine große Typenvielfalt mit sehr unterschiedlichen Zielen. Diese Besonderheit ist eine ihrer Stärken. Die Unterschiede im Hinblick auf Ausbildungsdauer, Stundenausmaß, Zielsetzung, Alter der Schülerinnen und Schüler etc. wirken sich auf den Religionsunterricht aus. Er berücksichtigt diese Situation und beachtet die allgemeinen Bestimmungen der Lehrpläne der jeweiligen Schulart.
 
-... ihre Sozialität entfalten, indem sie ihren Mitmenschen im Sinne
+Religiöse Bildung ist unverzichtbarer Bestandteil der Allgemeinbildung sowie der beruflichen Bildung. Sie fördert insbesondere die Reflexion und Mitgestaltung der beruflichen Lebenswelt.
 
-Jesu Christi begegnen.
+Die Schülerinnen und Schüler werden in ihrem Fühlen, Denken und Handeln, in ihren Hoffnungen, Freuden und Ängsten ernst genommen und zur selbstständigen Lebensbewältigung ermutigt. Der Religionsunterricht will der Erweiterung des geistigen Horizonts dienen, zur Kritikfähigkeit und Relativierung unberechtigter Absolutheitsansprüche und zu einer empathischen Grundeinstellung hinführen. Dadurch sollen die Schülerinnen und Schüler zu verantwortungsbewusstem Engagement befähigt werden. Der Religionsunterricht übernimmt damit Aufgaben der Persönlichkeitsbildung und fördert soziale Kompetenz.
 
-- Person und Rollen
+Durch seine Themenvielfalt ermöglicht der Religionsunterricht die Verbindung zwischen den Unterrichtsgegenständen und ist interessiert an der Zusammenarbeit mit ihnen.
 
-- Vorurteile, Feindbilder, Rassismus
+Er bietet Raum für das Gespräch zwischen den am Unterricht Beteiligten und für das Aufgreifen aktueller Situationen im Schulalltag.
 
-- Konfliktkultur
+Religionslehrerinnen und Religionslehrer können schulpastorale Aufgaben im Rahmen der schulischen und persönlichen Möglichkeiten wahrnehmen.
 
-- Begegnung in Familie, Schule, Clique, ...
+Religiöse Übungen ermöglichen religiöse Erfahrungen und fördern Gemeinschaft und Solidarität.
 
-- Nächstenliebe
+### 2. Didaktische Grundsätze
 
-... sich mit der Frage nach Gott auseinander setzen.
+Der Lehrplan ist ein Rahmenlehrplan. Dieser ermöglicht den Religionslehrerinnen und Religionslehrern, die einzelnen Lehrplaninhalte den schulspezifischen Zielsetzungen gemäß zu gewichten.
 
-- Vertrauen/glauben
+Der Lehrplan weist im Lehrstoff grundlegende Themenfelder, Kompetenzen und dazugehörende Themen auf. Die Kompetenzen sind für die Auswahl und Behandlung der Themen verbindlich. Themenauswahl, Themenanzahl bzw. Intensität der Behandlung hängen von der Anzahl der Wochenstunden, der Schulart und der konkreten Klasse ab.
 
-- Gottesvorstellungen/Gottesbilder
+Auf Grund von aktuellen Ereignissen, schulspezifischen Gegebenheiten, Projekten und Ähnlichem kann von der Semesterzuordnung der Kompetenzen und Themen abgewichen werden. Interessen von Lehrerinnen und Lehrern, Schülerinnen und Schülern sowie regionale Anliegen können durch Ergänzen von Themen berücksichtigt werden.
 
-- Gotteserfahrung und Glaubensgeschichten
+Neben den gewohnten Formen des Unterrichts kann fächerverbindend, fächerübergreifend und projektorientiert gearbeitet werden. Schulorganisatorische Maßnahmen wie Blockunterricht oder Ähnliches können dies unterstützen. Methodenvielfalt ist anzustreben.
 
-- Das Befreiende der Gottesbeziehung
+### 2.1 Allgemeindidaktische Prinzipien
 
-... anhand von Festen über religiöse Ausdrucksweisen Bescheid wissen.
+Der Religionsunterricht hat als Unterrichtsgegenstand an einer berufsbildenden mittleren Schule seinen Beitrag zu den Erziehungs- und Bildungsaufgaben der österreichischen Schule zu leisten.
 
-- Feste, Feiern, Bräuche
+Im Besonderen nimmt er diese Aufgabe wahr, indem er
 
-- Feste der Religionen
+- – die Selbsttätigkeit,
 
-- Rituale und Symbole
+- – die Kommunikations- und Teamfähigkeit,
 
-- Lebensbegleitende Feste/Sakramente/Eucharistie
+- – die Sensibilität für künstlerische und ästhetische Ausdrucksformen sowie
 
-- Kirchenjahr
+- – die Wahrnehmungs-, Erlebnis- und Urteilsfähigkeit
 
-... Erscheinungsformen von Religiosität wahrnehmen, reflektieren und
+der Schülerinnen und Schüler fördert.
 
-sich kritisch mit ihnen auseinander setzen.
+Außerdem verwirklicht er diese Aufgabe, indem im Religionsunterricht
 
-- Erscheinungsformen von Religiosität in Werbung, Film, Musik,
+- – der Erfahrungsbezug der Schülerinnen und Schüler,
 
-Sport, Computerspielen, Internet
+- – die Erziehung zu einem geschlechtergerechten Denken und Handeln (Gender-Aspekt),
 
-...
+- – die geschichtliche Dimension und der soziale Aspekt der Themen sowie
 
-- Religiöse Sondergemeinschaften
+- – die Berufsbezogenheit des Unterrichts
 
-- Okkulte Phänomene und Praktiken
+besonders berücksichtigt werden.
 
-- Sehnsucht nach Heil
+### 2.2 Religionsdidaktische Prinzipien
 
-2. Klasse:
+Darüber hinaus hat der Religionsunterricht spezifische religionsdidaktische Prinzipien unter besonderer Berücksichtigung der Korrelation und der Elementarisierung zu beachten. Er soll
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen
+- – die Lebens- und Glaubenserfahrung,
 
-und Schüler ...
+- – das Leben der Kirche und die Feste des Kirchenjahres,
 
-... Verantwortung für ihre Mit- und Umwelt wahrnehmen und sich für
+- – die spirituelle Dimension sowie
 
-die Bewahrung der Schöpfung einsetzen.
+- – den ökumenischen, interreligiösen und interkulturellen Dialog
 
-- Schöpfungserzählungen
+mit einbeziehen.
 
-- Umweltschutz/Nachhaltigkeit
+Die Schülerinnen und Schüler sollen die Möglichkeit haben,
 
-- Sanfter Tourismus
+- – ihre Berufserfahrungen zu reflektieren,
 
-- Verantwortlicher Umgang mit dem, was allen oder anderen gehört
+- – im Umgang mit der Bibel zu lernen und Orientierung für ihr Leben zu finden,
 
-- Genussfähigkeit und Suchtverhalten
+- – die besondere Sprache von Bildern und Symbolen kennen zu lernen und
 
-- Ehrfurcht vor dem Leben
+- – sich in musisch-kreativen Formen auszudrücken.
 
-... in den vielfältigen Erfahrungen des Lebens Sinn und Heil suchen
+### 3. Lehrstoff
 
-und finden können.
+Grundlegende Themenfelder benennen die gemeinsamen Inhalte des Religionsunterrichts aller Schularten der berufsbildenden mittleren Schule.
 
-- Lieben und geliebt werden
+Kompetenzen und Themen konkretisieren diese für die jeweilige Schulart.
 
-- Verlusterfahrungen/Tod – biblische Verheißungen
+### Grundlegende Themenfelder
 
-- Christlicher Auferstehungsglaube, Jenseitsvorstellungen
+Frage nach Gott
 
-- Visionen, Träume, christliche Hoffnung
+Mit ihrer Sehnsucht nach Angenommensein und Geborgenheit begegnen die Schülerinnen und Schüler im Religionsunterricht dem christlichen Angebot des Glaubens an einen liebenden Gott. Dieser ist in Jesus Christus Mensch geworden. Er sandte seinen Geist zur Stärkung und Ermutigung. Grundlagen der christlichen Rede von Gott sind die Bibel und die christliche Tradition.
 
-- Hilfe durch Beratung und Krisenintervention
+Mensch sein: personal
 
-... Chancen und Grenzen von Freiheit sehen und zu
+Die Schülerinnen und Schüler hinterfragen ihr Leben und suchen nach Orientierung. Die in Jesus Christus grundgelegte Tradition gibt Antworten auf die Frage nach Sinn, auch angesichts von Schuld, Leid und Tod. Der Religionsunterricht bietet Raum, die je eigenen Stärken und Schwächen zu erkennen und damit umgehen zu lernen.
 
-verantwortungsvollem Handeln motiviert werden.
+Mensch sein: sozial
 
-- Sehnsucht nach Freiheit
+Die Schülerinnen und Schüler leben in Beziehungsnetzen. Durch den Religionsunterricht werden sie ermutigt, aktiv an deren Gestaltung und am Gelingen von Beziehungen nach dem Vorbild Jesu Christi und christlichen Grundprinzipien mitzuwirken.
 
-- Freiheit zum Ja und Nein
+Leben als Christ/Christin
 
-- Verantwortung für sich und andere
+Persönliches und gesellschaftliches Leben werden geprägt vom kirchlichen Jahreskreis und vom Wochenrhythmus. Die Kirche will vor allem auch durch die Sakramente das Leben der Schülerinnen und Schüler begleiten. Der Religionsunterricht bietet Beiträge zu einer persönlichen Spiritualität und Glaubenspraxis.
 
-- Gefahren von Abhängigkeiten – Wege zur Befreiung
+Ethische Themen
 
-- Schuld und Versöhnung, Sakrament der Buße
+Gelebtes Christsein der Schülerinnen und Schüler zeigt sich in ihrem verantwortungsvollen Handeln. Dies verlangt eine Auseinandersetzung mit unterschiedlichen Positionen zu (aktuellen) ethischen Fragen und eine Orientierung an der Hl. Schrift, der Botschaft Jesu Christi und der kirchlichen Lehre.
 
-- Umgang mit Misserfolg und Scheitern
+Arbeit und Beruf
 
-... die Wurzeln des christlichen Glaubens kennen lernen und sich
+Schülerinnen und Schüler stehen an der Schwelle zur eigenen Berufstätigkeit oder erlebten diese bereits. Die christliche Soziallehre ermutigt dazu, wirtschaftliche Strukturen zu hinterfragen und soziale und ökologische Zusammenhänge zu erkennen. Sie zeigt Wege zum Gestalten einer menschenwürdigen Arbeitswelt.
 
-damit auseinander setzen.
+Kirche als Werk des Geistes Gottes
 
-- Bibel, das Buch der Bücher
+Schülerinnen und Schüler klären ihre konkreten Erfahrungen mit der Kirche und deren Lebensformen. Informationen über die Kirche und deren historische Entwicklung sind Voraussetzung für Verständnis und persönliches Engagement.
 
-- Heilsgeschichte Gottes mit den Menschen
+Religionen, Konfessionen und Weltanschauungen
 
-- Jesus – der Christus
+Schülerinnen und Schüler begegnen unterschiedlichen Lebens- und Glaubensformen. Wissen und Verstehen von Gemeinsamkeiten und Unterschieden tragen zu Dialogfähigkeit bei. Gegenseitige Achtung sowie gelebte Ökumene sind Grundlagen für ein friedliches Miteinander.
 
-- Kulturprägende Kraft des Christentums
+### Kompetenzen und Themen
 
-- Christliche Ethik
+1. Klasse (3jg BMS):
 
-... die Würde des Menschen erkennen und sich in der Gesellschaft
+Schülerinnen und Schüler …
 
-dafür einsetzen.
+… können ihre Erfahrungen reflektieren und sich mit Impulsen zur positiven Lebensgestaltung auseinander setzen.
 
-- Menschenwürde, christliches Menschenbild, Menschenrechte
+- – Veränderungen im Leben: Entwicklung, Krise/Chance
 
-- Wert und Schutz des Lebens
+- – Identität
 
-- Zusammenleben mit Menschen mit besonderen Bedürfnissen
+- – Würde des Menschen als Geschöpf und Ebenbild Gottes
 
-- Umgang mit Leiblichkeit und Sexualität
+- – Verantwortung für das eigene Leben
 
-- Verantwortlicher Umgang mit Fruchtbarkeit und Unfruchtbarkeit
+… können ihr Leben in sozialen Bezügen beschreiben und Perspektiven im Sinne der lebensfördernden Botschaft Jesu Christi entwickeln.
 
-- Entwürdigung/Wertschätzung durch Sprache
+- – Person und Rollen
 
-3. Klasse:
+- – Vorurteile, Feindbilder, Rassismus
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen
+- – Konfliktkultur
 
-und Schüler ...
+- – Begegnung in Familie, Schule, Clique, ...
 
-... erkennen, dass der Friede ein Geschenk Gottes ist und sich für
+- – Nächstenliebe
 
-Frieden und Gewaltlosigkeit einsetzen.
+… können sich mit der Frage nach Gott auseinander setzen und diese zur Sprache bringen.
 
-- Krieg und Frieden
+- – Vertrauen/glauben
 
-- Friedensstifter/innen
+- – Gottesvorstellungen/Gottesbilder
 
-- Wehrdienst/Zivildienst
+- – Gotteserfahrung und Glaubensgeschichten
 
-- Aggression und Konfliktlösung
+- – Das Befreiende der Gottesbeziehung
 
-- Friedenserziehung, Gewaltlosigkeit
+… können religiöse Ausdrucksweisen anhand von Festen wahrnehmen, erklären und deuten.
 
-- Reich Gottes, Bergpredigt, Schalom
+- – Feste, Feiern, Bräuche
 
-... die eigenen Kirchenerfahrungen reflektieren und sich mit der
+- – Feste der Religionen
 
-Stellung der Kirche in der Gesellschaft auseinander setzen.
+- – Rituale und Symbole
 
-- Sakramentalität der Kirche
+- – Lebensbegleitende Feste/Sakramente/Eucharistie
 
-- Entstehung und Struktur der Kirche
+- – Kirchenjahr
 
-- Ämter und Aufgaben, Mitarbeit in der Kirche
+… können Erscheinungsformen von Religiosität wahrnehmen, reflektieren und kritisch beurteilen.
 
-- Sakrament der Weihe
+- – Erscheinungsformen von Religiosität in Werbung, Film, Musik, Sport, Computerspielen, Internet ...
 
-- Finanzierung der Kirche
+- – Religiöse Sondergemeinschaften
 
-- Christliche Kirchen, Ökumene
+- – Okkulte Phänomene und Praktiken
 
-... sich als Mitgestalterinnen und Mitgestalter ihrer Berufswelt
+- – Sehnsucht nach Heil
 
-verstehen und sich für Gerechtigkeit und Nachhaltigkeit in der
+2. Klasse (3jg BMS):
 
-Wirtschaft engagieren.
+3. Semester
 
-- Berufliche Zukunft, Beruf/Berufung
+Die Schülerinnen und Schüler …
 
-- Wert des Sonntags und der Feiertage, Freizeitkultur
+… können die Würde des Menschen erkennen und daraus Handlungsimpulse für eine entsprechende Gestaltung der Gesellschaft entwickeln.
 
-- Wirtschaftsethik
+- – Menschenwürde, christliches Menschenbild, Menschenrechte
 
-- Verantwortung und Solidarität
+- – Wert und Schutz des Lebens
 
-- Christliche Soziallehre
+- – Zusammenleben mit Menschen mit besonderen Bedürfnissen
 
-- Weltweite Gerechtigkeit, Globalisierung, Konsumverhalten
+- – Umgang mit Leiblichkeit und Sexualität
 
-... ihr Leben in den sozialen Beziehungen lebensfördernd gestalten.
+- – Verantwortlicher Umgang mit Fruchtbarkeit und Unfruchtbarkeit
 
-- - Partnerschaft, Ehe, Familie
+- – Entwürdigung/Wertschätzung durch Sprache
 
-- - Sakrament der Ehe, Feier der kirchlichen Trauung
+… kennen die Wurzeln des christlichen Glaubens und können die Wirkungsgeschichte des Christentums beschreiben und deuten.
 
-- - Werden und Wandel der Persönlichkeit, Erziehung
+- – Bibel, das Buch der Bücher
 
-- - Zusammenleben der Generationen, Generationenvertrag
+- – Heilsgeschichte Gottes mit den Menschen
 
-- - Vereine, Pfarre, Gemeinde, Parteien etc.
+- – Jesus – der Christus
 
-... Menschen anderer Religionen und Kulturen respektvoll und im Geist der Toleranz begegnen.
+- – Kulturprägende Kraft des Christentums
 
-- - Kulturen und Religionen im Vergleich
+- – Christliche Ethik
 
-- - Als Christin und Christ im Dialog mit anderen Religionen
+… können Chancen und Grenzen von Freiheit sehen und Möglichkeiten verantwortungsvollen Handelns entwickeln.
 
-- - Zusammenleben im Alltag
+- – Sehnsucht nach Freiheit
 
-- - Gemeinsame Anliegen und Aufgaben
+- – Freiheit zum Ja und Nein
+
+- – Verantwortung für sich und andere
+
+- – Gefahren von Abhängigkeiten – Wege zur Befreiung
+
+- – Schuld und Versöhnung, Sakrament der Buße
+
+- – Umgang mit Misserfolg und Scheitern
+
+4. Semester
+
+Die Schülerinnen und Schüler …
+
+… können in den vielfältigen Erfahrungen des Lebens die Sinnfrage wahrnehmen und beschreiben sowie die Perspektive der erlösenden Verheißung Jesu verstehen und deuten.
+
+- – Lieben und geliebt werden
+
+- – Verlusterfahrungen/Tod – biblische Verheißungen
+
+- – Christlicher Auferstehungsglaube, Jenseitsvorstellungen
+
+- – Visionen, Träume, christliche Hoffnung
+
+- – Hilfe durch Beratung und Krisenintervention
+
+… können Verantwortung für ihre Mit- und Umwelt wahrnehmen und sich für die Bewahrung der Schöpfung einsetzen.
+
+- – Schöpfungserzählungen
+
+- – Umweltschutz/Nachhaltigkeit
+
+- – Sanfter Tourismus
+
+- – Verantwortlicher Umgang mit dem, was allen oder anderen gehört
+
+- – Genussfähigkeit und Suchtverhalten
+
+- – Ehrfurcht vor dem Leben
+
+3. Klasse (3jg BMS):
+
+5. Semester
+
+Die Schülerinnen und Schüler …
+
+… können Frieden als Geschenk Gottes deuten und Möglichkeiten eines Einsatzes für Frieden und Gewaltlosigkeit aufzeigen.
+
+- – Krieg und Frieden
+
+- – Friedensstifterinnen und Friedensstifter
+
+- – Wehrdienst/Zivildienst
+
+- – Aggression und Konfliktlösung
+
+- – Friedenserziehung, Gewaltlosigkeit
+
+- – Reich Gottes, Bergpredigt, Schalom
+
+… können die Bedeutung einer dialogorientierten und respektvollen Haltung gegenüber Menschen anderer Religionen und Kulturen erkennen und verstehen.
+
+- – Kulturen und Religionen im Vergleich
+
+- – Als Christin und Christ im Dialog mit anderen Religionen
+
+- – Zusammenleben im Alltag
+
+- – Gemeinsame Anliegen und Aufgaben
+
+… können sich als Mitgestalterinnen und Mitgestalter ihrer Berufswelt beschreiben und verstehen sowie Handlungsoptionen für Gerechtigkeit und Nachhaltigkeit in der Wirtschaft entwickeln.
+
+- – Berufliche Zukunft, Beruf/Berufung
+
+- – Wert des Sonntags und der Feiertage, Freizeitkultur
+
+- – Wirtschaftsethik
+
+- – Verantwortung und Solidarität
+
+- – Christliche Soziallehre
+
+6. Semester
+
+Die Schülerinnen und Schüler …
+
+… können ihr Leben in sozialen Beziehungen wahrnehmen und lebensfördernde Perspektiven entwickeln.
+
+- – Partnerschaft, Ehe, Familie
+
+- – Sakrament der Ehe, Feier der kirchlichen Trauung
+
+- – Werden und Wandel der Persönlichkeit, Erziehung
+
+- – Zusammenleben der Generationen, Generationenvertrag
+
+- – Vereine, Pfarre, Gemeinde, Parteien etc.
+
+… können die eigenen Kirchenerfahrungen reflektieren und sich mit der Stellung der Kirche in der Gesellschaft auseinander setzen.
+
+- – Sakramentalität der Kirche
+
+- – Entstehung und Struktur der Kirche
+
+- – Ämter und Aufgaben, Mitarbeit in der Kirche
+
+- – Sakrament der Weihe
+
+- – Finanzierung der Kirche
+
+- – Christliche Kirchen, Ökumene
+
+- – Weltweite Gerechtigkeit, Globalisierung, Konsumverhalten
