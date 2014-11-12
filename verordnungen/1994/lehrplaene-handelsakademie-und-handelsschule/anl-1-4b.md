@@ -186,7 +186,7 @@ Ferner können durch schulautonome Lehrplanbestimmungen weitere Freigegenstände
 
 - 1. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der Fassung der Bekanntmachung BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. Nr. 416/1989.
 
 - 2. Evangelischer Religionsunterricht
 
@@ -244,7 +244,7 @@ Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
 
 Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
 
-## 7.– 8. BETRIEBSWIRTSCHAFTLICHE ÜBUNGEN UND PROJEKTMANAGEMENT
+## 7. – 8. BETRIEBSWIRTSCHAFTLICHE ÜBUNGEN UND PROJEKTMANAGEMENT
 
 ## 7. BUSINESSTRAINING UND ÜBUNGSFIRMA
 

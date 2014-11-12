@@ -70,7 +70,7 @@
 
 | A.2. | Schulautonomer Erweiterungsbereich5 (schulautonome Pflichtgegenstände) |
 
-| 1. | Ausbildungsschwerpunkte:6 | – | 3–6 | 3–6 |
+| 1. | Ausbildungsschwerpunkte:6 | – | 3 – 6 | 3 – 6 |
 
 | 1.1. Ausbildungsschwerpunkte mit vorgegebenen |
 
@@ -92,7 +92,7 @@
 
 | Fachpraktischer Schwerpunkt | IV |
 
-| Wochenstundenzahl Ausbildungsschwerpunkte | – | 3–6 | 3–6 |
+| Wochenstundenzahl Ausbildungsschwerpunkte | – | 3 – 6 | 3 – 6 |
 
 | 2. | Seminare:7 | 2 | 2 | 2 | 6 |
 
@@ -112,7 +112,7 @@
 
 | Praxisseminar | IV |
 
-| Wochenstundenzahl Seminar | 0–6 |
+| Wochenstundenzahl Seminar | 0 – 6 |
 
 | Wochenstundenzahl Erweiterungsbereich | 12 |
 
@@ -274,7 +274,7 @@ Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014
 
 b) Evangelischer Religionsunterricht
 
@@ -440,7 +440,7 @@ Schularbeiten:
 
 1.– 3. Klasse: je zwei ein- oder zweistündige Schularbeiten.
 
-### 2.2. Informations- und Officemanagement
+2.2. Informations- und Officemanagement
 
 ### Bildungs- und Lehraufgabe:
 
@@ -512,7 +512,7 @@ Schularbeiten:
 
 1. und 2. Klasse: je zwei ein- oder zweistündige Schularbeiten.
 
-### 2.3. Angewandte Informatik
+2.3. Angewandte Informatik
 
 ### Bildungs- und Lehraufgabe:
 

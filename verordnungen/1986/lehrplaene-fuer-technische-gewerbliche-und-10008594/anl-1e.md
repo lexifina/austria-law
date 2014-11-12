@@ -2,13 +2,13 @@
 
 ## TOURISMUSFACHSCHULE
 
-## Stundentafel 1
+### Stundentafel 1
 
 ### (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
-| A. Pflichtgegenstände | Wochenstunden | Summe | Lehrver-pflich-tungs-gruppe |
+| A. Pflichtgegenstände | Wochenstunden | Lehrver-pflichtungs-gruppe |
 
-| Klasse |
+| Klasse | Summe |
 
 | 1. | 2. | 3. |
 
@@ -20,55 +20,47 @@
 
 | 2.1. Englisch | 3 | 3 | 3 | 9 | (I) |
 
-| 2.2. Zweite lebende |
+| 2.2. Zweite lebende Fremdsprache 2 | 3 | 3 | 3 | 9 | (I) |
 
-| Fremdsprache 2 | 3 | 3 | 3 | 9 | (I) |
+| 2.3. Informations- und Officemanagement 3 | 3 | 2 | - | 5 | III |
 
-| 2.3. Informations- und Officemanagement 3 | 3 | 2 | – | 5 | III |
+| 2.4. Angewandte Informatik | - | - | 2 | 2 | I |
 
-| 2.4. Angewandte Informatik | – | – | 2 | 2 | I |
-
-| 2.5. Kommunikation und Präsentation | – | 1 | – | 1 | III |
+| 2.5. Kommunikation und Präsentation | - | 1 | - | 1 | III |
 
 | 3. | Allgemeinbildung: |
 
 | 3.1. Deutsch | 3 | 3 | 2 | 8 | (I) |
 
-| 3.2. Geschichte und Kultur | – | 3 | 3 | III |
+| 3.2. Geschichte und Kultur | - | 3 | 3 | III |
 
 | 4. | Wirtschaft und Recht: |
 
 | 4.1. Betriebs- und Volkswirtschaft | 2 | 2 | 2 | 6 | II |
 
-| 4.2. Betriebswirtschaftliche Übungen |
-
-| und touristisches Projektmanagement | – | 2 | 2 | 4 | I |
+| 4.2. Betriebswirtschaftliche Übungen und touristisches Projektmanagement | - | 2 | 2 | 4 | I |
 
 | 4.3. Rechnungswesen 4 | 3 | 3 | 2 | 8 | I |
 
-| 4.4. Politische Bildung und Recht | – | 2 | – | 2 | III |
+| 4.4. Politische Bildung und Recht | - | 2 | - | 2 | III |
 
 | 5. | Tourismus: |
 
-| 5.1. Tourismusgeografie | – | 2 | 3 | 5 | III |
+| 5.1. Tourismusgeografie | - | 2 | 3 | 5 | III |
 
-| 5.2. Tourismus, Marketing, |
+| 5.2. Tourismus, Marketing, Destinationsmanagement | 2 | 2 | 2 | 6 | II |
 
-| Destinationsmanagement | 2 | 2 | 2 | 6 | II |
+| 5.3. Reisebüro | - | 2 | 2 | 4 | III |
 
-| 5.3. Reisebüro | – | 2 | 2 | 4 | III |
-
-| 5.4. Hotelmanagement | 2 | – | – | 2 | II |
+| 5.4. Hotelmanagement | 2 | - | - | 2 | II |
 
 | 6. | Ernährung und Gastronomie: |
 
-| 6.1. Küchenorganisation und Kochen | 4 | – | – | 4 | IV |
+| 6.1. Küchenorganisation und Kochen | 4 | - | - | 4 | IV |
 
-| 6.2. Serviceorganisation und Servieren | 3 | – | – | 3 | IV |
+| 6.2. Serviceorganisation und Servieren | 3 | - | - | 3 | IV |
 
-| 7. | Bewegung und Sport; |
-
-| Sportliche Animation | 2 | 2 | 2 | 6 | IVa |
+| 7. | Bewegung und Sport; Sportliche Animation | 2 | 2 | 2 | 6 | IVa |
 
 | Wochenstundenzahl Stammbereich | 32 | 31 | 30 | 93 |
 
@@ -76,7 +68,9 @@
 
 | Gesamtwochenstundenzahl | 36 | 35 | 34 | 105 |
 
-| A.2. | Schulautonomer Erweiterungsbereich5 (Schulautonome Pflichtgegenstände) |
+| A.2. | Schulautonomer Erweiterungsbereich 5 |
+
+| (Schulautonome Pflichtgegenstände) |
 
 | 1. | Ausbildungsschwerpunkte: 6 7 |
 
@@ -88,7 +82,7 @@
 
 | Fachpraktischer Schwerpunkt | IV |
 
-| Wochenstundenzahl Ausbildungsschwerpunkte | 0–12 |
+| Wochenstundenzahl Ausbildungsschwerpunkte | 0 – 12 |
 
 | 2. | Seminare: 7 |
 
@@ -108,7 +102,7 @@
 
 | Praxisseminar | IV |
 
-| Wochenstundenzahl Seminare | 0–12 |
+| Wochenstundenzahl Seminare | 0 – 12 |
 
 | Wochenstundenzahl Erweiterungsbereich | 12 |
 
@@ -268,7 +262,7 @@ Es empfiehlt sich für die Schule, mit den Betrieben, an denen die Schülerinnen
 
 a) Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004 und BGBl. II Nr. 284/2014
 
 b) Evangelischer Religionsunterricht
 
@@ -1228,7 +1222,7 @@ Einfluss des Tourismus auf die österreichische Volks- und Regionalwirtschaft.
 
 Tourismusgebiete (natürliche und kulturelle Attraktivitätsfaktoren, Verkehrswege, Strukturveränderungen, touristische Grunddaten); Raumordnung und Umweltpolitik.
 
-### 5.2 TOURISMUS , MARKETING UND DESTINATIONSMANAGEMENT
+### 5.2 TOURISMUS, MARKETING UND DESTINATIONSMANAGEMENT
 
 ### Bildungs- und Lehraufgabe:
 
