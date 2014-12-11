@@ -440,21 +440,19 @@
 
 | Alte Musik-Diplom | 12 |
 
-### 10. Gustav Mahler Konservatorium
+### 10. Richard Wagner Konservatorium des Herrn Mirza Kapetanovic
 
-| Hauptstudiengang | Studiendauer (in Semestern) |
+| Hauptstudiengang | Studiendauer (in Semester) |
 
-| Tonsatz | 8 |
+| Tonsatz und Komposition | 12 |
 
-| Komposition | 8 |
+| Dirigieren | 12 |
+
+| Sologesang | 12 |
 
 | Klavier | 12 |
 
-| Korrepetition | 8 |
-
 | Orgel | 12 |
-
-| Cembalo | 12 |
 
 | Akkordeon | 12 |
 
@@ -462,47 +460,31 @@
 
 | Viola | 12 |
 
-| Violinchello | 12 |
+| Violoncello | 12 |
 
 | Kontrabass | 12 |
 
 | Gitarre | 12 |
 
+| Querflöte | 12 |
+
+| Blockflöte | 12 |
+
 | Fagott | 12 |
+
+| Saxophon | 12 |
 
 | Klarinette | 12 |
 
-| Oboe | 12 |
-
-| Querflöte | 12 |
+| Trompete | 12 |
 
 | Horn | 12 |
 
 | Posaune | 12 |
 
-| Saxophon | 12 |
-
 | Tuba | 12 |
 
-| Trompete | 12 |
-
-| Blockflöte | 12 |
-
-| Schlagwerk | 8 |
-
-| Sologesang | 12 |
-
-| Lied und Oratorium | 8 |
-
-| Oper | 8 |
-
-| Schauspiel | 8 |
-
-| Jazz-Intrumental | 8 |
-
-| Jazz-Gesang | 8 |
-
-| Jazztheorie/Arrangement | 8 |
+| Instrumental- und Gesangspädagogik/IGP | 8 |
 
 ### 11. Vienna Music Institute des Herrn Mag. Ernst Ritsch
 
@@ -606,40 +588,6 @@
 
 | Improvisation | 8 |
 
-| lnstrumental(Gesangs)pädagogik - Improvisation | 8 |
+| lnstrumental(Gesangs)pädagogik Improvisation | 8 |
 
-### 15. Richard Wagner Konservatorium des Herrn Mirza Kapetanovic
-
-| Hauptstudiengang | Studiendauer (in Semestern) |
-
-| Tonsatz und Komposition | 12 |
-
-| Sologesang | 12 |
-
-| Klavier | 12 |
-
-| Orgel | 12 |
-
-| Akkordeon | 12 |
-
-| Violine | 12 |
-
-| Viola | 12 |
-
-| Violoncello | 12 |
-
-| Gitarre | 12 |
-
-| Querflöte | 12 |
-
-| Blockflöte | 12 |
-
-| Fagott | 12 |
-
-| Saxophon | 12 |
-
-| Klarinette | 12 |
-
-| Tuba | 12 |
-
-| Instrumental- und Gesangspädagogik/IGP | 8 |
+15. (Anm.: aufgehoben durch BGBl. II Nr. 338/2014)
