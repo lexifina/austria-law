@@ -6,6 +6,6 @@
 
 ## (ausgenommen Betriebliche Vorsorgekassen)
 
-## gemäß § 1 JKAB-V
+## gemäß § 1 JKABV
 
 (Anm.: Anlage A1 ist als PDF dokumentiert)
