@@ -196,7 +196,7 @@ Ferner können durch schulautonome Lehrplanbestimmungen weitere Freigegenstände
 
 - 1. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der Fassung der Bekanntmachung BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 
 - 2. Evangelischer Religionsunterricht
 
