@@ -262,6 +262,8 @@
 
 | Fenetyllin | 25,0 |
 
+| Gamma-Hydroxybuttersäure (GHB) | 200,0 |
+
 | Levamfetamin | 10,0 |
 
 | Levomethamphetamin | 10,0 |
