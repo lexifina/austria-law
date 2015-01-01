@@ -58,7 +58,7 @@
 
 | Ambroxolhydrochlorid | 1 |
 
-| Ameisensäure 26 % | 10 | 39 |
+| Ameisensäure 26 % | 10 | 47 |
 
 | Ameisensäure 98 % | 10 | 171 |
 
@@ -132,7 +132,7 @@
 
 | Ascorbinsäure | 1 | 8 |
 
-| Atropinsulfat | 0.1 | 229 |
+| Atropinsulfat | 0.1 | 299 |
 
 | Attichwurzel *) | 10 | 31 |
 
@@ -182,7 +182,7 @@
 
 | Benediktenkraut | 10 | 25 |
 
-| Bentonit | 10 | 205 |
+| Bentonit | 10 | 150 |
 
 | Benzaldehyd *) | 10 |
 
@@ -230,7 +230,7 @@
 
 | Betacarotin | 0,1 |
 
-| Betainhydrochlorid | 1 | 69 |
+| Betainhydrochlorid | 1 | 61 |
 
 | Betamethason-V 1,22 % Cordes (R) RK | 1 | 85 |
 
@@ -246,7 +246,7 @@
 
 | Bilsenkrautöl *) | 10 | 322 |
 
-| Bimsstein (pulv.) *) | 10 | 8 |
+| Bimsstein (pulv.) *) | 10 | 10 |
 
 | Biobase | 10 | 59 |
 
@@ -266,7 +266,7 @@
 
 | Bittere Tinktur | 10 | 42 |
 
-| Bitterfenchelöl | 1 | 80 |
+| Bitterfenchelöl | 1 | 93 |
 
 | Bitterkleeblätter | 10 | 55 |
 
@@ -284,7 +284,7 @@
 
 | Bitterorangenschale | 10 | 30 |
 
-| Bitterorangenschalenöl *) | 1 | 18 |
+| Bitterorangenschalenöl *) | 1 | 20 |
 
 | Bitterorangenschalentinktur | 10 | 37 |
 
@@ -434,7 +434,7 @@
 
 | Chinaextrakt | 1 |
 
-| Chinarinde | 10 | 44 |
+| Chinarinde | 10 | 50 |
 
 | Chinarinde (pulv.) | 10 | 43 |
 
@@ -510,7 +510,7 @@
 
 | Clobetasol 0,5 % Cordes (R) RK | 1 | 96 |
 
-| Clotrimazol | 0,1 | 18 |
+| Clotrimazol | 0,1 | 20 |
 
 | Clotrimazol 10 % Cordes (R) RK | 1 | 47 |
 
@@ -692,7 +692,7 @@
 
 | Erdbeerblätter *) | 10 | 32 |
 
-| Erdnussöl / Hydriertes | 10 | 49 |
+| Erdnussöl / Hydriertes | 10 | 54 |
 
 | Erdnussöl / Raffiniertes | 10 | 56 |
 
@@ -772,9 +772,9 @@
 
 | Excipial Liposalbe (R) | 10 | 32 |
 
-| Excipial U Hydrolotio (R) | 10 | 36 |
+| Excipial U Hydrolotio (R) | 10 | 40 |
 
-| Excipial U Lipolotio (R) | 10 | 36 |
+| Excipial U Lipolotio (R) | 10 | 40 |
 
 | Färberginsterkraut *) | 10 | 63 |
 
@@ -798,7 +798,7 @@
 
 | Fichtenharz *) | 10 | 127 |
 
-| Flohsamen | 10 | 30 |
+| Flohsamen | 10 | 33 |
 
 | Flohsamen / Indische | 10 | 37 |
 
@@ -810,7 +810,7 @@
 
 | Folsäure | 0,1 | 84 |
 
-| Formaldehyd-Lösung 35 % | 10 | 9 |
+| Formaldehyd-Lösung 35 % | 10 | 10 |
 
 | Formaldehyd-Seifenlösung | 100 |
 
@@ -884,7 +884,7 @@
 
 | Glycerolmonooleat | 10 |
 
-| Glycerolmonostearat 40-55 | 10 | 123 |
+| Glycerolmonostearat 40-55 | 10 | 139 |
 
 | Glyceroltrinitrat-Lösung | 1 |
 
@@ -960,7 +960,7 @@
 
 | Herzgespannkraut | 10 | 26 |
 
-| Heublumen *) | 100 | 167 |
+| Heublumen *) | 100 | 188 |
 
 | Hibiscusblüten | 10 | 28 |
 
@@ -980,7 +980,7 @@
 
 | Holunderbeeren | 10 | 53 |
 
-| Holunderblüten | 10 | 42 |
+| Holunderblüten | 10 | 47 |
 
 | Holundermus *) | 10 |
 
@@ -1032,7 +1032,7 @@
 
 | Inositol / myo-Inositol | 1 | 37 |
 
-| Iod | 1 | 78 |
+| Iod | 1 | 66 |
 
 | Iod-Iodatlösung | 10 | 574 |
 
@@ -1060,11 +1060,11 @@
 
 | Isoprenalinsulfat | 0,01 |
 
-| Isopropylmyristat | 10 | 75 |
+| Isopropylmyristat | 10 | 85 |
 
 | Johanniskraut | 10 | 21 |
 
-| Johanniskrautöl *) | 10 | 125 |
+| Johanniskrautöl *) | 10 | 111 |
 
 | Jojobawachs / Flüssiges *) | 10 | 198 |
 
@@ -1080,9 +1080,9 @@
 
 | Kaliumbromid | 10 | 177 |
 
-| Kaliumcarbonat | 10 | 35 |
+| Kaliumcarbonat | 10 | 44 |
 
-| Kaliumchlorid | 10 | 15 |
+| Kaliumchlorid | 10 | 17 |
 
 | Kaliumcitrat | 10 | 26 |
 
@@ -1110,7 +1110,7 @@
 
 | Kaliummonohydrogenphosphat | 10 | 186 |
 
-| Kaliumnatriumtartrat - Tetrahydrat | 10 | 69 |
+| Kaliumnatriumtartrat Tetrahydrat | 10 | 69 |
 
 | Kaliumnitrat | 10 | 82 |
 
@@ -1126,7 +1126,7 @@
 
 | Kaliumsulfat | 10 | 148 |
 
-| Kaliumsulfid | 100 | 1.289 |
+| Kaliumsulfid | 100 | 1.546 |
 
 | Kalk / Gebrannter *) | 100 |
 
@@ -1170,7 +1170,7 @@
 
 | Kiefernsprossen *) | 10 | 42 |
 
-| Kieselerde / Gereinigte *) | 10 | 25 |
+| Kieselerde / Gereinigte *) | 10 | 22 |
 
 | Kirschenstiele *) | 10 | 39 |
 
@@ -1196,7 +1196,7 @@
 
 | Kolombowurzel *) | 10 | 114 |
 
-| Kolophonium | 100 | 673 |
+| Kolophonium | 100 | 782 |
 
 | Kondurangorinde | 10 | 46 |
 
@@ -1412,7 +1412,7 @@
 
 | Menadion | 0,1 |
 
-| Menthol | 1 | 35 |
+| Menthol | 1 | 30 |
 
 | Menthol / Racemisches | 1 | 26 |
 
@@ -1442,7 +1442,7 @@
 
 | Methylatropiniumnitrat | 0,01 |
 
-| Methylcellulose | 10 | 273 |
+| Methylcellulose | 10 | 308 |
 
 | Methylenblau *) | 1 | 142 |
 
@@ -1494,7 +1494,7 @@
 
 | Natrium Hyaluronat 0,50% RK | 10 | 2.282 |
 
-| Natriumacetat-Trihydrat | 10 | 15 |
+| Natriumacetat-Trihydrat | 10 | 17 |
 
 | Natriumalginat | 10 |
 
@@ -1534,7 +1534,7 @@
 
 | Natriumhydroxid | 10 | 14 |
 
-| Natriumhydroxydlösung 30 % | 10 | 9 |
+| Natriumhydroxid-Lösung / Konzentrierte | 10 | 9 |
 
 | Natriumhydroxidlösung / Verdünnte | 100 | 58 |
 
@@ -1580,7 +1580,7 @@
 
 | Nicotinamid | 1 | 13 |
 
-| Nicotinsäure | 1 | 72 |
+| Nicotinsäure | 1 | 61 |
 
 | Nitrazepam | 0,1 |
 
@@ -1622,9 +1622,9 @@
 
 | Papaverinhydrochlorid | 0.1 | 22 |
 
-| Paprikaextrakt | 1 | 158 |
+| Paprikaextrakt | 1 | 176 |
 
-| Paracetamol | 1 | 9 |
+| Paracetamol | 1 | 10 |
 
 | Paradichlorbenzol *) | 10 |
 
@@ -1664,7 +1664,7 @@
 
 | Pfeffer / Schwarzer (pulv.) | 10 | 52 |
 
-| Pfeffer / Weißer *) | 10 | 59 |
+| Pfeffer / Weißer *) | 10 | 65 |
 
 | Pfefferminzblätter | 10 | 40 |
 
@@ -1686,13 +1686,13 @@
 
 | Pheniraminmaleat | 1 |
 
-| Phenobarbital | 1 | 154 |
+| Phenobarbital | 1 | 188 |
 
-| Phenobarbital-Natrium | 1 | 284 |
+| Phenobarbital-Natrium | 1 | 343 |
 
 | Phenol | 10 | 238 |
 
-| Phenol / Verflüssigtes | 10 | 726 |
+| Phenol / Verflüssigtes | 10 | 899 |
 
 | Phenolphthalein | 1 | 32 |
 
@@ -1720,7 +1720,7 @@
 
 | Pholcodin | 0,01 |
 
-| Phosphorsäure 10 % | 10 | 6 |
+| Phosphorsäure 10 % | 10 | 7 |
 
 | Phosphorsäure 85 % | 10 | 31 |
 
@@ -1748,17 +1748,17 @@
 
 | Polysorbat 60 | 1 | 16 |
 
-| Polysorbat 80 | 1 | 8 |
+| Polysorbat 80 | 1 | 9 |
 
 | Polyvinylalkohol / Poly(vinylalkohol) | 1 |
 
 | Povidon-Iod | 1 | 64 |
 
-| Prasteron *) | 0,1 | 164 |
+| Prasteron *) | 0,1 | 184 |
 
 | Prednisolon | 0,1 | 140 |
 
-| Prednison | 0,1 |
+| Prednison | 0,1 | 211 |
 
 | Preiselbeerblatt | 10 | 63 |
 
@@ -1824,7 +1824,7 @@
 
 | Rhabarbertinktur / Wässerige *) | 10 | 28 |
 
-| Rhabarberwurzel | 10 | 33 |
+| Rhabarberwurzel | 10 | 38 |
 
 | Rhabarberwurzel (pulv.) | 10 | 60 |
 
@@ -1882,13 +1882,13 @@
 
 | Salbeifluidextrakt *) | 10 | 379 |
 
-| Salbeiöl *) | 1 | 102 |
+| Salbeiöl *) | 1 | 134 |
 
 | Salbeitinktur | 10 | 35 |
 
 | Salicylamid | 10 | 716 |
 
-| Salicylsäure | 10 | 76 |
+| Salicylsäure | 10 | 64 |
 
 | Salicylsäure-Kollodium | 10 | 123 |
 
@@ -2042,7 +2042,7 @@
 
 | Sternanis | 10 | 48 |
 
-| Sternanisöl | 1 | 43 |
+| Sternanisöl | 1 | 50 |
 
 | Stiefmütterchen mit Blüten / Wildes | 10 | 27 |
 
@@ -2080,7 +2080,7 @@
 
 | Sulfosalicylsäure *) | 1 | 54 |
 
-| Sumpfporstkraut *) | 10 | 38 |
+| Sumpfporstkraut *) | 10 | 74 |
 
 | Süßholzsaft (in Stäbchen) *) | 10 | 68 |
 
@@ -2152,7 +2152,7 @@
 
 | Thiaminchloridhydrochlorid | 1 | 31 |
 
-| Thymian | 10 | 24 |
+| Thymian | 10 | 27 |
 
 | Thymianfluidextrakt | 10 | 61 |
 
@@ -2160,7 +2160,7 @@
 
 | Thymiansirup | 10 | 26 |
 
-| Thymol | 1 | 47 |
+| Thymol | 1 | 57 |
 
 | Titandioxid | 10 | 144 |
 
@@ -2184,13 +2184,13 @@
 
 | Traubenkraut / Mexikanisches *) | 10 | 14 |
 
-| Triamcinolonacetonid | 0,01 |
+| Triamcinolonacetonid | 0,01 | 30 |
 
 | Tricalciumphosphat | 10 | 48 |
 
 | Trichloressigsäure | 1 | 66 |
 
-| Triglyceride / Mittelkettige | 10 | 89 |
+| Triglyceride / Mittelkettige | 10 | 106 |
 
 | Trimipraminmaleat | 0,1 |
 
@@ -2256,13 +2256,13 @@
 
 | Wacholderöl | 1 | 127 |
 
-| Wacholderöl / äußerlicher Gebrauch *) | 10 | 156 |
+| Wacholderöl / äußerlicher Gebrauch *) | 10 | 191 |
 
 | Wachs / Flüssiges | 10 | 159 |
 
-| Wachs / Gebleichtes | 10 | 72 |
+| Wachs / Gebleichtes | 10 | 86 |
 
-| Wachs / Gelbes | 10 | 56 |
+| Wachs / Gelbes | 10 | 64 |
 
 | Waldmeisterkraut | 10 | 60 |
 
@@ -2308,7 +2308,7 @@
 
 | Weizenkleie *) | 100 | 126 |
 
-| Weizenstärke | 10 | 46 |
+| Weizenstärke | 10 | 51 |
 
 | Wermutkraut | 10 | 26 |
 
@@ -2338,13 +2338,13 @@
 
 | Wollwachs / Wasserhaltiges | 10 | 71 |
 
-| Wollwachsalkohole | 10 | 260 |
+| Wollwachsalkohole | 10 | 291 |
 
 | Wollwachsalkoholsalbe | 10 | 44 |
 
 | Wollwachsalkoholsalbe / Wasserhaltige | 10 | 34 |
 
-| Xylol | 10 | 24 |
+| Xylol | 10 | 27 |
 
 | Yohimbinhydrochlorid | 0,1 | 211 |
 
@@ -2372,7 +2372,7 @@
 
 | Zinkstearat | 10 | 165 |
 
-| Zinksulfat-Heptahydrat | 10 | 126 |
+| Zinksulfat-Heptahydrat | 10 | 143 |
 
 | Zinkundecylenat | 1 | 54 |
 
