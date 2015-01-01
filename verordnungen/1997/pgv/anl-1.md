@@ -76,8 +76,6 @@
 
 | Flurazepam | 12,0 |
 
-| GHB | 200,0 |
-
 | Halazepam | 40,0 |
 
 | Haloxazolam | 3,0 |
