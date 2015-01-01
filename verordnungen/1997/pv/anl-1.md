@@ -1,6 +1,6 @@
 ### Anlage 1
 
-1.Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+### 1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 
 Amobarbital
 
@@ -20,7 +20,7 @@ die Salze der unter 1. angeführten Stoffe, falls das Bestehen solcher Salze mö
 
 * Verschreibung nur auf Suchtgiftrezept (§ 10 Abs. 3)
 
-2.Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
+### 2. Stoffe und Zubereitungen des Anhanges IV des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
 
 Allobarbital
 
@@ -75,8 +75,6 @@ Fenproporex
 Fludiazepam
 
 Flurazepam
-
-GHB
 
 Halazepam
 
