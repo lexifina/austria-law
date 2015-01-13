@@ -1,6 +1,6 @@
 ### Anhang 1
 
-### Anzeigepflichtige Seuchen und dafür empfänglichen Arten
+## Anzeigepflichtige Seuchen und dafür empfängliche Arten
 
 | 1. Exotische Seuchen |
 
@@ -24,7 +24,7 @@
 
 | Koi-Herpes-Viruserkrankung | Karpfen (Cyprinus carpio) |
 
-| Infektiöse Anämie der Lachse | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar) und Forelle (Salmo trutta) |
+| Infektiöse Anämie der Lachse (ISA): Infektion mit Genotyp HPR-deletiert der Art Isavirus (ISAV) | Regenbogenforelle (Oncorhynchus mykiss), Atlantischer Lachs (Salmo salar) und Forelle (Salmo trutta) |
 
 | WEICHTIERE | Infektion mit Marteilia refringens | Australische Flachauster (Crassostrea angasi), Chilenische Flachauster (Crassostrea chilensis), Europäische Auster (Ostrea edulis), Argentinische Auster (Ostrea puelchana), Miesmuschel (Mytilus edulis) und Mittelmeer-Miesmuschel (M. galloprovincialis) |
 
