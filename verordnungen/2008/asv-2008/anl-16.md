@@ -1,8 +1,8 @@
 ### Anhang XVI
 
-## Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
+### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
 
-### (Stand: 11. April 2014)
+### (Stand: 12. Dezember 2014)
 
 ### Vorbemerkung
 
@@ -24,27 +24,39 @@ Safety rules for the construction and installation of lifts – Part 1: Electric
 
 Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 1: Ascenseurs électriques
 
-(harmonisiert 2010/C 52/04 – 2010-03-02)
+(harmonisiert 2010/C 52/04 – 2010-03-02, Harmonisierung aufgehoben 2017-08-31)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 im Hinblick auf Notrufsysteme; die Norm EN 81-1 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
 
 ### EN 81-2:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 + A3:2009-12 (= ÖNORM EN 81-2:2010-08-15)
 
-### Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
 
-### Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts
+Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts
 
-### Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques
+Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques
 
-### (harmonisiert 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010-03-02)
+(harmonisiert 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010-03-02, Harmonisierung aufgehoben 2017-08-31)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
+
+### EN 81-20:2014-08 (= ÖNORM EN 81-20:2015-01-01)
+
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüge für den Personen- und Gütertransport – Teil 20: Personen- und Lastenaufzüge
+
+(harmonisiert 2014/C 445/01 – 2014-12-12)
 
 ### EN 81-21:2009-09 + A1:2012-08 (= ÖNORM EN (81-21:2014-01-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen — Aufzüge für den Personen- und Gütertransport — Teil 21: Neue Personen- und Lastenaufzüge in bestehenden Gebäuden
 
 (harmonisiert 2012/C 334/04 – 2012-10-31)
+
+### EN 81-22:2014-05 (= ÖNORM EN 81-22:2014-12-01)
+
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüge für den Personen- und Gütertransport – Teil 22: Elektrisch betriebene Aufzüge mit geneigter Fahrbahn
+
+(harmonisiert 2014/C 445/01 – 2014-12-12)
 
 ### EN 81-28:2003-08 (= ÖNORM EN 81-28:2003-11-01)
 
@@ -57,6 +69,12 @@ Règles de sécurité pour la construction et l’installation des élévateurs 
 (harmonisiert 2004/C 36/02 – 2004-02-10)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 und von EN 81-2 im Hinblick auf Notrufsysteme; die Normen EN 81-1 und EN 81-2 werden deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
+
+### EN 81-50:2014-08 (= ÖNORM EN 81-50:2015-01-01)
+
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Prüfungen – Teil 50: Konstruktionsregeln, Berechnungen und Prüfungen von Aufzugskomponenten
+
+(harmonisiert 2014/C 445/01 – 2014-12-12)
 
 ### EN 81-58:2003-07 (= ÖNORM EN 81-58:2003-11-01)
 
