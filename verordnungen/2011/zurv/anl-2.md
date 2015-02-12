@@ -2,384 +2,380 @@
 
 ### Zu §§ 3, 4, 7 und 12
 
-## Verzeichnis der Sektoren, von denen angenommen wird, dass sie einem Risiko der Verlagerung von Kohlenstoffdioxid-Emissionen ausgesetzt sind
+## Verzeichnis der Sektoren, von denen angenommen wird, dass sie im Zeitraum 2015-2019 einem Risiko der Verlagerung von Kohlenstoffdioxid-Emissionen ausgesetzt sind
 
-Die im Folgenden angeführten NACE- und PRODCOM-Codes beruhen auf ÖNACE 2003 und PRODCOM 2007.
+Die im Folgenden angeführten NACE- und PRODCOM-Codes beruhen auf ÖNACE 2008, CPA2008 und PRODCOM 2011.
+
+Die Kriterien, aufgrund derer angenommen wird, dass ein Sektor einem erheblichen Risiko der Verlagerung von CO2-Emissionen ausgesetzt ist, sind die Folgenden:
+
+A: in Artikel 10a Absatz 15 der Richtlinie 2003/87/EG genanntes Kriterium
+
+B: in Artikel 10a Absatz 16 Buchstabe a der Richtlinie 2003/87/EG genanntes Kriterium
+
+C: in Artikel 10a Absatz 16 Buchstabe b der Richtlinie 2003/87/EG genanntes Kriterium
 
 - 1. Vierstellige NACE-Ebene
 
-  - a. Auf der Grundlage der quantitativen Kriterien von Artikel 10a Abs. 15 und 16 der Richtlinie 2003/87/EG:
+| NACE-Code | Beschreibung | Erfüllte Kriterien |
 
-| NACE-Code | Beschreibung |
+| 0510 | Steinkohlenbergbau | C |
 
-| 1010 | Steinkohlenbergbau und -brikettherstellung |
+| 0610 | Gewinnung von Erdöl | C |
 
-| 1430 | Gewinnung von Mineralien für die Herstellung von chemischen Erzeugnissen |
+| 0620 | Gewinnung von Erdgas | C |
 
-| 1597 | Herstellung von Malz |
+| 0710 | Eisenerzbergbau | C |
 
-| 1711 | Baumwollaufbereitung und -spinnerei |
+| 0729 | Sonstiger NE-Metallerzbergbau | C |
 
-| 1810 | Herstellung von Lederbekleidung |
+| 0891 | Bergbau auf chemische und Düngemittelminerale | C |
 
-| 2310 | Kokerei |
+| 0893 | Gewinnung von Salz | A |
 
-| 2413 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien |
+| 0899 | Gewinnung von Steinen und Erden a. n. g. | A, C |
 
-| 2414 | Herstellung von sonstigen organischen Grundstoffen und Chemikalien |
+| 1020 | Fischverarbeitung | C |
 
-| 2415 | Herstellung von Düngemitteln und Stickstoffverbindungen |
+| 1041 | Herstellung von Ölen und Fetten (ohne Margarine und ähnliche Nahrungsfette) | C |
 
-| 2417 | Herstellung von synthetischem Kautschuk in Primärformen |
+| 1062 | Herstellung von Stärke und Stärkeerzeugnissen | A |
 
-| 2710 | Erzeugung von Roheisen, Stahl und Ferrolegierungen |
+| 1081 | Herstellung von Zucker | A |
 
-| 2731 | Herstellung von Blankstahl |
+| 1086 | Herstellung von homogenisierten und diätetischen Nahrungsmitteln | C |
 
-| 2742 | Erzeugung und erste Bearbeitung von Aluminium |
+| 1101 | Herstellung von Spirituosen | C |
 
-| 2744 | Erzeugung und erste Bearbeitung von Kupfer |
+| 1102 | Herstellung von Traubenwein | C |
 
-| 2745 | Erzeugung und erste Bearbeitung von sonstigen Nichteisen-Metallen |
+| 1104 | Herstellung von Wermutwein und sonstigen aromatisierten Weinen | A |
 
-| 2931 | Herstellung von land- und forstwirtschaftlichen Zugmaschinen |
+| 1310 | Spinnstoffaufbereitung und Spinnerei | C |
 
-  - b. Auf der Grundlage der quantitativen Kriterien von Artikel 10a Abs. 15 der Richtlinie 2003/87/EG
+| 1320 | Weberei | C |
 
-| NACE-Code | Beschreibung |
+| 1391 | Herstellung von gewirktem und gestricktem Stoff | C |
 
-| 1440 | Gewinnung von Salz |
+| 1392 | Herstellung von konfektionierten Textilwaren (ohne Bekleidung) | C |
 
-| 1562 | Herstellung von Stärke und Stärkeerzeugnissen |
+| 1393 | Herstellung von Teppichen | C |
 
-| 1583 | Herstellung von Zucker |
+| 1394 | Herstellung von Seilerwaren | C |
 
-| 1595 | Herstellung von Wermutwein und sonstigen aromatisierten Weinen |
+| 1395 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) | C |
 
-| 1592 | Herstellung von Alkohol |
+| 1396 | Herstellung von technischen Textilien | C |
 
-| 2112 | Herstellung von Papier, Karton und Pappe |
+| 1399 | Herstellung von sonstigen Textilwaren a. n. g. | C |
 
-| 2320 | Mineralölverarbeitung |
+| 1411 | Herstellung von Lederbekleidung | C |
 
-| 2611 | Herstellung von Flachglas |
+| 1412 | Herstellung von Arbeits- und Berufsbekleidung | C |
 
-| 2613 | Herstellung von Hohlglas |
+| 1413 | Herstellung von sonstiger Oberbekleidung | C |
 
-| 2614 | Herstellung von Glasfasern und Waren daraus |
+| 1414 | Herstellung von Wäsche | C |
 
-| 2630 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
+| 1419 | Herstellung von sonstiger Bekleidung und Bekleidungszubehör a. n. g. | C |
 
-| 2721 | Herstellung von Rohren aus Gusseisen |
+| 1420 | Herstellung von Pelzwaren | C |
 
-| 2743 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn |
+| 1431 | Herstellung von Strumpfwaren | C |
 
-  - c. Auf der Grundlage der quantitativen Kriterien von Artikel 10a Abs. 16 lit. a der Richtlinie 2003/87/EG
+| 1439 | Herstellung von sonstiger Bekleidung aus gewirktem und gestricktem Stoff | C |
 
-| NACE-Code | Beschreibung |
+| 1511 | Herstellung von Leder und Lederfaserstoff; Zurichtung und Färben von Fellen | C |
 
-| 2651 | Herstellung von Zement |
+| 1512 | Lederverarbeitung (ohne Herstellung von Lederbekleidung) | C |
 
-| 2652 | Herstellung von Kalk |
+| 1520 | Herstellung von Schuhen | C |
 
-  - d. Auf der Grundlage der quantitativen Kriterien von Artikel 10a Abs. 16 lit. b der Richtlinie 2003/87/EG
+| 1622 | Herstellung von Parketttafeln | C |
 
-| NACE-Code | Beschreibung |
+| 1629 | Herstellung von Holzwaren a. n. g, Kork-, Flecht- und Korbwaren (ohne Möbel) | C |
 
-| 1110 | Gewinnung von Erdöl und Erdgas |
+| 1711 | Herstellung von Holz- und Zellstoff | A, C |
 
-| 1310 | Eisenerzbergbau |
+| 1712 | Herstellung von Papier, Karton und Pappe | A |
 
-| 1320 | NE-Metallerzbergbau (ohne Bergbau auf Uran- und Thoriumerze) |
+| 1724 | Herstellung von Tapeten | C |
 
-| 1411 | Gewinnung von Naturwerksteinen und Natursteinen a. n. g. |
+| 1910 | Kokerei | A, C |
 
-| 1422 | Gewinnung von Ton und Kaolin |
+| 1920 | Mineralölverarbeitung | A |
 
-| 1450 | Gewinnung von Steinen und Erden a. n. g., sonstiger Bergbau |
+| 2012 | Herstellung von Farbstoffen und Pigmenten | C |
 
-| 1520 | Fischverarbeitung |
+| 2013 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien | A, C |
 
-| 1541 | Herstellung von rohen Ölen und Fetten |
+| 2014 | Herstellung von sonstigen organischen Grundstoffen und Chemikalien | A, C |
 
-| 1591 | Herstellung von Spirituosen |
+| 2015 | Herstellung von Düngemitteln und Stickstoffverbindungen | A, B |
 
-| 1593 | Herstellung von Traubenwein |
+| 2016 | Herstellung von Kunststoffen in Primärformen | C |
 
-| 1712 | Wollaufbereitung und Streichgarnspinnerei |
+| 2017 | Herstellung von synthetischem Kautschuk in Primärformen | C |
 
-| 1713 | Wollaufbereitung und Kammgarnspinnerei |
+| 2020 | Herstellung von Schädlingsbekämpfungs-, Pflanzenschutz- und Desinfektionsmitteln | C |
 
-| 1714 | Flachsaufbereitung und -spinnerei |
+| 2042 | Herstellung von Körperpflegemitteln und Duftstoffen | C |
 
-| 1715 | Zwirnen und Texturieren von Filamentgarnen, Seidenaufbereitung und -spinnerei |
+| 2053 | Herstellung von etherischen Ölen | C |
 
-| 1716 | Herstellung von Nähgarn |
+| 2059 | Herstellung von sonstigen chemischen Erzeugnissen a. n. g. | C |
 
-| 1717 | Sonstige Spinnstoffaufbereitung und Spinnerei |
+| 2060 | Herstellung von Chemiefasern | C |
 
-| 1721 | Baumwollweberei |
+| 2110 | Herstellung von pharmazeutischen Grundstoffen | C |
 
-| 1722 | Streichgarnweberei |
+| 2120 | Herstellung von pharmazeutischen Spezialitäten und sonstigen pharmazeutischen Erzeugnissen | C |
 
-| 1723 | Kammgarnweberei |
+| 2211 | Herstellung und Runderneuerung von Bereifungen | C |
 
-| 1724 | Seiden- und Filamentgarnweberei |
+| 2219 | Herstellung von sonstigen Gummiwaren | C |
 
-| 1725 | Sonstige Weberei |
+| 2311 | Herstellung von Flachglas | A |
 
-| 1740 | Herstellung von konfektionierten Textilwaren (ohne Bekleidung) |
+| 2313 | Herstellung von Hohlglas | A |
 
-| 1751 | Herstellung von Teppichen |
+| 2314 | Herstellung von Glasfasern und Waren daraus | A / C 1 |
 
-| 1752 | Herstellung von Seilerwaren |
+| 2319 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren | C |
 
-| 1753 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) |
+| 2320 | Herstellung von feuerfesten keramischen Werkstoffen und Waren | C |
 
-| 1754 | Herstellung von sonstigen Textilwaren a. n. g. |
+| 2331 | Herstellung von keramischen Wand- und Bodenfliesen und platten | A, C |
 
-| 1760 | Herstellung von gewirktem und gestricktem Stoff |
+| 2341 | Herstellung von keramischen Haushaltswaren und Ziergegenständen | C |
 
-| 1771 | Herstellung von Strumpfwaren |
+| 2342 | Herstellung von Sanitärkeramik | C |
 
-| 1772 | Herstellung von Pullovern, Strickjacken u. ä. Waren |
+| 2343 | Herstellung von Isolatoren und Isolierteilen aus Keramik | C |
 
-| 1821 | Herstellung von Arbeits- und Berufsbekleidung |
+| 2344 | Herstellung von keramischen Erzeugnissen für sonstige technische Zwecke | C |
 
-| 1822 | Herstellung von sonstiger Oberbekleidung |
+| 2349 | Herstellung von sonstigen keramischen Erzeugnissen | C |
 
-| 1823 | Herstellung von Wäsche |
+| 2351 | Herstellung von Zement | B |
 
-| 1824 | Herstellung von sonstiger Bekleidung und Bekleidungszubehör |
+| 2352 | Herstellung von Kalk und gebranntem Gips | B |
 
-| 1830 | Zurichtung und Färben von Fellen, Herstellung von Pelzwaren |
+| 2370 | Be- und Verarbeitung von Naturwerksteinen und Natursteinen a. n. g. | C |
 
-| 1910 | Herstellung von Leder und Lederfaserstoff |
+| 2391 | Herstellung von Schleifkörpern und Schleifmitteln auf Unterlage | C |
 
-| 1920 | Herstellung von Reiseartikeln, Leder- und Sattlerwaren (ohne Herstellung von Lederbekleidung und Schuhen) |
+| 2410 | Erzeugung von Roheisen, Stahl und Ferrolegierungen | A |
 
-| 1930 | Herstellung von Schuhen |
+| 2420 | Herstellung von Stahlrohren, Rohrform-, Rohrverschluss- und Rohrverbindungsstücken aus Stahl | C |
 
-| 2010 | Säge-, Hobel- und Holzimprägnierwerke |
+| 2431 | Herstellung von Blankstahl | C |
 
-| 2052 | Herstellung von Kork-, Flecht- und Korbwaren (ohne Herstellung von Möbeln) |
+| 2441 | Erzeugung und erste Bearbeitung von Edelmetallen | C |
 
-| 2111 | Herstellung von Holz- und Zellstoff |
+| 2442 | Erzeugung und erste Bearbeitung von Aluminium | A, C |
 
-| 2124 | Herstellung von Tapeten |
+| 2443 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn | A |
 
-| 2215 | Sonstiges Verlagswesen |
+| 2444 | Erzeugung und erste Bearbeitung von Kupfer | C |
 
-| 2330 | Herstellung und Verarbeitung von Spalt- und Brutstoffen |
+| 2445 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen | C |
 
-| 2412 | Herstellung von Farbstoffen und Pigmenten |
+| 2446 | Aufbereitung von Kernbrennstoffen | A, C |
 
-| 2420 | Herstellung von Schädlingsbekämpfungs-, Pflanzenschutz- und Desinfektionsmitteln |
+| 2540 | Herstellung von Waffen und Munition | C |
 
-| 2441 | Herstellung von pharmazeutischen Grundstoffen |
+| 2571 | Herstellung von Schneidwaren und Bestecken aus unedlen Metallen | C |
 
-| 2442 | Herstellung von pharmazeutischen Spezialitäten und sonstigen pharmazeutischen Erzeugnissen |
+| 2572 | Herstellung von Schlössern und Beschlägen aus unedlen Metallen | C |
 
-| 2452 | Herstellung von Duftstoffen und Körperpflegemitteln |
+| 2573 | Herstellung von Werkzeugen | C |
 
-| 2463 | Herstellung von etherischen Ölen |
+| 2594 | Herstellung von Schrauben und Nieten | C |
 
-| 2464 | Herstellung von fotochemischen Erzeugnissen |
+| 2599 | Herstellung von sonstigen Metallwaren a. n. g. | C |
 
-| 2465 | Herstellung von unbespielten Ton-, Bild- und Datenträgern |
+| 2611 | Herstellung von elektronischen Bauelementen | C |
 
-| 2466 | Herstellung von sonstigen chemischen Erzeugnissen a. n. g. |
+| 2612 | Herstellung von bestückten Leiterplatten | C |
 
-| 2470 | Herstellung von Chemiefasern |
+| 2620 | Herstellung von Datenverarbeitungsgeräten und peripheren Geräten | C |
 
-| 2511 | Herstellung von Bereifungen |
+| 2630 | Herstellung von Geräten und Einrichtungen der Telekommunikationstechnik | C |
 
-| 2615 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
+| 2640 | Herstellung von Geräten der Unterhaltungselektronik | C |
 
-| 2621 | Herstellung von keramischen Haushaltswaren und Ziergegenständen |
+| 2651 | Herstellung von Mess-, Kontroll-, Navigations- u. ä. Instrumenten und Vorrichtungen | C |
 
-| 2622 | Herstellung von Sanitärkeramik |
+| 2652 | Herstellung von Uhren | C |
 
-| 2623 | Herstellung von keramischen Isolatoren und Isolierteilen |
+| 2660 | Herstellung von Bestrahlungs- und Elektrotherapiegeräten und elektromedizinischen Geräten | C |
 
-| 2624 | Herstellung von keramischen Erzeugnissen für sonstige technische Zwecke |
+| 2670 | Herstellung von optischen und fotografischen Instrumenten und Geräten | C |
 
-| 2625 | Herstellung von keramischen Erzeugnissen a. n. g. |
+| 2680 | Herstellung von magnetischen und optischen Datenträgern | C |
 
-| 2626 | Herstellung von feuerfesten keramischen Werkstoffen und Waren |
+| 2711 | Herstellung von Elektromotoren, Generatoren und Transformatoren | C |
 
-| 2681 | Herstellung von Mühl-, Mahl-, Schleif-, Wetz- und Poliersteinen, sowie Schleifstoffen |
+| 2712 | Herstellung von Elektrizitätsverteilungs- und schalteinrichtungen | C |
 
-| 2722 | Herstellung von Rohren aus Stahl |
+| 2720 | Herstellung von Batterien und Akkumulatoren | C |
 
-| 2741 | Erzeugung und erste Bearbeitung von Edelmetallen |
+| 2731 | Herstellung von Glasfaserkabeln | C |
 
-| 2861 | Herstellung von Schneidwaren und Bestecken aus unedlen Metallen |
+| 2732 | Herstellung von sonstigen elektronischen und elektrischen Drähten und Kabeln | C |
 
-| 2862 | Herstellung von Werkzeugen |
+| 2733 | Herstellung von elektrischem Installationsmaterial | C |
 
-| 2874 | Herstellung von Schrauben, Nieten, Ketten und Federn |
+| 2740 | Herstellung von elektrischen Lampen und Leuchten | C |
 
-| 2875 | Herstellung von sonstigen Metallwaren a. n. g. |
+| 2751 | Herstellung von elektrischen Haushaltsgeräten | C |
 
-| 2911 | Herstellung von Verbrennungsmotoren und Turbinen (ohne Motoren für Luft- und Straßenfahrzeuge) |
+| 2752 | Herstellung von nichtelektrischen Haushaltsgeräten | C |
 
-| 2912 | Herstellung von Pumpen und Kompressoren |
+| 2790 | Herstellung von sonstigen elektrischen Ausrüstungen und Geräten a. n. g. | C |
 
-| 2913 | Herstellung von Armaturen |
+| 2811 | Herstellung von Verbrennungsmotoren und Turbinen (ohne Motoren für Luft- und Straßenfahrzeuge) | C |
 
-| 2914 | Herstellung von Lagern, Getrieben, Zahnrädern und Antriebselementen |
+| 2812 | Herstellung von hydraulischen und pneumatischen Komponenten und Systemen | C |
 
-| 2921 | Herstellung von Öfen und Brennern |
+| 2813 | Herstellung von Pumpen und Kompressoren a. n. g. | C |
 
-| 2923 | Herstellung von kälte- und lufttechnischen Erzeugnissen, nicht für den Haushalt |
+| 2814 | Herstellung von Armaturen a. n. g | C |
 
-| 2924 | Herstellung von sonstigen nicht wirtschaftszweigspezifischen Maschinen a. n. g. |
+| 2815 | Herstellung von Lagern, Getrieben, Zahnrädern und Antriebselementen | C |
 
-| 2932 | Herstellung von sonstigen land- und forstwirtschaftlichen Maschinen |
+| 2821 | Herstellung von Öfen und Brennern | C |
 
-| 2941 | Herstellung von handgeführten Werkzeugen mit Motorantrieb |
+| 2822 | Herstellung von Hebezeugen und Fördermitteln | C |
 
-| 2942 | Herstellung von sonstigen Werkzeugmaschinen für die Metallbearbeitung |
+| 2823 | Herstellung von Büromaschinen (ohne Datenverarbeitungsgeräte und periphere Geräte) | C |
 
-| 2943 | Herstellung von Werkzeugmaschinen a. n. g. |
+| 2824 | Herstellung von handgeführten Werkzeugen mit Motorantrieb | C |
 
-| 2951 | Herstellung von Maschinen für die Metallerzeugung, von Walzwerkseinrichtungen und Gießmaschinen |
+| 2825 | Herstellung von kälte- und lufttechnischen Erzeugnissen, nicht für den Haushalt | C |
 
-| 2952 | Herstellung von Bergwerks-, Bau- und Baustoffmaschinen |
+| 2829 | Herstellung von sonstigen nicht wirtschaftszweigspezifischen Maschinen a. n. g. | C |
 
-| 2953 | Herstellung von Maschinen für die Nahrungs- und Genussmittelerzeugung und die Tabakverarbeitung |
+| 2830 | Herstellung von land- und forstwirtschaftlichen Maschinen | C |
 
-| 2954 | Herstellung von Maschinen für die Textil- und Bekleidungsherstellung und die Lederverarbeitung |
+| 2841 | Herstellung von Werkzeugmaschinen für die Metallbearbeitung | C |
 
-| 2955 | Herstellung von Maschinen für die Papiererzeugung und -verarbeitung |
+| 2849 | Herstellung von sonstigen Werkzeugmaschinen | C |
 
-| 2956 | Herstellung von Maschinen für sonstige bestimmte Wirtschaftszweige a. n. g. |
+| 2891 | Herstellung von Maschinen für die Metallerzeugung, von Walzwerkseinrichtungen und Gießmaschinen | C |
 
-| 2960 | Herstellung von Waffen und Munition |
+| 2892 | Herstellung von Bergwerks-, Bau- und Baustoffmaschinen | C |
 
-| 2971 | Herstellung von elektrischen Haushaltsgeräten |
+| 2893 | Herstellung von Maschinen für die Nahrungs- und Genussmittelerzeugung und die Tabakverarbeitung | C |
 
-| 3001 | Herstellung von Büromaschinen |
+| 2894 | Herstellung von Maschinen für die Textil- und Bekleidungsherstellung und die Lederverarbeitung | C |
 
-| 3002 | Herstellung von Datenverarbeitungsgeräten und -einrichtungen |
+| 2895 | Herstellung von Maschinen für die Papiererzeugung und verarbeitung | C |
 
-| 3110 | Herstellung von Elektromotoren, Generatoren und Transformatoren |
+| 2896 | Herstellung von Maschinen für die Verarbeitung von Kunststoffen und Kautschuk | C |
 
-| 3120 | Herstellung von Elektrizitätsverteilungs- und -schalteinrichtungen |
+| 2899 | Herstellung von Maschinen für sonstige bestimmte Wirtschaftszweige a. n. g. | C |
 
-| 3130 | Herstellung von isolierten Elektrokabeln, -leitungen und -drähten |
+| 2910 | Herstellung von Kraftwagen und Kraftwagenmotoren | C |
 
-| 3140 | Herstellung von Akkumulatoren und Batterien |
+| 2931 | Herstellung elektrischer und elektronischer Ausrüstungsgegenstände für Kraftwagen | C |
 
-| 3150 | Herstellung von elektrischen Lampen und Leuchten |
+| 3011 | Schiffbau (ohne Boots- und Yachtbau) | C |
 
-| 3162 | Herstellung von sonstigen elektrischen Ausrüstungen a. n. g. |
+| 3012 | Boots- und Yachtbau | C |
 
-| 3210 | Herstellung von elektronischen Bauelementen |
+| 3030 | Luft- und Raumfahrzeugbau | C |
 
-| 3220 | Herstellung von nachrichtentechnischen Geräten und Einrichtungen |
+| 3091 | Herstellung von Krafträdern | C |
 
-| 3230 | Herstellung von Rundfunkgeräten sowie phono- und videotechnischen Geräten |
+| 3092 | Herstellung von Fahrrädern sowie von Behindertenfahrzeugen | C |
 
-| 3310 | Herstellung von medizinischen Geräten und orthopädischen Erzeugnissen |
+| 3099 | Herstellung von sonstigen Fahrzeugen a. n. g. | C |
 
-| 3320 | Herstellung von Mess-, Kontroll-, Navigations- u. ä. Instrumenten und Vorrichtungen |
+| 3109 | Herstellung von sonstigen Möbeln | C |
 
-| 3340 | Herstellung von optischen und fotografischen Geräten |
+| 3211 | Herstellung von Münzen | C |
 
-| 3350 | Herstellung von Uhren |
+| 3212 | Herstellung von Schmuck, Gold- und Silberschmiedewaren (ohne Fantasieschmuck) | C |
 
-| 3511 | Schiffbau (ohne Boots- und Yachtbau) |
+| 3213 | Herstellung von Fantasieschmuck | C |
 
-| 3512 | Boots- und Yachtbau |
+| 3220 | Herstellung von Musikinstrumenten | C |
 
-| 3530 | Luft- und Raumfahrzeugbau |
+| 3230 | Herstellung von Sportgeräten | C |
 
-| 3541 | Herstellung von Krafträdern |
+| 3240 | Herstellung von Spielwaren | C |
 
-| 3542 | Herstellung von Fahrrädern |
+| 3250 | Herstellung von medizinischen und zahnmedizinischen Apparaten und Materialien | C |
 
-| 3543 | Herstellung von Behindertenfahrzeugen |
+| 3291 | Herstellung von Besen und Bürsten | C |
 
-| 3550 | Herstellung von sonstigen Fahrzeugen a. n. g. |
+| 3299 | Herstellung von sonstigen Erzeugnissen a. n. g. | C |
 
-| 3621 | Herstellung von Münzen |
+______________________________
 
-| 3622 | Herstellung von Schmuck, Gold- und Silberschmiedewaren (ohne Phantasieschmuck) |
-
-| 3630 | Herstellung von Musikinstrumenten |
-
-| 3640 | Herstellung von Sportgeräten |
-
-| 3650 | Herstellung von Spielwaren |
-
-| 3661 | Herstellung von Phantasieschmuck |
-
-| 3662 | Herstellung von Besen und Bürsten |
-
-| 3663 | Herstellung von sonstigen Erzeugnissen a. n. g. |
+Der Sektor „Herstellung von Glasfasern und Waren daraus“ wird durch zwei CPA-Codes beschrieben. „231411 Glasstapelfasern, Glasseidenstränge und Garne, geschnittenes Textilglas“ und „231412 Waren aus Glasfasern (ohne Gewebe)“. Der auf NACE-4-Ebene bewertete Sektor erfüllt nicht die Kriterien in Artikel 10a Absätze 15 und 16 der Richtlinie 2003/87/EG. Der Teilsektor 231411 allerdings erfüllt das Kriterium in Artikel 10a Absatz 16 Buchstabe b und Teilsektor 231412 erfüllt das Kriterium in Artikel 10a Absatz 15. Da die beiden CPA-Codes den gesamten Sektor „Herstellung von Glasfasern und Waren daraus“ abdecken, wird der Sektor auf NACE-4-Ebene in das Verzeichnis aufgenommen, um Bezugnahmen zu erleichtern.
 
 - 2. Unter der NACE-4-Ebene auf der Grundlage der quantitativen Kriterien von Artikel 10a Abs. 15 oder 16 der Richtlinie 2003/87/EG
 
-| PRODCOM | Bezeichnung |
+| CPA oder PRODCOM | Bezeichnung | Erfüllte Kriterien |
 
-| 15311230 | Mehl, Grieß, Flocken, Granulat und Pellets aus Kartoffeln, nicht zubereitet oder haltbar gemacht |
+| 081221 | Kaolin und anderer kaolinhaltiger Ton und Lehm, roh oder gebrannt | C |
 
-| 15311250 | Verarbeitete Kartoffeln, ohne Essig zubereitet oder haltbar gemacht, gefroren |
+| 08122250 | Grobkeramischer Ton und Tonstein für Ziegeleierzeugnisse (ohne Bentonit, Feuerton, Blähton, Kaolin und kaolinhaltigen Ton); Andalusit, Kyanit, Sillimanit; Mullit; Schamotte oder Ton-Dinasmassen | C |
 
-| 15331427 | Konzentrierte Tomaten |
+| 10311130 | Verarbeitete Kartoffeln, ohne Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren (auch ganz oder teilweise in Öl gegart und dann gefroren) | A |
 
-| 155120 | Milch und Rahm in fester Form |
+| 10311300 | Kartoffeln, getrocknet, in Form von Mehl, Grieß, Flocken, Granulat und Pellets | A |
 
-| 155153 | Casein |
+| 10391725 | Tomatenmark, konzentriert | C |
 
-| 155154 | Lactose und Lactosesirup |
+| 105121 | Magermilchpulver | C |
 
-| 15515533 | Molke in Form von Pulver und Granulat oder in anderer fester Form, auch gesüßt |
+| 105122 | Vollmilchpulver | C |
 
-| 15841100 | Kakaomasse |
+| 105153 | Casein | C |
 
-| 15841200 | Kakaobutter, Kakaofett und Kakaoöl |
+| 105154 | Lactose und Lactosesirup | C |
 
-| 15841300 | Kakaopulver, ohne Zusatz von Zucker oder anderen Süßmitteln |
+| 10515530 | Molke, auch modifiziert, in Form von Pulver und Granulat oder in anderer fester Form; auch konzentriert oder gesüßt | A, C |
 
-| 15891333 | Backhefen, getrocknet |
+| 108211 | Kakaomasse, auch entfettet | C |
 
-| 24111150 | Wasserstoff (einschließlich Herstellung von Wasserstoff in Kombination mit Synthesegas) |
+| 108212 | Kakaobutter, Kakaofett und Kakaoöl | C |
 
-| 24111160 | Stickstoff |
+| 108213 | Kakaopulver ohne Zusatz von Zucker oder anderen Süßmitteln | C |
 
-| 24111170 | Sauerstoff |
+| 10891334 | Backhefen | C |
 
-| 243021 | Zubereitete Pigmente, Trübungsmittel, Farben, Schmelzglasuren und andere verglasbare Massen, Engoben, flüssige Glanzmittel und ähnliche Zubereitungen; Glasfritte |
+| 20111150 | Wasserstoff | B |
 
-| 24621030 | Gelatine und ihre Derivate |
+| 20111160 | Stickstoff | B |
 
-| 26821400 | Künstlicher Graphit, kolloider oder halbkolloider Graphit und Zubereitungen auf der Grundlage von Graphit |
+| 20111170 | Sauerstoff | B |
 
-| 26821610 | Hüttenwolle, Steinwolle und ähnliche mineralische Wollen, auch miteinander gemischt, lose, in Platten oder in Rollen |
+| 203021 | Zubereitete Pigmente, Trübungsmittel, Farben, Schmelzglasuren, Engoben, flüssige Glanzmittel usw. für die Keramik-, Emaillier- oder Glasindustrie; Glasfritte | C |
 
-| 26821620 | Geblähter Vermiculit, geblähter Ton, Schaumschlacke und ähnliche geblähte mineralische Erzeugnisse, auch miteinander gemischt |
+| 239914 | Künstlicher Grafit; kolloider und halbkolloider Grafit; Zubereitungen auf der Grundlage von Grafit oder anderem Kohlenstoff in Form von Halbzeug | C |
 
-| 28401133 | Freiformschmiedestücke aus Stahl, Wellen |
+| 23991910 | Hüttenwolle, Steinwolle und ähnliche mineralische Wollen, auch miteinander gemischt, lose, in Platten oder in Rollen | A |
+
+| 23991920 | Geblähter Vermiculit, geblähter Ton, Schaumschlacke und ähnliche geblähte mineralische Erzeugnisse, auch miteinander gemischt | A |
+
+| 25501134 | Eisenhaltige Freiformschmiedestücke für Maschinenwellen, Kurbelwellen, Nockenwellen und Kurbeln; | A, C |
 
 - 3. Auf NACE-4-Ebene auf der Grundlage der qualitativen Kriterien von Artikel 10a Abs. 17 der Richtlinie 2003/87/EG
 
 | NACE-Code | Beschreibung |
 
-| 1730 | Textilveredlung |
+| 1106 | Herstellung von Malz |
 
-| 2020 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten |
+| 1330 | Veredlung von Textilien und Bekleidung |
 
-| 2416 | Herstellung von Kunststoffen in Primärformen |
+| 2332 | Herstellung von Ziegeln und sonstiger Baukeramik |
 
-| 2640 | Herstellung von Ziegeln und sonstiger Baukeramik |
+| 2362 | Herstellung von Gipserzeugnissen für den Bau |
 
-| 2653 | Herstellung von gebranntem Gips |
+| 2451 | Eisengießereien |
 
-| 2662 | Herstellung von Gipserzeugnissen für den Bau |
-
-| 2751 | Eisengießereien |
-
-| 2753 | Leichtmetallgießereien |
+| 2453 | Leichtmetallgießereien |
