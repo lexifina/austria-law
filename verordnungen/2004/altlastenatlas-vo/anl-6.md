@@ -62,17 +62,15 @@
 
 | ALTLAST ST5: Rösslergrube |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leibnitz Lang Jöss (66127) 780, 783 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leibnitz Lang Jöss (66127) 780, 783 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 18.11.1991 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 20.4.1992 |
-
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 783 wurde ergänzt. |
+| Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
 | ALTLAST ST6: Deponie Steirische Montanwerke AG |
 
@@ -449,3 +447,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.1.2014 |
+
+| ALTLAST ST31: Holzimprägnierwerk Rütgers St. Marein |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck-Mürzzuschlag Sankt Marein im Mürztal Sankt Marein im Mürztal (60053) .122, .194, .195, .196, .197, .198, .199, .202, .204, .206, 249, 251, 252, 253/2, 253/5, 306 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.2.2015 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.2.2015 |

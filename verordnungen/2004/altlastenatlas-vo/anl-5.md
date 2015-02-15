@@ -106,7 +106,7 @@
 
 *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 142/4 und .383 wurden ergänzt.
 
-| ALTLAST S9: Hauptbahnhof Salzburg - Remise I |
+| ALTLAST S9: Hauptbahnhof Salzburg – Remise I |
 
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Salzburg (56537) 1089/1 |
 
@@ -114,9 +114,9 @@
 
 | Datum der Altlastausweisung: | 4.8.1995 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 23.8.1996 |
+| Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
 | ALTLAST S10: Hausmülldeponie Urstein |
 

@@ -460,21 +460,15 @@
 
 | ALTLAST N30: Deponie Glasfabrik Moosbrunn |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Moosbrunn Moosbrunn (5213) 1200/47, 1200/51, 1200/57 |
 
-| Gemeinde: | Moosbrunn |
-
-| Katastralgemeinde: | Moosbrunn (5213) |
-
-| Grundstücksnummern: | 1200/47, 1200/50, 1200/51, 1200/56, 1200/57 |
-
-| Art der Altlast: | Altstandort |
+| Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 11.2.1999 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 9.6.1999 |
+| Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
 | ALTLAST N31: Deponie Metran |
 
@@ -536,7 +530,7 @@
 
 | *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .288/22 wurde gestrichen, die Grundstücksnummern .288/30, .444, 1367, 1368/1, 1636, 1638/2, 1638/3, 1638/4, 1638/5, 1639, 1640, 1641/1, 1641/2, 1641/3, 1642, 1643 wurden ergänzt. |
 
-| ALTLAST N35: Glanzstoff - Deponie Nord |
+| ALTLAST N35: Glanzstoff – Deponie Nord |
 
 | Bezirk: | St. Pölten |
 
@@ -1006,21 +1000,15 @@
 
 | ALTLAST N62: Deponie MA 48 – Eisenbahndreieck |
 
-| Bezirk: | Wien-Umgebung |
-
-| Gemeinde: | Gerasdorf bei Wien |
-
-| Katastralgemeinde: | Gerasdorf (01708) |
-
-| Grundstücksnummern: | 742/2, 743/1, 748/2, 769/1, 775/2, 776/1, 782/2, 783/1, 783/3, 810/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Gerasdorf bei Wien Gerasdorf (01708) 742/2, 743/1, 748/2, 769/1, 775/2, 776/1, 782/2, 783/1, 783/3, 810/2 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 1.3.2008 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
 | ALTLAST N63: Metallwarenfabrik Franke |
 
@@ -1171,3 +1159,33 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.1.2014 |
+
+| ALTLAST N75: Deponie Bachfeld |
+
+| Bezirk: | Gänserndorf |
+
+| Gemeinde: | Schönkirchen-Reyersdorf |
+
+| Katastralgemeinde: | Schönkirchen (06020) |
+
+| Grundstücksnummern: | 430/3, 430/4, 431/6, 431/7, 431/8, 431,9, 431/10, 432/1, 432/2, 432/3, 432/4, 432/5, 432/6, 432/7, 432/8, 432/9, 433/2, 442/8, 739, 741/2 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.2.2015 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.2.2015 |
+
+| ALTLAST N76: Farbenfabrik Habich |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Melk Leiben Weitenegg (14170) .4, 142, 191/4, 191/10, 197/3 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.2.2015 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.2.2015 |
