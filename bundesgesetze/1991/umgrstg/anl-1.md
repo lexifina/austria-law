@@ -97,3 +97,5 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
   - a) § 3 Abs. 1 Z 2 zweiter Teilstrich, § 9 Abs. 1 Z 3 zweiter Teilstrich, § 18 Abs. 1 Z 3 zweiter Teilstrich, § 24 Abs. 3, § 25 Abs. 5, § 29 Abs. 1 Z 2a und § 30 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2014, sind erstmals auf Umgründungen anzuwenden, die nach dem Tag der Kundmachung dieses Bundesgesetzes im BGBl. I Nr. 105/2014 beschlossen oder vertraglich unterfertigt werden.
 
   - b) § 3 Abs. 1 Z 2 zweiter Teilstrich, § 9 Abs. 1 Z 3 zweiter Teilstrich und § 18 Abs. 1 Z 3 zweiter Teilstrich sind sinngemäß anzuwenden, wenn eine Beteiligung übernommen wird, an der das Besteuerungsrecht der Republik Österreich aufgrund einer Umgründung mit einem Stichtag vor dem 8. Oktober 2004 oder der Verlegung eines Betriebes vor dem 1. Jänner 2005 eingeschränkt worden ist. Dies gilt für Umgründungen, die nach dem Tag der Kundmachung dieses Bundesgesetzes im BGBl. I Nr. 105/2014 beschlossen oder vertraglich unterfertigt werden.
+
+- 28. § 1 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
