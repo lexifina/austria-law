@@ -1,7 +1,7 @@
-### Anlage zur Automatenglücksspielverordnung
+### Anlage
 
-## Detailspezifikation 1:
+## – Detailspezifikation 1:
 
-## GSA-Protokolle der Gaming Standards Association
+## – GSA-Protokolle der Gaming Standards Association
 
-(Die Anlage zur Automatenglücksspielverordnung ist als PDF dokumentiert.)
+(Die Anlage ist als PDF dokumentiert.)
