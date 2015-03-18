@@ -14,15 +14,7 @@
 
 | 2. Abschnitt Besondere Gebühren |
 
-| Rechnungskreis 1 (Bankenaufsicht) Bankeninterventions- und restrukturierungsgesetz | Euro |
-
-| I.A.1. | Bewilligung einer Ausnahme von einzelnen inhaltlichen Anforderungen eines Sanierungsplans oder eines reduzierten Detaillierungsgrads hinsichtlich der einzureichenden Informationen (§ 4 Abs. 3 des Bankeninterventions- und -restrukturierungsgesetzes – BIRG, BGBl. I Nr. 160/2013) ………………………..... | 500 |
-
-| I.A.2. | Verzicht auf die Erstellung oder Aktualisierung eines Sanierungsplans (§ 5 Abs. 1 BIRG) …………...…………….…………………………………………………… | 500 |
-
-| I.A.3. | Bewilligung einer Ausnahme von einzelnen inhaltlichen Anforderungen eines Abwicklungsplans oder eines reduzierten Detaillierungsgrads hinsichtlich der einzureichenden Informationen (§ 11 Abs. 3 BIRG) ……………………………… | 500 |
-
-| I.A.4. | Verzicht auf die Erstellung oder Aktualisierung eines Abwicklungsplans (§ 12 Abs. 1 BIRG)…………….………………………………………………………….. | 500 |
+| Rechnungskreis 1 (Bankenaufsicht) | Euro |
 
 | Bankwesengesetz und CRR (Capital Requirements Regulation – Verordnung (EU) Nr. 575/2013) | Euro |
 
@@ -48,7 +40,7 @@
 
 | I.B.11 | Bewilligung der Freistellung von gruppenangehörigen Kreditinstituten und Wertpapierfirmen gemäß Art. 7 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013, S. 1, auf institutsspezifischer Ebene (§ 30b BWG) …...……………………………………… | 3 000 |
 
-| I.B.12 | Bewilligung der Freistellung von gruppenangehörigen Kreditinstituten und Wertpapierfirmen und von Kreditinstituten und Wertpapierfirmen, die institutsbezogenen Sicherheitssystemen angehören, gemäß Art. 8 der Verordnung (EU) Nr. 575/2013 und der Überwachung als Liquiditätsgruppe (§ 30c BWG) ……………………………………………………………………………….. | 3 000 |
+| I.B.12 | Bewilligung der Freistellung von gruppenangehörigen Kreditinstituten und Wertpapierfirmen und von Kreditinstituten und Wertpapierfirmen, die institutsbezogenen Sicherheitssystemen angehören, gemäß Art. 8 der Verordnung (EU) Nr. 575/2013 und der Überwachung als Liquiditätsgruppe (§ 30c BWG) ………………………………………………………………………………. | 3 000 |
 
 | I.B.13 | Feststellung, dass eine gemäß § 21a Abs. 1 BWG oder § 103e Z 2 BWG erteilte Bewilligung der Ermittlung der Bemessungsgrundlage für das Kreditrisiko gemäß Art. 107 Abs. 1 der Verordnung (EU) Nr. 575/2013 nach dem auf internen Beurteilungen basierenden Ansatz gemäß Art. 143 Abs. 1 der Verordnung (EU) Nr. 575/2013 entspricht (§ 103q Z 2 BWG) ………………………………………… | 3 000 |
 
@@ -80,7 +72,7 @@
 
 | I.B.27 | Bewilligung für die Einstufung von im Notfall gezeichneten Kapitalinstrumenten als hartes Kernkapital gemäß Art. 31 Abs. 1 der Verordnung (EU) Nr. 575/2013 ..... | 2 000 |
 
-| I.B.28 | Bewilligung für die Verringerung der Abzüge aus Vermögenswerten aus Pensionsfonds mit Leistungszusage gemäß Art. 41 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 1 500 |
+| I.B.28 | Bewilligung für die Verringerung der Abzüge aus Vermögenswerten aus Pensionsfonds mit Leistungszusage gemäß Art. 41 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013 ……………………………………………………. | 1 500 |
 
 | I.B.29 | Bewilligung für die Ausnahme vom Abzugserfordernis im Falle von Konsolidierung oder zusätzlicher Beaufsichtigung gemäß Art. 49 Abs. 1 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 3 000 |
 
@@ -94,7 +86,7 @@
 
 | I.B.34 | Bewilligung für die befristete Ausnahme vom Abzug von Eigenmitteln im Falle einer finanziellen Stützungsaktion für die Sanierung und Rettung eines Unternehmens gemäß Art. 79 Abs. 1 der Verordnung (EU) Nr. 575/2013 …………. | 2 000 |
 
-| I.B.35 | Bewilligung für die Einstufung eines qualifizierten Instruments einer Zweckgesellschaft als Eigenmittelinstrument gemäß Art. 83 Abs. 1 der Verordnung (EU) Nr. 575/2013 ……………………………………………………. | 2 000 |
+| I.B.35 | Bewilligung für die Einstufung eines qualifizierten Instruments einer Zweckgesellschaft als Eigenmittelinstrument gemäß Art. 83 Abs. 1 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 2 000 |
 
 | I.B.36 | Bewilligung für die Ausnahme einer Mutterfinanzholdinggesellschaft von der Anwendung der Regelungen zu Minderheitsbeteiligungen gemäß Art. 84 Abs. 5 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 2 000 |
 
@@ -112,7 +104,7 @@
 
 | I.B.43 | Bewilligung des Übergangs vom auf internen Beurteilungen basierenden Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013 auf den Kreditrisiko-Standardansatz gemäß Teil 3, Titel II, Kapitel 2 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013) …………. | 2 000 |
 
-| I.B.44 | Bewilligung der Beendigung der Verwendung von eigenen Schätzungen der Verlustquote und der Umrechnungsfaktoren gemäß Art. 151 Abs. 9 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 2 lit. b der Verordnung (EU) Nr. 575/2013) ……………………………………………………………………….. | 2 000 |
+| I.B.44 | Bewilligung der Beendigung der Verwendung von eigenen Schätzungen der Verlustquote und der Umrechnungsfaktoren gemäß Art. 151 Abs. 9 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 2 lit. b der Verordnung (EU) Nr. 575/2013) ………………………………………………………………………. | 2 000 |
 
 | I.B.45 | Bewilligung für eine dauerhafte Teilanwendung des Standardansatzes gemäß Art. 150 Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 …………………. | 3 000 |
 
@@ -122,15 +114,15 @@
 
 | I.B.48 | Bewilligung für die Befreiung von der Berechnung und Anerkennung risikogewichteter Positionsbeträge für das Verwässerungsrisikos gemäß Art. 157 Abs. 5 der Verordnung (EU) Nr. 575/2013 ...…………………………...………….. | 2 000 |
 
-| I.B.49 | Bewilligung der Anerkennung einer Besicherung ohne Sicherheitsleistung durch Anpassung der Ausfallswahrscheinlichkeit (PD) oder der Verlustquote bei Ausfall (LGD) gemäß Art. 161 Abs. 3 der Verordnung (EU) Nr. 575/2013 ..……… | 2 000 |
+| I.B.49 | Bewilligung der Anerkennung einer Besicherung ohne Sicherheitsleistung durch Anpassung der Ausfallswahrscheinlichkeit (PD) oder der Verlustquote bei Ausfall (LGD) gemäß Art. 161 Abs. 3 der Verordnung (EU) Nr. 575/2013 ..……………… | 2 000 |
 
 | I.B.50 | Bewilligung der Anerkennung einer Absicherung ohne Sicherheitsleistung zur Unterlegung einer einzelnen Risikoposition oder eines Risikopositionen-Pools durch Anpassung der PD- oder LGD-Schätzungen gemäß Art. 164 Abs. 2 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 2 000 |
 
 | I.B.51 | Bewilligung für die Verwendung von Sachsicherheiten im auf internen Beurteilungen basierten Ansatz als Sicherheit gemäß Art. 199 Abs. 6 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 2 000 |
 
-| I.B.52 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (traditionelle Verbriefungen), gemäß Art. 243 Abs. 4 der Verordnung (EU) Nr. 575/2013 ……………………………………………………....................... | 4 000 |
+| I.B.52 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (traditionelle Verbriefungen), gemäß Art. 243 Abs. 4 der Verordnung (EU) Nr. 575/2013 ……………………………………………………. | 4 000 |
 
-| I.B.53 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (synthetische Verbriefungen), gemäß Art. 244 Abs. 4 der Verordnung (EU) Nr. 575/2013 ……………………………………………………. | 4 000 |
+| I.B.53 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (synthetische Verbriefungen), gemäß Art. 244 Abs. 4 der Verordnung (EU) Nr. 575/2013 …………………………………………………… | 4 000 |
 
 | I.B.54 | Bewilligung für die Bestimmung des Umrechnungsfaktors bei Verbriefungen mit vorzeitiger Rückzahlungsklausel (Mengengeschäft) gemäß Art. 256 Abs. 7 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 4 000 |
 
@@ -168,11 +160,11 @@
 
 | I.B.71 | Bewilligung des Ausschlusses bestimmter Positionen bei der Berechnung der offenen Netto-Fremdwährungspositionen gemäß Art. 352 Abs. 2 der Verordnung (EU) Nr. 575/2013 sowie sämtlicher Änderungen der Bedingungen für ihren Ausschluss ……………………………………………………………………. | 2 000 |
 
-| I.B.72 | Bewilligung der Nullgewichtung bei perfekt positiv korrelierenden Währungen gemäß Art. 354 Abs. 6 der Verordnung (EU) Nr. 575/2013 ………………….. | 4 000 |
+| I.B.72 | Bewilligung der Nullgewichtung bei perfekt positiv korrelierenden Währungen gemäß Art. 354 Abs. 6 der Verordnung (EU) Nr. 575/2013 ……………………… | 4 000 |
 
 | I.B.73 | Bewilligung der Berechnung der Eigenmittelanforderungen für Risikokategorien mit Hilfe eines internen Modells gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013.. ………...……………………………………………………………... | 6 000 |
 
-| I.B.74 | Bewilligung wesentlicher Änderungen im gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 genehmigten internen Modell gemäß Art. 363 Abs. 3 der Verordnung (EU) Nr. 575/2013 …………………………………………. | 4 000 |
+| I.B.74 | Bewilligung wesentlicher Änderungen im gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 genehmigten internen Modell gemäß Art. 363 Abs. 3 der Verordnung (EU) Nr. 575/2013 ………………………………………… | 4 000 |
 
 | I.B.75 | Bewilligung für die Berechnung der Eigenmittelanforderung für das Risiko in Zusammenhang mit der Anpassung der Kreditbewertung (CVA-Risiko) für die Nicht-IMM-Netting-Sätze gemäß Art. 383 Abs. 4 der Verordnung (EU) Nr. 575/2013 …………………………………………………..…………………….. | 4 000 |
 
@@ -360,7 +352,7 @@
 
 | Börsegesetz 1989 | Euro |
 
-| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 2 Abs. 2 des Börsegesetzes – BörseG, BGBl. Nr. 555/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ………………………………………………………………............. | 15 000 |
+| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 2 Abs. 2 des Börsegesetzes – BörseG, BGBl. Nr. 555/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ………………………………………………………………... | 15 000 |
 
 | III.A.2. | Bewilligung der Verschmelzung (§ 7 Abs. 1 Z 1 BörseG) …………………………. | 1 250 |
 
@@ -394,17 +386,17 @@
 
 | III.C.2. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) ……………………….. | 1 500 |
 
-| III.C.3. | Bewilligung der Bestellung der Depotbank (§ 41 Abs. 1 und § 50 Abs. 2 Z 3 InvFG 2011) …………………………………………………………….................... | 220 |
+| III.C.3. | Bewilligung der Bestellung der Depotbank (§ 41 Abs. 1 und § 50 Abs. 2 Z 3 InvFG 2011) ………………………………………………………………………… | 220 |
 
 | III.C.4. | Bewilligung des Wechsels der Depotbank (§ 61 Abs. 2 InvFG 2011) ……………... | 220 |
 
-| III.C.5. | Bewilligung der Fondsbestimmungen (§ 50 Abs. 2 Z 1 und § 53 Abs. 2 InvFG 2011) …………………………………………………………………............ | 220 |
+| III.C.5. | Bewilligung der Fondsbestimmungen (§ 50 Abs. 2 Z 1 und § 53 Abs. 2 InvFG 2011) ………………………………………………………………………… | 220 |
 
 | III.C.6. | Bewilligung der Änderung der Fondsbestimmungen (§ 53 Abs. 4 InvFG 2011) …... | 220 |
 
 | III.C.7. | Bewilligung der Verwaltung des OGAW durch die antragstellende Verwaltungsgesellschaft (§ 50 Abs. 2 Z 2 InvFG 2011) ……………………………. | 220 |
 
-| III.C.8. | Bewilligung der Kündigung der Verwaltung eines OGAW (§ 60 Abs. 1 InvFG 2011) …………………………………………………………………............ | 220 |
+| III.C.8. | Bewilligung der Kündigung der Verwaltung eines OGAW (§ 60 Abs. 1 InvFG 2011) ………………………………………………………………………… | 220 |
 
 | III.C.9. | Bewilligung der Übertragung der Verwaltung eines OGAW auf eine andere Verwaltungsgesellschaft (§ 61 Abs. 1 InvFG 2011) ………………………………... | 220 |
 
@@ -414,7 +406,7 @@
 
 | III.C.12. | Bewilligung der Verschmelzung eines in Österreich bewilligten übertragenden OGAW (§ 115 Abs. 1 InvFG 2011) ………………………………………………… | 1 250 |
 
-| III.C.13. | Bewilligung der Beendigung der Verwaltung eines OGAW durch Übertragung oder Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) …………………………………………………………............ | 220 |
+| III.C.13. | Bewilligung der Beendigung der Verwaltung eines OGAW durch Übertragung oder Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) ………………………………………………………………… | 220 |
 
 | III.C.14. | Bewilligung der Master-Feeder-Struktur (§ 95 Abs. 1 InvFG 2011) ……………….. | 1 250 |
 
@@ -434,7 +426,7 @@
 
 | Immobilien-Investmentfondsgesetz | Euro |
 
-| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ......... | 220 |
+| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ……. | 220 |
 
 | III.D.2. | Bewilligung der Beendigung der Verwaltung (§ 15 ImmoInvFG) …………………. | 220 |
 
