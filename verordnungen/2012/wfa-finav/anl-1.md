@@ -1,17 +1,5 @@
 ### Anlage 1
 
-Vereinfachte Berechnung gemäß § 7
-
-Es sind grundsätzlich die Definitionen und Berechnungsformeln der Aufwands- und Ertragsgruppen und der Vermögenswerte und Fremdmittel gemäß der Berechnung nach § 8 zugrunde zu legen. Bei der vereinfachten Berechnung
-
-– ist der Personalaufwand durch Angabe der Vollbeschäftigtenäquivalente anzugeben;
-
-– ist der arbeitsplatzbezogene betriebliche Sachaufwand mit 35% anzusetzen;
-
-– sind bei Investitionen Anschaffungstyp und –datum sowie die Anschaffungs- bzw. Herstellungskosten (Preis inkl. aller Inbetriebnahmekosten) anzugeben;
-
-– sind weitere Aufwendungen und Erträge mit ihrer Bezeichnung und dem jeweiligen Gesamtaufwand/-ertrag anzugeben.
-
 Berechnung gemäß § 8
 
 Personalaufwand
@@ -34,7 +22,7 @@ Der Ermittlung des durchschnittlichen Personalaufwands gemäß Anlage 2 wurden i
 
 Nicht zum Personalaufwand zählen
 
-- 1. Geldleistungen auf Grund von Ausbildungsverhältnissen (z.B. Verwaltungspraktika) und Lehrverhältnissen bis zum Ablauf der Weiterverwendungspflicht,
+- 1. Geldleistungen auf Grund von Ausbildungsverhältnissen (z. B. Verwaltungspraktika) und Lehrverhältnissen bis zum Ablauf der Weiterverwendungspflicht,
 
 - 2. Mittelverwendungen nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955,
 
@@ -46,7 +34,7 @@ Bei der Berechnung des Personalaufwands sind die Werte für den durchschnittlich
 
 - 1. durch detaillierte Analyse der einzelnen Tätigkeitsschritte und Angabe von Fallzahl und Zeit (Tage/Stunden/Minuten): Personalaufwand = Fallzahl
 
-/Dokumente/Bundesnormen/NOR40145790/image001.png
+/Dokumente/Bundesnormen/NOR40169959/image001.png
 
   Zeitaufwand je Tätigkeitsschritt/Leistung durchschnittlicher Personalaufwand je Verwendungs-/Entlohnungsgruppe je Zeiteinheit).
 
@@ -80,7 +68,7 @@ Die Berechnung hat nach folgender Formel zu erfolgen:
 
 Sonstiger betrieblicher Sachaufwand = Menge
 
-/Dokumente/Bundesnormen/NOR40145790/image002.png
+/Dokumente/Bundesnormen/NOR40169959/image002.png
 
 Preis
 
@@ -128,7 +116,7 @@ Bei der Berechnung sind folgende Informationen zu erheben:
 
 - 6. Zahlungsprofil
 
-Anschaffungskosten setzen sich zusammen aus den Kosten des Erwerbs, wie z.B. Anschaffungspreis inklusive der Einfuhrzölle, Transportkosten, Abwicklungskosten sowie nicht erstattungsfähige Umsatzsteuern abzüglich Anschaffungskostenminderungen, wie Rabatte, Skonti und gegebenenfalls Fremdwährungsdifferenzen. Zu den Herstellungskosten zählen sämtliche Kosten im Zusammenhang mit der Herstellung eines Vermögenswertes, seiner Erweiterung oder über seinen ursprünglichen Zustand hinausgehenden wesentlichen Änderungen. Erhaltungsaufwendungen zählen nicht zu den Herstellungskosten.
+Anschaffungskosten setzen sich zusammen aus den Kosten des Erwerbs, wie z. B. Anschaffungspreis inklusive der Einfuhrzölle, Transportkosten, Abwicklungskosten sowie nicht erstattungsfähige Umsatzsteuern abzüglich Anschaffungskostenminderungen, wie Rabatte, Skonti und gegebenenfalls Fremdwährungsdifferenzen. Zu den Herstellungskosten zählen sämtliche Kosten im Zusammenhang mit der Herstellung eines Vermögenswertes, seiner Erweiterung oder über seinen ursprünglichen Zustand hinausgehenden wesentlichen Änderungen. Erhaltungsaufwendungen zählen nicht zu den Herstellungskosten.
 
 Die Abschreibung von materiellen und immateriellen Vermögenswerten hat linear über die einheitlich für den Bund festgesetzten gewöhnlichen Nutzungsdauern zu erfolgen. Die Abschreibung ist monatlich zu errechnen. Die Abschreibung ist als betrieblicher Sachaufwand auszuweisen und wie folgt zu berechnen:
 
@@ -190,7 +178,7 @@ Die Berechnung hat nach folgender Formel zu erfolgen:
 
 Erträge aus der operativen Verwaltungstätigkeit und Transfers = Menge
 
-/Dokumente/Bundesnormen/NOR40145790/image002.png
+/Dokumente/Bundesnormen/NOR40169959/image002.png
 
 durchschnittlicher Ertrag
 
