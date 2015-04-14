@@ -1,3 +1,3 @@
 ### Anlage 8
 
-(Anm.: Anlage 8 ist als PDF dokumentiert.)
+(Anm.: Das Vorprüfungszeugnis ist als PDF dokumentiert.)

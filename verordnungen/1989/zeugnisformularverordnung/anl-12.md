@@ -1,3 +1,3 @@
 ### Anlage 12
 
-(Anm.: Das Abschlussprüfungszeugnis und die Änderung, BGBl. II Nr. 320/1999, sind als PDF dokumentiert.)
+(Anm.: Das Zeugnis über die Ablegung einer Zusatzprüfung zur Reifeprüfung ist als PDF dokumentiert.)
