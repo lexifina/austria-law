@@ -92,4 +92,4 @@
 
 ## Militärgüter gemäß der Militärgüterliste der EU
 
-Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 107 vom 9. April 2014, S. 1, angeführt sind
+Militärgüter, die in der Gemeinsamen Militärgüterliste der Europäischen Union, ABl. Nr. C 129 vom 21. April 2015, S. 1, angeführt sind
