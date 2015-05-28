@@ -14,7 +14,7 @@ Richtlinien und Verordnungen nach § 3:
 
 - e) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. L 33 vom 3. Februar 2009, S. 10;
 
-- f) (Anm.: aufgehoben durch BGBl. I Nr. 33/2014)
+(Anm.: lit. f) aufgehoben durch BGBl. I Nr. 33/2014)
 
 - g) Richtlinie 1999/44/EG zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter, ABl. Nr. L 171 vom 7. Juli 1999, S. 12;
 
@@ -24,7 +24,11 @@ Richtlinien und Verordnungen nach § 3:
 
 2.
 
-Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen, ABl. Nr. L 46 vom 17. Februar 2004, S. 1.
+- a) Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen, ABl. Nr. L 46 vom 17. Februar 2004, S. 1.
+
+- b) Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17. Dezember 2010, S. 1;
+
+- c) Verordnung (EU) Nr. 181/2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 55 vom 28. Februar 2011, S. 1.
 
 3.
 
@@ -34,11 +38,11 @@ Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und
 
 - c) Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
 
-- d) (Anm.: aufgehoben durch BGBl. I Nr. 2/2012)
+(Anm.: lit. d) aufgehoben durch BGBl. I Nr. 2/2012)
 
 - e) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27;
 
-- f) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken im binnenmarktinternen Geschäftsverkehr zwischen Unternehmern und Verbrauchern und zur Änderung der Richtlinie 84/450/EWG des Rates, der Richtlinie 97/7/EG, 98/27/EG und 2002/65/EG des Europäischen Parlamentes und des Rates sowie der Verordnung Nr. (EG) 2006/2004 des Europäischen Parlamentes und des Rates (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11. Juni 2005, S. 22.
+- f) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken im binnenmarktinternen Geschäftsverkehr zwischen Unternehmen und Verbrauchern und zur Änderung der Richtlinie 84/450/EWG des Rates, der Richtlinie 97/7/EG, 98/27/EG und 2002/65/EG des Europäischen Parlamentes und des Rates sowie der Verordnung Nr. (EG) 2006/2004 des Europäischen Parlamentes und des Rates (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11. Juni 2005, S. 22.
 
 ### 4.
 
