@@ -178,7 +178,7 @@ Für oberirdisch aufgestellte oder erdverlegte bzw. teilweise erdverlegte Flüss
 
 3.1 Anforderungen an die Behälter und Betriebsbedingungen:
 
-- a) Die Behälter sind für die Aufnahme von unter Druck verflüssigten, nicht korrosiv wirkenden Gasen bestimmt, wie zB Flüssiggas gemäß ÖNORM C 1301 (Anlage 4).
+- a) Die Behälter sind für die Aufnahme von unter Druck verflüssigten, nicht korrosiv wirkenden Gasen bestimmt.
 
 - b) Die Behälter sind mit einer für die Lagerung von unter Druck verflüssigten Gasen gemäß Z 3.1 lit. a erforderlichen Ausrüstung ausgestattet.
 
@@ -230,7 +230,7 @@ Für Flüssiggasbehälter, die den Anforderungen für die Prüfung mittels Schal
 
 3.2.4 Prüfung des kathodischen Korrosionsschutzes:
 
-An erdverlegten bzw. teilweise erdverlegten Flüssiggasbehältern, die eine Ausführung gemäß § 11 Abs. 2 Z 2 lit. c aufweisen und mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überprüfung der kathodischen Korrosionsschutzanlagen gemäß ÖVGW-Richtlinie G 21 Abschnitt 4 (Anlage 4) oder gleichwertigem Verfahren durchzuführen.
+An erdverlegten bzw. teilweise erdverlegten Flüssiggasbehältern, die eine Ausführung gemäß § 11 Abs. 2 Z 2 lit. c aufweisen und mit einer kathodischen Korrosionsschutzanlage versehen sind, ist eine Überprüfung der kathodischen Korrosionsschutzanlagen gemäß ÖNORM EN 13636 (Anlage 4) oder gleichwertigem Verfahren durchzuführen.
 
 3.3 Prüffristen:
 
@@ -428,15 +428,13 @@ Für Druckbehälter und Rohrleitungen, die in Fernwärmenetzen integriert sind, 
 
 7.1 Voraussetzungen:
 
-- a) Die Fernwärmenetze werden in einem geschlossenen Kreislauf mit einem Medium (Wasser) betrieben, das gemäß Richtlinie FW 510 – „Richtlinien für das Kreislaufwasser in Heißwasser- und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze)“ – der Arbeitsgemeinschaft Fernwärme e.V. (Anlage 4) oder einer gleichwertigen technischen Regel aufbereitet ist und
+- a) Die Fernwärmenetze werden in einem geschlossenen Kreislauf mit einem Medium (Wasser) betrieben, das gemäß Richtlinie FW 510 – „Richtlinien für das Kreislaufwasser in Heißwasser und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze)“ – der Arbeitsgemeinschaft Fernwärme e.V. (Anlage 4) oder einer gleichwertigen technischen Regel aufbereitet ist und überwacht wird.
 
-- b) gemäß Richtlinie FW 511 – „Empfehlung für die Überwachung des Kreislaufwassers in Heißwasser- und Warmwasserheizungsanlagen (Industrie- und Fernwärmenetze)“ – der Arbeitsgemeinschaft Fernwärme e.V. (Anlage 4) oder einer gleichwertigen technischen Regel überwacht wird.
+- c) Der Fernwärmenetzbetreiber hat durch dokumentierte Prüfungen durch eine interne Organisationseinheit, die vom Verkauf unabhängig ist, sicherzustellen, dass die Wasserqualität gemäß Z 7.1 lit. a kontinuierlich vorhanden ist und nachgewiesen wird.
 
-- c) Der Fernwärmenetzbetreiber hat durch dokumentierte Prüfungen durch eine interne Organisationseinheit, die vom Verkauf unabhängig ist, sicherzustellen, dass die Wasserqualität gemäß Z 7.1.a kontinuierlich vorhanden ist und gemäß Z 7.1 lit. b nachgewiesen wird.
+- d) Der Fernwärmenetzbetreiber hat die Qualität des Kreislaufwassers zusätzlich zu Z 7.1 lit. c in vierteljährigen Abständen, ohne interne Organisationseinheit monatlich, von einer dafür akkreditierten Prüfstelle überwachen zu lassen.
 
-- d) Der Fernwärmenetzbetreiber hat die Qualität des Kreislaufwassers zusätzlich zu Z 7.1 lit. c in vierteljährigen Abständen, ohne interner Organisationseinheit monatlich von einer dafür akkreditierten Prüfstelle überwachen zu lassen.
-
-- e) Werden andere Maßnahmen als in Z 7.1 lit. a und b genannten Richtlinien zur Aufbereitung und Überwachung des Kreislaufwassers angewandt, hat die Kessel- bzw. Werksprüfstelle über die Gleichwertigkeit dieser Maßnahmen zu befinden.
+- e) Werden andere Maßnahmen als in der in Z 7.1 lit. a genannten Richtlinie zur Aufbereitung und Überwachung des Kreislaufwassers angewandt, hat die Kessel- bzw. Werksprüfstelle über die Gleichwertigkeit dieser Maßnahmen zu befinden.
 
 7.2 Überwachungsmaßnahmen für Druckbehälter:
 
@@ -729,3 +727,37 @@ Ergänzend zu § 60 gilt:
 - c) Über die Kontrolle der Dokumentation gemäß Z 10.5 lit. a und b und gegebenenfalls der Kontrollen nach Z 10.1.5 lit. c hat die Kessel- bzw. Werksprüfstelle einen Kontrollbericht auszustellen und der Dokumentation über die durchgeführten Untersuchungen bzw. Prüfungen anzuschließen.
 
 - d) Die Untersuchungen am im Betrieb befindlichen Dampfkessel gemäß Z 10.1.5.5 sind von der prüfenden Stelle zu dokumentieren und dem Prüfbuch anzuschließen.
+
+### 11. Löschmittelbehälter für Pulverlöscher
+
+- 11.1 Die Bestimmungen dieser Anlage gelten für Löschmittelbehälter für Pulverlöscher mit einem Druckinhaltsprodukt größer als 1000 bar × Liter einschließlich deren Ausrüstung. Die Löschmittelbehälter stehen dauernd unter Druck oder werden nur im Einsatzfall druckbeaufschlagt.
+
+- 11.2 Für Löschmittelbehälter für Pulverlöscher einschließlich deren Ausrüstung gelten die in Z 11.2.1 angeführten Anforderungen und die in Z 11.2.2 angeführten Überwachungsmaßnahmen.
+
+- 11.2.1 Anforderungen:
+
+  - 1. Die Löschmittelbehälter sind ausschließlich mit dem vom Hersteller festgelegten Löschmittel entsprechend den Herstellerangaben (Bedienungsanleitung) zu befüllen.
+
+  - 2. Die Löschmittelbehälter sind gegenüber dem Löschmittel vor Korrosion zu schützen oder korrosionsbeständig auszuführen.
+
+  - 3. Die Löschmittelbehälter einschließlich deren Ausrüstung sind so zu lagern und aufzustellen, dass mechanische Beschädigungen, Außenkorrosion und thermische Belastungen weitestgehend auszuschließen sind.
+
+- 11.2.2 Überwachungsmaßnahmen:
+
+  - 1. Nach jeder Verwendung (Druckaufbau oder Druckabbau) eines Löschmittelbehälters ist dieser vom Betreiber auf mechanische und thermische Beschädigungen zu kontrollieren.
+
+  - 2. Alle zwei Jahre ist eine äußere Untersuchung gemäß § 40 durch die Kessel- bzw. Werksprüfstelle vorzunehmen.
+
+  - 3. Alle sechs Jahre ist gemäß § 40 eine Funktionsprüfung der Sicherheitseinrichtungen einschließlich der Überprüfung des Ansprechdruckes durch die Kessel- bzw. Werksprüfstelle vorzunehmen oder das Sicherheitsventil gegen ein geprüftes oder neues auszutauschen.
+
+  - 4. Alle zwölf Jahre ist eine innere Untersuchung gemäß § 41 durch die Kessel- bzw. Werksprüfstelle vorzunehmen. Eine Öffnung der Behälter ist nur bei trockener Umgebung zulässig.
+
+  - 5. Nach Reparaturen, Änderungen und Instandsetzungen, die die Integrität des Druckgerätes beeinträchtigen können, ist die Kesselprüfstelle mit der Durchführung von Prüfungen zur Beurteilung der Sicherheit im Betrieb zu beauftragen.
+
+- 11.2.3 Dokumentation:
+
+Die Dokumentation hat nach den Bestimmungen des § 60 zu erfolgen.
+
+- 11.3 Frühere spezielle Prüfprogramme für Löschmittelbehälter:
+
+Alle bisher in Verwendung stehenden speziellen Prüfprogramme für Löschmittelbehälter für Pulverlöscher verlieren mit dem Inkrafttreten dieser Verordnung ihre Gültigkeit.
