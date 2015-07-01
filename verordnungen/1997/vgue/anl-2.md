@@ -3160,7 +3160,7 @@ Blut:
 
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre.
 
-## 2. Einwirkung durch BIOLOGISCHE ARBEITSSTOFFE der Risikogruppen 2, 3 oder 4 (§ 40 Abs. 4 ASchG)
+## 2. Einwirkung durch BIOLOGISCHE ARBEITSSTOFFE der Risikogruppen 2, 3 oder 4 (§ 40 Abs. 5 ASchG)
 
 ### a. Allgemeine Anamnese, Beschwerden:
 
@@ -3498,13 +3498,13 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 
 | FEV1 | = -8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 
@@ -3522,13 +3522,13 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 
 | FEV1 | = -6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
 
-| /Dokumente/Bundesnormen/NOR40161239/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40172378/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 
