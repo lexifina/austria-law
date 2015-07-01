@@ -1,17 +1,35 @@
-### Anlage
+### Anlage 1:
 
-## Muster eines amtlichen Stimmzettels für die Wahl von drei Mitgliedern und drei Ersatzmännern.
+## MUSTER
 
-| Reihung | Name des Richters | Punkte |
+## Amtlicher Stimmzettel
 
-| 1 | 6 |
+## für die Personalsenatswahl
 
-| 2 | 5 |
+## (bei drei Wahlmitgliedern und neun Ersatzmitgliedern)
 
-| 3 | 4 |
+| Reihung | Name der Richterin oder des Richters | Punkte |
 
-| 4 | 3 |
+| 1 | 12 |
 
-| 5 | 2 |
+| 2 | 11 |
 
-| 6 | 1 |
+| 3 | 10 |
+
+| 4 | 9 |
+
+| 5 | 8 |
+
+| 6 | 7 |
+
+| 7 | 6 |
+
+| 8 | 5 |
+
+| 9 | 4 |
+
+| 10 | 3 |
+
+| 11 | 2 |
+
+| 12 | 1 |
