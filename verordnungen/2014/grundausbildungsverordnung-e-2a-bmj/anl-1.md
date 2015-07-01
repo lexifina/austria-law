@@ -138,7 +138,7 @@ Die Lehrgangsteilnehmer/innen sollen ihr Wissen vernetzt darstellen, Rechtsvorsc
 
 3.2. Mündlicher Teil
 
-Als Basis dienen die schriftliche Prüfungsarbeit sowie die in der theoretischen Ausbildung zum Einsatz gelangten und von der Vollzugsdirektion approbierten Lehrbehelfe der einzelnen Unterrichtsmodule. Über deren Inhalte findet ein Prüfungsgespräch aus folgenden Schwerpunktgebieten statt:
+Als Basis dienen die schriftliche Prüfungsarbeit sowie die in der theoretischen Ausbildung zum Einsatz gelangten und vom Bundesministerium für Justiz approbierten Lehrbehelfe der einzelnen Unterrichtsmodule. Über deren Inhalte findet ein Prüfungsgespräch aus folgenden Schwerpunktgebieten statt:
 
 Prüfungs-Schwerpunktgebiet „Recht“
 
