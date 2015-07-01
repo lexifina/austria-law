@@ -430,7 +430,7 @@
 
 | Katastralgemeinde: | Fürnitz (75413) |
 
-| Grundstücksnummern: | 96, 98/1, 111/1, 103/1, .239, .240, 256 |
+| Grundstücksnummern*): | 96, 98/1, 111/1, 111/4, 103/1, .239, .240, 256 |
 
 | Art der Altlast: | Altstandort |
 
@@ -439,6 +439,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+
+| *) Mit der Verordnung BGBl. II Nr. 110/2015 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 111/4 wurde ergänzt. |
 
 | ALTLAST K28: Jungfer Akkumulatorenfabrik |
 

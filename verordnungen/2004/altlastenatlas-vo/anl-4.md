@@ -1240,9 +1240,9 @@
 
 | Datum der Altlastausweisung: | 1.3.2008 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.3.2008 |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 
 | ALTLAST O75: Schlammteiche Vogl |
 

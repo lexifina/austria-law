@@ -292,7 +292,7 @@
 
 | Katastralgemeinde: | Petzelsdorf (22123) |
 
-| Grundstücksnummern: | 213, 214, 240/2 |
+| Grundstücksnummern*): | 213, 240/2, 240/3 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -302,19 +302,19 @@
 
 | Datum der Prioritätenklassifizierung: | 1.4.1993 |
 
+| *) Mit der Verordnung BGBl. II Nr. 110/2015 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 111/4 wurde ergänzt. |
+
 | ALTLAST N20: Raffinerie Vösendorf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Mödling Vösendorf Vösendorf (16126) 878/5, 878/10, 878/11, 878/12 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Vösendorf Vösendorf (16126) 878/5, 878/10, 878/11, 878/12 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 22.4.1993 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 2.2.2000 |
-
-| *) Mit der Verordnung BGBl. II Nr. 113/2011 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .310, .785, 878/3 wurden gestrichen. |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 
 | ALTLAST N21: VOEST-Schredderanlage Laxenburg |
 
@@ -988,15 +988,15 @@
 
 | Katastralgemeinde: | Krems (12114) |
 
-| Grundstücksnummern: | 3369/10, 3395/2, 3503, 3504, 3505 |
+| Grundstücksnummern: | 3395/2, 3503, 3504/1, 3504/2, 3504/3, 3505 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 15.9.2007 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2007 |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 
 | ALTLAST N62: Deponie MA 48 – Eisenbahndreieck |
 

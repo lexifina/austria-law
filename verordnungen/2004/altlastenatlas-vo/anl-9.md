@@ -312,9 +312,9 @@
 
 | Datum der Altlastausweisung: | 15.3.2007 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 1.7.2015 |
 
 | ALTLAST W25: Apparatebau Kravaric |
 
