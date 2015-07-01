@@ -4,7 +4,7 @@
 
 ### 1. Massenanteil an Gerätebatterien
 
-Für die Berechnung des Massenanteils sind die seit Beginn des Kalenderjahres als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Gerätebatterien heranzuziehen. Für das Jahr 2008 sind die ab dem dritten Kalenderquartal als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Batterien heranzuziehen.
+Für die Berechnung des Massenanteils sind die seit Beginn eines Kalenderquartals als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Gerätebatterien heranzuziehen. Für das Jahr 2008 sind die ab dem dritten Kalenderquartal als in Verkehr gesetzten oder zum Eigengebrauch importierten und von Sammel- und Verwertungssystemen gemeldeten Massen an Batterien heranzuziehen.
 
 Der Massenanteil ist getrennt für jedes Sammel- und Verwertungssystem je Kalenderquartal zu ermitteln und ist jeweils bis spätestens zwei Wochen nach Ablauf der Meldefrist gemäß § 24 festzusetzen und wird für die Berechnung des Verpflichtungsanteils des nächstfolgenden Kalenderquartals wirksam.
 
