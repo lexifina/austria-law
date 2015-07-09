@@ -2,18 +2,22 @@
 
 ## Ohrmarken- und Tätowierstempelmuster zur Schweinekennzeichnung
 
-/Dokumente/Bundesnormen/NOR40126363/image001.png
+/Dokumente/Bundesnormen/NOR40172537/image001.jpg
 
-Abbildung 1: Gestaltung der Ohrmarke für Schweine gemäß §§ 7 und 23
+Abbildung 1: Gestaltung der Ohrmarke für Schweine gemäß § 22
 
-/Dokumente/Bundesnormen/NOR40126363/image002.png
+/Dokumente/Bundesnormen/NOR40172537/image002.jpg
 
-Abbildung 2: Gestaltung der Ersatzohrmarke für Schweine gemäß §§ 8 und 23
+Abbildung 1a: alternative Gestaltungsmöglichkeit der Ohrmarke gemäß § 22
 
-/Dokumente/Bundesnormen/NOR40126363/image003.png
+/Dokumente/Bundesnormen/NOR40172537/image003.jpg
 
-Abbildung 3: Gestaltung der Importohrmarke für Schweine gemäß §§ 9 und 23
+Abbildung 2: Gestaltung der Ersatzohrmarke für Schweine gemäß § 23
 
-/Dokumente/Bundesnormen/NOR40126363/image004.png
+/Dokumente/Bundesnormen/NOR40172537/image004.jpg
 
-Abbildung 4: Gestaltung des Tätowierstempels für Schweine gemäß § 10 mit Beispiel für Logo
+Abbildung 3: Gestaltung der Importohrmarke für Schweine gemäß § 24
+
+/Dokumente/Bundesnormen/NOR40172537/image005.jpg
+
+Abbildung 4: Gestaltung des Tätowierstempels für Schweine gemäß § 90 mit Beispiel für Logo

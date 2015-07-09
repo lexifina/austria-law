@@ -10,6 +10,8 @@ Landwirtschaft / Alm;
 
 Landwirtschaft / Tierhalter / Schafe / Herdebuchbetrieb;
 
+Landwirtschaft / Tierhalter / Bienen
+
 Haushalt bzw. Privat / Tierhalter / Geflügel)
 
 Datum der Aufnahme bzw. Beendigung des jeweiligen Betriebstyps
