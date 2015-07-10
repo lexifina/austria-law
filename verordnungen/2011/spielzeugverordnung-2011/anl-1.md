@@ -28,7 +28,7 @@
 
 - 8. Puzzlespiele mit mehr als 500 Teilen,
 
-- 9. mit Druckgas betriebene Gewehre und Pistolen mit Ausnahme von Wassergewehren und -pistolen sowie Bogen zum Bogenschießen, die über 120 cm lang sind,
+- 9. mit Druckgas betriebene Gewehre und Pistolen mit Ausnahme von Wassergewehren und pistolen sowie Bogen zum Bogenschießen, die über 120 cm lang sind,
 
 - 10. Feuerwerkskörper einschließlich Amorces, die nicht speziell für Spielzeug bestimmt sind,
 
@@ -38,7 +38,7 @@
 
 - 13. Produkte, die für den Unterricht an Schulen und für sonstige Ausbildungssituationen unter der Aufsicht eines erwachsenen Ausbildners bestimmt sind, wie wissenschaftliche Geräte,
 
-- 14. elektronische Geräte wie Personalcomputer und Spielkonsolen zum Zugriff auf interaktive Software und angeschlossene Peripheriegeräte, sofern die elektronischen Geräte oder die angeschlossenen Peripheriegeräte nicht speziell für Kinder konzipiert und für diese bestimmt sind, wie speziell konzipierte Personalcomputer, Tastaturen, Joysticks oder Lenkräder,
+- 14. elektronische Geräte wie Personalcomputer und Spielkonsolen zum Zugriff auf interaktive Software und angeschlossene Peripheriegeräte, sofern die elektronischen Geräte oder die angeschlossenen Peripheriegeräte nicht speziell für Kinder konzipiert und für diese bestimmt sind und für sich allein bereits einen Spielwert haben, wie speziell konzipierte Personalcomputer, Tastaturen, Joysticks oder Lenkräder,
 
 - 15. interaktive Software für Freizeit und Unterhaltung wie Computerspiele und ihre Speichermedien (etwa CDs),
 
@@ -48,4 +48,4 @@
 
 - 18. elektrische Transformatoren für Spielzeug,
 
-- 19. Mode-Accessoires für Kinder, die nicht als Spielzeug gedacht sind.
+- 19. Mode-Accessoires für Kinder, die nicht für den Gebrauch beim Spielen gedacht sind.

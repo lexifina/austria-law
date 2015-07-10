@@ -1,22 +1,22 @@
 ### Anlage 5
 
-### Warnhinweise
+## Warnhinweise
 
-### TEIL A
+## TEIL A
 
-### Allgemeine Warnhinweise
+## Allgemeine Warnhinweise
 
 Die Benutzereinschränkungen gemäß § 13 Abs. 1 beinhalten wenigstens das Mindest- oder Höchstalter der Benutzer sowie, wo angemessen, die erforderlichen Fähigkeiten der Benutzer, das Höchst- oder Mindestgewicht des Benutzers sowie den Hinweis, dass das Spielzeug ausschließlich unter Aufsicht von Erwachsenen benutzt werden darf.
 
-### TEIL B
+## TEIL B
 
-### Besondere Warnhinweise und Gebrauchsvorschriften für die Benutzung bestimmter Spielzeugkategorien
+## Besondere Warnhinweise und Gebrauchsvorschriften für die Benutzung bestimmter Spielzeugkategorien
 
 - 1. Spielzeug, das nicht zur Verwendung durch Kinder unter 36 Monaten bestimmt ist
 
 Spielzeug, das für Kinder unter 36 Monaten gefährlich sein könnte, muss einen Warnhinweis tragen, beispielsweise: „Nicht für Kinder unter 36 Monaten geeignet.“ oder „Nicht für Kinder unter drei Jahren geeignet.“ oder einen Warnhinweis in Form der folgenden Abbildung:
 
-/Dokumente/Bundesnormen/NOR40129609/image001.png
+/Dokumente/Bundesnormen/NOR40172519/image001.png
 
 Diese Warnhinweise müssen durch einen kurzen Hinweis – der auch aus der Gebrauchsanweisung hervorgehen kann – auf die besonderen Gefahren ergänzt werden, die diese Vorsichtsmaßregel erforderlich machen.
 
@@ -42,7 +42,7 @@ Neben den in Absatz 1 vorgesehenen Angaben muss chemisches Spielzeug auf der Ver
 
 „Nicht geeignet für Kinder unter … Jahren.1 Benutzung unter Aufsicht von Erwachsenen.“
 
-Als chemisches Spielzeug gelten hauptsächlich: Kästen für chemische Versuche, Kästen für Kunststoff-Vergussarbeiten, Miniaturwerkstätten für Keramik-, Email- und photographische Arbeiten und vergleichbares Spielzeug, das zu einer chemischen Reaktion oder vergleichbaren Stoffänderung während des Gebrauchs führt.
+Als chemisches Spielzeug gelten insbesondere: Kästen für chemische Versuche, Kästen für Kunststoff-Vergussarbeiten, Miniaturwerkstätten für Keramik-, Email- und photographische Arbeiten und vergleichbares Spielzeug, das zu einer chemischen Reaktion oder vergleichbaren Stoffänderung während des Gebrauchs führt.
 
 - 5. Schlittschuhe, Rollschuhe, Inline-Skates, Skate-Boards, Roller und Spielzeugfahrräder für Kinder
 
@@ -64,9 +64,9 @@ In Lebensmitteln enthaltenes Spielzeug oder zusammen mit einem Lebensmittel ange
 
 „Enthält Spielzeug. Beaufsichtigung durch Erwachsene empfohlen.“
 
-- 8. Imitationen von Schutzmasken oder -helmen
+- 8. Imitationen von Schutzmasken oder helmen
 
-Imitationen von Schutzmasken oder -helmen müssen folgenden Warnhinweis tragen:
+Imitationen von Schutzmasken oder helmen müssen folgenden Warnhinweis tragen:
 
 „Dieses Spielzeug bietet keinen Schutz.“
 
@@ -74,7 +74,7 @@ Imitationen von Schutzmasken oder -helmen müssen folgenden Warnhinweis tragen:
 
 Spielzeug, das dazu bestimmt ist, mittels Schnüren, Bändern, elastischen Bändern oder Gurten an Wiegen, Kinderbetten oder Kinderwagen befestigt zu werden, trägt folgenden Warnhinweis auf der Verpackung, der auch dauerhaft an dem Spielzeug angebracht ist:
 
-„Um mögliche Verletzungen durch Verheddern zu verhindern, ist dieses Spielzeug zu entfernen, wenn das Kind beginnt, auf allen Vieren zu krabbeln.“
+„Um mögliche Verletzungen durch Verheddern zu verhindern, ist dieses Spielzeug zu entfernen, wenn das Kind beginnt zu versuchen, auf allen Vieren zu krabbeln.“
 
 - 10. Verpackung für Duftstoffe in Brettspielen für den Geruchssinn, Kosmetikkoffern und Spielen für den Geschmackssinn
 

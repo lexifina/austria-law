@@ -1,14 +1,14 @@
 ### Anlage 2
 
-### Besondere Sicherheitsanforderungen
+## Besondere Sicherheitsanforderungen
 
-I. Physikalische und mechanische Eigenschaften
+### I. Physikalische und mechanische Eigenschaften
 
 - 1. Spielzeug und Teile davon und bei befestigten Spielzeugen deren Befestigungen müssen die erforderliche mechanische Festigkeit und gegebenenfalls die erforderliche Standsicherheit besitzen, um Beanspruchungen bei ihrem Gebrauch standzuhalten, ohne dass durch Bruch oder Verformung das Risiko von Körperverletzungen entsteht.
 
 - 2. Zugängliche Ecken, vorstehende Teile, Seile, Kabel und Befestigungen eines Spielzeugs sind so zu gestalten und herzustellen, dass das Risiko von Verletzungen bei ihrer Berührung so gering wie möglich ist.
 
-- 3. Spielzeug ist so zu gestalten und herzustellen, dass es kein Risiko bzw. nur das geringstmögliche Risiko birgt, das grundsätzlich mit der Verwendung des Spielzeugs durch die Bewegung bestimmter Teile verbunden ist.
+- 3. Spielzeug ist so zu gestalten und herzustellen, dass es kein Risiko bzw. nur das geringstmögliche Risiko in sich birgt, das durch die Bewegung seiner Teile verursacht wird.
 
 - 4. a) Spielzeuge und Teile davon müssen das Risiko der Strangulation ausschließen.
 
@@ -24,13 +24,13 @@ I. Physikalische und mechanische Eigenschaften
 
   - g) Spielzeugverpackungen gemäß lit. e und f, die kugelförmig, eiförmig oder ellipsenförmig sind, sowie abnehmbare Teile solcher Verpackungen oder von zylinderförmigen Spielzeugverpackungen mit abgerundeten Enden müssen solche Abmessungen aufweisen, dass es nicht zu einer Blockierung der Atemwege kommen kann, indem sie sich in Mund oder Rachen verklemmen oder am Eingang zu den unteren Atemwegen stecken bleiben.
 
-  - h) Spielzeug, das mit einem Lebensmittel so verbunden ist, dass das Lebensmittel erst verzehrt werden muss, damit das Spielzeug zugänglich wird, ist verboten. Teile von Spielzeug, die unmittelbar an einem Lebensmittel angebracht sind, müssen die in den lit. c und d genannten Anforderungen erfüllen.
+  - h) Spielzeug, das mit einem Lebensmittel fest auf eine Weise verbunden ist, dass das Lebensmittel erst verzehrt werden muss, damit das Spielzeug zugänglich wird, ist verboten. Teile von Spielzeug, die auf andere Weise unmittelbar an einem Lebensmittel angebracht sind, müssen die in den lit. c und d genannten Anforderungen erfüllen.
 
 - 5. Wasserspielzeug ist so zu gestalten und herzustellen, dass das Risiko eines Nachlassens der Schwimmfähigkeit des Spielzeugs und des dem Kind gebotenen Halts bei der für das Spielzeug empfohlenen Benutzungsart so gering wie möglich ist.
 
 - 6. Spielzeug, zu dessen Innerem Zugang besteht und das somit einen geschlossenen Raum für den Benutzer bildet, muss einen Ausgang besitzen, den die vorgesehenen Benutzer leicht von innen öffnen können.
 
-- 7. Spielzeug, das seinen Benutzern Beweglichkeit verleiht, ist nach Möglichkeit mit dem Spielzeugtyp angepassten Bremsvorrichtungen zu versehen, die der Bewegungsenergie des Spielzeugs angemessen sind. Diese Vorrichtung muss von den Benutzern leicht und ohne das Risiko, dass sie durch Schleudern zu Fall kommen, oder ohne das Risiko sonstiger schädlicher Wirkungen für Benutzer oder Dritte, gebraucht werden können. Die bauartbedingte Höchstgeschwindigkeit von elektrisch angetriebenen Aufsitzfahrzeugen muss so beschränkt werden, dass das Verletzungsrisiko so gering wie möglich ist.
+- 7. Spielzeug, das seinen Benutzern Beweglichkeit verleiht, ist nach Möglichkeit mit dem Spielzeugtyp angepassten Bremsvorrichtungen zu versehen, die der Bewegungsenergie des Spielzeugs angemessen sind. Diese Vorrichtung muss von den Benutzern leicht und ohne das Risiko, dass sie durch Schleudern zu Fall kommen, oder ohne Verletzungsrisiken für Benutzer oder Dritte, gebraucht werden können. Die bauartbedingte Höchstgeschwindigkeit von elektrisch angetriebenen Aufsitzfahrzeugen muss so beschränkt werden, dass das Verletzungsrisiko so gering wie möglich ist.
 
 - 8. Form und Aufbau von Projektilen und die Bewegungsenergie, die diese beim Abschuss durch ein hierfür vorgesehenes Spielzeug entfalten können, sind so zu wählen, dass für den Benutzer des Spielzeugs oder für Dritte unter Berücksichtigung der Art des Spielzeugs keine Verletzungsgefahr besteht.
 
@@ -38,13 +38,13 @@ I. Physikalische und mechanische Eigenschaften
 
   - a) die höchste und niedrigste Temperatur, die von allen zugänglichen Außenseiten erreicht wird, bei Berührung keine Verletzung verursacht, und
 
-  - b) Flüssigkeiten, Dämpfe und Gase in dem Spielzeug keine so hohen Temperaturen oder Drücke erreichen, dass bei ihrem Entweichen – soweit dieses Entweichen für das ordnungsgemäße Funktionieren des Spielzeugs unerlässlich ist – Verbrennungen oder sonstige Körperschäden verursacht werden können.
+  - b) Flüssigkeiten und Gase in dem Spielzeug keine so hohen Temperaturen oder Drücke erreichen, dass bei ihrem Entweichen – soweit dieses Entweichen für das ordnungsgemäße Funktionieren des Spielzeugs unerlässlich ist – Verbrennungen, Verbrühungen oder sonstige Körperschäden verursacht werden können.
 
 - 10. Spielzeug, das dafür konzipiert ist, ein Geräusch abzugeben, ist in Bezug auf die Höchstwerte der durch dieses Spielzeug verursachten Impulsgeräusche und Dauergeräusche so zu gestalten und herzustellen, dass das Geräusch dem Gehör von Kindern nicht schadet.
 
 - 11. Aktivitätsspielzeug ist so herzustellen, dass das Risiko des Quetschens oder Einklemmens von Körperteilen oder des Einklemmens von Kleidungsstücken sowie das Risiko von Stürzen und Stößen und das Risiko des Ertrinkens so gering wie möglich gehalten wird. Insbesondere ist jede Oberfläche eines derartigen Spielzeugs, auf der ein Kind oder mehrere Kinder spielen können, so zu gestalten, dass sie das Gewicht dieser Kinder tragen kann.
 
-II. Entzündbarkeit
+### II. Entzündbarkeit
 
 - 1. Spielzeug darf in der Umgebung des Kindes keinen gefährlichen entzündbaren Gegenstand darstellen. Es muss daher aus Materialien bestehen, die eine oder mehrere der folgenden Bedingungen erfüllen:
 
@@ -68,15 +68,15 @@ II. Entzündbarkeit
 
   - c) die flüchtige und an der Luft entzündbare Verbindungen enthalten, die ein entzündbares oder explosives Gemisch mit Luft bilden können.
 
-III. Chemische Eigenschaften
+### III. Chemische Eigenschaften
 
-- 1. Spielzeug ist so zu gestalten und herzustellen, dass es bei Gebrauch gemäß § 3 Abs. 1 Z 1 die menschliche Gesundheit im Fall der Exposition gegenüber den chemischen Stoffen oder Gemischen, aus denen es besteht, nicht schädigen kann. Spielzeug muss den einschlägigen Rechtsvorschriften für bestimmte Gruppen von Erzeugnissen bzw. über Einschränkungen für bestimmte Stoffe und Gemische entsprechen.
+- 1. Spielzeug ist so zu gestalten und herzustellen, dass bei Gebrauch gemäß § 3 Abs. 1 Z 1 kein Risiko einer Beeinträchtigung der menschlichen Gesundheit im Fall der Exposition gegenüber den chemischen Stoffen oder Gemischen, aus denen es zusammengesetzt ist oder die es enthält, besteht. Spielzeug muss den einschlägigen Rechtsvorschriften für bestimmte Gruppen von Erzeugnissen bzw. über Einschränkungen für bestimmte Stoffe und Gemische entsprechen.
 
 - 2. Spielzeug, bei dem es sich selbst um Stoffe oder Gemische handelt, muss auch
 
   - a) der Chemikalienverordnung 1999 – ChemV, BGBl. II Nr. 81/2000, zuletzt geändert durch BGBl. II Nr. 393/2008,
 
-  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, zuletzt geändert durch BGBl. I Nr. 7/2012, und
+  - b) dem Chemikaliengesetz 1996 – ChemG 1996, BGBl. I Nr. 53/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013, und
 
   - c) der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31. Dezember 2008 in der jeweils geltenden Fassung, – soweit anwendbar – in Bezug auf die Einstufung, Verpackung und Kennzeichnung bestimmter Stoffe und Gemische
 
@@ -106,7 +106,7 @@ entsprechen.
 
 - 8. Unbeschadet der Anwendung der Z 3 und 4 dürfen Nitrosamine und nitrosierbare Stoffe nicht in Spielzeug verwendet werden, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, oder in Spielzeug, das in den Mund gesteckt werden soll, wenn die Migration der Stoffe 0,05 mg/kg für Nitrosamine und 1 mg/kg für nitrosierbare Stoffe entspricht oder diesen Gehalt überschreitet.
 
-- 9. Kosmetikspielzeug wie Puppenschminke muss hinsichtlich der Zusammensetzung und Etikettierung der Kosmetikverordnung, BGBl. II Nr. 375/1999, zuletzt geändert durch BGBl. II Nr. 291/2010, und der Kosmetikkennzeichnungsverordnung, BGBl. Nr. 891/1993, zuletzt geändert durch BGBl. II Nr. 28/2005, entsprechen.
+- 9. Kosmetikspielzeug wie Spiel-Kosmetik für Puppen muss hinsichtlich der Zusammensetzung und Etikettierung der Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel (ABl. Nr. L 342 vom 22. Dezember 2009) entsprechen.
 
 - 10. Spielzeug darf keinen der folgenden allergenen Duftstoffe enthalten:
 
@@ -268,7 +268,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 
 | Arsen | 3,8 | 0,9 | 47 |
 
-| Barium | 4 500 | 1 125 | 56 000 |
+| Barium | 1500 | 375 | 18750 |
 
 | Bor | 1 200 | 300 | 15 000 |
 
@@ -302,7 +302,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 
 Diese Grenzwerte gelten nicht für Spielzeug oder Spielzeugbestandteile, das/die beim Gebrauch gemäß § 3 Abs. 1 Z 1 durch seine/ihre Zugänglichkeit, seine/ihre Funktion, sein/ihr Volumen oder seine/ihre Masse jegliche Gefährdung durch Saugen, Lecken, Verschlucken oder längeren Hautkontakt eindeutig ausschließt/ ausschließen.
 
-IV. Elektrische Eigenschaften
+### IV. Elektrische Eigenschaften
 
 - 1. Bei elektrischem Spielzeug darf die Nennspannung höchstens 24 Volt Gleichspannung oder die entsprechende Wechselspannung betragen, und an keinem zugänglichen Teil dürfen 24 Volt Gleichspannung oder die entsprechende Wechselspannung überschritten werden. Die innere Spannung darf 24 Volt Gleichspannung oder die entsprechende Wechselspannung nur dann überschreiten, wenn sichergestellt ist, dass die Kombination von Spannung und Stromstärke auch bei defektem Spielzeug kein Risiko bildet oder keinen schädlichen Stromschlag verursacht.
 
@@ -314,7 +314,7 @@ IV. Elektrische Eigenschaften
 
 - 5. Elektrisches Spielzeug muss angemessenen Schutz vor Brandgefahren bieten.
 
-- 6. Elektrisches Spielzeug ist so zu gestalten und herzustellen, dass elektrische, magnetische und elektromagnetische Felder und sonstige durch die Betriebsmittel erzeugte Strahlungen auf das für den Betrieb des Spielzeugs notwendige Maß beschränkt werden; ferner muss Spielzeug nach dem allgemein anerkannten Stand der Technik und den einschlägigen Rechtsvorschriften der Union sicher betrieben werden.
+- 6. Elektrisches Spielzeug ist so zu gestalten und herzustellen, dass elektrische, magnetische und elektromagnetische Felder und sonstige durch die Betriebsmittel erzeugte Strahlungen auf das für den Betrieb des Spielzeugs notwendige Maß beschränkt werden; ferner muss Spielzeug nach dem allgemein anerkannten Stand der Technik und den einschlägigen Maßnahmen der Union sicher betrieben werden.
 
 - 7. Spielzeug mit einem elektronischen Steuersystem ist so zu gestalten und herzustellen, dass es auch dann sicher betrieben werden kann, wenn es bei dem elektronischen System zu Störungen kommt oder wenn dieses wegen eines Defekts in ihm selbst oder auf Grund äußerer Einflüsse ausfällt.
 
@@ -322,27 +322,27 @@ IV. Elektrische Eigenschaften
 
 - 9. Der Transformator für elektrisches Spielzeug darf keinen Bestandteil des Spielzeugs bilden.
 
-V. Hygiene
+### V. Hygiene
 
 - 1. Spielzeug ist so zu gestalten und herzustellen, dass es die Anforderungen an Hygiene und Sauberkeit erfüllt, damit jegliches Infektions-, Krankheits- oder Kontaminationsrisiko vermieden wird.
 
 - 2. Spielzeug, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, ist so zu gestalten und herzustellen, dass es gereinigt werden kann. Textilspielzeug muss zu diesem Zweck waschbar sein, es sei denn es enthält einen Mechanismus, der beschädigt werden könnte, wenn er eingeweicht wird. Das Spielzeug muss die Sicherheitsanforderungen auch nach der Reinigung gemäß dieser Ziffer und den Anweisungen des Herstellers erfüllen.
 
-VI. Radioaktivität
+### VI. Radioaktivität
 
 Spielzeug muss allen einschlägigen im Rahmen von Kapitel III des Vertrags zur Gründung der Europäischen Atomgemeinschaft erlassenen Vorschriften entsprechen.
 
 ### Anlage 2, Anhang A
 
-### Liste der CMR-Stoffe und ihrer erlaubten Verwendungen gemäß Anlage 2 Teil III Z 4, 5 und 6
+## Liste der CMR-Stoffe und ihrer erlaubten Verwendungen gemäß Anlage 2 Teil III Z 4, 5 und 6
 
 | Stoff | Einstufung | Erlaubte Verwendung |
 
-| Nickel | CMR 2 | aus nicht rostendem Stahl |
+| Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen“ |
 
 ### Anlage 2, Anhang B
 
-### Einstufung von Stoffen und Gemischen
+## Einstufung von Stoffen und Gemischen
 
 Wegen des Zeitplans für die Durchführung der Verordnung (EG) Nr. 1272/2008 bestehen gleichwertige Arten des Verweises auf eine bestimmte Einstufung, die zu verschiedenen Zeitpunkten zu benutzen sind.
 
@@ -352,7 +352,7 @@ Wegen des Zeitplans für die Durchführung der Verordnung (EG) Nr. 1272/2008 bes
 
 Stoffe
 
-Der Stoff erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder -kategorien:
+Der Stoff erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder kategorien:
 
   - a) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F;
 
@@ -368,7 +368,7 @@ Das Gemisch ist gefährlich im Sinne der Chemikalienverordnung 1999.
 
 - B. Ab dem 1. Juni 2015 anwendbares Kriterium:
 
-Der Stoff oder das Gemisch erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder -kategorien:
+Der Stoff oder das Gemisch erfüllt die Kriterien für eine der folgenden in Anhang I der Verordnung (EG) Nr. 1272/2008 angeführten Gefahrenklassen oder kategorien:
 
   - a) Gefahrenklassen 2.1 bis 2.4, 2.6 und 2.7, 2.8 Typen A und B, 2.9, 2.10, 2.12, 2.13 Kategorien 1 und 2, 2.14 Kategorien 1 und 2, 2.15 Typen A bis F;
 
@@ -421,3 +421,15 @@ Vom 20. Juli 2011 bis zum 31. Mai 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2
 Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemische, die auf Grund der Verordnung (EG) Nr. 1272/2008 als CMR der Kategorie 1A oder 1B oder 2 eingestuft sind.
 
 ### Anlage 2, Anhang C
+
+## Spezifische Grenzwerte für chemische Stoffe, die in Spielzeug verwendet werden, das zur Verwendung durch Kinder unter 36 Monaten bestimmt ist, bzw. in anderem Spielzeug, das dazu bestimmt ist, in den Mund genommen zu werden
+
+| Stoff | CAS-Nummer | Grenzwert |
+
+| TCEP | 115-96-8 | 5 mg/kg (Gehaltsgrenzwert) |
+
+| TCPP | 13674-84-5 5 | 5 mg/kg (Gehaltsgrenzwert) |
+
+| TDCP | 13674-87-8 | 5 mg/kg (Gehaltsgrenzwert) |
+
+| Bisphenol A | 80-05-7 | 0,1 mg/l (Migrationsgrenzwert) entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
