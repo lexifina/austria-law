@@ -1,157 +1,71 @@
 ## ANHANG
 
-MERKMALE DER ZUSAMMENSETZUNG DES HONIGS
+## MERKMALE DER ZUSAMMENSETZUNG DES HONIGS
 
 Honig besteht im Wesentlichen aus verschiedenen Zuckerarten, insbesondere aus Fructose und Glucose sowie aus organischen Säuren, Enzymen und beim Honigsammeln aufgenommenen festen Partikeln. Die Farbe des Honigs reicht von beinahe farblos bis dunkelbraun. Er kann von flüssiger, dickflüssiger oder ganz bis teilweise kristalliner Beschaffenheit sein. Die Unterschiede in Geschmack und Aroma werden vom jeweiligen botanischen Ursprung bestimmt.
 
-Dem Honig darf nichts anderes als Honig beigegeben werden, soll er als Honig in Verkehr gebracht oder als Zutat in einem Erzeugnis verwendet werden. Der Honig muss, soweit möglich, frei von organischen und anorganischen Fremdstoffen sein. Er darf - ausgenommen “Backhonig” gemäß § 4 - keinen fremden Geschmack oder Geruch aufweisen und nicht in Gärung sein und darf weder einen künstlich veränderten Säuregrad haben noch so stark erhitzt worden sein, dass die natürlichen Enzyme vernichtet oder in erheblicher Weise inaktiviert wurden.
+Dem Honig darf nichts anderes als Honig beigegeben werden, soll er als Honig in Verkehr gebracht oder als Zutat in einem Erzeugnis verwendet werden. Der Honig muss, soweit möglich, frei von organischen und anorganischen Fremdstoffen sein. Er darf – ausgenommen „Backhonig“ gemäß § 4 – keinen fremden Geschmack oder Geruch aufweisen und nicht in Gärung sein und darf weder einen künstlich veränderten Säuregrad haben noch so stark erhitzt worden sein, dass die natürlichen Enzyme vernichtet oder in erheblicher Weise inaktiviert wurden.
 
-Mit Ausnahme von “gefiltertem Honig” gemäß § 3 Z 2 lit. f) dürfen dem Honig weder Pollen noch honigeigene Bestandteile entzogen werden, es sei denn, dass dies beim Entziehen von anorganischen oder organischen Fremdstoffen unvermeidlich ist.
+Mit Ausnahme von gefiltertem Honig gemäß § 3 Z 2 lit. f dürfen dem Honig weder Pollen noch andere honigeigene Bestandteile entzogen werden, es sei denn, dass dies beim Entziehen von anorganischen oder organischen Fremdstoffen unvermeidlich ist.
 
 Honig hat folgende Merkmale aufzuweisen:
 
-1. Zuckergehalt
+| 1. | Zuckergehalt |
 
-1.1. Fructose- und Glucosegehalt
+| 1.1. | Fructose- und Glucosegehalt (Summe) |
 
-(Summe)
+| – Blütenhonig | mindestens 60 g/100 g, |
 
-- Blütenhonig mindestens 60 g/100 g,
+| – Honigtauhonig, allein oder in Mischung mit Blütenhonig | mindestens 45 g/100 g. |
 
-- Honigtauhonig, allein oder in
+| 1.2. | Saccharosegehalt |
 
-Mischung mit Blütenhonig mindestens 45 g/100 g.
+| – Im Allgemeinen | höchstens 5 g/100 g. |
 
-1.2. Saccharosegehalt
+| – Honig von Robinie (Robinia pseudoacacia), Luzerne (Medicago sativa), Banksia menziesii,Süßklee (Hedysarum), Roter Eukalyptus (Eucalyptus camadulensis), Eucryphia lucida, Eucryphia milliganii, Citrus spp. | höchstens 10 g/100 g, |
 
-- Im Allgemeinen höchstens 5 g/100 g.
+| – Honig von Lavendel (Lavendula spp.), Borretsch (Borago officinalis | höchstens 15 g/100 g. |
 
-- Honig von Robinie (Robinia
+| 2. | Wassergehalt |
 
-pseudoacacia), Luzerne (Medicago
+| – Im Allgemeinen | höchstens 20%, |
 
-sativa), Banksia menziesii,
+| – Honig von Heidekraut (Calluna) und Backhonig im Allgemeine | höchstens 23%, |
 
-Süßklee (Hedysarum), Roter
+| – Backhonig von Heidekraut (Calluna) | höchstens 25%. |
 
-Eukalyptus (Eucalyptus
+| 3. | Gehalt an wasserunlöslichen Stoffen |
 
-camadulensis), Eucryphia lucida,
+| – Im Allgemeinen | höchstens 0,1 g/100 g, |
 
-Eucryphia milliganii, Citrus
+| – Presshonig | höchstens 0,5 g/100 g. |
 
-spp. höchstens 10 g/100 g,
+| 4. | Elektrische Leitfähigkeit |
 
-- Honig von Lavendel (Lavendula
+| – Nachstehend nicht aufgeführte Honigarten und Mischungen dieser Honigarten | höchstens 0,8 mS/cm, |
 
-spp.), Borretsch (Borago
+| – Honigtauhonig und Kastanienhonig und Mischungen dieser Honigarten mit Ausnahme der nachstehend angeführten Honigarten | mindestens 0,8 mS/cm. |
 
-officinalis) höchstens 15 g/100 g.
+| – Ausnahmen: Honig von Erdbeerbaum (Erica), Eukalyptus, Linden (Tilia spp), Heidekraut (Calluna vulgaris), (Leptospermum), Teebaum (Melaleuca spp.) |
 
-2. Wassergehalt
+| 5. | Gehalt an freien Säuren |
 
-- Im Allgemeinen höchstens 20%,
+| – Im Allgemeinen | höchstens 50 Milliäquivalente Säure pro kg, |
 
-- Honig von Heidekraut (Calluna)
+| – Backhonig | höchstens 80 Milliäquivalente Säure pro kg. |
 
-und Backhonig im Allgemeinen höchstens 23%,
+| 6. | Diastaseindex und Hydroxymethylfurfurolgehalt (HMF), bestimmt nach der Behandlung und Mischung |
 
-- Backhonig von Heidekraut
+| a) Diastaseindex (Schade-Skala): |
 
-(Calluna) höchstens 25%.
+| – Im Allgemeinen mit Ausnahme von Backhonig | mindestens 8, |
 
-3. Gehalt an wasserunlöslichen
+| – Honigarten mit einem geringen natürlichen Enzymgehalt (zB Zitrushonig) und einem HMF-Gehalt von höchstens 15 mg/kg | mindestens 3. |
 
-Stoffen
+| b) HMF |
 
-- Im Allgemeinen höchstens 0,1 g/100 g,
+| – Im Allgemeinen, mit Ausnahme von Backhonig | höchstens 40 mg/kg |
 
-- Presshonig höchstens 0,5 g/100 g.
+| (vorbehaltlich der Bestimmungen unter Buchstabe a) zweiter Gedankenstrich), |
 
-4. Elektrische Leitfähigkeit
-
-- Nachstehend nicht aufgeführte
-
-Honigarten und Mischungen dieser
-
-Honigarten höchstens 0,8 mS/cm,
-
-- Honigtauhonig und Kastanienhonig
-
-und Mischungen dieser Honigarten
-
-mit Ausnahme der nachstehend
-
-angeführten Honigarten mindestens 0,8 mS/cm.
-
-- Ausnahmen: Honig von Erdbeerbaum
-
-(Arbutus unedo), Glockenheide
-
-(Erica), Eukalyptus, Linden
-
-(Tilia spp), Heidekraut (Calluna
-
-vulgaris), (Leptospermum),
-
-Teebaum (Melaleuca spp.)
-
-5. Gehalt an freien Säuren
-
-- Im Allgemeinen höchstens
-
-50 Milliäquivalente Säure
-
-pro kg,
-
-- Backhonig höchstens
-
-80 Milliäquivalente Säure
-
-pro kg.
-
-6. Diastaseindex und
-
-Hydroxymethylfurfurolgehalt (HMF),
-
-bestimmt nach der Behandlung und
-
-Mischung
-
-a) Diastaseindex (Schade-Skala):
-
-- Im Allgemeinen mit Ausnahme
-
-von Backhonig mindestens 8,
-
-- Honigarten mit einem geringen
-
-natürlichen Enzymgehalt (zB
-
-Zitrushonig) und einem
-
-HMF-Gehalt von höchstens
-
-15 mg/kg mindestens 3.
-
-b) HMF
-
-- Im Allgemeinen, mit Ausnahme
-
-von Backhonig höchstens 40 mg/kg
-
-(vorbehaltlich der
-
-Bestimmungen unter
-
-Buchstabe a) zweiter
-
-Gedankenstrich),
-
-- Honig mit angegebenem
-
-Ursprung in Regionen mit
-
-tropischem Klima und
-
-Mischungen solcher Honigarten höchstens 80 mg/kg.
+| – Honig mit angegebenem Ursprung in Regionen mit tropischem Klima und Mischungen solcher Honigarten | höchstens 80 mg/kg. |
