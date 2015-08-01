@@ -110,163 +110,151 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | Anmerkung 5: | Es ist die Bedingung, [Nitrat]/50 + [Nitrit]/3 ≤ 1 einzuhalten (die eckigen Klammern stehen für Konzentrationen in mg/l, und zwar für Nitrate [NO3] und für Nitrite [NO2]). |
 
-| Anmerkung 6: | “Pestizide” bedeuten: |
+| Anmerkung 6: | „Pestizide“ bedeuten: |
 
-| - organische Insektizide, |
+| – organische Insektizide, |
 
-| - organische Herbizide, |
+| – organische Herbizide, |
 
-| - organische Fungizide, |
+| – organische Fungizide, |
 
-| - organische Nematizide, |
+| – organische Nematizide, |
 
-| - organische Akarizide, |
+| – organische Akarizide, |
 
-| - organische Algizide, |
+| – organische Algizide, |
 
-| - organische Rodentizide, |
+| – organische Rodentizide, |
 
-| - organische Schleimbekämpfungsmittel, |
+| – organische Schleimbekämpfungsmittel, |
 
-| - verwandte Produkte (ua. Wachstumsregulatoren) und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. |
+| – verwandte Produkte (ua. Wachstumsregulatoren) |
 
-| Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide ist anzunehmen: |
+| und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. |
 
-| 1. Alachlor |
+| Es brauchen nur solche Pestizide überwacht werden, deren Vorhandensein in einer bestimmten Wasserversorgung anzunehmen ist. Das Vorhandensein folgender Pestizide (einschließlich der relevanten Metaboliten, Abbau- und Reaktionsprodukte) ist anzunehmen: |
 
-| 2. Aldrin und Dieldrin |
+| 1. 2,4-D |
 
-| 3. Amidosulfuron |
+| 2. Alachlor |
+
+| 3. Aldrin |
 
 | 4. Atrazin |
 
-| 5. Bentazone |
+| 5. Azoxystrobin |
 
-| 6. Bromoxynil |
+| 6. Bentazon |
 
-| 7. Buturon |
+| 7. Bromacil |
 
-| 8. 4-(4-Chlor-2-methylphenoxy)-buttersäure (MCPB) einschließlich Salze und Ester - insgesamt als MCPB |
+| 8. Chloridazon |
 
-| 9. (4-Chlor-2-methylphenoxy)-essigsäure (MCPA) einschließlich Salze und Ester - insgesamt als MCPA |
+| 9. Clopyralid |
 
-| 10. 2-(4-Chlor-2-methylphenoxy)-propionsäure(Mecoprop, MCPP) einschließlich Salze und Ester - insgesamt als Mecoprop |
+| 10. Clothianidin |
 
-| 11. Chlorbromuron |
+| 11. Dicamba |
 
-| 12. Chlordan |
+| 12. Dichlorprop |
 
-| 13. Chlortoluron |
+| 13. Dieldrin |
 
-| 14. CL 9673 (als Metabolit von Pyridate) |
+| 14. Dimethachlor |
 
-| 15. Cyanazin |
+| 15. Dimethenamid-P |
 
-| 16. Deltamethrin |
+| 16. Diuron |
 
-| 17. Desethylatrazin |
+| 17. Ethofumesat |
 
-| 18. Desisopropylatrazin |
+| 18. Flufenacet |
 
-| 19. Dicamba |
+| 19. Glufosinat |
 
-| 20. (2,4-Dichlorphenoxy)-essigsäure(2,4-D) einschließlich Salze und Ester - insgesamt als 2,4-D |
+| 20. Glyphosat |
 
-| 21. 2-(2,4-Dichlorphenoxy)-propionsäure(Dichlorprop, 2,4-DP) einschließlich Salze und Ester - insgesamt als Dichlorprop |
+| 21. Heptachlor |
 
-| 22. Dinoseb |
+| 22. Heptachlorepoxid |
 
-| 23. Dinoseb-Acetat |
+| 23. Hexazinon |
 
-| 24. Diuron |
+| 24. Imidacloprid |
 
-| 25. Gluphosinat |
+| 25. Iodosulfuron-methyl |
 
-| 26. Glyphosat |
+| 26. Isoproturon |
 
-| 27. Heptachlor |
+| 27. MCPA |
 
-| 28. Heptachlorepoxid |
+| 28. MCPB |
 
-| 29. Hexachlorbenzol |
+| 29. Mecoprop |
 
-| 30. Isoproturon |
+| 30. Mesosulfuron-methyl |
 
-| 31. Ioxynil |
+| 31. Metalaxyl-M |
 
-| 32. Lindan |
+| 32. Metamitron |
 
-| 33. Linuron |
+| 33. Metazachlor |
 
-| 34. Metazachlor |
+| 34. Metolachlor |
 
-| 35. Metobromuron |
+| 35. Metribuzin |
 
-| 36. Metolachlor |
+| 36. Metsulfuron-methyl |
 
-| 37. Metoxuron |
+| 37. Nicosulfuron |
 
-| 38. Metsulfuron |
+| 38. Pethoxamid |
 
-| 39. Monolinuron |
+| 39. Propazin |
 
-| 40. Neburon |
+| 40. Propiconazol |
 
-| 41. Nicosulfuron |
+| 41. Simazin |
 
-| 42. Orbencarb |
+| 42. Terbuthylazin |
 
-| 43. Primisulfuron |
+| 43. Thiacloprid |
 
-| 44. Prometryn |
+| 44. Thiamethoxam |
 
-| 45. Propazin |
+| 45. Thifensulfuron-methyl |
 
-| 46. Pyridate |
+| 46. Tolylfluanid |
 
-| 47. Rimsulfuron |
+| 47. Tribenuron-methyl |
 
-| 48. Sebuthylazin |
+| 48. Triclopyr |
 
-| 49. Simazin |
+| 49. Triflusulfuron-methyl |
 
-| 50. Terbutryn |
-
-| 51. Terbuthylazin |
-
-| 52. Thifensulfuron |
-
-| 53. Triasulfuron |
-
-| 54. (2,4,5-Trichlorphenoxy)-essigsäure (2,4,5-T) einschließlich Salze und Ester - insgesamt als 2,4,5-T |
-
-| 55. Trifluralin |
-
-| 56. Triflusulfuron-methyl |
-
-| 57. Vinclozolin |
+| 50. Tritosulfuron |
 
 | Anmerkung 7: | Der Parameterwert gilt jeweils für die einzelnen Pestizide. Für Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid ist der Parameterwert 0,030 µg/l. |
 
-| Anmerkung 8: | “Pestizide insgesamt” bezeichnet die Summe aller einzelnen Pestizide, die bestimmt wurden. |
+| Anmerkung 8: | „Pestizide insgesamt“ bezeichnet die Summe aller einzelnen Pestizide, die bestimmt wurden. |
 
 | Anmerkung 9: | Bei den spezifizierten Verbindungen handelt es sich um: |
 
-| - Benzo-(b)-fluoranthen, |
+| – Benzo-(b)-fluoranthen, |
 
-| - Benzo-(k)-fluoranthen, |
+| – Benzo-(k)-fluoranthen, |
 
-| - Benzo-(ghi)-perylen, |
+| – Benzo-(ghi)-perylen, |
 
-| - Inden-(1,2,3-cd)-pyren. |
+| – Inden-(1,2,3-cd)-pyren. |
 
 | Anmerkung 10: | Die spezifizierten Verbindungen sind Chloroform, Bromoform, Dibromchlormethan, Bromdichlormethan. |
 
 | Anmerkung 11: | Dieser Wert gilt jedenfalls am Ausgang der Wasserwerke. Für einen begrenzten Zeitraum, dermaximal sechs Monate nicht übersteigen darf, ist eine Überschreitung des Parameterwertes bis 0,5 mg/l zulässig, |
 
-| - falls sie technisch bedingt ist (zB bei Verwendung von verzinkten Werkstoffen bis zur Bildung einer entsprechenden Schutzschicht) und |
+| – falls sie technisch bedingt ist (zB bei Verwendung von verzinkten Werkstoffen bis zur Bildung einer entsprechenden Schutzschicht) und |
 
-| - wenn sichergestellt ist, dass dieses Wasser nicht für die Zubereitung von Nahrung für Säuglinge verwendet wird. |
+| – wenn sichergestellt ist, dass dieses Wasser nicht für die Zubereitung von Nahrung für Säuglinge verwendet wird. |
 
 | Anmerkung 12: | Der Parameterwert ist spätestens ab 1. Dezember 2003 einzuhalten. Der Parameterwert beträgt bis zum 30. November 2003 für Antimon 10 µg/l und für Arsen 50 µg/l. |
 
@@ -274,7 +262,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 Parameter mit Indikatorfunktion (Indikatorparameter)
 
-Werte von Indikatorparametern stellen Konzentrationen an Inhaltsstoffen, Mikroorganismen oder Strahlenaktivitäten dar, bei deren Überschreitung die Ursache zu prüfen und festzustellen ist, ob bzw. welche Maßnahmen zur Aufrechterhaltung einer einwandfreien Wasserqualität erforderlich sind. Natürliche Gehalte sind, auch wenn sie weit unter dem jeweiligen Wert liegen, vor unerwünschten Veränderungen zu schützen.
+Werte von Indikatorparametern stellen Konzentrationen an Inhaltsstoffen, Mikroorganismen, Radioaktivität oder Strahlendosen dar, bei deren Überschreitung die Ursache zu prüfen und festzustellen ist, ob bzw. welche Maßnahmen zur Aufrechterhaltung einer einwandfreien Wasserqualität erforderlich sind. Natürliche Gehalte sind, auch wenn sie weit unter dem jeweiligen Wert liegen, vor unerwünschten Veränderungen zu schützen.
 
 Chemische und physikalische Indikatorparameter
 
@@ -352,6 +340,10 @@ Radioaktivität (Indikatorparameter)
 
 | Indikatorparameter | Wert | Einheit | Anmerkungen |
 
+| Radon | 100 | Bq/l |
+
 | Tritium | 100 | Bq/l |
 
-| Gesamtrichtdosis | 0,10 | mSv/Jahr | Mit Ausnahme von Tritium, Kalium-40, Radon und Radonzer- fallsprodukten. |
+| Richtdosis | 0,10 | mSv | Richtdosis: Die effektive Folgedosis für die Aufnahme während eines Jahres, die sich aus allen Radionukliden sowohl natürlichen als auch künstlichen Ursprungs ergibt, welche in einem Versorgungssystem für Wasser für den menschlichen Gebrauch nachgewiesen wurden, mit Ausnahme von Tritium, Kalium–40, Radon und kurzlebigen Radon-Zerfallsprodukten.*) |
+
+*) alle Radon-Zerfallsprodukte außer Blei-210 und Polonium-210.

@@ -182,7 +182,7 @@ Bei der Probenahme und der Beurteilung der Probe sind die verschiedenen Stufen d
 
 | 10 bis ≤ 100 | 1 | 1 (Anmerkung 4) |
 
-| 100 bis ≤ 1 000 | 4 | 1 |
+| 100 bis ≤ 1 000 | 4 | 1 (Anmerkung 5) |
 
 | 1 000 bis ≤ 10 000 | 4 + 3 pro 1 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge | 1 + 1 pro 3 300 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 5) |
 

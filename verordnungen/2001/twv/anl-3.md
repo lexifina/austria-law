@@ -12,11 +12,11 @@ Enterokokken (ÖNORM ISO 7899-2)
 
 Pseudomonas aeruginosa (ÖNORM EN 12780)
 
-Bestimmung kultivierbarer Mikroorganismen - Koloniezahl bei
+Bestimmung kultivierbarer Mikroorganismen Koloniezahl bei
 
 22°C (ÖNORM EN ISO 6222)
 
-Bestimmung kultivierbarer Mikroorganismen - Koloniezahl bei 37°C (ÖNORM EN ISO 6222)
+Bestimmung kultivierbarer Mikroorganismen Koloniezahl bei 37°C (ÖNORM EN ISO 6222)
 
 Clostridium perfringens (einschließlich Sporen) Membranfiltration, dann anaerobe Bebrütung der Membran auf m-CP-Agar (siehe Anmerkung 1) bei 44 ± 1°C über 21 ± 3 Stunden. Auszählen aller dunkelgelben Kolonien, die nach einer Bedampfung mit Ammoniumhydroxid über eine Dauer von 20 bis 30 Sekunden rosafarben oder rot werden.
 
@@ -167,3 +167,47 @@ Organisch gebundener Kohlenstoff
 Trübung (Anmerkung 1)
 
 | Anmerkung 1: | Für die Kontrolle der Trübung von aufbereitetem Oberflächenwasser sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das angewandte Analyseverfahren mindestens geeignet ist, dem Parameterwert entsprechende Konzentrationen mit einer Richtigkeit von 25%, einer Präzision von 25% und einer Nachweisgrenze von 25% zu messen. |
+
+4. Leistungsmerkmale der Analysemethoden für Radionuklide:
+
+| Radionuklide | Nachweisgrenze (Anm. 1, 2) | Anmerkungen |
+
+| Tritium | 10 Bq/l | Anm. 3 |
+
+| Radon | 10 Bq/l | Anm. 3 |
+
+| U-238 | 0,02 Bq/l |
+
+| U-234 | 0,02 Bq/l |
+
+| Ra-226 | 0,04 Bq/l |
+
+| Ra-228 | 0,02 Bq/l | Anm. 4 |
+
+| Pb-210 | 0,02 Bq/l |
+
+| Po-210 | 0,01 Bq/l |
+
+| C-14 | 20 Bq/l |
+
+| Sr-90 | 0,4 Bq/l |
+
+| Pu-239/Pu-240 | 0,04 Bq/l |
+
+| Am-241 | 0,06 Bq/l |
+
+| Co-60 | 0,5 Bq/l |
+
+| Cs-134 | 0,5 Bq/l |
+
+| Cs-137 | 0,5 Bq/l |
+
+| I-131 | 0,5 Bq/l |
+
+Anmerkung 1: Die Nachweisgrenze ist zu berechnen nach der Norm ISO 11929: „Determination of the characteristic limits (decision threshold, detection limit and limits of the confidence interval) for measurements of ionizing radiation – Fundamentals and application“ mit Abweichungswahrscheinlichkeiten der 1. und 2. Art von jeweils 0,05.
+
+Anmerkung 2: Messunsicherheiten sind zu berechnen und zu melden als vollständige Standardunsicherheiten oder als erweiterte Standardunsicherheiten mit einem Erweiterungsfaktor von 1,96 gemäß dem ISO-Leitfaden „Guide for the Expression of Uncertainty in Measurement“.
+
+Anmerkung 3: Die Nachweisgrenze für Tritium und Radon liegt bei 10 % des Parameterwerts von 100 Bq/l.
+
+Anmerkung 4: Diese Nachweisgrenze gilt nur für die Erstprüfung im Hinblick auf die Richtdosis für eine neue Wasserquelle. Falls die Erstprüfung keinen plausiblen Grund dafür ergibt, dass Ra-228 20 % der abgeleiteten Konzentration überschreitet, kann die Nachweisgrenze auf 0,08 Bq/l für spezifische Routinemessungen für das Nuklid Ra-228 erhöht werden, bis eine anschließende erneute Kontrolle erforderlich ist.
