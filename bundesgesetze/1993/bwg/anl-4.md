@@ -72,7 +72,7 @@
 
   - a) Aktien, gleichwertigen Beteiligungen in Abhängigkeit von der Rechtsform des betroffenen Kreditinstitutes, mit Anteilen verknüpften Instrumenten oder gleichwertigen unbaren Zahlungsinstrumenten bei nicht börsennotierten Kreditinstituten, sofern die genannten Instrumente ausgegeben wurden und diese verbrieft und handelbar sind.
 
-  - b) Kapitalinstrumente, die den Kriterien des Art. 52 oder des Art. 63 der Verordnung (EU) Nr. 575/2013 entsprechen oder andere Instrumente, die vollständig in Kapitalinstrumente gemäß Art. 52 der Verordnung (EU) Nr. 575/2013 umgewandelt oder wertmäßig abgeschrieben werden können und die Bonität des Kreditinstitutes hinreichend widerspiegeln sowie als variable Vergütungsinstrumente geeignet sind.
+  - b) Kapitalinstrumente, die den Kriterien des Art. 52 oder des Art. 63 der Verordnung (EU) Nr. 575/2013 entsprechen oder andere Instrumente, die vollständig in Kapitalinstrumente gemäß Art. 28 der Verordnung (EU) Nr. 575/2013 umgewandelt oder wertmäßig abgeschrieben werden können und die Bonität des Kreditinstitutes hinreichend widerspiegeln sowie als variable Vergütungsinstrumente geeignet sind.
 
 Die genannten Instrumente unterliegen einer geeigneten Zurückstellungspolitik, die darauf abstellt, die Anreize an den längerfristigen Interessen des betreffenden Kreditinstitutes auszurichten. Die FMA kann Beschränkungen hinsichtlich der Art und Gestaltung dieser Instrumente auferlegen oder, sofern dies angemessen ist, bestimmte Instrumente verbieten. Die oben genannten Grundsätze sind sowohl auf den Anteil der gemäß Z 12 zurückgestellten variablen Vergütung als auch auf den Anteil der nicht zurückgestellten variablen Vergütung anzuwenden.
 
