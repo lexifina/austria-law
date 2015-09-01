@@ -1,188 +1,156 @@
 ### Anlage A4B
 
-LEHRPLAN DES KOLLEGS AN HANDELSAKADEMIEN FÜR BERUFSTÄTIGE
+### Lehrplan des Kollegs an Handelsakademien für Berufstätige
 
-## I. STUNDENTAFEL 1
+### I. Allgemeines Bildungsziel
 
-## (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+Das Kolleg an Handelsakademien für Berufstätige hat gemäß § 75 Schulorganisationsgesetz die Aufgabe, Absolventinnen und Absolventen von höheren Schulen ergänzend das Bildungsgut einer Handelsakademie zu vermitteln.
 
-| A. Pflichtgegenstände | Wochenstunden Semester | Summe | Lehr-verpflich-tungs-gruppe |
+Der Ausbildungsgang am Kolleg an Handelsakademien für Berufstätige wird durch eine Diplomprüfung abgeschlossen.
 
-| 1. | 2. | 3. | 4. |
+Im Übrigen findet das allgemeine Bildungsziel der Handelsakademie auf das Kolleg an Handelsakademien für Berufstätige Anwendung (siehe Anlage A1).
 
-| Kernbereich |
+### II. Allgemeine didaktische Grundsätze
 
-| 1. | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
+Wie im Lehrplan der Handelsakademie (siehe Anlage A1) mit Ausnahme des Teils „Praxis und andere Formen des Praxiserwerbes“.
 
-| 2. | Englisch einschließlich Wirtschaftssprache | 2 | 2 | 2 | 2 | 8 | I |
+### III. Unterrichtsprinzipien
 
-| 3. | Lebende Fremdsprache 2 | 4 | 4 | 3 | 3 | 14 | (I) |
+Wie im Lehrplan der Handelsakademie (Anlage A 1).
 
-| 4. | Ökologie und Warenlehre | 1 | 1 | – | – | 2 | III |
+### IV. Stundentafel1
 
-| 5. | Mathematik und angewandte Mathematik | 1 | 1 | – | – | 2 | I |
+### (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
-| 6. | Betriebswirtschaft | 4 | 4 | 4 | 3 | 15 | I |
+| A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrver-pflich-tungs-gruppe |
 
-| 7.–8. | Betriebswirtschaftliche Übungen und Projektmanagement 3 |
+| 1. | 2. | 3. | 4. | Summe |
 
-| 7. | Businesstraining und Übungsfirma | 1 | 1 | 4 | – | 6 | I |
+| A.1 | Stammbereich2 |
 
-| 8. | Qualitätsmanagement und Case Studies | – | – | 1 | 1 | 2 | I |
+| 1. | Persönlichkeit und Bildungskarriere | 6 |
 
-| 9. | Rechnungswesen und Controlling 3 | 4 | 4 | 4 | 4 | 16 | I |
+| 1.1 | Religion | 1 | 1 | 1 | 1 | 4 | (III) |
 
-| 10. | Wirtschaftsinformatik | 2 | 2 | – | – | 4 | I |
+| 1.2 | Kundenorientierung und Verkauf, Business Behaviour | - | 1 | 1 | - | 2 | II |
 
-| 11. | Informations- und Officemanagement 4 | 3 | 3 | – | – | 6 | III |
+| 2. | Sprachen und Kommunikation | 22 |
 
-| 12. | Politische Bildung und Recht | – | – | 2 | 2 | 4 | III |
+| 2.1 | Englisch einschließlich Wirtschaftssprache | 2 | 2 | 2 | 2 | 8 | I |
 
-| 13. | Volkswirtschaft | – | – | 2 | 2 | 4 | III |
+| 2.2 | Lebende Fremdsprache3 | 4 | 4 | 3 | 3 | 14 | (I) |
 
-| Summe Kernbereich | 23 | 23 | 23 | 18 | 87 |
+| 3. | Entrepreneurship – Wirtschaft und Management | 57 |
 
-| Rahmen für schulautonome Lehrplanbestimmungen | 18–26 | 18–26 | 15–22 | 15–26 |
+| 3.1 | Betriebswirtschaft | 4 | 4 | 3 | 4 | 15 | I |
 
-| Fachbereich 5 |
+| 3.2 | Unternehmensrechnung4 | 4 | 5 | 3 | 4 | 16 | I |
 
-| 14. | Projektmanagement und Projektarbeit 3 | – | – | 1 | 1 | 2 | I |
+| 3.3 | Business Training, Projektmanagement, Übungsfirma und Case Studies4 | 1 | 1 | 5 | 1 | 8 | I |
 
-| 15. | Ausbildungsschwerpunkt 3 5 6 |
+| 3.4 | Wirtschaftsinformatik | 2 | 2 | - | - | 4 | I |
 
-| oder Fachrichtung 3 5 7 | – | – | 4 | 3 | 7 | I |
+| 3.5 | Officemanagement und angewandte Informatik4 | 3 | 3 | - | - | 6 | II |
 
-| 16. | Seminare 8 9 | 0–10 | I–IV 10 |
+| 3.6 | Recht | - | - | 2 | 2 | 4 | III |
 
-| Gesamtwochenstundenzahl | 23 | 23 | 28 | 22 | 95 |
+| 3.7 | Volkswirtschaft | - | - | 2 | 2 | 4 | III |
 
-| Rahmen für schulautonome Lehrplanbestimmungen | 20–28 | 20–28 | 20–28 | 20–28 |
+| 4. | Mathematik und Naturwissenschaften | 4 |
 
-| 15A | Ausbildungsschwerpunkt |
+| 4.1 | Mathematik und angewandte Mathematik | 1 | 1 | - | - | 2 | I |
 
-| A.1 | Controlling und Jahresabschluss | I |
+| 4.2 | Technologie, Ökologie und Warenlehre | 1 | 1 | - | - | 2 | III |
 
-| A.2 | Internationale Geschäftstätigkeit mit Marketing | I |
+| Wochenstundenzahl Stammbereich | 23 | 25 | 22 | 19 | 89 |
 
-| A.3 | Entrepreneurship und Management | I |
+| A.2 | Schulautonomer Erweiterungsbereich5 |
 
-| A.4 | Multimedia und Webdesign | I |
+| 2.1 | Ausbildungsschwerpunkt6 7 | - | - | 3 | 4 | 7 | I |
 
-| A.5 | Netzwerkmanagement | I |
+| 2.2 | Seminar(e)8 | - | - | - | - | 0-10 | I/III9 |
 
-| A.6 | Softwareentwicklung | I |
+| A.3 | Verbindliche Übungen5 | - | - | - | - | 0-10 | I-III |
 
-| A.7 | Digital Business | I |
+| Gesamtwochenstundenzahl | 23 | 25 | 25 | 23 | 96 |
 
-| A.8 | Transportmanagement | I |
+| B. | Freigegenstände5 |
 
-| A.9 | Schulautonomer Ausbildungsschwerpunkt 11 | I |
+| C. | Unverbindliche Übungen5 |
 
-| 15B | Fachrichtung |
+| D. | Förderunterricht |
 
-| B.1 | Fachrichtung Controlling und Accounting | I |
+_______________
 
-| B.2 | Fachrichtung Internationale Wirtschaft mit Fremdsprache(n) und Kultur | I |
+1 Die Stundentafel kann nach den Bestimmungen des V. Abschnittes schulautonom geändert werden.
 
-| B.3 | Fachrichtung Entrepreneurship und Management mit autonomem Geschäftsfeld | I |
+2 Die Pflichtgegenstände des Stammbereiches sind thematisch in Cluster gruppiert.
 
-| B.4 | Fachrichtung Informationsmanagement und Informationstechnologie | I |
+3 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 
-| B.5 | Fachrichtung Logistikmanagement und Speditionswirtschaft | I |
+4 Mit Computerunterstützung.
 
-| B.6 | Schulautonome Fachrichtung 12 | I |
+5 Schulautonome Festlegung gemäß den Bestimmungen des V. Abschnittes.
 
-| Freigegenstände, unverbindliche Übungen, freiwilliges Betriebpraktikum, Förderunterricht |
+6 Der Lehrstoff der im Abschnitt A.2 (Schulautonomer Erweiterungsbereich) angeführten wählbaren Ausbildungsschwerpunkte ist für das dritte Semester für vier Wochenstunden und für das vierte Semester für drei Wochenstunden konzipiert.
 
-| B. | Freigegenstände |
-
-| Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4). |
-
-| C. | Unverbindliche Übungen |
-
-| Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4). |
-
-| D. | Freiwilliges Betriebspraktikum |
-
-| Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4). |
-
-| F. | Förderunterricht |
-
-| Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4). |
-
-________________
-
-1 Die Stundentafel kann nach den Bestimmungen des Abschnittes IV schulautonom abgeändert werden.
-
-2 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-
-3 Mit Computerunterstützung.
-
-4 Mit computerunterstützter Textverarbeitung.
-
-5 Schulautonome Festlegung gemäß den Bestimmungen des Abschnittes IV.
-
-6 Bei einer Gesamtstundenanzahl von sechs bis acht Semesterwochenstunden ist ein Ausbildungsschwerpunkt gegeben. Der Lehrstoff der im VI. Abschnitt angeführten wählbaren Ausbildungsschwerpunkte ist pro Semester für jeweils zwei Semesterwochenstunden konzipiert.
-
-7 Bei einer Gesamtstundenanzahl von neun bis 16 Wochenstunden ist eine Fachrichtung gegeben. Der Lehrstoff der im VI. Abschnitt angeführten Pflichtgegenstände der Fachrichtung ist pro Semester für jeweils drei Wochenstunden konzipiert.
+7 In Amtsschriften ist der schulautonom festgelegte Ausbildungsschwerpunkt bzw. sind die schulautonom festgelegten Ausbildungsschwerpunkte anzuführen.
 
 8 In Amtsschriften ist das schulautonom festgelegte Seminar bzw. sind die schulautonom festgelegten Seminare anzuführen.
 
-9 Der Lehrstoff der im VI. Abschnitt angeführten wählbaren Seminare ist jeweils für drei Semesterwochenstunden konzipiert.
+9 Schulautonome Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind in Lehrverpflichtungsgruppe I, die übrigen Seminare in Lehrverpflichtungsgruppe III einzustufen.
 
-10 Schulautonom geschaffene Seminare mit betriebswirtschaftlichem Schwerpunkt und Fremdsprachenseminare sind grundsätzlich in Lehrverpflichtungsgruppe I einzustufen, sprachliche Seminare, welche jedoch die kommunikative Kompetenz erweitern, sind in Lehrverpflichtungsgruppe II, die übrigen Seminare in Lehrverpflichtungsgruppe III, Praxisseminare in IV einzustufen.
+### V. Schulautonome Lehrplanbestimmungen
 
-11 In Amtsschriften ist die Bezeichnung des schulautonomen Ausbildungsschwerpunktes anzuführen.
+### Allgemeine Bestimmungen
 
-12 In Amtsschriften ist die Bezeichnung der schulautonomen Fachrichtung anzuführen.
+Wie im Lehrplan der Handelsakademie (Anlage A1).
 
-## II. ALLGEMEINES BILDUNGSZIEL
+### Schulautonome Abweichungen von der Stundentafel
 
-### Gesetzlicher Auftrag der Schulart:
+Die Stundentafel ist im Bereich der Pflichtgegenstände in vier Cluster gegliedert, in welchen Unterrichtsgegenstände zusammengefasst sind, die sich inhaltlich und thematisch ergänzen. Durch schulautonome Lehrplanbestimmungen können im Stammbereich, ausgenommen ist der Pflichtgegenstand „Religion“, Abweichungen von der Stundentafel unter Beachtung folgender Bestimmungen vorgenommen werden:
 
-Das Kolleg an Handelsakademien für Berufstätige hat die Aufgabe, Absolventinnen und Absolventen von höheren Schulen anderer Art das berufsspezifische Bildungsgut der Handelsakademie ergänzend zu vermitteln.
+- 1. Das Stundenausmaß der lehrplanmäßig festgelegten Pflichtgegenstände kann verschoben werden, wobei die Gesamtsemesterwochenstundenzahl von 25 nicht überschritten werden darf. Jeder Ausbildungsschwerpunkt hat sieben Semesterwochenstunden zu umfassen.
 
-Die Ausbildung am Kolleg der Handelsakademie für Berufstätige wird durch eine Diplomprüfung beendet.
+- 2. Neue Pflichtgegenstände dürfen im Stammbereich nicht geschaffen werden, außer gemäß Z 4.
 
-Leitziele:
+- 3. Diese Veränderungen unterliegen der Beschränkung, dass Pflichtgegenstände mit einer Gesamtsemesterstundenzahl von bis zu vier um höchstens eine Semesterwochenstunde und Pflichtgegenstände mit fünf bis zehn Gesamtsemesterwochenstunden um höchstens zwei Semesterwochenstunden sowie Pflichtgegenstände mit mehr als zehn Gesamtsemesterwochenstunden um höchstens drei Semesterwochenstunden verändert werden dürfen.
 
-Es gelten sinngemäß die Leitziele der Handelsakademie (Anlage A1).
+- 4. Der Pflichtgegenstand „Lebende Fremdsprache“ (mit Bezeichnung der Fremdsprache) kann auf bis zu sieben Gesamtwochenstunden reduziert werden. Mit dem frei werdenden Stundenausmaß kann eine weitere lebende Fremdsprache vorgesehen werden. Der Pflichtgegenstand „Lebende Fremdsprache“ (mit Bezeichnung der Fremdsprache) kann aber auch bis zu Null Gesamtsemesterstunden reduziert werden, wenn diese dem schulautonomen Erweiterungsbereich gewidmet sind.
 
-## III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+- 5. Anstelle des schulautonom festgelegten Ausbildungsschwerpunktes können die für diesen vorgesehenen sieben Gesamtsemesterwochenstunden zur Erhöhung der Stundenanzahl der Pflichtgegenstände im Stammbereich verwendet werden
 
-Es gelten die didaktischen Grundsätze der Handelsakademie unter Berücksichtigung der Eingangsvoraussetzungen der Studierenden und der Gegebenheiten des Kollegs an Handelsakademien für Berufstätige (siehe Anlage A1).
+- 6. Das Semesterwochenstundenausmaß des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“ darf nicht vermindert werden.
 
-## IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+- 7. Wird das Ausmaß von Pflichtgegenständen um mehr als eine Semesterwochenstunde verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren. Aus jedem Cluster, ausgenommen „Persönlichkeit und Bildungskarriere“, können weiters bis zu drei Semesterwochenstunden in den schulautonomen Erweiterungsbereich zugunsten weiterer im Abschnitt VII, Unterabschnitt A.2.1, vorgesehener Ausbildungsschwerpunkte zu je sieben Wochenstunden (drei bzw. vier Wochenstunden pro Semester) verschoben werden.
 
-Sinngemäß wie im Lehrplan der Handelsakademie (Anlage A1).
+- 8. Seminare, Verbindliche Übungen, Freigegenstände und Unverbindliche Übungen können von den Schulen autonom, nach regionaler Notwendigkeit, geschaffen werden. Ein entsprechender kompetenz- und lernergebnisorientierter Lehrplan ist zu erstellen.
 
-### Abweichend davon:
+- 9. Seminare können schulautonom im Gesamtausmaß von höchstens zehn Semesterwochenstunden angeboten werden, wobei ein Kompetenzmodul gemäß dem VII. Abschnitt zwei Semesterwochenstunden entspricht. Im erforderlichen Ausmaß sind Pflichtgegenstände des Stammbereiches zu reduzieren und/oder die Semesterwochenstunden des Ausbildungsschwerpunktes zu verwenden.
 
-### Besondere Bestimmungen:
+- 10. Verbindliche Übungen können schulautonom im Gesamtausmaß von höchstens zehn Semesterwochenstunden angeboten werden. Im erforderlichen Ausmaß sind Pflichtgegenstände des Stammbereiches zu reduzieren und/oder sieben Semesterwochenstunden des Ausbildungsschwerpunktes zu verwenden.
 
-Durch schulautonome Lehrplanbestimmungen können im Kernbereich (2. – 13.) – ausgenommen ist der Pflichtgegenstand „Religion“ – Abweichungen von der Stundentafel unter Beachtung folgender Bestimmungen vorgenommen werden:
-
-- – Das Stundenausmaß der lehrplanmäßig festgelegten Pflichtgegenstände kann unter Beachtung des Stundenrahmens der einzelnen Semester verändert werden.
-
-- – Diese Veränderungen unterliegen der Beschränkung, dass Pflichtgegenstände mit einer Gesamtsemesterstundenzahl von bis zu vier Semesterwochenstunden um höchstens eine Semesterwochenstunde und Pflichtgegenstände mit fünf bis zehn Gesamtsemesterwochenstunden um höchstens zwei Semesterwochenstunden sowie Pflichtgegenstände mit mehr als zehn Gesamtsemesterwochenstunden um höchstens drei Semesterwochenstunden verändert werden dürfen.
-
-- – Der Pflichtgegenstand „Lebende Fremdsprache“ bezieht sich auf eine lebende Fremdsprache. Dieser kann durch schulautonome Lehrplanbestimmungen auch auf Null Gesamtsemesterstunden reduziert werden, wenn mehr als acht Gesamtwochenstunden einer Fachrichtung mit Informationstechnologie und Informationsmanagement gewidmet sind.
-
-- – Das Semesterwochenstundenausmaß der Pflichtgegenstände „Businesstraining und Übungsfirma“ und „Qualitätsmanagement und Case Studies“ darf nicht vermindert werden.
-
-- – Wird das Wochensemesterstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
-
-Im Rahmen der durch Reduktionen im Kernbereich frei werdenden Wochenstunden kann durch schulautonome Lehrplanbestimmungen ein geändertes Stundenausmaß der im Lehrplan vorgesehenen Pflichtgegenstände des Ausbildungsschwerpunktes bzw. der Fachrichtung sowie der Seminare innerhalb der vorgegebenen Bandbreiten vorgesehen werden. Der Ausbildungsschwerpunkt hat mindestens sechs Wochenstunden zu umfassen; die Verteilung auf die einzelnen Semester kann schulautonom erfolgen. Diesfalls sind schulautonom die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
-
-Ferner können im Rahmen der durch Reduktionen im Kernbereich frei werdenden Wochenstunden schulautonome Seminare, schulautonome Ausbildungsschwerpunkte oder schulautonome Fachrichtungen geschaffen werden. Für diese sind zusätzliche Lehrplanbestimmungen (Bezeichnung des Seminars, des Ausbildungsschwerpunktes und der Fachrichtung und deren Pflichtgegenstände, Bildungs- und Lehraufgabe und Lehrstoff) zu erlassen. Bei Schaffung einer schulautonomen Fachrichtung dürfen höchstens vier Pflichtgegenstände vorgesehen werden.
-
-Das Wochenstundenausmaß des Pflichtgegenstandes „Projektmanagement und Projektarbeit“ ist nicht verschiebbar mit insgesamt zwei Semesterwochenstunden festzulegen.
+- 11. Im Falle der schulautonomen Festlegung des Ausbildungsschwerpunktes „Management für (schulautonomes Geschäftsfeld)“ sind schulautonom ein den Ausbildungsziel der Handelsakademie entsprechendes Geschäftsfeld sowie die entsprechenden Bildungs- und Lehraufgaben sowie Lehrstoffe festzulegen.
 
 Ferner können durch schulautonome Lehrplanbestimmungen weitere Freigegenstände und unverbindliche Übungen sowie ein zusätzlicher Förderunterricht festgelegt werden; für im Lehrplan nicht vorgesehene Freigegenstände und unverbindliche Übungen sind zusätzliche Lehrplanbestimmungen (Bildungs- und Lehraufgabe und Lehrstoff) zu erlassen.
 
-## V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+Die Gesamtsemesterwochenstundenzahl von 30 pro Semester darf nicht überschritten werden und die Gesamtwochenstundenzahl der Ausbildung darf höchstens 108 (ohne Freigegenstände, Unverbindliche Übungen und Förderunterricht) betragen.
 
-### (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+Gemäß § 1 Abs. 4 der Eröffnungs- und Teilungszahlenverordnung, BGBl Nr. 86/1981 in der jeweils geltenden Fassung, besteht die Möglichkeit, Eröffnungs- und Teilungszahlen im Rahmen der zur Verfügung stehenden Ressourcen (unter Bedachtnahme auf den jeweiligen Lehrplan sowie allfällige schulautonome Veränderung der Stundentafel) schulautonom festzulegen.
+
+Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, dass die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen.
+
+Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbstständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+
+Die Anzahl der Wochenstunden, die in Form der Sozialphase geführt wird, hat mindestens 50 % der Gesamtwochenstunden pro Semester und Ausbildungsgang zu betragen. Eine diesbezügliche Aufteilung in Sozialphase und Individualphase ist der zuständigen Schulbehörde vorzulegen.
+
+### Bestimmungen bezüglich integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL)
+
+Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgenommen die Pflichtgegenstände „Religion“ und „Englisch einschließlich Wirtschaftssprache“) mindestens 36 Unterrichtsstunden pro Semester in Abstimmung mit dem Pflichtgegenstand „Englisch einschließlich Wirtschaftssprache“ in englischer Sprache zu unterrichten. Die Festlegung der Pflichtgegenstände und des Stundenausmaßes in den einzelnen Pflichtgegenständen hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Unberührt bleibt die Möglichkeit der Anordnung der Verwendung einer lebenden Fremdsprache als Unterrichtssprache (Arbeitssprache) gemäß § 17 Abs. 3 Schulunterrichtsgesetz für Berufstätige, Kollegs und Vorbereitungslehrgänge.
+
+### VI. Lehrpläne für den Religionsunterricht
+
+(Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012)
 
 - 1. Katholischer Religionsunterricht
 
@@ -194,11 +162,11 @@ Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
 
 - 3. Altkatholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 279/1965.
+Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 
 - 4. Islamischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011.
 
 - 5. Israelitischer Religionsunterricht
 
@@ -208,172 +176,346 @@ Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinnge
 
 Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
 
-- 7. Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage Siehe die Bekanntmachung BGBl. Nr. 239/1988.
+- 7. Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
+
+Siehe die Bekanntmachung BGBl. Nr. 239/1988.
 
 - 8. Orientalisch-orthodoxer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
 
-- 9. Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr. 441/1991.
+- 9. Griechisch-orientalischer (orthodoxer) Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 225/2011.
 
 - 10. Buddhistischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 255/1992.
+Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
 
-## VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+- 11. Freikirchlicher Religionsunterricht
 
-## A. PFLICHTGEGENSTÄNDE
+Siehe die Bekanntmachung BGBl. II Nr. 194/2014.
 
-## 2. ENGLISCH EINSCHLIESSLICH WIRTSCHAFTSSPRACHE
+### VII. Bildungs- und Lehraufgaben, Lehrstoffe und didaktische Grundsätze der Cluster und Pflichtgegenstände
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+### A. Pflichtgegenstände
 
-## 3. LEBENDE FREMDSPRACHE
+## A.1 Stammbereich
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+### 1. PERSÖNLICHKEIT UND BILDUNGSKARRIERE
 
-## 4. ÖKOLOGIE UND WARENLEHRE
+## 1.1 Religion
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
 
-## 5. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+## 1.2 Kundenorientierung und Verkauf, Business Behaviour
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4) mit Ausnahme jener, das Pflichtpraktikum betreffenden Teile.
 
-## 6. BETRIEBSWIRTSCHAFT
+### 2. SPRACHEN UND KOMMUNIKATION
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+## 2.1 Englisch einschließlich Wirtschaftssprache
 
-## 7. – 8. BETRIEBSWIRTSCHAFTLICHE ÜBUNGEN UND PROJEKTMANAGEMENT
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
 
-## 7. BUSINESSTRAINING UND ÜBUNGSFIRMA
+## 2.2 Lebende Fremdsprache
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4), mit der Maßgabe, dass der Lehrstoff des 3. und 4. Semesters im 3. Semester vermittelt wird.
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
 
-## 8. QUALITÄTSMANAGEMENT UND CASE STUDIES
+### 3. ENTREPRENEURSHIP – WIRTSCHAFT UND MANAGEMENT
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+### 3.1 Betriebswirtschaft
 
-## 9. RECHNUNGSWESEN UND CONTROLLING
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4) mit Ausnahme jener, das Pflichtpraktikum betreffenden Teile.
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+## 3.2 Unternehmensrechnung
 
-## 10. WIRTSCHAFTSINFORMATIK
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+## 3.3 Business Training, Projektmanagement, Übungsfirma und Case Studies
 
-## 11. INFORMATIONS- UND OFFICEMANAGEMENT
+### Didaktische Grundsätze:
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Entrepreneurship Education sowie der Einsatz moderner IT-Techniken zur Lösung der Aufgabenstellungen sind wesentliche Bestandteile von Lernarrangements. Praxisorientierte Aufgabenstellungen und kompetenzorientierter Unterricht sollen die Studierenden zu logischem, kreativem und vernetztem Denken, zum genauen und ausdauernden Arbeiten, selbstständig und im Team sowie zum verantwortungsbewussten Entscheiden und Handeln führen.
 
-## 12. POLITISCHE BILDUNG UND RECHT
+So weit wie möglich sind zwischen den verschiedenen Unterrichtsgegenständen, insbesondere zwischen den Unterrichtsgegenständen des Clusters „Entrepreneurship – Wirtschaft und Management“ Beziehungen herzustellen, um den Aufbau fächerübergreifender Kompetenzen zu fördern.
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Im Rahmen der Übungsfirma sind Vernetzungen zu allen anderen Unterrichtsgegenständen anzustreben.
 
-## 13. VOLKSWIRTSCHAFT
+1. Semester – Kompetenzmodul 1:
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+### Bildungs- und Lehraufgabe:
 
-## 14. PROJEKTMANAGEMENT UND PROJEKTARBEIT
+Die Studierenden können im
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Bereich Kommunikation-Präsentation
 
-## 15.A. Ausbildungsschwerpunkt
+- - Gespräche im betrieblichen Alltag vorbereiten, durchführen und nachbereiten,
 
-## 15.A.1. CONTROLLING UND JAHRESABSCHLUSS
+- - kundenorientiert telefonieren und Gesprächsnotizen erstellen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+- - Präsentationstechniken anwenden und deren Auswirkungen beurteilen,
 
-## 15.A.2. INTERNATIONALE GESCHÄFTSTÄTIGKEIT MIT MARKETING
+- - Feedback annehmen und geben.
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Bereich Lernfirma
 
-## 15.A.3. ENTREPRENEURSHIP UND MANAGEMENT
+- - Beschaffungsvorgänge anbahnen und abwickeln,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+- - Absatzvorgänge anbahnen und abwickeln,
 
-## 15.A.4. MULTIMEDIA UND WEBDESIGN
+- - bei Vertragsverletzungen entsprechende Handlungen setzen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+- - laufende Geschäftsfälle bearbeiten.
 
-## 15.A.5. NETZWERKMANAGEMENT
+### Lehrstoff:
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Kommunikation im betrieblichen Bereich einschließlich Schriftverkehr
 
-## 15.A.6. SOFTWAREENTWICKLUNG
+Präsentationstechniken
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Selbstorganisation und Organisation des Arbeitsumfeldes, Methoden der Informationsbeschaffung, Laufende Geschäftsfälle inkl. Belegbearbeitung einschließlich Erstellung der erforderlichen Auswertungen
 
-## 15.A.7. D IGITAL BUSINESS
+2. Semester – Kompetenzmodul 2:
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+### Bildungs- und Lehraufgabe:
 
-## 15.A.8. TRANSPORTMANAGEMENT
+Die Studierenden können im
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Bereich Projektmanagement
 
-## 15.A.9. SCHULAUTONOMER AUSBILDUNGSSCHWERPUNKT
+- - Projektwürdigkeitsanalysen durchführen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+- - Rollen im Projekt definieren und kompetenzorientiert besetzen,
 
-## 15.B. Fachrichtung
+- - Projektziele definieren und Indikatoren der Zielerreichung formulieren,
 
-## 15.B.1. FACHRICHTUNG CONTROLLING UND ACCOUNTING
+- - Projektabgrenzungen durchführen,
 
-## CONTROLLING
+- - Teams bilden und eine Projektkultur entwickeln,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+- - mit (externem) Auftraggeber in geeigneter Weise kommunizieren und verhandeln,
 
-## ACCOUNTING
+- - unterschiedliche Projektphasen definieren und bearbeiten,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+- - Projekte nach den Methoden des Projektmanagements anbahnen, planen, durchführen und abschließen,
 
-## BETRIEBLICHE INFORMATIONSSYSTEME
+- - Projekte laufend evaluieren,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+- - die Grundlagen vorwissenschaftlichen Arbeitens anwenden.
 
-## 15.B.2. FACHRICHTUNG INTERNATIONALE WIRTSCHAFT UND FREMDSPRACHE(N) UND KULTUR
+### Lehrstoff:
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Definition (Projekt, Projektmanagement, Projektarten), Rollen und Funktionen im Projekt, Projektkultur, Projektmanagementphasen (Vorprojektphase, Projekt und Nachprojektphase), Projektmanagementinstrumente (Antrag, Abgrenzungen, Zieleplan, Kostenplan, Objektstrukturplan, Auftrag, Projektstrukturplan, Verantwortungsmatrix, Arbeitspakete, Terminplan, Risikoanalyse, Projektcontrolling), Projektdurchführung, Projektabschluss
 
-## 15.B.3. FACHRICHTUNG ENTREPRENEURSHI P UND MANAGEMENT MIT AUTONOMEM GESCHÄFTSFELD
+3. Semester – Kompetenzmodul 3:
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+### Bildungs- und Lehraufgabe:
 
-## 15.B.4. FACHRICHTUNG INFORMATIONSMANAGEMENT UND INFORMATIONSTECHNOLOGIE
+Die Studierenden können im
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+Bereich Übungsfirma
 
-## 15.B.5. FACHRICHTUNG LOGISTIKMANAGEMENT UND SPEDITIONSWIRTSCHAFT
+- - die in anderen Unterrichtsgegenständen erworbenen Kenntnisse und Fertigkeiten auf praxisorientierte Aufgabenstellungen in ihrem Verantwortungsbereich anwenden sowie je nach Verantwortungsbereich:
 
-## LOGISTIKMANAGEMENT
+  - - strategische Ziele entwickeln und davon operative Ziele ableiten,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - betriebliche Prozesse verstehen, Zusammenhänge erkennen, Prozessabläufe darstellen und Prozessverfolgung durchführen,
 
-## SPEDITIONSWIRTSCHAFT
+  - - eine Plangewinn- und Verlustrechnung und eine Investitionsplanung erstellen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - grundlegende betriebswirtschaftliche Aufgabenstellungen gegebenenfalls auch mit internationalem Bezug inhaltlich und formal richtig, termingerecht, zielorientiert und eigenverantwortlich bearbeiten,
 
-## 15.B.6. SCHULAUTONOME FACHRICHTUNG
+  - - anhand betrieblicher Unterlagen Auswertungen erstellen, interpretieren und unternehmerische Entscheidungen auf Basis vorliegender Betriebsdaten begründet treffen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - betriebliche und eigene Ziele im Sinne eines kontinuierlichen Verbesserungsprozesses planen, umsetzen, evaluieren und bei Bedarf anpassen,
 
-## 16. Seminare
+  - - mit gegebenen Daten Kosten- und Preiskalkulationen durchführen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - Personalverrechnung unter Anwendung einer kaufmännischen Standardsoftware durchführen,
 
-## B. FREIGEGENSTÄNDE
+  - - Verbuchung von Lohn- und Gehaltszahlungen vornehmen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - unternehmensrelevante Steuern und Abgaben berechnen und deren Abfuhr termingerecht abwickeln,
 
-## C. UNVERBINDLICHE ÜBUNGEN
+  - - Buchführungsarbeiten unter Anwendung einer kaufmännischen Standardsoftware durchführen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - interne und externe betriebliche Kommunikation in mündlicher und schriftlicher Form situationsgerecht anwenden,
 
-## D. FREIWILLIGES BETRIEBSPRAKTIKUM
+  - - Geschäftsfeldbezogene Strategien und Instrumente des Marketings anwenden und richtig einsetzen,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - aktuelle Informationstechnologien zielorientiert und den Anforderungen des jeweiligen Falles entsprechend einsetzen und anwenden,
 
-## E. FÖRDERUNTERRICHT
+  - - die zentrale Bedeutung der Qualität der betrieblichen Leistung für den Bestand und die Entwicklung eines Unternehmens erkennen und analysieren,
 
-Sinngemäß wie im Lehrplan des Kollegs an Handelsakademien (Anlage A4).
+  - - Unternehmensanalysen durchführen.
+
+Bereich Kommunikation, Präsentation und Konfliktmanagement
+
+- - Führungstechniken anwenden,
+
+- - Kreativitäts-, Darstellungs-, Moderations-, Präsentationstechniken und Kommunikationstechniken anwenden und deren Auswirkungen beurteilen,
+
+- - Techniken zur Arbeitsorganisation entsprechend des Betätigungsfeldes einsetzen,
+
+- - Möglichkeiten zur Informationsbeschaffung erweitern und vertiefen,
+
+- - Konflikte nach den Grundsätzen des Konfliktmanagements lösen,
+
+- - sich im Team situationsadäquat verhalten, menschlich, tolerant und wertschätzend agieren und ihre Kommunikationsfähigkeit einsetzen,
+
+- - Kooperationsfähigkeit entwickeln und erfolgreich im Team zusammenarbeiten,
+
+- - kundenorientiertes Verhalten entwickeln und entsprechend handeln.
+
+Bereich Zeitmanagement und Organisation
+
+- - Zeitmanagement-Tools in ihr Arbeitsverhalten integrieren,
+
+- - zuverlässig handeln und das Arbeitsverhalten dem Gruppenziel unterordnen,
+
+- - ihnen aufgetragene Arbeiten sorgfältig, selbstständig und genau erledigen, flexibel auf sich ändernde Arbeitssituationen reagieren und kritisch das eigene Handeln reflektieren.
+
+Bereich Case Studies
+
+- - ihre in den Pflichtgegenständen „Betriebswirtschaft“, „Unternehmensrechnung“ und „Business Training, Projektmanagement, Übungsfirma und Case Studies“ erworbenen Fach-, Methoden-, Sozial- und Selbstkompetenzen in praxisorientierten Aufgabenstellungen vernetzt einsetzen,
+
+- - betriebswirtschaftliche Fallbeispiele/Fallstudien aus der Unternehmenspraxis und/oder aus einer Übungsfirma EDV-unterstützt bearbeiten.
+
+### Lehrstoff:
+
+Arbeiten im Betriebswirtschaftlichen Zentrum in verschiedenen Funktionen (wie Administration, Rechnungswesen mit Steuer- und Abgabewesen, Beschaffung, Investition und Finanzierung, Personalwesen, Absatz, Import und Export, Controlling, Qualitätsmanagement) oder prozessorientiert unter Einsatz der in der Praxis verwendeten aktuellen Büro-, Informations- und Kommunikationstechnologien und Anwendungssoftware unter Einbeziehung der Lerninhalte aller Jahrgänge
+
+Kommunikation in einer Fremdsprache, Qualitätsmanagementsystem, Zielerreichungs- und Steuerungsinstrumente, Grundlagen Management und strategisches Controlling, Instrumente der Unternehmensanalyse (zB Balanced Scorecard)
+
+Vertiefende Wiederholung und Aktualisierung:
+
+Lehrstoffinhalte aus den Pflichtgegenständen „Betriebswirtschaft“, „Unternehmensrechnung“ und „Business Training, Projektmanagement, Übungsfirma und Case Studies“ aller Semester unter Verwendung der zur Bearbeitung der betriebswirtschaftlichen Aufgabenstellungen erforderlichen Softwarepakete
+
+Einbeziehung und Weiterentwicklung der Kompetenzen aus der Arbeit in der Übungsfirma
+
+Betriebswirtschaftliche Fallbeispiele/Fallstudien:
+
+Fallbeispiele/Fallstudien mit integrierten Aufgabenstellungen
+
+4. Semester – Kompetenzmodul 4:
+
+### Bildungs- und Lehraufgabe:
+
+Die Studierenden können im
+
+Bereich Case Studies
+
+- - ihre in den Pflichtgegenständen „Betriebswirtschaft“, „Unternehmensrechnung“ und „Business Training, Projektmanagement, Übungsfirma und Case Studies“ erworbenen Fach-, Methoden-, Sozial- und Selbstkompetenzen in praxisorientierten Aufgabenstellungen vernetzt einsetzen,
+
+- - betriebswirtschaftliche Fallbeispiele/Fallstudien aus der Unternehmenspraxis und/oder aus einer Übungsfirma EDV-unterstützt bearbeiten.
+
+### Lehrstoff:
+
+Vertiefende Wiederholung und Aktualisierung:
+
+Lehrstoffinhalte aus den Pflichtgegenständen „Betriebswirtschaft“, „Unternehmensrechnung“ und „Business Training, Projektmanagement, Übungsfirma und Case Studies“ aller Semester unter Verwendung der zur Bearbeitung der betriebswirtschaftlichen Aufgabenstellungen erforderlichen Softwarepakete
+
+Einbeziehung und Weiterentwicklung der Kompetenzen aus der Arbeit in der Übungsfirma
+
+Betriebswirtschaftliche Fallbeispiele/Fallstudien:
+
+Fallbeispiele/Fallstudien mit integrierten Aufgabenstellungen
+
+### Schularbeiten:
+
+Eine einstündige Schularbeit (bei Bedarf zwei- bis dreistündig)
+
+## 3.4 Wirtschaftsinformatik
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 3.5 Officemanagement und angewandte Informatik
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 3.6 Recht
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 3.7 Volkswirtschaft
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+### 4. MATHEMATIK UND NATURWISSENSCHAFTEN
+
+## 4.1 Mathematik und angewandte Mathematik
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 4.2 Technologie, Ökologie und Warenlehre
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## A. 2 Schulautonomer Erweiterungsbereich
+
+## A. 2. 1 Ausbildungsschwerpunkt
+
+## 2.1.1 Informations- und Kommunikationstechnologie – E-Business
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.2 Management, Controlling und Accounting
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.3 Finanz- und Risikomanagement
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.4 Controlling, Wirtschaftspraxis und Steuern
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.5 Entrepreneurship und Management
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.6 Internationale Wirtschaft
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.7 Kommunikationsmanagement und Marketing
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.8 Logistikmanagement
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.9 Qualitätsmanagement und integrierte Managementsysteme
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.10 Ökologisch orientierte Unternehmensführung
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.1.11 Management für (schulautonomes Geschäftsfeld)
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## 2.2 Seminare
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+### A. 3 Verbindliche Übungen
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+### B. Freigegenstände
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+### C. Unverbindliche Übungen
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
+
+## D. Förderunterricht
+
+Wie im Lehrplan Kolleg an Handelsakademien (siehe Anlage A4).
