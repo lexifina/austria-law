@@ -52,11 +52,11 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40101286/image001.png | 30 3) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40172523/image001.png | 30 3) | (IVa) IV (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40101286/image002.png | 7-12 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40172523/image002.png | 7-12 | IV |
 
-| Bewegung und Sport | 11-16 | (IVa) |
+| Bewegung und Sport | 12-16 | (IVa) |
 
 | Verbindliche Übungen | Klassen und Wochenstunden | Summe 1) | Lehrverpflich-tungsgruppe 1a) |
 
@@ -114,9 +114,9 @@ Wie Anlage A.
 
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40101286/image001.png | 30 2) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40172523/image001.png | 30 2) | (IVa) IV (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40101286/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40172523/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -184,7 +184,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40101286/image004.png |
+| /Dokumente/Bundesnormen/NOR40172523/image004.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -198,9 +198,7 @@ ___________________
 
 2) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
 
-## b) FREIGEGENSTÄNDE
-
-## bb) Wahlpflichtgegenstände
+### bb) Wahlpflichtgegenstände
 
 Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Musikerziehung” ist folgende Zeile einzufügen:
 
@@ -209,6 +207,8 @@ Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Musikerziehung” ist folg
 Nach Fußnote 6) ist folgende Fußnote 7) anzufügen:
 
 7) Sofern vom Schüler als Pflichtgegenstand besucht.
+
+## b) FREIGEGENSTÄNDE
 
 Wie Anlage A.
 

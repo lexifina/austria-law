@@ -54,11 +54,11 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40101285/image001.png | /Dokumente/Bundesnormen/NOR40101285/image002.png | /Dokumente/Bundesnormen/NOR40101285/image002.png | /Dokumente/Bundesnormen/NOR40101285/image002.png | /Dokumente/Bundesnormen/NOR40101285/image003.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40172459/image001.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image003.png | (IVa) (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40101285/image004.png | 7-12 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40172459/image004.png | 7-12 | IV |
 
-| Bewegung und Sport | 11-16 | (IVa) |
+| Bewegung und Sport | 12-16 | (IVa) |
 
 | Verbindliche Übungen |
 
@@ -114,9 +114,9 @@ Wie Anlage A.
 
 | Physik | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40101285/image005.png | /Dokumente/Bundesnormen/NOR40101285/image006.png | /Dokumente/Bundesnormen/NOR40101285/image006.png | /Dokumente/Bundesnormen/NOR40101285/image006.png | /Dokumente/Bundesnormen/NOR40101285/image007.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40172459/image005.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image007.png | (IVa) (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40101285/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40172459/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 | (IVa) |
 
@@ -188,7 +188,7 @@ Wie Anlage A für das Gymnasium.
 
 | Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
 
-| /Dokumente/Bundesnormen/NOR40101285/image008.png |
+| /Dokumente/Bundesnormen/NOR40172459/image008.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 

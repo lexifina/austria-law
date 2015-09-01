@@ -230,6 +230,8 @@ Für die Sicherstellung des Unterrichtsertrages sind im Unterricht ausreichende 
 
 Hausübungen sollen durch besondere Intentionen, wie zB Sammeln von Materialien und Informationen, Erkundungen, zusätzliche Übung und Festigung die Unterrichtsarbeit ergänzen. Dabei ist auf die Belastbarkeit der Schülerinnen und Schüler zu achten (siehe auch § 17 Abs. 2 des Schulunterrichtsgesetzes).
 
+An ganztägigen Schulen sollen die Aufgabenstellungen aus dem Unterricht (zB Hausübungen) hinsichtlich Quantität und Qualität in Abstimmung mit den Pädagoginnen und Pädagogen des Betreuungsteils erfolgen. Die Aufgaben sind so zu stellen, dass sie nach Möglichkeit im zeitlichen Ausmaß der im Betreuungsteil für die individuelle Lernzeit anberaumten Wochenstunden erledigt werden können.
+
 Eine detaillierte Rückmeldung über die erreichte Leistung ist wichtig und soll auch bei der Leistungsbeurteilung im Vordergrund stehen. Klar definierte und bekannt gemachte Bewertungskriterien sollen Anleitung zur Selbsteinschätzung sein und Motivation, Ausdauer und Selbstvertrauen der Schülerinnen und Schüler positiv beeinflussen.
 
 Für die Bestimmung des Wesentlichen für die Leistungsbeurteilung sind bei den Lehrstoffangaben jedes Faches auch die jeweiligen Beiträge zu den Bildungsbereichen, zu den Aufgabenbereichen der Schule und zu den Leitvorstellungen zu beachten.
@@ -380,13 +382,13 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 
 - – In der 1. bis 4. Klasse insgesamt vier bis fünf Unterrichtseinheiten und die Anzahl der Schularbeiten vier bis sechs. Im ersten Lernjahr einer Fremdsprache stehen für drei bis vier Schularbeiten drei bis vier Unterrichtseinheiten zur Verfügung.
 
-- – In der 5. bis 7. Klasse in allen Sprachen insgesamt drei bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis vier; in Mathematik insgesamt vier bis acht Unterrichtseinheiten und die Anzahl der Schularbeiten drei bis fünf.
+- – In der 5. und 6. Klasse in allen Sprachen insgesamt drei bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis vier, in der 7. Klasse in allen Sprachen insgesamt drei bis sieben Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis vier; in der 5. bis 7. Klasse in Mathematik insgesamt vier bis acht Unterrichtseinheiten und die Anzahl der Schularbeiten drei bis fünf.
 
 - – In der 7. Klasse in Darstellender Geometrie insgesamt vier bis sechs Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei; in Physik bzw. Biologie und Umweltkunde insgesamt je drei bis vier Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei.
 
-- – In der 5. bis 7. Klasse gilt für alle genannten Gegenstände:
+- – In der 5. und 6. Klasse in allen Gegenständen mindestens eine und höchstens zwei Unterrichtseinheiten je Schularbeit und die Anzahl der Schularbeiten mindestens eine je Semester.
 
-mindestens eine Schularbeit je Semester; maximales Ausmaß je Schularbeit zwei Unterrichtseinheiten, minimales Ausmaß eine Unterrichtseinheit; in der 7. Klasse zumindest eine zweistündige Schularbeit.
+- – In der 7. Klasse in allen Gegenständen mindestens eine Unterrichtseinheit, in allen Sprachen höchstens drei Unterrichtseinheiten sowie in den übrigen Gegenständen höchstens zwei Unterrichtseinheiten je Schularbeit und die Anzahl der Schularbeiten mindestens eine je Semester; mindestens eine zweistündige Schularbeit.
 
 - – In der 8. Klasse insgesamt fünf bis sieben Unterrichtseinheiten und die Anzahl der Schularbeiten zwei bis drei, davon mindestens eine je Semester und eine mindestens dreistündige Schularbeit.
 
@@ -420,39 +422,135 @@ Die Schule ist in ein soziales Umfeld eingebettet, zB in die Nachbarschaft, den 
 
 ### 8. Betreuungsplan für ganztägige Schulformen
 
-Der Betreuungsteil an ganztägigen Schulformen umfasst die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung).
+Der Betreuungsteil an ganztägigen Schulformen umfasst die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung). Der Betreuungsteil kann sowohl in zeitlicher Trennung vom Unterricht als auch mit diesem verschränkt organisiert werden.
 
-Die Schülerinnen und Schüler sollen
+### Aufgaben des Betreuungsteils:
 
-- – durch gezielte individuelle Förderung, durch partnerschaftliche Lernformen sowie durch die Vermittlung von Lerntechniken in ihrer Lernbereitschaft und Lernmotivation gefördert werden,
+Allgemein:
 
-- – mehr Gelegenheit für soziales Lernen erhalten und die Kontakte untereinander intensivieren können – über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen u.ä. hinweg,
+- – Individuelle Interessens- und Begabungsförderung
 
-- – zusätzliche Möglichkeiten zur Entfaltung ihrer Kreativität erhalten,
+- – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
 
-- – ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien) geführt werden,
+- – sprachliche Förderung
 
-- – ihre elementaren Bedürfnisse nach Bewegung, Sich-zurückziehen-Können und Erholung erfüllen können. Dies setzt allerdings ein Mindestmaß an Raum und Ausstattung voraus. Wo die Möglichkeit besteht, sollte auch für Aufenthalt im Freien gesorgt werden.
+- – Leseförderung
 
-Zur Verwirklichung dieser Ziele sind folgende Grundsätze zu beachten:
+- – Förderung des Gesundheitsbewusstseins
 
-Die individuelle Betreuung wird am besten durch innere Differenzierung und häufiges Arbeiten in kleinen Gruppen erreicht, vor allem dann, wenn die Gruppe aus Schülerinnen und Schülern verschiedener Klassen besteht. Auf die unterschiedlichen Interessen und Fähigkeiten der Schülerinnen und Schüler ist so einzugehen, dass sowohl Lernschwache als auch überdurchschnittlich Lernbefähigte möglichst wirkungsvoll gefördert werden. Die biologische Leistungskurve ist bei der Abfolge der Lern- und Freizeiteinheiten zu berücksichtigen.
+Freizeit:
 
-Der Zusammenarbeit der für den Betreuungsteil Zuständigen mit den Erziehungsberechtigten und den Lehrerinnen und Lehrern des Unterrichtsteiles kommt besondere Bedeutung zu.
+- – Erholung
 
-Die gegenstandsbezogene Lernzeit umfasst drei Wochenstunden (sofern schulautonom keine andere Festlegung erfolgt), wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollten. Sie ist jeweils einem bestimmten Pflichtgegenstand, in der Regel einem, für den schriftliche Arbeiten vorgesehen sind, zuzuordnen. In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Neue Lehrstoffe dürfen nicht erarbeitet werden. Bei schriftlichen Arbeiten ist der vollständigen sowie möglichst richtigen und eigenständigen Ausarbeitung Augenmerk zu schenken. Die Unterstützung durch die Lehrerin bzw. den Lehrer darf nur so weit gehen, dass die Erledigung der gestellten Aufgabe selbstständige Leistung der Schülerin bzw. des Schülers bleibt.
+- – individueller Freiraum
 
-Die individuelle Lernzeit umfasst vier Wochenstunden (sofern sich aus schulautonomen Regelungen nicht anderes ergibt). Im Mittelpunkt der individuellen Lernzeit stehen zweckmäßige und zeitökonomische Verfahrensweisen des selbstständigen Lernens (Erledigung der Hausübungen, Aneignung des Lernstoffes, Vorbereitung auf Leistungsfeststellungen usw.). Jede Schülerin bzw. jeder Schüler ist in der individuellen Lernzeit von den betreuenden Lehrerinnen bzw. Lehrern oder Erzieherinnen bzw. Erziehern durch individuelle Lernunterstützung zu fördern.
+- – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
+
+- – Förderung der Kreativität
+
+- – Anregung zu sinnvoller Freizeitgestaltung
+
+Lernzeiten:
+
+- – Förderung der Lernmotivation
+
+- – Festigung des Unterrichtsertrages
+
+- – Unterstützung des schulischen Erfolgs
+
+- – Anleitung zu eigenständiger Lernorganisation
+
+### Zur Verwirklichung dieser Aufgaben sind folgende Grundsätze zu beachten:
+
+### Pädagogisches Konzept und Planung:
+
+Das Zusammenwirken von Unterricht, Lern- und Freizeit sowie die konkreten Angebote sind durch mittel- und langfristige Planung inhaltlich und organisatorisch-konzeptionell abzustimmen und in einem standortspezifischen pädagogischen Konzept festzuhalten. In der Planung ist auf die Heterogenität (zB Entwicklungsstand, Alter, Schulstufen) der Gruppen sowie auf die unterschiedlichen Interessen und Fähigkeiten aller Schülerinnen und Schüler durch ein gefächertes Bildungsangebot und Differenzierung einzugehen. Dabei sind die vor- und außerschulischen Erfahrungen und Potentiale (Mehrsprachigkeit, Interkulturalität usw.) der Schülerinnen und Schüler einzubeziehen.
+
+### Kommunikation und Austausch:
+
+Bezüglich der zu erreichenden Lernziele und Lernfortschritte der einzelnen Schülerinnen und Schüler sowie hinsichtlich der Quantität und Qualität der Aufgabenstellungen aus dem Unterricht (zB Hausübungen) hat in regelmäßigen Abständen ein Austausch zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und jenen des Betreuungsteils zu erfolgen, um eine optimale Förderung in beiden Phasen zu ermöglichen.
+
+Eine sinnvolle und zweckmäßige Kommunikation zwischen Pädagoginnen und Pädagogen des Unterrichtsteils und des Betreuungsteils mit den Erziehungsberechtigten, insbesondere hinsichtlich der Lernfortschritte und der zu erledigenden Aufgaben, ist sicherzustellen.
+
+Der Ablauf von Lern-, Ruhe-, Bewegungs-, Spiel-, Förder- und Essenszeiten ist unter Berücksichtigung der Leistungskurve altersgemäß differenziert zu gestalten. Rückzugsmöglichkeiten und Freiräume sollen in ausreichendem Ausmaß vorgesehen werden. Als notwendige Erholungsphase vor der Lernzeit soll nach Möglichkeit Freizeit eingeplant werden. Die Schülerinnen und Schüler erhalten in der Lernzeit individuelle Unterstützung bei der Bearbeitung von Aufgabenstellungen aus dem Unterricht (zB Hausübungen) und der Festigung der Lerninhalte des Unterrichtsteils. Bestandteile des Freizeitteils sind die individuelle Förderung und Entdeckung kreativer, musischer sowie sportlicher Begabungen und Interessen. Damit die schulische Tagesbetreuung ein qualitativ hochwertiges Angebot sein kann, ist die Anwesenheit bis zumindest 16:00 Uhr erforderlich.
+
+Es sind Möglichkeiten für die Schülerinnen und Schüler zu schaffen, soziale Kontakte über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen uä. hinweg zu knüpfen und zu pflegen sowie in der Gruppe zu lernen und sich gemeinsam weiter zu entwickeln.
+
+Umfassende, fächerübergreifende sprachliche Bildung sowie eine nachhaltige Sprach- und Lesekultur sind zentrale Aufgaben in allen Bereichen der ganztägigen Schulform und somit fixer Bestandteil des Angebotes sowohl in der Lernzeit als auch in der Freizeit. Der Leseförderung ist als Teil der sprachlichen Bildung Platz einzuräumen.
+
+Projekte sollen das Angebot an ganztägigen Schulen ergänzen. Diese können in weniger intensiven Phasen des Unterrichtsjahres über einen längeren Zeitraum und auch übergreifend zwischen Freizeit und Lernzeiten auf Basis der mittel- und langfristigen Planung stattfinden.
+
+Wo die Möglichkeit besteht, sollen Aktivitäten im Freien vorgesehen werden und soll die Betreuung auch an dislozierten Betreuungsorten (Ausflüge und Exkursionen) Teil des Angebotes sein.
+
+### Lernzeiten:
+
+Die Lernzeiten müssen strukturiert sein und dienen der Festigung und der Förderung der Unterrichtsarbeit aus dem Unterrichtsteil (zB durch Hausübungen) sowie der individuellen Förderung der Schülerinnen und Schüler, nicht jedoch der Erarbeitung neuer Lerninhalte. Der Lernbetreuung kommt die Aufgabe der Unterstützung und nicht die Kompensation des Unterrichts zu. Dabei muss auf angepasste Angebote geachtet werden und angeregt werden, Schritte in Richtung Weiterentwicklung zu tun. Es soll ermutigt werden, Energie und Zeit in das eigene Lernen (Schülerinnen- und Schülerinvolvement) zu investieren. Pädagoginnen und Pädagogen haben dabei nach Bedarf Unterstützung zu leisten.
+
+Durch eine offene und anregende Gestaltung ist eine positive Lernatmosphäre sicherzustellen, die die Entwicklung der Schülerinnen und Schüler unterstützt. Der Vermittlung von Lerntechniken ist Raum zu geben.
+
+Die Schülerinnen und Schüler sollen befähigt werden, eigenverantwortlich individuelle Lernarbeit zu bewältigen. Das individuelle Lernziel (Lenkung), die selbstständige Lernkontrolle (Steuerung), die eigenverantwortliche Energieeinteilung (Lernökonomie) sowie die individuelle Nutzung von Begabungen werden gefördert. Dabei ist darauf zu achten, dass fehlende Unterstützung der Entwicklung und des Lernfortschrittes durch die Erziehungsberechtigten durch das ganztägige schulische Angebot nach Möglichkeit ausgeglichen werden soll.
+
+Im Sinne der individuellen Betreuung sind innere Differenzierung und häufiges Arbeiten in kleinen Gruppen oder in Einzelarbeitsphasen vorzunehmen, vor allem wenn Schülerinnen und Schüler verschiedener Klassen gemeinsam betreut werden.
+
+### Aufgabenstellungen aus dem Unterricht:
+
+Aufgabenstellungen aus dem Unterricht (zB Hausübungen) dienen dazu, das im Unterricht Erarbeitete durch Üben und die selbstständige Auseinandersetzung zu festigen, einzuprägen und anzuwenden, Lernvorgänge selbst zu organisieren sowie Arbeitsmittel und Arbeitstechniken selbst zu wählen und einzusetzen. Es liegt im Ermessen und im Erfahrungsbereich der Lehrkraft des Unterrichtsteils, Hausübungen qualitativ und quantitativ sinnvoll und gezielt einzusetzen. Es ist darauf zu achten, dass diese Aufgaben in Absprache zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und des Betreuungsteils (Lernzeit) grundsätzlich so zu stellen sind, dass sie im zeitlichen Ausmaß der im Betreuungsteil für die individuelle Lernzeit anberaumten Wochenstunden erledigt werden können.
+
+### Gegenstandsbezogene Lernzeit:
+
+Die gegenstandsbezogene Lernzeit umfasst drei Wochenstunden (sofern schulautonom keine andere Festlegung erfolgt), wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollen. In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Dabei soll nicht die Menge, sondern die Wesentlichkeit der Bildungsinhalte im Vordergrund stehen. Neue Lernstoffe dürfen nicht erarbeitet werden. Im Sinne der Individualisierung ist offenen Arbeitsformen mit gezielt zusammengestellten Aufgabenpaketen der Vorzug zu geben. Die Unterstützung durch die Pädagogin und den Pädagogen darf nur so weit gehen, dass die Erledigung der gestellten Aufgabe die selbstständige Leistung der Schülerin und des Schülers bleibt. Vorbereitete Lernimpulse sind zur Vertiefung und zur Förderung der Talente zu setzen.
+
+### Individuelle Lernzeit:
+
+Die individuelle Lernzeit umfasst vier Wochenstunden (sofern schulautonom keine andere Festlegung erfolgt). Im Mittelpunkt der individuellen Lernzeit steht die eigenständige Vertiefung. Zweckmäßige und zeitökonomische Verfahrensweisen des selbstständigen Lernens (Erledigung der Aufgabenstellungen aus dem Unterricht wie zB Hausübungen, Aneignung des Lernstoffes, Vermittlung von Lerntechniken, Vorbereitung auf Leistungsfeststellungen usw.) stehen im Vordergrund. Jede Schülerin und jeder Schüler ist in der individuellen Lernzeit von den betreuenden Pädagoginnen und Pädagogen durch individuelle Lernunterstützung bestmöglich zu begleiten. Die Organisation und Struktur der Lernzeit soll eigenständiges Lernen begünstigen und den Schülerinnen und Schülern nach Bedarf Hilfestellungen zukommen lassen.
+
+### Schulautonome Gestaltung der gegenstandsbezogenen und der individuellen Lernzeiten:
 
 Durch schulautonome Lehrplanbestimmungen kann das Ausmaß der gegenstandsbezogenen Lernzeit und der individuellen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten entsprechend der nachfolgenden Tabelle festgesetzt werden:
 
 | Lernzeiten | Wochenstunde(n) |
 
-| Gegenstandsbezogene Lernzeit | 0 | 1 | 2 | 3 | 4 | 5 |
+| Gegenstandsbezogene Lernzeit | 1 | 2 | 3 | 4 |
 
-| Individuelle Lernzeit | 10 | 8 | 6 | 4 | 2 | 0 |
+| Individuelle Lernzeit | 8 | 6 | 4 | 2 |
 
-Bei der Erstellung des Betreuungsplans ist die Abfolge von gegenstandsbezogener bzw. individueller Lernzeit so zu wählen, dass den Schülerinnen und Schülern täglich Freizeitphasen in ausreichendem Maße zur Verfügung stehen.
+Wenn es in Ermangelung des erforderlichen Personals nicht möglich ist, individuelle Lernzeit im Ausmaß von zumindest zwei Wochenstunden vorzusehen, dann ist statt der individuellen Lernzeit die gegenstandsbezogene Lernzeit mit fünf Wochenstunden festzulegen.
+
+Sowohl in der gegenstandsbezogenen als auch in der individuellen Lernzeit sollen die Möglichkeiten von Informations- und Kommunikationstechnologien genutzt werden.
+
+Ebenso können therapeutische und funktionelle Übungen – auch unter Einbeziehung von geeigneten Computerprogrammen – vorgesehen werden, die wichtige psychische und physische Grundfunktionen stärken und damit die Voraussetzungen zur Erreichung der Lehrplanziele verbessern.
+
+Bei Schülerinnen und Schülern mit erhöhtem Förderbedarf ist dem richtigen Einüben von Alltagshandlungen im Sinne eines lebenspraktischen Trainings besonderes Augenmerk zu schenken.
+
+Bei der Gestaltung des Betreuungsteiles soll gegebenenfalls eine Koordinierung mit außerschulischen Therapiemaßnahmen für einzelne Schülerinnen und Schüler oder Gruppen von Schülerinnen und Schülern vorgenommen werden.
+
+### Freizeit:
+
+Im Freizeitteil ist verstärkt auf individuelle Interessen und Begabungen der Schülerinnen und Schüler einzugehen und Erholungsphasen sind einzubauen. Freiräume zur selbstbestimmten Planung durch Schülerinnen und Schüler sind einzuplanen. Es sollen auch Anreize geboten werden, sich mit neuen Bereichen auseinanderzusetzen. Auch dem Bedürfnis nach Sich-Zurückziehen und Erholung sowie Bewegung im Freien ist ausreichend Raum zu geben. Projekte können unter Wahrung der Zeiteinheiten übergreifend in Lern- und Freizeit organisiert werden.
+
+Die Schülerinnen und Schüler sollen zu einem sinnvollen Freizeitverhalten geführt werden, indem sie Einstellungen, Kompetenzen und Fähigkeiten erwerben, die über die Schulzeit hinaus positive Wirkung haben.
+
+Das Angebot unterschiedlicher Aktivitäten ist unter Einbeziehung und Mitgestaltung der Schülerinnen und Schüler zu erstellen. Es sollten, sofern es die Rahmenbedingungen zulassen, Wahlmöglichkeiten geboten werden, um bedürfnisorientierte Entscheidungen zu ermöglichen.
+
+Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot und einem abwechslungsreichen Speiseplan. Durch richtige Ernährung wird ein wichtiger Beitrag zur körperlichen Gesundheit geleistet. Aspekte der Ernährungspädagogik sind dabei zu berücksichtigen.
+
+### An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereiche zu berücksichtigen:
+
+- – Physische Fitness durch ausreichende Bewegung, um Bewegungsmangel auszugleichen und die motorische Entwicklung zu unterstützen; insbesondere an jenen Tagen, an denen im Stundenplan kein Unterricht in „Bewegung und Sport“ vorgesehen ist, sind die Angebote im Bereich der Freizeit nach Möglichkeit so zu setzen, dass eine Bewegungseinheit angeboten wird. Dafür sind geeignete und zur Verfügung stehende Außen- und Innenbereiche einzubeziehen.
+
+- – Schulische Kulturarbeit zur Entfaltung von Kreativität und sozialen Kompetenzen: Theater, Instrumentalmusik, Chor, Tanz, Spielpädagogik, Medienpädagogik, Erlebnispädagogik, kreatives Gestalten, Werken, Malen, Zeichnen usw.
+
+- – Soziales Lernen: Entwicklung von Kontaktfähigkeit, Toleranz, Konfliktmanagement, Interreligiosität usw. als Beiträge zu Inklusion, Friedenserziehung, Gewaltprävention, politischer Bildung uä. Peer-Mediation kann in das Angebot integriert werden.
+
+- – Lesen: Die Kulturtechnik „Lesen“ ist durch eine positive Lesekultur und Leseatmosphäre, ein altersadäquates Literaturangebot und Bibliotheksnutzung zu fördern.
+
+- – Persönlichkeitsbildung: Stärkung von Selbstvertrauen, Selbstwertgefühl, Stärkung des Selbstkonzepts, eigene Stärken und Schwächen erkennen, Umgang mit Gefühlen usw.
+
+- – Geschlechterbewusste Pädagogik: Unterschiedliche Rollen und Verhaltensweisen von Männern und Frauen in unserer Gesellschaft einbeziehen und reflektieren; Stereotypen begegnen und mit entsprechenden Angeboten entgegenwirken.
+
+- – Freizeitverhalten: Ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten führen (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien und Social Media, Lesen).
+
+- – Erholung: Für die Schülerinnen und Schüler sind Freiräume (in den Außen- und Innenbereichen) und Erholungsphasen zur selbstständigen Ausgestaltung vorzusehen.
 
 ## VIERTER TEIL
 
@@ -496,7 +594,7 @@ Bei der Erstellung des Betreuungsplans ist die Abfolge von gegenstandsbezogener 
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40145032/image001.png | - | - | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40172458/image001.png | - | - | 3-6 | IV |
 
 | Textiles Werken 4) |
 
@@ -566,7 +664,7 @@ __________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 | 2 | - | - | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 | 2 | - | - | 4 | IV |
 
 | Textiles Werken 2) |
 
@@ -772,7 +870,7 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -894,7 +992,7 @@ _________________________
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 7-14 | IV |
 
 | Textiles Werken 4) |
 
@@ -964,7 +1062,7 @@ _____________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1160,7 +1258,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40145032/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40172458/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1168,7 +1266,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40145032/image002.png |
+| /Dokumente/Bundesnormen/NOR40172458/image002.png |
 
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 
@@ -1284,7 +1382,7 @@ ___________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40145032/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40172458/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1292,7 +1390,7 @@ ___________________
 
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
 
-| /Dokumente/Bundesnormen/NOR40145032/image003.png |
+| /Dokumente/Bundesnormen/NOR40172458/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 
@@ -1406,7 +1504,7 @@ _________________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40145032/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40145032/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40172458/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40172458/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1414,7 +1512,7 @@ _________________________
 
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
 
-| /Dokumente/Bundesnormen/NOR40145032/image003.png |
+| /Dokumente/Bundesnormen/NOR40172458/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 
@@ -6856,23 +6954,23 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 
 - – Definieren von sin
 
-/Dokumente/Bundesnormen/NOR40145032/image004.png
+/Dokumente/Bundesnormen/NOR40172458/image004.png
 
   , cos
 
-/Dokumente/Bundesnormen/NOR40145032/image004.png
+/Dokumente/Bundesnormen/NOR40172458/image004.png
 
   , tan
 
-/Dokumente/Bundesnormen/NOR40145032/image004.png
+/Dokumente/Bundesnormen/NOR40172458/image004.png
 
   für 0°
 
-/Dokumente/Bundesnormen/NOR40145032/image005.png
+/Dokumente/Bundesnormen/NOR40172458/image005.png
 
-/Dokumente/Bundesnormen/NOR40145032/image004.png
+/Dokumente/Bundesnormen/NOR40172458/image004.png
 
-/Dokumente/Bundesnormen/NOR40145032/image005.png
+/Dokumente/Bundesnormen/NOR40172458/image005.png
 
   360°
 
@@ -7014,7 +7112,7 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 
 - – Definieren des bestimmten Integrals, Deuten einer Summe von “sehr kleinen Produkten” der Form f(x) .
 
-/Dokumente/Bundesnormen/NOR40145032/image006.png
+/Dokumente/Bundesnormen/NOR40172458/image006.png
 
   x als Nährungswert des bestimmten Integrals
 
@@ -7032,7 +7130,7 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 
 - – Lösen von einfachen Differentialgleichungen, insbesondere y` = k
 
-/Dokumente/Bundesnormen/NOR40145032/image007.png
+/Dokumente/Bundesnormen/NOR40172458/image007.png
 
   y
 
@@ -9398,13 +9496,9 @@ Nach dem 2. Lernjahr (6. Klasse)
 
 Hören, Lesen, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben: A2
 
-Nach dem 3.und 4. Lernjahr (8. Klasse)
+Nach dem 3. und 4. Lernjahr (8. Klasse)
 
-Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen: B1
-
-Schreiben: B1 und darüber hinaus argumentative Formen des Schreibens
-
-Lesen: B2
+Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben, Lesen: B1
 
 ## LATEIN
 
