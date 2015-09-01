@@ -18,7 +18,7 @@
 
 | Bankwesengesetz und CRR (Capital Requirements Regulation – Verordnung (EU) Nr. 575/2013) | Euro |
 
-| I.B.1 | Erteilung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013)……………………………………………….. | 10 000 |
+| I.B.1 | Erteilung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015) | 10 000 |
 
 | I.B.2 | Erweiterung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 und 2 BWG) ……………………………………………………………………………….. | 2 000 |
 
@@ -198,7 +198,7 @@
 
 | Bausparkassengesetz | Euro |
 
-| I.C.1 | Bewilligung der treuhändigen Entgegennahme von Bauspareinlagen (§ 6 Abs. 1 des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993 Art. III, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) …………………………………… | 500 |
+| I.C.1 | Bewilligung der treuhändigen Entgegennahme von Bauspareinlagen (§ 6 Abs. 1 des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993 Art. III, in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013) | 500 |
 
 | I.C.2 | Genehmigung der Änderung des Geschäftsplanes einer Bausparkasse und der Allgemeinen Bedingungen für das Bauspargeschäft (§ 7 Abs. 1 BSpG) …………… | 500 |
 
@@ -214,7 +214,7 @@
 
 | Zahlungsdienstegesetz |
 
-| I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit 7 Abs. 3 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ……. | 8 000 |
+| I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit 7 Abs. 3 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 8 000 |
 
 | I.F.2. | Erweiterung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 ZaDiG) ……………………………………… | 1 750 |
 
@@ -226,7 +226,7 @@
 
 | E-Geldgesetz 2010 | Euro |
 
-| I.G.1. | Erteilung der Konzession zur Ausgabe von E-Geld (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ……………………………...…………… | 9 000 |
+| I.G.1. | Erteilung der Konzession zur Ausgabe von E-Geld (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 9 000 |
 
 | I.G.2. | Erweiterung der Konzession eines E-Geld-Institutes zur Erbringung von Zahlungsdiensten (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 E-Geldgesetz 2010) …. | 1 750 |
 
@@ -237,6 +237,10 @@
 | I.G.5. | Bewilligung einer Änderung der Methode gemäß § 16 Abs. 1 ZaDiG zur Berechnung der Eigenmittel (§ 11 Abs. 3 Z 1 E-Geldgesetz 2010 in Verbindung mit § 16 Abs. 3 und 4 ZaDiG) ………………………………………. | 500 |
 
 | I.G.6. | Bewilligung einer Ermittlung des Eigenmittelerfordernisses für die Ausgabe von E-Geld aufgrund von Schätzung (§ 11 Abs. 4 E-Geldgesetz 2010) …………………… | 500 |
+
+| I.H.1. | Erteilung einer Konzession zur Erbringung bankartiger Nebendienstleistungen an einen Zentralverwahrer oder an ein benanntes Kreditinstitut gemäß § 12 Abs. 1 des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, in Verbindung mit § 4 BWG | 10 000 |
+
+| I.H.2. | Erweiterung einer Konzession zur Erbringung bankartiger Nebendienstleistungen gemäß § 12 Abs. 8 ZvVG | 2 000“ |
 
 | Rechnungskreis 2 (Versicherungsaufsicht) |
 
@@ -400,7 +404,7 @@
 
 | Börsegesetz 1989 | Euro |
 
-| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 2 Abs. 2 des Börsegesetzes – BörseG, BGBl. Nr. 555/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ………………………………………………………………... | 15 000 |
+| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 2 Abs. 2 des Börsegesetzes – BörseG, BGBl. Nr. 555/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015) | 15 000 |
 
 | III.A.2. | Bewilligung der Verschmelzung (§ 7 Abs. 1 Z 1 BörseG) …………………………. | 1 250 |
 
@@ -416,7 +420,7 @@
 
 | Wertpapieraufsichtsgesetz 2007 | Euro |
 
-| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013, ohne § 3 Abs. 2 Z 4 WAG 2007………………..…………………………………...………...………….. | 3 000 |
+| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015, ohne § 3 Abs. 2 Z 4 WAG 2007 | 3 000 |
 
 | III.B.2. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2007 ohne § 3 Abs. 2 Z 2 und 4 WAG 2007 ………...…...………. | 2 000 |
 
@@ -474,7 +478,7 @@
 
 | Immobilien-Investmentfondsgesetz | Euro |
 
-| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ……. | 220 |
+| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014) | 220 |
 
 | III.D.2. | Bewilligung der Beendigung der Verwaltung (§ 15 ImmoInvFG) …………………. | 220 |
 
@@ -516,7 +520,7 @@
 
 | Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz | Euro |
 
-| III.F.1. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013)…………………… | 330 |
+| III.F.1. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015) | 330 |
 
 | III.F.2. | Bewilligung der Änderung der Veranlagungsbestimmungen (§ 29 Abs. 1 BMSVG) | 220 |
 
@@ -546,7 +550,7 @@
 
 | Billigung von Prospekten gemäß Kapitalmarktgesetz und Börsegesetz 1989 | Euro |
 
-| III.H.1. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 des Kapitalmarktgesetzes – KMG, BGBl. 625/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013, § 74 BörseG) ………………………………………………………… | 500 |
+| III.H.1. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 des Kapitalmarktgesetzes – KMG, BGBl. 625/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015, § 74 BörseG) | 500 |
 
 | III.H.2. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) …………………………………………………………. | 100 |
 
@@ -554,11 +558,41 @@
 
 | III.H.4. | Billigungsverfahren im Falle eines Basisprospekts (§ 8a in Verbindung mit § 7 Abs. 4 KMG, § 74 BörseG in Verbindung mit § 7 Abs. 4 KMG) ………………… | 4 200 |
 
+| CSDR (Central Securities Depositories Regulation – Verordnung (EU) Nr. 909/2014) | Euro |
+
+| III.J.1. | Erteilung einer Zulassung für einen Zentralverwahrer gemäß Art. 17 der Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1 | 10 000 |
+
+| III.J.2. | Erweiterung einer Zulassung für einen Zentralverwahrer um weitere Kerndienstleistungen gemäß Art. 19 Abs. 1 lit. a der Verordnung (EU) Nr. 909/2014 | 4 000 |
+
+| III.J.3. | Unbeschadet einer Gebührenpflicht nach TP III.J.1 Erteilung einer Zulassung zur Erbringung von Wertpapierdienstleistungen im Sinne von § 3 Abs. 2 WAG 2007 gemäß Art. 17 Abs. 5 der Verordnung (EU) Nr. 909/2014 | 4 000 |
+
+| III.J.4. | Unbeschadet einer Gebührenpflicht nach TP III.J.2. Erweiterung einer Zulassung zur Erbringung von Wertpapierdienstleistungen im Sinne von § 3 Abs. 2 WAG 2007 gemäß Art. 19 Abs. 1 lit. b in Verbindung mit Art. 17 Abs. 5 der Verordnung (EU) Nr. 909/2014 | 1 500 |
+
+| III.J.5. | Unbeschadet einer Gebührenpflicht nach TP III.J.1. bis III.J.4. Erteilung oder Erweiterung einer Genehmigung zur Erbringung von nichtbankartigen Nebendienstleistungen, die nach Abschnitt B des Anhangs der Verordnung (EU) Nr. 909/2014 zulässig sind, dort aber weder ausdrücklich genannt sind, noch Dienstleistungen im Sinne von § 3 Abs. 2 WAG 2007 sind, gemäß Art. 17 oder Art. 19 Abs. 1 lit. b der Verordnung (EU) Nr. 909/2014 | 750 |
+
+| III.J.6. | Bewilligung einer Beteiligung an einer juristischen Person gemäß Art. 18 Abs. 3 der Verordnung (EU) Nr. 909/2014 | 1 500 |
+
+| III.J.7. | Genehmigung der Auslagerung einer Kerndienstleistung an einen Dritten gemäß Art. 19 Abs. 1 in Verbindung mit Art. 30 der Verordnung (EU) Nr. 909/2014 | 1 000 |
+
+| III.J.8. | Genehmigung des Betriebs eines weiteren Wertpapierliefer- und –abrechnungssystems gemäß Art. 19 Abs. 1 lit. c der Verordnung (EU) Nr. 909/2014 | 4 000 |
+
+| III.J.9. | Genehmigung der Abrechnung in den Büchern einer anderen Verwahrstelle gemäß Art. 19 Abs. 1 lit. d der Verordnung (EU) Nr. 909/2014 | 1 000 |
+
+| III.J.10. | Genehmigung der Einrichtung einer interoperablen Zentralverwahrer-Verbindung gemäß Art. 19 Abs. 1 lit. e in Verbindung mit Abs. 3 der Verordnung (EU) Nr. 909/2014 | 4 000 |
+
+| III.J.11. | Unterrichtung über den Versand von Anzeigeunterlagen an die zuständige Behörde eines Mitgliedstaates gemäß Art. 23 Abs. 4 der Verordnung (EU) Nr. 909/2014 | 200 |
+
+| III.J.12. | Genehmigung einer Änderung im Hinblick auf die Kontrolle über einen Zentralverwahrer gemäß Art. 27 Abs. 8 der Verordnung (EU) Nr. 909/2014 | 1 500 |
+
+| III.J.13. | Genehmigung der Erbringung der bankartigen Nebendienstleistungen des gesamten Wertpapierliefer- und –abrechnungssystems (Geldseite) eines Zentralverwahrers durch denselben gemäß Art. 54 Abs. 2 lit. a in Verbindung mit Abs. 3 der Verordnung (EU) Nr. 909/2014 | 2 000 |
+
+| III.J.14. | Genehmigung der Erbringung der bankartigen Nebendienstleistungen des gesamten Wertpapierliefer- und –abrechnungssystems (Geldseite) eines Zentralverwahrers durch ein benanntes Kreditinstitut gemäß Art. 54 Abs. 2 lit. b in Verbindung mit Abs. 4 der Verordnung (EU) Nr. 909/2014 | 2 000 |
+
 | Rechnungskreis 4 (Pensionskassenaufsicht) |
 
 | Pensionskassengesetz | Euro |
 
-| IV.A.1. | Erteilung der Konzession zum Betrieb einer Pensionskasse (§ 8 Abs. 1 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 34/2015) ………………………………………………… | 10 000 |
+| IV.A.1. | Erteilung der Konzession zum Betrieb einer Pensionskasse (§ 8 Abs. 1 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 10 000 |
 
 | IV.A.2. | Bewilligung des Geschäftsplanes und der Änderung des Geschäftsplanes einer Pensionskasse (§ 20 Abs. 4 PKG) …………………………………………………... | 500 |
 
