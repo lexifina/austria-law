@@ -138,53 +138,137 @@ Weiters kann durch Verordnung des Landesschulrats die Gesamtwochenstundenanzahl 
 
 Für ordentliche Schüler mit nichtdeutscher Muttersprache kann bei Bedarf abweichend vom Förderunterricht ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Bei einer drei- bis sechsstündigen Führung dieses Unterrichts kann für die teilnehmenden Schüler eine Kürzung der Gesamtwochenstundenzahl in den Pflichtgegenständen bis zu drei Wochenstunden vorgesehen werden.
 
-### G. BETREUUNGSPLAN FÜR GANZTÄGIGE POLYTECHNISCHE SCHULEN
+### G. Betreuungsplan für ganztägige Schulformen
 
-An ganztägigen Schulformen (§ 8d des Schulorganisationsgesetzes) hat der Betreuungsteil wie der Unterrichtsteil zur Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes beizutragen. Er umfaßt die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung).
+Der Betreuungsteil an ganztägigen Schulformen umfasst die Bereiche gegenstandsbezogene Lernzeit, individuelle Lernzeit sowie Freizeit (einschließlich Verpflegung). Der Betreuungsteil kann sowohl in zeitlicher Trennung vom Unterricht als auch mit diesem verschränkt organisiert werden.
 
-Folgende Ziele sind im Rahmen der ganztägigen Schulform anzustreben:
+### Aufgaben des Betreuungsteils:
 
-- – Lernmotivation und Lernunterstützung,
+Allgemein:
 
-- – Soziales Lernen,
+- – Individuelle Interessens- und Begabungsförderung
 
-- – Kreativität,
+- – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
 
-- – Anregung zu sinnvoller Freizeitgestaltung und
+- – sprachliche Förderung
 
-- – Rekreation.
+- – Leseförderung
 
-### Lernmotivation und Lernunterstützung:
+- – Förderung des Gesundheitsbewusstseins
 
-Die Lernbereitschaft und Lernmotivation der Schüler soll sowohl durch gezielte individuelle Förderung als auch durch partnerschaftliche Lernformen erhöht werden. Dabei ist auf ihre jeweiligen Interessen und Möglichkeiten Bedacht zu nehmen. Durch die Vermittlung von Lerntechniken soll die Effektivität des Lernens gesteigert werden.
+Freizeit:
 
-### Soziales Lernen:
+- – Erholung
 
-Die ganztägige Schulform soll durch ihr vielgestaltiges Schulleben mehr Gelegenheit für soziales Lernen bieten und die Kontakte zwischen den Schülern (verschiedener Gesellschaftsschichten, Religionen, Kulturen uä.) intensivieren. Kontaktfähigkeit, Toleranz und sozial angemessene Begegnungsformen sollen weiterentwickelt und gefördert werden. Dabei sind die außerschulischen Erfahrungen der Schüler zu berücksichtigen.
+- – individueller Freiraum
 
-### Kreativität:
+- – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
 
-Die ganztägige Schulform soll zusätzliche Möglichkeiten zur Entfaltung der Kreativität bieten.
+- – Förderung der Kreativität
 
-### Anregung zu sinnvoller Freizeitgestaltung:
+- – Anregung zu sinnvoller Freizeitgestaltung
 
-Ohne Leistungs- und Konkurrenzdruck soll die ganztägige Schulform zu einem sinnvollen Freizeitverhalten (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien) führen. Dabei sollen vermehrt Haltungen, Einstellungen, Fähigkeiten und Fertigkeiten erworben und gefördert werden, die auch im Sinne einer ausgewogenen Persönlichkeitsentwicklung ein Leben lang wesentlich sind.
+Lernzeiten:
 
-### Rekreation:
+- – Förderung der Lernmotivation
 
-Die Schüler sollen ihre elementaren Bedürfnisse nach Bewegung, Sich-zurückziehen-können und Erholung auch bei geringeren räumlichen und zeitlichen Möglichkeiten erfüllen können. Dies setzt allerdings ein Mindestmaß an Raum und Ausstattung voraus. Wo die Möglichkeit besteht, sollte auch für Aufenthalt im Freien gesorgt werden.
+- – Festigung des Unterrichtsertrages
 
-Zur Verwirklichung dieser Ziele sind folgende Grundsätze zu beachten:
+- – Unterstützung des schulischen Erfolgs
 
-Die individuelle Betreuung wird am besten durch Bildung von kleinen Gruppen erreicht (innere Differenzierung), vor allem dann, wenn die Gruppe aus Schülern verschiedener Klassen besteht. Auf die unterschiedlichen Interessen und Fähigkeiten der Schüler ist durch Differenzierung und individuelle Zuwendung so einzugehen, daß sowohl Lernschwache als auch überdurchschnittlich Lernbefähigte möglichst wirkungsvoll gefördert werden. Diese Förderung wird umso wirkungsvoller sein, je abwechslungsreicher der Betreuungsteil gestaltet wird.
+- – Anleitung zu eigenständiger Lernorganisation
 
-Die biologische Leistungskurve ist bei der Abfolge der Lern- und Freizeiteinheiten zu berücksichtigen.
+### Zur Verwirklichung dieser Aufgaben sind folgende Grundsätze zu beachten:
 
-Der Zusammenarbeit der Lehrer sowie der Erzieher des Betreuungsteiles mit den Erziehungsberechtigten sowie bezüglich der Lernzeiten mit den Lehrern des Unterrichtsteiles kommt in ganztägigen Schulformen besondere Bedeutung zu.
+### Pädagogisches Konzept und Planung:
 
-Die gegenstandsbezogene Lernzeit umfaßt drei Wochenstunden (sofern gemäß Abschnitt III schulautonom keine andere Festlegung erfolgt), wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollten. Sie ist jeweils einem bestimmten Pflichtgegenstand, in der Regel einem, für den schriftliche Arbeiten vorgesehen sind, zuzuordnen. In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit im Unterrichtsteil des betreffenden Unterrichtsgegenstandes als Grundlage weiterer Bildung zu sichern und durch entsprechende Übungen zu festigen. Neue Lehrstoffe dürfen nicht erarbeitet werden. In ihrem Rahmen erfolgt auch die Festigung und Vertiefung im Bereich der schriftlichen Arbeiten. Hiebei ist der vollständigen, sowie möglichst richtigen und eigenständigen Ausarbeitung Augenmerk zu schenken. Die Unterstützung durch den Lehrer darf nur so weit gehen, daß die Erledigung der gestellten Aufgabe selbständige Leistung des Schülers bleibt. Arbeitsaufträge an einzelne Schüler sind unerlässlich und sollen zu einer ökonomischeren Ausnützung der Lernzeiten führen.
+Das Zusammenwirken von Unterricht, Lern- und Freizeit sowie die konkreten Angebote sind durch mittel- und langfristige Planung inhaltlich und organisatorisch-konzeptionell abzustimmen und in einem standortspezifischen pädagogischen Konzept festzuhalten. In der Planung ist auf die Heterogenität (zB Entwicklungsstand, Alter, Schulstufen) der Gruppen sowie auf die unterschiedlichen Interessen und Fähigkeiten aller Schülerinnen und Schüler durch ein gefächertes Bildungsangebot und Differenzierung einzugehen. Dabei sind die vor- und außerschulischen Erfahrungen und Potentiale (Mehrsprachigkeit, Interkulturalität usw.) der Schülerinnen und Schüler einzubeziehen.
 
-Die individuelle Lernzeit umfaßt vier Wochenstunden (sofern gemäß Abschnitt III schulautonom keine andere Festlegung erfolgt). In der individuellen Lernzeit kommt den Lehrern sowie den Erziehern die Aufgabe zu, die Schüler zu zweckmäßigen und zeitökonomischen Verfahrensweisen des selbständigen Lernens (Aneignung des Lehrstoffes, Vorbereitung auf Leistungsfeststellungen, Hausübungen, usw.) anzuleiten. Während der individuellen Lernzeiten sind möglichst alle Hausübungen zu erledigen. Auf den unterschiedlichen Umfang der Hausübungen und das unterschiedliche Lerntempo ist zu achten.
+### Kommunikation und Austausch:
+
+Bezüglich der zu erreichenden Lernziele und Lernfortschritte der einzelnen Schülerinnen und Schüler sowie hinsichtlich der Quantität und Qualität der Aufgabenstellungen aus dem Unterricht (zB Hausübungen) hat in regelmäßigen Abständen ein Austausch zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und jenen des Betreuungsteils zu erfolgen, um eine optimale Förderung in beiden Phasen zu ermöglichen.
+
+Eine sinnvolle und zweckmäßige Kommunikation zwischen Pädagoginnen und Pädagogen des Unterrichtsteils und des Betreuungsteils mit den Erziehungsberechtigten, insbesondere hinsichtlich der Lernfortschritte und der zu erledigenden Aufgaben, ist sicherzustellen.
+
+Der Ablauf von Lern-, Ruhe-, Bewegungs-, Spiel-, Förder- und Essenszeiten ist unter Berücksichtigung der Leistungskurve altersgemäß differenziert zu gestalten. Rückzugsmöglichkeiten und Freiräume sollen in ausreichendem Ausmaß vorgesehen werden. Als notwendige Erholungsphase vor der Lernzeit soll nach Möglichkeit Freizeit eingeplant werden. Die Schülerinnen und Schüler erhalten in der Lernzeit individuelle Unterstützung bei der Bearbeitung von Aufgabenstellungen aus dem Unterricht (zB Hausübungen) und der Festigung der Lerninhalte des Unterrichtsteils. Bestandteile des Freizeitteils sind die individuelle Förderung und Entdeckung kreativer, musischer sowie sportlicher Begabungen und Interessen. Damit die schulische Tagesbetreuung ein qualitativ hochwertiges Angebot sein kann, ist die Anwesenheit bis zumindest 16:00 Uhr erforderlich.
+
+Es sind Möglichkeiten für die Schülerinnen und Schüler zu schaffen, soziale Kontakte über die Zugehörigkeit zu Gesellschaftsschichten, Religionen, Kulturen uä. hinweg zu knüpfen und zu pflegen sowie in der Gruppe zu lernen und sich gemeinsam weiter zu entwickeln.
+
+Umfassende, fächerübergreifende sprachliche Bildung sowie eine nachhaltige Sprach- und Lesekultur sind zentrale Aufgaben in allen Bereichen der ganztägigen Schulform und somit fixer Bestandteil des Angebotes sowohl in der Lernzeit als auch in der Freizeit. Der Leseförderung ist als Teil der sprachlichen Bildung Platz einzuräumen.
+
+Projekte sollen das Angebot an ganztägigen Schulen ergänzen. Diese können in weniger intensiven Phasen des Unterrichtsjahres über einen längeren Zeitraum und auch übergreifend zwischen Freizeit und Lernzeiten auf Basis der mittel- und langfristigen Planung stattfinden.
+
+Wo die Möglichkeit besteht, sollen Aktivitäten im Freien vorgesehen werden und soll die Betreuung auch an dislozierten Betreuungsorten (Ausflüge und Exkursionen) Teil des Angebotes sein.
+
+### Lernzeiten:
+
+Die Lernzeiten müssen strukturiert sein und dienen der Festigung und der Förderung der Unterrichtsarbeit aus dem Unterrichtsteil (zB durch Hausübungen) sowie der individuellen Förderung der Schülerinnen und Schüler, nicht jedoch der Erarbeitung neuer Lerninhalte. Der Lernbetreuung kommt die Aufgabe der Unterstützung und nicht die Kompensation des Unterrichts zu. Dabei muss auf angepasste Angebote geachtet werden und angeregt werden, Schritte in Richtung Weiterentwicklung zu tun. Es soll ermutigt werden, Energie und Zeit in das eigene Lernen (Schülerinnen- und Schülerinvolvement) zu investieren. Pädagoginnen und Pädagogen haben dabei nach Bedarf Unterstützung zu leisten.
+
+Durch eine offene und anregende Gestaltung ist eine positive Lernatmosphäre sicherzustellen, die die Entwicklung der Schülerinnen und Schüler unterstützt. Der Vermittlung von Lerntechniken ist Raum zu geben.
+
+Die Schülerinnen und Schüler sollen befähigt werden, eigenverantwortlich individuelle Lernarbeit zu bewältigen. Das individuelle Lernziel (Lenkung), die selbstständige Lernkontrolle (Steuerung), die eigenverantwortliche Energieeinteilung (Lernökonomie) sowie die individuelle Nutzung von Begabungen werden gefördert. Dabei ist darauf zu achten, dass fehlende Unterstützung der Entwicklung und des Lernfortschrittes durch die Erziehungsberechtigten durch das ganztägige schulische Angebot nach Möglichkeit ausgeglichen werden soll.
+
+Im Sinne der individuellen Betreuung sind innere Differenzierung und häufiges Arbeiten in kleinen Gruppen oder in Einzelarbeitsphasen vorzunehmen, vor allem wenn Schülerinnen und Schüler verschiedener Klassen gemeinsam betreut werden.
+
+### Aufgabenstellungen aus dem Unterricht:
+
+Aufgabenstellungen aus dem Unterricht (zB Hausübungen) dienen dazu, das im Unterricht Erarbeitete durch Üben und die selbstständige Auseinandersetzung zu festigen, einzuprägen und anzuwenden, Lernvorgänge selbst zu organisieren sowie Arbeitsmittel und Arbeitstechniken selbst zu wählen und einzusetzen. Es liegt im Ermessen und im Erfahrungsbereich der Lehrkraft des Unterrichtsteils, Hausübungen qualitativ und quantitativ sinnvoll und gezielt einzusetzen. Es ist darauf zu achten, dass diese Aufgaben in Absprache zwischen den Pädagoginnen und Pädagogen des Unterrichtsteils und des Betreuungsteils (Lernzeit) grundsätzlich so zu stellen sind, dass sie im zeitlichen Ausmaß der im Betreuungsteil für die individuelle Lernzeit anberaumten Wochenstunden erledigt werden können.
+
+### Gegenstandsbezogene Lernzeit:
+
+Die gegenstandsbezogene Lernzeit umfasst drei Wochenstunden (sofern schulautonom keine andere Festlegung erfolgt), wobei nicht mehrere Stunden an einem Tag vorgesehen werden sollen. In der gegenstandsbezogenen Lernzeit ist der Ertrag der Unterrichtsarbeit zu sichern und durch entsprechende Übungen zu festigen. Dabei soll nicht die Menge, sondern die Wesentlichkeit der Bildungsinhalte im Vordergrund stehen. Neue Lernstoffe dürfen nicht erarbeitet werden. Im Sinne der Individualisierung ist offenen Arbeitsformen mit gezielt zusammengestellten Aufgabenpaketen der Vorzug zu geben. Die Unterstützung durch die Pädagogin und den Pädagogen darf nur so weit gehen, dass die Erledigung der gestellten Aufgabe die selbstständige Leistung der Schülerin und des Schülers bleibt. Vorbereitete Lernimpulse sind zur Vertiefung und zur Förderung der Talente zu setzen.
+
+### Individuelle Lernzeit:
+
+Die individuelle Lernzeit umfasst vier Wochenstunden (sofern schulautonom keine andere Festlegung erfolgt). Im Mittelpunkt der individuellen Lernzeit steht die eigenständige Vertiefung. Zweckmäßige und zeitökonomische Verfahrensweisen des selbstständigen Lernens (Erledigung der Aufgabenstellungen aus dem Unterricht wie zB Hausübungen, Aneignung des Lernstoffes, Vermittlung von Lerntechniken, Vorbereitung auf Leistungsfeststellungen usw.) stehen im Vordergrund. Jede Schülerin und jeder Schüler ist in der individuellen Lernzeit von den betreuenden Pädagoginnen und Pädagogen durch individuelle Lernunterstützung bestmöglich zu begleiten. Die Organisation und Struktur der Lernzeit soll eigenständiges Lernen begünstigen und den Schülerinnen und Schülern nach Bedarf Hilfestellungen zukommen lassen.
+
+### Schulautonome Gestaltung der gegenstandsbezogenen und der individuellen Lernzeiten:
+
+Durch schulautonome Lehrplanbestimmungen kann das Ausmaß der gegenstandsbezogenen Lernzeit und der individuellen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten entsprechend der nachfolgenden Tabelle festgesetzt werden:
+
+| Lernzeiten | Wochenstunde(n) |
+
+| Gegenstandsbezogene Lernzeit | 1 | 2 | 3 | 4 |
+
+| Individuelle Lernzeit | 8 | 6 | 4 | 2 |
+
+Wenn es in Ermangelung des erforderlichen Personals nicht möglich ist, individuelle Lernzeit im Ausmaß von zumindest zwei Wochenstunden vorzusehen, dann ist statt der individuellen Lernzeit die gegenstandsbezogene Lernzeit mit fünf Wochenstunden festzulegen.
+
+Sowohl in der gegenstandsbezogenen als auch in der individuellen Lernzeit sollen die Möglichkeiten von Informations- und Kommunikationstechnologien genutzt werden.
+
+Ebenso können therapeutische und funktionelle Übungen – auch unter Einbeziehung von geeigneten Computerprogrammen – vorgesehen werden, die wichtige psychische und physische Grundfunktionen stärken und damit die Voraussetzungen zur Erreichung der Lehrplanziele verbessern.
+
+Bei Schülerinnen und Schülern mit erhöhtem Förderbedarf ist dem richtigen Einüben von Alltagshandlungen im Sinne eines lebenspraktischen Trainings besonderes Augenmerk zu schenken.
+
+Bei der Gestaltung des Betreuungsteiles soll gegebenenfalls eine Koordinierung mit außerschulischen Therapiemaßnahmen für einzelne Schülerinnen und Schüler oder Gruppen von Schülerinnen und Schülern vorgenommen werden.
+
+### Freizeit:
+
+Im Freizeitteil ist verstärkt auf individuelle Interessen und Begabungen der Schülerinnen und Schüler einzugehen und Erholungsphasen sind einzubauen. Freiräume zur selbstbestimmten Planung durch Schülerinnen und Schüler sind einzuplanen. Es sollen auch Anreize geboten werden, sich mit neuen Bereichen auseinanderzusetzen. Auch dem Bedürfnis nach Sich-Zurückziehen und Erholung sowie Bewegung im Freien ist ausreichend Raum zu geben. Projekte können unter Wahrung der Zeiteinheiten übergreifend in Lern- und Freizeit organisiert werden.
+
+Die Schülerinnen und Schüler sollen zu einem sinnvollen Freizeitverhalten geführt werden, indem sie Einstellungen, Kompetenzen und Fähigkeiten erwerben, die über die Schulzeit hinaus positive Wirkung haben.
+
+Das Angebot unterschiedlicher Aktivitäten ist unter Einbeziehung und Mitgestaltung der Schülerinnen und Schüler zu erstellen. Es sollten, sofern es die Rahmenbedingungen zulassen, Wahlmöglichkeiten geboten werden, um bedürfnisorientierte Entscheidungen zu ermöglichen.
+
+Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot und einem abwechslungsreichen Speiseplan. Durch richtige Ernährung wird ein wichtiger Beitrag zur körperlichen Gesundheit geleistet. Aspekte der Ernährungspädagogik sind dabei zu berücksichtigen.
+
+### An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereiche zu berücksichtigen:
+
+- – Physische Fitness durch ausreichende Bewegung, um Bewegungsmangel auszugleichen und die motorische Entwicklung zu unterstützen; insbesondere an jenen Tagen, an denen im Stundenplan kein Unterricht in „Bewegung und Sport“ vorgesehen ist, sind die Angebote im Bereich der Freizeit nach Möglichkeit so zu setzen, dass eine Bewegungseinheit angeboten wird. Dafür sind geeignete und zur Verfügung stehende Außen- und Innenbereiche einzubeziehen.
+
+- – Schulische Kulturarbeit zur Entfaltung von Kreativität und sozialen Kompetenzen: Theater, Instrumentalmusik, Chor, Tanz, Spielpädagogik, Medienpädagogik, Erlebnispädagogik, kreatives Gestalten, Werken, Malen, Zeichnen usw.
+
+- – Soziales Lernen: Entwicklung von Kontaktfähigkeit, Toleranz, Konfliktmanagement, Interreligiosität usw. als Beiträge zu Inklusion, Friedenserziehung, Gewaltprävention, politischer Bildung uä. Peer-Mediation kann in das Angebot integriert werden.
+
+- – Lesen: Die Kulturtechnik „Lesen“ ist durch eine positive Lesekultur und Leseatmosphäre, ein altersadäquates Literaturangebot und Bibliotheksnutzung zu fördern.
+
+- – Persönlichkeitsbildung: Stärkung von Selbstvertrauen, Selbstwertgefühl, Stärkung des Selbstkonzepts, eigene Stärken und Schwächen erkennen, Umgang mit Gefühlen usw.
+
+- – Geschlechterbewusste Pädagogik: Unterschiedliche Rollen und Verhaltensweisen von Männern und Frauen in unserer Gesellschaft einbeziehen und reflektieren; Stereotypen begegnen und mit entsprechenden Angeboten entgegenwirken.
+
+- – Freizeitverhalten: Ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten führen (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien und Social Media, Lesen).
+
+- – Erholung: Für die Schülerinnen und Schüler sind Freiräume (in den Außen- und Innenbereichen) und Erholungsphasen zur selbstständigen Ausgestaltung vorzusehen.
 
 ### H. POLYTECHNISCHE SCHULEN, DIE EINER SONDERSCHULE ANGESCHLOSSEN SIND
 
@@ -200,9 +284,7 @@ Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der 
 
 Die schulautonomen Lehrplanbestimmungen haben auf den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und auf die räumlichen und ausstattungsmäßigen Gegebenheiten der Schule Bedacht zu nehmen.
 
-Schulautonome Lehrplanbestimmungen sind auf das allgemeinbildende, das berufsorientierende und berufsgrundbildende Ausbildungsziel der Polytechnischen Schule sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens abzustimmen.
-
-### Bemerkungen zur Stundentafel und Rahmenvorgaben
+Schulautonome Lehrplanbestimmungen sind auf das allgemeinbildende, das berufsorientierende und berufsgrundbildende Ausbildungsziel der Polytechnischen Schule sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens abzustimmen. Bemerkungen zur Stundentafel und Rahmenvorgaben
 
 Durch schulautonome Bestimmungen kann im vorgegebenen Rahmen (siehe Z 2 der Stundentafel – Ermächtigung für schulautonome Bestimmungen) die Wochenstundenanzahl bei jedem Pflichtgegenstand (ausgenommen Religion) erhöht bzw. verringert werden. Im Ausmaß von schulautonom festgelegten Reduktionen können auch zusätzliche alternative Pflichtgegenstände vorgesehen werden.
 
@@ -210,13 +292,13 @@ Aus pädagogischen oder organisatorischen Gründen kann ein Pflichtgegenstand ge
 
 Ferner sind durch schulautonome Lehrplanbestimmungen Differenzierungsmaßnahmen und erforderlichenfalls ein besonderes Förderprogramm festzulegen. Erfolgt schulautonom keine derartige Festlegung, so sind die erforderlichen Lehrplanbestimmungen durch den Landesschulrat zu treffen.
 
-Weiters können durch schulautonome Lehrplanbestimmungen eine verbindliche Übung, zusätzliche Freigegenstände und unverbindliche Übungen, Abweichungen vom Förderunterrichtsangebot, ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen sowie eine nähere Bezeichnung der unverbindlichen Übung „Interessen- und Begabungsförderung, Sport” festgelegt werden.
+Weiters können durch schulautonome Lehrplanbestimmungen eine verbindliche Übung, zusätzliche Freigegenstände und unverbindliche Übungen, Abweichungen vom Förderunterrichtsangebot, ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen sowie eine nähere Bezeichnung der unverbindlichen Übung „Interessen- und Begabungsförderung, Sport“ festgelegt werden.
 
 Soweit in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Unterrichtsgegenstandsbezeichnung sowie das Stundenausmaß, Bildungs- und Lehraufgaben, Lehrstoff sowie Didaktische Grundsätze zu enthalten.
 
 Im Wege schulautonomer Bestimmungen können einzelne Unterrichtsgegenstände auch in Kursform über einen Teil des Schuljahres geführt werden. Stundenplanmäßige Blockungen der Wochenstunden sind in allen Unterrichtsgegenständen aus pädagogischen oder organisatorischen Gründen zulässig.
 
-Freigegenstände und unverbindliche Übungen können in verschiedenen organisatorischen Formen (zB Kurse, Projekte, klassenübergreifend) geführt werden. Die unverbindliche Übung „Interessen- und Begabungsförderung, Sport” kann im Rahmen eines Gesamtstundenausmaßes von bis zu 80 Unterrichtsstunden auch kursmäßig über einen Teil des Schuljahres geführt werden. Diese unverbindliche Übung kann auch integriert in andere Unterrichtsgegenstände geführt werden.
+Freigegenstände und unverbindliche Übungen können in verschiedenen organisatorischen Formen (zB Kurse, Projekte, klassenübergreifend) geführt werden. Die unverbindliche Übung „Interessen- und Begabungsförderung, Sport“ kann im Rahmen eines Gesamtstundenausmaßes von bis zu 80 Unterrichtsstunden auch kursmäßig über einen Teil des Schuljahres geführt werden. Diese unverbindliche Übung kann auch integriert in andere Unterrichtsgegenstände geführt werden.
 
 ### Verminderung der Gesamtwochenstundenanzahl
 
@@ -229,10 +311,6 @@ Die Lernvoraussetzungen in der Klasse oder Gruppe sind nach den örtlichen Gegeb
 Falls die berufliche Interessenslage einer genügend großen Gruppe von Schülern andere als die im Lehrplan vorgesehenen Fachbereiche erfordert, können im Lehrplan angeführte Unterrichtsgegenstände und im genannten Ausmaß (siehe Stundentafel) auch zusätzliche alternative Pflichtgegenstände zu einem schulautonomen Fachbereich zusammengefaßt werden.
 
 Die Fachbereichsbezeichnung muß den inhaltlichen Schwerpunkt des Fachbereiches wiedergeben.
-
-### Schulautonomie bei ganztägigen Polytechnischen Schulen
-
-Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztägige Schulformen festgelegte Ausmaß der gegenstandsbezogenen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten mit zwei oder vier Wochenstunden festgesetzt werden; in diesen Fällen beträgt das Ausmaß der individuellen Lernzeit sechs Wochenstunden (bei zwei Wochenstunden gegenstandsbezogener Lernzeit) oder zwei Wochenstunden (bei vier Wochenstunden gegenstandsbezogener Lernzeit).
 
 ### IV. STUNDENTAFEL
 
@@ -330,7 +408,7 @@ Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztä
 
 | Naturkunde und Ökologie, Gesundheitslehre | 1–3 |
 
-| Bewegung und Sport | 1–3 |
+| Bewegung und Sport | 2–3 |
 
 | Zwischensumme (A) | 16–20 |
 
@@ -415,6 +493,8 @@ Der Pflege eines altersgemäßen mündlichen und schriftlichen Ausdrucks ist in 
 Der gründlichen Erarbeitung in der notwendigen methodischen Vereinfachung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben.
 
 Durch vielfältige Wiederholung (nicht in Form von Leistungsfeststellungen) der wichtigen Hauptanliegen des Lehrplanes, getragen vom Verständnis für Zusammenhänge, ist der Unterrichtsertrag dauerhaft zu festigen.
+
+An ganztägigen Schulen sollen die Aufgabenstellungen aus dem Unterricht (zB Hausübungen) hinsichtlich Quantität und Qualität in Abstimmung mit den Pädagoginnen und Pädagogen des Betreuungsteils erfolgen. Die Aufgaben sind so zu stellen, dass sie nach Möglichkeit im zeitlichen Ausmaß der im Betreuungsteil für die individuelle Lernzeit anberaumten Wochenstunden erledigt werden können.
 
 Durch Veranstaltung von Exkursionen, Lehrausgängen und Berufspraktischen Tagen und Unterricht an außerschulischen Lernorten soll die Einsicht in fachlich-technische und betrieblich-organisatorische Zusammenhänge sowie in soziale Beziehungen und persönliche Befindlichkeiten in der Arbeitswelt gefördert werden.
 
@@ -548,7 +628,7 @@ Sich selbst verstehen und annehmen
 
 - – Beispiele und Lebensmodelle aus dem Alltag
 
-- – Das Wirken des Hl. Geistes in „geisterfüllten” Menschen
+- – Das Wirken des Hl. Geistes in „geisterfüllten“ Menschen
 
 - – Ehrfurcht vor der Würde und dem Wert des Menschen: Schutz des Lebens, Sterbebegleitung, Gentechnologie,...
 
@@ -612,7 +692,7 @@ Der evangelische Religionsunterricht an den Polytechnischen Schulen soll den jun
 
 Folgende Themenkreise können je nach Umständen in Auswahl behandelt werden:
 
-Leitthema: „Seid aber Täter des Wortes und nicht Hörer allein” (Jak. 1,22).
+Leitthema: „Seid aber Täter des Wortes und nicht Hörer allein“ (Jak. 1,22).
 
 I. Wir leben in unserem Glauben
 
@@ -690,7 +770,7 @@ Siehe Bekanntmachung BGBl. Nr. 225/1992.
 
 ### A. PFLICHTGEGENSTÄNDE
 
-### BERUFSORIENTIERUNG UND LEBENSKUNDE
+## BERUFSORIENTIERUNG UND LEBENSKUNDE
 
 ### Bildungs- und Lehraufgabe:
 
@@ -886,17 +966,17 @@ Die Verbesserung der Rechtschreibung soll sich an den individuellen Vorkenntniss
 
 Bei der Leistungsbeurteilung sind alle Lernbereiche gleichermaßen zu berücksichtigen.
 
-### Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache”
+### Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“
 
 Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung (Lehrplan der Hauptschule) findet unter besonderer Berücksichtigung der vorausgegangenen schulischen Lernerfahrungen sowie unter Einbeziehung einer für die künftige berufliche Tätigkeit erforderlichen grundlegenden fachsprachlichen Schwerpunktsetzung Anwendung.
 
-Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache” ist in Verbindung mit dem Lehrplan für den Unterrichtsgegenstand „Deutsch” an der Polytechnischen Schule als Grundlage für das Lehren und Lernen von Deutsch als Zweitsprache im Rahmen des interkulturellen Lernens auf der Zielebene („Bildungs- und Lehraufgabe”), auf der Stoffebene und auf der methodisch-medialen Ebene („Didaktische Grundsätze”) zu verstehen.
+Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ ist in Verbindung mit dem Lehrplan für den Unterrichtsgegenstand „Deutsch“ an der Polytechnischen Schule als Grundlage für das Lehren und Lernen von Deutsch als Zweitsprache im Rahmen des interkulturellen Lernens auf der Zielebene („Bildungs- und Lehraufgabe“), auf der Stoffebene und auf der methodisch-medialen Ebene („Didaktische Grundsätze“) zu verstehen.
 
-Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache” ist im wesentlichen als Differenzierungshilfe für einen Unterricht zu verstehen, der sich immer auch an den Lernzielen und Vermittlungsformen des allgemeinen Lehrplans für Deutsch an der Polytechnischen Schule orientiert.
+Der Lehrplan-Zusatz „Deutsch für Schüler mit nichtdeutscher Muttersprache“ ist im wesentlichen als Differenzierungshilfe für einen Unterricht zu verstehen, der sich immer auch an den Lernzielen und Vermittlungsformen des allgemeinen Lehrplans für Deutsch an der Polytechnischen Schule orientiert.
 
 Eine Berücksichtigung der zum Teil sehr unterschiedlichen Vorkenntnisse der Schüler in der Zweitsprache Deutsch soll auf der Ebene der jeweiligen Unterrichtsplanung unter Berücksichtigung des jeweiligen lernorganisatorischen Modells, das an der Schule verwirklicht wird, erfolgen.
 
-Dies ist schon allein deshalb erforderlich, weil Schüler mit nichtdeutscher Muttersprache in vielen Fällen in einem mehr oder weniger großen Ausmaß am Unterricht des Pflichtgegenstandes „Deutsch” teilnehmen bzw. in diesen immer wieder integriert werden. Die unterrichtspraktische Verklammerung zwischen einzelnen Teilbereichen des Lehrplanes für Deutsch mit jenen des Lehrplan-Zusatzes wird mit zunehmender Lernzeit wachsen und schließlich fließend ineinander übergehen.
+Dies ist schon allein deshalb erforderlich, weil Schüler mit nichtdeutscher Muttersprache in vielen Fällen in einem mehr oder weniger großen Ausmaß am Unterricht des Pflichtgegenstandes „Deutsch“ teilnehmen bzw. in diesen immer wieder integriert werden. Die unterrichtspraktische Verklammerung zwischen einzelnen Teilbereichen des Lehrplanes für Deutsch mit jenen des Lehrplan-Zusatzes wird mit zunehmender Lernzeit wachsen und schließlich fließend ineinander übergehen.
 
 ### LEBENDE FREMDSPRACHE (Englisch)
 
@@ -1008,7 +1088,7 @@ Schularbeiten:
 
 Interessens- und Leistungsdifferenzierung soll nicht nur auf Schwierigkeitsgrad, Auswahl und Menge der Lehrstoffinhalte bezogen werden, sondern vor allem durch Art der Bearbeitung der im Lehrstoff angeführten Themen auf unterschiedlichem Niveau erfolgen. Je nach Leistungsfähigkeit der Schüler soll schrittweise eine höhere Abstraktionsebene angestrebt werden. Bei der Auswahl aus den anwendungsorientierten Aufgabenstellungen ist von den Interessen und dem Leistungsvermögen der Schüler auszugehen.
 
-Im Lernbereich Wirtschaftsrechnen sollen – vom persönlichen Erleben und vom Privathaushalt ausgehend – wirtschaftliche Zusammenhänge rechnerisch erfaßt werden. Grundlegende Buchführungstechniken (Ein- und Ausgabenrechnung) nach den sogenannten „Grundsätzen ordnungsgemäßer Buchführung” sind in dem Ausmaß zu vermitteln, wie es für den privaten Gebrauch, das Verständnis der Kostenrechnung und für die Vermittlung betriebswirtschaftlichen Grundwissens notwendig ist. Um auf diesen Kenntnissen in anderen Unterrichtsgegenständen aufbauen zu können, sollte dieser Unterrichtsabschnitt zu Beginn des Schuljahres eingeplant werden.
+Im Lernbereich Wirtschaftsrechnen sollen – vom persönlichen Erleben und vom Privathaushalt ausgehend – wirtschaftliche Zusammenhänge rechnerisch erfaßt werden. Grundlegende Buchführungstechniken (Ein- und Ausgabenrechnung) nach den sogenannten „Grundsätzen ordnungsgemäßer Buchführung“ sind in dem Ausmaß zu vermitteln, wie es für den privaten Gebrauch, das Verständnis der Kostenrechnung und für die Vermittlung betriebswirtschaftlichen Grundwissens notwendig ist. Um auf diesen Kenntnissen in anderen Unterrichtsgegenständen aufbauen zu können, sollte dieser Unterrichtsabschnitt zu Beginn des Schuljahres eingeplant werden.
 
 Einige umfassende Aufgabenstellungen (Sachrechnen) aus dem Interessensbereich (Fachbereich) des Schülers sollen projektartig und nach Möglichkeit fächerübergreifend selbständig bearbeitet werden, wobei auch Freude an kreativen Lösungsmöglichkeiten erlebt werden soll.
 
@@ -2030,7 +2110,7 @@ Projektartige Gestaltung einer Feier. Multimediales Gestalten.
 
 ### Didaktische Grundsätze:
 
-Die Auswahl der im Abschnitt „Lehrstoff” angeführten Inhalte soll ausgehend von den Interessen und Begabungen der Schüler unter dem Aspekt der Förderung individueller Kreativität und persönlicher Ausdrucksfähigkeit, aber auch unter dem Aspekt des wirtschaftlichen Denkens und des Umweltbewußtseins erfolgen.
+Die Auswahl der im Abschnitt „Lehrstoff“ angeführten Inhalte soll ausgehend von den Interessen und Begabungen der Schüler unter dem Aspekt der Förderung individueller Kreativität und persönlicher Ausdrucksfähigkeit, aber auch unter dem Aspekt des wirtschaftlichen Denkens und des Umweltbewußtseins erfolgen.
 
 Die Vielfalt von Unterrichts- und Sozialformen sowie der Einsatz von Medien oder auch Exkursionen und der Besuch von Fachausstellungen soll Kreativität anregen.
 
@@ -2210,7 +2290,7 @@ Kurse für Hauskrankenhilfe, Mutter und Kind. Öffentliche Gesundheitseinrichtun
 
 ### MUTTERSPRACHLICHER UNTERRICHT
 
-Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans „Muttersprachlicher Unterricht” der Hauptschule (Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung) sind sinngemäß anzuwenden.
+Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans „Muttersprachlicher Unterricht“ der Hauptschule (Anlage 1 zur Verordnung über die Lehrpläne der Hauptschulen, BGBl. II Nr. 134/2000, in der jeweils geltenden Fassung) sind sinngemäß anzuwenden.
 
 ### D. UNVERBINDLICHE ÜBUNGEN
 
@@ -2246,7 +2326,7 @@ Natur – Technik – neue Technologien:
 
 In Auseinandersetzung mit Gesetzmäßigkeiten und Gestaltungsmöglichkeiten in Natur, Technik und Wirtschaft können zum Beispiel spezielle Interessengebiete aus dem Bereich der Werkstätte, Physik/ Chemie, usw. den Schwerpunkt darstellen.
 
-Im Sinne der Unterrichtsprinzipien „Vorbereitung auf die Anwendung neuer Techniken, insbesondere der Informations- und Kommunikationstechniken”, sowie „Vorbereitung auf die Arbeits- und Berufswelt” sollen moderne Methoden der Informationsbeschaffung und -verarbeitung überall dort eingesetzt werden, wo es sinnvoll erscheint und wo ähnliche Methoden auch in der Praxis verwendet werden.
+Im Sinne der Unterrichtsprinzipien „Vorbereitung auf die Anwendung neuer Techniken, insbesondere der Informations- und Kommunikationstechniken“, sowie „Vorbereitung auf die Arbeits- und Berufswelt“ sollen moderne Methoden der Informationsbeschaffung und -verarbeitung überall dort eingesetzt werden, wo es sinnvoll erscheint und wo ähnliche Methoden auch in der Praxis verwendet werden.
 
 Bewegung – Sport – Gesundheit:
 
@@ -2296,7 +2376,7 @@ Verkehrserziehung als Unterrichtsprinzip bedingt ein Zusammenwirken mit den ande
 
 ### MUTTERSPRACHLICHER UNTERRICHT
 
-Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans im Freigegenstand „Muttersprachlicher Unterricht” sind anzuwenden.
+Die Bildungs- und Lehraufgabe sowie der Lehrstoff und die Didaktischen Grundsätze des Lehrplans im Freigegenstand „Muttersprachlicher Unterricht“ sind anzuwenden.
 
 ### E. FÖRDERUNTERRICHT
 
