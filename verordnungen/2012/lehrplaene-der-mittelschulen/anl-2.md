@@ -58,7 +58,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Technisches und textiles Werken *4) | 5,5-12 |
 
-| Bewegung und Sport | 9-19 |
+| Bewegung und Sport | 11-19 |
 
 | Ernährung und Haushalt | 1-4 |
 
@@ -70,7 +70,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 
------------------------------------------------------------------------------------
+__________________________
 
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 
@@ -122,7 +122,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 
----------------------------------------------------------------------------------
+_______________________
 
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 
@@ -132,17 +132,17 @@ Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu 
 
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
 
---------------------------------------------------------------------------------
+_____________________________
 
-FÜNFTER TEIL
+## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
 
-SECHSTER TEIL
+## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 ## A. PFLICHTGEGENSTÄNDE
 
@@ -150,7 +150,7 @@ Siehe Anlage 1 (ausgenommen den Pflichtgegenstand Musikerziehung).
 
 Der Lehrplan für den Pflichtgegenstand Musikerziehung lautet:
 
-MUSIKERZIEHUNG
+## MUSIKERZIEHUNG
 
 Bildungs- und Lehraufgabe:
 
@@ -160,21 +160,21 @@ Der Musikunterricht an der Neuen Musikmittelschule soll durch den Klassen-, Inst
 
 Ausgehend von den Vorkenntnissen der Schülerinnen und Schüler sind deren individuellen Fähigkeiten und Fertigkeiten kontinuierlich weiterzuentwickeln. Durch die verstärkte Beschäftigung mit Musik sollen Konzentrationsfähigkeit, Leistungsbereitschaft und -fähigkeit, Selbstdisziplin, Gemeinschaftssinn, Kommunikationsfähigkeit, Rücksichtnahme und Toleranz gefördert werden. Die Kreativität und die Entwicklung der Gesamtpersönlichkeit soll besondere Beachtung finden. Kritikfähigkeit und Bewertung musikalischen Geschehens und künstlerische Leistungen sind zu schulen.
 
-Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen - auch mit Hilfe von fächerübergreifendem Unterricht - erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
+Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen – auch mit Hilfe von fächerübergreifendem Unterricht – erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
 
-Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. Die Neue Musikmittelschule soll dazu beitragen, das kulturelle Leben des Ortes und der Region zu bereichern und dadurch die spätere Integration der Schülerinnen und Schüler in den örtlichen und regionalen Kulturbetrieb zu ermöglichen. Konzert - und Theaterbesuche sind vorzubereiten und anzubieten, die regionale und überregionale Begegnung mit Künstlerinnen und Künstlern sowie mit Fachleuten ist zu ermöglichen. Das Erlernte soll so oft wie möglich, auch auswendig, in der Klasse, im Rahmen der Schulgemeinschaft und darüber hinaus präsentiert werden.
+Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. Die Neue Musikmittelschule soll dazu beitragen, das kulturelle Leben des Ortes und der Region zu bereichern und dadurch die spätere Integration der Schülerinnen und Schüler in den örtlichen und regionalen Kulturbetrieb zu ermöglichen. Konzert – und Theaterbesuche sind vorzubereiten und anzubieten, die regionale und überregionale Begegnung mit Künstlerinnen und Künstlern sowie mit Fachleuten ist zu ermöglichen. Das Erlernte soll so oft wie möglich, auch auswendig, in der Klasse, im Rahmen der Schulgemeinschaft und darüber hinaus präsentiert werden.
 
 Der Instrumentalunterricht ist in den jeweils dem Instrument entsprechenden Gruppen ein wesentlicher Bestandteil des Musikunterrichtes. Dabei sind den Schülerinnen und Schülern vielfältige Möglichkeiten des Musizierens im Solo- und Ensemblespiel zu eröffnen, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen. Das im Instrumentalunterricht erworbene Können der Schülerinnen und Schüler ist beim instrumentalen und vokal-instrumentalen Musizieren im Ensemble anzuwenden.
 
 Beitrag zu den Aufgabenbereichen der Schule:
 
-- - Musik als wesentlicher Bestandteil in Kult und Religion.
+- – Musik als wesentlicher Bestandteil in Kult und Religion.
 
-- - Religion und Weltanschauung als Impuls für kompositorisches Schaffen.
+- – Religion und Weltanschauung als Impuls für kompositorisches Schaffen.
 
-- - Musik als nonverbale, wertprägende Sprache, die auf Empfinden, Vitalität, Gemüt, Atmosphäre, Zusammengehörigkeitsgefühl, Gemeinschaftserlebnis wirkt.
+- – Musik als nonverbale, wertprägende Sprache, die auf Empfinden, Vitalität, Gemüt, Atmosphäre, Zusammengehörigkeitsgefühl, Gemeinschaftserlebnis wirkt.
 
-- - Musik als Spiegel und Former des Lebensgefühls und des Zeitgeistes.
+- – Musik als Spiegel und Former des Lebensgefühls und des Zeitgeistes.
 
 Beiträge zu den Bildungsbereichen:
 
@@ -188,7 +188,7 @@ Wirkung von Medien.
 
 Mensch und Gesellschaft:
 
-Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten - sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb - Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor - Musikland Österreich in Vergangenheit und Gegenwart - Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit.
+Musik als Spiegel der Gesellschaft, Jugendkultur; kritisches Konsumverhalten – sinnvolle Freizeitgestaltung; gesellschaftliches Verhalten und Erleben im Kulturbetrieb – Verständnis für künstlerische Lebenswelt; Musik als Wirtschaftsfaktor – Musikland Österreich in Vergangenheit und Gegenwart – Berufswelt Musik; Entwicklung des Kulturverständnisses durch Toleranz und Kritikfähigkeit; kreativer Umgang mit neuen Medien; Erziehung zur Genauigkeit.
 
 Natur und Technik:
 
@@ -196,17 +196,17 @@ Akustik und Instrumentenkunde, physiologische Grundlagen des Hörens und der Sti
 
 Kreativität und Gestaltung:
 
-Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität - individuell und in Gemeinschaft; Fähigkeit zur Beurteilung von Musik auf Grund ästhetischer Kriterien; nonverbale Kommunikation; emotionale Intelligenz - emotionale Befindlichkeit mit Musik.
+Fertigkeiten der Reproduktion, Produktion und Improvisation durch Singen, Musizieren, Bewegen, Gestalten; Entwicklung der Fantasie, Spontaneität und Kreativität – individuell und in Gemeinschaft; Fähigkeit zur Beurteilung von Musik auf Grund ästhetischer Kriterien; nonverbale Kommunikation; emotionale Intelligenz – emotionale Befindlichkeit mit Musik.
 
 Gesundheit und Bewegung:
 
-Künstlerische und gesundheitsfördernde Komponenten von Atmung und Bewegung; Schulung der Motorik; Sich-Bewusstmachen von Raum-Zeit-Dynamik-Verbindungen; Vernetzung beider Gehirnhälften - musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung - Stimulierung; Schärfung der Sinne - Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung.
+Künstlerische und gesundheitsfördernde Komponenten von Atmung und Bewegung; Schulung der Motorik; Sich-Bewusstmachen von Raum-Zeit-Dynamik-Verbindungen; Vernetzung beider Gehirnhälften – musiktherapeutische Ansätze; Entwicklung von Wohlbefinden, Beruhigung – Stimulierung; Schärfung der Sinne – Wahrnehmungserweiterung; Bereitschaft zu Ausdauer, Konzentration und Selbstdisziplin; Beitrag zur positiven Lebensgestaltung.
 
 Didaktische Grundsätze:
 
 Die Lehrplanbereiche vokales und instrumentales Musizieren in der Klasse und im Ensemble, Instrumentalunterricht, Bewegen, Gestalten, Hören und Grundwissen sollen dem jeweiligen Lernziel entsprechend vernetzt werden. Dabei sind auch fächerverbindende sowie fächer- und schulstufenübergreifende Aspekte zu berücksichtigen.
 
-Grundlage für die Vermittlung des theoretischen Wissens soll das musikalische Handeln - auch mit improvisatorischen Mitteln - und der Zusammenhang mit dem musikalischen Werk sein. Bei Planung und Durchführung des Unterrichtes sind die unterschiedlichen Lernqualitäten Kennenlernen - Erfahren und Erleben - Erarbeiten und Üben - Wissen und Anwenden (kreativ, rezeptiv, reproduktiv) zielorientiert einzusetzen.
+Grundlage für die Vermittlung des theoretischen Wissens soll das musikalische Handeln – auch mit improvisatorischen Mitteln – und der Zusammenhang mit dem musikalischen Werk sein. Bei Planung und Durchführung des Unterrichtes sind die unterschiedlichen Lernqualitäten Kennenlernen – Erfahren und Erleben – Erarbeiten und Üben – Wissen und Anwenden (kreativ, rezeptiv, reproduktiv) zielorientiert einzusetzen.
 
 Ausgehend von den individuellen Erfahrungen und dem musikalischen Umfeld der Schülerinnen und Schüler soll das Interesse für die vielfältigen Ausdrucksformen in der Musik aus verschiedenen Epochen und Kulturkreisen geweckt und weiterentwickelt werden.
 
@@ -224,9 +224,9 @@ Projekte, Veranstaltungen und öffentliche Auftritte können die Schülerinnen u
 
 Regionale und überregionale kulturelle Begegnungen bereichern die Unterrichtsarbeit.
 
-Lehrstoff:
+### Lehrstoff:
 
-Kernbereich:
+### Kernbereich:
 
 - 1. bis 4. Klasse:
 
@@ -238,13 +238,13 @@ Erwerb bzw. Erweiterung instrumentaltechnischer Fertigkeiten unter Einbeziehung 
 
 Gestalten:
 
-Musikalisches und darstellendes Umsetzen von Texten, Bildern, programmatischen Themen, Stimmungen und Gefühlen; Sprachliches und Bildnerisches Gestalten zu vorgegebener Musik; Kreatives Spiel mit Geräuschen, Rhythmen, Klängen und Tönen; Gestalten vorgegebener oder selbsterfundener rhythmischer und melodischer Motive; Einsatz von Geräusch - und Klangobjekten; Kreative Nutzung von aktuellen Technologien und Medien; Gestalten von Musikstücken, Szenen und altersgemäßen Formen des Musiktheaters.
+Musikalisches und darstellendes Umsetzen von Texten, Bildern, programmatischen Themen, Stimmungen und Gefühlen; Sprachliches und Bildnerisches Gestalten zu vorgegebener Musik; Kreatives Spiel mit Geräuschen, Rhythmen, Klängen und Tönen; Gestalten vorgegebener oder selbsterfundener rhythmischer und melodischer Motive; Einsatz von Geräusch – und Klangobjekten; Kreative Nutzung von aktuellen Technologien und Medien; Gestalten von Musikstücken, Szenen und altersgemäßen Formen des Musiktheaters.
 
 - 1. und 2. Klasse:
 
 Vokales Musizieren in der Klasse und im Ensemble:
 
-Systematische und aufbauende Stimmbildung - individuell, in Kleingruppen und chorisch; Repertoireerwerb unter Berücksichtigung der Hörerfahrung der Schülerinnen und Schüler unter Einbeziehung regionaler Musikkultur; Ein-und mehrstimmige Lieder und Sprechstücke in Hinblick auf musikalische Präzision; Lieder aus verschiedenen Stilrichtungen, Epochen und Kulturkreisen; Stilgerechte und kreative Gestaltung mit und ohne Begleitung, auch in Verbindung mit Bewegung, gestischer und szenischer Umsetzung; Experimenteller und improviatorischer Umgang mit der Sing- und Sprechstimme.
+Systematische und aufbauende Stimmbildung – individuell, in Kleingruppen und chorisch; Repertoireerwerb unter Berücksichtigung der Hörerfahrung der Schülerinnen und Schüler unter Einbeziehung regionaler Musikkultur; Ein-und mehrstimmige Lieder und Sprechstücke in Hinblick auf musikalische Präzision; Lieder aus verschiedenen Stilrichtungen, Epochen und Kulturkreisen; Stilgerechte und kreative Gestaltung mit und ohne Begleitung, auch in Verbindung mit Bewegung, gestischer und szenischer Umsetzung; Experimenteller und improviatorischer Umgang mit der Sing- und Sprechstimme.
 
 Instrumentales Musizieren in der Klasse und im Ensemble:
 
@@ -274,7 +274,7 @@ Stimmbildung, Sprechstücke und Singen ein- und mehrstimmiger Lieder unter Berü
 
 Instrumentales Musizieren in der Klasse und im Ensemble:
 
-Einsatz der erlernten Instrumente, auch für Lied - und Tanzbegleitung; Grundlagen der Ensembleleitung und des Partiturlesens; Literatur aus verschiedenen Stilrichtungen, Epochen und Kulturkreisen und deren Zuordnung zu den entsprechenden Funktionsbereichen; Spiel-mit-Sätze; Klangexperimente und Gruppenimprovisation.
+Einsatz der erlernten Instrumente, auch für Lied – und Tanzbegleitung; Grundlagen der Ensembleleitung und des Partiturlesens; Literatur aus verschiedenen Stilrichtungen, Epochen und Kulturkreisen und deren Zuordnung zu den entsprechenden Funktionsbereichen; Spiel-mit-Sätze; Klangexperimente und Gruppenimprovisation.
 
 Bewegen:
 
@@ -292,7 +292,7 @@ Grundwissen:
 
 Festigen der Grundbegriffe der 1. und 2. Klasse; harmonische Zusammenhänge; Funktion der menschlichen Stimme; Überblick über die Entwicklung der Instrumente; Ensembles und Besetzungen in verschiedenen Epochen und Kulturkreisen; ausgewählte Beispiele vokaler und instrumentaler Formen und Gattungen in Hinblick auf Besetzung, Text, Funktion und Aufführungsort; exemplarische Werke in Verbindung mit musikgeschichtlicher Orientierung und im Zusammenhang mit produzierenden und reproduzierenden Künstlerinnen und Künstlern in ihrem sozialen, wirtschaftlichen und politischen Umfeld; Orientierung im regionalen, überregionalen und internationalen Kulturleben; Musik als Wirtschaftsfaktor; Berufe im Musikbetrieb auch in Hinblick auf die eigene berufliche Orientierung; kritischer und bewusster Einsatz von Medien und aktuellen Technologien; Bewerten und Beschreiben der akustischen Umwelt.
 
-Erweiterungsbereich:
+### Erweiterungsbereich:
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil der Anlage 1).
 

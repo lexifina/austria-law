@@ -1,30 +1,30 @@
 ### Anlage 5
 
-### LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN NEUEN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND
+## LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN NEUEN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND
 
 (im Sinne des § 12 lit. c des Minderheiten-Schulgesetzes für Kärnten)
 
-ERSTER TEIL
+## ERSTER TEIL
 
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Siehe Anlage 1.
 
-ZWEITER TEIL
+## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Siehe Anlage 1 (Die Bestimmungen des Punktes 6. Förderunterricht gelten auch für den/umfassen auch den/ Pflichtgegenstand Slowenisch)
 
-DRITTER TEIL
+## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Siehe Anlage 1.
 
-VIERTER TEIL
+## VIERTER TEIL
 
-STUNDENTAFELN
+## STUNDENTAFELN
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
@@ -58,7 +58,7 @@ STUNDENTAFELN
 
 | Technisches und textiles Werken *4) | 5,5-12 |
 
-| Bewegung und Sport | 10-19 |
+| Bewegung und Sport | 11-19 |
 
 | Ernährung und Haushalt | 1-4 |
 
@@ -354,11 +354,11 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
   - g) Förderunterricht:
 
-Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „Förderunterricht” im zweiten Teil.
+Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „Förderunterricht“ im zweiten Teil.
 
   - h) Fußnoten
 
-- *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache” sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache” ist als „Erste lebende Fremdsprache” zu bezeichnen.
+- *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
 
@@ -382,21 +382,21 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 
 - 4) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
 
-FÜNFTER TEIL
+## FÜNFTER TEIL
 
-LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+## LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
 Siehe Anlage 1.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
-### A. PFLICHTGEGENSTÄNDE
+## A. PFLICHTGEGENSTÄNDE
 
 Siehe Anlage 1 (ausgenommen Pflichtgegenstand Slowenisch).
 
-### SLOWENISCH
+## SLOWENISCH
 
 ### Bildungs- und Lehraufgabe:
 
@@ -404,11 +404,11 @@ Der Slowenischunterricht hat die Aufgabe, die Kommunikations- und Handlungsfähi
 
 Im Besonderen sollen die Schülerinnen und Schüler befähigt werden,
 
-- - mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
+- – mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen;
 
-- - Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
+- – Sachinformationen aufzunehmen, zu bearbeiten und zu vermitteln und sich mit Sachthemen auseinander zu setzen;
 
-- - Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
+- – Ausdrucksformen von Texten und Medien und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen.
 
 Die Schülerinnen und Schüler sollen Einblicke in Struktur und Funktion von Sprache gewinnen. Der mündliche und schriftliche Sprachgebrauch soll frei von groben Verstößen gegen die Sprach- und Schreibrichtigkeit sein.
 
@@ -458,13 +458,13 @@ Gelegenheiten zum Sprechhandeln, auch in realen Situationen, sind so oft wie mö
 
 Schreiben im Slowenischunterricht muss zu wachsender Sicherheit und zur Bereitschaft führen, unterschiedliche Schreibformen zu gebrauchen. Das betrifft
 
-- - das handlungsbezogene Schreiben, das je nach der Situation stärker auf das Thema, die Schreibabsicht oder die Erwartungen der Leserinnen und Leser ausgerichtet sein kann,
+- – das handlungsbezogene Schreiben, das je nach der Situation stärker auf das Thema, die Schreibabsicht oder die Erwartungen der Leserinnen und Leser ausgerichtet sein kann,
 
-- - das Schreiben als Hilfsmittel zum Lernen,
+- – das Schreiben als Hilfsmittel zum Lernen,
 
-- - das Schreiben als Ausdruck des eigenen Wahrnehmens, Fühlens und Denkens,
+- – das Schreiben als Ausdruck des eigenen Wahrnehmens, Fühlens und Denkens,
 
-- - das spielerische und das schöpferische Schreiben.
+- – das spielerische und das schöpferische Schreiben.
 
 Das Verfassen von Texten ist als mehrschichtiger Prozess zu sehen, der vom Schreibvorhaben bis zum fertigen Text reicht. Je nach der Schreibentwicklung und den Fähigkeiten der Schülerinnen und Schüler sind geeignete Methoden und technische Hilfsmittel (zB Computer) gezielt einzusetzen, um diesen Schreibprozess zu unterstützen. Durch die regelmäßige Beschäftigung mit eigenen und fremden schriftlichen Arbeiten sollen die Schülerinnen und Schüler lernen, Texte einzuschätzen, zu beurteilen und zu optimieren. Texte von Schülerinnen und Schülern sollen in geeigneter Weise zugänglich gemacht oder veröffentlicht werden.
 
@@ -490,7 +490,7 @@ Die Beschäftigung mit Sprach- und Schreibnormen soll nach Gesichtspunkten der i
 
 Differenzierung und Individualisierung erfolgt durch den methodischen Zugang, nach Umfang und Komplexität der Aufgabenstellung, nach dem Arbeitstempo der Schülerinnen und Schüler sowie nach dem Anspruchsniveau, das mit der jeweiligen Aufgabenstellung verbunden ist.
 
-Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des dritten Teils zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist zu ermöglichen.
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des dritten Teils zu entnehmen. Die Verwendung von Wörterbüchern bei Schularbeiten ist zu ermöglichen.
 
 ### Besondere didaktische Grundsätze, wenn Slowenisch nicht die Erstsprache ist:
 
@@ -522,9 +522,9 @@ Lesen und Leseverstehen
 
 ### Beim Spracherwerb, wenn Slowenisch nicht die Erstsprache ist, kommen dem Lesen folgende Aufgaben zu:
 
-- - Das laute Lesen soll die Entsprechung von Schriftsymbolen und den dazu gehörigen Lauten automatisieren, Aussprache, Intonation und Sprachrhythmus sowie die Lesefertigkeit festigen.
+- – Das laute Lesen soll die Entsprechung von Schriftsymbolen und den dazu gehörigen Lauten automatisieren, Aussprache, Intonation und Sprachrhythmus sowie die Lesefertigkeit festigen.
 
-- - Das stille Lesen soll der Sinnerfassung von Texten (mit unbekannten Elementen) und der Wortschatzerweiterung dienen.
+- – Das stille Lesen soll der Sinnerfassung von Texten (mit unbekannten Elementen) und der Wortschatzerweiterung dienen.
 
 Das selbständige Lesen als Mittel zum eigenständigen Spracherwerb ist besonders zu fördern.
 
@@ -538,15 +538,15 @@ Von Anfang an sollte danach getrachtet werden, dass der Prozess des Schreibens a
 
 ### Spezifische Schwierigkeiten beim Erwerb der slowenischen Rechtschreibung ergeben sich besonders bei:
 
-- - Laut-Buchstaben-Entsprechungen,
+- – Laut-Buchstaben-Entsprechungen,
 
-- - Abgrenzung von Wörtern,
+- – Abgrenzung von Wörtern,
 
-- - Wortzusammensetzungen,
+- – Wortzusammensetzungen,
 
-- - Groß- und Kleinschreibung,
+- – Groß- und Kleinschreibung,
 
-- - Satzzeichen.
+- – Satzzeichen.
 
 Kontrastive Vergleiche (Deutsch und Slowenisch) können Problembereiche deutlich machen und Fehlschreibungen verhindern.
 
@@ -676,7 +676,7 @@ Sprache als Grundlage von Beziehungen
 
 Erlebnisse, Erfahrungen, Gedanken austauschen: Erlebnisse, Erfahrungen und Gedanken mündlich und schriftlich partnergerecht mitteilen.
 
-Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen - versuchsweise auch leitend - angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
+Beziehungen aufnehmen, ausbauen und gemeinsames Handeln ermöglichen: Eigenes Gesprächsverhalten in seiner Wirkung abschätzen und situations- und partnergerecht einsetzen können. Sich in verschiedenen Gesprächsformen – versuchsweise auch leitend – angemessen verhalten. In vielfältigen Situationen und unter verschiedenen Bedingungen ausdrucksvoll und verständlich sprechen. Texte verfassen um persönliche Beziehungen auszudrücken; entsprechende Formen der Übermittlung kennen lernen und einsetzen.
 
 Interessen wahrnehmen: Verschiedene, auch versteckte Absichten erkennen und zuordnen; entsprechend reagieren. Anliegen sprachlich differenziert vorbringen; auch mit Anforderungen im öffentlichen und institutionellen Bereich vertraut werden.
 
@@ -684,7 +684,7 @@ Sprache als Trägerin von Sachinformationen aus verschiedenen Bereichen
 
 Informationsquellen erschließen: Informationen von Personen gezielt einholen (auch in Form von Interviews); entsprechende sprachliche und technische Mittel einsetzen. Mit Ordnungs- und Suchhilfen vertraut werden; Bibliotheken, Medien bzw. andere Informationssysteme zur Erarbeitung von Themen nützen.
 
-Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem - auch größeren Umfangs - Informationen entnehmen und gezielt Merkhilfen einsetzen.
+Informationen aufnehmen und verstehen: Die Fähigkeit zum sinnerfassenden Lesen weiterentwickeln und das individuelle Lesetempo steigern; Lesetechniken zur Informationsentnahme kennen lernen und anwenden. Aus Gehörtem und Gesehenem – auch größeren Umfangs – Informationen entnehmen und gezielt Merkhilfen einsetzen.
 
 Informationen für bestimmte Zwecke bearbeiten sowie schriftlich und mündlich vermitteln: Das Wesentliche aus Gehörtem, Gesehenem und Gelesenem wirkungsvoll und anschaulich mündlich und schriftlich präsentieren und erklären.
 
@@ -720,9 +720,9 @@ Den Gebrauchswortschatz entsprechend dem jeweiligen Thema stetig erweitern und o
 
 ### Erweiterungsbereich:
 
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
+Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
-### B. VERBINDLICHE ÜBUNGEN
+## B. VERBINDLICHE ÜBUNGEN
 
 Siehe Anlage 1.
 

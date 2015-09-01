@@ -50,7 +50,7 @@ Für die individuelle Förderung der Kinder in der Vorschulstufe ist auch die Ko
 
 ### 7. Betreuungsplan für ganztägige Schulformen
 
-Abschnitt II Z 12 (schulautonome Lehrplanbestimmungen) letzter Absatz und Z 13 (Betreuungsplan für ganztägige Schulformen) finden mit der Maßgabe Anwendung, daß sich die gegenstandsbezogene Lernzeit im Sinne eines zeitgemäßen Vorschulunterrichtes primär auf verbindliche Übungen bezieht.
+Abschnitt II Z 13 (Betreuungsplan für ganztägige Schulformen) findet Anwendung.
 
 ### II. ALLGEMEINE BESTIMMUNGEN FÜR DIE GRUNDSCHULE (MIT AUSNAHME DER VORSCHULSTUFE)
 
@@ -238,11 +238,9 @@ Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß
 
 - 4. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler berücksichtigende Erweiterung zu handeln, die nicht Bildungsinhalte anderer Schularten in wesentlichen Bereichen vorwegnehmen darf.
 
-Durch schulautonome Lehrplanbestimmungen kann das im Betreuungsplan für ganztägige Schulformen (Z 13) festgelegte Ausmaß der gegenstandsbezogenen Lernzeit unter Bedachtnahme auf pädagogische, räumliche und ausstattungsmäßige Gegebenheiten mit zwei oder vier Wochenstunden festgesetzt werden. Bei zwei Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit sechs Wochenstunden; bei vier Wochenstunden gegenstandsbezogener Lernzeit beträgt das Ausmaß der individuellen Lernzeit zwei Wochenstunden.
-
 ### 13. Betreuungsplan für ganztägige Schulformen
 
-Abschnitt II Z 14 des ersten Teiles der Verordnung über die Lehrpläne der Volksschule und der Sonderschulen, BGBl. Nr. 134/1963, in der jeweils geltenden Fassung findet Anwendung.
+Anlage A zweiter Teil Abschnitt I Z 15 der Verordnung über die Lehrpläne der Volksschule und der Sonderschulen, BGBl. Nr. 134/1963, in der jeweils geltenden Fassung findet Anwendung.
 
 ### ZWEITER TEIL
 
@@ -342,7 +340,7 @@ Ausgangspunkte für methodisch-didaktische Überlegungen sind daher einerseits d
 
 ### a) Stundentafel der Vorschulstufe
 
-| Verbindliche Übungen/Obavezne vje /Dokumente/Bundesnormen/NOR40164385/image001.png be | Klasse |
+| Verbindliche Übungen/Obavezne vje /Dokumente/Bundesnormen/NOR40172788/image001.png be | Klasse |
 
 | Religion/Vjeronauk ..................................................... | 2 |
 
@@ -350,25 +348,25 @@ Ausgangspunkte für methodisch-didaktische Überlegungen sind daher einerseits d
 
 | Verkehrserziehung/Prometni odgoj ............................. | 0,5 |
 
-| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Jezik i govor, Pripravljanje na /Dokumente/Bundesnormen/NOR40164385/image002.png itanje i pisanje .......................................................................... |
+| Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben/Jezik i govor, Pripravljanje na /Dokumente/Bundesnormen/NOR40172788/image002.png itanje i pisanje .......................................................................... |
 
 | 3,5 |
 
-| Mathematische Früherziehung/Rani matemati /Dokumente/Bundesnormen/NOR40164385/image002.png ki |
+| Mathematische Früherziehung/Rani matemati /Dokumente/Bundesnormen/NOR40172788/image002.png ki |
 
 | odgoj ............................................................................ | 1,5 |
 
 | Singen und Musizieren/Pjevanje i muziciranje ........... | 1,5 |
 
-| Rhythmisch-musikalische Erziehung/ Ritmi /Dokumente/Bundesnormen/NOR40164385/image002.png ko-muzi /Dokumente/Bundesnormen/NOR40164385/image002.png ki odgoj ............................................................. |
+| Rhythmisch-musikalische Erziehung/ Ritmi /Dokumente/Bundesnormen/NOR40172788/image002.png ko-muzi /Dokumente/Bundesnormen/NOR40172788/image002.png ki odgoj ............................................................. |
 
 | 1-1,5 1) |
 
 | Bildnerisches Gestalten/Likovno oblikovanje ............ | 1 |
 
-| Werkerziehung/Ru /Dokumente/Bundesnormen/NOR40164385/image002.png ni rad .......................................... | 1 |
+| Werkerziehung/Ru /Dokumente/Bundesnormen/NOR40172788/image002.png ni rad .......................................... | 1 |
 
-| Leibesübungen/Tjelovjeba .................................... | /Dokumente/Bundesnormen/NOR40164385/image003.png |
+| Leibesübungen/Tjelovjeba .................................... | /Dokumente/Bundesnormen/NOR40172788/image003.png |
 
 | Spiel/Igranje .......................................................... | 6-7 1) |
 
@@ -400,9 +398,9 @@ _______________
 
 | Sachunterricht/Predmetna nastava ..................... | 3 | 3 | 3 | 3 |
 
-| Deutsch, Lesen, Schreiben/Nim /Dokumente/Bundesnormen/NOR40164385/image004.png ki, /Dokumente/Bundesnormen/NOR40164385/image005.png itanje, pisanje ................................................................ | 5 | 5 | 6 | 6 |
+| Deutsch, Lesen, Schreiben/Nim /Dokumente/Bundesnormen/NOR40172788/image004.png ki, /Dokumente/Bundesnormen/NOR40172788/image005.png itanje, pisanje ................................................................ | 5 | 5 | 6 | 6 |
 
-| Kroatisch, Lesen, Schreiben/Hrvatski, /Dokumente/Bundesnormen/NOR40164385/image005.png itanje, pisanje | 3 | 3 | 3 | 3 |
+| Kroatisch, Lesen, Schreiben/Hrvatski, /Dokumente/Bundesnormen/NOR40172788/image005.png itanje, pisanje | 3 | 3 | 3 | 3 |
 
 | Mathematik/Matematika .................................... | 4 | 4 | 4 | 4 |
 
@@ -410,13 +408,13 @@ _______________
 
 | Bildnerische Erziehung/ Likovni odgoj ............ | 1 | 1 | 1 | 1 |
 
-| Technisches Werken/ Tehni /Dokumente/Bundesnormen/NOR40164385/image005.png ki odgoj ... | /Dokumente/Bundesnormen/NOR40164385/image006.png |
+| Technisches Werken/ Tehni /Dokumente/Bundesnormen/NOR40172788/image005.png ki odgoj ... | /Dokumente/Bundesnormen/NOR40172788/image006.png |
 
-| Textiles Werken/Ru /Dokumente/Bundesnormen/NOR40164385/image005.png ni rad .................... | 1 | 1 | 1 | 1 |
+| Textiles Werken/Ru /Dokumente/Bundesnormen/NOR40172788/image005.png ni rad .................... | 1 | 1 | 1 | 1 |
 
-| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40164385/image007.png ba .............. | 2 | 2 | 2 | 2 |
+| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40172788/image007.png ba .............. | 2 | 2 | 2 | 2 |
 
-| Verbindliche Übung/ Obavezna vje /Dokumente/Bundesnormen/NOR40164385/image008.png ba |
+| Verbindliche Übung/ Obavezna vje /Dokumente/Bundesnormen/NOR40172788/image008.png ba |
 
 | Verkehrserziehung/ Prometni odgoj ................. | x 2) | x 2) | x 2) | x 2) |
 
@@ -424,11 +422,11 @@ _______________
 
 | Förderunterricht/ Dopunska nastava 3) |
 
-| - fächerübergreifend/ za razli /Dokumente/Bundesnormen/NOR40164385/image002.png ne predmete | 1 | 1 | 1 | 1 |
+| - fächerübergreifend/ za razli /Dokumente/Bundesnormen/NOR40172788/image002.png ne predmete | 1 | 1 | 1 | 1 |
 
 | - Kroatisch/Hrvatski | 1 | 1 | 1 | 1 |
 
-| Unverbindliche Übungen/ Neobavezne vje /Dokumente/Bundesnormen/NOR40164385/image008.png be |
+| Unverbindliche Übungen/ Neobavezne vje /Dokumente/Bundesnormen/NOR40172788/image008.png be |
 
 | 1. | Ermächtigung für schulautonome Lehrplanbestimmungen 4): |
 
@@ -436,11 +434,11 @@ _______________
 
 | Spielmusik/ Muziciranje ........................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40164385/image009.png ba ..................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Leibesübungen/ Tjelovje /Dokumente/Bundesnormen/NOR40172788/image009.png ba ..................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Darstellendes Spiel/ Dramske vje /Dokumente/Bundesnormen/NOR40164385/image009.png be ........ | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Darstellendes Spiel/ Dramske vje /Dokumente/Bundesnormen/NOR40172788/image009.png be ........ | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Musikalisches Gestalten/ Muzi /Dokumente/Bundesnormen/NOR40164385/image005.png ko oblikovanje ............................................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Musikalisches Gestalten/ Muzi /Dokumente/Bundesnormen/NOR40172788/image005.png ko oblikovanje ............................................... | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
 | Bildnerisches Gestalten/ Likovno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
@@ -456,11 +454,11 @@ _______________
 
 | Spielmusik/Muziciranje ............................. | 1 | 1 | 1 | 1 |
 
-| Leibesübungen/Tjelovje /Dokumente/Bundesnormen/NOR40164385/image009.png ba ....................... | 2 | 2 | 2 | 2 |
+| Leibesübungen/Tjelovje /Dokumente/Bundesnormen/NOR40172788/image009.png ba ....................... | 2 | 2 | 2 | 2 |
 
-| Darstellendes Spiel/Dramske vje /Dokumente/Bundesnormen/NOR40164385/image009.png be ......... | 1 | 1 | 1 | 1 |
+| Darstellendes Spiel/Dramske vje /Dokumente/Bundesnormen/NOR40172788/image009.png be ......... | 1 | 1 | 1 | 1 |
 
-| Musikalisches Gestalten/Muzi /Dokumente/Bundesnormen/NOR40164385/image005.png ko oblikovanje ................................................ | 2 | 2 | 2 | 2 |
+| Musikalisches Gestalten/Muzi /Dokumente/Bundesnormen/NOR40172788/image005.png ko oblikovanje ................................................ | 2 | 2 | 2 | 2 |
 
 | Bildnerisches Gestalten/Likovno oblikovanje | 2 | 2 | 2 | 2 |
 
@@ -568,7 +566,7 @@ Der Kroatischunterricht gliedert sich in folgende Teilbereiche:
 
 - – Lesen/
 
-/Dokumente/Bundesnormen/NOR40164385/image010.png
+/Dokumente/Bundesnormen/NOR40172788/image010.png
 
   itanje
 
@@ -580,7 +578,7 @@ Der Kroatischunterricht gliedert sich in folgende Teilbereiche:
 
 - – Sprachbetrachtung/Razmi
 
-/Dokumente/Bundesnormen/NOR40164385/image011.png
+/Dokumente/Bundesnormen/NOR40172788/image011.png
 
   ljanje o jeziku.
 
@@ -594,7 +592,7 @@ Alle Schüler sollen bis zum Ende der Grundschule in der Lage sein, sich in kroa
 
 Lesen/
 
-/Dokumente/Bundesnormen/NOR40164385/image012.png
+/Dokumente/Bundesnormen/NOR40172788/image012.png
 
 itanje:
 
@@ -614,7 +612,7 @@ Das richtige Schreiben soll von Anfang an geübt und das Rechtschreibkönnen kon
 
 Sprachbetrachtung/Razmi
 
-/Dokumente/Bundesnormen/NOR40164385/image013.png
+/Dokumente/Bundesnormen/NOR40172788/image013.png
 
 ljanje o jeziku:
 
@@ -694,7 +692,7 @@ Bis zum Ende der 2. Schulstufe sollen auch die Aussprache und das Schreiben der 
 
 Lesen/
 
-/Dokumente/Bundesnormen/NOR40164385/image012.png
+/Dokumente/Bundesnormen/NOR40172788/image012.png
 
 itanje
 
@@ -710,7 +708,7 @@ Den nachfolgend genannten Grundleistungen kommt als Voraussetzung für den Erstl
 
 | Sprechmotorik | Artikulierendes Sprechen, Beobachten der Lautbildung (Vokale, Konsonanten, individuelle Fehlerkorrektur, diphtongfreies Sprechen), richtige Satzintonation |
 
-| Akustische Gliederungs- und Merkfähigkeit | Gehörte Sprache in Wörter gliedern; Wörter von ähnlich klingenden anderen unterscheiden und später wiedererkennen (muka – muka); Einzellaute erkennen, von anderen unterscheiden und später wiedererkennen; stimmhafte und stimmlose Konsonantenpaare (zB p-b, k-g, ...) sowie das z-s; /Dokumente/Bundesnormen/NOR40164385/image014.png - /Dokumente/Bundesnormen/NOR40164385/image015.png ; /Dokumente/Bundesnormen/NOR40164385/image016.png - /Dokumente/Bundesnormen/NOR40164385/image016.png ; d /Dokumente/Bundesnormen/NOR40164385/image014.png -dj; j; nj; l-lj; die Aussprache des h (kruh), des vokalen r (vrt) und des aus dem Konsonanten l abgeleiteten Vokals o am Silben- oder Wortende (zB rekao, ...); einfache Reime erkennen, sich merken, selbst bilden |
+| Akustische Gliederungs- und Merkfähigkeit | Gehörte Sprache in Wörter gliedern; Wörter von ähnlich klingenden anderen unterscheiden und später wiedererkennen (muka – muka); Einzellaute erkennen, von anderen unterscheiden und später wiedererkennen; stimmhafte und stimmlose Konsonantenpaare (zB p-b, k-g, ...) sowie das z-s; /Dokumente/Bundesnormen/NOR40172788/image014.png - /Dokumente/Bundesnormen/NOR40172788/image015.png ; /Dokumente/Bundesnormen/NOR40172788/image016.png - /Dokumente/Bundesnormen/NOR40172788/image016.png ; d /Dokumente/Bundesnormen/NOR40172788/image014.png -dj; j; nj; l-lj; die Aussprache des h (kruh), des vokalen r (vrt) und des aus dem Konsonanten l abgeleiteten Vokals o am Silben- oder Wortende (zB rekao, ...); einfache Reime erkennen, sich merken, selbst bilden |
 
 | Visuelle Gliederungs- und Merkfähigkeit | Auf Bildern Einzelheiten erkennen und später wiedererkennen; die Gliederung von gedruckten und geschriebenen Texten in Wörter wahrnehmen, einige Wörter von anderen unterscheiden und später wiedererkennen |
 
@@ -726,7 +724,7 @@ Unabhängig von der gewählten Methode und Ausgangsschrift umfaßt der Erstleseu
 
 | Erfassen der Laut-Buchstaben-Zuordnung in ihren verschiedenen Varianten und Qualitäten; Beherrschen der Buchstaben | In vielseitigen Übungen jedem Buchstaben den ihm entsprechenden Buchstaben den ihm entsprechenden (zB Buchstaben suchen, feststellen, benennen, sortieren, unterscheiden) |
 
-| Kennenlernen der spezifischen Laute und Buchstaben der kroatischen Sprache | z-s, /Dokumente/Bundesnormen/NOR40164385/image016.png - /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image014.png - /Dokumente/Bundesnormen/NOR40164385/image015.png , d /Dokumente/Bundesnormen/NOR40164385/image014.png -dj, l-lj, n-nj |
+| Kennenlernen der spezifischen Laute und Buchstaben der kroatischen Sprache | z-s, /Dokumente/Bundesnormen/NOR40172788/image016.png - /Dokumente/Bundesnormen/NOR40172788/image016.png , /Dokumente/Bundesnormen/NOR40172788/image014.png - /Dokumente/Bundesnormen/NOR40172788/image015.png , d /Dokumente/Bundesnormen/NOR40172788/image014.png -dj, l-lj, n-nj |
 
 | Speichern und Wiedergeben von Wörtern und Buchstabengruppen | Einprägen von ausgewählten Wörtern durch oftmaliges Anbieten ihres Schrift- und Klangbildes und sprechmotorisches Wiedergeben Übungen zum raschen Wiedererkennen von Wörtern und Wortgruppen |
 
@@ -798,7 +796,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2.
 
 Sprachbetrachtung/Razmi
 
-/Dokumente/Bundesnormen/NOR40164385/image013.png
+/Dokumente/Bundesnormen/NOR40172788/image013.png
 
 ljanje o jeziku
 
@@ -874,7 +872,7 @@ Ebenso sind die in der Schule erworbenen Sprech- und Sprachformen im Gespräch a
 
 Lesen/
 
-/Dokumente/Bundesnormen/NOR40164385/image012.png
+/Dokumente/Bundesnormen/NOR40172788/image012.png
 
 itanje
 
@@ -966,19 +964,19 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 - – die Konsonantenangleichung folgender Paare beachten: b-p, d-t, g-k, z-s,
 
-/Dokumente/Bundesnormen/NOR40164385/image017.png
+/Dokumente/Bundesnormen/NOR40172788/image017.png
 
   -
 
-/Dokumente/Bundesnormen/NOR40164385/image018.png
+/Dokumente/Bundesnormen/NOR40172788/image018.png
 
   , d
 
-/Dokumente/Bundesnormen/NOR40164385/image017.png
+/Dokumente/Bundesnormen/NOR40172788/image017.png
 
   -
 
-/Dokumente/Bundesnormen/NOR40164385/image011.png
+/Dokumente/Bundesnormen/NOR40172788/image011.png
 
   .
 
@@ -996,7 +994,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 | – | Wörter mit „h” | Wörter mit „h” üben (zB kruh, hvala, suho) |
 
-| – | Palatale | Wörter mit Palatallauten besonders üben ( /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image016.png , /Dokumente/Bundesnormen/NOR40164385/image015.png , /Dokumente/Bundesnormen/NOR40164385/image014.png , lj, nj, ...) |
+| – | Palatale | Wörter mit Palatallauten besonders üben ( /Dokumente/Bundesnormen/NOR40172788/image016.png , /Dokumente/Bundesnormen/NOR40172788/image016.png , /Dokumente/Bundesnormen/NOR40172788/image015.png , /Dokumente/Bundesnormen/NOR40172788/image014.png , lj, nj, ...) |
 
 | – | Aussprache von s und z | Gegenüberstellung der Schreibung und Aussprache von s und z im Deutschen und Kroatischen (Vase, vaza; Nasen, nosi) |
 
@@ -1028,7 +1026,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 | – | Zeitwörter als Wörter zur Benennung von Tätigkeiten, Vorgängen und Zuständen | ZB Tätigkeiten ausführen und benennen Zu bestimmten Sachbereichen Tätigkeiten finden Hinführen zu den Zeitstufen (Gegenwärtiges, Vergangenes, Zukünftiges) in möglichst natürlichen Situationen |
 
-| – | Namenwörter als Wörter zur Benennung von Menschen, Tieren, Pflanzen, Dingen, Gedanken und Vorstellungen | Wortreihen aus verschiedenen Sachbereichen zusammenstellen (Benennung von Tieren, Pflanzen und Dingen) Abstraktes mit Namenwörtern bezeichnen, zB radost, strah, sri /Dokumente/Bundesnormen/NOR40164385/image016.png a Namenwörter nach Einzahl und Mehrzahl unterscheiden und ordnen Namenwörter in die Mehrzahl setzen Namenwörter in die Einzahl setzen Namenwörter nach dem Geschlecht ordnen Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
+| – | Namenwörter als Wörter zur Benennung von Menschen, Tieren, Pflanzen, Dingen, Gedanken und Vorstellungen | Wortreihen aus verschiedenen Sachbereichen zusammenstellen (Benennung von Tieren, Pflanzen und Dingen) Abstraktes mit Namenwörtern bezeichnen, zB radost, strah, sri /Dokumente/Bundesnormen/NOR40172788/image016.png a Namenwörter nach Einzahl und Mehrzahl unterscheiden und ordnen Namenwörter in die Mehrzahl setzen Namenwörter in die Einzahl setzen Namenwörter nach dem Geschlecht ordnen Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen Zu einem Wortstamm gehörende Wörter sammeln, ihre Bedeutung besprechen |
 
 | – | Eigenschaftswörter zur Kennzeichnung von Eigenschaften | Eigenschaftswörter als Mittel zur genaueren Beschreibung von Eigenschaften von Lebewesen und Dingen Zu Namenwörtern inhaltlich passende Eigenschaftswörter suchen |
 
@@ -1058,7 +1056,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 4.
 
 | – | Wortfamilien | Zu einem Wortstamm gehörende Wörter sammeln und nach schon bekannten Wortarten ordnen |
 
-| – | Wortfelder | Allenfalls sinnverwandte Wörter sammeln (zB hoditi, bi /Dokumente/Bundesnormen/NOR40164385/image014.png ati, pa /Dokumente/Bundesnormen/NOR40164385/image019.png iti se, ...) |
+| – | Wortfelder | Allenfalls sinnverwandte Wörter sammeln (zB hoditi, bi /Dokumente/Bundesnormen/NOR40172788/image014.png ati, pa /Dokumente/Bundesnormen/NOR40172788/image019.png iti se, ...) |
 
 ### Elementarer Spracherwerb
 
@@ -1118,13 +1116,13 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Kontakteaufnehmen | Grüßen |
 
-| Dobro jutro! Dobar dan! Dobar ve /Dokumente/Bundesnormen/NOR40164385/image016.png er! |
+| Dobro jutro! Dobar dan! Dobar ve /Dokumente/Bundesnormen/NOR40172788/image016.png er! |
 
-| Hvaljen budi Jezu /Dokumente/Bundesnormen/NOR40164385/image015.png Kristu /Dokumente/Bundesnormen/NOR40164385/image015.png ! |
+| Hvaljen budi Jezu /Dokumente/Bundesnormen/NOR40172788/image015.png Kristu /Dokumente/Bundesnormen/NOR40172788/image015.png ! |
 
 | Sich verabschieden |
 
-| Zbogom! Dovidjenja! Laku no /Dokumente/Bundesnormen/NOR40164385/image020.png ! |
+| Zbogom! Dovidjenja! Laku no /Dokumente/Bundesnormen/NOR40172788/image020.png ! |
 
 | Zdravo! Zdravi bili! |
 
@@ -1134,7 +1132,7 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Ja stanujem ... Ja sam ... ljet star(a) |
 
-| Ja sam di /Dokumente/Bundesnormen/NOR40164385/image016.png ak ( /Dokumente/Bundesnormen/NOR40164385/image015.png kolar), Ja sam divi /Dokumente/Bundesnormen/NOR40164385/image016.png ica ( /Dokumente/Bundesnormen/NOR40164385/image015.png kolarica) |
+| Ja sam di /Dokumente/Bundesnormen/NOR40172788/image016.png ak ( /Dokumente/Bundesnormen/NOR40172788/image015.png kolar), Ja sam divi /Dokumente/Bundesnormen/NOR40172788/image016.png ica ( /Dokumente/Bundesnormen/NOR40172788/image015.png kolarica) |
 
 | Andere vorstellen |
 
@@ -1142,19 +1140,19 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Einladen |
 
-| More /Dokumente/Bundesnormen/NOR40164385/image015.png dojti ...? Da, rado. Ne, ne morem. |
+| More /Dokumente/Bundesnormen/NOR40172788/image015.png dojti ...? Da, rado. Ne, ne morem. |
 
 | Befinden erfragen |
 
-| Kako Ti (Vam) ide? Kako si? Kako se ima /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
+| Kako Ti (Vam) ide? Kako si? Kako se ima /Dokumente/Bundesnormen/NOR40172788/image015.png ? |
 
 | Über ein Befinden Auskunft geben |
 
-| Dobro! /Dokumente/Bundesnormen/NOR40164385/image021.png emerno! |
+| Dobro! /Dokumente/Bundesnormen/NOR40172788/image021.png emerno! |
 
 | Jemanden ansprechen |
 
-| Prosim, more /Dokumente/Bundesnormen/NOR40164385/image015.png (morete) mi pomo /Dokumente/Bundesnormen/NOR40164385/image020.png ? |
+| Prosim, more /Dokumente/Bundesnormen/NOR40172788/image015.png (morete) mi pomo /Dokumente/Bundesnormen/NOR40172788/image020.png ? |
 
 | Kamo pelja ova cesta? |
 
@@ -1170,13 +1168,13 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Hilfe anbieten |
 
-| Kako Ti (Vam) morem pomo /Dokumente/Bundesnormen/NOR40164385/image020.png ? |
+| Kako Ti (Vam) morem pomo /Dokumente/Bundesnormen/NOR40172788/image020.png ? |
 
 | Jemanden ersuchen, etwas zu tun |
 
 | Prosim, daj mi ... |
 
-| Poka /Dokumente/Bundesnormen/NOR40164385/image014.png i(te) mi ... |
+| Poka /Dokumente/Bundesnormen/NOR40172788/image014.png i(te) mi ... |
 
 | Prosim(te), donesi(te) mi ... |
 
@@ -1184,15 +1182,15 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Informationen einholen und geben | Identifizieren eines bestimmten Gegenstandes |
 
-| Je ovo tvoje ...? /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) je ovo? |
+| Je ovo tvoje ...? /Dokumente/Bundesnormen/NOR40172788/image021.png a ( /Dokumente/Bundesnormen/NOR40172788/image022.png to) je ovo? |
 
-| /Dokumente/Bundesnormen/NOR40164385/image021.png iji ( /Dokumente/Bundesnormen/NOR40164385/image021.png ija, /Dokumente/Bundesnormen/NOR40164385/image021.png ije) je ovo ...? |
+| /Dokumente/Bundesnormen/NOR40172788/image021.png iji ( /Dokumente/Bundesnormen/NOR40172788/image021.png ija, /Dokumente/Bundesnormen/NOR40172788/image021.png ije) je ovo ...? |
 
 | Bedeutung, Schreibweise und Aussprache eines |
 
 | kroatischen Wortes erfragen |
 
-| Kako je to po hrvatsku? Kako se to pi /Dokumente/Bundesnormen/NOR40164385/image015.png e? |
+| Kako je to po hrvatsku? Kako se to pi /Dokumente/Bundesnormen/NOR40172788/image015.png e? |
 
 | Je ovako dobro? |
 
@@ -1208,11 +1206,11 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Gdo/Ki si? Gdo/Ki je to? |
 
-| Gdje/Kade djela /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
+| Gdje/Kade djela /Dokumente/Bundesnormen/NOR40172788/image015.png ? |
 
-| Ima /Dokumente/Bundesnormen/NOR40164385/image015.png brata (sestru)? Kako star(a) si? |
+| Ima /Dokumente/Bundesnormen/NOR40172788/image015.png brata (sestru)? Kako star(a) si? |
 
-| /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) se rado igra /Dokumente/Bundesnormen/NOR40164385/image015.png ? |
+| /Dokumente/Bundesnormen/NOR40172788/image021.png a ( /Dokumente/Bundesnormen/NOR40172788/image022.png to) se rado igra /Dokumente/Bundesnormen/NOR40172788/image015.png ? |
 
 | Sagen, daß man etwas nicht weiß |
 
@@ -1226,11 +1224,11 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Koliko uri je? Kada ...? |
 
-| jutro, otpodne, napodne, dopodne, nave /Dokumente/Bundesnormen/NOR40164385/image016.png er |
+| jutro, otpodne, napodne, dopodne, nave /Dokumente/Bundesnormen/NOR40172788/image016.png er |
 
 | Angaben über Tätigkeiten erfragen bzw. machen |
 
-| /Dokumente/Bundesnormen/NOR40164385/image021.png a ( /Dokumente/Bundesnormen/NOR40164385/image022.png to) djela /Dokumente/Bundesnormen/NOR40164385/image015.png ? Pi /Dokumente/Bundesnormen/NOR40164385/image015.png em. |
+| /Dokumente/Bundesnormen/NOR40172788/image021.png a ( /Dokumente/Bundesnormen/NOR40172788/image022.png to) djela /Dokumente/Bundesnormen/NOR40172788/image015.png ? Pi /Dokumente/Bundesnormen/NOR40172788/image015.png em. |
 
 | Fragen nach dem Preis |
 
@@ -1238,7 +1236,7 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Sagen, daß man etwas nicht versteht/um Wiederholung ersuchen |
 
-| Ne razumim! Prosim, reci(te) jo /Dokumente/Bundesnormen/NOR40164385/image015.png jedno /Dokumente/Bundesnormen/NOR40164385/image016.png ! |
+| Ne razumim! Prosim, reci(te) jo /Dokumente/Bundesnormen/NOR40172788/image015.png jedno /Dokumente/Bundesnormen/NOR40172788/image016.png ! |
 
 | Stellungnahmen abgeben | Zustimmung bzw. Ablehnung äußern |
 
@@ -1248,7 +1246,7 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Etwas verneinen |
 
-| Nimam! Ne /Dokumente/Bundesnormen/NOR40164385/image020.png u! Ne morem! |
+| Nimam! Ne /Dokumente/Bundesnormen/NOR40172788/image020.png u! Ne morem! |
 
 | Um Erlaubnis bitten und darauf reagieren |
 
@@ -1264,13 +1262,13 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Wünsche äußern und danach fragen |
 
-| /Dokumente/Bundesnormen/NOR40164385/image023.png eljim ... Ne vidi mi se ... Prosim ... |
+| /Dokumente/Bundesnormen/NOR40172788/image023.png eljim ... Ne vidi mi se ... Prosim ... |
 
-| /Dokumente/Bundesnormen/NOR40164385/image023.png ivio, /Dokumente/Bundesnormen/NOR40164385/image023.png ivila, /Dokumente/Bundesnormen/NOR40164385/image023.png ivili! |
+| /Dokumente/Bundesnormen/NOR40172788/image023.png ivio, /Dokumente/Bundesnormen/NOR40172788/image023.png ivila, /Dokumente/Bundesnormen/NOR40172788/image023.png ivili! |
 
-| Sri /Dokumente/Bundesnormen/NOR40164385/image020.png an put! Na zdravlje! /Dokumente/Bundesnormen/NOR40164385/image021.png estitam! |
+| Sri /Dokumente/Bundesnormen/NOR40172788/image020.png an put! Na zdravlje! /Dokumente/Bundesnormen/NOR40172788/image021.png estitam! |
 
-| Sve dobro! Dobro ra /Dokumente/Bundesnormen/NOR40164385/image016.png enje! |
+| Sve dobro! Dobro ra /Dokumente/Bundesnormen/NOR40172788/image016.png enje! |
 
 | Bog Vam blagoslovi! |
 
@@ -1280,7 +1278,7 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Mitleid, Bedauern ausdrücken |
 
-| /Dokumente/Bundesnormen/NOR40164385/image023.png ao mi je! Moje su /Dokumente/Bundesnormen/NOR40164385/image014.png alovanje! |
+| /Dokumente/Bundesnormen/NOR40172788/image023.png ao mi je! Moje su /Dokumente/Bundesnormen/NOR40172788/image014.png alovanje! |
 
 | Äußerungen anderer verstehen: |
 
@@ -1288,19 +1286,19 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Stani(te) se! Sjedi(te) se! |
 
-| Zami(te) knjigu! Poka /Dokumente/Bundesnormen/NOR40164385/image014.png i(te)! Slu /Dokumente/Bundesnormen/NOR40164385/image015.png aj(te)! |
+| Zami(te) knjigu! Poka /Dokumente/Bundesnormen/NOR40172788/image014.png i(te)! Slu /Dokumente/Bundesnormen/NOR40172788/image015.png aj(te)! |
 
 | Pozdravi(te)! Ponovi(te)! |
 
 | Allgemeine Anweisungen für den Arbeitsrahmen sowie Ermahnungen verstehen und darauf reagieren |
 
-| Tiho! Govori(te) [ /Dokumente/Bundesnormen/NOR40164385/image021.png itaj(te)] glasnije! |
+| Tiho! Govori(te) [ /Dokumente/Bundesnormen/NOR40172788/image021.png itaj(te)] glasnije! |
 
 | Digni ruku! Dojdi k tabli! Pomozi! |
 
-| Pazi! Poslu /Dokumente/Bundesnormen/NOR40164385/image015.png aj! Svi skupa! |
+| Pazi! Poslu /Dokumente/Bundesnormen/NOR40172788/image015.png aj! Svi skupa! |
 
-| Umiri(te) se! Pro /Dokumente/Bundesnormen/NOR40164385/image016.png itaj, /Dokumente/Bundesnormen/NOR40164385/image016.png a si napisao! Izbri /Dokumente/Bundesnormen/NOR40164385/image015.png i plo /Dokumente/Bundesnormen/NOR40164385/image016.png u! Djelaj(te) po dva (svi skupa)! Zatvori(te) knjigu! Otvori(te) knjigu! |
+| Umiri(te) se! Pro /Dokumente/Bundesnormen/NOR40172788/image016.png itaj, /Dokumente/Bundesnormen/NOR40172788/image016.png a si napisao! Izbri /Dokumente/Bundesnormen/NOR40172788/image015.png i plo /Dokumente/Bundesnormen/NOR40172788/image016.png u! Djelaj(te) po dva (svi skupa)! Zatvori(te) knjigu! Otvori(te) knjigu! |
 
 | Allgemeine Anweisungen zur Klassenordnung verstehen und darauf reagieren |
 
@@ -1310,11 +1308,11 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Razdili(te) pisanke! Ugasi(te) svitlo! |
 
-| Na /Dokumente/Bundesnormen/NOR40164385/image014.png gi(te) [upali(te)] svitlo! |
+| Na /Dokumente/Bundesnormen/NOR40172788/image014.png gi(te) [upali(te)] svitlo! |
 
-| Fragen verstehen | Gdo/Ki fali! Gdo/Ki zna ...? Gdo/Ki jo /Dokumente/Bundesnormen/NOR40164385/image015.png nije gotov? |
+| Fragen verstehen | Gdo/Ki fali! Gdo/Ki zna ...? Gdo/Ki jo /Dokumente/Bundesnormen/NOR40172788/image015.png nije gotov? |
 
-| Gdo/Ki /Dokumente/Bundesnormen/NOR40164385/image020.png e ...? Si popravio/popravila? |
+| Gdo/Ki /Dokumente/Bundesnormen/NOR40172788/image020.png e ...? Si popravio/popravila? |
 
 Sprachbetrachtung:
 
