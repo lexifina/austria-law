@@ -34,4 +34,4 @@ Die verbleibende Differenz von 40 Stunden auf den Mindestausbildungsumfang (= 65
 
 | Praktikumsstellen | Mindeststunden |
 
-| ärztliche Ordinationsstätte, ärztliche Gruppenpraxis, selbständiges Ambulatorium, Sanitätsbehörde | 325 |
+| ärztliche Ordinationsstätte, ärztliche Gruppenpraxis, selbständiges Ambulatorium, Sanitätsbehörde, nicht bettenführende Organisationseinheit einer Krankenanstalt | 325 |
