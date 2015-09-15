@@ -6,7 +6,7 @@ Amphetamin
 
 Dexamphetamin
 
-Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
+Delta-9-Tetrahydrocannabinol synthetischen Ursprungs und dessen stereochemischen Varianten
 
 Fenetyllin
 
@@ -47,8 +47,6 @@ sämtliche Zubereitungen der unter IV.1. angeführten Suchtgifte, wenn sie nicht
 ### IV.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach IV.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
 
 Buprenorphin
-
-Cannabis nur in Form von Zubereitungen aus Cannabisextrakten, die als Arzneispezialitäten zugelassen sind
 
 Pentazocin
 
