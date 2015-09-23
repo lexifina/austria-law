@@ -2,7 +2,7 @@
 
 ## Ausbildung zum medizinischen Masseur
 
-## Ausbildungsinhalte - Modul A
+## Ausbildungsinhalte – Modul A
 
 | Unterrichtsfach | Lehrinhalte | Std. | Lehrkraft | Art der Prüfung |
 
@@ -110,7 +110,7 @@
 
 | – | Störungen des Gasaustausches und der Sauerstoffversorgung |
 
-| 5. Thermotherapie, Ultraschalltherapie, Packungsanwendung | Thermotherapie in den verschiedenen Anwendungsformen wie Ultraschalltherapie oder Packungsanwendung: | 40 | Physiotherapeut/ Heilmasseur/ Arzt gemäß § 6 Abs. 2 Z 3 MMHm-AV | Einzelprüfung Kommissionelle Prüfung |
+| 5. Thermotherapie, Ultraschalltherapie, Packungsanwendung | Thermotherapie, Ultraschalltherapie, Packungsanwendung: | 40 | Physiotherapeut/ Heilmasseur/ Arzt gemäß § 6 Abs. 2 Z 3 MMHm-AV | Einzelprüfung Kommissionelle Prüfung |
 
 | – | Grundlagen und Begriffsbestimmungen |
 

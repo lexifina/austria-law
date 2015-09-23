@@ -56,7 +56,7 @@
 
 | – | Verhaltensregeln für Patienten |
 
-| Reflextherapeutische Massage-techniken: |
+| Reflexzonentherapeutische Massagetechniken: |
 
 | – | Grundlagen und Begriffsbestimmungen |
 
@@ -84,8 +84,6 @@
 
 | Chinesische Massagetechniken, wie Akupunktmassage und Tuina |
 
-| Kombinierte Massagetechniken, sowie Massagetechniken in Verbindung mit anderen physikalisch-therapeutischen Verfahren |
-
 | Anwendungsmöglichkeiten von klassischer Massage und Spezialmassagetechniken unter besonderer Berücksichtigung spezieller Krankheitsbilder: |
 
 | – | Behandlungsdauer, -intervalle und -intensität bei pathologischen Befunden |
@@ -96,13 +94,13 @@
 
 | Praktische Übungen | Lehrinhalte | Std. |
 
-| Thermotherapie in den verschiedenen Anwendungsformen wie Ultraschall-therapie oder Packungsanwendung | 205 |
+| Thermotherapie, Ultraschalltherapie, Packungsanwendung | 205 |
 
 | Anwendung von klassischer Massage und Spezialmassagetechniken unter besonderer Berücksichtigung spezieller Krankheitsbilder |
 
 | Praktische Ausbildung | Fachbereiche | Std. |
 
-| Praktische Ausbildung | Thermotherapie in den verschiedenen Anwendungsformen wie Ultraschall-therapie oder Packungsanwendung | 875 |
+| Praktische Ausbildung | Thermotherapie, Ultraschalltherapie, Packungsanwendung | 875 |
 
 | Massagetechniken: |
 
@@ -110,9 +108,7 @@
 
 | – | Manuelle Lymphdrainage |
 
-| – | Reflextherapeutische Massagetechniken |
-
-| – | Kombinierte Techniken |
+| – | Reflexzonentherapeutische Massagetechniken |
 
 | unter besonderer Berücksichtigung von Krankheitsbildern aus den klinischen Bereichen: |
 
