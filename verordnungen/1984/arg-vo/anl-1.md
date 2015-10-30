@@ -1112,7 +1112,7 @@ Erteilung des Fahrunterrichtes an Samstagen bis 16 Uhr.
 
 - 7. Schiffsführerschulen (Motorbootfahrschulen und Segelschulen) im Sinne des Schifffahrtsgesetzes 1997, BGBl. I Nr. 62 Alle Tätigkeiten zur privaten Ausbildung an Samstagen bis 18 Uhr, an Sonn- und Feiertagen in der Zeit vom 1. April bis 30. September bis 12 Uhr.
 
-- 8. (Anm.: aufgehoben durch BGBl. II Nr. 27/2011)
+(Anm.: Z 8 aufgehoben durch BGBl. II Nr. 27/2011)
 
 - 9. Zustelldienste der Mineralölwirtschaft
 
@@ -1380,7 +1380,7 @@ an Samstagen bis 20 Uhr, an Sonn- und Feiertagen von 8 bis 13 Uhr jeweils einsch
 
 Unbedingt erforderliche Tätigkeiten zur Durchführung gesetzlicher Pflichtprüfungen durch angestellte Wirtschaftstreuhänder, Revisoren und Revisionsassistenten in der ersten Hälfte des Kalenderjahres.
 
-- 9. Ziviltechniker
+- 9. Ziviltechniker/innen, Ingenieurbüros gemäß § 134 Gewerbeordnung, BGBl. Nr. 194/1994, und akkreditierte Prüf- und Inspektionsstellen nach dem Akkreditierungsgesetz, BGBl. I Nr. 28/2012
 
   - a) Ausführung von Tätigkeiten, die im Auftrag einer Gebietskörperschaft oder im öffentlichen Interesse zufolge gesetzlicher Anordnung, soweit es die Aufgabenstellung erfordert, nur während des Wochenendes durchgeführt werden können;
 
@@ -1530,7 +1530,7 @@ Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zu
 
 ### XVII. Handel
 
-- 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 5/1997)
 
 - 1a. Inventurarbeiten an Samstagen
 
