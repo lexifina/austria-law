@@ -6,6 +6,8 @@
 
 ### in Millionen Tonnen Kohlenstoffdioxidäquivalent
 
+### (berechnet nach den revidierten 1996 IPCC-Richtlinien für Nationale Treibhausgasinventuren)
+
 | Sektor | Höchstmengen von Treibhaus-gasemissionen 2008 bis 2012 |
 
 | Raumwärme CRF-Sektoren 1A4a, 1A4b und 1A4c | 59,5 |
