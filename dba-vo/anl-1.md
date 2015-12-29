@@ -1,5 +1,5 @@
 ### Anlage
 
-(Anm.: Anlage (ÖNORM M 7323) wird nicht dargestellt, es wird daher
+### Aufstellung ortsfester Druckbehälter zum Lagern von Gasen
 
-auf die gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage (ÖNORM M 7323) ist als PDF dokumentiert.)
