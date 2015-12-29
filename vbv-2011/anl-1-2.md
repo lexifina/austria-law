@@ -22,7 +22,7 @@
 
 Der Freiraum bestimmt sich nach folgender Formel:
 
-/Dokumente/Bundesnormen/NOR40135329/image001.png
+/Dokumente/Bundesnormen/NOR40177964/image001.png
 
 Hierbei bedeuten:
 
