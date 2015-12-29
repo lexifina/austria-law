@@ -1,6 +1,6 @@
 ### Anlage 2
 
-### Betrieb von Dampf- und Heißwasserkesseln bei Beaufsichtigung mittels Fernüberwachung
+## Betrieb von Dampf- und Heißwasserkesseln bei Beaufsichtigung mittels Fernüberwachung
 
 | 1 | Anforderungen an die Ausrüstung der Fernüberwachung |
 

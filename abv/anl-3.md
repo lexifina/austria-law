@@ -1,6 +1,6 @@
 ### Anlage 3
 
-### Beschaffenheit von Speisewasser und Kesselwasser für Dampfkesseln
+## Beschaffenheit von Speisewasser und Kesselwasser für Dampfkesseln
 
 | 1 | Begriffsbestimmungen |
 
@@ -28,17 +28,17 @@
 
 | Die Einhaltung der in Z 2 angeführten Anforderungen ist in regelmäßigen Abständen vom Bedienungspersonal zu kontrollieren, zu beurteilen und zu dokumentieren. Die Kontrollabstände sind gemäß den in den Anlagen 1 und 2 angeführten Betriebsvarianten einzuhalten. Für alle anderen Betriebsarten (zB ständige Beaufsichtigung) sind die Proben täglich vorzunehmen. |
 
-### ANHANG ZU ANLAGE 3
+## ANHANG ZU ANLAGE 3
 
-### TABELLE 1
+## TABELLE 1
 
 Richtwerte für salzhaltiges Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)
 
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 1 | 1 p ≤ 22 | 22 p ≤ 68 |
 
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
 
-| pH-Wert bei 25 °C | - | 9 | 9 | 9 |
+| pH-Wert bei 25 °C | – | 9 | 9 | 9 |
 
 | Summe Erdalkalien (Ca2+ + Mg2+) 2) | mmol/l | 0,02 | 0,02 | 0,01 |
 
@@ -48,9 +48,9 @@ Richtwerte für salzhaltiges Speisewasser für Umlaufkessel (Großwasserraum- un
 
 | Kohlensäure (CO2) gebunden 1) | mg/l | 25 | 25 | 25 |
 
-| Eisen, gesamt (Fe) 1) | mg/l | - | 0,05 | 0,03 |
+| Eisen, gesamt (Fe) 1) | mg/l | – | 0,05 | 0,03 |
 
-| Kupfer, gesamt (Cu) 1) | mg/l | - | 0,01 | 0,005 |
+| Kupfer, gesamt (Cu) 1) | mg/l | – | 0,01 | 0,005 |
 
 | Kieselsäure (SiO2) 1) | mg/l | nur Richtwerte für Kesselwasser maßgebend |
 
@@ -62,17 +62,17 @@ ____________
 
 1) Richtwerte, welche nicht regelmäßig überprüft werden müssen.
 
-2) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+2) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
 
-### TABELLE 2
+## TABELLE 2
 
-### Richtwerte für salzhaltiges Kesselwasser aus salzhaltigem Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)
+## Richtwerte für salzhaltiges Kesselwasser aus salzhaltigem Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)
 
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 1 | 1 p ≤ 22 | 22 p ≤ 44 | 44 p ≤ 68 |
 
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
 
-| pH-Wert bei 25 °C | - | 10,5-12 | 10,5-12 | 10-11,8 | 10-11 |
+| pH-Wert bei 25 °C | – | 10,5-12 | 10,5-12 | 10-11,8 | 10-11 |
 
 | Leitfähigkeit bei 25 °C | µS/cm | 50002) | 50002) | 20002) | 5002) |
 
@@ -84,9 +84,9 @@ ____________
 
 | Phosphat (P2 O4) 5) | mg/l | 10-20 | 5-10 | 5-10 | 5-10 |
 
-| Natriumsulfit (Na2 SO3) 5) | mg/l | 5-10 | 5-10 | 3-5 | - |
+| Natriumsulfit (Na2 SO3) 5) | mg/l | 5-10 | 5-10 | 3-5 | – |
 
-| (Polyamine) 6) | (mg/l) | (3-5) | (3-5) | - | - |
+| (Polyamine) 6) | (mg/l) | (3-5) | (3-5) | – | – |
 
 Generell gilt für Kessel mit Überhitzer, daß jeweils die niedrigeren Werte zu verwenden sind.
 
@@ -94,37 +94,37 @@ ___________
 
 1) Richtwerte, weiche nicht regelmäßig überprüft werden müssen.
 
-2) Die zulässigen Säurekapazitätswerte dürfen nicht überschritten werden - daher vielfach Leitfähigkeit niedriger.
+2) Die zulässigen Säurekapazitätswerte dürfen nicht überschritten werden – daher vielfach Leitfähigkeit niedriger.
 
-3) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+3) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
 
-4) Früher angegeben als p-Wert - Umrechnung KS8,2 = 1 entspricht etwa p-Wert 1.
+4) Früher angegeben als p-Wert – Umrechnung KS8,2 = 1 entspricht etwa p-Wert 1.
 
 5) Nachweis nur erforderlich, wenn betreffende Dosierchemikalien eingesetzt werden.
 
 6) Filmbildende Amine sollen (an Stelle anderer Dosierchemikalien) nur bei Kessel mit geringer Heizflächenbelastung und bis höchstens 16 bar Betriebsdruck eingesetzt werden. Wegen der Gefahr von Schaumbildung ist jede Überdosierung zu vermeiden.
 
-Zu bestimmen ist entweder nur laufend die Säurekapazität KS8,2 oder laufend die Leitfähigkeit bei 25 Grad C und fallweise zur Kontrolle zusätzlich die Säurekapazität KS8,2.
+Zu bestimmen ist entweder nur laufend die Säurekapazität KS8,2 oder laufend die Leitfähigkeit bei 25 °C und fallweise zur Kontrolle zusätzlich die Säurekapazität KS8,2.
 
-### TABELLE 3
+## TABELLE 3
 
-### Richtwerte für salzfreies Speisewasser bei alkalischer Fahrweise für Umlaufkessel (Wasserrohr- und Großwasserraumkessel)
+## Richtwerte für salzfreies Speisewasser bei alkalischer Fahrweise für Umlaufkessel (Wasserrohr- und Großwasserraumkessel)
 
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 1 | 1 p ≤ 68 2) |
 
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
 
-| pH-Wert bei 25 °C | - | 9 | 9 |
+| pH-Wert bei 25 °C | – | 9 | 9 |
 
 | Leitfähigkeit bei 25 °C 3) | µS/cm | 0,2 | 0,2 |
 
 | Sauerstoff (O2) 1) | mg/l | 0,1 | 0,1 |
 
-| Eisen, gesamt (Fe) 1) | mg/l | - | 0,03 |
+| Eisen, gesamt (Fe) 1) | mg/l | – | 0,03 |
 
-| Kupfer, gesamt (Cu) 1) | mg/l | - | 0,005 |
+| Kupfer, gesamt (Cu) 1) | mg/l | – | 0,005 |
 
-| Kieselsäure (SiO2) 1) | mg/l | - | 0,02 |
+| Kieselsäure (SiO2) 1) | mg/l | – | 0,02 |
 
 | Oxidierbarkeit (MnVII-MnII) als KMnO4 1) | mg/l | 10 | 3 |
 
@@ -138,25 +138,25 @@ ______________
 
 3) Gemessen hinter starksaurem Probeentnahme-Kationenaustauscher.
 
-### TABELLE 4
+## TABELLE 4
 
-### Richtwerte für Kesselwasser aus salzfreiem Speisewasser für Umlaufkessel (Wasserrohr- und Großwasserraumkessel)
+## Richtwerte für Kesselwasser aus salzfreiem Speisewasser für Umlaufkessel (Wasserrohr- und Großwasserraumkessel)
 
 | bei Zusatz von festen und flüchtigen Alkalisierungsmitteln | bei Zusatz von nur flüchtigen Alkalisierungsmitteln |
 
 | Festgesetzter höchster Betriebsdruck (p) | bar | p ≤ 68 |
 
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
 
-| pH-Wert bei 25 °C | - | 9,5-10,5 | 7,5 |
+| pH-Wert bei 25 °C | – | 9,5-10,5 | 7,5 |
 
 | Leitfähigkeit bei 25 °C 1) | µS/cm | 150 | 3 |
 
-| Leitfähigkeit bei 25 °C 2) | µS/cm | 50 | - |
+| Leitfähigkeit bei 25 °C 2) | µS/cm | 50 | – |
 
 | Kieselsäure (SiO2) | mg/l | 4 | 4 |
 
-| Phosphat (P2 O4) | mg/l | 6 | - |
+| Phosphat (P2 O4) | mg/l | 6 | – |
 
 _________
 
@@ -164,21 +164,21 @@ _________
 
 2) Gemessen ohne starksaurem Kationenaustauscher.
 
-### TABELLE 5
+## TABELLE 5
 
-### Richtwerte für salzfreies Speisewasser für Durchlaufkessel (auch Einspritzwasser)
+## Richtwerte für salzfreies Speisewasser für Durchlaufkessel (auch Einspritzwasser)
 
 | Konditionierung mit flüchtigen Alkalisierungs-mitteln | Konditionierung mit Oxidationsmitteln | Konditionierung mit Ammoniak und Sauerstoff |
 
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
 
-| pH-Wert bei 25 °C | - | 9 | 6,5 | 8-8,5 |
+| pH-Wert bei 25 °C | – | 9 | 6,5 | 8-8,5 |
 
 | Leitfähigkeit bei 25 °C 2) | µS/cm | 0,2 | 0,2 | 0,2 |
 
-| Leitfähigkeit bei 25 °C 3) | µS/cm | - | 0,25 | - |
+| Leitfähigkeit bei 25 °C 3) | µS/cm | – | 0,25 | – |
 
-| Sauerstoff (O2) | mg/l | - | 0,05 | 0,15-0,3 |
+| Sauerstoff (O2) | mg/l | – | 0,05 | 0,15-0,3 |
 
 | Eisen, gesamt (Fe) 1) | mg/l | 0,02 | 0,02 | 0,02 |
 
@@ -198,15 +198,15 @@ ______________
 
 3) Gemessen ohne starksaurem Kationenaustauscher
 
-### TABELLE 6
+## TABELLE 6
 
-### Richtwerte für salzhaltiges Speisewasser für Schnelldampferzeuger
+## Richtwerte für salzhaltiges Speisewasser für Schnelldampferzeuger
 
 | Festgesetzter höchster Betriebsdruck (p) | bar | 6 p ≤ 25 |
 
 | Allgemeine Anforderungen | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
 
-| pH-Wert bei 25 °C | - | 9 |
+| pH-Wert bei 25 °C | – | 9 |
 
 | Leitfähigkeit bei 25 °C | µS/cm | 500 |
 
@@ -228,17 +228,17 @@ __________
 
 1) Richtwerte, welche nicht regelmäßig überprüft werden müssen.
 
-2) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+2) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
 
-### TABELLE 7
+## TABELLE 7
 
-### Richtwerte für Kessel- und Kreislaufwasser von Heißwasseranlagen aus salzhaltigem Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)
+## Richtwerte für Kessel- und Kreislaufwasser von Heißwasseranlagen aus salzhaltigem Speisewasser für Umlaufkessel (Großwasserraum- und Wasserrohrkessel)
 
 | Festgesetzter höchster Betriebsdruck (p) | bar | 0,5 p ≤ 25 |
 
-| Allgemeine Anforderungen | - | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
+| Allgemeine Anforderungen | – | farblos, klar, frei von ungelösten Stoffen und Schaumbildnern |
 
-| pH-Wert bei 25 °C | - | 9-10 |
+| pH-Wert bei 25 °C | – | 9-10 |
 
 | Leitfähigkeit bei 25 °C | µS/cm | 1 000 |
 
@@ -256,6 +256,6 @@ __________
 
 1) Richtwerte, welche nicht regelmäßig überprüft werden müssen.
 
-2) Früher angegeben in Grad d. H. - Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
+2) Früher angegeben in Grad d. H. – Umrechnung: 1 mmol/l entspricht etwa 5,6 Grad d. H. (deutsche Härte).
 
 3) Nachweis nur erforderlich, wenn betreffende Dosierchemikalien eingesetzt werden.

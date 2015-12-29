@@ -1,6 +1,6 @@
 ### Anlage 4
 
-### AUFSTELLUNG
+## AUFSTELLUNG
 
 | 1 | Anforderungen an die Aufstellung mittlerer und großer Dampfkessel |
 

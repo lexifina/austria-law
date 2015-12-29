@@ -1,8 +1,8 @@
 ### Anlage 1
 
-### ABSCHNITT 1
+## ABSCHNITT 1
 
-### Betrieb von Dampfkesseln, ausgenommen Heißwasserkessel ohne ständige Beaufsichtigung
+## Betrieb von Dampfkesseln, ausgenommen Heißwasserkessel ohne ständige Beaufsichtigung
 
 | 1 | Zusätzliche Anforderungen an die Ausrüstung der Dampfkessel |
 
@@ -198,9 +198,9 @@
 
 | Z 6 | unverändert. |
 
-### ABSCHNITT 2
+## ABSCHNITT 2
 
-### Betrieb von Heißwasserkesselanlagen ohne ständige Beaufsichtigung (BOSB)
+## Betrieb von Heißwasserkesselanlagen ohne ständige Beaufsichtigung (BOSB)
 
 | 1 | Zusätzliche Anforderungen au die Ausrüstung der Heißwasserkessel |
 
@@ -424,9 +424,9 @@
 
 | Z 6 | unverändert |
 
-### ABSCHNITT 3
+## ABSCHNITT 3
 
-### Zeitweiliger Betrieb von Dampfkesseln, ausgenommen Heißwasserkessel, mit herabgesetztem Betriebsdruck (höchstens 1 bar) ohne ständige Beaufsichtigung
+## Zeitweiliger Betrieb von Dampfkesseln, ausgenommen Heißwasserkessel, mit herabgesetztem Betriebsdruck (höchstens 1 bar) ohne ständige Beaufsichtigung
 
 | 1 | Zusätzliche Ausrüstung des Dampfkessels |
 
@@ -496,9 +496,9 @@
 
 | 4.12 | Der Dampfkesselwärter darf beim Verlassen des Kesselaufstellungsraumes dessen Türen abschließen, sofern die Möglichkeit des schnellen Öffnens im Gefahrenfalle sichergestellt ist und nachdem er sich davon überzeugt hat, daß sich niemand mehr in der Dampfkesselanlage befindet. |
 
-### ABSCHNITT 4
+## ABSCHNITT 4
 
-### Zeitweiliger Betrieb von Heißwasserkesseln mit herabgesetzter Betriebstemperatur (höchstens 120° C) ohne ständige Beaufsichtigung
+## Zeitweiliger Betrieb von Heißwasserkesseln mit herabgesetzter Betriebstemperatur (höchstens 120° C) ohne ständige Beaufsichtigung
 
 | 1 | Zusätzliche Ausrüstung der Heißwasserkesselanlage |
 
