@@ -1,7 +1,7 @@
-### Anlage 5, Vorderseite, Papierfarbe: beige
+| Anlage 5, Vorderseite, | Papierfarbe: beige |
 
-/Dokumente/Bundesnormen/NOR40152824/image001.jpg
+/Dokumente/Bundesnormen/NOR40177109/image001.png
 
-### Anlage 5, Rückseite
+| Anlage 5, Rückseite | Papierfarbe: beige |
 
-/Dokumente/Bundesnormen/NOR40152824/image002.jpg
+/Dokumente/Bundesnormen/NOR40177109/image002.png
