@@ -12,15 +12,17 @@
 
 | Firmenname | Text | Nein | Name der Vertriebsfirma |
 
-| Hapo_Id** | Text | Ja | Identifikationsnummer der tierärztlichen Hausapotheke an die die Arzneispezialität abgegeben wurde |
+| Hapo_Id** | Text | Ja | Identifikationsnummer der tierärztlichen Hausapotheke an die die Arzneispezialität abgegeben wurde ODER die für öffentliche Apotheken und sonstige bezugsberechtigte Stellen vom BMG vergebene ID-Nummer an die die Arzneispezialität abgegeben wurde. |
 
 | Zulassungsnummer*** | Text | Ja | Zulassungsnummer der abgegebenen Arzneispezialität |
 
 | Packungsgröße | Zahl | Ja | Packungsgröße bezogen auf die Packungseinheit |
 
-| Einheit der Packungsgröße | Katalog | ja | Einheit der Packungsgröße der verkauften Arzneispezialität (z.B. in „ml“, „l“, „g“, „kg“, „stk“) |
+| Einheit der Packungsgröße | Katalog | Ja | Einheit der Packungsgröße der verkauften Arzneispezialität (z. B. in „ml“, „l“, „g“, „kg“, „stk“) |
 
-| Jahressumme in Packungen | Zahl | ja | Jahressumme der verkauften Packungen |
+| Jahressumme in Packungen | Zahl | Ja | Jahressumme der verkauften Packungen |
+
+_________________
 
 * Format der Firmenbuchnummer: FN[Leerzeichen][bis zu sechs Ziffern][Prüfbuchstabe]
 
