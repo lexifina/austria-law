@@ -104,7 +104,7 @@
 
 | I.B.43 | Bewilligung des Übergangs vom auf internen Beurteilungen basierenden Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013 auf den Kreditrisiko-Standardansatz gemäß Teil 3, Titel II, Kapitel 2 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 1 lit. b der Verordnung (EU) Nr. 575/2013) …………. | 2 000 |
 
-| I.B.44 | Bewilligung der Beendigung der Verwendung von eigenen Schätzungen der Verlustquote und der Umrechnungsfaktoren gemäß Art. 151 Abs. 9 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 2 lit. b der Verordnung (EU) Nr. 575/2013) ………………………………………………………………………. | 2 000 |
+| I.B.44 | Bewilligung der Beendigung der Verwendung von eigenen Schätzungen der Verlustquote und der Umrechnungsfaktoren gemäß Art. 151 Abs. 9 der Verordnung (EU) Nr. 575/2013 (Art. 149 Abs. 2 lit. b der Verordnung (EU) Nr. 575/2013) …… | 2 000 |
 
 | I.B.45 | Bewilligung für eine dauerhafte Teilanwendung des Standardansatzes gemäß Art. 150 Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 …………………. | 3 000 |
 
@@ -114,15 +114,15 @@
 
 | I.B.48 | Bewilligung für die Befreiung von der Berechnung und Anerkennung risikogewichteter Positionsbeträge für das Verwässerungsrisikos gemäß Art. 157 Abs. 5 der Verordnung (EU) Nr. 575/2013 ...…………………………...………….. | 2 000 |
 
-| I.B.49 | Bewilligung der Anerkennung einer Besicherung ohne Sicherheitsleistung durch Anpassung der Ausfallswahrscheinlichkeit (PD) oder der Verlustquote bei Ausfall (LGD) gemäß Art. 161 Abs. 3 der Verordnung (EU) Nr. 575/2013 ..……………… | 2 000 |
+| I.B.49 | Bewilligung der Anerkennung einer Besicherung ohne Sicherheitsleistung durch Anpassung der Ausfallswahrscheinlichkeit (PD) oder der Verlustquote bei Ausfall (LGD) gemäß Art. 161 Abs. 3 der Verordnung (EU) Nr. 575/2013 ..……… | 2 000 |
 
 | I.B.50 | Bewilligung der Anerkennung einer Absicherung ohne Sicherheitsleistung zur Unterlegung einer einzelnen Risikoposition oder eines Risikopositionen-Pools durch Anpassung der PD- oder LGD-Schätzungen gemäß Art. 164 Abs. 2 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 2 000 |
 
 | I.B.51 | Bewilligung für die Verwendung von Sachsicherheiten im auf internen Beurteilungen basierten Ansatz als Sicherheit gemäß Art. 199 Abs. 6 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 2 000 |
 
-| I.B.52 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (traditionelle Verbriefungen), gemäß Art. 243 Abs. 4 der Verordnung (EU) Nr. 575/2013 ………………………………………………….. | 4 000 |
+| I.B.52 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (traditionelle Verbriefungen), gemäß Art. 243 Abs. 4 der Verordnung (EU) Nr. 575/2013 ………………………………………………. | 4 000 |
 
-| I.B.53 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (synthetische Verbriefungen), gemäß Art. 244 Abs. 4 der Verordnung (EU) Nr. 575/2013 …………………………………………………---. | 4 000 |
+| I.B.53 | Bewilligung für einen Originator, ein signifikantes Kreditrisiko als übertragen zu betrachten (synthetische Verbriefungen), gemäß Art. 244 Abs. 4 der Verordnung (EU) Nr. 575/2013 ………………………………………………... | 4 000 |
 
 | I.B.54 | Bewilligung für die Bestimmung des Umrechnungsfaktors bei Verbriefungen mit vorzeitiger Rückzahlungsklausel (Mengengeschäft) gemäß Art. 256 Abs. 7 der Verordnung (EU) Nr. 575/2013 …………………………………………………….. | 4 000 |
 
@@ -146,7 +146,7 @@
 
 | I.B.64 | Bewilligung der Berechnung des Mindesteigenmittelerfordernisses für das operationelle Risiko nach dem fortgeschrittenen Ansatz gemäß Teil 3, Titel III, Kapitel 4 der Verordnung (EU) Nr. 575/2013 durch ein Kreditinstitut gemäß Art. 312 Abs. 2 der Verordnung (EU) Nr. 575/2013 ……………………………...… | 12 000 |
 
-| I.B.65 | Bewilligung wesentlicher Änderungen im gemäß Art. 312 Abs. 2 der Verordnung (EU) Nr. 575/2013 genehmigten fortgeschrittenen Ansatz gemäß Art. 312 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 ………………….. | 4 000 |
+| I.B.65 | Bewilligung wesentlicher Änderungen im gemäß Art. 312 Abs. 2 der Verordnung (EU) Nr. 575/2013 genehmigten fortgeschrittenen Ansatz gemäß Art. 312 Abs. 2 Unterabs. 2 der Verordnung (EU) Nr. 575/2013 …………………. | 4 000 |
 
 | I.B.66 | Bewilligung für die modifizierte Berechnung des Basisindikatoransatzes gemäß Art. 315 Abs. 3 der Verordnung (EU) Nr. 575/2013 ………………………………... | 4 000 |
 
@@ -158,13 +158,13 @@
 
 | I.B.70 | Bewilligung für die Verwendung von Sensitivitätsmodellen betreffend das Zinsrisiko von Derivaten gemäß Art. 331 Abs. 1 der Verordnung (EU) Nr. 575/2013 ……..………………………………………………………………….. | 2 000 |
 
-| I.B.71 | Bewilligung des Ausschlusses bestimmter Positionen bei der Berechnung der offenen Netto-Fremdwährungspositionen gemäß Art. 352 Abs. 2 der Verordnung (EU) Nr. 575/2013 sowie sämtlicher Änderungen der Bedingungen für ihren Ausschluss ……………………………………………………………………. | 2 000 |
+| I.B.71 | Bewilligung des Ausschlusses bestimmter Positionen bei der Berechnung der offenen Netto-Fremdwährungspositionen gemäß Art. 352 Abs. 2 der Verordnung (EU) Nr. 575/2013 sowie sämtlicher Änderungen der Bedingungen für ihren Ausschluss …………………………………………………………………….. | 2 000 |
 
 | I.B.72 | Bewilligung der Nullgewichtung bei perfekt positiv korrelierenden Währungen gemäß Art. 354 Abs. 6 der Verordnung (EU) Nr. 575/2013 ………………….. | 4 000 |
 
 | I.B.73 | Bewilligung der Berechnung der Eigenmittelanforderungen für Risikokategorien mit Hilfe eines internen Modells gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013.. ………...……………………………………………………………... | 6 000 |
 
-| I.B.74 | Bewilligung wesentlicher Änderungen im gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 genehmigten internen Modell gemäß Art. 363 Abs. 3 der Verordnung (EU) Nr. 575/2013 ………………………………………… | 4 000 |
+| I.B.74 | Bewilligung wesentlicher Änderungen im gemäß Art. 363 Abs. 1 der Verordnung (EU) Nr. 575/2013 genehmigten internen Modell gemäß Art. 363 Abs. 3 der Verordnung (EU) Nr. 575/2013 ……………………………………….. | 4 000 |
 
 | I.B.75 | Bewilligung für die Berechnung der Eigenmittelanforderung für das Risiko in Zusammenhang mit der Anpassung der Kreditbewertung (CVA-Risiko) für die Nicht-IMM-Netting-Sätze gemäß Art. 383 Abs. 4 der Verordnung (EU) Nr. 575/2013 …………………………………………………..…………………….. | 4 000 |
 
@@ -244,121 +244,117 @@
 
 | Rechnungskreis 2 (Versicherungsaufsicht) |
 
-| Versicherungsaufsichtsgesetz | Euro |
+| Versicherungsaufsichtsgesetz 2016 | Euro |
 
-| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung (§ 4 Abs. 1 des Versicherungsaufsichtsgesetzes – VAG, BGBl. Nr. 569/1978, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) |
+| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung (§ 6 Abs. 1, § 13 Abs. 1, § 35 und § 83 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015) |
 
-| a) | an einen kleinen Versicherungsverein auf Gegenseitigkeit im Sinne des § 62 VAG | 250 |
+| a) | an einen kleinen Versicherungsverein gemäß § 5 Z 4 VAG 2016 …………………. | 250 |
 
-| b) | an ein anderes Versicherungsunternehmen …………………………………………. | 10 000 |
+| b) | an ein Versicherungsunternehmen gemäß § 5 Z 1 oder an ein Rückversicherungsunternehmen gemäß § 5 Z 2 oder an ein kleines Versicherungsunternehmen gemäß § 5 Z 3 VAG 2016……………………………... | 10 000 |
 
-| II.A.2. | Erteilung der Folgekonzession für einen oder mehrere neue Versicherungszweige (§ 4 Abs. 1 VAG) |
+| c) | an eine Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmen gemäß § 5 Z 18 VAG 2016 ……………. | 7 500 |
 
-| a) | an einen kleinen Versicherungsverein auf Gegenseitigkeit im Sinne des § 62 VAG | 150 |
+| II.A.2. | Erteilung der Folgekonzession für einen oder mehrere neue Versicherungszweige (§ 6 Abs. 1, § 13 Abs. 1 und § 83 Abs. 1 VAG 2016) |
 
-| b) | an ein anderes Versicherungsunternehmen …………………………………………. | 3 000 |
+| a) | an einen kleinen Versicherungsverein gemäß § 5 Z 4 VAG 2016 ………………….. | 150 |
 
-| II.A.3. | Erweiterung der Konzession zum Betrieb der Vertragsversicherung (§ 4 Abs. 2 VAG) |
+| b) | an ein Versicherungsunternehmen gemäß § 5 Z 1 oder an ein Rückversicherungsunternehmen gemäß § 5 Z 2 oder an ein kleines Versicherungsunternehmen gemäß § 5 Z 3 oder an eine Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmens gemäß § 5 Z 18 VAG 2016 ……………………... | 3 000 |
 
-| a) | eines kleinen Versicherungsvereins auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.3. | Erweiterung der Konzession zum Betrieb der Vertragsversicherung (§ 7 Abs. 4, § 13 Abs. 1 und § 83 Abs. 1 VAG 2016) |
 
-| b) | eines anderen Versicherungsunternehmens innerhalb eines Versicherungszweiges | 2 000 |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 ……………….…. | 50 |
 
-| II.A.4. | Genehmigung der Änderung der Satzung (§ 10 Abs. 1 VAG) |
+| b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 oder einer Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmens gemäß § 5 Z 18 VAG 2016 ....…………………. | 2 000 |
 
-| a) | eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.4. | Genehmigung der Erleichterung bei Konzessionserteilung in mehreren Mitgliedstaaten (§ 15 VAG 2016) …………………………………………………. | 500 |
 
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 500 |
+| II.A.5. | Genehmigung der Änderung der Satzung (§ 11 Abs. 1, § 54 Abs. 3 und § 63 Abs. 3 VAG 2016) |
 
-| II.A.5. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 11c Abs. 5 VAG) …….. | 750 |
+| a) | eines kleinen Versicherungsvereines gemäß § 5 Z 4 VAG 2016 | 50 |
 
-| II.A.6. | Genehmigung der Bestandübertragung und Gesamtrechtsnachfolge (§ 13a Abs. 1 VAG) |
+| b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 VAG 2016 ……………………………. | 500 |
 
-| a) | eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.6. | Genehmigung des Geschäftsplans bei Überschreitung der in § 83 Abs. 2 VAG 2016 festgelegten Beträge oder Feststellung, dass die Konzession des Unternehmens als eine Konzession gemäß § 6 Abs. 1 VAG 2016 gilt (§ 83 Abs. 5 VAG 2016) ……… | 500 |
 
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 1 250 |
+| II.A.7. | Entscheidung über die Einstufung als kleines Versicherungsunternehmen (§ 83 Abs. 6 VAG 2016) …………………………………………………………………. | 500 |
 
-| II.A.7. | Genehmigung von Ausgliederungsverträgen (§ 17a Abs. 1 VAG) |
+| II.A.8. | Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 25 Abs. 6 VAG 2016) ………………………………………………… | 750 |
 
-| a) | eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.9. | Genehmigung der Bestandübertragung oder Gesamtrechtsnachfolge (§ 29 Abs. 1 VAG 2016) |
 
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 1 250 |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 ……………………. | 50 |
 
-| II.A.8. | Genehmigung des Antrages auf Absehen vom Erfordernis der internen Revision (§ 17b Abs. 3 VAG) ………………………………………………………………… | 420 |
+| b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 oder einer Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmens gemäß § 5 Z 18 VAG 2016 ……………………... | 1 250 |
 
-| II.A.9. | Genehmigung der Verwendung noch nicht erklärter Beträge zur Deckung von Verlusten (§ 18 Abs. 5 VAG) ……………………………………………………….. | 280 |
+| II.A.10. | Genehmigung von Auslagerungen (§ 86 und § 109 VAG 2016) |
 
-| II.A.10. | Genehmigung der Verteilung der Erhöhung der Deckungsrückstellung auf mehrere Jahre (§ 19 Abs. 3 VAG) ……………………………………………………………. | 280 |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 ……………………. | 50 |
 
-| II.A.11. | Befreiung von der Bildung eines Gründungsfonds (§ 34 Abs. 3 VAG) ……………. |
+| b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 oder einer Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmens gemäß § 5 Z 18 VAG 2016……………………… | 1 000 |
 
-| a) | für einen kleinen Versicherungsverein auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.11. | Genehmigung der Verteilung der Erhöhung der Deckungsrückstellung auf mehrere Jahre (§ 301 Abs. 5 VAG 2016) ...……………………..…………………………… | 280 |
 
-| b) | für ein anderes Versicherungsunternehmen ………………………………………… | 280 |
+| II.A.12. | Genehmigung der Auflösung (§ 57 Abs. 3 und § 69 Abs. 6 VAG 2016) |
 
-| II.A.12. | Befreiung vom Erfordernis der Sicherheitsrücklage (§ 41 Abs. 2 VAG) |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 ……………………. | 50 |
 
-| a) | für einen kleinen Versicherungsverein auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| b) | eines Versicherungsvereins auf Gegenseitigkeit gemäß§ 35 VAG 2016 …………… | 420 |
 
-| b) | für ein anderes Versicherungsunternehmen ………………………………………… | 280 |
+| II.A.13. | Genehmigung der Verschmelzung (§ 60 Abs. 3, § 67 Abs. 4 und § 81 VAG 2016) |
 
-| II.A.13. | Genehmigung der Auflösung (§ 56 Abs. 3 VAG) |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 ……………………. | 50 |
 
-| a) | eines kleinen Versicherungsvereins auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| b) | eines Versicherungsvereins auf Gegenseitigkeit gemäß § 35 VAG 2016 oder einer Privatstiftung ………………………………………………………………………... | 1 250 |
 
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 420 |
+| II.A.14. | Genehmigung der Umwandlung eines Versicherungsvereins auf Gegenseitigkeit in eine Aktiengesellschaft (§ 61 Abs. 4 VAG 2016) …………………………………. | 1 250 |
 
-| II.A.14. | Genehmigung der Verschmelzung (§ 59 Abs. 3 VAG) |
+| II.A.15. | Genehmigung der Einbringung eines Versicherungsvereins auf Gegenseitigkeit in eine Aktiengesellschaft (§ 62 Abs. 4 VAG 2016) …………………………………. | 1 250 |
 
-| a) | eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.16. | Genehmigung der Umwandlung eines Versicherungsvereines auf Gegenseitigkeit in eine Privatstiftung (§ 66 Abs. 2 VAG 2016) ………………………………………. | 1 250 |
 
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 1 250 |
+| II.A.17. | Genehmigung der nachträglichen Änderung der Stiftungserklärung (§ 66 Abs. 3 Z 5 VAG 2016) …………………………………………………………………………. | 500 |
 
-| II.A.15. | Genehmigung der Umwandlung eines Versicherungsvereins auf Gegenseitigkeit in eine Aktiengesellschaft (§ 61 Abs. 4 VAG) ………………………………………… | 1 250 |
+| II.A.18. | Zustimmung zur Darlehensgewährung (§ 76 Abs. 7 VAG 2016) …………………. | 50 |
 
-| II.A.16. | Genehmigung der Einbringung eines Versicherungsvereins auf Gegenseitigkeit in eine Aktiengesellschaft (§ 61a Abs. 4 VAG) ……………………………………….. | 1 250 |
+| II.A.19. | Genehmigung der Hinzurechnung stiller Reserven zu den Eigenmitteln (§ 89 Abs. 6 und 7 VAG 2016) …………………………………………………………………. | 500 |
 
-| II.A.17. | Genehmigung der Umwandlung eines Versicherungsvereines auf Gegenseitigkeit in eine Privatstiftung (§ 61e Abs. 2 VAG) ……………………………………………. | 1 250 |
+| II.A.20. | Genehmigung der vorzeitigen Rückzahlung von Partizipationskapital (§ 333 Abs. 3 VAG 2016) ………………………………………………………………………… | 280 |
 
-| II.A.18. | Genehmigung der betragsmäßigen Beschränkung der Gefahrentragung (§ 64 VAG) | 50 |
+| II.A.21. | Genehmigung der Kündigung von Ergänzungskapital ohne feste Laufzeit (§ 333 Abs. 3 VAG 2016) …………………………………………………………………. | 280 |
 
-| II.A.19. | Zustimmung zur Kreditgewährung (§ 68 Abs. 4 VAG) ……………………………. | 50 |
+| II.A.22. | Genehmigung der vorzeitigen Rückzahlung von Ergänzungskapital ohne und mit fester Laufzeit (§ 333 Abs. 3 VAG 2016) …………………………………………. | 280 |
 
-| II.A.20. | Genehmigung der Hinzurechnung stiller Reserven zu den Eigenmitteln (§ 73b Abs. 5 VAG) ………………………………………………………………………… | 500 |
+| II.A.23. | Genehmigung der Zuordnungsverfahren der Eigenmittel (§ 141 Abs. 1 VAG 2016) | 280 |
 
-| II.A.21. | Genehmigung der Hinzurechnung von Teilen des nicht eingezahlten Grundkapitals zu den Eigenmitteln (§ 73b Abs. 8 VAG) …………………………………………... | 500 |
+| II.A.24. | Genehmigung der Verteilung des Bilanzgewinnes (§ 170 Abs. 2 VAG 2016) …….. | 280 |
 
-| II.A.22. | Genehmigung der vorzeitigen Rückzahlung von Ergänzungskapital mit fester Laufzeit (§ 73c Abs. 5 VAG) ……………………………………………………….. | 280 |
+| II.A.25. | Genehmigung der Rückkehr zur Standardformel (§ 184 VAG 2016) ……………… | 1 500 |
 
-| II.A.23. | Genehmigung der vorzeitigen Rückzahlung von Ergänzungskapital ohne feste Laufzeit (§ 73c Abs. 6 VAG) ……………………………………………………….. | 280 |
+| II.A.26. | Genehmigung eines Plans zur Sicherstellung der erneuten Einhaltung der Bedingungen gemäß § 215 VAG 2016 (§ 219 Abs. 6 VAG 2016) …………………. | 1 000 |
 
-| II.A.24. | Genehmigung der Zuordnungsverfahren der Eigenmittel (§ 73e Abs. 1 VAG) ……. | 280 |
+| II.A.27. | Genehmigung der Vorlage eines einzigen Dokuments zur Risiko- und Solvabilitätsbeurteilung auf Gruppenebene (§ 224 Abs. 3 VAG 2016) ……………. | 500 |
 
-| II.A.25. | Gestattung einer Eigenmittel verändernden Vermögensumschichtung (§ 73e Abs. 4 VAG) ………………………………………………………………………………... | 500 |
+| II.A.28. | Genehmigung der Nichtveröffentlichung von bestimmten Informationen (§ 242 Abs. 1 VAG 2016) …………………………………………………………………. | 280 |
 
-| II.A.26. | Genehmigung der Heranziehung anderer Vermögenswerte zur Bedeckung der versicherungstechnischen Rückstellungen oder der Überschreitung der in einer gemäß § 78 Abs. 3 VAG erlassenen Verordnung festgesetzten Grenzen (§ 78 Abs. 2 und Abs. 4 VAG) |
+| II.A.29. | Genehmigung der Veröffentlichung eines einzigen Berichts über die Solvabilität und Finanzlage der Gruppe (§ 245 Abs. 2 VAG 2016) ……………………………. | 500 |
 
-| a) | eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.30. | Genehmigung der Beschränkung der regelmäßigen aufsichtlichen Berichterstattung (§ 251 Abs. 1 VAG 2016) …………………………………………………………. | 280 |
 
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 500 |
+| II.A.31. | Befreiung von der Einzelpostenberichterstattung (§ 251 Abs. 2 VAG) ……………. | 280 |
 
-| II.A.27. | Genehmigung von Ausnahmen von der Belegenheit der Vermögenswerte zur Bedeckung der versicherungstechnischen Rückstellungen im Inland oder in einem anderen Vertragsstaat (§ 79a Abs. 1 VAG) …………………………………………. |
+| II.A.32. | Genehmigung der Beschränkung der regelmäßigen aufsichtlichen Berichterstattung auf Gruppenebene (§ 251 Abs. 5 VAG 2016) …………………………………....... | 280 |
 
-| a) | eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
+| II.A.33. | Befreiung von der Einzelpostenberichterstattung auf Gruppenebene (§ 251 Abs. 6 VAG 2016) …………………………………………………………………………. | 280 |
 
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 500 |
+| II.A.34. | Genehmigung des Solvabilitätsplanes (§ 278 Abs. 2 VAG 2016), des Sanierungsplanes (§ 279 Abs. 2 VAG 2016) oder des Finanzierungsplanes (§ 280 Abs. 2 VAG 2016) |
 
-| II.A.28. | Zulassung eines abweichenden Geschäftsjahres (§ 81 Abs. 5 VAG) ………………. | 280 |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 …………………… | 50 |
 
-| II.A.29. | Genehmigung des Verzichtes der Einbeziehung eines Unternehmens in die zusätzliche Beaufsichtigung (§ 86b Abs. 2 VAG) ………………………………….. | 280 |
+| b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 VAG 2016 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 VAG 2016 oder einer Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmens gemäß § 5 Z 18 VAG 2016 ……………………... | 500 |
 
-| II.A.30. | Genehmigung des Solvabilitätsplanes oder des Finanzierungsplanes (§ 104a Abs. 1 und 2 VAG) |
+| II.A.35. | Genehmigung der Übertragung anrechenbarer Basiseigenmittelbestandteile von der Lebensversicherungstätigkeit auf die Nicht-Lebensversicherungstätigkeit oder umgekehrt (§ 280 Abs. 3 VAG 2016) ………………………………………………. | 500 |
 
-| a) | eines kleinen Versicherungsvereines auf Gegenseitigkeit im Sinne des § 62 VAG | 50 |
-
-| b) | eines anderen Versicherungsunternehmens …………………………………………. | 500 |
-
-| (Anm.. II A.31 bis II A.36 treten mit 1.1.2016 in Kraft) |
+| II.A.36. | Genehmigung des Haltens von Kapitalanlagen kleiner Versicherungsvereine, die nicht § 72 entsprechen (§ 333 Abs. 1 Z 6 VAG 2016) ……………………………. | 50 |
 
 | II.A.37. | Genehmigung der Berücksichtigung ergänzender Eigenmittel (§ 171 Abs. 3 VAG 2016) …………………………………………………………………………. | 1 000 |
 
@@ -434,21 +430,21 @@
 
 | Investmentfondsgesetz 2011 | Euro |
 
-| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungs-gesellschaft (§ 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ……………………………………. | 6 000 |
+| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungs-gesellschaft (§ 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 184/2013) ……………………………………., BGBl. I Nr. 77, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 6 000 |
 
 | III.C.2. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) ……………………….. | 1 500 |
 
-| III.C.3. | Bewilligung der Bestellung der Depotbank (§ 41 Abs. 1 und § 50 Abs. 2 Z 3 InvFG 2011) ………………………………………………………………………… | 220 |
+| III.C.3. | Bewilligung der Bestellung der Depotbank (§ 41 Abs. 1 und § 50 Abs. 2 Z 3 InvFG 2011) ………………………………………………………………………………… | 220 |
 
 | III.C.4. | Bewilligung des Wechsels der Depotbank (§ 61 Abs. 2 InvFG 2011) ……………... | 220 |
 
-| III.C.5. | Bewilligung der Fondsbestimmungen (§ 50 Abs. 2 Z 1 und § 53 Abs. 2 InvFG 2011) ……………………………………………………………………….. | 220 |
+| III.C.5. | Bewilligung der Fondsbestimmungen (§ 50 Abs. 2 Z 1 und § 53 Abs. 2 InvFG 2011) ………………………………………………………………………………… | 220 |
 
 | III.C.6. | Bewilligung der Änderung der Fondsbestimmungen (§ 53 Abs. 4 InvFG 2011) …... | 220 |
 
 | III.C.7. | Bewilligung der Verwaltung des OGAW durch die antragstellende Verwaltungsgesellschaft (§ 50 Abs. 2 Z 2 InvFG 2011) ……………………………. | 220 |
 
-| III.C.8. | Bewilligung der Kündigung der Verwaltung eines OGAW (§ 60 Abs. 1 InvFG 2011) ………………………………………………………………………… | 220 |
+| III.C.8. | Bewilligung der Kündigung der Verwaltung eines OGAW (§ 60 Abs. 1 InvFG 2011) ………………………………………………………………………………… | 220 |
 
 | III.C.9. | Bewilligung der Übertragung der Verwaltung eines OGAW auf eine andere Verwaltungsgesellschaft (§ 61 Abs. 1 InvFG 2011) ………………………………... | 220 |
 
@@ -458,7 +454,7 @@
 
 | III.C.12. | Bewilligung der Verschmelzung eines in Österreich bewilligten übertragenden OGAW (§ 115 Abs. 1 InvFG 2011) ………………………………………………… | 1 250 |
 
-| III.C.13. | Bewilligung der Beendigung der Verwaltung eines OGAW durch Übertragung oder Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) ……………………………………………………………….. | 220 |
+| III.C.13. | Bewilligung der Beendigung der Verwaltung eines OGAW durch Übertragung oder Zusammenlegung von zum Fondsvermögen gehörenden Vermögenswerte (§ 127 Abs. 3 InvFG 2011) …………………………………………………………. | 220 |
 
 | III.C.14. | Bewilligung der Master-Feeder-Struktur (§ 95 Abs. 1 InvFG 2011) ……………….. | 1 250 |
 
