@@ -20,7 +20,11 @@ Richtlinien und Verordnungen nach § 3:
 
 - h) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt („Richtlinie über den elektronischen Geschäftsverkehr“), ABl. Nr. L 178 vom 17. Juli 2000, S. 1;
 
-- i) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher, ABl. Nr. L 271 vom 9. Oktober 2002, S 16.
+- i) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher, ABl. Nr. L 271 vom 9. Oktober 2002, S 16;
+
+- j) Artikel 13 der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Richtlinie über alternative Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18. Juni 2013, S. 63;
+
+- k) Artikel 14 der Verordnung (EU) Nr. 524/2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Verordnung über Online-Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18. Juni 2013, S. 1.
 
 2.
 
