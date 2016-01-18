@@ -14,9 +14,9 @@
 
 (5) Fremdsprachlehrer der Verwendungsgruppe L3, die sich am 1. Jänner 1991 im Dienststand befunden haben, erfüllen die Ernennungserfordernisse für die Verwendungsgruppe L2b1, wenn sie eine Zusatzprüfung für Fremdsprachlehrer ablegen.
 
-(6) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs. 7 bis 11.
+(6) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs. 7 bis 11c.
 
-(7) Personen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, erfüllen die entsprechenden besonderen Ernennungserfordernisse für eine Verwendung, die diesem Beruf im Wesentlichen entspricht, wenn
+(7) Landeslehrpersonen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, erfüllen die entsprechenden besonderen Ernennungserfordernisse für eine Verwendung, die diesem Beruf im Wesentlichen entspricht, wenn
 
 - 1. diese Entsprechung gemäß Abs. 9 festgestellt worden ist und
 
@@ -32,15 +32,39 @@
 
 - 3. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 9 des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/2002 S. 6 (BGBl. III Nr. 133/2002).
 
-(9) Die landesgesetzlich hiezu berufene Behörde hat auf Antrag eines Bewerbers gemäß Abs. 6 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
+(9) Die landesgesetzlich hiezu berufene Behörde hat auf einen Antrag im Einzelfall zu entscheiden,
 
 - 1. ob ein im Abs. 7 genannter Beruf im öffentlichen Dienst des Herkunftslandes der angestrebten Verwendung im Wesentlichen entspricht und
 
 - 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung Ausgleichsmaßnahmen gemäß Art. 14 der Richtlinie 2005/36/EG festzulegen. Ausgleichsmaßnahmen sind ein Anpassungslehrgang gemäß Art. 3 Abs. 1 Buchstabe g in Verbindung mit Art. 14 der Richtlinie 2005/36/EG oder eine Eignungsprüfung gemäß Art. 3 Abs. 1 Buchstabe h in Verbindung mit Art. 14 der Richtlinie 2005/36/EG.
 
-(10) Bei der Entscheidung nach Abs. 9 Z 2 ist auf den Grundsatz der Verhältnismäßigkeit zu achten. Insbesondere ist zunächst zu prüfen, ob die vom Antragsteller im Rahmen seiner Berufspraxis in einem Mitgliedstaat oder einem Drittstaat erworbenen Kenntnisse die wesentlichen Unterschiede, aufgrund deren die Festlegung von Ausgleichsmaßnahmen notwendig wäre, ganz oder teilweise ausgleichen. Wird eine Ausgleichsmaßnahme verlangt, hat der Antragsteller, ausgenommen in den Fällen des Art. 14 Abs. 3 der Richtlinie 2005/36/EG, die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung. Bei Antragstellern, deren Berufsqualifikationen die Kriterien der auf Grundlage gemeinsamer Plattformen gemäß Art. 15 der Richtlinie 2005/36/EG standardisierten Ausgleichsmaßnahmen erfüllen, entfallen Ausgleichsmaßnahmen nach Art. 14 der Richtlinie 2005/36/EG.
+(10) Bei der Entscheidung nach Abs. 9 Z 2 ist auf den Grundsatz der Verhältnismäßigkeit zu achten. Insbesondere ist zunächst zu prüfen, ob die vom Antragsteller im Rahmen seiner Berufspraxis oder durch lebensbegleitendes Lernen in einem Mitgliedstaat oder einem Drittstaat erworbenen Kenntnisse, Fähigkeiten und Kompetenzen, die hierfür von einer einschlägigen Stelle formell als gültig anerkannt wurden, die wesentlichen Unterschiede, aufgrund deren die Festlegung von Ausgleichsmaßnahmen notwendig wäre, ganz oder teilweise ausgleichen. Wird eine Ausgleichsmaßnahme verlangt, hat der Antragsteller, ausgenommen in den Fällen des Art. 14 Abs. 3 der Richtlinie 2005/36/EG, die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung.
 
-(11) Auf das Verfahren gemäß Abs. 9 und 10 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Dem Antragsteller ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Bewerbers zu erlassen.
+(11) Auf das Verfahren gemäß Abs. 9 und 10 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Der oder dem Antragstellenden ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen der oder des Antragstellenden zu erlassen.
+
+(11a)
+
+- 1. Die landesgesetzlich hierzu berufene Behörde hat auf Antrag eine erfolgreich absolvierte Ausbildung für einen partiellen Zugang zu einem nach diesem Bundesgesetz geregelten Beruf anzuerkennen, wenn
+
+  - a) die oder der Antragstellende in einem Mitgliedstaat der EU, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft sämtliche fachliche Voraussetzungen zur Ausübung der Lehrtätigkeit erfüllt,
+
+  - b) die Unterschiede zwischen der betreffenden Lehrtätigkeit im Herkunftsland und dem nach diesem Bundesgesetz geregelten Lehrberuf so groß sind, dass die Anerkennung der Ausbildung einen Anpassungslehrgang bzw. eine Ergänzungsprüfung in einem Umfang erfordern würde, der der nach diesem Gesetz vorgesehenen Ausbildung vollständig entspräche und
+
+  - c) sich die betreffende Lehrtätigkeit im Herkunftsland nach objektiven Kriterien von dem nach diesem Bundesgesetz geregelten Lehrberuf trennen lässt.
+
+- 2. Die Anerkennung einer Ausbildung ist ungeachtet des Vorliegens der Voraussetzungen nach Abs. 1 zu verweigern, wenn dies durch zwingende Gründe des Allgemeininteresses gerechtfertigt und zur Zielerreichung geeignet sowie verhältnismäßig ist.
+
+- 3. Für Anträge nach Z 1 gelten die Abs. 7 bis 11 sinngemäß mit der Maßgabe, dass die betreffende Lehrtätigkeit sowie die hierfür erforderlichen fachlichen Voraussetzungen im Antrag genau zu bezeichnen sind.
+
+(11b) Wenn sich Zweifel an der Sprachkompetenz der oder des Antragstellenden ergeben, im Übrigen jedoch die Anerkennungsvoraussetzungen gemäß den Abs. 7 bis 10 erfüllt sind, ist eine Überprüfung der Sprachkenntnisse anzuordnen. Über das Ergebnis der Sprachüberprüfung ist im Bescheid nach Abs. 9 gesondert abzusprechen.
+
+(11c)
+
+- 1. Die landesgesetzlich hierzu berufene Behörde hat zum Zwecke der Erleichterung der Anwendung der Richtlinie 2005/36/EG im Rahmen der ihr nach diesem Gesetz zukommenden Zuständigkeiten mit den zuständigen Behörden der anderen Mitgliedstaaten der EU, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten und diesen Behörden Amtshilfe zu leisten.
+
+- 2. Die Verwaltungszusammenarbeit nach Z 1 umfasst insbesondere den gegenseitigen Austausch von Informationen nach Art. 56 Abs. 2 der Richtlinie 2005/36/EG. Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen.
+
+- 3. Die landesgesetzlich hierzu berufene Behörde hat im Rahmen des Informationsaustausches nach Z 2 das Binnenmarkt-Informationssystem (IMI) zu nutzen, die von den Behörden anderer Mitgliedstaaten der EU, anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft übermittelten Informationen zu prüfen und diese über die auf Grund der übermittelten Informationen allenfalls gezogenen Konsequenzen zu unterrichten.
 
 (12) Werklehrer, die vor dem 1. Oktober 2007 ein Lehramtsstudium für das Lehramt für Hauptschulen für Werklehrer begonnen haben und dieses Studium nach dem Hochschulgesetz 2005 abgeschlossen haben, erfüllen bei einer Verwendung an einer Neuen Mittelschule sowie an einer Hauptschule die besonderen Ernennungserfordernisse für die Verwendungsgruppe L 2a 2, bei einer Verwendung an einer Volksschule, Sonderschule oder Polytechnischen Schule die besonderen Ernennungserfordernisse für die Verwendungsgruppe L 2a 1. Für diese an einer allgemein bildenden Pflichtschule verwendeten Lehrer gilt für die Unterrichtsverpflichtung § 43 Abs. 1 vorletzter Satz.
 
