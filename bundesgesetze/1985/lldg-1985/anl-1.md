@@ -12,9 +12,9 @@
 
 (4) Religionslehrer haben die kirchlich (religionsgesellschaftlich) erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen (religionsgesellschaftlichen) Vorschriften nachzuweisen. Eine Nachsicht von diesem Erfordernis ist ausgeschlossen.
 
-(5) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs. 6 bis 10.
+(5) Für Inländer und für sonstige Personen mit der Staatsangehörigkeit eines Landes, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie Inländern, gelten hinsichtlich der besonderen Ernennungserfordernisse ergänzend die Abs. 6 bis 13.
 
-(6) Personen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, erfüllen die entsprechenden besonderen Ernennungserfordernisse für eine Verwendung, die diesem Beruf im wesentlichen entspricht, wenn
+(6) Lehrpersonen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, erfüllen die entsprechenden besonderen Ernennungserfordernisse für eine Verwendung, die diesem Beruf im wesentlichen entspricht, wenn
 
 - 1. diese Entsprechung gemäß Abs. 8 festgestellt worden ist und
 
@@ -30,17 +30,41 @@
 
 - 3. Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise gemäß Art. 9 des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/2002, S. 6 (BGBl. III Nr. 133/2002).
 
-(8) Die Dienstbehörde hat auf Antrag eines Bewerbers gemäß Abs. 5 um eine Inländern nicht vorbehaltene Verwendung im Einzelfall zu entscheiden,
+(8) Die Dienstbehörde hat auf einen Antrag im Einzelfall zu entscheiden,
 
 - 1. ob ein im Abs. 6 genannter Beruf im öffentlichen Dienst des Herkunftslandes der angestrebten Verwendung im Wesentlichen entspricht und
 
 - 2. ob, in welcher Weise und in welchem Umfang es die Bedachtnahme auf die Erfordernisse der Verwendung verlangt, für die Anerkennung Ausgleichsmaßnahmen gemäß Art. 14 der Richtlinie 2005/36/EG festzulegen. Ausgleichsmaßnahmen sind ein Anpassungslehrgang gemäß Art. 3 Abs. 1 Buchstabe g in Verbindung mit Art. 14 der Richtlinie 2005/36/EG oder eine Eignungsprüfung gemäß Art. 3 Abs. 1 Buchstabe h in Verbindung mit Art. 14 der Richtlinie 2005/36/EG.
 
-(9) Bei der Entscheidung nach Abs. 8 Z 2 ist auf den Grundsatz der Verhältnismäßigkeit zu achten. Insbesondere ist zunächst zu prüfen, ob die vom Antragsteller im Rahmen seiner Berufspraxis in einem Mitgliedstaat oder einem Drittstaat erworbenen Kenntnisse die wesentlichen Unterschiede, aufgrund deren die Festlegung von Ausgleichsmaßnahmen notwendig wäre, ganz oder teilweise ausgleichen. Wird eine Ausgleichsmaßnahme verlangt, hat der Antragsteller, ausgenommen in den Fällen des Art. 14 Abs. 3 der Richtlinie 2005/36/EG, die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung. Bei Antragstellern, deren Berufsqualifikationen die Kriterien der auf Grundlage gemeinsamer Plattformen gemäß Art. 15 der Richtlinie 2005/36/EG standardisierten Ausgleichsmaßnahmen erfüllen, entfallen Ausgleichsmaßnahmen nach Art. 14 der Richtlinie 2005/36/EG.
+(9) Bei der Entscheidung nach Abs. 8 Z 2 ist auf den Grundsatz der Verhältnismäßigkeit zu achten. Insbesondere ist zunächst zu prüfen, ob die vom Antragsteller im Rahmen seiner Berufspraxis oder durch lebensbegleitendes Lernen in einem Mitgliedstaat oder einem Drittstaat erworbenen Kenntnisse, Fähigkeiten und Kompetenzen, die hierfür von einer einschlägigen Stelle formell als gültig anerkannt wurden die wesentlichen Unterschiede, aufgrund deren die Festlegung von Ausgleichsmaßnahmen notwendig wäre, ganz oder teilweise ausgleichen. Wird eine Ausgleichsmaßnahme verlangt, hat der Antragsteller, ausgenommen in den Fällen des Art. 14 Abs. 3 der Richtlinie 2005/36/EG, die Wahl zwischen dem Anpassungslehrgang und der Eignungsprüfung.
 
-(10) Auf das Verfahren gemäß Abs. 8 und 9 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Dem Antragsteller ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen des Bewerbers zu erlassen.
+(10) Auf das Verfahren gemäß Abs. 8 und 9 ist das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, anzuwenden. Der oder dem Antragstellenden ist binnen eines Monats der Empfang der Unterlagen zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Der Bescheid ist abweichend von § 73 Abs. 1 AVG spätestens vier Monate nach Vorliegen der vollständigen Unterlagen der oder des Antragstellenden zu erlassen.
 
-### Artikel II
+(11)
+
+- 1. Die landesgesetzlich hierzu berufene Behörde hat auf Antrag eine erfolgreich absolvierte Ausbildung für einen partiellen Zugang zu einem nach diesem Bundesgesetz geregelten Beruf anzuerkennen, wenn
+
+  - a) die oder der Antragstellende in einem Mitgliedstaat der EU, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweizerischen Eidgenossenschaft sämtliche fachliche Voraussetzungen zur Ausübung der Lehrtätigkeit erfüllt,
+
+  - b) die Unterschiede zwischen der betreffenden Lehrtätigkeit im Herkunftsland und dem nach diesem Bundesgesetz geregelten Lehrberuf so groß sind, dass die Anerkennung der Ausbildung einen Anpassungslehrgang bzw. eine Ergänzungsprüfung in einem Umfang erfordern würde, der der nach diesem Gesetz vorgesehenen Ausbildung vollständig entspräche und
+
+  - c) sich die betreffende Lehrtätigkeit im Herkunftsland nach objektiven Kriterien von dem nach diesem Bundesgesetz geregelten Lehrberuf trennen lässt.
+
+- 2. Die Anerkennung einer Ausbildung ist ungeachtet des Vorliegens der Voraussetzungen nach Abs. 1 zu verweigern, wenn dies durch zwingende Gründe des Allgemeininteresses gerechtfertigt und zur Zielerreichung geeignet sowie verhältnismäßig ist.
+
+- 3. Für Anträge nach Z 1 gelten die Abs. 6 bis 10 sinngemäß mit der Maßgabe, dass die betreffende Lehrtätigkeit sowie die hierfür erforderlichen fachlichen Voraussetzungen im Antrag genau zu bezeichnen sind.
+
+(12) Wenn sich Zweifel an der Sprachkompetenz der oder des Antragstellenden ergeben, im Übrigen jedoch die Anerkennungsvoraussetzungen gemäß den Abs. 6 bis 10 erfüllt sind, ist eine Überprüfung der Sprachkenntnisse anzuordnen. Über das Ergebnis der Sprachüberprüfung ist im Bescheid nach Abs. 8 gesondert abzusprechen.
+
+(13)
+
+- 1. Die landesgesetzlich hierzu berufene Behörde hat zum Zwecke der Erleichterung der Anwendung der Richtlinie 2005/36/EG im Rahmen der ihr nach diesem Gesetz zukommenden Zuständigkeiten mit den zuständigen Behörden der anderen Mitgliedstaaten der EU, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten und diesen Behörden Amtshilfe zu leisten.
+
+- 2. Die Verwaltungszusammenarbeit nach Z 1 umfasst insbesondere den gegenseitigen Austausch von Informationen nach Art. 56 Abs. 2 der Richtlinie 2005/36/EG. Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen.
+
+- 3. Die landesgesetzlich hierzu berufene Behörde hat im Rahmen des Informationsaustausches nach Z 2 das Binnen-Informationssystem (IMI) zu nutzen, die von den Behörden anderer Mitgliedstaaten der EU, anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft übermittelten Informationen zu prüfen und diese über die auf Grund der übermittelten Informationen allenfalls gezogenen Konsequenzen zu unterrichten.
+
+## Artikel II
 
 | 1. VERWENDUNGSGRUPPE L 1 |
 
