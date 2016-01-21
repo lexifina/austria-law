@@ -1,8 +1,8 @@
 ### Anhang XVI
 
-### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
+## Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Aufzügen
 
-### (Stand: 12. Dezember 2014)
+### (Stand: 11. Dezember 2015)
 
 ### Vorbemerkung
 
@@ -20,25 +20,17 @@ http://ec.europa.eu/enterprise/sectors/mechanical/documents/standardization/lift
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 1: Elektrisch betriebene Personen- und Lastenaufzüge
 
-Safety rules for the construction and installation of lifts – Part 1: Electric lifts
-
-Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 1: Ascenseurs électriques
-
 (harmonisiert 2010/C 52/04 – 2010-03-02, Harmonisierung aufgehoben 2017-08-31)
 
-Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 im Hinblick auf Notrufsysteme; die Norm EN 81-1 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
+Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 im Hinblick auf Notrufsysteme; die Norm EN 81-1 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
 
 ### EN 81-2:1998-08 + AC1:1999-09 + A1:2005-11 + A2:2004-10 + A3:2009-12 (= ÖNORM EN 81-2:2010-08-15)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Teil 2: Hydraulisch betriebene Personen- und Lastenaufzüge
 
-Safety rules for the construction and installation of lifts – Part 2: Hydraulic lifts
+(harmonisiert 2010/C 52/04 – 2010-03-02, Harmonisierung aufgehoben 2017-08-31)
 
-Règles de sécurité pour la construction et l’installation des ascenseurs – Partie 2: Ascenseurs hydrauliques
-
-(harmonisiert 2006/C 180/05 – 2006-08-02 bzw. 2005/C 192/04 – 2005-08-06 bzw. 2010-03-02, Harmonisierung aufgehoben 2017-08-31)
-
-Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert. Der ursprünglich auf den 30. Juni 2011 festgesetzte Termin, ab dem die Anwendung der ersetzten Norm keine Konformitätsvermutung mehr begründet, wurde um sechs Monate verschoben.
+Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-2 im Hinblick auf Notrufsysteme; die Norm EN 81-2 wird deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
 
 ### EN 81-20:2014-08 (= ÖNORM EN 81-20:2015-01-01)
 
@@ -62,10 +54,6 @@ Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüg
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Aufzüge für den Personen- und Gütertransport – Teil 28: Fern-Notruf für Personen- und Lastenaufzüge
 
-Safety rules for the construction and installation of lifts – Lifts for the transport of persons and goods – Part 28: Remote alarm on passenger and goods passenger lifts
-
-Règles de sécurité pour la construction et l’installation des élévateurs – Elévateurs pour le transport de personnes et d’objets – Partie 28: Téléalarme pour ascenseurs et ascenseurs de charge
-
 (harmonisiert 2004/C 36/02 – 2004-02-10)
 
 Anmerkung: Die EN 81-28:2003 ersetzt teilweise den Abschnitt 14.2.3 von EN 81-1 und von EN 81-2 im Hinblick auf Notrufsysteme; die Normen EN 81-1 und EN 81-2 werden deshalb im Zuge der nächsten Überarbeitung entsprechend geändert.
@@ -80,49 +68,35 @@ Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Prüfun
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Überprüfung und Prüfverfahren – Teil 58: Prüfung der Feuerwiderstandsfähigkeit von Fahrschachttüren
 
-Safety rules for the construction and installation of lifts – Examinations and tests – Part 58: Landing doors fire resistant test
-
-Règles de sécurité pour la construction et l’installation des élévateurs – Examen et essais – Partie 58: Essais de résistance au feu des portes palières
-
 (harmonisiert 2004/C 36/02 – 2004-02-10)
 
 ### EN 81-70:2003-05 + A1:2004-12 (= ÖNORM EN 81-70:2005-05-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 70: Zugänglichkeit von Aufzügen für Personen einschließlich Personen mit Behinderungen
 
-Safety rules for the construction and installations of lifts – Particular applications for passenger and good passenger lifts – Part 70: Accessibility to lifts for persons including persons with disability
-
-Règles de sécurité pour la construction et l’installation des élévateurs – Applications particulères pour les ascenseurs et ascenseurs de charge – Partie 70: Accessibilité aux ascenseurs pour tous les usagers y compris les personnes avec handicap
-
-(harmonisiert 2005/C 192/04 – 2005-08-06 bzw. 2005/C 192/04 – 2005-08-06)
+(harmonisiert 2005/C 192/04 – 2005-08-06)
 
 ### EN 81-71:2005-04 + A1:2006-12 (= ÖNORM EN 81-71:2007-03-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 71: Schutzmaßnahmen gegen mutwillige Zerstörung
 
-Safety rules for the construction and installation of lifts – Particular applications for passenger and goods passenger lifts – Part 71: Vandal resistant lifts
-
-Règles de sécurité pour la construction et l’installation des ascenseurs – Applications particulières pour les ascenseurs et les ascenseurs de charge – Partie 71: Ascenseurs résistant aux actes de vandalisme
-
-(harmonisiert 2007/C 239/03 – 2007-10-11 (Stammfassung und A1))
+(harmonisiert 2007/C 239/03 – 2007-10-11)
 
 ### EN 81-72:2003-07 (= ÖNORM EN 81-72:2003-11-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 72: Feuerwehraufzüge
 
-Safety rules for the construction and installation of lifts – Particular applications for passenger and goods passenger lifts – Part 72: Firefighters lifts
+(harmonisiert 2004/C 36/02 – 2004-02-10, Harmonisierung aufgehoben 2017-08-31)
 
-Règles de sécurité pour la construction et l’installation des élévateurs – Applications particulères pour les ascenseurs et ascenseurs de charge – Partie 72: Ascenseurs pompiers
+### EN 81-72:2015-04 (= ÖNORM EN 81-72:2015-06-01)
 
-(harmonisiert 2004/C 36/02 – 2004-02-10)
+Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 72: Feuerwehraufzüge
+
+(harmonisiert 2015/C 412/02 – 2015-12-11)
 
 ### EN 81-73:2005-05 (= ÖNORM EN 81-73:2005-08-01)
 
 Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen – Besondere Anwendungen für Personen- und Lastenaufzüge – Teil 73: Verhalten von Aufzügen im Brandfall
-
-Safety rules for the construction and installation of lifts – Particular applications for passenger and goods passenger lifts – Part 73: Behaviour of lifts in the event of fire
-
-Règles de sécurité pour la construction et l’installation des élévateurs – Applications particulères pour les ascenseurs et ascenseurs de charge – Partie 73: Fonctionnement des ascenseurs en cas d’incendie
 
 (harmonisiert 2006/C 180/05 – 2006-08-02)
 
@@ -142,38 +116,22 @@ Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahr
 
 Drahtseile aus Stahldraht – Sicherheit – Teil 3: Informationen für Gebrauch und Instandhaltung
 
-Steel wire ropes – Safety – Part 3: Information for use and maintenance
-
-Câbles en acier – Sécurité – Partie 3: Informations pour l’utilisation et la maintenance
-
 (harmonisiert 2008/C 273/09 – 2008-10-28)
 
 ### EN 12385-5:2002-10 + AC:2005-10 (= ÖNORM EN 12385-5:2008-02-01)
 
 Drahtseile aus Stahldraht – Sicherheit – Teil 5: Litzenseile für Aufzüge (konsolidierte Fassung)
 
-Steel wire ropes – Safety – Part 5: Stranded ropes for lifts (consolidated version)
-
-Câbles en acier – Sécurité – Partie 5: Câbles à torons pour ascenseurs (version consolidée)
-
-(harmonisiert 2005/C 192/04 – 2005-08-06 bzw. 2005-10-19 (AC:2005-10))
+(harmonisiert 2005/C 192/04 – 2005-10-19)
 
 ### EN 13015:2001-09 + A1:2008-07 (= ÖNORM EN 13015:2009-01-01)
 
 Instandhaltung von Aufzügen und Fahrtreppen – Regeln für Instandhaltungsanweisungen
-
-Maintenance for lifts and escalators – Rules for maintenance instructions
-
-Maintenance pour les ascenseurs et les escaliers mécaniques – Règles pour les instructions de maintenance
 
 (harmonisiert 2004/C 36/02 – 2004-02-10 bzw. 2008/C 273/09 – 2008-10-28)
 
 ### EN 13411-7:2006-06 + A1:2008-10 (= ÖNORM EN 13411-7:2009-03-01)
 
 Endverbindungen für Drahtseile aus Stahldraht – Sicherheit – Teil 7: Symmetrische Seilschlösser
-
-Terminations for steel wire ropes – Safety – Part 7: Symmetric wedge socket
-
-Terminaisons pour câbles en acier – Sécurité – Partie 7: Boîte à coin symétrique
 
 (harmonisiert 2009/C 214/02 – 2009-09-08)
