@@ -1,6 +1,6 @@
 ### Anlage
 
-Die maßgeblichen grundlegenden Anforderungen des Anhanges I der Messgeräteverordnung, BGBl. II Nr. 274/2006, und die dort in der Anlage II angeführten Konformitätsbewertungsverfahren sowie die spezifischen Anforderungen dieser Anlage gelten für die nachstehend definierten Ausschankmaße. Die Anforderung hinsichtlich der Beifügung einer Kopie der Konformitätserklärung kann jedoch in der Weise ausgelegt werden, dass sie nicht für jedes Einzelgerät gilt, sondern für ein Los oder eine Sendung. Die Anforderung, wonach das Gerät Angaben zu seiner Genauigkeit aufweisen muss, gilt ebenfalls nicht.
+Die maßgeblichen grundlegenden Anforderungen des Anhanges I der Messgeräteverordnung, BGBl. II Nr. 31/2016, und die dort in der Anlage II angeführten Konformitätsbewertungsverfahren sowie die spezifischen Anforderungen dieser Anlage gelten für die nachstehend definierten Ausschankmaße. Die Anforderung hinsichtlich der Beifügung einer Kopie der Konformitätserklärung kann jedoch in der Weise ausgelegt werden, dass sie nicht für jedes Einzelgerät gilt, sondern für ein Los oder eine Sendung. Die Anforderung, wonach das Gerät Angaben zu seiner Genauigkeit aufweisen muss, gilt ebenfalls nicht.
 
 BEGRIFFSBESTIMMUNGEN
 
@@ -30,47 +30,31 @@ SPEZIFISCHE ANFORDERUNGEN
 
 1.1. Temperatur: Die Referenztemperatur für die Messung des Fassungsvermögens beträgt 20°C.
 
-1.2. Lage für korrekte Anzeige: Freistehend auf ebener Fläche.
+1.2. Lage für korrekte Anzeige: Freistehend auf waagrechter Fläche.
 
 2. Fehlergrenzen
 
-__________________________________________________
+| Strichmaß | Randmaß |
 
-Strichmaß Randmaß
+| Füllmaß |
 
-__________________________________________________
+| 100 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png 2 ml | -0 |
 
-Füllmaß
+| +4 ml |
 
-__________________________________________________
+| ≥100 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png 3% | -0 |
 
-100 ml +-2 ml -0
+| +6% |
 
-+4 ml
+| Ausschankmaß |
 
-__________________________________________________
+| 200 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png 5% | -0 |
 
-≥100 ml +-3% -0
+| +10% |
 
-+6%
+| ≥200 ml | /Dokumente/Bundesnormen/NOR40179561/image001.png (5 ml + 2,5 %) | -0 |
 
-__________________________________________________
-
-Ausschankmaß
-
-__________________________________________________
-
-200 ml +-5% -0
-
-+10%
-
-__________________________________________________
-
-≥200 ml +-5 ml + 2,5% -0
-
-+10 ml + 5%
-
-__________________________________________________
+| +10 ml + 5% |
 
 Tabelle 1
 
