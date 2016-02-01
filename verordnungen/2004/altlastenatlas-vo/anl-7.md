@@ -201,3 +201,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+
+| ALTLAST T17: Pochergraben Schwaz |
+
+| Bezirk: | Schwaz |
+
+| Gemeinde: | Schwaz, Buch in Tirol |
+
+| Katastralgemeinde: | Schwaz (87007) |
+
+| Grundstücksnummern: Kastastralgemeinde: Grundstücksnummern: | 1030/1, 1030/3, 1030/5, 1031, 1033/8, 1033/9, 1043, 1044, 1047, 1048, 1053, 1055/1, 1055/2, 1055/3, 1055/5, 1055/6, 1055/7, 1055/8, 1055/9, 1055/10, 1055/11, 1055/12, 1055/13, 1062/1, 1062/7, 1066/1, 1066/2, 1067/1, 1067/2, 1067/3, 1067/4, 1067/5, 1067/6, 1078, 1120, 1122/1, 1122/2, 373/1, 2380, 2381, 2382 Buch (87002) 2, 7/2, 7/4, 14/1, 14/2, 15, 16/1, 16/2, 17, 21/1, 21/2, 71, 72, 79/1, 80/2, 81/2, 82/3, 83/1, 83/2, 1207, 1208/1, 1208/2, 1299, 1305 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.2.2016 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |

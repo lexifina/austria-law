@@ -80,17 +80,15 @@
 
 | ALTLAST W7: SHELL – Pilzgasse |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Floridsdorf Wien, Floridsdorf Donaufeld (1603) 95, 96, 97, 98, 1422/3, 1422/4, 1428/3, 1428/6, 1428/7, 1428/8, 1428/9, 1428/10, 1461/6, 1461/7, 1461/8, 1461/9, 1461/10, 1461/11, 1461/12, 1461/13, 1461/14, 1461/15, 1461/16, 1461/17, 1461/18, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/36, 1461/37, 1500/1, 1500/14, 1500/15, 1542/1, 1595, 1598 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Floridsdorf Wien, Floridsdorf Donaufeld (1603) 105/6, 1320/25, 1331/1, 1331/2, 1333/1, 1346/1, 1346/3, 1404, 1405/1, 1406/5, 1418/3, 1418/4, 1422/3, 1422/4, 1428/3, 1428/6, 1428/7, 1428/8, 1428/9, 1428/10, 1461/7, 1461/8, 1461/9, 1461/10, 1461/11, 1461/12, 1461/13, 1461/14, 1461/15, 1461/16, 1461/18, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/37, 1500/1, 1542/1, 1595, 1596/1, 1596/3, 1598 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 6.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.7.1990 |
-
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 84, 88, 89, 90/1, 90/2, 92, 93, 1428/1, 1428/2, 1428/4, 1428/5 wurden gestrichen, die Grundstücksnummern 1428/9, 1428/10, 1461/19, 1461/20, 1461/21, 1461/26, 1461/27, 1461/32, 1461/33, 1461/36, 1461/37, 1542/1, 1595, 1598 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
 | ALTLAST W8: Siebenhirten |
 
@@ -351,3 +349,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
+
+| ALTLAST W28: Frachtenbahnhof Penzing – Umschlagplatz Kunststoffchemie |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: Katastralgemeinde: Grundstrücksnummer: | Penzing Wien, Penzing Penzing (01210) 555/6 Unterbaumgarten (01214) 279/1 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.2.2016 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |

@@ -958,9 +958,9 @@
 
 | Datum der Altlastausweisung: | 1.11.2006 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
 | ALTLAST N60: Lackfabrik Eisenstädter – Teilbereich Ost |
 

@@ -854,15 +854,15 @@
 
 | Katastralgemeinde: | Krenwald (40114) |
 
-| Grundstücksnummern: | 470/1, 523/5, 604/3, 956, 985/4, 986/7 |
+| Grundstücksnummern: | 470/1, 470/28, 523/5, 604/3, 956, 986/7 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 21.8.2001 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
 | ALTLAST O51: Hausmülldeponie Hollaberergraben |
 
@@ -876,7 +876,7 @@
 
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
-| ALTLAST 052: (Anm.: aufgehoben durch BGBl. II Nr. 73/2006) |
+| (Anm.: ALTLAST 052 aufgehoben durch BGBl. II Nr. 73/2006) |
 
 | ALTLAST O53: Deponie Gusswerkstraße |
 
@@ -1216,15 +1216,15 @@
 
 | Katastralgemeinde: | Gallneukirchen (45624) |
 
-| Grundstücksnummern: | 120/3 |
+| Grundstücksnummern: | 120/3, .312, 1564 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.11.2006 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
 | ALTLAST O74: Klärschlammteiche Regionalkläranlage Asten |
 
