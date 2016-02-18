@@ -1,8 +1,8 @@
 ### Anhang XIV
 
-### Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Maschinen und von Sicherheitsbauteilen für Maschinen
+## Verzeichnis der harmonisierten Europäischen Normen für die Sicherheit von Maschinen und von Sicherheitsbauteilen für Maschinen
 
-### (Stand: 13. März 2015)
+### (Stand: 15. Jänner 2016)
 
 ### Vorbemerkung
 
@@ -64,11 +64,17 @@ Automatische Brenner mit Gebläse für flüssige Brennstoffe
 
 (harmonisiert 2011/C 338/01 – 2011-11-18)
 
+EN 280:2013-07 + A1:2015-08 (= ÖNORM EN 280:2014-01-01)
+
+Fahrbare Hubarbeitsbühnen – Berechnung – Standsicherheit – Bau – Sicherheit – Prüfungen
+
+(harmonisiert 2016/C 014/01– 2016-01-15)
+
 ### EN 280:2013-07 (= ÖNORM EN 280:2014-01-01)
 
 Fahrbare Hubarbeitsbühnen – Berechnung – Standsicherheit – Bau – Sicherheit – Prüfungen
 
-(harmonisiert 2013/C 348/02 – 2013-11-28)
+(harmonisiert 2013/C 348/02 – 2013-11-28, Harmonisierung aufgehoben 2017-02-28)
 
 ### EN 289:2014-06 (= ÖNORM EN 289:2014-08-01)
 
@@ -94,11 +100,11 @@ Kälteanlagen und Wärmepumpen – Sicherheitstechnische und umweltrelevante Anf
 
 (harmonisiert 2012/C 256/01 – 2012-08-24)
 
-### EN 415-1:2000-04 + A1:2009-02 (= ÖNORM EN 415-1:2009-09-15)
+EN 415-1:2014-07 (= ÖNORM EN 415-1:2014-10-01)
 
-Sicherheit von Verpackungsmaschinen – Teil 1: Terminologie und Klassifikation von Bezeichnungen für Verpackungsmaschinen und zugehörige Ausrüstungen
+Sicherheit von Verpackungsmaschinen – Teil 1: Terminologie und Klassifikation von Verpackungsmaschinen und zugehörigen Ausrüstungen
 
-(harmonisiert 2009/C 214/01 – 2009-09-08)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 415-3:1999-12 + A1:2009-10 (= ÖNORM EN 415-3:2010-06-15)
 
@@ -148,17 +154,17 @@ Kunststoff- und Gummimaschinen – Blasformmaschinen – Sicherheitsanforderunge
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 453:2000-03 + A1:2009-12 (= ÖNORM EN 453:2010-10-15)
+EN 453:2014-10 (= ÖNORM EN 453:2015-05-01)
 
 Nahrungsmittelmaschinen – Teigknetmaschinen – Sicherheits- und Hygieneanforderungen
 
-(harmonisiert 2010/C 136/01 – 2010-05-26)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
-### EN 454:2000-03 +A1:2009-12 (= ÖNORM EN 454:2010-11-15)
+EN 454:2014-11 (= ÖNORM EN 454:2015-01-01)
 
 Nahrungsmittelmaschinen – Planetenrühr- und -knetmaschinen – Sicherheits- und Hygieneanforderungen
 
-(harmonisiert 2010/C 136/01 – 2010-05-26)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 474-1:2006-11 + A4:2013-09 + AC 2014-03 (= ÖNORM EN 474-1:2015-01-01)
 
@@ -270,6 +276,12 @@ Regalbediengeräte – Sicherheitsanforderungen
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
+EN 536:2015-08 (= ÖNORM EN 536:2016-01-01)
+
+Straßenbaumaschinen – Mischanlagen für Materialien zum Straßenbau – Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 547-1:1996-12 + A1:2008-09 (= ÖNORM EN 547-1:2009-04-15)
 
 Sicherheit von Maschinen – Körpermaße des Menschen – Teil 1: Grundlagen zur Bestimmung von Abmessungen für Ganzkörper-Zugänge an Maschinenarbeitsplätzen
@@ -294,7 +306,7 @@ Sicherheit von Maschinen – Zweihandschaltungen – Funktionelle Aspekte – Ge
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 609-1:1999-03 + A1:2003-12 + A2:2009-09 (= ÖNORM EN 609-1:2010-06-01)
+### EN 609-1:1999-03 + A2:2009-09 (= ÖNORM EN 609-1:2010-06-01)
 
 Land- und Forstmaschinen – Sicherheit von Holzspaltmaschinen – Teil 1: Keilspaltmaschinen
 
@@ -354,7 +366,7 @@ Sicherheit von Maschinen – Reduzierung des Gesundheitsrisikos durch Gefahrstof
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 676:2003-08 + A1:2008-06 + A2:2008-06 + AC:2008-12 (= ÖNORM EN 676:2008-11-01)
+### EN 676:2003-08 + A2:2008-06 + AC:2008-12 (= ÖNORM EN 676:2008-11-01)
 
 Automatische Brenner mit Gebläse für gasförmige Brennstoffe
 
@@ -366,7 +378,7 @@ Landmaschinen – Stalldungstreuer – Sicherheit
 
 (harmonisiert 2014/C 110/02 – 2014-04-11)
 
-### EN 692:2005-10 + A1:2009-02 (= ÖNORM EN 692:2009-10-01)
+### EN 692:2005-10 + A1:2009-02 (= ÖNORM EN 692:2012-06-01)
 
 Werkzeugmaschinen – Mechanische Pressen – Sicherheit
 
@@ -510,7 +522,7 @@ Sicherheit von Holzbearbeitungsmaschinen – Fräsmaschinen für einseitige Bear
 
 (harmonisiert 2012/C 350/01 – 2012-11-15)
 
-### EN 848-3:2012-10 (= ÖNORM EN 848-3:2012-12-01)
+### EN 848-3:2012-10 (= ÖNORM EN 848-3:2014-12-15)
 
 Sicherheit von Holzbearbeitungsmaschinen – Fräsmaschinen für einseitige Bearbeitung mit drehendem Werkzeug – Teil 3: NC-Bohr- und Fräsmaschinen
 
@@ -672,7 +684,7 @@ Kompressoren und Vakuumpumpen – Sicherheitsanforderungen – Teil 1: Kompresso
 
 (harmonisiert 2011/C 110/01 – 2011-04-08)
 
-### EN 1012-2:1996-04 + A1:2009-09 (= ÖNORM EN 1012-2:2010-03-01)
+### EN 1012-2:1996-04 + A1:2009-09 (= ÖNORM EN 1012-2:2011-11-15)
 
 Kompressoren und Vakuumpumpen – Sicherheitsanforderungen – Teil 2: Vakuumpumpen
 
@@ -918,12 +930,6 @@ Sicherheit von Holzbearbeitungsmaschinen – Zapfenschneid- und Schlitzmaschinen
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 1218-4:2004-07 + A1:2005-11 + AC:2006-12 + A2:2009-06 (= ÖNORM EN 1218-4:2009-11-01)
-
-Sicherheit von Holzbearbeitungsmaschinen – Zapfenschneid- und Schlitzmaschinen – Teil 4: Kantenanleimmaschinen mit Kettenbandvorschub
-
-(harmonisiert 2009/C 214/01 – 2009-09-08)
-
 ### EN 1218-5:2004-07 + A1:2009-09 (= ÖNORM EN 1218-5:2010-01-15)
 
 Sicherheit von Holzbearbeitungsmaschinen – Zapfenschneid – und Schlitzmaschinen – Teil 5: Einseitige Profiliermaschinen mit festem Tisch und Vorschubrollen oder mit Kettenbandvorschub
@@ -966,17 +972,29 @@ Ladebrücken
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
+EN 1417:2014-12 (= ÖNORM EN 1417:2015-02-15)
+
+Kunststoff- und Gummimaschinen – Walzwerke – Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 1417:1996-09 + A1:2008-08 + AC:2009-05 (= ÖNORM EN 1417:2009-11-01)
 
 Kunststoff- und Gummimaschinen – Walzwerke – Sicherheitsanforderungen
 
-(harmonisiert 2009/C 214/01 – 2009-09-08)
+(harmonisiert 2009/C 214/01 – 2009-09-08, Harmonisierung aufgehoben 2016-12-31)
 
 ### EN 1459:1998-12 + A3:2012-02 (= ÖNORM EN 1459:2014-05-01)
 
 Sicherheit von Flurförderzeugen – Kraftbetriebene Stapler mit veränderlicher Reichweite
 
 (harmonisiert 2012/C87/01 – 2012-03-23)
+
+EN 1459-2:2015-09 (= ÖNORM EN 1459-2:JJJJ-MM-TT)
+
+Geländegängige Stapler – Sicherheitstechnische Anforderungen und Verifizierung – Teil 2: Schwenkbare Stapler mit veränderlicher Reichweite
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 1492-1:2000-07 + A1:2008-11 (= ÖNORM EN 1492-1:2009-05-01)
 
@@ -1008,7 +1026,7 @@ Fahrbare oder ortsveränderliche Hubgeräte und verwandte Einrichtungen
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 1495:1997-09 + AC:1997-12 + A1:2003-11 + A2:2009-07 + AC:2010-02 (= ÖNORM EN 1495:2010-03-15)
+### EN 1495:1997-09 + A2:2009-07 + AC:2010-02 (= ÖNORM EN 1495:2010-03-15)
 
 Hebebühnen – Mastgeführte Kletterbühnen
 
@@ -1016,11 +1034,11 @@ Hebebühnen – Mastgeführte Kletterbühnen
 
 Hinweis: Diese Veröffentlichung bezieht sich nicht auf den Abschnitt 5.3.2.4 und den Abschnitt 7.1.2.12 letzter Absatz sowie die Tabelle 8 und das Bild 9, die keine Konformitätsvermutung in Bezug auf die Vorschriften der MSV 2010 bzw. der Maschinen-Richtlinie 2006/42/EG begründen.
 
-### EN 1501-1:2011-08 (= ÖNORM EN 1501-1:2011-10-01)
+EN 1501-1:2011-08 + A1:2015-04 (= ÖNORM EN 1501-1:2015-12-01)
 
 Abfallsammelfahrzeuge – Allgemeine Anforderungen und Sicherheitsanforderungen – Teil 1: Hecklader
 
-(harmonisiert 2011/C 338/01 – 2011-11-18)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 1501-2:2005-05 + A1:2009-11 (= ÖNORM EN 1501-2:2010-02-15)
 
@@ -1040,7 +1058,7 @@ Abfallsammelfahrzeuge und die dazugehörigen Schüttungen – Allgemeine Anforde
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 1501-5:2011-08 (= ÖNORM EN 1501-5:2011-10-01)
+### EN 1501-5:2011-08 (= ÖNORM EN 1501-5:2012-10-01)
 
 Abfallsammelfahrzeuge – Allgemeine Anforderungen und Sicherheitsanforderungen – Teil 5: Schüttungen für Abfallsammelwagen
 
@@ -1076,7 +1094,7 @@ Fördergurte – Prüfung der Trommelreibung
 
 (harmonisiert 2012/C 256/01 – 2012-08-24)
 
-### EN 1570:1:2011-10 (= ÖNORM EN 1570-1:2012-04-01)
+### EN 1570-1:2011-10 (= ÖNORM EN 1570-1:2012-04-01)
 
 Sicherheitsanforderungen an Hubtische – Teil 1: Hubtische, die bis zu zwei feste Haltestellen anfahren
 
@@ -1100,11 +1118,17 @@ Nahrungsmittelmaschinen – Stikken-Backöfen – Sicherheits- und Hygieneanford
 
 (harmonisiert 2010/C 136/01 – 2010-05-26
 
+EN 1674:2015-09 (= ÖNORM EN 1674:2015-12-01)
+
+Nahrungsmittelmaschinen – Teigausrollmaschinen – Sicherheits-und Hygieneanforderungen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 1674:2000-09 + A1:2009-12 (= ÖNORM EN 1674:2010-10-01)
 
 Nahrungsmittelmaschinen – Teigausrollmaschinen – Sicherheits-und Hygieneanforderungen
 
-(harmonisiert 2010/C 136/01 – 2010-05-26
+(harmonisiert 2010/C 136/01 – 2010-05-26, Harmonisierung aufgehoben 2016-03-31)
 
 ### EN 1677-1:2000-08 + A1:2008-11 (= ÖNORM EN 1677-1:2009-05-01)
 
@@ -1154,7 +1178,7 @@ Hubkolben-Verbrennungsmotoren – Sicherheit – Teil 1: Dieselmotoren
 
 (harmonisiert 2011/C 210/01 – 2011-07-20)
 
-### EN 1710:2005-11 + A1:2008-04 (= ÖNORM EN 1710:2008-09-01)
+### EN 1710:2005-11 + A1:2008-04 + AC 2010-8 (= ÖNORM EN 1710:2011-01-15)
 
 Geräte und Komponenten für den Einsatz in schlagwettergefährdeten Bereichen von untertägigen Bergwerken
 
@@ -1322,7 +1346,7 @@ Sicherheit von Holzbearbeitungsmaschinen – Kreissägemaschinen – Teil 12: Pe
 
 (harmonisiert 2014/C 110/02 – 2014-04-11)
 
-### EN 1870-13:2007-12 + A2:2012-03 (= ÖNORM EN 1870-13:2012-05-15)
+### EN 1870-13:2007-12 + A2:2012-03 (= ÖNORM EN 1870-13:2013-08-01)
 
 Sicherheit von Holzbearbeitungsmaschinen – Kreissägemaschinen – Teil 13: Horizontale Plattenkreissägemaschinen mit Druckbalken
 
@@ -1474,7 +1498,13 @@ Erdbaumaschinen – Überrollschutzaufbauten – Laborprüfungen und Leistungsan
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN ISO 3691-5:2014-02 (= ÖNORM EN ISO 3691-5:2014-06-15)
+EN ISO 3691-1:2015-07 (= ÖNORM EN ISO 3691-1:2015-12-15)
+
+Sicherheit von Flurförderzeugen – Sicherheitsanforderungen und Verifizierung – Teil 1: Motorkraftbetriebene Flurförderzeuge mit Ausnahme von fahrerlosen Flurförderzeugen, Staplern mit veränderlicher Reichweite und Lastentransportfahrzeugen (ISO 3691-1:2011 einschließlich Cor. 1:2013)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+### EN ISO 3691-5:2014-02 + AC 2014-08 (= ÖNORM EN ISO 3691-5:2014-11-01)
 
 Flurförderzeuge – Sicherheitstechnische Anforderungen und Verifizierung – Teil 5: Mitgängerbetriebene Flurförderzeuge (ISO 3691-5:2009)
 
@@ -1636,6 +1666,12 @@ Erdbaumaschinen – Laborverfahren zur Bewertung der Schwingungen des Maschinenf
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
+EN ISO 7199:2014-08 (= ÖNORM EN ISO 7199:2014-12-01)
+
+Kardiovaskuläre Implantate und künstliche Organe – Blutgasaustauscher (Oxygenatoren) (ISO 7199:2009 + Amd 1:2012)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN ISO 7235:2009-08 (= ÖNORM EN ISO 7235:2010-01-01)
 
 Akustik – Labormessungen an Schalldämpfern in Kanälen – Einfügungsdämpfung, Strömungsgeräusch und Gesamtdruckverlust (ISO 7235:2003)
@@ -1678,43 +1714,43 @@ Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalli
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN ISO 9902-1:2001-03 + A1:2009-03 (= ÖNORM EN ISO 9902-1:2009-11-01)
+EN ISO 9902-1:2001-03 + A1:2009-03 + A2:2014-07 (= ÖNORM EN ISO 9902-1:2014-11-01)
 
 Textilmaschinen – Geräuschmessverfahren – Teil 1: Gemeinsame Anforderungen (ISO 9902-1:2001, einschließlich Amd 1:2009)
 
-(harmonisiert 2009/C 309/02 – 2009-12-18)
+(harmonisiert 2016 /C 014/01 – 2016-01-15)
 
-### EN ISO 9902-2:2001-03 + A2:2014-06 (= ÖNORM EN ISO 9902-2:2014-11-01)
+### EN ISO 9902-2:2001-03 + A1:2009-03 + A2:2014-06 (= ÖNORM EN ISO 9902-2:2014-11-01)
 
 Textilmaschinen – Geräuschmessverfahren – Teil 2: Spinnereivorbereitungs- und Spinnmaschinen (ISO 9902-2:2001 + Amd1:2009 + Amd.2:2014 konsolidierte Fassung)
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN ISO 9902-3:2001-03 + A2:2014-06 (= ÖNORM EN ISO 9902-3:2014-11-01)
+### EN ISO 9902-3:2001-03 + A1:2009-3 + A2:2014-06 (= ÖNORM EN ISO 9902-3:2014-11-01)
 
 Textilmaschinen – Geräuschmessverfahren – Teil 3: Vliesstoffmaschinen (ISO 9902-3:2001+ Amd1:2009 + Amd.2:2014 konsolidierte Fassung)
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN ISO 9902-4:2001-03 + A2:20145-06 (= ÖNORM EN ISO 9902-4:2014-11-01)
+### EN ISO 9902-4:2001-03 + A1:2009-3 + A2:20145-06 (= ÖNORM EN ISO 9902-4:2014-11-01)
 
 Textilmaschinen – Geräuschmessverfahren – Teil 4: Garnverarbeitungs-, Seilereiwaren- und Seilereimaschinen (ISO 9902-4:2001+ Amd1:2009 + Amd.2:2014 konsolidierte Fassung)
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN ISO 9902-5:2001-03 + A2:2014-06 (= ÖNORM EN ISO 9902-5:2014-11-01)
+### EN ISO 9902-5:2001-03 + A1:2009-03 + A2:2014-06 (= ÖNORM EN ISO 9902-5:2014-11-01)
 
 Textilmaschinen – Geräuschmessverfahren – Teil 5: Vorbereitungsmaschinen für die Weberei und Kettenwirkerei (ISO 9902-5:2001+ Amd1:2009 + Amd.2:2014 konsolidierte Fassung)
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN ISO 9902-6:2001-03 + A2:2014-06 (= ÖNORM EN ISO 9902-6:2014-11-01)
+### EN ISO 9902-6:2001-03 + A1:2009-03 + A2:2014-06 (= ÖNORM EN ISO 9902-6:2014-11-01)
 
 Textilmaschinen – Geräuschmessverfahren – Teil 6: Maschinen zur Herstellung textiler Flächengebilde (ISO 9902-6:2001 + Amd1:2009 + Amd.2:2014 konsolidierte Fassung)
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN ISO 9902-7:2001-03 + A2:2014-06 (= ÖNORM EN ISO 9902-7:2014-11-01)
+### EN ISO 9902-7:2001-03 + A1:2009-03 + A2:2014-06 (= ÖNORM EN ISO 9902-7:2014-11-01)
 
 Textilmaschinen – Geräuschmessverfahren – Teil 7: Textilveredlungsmaschinen (ISO 9902-7:2001 + Amd1:2009 + Amd.2:2014 konsolidierte Fassung)
 
@@ -1792,7 +1828,7 @@ Hubkolben-Verbrennungsmotoren – Handkurbel-Starteinrichtung – Teil 2: Verfah
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN ISO 11111-1:2009-07 (= ÖNORM EN ISO 11111-1:2010-01-15)
+### EN ISO 11111-1:2009-07 (= ÖNORM EN ISO 11111-1:2012-10-15)
 
 Textilmaschinen – Sicherheitsanforderungen – Teil 1: Gemeinsame Anforderungen (ISO 11111-1:2009)
 
@@ -1966,7 +2002,7 @@ Akustik – Bestimmung der Schalldämmung von Schallschutzkapseln – Teil 1: Me
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN ISO 11546-2:2009-08 (= ÖNORM EN ISO 11546-2:2010-02-01)
+### EN ISO 11546-2:2009-08 (= ÖNORM EN ISO 11546-2:2010-01-01)
 
 Akustik — Bestimmung der Schalldämmung von Schallschutzkapseln – Teil 2: Messungen im Einsatzfall (zum Zweck der Abnahme und Nachprüfung) (ISO 11546-2:1995)
 
@@ -2092,11 +2128,11 @@ Elektromagnetische Verträglichkeit – Produktfamilien-Norm für Aufzüge, Fahr
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
 
-### EN 12041:2000-09 + A1:2009-08 (= ÖNORM EN 12041:2010-11-01)
+EN 12041:2014-11 (= ÖNORM EN 1241:2015-01-01)
 
 Nahrungsmittelmaschinen – Langwirkmaschinen – Sicherheits- und Hygieneanforderungen
 
-(harmonisiert 2009/C 309/02 – 2009-12-18)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 12042:2014-04 (= ÖNORM EN 12042:2014-06-15)
 
@@ -2104,11 +2140,11 @@ Nahrungsmittelmaschinen – Teigteilmaschinen – Sicherheits- und Hygieneanford
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN 12043:2000-09 + A1:2010-09 (= ÖNORM EN 12043:2011-06-15)
+EN 12043:2014-11 (= ÖNORM EN 1243:2015-01-01)
 
 Nahrungsmittelmaschinen – Zwischengärschrank – Sicherheits- und Hygieneanforderungen
 
-(harmonisiert 2011/C 110/01 – 2011-04-08)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 12044:2005-08 + A1:2009-08 (= ÖNORM EN 12044:2009-12-15)
 
@@ -2128,7 +2164,7 @@ Sicherheit von Kranen – Gesundheits- und Sicherheitsanforderungen – Teil 2: 
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN ISO 12100:2010-11 (= ÖNORM EN ISO 12100:2011-03-15)
+### EN ISO 12100:2010-11 (= ÖNORM EN ISO 12100:2013-10-15)
 
 Sicherheit von Maschinen – Allgemeine Gestaltungsleitsätze – Risikobewertung und Risikominderung (ISO 12100:2010)
 
@@ -2188,7 +2224,7 @@ Sicherheit von Maschinen – Bewertung und Verminderung des Risikos der von Masc
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 12203:2003-08 + AC:2006-07 + A1:2009-08 (= ÖNORM EN 12203:2009-12-15)
+### EN 12203:2003-08 + A1:2009-08 (= ÖNORM EN 12203:2009-12-15)
 
 Maschinen zur Herstellung von Schuhen, Leder- und Kunstlederwaren – Schuh- und Lederpressen – Sicherheitsanforderungen
 
@@ -2206,11 +2242,11 @@ Nahrungsmittelmaschinen – Kreissägemaschinen – Sicherheits- und Hygienebest
 
 (harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 12268:2003-04 + A1:2010-05 (= ÖNORM EN 12268:2011-03-15)
+EN 12268:2014-11 (= ÖNORM EN 12268:2014-12-15)
 
 Nahrungsmittelmaschinen – Bandsägemaschinen – Sicherheits- und Hygieneanforderungen
 
-(harmonisiert 2010/C 284/01 – 2010-10-20)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 12301:2000-07 + A1:2008-09 (= ÖNORM EN 12301:2009-12-01)
 
@@ -2241,12 +2277,6 @@ EN 12312-4:2014-03 (= ÖNORM EN 12312-4:2014-05-15)
 Luftfahrt-Bodengeräte – Besondere Anforderungen – Teil 4: Fluggastbrücken
 
 (harmonisiert 2014/220/01 – 2014-07-11)
-
-### EN 12312-4:2003-05 + A1:2009-04 (= ÖNORM EN 12312-4:2009-06-15)
-
-Luftfahrt-Bodengeräte – Besondere Anforderungen – Teil 4: Fluggastbrücken
-
-(harmonisiert 2009/C 214/01 – 2009-09-08, Harmonisierung aufgehoben 2014-09-30)
 
 ### EN 12312-5:2005-02 + A1:2009-04 (= ÖNORM EN 12312-5:2009-06-15)
 
@@ -2344,17 +2374,11 @@ Bergbaumaschinen unter Tage – Sicherheitsanforderungen an Kettenkratzerförder
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 12331:2003-11 + A1:2005-07 + A2:2010-06 (= ÖNORM EN 12331:2011-01-15)
+### EN 12331:2003-11 + A2:2010-06 (= ÖNORM EN 12331:2011-01-15)
 
 Nahrungsmittelmaschinen – Wölfe – Sicherheits- und Hygieneanforderungen
 
 (harmonisiert 2010/C 284/01 – 2010-10-20)
-
-### EN 12336:2005-05 + A1:2008-10 (= ÖNORM EN 12336:2009-12-01)
-
-Tunnelbohrmaschinen – Schildmaschinen, Pressbohrmaschinen, Schneckenbohrmaschinen, Geräte für die Errichtung der Tunnelauskleidung – Sicherheitstechnische Anforderungen
-
-(harmonisiert 2009/C 214/01 – 2009-09-08)
 
 ### EN 12348:2000-07 + A1:2009-04 (= ÖNORM EN 12348:2010-02-01)
 
@@ -2434,7 +2458,7 @@ Nahrungsmittelmaschinen – Zentrifugen zur Verarbeitung von essbaren Ölen und 
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN 12525:2000-01 + A1:2006-04 + A2:2010-03 (= ÖNORM EN 12525:2010-07-15)
+### EN 12525:2000-01 + A2:2010-03 (= ÖNORM EN 12525:2010-07-15)
 
 Landmaschinen – Frontlader – Sicherheit
 
@@ -2446,11 +2470,11 @@ Maschinen zur Herstellung von Leder- und Kunstlederwaren und Schuhwerk – Gerä
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 12547:1999-01 + A1:2009-03 (= ÖNORM EN 12547:2009-08-01)
+EN 12547:2014-10 (= ÖNORM EN 12547:2014-12-01)
 
 Zentrifugen – Allgemeine Sicherheitsanforderungen
 
-(harmonisiert 2009/C 214/01 – 2009-09-08)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 12549:1999-07 + A1:2008-09 (= ÖNORM EN 12549:2008-12-01)
 
@@ -2470,7 +2494,7 @@ Stromerzeugungsaggregate mit Hubkolben-Verbrennungsmotoren – Sicherheit
 
 (harmonisiert 2011/C 110/01 – 2011-04-08)
 
-### EN 12621:2006-01 + A1:2010-06 (= ÖNORM EN 12621:2010-12-15)
+### EN 12621:2006-01 + A1:2010-06 (= ÖNORM EN 12621:2011-07-01)
 
 Förder- und Umlaufanlagen für Beschichtungsstoffe unter Druck – Sicherheitsanforderungen
 
@@ -2552,6 +2576,8 @@ Maschinen für die Herstellung von Bauprodukten aus Beton und Kalksandsteinmasse
 
 Tore – Einbau und Nutzung
 
+(Warnung: In Bezug auf Absatz 5.1 und Anhang D betrifft diese Veröffentlichung nicht die Fundstelle der Norm EN 12453:2000, bei deren Anwendung nicht von einer Konformität mit den grundlegenden Gesundheits- und Sicherheitsanforderungen 1.1.2, 1.1.6, 1.2.1., 1.3.7, 1.3.8.2, 1.4.1, 1.4.3 und 1.5.14 in Anhang I der Richtlinie 2006/42/EG auszugehen ist)
+
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
 ### EN 12643:2014-02 (= ÖNORM EN 12643:2014-04-01)
@@ -2632,12 +2658,6 @@ Sicherheit von Maschinen – Anforderungen an die Abfassung der Abschnitte über
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
 
-### EN 12851:2005-12 + A1:2010-03 (=ÖNORM EN 12851:2010-10-01)
-
-Nahrungsmittelmaschinen – Großküchen-Vorsatzgeräte – Sicherheits- und Hygieneanforderungen
-
-(harmonisiert 2010/C 136/01 – 2010-05-26)
-
 ### EN 12852:2001-05 + A1:2010-05 (= ÖNORM EN 12852:2011-02-15)
 
 Nahrungsmittelmaschinen – Vertikalkutter und Mixer – Sicherheits- und Hygieneanforderungen
@@ -2674,11 +2694,11 @@ Fördergurte – Brandtechnische Prüfungen – Teil 2: Brandstreckenprüfung
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 12882:2008-10 (= ÖNORM EN 12882:2009-09-15)
+EN 12882:2015-08 (= ÖNORM EN 12882:2015-12-01)
 
 Fördergurte für allgemeine Anwendung – Elektrische und brandtechnische Sicherheitsanforderungen
 
-(harmonisiert 2009/C 214/01 – 2009-09-08)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 12921-1:2005-05 + A1:2010-05 (= ÖNORM EN 12921-1:2011-02-15)
 
@@ -2734,29 +2754,41 @@ Krane – Ladekrane
 
 (harmonisiert 2012/C 256/01 – 2012-08-24)
 
-### EN 13000:2010-01 + A1:2014-05 (= ÖNORM EN 13000:JJJJ-MM-TT)
+### EN 13000:2010-01 + A1:2014-05 (= ÖNORM EN 13000:2016-01-15)
 
 Krane – Fahrzeugkrane
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN 13001-1:2004-12 + AC:2008-11 + A1:2009-04 +AC:2009-12 (= ÖNORM EN 13001-1:2010-03-01)
+EN 13001-1:2015-04 (= ÖNORM EN 13001-1:2015-05-15)
 
 Krane – Konstruktion allgemein – Teil 1: Allgemeine Prinzipien und Anforderungen
 
-(harmonisiert 2010/C 136/01 – 2010-05-26)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
-### EN 13001-2:2011-04 (= ÖNORM EN 13001-2:2012-05-15)
+EN 13001-2:2014-08 (= ÖNORM EN 13001-2:2014-12-15)
 
-Krane – Konstruktion allgemein – Teil 2: Lasteinwirkungen
+Kransicherheit – Konstruktion allgemein – Teil 2: Lasteinwirkungen
 
-(harmonisiert 2011/C 338/01 – 2011-11-18)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 13001-3-1:2012-03 +A1:2013-07 (= ÖNORM EN 13001-3-1:2013-12-15)
 
 Krane – Konstruktion allgemein – Teil 3-1: Grenzzustände und Sicherheitsnachweis von Stahltragwerken
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
+
+EN 13001-3-2:2014-08 (= ÖNORM EN 13001-3-2:2014-12-15)
+
+Krane – Konstruktion allgemein – Teil 3-2: Grenzzustände und Sicherheitsnachweis von Drahtseilen in Seiltrieben
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 13001-3-3:2014-10 (= ÖNORM EN 13001-3-3:2015-01-01)
+
+Krane – Konstruktion allgemein – Teil 3-3: Grenzzustände und Sicherheitsnachweis von Laufrad/Schiene-Kontakten
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 13015:2001-09 + A1:2008-07 (= ÖNORM EN 13015:2009-01-01)
 
@@ -2926,13 +2958,13 @@ Landmaschinen – Zuckerrüben- und Futterrüben-Erntemaschinen – Sicherheit
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN 13155:2003-07 + A1:2005-08 + A2:2009-03 (= ÖNORM EN 13155:2009-06-15)
+### EN 13155:2003-07 + A2:2009-03 (= ÖNORM EN 13155:2009-06-15)
 
 Krane – Sicherheit – Lose Lastaufnahmemittel
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 13157:2004-06 + AC:2008-10 + A1:2009-08 (= ÖNORM EN 13157:2010-01-15)
+### EN 13157:2004-06 + A1:2009-08 (= ÖNORM EN 13157:2010-01-15)
 
 Krane – Sicherheit – Handbetriebene Krane
 
@@ -2950,15 +2982,17 @@ Nahrungsmittelmaschinen – Gemüseschälmaschinen – Sicherheits- und Hygienea
 
 (harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 13218:2002-06 + A1:2008-07 + AC:2008-10 + AC 2010-04 (= ÖNORM EN 13218:2012-08-15)
+### EN 13218:2002-06 + A1:2008-07 + AC 2010-04 (= ÖNORM EN 13218:2012-08-15)
 
 Werkzeugmaschinen – Sicherheit – Ortsfeste Schleifmaschinen
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 13241:2003-07 + A1:2011-04 (= ÖNORM EN 13241:2011-05-15)
+### EN 13241-1:2003-07 + A1:2011-04 (= ÖNORM EN 13241:2011-05-15)
 
 Tore – Produktnorm – Teil 1: Produkte ohne Feuer- und Rauchschutzeigenschaften
+
+(Warnung: In Bezug auf die Absätze 4.2.2, 4.2.6, 4.3.2, 4.3.3, 4.3.4 und 4.3.6 betrifft diese Veröffentlichung nicht den Verweis auf EN 12453:2000, deren Anwendung keine Vermutung der Konformität mit den grundlegenden Gesundheits- und Sicherheitsanforderungen 1.3.7 und 1.4.3 des Anhanges I der Richtlinie 2006/42/EG begründet)
 
 (harmonisiert 2011/C 338/01 – 2011-11-18)
 
@@ -3058,13 +3092,13 @@ Endverbindungen für Drahtseile aus Stahldraht – Sicherheit – Teil 8: Stahlf
 
 (harmonisiert 2011/C 338/01 – 2011-11-18)
 
-### EN 13414-1:2003-08 + A1:2005-06 + A2:2008-10 (= ÖNORM EN 13414-1:2009-01-01)
+### EN 13414-1:2003-08 + A2:2008-10 (= ÖNORM EN 13414-1:2009-01-01)
 
 Anschlagseile aus Stahldrahtseilen – Sicherheit – Teil 1: Anschlagseile für allgemeine Hebezwecke
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 13414-2:2003-09 + A1:2005-09 + A2:2008-10 (= ÖNORM EN 13414-2:2009-01-01)
+### EN 13414-2:2003-09 + A2:2008-10 (= ÖNORM EN 13414-2:2009-01-01)
 
 Anschlagseile aus Stahldrahtseilen – Sicherheit – Teil 2: Vom Hersteller zu liefernde Informationen für Gebrauch und Instandhaltung
 
@@ -3136,11 +3170,17 @@ Krane – Stellteile und Steuerstände
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
+EN 13561:2015-05 (= ÖNORM EN 13561:2015-09-01)
+
+Markisen – Leistungs- und Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 13561:2004-05 + A1:2008-10 (= ÖNORM EN 13561:2009-01-01)
 
 Markisen – Leistungs- und Sicherheitsanforderungen
 
-(harmonisiert 2009/C 214/01 – 2009-09-08)
+(harmonisiert 2009/C 214/01 – 2009-09-08, Harmonisierung aufgehoben 2017-02-28)
 
 ### EN 13570:2005-05 + A1:2010-06 (= ÖNORM EN 13570:2011-02-15)
 
@@ -3148,7 +3188,7 @@ Nahrungsmittelmaschinen – Mischmaschinen – Sicherheits- und Hygieneanforderu
 
 (harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 13586:2004-06 + AC:2007-01 + A1:2008-04 (= ÖNORM EN 13586:2009-05-15)
+### EN 13586:2004-06 + A1:2008-04 (= ÖNORM EN 13586:2009-05-15)
 
 Krane – Zugang
 
@@ -3172,11 +3212,17 @@ Nahrungsmittelmaschinen – Salatschleudern – Sicherheits- und Hygieneanforder
 
 (harmonisiert 2010/C 284/01-2010-10-20)
 
+EN 13659:2015-05 (= ÖNORM EN 13659:2015-07-01)
+
+Abschlüsse außen und Außenjalousien – Leistungs- und Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 13659:2004-06 + A1:2008-10 (= ÖNORM EN 13659:2009-01-01)
 
 Abschlüsse außen – Leistungs- und Sicherheitsanforderungen
 
-(harmonisiert 2009/C 214/01 – 2009-09-08)
+(harmonisiert 2009/C 214/01 – 2009-09-08, Harmonisierung aufgehoben 2017-02-28)
 
 ### EN 13675:2004-06 + A1:2010-04 (= ÖNORM EN 13675:2010-11-01)
 
@@ -3190,7 +3236,7 @@ Gartengeräte – Motorgetriebene Schredder/Zerkleinerer – Sicherheit
 
 (harmonisiert 2011/C 210/01 – 2011-07-20
 
-### EN 13684:2004-06 + A2:2009-07 + A3:2010-12 (= ÖNORM EN 13684:2010-03-01)
+### EN 13684:2004-06 + A3:2010-12 (= ÖNORM EN 13684:2010-03-01)
 
 Gartengeräte – Handgeführte Rasen-Bodenbelüfter und Vertikutierer – Sicherheit
 
@@ -3220,7 +3266,7 @@ Ergonomie der thermischen Umgebung – Bewertungsmethoden für Reaktionen des Me
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 13736:2003-01 + AC:2004-07 + A1:2009-02 (= ÖNORM EN 13736:2009-11-01)
+### EN 13736:2003-01 + A1:2009-02 (= ÖNORM EN 13736:2009-11-01)
 
 Sicherheit von Werkzeugmaschinen – Pneumatische Pressen
 
@@ -3292,17 +3338,23 @@ Bodentrennschleifmaschinen – Sicherheit
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
+EN 13870:2015-09 (= ÖNORM EN 13870:2015-12-01)
+
+Nahrungsmittelmaschinen – Portionsschneidemaschinen – Sicherheits- und Hygieneanforderungen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 13870:2005-02 + A1:2010-06 (= ÖNORM EN 13870:2011-02-15)
 
 Nahrungsmittelmaschinen – Kotelettschneidemaschinen – Sicherheits- und Hygieneanforderungen
 
-(harmonisiert 2010/C 284/01 – 2010-10-20)
+(harmonisiert 2010/C 284/01 – 2010-10-20, Harmonisierung aufgehoben 2016-03-31)
 
-### EN 13871:2005-03 + A1:2010-06 (= ÖNORM EN 13871:2011-02-15)
+EN 13871:2014-11 (= ÖNORM EN 13871:2014-12-15)
 
 Nahrungsmittelmaschinen – Würfelschneidemaschinen – Sicherheits- und Hygieneanforderungen
 
-(harmonisiert 2010/C 284/01 – 2010-10-20)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 13885:2005-06 + A1:2010-06 (= ÖNORM EN 13885:2011-02-01)
 
@@ -3358,7 +3410,7 @@ Sicherheit von Maschinen – Kraftbetriebene Parkeinrichtungen für Kraftfahrzeu
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN 14017:2005-10 + A1:2008-10 + A2:2009-07 (= ÖNORM EN 14017:2009-09-15)
+### EN 14017:2005-10 + A2:2009-07 (= ÖNORM EN 14017:2009-09-15)
 
 Land- und Forstmaschinen – Mineraldüngerstreuer – Sicherheit
 
@@ -3400,25 +3452,25 @@ Sicherheit von Maschinen – Verriegelungseinrichtungen in Verbindung mit trenne
 
 (harmonisiert 2014/C 110/02 – 2014-04-11)
 
-### EN 14122-1:2001-05 + A1:2010-04 (= ÖNORM EN 14122-1:2010-11-15)
+### EN ISO 14122-1:2001-05 + A1:2010-04 (= ÖNORM EN ISO 14122-1:2010-11-15)
 
 Sicherheit von Maschinen – Ortsfeste Zugänge zu maschinellen Anlagen – Teil 1: Wahl eines ortsfesten Zugangs zwischen zwei Ebenen (ISO 14122-1:2001 + Amd 1:2010)
 
 (harmonisiert 2010/C 284/01 –2010-10-20)
 
-### EN 14122-2:2001-05 + A1:2010-04 (= ÖNORM EN 14122-2:2010-11-15)
+### EN ISO 14122-2:2001-05 + A1:2010-04 (= ÖNORM EN ISO 14122-2:2010-11-15)
 
 Sicherheit von Maschinen – Ortsfeste Zugänge zu maschinellen Anlagen – Teil 2: Arbeitsbühnen und Laufstege (ISO 14122-2:2001 + Amd 1:2010)
 
 (harmonisiert 2010/C 284/01 –2010-10-20)
 
-### EN 14122-3:2001-05 + A1:2010-04 (= ÖNORM EN 14122-3:2010-11-15)
+### EN ISO 14122-3:2001-05 + A1:2010-04 (= ÖNORM EN ISO 14122-3:2010-11-15)
 
 Sicherheit von Maschinen – Ortsfeste Zugänge zu maschinellen Anlagen – Teil 3: Treppen, Treppenleitern und Geländer (ISO 14122-3:2001 + Amd 1:2010)
 
 (harmonisiert 2010/C 284/01 –2010-10-20)
 
-### EN 14122-4:2004-12 + A1:2010-04 (= ÖNORM EN 14122-4:2011-01-01)
+### EN ISO 14122-4:2004-12 + A1:2010-04 (= ÖNORM EN ISO 14122-4:2011-01-01)
 
 Sicherheit von Maschinen – Ortsfeste Zugänge zu Maschinen – Teil 4: Ortsfeste Steigleitern (ISO 14122-4:2004 + Amd 1:2010)
 
@@ -3442,7 +3494,7 @@ Hubkolben-Verbrennungsmotoren – Reversierstarteinrichtung – Allgemeine Siche
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN 14439:2006-12 + A1:2009-04 + A2:2009-05 (= ÖNORM EN 14439:2009-12-15)
+### EN 14439:2006-12 + A2:2009-05 (= ÖNORM EN 14439:2009-12-15)
 
 Krane – Sicherheit – Turmdrehkrane
 
@@ -3514,13 +3566,13 @@ Sicherheit von Maschinen – Sicherheitsanforderungen für Anlagen und Einrichtu
 
 (harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 14710-1:2005-02 + A1:2008-07 + A2:2008-12 (= ÖNORM EN 14710-1:2009-03-01)
+### EN 14710-1:2005-02 + A2:2008-12 (= ÖNORM EN 14710-1:2009-03-01)
 
 Feuerlöschpumpen – Feuerlöschkreiselpumpen ohne Entlüftungseinrichtung – Teil 1: Klassifizierung, allgemeine Anforderungen und Sicherheitsanforderungen
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 14710-2:2005-02 + A1:2008-02 + A2:2008-12 (= ÖNORM EN 14710-2:2009-03-01)
+### EN 14710-2:2005-02 + A2:2008-12 (= ÖNORM EN 14710-2:2009-03-01)
 
 Feuerlöschpumpen – Feuerlöschkreiselpumpen ohne Entlüftungseinrichtung – Teil 2: Feststellung der Übereinstimmung mit den allgemeinen Anforderungen und den Sicherheitsanforderungen
 
@@ -3568,7 +3620,7 @@ Nahrungsmittelmaschinen – Maschinen zum Mahlen und Verarbeiten von Mehl und Gr
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 14973:2006-07 + AC:2007-01 + A1:2008-04 (= ÖNORM EN 14973:2009-11-01)
+### EN 14973:2006-07 + A1:2008-04 (= ÖNORM EN 14973:2009-11-01)
 
 Fördergurte für die Verwendung unter Tage – Elektrische und brandtechnische Sicherheitsanforderungen
 
@@ -3610,11 +3662,11 @@ Krane – Anforderungen an Spreader zum Umschlag von Containern
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 15059:2009-03 (= ÖNORM EN 15059:2009-07-01)
+EN 15059:2009-03 + A1:2015-02 (= ÖNORM EN 15059:2015-05-15 )
 
 Pistenpflegegeräte – Sicherheitsanforderungen
 
-(harmonisiert 2009/C 214/01 – 2009-09-08)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 15061:2007-11 +A1:2008-11 (= ÖNORM EN 15061:2009-05-01)
 
@@ -3688,7 +3740,13 @@ Ergonomie – Computer-Manikins und Körperumriss-Schablonen – Teil 1: Allgeme
 
 (harmonisiert 2009/C 214/01 – 2009-09-08)
 
-### EN 15695-1:2009-11 (= ÖNONORM EN 15695-1:2010-03-15)
+EN 15572:2015-08 (= ÖNORM EN 15572:2016-01-15)
+
+Maschinen und Anlagen zur Gewinnung und Bearbeitung von Naturstein – Sicherheit – Anforderungen für Kantenschleifmaschinen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 15695-1:2009-11 (= ÖNONORM EN 15695-1:2010-03-15)
 
 Landwirtschaftliche Traktoren und selbstfahrende Pflanzenschutzgeräte – Schutz der Bedienungsperson (Fahrer) vor gefährlichen Substanzen – Teil 1: Kabinen-Klassifizierung, Anforderungen und Prüfverfahren
 
@@ -3718,17 +3776,17 @@ Bahnanwendungen – Oberbau – Zwei-Wege-Maschinen und zugehörige Ausstattung 
 
 (harmonisiert 2012/C 61/01 – 2012-02-29)
 
-### EN 15774:2010-11 (= ÖNORM EN 15774:2011-09-15)
+### EN 15774:2010-11 (= ÖNORM EN 15774:2011-10-15)
 
 Nahrungsmittelmaschinen – Maschinen zur Herstellung von frischen und gefüllten Teigwaren (Tagliatelle, Cannelloni, Ravioli, Tortellini, Orechiette und Gnocchi) – Sicherheits- und Hygieneanforderungen
 
 (harmonisiert 2011/C 110/01 – 2011-04-08)
 
-### EN 15811:2009-09 + AC 2010-10 (= ÖNORM EN 15811:2011-11-01)
+EN 15811:2014-12 (= ÖNORM EN 15811:2015-03-01)
 
-Landmaschinen – Schutzeinrichtungen für bewegte Teile der Kraftübertragung – Mit Werkzeug zu öffnende Schutzeinrichtung (ISO/TS 28923:2007, modifiziert)
+Landmaschinen – Feststehende trennende Schutzeinrichtungen und trennende Schutzeinrichtungen mit Verriegelung mit oder ohne Verriegelungseinrichtung für bewegliche Teile der Kraftübertragung (ISO/TS 28923:2012, modifiziert)
 
-(harmonisiert 2009/C 309/02 – 2009-12-18)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 15830:2012-05 (= ÖNORM EN 15830:2012-07-15)
 
@@ -3736,7 +3794,7 @@ Geländegängige Flurförderzeuge mit veränderlicher Reichweite – Sichtverhä
 
 (harmonisiert 2012/C 256/01 – 2012-08-24)
 
-### EN 15861:2012-06 (= ÖNORM EN 15861:2012-09-01)
+### EN 15861:2012-06 (= ÖNORM EN 15861:2013-06-15)
 
 Nahrungsmittelmaschinen – Räucheranlagen – Sicherheits- und Hygieneanforderungen
 
@@ -3778,7 +3836,7 @@ Geländegängige Fahrzeuge (ATV – Quads) – Sicherheitstechnische Anforderung
 
 (harmonisiert 2012/C 61/01 – 2012-02-29)
 
-### EN 16005:2012-10 (= ÖNORM EN 16005:2012-12-01)
+### EN 16005:2012-10 + AC:2015-8 (= ÖNORM EN 16005:2016-01-15)
 
 Kraftbetätigte Türen – Nutzungssicherheit – Anforderungen und Prüfverfahren
 
@@ -3802,11 +3860,17 @@ Land- und Forstmaschinen – Pflanzenschutzgeräte zum Ausbringen von Pflanzensc
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
 
-### EN ISO 16119-3:2013-03 (= ÖNORM EN ISO 16119-3:2013-05-15)
+### EN ISO 16119-3:2013-03 (= ÖNORM EN ISO 16119-3:2013-08-15)
 
 Land- und Forstmaschinen – Pflanzenschutzgeräte zum Ausbringen von Pflanzenschutzmitteln und flüssigen Düngemitteln – Umweltschutz – Teil 3: Sprühgeräte für Raumkulturen und vergleichbare Geräte (ISO 16119-3:2013)
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
+
+EN ISO 16119-4:2014-12 (= ÖNORM EN 16119-4:2015-04-01)
+
+Land- und Forstmaschinen – Umweltanforderungen an Pflanzenschutzgeräte – Teil 4: Fest installierte und teilbewegliche Geräte (ISO 16119-4:2014)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 EN 16191:2014-05 (= ÖNORM EN 16191:2014-10-15)
 
@@ -3862,17 +3926,29 @@ Geräte für Bohr- und Gründungsarbeiten – Sicherheit – Teil 7: Auswechselb
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-### EN 16230-1:2013-02 (= ÖNORM EN 16230-1:2013-04-01)
+EN 16230-1:2013-02 + A1:2014-12 (= ÖNORM EN 16230-1:2015-02-15)
 
 Freizeitkarts – Teil 1: Sicherheitstechnische Anforderungen und Prüfverfahren für Karts
 
-(harmonisiert 2013/C 348/02 – 2013-11-28)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN ISO 16230-1:2015-09 (= ÖNORM EN ISO 16230-1:JJJJ-MM-TT)
+
+Landmaschinen und Traktoren – Sicherheit von elektrischen und elektronischen Bauteilen und Systemen mit höherer Spannung – Teil 1: Generelle Anforderungen (ISO 16230-1:2015)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN ISO 16231-1:2013-05 (= ÖNORM EN ISO 16231-1:2013-10-01)
 
 Selbstfahrende Maschinen in der Landwirtschaft – Bewertung der Stabilität – Teil 1: Richtlinien (ISO 16231-1:2013)
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
+
+EN ISO 16231-2:2015-09 (= ÖNORM EN ISO 16231-2:JJJJ-MM-TT)
+
+Selbstfahrende Landmaschinen – Bewertung der Standfestigkeit – Teil 2: Bestimmung der statischen Standfestigkeit und Prüfverfahren (ISO 16231-2:2015)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 16246:2012-11 (= ÖNORM EN 16246:2013-04-15)
 
@@ -3886,11 +3962,11 @@ Maschinen zum Verdichten von Abfällen oder recyclebaren Materialien – Horizon
 
 (harmonisiert 2013/C 99/01 – 2013-04-05)
 
-### EN 16307-1:2013-01 (= ÖNORM EN 16307-1:2013-04-01)
+EN 16307-1:2013-01 + A1:2015-07 (= ÖNORM EN 16307-1:2015-09-15)
 
-Sicherheit von Flurförderzeugen – Sicherheitsanforderungen und Verifizierung – Teil 1: Zusätzliche Anforderungen für Motorkraftbetriebene Flurförderzeuge mit Ausnahme von fahrerlosen Flurförderzeugen, Staplern mit veränderlicher Reichweite und Lasten- und Personentransportfahrzeugen
+Flurförderzeuge – Sicherheitsanforderungen und Verifizierung – Teil 1: Zusätzliche Anforderungen für motorkraftbetriebene Flurförderzeuge mit Ausnahme von fahrerlosen Flurförderzeugen, Staplern mit veränderlicher Reichweite und Lasten- und Personentransportfahrzeugen
 
-(harmonisiert 2013/C 99/01 – 2013-04-05)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 EN 16307-5:2013-03 (= ÖNORM EN 16307-5:2013-07-01)
 
@@ -3910,6 +3986,24 @@ Feuerwehrwesen – Druckmischanlagen (DZA) und Druckluftschaumanlagen (DLS)
 
 (harmonisiert 2014/C 220/01 – 2014-07-11)
 
+EN 16474:2015-04 (= ÖNORM EN 16474:2015-06-01)
+
+Kunststoff- und Gummimaschinen – Reifenvulkanisiermaschinen – Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/1 – 2016-01-15)
+
+EN 16486:2014-07 (= ÖNORM EN 16486:2014-09-01)
+
+Maschinen zum Verdichten von Abfällen oder recyclebaren Materialien – Verdichter – Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/1 – 2016-01-15)
+
+EN 16500:2014-08 (= ÖNORM EN 16500:2014-09-15)
+
+Maschinen zum Verdichten von Abfällen oder recyclebaren Materialien – Vertikale Ballenpressen – Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/1 – 2016-01-15)
+
 EN 16590-1:2014-04 (= ÖNORM EN 16590-1:2014-12-01)
 
 Sicherheit von Land- und Forstmaschinen – Sicherheitsbezogene Teile von Steuerungen – Teil 1: Allegemeine Gestaltungs- und Entwicklungsleitsätze (ISO 25119-1:2010 modifiziert)
@@ -3922,17 +4016,23 @@ Sicherheit von Land- und Forstmaschinen – Sicherheitsbezogene Teile von Steuer
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-EN 16590-3:2014-04 (= ÖNORM EN 16590-3:JJJJ-MM-TT)
+EN 16590-3:2014-04 (= ÖNORM EN 16590-3:2015-05-01)
 
 Sicherheit von Land- und Forstmaschinen – Sicherheitsbezogene Teile von Steuerungen – Teil 3: Serienentwicklung, Hardware, Software (ISO 25119-3:2010 modifiziert)
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
 
-EN 16590-4:2014-04 (= ÖNORM EN 16590-4:JJJJ-MM-TT)
+EN 16590-4:2014-04 (= ÖNORM EN 16590-4:2015-05-01)
 
 Sicherheit von Land- und Forstmaschinen – Sicherheitsbezogene Teile von Steuerungen – Teil 4: Fertigung, Betrieb, Modifikation und unterstützende Prozesse (ISO 25119-4:2010 modifiziert)
 
 (harmonisiert 2015/C 054/01 – 2015-02-13)
+
+EN ISO 18217:2015-08 (= ÖNORM EN ISO 18217:2016-01-01)
+
+Sicherheit von Holzbearbeitungsmaschinen – Kantenanleimmaschinen mit Kettenbandvorschub (ISO 18217:2015)
+
+(harmonisiert 2016/C 014/1 – 2016-01-15)
 
 ### EN ISO 19432:2012-07 (= ÖNORM EN ISO 19432:2012-12-15)
 
@@ -3976,11 +4076,11 @@ Forst- und Gartenmaschinen – Geräuschmessnorm für handgehaltene Maschinen mi
 
 (harmonisiert 2011/C 210/01 – 2011-07-20)
 
-### EN ISO 23125:2010-05 +A1:2012-04 (= ÖNORM EN ISO 23125:2012-08-15)
+EN ISO 23125:2015-01 (= ÖNORM EN ISO 23125:2015-03-15)
 
-Werkzeugmaschinen – Sicherheit- Drehmaschinen (ISO 23125:2010/A1:2012)
+Werkzeugmaschinen – Sicherheit- Drehmaschinen (ISO 23125:2015)
 
-(harmonisiert 2012/C 256/01 – 2012-08-24)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN ISO 28139:2009-09 (= ÖNORM EN ISO 28139:2010-02-01)
 
@@ -3988,7 +4088,7 @@ Land- und Forstmaschinen – Rückentragbare, verbrennungsmotorbetriebene Sprüh
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
-### EN ISO 28881:2013-08 (= ÖNORM EN ISO 28881:2013-12-15)
+### EN ISO 28881:2013-08 + AC 2013-09 (= ÖNORM EN ISO 28881:2013-12-15)
 
 Werkzeugmaschinen – Sicherheit – Funkenerodiermaschinen (ISO 28881:2013)
 
@@ -4018,11 +4118,17 @@ Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Sch
 
 (harmonisiert 2011/C 110/01 – 2011-04-08)
 
+EN ISO 28927-5:2009-12 + A1:2015-09 (= ÖNORM EN ISO 28927-5:2015-12-15)
+
+Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 5: Bohrmaschinen und Schlagbohrmaschinen (ISO 28927-5:2009)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN ISO 28927-5:2009-12 (= ÖNORM EN ISO 28927-5:2010-05-01)
 
 Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Schwingungsemission – Teil 5: Bohrmaschinen und Schlagbohrmaschinen (ISO 28927-5:2009)
 
-(harmonisiert 2010/C 136/01 – 2010-05-26)
+(harmonisiert 2010/C 136/01 – 2010-05-26, Harmonisierung aufgehoben 2016-03-31)
 
 ### EN ISO 28927-6:2009-12 (= ÖNORM EN ISO 28927-6:2010-05-01)
 
@@ -4066,17 +4172,23 @@ Handgehaltene motorbetriebene Maschinen – Messverfahren zur Ermittlung der Sch
 
 (harmonisiert 2013/C 99/01 – 2013-04-05)
 
-### EN 30326-1:1994-05 + A1:2007-09 + A2:2011 (= ÖNORM EN 30326-1:2012-06-15)
+### EN 30326-1:1994-05 + A1:2007-09 + A2:2011-12 (= ÖNORM EN 30326-1:2015-06-15)
 
 Mechanische Schwingungen – Laborverfahren zur Bewertung der Schwingungen von Fahrzeugsitzen – Teil 1: Grundlegende Anforderungen (ISO 10326-1:1992 + Amd. 1:2007 + Amd.2011)
 
 (harmonisiert 2012/C 61/01 – 2012-02-29)
 
+EN 50223:2015-05 (= ÖVE/ÖNORM EN 50223:2015-10-01)
+
+Stationäre elektrostatische Flockanlagen für entzündbaren Flock – Sicherheitsanforderungen
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 50223:2010-05 (= ÖVE/ÖNORM EN 50223-2010-11-01)
 
 Stationäre elektrostatische Flockanlagen für entzündbaren Flock – Sicherheitsanforderungen
 
-(harmonisiert 2010/C 284/01 – 2010-10-20)
+(harmonisiert 2010/C 284/01 – 2010-10-20, Harmonisierung aufgehoben 2018-04-13)
 
 ### EN 50348:2010-01 (= ÖVE/ÖNORM EN 50348:2010-09-01)
 
@@ -4090,7 +4202,7 @@ Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – B
 
 (harmonisiert 2015/C 054/01 –2015-02-13)
 
-### EN 50569:2013-11 (= ÖVE/ÖNORM EN 50569:JJJJ-MM-TT)
+### EN 50569:2013-11 (= ÖVE/ÖNORM EN 50569:2015-08-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Besondere Anforderungen für elektrische Wäscheschleudern für den gewerblichen Gebrauch
 
@@ -4144,7 +4256,13 @@ Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – T
 
 (harmonisiert 2015/C 054/01 –2015-02-13)
 
-### EN 60204-1:2006-06 + A1:2009-02 (= ÖVE/ÖNORM EN 60204-1:2009-12-01)
+EN 50636-2-107:2015-01 (= ÖVE/ÖNORM EN 50636-2-107:2016-03-01)
+
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-107: Besondere An-forderungen für batteriebetriebene Roboter-Rasenmäher (IEC 60335-2-107:2012 modifiziert)
+
+(harmonisiert 2016/C 014/01 –2016-01-15)
+
+### EN 60204-1:2006-06 + A1:2009-02 + AC:2010-02 (= ÖVE/ÖNORM EN 60204-1:2011-06-01)
 
 Sicherheit von Maschinen – Elektrische Ausrüstung von Maschinen – Teil 1: Allgemeine Anforderungen (IEC 60204-1:2005 + A1:2008)
 
@@ -4174,49 +4292,61 @@ Sicherheit von Maschinen – Elektrische Ausrüstungen von Maschinen – Teil 33
 
 (harmonisiert 2011/C 338/01 – 2011-11-18)
 
-### EN 60335-1:2012-01 + AC:2014-1 (= ÖVE/ÖNORM EN 60335-1:2014-05-01)
+EN 60335-1:2012-01 + AC:2014-01 + A11:2014-08 (=ÖVE/ ÖNORM EN 60335-1:JJJJ-MM-TT)
 
-Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 1: Allgemeine Anforderungen (IEC 60335.1:2010, modifiziert)
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 1: Allgemeine Anforde-rungen (IEC 60335.1:2010, modifiziert)
 
-(harmonisiert 2012/C159/01 – 2012-06-05)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
-### EN 60335-2-36:2002-12 + A 11:2012-04 (=ÖVE/ÖNORM EN 60335-2-36:2013-01-01)
+EN 60335-2-23:2003-06 + A2:2015-01 (= ÖVE/ÖNORM EN 60335-2-23:2015-07-01)
+
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-23: Besondere Anfor-derungen für Geräte zur Behandlung von Haut oder Haar (IEC 60335-2-23:2003/A2:2012 modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 60335-2-23:2003-06 (= ÖVE/ÖNORM EN 60335-2-23:2004-01-01)
+
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-23: Besondere Anforderungen für Geräte zur Behandlung von Haut oder Haar (IEC 60335-2-23:2003)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15, Harmonisierung aufgehoben 2017-09-29)
+
+### EN 60335-2-36:2002-12 + AC 2007-08 + A 11:2012-04 (=ÖVE/ÖNORM EN 60335-2-36:2013-01-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-36: Besondere Anforderungen für elektrische Herde, Brat- und Backöfen und Kochplatten für den gewerblichen Gebrauch (IEC 60335-2-36:2002 + A1:2004 + A2:2008 mod.)
 
 (harmonisiert 2013/C 99/01 – 2013-04-05)
 
-### EN 60335-2-37:2002-12 + A11:2012-04 (= ÖVE/ÖNORM EN 60335-2-37:2013-08-01)
+### EN 60335-2-37:2002-12 + AC 2007-08 + A11:2012-04 (= ÖVE/ÖNORM EN 60335-2-37:2013-08-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-37: Besondere Anforderungen für elektrische Friteusen für den gewerblichen Gebrauch (IEC 60335-2-37:2002)
 
 (harmonisiert 2013/C 99/01 – 2013-04-05)
 
-### EN 60335-2-40:2003-03 + A13:2012-02 + AC:2013-08 (= ÖVE/ÖNORM EN 60335-2-40:2014-02-01)
+### EN 60335-2-40:2003-03 + A11:2004-07 + A12:2005-02 + A1:2006-04 + A2:2009-03 +A13:2012-02 + AC:2013-08 (= ÖVE/ÖNORM EN 60335-2-40:2014-02-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-40: Besondere Anforderungen für elektrisch betriebene Wärmepumpen, Klimageräte und Raumluft- Entfeuchter IEC 60335-2-40:2002 (modifiziert)
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
 
-### EN 60335-2-42:2003-03 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-42:2013-01-01)
+### EN 60335-2-42:2003-03 + AC: 2007-08 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-42:2013-01-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-42: Besondere Anforderungen für elektrische Heißumluftöfen, Dampfgeräte und Heißluftdämpfer für den gewerblichen Gebrauch (IEC 60335-2-42:2002)
 
 (harmonisiert 2013/C 99/01 – 2013-04-05)
 
-### EN 60335-2-47:2003-02 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-47:2013-01-01)
+### EN 60335-2-47:2003-02 + AC: 2007-09 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-47:2013-01-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-47: Besondere Anforderungen für elektrische Kochkessel für den gewerblichen Gebrauch (IEC 60335-2-47:2003)
 
 (harmonisiert 2013/C 99/01 – 2013-04-05)
 
-### EN 60335-2-48:2003-03 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-48:2013-03-01)
+### EN 60335-2-48:2003-03 + AC:2007-09 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-48:2013-03-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-48: Besondere Anforderungen für elektrische Strahlungsgrillgeräte und Toaster für den gewerblichen Gebrauch (IEC 60335-2-48:2002)
 
 (harmonisiert 2013/C 99/01 – 2013-04-05)
 
-### EN 60335-2-49:2003-03 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-49: 2013-03-01)
+### EN 60335-2-49:2003-03 + AC:2007-09 + A11:2012-04 (=ÖVE/ÖNORM EN 60335-2-49: 2013-03-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-49: Besondere Anforderungen für elektrische Geräte zum Warmhalten von Nahrungsmitteln und Geschirr für den gewerblichen Gebrauch (IEC 60335-2-49:2002)
 
@@ -4234,25 +4364,13 @@ Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – T
 
 (harmonisiert 2012/C 350/01 – 2012-11-15)
 
-### EN 60335-2-67:2009-09 (= ÖVE/ÖNORM EN 60335-2-67:2010-03-01)
-
-Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-67: Besondere Anforderungen für Bodenbehandlungs- und Bodenreinigungsmaschinen für den gewerblichen Gebrauch (IEC 60335-2-67:2002, modifiziert + A1:2005, modifiziert)
-
-(harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2015-05-03)
-
 ### EN 60335-2-68:2012-08 (= ÖVE/ÖNORM EN 60335-2-68:2015-03-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-68: Besondere Anforderungen für Sprühextraktionsmaschinen für den gewerblichen Gebrauch (IEC 60335-2-68:2012, modifiziert)
 
 (harmonisiert 2012/C 350/01 – 2012-11-15)
 
-### EN 60335-2-68:2009-09 (= ÖVE/ÖNORM EN 60335-2-68:2010-03-01)
-
-Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-68: Besondere Anforderungen für Sprühextraktionsmaschinen für den gewerblichen Gebrauch (IEC 60335-2-68:2002, modifiziert + A1:2005, modifiziert + A2:2007, modifiziert)
-
-(harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2015-05-03)
-
-### EN 60335-2-69:2012-08 (= ÖVE/ÖNORM EN 60335-2-69:JJJJ-MM-TT)
+### EN 60335-2-69:2012-08 (= ÖVE/ÖNORM EN 60335-2-69:2015-08-01)
 
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-69: Besondere Anforderungen für Staub- und Wassersauger für den gewerblichen Gebrauch (IEC 60335-2-69:2012, modifiziert)
 
@@ -4263,12 +4381,6 @@ Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – T
 Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-72: Besondere Anforderungen für Bodenbehandlungsmaschinen, mit oder ohne Fahrantrieb, für den gewerblichen Gebrauch (IEC 60335-2-72:2012, modifiziert)
 
 (harmonisiert 2012/C 350/01 – 2012-11-15)
-
-### EN 60335-2-72:2009-09 (= ÖVE/ÖNORM EN 60335-2-72:2010-03-01)
-
-Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-72: Besondere Anforderungen für automatische Maschinen zur Bodenbehandlung für den gewerblichen Gebrauch (IEC 60335-2-72:2002, modifiziert + A1:2005, modifiziert)
-
-(harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2015-05-03)
 
 ### EN 60335-2-77:2010-09 (= ÖVE/ÖNORM EN 60335-2-77:2011-11-01)
 
@@ -4282,17 +4394,41 @@ Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – T
 
 (harmonisiert 2012/C 350/01 – 2012-11-15)
 
-### EN 60335-2-79:2009-09 (= ÖVE/ÖNORM EN 60335-2-79:2010-03-01)
+EN 60335-2-95:2015-01 + A1:2015-07 (=ÖVE/ÖNORM EN 60335-2-95:JJJJ-MM-TT)
 
-Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-79: Besondere Anforderungen für Hochdruckreiniger und Dampfreiniger (IEC 60335-2-79:2002, modifiziert + A1:2004, modifiziert + A2:2007, modifiziert)
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-95: Besondere Anfor-derungen für Antriebe von Garagentoren mit Senkrechtbewegung zur Verwendung im Wohnbereich (IEC 60335-2-95:2011/A1:2015)
 
-(harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2015-04-03)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
-### EN 60745-1:2009-07 + AC1:2010-04 + A11:2010-10 (= ÖVE/ÖNORM EN 60745-1:2011-11-01)
+EN 60335-2-95:2015-01 (=ÖVE/ÖNORM EN 60335-2-95:JJJJ-MM-TT)
 
-Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 1: Allgemeine Anforderungen (IEC 60745-1:2006, modifiziert)
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-95: Besondere Anfor-derungen für Antriebe von Garagentoren mit Senkrechtbewegung zur Verwendung im Wohnbereich (IEC 60335-2-95:2011, modifiziert)
 
-(harmonisiert 2011/C 110/01 – 2011-04-08)
+(harmonisiert 2016/C 014/01 – 2016-01-15, Harmonisierung aufgehoben 2018-06-15)
+
+EN 60335-2-97:2006-12 + A12:2015-01 (= ÖVE/ÖNORM EN 60335-2-97:JJJJ-MM-TT)
+
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-97: Besondere Anfor-derungen für Rollläden, Markisen, Jalousien und ähnliche Einrichtungen (IEC 60335-2- 97:2002 + A1:2004, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 60335-2-97:2006-12 (=ÖVE/ÖNORM EN 60335-2-97:2008-01-01)
+
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-97: Besondere Anfor-derungen für Rollläden, Markisen, Jalousien und ähnliche Einrichtungen (IEC 60335-2- 97:2002 + A1:2004, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15, Harmonisierung aufgehoben 2017-09-29)
+
+EN 60335-2-103:2015-01 (=ÖVE/ÖNORM EN 60335-2-103:JJJJ-MM-TT)
+
+Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-103: Besondere Anforderungen für Antriebe für Tore, Türen und Fenster (IEC 60335-2- 103:2006 + A1:2010, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 60519-1:2015-05 (= ÖNORM EN 60519-1:JJJJ-MM-TT)
+
+Sicherheit in Elektrowärmeanlagen und Anlagen for elektromagnetische Bearbeitungsprozesse – Teil 1: Allgemeine Anforderungen (IEC 60519-1:2015)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 60745-2-1:2010-03 (= ÖVE/ÖNORM EN 60745-2-1:2011-03-01)
 
@@ -4300,29 +4436,11 @@ Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-1: Beso
 
 (harmonisiert 2010/C 284/01 – 2010-10-20)
 
-### EN 60745-2-2:2010-03 (= ÖVE/ÖNORM EN 60745-2-2:2011-03-01)
-
-Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-2: Besondere Anforderungen für Schrauber und Schlagschrauber (IEC 60745-2-2:2003, modifiziert + A1:2008)
-
-(harmonisiert 2010/C 284/01 – 2010-10-20)
-
-### EN 60745-2-3:2011-02 +A2:2013-03 + A11:2014-05 (= ÖVE/ÖNORM EN 60745-2-3:JJJJ-MM-TT)
+EN 60745-2-3:2011-02 + A2:2013-03 + A11:2014-05 + A 12:2014-12 (= ÖVE/ÖNORM EN 60745-2-3:2015-05-01)
 
 Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-3: Besondere Anforderungen für Schleifer, Polierer und Schleifer mit Schleifblatt (IEC 60745-2-3:2006/A2:2012 modifiziert)
 
-(harmonisiert 2015/C 054/01 – 2015-02-13)
-
-### EN 60745-2-4:2009-12 + A11:2011-12 (= ÖVE/ÖNORM EN 60745-2-4:2012-12-01)
-
-Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-4: Besondere Anforderungen für Schleifer und Polierer außer Tellerschleifern (IEC 60745-2-4:2002 + A1:2008, modifiziert)
-
-(harmonisiert 2012/C61/01 – 2012-02-29)
-
-### EN 60745-2-5:2010-10 (= ÖVE/ÖNORM EN 60745-2-5:2011-11-01)
-
-Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-5: Besondere Anforderungen für Kreissägen (IEC 60745-2-5:2010, modifiziert)
-
-(harmonisiert 2011/C 110/01 – 2011-04-08)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
 
 ### EN 60745-2-6:2010-03 (= ÖVE/ÖNORM EN 60745-2-6:2011-03-01)
 
@@ -4333,12 +4451,6 @@ Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-6: Beso
 ### EN 60745-2-8:2009-09 (= ÖVE/ÖNORM EN 60745-2-8:2010-04-01)
 
 Handgeführte motorbetriebene Elektrowerkzeuge – Sicherheit – Teil 2-8: Besondere Anforderungen für Blechscheren und Nibbler (IEC 60745-2-8:2003, modifiziert + A1:2008)
-
-(harmonisiert 2009/C 309/02 – 2009-12-18)
-
-### EN 60745-2-9:2009-06 (= ÖVE/ÖNORM EN 60745-2-9:2010-09-01)
-
-Handgeführte motorbetriebene Elektrowerkzeuge Sicherheit – Teil 2-9: Besondere Anforderungen für Gewindeschneider (IEC 60745-2-9:2003, modifiziert + A1:2008)
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
@@ -4426,29 +4538,11 @@ Niederspannungsschaltgeräte – Teil 5-3: Steuergeräte und Schaltelemente – 
 
 (harmonisiert 2014/C 110/02 – 2014-04-11)
 
-### EN 60947-5-5:1997-12 + A11:2013-01 (= ÖVE/ÖNORM EN 60947-5-5:JJJJ-MM-TT)
+### EN 60947-5-5:1997-12 + A1:2005-04 + A11:2013-01 (= ÖVE/ÖNORM EN 60947-5-5:2016-01-01)
 
 Niederspannungsschaltgeräte – Teil 5-5: Steuergeräte und Schaltelemente – Elektrisches NOT-AUS-Gerät mit mechanischer Verrastfunktion IEC 60947-5-5:1997
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
-
-### EN 61029-1:2009-07 + A11:2010-11 (= ÖVE/ÖNORM EN 61029-1:2011-12-01)
-
-Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 1: Allgemeine Anforderungen (IEC 61029-1:1990, modifiziert)
-
-(harmonisiert 2011/C 110/01 – 2011-04-08)
-
-### EN 61029-2-1:2012-10 (= ÖVE/ÖNORM EN 61029-2-1:2013-08-01)
-
-Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-1: Besondere Anforderungen an Tischkreissägen (IEC 61029-2-1:1993,modifiziert + A1:1999 + A2:2001)
-
-(harmonisiert 2013/C 99/01 – 2013-04-05)
-
-### EN 61029-2-1:2010-02 (= ÖVE/ÖNORM EN 61029-2-1:2010-11-01)
-
-Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-1: Besondere Anforderungen an Tischkreissägen (IEC 61029-2-1:1993, modifiziert + A1:1999 + A2:2001)
-
-(harmonisiert 2010/C 284/01 – 2010-10-20, Harmonisierung aufgehoben 2015-09-03)
 
 ### EN 61029-2-3:2011-06 (= ÖVE/ÖNORM EN 61029-2-3:2012-03-01)
 
@@ -4462,11 +4556,17 @@ Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-4: Besond
 
 (harmonisiert 2011/C 338/01 – 2011-11-18)
 
-### EN 61029-2-6:2010-04 (= ÖVE/ÖNORM EN 61029-2-6:2011-04-01)
+EN 61029-2-5:2011-11 + A11:2015-01 (= ÖVE/ÖNORM EN 61029-2-5:2016-01-01)
 
-Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-6: Besondere Anforderungen für Diamantbohrmaschinen mit Wasserversorgung (IEC 61029-2-6:1993, modifiziert)
+Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-5: Besondere Anforderungen für Bandsägen (IEC 61029-2-5:1993, modifiziert + A1:2001, modifiziert)
 
-(harmonisiert 2010/C 284/01 – 2010-10-20)
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 61029-2-5:2011-11 (= ÖVE/ÖNORM EN 61029-2-5:2012-11-01)
+
+Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-5: Besondere Anforderungen für Bandsägen (IEC 61029-2-5:1993, modifiziert + A1:2001, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15, Harmonisierung aufgehoben 2016-12-01)
 
 ### EN 61029-2-8:2010-02 (= ÖVE/ÖNORM EN 61029-2-8:2010-11-01)
 
@@ -4480,12 +4580,6 @@ Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-9: Besond
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
 
-### EN 61029-2-9:2009-10 (= ÖVE/ÖNORM EN 61029-2-9:2010-08-01)
-
-Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-9: Besondere Anforderungen für Gehrungskappsägen (IEC 61029-2-9:1995, modifiziert)
-
-(harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2015-09-03)
-
 ### EN 61029-2-10:2010-04 +A11:2013-08 (= ÖVE/ÖNORM EN 61029-2-10:2014-07-01)
 
 Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-10: Besondere Anforderungen für Trennschleifmaschinen
@@ -4497,12 +4591,6 @@ Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-10: Beson
 Sicherheit transportabler motorbetriebener Elektrowerkzeuge Teil 2-11: Besondere Anforderungen für kombinierte Tisch- und Gehrungssägen
 
 (harmonisiert 2013/C 348/02 – 2013-11-28)
-
-### EN 61029-2-11:2009-10 (= ÖVE/ÖNORM EN 61029-2-11:2010-08-01)
-
-Sicherheit transportabler motorbetriebener Elektrowerkzeuge – Teil 2-11: Besondere Anforderungen für kombinierte Tisch- und Gehrungssägen (IEC 61029-2-11:2001, modifiziert)
-
-(harmonisiert 2009/C 309/02 – 2009-12-18, Harmonisierung aufgehoben 2015-09-03)
 
 ### EN 61029-2-12:2011-04 (= ÖVE/ÖNORM EN 61029-2-12:2012-01-01)
 
@@ -4534,20 +4622,62 @@ Sicherheit von Maschinen – Berührungslos wirkende Schutzeinrichtungen – Tei
 
 (harmonisiert 2014/C 110/02 – 2014-04-11)
 
-### EN 61496-1:2004-05 + A1:2008-08 (= ÖVE/ÖNORM EN 61496-1:2009-05-01)
-
-Sicherheit von Maschinen – Berührungslos wirkende Schutzeinrichtungen – Teil 1: Allgemeine Anforderungen und Prüfungen (IEC 61496-1:2004, modifiziert + A1:2007)
-
-(harmonisiert 2010/C 136/01 – 2010-05-26, Harmonisierung aufgehoben 2015-05-10)
-
 ### EN 61800-5-2:2007-10 (=ÖVE/ÖNORM EN 61800-5-2:2008-06-01)
 
 Elektrische Leistungsantriebssysteme mit einstellbarer Drehzahl – Teil 5-2: Anforderungen an die Sicherheit – Funktionale Sicherheit (IEC 61800-5-2:2007)
 
 (harmonisiert 2009/C 309/02 – 2009-12-18)
 
+EN 62061:2005-04 + A2:2015-08 (=ÖVE/ ÖNORM EN 62061:JJJJ-MM-TT)
+
+Sicherheit von Maschinen – Funktionale Sicherheit sicherheitsbezogener elektrischer, elektronischer und programmierbarer elektronischer Steuerungssysteme (IEC 6201:2005/A2:2015)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
 ### EN 62061:2005-04 +A1:2013-02 (= ÖVE/ÖNORM EN 62061:2013-10-01)
 
 Sicherheit von Maschinen – Funktionale Sicherheit sicherheitsbezogener elektrischer, elektronischer und programmierbarer elektronischer Steuerungssysteme
 
-(harmonisiert 2013/C 348/02 – 2013-11-28)
+(harmonisiert 2013/C 348/02 – 2013-11-28, Harmonisierung aufgehoben 2018-07-31)
+
+EN 62841-1:2015-08 (= ÖVE/ÖNORM EN 62841:JJJJ-MM-TT)
+
+Elektrische motorbetriebene handgeführte Werkzeuge, transportable Werkzeuge und Rasen- und Gartenmaschinen– Sicherheit – Teil 1: Allgemeine Anforderungen (IEC 62841-1:2014, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 62841-2-2:2014-08 (= ÖVE/ÖNORM EN 62841-2-2:2015-06-01)
+
+Elektrische motorbetriebene handgeführte Werkzeuge, transportable Werkzeuge und Rasen- und Garten-maschinen– Sicherheit – Teil 2-2: Besondere Anforderungen für handgeführte Schrauber und Schlagschrauber (IEC 62841-2-2:2014, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 62841-2-4:2014-08 (= ÖVE/ÖNORM EN 62841-2-4:2015-06-01)
+
+Elektrische motorbetriebene handgeführte Werkzeuge, transportable Werkzeuge und Rasen- und Garten-maschinen– Sicherheit – Teil 2-4: Besondere Anforderungen für handgeführte Schleifer und Polierer außer Tellerschleifern (IEC 62841-2-4:2014, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 62841-2-5:2014-08 (= ÖVE/ÖNORM EN 62841-2-5:2015-06-01)
+
+Elektrische motorbetriebene handgeführte Werkzeuge, transportable Werkzeuge und Rasen- und Garten-maschinen– Sicherheit – Teil 2-5: Besondere Anforderungen für handgeführte Kreissägen (IEC 62841-2-5:2014, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 62841-2-9:2015-04 (= ÖVE/ÖNORM EN 60745-2-9:2016-03-01)
+
+Elektrische motorbetriebene handgeführte Werkzeuge, transportable Werkzeuge und Rasen- und Garten-maschinen– Sicherheit – Teil 2-9: Besondere Anforderungen für handgeführte Gewindebohrer und Gewindeschneider (IEC 62841-2-9:2015, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 62841-3-1:2014-08 (= ÖVE/ÖNORM EN 62841-3-1:2015-06-01)
+
+Elektrische motorbetriebene handgeführte Werkzeuge, transportable Werkzeuge und Rasen- und Garten-maschinen– Sicherheit – Teil 3-1: Besondere Anforderungen für transportable Tischkreissägen (IEC 62841-3-1:2014, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
+
+EN 62841-3-6:2014-08 (= ÖVE/ÖNORM EN 62841-3-1:2015-06-01)
+
+Elektrische motorbetriebene handgeführte Werkzeuge, transportable Werkzeuge und Rasen- und Garten-maschinen– Sicherheit – Teil 3-6: Besondere Anforderungen für transportable Diamantbohrmaschinen mit Flüssigkeitssystem (IEC 62841-3-6:2014, modifiziert)
+
+(harmonisiert 2016/C 014/01 – 2016-01-15)
