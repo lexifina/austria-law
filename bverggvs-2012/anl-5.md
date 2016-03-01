@@ -1,6 +1,6 @@
 ### Anhang V
 
-## Liste der einschlägigen Berufs- und Handelsregister bzw. Bescheinigungen und eidesstattlichen Erklärungen gemäß den §§ 60 Z 1 und 61 Abs. 2 Z 1 *)
+## Liste der einschlägigen Berufs- und Handelsregister bzw. Bescheinigungen und eidesstattlichen Erklärungen gemäß den §§ 60 Abs. 1 Z 1 und 61 Abs. 2 Z 1 *)
 
 ### A. Für Bauaufträge:
 
