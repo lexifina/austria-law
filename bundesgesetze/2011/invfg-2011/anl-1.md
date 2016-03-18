@@ -60,9 +60,11 @@ I. Investmentfonds
 
 - 2. Angaben über die Verwahrstelle:
 
-  - 2.1. Bezeichnung oder Firma, Rechtsform, Gesellschaftssitz und Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt,
+  - 2.1. Identität der Verwahrstelle des OGAW und Beschreibung ihrer Pflichten sowie der Interessenkonflikte, die entstehen können;
 
-  - 2.2. Haupttätigkeit.
+  - 2.2. Beschreibung sämtlicher von der Verwahrstelle übertragener Verwahrungsfunktionen, Liste der Beauftragten und Unterbeauftragten und Angabe sämtlicher Interessenkonflikte, die sich aus der Aufgabenübertragung ergeben können;
+
+  - 2.3. Erklärung, dass den Anlegern auf Antrag Informationen auf dem neuesten Stand hinsichtlich der Z 2.1. und 2.2. übermittelt werden.
 
 - 3. Angaben über die externen Beratungsfirmen oder Anlageberater, wenn ihre Dienste auf Vertragsbasis in Anspruch genommen und die Vergütungen hierfür dem Vermögen des OGAW entnommen werden:
 
@@ -126,9 +128,11 @@ II. Verwaltungsgesellschaft
 
 - 2. Angaben über die Verwahrstelle:
 
-  - 2.1. Bezeichnung oder Firma, Rechtsform, Gesellschaftssitz und Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt,
+  - 2.1. Identität der Verwahrstelle des OGAW und Beschreibung ihrer Pflichten sowie der Interessenkonflikte, die entstehen können;
 
-  - 2.2. Haupttätigkeit.
+  - 2.2. Beschreibung sämtlicher von der Verwahrstelle übertragener Verwahrungsfunktionen, Liste der Beauftragten und Unterbeauftragten und Angabe sämtlicher Interessenkonflikte, die sich aus der Aufgabenübertragung ergeben können;
+
+  - 2.3. Erklärung, dass den Anlegern auf Antrag Informationen auf dem neuesten Stand hinsichtlich der Z 2.1. und 2.2. übermittelt werden.
 
 - 3. Angaben über die externen Beratungsfirmen oder Anlageberater, wenn ihre Dienste auf Vertragsbasis in Anspruch genommen und die Vergütungen hierfür dem Vermögen des OGAW entnommen werden:
 
@@ -206,9 +210,11 @@ III. Investmentgesellschaft
 
 - 2. Angaben über die Verwahrstelle:
 
-  - 2.1. Bezeichnung oder Firma, Rechtsform, Gesellschaftssitz und Ort der Hauptverwaltung, wenn dieser nicht mit dem Gesellschaftssitz zusammenfällt,
+  - 2.1. Identität der Verwahrstelle des OGAW und Beschreibung ihrer Pflichten sowie der Interessenkonflikte, die entstehen können;
 
-  - 2.2. Haupttätigkeit.
+  - 2.2. Beschreibung sämtlicher von der Verwahrstelle übertragener Verwahrungsfunktionen, Liste der Beauftragten und Unterbeauftragten und Angabe sämtlicher Interessenkonflikte, die sich aus der Aufgabenübertragung ergeben können;
+
+  - 2.3. Erklärung, dass den Anlegern auf Antrag Informationen auf dem neuesten Stand hinsichtlich der Z 2.1. und 2.2. übermittelt werden.
 
 - 3. Angaben über die externen Beratungsfirmen oder Anlageberater, wenn ihre Dienste auf Vertragsbasis in Anspruch genommen und die Vergütungen hierfür dem Vermögen des OGAW entnommen werden:
 
@@ -309,3 +315,15 @@ Angabe der Veränderungen in der Zusammensetzung des Wertpapierbestandes währen
   - 8.4. Falls anwendbar, das verwendete Modell und die Inputs, die für die Berechnung des Value-at-Risk verwendet wurden (Kalkulationsmodell, Konfidenzintervall, Halteperiode, Länge der Datenhistorie)
 
   - 8.5. Bei Verwendung des Value-at-Risk, Höhe des Leverage während der vergangenen Periode, berechnet aus der Summe der Nominalwerte der Derivate
+
+- 9. Angaben zur Vergütungspolitik:
+
+  - 9.1. die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, aufgegliedert nach den von der Verwaltungsgesellschaft an ihre Mitarbeiter gezahlten festen und variablen Vergütungen, der Zahl der Begünstigten und gegebenenfalls allen direkt von dem OGAW selbst gezahlten Beträgen, einschließlich Anlageerfolgsprämien (Performance Fees);
+
+  - 9.2. die Gesamtsumme der gezahlten Vergütungen, aufgegliedert nach den in § 17a Abs. 1 genannten Kategorien von Mitarbeitern oder anderen Beschäftigten;
+
+  - 9.3. eine Beschreibung darüber, wie die Vergütung und die sonstigen Zuwendungen berechnet wurden;
+
+  - 9.4. das Ergebnis der in § 17c Abs. 1 Z 3 und 4 genannten Überprüfungen, einschließlich aller aufgetretenen Unregelmäßigkeiten;
+
+  - 9.5. wesentliche Änderungen an der angenommenen Vergütungspolitik.
