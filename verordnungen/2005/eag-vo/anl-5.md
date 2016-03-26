@@ -30,7 +30,7 @@ Die im Rahmen der eigenen Sammelleistung gesammelten Massen werden erst berücks
 
 Die Koordinierungsstelle prüft die eingelangten Meldungen gemäß § 17 Abs. 3 unverzüglich auf Plausibilität und berechnet entsprechend den gemeldeten Massen den Verpflichtungsanteil des Sammel- und Verwertungssystems neu.
 
-(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 193/2014)
+(Anm.: 3 aufgehoben durch BGBl. II Nr. 193/2014)
 
 ### 4. Auswahlkriterien für die Weiterleitung eines Abholbedarfs
 
@@ -78,7 +78,7 @@ Nach Überschreiten eines Kalenderquartals sind bei der Berechnung des Verpflich
 
 ### 5. Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem
 
-Die Koordinierungsstelle hat eine Liste aller Sammel- und Verwertungssysteme, gereiht nach der Höhe der sich ergebenden Verpflichtungsanteile zu führen und laufend zu aktualisieren. Diese Liste ist getrennt nach den Sammel- und Behandlungskategorien zu führen und den Sammel- und Verwertungssystemen bekannt zu geben. Die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem hat im Wege des Registers wie folgt zu erfolgen:
+Die Koordinierungsstelle hat eine Liste aller Sammel- und Verwertungssysteme, gereiht nach der Höhe der sich ergebenden Verpflichtungsanteile zu führen und laufend zu aktualisieren. Diese Liste ist getrennt nach den Sammel- und Behandlungskategorien zu führen und den Sammel- und Verwertungssystemen bekannt zu geben. Die Weiterleitung eines Abholbedarfs an ein Sammel- und Verwertungssystem hat wie folgt zu erfolgen:
 
 - a) Die Weiterleitung aufgrund einer freiwilligen Übernahme des Abholbedarfs gemäß § 19 Abs. 2 Z 1 lit. a hat an das Sammel- und Verwertungssystem zu erfolgen, das sich zur freiwillige Übernahme bereit erklärt hat; sofern sich mehrere Systeme zu eine freiwilligen Übernahme bereit erklärt haben, hat die Koordinierungsstelle von diesen Systemen jenes auszuwählen, das den höchsten Verpflichtungsanteil zum Ende der Frist für die Erklärung der freiwilligen Übernahme des Abholbedarfs hat.
 

@@ -46,7 +46,7 @@
 
 - 15. Blei in Verbindungsloten für Ultraschallwandler
 
-- 16. Quecksilber in Höchstpräzisions-Kapazitäts- und Verlustfaktor-Messbrücken und in Hochfrequenz-RF-Schaltern und Relais in Überwachungs- und Kontrollinstrumenten mit höchstens 20 mg Quecksilber je Schalter bzw. Relais
+- 16. Quecksilber in Höchstpräzisions-Kapazitäts- und Verlustfaktor-Messbrücken und in Hochfrequenz-RF-Schaltern und -Relais in Überwachungs- und Kontrollinstrumenten mit höchstens 20 mg Quecksilber je Schalter bzw. Relais
 
 - 17. Blei in Loten für tragbare Notfalldefibrillatoren
 
@@ -157,3 +157,7 @@ Die Ausnahme läuft ab am
 - c) 21. Juli 2024 für industrielle Überwachungs- und Kontrollinstrumente.
 
 - 40. Blei in dielektrischer Keramik in Kondensatoren für eine Nennspannung von weniger als 125 V AC oder 250 V DC für industrielle Überwachungs- und Kontrollinstrumente. Läuft am 31. Dezember 2020 ab. Verwendung nach diesem Zeitpunkt gestattet in Ersatzteilen für vor dem 1. Jänner 2021 in Verkehr gebrachte industrielle Überwachungs- und Kontrollinstrumente.
+
+- 41. Blei als thermischer Stabilisator in Polyvinylchlorid (PVC), das als Grundwerkstoff für amperometrische, potentiometrische und konduktometrische elektrochemische Sensoren dient, die in medizinischen In-vitro-Diagnostika für die Analyse von Blut, anderen Körperflüssigkeiten und Körpergasen verwendet werden. Die Ausnahme läuft am 31. Dezember 2018 ab.
+
+- 42. Quecksilber in Drehübertragern in intravaskulären Ultraschallbildgebungssystemen, die für Betriebsarten mit hoher Betriebsfrequenz ( 50 MHz) geeignet sind. Die Ausnahme läuft am 30. Juni 2019 ab.
