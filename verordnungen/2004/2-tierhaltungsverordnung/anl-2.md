@@ -42,7 +42,7 @@ Unter der Gesamtlänge eines Vogels ist die Länge von Kopf- bis Schwanzspitze z
 
 (1) Die Mindestanforderungen gelten für Vögel der Ordnung Papageien (Psittaciformes) mit den Familien Loris (Loriidae), Kakadus (Cacatuidae) und eigentliche Papageien (Psittacidae).
 
-(2)Die Haltung von Wellensittich (Melopsittacus undulatus) und Nymphensittich (Nymphicus hollandicus) ist in Abs. 1 geregelt.
+(2) Die Haltung von Wellensittich (Melopsittacus undulatus) und Nymphensittich (Nymphicus hollandicus) ist in Abs. 1 geregelt.
 
 (3) Papageien dürfen nicht angekettet oder auf einem Bügel gehalten werden. Flugunfähige Papageien sind auf einer Fläche zu halten, die den Maßen des Käfigs oder der Voliere entspricht und vielfältige Klettermöglichkeiten enthält. Sie müssen jederzeit die Möglichkeit haben ihren Schutzraum aufzusuchen.
 
@@ -156,31 +156,137 @@ Chalcopsitta, Charmosyna, Eos, Glossopsitta, Lathamus, Loriculus, Lorius, Neopsi
 
 ### 3. Mindestanforderungen an die Haltung von Tauben
 
-(1) Die Mindestanforderungen gelten für Vögel der Ordnung Tauben (Columbiformes) mit der Familie Tauben (Columbidae).
+Die Mindestanforderungen gelten für Vögel der Ordnung Tauben (Columbiformes) mit der Familie Tauben (Columbidae).
 
-(2) Die Voliere müssen pro Paar folgende Mindestmaße an Fläche in m2 x Höhe in cm aufweisen:
+(1) Mindestanforderungen an die Haltung von Tauben, ausgenommen die domestizierten Formen der Felsentaube (Columba livia):
 
-| Arten | Maße des Käfigs: Bodenfläche in m2 | Höhe in cm |
+- 1. Folgende Maße für Käfige und Volieren dürfen pro Paar der jeweiligen Arten nicht unterschritten werden:
 
-| Kleiner Arten, wie Kaptäubchen (Oena capensis) | 1,6 | 100 |
+| Arten | Maße des Käfigs/der Voliere |
+
+| Bodenfläche in m2 | Höhe in cm |
+
+| Kleine Arten, wie Kaptäubchen (Oena capensis) | 1,6 | 100 |
 
 | Mittelgroße Arten, wie Guineataube (Columba guinea) | 3 | 200 |
 
 | Große Arten, wie Kronentaube (Columba coronata) | 5 | 200 |
 
-(3) In bepflanzten Volieren sind reichlich Sitzgelegenheiten, Naturboden sowie Gras und Sand vorzusehen. Flache Badebecken und Möglichkeiten zum Sandbaden sind erforderlich. Bei Arten, die ganzjährig im Freien gehalten werden, ist ein überdachter Wind- und Wetterschutz erforderlich. Tropischen und subtropischen Arten ist ein temperierter Innenraum von mindestens 1 m2 Grundfläche für kleinere Arten, und 2 m2 für große Arten einzurichten. Die Temperatur ist je nach Art von frostfrei bis zu mindestens 15°C zu gestalten.
+- 2. In bepflanzten Volieren sind ausreichend Sitzgelegenheiten, Naturboden sowie Gras und Sand vorzusehen. Flache Badebecken und Möglichkeiten zum Sandbaden sind erforderlich. Bei Arten, die ganzjährig im Freien gehalten werden, ist ein überdachter Wind- und Wetterschutz erforderlich. Tropischen und subtropischen Arten ist ein temperierter Innenraum von mindestens 1 m2 Grundfläche für kleinere und mittelgroße Arten und 2 m2 für große Arten einzurichten. Die Temperatur ist je nach Art von frostfrei bis zu mindestens 15°C zu gestalten.
 
-(4) Allen Tauben sind Körnerfutter, zusätzlich Grünfutter und Grit, zur Nahrungszerkleinerung im Muskelmagen, anzubieten:
+- 3. Allen Tauben sind Körnerfutter, zusätzlich Grünfutter und Grit, zur Nahrungszerkleinerung im Muskelmagen, anzubieten:
 
-- 1. Großen Tauben, eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%)
+  - a) Großen Tauben: eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%),
 
-- 2. Mittelgroßen Tauben, eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%) ohne die größten Körnersorten und ergänzt durch Glanz und Hirse.
+  - b) Mittelgroßen Tauben: eine Körnermischung aus Getreide (60-70%) und Leguminosen (30-40%) ohne die größten Körnersorten und ergänzt durch Glanz und Hirse,
 
-- 3. Kleinen Tauben, kleinere Sämereien wie handelsübliche Wellensittich-, Kanarien- und Waldvogelmischungen.
+  - c) Kleinen Tauben: kleinere Sämereien wie handelsübliche Wellensittich-, Kanarien- und Waldvogelmischungen,
 
-- 4. Fruchttauben, Beeren und Früchte, Weichfutter und nur einen geringen Anteil Körnerfutter.
+  - d) Fruchttauben: Beeren und Früchte, Weichfutter und nur ein geringer Anteil Körnerfutter.
 
-(5) Tauben sind paarweise zu halten.
+- 4. Tauben sind paarweise zu halten.
+
+(2) Mindestanforderungen an die Haltung von den domestizierten Formen der Felsentaube:
+
+- 1. Die Mindestanforderungen gelten für alle domestizierten Formen der Felsentaube (Columba livia); dies sind z. B. Brieftauben und Rassetauben. Alle domestizierten Formen der Felsentaube gelten als winterhart.
+
+- 2. Einteilung der Tauben nach Rassen in Größenkategorien:
+
+  - a) Kleine Rassen: Ringgröße 6 – 9 (bis Brieftaubengröße bzw. bis zu einer Gesamtlänge von 35 cm)
+
+  - b) Große Rassen: Ringgröße 10 – 15 (größer als Brieftauben bzw. ab einer Gesamtlänge von 35 cm)
+
+  - c) Rasselose Tauben sind entsprechend ihrer Gesamtlänge der Gruppe der kleinen oder der Gruppe der großen Rassen zuzuordnen.
+
+- 3. Haltungsformen:
+
+  - a) Zuchttauben (auch mit Jungtauben) ohne Freiflug
+
+  - b) Zuchttauben (auch mit Jungtauben) mit täglichem Freiflug
+
+  - c) Zuchttauben (auch mit Jungtauben) mit permanentem Freiflug
+
+  - d) Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben ohne Freiflug
+
+  - e) Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit täglichem Freiflug
+
+  - f) Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit permanentem Freiflug.
+
+- 4. Definitionen:
+
+  - a) Jungtauben: Tauben bis zum Absetzen oder spätestens bis zum 35. Lebenstag.
+
+  - b) Adulte Tauben: Tauben ab dem Absetzen oder spätestens ab dem 36. Lebenstag.
+
+  - c) täglicher Freiflug: Die Tauben müssen mindestens einmal täglich Freiflug erhalten, außer die Witterungsverhältnisse lassen den Freiflug nicht zu.
+
+  - d) permanenter Freiflug: Den Tauben muss ganzjährig und den ganzen Lichttag lang Freiflug gewährt werden.
+
+- 5. Außenvoliere
+
+  - a) Für Anlagen ohne täglichen oder permanenten Freiflug, die nach Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 errichtet werden, ist, ausgenommen für Brief- und Flugtauben, pro Stalleinheit eine Außenvoliere zu errichten.
+
+  - b) Die Mindestgrundfläche einer Außenvoliere beträgt 3 m2, die Mindesthöhe 1,8 m, wobei die kürzeste Seite mind. 1 m lang sein muss. Die max. Besatzdichte einer derartigen Außenvoliere ist 24 Tauben. Für jede weitere Taube ist die Mindestgrundfläche der Außenvoliere um 0,12 m2 zu vergrößern.
+
+  - c) Für bereits vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 bestehende Anlagen ohne täglichen oder permanenten Freiflug sind vergitterte Offenfronten mit mind. 2 m2 Fläche pro Stalleinheit vorzusehen. Diese müssen über die gesamte Länge mit einer entsprechenden Sitzgelegenheit ausgestattet sein.
+
+  - d) Bei der Haltung von Brief- und Flugtauben ist den Tauben täglicher Freiflug zu gewähren. Ist kein täglicher Freiflug möglich, so sind auch bei bereits bestehenden Anlagen die Bestimmungen für eine Außenvoliere gemäß lit. b) einzuhalten.
+
+  - e) Die Außenvoliere darf über max. 1/3 der Grundfläche überdacht ausgeführt sein.
+
+  - f) Die Außenvoliere ist mit geeigneten Sitzgelegenheiten auszustatten.
+
+- 6. Stallgröße und Besatzdichte
+
+  - a) Die Mindeststallgröße beträgt 3 m2. Ein Drittel der Stallfläche muss eine Mindesthöhe von 1,8 m aufweisen. Kurzfristige, für einen Zeitraum von max. zwei Tagen, abweichende Haltungsbedingungen (z. B. beim Verpaaren der Haustauben vor der Zuchtzeit) sind fachlich zu begründen.
+
+  - b) Folgende Mindestmaße dürfen nicht unterschritten werden:
+
+Kleine Rassen (Tabelle1)
+
+| Haltungsvariante | m2 pro Tier |
+
+| Zuchttauben (auch mit Jungtauben) ohne Freiflug* | 0,3 m2 |
+
+| Zuchttauben (auch mit Jungtauben) mit täglichem Freiflug* | 0,2 m2 |
+
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben ohne Freiflug | 0,2 m2 |
+
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit täglichem Freiflug | 0,13 m2 |
+
+* Jungtauben werden nicht gezählt.
+
+Große Rassen (Tabelle 2)
+
+| Haltungsvariante | m2 pro Tier |
+
+| Zuchttauben (auch mit Jungtauben) ohne Freiflug* | 0,4 m2 |
+
+| Zuchttauben (auch mit Jungtauben) mit täglichem Freiflug* | 0,25 m2 |
+
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben ohne Freiflug | 0,25 m2 |
+
+| Adulte Tauben, die sich nicht in der Zucht befinden und abgesetzte Jungtauben mit täglichem Freiflug | 0,16 m2 |
+
+* Jungtauben werden nicht gezählt.
+
+  - c) Für Tauben, denen permanenter Freiflug gewährt wird, sind die genannten Mindestmaße nicht anzuwenden.
+
+- 7. Weitere Anforderungen:
+
+  - a) Tauben sind in Schwärmen zu halten, mindestens jedoch zu zweit. Dies gilt grundsätzlich auch für Brief- und Flugtauben während der Flugsaison. Kurzfristige – für einen Zeitraum von max. zwei Tagen – abweichende Haltungsbedingungen sind fachlich zu begründen und entsprechend aktuell zu dokumentieren.
+
+  - b) Einmal wöchentlich ist den Tauben eine geeignete Badegelegenheit anzubieten.
+
+  - c) Während der Zuchtzeit ist jedem Zuchtpaar mindestens eine geeignete Nistgelegenheit zur Verfügung zu stellen. Weiters ist geeignetes Nistmaterial in Form von Stroh, Birkenreisig oder Ähnlichem anzubieten.
+
+  - d) Jeder Taube ist im Stall mindestens eine der Körpergröße der Taube angepasste Sitzgelegenheit zur Verfügung zu stellen. Stehen den Tieren Nistgelegenheiten in Form von Nistzellen oder Nistfächern zur Verfügung, so zählt eine Nistgelegenheit für zwei Sitzgelegenheiten. Die Sitzgelegenheiten sind in verschiedenen Höhen anzubringen. Wenn Laufbretter als Sitzgelegenheit verwendet werden, zählen 0,5 lfm Laufbrett als eine Sitzgelegenheit.
+
+  - e) Der Boden des Schlages muss leicht zu reinigen sein.
+
+  - f) Allen Tauben ist geeignetes Körnerfutter und Grit zur Nahrungszerkleinerung im Muskelmagen anzubieten.
+
+  - g) Es ist ein ständiger Zugang zu Frischwasser zu gewähren.
 
 ### 4. Mindestanforderungen an die Haltung von Entenvögeln und Lappentauchern
 
@@ -932,7 +1038,7 @@ Bei ganzjähriger Haltung in Innenräumen ist eine Innenvoliere entsprechend der
 
 (1) Die Mindestanforderungen gelten für Vögel der Ordnung Sperlingsvögel (Passeriformes), wobei hier nur solche Familien berücksichtigt werden, zu welchen handlungsrelevante Gattungen und Arten zugehörig sind. Es sind dies: Schnurrvögel (Pipridae), Lerchen (Alaudidae), Bülbüls (Pycnonotidae), Blattvögel (Irenidae), Drosseln (Turdidae), Timalien (Timaliidae), Meisen (Paridae), Nektarvögel (Nectariniidae), Brillenvögel (Zosteropidae), Ammern (Emberizidae), Finkenvögel (Fringillidae), Prachtfinken (Estrildidae), Webervögel (Ploceidae),Stare (Sturnidae). Weiters gelten diese Mindestanforderungen für die Familie Kolibris (Trochilidae) aus der Ordnung Segler und Kolibris (Apodiformes)
 
-(2)Die Haltung von domestizierten Formen des Zebrafinken (Taeniopygia guttata), der Reisamadine (Reisfink, Padda oryzivora), des Kanarienvogels (Serinus canaria) oder des Japanischen Mövchens (Lonchura striata), sind geregelt in Punkt 1.
+(2) Die Haltung von domestizierten Formen des Zebrafinken (Taeniopygia guttata), der Reisamadine (Reisfink, Padda oryzivora), des Kanarienvogels (Serinus canaria) oder des Japanischen Mövchens (Lonchura striata), sind geregelt in Punkt 1.
 
 ### 14.2. Spezielle Anforderungen
 
