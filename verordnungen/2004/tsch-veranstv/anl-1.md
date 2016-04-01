@@ -2,7 +2,7 @@
 
 ### zu § 7 Abs. 1
 
-## Unterkünfte für Kaninchen
+## Unterkünfte für Hauskaninchen
 
 ### Käfiggröße mindestens 50 x 50 x 45 cm – jeweils 1 Tier
 

@@ -2,40 +2,74 @@
 
 ### zu § 18 Abs. 2
 
-## Mindestanforderungen für Tausch- und Erwerbsbörsen mit Fischen und Amphibien (Fisch- und Amphibienbörsen)
+## Mindestanforderungen für Tierbörsen mit Vögeln
 
-1. Anforderungen an Unterkünfte
+### Für folgende Vogelarten dürfen die folgenden Mindestabmessungen nicht unterschritten werden:
 
-1.1. Für den An- und Abtransport sowie für die zeitweilige Unterbringung von nicht ausgestellten Amphibien und Fischen sind thermostabile Behältnisse (zB Kühldosen, Styroporboxen oder Ähnliches) zu verwenden; erforderlichenfalls sind sie durch Wärmeakkus oder -flaschen zu temperieren.
+### Haustaubenrassen (maximal zwei Tiere pro Käfig)
 
-1.2. Für Tiere, die der natürlichen Nahrungskette unterliegen, ist ein Sichtschutz ist erforderlich.
+Kleine Rassen: 40 x 40 x 40 cm
 
-1.3. Als Ausstellungsunterkünfte für Amphibien dürfen nur außer in Terrarien und Aquarien Klarsichtboxen, die über eine ausreichende Belüftung verfügen müssen, verwendet werden.
+Mittelgroße Rassen: 50 x 50 x 50 cm
 
-1.4. Die Ausstellungsunterkünfte sind erforderlichenfalls mit einem geeigneten Bodensubstrat zur Aufnahme von Ausscheidungen auszustatten.
+Große Rassen: 60 x 60 x 60 cm
 
-1.5. Bei Amphibien hat die Seitenlänge der Ausstellungsunterkunft der eineinhalbfachen Kopf-Rumpflänge des angebotenen Tieres zu entsprechen.
+Werden Tauben in größeren als den angeführten Käfigen untergebracht, so kann die Besatzdichte unter Berücksichtigung der Verträglichkeit der Tiere erhöht werden, sofern die halbe Bodenfläche frei bleibt.
 
-1.6. Die Ausstellungsunterkünfte für Fische müssen größenmäßig den Anforderungen der angebotenen Tiere entsprechen. Behälter mit einem Wasservolumen von weniger als einem Liter dürfen nicht verwendet werden.
+### Hühnervögel ausgenommen Fasane und Puten (maximal zwei Tiere pro Käfig)
 
-1.7. Werden Fische in Beuteln angeboten, so müssen diese ausreichend groß sein. Außer bei kleinen Fischen (weniger als fünf cm Körperlänge) muss jedem Fisch ein Wasservolumen von ca. einem Liter zur Verfügung stehen.
+Kleine Rassen (sowie Rebhühner und Steinhühner): 50 x 50 x 50 cm Mittelgroße Rassen (sowie Perlhühner): 60 x 60 x 60 cm Große Rassen: 70 x 70 x 70 cm
 
-1.8. Das Luftvolumen muss mindestens das Doppelte des Wasservolumens betragen. Die Beutel müssen so aufgestellt werden, dass sie besichtigt werden können, ohne sie anheben zu müssen.
+### Enten (maximal zwei Tiere pro Käfig): 70 x 70 x 70 cm
 
-1.9. Das Anbieten von Fischen in Beuteln darf höchstens zwei Stunden dauern.
+### Gänse, Puten und Fasane (maximal zwei Tiere pro Käfig): 100 x 100 x 100 cm
 
-1.10. Die Behältnisse sind in einer Mindesthöhe von 70 cm (Tischhöhe) aufzustellen.
+Wird Geflügel in größeren als den angeführten Käfigen untergebracht, so kann die Besatzdichte unter Berücksichtigung der Verträglichkeit der Tiere erhöht werden, sofern die halbe Bodenfläche frei bleibt.
 
-1.11. Das Beklopfen und das Schütteln der Behälter sind verboten.
+### Pfaue
 
-2. Wasserbeschaffenheit
+Pfaue sind in verletzungssicheren Transportkisten anzubieten. Die Gesamtverweildauer von Pfauen bei der Veranstaltung darf drei Stunden nicht übersteigen.
 
-2.1. Um ein starkes Absinken des Wasserspiegels in den Behältern während der Börse zu verhindern, ist nach Bedarf Wasser nachzufüllen.
+### Wachteln
 
-2.2. Die Wassertemperatur und Wasserqualität in den Behältnissen muss während der gesamten Veranstaltungsdauer den Bedürfnissen der jeweils angebotenen Fische entsprechen.
+Aufbaumende Wachteln (zB Virginiawachtel) dürfen nur in Käfigen mit den Mindestmaßen 40 x 40 x 40 cm angeboten werden. Es dürfen nicht mehr als zwei Tiere pro Käfig untergebracht werden. Für alle anderen Vogelarten gelten die Mindestmaße gemäß Anlage 4.
 
-3. Überwachung
+### II. Für Tausch- und Erwerbsbörsen mit Vögeln gelten zusätzlich die folgenden Anforderungen:
 
-Die angebotenen Tiere sind ständig durch den Anbieter zu beaufsichtigen. Im Bedarfsfall hat er eine andere Person mit der Überwachung zu beauftragen.
+1. Sonstige Anforderungen an Käfige
 
-Solange die Tierbörse öffentlich zugängig ist, hat eine qualifizierte und zuverlässige Aufsichtsperson über die Einhaltung dieser Bestimmungen zu wachen.
+1.1. Der Verantwortliche hat sicherzustellen, dass die Vögel nur in gereinigten und desinfizierten Käfigen untergebracht werden.
+
+1.2. Als Einstreu sind Holzgranulat, ein Gemisch aus Sägespänen und Sand oder andere saugfähige Materialien (z. B. Papiereinlagen) zu verwenden.
+
+1.3. Die Verwendung von Futter als Einstreu ist aus Hygienegründen verboten.
+
+1.4. Die Funktionsfähigkeit der Futter- und Tränkeeinrichtungen ist vom Verantwortlichen zu kontrollieren.
+
+2. Trinkwasser und Futter
+
+2.1. Tauben und Geflügel müssen, sofern sie sich länger als sechs Stunden in der Veranstaltungsstätte befinden, mit Futter und Wasser versorgt werden.
+
+2.2. Anderen Vögeln muss ständig Futter und Wasser zur Verfügung stehen.
+
+2.3. Es muss gewährleistet sein, dass auch rangniedrigere Tiere jederzeit Zugang zu Futter- und Wasserstellen haben.
+
+3. Ausstattung der Veranstaltungsstätte
+
+3.1. Räume, in denen Tausch- und Erwerbsbörsen mit Vögeln stattfinden, müssen gut belüftbar sein. Fenster und Türen, die unmittelbar ins Freie führen, müssen so gesichert sein, dass Vögel nicht entweichen können.
+
+3.2. Tauben, Hühner-, Enten- und Gänsevögel dürfen, in Abhängigkeit von der Witterung, auch auf Freiflächen, die den Veranstaltungsräumen angeschlossenen sind, angeboten werden.
+
+4. Temperatur
+
+Bei Tausch- und Erwerbsbörsen für Vögel darf die Raumtemperatur nicht unter 12°C absinken. Bei Geflügel und Papageienvögeln, die ganzjährig in Freivolieren mit Schutzräumen gehalten werden, kann die Umgebungstemperatur auf maximal 5°C absinken.
+
+5. Umgang
+
+Das Anbieten der Vögel hat so zu erfolgen, dass sie keinen gesundheitlichen Schaden nehmen können und in ihrem Verhalten nicht gestört werden.
+
+6. Überwachung
+
+6.1. Die angebotenen Tiere sind ständig durch den Anbieter zu beaufsichtigen. Im Bedarfsfall hat er eine andere Person mit der Überwachung zu beauftragen.
+
+6.2. Solange die Tierbörse öffentlich zugänglich ist, hat eine qualifizierte und zuverlässige Aufsichtsperson über die Einhaltung dieser Bestimmungen zu wachen.

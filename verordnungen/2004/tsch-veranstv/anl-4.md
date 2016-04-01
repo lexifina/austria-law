@@ -8,7 +8,7 @@
 
 - 1. Ausstellungskäfige für Farbkanarien, Gesangskanarien, Positurkanarien, Mischlinge, Cardueliden sowie in Größe und Verhalten vergleichbare Vögel (zB Sperlinge, Ammern, Laubsänger, etc.)
 
-Mindestfläche 540 cm², Mindesthöhe 29 cm²
+Mindestfläche 540 cm², Mindesthöhe 29 cm
 
 - 2. Ausstellungskäfige für rassenspezifische Positurkanarien Positurkanarien der Rassen Yorkshire und Frisé, etc. 28 x 17,6 x 38 cm (L x B x H)
 
@@ -82,11 +82,15 @@ Voliere: 1 x 1 x 2 m od. 2 m³
 
 zB: Goffinikakadu (C. goffini), Kleiner Gelbhaubenkakadu (C.s.sulphurea), Orangehaubenkakadu (C.s.citrinocristata)
 
-### Kakadus (Genus Cacatua) alle Arten über 38 cm Gesamtlänge Voliere: 2 x 1 x 2 m od. 4 m³
+### Kakadus (Genus Cacatua) alle Arten über 38 cm Gesamtlänge
 
-z.B.: Molukkenkakadu (C. moluccensis), Großer Gelbhaubenkakadu (C.g.galerita), Tritonkakadu (C. triton), Weißhaubenkakadu (C. alba)
+Voliere: 2 x 1 x 2 m od. 4 m³
 
-### Amazonen (Genus Amazona) alle Arten bis 38 cm Gesamtlänge Voliere: 1 x 1 x 2 m od. 2 m³
+z. B.: Molukkenkakadu (C. moluccensis), Großer Gelbhaubenkakadu (C.g.galerita), Tritonkakadu (C. triton), Weißhaubenkakadu (C. alba)
+
+### Amazonen (Genus Amazona) alle Arten bis 38 cm Gesamtlänge
+
+Voliere: 1 x 1 x 2 m od. 2 m³
 
 z.B: Blaustirnamazone (A. aestiva), Venezuelaamazone (A. amazonica)
 
