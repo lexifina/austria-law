@@ -4,9 +4,9 @@
 
 Benützungsvergütungen für Objekte der Burghauptmannschaft Österreich
 
-Im Jahr 2015 gemäß LA-V 2013 zu entrichtende Benützungsvergütungen
+Je Kalenderjahr gemäß LA-V 2013 zu entrichtende Benützungsvergütungen
 
-2015 (in Mio €)
+| Beträge in Mio. € |
 
 | UG 01: Präsidentschaftskanzlei | 0,552 |
 
