@@ -1,105 +1,37 @@
-Anlage
+### Anlage
 
-Amtlicher Stimmzettel
+## Amtlicher Stimmzettel
 
-für die Wahlen in den Landesausschuss
+## für die Wahlen in den Landesausschuss
 
-der Landeszahnärztekammer für .................
+## der Landeszahnärztekammer für ………………….
 
-am ...........................
+am ..............................................................
 
-Wahlkreis ....................
+Wahlkreis ...................................................
 
-____________________________________________________________________
+| Funktion | Wahlvorschlag 1 Bezeichnung | Wahlvorschlag 2 Bezeichnung | Wahlvorschlag 3 Bezeichnung |
 
-Funktion Wahl- Wahl- Wahl-
+| Gesamter Wahlvorschlag | O | O | O |
 
-vorschlag 1 vorschlag 2 vorschlag 3
+| Präsident/Präsidentin | O N. Name | O N. Name | O N. Name |
 
-Bezeichnung Bezeichnung Bezeichnung
+| Vizepräsident/Vizepräsidentin | O N. Name | O N. Name | O N. Name |
 
-____________________________________________________________________
+| Zweiter Vizepräsident/ Zweite Vizepräsidentin | O N. Name | O N. Name | O N. Name |
 
-Gesamter Wahlvorschlag O O O
+| Finanzreferent/Finanzreferentin Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
 
-____________________________________________________________________
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
 
-Präsident/Präsidentin O N. Name O N. Name O N. Name
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
 
-____________________________________________________________________
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
 
-Vizepräsident/
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
 
-Vizepräsidentin O N. Name O N. Name O N. Name
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
 
-____________________________________________________________________
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
 
-Finanzreferent/
-
-Finanzreferentin O N. Name O N. Name O N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
-
-Referent/Referentin für N. Name N. Name N. Name
-
-... O O O
-
-Sukzessor/Sukzessorin N. Name N. Name N. Name
-
-____________________________________________________________________
+| Referent/Referentin für … Sukzessor/Sukzessorin | N. Name O N. Name | N. Name O N. Name | N. Name O N. Name |
