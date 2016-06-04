@@ -4,4 +4,4 @@
 
 ### Vorderseite und Rückseite
 
-/Dokumente/Bundesnormen/NOR40160375/image001.png
+/Dokumente/Bundesnormen/NOR40181560/hauptdokument.img1is.png
