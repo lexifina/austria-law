@@ -6,18 +6,18 @@
 
 | Ausbildungsziele: – Orientierung im hierarchischen Gefüge der Justizwache – Überblick über die Ausbildung – Vorbereitung auf den Praxisblock 1 |
 
-| Phase 2: Praxisblock 1 – begleitende Einführung in das Arbeitsfeld | 10 Wochen |
+| Phase 2: Praxisblock 1 – begleitende Einführung in das Arbeitsfeld | 8 Wochen |
 
-| Ausbildungsziele: – Kenntnis der Arbeitsabläufe in Justizanstalten – Kenntnis der Aufgaben eines gerichtlichen Gefangenenhauses und einer Strafvollzugsanstalt – Sensibilisierung für den Umgang mit Dienstwaffen und Ausbildung an den Dienstwaffen – Reflexion der Leistungen mit dem Ausbildungsleiter |
+| Ausbildungsziele: – Kenntnis der Arbeitsabläufe in Justizanstalten – Kenntnis der Aufgaben eines gerichtlichen Gefangenenhauses und einer Strafvollzugsanstalt – Umgang mit den Dienstwaffen Pfefferspray und Gummiknüppel – Reflexion der Leistungen mit dem Ausbildungsleiter |
 
-| Phase 3: Berufsspezifische Grundlagen | 18 Wochen |
+| Phase 3: Berufsspezifische Grundlagen | 24 Wochen |
 
-| Ausbildungsziele: – Kenntnis der rechtlichen und organisatorischen Bestimmungen für den Justizwachdienst – Grundwissen über humanwissenschaftliche Ausbildungsbereiche – Arbeit in der Integrierten Vollzugsverwaltung – Abschluss eines Großteils der Theorieausbildung |
+| Ausbildungsziele: – Kenntnis der rechtlichen und organisatorischen Bestimmungen für den Justizwachdienst – Ausbildung an allen Dienstwaffen – Grundwissen über humanwissenschaftliche Ausbildungsbereiche – Arbeit in der Integrierten Vollzugsverwaltung – Abschluss eines Großteils der Theorieausbildung |
 
-| Phase 4: Praxisblock 2 – Integration in das Arbeitsfeld | 17 Wochen |
+| Phase 4: Praxisblock 2 – Integration in das Arbeitsfeld | 13 Wochen |
 
-| Ausbildungsziele: – Kenntnis der Aufgaben in der Stammanstalt – selbständige Dienstverrichtung in verschiedenen Anstaltsbereichen – Verrichtung des Nachtdienstes in der Stammanstalt – Reflexion der Leistungen mit dem Ausbildungsleiter |
+| Ausbildungsziele: – Kenntnis der Aufgaben in der Stammanstalt – selbständige Dienstverrichtung in verschiedenen Anstaltsbereichen – Verrichtung des Nachtdienstes in der Stammanstalt – Reflexion der Leistungen mit dem Anstaltsleiter |
 
 | Phase 5: Vertiefung und Abschluss | 4 Wochen |
 
-| Ausbildungsziele: – Vertiefung und Vernetzung des erworbenen Wissens – Erarbeiten einer schriftlichen Arbeit in Form eines Projekts – Vorbereitung auf die Dienstprüfung im Selbststudium – Ablegung der Dienstprüfung |
+| Ausbildungsziele: – Vertiefung und Vernetzung des erworbenen Wissens – Schriftliche Arbeiten – Vorbereitung auf die Dienstprüfung im Selbststudium – Ablegung der Dienstprüfung |

@@ -1,85 +1,105 @@
 ### Anlage 3
 
-## Muster – Formblatt „Zeugnis“ gemäß § 21 Abs. 1
+### Muster – Formblatt „Zeugnis“ gemäß § 21 Abs. 1
 
-## DIENSTPRÜFUNGSZEUGNIS
+### DIENSTPRÜFUNGSZEUGNIS
 
-## (E2b-Prüfung)
+### (E2b-Prüfung)
 
-## Herr/Frau
+Herr/Frau
 
-## ............................., geboren am ............................ in ................................
+| ..................................................., geboren am.................. in ..................... |
 
-hat die nachstehende Prüfungsgegenstände umfassende Dienstprüfung nach der Verordnung der Bundesministerin für Justiz über die Grundausbildung für die Verwendungsgruppe E2b im Bereich der Justizanstalten, BGBl. II Nr. 124/2006, bestanden und daher die Grundausbildung nach dieser Verordnung erfolgreich abgeschlossen.
+hat die nachstehende Prüfungsgegenstände umfassende Dienstprüfung nach der Verordnung des Bundesministers für Justiz über die Grundausbildung für die Verwendungsgruppe E2b im Bereich der Justizanstalten, BGBl. II Nr. 137/2016, b e s t a n d e n und daher die Grundausbildung nach dieser Verordnung erfolgreich abgeschlossen.
 
 | Prüfungsgegenstände der Teilprüfungen gemäß § 14 Abs. 2 und Anlage 2.3 der Verordnung | Ausbildungs-stunden | Besondere Hinweise 1) |
 
-| Bildungsbereich Grundzüge der Rechtswissenschaften und für den Dienst in Justizanstalten notwendige Vorschriftenkenntnisse sowie Aufbau und Organisation der Justizanstalten |
+| Bildungsbereich Grundzüge der Rechtswissenschaften und für den Dienst in Justizanstalten notwendige Vorschriftenkenntnisse sowie Aufbau und Organisation der Justizanstalten | 292 |
 
-| 1. | Strafvollzugsrecht (einschließlich Group Counselling) | 84 |
+| 1. | Strafvollzugsrecht (inklusive Jugend-, Frauen-, Maßnahmenvollzug und Group Counselling) |
 
-| 2. | Exekutivbefugnisse und Sicherheit | 52 |
+| 2. | Berufskunde |
 
-| 3. | Straf- und Strafverfahrensrecht | 54 |
+| 3. | Exekutivbefugnisse und Sicherheit |
 
-| 4. | Grundzüge der Pönologie und Kriminologie | 4 |
+| 4. | Straf- und Strafverfahrensrecht |
 
-| 5. | Dienstrecht | 40 |
+| 5. | Grundzüge der Pönologie und Kriminologie |
 
-| 6. | Verfassungsrecht, Menschenrechte im Überblick, Verwaltungsrecht und politische Bildung | 32 |
+| 6. | Dienstrecht (inklusive Reisegebührenvorschrift) |
 
-| 7. | Wirtschaftliches Handeln in Justizanstalten | 16 |
+| 7. | Verfassungsrecht, Verwaltungsrecht und politische Bildung (inklusive Menschenrechtstraining) |
 
-| Bildungsbereich Grundzüge der Humanwissenschaften |
+| 8. | Berufsethik |
 
-| 8. | Psychologie | 16 |
+| 9. | Wirtschaftliches Handeln in Justizanstalten |
 
-| 9. | Psychiatrie | 20 |
+| 10. | Brandschutz |
 
-| 10. | Erweiterte Erste Hilfe | 16 |
+| Bildungsbereich Grundzüge der Humanwissenschaften | 136 |
 
-| 11. | Sozialarbeit | 8 |
+| 11. | Psychologie |
 
-| 12. | Fremde Kulturen | 16 |
+| 12. | Psychiatrie |
 
-| 13. | Drogen | 20 |
+| 13. | Erste Hilfe |
 
-| Bildungsbereich Persönlichkeitsentwicklung |
+| 14. | Sozialarbeit |
 
-| 14. | Soziales Kompetenztraining | 24 |
+| 15. | Interkulturelle Kompetenz |
 
-| 15. | Mentale und körperliche Fitness | 24 |
+| 16. | Drogen |
 
-| 16. | Gesprächsführung und Kommunikation | 24 |
+| 17. | Umgang mit radikalisierten und extremistischen Inhaftierten |
 
-| 17. | Außergewöhnliche Belastungssituationen | 24 |
+| 18. | Grundzüge der Pädagogik, Sozialpädagogik und Freizeitgestaltung |
 
-| Bildungsbereich exekutivdienstliche Besonderheiten des Justizwachdienstes bzw. des Dienstes in Justizanstalten |
+| 19. | Diversität und Gender Mainstream |
 
-| 18. | AEK-Ausbildung (Anwendung einsatzbezogener Köpergewalt) unter Berücksichtigung der Bedeutung der Menschenrechte im Strafvollzug | 46 |
+| 20. | Seelsorge |
 
-| Bildungsbereich Sprachen und Kommunikation mittels moderner Technologien |
+| Bildungsbereich Persönlichkeitsentwicklung | 124 |
 
-| 19. | Fachenglisch | 32 |
+| 21. | European Communication Certificate (Eco-C; inklusive Social Media Führerschein) |
 
-| 20. | Umgang mit moderner Informationstechnologie | 56 |
+| 22. | Mentale und körperliche Fitness |
 
-| Administration, „Lernen lernen“ und Lerneinheiten/Selbststudium | 112 |
+| 23. | Außergewöhnliche Belastungssituationen |
 
-| Ausbildungsstunden (insgesamt) | 720 |
+| 24. | Affektkontrolltraining Impulstag |
 
-| schriftliche Prüfung gemäß § 16 Abs. 1 der Verordnung (.............................................................................................................................. 2)) |
+| Bildungsbereich exekutivdienstliche Besonderheiten des Justizwachdienstes bzw. des Dienstes in Justizanstalten | 200 |
+
+| 25. | AEK-Ausbildung (Anwendung einsatzbezogener Köpergewalt) unter Berücksichtigung der Bedeutung der Menschenrechte im Strafvollzug |
+
+| 26. | Vollzugliches Handlungstraining |
+
+| 27. | Dokumentensicherheit und Personenverifizierung |
+
+| 28. | Meldungs- und Berichtswesen |
+
+| 29. | Ausbildung an allen Dienstwaffen |
+
+| Bildungsbereich Sprachen und Kommunikation mittels moderner Technologien | 96 |
+
+| 30. | Fachenglisch |
+
+| 31. | Umgang mit moderner Informationstechnologie |
+
+| Administration, „Lernen lernen“ und Lerneinheiten, Evaluation, Dispositionsstunden | 120 |
+
+| Ausbildungsstunden (insgesamt) | 968 |
+
+| schriftliche Prüfung gemäß § 16 Abs. 1 der Verordnung (..................................................................................................................................2)) |
 
 | mündliche Abschlussprüfung gemäß § 16 Abs. 3 der Verordnung |
 
-## ..........., am ..................
+..........., am .......................
 
-## _____________________________________________
+___________________________________
 
-## (Vorsitzender der Prüfungskommission)
+(Vorsitzender der Prüfungskommission)
 
-________________
+| 1) allfällige Auszeichnungen oder Anrechnungen |
 
-1) allfällige Auszeichnungen oder Anrechnungen
-
-2) Thema bzw. schlagwortartige Beschreibung der schriftlichen Prüfungsarbeit
+| 2) Thema bzw. schlagwortartige Beschreibung der schriftlichen Prüfungsarbeit |

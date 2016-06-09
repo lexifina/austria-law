@@ -4,7 +4,7 @@
 
 | Ausbildungswoche 1 – Wiederholung |
 
-| – gezielte Prüfungsvorbereitung durch Überprüfung des Wissensstands mittels WBT-Systemen (Web Based Teaching), Wiederholung der Lerninhalte, Aufarbeitung von Defiziten – Projektaufgaben zur Aufarbeitung von Differenzen zwischen theoretischen Inhalten und Arbeitswirklichkeit |
+| – gezielte Prüfungsvorbereitung durch Überprüfung des Wissensstands, Wiederholung der Lerninhalte, Aufarbeitung von Defiziten – Aufarbeitung von Differenzen zwischen theoretischen Inhalten und Arbeitswirklichkeit |
 
 | Ausbildungswoche 2 – Vernetzung |
 
@@ -16,4 +16,4 @@
 
 | Ausbildungswoche 4 – Prüfungsphase |
 
-| – „Lernstunden“ für die Prüfungsvorbereitung an den letzten drei Tage vor der Abschlussprüfung – allenfalls Informationen und Rückfragemöglichkeiten im angemessenen Umfang mit erfahrenen Lehrbeauftragten oder Prüfern |
+| – Sonderurlaub bis zu drei Tagen für die Prüfungsvorbereitung vor der Abschlussprüfung – allenfalls Informationen und Rückfragemöglichkeiten im angemessenen Umfang mit erfahrenen Lehrbeauftragten oder Prüfern |
