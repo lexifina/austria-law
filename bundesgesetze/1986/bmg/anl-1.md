@@ -446,7 +446,7 @@ Verwaltung der Anteilsrechte des Bundes an den auf Grund des Poststrukturgesetze
 
 Angelegenheiten der ÖIAG und deren Beteiligungen.
 
-- 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen.
+- 7. Angelegenheiten der Wirtschaftstreuhänder auf dem Gebiet der Beratung und Vertretung in Abgaben- und Finanzstrafsachen und Angelegenheiten der Aufsicht über die Abschlussprüfung einschließlich der Legistik.
 
 - 8. Finanzielle Kriegsschadensangelegenheiten einschließlich der Rückstellungs- und Rückgabeangelegenheiten.
 
