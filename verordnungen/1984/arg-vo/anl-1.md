@@ -44,7 +44,7 @@ getrockneten und geschwefelten Hopfens.
 
 Ernten sowie die Einbringung und Lagerung der Ernte, wenn dies mit Rücksicht auf die Verderblichkeit der Produkte und die Witterung erforderlich ist.
 
-- 7. Forstaufsicht, Forst-, Jagd- und Fischereibetriebs- und schutzdienst
+- 7. Forstaufsicht, Forst-, Jagd- und Fischereibetriebs- und -schutzdienst
 
 Alle Tätigkeiten, die in diesem Zusammenhang unbedingt erforderlich sind.
 
@@ -74,7 +74,7 @@ Beschicken der Öfen, Überwachen des Brennprozesses und Ziehen des Materials.
 
 - 5. Gipsbrennereien
 
-Kontinuierlich betriebene Gipsbrenn- und trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
+Kontinuierlich betriebene Gipsbrenn- und -trocknungsanlagen. Beschicken der Brennanlagen, Überwachen des Brenn- und Trocknungsprozesses und Ziehen bzw. Abtransport des gebrannten Materials.
 
 - 5a. Gipskartonplattenerzeugung
 
@@ -164,7 +164,7 @@ Schweiß- und Schneidearbeiten an Großgußstücken und legierten Gußstücken, 
 
   - a) Beschicken und Bedienen der Anlagen, Entnahme, Löschen sowie die unbedingt notwendige Prüfung des Produktes;
 
-  - b) Bedienung der Massegalvanikanlagen in Verbindung mit Zinktrommelstraßen, bei denen die Abwasserentgiftung und neutralisation durch eine automatische Kontrolle über PH-Schreiber erfolgt.
+  - b) Bedienung der Massegalvanikanlagen in Verbindung mit Zinktrommelstraßen, bei denen die Abwasserentgiftung und -neutralisation durch eine automatische Kontrolle über PH-Schreiber erfolgt.
 
 - 3. Metallurgische Produkte
 
@@ -970,7 +970,7 @@ Zuleitungen von Einsatzstoffen, Bedienung und Wartung von Anlagen zum Destillier
 
 Die Bedienung der Blähöfen, der Mischstationen, der Schüttstationen und des Formstranges einschließlich Abnahme, Schneiden, Schleifen und Lagern.
 
-- 49. Herstellung von elastomeren Hochleistungsindustriewalzenbezügen Fertigung des Walzenunter- und überbaues und alle im vollkontinuierlichen Betrieb damit verbundenen Fertigungsstufen.
+- 49. Herstellung von elastomeren Hochleistungsindustriewalzenbezügen Fertigung des Walzenunter- und -überbaues und alle im vollkontinuierlichen Betrieb damit verbundenen Fertigungsstufen.
 
 - 50. Herstellen von Compact-Discs
 
@@ -1016,7 +1016,7 @@ Anlagen zur Wasserversorgung
 
   - a) Unbedingt erforderliche Arbeiten zur Aufrechterhaltung des kontinuierlichen Betriebes dieser Anlagen;
 
-  - b) Arbeiten, die aus technischen Gründen nur bei einer Betriebseinschränkung oder abschaltung durchgeführt werden können.
+  - b) Arbeiten, die aus technischen Gründen nur bei einer Betriebseinschränkung oder -abschaltung durchgeführt werden können.
 
 - 2. Fernleitungssysteme zum Transport von Erdöl, Erdölprodukten Arbeiten zur Aufrechterhaltung des kontinuierlichen Betriebes dieser Fernleitungssysteme.
 
@@ -1222,7 +1222,7 @@ Badeaufsicht; Betreuung der technischen Anlagen; Wartung der Sauna; Reinigung; V
 
 Fußpflege, Kosmetik und Massage während der zulässigen Betriebszeiten.
 
-- 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
+- 7. Betriebe des Freizeit- oder Fremdenverkehrsbereiches wie Parkanlagen, Campingplätze, Sportbetriebe (zB Bootsvermietung, Sportgeräteverleih, Eislaufplätze, Golfplätze, Kegelbahnen, Minigolf-, Miniaturgolf-, Kleingolfplätze, Tennisplätze, Tennishallen, Tischtennisanlagen), Schischulen, Tanzschulen, Spielhallen, Spielautomatenaufsteller und -verleiher (einschließlich Musikautomaten), Sehenswürdigkeiten, persönliche Dienstleistungen im Fremdenverkehr wie Gepäckträger, Fremdenführer, Parkplatzbewacher, Lotsen Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste oder Kunden unbedingt erforderlich sind.
 
 - 8. Veranstaltungen im öffentlichen Interesse zur Förderung der Verkehrssicherheit und des Umweltschutzes
 
@@ -1260,7 +1260,7 @@ an Sonn- und Feiertagen von 10.00 Uhr bis 19.00 Uhr Alle Tätigkeiten, die zur A
 
   - a) Filmproduktionsunternehmung und Filmaufnahmeateliervermietung
 
-Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwicklung und zusammenstellung; die Filmvorführung und die Arbeit des administrativen Aufsichtspersonals mit Beschränkung auf die hiebei unumgänglich notwendigen Personen; dies gilt auch für die Magnetbandtechnik.
+Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwicklung und -zusammenstellung; die Filmvorführung und die Arbeit des administrativen Aufsichtspersonals mit Beschränkung auf die hiebei unumgänglich notwendigen Personen; dies gilt auch für die Magnetbandtechnik.
 
   - b) Filmleihanstalt
 
@@ -1527,6 +1527,22 @@ Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zu
   - d) die Anleitung der Eltern zur Abwicklung der Übergabe und Rückgabe des Kindes, wenn diese Anleitung außerhalb der Wochenend- bzw. Feiertagsruhe nicht möglich ist;
 
   - e) die Kontaktaufnahme und die Kontaktbeobachtung im Rahmen von Erhebungen aufgrund eines richterlichen Auftrags oder infolge besonderer Lebensumstände, wie etwa Fremdunterbringung des Kindes oder auswärtiger Wohnumgebung des Elternteils, der mit dem Kind nicht im gemeinsamen Haushalt lebt.
+
+- 29. Sozialpädagogische Betreuung von Insass/innen in Einrichtungen des Straf- und Maß-nahmenvollzuges (Jugendliche und junge Erwachsene) durch Sozialpädagog/innen
+
+  - a) die zur Prävention von Krisensituationen bzw. zur Unterstützung in akuten Krisen mit dem Ziel der Vermeidung von Selbst- und Fremdbeschädigungen notwendige sozialpädagogische Betreuung;
+
+  - b) die Ermöglichung von Sozialkontakten innerhalb und außerhalb der Einrichtungen zur Stärkung sozialer Kompetenzen insbesondere familiärer sozialer Bindungen;
+
+  - c) die Lernbetreuung zur Förderung von Kompetenzen, die eine Resozialisierung begünstigen;
+
+  - d) die Durchführung freizeitpädagogischer Aktivitäten zur Unterstützung der Rehabilitation und Reintegration.
+
+- 30. Expert/innen in der Justiz gemäß § 2 Abs. 5a des Justizbetreuungsagentur-Gesetzes, BGBl. I Nr. 101/2008, deren spezifische Fachkenntnis innerhalb der Justiz nicht verfügbar, aber für die Bearbeitung komplexer oder besonders umfangreicher Ermittlungsverfahren oder gerichtlicher Verfahren zweckmäßig ist
+
+  - a) die notwendige Beratung von Justiz- und Exekutivorganen während Hausdurchsuchungen, die während der Wochenend- und Feiertagsruhe durchgeführt werden müssen bzw. mit Beginn der Wochenend- und Feiertagsruhe nicht unterbrochen werden können oder auf Grund der sich ergebenden Ermittlungsergebnisse zeitlich in die Wochenend- und Feiertagsruhe hinein ausgedehnt werden müssen;
+
+  - b) die notwendige Teilnahme an Vorbesprechungen zu Hausdurchsuchungen, die auf Grund des Termins der Hausdurchsuchung während der Wochenend- und Feiertagsruhe stattfinden müssen.
 
 ### XVII. Handel
 
