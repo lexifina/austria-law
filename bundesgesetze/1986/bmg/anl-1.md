@@ -116,7 +116,7 @@ Allgemeine Angelegenheiten des Verwaltungsmanagements, insbesondere
 
   - a) allgemeine Angelegenheiten der Sicherung einer bürgernahen, wirtschaftlichen, sparsamen, wirkungsorientierten und zweckmäßigen Verwaltungsorganisation sowie eines solchen Verwaltungsmanagements, soweit diese nicht in den Wirkungsbereich des Bundesministeriums für Finanzen fallen;
 
-  - b) allgemeine Angelegenheiten der Verwaltungsreform und innovation und des ressortübergreifenden Wirkungscontrollings jeweils einschließlich der Koordinierung mit Ausnahme der Angelegenheiten der Rechtsbereinigung;
+  - b) allgemeine Angelegenheiten der Verwaltungsreform und -innovation und des ressortübergreifenden Wirkungscontrollings jeweils einschließlich der Koordinierung mit Ausnahme der Angelegenheiten der Rechtsbereinigung;
 
   - c) zentrale Koordination der Gleichstellung in der Wirkungsorientierung durch die Wirkungscontrollingstelle des Bundes;
 
@@ -334,7 +334,7 @@ Evaluierung der Konsumentenpolitik, Verbraucherforschung, Verbraucherbildung, Ve
 
 Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
 
-## D. Bundesministerium für Bildung und Frauen
+## D. Bundesministerium für Bildung
 
 - 1. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfasst ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft fällt; Kindergarten- und Hortwesen.
 
@@ -344,11 +344,7 @@ Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht u
 
 - 4. Angelegenheiten der schulischen Stiftungen und Fonds.
 
-- 5. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
-
-- 6. Koordination in Angelegenheiten des Gender Mainstreaming.
-
-- 7. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+(Anm.: Z 5 bis 7 aufgehoben durch BGBl. I Nr. 49/2016
 
 ## E. Bundesministerium für Familien und Jugend
 
@@ -476,7 +472,7 @@ Angelegenheiten des Rechnungswesens, der Verrechnung einschließlich der ERechnu
 
 - 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
 
-## G. Bundesministerium für Gesundheit
+## G. Bundesministerium für Gesundheit und Frauen
 
 - 1. Angelegenheiten des Gesundheitswesens.
 
@@ -486,7 +482,7 @@ Allgemeine Gesundheitspolitik.
 
 Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung einschließlich des überregionalen Gesundheitskrisenmanagements.
 
-Strukturpolitik und planung, Gesundheitssystementwicklung. Leistungsorientierte Finanzierung von Gesundheitsdienstleistungen, Informations- und Klassifikationssysteme im Gesundheitswesen, Gesundheitsberichterstattung, Qualität im Gesundheitswesen, Gesundheitsinformatik und Gesundheitstelematik.
+Strukturpolitik und -planung, Gesundheitssystementwicklung. Leistungsorientierte Finanzierung von Gesundheitsdienstleistungen, Informations- und Klassifikationssysteme im Gesundheitswesen, Gesundheitsberichterstattung, Qualität im Gesundheitswesen, Gesundheitsinformatik und Gesundheitstelematik.
 
 Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
 
@@ -560,7 +556,11 @@ Aus-, Fort- und Weiterbildung des Personals der öffentlichen Nahrungsmittelkont
 
 Dazu gehören insbesondere auch die Legistik und die Aufsicht in diesen Angelegenheiten.
 
-(Anm.: Z 7 bis 13 aufgehoben durch BGBl. I Nr. 3/2009)
+- 7. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
+
+- 8. Koordination in Angelegenheiten des Gender Mainstreaming.
+
+- 9. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
 
 ## H. Bundesministerium für Inneres
 
@@ -924,7 +924,7 @@ Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle, Erdöl und Erdgas.
 
 Dazu gehören insbesondere auch Angelegenheiten der staatlichen Beihilfen und der Wettbewerbskontrolle.
 
-(Anm.: Z 7 und 8 aufgehoben durch BGBl. I Nr. 16/2000)
+(Anm.: Z 7 bis 8 aufgehoben durch BGBl. I Nr. 16/2000)
 
 - 9. Angelegenheiten des Tourismus.
 
@@ -954,7 +954,7 @@ Verwaltung der Anteilsrechte des Bundes an den Unternehmungen im Sinne des Bunde
 
 - 17. Verkehr auch mit anderen österreichischen Vertretungsbehörden als der in Z 16 genannten im Ausland in Angelegenheiten der Z 14 im Wege des Bundesministeriums für Europa, Integration und Äußeres.
 
-(Anm.: Z 18 und 19 aufgehoben durch BGBl. I Nr. 17/2003)
+(Anm.: Z 18 bis 19 aufgehoben durch BGBl. I Nr. 17/2003)
 
 - 20. Angelegenheiten der wirtschaftlichen Landesverteidigung einschließlich der Koordination der wirtschaftlichen Landesverteidigung.
 
