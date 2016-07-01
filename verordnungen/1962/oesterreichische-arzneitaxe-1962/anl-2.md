@@ -32,7 +32,7 @@
 
 | Alaun / Gebrannter *) | 10 | 71 |
 
-| Allantoin | 1 | 150 |
+| Allantoin | 1 | 169 |
 
 | Allylsenföl | 1 | 83 |
 
@@ -64,7 +64,7 @@
 
 | Ammoniak-Lösung / Konzentrierte | 10 | 24 |
 
-| Ammoniak-Lösung 11 % | 100 | 80 |
+| Ammoniak-Lösung 11 % | 100 | 127 |
 
 | Ammoniumacetat krist.gereinigt *) | 10 | 89 |
 
@@ -126,7 +126,7 @@
 
 | Ascorbinsäure | 1 | 8 |
 
-| Atropinsulfat | 0.1 | 299 |
+| Atropinsulfat | 0.1 | 338 |
 
 | Attichwurzel *) | 10 | 31 |
 
@@ -242,7 +242,7 @@
 
 | Bilsenkrautöl *) | 10 | 322 |
 
-| Bimsstein (pulv.) *) | 10 | 10 |
+| Bimsstein (pulv.) | 10 | 11 |
 
 | Biobase | 10 | 59 |
 
@@ -312,7 +312,7 @@
 
 | Brennesselwurzel *) | 10 | 33 |
 
-| Brennnesselblätter | 10 | 22 |
+| Brennnesselblätter | 10 | 25 |
 
 | Brillantgrün *) | 1 |
 
@@ -338,7 +338,7 @@
 
 | Calciumcarbonat | 10 | 25 |
 
-| Calciumcarbonat / zur äußerl. Anwendung *) | 100 | 32 |
+| Calciumcarbonat / zur äußerl. Anwendung | 100 | 37 |
 
 | Calciumchlorid / Getrocknetes *) | 10 | 48 |
 
@@ -350,7 +350,7 @@
 
 | Calciumgluconat | 10 | 114 |
 
-| Calciumglycerophosphat | 10 | 330 |
+| Calciumglycerophosphat | 10 | 373 |
 
 | Calciumhydrogenphosphat-Dihydrat | 10 | 86 |
 
@@ -368,7 +368,7 @@
 
 | Campher (D-Campher) | 10 | 345 |
 
-| Campher / Racemischer | 10 | 58 |
+| Campher / Racemischer | 10 | 51 |
 
 | Campherliniment / Flüchtiges | 100 | 619 |
 
@@ -390,7 +390,7 @@
 
 | Carmellose-Natrium | 10 | 192 |
 
-| Carnaubawachs | 10 | 153 |
+| Carnaubawachs | 10 | 171 |
 
 | Cascararinde | 10 | 92 |
 
@@ -412,7 +412,7 @@
 
 | Cetrimid | 1 |
 
-| Cetylalkohol | 10 | 63 |
+| Cetylalkohol | 10 | 76 |
 
 | Cetylpalmitat | 10 | 53 |
 
@@ -438,7 +438,7 @@
 
 | Chinindihydrochlorid | 1 |
 
-| Chininhydrochlorid | 1 | 219 |
+| Chininhydrochlorid | 1 | 243 |
 
 | Chininsulfat | 1 | 201 |
 
@@ -470,9 +470,9 @@
 
 | Chlortetracyclinhydrochlorid | 1 |
 
-| Cholesterol | 1 | 156 |
+| Cholesterol | 1 | 180 |
 
-| Cholinchlorid | 1 | 42 |
+| Cholinchlorid | 1 | 48 |
 
 | Choriongonadotropin | 0,1 |
 
@@ -508,9 +508,9 @@
 
 | Codeinhydrochlorid-Dihydrat | 0.1 | 58 |
 
-| Codeinphosphat-Hemihydrat | 0.1 | 40 |
+| Codeinphosphat-Hemihydrat | 0.1 | 48 |
 
-| Coffein | 1 | 12 |
+| Coffein | 1 | 14 |
 
 | Coffeincitrat | 1 | 12 |
 
@@ -586,15 +586,13 @@
 
 | Diphenhydraminhydrochlorid | 1 | 67 |
 
-| Dipropar (R) | 10 | 37 |
-
 | Diprophyllin | 1 |
 
 | Disulfiram | 1 |
 
-| Dithranol | 0.1 | 128 |
+| Dithranol | 0.1 | 153 |
 
-| Doritin (R) | 10 | 30 |
+| Doritin (R) | 10 | 36 |
 
 | Dostenkraut | 10 | 28 |
 
@@ -698,7 +696,7 @@
 
 | Essigsäure 35 % | 10 | 14 |
 
-| Essigsäure 99 % | 10 | 30 |
+| Essigsäure 99 % | 10 | 37 |
 
 | Estradiolbenzoat | 0,1 | 237 |
 
@@ -734,7 +732,7 @@
 
 | Eucalyptusblätter | 10 | 37 |
 
-| Eucalyptusöl | 1 | 11 |
+| Eucalyptusöl | 1 | 13 |
 
 | Eucerinum (R) cum Aqua | 10 | 35 |
 
@@ -744,7 +742,7 @@
 
 | Eucerinum W/O-Grundlage (R) | 10 | 28 |
 
-| Eugenol | 1 | 115 |
+| Eugenol | 1 | 135 |
 
 | Excipial Hydrocreme (R) | 10 | 32 |
 
@@ -784,7 +782,7 @@
 
 | Flufenaminsäure *) | 1 |
 
-| Fluorescein-Natrium | 0.1 | 27 |
+| Fluorescein-Natrium | 0.1 | 33 |
 
 | Folsäure | 0,1 | 84 |
 
@@ -816,7 +814,7 @@
 
 | Gallentee 1 | 10 | 36 |
 
-| Gallentee 2 | 10 | 32 |
+| Gallentee 2 | 10 | 43 |
 
 | Gallentee 3 | 10 | 36 |
 
@@ -930,7 +928,7 @@
 
 | Heidekraut *) | 10 | 24 |
 
-| Heidelbeerblätter *) | 10 | 38 |
+| Heidelbeerblätter | 10 | 42 |
 
 | Heidelbeeren / Getrocknete | 10 | 84 |
 
@@ -942,7 +940,7 @@
 
 | Hibiscusblüten | 10 | 28 |
 
-| Himbeerblätter *) | 10 | 24 |
+| Himbeerblätter | 10 | 27 |
 
 | Himbeersirup *) | 10 | 25 |
 
@@ -962,7 +960,7 @@
 
 | Holundermus *) | 10 |
 
-| Holzessig / Gereinigter | 100 | 473 |
+| Holzessig / Gereinigter | 100 | 598 |
 
 | Holzkohle / Gepulverte *) | 10 | 33 |
 
@@ -994,6 +992,8 @@
 
 | Hydroxylaminhydrochlorid *) | 1 |
 
+| Hypromellose | 1 | 65 |
+
 | Ibuprofen | 1 |
 
 | Ichthyol (R) | 1 | 11 |
@@ -1008,7 +1008,7 @@
 
 | Inositol / myo-Inositol | 1 | 37 |
 
-| Iod | 1 | 76 |
+| Iod | 1 | 87 |
 
 | Iod-Iodatlösung | 10 | 574 |
 
@@ -1048,7 +1048,7 @@
 
 | Kakaobutter | 10 | 117 |
 
-| Kaliseife | 10 | 23 |
+| Kaliseife | 10 | 26 |
 
 | Kaliumacetat | 10 |
 
@@ -1074,7 +1074,7 @@
 
 | Kaliumhydrogentartrat | 10 | 166 |
 
-| Kaliumhydroxid | 10 | 54 |
+| Kaliumhydroxid | 10 | 60 |
 
 | Kaliumhydroxydlösung 10 % | 100 | 105 |
 
@@ -1152,7 +1152,7 @@
 
 | Klettenwurzel *) | 10 | 49 |
 
-| Kohle / Medizinische | 10 | 182 |
+| Kohle / Medizinische | 10 | 257 |
 
 | Kohlegranulat | 10 | 206 |
 
@@ -1226,7 +1226,7 @@
 
 | Lauromacrogol 400 | 1 | 31 |
 
-| Lavendelblüten | 10 | 63 |
+| Lavendelblüten | 10 | 55 |
 
 | Lavendelöl | 1 | 67 |
 
@@ -1234,7 +1234,7 @@
 
 | Leberkraut *) | 10 | 79 |
 
-| Lebertran (Typ A) | 10 | 32 |
+| Lebertran (Typ A) | 10 | 38 |
 
 | Lebertran (Typ B) | 10 |
 
@@ -1246,7 +1246,7 @@
 
 | Leinkuchen (pulv.) *) | 100 | 204 |
 
-| Leinöl / Natives | 10 | 41 |
+| Leinöl / Natives | 10 | 48 |
 
 | Leinsamen | 10 | 14 |
 
@@ -1262,9 +1262,7 @@
 
 | Lindenblüten | 10 | 45 |
 
-| Liniment / Flüchtiges | 100 | 472 |
-
-| Liquibas (R) | 10 | 182 |
+| Liniment / Flüchtiges | 100 | 524 |
 
 | Lithiumcarbonat | 1 |
 
@@ -1308,7 +1306,7 @@
 
 | Magentee bei Sodbrennen 1 | 10 | 31 |
 
-| Magentee bei Sodbrennen 2 | 10 | 40 |
+| Magentee bei Sodbrennen 2 | 10 | 45 |
 
 | Magentee bei Sodbrennen 3 | 10 | 48 |
 
@@ -1328,9 +1326,9 @@
 
 | Magnesiumstearat | 10 | 21 |
 
-| Magnesiumsulfat / Getrocknetes | 10 | 40 |
+| Magnesiumsulfat / Getrocknetes | 10 | 44 |
 
-| Magnesiumsulfat-Heptahydrat | 10 | 5 |
+| Magnesiumsulfat-Heptahydrat | 10 | 7 |
 
 | Magnesiumtrisilicat | 10 | 126 |
 
@@ -1344,7 +1342,7 @@
 
 | Malagawein *) | 100 | 218 |
 
-| Malvenblätter | 10 | 30 |
+| Malvenblätter | 10 | 23 |
 
 | Malvenblüten | 10 | 90 |
 
@@ -1352,7 +1350,7 @@
 
 | Mandelöl / Natives | 10 |
 
-| Mandelöl / Raffiniertes | 10 | 40 |
+| Mandelöl / Raffiniertes | 10 | 47 |
 
 | Mandelölemulsion *) | 100 |
 
@@ -1380,7 +1378,7 @@
 
 | Menadion | 0,1 |
 
-| Menthol | 1 | 33 |
+| Menthol | 1 | 38 |
 
 | Menthol / Racemisches | 1 | 26 |
 
@@ -1436,7 +1434,7 @@
 
 | Monobromcampher *) | 1 |
 
-| Morphinhydrochlorid | 0.1 | 72 |
+| Morphinhydrochlorid | 0.1 | 85 |
 
 | Muskatblüte | 1 | 22 |
 
@@ -1448,7 +1446,7 @@
 
 | Mutterkraut | 10 | 43 |
 
-| Myrrhe | 10 | 42 |
+| Myrrhe | 10 | 49 |
 
 | Myrrhentinktur | 10 | 81 |
 
@@ -1480,7 +1478,7 @@
 
 | Natriumcromoglicat | 0,1 |
 
-| Natriumdihydrogenphosphat-Dihydrat | 10 | 33 |
+| Natriumdihydrogenphosphat-Dihydrat | 10 | 40 |
 
 | Natriumdodecylsulfat | 1 | 13 |
 
@@ -1526,7 +1524,7 @@
 
 | Natriumtetraborat | 10 | 44 |
 
-| Natriumthiosulfat | 10 | 71 |
+| Natriumthiosulfat | 10 | 83 |
 
 | Natronseife | 10 |
 
@@ -1552,7 +1550,7 @@
 
 | Noscapin | 0,1 |
 
-| Noscapinhydrochlorid-Monohydrat | 0,1 |
+| Noscapinhydrochlorid-Monohydrat | 0.1 | 494 |
 
 | Nystatin | 1 | 303 |
 
@@ -1564,7 +1562,7 @@
 
 | Ölsäure | 10 | 247 |
 
-| Opiumtinktur / Eingestellte | 10 | 1.132 |
+| Opiumtinktur / Eingestellte | 10 | 1.339 |
 
 | Orthosiphonblätter | 10 | 41 |
 
@@ -1578,7 +1576,7 @@
 
 | Pankreas-Pulver | 1 | 52 |
 
-| Papaverinhydrochlorid | 0.1 | 22 |
+| Papaverinhydrochlorid | 0.1 | 27 |
 
 | Paprikaextrakt | 1 | 176 |
 
@@ -1638,17 +1636,17 @@
 
 | Pflanzenlecithin | 1 | 9 |
 
-| Phenazon | 1 | 30 |
+| Phenazon | 1 | 36 |
 
 | Phenazonsalicylat | 1 |
 
 | Pheniraminmaleat | 1 |
 
-| Phenobarbital | 1 | 188 |
+| Phenobarbital | 1 | 209 |
 
 | Phenobarbital-Natrium | 1 | 343 |
 
-| Phenol | 10 | 238 |
+| Phenol | 10 | 272 |
 
 | Phenol / Verflüssigtes | 10 | 899 |
 
@@ -1702,7 +1700,7 @@
 
 | Polymyxin-B-sulfat | 0,1 |
 
-| Polysorbat 20 | 1 | 10 |
+| Polysorbat 20 | 1 | 11 |
 
 | Polysorbat 60 | 1 | 16 |
 
@@ -1770,7 +1768,7 @@
 
 | Rautenkraut *) | 10 | 31 |
 
-| Reisstärke | 10 | 33 |
+| Reisstärke | 10 | 37 |
 
 | Reserpin | 0,01 |
 
@@ -1794,7 +1792,7 @@
 
 | Ringelblumensalbe | 10 | 97 |
 
-| Ritterspornblüten *) | 10 | 81 |
+| Ritterspornblüten | 10 | 110 |
 
 | Rizinusöl / Hydriertes | 10 |
 
@@ -1818,7 +1816,7 @@
 
 | Rutosid-Trihydrat | 0,1 |
 
-| Saccharin-Natrium | 1 | 11 |
+| Saccharin-Natrium | 1 | 16 |
 
 | Saccharose | 10 | 8 |
 
@@ -1840,7 +1838,7 @@
 
 | Salicylamid | 10 | 716 |
 
-| Salicylsäure | 10 | 64 |
+| Salicylsäure | 10 | 73 |
 
 | Salicylsäure-Kollodium | 10 | 123 |
 
@@ -1868,9 +1866,9 @@
 
 | Schafgarbenkraut | 10 | 26 |
 
-| Schellack | 10 | 129 |
+| Schellack | 10 | 145 |
 
-| Schlehdornblüten *) | 10 | 61 |
+| Schlehdornblüten | 10 | 68 |
 
 | Schleimlösende Mixtur | 100 |
 
@@ -1908,7 +1906,7 @@
 
 | Senegasirup | 10 | 32 |
 
-| Senegawurzel | 1 | 30 |
+| Senegawurzel | 1 | 42 |
 
 | Senfsamen / Schwarzer | 10 | 26 |
 
@@ -1942,7 +1940,7 @@
 
 | Silbernitrat-Kaliumnitrat-Ätzstift | 1 |
 
-| Siliciumdioxid / Hochdisperses | 1 | 9 |
+| Siliciumdioxid / Hochdisperses | 1 | 11 |
 
 | Sirup / Einfacher | 10 | 12 |
 
@@ -2032,7 +2030,7 @@
 
 | Süßholzsaft (in Stäbchen) *) | 10 | 68 |
 
-| Süßholzwurzel | 10 | 26 |
+| Süßholzwurzel | 10 | 30 |
 
 | Süßholzwurzel (pulv.) | 10 | 53 |
 
@@ -2090,7 +2088,7 @@
 
 | Theobrominnatrium-Natriumsalicylat *) | 1 |
 
-| Theophyllin | 1 | 66 |
+| Theophyllin | 1 | 76 |
 
 | Theophyllin-Ethylendiamin | 1 | 74 |
 
@@ -2164,7 +2162,7 @@
 
 | Vanille *) | 1 | 54 |
 
-| Vanillin | 1 | 32 |
+| Vanillin | 1 | 40 |
 
 | Vaselin / Gelbes | 10 | 14 |
 
@@ -2186,7 +2184,7 @@
 
 | Viburnumrinde *) | 10 | 89 |
 
-| Viskose Grundlösung (NRF S.20.) | 10 | 16 |
+| Viskose Grundlösung (NRF S.20.) | 10 | 25 |
 
 | Vitamin A | 0,1 |
 
@@ -2252,7 +2250,7 @@
 
 | Weizenkleie *) | 100 | 126 |
 
-| Weizenstärke | 10 | 51 |
+| Weizenstärke | 10 | 60 |
 
 | Wermutkraut | 10 | 26 |
 
@@ -2304,7 +2302,7 @@
 
 | Zimtsäure *) | 1 |
 
-| Zinkchlorid | 10 | 247 |
+| Zinkchlorid | 10 | 296 |
 
 | Zinkoxid | 10 | 32 |
 
@@ -2342,13 +2340,13 @@
 
 | 150 g Inhalt, das Stück .............. | 101 |
 
-| 200 g Inhalt, das Stück .............. | 122 |
+| 200 g Inhalt, das Stück .............. | 142 |
 
-| 250 g Inhalt, das Stück .............. | 122 |
+| 250 g Inhalt, das Stück .............. | 142 |
 
 | 300 g Inhalt, das Stück .............. | 148 |
 
-| 500 g Inhalt, das Stück .............. | 210 |
+| 500 g Inhalt, das Stück .............. | 236 |
 
 | 1000 g Inhalt, das Stück .............. | 313 |
 
@@ -2362,23 +2360,23 @@
 
 | 200 g Inhalt, das Stück .............. | 233 |
 
-| 250 g Inhalt, das Stück .............. | 427 |
+| 250 g Inhalt, das Stück .............. | 473 |
 
 | 500 g Inhalt, das Stück .............. | 611 |
 
 | 2. Weithalsgefäße aus Kunststoff |
 
-| 50 g Inhalt, das Stück .............. | 76 |
+| 50 g Inhalt, das Stück .............. | 84 |
 
 | 100 g Inhalt, das Stück .............. | 90 |
 
 | 150 g Inhalt, das Stück .............. | 120 |
 
-| 200 g Inhalt, das Stück .............. | 120 |
+| 200 g Inhalt, das Stück .............. | 133 |
 
-| 250 g Inhalt, das Stück .............. | 137 |
+| 250 g Inhalt, das Stück .............. | 151 |
 
-| 300 g Inhalt, das Stück .............. | 151 |
+| 300 g Inhalt, das Stück .............. | 171 |
 
 | 3. Gläser, braun, mit Tropfeinsatz |
 
@@ -2394,13 +2392,13 @@
 
 | 4. Augentropfenflaschen |
 
-| 10 g Inhalt, das Stück .............. | 235 |
+| 10 g Inhalt, das Stück .............. | 260 |
 
 | 20 g Inhalt, das Stück .............. | --- |
 
 | 5. Pipettenflaschen |
 
-| 10 g Inhalt, das Stück .............. | 124 |
+| 10 g Inhalt, das Stück .............. | 139 |
 
 | 20 g Inhalt, das Stück .............. | 139 |
 
@@ -2472,7 +2470,7 @@
 
 | 50 g Inhalt, das Stück ............. | 84 |
 
-| 100 g Inhalt, das Stück ............. | 116 |
+| 100 g Inhalt, das Stück ............. | 130 |
 
 | 10. Augensalbentuben, steril |
 
@@ -2484,17 +2482,17 @@
 
 | 11. Faltkartons mit Firmenaufdruck zur Aufnahme von |
 
-| 10 Pulvern, das Stück ................... | 22 |
+| 10 Pulvern, das Stück ................... | 29 |
 
-| 20 Pulvern, das Stück ................... | 26 |
+| 20 Pulvern, das Stück ................... | 31 |
 
-| 30 Pulvern, das Stück ................... | 27 |
+| 30 Pulvern, das Stück ................... | 31 |
 
 | 12. Suppositorienkästchen |
 
-| 6 Suppositorien Inhalt, das Stück ...... | 42 |
+| 6 Suppositorien Inhalt, das Stück ...... | 56 |
 
-| 12 Suppositorien Inhalt, das Stück ...... | 48 |
+| 12 Suppositorien Inhalt, das Stück ...... | 56 |
 
 | 13. Gießformen, Kunststoff (Suppositorien, Globuli) |
 
@@ -2514,7 +2512,7 @@
 
 | 15. Puderstreudosen |
 
-| 180 g Inhalt, das Stück ................. | 132 |
+| 180 g Inhalt, das Stück ................. | 146 |
 
 | 16. Nasensprayflaschen, Kunststoff |
 
