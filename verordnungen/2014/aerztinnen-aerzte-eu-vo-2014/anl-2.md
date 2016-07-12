@@ -1,10 +1,10 @@
 ### Anlage 2
 
-## Ausbildungsnachweise für die Fachärztin (den Facharzt)
+## Ausbildungsnachweise für die Fachärztin/den Facharzt
 
 | Land | Ausbildungsnachweis | Ausstellende Stelle | Stichtag |
 
-| België/ Belgique/ Belgien | Bijzondere beroepstitel van genees- heer-specialist / Titre professionnel particulier de médecin spécialiste | Minister bevoegd voor Volksgezondheid / Ministre de la Santé publique | 20.12.1976 |
+| België/ Belgique/ Belgien | Bijzondere beroepstitel van geneesheer-specialist / Titre professionnel particulier de médecin spécialiste | Minister bevoegd voor Volksgezondheid / Ministre de la Santé publique | 20.12.1976 |
 
 | България | Свидетелство за призната специалност | Университет | 1.1.2007 |
 
@@ -14,9 +14,9 @@
 
 | Deutschland | Fachärztliche Anerkennung | Landesärztekammer | 20.12.1976 |
 
-| Eesti | Residentuuri lõputunnistus eriarstiabi erialal | Tartu Ülikool | 1.5.2004 |
+| Eesti | Residentuuri lõpetamist tõendav tunnistus Residentuuri lõputunnistus eriarstiabi erialal | Tartu Ülikool | 1.5.2004 |
 
-| Ελλάς | Τίτλoς Iατρικής Ειδικότητας | 1. Νoμαρχιακή Αυτoδιoίκηση 2. Νoμαρχία | 1.1.1981 |
+| Ελλάς | Τίτλoς Iατρικής Ειδικότητας | 1. Περιφέρεια 2. Νoμαρχιακή Αυτoδιoίκηση 3. Νoμαρχία | 1.1.1981 |
 
 | España | Título de Especialista | Ministerio de Educación y Cultura | 1.1.1986 |
 
@@ -32,7 +32,7 @@
 
 | Latvija | „Sertifikāts“ – kompetentu iestāžu izsniegts dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu specialitātē | Latvijas Ārstu biedrība Latvijas Ārstniecības personu profesionālo organizāciju savienība | 1.5.2004 |
 
-| Lietuva | Rezidentūros pažymėjimas, nurodantis suteiktą gydytojo specialisto profesinę kvalifikaciją | Universitetas | 1.5.2004 |
+| Lietuva | 1. Rezidentūros pažymėjimas, nurodantis suteiktą gydytojo specialisto profesinę kvalifikaciją 2. Rezidentūros pažymėjimas (gydytojo specialisto profesinė kvalifikacija) | Universitetas | 1.5.2004 |
 
 | Luxembourg | Certificat de médecin spécialiste | Ministre de la Santé publique | 20.12.1976 |
 
@@ -40,241 +40,109 @@
 
 | Malta | Ċertifikat ta' Speċjalista Mediku | Kumitat ta' Approvazzjoni dwar Speċjalisti | 1.5.2004 |
 
-| Nederland | Bewijs van inschrijving in een Specialistenregister | - Medisch Specialisten Registratie Commissie (MSRC) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst - Sociaal-Geneeskundigen Registratie Commissie (SGRC) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst | 20.12.1976 |
+| Nederland | Bewijs van inschrijving in een Specialistenregister Diploma geneeskundig specialist | – Medische Specialisten Registratie Commissie (MSRC) van de Koninklijke Nederlandsche Maatschappij tot bevordering der Geneeskunst – Sociaal-Geneeskundigen Registratie Commissie (SGRC) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst – Registratiecommissie Geneeskundig Specialisten (RGS) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst (1) | 20.12.1976 |
 
 | Polska | Dyplom uzyskania tytułu specjalisty | Centrum Egzaminów Medycznych | 1.5.2004 |
 
 | Portugal | Titulo de especialista | Ordem dos Médicos | 1.1.1986 |
 
-| România | Certificat de medic specialist | Ministerul Sănătății Publici | 1.1.2007 |
+| România | Certificat de medic specialist | Ministerul Sănătății | 1.1.2007 |
 
 | Slovenija | Potrdilo o opravljenem specialističnem izpitu | 1. Ministrstvo za zdravje 2. Zdravniška zbornica Slovenije | 1.5.2004 |
 
 | Slovensko | Diplom o špecializácii | 1. Slovenská zdravotnícka univerzita 2. Univerzita Komenského v Bratislave 3. Univerzita Pavla Jozefa Šafárika v Košiciach | 1.5.2004 |
 
-| Suomi/Finland | Erikoislääkärin tutkinto / Specialläkarexamen | 1. Helsingin yliopisto / Helsingfors universitet 2. Itä-Suomen yliopisto 3. Oulun yliopisto 4. Tampereen yliopisto 5. Turun yliopisto | 1.1.1994 |
+| Suomi/Finland | Erikoislääkärin tutkinto / Specialläkarexamen | Yliopisto | 1.1.1994 |
 
 | Sverige | Bevis om specialkompetens som läkare, utfärdat av Socialstyrelsen | Socialstyrelsen | 1.1.1994 |
 
-| United Kingdom | Certificate of Completion of training | Postgraduate Medical Education and Training Board | 20.12.1976 |
+| United Kingdom | Certificate of Completion of training | Postgraduate Medical Education and Training Board General Medical Council | 20.12.1976 |
 
 | Ísland | Sérfræðileyfi | Heilbrigðis- og tryggingamálaráðuneyti | 1.1.1994 |
 
 | Liechtenstein | The diplomas, certificates and other titles awarded in another State to which this Directive applies and listed in the present Annex | Competent authorities | 1.5.1995 |
 
-| Norge | Spesialistgodkjenning | Den norske lægeforening | 1.1.1994 |
+| Norge | Spesialistgodkjenning | Helsedirektoratet | 1.1.1994 |
 
-| Schweiz | Diplom als Facharzt Diplôme de médecin spécialiste Diploma di medico specialista | Eidgenössisches Departement des Innern und Verbindung der Schweizer Ärztinnen und Ärzte Département fédéral de l’intérieur et Fédération des médecins suisses Dipartimento federale dell’interno e Federazione dei medici svizzeri | 1.6.2002 |
+| Schweiz | Diplom als Facharzt Diplôme de médecin spécialiste Diploma di medico specialista | Eidgenössisches Departement des Innern und Verbindung der Schweizer Ärztinnen und Ärzte Département fédéral de l’intérieur et Fédération des médecins suisses Dipartimento federale dell’interno e Federazione dei medici svizzeri | 1.1.2002 |
 
-## Fachärztliche Bezeichnungen
+## Bezeichnungen der fachärztlichen Weiterbildungen
 
-| Sonderfach Anästhesiologie und Intensivmedizin |
+## Sonderfächer
 
-| Land | Anästhesiologie |
+| Sonderfach Allgemeinchirurgie und Gefäßchirurgie |
 
-| Bezeichnung |
-
-| Belgique/België/Belgien | Anesthésie-réanimation / Anesthesie-reanimatie |
-
-| България | Анестезиология и интензивно лечение |
-
-| Česká republika | Anesteziologie a intenzivní medicína |
-
-| Danmark | Anæstesiologi |
-
-| Deutschland | Anästhesiologie |
-
-| Eesti | Anestesioloogia |
-
-| Ελλάς | Αvαισθησιoλoγία |
-
-| España | Anestesiología y Reanimación |
-
-| France | Anesthésie-réanimation |
-
-| Hrvatska | Anesteziologija, reanimatologija i intenzivna medicina |
-
-| Ireland | Anaesthesia |
-
-| Italia | Anestesia e rianimazione |
-
-| Κύπρος | Αναισθησιολογία |
-
-| Latvija | Anestezioloģija un reanimatoloģija |
-
-| Lietuva | Anesteziologija reanimatologija |
-
-| Luxembourg | Anesthésie-réanimation |
-
-| Magyarország | Aneszteziológia és intenzív terápia |
-
-| Malta | Anesteżija u Kura Intensiva |
-
-| Nederland | Anesthesiologie |
-
-| Polska | Anestezjologia i intensywna terapia |
-
-| Portugal | Anestesiologia |
-
-| România | Anestezie și terapie intensivă |
-
-| Slovenija | Anesteziologija, reanimatologija in perioperativna intenzivna medicina |
-
-| Slovensko | Anestéziológia a intenzívna medicína |
-
-| Suomi/Finland | Anestesiologia ja tehohoito / Anestesiologi och intensivvård |
-
-| Sverige | Anestesi och intensivvård |
-
-| United Kingdom | Anaesthetics |
-
-| Ísland | Svæfinga- og gjörgæslulæknisfræði |
-
-| Liechtenstein | Anästhesiologie |
-
-| Norge | Anestesiologi |
-
-| Schweiz | Anästhesiologie Anesthésiologie Anestesiologia |
-
-| Sonderfach Arbeitsmedizin |
-
-| Land | Arbeitsmedizin |
+| Land | Fachärztliche Weiterbildung Gefäßchirurgie |
 
 | Bezeichnung |
 
-| Belgique/België/Belgien | Médecine du travail / Arbeidsgeneeskunde |
+| Belgique/België/Belgien | Chirurgie des vaisseaux / Bloedvatenheelkunde (1) |
 
-| България | Трудова медицина |
+| България | Съдова хирургия |
 
-| Česká republika | Pracovní lékařství |
+| Česká republika | Cévní chirurgie |
 
-| Danmark | Arbejdsmedicin |
+| Danmark | Karkirurgi |
 
-| Deutschland | Arbeitsmedizin |
+| Deutschland | Gefäßchirurgie |
 
-| Eesti |
+| Eesti | Kardiovaskulaarkirurgia |
 
-| Ελλάς | Iατρική thς Εργασίας |
+| Ελλάς | Αγγειoχειρoυργική |
 
-| España | Medicina del trabajo |
+| España | Angiología y cirugía vascular |
 
-| France | Médecine du travail |
+| France | Chirurgie vasculaire |
 
-| Hrvatska | Medicina rada i športa |
+| Hrvatska | Vaskularna kirurgija |
 
-| Ireland | Occupational medicine |
+| Ireland |
 
-| Italia | Medicina del lavoro |
+| Italia | Chirurgia vascolare |
 
-| Κύπρος | Ιατρική της Εργασίας |
+| Κύπρος | Χειρουργική Αγγείων |
 
-| Latvija | Arodslimības |
+| Latvija | Asinsvadu ķirurģija |
 
-| Lietuva | Darbo medicina |
+| Lietuva | Kraujagyslių chirurgija |
 
-| Luxembourg | Médecine du travail |
+| Luxembourg | Chirurgie vasculaire |
 
-| Magyarország | Foglalkozás-orvostan (üzemorvostan) |
+| Magyarország | Érsebészet |
 
-| Malta | Mediċina Okkupazzjonali |
+| Malta | Kirurġija Vaskolari |
 
-| Nederland | - Arbeid en gezondheid, bedrijfsgeneeskunde - Arbeid en gezondheid, verzekeringsgeneeskunde |
+| Nederland |
 
-| Polska | Medycyna pracy |
+| Polska | Chirurgia naczyniowa |
 
-| Portugal | Medicina do trabalho |
+| Portugal | Angologia/Cirurgia vascular |
 
-| România | Medicina muncii |
+| România | Chirurgie vasculară |
 
-| Slovenija | Medicina dela prometa in športa |
+| Slovenija | Kardiovaskularna kirurgija |
 
-| Slovensko | Pracovné lekárstvo |
+| Slovensko | Cievna chirurgia |
 
-| Suomi/Finland | Työterveyshuolto / Företagshälsovård |
+| Suomi/Finland | Verisuonikirurgia / Kärlkirurgi |
 
-| Sverige | Yrkes- och miljömedicin |
+| Sverige |
 
-| United Kingdom | Occupational medicine |
+| United Kingdom | Vascular surgery |
 
-| Ísland | Atvinnulækningar |
+| Ísland | Æðaskurðlækningar |
 
-| Liechtenstein | Arbeitsmedizin |
+| Liechtenstein |
 
-| Norge | Arbeidsmedisin |
+| Norge | Karkirurgi |
 
-| Schweiz | Arbeitsmedizin Médecine du travail Medicina del lavoro |
+| Schweiz |
 
-| Sonderfach Augenheilkunde und Optometrie |
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 1. Januar 1983.
 
-| Land | Augenheilkunde |
+| Sonderfach Allgemeinchirurgie und Viszeralchirurgie |
 
-| Bezeichnung |
-
-| Belgique/België/Belgien | Ophtalmologie / Oftalmologie |
-
-| България | Очни болести |
-
-| Česká republika | Oftalmologie |
-
-| Danmark | Oftalmologi |
-
-| Deutschland | Augenheilkunde |
-
-| Eesti | Oftalmoloogia |
-
-| Ελλάς | Οφθαλμoλoγία |
-
-| España | Oftalmología |
-
-| France | Ophtalmologie |
-
-| Hrvatska | Oftalmologija i optometrija |
-
-| Ireland | Ophthalmic surgery |
-
-| Italia | Oftalmologia |
-
-| Κύπρος | Οφθαλμολογία |
-
-| Latvija | Oftalmoloģija |
-
-| Lietuva | Oftalmologija |
-
-| Luxembourg | Ophtalmologie |
-
-| Magyarország | Szemészet |
-
-| Malta | Oftalmoloġija |
-
-| Nederland | Oogheelkunde |
-
-| Polska | Okulistyka |
-
-| Portugal | Oftalmologia |
-
-| România | Oftalmologie |
-
-| Slovenija | Oftalmologija |
-
-| Slovensko | Oftalmológia |
-
-| Suomi/Finland | Silmätaudit / Ögonsjukdomar |
-
-| Sverige | Ögonsjukdomar (oftalmologi) |
-
-| United Kingdom | Ophthalmology |
-
-| Ísland | Augnlækningar |
-
-| Liechtenstein | Augenheilkunde |
-
-| Norge | Øyesykdommer |
-
-| Schweiz | Ophthalmologie Ophtalmologie Oftalmologia |
-
-| Sonderfach Chirurgie |
-
-| Land | Chirurgie |
+| Land | Fachärztliche Weiterbildung Chirurgie |
 
 | Bezeichnung |
 
@@ -326,7 +194,7 @@
 
 | Slovensko | Chirurgia |
 
-| Suomi/Finland | Yleiskirurgia/Allmän kirurgi |
+| Suomi/Finland | Yleiskirurgia / Allmän kirurgi |
 
 | Sverige | Kirurgi |
 
@@ -340,9 +208,215 @@
 
 | Schweiz | Chirurgie Chirurgie Chirurgia |
 
+| Sonderfach Anästhesiologie und Intensivmedizin |
+
+| Land | Fachärztliche Weiterbildung Anästhesiologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Anesthésie-réanimation / Anesthesie-reanimatie |
+
+| България | Анестезиология и интензивно лечение |
+
+| Česká republika | Anesteziologie a intenzivní medicína |
+
+| Danmark | Anæstesiologi |
+
+| Deutschland | Anästhesiologie |
+
+| Eesti | Anestesioloogia |
+
+| Ελλάς | Αvαισθησιoλoγία |
+
+| España | Anestesiología y Reanimación |
+
+| France | Anesthésie-réanimation |
+
+| Hrvatska | Anesteziologija, reanimatologija i intenzivna medicina |
+
+| Ireland | Anaesthesia |
+
+| Italia | Anestesia, rianimazione e terapia intensiva |
+
+| Κύπρος | Αναισθησιολογία |
+
+| Latvija | Anestezioloģija un reanimatoloģija |
+
+| Lietuva | Anesteziologija reanimatologija |
+
+| Luxembourg | Anesthésie-réanimation |
+
+| Magyarország | Aneszteziológia és intenzív terápia |
+
+| Malta | Anesteżija u Kura Intensiva |
+
+| Nederland | Anesthesiologie |
+
+| Polska | Anestezjologia i intensywna terapia |
+
+| Portugal | Anestesiologia |
+
+| România | Anestezie și terapie intensivă |
+
+| Slovenija | Anesteziologija, reanimatologija in perioperativna intenzivna medicina |
+
+| Slovensko | Anestéziológia a intenzívna medicína |
+
+| Suomi/Finland | Anestesiologia ja tehohoito / Anestesiologi och intensivvård |
+
+| Sverige | Anestesi och intensivvård |
+
+| United Kingdom | Anaesthetics |
+
+| Ísland | Svæfinga- og gjörgæslulæknisfræði |
+
+| Liechtenstein | Anästhesiologie |
+
+| Norge | Anestesiologi |
+
+| Schweiz | Anästhesiologie Anesthésiologie Anestesiologia |
+
+| Sonderfach Arbeitsmedizin und angewandte Physiologie |
+
+| Land | Fachärztliche Weiterbildung Arbeitsmedizin |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Médecine du travail / Arbeidsgeneeskunde |
+
+| България | Трудова медицина |
+
+| Česká republika | Pracovní lékařství |
+
+| Danmark | Arbejdsmedicin |
+
+| Deutschland | Arbeitsmedizin |
+
+| Eesti |
+
+| Ελλάς | Iατρική thς Εργασίας |
+
+| España | Medicina del trabajo |
+
+| France | Médecine du travail |
+
+| Hrvatska | Medicina rada i športa |
+
+| Ireland | Occupational medicine |
+
+| Italia | Medicina del lavoro |
+
+| Κύπρος | Ιατρική της Εργασίας |
+
+| Latvija | Arodslimības |
+
+| Lietuva | Darbo medicina |
+
+| Luxembourg | Médecine du travail |
+
+| Magyarország | Foglalkozás-orvostan (üzemorvostan) |
+
+| Malta | Mediċina Okkupazzjonali |
+
+| Nederland | – Arbeid en gezondheid, bedrijfsgeneeskunde – Arbeid en gezondheid, verzekeringsgeneeskunde |
+
+| Polska | Medycyna pracy |
+
+| Portugal | Medicina do trabalho |
+
+| România | Medicina muncii |
+
+| Slovenija | Medicina dela prometa in športa |
+
+| Slovensko | Pracovné lekárstvo |
+
+| Suomi/Finland | Työterveyshuolto / Företagshälsovård |
+
+| Sverige | Yrkes- och miljömedicin |
+
+| United Kingdom | Occupational medicine |
+
+| Ísland | Atvinnulækningar |
+
+| Liechtenstein | Arbeitsmedizin |
+
+| Norge | Arbeidsmedisin |
+
+| Schweiz | Arbeitsmedizin Médecine du travail Medicina del lavoro |
+
+| Sonderfach Augenheilkunde und Optometrie |
+
+| Land | Fachärztliche Weiterbildung Augenheilkunde |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Ophtalmologie / Oftalmologie |
+
+| България | Очни болести |
+
+| Česká republika | Oftalmologie |
+
+| Danmark | Oftalmologi |
+
+| Deutschland | Augenheilkunde |
+
+| Eesti | Oftalmoloogia |
+
+| Ελλάς | Οφθαλμoλoγία |
+
+| España | Oftalmología |
+
+| France | Ophtalmologie |
+
+| Hrvatska | Oftalmologija i optometrija |
+
+| Ireland | Ophthalmic surgery Ophthalmology (1) |
+
+| Italia | Oftalmologia |
+
+| Κύπρος | Οφθαλμολογία |
+
+| Latvija | Oftalmoloģija |
+
+| Lietuva | Oftalmologija |
+
+| Luxembourg | Ophtalmologie |
+
+| Magyarország | Szemészet |
+
+| Malta | Oftalmoloġija |
+
+| Nederland | Oogheelkunde |
+
+| Polska | Okulistyka |
+
+| Portugal | Oftalmologia |
+
+| România | Oftalmologie |
+
+| Slovenija | Oftalmologija |
+
+| Slovensko | Oftalmológia |
+
+| Suomi/Finland | Silmätaudit / Ögonsjukdomar |
+
+| Sverige | Ögonsjukdomar (oftalmologi) |
+
+| United Kingdom | Ophthalmology |
+
+| Ísland | Augnlækningar |
+
+| Liechtenstein | Augenheilkunde |
+
+| Norge | Øyesykdommer |
+
+| Schweiz | Ophthalmologie Ophtalmologie Oftalmologia |
+
+(1) Seit 1991/1992.
+
 | Sonderfach Frauenheilkunde und Geburtshilfe |
 
-| Land | Geburtshilfe und Frauenheilkunde |
+| Land | Fachärztliche Weiterbildung Geburtshilfe und Frauenheilkunde |
 
 | Bezeichnung |
 
@@ -408,9 +482,9 @@
 
 | Schweiz | Gynäkologie und Geburtshilfe Gynécologie et obstétrique Ginecologia e ostetricia |
 
-| Sonderfach Hals-, Nasen- und Ohrenkrankheiten |
+| Sonderfach Hals-, Nasen- und Ohrenheilkunde |
 
-| Land | Hals-Nasen-Ohren-Heilkunde |
+| Land | Fachärztliche Weiterbildung Hals-Nasen-Ohren-Heilkunde |
 
 | Bezeichnung |
 
@@ -478,7 +552,7 @@
 
 | Sonderfach Haut- und Geschlechtskrankheiten |
 
-| Land | Haut- und Geschlechtskrankheiten |
+| Land | Fachärztliche Weiterbildung Haut- und Geschlechtskrankheiten |
 
 | Bezeichnung |
 
@@ -544,145 +618,9 @@
 
 | Schweiz | Dermatologie und Venerologie Dermatologie et vénéréologie Dermatologia e venerologia |
 
-| Sonderfach Hygiene und Mikrobiologie |
-
-| Land | Mikrobiologie und Infektionsepidemiologie |
-
-| Bezeichnung |
-
-| Belgique/België/Belgien |
-
-| България | Микробиология |
-
-| Česká republika | Lékařská mikrobiologie |
-
-| Danmark | Klinisk mikrobiologi |
-
-| Deutschland | Mikrobiologie (Virologie) und Infektionsepidemiologie |
-
-| Eesti |
-
-| Ελλάς | - Iατρική Βιoπαθoλoγία - Μικρoβιoλoγία |
-
-| España | Microbiología y parasitología |
-
-| France |
-
-| Hrvatska | Klinička mikrobiologija |
-
-| Ireland | Microbiology |
-
-| Italia | Microbiologia e virologia |
-
-| Κύπρος | Μικροβιολογία |
-
-| Latvija | Mikrobioloģija |
-
-| Lietuva |
-
-| Luxembourg | Microbiologie |
-
-| Magyarország | Orvosi mikrobiológia |
-
-| Malta | Mikrobijoloġija |
-
-| Nederland | Medische microbiologie |
-
-| Polska | Mikrobiologia lekarska |
-
-| Portugal |
-
-| România |
-
-| Slovenija | Klinična mikrobiologija |
-
-| Slovensko | Klinická mikrobiológia |
-
-| Suomi/Finland | Kliininen mikrobiologia / Klinisk mikrobiologi |
-
-| Sverige | Klinisk bakteriologi |
-
-| United Kingdom | Medical microbiology and virology |
-
-| Ísland | Sýklafræði |
-
-| Liechtenstein |
-
-| Norge | Medisinsk mikrobiologi |
-
-| Schweiz |
-
-| Sonderfach Immunologie |
-
-| Land | Immunologie |
-
-| Bezeichnung |
-
-| Belgique/België/Belgien |
-
-| България | Клинична имунология |
-
-| Česká republika | Alergologie a klinická imunologie |
-
-| Danmark | Klinisk immunologi |
-
-| Deutschland |
-
-| Eesti |
-
-| Ελλάς |
-
-| España | Immunología |
-
-| France |
-
-| Hrvatska | Alergologija i klinička imunologija |
-
-| Ireland | Immunology (clinical and laboratory) |
-
-| Italia |
-
-| Κύπρος | Ανοσολογία |
-
-| Latvija | Imunoloģija |
-
-| Lietuva |
-
-| Luxembourg | Immunologie |
-
-| Magyarország | Allergológia és klinikai immunológia |
-
-| Malta | Immunoloġija |
-
-| Nederland |
-
-| Polska | Immunologia kliniczna |
-
-| Portugal |
-
-| România |
-
-| Slovenija |
-
-| Slovensko | Klinická imunológia a alergológia |
-
-| Suomi/Finland |
-
-| Sverige | Klinisk immunologi |
-
-| United Kingdom | Immunology |
-
-| Ísland | Ónæmisfræði |
-
-| Liechtenstein | Allergologie und klinische Immunologie |
-
-| Norge | Immunologi og transfusjonsmedisin |
-
-| Schweiz | Allergologie und klinische Immunologie Allergologie et immunologie clinique Allergologia e immunologia clinica |
-
 | Sonderfach Innere Medizin |
 
-| Land | Allgemeine (innere) Medizine |
+| Land | Fachärztliche Weiterbildung Allgemeine (innere) Medizin |
 
 | Bezeichnung |
 
@@ -692,7 +630,7 @@
 
 | Česká republika | Vnitřní lékařství |
 
-| Danmark | Intern medicin |
+| Danmark |
 
 | Deutschland | Innere Medizin |
 
@@ -706,7 +644,7 @@
 
 | Hrvatska | Opća interna medicina |
 
-| Ireland | General medicine |
+| Ireland | General (Internal) Medicine |
 
 | Italia | Medicina interna |
 
@@ -746,11 +684,565 @@
 
 | Norge | Indremedisin |
 
-| Schweiz | Innere Medizin Médecine interne Medicina interna |
+| Schweiz | Allgemeine Innere Medizin Médecine interne générale Medicina interna generale |
 
-| Sonderfach Kinderchirurgie |
+| Sonderfach Innere Medizin und Endokrinologie und Diabetologie |
 
-| Land | Kinderchirurgie |
+| Land | Fachärztliche Weiterbildung Endokrinologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien |
+
+| България | Ендокринология и болести на обмяната |
+
+| Česká republika | Diabelotologie a endokrinologie |
+
+| Danmark | Intern medicin: endokrinologi |
+
+| Deutschland | – Innere Medizin und Schwerpunkt Endokrinologie und Diabetologie – Innere Medizin und Endokrinologie und Diabetologie (1) |
+
+| Eesti | Endokrinoloogia |
+
+| Ελλάς | Εvδoκριvoλoγία |
+
+| España | Endocrinología y nutrición |
+
+| France | Endocrinologie – diabète – maladies métaboliques |
+
+| Hrvatska | Endokrinologija i dijabetologija |
+
+| Ireland | Endocrinology and diabetes mellitus |
+
+| Italia | Endocrinologia e malattie del ricambio |
+
+| Κύπρος | Ενδοκρινολογία |
+
+| Latvija | Endokrinoloģija |
+
+| Lietuva | Endokrinologija |
+
+| Luxembourg | Endocrinologie, maladies du métabolisme et de la nutrition |
+
+| Magyarország | Endokrinológia |
+
+| Malta | Endokrinoloġija u Dijabete |
+
+| Nederland |
+
+| Polska | Endokrynologia |
+
+| Portugal | Endocrinologia / Nutrição |
+
+| România | Endocrinologie |
+
+| Slovenija |
+
+| Slovensko | Endokrinológia |
+
+| Suomi/Finland | Endokrinologia / Endokrinologi |
+
+| Sverige | Endokrina sjukdomar |
+
+| United Kingdom | Endocrinology and diabetes mellitus |
+
+| Ísland | Efnaskipta- og innkirtlalækningar |
+
+| Liechtenstein | Endokrinologie-Diabetologie |
+
+| Norge | Endokrinologi |
+
+| Schweiz | Endokrinologie-Diabetologie Endocrinologie-diabétologie Endocrinologia-diabetologia |
+
+(1) Seit Oktober 2009.
+
+| Sonderfach Innere Medizin und Gastroenterologie und Hepatologie |
+
+| Land | Fachärztliche Weiterbildung Gastroenterologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Gastro-entérologie / Gastro-enterologie |
+
+| България | Гастроентерология (1) |
+
+| Česká republika | Gastroenterologie |
+
+| Danmark | Intern medicin: gastroenterology og hepatologi |
+
+| Deutschland | – Innere Medizin und Schwerpunkt Gastroenterologie – Innere Medizin und Gastroenterologie (2) |
+
+| Eesti | Gastroenteroloogia |
+
+| Ελλάς | Γαστρεvτερoλoγία |
+
+| España | Aparato digestivo |
+
+| France | Gastro-entérologie et hépatologie |
+
+| Hrvatska | Gastroenterologija |
+
+| Ireland | Gastro-enterology |
+
+| Italia | Gastroenterologia |
+
+| Κύπρος | Γαστρεντερολογία |
+
+| Latvija | Gastroenteroloģija |
+
+| Lietuva | Gastroenterologija |
+
+| Luxembourg | Gastro-enterologie |
+
+| Magyarország | Gasztroenterológia |
+
+| Malta | Gastroenteroloġija |
+
+| Nederland | Maag-darm-leverziekten |
+
+| Polska | Gastrenterologia |
+
+| Portugal | Gastrenterologia |
+
+| România | Gastroenterologie |
+
+| Slovenija | Gastroenterologija |
+
+| Slovensko | Gastroenterológia |
+
+| Suomi/Finland | Gastroenterologia / Gastroenterologi |
+
+| Sverige | Medicinsk gastroenterologi och hepatologi |
+
+| United Kingdom | Gastroenterology |
+
+| Ísland | Meltingarlækningar |
+
+| Liechtenstein | Gastroenterologie |
+
+| Norge | Fordøyelsessykdommer |
+
+| Schweiz | Gastroenterologie Gastroentérologie Gastroenterologia |
+
+(1) Bis 14. September 2010.
+
+(2) Seit Oktober 2009.
+
+| Sonderfach Innere Medizin und Hämatologie und internistische Onkologie |
+
+| Land | Fachärztliche Weiterbildung Allgemeine Hämatologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien |
+
+| България | Клинична хематология |
+
+| Česká republika | Hematologie a transfúzní lékařství |
+
+| Danmark | Intern medicin: hæmatologi |
+
+| Deutschland | – Innere Medizin und Schwerpunkt Hämatologie und Onkologie – Innere Medizin und Hämatologie und Onkologie (1) |
+
+| Eesti | Hematoloogia |
+
+| Ελλάς | Αιματoλoγία |
+
+| España | Hematología y hemoterapia |
+
+| France |
+
+| Hrvatska | Hematologija |
+
+| Ireland | Haematology (clinical and laboratory) |
+
+| Italia | Ematologia |
+
+| Κύπρος | Αιματολογία |
+
+| Latvija | Hematoloģija |
+
+| Lietuva | Hematologija |
+
+| Luxembourg | Hématologie |
+
+| Magyarország | Hematológia |
+
+| Malta | Ematoloġija |
+
+| Nederland |
+
+| Polska | Hematologia |
+
+| Portugal | Imuno-hemoterapia |
+
+| România | Hematologie |
+
+| Slovenija | Hematologija |
+
+| Slovensko | Hematológia a transfúziológia |
+
+| Suomi/Finland | Kliininen hematologia / Klinisk hematologi |
+
+| Sverige | Hematologi |
+
+| United Kingdom | Haematology |
+
+| Ísland | Blóðmeinafræði |
+
+| Liechtenstein | Hämatologie |
+
+| Norge | Blodsykdommer |
+
+| Schweiz | Hämatologie Hématologie Ematologia |
+
+(1) Seit Oktober 2009.
+
+| Sonderfach Innere Medizin und Infektiologie |
+
+| Land | Fachärztliche Weiterbildung Ansteckende Krankheiten |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien |
+
+| България | Инфекциозни болести |
+
+| Česká republika | Infekční lékařství |
+
+| Danmark | Intern medicin: infektionsmedicin |
+
+| Deutschland |
+
+| Eesti | Infektsioonhaigused |
+
+| Ελλάς |
+
+| España |
+
+| France |
+
+| Hrvatska | Infektologija |
+
+| Ireland | Infectious diseases |
+
+| Italia | Malattie infettive |
+
+| Κύπρος | Λοιμώδη Νοσήματα |
+
+| Latvija | Infektoloģija |
+
+| Lietuva | Infektologija |
+
+| Luxembourg | Maladies contagieuses |
+
+| Magyarország | Infektológia |
+
+| Malta | Mard Infettiv |
+
+| Nederland |
+
+| Polska | Choroby zakaźne |
+
+| Portugal | Doenças infecciosas |
+
+| România | Boli infecţioase |
+
+| Slovenija | Infektologija |
+
+| Slovensko | Infektológia |
+
+| Suomi/Finland | Infektiosairaudet / Infektionssjukdomar |
+
+| Sverige | Infektionssjukdomar |
+
+| United Kingdom | Infectious diseases |
+
+| Ísland | Smitsjúkdómar |
+
+| Liechtenstein | Infektiologie |
+
+| Norge | Infeksjjonssykdommer |
+
+| Schweiz | Infektiologie Infectiologie Malattie infettive |
+
+| Sonderfach Innere Medizin und Kardiologie |
+
+| Land | Fachärztliche Weiterbildung Kardiologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Cardiologie |
+
+| България | Кардиология |
+
+| Česká republika | Kardiologie |
+
+| Danmark | Intern medicin: kardiologi |
+
+| Deutschland | – Innere Medizin und Schwerpunkt Kardiologie – Innere Medizin und Kardiologie |
+
+| Eesti | Kardioloogia |
+
+| Ελλάς | Καρδιoλoγία |
+
+| España | Cardiología |
+
+| France | Cardiologie et maladies vasculaires |
+
+| Hrvatska | Kardiologija |
+
+| Ireland | Cardiology |
+
+| Italia | Malattie dell'apparato cardiovascolare |
+
+| Κύπρος | Καρδιολογία |
+
+| Latvija | Kardioloģija |
+
+| Lietuva | Kardiologija |
+
+| Luxembourg | Cardiologie et angiologie |
+
+| Magyarország | Kardiológia |
+
+| Malta | Kardjoloġija |
+
+| Nederland | Cardiologie |
+
+| Polska | Kardiologia |
+
+| Portugal | Cardiologia |
+
+| România | Cardiologie |
+
+| Slovenija | Kardiologija in vaskularna medicina |
+
+| Slovensko | Kardiológia |
+
+| Suomi/Finland | Kardiologia / Kardiologi |
+
+| Sverige | Kardiologi |
+
+| United Kingdom | Cardiology |
+
+| Ísland | Hjartalækningar |
+
+| Liechtenstein | Kardiologie |
+
+| Norge | Hjertesykdommer |
+
+| Schweiz | Kardiologie Cardiologie Cardiologia |
+
+| Sonderfach Innere Medizin und Nephrologie |
+
+| Land | Fachärztliche Weiterbildung Nierenkrankheiten |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien |
+
+| България | Нефрология |
+
+| Česká republika | Nefrologie |
+
+| Danmark | Intern medicin: nefrologi |
+
+| Deutschland | – Innere Medizin und Schwerpunkt Nephrologie – Innere Medizin und Nephrologie |
+
+| Eesti | Nefroloogia |
+
+| Ελλάς | Νεφρoλoγία |
+
+| España | Nefrología |
+
+| France | Néphrologie |
+
+| Hrvatska | Nefrologija |
+
+| Ireland | Nephrology |
+
+| Italia | Nefrologia |
+
+| Κύπρος | Νεφρολογία |
+
+| Latvija | Nefroloģija |
+
+| Lietuva | Nefrologija |
+
+| Luxembourg | Néphrologie |
+
+| Magyarország | Nefrológia |
+
+| Malta | Nefroloġija |
+
+| Nederland |
+
+| Polska | Nefrologia |
+
+| Portugal | Nefrologia |
+
+| România | Nefrologie |
+
+| Slovenija | Nefrologija |
+
+| Slovensko | Nefrológia |
+
+| Suomi/Finland | Nefrologia / Nefrologi |
+
+| Sverige | Medicinska njursjukdomar (nefrologi) |
+
+| United Kingdom | Renal medicine |
+
+| Ísland | Nýrnalækningar |
+
+| Liechtenstein | Nephrologie |
+
+| Norge | Nyresykdommer |
+
+| Schweiz | Nephrologie Néphrologie Nefrologia |
+
+| Sonderfach Innere Medizin und Pneumologie |
+
+| Land | Fachärztliche Weiterbildung Lungen- und Bronchialheilkunde |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Pneumologie |
+
+| България | Пневмология и фтизиатрия |
+
+| Česká republika | Pneumologie a ftizeologie |
+
+| Danmark | Intern medicin: lungesygdomme |
+
+| Deutschland | – Pneumologie – Innere Medizin und Pneumologie (1) |
+
+| Eesti | Pulmonoloogia |
+
+| Ελλάς | Φυματιoλoγία- Πvευμovoλoγία |
+
+| España | Neumología |
+
+| France | Pneumologie |
+
+| Hrvatska | Pulmologija |
+
+| Ireland | Respiratory medicine |
+
+| Italia | Malattie dell'apparato respiratorio |
+
+| Κύπρος | Πνευμονολογία – Φυματιολογία |
+
+| Latvija | Ftiziopneimonoloģija |
+
+| Lietuva | Pulmonologija |
+
+| Luxembourg | Pneumologie |
+
+| Magyarország | Tüdőgyógyászat |
+
+| Malta | Mediċina Respiratorja |
+
+| Nederland | Longziekten en tuberculose |
+
+| Polska | Choroby płuc |
+
+| Portugal | Pneumologia |
+
+| România | Pneumologie |
+
+| Slovenija | Pnevmologija |
+
+| Slovensko | Pneumológia a ftizeológia |
+
+| Suomi/Finland | Keuhkosairaudet ja allergologia / Lungsjukdomar och allergologi |
+
+| Sverige | Lungsjukdomar (pneumologi) |
+
+| United Kingdom | Respiratory medicine |
+
+| Ísland | Lungnalækningar |
+
+| Liechtenstein | Pneumologie |
+
+| Norge | Lungesykdommer |
+
+| Schweiz | Pneumologie Pneumologie Pneumologia |
+
+(1) Seit Juli 2011.
+
+| Sonderfach Innere Medizin und Rheumatologie |
+
+| Land | Fachärztliche Weiterbildung Rheumatologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Rhumathologie / reumatologie |
+
+| България | Ревматология |
+
+| Česká republika | Revmatologie |
+
+| Danmark | Intern medicin: reumatologi |
+
+| Deutschland | – Innere Medizin und Schwerpunkt Rheumatologie – Innere Medizin und Rheumatologie |
+
+| Eesti | Reumatoloogia |
+
+| Ελλάς | Ρευματoλoγία |
+
+| España | Reumatología |
+
+| France | Rhumatologie |
+
+| Hrvatska | Reumatologija |
+
+| Ireland | Rheumatology |
+
+| Italia | Reumatologia |
+
+| Κύπρος | Ρευματολογία |
+
+| Latvija | Reimatoloģija |
+
+| Lietuva | Reumatologija |
+
+| Luxembourg | Rhumatologie |
+
+| Magyarország | Reumatológia |
+
+| Malta | Rewmatoloġija |
+
+| Nederland | Reumatologie |
+
+| Polska | Reumatologia |
+
+| Portugal | Reumatologia |
+
+| România | Reumatologie |
+
+| Slovenija | Revmatologija |
+
+| Slovensko | Reumatológia |
+
+| Suomi/Finland | Reumatologia / Reumatologi |
+
+| Sverige | Reumatologi |
+
+| United Kingdom | Rheumatology |
+
+| Ísland | Gigtarlækningar |
+
+| Liechtenstein | Rheumatologie |
+
+| Norge | Revmatologi |
+
+| Schweiz | Rheumatologie Rhumatologie Reumatologia |
+
+| Sonderfach Kinder- und Jugendchirurgie |
+
+| Land | Fachärztliche Weiterbildung Kinderchirurgie |
 
 | Bezeichnung |
 
@@ -818,7 +1310,7 @@
 
 | Sonderfach Kinder- und Jugendheilkunde |
 
-| Land | Kinderheilkunde |
+| Land | Fachärztliche Weiterbildung Kinderheilkunde |
 
 | Bezeichnung |
 
@@ -884,9 +1376,9 @@
 
 | Schweiz | Kinder- und Jugendmedizin Pédiatrie Pediatria |
 
-| Sonderfach Kinder- und Jugendpsychiatrie |
+| Sonderfach Kinder- und Jugendpsychiatrie und Psychotherapeutische Medizin |
 
-| Land | Kinderpsychiatrie |
+| Land | Fachärztliche Weiterbildung Kinder- und Jugendpsychiatrie |
 
 | Bezeichnung |
 
@@ -906,7 +1398,7 @@
 
 | España |
 
-| France | Pédopsychiatrie (Tag der Aufhebung 1.1.1991 |
+| France | Pédopsychiatrie (1) |
 
 | Hrvatska | Dječja i adolescentna psihijatrija |
 
@@ -952,77 +1444,285 @@
 
 | Schweiz | Kinder- und Jugendpsychiatrie und -psychotherapie Psychiatrie et psychothérapie d’enfants et d’adolescents Psichiatria e psicoterapia infantile e dell’adolescenza |
 
-| Sonderfach Lungenkrankheiten |
+(1) 1. Januar 1991.
 
-| Land | Lungen- und Bronchialheilkunde |
+| Sonderfach Klinische Immunologie |
+
+| Land | Fachärztliche Weiterbildung Immunologie |
 
 | Bezeichnung |
 
-| Belgique/België/Belgien | Pneumologie |
+| Belgique/België/Belgien |
 
-| България | Пневмология и фтизиатрия |
+| България | Клинична имунология |
 
-| Česká republika | Pneumologie a ftizeologie |
+| Česká republika | Alergologie a klinická imunologie |
 
-| Danmark | Intern medicin: lungesygdomme |
+| Danmark | Klinisk immunologi |
 
-| Deutschland | Pneumologie |
+| Deutschland |
 
-| Eesti | Pulmonoloogia |
+| Eesti |
 
-| Ελλάς | Φυματιoλoγία- Πvευμovoλoγία |
+| Ελλάς |
 
-| España | Neumología |
+| España | Immunología |
 
-| France | Pneumologie |
+| France |
 
-| Hrvatska | Pulmologija |
+| Hrvatska | Alergologija i klinička imunologija |
 
-| Ireland | Respiratory medicine |
+| Ireland | Immunology (clinical and laboratory) |
 
-| Italia | Malattie dell'apparato respiratorio |
+| Italia |
 
-| Κύπρος | Πνευμονολογία – Φυματιολογία |
+| Κύπρος | Ανοσολογία |
 
-| Latvija | Ftiziopneimonoloģija |
+| Latvija | Imunoloģija |
 
-| Lietuva | Pulmonologija |
+| Lietuva |
 
-| Luxembourg | Pneumologie |
+| Luxembourg | Immunologie |
 
-| Magyarország | Nukleáris medicina |
+| Magyarország | Allergológia és klinikai immunológia |
 
-| Malta | Mediċina Respiratorja |
+| Malta | Immunoloġija |
 
-| Nederland | Longziekten en tuberculose |
+| Nederland |
 
-| Polska | Choroby płuc |
+| Polska | Immunologia kliniczna |
 
-| Portugal | Pneumologia |
+| Portugal |
 
-| România | Pneumologie |
+| România |
 
-| Slovenija | Pnevmologija |
+| Slovenija |
 
-| Slovensko | Pneumológia a ftizeológia |
+| Slovensko | Klinická imunológia a alergológia |
 
-| Suomi/Finland | Keuhkosairaudet ja allergologia / Lungsjukdomar och allergologi |
+| Suomi/Finland |
 
-| Sverige | Lungsjukdomar (pneumologi) |
+| Sverige | Klinisk immunologi |
 
-| United Kingdom | Respiratory medicine |
+| United Kingdom | Immunology |
 
-| Ísland | Lungnalækningar |
+| Ísland | Ónæmisfræði |
 
-| Liechtenstein | Pneumologie |
+| Liechtenstein | Allergologie und klinische Immunologie |
 
-| Norge | Lungesykdommer |
+| Norge | Immunologi og transfusjonsmedisin |
 
-| Schweiz | Pneumologie Pneumologie Pneumologia |
+| Schweiz | Allergologie und klinische Immunologie Allergologie et immunologie clinique Allergologia e immunologia clinica |
+
+| Sonderfach Klinische Immunologie und Spezifische Prophylaxe und Tropenmedizin |
+
+| Land | Fachärztliche Weiterbildung Tropenmedizin |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien |
+
+| България |
+
+| Česká republika |
+
+| Danmark |
+
+| Deutschland |
+
+| Eesti |
+
+| Ελλάς |
+
+| España |
+
+| France |
+
+| Hrvatska |
+
+| Ireland | Tropical medicine |
+
+| Italia | Medicina tropicale |
+
+| Κύπρος |
+
+| Latvija |
+
+| Lietuva |
+
+| Luxembourg |
+
+| Magyarország | Trópusi betegségek |
+
+| Malta |
+
+| Nederland |
+
+| Polska | Medycyna transportu |
+
+| Portugal | Medicina tropical |
+
+| România |
+
+| Slovenija |
+
+| Slovensko | Tropická medicína |
+
+| Suomi/Finland |
+
+| Sverige |
+
+| United Kingdom | Tropical medicine |
+
+| Ísland |
+
+| Liechtenstein | Tropenmedizin |
+
+| Norge |
+
+| Schweiz | Tropen- und Reisemedizin Médecine tropicale et médecine des voyages Medicina tropicale e medicina di viaggio |
+
+| Sonderfach Klinische Mikrobiologie und Hygiene Sonderfach Klinische Mikrobiologie und Virologie |
+
+| Land | Fachärztliche Weiterbildung Mikrobiologie und Infektionsepidemiologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien |
+
+| България | Микробиология |
+
+| Česká republika | Lékařská mikrobiologie |
+
+| Danmark | Klinisk mikrobiologi |
+
+| Deutschland | – Mikrobiologie (Virologie) und Infektionsepidemiologie – Mikrobiologie, Virologie und Infektionsepidemiologie (1) |
+
+| Eesti |
+
+| Ελλάς | – Iατρική Βιoπαθoλoγία – Μικρoβιoλoγία |
+
+| España | Microbiología y parasitología |
+
+| France |
+
+| Hrvatska | Klinička mikrobiologija |
+
+| Ireland | Microbiology |
+
+| Italia | Microbiologia e virologia |
+
+| Κύπρος | Μικροβιολογία |
+
+| Latvija | Mikrobioloģija |
+
+| Lietuva |
+
+| Luxembourg | Microbiologie |
+
+| Magyarország | Orvosi mikrobiológia |
+
+| Malta | Mikrobijoloġija |
+
+| Nederland | Medische microbiologie |
+
+| Polska | Mikrobiologia lekarska |
+
+| Portugal |
+
+| România |
+
+| Slovenija | Klinična mikrobiologija |
+
+| Slovensko | Klinická mikrobiológia |
+
+| Suomi/Finland | Kliininen mikrobiologia / Klinisk mikrobiologi |
+
+| Sverige | Klinisk bakteriologi |
+
+| United Kingdom | Medical microbiology and virology |
+
+| Ísland | Sýklafræði |
+
+| Liechtenstein |
+
+| Norge | Medisinsk mikrobiologi |
+
+| Schweiz |
+
+(3) Seit Mai 2006.
+
+| Sonderfach Klinische Pathologie und Molekularpathologie Sonderfach Klinische Pathologie und Neuropathologie |
+
+| Land | Fachärztliche Weiterbildung Pathologie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Anatomie pathologique / Pathologische anatomie |
+
+| България | Обща и клинична патология |
+
+| Česká republika | Patologie |
+
+| Danmark | Patologisk anatomi og cytology |
+
+| Deutschland | Pathologie |
+
+| Eesti | Patoloogia |
+
+| Ελλάς | Παθoλoγική Αvατoμική |
+
+| España | Anatomía patológica |
+
+| France | Anatomie et cytologie pathologiques |
+
+| Hrvatska | Patologija |
+
+| Ireland | Histopathology |
+
+| Italia | Anatomia patologica |
+
+| Κύπρος | Παθολογοανατομία – Ιστολογία |
+
+| Latvija | Patoloģija |
+
+| Lietuva | Patologija |
+
+| Luxembourg | Anatomie pathologique |
+
+| Magyarország | Patológia |
+
+| Malta | Istopatoloġija |
+
+| Nederland | Pathologie |
+
+| Polska | Patomorfologia |
+
+| Portugal | Anatomia patologica |
+
+| România | Anatomie patologică |
+
+| Slovenija | Patologija |
+
+| Slovensko | Patologická anatómia |
+
+| Suomi/Finland | Patologia / Patologi |
+
+| Sverige | Klinisk patologi |
+
+| United Kingdom | Histopathology |
+
+| Ísland | Vefjameinafræði |
+
+| Liechtenstein | Pathologie |
+
+| Norge | Patologi |
+
+| Schweiz | Pathologie Pathologie Patologia |
 
 | Sonderfach Medizinische Genetik |
 
-| Land | Humangenetik/Medizinische Genetik |
+| Land | Fachärztliche Weiterbildung Humangenetik/Medizinische Genetik |
 
 | Bezeichnung |
 
@@ -1086,11 +1786,11 @@
 
 | Norge |
 
-| Schweiz |
+| Schweiz | Medizinische Genetik Génétique médicale Genetica medica |
 
 | Sonderfach Medizinische und Chemische Labordiagnostik |
 
-| Land | Medizinische und chemische Labordiagnostik |
+| Land | Fachärztliche Weiterbildung Medizinische und chemische Labordiagnostik |
 
 | Bezeichnung |
 
@@ -1102,7 +1802,7 @@
 
 | Danmark | Klinisk biokemi |
 
-| Deutschland | Laboratoriumsmedizin |
+| Deutschland | Laboratoriumsmedizin (1) |
 
 | Eesti |
 
@@ -1130,7 +1830,7 @@
 
 | Malta | Patoloġija Kimika |
 
-| Nederland | Klinische chemie |
+| Nederland | Klinische chemie (2) |
 
 | Polska |
 
@@ -1152,13 +1852,17 @@
 
 | Liechtenstein |
 
-| Norge | Klinisk kjemi |
+| Norge | Medisinsk biokjemi |
 
 | Schweiz |
 
+(1) Bis 2012.
+
+(2) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 4. April 2000.
+
 | Sonderfach Mund-, Kiefer- und Gesichtschirurgie |
 
-| Land | Mund-Kiefer-Gesichtschirurgie (Grundausbildung des Arztes) |
+| Land | Fachärztliche Weiterbildung Mund-Kiefer-Gesichtschirurgie (Grundausbildung des Arztes) |
 
 | Bezeichnung |
 
@@ -1194,7 +1898,7 @@
 
 | Luxembourg | Chirurgie maxillo-faciale |
 
-| Magyarország | Szájsebészet (Tag der Aufhebung 30.9.2007) |
+| Magyarország | Szájsebészet (1) |
 
 | Malta |
 
@@ -1222,11 +1926,15 @@
 
 | Norge |
 
-| Schweiz | Mund-, Kiefer- und Gesichtschirurgie Chirurgie orale et maxillo-faciale Chirurgia oro-maxillo-facciale |
+| Schweiz |
+
+Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
+
+(1) 30. September 2007.
 
 | Sonderfach Mund-, Kiefer- und Gesichtschirurgie |
 
-| Land | Zahn-, Mund-, Kiefer-Gesichtschirurgie (Grundausbildung des Arztes und Zahnarztes) |
+| Land | Fachärztliche Weiterbildung Zahn-, Mund-, Kiefer- und Gesichtschirurgie (Grundausbildung des Arztes und des Zahnarztes) (1) |
 
 | Bezeichnung |
 
@@ -1238,11 +1946,11 @@
 
 | Danmark |
 
-| Deutschland | Mund-, Kiefer- und Gesichtschirurgie |
+| Deutschland | – Mund-, Kiefer- und Gesichtschirurgie – Mund-Kiefer-Gesichtschirurgie (2) |
 
 | Eesti |
 
-| Ελλάς |
+| Ελλάς | Στοματική και Γναθοπροσωπική Χειρουργική (3) |
 
 | España |
 
@@ -1292,9 +2000,15 @@
 
 | Schweiz | Mund-, Kiefer- und Gesichtschirurgie Chirurgie orale et maxillo-faciale Chirurgia oro-maxillo-facciale |
 
+(1) Die Weiterbildung zum Facharzt für Zahn-, Mund-, Kiefer- und Gesichtschirurgie, die zur Ausstellung eines entsprechenden Nachweises führt, setzt voraus, dass die ärztliche Grundausbildung (Artikel 24) sowie die zahnärztliche Grundausbildung (Artikel 34) abgeschlossen und als gültig anerkannt worden sind.
+
+(2) Seit 2006.
+
+(3) Seit 10.7.2014.
+
 | Sonderfach Neurochirurgie |
 
-| Land | Neurochirurgie |
+| Land | Fachärztliche Weiterbildung Neurochirurgie |
 
 | Bezeichnung |
 
@@ -1362,7 +2076,7 @@
 
 | Sonderfach Neurologie |
 
-| Land | Neurologie |
+| Land | Fachärztliche Weiterbildung Neurologie |
 
 | Bezeichnung |
 
@@ -1430,11 +2144,11 @@
 
 | Sonderfach Neurologie und Psychiatrie |
 
-| Land | Neurologie und Psychiatrie |
+| Land | Fachärztliche Weiterbildung Neuropsychiatrie |
 
 | Bezeichnung |
 
-| Belgique/België/Belgien | Neuropsychiatrie (Tag der Aufhebung 1.8.1987 ausgenommen die Personen, die ihre Weiterbildung vor diesem Zeitpunkt begonnen haben) |
+| Belgique/België/Belgien | Neuropsychiatrie (1) |
 
 | България |
 
@@ -1450,13 +2164,13 @@
 
 | España |
 
-| France | Neuropsychiatrie (Tag der Aufhebung 31.12.1971) |
+| France | Neuropsychiatrie (2) |
 
 | Hrvatska |
 
 | Ireland |
 
-| Italia | Neuropsichiatria (Tag der Aufhebung 31.10.1999) |
+| Italia | Neuropsichiatria (3) |
 
 | Κύπρος | Νευρολογία – Ψυχιατρική |
 
@@ -1464,13 +2178,13 @@
 
 | Lietuva |
 
-| Luxembourg | Neuropsychiatrie (Für nach dem 5.3.1982 begonnene Weiterbildungen warden keine Nachweise ausgestellt.) |
+| Luxembourg | Neuropsychiatrie (4) |
 
 | Magyarország |
 
 | Malta |
 
-| Nederland | Zenuw – en zielsziekten (Tag der Aufhebung 9.7.1984) |
+| Nederland | Zenuw – en zielsziekten (5) |
 
 | Polska |
 
@@ -1496,9 +2210,21 @@
 
 | Schweiz |
 
+Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
+
+(1) 1. August 1987, ausgenommen die Personen, die ihre Weiterbildung vor diesem Zeitpunkt begonnen haben.
+
+(2) 31. Dezember 1971.
+
+(3) 31. Oktober 1999.
+
+(4) Für nach dem 5. März 1982 begonnene Weiterbildungen werden keine Nachweise ausgestellt.
+
+(5) 9. Juli 1984.
+
 | Sonderfach Nuklearmedizin |
 
-| Land | Nuklearmedizin |
+| Land | Fachärztliche Weiterbildung Nuklearmedizin |
 
 | Bezeichnung |
 
@@ -1534,7 +2260,7 @@
 
 | Luxembourg | Médecine nucléaire |
 
-| Magyarország | Nukleáris medicina (izotóp diagnosztika) |
+| Magyarország | Nukleáris medicina |
 
 | Malta | Mediċina Nukleari |
 
@@ -1564,9 +2290,9 @@
 
 | Schweiz | Nuklearmedizin Médecine nucléaire Medicina nucleare |
 
-| Sonderfach Orthopädie und Orthopädische Chirurgie |
+| Sonderfach Orthopädie und Traumatologie |
 
-| Land | Orthopädie |
+| Land | Fachärztliche Weiterbildung Orthopädie |
 
 | Bezeichnung |
 
@@ -1578,7 +2304,7 @@
 
 | Danmark | Ortopædisk kirurgi |
 
-| Deutschland | Orthopädie (und Unfallchirurgie) |
+| Deutschland | – Orthopädie (und Unfallchirurgie) – Orthopädie und Unfallchirurgie (1) |
 
 | Eesti | Ortopeedia |
 
@@ -1614,7 +2340,7 @@
 
 | România | Ortopedie și traumatologie |
 
-| Slovenija | Ortopedska kirurgija |
+| Slovenija | Ortopedska kirurgija; Travmatologija |
 
 | Slovensko | Ortopédia |
 
@@ -1632,145 +2358,11 @@
 
 | Schweiz | Orthopädische Chirurgie und Traumatologie des Bewegungsapparates Chirurgie orthopédique et traumatologie de l’appareil locomoteur Chirurgia ortopedica e traumatologia del sistema motorio |
 
-| Sonderfach Pathologie |
-
-| Land | Pathologie |
-
-| Bezeichnung |
-
-| Belgique/België/Belgien | Anatomie pathologique / Pathologische anatomie |
-
-| България | Обща и клинична патология |
-
-| Česká republika | Patologie |
-
-| Danmark | Patologisk anatomi og cytology |
-
-| Deutschland | Pathologie |
-
-| Eesti | Patoloogia |
-
-| Ελλάς | Παθoλoγική Αvατoμική |
-
-| España | Anatomía patológica |
-
-| France | Anatomie et cytologie pathologiques |
-
-| Hrvatska | Patologija |
-
-| Ireland | Histopathology |
-
-| Italia | Anatomia patologica |
-
-| Κύπρος | Παθολογοανατομία – Ιστολογία |
-
-| Latvija | Patoloģija |
-
-| Lietuva | Patologija |
-
-| Luxembourg | Anatomie pathologique |
-
-| Magyarország | Patológia |
-
-| Malta | Istopatoloġija |
-
-| Nederland | Pathologie |
-
-| Polska | Patomorfologia |
-
-| Portugal | Anatomia patologica |
-
-| România | Anatomie patologică |
-
-| Slovenija | Patologija |
-
-| Slovensko | Patologická anatómia |
-
-| Suomi/Finland | Patologia / Patologi |
-
-| Sverige | Klinisk patologi |
-
-| United Kingdom | Histopathology |
-
-| Ísland | Vefjameinafræði |
-
-| Liechtenstein | Pathologie |
-
-| Norge | Patologi |
-
-| Schweiz | Pathologie Pathologie Patologia |
-
-| Sonderfach Physikalische Medizin und Allgemeine Rehabilitation |
-
-| Land | Physiotherapie |
-
-| Bezeichnung |
-
-| Belgique/België/Belgien | Médecine physique et réadaptation / Fysische geneeskunde en revalidatie |
-
-| България | Физикална и рехабилитационна медицина |
-
-| Česká republika | Rehabilitační a fyzikální medicína |
-
-| Danmark |
-
-| Deutschland | Physikalische und Rehabilitative Medizin |
-
-| Eesti | Taastusravi ja füsiaatria |
-
-| Ελλάς | Φυσική Iατρική και Απoκατάσταση |
-
-| España | Medicina física y rehabilitación |
-
-| France | Médecine physique et de réadaptation |
-
-| Hrvatska | Fizikalna medicina i rehabilitacija |
-
-| Ireland |
-
-| Italia | Medicina fisica e riabilitazione |
-
-| Κύπρος | Φυσική Ιατρική και Αποκατάσταση |
-
-| Latvija | Rehabilitoloģija Fiziskā rehabilitācija Fizikālā medicīna |
-
-| Lietuva | Fizinė medicina ir reabilitacija |
-
-| Luxembourg | Rééducation et réadaptation fonctionnelles |
-
-| Magyarország | Fizikális medicina és rehabilitációs orvoslás |
-
-| Malta |
-
-| Nederland | Revalidatiegeneeskunde |
-
-| Polska | Rehabilitacja medyczna |
-
-| Portugal | Medicina física e de reabilitação |
-
-| România | Recuperare, medicină fizică și balneologie |
-
-| Slovenija | Fizikalna in rehabilitacijska medicina |
-
-| Slovensko | Fyziatria, balneológia a liečebná rehabilitácia |
-
-| Suomi/Finland | Fysiatria / Fysiatri |
-
-| Sverige | Rehabiliteringsmedicin |
-
-| United Kingdom |
-
-| Ísland | Orku- og endurhæfingarlækningar |
-
-| Liechtenstein | Physikalische Medizin und Rehabilitation |
-
-| Norge | Fysikalsk medisin og rehabilitering |
-
-| Schweiz | Physikalische Medizin und Rehabilitation Médecine physique et réadaptation Medicina fisica e riabilitazione |
+(1) Seit Mai 2006.
 
 | Sonderfach Pharmakologie und Toxikologie |
 
-| Land | Pharmakologie |
+| Land | Fachärztliche Weiterbildung Pharmakologie |
 
 | Bezeichnung |
 
@@ -1836,9 +2428,77 @@
 
 | Schweiz | Klinische Pharmakologie und Toxikologie Pharmacologie et toxicologie cliniques Farmacologia e tossicologia cliniche |
 
-| Sonderfach Plastische, Ästhetische und Rekonstruktive Chirurgie |
+| Sonderfach Physikalische Medizin und Allgemeine Rehabilitation |
 
-| Land | Plastische Chirurgie |
+| Land | Fachärztliche Weiterbildung Physiotherapie |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien | Médecine physique et réadaptation / Fysische geneeskunde en revalidatie |
+
+| България | Физикална и рехабилитационна медицина |
+
+| Česká republika | Rehabilitační a fyzikální medicína |
+
+| Danmark |
+
+| Deutschland | Physikalische und Rehabilitative Medizin |
+
+| Eesti | Taastusravi ja füsiaatria |
+
+| Ελλάς | Φυσική Iατρική και Απoκατάσταση |
+
+| España | Medicina física y rehabilitación |
+
+| France | Médecine physique et de réadaptation |
+
+| Hrvatska | Fizikalna medicina i rehabilitacija |
+
+| Ireland |
+
+| Italia | Medicina fisica e riabilitazione |
+
+| Κύπρος | Φυσική Ιατρική και Αποκατάσταση |
+
+| Latvija | Rehabilitoloģija Fiziskā rehabilitācija Fizikālā medicīna |
+
+| Lietuva | Fizinė medicina ir reabilitacija |
+
+| Luxembourg | Rééducation et réadaptation fonctionnelles |
+
+| Magyarország | Fizikális medicina és rehabilitációs orvoslás |
+
+| Malta |
+
+| Nederland | Revalidatiegeneeskunde |
+
+| Polska | Rehabilitacja medyczna |
+
+| Portugal | Medicina física e de reabilitação |
+
+| România | Reabilitare Medicală |
+
+| Slovenija | Fizikalna in rehabilitacijska medicina |
+
+| Slovensko | Fyziatria, balneológia a liečebná rehabilitácia |
+
+| Suomi/Finland | Fysiatria / Fysiatri |
+
+| Sverige | Rehabiliteringsmedicin |
+
+| United Kingdom |
+
+| Ísland | Orku- og endurhæfingarlækningar |
+
+| Liechtenstein | Physikalische Medizin und Rehabilitation |
+
+| Norge | Fysikalsk medisin og rehabilitering |
+
+| Schweiz | Physikalische Medizin und Rehabilitation Médecine physique et réadaptation Medicina fisica e riabilitazione |
+
+| Sonderfach Plastische, Rekonstruktive und Ästhetische Chirurgie |
+
+| Land | Fachärztliche Weiterbildung Plastische Chirurgie |
 
 | Bezeichnung |
 
@@ -1850,7 +2510,7 @@
 
 | Danmark | Plastikkirurgi |
 
-| Deutschland | Plastische (und Ästhetische) Chirurgie |
+| Deutschland | – Plastische (und Ästhetische) Chirurgie – Plastische und Ästhetische Chirurgie (1) |
 
 | Eesti | Plastika- ja rekonstruktiivkirurgia |
 
@@ -1864,7 +2524,7 @@
 
 | Ireland | Plastic, reconstructive and aesthetic surgery |
 
-| Italia | Chirurgia plastica e ricostruttiva |
+| Italia | Chirurgia plastica, ricostruttiva ed estetica |
 
 | Κύπρος | Πλαστική Χειρουργική |
 
@@ -1884,7 +2544,7 @@
 
 | Portugal | Cirurgia plástica, estética e reconstrutiva |
 
-| România | Chirurgie plastică – microchirurgie reconstructivă |
+| România | Chirurgie plastică, estetică şi microchirurgie reconstructivă |
 
 | Slovenija | Plastična, rekonstrukcijska in estetska kirurgija |
 
@@ -1904,9 +2564,11 @@
 
 | Schweiz | Plastische, Rekonstruktive und Ästhetische Chirurgie Chirurgie plastique, reconstructive et esthétique Chirurgia plastica, ricostruttiva ed estetica |
 
+(1) Seit 2006.
+
 | Sonderfach Psychiatrie und Psychotherapeutische Medizin |
 
-| Land | Psychiatrie |
+| Land | Fachärztliche Weiterbildung Psychiatrie |
 
 | Bezeichnung |
 
@@ -1972,9 +2634,77 @@
 
 | Schweiz | Psychiatrie und Psychotherapie Psychiatrie et psychothérapie Psichiatria e psicoterapia |
 
+| Sonderfach Public Health |
+
+| Land | Fachärztliche Weiterbildung Öffentliches Gesundheitswesen und Sozialmedizin |
+
+| Bezeichnung |
+
+| Belgique/België/Belgien |
+
+| България | Социална медицина и здравен мениджмънт комунална хигиена |
+
+| Česká republika | Hygiena a epidemiologie |
+
+| Danmark | Samfundsmedicin |
+
+| Deutschland | Öffentliches Gesundheitswesen |
+
+| Eesti |
+
+| Ελλάς | Κοινωνική Ιατρική |
+
+| España | Medicina preventiva y salud pública |
+
+| France | Santé publique et médecine sociale |
+
+| Hrvatska | Javnozdravstvena medicina |
+
+| Ireland | Public health medicine |
+
+| Italia | Igiene e medicina preventiva |
+
+| Κύπρος | – Υγειονολογία – Κοινοτική Ιατρική |
+
+| Latvija |
+
+| Lietuva |
+
+| Luxembourg | Santé publique |
+
+| Magyarország | Megelőző orvostan és népegészségtan |
+
+| Malta | Saħħa Pubblika |
+
+| Nederland | Maatschappij en gezondheid |
+
+| Polska | Zdrowie publiczne, epidemiologia |
+
+| Portugal | Saúde pública |
+
+| România | Sănătate publică și management |
+
+| Slovenija | Javno zdravje |
+
+| Slovensko | Verejné zdravotníctvo |
+
+| Suomi/Finland | Terveydenhuolto / Hälsovård |
+
+| Sverige | Socialmedicin |
+
+| United Kingdom | Public health medicine |
+
+| Ísland | Félagslækningar |
+
+| Liechtenstein | Prävention und Gesundheitswesen |
+
+| Norge | Samfunnsmedisin |
+
+| Schweiz | Prävention und Gesundheitswesen Prévention et santé publique Prevenzione e salute pubblica |
+
 | Sonderfach Radiologie |
 
-| Land | Diagnostische Radiologie |
+| Land | Fachärztliche Weiterbildung Diagnostische Radiologie |
 
 | Bezeichnung |
 
@@ -1984,7 +2714,7 @@
 
 | Česká republika | Radiologie a zobrazovací metody |
 
-| Danmark | Diagnostik radiology |
+| Danmark | Radiologi |
 
 | Deutschland | (Diagnostische) Radiologie |
 
@@ -1998,7 +2728,7 @@
 
 | Hrvatska | Klinička radiologija |
 
-| Ireland | Diagnostic radiology |
+| Ireland | Radiology |
 
 | Italia | Radiodiagnostica |
 
@@ -2042,7 +2772,7 @@
 
 | Sonderfach Radiologie |
 
-| Land | Radiologie |
+| Land | Fachärztliche Weiterbildung Radiologie |
 
 | Bezeichnung |
 
@@ -2060,15 +2790,15 @@
 
 | Ελλάς | Ακτιvoλoγία – Ραδιoλoγία |
 
-| España | Electroradiología (Tag der Aufhebung 1.2.1984) |
+| España | Electroradiología (1) |
 
-| France | Electro-radiologie (Tag der Aufhebung 3.12.1971) |
+| France | Electro-radiologie (2) |
 
-| Hrvatska |
+| Hrvatska | Klinička radiologija |
 
-| Ireland | Radiology |
+| Ireland |
 
-| Italia | Radiologia (Tag der Aufhebung 31.10.1993) |
+| Italia | Radiologia (3) |
 
 | Κύπρος |
 
@@ -2076,13 +2806,13 @@
 
 | Lietuva |
 
-| Luxembourg | Électroradiologie (Für nach dem 5.3.1982 begonnene Weiterbildungen werden keine Nachweise ausgestellt.) |
+| Luxembourg | Électroradiologie (4) |
 
 | Magyarország | Radiológia |
 
 | Malta |
 
-| Nederland | Radiologie (Tag der Aufhebung 8.7.1984) |
+| Nederland | Radiologie (5) |
 
 | Polska |
 
@@ -2090,7 +2820,7 @@
 
 | România |
 
-| Slovenija |
+| Slovenija | Radiologija |
 
 | Slovensko |
 
@@ -2108,145 +2838,21 @@
 
 | Schweiz |
 
-| Sonderfach Sozialmedizin |
+Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
-| Land | Öffentliches Gesundheitswesen und Sozialmedizin |
+(1) 1. Februar 1984.
 
-| Bezeichnung |
+(2) 3. Dezember 1971.
 
-| Belgique/België/Belgien |
+(3) 31. Oktober 1993.
 
-| България | Социална медицина и здравен мениджмънт комунална хигиена |
+(4) Für nach dem 5. März 1982 begonnene Weiterbildungen werden keine Nachweise ausgestellt.
 
-| Česká republika | Hygiena a epidemiologie |
-
-| Danmark | Samfundsmedicin |
-
-| Deutschland | Öffentliches Gesundheitswesen |
-
-| Eesti |
-
-| Ελλάς | Κοινωνική Ιατρική |
-
-| España | Medicina preventiva y salud pública |
-
-| France | Santé publique et médecine sociale |
-
-| Hrvatska | Javnozdravstvena medicina |
-
-| Ireland | Public health medicine |
-
-| Italia | Igiene e medicina preventiva |
-
-| Κύπρος | - Υγειονολογία - Κοινοτική Ιατρική |
-
-| Latvija |
-
-| Lietuva |
-
-| Luxembourg | Santé publique |
-
-| Magyarország | Megelőző orvostan és népegészségtan |
-
-| Malta | Saħħa Pubblika |
-
-| Nederland | Maatschappij en gezondheid |
-
-| Polska | Zdrowie publiczne, epidemiologia |
-
-| Portugal | Saúde pública |
-
-| România | Sănătate publică și management |
-
-| Slovenija | Javno zdravje |
-
-| Slovensko | Verejné zdravotníctvo |
-
-| Suomi/Finland | Terveydenhuolto / Hälsovård |
-
-| Sverige | Socialmedicin |
-
-| United Kingdom | Public health medicine |
-
-| Ísland | Félagslækningar |
-
-| Liechtenstein | Prävention und Gesundheitswesen |
-
-| Norge | Samfunnsmedisin |
-
-| Schweiz | Prävention und Gesundheitswesen Prévention et santé publique Prevenzione e salute pubblica |
-
-| Sonderfach Spezifische Prophylaxe und Tropenmedizin |
-
-| Land | Tropenmedizin |
-
-| Bezeichnung |
-
-| Belgique/België/Belgien |
-
-| България |
-
-| Česká republika |
-
-| Danmark |
-
-| Deutschland |
-
-| Eesti |
-
-| Ελλάς |
-
-| España |
-
-| France |
-
-| Hrvatska |
-
-| Ireland | Tropical medicine |
-
-| Italia | Medicina tropicale |
-
-| Κύπρος |
-
-| Latvija |
-
-| Lietuva |
-
-| Luxembourg |
-
-| Magyarország | Trópusi betegségek |
-
-| Malta |
-
-| Nederland |
-
-| Polska | Medycyna transportu |
-
-| Portugal | Medicina tropical |
-
-| România |
-
-| Slovenija |
-
-| Slovensko | Tropická medicína |
-
-| Suomi/Finland |
-
-| Sverige |
-
-| United Kingdom | Tropical medicine |
-
-| Ísland |
-
-| Liechtenstein | Tropenmedizin |
-
-| Norge |
-
-| Schweiz | Tropen- und Reisemedizin Médecine tropicale et médecine des voyages Medicina tropicale e medicina di viaggio |
+(5) 8. Juli 1984.
 
 | Sonderfach Strahlentherapie – Radioonkologie |
 
-| Land | Strahlentherapie |
+| Land | Fachärztliche Weiterbildung Strahlentherapie |
 
 | Bezeichnung |
 
@@ -2310,15 +2916,15 @@
 
 | Norge |
 
-| Schweiz | Radio-Onkologie/Strahlentherapie Radio-oncologie/radiothérapie Radio-oncologia/radioterapia |
+| Schweiz | Radio-Onkologie / Strahlentherapie Radio-oncologie / radiothérapie Radio-oncologia / radioterapia |
 
 | Sonderfach Thoraxchirurgie |
 
-| Land | Thoraxchirurgie |
+| Land | Fachärztliche Weiterbildung Thoraxchirurgie |
 
 | Bezeichnung |
 
-| Belgique/België/Belgien | Chirurgie thoracique / Heelkunde op de thorax |
+| Belgique/België/Belgien | Chirurgie thoracique / Heelkunde op de thorax (1) |
 
 | България | Гръдна хирургия Кардиохирургия |
 
@@ -2332,13 +2938,13 @@
 
 | Ελλάς | Χειρουργική Θώρακος |
 
-| España | Cirugía torácica |
+| España | – Cirugía torácica – Cirugía cardiovascular |
 
 | France | Chirurgie thoracique et cardiovasculaire |
 
 | Hrvatska |
 
-| Ireland | Thoracic surgery |
+| Ireland | Cardiothoracic surgery |
 
 | Italia | – Chirurgia toracica – Cardiochirurgia |
 
@@ -2366,7 +2972,7 @@
 
 | Slovensko | Hrudníková chirurgia |
 
-| Suomi/Finland | Sydän-ja rintaelinkirurgia / Hjärt- och thoraxkirurgi |
+| Suomi/Finland | Sydän- ja rintaelinkirurgia / Hjärt- och thoraxkirurgi |
 
 | Sverige | Thoraxkirurgi |
 
@@ -2380,9 +2986,11 @@
 
 | Schweiz | Herz- und thorakale Gefässchirurgie Chirurgie cardiaque et vasculaire thoracique Chirurgia del cuore e dei vasi toracici |
 
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 1. Januar 1983.
+
 | Sonderfach Urologie |
 
-| Land | Urologie |
+| Land | Fachärztliche Weiterbildung Urologie |
 
 | Bezeichnung |
 
