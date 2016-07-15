@@ -1189,3 +1189,57 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
+
+| ALTLAST N77: Petroleumfabrik Drösing |
+
+| Bezirk: | Gänserndorf |
+
+| Gemeinde: | Drösing |
+
+| Katastralgemeinde: | Drösing (06105) |
+
+| Grundstücksnummern: | 1965/29, 3301/2, 3302, 3305/5, 3305/20, 3305/21, 3305/26, 3305/27, 3305/28, 3305/29, 3305/33, 3305/34, 3305/35, 3305/36, 3766/4, 4092/2, 4093, 4095/2, 4095/3 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.07.2016 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+
+| ALTLAST N78: Deponie Ortner |
+
+| Bezirk: | Wien-Umgebung |
+
+| Gemeinde: | Leopoldsdorf |
+
+| Katastralgemeinde: | Leopoldsdorf (05210) |
+
+| Grundstücksnummern: | 66/1, 66/298, 66/334, 66/427, 66/428, 66/565, 66/566, 66/567, 66/568, 66/572, 66/574, 66/581 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.07.2016 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+
+| ALTLAST N79: Lechnergrube |
+
+| Bezirk: | Wien-Umgebung |
+
+| Gemeinde: | Schwechat |
+
+| Katastralgemeinde: | Mannswörth (05211) |
+
+| Grundstücksnummern: | 634/4, 634/5, 639/1, 639/2, 639/3, 639/4, 640/1, 640/2, 645/1, 645/2, 645/3, 646/1, 646/2, 646/3, 651/2, 652 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.07.2016 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |

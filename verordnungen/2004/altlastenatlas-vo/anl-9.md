@@ -134,15 +134,15 @@
 
 | ALTLAST W11: Rudolf Zeller Gasse |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Mauer (1806) 1158, 1612/1, 1612/4, 1613/1, 1725 Atzgersdorf (1801) 510/1, 514/3, 536/3, 538/5, 538/7, 548, 550/3, 554/2, 558/1, 558/2, 560/1, 563, 564/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Liesing Wien, Liesing Mauer (01806) 1612/1, 1612/4, 1725 Atzgersdorf (01801) 514/3, 538/7, 548, 554/2, 558/1, 558/2, 560/1, 564/3, 1158 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 6.3.1990 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 6.11.1992 |
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 | ALTLAST W12: Tanklager Lobau |
 

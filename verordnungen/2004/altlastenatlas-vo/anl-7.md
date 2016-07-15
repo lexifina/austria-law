@@ -1,6 +1,6 @@
 ### Anhang 7
 
-## Tirol
+| Tirol |
 
 | ALTLAST T1: Deponie Lavant |
 
@@ -26,7 +26,7 @@
 
 | Datum der Prioritätenklassifizierung: | 29.12.1999 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .424 wurde gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .424 wurde gestrichen. |
 
 | ALTLAST T3: Ahrental |
 
@@ -40,7 +40,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 614/1, 616, 618/1, 618/2, 623/1, 624 und 757 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 614/1, 616, 618/1, 618/2, 623/1, 624 und 757 wurden gestrichen. |
 
 | ALTLAST T4: Aral-Flyggen/St. Bartlmä |
 
@@ -54,7 +54,7 @@
 
 | Datum der Prioritätenklassifizierung: | 11.12.1997 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 616/1, 616/2, 616/10 und 628/1 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 616/1, 616/2, 616/10 und 628/1 wurden gestrichen. |
 
 | ALTLAST T5: Dachpappenfabrik Rum |
 
@@ -68,7 +68,7 @@
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
 
-*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .387, .388, 856, 857/2 und 2351 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .387, .388, 856, 857/2 und 2351 wurden ergänzt. |
 
 | ALTLAST T6: PAM/Troppacher |
 
@@ -108,15 +108,15 @@
 
 | ALTLAST T9: Rekord Reinigung |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Pradl (81125) 1841/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Pradl (81125) 1841/3, 1845/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 5.9.1994 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | 20.5.1997 |
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 | ALTLAST T10: Deponie Pflach |
 
@@ -166,8 +166,6 @@
 
 | Datum der Prioritätenklassifizierung: | 1.3.2008 |
 
-| ALTLAST T14: Deponie Ochsentanne |
-
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Land Leutasch Leutasch (81118) 2880/1, 2880/152 |
 
 | Art der Altlast: | Altablagerung |
@@ -210,7 +208,11 @@
 
 | Katastralgemeinde: | Schwaz (87007) |
 
-| Grundstücksnummern: Kastastralgemeinde: Grundstücksnummern: | 1030/1, 1030/3, 1030/5, 1031, 1033/8, 1033/9, 1043, 1044, 1047, 1048, 1053, 1055/1, 1055/2, 1055/3, 1055/5, 1055/6, 1055/7, 1055/8, 1055/9, 1055/10, 1055/11, 1055/12, 1055/13, 1062/1, 1062/7, 1066/1, 1066/2, 1067/1, 1067/2, 1067/3, 1067/4, 1067/5, 1067/6, 1078, 1120, 1122/1, 1122/2, 373/1, 2380, 2381, 2382 Buch (87002) 2, 7/2, 7/4, 14/1, 14/2, 15, 16/1, 16/2, 17, 21/1, 21/2, 71, 72, 79/1, 80/2, 81/2, 82/3, 83/1, 83/2, 1207, 1208/1, 1208/2, 1299, 1305 |
+| Grundstücksnummern*): | 1030/1, 1030/3, 1030/5, 1031, 1033/8, 1033/9, 1043, 1044, 1047, 1048, 1053, 1055/1, 1055/2, 1055/3, 1055/5, 1055/6, 1055/7, 1055/8, 1055/9, 1055/10, 1055/11, 1055/12, 1055/13, 1062/1, 1062/7, 1066/1, 1066/2, 1067/1, 1067/2, 1067/3, 1067/4, 1067/5, 1067/6, 1078, 1119, 1120, 1122/1, 1122/2, 1125, 2373/1, 2380, 2381, 2382 |
+
+| Kastastralgemeinde: | Buch (87002) |
+
+| Grundstücksnummern: | 2, 7/2, 7/4, 14/1, 14/2, 15, 16/1, 16/2, 17, 21/1, 21/2, 71, 72, 79/1, 80/2, 81/2, 82/3, 83/1, 83/2, 1207, 1208/1, 1208/2, 1299, 1305 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -219,3 +221,5 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.2.2016 |
+
+| *) Mit der Verordnung BGBl. II Nr. 199/2016 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1119, 1125 und 2373/1 wurden ergänzt und die Grundstücknummer 373/1 wurde gestrichen. |

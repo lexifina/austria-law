@@ -1,6 +1,6 @@
 ### Anhang 5
 
-## Salzburg
+| Salzburg |
 
 | ALTLAST S1: Deponie Anif |
 
@@ -14,7 +14,7 @@
 
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/5 und 1115 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/5 und 1115 wurden gestrichen. |
 
 | ALTLAST S2: Raab Karcher/Bhf. Saalfelden |
 
@@ -64,7 +64,7 @@
 
 | Datum der Prioritätenklassifizierung: | 28.8.2002 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/1, 1111/3, 1112/4 und 1112/5 wurden gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1111/1, 1111/3, 1112/4 und 1112/5 wurden gestrichen. |
 
 | ALTLAST S6: Renova |
 
@@ -78,7 +78,7 @@
 
 | Datum der Prioritätenklassifizierung: | 27.10.1999 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 698/3 und 698/4 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 698/3 und 698/4 wurden ergänzt. |
 
 | ALTLAST S7: Arsenikhalde Rotgülden |
 
@@ -104,7 +104,7 @@
 
 | Datum der Prioritätenklassifizierung: | 3.7.2001 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 142/4 und .383 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 142/4 und .383 wurden ergänzt. |
 
 | ALTLAST S9: Hauptbahnhof Salzburg – Remise I |
 
@@ -130,7 +130,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1136 wurde gestrichen, die Grundstücksnummern 439/66, 439/68, 439/69, 439/70, 439/73, 439/74, 439/75, 439/76, 439/77, 439/82, 439/83, 439/84, 439/85, 1136/1, 1136/3, 1136/5 und 1136/7 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1136 wurde gestrichen, die Grundstücksnummern 439/66, 439/68, 439/69, 439/70, 439/73, 439/74, 439/75, 439/76, 439/77, 439/82, 439/83, 439/84, 439/85, 1136/1, 1136/3, 1136/5 und 1136/7 wurden ergänzt. |
 
 | ALTLAST S11: Deponie Herrenau |
 
@@ -144,7 +144,7 @@
 
 | Datum der Prioritätenklassifizierung: | 28.6.1999 |
 
-*) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 252/11, 252/12 und 259/26 wurden gestrichen, die Grundstücksnummer 252/13 wurde ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 252/11, 252/12 und 259/26 wurden gestrichen, die Grundstücksnummer 252/13 wurde ergänzt. |
 
 | ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein |
 
@@ -158,7 +158,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 439/22, 439/40, 439/41, 439/44, 439/50 und 439/58 wurden ergänzt.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 439/22, 439/40, 439/41, 439/44, 439/50 und 439/58 wurden ergänzt. |
 
 | ALTLAST S13: Gaswerk Roseggerstraße |
 
@@ -183,3 +183,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 12.2.2004 |
+
+| ALTLAST S15: Schießplatz Glanegg |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Grödig Glanegg (56512) 457/1, 459/1, 462/1, 463/2, 470/3, 492/1, 492/2 Grödig (56515) 436/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.07.2016 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |

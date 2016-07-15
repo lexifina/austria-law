@@ -622,9 +622,9 @@
 
 | Datum der Altlastausweisung: | 16.2.1998 |
 
-| Prioritätenklasse: | gesichert |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 | ALTLAST O37: Reindlmühl |
 
@@ -742,7 +742,7 @@
 
 | Katastralgemeinde: | Schwertberg (43112) |
 
-| Grundstücksnummern: | .66 |
+| Grundstücksnummern*): | .65/1, .66, 1873/1 |
 
 | Art der Altlast: | Altstandort |
 
@@ -751,6 +751,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 2.2.2000 |
+
+| *) Mit der Verordnung BGBl. II Nr. 199/2016 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .65/1, 1873/1 wurden ergänzt. |
 
 | ALTLAST O44: Chemiepark Linz |
 

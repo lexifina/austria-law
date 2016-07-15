@@ -477,3 +477,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.1.2014 |
+
+| ALTLAST K31: Faserplattenwerk Leitgeb |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Völkermarkt Eberndorf Kühnsdorf (76108) .413, 674 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.07.2016 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |

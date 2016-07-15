@@ -246,21 +246,15 @@
 
 | ALTLAST ST17: Frachtenbahnhof Mürzzuschlag |
 
-| Bezirk: | Mürzzuschlag |
-
-| Gemeinde: | Mürzzuschlag |
-
-| Katastralgemeinde: | Mürzzuschlag (60517) |
-
-| Grundstücksnummern: | 504/1, 653/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mürzzuschlag Mürzzuschlag Mürzzuschlag (60517) 504/1, 653/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 27.5.1996 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 | ALTLAST ST18: Putzerei Scherf |
 
@@ -342,21 +336,15 @@
 
 | ALTLAST ST23: Alpenteer |
 
-| Bezirk: | Graz |
-
-| Gemeinde: | Graz |
-
-| Katastralgemeinde: | Gries (63105) |
-
-| Grundstücksnummern: | 1737/2, 1904/1, 1904/5, 1905/1, 1905/3, 1905/4, 1905/5, 1906/1, 1906/4 |
+| Bezirk Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz Graz Gries (63105) 1737/2, 1904/1, 1904/5, 1905/1, 1905/3, 1905/4, 1905/5, 1906/1, 1906/4 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.10.2008 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.10.2008 |
+| Datum der Prioritätenklassifizierung: | 15.07.2016 |
 
 | ALTLAST ST24: Tankstelle Lorenzoni |
 
