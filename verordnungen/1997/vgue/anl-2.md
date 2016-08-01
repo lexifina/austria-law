@@ -1,10 +1,10 @@
 ### Anlage 2
 
-Richtlinien zur Durchführung der ärztlichen Untersuchungen
+## Richtlinien zur Durchführung der ärztlichen Untersuchungen
 
-Inhaltsverzeichnis
+## Inhaltsverzeichnis
 
-Teil I: Allgemeine Bestimmungen zur Durchführung von Untersuchungen
+## Teil I: Allgemeine Bestimmungen zur Durchführung von Untersuchungen
 
 - 1. Grundsätzliche Bestimmungen
 
@@ -12,7 +12,7 @@ Teil I: Allgemeine Bestimmungen zur Durchführung von Untersuchungen
 
 - 3. Ergometrie
 
-Teil II: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
+## Teil II: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 
 - 1. Blei, seine Legierungen oder Verbindungen
 
@@ -70,13 +70,13 @@ Teil II: Eignungs- und Folgeuntersuchungen (§§ 2, 3, 3a, 3b)
 
 - 28. Arbeitnehmer/innen unter 21 Jahren unter Tage im Bergbau
 
-Teil III: Untersuchungen bei Lärmeinwirkung (§ 4)
+## Teil III: Untersuchungen bei Lärmeinwirkung (§ 4)
 
 - 1. Eignungsuntersuchung
 
 - 2. Wiederkehrende Untersuchung
 
-Teil IV: Sonstige besondere Untersuchungen (§ 5)
+## Teil IV: Sonstige besondere Untersuchungen (§ 5)
 
 - 1. Krebserzeugende Arbeitsstoffe
 
@@ -88,15 +88,17 @@ Teil IV: Sonstige besondere Untersuchungen (§ 5)
 
 - 5. Künstliche optische Strahlung
 
-Teil V: Regressionsgleichungen und standardisierter Fragebogen
+- 6. Elektromagnetische Felder
 
-Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
+## Teil V: Regressionsgleichungen und standardisierter Fragebogen
+
+## Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
 
 ## Teil I
 
 ## Allgemeine Bestimmungen zur Durchführung von Untersuchungen (alle Untersuchungen)
 
-### 1. Grundsätzliche Bestimmungen
+## 1. Grundsätzliche Bestimmungen
 
 ### Durchführung von Folgeuntersuchungen
 
@@ -128,13 +130,13 @@ Ermächtigte Ärzte/Ärztinnen müssen bei Vorliegen einer Berufskrankheit oder 
 
 Spirometrie-Kurven, Ergometrie- und/oder Röntgenbefunde müssen nicht routinemäßig den Arbeitsinspektionsärztinnen/-ärzten übermittelt werden. Sie sind dem/der zuständigen Arbeitsinspektionsarzt/-ärztin auf Anforderung zu übersenden.
 
-### 2. Spirometrie
+## 2. Spirometrie
 
 Spirometrien sind nach wissenschaftlich anerkannten Verfahren (siehe zB Leitlinie der deutschen Gesellschaft für Arbeitsmedizin) durchzuführen, wobei als Sollwerte die Werte nach Forche und Neuberger (siehe Teil V. Regressionsgleichungen) heranzuziehen sind.
 
 Pro Untersuchung ist die Lungenfunktionsüberprüfung mindestens dreimal vorzunehmen und der jeweils beste Messwert ist zu registrieren.
 
-### 3. Ergometrie
+## 3. Ergometrie
 
 Zur Bestimmung der Leistungsfähigkeit des cardio-pulmonalen Systems sowie zur Erkennung von Koronarerkrankungen ist die symptomlimitierte Ergometrie nach den „Praxisleitlinien Ergometrie“ der Österreichischen Kardiologischen Gesellschaft durchzuführen.
 
@@ -1138,9 +1140,7 @@ bei Eignung mit vorzeitiger Folgeuntersuchung:
 
 sechs Monate.
 
-## 10. Einwirkung durch QUARZ- oder ASBESTHALTIGEN STAUB
-
-## oder HARTMETALLSTAUB
+## 10. Einwirkung durch QUARZ- oder ASBESTHALTIGEN STAUB oder HARTMETALLSTAUB
 
 Die Untersuchung wegen Einwirkung durch asbesthaltigen Staub entfällt, wenn keine Meldung nach § 22 GKV zu erfolgen hat.
 
@@ -1862,7 +1862,11 @@ Als Grenzwerte sind anzusehen:
 
 Blut:
 
-Leberfunktionsprüfung: SGOT bis 50 U/I für Männer; bis 35 U/I für Frauen;
+Leberfunktionsprüfung:
+
+SGOT bis 50 U/I für Männer;
+
+bis 35 U/I für Frauen;
 
 SGPT bis 50 U/I für Männer;
 
@@ -2964,7 +2968,7 @@ Tinnitus,
 
 Einwirkung ototoxischer Substanzen (wie z. B. Blei, Cadmium, n-Hexan, Kohlenmonoxid, Kohlenstoffdisulfid, Mangan, Quecksilber, Styrol, Trichlorethylen, Toluol, Xylol, Zyanide).
 
-b. Arbeitsanamnese:
+### b. Arbeitsanamnese:
 
 Die Gesamtzahl der Lärmarbeitsjahre ist zu ermitteln.
 
@@ -3472,15 +3476,49 @@ Inspektion des äußeren Auges, zentrale Visusprüfung, Amsler-Test.
 
 Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt zwei Jahre.
 
+## 6. Einwirkung durch elektromagnetische Felder
+
+### a. Allgemeine Anamnese, Beschwerden:
+
+Es ist besonders zu achten auf:
+
+Sehstörungen wie Flimmersehen, Lichtblitze (Magnetophosphene),
+
+wiederholte Kopfschmerzen, Schwindel, Übelkeit, Konzentrationsstörungen,
+
+das Tragen von aktiven und passiven Implantaten.
+
+### b. Arbeitsanamnese:
+
+Es ist gezielt zu fragen nach:
+
+der Tätigkeit und den Expositionsbedingungen (z. B. Expositionsdauer pro Arbeitstag, Gesamtdauer der Exposition),
+
+Episoden von elektrischen Überschlägen,
+
+Erwärmung verschiedener Körperregionen,
+
+der Verwendung von technischen und persönlichen Schutzmaßnahmen,
+
+dem Status der Gefahreninformation und der Unterweisung.
+
+Eine gezielte Beratung hinsichtlich Belastungen und Arbeitsgestaltung sowie der Schutzmaßnahmen ist durchzuführen. Besonders zu berücksichtigen sind dabei Arbeitnehmer/innen, die ein aktives oder passives Implantat tragen, wie z. B. einen Herzschrittmacher, Cochlea-Implantate, Innenohrprothesen (Gefahr magnetischer Auswirkung), Gelenksimplantate oder Herzklappenprothesen (Gefahr thermischer Auswirkung), und Arbeitnehmer/innen, die ein am Körper getragenes medizinisches Gerät verwenden, wie z. B. eine Insulinpumpe.
+
+Bei entsprechenden anamnestischen Hinweisen sowie bei möglichen pathologischen Befunden können weiterführende ärztliche Untersuchungen angezeigt sein.
+
+### c. Zeitabstand:
+
+Der empfohlene Zeitabstand zwischen den Untersuchungen beträgt fünf Jahre.
+
 ## Teil V Regressionsgleichungen und standardisierter Fragebogen
 
 ## Rohbaumwoll-, Rohhanf- oder Rohflachsstaub
 
 ## 1. REGRESSIONSGLEICHUNGEN
 
-### TABELLE 1
+## TABELLE 1
 
-### Regressionsgleichungen
+## Regressionsgleichungen
 
 Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 
@@ -3490,13 +3528,13 @@ Männer: n = 4.928, 18 – 90 Jahre, 1,44 – 2,00 m
 
 | FEV1 | = 8.125 + 6.212H – 0.0300 A x H + 0.9770 In(A) | 0.611 | 0.533 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img1is.png | = 1.798 + 2.311 In(H) + 0.0159A – 0,000248A2 | 0.312 | 0.269 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img2is.png | = 1.581 + 1.854 In(H) + 0.0213A – 0.000283A2 | 0.193 | 0.300 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img3is.png | = 1.490 + 1.290 In(H) + 0.0125A – 0.000218A2 | 0.206 | 0.314 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img4is.png | = 1.314 + 0.898In(H) – 0.0083A – 0.000026A2 | 0.396 | 0.231 |
 
 | FEV1%FVC | = 101.99 – 1.191H2 – 3.962 In(A) | 0.257 | 5.45 |
 
@@ -3514,13 +3552,13 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 
 | FEV1 | = 6.995 +5.174H – 0.0314A x H + 1.0251 In (A) | 0.711 | 0.384 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img5is.png | = 1.832 + 1.838 In(H) + 0.0078A – 0.000172A2 | 0.391 | 0.236 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img6is.png | = 1.779 + 1.421 In(H) + 0.0096A – 0.000179A2 | 0.295 | 0.247 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img7is.png | = 1.561 + 1.177 In(H) + 0.0045A – 0.000140A2 | 0.304 | 0.268 |
 
-| /Dokumente/Bundesnormen/NOR40174527/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
+| /Dokumente/Bundesnormen/NOR40184879/hauptdokument.img8is.png | = 1.372 + 0.938 In(H) – 0.0152A – 0.000036A2 | 0.545 | 0.212 |
 
 | FEV1%FVC | = 118.993 – 3.0320H2 – 6.9053 In(A) | 0.249 | 5.318 |
 
@@ -3530,9 +3568,7 @@ Frauen: n= 6.633, 16 – 90 Jahre, 1,40 – 1,90 m
 
 | r2 = Bestimmtheitsgrad, se= Standardabweichung der Regression |
 
-## 2. Standardisierter FRAGEBOGEN bei Einwirkung durch
-
-### ROHBAUMWOLL-, ROHHANF- ODER ROHFLACHSSTAUB
+## 2. Standardisierter FRAGEBOGEN bei Einwirkung durch ROHBAUMWOLL-, ROHHANF- ODER ROHFLACHSSTAUB
 
 | Name ................................ | Versicherungsnummer ..................... |
 
@@ -3636,7 +3672,7 @@ Husten:
 
 Atemnot (Beklemmung)
 
-| - ohne erkältet (verkühlt) zu sein: |
+| – ohne erkältet (verkühlt) zu sein: |
 
 | nie | geleg. | öfter | meistens |
 

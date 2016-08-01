@@ -84,6 +84,8 @@
 
 | 5. | Künstliche optische Strahlung | 2 Jahre |
 
+| 6. | Elektromagnetische Felder | 5 Jahre |
+
 Die in dieser Anlage enthaltenen Zeitabstände der Folgeuntersuchungen und wiederkehrenden Untersuchungen der Hörfähigkeit dürfen um 10 %, höchstens aber um 30 Tage überschritten werden. § 6 Abs. 3 erster Satz bleibt unberührt.
 
 ____________________________
