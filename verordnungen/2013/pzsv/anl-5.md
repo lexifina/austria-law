@@ -1,7 +1,11 @@
 ### Anhang E
 
-LOGO [WORT-BILDMARKE]:
-
 BUNDESMINISTERIUM FÜR INNERES
 
-(Anm.: Anhänge E1 bis E4 sind als PDF dokumentiert.)
+Gestaltungsvarianten – Dienstabzeichen
+
+Gestaltungsvarianten – Funktionsanzeichen
+
+Gestaltungsvarianten – Sprachenabzeichen
+
+(Anm.: Anhänge E1 bis E6 als PDF dokumentiert)
