@@ -2,7 +2,7 @@
 
 ### Lehrgang für Fremdenführer
 
-- 1. Der Lehrgang ist am Wirtschaftsförderungsinstitut einer Kammer der gewerblichen Wirtschaft, am Berufsförderungsinstitut oder an einer vergleichbaren nichtschulischen Einrichtung zu absolvieren.
+- 1. Der Lehrgang ist am Wirtschaftsförderungsinstitut einer Kammer der gewerblichen Wirtschaft, am Berufsförderungsinstitut, an einer vergleichbaren nichtschulischen Einrichtung oder an einer Fachhochschule zu absolvieren.
 
 - 2. Der Lehrgang hat sich zumindest auf folgende Gegenstände mit der für den jeweiligen Gegenstand angegebenen Mindestzahl an Lehrstunden zu erstrecken:
 
