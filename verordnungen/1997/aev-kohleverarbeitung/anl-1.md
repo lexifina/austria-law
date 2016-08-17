@@ -18,8 +18,8 @@
 
 | 11. Chem. Sauerstoff- bedarf, CSB ber. als O2 b) | 50 mg/l c) | – |
 
-- a) Im Einzelfall ist ein höherer Emissionswert zulässig, sofern sichergestellt ist, daß es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 1 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
+- a) Im Einzelfall ist ein höherer Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 1 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 
 - b) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Gesamter org. geb. Kohlenstoff und BSB5.
 
-- c) Bei ausschließlichem oder überwiegendem Einsatz von Kohle mit einem Kohlenstoffgehalt von größer als 40% in der Trockenmasse gilt ein Emissionswert von 100 mg/l.
+- c) Bei ausschließlichem oder überwiegendem Einsatz von Kohle mit einem Kohlenstoffgehalt von größer als 40% in der Trockenmasse gilt ein Emissionsbegrenzung von 100 mg/l.

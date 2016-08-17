@@ -2,28 +2,28 @@
 
 ## Methodenvorschriften gemäß § 4
 
-1. Die Parameter Nr. 2, 7, 8, 10 bis 14 und 16 der Anlagen A und B sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
+- 1. Die Parameter Fischtoxizität, Fluorid, TNb, Gesamt-Phosphor, TOC, CSB, BSB5, Kohlenwasserstoff-Index, Phenolindex, PAK und die Summe von Ammonium-Stickstoff, Nitrat-Stickstoff und Nitrit-Stickstoff der Anlagen A und B sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
 
-2. Die Parameter Nr. 1, 3 bis 6, 9 und 15 der Anlagen A und B sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
+- 2. Die Parameter Temperatur, Abfiltrierbare Stoffe, Absetzbare Stoffe, pH-Wert, Cyanid – leicht freisetzbar, Sulfide – leicht freisetzbar, Sulfit, Thiocyanat und BTXE der Anlagen A und B sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
 
-3. Die Emissionswerte der Parameter Nr. 2 bis 4, 7 und 8 sowie 10 bis 16 der Anlagen A und B beziehen sich auf Gesamtgehalte.
+- 3. Die Emissionsbegrenzungen der Parameter Fischtoxizität, Abfiltrierbare Stoffe, Absetzbare Stoffe, TNb, Gesamt-Phosphor, TOC, CSB, BSB5, Kohlenwasserstoff-Index, Phenolindex, BTXE und PAK der Anlagen A und B beziehen sich auf Gesamtgehalte.
 
-4. Dem Emissionswert des Parameters Nr. 3 der Anlage A sowie den Emissionswerten der Parameter Nr. 7, 15 und 16 der Anlage B liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter Nr. 7 der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N). Für den Parameter Nr. 15 der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,005 mg/l einer der aromatischen Einzelsubstanzen. Für den Parameter Nr. 16 der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,0005 mg/l einer Einzelsubstanz gemäß Fußnote g) in Anlage B.
+- 4. Der Emissionsbegrenzung des Parameters Abfiltrierbare Stoffe der Anlage A sowie den Emissionsbegrenzungen der Parameter TNb, BTXE, Sulfide – leicht freisetzbar, Thiocyanat und PAK der Anlage B liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für den Parameter TNb der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,5 mg/l (ber. als N). Für den Parameter BTXE der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,005 mg/l einer der aromatischen Einzelsubstanzen. Für den Parameter PAK der Anlage B gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 0,00001 mg/l einer Einzelsubstanz gemäß Fußnote m) in Anlage B.
 
-| Nr. | Parameter | Analysenmethode |
+| Parameter | Analysenmethode |
 
-| 3 | Abfiltrierbare Stoffe | ÖNORN EN 872, Mai 1996 |
+| Abfiltrierbare Stoffe, Glasfaserfiltration | ÖNORM EN 872:2005 04 01 |
 
-| Glasfaserfiltration |
+| Fluorid | DIN 38405-D 4-1 (DEV D 4-1) |
 
-| 7 | Gesamter gebundener | DIN 38409-H27, Juli 1992 |
+| Gesamter gebundener Stickstoff, TNb | ÖNORM EN 12260:2003 |
 
-| Stickstoff, TN tief b |
+| Sulfide – leicht freisetzbar | DIN 38405-27:1992 07 |
 
-| 15 | Summe der flüchtigen | DIN 38407-F9-2, Mai 1991 |
+| Sulfit | ÖNORM EN ISO 10304-3:1998-05-01 |
 
-| aromat. Kohlenwasserstoffe (BTXE) |
+| Thiocyanat | ÖNORM EN ISO 10304-3:1998-05-01 |
 
-| 16 | Polycyclische aromat. | DIN 38407-F8, Okt. 1995 |
+| Summe der flüchtigen aromat. Kohlenwasserstoffe (BTXE) | DIN 38407-9:1991 05 |
 
-| Kohlenwasserstoffe (PAK) |
+| Polycyclische aromat. Kohlenwasserstoffe (PAK) | DIN 38407-39:2011 09“ |
