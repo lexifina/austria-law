@@ -1,6 +1,6 @@
 ### Anlage 5
 
-### Mindesterfordernisse für einen Erste-Hilfe-Kurs zum Nachweis der notwendigen Erste-Hilfe-Kenntnisse
+## Mindesterfordernisse für einen Erste-Hilfe-Kurs zum Nachweis der notwendigen Erste-Hilfe-Kenntnisse
 
 - 1. Der Kurs wird vom Arbeiter-Samariterbund, vom Roten Kreuz oder einer vergleichbaren Rettungsorganisation durchgeführt.
 
@@ -18,24 +18,22 @@ Aufgaben des Ersthelfers
 
 Rettungskette
 
-Notruf (Einsatzkräfte und Vergiftungsinformationszentrale)
+Notruf (Einsatzkräfte) und Vergiftungsinformationszentrale
 
-Gefahrgutunfall
+Chemikalienunfall, Gefahrgutunfall
 
 Bergung eines Verunglückten
 
 Kontrolle der Lebensfunktionen
 
-Bewusstlosigkeit: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen (stabile Seitenlage)
+Bewusstlosigkeit: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen (stabile Seitenlage; ist von den Teilnehmern im Kurs zu üben)
 
-Atemstillstand: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen (Beatmung)
-
-Kreislaufstillstand: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen (Beatmung und Herzmassage)
+Atem-Kreislauf-Stillstand: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen (Herzdruckmassage und Beatmung; ist von den Teilnehmern im Kurs zu üben)
 
 Schock: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen (Lagerungen im Rahmen der Schockbekämpfung)
 
-Vergiftungen über die Haut, den Verdauungstrakt und die Atemwege: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen
+Vergiftungen über die Haut, den Verdauungstrakt und die Atemwege: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen, Selbstschutz
 
-Verätzungen der Haut, Augen und des Verdauungstraktes: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen
+Verätzungen der Haut, der Augen und des Verdauungstraktes, Verbrennungen: Erkennen, Gefahren, Erste-Hilfe-Maßnahmen
 
 Wunden und Wundversorgung
