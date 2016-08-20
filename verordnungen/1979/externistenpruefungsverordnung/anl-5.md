@@ -1,5 +1,5 @@
 ### Anlage 5
 
-## Externistenabschlußzeugnis
+## Externistenabschlusszeugnis
 
 (Anm.: Anlage 5 ist als PDF dokumentiert)

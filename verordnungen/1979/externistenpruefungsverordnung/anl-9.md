@@ -1,5 +1,5 @@
 ### Anlage 9
 
-## Externistenprüfungszeugnis über die Staatliche Stenotypieprüfung
+## Studienberechtigungsprüfungszeugnis
 
-(Anm.: Anlage 9 ist als PDF dokumentiert)
+(Anm.: Anlage 9, vormals Anlage 11, ist als PDF dokumentiert)
