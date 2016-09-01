@@ -1,8 +1,8 @@
 ### Anlage 4
 
-## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN BERUFSSCHULEN
+### LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN BERUFSSCHULEN
 
-### 1. Bildungs- und Lehraufgabe:
+## 1. Bildungs- und Lehraufgabe:
 
 ### 1.1 Katholischer Religionsunterricht im Rahmen der schulischen Bildung
 
@@ -22,7 +22,7 @@ Im Sinne ganzheitlicher Bildung hat der Religionsunterricht kognitive, affektive
 
 In der Mitte des Religionsunterrichts stehen die Schülerinnen und Schüler, ihr Leben und ihr Glaube. Daher sind Inhalt des Religionsunterrichts sowohl das menschliche Leben als auch der christliche Glaube, wie er sich im Laufe der Geschichte entfaltet hat und in den christlichen Gemeinden gelebt wird. Lebens-, Glaubens- und Welterfahrungen der Schülerinnen und Schüler, Lehrerinnen und Lehrer werden dabei aus der Perspektive des christlichen Glaubens reflektiert und gedeutet. Dieser Glaube hat in Jesus Christus seine Mitte.
 
-Der Religionsunterricht will dazu beitragen, dass die Schülerinnen und Schüler
+Der Religionsunterricht trägt bei, dass die Schülerinnen und Schüler
 
 - – sich selbst besser verstehen,
 
@@ -40,11 +40,11 @@ Zugleich werden junge Menschen ermutigt, ihre persönlichen Glaubensentscheidung
 
 ### 1.3 Bedeutung des Religionsunterrichtes für die Gesellschaft
 
-Der Religionsunterricht zielt darauf ab, dass die Schülerinnen und Schüler besser mit sich selbst und mit der eigenen Religion und Konfession vertraut werden. Die Auseinandersetzung mit der eigenen Herkunft und der Zugehörigkeit zur katholischen Glaubensgemeinschaft soll einen Beitrag zur Bildung von Identität leisten, die eine unvoreingenommene und angstfreie Öffnung gegenüber dem Anderen erleichtert.
+Der Religionsunterricht zielt darauf ab, dass die Schülerinnen und Schüler besser mit sich selbst und mit der eigenen Religion und Konfession vertraut werden. Die Auseinandersetzung mit der eigenen Herkunft und der Zugehörigkeit zur katholischen Glaubensgemeinschaft leistet einen Beitrag zur Bildung von Identität, die eine unvoreingenommene und angstfreie Öffnung gegenüber dem Anderen erleichtert.
 
 Das erfordert eine ausführliche Beschäftigung mit anderen Kulturen, Religionen, Weltanschauungen und Trends, die heute vielfach konkurrierend unsere pluralistische Welt prägen. Es geht sowohl um eine Befähigung zu Toleranz gegenüber Menschen mit unterschiedlichen Überzeugungen als auch gegebenenfalls um die Kompetenz zu sachlich begründetem Einspruch.
 
-Die Thematisierung der gesellschaftlichen Bedeutung von christlichem Glauben soll zum Einsatz für Gerechtigkeit, Frieden und Bewahrung der Schöpfung ermutigen und befähigen. Damit verbunden ist die Einladung an die Schülerinnen und Schüler, sich in Kirche und Gesellschaft, sowie in ihrer Berufs- und Arbeitswelt zu engagieren.
+Die Thematisierung der gesellschaftlichen Bedeutung von christlichem Glauben ermutigt und befähigt zum Einsatz für Gerechtigkeit, Frieden und Bewahrung der Schöpfung. Damit verbunden ist die Einladung an die Schülerinnen und Schüler, sich in Kirche und Gesellschaft, sowie in ihrer Berufs- und Arbeitswelt zu engagieren.
 
 ### 1.4 Stellung des Religionsunterrichtes an Berufsschulen
 
@@ -68,13 +68,11 @@ In Zusammenarbeit mit den anderen Fächern leistet der Religionsunterricht über
 
 Damit will er zu einem gelungenen und sinnvollen Leben hinführen.
 
-### 2 Didaktische Grundsätze:
+## 2. Didaktische Grundsätze:
 
-Da die Rahmenbedingungen für den Religionsunterricht an Berufsschulen sehr unterschiedlich sind, versteht sich dieser Lehrplan als Minimallehrplan. Er schreibt pro Lehrgang beziehungsweise Schuljahr zwei Richtziele verbindlich vor.
+Da die Rahmenbedingungen für den Religionsunterricht an Berufsschulen sehr unterschiedlich sind, versteht sich dieser Lehrplan als Minimallehrplan. Er schreibt pro Lehrgang beziehungsweise Schuljahr zwei Kompetenzen verbindlich vor, an denen sich die Auswahl der Themen und die Formulierung der Teilkompetenzen orientieren. Die Interessen der Schülerinnen und Schüler sowie besondere Fähigkeiten der Lehrerinnen und Lehrer sind bei der Unterrichtsplanung zu berücksichtigen.
 
-Die Auswahl der Themen muss den jeweiligen Richtzielen entsprechen. Für diese Auswahl sind Themen vorgeschlagen. Interessen der Schülerinnen und Schüler sowie besondere Fähigkeiten der Lehrerinnen und Lehrer sind bei der Unterrichtsplanung zu berücksichtigen.
-
-Der Lehrplan ist für vier Jahrgänge beziehungsweise Schuljahre konzipiert. In Schulformen, in denen Religion nicht in diesem Ausmaß unterrichtet wird, sind die Richtziele in einer der Schuldauer entsprechenden Lehrstoffverteilung auszuwählen und aufzuteilen.
+Der Lehrplan ist für vier Jahrgänge beziehungsweise Schuljahre konzipiert. In Schulformen, in denen Religion nicht in diesem Ausmaß unterrichtet wird, sind die Kompetenzen in einer der Schuldauer entsprechenden Lehrstoffverteilung auszuwählen und aufzuteilen.
 
 Aufbauend auf den bereits besuchten Religionsunterricht und bedingt durch das mitunter sehr geringe Stundenausmaß wird das Prinzip des exemplarischen Lernens ausdrücklich betont.
 
@@ -126,118 +124,126 @@ Darüber hinaus hat der Religionsunterricht spezifische religionsdidaktische Pri
 
 - – musisch-kreativen Ausdrucksformen Raum bieten
 
-Diese Prinzipien sollen in Zusammenarbeit mit anderen Unterrichtsgegenständen umgesetzt werden, wobei inhaltliche Querverbindungen und gemeinsame Ziele genutzt werden können. Darüber hinaus kann es sinnvoll sein, außerschulische Fachleute heranzuziehen. Für die Umsetzung bieten sich auch projektorientierter Unterricht und Projekte an.
+Diese Prinzipien sollen in Zusammenarbeit mit anderen Unterrichtsgegenständen umgesetzt werden, wobei inhaltliche Querverbindungen und gemeinsame Kompetenzbereiche genutzt werden können. Darüber hinaus kann es sinnvoll sein, außerschulische Fachleute heranzuziehen. Für die Umsetzung bieten sich auch projektorientierter Unterricht und Projekte an.
 
-### 3 Ziele und Themen (Lehrstoff):
+## 3. Kompetenzen und Themen:
 
-- 1. Klasse:
+### 1. Klasse:
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen und Schüler
+Die Schülerinnen und Schüler setzen sich mit ihrem Eintritt in die Berufswelt auseinander, lernen Verantwortung zu übernehmen und entwickeln aus einer christlichen Orientierung lebensförderliche Perspektiven.
 
-  - – sich mit der Veränderung ihres Lebens durch den Eintritt in die Berufswelt auseinander setzen, Verantwortung übernehmen und dabei Interesse an einer christlichen Lebensorientierung entwickeln.
+### Themen:
 
-Themen: Neue private und berufliche Beziehungen und Rollenerwartungen
+- – Neue private und berufliche Beziehungen und Rollenerwartungen
 
-Verantwortung in neuer Lebensumgebung
+- – Verantwortung in neuer Lebensumgebung
 
-Beruf und Freizeit
+- – Beruf und Freizeit
 
-Konsumverhalten
+- – Konsumverhalten
 
-Wert des Sonntags und der Feiertage
+- – Wert des Sonntags und der Feiertage
 
-  - – sich selbst als wertvoll erkennen, als Mitglied der Gemeinschaft erleben und das Angenommensein durch Gott entdecken.
+Die Schülerinnen und Schüler deuten den Menschen als wertvoll und von Gott angenommen und beschreiben sich selbst als Teil einer Gemeinschaft.
 
-Themen: Jüdisch-christliches Menschenbild
+### Themen:
 
-Interreligiöser Dialog, Ökumene
+- – Jüdisch-christliches Menschenbild
 
-Ringen um Identität
+- – Interreligiöser Dialog, Ökumene
 
-Freundschaft, Liebe, Sexualität
+- – Ringen um Identität
 
-Ängste und die befreienden Antworten der Bibel
+- – Freundschaft, Liebe, Sexualität
 
-- 2. Klasse:
+- – Ängste und die befreienden Antworten der Bibel
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen und Schüler
+### 2. Klasse:
 
-  - – sich der Sinnfrage stellen und sich mit den Antworten des christlichen Glaubens auseinander setzen.
+Die Schülerinnen und Schüler nehmen die Sinnfrage in unterschiedlichen Lebenserfahrungen wahr und setzen sie in Beziehung zu den Antworten des christlichen Glaubens.
 
-Themen: Krankheit, Leid, Tod und Auferstehung
+### Themen:
 
-Sucht – Sehnsucht – Glück
+- – Krankheit, Leid, Tod und Auferstehung
 
-Schuld und Versöhnung
+- – Sucht – Sehnsucht – Glück
 
-Verzweiflung, Suizid – christliche Hoffnungsperspektiven
+- – Schuld und Versöhnung
 
-Okkulte Phänomene
+- – Verzweiflung, Suizid – christliche Hoffnungsperspektiven
 
-  - – die Chancen und Gefahren der modernen Medien- und Kommunikationswelt vor dem Hintergrund christlicher Werte einschätzen lernen.
+- – Okkulte Phänomene
 
-Themen: Orientierung im weltanschaulichen Pluralismus
+Die Schülerinnen und Schüler sehen die Chancen und Gefahren der modernen Medien- und Kommunikationswelt, können diese vor dem Hintergrund christlicher Werte diskutieren und Perspektiven eines sinnvollen Umgangs entwickeln.
 
-Religion in der Werbung
+### Themen:
 
-Faszination Gewalt
+- – Orientierung im weltanschaulichen Pluralismus
 
-Manipulation
+- – Religion in der Werbung
 
-Religion in Film und Musik
+- – Faszination Gewalt
 
-- 3. Klasse:
+- – Manipulation
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen und Schüler
+- – Religion in Film und Musik
 
-  - – Gott zur Sprache bringen und sensibel werden für Gotteserfahrungen im eigenen Leben.
+### 3. Klasse:
 
-Themen: Wege der Gotteserfahrungen
+Die Schülerinnen und Schüler setzen sich mit der Frage nach Gott auseinander, kennen zentrale christliche Glaubensinhalte und -vollzüge und können diese in Beziehung zu ihrem Leben setzen.
 
-Person Jesu
+### Themen:
 
-Sakramente – Symbole – Rituale
+- – Wege der Gotteserfahrungen
 
-Gebet und Liturgie
+- – Person Jesu
 
-Erfahrungen der Nähe Gottes in biblischer Zeit und in der Geschichte der Kirche
+- – Sakramente – Symbole – Rituale
 
-  - – erkennen, welche Werte und Haltungen ihr Leben und unsere Gesellschaft bestimmen, und auf der Grundlage christlicher Werte urteilen und handeln lernen.
+- – Gebet und Liturgie
 
-Themen: Dekalog, Bergpredigt
+- – Erfahrungen der Nähe Gottes in biblischer Zeit und in der Geschichte der Kirche
 
-Menschenwürde – Menschenrechte
+Die Schülerinnen und Schüler beschreiben Einstellungen und Haltungen, die ihr Leben und unsere Gesellschaft bestimmen und entwickeln Handlungsimpulse auf der Grundlage christlicher Werte.
 
-Gewissen
+### Themen:
 
-Friedenserziehung
+- – Dekalog, Bergpredigt
 
-Lebensmodelle – Heilige als Vorbilder
+- – Menschenwürde – Menschenrechte
 
-- 4. Klasse:
+- – Gewissen
 
-Der Religionsunterricht soll dazu beitragen, dass die Schülerinnen und Schüler
+- – Friedenserziehung
 
-  - – Verantwortung für ihre Mit- und Umwelt wahrnehmen und sich für Friede, Gerechtigkeit und Bewahrung der Schöpfung engagieren.
+- – Lebensmodelle – Heilige als Vorbilder
 
-Themen: Schwerpunkte der Katholischen Soziallehre
+### 4. Klasse:
 
-Soziale Gerechtigkeit und Umweltschutz
+Die Schülerinnen und Schüler nehmen ihre Verantwortung für ihre Mit- und Umwelt wahr und setzen sich mit christlichem Engagement für Friede, Gerechtigkeit und Bewahrung der Schöpfung auseinander.
 
-Arbeit – Arbeitslosigkeit
+### Themen:
 
-Caritatives Engagement der Kirche
+- – Schwerpunkte der Katholischen Soziallehre
 
-Entwicklungspolitik
+- – Soziale Gerechtigkeit und Umweltschutz
 
-  - – im christlichen Glauben eine tragfähige Basis für ihre private und berufliche Lebensgestaltung erkennen.
+- – Arbeit – Arbeitslosigkeit
 
-Themen: Berufliche und familiäre Zukunftsvorstellungen
+- – Caritatives Engagement der Kirche
 
-Partnerschaft – Sakrament der Ehe
+- – Entwicklungspolitik
 
-Mann sein – Frau sein
+Die Schülerinnen und Schüler erkennen im christlichen Glauben eine tragfähige Basis für private und berufliche Lebensgestaltung.
 
-Kirche, ihre Aufgaben und Ämter
+### Themen:
 
-Kirchenbeitrag
+- – Berufliche und familiäre Zukunftsvorstellungen
+
+- – Partnerschaft – Sakrament der Ehe
+
+- – Mann sein – Frau sein
+
+- – Kirche, ihre Aufgaben und Ämter
+
+- – Kirchenbeitrag
