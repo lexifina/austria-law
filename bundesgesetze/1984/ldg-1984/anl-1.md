@@ -70,7 +70,7 @@
 
 (13) Die Ernennungsvoraussetzungen für die Verwendung an einer Heilstättenschule gelten auch durch ein einschlägiges Lehramt an Volksschulen, Neuen Mittelschulen, Hauptschulen oder Polytechnischen Schulen als erfüllt.
 
-(14) Die Ernennungserfordernisse für die Verwendung an einer Polytechnischen Schule gelten auch durch ein Lehramt an Neuen Mittelschulen oder an Hauptschulen als erfüllt.
+(14) Die Ernennungserfordernisse für die Verwendung an einer Neuen Mittelschule oder an einer Hauptschule gelten auch durch ein Lehramt für die Polytechnische Schule, die Ernennungserfordernisse für die Verwendung an einer Polytechnischen Schule gelten auch durch ein Lehramt für eine Neue Mittelschule oder eine Hauptschule als erfüllt.
 
 (15) Die Ernennungserfordernisse für die Leitung mehrerer Schulen gelten durch ein einschlägiges Lehramt an einer der gemeinsam geleiteten Schulen als erfüllt.
 
