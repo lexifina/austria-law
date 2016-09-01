@@ -8,7 +8,7 @@
 
 § 68-Ü. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
 
-- 1. einen oder mehrere der Pflichtgegenstände „Betriebswirtschaft“, „Businesstraining, Projekt- und Qualitätsmanagement, Übungsfirma und Case Studies“, „Rechnungswesen und Controlling“, „Wirtschaftsinformatik“, „Informations- und Officemanagement“, „Polititsche Bildung und Recht“, „Volkswirtschaft“ oder
+- 1. einen oder mehrere der Pflichtgegenstände „Betriebswirtschaft“, „Businesstraining, Projekt- und Qualitätsmanagement, Übungsfirma und Case Studies“, „Rechnungswesen und Controlling“, „Wirtschaftsinformatik“, „Informations- und Officemanagement“, „Politische Bildung und Recht“, „Volkswirtschaft“ oder
 
 - 2. den gewählten Ausbildungsschwerpunkt oder
 
