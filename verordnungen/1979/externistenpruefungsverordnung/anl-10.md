@@ -162,7 +162,7 @@
 
 | Berufe – Kolleg für wirtschaftliche Berufe | Biologie und Umweltkunde |
 
-| Bildungsanstalt für Kindergartenpädagogik – Kolleg | Lebende Fremdsprache 1 (Englisch) |
+| Bildungsanstalt für Elementarpädagogik – Kolleg | Lebende Fremdsprache 1 (Englisch) |
 
 | Biologie und Umweltkunde |
 
