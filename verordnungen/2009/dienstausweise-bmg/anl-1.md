@@ -2,10 +2,10 @@
 
 Größe des Dienstausweises: 5,4 cm mal 8,5 cm
 
-Musterabbildung der Vorderseite:
+## Musterabbildung der Vorderseite:
 
-/Dokumente/Bundesnormen/NOR40105624/image001.jpg
+/Dokumente/Bundesnormen/NOR40186684/image001.png
 
-Musterabbildung der Rückseite:
+## Musterabbildung der Rückseite:
 
-/Dokumente/Bundesnormen/NOR40105624/image002.jpg
+/Dokumente/Bundesnormen/NOR40186684/image002.png
