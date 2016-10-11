@@ -4,17 +4,17 @@
 
 ## (EINSCHLIESSLICH LEHRGÄNGE FÜR BERUFSTÄTIGE)
 
-I. ALLGEMEINES BILDUNGSZIEL
+## I. ALLGEMEINES BILDUNGSZIEL
 
 Der Lehrgang für Sonderkindergartenpädagogik hat gemäß § 95 Abs. 3, § 96 Abs. 2 und § 97 Abs. 2 sowie unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, Kindergärtner oder Kindergärtnerinnen für die sonderpädagogische Erziehungs- und Bildungsarbeit mit Kleinkindern (Frühförderung) heranzubilden. Die Absolventen sollen befähigt sein, in den verschiedenen Berufsfeldern der Kleinkindpädagogik mit entsprechendem Berufswissen, Berufskönnen und Berufsethos, integrative Erziehungs- und Bildungsarbeit durch die Förderung des einzelnen Kindes im sozialen System Familie, im sozialen System Kindergarten sowie in anderen Institutionen der Kleinkinderziehung zu planen und durchzuführen.
 
 Der Lehrgang soll weiters zu selbständigem Handeln in den verschiedenen Praxisfeldern der Kleinkinderziehung, zu fachkompetentem Umgang mit Eltern sowie zur interdisziplinären Zusammenarbeit befähigen.
 
-II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Um das allgemeine Bildungsziel zu erreichen, sind Unterrichtsveranstaltungen im Lehrgang für Sonderkindergartenpädagogik nach den Prinzipien und Methoden der Erwachsenenbildung zu gestalten. Fachspezifische Handlungskompetenz soll dadurch erwirkt werden, dass dem eigenständigen Erarbeiten von Sachzusammenhängen (allein oder in Gruppen), einem kompetenten Umgang mit Fachliteratur und einem selbständigen aufbereitenden Reflektieren der Praxiserfahrungen immer der Vorrang gegenüber bloßer Unterweisung gegeben werden muss.
 
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, im Bereich der unverbindlichen Unterrichtsangebote (Freigegenstände, unverbindliche Übungen) und im Bereich der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lehr- und Arbeitsformen sowie der Lernorganisation.
 
@@ -24,7 +24,7 @@ Jedenfalls sind folgende Feststellungen im Rahmen der schulautonomen Lehrplanbes
 
 Durch schulautonome Lehrplanbestimmungen hat die Aufteilung der Gesamtstunden sowie der Lehrstoffe auf die einzelnen Semester zu erfolgen.
 
-Durch schulautonome Lehrplanbestimmungen können ferner - ausgenommen im Pflichtgegenstand „Religion” - in den einzelnen Pflichtgegenständen und verbindlichen Übungen Verschiebungen der Anzahl der Gesamtstunden und Lehrinhalte, allenfalls mit lehrstoffmäßigen Schwerpunktsetzungen, sowie seminaristische Unterrichtsformen vorgesehen werden, wobei die Gesamtstunden in den einzelnen Pflichtgegenständen und verbindlichen Übungen um nicht mehr als 10% gegenüber dem in der Stundentafel jeweils vorgesehenen Stundenausmaß reduziert werden dürfen. Der Unterricht kann auch in geblockter Form angeboten werden.
+Durch schulautonome Lehrplanbestimmungen können ferner – ausgenommen im Pflichtgegenstand „Religion“ – in den einzelnen Pflichtgegenständen und verbindlichen Übungen Verschiebungen der Anzahl der Gesamtstunden und Lehrinhalte, allenfalls mit lehrstoffmäßigen Schwerpunktsetzungen, sowie seminaristische Unterrichtsformen vorgesehen werden, wobei die Gesamtstunden in den einzelnen Pflichtgegenständen und verbindlichen Übungen um nicht mehr als 10% gegenüber dem in der Stundentafel jeweils vorgesehenen Stundenausmaß reduziert werden dürfen. Der Unterricht kann auch in geblockter Form angeboten werden.
 
 Darüber hinaus kann die Ausbildungsdauer von Lehrgängen für Berufstätige um ein oder zwei Semester verlängert werden.
 
@@ -32,7 +32,7 @@ Durch schulautonome Lehrplanbestimmungen kann bei Lehrgängen für Berufstätige
 
 Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 
-In der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen” und soweit im Rahmen schulautonomer Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen geschaffen werden, sind dafür die Lehrplanbestimmungen (Bildungs- und Lehraufgabe sowie Lehrstoff) zu erlassen, wobei das Bildungsziel des Lehrganges für Sonderkindergartenpädagogik, besondere einschlägige Interessen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes zu beachten sind.
+In der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen“ und soweit im Rahmen schulautonomer Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen geschaffen werden, sind dafür die Lehrplanbestimmungen (Bildungs- und Lehraufgabe sowie Lehrstoff) zu erlassen, wobei das Bildungsziel des Lehrganges für Sonderkindergartenpädagogik, besondere einschlägige Interessen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes zu beachten sind.
 
 Falls im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände oder verbindlichen Übungen vorgenommen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung sowie die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen in Pflichtgegenständen und verbindlichen Übungen ein höheres Stundenmaß vorgesehen ist, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In allen Fällen sind in diesem Zusammenhang folgende Gesichtspunkte von grundsätzlicher Bedeutung:
 
@@ -40,119 +40,105 @@ Falls im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunk
 
 - 2. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Pflichtgegenstände und verbindlicher Übungen hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes berücksichtigende Erweiterung zu handeln.
 
-- 3. Bei der Lehrplangestaltung der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen” und bei der Schaffung von Freigegenständen und unverbindlichen Übungen mit interdisziplinärem Charakter (Unterrichtsgegenstände, die Lernfelder mit fächerübergreifendem Charakter umfassen) ist auf die Vermeidung von Stoffwiederholungen zu achten und sind Entlastungsmöglichkeiten durch eine fächerübergreifende Abstimmung des Lehrstoffangebotes zu nützen.
+- 3. Bei der Lehrplangestaltung der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen“ und bei der Schaffung von Freigegenständen und unverbindlichen Übungen mit interdisziplinärem Charakter (Unterrichtsgegenstände, die Lernfelder mit fächerübergreifendem Charakter umfassen) ist auf die Vermeidung von Stoffwiederholungen zu achten und sind Entlastungsmöglichkeiten durch eine fächerübergreifende Abstimmung des Lehrstoffangebotes zu nützen.
 
-- 4. Die verbindliche Übung „Ergänzende Unterrichtsveranstaltungen” ist entsprechend ihrem Lehrstoffinhalt einem in der Stundentafel genannten Unterrichtsgegenstand zuzuzuordnen.
+- 4. Die verbindliche Übung „Ergänzende Unterrichtsveranstaltungen“ ist entsprechend ihrem Lehrstoffinhalt einem in der Stundentafel genannten Unterrichtsgegenstand zuzuzuordnen.
 
 - 5. Die Freigegenstände und unverbindlichen Übungen, die im Rahmen schulautonomer Lehrplanbestimmungen geschaffen werden, sind entsprechend ihrem Lehrstoffinhalt einem in der Stundentafel genannten Unterrichtsgegenstand zuzuordnen, wobei der Gegenstandsbezeichnung ein den konkreten Lehrinhalt bezeichnender Zusatz angefügt werden kann.
 
-Soweit der Schulgemeinschaftsausschuss keine Aufteilung der Gesamtstunden auf die Semester trifft bzw. Lehrplanbestimmungen für die verbindliche Übung „Ergänzende Unterrichtsveranstaltungen” erlässt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
+Soweit der Schulgemeinschaftsausschuss keine Aufteilung der Gesamtstunden auf die Semester trifft bzw. Lehrplanbestimmungen für die verbindliche Übung „Ergänzende Unterrichtsveranstaltungen“ erlässt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
 
 Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
-## IV. Stundentafel *1)
+## IV. Stundentafel 1)
 
 ## (Gesamtstundenzahl und Stundenausmaß der einzelnen
 
-Unterrichtsgegenstände)
+## Unterrichtsgegenstände)
 
-Stundenausmaß Lehrver-
+| Stundenausmaß (4-6 Semester) | Lehrver- pflichtungsgruppe1a) |
 
-(4-6 Semester) pflichtungs-
+| Ausbildungsbereich A |
 
-gruppe *1a)
+| a) Pflichtgegenstände |
 
-Ausbildungsbereich A
+| Religion | 60 | (III) |
 
-a) Pflichtgegenstände
+| Pädagogik | 100 | II |
 
-Religion ............................ 60 (III)
+| Psychologie | 90 | II |
 
-Pädagogik ........................... 100 II
+| Soziologie | 30 | II |
 
-Psychologie ......................... 90 II
+| Rechtskunde | 15 | III |
 
-Soziologie .......................... 30 II
+| Medizinische Grundlagen und therapeutische Konzepte | 140 | II |
 
-Rechtskunde ......................... 15 III
+| b) Verbindliche Übungen |
 
-Medizinische Grundlagen und
+| Berufsfeldkunde | 30 | IV |
 
-therapeutische Konzepte ............. 140 II
+| Ausbildungsbereich B |
 
-b) Verbindliche Übungen
+| a) Pflichtgegenstände |
 
-Berufsfeldkunde ..................... 30 IV
+| Integrative Didaktik | 114 | II |
 
-Ausbildungsbereich B
+| Arbeitsweisen interdisziplinärer Frühförderung | 85 | II |
 
-a) Pflichtgegenstände
+| Methoden und didaktische Umsetzung | 300 | III |
 
-Integrative Didaktik ................ 114 II
+| b) Verbindliche Übungen |
 
-Arbeitsweisen interdisziplinärer
+| Ergänzende Unterrichtsveranstaltungen1) | 30 | II-IV2) |
 
-Frühförderung ....................... 85 II
+| Bewegungserziehung und Musisch-kreative Arbeitsweisen | 114 | IVa |
 
-Methoden und didaktische Umsetzung .. 300 III
+| Ausbildungsbereich C |
 
-b) Verbindliche Übungen
+| a) Pflichtgegenstände |
 
-Ergänzende
+| Berufsfeldpraxis3) | 226 | III |
 
-Unterrichtsveranstaltungen 1*) ...... 30 II-IV *2)
+| b) Verbindliche Übungen |
 
-Bewegungserziehung und
+| Besprechung der Praktika | 56 | III |
 
-Musisch-kreative Arbeitsweisen ...... 114 IVa
+| Supervisionspraxis | 85 | III |
 
-Ausbildungsbereich C
+| Kommunikationspraxis | 85 | III |
 
-a) Pflichtgegenstände
+| Interdisziplinäre Fallbesprechungen | 30 | III |
 
-Berufsfeldpraxis *3) ................ 226 III
+| Gesamtstundenzahl | 1590 |
 
-b) Verbindliche Übungen
+| c) Freigegenstände und unverbindliche Übungen1) | II-IV4) |
 
-Besprechung der Praktika ............ 56 III
+____________
 
-Supervisionspraxis .................. 85 III
+1) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe Abschnitt III.
 
-Kommunikationspraxis ................ 85 III
+1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung in die jeweiligen Lehrverpflichtungsgruppen grundsätzlich an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren und sind dabei folgende Kriterien anzuwenden:
 
-Interdisziplinäre Fallbesprechungen . 30 III
+Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); Unterrichtsgegenstände der Heil- und Sonderpädagogik ohne Schularbeiten II; pädagogisch-geisteswissenschaftliche sowie didaktische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände der Informatik und der Betriebswirtschaft II; mit Kindergartenpraxis verwandte Unterrichtsgegenstände III; Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Unterrichtsgegenstände im Bereich Kommunikation und Persönlichkeitsbildung III; Unterrichtsgegenstände des Instrumentalunterrichts und der Rhythmisch-musikalischen Erziehung sowie gestalterisch-kreative Unterrichtsgegenstände (zB der Werkerziehung verwandte Unterrichtsgegenstände) IV; Unterrichtsgegenstände der Bewegungserziehung, Bildnerischen Erziehung und Musikerziehung IVa; Unterrichtsgegenstände mit starker praktischer Ausrichtung und hohem Übungsanteil, Unterrichtsgegenstände wie Darstellendes Spiel, Chorgesang, Spielmusik und Stimmbildung V. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-Gesamtstundenzahl ................... 1590
+2) Entsprechend der schulautonomen Zuordung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung aus dem Ausbildungsbereich A, B oder C.
 
-c) Freigegenstände und unverbindliche
+3) Praxiswochen: Zuzüglich zum Pflichtgegenstand „Berufsfeldpraxis“ acht Wochen Blockpraktika im Gesamtausmaß von 240 Stunden während der Ausbildung.
 
-Übungen *1) II-IV *4)
+4) Entsprechen der schulautonomen Zuordnung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung.
 
-___________________________________________________________________
+_____________
 
-*1) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe Abschnitt III.
+## V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-*1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat sich die Einstufung in die jeweiligen Lehrverpflichtungsgruppen grundsätzlich an bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren und sind dabei folgende Kriterien anzuwenden:
+## (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
-Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); Unterrichtsgegenstände der Heil- und Sonderpädagogik ohne Schularbeiten II;
+## a Katholischer Religionsunterricht:
 
-pädagogisch-geisteswissenschaftliche sowie didaktische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände der Informatik und der Betriebswirtschaft II; mit Kindergartenpraxis verwandte Unterrichtsgegenstände III; Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Unterrichtsgegenstände im Bereich Kommunikation und Persönlichkeitsbildung III; Unterrichtsgegenstände des Instrumentalunterrichts und der Rhythmisch-musikalischen Erziehung sowie gestalterisch-kreative Unterrichtsgegenstände (zB der Werkerziehung verwandte Unterrichtsgegenstände) IV; Unterrichtsgegenstände der Bewegungserziehung, Bildnerischen Erziehung und Musikerziehung IVa; Unterrichtsgegenstände mit starker praktischer Ausrichtung und hohem Übungsanteil, Unterrichtsgegenstände wie Darstellendes Spiel, Chorgesang, Spielmusik und Stimmbildung V. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+Siehe die Bekanntmachung BGBl. II Nr. 278/2016 in der geltenden Fassung.
 
-*2) Entsprechend der schulautonomen Zuordung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung aus dem Ausbildungsbereich A, B oder C.
-
-*3) Praxiswochen: Zuzüglich zum Pflichtgegenstand “Berufsfeldpraxis” acht Wochen Blockpraktika im Gesamtausmaß von 240 Stunden während der Ausbildung.
-
-*4) Entsprechen der schulautonomen Zuordnung zu einem Pflichtgegenstand oder zu einer verbindlichen Übung.
-
-_____________________________________________________________________
-
-V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
-
-  - a) Katholischer Religionsunterricht
-
-Im Gegenstand Religion liegen die Schwerpunkte auf Religionspädagogik und auf religiöser Bildung des behinderten Kleinkindes.
+## b Evangelischer Religionsunterricht
 
 - 1. Semester (1 Wochenstunde),
 
@@ -162,65 +148,23 @@ Im Gegenstand Religion liegen die Schwerpunkte auf Religionspädagogik und auf r
 
 - 4. Semester (1 Wochenstunde):
 
-Bildungs- und Lehraufgabe:
-
-Vermittlung eines theologisch fundierten christlichen Menschenbildes, das den Lebenswert eines jeden Menschen, auch des behinderten, garantiert und zum persönlichen Einsatz in der Sondererziehung motiviert.
-
-Einblick in die neueren Erkenntnisse der Religionspsychologie und Religionspädagogik, auf denen die religiöse Bildung behinderter Kleinkinder aufbaut.
-
-Kenntnis jener Bedürfnisse und Betätigungsweisen behinderter Kleinkinder, die eine Vermittlung religiöser Grunderfahrungen möglich machen.
-
-Vertrautheit mit jenen Voraussetzungen der Arbeit im Sonderkindergarten, durch welche die christliche Heilbotschaft für den behinderten Menschen als Hilfe zur Lebensbewältigung erfahrbar wird.
-
-Lehrstoff:
-
-Kenntnis der wichtigsten Theorien zur kindlichen Religiosität. Strukturelle Wurzeln der Religiosität.
-
-Religiöse Bildung und Erziehung im Gesamtzusammenhang von Sozialisation und Enkulturation.
-
-Religiöse Haltungen und Grundkomponenten. (Gebet, Feste und Feiern, Gefühle und Stimmungen, Werte und Normen; der Umgang mit biblischen Bildern und Begebenheiten.)
-
-Phasenspezifische Aufgaben der religiösen Bildung und Erziehung.
-
-Ansatzpunkte und Elemente religiöser Bildung in den allgemeinen Erziehungsstrategien der Sondererziehung.
-
-Ansatzpunkte und Elemente religiöser Bildung im Rahmen der Bildungsarbeit mit speziellen Gruppen auffälliger Kleinkinder.
-
-Methodisch-didaktische Möglichkeiten der Gebetserziehung und Gebetsgestaltung, des biblischen Erzählers, der Fest- und Feiergestaltung. Hinweise auf spezielle Möglichkeiten der Zusammenarbeit mit Eltern behinderter Kleinkinder.
-
-Didaktische Grundsätze:
-
-Der Unterricht in Religion ist so zu gestalten, dass er eine lebendige, sachlich fundierte Auseinandersetzung mit aktuellen Problemen der zukünftigen Sonderkindergärtner und Sonderkindergärtnerinnen ermöglicht und zur persönlichen Weiterbildung durch Lektüre und den Besuch entsprechender Veranstaltungen anregt.
-
-Der Unterricht ist in enger Zusammenarbeit mit den anderen Fächern möglichst praxisnah zu gestalten.
-
-- b) Evangelischer Religionsunterricht
-
-- 1. Semester (1 Wochenstunde),
-
-- 2. Semester (1 Wochenstunde),
-
-- 3. Semester (1 Wochenstunde),
-
-- 4. Semester (1 Wochenstunde):
-
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Erarbeitung eines biblisch-theologischen Verständnisses vom Wert des Menschen vor Gott als Begründung für eine liebevolle Zuwendung zum behinderten Kind. Erhebung der Möglichkeiten und Grenzen der intellektuellen Aufnahmefähigkeit der behinderten Kinder für biblische Aussagen. Einübung des Frömmigkeitvollzuges als Begegnung mit der Heilswirklichkeit.
 
-Lehrstoff:
+### Lehrstoff:
 
 Exegese ausgewählter biblischer Texte, durch welche die Verantwortung für das behinderte Kind geweckt und gestärkt und in ersten Ansätzen dem Kleinkind das Gefühl der Geborgenheit in der Gemeinde Jesu Christi vermittelt werden kann. In Querverbindungen zum Ausbildungsbereich B Anregungen zu einer behindertenspezifischen Religionspädagogik.
 
 Umsetzung biblischer Texte in die Form des verkündigenden Erzählers, die vor allem zur Begegnung mit biblischen Einzelgestalten führt. Erschließung schlichten liturgischen Lebens; Feiern, Feste, Gebet, Lied, Spiel.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Es wird die besondere Aufgabe sein, den Menschen, die bereit sind, mit behinderten Kleinkindern zu arbeiten, im Gegensatz zu der in der Gesellschaft verbreiteten Ablehnung und Verständnislosigkeit gegenüber diesen Kindern die Gewissheit für ihren beruflichen Auftrag zu geben und sie zu befähigen, nicht nur den Kindern, sondern auch den Eltern vom Evangelium her seelsorgliche Hilfe zu leisten.
 
-Da die intellektuelle Belehrung der Kinder eher im Hintergrund stehen wird, ist vielmehr aufzuzeigen, dass gerade für diese Kinder religiöses Vorleben wesentlich sein muss, durch das die Kinder angesteckt werden sollen zur Gewissheit, „dass ich einen Heiland habe”. Der Erzieher wird hier in besonderer Weise nach seiner eigenen Frömmigkeit gefragt.
+Da die intellektuelle Belehrung der Kinder eher im Hintergrund stehen wird, ist vielmehr aufzuzeigen, dass gerade für diese Kinder religiöses Vorleben wesentlich sein muss, durch das die Kinder angesteckt werden sollen zur Gewissheit, „dass ich einen Heiland habe“. Der Erzieher wird hier in besonderer Weise nach seiner eigenen Frömmigkeit gefragt.
 
-- c) Altkatholischer Religionsunterricht
+## c Altkatholischer Religionsunterricht
 
 - 1. Semester (1 Wochenstunde),
 
@@ -230,51 +174,49 @@ Da die intellektuelle Belehrung der Kinder eher im Hintergrund stehen wird, ist 
 
 - 4. Semester (1 Wochenstunde):
 
-Allgemeines Bildungsziel:
+### Allgemeines Bildungsziel:
 
-- - Erarbeitung des Verständnisses vom Wert des Menschen vor Gott und liebevolle Zuwendung zum behinderten Kind, Achtung vor allem Leben.
+- – Erarbeitung des Verständnisses vom Wert des Menschen vor Gott und liebevolle Zuwendung zum behinderten Kind, Achtung vor allem Leben.
 
-- - Befähigung der Sonderkindergärtnerinnen auch den Eltern vom Evangelium her Hilfe zu geben.
+- – Befähigung der Sonderkindergärtnerinnen auch den Eltern vom Evangelium her Hilfe zu geben.
 
-Lehrstoff:
+### Lehrstoff:
 
-- - Erheben der Möglichkeit, wieweit die Behinderung die intellektuelle Aufnahmefähigkeit für biblische Aussagen zulässt, Erkennen der Grenzen.
+- – Erheben der Möglichkeit, wieweit die Behinderung die intellektuelle Aufnahmefähigkeit für biblische Aussagen zulässt, Erkennen der Grenzen.
 
-- - Umsetzen biblischer Texte in einfache Erzählungen.
+- – Umsetzen biblischer Texte in einfache Erzählungen.
 
-- - Einbeziehung des Kindes in das Leben der Kirchengemeinde bei Feiern, Festen, Gebeten usw.
+- – Einbeziehung des Kindes in das Leben der Kirchengemeinde bei Feiern, Festen, Gebeten usw.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Es gelten die allgemeinen didaktischen Grundsätze auch für Religion, soweit es dieser Gegenstand zulässt.
 
-- d) Islamischer Religionsunterricht
+## d Islamischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 421/1983.
 
-- e) Israelitischer Religionsunterricht
+## e Israelitischer Religionsunterricht
 
 Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
 
-- f) Neuapostolischer Religionsunterricht
+## f Neuapostolischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 269/1986.
 
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen
-
-der letzten Tage
+## g Religionsunterricht der Kirche Jesu Christi der Heiligen der letzten Tage
 
 Siehe die Bekanntmachung BGBl. Nr. 239/1988.
 
-- h) Syrisch-orthodoxer Religionsunterricht
+## h Syrisch-orthodoxer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 467/1988.
 
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht
+## i Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 441/1991.
 
-- j) Buddhistischer Religionsunterricht
+## j Buddhistischer Religionsunterricht
 
 Siehe die Bekanntmachung BGBl. Nr. 255/1992.
 
@@ -284,15 +226,15 @@ Siehe die Bekanntmachung BGBl. Nr. 255/1992.
 
 ## LEHRSTOFF
 
-Ausbildungsbereich A
+## Ausbildungsbereich A
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Ziel des Unterrichtes im Ausbildungsbereich A ist es, den Absolventen des Lehrganges für Sonderkindergartenpädagogik theoretisches Grundlagenwissen zum Verständnis von Entstehungsbedingungen und von Erscheinungsformen von Behinderung und devianten Verhaltensweisen zu vermitteln. Weiters sollen grundlegende Kenntnisse über Möglichkeiten der Behandlung, Förderung und Unterstützung von behinderten und auffälligen Kindern und deren Angehörigen im gesellschaftlichen Kontext vermittelt werden; dadurch sollen die Schüler bzw. die Studierenden befähigt werden, adäquate pädagogische Handlungsmöglichkeiten zu entwickeln und zu verwirklichen.
 
 Die Schüler bzw. die Studierenden sollen sich mit theoretischen Konzepten und Modellen kritisch auseinander setzen und unter Berücksichtigung der individuellen Bedürfnisse des einzelnen Kindes, deren Relevanz für die Problembewältigung im Rahmen der Praxis kennen lernen.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Der Unterricht in den Pflichtgegenständen des Ausbildungsbereiches A verlangt nach einer urteils- und erkenntnisbildenden Auseinandersetzung sowohl in den einzelnen Unterrichtsgegenständen als auch im interdisziplinären und fächerübergreifenden (ausbildungsbereichsübergreifenden) Austausch.
 
@@ -306,11 +248,11 @@ Die künftigen Absolventen sollen befähigt werden, auch unter erschwerten Bedin
 
 Die laufende kritische Reflexion des theoretischen Wissens, in Verbindung mit praktischen Erfahrungen (auch unter Hinweis auf Methoden der berufsbegleitenden Reflexion), ist zu gewährleisten.
 
-a) PFLICHTGEGENSTÄNDE
+## a) PFLICHTGEGENSTÄNDE
 
-Lehrstoff:
+### Lehrstoff:
 
-PÄDAGOGIK
+## PÄDAGOGIK
 
 Kritisch-historische Klärung von Begriffen und Ansätzen (zB Erziehungswissenschaften, Pädagogik, Sonderpädagogik, Heilpädagogik, Integrationspädagogik, Behinderung, Störung, Schweregrad) und dahinter stehende Anthropologien;
 
@@ -320,15 +262,13 @@ berufsethische Grundlagen;
 
 Normalisierung als grundsätzlicher Auftrag;
 
-Deklaration der Menschenrechte sowie der UN-Charta über die Rechte
-
-der Kinder (Kinderrechtskonvention-KRK);
+Deklaration der Menschenrechte sowie der UN-Charta über die Rechte der Kinder (Kinderrechtskonvention-KRK);
 
 das Recht des behinderten Menschen auf Erziehung und Bildung;
 
 Bedeutung der Selbstbestimmung als Menschenrecht;
 
-Stellung des behinderten Menschen in der Gesellschaft (WHO-(World Health Organisation)Kriterien);
+Stellung des behinderten Menschen in der Gesellschaft (WHO-[World Health Organisation]Kriterien);
 
 Bedeutung von Haltungen und Einstellungen gegenüber anderen Menschen;
 
@@ -344,7 +284,7 @@ Selbstverständnis, Berufsbild, Anforderungsprofil, Team-Fähigkeit;
 
 Interdisziplinäre Zusammenarbeit und Kooperation der Fachbereiche;
 
-Pädagogische Diagnostik in Verbindung mit den Pflichtgegenständen „Medizinische Grundlagen und therapeutische Konzepte” sowie „Psychologie” (zB Förderdiagnostik; Ausfälle oder Störungen von Funktionsbereichen);
+Pädagogische Diagnostik in Verbindung mit den Pflichtgegenständen „Medizinische Grundlagen und therapeutische Konzepte“ sowie „Psychologie“ (zB Förderdiagnostik; Ausfälle oder Störungen von Funktionsbereichen);
 
 Bedeutung des Spieles für die Entwicklung des Kindes;
 
@@ -358,17 +298,13 @@ sonderpädagogische Maßnahmen im Schulbereich;
 
 Ansätze wissenschaftlichen Arbeitens (zB Literaturkenntnis, Zitierung).
 
-PSYCHOLOGIE
+## PSYCHOLOGIE
 
-Psychologische Gesichtspunkte von Behinderung; Normalisierung;
-
-unterschiedliche Arten und Schweregrade von Behinderung;
+Psychologische Gesichtspunkte von Behinderung; Normalisierung; unterschiedliche Arten und Schweregrade von Behinderung;
 
 Grundbegriffe der allgemeinen Psychologie und der Entwicklungspsychologie im Zusammenhang mit Behinderung und Verhaltensauffälligkeit; Abgrenzung zu anderen Wissenschaften;
 
-Behinderung als bio-, psycho-, soziales Problem;
-
-systemökologisches Verständnis für Behinderung und Verhaltensauffälligkeiten; Psychosoziale Entwicklung und Behinderung;
+Behinderung als bio-, psycho-, soziales Problem; systemökologisches Verständnis für Behinderung und Verhaltensauffälligkeiten; Psychosoziale Entwicklung und Behinderung;
 
 Psychosomatik;
 
@@ -384,7 +320,7 @@ Lernpsychologisch orientierte Verfahren zur Förderung und Behandlung behinderte
 
 Sozialpsychologie;
 
-theoretische und methodische Grundlagen der Arbeit mit Gruppen - die Gruppe als Lernfeld sozialer Konfliktlösungsmodalitäten, Lernen als soziales Lernen;
+theoretische und methodische Grundlagen der Arbeit mit Gruppen – die Gruppe als Lernfeld sozialer Konfliktlösungsmodalitäten, Lernen als soziales Lernen;
 
 Psychologische Erklärungsmodelle und von diesen abgeleitete Behandlungsmöglichkeiten für deviante Verhaltensweisen;
 
@@ -396,7 +332,7 @@ Sozioemotionale Störungen;
 
 depressive, phobische und zwanghafte Entwicklungen bei Kindern;
 
-Behinderung und Familie - unterschiedliche familientheoretische Konzepte;
+Behinderung und Familie – unterschiedliche familientheoretische Konzepte;
 
 Entstehung, Struktur und Behandlung von Familienkonflikten;
 
@@ -412,9 +348,9 @@ Die Bedeutung des Spiels für die Förderung und Behandlung behinderter und verh
 
 Burn-Out-Syndrom.
 
-SOZIOLOGIE
+## SOZIOLOGIE
 
-Kritische Auseinandersetzung mit Grundbegriffen und Grundzügen der Soziologie (insbesondere Verhältnis Sozialisation - Erziehung);
+Kritische Auseinandersetzung mit Grundbegriffen und Grundzügen der Soziologie (insbesondere Verhältnis Sozialisation – Erziehung);
 
 Einfluss relevanter gesellschaftlicher Strukturen (soziale Rollen, soziale Schichten, soziale Institutionen, Familienformen ua.);
 
@@ -428,7 +364,7 @@ Einblick in die Gruppendynamik speziell aus sozialpädagogischer Sicht: Gruppe, 
 
 Exemplarisches aus der Entwicklung der Sozialisationsforschung im Bezug zur Gegenwart.
 
-RECHTSKUNDE
+## RECHTSKUNDE
 
 Rechte der Behinderten;
 
@@ -458,9 +394,9 @@ einschlägige schulrechtliche Bestimmungen (zB sonderpädagogischer Förderbedar
 
 organisatorische und institutionelle Grundlagen des Gesundheitswesens.
 
-MEDIZINISCHE GRUNDLAGEN UND THERAPEUTISCHE KONZEPTE
+## MEDIZINISCHE GRUNDLAGEN UND THERAPEUTISCHE KONZEPTE
 
-Der Pflichtgegenstand „Medizinische Grundlagen und Therapeutische Konzepte” bezieht sich primär auf ärztliches Handeln, interdisziplinären Ansatz, Kooperation und Transparenz bezüglich unterschiedlicher Positionen und deren Akzeptanz.
+Der Pflichtgegenstand „Medizinische Grundlagen und Therapeutische Konzepte“ bezieht sich primär auf ärztliches Handeln, interdisziplinären Ansatz, Kooperation und Transparenz bezüglich unterschiedlicher Positionen und deren Akzeptanz.
 
 Allgemeines:
 
@@ -592,11 +528,11 @@ Gesundheitspsychologie und klinische Psychologie;
 
 Gesundheits- und Krankenpflege.
 
-- b) VERBINDLICHE ÜBUNG
+## b VERBINDLICHE ÜBUNG
 
-Lehrstoff:
+### Lehrstoff:
 
-BERUFSFELDKUNDE
+## BERUFSFELDKUNDE
 
 Berufsfeld (zB Heilpädagogische- und Integrationsgruppen in Kindergärten, gestützte Einzelintegration durch mobile sonderpädagogische Zusatzbetreuung, Frühförderung in Zusammenarbeit mit Kindertagesheimstätten, Eltern bzw. Familien, Kliniken, Ambulatorien, Beratungsstellen, Freizeiteinrichtungen);
 
@@ -604,25 +540,23 @@ unterschiedliche Aufgabenbereiche und Berufsformen im Bereich der Sonderkinderg�
 
 Organisationsarbeit;
 
-Netzwerkarbeit; Kooperation und Abgrenzung mit anderen Disziplinen
-
-und Berufsgruppen;
+Netzwerkarbeit; Kooperation und Abgrenzung mit anderen Disziplinen und Berufsgruppen;
 
 Bedeutung der Rahmenbedingungen.
 
-Ausbildungsbereich B
+## Ausbildungsbereich B
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Ausgehend von den speziellen Voraussetzungen der Arbeit und den Aufgaben im künftigen Berufsfeld unter Einbeziehung der Ausbildungsbereiche A und C soll den Schülern bzw. den Studierenden die personale und fachliche Kompetenz einschließlich der Lernfelder zur sensomotorischen Wahrnehmungs- und Gestaltungsfähigkeit unter Berücksichtigung der Interdisziplinarität vermittelt werden. Ziel des Unterrichtes ist es, Gemeinsamkeiten und Unterschiede der didaktischen Bedingungs- und Entscheidungsfelder herauszuarbeiten sowie die kritische Auseinandersetzung mit Methoden und dem damit verbundenen Menschenbild.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 Um Anschaulichkeit und Effektivität zu sichern, sind die Ausbildungsinhalte möglichst seminaristisch anzubieten, wobei Möglichkeiten der Selbsterfahrung für die Schüler bzw. die Studierenden anzubieten sind. Der Lehrstoff ist im jeweiligen Teilbereich in engster Verbindung mit der Praxis zu erarbeiten.
 
 Das Interesse an berufsbezogener Literatur, fachspezifischen Bildungsmitteln, Medien, Fort- und Weiterbildungsveranstaltungen uä. ist zu wecken und ist als Grundlage zu selbständigem Bildungserwerb anzubieten.
 
-Die Inhalte des Pflichtgegenstandes „Methoden und didaktische Umsetzung” sollen unter dem Aspekt der Anwendungsmöglichkeiten im Berufsfeld vernetzt, das Erkennen von Handlungsansätzen transparent gemacht und eine ressourcenorientierte, ganzheitliche Sichtweise vermittelt werden.
+Die Inhalte des Pflichtgegenstandes „Methoden und didaktische Umsetzung“ sollen unter dem Aspekt der Anwendungsmöglichkeiten im Berufsfeld vernetzt, das Erkennen von Handlungsansätzen transparent gemacht und eine ressourcenorientierte, ganzheitliche Sichtweise vermittelt werden.
 
 In Verbindung mit den Unterrichtsgegenständen der Ausbildungsbereiche A und B sollen die Schüler bzw. die Studierenden angeleitet werden, die vorhandenen Fähigkeiten eines Kindes wahrzunehmen, zu stützen und unter Berücksichtigung individueller Förderbedürfnisse zu stärken.
 
@@ -632,13 +566,13 @@ Prozessorientiertes Arbeiten in unterschiedlichen Sozialformen ist anzustreben. 
 
 Exkursionen und Hospitationen sind fachlich zu betreuen.
 
-Bei der verbindlichen Übung „Bewegungserziehung und musisch-kreative Arbeitsweisen” sind die Lernfelder „Rhythmisch-musikalische Erziehung”, „Bewegungserziehung und Psychomotorik”, „Bildnerisches Gestalten” in annähernd gleichem Ausmaß zu unterrichten.
+Bei der verbindlichen Übung „Bewegungserziehung und musisch-kreative Arbeitsweisen“ sind die Lernfelder „Rhythmisch-musikalische Erziehung“, „Bewegungserziehung und Psychomotorik“, „Bildnerisches Gestalten“ in annähernd gleichem Ausmaß zu unterrichten.
 
-a) PFLICHTGEGENSTÄNDE
+## a) PFLICHTGEGENSTÄNDE
 
-Lehrstoff:
+### Lehrstoff:
 
-INTEGRATIVE DIDAKTIK
+## INTEGRATIVE DIDAKTIK
 
 Modelle und Perspektiven der Arbeit mit behinderten Kleinkindern und deren Familien;
 
@@ -660,15 +594,13 @@ Teamarbeit und interdisziplinäre Zusammenarbeit im internen Team und mit extern
 
 Begleitung und Arbeit mit Eltern (zB Trauerarbeit, Selbsthilfegruppen);
 
-Eröffnen von Sichtweisen für das Spannungsfeld zwischen kindlichen
-
-und bezugspersonorientierten Bedürfnissen;
+Eröffnen von Sichtweisen für das Spannungsfeld zwischen kindlichen und bezugspersonorientierten Bedürfnissen;
 
 Nahtstellenproblematik;
 
 Planung, Reflexion und Evaluation der Arbeit.
 
-ARBEITSWEISEN INTERDISZIPLINÄRER FRÜHFÖRDERUNG
+## ARBEITSWEISEN INTERDISZIPLINÄRER FRÜHFÖRDERUNG
 
 Unterschiedliche Ebenen im Bereich der Frühförderung;
 
@@ -686,7 +618,7 @@ Erfordernisse der dialogischen Arbeit im Prozess der Frühförderung (wie zB Ers
 
 Evaluierung und Dokumentation der eigenen Tätigkeit.
 
-METHODEN UND DIDAKTISCHE UMSETZUNG
+## METHODEN UND DIDAKTISCHE UMSETZUNG
 
 Bereichsübergreifende Grundlagen:
 
@@ -708,17 +640,17 @@ Maßnahmen zur Vermittlung realitätsnaher Umwelterfahrungen, lebenspraktische u
 
 Primär- und Sekundärbehinderung, Folgeerscheinungen, Problematik der Mehrfachbehinderung, deren anhäufende und kumulierende Ausprägung/Ausformung und deren Methoden (zB schwerst-mehrfach behinderter Kinder, taub-blinder Kinder);
 
-Arbeit im Kontext und topologische Perspektive zur Erfassung der Problematik und die daraus folgende pädagogische Begleitung - Förderung, förderdiagnostische Hilfe, Möglichkeiten der Beobachtung - Umgang mit Entwicklungsraster, Beobachtungsbögen, Beobachtung und Beschreibung gruppendynamischer und psychodynamischer Prozesse und Faktoren;
+Arbeit im Kontext und topologische Perspektive zur Erfassung der Problematik und die daraus folgende pädagogische Begleitung – Förderung, förderdiagnostische Hilfe, Möglichkeiten der Beobachtung – Umgang mit Entwicklungsraster, Beobachtungsbögen, Beobachtung und Beschreibung gruppendynamischer und psychodynamischer Prozesse und Faktoren;
 
 Einschätzen von Aktion, Reaktion und Erscheinungsbild des Kindes;
 
-Problematik von Kindern mit Schwierigkeiten, deren Störungs- und Erscheinungsbild nicht benannt werden kann - Beschreibung des kindlichen Verhaltens - Entwicklung von Handlungsorientierung und daraus resultierender Erwerb der Arbeitsfähigkeit;
+Problematik von Kindern mit Schwierigkeiten, deren Störungs- und Erscheinungsbild nicht benannt werden kann – Beschreibung des kindlichen Verhaltens – Entwicklung von Handlungsorientierung und daraus resultierender Erwerb der Arbeitsfähigkeit;
 
 Bedeutung von Beziehung-, Spiel- und Sprachanbahnung;
 
-Formen des Kontaktes und der Interaktion (Erwachsener - Kind, Kind - Kind);
+Formen des Kontaktes und der Interaktion (Erwachsener – Kind, Kind – Kind);
 
-Erwerb von Kommunikationskompetenz: Kommunikationsmöglichkeiten, individuelle Ausdrucksformen des Kindes aktivieren und ausbauen, Kommunikationsmuster - Kommunikationsverhalten (zB non-verbale Kommunikation, Vorsprachverständnis, Sprachkompetenzerwerb, sprachliche Assoziationen);
+Erwerb von Kommunikationskompetenz: Kommunikationsmöglichkeiten, individuelle Ausdrucksformen des Kindes aktivieren und ausbauen, Kommunikationsmuster – Kommunikationsverhalten (zB non-verbale Kommunikation, Vorsprachverständnis, Sprachkompetenzerwerb, sprachliche Assoziationen);
 
 Adaptierung von Spielmaterial, Bildungsangeboten und Raum, um Lernbedingungen zu schaffen; Orientierung in Raum und Zeit entsprechend den Möglichkeiten von unterschiedlichen Kindern;
 
@@ -750,11 +682,11 @@ Diskrepanz zwischen Lebensalter und Entwicklungsalter und daraus Aufbau einer en
 
 sensorische Integration, gespürte Informationsvermittlung nach Affolter;
 
-Adaptierung der Methoden der Kindergartendidaktik - Zerlegung in Klein- und Kleinstschritte;
+Adaptierung der Methoden der Kindergartendidaktik – Zerlegung in Klein- und Kleinstschritte;
 
 Methoden der praktischen Bildbarkeit;
 
-Wahrnehmungsstörung - Schulung der Sinne.
+Wahrnehmungsstörung – Schulung der Sinne.
 
 Spezifika im kommunikativ-sprachlichen Bereich:
 
@@ -786,17 +718,17 @@ Spezifika im visuellen Bereich:
 
 Visuelle Stimulation (Restsinnschulung), low and vison training; Blindentechniken, Mobilitätstraining, lebenspraktische Erziehung.
 
-b) VERBINDLICHE ÜBUNGEN
+## b) VERBINDLICHE ÜBUNGEN
 
-Lehrstoff:
+### Lehrstoff:
 
-ERGÄNZENDE UNTERRICHTSVERANSTALTUNGEN
+## ERGÄNZENDE UNTERRICHTSVERANSTALTUNGEN
 
 Ergänzende, spezialisierende oder vertiefende Fachbereiche für die Vorbereitung auf das künftige Berufsfeld.
 
 Die Auswahl konkreter Inhalte erfolgt durch schulautonome Lehrplanbestimmungen.
 
-BEWEGUNGSERZIEHUNG UND MUSISCH-KREATIVE ARBEITSWEISEN
+## BEWEGUNGSERZIEHUNG UND MUSISCH-KREATIVE ARBEITSWEISEN
 
 Kennen lernen unterschiedlicher therapeutischer Aspekte in Theorie und Praxis.
 
@@ -828,13 +760,9 @@ Selbsterfahrung in den Bereichen:
 
 Körpererfahrung: extero- und propriozeptive Wahrnehmung, grundlegende Bewegungsformen in allen Raumebenen;
 
-Sozialerfahrung: Selbstkonzept im Bezug zur personalen Umwelt;
+Sozialerfahrung: Selbstkonzept im Bezug zur personalen Umwelt; Paar-, Klein- und Großgruppenaktivitäten;
 
-Paar-, Klein- und Großgruppenaktivitäten;
-
-Materialerfahrung: Auseinandersetzung mit der dinglichen Umwelt;
-
-Experimentieren und Gestalten mit Materialien, Materialbeschaffenheiten und -eigenschaften;
+Materialerfahrung: Auseinandersetzung mit der dinglichen Umwelt; Experimentieren und Gestalten mit Materialien, Materialbeschaffenheiten und -eigenschaften;
 
 Erkennen von Anwendungsgebiete im Rahmen heilpädagogischen Handelns;
 
@@ -848,7 +776,9 @@ aufbauend auf dem Überblick über die Entwicklung der Motorik bis zum 6. Lebens
 
 Beobachtung des kindlichen Bewegungsverhaltens als diagnostisches Mittel, Erstellung diagnostischer Inventare zur Beobachtung der kindlichen Motorik in alltäglichen Lebens- und Spielsituationen unter Zuhilfenahme von Fachliteratur.
 
-Vernetzung im interdisziplinären therapeutischen Team. Auffinden von Möglichkeiten des Einbauens kurzer Übungssequenzen in den Tagesablauf:
+Vernetzung im interdisziplinären therapeutischen Team.
+
+Auffinden von Möglichkeiten des Einbauens kurzer Übungssequenzen in den Tagesablauf:
 
 spielerischer Einsatz von gesundheitsgymnastischen Übungen, entspannende, lockernde, dehnende und kräftigende Übungen aus den verschiedensten Ansätzen, Koordinationsübungen;
 
@@ -858,9 +788,7 @@ Adaptierung von Kreis- und Bewegungsspielen sowie Tänzen, um ein integratives M
 
 Bewegungsanbahnung in der Frühförderung;
 
-Prophylaxe (Vorbeugung) gegen berufsbedingte Wirbelsäulenbeschwerden (Rückenschonendes Verhalten;
-
-Haltungsschulung).
+Prophylaxe (Vorbeugung) gegen berufsbedingte Wirbelsäulenbeschwerden (Rückenschonendes Verhalten; Haltungsschulung).
 
 Bildnerisches Gestalten:
 
@@ -868,7 +796,7 @@ Themen, Techniken und Arbeitsprozesse, die in besonderer Weise für Förderung u
 
 Ästhetisches Gestalten als Ausdrucksmittel im Sinne konstruktiven Umgangs mit Aggressionen und Ängsten;
 
-persönliche Auseinandersetzung mit der Lebenssituation „Behindertsein”, wahrnehmen eigener Gefühle, Ängste, körperlicher Empfindungen und bildhaftes Umsetzen dieser Erfahrungen;
+persönliche Auseinandersetzung mit der Lebenssituation „Behindertsein“, wahrnehmen eigener Gefühle, Ängste, körperlicher Empfindungen und bildhaftes Umsetzen dieser Erfahrungen;
 
 Kennen lernen unterschiedlicher kunst- und gestaltungstherapeutischer Aspekte in Theorie und Praxis;
 
@@ -876,9 +804,7 @@ Thematisierung und Einfühlung in die Bildwelt entwicklungsbehinderter Menschen.
 
 Kennen lernen von bildnerischen Arbeitsweisen:
 
-Techniken des Malens, Zeichnens, Druckens und Collagierens und
-
-deren Kombinationen;
+Techniken des Malens, Zeichnens, Druckens und Collagierens und deren Kombinationen;
 
 plastisches und dreidimensionales Gestalten (zB Ton, Papiermaschee, Sand, Wasser);
 
@@ -894,15 +820,15 @@ Reflexion von Arbeitsprozessen und deren Ergebnissen;
 
 Umgang mit Bildern (zB Kunstwerke, Kinderzeichnungen, Werbematerial).
 
-Ausbildungsbereich C
+## Ausbildungsbereich C
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Lehrgangsteilnehmer sollen befähigt werden, ihre Bildungs- und Erziehungsarbeit eigenständig und verantwortungsbewusst gemäß dem jeweils aktuellen Erkenntnisstand der Fachwissenschaftsbereiche durchzuführen.
 
 Der gesamte Unterricht soll die Schüler bzw. die Studierenden auf die Arbeit im interdisziplinären Team in den unterschiedlichen Bereichen des Berufsfeldes einschließlich der Hausfrühförderung vorbereiten sowie Gesprächs- und Beratungskompetenz vermitteln.
 
-Didaktische Grundsätze:
+### Didaktische Grundsätze:
 
 In enger Verbindung mit den Unterrichtsgegenständen der Ausbildungsbereiche A und B sollen die Praktika den Schülern bzw. den Studierenden Einblick in das Berufsfeld vermitteln und Gelegenheit bieten, möglichst vielfältige Erfahrungen zu sammeln.
 
@@ -912,11 +838,11 @@ Die Praktika sollen überwiegend in geblockter Form abgehalten werden, um mögli
 
 Durch regelmäßige Beratung und Reflexion sollen die Schüler bzw. die Studierenden zunehmende persönliche und fachliche Kompetenz in ihrem pädagogischen Handeln erwerben.
 
-a) Pflichtgegenstand
+## a) Pflichtgegenstand
 
-Lehrstoff:
+### Lehrstoff:
 
-BERUFSFELDPRAXIS
+## BERUFSFELDPRAXIS
 
 Praxis in verschiedenen Institutionen des Berufsfeldes;
 
@@ -932,11 +858,11 @@ Zusammenarbeit mit Eltern sowie mit dem engen, erweiterten und interdisziplinär
 
 Besprechung der gesammelten Erfahrungen der praktischen Arbeit in den Praxisstätten.
 
-b) VERBINDLICHE ÜBUNGEN
+## b) VERBINDLICHE ÜBUNGEN
 
-Lehrstoff:
+### Lehrstoff:
 
-BESPRECHUNG DER PRAKTIKA
+## BESPRECHUNG DER PRAKTIKA
 
 Reflexion der Erfahrungen aus der Praxis, kritische Selbstreflexion, Eröffnen unterschiedlicher Sichtweisen;
 
@@ -946,7 +872,7 @@ Informationsaustausch über die aus der Praxis erworbenen Erkenntnisse;
 
 Auseinandersetzung mit Planung der Arbeit unter Berücksichtigung der Realität.
 
-SUPERVISIONSPRAXIS
+## SUPERVISIONSPRAXIS
 
 Reflektieren des eigenen Verhaltens in Erziehungs-, Berufsfeld- und Lebenssituationen;
 
@@ -956,7 +882,7 @@ Auseinandersetzung mit der Berufsidentität;
 
 Entwicklung von Strategien zur Bewältigung des Berufsalltags.
 
-KOMMUNIKATIONSPRAXIS
+## KOMMUNIKATIONSPRAXIS
 
 Grundlagen der Kommunikation;
 
@@ -982,7 +908,7 @@ Erkennen und Umgang mit gruppendynamischen Phänomenen;
 
 Konfliktmanagement.
 
-INTERDISZIPLINÄRE FALLBESPRECHUNGEN
+## INTERDISZIPLINÄRE FALLBESPRECHUNGEN
 
 Fallbezogene Informationen sammeln, ordnen, strukturieren und nach ihrer Bedeutung für die Fragestellung gewichten;
 
@@ -992,17 +918,17 @@ Ziehen von Konsequenzen für pädagogisches Handeln;
 
 Schriftliche Aufarbeitung von Falldarstellungen.
 
-- c) FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
+## c FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
 
-Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe:
 
 Die Schüler bzw. die Studierenden sollen
 
-- - ergänzende berufsspezifische Kenntnisse oder Fertigkeiten erwerben;
+- – ergänzende berufsspezifische Kenntnisse oder Fertigkeiten erwerben;
 
-- - sich in Spezialgebieten des Berufsfeldes vertiefen.
+- – sich in Spezialgebieten des Berufsfeldes vertiefen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Ausgewählte Fachbereiche für die vertiefende oder ergänzende Vorbereitung auf das künftige Berufsfeld.
 
