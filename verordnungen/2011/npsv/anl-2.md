@@ -1,40 +1,44 @@
 ### Anlage II
 
-### 1. Cannbinomimetisch wirksame Verbindungen
+### 1. Cannabinomimetisch wirksame Verbindungen
 
-Die folgenden chemischen Grundstrukturen:
+Jede Verbindung, die von den chemischen Grundstrukturen
 
-- a) (Naphthalin-1-yl)(1H-indol-3-yl)methanon aus der Gruppe der Naphthoyl-Indole,
+- a) (1H-Indol-3-yl)Methanon,
 
-- b) (Naphthalin-1-yl)(1H-indol-3-yl)methan aus der Gruppe der Napthtylmethyl-Indole,
+- b) (1H-Indol-3-yl)Methan,
 
-- c) (Naphthalin-1-yl)(1H-pyrrol-3-yl)methanon aus der Gruppe der Naphthoyl-Pyrrole,
+- c) (1H-Pyrrol-3-yl)Methanon,
 
-- d) 1-(Naphthalin-1-ylmethylen)-1H-inden aus der Gruppe der Naphthylmethyl-Indene,
+- d) (1H-Inden-3-yl)Methan- und (3-Inden-1-ylidin)Methan-Verbindungen,
 
-- e) (Phenyl)(1H-indol-3-yl)methanon aus der Gruppe der Benzoyl-Indole,
+- e) 2-(3-Hydroxycyclohexyl)Phenol,
 
-- f) (2-Phenyl)(1H-indol-3-yl)ethanon aus der Gruppe der Phenacetyl-Indole,
+- f) Indol-3-Carbonsäurederivate,
 
-- g) 2-(3-hydroxycyclohexyl)phenol aus der Gruppe der Cyclohexyl-Phenole, weiters die
+- g) Tetrahydro-6H-Benzo[c]Chromen-1-ol,
 
-- h) Indolcarbon-2-säure-amide und
+- h) 1H-Indazol-3-Carboxamid,
 
-- i) Tetrahydro-6H-benzo[c]chromen-1-ol,
+- i) (1H-Indazol-3-yl)Methanon,
 
-sowie jede Verbindung, die von einer dieser chemischen Grundstrukturen abgeleitet werden kann, auch wenn sie eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
+- j) Phenyl-Ethyl Isoindol-on oder
+
+- k) 2-Oxo-Benzimidazolin-N-Carboxamid
+
+abgeleitet werden kann, auch wenn sie eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
 
 ### 2. Phenethylamin-Verbindungen
 
-Jede Verbindung, die von einer Phenethylamin-Grundstruktur abgeleitet werden kann, auch wenn sie ein heterocyclisches oder polycyclisches Ringsystem (Naphthyl-, Tetralin-, Indol-, Indan-, Methylendioxy-, Benzofuran-, Dihydro-Benzofuran- oder Thienyl-Ringsystem) oder eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
+Jede Verbindung, die von einer Phenethylamin-Grundstruktur abgeleitet werden kann, auch wenn sie ein heterocyclisches oder polycyclisches Ringsystem (wie insbesondere ein Naphthyl-, Tetralin-, Indol-, Indan-, Methylendioxy-, Benzofuran-, Dihydro-Benzofuran-, Thienyl- oder Bicyclo-octatrien-Ringsystem) an Stelle der Phenylstruktur oder eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
 
 ### 3. Amino-Phenyl-Ethanon-Verbindungen
 
-Amino-Phenyl-Ethanon sowie jede Verbindung, die von dieser chemischen Grundstruktur abgeleitet werden kann, auch wenn sie ein heterocyclisches oder polycyclisches Ringsystem (Naphthyl-, Tetralin-, Indol-, Indan-, Methylendioxy-, Benzofuran- oder Dihydro-Benzofuran-Ringsystem) oder eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
+Amino-Phenyl-Ethanon sowie jede Verbindung, die von dieser chemischen Grundstruktur abgeleitet werden kann, auch wenn sie ein heterocyclisches oder polycyclisches Ringsystem (wie insbesondere ein Naphthyl-, Tetralin-, Indol-, Indan-, Methylendioxy-, Benzofuran-, Dihydro-Benzofuran-, Thienyl- oder Bicyclo-octatrien-Ringsystem) an Stelle der Phenylstruktur oder eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
 
 ### 4. Alpha-Keto-Benzylamin-Verbindungen
 
-Alpha-Keto-Benzylamin sowie jede Verbindung, die von dieser chemischen Grundstruktur abgeleitet werden kann, auch wenn sie eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
+Alpha-Keto-Benzylamin sowie jede Verbindung, die von dieser chemischen Grundstruktur abgeleitet werden kann, auch wenn sie ein heterocyclisches oder polycyclisches Ringsystem (wie insbesondere ein Naphthyl-, Tetralin-, Indol-, Indan-, Methylendioxy-, Benzofuran-, Dihydro-Benzofuran-, Thienyl- oder Bicyclo-octatrien-Ringsystem) an Stelle der Phenylstruktur oder eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
 
 ### 5. 2-Aminoindan- und 2-Aminotetralin-Verbindungen
 
@@ -48,10 +52,14 @@ Tryptamin sowie jede Verbindung, die von dieser chemischen Grundstruktur abgelei
 
 1-Phenylpiperazin oder 1-Benzylpiperazin sowie jede Verbindung, die von einer dieser chemischen Grundstrukturen abgeleitet werden kann, auch wenn sie eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
 
-### 8. Arylcyclohexylamin-Verbindungen
+### 8. Arylcyclohexyl-Amin, -Pyrrolidin und -Piperidin-Verbindungen
 
 Jede Verbindung, die von den chemischen Grundstrukturen Arylcyclohexylamin, Arylcyclohexyl-Pyrrolidin oder Arylcyclohexyl-Piperidin abgeleitet werden kann, auch wenn sie eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
 
-### 9. Diphenylmethylpiperidin-Verbindungen
+### 9. Benzyl-Piperidin- und Benzyl-Pyrrolidin-Verbindungen
 
-Jede Verbindung, die von den chemischen Grundstrukturen Diphenylmethylpiperidin, Phenylcyclohexyl-methylpyrrolidin oder Diphenylmethylpyrrolidin abgeleitet werden kann, auch wenn sie eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
+Jede Verbindung, die von den chemischen Grundstrukturen Benzyl-Piperidin oder Benzyl-Pyrrolidin abgeleitet werden kann, auch wenn sie eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
+
+### 10. 2-Amino-Phenyl-Oxazol- und 2-Amino-Phenyl-Oxazolon-Verbindungen
+
+2-Amino-phenyl-oxazol und 2-amino-phenyl-oxazol-on sowie jede Verbindung, die von einer dieser chemischen Grundstrukturen abgeleitet werden kann, auch wenn sie ein heterocyclisches oder polycyclisches Ringsystem (wie insbesondere ein Naphthyl-, Tetralin-, Indol-, Indan-, Methylendioxy-, Benzofuran-, Dihydro-Benzofuran-, Thienyl- oder Bicyclo-octatrien-Ringsystem) an Stelle der Phenylstruktur oder eine oder mehrere der chemischen Strukturen gemäß § 1 Abs. 2 als Substituent(en) aufweist.
