@@ -24,21 +24,21 @@ Tabelle 1: Für die Herstellung von Recycling-Baustoffen sind ausschließlich fo
 
 | 31411 | 32 | Bodenaushub 2) | Klasse A2G |
 
-| 31411 | 33 | Bodenaushub 3) | Inertabfallqualität |
+| 31411 | 33 | Bodenaushub 3) 4) | Inertabfallqualität |
 
 | 31411 | 34 | Bodenaushub | Technisches Schüttmaterial, das weniger als 5 Vol-% bodenfremde Bestandteile enthält |
 
 | 31411 | 35 | Bodenaushub | Technisches Schüttmaterial, ab 5 Vol-% bodenfremder Bestandteile |
 
-| 31427 | Betonabbruch 4) |
+| 31427 | Betonabbruch 5) |
 
 | 31427 | 17 | Betonabbruch | nur ausgewählte Abfälle aus Bau- und Abrissmaßnahmen |
 
-| 31467 | Gleisschotter |
+| 31467 | Gleisschotter 4) |
 
-| 31498 | schlackenhaltiger Ausbauasphalt |
+| 31498 | 10 | schlackenhaltiger Ausbauasphalt | Anhang 1 Tabelle 1 der Recycling-Baustoffverordnung |
 
-| 31499 | schlackenhaltiges technisches Schüttmaterial |
+| 31499 | 10 | schlackenhaltiges technisches Schüttmaterial | Anhang 1 Tabelle 1 der Recycling-Baustoffverordnung |
 
 | 54912 | Bitumen, Asphalt |
 
@@ -64,9 +64,9 @@ Tabelle 2: Hergestellte Recycling-Baustoffe, Asphaltmischgut BD und Asphaltmisch
 
 | 31497 | Recycling-Baustoff der Qualitätsklasse D gemäß Recycling-Baustoffverordnung |
 
-| 31498 | Asphaltmischgut BD |
+| 31498 | 20 | Asphaltmischgut BD | Anhang 1 Tabelle 2 der Recycling-Baustoffverordnung |
 
-| 31499 | Asphaltmischgut D |
+| 31499 | 20 | Asphaltmischgut D | Anhang 1 Tabelle 2 der Recycling-Baustoffverordnung |
 
 | Erklärungen zu den Tabellen: |
 
@@ -84,6 +84,8 @@ ________________________
 
 2) Nur mit grundlegender Charakterisierung gemäß DVO 2008 auf Basis einer analytischen Untersuchung und Einhaltung der entsprechenden Grenzwerte in untergeordneten Mengen als Mischkomponente zur technischen Verbesserung der Recycling-Baustoffe (insbesondere zur Ergänzung der Sieblinie)
 
-3) Nur Gleisschottermaterial (inklusive Mischungen mit technischem Schüttmaterial aus dem Unterbau) oder Bodenbestandteile mit grundlegender Charakterisierung gemäß DVO 2008 auf Basis einer analytischen Untersuchung und Einhaltung der entsprechenden Grenzwerte in untergeordneten Mengen als Mischkomponente zur technischen Verbesserung der Recycling-Baustoffe (insbesondere zur Ergänzung der Sieblinie)
+3) Nur Bodenbestandteile mit grundlegender Charakterisierung gemäß DVO 2008 auf Basis einer chemisch-analytischen Untersuchung und Einhaltung der Grenzwerte für Inertabfalldeponien zur Verwendung in untergeordneten Mengen als Mischkomponente zur technischen Verbesserung der Recycling-Baustoffe (insbesondere zur Ergänzung der Sieblinie) oder Gleisaushubmaterial (inklusive Mischungen mit technischem Schüttmaterial aus dem Unterbau) nach den Vorgaben der Fußnote 4.
 
-4) Auch Beton (zB Fehlchargen) aus der Produktion
+4) Für Gleisaushubmaterial (inklusive Mischungen mit technischem Schüttmaterial aus dem Unterbau) oder Gleisschotter ist die Eignung zur Herstellung eines Recycling-Baustoffes durch eine grundlegende Charakterisierung gemäß DVO 2008 auf Basis einer chemisch-analytischen Untersuchung und Einhaltung der Grenzwerte für Inertabfalldeponien nachzuweisen. Für Material aus Gleisbereichen mit geringer Kontaminationswahrscheinlichkeit (HE 1 gemäß Anhang 4 Teil 2 Kapitel 1.6 DVO 2008) kann eine chemisch-analytische Untersuchung entfallen, wenn von der externen befugten Fachperson oder Fachanstalt auf Basis einer visuellen und olfaktorischen Befundung sowie auf Basis etwaiger Vorkenntnisse bestätigt wird, dass keine Verunreinigung vorliegt.
+
+5) Auch Beton (zB Fehlchargen) aus der Produktion
