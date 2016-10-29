@@ -630,9 +630,9 @@ Die Schule hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 
 ### VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-### 1. Katholischer Religionsunterricht
+### 1. Katholischer Religionsunterricht:
 
-Siehe Bekanntmachung BGBl. II Nr. 83/2015 in der geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 297/2016 in der geltenden Fassung.
 
 ### 2. Evangelischer Religionsunterricht
 
