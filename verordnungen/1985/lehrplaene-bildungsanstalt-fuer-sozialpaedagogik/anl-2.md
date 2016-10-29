@@ -110,7 +110,7 @@ Gemeinsame Planung mit Lehrern des eigenen Unterrichtsgegenstandes oder anderer 
 
 ### 4.1 Allgemeine Bestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in der Stundentafel Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der verbindlichen Übungen, der Freigegenstände, der unverbindlichen Übungen sowie des Förderunterrichts, der Lern- und Arbeitsformen sowie der Lernorganisation.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in der Stundentafel Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der verbindlichen Übungen, der Freigegenstände, der unverbindlichen Übungen sowie des Förderunterrichts, der Lern- und Arbeitsformen sowie der Lernorganisation.
 
 Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einen bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
 
@@ -124,7 +124,7 @@ Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf p�
 
 Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände und verbindlichen Übungen kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
 
-- 1. Der Pflichtgegenstand “Religion” ist von der schulautonomen Gestaltung ausgenommen,
+- 1. Der Pflichtgegenstand „Religion“ ist von der schulautonomen Gestaltung ausgenommen,
 
 - 2. ein Pflichtgegenstand mit bis zu vier Gesamtwochenstunden (Summe der einzelnen Semester) darf um höchstens eine Wochenstunde, ein Pflichtgegenstand mit mehr als vier Gesamtwochenstunden (Summe der einzelnen Semester) um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf.
 
@@ -142,7 +142,7 @@ An Kollegs für Berufstätige kann durch schulautonome Lehrplanbestimmungen im B
 
 Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 
-Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand “Instrumentalunterricht” zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
+Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand „Instrumentalunterricht“ zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
 
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindlichen Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden wobei das Bildungsziel des Kollegs für Sozialpädagogik besonders einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
 
@@ -350,7 +350,9 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 ### (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
-### a) Katholischer Religionsunterricht
+- a) Katholischer Religionsunterricht:
+
+Siehe die Bekanntmachung BGBl. II Nr. 300/2016 in der geltenden Fassung.
 
 ### Bildungsziele:
 
@@ -360,7 +362,7 @@ Im besonderen sind die Bildungsziele und Lehraufgaben, Unterrichtsprinzipien und
 
 ### Didaktische Grundsätze:
 
-Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, von der Vorbildung und konkreten Situation der Schüler auszugehen. Dabei sind vor allem die didaktischen Grundsätze der Erwachsenenbildung in Anwendung zu bringen. Eigenverantwortung und Selbsttätigkeit sollen gefördert werden. Der Lehrer soll dabei vor allem Helfer und Förderer sein. Viele Themen können fächerübergreifend behandelt werden. Die Forderung nach „Lernen durch Erfahrung” kann ua. durch Exkursionen, Lehrausgänge sowie durch Kontakte mit kompetenten Personen erfüllt werden.
+Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, von der Vorbildung und konkreten Situation der Schüler auszugehen. Dabei sind vor allem die didaktischen Grundsätze der Erwachsenenbildung in Anwendung zu bringen. Eigenverantwortung und Selbsttätigkeit sollen gefördert werden. Der Lehrer soll dabei vor allem Helfer und Förderer sein. Viele Themen können fächerübergreifend behandelt werden. Die Forderung nach „Lernen durch Erfahrung“ kann ua. durch Exkursionen, Lehrausgänge sowie durch Kontakte mit kompetenten Personen erfüllt werden.
 
 Die Reihung der Themenschwerpunkte liegt in der Verantwortung des Lehrers.
 
@@ -492,9 +494,11 @@ zu H. – Das Bedrängende als Herausforderung und Aufgabe des Glaubens
 
 Wird gesondert bekanntgemacht.
 
-## VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+## VI. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN
 
-## DIDAKTISCHE GRUNDSÄTZE
+## UNTERRICHTSGEGENSTÄNDE AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+
+### DIDAKTISCHE GRUNDSÄTZE
 
 ## A. PFLICHTGEGENSTÄNDE
 
@@ -672,7 +676,7 @@ Kenntnis der wichtigsten heilpädagogischen Institutionen in Österreich und der
 
 Zu den Unterrichtsgegenständen Pädagogik, Didaktik, Hort- und Heimpraxis, Biologie und Umweltkunde sowie Gesundheitslehre sind Querverbindungen herzustellen, um den Schülern die meist nur graduellen und nicht prinzipiellen Unterschiede zwischen normaler und auffälliger Entwicklung bewußt zu machen. Dadurch soll auch die Gefahr vermieden werden, daß das einschlägige Fachwissen zu vorschnellen, eigenmächtigen Diagnosestellungen verleitet und Vorurteile hervorruft.
 
-Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Fallbesprechungen und Aufarbeitung von Fällen sollen auch im Rahmen von Gruppenarbeiten als Vorbereitung zur Teamarbeit dienen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen” geübt und gefestigt werden.
+Der Unterricht soll Demonstrationen mit Fallbesprechungen (unter Einbeziehung der Medien) gemäß dem Prinzip des Individualisierens miteinschließen. Fallbesprechungen und Aufarbeitung von Fällen sollen auch im Rahmen von Gruppenarbeiten als Vorbereitung zur Teamarbeit dienen. Bei der Beschreibung der Zustandsbilder sind jeweils spezielle Ursachen, Erscheinungsformen und entsprechende Möglichkeiten heilpädagogischer Behandlung aufzuzeigen, dabei ist der Standpunkt zu betonen, daß in erster Linie das Kind und nicht die Behinderung Beachtung verdient. Durch das Sachwissen soll auch eine emotionale sowie ethisch-sittliche Haltung des Respektes und der Toleranz gegenüber „anderen“ geübt und gefestigt werden.
 
 Anregungen zur Aus-, Fort- und Weiterbildung können für manche Schüler Entscheidungshilfe bieten und Motivation sein für eine weitere Ausbildung zum Sondererzieher.
 
@@ -846,7 +850,7 @@ Praktische Erprobung der erworbenen theoretischen und methodisch-didaktischen Ke
 
 Befähigung zur gezielten kompensatorischen Förderung bzw. zur Integration Einzelner.
 
-Übungen zur Gesprächsführung; Sensibilisierungstraining; Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams”; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
+Übungen zur Gesprächsführung; Sensibilisierungstraining; Kontakttraining; Kreativitätstraining ua. Nach Möglichkeit Einbeziehung in die Besprechungen des „Erzieherteams“; Mitwirken bei der Zusammenarbeit mit Eltern und Vertretern der Schule.
 
 Insgesamt vier Praxiswochen im Verlauf des 3. und 4. Semesters mit dem Ziel selbständiger Arbeitsplanung und Arbeitsgestaltung.
 
@@ -870,7 +874,7 @@ Um die notwendige Kooperation und Konzentration der Pflichtgegenstände Hort- un
 
 Bildungs- und Lehraufgabe:
 
-Die Schüler sollen dazu befähigt werden, das im Deutschunterricht - aufbauend auf ihre Vorbildung – erworbene Wissen und Können bewußt für die berufliche Tätigkeit des Sozialpädagogen zu nutzen.
+Die Schüler sollen dazu befähigt werden, das im Deutschunterricht – aufbauend auf ihre Vorbildung – erworbene Wissen und Können bewußt für die berufliche Tätigkeit des Sozialpädagogen zu nutzen.
 
 Die Schüler sind zur Analyse und Beurteilung sprachlicher Äußerungen im freien Gespräch, im Lesen und im Schreiben zu befähigen und auf eine gezielte Lernhilfe im Bereich der deutschen Sprache bei Kindern und Jugendlichen vorzubereiten.
 
@@ -1452,7 +1456,7 @@ Begleitungen des eigenen Gesangs.
 
 Anwendung der verschiedenen Registrierungsmöglichkeiten.
 
-Einführung in instrumentenspezifische Techniken, wie zum Beispiel „Bellow shake”.
+Einführung in instrumentenspezifische Techniken, wie zum Beispiel „Bellow shake“.
 
 Ergänzend dazu Hörproben, die die vielfältigen Einsatzmöglichkeiten des Instruments dokumentieren.
 
@@ -1730,7 +1734,7 @@ Förderung der sensiblen Wahrnehmungsfähigkeit für gruppendynamische Vorgänge
 
 Entwicklung und Förderung von Phantasie und Kreativität in Bewegung und Musik mit Materialien und Objekten. Intensivieren der Erlebnisfähigkeit. Didaktische Auswertung und Anwendung von rhythmisch-musikalischen Spielformen unter Berücksichtigung von Kombinationsmöglichkeiten mit sensomotorischem Training und freiem Gestalten.
 
-Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung”.
+Bedeutung und Geschichte der „Rhythmisch-musikalischen Erziehung“.
 
 Einführung in die praktische Arbeit mit Kindern, Jugendlichen und allenfalls Erwachsenen. Elemente der Rhythmisch-musikalischen Erziehung als Erziehungsansatz in allen Bereichen des sozialpädagogischen Berufsfeldes. Methodischer Aufbau von Übungseinheiten. Didaktische Analyse von Modellen Rhythmisch-musikalischer Erziehung in sozialpädagogischen Einrichtungen. Hinweise auf entwicklungsspezifisches Arbeiten mit Kindern und Jugendlichen und auf gruppendynamische Vorgänge. Hinführen zum eigenen Arbeiten in der Gruppe.
 
@@ -1880,7 +1884,7 @@ Es soll/en
 
 - – befähigt werden, für die Tätigkeit in sozialpädagogischen Arbeitsfeldern unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeitsgrad) zu erstellen,
 
-- – die in „Kunstbetrachtung” erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden können, um in Hinblick auf die zukünftige Arbeit mit Kindern und Jugendlichen eine entsprechende, sinnvolle Auswahl treffen zu können.
+- – die in „Kunstbetrachtung“ erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden können, um in Hinblick auf die zukünftige Arbeit mit Kindern und Jugendlichen eine entsprechende, sinnvolle Auswahl treffen zu können.
 
 Lerninhalte:
 
@@ -1938,7 +1942,7 @@ Bildnerisches Gestalten:
 
 - – Farbe in Bezug auf Thema und Aussage, als optisches Signal und Symbol,
 
-- – Bildfolgen (Comics) zur Darstellung einfacher Handlungsabläufe – das Bilderbuch, das Kinder- und Jugendbuch.
+- – Bildfolgen (Comics) zur Darstellung einfacher Handlungsabläufe – das Bilderbuch, das Kinder und Jugendbuch.
 
 Schrift und Typografie:
 
@@ -2204,7 +2208,7 @@ Es soll/en
 
 - – dazu befähigt werden, für die Arbeit in Hort und Heim unter Berücksichtigung fächerübergreifender Aspekte Aufgabenreihen (zB nach Schwierigkeiten und Materialien) zu erstellen,
 
-- – die in „Werkbetrachtung” erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
+- – die in „Werkbetrachtung“ erworbenen Kenntnisse sinnvoll genutzt und eingesetzt werden, um für die Arbeit mit Kindern und Jugendlichen eine entsprechende Auswahl treffen zu können.
 
 Lerninhalte (1. und 2. Semester):
 
@@ -2758,7 +2762,7 @@ Erfahrungsbereich kulturelle Identität, basierend auf intra- und interpersonell
 
 - – Bewußtwerdung von Vorurteilen, Stereotypen und Klischees;
 
-- – Sensibilisierung für gefühlsmäßiges Angemutetsein von „fremd” und „vertraut”;
+- – Sensibilisierung für gefühlsmäßiges Angemutetsein von „fremd“ und „vertraut“;
 
 - – Bewußtmachung von Konfliktpotentialen inhärent in interkulturellen Begegnungen;
 
@@ -2788,7 +2792,7 @@ Erfahrungsbereich Erziehungs- und Bildungsarbeit:
 
 - – Möglichkeit, das Gruppenprofil (Gruppierungen innerhalb der Gruppe) zu beobachten, zu beeinflussen bzw. zu lenken;
 
-- – Vermittlung von Alltagskultur in Erwachsenen/Kind- und Kind/Kind-Begegnung („small talk”, Kleidung, Essen, Einkaufen, Sitten und Gebräuche u. dgl.);
+- – Vermittlung von Alltagskultur in Erwachsenen/Kind- und Kind/Kind-Begegnung („small talk“, Kleidung, Essen, Einkaufen, Sitten und Gebräuche u. dgl.);
 
 - – Spezielle Probleme der Zusammenarbeit mit der Familie bzw. der Schule.
 
@@ -2798,7 +2802,7 @@ Das bevorzugte didaktische Vorgehen der unverbindlichen Übung Interkulturelle E
 
 Es geht dabei um das erzieherische Bemühen, neben der als natürlich empfundenen, selbstverständlichen (im eigentlichen Sinn des Wortes!) Alltagskultur auch andere kennenzulernen und als gleichwertig anzuerkennen. Solche Kenntnis kann den Erfahrungshorizont im Sinne von Multikulturalität erweitern helfen und so den friedlichen Umgang der Menschen untereinander fördern. Interkulturelle Orientierung in der Bildungsarbeit soll verhindern helfen, daß Menschen anderer kultureller Provenienz um jeden Preis – auch den des Verlustes der eigenen Identität – in unsere Kultur integriert werden, aber auch, daß die eigene, österreichische Kultur verwässert, verallgemeinert, angeglichen wird, weil das gleichermaßen den Verlust der eigenen Identität zur Folge hätte. Die Verteidigung der Unterschiede wie auch der Gleichheiten der jeweiligen Identität gegenüber autoritärer und/oder totalitärer Versuchung ist ein wesentliches Ziel dieser Arbeit.
 
-Daraus entwickeln sich Spannungen und Konflikte, deren Opfer zumeist die Angehörigen der „fremden” Kultur sind. Diese Thesen sollten als Grundlage des Unterrichtes dienen.
+Daraus entwickeln sich Spannungen und Konflikte, deren Opfer zumeist die Angehörigen der „fremden“ Kultur sind. Diese Thesen sollten als Grundlage des Unterrichtes dienen.
 
 Interkulturelle Orientierung der Bildungsarbeit kann nicht in der bedingungslosen Integration von Menschen anderer Kulturräume in unser Wertsystem münden. Die Verteidigung der Unterschiede und Identitäten gegenüber jeglicher totalitärer und autoritärer Versuchung ist ein wesentliches Ziel dieser pädagogischen Arbeit. Demnach soll Interkulturelle Erziehung im Hort und Heim sowie der außerschulischen Jugendarbeit bzw. sozialpädagogischen Einrichtungen auch keine schleichende Landnahme durch fremde Kulturen, sondern eine Bereicherung unseres kulturellen Lebens sein.
 
@@ -2974,7 +2978,7 @@ Diese didaktischen Grundsätze sind unter Wahrung der relevanten Punkte in den d
 
 ### Bildungs- und Lehraufgabe:
 
-Den zukünftigen Sozialpädagogen soll bewußt gemacht werden, daß die eigene Person das wesentlich „Instrument” ihres beruflichen Handelns darstellt. Sie sollen erkennen, daß Lernen nicht nur durch verstandesmäßige Einsicht (kognitive Ebene) erfolgt, sondern auch das gefühlsmäßige Erleben (emotionale Ebene) einschließt. Daher sollen die Schüler angeleitet werden, ihr Verhalten in der Gruppe selbst zu diagnostizieren sowie selbständig Verhaltensziele zu erarbeiten, die ihren Fähigkeiten und der jeweiligen Situation angemessen sind.
+Den zukünftigen Sozialpädagogen soll bewußt gemacht werden, daß die eigene Person das wesentlich „Instrument“ ihres beruflichen Handelns darstellt. Sie sollen erkennen, daß Lernen nicht nur durch verstandesmäßige Einsicht (kognitive Ebene) erfolgt, sondern auch das gefühlsmäßige Erleben (emotionale Ebene) einschließt. Daher sollen die Schüler angeleitet werden, ihr Verhalten in der Gruppe selbst zu diagnostizieren sowie selbständig Verhaltensziele zu erarbeiten, die ihren Fähigkeiten und der jeweiligen Situation angemessen sind.
 
 ### Lehrstoff:
 
@@ -3040,4 +3044,4 @@ Dies schließt auch die Eigenständigkeit und Verantwortlichkeit des Arbeitens, 
 
 ### Bildungs- und Lehraufgabe, Lehrstoff, Didaktische Grundsätze:
 
-Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes „Musikerziehung” oder des Lernhilfebereiches im jeweiligen Semester durchgenommenen Lehrstoffs für die Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts in dem betreffenden Pflichtgegenstand verwendet werden, soll jedoch die Vorbildung der Kollegschüler berücksichtigen.
+Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes „Musikerziehung“ oder des Lernhilfebereiches im jeweiligen Semester durchgenommenen Lehrstoffs für die Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts in dem betreffenden Pflichtgegenstand verwendet werden, soll jedoch die Vorbildung der Kollegschüler berücksichtigen.
