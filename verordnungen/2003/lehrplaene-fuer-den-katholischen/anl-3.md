@@ -1,6 +1,6 @@
 ### Anlage 3
 
-## Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden höheren Schulen (ausgenommen den Lehrplan für Kollegs)
+## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN SONDERFORMEN DER BERUFSBILDENDEN HÖHEREN SCHULEN (AUSGENOMMEN KOLLEGS UND SONDERFORMEN DER BILDUNGSANSTALTEN)
 
 ### 1. Bildungs- und Lehraufgabe
 

@@ -1,6 +1,6 @@
 ### Anlage 2
 
-## Lehrplan für den Katholischen Religionsunterricht an BERUFSBILDENDEN HÖHEREN SCHULEN (ausgenommen den Lehrplan für Sonderformen)
+## LEHRPLAN FÜR DEN KATHOLISCHEN RELIGIONSUNTERRICHT AN BERUFSBILDENDEN HÖHEREN SCHULEN (AUSGENOMMEN BILDUNGSANSTALTEN UND SONDERFORMEN)
 
 ## Präambel
 
