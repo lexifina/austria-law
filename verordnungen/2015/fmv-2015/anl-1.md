@@ -64,27 +64,7 @@ UID-Nummer:
 
 Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
 
-### 3 Serviceprovider/Fund Administrator
-
-Im Falle, dass die Meldung der EU-Quellensteuer Daten über einen Serviceprovider/Fund Administrator erfolgt:
-
-Name (Firma):
-
-Adresse (PLZ, Ort, Straße, Land):
-
-Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
-
-### 3.1 Ansprechpartner beim Serviceprovider/Fund Administrator
-
-Titel, Vor-/Nachname:
-
-Abteilung:
-
-Telefon:
-
-E-Mail:
-
-### 4 Steuerlicher Vertreter
+### 3 Steuerlicher Vertreter
 
 Name (Firma):
 
@@ -98,7 +78,7 @@ UID-Nummer:
 
 Firmenbuch-Nummer (oder vergleichbare ausländische Registernummer):
 
-### 4.1 Ansprechpartner steuerlicher Vertreter
+### 3.1 Ansprechpartner steuerlicher Vertreter
 
 Titel, Vor-/Nachname:
 
@@ -106,6 +86,6 @@ Telefon:
 
 E-Mail:
 
-### 4.2 E-Mail-Adresse des steuerlichen Vertreters zur Veröffentlichung im Falle von Rückfragen durch Anteilsinhaber
+### 3.2 E-Mail-Adresse des steuerlichen Vertreters zur Veröffentlichung im Falle von Rückfragen durch Anteilsinhaber
 
 E-Mail:

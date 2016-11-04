@@ -26,7 +26,7 @@ Bei weniger als 4 gemeldeten Nachkommastellen werden die nicht gemeldeten Nachko
 
 Die Steuerdatenmeldung an die Meldestelle erfolgt via FTP im definierten Fileformat. In einem Meldefile können mehrere Steuerdatenmeldungen enthalten sein.
 
-Eine Steuerdatenmeldung mit dem Status ‚NEW‘ oder ‚UPDATE‘ an die Meldestelle muss immer die gesamten Meldedaten je Stichtag und ISIN umfassen.
+Die Steuerdatenmeldung mit dem Status ‚NEW‘ oder ‚UPDATE‘ an die Meldestelle hat bis spätestens 15 Uhr zu erfolgen und muss immer die gesamten Meldedaten je Stichtag und ISIN umfassen; die korrespondierende Meldung mit dem Status,CONFIRMD‘ hat bis 15:25 Uhr zu erfolgen.
 
 Die Steuerdatenmeldung wird bei der Meldestelle dahingehend geprüft, ob alle erforderlichen Felder gemäß dieser Verordnung befüllt sind, und verarbeitet. Treten bei der Prüfung Fehler auf, schickt die Meldestelle eine Fehlermeldung (Status ‚ERROR‘) an den Steuerlichen Vertreter zurück und die Steuerdatenmeldung muss zur Gänze neu übermittelt werden.
 
@@ -88,7 +88,7 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 10 | Meldezeitraum Ende | X(10) YYYYMMDD oder YYYY.MM.DD | Pflichtfeld, wenn Zwischenausschüttung |
 
-| 11 | Anzahl Anteile | Numerisch, 4 Nachkommastellen | Pflichtfeld |
+| 11 | Anzahl Anteile zum Ende des Meldezeitraums | Numerisch, 4 Nachkommastellen | Pflichtfeld |
 
 | 12 | Meldedatum | X(10) YYYYMMDD oder YYYY.MM.DD | Optional (nur von Meldestelle) |
 
@@ -103,6 +103,10 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 | 17 | Name der Anteilsgattung des Fonds | X(45) | Optional |
 
 | 18 | Fonds unterliegt der KESt auf Zinsen gem. § 98 EStG 1988 | X(4) JA / NEIN | Pflichtfeld |
+
+| 19 | Quellensteuer wurde ausschließlich als Aufwand abgezogen – eine Anrechnung ist nicht zulässig. | X(4) Ja / Nein | Pflichtfeld |
+
+| 20 | Anzahl Anteile zum Zuflusszeitpunkt (§ 186 Abs. 2 Z 1 lit. b InvFG 2011 od. § 40 Abs. 1 Z 2 ImmoInvFG); es ist zulässig die Anzahl der Anteile zu einem Zeitpunkt, der bis zu drei Wochen vor dem Zuflusszeitpunkt liegt, anzugeben. | Numerisch, 4 Nachkommastellen | Pflichtfeld, wenn Feld „Quellensteuer wurde ausschließlich als Aufwand abgezogen „nein“ |
 
 **) Formatbeschreibung:
 
