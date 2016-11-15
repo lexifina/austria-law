@@ -2,9 +2,9 @@
 
 ### zu § 40 BMSVG
 
-### Formblatt A – Bilanz der Betriebliche Vorsorgekasse
+Formblatt A – Bilanz der Betrieblichen Vorsorgekasse
 
-### AKTIVA
+AKTIVA
 
 - A. Anlagevermögen 1)
 
@@ -30,7 +30,9 @@
 
 - C. Rechnungsabgrenzungsposten
 
-- D. Aktiva der Veranlagungsgemeinschaft
+- D. Aktive latente Steuern
+
+- E. Aktiva der Veranlagungsgemeinschaft
 
   - I. Guthaben auf Euro lautend
 
@@ -62,7 +64,7 @@
 
   - XV. Sonstige Aktiva
 
-### PASSIVA
+PASSIVA
 
 - A. Eigenkapital
 
@@ -78,15 +80,13 @@
 
   - VI. Bilanzgewinn/Bilanzverlust
 
-- B. Unversteuerte Rücklagen 1)
+- B. Rückstellungen
 
-- C. Rückstellungen
+- C. Verbindlichkeiten 1)
 
-- D. Verbindlichkeiten 1)
+- D. Rechnungsabgrenzungsposten
 
-- E. Rechnungsabgrenzungsposten
-
-- F. Passiva der Veranlagungsgemeinschaften
+- E. Passiva der Veranlagungsgemeinschaften
 
   - I. Abfertigungsanwartschaft
 
@@ -96,7 +96,7 @@
 
   - IV. Sonstige Passiva
 
-### Formblatt B – Gewinn- und Verlustrechnung der Betriebliche Vorsorgekasse
+Formblatt B – Gewinn- und Verlustrechnung der Betrieblichen Vorsorgekasse
 
 - A. Ergebnis der Veranlagungsgemeinschaft
 
@@ -154,52 +154,48 @@
 
     - c) Zinsen und ähnliche Aufwendungen
 
-  - 5. Sonstige Erträge und Aufwendungen
+  - 5. Sonstige betriebliche Erträge und Aufwendungen
 
-    - a) Erträge
+    - a) betriebliche Erträge
 
-    - b) Aufwendungen
+    - b) betriebliche Aufwendungen
 
-  - 6. Ergebnis der gewöhnlichen Geschäftstätigkeit
+  - 6. Ergebnis vor Steuern
 
-  - 7. Außerordentliches Ergebnis
+  - 7. Steuern vom Einkommen und vom Ertrag
 
-    - a) außerordentliche Erträge
+  - 8. Ergebnis nach Steuern
 
-    - b) außerordentliche Aufwendungen
+  - 9. Sonstige Steuern, soweit nicht unter den Posten 1 bis 7 enthalten
 
-  - 8. Steuern vom Einkommen und vom Ertrag
+  - 10. Jahresüberschuss/Jahresfehlbetrag
 
-  - 9. Jahresüberschuss/Jahresfehlbetrag
-
-  - 10. Veränderung von Rücklagen
+  - 11. Veränderung von Rücklagen
 
     - a) Zuweisungen
 
-      - aa) zu unversteuerten Rücklagen
+      - aa) zu Gewinnrücklagen
 
-      - bb) zu Gewinnrücklagen
+      - bb) zur Kapitalgarantierücklage
 
-      - cc) zur Kapitalgarantierücklage
-
-      - dd) zur Zinsgarantierücklage
+      - cc) zur Zinsgarantierücklage
 
     - b) Auflösungen
 
-      - aa) unversteuerter Rücklagen
+      - aa) von Kapitalrücklagen
 
-      - bb) von Kapitalrücklagen
+      - bb) von Gewinnrücklagen
 
-      - cc) von Gewinnrücklagen
+      - cc) der Kapitalgarantierücklage
 
-      - dd) der Kapitalgarantierücklage
+      - dd) der Zinsgarantierücklage
 
-      - ee) der Zinsgarantierücklage
+  - 12. Jahresgewinn/-verlust
 
-  - 11. Gewinn-/Verlustvortrag
+  - 13. Gewinn-/Verlustvortrag
 
-  - 12. Bilanzgewinn/-verlust
+  - 14. Bilanzgewinn/-verlust“
 
 ____________________
 
-1) Die mit Fußnote “1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im UGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
+1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im UGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
