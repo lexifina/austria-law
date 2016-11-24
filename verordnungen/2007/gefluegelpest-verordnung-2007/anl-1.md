@@ -16,24 +16,38 @@ Als Gebiete mit erhöhtem Risiko auf Grund ihrer Lage an Gewässern gelten die f
 
 Vorarlberg:
 
-- 1. Bregenz
+- 1. Altach
 
-- 2. Fußach
+- 2. Bregenz
 
-- 3. Gaißau
+- 3. Feldkirch
 
-- 4. Hard
+- 4. Fußach
 
-- 5. Höchst
+- 5. Gaißau
 
-- 6. Hörbranz
+- 6. Hard
 
-- 7. Kennelbach
+- 7. Höchst
 
-- 8. Lauterach
+- 8. Hohenems
 
-- 9. Lochau
+- 9. Hörbranz
 
-- 10. Lustenau
+- 10. Kennelbach
 
-- 11. Wolfurt
+- 11. Koblach
+
+- 12. Lauterach
+
+- 13. Lochau
+
+- 14. Lustenau
+
+- 15. Mäder
+
+- 16. Meiningen
+
+- 17. Rankweil
+
+- 18. Wolfurt
