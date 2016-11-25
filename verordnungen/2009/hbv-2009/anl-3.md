@@ -2,7 +2,7 @@
 
 ### Liste der zugelassenen Prüfstellen für Aufzüge für die Erhöhung der Sicherheit von bestehenden Aufzügen
 
-(Stand: 01 Dezember 2011)
+(Stand: 11 November 2016)
 
 TÜV AUSTRIA SERVICES GMBH – Geschäftsbereich Aufzugstechnik
 
@@ -23,3 +23,11 @@ Telefon: (05356) 73085, Telefax: (05356) 7308520, e-mail: office.kitz@pota.at
 Zweigstelle Linz: 4020 Linz, Bockgasse 27
 
 Telefon: (0732) 653512, Telefax: (0732) 604712, e-mail: buero@jurycz.at
+
+control-A Aufzugsprüfung GmbH
+
+Kenn-Nr.:2643
+
+1090 Wien, Alserstraße 30/1/7
+
+Telefon: (01) 614 21 99, e-mail: office@control-a.at
