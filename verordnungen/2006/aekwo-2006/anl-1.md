@@ -18,6 +18,6 @@
 
 | Vor- und Familienname des (der) Unterstützungswilligen |
 
-| Wohnort | Geburtsdatum (Tag, Monat, Jahr) |
+| Anschrift des Berufssitzes oder des Dienstortes oder bei Wohnsitzärzten (Wohnsitzärztinnen) des Wohnsitzes | Geburtsdatum (Tag, Monat, Jahr) |
 
 | Eigenhändige Unterschrift |
