@@ -28,109 +28,57 @@ Als Gebiete mit erhöhtem Risiko auf Grund ihrer Lage an Gewässern gelten folge
 
 ## D. Oberösterreich
 
-Der Bezirk Braunau am Inn
+Die Bezirke:
+
+- 1. Braunau am Inn
+
+- 2. Gmunden
+
+- 3. Kirchdorf an der Krems
+
+- 4. Vöcklabruck
 
 sowie die Gemeinden:
 
-- 1. Altmünster
+- 1. Antiesenhofen
 
-- 2. Antiesenhofen
+- 2. Brunnenthal
 
-- 3. Attersee am Attersee
+- 3. Engelhartszell
 
-- 4. Bad Goisern am Hallstättersee
+- 4. Esternberg
 
-- 5. Bad Ischl
+- 5. Freinberg
 
-- 6. Berg im Attergau
+- 6. Geinberg
 
-- 7. Brunnenthal
+- 7. Kirchdorf am Inn
 
-- 8. Ebensee
+- 8. Mörschwang
 
-- 9. Engelhartszell
+- 9. Mühlheim am Inn
 
-- 10. Esternberg
+- 10. Obernberg am Inn
 
-- 11. Freinberg
+- 11. Rainbach im Innkreis
 
-- 12. Geinberg
+- 12. Reichersberg
 
-- 13. Gmunden
+- 13. Schardenberg
 
-- 14. Gosau
+- 14. Schärding
 
-- 15. Grünau im Almtal
+- 15. St. Florian am Inn
 
-- 16. Hallstatt
+- 16. St. Georgen bei Obernberg
 
-- 17. Innerschwand am Mondsee
+- 17. St. Marienkirchen bei Schärding
 
-- 18. Kirchdorf am Inn
+- 18. Suben
 
-- 19. Lenzing
+- 19. Vichtenstein
 
-- 20. Mondsee
-
-- 21. Mörschwang
-
-- 22. Mühlheim am Inn
-
-- 23. Nußdorf am Attersee
-
-- 24. Oberhofen am Irrsee
-
-- 25. Obernberg am Inn
-
-- 26. Obertraun
-
-- 27. Oberwang
-
-- 28. Rainbach im Innkreis
-
-- 29. Reichersberg
-
-- 30. Schardenberg
-
-- 31. Schärding
-
-- 32. Schörfling am Attersee
-
-- 33. Seewalchen am Attersee
-
-- 34. St. Florian am Inn
-
-- 35. St. Georgen bei Obernberg
-
-- 36. St. Georgen im Attergau
-
-- 37. St. Lorenz
-
-- 38. St. Marienkirchen bei Schärding
-
-- 39. St. Wolfgang im Salzkammergut
-
-- 40. Steinbach am Attersee
-
-- 41. Straß im Attergau
-
-- 42. Suben
-
-- 43. Tiefgraben
-
-- 44. Traunkirchen
-
-- 45. Unterach am Attersee
-
-- 46. Vichtenstein
-
-- 47. Weissenkirchen im Attergau
-
-- 48. Wernstein am Inn
-
-- 49. Weyregg am Attersee
-
-- 50. Zell am Moos
+- 20. Wernstein am Inn
 
 ## E. Salzburg
 
