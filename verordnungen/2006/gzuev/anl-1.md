@@ -66,7 +66,7 @@
 
 | FW31000067 | Grunddorf | Kamp | 575713 | 504097 | x |
 
-| FW31000137 | Mannswörth | Schwe-chat | 637773 | 476509 | x |
+| FW31000137 | Mannswörth | Schwechat | 637773 | 476509 | x |
 
 | FW31000177 | Fischamend | Fischa | 643825 | 474141 | x |
 
@@ -88,7 +88,7 @@
 
 | FW31100127 | oh. Neusiedl/Zaya | Zaya | 654744 | 528426 | x |
 
-| FW31100167 | Wulzeshofen/ oh. Pulkau-mündung* | Thaya | 621256 | 541560 | x |
+| FW31100167 | Wulzeshofen/ oh. Pulkaumündung* | Thaya | 621256 | 541560 | x |
 
 | FW31100187 | Pernhofen oh. Jungbunzlauer* | Pulkau | 616054 | 539588 | x |
 
@@ -98,7 +98,7 @@
 
 | FW40505037 | Antiesenhofen | Antiesen | 405499 | 494372 | x |
 
-| FW40607017 | Jochenstein * | Donau | 427305 | 513577 | x |
+| FW40607017 | Jochenstein * ** | Donau | 427305 | 513577 | x |
 
 | FW40619016 | Pfaffing | Aschach | 448788 | 495549 | x |
 
@@ -130,7 +130,7 @@
 
 | FW55010057 | Kendlbruck | Mur | 441507 | 352368 | x |
 
-| FW60800376 | Gesäuseein-gang | Enns | 486078 | 409827 | x |
+| FW60800376 | Gesäuseeingang | Enns | 486078 | 409827 | x |
 
 | FW61300327 | Fürstenfeld | Feistritz | 610848 | 352711 | x |
 
