@@ -42,29 +42,27 @@ Die in den nachstehenden Tabellen angegebenen JD-UQN beziehen sich auf die unfil
 
 | 17 | Fluorid | 7681-49-4 | 1000 |
 
-| 18 | Heptachlor | 76-44-8 | 0,004 |
+| 18 | Isopropylbenzol | 98-82-8 | 22 |
 
-| 19 | Isopropylbenzol | 98-82-8 | 22 |
+| 19 | LAS (Lineare Alkylbenzolsulfonate) | - | 270 | 9) |
 
-| 20 | LAS (Lineare Alkylbenzolsulfonate) | - | 270 | 9) |
+| 20 | Mevinphos | 7786-34-7 | 0,01 | 5) |
 
-| 21 | Mevinphos | 7786-34-7 | 0,01 | 5) |
+| 21 | Nitrit | - | 0-3 mg Cl-/l: 10/20 3-7,5 mg Cl-/l: 50/100 7,5-15mg Cl-/l: 90/180 15-30 mg Cl-/l: 120/240 30 mg Cl-/l: 150/300 | 10) |
 
-| 22 | Nitrit | - | 0-3 mg Cl-/l: 10/20 3-7,5 mg Cl-/l: 50/100 7,5-15mg Cl-/l: 90/180 15-30 mg Cl-/l: 120/240 30 mg Cl-/l: 150/300 | 10) |
+| 22 | Nitrilotriessigsäure | 139-13-9 | 50 | 11) |
 
-| 23 | Nitrilotriessigsäure | 139-13-9 | 50 | 11) |
+| 23 | Omethoat | 1113-02-6 | 0,01 |
 
-| 24 | Omethoat | 1113-02-6 | 0,01 |
+| 24 | Pentachlornitrobenzol | 82-68-8 | 0,4 |
 
-| 25 | Pentachlornitrobenzol | 82-68-8 | 0,4 |
+| 25 | Phosalon | 2310-17-0 | 0,1 |
 
-| 26 | Phosalon | 2310-17-0 | 0,1 |
+| 26 | Sebuthylazin | - | 0,01 |
 
-| 27 | Sebuthylazin | - | 0,01 |
+| 27 | Trichlorfon | 52-68-6 | 0,01 |
 
-| 28 | Trichlorfon | 52-68-6 | 0,01 |
-
-| 29 | Xylole | 1330-20-7 | 10 | 12) |
+| 28 | Xylole | 1330-20-7 | 10 | 12) |
 
 - 1) CAS: Chemical Abstracts Service
 

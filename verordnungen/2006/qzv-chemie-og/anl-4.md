@@ -25,3 +25,11 @@ Bei den Parametern der Anlage A, Tabelle A.2, Nummer 2, Anlage B, Tabelle B.1, N
 ## Vergleich mit der ZHK-UQN
 
 Beim Parameter der Anlage A, Tabelle A.2, Nummer 2, ist der Wert der ZHK-UQN von einem physikalisch-chemischen Hilfsparameter abhängig. Die ZHK-UQN ist dann überschritten, wenn der 90-Perzentil-Wert der in einem Kalenderjahr ermittelten Konzentrationsquotienten größer ist als eins. Die Konzentrationsquotienten ergeben sich aus dem Verhältnis der gemessenen Konzentration des Parameters und dem maßgeblichen Wert der ZHK-UQN bei der gleichzeitig gemessenen Konzentration des physikalisch-chemischen Hilfsparameters gemäß Anlage A (Wasserhärte). Bei der Berechnung der Konzentrationsquotienten sind die Konventionen gemäß Abschnitt I anzuwenden.
+
+## Abschnitt IV
+
+## Vergleich mit der UQN-Biota
+
+Wird die Einhaltung der Umweltqualitätsnorm an Hand von Messungen der Konzentration eines Parameters in einzelnen Individuen beurteilt, ist die UQN-Biota dann überschritten, wenn der entlogarithmierte Wert des arithmetischen Mittelwerts der logarithmierten Konzentration in den einzelnen Individuen größer als die UQN-Biota ist.
+
+Wird die Einhaltung der Umweltqualitätsnorm an Hand von Messungen der Konzentration eines Parameters in einer repräsentativen Sammelprobe (Poolprobe) beurteilt, ist die UQN-Biota dann überschritten, wenn die Konzentration in der Sammelprobe größer als die UQN-Biota ist.Die Vorgaben von Abschnitt I und II gelten sinngemäß.
