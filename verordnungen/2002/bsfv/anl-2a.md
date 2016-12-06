@@ -1,6 +1,6 @@
-### Anlage 2
+### Anlage 2 A
 
-### Tabelle der Kanäle, Sendefrequenzen und Verkehrskreise für den Binnenschifffahrtsfunk
+## Tabelle der Kanäle, Sendefrequenzen und Verkehrskreise für den Binnenschifffahrtsfunk
 
 | Kanal | Fußnoten | Sendefrequenzen (MHz) | Schiff- Schiff | Schiff- Hafen | Nautische Information |
 
@@ -66,6 +66,6 @@
 
 - b) Dieser Kanal darf nur für den Verkehrskreis „Funkverkehr an Bord“ verwendet werden.
 
-- c) Dieser Kanal ist ausschließlich für ein automatisches Schiffsidentifizierungs- und -überwachungssystem (AIS) vorgesehen.
+- c) Dieser Kanal ist ausschließlich für ein automatisches Schiffsidentifizierungs- und –überwachungssystem (AIS) vorgesehen.
 
 - d) Dieser Kanal darf auch für Nachrichtenverbindungen privater Art verwendet werden.

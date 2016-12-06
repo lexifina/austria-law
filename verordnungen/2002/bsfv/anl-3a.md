@@ -1,6 +1,6 @@
-### Anlage 3
+### Anlage 3 A
 
-### Betriebliche und technische Bestimmungen
+## Betriebliche und technische Bestimmungen für den Binnenschifffahrtsfunk
 
 ### 1. Allgemeines
 
@@ -24,7 +24,7 @@ Zum Einschalten des Sendebetriebs muss eine gefederte, nichtsperrende Sprechtast
 
 - a) Die Antennen müssen in der Horizontalebene ein Rundstrahldiagramm aufweisen.
 
-- b) Antennen mit einem Gewinn 1,5 und -3 dB, bezogen auf einen λ/2-Dipol, sind nicht zugelassen.
+- b) Antennen mit einem Gewinn 1,5 und –3 dB, bezogen auf einen λ/2-Dipol, sind nicht zugelassen.
 
 - c) Die Antennen müssen frei stehen, dh. sie sollten in einer Entfernung von wenigstens 4 m von allen größeren Metallkörpern, die sie an Höhe überragen, errichtet werden. Der höchste Punkt der Antennen sollte nicht mehr als 12 m über der Einsenkungsmarke liegen.
 

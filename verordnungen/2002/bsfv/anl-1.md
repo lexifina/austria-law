@@ -2,12 +2,48 @@
 
 ### Angaben:
 
-Vor- und Zuname (Titel) des Antragstellers oder Firmenwortlaut Anschrift Postleitzahl Ort Land Geburtsdatum Staatsbürgerschaft Telefonnummer(n)
+Vor- und Zuname (Titel) des Antragstellers oder Firmenwortlaut
 
-Bewilligungsdauer (ganzjährig oder periodisch von/bis) Schiffsname Amtliches Kennzeichen Art und Type des Schiffes Einsatzgebiet: Wasserstraßen Teilnahme am AIS Internationale Gebührenabrechnungsstelle (AAIC)
+Anschrift
 
-Anzahl und Art der Funkanlagen der Hersteller die Type Frequenzbereiche
+Postleitzahl
+
+Ort
+
+Land
+
+Geburtsdatum
+
+Staatsbürgerschaft
+
+Telefonnummer(n)
+
+Bewilligungsdauer (ganzjährig oder periodisch von/bis)
+
+Schiffsname
+
+Amtliches Kennzeichen
+
+Art und Type des Schiffes
+
+Einsatzgebiet: Wasserstraßen/Bodensee
+
+Anzahl und Art der Funkanlagen
+
+der Hersteller
+
+die Type
+
+Frequenzbereiche
 
 ### Beizulegende Dokumente:
 
-- Einverständniserklärung zur Teilnahme am AIS - Konformitätserklärungen für die Funkanlagen - Bei Zulassung zur Seeschifffahrt durch die oberste Schifffahrtsbehörde: Zulassungsbescheid und Funksicherheitszeugnis (Ship Safety Radio Certificate, Record of Equipment for the Ship Safety Radio Certificate) oder Ausrüstungs-Sicherheitszeugnis (Safety Equipment Certificate) oder bei Zulassung zur Seeschifffahrt durch den Landeshauptmann: Kopie des Zulassungsbescheides oder bei Schiffszulassung auf Wasserstraßen: Kopie der „Internationalen Zulassungsurkunde für Sportfahrzeuge“ oder bei keiner Zulassung: Eigentumsnachweis (zB Kopie des Kaufvertrages)
+– Konformitätserklärungen für die Funkanlagen
+
+– bei Zulassung zur Seeschifffahrt: Kopie des Zulassungsbescheides
+
+bei Zulassung zur Binnenschifffahrt, ausgenommen Bodensee: Kopie der „Internationalen Zulassungsurkunde für Sportfahrzeuge“ oder des Gemeinschaftszeugnisses
+
+bei Zulassung für den Bodensee: Kopie der Zulassungsurkunde
+
+bei keiner Zulassung: Eigentumsnachweis (zB Kopie des Kaufvertrages)
