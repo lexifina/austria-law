@@ -82,63 +82,11 @@ sowie die Gemeinden:
 
 ## E. Salzburg
 
-Die Gemeinden:
+Die Bezirke:
 
-- 1. Anthering
+- 1. Salzburg Stadt
 
-- 2. Bergheim
-
-- 3. Berndorf bei Salzburg
-
-- 4. Bürmoos
-
-- 5. Dorfbeuern
-
-- 6. Elixhausen
-
-- 7. Eugendorf
-
-- 8. Faistenau
-
-- 9. Fuschl am See
-
-- 10. Göming
-
-- 11. Henndorf am Wallersee
-
-- 12. Hintersee
-
-- 13. Hof bei Salzburg
-
-- 14. Köstendorf
-
-- 15. Lamprechtshausen
-
-- 16. Mattsee
-
-- 17. Neumarkt am Wallersee
-
-- 18. Nußdorf am Haunsberg
-
-- 19. Oberndorf bei Salzburg
-
-- 20. Obertrum am See
-
-- 21. Schleedorf
-
-- 22. Seeham
-
-- 23. Seekirchen am Wallersee
-
-- 24. St. Georgen bei Salzburg
-
-- 25. St. Gilgen
-
-- 26. Straßwalchen
-
-- 27. Strobl
-
-- 28. Thalgau
+- 2. Salzburg-Umgebung
 
 ## F. Steiermark
 
