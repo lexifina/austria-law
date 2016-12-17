@@ -1,5 +1,5 @@
 ### Anlage 3
 
-### (Anm.: Fußnote zum Frequenzbereichszuweisungsplan
+### (Anm.: Fußnoten zum Frequenzbereichszuweisungsplan
 
 Anlage 3 ist als PDF dokumentiert.)
