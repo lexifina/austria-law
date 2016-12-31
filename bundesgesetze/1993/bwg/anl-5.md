@@ -54,7 +54,7 @@ darunter:
 
 Grundstücke und Bauten, die vom Kreditinstitut im Rahmen seiner eigenen Tätigkeit genutzt werden
 
-- 11. Eigene Aktien oder Anteile sowie Anteile an einer herrschenden oder an mit Mehrheit beteiligten Gesellschaft
+- 11. Anteile an einer herrschenden oder an einer mit Mehrheit beteiligten Gesellschaft
 
 darunter:
 
@@ -65,6 +65,8 @@ Nennwert
 - 13. Gezeichnetes Kapital, das eingefordert, aber noch nicht eingezahlt ist
 
 - 14. Rechnungsabgrenzungsposten
+
+- 15. Aktive latente Steuern
 
 ---------------------------------------------------------------------
 
@@ -128,7 +130,11 @@ darunter:
 
 - 8. Zusätzliches Kernkapital gemäß Teil 2 Titel I Kapitel 3 der Verordnung (EU) Nr. 575/2013
 
-- 8a. Pflichtwandelschuldverschreibungen gemäß § 26 BWG
+darunter:
+
+Pflichtwandelschuldverschreibungen gemäß § 26a BWG
+
+(Anm.: Z 8a aufgehoben durch Art. 4 Z 63, BGBl. I Nr. 118/2016)
 
 - 8b. Instrumente ohne Stimmrecht gemäß § 26a BWG
 
@@ -152,21 +158,7 @@ darunter:
 
 - 13. Bilanzgewinn/Bilanzverlust
 
-- 14. unversteuerte Rücklagen
-
-  - a) Bewertungsreserve auf Grund von Sonderabschreibungen
-
-  - b) sonstige unversteuerte Rücklagen
-
-darunter:
-
-    - aa) Investitionsrücklage gemäß § 9 EStG 1988
-
-    - bb) Investitionsfreibetrag gemäß § 10 EStG 1988
-
-    - cc) Mietzinsrücklage gemäß § 11 EStG 1988
-
-    - dd) Übertragungsrücklage gemäß § 12 EStG 1988
+(Anm.: Z 14 aufgehoben durch Art. 4 Z 64, BGBl. I Nr. 118/2016)
 
 ---------------------------------------------------------------------
 
@@ -198,4 +190,4 @@ Verbindlichkeiten aus Pensionsgeschäften
 
 - 6. Auslandspassiva
 
-- 7. (Anm.: aufgehoben durch BGBl. I Nr. 184/2013)
+(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 184/2013)
