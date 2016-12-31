@@ -79,3 +79,5 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
   - a) es in Wirklichkeit keinen Preis oder sonstigen Vorteil gibt, oder
 
   - b) die Möglichkeit des Verbrauchers, Handlungen zur Inanspruchnahme des Preises oder eines sonstigen Vorteils vorzunehmen, von der Zahlung eines Betrags oder der Übernahme von Kosten durch den Verbraucher abhängig gemacht wird.
+
+- 32. Das Verlangen eines Betreibers einer Buchungsplattform gegenüber einem Beherbergungsunternehmen, dass dieses auf anderen Vertriebswegen inklusive seiner eigenen Website keinen günstigeren Preis oder keine anderen günstigeren Bedingungen als auf der Buchungsplattform anbieten darf.
