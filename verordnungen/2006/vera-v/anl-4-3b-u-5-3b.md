@@ -1,9 +1,11 @@
 ### Anlage D3b und E3b
 
-## Risikoausweis Auslandstöchter
+### zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)
+
+## Risikoausweis Auslandstochterbanken
 
 ## Zinsrisiko
 
-## gemäß § 13 Abs. 1 Z 2 und Abs. 2 VERA-V
+## gemäß § 13 Abs. 1 und 2 VERA-V
 
 (Anm.: Anlage D3b und E3b als PDF dokumentiert)
