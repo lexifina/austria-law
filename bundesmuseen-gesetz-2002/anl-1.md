@@ -34,8 +34,6 @@
 
 | 01657 | Leopoldstadt | 5805 | Zur Gänze |
 
-| 01004 | Innere Stadt | 464 | Teile |
-
 | MAK Österreichisches | 01004 | Innere Stadt | 1268 | Zur Gänze |
 
 | Museum für angewandte | Flakturm Arenberg | 3404 | Superädifikat |
