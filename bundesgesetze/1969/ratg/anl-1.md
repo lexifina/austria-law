@@ -4,71 +4,71 @@
 
 I. In allen Verfahren für folgende Schriftsätze:
 
-- a) bloße Anzeigen, Urkundenvorlagen und Mitteilungen an das Gericht;
+  - a) bloße Anzeigen, Urkundenvorlagen und Mitteilungen an das Gericht;
 
-- b) Ansuchen bei Gericht und bei anderen Behörden um Erteilung von Auskünften, Bestätigungen, Zeugnissen, Abschriften oder Ausfertigungen, um Akteneinsicht oder um Rückstellung von Beilagen;
+  - b) Ansuchen bei Gericht und bei anderen Behörden um Erteilung von Auskünften, Bestätigungen, Zeugnissen, Abschriften oder Ausfertigungen, um Akteneinsicht oder um Rückstellung von Beilagen;
 
-- c) Ansuchen und Erklärungen, die Fristen, Tagsatzungen, Zustellungen und ähnliche Vorgänge des Verfahrens betreffen;
+  - c) Ansuchen und Erklärungen, die Fristen, Tagsatzungen, Zustellungen und ähnliche Vorgänge des Verfahrens betreffen;
 
-- d) Anträge auf Kostenbestimmung;
+  - d) Anträge auf Kostenbestimmung;
 
-- e) Widerruf oder Kündigung von Vollmachten;
+  - e) Widerruf oder Kündigung von Vollmachten;
 
-- f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
+  - f) Zurücknahme von Anträgen oder Rechtsmitteln, Verzichtserklärungen;
 
-- g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EIRAG;
+  - g) Nachweis des Einvernehmens und Mitteilung dessen Widerrufs nach § 5 Abs. 2 EIRAG;
 
 II. im Zivilprozeß:
 
-- a) Anträge auf Bestellung eines Kurators für den Prozeßgegner;
+  - a) Anträge auf Bestellung eines Kurators für den Prozeßgegner;
 
-- b) Beitrittserklärungen des Nebenintervenienten;
+  - b) Beitrittserklärungen des Nebenintervenienten;
 
-- c) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+  - c) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
 
-- d) Zurücknahme von Klagen;
+  - d) Zurücknahme von Klagen;
 
-- e) Einsprüche gegen den Zahlungsbefehl, die sich bloß auf die Erhebung des Einspruchs beschränken;
+  - e) Einsprüche gegen den Zahlungsbefehl, die sich bloß auf die Erhebung des Einspruchs beschränken;
 
-- f) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens, Anträge auf Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung nach § 398 Abs. 2 der Zivilprozeßordnung;
+  - f) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens, Anträge auf Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung nach § 398 Abs. 2 der Zivilprozeßordnung;
 
-- g) Anträge auf Berichtigung von Urteilen oder Beschlüssen;
+  - g) Anträge auf Berichtigung von Urteilen oder Beschlüssen;
 
-- h) schriftliche Berufungsanmeldungen;
+  - h) schriftliche Berufungsanmeldungen;
 
-- i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
+  - i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
 
 IIa. im außerstreitigen Verfahren:
 
-- a) Anträge auf Bestellung eines Kurators;
+  - a) Anträge auf Bestellung eines Kurators;
 
-- b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+  - b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
 
-- c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
+  - c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
 
-- d) Anträge auf Berichtigung von Beschlüssen;
+  - d) Anträge auf Berichtigung von Beschlüssen;
 
 III. im Exekutionsverfahren:
 
-- a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
+  - a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
 
-- b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
+  - b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
 
-- c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
+  - c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
 
-- d) Angabe des Entschädigungsbetrags nach § 211 EO;
+  - d) Angabe des Entschädigungsbetrags nach § 211 EO;
 
-- e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
+  - e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
 
-- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
+  - f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
 
-- g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
+  - g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
 
-- h) Forderungsanmeldungen;
+  - h) Forderungsanmeldungen;
 
 IV. im Insolvenzverfahren:
 
-Anträge auf Eröffnung eines Insolvenzverfahrens und Forderungsanmeldungen, sofern sie nicht unter Tarifpost 3 fallen:
+Anträge auf Eröffnung eines Insolvenzverfahrens, sofern sie nicht unter Tarifpost 3 fallen:
 
 bei einer Bemessungsgrundlage
 
@@ -102,7 +102,7 @@ für je angefangene weitere 1 450 Euro um 2,70 Euro (Anm. 1) mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um 2,70 Euro (Anm. 1)mehr
+um 2,70 Euro (Anm. 1) mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -116,7 +116,7 @@ um 2,70 Euro (Anm. 1)mehr
 
 über 363 360 Euro 0,05 vT,
 
-jedoch nie mehr als 208,20 Euro. (Anm. 13).
+jedoch nie mehr als 208,20 Euro. (Anm. 13)
 
 Anmerkung zu Tarifpost 1:
 
@@ -124,57 +124,33 @@ In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderunge
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 3,10 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
+Anm. 1: 3,50 Euro
 
-Anm. 2: ab 1.1.2008: 4,30 Euro
+Anm. 2: 4,90 Euro
 
-ab 1.1.2016: 4,90 Euro
+Anm. 3: 6,20 Euro
 
-Anm. 3: ab 1.1.2008: 5,50 Euro
+Anm. 4: 7,00 Euro
 
-ab 1.1.2016: 6,20 Euro
+Anm. 5: 7,60 Euro
 
-Anm. 4: ab 1.1.2008: 6,20 Euro
+Anm. 6: 9,20 Euro
 
-ab 1.1.2016: 7,00 Euro
+Anm. 7: 12,30 Euro
 
-Anm. 5: ab 1.1.2008: 6,70 Euro
+Anm. 8: 13,40 Euro
 
-ab 1.1.2016: 7,60 Euro
+Anm. 9: 14,90 Euro
 
-Anm. 6: ab 1.1.2008: 8,20 Euro
+Anm. 10: 17,90 Euro
 
-ab 1.1.2016: 9,20 Euro
+Anm. 11: 22,10 Euro
 
-Anm. 7: ab 1.1.2008: 10,90 Euro
+Anm. 12: 29,20 Euro
 
-ab 1.1.2016: 12,30 Euro
-
-Anm. 8: ab 1.1.2008: 11,90 Euro
-
-ab 1.1.2016: 13,40 Euro
-
-Anm. 9: ab 1.1.2008: 13,30 Euro
-
-ab 1.1.2016: 14,90 Euro
-
-Anm. 10: ab 1.1.2008: 15,90Euro
-
-ab 1.1.2016: 17,90 Euro
-
-Anm. 11: ab 1.1.2008: 19,70 Euro
-
-ab 1.1.2016: 22,10 Euro
-
-Anm. 12: ab 1.1.2008: 26,00 Euro
-
-ab 1.1.2016: 29,20 Euro
-
-Anm. 13: ab 1.1.2008: 232,20 Euro
-
-ab 1.1.2016: 260,10 Euro)
+Anm. 13: 260,10 Euro)
 
 ### Tarifpost 2
 
@@ -242,11 +218,11 @@ bis einschließlich 40 Euro 11,90 Euro, (Anm. 1)
 
 über 10 170 Euro bis einschließlich 34 820 Euro
 
-für je angefangene weitere 1 450 Euro um 11,90 Euro (Anm. 1)mehr,
+für je angefangene weitere 1 450 Euro um 11,90 Euro (Anm. 1) mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um 11,90 Euro (Anm. 1)mehr,
+um 11,90 Euro (Anm. 1) mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -306,65 +282,37 @@ Anmerkungen zu Tarifpost 2:
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 13,30 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
+Anm. 1: 14,90 Euro
 
-Anm. 2: ab 1.1.2008: 19,70 Euro
+Anm. 2: 22,10 Euro
 
-ab 1.1.2016: 22,10 Euro
+Anm. 3: 29,20 Euro
 
-Anm. 3: ab 1.1.2008: 26,00 Euro
+Anm. 4: 32,20 Euro
 
-ab 1.1.2016: 29,20 Euro
+Anm. 5: 36,40 Euro
 
-Anm. 4: ab 1.1.2008: 28,70 Euro
+Anm. 6: 43,70 Euro
 
-ab 1.1.2016: 32,20 Euro
+Anm. 7: 58,10 Euro
 
-Anm. 5: ab 1.1.2008: 32,50 Euro
+Anm. 8: 65,50 Euro
 
-ab 1.1.2016: 36,40 Euro
+Anm. 9: 72,50 Euro
 
-Anm. 6: ab 1.1.2008: 39,00 Euro
+Anm. 10: 87,10 Euro
 
-ab 1.1.2016: 43,70 Euro
+Anm. 11: 108,50 Euro
 
-Anm. 7: ab 1.1.2008: 51,80 Euro
+Anm. 12: 144,80 Euro
 
-ab 1.1.2016: 58,10 Euro
+Anm. 13: 1 298,50 Euro
 
-Anm. 8: ab 1.1.2008: 58,40 Euro
+Anm. 14: 649,40 Euro
 
-ab 1.1.2016: 65,50 Euro
-
-Anm. 9: ab 1.1.2008: 64,70 Euro
-
-ab 1.1.2016: 72,50 Euro
-
-Anm. 10: ab 1.1.2008: 77,70Euro
-
-ab 1.1.2016: 87,10 Euro
-
-Anm. 11: ab 1.1.2008: 96,80 Euro
-
-ab 1.1.2016: 108,50 Euro
-
-Anm. 12: ab 1.1.2008: 129,20 Euro
-
-ab 1.1.2016: 144,80 Euro
-
-Anm. 13: ab 1.1.2008: 1 159,30 Euro
-
-ab 1.1.2016: 1 298,50 Euro
-
-Anm. 14: ab 1.1.2008: 579,80 Euro
-
-ab 1.1.2016: 649,40 Euro
-
-Anm. 15: ab 1.1.2008: 6,70 Euro
-
-ab 1.1.2016: 7,60 Euro)
+Anm. 15: 7,60 Euro)
 
 ### Tarifpost 3
 
@@ -474,61 +422,35 @@ III. Für die Teilnahme an der Befundaufnahme durch Sachverständige gebührt in
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 26,00 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 29,20 Euro
+Anm. 1: 29,20 Euro
 
-Anm. 2: ab 1.1.2008: 39,00 Euro
+Anm. 2: 43,70 Euro
 
-ab 1.1.2016: 43,70 Euro
+Anm. 3: 58,10 Euro
 
-Anm. 3: ab 1.1.2008: 51,80 Euro
+Anm. 4: 64,00 Euro
 
-ab 1.1.2016: 58,10 Euro
+Anm. 5: 72,50 Euro
 
-Anm. 4: ab 1.1.2008: 57,10 Euro
+Anm. 6: 87,10 Euro
 
-ab 1.1.2016: 64,00 Euro
+Anm. 7: 115,90 Euro
 
-Anm. 5: ab 1.1.2008: 64,70 Euro
+Anm. 8: 130,10 Euro
 
-ab 1.1.2016: 72,50 Euro
+Anm. 9: 144,80 Euro
 
-Anm. 6: ab 1.1.2008: 77,70 Euro
+Anm. 10: 173,50 Euro
 
-ab 1.1.2016: 87,10 Euro
+Anm. 11: 216,80 Euro
 
-Anm. 7: ab 1.1.2008: 103,40 Euro
+Anm. 12: 288,80 Euro
 
-ab 1.1.2016: 115,90 Euro
+Anm. 13: 17 308,80 Euro
 
-Anm. 8: ab 1.1.2008: 116,10 Euro
-
-ab 1.1.2016: 130,10 Euro
-
-Anm. 9: ab 1.1.2008: 129,20 Euro
-
-ab 1.1.2016: 144,80 Euro
-
-Anm. 10: ab 1.1.2008: 154,90 Euro
-
-ab 1.1.2016: 173,50 Euro
-
-Anm. 11: ab 1.1.2008: 193,50 Euro
-
-ab 1.1.2016: 216,80 Euro
-
-Anm. 12: ab 1.1.2008: 257,80 Euro
-
-ab 1.1.2016: 288,80 Euro
-
-Anm. 13: ab 1.1.2008: 15 454,20 Euro
-
-ab 1.1.2016: 17 308,80 Euro
-
-Anm. 14: ab 1.1.2008: 7 727,20 Euro
-
-ab 1.1.2016: 8 654,50 Euro)
+Anm. 14: 8 654,50 Euro)
 
 ## B
 
@@ -592,61 +514,35 @@ für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte 
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 32,50 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 36,40 Euro
+Anm. 1: 36,40 Euro
 
-Anm. 2: ab 1.1.2008: 48,60 Euro
+Anm. 2: 54,50 Euro
 
-ab 1.1.2016: 54,50 Euro
+Anm. 3: 72,50 Euro
 
-Anm. 3: ab 1.1.2008: 64,70 Euro
+Anm. 4: 80,00 Euro
 
-ab 1.1.2016: 72,50 Euro
+Anm. 5: 90,50 Euro
 
-Anm. 4: ab 1.1.2008: 71,40 Euro
+Anm. 6: 108,50 Euro
 
-ab 1.1.2016: 80,00 Euro
+Anm. 7: 144,80 Euro
 
-Anm. 5: ab 1.1.2008: 80,80 Euro
+Anm. 8: 162,60 Euro
 
-ab 1.1.2016: 90,50 Euro
+Anm. 9: 180,70 Euro
 
-Anm. 6: ab 1.1.2008: 96,80 Euro
+Anm. 10: 216,80 Euro
 
-ab 1.1.2016: 108,50 Euro
+Anm. 11: 270,80 Euro
 
-Anm. 7: ab 1.1.2008: 129,20 Euro
+Anm. 12: 361,00 Euro
 
-ab 1.1.2016: 144,80 Euro
+Anm. 13: 21 636,00 Euro
 
-Anm. 8: ab 1.1.2008: 145,10 Euro
-
-ab 1.1.2016: 162,60 Euro
-
-Anm. 9: ab 1.1.2008: 161,30 Euro
-
-ab 1.1.2016: 180,70 Euro
-
-Anm. 10: ab 1.1.2008: 193,50 Euro
-
-ab 1.1.2016: 216,80 Euro
-
-Anm. 11: ab 1.1.2008: 241,70 Euro
-
-ab 1.1.2016: 270,80 Euro
-
-Anm. 12: ab 1.1.2008: 322,30 Euro
-
-ab 1.1.2016: 361,00 Euro
-
-Anm. 13: ab 1.1.2008: 19 317,80 Euro
-
-ab 1.1.2016: 21 636,00 Euro
-
-Anm. 14: ab 1.1.2008: 9 659,00 Euro
-
-ab 1.1.2016: 10 818,10 Euro)
+Anm. 14: 10 818,10 Euro)
 
 ## C
 
@@ -700,6 +596,8 @@ um 34,90 Euro (Anm. 1) mehr,
 
 jedoch nie mehr als 20 790,40 Euro; (Anm. 13)
 
+- Ia. für Parteianträge nach Art. 139 Abs. 1 Z 4, Art. 139a, Art. 140 Abs. 1 Z 1 lit. d und Art. 140a B-VG sowie für Äußerungen dazu gebührt die im Abschnitt I festgesetzte Entlohnung;
+
 II. für mündliche Verhandlungen über Revisionen oder Revisionsrekurse:
 
 für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 20 790,40 Euro, (Anm. 13)
@@ -722,69 +620,39 @@ Anmerkungen zu Tarifpost 3:
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 39,00 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 43,70 Euro
+Anm. 1: 43,70 Euro
 
-Anm. 2: ab 1.1.2008: 58,40 Euro
+Anm. 2: 65,50 Euro
 
-ab 1.1.2016: 65,50 Euro
+Anm. 3: 87,10 Euro
 
-Anm. 3: ab 1.1.2008: 77,70 Euro
+Anm. 4: 95,80 Euro
 
-ab 1.1.2016: 87,10 Euro
+Anm. 5: 108,50 Euro
 
-Anm. 4: ab 1.1.2008: 85,50 Euro
+Anm. 6: 130,10 Euro
 
-ab 1.1.2016: 95,80 Euro
+Anm. 7: 173,50 Euro
 
-Anm. 5: ab 1.1.2008: 96,80 Euro
+Anm. 8: 195,30 Euro
 
-ab 1.1.2016: 108,50 Euro
+Anm. 9: 216,80 Euro
 
-Anm. 6: ab 1.1.2008: 116,10 Euro
+Anm. 10: 260,10 Euro
 
-ab 1.1.2016: 130,10 Euro
+Anm. 11: 325,00 Euro
 
-Anm. 7: ab 1.1.2008: 154,90 Euro
+Anm. 12: 433,00 Euro
 
-ab 1.1.2016: 173,50 Euro
+Anm. 13: 25 963,10 Euro
 
-Anm. 8: ab 1.1.2008: 174,30 Euro
+Anm. 14: 12 981,60 Euro
 
-ab 1.1.2016: 195,30 Euro
+Anm. 15: 14,90 Euro
 
-Anm. 9: ab 1.1.2008: 193,50 Euro
-
-ab 1.1.2016: 216,80 Euro
-
-Anm. 10: ab 1.1.2008: 232,20 Euro
-
-ab 1.1.2016: 260,10 Euro
-
-Anm. 11: ab 1.1.2008: 290,10 Euro
-
-ab 1.1.2016: 325,00 Euro
-
-Anm. 12: ab 1.1.2008: 386,60 Euro
-
-ab 1.1.2016: 433,00 Euro
-
-Anm. 13: ab 1.1.2008: 23 181,30 Euro
-
-ab 1.1.2016: 25 963,10 Euro
-
-Anm. 14: ab 1.1.2008: 11 590,70 Euro
-
-ab 1.1.2016: 12 981,60 Euro
-
-Anm. 15: ab 1.1.2008: 13,30 Euro
-
-ab 1.1.2016: 14,90 Euro
-
-Anm. 16: ab 1.1.2008: 26,00 Euro
-
-ab 1.1.2016: 29,20 Euro)
+Anm. 16: 29,20 Euro)
 
 ### Tarifpost 4
 
@@ -828,11 +696,11 @@ für die erste halbe Stunde das Eineinhalbfache der für Anklagen (Anträge nach
 
 II.) für die Vertretung von Privatbeteiligten:
 
-- a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
+  - a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
 
 die Hälfte der im Abschnitt I Z 1 lit. a und Z 3 bis 6 festgesetzten Entlohnung;
 
-- b) bei anderen Vergehen und bei Verbrechen:
+  - b) bei anderen Vergehen und bei Verbrechen:
 
 die Hälfte der im Abschnitt 1 Z 1 lit. b und Z 3 bis 6 festgesetzten Entlohnung;
 
@@ -848,25 +716,17 @@ Anmerkungen zu Tarifpost 4:
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 137,30 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 153,80 Euro
+Anm. 1: 153,80 Euro
 
-Anm. 2: ab 1.1.2008: 228,80 Euro
+Anm. 2: 256,30 Euro
 
-ab 1.1.2016: 256,30 Euro
+Anm. 3: 7,60 Euro
 
-Anm. 3: ab 1.1.2008: 6,70 Euro
+Anm. 4: 14,90 Euro
 
-ab 1.1.2016: 7,60 Euro
-
-Anm. 4: ab 1.1.2008: 13,30 Euro
-
-ab 1.1.2016: 14,90 Euro
-
-Anm. 5: ab 1.1.2008: 26,00 Euro
-
-ab 1.1.2016: 29,20 Euro)
+Anm. 5: 29,20 Euro)
 
 ### Tarifpost 5
 
@@ -888,43 +748,29 @@ bis einschließlich 70 Euro 2,70 Euro, (Anm. 1)
 
 über 2 910 Euro
 
-für je angefangene weitere 1 450 Euro um 2,10 Euro (Anm. 7) mehr,
+für je angefangene weitere 1 450 Euro um 2,10 Euro (Anm. 7 )mehr,
 
 jedoch nie mehr als 69,60 Euro. (Anm. 8)
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 3,10 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
+Anm. 1: 3,50 Euro
 
-Anm. 2: ab 1.1.2008: 4,10 Euro
+Anm. 2: 4,60 Euro
 
-ab 1.1.2016: 4,60 Euro
+Anm. 3: 5,20 Euro
 
-Anm. 3: ab 1.1.2008: 4,60 Euro
+Anm. 4: 6,20 Euro
 
-ab 1.1.2016: 5,20 Euro
+Anm. 5: 7,60 Euro
 
-Anm. 4: ab 1.1.2008: 5,50 Euro
+Anm. 6: 9,00 Euro
 
-ab 1.1.2016: 6,20 Euro
+Anm. 7: 2,70 Euro
 
-Anm. 5: ab 1.1.2008: 6,70 Euro
-
-ab 1.1.2016: 7,60 Euro
-
-Anm. 6: ab 1.1.2008: 8,00 Euro
-
-ab 1.1.2016: 9,00 Euro
-
-Anm. 7: ab 1.1.2008: 2,40 Euro
-
-ab 1.1.2016: 2,70 Euro
-
-Anm. 8: ab 1.1.2008: 77,70 Euro
-
-ab 1.1.2016: 87,10 Euro)
+Anm. 8: 87,10 Euro)
 
 ### Tarifpost 6
 
@@ -938,9 +784,7 @@ Als Entlohnung für die Information aus den Akten oder mit der Partei gebührt �
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 154,90 Euro
-
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro)
 
 ### Tarifpost 7
 
@@ -952,13 +796,11 @@ gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro)
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 154,90 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro
+Anm. 1: 173,50 Euro
 
-Anm. 2: ab 1.1.2008: 309,50 Euro
-
-ab 1.1.2016: 346,70 Euro)
+Anm. 2: 346,70 Euro)
 
 ### Tarifpost 8
 
@@ -998,41 +840,25 @@ Sehr kurze Mitteilungen im Fernsprechwege, mit Ausschluß von Rechtsbelehrungen,
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 10,90 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 12,30 Euro
+Anm. 1: 12,30 Euro
 
-Anm. 2: ab 1.1.2008: 15,90 Euro
+Anm. 2: 17,90 Euro
 
-ab 1.1.2016: 17,90 Euro
+Anm. 3: 23,70 Euro
 
-Anm. 3: ab 1.1.2008: 21,10 Euro
+Anm. 4: 29,20 Euro
 
-ab 1.1.2016: 23,70 Euro
+Anm. 5: 43,70 Euro
 
-Anm. 4: ab 1.1.2008: 26,00 Euro
+Anm. 6: 9,20 Euro
 
-ab 1.1.2016: 29,20 Euro
+Anm. 7: 4,90 Euro
 
-Anm. 5: ab 1.1.2008: 39,00 Euro
+Anm. 8: 577,40 Euro
 
-ab 1.1.2016: 43,70 Euro
-
-Anm. 6: ab 1.1.2008: 8,20 Euro
-
-ab 1.1.2016: 9,20 Euro
-
-Anm. 7: ab 1.1.2008: 4,30 Euro
-
-ab 1.1.2016: 4,90 Euro
-
-Anm. 8: ab 1.1.2008: 515,50 Euro
-
-ab 1.1.2016: 577,40 Euro
-
-Anm. 9: ab 1.1.2008: 206,30 Euro
-
-ab 1.1.2016: 231,10 Euro)
+Anm. 9: 231,10 Euro)
 
 ### Tarifpost 9
 
@@ -1060,10 +886,8 @@ Anmerkungen zu Tarifpost 9:
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 379/2007 ab 1.1.2008: 13,30 Euro
+gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
+Anm. 1: 14,90 Euro
 
-Anm. 2: ab 1.1.2008: 25,10 Euro
-
-ab 1.1.2016: 28,20 Euro)
+Anm. 2: 28,20 Euro)
