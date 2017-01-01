@@ -14,19 +14,19 @@
 
 | 2 D | Kärnten Ost | die politischen Bezirke: St. Veit a. d. Glan, Völkermarkt, Wolfsberg |
 
-| Niederösterreich | 3 A | Weinviertel | die Verwaltungsbezirke: Gänserndorf, Hollabrunn, Korneuburg, Mistelbach |
+| Niederösterreich | 3 A | Weinviertel | die Verwaltungsbezirke: Hollabrunn, Korneuburg, Mistelbach |
 
-| 3 B | Waldviertel | die Stadt Krems, die Verwaltungsbezirke: Gmünd, Horn, Krems, Waidhofen a. d. Thaya, Zwettl |
+| 3 B | Waldviertel | die Stadt Krems, die Verwaltungsbezirke: Gmünd, Horn, Krems, Waidhofen an der Thaya, Zwettl |
 
-| 3 C | Mostviertel | die Stadt Waidhofen a. d. Ybbs, die Verwaltungsbezirke: Amstetten, Melk, Scheibbs |
+| 3 C | Mostviertel | die Stadt Waidhofen an der Ybbs, die Verwaltungsbezirke: Amstetten, Melk, Scheibbs |
 
-| 3 D | Niederösterreich Mitte | die Stadt St. Pölten, die Verwaltungsbezirke: Lilienfeld, St. Pölten, Tulln |
+| 3 D | Niederösterreich Mitte | die Stadt Sankt Pölten, die Verwaltungsbezirke: Lilienfeld, Sankt Pölten, Tulln |
 
 | 3 E | Niederösterreich Süd | die Stadt Wiener Neustadt, die Verwaltungsbezirke: Neunkirchen, Wiener Neustadt |
 
-| 3 F | Wien Umgebung | die Verwaltungsbezirke: Mödling, Wien-Umgebung |
+| 3 F | Thermenregion | die Verwaltungsbezirke: Baden, Mödling |
 
-| 3 G | Niederösterreich Süd-Ost | die Verwaltungsbezirke: Baden, Bruck a. d. Leitha |
+| 3 G | Niederösterreich Ost | die Verwaltungsbezirke: Bruck an der Leitha, Gänserndorf |
 
 | Oberösterreich | 4 A | Linz und Umgebung | die Stadt Linz, der politische Bezirk Linz-Land |
 
