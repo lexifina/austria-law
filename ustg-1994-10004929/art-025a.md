@@ -1,6 +1,6 @@
 ### Sonderregelung für im Gemeinschaftsgebiet ansässige Unternehmer, die elektronisch erbrachte sonstige Leistungen oder Telekommunikations-, Rundfunk- oder Fernsehdienstleistungen an Nichtunternehmer im Gemeinschaftsgebiet erbringen
 
-### Art. 25a.
+Art. 25a.
 
 ### Im Inland ansässige Unternehmer
 
@@ -86,7 +86,7 @@ Ist eine elektronische Übermittlung über FinanzOnline nicht möglich, so hat s
 
 ### Entstehung der Steuerschuld, Fälligkeit, Entrichtung
 
-(13) Die Steuerschuld für Umsätze gemäß Abs. 11 entsteht in dem Zeitpunkt, in dem die sonstigen Leistungen ausgeführt werden. Die Steuer ist spätestens am zwanzigsten Tag (Fälligkeitstag) des auf den Erklärungszeitraum, in dem die sonstige Leistung ausgeführt worden ist, folgenden Monates zu entrichten. Für diese Umsätze ist § 21 Abs. 1 bis 6 nicht anzuwenden.
+(13) Die Steuerschuld für Umsätze gemäß Abs. 11 entsteht in dem Zeitpunkt, in dem die sonstigen Leistungen ausgeführt werden. Die Steuer ist spätestens am zwanzigsten Tag (Fälligkeitstag) des auf den Erklärungszeitraum, in dem die sonstige Leistung ausgeführt worden sind § 19 Abs. 1 zweiter Satz und, folgenden Monates zu entrichten. Für diese Umsätze ist § 21 Abs. 1 bis 6 nicht anzuwenden.
 
 ### Festsetzung der Steuer
 
