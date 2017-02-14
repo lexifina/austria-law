@@ -4,6 +4,6 @@
 
 ### Wahlvorschlag
 
-für die Hochschulvertretung der Studierenden an der ………………………………………………………
+für die Hochschulvertretung der Studierenden an der
 
-(Anm.: Anlage 3 ist als PDF dokumentiert.)
+(Anm.: Anlage 3 ist als PDF dokumentiert)

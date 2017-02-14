@@ -4,4 +4,4 @@
 
 ### Amtlicher Stimmzettel
 
-(Anm.: Anlage 10 ist als PDF dokumentiert.)
+(Anm.: Anlage 10 ist als PDF dokumentiert)

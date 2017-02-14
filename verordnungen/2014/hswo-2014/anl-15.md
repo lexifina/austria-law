@@ -4,4 +4,4 @@
 
 ### Zuweisung der Mandate
 
-(Anm.: Anlage 15 ist als PDF dokumentiert.)
+(Anm.: Anlage 15 ist als PDF dokumentiert)

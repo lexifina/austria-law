@@ -6,4 +6,4 @@
 
 für die Bundesvertretung der Studierenden
 
-(Anm.: Anlage 4 ist als PDF dokumentiert.)
+(Anm.: Anlage 4 ist als PDF dokumentiert)
