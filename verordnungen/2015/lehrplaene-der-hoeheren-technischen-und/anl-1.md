@@ -250,7 +250,7 @@ Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das
 
 ### Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff
 
-Durch schulautonome Lehrplanbestimmungen können im Bereich der Pflichtgegenstände „Angewandte Mathematik“ und „Angewandte Informatik“ sowie im Bereich der Verbindlichen Übung „Soziale und personale Kompetenz“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der Pflichtgegenstände „Angewandte Mathematik“, „Angewandte Informatik“ und „Naturwissenschaften“ sowie im Bereich der Verbindlichen Übung „Soziale und personale Kompetenz“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Jahrgänge bzw. Semester abweichend vorgenommen werden.
 
 Anstelle des Pflichtgegenstandes Englisch kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen auf diese lebende Fremdsprache.
 
