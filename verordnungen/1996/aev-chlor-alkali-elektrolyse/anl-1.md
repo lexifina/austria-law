@@ -6,71 +6,39 @@
 
 | A.1 Allgemeine Parameter |
 
-| 1. | Temperatur | 30 °C |
+| Temperatur | 30 °C |
 
-| 2. | Toxizität |
+| Toxizität |
 
-| 2.1 | Bakterientoxizität GL | 4 |
+| Bakterientoxizität GL | 4 |
 
-| 2.2 | Fischtoxizität GF |
+| Fischeitoxizität GF a) | 2 |
 
-| a) |
+| Abfiltrierbare Stoffe b) | 30 mg/l |
 
-| 3. | Abfiltrierbare Stoffe | 30 mg/l |
-
-| b) |
-
-| 4. | pH-Wert | 6,5–8,5 |
+| pH-Wert | 6,5–8,5 |
 
 | A.2 Anorganische Parameter |
 
-| 5. | Eisen | 2,0 mg/l |
+| Eisen ber. als Fe | 2,0 mg/l |
 
-| ber. als Fe |
+| Nickel ber. als Ni | 0,5 mg/l |
 
-| 6. | Nickel | 0,5 mg/l |
+| Freies Chlor ber. als Cl2 c) | 0,2 mg/l |
 
-| ber. als Ni |
+| Ammonium ber. als N d) | 10 mg/l |
 
-| 7. | Freies Chlor | 0,2 mg/l |
+| Chlorid ber. als Cl e) | 20 kg/t |
 
-| ber. als Cl2 |
-
-| c) |
-
-| 8. | Ammonium | 10 mg/l |
-
-| ber. als N |
-
-| d) |
-
-| 9. | Chlorid | 20 kg/t |
-
-| ber. als Cl |
-
-| e) |
-
-| 10. | Sulfit | 1,0 mg/l |
-
-| ber. als SO3 |
+| Sulfit ber. als SO3 | 1,0 mg/l |
 
 | A.3 Organische Parameter |
 
-| 11. | Chem. Sauerstoff- | 50 mg/l |
+| Gesamter org. geb. Kohlenstoff (TOC) f) | 17 mg/l |
 
-| bedarf, CSB |
+| Chem. Sauerstoffbedarf (CSB) ber. als O2 f) | 50 mg/l |
 
-| ber. als O2 |
-
-| f) |
-
-| 12. | Adsorb. org. geb. | 0,5 mg/l |
-
-| Halogene (AOX) |
-
-| ber. als Cl |
-
-| g) |
+| Adsorb. org. geb. Halogene (AOX) ber. als Cl | 0,5 mg/l |
 
 - a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
@@ -80,8 +48,6 @@
 
 - d) Die Vorschreibung ist nur bei Einsatz von Ammoniak als Extraktionsmittel für die Zellenlauge erforderlich.
 
-- e) Der Emissionswert bezieht sich auf die Tonne installierte Chlorgas – Produktionskapazität (ber. als Cl2).
+- e) Die Emissionsbegrenzung bezieht sich auf die Tonne installiertes Chlorgas – Produktionskapazität (ber. als Cl2).
 
-- f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
-
-- g) Durch den Parameter AOX wird der Parameter POX teilweise miterfaßt. Die Festlegung eines Emissionswertes für den Parameter POX ist derzeit nicht möglich.
+- f) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
