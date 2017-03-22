@@ -66,17 +66,19 @@
 
 - 25. Blei in Oberflächenbeschichtungen von Einsteckpressverbindern, die nicht magnetische Verbinder erfordern und dauerhaft bei einer Temparatur von unter 20°C unter normalen Betriebs- und Lagerbedingungen verwendet werden. Läuft am 30. Juni 2021 ab.
 
-- 26. Blei
+- 26. Blei bei folgenden Verwendungen, die dauerhaft bei einer Temperatur von unter –20 °C unter normalen Betriebs- und Lagerbedingungen erfolgen:
 
-  - – in Loten auf Leiterplatten,
+  - a) in Loten auf Leiterplatten,
 
-  - – in der Beschichtung von Anschlüssen von elektrischen und elektronischen Komponenten und in Beschichtungen von Leiterplatten,
+  - b) in der Beschichtung von Anschlüssen von elektrischen und elektronischen Komponenten und in Beschichtungen von Leiterplatten,
 
-  - – in Loten zur Verbindung von Drähten und Kabeln,
+  - c) in Loten zur Verbindung von Drähten und Kabeln,
 
-  - – in Loten zur Verbindung von Wandlern und Sensoren,
+  - d) in Loten zur Verbindung von Wandlern und Sensoren.
 
-die dauerhaft bei einer Temparatur von unter 20°C unter normalen Betriebs- und Lagerbedingungen verwendet werden. Läuft am 30. Juni 2021 ab.
+Blei in Loten elektrischer Verbindungen mit Sensoren zur Temperaturmessung in Geräten, die für den regelmäßigen Einsatz bei Temperaturen von unter –150 °C konzipiert sind.
+
+Diese Ausnahmen laufen am 30. Juni 2021 ab.
 
 - 27. Blei
 
@@ -161,3 +163,5 @@ Die Ausnahme läuft ab am
 - 41. Blei als thermischer Stabilisator in Polyvinylchlorid (PVC), das als Grundwerkstoff für amperometrische, potentiometrische und konduktometrische elektrochemische Sensoren dient, die in medizinischen In-vitro-Diagnostika für die Analyse von Blut, anderen Körperflüssigkeiten und Körpergasen verwendet werden. Die Ausnahme läuft am 31. Dezember 2018 ab.
 
 - 42. Quecksilber in Drehübertragern in intravaskulären Ultraschallbildgebungssystemen, die für Betriebsarten mit hoher Betriebsfrequenz ( 50 MHz) geeignet sind. Die Ausnahme läuft am 30. Juni 2019 ab.
+
+- 43. Cadmium-Anoden in Hersch-Zellen für Sauerstoffsensoren in industriellen Überwachungs- und Kontrollinstrumenten, wenn eine Empfindlichkeit von unter 10 ppm gegeben sein muss. Die Ausnahme läuft am 15. Juli 2023 ab.
