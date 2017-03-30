@@ -52,19 +52,19 @@
 
 - f) mit Bewilligung der zuständigen Behörde in der Zeit von 06.00 Uhr bis 21.00 Uhr Ortszeit mit Luftfahrzeugen, die zu Zwecken eingesetzt sind, welche nicht dem bloßen Privatinteresse einzelner Personen dienen und die ansonsten nicht erreicht werden könnten (besonders Luftbild- und Vermessungsflüge). Die Bewilligung darf nur erteilt werden, soweit keine erheblichen Lärmschutzinteressen oder andere öffentliche Interessen – insbesondere das Interesse der Sicherheit der Luftfahrt – entgegenstehen, wobei das Flugbeschränkungsgebiet Wien – außer in unter lit. d zu subsumierenden Fällen auf dem Flugzweck entsprechend kürzesten Weg zu durchfliegen ist, wenn die Flughöhe weniger als 6000 ft über Grund beträgt. Die Bewilligung ist insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist. Zusätzlich ist vor Durchführung der Flüge vom verantwortlichen Piloten eine Zustimmung von der in Betracht kommenden Flugverkehrskontrollstelle einzuholen.
 
-- (2) Unbeschadet anderer Bestimmungen ist der Betrieb von unbemannten Luftfahrzeugen der Klasse 1 (§ 24f LFG) nur mit Bewilligung der zuständigen Behörde gestattet. Eine solche Bewilligung ist zu erteilen, wenn
+  - (2) Unbeschadet anderer Bestimmungen ist der Betrieb von unbemannten Luftfahrzeugen der Klasse 1 (§ 24f LFG) nur mit Bewilligung der zuständigen Behörde gestattet. Eine solche Bewilligung ist zu erteilen, wenn
 
-  - a) mit dem Betrieb des unbemannten Luftfahrzeug der Klasse 1 weder Luftfahrzeuge oder deren Insassen noch Personen oder Sachen auf der Erde gefährdet oder durch unnötigen Lärm belästigt werden und
+    - a) mit dem Betrieb des unbemannten Luftfahrzeug der Klasse 1 weder Luftfahrzeuge oder deren Insassen noch Personen oder Sachen auf der Erde gefährdet oder durch unnötigen Lärm belästigt werden und
 
-  - b) der Betrieb dem öffentlichen Interesse (z. B. Feuerwehr, gerichtlich bestellte Sachverständige) oder nicht im bloßen Privatinteresse gelegenen gewerblichen Luftbild- und Vermessungsflügen dient.
+    - b) der Betrieb dem öffentlichen Interesse (z. B. Feuerwehr, gerichtlich bestellte Sachverständige) oder nicht im bloßen Privatinteresse gelegenen gewerblichen Luftbild- und Vermessungsflügen dient.
 
 Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesondere das Interesse der Sicherheit der Luftfahrt – nicht entgegenstehen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist. Zusätzlich ist vor Durchführung der Flüge vom verantwortlichen Piloten eine Zustimmung von der in Betracht kommenden Flugverkehrskontrollstelle einzuholen.
 
-- (3) Wenn es die Wetterlage und die Verkehrslage zulassen und Gründe der Sicherheit der Luftfahrt nicht entgegenstehen, ist auf dem Flughafen Wien-Schwechat in der Richtung nach Westen beziehungsweise nach Norden zu landen.
+  - (3) Wenn es die Wetterlage und die Verkehrslage zulassen und Gründe der Sicherheit der Luftfahrt nicht entgegenstehen, ist auf dem Flughafen Wien-Schwechat in der Richtung nach Westen beziehungsweise nach Norden zu landen.
 
-- (4) Im Flugbeschränkungsgebiet Wien sind Sichtflüge nur unter Einhaltung der gemäß Anhang D, Abschnitt B Abs. 4, mit Rücksicht auf die Sicherheit der Luftfahrt und zur Vermeidung von Lärmbelästigungen aufgetragenen Verfahren zulässig.
+  - (4) Im Flugbeschränkungsgebiet Wien sind Sichtflüge nur unter Einhaltung der gemäß Anhang D, Abschnitt B Abs. 4, mit Rücksicht auf die Sicherheit der Luftfahrt und zur Vermeidung von Lärmbelästigungen aufgetragenen Verfahren zulässig.
 
-- (5) Im Flugbeschränkungsgebiet Wien sind Luftfahrzeuge, die den Flughafen Wien-Schwechat nach den Instrumentenflugregeln anfliegen und sich bereits in der Anflugrichtung zum Flugplatz befinden, in einem möglichst gleichmäßigen Sinkflug zu führen, soweit keine anders lautende Freigabe erteilt wurde oder zur Gewährleistung eines sicheren Betriebes des Luftfahrzeuges etwas anderes erforderlich ist.
+  - (5) Im Flugbeschränkungsgebiet Wien sind Luftfahrzeuge, die den Flughafen Wien-Schwechat nach den Instrumentenflugregeln anfliegen und sich bereits in der Anflugrichtung zum Flugplatz befinden, in einem möglichst gleichmäßigen Sinkflug zu führen, soweit keine anders lautende Freigabe erteilt wurde oder zur Gewährleistung eines sicheren Betriebes des Luftfahrzeuges etwas anderes erforderlich ist.
 
 | vom Koordinatenpunkt | 48°16'20.0000“ Nord | 16°17'40.0000“ Ost |
 
@@ -92,13 +92,13 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
 (1) Der Ein-, Aus- und Durchflug durch das Flugbeschränkungsgebiet Neusiedler-See ist nur zulässig
 
-  - a) bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen oder
+    - a) bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen oder
 
-  - b) mit Luftfahrzeugen, die zu militärischen Zwecken eingesetzt sind, oder
+    - b) mit Luftfahrzeugen, die zu militärischen Zwecken eingesetzt sind, oder
 
-  - c) mit Bewilligung der Austro Control GmbH (Abs. 2).
+    - c) mit Bewilligung der Austro Control GmbH (Abs. 2).
 
-- (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus- und Durchflug (Abs. 1 lit. c) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
+  - (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus- und Durchflug (Abs. 1 lit. c) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
 
 | vom Koordinatenpunkt | 47°57'30.0000“ Nord | 16°49'35.0000“ Ost |
 
@@ -124,27 +124,25 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
 ## 4. Flugbeschränkungsgebiet Rheindelta (LO R 18)
 
-(1) Der Durchflug durch das Flugbeschränkungsgebiet Rheindelta ist nur zulässig
+(1) Der Ein-, Aus- und Durchflug durch das Flugbeschränkungsgebiet Rheindelta ist nur zulässig
 
-    - a) bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen oder
+- a) bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen oder
 
-    - b) mit österreichischen Luftfahrzeugen, die zu militärischen Zwecken eingesetzt sind, oder
+- b) mit österreichischen Luftfahrzeugen, die zu militärischen Zwecken eingesetzt sind, oder
 
-    - c) zum Zwecke des Abfluges und der Landung auf dem Flugfeld St. Gallen-Altenrhein, bei Einhaltung der allgemein aufgetragenen und in luftfahrtüblicher Weise verlautbarten oder im Einzelfall aufgetragenen An- und Abflugverfahren, jedoch nicht für Platzrunden zu Schulungszwecken oder
+- c) zum Zwecke des Abfluges und der Landung auf dem Flugfeld St. Gallen-Altenrhein, bei Einhaltung der allgemein aufgetragenen und in luftfahrtüblicher Weise verlautbarten oder im Einzelfall aufgetragenen An- und Abflugverfahren, jedoch nicht für Platzrunden zu Schulungszwecken oder
 
-    - d) mit Bewilligung der Austro Control GmbH (Abs. 2).
+- d) mit Bewilligung der Austro Control GmbH (Abs. 2).
 
-  - (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Durchflug (Abs. 1 lit. d) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
+- (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus- und Durchflug (Abs. 1 lit. d) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
 
-| vom Koordinatenpunkt | 47°30'00.3108“ Nord | 09°33'40.7323“ Ost |
+| vom Schnittpunkt des Bodenseeufers mit der österreichischen Bundesgrenze (Rheinspitz) | 47°30'00.3108“ Nord | 09°33'40.7323“ Ost |
 
-| entlang der Bundesgrenze zum Koordinatenpunkt | 47°30'25.6500“ Nord | 09°38'40.7700“ Ost |
+| in gerader Linie zum ortographisch rechten äußeren Damm des Neuen Rheins beim Koordinatenpunkt | 47°31'33.059“ Nord | 09°38'45.851“ Ost |
 
-| von diesem geradlinig zum Koordinatenpunkt | 47°30'10.0300“ Nord | 09°40'09.0600“ Ost |
+| von dort entlang dem Damm bis zum Schnittpunkt mit der Eisenbahnbrücke Lustenau-St.Margarethen beim Koordinatenpunkt | 47°26'49.128“ Nord | 09°39'32.389“ Ost |
 
-| von diesem entlang der Bundesgrenze zum Koordinatenpunkt | 47°26'56.8354“ Nord | 09°39'32.6006“ Ost |
-
-| von diesem entlang der Bundesgrenze zum Koordinatenpunkt | 47°30'00.3108“ Nord | 09°33'40.7323“ Ost |
+| von dort entlang der Brücke bis zur Bundesgrenze mit der Schweiz und weiter entlang der Bundesgrenze bis zum Koordinatenpunkt | 47°30'00.3108“ Nord | 09°33'40.7323“ Ost |
 
 | Obergrenze: 3300 FT Untergrenze: Erdboden |
 
