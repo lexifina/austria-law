@@ -2,4 +2,4 @@
 
 ## SICHERHEITSERKLÄRUNG STRENG GEHEIM
 
-(Anm.: Anlage C ist als PDF dokumentiert.)
+(Anm.: Anlage C als PDF dokumentiert.)

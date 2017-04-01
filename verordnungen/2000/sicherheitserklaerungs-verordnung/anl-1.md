@@ -2,4 +2,4 @@
 
 ## SICHERHEITSERKLÄRUNG VERTRAULICH
 
-(Anm.: Anlage A ist als PDF dokumentiert.)
+(Anm.: Anlage A als PDF dokumentiert.)
