@@ -44,7 +44,7 @@ GLN des Anlagenbetreibers, Firmenbuchnummer, Name, Straße, Nummer, Postleitzahl
 
 - 3. Kontaktperson:
 
-Vorname, Nachname, Telefon, Telefax, Email
+Vorname, Familienname, Telefon, Telefax, Email
 
 - 4. Standort 1:
 
