@@ -12,7 +12,7 @@
 
 | An | DVR: |
 
-| Titel Nachname Vorname | Bearbeiter: |
+| Titel Familienname Vorname | Bearbeiter: |
 
 | Strasse |
 
