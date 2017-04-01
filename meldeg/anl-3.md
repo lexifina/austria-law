@@ -1,12 +1,10 @@
 ### Anlage C
 
-(Anm.: Die Novellierungsanweisungen Z 8, 9 und 12 der Novelle BGBl. I Nr. 135/2009konnten nicht durchgeführt werden und lauten:
+(Anm.: Die Novellierungsanweisungen Z 8 und 9 der Novelle BGBl. I Nr. 135/2009konnten nicht durchgeführt werden und lauten:
 
 8. In Anlage A und C wird jeweils das Wort „Familienstand“ durch das Wort „Personenstand“ ersetzt.
 
 9. In Anlage A und C wird jeweils nach der Kategorie „verheiratet“ die Kategorie „in eingetragener Partnerschaft lebend“, nach der Kategorie „geschieden“ die Kategorie „aufgelöste eingetragene Partnerschaft“ sowie nach der Kategorie „verwitwet“ die Kategorie „hinterbliebener eingetragener Partner“ eingefügt.
-
-12. In Anlage C wird das Wort „Familienname“ durch die Wortfolge „Familien- oder Nachname“ ersetzt.
 
 Die Novellierungsanweisungen Z 34 und 35 der Novelle BGBl. I Nr. 16/2013 konnten nicht eingearbeitet werden und lauten:
 
@@ -14,9 +12,9 @@ Die Novellierungsanweisungen Z 34 und 35 der Novelle BGBl. I Nr. 16/2013 konnten
 
 35. In Anlage C wird nach der Kategorie „geschieden“ die Kategorie „Ehe aufgehoben oder für nichtig erklärt“ eingefügt sowie die Kategorie „aufgelöste eingetragene Partnerschaft“ durch die Kategorie „eingetragene Partnerschaft aufgelöst oder für nichtig erklärt“ ersetzt.)
 
-/Dokumente/Bundesnormen/NOR40147360/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40191144/hauptdokument.img1is.png
 
-/Dokumente/Bundesnormen/NOR40147360/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40191144/hauptdokument.img2is.png
 
 ## Erläuterungen zur Wohnsitzerklärung
 

@@ -1,8 +1,6 @@
 ### Anlage A
 
-(Anm.: Die Novellierungsanweisungen Z 7 bis 10 der Novelle BGBl. I Nr. 135/2009 konnten nicht eingearbeitet werden und lauten:
-
-7. In Anlage A und D wird jeweils die Wendung „FAMILIENNAME (in Blockschrift)“ durch die Wendung „FAMILIENNAME oder NACHNAME (in Blockschrift)“ ersetzt.
+(Anm.: Die Novellierungsanweisungen Z 8 bis 10 der Novelle BGBl. I Nr. 135/2009 konnten nicht eingearbeitet werden und lauten:
 
 8. In Anlage A und C wird jeweils das Wort „Familienstand“ durch das Wort „Personenstand“ ersetzt.
 
@@ -14,7 +12,7 @@ Die Novellierungsanweisungen Z 31 und 32 der Novelle BGBl. I Nr. 16/2013 konnten
 
 32. In Anlage A wird im Feld Familienstand (bisheriges Feld Personenstand) nach der Kategorie „geschieden“ die Kategorie „Ehe aufgehoben oder für nichtig erklärt“ eingefügt und die Kategorie „aufgelöste eingetragene Partnerschaft“ durch „eingetragene Partnerschaft aufgelöst oder für nichtig erklärt“ ersetzt.)
 
-/Dokumente/Bundesnormen/NOR40147359/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40191143/hauptdokument.img1is.png
 
 ## Information für den Meldepflichtigen
 
