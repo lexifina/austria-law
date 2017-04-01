@@ -12,4 +12,4 @@ Einrichtung:
 
 Rechtsträger:
 
-| Familien- oder Nachname und Vorname | Geburtsdatum |
+| Familienname und Vorname | Geburtsdatum |

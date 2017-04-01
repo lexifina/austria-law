@@ -12,4 +12,4 @@ Einrichtung:
 
 Rechtsträger:
 
-| Laufende Nr. | Familien- oder Nachname und Vorname | Nr. in der Wählerliste |
+| Laufende Nr. | Familienname und Vorname | Nr. in der Wählerliste |
