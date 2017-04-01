@@ -1,18 +1,18 @@
 ### Anlage
 
-## LEHRPLAN DES LEHRGANGES FÜR SONDERKINDERGARTENPÄDAGOGIK
+## LEHRPLAN DES LEHRGANGES FÜR INKLUSIVE ELEMENTARPÄDAGOGIK
 
 ## (EINSCHLIESSLICH LEHRGÄNGE FÜR BERUFSTÄTIGE)
 
 ## I. ALLGEMEINES BILDUNGSZIEL
 
-Der Lehrgang für Sonderkindergartenpädagogik hat gemäß § 95 Abs. 3, § 96 Abs. 2 und § 97 Abs. 2 sowie unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, Kindergärtner oder Kindergärtnerinnen für die sonderpädagogische Erziehungs- und Bildungsarbeit mit Kleinkindern (Frühförderung) heranzubilden. Die Absolventen sollen befähigt sein, in den verschiedenen Berufsfeldern der Kleinkindpädagogik mit entsprechendem Berufswissen, Berufskönnen und Berufsethos, integrative Erziehungs- und Bildungsarbeit durch die Förderung des einzelnen Kindes im sozialen System Familie, im sozialen System Kindergarten sowie in anderen Institutionen der Kleinkinderziehung zu planen und durchzuführen.
+Der Lehrgang für Inklusive Elementarpädagogik hat gemäß § 95 Abs. 3, § 96 Abs. 2 und § 97 Abs. 2 sowie unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, Kindergärtner oder Kindergärtnerinnen für die sonderpädagogische Erziehungs- und Bildungsarbeit mit Kleinkindern (Frühförderung) heranzubilden. Die Absolventen sollen befähigt sein, in den verschiedenen Berufsfeldern der Kleinkindpädagogik mit entsprechendem Berufswissen, Berufskönnen und Berufsethos, integrative Erziehungs- und Bildungsarbeit durch die Förderung des einzelnen Kindes im sozialen System Familie, im sozialen System Kindergarten sowie in anderen Institutionen der Kleinkinderziehung zu planen und durchzuführen.
 
 Der Lehrgang soll weiters zu selbständigem Handeln in den verschiedenen Praxisfeldern der Kleinkinderziehung, zu fachkompetentem Umgang mit Eltern sowie zur interdisziplinären Zusammenarbeit befähigen.
 
 ## II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Um das allgemeine Bildungsziel zu erreichen, sind Unterrichtsveranstaltungen im Lehrgang für Sonderkindergartenpädagogik nach den Prinzipien und Methoden der Erwachsenenbildung zu gestalten. Fachspezifische Handlungskompetenz soll dadurch erwirkt werden, dass dem eigenständigen Erarbeiten von Sachzusammenhängen (allein oder in Gruppen), einem kompetenten Umgang mit Fachliteratur und einem selbständigen aufbereitenden Reflektieren der Praxiserfahrungen immer der Vorrang gegenüber bloßer Unterweisung gegeben werden muss.
+Um das allgemeine Bildungsziel zu erreichen, sind Unterrichtsveranstaltungen im Lehrgang für Inklusive Elementarpädagogik nach den Prinzipien und Methoden der Erwachsenenbildung zu gestalten. Fachspezifische Handlungskompetenz soll dadurch erwirkt werden, dass dem eigenständigen Erarbeiten von Sachzusammenhängen (allein oder in Gruppen), einem kompetenten Umgang mit Fachliteratur und einem selbständigen aufbereitenden Reflektieren der Praxiserfahrungen immer der Vorrang gegenüber bloßer Unterweisung gegeben werden muss.
 
 ## III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
@@ -32,11 +32,11 @@ Durch schulautonome Lehrplanbestimmungen kann bei Lehrgängen für Berufstätige
 
 Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 
-In der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen“ und soweit im Rahmen schulautonomer Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen geschaffen werden, sind dafür die Lehrplanbestimmungen (Bildungs- und Lehraufgabe sowie Lehrstoff) zu erlassen, wobei das Bildungsziel des Lehrganges für Sonderkindergartenpädagogik, besondere einschlägige Interessen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes zu beachten sind.
+In der verbindlichen Übung „Ergänzende Unterrichtsveranstaltungen“ und soweit im Rahmen schulautonomer Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen geschaffen werden, sind dafür die Lehrplanbestimmungen (Bildungs- und Lehraufgabe sowie Lehrstoff) zu erlassen, wobei das Bildungsziel des Lehrganges für Inklusive Elementarpädagogik, besondere einschlägige Interessen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes zu beachten sind.
 
 Falls im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände oder verbindlichen Übungen vorgenommen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung sowie die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen in Pflichtgegenständen und verbindlichen Übungen ein höheres Stundenmaß vorgesehen ist, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In allen Fällen sind in diesem Zusammenhang folgende Gesichtspunkte von grundsätzlicher Bedeutung:
 
-- 1. Auf die Bildungsaufgabe des Lehrganges für Sonderkindergartenpädagogik ist Bedacht zu nehmen.
+- 1. Auf die Bildungsaufgabe des Lehrganges für Inklusive Elementarpädagogik ist Bedacht zu nehmen.
 
 - 2. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Pflichtgegenstände und verbindlicher Übungen hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler bzw. der Studierenden sowie Bereiche des späteren Berufsfeldes berücksichtigende Erweiterung zu handeln.
 
@@ -230,7 +230,7 @@ Siehe die Bekanntmachung BGBl. Nr. 255/1992.
 
 ### Bildungs- und Lehraufgabe:
 
-Ziel des Unterrichtes im Ausbildungsbereich A ist es, den Absolventen des Lehrganges für Sonderkindergartenpädagogik theoretisches Grundlagenwissen zum Verständnis von Entstehungsbedingungen und von Erscheinungsformen von Behinderung und devianten Verhaltensweisen zu vermitteln. Weiters sollen grundlegende Kenntnisse über Möglichkeiten der Behandlung, Förderung und Unterstützung von behinderten und auffälligen Kindern und deren Angehörigen im gesellschaftlichen Kontext vermittelt werden; dadurch sollen die Schüler bzw. die Studierenden befähigt werden, adäquate pädagogische Handlungsmöglichkeiten zu entwickeln und zu verwirklichen.
+Ziel des Unterrichtes im Ausbildungsbereich A ist es, den Absolventen des Lehrganges für Inklusive Elementarpädagogik theoretisches Grundlagenwissen zum Verständnis von Entstehungsbedingungen und von Erscheinungsformen von Behinderung und devianten Verhaltensweisen zu vermitteln. Weiters sollen grundlegende Kenntnisse über Möglichkeiten der Behandlung, Förderung und Unterstützung von behinderten und auffälligen Kindern und deren Angehörigen im gesellschaftlichen Kontext vermittelt werden; dadurch sollen die Schüler bzw. die Studierenden befähigt werden, adäquate pädagogische Handlungsmöglichkeiten zu entwickeln und zu verwirklichen.
 
 Die Schüler bzw. die Studierenden sollen sich mit theoretischen Konzepten und Modellen kritisch auseinander setzen und unter Berücksichtigung der individuellen Bedürfnisse des einzelnen Kindes, deren Relevanz für die Problembewältigung im Rahmen der Praxis kennen lernen.
 
