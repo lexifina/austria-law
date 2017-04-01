@@ -2,4 +2,4 @@
 
 ## Geburtsurkunde
 
-(Anlage 4 ist als PDF dokumentiert)
+(Anm.: Anlage 4 ist als PDF dokumentiert)

@@ -2,4 +2,4 @@
 
 ## ANZEIGE DER TOTGEBURT
 
-(Anlage 3 ist als PDF dokumentiert)
+(Anm.: Anlage 3 ist als PDF dokumentiert)

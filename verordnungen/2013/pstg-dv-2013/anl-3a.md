@@ -2,4 +2,4 @@
 
 ## Angaben der Hebamme – Totgeburt
 
-(Anlage 3a ist als PDF dokumentiert)
+(Anm.: Anlage 3a ist als PDF dokumentiert)

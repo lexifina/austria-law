@@ -2,4 +2,4 @@
 
 ## TODESURSACHE
 
-(Anlage 2a ist als PDF dokumentiert)
+(Anm.: Anlage 2a ist als PDF dokumentiert)

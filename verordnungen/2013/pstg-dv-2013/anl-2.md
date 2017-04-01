@@ -2,4 +2,4 @@
 
 ## ANZEIGE DES TODES
 
-(Anlage 2 ist als PDF dokumentiert)
+(Anm.: Anlage 2 ist als PDF dokumentiert)

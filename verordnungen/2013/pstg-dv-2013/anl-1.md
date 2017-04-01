@@ -2,4 +2,4 @@
 
 ## ANZEIGE DER GEBURT
 
-(Anlage 1 ist als PDF dokumentiert)
+(Anm.: Anlage 1 ist als PDF dokumentiert)

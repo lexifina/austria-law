@@ -2,4 +2,4 @@
 
 ## Angaben der Hebamme – Geburt
 
-(Anlage 1a ist als PDF dokumentiert)
+(Anm.: Anlage 1a ist als PDF dokumentiert)
