@@ -2,4 +2,4 @@
 
 ## Zivildienst Kompetenzbilanz
 
-(Anm.: Die Anlage ist als PDF dokumentiert.)
+(Anm.: Anlage als PDF dokumentiert)
