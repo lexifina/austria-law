@@ -18,7 +18,7 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Sportlehrerinnen und Sportl
 
 ## Anlage A.2
 
-## Abschlussprüfung im Lehrgang zur Ausbildung von Lehrerinnen und Lehrern für Bewegung und Sport an Schulen
+## Befähigungsprüfung im Lehrgang zur Ausbildung von Lehrerinnen und Lehrern für Bewegung und Sport an Schulen
 
 Die Abschlussprüfung im Lehrgang zur Ausbildung von Lehrerinnen und Lehrern für Bewegung und Sport an Schulen hat zu umfassen:
 
@@ -62,9 +62,9 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Reitlehrerinnen und Reitleh
 
 - 3. Je eine praktische Prüfung in
 
-  - a) Praktisch-methodische Übungen (Lehrauftritt - Dressur),
+  - a) Praktisch-methodische Übungen (Lehrauftritt – Dressur),
 
-  - b) Praktisch-methodische Übungen (Lehrauftritt - Springen oder Vielseitigkeit).
+  - b) Praktisch-methodische Übungen (Lehrauftritt – Springen oder Vielseitigkeit).
 
 ## Anlage A.5
 
@@ -724,9 +724,9 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Reitinstruktorinnen und Rei
 
 - 3. Je eine praktische Prüfung in
 
-  - a) Praktisch-methodische Übungen (Lehrauftritt - Dressur),
+  - a) Praktisch-methodische Übungen (Lehrauftritt – Dressur),
 
-  - b) Praktisch-methodische Übungen (Lehrauftritt - Springen).
+  - b) Praktisch-methodische Übungen (Lehrauftritt – Springen).
 
 ## Anlage C.14
 
@@ -846,7 +846,7 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Instruktorinnen und Instruk
 
 - 2. Je eine praktische Prüfung in
 
-  - a) Klettern an künstlicher Wand - Eigenkönnen,
+  - a) Klettern an künstlicher Wand – Eigenkönnen,
 
   - b) Spezielle praktisch-methodische Übungen (Lehrauftritt).
 
@@ -892,7 +892,7 @@ Die Abschlussprüfung im Lehrgang zur Ausbildung von Instruktorinnen und Instruk
 
 - 3. Eine praktische Prüfung in Praktisch-methodische Übungen (Lehrauftritt).
 
-### Anlage D
+## Anlage D
 
 ## Abschlussprüfung im Lehrgang zur Ausbildung von Sport-Badewarten
 
