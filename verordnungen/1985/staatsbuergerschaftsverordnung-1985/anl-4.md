@@ -1,5 +1,5 @@
 ### Anlage 4
 
-### Bestätigung über das Ausscheiden aus dem Staatsverband
+## Bestätigung über das Ausscheiden aus dem Staatsverband
 
-(Anm.: Anlage 4 ist als PDF dokumentiert)
+(Anm.: Anlage 4 als PDF dokumentiert)
