@@ -18,7 +18,7 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Zahlungsinstituts (insb
 
 | Allgemeine Ausführungen(Zutreffendes ankreuzen) | ja | nein |
 
-| 1 | Ist das Zahlungsinstitut einer Finanzholdinggesellschaft gemäß Art. 4 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/62, ABl. Nr. L 11 vom 17.01.2015 S. 37, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | Ο | Ο |
+| 1 | Ist das Zahlungsinstitut einer Finanzholdinggesellschaft gemäß Art. 4 Nr. 20 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153, oder einer gemischten Finanzholdinggesellschaft gemäß Art. 4 Nr. 21 der Verordnung (EU) Nr. 575/2013 nachgeordnet? | Ο | Ο |
 
 Teil II
 
@@ -90,7 +90,7 @@ Teil II
 
 | Prüfungshandlungen des Abschlussprüfers: |
 
-| Prüfungsergebnis des Abschlussprüfers in Zusammenhang mit den Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung gemäß § 6 Abs. 1 Z 6 ZaDiG in Verbindung mit den §§ 40, 40a, 40b, 40c, 40d und 41 BWG sowie der Verordnung (EG) Nr. 1781/2006: |
+| Prüfungsergebnis des Abschlussprüfers in Zusammenhang mit den Sorgfaltspflichten zur Bekämpfung von Geldwäscherei und Terrorismusfinanzierung gemäß § 6 Abs. 1 Z 6 ZaDiG in Verbindung mit den §§ 4 bis 17, 19 Abs. 2, 20 bis 24, 29 und 40 Abs. 1 des Finanzmarkt-Geldwäschegesetzes (FM-GwG), BGBl. I Nr. 118/2016, sowie der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1: |
 
 | Feststellungen: | Gesetzesreferenz |
 
