@@ -978,7 +978,7 @@ i) Bemerkungen zu den Stundentafeln:
 
 - 1. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 283/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 
 - 2. Evangelischer Religionsunterricht
 
