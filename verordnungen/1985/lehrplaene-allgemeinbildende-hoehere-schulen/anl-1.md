@@ -594,7 +594,7 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40187087/image001.png | - | - | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40192764/image001.png | - | - | 3-6 | IV |
 
 | Textiles Werken 4) |
 
@@ -664,7 +664,7 @@ __________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40187087/image001.png | 2 | 2 | - | - | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40192764/image001.png | 2 | 2 | - | - | 4 | IV |
 
 | Textiles Werken 2) |
 
@@ -870,7 +870,7 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40187087/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40192764/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -992,7 +992,7 @@ _________________________
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40187087/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40192764/image001.png | 7-14 | IV |
 
 | Textiles Werken 4) |
 
@@ -1062,7 +1062,7 @@ _____________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40187087/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40192764/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1258,7 +1258,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40187087/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40187087/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40192764/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40192764/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1266,7 +1266,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40187087/image002.png |
+| /Dokumente/Bundesnormen/NOR40192764/image002.png |
 
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 
@@ -1382,7 +1382,7 @@ ___________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40187087/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40187087/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40192764/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40192764/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1390,7 +1390,7 @@ ___________________
 
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
 
-| /Dokumente/Bundesnormen/NOR40187087/image003.png |
+| /Dokumente/Bundesnormen/NOR40192764/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 
@@ -1504,7 +1504,7 @@ _________________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40187087/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40187087/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40192764/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40192764/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1512,7 +1512,7 @@ _________________________
 
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
 
-| /Dokumente/Bundesnormen/NOR40187087/image003.png |
+| /Dokumente/Bundesnormen/NOR40192764/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 
@@ -1636,7 +1636,7 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt “För
 
 ### 1. bis 4. Klasse:
 
-(Anm.: siehe Anlage 1 der Bekanntmachung BGBl. II Nr. 571/2003)
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 
 ### 5. bis 8. Klasse:
 
@@ -7434,23 +7434,23 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 
 - – Definieren von sin
 
-/Dokumente/Bundesnormen/NOR40187087/image004.png
+/Dokumente/Bundesnormen/NOR40192764/image004.png
 
   , cos
 
-/Dokumente/Bundesnormen/NOR40187087/image004.png
+/Dokumente/Bundesnormen/NOR40192764/image004.png
 
   , tan
 
-/Dokumente/Bundesnormen/NOR40187087/image004.png
+/Dokumente/Bundesnormen/NOR40192764/image004.png
 
   für 0°
 
-/Dokumente/Bundesnormen/NOR40187087/image005.png
+/Dokumente/Bundesnormen/NOR40192764/image005.png
 
-/Dokumente/Bundesnormen/NOR40187087/image004.png
+/Dokumente/Bundesnormen/NOR40192764/image004.png
 
-/Dokumente/Bundesnormen/NOR40187087/image005.png
+/Dokumente/Bundesnormen/NOR40192764/image005.png
 
   360°
 
@@ -7592,7 +7592,7 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 
 - – Definieren des bestimmten Integrals, Deuten einer Summe von “sehr kleinen Produkten” der Form f(x) .
 
-/Dokumente/Bundesnormen/NOR40187087/image006.png
+/Dokumente/Bundesnormen/NOR40192764/image006.png
 
   x als Nährungswert des bestimmten Integrals
 
@@ -7610,7 +7610,7 @@ Die im Lehrstoff formulierten Tätigkeiten und Inhalte sind zwar bestimmten Bere
 
 - – Lösen von einfachen Differentialgleichungen, insbesondere y` = k
 
-/Dokumente/Bundesnormen/NOR40187087/image007.png
+/Dokumente/Bundesnormen/NOR40192764/image007.png
 
   y
 
