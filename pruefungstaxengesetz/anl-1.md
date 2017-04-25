@@ -244,7 +244,7 @@
 
 | für den praktischen Teil an den übrigen berufsbildenden höheren Schulen | 6,3 |
 
-| für das gesamte Prüfungsgebiet „Projekt“ für die ersten 10 Stunden | 11,1 |
+| für das gesamte Prüfungsgebiet „Projekt“ oder „Betriebswirtschaftliche Fachklausur als fächerübergreifende Projektarbeit“ für die ersten 10 Stunden | 11,1 |
 
 | (bei mehreren Prüfer/innen gebührt dieser Betrag nach dem zeitlichen Anteil ihrer jeweiligen Prüfungstätigkeit an der Gesamtdauer des Prüfungsgebietes „Projekt“) |
 
