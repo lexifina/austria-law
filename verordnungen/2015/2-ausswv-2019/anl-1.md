@@ -2,4 +2,4 @@
 
 ### Waffenembargoländer
 
-Armenien, Aserbaidschan, Belarus, Birma/Myanmar, Côte d´Ivoire, Demokratische Republik Kongo, Demokratische Volksrepublik Korea, Eritrea, Irak, Iran, Libanon, Liberia, Libyen, Russland, Simbabwe, Somalia, Sudan, Südsudan, Zentralafrikanische Republik.
+Armenien, Aserbaidschan, Belarus, Birma/Myanmar, Demokratische Republik Kongo, Demokratische Volksrepublik Korea, Eritrea, Irak, Iran, Libanon, Libyen, Russland, Simbabwe, Somalia, Sudan, Südsudan, Zentralafrikanische Republik.
