@@ -16,7 +16,11 @@
 
   - 1.6 Hauptwirtschaftstätigkeit;
 
-  - 1.7 Berichtszeitraum.
+  - 1.7 Subjektidentifikationsnummer der Finanzbehörde;
+
+  - 1.8 Steuernummer(n);
+
+  - 1.9 Berichtszeitraum.
 
 - 2. Unselbständig Beschäftigte im Durchschnitt des Berichtszeitraumes:
 
@@ -32,9 +36,9 @@
 
     - 2.5.1 Zahl der Lehrlinge;
 
-    - 2.5.2 Zahl der sonstigen Auszubildenden;
+    - 2.5.2 Zahl der Krankenpflegeschüler;
 
-  - 2.6 Zahl der teilzeitbeschäftigten Auszubildenden in Vollzeiteinheiten.
+  - 2.6 Zahl der unselbständig Beschäftigten, die den Regelungen des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG) unterliegen.
 
 - 3. Arbeitsvolumen im Berichtszeitraum:
 
@@ -53,6 +57,10 @@
     - 3.2.2 Zahl der bezahlten Stunden von Teilzeitbeschäftigten (ohne 3.2.3);
 
     - 3.2.3 Zahl der bezahlten Stunden von Auszubildenden;
+
+    - 3.2.4 Jährliche Zahl der bezahlten Ausfallstunden wegen Krankheit und Kuraufenthalt;
+
+    - 3.2.5 Jährliche Zahl der bezahlten Ausfallstunden wegen Urlaub und sonstiger Fehlzeiten;
 
   - 3.3 Wochenarbeitszeit und -tage, Arbeitsstunden und Ausfalltage:
 
@@ -80,7 +88,7 @@
 
       - 3.3.3.3 Jährliche Zahl der bezahlten Mehr- und Überstunden von Auszubildenden;
 
-      - 3.3.4 Jährliche Zahl der unbezahlten Stunden insgesamt:
+    - 3.3.4 Jährliche Zahl der unbezahlten Stunden insgesamt:
 
       - 3.3.4.1 Jährliche Zahl der unbezahlten Stunden von Vollzeitbeschäftigten (ohne 3.3.4.3);
 
@@ -100,58 +108,50 @@
 
 - 4. Arbeitskosten im Berichtszeitraum:
 
-  - 4.1 Arbeitskosten ohne jene für Lehrlinge und sonstige Auszubildende:
+  - 4.1 Arbeitskosten einschließlich jener für Lehrlinge und sonstige Auszubildende:
 
-    - 4.1.1 Summe der Bruttoentgelte (ohne 4.1.4):
+    - 4.1.1 Summe der Bruttoentgelte:
 
-      - 4.1.1.1 Darunter: Nicht mit den laufenden Bezügen ausbezahlte sonstige Bezüge (ohne 4.1.4);
+      - 4.1.1.1 Darunter: Nicht mit den laufenden Bezügen ausbezahlte sonstige Bezüge (ohne 4.1.1.8, und 4.1.1.9);
 
-      - 4.1.1.2 Darunter: Entgeltfortzahlungen bei Krankheit;
+      - 4.1.1.2 Darunter: Entgeltfortzahlungen bei Kurzarbeit;
 
-      - 4.1.1.3 Darunter: Entgelte für sonstige Ausfallstunden;
+      - 4.1.1.3 Darunter: Bezüge für Beamte des Bundes, der Länder und Gemeinden;
 
-      - 4.1.1.4 Darunter: Entgeltfortzahlungen bei Kurzarbeit;
+      - 4.1.1.4 Darunter: Summe der Leistungen zur Vermögensbildung;
 
-      - 4.1.1.5 Darunter: Bezüge für Beamte des Bundes, der Länder und Gemeinden;
+      - 4.1.1.5 Darunter: Dienst(Firmen-)wohnungen;
 
-    - 4.1.2 Summe der Leistungen zur Vermögensbildung;
+      - 4.1.1.6 Darunter: Dienst(Firmen-)kraftfahrzeuge;
 
-    - 4.1.3 Summe der Sachbezüge:
+      - 4.1.1.7 Darunter: Sonstige Sachbezüge
 
-      - 4.1.3.1 Darunter: Dienst(Firmen-)wohnungen;
+      - 4.1.1.8 Darunter: Gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
 
-      - 4.1.3.2 Darunter: Dienst(Firmen-)kraftfahrzeuge;
+      - 4.1.1.9 Darunter: Nicht gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
 
-    - 4.1.4 Summe der Bezüge, die bei Beendigung des Arbeitsverhältnisses anfallen:
+    - 4.1.2 Summe der tatsächlichen Arbeitgeber-Sozialbeiträge:
 
-      - 4.1.4.1 Gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
+      - 4.1.2.1 Gesetzliche Sozialbeiträge (ohne 4.1.2.2 und 4.1.2.4);
 
-      - 4.1.4.2 Nicht gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses;
+      - 4.1.2.2 Dienstgeberbeitrag zum Familienlastenausgleichsfonds (DB zum FLAF) inklusive Zuschlag zum Dienstgeberbeitrag (DZ);
 
-    - 4.1.5. Summe der tatsächlichen Arbeitgeber-Sozialbeiträge:
+      - 4.1.2.3 Kollektivvertragliche, vertragliche und freiwillige Sozialbeiträge;
 
-      - 4.1.5.1 Gesetzliche Sozialbeiträge (ohne 4.1.5.2);
+      - 4.1.2.4 Zuschläge für die Sachbereiche Urlaub, Abfertigung, Winterfeiertagsregelung und Überbrückungsgeld an die Bauarbeiter-Urlaubs- und Abfertigungskasse (BUAK)
 
-      - 4.1.5.2 Dienstgeberbeitrag zum Familienlastenausgleichsfonds (DB zum FLAF) inklusive Zuschlag zum Dienstgeberbeitrag (DZ);
-
-      - 4.1.5.3 Kollektivvertragliche, vertragliche und freiwillige Sozialbeiträge;
-
-    - 4.1.6 Summe der sonstigen unterstellten Arbeitgeber-Sozialbeiträge bzw. –aufwendungen;
+    - 4.1.3 Summe der sonstigen unterstellten Arbeitgeber-Sozialbeiträge bzw. -aufwendungen;
 
   - 4.2 Arbeitskosten für Lehrlinge und sonstige Auszubildende:
 
-    - 4.2.1 Summe aus: Bruttoentgelte (analog 4.1.1), Leistungen zur Vermögensbildung (analog 4.1.2), Sachbezüge (analog 4.1.3) und die nicht gesetzlich oder kollektivvertraglich geregelten Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.2);
-
-    - 4.2.2 Summe aus: Arbeitgeber-Sozialbeiträge und -Sozialaufwendungen (analog 4.1.5 und 4.1.6) sowie gesetzlich oder kollektivvertraglich geregelte Bezüge bei Beendigung des Arbeitsverhältnisses (analog 4.1.4.1);
+    - 4.2.1 Bruttoentgelte (analog 4.1.1);
 
   - 4.3 Arbeitskosten für alle unselbständig Beschäftigten:
 
     - 4.3.1 Berufliche Aus- und Weiterbildung;
 
-    - 4.3.2. Kommunalsteuern;
+    - 4.3.2 Steuern und Abgaben;
 
-    - 4.3.3 Sonstige Steuern und Abgaben;
-
-    - 4.3.4 Sonstige Aufwendungen;
+    - 4.3.3 Sonstige Aufwendungen;
 
   - 4.4 Lohnkostenbezogene Zuschüsse.
