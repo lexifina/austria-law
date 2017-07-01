@@ -110,15 +110,15 @@
 
 | Katastralgemeinde: | Lichtenwörth (23419) |
 
-| Grundstücksnummern: | 806/1, 806/14, 806/21 |
+| Grundstücksnummern: | 802/51,806/21 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 27.3.1991 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 28.6.1991 |
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 | ALTLAST N8: St. Georgi Stollen |
 
@@ -374,9 +374,9 @@
 
 | Datum der Altlastausweisung: | 26.5.1995 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | – |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | – |
 
 | ALTLAST N25: Hutter-Deponie |
 
@@ -790,9 +790,9 @@
 
 | Datum der Altlastausweisung: | 24.6.2002 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 16.9.2002 |
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 | ALTLAST N50: Betriebsdeponie Wilhelmsburger Eisenwerke |
 
@@ -910,13 +910,13 @@
 
 | ALTLAST N57: Deponie Wienerberger |
 
-| Bezirk: | Wien Umgebung |
+| Bezirk*):: | Bruck an der Leitha |
 
 | Gemeinde: | Leopoldsdorf |
 
 | Katastralgemeinde: | Leopoldsdorf (05210) |
 
-| Grundstücksnummern: | 266/1 |
+| Grundstücksnummern**): | .102, 266/1, 266/9 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -925,6 +925,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.3.2006 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. **) Mit der Verordnung BGBl. II Nr. 186/2017 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .102 und 266/9 wurden ergänzt. |
 
 | ALTLAST N58: Heferlbach |
 
@@ -1036,9 +1038,9 @@
 
 | Datum der Altlastausweisung: | 15.10.2009 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | – |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | – |
 
 | ALTLAST N65: Deponie OMV – Zwölfaxing |
 
@@ -1210,13 +1212,13 @@
 
 | ALTLAST N78: Deponie Ortner |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | Bruck an der Leitha |
 
 | Gemeinde: | Leopoldsdorf |
 
 | Katastralgemeinde: | Leopoldsdorf (05210) |
 
-| Grundstücksnummern: | 66/1, 66/298, 66/334, 66/427, 66/428, 66/565, 66/566, 66/567, 66/568, 66/572, 66/574, 66/581 |
+| Grundstücksnummern**): | 66/1, 66/298, 66/427, 66/428, 66/568, 66/572, 66/574, 66/581 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -1225,6 +1227,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. **) Mit der Verordnung BGBl. II Nr. 186/2017 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 66/334, 66/565, 66/566 und 66/567 wurden gestrichen. |
 
 | ALTLAST N79: Lechnergrube |
 
@@ -1243,3 +1247,33 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
+
+| ALTLAST N80: Flammgrube |
+
+| Bezirk: | Bruck an der Leitha |
+
+| Gemeinde: | Schwechat |
+
+| Katastralgemeinde: | Mannswörth (05211) |
+
+| Grundstücksnummern: | 659 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2017 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |
+
+| ALTLAST N81: Deponie Wienerberger-Ortner |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Leopoldsdorf Leopoldsdorf (05210) 116/5, 118/5, 251/3 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2017 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |

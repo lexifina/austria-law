@@ -446,15 +446,15 @@
 
 | Katastralgemeinde: | Viechtwang (42163) |
 
-| Grundstücksnummern: | .457, .481 |
+| Grundstücksnummern: | .457, .481, 892 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 31.7.1995 |
 
-| Prioritätenklasse: | 1 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 23.8.1996 |
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 | ALTLAST O27: Königswieser Maschinenbau |
 
@@ -768,9 +768,9 @@
 
 | Datum der Altlastausweisung: | 16.12.1999 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | – |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | – |
 
 | ALTLAST O45: Imprägnieranstalt Enns |
 
@@ -818,17 +818,15 @@
 
 | ALTLAST O48: Spattgrube |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Linz-Land Enns Enns (45102) 1143/15, 1149/1, 1149/6, 1149/7, 1149/8, 1149/9, 1149/10, 1149/12, 1149/20, 1149/22, 1149/23, 1149/24, 1149/25, 1149/26, 1149/29, 1149/31, 1149/32, 1149/33, 1149/34, 1149/35, 1149/36, 1149/37, 1149/38, 1149/39, 1149/40, 1149/41, 1149/42, 1149/43, 1149/44, 1149/45, 1149/46, 1149/47, 1149/48, 1149/49, 1149/50, 1149/51, 1149/52, 1149/53, 1149/54, 1149/55, 1149/56, 1149/57, 1149/58, 1149/59, 1149/60, 1149/61, 1149/62, 1149/63, 1149/64 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz-Land Enns Enns (45102) 1149/1, 1149/6, 1149/7, 1149/8, 1149/9, 1149/10, 1149/12, 1149/13, 1149/61, 1149/62, 1149/63, 1149/64, 1149/65, 1149/66, 1149/67, 1149/68, 1149/69, 1149/70, 1149/71, 1149/72, 1149/73 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 21.12.2000 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.8.2001 |
-
-| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1149/11 wurde gestrichen, die Grundstücksnummern 1149/62, 1149/63 und 1149/64 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 | ALTLAST O49: Zwidl Grube |
 
@@ -1299,3 +1297,15 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.5.2013 |
+
+| ALTLAST O79: Deponie Fischen |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz-Land Neuhofen an der Krems Fischen (45508) 483, 500, 505/2 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2017 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |

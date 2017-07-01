@@ -58,17 +58,15 @@
 
 | ALTLAST T5: Dachpappenfabrik Rum |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Arzl (81103) .387, .388, 856, 857/2, 858/2, 2351 Rum Rum (81014) 651/1, 660/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Innsbruck Innsbruck Arzl (81103) .387, .388, 758/8, 856, 857/2, 858/2, 2351 Rum Rum (81014) 651/1, 660/1 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 13.7.1992 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.9.2003 |
-
-| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .387, .388, 856, 857/2 und 2351 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 | ALTLAST T6: PAM/Troppacher |
 
@@ -223,3 +221,15 @@
 | Datum der Prioritätenklassifizierung: | 1.2.2016 |
 
 | *) Mit der Verordnung BGBl. II Nr. 199/2016 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 1119, 1125 und 2373/1 wurden ergänzt und die Grundstücknummer 373/1 wurde gestrichen. |
+
+| ALTLAST T18: Edelmetallscheideanstalt Absam |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Innsbruck-Land Absam Absam (81001) 2028/220 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.7.2017 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |

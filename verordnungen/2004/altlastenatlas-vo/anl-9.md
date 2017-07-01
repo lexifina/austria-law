@@ -186,17 +186,15 @@
 
 | ALTLAST W15: Langes Feld |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Floridsdorf Wien, Floridsdorf Leopoldau (1613) 2449, 2465, 2466, 2467, 2468, 2469, 2470, 2471, 2472, 2473, 2474, 2475, 2476, 2477, 2478, 2479, 2480, 2481, 2482, 2483, 2484, 2485, 2486, 2487, 2488, 2489, 2490, 2491, 2492, 2493, 2494, 2495, 2496, 2497, 2498, 2499, 2535, 2536 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Floridsdorf Wien, Floridsdorf Leopoldau (01613) 2449, 2465, 2466, 2467, 2468, 2469, 2470, 2471, 2472, 2473, 2474, 2475, 2476, 2477, 2478, 2479, 2480, 2481, 2482, 2483, 2484, 2485, 2486, 2487, 2488, 2489, 2490, 2491, 2492, 2493, 2494, 2495, 2496, 2497, 2498, 2499, 2535, 2536 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 31.8.1992 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 6.11.1992 |
-
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 3469 wurde gestrichen, die Grundstücksnummer 2449 wurde ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.7.2017 |
 
 | ALTLAST W16: Rembrandtin Donaufelderstraße |
 
@@ -284,9 +282,9 @@
 
 | Datum der Altlastausweisung: | 1.6.2005 |
 
-| Prioritätenklasse: | - |
+| Prioritätenklasse: | – |
 
-| Datum der Prioritätenklassifizierung: | - |
+| Datum der Prioritätenklassifizierung: | – |
 
 | *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 423/4, 423/5, 423/6 wurden gestrichen. |
 
@@ -361,3 +359,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.2.2016 |
+
+| ALTLAST W29: Gaswerk Erdberg |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Landstraße Wien, Landstraße Landstraße (01006) 2224/3 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.7.2017 |
+
+| Prioritätenklasse: | – |
+
+| Datum der Prioritätenklassifizierung: | – |
