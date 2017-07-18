@@ -6,6 +6,8 @@
 
 | 1. | Land- und forstwirtschaftliche Urproduktion (§ 5 des Landarbeitsgesetzes 1984) | § 23 Abs. 1 Z 1 |
 
+| 1.1 | das Einstellen von höchstens 25 Einstellpferden, sofern höchstens 2 Einstellpferde pro ha landwirtschaftlich genutzter Fläche gehalten werden und diese Flächen sich in der Region befinden, gemäß § 2 Abs. 3 Z 4 GewO 1994 | § 23 Abs. 1 Z 3 |
+
 | 2. | Gewerbliche Nutztierhaltung und Pflanzenproduktion: |
 
 | 2.1 | Gewerbliche Nutztierhaltung einschließlich Lohnmast (§ 21 Abs. 1 Z 2 EStG 1988 in Verbindung mit § 30 Abs. 3 bis 7 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
