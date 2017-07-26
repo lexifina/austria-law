@@ -38,7 +38,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
 
 - 3. Zugang zum Markt:
 
-  - a) gewerberechtliche Vorschriften des Binnenschiffahrtsgewerbes,
+  - a) gewerberechtliche Vorschriften des Binnenschifffahrtsgewerbes,
 
   - b) Beförderungsdokumente,
 
@@ -60,7 +60,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
 
   - a) Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr,
 
-  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schiffahrtspolizeirecht,
+  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schifffahrtspolizeirecht,
 
   - c) Besatzungsvorschriften,
 
@@ -76,7 +76,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
 
   - c) kombinierter Verkehr zwischen Landverkehrsträgern und Schiff mit seinen verschiedenen Techniken sowie Ro/Ro-Verkehr (in Verbindung mit Landverkehrsträgern),
 
-  - d) wichtigste schiffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
+  - d) wichtigste schifffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
 
 B. Personenbeförderung mit Fahrzeugen, die für die Beförderung von mehr als 12 Fahrgästen zugelassen sind
 
@@ -114,7 +114,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
 
   - a) Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr,
 
-  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schiffahrtspolizeirecht,
+  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schifffahrtspolizeirecht,
 
   - c) Besatzungsvorschriften,
 
@@ -124,7 +124,7 @@ Für die Ausübung des Gewerbes erforderliche Kenntnisse im Zivil-, Handels-, So
 
   - a) Bestimmungen, die auf Grund einzelstaatlicher Rechtsvorschriften, gemeinschaftlicher Regeln und internationaler Übereinkommen und Abkommen für den Binnenschiffsverkehr zwischen den EWR-Mitgliedsstaaten sowie zwischen dem EWR und Drittländern gelten, insbesondere auf den Gebieten der Beförderungspreise und -bedingungen,
 
-  - b) wichtigste schiffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
+  - b) wichtigste schifffahrtspolizeiliche Vorschriften in den Mitgliedsstaaten.
 
 C. Personenbeförderung mit Fahrzeugen, die für die Beförderung von bis zu 12 Fahrgästen zugelassen sind
 
@@ -146,6 +146,6 @@ Beförderungspreise und -bedingungen.
 
   - a) Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr,
 
-  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schiffahrtspolizeirecht,
+  - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schifffahrtspolizeirecht,
 
   - c) Unfallverhütung und bei Unfällen oder anderen Zwischenfällen zu ergreifende Maßnahmen.
