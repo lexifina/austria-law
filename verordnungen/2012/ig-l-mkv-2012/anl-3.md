@@ -1,8 +1,10 @@
 ### Anlage 3: Trendmessstellen
 
-| Zone | Standorttyp | Messstelle | SO2 | PM10 | NO2, NOx | CO | Benzol | PM2,5 | B(a)P | Pb |
+| Zone | Standorttyp | Messstelle | SO2 | PM10 | NO2, NOx | CO | Benzol | PM2,5 | B(a)P | Pb | As | Cd | Ni |
 
-| B | ländlicher Hintergrund | Illmitz | x | x | x | x | x | x | x |
+| B | ländlicher Hintergrund | Illmitz | x | x | x | x | x | x | x | x | x | x |
+
+| K | industrienah | Arnoldstein | x | x | x |
 
 | K | Großstadt, städtischer Hintergrund | Klagenfurt Sterneckstraße | x | x | x | x |
 
@@ -12,13 +14,15 @@
 
 | K | ländlicher Hintergrund | Obervellach | x | x |
 
+| K | industrienah | Treibach | x | x |
+
 | K | ländlicher Hintergrund | Vorhegg | x | x | x | x |
 
-| N | Kleinstadt, Einflussbereich von Bratislava | Hainburg | x | x | x |
+| N | Kleinstadt, Einflussbe-reich von Bratislava | Hainburg | x | x | x |
 
-| N | Stadtnaher ländl. Hintergrund | Stixneusiedl | x | x | x |
+| N | stadtnaher ländlicher Hintergrund | Stixneusiedl | x | x | x |
 
-| N | ländlicher Hintergrund | Heidenreichstein | x | x | x |
+| N | ländlicher Hintergrund | Heidenreich-stein | x | x | x |
 
 | N | Kleinstadt, städtischer Hintergrund | Mödling | x | x | x |
 
@@ -38,7 +42,7 @@
 
 | O | ländlicher Hintergrund | Zöbelboden | x | x | x |
 
-| O-L | Großstadt, verkehrs- und industrienah | Linz Neue Welt | x | x | x | x | x | x | x |
+| O-L | Großstadt, verkehrs- und industrienah | Linz Neue Welt | x | x | x | x | x | x | x | x | x | x |
 
 | O-L | Großstadt, städtischer Hintergrund | Linz Stadtpark | x | x | x |
 
@@ -46,50 +50,50 @@
 
 | S | Großstadt, verkehrsnah | Salzburg Rudolfsplatz | x | x | x | x | x | x |
 
-| S | Großstadt, städtischer Hintergrund | Salzburg Lehen | x | x | x | x |
+| S | Großstadt, städtischer Hintergrund | Salzburg Lehener Park | x | x | x | x |
 
 | S | Kleinstadt, städtischer Hintergrund | Tamsweg Untere Postgasse | x | x |
 
-| S | Ländliches Siedlungsgebiet | Zederhaus | x | x |
+| S | Ländliches Siedlungs-gebiet | Zederhaus | x | x |
 
 | St | Kleinstadt, städtischer Hintergrund | Leoben Zentrum | x | x |
 
 | St | Kleinstadt, städtischer Hintergrund | Köflach | x | x | x |
 
-| St | Kleinstadt, industrienah | Leoben Donawitz | x | x | x | x | x |
+| St | Kleinstadt, industrienah | Leoben Donawitz | x | x | x | x | x | x | x | x |
 
 | St | ländlicher Hintergrund | Klöch | x | x | x |
 
 | St | Kleinstadt, städtischer Hintergrund | Liezen | x | x |
 
-| St-G | Großstadt, städtischer Hintergrund Stadtrand | Graz Nord | x | x | x |
+| St-G | Großstadt, städtischer Hintergrund, Stadtrand | Graz Nord | x | x | x |
 
-| St-G | Großstadt, städtischer Hintergrund Stadtrand | Graz Süd | x | x | x | x |
+| St-G | Großstadt, industrienah, Stadtrand | Graz Süd | x | x | x | x | x | x | x |
 
 | St-G | Großstadt, verkehrsnah | Graz Don Bosco | x | x | x | x |
 
-| T | Kleinstadt, industrienah | Brixlegg Innweg | x | x | x |
+| T | Kleinstadt, industrienah | Brixlegg Innweg | x | x | x | x | x | x |
 
 | T | Großstadt, städtischer Hintergrund | Innsbruck Zentrum | x | x | x | x | x | x | x |
 
-| T | verkehrsnah Autobahn | Vomp Raststätte A12 | x | x |
+| T | verkehrsnah, Autobahn | Vomp Raststätte A12 | x | x |
 
 | T | Kleinstadt, städtischer Hintergrund | Kufstein Prax-marerstraße | x | x |
 
-| T | Kleinstadt, verkehrsnah | Lienz Amlacherkreuzung | x | x | x |
+| T | Kleinstadt, verkehrsnah | Lienz Amlacher-kreuzung | x | x |
 
-| V | verkehrsnah, Wohngebiet | Dornbirn Stadtstraße | x | x | x |
+| V | verkehrsnah, Wohngebiet | Dornbirn Stadtstraße | x | x | x | x |
 
 | V | verkehrsnah | Wald am Arlberg | x |
 
 | W | Großstadt, städtischer Hintergrund, Zentrum | Wien Stephansplatz | x | x |
 
-| W | Großstadt, städtischer Hintergrund, Zentrum | Wien Währinger Gürtel | x | x | x | x |
+| W | Großstadt, städtischer Hintergrund, Zentrum | Wien AKH | x | x | x | x |
 
 | W | Großstadt, städtischer Hintergrund, Stadtrand | Wien Kendlerstraße | x | x |
 
-| W | Großstadt, verkehrsnah Autobahn | Wien Rinnböckstraße | x | x | x | x | x |
+| W | Großstadt, verkehrsnah, Autobahn | Wien A 23-Wehlistraße | x | x | x | x | x |
 
-| W | Großstadt, verkehrsnah Durchzugsstraße | Wien Hietzinger Kai | x | x |
+| W | Großstadt, verkehrsnah, Durchzugs-straße | Wien Hietzinger Kai | x | x |
 
-| W | Großstadt, verkehrsnah innerstädtisch | Wien Taborstraße | x | x |
+| W | Großstadt, verkehrsnah, innerstädt-isch | Wien Taborstraße | x | x |
