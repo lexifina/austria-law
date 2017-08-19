@@ -46,8 +46,6 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 
 | Chem. Sauerstoffbedarf (CSB) ber. als O2 l) | 130 mg/l | – |
 
-| Adsorb. org. geb. Halogene (AOX) ber. als Cl m) | 0,5 mg/l | 0,5 mg/l |
-
 | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
@@ -73,5 +71,3 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 - k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
 
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-
-- m) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Die Emissionsbegrenzung für den Parameter AOX gilt im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung auch als eingehalten, wenn der Wasserrechtsbehörde nachgewiesen wird, dass die eingesetzten Hilfs- oder Zusatzstoffe (zB Kühlschmiermittel) keine halogenierten Kohlenwasserstoffe enthalten.
