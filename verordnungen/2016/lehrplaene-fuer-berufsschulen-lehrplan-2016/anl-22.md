@@ -884,15 +884,7 @@ Waffenkonstruktionen. Waffenbaugruppen. Technische Zeichnungen.
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
-
-- – eine Projektidee entwickeln, die Projektziele formulieren, einen Projektplan mit Meilensteinen aufstellen sowie die zur Projektrealisierung erforderlichen Ressourcen aufzeigen,
-
-- – ein Projektteam unter Berücksichtigung der Sozialformen des Arbeitsprozesses zusammenstellen, Teilaufgaben für ein Projekt festlegen und diese auf die einzelnen Projektmitglieder verteilen,
-
-- – aufgrund eines Projektplanes eine To-do-Liste erstellen und argumentieren,
-
-- – für ein Projekt die Querverbindungen zu allgemein bildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung berücksichtigen.
+Die Schülerinnen und Schüler können projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 

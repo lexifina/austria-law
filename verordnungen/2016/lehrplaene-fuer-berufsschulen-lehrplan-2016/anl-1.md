@@ -598,6 +598,16 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu den einzelnen Kompetenzbereichen und den dazu gehörenden Lehrstoffinhalten lösen.
 
+### Schularbeiten:
+
+Bei mindestens 20 Unterrichtsstunden auf der betreffenden Schulstufe:
+
+Eine Schularbeit (je nach Bedarf ein- oder zweistündig).
+
+Bei mindestens 40 Unterrichtsstunden auf der betreffenden Schulstufe:
+
+Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
+
 ### Betriebswirtschaftlicher Unterricht
 
 ### ANGEWANDTE WIRTSCHAFTSLEHRE

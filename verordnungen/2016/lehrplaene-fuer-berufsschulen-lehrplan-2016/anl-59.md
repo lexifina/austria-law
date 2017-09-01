@@ -778,7 +778,7 @@ Die Schülerinnen und Schüler
 
 - – können Herstellung, Zurichtung, Warmaufrichtung sowie Vernagelung und Vernietung von Hufeisen erklären, erforderliche Endarbeiten aufzeigen sowie notwendige Arbeitsschritte planen und präsentieren,
 
-- – können die Prüfung von Hufbeschlägen sowohl im statistischen als auch im dynamischen Zustand des Pferdes beschreiben,
+- – können die Prüfung von Hufbeschlägen sowohl im statischen als auch im dynamischen Zustand des Pferdes beschreiben,
 
 - – kennen Kriterien zur Beurteilung der Hornqualität sowie berufsrelevante Erkrankungen bei Pferden, können krankhaft veränderte Hufe beschreiben und beurteilen sowie Maßnahmen zur Hufpflege und erforderliche Spezialhufbeschläge beschreiben und begründen,
 

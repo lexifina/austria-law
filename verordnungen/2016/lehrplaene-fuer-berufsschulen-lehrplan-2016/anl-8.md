@@ -1140,6 +1140,22 @@ Die Schülerinnen und Schüler können
 
 Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Ergonomie. Gesundheitsförderung. Mess- und Prüfmittel, Werkzeuge, Maschinen, Geräte und Werkstattausrüstungen. Überprüfung von elektrischen, elektronischen, mechatronischen und mechanischen Bauteilen. Sicht-, Tast-, Geräusch- und Geruchsprüfungen. Fahrzeugteilsysteme. Systemkomponenten. Zusatzaggregate.
 
+### Kompetenzbereich Projektpraktikum
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können
+
+- – einen Projektplan unter Einbeziehung von Maßnahmen zur Qualitätssicherung umsetzen, bedarfsbezogen anpassen und den Informationsfluss zwischen den einzelnen Projektmitgliedern steuern,
+
+- – Teile eines Projektes in der berufsbezogenen Fremdsprache entwickeln und erläutern,
+
+- – die Durchführung und die Ergebnisse eines Projektes dokumentieren, reflektieren, evaluieren und präsentieren sowie Verbesserungsvorschläge aufzeigen.
+
+### Lehrstoff:
+
+Projektdurchführung. Projektdokumentation. Projektpräsentation. Projektevaluation.
+
 ### FREIGEGENSTÄNDE
 
 ### LEBENDE FREMDSPRACHE

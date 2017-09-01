@@ -2,7 +2,7 @@
 
 ### RAHMENLEHRPLAN FÜR DEN LEHRBERUF
 
-### ISOLIERMONTEUR/ISOLIERMONTEURIN
+### WÄRME-, KÄLTE-, SCHALL- UND BRANDSCHUTZTECHNIK
 
 ### I. STUNDENTAFEL
 
@@ -722,7 +722,7 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 ### ISOLIERTECHNIK
 
-### Kompetenzbereich Dämmung
+### Kompetenzbereich Wärme-, Kälte- und Schalldämmung
 
 ### Bildungs- und Lehraufgabe:
 
@@ -760,7 +760,7 @@ Die Schülerinnen und Schüler
 
 Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Ergonomie. Werkzeuge, Arbeitsbehelfe, Maschinen, Vorrichtungen und Geräte. Befestigungs- und Verarbeitungstechniken. Wärme-, Kälte- und Schalldämmung. Dämmsysteme für Außenanlagen. Prüf- und Warnpflicht. Schadensvermeidung.
 
-### Kompetenzbereich Brandschutz
+### Kompetenzbereich Brandschutztechnik
 
 ### Bildungs- und Lehraufgabe:
 
@@ -798,7 +798,7 @@ Projektkonzeption. Projektplanung.
 
 ### ANGEWANDTE MATHEMATIK
 
-### Kompetenzbereich Dämmung
+### Kompetenzbereich Wärme-, Kälte- und Schalldämmung
 
 ### Bildungs- und Lehraufgabe:
 
@@ -832,7 +832,7 @@ Dämmstärken. Materialbedarf. Bauphysikalische Berechnungen.
 
 Bauphysikalische Berechnungen.
 
-### Kompetenzbereich Brandschutz
+### Kompetenzbereich Brandschutztechnik
 
 ### Bildungs- und Lehraufgabe:
 
@@ -874,7 +874,7 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 ### FACHZEICHNEN
 
-### Kompetenzbereich Dämmung
+### Kompetenzbereich Wärme-, Kälte- und Schalldämmung
 
 ### Bildungs- und Lehraufgabe:
 
@@ -894,7 +894,7 @@ Die Schülerinnen und Schüler können
 
 Naturaufnahmen. Freihandskizzen. Montagepläne. Detailpläne. Materialauszüge.
 
-### Kompetenzbereich Brandschutz
+### Kompetenzbereich Brandschutztechnik
 
 ### Bildungs- und Lehraufgabe:
 
@@ -916,7 +916,7 @@ Projektspezifische Arbeitsaufträge.
 
 ### TECHNISCHE LABORATORIUMSÜBUNGEN
 
-### Kompetenzbereich Dämmung
+### Kompetenzbereich Wärme-, Kälte- und Schalldämmung
 
 ### Bildungs- und Lehraufgabe:
 
@@ -944,7 +944,7 @@ Die Schülerinnen und Schüler können
 
 Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Mess- und Prüfgeräte. Messtechnische Übungen. Werkstoffprüfung.
 
-### Kompetenzbereich Brandschutz
+### Kompetenzbereich Brandschutztechnik
 
 ### Bildungs- und Lehraufgabe:
 
@@ -974,7 +974,7 @@ Projektspezifische Arbeitsaufträge.
 
 ### ISOLIERTECHNISCHES PRAKTIKUM
 
-### Kompetenzbereich Dämmung
+### Kompetenzbereich Wärme-, Kälte- und Schalldämmung
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1000,7 +1000,7 @@ Die Schülerinnen und Schüler können
 
 Sicherheitsvorschriften. Umwelt-, Hygiene- und Qualitätsstandards. Gesundheitsförderung. Ergonomie. Werkzeuge, Maschinen und Geräte. Bearbeitungs- und Verbindungstechniken. Montage von Dämmstoffen und Ummantelungen.
 
-### Kompetenzbereich Brandschutz
+### Kompetenzbereich Brandschutztechnik
 
 ### Bildungs- und Lehraufgabe:
 
