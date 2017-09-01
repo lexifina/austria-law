@@ -58,7 +58,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | - | 10+102a) | IV |
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40186534/image001.png | - | - | 10+102a) | IV |
 
 | Textiles Werken | IV |
 
@@ -122,7 +122,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40145155/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40186534/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 
 | Textiles Werken 2) | - | - |
 
@@ -180,7 +180,7 @@ Wie Anlage A.
 
 | Informatik | 2 | - | - | - | - | 2 | II |
 
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40145155/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40186534/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 
 | Bildnerische Erziehung |
 
@@ -188,7 +188,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40145155/image002.png |
+| /Dokumente/Bundesnormen/NOR40186534/image002.png |
 
 | b) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -244,7 +244,7 @@ ___________
 
 | aa) Maschinenbautechnik |
 
-| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | VI |
+| Werkstätte und Produktionstechnik | 10 | 10 | 13 | 12 | 45 | V |
 
 | Fachkunde | 4 | 5 | 3 | 2 | 14 | I |
 
@@ -254,7 +254,7 @@ ___________
 
 | bb) Mechatronik |
 
-| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | VI |
+| Werkstätte und Produktionstechnik | 10 | 7 | 10 | 9 | 36 | V |
 
 | Fachkunde | 7 | 5 | 3 | 3 | 18 | I |
 
@@ -264,7 +264,7 @@ ___________
 
 | cc) Tischlereitechnik |
 
-| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | VI |
+| Werkstätte und Produktionstechnik | 11 | 11 | 14 | 14 | 50 | V |
 
 | Fachkunde (Werkzeug-, Material- und Stilkunde) | 2 | 3 | 1 | 1 | 7 | I |
 
@@ -390,13 +390,13 @@ Im Hinblick auf die weiterführende Handwerksausbildung auf der Oberstufe soll d
 
 Die Abweichungen in der Stundensumme sind unter Beachtung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die übrigen didaktischen Grundsätze zu berücksichtigen.
 
-## 2. OBERSTUFE
+## 2. Oberstufe
 
 ## a) Pflichtgegenstände
 
-Wie Anlage A für das Gymnasium, mit folgenden Abweichungen:
+Wie Anlage A für das Gymnasium mit folgenden Abweichungen:
 
-Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
+Besonders zu berücksichtigen ist die zusätzliche 9. Klasse in der Oberstufe. Dies trifft vor allem auf die Gegenstände zu, die Abweichungen in der Stundensumme aufweisen: Deutsch, Lebende Fremdsprache: Englisch, Latein sowie Musikerziehung/Bildnerische Erziehung sowie Bewegung und Sport. Die Lehrstoffe sind in diesen Gegenständen auf fünf (vier bzw. drei) Schuljahre (ab der 10. Schulstufe auch mit entsprechender Semestrierung) zu verteilen, unter Berücksichtigung der allgemeinen Zielstellungen des jeweiligen Gegenstandes in der jeweiligen Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze. In den Gegenständen Geschichte und Sozialkunde/Politische Bildung sowie Geographie und Wirtschaftskunde sind die Lehrstoffe so zu verteilen, dass sie in drei Schuljahren behandelt werden können.
 
 ## DEUTSCH
 
@@ -406,9 +406,295 @@ Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 
 
 ## LEBENDE FREMDSPRACHE (Englisch)
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 9. Klasse):
 
-Die allgemeine Schularbeitenregelung 5. bis 7. Klasse gilt hier für die 5. bis 8. Klasse, die der 8. Klasse für die 9. Klasse.
+Wie Anlage A mit der Maßgabe, dass die allgemeine Schularbeitenregelung der 5. bis 7. Klasse hier für die 5. bis 8. Klasse und die der 8. Klasse hier für die 9. Klasse gilt.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+Wie Anlage A mit der Maßgabe, dass für die einzelnen Semester die unten angeführten Teilkompetenzen gelten.
+
+Zielniveau
+
+Die Schülerinnen und Schüler erreichen am Ende der 13. Schulstufe in der lebenden Fremdsprache Englisch in allen Fertigkeitsbereichen das Niveau B2
+
+## Lebende Fremdsprache (Englisch)
+
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+
+5. Klasse (1. und 2. Semester)
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+
+- – kurze Erzählungen verstehen können
+
+Lesen
+
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen können, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+
+- – einfache Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können
+
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+
+- – eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+
+- – Vergleiche anstellen können
+
+Schreiben
+
+- – unkomplizierte, zusammenhängende Texte, auch in Form von persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs), zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+
+- – eine Beschreibung eines Ereignisses oder einer kürzlich unternommenen Reise verfassen können
+
+- – über Erfahrungen, Gefühle und Ereignisse berichten können
+
+6. Klasse
+
+3. Semester – Kompetenzmodul 3
+
+Hören
+
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern in deutlich artikulierter Standardsprache und mit vertrautem Akzent gesprochen wird
+
+Lesen
+
+- – unkomplizierte, auch literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen und wichtige Informationen auffinden können
+
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+
+- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung, auch in Form einer Präsentation, zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinander gereiht werden
+
+- – Vergleiche anstellen können*
+
+- – für Ansichten, Pläne oder Handlungen Begründungen oder Erklärungen geben können
+
+Schreiben
+
+- – unkomplizierte, zusammenhängende Texte, auch in Form von persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs), zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+
+- – eine Beschreibung eines Ereignisses oder einer kürzlich unternommenen Reise verfassen können*
+
+- – über Erfahrungen, Gefühle und Ereignisse berichten können*
+
+4. Semester – Kompetenzmodul 4
+
+Hören
+
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird*
+
+- – in Filmen und Radiosendungen zu Themen von persönlichem Interesse einen großen Teil verstehen, wenn relativ langsam und deutlich gesprochen wird
+
+Lesen
+
+- – längere, auch literarische Texte über vertraute Themen nach gewünschten Informationen durchsuchen und Informationen aus verschiedenen Texten zusammentragen können
+
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können*
+
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+
+- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung, auch in Form einer Präsentation, zu vertrauten Themen (auch Filme und literarische Texte) geben können, wobei einzelne Punkte linear aneinander gereiht werden
+
+- – Vergleiche anstellen können*
+
+- – für Ansichten, Pläne oder Handlungen kurze Begründungen oder Erklärungen geben können*
+
+Schreiben
+
+- – unkomplizierte, detaillierte Beschreibungen zu einer Reihe verschiedener vertrauter Themen verfassen können
+
+- – in persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs) Neuigkeiten übermitteln, die eigene Meinung dazu vertreten und Gedanken auch zu kulturellen Themen (zB Musik, Filme, literarische Texte) ausdrücken können
+
+7. Klasse
+
+5. Semester – Kompetenzmodul 5
+
+Hören
+
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird*
+
+- – in Filmen und Radiosendungen zu Themen von persönlichem Interesse einen großen Teil verstehen, wenn relativ langsam und deutlich gesprochen wird*
+
+Lesen
+
+- – längere, auch literarische Texte über vertraute Themen nach gewünschten Informationen durchsuchen und Informationen aus verschiedenen Texten zusammentragen können*
+
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung mit einiger Sicherheit an Gesprächen über vertraute Themen teilnehmen können
+
+- – Gedanken zu eher abstrakten, auch kulturellen Themen ausdrücken und sich darüber austauschen können (zB zu Filmen, literarischen Texten, Musik)
+
+- – über eigene Erfahrungen berichten und dabei die eigenen Gefühle und Reaktionen beschreiben und sich darüber austauschen können
+
+Schreiben
+
+- – Erfahrungsberichte verfassen können, in denen Gefühle und Reaktionen in einem einfachen zusammenhängenden Text beschrieben werden
+
+- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können
+
+6. Semester – Kompetenzmodul 6
+
+Hören
+
+- – längeren Redebeiträgen und komplexer Argumentation folgen können, sofern die Thematik einigermaßen vertraut und der Rede- oder Gesprächsverlauf durch explizite Signale gekennzeichnet ist
+
+- – die meisten Filme und Fernsehreportagen verstehen können, sofern Standardsprache gesprochen wird
+
+Lesen
+
+- – längere Texte, auch Berichte und Artikel zu aktuellen Fragen sowie literarische Texte selbstständig lesen und verstehen können
+
+- – lange und komplexe Texte rasch durchsuchen und wichtige Einzelinformationen auffinden können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ein Gespräch oder eine Diskussion aufrechterhalten und dabei kurz zu den Standpunkten anderer Stellung nehmen, Vergleiche anstellen und verschiedene Möglichkeiten angeben können
+
+- – eine Argumentation, auch in Form einer Präsentation, gut genug ausführen können, um die meiste Zeit ohne Schwierigkeiten verstanden zu werden
+
+Schreiben
+
+- – mit einer gewissen Sicherheit größere Mengen von Sachinformationen über vertraute Routineangelegenheiten und über weniger routinemäßige Dinge zusammenfassen, darüber berichten und dazu Stellung nehmen können
+
+- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können
+
+8. Klasse
+
+7. Semester – Kompetenzmodul 7
+
+Hören
+
+- – Hauptaussagen und spezifische Informationen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen verstehen können, wenn Standardsprache gesprochen wird
+
+Lesen
+
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können
+
+- – Texte zu aktuellen Fragen verstehen können, in denen die Schreibenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ein Gespräch oder eine Diskussion aufrechterhalten und dabei kurz zu den Standpunkten anderer Stellung nehmen, Vergleiche anstellen und verschiedene Möglichkeiten angeben können*
+
+- – eine Argumentation, auch in Form einer Präsentation, gut genug ausführen können, um die meiste Zeit ohne Schwierigkeiten verstanden zu werden*
+
+Schreiben
+
+- – klare, detaillierte Beschreibungen zu verschiedenen vertrauten Themen verfassen können
+
+- – unterschiedliche Texte schreiben können, in denen Argumente für oder gegen einen bestimmten Standpunkt angegeben und die Vor- und Nachteile verschiedener Optionen erläutert werden
+
+8. Semester – Kompetenzmodul 8
+
+Hören
+
+- – Hauptaussagen und spezifische Informationen von inhaltlich und sprachlich komplexen Redebeiträgen zu konkreten und abstrakten Themen verstehen können, wenn Standardsprache gesprochen wird*
+
+- – die meisten Radiosendungen und Tonaufnahmen, in denen Standardsprache verwendet wird, verstehen und dabei die Stimmung und den Ton der Sprechenden richtig erfassen
+
+Lesen
+
+- – die Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können*
+
+- – Texte zu aktuellen Fragen verstehen können, in denen die Schreibenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich in vertrauten Situationen aktiv an informellen Diskussionen beteiligen können, indem man Stellung nimmt, einen Standpunkt darlegt, verschiedene Vorschläge beurteilt, Hypothesen aufstellt und auf Hypothesen reagiert
+
+- – zu einer großen Bandbreite von unterrichtsbezogenen Themen klare und detaillierte Beschreibungen und Darstellungen geben, Ideen ausführen und durch untergeordnete Punkte und relevante Beispiele abstützen können
+
+Schreiben
+
+- – klare, detaillierte Beschreibungen zu verschiedenen vertrauten Themen verfassen können*
+
+- – unterschiedliche Texte schreiben können, in denen Argumente für oder gegen einen bestimmten Standpunkt angegeben und die Vor- und Nachteile verschiedener Optionen erläutert werden*
+
+- – in Texten verschieden starke Gefühle zum Ausdruck bringen und die persönliche Bedeutung von Ereignissen und Erfahrungen hervorheben sowie Mitteilungen oder Ansichten der Korrespondenzpartner kommentieren können
+
+9. Klasse – Kompetenzmodul 9
+
+9. Semester
+
+Hören
+
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache verstehen können, wenn es um vertraute oder auch um weniger vertraute Themen geht, wie man ihnen normalerweise im privaten, gesellschaftlichen, beruflichen Leben oder in der Ausbildung begegnet; nur extreme Hintergrundgeräusche, unangemessene Diskursstrukturen oder starke Idiomatik können das Verständnis beeinträchtigen
+
+Lesen
+
+- – ein breites Spektrum an Texten (auch literarischen) auch zu weniger vertrauten Themen verstehen und die Hauptaussagen sowie spezifische Informationen und implizite Bedeutungen erfassen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich in vertrauten Situationen aktiv an informellen Diskussionen beteiligen können, indem man Stellung nimmt, einen Standpunkt darlegt, verschiedene Vorschläge beurteilt, Hypothesen aufstellt und auf Hypothesen reagiert*
+
+- – zu einer großen Bandbreite von unterrichtsbezogenen Themen klare und detaillierte Beschreibungen und Darstellungen geben, Ideen ausführen und durch untergeordnete Punkte und relevante Beispiele abstützen können*
+
+- – Gedanken und Meinungen präzise ausdrücken, überzeugend argumentieren und auf komplexe Argumentationen anderer reagieren können
+
+Schreiben
+
+- – unterschiedliche Texte schreiben können, in denen etwas systematisch erörtert wird, wobei entscheidende Punkte angemessen hervorgehoben und stützende Details angeführt werden; verschiedene Standpunkte gegeneinander abwägen können
+
+- – klare detaillierte Texte zu einem breiten Spektrum an Themen verfassen, darin den Zusammenhang zwischen verschiedenen Ideen deutlich machen und die für das betreffende Genre geltenden Konventionen beachten können
+
+10. Semester
+
+Hören
+
+- – im direkten Kontakt und in den Medien gesprochene Standardsprache verstehen können, wenn es um vertraute oder auch um weniger vertraute Themen geht, wie man ihnen normalerweise im privaten, gesellschaftlichen, beruflichen Leben oder in der Ausbildung begegnet; nur extreme Hintergrundgeräusche, unangemessene Diskursstrukturen oder starke Idiomatik können das Verständnis beeinträchtigen*
+
+Lesen
+
+- – ein breites Spektrum an Texten auch zu weniger vertrauten Themen verstehen und die Hauptaussagen sowie spezifische Informationen und implizite Bedeutungen erfassen können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – flüssig, korrekt und wirkungsvoll über ein breites Spektrum allgemeiner Themen sprechen und dabei Zusammenhänge zwischen Ideen deutlich machen können
+
+- – ein breites Themenspektrum systematisch darlegen und dabei entscheidende Punkte in angemessener Weise hervorheben und stützende Einzelheiten anführen können*
+
+Schreiben
+
+- – unterschiedliche Texte schreiben können, in denen etwas systematisch erörtert wird, wobei entscheidende Punkte angemessen hervorgehoben und stützende Details angeführt werden; verschiedene Standpunkte gegeneinander abwägen können*
+
+- – klare detaillierte Texte zu einem breiten Spektrum an Themen verfassen, darin den Zusammenhang zwischen verschiedenen Ideen deutlich machen und die für das betreffende Genre geltenden Konventionen beachten können*
 
 ## GEOGRAPHIE UND WIRTSCHAFSKUNDE
 
@@ -450,17 +736,169 @@ Wie Anlage A mit folgenden Abweichungen:
 
 ## LEBENDE FREMDSPRACHE
 
-## (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch)
+### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
 
-### Lehrstoff:
+Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
-Nach dem 2. Lernjahr (9. Klasse):
+### Didaktische Grundsätze:
 
-Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben, Lesen: A2
+Didaktische Hinweise sind dem Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des Zweiten Teiles zu entnehmen. Bei den im Pflichtgegenstand vorgesehenen didaktischen Grundsätzen kommt den folgenden Bereichen eine besondere Bedeutung zu:
+
+### Kommunikative Sprachkompetenz als übergeordnetes Lernziel
+
+Dem handlungsorientierten Ansatz gemäß stellt die kommunikative Sprachkompetenz das übergeordnete Lehr- und Lernziel des Fremdsprachenunterrichts dar. Das heißt, fremdsprachliche Teilkompetenzen sind in dem Maße zu vermitteln, wie sie für erfolgreiche mündliche und schriftliche Kommunikation auf dem jeweiligen Kompetenzniveau nötig sind.
+
+### Gewichtung der Fertigkeitsbereiche
+
+In den beiden Lernjahren sind die Fertigkeitsbereiche Hören, Lesen, Sprechen (an Gesprächen teilnehmen und zusammenhängendes Sprechen) und Schreiben gemäß der in der Bildungs- und Lehraufgabe, Lehrstoff definierten Teilkompetenzen regelmäßig und möglichst integrativ zu üben.
+
+Sprachbezogene kommunikative Kompetenzen
+
+Die linguistischen, pragmatischen und soziolinguistischen Kompetenzen sind in dem Maße zu schulen, wie sie für das vorgesehene Kompetenzniveau notwendig sind. Die dem jeweiligen Kompetenzniveau und Sprechanlass entsprechenden Sprachfunktionen (zB Wunsch, Vergleich, Zustimmung, Ablehnung, Gesprächsbeginn bzw. Gesprächsende signalisieren) kommt dabei eine besondere Bedeutung zu.
+
+### Themenbereiche und Kommunikationssituationen
+
+Die Themenbereiche und Kommunikationssituationen beziehen sich auf konkrete Bereiche des alltäglichen Lebens, den persönlichen Erfahrungsbereich der Schülerinnen und Schüler sowie Gewohnheiten und Aktivitäten.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### Kompetenzniveaus A1 – A2 des Europäischen Referenzrahmens (GER)
+
+Die kommunikativen Teilkompetenzen, die die Schülerinnen und Schüler erwerben sollen, folgen den international standardisierten Kompetenzniveaus A1 und A2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr.R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmens für Sprachen – GER und orientieren sich an den Kann-Beschreibungen der zu den einzelnen Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängendes Sprechen und Schreiben gehörigen Subskalen sowie den Deskriptoren zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen. Sie wurden geringfügig adaptiert, um sie an die Voraussetzungen der Schulrealität anzupassen.
+
+### Zielniveau
+
+Die Schülerinnen und Schüler erreichen am Ende der 13. Schulstufe in allen Fertigkeitsbereichen das Niveau A2.
+
+8. Klasse
+
+7. Semester – Kompetenzmodul 7
+
+Hören
+
+- – vertraute Wörter und kurze regelmäßig benutzte Redewendungen, zB Anweisungen, Namen alltäglicher Gegenstände verstehen können, vorausgesetzt es wird sehr langsam und deutlich gesprochen
+
+- – kurze, einfache Fragen (zB nach Namen, Wohnort) verstehen können
+
+Lesen
+
+- – einzelne vertraute Namen, Wörter und ganz elementare Wendungen in einfachen Mitteilungen im Zusammenhang mit den üblichsten Alltagssituationen verstehen können (zB auf Schildern, Plakaten oder in Katalogen)
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – einfache Fragen zu Personen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+
+- – in kurzen, eingeübten Sätzen sich selbst, seine Familie und Freunde beschreiben uns sagen können, wo man wohnt
+
+- – einfache Vorschläge machen und darauf reagieren können
+
+Schreiben
+
+- – einfache, isolierte Wendungen und Sätze schreiben können
+
+- – eine kurze, einfache Postkarte schreiben können, zB Feriengrüße
+
+8. Semester – Kompetenzmodul 8
+
+Hören
+
+- – vertraute Wörter und einfache Sätze verstehen können, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, vorausgesetzt, es wird langsam und deutlich gesprochen
+
+- – kurze, einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+
+Lesen
+
+- – kurze, einfache Texte Satz für Satz lesen und verstehen können, indem man bekannte Namen, Wörter und einfachste Wendungen heraussucht und, wenn nötig, den Text mehrmals liest
+
+- – kurze und einfache Mitteilungen verstehen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängende Sprechen
+
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und dabei helfen zu formulieren, was zu sagen versucht wird
+
+- – einfache Vorschläge machen und darauf reagieren können
+
+- – in listenhaften Abfolgen aus einfachen Wendungen und Sätzen über gewohnheitsmäßige und geplante Aktivitäten berichten können
+
+Schreiben
+
+- – auf Formularen, zB in Hotels, Namen, Adresse, Nationalität usw. eintragen können
+
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+
+9. Klasse – Kompetenzmodul 9
+
+9. Semester
+
+Hören
+
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB ganz grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+
+- – Anweisungen, Fragen und Auskünfte in Alltagssituationen im Wesentlichen verstehen können
+
+Lesen
+
+- – kurze, einfache Texte mit einem sehr frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen in Zusammenhang mit Fragen des Alltags, der Schule und der Freizeit geht
+
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen, auch memorierten Wendungen und Sätzen
+
+- – über gegenwärtige und vergangene Aktivitäten erzählen können
+
+Schreiben
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können
+
+- – kurze, einfache Notizen und elektronische Mitteilungen (zB SMS), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können
+
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs) schreiben und sich darin für etwas bedanken oder entschuldigen können
+
+10. Semester
+
+Hören
+
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+
+Lesen
+
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – kurz und einfach über ein Ereignis, gegenwärtige und vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+
+- – zu einem vertrauten Thema kurz Gründe und Erklärungen zu Meinungen, Plänen und Handlungen geben
+
+- – mit einfachen Mitteln ein kurzes, begrenztes Gespräch beginnen, in Gang halten und beenden können
+
+Schreiben
+
+- – kurze unkomplizierte zusammenhängende Texte über alltägliche Aspekte des eigenen Umfeld schreiben können
+
+- – eine sehr kurze, elementare Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
 
 ## bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen
 
-Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und Wirtschaftskunde sowie Biologie und Umweltkunde ist nur für die 8. und 9. Klasse zulässig ist.
+Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie und Wirtschaftskunde sowie Biologie und Umweltkunde nur für die 8. und 9. Klasse zulässig ist.
 
 ## c) Pflichtgegenstände für die Handwerksausbildung
 
@@ -468,441 +906,481 @@ Wie Anlage A mit dem Zusatz, dass die Wahl der Gegenstände Latein, Geographie u
 
 ## WERKSTÄTTE UND PRODUKTIONSTECHNIK
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+Folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
 
-- - technische Unterlagen lesen, beschreiben und anwenden.
+- – technische Unterlagen lesen, beschreiben und anwenden
 
-- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
+- – Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden
 
-- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
+- – die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen
 
-- - die erforderlichen Materialien auswählen und überprüfen.
+- – die erforderlichen Materialien auswählen und überprüfen
 
-- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
+- – elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen
 
-- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
+- – elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen. Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen
 
-- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
+- – Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
-Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei stets die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Ein Qualitätsbewusstsein soll entwickelt und dabei stets die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten werden. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
 
 Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
 
-- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
+- – Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
 
-- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
+- – Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
 
-- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
+- – Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
 
-- - Lernkompetenz (wie Selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+- – Lernkompetenz (wie Selbstgesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
 
-- - Recherchenkompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
+- – Recherchenkompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-5. Klasse:
+### 5. Klasse (1. und 2. Semester)
 
-Mechanischer Teil
+Mechanische Kompetenz
 
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
+- – Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz anwenden können
 
-- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden
+- – Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden anwenden
 
-- - Biegen, Richten, Treiben, Falzen, Strecken
+- – Biegen, Richten, Treiben, Falzen, Strecken anwenden
 
-- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine, einfaches Härten, Härteprüfung
+- – Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine, einfaches Härten, Härteprüfung anwenden können
 
-Elektrotechnischer Teil
+Elektrotechnische Kompetenz
 
-- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen, Handhaben von Mess- und Prüfgeräten.
+- – Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen, Handhaben von Mess- und Prüfgeräten anwenden können
 
-- - Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik sowie Anschließen und Inbetriebnahme von elektrischen Geräten.
+- – Einsatz der Messgeräte in der Gleichstrom- und Wechselstromtechnik sowie Anschließen und Inbetriebnahme von elektrischen Geräten anwenden
 
-- - Einfache Reparaturen von elektrischen und elektronischen Geräten und Kenntnisse von facheinschlägigen englischen Fachausdrücken.
+- – Einfache Reparaturen von elektrischen und elektronischen Geräten und Kenntnisse von facheinschlägigen englischen Fachausdrücken anwenden können
 
-- - Grundkenntnisse des Qualitätsmanagements und Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards.
+- – Grundkenntnisse des Qualitätsmanagements und Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards anwenden
 
-6. Klasse:
+### 6. Klasse
 
-Mechanischer Teil
+### 3. Semester – Kompetenzmodul 3
 
-- - Weichlöten, Hartlöten, Kunststoffbearbeitung, Wärmebehandlung von Stahl.
+Mechanische Kompetenz
 
-Elektroschweißen:
+- – Weichlöten, Hartlöten, Kunststoffbearbeitung, Wärmebehandlung von Stahl anwenden können
 
-- - Bedienung und Wartung der SG-Schweißgeräte, Elektrodenschweißen Sicherheitsvorschriften
+Elektroschweißen
 
-- - Vermeiden von Schweißspannungen, Schweißnahtvorbereitung
+- – Bedienung und Wartung der SG-Schweißgeräte, Elektrodenschweißen Sicherheitsvorschriften anwenden können
 
-- - Üben verschiedener Nahtarten, Schweißen von Stahl, Gusseisen und NE-Metallen
+- – Schweißspannungen, Schweißnahtvorbereitung vermeiden können
 
-Autogenschweißen:
+- – Verschiedene Nahtarten, Schweißen von Stahl, Gusseisen und NE-Metallen üben
 
-- - Sicherheitsvorschriften, Bedienung und Wartung der Schweißanlage, Schweißnahtvorbereitung
+Autogenschweißen
 
-- - Üben verschiedener Nahtarten
+- – Sicherheitsvorschriften, Bedienung und Wartung der Schweißanlage, Schweißnahtvorbereitung anwenden können
 
-Brennschneiden:
+- – Verschiedene Nahtarten üben
 
-- - Handgeführter Schneidbrenner, Einstellen der Schneidflamme, Brennschneiden mit dem Brennschneidgerät
+Brennschneiden
 
-Plasmaschneiden:
+- – Handgeführter Schneidbrenner, Einstellen der Schneidflamme, Brennschneiden mit dem Brennschneidgerät anwenden können
 
-- - Bedienung und Wartung des Schneidgerätes
+### 4. Semester – Kompetenzmodul 4
 
-Winkelschleifer:
+Mechanische Kompetenz
 
-- - Fachgerechte Handhabung, Unfallverhütung
+Plasmaschneiden
 
-Kleben von Metallen:
+- – Bedienung und Wartung des Schneidgerätes anwenden
 
-- - Klebstoffe, Reinigungsmittel, Schadensverhütung
+Winkelschleifer
 
-Drehen mit konventionellen Drehmaschinen:
+- – Fachgerechte Handhabung, Unfallverhütung umsetzen können
 
-- - Einstechen, Abstechen, Rändeln, Schneiden eingängiger metrischer Innen- und Außengewinde, Kegel und Formdrehen, zwischen Spitzen drehen, Schleifen von HSS-Drehmeißeln
+Kleben von Metallen
 
-Flächenschleifen:
+- – Klebstoffe, Reinigungsmittel, Schadensverhütung anwenden
 
-- - Wartung und Bedienung der Flächenschleifmaschine
+Drehen mit konventionellen Drehmaschinen
 
-Rundschleifen:
+- – Einstechen, Abstechen, Rändeln, Schneiden eingängiger metrischer Innen- und Außengewinde, Kegel und Formdrehen, zwischen Spitzen drehen, Schleifen von HSS-Drehmeißeln anwenden können
 
-- - Wartung und Bedienung der Flächenschleifmaschine
+Flächenschleifen
 
-Stahlbau:
+- – Wartung und Bedienung der Flächenschleifmaschine anwenden
 
-- - Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten, Schmieden
+Rundschleifen
 
-7. Klasse
+- – Wartung und Bedienung der Flächenschleifmaschine anwenden können
 
-Mechanischer Teil
+Stahlbau
 
-Drehen:
+- – Schneiden und Abkanten von Blechen, Bau-, Konstruktions- und Kunstschlosserarbeiten, Schmieden anwenden
 
-- - Arbeiten mit Stirnseitenmitnehmer, Lünette, Kegellineal, Plan- und Aufspannscheibe
+### 7. Klasse
 
-- - Toleranzen drehen, Stoßen von Passfedernuten
+### 5. Semester – Kompetenzmodul 5
 
-- - Außermittigdrehen, ein- und mehrgängige metrische und zöllige Gewinde drehen
+Mechanische Kompetenz
 
-Fräsen:
+Drehen
 
-- - Teilarbeiten, Stoßarbeiten
+- – Mit Stirnseitenmitnehmer, Lünette, Kegellineal, Plan- und Aufspannscheibe arbeiten
 
-- - Arbeiten mit dem Zentrikator und Ausdrehapparat
+- – Toleranzen drehen, Stoßen von Passfedernuten anwenden können
 
-- - Fräsarbeiten mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn
+- – Außermittigdrehen; ein- und mehrgängige metrische und zöllige Gewinde drehen
 
-- - Verzahnungen fräsen
+Fräsen
 
-CNC-Technik:
+- – Teilarbeiten, Stoßarbeiten durchführen
 
-- - Bedienung und Wartung von CNC-Maschinen
+- – Mit dem Zentrikator und Ausdrehapparat arbeiten können
 
-- - Vermessen von Werkzeug und Werkstück
+- – Mit Scheibenfräser, Kreissägeblatt und langem Fräsdorn arbeiten können
 
-- - Programmierung verschiedener Betriebsarten und Fertigung einfacher Drehwerkstücke, und 2DFräswerkstücke
+- – Verzahnungen fräsen können
 
-CAD/CAM:
+CNC-Technik
 
-- - Erstellen eines Werkstück-Programmes mittels eines CAM-Systems
+- – Bedienung und Wartung von CNC-Maschinen anwenden können
 
-Werkzeugbau:
+- – Werkzeug und Werkstück vermessen
 
-- - Herstellen einfacher Schnittwerkzeuge
+- – Verschiedener Betriebsarten und Fertigung einfacher Drehwerkstücke, und 2DFräswerkstücke programmieren können
 
-Installationstechnik:
+CAD/CAM
 
-- - Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserleitungsinstallation
+- – Ein Werkstück-Programmes mittels eines CAM-Systems erstellen können
 
-Arbeitsvorbereitung:
+### 6.Semester – Kompetenzmodul 6
 
-- - PC-gestützte Auftragsbearbeitung
+Mechanische Kompetenz
 
-- - Vor- und Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens
+Werkzeugbau
 
-Stahlbau:
+- – Einfache Schnittwerkzeuge herstellen
 
-- - Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad
+Installationstechnik
 
-Automatisierungstechnik:
+- – Grundkenntnisse und Grundfertigkeiten im Aufbau einer einfachen Wasserleitungsinstallation anwenden
 
-- - Steuer- und Regeltechnik, Aufbau und Funktion von pneumatischen, elektropneumatischen und elektrohydraulischen Steuerungen
+Arbeitsvorbereitung
 
-- - Grundlegendes zum Schaltplanlesen und Schaltplanentwerfen
+- – PC-gestützte Auftragsbearbeitung anwenden können
 
-- - Aufbau und Funktion von elektropneumatischen Steuerungen
+- – Vor- und Nachkalkulation, Lagerverwaltung, Grundlagen des Beschaffungswesens anwenden
 
-8. Klasse
+Stahlbau
 
-Mechanischer Teil
+- – Stahlbauarbeiten mit erhöhtem Schwierigkeitsgrad anwenden können
 
-- - Perfektion der Arbeitstechniken an konventionellen und CNC-gesteuerten Werkzeugmaschinen
+Automatisierungstechnik
 
-CNC-Technik:
+- – Steuer- und Regeltechnik, Aufbau und Funktion von pneumatischen, elektropneumatischen und elektrohydraulischen Steuerungen anwenden
 
-- - Herstellen komplexer mehrachsiger Werkstücke, Wartung und Instandhaltung von Werkzeugmaschinen
+- – Grundlegendes zum Schaltplanlesen und Schaltplanentwerfen anwenden können
 
-- - Montage und Inbetriebnahme einfacher selbstgefertigter Maschinen, Geräte und Werkzeugen
+- – Aufbau und Funktion von elektropneumatischen Steuerungen anwenden
 
-- - Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Mechanische Kompetenz
+
+- – Arbeitstechniken an konventionellen und CNC-gesteuerten Werkzeugmaschinen perfektionieren
+
+### 8. Semester – Kompetenzmodul 8
+
+Mechanische Kompetenz
+
+CNC-Technik
+
+- – Komplexe mehrachsige Werkstücke herstellen
+
+- – Werkzeugmaschinen warten und instand halten
+
+- – Einfache selbstgefertigte Maschinen, Geräte und Werkzeugen montieren und in Betrieb nehmen
+
+Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden.
 
 ## FACHKUNDE
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Fachkundeunterricht erwerben und diese auch fächerübergreifend anwenden können:
+Folgende Kompetenzen im Fachkundeunterricht erwerben und diese auch fächerübergreifend anwenden können:
 
-- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
+- – sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe und Elektromaterialien erwerben und die zur Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen
 
-- - sich das für den Beruf der Maschinenbautechnikerin oder des Maschinenbautechnikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von Anlagen und Maschinen aneignen.
+- – sich das für den Beruf der Maschinenbautechnikerin oder des Maschinenbautechnikers notwendige Wissen über Maschinen, Maschinenelemente und Bauteile sowie über die Installation und Ausrüstung von Anlagen und Maschinen aneignen
 
-- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Maschinen und Geräten erwerben.
+- – Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Maschinen und Geräten erwerben
 
-- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
+- – aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden
 
-- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
+- – Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen
 
-- - Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
+- – Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen
 
-- - die notwendigen einschlägigen Berechnungen durchführen.
+- – die notwendigen einschlägigen Berechnungen durchführen
 
-- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
+- – einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
 Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht.
 
 Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
 
-Eigenständige Lern- und Arbeitstechniken wie e-Learning sollen gefördert werden.
+Eigenständige Lern- und Arbeitstechniken wie E-Learning sollen gefördert werden.
 
 Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände, die Anschaulichkeit und Praxisnähe sind anzustreben.
 
-Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8.Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-5. Klasse:
+### 5. Klasse (1. und 2. Semester)
 
-Mechanischer Teil
+Mechanische Kompetenz
 
-Messtechnik:
+Messtechnik
 
-- - Grundlagen der Längen und Winkelmessung
+- – Grundlagen der Längen und Winkelmessung anwenden
 
-- - Toleranzsysteme
+- – Toleranzsysteme anwenden können
 
-- - Oberflächenprüfung
+- – Oberflächenprüfung anwenden
 
-Fertigungstechnik:
+Fertigungstechnik
 
-- - Spanende Formgebung von Hand: Feilen, Reiben, Gewindeschneiden, Körnen, Anreißen, Sägen
+- – Spanende Formgebung von Hand: Feilen, Reiben, Gewindeschneiden, Körnen, Anreißen, Sägen anwenden können
 
-- - Spanende Formgebung mit Maschinen: Bohren, Drehen, Fräsen, Stoßen
+- – Spanende Formgebung mit Maschinen: Bohren, Drehen, Fräsen, Stoßen anwenden können
 
-- - Schneidwerkstoffe
+- – Schneidwerkstoffe anwenden
 
-- - Grundlagen der spanlosen Bearbeitung: Schmieden, Biegen
+- – Grundlagen der spanlosen Bearbeitung: Schmieden, Biegen anwenden können
 
-Maschinen- und Gerätetechnik, Maschinenelemente:
+Maschinen- und Gerätetechnik, Maschinenelemente
 
-- - Gewinden, Schrauben, Muttern, Sicherungselementen, Stiften, Bolzen, Nieten
+- – Gewinden, Schrauben, Muttern, Sicherungselementen, Stiften, Bolzen, Nieten anwenden können
 
-Werkstoffkunde:
+Werkstoffkunde
 
-- - Verarbeitung und Normung von Stahl
+- – Verarbeitung und Normung von Stahl kennen und einteilen
 
-- - Eigenschaften und Normung von Gusswerkstoffen
+- – Eigenschaften und Normung von Gusswerkstoffen kennen und einsetzen können
 
-- - Herstellung und Verwendung von Sinterwerkstoffen
+- – Herstellung und Verwendung von Sinterwerkstoffen kennen und einsetzen können
 
-- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
+- – Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen kennen und anwenden können
 
-- - Fertigungstechnische Eigenschaften der Eisenwerkstoffe
+- – Fertigungstechnische Eigenschaften der Eisenwerkstoffe kennen und anwenden
 
-Wärmebehandlung von Stählen:
+Wärmebehandlung von Stählen
 
-- - Gefügearten, Glühen, Härten, Anlassen, Vergüten
+- – Gefügearten, Glühen, Härten, Anlassen, Vergüten kennen und anwenden können
 
-Elektrotechnischer Teil
+Elektrotechnische Kompetenz
 
-- - Grundlagen der Gleichstromtechnik
+- – Grundlagen der Gleichstromtechnik anwenden können
 
-- - Grundlagen der Wechselstromtechnik
+- – Grundlagen der Wechselstromtechnik anwenden
 
-- - Sicherheitsmaßnahmen gegen elektrische Unfälle
+- – Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und umsetzen
 
-- - Schaltung von Widerständen
+- – Schaltung von Widerständen anwenden können
 
-- - Fehler an elektrischen Anlagen und Schutzmaßnahmen
+- – Fehler an elektrischen Anlagen und Schutzmaßnahmen kennen und anwenden können
 
-- - Grundlagen der Messtechnik
+- – Grundlagen der Messtechnik anwenden
 
-6. Klasse:
+### 6. Klasse
 
-Mechanischer Teil
+### 3. Semester – Kompetenzmodul 3
 
-Messtechnik:
+Mechanische Kompetenz
 
-- - mechanische, pneumatische und elektronische Feinmessgeräte
+Messtechnik
 
-- - Qualitätsmanagement
+- – mechanische, pneumatische und elektronische Feinmessgeräte anwenden können
 
-Thermisches Fügen:
+- – Qualitätsmanagement anwenden
 
-- - Schweißverfahren: MIG, MAG, WIG und Elektrodenschweißen
+Thermisches Fügen
 
-- - Plasmaschneiden, autogenes Brennschneiden
+- – Schweißverfahren: MIG, MAG, WIG und Elektrodenschweißen anwenden
 
-- - Kleben
+- – Plasmaschneiden, autogenes Brennschneiden anwenden können
 
-- - Grundregeln für Schweißkonstruktionen
+- – Kleben anwenden können
 
-- - Prüfen von Schweißverbindungen
+- – Grundregeln für Schweißkonstruktionen anwenden
 
-- - Weichlöten, Hartlöten, Hochtemperaturlöten
+- – Schweißverbindungen prüfen können
 
-Maschine und Gerätekunde Maschinenelemente:
+- – Weichlöten, Hartlöten, Hochtemperaturlöten anwenden
 
-- - Arten, Berechnung und Herstellung von Schraubenfedern
+Maschine und Gerätekunde Maschinenelemente
 
-- - Fügen, Fügeverfahren, Press- und Schnappverbindungen
+- – Arten, Berechnung und Herstellung von Schraubenfedern anwenden
 
-- - Fördertechnik
+- – Fügen, Fügeverfahren, Press- und Schnappverbindungen anwenden
 
-- - Führungen
+- – Fördertechnik anwenden können
 
-Werkstoffkunde:
+- – Führungen anwenden können
 
-- - Korrosionsschutz
+Elektrotechnische Kompetenz
 
-Mechanik und Festigkeitslehre:
+- – Antriebseinheiten erklären können
 
-- - Grundlagen der Mechanik
+- – Elektromotoren, Drehstrommotoren, Gleichstrommotoren und Universalmotoren erklären und einsetzen können
 
-- - Grundlagen der Festigkeitslehre
+- – Elektrische Antriebe von Werkzeugmaschinen erklären und anwenden können
 
-- - Grundlagen der Statik, Kinematik und Dynamik
+- – Automatisierungstechnik anwenden können
 
-Umformen:
+### 4. Semester – Kompetenzmodul 4
 
-- - Umformverfahren, Biegeumformen, Zugdruckumformen, Druckumformen
+Mechanische Kompetenz
 
-Kunststoffe:
+Werkstoffkunde
 
-- - Arten, Herstellung
+- – Korrosionsschutz anwenden
 
-- - Eigenschaften und Verwendung Verbundwerkstoffe
+Mechanik und Festigkeitslehre
 
-- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
+- – Grundlagen der Mechanik anwenden
 
-Elektrotechnischer Teil
+- – Grundlagen der Festigkeitslehre anwenden können
 
-- - Antriebseinheiten
+- – Grundlagen der Statik, Kinematik und Dynamik anwenden können
 
-- - Elektromotoren, Drehstrommotoren, Gleichstrommotoren und Universalmotoren
+Umformen
 
-- - Elektrische Antriebe von Werkzeugmaschinen
+- – Umformverfahren, Biegeumformen, Zugdruckumformen, Druckumformen anwenden
 
-- - Automatisierungstechnik
+Kunststoffe
 
-- - Steuerungen und Regelungen
+- – Arten, Herstellung erklären können
 
-- - Grundlagen für die Lösung von Steuerungsaufgaben
+- – Eigenschaften und Verwendung Verbundwerkstoffe erklären können
 
-- - Funktionspläne
+- – Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit anwenden können
 
-- - Sensoren und Aktoren
+Elektrotechnische Kompetenzen
 
-7. Klasse:
+- – Steuerungen und Regelungen erklären und einsetzen können
 
-Mechanischer Teil
+- – Grundlagen für die Lösung von Steuerungsaufgaben kennen und anwenden
 
-Maschinen- und Gerätetechnik:
+- – Funktionspläne erklären und anwenden können
 
-- - Innerer Aufbau von Maschinen
+- – Sensoren und Aktoren erklären und anwenden können
 
-- - Funktionseinheiten einer CNC-Maschine
+### 7. Klasse
 
-- - Ketten, Kettenräder, Kettentriebe
+### 5. Semester – Kompetenzmodul 5
 
-- - Riemen, Riemenscheiben und Riementriebe
+Mechanische Kompetenz
 
-- - Zahnräder und Zahnradgetriebe
+Maschinen- und Gerätetechnik
 
-- - Gleit- und Wälzlager
+- – Innerer Aufbau von Maschinen erklären können
 
-- - Gleit- und Wälzlagerdichtungen
+- – Funktionseinheiten einer CNC-Maschine kennen und anwenden
 
-- - Wellen- und Nabenverbindungen
+- – Ketten, Kettenräder, Kettentriebe erklären und anwenden können
 
-Fertigungstechnik:
+- – Riemen, Riemenscheiben und Riementriebe erklären können
 
-- - Schleifen, Feinstbearbeitung
+- – Zahnräder und Zahnradgetriebe erklären können
 
-Festigkeitslehre:
+- – Gleit- und Wälzlager erklären und die anwenden können
 
-- - Knickung
+- – Gleit- und Wälzlagerdichtungen erklären und anwenden können
 
-- - Zusammengesetzte Beanspruchung (Torsion und Biegung)
+- – Wellen- und Nabenverbindungen erklären und anwenden können
 
-Maschinenelemente:
+Fertigungstechnik
 
-- - Arten von Kupplungen und deren Berechnungsgrundlagen
+- – Schleifen, Feinstbearbeitung erklären und anwenden können
 
-- - Wälzführungen, Wälzgewindetriebe
+Elektrotechnische Kompetenz
 
-- - Fertigungseinrichtungen, Handhabungseinrichtungen
+- – PC-Grundlagen: Hardware, Schnittstellenüberblick, BUS-Systeme, Netzwerke kennen und anwenden
+
+- – Steuerungs- und Regelungstechnik erklären und anwenden können
+
+### 6. Semester – Kompetenzmodul 6
+
+Mechanische Kompetenz
+
+Festigkeitslehre
+
+- – Knickung erklären und anwenden können
+
+- – Zusammengesetzte Beanspruchung (Torsion und Biegung) erklären und anwenden können
+
+Maschinenelemente
+
+- – Arten von Kupplungen und deren Berechnungsgrundlagen erklären und anwenden können
+
+- – Wälzführungen, Wälzgewindetriebe erklären und anwenden können
+
+- – Fertigungseinrichtungen, Handhabungseinrichtungen erklären und anwenden können
 
 CE-Kennzeichnung und Maschinensicherheitsverordnung:
 
-- - Maschinen und Geräte sicher gestalten beziehungsweise planen
+- – Maschinen und Geräte sicher gestalten beziehungsweise planen erklären und anwenden können
 
-Elektrotechnischer Teil
+Elektrotechnische Kompetenz
 
-- - PC-Grundlagen: Hardware, Schnittstellenüberblick, BUS-Systeme, Netzwerke
+- – Elektrische Steuerungen erklären und anwenden können
 
-- - Steuerungs- und Regelungstechnik
+- – Robotik erklären und anwenden können
 
-- - elektrische Steuerungen
+- – Automatisierungstechnik kennen und anwenden können
 
-- - Robotik
+### 8. Klasse
 
-8. Klasse:
+### 7. Semester – Kompetenzmodul 7
 
-Mechanischer Teil
+Mechanische Kompetenz
 
-Maschinen- und Gerätetechnik:
+Maschinen- und Gerätetechnik
 
-- - Wiederholung und Verknüpfung konkreter Anwendungen des gesamten Fachkundestoffes im Zuge der Entwicklung des Technikerprojektes
+- – Wiederholung und Verknüpfung konkreter Anwendungen des gesamten Fachkundestoffes im Zuge der Entwicklung des Technikerprojektes anwenden können
 
-- - Vorbereitung auf den theoretischen Teil der fachlichen Abschlussprüfung
+### 8. Semester – Kompetenzmodul 8
 
-Elektrotechnischer Teil
+Mechanische Kompetenz
 
-- - Automatisierungstechnik
+- – Vorbereitung auf den theoretischen Teil der fachlichen Abschlussprüfung
 
 ## KONSTRUKTIONSLEHRE
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen der Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
+Folgende Kompetenzen der Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
 
-- - die Fähigkeit und Kenntnis zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen erlangen.
+- – die Fähigkeit und Kenntnis zur Erstellung von technischen Skizzen und normgerechten Konstruktions- und Werkzeichnungen erlangen.
 
-- - unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD-Systemen, aber auch von Hand ab der 5. Klasse Zeichnungen erstellen.
+- – unter Heranziehung gültiger Darstellungs- und Bemaßungsnormen und unter Verwendung von CAD-Systemen, aber auch von Hand ab der 5. Klasse Zeichnungen erstellen.
 
-- - an Hand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen.
+- – an Hand von Plänen und Zeichnungen berufsspezifische Arbeiten durchführen.
 
-- - die verschiedensten mechanischen Verbindungen und Oberflächenbehandlungen konstruktiv anwenden.
+- – die verschiedensten mechanischen Verbindungen und Oberflächenbehandlungen konstruktiv anwenden.
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
 Die Vielseitigkeit der Methoden, die Häufigkeit der Anwendung in der Praxis sowie die verwendeten Werkstoffe und CAD-Programme sind die wichtigsten Kriterien für die Unterrichtsgestaltung.
 
@@ -912,900 +1390,1136 @@ Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und 
 
 In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-5. Klasse:
+### 5. Klasse (1. und 2. Semester)
 
-- - Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe
+- – Normschrift, Linienarten, Zeichnungsformate, Schriftkopf, Stückliste, Maßstäbe anwenden können
 
-- - Darstellung in 3D-Ansichten und axonometrische Darstellungsarten
+- – Darstellung in 3D-Ansichten und axonometrische Darstellungsarten anwenden
 
-- - Schnittdarstellungen
+- – Schnittdarstellungen anwenden können
 
-- - Vereinfachte beziehungsweise sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubenverbindungen
+- – Vereinfachte beziehungsweise sinnbildliche Darstellung und Bemaßung von Bohrungen und Schraubenverbindungen anwenden können
 
-- - Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken
+- – Grundlagen der Bemaßung von prismatischen und zylindrischen Werkstücken anwenden können
 
-- - Toleranzsysteme und ihre Anwendung
+- – Toleranzsysteme und ihre Anwendung anwenden können
 
-- - Oberflächenangaben
+- – Oberflächenangaben anwenden können
 
-- - Konstruktion und Darstellung von Durchdringungen und Verschneidungen
+- – Konstruktion und Darstellung von Durchdringungen und Verschneidungen anwenden können
 
-- - Zeichnen von gebogenen beziehungsweise abgewinkelten Blechteilen
+- – Zeichnen von gebogenen, beziehungsweise abgewinkelten Blechteilen anwenden können
 
-- - Einführung in das CAD-System und Handhabung von Ausgabegeräten
+- – Einführung in das CAD-System und Handhabung von Ausgabegeräten anwenden können
 
-6. Klasse
+### 6. Klasse
 
-- - Angaben zur Wärme und Oberflächenbehandlung
+### 3. Semester – Kompetenzmodul 3
 
-- - Textangaben in Zeichnungen
+- – Angaben zur Wärme und Oberflächenbehandlung anwenden können
 
-- - Angaben von Form- und Lagetoleranzen
+- – Textangaben in Zeichnungen anwenden
 
-- - Tolerierung von Werkstücken
+- – Angaben von Form- und Lagetoleranzen anwenden können
 
-- - Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, 3DZeichentechniken
+### 4. Semester – Kompetenzmodul 4
 
-- - Blechwerkstücke
+- – Tolerierung von Werkstücken anwenden können
 
-7. Klasse
+- – Auslegung, Gestaltung, Darstellung und Bemaßung von Schweißkonstruktionen, 3DZeichentechniken anwenden können
 
-- - Darstellung und Bemaßung von CNC-Dreh- und Fräswerkstücken
+- – Blechwerkstücke konstruieren können
 
-- - Konstruktion einfacher Schnitt- und Biegewerkzeuge
+### 7. Klasse
 
-- - Schweiß- und Spannvorrichtungen
+### 5. Semester – Kompetenzmodul 5
 
-- - Zahnräder und Getriebe, Ketten, Kettenräder und Kettentriebe, Riemen, Riemenscheiben und Riementriebe, Wälzlager, Gleitlager, Seilrollen, Dichtungen
+- – Darstellung und Bemaßung von CNC-Dreh- und Fräswerkstücken anwenden können
 
-- - Kupplungen
+- – Konstruktion einfacher Schnitt- und Biegewerkzeuge konstruieren können
 
-- - Isometrische Darstellung von Rohrleitungsinstallationen
+- – Schweiß- und Spannvorrichtungen konstruieren können
 
-- - CAD-Technik
+- – Zahnräder und Getriebe, Ketten, Kettenräder und Kettentriebe, Riemen, Riemenscheiben und Riementriebe, Wälzlager, Gleitlager, Seilrollen, Dichtungen konstruieren können
 
-- - Komplexe Konstruktionsaufgaben
+- – Kupplungen konstruieren können
 
-- - Festigen der 3D-Zeichentechniken
+### 6. Semester – Kompetenzmodul 6
 
-- - Planen und Steuern von Arbeitsabläufen mit Hilfe des Projektmanagement-Systems
+- – Isometrische Darstellung von Rohrleitungsinstallationen konstruieren können
 
-8. Klasse
+- – CAD-Technik anwenden können
 
-- - Grundlagen der Projektorganisation
+- – Komplexe Konstruktionsaufgaben lösen können
 
-- - Systematik und Teamarbeit in der Konstruktionstechnik
+- – 3D-Zeichentechniken festigen
 
-- - Erarbeiten und Konstruieren des Technikerprojektes
+- – Planen und Steuern von Arbeitsabläufen mit Hilfe des Projektmanagement-Systems anwenden
 
-- - Erstellen der Zusammenstellungszeichnung mit Stückliste
+### 8. Klasse
 
-- - Erstellen der Detailzeichnungen
+### 7. Semester – Kompetenzmodul 7
+
+- – Grundlagen der Projektorganisation anwenden können
+
+- – Systematik und Teamarbeit in der Konstruktionstechnik anwenden können
+
+### 8. Semester – Kompetenzmodul 8
+
+- – Erarbeiten und Konstruieren des Technikerprojektes umsetzen können
+
+- – Erstellen der Zusammenstellungszeichnung mit Stückliste anwenden können
+
+- – Erstellen der Detailzeichnungen anwenden können
 
 ## BETRIEBSWIRTSCHAFTSLEHRE
 
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler sollen
-
-- - wirtschaftliche Zusammenhänge erkennen
-
-- - Einsicht in betriebliche Abläufe gewinnen
-
-- - geschult werden, zu betriebswirtschaftlichen Problemen kritisch Stellung zu nehmen.
-
 ### Didaktische Grundsätze:
 
-Praxisnahe Vermittlung und Diskussion des Lehrstoffs.
+Praxisnahe Vermittlung und Diskussion des Lehrstoffs
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-8. Klasse:
+Folgende Kompetenzen in Betriebswirtschaftslehre erwerben und anwenden können:
 
-Aufgaben der Wirtschaft; Grundlagen:
+- – wirtschaftliche Zusammenhänge erkennen
 
-- - Querverbindungen zur Volkswirtschaftslehre
+- – Einsicht in betriebliche Abläufe gewinnen
 
-- - Arbeitsteilung – Interessenvertretungen
+- – geschult werden, zu betriebswirtschaftlichen Problemen kritisch Stellung zu nehmen
 
-- - Der Markt
+### 8. Klasse
 
-- - Produktionsfaktoren, insbesondere Personalpolitik und Menschenführung
+### 7. Semester – Kompetenzmodul 7
 
-- - Unternehmensziele
+Kompetenzen im Bereich Rechnungswesen
 
-- - Betriebsarten
+- – das Schema der Dopik verstehen, die Struktur des Jahresabschlusses beschreiben, die Verbuchung laufender Geschäftsfälle und die Abschlussarbeiten durchführen, eine einfache Einnahmen-Ausgabenrechnung durchführen und die Ergebniswirksamkeit von einfachen Geschäftsfällen auf den Jahresabschluss beurteilen
 
-- - Betriebliche Organisation
+- – aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen
 
-- - Unternehmensrechtsformen
+- – die Wichtigkeit der Liquidität und Produktivität für den Bestand des Unternehmens erkennen
 
-Betriebliches Rechnungswesen:
+- – die Möglichkeiten, die Controlling für die Unternehmenssteuerung bietet, darstellen
 
-- - Finanzbuchhaltung: Grundbegriffe, Einnahmen-Ausgaben-Rechnung, Doppelte Buchhaltung mit Verbuchung laufender Geschäftsfälle und Abschluss
+Inhalte
 
-- - Kostenrechnung: Kostenarten-, Kostenstellen- und Kostenträgerrechnung in Handels- und Produktionsbetrieben
+- – doppelte Buchhaltung: Bilanz, Gewinn- und Verlustrechnung, Abschreibung, Inventur, Aufwand, Umsatzerlöse, Jahresabschlusskennzahlen; Einnahmen-Ausgabenrechnung
 
-- - Statistik (Kennzahlen)
+- – Statistik/Kennzahlen: Lagerkennzahlen, Absatzkennzahlen, Bilanzkennzahlen, Finanzkenn-zahlen, ABC-Analyse
 
-- - Planungsrechnung
+Kompetenzen im Bereich Steuern und Abgaben
 
-- - Bilanz- und Erfolgsanalyse
+- – die verschiedenen Erscheinungsformen der Ertragssteuern erläutern, das System der Umsatzsteuer erklären und eine vorsteuergerechte Rechnung erstellen
 
-Beschaffung, Einkauf:
+- – die Grundzüge der Personalverrechnung erläutern
 
-- - Kaufvertrag, Schriftverkehr, Lagerkennzahlen, ABC-Analyse
+Inhalte
 
-- - Zahlungsverkehr
+- – Einkommensteuer (veranlagte Einkommensteuer, Lohnsteuer und Arbeitnehmerveranlagung, Kapitalertragssteuer), Körperschaftsteuer, Umsatzsteuer
 
-- - Wechsel
+- – Rechnungslegung
 
-Finanzen:
+- – Personalverrechnung: Bruttobezug, Personalnebenkosten, Sozialversicherungsbeiträge, Sonderzahlungen
 
-- - Arten der Finanzierung
+Kompetenzen im Bereich Recht
 
-- - Finanzplanung, Liquidität, Finanzkennzahlen
+- – die Vorteile und Nachteile verschiedener Unternehmensrechtsformen bei Kapitalaufbringung und Haftung darstellen
 
-- - Investition, Investitionsrechnung
+- – die Bedeutung der Daten aus dem Firmenbuch und Grundbuch vermitteln
 
-Absatz und Marketing:
+- – die gewerberechtlichen Vorgaben beschreiben
 
-- - Marktforschung
+Inhalte
 
-- - Marketing-Mix
+- – Rechtsformen von Unternehmen, Unternehmereigenschaft, Stellvertretung, Firma, Firmenbuch, Grundbuch
 
-Kostenlehre und Preispolitik:
+- – Gewerberecht: Arten von Gewerben, Voraussetzungen für den Gewerbeantritt
 
-- - Kosten- und Ertragskurven, kritische Punkte, fixe und variable Kosten
+### 8. Semester – Kompetenzmodul 8
 
-- - Deckungsbeitragsrechnung
+Kompetenzen im Bereich Rechnungswesen
 
-Steuerlehre:
+- – das Risikoprofil unterschiedlicher Finanzierungsarten einschätzen
 
-- - Steuerkarten, Steuerermittlung, Steuerentrichtung, Steuertermine
+- – die unterschiedlichen Absicherungsmöglichkeiten darstellen
 
-Rechtskunde:
+- – die Beziehung zwischen Fristigkeit der Mittelverwendung und Kreditdauer erkennen
 
-- - Grundzüge, Querverbindungen
+- – mit vorgegebenen Daten Kalkulationen durchführen, Deckungsbeiträge ermitteln und deren Bedeutung für unternehmerische Entscheidungen beurteilen sowie die wichtigsten Kostenbegriffe erläutern
 
-Geldanlage und Wertpapiere
+- – die Preisfestsetzung am Markt und die innerbetriebliche Kalkulation in Einklang bringen und erklären
+
+- – die Kosten von Investitionen optimieren
+
+Inhalte
+
+- – Finanzierung: Eigenfinanzierung, Fremdfinanzierung (Lieferantenkredit, Bankdarlehen, Kontokorrentkredit, Leasing), Umschichtungsfinanzierung; Kreditrisiken, Kreditsicherstellungen, Kreditdauer
+
+- – Kostenrechnung: Vollkostenrechnung, Kostenartenrechnung, Kostenstellenrechnung, Kostenträgerrechnung; Deckungsbeitragsrechnung, Break-Even-Analyse, Investitions-rechnung; Planungsrechnung; Unternehmenswert, Firmenwert
+
+Kompetenzen im Bereich Entrepreneurship
+
+- – den Prozess einer Unternehmensgründung erläutern und die Funktionsweise der Marketing-Instrumente erklären sowie deren Zusammenhänge beurteilen
+
+- – die wesentlichen Unternehmensbereiche und Abläufe im Unternehmen charakterisieren sowie die Stärken und Schwächen der einzelnen Organisationsformen beschreiben
+
+- – die unterschiedlichen Motivationstheorien erklären, verschiedene Führungsstile vergleichen und diese situationsbezogen einsetzen
+
+Inhalte
+
+- – Businessplan-Marketing: Schritte zur Unternehmensgründung, Ideenfindung, Ziele und Inhalte des Businessplans, Kundennutzen, Markt- und Umfeldanalyse, Marketing-Mix (Produkt, Preis, Kommunikation, Distribution)
+
+- – Unternehmensführung und betriebliche Organisation: Elemente und Formen der Aufbauorganisation, Unternehmensbereiche, Funktionen und Darstellung der Ablauforganisation
+
+- – Mitarbeiterinnen- und Mitarbeiterführung: Motivationstheorien, Möglichkeiten der Motivation, Führungsstile, Mitarbeiterinnen- und Mitarbeitergespräch
+
+Kompetenzen im Bereich Kapitalmarkt und Veranlagung
+
+- – Vorteile und Nachteile der verschiedenen Anlageformen erkennen
+
+- – Risikoeinschätzung vornehmen
+
+- – Einflussfaktoren auf die Kursentwicklung verstehen
+
+Inhalte
+
+- – Aktien, Anleihen, Fonds; Ablauf des Börsenhandels, Börsenindizes
+
+Kompetenzen im Bereich Unternehmen und Gesamtwirtschaft
+
+- – das Unternehmen im gesamtwirtschaftlichen Umfeld einordnen
+
+- – den Zusammenhang zwischen Wirtschaft, gesellschaftlichem Wohlstand und sozialer Absicherung erkennen
+
+- – die Bedeutung von Wirtschaft vermitteln
+
+- – die Bedeutung von Wettbewerb und Effizienz in der Leistungserstellung für eine prosperierende Wirtschaft erläutern
+
+Inhalte
+
+- – Inflation, Bruttonationalprodukt
+
+- – Einflussmöglichkeiten des Staates (Wirtschaftspolitik, Steuern, Wirtschaftsförderungen)
+
+- – Arbeitsteilung, der Markt und seine Formen
+
+- – Produktionsfaktoren, Betriebsarten, unternehmerische Ziele
+
+- – das ökonomische Prinzip und die Umsetzung im Unternehmen
 
 ## bb) Mechatronik
 
 ## WERKSTÄTTE UND PRODUKTIONSTECHNIK
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+Folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
 
-- - technische Unterlagen lesen und anwenden.
+- – technische Unterlagen lesen und anwenden
 
-- - Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden.
+- – Arbeitsabläufe planen und steuern, die dafür notwendigen Arbeitsschritte, Arbeitsmittel und Arbeitsmethoden festlegen, Arbeitsergebnisse beurteilen und Qualitätsmanagementsysteme anwenden
 
-- - die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen.
+- – die Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Sicherheits- und Umweltstandards ausführen
 
-- - die erforderlichen Materialien nach technischen und wirtschaftlichen Kriterien auswählen und überprüfen.
+- – die erforderlichen Materialien nach technischen und wirtschaftlichen Kriterien auswählen und überprüfen
 
-- - elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen.
+- – elektronische Bauelemente, Bauteile und Baugruppen für Geräte, Maschinen und Anlagen herstellen, prüfen und instand setzen
 
-- - elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können. Sie sollen Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen.
+- – elektrische und berufstypische nichtelektrische Größen messen, beurteilen und prüfen können. Fehler, Mängel und Störungen an elektrischen und elektronischen Geräten aufsuchen, eingrenzen und beseitigen
 
-- - Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen.
+- – Schutzmaßnahmen zur Verhütung von Personenschäden und Sachschäden prüfen und dokumentieren, sowie Störungen und Beeinträchtigungen (Elektrostatik, Elektromagnetik) erkennen und beseitigen
 
-- - die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache auch in Englisch analysieren und präsentieren.
+- – Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache auch in Englisch analysieren und präsentieren
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
-Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Die Schülerinnen und Schüler sollen ein Qualitätsbewusstsein entwickeln und dabei die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten soll besonderes Augenmerk gelegt werden.
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis. Ein Qualitätsbewusstsein ist zu entwickeln und dabei die notwendigen Sicherheitsvorschriften, Normen und Umweltstandards zu beachten. Auf Nachhaltigkeit bei der Entwicklung von neuen Produkten ist besonderes Augenmerk zu legen.
 
 Ab der 6. Klasse werden Kenntnisse und Arbeitsabläufe an Projekten erprobt.
 
 Bei der Ausbildung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten. Um ihnen die für eine Fachkraft erforderlichen Schlüsselqualifikationen zu vermitteln, ist der Erwerb folgender Kompetenzen wichtig:
 
-- - Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
+- – Soziale Kompetenz (wie Offenheit, Empathie, Teamfähigkeit und Konfliktfähigkeit)
 
-- - Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
+- – Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit und Belastbarkeit)
 
-- - Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
+- – Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik, technische Verständigungsfähigkeit auch in englischer Sprache)
 
-- - Lernkompetenz (wie selbst gesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
+- – Lernkompetenz (wie selbst gesteuertes Lernen, Kenntnis der Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien)
 
-- - Recherchekompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
+- – Recherchekompetenz (mit Hilfe der ITK neue Bauteile und Technologien kennen lernen)
 
 Um den Lernerfolg zu sichern, ist für jeden Werkstättenunterricht ein Lerntagebuch in Form eines Lernjournals oder eines Werkstättenwochenbuches zu führen.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-5. Klasse:
+### 5. Klasse (1. und 2. Semester)
 
-Mechanik
+Mechanische und maschinenbauliche Kompetenz
 
-- - Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz
+- – Werkstättenordnung, Unfallverhütung, Sicherheitsvorschriften, Ordnung am Arbeitsplatz anwenden können
 
-- - Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden Biegen
+- – Messen, Feilen, Anreißen, Zentrieren, Bohren, Reiben, Gewindeschneiden Biegen anwenden können
 
-- - Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine
+- – Einfache Dreh- und Fräsarbeiten, einfache Schleifarbeiten mit der Flächenschleifmaschine durchführen können
 
-- - Kenntnisse CNC-Bearbeitungsmaschinen
+- – Kenntnisse der Oberflächenbearbeitung anwenden können
 
-- - Kenntnisse der Oberflächenbearbeitung
+Elektrische Kompetenz
 
-Elektrotechnik
+- – Kenntnisse der einschlägigen Sicherheitsvorschriften von Normen und Umweltstandards anwenden können
 
-- - Kenntnisse der einschlägigen Sicherheitsvorschriften, von Normen und Umweltstandards
+- – Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen anwenden können
 
-- - Das Zurichten, Anschließen, Verlegen von Leitungen und Herstellen von elektrischen Verbindungen
+- – Anschließen und Inbetriebnahme von elektrischen Geräten durchführen
 
-- - Anschließen und Inbetriebnahme von elektrischen Geräten
+Elektronische Kompetenz
 
-Elektronik
+- – Kenntnisse der elektronischen Bauelemente der Digital- und Analogtechnik umsetzen können
 
-- - Kenntnisse der elektronischen Bauelemente der Digital- und Analogtechnik
+- – Kenntnisse von facheinschlägigen englischen Fachausdrücken anwenden können
 
-- - Kenntnisse von facheinschlägigen englischen Fachausdrücken
+- – Technische PC-Programme anwenden können
 
-- - Umgang mit technischen PC-Programmen
+- – Grundlagen der Programmierung von SPS umsetzen können
 
-- - Grundlagen der Programmierung von SPS
+Mess-, Steuerungs- und Regeltechnik-Kompetenz
 
-Mess-, Steuerungs- und Regeltechnik
+- – Mess- und Prüfgeräten handhaben können
 
-- - Handhaben von Mess- und Prüfgeräten
+- – Elektrischen Größen messen
 
-- - Messen von elektrischen Größen
+### 6. Klasse
 
-6. Klasse:
+### 3. Semester – Kompetenzmodul 3
 
-Mechanik
+Mechanische und maschinenbauliche Kompetenz
 
-- - Kenntnisse von einfachen mechatronischen Geräten
+- – Einfache mechatronische Geräte aufbauen und testen
 
-- - Einstellen und Überprüfen von mechanischen Parametern
+- – Mechanische Parameter einstellen und überprüfen
 
-- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Geräten
+Elektrotechnische und elektronische Kompetenz
 
-- - Zurichten, Verlegen und Reparieren von Druckmittel führenden Leitungen
+- – Mit elektrischen Bauelementen arbeiten
 
-Elektrotechnik
+- – Leiterplatten fertigen, bestücken und prüfen
 
-- - Arbeiten mit elektrischen Bauelementen
+Kompetenz in Informatik und Informationstechnologie
 
-Elektronik
+- – Elektrischen Parametern messen und bewerten
 
-- - Fertigung, Bestückung und Prüfung von Leiterplatten
+### 4. Semester – Kompetenzmodul 4
 
-- - Aufbau von Verstärkerschaltungen
+Mechanische und maschinenbauliche Kompetenz
 
-- - Anfertigung von Schaltplänen mit CAD
+- – Mechatronische Geräte reparieren, zerlegen und zusammenbauen
 
-Mess-, Steuerungs- und Regeltechnik
+- – Druckmittel führende Leitungen zurichten, verlegen und reparieren
 
-- - Messen von elektrischen Parametern
+Elektrotechnische und elektronische Kompetenz
 
-- - Erstellen von einfachen SPS-Programmen
+- – Mechatronische Schaltungen aufbauen, testen und bewerten
 
-7. Klasse
+- – Schaltplänen mit CAD anfertigen
 
-Mechanik
+Kompetenz in Informatik und Informationstechnologie
 
-- - Reparieren, Zerlegen und Zusammenbauen von mechatronischen Anlagen
+- – Einfache SPS-Programme erstellen und testen
 
-Elektrotechnik
+### 7. Klasse
 
-- - Funktionskontrollen mit Dokumentation von mechatronischen Anlagen
+### 5. Semester – Kompetenzmodul 5
 
-- - Störungsbehebung von mechatronischen Anlagen
+Mechanische und maschinenbauliche Kompetenz
 
-Elektronik
+- – Einstellen und Wartung von mechatronischen Systemen durchführen können
 
-- - Bau von mechatronischen Geräten auf Grund von Schaltplänen
+- – Normgerechte Zusammenstellungszeichnungen erstellen können
 
-Mess-, Steuerungs- und Regeltechnik
+Elektrotechnische und elektronische Kompetenzen
 
-- - Erstellen von Programmen für SPS und Mikrokontroller
+- – Verkabelung von Controllerperipherie verstehen und durchführen können
 
-8. Klasse
+- – Störungsbehebung an mechatronischen Anlagen durchführen können
 
-Mechanik
+Kompetenz in Informatik und Informationstechnologie
 
-- - Systematische mechanische Fehlersuche an komplexen mechatronischen Anlagen
+- – Übungsprogramme zum Auslesen verschiedenster Sensorik auf einem Mikrocontroller erstellen können
 
-- - Inbetriebnahme und Einstellen von komplexen mechatronischen Fertigungsanlagen
+- – Ansteuern von Aktoren wie Gleichstrommotoren oder Schrittmotoren durchführen können
 
-Elektrotechnik
+### 6. Semester – Kompetenzmodul 6
 
-- - Systematische elektrische Fehlerbehebung an Sensoren, Aktoren und Verkabelung von komplexen mechatronischen Anlagen
+Mechanische und maschinenbauliche Kompetenz
 
-- - Systematische Fehlerbehebung an Programmen von komplexen mechatronischen Anlagen
+- – Normgerechte CAD Zeichnungen für ein Projekt erstellen können
 
-Elektronik
+Elektrotechnische und elektronische Kompetenz
 
-- - Reparieren von elektronischen Platinen
+- – Komplexe elektronische Systeme entwerfen, herstellen und prüfen können
 
-Mess-, Steuerungs- und Regeltechnik
+- – Messungen an komplexen elektronischen Vorgängen durchführen können
 
-- - Strukturierte anwenderspezifische Programmierung von SPS
+- – Bau von mechatronischen Geräten auf Grund von Schaltplänen planen und durchführen
 
-- - Arbeiten mit Regelstrecken und Regelkreisgliedern
+Kompetenz in Informatik und Informationstechnologie
+
+- – Programme für ein Projekt planen und umsetzen können
+
+- – Softwaremodule beschreiben und dokumentieren können
+
+### 8. Klasse
+
+### 7. Semester – Kompetenzmodul 7
+
+Projektkompetenz
+
+- – Projekt-Managementaktivitäten, wie die Erstellung von Zieldefinitionen, die Spezifikation von Arbeitspaketen, die Terminplanung sowie die Kosten- und Ressourcenplanung durchführen können
+
+- – Schaltpläne und Leiterplatten-Layouts mit CAD-Systemen erstellen können
+
+- – Zusammenstellungs- und Konstruktionszeichnungen für mechanische Baugruppen mit CAD-Systemen anfertigen können
+
+- – Umfassende technische Dokumentation für mechatronischen Systeme, wie Blockdiagramme, Verdrahtungspläne, Systembeschreibungen, Bedienungsanleitungen, sowie Fertigungs- und Produktionsunterlagen erstellen können
+
+- – Mechatronischen Bauelemente und Baugruppen nach technischen und wirtschaftlichen Aspekten auswählen können
+
+### 8. Semester – Kompetenzmodul 8
+
+Projektkompetenz
+
+- – Geplante mechatronische Teil-Projekte praktisch umsetzen können
+
+- – Erstellte technische Projekt-Dokumentation angleichen und aktualisieren können
+
+- – Ausgewählte mechatronische Bauteile und Baugruppen in Bezug auf Qualität und Funktionalität evaluieren können
+
+- – Einschlägige Sicherheitsvorschriften und Normen praktisch anwenden und prüfen können
+
+- – Umfassende Tests und Erstellen von Test-Dokumentation durchführen können
+
+- – Fehlersuche und Fehlerbehebung durchführen können
+
+- – Die eigenständig geplante praktische Hausarbeit im Umfang von 60 bis 80 Arbeitsstunden in den Bereichen Mechanik, Elektrotechnik/Elektronik und Informatik im Zuge einer zweiwöchigen praktischen Klausur als Teil des Techniker-Projektes durchführen können
 
 ## FACHKUNDE
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen im Fachkundeunterricht folgende Kompetenzen erwerben und diese auch fächerübergreifend anwenden können:
+Im Fachkundeunterricht folgende Kompetenzen erwerben und diese auch fächerübergreifend anwenden können:
 
-- - sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe, elektronischen und elektrischen Bauteile erwerben und die zur Bauteil- oder Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen.
+- – sichere Kenntnisse über die im Beruf verwendeten Werkstoffe, Hilfsstoffe, elektronischen und elektrischen Bauteile erwerben und die zur Bauteil- oder Werkstoffbearbeitung verwendeten Werkzeuge, Maschinen und Geräte, sowie die gängigen Arbeitsverfahren und Arbeitstechniken kennen
 
-- - Wissen über Qualitätsmanagement sowie über die berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie erwerben.
+- – Wissen über Qualitätsmanagement, berufseinschlägigen Sicherheitsvorschriften, insbesondere über die Schutzmaßnahmen und den Unfallschutz bei Arbeiten mit elektrischer Energie erwerben
 
-- - aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
+- – aufbauendes Grundlagenwissen in den einzelnen Teilbereichen an Aufgaben der Fachpraxis unter Einbindung wirtschaftlicher, ökologischer und sicherheitstechnischer Aspekte anwenden.
 
-- - Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen.
+- – Grundlagen der Elektrotechnik beherrschen, diese anwenden und facheinschlägige Aufgaben lösen
 
-- - die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können. Insbesondere sollen sie die Vorschriften bezüglich Sicherheitsmaßnahmen gegen elektrische Unfälle kennen und anwenden.
+- – die elektrotechnischen Gesetze, Vorschriften und Normen kennen und anwenden können. Die Vorschriften der Sicherheitsmaßnahmen zur Vermeidung elektrischer Unfälle kennen und anwenden
 
-- - elektrische, elektronische und mechatronische Bauelemente auswählen und diese fachgerecht einsetzen.
+- – elektrische, elektronische und mechatronische Bauelemente auswählen und diese fachgerecht einsetzen
 
-- - über ITK Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen.
+- – über ITK Recherchen anstellen, diese Bauelemente beschreiben und die notwendigen Datenblätter auch in englischer Sprache lesen
 
-- - die notwendigen einschlägigen Berechnungen durchführen können.
+- – die notwendigen einschlägigen Berechnungen durchführen können
 
-- - Grundlagen der Elektro-Magnetischen-Verträglichkeit (EMV) und der Elektrostatischen Entladung (ESD) verstehen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen.
+- – Grundlagen der Elektro-magnetischen-Verträglichkeit (EMV) und der elektrostatischen Entladung (ESD) verstehen und die dazu notwendigen Gesetze, Normen und Vorschriften kennen
 
-- - Gesetze der Digitaltechnik, der Mikrokontrollertechnik und des PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen.
+- – Gesetze der Digitaltechnik, der Mikrokontrollertechnik und des PC kennen, ihre Anwendung beherrschen und einschlägige Aufgaben lösen
 
-- - einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen.
+- – einfache Problemlösungen strukturieren und mit Hilfe der Informatik umsetzen
 
-- - mit Steuerungen und Regelungen und den dazu nötigen Sensoren und Aktoren umgehen.
+- – mit Steuerungen und Regelungen und den dazu nötigen Sensoren und Aktoren umgehen
 
-- - mechatronische Lösungen und Probleme auf Deutsch und Englisch präsentieren.
+- – mechatronische Lösungen und Probleme auf Deutsch und Englisch präsentieren
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
 Die Praxisbezogenheit und die Anwendbarkeit des Fachwissens im Werkstättenunterricht sind die wichtigsten Kriterien für die Unterrichtsgestaltung im Fachkundeunterricht. Besonderes Interesse ist auf den Stand der Technik in der Mechatronik zu legen.
 
 Bei der Umsetzung der Lernziele soll auf alle Lerntypen Rücksicht genommen werden.
 
-Eigenständige Lern- und Arbeitstechniken wie zB e-Learning sollen gefördert werden.
+Eigenständige Lern- und Arbeitstechniken wie zB E-Learning sollen gefördert werden.
 
-Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden sollen durch Projektarbeiten gefördert werden. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände und die Anschaulichkeit und Praxisnähe ist anzustreben.
+Globales Denken, selbstständiges Arbeiten und praxisnahes Anwenden werden durch Projektarbeiten gefördert. Die fachbezogene Abstimmung der einzelnen Teilbereiche innerhalb der Fachgegenstände und die Anschaulichkeit und Praxisnähe ist anzustreben.
 
 Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-5. Klasse:
+### 5. Klasse (1. und 2. Semester)
 
-Konstruktionstechnik
+Mechanische Kompetenz
 
-- - Kenntnisse von CAD-Systemen
+- – Grundkenntnisse der CAD-Systeme erwerben und anwenden können
 
-- - Werkzeichnungen von Bauteilen und einfachen Baugruppen
+- – Bauteile und einfache Baugruppen in CAD zeichnen und verstehen
 
-- - Lesen von technischen Zeichnungen
+- – Technische Zeichnungen lesen und verstehen können
 
-Messtechnik Mechanik
+- – Längen- und Winkelmessung verstehen und anwenden können
 
-- - Kenntnisse der Längen und Winkelmessung
+- – Werkzeuge in der Mechatronik kennenlernen und einordnen können
 
-- - Toleranzsysteme
+- – Maschinen in der Mechatronik kennenlernen und einordnen können
 
-Werkzeugtechnik
+- – Eigenschaften und Normung von Stahl verstehen und einordnen können
 
-- - Werkzeuge in der Mechatronik
+- – Herstellung und Verwendung von Sinterwerkstoffen verstehen und einordnen können
 
-- - Maschinen in der Mechatronik
+- – NE-Metalle, deren Eigenschaften und Anwendungen verstehen können
 
-Werkstoffkunde
+- – Eigenschaften und Anwendungen von Kunststoffen verstehen können
 
-- - Eigenschaften und Normung von Stahl
+- – Umweltproblematik der Werk- und Hilfsstoffe und Recyclingfähigkeit verstehen und anwenden können
 
-- - Herstellung und Verwendung von Sinterwerkstoffen
+Elektrotechnische und elektronische Kompetenz
 
-- - Eigenschaften, Verwendung, Verarbeitung und Normung von NE-Metallen
+- – Grundlagen der Gleichstromtechnik verstehen und anwenden können
 
-- - Eigenschaften und Verwendung von Kunststoffen
+- – Sicherheitsmaßnahmen gegen elektrische Unfälle erkennen und danach handeln
 
-- - Umweltproblematik der Werk- und Hilfsstoffe, Recyclingfähigkeit
+- – Grundlagen der elektromagnetischen Verträglichkeit und der elektrostatischen Entladung verstehen und anwenden können
 
-Elektrotechnik
+- – Grundlagen der Messtechnik anwenden können
 
-- - Kenntnisse der Gleichstromtechnik
+- – Grundlagen der Digitaltechnik anwenden können
 
-- - Sicherheitsmaßnahmen gegen elektrische Unfälle
+- – Passive Bauelemente in der Elektronik anwenden
 
-- - Grundlagen der elektromagnetischen Verträglichkeit und elektrostatischen Entladung
+### 6. Klasse
 
-- - Grundlagen der Messtechnik
+### 3. Semester – Kompetenzmodul 3
 
-Elektronik
+Mechanische Kompetenz
 
-- - Grundlagen der Digitaltechnik
+- – Baugruppen und einfachen Geräte konstruieren
 
-- - Passive Bauelemente in der Elektronik
+- – Technische Beschreibungen und Dokumentationen erstellen
 
-6. Klasse:
+Elektrotechnische und elektronische Kompetenz
 
-Konstruktionstechnik
+- – Grundlagen der Schaltungsanalyse kennen und anwenden
 
-- - Konstruktionen von Baugruppen und einfachen Geräten
+- – Grundlagen der Wechselstromtechnik kennen und anwenden
 
-- - Technische Beschreibung und Dokumentation
+Mess-, Steuerungs- und Regeltechnik-Kompetenz
 
-Mechanik
+- – Schaltungen messen und die Ergebnisse interpretieren können
 
-- - Kraft, Drehmoment Gewindetriebe
+### 4. Semester – Kompetenzmodul 4
 
-- - Freimachen von Bauteilen
+Mechanische Kompetenz
 
-- - Zerlegung von Kräften in Komponenten
+- – Kraft und Drehmoment kennen; Gewindetriebe verstehen und anwenden können
 
-- - Bestimmung von Lagerkräften. Schwerpunkt
+- – Bauteilen freistellen können
 
-- - Beanspruchungsarten, Spannungsarten, Belastungsfälle und Festigkeitswerte
+Elektrotechnische und elektronische Kompetenz:
 
-- - Haft- und Gleitreibung, Seilreibung, Rollwiderstand
+- – Elektronische Bauteile und deren Eigenschaften kennen und technische Unterlagen interpretieren können
 
-- - Achsen und Wellen, Gleitlager, Wälzlager, Führungen
+Mess-, Steuerungs- und Regeltechnik-Kompetenz:
 
-Elektrotechnik
+- – Sensoren und deren Eigenschaften kennen und anwenden können
 
-- - Grundlagen der Schaltungsanalyse
+- – Aktoren und deren Eigenschaften kennen und anwenden können
 
-Elektronik
+- – Grundstrukturen von Steuerungen (SPS) und deren Anwendung kennen und anwenden können
 
-- - Kenntnisse der Wechselstromtechnik
+Projektkompetenz:
 
-- - Schaltvorgänge an RL- und RC-Gliedern
+- – Einfaches Projektmanagement kennen und in Projektarbeiten anwenden können
 
-- - Grundlagen der Halbleitertechnik und Funktion und Anwendung der Halbleiterbauelemente
+### 7. Klasse
 
-- - Transistor als Schalter
+### 5. Semester – Kompetenzmodul 5
 
-- - Operationsverstärker
+Mechanische und maschinenbauliche Kompetenz
 
-Mess-, Steuerungs- und Regeltechnik
+- – Grundlagen der Maschinendynamik verstehen
 
-- - Messtechnik in Schaltungen
+- – Eigenschaften und Anwendungen von Linearachsen kennen
 
-- - Typen und Anwendungen von Sensoren
+Elektrotechnische und elektronische Kompetenz
 
-- - Typen und Anwendungen von Aktoren
+- – Verschiedene Methoden zur Weg-, Winkel- und Abstandsmessungen kennen
 
-- - Merkmale und Grundstrukturen von Steuerungen (SPS) und deren Anwendung
+- – Eigenschaften und Anwendungen verschiedenster Kleinmotoren kennen
 
-Arbeitsvorbereitung
+- – Den Aufbau von Dreiphasen- und Einphasenmaschinen kennen
 
-- - Einführung in einfaches Projektmanagement
+- – Pneumatischen und hydraulischen Systeme aufbauen, einsetzen und ansteuern können
 
-7. Klasse:
+- – Grundbegriffe der Automatisierungstechnik kennen und erklären können
 
-Elektrotechnik
+- – Eigenschaften und Unterschiede gängiger Ein,- und Ausgabegeräte kennen
 
-- - Grundlagen von Prozessmesstechnik
+- – Grundlagen von sicherheitstechnischen Aspekten kennen
 
-Elektronik
+- – Aufbau, Funktion und Eigenschaften unterschiedlicher Regelsysteme kennen und einsetzen
 
-- - Analog-Digitalwandler
+### 6. Semester – Kompetenzmodul 6
 
-- - Mikrokontroller
+Kompetenz in Informatik und Informationstechnologie
 
-Mess-, Steuerungs- und Regeltechnik
+- – Aufbau von Mikrocontrollern und SPS kennen
 
-- - Schnittstellen und deren Normung
+- – Eigenschaften, und Anwendungsbereiche gängiger Programmiersprachen zur Controller und SPS Programmierung kennen
 
-- - Grundlagen und Anwendung von Netzwerken und BUS-Systemen
+- – Aufbau von Kommunikationsmodellen kennen und erklären können
 
-- - Begriffe, Regelkreisglieder
+- – Eigenschaften von gängigen Schnittstellen im und am PC kennen
 
-8. Klasse:
+- – Unterschiedliche Bussysteme und deren Anwendungsbereiche kennen
 
-Elektrotechnik
+- – Grundlagen zur Datenübertragung kennen und verschiedene Leitertechnologien kennen
 
-- - Aufbau und Funktion von PCs
+- – Eigenschaften und Leistungsmerkmale unterschiedlicher Speichermedien kennen
 
-- - Wiederholen und festigen grundlegender Kenntnisse bezüglich Gleichstrom, Wechselstrom
+- – Zusammenwirken und Leistungsmerkmale von Komponenten und Peripheriegeräten kennen
 
-Elektronik
+- – Verschiedene Betriebssysteme und deren Unterschiede kennen
 
-- - Wiederholen und festigen grundlegender Kenntnisse bezüglich elektronischer Komponenten
+### 8. Klasse
 
-Mess-, Steuerungs- und Regeltechnik
+### 7. Semester – Kompetenzmodul 7
 
-- - Netzwerk und BUS-Technik
+Projektkompetenz
 
-- - Sicherheitssysteme
+- – Grundlegendes Projekt-Management durchführen können
 
-- - Protokolle und Betriebssysteme (Überblick)
+- – Arbeitsabläufe vorbereiten und planen können
 
-- - Sicherung der Grundkenntnisse Steuerung, Regelung, Sensoren, Aktoren
+- – Technische Dokumentation lesen und anfertigen können
 
-- - Sicherung der Grundkenntnisse Netzwerk BUS-Systeme, Schnittstellen
+Sicherheits- und Qualitäts-Kompetenzen
+
+- – Grundlagen der Maschinensicherheit und Schutzmaßnahmen von mechatronischen Systemen erklären können
+
+- – Grundlagen der EMV erklären können
+
+- – Aspekte zu Recycling und Umweltschutz diskutieren können
+
+- – Grundbegriffe der Qualitätssicherung und des Qualitätsmanagements benennen und erklären können
+
+Mechanische und maschinenbauliche Kompetenz
+
+- – Eigenschaften, Verarbeitungsmöglichkeiten und Einsatzbereiche von Werkstoffen erklären können
+
+- – Grundlagen der Werkstoffbearbeitung erklären können
+
+- – Grundlagen von Statik und Reibung erklären können
+
+- – Grundbegriffe der Festigkeitslehre benennen und erklären können
+
+- – Grundlegende Berechnungen durchführen können
+
+- – Grundbegriffe der Dynamik benennen und erklären können
+
+- – Grundlagen der Antriebsmechanik erklären können
+
+- – Grundlegende Berechnungen durchführen können
+
+- – Grundlagen der Verbindungstechnik erklären können
+
+- – Vor- und Nachteile der unterschiedlichen Verbindungen diskutieren können
+
+- – Grundlagen und Einsatzbereiche von hydraulischen und pneumatischen Systemen erklären können
+
+- – Grundlagen der Prüftechnik und der verwendeten Prüfmittel erklären können
+
+### 8. Semester – Kompetenzmodul 8
+
+Elektrotechnische und elektronische Kompetenz
+
+- – Kenngrößen der Gleichstromtechnik benennen und erklären können
+
+- – Grundlegende Berechnungen durchführen können
+
+- – Grundprinzipien des Elektromagnetismus erklären können
+
+- – Kenngrößen der Wechsel- und Drehstromtechnik benennen und erklären können
+
+- – Grundlegende Berechnungen durchführen können
+
+- – Eigenschaften und Einsatzgebiete von Halbleiterbauelementen erklären können
+
+- – Grundschaltungen mit Halbleiterbauelementen dimensionieren können
+
+- – Eigenschaften und Einsatzgebiete von unterschiedlichen Antrieben erklären können
+
+- – Eigenschaften und Einsatzgebiete von unterschiedlichen Sensoren erklären können
+
+- – Grundlagen der Digitaltechnik erklären können
+
+- – Funktionsweise und Einsatzgebiete von DA- und AD-Wandlern erklären können
+
+- – Grundbegriffe der Automatisierungstechnik benennen und erklären können
+
+- – Messtechnische Grundprinzipien erklären können
+
+- – Grundlagen der Regelungstechnik erklären können
+
+- – Grundlagen der Leistungselektronik erklären können
+
+Kompetenz in Informatik und Informationstechnologie
+
+- – Programmiergrundlagen erklären können
+
+- – Entwurfsunterlagen und Dokumentation erstellen können
+
+- – Grundbegriffe der Steuerungstechnik erklären können
+
+- – Eigenschaften und Einsatzgebiete, sowie Vor- und Nachteile unterschiedlicher Steuerungs-Systeme erklären können
+
+- – Arten von Benutzerschnittstellen und deren Einsatzgebiete sowie Vor- und Nachteile benennen und erklären können
+
+- – Grundbegriffe der Übertragungstechnik benennen und erklären können
+
+- – Eigenschaften und Einsatzgebiete, sowie Vor- und Nachteile unterschiedlicher Netzwerke und Bus-Systeme erklären können
+
+- – Computerhardware benennen und erklären können
+
+- – Betriebssysteme und Anwenderprogramme benennen und erklären können
 
 ## WERKSTÄTTENLABOR
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (6. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenlabor erwerben und diese auch fächerübergreifend anwenden können:
+Folgende Kompetenzen im Werkstättenlabor erwerben und diese auch fächerübergreifend anwenden können:
 
-- - anfallende Mess- und Prüfaufgaben sowie Sonderprobleme der Fertigung die über die Werkstättenausbildung hinausgehen lösen und dokumentieren.
+- – anfallende Mess- und Prüfaufgaben lösen und dokumentieren.
 
-- - praxisnahe Projekte mit den Instrumenten der Planung, des Projektmanagements und der Fertigungs- und Qualitätssicherung abwickeln.
+- – praxisnahe Projekte mit den Instrumenten der Planung, des Projektmanagements und der Fertigungs- und Qualitätssicherung abwickeln.
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (6. bis 8. Klasse):
 
 Das Werkstättenlabor ist eine Vertiefung des Werkstättenunterrichts. Es soll mit Hilfe von technischen Hilfsmitteln den Lehrstoff aus der Praxis veranschaulichen. Auf die Dokumentation der einzelnen Arbeitsprozesse soll besonderer Wert gelegt werden.
 
 Bei den Arbeiten in der Arbeitsvorbereitung ist neben den fachlichen Kenntnissen und Fertigkeiten auch auf die Persönlichkeitsbildung der Schülerinnen und Schüler zu achten.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-6. Klasse:
+### 6. Klasse
 
-Mechanik
+### 3. Semester – Kompetenzmodul 3
 
-- - Arbeiten mit pneumatischen Systemen und deren Dokumentation
+Mechanische Kompetenz
 
-Elektronik
+- – Mit pneumatischen Systemen arbeiten und deren Dokumentation erstellen
 
-- - Kenntnisse von CAD-Programmen in der Elektronik zur Erstellung von Leiterplatten
+Elektrotechnische und elektronische Kompetenz
 
-- - Kenntnisse von Simulationsprogrammen für elektronische Schaltungen
+- – Kenntnisse von CAD-Programmen in der Elektronik zur Erstellung von Leiterplatten
 
-Mess-, Steuerungs- und Regeltechnik
+- – Kenntnisse von Simulationsprogrammen für elektronische Schaltungen
 
-- - Messen von elektrischen Größen in elektronischen Schaltungen und deren Analyse
+### 4. Semester – Kompetenzmodul 4
 
-- - Entwerfen und Dokumentieren von SPS-Programmen in diversen Programmiersprachen
+Mess-, Steuerungs- und Regeltechnik-Kompetenz:
 
-Arbeitsvorbereitung
+- – Messen von elektrischen Größen in elektronischen Schaltungen und deren Analyse
 
-- - Rechnerunterstützte Arbeitsplanung
+- – Entwerfen und Dokumentieren von SPS-Programmen in diversen Programmiersprachen
 
-- - Erstellen von Wartungs- und Messplänen
+Projektkompetenz:
 
-- - Erstellen von Produktionslisten und Beschaffung der Teile
+- – Rechnerunterstützte Arbeitsplanung durchführen können
 
-7. Klasse
+- – Wartungs- und Messplänen erstellen
 
-Mechanik
+- – Produktionslisten und Beschaffung der Teile erstellen
 
-- - Einstellen und Wartung von mechatronischen Systemen und deren Dokumentation
+### 7. Klasse
 
-Elektronik
+### 5. Semester – Kompetenzmodul 5
 
-- - Entwerfen, Herstellen und Prüfen komplexer elektronischer Systeme
+Mechanische und maschinenbauliche Kompetenz
 
-- - Messen von komplexen elektronischen Vorgängen (Prozessmesstechnik)
+- – Normen für Konstruktionszeichnungen kennen und anwenden können
 
-- - Programmierung von Mikrokontrollern in mechatronischen Systemen
+Kompetenz in Informatik und Informationstechnologie
 
-Mess-, Steuerungs- und Regeltechnik
+- – Programmentwürfe anhand praktischer Übungen ausarbeiten und analysieren können
 
-- - Aufbau, Inbetriebnahme und Reparatur einfacher Steuerungen und Regelkreise
+- – Aufbau, Inbetriebnahme und Reparatur von Steuerungen und einfacher Regelkreise durchführen können
 
-- - Erstellen von SPS-Programmen in strukturierten Programmiersprachen
+### 6. Semester – Kompetenzmodul 6
 
-- - Erstellen von Steuerungen auf BUS-Systemen
+Mechanische und maschinenbauliche Kompetenz
 
-8. Klasse
+- – Mechatronische Geräte zerlegen, reparieren und zusammenbauen können
 
-Mechanik
+Kompetenz in Informatik und Informationstechnologie
 
-- - Analyse und Behebung von Fehlern in mechatronischen Systemen
+- – SPS-Programme in den genormten Programmiersprachen planen, erstellen und ausführen können
 
-Elektronik
+- – Programme auf einem Robotiksystem erstellen und testen können
 
-- - Simulation von Mikrokontrollerprogrammen
+### 8. Klasse
 
-Mess-, Steuerungs- und Regeltechnik
+### 7. Semester – Kompetenzmodul 7
 
-- - Analyse von SPS-Programmen und deren Dokumentation
+- – Lösungsvarianten für individuelle mechatronische Projekte konzipieren und ausarbeiten können
 
-- - Erstellen von Arbeitsabläufen von Roboterprogrammen
+- – Ausgearbeitete Konzepte nach technischen und wirtschaftlichen Aspekten evaluieren und bewerten können
 
-- - Anwendung von Prozessmesstechnik und Simulationen in Anlagen
+- – Software-Designunterlagen für die im Zuge des Projekts anfallenden Software-Module erstellen können
+
+### 8. Semester – Kompetenzmodul 8
+
+- – Geplante Software-Module implementieren, simulieren und testen können
+
+- – Implementierte Software-Module integrieren und testen können
 
 ## BETRIEBSWIRTSCHAFTSLEHRE
 
-Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.
+Siehe aa) Maschinenbautechnik
 
 ## cc) Tischlereitechnik
 
 ## WERKSTÄTTE UND PRODUKTIONSTECHNIK
 
-### Bildungs- und Lehraufgaben:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+Folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
 
-- - die Werk- und Hilfsstoffe beurteilen, fachgerecht auswählen, bearbeiten, sachgemäß lagern und gegebenenfalls umweltgerecht entsorgen.
+- – Werk- und Hilfsstoffe beurteilen, fachgerecht auswählen, bearbeiten, sachgemäß lagern und gegebenenfalls umweltgerecht entsorgen können
 
-- - in der Lage sein, Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Bedachtnahme der Unfallverhütung zu rüsten, zu bedienen und zu warten.
+- – Werkzeuge, Maschinen, Geräte und Vorrichtungen unter Bedachtnahme der Unfallverhütung zu rüsten, bedienen und zu warten
 
-- - im Bereich Arbeitsvorbereitung sowohl auf CAD als auch in Form eines Brettaufrisses das Werkstück planen und eine Materialliste erstellen.
+- – Im Bereich Arbeitsvorbereitung, sowohl auf CAD als auch in Form eines Brettaufrisses, das Werkstück planen und eine Materialliste erstellen
 
-- - nach handwerklichen Regeln das Werkstück selbstständig herstellen und in exakter Fachsprache analysieren und präsentieren.
+- – Nach handwerklichen Regeln das Werkstück selbstständig herstellen und in exakter Fachsprache analysieren und präsentieren
 
-- - durch wiederholte Gefahrenunterweisung mit der Unfallverhütung und den notwendigen Schutzmaßnahmen vertraut sein.
+- – Mit der Unfallverhütung vertraut machen und die notwendigen Schutzmaßnahmen anwenden können
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
-Der fachtheoretische und fachpraktische Unterricht ist übergreifend aufeinander abgestimmt und eng miteinander verbunden, damit die Schülerinnen und Schüler logische Schlussfolgerungen ziehen und Theorie und Praxis zusammen führen können.
+Der fachtheoretische und fachpraktische Unterricht ist übergreifend aufeinander abgestimmt und eng miteinander verbunden, damit die Schülerinnen und Schüler logische Schlussfolgerungen ziehen und Theorie und Praxis zusammenführen können.
 
 Das Hauptkriterium für die Auswahl und Schwerpunktsetzung des Lehrstoffes ist auf die Anwendbarkeit der beruflichen Praxis abzustimmen.
 
-Zu Beginn der Ausbildung in der 5. Klasse fertigen die Schülerinnen und Schüler das gleiche Stück. Sie sollen die Grundbegriffe der Möbelkonstruktion Schritt für Schritt nach Anleitung der Lehrkraft kennen lernen. Das vorzugsweise aus Massivholz hergestellte Möbel (zB Zirbentruhe) dürfen die Schülerinnen und Schüler nach der Fertigung für sich behalten. Dies soll zusätzlich die Motivation erhöhen.
+Zu Beginn der Ausbildung in der 5. Klasse fertigen die Schülerinnen und Schüler das gleiche Stück. Sie sollen die Grundbegriffe der Möbelkonstruktion Schritt für Schritt nach Anleitung der Lehrkraft kennen lernen. Das vorzugsweise aus Massivholz hergestellte Möbel (zB Zirbentruhe) dürfen die Schülerinnen und Schüler nach der Fertigung für sich behalten. Dies sollzusätzlich die Motivation erhöhen.
 
-Auch in der 6. Klasse sollten die Schülerinnen und Schüler das gleiche Möbel (zB Schreibtisch) fertigen. Da in dieser Klasse die Schülerinnen und Schüler das erstmals an Maschinen arbeiten, muss die Lehrkraft nach dem eigenen Vorzeigen die Schülerinnen und Schüler einzeln bezüglich richtiger Handhabung einweisen, gewissenhaft kontrollieren und wenn nötig korrigieren. Die richtige Körperhaltung bei der Bedienung der Maschine hat elementare Bedeutung. Es erweist sich als sinnvoll, dass jede Schülerin und jeder Schüler ein kleines Werkstück (zB Blumentischchen), an dem möglichst alle Standardmaschinengänge vorkommen, fertigen.
+Auch in der 6. Klasse sollten die Schülerinnen und Schüler das gleiche Möbel (zB Schreibtisch) fertigen. Da in dieser Klasse die Schülerinnen und Schüler das erste Mal an den Maschinen arbeiten, muss die Lehrkraft nach dem eigenen Vorzeigen die Schülerinnen und Schüler einzeln bezüglich richtiger Handhabung einweisen, gewissenhaft kontrollieren und – wenn nötig – korrigieren. Die richtige Körperhaltung und die Bedienung der Maschinen hat elementare Bedeutung. Es erweist sich als sinnvoll, dass jede Schülerin und jeder Schüler ein kleines Werkstück (zB Blumentischchen), an dem möglichst alle Standardmaschinengänge vorkommen, fertigen.
 
-Bei jeder Gelegenheit ist auf die geltenden Vorschriften zum Schutze des Lebens und der Umwelt hinzuweisen. Um Unfälle zu verhindern, sollte die Lehrkraft einen guten Überblick über die Fähigkeiten der Schülerinnen und Schüler haben.
+Bei jeder sich bietenden Gelegenheit ist auf die geltenden Vorschriften zum Schutze des Lebens und der Umwelt hinzuweisen. Um Unfälle zu verhindern, sollte die Lehrkraft einen guten Überblick über die Fähigkeiten der Schülerinnen und Schüler haben.
 
 In der 7. Klasse werden praxisorientierte Auftragsarbeiten übernommen. Die Lehrkraft entscheidet, ob die herangetragenen Aufträge in das Ausbildungsbild passen. Die Schülerinnen und Schüler sollen in diesem Ausbildungsstadium bereits eigenverantwortlich arbeiten. Die Lehrkraft wirkt beratend mit, weist auf Probleme hin und greift nur bei schwierigen Situationen manuell ein.
 
 Prinzipiell sollten im Handwerksunterricht Fehler und Mängel an Arbeiten mit den Schülerinnen und Schülern sachlich besprochen werden, wobei auf gut durchgeführte Arbeitsgänge mit Lob hinzuweisen ist.
 
-Jede Werkstätteneinheit ist zu beurteilen. Beurteilungskriterien sind fachgerechtes, präzises Arbeiten, der sorgsame Umgang mit Materialien, Werkzeugen und Maschinen.
+Jede Werkstätteneinheit ist zu beurteilen. Beurteilungskriterien sind fachgerechtes, präzises Arbeiten, Fleiß und der sorgsame Umgang mit Materialien, Werkzeugen und Maschinen.
 
-Zur besseren Absicherung des erlernten, ist ein Werkstättenwochenbuch zu führen.
+Zur besseren Absicherung des Erlernten, ist ein Werkstattwochenbuch zu führen.
 
-In der 8. Klasse wird das Lehrabschlussstück („Gesellenstück“) im Rahmen des Technikerprojektes vorbereitet. Entwurf und Planung stammen von der jeweiligen Schülerin oder vom jeweiligen Schüler. Die Handwerkslehrkraft sollte nur mehr beratend beistehen, die Fertigungszeit (maximal 80 Stunden) ist von dieser festzulegen. Auf Fehler und voraussichtliche Probleme muss hingewiesen werden, jedoch sollte die Lehrkraft nicht mehr in den Arbeitsprozess manuell eingreifen. Nach der Abgabe des Stückes darf nicht mehr daran gearbeitet werden.
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### Lehrstoff:
+### 5. Klasse, (1. und 2. Semester)
 
-5. Klasse:
+- – Unfallverhütung und Schutzmaßnahmen an Werkzeugen und Geräten anwenden können
 
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Werkzeugen und Geräten
+- – Handwerkzeuge, Handmaschinen und Geräte handhaben und instand halten
 
-- - Handhabung und Instandhaltung der Handwerkzeuge, Handmaschinen und Geräte
+- – Ein Kleinmöbel von Hand, an dem die Lehrinhalte vermittelt werden, herstellen
 
-- - Herstellen eines Kleinmöbels von Hand, an dem folgende Lehrinhalte vermittelt werden: Auswahl des Holzes, Messen und Reißen sowie Schneiden, Stemmen, Bohren, Schleifen und Verleimen von Hölzern
+- – Kenntnisse über Auswahl des Holzes, Messen und Reißen sowie Schneiden, Stemmen, Bohren, Schleifen und Verleimen von Hölzern erwerben
 
-- - Schlitz und Zapfen (einfacher Rahmen, Falzrahmen, Nutrahmen), Zinkenverbindung, Gratverbindung, Lamello- und Dübelverbindung
+- – Schlitz- und Zapfen-, Zinken-, Grat-, Lamello- und Dübelverbindungen herstellen können
 
-- - Einfache Furnierarbeiten sowie Oberflächenbehandlungen (Wachsen, Lackieren)
+- – Einfache Furnierarbeiten sowie Oberflächenbehandlungen durchführen
 
-6. Klasse:
+### 6. Klasse
 
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenunterweisung an Maschinen und Geräten
+### 3. Semester – Kompetenzmodul 3
 
-- - Einführung an den Standardmaschinen und Grundkenntnisse der CNC-Technik
+- – Unfallverhütung und Schutzmaßnahmen an Maschinen und Geräten anwenden können
 
-- - Vertiefte Kenntnisse in Wartung der Maschinen sowie Pflege und Schärfen von Werkzeugen
+- – Standardmaschinen bedienen und einfache Arbeiten an CNC-Maschinen durchführen können
 
-- - Herstellen von einfachen Möbelstücken, Planung mit CAD Unterstützung oder in Form eines Bretteraufrisses
+- – Kenntnisse in Wartung und Pflege der Maschinen erwerben
 
-- - Herstellen von Eck-, Korpus und Holzverbindungen, Holzauswahl, Furniertechniken
+### 4. Semester – Kompetenzmodul 4
 
-- - Oberflächenbehandlung: mechanisch, chemisch
+- – Einfache Möbelstücke herstellen, deren Planung mit CAD-Unterstützung oder in Form eines Bretteraufrisses erfolgt
 
-- - Anschlagen von Möbeltüren mit Standardbeschlägen
+- – Eck-, Korpus und Holzverbindungen herstellen
 
-7. Klasse:
+- – Holzauswahl und Furniertechniken beherrschen
 
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an Maschinen und Geräten
+- – Mechanische und chemische Oberflächenbehandlungen anwenden
 
-- - Vertiefung der Ausbildung an Standard- und CNC gesteuerten Maschinen
+- – Möbeltüren mit Standardbeschlägen anschlagen können
 
-- - Säge-, Hobel- und Fräsarbeiten mit erhöhtem Schwierigkeitsgrad, Bohren, Schleifen und Furnieren, Herstellen und Verleimen von Holzverbindungen, Anschlagen von diversen Möbelbeschlägen
+### 7. Klasse
 
-- - Naturmaße nehmen und übertragen in eine CAD-Werkzeichnung sowie Erarbeiten einer Materialliste
+### 5. Semester – Kompetenzmodul 5
 
-- - Erstellen eines Arbeits- und Einsatzplanes anhand eines Auftragprojektes (zB Schulinternat), Fertigung dieses Projektes in Form einer Teamarbeit
+- – Unfallverhütung und Schutzmaßnahmen an Maschinen und Geräten anwenden können
 
-- - Herstellen von einzelnen Werkstücken mit höherem Schwierigkeitsgrad im Bereich Möbel, Innenausbau bzw. Bauarbeiten
+- – Komplexere Arbeiten an Standard- und CNC-gesteuerten Maschinen durchführen
 
-- - Programmieren von elementaren CNC-Arbeitsabläufen und dazugehörigen Datentransfer mit fachspezifischer Software
+- – Säge-, Hobel-, Fräs-, und Bohrarbeiten mit erhöhtem Schwierigkeitsgrad durchführen
 
-- - Behandeln von Oberflächen (mechanische, physikalische und chemische Oberflächenbehandlung)
+- – Schleif und Furnierarbeiten ausführen
 
-8. Kasse:
+- – Holzverbindungen herstellen und Verleimungen durchführen
 
-- - Unfallverhütung, Schutzmaßnahmen und Gefahrenzuweisung an den Maschinen und Geräten
+- – Diverse Sonderbeschläge händisch anschlagen und einstellen können
 
-- - Eigenständige Herstellung eins selbst entworfenen und konzipierten Werkstückes/Möbelstücks mit gehobenem Schwierigkeitsgrad
+- – Naturmaße nehmen, in eine CAD-Werkzeichnung übertragen und eine daraus eine Materialliste erarbeiten
 
-- - Organisation des Arbeitsablaufes: Auswahl und Beschaffung der Materialien, sowie Kommunikation mit Geschäftspartnern
+### 6. Semester – Kompetenzmodul 6
 
-- - CNC-Technologie vertiefen, Optimieren der Programme
+- – Einen Arbeits- und Einsatzplan anhand eines Auftragsprojektes erstellen und in Form einer Teamarbeit fertigen
 
-- - Durchführung der Funktionsprüfung, Qualitätskontrolle und Qualitätssicherung
+- – Einzelne Werkstücke mit höherem Schwierigkeitsgrad im Bereich Möbel-, Innenausbau und Bautischlerei herstellen
 
-- - Präsentation und Analyse des selbst entworfenen und gefertigten Werkstückes in exakter Fachsprache, vorzugsweise anhand des Gesellenstückes
+- – CNC-Arbeitsabläufe programmieren und dazugehörigen Datentransfer mit fachspezifischer Software durchführen
 
-## FACHKUNDE (Werkzeug-, Material- und Stilkunde)
+- – Mechanische, physikalische und chemische Oberflächenbehandlungen anwenden
 
-### Bildungs- und Lehraufgabe:
+- – Projektmanagement an einem gewählten Werkstück umsetzen
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+### 8. Klasse
 
-- - Kenntnisse über den Rohstoff Holz und Holzwerkstoffe haben.
+### 7. Semester – Kompetenzmodul 7
 
-- - Kenntnisse über die in der Tischlerei üblichen Werk- und Hilfsstoffe sowie über die Halbfabrikate und Oberflächenmittel aneignen.
+- – Unfallverhütung und Schutzmaßnahmen an Maschinen und Geräten anwenden können
 
-- - die berufsspezifischen Werkzeuge, Vorrichtung und Geräte nach dem Stand der Technik kennen, ihre Anwendung verstehen und über die Gefahren Bescheid wissen.
+- – Ein selbst entworfenes und konzipiertes Werkstück mit gehobenem Schwierigkeitsgrad eigenständig herstellen und die dafür notwendigen Materialien selbst auswählen und beschaffen
 
-- - mit der Ausstattung und Ergonomie des Arbeitsplatzes vertraut sein.
+### 8. Semester – Kompetenzmodul 8
 
-- - die zeitgemäßen Arbeitsverfahren und -techniken kennen, und mit den Themenbereichen Möbel-, Türen- und Fensterbau, sowie wie Innenaus- und Stiegenbau vertraut sein.
+- – CNC–Technologie vertiefen und die dazugehörigen Programme optimieren
 
-- - über die Bauphysik sowie über die Grundlagen der Mess- und Prüftechniken Bescheid wissen.
+- – Funktionsprüfung, Qualitätskontrolle und Qualitätssicherung durchführen
 
-- - Kenntnisse über Automatisierungs- und Steuerungstechnik haben und vertieft zu einzelnen Lehrstoffinhalten fächerübergreifend komplexe Aufgaben lösen.
+- – Das selbst entworfene und gefertigte Werkstück in exakter Fachsprache präsentieren und analysieren
 
-- - sich Kenntnisse über Wesenszüge der Stilepochen insbesondere im Möbelbau aneignen, über deren Konstruktion Bescheid wissen und Stilmöbel analysieren.
+- – Zweiwöchige praktische Klausur als Teil des Technikerprojektes: Fertigung der zuvor eigenständig geplanten praktischen Hausarbeit im Konstruktionslehre-Unterricht im Umfang von 60 bis 80 Arbeitsstunden
 
-- - im Rahmen der Gefahrenunterweisung mit den Sicherheits-, Bau-, Umwelt- und Brandschutzvorschriften vertraut sein.
+## FACHKUNDE (WERKZEUG-, MATERIAL- UND STILKUNDE)
 
-### Didaktische Grundsätze:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Der fachtheoretische Unterricht wird mit dem Handwerksunterricht abgestimmt, die Inhalte werden analog vermittelt, damit das Verstehen des Sachverhaltes den Schülerinnen und Schülern erleichtert wird.
+Folgende Kompetenzen im Unterrichtsgegenstand Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
 
-Moderne Unterrichtsmittel wie Computer, Beamer und fachspezifische Software erhöhen den Anschauungsfaktor und sollten im angemessen Ausmaß eingesetzt werden.
+- – Kenntnisse über den Rohstoff Holz und Holzwerkstoffe erwerben
 
-Querverbindungen sollten bei der Holzoberflächenbehandlung (Säuren, Laugen, Bleichmittel, Lacke) zum Fach Chemie, im Bautechnischen Bereich mit dem Fach Physik und im Stilkundeunterricht mit dem Fach Geschichte hergestellt werden.
+- – Kenntnisse über die in der Tischlerei üblichen Werk- und Hilfsstoffe, sowie über die Halbfabrikate und Oberflächenmittel aneignen
+
+- – Die berufsspezifischen Werkzeuge, Vorrichtungen und Geräte nach dem Stand der Technik kennen, ihre Anwendung verstehen und über die Gefahren Bescheid wissen
+
+- – Sich mit der Ausstattung und Ergonomie seines Arbeitsplatzes vertraut machen
+
+- – Die zeitgemäßen Arbeitsverfahren und -techniken kennen
+
+- – Mit den Themenbereichen Möbel-, Türen- und Fensterbau, sowie Innenaus- und Stiegenbau vertraut sein
+
+- – Sich mit der Bauphysik und mit den Grundlagen der Mess- und Prüftechnik auseinandersetzen
+
+- – Kenntnisse über Automatisierungs- und Steuerungstechnik haben und vertieft zu einzelnen Lehrstoffinhalten fächerübergreifend komplexe Aufgaben lösen können
+
+- – Kenntnisse über Wesenszüge der Stilepochen insbesondere im Möbelbau aneignen, über deren Konstruktion Bescheid wissen und Stilmöbel analysieren können
+
+- – Im Rahmen der Gefahrenunterweisung mit den Sicherheits-, Bau-, Umwelt- und Brandschutzvorschriften vertraut sein
+
+### Didaktische Grundsätze (5. bis 8. Klasse):
+
+Der fachtheoretische Unterricht wird mit dem Handwerksunterricht abgestimmt. Die Inhalte werden analog vermittelt, damit das Verstehen des Sachverhaltes den Schülerinnen und Schülern erleichtert wird.
+
+Querverbindungen sollten bei der Holzoberflächenbehandlung (Säuren, Laugen, Bleichmittel, Lacke) zum Fach Chemie, im bautechnischen Bereich zum Fach Physik und im Stilkundeunterricht zum Fach Geschichte hergestellt werden.
 
 In Maschinen- und Oberflächenkunde ist zum Schutze der Gesundheit und zur Achtung auf die Umwelt auf diverse Vorschriften und Gefahren hinzuweisen und vorzugsweise mit exemplarischen Beispielen zu hinterlegen.
 
-Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8. Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
+Von der 5. bis 7. Klasse ist pro Semester je eine einstündige Schularbeit und in der 8.Klasse eine einstündige Schularbeit pro Schuljahr durchzuführen.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-5. Klasse:
+### 5. Klasse (1. und 2. Semester)
 
-Berufsbild, Tischlerwerkstätte, Arbeitsablauf, Arbeitsplatz:
+- – Das Berufsbild des Tischlereitechnikers kennen
 
-- - Sicherheitsvorschriften, Unfallgefahren, Ergonomie und Ausstattung in der Tischlerei
+- – Die Tischlerwerkstätte und deren strukturierten Arbeitsablauf erklären können
 
-- - Handwerkzeuge und Arbeitsgeräte
+- – Die Sicherheitsvorschriften, Unfallgefahren, Ergonomie und Ausstattung in der Tischlerei kennen
 
-- - Rohstoff Holz, Bedeutung und Wirkungen des Waldes
+- – Alle Handwerkzeuge und Arbeitsgeräte anwenden können
 
-- - Holzentstehung, Aufbau und Bestandteile des Holzes
+- – Die Bedeutung und Wirkungen des Ökosystems Wald erkennen
 
-- - Arbeiten des Holzes und konstruktive Maßnahmen
+- – Die Entstehung, die Anatomie und die Eigenschaften des Holzes kennen
 
-- - Technische und ästhetische Eigenschaften, Holzfehler und Holzkrankheiten
+- – Das Arbeiten des Holzes verstehen und dazu die konstruktiven Maßnahmen erkennen
 
-- - Holzerkennen
+- – Die technischen und ästhetischen Eigenschaften verstehen und Holzfehler und Holzkrankheiten erkennen
 
-- - Leime in natürlicher und synthetischer Form
+- – Die wichtigsten einheimischen und tropischen Hölzer nennen und erkennen
 
-- - Grundkonstruktionsarten im Möbelbau
+- – Die Leime in natürlicher und synthetischer Form nennen
 
-6. Klasse:
+- – Grundkonstruktionsarten im Möbelbau unterscheiden können
 
-Werkstoffkunde (1 Wochenstunde)
+### 6. Klasse
 
-- - Furniere und ihre Herstellung
+### 3. Semester – Kompetenzmodul 3
 
-- - Plattenwerkstoffe
+Werkstoffkunde
 
-- - Mechanische und chemische Oberflächenbehandlung
+- – Die wichtigsten einheimischen und tropischen Furniere erkennen und ihre Herstellung kennen
 
-- - Befestigungstechnik bei der Montage
+- – Die Plattenwerkstoffe und Kunststoffe, die in der Tischlerei verwendet werden, kennen
 
-- - Hilfsstoffe in der Tischlerei
+Maschinenkunde
 
-Maschinenkunde (2 Wochenstunden)
+- – Die technologischen Grundbegriffe an Maschinen anführen
 
-- - Technologische Grundbegriffe: Strom, Elektromotore, elektrische Schutzmaßnahmen, Wartung und Pflege von Holzbearbeitungsmaschinen
+- – Die Wartung und Pflege von Holzbearbeitungsmaschinen verstehen
 
-- - Der Aufbau, Einsatzbereich, Handhabung und Unfallverhütung von Elektrohandmaschinen, Standardmaschinen und Spezialmaschinen
+- – Den Aufbau, Einsatzbereich, Handhabung und Unfallverhütung von Elektrohandmaschinen, Standardmaschinen und Spezialmaschinen begreifen
 
-- - CNC-Maschinen
+### 4. Semester – Kompetenzmodul 4
 
-- - Maschinen für die spanlose Bearbeitung
+Werkstoffkunde
 
-- - Maschinen, Geräte und Anlagen zur Oberflächenbehandlung
+- – Die mechanischen und chemischen Oberflächenbehandlungsarten nennen
 
-- - Holztrocknungsanlagen, Druckluftanlagen, Maschinen und Geräte zur Abfallbeseitigung
+- – Die Befestigungstechniken bei der Montage anführen
 
-7. Klasse:
+- – Hilfsstoffe in der Tischlerei nennen
 
-Allgemeine Bauarbeiten des Tischlers: Bauvorschriften, Normen, Bauphysik
+Maschinenkunde
 
-Fenster und Fenstertüren:
+- – Verwendung, Aufbau und Arten von CNC-Maschinen nennen
 
-- - Konstruktionen, Gütemerkmale und Beanspruchungsklassen, Beschlag, Verglasung, konstruktiver Holzschutz
+- – Maschinen für die spanlose Bearbeitungen, Geräte und Anlagen zur Oberflächenbehandlung erklären können.
 
-Fensterladenkonstruktion:
+- – Holztrocknungsanlagen, Druckluftanlagen, Maschinen und Geräte zur Abfallbeseitigung aufzählen und erklären
 
-- - Bretter-, Rahmen-, Jalousie-, Rollläden
+### 7. Klasse
 
-Innen- und Außentüren
+### 5. Semester – Kompetenzmodul 5
 
-Innenausbau:
+- – Die allgemeinen Bauarbeiten des Tischlers wie Bauvorschriften, Normen und Bauphysik verstehen und nennen können
 
-- - Wand- und Deckenverkleidung, Trennwände und Holzfußböden
+- – Bei Fenster und Fenstertüren über die Konstruktionen, die Gütemerkmale und die Beanspruchungsklassen, sowie über Beschlag, Verglasung und konstruktiven Holzschutz Bescheid wissen
 
-Treppenbau:
+- – Die Fensterladenkonstruktionen aufzählen und erklären
 
-- - Maße und Vorschriften, diverse Konstruktionsarten
+### 6. Semester – Kompetenzmodul 6
 
-Vertiefung:
+- – Den Aufbau von Innen- und Außentüren kennen und beschreiben
 
-- - Komplexe Aufgaben in der Bauphysik (zB U-Wert Berechnung von mehrschaligen Baukörpern mit Lambdagröße und Wärmeleitzahl)
+- – Wand- und Deckenverkleidungen, Trennwände und Holzfußböden unterscheiden und erklären.
 
-8. Klasse:
+- – Die Maße und Vorschriften beim Treppenbau nennen, sowie diverse Konstruktionsarten verstehen
 
-- - Die Stilepochen von der Antike bis zur Gegenwart. Zierformen, Stilelemente, Oberflächen und Techniken des Möbelbaus sind schwerpunktmäßig von der Gotik bis zur Moderne zu behandeln
+- – Komplexe Aufgaben in der Bauphysik, wie U-Wert-Berechnung von mehrschaligen Baukörpern mit Lambdagröße und Wärmeleitzahl, lösen
 
-- - Wiederholen und Festigen des gesamten Lehrstoffes in Hinblick auf die Lehrabschlussprüfung
+### 8. Klasse – Kompetenzmodul 7
+
+### 7. Semester
+
+- – Die Stilepochen von der Antike bis zur Gegenwart kennen und beschreiben
+
+### 8. Semester – Kompetenzmodul 8
+
+- – Die Zierformen, Stilelemente, Oberflächen und Techniken des Möbelbaus von der Gotik bis zur Moderne aufzählen und verstehen
+
+- – Wiederholung und Festigung des gesamten Lehrstoffes in Hinblick auf die Lehrabschlussprüfung
 
 ## FACHZEICHNEN UND KONSTRUKTIONSLEHRE
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sollen folgende Kompetenzen im Werkstättenunterricht erwerben und diese auch fächerübergreifend anwenden können:
+Folgende Kompetenzen im Unterrichtsgegenstand Fachzeichnen und Konstruktionslehre erwerben und diese auch fächerübergreifend anwenden können:
 
-- - die Grundlagen von holztechnischen Zeichnungen verstehen und in der Lage sein, normgetreue Zeichnungen zu erstellen.
+Die Grundlagen von holztechnischen Zeichnungen verstehen und in der Lage sein, normgetreue Zeichnungen zu erstellen
 
-- - das selbstständige Entwerfen beherrschen, Freihandskizzen anfertigen und bis zur Detailplanung ein ausführungsreifes Werkstück mit praxisnahen CAD-Softwaresystemen zeichnen können.
+Selbstständiges Entwerfen beherrschen, Freihandskizzen anfertigen und bis zur Detailplanung ein ausführungsreifes Werkstück mit praxisnahen CAD-Softwaresystemen zeichnen können
 
-- - um die räumliche Vorstellung zu erhöhen, den Entwurf in dreidimensionaler und perspektivischer Ansicht darstellen.
+Um die räumliche Vorstellung zu erhöhen, den Entwurf in dreidimensionaler und perspektivischer Ansicht darstellen können
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
-Die Schülerinnen und Schüler sind mit der CAD-Software und deren Bedienung vertraut zu machen.
+Die Schüler sind mit der CAD-Software und deren Bedienung vertraut zu machen
 
-Die holzspezifische Zeichennorm, vor allem im Bereich der Rissanordnung, Liniendarstellung, Bemaßung, Schraffur und Beschriftung ist Basiswissen. Sie ist als Voreinstellung im Zeichenprogramm zu definieren.
+Die holzspezifische Zeichennorm im Zeichenprogramm definieren
 
-Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiters ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Bildnerische Erziehung bzw. Design anzustreben.
+Die Entwicklung des Formgefühls, Design und der Proportion ist durch Freihandübungen zu fördern. Weiter ist in diesem Zusammenhang eine Zusammenarbeit mit dem Unterrichtsfach Bildnerische Erziehung bzw. Design anzustreben
 
-In der 8. Klasse ist im Rahmen des Technikprojektes eine grafische Hausarbeit zu erstellen. Das Projekt umfasst: die Übersichtszeichnung, Schnitt- und Detailzeichnungen sowie eine perspektivische Darstellung. Die technische Beschreibung und ein Ablaufplan sind zu verfassen. Für das Technikerprojekt sind maximal 80 Stunden vorgesehen.
+Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8. Klasse ist pro Semester eine zweistündige Schularbeit durchzuführen
 
-Von der 5. bis 7. Klasse ist pro Semester je eine zweistündige Schularbeit und in der 8 Klasse ist pro Schuljahr eine zweistündige Schularbeit durchzuführen.
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### Lehrstoff:
+### 5. Klasse (1. und 2. Semester)
 
-5. Klasse:
+- – Die Bedienungselemente des fachspezifischen CAD-Programmes anwenden
 
-- - Vertraut machen mit den Bedienungselementen des fachspezifischen CAD-Programms
+- – Die Zeichennormen und Zeichnungshilfen verstehen
 
-- - Grundlagen des Zeichnens: Zeichnungshilfen, Zeichennormen
+- – Isometrische Darstellungen von Werkstücken verstehen
 
-- - Technisches Zeichnen: Darstellung von Werkstücken
+- – Die Rahmen-, Korpus-, Breiten-, Längs- und Gratverbindungen begreifen
 
-- - Konstruktionslehre: Rahmenverbindungen, Korpusverbindungen, Breitenverbindungen, Längsverbindungen, Gratverbindungen
+- – Sockel-, Rückwand-, Laden-, und Möbeltürkonstruktionen, sowie Türanschläge erkennen
 
-- - Möbeldetails: Sockel- Rückwand-, Laden-, Möbeltürkonstruktionen sowie Türanschläge
+- – Aus einem Lehrstück, welches in der Werkstätte gefertigt wird, eine Übersichtszeichnung, eine Schnittzeichnung und die Details erstellen
 
-- - Darstellung des Lehrstückes welches in der Werkstätte gefertigt wird. Übersichtszeichnung, Schnittzeichnung, Details
+### 6. Klasse
 
-6. Klasse:
+### 3. Semester – Kompetenzmodul 3
 
-Möbelbaugrundkonstruktionen:
+Die Möbelbaugrundkonstruktionen wie Bretterbau, Rahmenbau, Stollenbau, Plattenbau unterscheiden können
 
-- - Bretterbau, Rahmenbau, Stollenbau, Plattenbau
+### 4. Semester – Kompetenzmodul 4
 
-- - Konstruktive Erarbeitung von vorgegebenen Entwürfen: Freihandskizze, Entwurf und Übersichtszeichnungen, Schnitt- und Detailzeichnungen
+- – Von vorgegebenen Entwürfen eine Freihandskizze, Entwurf und Übersichtszeichnung, sowie Schnitt- und Detailzeichnung konstruktiv erstellen können
 
-- - Einfache Fensterarten, Türen
+- – Kenntnisse einfacher Fensterarten und Türen erwerben
 
-- - Grundlagen des Projektmanagements
+- – Anhand eines gewählten Werkstückes ein Projektmanagement erstellen
 
-7. Klasse:
+### 7. Klasse
 
-- - Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege)
+### 5. Semester – Kompetenzmodul 5
 
-- - Grundrisse von Küchen und aus ihnen resultierenden Ansichten
+- – Möblierungsplan anhand eines selbst entworfenen Wohnungsgrundrisses, Symbole (Küche, Wohnzimmer, Bad, Vorraum, Stiege)erstellen
 
-- - Isolierglasfenster (Ansicht, Grundrissschnitt, Kreuzrissschnitt)
+- – Grundrisse von Küchen und aus ihnen resultierenden Ansichten darstellen
 
-- - Innen- und Außentüren
+- – Isolierglasfenster in der Ansicht, sowie im Grundriss- und Kreuzrissschnitt erarbeiten
 
-- - Stiegen: Grundkonstruktionen, Steigungsverhältnis, gewendelte Treppe
+### 6. Semester – Kompetenzmodul 6
 
-- - Dreidimensionale und perspektivische Darstellung von Möbel
+- – Innen- und Außentüren konstruieren
 
-- - Selbstentwurf eines Möbels als Vorübung auf das Gesellenstück. Selbstständiges Durchkonstruieren von der Übersichtszeichnung bis hin zur perspektivischen Darstellung
+- – Kenntnisse über Stiegenkonstruktionen, Steigungsverhältnissen und gewendelten Treppen erwerben
 
-8. Klasse:
+- – Dreidimensionale und perspektivische Darstellung von Möbeln erarbeiten
 
-- - Planung des Gesellenstückes
+- – Selbstentwurf eines Möbels als Vorübung auf das Gesellenstück planen
+
+- – Eine Übersichtszeichnung bis hin zur perspektivischen Darstellung selbstständig durchkonstruieren
+
+### 8. Klasse – Kompetenzmodul 7
+
+### 7. Semester
+
+- – Abschlussstück, bzw. Gesellenstück mit Projektmanagement erarbeiten
+
+### 8. Semester – Kompetenzmodul 8
+
+- – Abschlussstück, bzw. Gesellenstück mit Projektmanagement abschließen
 
 ## BETRIEBSWIRTSCHAFTSLEHRE
 
-Siehe aa) Maschinenbautechnik, Betriebswirtschaftslehre.
+Siehe aa) Maschinenbautechnik

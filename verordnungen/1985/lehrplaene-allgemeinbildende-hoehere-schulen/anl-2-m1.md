@@ -52,9 +52,9 @@ Wie Anlage A.
 
 | 1) | 1) | 1) | 1) | I |
 
-| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40082227/image001.png | (IVa) 3) |
+| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40186568/image001.png | (IVa) 3) |
 
-| Instrumentalunterricht *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
+| Instrumentalmusik und Gesang *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
 
 | Bildnerische Erziehung *) | –/2/4/6 | –/2/5/7 | –/2/4/6 | –/2/3/5 | (IVa) 3) |
 
@@ -66,7 +66,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 35 | 30 | 32 | 33 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40082227/image002.png |
+| /Dokumente/Bundesnormen/NOR40186568/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -108,7 +108,7 @@ Wie Lehrplan des Realgymnasiums unter besonderer Berücksichtigung der musischen
 
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
 
-### INSTRUMENTALUNTERRICHT
+### INSTRUMENTALMUSIK UND GESANG
 
 Wie Anlage A/m2.
 
@@ -116,111 +116,105 @@ Wie Anlage A/m2.
 
 Bei 2 Wochenstunden pro Klasse wie Anlage A, bei mehr als 2 Wochenstunden pro Klasse wie Anlage A/m1.
 
-### WERKERZIEHUNG
+## WERKERZIEHUNG
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. Klasse):
 
-Wie im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
+Wie die Bildungs- und Lehraufgabe im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
 
 Der Unterricht soll technisches Grundwissen und Technikverständnis sowie manuelle Fertigkeiten und technische Fähigkeiten weiter ausbilden und altersadäquate Zugänge zur technisch orientierten Lebenswelt erschließen.
 
 Die praktische und theoretische Auseinandersetzung mit technischen Produkten und Bildungsinhalten soll:
 
-- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
+- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme geben
 
-- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
+- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen erwerben
 
-- – Sach- und Methodenkompetenz für Problemlösungsprozesse
+- – Sach- und Methodenkompetenz für Problemlösungsprozesse gewinnen
 
-- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
+- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen anregen
 
-- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
+- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln ermöglichen
 
-- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
+- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte vermitteln
 
-- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
+- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen anregen
 
-- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
+- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.) ermöglichen
 
-- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
+- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext geben
 
-- – Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
+- – Qualitätsbewusstsein, Urteilsfähigkeit und Werthaltungen entwickeln helfen
 
-- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung
+- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung entwickeln und fördern sowie einen wesentlichen Beitrag dazu leisten
 
-entwickeln und fördern sowie einen wesentlichen Beitrag
+- – zur Orientierung in der technischen Umwelt beitragen
 
-- – zur Orientierung in der technischen Umwelt
+- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses beitragen
 
-- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
+- – einen Beitrag zur Identitätsfindung und Persönlichkeitsbildung leisten
 
-- – zur Identitätsfindung und Persönlichkeitsbildung
+- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten sorgen
 
-- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
+- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern führen
 
-- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
+- – zur kompetenten Mitgestaltung des Lebensraums anregen
 
-- – zur kompetenten Mitgestaltung des Lebensraums
+- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.) beitragen
 
-- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
+- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein anregen
 
-- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
+- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe dienen
 
-- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
+- – einen Beitrag zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung leisten
 
-- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
+### Beitrag zu den Aufgabenbereichen der Schule
 
-leisten.
+Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
-### Beitrag zu den Aufgabenbereichen der Schule:
+### Beiträge zu den Bildungsbereichen
 
-Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
-
-### Beiträge zu den Bildungsbereichen:
-
-Sprache und Kommunikation:
+Sprache und Kommunikation
 
 Erweitern des Fachvokabulars und Professionalisieren der Kommunikationsfähigkeit über bildhafte Darstellungsformen (zB Planzeichnungen); Entwickeln und Anwenden sprachlicher Fähigkeiten im Rahmen fachspezifischer Aufgaben wie zB Produktanalysen
 
-Mensch und Gesellschaft:
+Mensch und Gesellschaft
 
 Bewusst machen von technischen Entstehungs-, Verwendungs- und Wirkungszusammenhängen im Rahmen gesellschaftlich geprägten menschlichen Handelns; Entwickeln von Kompetenz und Verantwortung für die Gestaltung des Lebensraums; Erwerb von Teamfähigkeit im Rahmen komplexer Aufgabenbewältigung; Beiträge zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
 
-Natur und Technik:
+Natur und Technik
 
-Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit (“Bionik”); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
+Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit („Bionik“); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
 
-Kreativität und Gestaltung:
+Kreativität und Gestaltung
 
 Entwickeln von Problemlösungsstrategien, experimentellen Verfahren, rational-analytischen und emotional-intuitiven Vorgangsweisen, Versuch-Irrtum-Lernen, Modellkonstruktionen
 
-Gesundheit und Bewegung:
+Gesundheit und Bewegung
 
 Erkennen ergonomischer Aspekte bei Gebrauchsgegenständen und ihre Bedeutung in Architektur und Design; Steigern der Lebensqualität durch kompetenten Umgang mit technischen Einrichtungen; Entwickeln von elementaren technischen Kompetenzen und von Gesundheits- und Sicherheitsbewusstsein
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. Klasse):
 
-Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt “Lehrstoff” sind auf die Sachbereiche “Gebaute Umwelt”, “Technik”
-
-und “Produktgestaltung bzw. Design” (vgl. Lehrplan der Unterstufe) zu beziehen.
+Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt „Lehrstoff“ sind auf die Sachbereiche „Gebaute Umwelt“, „Technik“ und „Produktgestaltung bzw. Design“ (vgl. Lehrplan der Unterstufe) zu beziehen.
 
 Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen.
 
-Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotential und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler bedacht zu nehmen.
+Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotenzial und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler Bedacht zu nehmen.
 
-Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen (“Lernen mit allen Sinnen”) im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen.
+Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen („Lernen mit allen Sinnen“ im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen.
 
 Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geeigneten Institutionen sowie Expertinnen und Experten sind im Hinblick auf inhaltliche Bereicherung und angewandte Einbettung der Lernziele zu nutzen. Die Auseinandersetzung mit Fachliteratur, Lehrausgänge (Ausstellungen, Atelierbesuche, Museen usw.) und das Einbeziehen aktueller Anlässe sind wichtige Bestandteile des Unterrichts.
 
 Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### 5. Klasse:
+### 5. Klasse (1. und 2. Semester)
 
-Die Schülerinnen und Schüler sollen
+### Werkpraxis
 
-- – sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
+- – sich mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
 
 - – Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
 
@@ -232,19 +226,13 @@ Die Schülerinnen und Schüler sollen
 
 - – zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
 
-- – Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
-
 - – funktionelle Zusammenhänge von technischen Systemen erfahren
-
-- – klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
 
 - – Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
 
 - – Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
 
-- – den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
-
-Die Schülerinnen und Schüler sollen
+### Reflexion
 
 - – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
 
@@ -264,7 +252,7 @@ Die Schülerinnen und Schüler sollen
 
 - – manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
 
-Die Schülerinnen und Schüler sollen
+### Dokumentation und Präsentation
 
 - – sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
 

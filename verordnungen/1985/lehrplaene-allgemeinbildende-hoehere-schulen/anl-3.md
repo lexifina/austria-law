@@ -202,7 +202,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40082259/image001.png | 3 | /Dokumente/Bundesnormen/NOR40082259/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40186570/image001.png | 3 | /Dokumente/Bundesnormen/NOR40186570/image001.png | (+2) | (IVa) |
 
 | 2 3) | 2 3) | +4 |
 
@@ -212,7 +212,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40082259/image002.png |
+| /Dokumente/Bundesnormen/NOR40186570/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -250,7 +250,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40082259/image001.png | 3 | /Dokumente/Bundesnormen/NOR40082259/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40186570/image001.png | 3 | /Dokumente/Bundesnormen/NOR40186570/image001.png | (+2) | (IVa) |
 
 | 2 3) | 2 3) | +4 |
 
@@ -260,7 +260,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40082259/image002.png |
+| /Dokumente/Bundesnormen/NOR40186570/image002.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -320,12 +320,406 @@ Je 2 Wochenstunden sind planmäßigen Übungen zu widmen.
 
 ### 5. bis 8. Klasse
 
-### GRIECHISCH
+## GRIECHISCH
 
-Wie Anlage A für das Gymnasium mit folgender Ergänzung: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
+### Bildungs- und Lehraufgabe (6. bis 8. Klasse):
 
-### LEBENDE FREMDSPRACHE (ZWEITE)
+Der Griechischunterricht
+
+- – eröffnet durch intensive, exemplarische und diachrone Auseinandersetzung mit sprachlichen Phänomenen und Textinhalten vielfältige Zugangsmöglichkeiten zu zentralen Bereichen von Wissenschaft, Politik und Kultur
+
+- – verhilft den Schülerinnen und Schülern zu denkerischer Tiefe und Orientierung in einer immer komplexeren und schnelllebigen Welt und sensibilisiert und befähigt zur Teilnahme am intellektuellen Dialog
+
+- – ermöglicht authentische Begegnungen mit Texten, die Europas Kultur geprägt haben und sie bis heute bestimmen
+
+- – bietet einen Einblick in die Grundlagen und Entwicklung der europäischen Literatur- und Kunstgeschichte
+
+- – befähigt die Schülerinnen und Schüler, archetypische Mythen und Paradigmen kennen zu lernen, sie zu rezipieren und in kritischer Auseinandersetzung mit ihnen Eigenständigkeit zu gewinnen
+
+- – vermittelt Einsicht in wissenschaftliche Fachsprachen, in die Bildungsprinzipien wissenschaftlicher Fachterminologien sowie in den europäischen Kulturwortschatz
+
+- – macht eine kontinuierliche Sprachentwicklung von fast drei Jahrtausenden nachvollziehbar und öffnet den Zugang zur byzantinischen Geisteswelt, die den osteuropäischen und vorderasiatischen Raum nachhaltig beeinflusst hat.
+
+### Beitrag zu den Aufgabenbereichen der Schule
+
+Griechisch führt durch die Auseinandersetzung mit modellhaften Textsequenzen zur Fähigkeit, in lebenslangen Lernprozessen Wertbegriffe und gesellschaftlich-politische Konventionen zu analysieren.
+
+Durch die intensive Beschäftigung mit Sprache, Literatur und Kunst wird Sach-, Selbst- und Sozialkompetenz im Sinne einer umfassenden Bildung gefördert.
+
+### Beiträge zu den Bildungsbereichen
+
+Sprache und Kommunikation
+
+Erfassen von komplexen Sprachstrukturen und Ausdrucksmöglichkeiten; kritische Auseinandersetzung mit Textinhalten; das dialogische Prinzip als Mittel der Kommunikation
+
+Mensch und Gesellschaft
+
+Einsicht in die Genese von gesellschaftlichen und politischen Ordnungssystemen und deren Bedeutung für das Individuum; Befähigung zur kritischen Auseinandersetzung mit Werten und Normen der Gesellschaft in ihrer Zeitgebundenheit
+
+Natur und Technik
+
+Förderung des analytischen und systemhaften Denkens; Schaffung eines Fundus der Fachterminologie; Sensibilisierung für naturwissenschaftliche Problemstellungen
+
+Kreativität und Gestaltung
+
+Erweiterung der sprachlichen Kreativität des Einzelnen; Anregung zum kreativ-produktiven Umgang mit verschiedenen künstlerischen Ausdrucksformen
+
+Gesundheit und Bewegung
+
+Bewusstmachen der politisch-gesellschaftlich-religiösen Bedeutung von Sport und des agonalen Gedankens in der Antike und ihrer Wirkung bis in die Gegenwart
+
+Die grundlegenden Kompetenzen des Fachs Latein manifestieren sich im Übersetzen von lateinischen Originaltexten und im Lösen von Arbeitsaufgaben.
+
+### Didaktische Grundsätze (6. bis 8. Klasse):
+
+Die grundlegenden Kompetenzen des Unterrichtsgegenstandes Griechisch manifestieren sich im Übersetzen von griechischen Originaltexten und im Lösen von Arbeitsaufgaben.
+
+Unterrichten in Modulen
+
+Der Lektüreunterricht setzt sich aus thematisch orientierten Einheiten (Modulen) zusammen. Diese sind Unterrichtssequenzen unterschiedlicher Länge, die auf der Lektüre von Originaltexten unterschiedlicher Gattung und unterschiedlicher Autoren basieren. Bei der Auswahl der Texte ist eine breite Streuung von der Antike bis in die Neuzeit anzustreben. Im Interesse der Geschlossenheit des Moduls sind Texte auch kursorisch oder in Übersetzung zu bearbeiten. Ergänzend zur Übersetzungsarbeit sind Sekundärliteratur, nichtliterarische Quellen, Beispiele aus der Rezeptions- und Wirkungsgeschichte etc. anzuwenden. Für jedes Modul sind ein dem Bedarf entsprechendes Vokabular zu erarbeiten und für die Lektüre relevante grammatikalische Phänomene zu festigen.
+
+Alle Module sind zu behandeln. Ihre Reihenfolge ist innerhalb eines Semesters frei wählbar. Eine abschließende Zusammenfassung der für das Modul (die Einheit) relevanten erarbeiteten Inhalte ist erforderlich. Vernetzungen mit anderen Unterrichtsfächern über sprachliche und inhaltliche Phänomene sind anzustreben.
+
+Leitlinien zur Unterrichtsgestaltung
+
+Zur Steigerung der Motivation sind unterschiedliche Lehr- und Lernformen anzuwenden. Als Propädeutik für wissenschaftliches Arbeiten, Studium und lebensbegleitendes Lernen sollen die Schülerinnen und Schüler dazu befähigt werden, sich selbstständig Informationen zu beschaffen und eigenständig und projektorientiert zu arbeiten.
+
+Die Auswahl und der Schwierigkeitsgrad der Texte haben sich an Alter und Wissensstand der Schülerinnen und Schüler zu orientieren.
+
+Auf Grund des breiten Themenspektrums der klassischen Texte bieten sich vielfältige Anknüpfungspunkte zu fächerverbindendem und fächerübergreifendem Arbeiten. Einen Schwerpunkt hat dabei die kontrastive und komparatistische Sprachbetrachtung zu bilden.
+
+Die Schülerinnen und Schüler sind möglichst früh zu einer effizienten Benutzung des Wörterbuchs anzuleiten.
+
+Schülerinnen und Schüler sind dazu anzuhalten, bei der Präsentation modulimmanenter Inhalte auf eine entsprechende rhetorische Ausgestaltung und die Anwendung adäquater Techniken zu achten.
+
+Die Ergänzung des Unterrichts durch Exkursionen, Lehrausgänge und Studienreisen ist anzustreben.
+
+Schriftliche Leistungsfeststellungen
+
+Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des Dritten Teiles der Anlage A zu entnehmen. Die Verwendung von Wörterbüchern ist bei Schularbeiten ab der Lektürephase zu gestatten.
+
+Um festzustellen, ob die Schülerinnen und Schüler über die erforderlichen Kompetenzen verfügen, müssen Schwierigkeitsgrad und Umfang der zu übersetzenden bzw. zu bearbeitenden Texte in Korrelation zu der zur Verfügung stehenden Arbeitszeit gesetzt werden.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### Kompetenzmodell
+
+Die beiden für den Unterrichtsgegenstand Griechisch relevanten Kompetenzbereiche setzen sich zusammen aus Übersetzungskompetenzen und Interpretationskompetenzen.
+
+Es ist darauf zu achten, dass die Schülerinnen und Schüler diese Kompetenzen entwickeln und parallel zur zunehmenden Komplexität der Texte ausbauen.
+
+Übersetzungskompetenzen
+
+- – den Grundwortschatz themenspezifisch erweitern und vertiefen
+
+- – zunehmende Sicherheit bei der effizienten Benutzung des Wörterbuchs gewinnen
+
+- – Kenntnisse der Morphologie und Syntax festigen
+
+- – den Ausgangstext semantisch richtig in die Zielsprache übertragen
+
+- – bei der Formulierung der Übersetzung die Normen der Zielsprache, vor allem in den Bereichen Wortstellung, Textkohärenz und Idiomatik einhalten
+
+Interpretationskompetenzen
+
+- – Wortebene: Sammeln und Auflisten
+
+- – Satzebene: Gliedern und Strukturieren
+
+- – mit zunehmender Kompetenz auf der Textebene: Zusammenfassen und Paraphrasieren, Gegenüberstellen und Vergleichen, Belegen und Nachweisen, Kommentieren und Stellung nehmen, Kreatives Auseinandersetzen und Gestalten
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+- – Vertrautheit gewinnen mit der griechischen Schrift und den Grundzügen der attischen Morphologie, Kasuslehre und Syntax
+
+- – einen Basiswortschatz aufbauen unter Berücksichtigung von Lehn- und Fremdwörtern durch unterschiedliche Lerntechniken und Sprachvergleich
+
+- – die Kenntnisse der attischen Morphologie (Verb: Verba auf –ω, verba contracta, unregelmäßige Stammformen häufiger Verba, alle Formen außer Plusquamperfekt, Futur II und Dual; Nomen: Deklination der Substantiva und Adjektiva und häufiger Pronomina; Adverbia, Steigerung), Kasuslehre und Syntax (einfache Satzgefüge und satzwertige Konstruktionen, Verwendung des Konjunktivs und Optativs in Haupt- und einfachen Gliedsätzen) sowie des Basiswortschatzes unter Berücksichtigung von Lehn- und Fremdwörtern erwerben
+
+- – Einblick gewinnen in Aspekte der Wortbildungslehre (Präfixe, Suffixe etc.)
+
+### 4. Semester – Kompetenzmodul 4
+
+- – Kenntnisse der griechischen Morphologie (wichtige unregelmäßige Verba, Verba auf –μι) und Syntax (komplexere Satzstrukturen) erweitern und vertiefen
+
+- – den Basiswortschatz ausbauen und festigen und den Umgang mit dem Wörterbuch erlernen
+
+- – sich auseinandersetzen mit der antiken Kultur und ihrem Fortwirken bis in die Gegenwart
+
+- – Einblick gewinnen in die antike griechische Kultur und ihr Fortwirken bis in die Gegenwart
+
+- – ab dem Beginn der Lektürephase die Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte vertiefen und erweitern
+
+- – die effiziente Benutzung des Wörterbuchs trainieren
+
+Das Neue Testament als Basistext Europas
+
+- – einen Überblick über den Aufbau und die verschiedenen Textsorten der biblischen Schriften gewinnen und dabei das Bibelgriechische in Grundzügen als einen entscheidenden Schritt hin zum Neugriechischen kennen lernen
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Sokrates als Typ und Archetyp des Philosophierens
+
+- – die Gestalt des Sokrates und seine konsequente philosophische Haltung kennen lernen
+
+- – sich mit Methoden und Inhalten seines Denkens auseinandersetzen und einen ersten Einblick in die prägende Wirkung seiner Denkstrategien gewinnen
+
+Spott und Satire als Phänomene einer kritischen Gesellschaft
+
+- – Verständnis dafür entwickeln, wie und warum traditionelle Götter- und Wertvorstellungen unter dem Einfluss philosophischer und gesellschaftlicher Entwicklungen kritisch hinterfragt und ins Lächerliche gezogen worden sind
+
+### 6. Semester – Kompetenzmodul 6
+
+Das griechische Denken als Fundament der Wissenschaften
+
+- – das Denken der jonischen Naturphilosophen und ihre Modelle der Welterklärung als Ausgangspunkt westlicher Philosophie und Naturwissenschaft kennen lernen
+
+- – sich exemplarisch mit grundsätzlichen philosophischen Fragen auseinandersetzen
+
+- – fachsprachliche Termini aus Bereichen wie Medizin, Mathematik, Naturwissenschaften mit Hilfe des bisher erworbenen Wortschatzes und der Wortbildungslehre erschließen
+
+- – anhand der Lektüre von Sachtexten wichtige wissenschaftliche Erkenntnisse der griechischen Antike nachvollziehen und Griechisch als eine prägende Sprache der Naturwissenschaften kennen lernen
+
+Das griechische Epos als Prototyp europäischer Literatur
+
+- – anhand der Lektüre vertraut werden mit den spezifischen Merkmalen der homerischen Kunstsprache, der Metrik, dem historischen Hintergrund der kretisch-mykenischen Kultur und der Tradition des epischen Gesangs
+
+- – einen Überblick über den Aufbau der homerischen Epen gewinnen und Verständnis für die enorme Bedeutung des Mythos im Hinblick auf die Ausbildung der griechischen Identität sowie seine Wirkung auf Literatur und Geistesgeschichte entwickeln
+
+### 8. Klasse – Kompetenzmodul 7
+
+### 7. Semester
+
+Das griechische Drama als Ursprung des europäischen Theaters
+
+- – Bewusstsein für die religiösen Wurzeln der griechischen Komödie und Tragödie entwickeln
+
+- – Kenntnisse über Form und Aufbau des griechischen Dramas, die gesellschaftlichen und organisatorischen Rahmenbedingungen von Theateraufführungen und über griechische Theaterbauten aneignen
+
+- – durch die Lektüre und durch die Begegnung mit den Werken der großen Dramatiker Zugang zu bestimmenden Motiven und Stoffen der Weltliteratur finden
+
+Die griechische Historiographie als Grundlage europäischen Geschichtsdenkens
+
+- – die Vorstufen und Voraussetzungen der Geschichtsschreibung und deren bedeutendste Vertreter kennen lernen
+
+- – sich anhand ausgewählter Passagen mit unterschiedlichen Geschichtsauffassungen und mit der Problematik objektiver Darstellung auseinander setzen
+
+### 8. Semester
+
+Die griechische Lyrik als Impuls für die Darstellung subjektiven Empfindens
+
+- – zu verschiedenen Formen griechischer Lyrik Zugang finden, deren Wirkung auf spätere Literaturen kennen lernen und sich mit einzelnen Gedichten kreativ auseinander setzen
+
+## LEBENDE FREMDSPRACHE (Zweite)
 
 ### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
 
-Wie Anlage A für das Gymnasium mit folgender Ergänzung: Die Stundensumme in der Oberstufe ist gleich wie in Anlage A, der Unterricht beginnt jedoch erst in der 6. Klasse. Der Lehrstoff ist daher unter Berücksichtigung der allgemeinen Zielstellungen des Gegenstandes in der Bildungs- und Lehraufgabe sowie unter Bedachtnahme auf die didaktischen Grundsätze auf drei Schuljahre zu verteilen. Die Lehrerinnen und Lehrer haben dies bei der Planung des Unterrichtes durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen.
+### Didaktische Grundsätze (6. bis 8. Klasse):
+
+Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache (Erste, Zweite).
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+Wie Lehrplan des Pflichtgegenstandes mit der Maßgabe, dass für die einzelnen Lernsemester die untenstehenden Teilkompetenzen gelten.
+
+## Zweite lebende Fremdsprache
+
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+
+6. Klasse
+
+3. Semester – Kompetenzmodul 3
+
+Hören
+
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird sehr langsam und deutlich gesprochen
+
+Lesen
+
+- – kurze, einfache Texte mit einem sehr frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – einfache Fragen an und zu Personen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+
+- – in kurzen, eingeübten Sätzen sich selbst, seine Familie und Freunde beschreiben und sagen können, wo er/sie wohnt
+
+Schreiben
+
+- – kurze, einfache Mitteilungen schreiben können (zB Feriengrüße)
+
+- – einfache, isolierte Wendungen und Sätze schreiben können
+
+4. Semester – Kompetenzmodul 4
+
+Hören
+
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird langsam und deutlich gesprochen
+
+- – kurze, ganz einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+
+Lesen
+
+- – kurze, einfache Texte mit einem frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)*
+
+- – in einfachen kurzen Texten konkrete, vorhersehbare Informationen auffinden können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen
+
+- – einfache Fragen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+
+- – einfache Wendungen und Sätze gebrauchen können, um Leute, die man kennt, zu beschreiben und um zu beschreiben, wo man wohnt
+
+Schreiben
+
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können
+
+7. Klasse
+
+5. Semester – Kompetenzmodul 5
+
+Hören
+
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+
+Lesen
+
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht
+
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen
+
+- – gegenwärtige und vergangene Aktivitäten beschreiben können
+
+Schreiben
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können
+
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder sich entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
+
+6. Semester – Kompetenzmodul 6
+
+Hören
+
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+
+- – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können
+
+Lesen
+
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird*
+
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können*
+
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können
+
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können
+
+Schreiben
+
+- – kurze unkomplizierte, zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
+
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
+
+8. Klasse – Kompetenzmodul 7
+
+7. Semester
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, auch in Radiosendungen und Filmen, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+
+- – kurze Erzählungen verstehen können
+
+Lesen
+
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können*
+
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können*
+
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können*
+
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können*
+
+- – Vergleiche anstellen können
+
+Schreiben
+
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+
+- – über Erfahrungen, Gefühle und Ereignisse berichten können
+
+8. Semester
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet*
+
+- – kurze Erzählungen verstehen können*
+
+Lesen
+
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können
+
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+
+- – Vergleiche anstellen können*
+
+Schreiben
+
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+
+- – über Erfahrungen, Gefühle und Ereignisse berichten können*

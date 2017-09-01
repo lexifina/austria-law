@@ -64,7 +64,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40101289/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186564/image001.png | – | – | 3-6 | IV |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
@@ -130,7 +130,7 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40101289/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40186564/image001.png | 2 | 2 | – | – | 4 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -256,7 +256,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40101289/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40101289/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -264,7 +264,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40101289/image003.png |
+| /Dokumente/Bundesnormen/NOR40186564/image003.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -304,7 +304,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40101289/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40101289/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -312,7 +312,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40101289/image003.png |
+| /Dokumente/Bundesnormen/NOR40186564/image003.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -628,476 +628,452 @@ Individuelle Rechtschreibschwächen herausfinden und durch regelmäßige Übunge
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil der Anlage A).
 
-### Oberstufe
+## Oberstufe
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Der Slowenischunterricht hat die Aufgabe, die Kommunikations-, Handlungs- und Reflexionsfähigkeit sowie die ästhetische Kompetenz der Schülerinnen und Schüler durch Lernen mit und über Sprache in einer zwei- und mehrsprachigen Gesellschaft zu fördern. Im Besonderen sollen die Schülerinnen und Schüler
+Der Slowenischunterricht hat die Aufgabe, die Kommunikations-, Handlungs- und Reflexionsfähigkeit sowie die ästhetische Kompetenz der Schülerinnen und Schüler durch Lernen mit und über Sprache in einer mehrsprachigen Gesellschaft zu fördern.
 
-- – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
+Im Besonderen sollen die Schülerinnen und Schüler
 
-- – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen
+  - – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
 
-- – Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
+  - – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
 
-- – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
+  - – Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
 
-- – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
+  - – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
 
-- – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
+  - – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen
 
-- – einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur erhalten
+  - – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
 
-- – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional zu genießen
+  - – einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur gewinnen
+
+  - – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional aufzunehmen
 
 Der Slowenischunterricht ist mit den anderen Unterrichtsgegenständen verknüpft zu sehen. Er soll die sprachlichen Mittel sichern und erweitern, damit die Schülerinnen und Schüler sich über Sachthemen, über Beziehungen und über Sprache angemessen verständigen können. Er hat Methoden und Kompetenzen wissenschaftlichen Arbeitens zu vermitteln.
 
-### Beitrag zu den Aufgabenbereichen der Schule:
+### Beitrag zu den Aufgabenbereichen der Schule
 
-Textkompetenz und Medienkompetenz fördern die selbstständige aktive und kritische Aneignung des Wissens. Mündliche Kompetenz fördert die Sicherung einer differenzierten Dialog-, Kooperationsfähigkeit und Sozialkompetenz. Mittels ästhetischer Texte werden Orientierungswissen und Rezeptionsfähigkeiten ausgebildet, die zur Selbstfindung beitragen. Literatur ist ein wesentliches Medium des kollektiven Gedächtnisses, in dem elementare gesellschaftskonstituierende Ideen wie die der Humanität verankert sind.
+Textkompetenz und Medienkompetenz fördern die selbstständige aktive und kritische Aneignung des Wissens. Mündliche Kompetenz fördert die Sicherung einer differenzierten Dialog- und Kooperationsfähigkeit sowie Sozialkompetenz. Mittels ästhetischer Texte werden Orientierungswissen und Rezeptionsfähigkeiten ausgebildet, die zur Selbstfindung beitragen. Literatur ist ein wesentliches Medium des kollektiven Gedächtnisses, in dem elementare gesellschaftskonstituierende Ideen wie die der Humanität verankert sind.
 
-### Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen
 
-Sprache und Kommunikation:
+Sprache und Kommunikation
 
 Der Slowenischunterricht trägt im Umgang mit Sprache als Medium, als Untersuchungsgegenstand und als ästhetisches Gestaltungsmittel zur Erreichung aller Ziele dieses Bildungsbereiches bei.
 
-Mensch und Gesellschaft:
+Mensch und Gesellschaft
 
-Der Slowenischunterricht trägt mittels Ausbildung von Kommunikationskompetenz zur Friedenserziehung und zu den Grundwerten einer pluralistischen und den Menschenrechten verpflichteten demokratischen Gesellschaft bei. Der Umgang mit ästhetischen Texten schafft Annäherungsmöglichkeiten an das Fremde in der eigenen Gesellschaft und an andere Kulturen. Er bietet Wege, sich mit Sinnfragen der eigenen Existenz auseinander zu setzen. Die Identifizierung des eigenen Sprechens und damit die Reflexion der eigenen Rolle und Identität schaffen auch Platz für die Akzeptanz und das Verstehen anderen Sprechens und sind tragende Elemente für den Umgang mit Sprachvarietäten und Zwei- und Mehrsprachigkeit. Durch Vermittlung fachlicher Inhalte und Methoden sowie durch den Bezug zur Lebenswelt leistet der Slowenischunterricht einen wesentlichen Beitrag zum Erwerb von Grundfertigkeiten für Studium und Beruf.
+Der Slowenischunterricht trägt mittels Ausbildung von Kommunikationskompetenz zur Friedenserziehung und zu den Grundwerten einer pluralistischen und den Menschenrechten verpflichteten demokratischen Gesellschaft bei. Der Umgang mit ästhetischen Texten schafft Annäherungsmöglichkeiten an das Fremde in der eigenen Gesellschaft und an andere Kulturen. Er bietet Wege, sich mit Sinnfragen der eigenen Existenz im Kontext der zwei- und mehrsprachigen Gesellschaft auseinanderzusetzen. Die Identifizierung des eigenen Sprechens und damit die Reflexion der eigenen Rolle und Identität schaffen auch Platz für die Akzeptanz und das Verstehen anderen Sprechens und sind tragende Elemente für den Umgang mit Sprachvarietäten und Zwei- und Mehrsprachigkeit. Durch Vermittlung fachlicher Inhalte und Methoden sowie durch den Bezug zur Lebenswelt leistet der Slowenischunterricht einen wesentlichen Beitrag zum Erwerb von Grundfertigkeiten für Studium und Beruf.
 
-Natur und Technik:
+Natur und Technik
 
-Sprache und Literatur können selbst als Techniken zur Beherrschung der Natur und Regelung gesellschaftlicher Beziehungen verstanden werden. Zugleich sind sie Medien der Reflexion über die Rolle des Individuums und der Gesellschaft zwischen Naturzustand und technischer Zivilisation. Medienkompetenz fördert die Auseinandersetzung mit gesellschaftlichen Auswirkungen technischer Kommunikationsmittel.
+Sprache und Literatur können selbst als Techniken zur Beherrschung der Natur und Regelung gesellschaftlicher Beziehungen verstanden werden. Zugleich dienen sie der Reflexion der Rolle des Individuums in der Gesellschaft. Medienkompetenz fördert die Auseinandersetzung mit gesellschaftlichen Auswirkungen technischer Kommunikationsmittel.
 
-Kreativität und Gestaltung:
+Kreativität und Gestaltung
 
 Durch kreativen Umgang mit Sprache, kreative und produktive Schreibaufgaben, szenische Gestaltung und Eigenproduktion ästhetischer Texte trägt der Slowenischunterricht zur Erreichung aller Ziele dieses Bildungsbereiches bei.
 
-Gesundheit und Bewegung:
+Gesundheit und Bewegung
 
 Sprachliche und mediale Bildung eröffnen eine bewusstere Wahrnehmung der Diskurse um die gesundheitlichen Auswirkungen von Freizeitgesellschaft, Gesundheitsindustrie, Spitzen- und Breitensport sowie die bewusstere Wahrnehmung von gesundheitlichen Interessen im privaten und beruflichen Leben.
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
 Die vielfältigen Aufgaben von Sprache legen für den Slowenischunterricht sinnvolle Handlungszusammenhänge nahe. Damit fordern sie zum fächerverbindenden und fächerübergreifenden Arbeiten und zum Lernen an Themen heraus, die für die Einzelnen sowie für die Gesellschaft bedeutsam sind und Bedürfnisse der Schülerinnen und Schüler einbeziehen. Die folgenden sechs Bereiche sind in vielfältiger Weise miteinander zu verflechten.
 
-Mündliche Kompetenz ist eine grundlegende Voraussetzung und ein Ziel jeder Bildung. Gesprächserziehung fördert die Entwicklung der Persönlichkeit und die Sprachhandlungskompetenz im privaten und im öffentlichen Bereich. In diesem Zusammenhang ist es notwendig, in die unterschiedlichen Bedingungen und Prozesse mündlicher Kommunikation Einblick zu gewinnen und situations-, personen- und sachgerecht zu agieren sowie die Möglichkeiten verschiedener Gesprächs- und Redeformen auszuloten. Dabei sind neben der Mündlichkeit in der persönlichen Kommunikation auch deren mediale Vermittlungsformen zu berücksichtigen.
+Mündliche Kompetenz ist eine grundlegende Voraussetzung und ein Ziel jeder Bildung. Über Gesprächserziehung sind die Entwicklung der Persönlichkeit und die Sprachhandlungskompetenz im privaten und im öffentlichen Bereich zu fördern. In diesem Zusammenhang ist es notwendig, Schülerinnen und Schüler in die unterschiedlichen Bedingungen und Prozesse mündlicher Kommunikation Einblick gewinnen und situations-, personen- und sachgerecht agieren sowie die Möglichkeiten verschiedener Gesprächs- und Redeformen ausloten zu lassen. Dabei sind neben der Mündlichkeit in der persönlichen Kommunikation auch deren mediale Vermittlungsformen zu berücksichtigen.
 
-Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen übernehmen – vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel – auch in elektronischer Form – sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der Leistungsfeststellung.
+Schriftliche Kompetenz ist ein wesentlicher Faktor für die Persönlichkeitsbildung und Voraussetzung für wissenschaftliches Arbeiten, berufliche Tätigkeit und die Teilnahme am gesellschaftlichen Leben. Sie umfasst die Beschäftigung mit Schreiben für sich, Schreiben als Instrument des Lernens und mit Schreiben für andere. Die Lehrerinnen und Lehrer haben die Schreibprozesse der Schülerinnen und Schüler zu begleiten. Schreibmotivation und Freude am Schreiben sind zu fördern. Schülerinnen und Schüler sollen lernen, Verantwortung für ihren eigenen Schreibprozess in allen seinen Phasen zu übernehmen – vom Schreibvorhaben bis zum endredigierten Text. Die Auswahl der Textsorten hat sich weitgehend an der außerschulischen Wirklichkeit, darunter auch an literarischen Vorbildern zu orientieren. Vor allem hat der Schreibunterricht textsortenübergreifend Schreibhaltungen auszubilden. Rechtschreibsicherheit ist anzustreben. Individuelle Rechtschreibschwächen sind durch regelmäßige Übungen abzubauen. Einblicke in den Wandel der Schreibnormen sind zu geben. Wörterbücher und andere Hilfsmittel – auch in elektronischer Form – sind in allen Schreibsituationen zu verwenden, auch bei Schularbeiten und anderen Formen der schriftlichen Leistungsfeststellung. Ihr Einsatz bei Diktaten ist nach Maßgabe der Aufgabenstellung abzuwägen.
 
-An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten – sowohl emotional als auch argumentativ – zu ermöglichen. Der kognitiv-analysierende Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
+An Textkompetenz werden unter den Bedingungen multimedialer Kommunikation höhere und differenziertere Anforderungen gestellt. Texte sind heute selbst zunehmend multimediale Produkte, die eine synästhetische Rezeption erfordern. Textrezeption bzw. Lesen wird verstanden als Interaktion zwischen den Sinnangeboten des Textes und dem Weltwissen und Textwissen der Leserinnen und Leser. Dabei ist eine aktive Auseinandersetzung mit Texten – sowohl emotional als auch argumentativ – zu ermöglichen. Der analytische Zugang zu Texten soll die Einsicht in die textkonstituierenden Mittel und in die Entstehungsbedingungen von Texten ermöglichen und so die Funktion der Sprache und anderer semiotischer Systeme als Vermittlerin von Wirklichkeiten offen legen. Auf dieser Basis soll die Vielfalt der Deutungsmöglichkeiten von Texten erkannt und genützt werden. Die Ausbildung dieser Fähigkeiten ist für alle Arten von Texten anzustreben, wobei künstlerisch-literarischen Texten eine besondere Bedeutung zukommt.
 
-Literarische Bildung hat den Schülerinnen und Schülern möglichst vielfältige rezeptive, analytische, produktive und kreative Zugänge zu ästhetischen Texten aller Medienformate und unterschiedlicher Kulturen zu bieten. Die Schülerinnen und Schüler sollen Freude am Lesen finden und dabei lernen, mit Texten emotional, kognitiv und produktiv-handelnd umzugehen, eine eigenständige Interpretation und ästhetisches und kritisches Urteilsvermögen zu entwickeln und unterschiedliche Rezeptionshaltungen zu reflektieren. Die Analyse von Besonderheiten ästhetischer Texte und ihrer Entstehungsbedingungen sowie die Einordnung in den kulturellen und historischen Kontext sind anzustreben. Auszuwählen sind Texte, die repräsentativ für ihre Epoche sind, Bezüge zur Gegenwart aufweisen und das Interesse der Schülerinnen und Schüler erwecken. Die Komplexität der Texte und die Intensität ihrer Auslotung sind der pädagogischen Situation anzupassen. Der Schwerpunkt ist auf Begegnung mit slowenischsprachiger unter besonderer Berücksichtigung der Literatur der Kärntner Sloweninnen und Slowenen zu legen.
+Literarische Bildung hat den Schülerinnen und Schülern möglichst vielfältige rezeptive, analytische, produktive und kreative Zugänge zu ästhetischen Texten aller Medienformate und unterschiedlicher Kulturen zu bieten. Die Schülerinnen und Schüler sollen zur Freude am Lesen geführt werden und dabei lernen, mit Texten emotional, kognitiv und produktiv-handelnd umzugehen, eine eigenständige Interpretation und ästhetisches und kritisches Urteilsvermögen zu entwickeln und unterschiedliche Rezeptionshaltungen zu reflektieren. Die Analyse von Besonderheiten ästhetischer Texte und ihrer Entstehungsbedingungen sowie die Einordnung von Texten in den kulturellen und historischen Kontext sind anzustreben. Auszuwählen sind Texte, die repräsentativ für ihre Epoche sind, Bezüge zur Gegenwart aufweisen und das Interesse der Schülerinnen und Schüler erwecken. Die Komplexität der Texte und die Intensität ihrer Auslotung sind der pädagogischen Situation anzupassen. Der Schwerpunkt ist auf die Begegnung mit slowenischsprachiger Literatur unter besonderer Berücksichtigung der slowenischen Literatur in Kärnten zu legen.
 
-Mediale Bildung im Slowenischunterricht umfasst die Beschäftigung mit allen Arten von Medien, vor allem unter dem Gesichtspunkt der sprachlichen Bildung. Dabei ist sowohl die zentrale Bedeutung der audiovisuellen Medien für die Unterhaltung, Information und die Identitätsfindung von Jugendlichen wie auch die zunehmende Bedeutung der Neuen Medien für alle gesellschaftlichen Bereiche zu berücksichtigen und auch die neue Rolle der Printmedien im medialen Gesamtkontext zu beleuchten. Der Slowenischunterricht hat Mediennutzungskompetenz zu vermitteln, dh die Fähigkeit, sich der Medien zielgerichtet und funktional zu bedienen, wie auch Medienkulturkompetenz, also die Fähigkeit, sich in einer von Medientechnologie stark geprägten Kultur zu orientieren.
+Mediale Bildung im Slowenischunterricht umfasst die Beschäftigung mit allen Arten von Medien, vor allem unter dem Gesichtspunkt der sprachlichen Bildung. Dabei ist sowohl die zentrale Bedeutung der audiovisuellen Medien für die Unterhaltung, Information und die Identitätsfindung von Jugendlichen zu berücksichtigen wie auch die zunehmende Bedeutung der neuen Medien für alle gesellschaftlichen Bereiche und auch die neue Rolle der Printmedien im medialen Gesamtkontext zu beleuchten. Der Slowenischunterricht hat Mediennutzungskompetenz zu vermitteln, dh. die Fähigkeit, sich der Medien zielgerichtet und funktional zu bedienen, wie auch Medienkulturkompetenz, also die Fähigkeit, sich in einer von Medientechnologie stark geprägten Kultur zu orientieren.
 
-Sprachreflexion ist das Nachdenken über den Bau, die Funktionsweise und die Verwendungsbedingungen von Sprache in synchroner und diachroner Hinsicht. Sie ist einerseits als ein integrales Prinzip aller Bereiche des Slowenischunterrichts zu behandeln, andererseits als ein eigenes Arbeitsfeld. Grammatikwissen (Phonologie, Morphologie, Syntax, Semantik, Textgrammatik, Pragmatik usw.) ist eigenes Bildungsziel, soll den schriftlichen und mündlichen Texterstellungsprozess und die Textkompetenz sowie die Orientierung in den Systemen anderer Sprachen fördern und zur kritischen Analyse von sprachlichen Erscheinungen befähigen. Auszugehen ist von Themen aus der Realität der Schülerinnen und Schüler. Situationen der Sprachaufmerksamkeit sind zu nützen, um mit Wissen über Sprache eigene und andere sprachliche Handlungen besser verstehen und einordnen zu können und mit Sprachvarietäten und Mehrsprachigkeit umgehen zu können. Dazu gehört auch die Auseinandersetzung mit der Rolle und Bedeutung der Sprachen im lokalen, regionalen und internationalen Kontext. In weiterer Folge sind öffentliche Diskussionen (feministische Sprachkritik, politisch korrekte Sprache, Normenkritik, Sprachwandel, politische Kritik in Form der Sprachkritik) in die Unterrichtsarbeit aufzunehmen. Sprachreflexion ist aber auch als Basis für Textinterpretation zu verstehen und als solche Bestandteil literarischer Bildung.
+Sprachreflexion ist das Nachdenken über den Bau, die Funktionsweise und die Verwendungsbedingungen von Sprache in synchroner und diachroner Hinsicht. Sie ist einerseits als ein integrales Prinzip aller Bereiche des Slowenischunterrichts zu behandeln, andererseits als ein eigenes Arbeitsfeld. Grammatikwissen (Phonologie, Morphologie, Syntax, Semantik, Textgrammatik, Pragmatik usw.) ist ein eigenes Bildungsziel, soll den schriftlichen und mündlichen Texterstellungsprozess und die Textkompetenz sowie die Orientierung in den Systemen anderer Sprachen fördern und zur kritischen Analyse von sprachlichen Erscheinungen befähigen. Auszugehen ist von Themen aus der Realität der Schülerinnen und Schüler. Situationen der Sprachaufmerksamkeit sind zu nützen, um mit Wissen über Sprache eigene und andere sprachliche Handlungen besser verstehen und einordnen zu können und mit Sprachvarietäten und Mehrsprachigkeit umgehen zu können. Dazu gehört auch die Auseinandersetzung mit der Rolle und Bedeutung der Sprachen im lokalen, regionalen und internationalen Kontext. In weiterer Folge sind öffentliche Diskussionen (feministische Sprachkritik, politisch korrekte Sprache, Normenkritik, Sprachwandel, politische Kritik in Form der Sprachkritik) in die Unterrichtsarbeit aufzunehmen. Sprachreflexion ist aber auch als Basis für Textinterpretation zu verstehen und als solche Bestandteil literarischer Bildung. Sprachreflexion ist ein wichtiger Kompetenzbereich, er soll allerdings im Allgemeinen nicht isoliert, sondern in die übrigen Kompetenzbereiche integriert unterrichtet werden. Im Sinne dieser Integration wurden sprachreflektorische Kompetenzen in dieser Lehrplandarstellung in die übrigen Kompetenzbereiche aufgenommen und mit dem Vermerk (SR) versehen.
 
-Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Schularbeiten können, wenn es die räumliche und technische Ausstattung erlaubt und die Schülerinnen und Schüler damit vertraut sind, auch elektronisch verfasst werden. Der Zeitrahmen für Schularbeiten ist dem Abschnitt “Leistungsfeststellung” des Dritten Teiles zu entnehmen.
+Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Schularbeiten können, wenn es die räumliche und technische Ausstattung erlaubt und die Schülerinnen und Schüler damit vertraut sind, auch elektronisch verfasst werden. Der Zeitrahmen für Schularbeiten ist dem Abschnitt „Leistungsfeststellung“ des Dritten Teiles der Anlage A zu entnehmen.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### 5. Klasse (1. und 2. Semester)
+
+Mündliche Kompetenz
+
+Hörverständnis: monologischen und dialogischen Redebeiträgen folgen können, dabei Inhalts- und Beziehungsebene unterscheiden
+
+Sprechsituationen und Sprechanlässe: an verschiedenen Kommunikationssituationen teilnehmen; auf die Angemessenheit des sprachlichen Ausdrucks achten; Mittel der Gedächtnisunterstützung anwenden; Präsentationsformen kennenlernen und anwenden
+
+Kommunikatives Verhalten: Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten; Rollen innerhalb verschiedener Kommunikationsprozesse erkennen und anwenden; Anlass und Intention beachten
+
+Schriftliche Kompetenz
+
+Schreibhaltungen und Textsorten: unterschiedliche Schreibhaltungen entwickeln; Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen, insbesondere Zusammenfassung, Leserbrief, Erörterung
+
+Schreiben für sich: durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln; Schreiben als Instrument der Wissensaneignung einsetzen; lernprozessunterstützende Textsorten verfassen, auch über Wege der digitalen Medien
+
+Schreiben für andere: unterschiedliche situative Kontexte beachten: Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten
+
+Schreibprozess
+
+- – Planen: verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten; Zeit einteilen
+
+- – Formulieren: ein der Kommunikationssituation entsprechendes Format wählen und angemessene Sprach- und Schreibnormen einhalten
+
+- – Überarbeiten: eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+
+Rechtschreiben: eigene Rechtschreibschwächen erkennen und abbauen
+
+Textkompetenz
+
+Informationen entnehmen/Textinhalt erfassen: lineare und nichtlineare Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen; verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen; Techniken der raschen und zielgerichteten Informationsentnahme anwenden
+
+Texte interpretieren/Textsinn verstehen: äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen; Informationen themenorientiert entnehmen und verknüpfen
+
+Texte reflektieren und bewerten: den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen; wichtige und unwichtige Informationen unterscheiden
+
+Literarische Bildung
+
+Texte und Kontexte: persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren; ästhetische Texte, insbesondere aus der Weltliteratur (Antike) und der mündlich überlieferten Sprachkunst (Volksliteratur), im historischen und kulturellen Kontext erfassen, Bezüge zur Gegenwart herstellen
+
+Werkpoetik: Kennzeichen ästhetischer Texte kennenlernen; Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen; Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen; Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen; grundlegende filmsprachliche Mittel erfassen
+
+Rezeption und Interpretation: den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren; Inhalte ästhetischer Texte wiedergeben
+
+Mediale Bildung
+
+Mediennutzungskompetenz: Wissen aus Medien erfassen; relevante Informationen aus verschiedenen Medienformaten entnehmen; Fertigkeiten des Informationslesens in den digitalen Medien anwenden können: Querlesen, Parallellesen, Hypertextlesen
+
+Medienkulturkompetenz: unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, digitale Medien) kennen und in ihrer Funktion und Wirkung unterscheiden
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Mündliche Kompetenz
+
+Hörverständnis: Gesprächen folgen; öffentlichen Sprachgebrauch analysieren und kritisch kommentieren (SR)
+
+Sprechsituationen und Sprechanlässe: in verschiedenen Kommunikationssituationen vorbereitet sprechen; auf die Angemessenheit des sprachlichen Ausdrucks achten; verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen (SR); Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten; Rollen innerhalb des Kommunikationsprozesses erkennen und beschreiben; sprachliche Strategien in der Kommunikation reflektieren (SR)
+
+Kommunikatives Verhalten: Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten: Redeumgebung erkennen; die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
+
+Schriftliche Kompetenz
+
+Schreibhaltungen und Textsorten: verschiedene Schreibhaltungen beherrschen; Textsorten aus dem öffentlichen und journalistischen Leben verfassen, insbesondere Zusammenfassung, Erörterung, Kommentar
+
+Schreiben für sich: Schreiben als Instrument der Wissensaneignung einsetzen; lernprozessunterstützende Texte verfassen, auch über Wege der digitalen Medien
+
+Schreiben für andere: unterschiedliche situative Kontexte beachten: Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten; Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
+
+Schreibprozess
+
+- – Planen: verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten
+
+- – Formulieren: ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
+
+- – Überarbeiten: eigene Texte optimieren und dabei Schreibhaltung; Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+
+Rechtschreiben: eigene Rechtschreibschwächen erkennen und abbauen
+
+Textkompetenz
+
+Informationen entnehmen/Textinhalt erfassen: verschiedene Standpunkte zu einem Thema erkennen; Bezüge zwischen Texten, auch medienübergreifend, herstellen
+
+Texte interpretieren/Textsinn verstehen: Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
+
+Texte reflektieren und bewerten: die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen (SR); Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen (SR)
+
+Literarische Bildung
+
+Texte und Kontexte: ästhetische Texte, insbesondere aus dem Mittelalter, der Reformation, Gegenreformation und des Barock, im historischen und kulturellen Kontext erfassen, Bezüge zur Gegenwart herstellen; historische Sprachentwicklung kennen (SR); Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel verstehen (SR)
+
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen erkennen; sprachliche Verfahren in ästhetischen Texten aufzeigen; sprachliche Strategien in der Kommunikation reflektieren (SR); Formen und Wandel literarischer Sprache erkennen und beschreiben (SR)
+
+Rezeption und Interpretation: Textbeschreibung und Kontexte als Basis für Interpretationsversuche nutzen; Besonderheiten literarischer Sprache und ihre Verbindung zur Alltagssprache der jeweiligen Zeit erkennen (SR); sprachliche Besonderheiten ästhetischer Texte im Unterschied zu nicht-literarischen Texten analysieren können (SR)
+
+Mediale Bildung
+
+Mediennutzungskompetenz: neue Medienformate rezeptiv und produktiv nützen; Informationen aus komplexen Datenmengen sichten, beurteilen und auswählen
+
+Medienkulturkompetenz: Grundkenntnisse über die Entwicklung der Medien erwerben; sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
+
+### 4. Semester – Kompetenzmodul 4
+
+Mündliche Kompetenz
+
+Hörverständnis: Gesprächen folgen und in sie situationsangepasst eingreifen
+
+Sprechsituationen und Sprechanlässe: in verschiedenen Kommunikationssituationen unvorbereitet sprechen; auf die Angemessenheit des sprachlichen Ausdrucks achten; Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten; Rollen innerhalb des Kommunikationsprozesses bewusst einnehmen; sprachliche Strategien in der persönlichen Kommunikation reflektieren (SR); verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen (SR)
+
+Kommunikatives Verhalten: sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen (SR); Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten: Thema und Inhalt eines Gespräches festlegen und erfassen, symmetrische und asymmetrische Gesprächssituationen erfassen
+
+Schriftliche Kompetenz
+
+Schreibhaltungen und Textsorten: verschiedene Schreibhaltungen beherrschen; Textsorten aus dem privaten, öffentlichen Leben verfassen, insbesondere offener Brief, Empfehlung
+
+Schreiben für sich: durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln; Schreiben als Instrument der Wissensaneignung einsetzen; lernprozessunterstützende Texte verfassen, auch über Interaktionswege der digitalen Medien
+
+Schreiben für andere: unterschiedliche situative Kontexte beachten: Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten; Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
+
+Schreibprozess
+
+- – Planen: verschiedene Techniken der Ideensammlung kennen und gezielt anwenden; Textaufbau erarbeiten
+
+- – Formulieren: ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
+
+- – Überarbeiten: eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+
+Rechtschreiben: eigene Rechtschreibschwächen erkennen und abbauen
+
+Textkompetenz
+
+Texte interpretieren/Textsinn verstehen: sprachliche Besonderheiten nicht-literarischer Texte im Unterschied zu ästhetischen Texten erfassen und nachvollziehbar beschreiben können (SR); Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen; die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen (SR)
+
+Texte reflektieren und bewerten: sprachliche Strategien in der Kommunikation reflektieren (SR); subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen; eigenes Leseinteresse artikulieren und begründen
+
+Literarische Bildung
+
+Texte und Kontexte: ästhetische Texte, insbesondere der Aufklärung und der Romantik, im historischen und kulturellen Kontext erfassen, Bezüge zur Gegenwart herstellen; historische Sprachentwicklung: Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel erkennen (SR); Kennzeichen ästhetischer Texte erarbeiten können; Merkmale ästhetischer Sprache erkennen (SR)
+
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen erkennen
+
+Rezeption und Interpretation: Textbeschreibung und Textanalyse in kultureller und sprachlicher Hinsicht als Basis für Interpretationen nutzen können; Formen und Wandel literarischer Sprache erkennen und beschreiben (SR)
+
+Mediale Bildung
+
+Mediennutzungskompetenz: Informationen aus komplexen Datenmengen strukturieren; Informationsquellen überprüfen und kritisch würdigen
+
+Medienkulturkompetenz: Grundkenntnisse über die Entwicklung der Medien erwerben
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Mündliche Kompetenz
+
+Hörverständnis: medial vermittelter mündlicher Kommunikation folgen: das Wesentliche erfassen, aktiv zuhören
+
+Sprechsituationen und Sprechanlässe: in freien und formalisierten Situationen vorbereitet und spontan sprechen; nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen; Mittel der Rhetorik erkennen und einsetzen
+
+Schriftliche Kompetenz
+
+Schreibhaltungen und Textsorten: Schreibhaltungen weiterentwickeln; Textsorten aus dem beruflichen und wissenschaftlichen Leben verfassen, insbesondere Meinungsrede, Textanalyse
+
+Schreiben für sich: poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten erproben; Schreiben als Instrument der Erkenntnisgewinnung einsetzen; eigene und fremde Lernprozesse dokumentieren; Verantwortung für den eigenen Lernprozess mit Hilfe geeigneter Schreibformen (zB Mitschrift, Portfolio, Internetdossier) übernehmen
+
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen; zu sprachkritischen Diskursen (zB feministische Sprachkritik, politisch korrekte Sprache) Stellung nehmen (SR)
+
+Schreibprozess
+
+- – Planen: Gedanken strukturieren
+
+- – Formulieren: Sprachebene und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
+
+- – Überarbeiten: eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden; Einblicke in den Wandel der Schreibnormen gewinnen
+
+Textkompetenz
+
+Texte interpretieren/Textsinn verstehen: den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen; Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
+
+Literarische Bildung
+
+Texte und Kontexte: ästhetische Texte im historischen, kulturellen und biographischen Kontext erfassen; slowenischsprachige Literatur, insbesondere der zweiten Hälfte des 19. Jahrhunderts (von der Romantik zum Realismus), anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur sehen
+
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen erkennen; das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen; Beziehungen zwischen ästhetischer Welt und Realität problematisieren; Bezüge zwischen Form und Inhalt herstellen
+
+Rezeption und Interpretation: unterschiedliche Ansätze der Textanalyse erproben; Formen und Wandel literarischer Sprache erkennen und beschreiben (SR)
+
+Mediale Bildung
+
+Mediennutzungskompetenz: Informationen aus komplexen Datenmengen erfassen
+
+Medienkulturkompetenz: Organisationsstrukturen und wechselseitige Durchdringung unterschiedlicher Medienproduktionsformen erfassen; Interessen und Absichten hinter (multi-) medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
+
+### 6. Semester – Kompetenzmodul 6
+
+Mündliche Kompetenz
+
+Sprechsituationen und Sprechanlässe: Präsentationstechniken – allein und im Team zielorientiert einsetzen; frei vortragen
+
+Kommunikatives Verhalten: Redeumgebung nützen; Kontextbezogenheit erkennen; Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen (SR); Fragen stellen und Feedback geben und annehmen können
+
+Schriftliche Kompetenz
+
+Schreibhaltungen und Textsorten: Schreibhaltungen weiterentwickeln; Textsorten aus dem literarisch-kulturellen Leben verfassen, insbesondere Textinterpretation
+
+Schreiben für sich: poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten erproben; Schreiben als Instrument der Erkenntnisgewinnung einsetzen; eigene und fremde Lernprozesse dokumentieren; Verantwortung für den eigenen Lernprozess mit Hilfe geeigneter Schreibformen (z. B. Mitschrift, Portfolio, Internetdossier) übernehmen
+
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
+
+Schreibprozess
+
+- – Planen: Gedanken strukturieren
+
+- – Formulieren: Sprachebene und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
+
+- – Überarbeiten: eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden; Einblicke in den Wandel der Schreibnormen gewinnen
+
+Textkompetenz
+
+Texte interpretieren/Textsinn verstehen: Wechselwirkung von Form und Inhalt aufzeigen; die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen (SR)
+
+Texte reflektieren und bewerten: den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen; nichtlineare und lineare Darstellung von Informationen unterscheiden und bewerten
+
+Literarische Bildung
+
+Texte und Kontexte: ästhetische Texte im historischen, kulturellen, biographischen und psychologischen Kontext erfassen; slowenischsprachige Literatur, insbesondere der slowenischen Moderne, des Expressionismus und des sozialen Realismus, kennen und sie im Kontext der Weltliteratur sehen; interkulturelle Bezüge (Vielvölkerstaat) kennenlernen; Beispiele künstlerischer Filme kennen (auch Literaturverfilmungen); Merkmale ästhetischer Sprache erkennen (SR)
+
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen in ihrer Aktualität erkennen; Literatur als Abbild der gesellschaftlichen Entwicklung erkennen; Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen; Beziehungen zwischen ästhetischer Welt und Realität problematisieren; Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel erkennen (SR); Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen; den Zusammenhang zwischen Sprache und Denken reflektieren (SR)
+
+Rezeption und Interpretation: unterschiedliche Ansätze der Textanalyse anwenden; Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen; Formen und Wandel literarischer Sprache erkennen und beschreiben (SR); sprachliche Varietäten erkennen (SR)
+
+Mediale Bildung
+
+Mediennutzungskompetenz: Medien zur Kommunikation nützen und als Basis transkultureller Kontakte fördern
+
+Medienkulturkompetenz: gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
+
+### 8. Klasse – Kompetenzmodul 7
+
+### 7. Semester
+
+Mündliche Kompetenz
+
+Sprechsituationen und Sprechanlässe: verschiedene sprachliche Register einschließlich der – österreichischen – Standardsprache beherrschen
+
+Kommunikatives Verhalten: Metakommunikation über geglücktes bzw. missglücktes Kommunikationsverhalten führen
+
+Schriftliche Kompetenz
+
+Schreibhaltungen und Textsorten: Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen
+
+Schreiben für sich: Schreiben als Instrument der Erkenntnisgewinnung einsetzen; eigene und fremde Lernprozesse dokumentieren
+
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen; die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen (SR); Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen beachten (SR)
+
+Schreibprozess
+
+- – Planen: Gedanken strukturieren
+
+- – Formulieren: Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren; Qualität eigener und fremder Texte beurteilen
+
+- – Überarbeiten: eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
+
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden; Einblicke in den Wandel der Schreibnormen gewinnen
+
+Textkompetenz
+
+Texte interpretieren/Textsinn verstehen: Interpretationen entwickeln (besonders in nichtlinearen Texten Adressat, Intention und Situation analysieren und interpretieren)
+
+Texte reflektieren und bewerten: durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen; die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern
+
+Literarische Bildung
+
+Texte und Kontexte: ästhetische Texte, insbesondere der Literatur im 2. Weltkrieg, im historischen und kulturellen Kontext erfassen; slowenischsprachige Literatur vom 2. Weltkrieg bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literatur Ost- und Südosteuropas) und der regionalen Literatur sehen; Kennzeichen ästhetischer Texte erarbeiten können; Merkmale ästhetischer Sprache erkennen (SR)
+
+Werkpoetik: Themen, Stoffe, Motive, Symbole, Mythen in ihrer Aktualität erkennen; Wechselwirkungen literarischer und filmischer Erzählweisen deuten; unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen; Sprachwandel im Zusammenhang mit gesellschaftlichem Wandel erkennen (SR); literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
+
+Rezeption und Interpretation: verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird: über unterschiedliche Ansätze der Textinterpretation verfügen; grammatisch-stilistische Erscheinungen und semantische Beziehungen beschreiben können (SR)
+
+Mediale Bildung
+
+Mediennutzungskompetenz: über Entscheidungskompetenz verfügen; Informationsquellen überprüfen und kritisch würdigen
+
+Medienkulturkompetenz: Mediensprachen als semiotische Systeme verstehen
+
+### 8. Semester
 
 ### Mündliche Kompetenz
 
-### 5. und 6. Klasse:
+Sprechsituationen und Sprechanlässe: Kommunikationsorganisation wahrnehmen – mit besonderer Berücksichtigung von Präsentationsformen
 
-Hörverständnis
+Kommunikatives Verhalten: Bedingungen reflektieren, um sie kreativ mitgestalten zu können: Mediengerechtes Verhalten einschätzen und einnehmen
 
-- – Gesprächen folgen und in sie situationsangepasst eingreifen
+Schriftliche Kompetenz
 
-- – Inhalts- und Beziehungsebene unterscheiden
+Schreibhaltungen und Textsorten: Schreibhaltungen in Hinblick auf Textsorten optimieren
 
-Sprechsituationen und Sprechanlässe
+Schreiben für andere: Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
 
-- – in verschiedenen Kommunikationssituationen vorbereitet und unvorbereitet sprechen
+Schreibprozess: Qualität eigener und fremder Texte beurteilen
 
-- – auf die Angemessenheit des sprachlichen Ausdrucks achten
+Rechtschreiben: bei orthografischen Problemen zielführende Lösungen finden
 
-- – Einfachheit, Gliederung, Prägnanz und anregende Zusätze beachten
+Textkompetenz
 
-- – Mittel der Gedächtnisunterstützung anwenden
+Texte reflektieren und bewerten: moralische, ethische Fragen differenziert erfassen
 
-- – Präsentationsformen anwenden
+Literarische Bildung
 
-- – Rollen innerhalb des Kommunikationsprozesse wahrnehmen
+Texte und Kontexte: interkulturelle Bezüge (ethnische Minderheiten, Migration) kennenlernen; Merkmale ästhetischer Sprache erkennen (SR)
 
-Kommunikatives Verhalten
+Werkpoetik: Beziehungen zwischen ästhetischer Welt und Realität problematisieren
 
-Faktoren kommunikativer Prozesse verstehen und aktiv mitgestalten:
+Rezeption und Interpretation: Phänomene des Sprachwandels in der Gegenwartssprache reflektieren (SR)
 
-- – Anlass und Intention bewusst machen; Redeumgebung erkennen
+Mediale Bildung
 
-- – Thema und Inhalt eines Gespräches festlegen und erfassen
+Medienkulturkompetenz: künstlerische Ausdrucksformen in allen Medien rezipieren, vergleichen und zueinander in Beziehung setzen
 
-- – symmetrische und asymmetrische Gesprächssituationen erfassen
-
-- – die sprachliche Herkunft von Gesprächsteilnehmern und Gesprächsteilnehmerinnen und deren unterschiedliche kulturelle Kontexte beachten
-
-### 7. und 8. Klasse:
-
-Hörverständnis
-
-- – medial vermittelter mündlicher Kommunikation folgen, das Wesentliche erfassen, aktiv zuhören, Fragen stellen und Feedback
-
-geben und annehmen können
-
-Sprechsituationen und Sprechanlässe
-
-- – in freien und formalisierten Situationen vorbereitet und spontan sprechen
-
-- – verschiedene sprachliche Register einschließlich der Standardsprache beherrschen
-
-- – nichtsprachliche Mittel und Techniken des Sprechens erkennen und nützen
-
-- – Mittel der Rhetorik nutzen
-
-- – frei vortragen
-
-- – Präsentationstechniken allein und im Team zielorientiert einsetzen
-
-- – Kommunikationsorganisation wahrnehmen
-
-Kommunikatives Verhalten
-
-Bedingungen reflektieren, um sie kreativ mitgestalten zu können:
-
-- – Kontextbezogenheit erkennen
-
-- – Redeumgebung nützen
-
-- – mediengerechtes Verhalten einnehmen
-
-Metakommunikation über geglücktes bzw. missglücktes Kommunikationsverhalten führen
-
-### Schriftliche Kompetenz
-
-### 5. und 6. Klasse:
-
-Schreibhaltungen und Textsorten
-
-- – Textsorten aus dem privaten, öffentlichen, journalistischen Leben verfassen
-
-- – verschiedene Schreibhaltungen entwickeln
-
-- – Schreiben für sich
-
-- – durch spielerisch-schöpferisches, kreatives Schreiben die eigene Identität entwickeln;
-
-- – Schreiben als Instrument der Wissensaneignung einsetzen;
-
-- – lernprozessunterstützende Textsorten verfassen, auch über Interaktionswege der Neuen Medien
-
-- – Schreiben für andere
-
-- – Voraussetzungen und Erwartungen von Leserinnen und Lesern berücksichtigen, um verständlich zu schreiben, um zu überzeugen und zu unterhalten;
-
-- – Texte auf die eigene Schreibabsicht hin ausrichten; rhetorische Mittel verwenden
-
-Schreibprozess
-
-- – Planen
-
-- – verschiedene Techniken der Ideensammlung kennen und gezielt anwenden, Textaufbau erarbeiten
-
-- – Zeit einteilen
-
-- – Formulieren
-
-- – ein dem Text entsprechendes, der Schreibabsicht angemessenes Format wählen und Sprach- und Schreibnormen einhalten
-
-- – Überarbeiten
-
-- – eigene Texte optimieren und dabei Schreibhaltung, Textsorte, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
-
-- – Rechtschreiben
-
-- – eigene Rechtschreibschwächen erkennen und abbauen
-
-### 7. und 8. Klasse:
-
-Schreibhaltungen und Textsorten
-
-- – Textsorten aus dem beruflichen, wissenschaftlichen und literarisch-kulturellen Leben verfassen; Schreibhaltungen weiterentwickeln
-
-- – Schreiben für sich
-
-  - – poetisches Schreiben in engem Zusammenhang mit Lesen von und Umgang mit literarischen Texten
-
-  - – Schreiben als Instrument der Erkenntnisgewinnung
-
-  - – eigene und fremde Lernprozesse dokumentieren
-
-  - – Verantwortung für den eigenen Lernprozess übernehmen
-
-- – Schreiben für andere
-
-  - – Texte entsprechend der jeweiligen Kommunikationssituation, Absicht und Textsorte gestalten und stilistische Mittel gezielt einsetzen
-
-Schreibprozess
-
-- – Planen
-
-  - – Gedanken strukturieren
-
-- – Formulieren
-
-  - – Sprachverwendung und Ausdruck an der Situation, an den Adressatinnen und Adressaten, am Thema, an Schreibhaltung und Textsorte und an Sprach- und Schreibnormen orientieren
-
-- – Überarbeiten
-
-  - – eigene und fremde Texte optimieren und dabei Schreibhaltung, Textsorte, Stil, Lesererwartungen, Verständlichkeit, Sprachrichtigkeit und Schreibrichtigkeit berücksichtigen
-
-  - – Qualität eigener und fremder Texte einschätzen und beurteilen
-
-- – Rechtschreiben
-
-  - – bei orthografischen Problemen zielführende Lösungen finden
-
-  - – Einblicke in den Wandel der Schreibnormen gewinnen
-
-### Textkompetenz
-
-### 5. und 6. Klasse:
-
-- – eigenes Leseinteresse artikulieren und begründen
-
-- – Texte in unterschiedlichen Medien zu verschiedenen Themen auffinden und sie allgemeinen Problembereichen zuordnen
-
-- – Textinhalt erfassen, Textsinn verstehen, den Text reflektieren und bewerten
-
-- – verschiedene Techniken der Texterfassung beherrschen, Merkmale von Textsorten erkennen
-
-- – äußere und innere Gliederung eines Textes erkennen und den gedanklichen Aufbau erfassen
-
-- – Techniken der raschen und zielgerichteten Informationsentnahme anwenden
-
-- – wichtige und unwichtige Informationen unterscheiden, Informationen themenorientiert entnehmen und verknüpfen
-
-- – den Text mit dem eigenen Wissens- und Erfahrungssystem verknüpfen
-
-- – verschiedene Standpunkte zu einem Thema erkennen (zB Textvergleich)
-
-- – Bezüge zwischen Texten, auch medienübergreifend, herstellen
-
-- – Mittel und Wirkungen schriftlicher Texte und verschiedener Text-Bild-Kombinationen vergleichen
-
-- – Intention sowie sach- und medienspezifische, sprachliche, visuelle und auditive Mittel und deren Wirkung erkennen
-
-- – subjektive Bedingungen der Textrezeption reflektieren; fremde Weltsichten und Denkmodelle erfassen und empathisch aufnehmen und einer kritischen Betrachtung unterziehen
-
-### 7. und 8. Klasse:
-
-- – den Einfluss von Entstehungsbedingungen auf die Gestaltung von Texten erkennen
-
-- – Texte in sprachlicher Hinsicht analysieren, sprachliche Erscheinungen in Texten beschreiben und ihre Funktion erkennen; Phonologische, lexikalische, semantische, syntaktische, rhetorische, stilistische Analysen durchführen
-
-- – Wechselwirkung von Form und Inhalt aufzeigen
-
-- – Interpretationen entwickeln
-
-- – durch das Erkennen von Strategien der Beeinflussung politische Mündigkeit erlangen
-
-- – den Einfluss persönlicher Wertvorstellungen auf das Urteil erfassen
-
-- – die Fähigkeit der Perspektivenübernahme und der kritischen Betrachtung von Perspektiven fördern; moralische, ethische Fragen differenziert erfassen
-
-### Literarische Bildung
-
-### 5. und 6. Klasse:
-
-Texte und Kontexte
-
-- – persönliche Zugänge zu ästhetischen Texten finden und eigene Leseinteressen artikulieren und begründen
-
-- – ästhetische Texte im historischen und kulturellen Kontext erfassen:
-
-- – literarische Zeugnisse unterschiedlicher Kulturen aus der Antike und dem Mittelalter kennen und Bezüge zur Gegenwart herstellen; Beispiele slowenischsprachiger Literatur von Beginn der Neuzeit bis zum Ende der Aufklärung kennen und sie in den Kontext europäischer Literatur stellen
-
-Werkpoetik
-
-- – Kennzeichen ästhetischer Texte kennen
-
-- – Merkmale von Textarten und Genres feststellen und als Mittel der Textintention verstehen
-
-- – Ort, Figuren, Geschehen, Zeit als literarische Grundelemente benennen, Erzählerin bzw. Erzähler und lyrisches Ich in ihrer Funktion erfassen
-
-- – Themen, Stoffe, Motive, Symbole, Mythen erkennen
-
-- – sprachliche Verfahren in ästhetischen Texten aufzeigen, filmsprachliche Mittel erfassen
-
-Rezeption und Interpretation
-
-- – den Leseprozess auf dem Hintergrund subjektiven Erlebens reflektieren
-
-- – Inhalte ästhetischer Texte wiedergeben
-
-- – Interpretationsversuche auf Basis von Textbeschreibung und Kontexten anstellen
-
-- – unterschiedliche Ansätze der Textanalyse erproben
-
-### 7. und 8. Klasse:
-
-Texte und Kontexte
-
-- – ästhetische Texte im historischen, kulturellen, biografischen, psychologischen und philosophischen Kontext erfassen
-
-- – slowenischsprachige Literatur vom 19. Jahrhundert bis zur Gegenwart anhand ausgewählter Beispiele kennen und sie im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur sehen
-
-- – multikulturelle Bezüge (Vielvölkerstaat, ethnische Minderheiten, Migration usw.) kennen lernen
-
-- – Beispiele künstlerischer Filme kennen
-
-- – das Spannungsfeld von Leserinnen und Lesern, Schriftstellerinnen und Schriftstellern, Markt, Gesellschaft und Politik erschließen
-
-Werkpoetik
-
-- – unterschiedliche Wirkungen verbaler, visueller, akustischer Ausdrucksmöglichkeiten erfassen
-
-- – Bezüge zwischen Form und Inhalt herstellen; neue Formen der Epik, Lyrik und Dramatik als neue Formen des Weltverständnisses verstehen
-
-- – Themen, Stoffe, Motiven, Symbole, Mythen in ihrer Aktualität erkennen
-
-- – Beziehungen zwischen ästhetischer Welt und Realität problematisieren
-
-- – Sprache, Sprachreflexion und Erzählen als Thema der Literatur verstehen
-
-- – Wechselwirkungen literarischer und filmischer Erzählweisen aufzeigen, Filmsemiotik wahrnehmen
-
-Rezeption und Interpretation
-
-- – sich im aktuellen und historischen Textuniversum zurechtfinden
-
-- – Rezeptionsverhalten als Identifikation, Projektion und Distanzierung erkennen
-
-- – unterschiedliche Ansätze der Textanalyse erproben
-
-- – Interpretationen auf Basis von Textbeschreibung, Kontexten und Sekundärliteratur vornehmen
-
-- – verstehen, auf welche Weise Texten Bedeutung zugeschrieben wird
-
-- – zu einem eigenen begründeten Urteil kommen
-
-### Mediale Bildung
-
-### 5. bis 8. Klasse:
-
-Mediennutzungskompetenz entwickeln
-
-- – Wissen aus Medien erfassen: Informationen aus verschiedenen Medienformaten entnehmen
-
-- – Daten aus komplexen konventionell oder elektronisch gespeicherten Datenmengen selektieren, analysieren, strukturieren, interpretieren und online oder offline präsentieren
-
-- – Fertigkeiten des Informationslesens in den Neuen Medien anwenden: Querlesen, Parallellesen, Wahrscheinlichkeitslesen, Hypertextlesen, multimediales Lesen usw.
-
-- – über Orientierungskompetenz, Strategiekompetenz und Entscheidungskompetenz verfügen
-
-- – die Neuen Medienformate rezeptiv und produktiv nützen
-
-- – Medien zur Kommunikation nützen und als Basis multikultureller Kontakte fördern
-
-Medienkulturkompetenzen entwickeln
-
-- – unterschiedliche Medienproduktionsformen (Buch und andere Printmedien, Film, Fernsehen, Video, Rundfunk, Neue Medien) kennen sowie ihre Organisationsstrukturen und wechselseitige Durchdringung erfassen
-
-- – historische Grundkenntnisse über die Entwicklung der Medien erwerben
-
-- – gesellschaftliche Auswirkungen der Medien erkennen und ihre lebensgestaltenden Funktionen reflektieren
-
-- – Interessen und Absichten hinter (multi-)medialen Texten und Produkten analysieren und bewerten sowie manipulative Zielsetzungen erkennen
-
-- – Mediensprachen als semiotische Systeme verstehen
-
-- – sprachliche und mediale Kommunikationsmittel verantwortungsbewusst einsetzen
-
-- – künstlerische Ausdrucksformen in allen Medien (Buch und andere Printmedien, Theater; Film, Fernsehen, Video, Rundfunk, Neue Medien) rezipieren, vergleichen und zueinander in Beziehung setzen
-
-### Sprachreflexion
-
-### 5. bis 8. Klasse:
-
-Sprachliche und grammatische Phänomene
-
-- – grammatische Phänomene in ihrem Kontext reflektieren
-
-- – die syntaktische, semantische und pragmatische Dimension von sprachlichen Zeichen erfassen
-
-- – Auswirkungen grammatisch-stilistischer Erscheinungen und semantischer Beziehungen nachvollziehen
-
-- – mit Sprachwandel in verschiedenen Formen als gesellschaftlichen Wandel vertraut werden:
-
-- – historische Sprachentwicklung, gegenseitige Beeinflussung von Sprachen und Varietäten, Normenwandel als Auseinandersetzung mit dem Phänomen sprachlicher Normen
-
-- – die Beziehung von Sprache und außersprachlicher Wirklichkeit als Problem erkennen
-
-- – den Zusammenhang zwischen Sprache und Denken überlegen
-
-Sprach- und Kommunikationsverhalten
-
-- – sprachliche Strategien in der persönlichen Kommunikation reflektieren
-
-- – verantwortungsbewussten Umgang mit eigenen sprachlichen Äußerungen erlernen
-
-- – öffentlichen Sprachgebrauch analysieren und kritisieren
-
-- – zu sprachkritischen Diskursen (feministische Sprachkritik, political correctness) beitragen
-
-Beziehungen zwischen Sprachvarianten und Sprachen
-
-- – sich mit innerer und äußerer Mehrsprachigkeit auseinandersetzen
-
-Literarische Sprache
-
-- – literarische Sprache, ihre Formen, ihren Wandel, ihre Besonderheiten und Verbindungen zur Alltagssprache beachten
-
-## Geschichte und Sozialkunde/Politische Bildung
+## GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG
 
 Wie im Lehrplan des Gymnasiums, Anlage A, jedoch mit folgendem Zusatz:
 
-Im Abschnitt „Bildungs- und Lehraufgabe” ist anzufügen:
+Im Abschnitt „Bildungs- und Lehraufgabe“ ist anzufügen:
 
-„Als integrierender Bestandteil des Lehrplans ist auf allen Schulstufen auch die Geschichte der Slowenen zu behandeln.”
+„Als integrierender Bestandteil des Lehrplans ist auf allen Schulstufen auch die Geschichte der Slowenen zu behandeln.“
 
-## MATHEMATIK
-
-Wie im Lehrplan des Realgymnasiums, Anlage A.
-
-## BIOLOGIE UND UMWELTKUNDE
+MATHEMATIK
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
-## CHEMIE
+BIOLOGIE UND UMWELTKUNDE
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
-## PHYSIK
+CHEMIE
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
-## DARSTELLENDE GEOMETRIE
+PHYSIK
+
+Wie im Lehrplan des Realgymnasiums, Anlage A.
+
+DARSTELLENDE GEOMETRIE
 
 Wie im Lehrplan des Realgymnasiums, Anlage A.
 
 ## SLOWENISCH
 
-### (als Wahlpflichtgegenstand)
+### (Wahlpflichtgegenstand)
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (für alle Klassen):
 
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (für alle Klassen):
 
-Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des Zweiten Teiles zu entnehmen.
+Didaktische Hinweise sind dem Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des Zweiten Teiles zu entnehmen.
 
-Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum fächerübergreifenden und handlungsorientierten Unterricht.
+Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzu wenden, vor allem die Ausführungen zum fächerübergreifenden und handlungsorientierten Unterricht.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-Wie Lehrplan des Pflichtgegenstandes Slowenisch. Darüber hinaus:
+Wie Lehrplan des Pflichtgegenstandes Slowenisch im betreffenden Semester der besuchten Schulstufe.
+
+Darüber hinaus:
 
 - – Entwicklung spezieller Interessen auch in Hinblick auf die weitere Ausbildung und spätere Berufsziele
 
-- – Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Literatur-, Sprach- und Translationswissenschaft,
+- – Entwicklung eines vertieften Verständnisses für wissenschaftliche Fragestellungen und Arbeitsweisen der Slowenistik
 
 - – kreative Bearbeitung verschiedener Bereiche des Slowenischunterrichts

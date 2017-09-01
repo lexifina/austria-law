@@ -54,9 +54,9 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40172459/image001.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image002.png | /Dokumente/Bundesnormen/NOR40172459/image003.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40186536/image001.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image003.png | (IVa) (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40172459/image004.png | 7-12 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186536/image004.png | 7-12 | IV |
 
 | Bewegung und Sport | 12-16 | (IVa) |
 
@@ -114,9 +114,9 @@ Wie Anlage A.
 
 | Physik | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40172459/image005.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image006.png | /Dokumente/Bundesnormen/NOR40172459/image007.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40186536/image005.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image007.png | (IVa) (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40172459/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186536/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 | (IVa) |
 
@@ -188,7 +188,7 @@ Wie Anlage A für das Gymnasium.
 
 | Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
 
-| /Dokumente/Bundesnormen/NOR40172459/image008.png |
+| /Dokumente/Bundesnormen/NOR40186536/image008.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -444,219 +444,503 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 
 ## Oberstufe
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Wie im Pflichtgegenstand Musikerziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
+Es gelten die Zielsetzungen des Pflichtgegenstandes Musikerziehung (Anlage A).
 
-Die Förderung personaler und sozialer Kompetenzen ist ein besonderes Anliegen des vokalen und instrumentalen Ensemblemusizierens; verschiedenartige Auftrittsmöglichkeiten unterstützen dieses Ziel.
+Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
-Ziel muss der Transfer vom Tun zum Wissen in musikpraktischer, musiktheoretischer, multimedialer und fächerübergreifender Form sein. Das erworbene Wissen soll umgekehrt zum kreativen Umgang mit Musik anregen.
+Der emotionale und intellektuelle Umgang mit Kunst und Kultur soll zur individuellen und erfüllten Lebensgestaltung der Schülerinnen und Schüler beitragen und mögliche Berufsperspektiven eröffnen. Die umfassende praktische und theoretische musikalische Ausbildung bildet Grundlagen für weiterführende Studien im musikalischen Bereich.
 
-Der emotionale und intellektuelle Umgang mit Kunst- und Kultur soll zur individuellen und erfüllten Lebensgestaltung der Schülerinnen und Schüler wesentlich beitragen und mögliche Berufsperspektiven eröffnen. Die umfassende musikalische Ausbildung bildet Grundlagen für weiterführende Studien im musikalischen Bereich.
+Die Förderung dynamischer Kompetenzen (personale, soziale, kommunikative sowie Methodenkompetenz) ist ein besonderes Anliegen des vokalen und instrumentalen Ensemblemusizierens; verschiedenartige Auftrittsmöglichkeiten unterstützen dieses Ziel.
 
-### Beiträge zu den Bildungsbereichen:
+Der Erwerb und die Festigung von Kompetenzen in den Bereichen Musikpraxis und Musikrezeption geschehen anhand der von der Lehrkraft ausgewählten und festgelegten Inhalte des thematischen Bezugsrahmens des jeweiligen Semesters/der jeweiligen Klasse.
 
-Wie im Pflichtgegenstand Musikerziehung (Anlage A).
+### Beiträge zu den Aufgabenbereichen der Schule
 
-### Didaktische Grundsätze:
+Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiterzuentwickeln und zu vertiefen.
 
-Wie im Pflichtgegenstand Musikerziehung (Anlage A); die Stundensumme in der Oberstufe ist höher als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist. Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
+### Beiträge zu den Bildungsbereichen
 
-Musikpraxis: Regelmäßiges musikalisches Training ist Voraussetzung für die Heranbildung einer musikalisch geschulten Persönlichkeit. Dabei ist auf Genauigkeit, Sicherheit und künstlerischen Ausdruck besonderer Wert zu legen.
+Es gelten die im Lehrplan des Pflichtgegenstandes Musikerziehung (Anlage A) definierten Beiträge zu den Bildungsbereichen.
 
-Musikkunde: Die Zugänge zu musikkundlichem Wissen sollen von Klangerlebnissen, Kompositionen und Interpretationen sowie von Lebensbildern von Komponisten und Komponistinnen und Interpreten und Interpretinnen ausgehen. Darüber hinaus ist die Musikkunde in die allgemeinen historischen, kulturellen und philosophischen Entwicklungen der jeweiligen Zeit einzubinden.
+Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
-Musikrezeption: Bewusstes Hören bildet die Grundlage für ein ganzheitliches Erfassen von Musik. Dies gilt sowohl für das eigene Musizierrepertoire als auch für das Hörrepertoire. Dabei ist das unmittelbare Erlebnis von Musikaufführungen wesentlich. Die Begegnung mit Künstlern und Künstlerinnen im schulischen und regionalen Umfeld ist daher anzustreben. Damit ist den Schülerinnen und Schülern sowohl das sinnliche Erleben als auch das intellektuelle Erfassen von Musik zu ermöglichen. Basierend auf einem weit gefassten Musizier- und Hörrepertoire in Verbindung mit einem fundierten musikkundlichem Wissen ist die Fähigkeit zu intellektuell-argumentativer Auseinandersetzung mit Musik zu fördern.
+Mensch und Gesellschaft: Der Musikunterricht soll einen vertieften Einblick in das Berufsfeld Musik geben und Unterstützung bei einer eventuellen Wahl eines musikbezogenen Berufes geben.
 
-Spezifisch musikalische Aspekte sind mit dem gesamten künstlerischen Bereich (Querverbindungen zu und Gemeinsamkeiten mit Bildnerischem Gestalten, Literatur, Bewegungskunst, Theater, Film, Gebrauchsmusik usw.) zu vernetzen.
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
-Für die Sicherung des Unterrichtsertrages sind Hausübungen vorzusehen. In der 7. Klasse sind vier Schularbeiten (je zwei pro Semester, davon zwei zweistündige), in der 8. Klasse drei Schularbeiten (zwei zweistündige im ersten Semester, eine dreistündige im zweiten Semester) durchzuführen.
+Es gelten die didaktischen Grundsätze des Pflichtgegenstandes Musikerziehung (Anlage A); die Stundensumme ist gegebenenfalls bereits in der Unterstufe höher als in Anlage A, was bei der Planung des Unterrichts und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist. Dies betrifft insbesondere die Auswahl der zu Erwerb und Festigung der jeweiligen Kompetenzen herangezogenen spezifischen Inhalte im Hinblick auf die Anforderungen der schriftlichen Reifeprüfung.
 
-### Lehrstoff:
+Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
 
-### Musikpraxis
+- – Basierend auf einem breiten Musizier- und Hörrepertoire in Verbindung mit einem auf musikalischer Praxis aufbauenden fundierten musikkundlichen Wissen in den Bereichen Tonsatz, Formenlehre und Musikgeschichte ist die Fähigkeit zu emotionaler und intellektuell-argumentativer Auseinandersetzung mit Musik und zu kreativ-schöpferischer Gestaltung zu fördern
 
-Singen und vokales Gestalten, instrumentales Musizieren, Improvisation, rhythmisches Gestalten, Bewegung und Körperausdruck, aktives Hören, Erwerb eines vielfältigen Musikrepertoires
+- – Die anlassbezogene Vernetzung mit anderen Unterrichtsgegenständen stellt einen wichtigen didaktischen Grundsatz dar
 
-### 5. und 6. Klasse:
+- – Das unmittelbare Erlebnis von Musikaufführungen und die Begegnung mit Künstlerinnen und Künstlern im schulischen und regionalen Umfeld sind anzustreben
 
-- – rhythmische, melodische und harmonische Übungen mit Stimme, Körper und Instrument
+- – Hausübungen dienen der Festigung der im Unterricht erworbenen Kompetenzen
 
-- – Stimmbildungsübungen im Hinblick auf Tonumfang, Registerausgleich, Klangentwicklung und -differenzierung
+- – Die Anzahl und der Zeitrahmen für Schularbeiten sind dem Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A zu entnehmen.
 
-- – Gehörtraining als Basis für das Erfassen formaler, melodischer, harmonischer und rhythmischer Klangabläufe
+### Kompetenzmodell
 
-- – Verknüpfen von Sprache, Rhythmus, Klang und Bewegung
+Das zentrale Handlungsfeld des Musikunterrichts ist „Musikalisches Handeln und Wissen im Kontext“. Es umfasst die Bereiche Musikpraxis und Musikrezeption. Musiktheoretisches Wissen wird in direkter Verbindung mit Musikpraxis und Musikrezeption vermittelt.
 
-- – Gestalten freier und programmatischer Improvisationen, Umsetzen von Musik in Tanz und Bewegungsgestaltungen, Klangexperimente
+Der musikalische Kompetenzerwerb beinhaltet die Förderung dynamischer Kompetenzen, die in ständiger Wechselwirkung mit Musikpraxis und Musikrezeption stehen.
 
-- – Erkennen, Nachvollziehen und Gestalten musikalischer Elemente und Formen
+Musikpraxis umfasst die Kompetenzbereiche „Vokales und instrumentales Gestalten“ und „Hören, erfassen, lesen und notieren“. Musikrezeption umfasst den Kompetenzbereich „Hören, erfassen, beschreiben, analysieren, Kontexte herstellen“.
 
-- – Singen und Musizieren in unterschiedlichen Tonsystemen nach Gehör und Notation
+Vokales und instrumentales Gestalten
 
-- – Singen in mehrstimmigen Sätzen – Repertoireerwerb österreichischer, europäischer und außereuropäischer Lieder sowie verschiedener Stile und Epochen in variablen Besetzungen
+Regelmäßiges und aufbauendes musikalisches Training ist Voraussetzung für musikalische Bildung. Auf Genauigkeit, Sicherheit und künstlerischen Ausdruck ist besonderer Wert zu legen.
 
-- – Aktionen zur Vernetzung von Musik mit anderen künstlerischen Ausdrucksformen
+Hören, erfassen, lesen und notieren
 
-- – differenziertes und individuelles Einsetzen von Instrumenten und musikspezifischer Software
+Eine inhaltlich breit angelegte Gehörbildung bildet die Grundlage für ein ganzheitliches Erfassen von Musik sowohl im Bereich des vokalen und instrumentalen Gestaltens als auch des Hörens.
 
-- – Präsentieren des erarbeiteten Repertoires
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
 
-### 7. und 8. Klasse:
+Die durch Musikpraxis, Gehörbildung und das sich daraus ergebende musikkundliche Wissen erworbenen Kompetenzen sollen die Schülerinnen und Schüler dazu befähigen, Musik aus verschiedenen Bereichen zu beschreiben und zu analysieren. Dadurch wird die Fähigkeit zu emotionaler und intellektuell-argumentativer Auseinandersetzung mit Musik vertieft.
 
-- – Weiterführung der Musikpraxis mit gesteigerten Anforderungen
+### Fachspezifische dynamische Kompetenzen
 
-- – Erweiterung des Repertoires unter Berücksichtigung stilistischer Gesichtspunkte
+Der Musikunterricht unterstützt die Entwicklung folgender dynamischer Kompetenzen:
 
-### Musikkunde
+- a) Soziale Kompetenzen:
 
-Theorie und Geschichte der Musik, akustische und instrumentenkundliche Grundlagen, Formenlehre und Werkkunde
+- – einander zuhören
 
-### 5. und 6. Klasse:
+- – den Musikgeschmack anderer Akzeptanz und Respekt entgegenbringen
 
-- – anhand des instrumentalen und vokalen Repertoires zusammenfassende Wiederholung der allgemeinen Musiklehre
+- – unbekannter und ungewohnter Musik offen begegnen
 
-- – Notation als Schlüssel zum Musikverständnis, Kennenlernen historischer und aktueller Notationsformen, notieren und realisieren von Musik in bzw. nach verschiedenen Notationsformen
+- – gemeinsam Regeln entwickeln und sich an Vereinbarungen halten
 
-- – Grundlagen des vierstimmigen Satzes ausgehend sowohl von der Bass- als auch von der Melodiestimme
+- – Arbeitsprozesse in der Gruppe miteinander planen und durchführen
 
-- – Grundtechniken der motivisch – thematischen Arbeit
+- – sich je nach Anforderung in unterschiedlichen Gruppen einordnen oder eine Führungsrolle übernehmen und verantwortungsvoll gestalten
 
-- – zweistimmige polyphone Satztechniken
+- – mit Konflikten in der Gruppe konstruktiv umgehen
 
-- – Tonsysteme
+- – konstruktive Kritik äußern und mit Kritik konstruktiv umgehen
 
-- – Stimmphysiologie
+- – sich in unterschiedlichen Situationen einfühlend und verantwortungsvoll verhalten
 
-- – akustische Grundlagen, Instrumentenkunde
+- b) Personale Kompetenzen:
 
-- – Klang und Funktion von Instrumenten und Ensembles in verschiedenen Epochen und Kulturkreisen
+- – eigene Stärken/Erfolge einschätzen und daraus Selbstvertrauen schöpfen
 
-- – Systematik der vokalen und instrumentalen Formen und Gattungen aller Stilepochen unter Berücksichtigung der praktischen vokalen und instrumentalen Kenntnisse; ausgewählte Literatur im entsprechenden musikhistorischen und biographischen Kontext
+- – Misserfolge analysieren, eigene Schwächen erkennen und an deren Verbesserung arbeiten
 
-### 7. und 8. Klasse:
+- – Eigeninitiative entwickeln
 
-- – Erweiterung homophoner und polyphoner Satztechniken
+- – sich ausdauernd und konzentriert mit Musik beschäftigen
 
-- – Anregung zu eigenen Arrangements und Kompositionsversuchen auch unter Einbeziehung musikspezifischer Software
+- – selbstständig und eigenverantwortlich üben
 
-- – Entwicklungslinien der abendländischen Musikgeschichte in Verbindung mit Werkkunde
+- – sich selbstbewusst und in angemessener Form präsentieren
 
-- – Erkennen und Vergleichen zeitbedingter musikalischer Gestaltungsprinzipien sowie typischer stilistischer Merkmale verschiedener Epochen und Kulturen
+- – die eigene künstlerische Leistung ein- und wertschätzen
 
-### Musikrezeption:
+- – künstlerische Verantwortung übernehmen und Projekte mittragen
 
-Interpretation, Werkverständnis im kulturhistorischen Kontext, kritische Auseinandersetzung mit den vielfältigen Erscheinungsformen von Musik, Erwerb eines vielfältigen Hörrepertoires, Begegnung mit außerschulischen Kulturtragenden, Musikvermittlerinnen – und vermittlern sowie Künstlerinnen und Künstlern
+- – Musik als emotionales Ausdrucksmittel erleben und sich dazu äußern
 
-### 5. und 6. Klasse:
+- – Musik als positiven Beitrag zur Lebensgestaltung erkennen
 
-- – Erfassen motivisch-thematischer Strukturen in kleineren musikalischen Einheiten und in größeren Zusammenhängen
+- c) Kommunikative Kompetenzen:
 
-- – Hören und Erkennen grundlegender musikalischer Formstrukturen und ihrer Entwicklung auch mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
+- – Musik als nonverbales Verständigungsmittel erkennen und einsetzen
 
-- – Erwerb eines grundlegenden Hörrepertoires aus allen Epochen und Musikrichtungen
+- – gemeinsames Musizieren als kommunikativen Prozess erkennen
 
-- – kritische Auseinandersetzung mit Musikangebot und Musikkonsum
+- – Körpersprache wahrnehmen und bewusst einsetzen
 
-### 7. und 8. Klasse:
+- – Stimme und Instrument differenziert einsetzen
 
-- – Hören und Erfassen komplexer motivisch-thematischer Strukturen sowie musikalischer Formen mit Hilfe von Klavierauszügen, Partituren und interaktiven Medien
+- – sich deutlich und inhaltlich verständlich äußern
 
-- – Verstehen von Informations- und Aussagegehalt von Musik und ihren Wirkungen auf die Hörerin bzw. den Hörer
+- – eigene Ideen entwickeln und auf Ideen anderer eingehen
 
-- – Unterscheiden von Möglichkeiten der Beeinflussung menschlichen Befindens durch Musik
+- d) Methodenkompetenzen:
 
-- – Erkennen der Zusammenhänge zwischen Komposition und soziokulturellem, politischem, religiösem und philosophischem Umfeld
+- – Lern-, Arbeits- und Übetechniken anwenden
 
-- – Vergleichen von Interpretationen
+- – Informationen einholen, bewerten und in unterschiedliche Arbeitsprozesse einbringen
 
-- – Bewusstmachen und Interpretieren musikhistorischer Entwicklungen aus der Sicht der Gegenwart
+- – aktuelle Technologien und Medien nutzen
 
-- – Entwickeln eines ästhetischen Bewusstseins in der Vernetzung von musikpraktischen und kognitiven Inhalten
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### CHOR
+Die Kompetenzen sind mit dem thematischen Schwerpunkt des jeweiligen Semesters/der jeweiligen Schulstufe zu verbinden. In unterschiedlichen Semestern gleichlautende Kompetenzen sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine Progression innerhalb dieser Kompetenzen.
 
-### Bildungs- und Lehraufgabe:
+### 5. Klasse (1. und 2. Semester)
 
-Ziele des Unterrichts sind die Erschließung der eigenen Stimme und deren Gebrauch als Mittel gemeinsamer, musikalischer Äußerung; das Kennenlernen von Chorliteratur als Weg zum besseren Musikverständnis und die Förderung von musikalischen Gemeinschaftserlebnissen. Dabei sollen den Schülerinnen und Schülern vielfältige Möglichkeiten praktischen Musizierens im Chor- und Ensemblemusizieren eröffnet werden, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen.
+Thematischer Bezugsrahmen
 
-Im Besonderen sind zu fördern:
+Das Populäre in der Musik im Wandel der Zeit, Funktion von Musik
 
-- – richtige Atmung in Verbindung mit Körpergefühl und Körperbewusstsein
+Musikpraxis aus dem Bereich „Das Populäre in der Musik im Wandel der Zeit, Funktion von Musik“
 
-- – ökonomischer Gebrauch der Stimme
+- a) Vokales und instrumentales Gestalten:
 
-- – reine Intonation
+- – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
 
-- – klangvolles Singen und Sprechen
+- – ein einfaches Repertoire einstimmig und mehrstimmig ohne und mit Instrumentalbegleitung melodisch und rhythmisch richtig sowie textsicher singen
 
-- – die stimmliche Entwicklung (Registerausgleich, Tonumfang)
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
 
-- – stimmliche und sprachliche Ausdrucksfähigkeit
+- – mit Stimme und/oder Instrument auf elementarer Ebene improvisieren
 
-- – Entwicklung der inneren Tonvorstellung
+- b) Hören, erfassen, lesen und notieren:
 
-- – die Wahrnehmungsfähigkeit zum Erfassen formaler Verläufe, harmonischer Bezüge und stilistischer Merkmale
+- – einfache melodische und harmonische Strukturen erkennen und anwenden
 
-### Didaktische Grundsätze:
+- – einfache melodische und rhythmische Motive erfinden und bearbeiten
 
-Bei der Auswahl der Chorliteratur ist aus Gründen der Motivation auf Stilvielfalt zu achten und der Interessensbereich der Schülerinnen und Schüler mit einzubeziehen. Dabei ist besonderes Augenmerk auf den verantwortungsvollen Umgang mit der Kinder- und Jugendstimme zu legen. Unter diesem Gesichtspunkt ist auch die Schonung während der Mutationsphase bzw. bei Erkältung oder während der Regeltage zu verstehen.
+- – Musik durch Bewegung erfassen und Bewegungsabläufe zur Musik gestalten
 
-Textverständnis ist als Grundlage für die musikalische Interpretation zu sehen. Chorsätze sind nach den jeweiligen schulischen Gegebenheiten auszuwählen und einzurichten. Besonders interessierten und begabten Schülerinnen und Schülern sind solistische Aufgaben nach ihren jeweiligen technischen Fähigkeiten zu ermöglichen.
+- – traditionelle Notenschrift lesen und anwenden
 
-Vielfältige Auftritte des Chores zB bei Gottesdiensten, Festen, Feiern und Wettbewerben sind vorzusehen sowie gegebenenfalls die Einbindung des Chores in musikdramatische Produktionen.
+Musikrezeption aus dem Bereich „Das Populäre in der Musik im Wandel der Zeit, Funktion von Musik“
 
-Alle Möglichkeiten der Zusammenarbeit mit Lehrerinnen und Lehrern anderer Unterrichtsgegenstände sind zu nützen.
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
 
-### Lehrstoff:
+- – Stimmtypen erkennen und beschreiben
 
-### 1. bis 4. Klasse:
+- – Instrumente erkennen und beschreiben
 
-- – spielerische Übungen zu Zwerchfellatmung und Atemreflex, zu weichem Einsatz und Registerausgleich, auch in Verbindung mit Körperlockerungs- und Körperhaltungsübungen
+- – Werke aus einem ausgewählten Hörrepertoire erkennen
 
-- – Vokalbildungs- und Artikulationsübungen
+- – die Funktionen von Musik erfassen und erklären
 
-- – Vokalausgleichsübungen
+- – einfache musikalische Strukturen erkennen und beschreiben
 
-- – textierte Übungen
+Exemplarische Inhalte
 
-- – Resonanzübungen
+- – Merkmale populärer Musik anhand ausgewählter Beispiele aus verschiedenen Epochen und Stilen
 
-- – geistliche und weltliche Chor- und Ensembleliteratur aus allen Epochen und Stilrichtungen auch unter Einbeziehung von Instrumenten
+- – Stars und Virtuosen
 
-- – Gestaltungsaufgaben im Zusammenhang mit Texten, Bewegung und Instrumentalspiel
+- – Gebrauchsmusik
 
-### ORCHESTER
+- – Filmmusik
 
-### Bildungs- und Lehraufgabe:
+- – Bausteine der Musik
 
-Unter Berücksichtigung des Lehrplans aus Musikerziehung soll das Musizieren im Ensemble zu einem fundierten Musikverständnis führen und darüber hinaus Freude am gemeinsamen Tun vermitteln. Ziel ist die Entwicklung differenzierten Hörens in Bezug auf das eigene Spiel und den Zusammenklang des Ensembles.
+- – Musik und Technik
 
-Vielfältige Musiziermöglichkeiten sollen das Auftreten der Schülerinnen und Schüler schulen und so zu ihrer Persönlichkeitsbildung beitragen.
+- – Songwriting
 
-### Didaktische Grundsätze:
+- – Urheberrecht
 
-Bei der Auswahl der Literatur ist auf Stilvielfalt unter Einbeziehung der Interessensbereiche und der Berücksichtigung des Entwicklungsstandes der Schülerinnen und Schüler zu achten. Dabei ist die ständige Verbindung zu den Lehrplaninhalten aus Musikerziehung und gegebenenfalls Chor herzustellen.
+### 6. Klasse
 
-Besonders begabten Schülerinnen und Schülern sind im Rahmen des Orchesters auch solistische Auftritte zu ermöglichen.
+### 3. Semester – Kompetenzmodul 3
 
-Präsentationen sowohl in als auch außerhalb der Schule sind regelmäßig vorzusehen. Dabei soll auch die Kooperation mit örtlichen oder regionalen Kulturinstitutionen oder Partnerschulen bereichernd wirken und das Repertoire erweitern helfen.
+Thematischer Bezugsrahmen
 
-### Lehrstoff:
+Unterschiedliche Erscheinungsformen von Vokalmusik
 
-### 1. bis 4. Klasse:
+Musikpraxis aus dem Bereich „Unterschiedliche Erscheinungsformen von Vokalmusik“
 
-- – dem technischen Können angepasste Ensembleliteratur aus verschiedenen Epochen und möglichst vielen Stilrichtungen unter Berücksichtigung der zeitgenössischen Musik
+- a) Vokales und instrumentales Gestalten
 
-- – Erwerb musikkundlichen Wissens anhand des Repertoires
+- – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
 
-- – Tonbildung, Atmung, Haltung, Phrasierung, Artikulation, Dynamik und Agogik
+- – ein anspruchsvolleres Repertoire melodisch und rhythmisch richtig sowie textsicher singen
 
-- – Entwicklung von Stilbewusstsein und Klangempfindung
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
 
-- – Schulung der musikalischen Vorstellungskraft
+- – mit Stimme und/oder Instrument mit erweiterten musikalischen Mitteln improvisieren
 
-- – Üben von Auftrittssituationen
+- b) Hören, erfassen, lesen und notieren
+
+- – melodische und harmonische Strukturen erkennen und anwenden
+
+- – melodische und rhythmische Motive erfinden und bearbeiten
+
+- – Musik durch Bewegung erfassen und Bewegungsabläufe zur Musik gestalten
+
+- – verschiedene Notationsformen lesen und anwenden
+
+Musikrezeption aus dem Bereich „Unterschiedliche Erscheinungsformen von Vokalmusik“
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen
+
+- – musikalische Strukturen erkennen und beschreiben
+
+Exemplarische Inhalte
+
+- – Formen des Musiktheaters
+
+- – weltliche und geistliche Vokalformen
+
+- – Textvertonungen
+
+- – Wort-Ton-Verhältnis
+
+- – polyphone Gestaltungsprinzipien
+
+- – formale Zusammenhänge
+
+### 4. Semester – Kompetenzmodul 4
+
+Thematischer Bezugsrahmen
+
+Unterschiedliche Erscheinungsformen von Instrumentalmusik
+
+Musikpraxis aus dem Bereich „Unterschiedliche Erscheinungsformen von Instrumentalmusik“
+
+- a) Vokales und instrumentales Gestalten
+
+- – die Sing- und Sprechstimme unter Anwendung stimmtechnischer Grundlagen bewusst und gestalterisch einsetzen
+
+- – ein anspruchsvolleres Repertoire melodisch und rhythmisch richtig sowie textsicher singen
+
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+
+- – mit Stimme und/oder Instrument mit erweiterten musikalischen Mitteln improvisieren
+
+- b) Hören, erfassen, lesen und notieren
+
+- – melodische und harmonische Strukturen erkennen und anwenden
+
+- – melodische und rhythmische Motive erfinden und bearbeiten
+
+- – Musik durch Bewegung erfassen und Bewegungsabläufe zur Musik gestalten
+
+- – verschiedene Notationsformen lesen und anwenden
+
+Musikrezeption aus dem Bereich „Unterschiedliche Erscheinungsformen von Instrumentalmusik“
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+
+- – Ensembles unterscheiden, beschreiben und an ihrem Klang erkennen
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen
+
+- – musikalische Strukturen erkennen und beschreiben
+
+Exemplarische Inhalte
+
+- – Kompositionstechniken
+
+- – Klangkörper im Wandel der Zeit
+
+- – formale Zusammenhänge
+
+- – Instrumentation und Arrangement
+
+- – zyklische Formen
+
+- – Instrumentalgattungen
+
+- – polyphone Gestaltungsprinzipien
+
+### 7. Klasse
+
+### 5. Semester –Kompetenzmodul 5
+
+Thematischer Bezugsrahmen
+
+Regionale, nationale und internationale Ausprägungen der Musik
+
+Musikpraxis aus dem Bereich „Regionale, nationale und internationale Ausprägungen der Musik“
+
+- a) Vokales und instrumentales Gestalten
+
+- – ein anspruchsvolleres Repertoire melodisch und rhythmisch richtig sowie textsicher singen
+
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+
+- – mit Stimme und/oder Instrument improvisieren
+
+- – Klassenensembles leiten
+
+- b) Hören, erfassen, lesen und notieren
+
+- – melodische und harmonische Strukturen erkennen und anwenden
+
+- – gängige Musiksoftware einsetzen
+
+Musikrezeption aus dem Bereich „Regionale, nationale und internationale Ausprägungen der Musik“
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen und biografischen Kontext stellen
+
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+
+- – sich über die Rolle von Musik als Wirtschaftsfaktor äußern
+
+Exemplarische Inhalte
+
+- – Interpretinnen und Interpreten
+
+- – Volksmusik
+
+- – Spezifische regionale/nationale Ausprägungen von Musik in unterschiedlichen Erscheinungsformen
+
+- – außereuropäische Musikkulturen
+
+- – World-Music
+
+- – Festivals
+
+- – Entwicklung des Jazz
+
+- – formale und harmonische Strukturen des Jazz
+
+- – Musik und Business
+
+- – Musiksoftware
+
+### 6. Semester – Kompetenzmodul 6
+
+Thematischer Bezugsrahmen
+
+Wirkung und Effekt
+
+Musikpraxis aus dem Bereich „Wirkung und Effekt“
+
+- a) Vokales und instrumentales Gestalten:
+
+- – ein Repertoire mit gesteigerten Anforderungen melodisch und rhythmisch richtig sowie textsicher singen
+
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+
+- – mit Stimme und/oder Instrument improvisieren
+
+- – Klassenensembles leiten
+
+- b) Hören, erfassen, lesen und notieren:
+
+- – melodische und harmonische Strukturen erkennen und anwenden
+
+- – gängige Musiksoftware einsetzen
+
+Musikrezeption aus dem Bereich „Wirkung und Effekt“
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen und biografischen Kontext stellen
+
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+
+- – Wirkung von Musik erfassen und erklären
+
+Exemplarische Inhalte
+
+- – absolute Musik
+
+- – Programmmusik
+
+- – Musikpsychologie
+
+- – Medien und Publikum
+
+- – Musiksoftware
+
+- – synästhetische Phänomene
+
+- – Wirkung von Akkordverbindungen
+
+- – Spannung und Lösung
+
+- – Affektenlehre
+
+### 8. Klasse – Kompetenzmodul 7
+
+### 7. Semester
+
+Thematischer Bezugsrahmen
+
+Musik und Gesellschaft
+
+Musikpraxis aus dem Bereich „Musik und Gesellschaft“
+
+- a) Vokales und instrumentales Gestalten:
+
+- – ein stilistisch vielfältiges Repertoire melodisch und rhythmisch richtig sowie textsicher und stilgerecht singen
+
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+
+- – Klassenensembles leiten
+
+- b) Hören, erfassen, lesen und notieren:
+
+- – komplexe melodische und harmonische Strukturen erkennen und anwenden
+
+- – Unterschiede zwischen Interpretationen erkennen und verbalisieren
+
+Musikrezeption aus dem Bereich „Musik und Gesellschaft“
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen, kulturellen und biografischen Kontext stellen
+
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+
+- – stilistische Merkmale erkennen, beschreiben und zuordnen
+
+- – sich über das vielfältige Musikangebot sowie über Ausbildungsmöglichkeiten und Berufsfelder informieren, sich kritisch damit auseinandersetzen und diese Informationen für sich nutzen
+
+Exemplarische Inhalte
+
+- – Musik und andere Kunstformen
+
+- – Musik und Politik
+
+- – Musik und Religion
+
+- – Musik in ihrer Zeit
+
+- – musikbezogene Berufe
+
+- – Original und Bearbeitung
+
+- – Interpretationen
+
+### 8. Semester
+
+Thematischer Bezugsrahmen
+
+Erweiterung, Vertiefung, persönliche Schwerpunkte
+
+Musikpraxis aus dem Bereich „Erweiterung, Vertiefung, persönliche Schwerpunkte“
+
+- a) Vokales und instrumentales Gestalten:
+
+- – ein stilistisch vielfältiges Repertoire melodisch und rhythmisch richtig sowie textsicher und stilgerecht singen
+
+- – Melodieverlauf, Rhythmus und Dynamik erfassen und umsetzen
+
+- b) Hören, erfassen, lesen und notieren:
+
+- – komplexe melodische und harmonische Strukturen erkennen und anwenden
+
+Musikrezeption aus dem Bereich „Erweiterung, Vertiefung, persönliche Schwerpunkte“
+
+Hören, erfassen, beschreiben, analysieren, Kontexte herstellen:
+
+- – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen, kulturellen und biografischen Kontext stellen
+
+- – musikalische Strukturen analysieren und in Fachsprache beschreiben
+
+- – stilistische Merkmale erkennen, beschreiben und zuordnen
+
+Exemplarische Inhalte
+
+- – Musikalische Eigenproduktion
+
+- – Persönliche Schwerpunktsetzungen aus den Inhalten der Oberstufe
+
+- – Themenzentrierte Querschnitte
 
 ### BILDNERISCHE ERZIEHUNG
 
@@ -726,141 +1010,481 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 
 ## Oberstufe
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 8. Klasse):
 
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
+Im Hinblick auf die Gestaltungsfähigkeit der Schülerinnen und Schüler, die sich aufgrund der Eignungsprüfung für das Gymnasium/Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung qualifiziert haben, und auf Basis der höheren Wochenstundenanzahl ist eine entsprechend stärkere Intensität in der Auseinandersetzung mit den Inhalten des Lehrstoffs und eine höhere Leistungsanforderung das Ziel.
 
-Im Hinblick auf die besonderen Begabungen der Schülerinnen und Schüler, die sich aufgrund der Eignungsprüfung für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung qualifiziert haben, und auf Basis der höheren Wochenstundenanzahl ist eine entsprechend stärkere Intensität in der Auseinandersetzung mit den Inhalten des Lehrstoffs und eine höhere Leistungsanforderung das Ziel.
+Der Unterrichtsgegenstand Bildnerische Erziehung erschließt Zugänge zu allen ästhetisch begründeten Phänomenen unserer visuellen und haptischen Lebenswelt.
 
-Der Unterricht in Bildnerischer Erziehung soll
+Die Inhalte beziehen sich auf die Sachbereiche bildende und angewandte Kunst, visuelle Medien und Umweltgestaltung (Grafik, Malerei, Plastik, Architektur, Design, Fotografie, Film und Video, digitale Medien, Computerkunst, Informationsdesign) sowie alltagsästhetische Objekte und Phänomene.
 
-- – über die intensive, aufbauend strukturierte Aneignung technischer Fertigkeiten eine dem Zeitausmaß und der individuellen Leistungsfähigkeit entsprechende Sicherheit in der bildnerischen Praxis
+Die für die Unterstufe formulierte Bildungsaufgabe dient als Grundlage für die Arbeit an der Oberstufe. Darüber hinaus soll der Unterricht in Bildnerischer Erziehung
 
-- – eine gesteigerte und differenzierte Fähigkeit zum Erfassen und Umsetzen von Gestaltqualitäten ästhetischer Produkte
+- – die an der Unterstufe erworbenen Sach- und Methodenkenntnisse, Fertigkeiten, Einsichten und Haltungen sowie die sinnliche Erlebnisfähigkeit, die schöpferischen Kräfte und das Ausdrucksvermögen erweitern, differenzieren und vertiefen
 
-- – die Auseinandersetzung mit der Qualität der eigenen Arbeit ua. auch in Form öffentlichkeitsorientierter Präsentationen
+- – die Fähigkeit und das Interesse fördern, sowohl über Werke der bildenden und angewandten Kunst, der visuellen Medien und der Umweltgestaltung als auch über die eigene bildnerische Arbeit zu reflektieren und zu kommunizieren
 
-- – persönliche bildnerische Schwerpunkte
+- – in der vertiefenden und reflektierenden Auseinandersetzung mit Werken der bildenden Kunst und in der produktiven, gestalterischen Tätigkeit Wahrnehmungsbezogenes mit Begrifflich-Logischem verbinden und anschauliches Denken entwickeln
 
-- – die Fähigkeit zur selbstständigen Durchführung komplexer, zeitintensiver Projekte
+- – vielfältige Methoden und Strategien für Problemlösungen erschließen und dazu befähigen, innovativ zu denken und zu handeln
 
-- – eine lebendige Beziehung zu allen Bereichen der bildenden und angewandten Kunst sowie die interdisziplinäre Vernetzung mit anderen Kunstarten wie Literatur, darstellender Kunst und Musik
+- – durch die strukturierte Beschäftigung mit der eigenen Persönlichkeit einen wesentlichen Beitrag zur Identitätsfindung leisten und durch die Entwicklung und Pflege der individuellen schöpferischen Ressourcen – in Form eines kontinuierlichen, lebensbegleitenden Prozesses – kreative und emotionale Intelligenz ausbilden
 
-- – die Auseinandersetzung mit kunstwissenschaftlichen Aussagen und Theorien
+- – das kritische Bewusstsein in Bezug auf Klischees und Rollenbilder schärfen
 
-- – eigenverantwortliches und selbstständiges Nutzen von Medien und Einrichtungen der Kunstvermittlung
+- – in verschiedenen Lebensbereichen den Gestaltungswillen und die Freude an bewusster Gestaltung fördern sowie das geistige und emotionale Potential von Kunst erschließen
 
-- – die schöpferischen Kräfte und Verständnis für künstlerische Leistungen
+- – über die strukturierte Dokumentation der eigenen Arbeit einen vertieften Bezug zur persönlichen Leistung ermöglichen und die Bereitschaft zur Reflexion entwickeln
 
-- – Freude an der eigenen Arbeit und Leistung
+- – in der Nutzung des fachtypisch interdisziplinären Potentials allgemeine Transferleistungen ermöglichen, wissenschaftliches Denken und Arbeiten vorbereiten und damit einen wesentlichen Beitrag für die Studierfähigkeit sowie zur Berufsvorbereitung leisten
 
-entwickeln und fördern sowie einen wesentlichen Beitrag
+- – Kunst als Nahtstelle von unterschiedlichen Lebens- und Erfahrungswelten, wie die der Wahrnehmung, der Phantasie, der Kultur, Religion sowie die der Politik, der Wirtschaft und der Technik erschließen und Grundlagen für Werthaltungen und Wertschätzung schaffen
 
-- – zur Profilierung der persönlichen Ausdrucksfähigkeit
+- – differenzierte Kenntnisse und Fertigkeiten in Kommunikationsfähigkeit und Medienkompetenz entwickeln
 
-- – zur Identitätsfindung und Persönlichkeitsentwicklung
+- – das jeweilige kulturelle Umfeld in größere gesellschaftliche Zusammenhänge stellen und dazu befähigen, am zeitgenössischen Kulturgeschehen bewusst teilzunehmen
 
-- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
+Der Unterricht in Bildnerischer Erziehung am Gymnasium/Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung soll darüber hinaus:
 
-- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
+- – über die intensive, aufbauend strukturierte Aneignung technischer Fertigkeiten eine dem Zeitausmaß und der individuellen Leistungsfähigkeit entsprechende Sicherheit in der bildnerischen Praxis entwickeln
 
-- – zu sachkompetenter Mitwirkung bei der Gestaltung der Lebensumwelt
+- – die Fähigkeit zum Erfassen und Umsetzen von Gestaltqualitäten ästhetischer Produkte steigern und differenzieren
 
-- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
+- – die Qualität der eigenen Arbeit in Form öffentlichkeitsorientierter Präsentationen sichtbar machen
 
-- – zur Entwicklung von Grundlagen im Vorfeld professioneller bildnerisch-gestaltender Tätigkeit in facheinschlägigen Studien und Berufen
+- – individuelle bildnerische Schwerpunkte setzen und vertiefen
 
-leisten.
+- – die selbstständige Durchführung komplexer, zeitintensiver Projekte ermöglichen
 
-### Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:
+- – eine lebendige Beziehung zu allen Bereichen der bildenden und angewandten Kunst sowie die interdisziplinäre Vernetzung mit anderen Kunstsparten wie Literatur, darstellender Kunst und Musik herstellen
 
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A).
+- – zur vertieften Auseinandersetzung mit kunstwissenschaftlichen Aussagen und Theorien führen
 
-### Didaktische Grundsätze:
+- – die eigenverantwortliche und selbstständige Nutzung von Einrichtungen und Medien der Kunstvermittlung ermöglichen
 
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer
+- – die persönliche Ausdrucksfähigkeit durch Identitätsfindung und Persönlichkeitsentwicklung steigern
 
-Berücksichtigung der musischen Ausbildung:
+- – zu sachkompetenter Mitwirkung bei der Gestaltung der Lebensumwelt beitragen
 
-Neben dem Erreichen der elementaren fachspezifischen Lernziele sind die individuellen Begabungen der einzelnen Schülerinnen und Schüler gezielt zu entwickeln und intensiv zu fördern. Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen.
+- – auf fachspezifische Studien vorbereiten
 
-Die Vielfalt der bildnerischen Problemstellungen ist nach Art, Umfang und curricularer Bedeutung ihrer Inhalte zu strukturieren und dem individuellen Leistungsvermögen der Schülerinnen und Schüler anzupassen.
+- – Grundlagen im Vorfeld professioneller bildnerisch-gestaltender Tätigkeit in facheinschlägigen Berufen entwickeln
 
-Themen und Inhalte “aktueller Anlässe” sind verstärkt zur Erreichung bildnerischer Lernziele zu nutzen.
+### Beitrag zu den Aufgabenbereichen der Schule
 
-Interdisziplinäre Erfahrungen und Kenntnisse sind über fächerübergreifendes Arbeiten in der Schule und Einbeziehen von außerschulischen Expertinnen und Experten zugänglich zu machen. Einblicke in Strukturen fachverwandter Einrichtungen und Berufe sind zu ermöglichen.
+Die bereits im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
-Die Auseinandersetzung mit Originalwerken ist ein unverzichtbarer Bestandteil des Unterrichts.
+### Beiträge zu den Bildungsbereichen
 
-Die Unterrichtsarbeit ergänzende Schulveranstaltungen richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen.
+Sprache und Kommunikation
 
-Durch regelmäßiges Arbeiten mit Fachliteratur und geeigneten Medien ist die individuelle Zusammenstellung von geeignetem Bildmaterial und das Sammeln und Verfassen von Fachtexten durch die Schülerinnen und Schüler zu fördern.
+Analysieren und Beurteilen der ästhetischen Strukturen von Schrift- und Bildsprache; Erweitern des Fachvokabulars; Entwickeln und Anwenden rhetorischer und textgestaltender Fähigkeiten im Rahmen fachspezifischer Aufgaben im Vorfeld wissenschaftlichen Arbeitens
 
-Hausübungen sind im erforderlichen Ausmaß zu geben und dienen der Verfestigung von praktischen und theoretischen Fähigkeiten und Kenntnissen, aber auch der Vorbereitung bzw. Durchführung von Teilen größerer Projektarbeiten.
+Mensch und Gesellschaft
 
-In der 7. und 8. Klasse sind Schularbeiten (7. Klasse zwei zweistündige je Semester, 8. Klasse eine zweistündige und eine dreistündige Schularbeit im 1. Semester sowie eine vierstündige im 2. Semester) durchzuführen. Bei jeder Schularbeit ist ein Bezug zur praktischen Tätigkeit der Schülerinnen und Schüler herzustellen.
+Erkennen von Funktion und Bedeutung der Kunst und der visuellen Medien im gesellschaftspolitischen Kontext; Wechselbeziehungen zwischen ästhetischen Erscheinungsformen und gesellschaftlichen Entwicklungen innerhalb und außerhalb Europas kennen; Aufspüren gesellschaftlicher Normen und Klischees in visuellen Darstellungen; Auseinandersetzen mit der Thematisierung geschlechtsspezifischer Rollenbilder in Alltag, Kunst und Medien; Entwickeln von Verantwortungsbewusstsein bei der Mitgestaltung der Umwelt
 
-### Lehrstoff:
+Natur und Technik
 
-Wie im Pflichtgegenstand Bildnerische Erziehung (Anlage A). Spezielle Zusätze für das Gymnasium unter besonderer Berücksichtigung der musischen Ausbildung:
+Erforschen der sichtbaren Umwelt durch gestaltendes Abbilden; Erkennen des Einflusses von Technik und Technologien auf die Entstehung und Entwicklung ästhetischer Phänomene; Erkennen von Wechselbeziehungen zwischen künstlerischen Gestaltungsstrukturen und mathematisch-naturwissenschaftlichen Gesetzmäßigkeiten; Entwickeln von Kompetenzen im Umgang mit apparativen Medien im Dienste von Kommunikation, Produktion, Dokumentation und Präsentation
 
-### Bildnerisches Gestalten
+Kreativität und Gestaltung
 
-### 5. bis 8. Klasse:
+Transferieren von kreativer Kompetenz aus dem Lernfeld Kunst in alle Bildungsbereiche; Bildnerisches Denken und Gestalten als verfügbare Methode zu kreativem Handeln gebrauchen können; Entwickeln von Problemlösungsstrategien, experimentellen Vorgangsweisen, paradoxen Zugängen, divergierendem Denken, Versuch-Irrtum-Lernen, Modellkonstruktionen; konstruktives und kreatives Umgehen mit „Fehlern“; Entwickeln von praktischen Fertigkeiten und Fähigkeiten im Umgang mit Geräten, Werkzeugen und Materialien
 
-Die Schülerinnen und Schüler sollen
+Gesundheit und Bewegung
 
-- – Gestaltungsaufgaben in angewandten Zusammenhängen aus allen bildnerischen Bereichen, die eine zielorientierte Auseinandersetzung mit den bildnerischen Mitteln ermöglichen und Arbeitsfelder in den Bereichen Grafik, Malerei, Plastik, Architektur, Design, gestaltete Umwelt, Fotografie, Film, Typografie, Layout, digitale Medien erschließen, bearbeiten
+Ausbilden der sinnlichen Fähigkeiten zur qualitätsvollen Kommunikation mit der Umwelt; Entwickeln der emotionalen Bildung durch bewussten Umgang mit Gefühlen und persönlichen Stärken und Schwächen; Auseinandersetzen mit unterschiedlichen Ausdrucksformen des menschlichen Körpers in Kunst und Kultur; Erkennen ergonomischer Aspekte in Architektur und Design; Steigern der Lebensqualität durch schöpferische Tätigkeit und durch Kunstverständnis
 
-- – zur Entfaltung der schöpferischen Kräfte und zur Entwicklung der persönlichen Bildsprache freies Arbeiten praktizieren
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
-- – thematisch gebundene Gestaltungsaufgaben, die eine bildnerische Umsetzung vorgegebener Inhalte zum Ziel haben (zB literarische Inhalte, Tagesthemen, Werbebotschaften, Signet) sowie zweckgebundene Gestaltungsaufgaben mit technischen Vorgaben (zB Denkmal, Werbespot, Architekturmodelle, Produktdesign) bearbeiten
+- – Die für die Unterstufe formulierten Grundsätze behalten auch für die Oberstufe ihre Gültigkeit. Der Unterricht muss auf den in der Unterstufe erworbenen Fähigkeiten und Kenntnissen aufbauen
 
-- – Arbeitsaufträge und individuelle Studien, die Material- und Gestaltungserfahrungen aufbauen und zu einer Perfektionierung im Einsatz der bildnerischen Mittel führen, realisieren
+- – Durch eine Vielfalt an Inhalten, Methoden, Materialien und Techniken ist den unterschiedlichen Fähigkeiten und Interessen der Schülerinnen und Schüler Rechnung zu tragen
 
-- – gezieltes Naturstudium, das die intensive Auseinandersetzung mit bildnerischen Teilaspekten ermöglicht (zB auch Anatomiestudien unter besonderen Voraussetzungen) und gegebenenfalls im Zusammenhang mit einer größeren Arbeit steht (zB Themenzyklen), durchführen
+- – Die Unterrichtsgestaltung hat zwischen Strukturierung und Offenheit einen Rahmen für komplexe Lernsituationen zu schaffen und vielfältige Lernchancen zu ermöglichen. Dazu gehört auch das Nutzen des Bildungspotentials, das in der konstruktiven Wechselbeziehung zwischen praktischer Arbeit und Reflexion wirksam wird
 
-- – Sachzeichnungen und Werkzeichnungen im Dienste komplexer Projekte sowie Studien bzw. Skizzen zu bestimmten Gestaltungsaufgaben (Naturstudien, Personendarstellungen, Architekturstudien, Planzeichnungen, Darstellungsformen räumlicher Sachverhalte usw.) herstellen
+- – Die Möglichkeit, die bildnerische Arbeit in einen größeren Sinn- und Produktionszusammenhang zu stellen, ist im Rahmen von Projekten zu wechselnden Themenkreisen zu nutzen
 
-- – sich mit Typografie, Schriftgestaltung, Layout in angewandten Zusammenhängen auseinandersetzen
+- – Formen des fächerverbindenden Unterrichts sind in allen Schulstufen anzustreben, um über fachspezifische Zugänge Einsichten in gemeinsame Problemfelder zu gewinnen
 
-- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen und als Werkzeug der Produktion, Präsentation und Kommunikation kennen lernen
+- – Die Lerninhalte sind im Hinblick auf persönliche Interessens- und Lebensbereiche in zunehmendem Maße von den Schülerinnen und Schülern mitzubestimmen und eigenverantwortlich zu bearbeiten. Bei der Auswahl haben die Lehrerinnen und Lehrer Entscheidungshilfen anzubieten und bei der Umsetzung der Aufgabenstellung thematisch, technisch, gestalterisch und arbeitsorganisatorisch zu beraten
 
-- – die aktive Planung und Durchführung von öffentlichkeitswirksamen bildnerischen Projekten sowie die Teilnahme an Wettbewerben und Ausstellungen erproben
+- – Erscheinungsformen und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur und der visuellen Medien sind exemplarisch in thematisch-funktionellen Zusammenhängen unter Beachtung der chronologischen Zuordnung und der zeitbedingten Besonderheiten zu erschließen. Diese Methode baut ein vernetztes Wissen auf, entwickelt Verständnis und fördert Fähigkeiten, die für Transferleistungen und die Bewältigung komplexer Inhalte notwendig sind
 
-### Dokumentation und Präsentation
+- – Durch geeignete Rahmenbedingungen ist im Bereich der Reflexion das selbstorganisierte Erarbeiten von Lerninhalten durch die Schülerinnen und Schüler zunehmend zu fördern
 
-### 5. bis 8. Klasse:
+- – Sowohl die qualitative Erarbeitung der praktischen Lernziele und deren notwendige reflektorische Einbettung als auch der Anspruch auf lebensbegleitende Pflege der persönlichen kreativen Ressourcen stellen besondere Anforderungen an den Organisationsrahmen der Lernprozesse. Die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens ist eine Voraussetzung dafür
 
-Die Schülerinnen und Schüler sollen
+- – Da in der Erarbeitung der Fachinhalte der Bildnerischen Erziehung eine sinnlich-anschauliche Form der Auseinandersetzung von besonderer Bedeutung ist, sind Einsatz und Ergiebigkeit der Lehrmittel von besonderer Wichtigkeit. Bei der Wahl der Bildmedien ist auf Effizienz und optimale Qualität zu achten
 
-- – sowohl Ergebnisse ihrer praktischen Arbeit als auch theoretisch-reflektorische Auseinandersetzungen in repräsentativer und exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen adäquat dokumentieren zu lernen
+Am Gymnasium/Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung gilt weiters:
 
-- – unterschiedliche Formen der Präsentation ihrer Arbeit für sich und in der Gruppe durchführen können
+- – Neben dem Erreichen der elementaren fachspezifischen Lernziele sind die individuellen Begabungen der einzelnen Schülerinnen und Schüler gezielt zu entwickeln und intensiv zu fördern
 
-- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
+- – Komplexe Aufgaben, die die Vernetzung der gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen
+
+- – Die bildnerischen Problemstellungen sind nach Art, Umfang und Bedeutung ihrer Inhalte so zu strukturieren, dass sie dem individuellen Leistungsvermögen der Schülerinnen und Schüler gerecht werden
+
+- – Aktuelle Anlässe, Wettbewerbe und öffentliche Ausstellungen von Arbeiten der Schülerinnen und Schüler sind verstärkt zur Erreichung bildnerischer Lernziele zu nutzen
+
+- – Interdisziplinäre Erfahrungen und Kenntnisse sind über fächerverbindendes Arbeiten in der Schule und Einbeziehen von außerschulischen Expertinnen und Experten zugänglich zu machen. Einblicke in Strukturen fachverwandter Einrichtungen und Berufe sind zu ermöglichen
+
+- – Die Auseinandersetzung mit Originalwerken ist ein unverzichtbarer Bestandteil des Unterrichts
+
+- – Die Unterrichtsarbeit ergänzende Schulveranstaltungen richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen
+
+- – Durch regelmäßiges Arbeiten mit Fachliteratur und geeigneten Medien ist die individuelle Zusammenstellung von geeignetem Bildmaterial und das Sammeln und Verfassen von Fachtexten durch die Schülerinnen und Schüler zu fördern
+
+- – Hausübungen sind im erforderlichen Ausmaß zu geben und dienen der Verfestigung von praktischen und theoretischen Fähigkeiten und Kenntnissen, aber auch der Vorbereitung bzw. Durchführung von Teilen größerer Projektarbeiten
+
+- – In der 7. und 8. Klasse sind Schularbeiten (7. Klasse zwei zweistündige je Semester, 8. Klasse eine zweistündige und eine dreistündige Schularbeit im 1. Semester sowie eine vierstündige im 2. Semester) durchzuführen. Bei jeder Schularbeit ist ein Bezug zur praktischen Tätigkeit der Schülerinnen und Schüler herzustellen
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+### Kompetenzmodell
+
+Die drei für den Unterrichtsgegenstand Bildnerische Erziehung relevanten Kompetenzbereiche setzen sich zusammen aus Bildnerische Praxis, Reflexion sowie Dokumentation und Präsentation. Die Kompetenzen und Teilkompetenzen der fünften Klasse benennen die Basiskompetenzen, welche in den aufsteigenden Klassen kontinuierlich vertieft und verdichtet werden. Die angeführten exemplarischen Inhalte dienen als Beispiele zur Erarbeitung der fachlichen Teilkompetenzen.
+
+### 5. Klasse (1. und 2. Semester)
+
+### Bildnerische Praxis
+
+- – die an der Unterstufe erworbenen Sach- und Methodenkenntnisse, Fertigkeiten und das Ausdrucksvermögen erweitern, differenzieren und vertiefen
+
+- – Gestaltungsaufgaben aus unterschiedlichen bildnerischen Bereichen bearbeiten
+
+- – über Material- und Gestaltungserfahrungen zum zielgerichteten Einsatz der bildnerischen Mittel gelangen
+
+- – Sachzeichnungen, Raumdarstellungen, Studien und Skizzen zu konkreten Gestaltungsaufgaben herstellen
+
+- – das Repertoire eigener Bildvorstellungen und Darstellungsmöglichkeiten erweitern
+
+- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen
 
 ### Reflexion
 
-### 5. bis 8. Klasse:
+- – die eigenen Gestaltungsabsichten und Arbeitsergebnisse reflektieren und bewerten
 
-Die Schülerinnen und Schüler sollen
+- – mit Phänomenen der visuellen Massenmedien bewusst und verantwortungsvoll umgehen
 
-- – Kenntnisse über die Ausdrucksformen in der Kunst und Überblick über die Kunstgeschichte (zB bedeutende Künstlerinnen und Künstler und Werke, thematische und stilistische Besonderheiten, personenbezogene und zeitbedingte Schwerpunkte, chronologische Einordnung in den gesellschaftspolitischen Kontext) gewinnen
+- – Einsichten gewinnen in Strukturen der sinnlich erfahrbaren Welt als Voraussetzung für Bildverstehen, Bildgebrauch und Kommunikation
+
+- – Bewusstsein für gesellschaftliche Funktionen bildlicher Darstellungen entwickeln
+
+- – Entwicklungslinien der bildenden und angewandten Kunst kennen
 
 - – Kenntnisse über Werkstoffe und Arbeitsmittel erwerben
 
-- – Einblicke in das komplexe Zusammenwirken von geistigen, materiellen und ästhetischen Faktoren in der Kunst (zB Gestaltungsanlass, persönliche und zeitbedingte Formvorstellungen, Werkstoffe und Arbeitsverfahren, Einsatz der bildnerischen Mittel im Hinblick auf Inhalt und Form) erhalten
+- – Kunstwerke analysieren und Interpretationen anbahnen
 
-- – Funktion und Bedeutung der Kunst und der Bildmedien im gesellschaftlichen Kontext (zB hedonistische, therapeutische, kritische, kommunikative oder wirtschaftliche Funktion) erfahren
+### Dokumentation und Präsentation
 
-- – Kenntnisse über kunstwissenschaftliche Aussagen und Theorien gewinnen
+- – eigene Gestaltungsabsichten und Arbeitsergebnisse kommunizieren
 
-- – praktische Erfahrungen im Vorfeld wissenschaftlichen Arbeitens erwerben
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzungen in exemplarischer Form zusammenstellen, um persönliche Leistungen und Entwicklungen zu dokumentieren
 
-- – Interpretationsversuche von Kunstwerken anstellen
+- – unterschiedliche Präsentationsformen einsetzen, Inhalte anschaulich und sprachlich kompetent darbieten
 
-- – Einsichten in den Kunst- und Kulturbetrieb bekommen
+### Exemplarische Inhalte
+
+Grafik, Malerei, Plastik, Architektur, Design, gestaltete Umwelt, Fotografie, Film, Studien vor dem Objekt, Raumdarstellung, Bildnerische Mittel, Komposition, Gestaltungsprozesse (Skizze, Studie, Entwurf)
+
+Fachvokabular des Gestaltens und Reflektierens, Bereiche der Bildenden Kunst, Vergleichende Werkbetrachtungen, Bildgattungen, Epochenraster, Original und Reproduktion, massenmediale Bildproduktion (Fernsehen, Film, Internet)
+
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Werktagebuch, Ausstellung
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+### Bildnerische Praxis
+
+- – gestalterische Strategien zu Identitätskonstruktionen erwerben
+
+- – durch vielfältige Darstellungs- und Gestaltungsweisen die Wahrnehmungs- und Erlebnisfähigkeit im Visuellen und Haptischen erweitern
+
+- – das Vorstellungsvermögen steigern und eine persönliche, differenzierte Bildsprache entwickeln
+
+- – thematisch gebundene Gestaltungsaufgaben, die eine bildnerische Umsetzung vorgegebener Inhalte zum Ziel haben, lösen
+
+- – gezieltes Naturstudium zur Auseinandersetzung mit bildnerischen Teilaspekten durchführen, die gegebenenfalls in Zusammenhang zu einem Themenzyklus stehen
+
+- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen
+
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen
+
+### Reflexion
+
+- – Reflexivität und Diskursfähigkeit im Umgang mit Bildmedien zeigen
+
+- – die eigenen Gestaltungsabsichten und Arbeitsergebnisse reflektieren und bewerten
+
+- – exemplarisch Aufgabenfelder und Erscheinungsformen der bildenden und angewandten Kunst kennen
+
+- – zeitbedingte Besonderheiten und Entwicklungslinien der bildenden und angewandten Kunst einordnen
+
+- – Faktoren erkennen, die in ihrem Zusammenwirken bestimmend für Gestaltung sind
+
+- – Kenntnisse über Ausdrucksformen in der bildenden Kunst gewinnen
+
+- – Interpretationsversuche zu Kunstwerken anstellen
+
+### Dokumentation und Präsentation
+
+- – Präsentation und Dokumentation als Möglichkeiten der Kommunikation nutzen
+
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+
+- – unterschiedliche Formen der Präsentation verwenden
+
+- – Analyse und Interpretation ästhetischer Phänomene anschaulich und sprachlich kompetent darbieten
+
+### Exemplarische Inhalte
+
+Grafik, Malerei, Plastik, visuelle Medien und performative Techniken (inszenierte Fotografie, Tableau vivant, Videoclip, literarische Inhalte, Illustration, Tagesthemen, Werbung, Signet, Denkmal, Themenzyklen, Personendarstellungen), Wettbewerbe und Ausstellungen
+
+Fachvokabular des Gestaltens und Reflektierens, vergleichende Werkbetrachtungen, Original und Reproduktion, massenmediale Bildproduktionen (Fernsehen, Film, Internet), Manipulation, Analyse von Kunstwerken (gesellschaftlicher Hintergrund, Anlass, Auftraggeberin bzw. Auftraggeber, Material und Technik, Künstlerinnen- und Künstlerpersönlichkeit), Kunstgeschichte im Überblick
+
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign
+
+### 4. Semester – Kompetenzmodul 4
+
+### Bildnerische Praxis
+
+- – Informationen zielgruppengerecht, medien-, methoden- und themenadäquat visualisieren
+
+- – Denk- und Gestaltungsprozesse visualisieren
+
+- – Gestaltungsmittel zielgruppengerecht einsetzen und Medienauftritte planen
+
+- – zweckgebundene Gestaltungsaufgaben bearbeiten und bildnerische Mittel gezielt einsetzen
+
+- – digitale Medien im Dienste fachspezifischer Aufgaben einsetzen und als Werkzeug der Produktion, Präsentation und Kommunikation verwenden
+
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen
+
+### Reflexion
+
+- – Visuelle Botschaften dechiffrieren, differenzieren und bewerten
+
+- – bildnerische Mittel in ihrer Wirkung erkennen, als Träger von Inhalt und Aussage interpretieren und dabei die lokalen und zeitbedingten Besonderheiten berücksichtigen
+
+- – die Wirkung der bildnerischen Mittel im Hinblick auf den Realitätsgehalt medial vermittelter Botschaften erkennen und analysieren
+
+- – Ausdrucksformen in der Kunst kennen und kunsthistorische Zusammenhänge im Überblick herstellen
+
+- – Funktionen und Bedeutung von Kunst und Bildmedien in einen gesellschaftlichen Kontext setzen
+
+### Dokumentation und Präsentation
+
+- – Bilder und Medien zur Kommunikation auswählen, ordnen und verwenden
+
+- – persönliche Leistungen und Entwicklungen adäquat dokumentieren
+
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+
+- – Medien der Informations- und Kommunikationstechnologie fachadäquat und zielorientiert anwenden
+
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten können
+
+### Exemplarische Inhalte
+
+Schrift, Layout und Informationsdesign, Scribble, Werktagebuch, Mindmap, Produktdesign, literarische Inhalte, Werbebotschaften, Signet, Plakat, Flyer, Wettbewerbe, Ausstellungen
+
+Bildnerische Mittel, Grafikdesign, Typografie, Zeichen und Geste, Mode/Design, Text/Bild Relation, Filmische Codes, Corporate Design, Urheberrecht, Massenmedien, Werbung, Manipulation, hedonistische, kritische, kommunikative oder wirtschaftliche Funktion von Kunst
+
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung, Präsentationstechniken
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+### Bildnerische Praxis
+
+- – die bildnerische Gestaltungsfähigkeit durch experimentelle und künstlerische Zugangsweisen erweitern
+
+- – in der Auseinandersetzung mit der Natur und mit Objekten aus der Lebensumwelt Sachverhalte beobachten und daraus Anregungen für die eigene Gestaltung gewinnen
+
+- – künstlerische Strategien für die eigene bildnerische Praxis entwickeln
+
+- – einen selbst gewählten bildnerischen Schwerpunkt mit reflektierendem Anteil setzen
+
+- – eine persönliche Bildsprache zu komplexen Gestaltungsaufgaben entwickeln
+
+- – digitale Medien als Werkzeug der Produktion, Präsentation und Kommunikation verwenden
+
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen
+
+### Reflexion
+
+- – Kunst als Teil der Entwicklung kultureller Identität wahrnehmen und verstehen
+
+- – die gegenwärtige Kunstentwicklungen kennen lernen und mit der eigenen bildnerischen Erfahrung in Beziehung setzen
+
+- – Kenntnisse über spezielle Werkstoffe und Arbeitsmittel erwerben
+
+- – sich eigenständig mit bildender und angewandter Kunst sowie visuellen Medien auseinandersetzen
+
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent in schriftlicher und mündlicher Form darbieten können
+
+- – verschiedene Einrichtungen und Medien der Kunstvermittlung nützen und damit Einsichten in den Kunst- und Kulturbetrieb erhalten
+
+- – Beispiele für kunsttheoretische Ansätze kennen
+
+- – Methoden und praktische Erfahrungen im Vorfeld wissenschaftlichen Arbeitens erwerben
+
+### Dokumentation und Präsentation
+
+- – Bildersammlungen erweitern und strukturieren
+
+- – künstlerische Prozesse dokumentieren
+
+- – Ergebnisse der praktischen Arbeit mit der theoretisch-reflektorischen Auseinandersetzung zusammenführen
+
+### Exemplarische Inhalte
+
+Experimentelle Verfahren, künstlerische Strategien, Fotografie, Film, digitale Medien, Studien vor dem Objekt, Skizze, Grafik, Malerei, Plastik, Natur- und Architekturstudien, Ausstellungen und Wettbewerbe
+
+Bildentwicklungen in Längsschnitten, Methoden der Bildanalyse (zB vergleichende Bildbetrachtung, Strukturanalyse), Bildgespräch, Recherchemethoden, Museums- und Ausstellungsbesuche, Ateliers, Medien, Fachliteratur, künstlerische Forschung
+
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung, Präsentationstechniken, visuelles Material für vorwissenschaftliches Arbeiten aufbereiten
+
+### 6. Semester – Kompetenzmodul 6
+
+### Bildnerische Praxis
+
+- – Raum und Räumlichkeit in die Bildnerische Gestaltung einbeziehen
+
+- – Räume als Orte künstlerischer Gestaltung und Intervention nutzen
+
+- – sich mit dem eigenen Lebensraum im Bereich Architektur und Design konstruktiv gestaltend auseinandersetzen
+
+- – Abbildungs- und Darstellungsverfahren als Möglichkeiten zur Vermittlung von sachlichen Gegebenheiten nutzen
+
+- – technische, bauliche und räumliche Gegebenheiten von Architektur und Designobjekten erschließen und darstellen
+
+- – Raum- und Designaspekte durch Naturstudium, Interventionen, Modelle, Simulationen intensiv erforschen
+
+- – Interventionen im (öffentlichen) Raum erproben
+
+### Reflexion
+
+- – ästhetische Phänomene im Kontext von Raum und Räumlichkeit erforschen
+
+- – Strukturen von gebauter Umwelt, Design und künstlerischen Interventionen analysieren
+
+- – Einsichten in alltagsästhetische Phänomene insbesondere im Bereich Architektur und Design gewinnen und in einen gesellschaftlichen Kontext setzen
+
+- – Kenntnisse über die Ausdrucksformen in der Kunst und Überblick über die Kunstgeschichte mit dem Schwerpunkt Architektur und Design erwerben
+
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent in schriftlicher und mündlicher Form darbieten können
+
+- – Einblicke in das komplexe Zusammenwirken von geistigen, materiellen und ästhetischen Faktoren in Kunst, Design und Architektur erhalten
+
+- – Einsichten in Aufbau und Gestaltung von Kunst- und Kultureinrichtungen gewinnen
+
+- – Methoden vorwissenschaftlichen Forschens erweitern
+
+### Dokumentation und Präsentation
+
+- – Einzel- oder Gruppenarbeit mediengerecht organisieren, dokumentieren und vermitteln
+
+- – Architektur und Designobjekte visualisieren
+
+- – Analysen und Interpretationen anschaulich und sprachlich kompetent darbieten
+
+- – Ergebnisse der praktischen Arbeit, persönliche Leistungen und Entwicklungen adäquat dokumentieren
+
+- – öffentlichkeitswirksame bildnerische Projekte planen und durchführen sowie an Wettbewerben teilnehmen
+
+- – Raum als Präsentationsort nutzen
+
+### Exemplarische Inhalte
+
+Abbildungs- und Darstellungsverfahren, Architektur- oder Designobjekte/-modelle, Objekte, exemplarische Realisierungsprojekte: Stadtraum, Freiraum, Naturraum, öffentlicher Raum, Produktdesign, Webdesign (Homepage, Animationen, Video), Gattungen und Techniken der bildenden Kunst
+
+Raumdesign, Raumwahrnehmung, Raumnutzungskonzepte, Bildraum, Kunst im öffentlichen Raum, Methoden vorwissenschaftlicher Forschung
+
+Architektonischer Raum als Präsentationsort, weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung
+
+### 8. Klasse – Kompetenzmodul 7
+
+### 7. Semester
+
+### Bildnerische Praxis
+
+- – Gestaltungsprozesse selbst organisieren und umsetzen
+
+- – einen selbst gewählten bildnerischen Schwerpunkt mit reflektierendem Anteil setzen
+
+- – Arbeitsprozesse planen und durchführen
+
+- – Gestaltungsmittel und künstlerische Verfahren individuell auswählen und anwenden
+
+- – durch die freie bildnerische Praxis den persönlichen Ausdruck weiter entwickeln
+
+### Reflexion
+
+- – Aspekte des künstlerischen Denkens und Handelns an Beispielen traditioneller und gegenwärtiger Kunst nachvollziehen
+
+- – künstlerische Positionen reflektieren und mit der eigenen Arbeit in Verbindung bringen
+
+- – zeit- und gesellschaftsbezogene formale und inhaltliche Besonderheiten sowie innovative Faktoren künstlerischer Entwicklung erkennen
+
+- – Funktion und Bedeutung von Kunst und Bildmedien im gesellschaftlichen Kontext aufzeigen
+
+- – verschiedene Einrichtungen und Medien der Kunstvermittlung wie Museen, Sammlungen, Ausstellungen, Kunstmessen, Ateliers, Medien, Fachliteratur für die eigene Arbeit erschließen
+
+- – eigene bildnerische Arbeiten und Dokumentationen in Hinblick auf die Themenbereiche der Oberstufe sortieren und zuordnen
+
+- – Querverbindungen zwischen Gestaltung, Reflexion, Dokumentation und Präsentation bildnerischer Praxis und Theorie in schriftlicher und mündlicher Form herstellen
+
+### Dokumentation und Präsentation
+
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+
+- – persönliche Leistungen und Entwicklungen adäquat dokumentieren
+
+- – ästhetische Phänomene analysieren, strukturieren und interpretieren sowie anschaulich und sprachlich kompetent darbieten
+
+### Exemplarische Inhalte
+
+Konzeptionelle Kunst- und Gestaltungsprojekte, Gattungen und Techniken der bildenden Kunst, Design und Alltagsästhetik, Medien
+
+Methoden künstlerischer Forschung, Kunst im Zusammenhang mit Wirtschaft, Politik und Öffentlichkeit (Propaganda, Kunstpolitik, Werbung, Kunstmarkt, erweiterter Kunstbegriff)
+
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungsgestaltung, Präsentationstechniken
+
+### 8. Semester
+
+### Bildnerische Praxis
+
+- – Gestaltungsprozesse selbstorganisiert abschließen
+
+- – einen selbst gewählten bildnerischen Schwerpunkt setzen
+
+- – Mappe, Portfolio, Projektdokumentationen der praktischen Arbeiten der Oberstufe gestaltend abschließen
+
+### Reflexion
+
+- – eigene bildnerische Arbeiten und Dokumentationen in Hinblick auf die Themenbereiche der Oberstufe sortieren und zuordnen
+
+- – Querverbindungen zwischen Gestaltung, Reflexion, Dokumentation und Präsentation bildnerischer Praxis und Theorie in schriftlicher und mündlicher Form herstellen
+
+- – das erworbene Wissen über Kunst, Medien und gestaltete Umwelt strukturieren und in größere Zusammenhänge stellen
+
+### Dokumentation und Präsentation
+
+- – Ergebnisse der eigenen praktischen und theoretischen Auseinandersetzung anschaulich darstellen
+
+### Exemplarische Inhalte
+
+Gestaltung von Dokumentationen und Präsentationen
+
+Eigene bildnerische Arbeit, Bildersammlungen, Themenbereiche
+
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Mappe, Werktagebuch, Präsentationstechniken
 
 ### TECHNISCHES WERKEN
 
@@ -870,7 +1494,7 @@ Wie Anlage A für das Realgymnasium.
 
 ## Oberstufe
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 6. Klasse):
 
 Wie im Pflichtgegenstand Technisches Werken der Unterstufe (Anlage A). Darüber hinaus gilt für den Unterricht in der Oberstufe:
 
@@ -878,151 +1502,303 @@ Der Unterricht soll technisches Grundwissen und Technikverständnis sowie manuel
 
 Die praktische und theoretische Auseinandersetzung mit technischen Produkten und Bildungsinhalten soll:
 
-- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme
+- – Einsichten in funktionale und formale Strukturen und Aspekte technischer Produkte und Systeme eröffnen
 
-- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen
+- – Erfahrungen im Umgang mit Werkzeug, Maschinen, Werkstoffen und Technologien und in der Umsetzung von technischen Verfahren, Methoden und Arbeitsorganisationen ermöglichen
 
-- – Sach- und Methodenkompetenz für Problemlösungsprozesse
+- – zu Sach- und Methodenkompetenz für Problemlösungsprozesse führen
 
-- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen
+- – Erfahrungen mit rational-analytischen und emotional-intuitiven Denkweisen bringen
 
-- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln
+- – sowohl kreatives und intuitives als auch systembezogenes und planmäßig organisiertes Handeln entwickeln
 
-- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte
+- – den bewussten Umgang und die kritische Auseinandersetzung mit den Gegenständen der alltäglichen Umwelt im Hinblick auf ihren Funktions-, Gebrauchs- und Symbolwert sowie Einsichten in ökonomische und ökologische Aspekte fördern
 
-- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen
+- – die Auseinandersetzung mit den eigenen Wünschen, Interessen, Fähigkeiten, Vorstellungen und Erwartungen anregen
 
-- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.)
+- – die Einschätzung für Machbares im Hinblick auf die zur Verfügung stehenden Ressourcen (materielle, instrumentelle, räumliche, finanzielle, persönliche bzw. personelle Ressourcen, Zeitbudget usw.) ermöglichen
 
-- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext
+- – Einsichten in technische Entstehungs- und Verwendungszusammenhänge im sozio-kulturellen Kontext vermitteln
 
-- – Qualitätsbewusstein, Urteilsfähigkeit und Werthaltungen
+- – zu Qualitätsbewusstsein, Urteilsfähigkeit und Werthaltungen hinführen
 
-- – Gestaltungswillen und Freude an der eigenen Arbeit und Leistung
+- – den Gestaltungswillen und die Freude an der eigenen Arbeit und Leistung sowie einen wesentlichen Beitrag zur Orientierung in der technischen Umwelt entwickeln und fördern
 
-entwickeln und fördern sowie einen wesentlichen Beitrag
+- – die persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses entwickeln und pflegen
 
-- – zur Orientierung in der technischen Umwelt
+- – zur Identitätsfindung und Persönlichkeitsbildung beitragen
 
-- – zur Entwicklung und Pflege der persönlichen schöpferischen und handwerklichen Ressourcen in Form eines kontinuierlichen, lebensbegleitenden Prozesses
+- – zum Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten führen
 
-- – zur Identitätsfindung und Persönlichkeitsbildung
+- – die kritische Auseinandersetzung mit Klischées und Rollenbildern fördern
 
-- – für den Erwerb von Schlüsselqualifikationen und dynamischen Fähigkeiten
+- – zur kompetenten Mitgestaltung des Lebensraums ermutigen
 
-- – zur kritischen Auseinandersetzung mit Klischees und Rollenbildern
+- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen hinführen
 
-- – zur kompetenten Mitgestaltung des Lebensraums
+- – Gesundheits- und Sicherheitsbewusstsein entwickeln
 
-- – zum verantwortungsvollen Umgang mit den zur Verfügung stehenden Ressourcen (menschliche, natürliche, materielle usw.)
+- – die Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe befördern
 
-- – zur Entwicklung von Gesundheits- und Sicherheitsbewusstsein
+- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung beitragen.
 
-- – zur Aneignung von elementaren technischen Kompetenzen, auch im Vorfeld facheinschlägiger Studien und Berufe
-
-- – zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
-
-leisten.
-
-### Beitrag zu den Aufgabenbereichen der Schule:
+### Beitrag zu den Aufgabenbereichen der Schule
 
 Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
-### Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen
 
-Sprache und Kommunikation:
+Sprache und Kommunikation
 
-Erweitern des Fachvokabulars und Professionalisieren der Kommunikationsfähigkeit über bildhafte Darstellungsformen (zB Planzeichnungen); Entwickeln und Anwenden sprachlicher Fähigkeiten im Rahmen fachspezifischer Aufgaben wie zB Produktanalysen
+Erweitern des Fachvokabulars und Professionalisieren der Kommunikationsfähigkeit über bildhafte Darstellungsformen (Planzeichnungen), Entwickeln und Anwenden sprachlicher Fähigkeiten im Rahmen fachspezifischer Aufgaben wie Produktanalysen
 
-Mensch und Gesellschaft:
+Mensch und Gesellschaft
 
 Bewusst machen von technischen Entstehungs-, Verwendungs- und Wirkungszusammenhängen im Rahmen gesellschaftlich geprägten menschlichen Handelns; Entwickeln von Kompetenz und Verantwortung für die Gestaltung des Lebensraums; Erwerb von Teamfähigkeit im Rahmen komplexer Aufgabenbewältigung; Beiträge zur sinnerfüllten Lebensgestaltung sowie Studierfähigkeit und Berufsorientierung
 
-Natur und Technik:
+Natur und Technik
 
-Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit (“Bionik”); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
+Einsichten in das Wesen technischer Strukturen; Verständnis für funktionelle und formale Zusammenhänge technischer Produkte und Systeme; Erfahrungen im Umgang mit Werkstoffen, Arbeitsmitteln, Werkzeugen und Maschinen; Umsetzen von Verfahren und Methoden sowie Organisation von Arbeitsabläufen; Erkenntnisse über Strukturen und Funktionen der Natur im Hinblick auf ihre technische Verwertbarkeit („Bionik“); Anwenden von Kenntnissen und Erfahrungen aus dem mathematisch-naturwissenschaftlichen Bereich; bewusster Umgang und kritische Auseinandersetzung mit technischen Einrichtungen und Gegenständen der alltäglichen Umwelt auch im Hinblick auf Effizienz und ökologische Vertretbarkeit; Entwickeln von Grundlagen zur sachkompetenten Mitgestaltung der Umwelt
 
-Kreativität und Gestaltung:
+Kreativität und Gestaltung
 
 Entwickeln von Problemlösungsstrategien, experimentellen Verfahren, rational-analytischen und emotional-intuitiven Vorgangsweisen, Versuch-Irrtum-Lernen, Modellkonstruktionen
 
-Gesundheit und Bewegung:
+Gesundheit und Bewegung
 
 Erkennen ergonomischer Aspekte bei Gebrauchsgegenständen und ihre Bedeutung in Architektur und Design; Steigern der Lebensqualität durch kompetenten Umgang mit technischen Einrichtungen; Entwickeln von elementaren technischen Kompetenzen und von Gesundheits- und Sicherheitsbewusstsein
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 6. Klasse):
 
-Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt “Lehrstoff” sind auf die Sachbereiche “Gebaute Umwelt”, “Technik”
+- – Die im Lehrplan der Unterstufe definierten Grundsätze sind altersadäquat anzuwenden. Die Vorgaben im Abschnitt „Lehrstoff“ sind auf die Sachbereiche „Gebaute Umwelt“, „Technik“ und „Produktgestaltung“ bzw. „Design“ (vgl. Lehrplan der Unterstufe) zu beziehen
 
-und “Produktgestaltung bzw. Design” (vgl. Lehrplan der Unterstufe) zu beziehen.
+- – Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen
 
-Gehobene Anforderungen im Rahmen anspruchsvoller Aufgaben, die den Einsatz aller gewonnenen Einsichten und Erfahrungen der Schülerinnen und Schüler herausfordern, sind zu stellen.
+- – Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotential und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler Bedacht zu nehmen
 
-Problemorientierte und praxisbezogene Aufgabenstellungen aus den drei Sachbereichen sind in einem sinnvoll aufgebauten Arbeitsprogramm nach Art, Schwierigkeitsgrad und curricularer Bedeutung zu strukturieren. Bei der Auswahl und Vermittlung der Inhalte ist auf das Motivationspotential und auch auf den Interessens- und Lebensbereich der Schülerinnen und Schüler bedacht zu nehmen.
+- – Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen („Lernen mit allen Sinnen“) im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen
 
-Bei der Umsetzung der Gestaltungsideen und im Problemlösungsprozess ist kognitives, interaktives und affektives ganzheitliches Lernen (“Lernen mit allen Sinnen”) im Rahmen größtmöglicher Eigenständigkeit zu ermöglichen.
+- – Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geeigneten Institutionen sowie Expertinnen und Experten sind im Hinblick auf inhaltliche Bereicherung und angewandte Einbettung der Lernziele zu nutzen. Die Auseinandersetzung mit Fachliteratur, Lehrausgänge (Ausstellungen, Werkstättenbesuche, Museen usw.) und das Einbeziehen aktueller Anlässe sind wichtige Bestandteile des Unterrichts
 
-Querverbindungen zu anderen Unterrichtsgegenständen und Zusammenarbeit mit geeigneten Institutionen sowie Expertinnen und Experten sind im Hinblick auf inhaltliche Bereicherung und angewandte Einbettung der Lernziele zu nutzen. Die Auseinandersetzung mit Fachliteratur, Lehrausgänge (Ausstellungen, Atelierbesuche, Museen usw.) und das Einbeziehen aktueller Anlässe sind wichtige Bestandteile des Unterrichts.
+- – Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich
 
-Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen und Fähigkeiten der Schülerinnen und Schüler sowie der Lehrerinnen und Lehrer sind möglich.
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### Lehrstoff:
+### Kompetenzmodell
 
-### 5. und 6. Klasse:
+Die drei für den Unterrichtsgegenstand Technisches Werken relevanten Kompetenzbereiche setzen sich zusammen aus Werkpraxis, Reflexion sowie Dokumentation und Präsentation. Die Kompetenzen und Teilkompetenzen der fünften Klasse benennen die Basiskompetenzen, welche in den aufsteigenden Klassen vertieft und verdichtet werden. Die angeführten exemplarischen Inhalte dienen als Beispiele zur Erarbeitung der fachlichen Teilkompetenzen. Die Kompetenzen werden zwischen Werkpraxis und Reflexion verschränkt entwickelt.
 
-Die Schülerinnen und Schüler sollen
+Aufbauend auf die Unterstufe sind die drei Inhaltsbereiche „Gebaute Umwelt“, „Produktgestaltung/Design“ und „Technik“ im gleichen Ausmaß auch an der Oberstufe umzusetzen. In der 6. Klasse steht der Prozess des Problemlösens im Vordergrund.
 
-- – sich praktisch mit Werk- und Arbeitsaufgaben, die einen vorgegebenen Zweck erfüllen und den Einsatz vielfältiger Einsichten und Erfahrungen herausfordern, auseinander setzen
+### 5. Klasse (1. und 2. Semester)
 
-- – Erfahrungen im Einsatz von Werkstoffen und Sicherheit in der Handhabung von Werkzeugen aufbauen und ihre handwerklichen (manuellen) Fähigkeiten perfektionieren
+### Werkpraxis
 
-- – Einsichten in Konstruktions- und Funktionsstrukturen von zweckgebundenen Gegenständen und Objekten (wie zB einfache Gebrauchsgegenstände, Architektur, Gebrauchskeramik, einfache Musikinstrumente, Spielzeug) gewinnen
+- – Problemstellungen erkennen, formulieren und lösen
 
-- – funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen erkennen und gestalten (dreidimensionale Funktionsmodelle, Verständigungsmodelle, Modellbaukasten usw.)
+- – Werkstücke/Arbeitsaufträge praktisch umsetzen
 
-- – funktionelle, räumliche und statische Zusammenhänge zeichnerisch darstellen (Ideenskizzen, Werkzeichnungen, Planzeichnungen, räumlich- perspektivische Darstellungsformen usw.)
+- – manuelle, serielle oder automatisierte Fertigungsabläufe planen und durchführen
 
-- – zweidimensionale Werkstoffe in dreidimensionale raumplastische Gebilde überführen
+- – Werkstoffe/Werkzeuge/Technologien kennen und fachgerecht einsetzen
 
-- – Erfahrungen in der Verarbeitung und Verbindung unterschiedlicher Werkstoffe machen
+- – klassische Handwerkstechniken und Konstruktionsprinzipien verstehen und anwenden, mit neuen Technologien und Anwendungsbereichen verknüpfen
 
-- – funktionelle Zusammenhänge von technischen Systemen erfahren
+- – die motorischen/manuellen/handwerklichen Fähigkeiten perfektionieren und gezielt einsetzen
 
-- – klassische Handwerkstechniken und Konstruktionsprinzipien kennen lernen
+- – Werkzeuge und Maschinen in der praktischen Arbeit sicher handhaben
 
-- – Einsichten in das Wesen technischer Strukturen, wie Funktion und Form, Konstruktion und Statik, sowie in kinetische Vorgänge gewinnen
+- – Aufgaben nach dem Prinzip „Experimentieren, Forschen, Erfinden“ lösen
 
-- – Einsichten in einfache serielle und automatisierte Fertigungsabläufe erlangen
+- – Raum nach funktionalen, ästhetischen Aspekten und individuellen Bedürfnissen gestalten
 
-- – den bewussten Vollzug der Realisierung eines Objekts von der Idee bis zur Verwirklichung erleben
+- – den Aufbau technischer Strukturen und Systeme kennen
 
-Die Schülerinnen und Schüler sollen
+- – kinetische Vorgänge experimentell und konstruktiv umsetzen
 
-- – sich reflektorisch mit technischen Objekten und Bildungsinhalten auseinander setzen
+- – Zusammenhänge von Form/Funktion und von Konstruktion/Statik wahrnehmen und anwenden
 
-- – Einsichten in Funktionstüchtigkeit, Zweck und Nutzen, ästhetische und symbolische Qualität, Produktionsaufwand sowie Wirtschaftlichkeit und Umweltverträglichkeit von Gebrauchsgegenständen, zB über Produktanalysen, gewinnen
+- – Sicherheit im Umgang mit Maschinen, Materialien und Werkzeugen erwerben
 
-- – klassische und zeitgenössische Designvorstellungen sowie innovative Produkte und Designlösungen in ihrer sozio-kulturellen Einbettung kennen lernen
+### Reflexion
 
-- – Kenntnisse über Werkstoffe, Werkzeug und Maschinen erwerben
+- – Inhalte von anderen Fachbereichen (zB naturwissenschaftlichen Fächern) zielführend in Planungs-, Konstruktions- oder Fertigungsprozesse einbinden
 
-- – Einblicke in Gegebenheiten und Entwicklungen in der technisch geprägten Umwelt sowie moderne Werkstoffe und Technologien erhalten
+- – Probleme durch Anwenden von Lösungsstrategien aus anderem Kontext bewältigen, zB durch das Finden von Analogien
 
-- – Einsichten in den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung (Designprozess) gewinnen
+- – Transfer zwischen Modell und realer Welt herstellen
 
-- – die Bedeutung des Designs für die Produktentwicklung erkennen
+- – Verflechtungen von Kultur, Konsumwelt, Technik, Wirtschaft, Ökologie und Gesellschaft erkennen und reflektieren
 
-- – Kenntnisse über die Verflechtung von Technik, Wirtschaft, Gesellschaft, Politik und Kultur erwerben
+- – Fachvokabular im Zusammenhang mit Werkstoffen, Werkzeugen, Technologien und Prozessen verwenden
 
-- – manuelle und industrielle Produktionsformen und Bedingungen der Berufs- und Arbeitswelt kennen lernen
+- – in Konstruktions-, Planungs- und Entwicklungsvorgängen den Zusammenhang von Auftrag, Entwurf, Planung und Ausführung wahrnehmen und umsetzen
 
-Die Schülerinnen und Schüler sollen
+- – serielle und automatisierte Fertigungsabläufe verstehen und planen
 
-- – sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
+- – verschiedene Arbeitsformen organisieren
 
-- – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
+- – Wohnen und stadtplanerische Aspekte der gebauten Umwelt reflektieren
 
-### TEXTILES WERKEN
+- – Gegebenheiten und Entwicklungen der technisch geprägten Umwelt analysieren und bewerten
+
+### Dokumentation und Präsentation
+
+- – Ergebnis und Entwicklung der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in adäquater Form zusammenstellen und präsentieren
+
+### Exemplarische Inhalte
+
+Gebaute Umwelt
+
+- – Ideenskizzen, Werk- und Planzeichnungen, räumlich-perspektivische Darstellungsformen, dreidimensionale Funktions- und Verständigungsmodelle, Objekte in verschiedenen Maßstäben
+
+- – funktionale und ästhetische Aspekte von Raum (Wohnformen und Architektur verschiedener Epochen und Kulturen)
+
+- – Stadt-, Regionalplanung, Infrastruktur
+
+Design und Produktentwicklung
+
+- – Möbel, Leuchtobjekte, Brillen, Geräte
+
+- – Produktanalyse
+
+- – praktische, ästhetische und symbolische Funktion
+
+- – Produktionsaufwand, Wirtschaftlichkeit, Umweltverträglichkeit von Gebrauchsgegenständen
+
+- – klassisches und zeitgenössisches Design
+
+- – innovative Produkte und Designlösungen in ihrer soziokulturellen Einbettung
+
+Technik
+
+- – funktionelle, räumliche, statische und kinetische Zusammenhänge von technischen Systemen, Bau von Maschinen, Robotern, Elektronik, Elektrotechnik
+
+- – Unfallverhütung
+
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werkzeichnungen, Messreihen, Versuchsdokumentation), Präsentation von Objekten im Funktionszusammenhang, Werktagebuch, Portfolio, Blog, Video
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+### Werkpraxis
+
+- – individuelle Lösungen für vorgegebene Probleme aus den drei Fachbereichen „Gebaute Umwelt“, „Produktgestaltung/Design“ und „Technik“ entwickeln
+
+- – Probleme wahrnehmen, Ursachen eines Problems erkennen und Lösungswege finden, bewerten und auswählen
+
+- – Arbeitsabläufe strukturieren
+
+- – Arbeitsprozesse organisieren (Kommunikation, Auslagerung, Teambildung, Kooperationen)
+
+- – praktische Hilfsmitte wie Werkzeuge, Materialien und Technologien sinnvoll auswählen
+
+- – technisch-, technologische bzw. gestalterische Prozesse nachvollziehen und realisieren
+
+- – Werkstoffe/Werkzeuge/Technologien kennen und fachgerecht einsetzen
+
+- – klassische Handwerkstechniken und Konstruktionsprinzipien verstehen und anwenden, mit neuen Technologien und Anwendungsbereichen verknüpfen
+
+- – die motorischen/manuellen/handwerklichen Fähigkeiten perfektionieren und gezielt einsetzen
+
+- – Sicherheit im Umgang mit Maschinen, Materialien und Werkzeugen erwerben
+
+### Reflexion
+
+- – Inhalte von anderen Fachbereichen (zB naturwissenschaftlichen Fächern) zielführend in Planungs-, Konstruktions- oder Fertigungsprozesse einbinden
+
+- – vernetzt denken
+
+- – Ziele formulieren, Ideen entwickeln, Methoden auswählen
+
+- – Bewertungskriterien kennen und Ergebnisse evaluieren
+
+- – die eigene und die Arbeiten anderer kritisch reflektieren und bewerten
+
+- – Kritik annehmen und reflektieren
+
+- – Probleme analysieren
+
+- – Teilprobleme gliedern und ordnen
+
+- – die eigene Arbeit optimieren
+
+### Dokumentation und Präsentation
+
+- – Ergebnis und Entwicklung der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in adäquater Form zusammenstellen und präsentieren
+
+### Exemplarische Inhalte
+
+Gebaute Umwelt
+
+- – stadtplanerische Aspekte gebauter Umwelt (Stadt-Regionalplanung, Infrastruktur, stadtplanerische Einrichtungen, Straßenbau, öffentlicher Verkehr, Kultur und Kunst, Sport, Bildung, Jugend)
+
+- – Skizzen, Modelle, Fotomontagen, Raummodelle, Architekturmodelle
+
+- – funktionale und ästhetische Aspekte von Räumen
+
+Produktgestaltung/Design
+
+- – Geräte, Gebrauchsgegenstände, Möbel, Werkzeuge (Aufbewahrungsmöbel, Sitzmöbel, Lampen, Leuchtobjekte)
+
+- – serielle und automatisierte Fertigungsabläufe
+
+- – klassische Handwerkstechniken
+
+Technik
+
+- – funktionelle, räumliche, statische und kinetische Zusammenhänge (mechanische Spielzeuge, einfache Maschinen, elektronische Spielzeuge, Gebrauchsgegenstände)
+
+- – mechanische Übertragungssysteme (Licht-, Geräusch,- Klangmaschinen)
+
+- – Bionik
+
+Forschungs- und Experimentiermethoden, Unfallverhütung, Designgeschichte, Konstruktionslehre, Ideenfindungsprozesse (Brainstorming, Delphimethode, Analogienbildung, divergierendes Denken), Lehrausgänge in technische Betriebe, Produktanalysen, Museums- und Ausstellungsbesuche
+
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werkzeichnungen, Messreihen, Versuchsdokumentation), Präsentation von Objekten im Funktionszusammenhang Werktagebuch, Portfolio, Blog, Video
+
+### 4. Semester – Kompetenzmodul 4
+
+### Werkpraxis
+
+- – Werkstoffe/Werkzeuge/Technologien kennen und fachgerecht einsetzen
+
+- – klassische Handwerkstechniken und Konstruktionsprinzipien verstehen und anwenden, mit neuen Technologien und Anwendungsbereichen verknüpfen
+
+- – die motorischen/manuellen/handwerklichen Fähigkeiten perfektionieren und gezielt einsetzen
+
+- – Ursachen eines Problems wahrnehmen
+
+- – individuelle Lösungen zu selbst gefundenen Problemen aus den drei Fachbereichen entwickeln
+
+- – die eigene Arbeit optimieren
+
+- – Sicherheit im Umgang mit Maschinen, Materialien und Werkzeugen erwerben
+
+### Reflexion
+
+- – Problemstellungen analysieren
+
+- – gliedern und ordnen der Teilprobleme
+
+- – die eigene und die Arbeiten anderer kritisch reflektieren und bewerten
+
+- – Kritikpunkte in die Produktoptimierung aufnehmen
+
+### Dokumentation und Präsentation
+
+- – Ergebnisse und Entwicklungen der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in adäquater Form zusammenstellen, reflektieren und präsentieren
+
+### Exemplarische Inhalte
+
+Persönliche Schwerpunkte der Schülerinnen und Schüler aus den Bereichen Gebaute Umwelt, Produktgestaltung/Design, Technik
+
+Forschungs- und Experimentiermethoden, Bewertungsmethoden, Konsumverhalten, Produktanalysen, Lehrausgänge in technische Betriebe, Museums und Ausstellungsbesuche
+
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werkzeichnungen, Messreihen, Versuchsdokumentation), Präsentation von Objekten im Funktionszusammenhang, Werktagebuch, Portfolio, Blog, Video
+
+## TEXTILES WERKEN
 
 ## Unterstufe
 
@@ -1030,75 +1806,191 @@ Wie Anlage A für das Realgymnasium.
 
 ## Oberstufe
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (5. bis 6. Klasse):
 
 Durch die Auseinandersetzung mit textilen Produkten und textiler Kultur verbindet der Unterricht aus Textilem Werken handlungsorientiertes mit kognitivem Lernen und vermittelt Kompetenzen und Qualifikationen, die auch in anderen Bildungsbereichen genutzt werden können.
 
 Durch selbsttätiges, erforschendes und problemlösendes Arbeiten der Schülerinnen und Schüler, durch Erweiterung und Differenzierung der individuellen Wahrnehmungsfähigkeit, durch Einbeziehung der emotionalen Dimension in Lernprozesse trägt Textiles Werken zur Steigerung der Innovationsbereitschaft sowie zur Lern- und Studierfähigkeit bei.
 
-Damit leistet der Unterrichtsgegenstand Textiles Werken einen wesentlichen Beitrag zur Allgemeinbildung, zur Persönlichkeitsfindung und Berufsvorbereitung sowie lebensbegleitend auch zu sinnvoller Freizeitgestaltung.
+Damit leistet der Unterrichtsgegenstand Textiles Werken einen wesentlichen Beitrag zur Allgemeinbildung, Persönlichkeitsfindung und Berufsvorbereitung.
 
-Die Schülerinnen und Schüler sollen
+Die praktische und theoretische Auseinandersetzung mit textilen Produkten und Bildungsinhalten soll:
 
-- – an Hand von Werken aus Vergangenheit und Gegenwart erkennen, dass Textiles ein wesentlicher Teil der Gesamtkultur ist (interkulturelle Bildung)
+- – an Hand von Werken aus Vergangenheit und Gegenwart vermitteln, dass Textiles ein wesentlicher Teil der Gesamtkultur ist (interkulturelle Bildung)
 
-- – durch praktische und theoretische Auseinandersetzung textile Werke ästhetisch erleben können
+- – durch praktische und theoretische Auseinandersetzung textile Werke ästhetisch erlebbar machen
 
-- – Einblicke in das vielfältige Zusammenwirken von textilen Materialien gewinnen, insbesondere durch Kombination von Techniken, Verfahren und Gestaltungsweisen
+- – Einblicke in das vielfältige Zusammenwirken von textilen Materialien geben, insbesondere durch Kombination von Techniken, Verfahren und Gestaltungsweisen
 
-- – spezifische Eigenschaften wie Farbe und Textur an ausgewählten Materialien im Zusammenhang mit ihrer Anwendung und Verarbeitung, auch im Hinblick auf Funktion und Formgebung, einsetzen können
+- – spezifische Eigenschaften wie Farbe und Textur an ausgewählten Materialien im Zusammenhang mit ihrer Anwendung und Verarbeitung, auch im Hinblick auf Funktion und Formgebung benennen
 
-- – Einblicke in die Probleme und Möglichkeiten der Herstellung textiler Produkte gewinnen (Einzel-, Serien -und Massenproduktion), zu verantwortungsbewusstem Konsumverhalten, kritischer Auseinandersetzung mit der Alltagskultur sowie der Gestaltung ihrer persönlichen und auch beruflichen Umwelt fähig werden
+- – Einblicke in die Probleme und Möglichkeiten der Herstellung textiler Produkte ermöglichen (Einzel-, Serien- und Massenproduktion)
 
-- – Probleme der Produktgestaltung erkennen und in Entwurfs-, Planungs- und Arbeitsprozessen Wege zu ihrer Lösung finden
+- – zu verantwortungsbewusstem Konsumverhalten, kritischer Auseinandersetzung mit der Alltagskultur sowie der Gestaltung ihrer persönlichen und auch beruflichen Umwelt befähigen
 
-- – das räumliche Vorstellungsvermögen durch Werkzeichnungen, Schnitt und Entwurf trainieren
+- – Probleme der Produktgestaltung vermitteln und in Entwurfs-, Planungs- und Arbeitsprozessen Wege zu ihrer Lösung aufzeigen
 
-- – Arbeitsmittel wie Werkzeuge und Gerät, Materialien und Arbeitsverfahren fachgerecht und ökonomisch einsetzen können und so die zur Herstellung textiler Produkte nötigen Kenntnisse und Fertigkeiten festigen
+- – das räumliche Vorstellungsvermögen durch Werkzeichnungen, Schnitt und Entwurf entwickeln
 
-### Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen:
+- – lehren, Arbeitsmittel wie Werkzeuge und Gerät, Materialien und Arbeitsverfahren fachgerecht und ökonomisch einzusetzen und so die zur Herstellung textiler Produkte nötigen Kenntnisse und Fertigkeiten festigen
+
+### Beitrag zu den Aufgabenbereichen der Schule, Beiträge zu den Bildungsbereichen
 
 Die im Lehrplan der Unterstufe definierten Beiträge sind altersadäquat weiter zu entwickeln und zu vertiefen.
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (5. bis 6. Klasse):
 
-Die Intentionen des Lehrplanes der Unterstufe sind als Grundlage für die Unterrichtstätigkeit an der Oberstufe heran zu ziehen. Bei der Vertiefung und Festigung der Lehrstoffinhalte ist der exemplarischen Konfrontation gegenüber einer überblicksmäßigen Gewichtung der Vorzug zu geben.
+- – Die Intentionen des Lehrplanes der Unterstufe sind als Grundlage für die Unterrichtstätigkeit an der Oberstufe heran zu ziehen. Bei der Vertiefung und Festigung der Lehrstoffinhalte ist der exemplarischen Konfrontation gegenüber einer überblicksmäßigen Gewichtung der Vorzug zu geben.
 
-Den individuellen Eingangsvoraussetzungen der Schülerinnen und Schüler ist durch weitgehende Flexibilität in der Unterrichtsführung Rechnung zu tragen. Weiters ist durch flexible und projektorientierte sowie fächerübergreifende Unterrichtsgestaltung die Selbstkompetenz und die Teamfähigkeit der Schülerinnen und Schüler zu fördern. Im Sinne einer Erweiterung der Sprachkompetenz sind die rhetorischen Fähigkeiten unter Berücksichtigung der Fachterminologie im Unterricht zu schulen.
+- – Den individuellen Eingangsvoraussetzungen der Schülerinnen und Schüler ist durch weitgehende Flexibilität in der Unterrichtsführung Rechnung zu tragen. Durch flexible und projektorientierte sowie fächerübergreifende Unterrichtsgestaltung sind die Selbstkompetenz und die Teamfähigkeit der Schülerinnen und Schüler zu fördern. Im Sinne einer Erweiterung der Sprachkompetenz sind die rhetorischen Fähigkeiten unter Berücksichtigung der Fachterminologie im Unterricht zu schulen.
 
-Die besonderen Anforderungen an den Organisationsrahmen der Lernprozesse legt die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens nahe.
+- – Die besonderen Anforderungen an den Organisationsrahmen der Lernprozesse legt die Doppelstunde als minimale Zeiteinheit des Unterrichtsgeschehens nahe.
 
-Themen, die aktuelle Anlässe aufgreifen, sind wegen ihres hohen Motivationscharakters in den Unterricht einzubeziehen.
+- – Themen, die aktuelle Anlässe aufgreifen, sind wegen ihres hohen Motivationscharakters in den Unterricht einzubeziehen.
 
-Die theoretische Auseinandersetzung mit ästhetischen, technischen, ökonomischen, ökologischen und kulturhistorischen Aspekten textiler Kultur und Produkten hat die praktische Tätigkeit zu begleiten bzw. von dieser auszugehen.
+- – Die theoretische Auseinandersetzung mit ästhetischen, technischen, ökonomischen, ökologischen und kulturhistorischen Aspekten textiler Kultur und Produkten hat die praktische Tätigkeit zu begleiten bzw. von dieser auszugehen.
 
-Durch die Beschäftigung mit textiler Kultur als wesentlichem Teil der Gesamtkultur ist die interkulturelle Bildung zu fördern.
+- – Durch die Beschäftigung mit textiler Kultur als wesentlichem Teil der Gesamtkultur ist die interkulturelle Bildung zu fördern.
 
-Die Begegnung mit Originalen ist jeder Darbietung von Reproduktionen vorzuziehen.
+- – Die Begegnung mit Originalen ist der Arbeit mit Reproduktionen vorzuziehen.
 
-Die Unterrichtsarbeit ergänzende Schulveranstaltungen, speziell der Besuch handwerklicher und industrieller Produktionsstätten, richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen.
+- – Die Unterrichtsarbeit ergänzende Schulveranstaltungen, speziell der Besuch handwerklicher und industrieller Produktionsstätten, richten sich nach örtlichen Gegebenheiten und aktuellen Anlässen.
 
-Interdisziplinäre Erfahrungen und Kenntnisse sind über das Einbeziehen von außerschulischen Expertinnen und Experten sowie Institutionen zugänglich zu machen.
+- – Interdisziplinäre Erfahrungen und Kenntnisse sind über das Einbeziehen von außerschulischen Expertinnen und Experten sowie Institutionen zugänglich zu machen.
 
-Die Schülerinnen und Schüler sind anzuleiten, sich mit einschlägiger Fachliteratur und dem Angebot von Museen, Ausstellungen usw. selbstständig auseinander zu setzen. Apparative Medien, Arbeitshilfen und neue Technologien sind sinnvoll einzusetzen.
+- – Die Schülerinnen und Schüler sind anzuleiten, sich mit einschlägiger Fachliteratur und dem Angebot von Museen, Ausstellungen usw. selbstständig auseinander zu setzen. Apparative Medien, Arbeitshilfen und neue Technologien sind sinnvoll einzusetzen.
 
-Zur Sicherung des Unterrichtsertrages sind die Ergebnisse der praktischen Arbeiten als auch deren theoretisch-reflektorische Aufarbeitung in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke vorzusehen. Die öffentliche Präsentation textiler Produkte ist zu unterstützen.
+- – Zur Sicherung des Unterrichtsertrages sind die Ergebnisse der praktischen Arbeiten als auch deren theoretisch-reflektorische Aufarbeitung in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke vorzusehen. Die öffentliche Präsentation textiler Produkte ist zu unterstützen.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### 5. und 6. Klasse:
+### Kompetenzmodell
 
-Die Aufgaben- und Themenstellungen aus dem Lehrplan der Unterstufe sind altersadäquat weiter zu entwickeln und zu vertiefen. Dafür stehen folgende Bereiche zur Verfügung:
+Die drei für den Unterrichtsgegenstand Textiles Werken relevanten Kompetenzbereiche setzen sich zusammen aus Werkpraxis, Reflexion sowie Dokumentation und Präsentation. Die Kompetenzen und Teilkompetenzen der fünften Klasse benennen die Basiskompetenzen, welche in der aufsteigenden Klasse vertieft und verdichtet werden. Die angeführten exemplarischen Inhalte dienen als Beispiele zur Erarbeitung der fachlichen Teilkompetenzen.
 
-- – Faser-Faden-Textile Flächen bzw. Textiltechnologie
+Aufbauend auf die Unterstufe sind vom Inhalt her die Fachbereiche „Kleidung/Mode/Bekleidungspsychologie“, „Wohnen/Raumgestaltung“, „Kultur/Textilgeschichte“ und „Produktgestaltung/Design“ in der Oberstufe umzusetzen, wobei in vorgegebenen Problemfeldern individuelle Fragestellungen gefunden und diese in eigenständigen Gestaltungsprozessen selbstorganisiert umgesetzt werden.
 
-- – Design bzw. Gestaltungstechniken
+In der 6. Klasse stehen der Prozess des Lösens von individuellen Fragestellungen und die selbstständige Umsetzung eigener Gestaltungsprozesse im Mittelpunkt.
 
-- – Kultur bzw. Textilgeschichte
+### 5. Klasse (1. und 2. Semester)
 
-- – Kleidung, Mode und Bekleidungsphysiologie
+### Werkpraxis
 
-- – Wohnen, Wohnerziehung, Wohnobjekte, Raumgestaltungen und Raumobjekte
+- – Kenntnisse und Fertigkeiten flächengestaltender und flächenbildender Textiltechniken erweitern und festigen
+
+- – körper- und raumbildende textile Verfahren und Techniken zur Herstellung von dreidimensionalen Produkten anwenden
+
+- – durch vielfältige Darstellungs- und Gestaltungsweisen die Wahrnehmungs- und Erlebnisfähigkeit im visuellen und haptischen Bereich erproben
+
+- – das Vorstellungsvermögen steigern und eine entsprechende persönlich differenzierte Ausdrucksweise entwickeln
+
+- – Arbeitsmittel und Arbeitsverfahren fachgerecht, ökologisch und ökonomisch einsetzen
+
+### Reflexion
+
+- – die Bedeutung des Textilen als einen wesentlichen Teil der Gesamtkultur erkennen
+
+- – Erscheinungsformen und Wirkung von Kleidung, Mode und Wohnumfeld im gesellschaftlichen und historischen Kontext erkennen und reflektieren
+
+- – politische, ökonomische und ökologische Aspekte der Textilwirtschaft verstehen und bewerten
+
+- – spezifische Eigenschaften von textilen Materialien erkennen und sie in Zusammenhang mit ihrer Anwendung und Verarbeitung hinsichtlich Funktion und Formgebung setzen
+
+### Dokumentation und Präsentation
+
+- – textiles Arbeiten und Gestalten als Grundlage für Präsentation und Dokumentation verwenden
+
+- – Präsentation und Dokumentation als Möglichkeiten der Kommunikation nutzen
+
+- – persönliche Leistungen und Entwicklungen adäquat dokumentieren
+
+### Exemplarische Inhalte
+
+Kleidung, Mode, Wohnen, Raum- und Produktgestaltung, textile Verfahren und Techniken, auch mit nichttextilen Materialien, Entwurf und Schnitttechnik, Massen- und Serienproduktion, Redesign und Upcycling
+
+Kultur- bzw. Textilgeschichte, Kleidung, Mode und Bekleidungsphysiologie, Konsumverhalten, Museums- und Ausstellungsbesuche
+
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werktagebuch, Portfolio, Blog), Gestaltung von Ausstellungen, Präsentation von Objekten im Funktionszusammenhang (Mode, Schmuck, Raum)
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+### Werkpraxis
+
+- – Frage- und Problemstellungen eigenständig beantworten und lösen
+
+- – Aufgaben zur Produktgestaltung analysieren und selbstständig in Entwurfs-, Planungs- und Arbeitsprozessen umsetzen
+
+- – die Kombinationsmöglichkeiten verschiedener Materialien, Techniken und Verfahren zur Gestaltung nützen
+
+- – individuelle Arbeitsprozesse und Gestaltungsaufgaben eigenständig lösen
+
+- – Arbeitsmittel und Arbeitsverfahren fachgerecht, ökologisch und ökonomisch einsetzen
+
+- – Kenntnisse und Fertigkeiten körperbildender Textiltechniken erweitern
+
+- – körper- und raumbildende textile Verfahren und Techniken zur Herstellung von dreidimensionalen Produkten oder Objekten individuell anwenden
+
+### Reflexion
+
+- – Bedeutung des Textilen als einen wesentlichen Teil der Gesamtkultur erkennen
+
+- – Probleme der Produktgestaltung aus den drei Fachbereichen „Kleidung/Mode/Bekleidungspsychologie“, „Wohnen/Raumgestaltung“ und „Produktgestaltung/Design“ erkennen und deren kunsthistorische und kulturpolitische Zusammenhänge kennen und bewerten
+
+- – ökonomische und ökologische Aspekte von Materialien und Prozessen analysieren und in andere Bildungsbereiche transferieren
+
+### Dokumentation und Präsentation
+
+- – individuelle Ergebnisse und Entwicklungen der praktischen Arbeit und theoretisch-reflektorischen Auseinandersetzung in adäquater Form gestalten und präsentieren
+
+### Exemplarische Inhalte
+
+Körperbildende Verfahren und dreidimensionale Formen, Schmuck- und Objektdesign, Rauminstallation, flächenbildende und flächengestaltende Textiltechniken
+
+Kleidung und Mode, Architektur und Raum, Konsumverhalten und Verbraucherinnen- und Verbraucherbildung, Museums- und Ausstellungsbesuche, Analyse von Zeitschriften und Werbung, Recherche, Kultur- bzw. Textilgeschichte
+
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital: Werktagebuch, Portfolio), Blog, Webdesign, Video, Gestaltung von Ausstellungskonzepten und Ausstellungen, Präsentation von Objekten im Funktionszusammenhang
+
+### 4. Semester – Kompetenzmodul 4
+
+### Werkpraxis
+
+- – in vorgegebenen Problemfeldern individuelle Fragestellungen finden und diese in eigenständigen Gestaltungsprozessen selbstorganisiert umsetzen
+
+- – erreichte Kompetenzen, die selbstständiges Problemlösen ermöglichen, weiter entwickeln und anwenden
+
+- – Material, Verfahren, experimentelle Vorgangsweisen und Gestaltungsmittel einsetzen
+
+- – umfangreiche individuelle Arbeitsprozesse eigenständig planen und durchführen
+
+- – in der Auseinandersetzung mit Objekten und Kunstwerken Anregungen für die eigene gestalterische Arbeit finden
+
+- – das Vorstellungsvermögen steigern und eine entsprechende persönlich differenzierte Ausdrucksweise entwickeln
+
+- – Arbeitsmittel und Arbeitsverfahren fachgerecht, ökologisch und ökonomisch einsetzen
+
+### Reflexion
+
+- – Bedeutung und Ausdruck des Textilen als einen wesentlichen Teil von Kunst und Kultur erkennen
+
+- – sich mit der eigenen Arbeit kritisch auseinandersetzen und diese mit dem erworbenen Wissen aus unterschiedlichen Bereichen vernetzen und in größere Zusammenhänge stellen
+
+### Dokumentation und Präsentation
+
+- – persönliche Leistungen und Entwicklungen fachgerecht dokumentieren
+
+- – Medien der Informations- und Kommunikationstechnologie fachadäquat und zielorientiert anwenden
+
+- – Denk- und Gestaltungsprozesse adäquat visualisieren und dokumentieren
+
+### Exemplarische Inhalte
+
+Praktische Aufgabenstellungen aus dem Bereich Textilkunst, Architektur und Raum, Produktgestaltung und Design, fächerübergreifende Projekte
+
+Kultur- bzw. Textilgeschichte, Architektur und Raum, Kleidung und Kostüm, Museums- und Ausstellungsbesuche, Alltagskultur
+
+Weiterführende Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse (analog/digital): Werktagebuch, Portfolio, Blog, Webdesign, Video, Gestaltung von Ausstellungskonzepten und Ausstellungen, Präsentation von Objekten im Funktionszusammenhang, Installation, Performance
 
 ### BEWEGUNG UND SPORT
 
@@ -1110,31 +2002,55 @@ Die Stundensumme in der Unterstufe ist niedriger als in Anlage A. Die Lehrerinne
 
 ### b. Wahlpflichtgegenstände
 
-## BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
+### BILDNERISCHES GESTALTEN UND WERKERZIEHUNG
 
-### Bildungs- und Lehraufgabe:
+### Bildungs- und Lehraufgabe (für alle Klassen):
 
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (für alle Klassen):
 
-Didaktische Hinweise sind dem Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des zweiten Teiles zu entnehmen.
+Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind in besonderem Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
 
-Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
+Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus den besonders interessierten und begabten Schülerinnen und Schülern Lern- und Arbeitsfelder zu erschließen, die zusätzliche Fachinhalte bieten und künstlerische Kompetenzen entwickeln. Darüber hinaus sind die Schülerinnen und Schüler anzuregen, eigene Schwerpunkte und Fragestellungen in den Unterricht einzubringen und sich damit auseinander zu setzen.
 
-Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus den besonders interessierten und begabten Schülerinnen und Schülern Lern- und Arbeitsfelder zu erschließen, die zusätzliche Fachinhalte bieten und künstlerische Kompetenzen entwickeln. Weiters sind die Schülerinnen und Schüler anzuregen, eigene Schwerpunkte und Fragestellungen in den Unterricht einzubringen und sich damit auseinander zu setzen.
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### Lehrstoff:
+Wie im Lehrplan des Pflichtgegenstandes des betreffenden Semesters der besuchten Schulstufe
 
-Wie Lehrplan des Pflichtgegenstandes Bildnerisches Gestalten und Werkerziehung. Darüber hinaus:
+Darüber hinaus sind folgende Schwerpunktsetzungen aus den drei relevanten Kompetenzbereichen vorzunehmen:
 
-- – praktische Arbeiten aus den drei Fachbereichen des Pflichtgegenstandes (Anlage B)
+Bildnerische/Textile/Technische Praxis
+
+- – die Auseinandersetzung mit selbst gewählten Themen und Techniken aus unterschiedlichsten Fachbereichen erweitern und vertiefen
+
+- – individuelle Interessen, Fähigkeiten und Fertigkeiten weiterentwickeln,
 
 - – Reflexion unter besonderer Berücksichtigung österreichischer Kunstwerke und Künstlerpersönlichkeiten
 
+Reflexion
+
+- – fachliche Inhalte exemplarisch selbstständig erschließen
+
+- – theoretische Inhalte in den Zusammenhang mit der individuellen bildnerisch-gestaltenden Praxis setzen
+
+Dokumentation und Präsentation
+
+- – Ergebnisse der praktischen Arbeit und der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+
+- – Persönliche Leistungen und Entwicklungen adäquat dokumentieren
+
+### Exemplarische Inhalte
+
+Projektarbeiten zu bildnerischen, technischen oder textilen Themenbereichen, experimentelles Arbeiten mit unterschiedlichen Materialien, freies künstlerisches Schaffen, Performanceformen
+
+Einrichtungen und Medien der Kunstvermittlung, Museen, Sammlungen, Ausstellungen, Kunstmessen, Ateliers, Medien, Fachliteratur
+
+Dokumentation des Arbeitsprozesses und der Arbeitsergebnisse: Mappe, Bildersammlung, Werktagebuch, Portfolio, Blog, Webdesign, Ausstellungen in der Schule oder in öffentlichen Bereichen
+
 ### B. VERBINDLICHE ÜBUNGEN
 
-Siehe Anlage A.
+Wie Anlage A.
 
 ### C. FREIGEGENSTÄNDE
 

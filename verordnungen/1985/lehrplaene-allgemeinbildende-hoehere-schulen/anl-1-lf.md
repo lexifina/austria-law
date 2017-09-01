@@ -38,7 +38,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Religion | 2 | 2 | 2 | 2 | 8 | (III) |
 
-| Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
+| Deutsch | 3 | 2 | 3 | 3 | 12 | (I) |
 
 | Erste lebende Fremdsprache | 3 | 3 | 2 | 3 | 11 | (I) |
 
@@ -46,7 +46,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Zweite lebende Fremdsprache *) | 3 | 3 | 3 | 3 | 12 | (I) |
 
-| Dritte lebende Fremdsprache *) | - | 3 | 3 | 3 | 9 | (I) |
+| Dritte lebende Fremdsprache *) | - | 4 | 3 | 3 | 9 | (I) |
 
 | Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 
@@ -64,7 +64,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40143600/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40143600/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186535/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186535/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -72,7 +72,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40143600/image002.png |
+| /Dokumente/Bundesnormen/NOR40186535/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -118,37 +118,221 @@ Wie Lehrplan des Gymnasiums, Anlage A, mit folgender Ergänzung bzw. Änderung:
 
 ### (Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch)
 
-### Bildungs- und Lehraufgabe, didaktische Grundsätze:
+### Bildungs- und Lehraufgabe, didaktische Grundsätze (5. bis 8. Klasse):
 
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache (Erste, Zweite).
 
 Die im Umgang mit der ersten, gegebenenfalls auch mit einer zweiten lebenden Fremdsprache gewonnenen Erfahrungen und erworbenen Lernstrategien sind für die dritte Fremdsprache zu nutzen (Tertiärspracheneffekt).
 
-Für jene Klassen, an welchen die teilzentrale standardisierte Reifeprüfung (gemäß § 78b, § 82c bzw. § 82 Abs. 5p Z 2 lit. a und b SchUG in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2012) durchgeführt werden wird, findet für den Zeitrahmen von Schularbeiten der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den standardisierten Fremdsprachen ist die Verwendung von Hilfsmitteln nicht zulässig. In nicht standardisierten Fremdsprachen ist die Verwendung eines (elektronischen) Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles der Anlage A mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
-### Lehrstoff:
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
 Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache.
 
-Kompetenzniveaus und Lernjahre
+Teilkompetenzen und Lernsemester
 
-Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler in der dritten lebenden Fremdsprache erwerben sollen, folgen ebenfalls den international standardisierten Kompetenzniveaus des Gemeinsamen Europäischen Referenzrahmens für Sprachen (ERS) des Europarates.
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler in der dritten lebenden Fremdsprache erwerben sollen, folgen ebenfalls den international standardisierten Kompetenzniveaus des Gemeinsamen Europäischen Referenzrahmens für Sprachen (GER) des Europarates und orientieren sich an den Kann-Beschreibungen der zu den einzelnen Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängendes Sprechen und Schreiben gehörigen Skalen sowie den Kann-Beschreibungen zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen.
 
-Die folgende Zuordnung von Kompetenzniveaus und Lernjahren gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Niveaus sind dabei stets vorauszusetzen.
+Die Zuordnung von Teilkompetenzen und Lernsemestern gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Teilkompetenzen sind dabei stets vorauszusetzen.
 
-Wird verschiedenen Lernjahren das gleiche Kompetenzniveau zugeordnet, so sind die Fertigkeiten dieses Niveaus im höheren Lernjahr durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten entsprechend zu vertiefen und zu festigen.
+Werden verschiedenen Lernsemestern die gleichen Teilkompetenzen zugeordnet, so sind diese im höheren Lernsemester durch eine Ausweitung der kommunikativen Situationen, der Themenbereiche und Textsorten sowie der sprachlichen und sprachbezogenen kommunikativen Kompetenzen entsprechend zu vertiefen und zu festigen.
 
-Nach dem 1. Lernjahr (6. Klasse) der dritten lebenden Fremdsprache
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
 
-Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen: A1
+Zielniveau in der dritten lebenden Fremdsprache
 
-Lesen, Schreiben: A2
+Die Schülerinnen und Schüler erreichen am Ende der zwölften Schulstufe:
 
-Nach dem 2. und 3. Lernjahr (8. Klasse) der dritten lebenden Fremdsprache
+- in der dritten lebenden Fremdsprachen dreijährig in allen Fertigkeitsbereichen das Niveau B1
 
-Hören, an Gesprächen teilnehmen, zusammenhängendes Sprechen, Schreiben: A2
+Linguistische Kompetenzen
 
-Lesen: B1
+Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache
+
+6. Klasse
+
+3. Semester – Kompetenzmodul 3
+
+Hören
+
+- – vertraute Wörter und kurze regelmäßig benutzte Redewendungen (zB Namen alltäglicher Gegenstände) verstehen können, vorausgesetzt, es wird sehr langsam und deutlich gesprochen
+
+Lesen
+
+- – einzelne vertraute Namen, Wörter und ganz elementare Wendungen in kurzen und einfachen Mitteilungen im Zusammenhang mit den üblichsten Alltagssituationen verstehen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – einfache Fragen an und zu Personen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+
+- – in kurzen, eingeübten Sätzen sich selbst, seine Familie und Freunde beschreiben und sagen können, wo sie/er wohnt
+
+Schreiben
+
+- – einfache, isolierte Wendungen und Sätze schreiben können
+
+- – kurze, einfache Mitteilungen schreiben können (zB Feriengrüße)
+
+4. Semester – Kompetenzmodul 4
+
+Hören
+
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird langsam und deutlich gesprochen
+
+- – kurze, ganz einfache Anweisungen und Erklärungen (zB Wegbeschreibungen) verstehen und ihnen folgen können
+
+Lesen
+
+- – sehr kurze, einfache Texte mit einem sehr frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen
+
+- – einfache Vorschläge machen und darauf reagieren können
+
+- – über den (Schul-)Alltag in einfacher Form Auskunft geben können
+
+Schreiben
+
+- – einfache Wendungen und Sätze über sich selbst und andere (auch fiktive) Menschen schreiben können
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben können
+
+7. Klasse
+
+5. Semester – Kompetenzmodul 5
+
+Hören
+
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+
+Lesen
+
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht
+
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen
+
+- – über gewohnheitsmäßige und geplante Aktivitäten erzählen können
+
+- – gegenwärtige und vergangene Aktivitäten beschreiben können
+
+Schreiben
+
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können
+
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
+
+6. Semester – Kompetenzmodul 6
+
+Hören
+
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+
+Lesen
+
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird*
+
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können*
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können
+
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können
+
+Schreiben
+
+- – kurze unkomplizierte zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
+
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
+
+8. Klasse – Kompetenzmodul 7
+
+7. Semester
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+
+Lesen
+
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können*
+
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können*
+
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können*
+
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können*
+
+Schreiben
+
+- – kurze unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können
+
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können*
+
+8. Semester
+
+Hören
+
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet*
+
+- – kurze Erzählungen verstehen können
+
+Lesen
+
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+
+Sprechen
+
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können
+
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden
+
+- – Vergleiche anstellen können
+
+Schreiben
+
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können
 
 ## MATHEMATIK
 

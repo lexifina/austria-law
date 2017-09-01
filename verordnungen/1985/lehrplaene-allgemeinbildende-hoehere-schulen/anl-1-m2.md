@@ -52,9 +52,9 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40172523/image001.png | 30 3) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40186537/image001.png | 30 3) | (IVa) IV (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40172523/image002.png | 7-12 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186537/image002.png | 7-12 | IV |
 
 | Bewegung und Sport | 12-16 | (IVa) |
 
@@ -114,9 +114,9 @@ Wie Anlage A.
 
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40172523/image001.png | 30 2) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40186537/image001.png | 30 2) | (IVa) IV (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40172523/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186537/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -176,7 +176,7 @@ Wie Anlage A.
 
 | Musikerziehung *) | 4/2 | 4/2 | 5/5/2/- | 4/4/2/– | (IVa) 2) |
 
-| Instrumentalunterricht | 2/- | 2/- | 2/-/-/- | 2/-/-/- | 29 1) | IV |
+| Instrumentalmusik und Gesang | 2/- | 2/- | 2/-/-/- | 2/-/-/- | 29 1) | IV |
 
 | Bildnerische Erziehung | 2/6 | 2/6 | -/2/5/7 | -/2/4/6 | (IVa) 2) |
 
@@ -184,7 +184,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40172523/image004.png |
+| /Dokumente/Bundesnormen/NOR40186537/image004.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -202,7 +202,7 @@ ___________________
 
 Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Musikerziehung” ist folgende Zeile einzufügen:
 
-| „Instrumentalunterricht 7) | – | (2) | (2) | 2 | 4/2 | IV“ |
+| „Instrumentalmusik und Gesang 7) | – | (2) | (2) | 2 | 4/2 | IV“ |
 
 Nach Fußnote 6) ist folgende Fußnote 7) anzufügen:
 
@@ -252,55 +252,107 @@ Wie Lehrplan des Gymnasiums, Anlage A.
 
 Wie Lehrplan des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung, Anlage A/m1.
 
-### INSTRUMENTALUNTERRICHT
+## INSTRUMENTALMUSIK UND GESANG
 
-### (Instrumente: Klavier, ergänzend: Keyboard, Orgel, Akkordeon, Gitarre; E-Gitarre, E-Bass, Blockflöte, Querflöte, Oboe, Klarinette, Saxophon, Fagott, Horn, Trompete, Flügelhorn, Posaune, Euphonium, Tuba, Schlagzeug, Violine, Viola, Violoncello, Kontrabass, Harfe, Volksharfe, Akkordeon, diatonische Harmonika, Zither, Hackbrett, Tamburizza, Vokalunterricht)
+### (Klavier, Keyboard, Orgel, Akkordeon, Gitarre, E-Gitarre, E-Bass, Blockflöte, Querflöte, Oboe, Klarinette, Saxophon, Fagott, Horn, Trompete, Flügelhorn, Posaune, Euphonium, Tuba, Schlagzeug, Violine, Viola, Violoncello, Kontrabass, Harfe, Volksharfe, diatonische Harmonika, Zither, Hackbrett, Tamburizza, Gesang)
 
-### Unter- und Oberstufe
+### Bildungs- und Lehraufgabe (1. bis 8. Klasse):
 
-### Bildungs- und Lehraufgabe:
+Musizieren ist Teil individueller Lebensgestaltung und ermöglicht vielfältige soziale sowie persönliche musikalische Erfahrungen. Die Vermittlung von Freude und Begeisterung für das Musizieren, die künstlerische Auseinandersetzung mit Musik und gegenseitige Wertschätzung sind essentiell für den Instrumental-/Gesangsunterricht.
 
-Das Angebot im Instrumentalunterricht richtet sich nach den Schwerpunktsetzungen der jeweiligen Schule.
+Der Gegenstand Instrumentalmusik und Gesang ist geprägt durch die Situation, dass Schülerinnen und Schüler mit unterschiedlichen Niveaus beginnen. Die Bandbreite kann von der Anfängerin/vom Anfänger bis zur fortgeschrittenen Instrumental- oder Gesangsschülerin/zum fortgeschrittenen Instrumental- oder Gesangsschüler reichen.
 
-Der Instrumentalunterricht bzw. Vokalunterricht soll sowohl unter fachspezifischen als auch unter fächerübergreifenden Aspekten zu musikalischer Erlebnisfähigkeit führen und Fertigkeiten, Fähigkeiten und Kenntnisse vermitteln. Instrumentales und vokales Musizieren soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die Berufswahl erkannt werden.
+Wesentliche Ziele des Instrumental-/Gesangsunterrichts sind Erwerb und Festigung von Kompetenzen in den Bereichen Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren. Diese werden anhand der von der Lehrkraft ausgewählten und festgelegten Inhalte des thematischen Schwerpunkts des jeweiligen Semesters bzw. der 5. Klasse erreicht. Mögliche Inhalte sind in den thematischen Schwerpunkten exemplarisch angeführt.
 
-Innerhalb dieser Aufgaben sind folgende Lehrziele zu berücksichtigen:
+### Beiträge zu den Bildungsbereichen
 
-- – Prozess- und zielorientierter Erwerb instrumentaltechnischer Fertigkeiten in Verbindung mit musikalischer Ausdrucksfähigkeit auf Grundlage der individuellen Voraussetzungen der Schülerinnen und Schüler
+Mensch und Gesellschaft
 
-- – Aneignung und Anwendung musikkundlicher Kenntnisse in ständiger Verbindung mit Musikerziehung
+Der Instrumental-/Gesangsunterricht soll das Erkennen der vielfältigen Aspekte von Musik in den unterschiedlichsten Lebensbereichen ermöglichen. Er soll Einblick in die Bereiche öffentliches Kulturleben, Musik als Wirtschaftsfaktor, Berufswelt Musik, Jugendkultur, Freizeit, Konsum und Unterhaltung sowie neue Medien vermitteln. Dadurch soll ein wesentlicher Beitrag zur Entwicklung eines Kulturverständnisses geleistet werden, das von Toleranz und Kritikfähigkeit geprägt ist.
 
-- – bewusster und reflektierender Umgang mit Musik
+Natur und Technik
 
-- – kreativer und improvisatorischer Einsatz des Instruments bzw. der Stimme
+Im Instrumental-/Gesangsunterricht soll das Verständnis für akustische Phänomene, Klang und Funktionsweise von Instrumenten/Stimme sowie neue Medien gefördert werden.
 
-- – Einblick in die vielfältigen Möglichkeiten des praktischen Musizierens in verschiedenen Stilen und Besetzungen
+Gesundheit und Bewegung
 
-- – Fähigkeit zu musikspezifischer Teamarbeit
+Die Schülerinnen und Schüler sollen Musik als persönliche Bereicherung erfahren. Die Beschäftigung mit Musik trägt zu einer Steigerung kognitiver Fähigkeiten bei und fördert die psychische Gesundheit. Die Anwendung stimmtechnischer Grundlagen im Gesangsunterricht sowie bewusstes Hörverhalten tragen zu einer gesunden Lebensführung bei.
 
-- – über die Schule hinausgehende aktive Teilnahme am regionalen Musikleben
+Kreativität und Gestaltung
 
-### Beiträge zu den Bildungsbereichen:
+Das Musizieren soll die Entwicklung von Fantasie und Kreativität sowie die Entwicklung eines Bewusstseins für künstlerisches Gestalten fördern. Die dabei gewonnenen Erfahrungen aus individueller Leistung und musikalischen Gruppenprozessen sollen den Prozess musikalischer Bildung und Identitätsfindung unterstützen.
 
-Wie im Pflichtgegenstand Musikerziehung (Anlage A).
+### Didaktische Grundsätze (5. bis 8. Klasse):
 
-### Didaktische Grundsätze:
+Ziel eines umfassenden Instrumental-/Gesangsunterrichts ist einerseits der Erwerb instrumentaler/sängerischer Fähigkeiten und Fertigkeiten sowie musikkundlichen Wissens und andererseits die Entwicklung differenzierter musikalischer Ausdrucksfähigkeit in Verbindung mit Reflexionsvermögen, Selbstständigkeit und Kreativität. Das Erlernen eines Instruments/des Singens fördert zudem die Persönlichkeitsentwicklung und stärkt Selbstwert und Identität.
 
-Die technisch -musikalischen Anforderungen für die einzelnen Instrumente sind den Voraussetzungen der Schülerinnen und Schüler entsprechend in einzelnen Leistungsstufen und Literatur-Schwierigkeitsgraden zu definieren.
+Selbstdisziplin und Konzentration sind Voraussetzungen für kontinuierliche, erfolgreiche Übetätigkeit und lassen positive Auswirkungen auf Motivation und zielstrebiges Handeln erwarten.
 
-Im Instrumentalunterricht bzw. Vokalunterricht ist die individuelle Förderung der Schülerinnen und Schüler besonders zu beachten. Die Schülerinnen und Schüler einer Leistungsstufe sind nach Möglichkeit in einer Gruppe zusammenzufassen; dies ist auch schulstufenübergreifend möglich.
+Interne und öffentliche Auftrittsmöglichkeiten, die Mitwirkung am regionalen Musikleben, Begegnungen mit Kunstschaffenden, die Zusammenarbeit mit Kulturinstitutionen, Konzertbesuche, Exkursionen und Musik-Projektwochen oder -tage bereichern und ergänzen die Unterrichtsarbeit.
 
-Auf den Lehrstoff des Pflichtgegenstandes Musikerziehung ist praktisch Bezug zu nehmen.
+Im Zentrum des Instrumental-/Gesangsunterrichts steht das Musizieren. Wesentlich ist die methodisch-didaktische Ausrichtung des Unterrichts auf die Gruppe. Die kontinuierliche Verknüpfung des Musizierens mit musiktheoretischem Wissen bildet dabei die Grundlage instrumental-/gesangspädagogischer Arbeit. Die individuellen Voraussetzungen der Schülerinnen und Schüler sowie die verschiedenen instrumenten- und gesangsspezifischen Aspekte sind zu berücksichtigen. Neue Medien sind in ihren vielfältigen Möglichkeiten zu nutzen.
 
-Spielerische und kreative Elemente sind einzubringen. Bewegung, rhythmische Übungen und Singen (im Vokalunterricht ein Instrument) sind als Lernhilfen einzusetzen. Neue Medien sind in ihren vielfältigen Möglichkeiten zu nutzen.
+In jedem Semester sind Auftritte, beispielsweise im Rahmen von klasseninternen Vorspielen, Elternabenden, Schulfeiern und Schulkonzerten vorzusehen. Für Beurteilung, Reflexion und Sicherung des Unterrichtsertrages ist eine kontinuierliche schriftliche Dokumentation des Unterrichts, beispielsweise in Form eines Portfolios, eines Lerntagebuchs oder einer Repertoiremappe notwendig.
 
-Übetechniken zum eigenständigen Erarbeiten von Literatur sind zu vermitteln. Gemeinsames Musizieren, auch in gemischten Besetzungen, ist im Unterricht umzusetzen. Die Literatur ist so zu wählen, dass sie fordert, aber nicht überfordert. Auf musikalische Genauigkeit in Verbindung mit künstlerischem Ausdruck und stilistischem Verständnis ist besonderer Wert zu legen.
+### Kompetenzmodell
 
-Interne und öffentliche Auftrittsmöglichkeiten fördern das Selbstbewusstein und die Präsentationskompetenz. Begegnungen mit Kunstschaffenden und die Zusammenarbeit mit Kulturinstitutionen sind wahrzunehmen. Schulveranstaltungen wie insbesondere Konzertbesuche, Exkursionen und Musik-Projektwochen oder -tage ergänzen die Unterrichtsarbeit.
+Musizieren als zentrales Handlungsfeld des Instrumental-/Gesangsunterrichts umfasst die vier Kompetenzbereiche:
 
-### Lehrstoff:
+- – Hören und Erfassen
 
-### 1. bis 8. Klasse:
+- – Erwerben instrumentaler/sängerischer Fertigkeiten
+
+- – Interpretieren und Gestalten
+
+- – Wissen und Reflektieren.
+
+Die für den Instrumental-/Gesangsunterricht relevanten Kompetenzen werden in Verbindung mit der musizierten Literatur in den Semestern bzw. in der 5. Klasse erarbeitet und ständig weiterentwickelt. Die Semester beinhalten folgende thematische Schwerpunkte:
+
+- – Instrument/Stimme
+
+- – Üben
+
+- – Analyse
+
+- – Musikgeschichte/Stilkunde
+
+- – Improvisation/Interpretation
+
+- – instrumentprägende Komponistinnen und Komponisten und Interpretinnen und Interpreten
+
+Je einer der thematischen Schwerpunkte wird in jedem Semester bzw. in der 5. Klasse in den Vordergrund gestellt. Neben diesem fließen auch die übrigen Schwerpunkte ständig in die praktische Arbeit mit ein. Das 8. Semester wird zur Erweiterung, Vertiefung und persönlichen Schwerpunktsetzung genutzt.
+
+### Fachspezifische dynamische Kompetenzen
+
+Der Unterricht in Instrumentalmusik und Gesang unterstützt die Entwicklung folgender dynamischer Kompetenzen:
+
+- – in der Gruppe musizieren
+
+- – selbstständig, eigenverantwortlich und kontinuierlich üben
+
+- – Arbeits- und Übeprozesse in der Gruppe mitgestalten
+
+- – Leitungsfunktionen im Ensemble übernehmen
+
+- – Präsentationen vorbereiten und moderieren
+
+- – eigene Stärken einschätzen und konstruktiv in die Gruppe einbringen
+
+- – Feedback geben und annehmen
+
+- – Strategien für das eigene Zeitmanagement erstellen
+
+- – die Gefahr von Hörschäden im Zusammenhang mit Musikausübung und -konsum abschätzen
+
+- – aktuelle Technologien und Medien nutzen und einsetzen
+
+- – Emotionen/Gefühle durch das eigene Musizieren vermitteln
+
+- – sich auf Präsentationen mental und körperlich vorbereiten
+
+- – sich in Aufführungssituationen adäquat verhalten
+
+### Lehrstoff (1. bis 4. Klasse):
 
 ### Allgemeiner Teil
 
@@ -404,28 +456,312 @@ Vokalunterricht
 
 Übungen zu Zwerchfellatmung und Atemreflex, weichem Einsatz, Register- und Vokalausgleich, Vokalbildungsübungen unter besonderer Berücksichtigung der individuellen Stimmentwicklung, textierte Übungen, Sprach-, Wort- und Klangspiele, selbstständiges Finden von Zusatzstimmen, Mikrofonsingen, Vocal-Percussion
 
+### Bildungs- und Lehraufgabe, Lehrstoff (5. bis 8. Klasse):
+
+### Semesterübergreifende Kompetenzen
+
+Die hier angeführten, für alle Semester gleichlautenden Kompetenzen, sind mit dem thematischen Schwerpunkt des jeweiligen Semesters bzw. der 5. Klasse zu verknüpfen. Sie sind nach Komplexität und Anspruchsniveau zu differenzieren. Aus dieser Differenzierung ergibt sich eine individuelle, beurteilungsrelevante Progression innerhalb der semesterübergreifenden Kompetenzen.
+
+- a) Hören und Erfassen
+
+- – beim Musizieren und Singen aufeinander hören
+
+- – intonieren
+
+- – Klänge differenziert wahrnehmen
+
+- – musikalische Parameter und Gestaltungsmittel erkennen und unterscheiden
+
+- – formale Abläufe mitverfolgen
+
+- – Musik in ihrer Komplexität wahrnehmen und beschreiben
+
+- b) Erwerben instrumentaler/sängerischer Fertigkeiten
+
+- – grundlegende instrumenten-/gesangsspezifische Fertigkeiten vorweisen
+
+- – musikalische Gestaltungsmöglichkeiten anwenden
+
+- – den Körper bewusst wahrnehmen und einsetzen
+
+- – differenzierte Spielweisen auf dem Instrument einsetzen
+
+- – verschiedene Übetechniken anwenden
+
+- – vom Blatt spielen/singen
+
+- – Literatur auswendig spielen/singen
+
+- – das gewählte Instrument stimmen (gilt für Zupfinstrumente, Streichinstrumente, Blasinstrumente, gestimmte Schlaginstrumente, Hackbrett)
+
+- c) Interpretieren und Gestalten
+
+- – eigene Ideen entwickeln und musikalisch darstellen
+
+- – Klänge instrumenten-/gesangsspezifisch gestalten
+
+- – Notentext verstehen, deuten und umsetzen
+
+- – entsprechende stilistische Kenntnisse in vielfältiger Literatur anwenden
+
+- – improvisieren
+
+- – sich künstlerisch präsentieren
+
+- d) Wissen und Reflektieren
+
+- – musiktheoretisches und musikgeschichtliches Wissen anwenden
+
+- – Wissen über Bauweise, Funktion und Pflege des Instruments/der Stimme anwenden
+
+- – instrumenten-/gesangsspezifische Literaturkenntnisse vorweisen
+
+- – musikalisches Fachvokabular verstehen und anwenden
+
+- – Komponistinnen und Komponisten und Interpretinnen und Interpreten in einen instrumenten- /gesangsspezifischen Kontext stellen
+
+- – musikalische Qualitäten erkennen und darüber reflektieren
+
+- – Unterrichtsinhalte dokumentieren
+
+### 5. Klasse (1. und 2. Semester)
+
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Instrument/Stimme
+
+Exemplarische Inhalte
+
+- – instrumenten- und gesangsspezifisches Wissen
+
+- – musikalische Gestaltungsmöglichkeiten
+
+- – Körperbewusstsein – Atmung – Haltung
+
+- – Klanggestaltung und Tonbildung
+
+- – Pflege des Instruments bzw. der Stimme
+
+- – Bau und Entwicklung der jeweiligen Instrumente
+
+- – physiologische Grundlagen der Stimme
+
+- – Stimmungen der Instrumente
+
+- – allgemeine Musiklehre in Verbindung mit dem Musizieren
+
+- – elementare Musikkunde in Verbindung mit dem Musizieren
+
+- – musikalische Fachausdrücke
+
+- – Notationsformen
+
+- – Rhythmen
+
+- – harmonische Strukturen
+
+### 6. Klasse
+
+### 3. Semester – Kompetenzmodul 3
+
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Üben
+
+Exemplarische Inhalte
+
+- – verschiedene Übetechniken
+
+- – Strategien des Übens
+
+- – spiel- und gesangstechnische Fertigkeiten
+
+- – zielgerichtete Übeprozesse – individuell und in der Gruppe
+
+- – Reflexion individuellen Übeverhaltens
+
+- – Mentales Üben
+
+- – Übeplan/Übetagebuch
+
+- – Haltungs-, Lockerungs- und Entspannungsübungen
+
+- – Planung und Durchführung von Auftritten und Präsentationen
+
+### 4. Semester – Kompetenzmodul 4
+
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren:
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Analyse
+
+Exemplarische Inhalte
+
+- – Erfassen und Beschreiben von musikalischen Abläufen
+
+- – formaler Aufbau von Musikstücken
+
+- – rhythmische und melodische Strukturen
+
+- – motivisch – thematische Aspekte
+
+- – harmonische Zusammenhänge
+
+### 7. Klasse
+
+### 5. Semester – Kompetenzmodul 5
+
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren:
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Musikgeschichte/Stilkunde
+
+Exemplarische Inhalte
+
+- – Verbindung musikhistorischer Zusammenhänge mit der musizierten Solo- und Ensembleliteratur
+
+- – Stilkunde und Aufführungspraxis anhand der musizierten Literatur
+
+- – historische Aufführungspraxen
+
+- – Spieltechniken in Pop und Jazz
+
+- – zeitgenössische Klangsprachen
+
+- – Phrasierungen
+
+- – Verzierungen
+
+- – stilistisch adäquate Tongebung
+
+### 6. Semester – Kompetenzmodul 6
+
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Improvisation/Interpretation
+
+Exemplarische Inhalte
+
+- – Improvisation nach rhythmischen und melodischen Mustern
+
+- – Improvisation über harmonische Muster
+
+- – eigenständige Interpretationen
+
+- – verschiedene Notationen (zB Akkordsymbole, Tabulaturen, graphische Notation)
+
+- – Interpretationsvergleiche
+
+- – Coverversionen
+
+- – Standards
+
+- – Solokadenzen
+
+- – Arrangements
+
+### 8. Klasse – Kompetenzmodul 7
+
+### 7. Semester
+
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Instrumentprägende Komponistinnen und Komponisten und Interpretinnen und Interpreten
+
+Exemplarische Inhalte
+
+- – Biographien relevanter Komponistinnen und Komponisten und Interpretinnen und Interpreten
+
+- – Entstehungsgeschichte von bahnbrechenden Werken
+
+- – herausragende Interpretinnen und Interpreten
+
+- – Werkverzeichnisse
+
+- – Diskographien
+
+### 8. Semester
+
+Hören und Erfassen, Erwerben instrumentaler/sängerischer Fertigkeiten, Interpretieren und Gestalten, Wissen und Reflektieren
+
+- – siehe semesterübergreifende Kompetenzen
+
+Thematischer Schwerpunkt
+
+- – Erweiterung, Vertiefung, persönliche Schwerpunkte
+
+Exemplarische Inhalte
+
+- – Persönliche Schwerpunktsetzungen aus den Inhalten der Oberstufe
+
+- – Themenzentrierte Querschnitte
+
+- – Eigenkompositionen
+
 ### BILDNERISCHE ERZIEHUNG
 
 Wie Lehrplan des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung, Anlage A/m1.
 
-### INSTRUMENTALUNTERRICHT
+## INSTRUMENTALMUSIK UND GESANG
 
-### Bildungs- und Lehraufgabe:
+## (Wahlpflichtgegenstand)
+
+### Bildungs- und Lehraufgabe (für alle Klassen):
 
 Das Ziel des Wahlpflicht-Unterrichts ist, den Schülerinnen und Schülern gemäß ihrer Interessen eine Erweiterung bzw. Vertiefung ihres Bildungshorizontes zu bieten.
 
-### Didaktische Grundsätze:
+### Didaktische Grundsätze (für alle Klassen):
 
-Didaktische Hinweise sind dem Abschnitt “Stärken von Selbsttätigkeit und Eigenverantwortung” des zweiten Teiles zu entnehmen.
+Es gelten die allgemeinen didaktischen Grundsätze, Abschnitt „Stärken von Selbsttätigkeit und Eigenverantwortung“ des Zweiten Teiles sowie die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze.
 
-Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besonderen Maße anzuwenden, vor allem die Ausführungen zum handlungsorientierten Unterricht.
+Zusätzlich gilt: Der Fokus liegt auf dem Musizieren in Ensembles und/oder auf der individuellen Vertiefung und Erweiterung der instrumentalen/sängerischen Fähigkeiten und Fertigkeiten. Ensembles können sich aus unterschiedlichen oder gleichen Instrumenten/Gesang zusammensetzen. Der Bogen spannt sich dabei von kleineren oder größeren Ensembles, Kammermusikformationen über Vokalensembles bis hin zu Bands. Die Möglichkeit, das Instrument/die Stimme im Ensemble in unterschiedlichen musikalischen Funktionen einzusetzen sowie neue Instrumente kennenzulernen, kann eine wertvolle und bereichernde Erfahrung für die Entwicklung junger Instrumentalistinnen und Instrumentalisten bzw. Sängerinnen und Sänger sein.
 
-Die individuellen musikpraktischen Fertigkeiten und künstlerischen Fähigkeiten der Schülerinnen und Schüler sowie die musikalischen Schwerpunkte der Lehrerinnen und Lehrer sind in Themenwahl und Unterricht zu berücksichtigen.
+Im Sinne der Erstellung der Themenbereiche für die Reifeprüfung sowie für die Leistungsbeurteilung ist eine ausführliche Unterrichtsplanung und Unterrichtsdokumentation unerlässlich.
 
-Besonderes Augenmerk ist auf die Qualität und die Vielfalt des musikalischen Geschehens zu legen. Musizieren in gemischten Besetzungen (vokal bzw. instrumental) sowie die Verknüpfung mit anderen künstlerischen Disziplinen soll ist umzusetzen. Die Zusammenarbeit mit regionalen Kulturinstitutionen, mit Kunstschaffenden und Fachleuten ist verstärkt wahrzunehmen.
+Es gilt das Kompetenzmodell des Pflichtgegenstandes Instrumentalmusik und Gesang.
 
-Schulinterne und öffentliche Auftrittsmöglichkeiten fördern das Selbstbewusstein und die Präsentationskompetenz.
+### Bildungs- und Lehraufgabe, Lehrstoff:
 
-### Lehrstoff:
+Wie im Lehrplan des Pflichtgegenstandes Instrumentalmusik und Gesang im betreffenden Semester der besuchten Schulstufe. Die Schwerpunktsetzung ergibt sich aus der gewählten Literatur des jeweiligen Semesters.
 
-Wie Lehrplan des Pflichtgegenstandes Instrumentalunterricht.
+Darüber hinaus:
+
+Semesterübergreifender thematischer Schwerpunkt
+
+- – Erweiterung, Vertiefung, Musizieren im Ensemble
+
+Exemplarische Inhalte
+
+- – Themenzentrierte Querschnitte
+
+- – Eigenkompositionen
+
+- – Ensembleliteratur
+
+- – Sololiteratur
+
+- – Kammermusik
+
+- – Coverversionen und Arrangements
