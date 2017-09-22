@@ -332,6 +332,10 @@ sofern alle diese Arbeiten aus Gründen der Sicherheit der Allgemeinheit bzw. de
 
 Belieferung von während der Wochenend- und Feiertagsruhe durchgeführten gesetzlich erlaubten öffentlichen Bauvorhaben, der Betrieb der Mischanlage und das Abfüllen in die Fahrmischer.
 
+- 4. Gleitbauarbeiten
+
+Gleitbauarbeiten (z. B. bei der Neuerrichtung von Silos), die aus bautechnischen Gründen einen kontinuierlichen Arbeitsablauf von mehr als 152 Stunden erfordern.
+
 ### VI. Leder und Textil
 
 - 1. Gerberei
