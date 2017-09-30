@@ -52,9 +52,9 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40186537/image001.png | 30 3) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40197915/image001.png | 30 3) | (IVa) IV (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186537/image002.png | 7-12 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40197915/image002.png | 7-12 | IV |
 
 | Bewegung und Sport | 12-16 | (IVa) |
 
@@ -72,7 +72,7 @@ ___________________________
 
 1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
 
-1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
@@ -114,9 +114,9 @@ Wie Anlage A.
 
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Instrumentalunterricht Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40186537/image001.png | 30 2) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40197915/image001.png | 30 2) | (IVa) IV (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186537/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40197915/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -184,7 +184,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40186537/image004.png |
+| /Dokumente/Bundesnormen/NOR40197915/image004.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 

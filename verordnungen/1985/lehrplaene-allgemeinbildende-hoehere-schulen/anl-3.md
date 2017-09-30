@@ -202,7 +202,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40186570/image001.png | 3 | /Dokumente/Bundesnormen/NOR40186570/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40197917/image001.png | 3 | /Dokumente/Bundesnormen/NOR40197917/image001.png | (+2) | (IVa) |
 
 | 2 3) | 2 3) | +4 |
 
@@ -212,7 +212,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40186570/image002.png |
+| /Dokumente/Bundesnormen/NOR40197917/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -250,7 +250,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40186570/image001.png | 3 | /Dokumente/Bundesnormen/NOR40186570/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40197917/image001.png | 3 | /Dokumente/Bundesnormen/NOR40197917/image001.png | (+2) | (IVa) |
 
 | 2 3) | 2 3) | +4 |
 
@@ -260,7 +260,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40186570/image002.png |
+| /Dokumente/Bundesnormen/NOR40197917/image002.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -302,7 +302,7 @@ Der Unterricht auf der Übergangsstufe soll die Schüler, die aufgrund der mitge
 
 Durch die systematische Vermittlung der Grundlagen einer effektiven Lerntechnik soll vor allem den älteren Schülern eine angemessene Hilfe für die Bewältigung des Lehrstoffes geboten werden.
 
-Den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung und Leibesübungen kommt auch die Bedeutung eines Ausgleiches durch musische Bildung und körperliche Übung zu.
+Den Pflichtgegenständen Musikerziehung, Bildnerische Erziehung und Bewegung und Sport kommt auch die Bedeutung eines Ausgleiches durch musische Bildung und körperliche Übung zu.
 
 ### Didaktische Grundsätze:
 
@@ -368,7 +368,7 @@ Gesundheit und Bewegung
 
 Bewusstmachen der politisch-gesellschaftlich-religiösen Bedeutung von Sport und des agonalen Gedankens in der Antike und ihrer Wirkung bis in die Gegenwart
 
-Die grundlegenden Kompetenzen des Fachs Latein manifestieren sich im Übersetzen von lateinischen Originaltexten und im Lösen von Arbeitsaufgaben.
+Die grundlegenden Kompetenzen des Fachs Griechisch manifestieren sich im Übersetzen von griechischen Originaltexten und im Lösen von Arbeitsaufgaben.
 
 ### Didaktische Grundsätze (6. bis 8. Klasse):
 

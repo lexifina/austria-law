@@ -432,7 +432,7 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 
 ### In Deutsch und in allen Fremdsprachen
 
-| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten | Dauer pro Schularbeit in Minuten |
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
 
 | 5. und 6. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
 
@@ -442,7 +442,7 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 
 ### In Mathematik
 
-| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten | Dauer pro Schularbeit in Minuten |
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
 
 | 5. bis 7. | 200 bis 400 | 3 bis 5 mindestens eine pro Semester | 50 bis 100 mindestens eine 100-minütig |
 
@@ -450,7 +450,7 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 
 ### In Darstellende Geometrie
 
-| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten | Dauer pro Schularbeit in Minuten |
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
 
 | 7. | 200 bis 300 | 2 – 3 mindestens eine pro Semester | 50 bis 100 mindestens eine 100-minütig |
 
@@ -458,7 +458,7 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 
 ### In Physik und in Biologie und Umweltkunde
 
-| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl | Dauer pro Schularbeit in Minuten |
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
 
 | 7. | 150 bis 200 | 2 – 3 mindestens eine pro Semester | 50 bis 100 mindestens eine 100-minütig |
 
@@ -674,13 +674,13 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40192783/image001.png | - | - | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40197914/image001.png | – | – | 3-6 | IV |
 
 | Textiles Werken 4) |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
-| Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
+| Verbindliche Übungen Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -704,7 +704,7 @@ __________________________
 
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 4) Als alternativer Pflichtgegenstand.
 
@@ -744,7 +744,7 @@ __________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40192783/image001.png | 2 | 2 | - | - | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 | 2 | – | – | 4 | IV |
 
 | Textiles Werken 2) |
 
@@ -780,7 +780,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
 | Ernährung und Haushalt | 2-8 5) |
 
-| Instrumentalunterricht | 2-8 5) |
+| Instrumentalmusik und Gesang | 2-8 5) |
 
 | Kurzschrift | 2-8 5) |
 
@@ -910,7 +910,7 @@ ________________________
 
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-5) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+5) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 6) Als alternativer Pflichtgegenstand.
 
@@ -950,7 +950,7 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40192783/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1072,7 +1072,7 @@ _________________________
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40192783/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 7-14 | IV |
 
 | Textiles Werken 4) |
 
@@ -1104,7 +1104,7 @@ _____________________
 
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 - 4) Als alternativer Pflichtgegenstand.
 
@@ -1142,7 +1142,7 @@ _____________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40192783/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1176,7 +1176,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
 | Ernährung und Haushalt | 2-8 5) |
 
-| Instrumentalunterricht | 2-8 5) |
+| Instrumentalmusik und Gesang | 2-8 5) |
 
 | Kurzschrift | 2-8 5) |
 
@@ -1300,7 +1300,7 @@ ______________________________________
 
 1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung nach folgenden Kriterien zu erfolgen:
 
-Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 2) Mindestens zwei Wochenstunden pro Klasse.
 
@@ -1338,7 +1338,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40192783/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40192783/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40197914/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1346,7 +1346,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40192783/image002.png |
+| /Dokumente/Bundesnormen/NOR40197914/image002.png |
 
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 
@@ -1418,7 +1418,7 @@ ___________________
 
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 2) Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
 
@@ -1462,7 +1462,7 @@ ___________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40192783/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40192783/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40197914/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1470,7 +1470,7 @@ ___________________
 
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
 
-| /Dokumente/Bundesnormen/NOR40192783/image003.png |
+| /Dokumente/Bundesnormen/NOR40197914/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 
@@ -1546,7 +1546,7 @@ _________________________
 
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
-1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 2) Mindestens zwei Wochenstunden pro Klasse.
 
@@ -1584,7 +1584,7 @@ _________________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40192783/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40192783/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40197914/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1592,7 +1592,7 @@ _________________________
 
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
 
-| /Dokumente/Bundesnormen/NOR40192783/image003.png |
+| /Dokumente/Bundesnormen/NOR40197914/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 
@@ -2168,7 +2168,7 @@ Waj`daber Mosche, Adonaj-Adonaj, Hallel, besonders die ersten zwei Psalmen Halle
 
 5. Klasse:
 
-Pentateuch . Fünftes Buch Mosis: Ermahnung zur Anhänglichkeit an Gott (Kap. 4, V. 1 — 8); die zehn Gebote (Kap. 5, V. 6—18); Gottes ist der Sieg (Kap. 9, V. 4—5); das Wesen der Gottesverehrung und ihre Bestätigung gegenüber allen Menschen, besonders den Fremden und Schwachen (Kap. 10, V. 12—22); die Zehentpflicht (Kap. 14, V. 22, 23); soziale Gesetze (Kap. 15, V. 1 — 18); die Wallfahrtsgesetze (Kap. 16, V. 1—20); Fortsetzung der sozialen Gesetze (Kap. 24, V. 10—22); Dankbarkeit gegen Gott und die Möglichkeit der Erfüllung seiner Gebote (Kap. 30, V. 1 — 14).
+Pentateuch . Fünftes Buch Mosis: Ermahnung zur Anhänglichkeit an Gott (Kap. 4, V. 1 – 8); die zehn Gebote (Kap. 5, V. 6–18); Gottes ist der Sieg (Kap. 9, V. 4–5); das Wesen der Gottesverehrung und ihre Bestätigung gegenüber allen Menschen, besonders den Fremden und Schwachen (Kap. 10, V. 12–22); die Zehentpflicht (Kap. 14, V. 22, 23); soziale Gesetze (Kap. 15, V. 1 – 18); die Wallfahrtsgesetze (Kap. 16, V. 1–20); Fortsetzung der sozialen Gesetze (Kap. 24, V. 10–22); Dankbarkeit gegen Gott und die Möglichkeit der Erfüllung seiner Gebote (Kap. 30, V. 1 – 14).
 
 Gebetbuch . Aus den Gebeten für das Neujahrsfest und den Versöhnungstag; Uwechen ten Pachdecho, elohenu welauhe awaussenu melauch, mechal owinu malkenu, olenu.
 
@@ -2192,7 +2192,7 @@ Hebräische Grammatik und die lebendige hebräische Sprache je nach den Vorkennt
 
 Bibel im Urtext:
 
-Ergänzung und Vertiefung der bereits durchgenommenen Pentateuchstellen (2. Buch Mosis, Kap. 22, Vers 2—30; Kap. 23, Vers 1 — 17).
+Ergänzung und Vertiefung der bereits durchgenommenen Pentateuchstellen (2. Buch Mosis, Kap. 22, Vers 2–30; Kap. 23, Vers 1 – 17).
 
 Geschichte :
 
@@ -2206,9 +2206,9 @@ Hebräische Grammatik und die lebendige hebräische Sprache je nach den Vorkennt
 
 Bibel im Urtext:
 
-3. Buch Mosis, Kap. 19, Vers 1—4, 9—18, 30-37; Kap. 26, Vers 3—13.
+3. Buch Mosis, Kap. 19, Vers 1–4, 9–18, 30-37; Kap. 26, Vers 3–13.
 
-5. Buch Mosis, Kap. 30, Vers 11—20.
+5. Buch Mosis, Kap. 30, Vers 11–20.
 
 Geschichte :
 
@@ -6494,13 +6494,15 @@ Schreiben
 
 - – über Erfahrungen, Gefühle und Ereignisse berichten können
 
+- – für Ansichten, Pläne oder Handlungen Begründungen oder Erklärungen geben können
+
 6. Klasse
 
 3. Semester – Kompetenzmodul 3
 
 Hören
 
-- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, wenn klar artikuliert und mit vertrautem Akzent gesprochen wird
 
 Lesen
 
@@ -6530,7 +6532,7 @@ Schreiben
 
 Hören
 
-- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, sofern klar artikuliert und mit vertrautem Akzent gesprochen wird*
+- – unkomplizierte Sachinformationen über gewöhnliche alltags-, berufs- oder ausbildungsbezogene Themen verstehen und dabei die Hauptaussagen und Einzelinformationen erkennen können, wenn klar artikuliert und mit vertrautem Akzent gesprochen wird*
 
 - – in Filmen und Radiosendungen zu Themen von persönlichem Interesse einen großen Teil verstehen, wenn relativ langsam und deutlich gesprochen wird
 
@@ -6584,7 +6586,7 @@ Schreiben
 
 - – mit einer gewissen Sicherheit größere Mengen von Sachinformationen über vertraute Routineangelegenheiten und über weniger routinemäßige Dinge zusammenfassen, darüber berichten und dazu Stellung nehmen können
 
-- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können*
+- – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen und einigermaßen präzise ein Problem erklären können sowie die eigene Meinung dazu ausdrücken können
 
 6. Semester – Kompetenzmodul 6
 
@@ -6594,7 +6596,7 @@ Hören
 
 Lesen
 
-- – die Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können
+- – Hauptaussagen von inhaltlich und sprachlich komplexen Texten, auch literarischen, zu konkreten und abstrakten Themen verstehen können
 
 - – Texte zu aktuellen Fragen verstehen können, in denen die Schreibenden eine bestimmte Haltung oder einen bestimmten Standpunkt vertreten
 
@@ -6788,7 +6790,7 @@ An Gesprächen teilnehmen und zusammenhängendes Sprechen
 
 - – die eigene Meinung und Gefühle (zB Überraschung, Freude, Interesse) sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
 
-- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung zu vertrauten Themen (auch Filme und literarische Texte) geben können, wobei einzelne Punkte linear aneinander gereiht werden
+- – relativ flüssig eine unkomplizierte, aber zusammenhängende Beschreibung, auch in Form einer Präsentation, zu vertrauten Themen (auch Filme und literarische Texte) geben können, wobei einzelne Punkte linear aneinander gereiht werden
 
 - – Vergleiche anstellen können
 
@@ -6834,6 +6836,8 @@ Schreiben
 
 - – Informationen und Gedanken zu konkreten wie abstrakten Themen, auch kulturellen (zB Musik, Filme, literarische Texte), mitteilen, einigermaßen präzise ein Problem erklären sowie die eigene Meinung dazu ausdrücken können
 
+- – für Ansichten, Pläne oder Handlungen Begründungen oder Erklärungen geben können
+
 8. Klasse – Kompetenzmodul 7
 
 7. Semester
@@ -6858,7 +6862,7 @@ An Gesprächen teilnehmen und zusammenhängendes Sprechen
 
 - – ein Gespräch oder eine Diskussion aufrechterhalten und dabei kurz zu den Standpunkten anderer Stellung nehmen, Vergleiche anstellen und verschiedene Möglichkeiten angeben können
 
-- – Gedanken zu eher abstrakten kulturellen Themen ausdrücken und sich darüber austauschen können (zB zu Filmen, literarischen Texten, Musik)
+- – Gedanken zu eher abstrakten, auch kulturellen Themen ausdrücken und sich darüber austauschen können (zB zu Filmen, literarischen Texten, Musik)
 
 - – über eigene Erfahrungen berichten und dabei die eigenen Gefühle und Reaktionen beschreiben können
 
@@ -7480,7 +7484,7 @@ Gesundheit und Bewegung
 
 Bewusstmachen der politisch-gesellschaftlich-religiösen Bedeutung von Sport und des agonalen Gedankens in der Antike und ihrer Wirkung bis in die Gegenwart
 
-Die grundlegenden Kompetenzen des Fachs Latein manifestieren sich im Übersetzen von lateinischen Originaltexten und im Lösen von Arbeitsaufgaben.
+Die grundlegenden Kompetenzen des Fachs Griechisch manifestieren sich im Übersetzen von griechischen Originaltexten und im Lösen von Arbeitsaufgaben.
 
 ### Didaktische Grundsätze (5. bis 8. Klasse):
 
@@ -7754,6 +7758,8 @@ Historische Methodenkompetenz (Re- und De-Konstruktionskompetenz)
 
 - – Geschichtskarten lesen
 
+- – Die unumgängliche Perspektivität und Intention von historischen Quellen feststellen
+
 Historische Sachkompetenz
 
 - – Die Begriffe/Konzepte „Geschichte“ und „Vergangenheit“ sowie „Quelle“ und „Darstellung“ klären und hinsichtlich ihrer Verwendung differenzieren
@@ -7767,8 +7773,6 @@ Historische Orientierungskompetenz
 Historische Fragekompetenz
 
 - – Fragen, die in Darstellungen der Vergangenheit behandelt werden, herausarbeiten
-
-- – Die unumgängliche Perspektivität und Intention von historischen Quellen feststellen
 
 ### Themenbereiche
 
@@ -8476,17 +8480,17 @@ Funktionen
 
 - – Quadratische Funktionen der Form
 
-/Dokumente/Bundesnormen/NOR40192783/image004.png
+/Dokumente/Bundesnormen/NOR40197914/image004.png
 
   beschreiben und untersuchen können
 
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
 
-/Dokumente/Bundesnormen/NOR40192783/image005.png
+/Dokumente/Bundesnormen/NOR40197914/image005.png
 
   , f(x) =
 
-/Dokumente/Bundesnormen/NOR40192783/image006.png
+/Dokumente/Bundesnormen/NOR40197914/image006.png
 
   , abschnittweise definierte Funktionen
 
@@ -8498,29 +8502,29 @@ Trigonometrie
 
 - – sin(
 
-/Dokumente/Bundesnormen/NOR40192783/image007.png
+/Dokumente/Bundesnormen/NOR40197914/image007.png
 
   ), cos(
 
-/Dokumente/Bundesnormen/NOR40192783/image007.png
+/Dokumente/Bundesnormen/NOR40197914/image007.png
 
   ) und tan(
 
-/Dokumente/Bundesnormen/NOR40192783/image007.png
+/Dokumente/Bundesnormen/NOR40197914/image007.png
 
   ) definieren und am Einheitskreis darstellen können
 
 - – Gleichungen der Form sin(
 
-/Dokumente/Bundesnormen/NOR40192783/image007.png
+/Dokumente/Bundesnormen/NOR40197914/image007.png
 
   ) = c und cos(
 
-/Dokumente/Bundesnormen/NOR40192783/image007.png
+/Dokumente/Bundesnormen/NOR40197914/image007.png
 
   ) = c nach
 
-/Dokumente/Bundesnormen/NOR40192783/image007.png
+/Dokumente/Bundesnormen/NOR40197914/image007.png
 
   lösen können
 
@@ -8530,7 +8534,7 @@ Trigonometrie
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40192783/image008.png
+/Dokumente/Bundesnormen/NOR40197914/image008.png
 
 ²
 
@@ -8542,11 +8546,11 @@ Vektoren und analytische Geometrie in
 
 - – Geraden durch Parameterdarstellungen in
 
-/Dokumente/Bundesnormen/NOR40192783/image009.png
+/Dokumente/Bundesnormen/NOR40197914/image009.png
 
   ² und durch Gleichungen (Normalvektordarstellungen) in
 
-/Dokumente/Bundesnormen/NOR40192783/image009.png
+/Dokumente/Bundesnormen/NOR40197914/image009.png
 
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 
@@ -8576,45 +8580,45 @@ Reelle Funktionen
 
     - – Potenzfunktionen:
 
-/Dokumente/Bundesnormen/NOR40192783/image010.png
+/Dokumente/Bundesnormen/NOR40197914/image010.png
 
     - – Polynomfunktionen:
 
-/Dokumente/Bundesnormen/NOR40192783/image011.png
+/Dokumente/Bundesnormen/NOR40197914/image011.png
 
-/Dokumente/Bundesnormen/NOR40192783/image012.png
+/Dokumente/Bundesnormen/NOR40197914/image012.png
 
     - – Exponentialfunktionen:
 
-/Dokumente/Bundesnormen/NOR40192783/image013.png
+/Dokumente/Bundesnormen/NOR40197914/image013.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40192783/image014.png
+/Dokumente/Bundesnormen/NOR40197914/image014.png
 
     - – Logarithmusfunktionen:
 
-/Dokumente/Bundesnormen/NOR40192783/image015.png
+/Dokumente/Bundesnormen/NOR40197914/image015.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40192783/image016.png
+/Dokumente/Bundesnormen/NOR40197914/image016.png
 
     - – Winkelfunktionen:
 
-/Dokumente/Bundesnormen/NOR40192783/image017.png
+/Dokumente/Bundesnormen/NOR40197914/image017.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40192783/image018.png
+/Dokumente/Bundesnormen/NOR40197914/image018.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40192783/image019.png
+/Dokumente/Bundesnormen/NOR40197914/image019.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40192783/image020.png
+/Dokumente/Bundesnormen/NOR40197914/image020.png
 
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 
@@ -8628,7 +8632,7 @@ Reelle Funktionen
 
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
 
-/Dokumente/Bundesnormen/NOR40192783/image021.png
+/Dokumente/Bundesnormen/NOR40197914/image021.png
 
   , wobei A und B beliebige Mengen sind)
 
@@ -8636,11 +8640,11 @@ Folgen
 
 - – Zahlenfolgen als auf
 
-/Dokumente/Bundesnormen/NOR40192783/image022.png
+/Dokumente/Bundesnormen/NOR40197914/image022.png
 
   bzw.
 
-/Dokumente/Bundesnormen/NOR40192783/image022.png
+/Dokumente/Bundesnormen/NOR40197914/image022.png
 
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 
@@ -8664,11 +8668,11 @@ Reihen
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40192783/image008.png
+/Dokumente/Bundesnormen/NOR40197914/image008.png
 
 ³; Vektoren in
 
-/Dokumente/Bundesnormen/NOR40192783/image008.png
+/Dokumente/Bundesnormen/NOR40197914/image008.png
 
 n
 
@@ -8680,7 +8684,7 @@ n
 
 - – Vektoren in
 
-/Dokumente/Bundesnormen/NOR40192783/image009.png
+/Dokumente/Bundesnormen/NOR40197914/image009.png
 
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 
@@ -8796,7 +8800,7 @@ Grundlagen der Integralrechnung
 
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
 
-/Dokumente/Bundesnormen/NOR40192783/image023.png
+/Dokumente/Bundesnormen/NOR40197914/image023.png
 
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 
@@ -13108,9 +13112,9 @@ Die Schülerinnen und Schüler sollen Sicherheit in der Bedienung von Computern 
 
 Die Schülerinnen und Schüler sollen zur Bewältigung von Aufgaben im privaten Haushalt befähigt werden, wobei der Haushalt in seiner Gesamtheit als Versorgungs-, Wirtschafts- und Sozialbereich zu sehen ist.
 
-### Instrumentalunterricht:
+### Instrumentalmusik und Gesang:
 
-Die Schülerinnen und Schüler sollen Fertigkeiten und Fähigkeiten im Instrumentalspiel erlernen bzw. erwerben, wobei ihnen vielfältige Möglichkeiten des praktischen Musizierens in eigenständiger Betätigung im Solo- und Ensemblespiel eröffnet werden sollen.
+Die Schülerinnen und Schüler sollen Fertigkeiten und Fähigkeiten im Instrumentalspiel und Gesang erlernen bzw. erwerben, wobei ihnen vielfältige Möglichkeiten des praktischen Musizierens in eigenständiger Betätigung im Solo- und Ensemblespiel bzw. im Solo- und Ensemblegesang eröffnet werden sollen.
 
 ### Kurzschrift:
 
@@ -13498,7 +13502,7 @@ Der Lehrplan des Pflichtgegenstandes Griechisch ist sinngemäß anzuwenden.
 
 In Mehrstufenkursen ist im Hinblick auf die verschiedenen von den Schülerinnen und Schülern mitgebrachten Voraussetzungen der Lehrstoff entsprechend zu gliedern.
 
-Wie für den Freigegenstand Latein.
+Wie für den Freigegenstand Griechisch.
 
 ## DARSTELLENDE GEOMETRIE
 
