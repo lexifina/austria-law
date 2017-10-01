@@ -1,127 +1,43 @@
 ### Anlage
 
-### zu § 30 Abs. 1 Z 4
+### zu § 30a Abs. 1 Z 4
 
-### „Rahmenvorgaben für die Begutachtung der Curricula durch den Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung
+| Rahmenvorgaben für die Begutachtung der Curricula durch den Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung |
 
-Der Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung orientiert sich in der Erstellung seiner Stellungnahmen im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der neuen Lehramtsstudien an folgenden Rahmenvorgaben zur Studienarchitektur.
+| Der Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung orientiert sich in der Erstellung seiner Stellungnahmen im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien an folgenden Rahmenvorgaben zur Studienarchitektur: Die Curricula von Bachelor- und Masterstudien für das Lehramt haben kompetenzorientiert gestaltet zu sein. Sie haben die Entwicklung professionsorientierter Kompetenzen wie allgemeiner und spezieller pädagogischer Kompetenzen, fachlicher und didaktischer, inklusiver, interkultureller, interreligiöser und sozialer Kompetenzen, Diversitäts- und Genderkompetenzen und Professionsverständnis zu berücksichtigen sowie ein umfassendes Verständnis für die Bildungsaufgabe zu fördern. |
 
-### Rahmenvorgaben für Lehramtsstudien
+| Rahmenvorgaben für Lehramtsstudien: |
 
-### Für Bachelor- und Masterstudien zur Erlangung eines Lehramtes im Bereich der Primarstufe
+| 1. Für Bachelor- und Masterstudien für das Lehramt Primarstufe |
 
-### Bachelorstudium im Umfang von 240 ECTS-Credits; davon:
+| 1.1. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten; davon: a) 40 bis 50 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; b) 120 bis 130 ECTS-Anrechnungspunkte für Elementar- und Primarstufenpädagogik und didaktik mit Schwerpunkt im jeweiligen Altersbereich (Elementar- oder Primarstufe), wobei der Anteil der Fachdidaktik im Gesamtstudium zumindest 20 % zu umfassen hat; c) 60 bis 80 ECTS-Anrechnungspunkte für den Schwerpunkt: im Rahmen der Inklusiven Pädagogik Sonder- und Heilpädagogik, Interkulturelle Pädagogik, Mehrsprachigkeit, gendersensible Pädagogik etc.; Inklusive Pädagogik ist jedenfalls als Schwerpunkt vorzusehen; für Altersbereiche: Elementarpädagogik; für Sozialpädagogik; fachspezifische Schwerpunkte. Im Curriculum ist im Qualifikationsprofil darzulegen, für welche Einsatzmöglichkeiten sich Absolventinnen und Absolventen des jeweiligen Schwerpunkts qualifizieren. d) pädagogisch-praktische Studien sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
 
-    - – 40 bis 50 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen;
+| 1.2. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS- Anrechnungspunkte im Gesamtstudium enthalten sind; c) pädagogisch praktische Studien sind zu integrieren. Der Anteil an pädagogisch-praktischen Studien muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 40 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind; d) falls nach Absolvierung eines Bachelorstudiums für die Primarstufe die Elementar- und die Primarstufe abgedeckt werden sollen, erhöht sich der Aufwand des Masterstudiums auf mindestens 90 ECTS-Anrechnungspunkte. Für Absolventinnen und Absolventen eines Lehramtsstudiums Sekundarstufe (Allgemeinbildung) kann ein Masterstudium für das Lehramt Primarstufe in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS- Anrechnungspunkten angeboten werden. |
 
-    - – 120 bis 130 ECTS-Credits für Elementar- und Primarstufenpädagogik und –didaktik mit Schwerpunk im jeweiligen Altersbereich (Elementar- oder Primarstufe);
+| 2. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) |
 
-    - – 60 bis 80 ECTS-Credits Schwerpunktsetzung (z. B. in einem fachlichen Bildungsbereich, in Inklusiver Pädagogik, in Sonder- und Heilpädagogik, in Sozialpädagogik, in Mehrsprachigkeit usw.);
+| 2.1. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 40 bis 50 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; b) pro Unterrichtsfach 95 bis 100 ECTS-Anrechnungspunkte für fachbezogene Fachdidaktik und Fachwissenschaften bzw. 190 bis 200 ECTS-Anrechnungspunkte für mehr als zwei einander inhaltlich überschneidende Fächer (kohärentes Fächerbündel); c) oder statt 2. Unterrichtsfach Spezialisierung im Umfang von 95 bis 100 ECTS-Anrechnungspunkten (im Rahmen der Inklusiven Pädagogik: Sonder- und Heilpädagogik, Interkulturelle Pädagogik, Mehrsprachigkeit, gendersensible Pädagogik etc., Medienpädagogik, Berufsorientierung etc.; für Altersbereiche: Primarstufenpädagogik). Inklusive Pädagogik ist jedenfalls als Spezialisierung vorzusehen; d) von den für die fachbezogene Fachdidaktik und Fachwissenschaft vorgesehenen ECTS-Anrechnungspunkten hat der Anteil der Fachdidaktik pro Unterrichtsfach oder Spezialisierung oder kohärentem Fächerbündel im Gesamtstudium zumindest 20 % zu umfassen; e) pädagogisch-praktische Studien sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
 
-    - – pädagogisch-praktische Studien sind zu integrieren.
+| 2.2. Masterstudium im Umfang von mindestens 90 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind; c) im Gesamtstudium müssen mindestens 115 ECTS-Anrechnungspunkte fachbezogene Teile pro Unterrichtsfach oder Spezialisierung bzw. mindestens 230 ECTS-Anrechnungspunkte für mehr als zwei einander inhaltlich überschneidende Fächer (kohärentes Fächerbündel) enthalten sein. d.) von den für die fachbezogene Fachdidaktik und Fachwissenschaft vorgesehenen ECTS-Anrechnungspunkten hat der Anteil der Fachdidaktik pro Unterrichtsfach oder Spezialisierung oder kohärentem Fächerbündel im Gesamtstudium zumindest 20 % zu umfassen; e.) pädagogisch-praktische Studien sind zu integrieren. Der Anteil an pädagogisch-praktischen Studien muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 40 ECTS-Anrechnungspunkte im Gesamtstudium enthalten sind. Für Absolventinnen und Absolventen eines Lehramtsstudiums Primarstufe mit Schwerpunkt in einem fachlichen Bildungsbereich kann ein Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS-Anrechnungspunkten angeboten werden. |
 
-Maximal 60 ECTS-Credits können für Absolventinnen und Absolventen einer BAKIP angerechnet werden.
+| 3. Für Masterstudien für das Lehramt Sekundarstufe (Allgemeinbildung) in nur einem Unterrichtsfach: |
 
-### Masterstudium im Umfang von mindestens 60 ECTS-Credits:
+| 3.1. Zulassungsvoraussetzungen: a) Absolvierung eines fachlich in Frage kommenden Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 180 ECTS-Anrechnungspunkten und b) Nachweis einer facheinschlägigen Berufspraxis im Umfang von mindestens 3.000 Stunden. |
 
-    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
+| 3.2. Masterstudium im Umfang von 120 ECTS-Anrechnungspunkten, davon: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) mindestens 45 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; c) mindestens 23 ECTS-Anrechnungspunkte für Fachdidaktik; d) pädagogisch-praktische Studien im Ausmaß von 30 ECTS- Anrechnungspunkten sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
 
-    - – der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Credits im Gesamtstudium enthalten sind;
+| 4. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Berufsbildung): |
 
-    - – falls nach Absolvierung eines Bachelorstudiums für die Primarstufe die Elementar- und die Primarstufe abgedeckt werden sollen, erhöht sich der Aufwand des Masterstudiums auf mindestens 90 ECTS-Credits.
+| 4.1. Zulassungsvoraussetzungen: a) eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (zB Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS); b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
 
-Für Absolventinnen und Absolventen eines Lehramtsstudiums im Bereich der Sekundarstufe (Allgemeinbildung) kann ein Erweiterungsstudium für die Primarstufe in Form eines weiteren Masterstudiums im Umfang von 120 ECTS-Credits angeboten werden.
+| 4.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; davon können maximal 30 ECTS-Anrechnungspunkten für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; b) 120 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen; davon können maximal 120 ECTS-Anrechnungspunkte für eine mindestens dreijährige facheinschlägige Berufspraxis angerechnet werden; falls keine mindestens dreijährige facheinschlägige Berufspraxis vorliegt, können maximal 60 ECTS-Anrechnungspunkte angerechnet werden; c) 60 ECTS-Anrechnungspunkte für Fachdidaktik; davon können maximal 30 ECTS-Anrechnungspunkte für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; d) pädagogisch-praktische Studien sind zu integrieren. |
 
-### Für Bachelor- und Masterstudien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung)
+| 4.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Spezialisierungen (z B Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.). |
 
-Ein „Studienfach“ bezieht sich im Folgenden immer auf einen Unterrichtsgegenstand im Bereich der Sekundarstufe (Allgemeinbildung).
+| 5. Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung): |
 
-### Bachelorstudium im Umfang von 240 ECTS-Credits; davon:
+| 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
 
-    - – 40 bis 50 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen;
+| 5.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 180 ECTS-Anrechnungspunkte, die aus dem facheinschlägigen Studium angerechnet werden; b) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; c) pädagogisch-praktische Studien sind zu integrieren. |
 
-    - – pro Studienfach 95 bis 100 ECTS-Credits für studienfachbezogene Fachdidaktik und Fachwissenschaften bzw. 190 bis 200 ECTS-Credits für mehr als zwei sich gegenseitig inhaltlich überschneidende Fächer (kohärentes Fächerbündel);
-
-    - – oder statt 2. Studienfach Spezialisierungen im Umfang von 95 bis 100 ECTS Credtis (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.);
-
-    - – pädagogisch-praktische Studien sind zu integrieren.
-
-### Masterstudium im Umfang von mindestens 90 ECTS-Credits:
-
-    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
-
-    - – der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Credits im Gesamtstudium enthalten sind;
-
-    - – im Gesamtstudium müssen mindestens 115 ECTS-Credits studienfachbezogene Teile pro Studienfach enthalten sein.
-
-Für Absolventinnen und Absolventen eines Lehramtsstudiums im Bereich der Primarstufe mit Spezialisierung in einem fachlichen Bildungsbereich kann ein Erweiterungsstudium für die Sekundarstufe (Allgemeinbildung) in Form eines weiteren Masterstudiums im Umfang von mindestens 90 ECTS-Credits angeboten werden.
-
-### Rahmenvorgaben für Lehramtsstudien für Quereinsteigerinnen und Quereinsteiger
-
-### Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Allgemeinbildung)
-
-### Zulassungsvoraussetzung:
-
-    - – Absolvierung eines facheinschlägigen Studiums an einer tertiären Bildungseinrichtung im Ausmaß von mindestens 180 ECTS-Credits.
-
-### Bachelorstudium im Umfang von 240 ECTS-Credits, davon:
-
-    - – 150 ECTS-Credits, die durch das facheinschlägige Studium angerechnet werden;
-
-    - – 90 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; davon können maximal 30 ECTS-Credits durch eine mindestens einjährige berufliche Praxis mit pädagogischen Tätigkeitsanteilen angerechnet werden.
-
-    - – pädagogisch-praktische Studien sind zu integrieren.
-
-### Masterstudium im Umfang von mindestens 60 ECTS-Credits:
-
-    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
-
-    - – der Anteil für allgemeine bildungswissenschaftliche Grundlagen muss so groß sein, dass zusammen mit dem Anteil im Bachelorstudium mindestens 60 ECTS-Credits im Gesamtstudium enthalten sind;
-
-    - – Falls im Masterstudium pädagogische Spezialisierungen (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.) abgedeckt werden sollen, erhöht sich der Aufwand des Masterstudiums auf mindestens 90 ECTS-Credits.
-
-### Für Bachelor- und Masterstudien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung)
-
-### Zulassungsvoraussetzungen:
-
-    - – eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (z. B. Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS usw.);
-
-    - – eine mindestens 3-jährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Unterricht, Kunst und Kultur zu regeln.
-
-### Bachelorstudium im Umfang von 240 ECTS-Credits; davon:
-
-    - – 60 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen; davon können maximal 30 ECTS-Credits für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden;
-
-    - – 120 ECTS-Credits für berufsfachliche Grundlagen; davon können maximal 120 ECTS-Credits für eine mindestens dreijährige facheinschlägige Berufspraxis angerechnet werden; falls keine mindestens dreijährige facheinschlägige Berufspraxis vorliegt, können maximal 60 ECTS-Credits angerechnet werden;
-
-    - – 60 ECTS-Credits für Fachdidaktik; davon können maximal 30 ECTS-Credits für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden;
-
-    - – pädagogisch-praktische Studien sind zu integrieren.
-
-### Masterstudium im Umfang von mindestens 60 ECTS-Credits:
-
-    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
-
-    - – Pädagogische Spezialisierungen (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.).
-
-### Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung):
-
-### Zulassungsvoraussetzungen:
-
-    - – Absolvierung eines facheinschlägigen Studiums an einer tertiären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Credits;
-
-    - – Eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Unterricht, Kunst und Kultur zu regeln.
-
-### Bachelorstudium im Umfang von 240 ECTS-Credits, davon:
-
-    - – 180 ECTS-Credits, die aus dem facheinschlägigen Studium angerechnet werden;
-
-    - – 60 ECTS-Credits für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik;
-
-    - – pädagogisch-praktische Studien sind zu integrieren.
-
-### Masterstudium im Umfang von mindestens 60 ECTS-Credits:
-
-    - – Bezug zur pädagogischen Tätigkeit und zur Wissenschaft;
-
-    - – Pädagogische Spezialisierungen (z. B. Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.).
+| 5.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Spezialisierungen (z B Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.).“ |
