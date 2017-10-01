@@ -18,23 +18,31 @@
 
 | 2.2. | BEWEGUNGSFREIHEIT |
 
-| Die Anbindehaltung von Schafen ist verboten. Ein vorübergehendes Anbinden ist insbesondere zum Zweck von Pflegemaßnahmen, bei Tierschauen und sonstigen Veranstaltungen zulässig. Lämmer und Jungschafe dürfen nicht in Einzelbuchten gehalten werden. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. In Anlagen zur Einzelbuchtenhaltung dürfen Schafe nur gehalten werden, wenn eine ausreichende Unterbrechung der Einzelbuchtenhaltung durch Weidegang oder Auslauf an mindestens 90 Tagen im Jahr gegeben ist. |
+| 2.2.1. | Anbindehaltung |
+
+| Die Anbindehaltung von Schafen ist verboten. Keine Anbindehaltung ist das Anbinden insbesondere zum Zweck von Pflegemaßnahmen und für die Dauer von Tierschauen und sonstigen Veranstaltungen. |
+
+| 2.2.2. | Einzelbuchtenhaltung |
+
+| Lämmer und Jungschafe dürfen nicht in Einzelbuchten gehalten werden. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. In Anlagen zur Einzelbuchtenhaltung dürfen Schafe nur gehalten werden, wenn eine ausreichende Unterbrechung der Einzelbuchtenhaltung durch Weidegang oder Auslauf an mindestens 90 Tagen im Jahr gegeben ist. |
+
+| 2.2.3. | Gruppenhaltung |
 
 | Jedem Tier muss mindestens folgende Bodenfläche im Stall zur Verfügung stehen: |
 
 | Tierkategorie | Gruppenbucht | Einzelbucht |
 
-| Mutterschaf ohne Lamm | 0,80 m2/Tier | 1,20 m2/Tier |
+| Mutterschaf ohne Lamm | 0,80 m²/Tier | 1,20 m²/Tier |
 
-| Mutterschaf mit 1 Lamm | 1,20 m2/Tier | 2,00 m2/Tier |
+| Mutterschaf mit 1 Lamm | 1,20 m²/Tier | 2,00 m²/Tier |
 
-| Mutterschaf mit mehr als 1 Lamm | 1,50 m2/Tier | 2,30 m2/Tier |
+| Mutterschaf mit mehr als 1 Lamm | 1,50 m²/Tier | 2,30 m²/Tier |
 
-| Lämmer, Jungschafe bis 6 Monate | 0,50 m2/Tier | --- |
+| Lämmer, Jungschafe bis 6 Monate | 0,50 m²/Tier | --- |
 
-| Jungschafe über 6 bis 12 Monate | 0,60 m2/Tier | --- |
+| Jungschafe über 6 bis 12 Monate | 0,60 m²/Tier | --- |
 
-| Widder | 1,50 m2/Tier | 3,00 m2/Tier |
+| Widder | 1,50 m²/Tier | 3,00 m²/Tier“ |
 
 | 2.3. | STALLKLIMA |
 
@@ -88,4 +96,4 @@
 
 | Zulässige Eingriffe sind: |
 
-| 1. Das Kupieren des Schwanzes, wenn – die Lämmer nicht älter als drei Tage sind oder der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird und – entweder höchstens ein Drittel oder im Falle einer tierärztlich bestätigten betrieblichen Notwendigkeit bei weiblichen Lämmern, die für die Zucht vorgesehen sind, höchstens die Hälfte des Schwanzes entfernt wird und – der Eingriff durch scharfes Abtrennen erfolgt. 2. Die Kastration, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt. nach wirksamer Betäubung durchgeführt wird. |
+| 1. Das Kupieren des Schwanzes, wenn – der Eingriff bei Lämmern, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird und – ein Gerät verwendet wird, welches scharf schneidet und gleichzeitig verödet und – entweder höchstens ein Drittel oder im Falle einer tierärztlich bestätigten betrieblichen Notwendigkeit bei weiblichen Lämmern, die für die Zucht vorgesehen sind, höchstens die Hälfte des Schwanzes entfernt wird. 2. Die Kastration, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |

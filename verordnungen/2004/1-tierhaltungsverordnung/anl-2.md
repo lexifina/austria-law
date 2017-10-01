@@ -34,17 +34,9 @@
 
 | 1 In Ställen mit Anbindehaltung sind Gülleroste mit einer maximalen Spaltenbreite von 40 mm und einer Mindeststegbreite von 25 mm zulässig. |
 
-| Die Auftrittsfläche von Betonspaltenböden, Kunststoff-, Holzlatten- oder Metallrosten muss eben und gratfrei, die Kanten müssen gebrochen sein. Spaltenböden aus Beton müssen aus Flächenelementen hergestellt und so ausgeführt sein, dass keine durchgehenden Schlitze entstehen. Die Auftrittsbreite dieser Böden muss mindestens 80 mm betragen. Holzlattenroste dürfen nicht mehr neu eingebaut werden. |
+| Die Auftrittsfläche von Betonspaltenböden, Kunststoff-, Holzlatten- oder Metallrosten muss eben und gratfrei, die Kanten müssen gebrochen sein. Spaltenböden aus Beton müssen aus Flächenelementen hergestellt sein, die keine durchgehenden Längsspalten in den Elementen aufweisen. Holzlattenroste dürfen nicht mehr neu eingebaut werden. |
 
 | 2.2. | BEWEGUNGSFREIHEIT |
-
-| Die dauernde Anbindehaltung ist zulässig, wenn und insoweit eine Unterbrechung der Anbindehaltung gemäß § 16 Abs. 4 TSchG für den Tierhalter aus technischen oder rechtlichen Gründen nicht möglich ist. Zwingende rechtliche oder technische Gründe, die der Gewährung von geeigneter Bewegungsfreiheit durch Auslauf oder Weidegang entgegenstehen können, sind folgende Gegebenheiten: |
-
-| 1. Nicht-Vorhandensein von geeigneten Weideflächen oder Auslaufflächen oder |
-
-| 2. bauliche Gegebenheiten am Betrieb oder |
-
-| 3. Sicherheitsaspekte für Menschen und Tiere, insbesondere beim Ein- und Austreiben der Tiere. |
 
 | Die Anbindevorrichtungen müssen dem Tier in der Längsrichtung mindestens 60,00 cm und in der Querrichtung mindestens 40,00 cm Bewegungsfreiheit bieten sowie genügend Spiel in der Vertikalen geben, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Ruhen, Fressen und Zurücktreten möglich ist. |
 
@@ -90,23 +82,19 @@
 
 | 2.8. | EINGRIFFE |
 
-| Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
-
 | Zulässige Eingriffe sind: |
 
 | 1. Die Enthornung oder das Zerstören der Hornanlage, wenn |
 
-| – der Eingriff bei bis zu zwei Wochen alten Tieren durch Ausbrennen mit einem Brennstab, der über eine exakte Zeitsteuerung sowie eine automatische Abschaltung des Brennvorganges verfügt, fachgerecht durchgeführt wird, oder |
+| – der Eingriff bei Kälbern unter 6 Wochen durch eine sachkundige Person und unter Einsatz von Sedierung, Lokalanästhesie und postoperativ wirksamer Schmerzmittel durchgeführt wird oder |
 
-| – der Eingriff durch Ausbrennen mit einem sonstigen Brennstab nach wirksamer Betäubung vorgenommen wird, oder |
+| – der Eingriff durch einen Tierarzt unter Einsatz von Sedierung, Lokalanästhesie und postoperativ wirksamer Schmerzmittel durchgeführt wird. |
 
-| – der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird. |
+| 2. Das Kupieren des Schwanzes von Kälbern im Ausmaß von höchstens 5,00 cm, wenn eine betriebliche Notwendigkeit zur Minderung der Verletzungsgefahr für die Tiere gegeben ist und der Eingriff durch einen Tierarzt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
-| 2. Das Kupieren des Schwanzes von Kälbern im Ausmaß von höchstens 5,00 cm, wenn der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird und eine betriebliche Notwendigkeit zur Minderung der Verletzungsgefahr für die Tiere gegeben ist. |
+| 3. Die Kastration männlicher Rinder, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
-| 3. Die Kastration männlicher Rinder, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt nach wirksamer Betäubung durchgeführt wird. |
-
-| 4. Das Einziehen von Nasenringen bei Zuchtstieren. |
+| 4. Das Einziehen von Nasenringen bei Zuchtstieren |
 
 | 3. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR KÄLBER |
 
@@ -116,7 +104,7 @@
 
 | 3.2.1. | Anbindehaltung |
 
-| Die Anbindehaltung von Kälbern ist verboten. Von diesem Verbot ausgenommen ist eine höchstens einstündige Anbindung oder Fixierung während bzw. unmittelbar nach der Milchtränke oder Milchaustauschertränke. |
+| Die Anbindehaltung von Kälbern ist verboten. Keine Anbindehaltung ist das höchstens einstündige Anbinden oder Fixieren während oder unmittelbar nach der Milchtränke oder Milchaustauschertränke sowie das vorübergehende Anbinden insbesondere zum Zweck von Pflegemaßnahmen und für die Dauer von Tierschauen und sonstigen Veranstaltungen. |
 
 | 3.2.2. | Einzelbuchtenhaltung |
 
@@ -182,11 +170,11 @@
 
 | 4.2.1. | Anbindehaltung |
 
-| Massive Barnsockel dürfen bei Kurzständen ab Standniveau höchstens 32,00 cm hoch und 12,00 cm stark sein. Bewegliche Barnabgrenzungen aus elastischem Material dürfen ab Standniveau höchstens 42,00 cm hoch sein. Starre Seitenbegrenzungen dürfen maximal 70,00 cm in den Stand hineinreichen. |
+| Massive Barnsockel dürfen bei Kurzständen ab Standniveau höchstens 32,00 cm hoch sein. Bewegliche Barnabgrenzungen aus elastischem Material dürfen ab Standniveau höchstens 42,00 cm hoch sein. Starre Seitenbegrenzungen sind so auszuführen, dass keine Verletzungsgefahr für die Tiere besteht. |
 
 | Bei Anbindehaltung betragen die Mindestmaße: |
 
-| Tiergewicht | Standlänge1 Kurzstand | Standlänge1 Mittellangstand | Standbreite |
+| Tiergewicht | Standlänge1) Kurzstand | Standlänge1) Mittellangstand | Standbreite |
 
 | bis 300 kg | 130,00 cm | 160,00 cm | 85,00 cm |
 
@@ -198,7 +186,7 @@
 
 | über 700 kg | 185,00 cm | 220,00 cm | 125,00 cm |
 
-| 1 Gülleroste gelten nicht als Teil der Standlänge. |
+| 1) Gülleroste gelten nicht als Teil der Standlänge. |
 
 | 4.2.2. | Gruppenhaltung |
 

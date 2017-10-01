@@ -18,7 +18,7 @@
 
 | 2.3. | GEHEGEEINRICHTUNG |
 
-| Ist die Gehegefläche nicht zu mindestens 5% mit Sträuchern oder Bäumen bewachsen oder beschirmt, muss ein zusätzlicher Witterungsschutz zur Verfügung stehen. Der zusätzliche Witterungsschutz muss aus mindestens zwei Seitenwänden und einer Überdachung bestehen und allen Tieren auch gleichzeitig Unterstand bieten. Einrichtungen zur Vorratsfütterung (z. B. Heuraufen) müssen überdacht sein. |
+| Ist die Gehegefläche nicht zu mindestens 5% mit Sträuchern oder Bäumen bewachsen oder beschirmt, muss ein zusätzlicher Witterungsschutz zur Verfügung stehen. Der zusätzliche Witterungsschutz muss aus mindestens zwei Seitenwänden und einer Überdachung bestehen und allen Tieren auch gleichzeitig Unterstand bieten. Vorratsfütterungen (z. B. Heuraufen) müssen überdacht sein. |
 
 | 3. | BEWEGUNGSFREIHEIT |
 

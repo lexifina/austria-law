@@ -18,7 +18,7 @@
 
 | 2.2.1. | Anbindehaltung |
 
-| Die Anbindehaltung ist verboten. Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, während des Deckens, bei sportlichen Anlässen und bei sonstigen Veranstaltungen zulässig. |
+| Die Anbindehaltung ist verboten. Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, während des Deckens und für die Dauer von sportlichen Anlässen, Tierschauen und sonstigen Veranstaltungen zulässig. |
 
 | 2.2.2. | Einzelboxenhaltung |
 
@@ -156,7 +156,7 @@
 
 | Zulässige Eingriffe sind: |
 
-| 1. Die Kastration, wenn der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird |
+| 1. Die Kastration, wenn der Eingriff durch einen Tierarzt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird |
 
 | 2. Die Kennzeichnung durch Brand. |
 

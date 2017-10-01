@@ -84,7 +84,7 @@
 
 | Zulässige Eingriffe sind: |
 
-| 1. die Kastration, sofern der Eingriff von einem Tierarzt oder Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/2010, rechtmäßig ausübt, nach wirksamer Betäubung durchgeführt wird; 2. die Enthornung von Kitzen, die für die Haltung in einem überwiegend auf Milchproduktion ausgerichteten Betrieb bestimmt sind, bis zu einem Alter von vier Wochen bis 31.12.2015, wenn der Eingriff von einem Tierarzt nach wirksamer Betäubung durchgeführt wird. |
+| 1. die Kastration, sofern der Eingriff von einem Tierarzt oder Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und mit postoperativ wirksamer Schmerzbehandlung durchgeführt wird; 2. die Zerstörung der Hornanlage von Kitzen, die für die Haltung in einem überwiegend auf Milchproduktion ausgerichteten Betrieb bestimmt sind, bis zu einem Alter von vier Wochen, wenn der Eingriff von einem Tierarzt nach wirksamer Betäubung und mit postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
 | 3. | ÜBERGANGSBESTIMMUNGEN |
 

@@ -32,7 +32,7 @@
 
 | 2.1. | GRUNDLEGENDE ANFORDERUNGEN AN SCHWEINESTÄLLE |
 
-| Buchten müssen so gebaut sein, dass die Schweine – Zugang zu einem größen- und temperaturmäßig angemessenen Liegebereich haben, der mit einem angemessenen Ableitungssystem ausgestattet und sauber ist und so viel Platz bietet, dass alle Schweine gleichzeitig liegen können, – normal aufstehen und abliegen können, sowie – bei Einzelhaltung andere Schweine sehen können. |
+| Buchten müssen so gebaut sein, dass die Schweine – Zugang zu einem größen- und temperaturmäßig angenehmen Liegebereich haben, der mit einem angemessenen Ableitungssystem ausgestattet und sauber ist und so viel Platz bietet, dass alle Schweine gleichzeitig liegen können, – normal aufstehen und abliegen können, sowie – bei Einzelhaltung andere Schweine sehen können. |
 
 | 2.2. | BODENBESCHAFFENHEIT |
 
@@ -54,7 +54,7 @@
 
 | Jungsauen, Sauen und Eber | 20 mm | 80 mm |
 
-| Spaltenböden aus Beton müssen aus Flächenelementen hergestellt und so ausgeführt sein, dass keine durchgehenden Schlitze entstehen. Die Auftrittsfläche muss eben und gratfrei, die Kanten gebrochen sein. Kunststoff- und Metallroste dürfen bei Saugferkeln eine Spaltenbreite von 10 mm und bei Absetzferkeln eine Spaltenbreite von 12 mm nicht überschreiten. Bei Gussrosten gilt ein fertigungsbedingter Abweichungsspielraum von +/- 0,5 mm. |
+| Spaltenböden aus Beton müssen aus Flächenelementen hergestellt sein, die keine durchgehenden Längsspalten in den Elementen aufweisen. Die Auftrittsfläche muss eben und gratfrei, die Kanten müssen gebrochen sein. Kunststoff- und Metallroste dürfen bei Saugferkeln eine Spaltenbreite von 10 mm und bei Absetzferkeln eine Spaltenbreite von 12 mm nicht überschreiten. Bei Gussrosten gilt ein fertigungsbedingter Abweichungsspielraum von +/- 0,5 mm. |
 
 | 2.3. | BEWEGUNGSFREIHEIT |
 
@@ -110,11 +110,39 @@
 
 | 2.10. | EINGRIFFE |
 
-| Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
-
 | Zulässige Eingriffe sind: |
 
-| 1. die Verkleinerung der Eckzähne, wenn – die Schweine nicht älter als sieben Tage sind, – durch Abschleifen eine glatte und intakte Oberfläche entsteht und – der Eingriff nicht routinemäßig, sondern nur zur Vermeidung von weiteren Verletzungen am Gesäuge der Sauen durchgeführt wird. 2. das Verkürzen der Eckzähne von Ebern. 3. das Kupieren des Schwanzes, wenn – die Schweine nicht älter als sieben Tage sind oder – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, – höchstens die Hälfte des Schwanzes entfernt wird und – der Eingriff zur Vermeidung von weiteren Verletzungen der Tiere notwendig ist. 4. das Kastrieren männlicher Schweine, wenn – die Schweine nicht älter als sieben Tage sind oder – der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, und – der Eingriff mit einer anderen Methode als dem Herausreißen von Gewebe erfolgt. |
+| 1. die Verkleinerung der Eckzähne, wenn |
+
+| – die Schweine nicht älter als sieben Tage sind, |
+
+| – durch Abschleifen eine glatte und intakte Oberfläche entsteht und |
+
+| – der Eingriff nicht routinemäßig, sondern nur zur Vermeidung von weiteren Verletzungen am Gesäuge der Sauen durchgeführt wird. |
+
+| 2. das Verkürzen der Eckzähne von Ebern, |
+
+| 3. das Kupieren des Schwanzes, wenn der Eingriff mit einem Gerät durchgeführt wird, welches scharf schneidet und gleichzeitig verödet und |
+
+| – der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder |
+
+| – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, |
+
+| – höchstens die Hälfte des Schwanzes entfernt wird und |
+
+| – der Eingriff zur Vermeidung von weiteren Verletzungen der Tiere notwendig ist, |
+
+| 4. das Kastrieren männlicher Schweine, wenn der Eingriff mit einer anderen Methode als dem Herausreißen von Gewebe erfolgt und |
+
+| a) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder |
+
+| b) der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
+
+| 5. Ist die Abgabe eines in Österreich zugelassenen Arzneimittels, das für die wirksame Betäubung oder Schmerzausschaltung geeignet ist, an den Tierhalter gemäß § 2 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010, BGBl. II Nr. 259/2010, zulässig und wird dies durch die Bundesministerin für Gesundheit und Frauen durch Kundmachung festgelegt, ist das Kastrieren männlicher Schweine abweichend von Z 4 nur zulässig, wenn der Eingriff mit einer anderen Methode als dem Herausreißen von Gewebe erfolgt und |
+
+| a) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person nach wirksamer Betäubung oder Schmerzausschaltung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, oder |
+
+| b) der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
 | 3. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR SAUEN UND JUNGSAUEN |
 
@@ -220,7 +248,9 @@
 
 | 5.4. | DOKUMENTATION |
 
-| Die Haltung von Mastschweinen mit kupierten Schwänzen ist nur zulässig, wenn der Mastbetrieb buchtenweise Aufzeichnungen führt über – Art und Menge des angebotenen Beschäftigungsmaterials und – Art und Umfang des Auftretens von Schwanz- oder Ohrenbeißen. |
+| Bei der Haltung von Mastschweinen mit kupierten Schwänzen sind im Mastbetrieb Aufzeichnungen zu führen über – Art und Menge des angebotenen Beschäftigungsmaterials und – Platzangebot und – Art und Umfang des Auftretens von für das Tierwohl relevanten Ereignissen, wie z. B. Schwanzbeißen, Ohrenbeißen oder über das übliche Ausmaß hinausgehende Kämpfe. |
+
+| In Haltungsanlagen mit mehr als 200 Mastplätzen sind die Haltungsbedingungen der Schweine mindestens zweimal im Jahr durch einen Tierarzt beurteilen zu lassen und diese Beurteilungen (z. B. Betriebserhebungen im Rahmen des TGD) zu dokumentieren. Folgende Parameter sind zu überprüfen: Beschäftigungsmaterial, Platzangebot, Tiergesundheit, Hygiene, Fütterung, Management, Haltung, Stallklima. |
 
 | 6. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR EBER |
 
