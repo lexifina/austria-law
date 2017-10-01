@@ -1,18 +1,20 @@
 ### Anlage 1
 
-## Erhebungsbereich: öffentliche Sprachtelefonie an festen Standorten
+### Erhebungsbereich: öffentliche Sprachtelefonie an festen Standorten
 
-| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs-zeitraum | Anmerkungen / Detaillierungen |
+| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs- zeitraum | Anmerkungen / Detaillierungen |
 
-| Umsätze aus Grundentgelten für öffentliche Sprachtelephonie an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) |
+| Umsätze aus Grundentgelten für öffentliche Sprachtelefonie an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) |
 
 | Umsätze aus Entgelten für die Errichtung von Teilnehmeranschlüssen zum öffentlichen Telefonnetz an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) |
 
-| Anzahl der Anschlüsse für den Zugang zum öffentlichen Telefonnetz an festen Standorten | Anzahl | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und nach Teilnehmeranschlussart (POTS, ISDN, Multi-ISDN, VoB, Funk/drahtlose Anschlussleitung) |
+| Anzahl der Anschlüsse für den Zugang zum öffentlichen Telefonnetz an festen Standorten | Anzahl | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und nach Teilnehmeranschlussart (POTS, ISDN, Multi-ISDN) |
 
-| Umsätze aus Verbindungsentgelten für Gespräche über das öffentliche Telefonnetz an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und nach Gesprächsdistanz (Inland Festnetz, Inland Mobilnetz, Ausland, Diensterufnummern und Auskunftsdienste) |
+| Voice-over-Broadband Anschlüsse für den Zugang zum öffentlichen Telefonnetz an festen Standorten | Anzahl | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und Anzahl der Kanäle (1 Kanal, 2 Kanäle, 3 und mehr Kanäle) |
 
-| Gesprächsdauer (technische Minuten) von Gesprächen über das öffentliche Telefonnetz an festen Standorten | Minuten | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) und nach Gesprächsdistanz (Inland Festnetz, Inland Mobilnetz, Ausland, Diensterufnummern und Auskunftsdienste) |
+| Umsätze aus Verbindungsentgelten für Gespräche über das öffentliche Telefonnetz an festen Standorten | Euro | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) |
+
+| Gesprächsdauer (technische Minuten) von Gesprächen über das öffentliche Telefonnetz an festen Standorten | Minuten | Vierteljährlich | Unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden) |
 
 | Anzahl der Preselected Anschlüsse | Anzahl | Vierteljährlich |
 

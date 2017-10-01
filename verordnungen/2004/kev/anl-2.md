@@ -1,20 +1,20 @@
 ### Anlage 2
 
-## Erhebungsbereich: öffentlicher Mobilfunk
+### Erhebungsbereich: öffentlicher Mobilfunk
 
-| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs-zeitraum | Anmerkungen / Detaillierungen |
+| Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs- zeitraum | Anmerkungen / Detaillierungen |
 
-| Gesamtumsätze Endkundenmarkt | Euro | Vierteljährlich | Unterschieden nach Umsatzkategorie (Sprachdienste, SMS, Datendienste; Bündelprodukte und Grundentgelte, davon Umsätze aus Datendiensten; Sonstige Umsätze) |
+| Gesamtumsätze Endkundenmarkt | Euro | Vierteljährlich | Unterschieden nach Umsatzkategorie (reine Datendienste, andere Umsätze) |
 
 | Gesprächsdauer (technische Minuten) Endkundenmarkt | Minuten | Vierteljährlich |
 
 | Anzahl an SMS gesendet (technisch) Endkundenmarkt | Anzahl | Vierteljährlich | vom Endkunden gesendet |
 
-| Datenvolumen up- und download (ohne SMS und MMS) Endkundenmarkt | Gbyte | Vierteljährlich |
+| Datenvolumen up- und download (ohne SMS und MMS) Endkundenmarkt | Gbyte | Vierteljährlich | Unterschieden nach Up-/Download je Tarifart (reine Datentarife, andere Tarife) |
 
-| Anzahl der genutzten SIM-Karten | Anzahl | Vierteljährlich | Unterschieden nach 4G, 3G und 2G sowie nach Vertragskunde und Prepaid |
+| Anzahl der genutzten SIM-Karten | Anzahl | Vierteljährlich | Unterschieden nach Tarifart (reine Datentarife, andere Tarife) nach Vertragskunde und Prepaid |
 
-| Anzahl der genutzten M2M SIM Karten | Anzahl | Vierteljährlich | Unterschieden nach Vertragskunde und Prepaid |
+| Anzahl der genutzten M2M SIM Karten | Anzahl | Vierteljährlich |
 
 | Umsätze aus Terminierung – verkehrsabhängiges Entgelt | Euro | Vierteljährlich | Unterschieden nach Sprache und SMS |
 
