@@ -8,7 +8,7 @@ Derzeit keine Gebiet, Zonen oder Kompartimente.
 
 ### 2. Seuchenfreie Gebiete (Zonen, Kompartimente):
 
-- A) In Bezug auf IHN und VHS freie Kompartimente in Österreich:
+In Bezug auf IHN und VHS freie Kompartimente in Österreich:
 
 | Nr. | Betrieb | Adresse |
 
@@ -22,15 +22,17 @@ Derzeit keine Gebiet, Zonen oder Kompartimente.
 
 | 5 | Alois Jobst | Forellenzucht Jobst Bruggen 25 A-9761 Greifenburg |
 
-| 6 | Erwin Kölbl | Fischzuchtbetrieb Köbl Voggenberg Hof 238 Bruthaus St. Blasen A-8812 Maria Hof |
+| 6 | Erwin Kölbl | Fischzuchtbetrieb Kölbl Voggenberg Hof 238 Bruthaus St. Blasen A-8812 Maria Hof |
 
 | 7 | Peter Hartl | Teichanlage Nöfing Hagenau 12 A-4963 St. Peter am Hart |
 
-| 8 | Herbert Piringer | Forellenzucht Herbert Piringer Sonnleiten 11 A-2640 Gloggnitz“ |
+| 8 | Herbert Piringer | Forellenzucht Herbert Piringer Sonnleiten 11 A-2640 Gloggnitz |
 
-| 9 | Alois Weinberger | Bruthaus Höft Aham 17a A-4962 |
+| 9 | Alois Weinberger | Bruthaus Höft Aham 17a A-4962 Aham |
 
 | 10 | Andreas Hofer | Fischzucht Obir Ebriach A-9135 Bad Eisenkappel |
+
+| 11 | Zone Sägenbach Patrick Güfel | GüFisch-Zucht Gewerbestrasse 22 A-6822 Satteins |
 
 ### 3. Besondere Schutzmaßnahmen zur Erhaltung der Seuchenfreiheit in Gebieten (Zonen, Kompartimenten) gemäß Pkt. 2:
 
