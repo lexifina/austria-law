@@ -244,6 +244,8 @@ Ethylenimin
 
 Ethylenoxid
 
+Formaldehyd
+
 Furan
 
 Glycidyltrimethylammoniumchlorid
@@ -551,8 +553,6 @@ Fentin hydroxid (ISO)
 Flusilazol (ISO)
 
 Folpet (ISO)
-
-Formaldehyd
 
 Furfurylalkohol
 
