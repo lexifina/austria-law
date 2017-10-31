@@ -10,15 +10,17 @@ Blüten- oder Fruchtstände der zur Gattung Cannabis gehörenden Pflanzen, denen
 
 ausgenommen sind
 
-- – jene der Verwendung für gewerbliche Zwecke dienenden Blüten- und Fruchtstände jener Hanfsorten, die
+- – die Blüten- oder Fruchtstände jener Hanfsorten, die
 
   - 1. im Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten gemäß Artikel 17 der Richtlinie 2002/53/EG des Rates vom 13. Juni 2002, ABl. Nr. L 193/2002 S. 1, oder
 
   - 2. in der österreichischen Sortenliste gemäß § 65 Saatgutgesetz 1997, BGBl. I Nr. 72/1997, in der geltenden Fassung,
 
-angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt, sofern ein Missbrauch als Suchtgift ausgeschlossen ist, sowie
+angeführt sind und deren Gehalt an Tetrahydrocannabinol 0,3% nicht übersteigt,
 
-- – die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehördenden (Anm.: richtig: gehörenden) Pflanzen
+- – Produkte aus Nutzhanfsorten, die im ersten Spiegelstrich angeführt sind, sofern der Gehalt an Tetrahydrocannabinol 0,3% vor, während und nach dem Produktionsprozess nicht übersteigt und daraus nicht leicht oder wirtschaftlich rentabel Suchtgift in einer zum Missbrauch geeigneten Konzentration oder Menge gewonnen werden kann, sowie
+
+- – die nicht mit Blüten- oder Fruchtständen vermengten Samen und Blätter der zur Gattung Cannabis gehörenden Pflanzen.
 
 Cannabisharz (Haschisch)
 
@@ -42,7 +44,11 @@ Acetorphin
 
 Acetyl-alpha-methylfentanyl
 
+Acetylfentanyl
+
 Acetylmethadol
+
+Acryloylfentanyl
 
 Alfentanil
 
@@ -79,6 +85,8 @@ Betamethadol
 Betaprodin
 
 Bezitramid
+
+Carfentanil
 
 Clonitazen
 
@@ -129,6 +137,8 @@ Etorphin
 Etoxeridin
 
 Fentanyl
+
+Furanylfentanyl
 
 Furethidin
 
@@ -258,7 +268,7 @@ Trimeperidin
 
 die Isomere der unter I.1.b. angeführten Suchtgifte die Ester, Äther und Molekülverbindungen der unter I.1.b. angeführten Suchtgifte
 
-die Salze der unter I.1.b. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
+die Salze der unter I.1.b. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Salze der Isomere
 
 sämtliche Zubereitungen der unter I.1.b. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
 
@@ -276,6 +286,6 @@ die Isomere der unter I.2. angeführten Suchtgifte
 
 die Ester, Äther und Molekülverbindungen der unter I.2. angeführten Suchtgifte
 
-die Salze der unter I.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
+die Salze der unter I.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Salze der Isomere
 
 sämtliche Zubereitungen der unter I.2. angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt
