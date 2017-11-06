@@ -102,7 +102,15 @@ Läuft am 30. Juni 2020 ab.
 
 - 30. sechswertiges Chrom in Alkali-Dispensern zur Verwendung von der Herstellung von Fotokatoden in Röntgenbildverstärkern bis zum 31. Dezember 2019 und in Ersatzteilen für vor dem 1. Januar 2020 in der EU in den Verkehr gebrachte Röntgenanlagen.
 
-- 31. Blei, Cadmium und sechswertiges Chrom in wiederverwendeten Ersatzteilen, die aus vor dem 22. Juli 2014 in den Verkehr gebrachten medizinischen Geräten ausgebaut werden und in vor dem 22. Juli 2021 in den Verkehr gebrachten Geräten der Kategorie 8 verwendet werden, sofern die Wiederverwendung in einem überprüfbaren geschlossenen zwischenbetrieblichen System erfolgt und den Verbrauchern mitgeteilt wird, dass Teile wiederverwendet wurden. Läuft am 21. Juli 2021 ab.
+(Anm.: Z 31 mit Ablauf des 5.11.2017 außer Kraft getreten, vgl. BGBl. II Nr. 81/2017))
+
+- 31a. Blei, Cadmium, sechswertiges Chrom und polybromierte Diphenylether (PBDE) in Ersatzteilen, die aus medizinischen Geräten ausgebaut und zur Reparatur oder Wiederinstandsetzung von medizinischen Geräten, einschließlich In-vitro-Diagnostika, oder von Elektronenmikroskopen und deren Zubehör, verwendet werden, sofern die Wiederverwendung im Rahmen eines überprüfbaren, in sich geschlossenen zwischenbetrieblichen Systems erfolgt und der Kunde über jede Wiederverwendung von Teilen informiert wird. Die Ausnahme läuft ab am:
+
+  - a) 21. Juli 2021 im Falle der Verwendung in anderen medizinischen Geräten als In-vitro-Diagnostika;
+
+  - b) 21. Juli 2023 im Falle der Verwendung in In-vitro-Diagnostika;
+
+  - c) 21. Juli 2024 im Falle der Verwendung in Elektronenmikroskopen und deren Zubehör.
 
 - 32. Blei in Loten und Leiterplatten von Detektoren und Datenerfassungseinheiten für in Magnetresonanztomographen integrierte Poitronenemissionstomographen. Läuft am 31. Dezember 2019 ab.
 
