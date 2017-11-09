@@ -34,4 +34,6 @@
 
 - 16. Schriftgut zu Restitutions- und Entschädigungsangelegenheiten (insbesondere das der Historikerkommission und Provenienzenforschungskommission);
 
-- 17. Schriftgut des Ergänzungswesens des Bundesministeriums für Landesverteidigung.
+- 17. Schriftgut des Ergänzungswesens des Bundesministeriums für Landesverteidigung;
+
+- 18. Digital übermitteltes Schriftgut im Rahmen der Pilotphase des Digitalen Langzeitarchives.
