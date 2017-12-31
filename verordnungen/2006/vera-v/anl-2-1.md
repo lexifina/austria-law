@@ -1,8 +1,8 @@
 ### Anlage B1
 
-## Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59 BWG
+### zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)
 
-## konsolidiert
+## Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59 BWG konsolidiert
 
 ## gemäß § 7 Abs. 1 VERA-V
 
