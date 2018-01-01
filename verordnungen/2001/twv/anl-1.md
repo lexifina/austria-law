@@ -14,8 +14,6 @@ Für nicht desinfiziertes Wasser:
 
 | Enterokokken | 0 | Anzahl/100 ml |
 
-| Pseudomonas aeruginosa | 0 | Anzahl/100 ml |
-
 Für desinfiziertes Wasser, unmittelbar nach Abschluss der Desinfektion (Die Probenahme erfolgt unmittelbar nach Abschluss der Desinfektionsmaßnahme. Diese Untersuchung dient zur Überprüfung der Wirksamkeit der Desinfektionsmaßnahme.):
 
 | Parameter | Wert | Einheit |
@@ -23,8 +21,6 @@ Für desinfiziertes Wasser, unmittelbar nach Abschluss der Desinfektion (Die Pro
 | Escherichia coli | 0 | Anzahl/250 ml |
 
 | Enterokokken | 0 | Anzahl/250 ml |
-
-| Pseudomonas aeruginosa | 0 | Anzahl/250 ml |
 
 Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wird, gilt am Punkt der Abfüllung Folgendes:
 
@@ -100,7 +96,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 
 | Vinylchlorid | 0,50 | µg/l | Anm. 1 |
 
-| Anmerkung 1: | Der Parameter bezieht sich auf die Restmonomerkonzentration im Wasser, berechnet aus den Spezifikationen der maximalen Freisetzung aus dem entsprechenden Polymer in Berührung mit dem Wasser. |
+| Anmerkung 1: | Der Parameter bezieht sich auf die Restmonomerkonzentration im Wasser, berechnet aus den Spezifikationen der maximalen Freisetzung aus dem entsprechenden Polymer in Berührung mit dem Wasser. Der Nachweis der Einhaltung des Grenzwertes kann auch durch die Analyse des Trinkwassers erbracht werden. |
 
 | Anmerkung 2: | Im Fall von Wasser gemäß § 4 Z 1, 3 und 4 ist der Wert spätestens am 1. Dezember 2008 einzuhalten. Der Parameterwert für Bromat beträgt für den Zeitraum zwischen 1. Dezember 2003 und 1. Dezember 2008 25 µg/l. |
 
@@ -314,6 +310,8 @@ Für nicht desinfiziertes Wasser:
 
 | Clostridium perfringens (einschließlich Sporen) (Anmerkung 1) | 0 | Anzahl/100 ml |
 
+| Pseudomonas aeruginosa | 0 | Anzahl/100 ml |
+
 Für desinfiziertes Wasser, unmittelbar nach Abschluss der Desinfektion (Die Probenahme erfolgt unmittelbar nach Abschluss der Desinfektionsmaßnahme. Diese Untersuchung dient zur Überprüfung der Wirksamkeit der Desinfektionsmaßnahme.):
 
 | Indikatorparameter | Wert | Einheit |
@@ -325,6 +323,8 @@ Für desinfiziertes Wasser, unmittelbar nach Abschluss der Desinfektion (Die Pro
 | coliforme Bakterien | 0 | Anzahl/250 ml |
 
 | Clostridium perfringens (einschließlich Sporen) | 0 | Anzahl/250 ml |
+
+| Pseudomonas aeruginosa | 0 | Anzahl/250 ml |
 
 Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wird, gilt am Punkt der Abfüllung Folgendes:
 
