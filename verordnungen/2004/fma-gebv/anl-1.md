@@ -592,6 +592,48 @@
 
 | III.J.14. | Genehmigung der Erbringung der bankartigen Nebendienstleistungen des gesamten Wertpapierliefer- und –abrechnungssystems (Geldseite) eines Zentralverwahrers durch ein benanntes Kreditinstitut gemäß Art. 54 Abs. 2 lit. b in Verbindung mit Abs. 4 der Verordnung (EU) Nr. 909/2014 | 2 000 |
 
+| Referenzwerte-Verordnung (EU) 2016/1011 | Euro |
+
+| III.K.1. | Bewilligung der Übertragung eines kritischen Referenzwertes auf einen neuen Administrator oder der Einstellung der Bereitstellung des Referenzwertes gemäß Art. 21 Abs. 2 der Verordnung (EU) 2016/1011, ABl. Nr. L 171 vom 29.06.2016 S. 1 | 1 000 |
+
+| III.K.2. | Anzeige der Nichtanwendung von spezifischen Anforderungen für signifikante Referenzwerte gemäß Art. 25 der Verordnung (EU) 2016/1011 | 2 000 |
+
+| III.K.3. | Anerkennung eines in einem Drittland angesiedelten Administrators gemäß Art. 32 Abs. 5 der Verordnung (EU) 2016/1011 | 10 000 |
+
+| III.K.4. | Bewilligung der Übernahme von einem in einem Drittland bereitgestellten Referenzwert gemäß Art. 33 Abs. 1 der Verordnung (EU) 2016/1011 | 2 000 |
+
+| III.K.5. | Im Rahmen einer Konzession als Administrator gemäß Art. 34 Abs. 1 Buchstabe a der Verordnung (EU) 2016/1011 |
+
+| a) | Erteilung der Konzession unbeschadet lit. b bis d | 10 000 |
+
+| b) | Berücksichtigung von Referenzwerten im Sinne des Art. 20 der Verordnung (EU) 2016/1011 je Referenzwert | 500 |
+
+| c) | Berücksichtigung von Referenzwerten im Sinne des Art. 24 der Verordnung (EU) 2016/1011 je Referenzwert | 300 |
+
+| d) | Berücksichtigung von Referenzwerten im Sinne des Art. 26 der Verordnung (EU) 2016/1011 je Referenzwert | 200 |
+
+| III.K.6. | Im Rahmen einer Registrierung als Administrator gemäß Art. 34 Abs. 1 Buchstabe b der Verordnung (EU) 2016/1011 |
+
+| a) | Bearbeitung der Registrierung unbeschadet lit. b und c | 2 500 |
+
+| b) | Berücksichtigung von Referenzwerten im Sinne von Art. 24 der Verordnung (EU) 2016/1011 je Referenzwert | 300 |
+
+| c) | Berücksichtigung von Referenzwerten im Sinne von Art. 26 der Verordnung (EU) 2016/1011 je Referenzwert | 200 |
+
+| III.K.7. | Im Rahmen einer Registrierung als Administrator gemäß Art. 34 Abs. 1 Buchstabe c der Verordnung (EU) 2016/1011 |
+
+| a) | Bearbeitung der Registrierung unbeschadet lit. b | 2 000 |
+
+| b) | Berücksichtigung von Referenzwerten im Sinne von Art. 26 der Verordnung (EU) 2016/101 je Referenzwert | 200 |
+
+| III.K.8. | Bearbeitung der Anzeige betreffend die Bereitstellung eines neuen Referenzwertes gemäß Art. 34 Abs. 2 der Verordnung (EU) 2016/1011 |
+
+| a) | je Referenzwert im Sinne des Art. 20 der Verordnung (EU) 2016/1011 | 500 |
+
+| b) | je Referenzwert im Sinne des Art. 24 der Verordnung (EU) 2016/1011 | 300 |
+
+| c) | je Referenzwert im Sinne des Art. 26 der Verordnung (EU) 2016/1011 | 200 |
+
 | Rechnungskreis 4 (Pensionskassenaufsicht) |
 
 | Pensionskassengesetz | Euro |
