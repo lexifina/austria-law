@@ -74,7 +74,7 @@
 
 | 2.7. | BESCHÄFTIGUNGSMATERIAL |
 
-| Schweine müssen ständigen Zugang zu ausreichenden Mengen an Materialien haben, die sie untersuchen und bewegen können, wie z. B. Stroh, Heu, Holz, Sägemehl, Pilzkompost, Torf oder eine Mischung dieser Materialien, durch die die Gesundheit der Tiere nicht gefährdet werden kann. |
+| Schweine müssen ständigen Zugang zu ausreichenden Mengen an Materialien haben, die sie bekauen, untersuchen und bewegen können, wie z. B. Raufutter (Stroh, Heu, Maissilage etc.), Hanfseile, Holz, Sägemehl, Pilzkompost, Torf oder eine Mischung dieser Materialien. Es ist sicherzustellen, dass mindestens einmal am Tag eines dieser Materialien zur Verfügung gestellt wird, wenn bekaubare Spielmaterialien aus Plastik bzw. Gummi verwendet werden. Diese Materialien dürfen die Gesundheit der Tiere nicht gefährden, auch wenn sie gefressen werden. Die Materialien müssen erforderlichenfalls ersetzt und aufgefüllt werden und so angebracht sein, dass sie mit dem Maul bewegt und bearbeitet werden können. Ketten können als zusätzliche Beschäftigung bzw. zur Befestigung der oben genannten Materialien verwendet werden. Nicht als Beschäftigungsmaterial geeignet sind Materialien oder Gegenstände, die schnell stark verschmutzen wie z. B. am Boden liegende Reifen, Zeitungsschnitzel oder Spielbälle. |
 
 | 2.8. | ERNÄHRUNG |
 

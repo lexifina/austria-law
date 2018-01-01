@@ -18,23 +18,35 @@
 
 | 2.2. | BEWEGUNGSFREIHEIT |
 
-| Die Anbindehaltung ist verboten. Kitze und Jungziegen dürfen nicht in Einzelbuchten gehalten werden. Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, bei Tierschauen und sonstigen Veranstaltungen zulässig. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. Die Einzelbuchtenhaltung ist zulässig, wenn eine Unterbrechung der Einzelbuchtenhaltung an mindestens 90 Tagen im Jahr durch Weidegang oder regelmäßigen Auslauf erfolgt. |
+| 2.2.1. | Anbindehaltung |
 
-| Jedem Tier muss mindestens folgende Bodenfläche im Stall zur Verfügung stehen: |
+| Die Anbindehaltung von Ziegen ist verboten. Keine Anbindehaltung ist insbesondere das Anbinden zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen und für die Dauer von Tierschauen und sonstigen Veranstaltungen. |
 
-| Tierkategorie | Gruppenbucht | Einzelbucht |
+| 2.2.2. | Einzelbuchtenhaltung |
 
-| Mutterziege ohne Kitz | 0,70 m2/Tier | 1,10 m2/Tier |
+| Kitze und Jungziegen dürfen nicht in Einzelbuchten gehalten werden. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. In Anlagen zur Haltung in Einzelbuchten dürfen Ziegen nur gehalten werden, wenn eine ausreichende Unterbrechung der Haltung in Einzelbuchten durch Weidegang oder regelmäßigen Auslauf an mindestens 90 Tagen im Jahr gegeben ist. |
 
-| Mutterziege mit 1 Kitz | 1,10 m2/Tier | 1,80 m2/Tier |
+| 2.2.3. | Gruppenhaltung |
 
-| Mutterziege mit mehr als 1 Kitz | 1,40 m2/Tier | 2,10 m2/Tier |
+| Die Ställe müssen so gebaut sein, dass keine Sackgassen vorhanden sind. Etwaige Engstellen müssen so gestaltet sein, dass auch rangniedrigen Tieren jederzeit das Durchgehen ermöglicht ist. Das Herdenmanagement ist so zu betreiben, dass Umgruppierungen möglichst selten stattfinden, um die Stabilität der Herde aufrechtzuerhalten. |
 
-| Kitze, Jungziegen bis 6 Monate | 0,50 m2/Tier | --- |
+| Jedem Tier muss mindestens folgende Bodenfläche1 im Stall zur Verfügung stehen: |
 
-| Jungziegen über 6 bis 12 Monate | 0,60 m2/Tier | --- |
+| Tierkategorie | Gruppenbucht bis 20 Tiere | Gruppenbucht ab 21 Tiere | Einzelbucht |
 
-| Böcke | 1,50 m2/Tier | 3,00 m2/Tier |
+| Mutterziege ohne Kitz | 1,40 m² | 1,20m² | 1,40 m² |
+
+| Mutterziege mit 1 Kitz | 1,75 m² | 1,55m² | 1,80 m² |
+
+| Mutterziege mit mehr als 1 Kitz | 2,10 m² | 1,90m² | 2,10 m² |
+
+| Kitze, Jungziegen bis 6 Monate | 0,50 m² | 0,50 m² | --- |
+
+| Jungziegen über 6 bis 12 Monate | 0,60 m² | 0,60 m² | --- |
+
+| Böcke | 3,00 m² | 3,00 m² | 3,00 m² |
+
+| 1 Erhöhte Flächen in Gruppenbuchten können bis zu einem Ausmaß von max. 30 % der Bodenfläche eingerechnet werden, wenn sie jederzeit zugänglich und zum Stehen und Liegen geeignet sind und eine Mindesthöhe über einer darunterliegenden Ebene von 60 cm sowie eine Maximaltiefe von 150 cm und eine Minimaltiefe von 30 cm gegeben ist. |
 
 | 2.3. | STALLKLIMA |
 
@@ -48,9 +60,9 @@
 
 | Der Lärmpegel ist so gering wie möglich zu halten. Dauernder oder plötzlicher Lärm ist zu vermeiden. Die Konstruktion, die Aufstellung, die Wartung und der Betrieb der Belüftungsgebläse, Fütterungsmaschinen oder anderer Maschinen sind so zu gestalten, dass sie so wenig Lärm wie möglich verursachen. |
 
-| 2.6. | ERNÄHRUNG |
+| 2.6. | 2.6. ERNÄHRUNG |
 
-| Bei der Fütterung von Ziegen in Gruppenhaltung ist sicherzustellen, dass jedes einzelne Tier ausreichend Nahrung aufnehmen kann. Werden Ziegen in Gruppen rationiert oder unter zeitlich begrenzter Futtervorlage gefüttert, muss für jedes Tier ein Fressplatz zur Verfügung stehen. Werden Ziegen in Gruppenhaltung ad libitum bei ganztägiger Futtervorlage gefüttert, darf ein Tier-Fressplatz-Verhältnis von 2,5 : 1 nicht überschritten werden. |
+| Bei der Fütterung von Ziegen in Gruppenhaltung ist sicherzustellen, dass jedes einzelne Tier ausreichend Nahrung aufnehmen kann, beispielsweise durch geeignete Palisaden-Fressgitter/Sichtblenden. In Abhängigkeit von der Anzahl der gehaltenen Tiere muss eine ausreichende Menge an Tränken zur Verfügung stehen um Konflikte zu vermeiden. Werden Ziegen in Gruppen rationiert oder unter zeitlich begrenzter Futtervorlage gefüttert, muss für jedes Tier ein Fressplatz zur Verfügung stehen. Werden Ziegen in Gruppenhaltung ad libitum bei ganztägiger Futtervorlage gefüttert, darf ein Tier-Fressplatz-Verhältnis von 1,5 : 1 nicht überschritten werden. |
 
 | Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen: |
 
@@ -62,7 +74,7 @@
 
 | Jungziegen über 6 Monate bis 12 Monate | 30,00 cm/Tier |
 
-| Bock | 50,00 cm/Tier |
+| Bock | 60,00 cm/Tier“ |
 
 | 2.7. | BETREUUNG |
 
