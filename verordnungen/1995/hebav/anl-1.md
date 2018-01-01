@@ -1,5 +1,3 @@
 ### Anlage 1
 
-## Muster des Hebammenausweises
-
-(Anm.: Anlage 1 ist als PDF dokumentiert)
+/Dokumente/Bundesnormen/NOR40198782/image001.png
