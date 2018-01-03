@@ -12,21 +12,27 @@
 
 | 5. | Herstellung von Abschriften und Duplikaten, wenn sie von der Behörde ausgestellt werden, sofern die Amtshandlung wesentlich im Privatinteresse der Partei gelegen ist und nicht unter eine andere Tarifpost des 2. Abschnitts dieses Teils fällt, für jeden Bogen der Abschrift (des Duplikates) | 2,10 |
 
+| 6. | Abfrage aus dem Firmenbuch, nachdem ein Antragsteller auf eine Registerfundstelle verwiesen hat, um |
+
+| a) | seine Pflicht zur Vorlage eines Auszuges aus dem Firmenbuch zu erfüllen, je Abfrage | 12,50 |
+
+| b) | seine Pflicht zur Vorlage amtlich beglaubigter Kopien von Urkunden zu erfüllen, die Teil der Urkundensammlung des Firmenbuches gemäß § 1 Abs. 1 FBG sind, je Abfrage | 6,00 |
+
 | 2. Abschnitt Besondere Gebühren |
 
 | Rechnungskreis 1 (Bankenaufsicht) | Euro |
 
 | Bankwesengesetz und CRR (Capital Requirements Regulation – Verordnung (EU) Nr. 575/2013) | Euro |
 
-| I.B.1 | Erteilung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015) | 10 000 |
+| I.B.1. | Erteilung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 10 000 |
 
 | I.B.2 | Erweiterung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 und 2 BWG) | 2 000 |
 
-| I.B.3 | Bewilligung für die Überschreitung der Mandatsobergrenze für Geschäftsleiter gemäß § 5 Abs. 1 Z 9a BWG | 750 |
+| I.B.3. | Bewilligung für die Überschreitung der Mandatsobergrenze für Geschäftsleiter gemäß § 5 Abs. 1 Z 9a BWG | 1 000 |
 
-| I.B.4 | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 20a Abs. 2 BWG) | 750 |
+| I.B.4. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 20a Abs. 2 BWG) | 1 000 |
 
-| I.B.5 | Bewilligung für die Verschmelzung oder Vereinigung von Kreditinstituten oder in einem Mitgliedstaat zugelassenen CRR-Kreditinstituten (§ 1a Abs. 1 Z 1 BWG), bei denen zumindest eines der beteiligten Kreditinstitute oder CRR-Kreditinstitute ein Kreditinstitut gemäß § 1 Abs. 1 BWG ist (§ 21 Abs. 1 Z 1 BWG); Bewilligung für die Änderung der Rechtsform (§ 21 Abs. 1 Z 3 BWG); Bewilligung für die Errichtung von Zweigstellen in einem Drittland (§ 21 Abs. 1 Z 5 BWG); Bewilligung für die Spaltung von Kreditinstituten (§ 21 Abs. 1 Z 6 BWG); Bewilligung für die Verschmelzung oder Vereinigung mit Nichtbanken (§ 21 Abs. 1 Z 7 BWG) | 1 250 |
+| I.B.5. | Bewilligung für die Verschmelzung oder Vereinigung von Kreditinstituten oder in einem Mitgliedstaat zugelassenen CRR-Kreditinstituten (§ 1a Abs. 1 Z 1 BWG), bei denen zumindest eines der beteiligten Kreditinstitute oder CRR-Kreditinstitute ein Kreditinstitut gemäß § 1 Abs. 1 BWG ist (§ 21 Abs. 1 Z 1 BWG); Bewilligung für die Änderung der Rechtsform (§ 21 Abs. 1 Z 3 BWG); Bewilligung für die Errichtung von Zweigstellen in einem Drittland (§ 21 Abs. 1 Z 5 BWG); Bewilligung für die Spaltung von Kreditinstituten (§ 21 Abs. 1 Z 6 BWG); Bewilligung für die Verschmelzung oder Vereinigung mit Nichtbanken (§ 21 Abs. 1 Z 7 BWG) | 1 500 |
 
 | I.B.6 | Bewilligung für das Erreichen, Überschreiten oder Unterschreiten der Grenzen der Stimmrechte oder des Kapitals (§ 21 Abs. 1 Z 2 BWG); Bewilligung für die Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO (§ 21 Abs. 1 Z 8 BWG); Bewilligung für die Erweiterung des Geschäftsgegenstandes durch in Österreich zugelassene Kreditinstitute gemäß § 21 Abs. 1 Z 9 BWG | 500 |
 
@@ -34,7 +40,7 @@
 
 | I.B.8 | Bewilligung des Kapitalerhaltungsplans gemäß § 24a Abs. 3 BWG | 3 000 |
 
-| I.B.9 | Bewilligung für die Überschreitung der Mandatsobergrenze für Aufsichtsräte gemäß § 28a Abs. 5 Z 5 BWG | 750 |
+| I.B.9. | Bewilligung für die Überschreitung der Mandatsobergrenze für Aufsichtsräte gemäß § 28a Abs. 5 Z 5 BWG | 1 000 |
 
 | I.B.10 | Bewilligung der Bildung eines Kreditinstitute-Verbundes (§ 30a Abs. 3 BWG) | 3 000 |
 
@@ -192,29 +198,33 @@
 
 | I.B.87. | Bewilligung des Austritts eines Mitgliedes des Kreditinstitute-Verbundes aus dem Kreditinstitute-Verbund (§ 30a Abs. 5a BWG) | 3 000 |
 
-| I.B.88. | Bewilligung der Nichterfüllung der Kriterien für Mitarbeiter, deren beruflichen Tätigkeit sich wesentlich auf das Risikoprofil eines Institutes auswirkt (Art. 4 Abs. 5 der Delegierten Verordnung (EU) Nr. 604/2014 zur Ergänzung der Richtlinie 2013/36/EU im Hinblick auf technische Regulierungsstandards in Bezug auf qualitative und angemessene quantitative Kriterien zur Ermittlung der Mitarbeiterkategorien, deren berufliche Tätigkeit sich wesentlich auf das Risikoprofil eines Instituts auswirkt, ABl. Nr. L 167 vom 06.06.2014 S. 30) | 750 |
+| I.B.88. | Bewilligung der Nichterfüllung der Kriterien für Mitarbeiter, deren beruflichen Tätigkeit sich wesentlich auf das Risikoprofil eines Institutes auswirkt (Art. 4 Abs. 5 der Delegierten Verordnung (EU) Nr. 604/2014 zur Ergänzung der Richtlinie 2013/36/EU im Hinblick auf technische Regulierungsstandards in Bezug auf qualitative und angemessene quantitative Kriterien zur Ermittlung der Mitarbeiterkategorien, deren berufliche Tätigkeit sich wesentlich auf das Risikoprofil eines Instituts auswirkt, ABl. Nr. L 167 vom 06.06.2014 S. 30) | 1 000 |
 
 | I.B.89. | Bewilligung der Anpassung der Berechnung der Dividendenauszahlungsquote (Art. 2 Abs. 8 der Delegierten Verordnung (EU) Nr. 241/2014 zur Ergänzung der Verordnung (EU) Nr. 575/2013 im Hinblick auf technische Regulierungsstandards für die Eigenmittelanforderungen an Institute, ABl. Nr. L 74 vom 14.03.2014 S. 8) | 750 |
 
+| I.B.90. | Bewilligung einer Ausnahme von der Anforderung zur Leitung der Risikomanagementabteilung durch eine eigens für diese Funktion zuständige Führungskraft gemäß § 39 Abs. 5 BWG | 1 500 |
+
+| I.B.91. | Bewilligung einer Ausnahme von der Anforderung zur Einrichtung einer eigenen internen Revision gemäß § 42 Abs. 6 BWG | 1 000 |
+
 | Bausparkassengesetz | Euro |
 
-| I.C.1 | Bewilligung der treuhändigen Entgegennahme von Bauspareinlagen (§ 6 Abs. 1 des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993 Art. III, in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013) | 500 |
+| I.C.1. | Bewilligung der treuhändigen Entgegennahme von Bauspareinlagen (§ 6 Abs. 1 des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993 Art. III, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 750 |
 
-| I.C.2 | Genehmigung der Änderung des Geschäftsplanes einer Bausparkasse und der Allgemeinen Bedingungen für das Bauspargeschäft (§ 7 Abs. 1 BSpG) | 500 |
+| I.C.2. | Genehmigung der Änderung des Geschäftsplanes einer Bausparkasse und der Allgemeinen Bedingungen für das Bauspargeschäft (§ 7 Abs. 1 BSpG) | 750 |
 
-| I.C.3 | Bewilligung der Bestandsübertragung (§ 13 Abs. 2 BSpG) | 1 250 |
+| I.C.3. | Bewilligung der Bestandsübertragung (§ 13 Abs. 2 BSpG) | 1 500 |
 
 | Hypothekenbankgesetz | Euro |
 
-| I.D.1. | Genehmigung der Änderung der Satzung (§ 1 des Hypothekenbankgesetzes, dRGBl. S. 375/1899, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 29/2010) | 210 |
+| I.D.1. | Genehmigung der Änderung der Satzung (§ 1 des Hypothekenbankgesetzes, dRGBl. S. 375/1899, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
 
 | Pfandbriefgesetz | Euro |
 
-| I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 29/2010) | 210 |
+| I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
 
 | Zahlungsdienstegesetz |
 
-| I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit 7 Abs. 3 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 8 000 |
+| I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 8 000 |
 
 | I.F.2. | Erweiterung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 ZaDiG) | 1 750 |
 
@@ -226,7 +236,7 @@
 
 | E-Geldgesetz 2010 | Euro |
 
-| I.G.1. | Erteilung der Konzession zur Ausgabe von E-Geld (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 9 000 |
+| I.G.1. | Erteilung der Konzession zur Ausgabe von E-Geld (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 9 000 |
 
 | I.G.2. | Erweiterung der Konzession eines E-Geld-Institutes zur Erbringung von Zahlungsdiensten (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 E-Geldgesetz 2010) | 1 750 |
 
@@ -238,7 +248,9 @@
 
 | I.G.6. | Bewilligung einer Ermittlung des Eigenmittelerfordernisses für die Ausgabe von E-Geld aufgrund von Schätzung (§ 11 Abs. 4 E-Geldgesetz 2010) | 500 |
 
-| I.H.1. | Erteilung einer Konzession zur Erbringung bankartiger Nebendienstleistungen an einen Zentralverwahrer oder an ein benanntes Kreditinstitut gemäß § 12 Abs. 1 des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, in Verbindung mit § 4 BWG | 10 000 |
+| Zentralverwahrer-Vollzugsgesetz | Euro |
+
+| I.H.1. | Erteilung einer Konzession zur Erbringung bankartiger Nebendienstleistungen an einen Zentralverwahrer oder an ein benanntes Kreditinstitut gemäß § 12 Abs. 1 des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, in der Fassung des Bundesgesetzes 107/2017, in Verbindung mit § 4 BWG | 10 000 |
 
 | I.H.2. | Erweiterung einer Konzession zur Erbringung bankartiger Nebendienstleistungen gemäß § 12 Abs. 8 ZvVG | 2 000 |
 
@@ -254,7 +266,7 @@
 
 | Versicherungsaufsichtsgesetz 2016 | Euro |
 
-| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung (§ 6 Abs. 1, § 13 Abs. 1, § 35 und § 83 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015) |
+| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung (§ 6 Abs. 1, § 13 Abs. 1, § 35 und § 83 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) |
 
 | a) | an einen kleinen Versicherungsverein gemäß § 5 Z 4 VAG 2016 | 250 |
 
@@ -406,35 +418,61 @@
 
 | Rechnungskreis 3 (Wertpapieraufsicht) |
 
-| Börsegesetz 1989 | Euro |
+| Börsegesetz 2018 und MiFIR (Markets in Financial Instruments Regulation) – Verordnung (EU) Nr. 600/2014 | Euro |
 
-| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 2 Abs. 2 des Börsegesetzes – BörseG, BGBl. Nr. 555/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015) | 15 000 |
+| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 3 Abs. 2 des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017) | 10 000 |
 
-| III.A.2. | Bewilligung der Verschmelzung (§ 7 Abs. 1 Z 1 BörseG) | 1 250 |
+| III.A.2. | Bewilligung zum Betrieb eines Multilateralen Handelssystems oder eines Organisierten Handelssystems (§ 3 Abs. 3 BörseG 2018) | 2 000 |
 
-| III.A.3. | Bewilligung für das Erreichen, Überschreiten oder Unterschreiten der Grenzen der Stimmrechte oder des Kapitals (§ 7 Abs. 1 Z 2 BörseG) | 1 250 |
+| III.A.3. | Bewilligung der Allgemeinen Geschäftsbedingungen eines Börseunternehmens (§ 23 Abs. 1 BörseG 2018) | 3 500 |
 
-| III.A.4. | Bewilligung für die Errichtung von Zweigstellen in einem Drittland (§ 7 Abs. 1 Z 3 BörseG) | 1 250 |
+| III.A.4. | Bewilligung einer Änderung der Allgemeinen Geschäftsbedingungen eines Börseunternehmens (§ 23 Abs. 1 BörseG 2018) | 800 |
 
-| III.A.5. | Bewilligung der Allgemeinen Geschäftsbedingungen eines Börseunternehmens (§ 13 Abs. 1 BörseG) | 3 500 |
+| III.A.5. | Bewilligung einer Verschmelzung, Umwandlung oder Spaltung (§ 58 Abs. 1 Z 1 und 2 BörseG 2018) | 1 250 |
 
-| III.A.6. | Bewilligung der Änderung der Allgemeinen Geschäftsbedingungen eines Börseunternehmens (§ 13 Abs. 1 BörseG) | 800 |
+| III.A.6. | Bewilligung für die Errichtung einer Zweigstelle in einem Drittland (§ 58 Abs. 1 Z 4 BörseG 2018) | 1 250 |
 
-| III.A.7. | Bestellung zum Börsesensal (§ 32 Abs. 2 BörseG) | 500 |
+| III.A.7. | Bewilligung für das Erreichen, Überschreiten oder Unterschreiten der Grenzen der Stimmrechte oder des Kapitals (§ 58 Abs. 1 Z 3 BörseG 2018) | 1 250 |
 
-| Wertpapieraufsichtsgesetz 2007 | Euro |
+| III.A.8. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber ( 48 Abs. 1 und 2 BörseG 2018) | 1 250 |
 
-| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015, ohne § 3 Abs. 2 Z 4 WAG 2007 | 3 000 |
+| III.A.9. | Bestellung zum Börsesensal (§ 61 Abs. 2 BörseG 2018) | 1 000 |
 
-| III.B.2. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2007 ohne § 3 Abs. 2 Z 2 und 4 WAG 2007 | 2 000 |
+| III.A.10. | Registrierung eines MTF als KMU-Wachstumsmarkt (§ 82 Abs. 1 BörseG 2018) | 2 000 |
 
-| III.B.3. | Erweiterung der Konzession zur Erbringung von Wertpapierdienstleistungen außer um die Konzession gemäß § 3 Abs. 2 Z 4 WAG 2007 | 1 000 |
+| III.A.11. | Erteilung einer Zulassung für einen Datenbereitstellungsdienst (§ 83 Abs. 1 BörseG 2018) | 8 000 |
 
-| III.B.4. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 WAG 2007 | 10 000 |
+| III.A.12. | Erweiterung einer Zulassung für einen Datenbereitstellungsdienst (§ 83 Abs. 1 in Verbindung mit § 84 Abs. 1 BörseG 2018) | 3 000 |
 
-| III.B.5. | Bewilligung für die Verschmelzung oder Vereinigung von Wertpapierfirmen und Wertpapierdienstleistungsunternehmen; Bewilligung für die Änderung der Rechtsform; Bewilligung für die Spaltung von Wertpapierfirmen und Wertpapierdienstleistungsunternehmen; Bewilligung für die Verschmelzung oder Vereinigung mit nicht nach dem WAG 2007 konzessionierten Unternehmen; Bewilligung für die Errichtung von Zweigstellen in einem Drittland (§ 6 WAG 2007, § 21 Abs. 1 BWG) | 1 000 |
+| III.A.13. | Feststellung über die Einhaltung der Bestimmungen für Datenbereitstellungsdienste durch eine Wertpapierfirma oder einen Marktbetreiber, die oder der einen Handelsplatz betreibt und die Erbringung von Datenbereitstellungsdiensten beabsichtigt (§ 84 Abs. 2 BörseG 2018) | 2 000 |
 
-| III.B.6. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 11a Abs. 2 WAG 2007) | 500 |
+| III.A.14. | Gewährung des Zugangs zu einer zentralen Gegenpartei gemäß Art. 35 Abs. 4 der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1 | 2 000 |
+
+| III.A.15. | Gewährung des Zugangs zu einem Handelsplatz gemäß Art. 36 Abs. 4 der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente | 2 000 |
+
+| Wertpapieraufsichtsgesetz 2018 | Euro |
+
+| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017), die die Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 nicht umfasst | 3 000 |
+
+| III.B.2. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018, die die Berechtigungen zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 2 sowie § 3 Abs. 2 Z 4 und 5 WAG 2018 nicht umfasst | 2 000 |
+
+| III.B.3. | Erweiterung der Konzession zur Erbringung von Wertpapierleistungen gemäß § 3 Abs. 2 WAG 2018, die sich nicht auf die Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 bezieht | 1 000 |
+
+| III.B.4. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 | 10 000 |
+
+| III.B.5. | Bewilligung für |
+
+| a) | die Verschmelzung oder Vereinigung von Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 1 BWG | 1 000 |
+
+| b) | die Änderung der Rechtsform gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 3 BWG | 1 000 |
+
+| c) | die Errichtung von Zweigstellen in einem Drittland gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 5 BWG | 1 000 |
+
+| d) | die Spaltung von Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 6 BWG | 1 000 |
+
+| e) | die Verschmelzung oder Vereinigung mit nicht nach dem WAG 2018 konzessionierten Unternehmen gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 7 BWG | 1 000 |
+
+| III.B.6. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung je interessiertem Erwerber (§ 15 Abs. 2 WAG 2018) | 500 |
 
 | Investmentfondsgesetz 2011 | Euro |
 
@@ -482,7 +520,7 @@
 
 | Immobilien-Investmentfondsgesetz | Euro |
 
-| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2014) | 220 |
+| III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 220 |
 
 | III.D.2. | Bewilligung der Beendigung der Verwaltung (§ 15 ImmoInvFG) | 220 |
 
@@ -524,7 +562,7 @@
 
 | Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz | Euro |
 
-| III.F.1. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015) | 330 |
+| III.F.1. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 330 |
 
 | III.F.2. | Bewilligung der Änderung der Veranlagungsbestimmungen (§ 29 Abs. 1 BMSVG) | 220 |
 
@@ -552,15 +590,15 @@
 
 | III.G.8. | Prüfung der Befreiung von der Clearingverpflichtung für gruppeninterne Geschäfte gemäß Art. 4 Abs. 2 lit. a und b der Verordnung (EU) Nr. 648/2012 | 2 000 |
 
-| Billigung von Prospekten gemäß Kapitalmarktgesetz und Börsegesetz 1989 | Euro |
+| Billigung von Prospekten gemäß Kapitalmarktgesetz und Börsegesetz 2018 | Euro |
 
-| III.H.1. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 des Kapitalmarktgesetzes – KMG, BGBl. 625/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2015, § 74 BörseG) | 500 |
+| III.H.1. | Billigung eines Nachtrages zum Prospekt (§ 6 Abs. 1 des Kapitalmarktgesetzes – KMG, BGBl. 625/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017, § 46 BörseG 2018) | 500 |
 
-| III.H.2. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 74 BörseG) | 100 |
+| III.H.2. | Bewilligung der Nichtaufnahme bestimmter Angaben in einem Prospekt (§ 7 Abs. 6 KMG, § 46 BörseG 2018) | 100 |
 
-| III.H.3. | Billigungsverfahren (§ 8a Abs. 1 KMG, § 74 BörseG) | 3 700 |
+| III.H.3. | Billigungsverfahren (§ 8a Abs. 1 KMG, § 46 BörseG 2018) | 3 700 |
 
-| III.H.4. | Billigungsverfahren im Falle eines Basisprospekts (§ 8a in Verbindung mit § 7 Abs. 4 KMG, § 74 BörseG in Verbindung mit § 7 Abs. 4 KMG) | 4 200 |
+| III.H.4. | Billigungsverfahren im Falle eines Basisprospekts (§ 8a in Verbindung mit § 7 Abs. 4 KMG, § 46 BörseG 2018 in Verbindung mit § 7 Abs. 4 KMG) | 4 200 |
 
 | CSDR (Central Securities Depositories Regulation – Verordnung (EU) Nr. 909/2014) | Euro |
 
@@ -568,11 +606,11 @@
 
 | III.J.2. | Erweiterung einer Zulassung für einen Zentralverwahrer um weitere Kerndienstleistungen gemäß Art. 19 Abs. 1 lit. a der Verordnung (EU) Nr. 909/2014 | 4 000 |
 
-| III.J.3. | Unbeschadet einer Gebührenpflicht nach TP III.J.1 Erteilung einer Zulassung zur Erbringung von Wertpapierdienstleistungen im Sinne von § 3 Abs. 2 WAG 2007 gemäß Art. 17 Abs. 5 der Verordnung (EU) Nr. 909/2014 | 4 000 |
+| III.J.3. | Unbeschadet einer Gebührenpflicht nach TP III.J.1 Erteilung einer Zulassung zur Erbringung von Wertpapierdienstleistungen im Sinne von § 3 Abs. 2 WAG 2018 gemäß Art. 17 Abs. 5 der Verordnung (EU) Nr. 909/2014 | 4 000 |
 
-| III.J.4. | Unbeschadet einer Gebührenpflicht nach TP III.J.2. Erweiterung einer Zulassung zur Erbringung von Wertpapierdienstleistungen im Sinne von § 3 Abs. 2 WAG 2007 gemäß Art. 19 Abs. 1 lit. b in Verbindung mit Art. 17 Abs. 5 der Verordnung (EU) Nr. 909/2014 | 1 500 |
+| III.J.4. | Unbeschadet einer Gebührenpflicht nach TP III.J.2. Erweiterung einer Zulassung zur Erbringung von Wertpapierdienstleistungen im Sinne von § 3 Abs. 2 WAG 2018 gemäß Art. 19 Abs. 1 Buchstabe b in Verbindung mit Art. 17 Abs. 5 der Verordnung (EU) Nr. 909/2014 | 1 500 |
 
-| III.J.5. | Unbeschadet einer Gebührenpflicht nach TP III.J.1. bis III.J.4. Erteilung oder Erweiterung einer Genehmigung zur Erbringung von nichtbankartigen Nebendienstleistungen, die nach Abschnitt B des Anhangs der Verordnung (EU) Nr. 909/2014 zulässig sind, dort aber weder ausdrücklich genannt sind, noch Dienstleistungen im Sinne von § 3 Abs. 2 WAG 2007 sind, gemäß Art. 17 oder Art. 19 Abs. 1 lit. b der Verordnung (EU) Nr. 909/2014 | 750 |
+| III.J.5. | Unbeschadet einer Gebührenpflicht nach TP III.J.1. bis III.J.4. Erteilung oder Erweiterung einer Genehmigung zur Erbringung von nichtbankartigen Nebendienstleistungen, die nach Abschnitt B des Anhangs der Verordnung (EU) Nr. 909/2014 zulässig sind, dort aber weder ausdrücklich genannt sind, noch Dienstleistungen im Sinne von § 3 Abs. 2 WAG 2018 sind, gemäß Art. 17 oder Art. 19 Abs. 1 Buchstabe b der Verordnung (EU) Nr. 909/2014 | 750 |
 
 | III.J.6. | Bewilligung einer Beteiligung an einer juristischen Person gemäß Art. 18 Abs. 3 der Verordnung (EU) Nr. 909/2014 | 1 500 |
 
@@ -645,3 +683,33 @@
 | IV.A.3. | Bewilligung der Verfügung über ein als Daueranlage gewidmetes Wertpapier (§ 23 Abs. 1 Z 3a PKG) | 300 |
 
 | IV.A.4. | Bewilligung zur Auflösung, Verschmelzung oder Umwandlung einer Pensionskasse (§ 40 PKG) | 1 250 |
+
+## 3. Teil
+
+## Verwaltungskostenbeiträge
+
+### Auskunftsbescheide
+
+| Tarifpost | Gegenstand | Euro |
+
+| 1 | Pauschale für die Bearbeitung eines Antrages auf Erteilung eines Auskunftsbescheides gemäß § 23 FMABG bei Sachverhalten, auf Grund derer über jene Rechtsfragen abzusprechen ist, die bei einer oder mehreren Amtshandlungen zu klären wären, die einem oder mehreren Gebührentatbeständen zugrunde liegen, |
+
+| a) wenn die Summe der entsprechenden Gebühren gemäß dem 2. Teil geringer als 5 000 Euro ist | 1 500 |
+
+| b) wenn die Summe der entsprechenden Gebühren gemäß dem 2. Teil geringer als 10 000 Euro ist | 5 000 |
+
+| c) wenn die Summe der entsprechenden Gebühren gemäß dem 2. Teil 10 000 Euro beträgt oder diesen Betrag übersteigt | 10 000 |
+
+| 2 | Pauschale für die Bearbeitung eines Antrages auf Erteilung eines Auskunftsbescheides gemäß § 23 FMABG bei Sachverhalten, die nicht ausschließlich unter die TP 1 fallen | 5 000 |
+
+| 3 | Pauschale nach Rücknahme oder Zurückweisung eines Antrages auf Auskunftsbescheid gemäß § 23 Abs. 9 FMABG | 500 |
+
+### Ergänzende Bestimmungen zu TP 1 bis 3
+
+1. Verwaltungskostenbeiträge gemäß TP 1 sind auf die Gebühr der Amtshandlung, der die geklärten Rechtsfragen zugrunde zu legen sind, anzurechnen.
+
+2. Der Verwaltungskostenbeitrag ist dem Antragsteller spätestens binnen zwei Wochen nach Eingang des Antrages vorzuschreiben und binnen eines Monats nach Zustellung der Beitragsvorschreibung zu entrichten.
+
+3. Erfüllt ein Sachverhalt sowohl die Voraussetzungen der TP 1 als auch der TP 2, kommt die TP mit der höheren einschlägigen Tarifstufe zur Anwendung.
+
+4. Wird ein Antrag zurückgenommen oder zurückgewiesen oder ergibt sich aus einem anderen Grund eine Reduzierung des Verwaltungskostenbeitrages, so ist der Verwaltungskostenbeitrag neu festzusetzen. § 3 ist anzuwenden. Ergibt sich nach Entrichtung des Verwaltungskostenbeitrages ein Guthaben auf Grund der Neufestsetzung, so hat die FMA dieses Guthaben binnen eines Monats nach Rechtskraft des Beitragsbescheids und nach schriftlicher Bekanntgabe der Bankverbindung durch den Antragsteller zurückzuzahlen.
