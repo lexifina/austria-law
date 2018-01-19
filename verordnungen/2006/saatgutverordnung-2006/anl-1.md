@@ -32,7 +32,7 @@
 
 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
 
-| Arten- Code | Art | Saatgut- kategorie | Amtliche/-amtlich beauftragte Prüfungen kg | Züch-tung, For-schung, Ausstel-lungen, persönl. Ge-brauch kg |
+| Arten- Code | Art | Saatgutkategorie | Amtliche/-amtlich beauftragte Prüfungen kg | Züchtung, Forschung, Ausstellungen, persönl. Gebrauch kg |
 
 | 1. | Landwirtschaftliche Arten |
 
@@ -122,7 +122,7 @@
 
 | 1.2.1.18. | Englisches Raygras, Deutsches Weidelgras | Lolium perenne L., Lolium perenne | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.1.19. | Bastardraygras, Bastardweidelgras | Lolium x boucheanum Kunth, Lolium x boucheanum | Vm, Z | 15,0 | 0,15 |
+| 1.2.1.19. | Bastardraygras, Bastardweidelgras | Lolium x hybridum Hausskn., Lolium hybridum | Vm, Z | 15,0 | 0,15 |
 
 | 1.2.1.20. | Glanzgras, Knolliges Glanzgras | Phalaris stenoptera Hackel, included in Phalaris aquatica, Phalaris aquatica | Vm, Z | 10,0 | 0,10 |
 
@@ -146,53 +146,95 @@
 
 | 1.2.2. | Leguminosen (Groß- und kleinsamige Leguminosen) |
 
-| 1.2.2.1. | Geißraute | Galega orientalis L., Galega orientails | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.1. | - | Biserrula pelecinus L., Biserrula pelecinus | H | 15,0 | 0,15 |
 
-| 1.2.2.2. | Spanische Esparsette | Hedysarum coronarium L., Hedysarum coronarium | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.2. | Geißraute | Galega orientalis Lam., Galega orientalis | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.2.3. | Hornklee | Lotus corniculatus L., Lotus corniculatus | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.3. | Spanische Esparsette | Hedysarum coronarium L., Hedysarum coronarium | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.2.4. | Weiße Lupine | Lupinus albus L., Lupinus albus | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.4. | Kicher-Platterbse, Rotblühende Platterbse, Rote Platterbse | Lathyrus cicera L., Lathyrus cicera | H | 250 | 2,00 |
 
-| 1.2.2.5. | Blaue Lupine, Schmalblättrige Lupine | Lupinus angustifolius L., Lupinus angustifolius | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.5. | Hornklee | Lotus corniculatus L., Lotus corniculatus | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.2.6. | Gelbe Lupine | Lupinus luteus L., Lupinus luteus | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.6. | Weiße Lupine | Lupinus albus L., Lupinus albus | Vm, Z1, Z2 | 250 | 2,00 |
 
-| 1.2.2.7. | Hopfenklee, Gelbklee | Medicago lupulina L., Medicago lupulina | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.7. | Blaue Lupine, Schmalblättrige Lupine | Lupinus angustifolius L., Lupinus angustifolius | Vm, Z1, Z2 | 250 | 2,00 |
 
-| 1.2.2.8. | Luzerne, Blaue Luzerne | Medicago sativa L., Medicago sativa | Vm, Z1, Z2 | 15,0 | 0,15 |
+| 1.2.2.8. | Gelbe Lupine | Lupinus luteus L., Lupinus luteus | Vm, Z1, Z2 | 250 | 2,00 |
 
-| 1.2.2.9. | Bastardluzerne, Sandluzerne | Medicago x varia T. Martyn, Medicago x varia | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.9. | - | Medicago doliata Carmign., Medicago doliata | H | 15,0 | 0,15 |
 
-| 1.2.2.10. | Esparsette | Onobrychis viciifolia Scop., Onobrychis viciifolia | Vm, Z, H | 15,0 | 0,15 |
+| 1.2.2.10. | - | Medicago italica (Mill.) Fiori, Medicago italica | H | 15,0 | 0,15 |
 
-| 1.2.2.11. | Erbse | Pisum sativum L. sensu lato, Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.11 | - | Medicago littoralis Rohde ex Loisel., Medicago littoralis | H | 15,0 | 0,15 |
 
-| 1.2.2.11.1. | Körnererbse | Pisum sativum L., Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.12. | Hopfenklee, Gelbklee | Medicago lupulina L., Medicago lupulina | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.2.11.2. | Futtererbse | Pisum sativum convar. speciosum (Dierb.) Alef., Pisum sativum convar. speciosum | Vm, Zl, Z2 | 250 | 2,00 |
+| 1.2.2.13. | Stachel-Schneckenklee, Kurzstacheliger Schneckenklee | Medicago murex Willd., Medicago murex | H | 15,0 | 0,15 |
 
-| 1.2.2.12. | Alexandrineklee | Trifolium alexandrinum L., Trifolium alexandrinum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.14. | Rauer Schneckenklee | Medicago polymorpha L., Medicago polymorpha | H | 15,0 | 0,15 |
 
-| 1.2.2.13. | Schwedenklee | Trifolium hybridum L., Trifolium hybridum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.15. | Rippen- Schneckenklee | Medicago rugosa Desr., Medicago rugosa | H | 15,0 | 0,15 |
 
-| 1.2.2.14. | Inkarnatklee | Trifolium incarnatum L., Trifolium incarnatum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.16. | Luzerne, Blaue Luzerne | Medicago sativa L., Medicago sativa | Vm, Z1, Z2 | 15,0 | 0,15 |
 
-| 1.2.2.15. | Rotklee | Trifolium pratense L., Trifolium pratense | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.17. | Schild-Schneckenklee | Medicago scutellata (L.) Mill., Medicago scutellata | H | 15,0 | 0,15 |
 
-| 1.2.2.16. | Weißklee | Trifolium repens L., Trifolium repens | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.18 | Gestutzter Schneckenklee | Medicago truncatula Gaertn., Medicago truncatula | H | 15,0 | 0,15 |
 
-| 1.2.2.17. | Persischer Klee | Trifolium resupinatum L., Trifolium resupinatum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.19. | Bastardluzerne, Sandluzerne | Medicago x varia T. Martyn, Medicago x varia | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.2.18. | Bockshornklee | Trigonella foenum-graecum L., Trigonella foenum-graecum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.20. | Esparsette | Onobrychis viciifolia Scop., Onobrychis viciifolia | Vm, Z, H | 15,0 | 0,15 |
 
-| 1.2.2.19. | Ackerbohne | Vicia faba L. (partim), Vicia faba | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.21. | Gelber Vogelfuß, Gelbe Serradella | Ornithopus compressus L., Ornithopus compressus | H | 15,0 | 0,15 |
 
-| 1.2.2.20. | Pannonische Wicke | Vicia pannonica Crantz, Vicia pannonica | Vm, Z1, Z2, H | 250 | 2,00 |
+| 1.2.2.22. | Serradella | Ornithopus sativus Brot., Ornithopus sativus | H | 15,0 | 0,15 |
 
-| 1.2.2.21. | Saatwicke | Vicia sativa L., Vicia sativa | Vm, Z1, Z2 | 100 | 2,00 |
+| 1.2.2.23. | Erbse | Pisum sativum L. sensu lato, Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
 
-| 1.2.2.22. | Zottelwicke | Vicia villosa Roth, Vicia villosa | Vm, Z1, Z2 | 100 | 2,00 |
+| 1.2.2.23.1. | Körnererbse | Pisum sativum L., Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
+
+| 1.2.2.23.2. | Futtererbse | Pisum sativum convar. speciosum (Dierb.) Alef., Pisum sativum convar. speciosum | Vm, Zl, Z2 | 250 | 2,00 |
+
+| 1.2.2.24. | Alexandrinerklee | Trifolium alexandrinum L., Trifolium alexandrinum | Vm, Z | 15,0 | 0,15 |
+
+| 1.2.2.25. | Erdbeerklee | Trifolium fragiferum L., Trifolium fragiferum | H | 15,0 | 0,15 |
+
+| 1.2.2.26. | - | Trifolium glanduliferum Boiss., Trifolium glanduliferum | H | 15,0 | 0,15 |
+
+| 1.2.2.27. | - | Trifolium hirtum All., Trifolium hirtum | H | 15,0 | 0,15 |
+
+| 1.2.2.28. | Schwedenklee | Trifolium hybridum L., Trifolium hybridum | Vm, Z | 15,0 | 0,15 |
+
+| 1.2.2.29. | Inkarnatklee | Trifolium incarnatum L., Trifolium incarnatum | Vm, Z | 15,0 | 0,15 |
+
+| 1.2.2.30. | - | Trifolium isthmocarpum Brot., Trifolium isthmocarpum | H | 15,0 | 0,15 |
+
+| 1.2.2.31 | Michelis-Klee | Trifolium michelianum Savi, Trifolium michelianum | H | 15,0 | 0,15 |
+
+| 1.2.2.32. | Rotklee | Trifolium pratense L., Trifolium pratense | Vm, Z | 15,0 | 0,15 |
+
+| 1.2.2.33. | Weißklee | Trifolium repens L., Trifolium repens | Vm, Z | 15,0 | 0,15 |
+
+| 1.2.2.34. | Persischer Klee | Trifolium resupinatum L., Trifolium resupinatum | Vm, Z | 15,0 | 0,15 |
+
+| 1.2.2.35. | Sparriger Klee | Trifolium squarrosum L., Trifolium squarrosum | H | 15,0 | 0,15 |
+
+| 1.2.2.36. | Bodenfrüchtiger Klee | Trifolium subterraneum L., Trifolium subterraneum | H | 15,0 | 0,15 |
+
+| 1.2.2.37. | Blasenfrüchtiger Klee | Trifolium vesiculosum Savi, Trifolium vesiculosum | H | 15,0 | 0,15 |
+
+| 1.2.2.38. | Bockshornklee | Trigonella foenum-graecum L., Trigonella foenum-graecum | Vm, Z | 15,0 | 0,15 |
+
+| 1.2.2.39. | Purpurwicke | Vicia benghalensis L., Vicia benghalensis | H | 250 | 2,00 |
+
+| 1.2.2.40. | Ackerbohne | Vicia faba L. (partim), Vicia faba | Vm, Z1, Z2 | 250 | 2,00 |
+
+| 1.2.2.41. | Pannonische Wicke | Vicia pannonica Crantz, Vicia pannonica | Vm, Z1, Z2, H | 250 | 2,00 |
+
+| 1.2.2.42. | Saatwicke | Vicia sativa L., Vicia sativa | Vm, Z1, Z2 | 100 | 2,00 |
+
+| 1.2.2.43. | Zottelwicke | Vicia villosa Roth, Vicia villosa | Vm, Z1, Z2 | 100 | 2,00 |
 
 | 1.2.3. | Sonstige Futterpflanzen |
 
@@ -202,7 +244,9 @@
 
 | 1.2.3.3. | Phazelie | Phacelia tanacetifolia Benth., Phacelia tanacetifolia | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.3.4. | Ölrettich | Raphanus sativus L. var. oleiformis Pers., Raphanus sativus var. oleiformis | Vm, Z | 30,0 | 0,15 |
+| 1.2.3.4. | Spitzwegerich | Plantago lanceolata L., Plantago lanceolata | H | 5,00 | 0,15 |
+
+| 1.2.3.5. | Ölrettich | Raphanus sativus L. var. oleiformis Pers., Raphanus sativus var. oleiformis | Vm, Z | 30,0 | 0,15 |
 
 | 1.3. | Öl- und Faserpflanzen (inklusive Handelspflanzen) |
 
@@ -224,7 +268,7 @@
 
 | 1.3.5.2. | Futterrübsen | Brassica rapa L. var. silvestris (Lam.) Briggs, Brassica rapa var. silvestris | Vm, Z | 15,0 | 0,15 |
 
-| 1.3.6. | Hanf | Cannabis sativa L., Cannabis sativa | Vm, Z1, Z2 | 15,0 | For-schung, Züch-tung 0,15 Ausstel-lungen, persönl. Ge-brauch 0,00 |
+| 1.3.6. | Hanf | Cannabis sativa L., Cannabis sativa | Vm, Z1, Z2 | 15,0 | Forschung, Züchtung 0,15 Ausstellungen, persönl. Gebrauch 0,00 |
 
 | 1.3.7. | Saflor | Carthamus tinctorius L., Carthamus tinctorius | Vm, Z | 15,0 | 0,15 |
 
