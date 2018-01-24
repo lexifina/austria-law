@@ -1,5 +1,5 @@
 ### Anlage 6m
 
-### Nachweis über Beteiligungen mit mittelbarer Kontrolle der Gebietskörperschaft aufgrund einer durchgerechneten Beteiligungshöhe von mehr als 50%
+### Nachweis über aktive Finanzinstrumente
 
 (Anm.: Anlage 6m ist als PDF dokumentiert.)

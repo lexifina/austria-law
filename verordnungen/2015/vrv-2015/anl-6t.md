@@ -1,5 +1,5 @@
 ### Anlage 6t
 
-### Anzahl der Ruhe- und Versorgungsgenussempfänger und pensionsbezogene Aufwendungen
+### Einzelnachweis über die nicht voranschlagswirksame Gebarung gem. § 12
 
 (Anm.: Anlage 6t ist als PDF dokumentiert.)

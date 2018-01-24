@@ -1,5 +1,5 @@
 ### Anlage 6i
 
-### Liste der nicht bewerteten Kulturgüter
+### Leasingspiegel
 
 (Anm.: Anlage 6i ist als PDF dokumentiert.)

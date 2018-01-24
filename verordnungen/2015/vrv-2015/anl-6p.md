@@ -1,5 +1,5 @@
 ### Anlage 6p
 
-### Nachweis über derivative Finanzinstrumente ohne Grundgeschäft
+### Einzelnachweis über Risiken von Finanzinstrumenten
 
 (Anm.: Anlage 6p ist als PDF dokumentiert.)

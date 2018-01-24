@@ -1,5 +1,5 @@
 ### Anlage 6g
 
-### Nachweis über haushaltsinterne Vergütungen
+### Anlagenspiegel
 
 (Anm.: Anlage 6g ist als PDF dokumentiert.)

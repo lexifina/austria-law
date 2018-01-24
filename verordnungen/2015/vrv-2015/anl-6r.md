@@ -1,5 +1,5 @@
 ### Anlage 6r
 
-### Rückstellungsspiegel
+### Haftungsnachweis
 
 (Anm.: Anlage 6r ist als PDF dokumentiert.)

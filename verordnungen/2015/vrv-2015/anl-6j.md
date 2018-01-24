@@ -1,5 +1,5 @@
 ### Anlage 6j
 
-### Leasingspiegel
+### Nachweis über unmittelbare Beteiligungen der Gebietskörperschaft
 
 (Anm.: Anlage 6j ist als PDF dokumentiert.)
