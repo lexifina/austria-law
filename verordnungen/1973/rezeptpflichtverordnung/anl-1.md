@@ -180,9 +180,9 @@ Zeichenerklärung:
 
 | ACETYLCYSTEIN | RP, R 65 |
 
-| /Dokumente/Bundesnormen/NOR40190376/image001.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40200322/image001.png -Acetyldigoxin | RP |
 
-| /Dokumente/Bundesnormen/NOR40190376/image002.png -Acetyldigoxin | RP |
+| /Dokumente/Bundesnormen/NOR40200322/image002.png -Acetyldigoxin | RP |
 
 | Acetylsalicylsäure | RP, R 56, W 10 |
 
@@ -224,7 +224,7 @@ Zeichenerklärung:
 
 | AGALSIDASE ALFA | NR |
 
-| AGALSIDASE BETA | NR |
+| AGALSIDASE | NR |
 
 | Agaricinsäure | RP |
 
@@ -241,6 +241,8 @@ Zeichenerklärung:
 | ALCURONIUM CHLORID | NR |
 
 | ALDESLEUKIN | NR |
+
+| ALECTINIB | NR |
 
 | ALEMTUZUMAB | NR |
 
@@ -261,6 +263,8 @@ Zeichenerklärung:
 | ALITRETINOIN | NR |
 
 | Allantoin | RPF |
+
+| Allogene T-Zellen, genetisch modifiziert | NR |
 
 | ALLOPURINOL | RP |
 
@@ -452,6 +456,8 @@ Zeichenerklärung:
 
 | BARBEXACLON | NR |
 
+| BARICITINIB | NR |
+
 | Bariumsalze | NR |
 
 | Bariumsulfat | RPF |
@@ -528,6 +534,8 @@ Zeichenerklärung:
 
 | BEZAFIBRAT | RP |
 
+| BEZLOTOXUMAB | NR |
+
 | BIBENZONIUM BROMID | RP |
 
 | BICALUTAMID | NR |
@@ -581,6 +589,8 @@ Zeichenerklärung:
 | BRIVARACETAM | NR |
 
 | BRIVUDIN | NR |
+
+| BRODALUMAB | NR |
 
 | BROMAZEPAM | NR |
 
@@ -754,7 +764,11 @@ Zeichenerklärung:
 
 | CELIPROLOL | RP |
 
+| CENEGERMIN | NR |
+
 | CERITINIB | NR |
+
+| CERLIPONASE ALFA | NR |
 
 | CERTOLIZUMAB | NR |
 
@@ -771,6 +785,8 @@ Zeichenerklärung:
 | CETUXIMAB | NR |
 
 | CETYLPYRIDINIUM CHLORID | RP, R 22 |
+
+| CHENODESOXYCHOLSÄURE | RP |
 
 | Chinidin | RP |
 
@@ -791,6 +807,8 @@ Zeichenerklärung:
 | CHLORDIAZEPOXID | NR |
 
 | CHLORMADINON | RP |
+
+| CHLORMETHIN | NR |
 
 | CHLORMIDAZOL | RP |
 
@@ -1140,7 +1158,11 @@ Zeichenerklärung:
 
 | DINUTUXIMAB | NR |
 
+| DINUTUXIMAB BETA | NR |
+
 | DIOSMIN | RP |
+
+| DIPHENHYDRAMIN | RP, R 99 |
 
 | DIPHENYLPYRALIN | RP, R 32 |
 
@@ -1240,7 +1262,7 @@ Zeichenerklärung:
 
 | Eisenoxid, superparamagnetisch | NR |
 
-| Eisen (II) Salze und Chelate | RP, R 46 |
+| Eisen (II) – Salze und Chelate | RP, R 46 |
 
 | Chinin-Eisen-Citrat | RPF |
 
@@ -1249,6 +1271,8 @@ Zeichenerklärung:
 | ELETRIPTAN | RP |
 
 | ELOSULFASE ALFA | NR |
+
+| ELUXADOLIN | RP |
 
 | ELVITEGRAVIR | NR |
 
@@ -1288,15 +1312,7 @@ Zeichenerklärung:
 
 | EPLERENON | NR |
 
-| EPOETIN ALFA | NR |
-
-| EPOETIN BETA | NR |
-
-| EPOETIN DELTA | NR |
-
-| EPOETIN THETA | NR |
-
-| EPOETIN ZETA | NR |
+| EPOETIN | NR |
 
 | EPOPROSTENOL | NR |
 
@@ -1347,6 +1363,8 @@ Zeichenerklärung:
 | ETAMIVAN | RP |
 
 | ETANERCEPT | NR |
+
+| ETELCALCETID | NR |
 
 | ETHACRIDIN | RP, R 29 |
 
@@ -1400,6 +1418,8 @@ Zeichenerklärung:
 
 | FAMPRIDIN | NR |
 
+| FEBUXOSTAT | RP |
+
 | FELBAMAT | RP |
 
 | FELODIPIN | RP |
@@ -1433,6 +1453,8 @@ Zeichenerklärung:
 | FLORBETABEN | NR |
 
 | FLORBETAPIR | NR |
+
+| FLUCICLOVIN (18F) | NR |
 
 | FLUCLOXACILLIN | NR |
 
@@ -1496,7 +1518,7 @@ Zeichenerklärung:
 
 | FLURAZEPAM | NR |
 
-| FLURBIPROFEN | RP |
+| FLURBIPROFEN | RP, R 85 mit W10 |
 
 | FLUTAMID | NR |
 
@@ -1512,9 +1534,7 @@ Zeichenerklärung:
 
 | Folinsäure | RP, R 6 |
 
-| FOLLITROPIN ALFA | NR |
-
-| FOLLITROPIN BETA | NR |
+| FOLLITROPIN | NR |
 
 | FOLSÄURE | RP, R 60 |
 
@@ -1597,6 +1617,8 @@ Zeichenerklärung:
 | GESTODEN | RP |
 
 | Glatiramer | NR |
+
+| GLECAPREVIR | NR |
 
 | GLIBENCLAMID | RP |
 
@@ -1774,6 +1796,8 @@ Zeichenerklärung:
 
 | INOSIN | RP |
 
+| INOTUZUMAB OZOGAMICIN | NR |
+
 | INSULIN | RP |
 
 | Insulin degludec | RP |
@@ -1864,11 +1888,11 @@ Zeichenerklärung:
 
 | IVACAFTOR | NR |
 
+| IXAZOMIB | NR |
+
 | IXEKIZUMAB | NR |
 
 | Jod | RP |
-
-| Lösungen im ÖAB angeführt | RPF |
 
 | Jod gebunden an Äthylester der Fettsäuren des Mohnöls | NR |
 
@@ -1983,6 +2007,8 @@ Zeichenerklärung:
 | LIPEGFILGRASTIM | NR |
 
 | LIRAGLUTID | NR |
+
+| LISDEXAMFETAMIN | NR |
 
 | LISINOPRIL | RP |
 
@@ -2260,6 +2286,8 @@ Zeichenerklärung:
 
 | MYCOPHENOLSÄURE | NR |
 
+| NABILON | NR |
+
 | NADIFLOXACIN | NR |
 
 | NADROPARIN CALCIUM | RP |
@@ -2384,7 +2412,7 @@ Zeichenerklärung:
 
 | NIZATIDIN | RP |
 
-| NONACOG ALFA | NR |
+| NONACOG | NR |
 
 | NONIVAMID | RP, R 32 |
 
@@ -2408,7 +2436,11 @@ Zeichenerklärung:
 
 | NOSCAPIN | RP |
 
+| NUSINERSEN | NR |
+
 | NYSTATIN | NR |
+
+| OBETICHOLSÄURE | NR |
 
 | OBIDOXIM CHLORID | RP |
 
@@ -2425,6 +2457,10 @@ Zeichenerklärung:
 | OFLOXACIN | NR |
 
 | OLANZAPIN | NR |
+
+| OLAPARIB | NR |
+
+| OLARATUMAB | NR |
 
 | OLMESARTAN MEDOXOMIL | RP |
 
@@ -2502,6 +2538,8 @@ Zeichenerklärung:
 
 | PACLITAXEL | NR |
 
+| PALBOCICLIB | NR |
+
 | PALIFERMIN | NR |
 
 | PALIPERIDON | RP |
@@ -2537,6 +2575,8 @@ Zeichenerklärung:
 | PAROXETIN | NR |
 
 | PASIREOTID | RP |
+
+| PATIROMER | RP |
 
 | PAZOPANIB | NR |
 
@@ -2639,6 +2679,8 @@ Zeichenerklärung:
 | PHYTOMENADION | RP |
 
 | Phytosterin | RP |
+
+| PIBRENTASVIR | NR |
 
 | Picrinsäure | RP |
 
@@ -2818,7 +2860,7 @@ Zeichenerklärung:
 
 | RABEPRAZOL | RP |
 
-| RACECADOTRIL | NR |
+| RACECADOTRIL | RP, R 100 |
 
 | Radium-223-dichlorid | NR |
 
@@ -2910,6 +2952,8 @@ Zeichenerklärung:
 
 | ROFLUMILAST | NR |
 
+| ROLAPITANT | NR |
+
 | ROMIPLOSTIM | NR |
 
 | ROPINIROL | RP |
@@ -2953,6 +2997,8 @@ Zeichenerklärung:
 | SAPROPTERIN | NR |
 
 | SAQUINAVIR | NR |
+
+| SARILUMAB | NR |
 
 | SAXAGLIPTIN | NR |
 
@@ -3270,6 +3316,8 @@ Zeichenerklärung:
 
 | TOCOFERSOLAN | RP |
 
+| TOFACITINIB | NR |
+
 | TOLAZOLIN | RP |
 
 | TOLCAPON | NR |
@@ -3402,6 +3450,8 @@ Zeichenerklärung:
 
 | VEMURAFENIB | NR |
 
+| VENETOCLAX | NR |
+
 | VENLAFAXIN | NR |
 
 | VERAPAMIL | RP |
@@ -3435,6 +3485,8 @@ Zeichenerklärung:
 | VORICONAZOL | RP |
 
 | VOTUMUMAB | NR |
+
+| VOXILAPREVIR | NR |
 
 | Wasserstoffperoxid | RP, R 55 |
 
@@ -3780,6 +3832,10 @@ Zeichenerklärung:
 
 | R 98 | ausgenommen zur Notfallkontrazeption |
 
+| R 99 | ausgenommen zur Behandlung der Nasenschleimhaut sofern mit W 10 versehen; ausgenommen bis 0,05 g pro Dosis in peroraler Anwendung sofern mit W 10 versehen; ausgenommen für die äußerliche Anwendung bis 2% |
+
+| R 100 | ausgenommen für feste orale Formen bis 100 mg pro Dosis und bis 300 mg pro Tag zur kurzzeitigen Behandlung akuter Diarrhöe bei Erwachsenen. Maximale Behandlungsdauer 3 Tage |
+
 ### Anhang II
 
 ## Warnhinweise
@@ -4070,6 +4126,8 @@ Zeichenerklärung:
 
 | DEMBREXIN | RP |
 
+| DENAVERIN | RP |
+
 | DESLORELIN | RP |
 
 | DESOXYCORTONPIVALAT | NR |
@@ -4256,6 +4314,10 @@ Zeichenerklärung:
 
 | LINDAN | RP |
 
+| LOKIVETMAB | NR |
+
+| LOTILANER | RP |
+
 | LUFENURON | RP |
 
 | LUPROSTIOL | RP |
@@ -4367,6 +4429,8 @@ Zeichenerklärung:
 | OXFENDAZOL | RP |
 
 | OXOLINSÄURE | RP |
+
+| OXYCLOZANID | RP |
 
 | OXYTETRACYCLIN | NR |
 
