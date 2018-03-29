@@ -28,21 +28,13 @@ Ergänzend zu den im Anhang A angeführten Begriffsbestimmungen zu den „OECD-G
 
 - – Stand der Einhaltung der GLP: der Grad der Einhaltung der GLP-Grundsätze in einer Prüfeinrichtung gemäß der Beurteilung der (nationalen) GLP-Überwachungsbehörde;
 
-- – Eine in der Sache zuständige Behörde: eine nationale Behörde mit Zuständigkeit für die rechtlichen Belange in der gegenständlichen Sache.
+- – Bewertungsbehörde: eine nationale Behörde, die für rechtliche Aspekte der Regulierung von Chemikalien zuständig ist.
 
 ## Elemente des Verfahrens zur Überwachung der Einhaltung der Guten Laborpraxis
 
 ### Umfang des nationalen GLP-Überwachungsprogrammes
 
-Nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfungen von Stoffen und Zubereitungen zur Erlangung von Daten über ihre Eigenschaften oder ihre Unbedenklichkeit sowie solche Prüfeinrichtungen, die diese Prüfungen vornehmen, werden vom GLP-Überwachungsprogramm erfasst. Insbesondere folgende nachstehend genannte Prüfungen:
-
-- 1. Prüfungen gemäß § 7 ChemG 1996 in Verbindung mit der Chemikalienanmeldeverordnung (Chem-AnmV), BGBl. II Nr. 65/1998,
-
-- 2. Prüfungen gemäß § 14 ChemG 1996 in Verbindung mit der Chemikalienanmeldeverordnung (Chem-AnmV), BGBl. II Nr. 65/1998, und
-
-- 3. Prüfungen gemäß der Chemikalienverordnung 1999 (ChemV 1999), BGBl. II Nr. 81/2000.
-
-Die Überwachung der Einhaltung der Grundsätze der Guten Laborpraxis hat durch eine regelmäßige Inspektion einer Prüfeinrichtung oder die Überprüfung der von dieser vorgenommenen Prüfung zur Feststellung der Einhaltung der GLP-Grundsätze zu erfolgen. Diese Inspektion hat sowohl eine allgemeine Inspektion der Prüfeinrichtung als auch die Überprüfung einer oder mehrerer laufender oder abgeschlossener Prüfungen zu umfassen.
+Nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfungen von Stoffen und Gemischen zur Erlangung von Daten über ihre Eigenschaften oder ihre Unbedenklichkeit sowie solche Prüfeinrichtungen, die diese Prüfungen vornehmen, werden vom GLP-Überwachungsprogramm erfasst. Die Überwachung der Einhaltung der Grundsätze der Guten Laborpraxis hat durch eine regelmäßige Inspektion einer Prüfeinrichtung oder die Überprüfung der von dieser vorgenommenen Prüfung zur Feststellung der Einhaltung der GLP-Grundsätze zu erfolgen. Diese Inspektion hat sowohl eine allgemeine Inspektion der Prüfeinrichtung als auch die Überprüfung einer oder mehrerer laufender oder abgeschlossener Prüfungen zu umfassen.
 
 Prüfeinrichtungen, die Prüfungen gemäß § 2 Abs. 2 durchführen, sind in das GLP-Überwachungsprogramm aufzunehmen.
 
@@ -406,4 +398,4 @@ Die Inspektion einer großen Prüfeinrichtung wird wahrscheinlich eine Reihe ger
 
 Der Inspektor hat die Prüfeinrichtung gegebenenfalls nach einer gewissen Zeit nochmals zu inspizieren, um nachzuprüfen, ob die erforderlichen Maßnahmen getroffen worden sind.
 
-Wenn eine wesentliche Abweichung von den GLP-Grundsätzen während der Inspektion einer Prüfeinrichtung oder der Überprüfung einer Prüfung festgestellt wird, die nach Ansicht des Inspektors die Validität dieser Prüfung oder anderer in der Einrichtung durchgeführter Prüfungen beeinträchtigt haben könnte, hat der Inspektor dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hierüber Bericht zu erstatten und in seinem Überprüfungsbericht zu dokumentieren.
+Wenn eine wesentliche Abweichung von den GLP-Grundsätzen während der Inspektion einer Prüfeinrichtung oder der Überprüfung einer Prüfung festgestellt wird, die nach Ansicht des Inspektors die Validität dieser Prüfung oder anderer in der Einrichtung durchgeführter Prüfungen beeinträchtigt haben könnte, hat der Inspektor dem Bundesamt für Ernährungssicherheit hierüber Bericht zu erstatten und in seinem Überprüfungsbericht zu dokumentieren.
