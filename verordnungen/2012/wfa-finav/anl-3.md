@@ -1,39 +1,39 @@
 ### Anlage 3
 
-### Büroflächen-Mieten
+## Büroflächen-Mieten
 
-### Werte für 2016
+## Werte für 2017
 
-### €/m²
-
-| einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
-
-| Wien | 7,6 | 10,6 | 13,9 |
-
-| St. Pölten | 5,2 | 6,6 | 9,8 |
-
-| Graz-Stadt | 6,3 | 8,7 | 11,0 |
-
-| Linz-Stadt | 6,2 | 8,0 | 10,2 |
-
-| Salzburg-Stadt | 6,2 | 9,0 | 12,0 |
-
-| Innsbruck-Stadt | 6,7 | 8,8 | 11,6 |
-
-| Klagenfurt-Stadt | 5,2 | 6,8 | 9,3 |
-
-| Bregenz | 6,1 | 8,3 | 10,9 |
-
-| Eisenstadt | 6,1 | 8,8 | 11,3 |
-
-| Durchschnitt | 6,2 | 8,4 | 11,1 |
+## €/m²
 
 | einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
 
-| Wien, 1.Bez. | 12,0 | 15,8 | 20,0 |
+| Wien | 8,11 | 10,65 | 13,69 |
+
+| St. Pölten-Stadt | 5,10 | 6,80 | 9,50 |
+
+| Graz-Stadt | 6,58 | 8,90 | 11,04 |
+
+| Linz-Stadt | 6,20 | 8,30 | 10,20 |
+
+| Salzburg-Stadt | 6,36 | 9,21 | 12,46 |
+
+| Innsbruck-Stadt | 7,07 | 9,25 | 11,90 |
+
+| Klagenfurt-Stadt | 5,00 | 6,90 | 9,10 |
+
+| Bregenz | 6,33 | 8,57 | 11,11 |
+
+| Eisenstadt-Stadt | 6,70 | 9,24 | 11,75 |
+
+| Durchschnitt | 6,38 | 8,65 | 11,19 |
+
+| einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
+
+| Wien, 1.Bez. | 11,30 | 15,10 | 21,40 |
 
 | Ausland | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. |
 
 Anmerkung: Werte ohne Betriebskosten und Umsatzsteuer
 
-Quelle: Immobilien-Preisspiegel 2016 der Wirtschaftskammer
+Quelle: Immobilien-Preisspiegel 2017 der Wirtschaftskammer
