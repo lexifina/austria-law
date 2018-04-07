@@ -4,11 +4,11 @@
 
 | AAEV-Code | Herkunftsbereich des Abwassers (§ 4 Abs. 2 AAEV) | IE-RL Code | Kategorien von Tätigkeiten (Anhang I IE-RL) | relevante prioritäre Stoffe |
 
-| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW₆₀ | -- | Nickel, Nonylphenole, Quecksilber |
+| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW60 | -- | Nickel, Nonylphenole, Quecksilber |
 
-| 2.1 | Abwasser aus der Erzeugung von gebleichtem Zellstoff | 6.1.a) | Herstellung von folgenden Produkten in Industrieanlagen: a) Zellstoff aus Holz oder anderen Faserstoffen | Blei, Cadmium, Dioxine und dioxinähnliche Verbindungen, Nickel, Nonylphenole, Quecksilber |
+| 2.1 | Abwasser aus der Herstellung von Zellstoff und Papier | 6.1.a) | Herstellung von folgenden Produkten in Industrieanlagen: a) Zellstoff aus Holz oder anderen Faserstoffen | Blei, Cadmium, Dioxine und dioxinähnliche Verbindungen, Nickel, Nonylphenole, Quecksilber |
 
-| 2.2 | Abwasser aus der Erzeugung von Papier und Pappe | 6.1.b) | b) Papier oder Pappe mit einer Produktionskapazität von über 20 t pro Tag; | Blei, Cadmium, C10-C13-Chloralkane, DEHP, Nickel, Nonylphenole, Octylphenole, Pentachlorphenol, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
+| 6.1.b) | b) Papier oder Pappe mit einer Produktionskapazität von über 20 t pro Tag; | Blei, Cadmium, C10-C13-Chloralkane, DEHP, Nickel, Nonylphenole, Octylphenole, Pentachlorphenol, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
 
 | 3.1 | Abwasser aus Gerbereien, Lederfabriken und Pelzzurichtereien | 6.3 | Gerben von Häuten oder Fellen mit einer Verarbeitungskapazität von mehr als 12 t Fertigerzeugnissen pro Tag | Blei, Cypermethrin, Naphthalin, Nickel, Quecksilber, Tributylzinnverbindungen |
 
