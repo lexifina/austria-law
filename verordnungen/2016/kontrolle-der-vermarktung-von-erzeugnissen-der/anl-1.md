@@ -36,11 +36,11 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Alaska-Königskrabbe | Paralithodes camtschaticus |
 
-| Alaska-Pollack | Theragra chalcogramma |
+| Alaska-Pollack | Gadus chalcogrammus, Theragra chalcogramma 10) |
 
 | Alaska-Scholle | Pleuronectes quadrituberculatus |
 
-| Alaska-Seelachs | Theragra chalcogramma |
+| Alaska-Seelachs | Gadus chalcogrammus, Theragra chalcogramma 10) |
 
 | Alse | Alosa alosa, Alosa fallax |
 
@@ -89,6 +89,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Argentinischer Seehecht | Merluccius hubbsi |
 
 | Äsche | Thymallus spp. |
+
+| Asiatische Kompassmuschel | Amusium pleuronectes |
 
 | Asiatischer Roter Knurrhahn | Lepidotrigla microptera |
 
@@ -292,6 +294,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Dorsch | Gadus morhua |
 
+| Douglas-Morwong | Nemadactylus douglasii |
+
 | Drachenkopf | Scorpaena spp. |
 
 | Dreiecksmuschel | Donax spp. |
@@ -416,6 +420,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Garnele 6) | Heterocarpus spp., Litopenaeus vannamei, Metapenaeus spp., Pandalus borealis, Parapenaeopsis spp., Parapenaeus spp., Penaeus vannamei, Plesiopenaeus edwardsianus, Xiphopenaeus kroyeri |
 
+| Gefleckte Tiefwassergarnele | Pandalus platyceros |
+
 | Gefleckter Felsenbarsch | Plectropomus laevis |
 
 | Gefleckter Knurrhahn | Pterygotrigla picta |
@@ -462,6 +468,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Germon | Thunnus alalunga |
 
+| Geriffelte Mangrovenkrabbe | Scylla serrata |
+
 | Gestreifte Pazifische Trogmuschel | Mactra hians |
 
 | Gestreifte Trogmuschel | Leptospisula nivea, Mactra striatella |
@@ -506,6 +514,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Goldforelle | Oncorhynchus aguabonita |
 
+| Gold-Königskrabbe | Lithodes aequispinus |
+
 | Goldlachs | Argentina spp. |
 
 | Goldmakrele | Coryphaena hippurus |
@@ -542,6 +552,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Grönlandgarnele 7) | Pandalus borealis |
 
+| Grönlandherzmuschel | Serripes groenlandicus |
+
 | Grönland-Kabeljau | Gadus ogac |
 
 | Grönlandshrimp 7) | Pandalus borealis |
@@ -553,6 +565,10 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Großaugenbrasse | Lethrinus spp. |
 
 | Großaugen-Morwong | Nemadactylus macropterus |
+
+| Großaugen Seebarsch | Helicolenus barathri |
+
+| Großaugen-Selar | Selar crumenophthalmus |
 
 | Großaugen-Thun | Thunnus obesus |
 
@@ -589,6 +605,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Großer Schlangenkopffisch | Channa micropeltes |
 
 | Großer Wolfshering | Chirocentrus dorab |
+
+| Großflossen-Riffkalmar | Sepioteuthis lessoniana |
 
 | Großkopfwels | Clarias macrocephalus |
 
@@ -712,6 +730,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Japanische Kammmuschel | Mizuhopecten yessoensis, Patinopecten yessoensis |
 
+| Japanische Sepie | Sepiella japonica |
+
 | Japanische Teppichmuschel | Tapes philippinarum, Venerupis philippinarum |
 
 | Japanischer Aal | Anguilla japonica |
@@ -719,6 +739,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Japanischer Barsch | Lateolabrax japonicus |
 
 | Japanischer Halbschnäbler | Hyporhamphus sajori |
+
+| Japanischer Soldatenfisch | Ostichthys japonicus |
 
 | Japanischer Tiefseedorsch | Laemonema longipes |
 
@@ -752,7 +774,9 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Kalmar 1) 6) | Loligo spp. |
 
-| Kalmar 6) | Uroteuthis chinensis |
+| Kalmar 6) | Uroteuthis chinensis, Uroteuthis edulis |
+
+| Kalmar 6) | Uroteuthis duvaucii, Loligo duvaucelii 11) |
 
 | Kaltwassergarnele 6) | Pandalus borealis |
 
@@ -888,7 +912,9 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Langflossenkalmar 1) 6) | Loligo spp. |
 
-| Langflossenkalmar 6) | Uroteuthis chinensis |
+| Langflossenkalmar 6) | Uroteuthis chinensis, Uroteuthis edulis |
+
+| Langflossenkalmar 6) | Uroteuthis duvaucii, Loligo duvaucelii 11) |
 
 | Langflossiger Seebarsch | Caprodon longimanus |
 
@@ -1066,11 +1092,15 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Neuseeland-Seehecht | Macruronus novaezelandiae |
 
+| Neuseeland-Seekatze | Hydrolagus novaezealandiae |
+
 | Nilbarsch | Lates niloticus |
 
 | Nordamerikanische Entenmuschel | Raeta plicatella |
 
 | Nordamerikanischer Kalmar | Doryteuthis pealeii, Loligo pealeii |
+
+| Nördliche Propellermuschel | Cyrtodaria siliqua |
 
 | Nordpazifischer Dornhai | Squalus suckleyi |
 
@@ -1110,6 +1140,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Ostasiatische Paddler-Krabbe | Varuna litterata |
 
+| Ostasiatische Rauhgarnele | Trachysalambria curvirostris |
+
 | Ostasiatischer Kiemenschlitzaal | Fluta alba, Monopterus albus |
 
 | Ostpazifische Sardelle | Anchoa nasus |
@@ -1124,7 +1156,7 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Pangasius | Pangasius spp. |
 
-| Papageifisch | Bolbometopon muricatum, Scarus spp., Sparisoma spp. |
+| Papageifisch | Bolbometopon muricatum, Scarus spp., Sparisoma spp., Chlorurus gibbus, Chlorurus sordidus |
 
 | Patagonische Kammmuschel | Psychrochlamys patagonica |
 
@@ -1160,7 +1192,7 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Pazifischer Polardorsch | Theragra chalcogramma |
 
-| Pazifischer Pollack | Theragra chalcogramma |
+| Pazifischer Pollack | Gadus chalcogrammus, Theragra chalcogramma 10) |
 
 | Pazifischer Rotbarsch | Sebastes alutus |
 
@@ -1305,6 +1337,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Roter Riffbarsch | Epinephelus diacanthus |
 
 | Roter Schnapper | Lutjanus malabaricus |
+
+| Roter Seebarsch | Helicolenus percoides |
 
 | Roter Sumpfkrebs | Procambarus clarkii |
 
@@ -1518,6 +1552,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Sibirischer Stör | Acipenser baerii |
 
+| Sichling | Pelecus cultratus |
+
 | Signalkrebs | Pacifastacus leniusculus |
 
 | Silberbarbe | Barbonymus gonionotus |
@@ -1533,6 +1569,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Silberner Degenfisch | Lepidopus spp. |
 
 | Silberner Pampel | Pampus argenteus |
+
+| Silberner Petersfisch | Zenopsis conchifer |
 
 | Silberner Umberfisch | Pennahia argentata |
 
@@ -1684,9 +1722,13 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Tintenfisch 1) 6) | Loligo spp. |
 
-| Tintenfisch 6) | Uroteuthis chinensis |
+| Tintenfisch 6) | Uroteuthis chinensis, Uroteuthis edulis |
+
+| Tintenfisch 6) | Uroteuthis duvaucii, Loligo duvaucelii 11) |
 
 | Tomaten-Zackenbarsch | Cephalopholis sonnerati |
+
+| Torpedo-Stachelmakrele | Megalaspis cordyla |
 
 | Trepang | Cucumaria spp., Holothuria spp., Stichopus spp. |
 
@@ -1732,6 +1774,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Weißbrasse | Diplodus sargus |
 
+| Weiße Sardine | Escualosa thoracata |
+
 | Weiße Stumpfnase | Rhabdosargus globiceps |
 
 | Weißer Heilbutt | Hippoglossus hippoglossus |
@@ -1746,7 +1790,11 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Weißflecken-Zackenbarsch | Epinephelus multinotatus |
 
+| Weißlachs | Stenodus leucichtys |
+
 | Weißmaul-Umberfisch | Micropogonias furnieri |
+
+| Weißpunkt-Schlangenaal | Opichthus remiger |
 
 | Weißspitzen-Riffhai | Carcharhinus longimanus |
 
@@ -1798,6 +1846,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Zebra-Umberfisch | Leiostomus xanthurus |
 
+| Ziege | Pelecus cultratus |
+
 | Ziegenfisch | Upeneus spp. |
 
 | Zirrenkrake | Eledone cirrhosa |
@@ -1805,6 +1855,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Zobel | Abramis sapa, Ballerus sapa |
 
 | Zope | Abramis ballerus, Ballerus ballerus |
+
+| Zugu-Stechrochen | Dasyatis zugei |
 
 | -Zunge 2) 8) | Soleidae |
 
@@ -1835,3 +1887,7 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | 8) nur mit Hinweis auf die geographische Herkunft |
 
 | 9) sofern aus See- oder Binnenfischerei |
+
+| 10) Bis die Änderung des wissenschaftlichen Namens in der Zolltarifdatenbank der Europäischen Union (TARIC) erfolgt ist, darf die alte Bezeichnung Theragra chalcogramma weiter verwendet werden. |
+
+| 11) Bis die Änderung des wissenschaftlichen Namens in der Zolltarifdatenbank der Europäischen Union (TARIC) erfolgt ist, darf die alte Bezeichnung Loligo duvaucelii weiter verwendet werden. |
