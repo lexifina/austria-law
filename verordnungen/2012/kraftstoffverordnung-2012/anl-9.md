@@ -1,6 +1,6 @@
 ### Anhang IX
 
-## Energiegehalt von Kraftstoffen
+## Energiegehalt von Kraftstoffen gemäß der Richtlinie 2009/28/EG
 
 | Kraftstoff | Gewichtspezifischer Energiegehalt (unterer Heizwert in MJ/kg) | Volumenspezifischer Energiegehalt (unterer Heizwert in MJ/l) | Dichte |
 
@@ -28,10 +28,14 @@
 
 | Reines Pflanzenöl (durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes Öl, roh oder raffiniert, jedoch chemisch unverändert, sofern es für den betreffenden Motorentyp geeignet ist und die entsprechenden Emissionsanforderungen erfüllt) | 37 | 34 | 0,919 | kg/l |
 
-| Biomethan) | 50 | - | 0,730 | kg/Nm3 |
+| Biomethan | 50 | – | 0,730 | kg/m3(a) |
 
 | Ottokraftstoff | 43 | 32 | 0,744 | kg/l |
 
 | Dieselkraftstoff | 43 | 36 | 0,837 | kg/l |
 
-| Erdgas | 50 | - | 0,730 | kg/Nm3 |
+| CNG(a) (Erdgas, Biomethan) | 49,2 | – | 0,728 | kg/m3 |
+
+| LNG (Erdgas; Biomethan) | 22 | – | 0,430 | kg/l |
+
+(a) Einheit „kg/m3“: bei Normbedingungen p=1,013 bar; T= 273,15 K

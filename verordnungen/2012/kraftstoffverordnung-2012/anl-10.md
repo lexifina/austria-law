@@ -56,7 +56,7 @@ Regeln für die Berechnung des Beitrags von Biokraftstoffen und des entsprechend
 
 | Biogas aus Trockenmist als komprimiertes Erdgas | 86% | 82% |
 
-(*) Mit Ausnahme von tierischen Ölen aus tierischen Nebenprodukten, die in der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002, ABl. Nr. 300 vom 14.11.2009 S. 1, zuletzt geändert durch Richtlinie 201/63/EU, ABl. Nr. 276 vom 20.10.2010 S. 33 als Material der Kategorie 3 eingestuft werden.
+(*) Mit Ausnahme von tierischen Ölen aus tierischen Nebenprodukten, die in der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002, ABl. L Nr. L 300 vom 14.11.2009 S. 1, zuletzt berichtigt durch ABl. Nr. L 348 vom 04.12.2014 S. 31 als Material der Kategorie 3 eingestuft werden.
 
 - B. Geschätzte typische Werte und Standardwerte für künftige Biokraftstoffe, die im Januar 2008 nicht oder nur in vernachlässigbaren Mengen auf dem Markt waren, bei Herstellung ohne Netto-CO2-Emission infolge von Landnutzungsänderungen
 
@@ -84,7 +84,7 @@ Regeln für die Berechnung des Beitrags von Biokraftstoffen und des entsprechend
 
 - C. Methodologie
 
-- 1. Die Treibhausgasemissionen bei der Herstellung und Verwendung von Kraftstoffen, Biokraftstoffen und flüssigen Biobrennstoffen werden wie folgt berechnet:
+- 1. Die Treibhausgasemissionen bei der Herstellung und Verwendung von Kraftstoffen und Biokraftstoffen werden wie folgt berechnet:
 
 E = eec + el + ep + etd + eu – esca – eccs – eccr – eee,
 
@@ -112,17 +112,17 @@ E = eec + el + ep + etd + eu – esca – eccs – eccr – eee,
 
 | Die mit der Herstellung der Anlagen und Ausrüstungen verbundenen Emissionen werden nicht berücksichtigt. |
 
-- 2. Die durch Kraftstoffe verursachten Treibhausgasemissionen E werden in gCO2jMJ (Gramm CO2-Äquivalent pro Megajoule Kraftstoff) angegeben.
+- 2. Die durch Kraftstoffe verursachten Treibhausgasemissionen E werden in CO2-Äquivalent in g/MJ (Gramm CO2-Äquivalent pro Megajoule Kraftstoff) angegeben.
 
-- 3. Abweichend von Nummer 2 können für Kraftstoffe die in gCO2eq/MJ berechneten Werte so angepasst werden, dass Unterschiede zwischen Kraftstoffen bei der in km/MJ ausgedrückten geleisteten Nutzarbeit berücksichtigt werden. Derartige Anpassungen sind nur zulässig, wenn Belege für die Unterschiede bei der geleisteten Nutzarbeit angeführt werden.
+- 3. Abweichend von Nummer 2 können für Kraftstoffe die in die in CO2-Äquivalent in g/MJ berechneten Werte so angepasst werden, dass Unterschiede zwischen Kraftstoffen bei der in km/MJ ausgedrückten geleisteten Nutzarbeit berücksichtigt werden. Derartige Anpassungen sind nur zulässig, wenn Belege für die Unterschiede bei der geleisteten Nutzarbeit angeführt werden.
 
-- 4. Die durch die Verwendung von Biokraftstoffen und flüssigen Biobrennstoffen erzielte Einsparung bei den Treibhausgasemissionen wird wie folgt berechnet:
+- 4. Die durch die Verwendung von Biokraftstoffen erzielte Einsparung bei den Treibhausgasemissionen wird wie folgt berechnet:
 
 EINSPARUNG = (EF – EB)/EF
 
 dabei sind:
 
-EB = Gesamtemissionen bei der Verwendung des Biokraftstoffs oder flüssigen Biobrennstoffs;
+EB = Gesamtemissionen bei der Verwendung des Biokraftstoffs;
 
 EF = Gesamtemissionen des Komparators für Fossilbrennstoffe.
 
@@ -134,29 +134,25 @@ EF = Gesamtemissionen des Komparators für Fossilbrennstoffe.
 
 | CH4: | 23 |
 
-- 6. Die Emissionen bei der Gewinnung oder beim Anbau der Rohstoffe (eec) schließen die Emissionen des Gewinnungs-oder Anbauprozesses selbst, beim Sammeln der Rohstoffe, aus Abfällen und Leckagen sowie bei der Herstellung der zur Gewinnung oder zum Anbau verwendeten Chemikalien ein. Die CO2-Bindung beim Anbau der Rohstoffe wird nicht berücksichtigt. Zertifizierte Reduktionen von Treibhausgasemissionen aus dem Abfackeln an Ölförderstätten in allen Teilen der Welt werden abgezogen. Alternativ zu den tatsächlichen Werten können für die Emissionen beim Anbau Schätzungen aus den Durchschnittswerten abgeleitet werden, die für kleinere als die bei der Berechnung der Standardwerte herangezogenen geografischen Gebiete berechnet wurden.
+- 6. Die Emissionen bei der Gewinnung oder beim Anbau der Rohstoffe (eec) schließen die Emissionen des Gewinnungs- oder Anbauprozesses selbst, beim Sammeln der Rohstoffe, aus Abfällen und Leckagen sowie bei der Herstellung der zur Gewinnung oder zum Anbau verwendeten Chemikalien ein. Die CO2-Bindung beim Anbau der Rohstoffe wird nicht berücksichtigt. Zertifizierte Reduktionen von Treibhausgasemissionen aus dem Abfackeln an Ölförderstätten in allen Teilen der Welt werden abgezogen. Alternativ zu den tatsächlichen Werten können für die Emissionen beim Anbau Schätzungen aus den Durchschnittswerten abgeleitet werden, die für kleinere als die bei der Berechnung der Standardwerte herangezogenen geografischen Gebiete berechnet wurden.
 
-- 7. Die auf Jahresbasis umgerechneten Emissionen aus Kohlenstoffbestandsänderungen infolge geänderter Landnutzung (el) werden durch gleichmäßige Verteilung der Gesamtemissionen über 20 Jahre berechnet. Diese Emissionen werden wie folgt berechnet:
+- 7. Die auf Jahresbasis umgerechneten Emissionen aus Kohlenstoffbestandsänderungen infolge von Landnutzungsänderungen (el) werden durch gleichmäßige Verteilung der Gesamtemissionen über 20 Jahre berechnet. Diese Emissionen werden wie folgt berechnet:
 
-el = (CSR – CSA) × 3,664 × 1/20 × 1/P – eB(1)
-
-________________
-
-1 Der durch Division des Molekulargewichts von CO2 (44,010 g/mol) durch das Molekulargewicht von Kohlenstoff (12,011 g/mol) gewonnene Quotient ist gleich 3,664.
+el = (CSR – CSA) × 3,664 × 1/20 × 1/P – eB(22)
 
 dabei sind:
 
-el = auf das Jahr umgerechnete Treibhausgasemissionen aus Kohlenstoffbestandsänderungen infolge von Landnutzungsänderungen (gemessen als Masse an CO2-Äquivalent pro Biokraftstoff-Energieeinheit);
+el = auf das Jahr umgerechnete Treibhausgasemissionen aus Kohlenstoffbestandsänderungen infolge von Landnutzungsänderungen (gemessen als Masse (Gramm) an CO2-Äquivalent pro Energieeinheit (Megajoule) Biokraftstoff); „Kulturflächen“ (23) und „Dauerkulturen“ (24) sind als eine einzige Landnutzungsart zu betrachten;
 
-CSR= der mit der Bezugsfläche verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Die Landnutzung der Bezugsflächen ist die Landnutzung im Januar 2008 oder 20 Jahre vor der Gewinnung des Rohstoffs, je nachdem, welcher Zeitpunkt der spätere ist;
+CSR= der mit der Bezugsfläche verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse (Tonnen) an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Die Referenzlandnutzung ist die Landnutzung im Januar 2008 oder 20 Jahre vor der Gewinnung des Rohstoffs, je nachdem, welcher Zeitpunkt der spätere ist;
 
-CSA =.der mit der tatsächlichen Landnutzung verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Wenn sich der Kohlenstoffbestand über mehr als ein Jahr akkumuliert, gilt als CSA-Wert der geschätzte Kohlenstoffbestand pro Flächeneinheit nach 20 Jahren oder zum Zeitpunkt der Reife der Pflanzen, je nachdem, welcher Zeitpunkt der frühere ist;
+CSA =.der mit der tatsächlichen Landnutzung verbundene Kohlenstoffbestand pro Flächeneinheit (gemessen als Masse (Tonnen) an Kohlenstoff pro Flächeneinheit einschließlich Boden und Vegetation). Wenn sich der Kohlenstoffbestand über mehr als ein Jahr akkumuliert, gilt als CSA-Wert der geschätzte Kohlenstoffbestand pro Flächeneinheit nach 20 Jahren oder zum Zeitpunkt der Reife der Pflanzen, je nachdem, welcher Zeitpunkt der frühere ist;
 
-P = die Pflanzenproduktivität (gemessen als Energie des Biokraftstoffs oder flüssigen Biobrennstoffs pro Flächeneinheit pro Jahr) und
+P = die Pflanzenproduktivität (gemessen als Energie des Biokraftstoffs pro Flächeneinheit und Jahr) und
 
-eB = Bonus von 29 g CO2eq/MJ Biokraftstoff oder flüssiger Biobrennstoff, wenn die Biomasse unter den in Nummer 8 genannten Bedingungen auf wiederhergestellten degradierten Flächen gewonnen wird
+eB = Bonus von 29 CO2-Äquivalent in g/MJ Biokraftstoff, wenn die Biomasse unter den in Nummer 8 genannten Bedingungen auf wiederhergestellten degradierten Flächen gewonnen wird
 
-- 8. Der Bonus von 29 gCO2eq/MJ wird gewährt, wenn der Nachweis erbracht wird, dass die betreffende Fläche
+- 8. Der Bonus von 29 CO2-Äquivalent in g/MJ wird gewährt, wenn der Nachweis erbracht wird, dass die betreffende Fläche
 
   - a) im Januar 2008 nicht landwirtschaftlich oder zu einem anderen Zweck genutzt wurde und
 
@@ -166,7 +162,7 @@ eB = Bonus von 29 g CO2eq/MJ Biokraftstoff oder flüssiger Biobrennstoff, wenn d
 
   - ii) stark verschmutzte Flächen.
 
-Der Bonus von 29 gCO2eq/MJ gilt für einen Zeitraum von bis zu 10 Jahren ab dem Zeitpunkt der Umwandlung der Fläche in eine landwirtschaftliche Nutzfläche, sofern ein kontinuierlicher Anstieg des Kohlenstoffbestands und ein nennenswerter Rückgang der Erosion auf unter Ziffer i fallenden Flächen gewährleistet werden und die Bodenverschmutzung auf unter Ziffer ii fallenden Flächen gesenkt wird.
+Der Bonus von 29 CO2-Äquivalent in g/MJ gilt für einen Zeitraum von bis zu 10 Jahren ab dem Zeitpunkt der Umwandlung der Fläche in eine landwirtschaftliche Nutzfläche, sofern ein kontinuierlicher Anstieg des Kohlenstoffbestands und ein nennenswerter Rückgang der Erosion auf unter Z i fallenden Flächen gewährleistet werden und die Bodenverschmutzung auf unter Z ii fallenden Flächen gesenkt wird.
 
 - 9. Die in Nummer 8 Buchstabe b genannten Kategorien werden wie folgt definiert:
 
@@ -174,21 +170,19 @@ Der Bonus von 29 gCO2eq/MJ gilt für einen Zeitraum von bis zu 10 Jahren ab dem 
 
   - b) „stark verschmutzte Flächen“ sind Flächen, die aufgrund der Bodenverschmutzung ungeeignet für den Anbau von Lebens- und Futtermitteln sind.
 
-Dazu gehören auch Flächen, die Gegenstand eines Beschlusses der Kommission gemäß Artikel 18 Absatz 4 Unterabsatz 4 sind.
+Dazu gehören auch Flächen, die Gegenstand eines Beschlusses der Kommission gemäß Artikel 18 Abs. 4 Unterabsatz 4 sind.
 
 - 10. Für die Zwecke dieser Verordnung erfolgt die Berechnung des Bodenkohlenstoffbestands auf der Grundlage der von der Kommission auf der Basis von Band 4 der IPPC-Leitlinien für nationale Treibhausgasinventare aus dem Jahr 2006 erstellten Leitlinien für die Berechnung des Bodenkohlenstoffbestands (Beschluss der Kommission 2010/335/EU über Leitlinien für die Berechnung des Kohlenstoffbestands im Boden für die Zwecke des Anhangs V der Richtlinie 2009/28/EG, ABl. Nr. L 151 vom 17.06.2010 S.19).
 
-- 11. Die Emissionen bei der Verarbeitung (ep) schließen die Emissionen bei der Verarbeitung selbst, aus Abfällen und Leckagen sowie bei der Herstellung der zur Verarbeitung verwendeten Chemikalien oder sonstigen Produkte ein.
-
-Bei der Berücksichtigung des Verbrauchs an nicht in der Anlage zur Kraftstoffherstellung erzeugter Elektrizität wird angenommen, dass die Treibhausgasemissionsintensität bei Erzeugung und Verteilung dieser Elektrizität der durchschnittlichen Emissionsintensität bei der Produktion und Verteilung von Elektrizität in einer bestimmten Region entspricht. Abweichend von dieser Regel gilt: Die Produzenten können für die von einer einzelnen Elektrizitätserzeugungsanlage erzeugte Elektrizität einen Durchschnittswert verwenden, falls diese Anlage nicht an das Elektrizitätsnetz angeschlossen ist.
+- 11. Die Emissionen bei der Verarbeitung (ep) schließen die Emissionen bei der Verarbeitung selbst, aus Abfällen und Leckagen sowie bei der Herstellung der zur Verarbeitung verwendeten Chemikalien oder sonstigen Produkte ein. Bei der Berücksichtigung des Verbrauchs an nicht in der Anlage zur Kraftstoffherstellung erzeugter Elektrizität wird angenommen, dass die Treibhausgasemissionsintensität bei Erzeugung und Verteilung dieser Elektrizität der durchschnittlichen Emissionsintensität bei der Produktion und Verteilung von Elektrizität in einer bestimmten Region entspricht. Abweichend von dieser Regel gilt: Die Produzenten können für die von einer einzelnen Elektrizitätserzeugungsanlage erzeugte Elektrizität einen Durchschnittswert verwenden, falls diese Anlage nicht an das Elektrizitätsnetz angeschlossen ist.
 
 - 12. Die Emissionen beim Transport und Vertrieb (etd) schließen die beim Transport und der Lagerung von Rohstoffen und Halbfertigerzeugnissen sowie bei der Lagerung und dem Vertrieb von Fertigerzeugnissen anfallenden Emissionen ein. Die Emissionen beim Transport und Vertrieb, die unter Nummer 6 berücksichtigt werden, fallen nicht unter diese Nummer.
 
-- 13. Die Emissionen bei der Nutzung des Kraftstoffs (eu) werden für Biokraftstoffe und flüssige Biobrennstoffe mit null angesetzt.
+- 13. Die Emissionen bei der Nutzung des Kraftstoffs (eu) werden für Biokraftstoffe mit null angesetzt.
 
 - 14. Die Emissionseinsparung durch Abscheidung und geologische Speicherung von Kohlendioxid (eccs), die nicht bereits in ep berücksichtigt wurde, wird auf die durch Abscheidung und Sequestrierung von emittiertem CO2 vermiedenen Emissionen begrenzt, die unmittelbar mit der Gewinnung, dem Transport, der Verarbeitung und dem Vertrieb von Kraftstoff verbunden sind.
 
-- 15. Die Emissionseinsparung durch CO2-Abscheidung und ersetzung (eccr) wird begrenzt auf die durch Abscheidung von CO2 vermiedenen Emissionen, wobei der Kohlenstoff aus Biomasse stammt und anstelle des auf fossile Brennstoffe zurückgehenden Kohlendioxids für gewerbliche Erzeugnisse und Dienstleistungen verwendet wird.
+- 15. Die Emissionseinsparung durch CO2-Abscheidung und -ersetzung (eccr) wird begrenzt auf die durch Abscheidung von CO2 vermiedenen Emissionen, wobei der Kohlenstoff aus Biomasse stammt und anstelle des auf fossile Brennstoffe zurückgehenden Kohlendioxids für gewerbliche Erzeugnisse und Dienstleistungen verwendet wird.
 
 - 16. Die Emissionseinsparung durch überschüssige Elektrizität aus Kraft-Wärme-Kopplung (eee) wird im Verhältnis zu dem von Kraftstoffherstellungssystemen mit Kraft-Wärme-Kopplung, welche als Brennstoff andere Nebenerzeugnisse als Ernterückstände einsetzen, erzeugten Elektrizitätsüberschuss berücksichtigt. Für die Berücksichtigung dieses Elektrizitätsüberschusses wird davon ausgegangen, dass die Größe der KWK-Anlage der Mindestgröße entspricht, die erforderlich ist, um die für die Kraftstoffherstellung benötigte Wärme zu liefern. Die mit diesem Elektrizitätsüberschuss verbundene Minderung an Treibhausgasemissionen werden der Treibhausgasmenge gleichgesetzt, die bei der Erzeugung einer entsprechenden Elektrizitätsmenge in einem Kraftwerk emittiert würde, das den gleichen Brennstoff einsetzt wie die KWK-Anlage.
 
@@ -196,25 +190,17 @@ Bei der Berücksichtigung des Verbrauchs an nicht in der Anlage zur Kraftstoffhe
 
 - 18. Für die Zwecke der Berechnung nach Nummer 17 sind die aufzuteilenden Emissionen eec + el + die Anteile von ep, etd und eee, die bis einschließlich zu dem Verfahrensschritt anfallen, bei dem ein Nebenerzeugnis erzeugt wird. Wurden in einem früheren Verfahrensschritt Emissionen Nebenerzeugnissen zugewiesen, so wird für diesen Zweck anstelle der Gesamtemissionen der Bruchteil dieser Emissionen verwendet, der im letzten Verfahrensschritt dem Zwischenerzeugnis zugeordnet wird.
 
-Im Falle von Biokraftstoffen und flüssigen Brennstoffen werden sämtliche Nebenerzeugnisse, einschließlich nicht unter Nummer 16 fallender Elektrizität, für die Zwecke der Berechnung berücksichtigt, mit Ausnahme von Ernterückständen wie Stroh, Bagasse, Hülsen, Maiskolben und Nussschalen. Für die Zwecke der Berechnung wird der Energiegehalt von Nebenerzeugnissen mit negativem Energiegehalt auf null festgesetzt.
+Im Falle von Biokraftstoffen werden sämtliche Nebenerzeugnisse, einschließlich nicht unter Nummer 16 fallender Elektrizität, für die Zwecke der Berechnung berücksichtigt, mit Ausnahme von Ernterückständen wie Stroh, Bagasse, Hülsen, Maiskolben und Nussschalen. Für die Zwecke der Berechnung wird der Energiegehalt von Nebenerzeugnissen mit negativem Energiegehalt auf null festgesetzt.
 
 Die Lebenszyklus-Treibhausgasemissionen von Abfällen, Ernterückständen wie Stroh, Bagasse, Hülsen, Maiskolben und Nussschalen sowie Produktionsrückständen einschließlich Rohglycerin (nicht raffiniertes Glycerin) werden bis zur Sammlung dieser Materialien auf null angesetzt.
 
-Bei Kraft- und Brennstoffen, die in Raffinerien hergestellt werden, ist die Analyseeinheit für die Zwecke der Berechnung nach Nummer 17 die Raffinerie.
+Bei Kraftstoffen, die in Raffinerien hergestellt werden, ist die Analyseeinheit für die Zwecke der Berechnung nach Nummer 17 die Raffinerie.
 
-- 19. Bei Biokraftstoffen ist für die Zwecke der Berechnung nach Nummer 4 die fossile Vergleichsgröße EF der gemäß Richtlinie 98/70/EG gemeldete letzte verfügbare tatsächliche Durchschnitt der Emissionen aus dem fossilen Otto-und Dieselkraftstoffverbrauch in der Gemeinschaft. Liegen diese Daten nicht vor, so ist der Wert 83,8 gCO2eq/MJ zu verwenden.
-
-Bei flüssigen Biobrennstoffen, die zur Elektrizitätserzeugung verwendet werden, ist für die Zwecke der Berechnung nach Nummer 4 der Vergleichswert für fossile Brennstoffe EF 91 gCO2eq/MJ.
-
-Bei flüssigen Biobrennstoffen, die zur Wärmeerzeugung verwendet werden, ist für die Zwecke der Berechnung nach Nummer 4 der Vergleichswert für fossile Brennstoffe EF 77 gCO2eq/MJ.
-
-Bei flüssigen Biobrennstoffen, die für die KWK verwendet werden, ist für die Zwecke der Berechnung nach Absatz 4 der Vergleichswert für fossile Brennstoffe EF 85 gCO2eq/MJ.
-
-- D. Disaggregierte Standardwerte für Biokraftstoffe und flüssige Biobrennstoffe
+- D. Disaggregierte Standardwerte für Biokraftstoffe
 
 Disaggregierte Standardwerte für den Anbau: „eec“ gemäß Definition in Teil C dieses Anhangs
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhaus- gasemissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgasemissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Zuckerrüben | 12 | 12 |
 
@@ -256,7 +242,7 @@ Disaggregierte Standardwerte für den Anbau: „eec“ gemäß Definition in Tei
 
 Disaggregierte Standardwerte für die Verarbeitung (einschl. Elektrizitätsüberschuss):„ep – eee“ gemäß Definition in Teil C dieses Anhangs
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgasemissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Zuckerrüben | 19 | 26 |
 
@@ -308,7 +294,7 @@ Disaggregierte Standardwerte für die Verarbeitung (einschl. Elektrizitätsüber
 
 Disaggregierte Standardwerte für Transport und Vertrieb: „etd“ gemäß Definition in Teil C dieses Anhangs
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgasemissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgasemissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Zuckerrüben | 2 | 2 |
 
@@ -348,7 +334,7 @@ Disaggregierte Standardwerte für Transport und Vertrieb: „etd“ gemäß Defi
 
 Insgesamt für Anbau, Verarbeitung, Transport und Vertrieb
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgasemissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Zuckerrüben | 33 | 40 |
 
@@ -398,11 +384,11 @@ Insgesamt für Anbau, Verarbeitung, Transport und Vertrieb
 
 | Biogas aus Trockenmist als komprimiertes Erdgas | 12 | 15 |
 
-- E. Geschätzte disaggregierte Standardwerte für künftige Biokraftstoffe und flüssige Biobrennstoffe, die im Januar 2008 nicht oder nur in vernachlässigbaren Mengen auf dem Markt waren
+- E. Geschätzte disaggregierte Standardwerte für künftige Biokraftstoffe, die im Januar 2008 nicht oder nur in vernachlässigbaren Mengen auf dem Markt waren
 
 Disaggregierte Standardwerte für den Anbau: „eec“ gemäß Definition in Teil C dieses Anhangs
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgasemissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgasemissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Weizenstroh | 3 | 3 |
 
@@ -426,7 +412,7 @@ Disaggregierte Standardwerte für den Anbau: „eec“ gemäß Definition in Tei
 
 Disaggregierte Standardwerte für die Verarbeitung (einschl. Elektrizitätsüberschuss):„ep – eee“ gemäß Definition in Teil C dieses Anhangs
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgas-Emissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Weizenstroh | 5 | 7 |
 
@@ -438,11 +424,11 @@ Disaggregierte Standardwerte für die Verarbeitung (einschl. Elektrizitätsüber
 
 | Methanol aus Holz | 0 | 0 |
 
-| MTBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Methanol |
+| MTBE, Anteil aus erneuerbaren Quellen | MTBE, Anteil aus erneuerbaren Quellen |
 
 Disaggregierte Standardwerte für den Transport und Vertrieb: „etd“ gemäß Definition in Teil C dieses Anhangs
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgasemissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgasemissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Weizenstroh | 2 | 2 |
 
@@ -466,7 +452,7 @@ Disaggregierte Standardwerte für den Transport und Vertrieb: „etd“ gemäß 
 
 Insgesamt für Anbau, Verarbeitung, Transport und Vertrieb
 
-| Herstellungsweg der Biokraftstoffe und flüssigen Biobrennstoffe | Typische Treibhausgasemissionen (gCO2eq/MJ) | Standardtreibhausgas- emissionen (gCO2eq/MJ) |
+| Herstellungsweg der Biokraftstoffe | Typische Treibhausgasemissionen (CO2-Äquivalent in g/MJ) | Standardtreibhausgasemissionen (CO2-Äquivalent in g/MJ) |
 
 | Ethanol aus Weizenstroh | 11 | 13 |
 
@@ -487,3 +473,11 @@ Insgesamt für Anbau, Verarbeitung, Transport und Vertrieb
 | Methanol aus Kulturholz | 7 | 7 |
 
 | MTBE, Anteil aus erneuerbaren Quellen | Wie beim Herstellungsweg für Methanol“ |
+
+________________________
+
+22 Der durch Division des Molekulargewichts von CO2 (44,010 g/mol) durch das Molekulargewicht von Kohlenstoff (12,011 g/mol) gewonnene Quotient ist gleich 3,664.
+
+23 Kulturflächen im Sinn der Definition des IPCC
+
+24 Dauerkulturen sind definiert als mehrjährige Kulturpflanzen, deren Stiel normalerweise nicht jährlich geerntet wird (z. B. Niederwald mit Kurzumtrieb und Ölpalmen).
