@@ -18,7 +18,7 @@
 
   - 7. Korruption,
 
-  - 8. Betrugsdelikte, einschließlich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens vom 26. Juli 1995 über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften,
+  - 8. Betrugsdelikte, einschließlich Betrug zum Nachteil der finanziellen Interessen der Europäischen Union im Sinne des Übereinkommens vom 26. Juli 1995 über den Schutz der finanziellen Interessen der Europäischen Union,
 
   - 9. Wäsche von Erträgen aus Straftaten,
 
