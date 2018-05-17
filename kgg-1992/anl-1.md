@@ -18,13 +18,15 @@ TARIFPOST 1 Anbringen, Zustellungen, Weiterleitungen
 
 (4) Werden mit einem Anbringen mehrere Ansuchen gestellt, so ist für jedes Ansuchen die Gebühr zu entrichten.
 
-(5) Gebührenfrei ist die Entgegennahme von Abschriften oder sonstigen Vervielfältigungen einer Eingabe oder Beilage.
+(5) Gebührenfrei ist die Entgegennahme von Abschriften oder sonstigen Vervielfältigungen einer Eingabe oder Beilage sowie die Zustellung oder Weiterleitung für Zwecke der Verleihung der österreichischen Staatsbürgerschaft.
+
+(6) Einbringung einer Beschwerde an ein Verwaltungsgericht in konsularischen Angelegenheiten österreichischer Vertretungsbehörden im Ausland ………………………………………. 200 Euro
 
 TARIFPOST 1a Aufenthaltstitel
 
-  - (1) Anbringen zur Erlangung eines Aufenthaltstitels 80 Euro
+  - (1) Anbringen zur Erlangung eines Aufenthaltstitels 120 Euro
 
-  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für einen Minderjährigen 50 Euro
+  - (2) Anbringen zur Erlangung eines Aufenthaltstitels für Kinder unter sechs Jahren 75 Euro
 
   - (3) Wird der Antrag auf Erlangung eines Aufenthaltstitels an die zuständige Inlandsbehörde weitergeleitet, gilt die gemäß Abs. 1 und 2 entrichtete Gebühr als Gebühr gemäß § 14 Tarifpost 6 Abs. 3 lit. a Gebührengesetz 1957, BGBl. Nr. 267, in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2009.
 
@@ -52,25 +54,35 @@ TARIFPOST 3 Abschriften, Vervielfältigungen
 
 (3) Gebührenfrei sind Abschriften und Vervielfältigungen, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft angefertigt werden.
 
-TARIFPOST 4 Beglaubigungen
+TARIFPOST 4 Amtshandlungen nach dem Konsularbeglaubigungsgesetz und dem Bundesgesetz über die Ausstellung der Apostille nach dem Übereinkommen zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung
 
-| (1) Beglaubigung einer behördlichen Unterschrift, des Amtssiegels oder beides gemeinsam, oder der Unterschrift einer Privatperson ............................................................ | 40 Euro |
+(1) Beglaubigung oder Überbeglaubigung einer behördlichen Unterschrift, des Amtssiegels oder beides gemeinsam, oder der Unterschrift einer Privatperson ………….……………….………. 80 Euro
 
-| (2) Beglaubigung der Richtigkeit einer Abschrift oder einer sonstigen Vervielfältigung, für jeden Bogen .................................................................................................................. | 40 Euro |
+(2) Bestätigung der Richtigkeit einer Abschrift oder einer sonstigen Vervielfältigung (Vidimierung) für jeden Bogen ……………………………………………………….………………………….. 40 Euro
 
-(3) Sind für Beglaubigungen weitere Maßnahmen zur Prüfung der Echtheit und inhaltlichen Richtigkeit von Dokumenten erforderlich, so sind die Auslagen hiefür gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
+(3) Bestätigung, dass es sich bei einem auf einer Urkunde angegebenen Übersetzer um einen im Amtsbereich der Vertretungsbehörde staatlich anerkannten Übersetzer handelt……………….80 Euro
 
-TARIFPOST 5 Ausstellung von Bescheinigungen
+(4) Sind für Beglaubigungen weitere Maßnahmen zur Prüfung der Echtheit und inhaltlichen Richtigkeit von Dokumenten erforderlich, so sind die Auslagen hiefür gemäß § 1 Abs. 2 vom Antragsteller zu ersetzen.
+
+(5) Ausstellung einer Apostille………………………………………………………………..40 Euro
+
+TARIFPOST 5 Ausstellung von Bestätigungen und Bescheinigungen
 
 (1) In Staatsbürgerschaftsangelegenheiten
 
-| 1. Staatsbürgerschaftsnachweis ...................................................................................... | 48 Euro |
+- 1. Staatsbürgerschaftsnachweis 48 Euro
 
-| 2. sonstige Bescheinigungen ............................................................................................ | 42 Euro |
+- 2. sonstige Bestätigungen 42 Euro
 
-| (2) In anderen Angelegenheiten ................................................................................... | 42 Euro |
+(2) Personenstandsurkunden und Registerauszüge …………………………………................42 Euro
 
-(3) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten sowie Bescheinigungen, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden.
+(3) Ehefähigkeitszeugnis und Bestätigung der Fähigkeit eine Partnerschaft zu begründen……………………………………………………………………………………..……172 Euro
+
+(4) In anderen Angelegenheiten………………………………………………..………………42 Euro
+
+(5) Gebührenfrei sind Lebensbestätigungen zum Bezug von Ruhe- oder Versorgungsgenüssen, Erziehungsbeiträgen, Pensionen oder Renten sowie Bescheinigungen, die für Zwecke der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden.
+
+(6) Mit der gemäß Abs. 3 zu entrichtenden Gebühr gelten die Gebühren gemäß § 14 Tarifpost 17 und 18 Gebührengesetz 1957 und die Verwaltungsabgaben gemäß Tarifpost 26 Bundesverwaltungsabgabenverordnung 1983 ebenfalls als entrichtet.
 
 TARIFPOST 6 Reisedokumente
 
@@ -96,19 +108,25 @@ TARIFPOST 6 Reisedokumente
 
 | (11) Ausstellung eines Ein-Tages-Expresspasses bis zur Vollendung des zwölften Lebensjahres | 165 Euro |
 
-TARIFPOST 7 Visa
+TARIFPOST 7 Visa und besondere Bewilligungen
 
-(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D).........................................................................................100 Euro
+(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels
+
+- 1. als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Personen über sechs Jahren mit Ausnahme von Anträgen gemäß Z 3 150 Euro
+
+- 2. als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Kinder unter sechs Jahren mit Ausnahme von Anträgen gemäß Z 4 75 Euro
+
+- 3. für Familienangehörige gemäß § 35 Abs. 5 Asylgesetz 2005 über sechs Jahren eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde, und die zwecks Stellung eines Antrages auf internationalen Schutz gemäß § 34 Abs. 1 iVm § 2 Abs. 1 Z 13 Asylgesetz 2005 einen Einreisetitel beantragen 200 Euro
+
+- 4. für Kinder unter sechs Jahren eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde, und die zwecks Stellung eines Antrags auf internationalen Schutz gemäß § 34 Abs. 1 in Verbindung mit § 2 Abs. 1 Z 13 Asylgesetz 2005 einen Einreisetitel beantragen 100 Euro
 
 (2) Gebührenfrei ist der Antrag auf und die Erteilung eines Visum D für:
 
-- 1. Kinder unter sechs Jahren,
+- 1. Forscher aus Drittstaaten im Sinne der Empfehlung 2005/761/EG des Europäischen Parlaments und des Rates vom 28. September 2005, ABl. Nr. L 289 vom 03.11.2005 S. 23, zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
 
-- 2. Forscher aus Drittstaaten im Sinne der Empfehlung 2005/761/EG des Europäischen Parlaments und des Rates vom 28. September 2005, ABl. Nr. L 289 vom 03.11.2005 S. 23, zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
+- 2. Vertreter gemeinnütziger Organisationen bis zum Alter von 18 Jahren, die an Seminaren, Konferenzen, Sport-, Kultur- oder Lehrveranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden,
 
-- 3. Vertreter gemeinnütziger Organisationen bis zum Alter von 25 Jahren, die an Seminaren, Konferenzen, Sport-, Kultur- oder Lehrveranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden,
-
-- 4. begünstigte Drittstaatsangehörige und Familienangehörige im Sinne des § 2 Abs. 4 Z 11 und 12 des Fremdenpolizeigesetzes 2005 – FPG, BGBl. I Nr. 100.
+- 3. begünstigte Drittstaatsangehörige und Familienangehörige im Sinne des § 2 Abs. 4 Z 11 und 12 des Fremdenpolizeigesetzes 2005 – FPG, BGBl. I Nr. 100/2005.
 
 (3) Von der Gebühr für Antrag auf und Erteilung eines Visum D kann im Einzelfall Abstand genommen werden bei Beantragung eines Visums:
 
@@ -116,27 +134,23 @@ TARIFPOST 7 Visa
 
 - 2. für Dienstreisen in Dienstpässe oder eines Dienstvisums in gewöhnliche Reisepässe,
 
-- 3. in Reisedokumente nach Art. 28 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955,
+- 3. für Schüler, Studenten, postgraduierte Studenten, Teilnehmer an Aufbaustudiengängen und Stipendiaten an österreichischen Schulen, Universitäten und Hochschulen sowie an der Diplomatischen Akademie, wenn Gegenseitigkeit vorliegt,
 
-- 4. für Schüler, Studenten, postgraduierte Studenten, Teilnehmer an Aufbaustudiengängen und Stipendiaten an österreichischen Schulen, Universitäten und Hochschulen sowie an der Diplomatischen Akademie, insbesondere dann, wenn Gegenseitigkeit vorliegt,
+- 4. für Ausländer hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
 
-- 5. für Ausländer hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst an österreichischen Universitäten und Hochschulen sowie an der Diplomatischen Akademie,
+- 5. für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
 
-- 6. für Teilnehmer an in Österreich stattfindenden religiösen, wissenschaftlichen, künstlerischen, kulturellen, politischen und sportlichen Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist,
+- 6. für Personen bis zum Alter von 18 Jahren, die an Seminaren, Konferenzen, Sport-, Kultur- oder Lehrveranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden,
 
-- 7. für Personen bis zum Alter von 25 Jahren, die an Seminaren, Konferenzen, Sport-, Kultur- oder Lehrveranstaltungen teilnehmen, die von gemeinnützigen Organisationen organisiert werden,
+- 7. für Teilnehmer an Austauschaktionen für Kinder,
 
-- 8. für Teilnehmer an Austauschaktionen für Kinder einschließlich der Begleitpersonen,
+- 8. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist, und
 
-- 9. für Teilnehmer an Veranstaltungen zur Förderung der wirtschaftlichen Beziehungen mit dem Ausland und für Besucher solcher Veranstaltungen, wenn Gegenseitigkeit gewährleistet ist, und
+- 9. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
 
-- 10. für Angehörige von in Österreich beerdigten Kriegsopfern oder Opfern der politischen oder rassischen Verfolgung.
+(4) Einbringung eines Antrages auf Erteilung einer besonderen Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Einreiseverbotes oder Aufenthaltsverbots gemäß § 27a Fremdenpolizeigesetz 2005 (Wiedereinreisebewilligung) …………………………..………... 160 Euro
 
-(4) Einbringung einer Beschwerde gegen Bescheide von Vertretungsbehörden in Visaangelegenheiten……………………………….110 Euro.
-
-TARIFPOST 8 Vidierungen
-
-| Erteilung einer Vidierung in anderen Angelegenheiten als Paßsachen ....................................... | 36 Euro |
+(Anm.: Tarifpost 8 aufgehoben durch Art. 10 Z 14, BGBl. I Nr. 30/2018)
 
 TARIFPOST 9 Leichenpässe
 
