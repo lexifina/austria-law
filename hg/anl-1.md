@@ -28,7 +28,7 @@
 
 | 4. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Berufsbildung): |
 
-| 4.1. Zulassungsvoraussetzungen: a) eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (zB Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS); b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
+| 4.1. Zulassungsvoraussetzungen: a) eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (zB Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS); b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln. |
 
 | 4.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; davon können maximal 30 ECTS-Anrechnungspunkten für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; b) 120 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen; davon können maximal 120 ECTS-Anrechnungspunkte für eine mindestens dreijährige facheinschlägige Berufspraxis angerechnet werden; falls keine mindestens dreijährige facheinschlägige Berufspraxis vorliegt, können maximal 60 ECTS-Anrechnungspunkte angerechnet werden; c) 60 ECTS-Anrechnungspunkte für Fachdidaktik; davon können maximal 30 ECTS-Anrechnungspunkte für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; d) pädagogisch-praktische Studien sind zu integrieren. |
 
@@ -36,7 +36,7 @@
 
 | 5. Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung): |
 
-| 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
+| 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln. |
 
 | 5.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 180 ECTS-Anrechnungspunkte, die aus dem facheinschlägigen Studium angerechnet werden; b) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; c) pädagogisch-praktische Studien sind zu integrieren. |
 
