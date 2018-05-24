@@ -162,23 +162,23 @@ Gemäß § 1 Abs. 4 der Eröffnungs- und Teilungszahlenverordnung, BGBl Nr. 86/1
 
 ### VI. Lehrpläne für den Religionsunterricht
 
-(Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012)
+(Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949)
 
 - 1. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
 
 - 2. Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung
 
 - 3. Altkatholischer Religionsunterricht
 
-Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes in seiner derzeit geltenden Fassung geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
+Der altkatholische Religionsunterricht wird im Allgemeinen als Gruppenunterricht gemäß § 7a des Religionsunterrichtsgesetzes geführt. Demgemäß ist der Lehrplan für den Religionsunterricht der Oberstufe der allgemeinbildenden höheren Schulen anzuwenden.
 
 - 4. Islamischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 234/2011.
+Siehe die Bekanntmachung BGBl. II Nr. 234/2011 in der geltenden Fassung
 
 - 5. Israelitischer Religionsunterricht
 
@@ -186,27 +186,31 @@ Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinnge
 
 - 6. Neuapostolischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 82/2006.
+Siehe die Bekanntmachungen BGBl. II Nr. 82/2006 (auslaufend) und BGBl. II Nr. 108/2016 (aufsteigend) jeweils in der geltenden Fassung
 
 - 7. Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 
-Siehe die Bekanntmachung BGBl. Nr. 239/1988.
+Siehe die Bekanntmachung BGBl. Nr. 239/1988
 
 - 8. Orientalisch-orthodoxer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 201/2004.
+Siehe die Bekanntmachung BGBl. II Nr. 201/2004 in der geltenden Fassung
 
 - 9. Griechisch-orientalischer (orthodoxer) Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 225/2011.
+Siehe die Bekanntmachungen BGBl. II Nr. 225/2011 (auslaufend) und BGBl. II Nr. 114/2016 (aufsteigend) jeweils in der geltenden Fassung
 
 - 10. Buddhistischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
+Siehe die Bekanntmachung BGBl. II Nr. 241/2008 in der geltenden Fassung
 
 - 11. Freikirchlicher Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 194/2014.
+Siehe die Bekanntmachung BGBl. II Nr. 194/2014 in der geltenden Fassung
+
+- 12. Alevitischer Religionsunterricht
+
+Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der geltenden Fassung
 
 ### VII. Bildungs- und Lehraufgaben, Lehrstoffe und didaktische Grundsätze der Cluster und Pflichtgegenstände
 
