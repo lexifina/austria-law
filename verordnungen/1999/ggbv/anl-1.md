@@ -46,13 +46,13 @@ AUSSTELLERBEZEICHNUNG: .........................................................
 
 | Prüfungsdatum, Name, Unterschrift | Unterschrift |
 
-## Hinweise für Bescheinigungswerber:
+Hinweise für Bescheinigungswerber:
 
-– Diese vorläufige Bescheinigung gilt nur für Beförderungen innerhalb Österreichs und nur in Verbindung mit einem amtlichen Lichtbildausweis bis zum Erhalt der Bescheinigung im Kartenformat, längstens jedoch für die Dauer von vier Wochen ab dem Datum der Prüfung.
+- – Diese vorläufige Bescheinigung gilt nur für Beförderungen innerhalb Österreichs und nur in Verbindung mit einem amtlichen Lichtbildausweis bis zum Erhalt der Bescheinigung im Kartenformat, längstens jedoch für die Dauer von vier Wochen ab dem Datum der Prüfung.
 
-– Mit Ihrer Unterschrift bestätigen Sie die richtige Wiedergabe Ihrer persönlichen Daten und stimmen der Überlassung der für die Bescheinigung im Kartenformat erforderlichen Daten an den Hersteller ausschließlich zu diesem Zweck zu.
+- – Mit Ihrer Unterschrift bestätigen Sie die richtige Wiedergabe Ihrer personenbezogenen Daten. Die für eine Bescheinigung im Kartenformat erforderlichen Daten werden an den Hersteller ausschließlich zu diesem Zweck übermittelt.
 
-– Sollten Sie die Schulungsbescheinigung im Kartenformat bestellt, 14 Tage nach Abschluss der Ausbildung aber noch nicht erhalten haben, werden Sie ersucht, sich mit Ihrem Schulungsveranstalter in Verbindung zu setzen.
+- – Sollten Sie die Schulungsbescheinigung im Kartenformat bestellt, 14 Tage nach Abschluss der Ausbildung aber noch nicht erhalten haben, werden Sie ersucht, sich mit Ihrem Schulungsveranstalter in Verbindung zu setzen.
 
 Als Zustelladresse haben Sie angegeben:
 
