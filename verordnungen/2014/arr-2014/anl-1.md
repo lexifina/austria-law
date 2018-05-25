@@ -30,7 +30,7 @@ Katalog der förderbaren und nicht förderbaren Kosten, Pauschalen
 
 ### VII. Ablauf der Förderungsgewährung
 
-Allfällige Abwicklungsstelle, Prüfung des Förderansuchens, erforderliche Unterlagen (insbes. Leistungs-, Kosten-, Zeit- und Finanzierungsplan), Förderungsentscheidung und -gewährung, Förderungsangebot/Förderungsvertrag, Inhalt des Förderungsvertrages (insbes. Beschreibung der förderbaren Leistung, Melde- und Berichtspflichten des Förderungsnehmers, sonstige Auflagen und Bedingungen der Förderung, Auszahlungen, Abrechnungen, Datenverwendung, Rückforderungsgründe, Auskunftspflichten, Verzinsung, Gerichtsstand etc.)
+Allfällige Abwicklungsstelle, Prüfung des Förderansuchens, erforderliche Unterlagen (insbes. Leistungs-, Kosten-, Zeit- und Finanzierungsplan), Förderungsentscheidung und -gewährung, Förderungsangebot/Förderungsvertrag, Inhalt des Förderungsvertrages (insbes. Beschreibung der förderbaren Leistung, Melde- und Berichtspflichten des Förderungsnehmers, sonstige Auflagen und Bedingungen der Förderung, Auszahlungen, Abrechnungen, Datenverarbeitung, Rückforderungsgründe, Auskunftspflichten, Verzinsung, Gerichtsstand etc.)
 
 ### VIII. Kontrolle, Auszahlung und Evaluierung
 
