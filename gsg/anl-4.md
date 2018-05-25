@@ -14,7 +14,7 @@ Die antragstellende einführende Gewebebank muss die jeweils aktuelle Fassung fo
 
 ### B. Dokumentation zu dem/den Drittstaatslieferanten
 
-1. Ausführliche Beschreibung der Kriterien für die Identifizierung und Beurteilung von Spendern, Angabe der dem Spender oder der Spenderfamilie überlassenen Informationen, Beschreibung des Verfahrens zur Einholung der Einwilligung des Spenders oder der Spenderfamilie sowie Angaben dazu, ob es sich um eine freiwillige und unentgeltliche Spende handelt;
+1. Ausführliche Beschreibung der Kriterien für die Identifizierung und Beurteilung von Spendern, Angabe der dem Spender oder der Spenderfamilie übermittelten Informationen, Beschreibung des Verfahrens zur Einholung der Einwilligung des Spenders oder der Spenderfamilie sowie Angaben dazu, ob es sich um eine freiwillige und unentgeltliche Spende handelt;
 
 2. ausführliche Informationen über die von den Drittstaatslieferanten genutzten Testzentren und die von diesen Zentren durchgeführten Tests;
 
