@@ -6,7 +6,7 @@ Die nachstehende Liste ist eine nicht erschöpfende Aufzählung von Faktoren und
 
 - 1. Risikofaktoren bezüglich Kunden:
 
-  - a) börsennotierte Gesellschaften, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsennotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 BörseG durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind
+  - a) börsennotierte Gesellschaften, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsennotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 122 Abs. 10 BörseG 2018 durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind
 
   - b) öffentliche Verwaltungen oder Unternehmen,
 
