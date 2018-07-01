@@ -8,7 +8,7 @@ Richtlinien und Verordnungen nach § 3:
 
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai. 2008, S. 66, soweit diese Richtlinie nicht die in Z 3 lit. b angeführten Bereiche betrifft.
 
-- c) Richtlinie 90/314/EWG 1990 über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie nicht die in Z 3 lit. c angeführten Bereiche betrifft;
+- c) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie nicht die in Z 3 lit. c angeführten Bereiche betrifft;
 
 - d) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21. April 1993, S. 29;
 
@@ -40,7 +40,7 @@ Richtlinien und Verordnungen nach § 3:
 
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai 2008, S. 66, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft.
 
-- c) Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
+- c) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
 
 (Anm.: lit. d) aufgehoben durch BGBl. I Nr. 2/2012)
 
