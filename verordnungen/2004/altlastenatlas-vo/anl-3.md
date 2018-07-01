@@ -22,7 +22,7 @@
 
 | ALTLAST N2: Stiftsdeponie |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | Tulln |
 
 | Gemeinde: | Klosterneuburg |
 
@@ -38,9 +38,11 @@
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
 
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+
 | ALTLAST N3: Deponie beim Geschirrwasser |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Wien-Umgebung Klosterneuburg Kritzendorf (1705) 1103/7, 1104/2 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tulln Klosterneuburg Kritzendorf (1705) 1103/7, 1104/2 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -50,11 +52,11 @@
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
 
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1144/20 wurde gestrichen, die Grundstücksnummer 1103/7 wurde ergänzt. |
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N4: Grünabfalldeponie |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Wien-Umgebung Klosterneuburg Kritzendorf (1705) 1145/1 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tulln Klosterneuburg Kritzendorf (1705) 1145/1 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -64,7 +66,7 @@
 
 | Datum der Prioritätenklassifizierung: | 13.2.2003 |
 
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1105/4 wurde gestrichen, die Grundstücksnummer 1145/1 wurde ergänzt. |
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N5: Gemeindedeponie Aderklaa |
 
@@ -166,9 +168,9 @@
 
 | Datum der Altlastausweisung: | 2.5.1991 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse*): | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 10.5.1994 |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST N11: Mülldeponie St. Valentin VA 01 |
 
@@ -184,7 +186,7 @@
 
 | ALTLAST N12: Kapellerfeld |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Wien-Umgebung Gerasdorf bei Wien Gerasdorf (1708) 2781/2, 2819/2, 2844/2, 2905/2, 2921/3, 2935/2, 2944/3, 2944/4 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Gerasdorf bei Wien Gerasdorf (1708) 2781/2, 2819/2, 2844/2, 2905/2, 2921/3, 2935/2, 2944/3, 2944/4 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -194,7 +196,7 @@
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
 
-| *) Mit der Verordnung BGBl. II Nr. 328/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2781/1, 2819/1, 2844/1, 2905/1, 2921/2. 2935/1, 2944/1 und 2944/2 wurden gestrichen. |
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N13: Gipsdeponie Jungbunzlauer |
 
@@ -270,7 +272,7 @@
 
 | ALTLAST N18: OMV-Raffinerie Schwechat |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Schwechat Mannswörth (05211) 751, 428/6, 429/1 Schwechat (05220) 978/1 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Schwechat Mannswörth (05211) 751, 428/6, 429/1 Schwechat (05220) 978/1 |
 
 | Art der Altlast: | Altstandort |
 
@@ -279,6 +281,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N19: Mülldeponie Purgstall-Süd |
 
@@ -374,9 +378,9 @@
 
 | Datum der Altlastausweisung: | 26.5.1995 |
 
-| Prioritätenklasse: | – |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | – |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST N25: Hutter-Deponie |
 
@@ -398,7 +402,7 @@
 
 | ALTLAST N26: Säureteerablagerung Unterlanzendorf |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | Bruck an der Leitha |
 
 | Gemeinde: | Lanzendorf |
 
@@ -413,6 +417,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 14.11.1997 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N27: Parkplatz Brevillier Urban |
 
@@ -460,7 +466,7 @@
 
 | ALTLAST N30: Deponie Glasfabrik Moosbrunn |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Moosbrunn Moosbrunn (5213) 1200/47, 1200/51, 1200/57 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Moosbrunn Moosbrunn (5213) 1200/47, 1200/51, 1200/57 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -469,6 +475,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N31: Deponie Metran |
 
@@ -586,7 +594,7 @@
 
 | ALTLAST N38: Fa. Kreihsl |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | St. Pölten-Land |
 
 | Gemeinde: | Purkersdorf |
 
@@ -602,6 +610,8 @@
 
 | Datum der Prioritätenklassifizierung: | 21.6.2000 |
 
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+
 | ALTLAST N39: Sportplatz Wiener Neudorf |
 
 | Bezirk: | Mödling |
@@ -610,7 +620,7 @@
 
 | Katastralgemeinde: | Wiener Neudorf (16128) |
 
-| Grundstücksnummern: | 436/17, 436/19, 448/8, 448/11, 448/12, 448/13, 448/14, 448/15, 448/18, 448/20, 448/22, 448/23 |
+| Grundstücksnummern*): | 436/17, 436/19, 448/8, 448/11, 448/12, 448/13, 448/14, 448/15, 448/18, 448/20, 448/22, 448/23, 448/31 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -619,6 +629,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.8.2014 |
+
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 448/31 wurde ergänzt. |
 
 | ALTLAST N40: Gaswerk Stockerau |
 
@@ -640,7 +652,7 @@
 
 | ALTLAST N41: Deponie MA 48 – Zwölfaxing |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | Bruck an der Leitha |
 
 | Gemeinde: | Zwölfaxing |
 
@@ -656,6 +668,8 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+
 | ALTLAST N42: Gaswerk Baden |
 
 | Bezirk: | Baden |
@@ -664,15 +678,15 @@
 
 | Katastralgemeinde: | Baden (4002) |
 
-| Grundstücksnummern: | .557 |
+| Grundstücksnummern: | 401/2, 434/1, .557 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 31.8.2000 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 4.5.2001 |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST N43: Waggonreparaturwerkstätte Deutsch-Wagram |
 
@@ -712,7 +726,7 @@
 
 | ALTLAST N45: Putzerei Baumgartner |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | St. Pölten-Land |
 
 | Gemeinde: | Purkersdorf |
 
@@ -727,6 +741,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 28.8.2001 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N46: Tanklager Mare |
 
@@ -766,7 +782,7 @@
 
 | Katastralgemeinde: | Maria Enzersdorf (16118) |
 
-| Grundstücksnummern: | 171 |
+| Grundstücksnummern*): | 171/1, 171/2 |
 
 | Art der Altlast: | Altstandort |
 
@@ -775,6 +791,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2006 |
+
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 171/1, 171/2 wurden ergänzt und die Grundstücksnummer 171 gestrichen. |
 
 | ALTLAST N49: Deponie Tulln |
 
@@ -930,7 +948,7 @@
 
 | ALTLAST N58: Heferlbach |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | Bruck an der Leitha |
 
 | Gemeinde: | Schwechat |
 
@@ -946,9 +964,11 @@
 
 | Datum der Prioritätenklassifizierung: | 1.11.2006 |
 
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+
 | ALTLAST N59: Putzerei Alaska |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | Bruck an der Leitha |
 
 | Gemeinde: | Zwölfaxing |
 
@@ -960,9 +980,11 @@
 
 | Datum der Altlastausweisung: | 1.11.2006 |
 
-| Prioritätenklasse: | gesichert |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | 1.2.2016 |
+| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N60: Lackfabrik Eisenstädter – Teilbereich Ost |
 
@@ -1002,7 +1024,7 @@
 
 | ALTLAST N62: Deponie MA 48 – Eisenbahndreieck |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Gerasdorf bei Wien Gerasdorf (01708) 742/2, 743/1, 748/2, 769/1, 775/2, 776/1, 782/2, 783/1, 783/3, 810/2 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Gerasdorf bei Wien Gerasdorf (01708) 742/2, 743/1, 748/2, 769/1, 775/2, 776/1, 782/2, 783/1, 783/3, 810/2 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -1012,6 +1034,8 @@
 
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
 
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+
 | ALTLAST N63: Metallwarenfabrik Franke |
 
 | Bezirk: | Gmünd |
@@ -1020,7 +1044,7 @@
 
 | Katastralgemeinde: | Kleinpertholz (07120) |
 
-| Grundstücksnummern: | 11/2, 11/6, 12, 16/4, 16/5 |
+| Grundstücksnummern*): | 11/2, 11/6, 11/7, 12, 16/4, 16/5 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1030,21 +1054,23 @@
 
 | Datum der Prioritätenklassifizierung: | 15.10.2008 |
 
-| ALTLAST N64: Industriegelände Moosbierbaum – Teilfläche Nord |
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 11/7 wurde ergänzt. |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Tulln Zwentendorf an der Donau Erpersdorf (20121) 502/2 Dürnrohr (20115) 414/2 |
+| ALTLAST N64: Industriegelände Moosbierbaum |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tulln Zwentendorf an der Donau Erpersdorf (20121) 502/2 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.10.2009 |
 
-| Prioritätenklasse: | – |
+| Prioritätenklasse: | 2 |
 
-| Datum der Prioritätenklassifizierung: | – |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST N65: Deponie OMV – Zwölfaxing |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Zwölfaxing Zwölfaxing (05224) 641/3, 646/5 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Zwölfaxing Zwölfaxing (05224) 641/3, 646/5 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -1053,6 +1079,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N66: Wienersdorfer Dachpappenfabrik |
 
@@ -1080,15 +1108,15 @@
 
 | ALTLAST N68: Dachpappenfabrik Krinninger |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Brunn am Gebirge Brunn am Gebirge (16105) .218/2, 1176/3, 1179/10, 1221/2, .1343/1, .1343/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Brunn am Gebirge Brunn am Gebirge (16105) 403/2, 1176/3, 1179/10, .218/2, .1343/1, .1343/2 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.11.2012 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse*): | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+| Datum der Prioritätenklassifizierung: | 1.7.2018“ |
 
 | ALTLAST N69: Stolllack |
 
@@ -1104,7 +1132,7 @@
 
 | ALTLAST N70: Deponie Rannersdorf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Schwechat Rannersdorf (05217) 66/8, 66/9, 66/16, 66/17, 66/18, 66/19, 81/2, 81/3, 81/4, 87/14, 87/15, 87/16, 87/17, 87/19 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Schwechat Rannersdorf (05217) 66/8, 66/9, 66/16, 66/17, 66/18, 66/19, 81/2, 81/3, 81/4, 87/14, 87/15, 87/16, 87/17, 87/19 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -1113,6 +1141,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N71: Putzerei Svrcek |
 
@@ -1140,7 +1170,7 @@
 
 | ALTLAST N73: Holzimprägnierung Rütgers Gerasdorf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Wien-Umgebung Gerasdorf bei Wien (32404) Kapellerfeld (01709) 744/3 |
+| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Korneuburg Gerasdorf bei Wien (32404) Kapellerfeld (01709) 744/3 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1149,6 +1179,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.5.2013 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N74: Glanzstoff Austria – Teilbereich Spinnerei |
 
@@ -1232,7 +1264,7 @@
 
 | ALTLAST N79: Lechnergrube |
 
-| Bezirk: | Wien-Umgebung |
+| Bezirk*): | Bruck an der Leitha |
 
 | Gemeinde: | Schwechat |
 
@@ -1247,6 +1279,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
+
+| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
 
 | ALTLAST N80: Flammgrube |
 
@@ -1277,3 +1311,27 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2017 |
+
+| ALTLAST N82: Glanzstoff-Traisenau |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | St. Pölten St. Pölten St. Pölten (19544) 1560/12, 1560/96 Viehofen (19594) 395/14, 395/28, 395/34, 395/35, 395/36, 414/5 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST N83: Tankstelle Hackl |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mistelbach Ulrichskirchen-Schleinbach Schleinbach (15217) 441/2, 2028/2, 2031/7 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |

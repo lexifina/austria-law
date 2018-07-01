@@ -148,7 +148,7 @@
 
 | ALTLAST S12: Klärschlammdeponie Kraftwerk Urstein |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 439/22, 439/40, 439/41, 439/44, 439/50, 439/58, 1126/10 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Hallein Puch bei Hallein Thurnberg (56225) 439/1, 439/22, 439/32, 439/35, 439/40, 439/41, 439/44, 439/50, 439/58, 439/88, 439/95, 439/97, 439/98, 439/99, 439/104 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -158,7 +158,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 439/22, 439/40, 439/41, 439/44, 439/50 und 439/58 wurden ergänzt. |
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 439/32, 439/35, 439/88, 439/95, 439/97, 439/98, 439/99, 439/104 wurden ergänzt, die Grundstücksnummer 1126/10 wurde gestrichen. |
 
 | ALTLAST S13: Gaswerk Roseggerstraße |
 
@@ -195,3 +195,27 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
+
+| ALTLAST S16: Metallwarenfabrik Wallpach |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Hallein Golling Obergäu (56216) 64/12, 66/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST S17: Chemische Reinigung Mirabell-Counde |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 173/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |

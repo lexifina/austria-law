@@ -37,3 +37,39 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.8.2014 |
+
+| ALTLAST V4: Malonsbach |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Feldkirch Röthis Röthis (92119) 485/1 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST V5: Fußacher Werft |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bregenz Fußach Fussach (91108) 307/65, 344/4 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST V6: Galvanikschlammdeonie Collini |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Hohenems Hohenems (92004) 7897 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |

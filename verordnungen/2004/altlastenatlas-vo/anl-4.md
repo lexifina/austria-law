@@ -376,17 +376,15 @@
 
 | Katastralgemeinde: | Voitsdorf (51025) |
 
-| Grundstücksnummern *): | .129, 517/4 |
+| Grundstücksnummern : | .129, 517/4 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 22.11.1994 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 4.5.2001 |
-
-| *) Mit der Verordnung BGBl. II Nr. 73/2008 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 517/6 wurde gestrichen. |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST O23: Putzerei Pointner |
 
@@ -426,7 +424,7 @@
 
 | ALTLAST O25: OKA-Mastlager |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Gmunden Gmunden Ort-Gmunden (42150) 288/1, 288/3, 288/4, 288/5, 350/4, .548, 674/6 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern *): | Gmunden Gmunden Ort-Gmunden (42150) 288/1, 288/3, 288/4, 288/5, 288/6, 350/4, .548, 674/6 |
 
 | Art der Altlast: | Altstandort |
 
@@ -436,7 +434,7 @@
 
 | Datum der Prioritätenklassifizierung: | 9.6.1999 |
 
-| *) Mit der Verordnung BGBl. II Nr. 61/2010 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 288/3, 288/4, 288/5, 350/4 und 674/6 wurden ergänzt. |
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 288/6 wurde ergänzt. |
 
 | ALTLAST O26: Redtenbacher Präzisionsteile |
 
@@ -798,9 +796,9 @@
 
 | Datum der Altlastausweisung: | 23.10.2000 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 28.8.2001 |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST O47: Krötzl-Grube |
 
@@ -1186,9 +1184,9 @@
 
 | Datum der Altlastausweisung: | 1.11.2006 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.11.2006 |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST O72: Putzerei Wurm |
 
@@ -1252,7 +1250,7 @@
 
 | Katastralgemeinde: | Mattighofen (40117) |
 
-| Grundstücksnummern: | 664/5, 688/1, 886, 928 |
+| Grundstücksnummern: *) | 664/7, 688/1, 688/5 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -1262,9 +1260,11 @@
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 664/7, 688/5 wurden ergänzt und die Grundstücksnummern 664/5, 886, 928 gestrichen. |
+
 | ALTLAST O76: Kokerei Linz |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz St. Peter (45208) 146/12, 147/4, 179/1, 324/4, 366, 1063/3, 1063/4 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Linz Linz St. Peter (45208) 146/12, 147/4, 148/7, 179/1, 324/4, 366, 1063/3, 1063/4 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1273,6 +1273,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
+
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 148/7 wurde ergänzt. |
 
 | ALTLAST O77: Altreifen- und Altgummilager Ohlsdorf |
 
@@ -1309,3 +1311,27 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2017 |
+
+| ALTLAST O80: Blindenedergrube |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Ried im Innkreis Tumeltsham Tumeltsham (46160) 352, 353, 354, 355 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST O81: Faltinger Deponie |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Perg Katsdorf Bodendorf (43102) 2848, 2850/1, 2850/2, 2850/4, 2870/1, 2870/2, 3031/1, 3043/20 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |

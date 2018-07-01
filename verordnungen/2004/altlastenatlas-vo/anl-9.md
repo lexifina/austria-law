@@ -371,3 +371,27 @@
 | Prioritätenklasse: | – |
 
 | Datum der Prioritätenklassifizierung: | – |
+
+| ALTLAST W30: Frachtenbahnhof Praterstern – Bereich Ölgasanstalt |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/54, 1530/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST W31: Glühstrumpf-Fabrik Auer von Welsbach |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstrücksnummern: | Liesing Wien, Liesing Atzgersdorf (01801) 1054/23, 1054/24, 1054/25, 1054/26, 1143/28 Inzersdorf (01803) 1747/4, 1747/6, 1747/7, 1747/8, 1747/9, 1747/10, 1747/12, 1747/13, 1797, 1800/1 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.7.2018 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |

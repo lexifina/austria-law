@@ -72,7 +72,7 @@
 
 | Katastralgemeinde: | Brückl (74102) |
 
-| Grundstücksnummern: | 718 |
+| Grundstücksnummern*): | .256, .257, .258, .259, .263, 718 |
 
 | Art der Altlast: | Altstandort |
 
@@ -81,6 +81,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 19.2.1999 |
+
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern .256, .257, .258, .259 und .263 wurden ergänzt. |
 
 | ALTLAST K6: BBU Blei- und Zinkhütte Arnoldstein |
 
@@ -430,7 +432,7 @@
 
 | Katastralgemeinde: | Fürnitz (75413) |
 
-| Grundstücksnummern*): | 96, 98/1, 111/1, 111/4, 103/1, .239, .240, 256 |
+| Grundstücksnummern*): | 111/1, 256 |
 
 | Art der Altlast: | Altstandort |
 
@@ -440,7 +442,7 @@
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
 
-| *) Mit der Verordnung BGBl. II Nr. 110/2015 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 111/4 wurde ergänzt. |
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 96, 98/1, 103/1, 111/4, .239 und .240 wurden gestrichen. |
 
 | ALTLAST K28: Jungfer Akkumulatorenfabrik |
 

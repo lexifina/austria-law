@@ -22,7 +22,7 @@
 
 | Katastralgemeinde: | Algersdorf (63107) |
 
-| Grundstücksnummern: | 388 |
+| Grundstücksnummern*): | 388/1, 388/2 |
 
 | Art der Altlast: | Altstandort |
 
@@ -31,6 +31,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 10.4.2009 |
+
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 388/1, 388/2 wurden ergänzt, die Grundstücksnummer 388 wurde gestrichen. |
 
 | ALTLAST ST3: Schlackenhalde Judenburg |
 
@@ -104,7 +106,7 @@
 
 | ALTLAST ST8: Bildröhrenwerk Lebring |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leibnitz Lebring-Sankt Margarethen Lebring (66418) 187, 191/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leibnitz Lebring-Sankt Margarethen Lebring (66418) 187/1, 187/2, 191/1, 191/3, 191/4 |
 
 | Art der Altlast: | Altstandort |
 
@@ -114,7 +116,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.4.1996 |
 
-| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 168, 188, 189 und 191 wurden gestrichen, die Grundstücksnummern 187 und 191/1 wurden ergänzt. |
+| *) Mit der Verordnung BGBl. II Nr. 132/2018 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 187/1, 187/2, 191/3, 191/4 wurden ergänzt, die Grundstücksnummer 187 wurde gestrichen. |
 
 | ALTLAST ST9: AGIP/St. Michael |
 
@@ -180,9 +182,9 @@
 
 | Datum der Altlastausweisung: | 16.9.1993 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | 3 |
 
-| Datum der Prioritätenklassifizierung: | 10.11.1993 |
+| Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
 | ALTLAST ST13: Putzerei Andrea |
 
