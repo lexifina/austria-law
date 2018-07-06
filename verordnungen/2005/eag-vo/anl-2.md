@@ -104,7 +104,9 @@
 
 | 9. | Sechswertiges Chrom als Korrosionsschutzmittel des Kohlenstoffstahl-Kühlsystems in Absorptionskühlschränken bis zu einem Massenanteil von 0,75% in der Kühllösung |
 
-| 9b. | Blei in Lagerschalen und -buchsen für Kältemittel enthaltende Kompressoren für Heiz-, Belüftungs-, Klima- und Kühlanwendungen (HVACR) |
+| 9b. | Blei in Lagerschalen und -buchsen für Kältemittel enthaltende Kompressoren für Heiz-, Belüftungs-, Klima- und Kühlanwendungen (HVACR) | Gilt für die Kategorien 8, 9 und 11; läuft ab am – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie11; – 21. Juli 2021 für andere Unterkategorien der Kategorien 8 und 9. |
+
+| 9b. I | Blei in Lagerschalen und -buchsen für Kältemittel enthaltende hermetische Scrollkompressoren mit einer Nennleistungsaufnahme von 9 kW oder weniger für Heiz-, Belüftungs-, Klima- und Kühlanwendungen (HVACR) | Gilt für die Kategorie 1; läuft am 21. Juli 2019 ab. |
 
 | 11a. | Blei in ‚C-Press‘-Einpresssteckverbindern mit flexibler Zone | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden |
 
@@ -112,9 +114,15 @@
 
 | 12. | Blei als Beschichtungsmaterial für ein wärmeleitendes C-Ring-Modul. | Darf in Ersatzteilen für Elektro- und Elektronikgeräte verwendet werden, die vor dem 24. September 2010 in Verkehr gebracht wurden. |
 
-| 13a. | Blei in Weißglas für optische Anwendungen |
+| 13a. | Blei in Weißglas für optische Anwendungen | Gilt für alle Kategorien; läuft ab am – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für Kategorie 11; – 21. Juli 2021 für alle anderen Kategorien und Unterkategorien |
 
-| 13b. | Cadmium und Blei in Filterglas und Glas für Reflexionsstandards |
+| 13b. | Cadmium und Blei in Filterglas und Glas für Reflexionsstandards | Gilt für die Kategorien 8, 9 und 11; läuft ab am – 21. Juli 2023 für die Kategorie 8 Medizinische In-vitro-Diagnostika; – 21. Juli 2024 für die Kategorie 9 Überwachungs- und Kontrollinstrumente in der Industrie und für die Kategorie 11; – 21. Juli 2021 für andere Unterkategorien der Kategorien 8 und 9. |
+
+| 13b. I | Blei in ionengefärbten optischen Filterglasarten | Gilt für die Kategorien 1 bis 7 und 10; läuft am 21. Juli 2021 für die Kategorien 1 bis 7 und 10 ab. |
+
+| 13b. II | Cadmium in optischen Filtern aus Anlaufglas ausgenommen Cadmium in farbkonvertierenden II–VI-basierten LEDs ( 10 μg Cd je mm2 Licht emittierende Fläche) zur Verwendung in Halbleiter-Beleuchtungen oder Display-Systemen |
+
+| 13b. III | Cadmium und Blei in Glas für Reflexionsstandards |
 
 | 14. | Blei in Loten aus mehr als zwei Elementen zur Verbindung zwischen den Anschlussstiften und der Mikroprozessor-Baugruppe mit einem Massenanteil von mehr als 80% und weniger als 85% Blei | Am 1. Jänner 2011 abgelaufen. Danach Verwendung zulässig in Ersatzteilen für Elektro- und Elektronikgeräte, die vor dem 1. Jänner 2011 in Verkehr gebracht wurden. |
 
