@@ -46,7 +46,7 @@ Beihilfefähige landwirtschaftliche Erzeugnisse gemäß § 4:
 
 - 21. Weintrauben,
 
-- 22. Zwetschken,
+- 22. Zwetschken und Pflaumen,
 
 - 23. Erbsenschoten,
 
