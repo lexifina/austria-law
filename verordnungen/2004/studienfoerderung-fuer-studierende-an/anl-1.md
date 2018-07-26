@@ -214,83 +214,7 @@
 
 | Instrumental- bzw. Gesangspädagogik (IGP) | 8 |
 
-### 6. Franz Schubert-Konservatorium für Musik und Darstellende Kunst in Wien
-
-| Hauptstudiengang | Studiendauer (in Semestern) |
-
-| Musiktheorie und Komposition | 12 |
-
-| Dirigieren | 12 |
-
-| Blockflöte | 12 |
-
-| Querflöte | 12 |
-
-| Oboe | 12 |
-
-| Klarinette | 12 |
-
-| Fagott | 12 |
-
-| Trompete | 12 |
-
-| Horn | 12 |
-
-| Posaune | 12 |
-
-| Violine | 12 |
-
-| Viola (Bratsche) | 12 |
-
-| Violoncello | 12 |
-
-| Kontrabass | 12 |
-
-| Gitarre | 12 |
-
-| Laute | 12 |
-
-| Harfe | 12 |
-
-| Schlagwerk | 12 |
-
-| Klavier | 12 |
-
-| Cembalo | 12 |
-
-| Orgel | 12 |
-
-| Akkordeon | 12 |
-
-| Sologesang | 12 |
-
-| Lied und Oratorium | 12 |
-
-| Jazztheorie-Jazzkomposition und Arrangement | 8 |
-
-| Jazz-Saxophon | 8 |
-
-| Jazz-Trompete | 8 |
-
-| Jazz-Posaune | 8 |
-
-| Jazz-Gitarre | 8 |
-
-| Jazz-Bass | 8 |
-
-| Jazz-Piano | 8 |
-
-| Jazz-Drums | 8 |
-
-| Jazz-Gesang | 8 |
-
-| Musical/Musikalisches Unterhaltungstheater | 8 |
-
-| Schauspiel | 8 |
-
-| Instrumental- und Gesangspädagogik | 8 |
-
-| Instrumental- und Gesangspädagogik- Jazz | 8 |
+(Anm.: Z 6 aufgehoben durch Z 3, BGBl. II Nr. 187/2018)
 
 ### 7. Prayner Konservatorium für Musik und Dramatische Kunst
 
@@ -548,6 +472,8 @@
 
 ### 14. Jam Music Lab – Conservatory for Jazz and Popular Music Vienna der Jam Music Lab GmbH
 
+| Abteilung 1 – Jazz and Popular Music |
+
 | Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Gesang | 8 |
@@ -590,4 +516,62 @@
 
 | lnstrumental(Gesangs)pädagogik Improvisation | 8 |
 
-15. (Anm.: aufgehoben durch BGBl. II Nr. 338/2014)
+| Abteilung 2 – New Viennese School of Music |
+
+| Hauptstudiengang | Studiendauer (in Semestern) |
+
+| Akkordeon | 12 |
+
+| Blockflöte | 12 |
+
+| Cembalo | 12 |
+
+| Fagott | 12 |
+
+| Gesang | 12 |
+
+| Gitarre | 12 |
+
+| Harfe | 12 |
+
+| Horn | 12 |
+
+| Klarinette | 12 |
+
+| Klavier | 12 |
+
+| Kontrabass | 12 |
+
+| Oboe | 12 |
+
+| Orgel | 12 |
+
+| Posaune | 12 |
+
+| Querflöte | 12 |
+
+| Saxophon | 12 |
+
+| Schlaginstrumente | 12 |
+
+| Trompete | 12 |
+
+| Tuba | 12 |
+
+| Viola | 12 |
+
+| Violine | 12 |
+
+| Violoncello | 12 |
+
+| Instrumental(Gesangs)pädagogik | 8 |
+
+| Musiktheater – Drama Performance | 12 |
+
+| Musiktheater – Drama Performance – Pädagogik | 8 |
+
+| Komposition, Arrangement und Musiktheorie | 12 |
+
+| Komposition, Arrangement und Musiktheorie – Pädagogik | 8 |
+
+(Anm.: Z 15 aufgehoben durch BGBl. II Nr. 338/2014)
