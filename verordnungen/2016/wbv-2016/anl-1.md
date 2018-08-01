@@ -64,9 +64,9 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40191633/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40191633/image002.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40205806/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40205806/image002.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40191633/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40191633/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40191633/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40191633/image006.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40205806/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40205806/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40205806/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40205806/image006.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -110,23 +110,29 @@
 
 | 2.A.1 | Professorinnen/Professoren und Äquivalente [pro Universität, pro Curriculum mit gesonderter Darstellung der Unterrichtsfächer derLehramtsstudien] (nach Personalkategorie) |
 
-| Stichtag | Stichtag 31. Dezember gemäß BidokVUni |
+| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des dem Berichtsjahr vorangegangenen Jahres gemäß BidokVUni |
 
-| Professorinnen/ Professoren und Äquivalente im Bereich Lehre | Die Vollzeitäquivalente der Professor/innen (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur BidokVUni), Dozent/innen (Verwendung 14) und Assoziierten Professor/innen (Verwendung 82) sind zum Stichtag 31. Dezember auszuweisen, indem die in der Wissensbilanz-Kennzahl 1.A.1 angegebenen VZÄ der Professor/innen, Dozent/innen und Assoziierte Professor/innen vollständig aufgeteilt und den ISCED-3-Studienfeldern gemäß § 71b Abs. 4 UG 2002 zugeordnet werden; die Darstellung der Unterrichtsfächer der Lehramtsstudien sowie der weiteren dem ISCED-3-Studienfeld 145 Ausbildung von Lehrkräften mit Fachstudium zugeordneten Fächer erfolgt gesondert |
+| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß BidokVUni. |
+
+| Professorinnen/ Professoren und Äquivalente | Verwendungen 11, 12, 14, 81, 82 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur BidokVUni |
+
+| Zuordnung der Professorinnen/ Professoren und Äquivalente nach ISCED-F-2013-Studienfeldern (3. Ebene) | Die Jahresvollzeitäquivalente und Vollzeitäquivalente der Professor/innen und Äquivalente entsprechend der Kennzahl 1.A.1 (Professor/inn/en, Dozent/inn/en und Assoziierte Professor/inn/en) sind vollständig den gemäß § 51 Abs. 2 Z 14g UG definierten ISCED-F-2013-Studienfeldern (3. Ebene) zuzuordnen; das ISCED-Studienfeld 0114 „Ausbildung von Lehrkräften mit Fachspezialisierung“ ist nicht als eigenes Studienfeld darzustellen; vielmehr werden die diesem Studienfeld zugehörigen Studien gemäß § 3 Abs. 2 UniFinV anhand der Unterrichtsfächer/Spezialisierungen und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den entsprechenden Studienfeldern zugeordnet; darüber hinaus werden die aus dieser Zuordnung resultierenden Studien kumuliert als gesonderte Teilmenge der Gesamtsumme aller Studienfelder dargestellt. An den Medizinischen Universitäten haben, bedingt durch den zu leistenden Klinischen Mehraufwand, Abschlagsätze auf Grundlage von § 29 Abs. 5 UG zur Anwendung zu kommen. |
 
 | Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur BidokVUni) – Dozentinnen und Dozenten (Verwendung 14) – Assoziierte Professorinnen und Professoren (Verwendung 82) |
+
+| Zählkategorie | – Vollzeitäquivalente – Jahresvollzeitäquivalente |
 
 | 2.A.2 | Anzahl der eingerichteten Studien [pro Universität] (nach Studienart, Studienform, Programmbeteiligung) |
 
 | Anzahl | Gesamtanzahl zum Stichtag 31. Dezember |
 
-| eingerichtete Studien | Bachelor-, Master-, Diplom- und Doktoratsstudien (inklusive mit anderen Universitäten oder Hochschulen gemeinsam eingerichtete Studien), die im Stichtagssemester begonnen werden können. Ebenfalls zu berücksichtigen sind Universitätslehrgänge, deren Curriculum in Kraft getreten ist. |
+| eingerichtete Studien | Bachelor-, Master-, Diplom- und Doktoratsstudien (inklusive Studien in Kooperation mit anderen Universitäten oder Hochschulen), die im Stichtagssemester begonnen werden können. Ebenfalls zu berücksichtigen sind Universitätslehrgänge, deren Curriculum in Kraft getreten ist. |
 
 | Studienart | – Diplomstudien unter Berücksichtigung der Instrumente im Instrumentalstudium, in IGP und in Jazz – Bachelorstudien unter Berücksichtigung der Instrumente im Instrumentalstudium, in IGP und in Jazz – Masterstudien unter Berücksichtigung der Instrumente im Instrumentalstudium, in IGP und in Jazz – Doktoratsstudien (ohne Human- und Zahnmedizin) – davon PhD-Doktoratsstudien – angebotene Unterrichtsfächer bzw. Spezialisierungen im Lehramtsstudium – Universitätslehrgänge für Graduierte unter Berücksichtigung der Instrumente – andere Universitätslehrgänge |
 
 | Studienform | – Präsenzstudien – davon zur Gänze englischsprachig studierbar – davon berufsbegleitend studierbar – Fernstudien – davon zur Gänze englischsprachig studierbar – davon berufsbegleitend studierbar |
 
-| Programm-beteiligung | – internationale Joint Degree/Double Degree/Multiple Degree Programme – nationale Studienkooperationen (gemeinsame Einrichtung) |
+| Programmbeteiligung | – internationale Joint Degree/Double Degree/Multiple Degree Programme – nationale Studienkooperationen – davon gemeinsame Studienprogramme gemäß § 54d UG – davon gemeinsam eingerichtete Studien gemäß § 54e UG – sonstige Studienkooperationen |
 
 | 2.A.3 | Studienabschlussquote [pro Universität, Studienart] (nach Geschlecht) |
 
@@ -144,7 +150,7 @@
 
 | Bewerberin, Bewerber | jede Person, die zur Feststellung des Vorliegens der besonderen Zulassungsbedingungen für ein ordentliches Studium antritt |
 
-| Besondere Zulassungsbedingungen | – Zulassungsprüfungen für künstlerische Studien (§ 63 Abs. 1 Z 4 UG) – Überprüfung der körperlich-motorischen Eignung für Sportwissenschaften und das Unterrichtsfach Bewegung und Sport (§ 63 Abs. 1 Z 5 UG); – Aufnahmeverfahren gemäß § 71c UG – Aufnahmeverfahren gemäß § 71d UG – qualitative Zulassungsbedingungen für Master- und PhD-Studien gemäß § 71e Abs. 1 und 3 UG – Aufnahmeverfahren gemäß § 71e Abs. 4 UG |
+| Besondere Zulassungs-bedingungen | – § 63 Abs. 1 Z 4 UG: Zulassungsprüfungen für künstlerische Studien – § 63 Abs. 1 Z 5 UG: Überprüfung der sportlichen Eignung für sportwissenschaftliche Studien – § 63 Abs. 1a Z 4 UG: Eignung für das Studium und die jeweilige berufliche Tätigkeit zur Zulassung zu einem Lehramtsstudium oder einem Studium für Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen – §§ 63a Abs. 1 und 7 UG: qualitative Zulassungsbedingungen für Master- und Doktoratsstudien – § 63a Abs. 8 UG: Aufnahmeverfahren in Master- und Doktoratsstudien, die ausschließlich in Fremdsprache angeboten werden – § 71b UG: Aufnahmeverfahren in besonders stark nachgefragten Bachelor- und Diplomstudien – § 71c UG: Aufnahmeverfahren in vom deutschen Numerus Clausus betroffenen Studien – § 71d UG: Aufnahmeverfahren in an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -198,7 +204,7 @@
 
 | Gastland | – EU – Drittstaaten |
 
-| Art der Mobilitäts-programme | – ERASMUS+ (SMS) – Studienaufenthalte – ERASMUS+ (SMP) – Studierendenpraktika – Universitätsspezifische Mobilitätsprogramme – sonstige |
+| Art der Mobilitätsprogramme | – ERASMUS+ (SMS) – Studienaufenthalte – ERASMUS+ (SMT) – Studierendenpraktika – Universitätsspezifische Mobilitätsprogramme – sonstige |
 
 | 2.A.9 | Anzahl der ordentlichen Studierenden mit Teilnahme an internationalen Mobilitätsprogrammen (incoming) [pro Universität] (nach Geschlecht, Staatsangehörigkeit, Art der Mobilitätsprogramme) |
 
@@ -210,7 +216,7 @@
 
 | Staatsangehörigkeit | – EU – Drittstaaten |
 
-| Art der Mobilitätspro-gramme | – ERASMUS+ (SMS) – Studienaufenthalte – ERASMUS+ (SMP) – Studierendenpraktika – Universitätsspezifische Mobilitätsprogramme – sonstige |
+| Art der Mobilitätsprogramme | – ERASMUS+ (SMS) – Studienaufenthalte – ERASMUS+ (SMT) – Studierendenpraktika – Universitätsspezifische Mobilitätsprogramme – sonstige |
 
 | 2.B.1 | Doktoratsstudierende mit Beschäftigungsverhältnis zur Universität [pro Universität] (nach Geschlecht, Personalkategorie, Staatsangehörigkeit, Ausbildungsstruktur) |
 
@@ -250,7 +256,7 @@
 
 | Studienabschlüsse | abgeschlossene Studien (Studienmenge SA gemäß Anlage 5 zur UniStEV 2004), eingeschränkt auf ordentliche Studien |
 
-| Abschlüsse in der Toleranzstudiendauer | Studienabschlüsse, welche innerhalb der Studiendauer laut Curriculum zuzüglich eines Semesters, im Fall eines Diplomstudiums zuzüglich eines Semesters je Studienabschnitt, erreicht wurden; die Studiendauer ist gemäß § 9 Abs. 3 UniStEV 2004 zu ermitteln. |
+| Abschlüsse in der Toleranzstudiendauer | Studienabschlüsse, welche innerhalb der Studiendauer laut Curriculum zuzüglich eines Semesters, im Fall eines Diplomstudiums zuzüglich zwei Semester, erreicht wurden; die Studiendauer ist gemäß § 9 Abs. 3 UniStEV 2004 zu ermitteln. |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -260,15 +266,15 @@
 
 | Studienart | – Diplomstudium – Bachelorstudium – Masterstudium – Doktoratsstudium – davon PhD-Doktoratsstudium |
 
-| 3.A.3 | Anzahl der Studienabschlüsse mit Auslandsaufenthalt im Rahmen eines internationalen Mobilitätsprogramms [pro Universität] (nach Geschlecht, Gastland des Auslandsaufenthalts) |
+| 3.A.3 | Anzahl der Studienabschlüsse mit studienbezogenem Auslandsaufenthalt [pro Universität] (nach Geschlecht, Gastland des Auslandsaufenthalts) |
 
-| Anzahl | Gesamtanzahl innerhalb des Studienjahres (1. Oktober – 30. September) |
+| Anzahl | Gesamtanzahl innerhalb des Studienjahres (1. Oktober – 30. September), das dem Berichtsjahr vorangegangen ist |
 
-| Studienabschlüsse mit Auslandsaufenthalt während des Studiums | abgeschlossene Studien (Studienmenge SA gemäß Anlage 5 zur UniStEV 2004), eingeschränkt auf Abschlüsse ordentlicher Studien von Personen mit Teilnahme an internationalen Mobilitätsprogrammen (Gastland ungleich Österreich) |
+| Studienabschlüsse mit studienbezogenem Auslandsaufenthalt | Erhebungsdaten der Statistik Austria aufgrund § 9 Abs. 6 Bildungsdokumentationsgesetz anlässlich des Abgangs der Studierenden (UStat 2 Erhebung über studienbezogene Auslandsaufenthalte) im Bereich ordentlicher Studienabschlüsse an öffentlichen Universitäten |
 
 | Geschlecht | – Frauen – Männer |
 
-| Gastland des Aus-landsaufenthaltes | – EU – Drittstaaten |
+| Gastland des Auslandsaufenthaltes | – EU – Drittstaaten |
 
 | 3.B.1 | Anzahl der wissenschaftlichen/künstlerischen Veröffentlichungen des Personals [pro Universität, pro Wissenschafts-/Kunstzweig] (nach Typus von Publikationen, nach internationalen Ko-Publikationen) |
 
@@ -429,6 +435,22 @@
 | Personalkategorie | Summe der Jahresvollzeitäquivalente der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 KLRV Universitäten (Professor/innen und Äquivalente) |
 
 | Zählkategorie | – Kosten absolut – Kosten je Professor/in und Äquivalent |
+
+| 1.6 | Personal in ausgewählten Verwendungen nach Fächergruppen in Vollzeitäquivalenten [pro Universität, pro Fächergruppe] (nach Personalkategorie, Geschlecht, Zählkategorie) |
+
+| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des dem Berichtsjahr vorangegangenen Jahres gemäß BidokVUni |
+
+| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß BidokVUni. |
+
+| Personal | Sämtliche Personen in den Verwendungen 11, 12, 14, 16, 21, 26 bis 28 und 81 bis 83 sowie 85 bis 87 gemäß Z 2.6 der Anlage 1 BidokVUni |
+
+| Zuordnung des Personals nach Fächergruppen | Zuordnung von Teilergebnissen der Wissensbilanz-Kennzahl 1.A.1 (Jahresvollzeitäquivalente und Vollzeitäquivalente) zu den Fächergruppen gemäß Anlage 4 (Zuordnungstabelle ÖFOS 2012 – Fächergruppen), unabhängig davon, wie viel Zeit innerhalb der einzelnen Personalkategorien tatsächlich für Forschung und Entwicklung bzw. Entwicklung und Erschließung der Künste aufgewendet wird. Die Zuordnung der Personalkategorien zu den Fächergruppen erfolgt nach dem Überwiegensprinzip auf Basis der organisatorischen Zuordnung auf Institutsebene oder damit vergleichbaren Organisationseinheiten, unter Berücksichtigung von 70 vH Abschlägen für Krankenversorgung bei den Vollzeitäquivalenten bzw. Jahresvollzeitäquivalenten des klinischen Bereichs. |
+
+| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur BidokVUni) – Äquivalente zu Professorinnen und Professoren (Verwendungen 14 und 82) – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter (Verwendungen 16, 21, 26 bis 28 und 83) – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) (Verwendung 83), die sich auf dem Karrierepfad in die Professorinnen- bzw. Professorenschaft befinden |
+
+| Geschlecht | – Frauen – Männer |
+
+| Zählkategorie | – Vollzeitäquivalente – Jahresvollzeitäquivalente |
 
 | Datenbedarfskennzahlen gemäß § 12 für Medizinische Universitäten bzw. Universitäten, an denen eine Medizinische Fakultät eingerichtet ist: |
 
