@@ -66,7 +66,7 @@
 
 | Summe PAK (EPA) | 2 1) | 3 1) |
 
-| 1) Die Grenzwerte für Pb, Cl und Summe PAK (EPA) sind unter Berücksichtigung der Revisionsklausel gemäß Kapitel 2.10 ab 15. Mai 2015 einzuhalten. |
+| 1) Die Grenzwerte für Pb, Cl und Summe PAK (EPA) sind unter Berücksichtigung der Revisionsklausel gemäß Kapitel 2.10 ab 1. September 2020 einzuhalten. |
 
 - 1.2 Einhaltung von Grenzwerten
 
@@ -76,7 +76,7 @@ Zur Bestimmung des Medians und des 80-er Perzentils werden die zehn letzten Unte
 
 Diese Werte – angegeben in der Einheit mg/kg TM – werden durch den Recyclingfaktor dividiert. Der Recyclingfaktor1 wird in Abhängigkeit von dem Recyclingholzanteil (gleitender Mittelwert der letzten zwölf Monate) bestimmt (siehe nachfolgende Abbildung). Abweichend dazu erfolgt bei der Berechnung der Beurteilungswerte keine Berücksichtigung des Recyclingfaktors, wenn die Untersuchungen an der Mischung aus Frischholz und Recyclingholz durchgeführt werden (siehe Kapitel 2).
 
-/Dokumente/Bundesnormen/NOR40139365/image001.png
+/Dokumente/Bundesnormen/NOR40205056/image001.png
 
 Die so erhaltenen Werte stellen die Beurteilungswerte dar. Der Grenzwert gilt als eingehalten, wenn der Beurteilungswert den Grenzwert nicht überschreitet. Sind weniger als fünf Analysenergebnisse vorhanden (zu Beginn der Untersuchungen), gilt der Grenzwert als eingehalten, wenn der Beurteilungswert den Grenzwert für den Median nicht überschreitet und kein Einzelmessergebnis den Grenzwert für das 80-er Perzentil überschreitet.
 
@@ -284,7 +284,7 @@ Werden die Untersuchungen gemäß Kapitel 2.1 bis 2.6 und 2.8 von einer externen
 
 - 2.10 Revisionsklausel
 
-Zum Zweck der Revision haben Inhaber von Anlagen zur Erzeugung von Holzwerkstoffen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bis spätestens 15. Mai 2014 alle Beurteilungsnachweise für Recyclingholz zu übermitteln. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft überprüft auf Grundlage der Beurteilungsnachweise die Grenzwerte für Pb, Cl und Summe PAK (EPA) gemäß Kapitel 1.1. Auf Basis der Ergebnisse und unter Berücksichtigung der Entwicklung der Quellensortierung und Aufbereitung von Altholz wird eine allfällig notwendige Anpassung der Grenzwerte Pb, Cl und Summe PAK (EPA) geprüft und bei Bedarf umgesetzt.
+Zum Zweck der Revision haben Inhaber von Anlagen zur Erzeugung von Holzwerkstoffen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bis spätestens 1. September 2019 alle Beurteilungsnachweise für Recyclingholz zu übermitteln. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft überprüft auf Grundlage der Beurteilungsnachweise die Grenzwerte für Pb, Cl und Summe PAK (EPA) gemäß Kapitel 1.1. Auf Basis der Ergebnisse und unter Berücksichtigung der Entwicklung der Quellensortierung, Aufbereitung von Altholz und des Recyclingholzanteiles wird eine allfällig notwendige Anpassung der Grenzwerte Pb, Cl und Summe PAK (EPA) sowie des Recyclinggebotes gemäß § 4 Abs. 1 geprüft und bei Bedarf umgesetzt.
 
 ____________________________________
 
