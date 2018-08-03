@@ -64,9 +64,9 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40205806/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40205806/image002.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40205819/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40205819/image002.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40205806/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40205806/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40205806/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40205806/image006.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40205819/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40205819/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40205819/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40205819/image006.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -232,9 +232,7 @@
 
 | Personalkategorie (Verwendung) | – drittfinanzierte wissenschaftliche /künstlerische Mitarbeiterinnen und Mitarbeiter – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter – sonstige Verwendung |
 
-| Ausbildungsstruktur | – strukturierte Doktoratsausbildung mit mindestens 30 Wochenstunden Beschäftigungsausmaß * – strukturierte Doktoratsausbildung mit weniger als 30 Wochenstunden Beschäftigungsausmaß ** – nicht-strukturierte Doktoratsausbildung |
-
-| * Zählrelevant für Indikator IV gemäß § 8 Abs. 1 der Verordnung über die Bemessung der Hochschulraum-Strukturmittel (Hochschulraum-Strukturmittelverordnung – HRSMV), BGBl. II Nr. 292/2012, zuletzt geändert durch die Verordnung BGBl. II Nr. 97/2016. ** Nicht zählrelevant für Indikator IV gemäß § 8 Abs. 1 HRSMV. |
+| Ausbildungsstruktur | – strukturierte Doktoratsausbildung mit mindestens 30 Wochenstunden Beschäftigungsausmaß – strukturierte Doktoratsausbildung mit weniger als 30 Wochenstunden Beschäftigungsausmaß – nicht-strukturierte Doktoratsausbildung |
 
 | 3.A.1 | Anzahl der Studienabschlüsse [pro Universität, pro Curriculum] (nach Geschlecht, Staatsangehörigkeit, Art des Abschlusses, Studienart) |
 
@@ -412,7 +410,7 @@
 
 | Zeitraum | Rechnungsjahr (1. Jänner – 31. Dezember) |
 
-| Kosten | Die Gesamtsumme der Kosten gemäß § 4 der Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft über einheitliche Standards für die Kosten- und Leistungsrechnung an Universitäten (KLRV Universitäten), BGBl. II Nr. 69/2017 für Leistungen gemäß § 16 Abs. 2 Z 1 KLRV Universitäten. Für die Kosten gemäß § 6 Abs. 1 Z 3 KLRV Universitäten sind Normkosten gemäß Anlage 1 KLRV Universitäten anzusetzen. |
+| Kosten | Die Gesamtsumme der Kosten gemäß § 4 der Verordnung des Bundesministers für Bildung, Wissenschaft und Forschung über einheitliche Standards für die Kosten- und Leistungsrechnung an Universitäten (KLRV Universitäten), BGBl. II Nr. 69/2017 für Leistungen gemäß § 16 Abs. 2 Z 1 KLRV Universitäten. Für die Kosten gemäß § 6 Abs. 1 Z 3 KLRV Universitäten sind Normkosten gemäß Anlage 1 KLRV Universitäten anzusetzen. |
 
 | KLR-Disziplinengruppen | an der Universität vorhandene KLR-Disziplinengruppen gemäß Anlage 2 KLRV Universitäten |
 
