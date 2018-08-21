@@ -16,7 +16,7 @@
 
 - – für Spanien das „Registro oficial de Empresas Clasificadas del Ministerio de Hacienda“;
 
-- – für Frankreich das „Registre du commerci et des sociétés“ und das „Répertoire des métiers“;
+- – für Frankreich das „Registre du commerce et des sociétés“ und das „Répertoire des métiers“;
 
 - – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
 
