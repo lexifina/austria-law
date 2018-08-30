@@ -222,7 +222,7 @@
 
 | I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
 
-| Zahlungsdienstegesetz |
+| Zahlungsdienstegesetz 2018 |
 
 | I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 8 000 |
 
@@ -290,7 +290,7 @@
 
 | II.A.5. | Genehmigung der Änderung der Satzung (§ 11 Abs. 1, § 54 Abs. 3 und § 63 Abs. 3 VAG 2016) |
 
-| a) | eines kleinen Versicherungsvereines gemäß § 5 Z 4 VAG 2016 | 50 |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 oder eines vermögensverwaltenden Versicherungsvereins gemäß § 1 Abs. 1 Z 7 VAG 2016 | 50 |
 
 | b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 VAG 2016 | 500 |
 
