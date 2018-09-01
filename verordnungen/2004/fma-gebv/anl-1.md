@@ -24,7 +24,7 @@
 
 | Bankwesengesetz und CRR (Capital Requirements Regulation – Verordnung (EU) Nr. 575/2013) | Euro |
 
-| I.B.1. | Erteilung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 10 000 |
+| I.B.1. | Erteilung der Konzession zum Betrieb von Bankgeschäften gemäß § 4 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 | 10 000 |
 
 | I.B.2 | Erweiterung der Konzession zum Betrieb von Bankgeschäften (§ 4 Abs. 1 und 2 BWG) | 2 000 |
 
@@ -224,19 +224,21 @@
 
 | Zahlungsdienstegesetz 2018 |
 
-| I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 8 000 |
+| I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten gemäß § 7 Abs. 1 in Verbindung mit § 10 Abs. 3 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 | 8 000 |
 
-| I.F.2. | Erweiterung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 ZaDiG) | 1 750 |
+| I.F.2. | Erweiterung der Konzession zur Erbringung von Zahlungsdiensten gemäß § 7 Abs. 1 in Verbindung mit § 10 Abs. 3 ZaDiG 2018 | 1 750 |
 
-| I.F.3. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 11 Abs. 2 ZaDiG in Verbindung mit § 20a Abs. 2 BWG) | 500 |
+| I.F.3. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber gemäß § 14 Abs. 2 ZaDiG 2018 in Verbindung mit § 20a Abs. 2 BWG | 500 |
 
-| I.F.4. | Bewilligung für die Änderung der Rechtsform; Bewilligung für die Spaltung von Zahlungsinstituten; Bewilligung für die Verschmelzung oder Vereinigung von Zahlungsinstituten oder von Zahlungsinstituten mit sonstigen Unternehmen (§ 11 Abs. 2 ZaDiG in Verbindung mit § 21 Abs. 1a bis 3 BWG) | 900 |
+| I.F.4. | Bewilligung für die Änderung der Rechtsform; Bewilligung für die Spaltung von Zahlungsinstituten; Bewilligung für die Verschmelzung oder Vereinigung von Zahlungsinstituten oder von Zahlungsinstituten mit sonstigen Unternehmen gemäß § 14 Abs. 2 ZaDiG 2018 in Verbindung mit § 21 Abs. 1 bis 3 BWG | 900 |
 
-| I.F.5. | Bewilligung einer Änderung der Methode gemäß § 16 Abs. 1 ZaDiG zur Berechnung der Eigenmittel (§ 16 Abs. 3 ZaDiG) | 500 |
+| I.F.5. | Bearbeitung der Registrierung eines Kontoinformationsdienstes gemäß § 15 ZaDiG 2018 | 4 000 |
+
+| I.F.6. | Bewilligung einer Änderung der Methode gemäß § 17 Abs. 1 ZaDiG 2018 zur Berechnung der Eigenmittel gemäß § 17 Abs. 3 ZaDiG 2018 | 500 |
 
 | E-Geldgesetz 2010 | Euro |
 
-| I.G.1. | Erteilung der Konzession zur Ausgabe von E-Geld (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 9 000 |
+| I.G.1. | Erteilung der Konzession zur Ausgabe von E-Geld gemäß § 3 Abs. 1 in Verbindung mit § 4 Abs. 4 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 | 9 000 |
 
 | I.G.2. | Erweiterung der Konzession eines E-Geld-Institutes zur Erbringung von Zahlungsdiensten (§ 3 Abs. 1 in Verbindung mit § 4 Abs. 4 E-Geldgesetz 2010) | 1 750 |
 
@@ -266,7 +268,7 @@
 
 | Versicherungsaufsichtsgesetz 2016 | Euro |
 
-| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung (§ 6 Abs. 1, § 13 Abs. 1, § 35 und § 83 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) |
+| II.A.1. | Erteilung der Erstkonzession zum Betrieb der Vertragsversicherung gemäß § 6 Abs. 1, § 13 Abs. 1, § 35 und § 83 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 |
 
 | a) | an einen kleinen Versicherungsverein gemäß § 5 Z 4 VAG 2016 | 250 |
 
@@ -420,7 +422,7 @@
 
 | Börsegesetz 2018 und MiFIR (Markets in Financial Instruments Regulation) – Verordnung (EU) Nr. 600/2014 | Euro |
 
-| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 3 Abs. 2 des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017) | 10 000 |
+| III.A.1. | Erteilung einer Konzession zur Leitung und Verwaltung eines geregelten Marktes oder einer sonstigen Wertpapierbörse (§ 3 Abs. 2 des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018) | 10 000 |
 
 | III.A.2. | Bewilligung zum Betrieb eines Multilateralen Handelssystems oder eines Organisierten Handelssystems (§ 3 Abs. 3 BörseG 2018) | 2 000 |
 
@@ -452,7 +454,7 @@
 
 | Wertpapieraufsichtsgesetz 2018 | Euro |
 
-| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017), die die Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 nicht umfasst | 3 000 |
+| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018, die die Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 nicht umfasst | 3 000 |
 
 | III.B.2. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018, die die Berechtigungen zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 2 sowie § 3 Abs. 2 Z 4 und 5 WAG 2018 nicht umfasst | 2 000 |
 
@@ -476,7 +478,7 @@
 
 | Investmentfondsgesetz 2011 | Euro |
 
-| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 10 000 |
+| III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 | 10 000 |
 
 | III.C.2. | Erweiterung der Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft (§ 5 Abs. 2 Z 2 bis 4 InvFG 2011) | 1 500 |
 
@@ -518,6 +520,8 @@
 
 | III.C.21. | Ausstellung einer Bescheinigung nach § 95 Abs. 5 InvFG 2011 | 200 |
 
+| III.C.22. | Zulassung eines OGAW als Geldmarktfonds gemäß Art. 4 Abs. 2 erster oder zweiter Unterabs. der Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8, in der Fassung der Delegierten Verordnung (EU) 2018/990, ABl. Nr. L 177 vom 13.07.2018 S. 1, unbeschadet TP III.C.3., TP III.C.5. und TP III.C.7. | 300 |
+
 | Immobilien-Investmentfondsgesetz | Euro |
 
 | III.D.1. | Bewilligung der Zusammenlegung von Fondsvermögen von Immobilienfonds (§ 3 Abs. 2 des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 220 |
@@ -534,7 +538,7 @@
 
 | Alternative Investmentfonds Manager-Gesetz | Euro |
 
-| III.E.1. | Bearbeitung der Registrierung eines Alternative Investmentfonds Managers (AIFM) (§ 1 Abs. 5 Z 1 des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 2 500 |
+| III.E.1. | Bearbeitung der Registrierung eines Alternative Investmentfonds Managers (AIFM) gemäß § 1 Abs. 5 Z 1 des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 | 2 500 |
 
 | III.E.2. | Bearbeitung der Registrierung ab dem zweiten Alternativen Investmentfonds (AIF) für jeden AIF (§ 1 Abs. 5 Z 2 AIFMG) | 200 |
 
@@ -559,6 +563,26 @@
 | III.E.12. | Bewilligung des Vertriebes eines AIF in Immobilien, eines Managed-Futures-Fonds, eines Private-Equity-Dachfonds oder eines AIF in Unternehmensbeteiligungen an Privatkunden gemäß § 48 Abs. 5, 7, 8a oder 8c AIFMG | 300 |
 
 | III.E.14. | Bewilligung zur Unterschreitung der Eigenmittel gemäß Art. 14 Abs. 4 der delegierten Verordnung (EU) Nr. 231/2013 zur Ergänzung der Richtlinie 2011/61/EU im Hinblick auf Ausnahmen, die Bedingungen für die Ausübung der Tätigkeit, Verwahrstellen, Hebelfinanzierung, Transparenz und Beaufsichtigung, ABl. Nr. L 83 vom 22.03.2013, S. 1 | 300 |
+
+| III.E.15. | Bearbeitung der Registrierung eines Verwalters eines qualifizierten Risikokapitalfonds gemäß Art. 14 Abs. 1 in Verbindung mit Abs. 2 der Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2017/1991, ABl. Nr. L 293 vom 10.11.2017 S. 1 | 500 |
+
+| III.E.16. | Bearbeitung der Registrierung ab dem zweiten qualifizierten Risikokapitalfonds gemäß Art. 14 Abs. 1 in Verbindung mit Abs. 2 der Verordnung (EU) Nr. 345/2013 | 300 |
+
+| III.E.17. | Bearbeitung der Registrierung der (nachträglichen) Auflage eines qualifizierten Risikokapitalfonds gemäß Art. 14 Abs. 1 in Verbindung mit Abs. 2 der Verordnung (EU) Nr. 345/2013 | 300 |
+
+| III.E.18. | Bearbeitung der Registrierung eines qualifizierten Risikokapitalfonds gemäß Art. 14a Abs. 1 in Verbindung mit Abs. 5 der Verordnung (EU) Nr. 345/2013 auf Antrag eines AIFM, der im Einklang mit Art. 6 der Richtlinie 2011/61/EU über Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010, ABl. Nr. L 174 vom 01.07.2011 S. 1, zuletzt geändert durch die Verordnung (EU) 2017/2402, ABl. L 347 vom 28.12.2017 S. 35 zugelassen ist | 300 |
+
+| III.E.19. | Bearbeitung der Registrierung eines Verwalters eines qualifizierten Fonds für soziales Unternehmertum gemäß Art. 15 Abs. 1 in Verbindung mit Abs. 2 der Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04.2013 S. 18, in der Fassung der Verordnung (EU) 2017/1991, ABl. Nr. L 293 vom 10.11.2017 S. 1 | 500 |
+
+| III.E.20. | Bearbeitung der Registrierung ab dem zweiten qualifizierten Fonds für soziales Unternehmertum gemäß Art. 15 Abs. 1 in Verbindung mit Abs. 5 der Verordnung (EU) Nr. 346/2013 | 300 |
+
+| III.E.21. | Bearbeitung der Registrierung der (nachträglichen) Auflage eines qualifizierten Fonds für soziales Unternehmertum gemäß Art. 15 Abs. 1 in Verbindung mit Abs. 5 der Verordnung (EU) Nr. 346/2013 | 300 |
+
+| III.E.22. | Bearbeitung der Registrierung eines qualifizierten Fonds für soziales Unternehmertum gemäß Art. 15a Abs. 1 in Verbindung mit Abs. 5 der Verordnung (EU) Nr. 346/2013 auf Antrag eines im Einklang mit Art. 6 der Richtlinie 2011/61/EU zugelassenen AIFM | 300 |
+
+| III.E.23. | Genehmigung eines gemäß der Richtlinie 2011/61/EU konzessionierten (internen) AIFM zur Verwaltung eines europäischen langfristigen Investmentfonds (ELTIF), der Vertragsbedingungen oder Satzung des Fonds und der Wahl der Verwahrstelle gemeinsam mit der Zulassung des ELTIF (Art. 6 Abs. 1 Buchstabe b in Verbindung mit Art. 5 Abs. 1 oder 5 der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015 S. 98) | 960 |
+
+| III.E.24. | Zulassung eines AIF als Geldmarktfonds und Genehmigung eines AIFM, der bereits im Einklang mit der Richtlinie 2011/61/EU zugelassen wurde, auf Verwaltung dieses AIF-Geldmarktfonds, der Vertragsbedingungen dieses Fonds und der Wahl der Verwahrstelle gemäß Art. 5 Abs. 1 der Verordnung (EU) 2017/1131 | 960 |
 
 | Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz | Euro |
 
