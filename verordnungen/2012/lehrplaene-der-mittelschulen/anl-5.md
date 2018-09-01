@@ -56,13 +56,15 @@ Siehe Anlage 1.
 
 | Bildnerische Erziehung | 5,5-12 |
 
-| Technisches und textiles Werken *4) | 5,5-12 |
+| Technisches und textiles Werken | 5,5-12 |
 
 | Bewegung und Sport | 11-19 |
 
 | Ernährung und Haushalt | 1-4 |
 
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*9) |
 
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -78,7 +80,7 @@ Wie in Ziffer 2.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-  - a) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem sprachlichen, humanistischen und geisteswissenschaftlichen Schwerpunktbereich zuzuordnen ist:
+  - a) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem sprachlichen, humanistischen und geisteswissenschaftlichen Schwerpunktbereich zuzuordnen ist:
 
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 
@@ -108,7 +110,7 @@ Wie in Ziffer 2.
 
 | Bildnerische Erziehung | 1 | 1 | 1 | 1 | 4 |
 
-| Technisches und textiles Werken *4) | 2 | 2 | 1 | 1 | 6 |
+| Technisches und textiles Werken | 2 | 2 | 1 | 1 | 6 |
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 
@@ -116,9 +118,11 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
 
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+
 | Gesamtwochenstundenzahl | 29 | 30 | 30-31 | 30-32 | 120 |
 
-  - b) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
+  - b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
 
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 
@@ -150,7 +154,7 @@ Wie in Ziffer 2.
 
 | Bildnerische Erziehung | 2 | 1 | 1 | 1 | 5 |
 
-| Technisches und textiles Werken *4) | 1 | 1 | 1 | 2 | 5 |
+| Technisches und textiles Werken | 1 | 1 | 1 | 2 | 5 |
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 
@@ -158,9 +162,11 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
 
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+
 | Gesamtwochenstundenzahl | 28 | 29 | 30-31 | 32-33 | 120 |
 
-  - c) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
+  - c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
 
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 
@@ -190,7 +196,7 @@ Wie in Ziffer 2.
 
 | Bildnerische Erziehung | 1 | 1 | 1 | 1 | 4 |
 
-| Technisches und textiles Werken *4) | 2 | 1 | 1 | 2 | 6 |
+| Technisches und textiles Werken | 2 | 1 | 1 | 2 | 6 |
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 
@@ -198,9 +204,11 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
 
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+
 | Gesamtwochenstundenzahl | 28 | 28 | 31-32 | 32-33 | 120 |
 
-  - d) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
+  - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 
@@ -230,7 +238,7 @@ Wie in Ziffer 2.
 
 | Bildnerische Erziehung | 2 | 1 | 2 | 2 | 7 |
 
-| Technisches und textiles Werken *4) | 1 | 2 | 2 | 2 | 7 |
+| Technisches und textiles Werken | 1 | 2 | 2 | 2 | 7 |
 
 | Bewegung und Sport | 3 | 3 | 2 | 2 | 10 |
 
@@ -238,9 +246,11 @@ Wie in Ziffer 2.
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
 
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+
 | Gesamtwochenstundenzahl | 29 | 30 | 29-30 | 31-32 | 120 |
 
-  - e) Pflichtgegenstände und verbindliche Übung ohne Führung eines Schwerpunktes:
+  - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 
@@ -270,13 +280,15 @@ Wie in Ziffer 2.
 
 | Bildnerische Erziehung | 2 | 1 | 1 | 2 | 6 |
 
-| Technisches und textiles Werken *4) | 2 | 2 | 1 | 1 | 6 |
+| Technisches und textiles Werken | 2 | 2 | 1 | 1 | 6 |
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 
 | Gesamtwochenstundenzahl | 29 | 29 | 30-31 | 31-32 | 120 |
 
@@ -318,7 +330,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
 | Spielmusik (Instrumentalmusik) | 2-8 |
 
-| Technisches Werken bzw. Textiles Werken | 2-8 |
+| Technisches und textiles Werken | 2-8 |
 
 | Verkehrserziehung | 2-8 |
 
@@ -364,13 +376,17 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 
 - *7) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
 - *8) Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch
+
+- *9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+
+- *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 
 - i) Bemerkungen zu den Stundentafeln:
 
