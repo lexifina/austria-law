@@ -64,13 +64,15 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186564/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40201276/image001.png | – | – | 3-6 | IV |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
 | Verbindliche Übungen |
 
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -97,6 +99,8 @@ ________________________
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -130,13 +134,15 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40186564/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40201276/image001.png | 2 | 2 | – | – | 4 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
 | Verbindliche Übung |
 
 | Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
+
+| Digitale Grundbildung | - | x | x | - | x6) | III4) |
 
 | Gesamtwochenstundenzahl | 31 | 32 | 31 | 32 | 126 |
 
@@ -220,6 +226,8 @@ ___________________________
 
 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
+6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 ## Oberstufe
 
 ## a) PFLICHTGEGENSTÄNDE
@@ -256,7 +264,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40201276/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40201276/image002.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -264,7 +272,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40186564/image003.png |
+| /Dokumente/Bundesnormen/NOR40201276/image003.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -304,7 +312,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40201276/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40201276/image002.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -312,7 +320,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40186564/image003.png |
+| /Dokumente/Bundesnormen/NOR40201276/image003.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
