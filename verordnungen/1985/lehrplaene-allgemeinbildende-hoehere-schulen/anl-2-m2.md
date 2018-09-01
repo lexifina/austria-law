@@ -24,9 +24,9 @@ Darüber hinaus ist darauf Bedacht zu nehmen, dass es sich bei den Schülerinnen
 
 Wie Anlage A.
 
-## VIERTEL TEIL
+### VIERTER TEIL
 
-## STUNDENTAFEL
+## STUNDENTAFELN
 
 ### a) PFLICHTGEGENSTÄNDE
 
@@ -77,6 +77,26 @@ Wie Anlage A/m3 für das Realgymnasium unter besonderer Berücksichtigung der mu
 ### d) FÖRDERUNTERRICHT
 
 Wie Anlage B für das Oberstufenrealgymnasium.
+
+### e) Deutschförderklassen
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+__________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel des Oberstufenrealgymnasiums für Studierende der Musik; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Oberstufenrealgymnasiums für Studierende der Musik.
 
 ## FÜNFTER TEIL
 
@@ -693,3 +713,11 @@ Schreiben
 - – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
 
 - – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
+
+### UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Anlage A/m3 für das Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik, mit folgender Abweichung:
+
+### Weitere Pflichtgegenstände, Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

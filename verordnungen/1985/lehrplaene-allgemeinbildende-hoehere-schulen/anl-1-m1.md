@@ -54,15 +54,17 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40186536/image001.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image002.png | /Dokumente/Bundesnormen/NOR40186536/image003.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40207248/image001.png | /Dokumente/Bundesnormen/NOR40207248/image002.png | /Dokumente/Bundesnormen/NOR40207248/image002.png | /Dokumente/Bundesnormen/NOR40207248/image002.png | /Dokumente/Bundesnormen/NOR40207248/image003.png | (IVa) (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186536/image004.png | 7-12 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40207248/image004.png | 7-12 | IV |
 
 | Bewegung und Sport | 12-16 | (IVa) |
 
 | Verbindliche Übungen |
 
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-45) | III6) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 
 | sonstige. | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -83,6 +85,8 @@ _________________________
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 ### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
@@ -114,15 +118,17 @@ Wie Anlage A.
 
 | Physik | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40186536/image005.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image006.png | /Dokumente/Bundesnormen/NOR40186536/image007.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40207248/image005.png | /Dokumente/Bundesnormen/NOR40207248/image006.png | /Dokumente/Bundesnormen/NOR40207248/image006.png | /Dokumente/Bundesnormen/NOR40207248/image006.png | /Dokumente/Bundesnormen/NOR40207248/image007.png | (IVa) (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186536/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40207248/image004.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 | (IVa) |
 
 | Verbindliche Übung |
 
 | Berufsorientierung | x 4) | x 4) | III 5) |
+
+| Digitale Grundbildung | - | x | x | - | x6) | III5) |
 
 | Gesamtwochenstundenzahl | 31 | 31 | 34 | 36 | 132 |
 
@@ -138,6 +144,8 @@ _________________
 
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
+6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 ### Freigegenstände :
 
 Wie Anlage A für das Gymnasium, jedoch ohne die Freigegenstände Technisches Werken und Textiles Werken.
@@ -145,6 +153,30 @@ Wie Anlage A für das Gymnasium, jedoch ohne die Freigegenstände Technisches We
 ### Unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A für das Gymnasium.
+
+3. Deutschförderklassen (Unterstufe)
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1……………………………………... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+______________________
+
+1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafel der Unterstufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Unterstufe.
 
 ## Oberstufe
 
@@ -188,7 +220,7 @@ Wie Anlage A für das Gymnasium.
 
 | Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
 
-| /Dokumente/Bundesnormen/NOR40186536/image008.png |
+| /Dokumente/Bundesnormen/NOR40207248/image008.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -221,6 +253,30 @@ Wie Anlage A.
 ### d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
+
+e) DEUTSCHFÖRDERKLASSEN (OBERSTUFE)
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+________________________
+
+1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel der Oberstufe; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Oberstufe.
 
 ## FÜNFTER TEIL
 
@@ -2059,3 +2115,33 @@ Wie Anlage A.
 ### D. UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A ohne Darstellendes Spiel.
+
+### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+### 1. Unterstufe
+
+### Deutsch in der Deutschförderklasse
+
+Wie Anlage A Sechster Teil Abschnitt F Ziffer 1
+
+### Weitere Pflichtgegenstände und verbindliche Übungen
+
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin des Schülers.
+
+### Freigegenstände und unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### 2. Oberstufe
+
+### Deutsch in der Deutschförderklasse
+
+Wie Anlage A Sechster Teil Abschnitt F Ziffer 1
+
+### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in den Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

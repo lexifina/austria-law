@@ -340,7 +340,7 @@ Der Lehrplan eröffnet besonders gekennzeichnete Freiräume, für deren Nutzung 
 
 Im Sinne der Verbesserung der fremdsprachlichen Kompetenz kann „Content and Language Integrated Learning – CLIL“ eingesetzt werden. Unter „Content and Language Integrated Learning“ versteht man die Verwendung einer Fremdsprache zur integrativen Vermittlung von Lerninhalten und Sprachkompetenz außerhalb des Fremdsprachenunterrichts. Dabei muss sichergestellt sein, dass die Fachsprache des jeweiligen Unterrichtsgegenstandes auch in der Unterrichtssprache korrekt erworben wird. Ausgenommen von dieser Regelung sind Unterrichtssprache und Fremdsprachen. Wird „Content and Language Integrated Learning – CLIL“ eingesetzt, so sind Sprache und Ausmaß der Wochenstunden festzulegen.
 
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten. In einstündigen Fächern sind Blockungen (z. B. vierzehntägig) möglich und sinnvoll.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten. In einstündigen Fächern sind Blockungen (z. B. vierzehntägig) möglich und sinnvoll. Das gilt nicht für die verbindliche Übung Digitale Grundbildung. Bei einer schulautonomen Erhöhung auf 3 oder auf 4 Wochenstunden ist nach den im Lehrplan enthaltenen schulautonomen Vertiefungslehrstoffen zu unterrichten.
 
 Soweit schulautonom Unterrichtsgegenstände eingeführt werden, die in diesem Lehrplan nicht enthalten sind, müssen in der Unterstufe die schulautonomen Lehrplanbestimmungen neben Lehrstoffumschreibungen auch Bildungs- und Lehraufgaben und Didaktische Grundsätze enthalten. In der Oberstufe müssen die schulautonomen Lehrplanbestimmungen neben Lehrstoffumschreibungen und Bildungs- und Lehraufgabe auch Didaktische Grundsätze enthalten.
 
@@ -674,13 +674,15 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40197914/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40207245/image001.png | – | – | 3-6 | IV |
 
 | Textiles Werken 4) |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
 | Verbindliche Übungen Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -711,6 +713,8 @@ __________________________
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -744,13 +748,15 @@ __________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | – | – | 4 | IV |
 
 | Textiles Werken 2) |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
+
+| Digitale Grundbildung | - | x | x | - | x6) | III4) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
 
@@ -840,6 +846,8 @@ __________________________
 
 - 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
+- 6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 ### Unterstufe des Realgymnasiums
 
 ### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
@@ -884,6 +892,8 @@ __________________________
 
 | Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 7) | III 8) |
 
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-49) | III8) |
+
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
 | Gesamtwochenstundenzahl | 26-30 | 29-32 | 28-32 | 30-34 | 120 |
@@ -918,9 +928,11 @@ ________________________
 
 8) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
+9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-### Pflichtgegenstände und verbindliche Übung:
+### Pflichtgegenstände und verbindliche Übungen:
 
 | Pflichtgegenstände | Klassen und Wochenstunden1) | Summe Unterstufe | Lehrverpflich-tungsgruppe |
 
@@ -950,11 +962,13 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
+
+| Digitale Grundbildung | - | x | x | - | x6) | III4) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 30 | 32 | 120 |
 
@@ -1040,6 +1054,8 @@ _________________________
 
 - 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 
+- 6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 ### Unterstufe des Wirtschaftskundlichen Realgymnasiums
 
 ### 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
@@ -1072,7 +1088,7 @@ _________________________
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 7-14 | IV |
 
 | Textiles Werken 4) |
 
@@ -1081,6 +1097,8 @@ _________________________
 | Verbindliche Übungen |
 
 | Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-49) | III6) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -1112,9 +1130,11 @@ _____________________
 
 - 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
+- 7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+
 ### 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
-### Pflichtgegenstände und verbindliche Übung:
+### Pflichtgegenstände und verbindliche Übungen:
 
 | Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Unterstufe | Lehrverpflich-tungsgruppe |
 
@@ -1142,11 +1162,13 @@ _____________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
+
+| Digitale Grundbildung | - | x | x | - | x6) | III4) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
 
@@ -1235,6 +1257,82 @@ __________________________
 - 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
 - 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuellen Anlässen reagierende, kursmäßige, allenfalls geblockte Führung möglich.
+
+- 6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
+### Deutschförderklassen (Unterstufe)
+
+### 1. Unterstufe des Gymnasiums
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1…………………………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenanzahl………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Stundentafel der Unterstufe des Gymnasiums
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Gymnasiums; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenanzahl.
+
+3 Die Gesamtwochenstundenanzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Gymnasiums.
+
+### 2. Unterstufe des Realgymnasiums
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1………………………………....... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenanzahl………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Stundentafel der Unterstufe des Realgymnasiums
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Realgymnasiums; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenanzahl.
+
+3 Die Gesamtwochenstundenanzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Realgymnasiums.
+
+### 3. Unterstufe des Wirtschaftskundlichen Realgymnasiums
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1………………………………....... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenanzahl………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Stundentafel der Unterstufe des Wirtschaftskundlichen Realgymnasiums
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Wirtschaftskundlichen Realgymnasiums; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenanzahl.
+
+3 Die Gesamtwochenstundenanzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Wirtschaftskundlichen Realgymnasiums.
 
 ## 2. OBERSTUFE
 
@@ -1338,7 +1436,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40197914/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1346,7 +1444,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40197914/image002.png |
+| /Dokumente/Bundesnormen/NOR40207245/image002.png |
 
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 
@@ -1462,7 +1560,7 @@ ___________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40197914/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1470,7 +1568,7 @@ ___________________
 
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
 
-| /Dokumente/Bundesnormen/NOR40197914/image003.png |
+| /Dokumente/Bundesnormen/NOR40207245/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 
@@ -1584,7 +1682,7 @@ _________________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40197914/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40197914/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1592,7 +1690,7 @@ _________________________
 
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
 
-| /Dokumente/Bundesnormen/NOR40197914/image003.png |
+| /Dokumente/Bundesnormen/NOR40207245/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 
@@ -1700,11 +1798,85 @@ Wie lit. b (Freigegenstände) mit folgender Ergänzung:
 
 Der Z 2 (Soweit keine schulautonomen Lehrplanbestimmungen bestehen) ist folgende Zeile anzufügen:
 
-| „Deutsch als Zweitsprache | 2 | 2 | 2 | - | II“ |
+| Deutsch als Zweitsprache | 2 | 2 | 2 | - | II |
 
 ### d) FÖRDERUNTERRICHT
 
 Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt “Förderunterricht” im Zweiten Teil.
+
+### e) Deutschförderklassen (Oberstufe)
+
+### 1. Oberstufe des Gymnasiums
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Abschnitt b) und c)
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Gymnasiums; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Gymnasiums.
+
+### 2. Oberstufe des Realgymnasiums
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl………………….. | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Abschnitt b) und c)
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Realgymnasiums; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Oberstufe des Realgymnasiums.
+
+### 3. Oberstufe des Wirtschaftskundlichen Realgymnasiums
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Abschnitt b) und c)
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel gemäß der Oberstufe des Wirtschaftskundlichen Realgymnasiums; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Wirtschaftskundlichen Realgymnasiums.
 
 ## FÜNFTER TEIL
 
@@ -1740,277 +1912,19 @@ Siehe die Bekanntmachung BGBl. II Nr. 279/2016.
 
 ### bb) WAHLPFLICHTGEGENSTAND EVANGELISCHER RELIGIONSUNTERRICHT
 
-Die schulstufenübergreifende Führung des Wahlpflichtfaches Religion ist zulässig.
+### Bildungs- und Lehraufgabe:
 
-Das Wahlpflichtfach evangelische Religion übernimmt die Bildungs- und Lernziele des Pflichtfaches evangelischer Religionsunterricht und dient dem Schüler zur Vertiefung, zu einem erweiterten Einblick in das Denken der evangelischen Theologie, zur Einführung in wissenschaftliches Arbeiten und bietet die Möglichkeit, erlerntes Wissen zu erproben.
+Der Wahlpflichtgegenstand Evangelische Religion erfüllt die Bildungs- und Lehraufgaben des Pflichtgegenstandes Evangelische Religion an der Oberstufe der allgemeinbildenden höheren Schulen. Die semestrierten inhaltsbezogenen Kompetenzen des Pflichtgegenstands werden im Wahlpflichtgegenstand vertieft und erweitert.
 
-Aus den folgenden Themenbereichen können die Schüler gemeinsam mit dem Lehrer Schwerpunkte für jeweils ein Unterrichtsjahr auswählen, wobei Bedacht darauf zu nehmen ist, daß bei einem zweijährigen Lehrgang im Wahlpflichtfach evangelische Religion eine weiterführende Themenauswahl getroffen werden soll. Die in der Schule üblichen Arbeits- und Lernformen sollen nach Möglichkeit zur Gänze ausgeschöpft werden.
+### Didaktische Grundsätze:
 
-Die unter den Buchstaben angeführten Themen können sowohl als Teilaspekte des Gesamtthemas wie auch als Einzelthemen bearbeitet werden.
+Es gelten die didaktischen Grundsätze des Pflichtgegenstandes.
 
-### Themenbereich 1: Der Begriff Religion
+### Inhaltsbezogene Kompetenzen:
 
-- 1. Religion als Teil der Anthropologie
+Grundlage ist der Lehrplan des Pflichtgegenstandes Evangelische Religion.
 
-  - a) Der Mensch als religiöses Wesen
-
-  - b) Der Mensch als Mitglied in Religionsgemeinschaften
-
-- 2. Religion als Teil der Gesellschaftstheorie
-
-  - a) Die Verbindung von Thron und Altar
-
-  - b) Religion als Bestandteil der Gesellschaftskritik (Theologie der Befreiung, Ansprüche von Minderheiten, Religion als Anspruch einer „perfekten” Gesellschaft)
-
-- 3. Die Religionskritik des 19. Jahrhunderts und ihre Folgen
-
-- 4. Religionsgemeinschaften und ihre Strukturen
-
-- 5. Religiöse Formen der Jugendkultur
-
-  - a) Ersatzreligionen und ihre Heilszusagen
-
-- 6. Religiöse Sondergemeinschaften und ihr Anspruch auf die ganzheitliche Struktur des Menschen
-
-- 7. Christentum und Religion: Die Debatte um das religionslose Christentum
-
-- 8. Die christlichen Konfessionen und christliche Kirchen
-
-- 9. Die Ökumene unter den christlichen Kirchen, ihr Stand und die zukünftigen Entwicklungen
-
-- 10. Die Ökumene unter den Abrahams-Religionen
-
-- 11. Die Weltreligionen im Überblick
-
-- 12. Feste und Feiern von Religionen
-
-### Themenbereich 2: Grundbegriffe der evangelischen Theologie
-
-- 1. Die Rechtfertigungslehre
-
-  - a) Die Gerechtmachung des Gottlosen
-
-  - b) Die Freiheit eines Christen im anthropologischen und gesellschaftlichen Bereich
-
-  - c) Widerstandsrecht und Widerstandspflicht
-
-  - d) Normen, Werte und Moral als Begriffe der evangelischen Systematik
-
-  - e) Die verschiedenen Erklärungen der Menschenrechte
-
-- 2. Der freie Wille
-
-  - a) Die theologische Definition des Begriffes des freien Willens
-
-  - b) Die philosophische Definition des Begriffes freier Wille
-
-  - c) Freier Wille und Demokratie
-
-- 3. Christ und Staatsbürger
-
-  - a) Die Bedeutung der Parteien
-
-  - b) Die Verantwortung des Christen für seine Lebenswelt
-
-- 4. Eschatologie
-
-  - a) Leiden, Sterben und Tod als religiöse Fragen
-
-  - b) Leiden, Sterben und Tod als gesellschaftliche Fragen
-
-  - c) Die Lehre von den letzten Dingen
-
-  - d) Weiterleben, Reinkarnation und Auferstehung
-
-- 5. Kursorische Lektüre von wichtigen Stellen des Alten und Neuen Testamentes unter dem Stichwort:
-
-  - a) Prophetie
-
-  - b) Nachfolge
-
-  - c) Verantwortung des Christen für Schöpfung und Umwelt
-
-- 6. Lektüre eines alt- oder neutestamentlichen Buches
-
-- 7. Die Bibel und die Literatur
-
-  - a) Religiöse Literatur
-
-  - b) Literatur in Bezug auf die Bibel
-
-  - c) Christliche Trivialliteratur
-
-- 8. Die Bibel und die Kunst
-
-  - a) Die religiöse Kunst
-
-  - b) Kunst als Ausdruck des religiösen Empfindens
-
-  - c) Bibel und Kunst im Dialog
-
-- 9. Das Problem der theologischen Sprache
-
-  - a) Die Begriffe der biblischen Sprache
-
-  - b) Theologische Sprache und Alltagssprache
-
-  - c) Die Bedeutung der Sprache in den Medien
-
-  - d) Die religiöse Bildsprache bzw. die Präsentation der Kirche in den Medien
-
-### Themenbereich 3: Religiöse Erziehung
-
-- 1. Der Begriff der Identität des Menschen
-
-  - a) Die religiöse Identität eines Menschen
-
-  - b) Identität als Ergebnis eigener Leistung?
-
-  - c) Identität als Geschenk
-
-- 2. Religiöse Kindererziehung
-
-  - a) Analyse von religiöser Jugendliteratur
-
-  - b) Feste, Sitten und Bräuche als funktionale christliche Erziehungsmittel
-
-  - c) Ansprüche an die christliche Erziehung: Glaube – Befreiung oder Disziplinierung?
-
-- 3. Christliche Erziehung als Dialog zwischen den Generationen
-
-  - a) Was gibt eine Generation der nächsten als christliche Lebensformen mit?
-
-  - b) Schlagworte christlicher Erziehung in verschiedenen kirchengeschichtlichen Epochen
-
-- 4. Der Dialog zwischen christlicher Erziehung und gesellschaftlicher Erziehung
-
-  - a) Christliche Erziehung in Elternhaus und Kirche
-
-  - b) Christliche Erziehung in einer säkularen Schule
-
-  - c) Arbeit als geheimer Erzieher und das christliche Menschenbild
-
-### Themenbereich 4: Theologie und Philosophie
-
-- 1. Das theologische Denken und seine Strukturen
-
-  - a) Gott, Götter, Götzen
-
-  - b) Jesus der Christus: König, Priester und Prophet: Erlöser
-
-  - c) Die Lehre vom Heiligen Geist: Gemeinschaft, Gemeinde
-
-  - d) Zuspruch und Hoffnung für den Menschen
-
-- 2. Das jüdische Denken an Beispielen des Alten Testamentes
-
-- 3. Das griechische Denken in Verbindung mit den Briefen des Apostels Paulus
-
-  - a) Scholastik, Reformation und Aufklärung
-
-  - b) Gegenwärtige Gesellschaftstheologien
-
-- 4. Die Methoden der biblischen Auslegung in ihrer Geschichte
-
-  - a) Das 19. Jahrhundert
-
-  - b) Das 20. Jahrhundert
-
-- 5. Der Dialog zwischen Theologie und Philosophie
-
-  - a) Die Theologie der Hoffung und das Prinzip Hoffnung
-
-  - b) Gesellschaftliche Protestbewegungen und die Theologie der Befreiung
-
-### Themenbereich 5: Religionen im Vergleich
-
-- 1. Der Stand der Bibelwissenschaften und der biblischen Archäologie
-
-- 2. Antike Kulturen und antike Religionen
-
-  - a) Der Zusammenhang von Land, Kultur und Religion
-
-  - b) Der Export von religiösen Vorstellungen in andere Länder
-
-  - c) Kampf der Götter als Kampf der Länder
-
-  - d) Der Unterschied zwischen Stadt- und Landreligion
-
-  - e) Götter und Göttinnen
-
-- 3. Die Entwicklung der Bibelwissenschaften und ihr gegenwärtiger Stand
-
-  - a) Textüberlieferung
-
-  - b) Textkritik
-
-  - c) Formen der Auslegung
-
-- 4. Biblische Schriften und ihre konkreten kulturellen und gesellschaftlichen Hintergründe
-
-- 5. Die Entwicklungen der christlichen Lehre
-
-  - a) Die ökumenischen Konzilien
-
-  - b) Die orthodoxe Lehrentwicklung
-
-  - c) Die katholische Lehrentwicklung
-
-- 6. Die Bekenntnisschriften der Evangelischen Kirche und ihre historische Entstehungszeit
-
-  - a) Die reformatorische und nachreformatorische Zeit
-
-  - b) Der Pietismus
-
-  - c) Das industrielle Zeitalter
-
-### Themenbereich 6: Christ und Welt
-
-- 1. Der Zusammenhang von Kirche und Gesellschaft
-
-  - a) Kirche als Teil der Gesellschaft
-
-  - b) Kirche als Kritik an Gesellschaft
-
-- 2. Die Wissenschaft als Gesprächspartner für Christentum und Kirche
-
-  - a) Der instrumentelle Charakter der Wissenschaft
-
-  - b) Der lebenserweiternde Aspekt der Wissenschaft
-
-  - c) Wissenschaft als verantwortete Utopie einer zukünftigen Welt
-
-  - d) Die Zusammenhänge von wissenschaftlicher und theologischer Erkenntnis
-
-- 3. Die konziliaren Bewegungen der Kirche
-
-  - a) Die Mystiker des Mittelalters
-
-  - b) Die Missionsbewegungen der Kirche und deren heutige Gestalt
-
-  - c) Der konziliare Prozeß für Friede, Gerechtigkeit und Bewahrung der Schöpfung
-
-  - d) Die Struktur der Kirche als „Gemeinde von unten”
-
-- 4. Die Welt als Schöpfung Gottes
-
-  - a) Schöpfung, Umwelt und Ökologie
-
-  - b) Der Mensch als Teil der Natur
-
-  - c) Das Problem der Arbeit als Erhaltung oder Vernichtung der Schöpfung
-
-  - d) Das Problem der Universalität als Aufgabe der Nachfolge Christi
-
-### Themenbereich 7: Christentum im Nachbarschaftsbereich
-
-- 1. Die Besonderheiten der lokalen Kirchengeschichte
-
-- 2. Die Besonderheiten von Pfarrgemeinden, ihrer Ämter und ihrer Strukturen
-
-- 3. Die Lebensformen der christlichen Gemeinden, ihre Gottesdienste und die Möglichkeiten einer Mitgestaltung für Schülergottesdienste
-
-- 4. Besondere diakonische Aufgabenbereiche
+Der Wahlpflichtgegenstand dient den Schülerinnen und Schülern zur Vertiefung, zu einem erweiterten Einblick in Denk-, Wirk- und Arbeitsweisen evangelischer Theologie und bietet die Möglichkeit, erlerntes Wissen anzuwenden. Dabei sollen die besonderen Interessen der Schülerinnen und Schüler berücksichtigt werden.
 
 ### cc) FREIGEGENSTAND MIT ENTSPRECHENDEN ANFORDERUNGEN FÜR BESONDERS BEGABTE UND INTERESSIERTE SFCHÜLER EVANGELISCHE RELIGION
 
@@ -7566,6 +7480,8 @@ Interpretationskompetenzen
 
 - – den Basiswortschatz ausbauen und festigen und den Umgang mit dem Wörterbuch erlernen
 
+- – vertiefte Einsichten in die antike Kultur und ihr Fortwirken gewinnen
+
 ### 4. Semester – Kompetenzmodul 4
 
 - – Kenntnisse der attischen Morphologie (Verba auf –μi) und Syntax (komplexe Satzstrukturen) erwerben und erweitern und den Wortschatz erweitern
@@ -8480,17 +8396,17 @@ Funktionen
 
 - – Quadratische Funktionen der Form
 
-/Dokumente/Bundesnormen/NOR40197914/image004.png
+/Dokumente/Bundesnormen/NOR40207245/image004.png
 
   beschreiben und untersuchen können
 
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
 
-/Dokumente/Bundesnormen/NOR40197914/image005.png
+/Dokumente/Bundesnormen/NOR40207245/image005.png
 
   , f(x) =
 
-/Dokumente/Bundesnormen/NOR40197914/image006.png
+/Dokumente/Bundesnormen/NOR40207245/image006.png
 
   , abschnittweise definierte Funktionen
 
@@ -8502,29 +8418,29 @@ Trigonometrie
 
 - – sin(
 
-/Dokumente/Bundesnormen/NOR40197914/image007.png
+/Dokumente/Bundesnormen/NOR40207245/image007.png
 
   ), cos(
 
-/Dokumente/Bundesnormen/NOR40197914/image007.png
+/Dokumente/Bundesnormen/NOR40207245/image007.png
 
   ) und tan(
 
-/Dokumente/Bundesnormen/NOR40197914/image007.png
+/Dokumente/Bundesnormen/NOR40207245/image007.png
 
   ) definieren und am Einheitskreis darstellen können
 
 - – Gleichungen der Form sin(
 
-/Dokumente/Bundesnormen/NOR40197914/image007.png
+/Dokumente/Bundesnormen/NOR40207245/image007.png
 
   ) = c und cos(
 
-/Dokumente/Bundesnormen/NOR40197914/image007.png
+/Dokumente/Bundesnormen/NOR40207245/image007.png
 
   ) = c nach
 
-/Dokumente/Bundesnormen/NOR40197914/image007.png
+/Dokumente/Bundesnormen/NOR40207245/image007.png
 
   lösen können
 
@@ -8534,7 +8450,7 @@ Trigonometrie
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40197914/image008.png
+/Dokumente/Bundesnormen/NOR40207245/image008.png
 
 ²
 
@@ -8546,11 +8462,11 @@ Vektoren und analytische Geometrie in
 
 - – Geraden durch Parameterdarstellungen in
 
-/Dokumente/Bundesnormen/NOR40197914/image009.png
+/Dokumente/Bundesnormen/NOR40207245/image009.png
 
   ² und durch Gleichungen (Normalvektordarstellungen) in
 
-/Dokumente/Bundesnormen/NOR40197914/image009.png
+/Dokumente/Bundesnormen/NOR40207245/image009.png
 
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 
@@ -8580,45 +8496,45 @@ Reelle Funktionen
 
     - – Potenzfunktionen:
 
-/Dokumente/Bundesnormen/NOR40197914/image010.png
+/Dokumente/Bundesnormen/NOR40207245/image010.png
 
     - – Polynomfunktionen:
 
-/Dokumente/Bundesnormen/NOR40197914/image011.png
+/Dokumente/Bundesnormen/NOR40207245/image011.png
 
-/Dokumente/Bundesnormen/NOR40197914/image012.png
+/Dokumente/Bundesnormen/NOR40207245/image012.png
 
     - – Exponentialfunktionen:
 
-/Dokumente/Bundesnormen/NOR40197914/image013.png
+/Dokumente/Bundesnormen/NOR40207245/image013.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40197914/image014.png
+/Dokumente/Bundesnormen/NOR40207245/image014.png
 
     - – Logarithmusfunktionen:
 
-/Dokumente/Bundesnormen/NOR40197914/image015.png
+/Dokumente/Bundesnormen/NOR40207245/image015.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40197914/image016.png
+/Dokumente/Bundesnormen/NOR40207245/image016.png
 
     - – Winkelfunktionen:
 
-/Dokumente/Bundesnormen/NOR40197914/image017.png
+/Dokumente/Bundesnormen/NOR40207245/image017.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40197914/image018.png
+/Dokumente/Bundesnormen/NOR40207245/image018.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40197914/image019.png
+/Dokumente/Bundesnormen/NOR40207245/image019.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40197914/image020.png
+/Dokumente/Bundesnormen/NOR40207245/image020.png
 
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 
@@ -8632,7 +8548,7 @@ Reelle Funktionen
 
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
 
-/Dokumente/Bundesnormen/NOR40197914/image021.png
+/Dokumente/Bundesnormen/NOR40207245/image021.png
 
   , wobei A und B beliebige Mengen sind)
 
@@ -8640,11 +8556,11 @@ Folgen
 
 - – Zahlenfolgen als auf
 
-/Dokumente/Bundesnormen/NOR40197914/image022.png
+/Dokumente/Bundesnormen/NOR40207245/image022.png
 
   bzw.
 
-/Dokumente/Bundesnormen/NOR40197914/image022.png
+/Dokumente/Bundesnormen/NOR40207245/image022.png
 
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 
@@ -8668,11 +8584,11 @@ Reihen
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40197914/image008.png
+/Dokumente/Bundesnormen/NOR40207245/image008.png
 
 ³; Vektoren in
 
-/Dokumente/Bundesnormen/NOR40197914/image008.png
+/Dokumente/Bundesnormen/NOR40207245/image008.png
 
 n
 
@@ -8684,7 +8600,7 @@ n
 
 - – Vektoren in
 
-/Dokumente/Bundesnormen/NOR40197914/image009.png
+/Dokumente/Bundesnormen/NOR40207245/image009.png
 
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 
@@ -8800,7 +8716,7 @@ Grundlagen der Integralrechnung
 
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
 
-/Dokumente/Bundesnormen/NOR40197914/image023.png
+/Dokumente/Bundesnormen/NOR40207245/image023.png
 
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 
@@ -13052,6 +12968,542 @@ Förderung des Integrationsgedankens.
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 
+## DIGITALE GRUNDBILDUNG
+
+### Bildungs- und Lehraufgabe:
+
+Digitale Grundbildung umfasst digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen. Diese sind – vor dem Hintergrund der zunehmenden Bedeutung von Medien und der über Medien vermittelten Wirklichkeit für die Gesellschaft – grundlegend für die Bildung junger Menschen.
+
+Digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen bedingen bzw. ergänzen einander. Sie haben das Ziel eines informierten, souveränen und verantwortlichen Umgangs mit Medien und Technik durch mündige Bürgerinnen und Bürger in der Demokratie und einer zunehmend von Digitalisierung beeinflussten Gesellschaft. Im Mittelpunkt steht dabei die reflektierte Verwendung von Medien und Technik.
+
+Digitale Kompetenz: Die Vermittlung digitaler Kompetenzen befähigt Schülerinnen und Schüler, auf Basis eines breiten Überblicks über aktuelle digitale Werkzeuge (Hard- und Software) für bestimmte Einsatzszenarien im schulischen, beruflichen sowie privaten Kontext jeweils passende Werkzeuge und Methoden auszuwählen, diese zu reflektieren und anzuwenden.
+
+Der Erwerb von Handlungskompetenzen im Bereich digitaler Technologien erfolgt stets reflektiert und hat dabei auch Voraussetzungen und Folgen, Vor- und Nachteile bzw. gesellschaftliche Auswirkungen des Technikeinsatzes im Blickfeld.
+
+Medienkompetenz ist eine Schlüsselkompetenz. Sie umfasst die Aspekte der Produktion, der Repräsentation, der Mediensprache und der Mediennutzung. Die Vermittlung von Medienkompetenz umfasst die Fähigkeit, Medien zu nutzen, die verschiedenen Aspekte der Medien und Medieninhalte zu verstehen und kritisch zu bewerten sowie selbst in vielfältigen Kontexten zu kommunizieren. Kritisches und kreatives Denken sind zentrale Aspekte der Medienbildung.
+
+Politische Kompetenzen fördern die Demokratie und die aktive Teilhabe der Bürgerinnen und Bürger. Freie digitale Informations- und Kommunikationsnetze bieten dazu weitreichende kommunikative, soziale und kreative Möglichkeiten, bergen aber auch Risiken und Gefahren für den Einzelnen. Analytische Fähigkeiten ermöglichen ein besseres Verständnis von Demokratie und Meinungsfreiheit sowie die aktive Teilhabe an netzwerkbasierter, medial vermittelter Kommunikation.
+
+### Beitrag zu den Aufgabenbereichen der Schule:
+
+Schülerinnen und Schüler wachsen mit digitalen Medien auf und nutzen diese meist unbefangen und vielseitig. Zudem sind zeitgemäße Bildungs- und Arbeitsprozesse ohne die Nutzung digitaler Technologien kaum denkbar, ebenso wenig wie die Teilhabe an unserer Gesellschaft.
+
+Wissen über gesellschaftliche Zusammenhänge strukturiert sich aus der Einsicht, dass gesellschaftliche Entwicklungen unter anderem von der Kommunikation der Menschen untereinander abhängig sind. Dazu bedienen sich diese bestimmter Zeichensysteme und Medien. Zudem ist unser Wissen über die politische Gegenwart auch von den Interpretationen von Menschen (Politiker/innen, Medienmacher/innen etc.) abhängig.
+
+Im Rahmen der Digitalen Grundbildung werden Schülerinnen und Schülern alle notwendigen Kompetenzen vermittelt, um Technologien bewusst, produktiv und reflektiert für die eigene Weiterentwicklung einzusetzen oder in entsprechenden zukunftsträchtigen Berufsfeldern Fuß zu fassen. Dabei ist ethisches Denken und Handeln im politischen, sozialen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld im Dienste der Förderung von Chancen- und Geschlechtergerechtigkeit anzustreben.
+
+### Beiträge zu den Bildungsbereichen:
+
+Sprache und Kommunikation: Digitale Grundbildung ermöglicht Schülerinnen und Schülern, sich selbstwirksam zu erleben, indem sie digitale Technologien kreativ und vielfältig nutzen, um sich auszudrücken. Darüber hinaus werden Schülerinnen und Schüler befähigt, zielgerichtet und selbstständig Informationen zu suchen, zu finden und diese zu vergleichen und zu bewerten. Sie erlernen den Umgang mit widersprüchlichen Wahrheitsansprüchen in digitalen Medien und beteiligen sich an der demokratischen Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
+
+Mensch und Gesellschaft: Digitale Grundbildung regt Schülerinnen und Schüler dazu an, gesellschaftliche Folgen und ethische Fragen in Bezug auf technische Innovationen zu reflektieren und zu beurteilen. Sie erkennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen für die Nutzung von digitalen Medien und lernen, problematische Inhalte kritisch zu reflektieren. Schülerinnen und Schüler entwickeln ein verantwortungsvolles Verbraucher/innenverhalten durch bewusste Nutzung von Technologien und Medien.
+
+Natur und Technik: Schülerinnen und Schüler erkennen die Wechselwirkung zwischen Natur, Technik und Gesellschaft und erwerben moralische und ethische Kompetenz zur Abschätzung von Technikfolgen und für die Auswirkungen menschlichen Tuns. Weiters erlangen sie Grundkenntnisse zu Bestandteilen und Funktionsweise unterschiedlicher digitaler Geräte und deren Einsatzmöglichkeiten. Digitale Grundbildung steigert die Problemlösekompetenz bei Schülerinnen und Schülern.
+
+Kreativität und Gestaltung: Digitale Grundbildung eröffnet Schülerinnen und Schülern die Möglichkeit, sich über digitale Medien und mit digitalen Medien kreativ und vielfältig zu äußern. Sie nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr. Schülerinnen und Schüler sind in der Lage, mediale Gestaltungselemente (Bild, Ton, Bewegtbild, Text) zu analysieren und auch einzusetzen. Dazu erwerben sie u.a. Kenntnisse zu Bildbearbeitung, Videoerstellung bzw. Audioerstellung.
+
+Gesundheit und Bewegung: Digitale Grundbildung sensibilisiert Schülerinnen und Schüler für die Möglichkeiten, digitale Technologien zur Förderung der eigenen Gesundheit und des eigenen Wohlbefindens einzusetzen. Schülerinnen und Schüler werden aber auch angeregt, zu reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann und wie diese vermieden werden.
+
+### Didaktische Grundsätze:
+
+Bei der Erarbeitung der unterschiedlichen Themen ist jeweils von der Alltagssituation und den Vorkenntnissen der Schülerinnen und Schüler unter Berücksichtigung der Heterogenität individueller Medienbiographien auszugehen. In koedukativen Gruppen ist es wichtig, besonders darauf zu achten, dass Buben und Mädchen gleichberechtigte Zugänge und Teilhabemöglichkeiten erhalten. Die Dynamik der digitalen Welt erfordert es, Inhalte und Methoden ständig zu evaluieren und anzupassen. Die Förderung der Chancengleichheit und der Abbau von stereotypen Zuschreibungen sind hierbei stets im Blick zu behalten.
+
+Das Konzept der Selbstwirksamkeitserwartung bezeichnet die Erwartung, auf Grund eigener Kompetenzen gewünschte Handlungen selbst ausführen zu können. Das Ermöglichen von Selbstwirksamkeitserfahrungen ist daher wichtig im Lernprozess.
+
+Schülerinnen und Schüler sind zu kritischem, reflektiertem und verantwortungsvollem Umgang mit eigenen und fremden Daten in digitalen Medien und insbesondere in sozialen Netzwerken zu motivieren und zu befähigen. Im Mittelpunkt muss dabei das fundierte Fällen selbstständiger Urteile stehen. Dazu ist die Bearbeitung exemplarischer Fälle einschließlich der eigenen Recherche von Informationen besonders relevant.
+
+Lebensweltbezug und Subjektorientierung ermöglichen es, ein gesellschaftspolitisches Thema als relevant für die Schülerinnen und Schüler darzustellen. Als Lebenswelt ist jener soziale Raum zu bezeichnen, der dem Menschen Handlungs- und Verhaltensmöglichkeiten vorgibt, die er aber auch – in Kommunikation mit seinem Mitmenschen – verändern kann. Um Lebensweltrelevanz im Unterricht zu erhöhen, ist es notwendig, Darstellungen kritisch einzubringen, mit denen die Schülerinnen und Schüler in ihrer Lebenswelt konfrontiert werden (z. B. Social Media, digitale Spiele). Besondere Bedeutung kommt der Dialogfähigkeit in der privaten und öffentlichen Kommunikation zu. Hier soll ein respektvoller Umgang mit anderen Meinungen vermittelt werden.
+
+Die Themenbereiche sind durch handlungsorientierte Methoden und die Verwendung verschiedener Gestaltungs- und Ausdrucksmittel, Medien und Methoden zu behandeln.
+
+Neben der Fähigkeit, Inhalte analysieren und beurteilen zu können, kommt der Fähigkeit zur eigenständigen Produktion von digitalen Äußerungen zentrale Bedeutung zu.
+
+### Lehrstoff:
+
+### Gesellschaftliche Aspekte von Medienwandel und Digitalisierung
+
+Digitalisierung im Alltag:
+
+Schülerinnen und Schüler
+
+- – können die Nutzung digitaler Geräte in ihrem persönlichen Alltag gestalten,
+
+- – reflektieren die eigene Medienbiografie sowie Medienerfahrungen im persönlichen Umfeld,
+
+- – beschreiben mögliche Folgen der zunehmenden Digitalisierung im persönlichen Alltag.
+
+Chancen und Grenzen der Digitalisierung:
+
+Schülerinnen und Schüler
+
+- – kennen wichtige Anwendungsgebiete der Informationstechnologie und informationstechnologische Berufe,
+
+- – sind sich gesellschaftlicher und ethischer Fragen im Zusammenhang mit technischen Innovationen bewusst,
+
+- – können die gesellschaftliche Entwicklung durch die Teilnahme am öffentlichen Diskurs mitgestalten.
+
+Gesundheit und Wohlbefinden:
+
+Schülerinnen und Schüler
+
+- – reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann,
+
+- – vermeiden Gesundheitsrisiken und Bedrohungen für das körperliche und seelische Wohlbefinden in Bezug auf digitale Technologien.
+
+### Informations-, Daten- und Medienkompetenz
+
+Suchen und finden:
+
+Schülerinnen und Schüler
+
+- – formulieren ihre Bedürfnisse für die Informationssuche,
+
+- – planen zielgerichtet und selbstständig die Suche nach Informationen, Daten und digitalen Inhalten mit Hilfe geeigneter Strategien und Methoden (z. B. Suchbegriffe), passender Werkzeuge bzw. nützlicher Quellen.
+
+Vergleichen und bewerten:
+
+Schülerinnen und Schüler
+
+- – wenden Kriterien an, um die Glaubwürdigkeit und Verlässlichkeit von Quellen zu bewerten (Quellenkritik, Belegbarkeit von Wissen),
+
+- – erkennen und reflektieren klischeehafte Darstellungen und Zuschreibungen in der medialen Vermittlung,
+
+- – können mit automatisiert aufbereiteten Informationsangeboten eigenverantwortlich umgehen.
+
+Organisieren:
+
+Schülerinnen und Schüler
+
+- – speichern Informationen, Daten und digitale Inhalte sowohl im passenden Format als auch in einer sinnvollen Struktur, in der diese gefunden und verarbeitet werden können.
+
+Teilen:
+
+Schülerinnen und Schüler
+
+- – teilen Informationen, Daten und digitale Inhalte mit anderen durch geeignete digitale Technologien,
+
+- – kennen die Grundzüge des Urheberrechts sowie des Datenschutzes (insb. das Recht am eigenen Bild) und wenden diese Bestimmungen an.
+
+### Betriebssysteme und Standard-Anwendungen
+
+Grundlagen des Betriebssystems:
+
+Schülerinnen und Schüler
+
+- – nutzen die zum Normalbetrieb notwendigen Funktionen eines Betriebssystems einschließlich des Dateimanagements sowie der Druckfunktion.
+
+Textverarbeitung:
+
+Schülerinnen und Schüler
+
+- – geben Texte zügig ein,
+
+- – strukturieren und formatieren Texte unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
+
+- – führen Textkorrekturen durch (ggf. unter Zuhilfenahme von Überarbeitungsfunktionen, Rechtschreibprüfung oder Wörterbuch).
+
+Präsentationssoftware:
+
+Schülerinnen und Schüler
+
+- – gestalten Präsentationen unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
+
+- – beachten Grundregeln der Präsentation (z. B. aussagekräftige Bilder, kurze Texte).
+
+Tabellenkalkulation:
+
+Schülerinnen und Schüler
+
+- – beschreiben den grundlegenden Aufbau einer Tabelle,
+
+- – legen Tabellen an, ändern und formatieren diese,
+
+- – führen mit einer Tabellenkalkulation einfache Berechnungen durch und lösen altersgemäße Aufgaben,
+
+- – stellen Zahlenreihen in geeigneten Diagrammen dar.
+
+### Mediengestaltung
+
+Digitale Medien rezipieren:
+
+Schülerinnen und Schüler
+
+- – kennen mediale Gestaltungselemente und können medienspezifische Formen unterscheiden,
+
+- – erkennen Medien als Wirtschaftsfaktor (z. B. Finanzierung, Werbung),
+
+- – nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr: den Zusammenhang von Inhalt und Gestaltung (z. B. Manipulation), problematische Inhalte (z. B. sexualisierte, gewaltverherrlichende) sowie stereotype Darstellungen in Medien.
+
+Digitale Medien produzieren:
+
+Schülerinnen und Schüler
+
+- – erleben sich selbstwirksam, indem sie digitale Technologien kreativ und vielfältig nutzen,
+
+- – gestalten digitale Medien mittels aktueller Technologien, ggf. unter Einbeziehung anderer Medien: Texte, Präsentationen, Audiobeiträge, Videobeiträge sowie multimediale Lernmaterialien,
+
+- – beachten Grundregeln der Mediengestaltung,
+
+- – veröffentlichen Medienprodukte in geeigneten Ausgabeformaten auf digitalen Plattformen (z. B. Blog).
+
+Inhalte weiterentwickeln:
+
+Schülerinnen und Schüler
+
+- – können Informationen und Inhalte aktualisieren, verbessern sowie zielgruppen-, medienformat- und anwendungsgerecht aufarbeiten.
+
+### Digitale Kommunikation und Social Media
+
+Interagieren und kommunizieren:
+
+Schülerinnen und Schüler
+
+- – kennen verschiedene digitale Kommunikationswerkzeuge,
+
+- – beschreiben Kommunikationsbedürfnisse und entsprechende Anforderungen an digitale Kommunikationswerkzeuge,
+
+- – schätzen die Auswirkungen des eigenen Verhaltens in virtuellen Welten ab und verhalten sich entsprechend,
+
+- – erkennen problematische Mitteilungen und nutzen Strategien, damit umzugehen (z. B. Cybermobbing, Hasspostings).
+
+An der Gesellschaft teilhaben:
+
+Schülerinnen und Schüler
+
+- – begreifen das Internet als öffentlichen Raum und erkennen damit verbundenen Nutzen und Risiken.
+
+Digitale Identitäten gestalten:
+
+Schülerinnen und Schüler
+
+- – gestalten und schützen eigene digitale Identitäten reflektiert,
+
+- – erkennen Manipulationsmöglichkeiten durch digitale Identitäten (z. B. Grooming),
+
+- – verfolgen den Ruf eigener digitaler Identitäten und schützen diesen.
+
+Zusammenarbeiten:
+
+Schülerinnen und Schüler
+
+- – wissen, wie cloudbasierte Systeme grundsätzlich funktionieren und achten auf kritische Faktoren (z. B. Standort des Servers, Datensicherung),
+
+- – nutzen verantwortungsvoll passende Werkzeuge und Technologien (etwa Wiki, cloudbasierte Werkzeuge, Lernplattform, ePortfolio).
+
+### Sicherheit
+
+Geräte und Inhalte schützen:
+
+Schülerinnen und Schüler
+
+- – sind sich Risiken und Bedrohungen in digitalen Umgebungen bewusst,
+
+- – überprüfen den Schutz ihrer digitalen Geräte und wenden sich im Bedarfsfall an die richtigen Stellen,
+
+- – treffen entsprechende Vorkehrungen, um ihre Geräte und Inhalte vor Viren bzw. Schadsoftware/Malware zu schützen.
+
+Persönliche Daten und Privatsphäre schützen:
+
+Schülerinnen und Schüler
+
+- – verstehen, wie persönlich nachvollziehbare Informationen verwendet und geteilt werden können,
+
+- – treffen Vorkehrungen, um ihre persönlichen Daten zu schützen,
+
+- – kennen Risiken, die mit Geschäften verbunden sind, die im Internet abgeschlossen werden.
+
+### Technische Problemlösung
+
+Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
+
+Schülerinnen und Schüler
+
+- – kennen die Bestandteile und Funktionsweise eines Computers und eines Netzwerks,
+
+- – kennen gängige proprietäre und offene Anwendungsprogramme und zugehörige Dateitypen.
+
+Digitale Geräte nutzen:
+
+Schülerinnen und Schüler
+
+- – schließen die wichtigsten Komponenten eines Computers richtig zusammen und identifizieren Verbindungsfehler,
+
+- – verbinden digitale Geräte mit einem Netzwerk und tauschen Daten zwischen verschiedenen elektronischen Geräten aus.
+
+Technische Probleme lösen:
+
+Schülerinnen und Schüler
+
+- – erkennen technische Probleme in der Nutzung von digitalen Geräten und melden eine konkrete Beschreibung des Fehlers an die richtigen Stellen.
+
+### Computational Thinking
+
+Mit Algorithmen arbeiten:
+
+Schülerinnen und Schüler
+
+- – nennen und beschreiben Abläufe aus dem Alltag,
+
+- – verwenden, erstellen und reflektieren Codierungen (z. B. Geheimschrift, QR-Code),
+
+- – vollziehen eindeutige Handlungsanleitungen (Algorithmen) nach und führen diese aus,
+
+- – formulieren eindeutige Handlungsanleitungen (Algorithmen) verbal und schriftlich.
+
+Kreative Nutzung von Programmiersprachen:
+
+Schülerinnen und Schüler
+
+- – erstellen einfache Programme oder Webanwendungen mit geeigneten Tools, um ein bestimmtes Problem zu lösen oder eine bestimmte Aufgabe zu erfüllen,
+
+- – kennen unterschiedliche Programmiersprachen und Produktionsabläufe.
+
+### Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):
+
+### Gesellschaftliche Aspekte von Medienwandel und Digitalisierung
+
+Chancen und Grenzen der Digitalisierung:
+
+Schülerinnen und Schüler
+
+- – erkennen die Wechselwirkungen zwischen Natur, Technik und Gesellschaft,
+
+- – erkennen Chancen und Risiken der Mediennutzung und geschlechtsspezifische Aspekte.
+
+Gesundheit und Wohlbefinden:
+
+Schülerinnen und Schüler
+
+- – erkennen, wie digitale Technologien soziales Wohlbefinden und Inklusion fördern.
+
+### Informations-, Daten- und Medienkompetenz
+
+Vergleichen und bewerten:
+
+Schülerinnen und Schüler
+
+- – erkennen unterschiedliche, auch widersprüchliche Wahrheitsansprüche,
+
+- – vergleichen, analysieren und bewerten Informationen und digitale Inhalte kritisch (manipulative und monoperspektivische Darstellungen).
+
+Teilen:
+
+Schülerinnen und Schüler
+
+- – kennen Lizenzmodelle, insb. offene (Creative Commons, Open Educational Resources).
+
+### Betriebssysteme und Standard-Anwendungen
+
+Präsentationssoftware:
+
+Schülerinnen und Schüler
+
+- – kennen unterschiedliche Präsentationsansichten und wissen, wann man diese einsetzt,
+
+- – nutzen verschiedene Folienlayouts und Foliendesigns.
+
+Tabellenkalkulation:
+
+Schülerinnen und Schüler
+
+- – erfassen Daten; speichern, ändern und sortieren diese,
+
+- – suchen gezielt nach Daten und selektieren diese.
+
+### Mediengestaltung
+
+Digitale Medien rezipieren:
+
+Schülerinnen und Schüler
+
+- – analysieren Interessen und Bedingungen der Medienproduktion und Medienverbreitung.
+
+### Digitale Kommunikation und Social Media
+
+Interagieren und kommunizieren:
+
+Schülerinnen und Schüler
+
+- – wählen zielgerichtet geeignete digitale Technologien für konkrete Kommunikationsszenarien aus und bedenken bei der Auswahl die Interessen der Anbieter von Social Media, den Einfluss von Social Media auf ihre Wahrnehmung der Welt und Art und Umfang der Daten, die durch die Nutzung entstehen.
+
+An der Gesellschaft teilhaben:
+
+Schülerinnen und Schüler
+
+- – nutzen die demokratische Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
+
+### Technische Problemlösung
+
+Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
+
+Schülerinnen und Schüler
+
+- – formulieren Bedürfnisse für den Einsatz digitaler Geräte,
+
+- – bewerten mögliche technologische Lösungen und wählen eine passende aus, auch unter Berücksichtigung proprietärer und freier Software.
+
+Digitale Geräte nutzen:
+
+Schülerinnen und Schüler
+
+- – nutzen unterschiedliche digitale Geräte entsprechend ihrer Einsatzmöglichkeiten,
+
+- – nutzen verschiedene Arten von Speichermedien und Speichersystemen.
+
+Technische Probleme lösen:
+
+Schülerinnen und Schüler
+
+- – nutzen Hilfesysteme bei der Problemlösung,
+
+- – führen Datensicherungen und -wiederherstellungen aus.
+
+### Computational Thinking
+
+Mit Algorithmen arbeiten:
+
+Schülerinnen und Schüler
+
+- – entdecken Gemeinsamkeiten und Regeln (Muster) in Handlungsanleitungen,
+
+- – erkennen die Bedeutung von Algorithmen in automatisierten digitalen Prozessen (z. B. automatisiertes Vorschlagen von potenziell interessanten Informationen).
+
+Kreative Nutzung von Programmiersprachen:
+
+Schülerinnen und Schüler
+
+- – beherrschen grundlegende Programmierstrukturen (Verzweigung, Schleifen, Prozeduren).
+
+### Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):
+
+### Gesellschaftliche Aspekte von Medienwandel und Digitalisierung
+
+Digitalisierung im Alltag:
+
+Schülerinnen und Schüler
+
+- – kennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen im Hinblick auf die Nutzung von digitalen Medien (ökonomisch, religiös, politisch, kulturell),
+
+- – wissen, inwieweit die Nutzung digitaler Technologien der Umwelt schadet oder zum Umweltschutz beiträgt.
+
+Chancen und Grenzen der Digitalisierung:
+
+Schülerinnen und Schüler
+
+- – erkennen Entwicklungen, die eine Gefahr für Chancengleichheit bei der Nutzung von Informationstechnologien darstellen, und nennen Handlungsoptionen.
+
+Geschichtliche Entwicklung:
+
+Schülerinnen und Schüler
+
+- – kennen die geschichtliche Entwicklung der Informations- und Kommunikationstechnologie und Informatik insb. von Social Media unter Berücksichtigung menschenrechtlicher und ethischer Fragestellungen.
+
+### Informations-, Daten- und Medienkompetenz
+
+Vergleichen und bewerten:
+
+Schülerinnen und Schüler
+
+- – entwickeln ein Verständnis für die Konstruktion von Medienwirklichkeit durch die Erhebung und Analyse von Informationen und Daten bzw. die Mechanismen der Bild- und Datenmanipulation.
+
+### Betriebssysteme und Standard-Anwendungen
+
+Grundlagen des Betriebssystems:
+
+Schülerinnen und Schüler
+
+- – kennen die wichtigsten Aufgaben eines Betriebssystems und die wichtigsten Betriebssysteme.
+
+Präsentationssoftware:
+
+Schülerinnen und Schüler
+
+- – erstellen und formatieren Diagramme,
+
+- – fügen Effekte wie Animation und Übergang zu Präsentationen hinzu.
+
+### Mediengestaltung
+
+Digitale Medien rezipieren:
+
+Schülerinnen und Schüler
+
+- – erkennen und benennen Medieneinflüsse und Wertvorstellungen.
+
+Digitale Medien produzieren:
+
+Schülerinnen und Schüler
+
+- – setzen Wissen über Techniken und Ästhetiken populärer Medienkulturen eigenverantwortlich um,
+
+- – planen die Produktion von Medien hinsichtlich Inhalt, Format und Zielgruppe.
+
+Inhalte weiterentwickeln:
+
+Schülerinnen und Schüler
+
+- – binden Informationen inhaltlich, organisatorisch und sprachlich in bestehende Wissensorganisationsformate ein.
+
+### Digitale Kommunikation und Social Media
+
+Interagieren und kommunizieren:
+
+Schülerinnen und Schüler
+
+- – adaptieren Kommunikationsstrategien für spezifische Zielgruppen,
+
+- – wenden Verhaltensregeln für die Nutzung digitaler Technologien und zur Interaktion in digitalen Umgebungen an („Netiquette“).
+
+Digitale Identitäten gestalten:
+
+Schülerinnen und Schüler
+
+- – entwickeln ein Bewusstsein für die Pluralität von Onlineidentitäten und die Differenz zur eigenen Persönlichkeit.
+
+Zusammenarbeiten:
+
+Schülerinnen und Schüler
+
+- – formulieren Bedürfnisse für die gemeinsame Erarbeitung von Inhalten und Wissen mit Hilfe digitaler Technologien,
+
+- – wählen zielgerichtet geeignete Werkzeuge und Technologien für Prozesse der Zusammenarbeit aus.
+
+### Sicherheit
+
+Geräte und Inhalte schützen:
+
+Schülerinnen und Schüler
+
+- – verwenden Software zur Verschlüsselung von Daten.
+
+Persönliche Daten und Privatsphäre schützen:
+
+Schülerinnen und Schüler
+
+- – verstehen, wie Anbieter digitaler Services darüber informieren, auf welche Art und Weise persönliche Daten verwendet werden.
+
+### Technische Problemlösung
+
+Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
+
+Schülerinnen und Schüler
+
+- – passen digitale Umgebungen an die eigenen Bedürfnisse an und treffen persönliche Einstellungen (z. B. barrierefreie Einstellungen im Betriebssystem).
+
+### Computational Thinking
+
+Mit Algorithmen arbeiten:
+
+Schülerinnen und Schüler
+
+- – können intuitiv nutzbare Benutzeroberflächen und dahinterstehende technische Abläufe einschätzen.
+
+Kreative Nutzung von Programmiersprachen:
+
+Schülerinnen und Schüler
+
+- – reflektieren die Grenzen und Möglichkeiten von Simulationen.
+
 ## C. FREIGEGENSTÄNDE
 
 ## 1. Unterstufe
@@ -14125,3 +14577,355 @@ Siehe zweiter Teil Abschnitt “Förderunterricht
 Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes der betreffenden Klasse durchgenommenen Lehrstoffes für Schüler, die beim Übertritt in die allgemeinbildende höhere Schule oder in der Anfangsstufe (bzw. in der Unterstufe) des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen. Dabei ist vorauszusetzen, daß es sich um an sich geeignete und leistungswillige Schüler handelt, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind.
 
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes im betreffenden Pflichtgegenstand verwendet werden.
+
+### F. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+### 1. Unterstufe
+
+### Deutsch in der Deutschförderklasse
+
+### Bildungs- und Lehraufgabe:
+
+In Deutschförderklassen soll sichergestellt werden, dass jene Schülerinnen und Schüler, die aufgrund mangelnder Kenntnisse der Unterrichtssprache gemäß § 16 des Schulunterrichtsgesetzes (SchUG), BGBl. Nr. 472/1986, dem Unterricht nicht folgen können und gemäß § 4 Abs. 2 lit. a SchUG bei Einschulung den außerordentlichen Status erhalten haben, diese frühzeitig erlernen und möglichst bald gemeinsam im Klassenverband dem Lehrplan der jeweiligen Schulstufe als außerordentliche Schülerinnen und Schüler mit Deutschförderkurs oder ordentliche Schülerinnen und Schüler folgen können.
+
+Um einen schnellen Übergang in den Regelunterricht zu gewährleisten, sind Deutschförderklassen grundsätzlich auf ein Semester ausgerichtet. Wenn das Lehrziel laut gesetzlich vorgeschriebenem Testverfahren von der jeweiligen Schülerin oder dem jeweiligen Schüler nicht erreicht wurde, kann die Deutschförderklasse ein weiteres Semester, maximal jedoch vier Semester lang besucht werden.
+
+Der Lehrplan beschreibt Zielkompetenzen, die für den Wechsel in die Regelklasse notwendig sind. Darüber hinaus gibt der Lehrplan einen Rahmen vor, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, der erforderlich ist, um jedes Kind nach den jeweils eigenen Fähigkeiten und Begabungen zu fördern. Im Sinne eines schnellen Übergangs ist es daher sinnvoll, Bildungssprache (zB Fachwortschatz) anhand bestimmter Gegenstände etwa Mathematik, Geschichte und Sozialkunde/Politische Bildung oder Geographie und Wirtschaftskunde zu erarbeiten und die Förderung der Kinder und Jugendlichen je nach individuellen Lernvoraussetzungen und organisatorischer Umsetzbarkeit auch in diesen Gegenständen zu gewährleisten.
+
+Für die Unterrichtsgestaltung sind folgende Aspekte zu berücksichtigen:
+
+- – Aufbau von Sprachkompetenzen in der Alltags- und Bildungssprache, wenn möglich in Bezugnahme auf den Fachwortschatz einzelner Unterrichtsgegenstände der jeweiligen Schulstufe;
+
+- – Sicherstellung der kontinuierlichen Förderung und der Beachtung einer angemessenen Progression sowohl innerhalb eines Semesters als auch beim Besuch der Deutschförderklasse über mehrere Semester;
+
+- – Einsatz von Diagnoseinstrumenten, die den kontinuierlichen Sprachaufbau in Deutsch sicherstellen.
+
+### Didaktische Grundsätze:
+
+Ausgangssituation
+
+Deutsch wird in der Deutschförderklasse gesteuert und zudem in vielen außerschulischen (Lern)Situationen in der zielsprachlichen Umgebung ungesteuert erlernt. Der Unterricht hat an diese besondere sprachliche Ausgangssituation der Schülerinnen und Schüler anzuknüpfen: Es werden Sprechanlässe geboten, die geeignet sind, Kommunikationsmöglichkeiten außerhalb des Unterrichts zu eröffnen. Die soziale Verschränkung mit der Regelklasse von Anfang an ist für den Lernerfolg der Schülerinnen und Schüler von besonderer Bedeutung; jede Möglichkeit die Zweitsprache Deutsch zu sprechen, zu üben und zu festigen sollte ergriffen werden; und Lernorte außerhalb des Klassenzimmers bieten dem Spracherwerb besonders wirkungsvolle Impulse.
+
+Positive Lernatmosphäre/Geschützter Raum
+
+Der Unterricht geht vom Sprachhandlungsbedarf der Schülerinnen und Schüler aus und greift ihre aktuellen Erfahrungen mit dem Deutschen als Zweitsprache auf. Dabei wird die Deutschförderklasse zu einem geschützten Lernraum, der eine wertschätzende und respektvolle Lernatmosphäre bietet und in dem die Schülerinnen und Schüler das Gelernte erproben können. Es ist zu beachten, dass sich die Lernenden in ihrer Zweitsprache Deutsch auf einer niedrigeren Stufe bewegen als es ihrem Alter angemessen wäre und so ein Missverhältnis zwischen ihren intellektuellen Fähigkeiten und der sprachlichen Ausdrucksfähigkeit besteht. Wo es sich anbietet, wird der Bezug zu der/den jeweiligen Erst- bzw. Familiensprache/n hergestellt und es können unterschiedliche Erfahrungen und Einstellungen reflektiert werden. Dazu sind Kontakte, Kooperationen und Absprachen wichtig und hilfreich, sowohl mit den Fachlehrpersonen und weiteren Betreuungspersonen als auch nach Möglichkeit mit den muttersprachlichen Lehrkräften und mit den Eltern der Lernenden. Die zeitlich abgestimmte Erarbeitung eines Themas in Deutsch und der jeweiligen Erstsprache bzw. den jeweiligen Erstsprachen der Schülerinnen und Schüler ist sinnvoll und soll bei vorhandenem Angebot des muttersprachlichen Unterrichts anlassbezogen erfolgen. Auch für die Entwicklung der Sprachlernkompetenz, der Selbstkompetenz, der sozialen Kompetenz und der interkulturellen Handlungsfähigkeit ist Kooperation von großer Bedeutung.
+
+Mehrsprachigkeit
+
+Die Lehrperson der Deutschförderklasse hat spezifische Aufgaben als Wissensvermittlerin, Sprachlernberaterin und Brückenbauerin zwischen den Sprach-, Bildungs- und Lebenserfahrungen der Schülerinnen und Schüler. Die Schülerinnen und Schüler werden in ihrer Entwicklung der individuellen lebensweltlichen Mehrsprachigkeit und in der Ausbildung von Sprach(en)bewusstsein (language awareness) unterstützt. Ihr gesamtes sprachliches Repertoire wird für den Erwerb der (neuen) Sprache Deutsch genutzt: Sprachenvergleiche, die Nutzung von vorhandenen Fremdsprachenkenntnissen und Reflexionen des Spracherwerbs erweitern die Prozesse der Sprachentwicklung. Sprachliche und kulturelle Gemeinsamkeiten und Unterschiede sind positiv besetzt und werden als Lernanlass gesehen. Sie werden als Möglichkeit zum Austausch genutzt. Die Lehrperson führt die Schülerinnen und Schüler in den Besuch der Schulbibliotheken und – wenn möglich – von öffentlichen Bibliotheken und Mediatheken ein, wo diese die Angebote auch in ihrer Erstsprache nutzen können.
+
+Alltagssprache vs. Bildungssprache
+
+Neben der Entwicklung der sprachlichen Handlungsfähigkeit für den (außer-)schulischen Kommunikationsbedarf werden im Rahmen der Sprachförderung in Deutschförderklassen auch die bildungs- und fachsprachlichen Kompetenzen der Lernenden (ua. mündliche und schriftliche Textkompetenz) altersgerecht ausgebildet. Der Weg von der Alltagssprache bis zur Bildungs- und Fachsprache bedarf einer kontinuierlichen Begleitung. Insbesondere in der Sekundarstufe sind Kenntnisse in der Bildungs- und Fachsprache Voraussetzung für eine erfolgreiche Teilnahme am Regelunterricht. Die Deutschförderklasse kann nur einen ersten Grundstein legen für eine sprachliche Entwicklung, die in weiterer Folge sowohl durch weitere Sprachförderung als auch in hohem Maß durch sprachsensiblen Unterricht in allen Fächern unterstützt wird. Dabei orientieren sich die Aussprache und Intonation aller Lehrpersonen an der Standardsprache. Die Schülerinnen und Schüler erhalten (in der Deutschförderklasse) auch die Möglichkeit, ein Bewusstsein für die sprachliche Variation des Deutschen in Österreich zu entwickeln.
+
+Sprachförderung als Teamarbeit
+
+Die Sprachentwicklung der Schülerinnen und Schüler, insbesondere die der Bildungssprache, liegt in der Verantwortung aller Lehrpersonen. Sprachsensibler Unterricht und Sprachförderung werden als integrative Bestandteile jeden Unterrichts gesehen, da die Unterrichtssprache Deutsch als zentrales Werkzeug des Lernens und Kommunikationsmittel in allen Fächern von großer Bedeutung ist. Jeder Unterricht ist auch als eine Sprachlernsituation aufzufassen und alle beteiligten Lehrpersonen fungieren als Sprachvorbilder. Die Kooperation aller beteiligten Lehrpersonen mit Unterstützung der Schulleitung ist dabei von großer Bedeutung.
+
+Methodische Erläuterungen
+
+Insbesondere die Lehrpersonen, die die Schülerinnen und Schüler in ihrer Sprachentwicklung unterstützen, setzen ihre Sprache gezielt und systematisch ein (auch durch die Versprachlichung von Tätigkeiten), um Wortschatz sowie sprachliche Muster und Strukturen anzubieten. Sie verstehen den Spracherwerb als Prozess, in dessen Verlauf die Schülerin/der Schüler befähigt wird, sprachliche Mittel selbstständig einzusetzen. Das Wissen um die (grammatische) Progression ist dabei grundlegend. Die Lehrperson der Deutschförderklasse setzt Methoden zur Bewusstmachung grammatischer Strukturen ein, dabei wird auch sprachvergleichend gearbeitet. Sie weiß um die Bedeutung von Fehlern als Ausdruck einer individuellen Lernersprache, zB durch Übergeneralisierungen und Übertragungen von Strukturen der Erstsprache auf das Deutsche (Interferenzen). Korrektives Feedback und ein Anleiten zur Selbstkorrektur sind Möglichkeiten darauf zu reagieren. Das Wissen um die Erstsprachen der Schülerinnen und Schüler ermöglicht es, besonderes Augenmerk auf Strukturen und Laute zu legen, die sich von denen in der deutschen Sprache unterscheiden. Gezielte Ausspracheübungen unterstützen die Schülerinnen und Schüler in der Aneignung dieser Laute. In Phasen des freien Sprechens sind Fehler, auch in der Aussprache, zu vernachlässigen, solange die Aussage verständlich ist und das kommunikative Ziel erreicht wird.
+
+Die Lehrperson ermutigt zum Gebrauch des Deutschen und stellt sprachliche Mittel zur Verfügung, um die Schwierigkeit eines Sprechanlasses, einer (Schreib)Aufgabe oder eines Textes zu reduzieren. Die Wortschatzarbeit ist in engem Zusammenhang mit dem Aufbau von Konzepten zu sehen. Sie steht nicht isoliert, sondern wird immer in eine kommunikative Situation eingebettet. Auf methodische Vielfalt, von strukturiertgelenkten bis sehr offenenspielerischen Übungsformen, ist ebenso zu achten wie auf ganzheitliche Aufgabenstellungen, die unterschiedliche Lerntypen ansprechen. Die Arbeit mit altersgemäßen literarischen Texten unterstützt die Schülerinnen und Schüler in ihrer Sprachentwicklung, indem sie neue Wörter im Textzusammenhang erschließen, schriftsprachliche Ausdrucksweisen hören/lesen und bei vorgelesenen Texten die korrekte Aussprache erfahren. Über literarisches Lernen wird bedeutungsvolles und vertiefendes Lernen zugänglich gemacht. Auch kreative Lese- und Schreibaufgaben, Musik und theaterpädagogische Elemente ermöglichen einen abwechslungsreichen Zugang zur deutschen Sprache und fördern neben dem Ausdruck die Aufmerksamkeit, die Wahrnehmung, die Kooperation und den Selbstwert. Die Lehrperson sorgt dabei für eine klare Trennung von Lern- und Prüfungssituationen. Sprachlernstrategien werden bewusst gemacht und die Selbstkompetenz im Hinblick auf eigenständiges Lernen gestärkt (selbstverantwortliche Lernorganisation).
+
+Alphabetisierung und Zweitschrifterwerb
+
+Der Erwerb von Schrift und Rechtschreibung (Orthografie) geht den schriftlichen Fertigkeiten Lesen und Schreiben voraus und verlangt eine intensive Begleitung seitens der Lehrperson von Anfang an. Von großem Vorteil wäre hierbei die Möglichkeit einer zweisprachigen Alphabetisierung. Mit der Alphabetisierung bzw. dem Zweitschrifterwerb (Schreib und Druckschrift) geht der Aufbau phonologischer Bewusstheit (auch in den Erstsprachen) einher, ehe das Schreiben selbst, insbesondere das orthografisch korrekte Schreiben, in den Mittelpunkt rückt. Die Rechtschreibung hat im Verhältnis zu den anderen Kompetenzbereichen einen geringen Stellenwert.
+
+Umgang mit Heterogenität
+
+Unterschiedliche Altersgruppen, Vorkenntnisse/-erfahrungen, Lernbiografien, mitgebrachte Sprachen und Schrift sowie unterschiedlicher Sprachstand führen u. U. zu einer sehr heterogenen Lernergruppe, der die Lehrperson mit Binnendifferenzierung begegnet. Dabei müssen auch Unterschiede im Lernalter, im Lerntempo und im Unterstützungsbedarf berücksichtigt werden. Inhaltlich und methodisch differenzierte Lernangebote unterstützen alle Lernenden in ihrer Kompetenzentwicklung: Arbeitsaufträge werden unterschiedlich formuliert und streben verschiedene Lernziele an, zB beim Lernen an Stationen oder durch das Variieren von Fragestellungen im Gespräch. Kooperative Lernformen ermöglichen sprachliche Interaktion und Hilfestellung. Verfügbare Unterrichtsmaterialien können dabei nicht immer passgenau sein, sondern werden als Baukasten genutzt, aus denen Bilder, (Hör)Texte, Übungen und Aufgaben ausgewählt werden. Die Nutzung digitaler Medien ist zu begrüßen, da sie die Individualisierung von Lernangeboten und ein Mehr an Sprachlernanlässen (zB wiederholbare Hörtexte) ermöglichen.
+
+Einsatz von Diagnoseinstrumenten
+
+Um möglichst zielgerichtet fördern zu können, sind Sprachstandsbeobachtungen unerlässlich, sobald der Sprachstand Beobachtungen zulässt. Daran schließt die Erstellung individueller Förderpläne an. Wenn möglich sollte auch der Sprachstand in der Erstsprache in Zusammenarbeit mit muttersprachlichen Lehrkräften festgestellt werden.
+
+### Lehrstoff:
+
+Die in der Deutschförderklasse zu erwerbenden Kompetenzen werden in vier Lernbereiche gegliedert, deren Nummerierung keine Hierarchie ausdrückt:
+
+Lernbereich 1: Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen, realisiert mit Hilfe der vier Fertigkeiten:
+
+- – Hörverstehen und Hör/Sehverstehen
+
+- – Sprechen/Mündliches Sprachhandeln
+
+- – Lesen und Leseverstehen
+
+- – Schreiben/Schriftliches Sprachhandeln
+
+Lernbereich 2: Linguistische Kompetenzen
+
+- – Wortschatz
+
+- – Strukturen: Wortformen (Morphologie), Satzbau (Syntax)
+
+- – Aussprache
+
+- – Schrift: Alphabetisierung bzw. Zweitschrifterwerb
+
+- – Rechtschreibung (Orthografie)
+
+Lernbereich 3: Sprachlernkompetenz (Sprachlernstrategien)
+
+Lernbereich 4: Selbstkompetenz, soziale Kompetenz, interkulturelle Handlungsfähigkeit
+
+Für die Realisierung der kommunikativen Kompetenzen des Lernbereichs 1 mit Hilfe der vier Fertigkeiten sind die sprachlichen Mittel des Lernbereichs 2 die Grundlage und sie haben somit dienende Funktion.
+
+Sich eine Sprache anzueignen, bedeutet zuallererst, den eigenen Handlungsraum zu erweitern. Im Mittelpunkt der Sprachförderung in der Deutschförderklasse steht deshalb zunächst die Ausbildung der mündlichen und erst in weiterer Folge der schriftlichen kommunikativen Handlungsfähigkeit. Dabei werden die rezeptiven Fertigkeiten („Hörverstehen und Hör/Sehverstehen“ und „Lesen und Leseverstehen“) vor den produktiven Fertigkeiten („Sprechen/Mündliches Sprachhandeln“ und „Schreiben/Schriftliches Sprachhandeln“) entwickelt.
+
+Für das Lesen und Schreiben sind schriftsprachliche Kenntnisse grundlegend. Die Vermittlung der Schreib und Lesefähigkeit ob als Alphabetisierung für Schülerinnen und Schüler, die bislang nicht lesen und schreiben gelernt haben, oder als Zweitschrifterwerb für Schülerinnen und Schüler, die bereits in ihrer Erstsprache alphabetisiert sind geht diesen Prozessen voraus.
+
+Schulische Lernangebote wecken die Motivation, das erworbene Wissen und Können in vielfältigen Kontexten anzuwenden. Um eine systematische Kompetenzentwicklung jeder Schülerin und jedes Schülers zu ermöglichen, werden je nach Alter und Entwicklungsstand der Kinder unterschiedliche inhaltliche und methodische Schwerpunkte gesetzt. Die Themen und Lernsituationen beziehen sich sowohl auf Lebens- bzw. Handlungsbereiche der Schülerinnen und Schüler, wie Familie, Freizeit oder Öffentlichkeit, als auch auf die Lehrpläne der Unterrichtsgegenstände der jeweiligen Schulstufe. So ist kompetenzorientiertes Lernen einerseits an der Lebenswelt der Schülerinnen und Schüler ausgerichtet und eröffnet andererseits allen Schülerinnen und Schülern Zugänge zum fachlichen Lernen. Letzteres kann durch die konkrete Erarbeitung der sprachlichen Grundlagen der Unterrichtsgegenstände (wie Fachwortschatz und fachsprachliche Strukturen) auf die Teilnahme vorbereiten, wodurch eine sinnvolle Verknüpfung von Sprach- und Fachlernen sichergestellt wird. Dafür ist eine intensive Kooperation zwischen der Lehrperson der Deutschförderklasse und den Fachlehrpersonen notwendig. Die Vermittlung sprachlicher Kompetenzen soll deshalb auch über die Vermittlung der fachlichen Grundlagen in den Grundkompetenzen (zB Mathematik oder Englisch) erfolgen.
+
+Die im Folgenden tabellarisch aufgeführten Anforderungen benennen Kompetenzen, die die Schülerin bzw. der Schüler erwirbt und in altersgemäßen Kommunikationssituationen nachweisen muss. Im Unterricht werden die Kompetenzbereiche nicht isoliert behandelt, sondern sind Bestandteile eines Gesamtzusammenhangs.
+
+Kommunikative Kompetenzen
+
+Lernbereich 1:
+
+Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen
+
+Kompetenzbereich Hörverstehen und Hör-/Sehverstehen
+
+Die Schülerin/der Schüler versteht wesentliche Informationen in Gesprächen und sehr einfachen gesprochenen Texten zu vertrauten und konkreten Themen in Alltagssituationen sowie unterrichts- und sachbezogene mündliche Sprachhandlungen in der Standardsprache, vorausgesetzt es wird deutlich und langsam gesprochen. Sie/Er kann darauf sach- und situationsgerecht reagieren und bei Bedarf nachfragen.
+
+Die Schülerin/der Schüler
+
+- – versteht unterrichtstypische Sprachhandlungen (Fragen, Arbeitsanweisungen, Aufforderungen, Ankündigungen, Erklärungen).
+
+- – versteht das Thema von kurzen Gesprächen, an denen sie/er nur als Zuhörer/in beteiligt ist.
+
+- – erschließt die Hauptaussage einfacher sprachlicher Äußerungen und Gespräche im Unterrichtsalltag bzw. einfacher Sachdarstellungen aus dem Sprechkontext und entnimmt ihnen gezielt wesentliche Informationen
+
+- – versteht die Hauptaussage einfacher und kurzer (auch literarischer), gesprochener Texte sowie klar strukturierter Situationen (zB Rollenspiele).
+
+- – folgt kurzen und sprachlich einfachen Medienausschnitten zu bekannten Alltags- sowie Sachthemen (Hörtexte bzw. Hör-/Sehtexte wie Radio, Fernsehen, Film) und versteht deren Hauptaussage.
+
+Kompetenzbereich Sprechen/Mündliches Sprachhandeln
+
+Die Schülerin/der Schüler kann über vertraute Themen ihrer/seiner Lebenswelt und Sachverhalte mit einem begrenzten Repertoire an Wörtern und Strukturen zusammenhängend kommunizieren (mündliche Textkompetenz). Sie/Er bewältigt zunehmend komplexer werdende Sprachhandlungen in der mündlichen schulischen Interaktion. Dabei kann sie/er noch elementare und das Verständnis störende Fehler machen.
+
+Die Schülerin/der Schüler
+
+- – reagiert auf einfache Sprachhandlungen anderer und stellt selbst sprachliche Kontakte in vertrauten Situationen her, kann diese weiterführen und beenden.
+
+- – wendet in kurzen, zielorientierten Alltagsgesprächen erlernte Wendungen und Ausdrücke an, kann sie an unterschiedliche Sprechsituationen anpassen und neu kombinieren, sofern es sich um einen vertrauten Kontext handelt.
+
+- – bewältigt in einfacher Form Gespräche mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+
+- – holt in kurzen und einfachen Dialogen Informationen ein und gibt Informationen weiter.
+
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+
+- – drückt in kurzen, einfachen Sätzen konkrete Bedürfnisse, Beobachtungen, Meinungen, Gefühle und Stimmungen in vertrauten Situationen aus (zustimmen, ablehnen, Vorlieben äußern, fragen, nachfragen, auffordern, bitten, wünschen, danken, ua.).
+
+- – begründet in einfacher Form Handlungen, Meinungen, Wünsche, Ziele, Absichten.
+
+- – erzählt eine einfache zusammenhängende Geschichte anhand von Bildern, Stichwörtern oder anderen Impulsen bzw. gibt in einfachen zusammenhängenden Sätzen die Handlung von Geschichten, Büchern, Filmen wieder.
+
+- – fasst in einfachen zusammenhängenden Sätzen die Hauptaussage von Sachtexten zu vertrauten Themen zusammen.
+
+- – trägt eine vorbereitete Präsentation zu einem vertrauten Thema (Familie, Freizeit, Ausbildung) bzw. Arbeitsergebnisse zu einem vertrauten Sachthema vor und beantwortet einfache Informationsfragen.
+
+- – bewältigt einfache und kurze mündliche Sprachhandlungen in formellen Situationen.
+
+- – kennt und versteht basale Gesprächsregeln (zB anderen aufmerksam zuhören, andere aussprechen lassen, Blickkontakt aufnehmen bzw. erwidern, Redebedarf anzeigen, je nach Situation leise oder laut sprechen), versucht diese einzuhalten und besitzt das Wissen um Konventionen.
+
+- – wendet stimmliche (Lautstärke, Betonung, Pause, Sprechtempo) und körpersprachliche (Mimik, Gestik) Mittel der Kommunikation an.
+
+- – wendet im Fall von Nichtverstehen Strategien wie zB Nachfragen, Bitten um sprachliche Hilfe oder Klärung an und kann auch ihre/seine Erstsprache oder weitere Sprachen als Brücken-sprache(n) nutzen.
+
+Kompetenzbereich Lesen und Leseverstehen
+
+Die Schülerin/der Schüler liest und versteht kurze, einfache Texte (unterschiedliche Textsorten) zu vertrauten und konkreten Themen. Sie/Er erschließt sich deren Hauptaussage/n und entnimmt ihnen gezielt wesentliche Detailinformationen. Sie/Er nutzt dabei Hilfestellungen zur Texterschließung (zB Wortschatzliste, Bilder, Fragen).
+
+Die Schülerin/der Schüler
+
+  - – verfügt über grundlegendes Leseverständnis auf der Wort und Satzebene.
+
+  - – versteht wesentliche Informationen kurzer, konkreter schriftlicher Äußerungen und Arbeitsanweisungen.
+
+  - – liest einfache (auch literarische) Texte zu vertrauten Themen mit vorwiegend bekanntem Wortschatz, versteht sie global und entnimmt ihnen gezielt die wesentlichen Informationen.
+
+  - – versteht kurze und einfache authentische Texte zu vertrauten Themen global und entnimmt ihnen gezielt Detailinformationen (zB Texte aus Jugendzeitschriften, Zeitungsartikel, Fernseh-/Veranstaltungsprogramme, Gebrauchsanweisungen, Formulare, Prospekte, Broschüren, Fahrpläne u. Ä.).
+
+  - – liest einen kurzen einfachen Text möglichst ausspracherichtig vor.
+
+  - – erschließt sich den Wortschatz und den Inhalt von kurzen, einfachen Texten mit Hilfe geeigneter Techniken, zB mittels (elektronischer) Nachschlagewerke.
+
+  - – nutzt Textsignale (Überschrift, Zwischenüberschrift, Hervorhebungen, Absätze, Einrückungen, Gliederungszeichen, begleitende Bildelemente) zum Textverständnis.
+
+  - – erschließt sich, mit Unterstützung, das Internet als Lesequelle.
+
+Kompetenzbereich Schreiben/Schriftliches Sprachhandeln
+
+Die Schülerin/der Schüler verfasst kurze, einfache Texte (unterschiedliche, aber bekannte Textsorten) zu vertrauten Themen ihrer/seiner Lebenswelt mit einem begrenzten Repertoire an Wörtern und Strukturen. Sie/Er nutzt dabei sprachliche Vorgaben als Hilfestellung. Sie/Er kann dabei noch elementare Fehler machen, dennoch wird klar, was sie/er ausdrücken möchte.
+
+Die Schülerin/der Schüler
+
+- – verfügt über grundlegende Kenntnisse der Schreibweise von Wörtern und Sätzen.
+
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse mit einem begrenzten Wortschatz und einfachen Strukturen (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+
+- – verfasst einfache persönliche Mitteilungen (Notizen, Einladungen, E-Mails, SMS, Nachrichten in Social Media ua.).
+
+- – verfasst kurze und einfache Geschichten anhand von Bildern, Stichwörtern oder anderen Impulsen und stellt dabei einfache Satzverbindungen her (und, aber, weil, zuerst, dann, und dann).
+
+- – bewältigt in einfacher Form schriftliche Sprachhandlungen mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+
+- – verfasst einfache, kurze zusammenhängende Texte zu vertrauten Themen (Notizen, Beschreibungen, Zusammenfassungen).
+
+- – hält gehörte, gelesene und medial vermittelte einfache und kurze Informationen stichwortartig fest.
+
+- – verfasst einfache Präsentationen zu bekannten Themen und fasst Arbeitsergebnisse in einfacher Form schriftlich zusammen (Mind-Maps, Cluster u. Ä.).
+
+- – gestaltet einfache kreative Aufgaben zu Textvorlagen, wie Reime, Gedichte, Lieder, Sachtexte, Leserbriefe.
+
+- – verwendet die wichtigsten Satzzeichen sinnbezogen (Punkt, Frage-, Ruf- und Redezeichen).
+
+- – nutzt unter Anleitung einfache Überarbeitungsstrategien, um eigene Texte weiterzuentwickeln (sprachlich, inhaltlich, orthografisch).
+
+Lernbereich 2: Linguistische Kompetenzen
+
+Kompetenzbereich Wortschatz
+
+Die Schülerin/der Schüler verfügt über einen gesicherten altersgemäßen Grundwortschatz (rezeptiv und produktiv) zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen sowie über Ausschnitte aus dem Aufbauwortschatz und Fachwortschatz, die für ein Folgen des Unterrichts in der Regelklasse gebraucht werden.
+
+Die Schülerin/der Schüler
+
+- – verfügt in aktiver Sprachverwendung über grundlegende idiomatische Wendungen und einen standardsprachlich korrekten Grundwortschatz, der sich auf sein/ihr unmittelbares Lebensumfeld bezieht, muss aber noch nach Worten suchen.
+
+- – erweitert in Ansätzen ihren/seinen passiven Aufbauwortschatz und Fachwortschatz über den Grundwortschatz hinaus, um verschiedene sach und fachbezogene Unterrichtsaufgaben erledigen zu können.
+
+- – verfügt in Alltagssituationen und im Unterricht über einige wichtige memorierte Wendungen (chunks).
+
+- – erweitert ihren/seinen Wortschatz in vernetzter Form auf verschiedenen Ebenen kontinuierlich (ua. Wortbedeutung, Wortfeld, Wortfamilie, Oberbegriffe, Stilebenen).
+
+- – fragt aktiv nach Bezeichnungen, Bedeutungen, Zusammenhängen und erschließt sich Bedeutungen aus dem Kontext sowie mit Hilfe von Wortbildungsregeln.
+
+- – nutzt Hilfsmittel effektiv (zB ein- und zweisprachiges Wörterbuch, Bildwörterbuch, Bild-Wort-Kartei, digitale Wörterbücher und Lern-Apps etc.).
+
+Kompetenzbereich Strukturen
+
+Die Schülerin/der Schüler verfügt über ein Repertoire häufig verwendeter Strukturen zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen. Sie/Er kann reguläre grammatische Formen erkennen und anwenden. Sie/Er kann noch elementare Fehler machen, zum Beispiel Subjekt-Verb-Kongruenz, Verbstellung oder Verwendung von Zeitformen.
+
+Die Schülerin/der Schüler
+
+- – verwendet einfache Satzmuster und Wendungen, um über sich selbst, andere Personen, Situationen oder Orte zu informieren.
+
+- – beschreibt ihr/ihm vertraute Handlungen, Ereignisse und Sachverhalte als gegenwärtig, vergangen oder zukünftig.
+
+- – drückt Bitten, Wünsche, Erlaubnisse, Verbote, Möglichkeiten, Fähigkeiten, Erwartungen, Verneinungen und Verpflichtungen aus.
+
+- – drückt Modalitäten aus, zB mit Modalverben.
+
+- – verbindet Wortgruppen und einfache Sätze mit Konnektoren (zB und, und dann, dann, wenn, aber, weil).
+
+- – formuliert Fragen und Antworten.
+
+- – stellt in spielerischer Form einfache Sprachvergleiche (auf Wort- und Satzebene) Formen und Strukturen (auch zwischen Sprachen, zB Verbstellung, Verbformen, Verneinung, Wochentage in mehreren Sprachen) an.
+
+Kompetenzbereich Aussprache
+
+Die Schülerin/der Schüler verwendet Artikulation und Intonation, die sich an der Standardsprache orientieren, weitgehend richtig, es kommt jedoch noch zu Interferenzen mit dem Lautsystem der Erstsprache.
+
+Die Schülerin/der Schüler
+
+- – bildet die meisten Laute und Lautgruppen korrekt.
+
+- – bildet und unterscheidet ähnlich klingende Laute.
+
+- – bildet kurze und lange, offene und geschlossene Vokale (zB in hoffen/Hof).
+
+- – bildet Konsonantenhäufungen (zB in Herbst, springst, ängstlich).
+
+- – macht unterschiedliche Sprechabsichten wie Aussage, Frage oder Aufforderung durch den richtigen Einsatz der Prosodie deutlich.
+
+- – wendet Artikulation und Intonation in Lautgedichten, Wortspielen, Zungenbrechern u. Ä. an.
+
+Kompetenzbereich Schrift
+
+Die Schülerin/der Schüler kennt die grundlegenden Laut-Buchstaben-Verbindungen der Standardsprache und kann alle Buchstaben der Schreib- und Druckschrift richtig schreiben.
+
+Die Schülerin/der Schüler
+
+- – entwickelt Fähigkeiten im Bereich der phonologischen Bewusstheit, beispielsweise werden Reime, Silben, Anlaute, Endlaute, Wortlängen und Lautsynthesen unabhängig von ihrer Schreibweise richtig erkannt.
+
+- – erkennt Laute und Buchstaben als kleinste bedeutungsunterscheidende Elemente (Haus/Maus, Hase/Hose).
+
+- – kennt den Unterschied zwischen Buchstabe und Laut.
+
+- – wandelt Buchstaben in Laute um.
+
+- – stellt Verbindungen zwischen den Lauten her (Lautverschmelzung).
+
+- – ordnet einem bestimmten Laut den korrekten Buchstaben zu und schreibt ihn auf.
+
+- – ordnet einem bestimmten Laut die korrekten Buchstabengruppe zu und schreibt sie richtig (ei, ie, eu, äu, au, sch, st, sp, qu, ck, ch, usw.).
+
+- – schreibt Wörter des erlernten Wortschatzes, einfache Sätze und kurze, einfache Texte in gut lesbarer Schrift.
+
+- – verwendet beim Schreiben eine ökonomische Stifthaltung und erreicht ein möglichst zügiges Schreibtempo.
+
+- – kennt und nutzt die Vorteile einer ordentlichen Heftführung, beispielsweise Hinzufügen des Datums, Beachten von Rändern, Einsatz typographischer Mittel, Schreibrichtung, Orientierung im Heft.
+
+Kompetenzbereich Rechtschreibung
+
+Die Schülerin/der Schüler verfügt über Einsicht in erste orthografische Prinzipien innerhalb ihres/seines produktiven Wortschatzes.
+
+Die Schülerin/der Schüler
+
+- – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
+
+- – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
+
+- – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
+
+Überfachliche Kompetenzen
+
+Lernbereich 3: Sprachlernkompetenz (Sprachlernstrategien)
+
+Kompetenzbereich Sprachlernkompetenz
+
+Die Schülerin/der Schüler wendet Sprachlernstrategien mit Unterstützung und/oder selbstständig an, um Wortschatz und Sprachhandlungsfähigkeit zu erweitern.
+
+Konkrete Sprachlernstrategien finden sich als Kompetenzbeschreibungen der Fertigkeiten und der sprachlichen Mittel (Lernbereiche 1 und 2).
+
+Lernbereich 4: Selbstkompetenz, Soziale Kompetenz, Interkulturelle Handlungsfähigkeit
+
+Kompetenzbereich Selbstkompetenz
+
+Die Schülerin/der Schüler kann ihre/seine Stärken und Fähigkeiten realistisch einschätzen und entsprechend einbringen, übernimmt Eigenverantwortung, zeigt Eigeninitiative und Engagement, hat Zutrauen zu sich selbst und in ihre/seine Sprach(lern)fähigkeiten und ist motiviert, Neues zu lernen oder zu schaffen. Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+
+Kompetenzbereich Soziale Kompetenz
+
+Die Schülerin/der Schüler lernt mit und von anderen, hilft anderen und bittet selbst um Unterstützung, hält vereinbarte Regeln ein, übernimmt Verantwortung und ist konfliktfähig.
+
+Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+
+Kompetenzbereich Interkulturelle Handlungsfähigkeit
+
+Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befähigt.
+
+### Weitere Pflichtgegenstände und verbindliche Übungen
+
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### 2. Oberstufe
+
+### Deutsch in der Deutschförderklasse
+
+Wie in Ziffer 1
+
+### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in den Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen Schülerin bzw. des Schülers.
+
+### Freigegenstände und unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

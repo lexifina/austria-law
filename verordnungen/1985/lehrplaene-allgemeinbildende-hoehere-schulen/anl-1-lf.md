@@ -22,7 +22,7 @@ Wie Anlage A.
 
 ## VIERTER TEIL
 
-## STUNDENTAFEL
+## STUNDENTAFELN
 
 ## 1. UNTERSTUFE
 
@@ -64,7 +64,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186535/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186535/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207246/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207246/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -72,7 +72,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40186535/image002.png |
+| /Dokumente/Bundesnormen/NOR40207246/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -99,6 +99,30 @@ Wie Lehrplan des Gymnasiums, Anlage A.
 ### d) FÖRDERUNTERRICHT
 
 Wie Lehrplan des Gymnasiums, Anlage A.
+
+e) DEUTSCHFÖRDERKLASSE (OBERSTUFE)
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse…………………………. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl………………….. | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Lehrplan der Oberstufe des Gymnasiums, Anlage A.
+
+____________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Gymnasiums mit dritter lebender Fremdsprache am öffentlichen Gymnasium der Stiftung Theresianische Akademie; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Gymnasiums mit dritter lebender Fremdsprache am öffentlichen Gymnasium der Stiftung Theresianische Akademie.
 
 ## FÜNFTER TEIL
 
@@ -144,7 +168,7 @@ Zielniveau in der dritten lebenden Fremdsprache
 
 Die Schülerinnen und Schüler erreichen am Ende der zwölften Schulstufe:
 
-- in der dritten lebenden Fremdsprachen dreijährig in allen Fertigkeitsbereichen das Niveau B1
+– in der dritten lebenden Fremdsprachen dreijährig in allen Fertigkeitsbereichen das Niveau B1
 
 Linguistische Kompetenzen
 
@@ -341,3 +365,11 @@ Wie Anlage A mit folgender Ergänzung in den Didaktischen Grundsätzen: Die Stun
 ## PHYSIK
 
 Wie Anlage A mit folgender Ergänzung in den Didaktischen Grundsätzen: Die Stundensumme in der Oberstufe ist niedriger als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist.
+
+### UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Anlage A, mit folgender Abweichung:
+
+### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

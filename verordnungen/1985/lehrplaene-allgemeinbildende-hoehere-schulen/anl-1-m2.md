@@ -52,9 +52,9 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40197915/image001.png | 30 3) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40207250/image001.png | 30 3) | (IVa) IV (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40197915/image002.png | 7-12 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40207250/image002.png | 7-12 | IV |
 
 | Bewegung und Sport | 12-16 | (IVa) |
 
@@ -63,6 +63,8 @@ Wie Anlage A.
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -83,6 +85,8 @@ ___________________________
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 ### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
@@ -114,15 +118,17 @@ Wie Anlage A.
 
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40197915/image001.png | 30 2) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40207250/image001.png | 30 2) | (IVa) IV (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40197915/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40207250/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
 | Verbindliche Übung |
 
 | Berufsorientierung | x 4) | x 4) | III 5) |
+
+| Digitale Grundbildung | - | x | x | - | x6) | III5) |
 
 | Gesamtwochenstundenzahl | 31 | 33 | 32 | 37 | 133 |
 
@@ -138,9 +144,35 @@ ____________________
 
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
+6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 ### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
+
+3. Deutschförderklassen (Unterstufe)
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1…………………………………... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung.
 
 ### Oberstufe
 
@@ -184,7 +216,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40197915/image004.png |
+| /Dokumente/Bundesnormen/NOR40207250/image004.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -219,6 +251,30 @@ Wie Anlage A.
 ## d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
+
+e) DEUTSCHFÖRDERKLASSEN (OBERSTUFE)
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung.
 
 ## FÜNFTER TEIL
 
@@ -719,6 +775,18 @@ Exemplarische Inhalte
 - – Themenzentrierte Querschnitte
 
 - – Eigenkompositionen
+
+### UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN (Anm. 1)
+
+Wie Anlage A, mit folgender Abweichung:
+
+### Weitere Pflichtgegenstände, Wahlpflichtgegenstände und verbindliche Übungen
+
+Für die weiteren Pflichtgegenstände, Wahlpflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in diesem Abschnitt anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.“
+
+____________________
+
+(Anm. 1: Z 12 der Novelle BGBl. II Nr. 230/2018 lautet: „In Anlage A/m2 Sechster Teil (Lehrpläne der einzelnen Unterrichtsgegenstände) wird nach dem den Pflichtgegenstand Instrumentalunterricht betreffenden Abschnitt eingefügt: ...“. Richtig wäre: „... nach dem den Pflichtgegenstand Instrumentalmusik und Gesang betreffenden Abschnitt ...“.)
 
 ### BILDNERISCHE ERZIEHUNG
 

@@ -56,7 +56,7 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung *) | /Dokumente/Bundesnormen/NOR40082249/image001.jpg | 2 1) | 2 1) | – | – | 4 | (IVa) |
+| Musikerziehung *) | /Dokumente/Bundesnormen/NOR40207259/image001.jpg | 2 1) | 2 1) | – | – | 4 | (IVa) |
 
 | Bildnerische Erziehung *) |
 
@@ -66,7 +66,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 34 | 30 | 33 | 33 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40082249/image002.jpg |
+| /Dokumente/Bundesnormen/NOR40207259/image002.jpg |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -87,6 +87,30 @@ Wie Anlage A, mit folgender Abweichung:
 Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Bildnerische Erziehung” ist einzufügen:
 
 „Sportkunde.... - (2) (2) (2) 4/2 6) III”
+
+### b) Deutschförderklassen
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl………………….. | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage B für das Oberstufenrealgymnasium.
+
+______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung.
 
 ## FÜNFTER TEIL
 

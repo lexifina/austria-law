@@ -58,13 +58,15 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40186565/image001.png | 3-6 | IV |
+| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40207254/image001.png | 3-6 | IV |
 
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 
 | Verbindliche Übungen |
 
 | Berufsorientierung | – | 0-1 | 0-1 | 0-1 | 0-4 4) | III5) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-46) | III5) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -83,6 +85,8 @@ ___________________
 4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+6) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 Freigegenstände, unverbindliche Übungen:
 
@@ -122,13 +126,15 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) 3) Textiles Werken 2) 3) | /Dokumente/Bundesnormen/NOR40186565/image001.png | 2 | 2 | 4 | IV |
+| Technisches Werken 2) 3) Textiles Werken 2) 3) | /Dokumente/Bundesnormen/NOR40207254/image001.png | 2 | 2 | 4 | IV |
 
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 
 | Verbindliche Übung |
 
 | Berufsorientierung | x 3) | x 3) | III4) |
+
+| Digitale Grundbildung | - | x | x | - | x5) | III4) |
 
 | Gesamtwochenstundenzahl | 31 | 33 | 30 | 35 | 129 |
 
@@ -142,6 +148,8 @@ ________________________________
 
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
+5) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 Freigegenstände, unverbindliche Übungen:
 
 Wie Anlage A für das Realgymnasium.
@@ -149,6 +157,30 @@ Wie Anlage A für das Realgymnasium.
 Förderunterricht:
 
 Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in allen Gegenständen nach Maßgabe der Notwendigkeit zur Kompensierung von Versäumnissen aus intensiver Wettkampf- und Trainingsarbeit möglich.
+
+3. Deutschförderklassen (Unterstufe)
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse…………. | 20 | (I) |
+
+| Religion……………………………………… | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1……………………………………. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenzahl………………….. | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Lehrplan des Realgymnasiums, Anlage A.
+
+________________________
+
+1 Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafel der Unterstufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Realgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung.
 
 ### Oberstufe
 
@@ -182,7 +214,7 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40186565/image002.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40186565/image002.png | +1 | (IVa) |
+| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40207254/image002.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40207254/image002.png | +1 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 2 |
 
@@ -192,7 +224,7 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 
 | Summe der Pflichtgegenstände | 33 | 30 | 33 | 33 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40186565/image003.png |
+| /Dokumente/Bundesnormen/NOR40207254/image003.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -227,6 +259,30 @@ Wie Anlage A.
 ### d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
+
+e) DEUTSCHFÖRDERKLASSEN (OBERSTUFE)
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung.
 
 ## FÜNFTER TEIL
 
@@ -851,3 +907,11 @@ Die im Pflichtgegenstand vorgesehenen didaktischen Grundsätze sind im besondere
 Lehrstoff:
 
 Es sind vorzugsweise solche Themen gemeinsam mit den Schülerinnen und Schülern festzulegen, die im Pflichtgegenstand nur in geringem Umfang oder nicht behandelt wurden. Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus im Sinne der Erweiterung sowohl auf die Themenvielfalt als auch auf Umfang und Schwierigkeitsgrad der berücksichtigten Bereiche zu achten. Wissenschaftliche Arbeitsweisen sind verstärkt anzuwenden.
+
+### UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Lehrplan des Realgymnasiums, Anlage A, mit folgender Abweichung:
+
+### Weitere Pflichtgegenstände, Wahlpflichtgegenstände und verbindliche Übungen
+
+Für die weiteren Pflichtgegenstände, Wahlpflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in diesem Abschnitt anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

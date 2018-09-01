@@ -58,7 +58,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40186534/image001.png | - | - | 10+102a) | IV |
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40207236/image001.png | - | - | 10+102a) | IV |
 
 | Textiles Werken | IV |
 
@@ -67,6 +67,8 @@ Wie Anlage A.
 | Verbindliche Übungen |
 
 | Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 3) | III4) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-45) | III4) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -85,6 +87,8 @@ ________________
 3) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+5) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
@@ -122,7 +126,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40186534/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40207236/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 
 | Textiles Werken 2) | - | - |
 
@@ -131,6 +135,8 @@ Wie Anlage A.
 | Verbindliche Übung |
 
 | Berufsorientierung | x 3) | x 3) | III 4) |
+
+| Digitale Grundbildung | - | x | x | - | x5) | III4) |
 
 | Gesamtwochenstundenzahl | 34 | 35 | 35 | 35 | 139 |
 
@@ -144,9 +150,35 @@ _________________
 
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
+5) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
+
+3. Deutschförderklassen (Unterstufe)
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1…………………………………... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenanzahl | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Werkschulheims; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenanzahl.
+
+3 Die Gesamtwochenstundenanzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Werkschulheims.
 
 ## 2. Oberstufe
 
@@ -180,7 +212,7 @@ Wie Anlage A.
 
 | Informatik | 2 | - | - | - | - | 2 | II |
 
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40186534/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40207236/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 
 | Bildnerische Erziehung |
 
@@ -188,7 +220,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40186534/image002.png |
+| /Dokumente/Bundesnormen/NOR40207236/image002.png |
 
 | b) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -282,13 +314,41 @@ e) Unverbindliche Übungen
 
 Wie Anlage A.
 
-| „f) Pflichtpraktikum für die Handwerksausbildung |
+| f) Pflichtpraktikum für die Handwerksausbildung |
 
 | aa) Maschinenbautechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
 
 | bb) Mechatronik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
 
 | cc) Tischlereitechnik | mindestens 2 Wochen zwischen 6. Klasse und 7. Klasse und 2 Wochen zwischen 7. Klasse und 8. Klasse oder mindestens 3 Wochen zwischen 7. Klasse und 8. Klasse |
+
+g) Deutschförderklassen (Oberstufe)
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+Pflichtpraktikum für die Handwerksausbildung:
+
+Wie Abschnitt f)
+
+________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Werkschulheims; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Werkschulheims.
 
 ## FÜNFTER TEIL
 

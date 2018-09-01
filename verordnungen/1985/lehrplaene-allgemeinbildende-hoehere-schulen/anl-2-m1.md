@@ -20,7 +20,7 @@ Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der musisch
 
 Wie Anlage A.
 
-## VIERTER TEIL: STUNDENTAFEL
+## VIERTER TEIL: STUNDENTAFELN
 
 ## a) PFLICHTGEGENSTÄNDE
 
@@ -52,7 +52,7 @@ Wie Anlage A.
 
 | 1) | 1) | 1) | 1) | I |
 
-| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40186568/image001.png | (IVa) 3) |
+| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40207256/image001.png | (IVa) 3) |
 
 | Instrumentalmusik und Gesang *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
 
@@ -66,7 +66,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 35 | 30 | 32 | 33 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40186568/image002.png |
+| /Dokumente/Bundesnormen/NOR40207256/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -83,6 +83,30 @@ _________________________
 3) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
 
 Im übrigen wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalunterricht bzw. mit Bildnerischem Gestalten und Werkerziehung.
+
+### b) Deutschförderklassen
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1……………………... | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+### Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage B für das Oberstufengymnasium mit Instrumentalunterricht bzw. mit Bildnerischem Gestalten und Werkerziehung.
+
+______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung.
 
 ## FÜNFTER TEIL
 
@@ -257,3 +281,11 @@ Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen u
 - – sich mit den eigenen Arbeiten praktisch und reflektorisch in Form einer repräsentativen Werkdokumentation zur anschaulichen und informativen Darstellung der Werkstücke auseinandersetzen
 
 - – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
+
+### UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Anlage A, mit folgender Abweichung:
+
+### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

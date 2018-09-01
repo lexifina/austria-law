@@ -20,11 +20,11 @@ Wie Anlage A.
 
 Wie Anlage A.
 
-## VIERTER TEIL
+## Vierter Teil
 
-## STUNDENTAFEL
+## Stundentafeln
 
-(Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
+### (Gesamtwochenstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
 ### a) PFLICHTGEGENSTÄNDE
 
@@ -180,7 +180,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Zweite lebende Fremdsprache/ Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40197916/image001.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40197916/image001.png | (+2) | III |
+| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40207255/image001.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40207255/image001.png | (+2) | III |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | (III) |
 
@@ -200,7 +200,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40197916/image002.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40197916/image002.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40207255/image002.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40207255/image002.png | (+2) | (IVa) |
 
 | +4 |
 
@@ -210,7 +210,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | (31) | 31 | 28 | 33 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40197916/image003.png |
+| /Dokumente/Bundesnormen/NOR40207255/image003.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -244,7 +244,7 @@ ___________________________
 
 | Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40197916/image001.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40197916/image001.png | (+2) | III |
+| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40207255/image001.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40207255/image001.png | (+2) | III |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
@@ -260,7 +260,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung **) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40197916/image002.png | 2 3) | 2 3) | 4 | /Dokumente/Bundesnormen/NOR40197916/image002.png | (+2) | (IVa) |
+| Musikerziehung **) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40207255/image002.png | 2 3) | 2 3) | 4 | /Dokumente/Bundesnormen/NOR40207255/image002.png | (+2) | (IVa) |
 
 | +4 |
 
@@ -272,7 +272,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | (31) | 33 | 29 | 30 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40197916/image003.png |
+| /Dokumente/Bundesnormen/NOR40207255/image003.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -319,6 +319,26 @@ Wie Anlage A.
 ### d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
+
+e) DEUTSCHFÖRDERKLASSEN
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+
+| Gesamtwochenstundenzahl………………….. | x3 |
+
+_____________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände der Stundentafel des Oberstufenrealgymnasiums entsprechend dem gewählten Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Oberstufenrealgymnasiums.
 
 ## FÜNFTER TEIL
 
@@ -868,11 +888,11 @@ Erweitern und Kürzen von Brüchen. Durchführen der vier Grundrechenoperationen
 
 (zB
 
-/Dokumente/Bundesnormen/NOR40197916/image004.png
+/Dokumente/Bundesnormen/NOR40207255/image004.png
 
 von a =
 
-/Dokumente/Bundesnormen/NOR40197916/image004.png
+/Dokumente/Bundesnormen/NOR40207255/image004.png
 
 . a = 0,75 . a = 75% von a);
 
@@ -884,11 +904,11 @@ Kennen und Anwenden der Vereinbarungen über den Gebrauch von Klammern und über
 
 (zB 1,5 : 2 =
 
-/Dokumente/Bundesnormen/NOR40197916/image005.png
+/Dokumente/Bundesnormen/NOR40207255/image005.png
 
 =
 
-/Dokumente/Bundesnormen/NOR40197916/image004.png
+/Dokumente/Bundesnormen/NOR40207255/image004.png
 
 ).
 
@@ -1421,3 +1441,11 @@ Wie Anlage A.
 ### C) UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A.
+
+### D. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+Wie Anlage B mit folgenden Abweichungen:
+
+### Weitere Pflichtgegenstände und Wahlpflichtgegenstände
+
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

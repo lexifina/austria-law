@@ -60,7 +60,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 3) | /Dokumente/Bundesnormen/NOR40186563/image001.png | 7-12 | (IVa) |
+| Technisches Werken 3) | /Dokumente/Bundesnormen/NOR40207252/image001.png | 7-12 | (IVa) |
 
 | Textiles Werken 3) |
 
@@ -69,6 +69,8 @@ Wie Anlage A.
 | Verbindliche Übungen |
 
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 4) | III 5) |
+
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-46) | III5) |
 
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -87,6 +89,8 @@ _____________________
 4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+
+6) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 ### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
@@ -122,13 +126,15 @@ Wie Anlage A für das Realgymnasium.
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2 3) Textiles Werken 2 3) | /Dokumente/Bundesnormen/NOR40186563/image002.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2 3) Textiles Werken 2 3) | /Dokumente/Bundesnormen/NOR40207252/image002.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
 | Verbindliche Übung |
 
 | Berufsorientierung4) | – | – | x 3) | x 3) | III |
+
+| Digitale Grundbildung | - | x | x | - | x5) | III4) |
 
 | Gesamtwochenstundenzahl | 30 | 32 | 31 | 34 | 127 |
 
@@ -142,9 +148,35 @@ ________________________
 
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 
+5) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 ### Freigegenstände, unverbindliche Übungen, Förderunterricht:
 
 Wie Anlage A.
+
+3. Deutschförderklassen (Unterstufe)
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen1…………………………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+
+| Gesamtwochenstundenzahl…………………... | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik.
 
 ## Oberstufe
 
@@ -199,6 +231,30 @@ Wie Anlage A.
 ### d) FÖRDERUNTERRICHT
 
 Wie Anlage A.
+
+e) DEUTSCHFÖRDERKLASSEN (OBERSTUFE)
+
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| Deutsch in der Deutschförderklasse………….. | 20 | (I) |
+
+| Religion………………………………………. | 2 | (III) |
+
+| Weitere Pflichtgegenstände1………………… | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+
+| Gesamtwochenstundenzahl………………….. | x3 |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Anlage A.
+
+________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+
+2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik.
 
 ## FÜNFTER TEIL
 
@@ -913,3 +969,33 @@ Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundent
 ## D. UNVERBINDLICHE ÜBUNGEN
 
 Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundentafel.
+
+### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+### 1. Unterstufe
+
+### Deutsch in der Deutschförderklasse
+
+Wie Anlage A Sechster Teil Abschnitt F Ziffer 1
+
+### Weitere Pflichtgegenstände und verbindliche Übungen
+
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### 2. Oberstufe
+
+### Deutsch in der Deutschförderklasse
+
+Wie Anlage A Sechster Teil Abschnitt F Ziffer 1
+
+### Weitere Pflichtgegenstände
+
+Für die weiteren Pflichtgegenstände ist der jeweilige Lehrstoff wie in den Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
