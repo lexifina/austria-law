@@ -24,9 +24,9 @@ SCHUL- UND UNTERRICHTSPLANUNG
 
 Siehe Anlage 1.
 
-VIERTER TEIL
+## VIERTER TEIL
 
-STUNDENTAFEL
+## STUNDENTAFELN
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
@@ -56,13 +56,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Bildnerische Erziehung | 5,5-12 |
 
-| Technisches und textiles Werken *4) | 5,5-12 |
+| Technisches und textiles Werken | 5,5-12 |
 
 | Bewegung und Sport | 11-19 |
 
 | Ernährung und Haushalt | 1-4 |
 
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*11) |
 
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -78,9 +80,11 @@ __________________________
 
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
+
+- *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -110,13 +114,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Bildnerische Erziehung | 2 | 1 | 2 | 2 | 7 |
 
-| Technisches und textiles Werken *4) | 2 | 2 | 2 | 2 | 8 |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 
 | Bewegung und Sport | 3 | 3 | 3 | 2 | 11 |
 
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
 
 | Gesamtwochenstundenzahl | 32 | 33 | 32-33 | 33-34 | 131 |
 
@@ -126,13 +132,41 @@ _______________________
 
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
 
+- *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+
 _____________________________
+
+- 3. Stundentafel der Deutschförderklassen
+
+Pflichtgegenstände und verbindliche Übungen:
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+
+| Deutsch in der Deutschförderklasse | 20 |
+
+| Religion | 2 |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
+
+| Gesamtwochenstundenzahl | x*3) |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+
+__________________________
+
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Musikmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Musikmittelschule.
 
 ## FÜNFTER TEIL
 
@@ -307,3 +341,17 @@ Siehe Anlage 1.
 ## D. UNVERBINDLICHE ÜBUNGEN
 
 Siehe Anlage 1.
+
+### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+### DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
+
+Wie Anlage 1 Sechster Teil Abschnitt F
+
+### WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN
+
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

@@ -26,7 +26,7 @@ Siehe Anlage 1.
 
 ## VIERTER TEIL
 
-## STUNDENTAFEL
+## STUNDENTAFELN
 
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 
@@ -56,13 +56,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Bildnerische Erziehung | 2- 12 |
 
-| Technisches und textiles Werken *4) | 2- 12 |
+| Technisches und textiles Werken | 2- 12 |
 
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 46-48 |
 
 | Ernährung und Haushalt | 1-4 |
 
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*11) |
 
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 
@@ -80,9 +82,11 @@ _________________________
 
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindliche vorzulegen.
+
+- *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
@@ -112,13 +116,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Bildnerische Erziehung | - | 1 | - | 1 | 2 |
 
-| Technisches und textiles Werken *4) | 1 | 1 | 1 | 1 | 4 |
+| Technisches und textiles Werken | 1 | 1 | 1 | 1 | 4 |
 
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 12 | 12 | 11 | 12 | 47 |
 
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
 
 | Gesamtwochenstundenzahl | 32 | 34 | 34-35 | 36-37 | 137 |
 
@@ -130,17 +136,45 @@ ___________________________
 
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
 
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindlich vorzulegen.
+
+- *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 
 _______________________________________________________________
 
 Bemerkungen zu den Stundentafeln: Wie in Anlage 1, mit dem Zusatz:
 
 - 5) Die Schülerinnen und Schüler von Neuen Skimittelschulen können in die Regelklassen der Neuen Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
+
+- 3. Stundentafel der Deutschförderklassen
+
+Pflichtgegenstände und verbindliche Übungen:
+
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+
+| Deutsch in der Deutschförderklasse | 20 |
+
+| Religion | 2 |
+
+| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
+
+| Gesamtwochenstundenzahl | x*3) |
+
+Freigegenstände und unverbindliche Übungen:
+
+Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+
+____________________
+
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+
+*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Skimittelschule.
 
 ## FÜNFTER TEIL
 
@@ -154,7 +188,7 @@ Siehe Anlage 1.
 
 ## A. PFLICHTGEGENSTÄNDE
 
-Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Normalform stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musikerziehung, Bildnerische Erziehung, Technisches bzw. Textiles Werken sowie Ernährung und Haushalt sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden und eine entsprechende Auswahl und Gewichtung zu treffen. Darüber hinaus sind im Schwerpunktfach Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
+Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Normalform stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken sowie Ernährung und Haushalt sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden und eine entsprechende Auswahl und Gewichtung zu treffen. Darüber hinaus sind im Schwerpunktfach Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
 
 Der Lehrplan für den Pflichtgegenstand Bewegung und Sport lautet:
 
@@ -333,3 +367,17 @@ Siehe Anlage 1.
 ## D. UNVERBINDLICHE ÜBUNGEN
 
 Siehe Anlage 1.
+
+### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+
+### DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
+
+Wie Anlage 1 Sechster Teil Abschnitt F
+
+### WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN
+
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
+
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
