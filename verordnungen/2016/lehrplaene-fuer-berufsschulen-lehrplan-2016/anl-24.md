@@ -62,7 +62,7 @@ Das Stundenausmaß für den Religionsunterricht beträgt an
 
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
 
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 
@@ -226,19 +226,7 @@ Im Unterricht ist zu jeder Zeit ein höchstmögliches Maß an Sicherheit der Sch
 
 ### X. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-(Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012)
-
-- 1. Katholischer Religionsunterricht
-
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idgF.
-
-- 2. Evangelischer Religionsunterricht
-
-Die Bekanntmachung BGBl. II Nr. 130/2009 (Lehrplan für den Evangelischen Religionsunterricht an berufsbildenden mittleren und höheren Schulen) findet mit der Maßgabe Anwendung, dass Themenbereiche aus jeder Kompetenz A – H einer dem Lehrberuf und den jeweiligen Lehrgangsformen entsprechenden Verteilung von der Lehrperson nach eigenem Ermessen ausgewählt werden sollen.
-
-- 3. Islamischer Religionsunterricht
-
-Siehe die Bekanntmachung BGBl. II Nr. 234/2011.
+Siehe Anlage Rel-LP.
 
 ### XI. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
@@ -262,7 +250,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
+Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz 1987. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
 
 ### Kompetenzbereich Leben in der Gesellschaft
 
@@ -736,9 +724,7 @@ Die Schülerinnen und Schüler
 
 - – kennen die berufsspezifischen Sicherheitsbestimmungen und -vorschriften und können Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz, zum Brand- und Explosionsschutz sowie zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- – kennen berufseinschlägige Umwelt- und Qualitätsstandards und sind in der Lage, Maßnahmen für den Umgang mit gefährlichen Arbeitsstoffen aufzuzeigen,
-
-- – können die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten beschreiben,
+- – kennen berufseinschlägige Umwelt- und Qualitätsstandards und sind in der Lage, Gefahren zu erkennen,
 
 - – kennen chemische Elemente, können diese im Periodensystem einordnen und dessen Struktur sowie die darin enthaltenen Informationen erklären,
 
@@ -754,7 +740,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Ergonomie. Chemische Elemente. Atombau und Periodensystem. Chemische Bindungen. Radioaktivität. Chemische Reaktionen. Anorganische und organische Verbindungen und Verbindungsgruppen. Systematik. Projektplanung. Projektspezifische Arbeitsaufträge.
+Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Chemische Elemente. Atombau und Periodensystem. Chemische Bindungen. Radioaktivität. Chemische Reaktionen. Anorganische und organische Verbindungen und Verbindungsgruppen. Systematik. Projektspezifische Arbeitsaufträge.
 
 ### Kompetenzbereich Chemische Technologie
 
@@ -764,9 +750,7 @@ Die Schülerinnen und Schüler
 
 - – kennen die berufsspezifischen Sicherheitsbestimmungen und -vorschriften und können Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz, zum Brand- und Explosionsschutz sowie zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
-- – kennen berufseinschlägige Umwelt- und Qualitätsstandards und sind in der Lage, Maßnahmen für den Umgang mit gefährlichen Arbeitsstoffen aufzuzeigen,
-
-- – können die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten beschreiben,
+- – kennen berufseinschlägige Umwelt- und Qualitätsstandards und sind in der Lage, Gefahren zu erkennen,
 
 - – können ausgehend von technischen Verfahrensbeschreibungen die der Herstellung und Anwendung von anorganischen und organischen Stoffen zugrundeliegenden chemischen Vorgänge beschreiben,
 
@@ -774,7 +758,7 @@ Die Schülerinnen und Schüler
 
 ### Lehrstoff:
 
-Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Ergonomie. Technische Herstellung und Anwendung von organischen und anorganischen Stoffen. Projektspezifische Arbeitsaufträge.
+Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Technische Herstellung und Anwendung von organischen und anorganischen Stoffen. Projektspezifische Arbeitsaufträge.
 
 ### Kompetenzbereich Technische und rechtliche Dokumentation
 
@@ -782,11 +766,11 @@ Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qua
 
 Die Schülerinnen und Schüler können
 
-- – berufsspezifische Datenblätter lesen sowie daraus Maßnahmen ableiten und begründen,
+- – berufsspezifische Datenblätter lesen sowie anhand dieser Maßnahmen ableiten und begründen,
 
-- – Unterlagen zur technischen Herstellung von anorganischen und organischen Stoffen lesen und interpretieren sowie daraus sowohl sicherheits- als auch qualitätsrelevante Maßnahmen ableiten,
+- – Unterlagen zur technischen Herstellung von anorganischen und organischen Stoffen lesen und interpretieren sowie anhand dieser sowohl sicherheits-, prozess- als auch qualitätsrelevante Maßnahmen ableiten,
 
-- – mögliche Einsatzbereiche für anorganischen und organischen Stoffen und Stoffgemischen aufgrund der enthaltenen Chemikalien aufzeigen und erklären,
+- – mögliche Einsatzbereiche für anorganische und organische Stoffe und Stoffgemische aufgrund der enthaltenen Chemikalien aufzeigen und erklären,
 
 - – projektspezifische Arbeitsaufträge durchführen.
 
@@ -803,6 +787,8 @@ Datenblätter. Technische Unterlagen. Projektspezifische Arbeitsaufträge.
 Die Schülerinnen und Schüler
 
 - – kennen die berufsspezifischen Sicherheitsbestimmungen und -vorschriften und können Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz, zum Brand- und Explosionsschutz sowie zur Vermeidung von berufsspezifischen Erkrankungen erklären,
+
+- – kennen berufseinschlägige Umwelt- und Qualitätsstandards und sind in der Lage, Maßnahmen für den Umgang mit gefährlichen Arbeitsstoffen aufzuzeigen,
 
 - – können die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten beschreiben,
 
@@ -836,6 +822,8 @@ Die Schülerinnen und Schüler
 
 - – kennen die berufsspezifischen Sicherheitsbestimmungen und -vorschriften und können Maßnahmen zum Schutz der persönlichen Gesundheit am Arbeitsplatz sowie zum Brand- und Explosionsschutz und zur Vermeidung von berufsspezifischen Erkrankungen erklären,
 
+- – kennen berufseinschlägige Umwelt- und Qualitätsstandards und sind in der Lage, Maßnahmen für den Umgang mit gefährlichen Arbeitsstoffen aufzuzeigen,
+
 - – können die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten beschreiben,
 
 - – kennen berufsspezifische Werk- und Einsatzstoffe, können deren Eigenschaften und Verwendungsmöglichkeiten beschreiben sowie eine Auswahl treffen und begründen,
@@ -844,17 +832,19 @@ Die Schülerinnen und Schüler
 
 - – kennen mess- und regeltechnische Grundlagen, können geeignete Messverfahren und Regeleinrichtungen anwendungsbezogen auswählen sowie deren Einsatz erklären,
 
+- – können Steuerungsabläufe erklären und die vernetzte Datenübertragung prozessleittechnisch nachvollziehen,
+
 - – können projektspezifische Arbeitsaufträge durchführen.
 
 Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Ergonomie. Werk- und Einsatzstoffe. Apparate, Fördereinrichtungen und Anlagen. Mess- und Regeltechnik. Projektspezifische Arbeitsaufträge.
+Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Ergonomie. Werk- und Einsatzstoffe. Apparate, Fördereinrichtungen und Anlagen. Mess-, Steuerungs- und Regeltechnik. Datenübertragung. Projektspezifische Arbeitsaufträge.
 
 ### Lehrstoff der Vertiefung:
 
-Apparate, Fördereinrichtungen und Anlagen. Mess- und Regeltechnik.
+Apparate, Fördereinrichtungen und Anlagen. Mess-, Steuerungs- und Regeltechnik. Datenübertragung.
 
 ### Kompetenzbereich Technische und rechtliche Dokumentation
 
@@ -888,13 +878,13 @@ Die Schülerinnen und Schüler können
 
 - – Zusammenhänge zwischen Masse, Volumen, Dichte und Stoffmenge erklären, Berechnungen zu diesen Größen durchführen sowie die Ergebnisse in geeigneten Einheiten angeben,
 
-- – chemische Formeln mit Hilfe der Wertigkeiten von Atomen bilden sowie Stoff- und Elektronenbilanzen zu chemischen Reaktionsgleichungen erstellen,
+- – chemische Formeln mit Hilfe der Wertigkeiten von Atomen bilden sowie Stoffbilanzen zu chemischen Reaktionsgleichungen erstellen,
 
 - – Gehaltsgrößen von Stoffgemischen definieren und berechnen sowie Umrechnungen zwischen diesen durchführen,
 
 - – Mischungsrechnungen durchführen und die Ergebnisse auf Plausibilität überprüfen,
 
-- – Umsatzberechnungen sowohl für Reinstoffe als auch für Gemische durchführen,
+- – Umsatzberechnungen sowohl für Reinstoffe als auch für Gemische durchführen und Prozessumsätze berechnen,
 
 - – Berechnungen zur Volumetrie und Gravimetrie durchführen sowie die Ergebnisse interpretieren,
 
@@ -940,7 +930,7 @@ Chemische Berechnungen. Physikalische Berechnungen.
 
 Die Schülerinnen und Schüler können
 
-- – qualitätsrelevante Messergebnisse statistisch darstellen und präsentieren sowie Fehlerberechnungen durchführen und deren Ergebnisse bewerten,
+- – qualitätsrelevante Messergebnisse statistisch darstellen und auf Plausibilität prüfen,
 
 - – statistische Methoden im Rahmen der Qualitätssicherung anwenden,
 
@@ -1004,17 +994,17 @@ Die Schülerinnen und Schüler können
 
 - – berufsspezifische Arbeiten in ergonomisch richtiger Haltung ausführen,
 
-- – berufseinschlägige Laborgeräte, Laborapparate und Laboreinrichtungen unter Berücksichtigung von Sicherheitsmaßnahmen einsetzen und instand halten,
+- – berufseinschlägige Geräte, Apparate und Einrichtungen unter Berücksichtigung von Sicherheitsmaßnahmen einsetzen, bedienen und instand halten,
 
 - – berufsspezifische Mess- und Prüfinstrumente fachgerecht einsetzen und instand halten sowie Mess- und Prüfergebnisse dokumentieren und interpretieren,
 
-- – Regelkreise und Steuerelemente fachgerecht bedienen und überwachen sowie verfahrenstechnische Operationen durchführen,
+- – sowohl Regelkreise und Steuerelemente als auch die benötigten Armaturen mit den dazugehörigen Hilfsenergien fachgerecht bedienen und überwachen sowie verfahrenstechnische Operationen durchführen,
 
 - – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
-Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Ergonomie. Laborgeräte, Laborapparate und Laboreinrichtungen. Mess- und Prüfinstrumente. Regelkreise. Steuerung. Verfahrenstechnische Grundoperationen. Projektspezifische Arbeitsaufträge.
+Sicherheitsbestimmungen und vorschriften. Gesundheitsförderung. Umwelt- und Qualitätsstandards. Ergonomie. Geräte, Apparate und Einrichtungen. Mess- und Prüfinstrumente. Regelkreise. Steuerung. Verfahrenstechnische Grundoperationen. Projektspezifische Arbeitsaufträge.
 
 ### Kompetenzbereich Technische und rechtliche Dokumentation
 
@@ -1028,13 +1018,13 @@ Die Schülerinnen und Schüler können
 
 - – Produktionsschemata und Verfahrensfließbilder interpretieren sowie zu vorgegebenen Prozessabläufen Versuchsskizzen, Block- und Verfahrensfließbilder anfertigen,
 
-- – Versuche unter Einbeziehung von Maßnahmen zur Qualitätssicherung planen, vorbereiten, durchführen, dokumentieren sowie die Ergebnisse darstellen, auswerten und präsentieren,
+- – Prozesse unter Einbeziehung von Maßnahmen zur Qualitätssicherung und Prozessführung planen, vorbereiten, durchführen, dokumentieren sowie die Ergebnisse darstellen, auswerten und präsentieren,
 
 - – projektspezifische Arbeitsaufträge durchführen.
 
 ### Lehrstoff:
 
-Grenzwerte. Arbeitsplatzgestaltung und evaluierung. Versuchsskizzen. Produktionsschemata, Block- und Verfahrensfließbilder. Qualitätssicherung. Projektspezifische Arbeitsaufträge.
+Grenzwerte. Arbeitsplatzgestaltung und evaluierung. Versuchsskizzen. Produktionsschemata, Block- und Verfahrensfließbilder. Qualitätssicherung. Prozessführung. Projektspezifische Arbeitsaufträge.
 
 ### PROJEKTLABOR
 

@@ -222,19 +222,7 @@ Im Unterricht ist zu jeder Zeit ein höchstmögliches Maß an Sicherheit der Sch
 
 ### X. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-(Bekanntmachungen gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012)
-
-- 1. Katholischer Religionsunterricht
-
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idgF.
-
-- 2. Evangelischer Religionsunterricht
-
-Die Bekanntmachung BGBl. II Nr. 130/2009 (Lehrplan für den Evangelischen Religionsunterricht an berufsbildenden mittleren und höheren Schulen) findet mit der Maßgabe Anwendung, dass Themenbereiche aus jeder Kompetenz A – H einer dem Lehrberuf und den jeweiligen Lehrgangsformen entsprechenden Verteilung von der Lehrperson nach eigenem Ermessen ausgewählt werden sollen.
-
-- 3. Islamischer Religionsunterricht
-
-Siehe die Bekanntmachung BGBl. II Nr. 234/2011.
+Siehe Anlage Rel-LP.
 
 ### XI. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFF DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
@@ -710,7 +698,7 @@ Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebo
 
 ### Lehrstoff:
 
-Unternehmensgesetzbuch. Gewerbeordnung. Unternehmensgründung. Aufzeichnungen. Lagerkennzahlen. Einnahmen-Ausgaben-Rechnung. Warenwirtschaft. Kalkulation. Preisauszeichnung. Steuern und Abgaben.
+Unternehmensgesetzbuch. Gewerbeordnung. Unternehmensgründung. Marketing. Aufzeichnungen. Lagerkennzahlen. Einnahmen-Ausgaben-Rechnung. Warenwirtschaft. Kalkulation. Preisauszeichnung. Steuern und Abgaben.
 
 ### Lehrstoff der Vertiefung:
 
