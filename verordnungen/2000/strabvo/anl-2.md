@@ -28,4 +28,6 @@ Inhalt
 
 - 12. Sondersignale .......................................................................................................................... So
 
-(Anm.: Signale sind als PDF dokumentiert.)
+(Anm.: Signale sind als PDF dokumentiert.
+
+Z 66 der Novelle BGBl. II Nr. 127/2018 konnte nicht eingearbeitet werden und lautet: „In der Anlage 2 entfällt zum Signal mit der Bezeichnung „Ek 0“ in der Spalte „Bedeutung“ die Wortfolge „Weiterfahrt nur, wenn es die Verkehrslage erlaubt“.“)
