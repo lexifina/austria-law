@@ -1,4 +1,4 @@
-### Anhang III/2011
+### Anhang III/2018
 
 ### LISTE KREBSERZEUGENDER ARBEITSSTOFFE
 
@@ -22,6 +22,8 @@ Benzol
 
 Bis(chlormethyl)ether
 
+1,3 Butadien
+
 C.I. Pigment Black 25
 
 C.I. Pigment Yellow 157
@@ -40,7 +42,7 @@ Monochlordimethylether
 
 2-Naphthylamin und seine Salze
 
-Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxide und Nickelcarbonat) und Stäube, Rauch oder Nebel von Nickelverbindungen und Nickellegierungen
+Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxide, Nickelchromat und Nickelcarbonat) und Stäube, Rauch oder Nebel von Nickelverbindungen und Nickellegierungen
 
 Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
 
@@ -72,6 +74,8 @@ o-Aminoazotoluol
 
 Ammoniumdichromat
 
+Anthrachinon
+
 Antimontrioxid
 
 Auramin und seine Salze
@@ -102,8 +106,6 @@ Bromethan
 
 Bromethen
 
-1,3-Butadien
-
 2,4-Butansulton
 
 C.I. Basic Red 9
@@ -124,6 +126,12 @@ Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid,
 
 Cadmiumsulfat, Cadmiumsulfid und andere bioverfügbare Verbindungen
 
+Cadmiumcarbonat
+
+Cadmiumhydroxid
+
+Cadmiumnitrat
+
 p-Chloranilin
 
 p-Chlorbenzotrichlorid
@@ -140,9 +148,9 @@ N-Chlorformyl-morpholin
 
 Chlorierte Dibenzodioxine und -furane α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
 
-Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
+Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Bleichromat, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Strontiumchromat.
 
-Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bleichromat (s. III B), Bariumchromat [aber Zinkchromat in A 1].
+Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bariumchromat [aber zBZinkchromat in A 1].
 
 Chrysen
 
@@ -196,6 +204,8 @@ Dichloracetylen
 
 1,2-Dichlorethan
 
+1,2-Dichlorpropan
+
 1,3-Dichlor-2-propanol
 
 E- und Z-1,3-Dichlorpropen (cis- und trans-)
@@ -236,6 +246,8 @@ Dinitrotoluole (Isomerengemische)
 
 R- 2,3 Epoxy-1-Propanol
 
+2,3 Epoxypropylmethacrylat
+
 Ethylcarbamat
 
 Ethyl-1-(2,4-dichlorphenyl)-5-(trichlormethyl)-1H-1,2,4-triazol-3-carboxylat
@@ -247,6 +259,8 @@ Ethylenoxid
 Formaldehyd
 
 Furan
+
+Galliumarsenid
 
 Glycidyltrimethylammoniumchlorid
 
@@ -261,6 +275,8 @@ Hydrazin, Hydrazinsalze und Verbindungen (z. B. Hydrazinbis(3-carboxy-4-hydroxyb
 Hydrazobenzol
 
 6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-[4-(phenylazo)phenylazo]-1,2-dihydro-3-pyridincarbonitril
+
+(6-(4-Hydroxy-3-(2-methoxyphenylazo)-2-sulfonato-7-naphthylamino)-1,3,5-triazin-2,4-diyl)bis[(amino-1-methylethyl)-ammonium]format
 
 Indeno[1,2,3-cd]pyren
 
@@ -287,6 +303,12 @@ Methylazoxymethylacetat
 4,4’-Methylen-bis(2-chloranilin) und seine Salze
 
 4,4’-Methylen-bis(N,N-dimethylanilin)
+
+(Methylenbis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridin-5,3-diyl)))-1,1’- dipyridiniumdichloriddihydrochlorid
+
+N,N’-Methylendimorpholin
+
+Methylhydrazin
 
 1-Methyl-3-nitro-1-nitrosoguanidin
 
@@ -410,6 +432,8 @@ Acid Violet 49
 
 Aldrin
 
+Ammoniumnonadecafluordecanoat
+
 Anilin
 
 Anilin, Salze von
@@ -450,9 +474,11 @@ C.I. Disperse Yellow 3
 
 C.I. Solvent Yellow 14
 
-Captan (ISO)
-
 Carbaryl (ISO)
+
+Carbetamid (ISO)
+
+Captan (ISO)
 
 Chloracetaldehyd
 
@@ -478,6 +504,8 @@ Chlormethan
 
 1-Chlor-4-nitrobenzol
 
+Chlorophen
+
 Chlorparaffine (bestimmte technische Produkte)
 
 3-Chlorpropen (Allylchlorid)
@@ -493,6 +521,8 @@ Chlortoluron (ISO)
 Chromcarbonyl
 
 Cinidon-Ethyl (ISO)
+
+Cyanamid
 
 DDT (1,1,1-Trichlor-2,2 bis-(4-chlorphenyl)-ethan)
 
@@ -568,8 +598,6 @@ Heptachlorepoxid
 
 Hydroxylamin und seine Salze (z. B. Hydroxylamindihydrogenphosphat, Hydroxylaminphosphat, Hydroxylammoniumhydrogensulfat, Hydroxylammoniumchlorid, Hydroxylammoniumnitrat, Hydroxylamin-4-methylbenzolsulfonat, Bis(hydroxylammonium)sulfat)
 
-(6-(4-Hydroxy-3-(2-methoxyphenylazo)-2-sulfonato-7-naphthylamino)-1,3,5-triazin-2,4-diyl)bis[(amino-1-methylethyl)-ammonium]format
-
 N-Hydroxymethyl-2-chloracetamid
 
 Iprodion (ISO)
@@ -592,10 +620,6 @@ Mepanipyrim
 
 4,4’-Methylenbis(2-ethylanilin)
 
-8 von 9
-
-(Methylenbis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridin-5,3-diyl)))-1,1’- dipyridiniumdichloriddihydrochlorid
-
 Mirex
 
 Molinat (ISO)
@@ -612,6 +636,8 @@ Naphthalin
 
 1-(1-Naphthylmethyl)-quinolinium-chlorid
 
+Natriumnonadecafluordecanoat
+
 2-Nitro-4-aminophenol
 
 Nitrobenzol
@@ -624,9 +650,17 @@ Nitropyrene (Mono-, Di-, Tri-, Tetra) (Isomere)
 
 5-Nitro-o-toluidin-Hydrochlorid
 
+Nonadecafluordecansäure
+
 Ozon
 
 Pentachlorethan
+
+Perfluornonansäure
+
+Perfluornonansäure und ihre Natriumsalze
+
+Perflournonansäure und ihre Ammoniumsalze
 
 Perfluoroctansäure und ihre Salze, z. B.: Kaliumperfluoroctansulfonat, Diethanolaminperfluor-octansulfonat, Ammoniumperfluoroctansulfonat, Lithiumperfluoroctansulfonat
 
@@ -650,13 +684,19 @@ Tepraloxydim (ISO)
 
 Tetrachlorethen
 
-Tetrachlormethan
+Tetrachlormethan (R 10)
 
 2,2’-((3,3’',5,5’'-Tetramethyl-(1,1’-biphenyl)-4,4’-diyl)-bis(oxymethylen))-bis-oxiran
 
+Tetrahydrofuran
+
+Thiacloprid (ISO)
+
 Thioharnstoff
 
-p-Toluidin p-Toluidin, Salze (z. B. p-Toluidiniumchlorid, p-Toluidinsulfat)
+p-Toluidin
+
+p-Toluidin, Salze (z. B. p-Toluidiniumchlorid, p-Toluidinsulfat)
 
 m-Tolylidendiisocyanat
 
@@ -688,38 +728,38 @@ Vinylacetat
 
 ### C Krebserzeugende Stoffgruppen und Stoffgemische
 
-| 1) | Aromatenextrakte aus Erdöldestillaten gelten als eindeutig krebserzeugend. |
+- 1) Aromatenextrakte aus Erdöldestillaten gelten als eindeutig krebserzeugend.
 
-| 2) | Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend. |
+- 2) Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend.
 
-| 3) | Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend. |
+- 3) Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend.
 
-| 4) | Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend. |
+- 4) Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend.
 
-| 5) | Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe. |
+- 5) Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
 
-| 6) | Stäube von in Anhang V genannten Hölzern gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. |
+- 6) Stäube von in Anhang V genannten Hölzern gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
 
-| 7) | Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend. |
+- 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
 
-| 8) | Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen |
+- 8) Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen
 
-| 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte. |
+- 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder
 
-| 9) | Isopropylöl (Rückstand aus der iso-Propanol-Herstellung) gilt als Arbeitsstoff mit begründetem Verdacht auf krebserzeugendes Potential, außer es trifft 8.1. zu. |
+- 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte.
 
-| 10) | Kühlschmierstoffe, die Nitrit oder nitritliefernde Verbindungen und Reaktionspartner für die Nitrosaminbildung enthalten, gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. |
+- 9) Isopropylöl (Rückstand aus der iso-Propanol-Herstellung) gilt als Arbeitsstoff mit begründetem Verdacht auf krebserzeugendes Potential, außer es trifft 8.1. zu.
 
-| 11) | Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt: |
+- 10) Kühlschmierstoffe, die Nitrit oder nitritliefernde Verbindungen und Reaktionspartner für die Nitrosaminbildung enthalten, gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
 
-| a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt. |
+- 11) Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt:
 
-| b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt. |
+  - a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt.
 
-| c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht. |
+  - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt.
 
-| d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. |
+  - c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht.
 
-| Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend. |
+  - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend.
 
-| 12) | o-Tolidin basierte Farbstoffe |
+- 12) o-Tolidin basierte Farbstoffe

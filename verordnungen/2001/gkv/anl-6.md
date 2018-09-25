@@ -1,16 +1,22 @@
-### Anhang VI/2011
+### Anhang VI/2018
 
-### LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE
+## LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE
 
-### Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe
+## Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe
 
-### Liste F: Kann die Fruchtbarkeit beeinträchtigen
+## Liste F: Kann die Fruchtbarkeit beeinträchtigen
 
 Ammoniumdichromat
 
 Benomyl (ISO)
 
 Benzo[a]pyren
+
+1,2-Benzoldicarbonsäure, Di-C6–8-verzweigte Alkylester, C7-reich
+
+Bisphenol A
+
+Blei und seine Verbindungen außer Bleiarsenat, Bleichromat, Bleichromatoxid und Alylbleiverbindungen
 
 Boroxid
 
@@ -44,6 +50,8 @@ Cobalt(II)-nitrat
 
 Dibutylzinndichlorid, DBTC
 
+Dibutylzinndilaurat
+
 Diethylenglykoldimethylether
 
 N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]-acetamid
@@ -58,6 +66,8 @@ Droloxifen
 
 (R)-2,3-Epoxy-1-propanol
 
+2,3-Epoxypropylmethacrylat
+
 3-(1,2-Ethandiylacetale)-estra-5(10),9(11)-dien-3,17-dion, zyklisch
 
 2-Ethoxyethanol
@@ -67,6 +77,8 @@ Droloxifen
 4-Ethoxyphenyl(3-(4-fluor-3-phenoxyphenyl)-propyl)dimethylsilan, Silafluofen
 
 3-Ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidin
+
+Galliumarsenid
 
 4,4-Isobutylethyliden-diphenol
 
@@ -80,9 +92,13 @@ Methoxyessigsäure
 
 2-Methoxyethylacetat
 
+2-Methyl-1-(4-methylthiophenyl)-2-morpholinopropan-1-on
+
 Natriumchromat
 
 Natriumdichromat
+
+Nitrobenzol
 
 Oxadiargyl (ISO)
 
@@ -94,17 +110,25 @@ Di-n-pentylphthalat
 
 Di-sec-octylphthalat
 
-Tri-n-butylzinn-verbindungen
+Thiacloprid (ISO)
+
+Triadimenol
+
+Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
 
 1,2,3-Trichlorpropan
 
+Tris(2-chlorethyl)phosphat
+
 Vinclozolin (ISO)
 
-### Liste D: Kann das Kind im Mutterleib schädigen
+## Liste D: Kann das Kind im Mutterleib schädigen
 
 2-(2-Aminoethylamino)-ethanol, AEEA
 
 Ammoniumdichromat
+
+Ammoniumnonadecafluordecanoat
 
 Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
 
@@ -113,6 +137,8 @@ Azafenidin (ISO)
 Benomyl (ISO)
 
 Benzo[a]pyren
+
+1,2-Benzoldicarbonsäure, Di-C7-11-verzweigte und lineare Alylester
 
 Binapacryl (ISO)
 
@@ -152,13 +178,21 @@ Cadmiumsulfat
 
 Carbendazim (ISO)
 
+Carbetamid (ISO)
+
+Chinolin-8-ol
+
 Chlor-N,N-dimethyl-formiminiumchlorid
 
 Chlorierte Biphenyle
 
 Cycloheximid (ISO)
 
+Cyproconazol (ISO)
+
 Dibutylzinndichlorid, DBTC
+
+Dibutylzinndilaurat
 
 1,2-Diethoxyethan
 
@@ -182,6 +216,8 @@ Dinoseb (ISO), seine Salze und Ester
 
 Dinoterb (ISO), seine Salze und Ester
 
+Epoxiconazol (ISO)
+
 Etacelasil (ISO)
 
 2-Ethoxyethanol
@@ -201,6 +237,8 @@ Flusilazol (ISO)
 Formamid
 
 2-[2-hydroxy-3-(2-chlor-phenyl)carbamoyl-1-naphthylazo]-7-[2-hydroxy-3-(3-methyl-phenyl)carbamoyl-1-naphthylazo]fluoren-9-on
+
+Imidazol
 
 Kaliumdichromat
 
@@ -228,9 +266,15 @@ Methylazoxymethylacetat
 
 N-Methylformamid
 
+2-Methyl-1-(4-methylthiophenyl)-2-morpholinopropan-1-on
+
+N-Methyl-2-pyrrolidon
+
 Natriumchromat
 
 Natriumdichromat
+
+Natriumnonadecafluordecanoat
 
 Natriumperborat
 
@@ -238,9 +282,17 @@ Nickelverbindungen (z. B. Nickeldichlorid, Nickeldifluorid)
 
 Nitrofen (ISO)
 
+Nonadecafluordecansäure
+
 Octabromdiphenylether
 
 Pentachlorphenol und seine Salze
+
+Perfluornonansäure
+
+Perfluornonansäure und ihre Natriumsalze
+
+Perfluornonansäure und ihre Ammoniumsalze
 
 Perfluoroctansäure und ihre Salze
 
@@ -253,6 +305,8 @@ Benzyl-n-butylphthalat
 Bis(2-methoxyethyl)-phthalat
 
 Dibutylphthalat
+
+Dicyclohexylphthalat
 
 Diisobutylphthalat
 
@@ -270,17 +324,25 @@ Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
 
 Tetrahydrothiopyran-3-carboxaldehyd
 
+Thiacloprid (ISO)
+
+Triadimenol
+
 Tridemorph (ISO)
 
 Triethylenglykol-Dimethylether, TEGDME
+
+Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
 
 Vinclozolin (ISO)
 
 Warfarin (ISO) und seine Isomere
 
-### Arbeitsstoffe mit begründetem Verdacht auf fortpflanzungsgefährdendes Potential
+Zinnverbindungen, organische
 
-### Liste f: Kann vermutlich die Fruchtbarkeit beeinträchtigen
+## Arbeitsstoffe mit begründetem Verdacht auf fortpflanzungsgefährdendes Potential
+
+## Liste f: Kann vermutlich die Fruchtbarkeit beeinträchtigen
 
 N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5-diethylaminophenyl]-acetamid
 
@@ -294,6 +356,8 @@ Acrylamid
 
 2-{4-(2-Ammoniopropyl-amino)-6-[4-hydroxy-3-(5-methyl-2-methoxy-4-sulfamoylphenylazo)-2-sulfonatonaphth-7-ylamino]-1,3,5-triazin-2-ylamino}-2-aminopropyl-hydroformiat
 
+Ammoniumnonadecafluordecanoat
+
 Androsta-1,4,9(11)-trien-3,17-dion
 
 Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
@@ -302,13 +366,11 @@ Azafenidin (ISO)
 
 Benfuracarb (ISO)
 
+1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
+
 Benzyl-2,4-dibrom-butanoat
 
 Bis(5cyclopenta-1,3-dienid-bis(2,6-difluor-3-(1H-pyrrol-1-yl)phenolid)titan(IV)
-
-Bisphenol A
-
-Blei und seine Verbindungen
 
 Blei(II)-acetat
 
@@ -332,6 +394,8 @@ Bleitetramethyl
 
 Butroxydim (ISO)
 
+p-tert-Butylphenol
+
 2-(4-tert-Butylphenyl)-ethanol
 
 C.I. Pigment Yellow 34
@@ -354,9 +418,13 @@ p-Chlorbenzotrichlorid
 
 1-Chlor-2-nitrobenzol
 
+Chlorophen
+
 4-[(3-Chlorphenyl)(1H-imidazol-1-yl)methyl]-1,2-benzoldiamin-dihydrochlorid
 
 Chromtrioxid (Chrom(VI)-oxid)
+
+Cyanamid
 
 Cyclohexylamin
 
@@ -373,8 +441,6 @@ Diammonium-1-hydroxy-2-(4-(4-carboxyphenylazo)-2,5-dimethoxyphenyl-azo)-7-amino-
 N,N’-Dihexadecyl-N,N’-bis(2-Hydroxyethyl)-propandiamid
 
 (S)-2,3-Dihydro-1H-indol-2-carbonsäure
-
-N,N-Dimethylacetamid
 
 Dimethylpropylenharnstoff
 
@@ -408,11 +474,13 @@ Molinat (ISO)
 
 Natriumperborat
 
-Nitrobenzol
+Natriumnonadecafluordecanoat
 
 2-Nitro-4-methylsulfonyl-toluol
 
 o-Nitrotoluol
+
+Nonadecafluordecansäure
 
 Nonylphenol
 
@@ -426,6 +494,12 @@ Octamethylcyclotetrasiloxan
 
 4,4’-Oxydianilin
 
+Perfluornonansäure
+
+Perfluornonansäure und ihre Natriumsalze
+
+Perfluornonansäure und ihre Ammoniumsalze
+
 Phenolphthalein
 
 4,4’-(1,3-Phenylen-bis(1-methylethyliden))bis-phenol
@@ -435,8 +509,6 @@ Phenolphthalein
 Trans-4-phenyl-L-prolin
 
 Phoxim (ISO)
-
-1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
 
 Benzyl-n-butylphthalat
 
@@ -464,7 +536,7 @@ Triethylenglykol-Dimethylether, TEGDME
 
 Valinamid
 
-### Liste d: Kann vermutlich das Kind im Mutterleib schädigen
+## Liste d: Kann vermutlich das Kind im Mutterleib schädigen
 
 Amitrol (ISO)
 
@@ -490,11 +562,9 @@ cis-1-(3-Chlorallyl)-3,5,7-triaza-1-azonia-adamantanchlorid
 
 Chlortoluron (ISO)
 
-Cyproconazol (ISO)
+Cyanamid
 
 Dimoxystrobin (ISO)
-
-Epoxiconazol (ISO)
 
 2-Ethylhexansäure
 
@@ -548,6 +618,12 @@ Profoxydim (ISO)
 
 Propylenthioharnstoff
 
+Silber-Zink-Zeolith (Zeolith, Linde Typ A, Oberfläche mit Silber- und Zinkionen modifiziert) [Dieser Eintrag betrifft Zeolith vom Typ LTA (Linde Typ A), dessen Oberfläche mit Silber- und Zinkionen mit einem Gehalt von Ag+ 0,5 %-6 %, Zn2 + 5 %-16 % und möglicherweise Phospor, NH4 +, Mg2 + und/oder Ca2 + jeweils 3 % modifiziert wurde.]
+
+Spiroxamin (ISO)
+
+Styrol
+
 Tebuconazol (ISO)
 
 Tepraloxydim (ISO)
@@ -560,17 +636,19 @@ Toluol
 
 1,2,4-Triazol
 
-Tri-n-butylzinn-verbindungen
-
 Trichlormethan (R 20)
 
 1,3,5-Trioxan
 
 Vanadiumpentoxid
 
-### Arbeitsstoffe, die erwiesenermaßen das Kind schädigen können
+## Arbeitsstoffe, die erwiesenermaßen das Kind schädigen können
 
-### Liste L: Kann Säuglinge über die Muttermilch schädigen
+## Liste L: Kann Säuglinge über die Muttermilch schädigen
+
+Ammoniumnonadecafluordecanoat
+
+Blei und seine Verbindungen (außer Bleiarsenat, Bleichromat, Bleichromatoxid und Alkylbleiverbindungen)
 
 Chlorparaffine
 
@@ -580,6 +658,12 @@ Lindan (ISO)
 
 Mirex
 
+Natriumnonadecafluordecanoat
+
+Nonadecafluordecansäure
+
 Pentabromdiphenylether
 
 Perfluoroctansäure und ihre Salze
+
+Triadimenol (ISO)

@@ -1,7 +1,5 @@
-### Anhang I/2011
+### Anhang I/2018
 
-## Stoffliste
+## STOFFLISTE (MAK-Werte und TRK-Werte)
 
-## (MAK-Werte und TRK-Werte)
-
-(Anm.: Anhang I/2011 als PDF dokumentiert)
+(Anm.: Anhang I/2018 als PDF dokumentiert)

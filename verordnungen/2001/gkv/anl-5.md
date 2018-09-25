@@ -1,6 +1,6 @@
-### Anhang V/2011
+### Anhang V/2018
 
-| LISTE VON HÖLZERN, DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN |
+| Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten |
 
 | (Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
 
