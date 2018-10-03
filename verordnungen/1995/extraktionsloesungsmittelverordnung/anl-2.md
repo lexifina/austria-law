@@ -24,10 +24,16 @@
 
 | Propan-2-ol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
 
-| Dimethylether | Herstellung von entfetteten tierischen Proteinerzeugnissen | 0,009 mg/kg im entfetteten Proteinerzeugnis |
+| Dimethylether | Herstellung von entfetteten tierischen Proteinerzeugnissen, einschließlich Gelatine 3) | 0,009 mg/kg in entfetteten tierischen Proteinerzeugnissen, einschließlich Gelatine |
+
+| Herstellung von Kollagen 4) und Kollagenderivaten, ausgenommen Gelatine | 3 mg/kg in Kollagen und Kollagenderivaten, ausgenommen Gelatine |
 
 _____________________________
 
 1) Erzeugnis, das hauptsächlich aus aliphatischen gesättigten Kohlenwasserstoffen mit 6 Kohlenstoffatomen besteht, die zwischen 64 ºC und 70 ºC destillieren.
 
 2) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
+
+3) „Gelatine“ bedeutet ein natürliches, lösliches Protein, gelierend oder nichtgelierend, das durch die teilweise Hydrolyse von Kollagen aus Knochen, Häuten und Fellen, Sehnen und Bändern von Tieren gemäß den Vorschriften der Verordnung (EG) Nr. 853/2004 gewonnen wird.
+
+4)„Kollagen“ bedeutet ein Erzeugnis auf Eiweißbasis aus tierischen Knochen, Häuten, Fellen und Sehnen, das gemäß den Vorschriften der Verordnung (EG) Nr. 853/2004 hergestellt worden ist.
