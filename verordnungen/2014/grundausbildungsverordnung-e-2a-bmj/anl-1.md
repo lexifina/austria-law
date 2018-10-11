@@ -1,217 +1,83 @@
 ### Anlage 1
 
-### Grundausbildungsverordnung E 2a–BMJ
+| Grundausbildung für die Verwendungsgruppe E 2a (Dienstführende Beamte) Curriculum |
 
-### Theoretische und praktische Ausbildungsinhalte sowie deren Dauer;
+| Lehrgegenstände | Lernzielkontrolle | Teilprüfung | mündliche Dienstprüfung | Unterrichtseinheiten |
 
-### Inhalte der Dienstprüfung
+| Kompetenzfeld: Recht und Verfassung |
 
-### 1. Die theoretische Ausbildung und ihre fachliche Gliederung im Überblick
+| Personalbezogene Rechtsanwendung | X | X | 224 |
 
-1.1. Recht (270 Stunden)
+| Insassenbezogene Rechtsanwendung | X | X |
 
-- – Modul „Personalbezogene Rechtsanwendung“ mit ausgewählten Schwerpunkten, Arbeit an Fallbeispielen, Beamt/innendelikte, Integritätsmanagement (Code of Conduct) und Antikorruption, Komponenten aus dem BDG 1979, dem StGB und der StPO
+| Ausgewählte Schwerpunkte des StGB und der StPO | X | X |
 
-- – Modul „Mitarbeiter/innenbezogene Fallarbeit“ kombiniert mit personalbezogener Rechtsanwendung
+| Verfassungsrecht und Behördenaufbau | X | X |
 
-- – Modul „Insass/innenbezogene Rechtsanwendung“ mit Schwerpunkten aus dem StVG: Vollzugsplan, Differenzierung, Behandlungs- und Betreuungsangebote, Ordnungswidrigkeiten, Entlassungsvorbereitung, Entlassungsvollzug, bedingte Entlassung
+| Menschenrechte, Grund- und Freiheitsrechte | X | X |
 
-- – Modul „Insass/innenbezogene Fallarbeit“ kombiniert mit insass/innenbezogener Rechtsanwendung
+| Kompetenzfeld: Vollzugskunde und Exekutives Handeln |
 
-- – Modul „Ausgewählte Schwerpunkte des StGB und der StPO“
+| Besondere Sicherheitsaufgaben und Vollzugsordnung | X | X | 214 |
 
-- – Modul „Verfassungsrecht und Behördenaufbau“
+| Waffenkunde für Vorgesetzte | X | X |
 
-- – Modul „Bewährungshilfe und Nachbetreuung“
+| Umgang mit radikalisierten und gewaltbereiten Insassen | X | X |
 
-- – Modul „Grundzüge Gehaltsgesetz und RGV“
+| Besondere Vollzugsformen (Jugendvollzug und Frauenvollzug) | X | X |
 
-- – Modul „Vorgesetztenbezogenes Meldungs- und Berichtswesen“
+| Gesundheit von Insassen und Substitution | X | X |
 
-- – Modul „Grundzüge des Personalvertretungsrechts“
+| Bewährungshilfe und Nachbetreuung | X |
 
-- – Modul „Gender Mainstreaming, Antidiskriminierung, Gleichbehandlung sowie Mobbing- und Bossingprävention“
+| Gesprächsführung in krisenhaften Situationen, Konfliktmanagement, AKT | X |
 
-1.2. Praxis des exekutiven Handelns (212 Stunden)
+| Vollzugspädagogik, Group Counselling, Aus- und Fortbildung der Insassen | X |
 
-- – Modul „Menschenrechte, Grund- und Freiheitsrechte“
+| Ausgewählte Schwerpunkte aus Psychologie, Sozialarbeit, Seelsorge, Sozialpädagogik | X |
 
-- – Modul „Besondere Sicherheitsaufgaben“ mit: Sicherheit und Einsatztaktik, Handbücher, Sicherheitsstandards, Alarmplan, Brandschutz, Einsatzgruppe, Eskorte, Bewaffnung und Uniformierung
+| Anwendung einsatzbezogener Körperkraft (AEK) und Sport | X |
 
-- – Modul „Waffengebrauch und praktische Übungen“
+| Kompetenzfeld: Führung, Diversität und Berufsethik |
 
-- – Modul „Gesprächsführung in krisenhaften Situationen“
+| Führunginstrumente und Führungsrolle | X | X | 58 |
 
-- – Modul „Angewandtes Konfliktmanagement“ mit: Affektkontrolltraining, Konflikt- und Krisenmanagement
+| Compliance – Berufsethik | X | X |
 
-- – Modul „Anwendung einsatzbezogener Körperkraft (AEK) und Sport“
+| Besondere Betreuungsaufgaben und Diversitätsmanagement | X | X |
 
-- – Modul „Erste Hilfe“
+| Gender Mainstream | X |
 
-1.3. Soziales Kompetenztraining und Menschenführung (126 Stunden)
+| Sonstige Kompetenzfelder |
 
-- – Modul „Menschenführung 1“ (Mitarbeiter/innenführung) mit: Human Ressource Management, Teamarbeit, Führungsstile
+| Wirtschaftliches Handeln | X | 104 |
 
-- – Modul „Menschenführung 2“ mit: Kommunikation, Motivation, Konfliktbewältigung
+| Karriereplanung | X |
 
-- – Modul „Menschenführung 3“ (Insass/innenführung) mit: Totale Institution, Funktion/Rolle/Kompetenz, Ziel- und Rollenkonflikte, Ethik/Moral/Empathie, Beratung/Betreuung/Behandlung
+| Erste Hilfe | Zert. |
 
-- – Modul „Umgang mit belastenden Situationen“ mit: Critical Incident Stress Management (CISM) und Zeitmanagement
+| IT mit IVV, EDV allgemein | X |
 
-- – Modul „Karriereplanung“
+| Meldungs- und Berichtswesen für Führungskräfte | X |
 
-1.4. Besondere Betreuungsaufgaben (172 Stunden)
+| Textkompetenz/Vorbereitung auf schriftliche Dienstprüfung |
 
-- – Modul „Fachlichkeit im Jugendvollzug einschließlich Besonderheiten im Vollzug an jungen Erwachsenen“
+| Englisch |
 
-- – Modul „Fachlichkeit im Frauenvollzug“
+| Einführung, Reflexion und selbstorganisiertes Lernen |
 
-- – Modul „Interkulturelle Kompetenz“
+| Administration, Einführung in den Lehrgang | 40 |
 
-- – Modul „Gesundheit von Insass/innen“
+| Reflexion |
 
-- – Modul „Sozialarbeit“
+| Selbstorganisiertes Lernen |
 
-- – Modul „Vollzugspädagogik“
+| Dienstprüfungen und Prüfungsvorbereitung |
 
-- – Modul „Berufsausbildung“
+| Schriftliche Dienstprüfung | 40 |
 
-- – Modul „Group Counselling“
+| Prüfungsvorbereitung |
 
-- – Modul „Seelsorge“
+| Selbstorganisiertes Lernen/Sonderurlaub zur Prüfungsvorbereitung |
 
-- – Modul „Drogen und Substitution im Strafvollzug“
-
-- – Modul „Besondere Betreuungsaufgaben“ mit: Untersuchungshaftvollzug, Erstvollzug, Maßnahmenvollzug, Sexualdelinquent/innen, Psychosen, Persönlichkeitsstörungen, Depression, Suizidalität, Selbstbeschädigungen; Verschränkung der Inhalte mit psychologischen, psychiatrischen und spezifisch sozialarbeiterischen Aspekten
-
-- – Modul „Englisch“
-
-1.5. IT und Wirtschaftliches Handeln (88 Stunden)
-
-- – Modul „IT“ mit IVV, EDV allgemein unter besonderer Berücksichtigung von Datenschutz und Datensicherheit
-
-- – Modul „Wirtschaftliches Handeln“ mit: Die Justizanstalt als Organisation, Umweltanalyse, Organisationskultur bezogen auf Führungsarbeit, Wirtschaftswesen, Arbeitsbetriebe, Controlling, wirkungsorientierte Verwaltung
-
-1.6. Einführung und Reflexion des Lehrgangs (32 Stunden)
-
-- – Modul „Einführung in den Lehrgang“
-
-- – Module zur Reflexion der jeweiligen Theorie- und Praxisblöcke
-
-1.7. Fachliche Vertiefung und Prüfungsvorbereitung/Selbststudium (60 Stunden)
-
-### 2. Die Praxisausbildung – Gliederung und Inhalte
-
-2.1. Die Praxisausbildung richtet sich nach den von der Strafvollzugsakademie vorgegebenen Ausbildungsplänen für die Praxisausbildung in der Fremdanstalt und in der Stammanstalt und der individuellen Ausbildungsvereinbarung, der im Modul „Einführung in den Lehrgang“ zu finalisieren ist. In dieser Vereinbarung sollen von der Anstaltsleitung der Stammanstalt vorgegebene spezielle Lern- und Entwicklungsinhalte aufgenommen und die Interessen des oder der Auszubildenden angemessen berücksichtigt werden.
-
-2.2. Fremdanstalt (3 Wochen)
-
-Richtziele:
-
-- – Organisation und Dienstbetrieb,
-
-- – Unterschiedliche Anstaltsbereiche und Führungsebenen
-
-- – Kennenlernen der von der Strafvollzugsakademie im Ausbildungsplan vorgegebenen Organisationseinheiten
-
-- – Genaueres Kennenlernen von Organisationseinheiten und ihren Aufgaben entsprechend den Vorgaben der Anstaltsleitung der Stammanstalt
-
-Die Auszubildenden haben insbesondere ihre im Zuge dieser Ausbildung gewonnenen Beobachtungen, Wahrnehmungen, Lernerfolge mit geeigneten Funktionär/innen der Fremdanstalt zu besprechen und zu reflektieren. Über die Einblicke, Erkenntnisse und Lernerfolge ist ein abschließender Bericht an die Strafvollzugsakademie zu übermitteln.
-
-2.3. Stammanstalt (3 Wochen)
-
-Richtziele:
-
-- – Begleitete Erprobung in verschiedenen Führungsfunktionen und Kennenlernen der besonderen Herausforderungen von Führungsarbeit
-
-- – Führung von Ausbildungsgesprächen (Reflexionen) anhand von Leitfäden mit der Anstaltsleitung, dem Justizwachkommando, mit Zwischenvorgesetzten, Nachtdienstkommandant/innen (Rollen und Rollenerwartungen)
-
-Die Auszubildenden haben insbesondere ihre im Zuge dieser Ausbildung gewonnenen Beobachtungen, Wahrnehmungen, Lernerfolge mit geeigneten Funktionär/innen der Stammanstalt zu besprechen und zu reflektieren. Über die Einblicke, Erkenntnisse und Lernerfolge ist ein abschließender Bericht an die Strafvollzugsakademie zu übermitteln.
-
-### 3. Prüfung
-
-3.1. Schriftlicher Teil
-
-Die schriftliche Prüfung besteht aus der Bearbeitung von vorzugebenden Themen oder Fallbeispielen aus den Fachbereichen des theoretischen Ausbildungsteils und ist von der Vorsitzenden oder vom Vorsitzenden der Prüfungskommission gegebenenfalls auf Vorschlag der Strafvollzugsakademie festzulegen.
-
-Die Lehrgangsteilnehmer/innen sollen ihr Wissen vernetzt darstellen, Rechtsvorschriften interpretieren und Handlungsmöglichkeiten ableiten.
-
-3.2. Mündlicher Teil
-
-Als Basis dienen die schriftliche Prüfungsarbeit sowie die in der theoretischen Ausbildung zum Einsatz gelangten und vom Bundesministerium für Justiz approbierten Lehrbehelfe der einzelnen Unterrichtsmodule. Über deren Inhalte findet ein Prüfungsgespräch aus folgenden Schwerpunktgebieten statt:
-
-Prüfungs-Schwerpunktgebiet „Recht“
-
-- – Personalbezogene Rechtsanwendung
-
-- – Ausgewählte Schwerpunkte des StGB und der StPO
-
-- – Verfassungsrecht und Behördenaufbau
-
-- – Insass/innenbezogene Rechtsanwendung
-
-- – Grundzüge Gehaltsgesetz und RGV
-
-- – Vorgesetztenbezogenes Meldungs- und Berichtswesen
-
-- – Bewährungshilfe und Nachbetreuung
-
-- – Grundzüge des Personalvertretungsrechts
-
-- – Integritätsmanagement und Korruptionsbekämpfung
-
-- – Gender Mainstreaming sowie Gleichbehandlung, Antidiskriminierung, Mobbing- und Bossingprävention
-
-Prüfungs-Schwerpunktgebiet „Exekutives Handeln“
-
-- – Menschenrechte, Grund- und Freiheitsrechte
-
-- – Besondere Sicherheitsaufgaben
-
-- – Waffengebrauchsrecht
-
-- – Gesprächsführung in krisenhaften Situationen
-
-- – Angewandtes Konfliktmanagement
-
-- – Erste Hilfe
-
-- – Wirtschaftliches Handeln
-
-- – IT mit IVV, EDV allgemein
-
-- – Englisch
-
-Prüfungs-Schwerpunktgebiet „Führungs- und Sozialkompetenz“
-
-- – Menschenführung 1
-
-- – Menschenführung 2
-
-- – Menschenführung 3
-
-- – Umgang mit belastenden Situationen
-
-- – Karriereplanung
-
-- – Fachlichkeit im Jugendvollzug
-
-- – Fachlichkeit im Frauenvollzug
-
-- – Interkulturelle Kompetenz
-
-- – Gesundheit von Insass/innen
-
-- – Sozialarbeit
-
-- – Vollzugspädagogik
-
-- – Berufsausbildung
-
-- – Seelsorge
-
-- – Group Counselling
-
-- – Drogen und Substitution im Strafvollzug
-
-- – Besondere Betreuungsaufgaben
+| Mündliche Dienstprüfung |
