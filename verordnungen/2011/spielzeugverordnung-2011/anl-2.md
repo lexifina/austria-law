@@ -282,7 +282,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 
 | Kupfer | 622,5 | 156 | 7 700 |
 
-| Blei | 13,5 | 3,4 | 160 |
+| Blei | 2,0 | 0,5 | 23 |
 
 | Mangan | 1 200 | 300 | 15 000 |
 
@@ -432,7 +432,7 @@ Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemi
 
 | TDCP | 13674-87-8 | 5 mg/kg (Gehaltsgrenzwert) |
 
-| Bisphenol A | 80-05-7 | 0,1 mg/l (Migrationsgrenzwert) entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
+| Bisphenol A | 80-05-7 | 0,04 mg/l (Migrationsgrenzwert) entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
 
 | Formamid | 75-12-7 | 20 μg/m3 (Emissionsgrenzwert) nach höchstens 28 Tagen ab Beginn der Emissionsprüfungen bei Spielzeugmaterialien aus Schaumstoff, die mehr als 200 mg/kg (Schwellenwert, der sich auf den Gehalt bezieht) enthalten. |
 
@@ -443,3 +443,5 @@ Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemi
 | 5-Chlor-2-methylisothiazolin-3(2H)-on | 26172-55-4 | 0,75 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
 
 | 2-Methylisothiazolin-3(2H)-on | 2682-20-4 | 0,25 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
+
+| Phenol | 108-95-2 | 5 mg/l (Migrationsgrenzwert) in polymeren Materialien entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 10 mg/kg (Gehaltsgrenzwert) als Konservierungsmittel entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
