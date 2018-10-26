@@ -107,3 +107,5 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 31. Für Umgründungen mit einem Stichtag nach dem 31. Dezember 2018 ist § 6 Z 6 des Einkommensteuergesetzes 1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 erstmals anzuwenden. Dabei gilt § 124b Z 331 des Einkommensteuergesetzes 1988 sinngemäß für Umgründungen, denen ein Stichtag vor dem 1. Jänner 2019 zu Grunde liegt.
 
 - 32. § 16 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 ist auf Umgründungen anzuwenden, die nach dem 31. Juli 2018 beschlossen oder vertraglich unterfertigt werden.
+
+- 33. § 32 Abs. 1 Z 1, § 34 Abs. 2 Z 2, § 36 Abs. 2 sowie § 38 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2018, sind erstmals auf Umgründungen anzuwenden, die nach dem 1. Jänner 2019 beschlossen oder vertraglich unterfertigt werden.
