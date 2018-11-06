@@ -2,22 +2,22 @@
 
 ## Methodenvorschriften gemäß § 4
 
-1. Die Parameter Nr. 2, 5 bis 11, 13 bis 15 und 18 bis 23 der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
+- 1. Die Parameter Toxizität, Blei, Eisen, Kupfer, Nickel, Quecksilber, Vanadium, Ammonium, Gesamter gebundener Stickstoff TNb, Phosphor – Gesamt, Sulfat, Gesamter organisch gebundener Kohlenstoff TOC, Chemischer Sauerstoffbedarf CSB, Biochemischer Sauerstoffbedarf BSB5, Adsorbierbare organisch gebundene Halogene AOX, Kohlenwasserstoff-Index, Phenolindex und Summe der anionischen und nichtionischen Tenside der Anlage A sind an Hand mengenproportionaler nicht abgesetzter homogenisierter Tagesmischproben zu bestimmen.
 
-2. Die Parameter Nr. 1, 3, 4, 12, 16, 17 und 24 der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflußverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
+- 2. Die Parameter Temperatur, Abfiltrierbare Stoffe, pH-Wert, Cyanid – leicht freisetzbar, Sulfid – leicht freisetzbar, Sulfit und Summe der flüchtigen aromatischen Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol der Anlage A sind an Hand von Stichproben zu bestimmen. Tägliche Häufigkeit und Intervalle der Stichprobenahmen sind in Abhängigkeit vom Abflussverhalten der Abwasserinhaltsstoffe (Eigenschaften) festzulegen; Konzentrationen und Frachten sind mengenproportional zu ermitteln.
 
-3. Die Emissionswerte der Parameter Nr. 2, 3, 5 bis 10, 13, 14 und 18 bis 24 der Anlage A beziehen sich auf Gesamtgehalte.
+- 3. Die Emissionswerte der Parameter Toxizität, Abfiltrierbare Stoffe, Blei, Eisen, Kupfer, Nickel, Quecksilber, Vanadium, Gesamter gebundener Stickstoff TNb, Phosphor – Gesamt, Gesamter organisch gebundener Kohlenstoff TOC, Chemischer Sauerstoffbedarf CSB, Biochemischer Sauerstoffbedarf BSB5, Adsorbierbare organisch gebundene Halogene AOX, Kohlenwasserstoff-Index, Phenolindex, Summe der anionischen und nichtionischen Tenside und Summe der flüchtigen aromatischen Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol der Anlage A beziehen sich auf Gesamtgehalte.
 
-4. Den Emissionswerten der Parameter Nr. 10, 13 und 16 der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für einen Parameter Nr. 10, 13 oder 16 der Anlage A gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als der Emissionswert.
+- 4. Den Emissionsbegrenzungen der Parameter Toxizität – Fischeitoxizität GF,Ei, Vanadium, Gesamter gebundener Stickstoff TNb, Sulfid – leicht freisetzbar und Kohlenwasserstoff-Index der Anlage A liegen folgende oder gleichwertige Analysenmethoden zugrunde. Für die Parameter Vanadium, Gesamter gebundener Stickstoff TNb, Sulfid – leicht freisetzbar und Kohlenwasserstoff-Index gilt eine Analysenmethode als gleichwertig, wenn ihre Bestimmungsgrenze kleiner ist als 30% der Emissionsbegrenzung.
 
-| Nr. | Parameter | Analysenmethode |
+| Parameter | Analysenmethode |
 
-| 10 | Vanadium | DIN 38406-E22, Mai 1988 |
+| Toxizität – Fischeitoxizität GF,Ei | ÖNORM EN ISO 15088:2009-05-01 |
 
-| ÖNORM m 6279, Oktober 1991 |
+| Vanadium | ÖNORM EN ISO 15586:2004-02-01 ÖNORM EN ISO 11885:2009-11-01 ÖNORM EN ISO 17294-2:2017-01-15 |
 
-| 13 | Gesamter gebundener Stickstoff, |
+| Gesamter gebundener Stickstoff TNb | ÖNORM EN 12260:2003-12-01 |
 
-| TNb | DIN 38409-H27, Juli 1992 |
+| Sulfid – leicht freisetzbar | ÖNORM M 6615:1994-03-01 DIN 38405-27 (DEV D 27):1992-07-01 |
 
-| 16 | Sulfid, leicht freisetzbar | DIN 38405-D27, Juli 1992 |
+| Kohlenwasserstoff-Index | ÖNORM EN ISO 9377-2:2001-06-01 |
