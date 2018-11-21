@@ -170,7 +170,7 @@
 
 | 38. | Cadmium und Cadmiumoxid in Dickschichtpasten, die auf Aluminium-gebundenem Berylliumoxid eingesetzt werden |
 
-| 39. | Cadmium in farbkonvertierenden II–VI-basierten LEDs ( 10 μg Cd je mm2 Licht emittierende Fläche) zur Verwendung in Halbleiter-Beleuchtungen oder Display-Systemen | Läuft am 1. Juli 2014 ab. |
+| 39a. | Cadmiumselenid in cadmiumhaltigen Halbleiter-Nanokristall-Quantenpunkten zur Wellenlängenwandlung in Anwendungen in Display-Beleuchtungen ( 0,2 μg Cd je mm2 Bildschirmfläche) | Läuft für alle Kategorien ab am 31. Oktober 2019. |
 
 | 40. | Cadmium in Fotowiderständen für analoge Optokoppler in professionellen Audioanlagen | Am 31. Dezember 2013 abgelaufen. |
 
