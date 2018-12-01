@@ -44,7 +44,7 @@ vorliegt
 
 - 10. Angabe, ob der Fonds der KESt gemäß § 98 Abs. 1 Z 5 lit. b EStG 1988 unterliegt
 
-- 11. Name und Anschrift des steuerlichen Vertreters
+- 11. Name des steuerlichen Vertreters
 
 ### II. Absichtserklärung gem. § 5 Abs. 3
 
