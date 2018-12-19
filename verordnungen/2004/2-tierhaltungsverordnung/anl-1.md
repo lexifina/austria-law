@@ -248,9 +248,7 @@
 
 (3) Den Tieren sind eine Schlafhöhle und erhöhte Liegeflächen anzubieten.
 
-### 3.7. Mindestanforderungen für die Haltung von Kaninchen (Oryctolagus):
-
-siehe 1. Tierhaltungsverordnung
+(Anm.: Punkt 3.7. aufgehoben durch Z 2, BGBl. I Nr. 341/2018)
 
 ### 3.8. Mindestanforderungen für die Haltung von Ratten (Rattus):
 
