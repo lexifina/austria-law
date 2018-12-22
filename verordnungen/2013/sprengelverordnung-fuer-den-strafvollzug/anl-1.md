@@ -48,9 +48,9 @@ zu den §§ 2 und 3 der Sprengelverordnung für den Strafvollzug
 
 | Landesgericht Linz |
 
-| Männer | Linz | Linz (Außenstelle Asten) |
+| Männer | Linz | Linz |
 
-| Frauen | Strafzeit bis drei Monate Linz (Außenstelle Asten) Strafzeit über drei Monate: Linz | Linz (Außenstelle Asten) |
+| Frauen | Strafzeit bis drei Monate Linz Strafzeit über drei Monate: Linz | Linz |
 
 | Landesgericht Ried/Innkreis |
 
@@ -66,13 +66,13 @@ zu den §§ 2 und 3 der Sprengelverordnung für den Strafvollzug
 
 | Landesgericht Steyr |
 
-| Männer | Linz | Linz (Außenstelle Asten) |
+| Männer | Linz | Linz |
 
-| Frauen | Strafzeit bis drei Monate: Linz (Außenstelle Asten) Strafzeit über drei Monate: Linz | Linz (Außenstelle Asten) |
+| Frauen | Strafzeit bis drei Monate: Linz Strafzeit über drei Monate: Linz | Linz |
 
 | Landesgericht Wels |
 
-| Männer | Wels | Linz (Außenstelle Asten) |
+| Männer | Wels | Linz |
 
 | Frauen | Wels | Wels |
 
