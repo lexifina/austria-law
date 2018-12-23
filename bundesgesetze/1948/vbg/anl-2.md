@@ -45,3 +45,5 @@
 Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 6 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissensgebieten entnommen sein kann.
 
 (6) Der Nachweis der Fähigkeit zum selbständigen pädagogischen Arbeiten ist im Rahmen des Studiums auch durch eine schriftliche positiv beurteilte Arbeit zu erbringen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten Gebiete gelegen sein muss.
+
+(7) Für die Verwendung an mittleren und höheren Schulen gilt mit einem nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten bis spätestens zum 31. Dezember 2019 erworbenen Bachelorgrad in zwei Unterrichtsfächern gemäß § 87 Abs. 1 UG die Einreihungsvoraussetzung gemäß § 38 Abs. 2 Z 1 und mit einem auf einen solchen Bachelorgrad aufbauenden bis spätestens zum 31. Dezember 2019 erworbenen Mastergrad gemäß § 87 Abs. 1 UG im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten überdies die Einreihungsvoraussetzung gemäß § 38 Abs. 2 Z 2 als erfüllt.
