@@ -1,5 +1,5 @@
 ### Anlage K
 
-## Fischfauna – Seen (§ 17)
+## Referenzwerte und Zustandsklassen Fischfauna – Seen (§ 17)
 
 (Anm.: Anlage K als PDF dokumentiert)

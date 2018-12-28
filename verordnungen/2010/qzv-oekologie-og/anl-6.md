@@ -1,5 +1,5 @@
 ### Anlage F
 
-## Fischfauna – Fließgewässer*) (§ 11)
+## Zustandsklasse Fischfauna – Fließgewässer*) (§ 11)
 
 (Anm.: Anlage F als PDF dokumentiert)

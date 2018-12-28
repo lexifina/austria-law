@@ -1,5 +1,5 @@
 ### Anlage I
 
-## Phytoplankton – Seen*) (§ 15)
+## Referenzwerte und Zustandsklassen Phytoplankton – Seen*) (§ 15)
 
 (Anm.: Anlage I als PDF dokumentiert)

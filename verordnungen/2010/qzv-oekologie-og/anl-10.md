@@ -1,5 +1,5 @@
 ### Anlage J
 
-## Makrophyten – Seen*) (§ 16)
+## Zustandsklassen Makrophyten – Seen*) (§ 16 Abs.2)
 
-(Anm.: Anlage J als PDF dokumentiert)
+(Anm.: Anlage J als PDF dokumentiert.)

@@ -1,5 +1,5 @@
 ### Anlage D
 
-## Phytobenthos – Fließgewässer*) (§ 9)
+## Zustandsklasse Phytobenthos (§ 9 Abs. 2)
 
-(Anm.: Anlage D als PDF dokumentiert.)
+(Anm.: Anlage D als PDF dokumentiert)
