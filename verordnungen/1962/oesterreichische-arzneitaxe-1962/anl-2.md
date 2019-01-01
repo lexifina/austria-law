@@ -2,7 +2,7 @@
 
 | Arzneimittel | Gramm | Cent |
 
-| Abführender Tee offizinal | 10 | 40 |
+| Abführender Tee offizinal | 10 | 44 |
 
 | Abführender Tee St. Germain *) | 10 | 51 |
 
@@ -24,7 +24,7 @@
 
 | Acriflaviniummonochlorid | 1 |
 
-| Adrenalinhydrogentartrat-Lösung (0,1%) offizinal | 1 | 51 |
+| Adrenalinhydrogentartrat-Lösung (0,1%) offizinal | 1 | 57 |
 
 | Agar | 10 | 180 |
 
@@ -34,7 +34,7 @@
 
 | Allantoin | 1 | 193 |
 
-| Allylsenföl | 1 | 83 |
+| Allylsenföl | 1 | 95 |
 
 | Aloe / Kap-Aloe (pulv.) | 10 | 79 |
 
@@ -46,13 +46,13 @@
 
 | Aluminiumchlorid Hexahydrat | 10 | 82 |
 
-| Aluminiumkaliumsulfat (krist.) | 10 | 16 |
+| Aluminiumkaliumsulfat (krist.) | 10 | 18 |
 
-| Aluminiumkaliumsulfat (pulv.) | 10 | 36 |
+| Aluminiumkaliumsulfat (pulv.) | 10 | 49 |
 
 | Aluminiumoxid / Wasserhaltiges | 10 | 117 |
 
-| Aluminiumsulfat | 10 | 154 |
+| Aluminiumsulfat | 10 | 173 |
 
 | Ambroxolhydrochlorid | 1 |
 
@@ -184,7 +184,7 @@
 
 | Benzin | 100 | 217 |
 
-| Benzocain | 1 | 58 |
+| Benzocain | 1 | 64 |
 
 | Benzoesäure | 10 | 86 |
 
@@ -334,7 +334,7 @@
 
 | Calciumchlorid / Getrocknetes *) | 10 | 48 |
 
-| Calciumchlorid-Dihydrat | 10 | 65 |
+| Calciumchlorid-Dihydrat | 10 | 72 |
 
 | Calciumcitrat-Tetrahydrat | 10 | 47 |
 
@@ -356,21 +356,21 @@
 
 | Calciumsulfat-Hemihydrat | 100 | 77 |
 
-| Campher (D-Campher) | 10 | 312 |
+| Campher (D-Campher) | 10 | 393 |
 
 | Campher / Racemischer | 10 | 65 |
 
-| Campher-Lösung / Ölige | 10 | 133 |
+| Campher-Lösung / Ölige | 10 | 118 |
 
 | Campheröl *) | 10 | 91 |
 
 | Camphersalbe *) | 10 | 127 |
 
-| Campherspiritus offizinal | 10 | 51 |
+| Campherspiritus offizinal | 10 | 43 |
 
 | Carbasalat Calcium | 10 |
 
-| Carbomer 940 | 10 | 577 |
+| Carbomer 940 | 10 | 675 |
 
 | Carbomer 974P | 10 | 1.469 |
 
@@ -398,13 +398,13 @@
 
 | Cetrimid | 1 |
 
-| Cetylalkohol | 10 | 76 |
+| Cetylalkohol | 10 | 86 |
 
 | Cetylpalmitat | 10 | 53 |
 
 | Cetylpyridiniumchlorid | 0,1 |
 
-| Cetylstearylalkohol (Typ A) / Emulgierender | 10 | 61 |
+| Cetylstearylalkohol (Typ A) / Emulgierender | 10 | 68 |
 
 | Chinaextrakt | 1 |
 
@@ -424,7 +424,7 @@
 
 | Chinindihydrochlorid | 1 |
 
-| Chininhydrochlorid | 1 | 243 |
+| Chininhydrochlorid | 1 | 355 |
 
 | Chininsulfat | 1 | 201 |
 
@@ -472,7 +472,7 @@
 
 | Citronellspiritus (3 %o) *) | 10 | 12 |
 
-| Citronenöl | 1 | 43 |
+| Citronenöl | 1 | 51 |
 
 | Citronensäure-Monohydrat | 10 | 14 |
 
@@ -480,7 +480,7 @@
 
 | Citronenschalen *) | 10 | 30 |
 
-| Clioquinol | 1 | 164 |
+| Clioquinol | 1 | 194 |
 
 | Clobetasol 0,5 % Cordes (R) RK | 1 | 110 |
 
@@ -488,19 +488,19 @@
 
 | Clotrimazol 10 % Cordes (R) RK | 1 | 54 |
 
-| Cocainhydrochlorid | 0.1 | 1 002 |
+| Cocainhydrochlorid | 0.1 | 1.126 |
 
 | Cochenille *) | 10 | 406 |
 
 | Codein | 0,1 |
 
-| Codeinhydrochlorid-Dihydrat | 0.1 | 69 |
+| Codeinhydrochlorid-Dihydrat | 0.1 | 77 |
 
 | Codeinphosphat-Hemihydrat | 0.1 | 61 |
 
-| Coffein | 1 | 14 |
+| Coffein | 1 | 23 |
 
-| Coffeincitrat | 1 | 18 |
+| Coffeincitrat | 1 | 20 |
 
 | Coffein-Monohydrat | 1 | 33 |
 
@@ -566,7 +566,7 @@
 
 | Dimercaprol | 1 |
 
-| Dimethylsulfoxid | 10 | 112 |
+| Dimethylsulfoxid | 10 | 261 |
 
 | Dimeticon | 10 | 101 |
 
@@ -620,7 +620,7 @@
 
 | Eisen(II)-sulfat / Getrocknetes | 10 |
 
-| Eisen(II)-sulfat-Heptahydrat | 10 | 78 |
+| Eisen(II)-sulfat-Heptahydrat | 10 | 65 |
 
 | Eisen(III)-chlorid-Hexahydrat | 10 | 419 |
 
@@ -654,7 +654,7 @@
 
 | Ephedrin-Hemihydrat | 0,1 |
 
-| Ephedrinhydrochlorid | 0.1 | 17 |
+| Ephedrinhydrochlorid | 0.1 | 14 |
 
 | Epinephrinhydrogentartrat/Adrenalinhydrogentartrat | 0.01 | 45 |
 
@@ -662,7 +662,7 @@
 
 | Erdnussöl / Hydriertes | 10 | 54 |
 
-| Erdnussöl / Raffiniertes | 10 | 56 |
+| Erdnußöl / Raffiniertes | 10 | 45 |
 
 | Erdrauchkraut | 10 | 30 |
 
@@ -732,9 +732,9 @@
 
 | Excipial Lipocreme (R) | 10 | 32 |
 
-| Excipial U Hydrolotio (R) | 10 | 40 |
+| Excipial U Hydrolotio (R) 2% Urea | 10 | 40 |
 
-| Excipial U Lipolotio (R) | 10 | 40 |
+| Excipial U Lipolotio (R) 4% Urea | 10 | 40 |
 
 | Färberginsterkraut *) | 10 | 63 |
 
@@ -770,7 +770,7 @@
 
 | Folsäure | 0.1 | 102 |
 
-| Formaldehyd-Lösung 35 % | 10 | 10 |
+| Formaldehyd-Lösung 35 % | 10 | 11 |
 
 | Franzbranntwein 60 % *) | 10 | 9 |
 
@@ -830,9 +830,9 @@
 
 | Glycerinzäpfchen 1 g | 1 | 23 |
 
-| Glycerinzäpfchen 2 g | 1 | 25 |
+| Glycerinzäpfchen 2 g | 1 | 28 |
 
-| Glycerinzäpfchen 3 g | 1 | 29 |
+| Glycerinzäpfchen 3 g | 1 | 32 |
 
 | Glycerol | 10 | 33 |
 
@@ -864,9 +864,9 @@
 
 | Guarana (pulv.) *) | 1 | 7 |
 
-| Gummi / Arabisches | 10 | 105 |
+| Gummi / Arabisches | 10 | 130 |
 
-| Gummi / Enzymfreies arabisches | 10 | 324 |
+| Gummi / Enzymfreies arabisches | 10 | 360 |
 
 | Gundelrebenkraut | 10 | 40 |
 
@@ -912,7 +912,7 @@
 
 | Heidelbeerblätter | 10 | 42 |
 
-| Heidelbeeren / Getrocknete | 10 | 84 |
+| Heidelbeeren / Getrocknete | 10 | 93 |
 
 | Heparin-Natrium | 0,1 |
 
@@ -944,7 +944,7 @@
 
 | Holzessig / Gereinigter | 100 | 716 |
 
-| Holzkohle / Gepulverte *) | 10 | 33 |
+| Holzkohle / Gepulverte | 10 | 52 |
 
 | Homatropinhydrobromid | 0,01 | 64 |
 
@@ -1000,7 +1000,7 @@
 
 | Iodlösung / Wässrige | 10 | 28 |
 
-| Iodoform | 1 | 175 |
+| Iodoform | 1 | 195 |
 
 | Ipecacuanhafluidextrakt / Eingestellter | 1 |
 
@@ -1054,7 +1054,7 @@
 
 | Kaliumhydrogentartrat | 10 | 166 |
 
-| Kaliumhydroxid | 10 | 60 |
+| Kaliumhydroxid | 10 | 79 |
 
 | Kaliumhydroxydlösung 10 % | 100 | 117 |
 
@@ -1072,7 +1072,7 @@
 
 | Kaliumnitrit *) | 10 |
 
-| Kaliumpermanganat | 10 | 160 |
+| Kaliumpermanganat | 10 | 180 |
 
 | Kaliumphospinat *) | 1 |
 
@@ -1104,7 +1104,7 @@
 
 | Kamillenfluidextrakt | 10 | 585 |
 
-| Kamillenöl | 0.1 | 112 |
+| Kamillenöl | 0.1 | 130 |
 
 | Kamillentinktur | 10 | 36 |
 
@@ -1112,7 +1112,7 @@
 
 | Kardamomenöl *) | 1 |
 
-| Kartoffelstärke | 10 | 23 |
+| Kartoffelstärke | 10 | 26 |
 
 | Kaskarillrinde *) | 10 | 303 |
 
@@ -1126,13 +1126,13 @@
 
 | Kiefernsprossen *) | 10 | 42 |
 
-| Kieselerde / Gereinigte *) | 10 | 26 |
+| Kieselerde / Gereinigte | 10 | 31 |
 
 | Kirschenstiele *) | 10 | 39 |
 
 | Klatschmohnblüten | 10 | 123 |
 
-| Klettenwurzel *) | 10 | 49 |
+| Klettenwurzel | 10 | 55 |
 
 | Kohle / Medizinische | 10 | 290 |
 
@@ -1166,7 +1166,7 @@
 
 | Kornblumenblüten | 10 | 189 |
 
-| Krampflösender Hustentee offizinal | 10 | 39 |
+| Krampflösender Hustentee offizinal | 10 | 45 |
 
 | Krauseminzblätter | 10 | 60 |
 
@@ -1214,7 +1214,7 @@
 
 | Leberkraut *) | 10 | 79 |
 
-| Lebertran (Typ A) | 10 | 38 |
+| Lebertran (Typ A) | 10 | 42 |
 
 | Lebertran (Typ B) | 10 |
 
@@ -1250,7 +1250,7 @@
 
 | Löffelkraut *) | 10 | 95 |
 
-| Lorbeerblätter | 10 | 65 |
+| Lorbeerblätter | 10 | 55 |
 
 | Lorbeeren (pulv.) *) | 10 | 51 |
 
@@ -1276,7 +1276,7 @@
 
 | Macrogol-20-glycerol-monostearat | 1 | 10 |
 
-| Macrogolstearat 400 | 10 | 140 |
+| Macrogolstearat 400 | 10 | 205 |
 
 | Mädesüßkraut | 10 | 27 |
 
@@ -1288,7 +1288,7 @@
 
 | Magentee bei Sodbrennen 2 offizinal | 10 | 45 |
 
-| Magentee bei Sodbrennen 3 offizinal | 10 | 48 |
+| Magentee bei Sodbrennen 3 offizinal | 10 | 53 |
 
 | Magnesiumcarbonat / Leichtes basisches | 10 | 34 |
 
@@ -1302,7 +1302,7 @@
 
 | Magnesiumoxid / Leichtes | 10 | 63 |
 
-| Magnesiumperoxid | 10 | 141 |
+| Magnesiumperoxid | 10 | 157 |
 
 | Magnesiumstearat | 10 | 21 |
 
@@ -1420,7 +1420,7 @@
 
 | Mutterkraut | 10 | 43 |
 
-| Myrrhe | 10 | 55 |
+| Myrrhe | 10 | 71 |
 
 | Myrrhentinktur | 10 | 108 |
 
@@ -1436,13 +1436,13 @@
 
 | Natriumalginat | 10 |
 
-| Natriumbenzoat | 10 | 18 |
+| Natriumbenzoat | 10 | 20 |
 
 | Natriumbromid | 10 | 251 |
 
 | Natriumcarbonat-Decahydrat | 10 | 60 |
 
-| Natriumcarbonat-Monohydrat | 10 | 98 |
+| Natriumcarbonat-Monohydrat | 10 | 109 |
 
 | Natriumcetylstearylsulfat | 10 |
 
@@ -1482,7 +1482,7 @@
 
 | Natriumnitrit | 10 | 398 |
 
-| Natriumsalicylat | 10 | 170 |
+| Natriumsalicylat | 10 | 188 |
 
 | Natriumsulfat / Wasserfreies | 10 | 22 |
 
@@ -1526,7 +1526,7 @@
 
 | Odermennigkraut | 10 | 25 |
 
-| Olivenöl / Natives | 10 | 61 |
+| Olivenöl / Natives | 10 | 68 |
 
 | Olivenöl / Raffiniertes | 10 |
 
@@ -1556,7 +1556,7 @@
 
 | Paradichlorbenzol *) | 10 |
 
-| Paraffin / Dickflüssiges | 10 | 15 |
+| Paraffin / Dickflüssiges | 10 | 17 |
 
 | Paraformaldehyd *) | 10 | 101 |
 
@@ -1566,7 +1566,7 @@
 
 | Pasta Cordes (R) | 10 | 73 |
 
-| Pektin | 1 | 29 |
+| Pektin | 1 | 36 |
 
 | Pentaerythrityltetranitrat-Verreibung | 1 |
 
@@ -1614,9 +1614,9 @@
 
 | Pheniraminmaleat | 1 |
 
-| Phenobarbital | 1 | 230 |
+| Phenobarbital | 1 | 270 |
 
-| Phenobarbital-Natrium | 1 | 455 |
+| Phenobarbital-Natrium | 1 | 507 |
 
 | Phenol | 10 | 272 |
 
@@ -1714,7 +1714,7 @@
 
 | Proxyphyllin | 1 |
 
-| Pyridoxinhydrochlorid | 1 | 65 |
+| Pyridoxinhydrochlorid | 1 | 97 |
 
 | Quassiaholz *) | 10 | 48 |
 
@@ -1750,7 +1750,7 @@
 
 | Rhabarberwurzel (pulv.) | 10 | 67 |
 
-| Riboflavin | 1 | 84 |
+| Riboflavin | 1 | 97 |
 
 | Rifamycin-Natrium | 1 |
 
@@ -1768,7 +1768,7 @@
 
 | Rosenöl / Künstliches *) | 1 | 41 |
 
-| Rosmarinblätter | 10 | 25 |
+| Rosmarinblätter | 10 | 31 |
 
 | Rosmarinöl | 1 | 70 |
 
@@ -1838,7 +1838,7 @@
 
 | Schleimlösende Mixtur | 100 |
 
-| Schleimlösender Hustentee 1 offizinal | 10 | 29 |
+| Schleimlösender Hustentee 1 offizinal | 10 | 32 |
 
 | Schleimlösender Hustentee 2 offizinal | 10 | 52 |
 
@@ -1896,13 +1896,13 @@
 
 | Siam-Benzoe | 1 | 18 |
 
-| Silber / Kolloidales Silber zum äußerlichen Gebrauch | 0.1 | 130 |
+| Silber / Kolloidales Silber zum äußerlichen Gebrauch | 0.1 | 154 |
 
 | Silberacetat | 0,1 |
 
 | Silberacetat-Augentropfen | 10 |
 
-| Silbereiweiß | 1 | 464 |
+| Silbereiweiß | 1 | 537 |
 
 | Silbernitrat | 1 | 660 |
 
@@ -1918,13 +1918,13 @@
 
 | Sonnenblumenöl / Raffiniertes | 10 | 17 |
 
-| Sonnenhutkraut *) | 10 | 48 |
+| Sonnenhutkraut | 10 | 57 |
 
 | Sonnentaukraut *) | 10 | 125 |
 
-| Sorbinsäure | 1 | 7 |
+| Sorbinsäure | 1 | 8 |
 
-| Sorbitol | 100 | 409 |
+| Sorbitol | 100 | 472 |
 
 | Spanischhopfenöl *) | 1 |
 
@@ -1950,7 +1950,7 @@
 
 | Sternanis | 10 | 48 |
 
-| Sternanisöl | 1 | 50 |
+| Sternanisöl | 1 | 43 |
 
 | Stiefmütterchen mit Blüten / Wildes | 10 | 27 |
 
@@ -2036,7 +2036,7 @@
 
 | Teebaumöl | 1 |
 
-| Terpentin *) | 10 | 291 |
+| Terpentin | 10 | 324 |
 
 | Terpentinöl vom Strandkiefer-Typ | 10 | 69 |
 
@@ -2070,7 +2070,7 @@
 
 | Thymiansirup | 10 | 26 |
 
-| Thymol | 1 | 51 |
+| Thymol | 1 | 58 |
 
 | Titandioxid | 10 | 144 |
 
@@ -2100,7 +2100,7 @@
 
 | Trichloressigsäure | 1 | 66 |
 
-| Triglyceride / Mittelkettige | 10 | 106 |
+| Triglyceride / Mittelkettige | 10 | 125 |
 
 | Trimipraminmaleat | 0,1 |
 
@@ -2130,7 +2130,7 @@
 
 | Vanillin | 1 | 46 |
 
-| Vaselin / Gelbes | 10 | 14 |
+| Vaselin / Gelbes | 10 | 71 |
 
 | Vaselin / Weißes | 10 | 15 |
 
@@ -2166,7 +2166,7 @@
 
 | Wacholderöl / äußerlicher Gebrauch *) | 10 | 191 |
 
-| Wachs / Flüssiges | 10 | 159 |
+| Wachs / Flüssiges | 10 | 182 |
 
 | Wachs / Gebleichtes | 10 | 95 |
 
@@ -2202,9 +2202,9 @@
 
 | Weinbrand *) | 10 | 65 |
 
-| Weinsäure | 10 | 56 |
+| Weinsäure | 10 | 64 |
 
-| Weißdornblätter mit Blüten | 10 | 30 |
+| Weißdornblätter mit Blüten | 10 | 33 |
 
 | Weißdornblüten *) | 10 | 67 |
 
