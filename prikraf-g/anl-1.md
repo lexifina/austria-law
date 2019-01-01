@@ -89,3 +89,5 @@
 | K954 | Wiener Privatklinik | Pelikangasse 15 | 1090 | Wien |
 
 | K963 | Privatklinik Döbling | Heiligenstädter Str. 63 | 1190 | Wien |
+
+| K970 | Privatklinik Währing | Kreuzgasse 17-19 | 1180 | Wien |
