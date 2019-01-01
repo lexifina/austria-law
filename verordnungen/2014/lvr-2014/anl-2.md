@@ -2,15 +2,15 @@
 
 ## Zivile Luftraumbeschränkungsgebiete
 
-## A. Beschränkungsgebiete
+## A. Flugbeschränkungsgebiete
 
-## I. Räumliche Begrenzung der Flugbeschränkungsgebiete
+(1) Als Flugbeschränkungsgebiete im Sinne des § 4 Abs. 1 Z 2 LFG werden die im Folgenden beschriebenen Lufträume festgelegt.
 
-(1) Unbeschadet sonstiger Rechtsvorschriften über Luftraumbeschränkungsgebiete werden als Flugbeschränkungsgebiete die im folgenden bezeichneten Lufträume festgelegt, die lateral und vertikal im Folgenden beschränkt sind:
+(2) Flugbeschränkungsgebiete sind auf Luftfahrzeuge, Flugmodelle, unbemannte Luftfahrzeuge der Klasse 1 und selbständig im Fluge verwendbares Luftfahrtgerät anzuwenden.
 
 ## 1. Flugbeschränkungsgebiet Seibersdorf (LO R 1)
 
-(1) Der Ein-, Aus- und Durchflug durch das Flugbeschränkungsgebiet Seibersdorf ist nur zulässig bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen.
+(1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Seibersdorf nur zulässig bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen.
 
 | vom Koordinatenpunkt | 47°58'13.0000“ Nord | 16°30'29.0000“ Ost |
 
@@ -30,7 +30,7 @@
 
 ## 2. Flugbeschränkungsgebiet Wien (LO R 15)
 
-(1) Der Ein-, Aus- und Durchflug durch das Flugbeschränkungsgebiet Wien ist nur zulässig
+(1) (1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Wien nur zulässig
 
 - a) bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen oder
 
@@ -38,7 +38,7 @@
 
 - c) mit Luftfahrzeugen, die den Flughafen Wien-Schwechat nach den Instrumentenflugregeln in Richtung Osten oder Süden anfliegen, oder
 
-- d) wenn die Flugverkehrskontrollstelle (§ 72) aus Gründen der Sicherheit der Luftfahrt im Einzelfall den Flug gestattet, und zwar insbesondere auch bei Flügen zur Flugfunkvermessung oder zur Überprüfung von Flugsicherungsanlagen oder
+- d) wenn die Flugverkehrskontrollstelle aus Gründen der Sicherheit der Luftfahrt im Einzelfall den Flug gestattet, und zwar insbesondere auch bei Flügen zur Flugfunkvermessung oder zur Überprüfung von Flugsicherungsanlagen oder
 
 - e) mit Freigabe der in Betracht kommenden Flugverkehrskontrollstelle in der Zeit von 06.00 Uhr bis 21.00 Uhr Ortszeit mit Luftfahrzeugen,
 
@@ -56,7 +56,7 @@
 
     - a) mit dem Betrieb des unbemannten Luftfahrzeug der Klasse 1 weder Luftfahrzeuge oder deren Insassen noch Personen oder Sachen auf der Erde gefährdet oder durch unnötigen Lärm belästigt werden und
 
-    - b) der Betrieb dem öffentlichen Interesse (z. B. Feuerwehr, gerichtlich bestellte Sachverständige) oder nicht im bloßen Privatinteresse gelegenen gewerblichen Luftbild- und Vermessungsflügen dient.
+    - b) der Betrieb dem öffentlichen Interesse (z. B. Feuerwehr, gerichtlich bestellte Sachverständige) oder Zwecken der Wissenschaft und Forschung oder der Durchführung von gewerblichen Luftbild- und Vermessungsflügen dient.
 
 Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesondere das Interesse der Sicherheit der Luftfahrt – nicht entgegenstehen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist. Zusätzlich ist vor Durchführung der Flüge vom verantwortlichen Piloten eine Zustimmung von der in Betracht kommenden Flugverkehrskontrollstelle einzuholen.
 
@@ -90,7 +90,7 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
 ## 3. Flugbeschränkungsgebiet Neusiedler-See (LO R 16)
 
-(1) Der Ein-, Aus- und Durchflug durch das Flugbeschränkungsgebiet Neusiedler-See ist nur zulässig
+(1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Neusiedler-See nur zulässig
 
     - a) bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen oder
 
@@ -98,7 +98,7 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
     - c) mit Bewilligung der Austro Control GmbH (Abs. 2).
 
-  - (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus- und Durchflug (Abs. 1 lit. c) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
+  - (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus-, Durchflug oder Betrieb (Abs. 1 lit. c) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
 
 | vom Koordinatenpunkt | 47°57'30.0000“ Nord | 16°49'35.0000“ Ost |
 
@@ -124,7 +124,7 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
 ## 4. Flugbeschränkungsgebiet Rheindelta (LO R 18)
 
-(1) Der Ein-, Aus- und Durchflug durch das Flugbeschränkungsgebiet Rheindelta ist nur zulässig
+(1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Rheindelta nur zulässig
 
 - a) bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen oder
 
@@ -134,7 +134,7 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
 - d) mit Bewilligung der Austro Control GmbH (Abs. 2).
 
-- (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus- und Durchflug (Abs. 1 lit. d) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
+- (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus-, Durchflug oder Betrieb (Abs. 1 lit. d) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
 
 | vom Schnittpunkt des Bodenseeufers mit der österreichischen Bundesgrenze (Rheinspitz) | 47°30'00.3108“ Nord | 09°33'40.7323“ Ost |
 
