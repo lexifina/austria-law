@@ -62,7 +62,7 @@
 
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
 
-| ALTLAST V6: Galvanikschlammdeonie Collini |
+| ALTLAST V6: Galvanikschlammdeponie Collini |
 
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Dornbirn Hohenems Hohenems (92004) 7897 |
 

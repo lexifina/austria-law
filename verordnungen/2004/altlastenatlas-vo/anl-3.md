@@ -836,7 +836,7 @@
 
 | Gemeinde: | Berndorf |
 
-| Katastralgemeinde: | Berndorf I (4302) |
+| Katastralgemeinde: | Berndorf I (04302) |
 
 | Grundstücksnummern: | 727/3 |
 
@@ -844,9 +844,9 @@
 
 | Datum der Altlastausweisung: | 4.4.2003 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| Datum der Prioritätenklassifizierung: | 15.02.2019 |
 
 | ALTLAST N52: Angerler Grube |
 
@@ -1335,3 +1335,39 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST N84: Deponie B 9 Beim Weißen Kreuz |
+
+| Bezirk: | Bruck an der Leitha |
+
+| Gemeinde: | Schwechat |
+
+| Katastralgemeinde: | Mannswörth (05211) |
+
+| Grundstücksnummern: | 687/1, 690/2, 691/1, 691/2 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.02.2019 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.02.2019 |
+
+| ALTLAST N85: Klederinger Mineralölraffinerie |
+
+| Bezirk: | Bruck an der Leitha |
+
+| Gemeinde: | Schwechat |
+
+| Katastralgemeinde: | Kledering (05208) |
+
+| Grundstücksnummern: | 111/17, 111/18, 111/19, 111/61, 111/62, 196, 1045, 1154, 1155 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.02.2019 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.02.2019 |

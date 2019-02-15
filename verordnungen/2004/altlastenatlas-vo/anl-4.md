@@ -1196,7 +1196,7 @@
 
 | Katastralgemeinde: | Gallneukirchen (45624) |
 
-| Grundstücksnummern: | .93 |
+| Grundstücksnummern*): | 104/1, 105/4 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1205,6 +1205,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 1.11.2006 |
+
+| *) Mit der Verordnung BGBl. II Nr. 25/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 93 wurde gestrichen, die Grundstücksnummern 104/1 und 105/4 wurden ergänzt. |
 
 | ALTLAST O73: Tankstelle Stiglechner |
 

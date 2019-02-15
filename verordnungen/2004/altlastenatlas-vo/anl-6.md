@@ -82,7 +82,7 @@
 
 | Katastralgemeinde: | Prenning (63021) |
 
-| Grundstücksnummern: | 555/1, 555/2, 557/1, 558/2, 559, 560, 566, 567, 568, 570/1, 570/2, 570/3, 574/1, 574/2 |
+| Grundstücksnummern*): | 555/1, 555/2, 557/1, 558/2, 567, 568, 570/1, 570/2, 570/3, 574/1, 574/2 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -91,6 +91,8 @@
 | Prioritätenklasse: | 1 |
 
 | Datum der Prioritätenklassifizierung: | 20.4.1992 |
+
+| *) Mit der Verordnung BGBl. II Nr. 25/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 559, 560 und 566 wurden gestrichen. |
 
 | ALTLAST ST7: Gärtnerei Thianich |
 
