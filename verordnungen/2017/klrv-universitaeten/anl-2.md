@@ -12,7 +12,7 @@
 
 | 0113 | Ausbildung von Lehrkräften ohne Fachspezialisierung | 1 | Erziehungswissenschaften |
 
-| 0114 | Ausbildung von Lehrkräften mit Fachspezialisierung | Zuordnung nach Stammfächern**) |
+| 0114 | Ausbildung von Lehrkräften mit Fachspezialisierung | Zuordnung gemäß Fußnote**) |
 
 | 0119 | Pädagogik nicht andernorts definiert | 1 | Erziehungswissenschaften |
 
@@ -48,7 +48,7 @@
 
 | 0231 | Spracherwerb | 5 | Sprachwissenschaften |
 
-| 0232 | Literatur und Linguistik | 5 | Sprachwissenschaften |
+| 0232 | Literatur und Linguistik | 4 | Geisteswissenschaften |
 
 | 0239 | Sprachen nicht andernorts klassifiziert | 5 | Sprachwissenschaften |
 
@@ -256,7 +256,7 @@
 
 | 9999 | Feld unbekannt | 21 | Gesundheitswissenschaften, Dienstleistungen, Sonstiges |
 
-| *) inklusive der darunterliegenden Detailkategorien (3- und 4-Steller) **) Die Studien zur Ausbildung von Lehrkräften mit Fachstudium (ISCED 0114; „Lehramtsstudien“) werden anhand der Unterrichtsfächer und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den einzelnen Disziplinengruppen zugeordnet. Unterrichtsfächer ohne Stammstudienrichtung werden wie folgt zugeordnet: Das UF Darstellende Geometrie wird der Mathematik zugeordnet, Psychologie und Philosophie der Psychologie; Biologie und Umweltkunde findet sich bei Biologie. An den Universitäten der Künste werden die bildnerischen Unterrichtsfächer der Bildenden Kunst (ISCED 0213) und die UF Musikerziehung sowie Instrumentalmusikerziehung der Musik und darstellenden Kunst (ISCED 0215) zugeordnet. Die weiteren ISCED 0114 zugeordneten Fächer, die keine Lehramtsstudien sind, werden wie folgt zugerechnet: Katholische Religionspädagogik der Katholischen Fachtheologie; Islamische Religionspädagogik der Islamischen Fachtheologie und Informatikdidaktik der Informatik. Das ISCED-Ausbildungsfeld „Ausbildung von Lehrkräften mit Fachspezialisierung“ (0114) entfällt in der Zuordnung nach Fächergruppen gänzlich. |
+| *) inklusive der darunterliegenden Detailkategorien (3- und 4-Steller) **) Für die Zuordnung des ISCED-Studienfeldes „Ausbildung von Lehrkräften mit Fachspezialisierung“ (ISCED 0114) zu den Disziplinengruppen gilt Folgendes: 1. Die Studien werden im Falle von Lehramtsstudien anhand der Unterrichtsfächer und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den einzelnen Fächergruppen zugeordnet. 2. Unterrichtsfächer ohne Stammstudienrichtung werden anhand inhaltlicher Kriterien zugeordnet, insbesondere aber wie folgt: a) Berufsgrundbildung zu „Erziehungswissenschaft“ (ISCED 0111), b) Berufsorientierung zu „Erziehungswissenschaft“ (ISCED 0111), c) Burgenlandkroatisch/Kroatisch zu „Spracherwerb“ (ISCED 0231), d) Darstellende Geometrie zu „Mathematik“ (ISCED 0541), e) Mediengestaltung zu „Audiovisuelle Techniken und Medienproduktion“ (ISCED 0211), f) Psychologie und Philosophie zu „Psychologie“ (ISCED 0313), g) Biologie und Umweltkunde zu „Biologie“ (ISCED 0511) und h) Informatik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610). Spezialisierungen anstelle eines Unterrichtfachs sind der „Erziehungswissenschaft“ (ISCED 0111) zuzuordnen. 3. Die bildnerischen Unterrichtsfächer werden der „Bildenden Kunst“ (ISCED 0213) und die Unterrichtsfächer Musikerziehung sowie Instrumentalmusikerziehung der „Musik und darstellenden Kunst“ (ISCED 0215) zugeordnet. 4. Die weiteren ISCED 0114 zugeordneten Studien, die keine Lehramtsstudien sind, werden wie folgt zugerechnet: a) Islamische Religionspädagogik, Katholische Religionspädagogik und Religionspädagogik zu „Religion und Theologie“ (ISCED 0221), b) Instrumental(Gesangs)pädagogik, Kompositions- und Musiktheoriepädagogik, Musik- und Bewegungserziehung zu „Musik und darstellende Kunst“ (ISCED 0215), c) Informatikdidaktik zu „Informatik und Kommunikationstechnologie nicht näher definiert“ (ISCED 0610) und d) Wirtschaftspädagogik zu „Wirtschaft und Verwaltung nicht näher definiert“ (ISCED 0410). Das ISCED-Ausbildungsfeld „Ausbildung von Lehrkräften mit Fachspezialisierung“ (0114) entfällt in der Zuordnung nach Disziplinengruppen gänzlich. |
 
 | ÖFOS 2012*) | KLR-Disziplinengruppe |
 
