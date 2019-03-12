@@ -10,7 +10,7 @@
 
 | Česká republika | Diplom o specializaci | Ministerstvo zdravotnictví | 1.5.2004 |
 
-| Danmark | Bevis for tilladelse til at betegne sig som speciallæge | Sundhedsstyrelsen | 20.12.1976 |
+| Danmark | Bevis for tilladelse til at betegne sig som speciallæge | Sundhedsstyrelsen Styrelsen for Patientsikkerhed | 20.12.1976 |
 
 | Deutschland | Fachärztliche Anerkennung | Landesärztekammer | 20.12.1976 |
 
@@ -56,7 +56,7 @@
 
 | Sverige | Bevis om specialkompetens som läkare, utfärdat av Socialstyrelsen | Socialstyrelsen | 1.1.1994 |
 
-| United Kingdom | Certificate of Completion of training | Postgraduate Medical Education and Training Board General Medical Council | 20.12.1976 |
+| United Kingdom | Certificate of Completion of training | Postgraduate Medical Education and Training Board General Medical Council | 20.12.1976 1.4.2010 |
 
 | Ísland | Sérfræðileyfi | Heilbrigðis- og tryggingamálaráðuneyti | 1.1.1994 |
 
@@ -65,6 +65,8 @@
 | Norge | Spesialistgodkjenning | Helsedirektoratet | 1.1.1994 |
 
 | Schweiz | Diplom als Facharzt Diplôme de médecin spécialiste Diploma di medico specialista | Eidgenössisches Departement des Innern und Verbindung der Schweizer Ärztinnen und Ärzte Département fédéral de l’intérieur et Fédération des médecins suisses Dipartimento federale dell’interno e Federazione dei medici svizzeri | 1.1.2002 |
+
+(1) Seit Januar 2013.
 
 ## Bezeichnungen der fachärztlichen Weiterbildungen
 
@@ -126,7 +128,7 @@
 
 | Suomi/Finland | Verisuonikirurgia / Kärlkirurgi |
 
-| Sverige |
+| Sverige | Kärlkirurgi |
 
 | United Kingdom | Vascular surgery |
 
@@ -236,7 +238,7 @@
 
 | Ireland | Anaesthesia |
 
-| Italia | Anestesia, rianimazione e terapia intensiva |
+| Italia | Anestesia, rianimazione e terapia intensiva Anestesia, rianimazione, terapia intensiva e del dolore (1) |
 
 | Κύπρος | Αναισθησιολογία |
 
@@ -275,6 +277,8 @@
 | Norge | Anestesiologi |
 
 | Schweiz | Anästhesiologie Anesthésiologie Anestesiologia |
+
+(1) Seit Februar 2015.
 
 | Sonderfach Arbeitsmedizin und angewandte Physiologie |
 
@@ -332,7 +336,7 @@
 
 | Suomi/Finland | Työterveyshuolto / Företagshälsovård |
 
-| Sverige | Yrkes- och miljömedicin |
+| Sverige | Yrkes- och miljömedicin Arbets- och miljömedicin (1) |
 
 | United Kingdom | Occupational medicine |
 
@@ -343,6 +347,8 @@
 | Norge | Arbeidsmedisin |
 
 | Schweiz | Arbeitsmedizin Médecine du travail Medicina del lavoro |
+
+(1) Seit September 2008.
 
 | Sonderfach Augenheilkunde und Optometrie |
 
@@ -714,7 +720,7 @@
 
 | Ireland | Endocrinology and diabetes mellitus |
 
-| Italia | Endocrinologia e malattie del ricambio |
+| Italia | Endocrinologia e malattie del ricambio Endocrinologia e malattie del metabolismo (2) |
 
 | Κύπρος | Ενδοκρινολογία |
 
@@ -742,7 +748,7 @@
 
 | Suomi/Finland | Endokrinologia / Endokrinologi |
 
-| Sverige | Endokrina sjukdomar |
+| Sverige | Endokrina sjukdomar Endokrinologi och diabetologi (3) |
 
 | United Kingdom | Endocrinology and diabetes mellitus |
 
@@ -755,6 +761,10 @@
 | Schweiz | Endokrinologie-Diabetologie Endocrinologie-diabétologie Endocrinologia-diabetologia |
 
 (1) Seit Oktober 2009.
+
+(2) Seit Februar 2015.
+
+(3) Seit September 2008.
 
 | Sonderfach Innere Medizin und Gastroenterologie und Hepatologie |
 
@@ -784,7 +794,7 @@
 
 | Ireland | Gastro-enterology |
 
-| Italia | Gastroenterologia |
+| Italia | Gastroenterologia Malattie dell’apparato digerente (3) |
 
 | Κύπρος | Γαστρεντερολογία |
 
@@ -827,6 +837,8 @@
 (1) Bis 14. September 2010.
 
 (2) Seit Oktober 2009.
+
+(3) Seit Juni 2015.
 
 | Sonderfach Innere Medizin und Hämatologie und internistische Onkologie |
 
@@ -926,9 +938,9 @@
 
 | Ireland | Infectious diseases |
 
-| Italia | Malattie infettive |
+| Italia | Malattie infettive Malattie infettive e tropicali (1) |
 
-| Κύπρος | Λοιμώδη Νοσήματα |
+| Κύπρος | Λοιμώδη Νοσήματα (2) |
 
 | Latvija | Infektoloģija |
 
@@ -966,6 +978,10 @@
 
 | Schweiz | Infektiologie Infectiologie Malattie infettive |
 
+(1) Seit Februar 2015.
+
+(2) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 8. Dezember 2016.
+
 | Sonderfach Innere Medizin und Kardiologie |
 
 | Land | Fachärztliche Weiterbildung Kardiologie |
@@ -980,7 +996,7 @@
 
 | Danmark | Intern medicin: kardiologi |
 
-| Deutschland | – Innere Medizin und Schwerpunkt Kardiologie – Innere Medizin und Kardiologie |
+| Deutschland | – Innere Medizin und Schwerpunkt Kardiologie – Innere Medizin und Kardiologie (1) |
 
 | Eesti | Kardioloogia |
 
@@ -1034,6 +1050,8 @@
 
 | Schweiz | Kardiologie Cardiologie Cardiologia |
 
+(1) Seit Oktober 2009.
+
 | Sonderfach Innere Medizin und Nephrologie |
 
 | Land | Fachärztliche Weiterbildung Nierenkrankheiten |
@@ -1048,7 +1066,7 @@
 
 | Danmark | Intern medicin: nefrologi |
 
-| Deutschland | – Innere Medizin und Schwerpunkt Nephrologie – Innere Medizin und Nephrologie |
+| Deutschland | – Innere Medizin und Schwerpunkt Nephrologie – Innere Medizin und Nephrologie (1) |
 
 | Eesti | Nefroloogia |
 
@@ -1090,7 +1108,7 @@
 
 | Suomi/Finland | Nefrologia / Nefrologi |
 
-| Sverige | Medicinska njursjukdomar (nefrologi) |
+| Sverige | Medicinska njursjukdomar (nefrologi) Njurmedicin (2) |
 
 | United Kingdom | Renal medicine |
 
@@ -1101,6 +1119,10 @@
 | Norge | Nyresykdommer |
 
 | Schweiz | Nephrologie Néphrologie Nefrologia |
+
+(1) Seit Oktober 2009.
+
+(2) Seit Mai 2015.
 
 | Sonderfach Innere Medizin und Pneumologie |
 
@@ -1186,7 +1208,7 @@
 
 | Danmark | Intern medicin: reumatologi |
 
-| Deutschland | – Innere Medizin und Schwerpunkt Rheumatologie – Innere Medizin und Rheumatologie |
+| Deutschland | – Innere Medizin und Schwerpunkt Rheumatologie – Innere Medizin und Rheumatologie (1) |
 
 | Eesti | Reumatoloogia |
 
@@ -1239,6 +1261,8 @@
 | Norge | Revmatologi |
 
 | Schweiz | Rheumatologie Rhumatologie Reumatologia |
+
+(1) Seit Oktober 2009.
 
 | Sonderfach Kinder- und Jugendchirurgie |
 
@@ -1502,7 +1526,7 @@
 
 | Suomi/Finland |
 
-| Sverige | Klinisk immunologi |
+| Sverige | Klinisk immunologi (1) |
 
 | United Kingdom | Immunology |
 
@@ -1513,6 +1537,8 @@
 | Norge | Immunologi og transfusjonsmedisin |
 
 | Schweiz | Allergologie und klinische Immunologie Allergologie et immunologie clinique Allergologia e immunologia clinica |
+
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 14. Juni 2017.
 
 | Sonderfach Klinische Immunologie und Spezifische Prophylaxe und Tropenmedizin |
 
@@ -1542,7 +1568,7 @@
 
 | Ireland | Tropical medicine |
 
-| Italia | Medicina tropicale |
+| Italia | Medicina tropicale (1) |
 
 | Κύπρος |
 
@@ -1581,6 +1607,8 @@
 | Norge |
 
 | Schweiz | Tropen- und Reisemedizin Médecine tropicale et médecine des voyages Medicina tropicale e medicina di viaggio |
+
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 3. Juni 2015.
 
 | Sonderfach Klinische Mikrobiologie und Hygiene Sonderfach Klinische Mikrobiologie und Virologie |
 
@@ -1638,7 +1666,7 @@
 
 | Suomi/Finland | Kliininen mikrobiologia / Klinisk mikrobiologi |
 
-| Sverige | Klinisk bakteriologi |
+| Sverige | Klinisk bakteriologi Klinisk mikrobiologi (2) |
 
 | United Kingdom | Medical microbiology and virology |
 
@@ -1650,7 +1678,9 @@
 
 | Schweiz |
 
-(3) Seit Mai 2006.
+(1) Seit Mai 2006.
+
+(2) Seit Mai 2015.
 
 | Sonderfach Klinische Pathologie und Molekularpathologie Sonderfach Klinische Pathologie und Neuropathologie |
 
@@ -1676,7 +1706,7 @@
 
 | France | Anatomie et cytologie pathologiques |
 
-| Hrvatska | Patologija |
+| Hrvatska | Patologija Patologija i citologija (1) |
 
 | Ireland | Histopathology |
 
@@ -1720,6 +1750,8 @@
 
 | Schweiz | Pathologie Pathologie Patologia |
 
+(1) Seit 3. November 2015.
+
 | Sonderfach Medizinische Genetik |
 
 | Land | Fachärztliche Weiterbildung Humangenetik/Medizinische Genetik |
@@ -1760,7 +1792,7 @@
 
 | Magyarország | Klinikai genetika |
 
-| Malta |
+| Malta | Ġenetika Klinika / Medika |
 
 | Nederland | Klinische genetica |
 
@@ -1776,15 +1808,15 @@
 
 | Suomi/Finland | Perinnöllisyyslääketiede / Medicinsk genetik |
 
-| Sverige |
+| Sverige | Klinisk genetik |
 
 | United Kingdom | Clinical genetics |
 
-| Ísland |
+| Ísland | Erfðalæknisfræði |
 
 | Liechtenstein |
 
-| Norge |
+| Norge | Medisinsk genetikk |
 
 | Schweiz | Medizinische Genetik Génétique médicale Genetica medica |
 
@@ -1806,7 +1838,7 @@
 
 | Eesti |
 
-| Ελλάς |
+| Ελλάς | Ιατρική βιοπαθολογία (4) |
 
 | España | Bioquímica clínica |
 
@@ -1816,7 +1848,7 @@
 
 | Ireland | Chemical pathology |
 
-| Italia | Biochimica clinica |
+| Italia | Biochimica clinica (3) |
 
 | Κύπρος |
 
@@ -1859,6 +1891,10 @@
 (1) Bis 2012.
 
 (2) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 4. April 2000.
+
+(3) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 3. Juni 2015.
+
+(4) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 30. Dezember 1994.
 
 | Sonderfach Mund-, Kiefer- und Gesichtschirurgie |
 
@@ -1922,15 +1958,13 @@
 
 | Ísland |
 
-| Liechtenstein |
+| Liechtenstein | Kiefer- und Gesichtschirurgie |
 
-| Norge |
+| Norge | Kjevekirurgi og munnhulesykdommer |
 
-| Schweiz |
+| Schweiz | Mund-, Kiefer- und Gesichtschirurgie Chirurgie orale et maxillo-faciale Chirurgia oro-maxillo-facciale |
 
-Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
-
-(1) 30. September 2007.
+(1) Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3: 30. September 2007.
 
 | Sonderfach Mund-, Kiefer- und Gesichtschirurgie |
 
@@ -1980,7 +2014,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Portugal |
 
-| România |
+| România | Chirurgie Orală şi Maxilo-facială (4) |
 
 | Slovenija |
 
@@ -2005,6 +2039,8 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 (2) Seit 2006.
 
 (3) Seit 10.7.2014.
+
+(4) Seit 2009.
 
 | Sonderfach Neurochirurgie |
 
@@ -2278,7 +2314,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Suomi/Finland | Kliininen fysiologia ja isotooppilääketiede / Klinisk fysiologi och nukleärmedicin |
 
-| Sverige | Nukleärmedicin |
+| Sverige | Nukleärmedicin Nuklearmedicin (1) |
 
 | United Kingdom | Nuclear medicine |
 
@@ -2289,6 +2325,8 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Norge | Nukleærmedisin |
 
 | Schweiz | Nuklearmedizin Médecine nucléaire Medicina nucleare |
+
+(1) Seit September 2008.
 
 | Sonderfach Orthopädie und Traumatologie |
 
@@ -2386,9 +2424,9 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Hrvatska | Klinička farmakologija s toksikologijom |
 
-| Ireland | Clinical pharmacology and therapeutics |
+| Ireland | Clinical pharmacology and therapeutics Pharmaceutical Medicine (2) |
 
-| Italia | Farmacologia |
+| Italia | Farmacologia Farmacologia e tossicologia clinica (1) |
 
 | Κύπρος |
 
@@ -2428,6 +2466,10 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Schweiz | Klinische Pharmakologie und Toxikologie Pharmacologie et toxicologie cliniques Farmacologia e tossicologia cliniche |
 
+(1) Seit Februar 2015.
+
+(2) Seit Juli 2017.
+
 | Sonderfach Physikalische Medizin und Allgemeine Rehabilitation |
 
 | Land | Fachärztliche Weiterbildung Physiotherapie |
@@ -2456,7 +2498,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Ireland |
 
-| Italia | Medicina fisica e riabilitazione |
+| Italia | Medicina fisica e riabilitazione Medicina fisica e riabilitativa (1) |
 
 | Κύπρος | Φυσική Ιατρική και Αποκατάσταση |
 
@@ -2495,6 +2537,8 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Norge | Fysikalsk medisin og rehabilitering |
 
 | Schweiz | Physikalische Medizin und Rehabilitation Médecine physique et réadaptation Medicina fisica e riabilitazione |
+
+(1) Seit Februar 2015.
 
 | Sonderfach Plastische, Rekonstruktive und Ästhetische Chirurgie |
 
@@ -2758,7 +2802,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Suomi/Finland | Radiologia / Radiologi |
 
-| Sverige | Medicinsk radiologi |
+| Sverige | Medicinsk radiologi Radiologi (1) |
 
 | United Kingdom | Clinical radiology |
 
@@ -2769,6 +2813,8 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Norge | Radiologi |
 
 | Schweiz | Radiologie Radiologie Radiologia |
+
+(1) Seit Mai 2015.
 
 | Sonderfach Radiologie |
 
@@ -2896,7 +2942,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Polska | Radioterapia onkologiczna |
 
-| Portugal | Radioterapia |
+| Portugal | Radioterapia Radioncologia |
 
 | România | Radioterapie |
 
@@ -2906,7 +2952,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Suomi/Finland | Syöpätaudit / Cancersjukdomar |
 
-| Sverige | Tumörsjukdomar (allmän onkologi) |
+| Sverige | Tumörsjukdomar (allmän onkologi) Onkologi (1) |
 
 | United Kingdom | Clinical oncology |
 
@@ -2917,6 +2963,8 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 | Norge |
 
 | Schweiz | Radio-Onkologie / Strahlentherapie Radio-oncologie / radiothérapie Radio-oncologia / radioterapia |
+
+(1) Seit September 2008.
 
 | Sonderfach Thoraxchirurgie |
 
@@ -2950,7 +2998,7 @@ Zeitpunkt der Aufhebung im Sinne des Artikels 27 Absatz 3:
 
 | Κύπρος | Χειρουργική Θώρακος |
 
-| Latvija | Torakālā ķirurģija |
+| Latvija | Torakālā ķirurģija Sirds ķirurgs |
 
 | Lietuva | Krūtinės chirurgija |
 

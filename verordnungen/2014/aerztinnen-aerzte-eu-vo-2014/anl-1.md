@@ -10,7 +10,7 @@
 
 | Česká republika | Diplom o ukončení studia ve studijním programu všeobecné lékařství (doktor medicíny, MUDr.) | Lékářská fakulta univerzity v České republice | 1.5.2004 |
 
-| Danmark | Bevis for kandidatuddannelsen i medicin (cand.med.) | Universitet | – Autorisation som læge, udstedt af Sundhedsstyrelsen og – Tilladelse til selvstændigt virke som læge (dokumentation for gennemført praktisk uddannelse), udstedt af Sundhedsstyrelsen | 20.12.1976 |
+| Danmark | Bevis for kandidatuddannelsen i medicin (cand.med.) Bevis for bestået lægevidenskabelig embedseksamen (cand. med.) | Universitet Styrelsen for Patientsikkerhed Medicinsk universitetsfakultet | – Autorisation som læge, udstedt af Sundhedsstyrelsen og – Tilladelse til selvstændigt virke som læge (dokumentation for gennemført praktisk uddannelse), udstedt af Sundhedsstyrelsen – Autorisation som læge og tilladelse til selvstændigt virke som læge | 20.12.1976 |
 
 | Deutschland | – Zeugnis über die Ärztliche Prüfung – Zeugnis über die Ärztliche Staatsprüfung und Zeugnis über die Vorbereitungszeit als Medizinalassistent, soweit diese nach den deutschen Rechtsvorschriften noch für den Abschluss der ärztlichen Ausbildung vorgesehen war | Zuständige Behörden | 20.12.1976 |
 
@@ -18,7 +18,7 @@
 
 | Ελλάς | Πτυχίo Iατρικής | – Iατρική Σχoλή Παvεπιστημίoυ, – Σχoλή Επιστημώv Υγείας, Τμήμα Iατρικής Παvεπιστημίoυ | 1.1.1981 |
 
-| España | Título de Licenciado en Medicina y Cirugía Título de Graduado/a en Medicina | – Ministerio de Educación y Cultura – El rector de una Universidad | 1.1.1986 |
+| España | Título de Licenciado en Medicina y Cirugía Título de Licenciado en Medicina Título de Graduado/a en Medicina | – Ministerio de Educación y Cultura – El rector de una Universidad | 1.1.1986 |
 
 | France | Diplôme de fin de deuxième cycle des études médicales | Universités | 20.12.1976 |
 
@@ -44,13 +44,13 @@
 
 | Polska | Dyplom ukończenia studiów wyższych na kierunku lekarskim z tytułem „lekarza“ | szkoły wyższe | Świadectwo złożenia Lekarskiego Egzaminu Państwowego (1) (3)/ Świadectwo złożenia Lekarskiego Egzaminu Końcowego (2) (3) | 1.5.2004 |
 
-| Portugal | Carta de Curso de licenciatura em medicina | Universidades | Certificado emitido pela Ordem dos Médicos | 1.1.1986 |
+| Portugal | Carta de Curso de licenciatura em medicina Certificado de mestrado integrado em medicina | Universidades | Certificado emitido pela Ordem dos Médicos | 1.1.1986 |
 
-| România | Diplomă de licență de doctor medic | Universități | 1.1.2007 |
+| România | Diplomă de licență de doctor medic Diploma de licență și master (4) | Universități Ministerul Educației Naționale (4) | 1.1.2007 |
 
 | Slovenija | Diploma, s katero se podeljuje strokovni naslov „doktor medicine / doktorica medicine“ | Univerza | Potrdilo o Opravljenem Strokovnem Izpitu za Poklic Zdravnik/Zdravnica | 1.5.2004 |
 
-| Slovensko | DIPLOM všeobecné lekárstvo doktor všeobecného lekárstva („MUDr.“) | Univerzita | 1.5.2004 |
+| Slovensko | DIPLOM všeobecné lekárstvo doktor všeobecného lekárstva ("MUDr.") | Univerzita | 1.5.2004 |
 
 | Suomi/Finland | Lääketieteen lisensiaatin tutkinto / Medicine licentiatexamen | Yliopisto | 1.1.1994 |
 
@@ -71,3 +71,5 @@
 (2) Seit 2013.
 
 (3) Bis zum 1. Oktober 2017 war dem Ausbildungsnachweis zusätzlich eine Bescheinigung über die Ableistung eines Postgraduierten-Praktikums („staż podyplomowy“) beizufügen.
+
+(4) Seit 2011.
