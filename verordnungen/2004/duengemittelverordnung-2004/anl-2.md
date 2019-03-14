@@ -16,21 +16,21 @@ Bq = Becquerel
 
 Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verkehr gebracht werden, wenn folgende Schwermetallfrachten gemäß der in der Kennzeichnung angegebenen maximalen Aufwandmenge auf landwirtschaftlichen Nutzflächen nicht überschritten werden:
 
-| Schwermetall | g/ha in einem Zeitraum von zwei Jahren |
+| Schwermetall | g/ha in einem Zeitraum von zwei Jahren | g/ha in einem Zeitraum von einem Jahr |
 
-| Blei | 600 |
+| Blei | 400 | 200 |
 
-| Cadmium | 10 |
+| Cadmium | 10 | 5 |
 
-| Chrom | 600 |
+| Chrom | 600 | 300 |
 
-| Kupfer * | 700 |
+| Kupfer * | 700 | 350 |
 
-| Nickel | 400 |
+| Nickel | 400 | 200 |
 
-| Quecksilber | 10 |
+| Quecksilber | 10 | 5 |
 
-| Zink * | 3000 |
+| Zink * | 3000 | 1500 |
 
 * Ausgenommen mineralische Spurennährstoffdünger. Sofern die mit der empfohlenen Aufwandmenge an Düngemitteln, Bodenhilfsstoffen oder Pflanzenhilfsmitteln ausgebrachten Kupfer- und Zinkfrachten ausdrücklich in der Kennzeichnung angegeben sind, dürfen die Werte für diese Elemente maximal das Doppelte der angeführten Werte betragen.
 
@@ -62,7 +62,7 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 
 | Parameter | Einheit | Grenzwert |
 
-| Polycyklische aromatische Kohlenwasserstoffe: Summe von Benzo(a)pyren Benzo(b)fluoranthen, Benzo(k)fluoranthen, Benzo(g,h,i)perylen, Fluoranthen, Indeno-(1,2,3-c,d)pyren | mg/kg TM | 6 |
+| 16 PAK: Naphthalen, Acenaphtylen, Acenaphten, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benzo[a]anthracen, Chrysen, Benzo[b]fluoranthen, Benzo[k]fluoranthen, Benzo[a]pyren, Indeno[1,2,3-cd]pyren, Dibenzo[a,h]anthracen und Benzo[ghi]perylen | mg/kg TM | 6 |
 
 | Organochlorpestizide: Summe von Aldrin, Dieldrin, Endrin, Heptachlor, Heptachlorepoxid, Summe Hexachlorhexan (alpha-, beta-, gamma-, delta-HCH), DDT, DDE, Chlordan und Hexachlorbenzol | mg/kg Produkt | 0,5 |
 
@@ -85,6 +85,12 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 | Campylobacter sp. | nicht nachweisbar in 50g Probe |
 
 | Listeria monocytogenes | nicht nachweisbar in 50g Probe |
+
+## 4. Fremd- und Ballaststoffe
+
+| Glas, Metalle und Kunststoffe 2 mm | 0,4 Mass.-% |
+
+| Kunststoffe 2 mm | 0,1 Mass.-% |
 
 ## III. Besondere Kennzeichnungsbestimmungen für Chlorid, Bor und Molybdän
 
@@ -124,14 +130,10 @@ Düngemittel, Bodenhilfsstoffe und Pflanzenhilfsmittel dürfen nur dann in Verke
 
 V. Verbote
 
-- – Nicht zugelassen sind Düngemittel, Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die als gefährlich im Sinne des § 3 Abs. 1 Z 1 bis 7 und 12 bis 15 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind.
+Folgende Stoffe dürfen in Produkten nicht enthalten sein:
 
-- – Folgende Stoffe dürfen in Produkten nicht enthalten sein:
+- 1. Stoffe, die der Gefahrenklasse Keimzell-Mutagenität, (Kategorie 1A, 1B oder 2), der Gefahrenklasse Karzinogenität (Kategorie 1A, 1B oder 2) oder der Gefahrenklasse Reproduktionstoxizität (Kategorie 1A, 1B oder 2) im Sinne der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 vom 31.12.2008 S. 1, zuzuordnen sind;
 
-  - i) Stoffe, die als krebserzeugend, fortpflanzungsgefährdend oder erbgutverändernd im Sinne des § 3 Abs. 1 Z 12 bis 14 des Chemikaliengesetzes 1996, BGBl. I Nr. 53/1997, und der darauf beruhenden Verordnungen einzustufen sind;
+- 2. Material der Kategorie 1 gemäß Art. 8 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1;
 
-  - ii) Material der Kategorie 1 gemäß Art. 8 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1;
-
-- – chemisch behandeltes Holz;
-
-- – Glas, Keramik oder Metall sowie schwer abbaubare Kunststoffe, ausgenommen Topf- und Containersubstrate.
+- 3. chemisch behandeltes Holz.

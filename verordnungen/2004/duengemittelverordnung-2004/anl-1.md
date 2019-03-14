@@ -82,19 +82,19 @@ Der Gehalt an Sekundärnährstoffen (Calcium als CaO, Schwefel als S, Magnesium 
 
 Überschreitet einer der Spurennährstoffe in Düngemitteln und Kultursubstraten folgende Konzentrationen, so ist dessen Gehalt in Gewichtsprozent unter Angabe des Spurennährstoffes anzugeben:
 
-- - 0,01% B
+- – 0,01% B
 
-- - 0,002% Co
+- – 0,002% Co
 
-- - 0,01% Cu
+- – 0,01% Cu
 
-- - 0,5% Fe
+- – 0,5% Fe
 
-- - 0,1% Mn
+- – 0,1% Mn
 
-- - 0,001% Mo
+- – 0,001% Mo
 
-- - 0,03% Zn
+- – 0,03% Zn
 
 ### 2. Granulate
 
@@ -153,6 +153,8 @@ Calciumnitrat, Magnesiumnitrat, Natriumnitrat, Ammoniumnitrat, Ammoniumsulfat, A
 - – Gemisch aus Dicyandiamid und 1H-1,2,4-Triazol im Verhältnis 10:1;
 
 - – Gemisch aus 1H-1,2,4-Triazol und 3-Methylpyrazol.
+
+- – Bei mineralischen Stickstoffdüngern, denen ein Nitrifikations- oder Ureasehemmstoff zugesetzt wurde, werden der Typenbezeichnung die Wörter „mit Nitrifikationshemmstoff“ bzw. „mit Ureasehemmstoff“ unter Angabe der Bezeichnung des Nitrifikationshemmstoffs bzw. Ureasehemmstoffs hinzugefügt.
 
 ## 2. Mineralische Phosphatdünger
 
@@ -356,11 +358,11 @@ Organische Dünger bestehen aus einem oder mehreren Ausgangsstoffen (organische 
 
 ### a) tierische Ausgangsstoffe:
 
-Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Guano, Hufmehl (-späne, -grieß), Hornmehl (-späne, -grieß), hydrolysierte Proteine aus tierischen Nebenprodukten, Wolle, Walkhaare, Haarmehl, Haare, Borsten, (pelletierter oder auf sonstige Weise aufbereiteter) Geflügel-, Pferde-, Schweine- und Rindermist, Wurmhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und andere tierische Ausgangsstoffe, die aus Material der Kategorie 3 gemäß Art. 10 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1, gewonnen wurden.
+Dicalciumphosphat und Tricalciumphosphat tierischen Ursprungs, Fischmehl, Seevogelguano, Fledermausguano, Hufmehl (-späne, -grieß), Hornmehl (-späne, -grieß), hydrolysierte Proteine aus tierischen Nebenprodukten, Wolle, Walkhaare, Haarmehl, Haare, Borsten, (pelletierter oder auf sonstige Weise aufbereiteter) Geflügel-, Pferde-, Schweine- und Rindermist, Wurmhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und andere tierische Ausgangsstoffe, die aus Material der Kategorie 3 gemäß Art. 10 der Verordnung (EG) Nr. 1069/2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte, ABl. Nr. L 300 vom 14.11.2009 S. 1, gewonnen wurden.
 
 ### b) pflanzliche Ausgangsstoffe:
 
-Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
+Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Sonnenblume, Kürbis), Vinasse, Melasse, Trester aus der Obstverarbeitung, Treber aus der Biererzeugung, Bier- und Obstfiltrationsrückstände, Kartoffelrestfruchtwasser, Schlempe aus der Alkoholerzeugung, frische Holzfasern (physikalisch behandelt), Algen, Torf, Pflanzenreste aus der landwirtschaftlichen Erzeugung, Reisspelzen, Aspirationsabfälle aus der Getreideaufbereitung, Kokosnussabfälle, Kakaoschalen, Röstkaffeeabfälle, Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Biogasgülle und Huminsäure. Rizinusschrot darf nur nach ausreichendem Erhitzen und in dauerhaft staubgebundener Form verwendet werden.
 
 ### 4. Besondere Bestimmungen:
 
@@ -378,11 +380,11 @@ Press- und Extraktionsrückstände von Ölsaaten (Rizinus, Soja, Raps, Senf, Son
 
 mindestens 50% organische Substanz i.d. TS und einer der nachgenannten Gehalte in der Frischmasse:
 
-- 0,2% N;
+– 0,2% N;
 
-- 0,1% P2O5;
+– 0,1% P2O5;
 
-- 0,3% K2O
+– 0,3% K2O
 
 ### 2. Typenbestimmende Bestandteile, Nährstoffformen und -löslichkeiten:
 
@@ -394,33 +396,33 @@ Stickstoff bewertet als Gesamt-Stickstoff, Phosphat bewertet als Gesamt-P2O5, Ka
 
 Biogasgülle ist das vergorene Substrat aus Wirtschaftsdüngern und folgenden Ausgangsstoffen:
 
-- - pflanzliche Erzeugnisse aus der landwirtschaftlichen Urproduktion, einschließlich Ernterückstände und Silagen;
+- – pflanzliche Erzeugnisse aus der landwirtschaftlichen Urproduktion, einschließlich Ernterückstände und Silagen;
 
-- - Futtermittel, einschließlich überlagerte Futtermittel und Futterreste;
+- – Futtermittel, einschließlich überlagerte Futtermittel und Futterreste;
 
-- - verdorbenes oder überlagertes ungebeiztes Saatgut;
+- – verdorbenes oder überlagertes ungebeiztes Saatgut;
 
-- - Kerne, Schalen und Fallobst sowie Gemüse(-reste);
+- – Kerne, Schalen und Fallobst sowie Gemüse(-reste);
 
-- - Nebenprodukte aus der Verarbeitung von Lebens- und Futtermitteln, insbesondere Erzeugnisse aus Molkereien, Brauereien (Trub) und Ölmühlen sowie Vinasse, Rübenschnitzel, Rübenschwänze, Rübenblatt und Melasse.
+- – Nebenprodukte aus der Verarbeitung von Lebens- und Futtermitteln, insbesondere Erzeugnisse aus Molkereien, Brauereien (Trub) und Ölmühlen sowie Vinasse, Rübenschnitzel, Rübenschwänze, Rübenblatt und Melasse.
 
 ### 4. Besondere Bestimmungen:
 
-- - Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
+- – Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
 
-- - Die Art und regionale Herkunft der Ausgangsstoffe ist zu dokumentieren.
+- – Die Art und regionale Herkunft der Ausgangsstoffe ist zu dokumentieren.
 
-- - Das Produkt muss frei von Wurmeiern sein.
+- – Das Produkt muss frei von Wurmeiern sein.
 
-- - Das Produkt muss frei von Rückständen von Pflanzenschutzmitteln, von antibiotischen Wirkstoffen, Arzneimitteln und schwer abbaubaren Kunststoffen sein.
+- – Das Produkt muss frei von Rückständen von Pflanzenschutzmitteln, von antibiotischen Wirkstoffen, Arzneimitteln und schwer abbaubaren Kunststoffen sein.
 
-- - Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
+- – Auf die für die Beständigkeit zweckmäßige Art der Lagerung und auf eventuelle Sicherheitsbestimmungen ist hinzuweisen.
 
-- - Auf die Wartefrist von 21 Tagen für die Ausbringung auf Weideland ist in der Kennzeichnung hinzuweisen.
+- – Auf die Wartefrist von 21 Tagen für die Ausbringung auf Weideland ist in der Kennzeichnung hinzuweisen.
 
-- - Auf die Einhaltung der Richtlinien der sachgerechten Düngung für die Ausbringung auf Ackerland ist in der Kennzeichnung hinzuweisen.
+- – Auf die Einhaltung der Richtlinien der sachgerechten Düngung für die Ausbringung auf Ackerland ist in der Kennzeichnung hinzuweisen.
 
-- - Auf das Verbot der Kopfdüngung im Gemüse-, Heilkräuter- und Beerenobstbau ist in der Kennzeichnung hinzuweisen.
+- – Auf das Verbot der Kopfdüngung im Gemüse-, Heilkräuter- und Beerenobstbau ist in der Kennzeichnung hinzuweisen.
 
 ### 10. Organisch-mineralische Dünger
 
@@ -460,49 +462,39 @@ Sämtliche bei organischen und mineralischen Düngemitteln angeführte Ausgangss
 
 | Salzgehalt (g/l FM) | 3 |
 
-| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse /Dokumente/Bundesnormen/NOR40163847/image001.png 80% der Kontrolle |
+| Pflanzenverträglichkeitstest mit Kresse | Pflanzenfrischmasse /Dokumente/Bundesnormen/NOR40213567/image001.png 80% der Kontrolle |
 
 | Keimrate in % | 100 |
 
 | Keimverzögerung in Tagen | 0 im Vergleich zur Kontrolle |
 
-| Keimfähige Samen und austriebsfähige Pflanzenteile | /Dokumente/Bundesnormen/NOR40163847/image002.png 3 je Liter |
+| Keimfähige Samen und austriebsfähige Pflanzenteile | /Dokumente/Bundesnormen/NOR40213567/image002.png 3 je Liter |
 
-| Korngröße in mm | /Dokumente/Bundesnormen/NOR40163847/image002.png 50 |
+| Korngröße in mm | /Dokumente/Bundesnormen/NOR40213567/image002.png 50 |
 
 pH-Wert (0,01 mol/l CaCl2), Salzgehalt (als KCl) in g/l Frischmasse oder Leitfähigkeit in mS/cm, Stickstoff bewertet als verfügbarer Stickstoff (Summe von Nitrat- und Ammonium-Stickstoff), Phosphor bewertet als verfügbares Phosphat (angegeben als P2O5 oder P), Kalium bewertet als verfügbares Kalium (angegeben als K2O oder K).
 
 ### 2. Ausgangsstoffe:
 
-Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Röstkaffeeabfälle, Ton und Tonminerale, Blähton und Blähschiefer, Perlite, Bims, Ziegelsplit, Schaumlava, Steinwolle, Lehm, Sand, Gesteinsmehl, Xylit, Rinde und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Stroh, Jute-, Hanf- und Flachsfasern, Nadelstreu.
+Torf, frische Holzfasern (physikalisch behandelt), Reisspelzen, Kokosfasern, Röstkaffeeabfälle, Ton und Tonminerale, Blähton und Blähschiefer, Perlite, Bims, Ziegelsplit, Schaumlava, Steinwolle, Lehm, Sand, Gesteinsmehl, Xylit, Rinde und Rindenhumus, Qualitätskompost gemäß Kompostverordnung für den Anwendungsbereich Hobbygartenbau, Stroh, Jute-, Hanf- und Flachsfasern, Nadelstreu und Huminsäure.
 
 Zur Einstellung des Nährstoffgehalts sind alle Düngemitteltypen zulässig.
 
 ### 3. Besondere Bestimmungen:
 
-  - - Die Substratgruppe und der Einsatzbereich des Kultursubstrates sind anzugeben:
+- – Die Substratgruppe und der Einsatzbereich des Kultursubstrates sind anzugeben:
 
-| Substratgruppe | Einsatzbereich |
+| Substratgruppe | Einsatzbereiche (Beispiele) |
 
-| Kultursubstrate für Pflanzen mit geringem und mittlerem Nährstoffbedarf | Aussaat |
+| Kultursubstrate für Pflanzen mit geringem und mittlerem Nährstoffbedarf | Aussaat, Jungpflanzen, salzempfindliche Pflanzen |
 
-| Jungpflanzen |
+| Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf | blüten- und fruchttragende Kulturen sowie Rasenanlagen, Hochbeet-, Container-, Topfpflanzen |
 
-| salzempfindliche Pflanzen |
-
-| Kultursubstrate für Pflanzen mit höherem Nährstoffbedarf | Spezialkulturen |
-
-| Kultursubstrate für Moorbeetpflanzen | säureliebende Pflanzen |
-
-| Kultursubstrate für Sonderkulturen | trockenheitsliebende Pflanzen |
-
-| Kakteen |
-
-| Epiphyten |
+| Kultursubstrate für Sonderkulturen | trockenheitsliebende Pflanzen, Sukkulenten, Kakteen, Epiphyten, Moorbeet- und, Wasserpflanzen |
 
 - – Die typenbestimmenden Bestandteile, Nährstoffformen und -löslichkeiten für Sonderkulturen sind kulturspezifisch anzugeben.
 
-- – Angabe der verfügbaren Nährstoffe in Bereichen (in mg/l) unter Hinzufügung des Extraktionsmittels (zB: P2 O5 verfügbar (CAL): 200-500 mg/l).
+- – Angabe der verfügbaren Nährstoffe in Bereichen (in mg/l) unter Hinzufügung des Extraktionsmittels, sofern CAT verwendet wird (zB: P2O5 verfügbar (CAT): 200-500 mg/l).
 
 - – Folgende Abkürzungen der Extraktionsmittel sind zu verwenden:
 
@@ -524,21 +516,19 @@ CAT = Calciumchlorid/DTPA-Extrakt zB für die verfügbaren Gehalte von Stickstof
 
 ## 12. Bodenhilfsstoffe
 
-### 1. Typenbestimmende Bestandteile:
+### 1. Ausgangsstoffe:
+
+– Bodenkrümler: Silikatkolloide;
+
+– Nitrifikationshemmstoff: Dicyandiamid, Dimethylpyrazolphosphat;
+
+– alle Ausgangsstoffe, die für den Typ organischer Dünger (Z 8) zulässig sind;
+
+– mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
+
+### 2. Besondere Bestimmungen:
 
 Jene Bestandteile oder Wirkstoffe, durch die der Boden biotisch, chemisch oder physikalisch beeinflusst wird, sind anzugeben.
-
-### 2. Ausgangsstoffe:
-
-- – Bodenkrümler: Silikatkolloide;
-
-- – Nitrifikationshemmstoff: Dicyandiamid, Dimethylpyrazolphosphat;
-
-- – pflanzliche Stoffe, soweit sie wegen ihres Nährstoffgehaltes nicht unter Düngemittel fallen (insbesondere frische Holzfasern, Torf, Rinden und Rindenprodukte);
-
-- – Mineralische Stoffe, wie Blähton und -schiefer, Perlite, Bims, Schaumlava, Ton und Tonminerale, Steinmehl.
-
-### 3. Besondere Bestimmungen:
 
 Das Produkt darf nicht mehr als drei keimfähige Samen und austriebsfähige Pflanzenteile je Liter enthalten.
 
