@@ -2,38 +2,38 @@
 
 ## Büroflächen-Mieten
 
-## Werte für 2017
+## Werte für 2018
 
 ## €/m²
 
 | einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
 
-| Wien | 8,11 | 10,65 | 13,69 |
+| Wien | 8,39 | 10,94 | 14,37 |
 
-| St. Pölten-Stadt | 5,10 | 6,80 | 9,50 |
+| St. Pölten-Stadt | 5,40 | 7,00 | 9,60 |
 
-| Graz-Stadt | 6,58 | 8,90 | 11,04 |
+| Graz-Stadt | 6,80 | 8,80 | 11,30 |
 
-| Linz-Stadt | 6,20 | 8,30 | 10,20 |
+| Linz-Stadt | 6,40 | 8,30 | 10,70 |
 
-| Salzburg-Stadt | 6,36 | 9,21 | 12,46 |
+| Salzburg-Stadt | 6,60 | 9,40 | 12,50 |
 
-| Innsbruck-Stadt | 7,07 | 9,25 | 11,90 |
+| Innsbruck-Stadt | 7,50 | 9,40 | 12,20 |
 
-| Klagenfurt-Stadt | 5,00 | 6,90 | 9,10 |
+| Klagenfurt-Stadt | 5,10 | 7,00 | 9,20 |
 
-| Bregenz | 6,33 | 8,57 | 11,11 |
+| Bregenz | 6,60 | 9,00 | 12,20 |
 
-| Eisenstadt-Stadt | 6,70 | 9,24 | 11,75 |
+| Eisenstadt-Stadt | 7,00 | 9,30 | 12,30 |
 
-| Durchschnitt | 6,38 | 8,65 | 11,19 |
+| Durchschnitt | 6,64 | 8,79 | 11,60 |
 
 | einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
 
-| Wien, 1.Bez. | 11,30 | 15,10 | 21,40 |
+| Wien, 1.Bez. | 12,40 | 15,40 | 21,90 |
 
 | Ausland | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. |
 
 Anmerkung: Werte ohne Betriebskosten und Umsatzsteuer
 
-Quelle: Immobilien-Preisspiegel 2017 der Wirtschaftskammer
+Quelle: Immobilien-Preisspiegel 2018 der Wirtschaftskammer
