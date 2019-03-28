@@ -10,7 +10,7 @@
 
 ## 1. Flugbeschränkungsgebiet Seibersdorf (LO R 1)
 
-(1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Seibersdorf nur zulässig bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen.
+(1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Seibersdorf ist nur zulässig bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen.
 
 | vom Koordinatenpunkt | 47°58'13.0000“ Nord | 16°30'29.0000“ Ost |
 
@@ -136,13 +136,15 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
 - (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus-, Durchflug oder Betrieb (Abs. 1 lit. d) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
 
-| vom Schnittpunkt des Bodenseeufers mit der österreichischen Bundesgrenze (Rheinspitz) | 47°30'00.3108“ Nord | 09°33'40.7323“ Ost |
+| vom Schnittpunkt des Bodenseeufers mit der österreichischen Bundesgrenze (Rheinspitz) | 47°30'00.3108" Nord | 09°33'40.7323" Ost |
 
-| in gerader Linie zum ortographisch rechten äußeren Damm des Neuen Rheins beim Koordinatenpunkt | 47°31'33.059“ Nord | 09°38'45.851“ Ost |
+| in gerader Linie zum orographisch rechten äußeren Damm des Neuen Rheins beim Koordinatenpunkt | 47°31'33.0590" Nord | 09°38'45.8510" Ost |
 
-| von dort entlang dem Damm bis zum Schnittpunkt mit der Eisenbahnbrücke Lustenau-St.Margarethen beim Koordinatenpunkt | 47°26'49.128“ Nord | 09°39'32.389“ Ost |
+| von dort entlang dem Damm bis zum Schnittpunkt mit der Eisenbahnbrücke Lustenau-St. Margrethen beim Koordinatenpunkt | 47°26'49.1280" Nord | 09°39'32.3890" Ost |
 
-| von dort entlang der Brücke bis zur Bundesgrenze mit der Schweiz und weiter entlang der Bundesgrenze bis zum Koordinatenpunkt | 47°30'00.3108“ Nord | 09°33'40.7323“ Ost |
+| von diesem geradlinig zum Koordinatenpunkt | 47°26'52.0932" Nord | 09°39'28.8580" Ost |
+
+| von diesem entlang der Bundesgrenze zum Koordinatenpunkt | 47°30'00.3108" Nord | 09°33'40.7323" Ost |
 
 | Obergrenze: 3300 FT Untergrenze: Erdboden |
 
