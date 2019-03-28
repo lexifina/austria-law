@@ -4,4 +4,4 @@
 
 ### Verständigung
 
-(Anm.: Anlage 16 ist als PDF dokumentiert.)
+(Anm.: Anlage 16 als PDF dokumentiert.)

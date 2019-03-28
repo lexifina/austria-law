@@ -4,4 +4,4 @@
 
 ### Bekanntgabe der Kandidatur
 
-(Anm.: Anlage 6 ist als PDF dokumentiert)
+(Anm.: Anlage 6 als PDF dokumentiert)

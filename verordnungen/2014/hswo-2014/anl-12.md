@@ -2,4 +2,4 @@
 
 ## Wahlkarte für die ÖH-Wahl 20XX
 
-(Anm.: Anlage 12 ist als PDF dokumentiert)
+(Anm.: Anlage 12 als PDF dokumentiert)

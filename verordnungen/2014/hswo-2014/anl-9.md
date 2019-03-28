@@ -4,10 +4,8 @@
 
 ### Amtlicher Stimmzettel
 
-(Anm.: Anlage 9 ist als PDF dokumentiert.)
-
 ### Briefwahl
 
 ### Amtlicher Stimmzettel
 
-(Anm.: Anlage 9 – Briefwahl ist als PDF dokumentiert.)
+(Anm.: Anlage 9 als PDF dokumentiert.)

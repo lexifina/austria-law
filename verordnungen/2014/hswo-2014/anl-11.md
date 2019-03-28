@@ -4,4 +4,4 @@
 
 ### Beurkundung des Wahlvorganges
 
-(Anm.: Anlage 11 ist als PDF dokumentiert)
+(Anm.: Anlage 11 als PDF dokumentiert)

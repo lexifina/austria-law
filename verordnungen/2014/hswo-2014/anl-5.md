@@ -6,4 +6,4 @@
 
 für die Hochschulvertretung der Studierenden an der
 
-(Anm.: Anlage 5 ist als PDF dokumentiert)
+(Anm.: Anlage 5 als PDF dokumentiert)
