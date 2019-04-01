@@ -24,7 +24,7 @@
 
 | Luftraumüberwachungstruppe | Flieger- und Fliegerabwehrtruppenschule |
 
-| Ordnungstruppe | Kommando Militärstreife Militärpolizei |
+| Ordnungstruppe | Kommando Militärpolizei |
 
 | Panzertruppe | Heerestruppenschule |
 

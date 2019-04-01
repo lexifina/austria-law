@@ -48,4 +48,4 @@
 
 | Militärpilot | Anrechnung nach § 6 Abs. 2 Z 4 | Flieger- und Flieger-abwehrtruppenschule |
 
-| Ordnungstruppe | 750 | 276 | Kommando Militärstreife Militärpolizei |
+| Ordnungstruppe | 750 | 276 | Kommando Militärpolizei |
