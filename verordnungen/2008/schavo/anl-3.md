@@ -1,6 +1,6 @@
 ### Anlage 3
 
-zu § 59
+zu § 55
 
 | BESCHRÄNKUNGSBEREICHE AUF DER DONAU |
 
