@@ -286,6 +286,14 @@ Stanzen und Ziehen des Aluminium-Bandmaterials, Reinigung und Behandlung der Bla
 
 Bestücken von Printplatten in Verbindung mit elektromechanischen Großkomponenten (Laufwerken) unter Verwendung der Spitzenfertigungstechnologien des Wellen- und Reflowlötens (Feinstleitertechnik) in Größtserienfertigung.
 
+- 23. Edelstahlröhrchen mit integrierter Glasfaser mit Längen von mindestens 50 km
+
+  - a) Hochfahren des Lasers auf Betriebstemperatur;
+
+  - b) Probeproduktion zur Einstellung der Laserparameter und Qualitätssicherung;
+
+  - c) Produktion der Edelstahlröhrchen (Formen, Einbringen der Glasfaser und des Gels, Verschweißen, Durchmesserkalibrieren, Reinigen und Bedrucken, Aufwickeln auf Spule).
+
 ### IV. Holzverarbeitung
 
 - 1. Spanplattenerzeugung
