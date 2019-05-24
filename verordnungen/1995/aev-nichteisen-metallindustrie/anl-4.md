@@ -8,9 +8,9 @@
 
 | 1. | Temperatur | 30 ºC | 35 ºC |
 
-| 2. | Fischtoxizität | 4 | keine Beeinträchtigungen |
+| 2. | Fischeitoxizität | 4 | keine Beeinträchtigungen |
 
-| GF a) | der biologischen |
+| GF,Ei a) | der biologischen |
 
 | Abbauvorgänge |
 
@@ -114,9 +114,7 @@
 
 | i) |
 
-| 36. | Summe der | 0,05 kg/t | 0,05 kg/t |
-
-| Kohlenwasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 0,05 kg/t | 0,05 kg/t |
 
 | c) |
 
@@ -138,7 +136,7 @@
 
 - f) Der Emissionswert ist im Abwasserteilstrom aus der Ofenausbruchlaugung einzuhalten.
 
-- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 

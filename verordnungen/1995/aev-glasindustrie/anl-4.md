@@ -42,6 +42,6 @@
 
 - c) Die Emissionsbegrenzung für die spezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf das Kilogramm installierte Einsatzkapazität für Silber bei der Versilberung von kleinstückigen Glaskörpern.
 
-- d) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- d) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - e) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.

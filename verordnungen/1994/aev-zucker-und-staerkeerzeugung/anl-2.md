@@ -8,7 +8,7 @@
 
 | 1. | Temperatur | 30 ºC |
 
-| 2. | Toxizität GF | 2 |
+| 2. | Fischeitoxizität GF,Ei | 2 |
 
 | a) |
 

@@ -8,7 +8,7 @@
 
 | 1. | Temperatur | 30 ºC | 35 ºC |
 
-| 2. | Fischtoxizität GF | 2 | c) |
+| 2. | Fischeitoxizität GF,Ei | 2 | c) |
 
 | a) | b) |
 
@@ -156,15 +156,11 @@
 
 | f), n) |
 
-- a) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit vom Chlorid- und/oder Sulfatgehalt die Fischtoxizität GF nachstehende Werte nicht überschreiten:
+- b) Enthält das Abwasser Chlorid und/oder Sulfat, so darf in Abhängigkeit vom Chlorid- und/oder Sulfatgehalt die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
 
-| Chlorid- und Sulfatgehalt | Fischtoxizität GF gemäß |
-
-| des Abwassers (in Gramm | ÖNORM M 6263 T 1 und 2 |
-
-| pro Liter) | November 1987 |
+| Chlorid- und Sulfatgehalt des Abwassers (in Gramm pro Liter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW) |
 
 | größer als | nicht größer als |
 
@@ -198,7 +194,7 @@
 
 - j) Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. e gilt eine Emissionsbegrenzung von 40 kg/t, wenn in der Herstellung das Anilinverfahren angewendet wird. Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. f und i gilt eine Emissionsbegrenzung von 500 kg/t.
 
-- k) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, September 1992).
+- k) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - l) Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. c gilt eine Emissionsbegrenzung von 150 mg/l.
 

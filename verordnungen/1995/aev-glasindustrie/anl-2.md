@@ -68,6 +68,6 @@ Mechanisches Bearbeiten (Pressen, Trennen, Biegen, Wölben, Vorspannen, Schleife
 
 - j) Für Betriebe und Anlagen, die eine in Anhang I der IE-Richtlinie genannte industrielle Tätigkeit durchführen, ist für den Parameter Sulfat eine Emissionsbegrenzung von 1 000 mg/l festzulegen.
 
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für die Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.

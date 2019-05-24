@@ -28,11 +28,11 @@
 
 | 18. | Chem. Sauerstoffbedarf, CSB ber. als O2 c) | 75 mg/l d) | – |
 
-| 20. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 5,0 mg/l |
+| 20. | Kohlenwasserstoff-Index | 5,0 mg/l | 5,0 mg/l |
 
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß keine Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage besteht (ÖNORM B 2503, September 1992).
+- b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß keine Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage besteht (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - c) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 

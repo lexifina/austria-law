@@ -8,7 +8,7 @@
 
 | 1. | Temperatur | 30 ºC |
 
-| 2. | Fischtoxizität GF | 2 |
+| 2. | Fischeitoxizität GF,Ei | 2 |
 
 | a) |
 
@@ -114,9 +114,7 @@
 
 | g) |
 
-| 36. | Summe d. | 5,0 mg/l |
-
-| Kohlenwasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 5,0 mg/l |
 
 | 37. | Phenolindex | 0,1 mg/l |
 
@@ -130,7 +128,7 @@
 
 - c) Beim Parameter Abfiltrierbare Stoffe sind sowohl der Emissionswert für die Konzentration als auch der Emissionswert für die spezifische Fracht vorzuschreiben.
 
-- d) Der Emissionswert bezieht sich auf die Tonne Erzrohgut, die durch eine nasse Aufbereitungs- und Veredelungsanlage gemäß § 1 Abs. 5 (oder den nassen Teil einer kombinierten naß-trockenen Anlage) durchgesetzt wird. Der Emissionswert gilt für eine nasse Aufbereitungs- und Veredelungsanlage, aus welcher ein Aufbereitungs- und Veredelungsprodukt mit einem Masseanteil der Kornfraktion kleiner als 0,01 mm von nicht weniger als 40 kg pro Tonne Trockensubstanz (entsprechend 4 Masse-% der Trockensubstanz) gewonnen wird. Beträgt der Masseanteil der Kornfraktion kleiner als 0,01 mm weniger als 40 kg pro Tonne Trockensubstanz des Aufbereitungs- und Veredelungsproduktes, so ist ein Emissionswert entsprechend 0,5 % des Masseanteiles der Kornfraktion kleiner als 0,01 mm in der Trockensubstanz des Aufbereitungs- und Veredelungsproduktes einzuhalten.
+- d) Der Emissionswert bezieht sich auf die Tonne Erzrohgut, die durch eine nasse Aufbereitungs- und Veredelungsanlage gemäß § 1 Abs. 5 (oder den nassen Teil einer kombinierten naß-trockenen Anlage) durchgesetzt wird. Der Emissionswert gilt für eine nasse Aufbereitungs- und Veredelungsanlage, aus welcher ein Aufbereitungs- und Veredelungsprodukt mit einem Masseanteil der Kornfraktion kleiner als 0,01 mm von nicht weniger als 40 kg pro Tonne Trockensubstanz (entsprechend 4 Masse-% der Trockensubstanz) gewonnen wird. Beträgt der Masseanteil der Kornfraktion kleiner als 0,01 mm weniger als 40 kg pro Tonne Trockensubstanz des Aufbereitungs- und Veredelungsproduktes, so ist ein Emissionswert entsprechend 0,5 % des Masseanteiles der Kornfraktion kleiner als 0,01 mm in der Trockensubstanz des Aufbereitungs- und Veredelungsproduktes einzuhalten. In die Bestimmung des Massenanteiles der Kornfraktion kleiner als 0,01 mm sind alle Aufbereitungs- und Veredelungsprodukte feststoffmengenproportional einzubeziehen, die im Probenahmezeitraum aus der Aufbereitungs- und Veredelungsanlage (bzw. deren nassem Anlagenteil) gewonnen werden. Die Bestimmung der Kornfraktion kleiner als 0,01 mm hat entsprechend Methode betreffend „Korngrößenverteilung“ gemäß Anlage A Abschnitt IV der MVW zu erfolgen.
 
 - e) Vorschreibung nur erforderlich bei Abwasser gemäß § 1 Abs. 1 aus der Aufbereitung und Veredelung von Wolframerzen.
 

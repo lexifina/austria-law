@@ -12,7 +12,7 @@
 
 | Temperatur | 30 ºC | 35 ºC |
 
-| Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
 | Abfiltrierbare Stoffe b) | 50 mg/l c) | 200 mg/l d) |
 
@@ -22,7 +22,7 @@
 
 | Chrom-Gesamt ber. als Cr | 0,5 mg/l f) | 0,5 mg/l f) |
 
-| Eisen ber. als Fe | 2,0 mg/l | 2,0 mg/l |
+| Eisen – gelöst ber. als Fe | 2,0 mg/l | 2,0 mg/l |
 
 | Nickel ber. als Ni | 0,5 mg/l f) | 0,5 mg/l f) |
 
@@ -42,7 +42,7 @@
 
 - b) Die Festlegungen für den Parameter Abfiltrierbare Stoffe erübrigen Festlegungen für den Parameter Absetzbare Stoffe.
 
-- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 5 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen.
+- c) Erfolgt die Deckung des Wasserverbrauches eines Betriebes oder einer Anlage gemäß § 1 Abs. 5 durch Wasserentnahme aus einem Oberflächengewässer, so gilt als Emissionsbegrenzung die Summe aus dem Konzentrationswert in Spalte I und dem Gehalt des Oberflächenwassers an Abfiltrierbaren Stoffen (in mg/l) am Ort der Oberflächenwasserentnahme im Probenahmezeitraum der Abwasserüberwachung; bei Aufbereitung des entnommenen Wassers ist die Festlegung auf den Ablauf der Wasseraufbereitungsanlage zu beziehen. Der Gehalt an Abfiltrierbaren Stoffen im Wasser ist anhand von Stichproben zu bestimmen. Die Konzentration ist mengenproportional zu ermitteln. Für die mengenproportionale Ermittlung sind jene Oberflächenwassermengen maßgebend, die zu den Stichprobezeitpunkten entnommen werden. Bei Aufbereitung des aus dem Oberflächengewässer entnommenen Wassers hat die Probenahme am Ablauf der Wasseraufbereitungsanlage zu erfolgen.
 
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen kommt, die den Betrieb der öffentlichen Kanalisation oder Abwasserreinigungsanlage stören.
 

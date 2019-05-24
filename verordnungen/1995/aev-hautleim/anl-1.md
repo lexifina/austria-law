@@ -8,9 +8,9 @@
 
 | 1. | Temperatur | 30 ºC | 35 ºC |
 
-| 2. | Fischtoxizität | 2 | keine Beeinträchtigungen |
+| 2. | Fischeitoxizität GF,Ei | 2 | keine Beeinträchtigungen |
 
-| GF a) | der biologischen |
+| a) | der biologischen |
 
 | Abbauvorgänge |
 
@@ -80,7 +80,7 @@
 
 - d) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
 
-- e) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- e) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - f) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

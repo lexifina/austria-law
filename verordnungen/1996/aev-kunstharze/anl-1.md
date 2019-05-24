@@ -20,7 +20,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | b) |
 
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 
@@ -46,7 +46,7 @@
 
 | 11. | Gesamt-Phosphor ber. als P | 1,0 mg/l | – |
 
-| 12. | Sulfat ber. als SO4 | – | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (ÖNORM B 2503, Sept. 1992) |
+| 12. | Sulfat ber. als SO4 | – | 200 mg/l, j) |
 
 | 13. | Sulfit ber. als SO3 | 1,0 mg/l | 10 mg/l |
 
@@ -64,7 +64,7 @@
 
 | 18. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l |
 
-| 19. | Summe der Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 19. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 20. | Ausblasb. org. geb. Halogene (POX), ber. als Cl | 0,1 mg/l | 0,1 mg/l |
 
@@ -74,7 +74,7 @@
 
 | m) |
 
-- a) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Bei biologischer Reinigung des Abwassers gemäß § 1 Abs. 2 ist der Einsatz des Parameters Nr. 2 zur Abwasserüberwachung nicht erforderlich.
+- a) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Bei biologischer Reinigung des Abwassers gemäß § 1 Abs. 2 ist der Einsatz des Parameters Nr. 2 zur Abwasserüberwachung nicht erforderlich.
 
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -88,11 +88,13 @@
 
 - g) Bei biologischer Abwasserreinigung ist der Emissionswert nur bei einer Abwassertemperatur größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert unter dem Wert von 12 °C liegt.
 
-- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage (ÖNORM B 2503, Sept. 1992) festzulegen.
+- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - i) Vorschreibung nur erforderlich, wenn die bei der Kunstharzherstellung eingesetzten Roh-, Arbeits- oder Hilfsstoffe anorganische oder organische Cyanide enthalten.
 
-- j) Anstelle des Emissionswertes für die Konzentration gilt
+- j) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+
+- k) Anstelle des Emissionswertes für die Konzentration gilt
 
   - 1. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. c ein Emissionswert von 0,2 kg/t,
 
@@ -100,7 +102,7 @@
 
 Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionskapazität für Festharz.
 
-- k) Anstelle des Emissionswertes für die Konzentration gilt
+- l) Anstelle des Emissionswertes für die Konzentration gilt
 
   - 1. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. c ein Emissionswert von 0,3 kg/t,
 
@@ -108,7 +110,7 @@ Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionska
 
 Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionskapazität für Festharz.
 
-- l) Anstelle des Emissionswertes für die Konzentration gilt
+- m) Anstelle des Emissionswertes für die Konzentration gilt
 
   - 1. bei Abwasser gemäß § 1 Abs. 3 Z 1 lit. c ein Emissionswert von 0,2 kg/t,
 
@@ -116,4 +118,4 @@ Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionska
 
 Die spezifischen Frachten beziehen sich auf die Tonne installierte Produktionskapazität für Festharz.
 
-- m) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn im Abwasser kein Benzol bestimmbar ist.
+- n) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn im Abwasser kein Benzol bestimmbar ist.

@@ -10,7 +10,7 @@
 
 | 1. | Temperatur | 30 °C | 35 °C |
 
-| 2. | Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. | Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
 | 3. | Abfiltrierbare Stoffe b), c) | 30 mg/l 40 g/t | 30 mg/l d) 40 g/t d) |
 
@@ -32,7 +32,7 @@
 
 | 19. | Adsorb. org. geb. Halogene (AOX) ber. als Cl c), g) | 0,1 mg/l 0,2 g/t | 0,1 mg/l 0,2 g/t |
 
-| 20. | Summe der Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 20. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen;
 
@@ -42,7 +42,7 @@
 
 - d) Emissionswerte von 150 mg/l und 200 g/t sind zulässig, wenn bei der Herstellung von Faserzementprodukten keine Asbestfasern (BGBl. Nr. 324/1990) verwendet werden.
 
-- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (ÖNORM B 2503, September 1992).
+- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 

@@ -22,7 +22,7 @@
 
 | zität GL |
 
-| 2.2 | Fischtoxizität GF | 2 | d) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | d) |
 
 | c) |
 
@@ -70,15 +70,9 @@
 
 | n) |
 
-| 11. | Sulfat | – | 200 mg/l, im Einzelfall nach |
+| 11. | Sulfat | – | 200 mg/l, o) |
 
-| ber. als SO4 | Baustoffen und Mischungsverhält- |
-
-| nissen in der öffentlichen Kanali- |
-
-| sation höhere Werte zulässig |
-
-| (ÖNORM B 2503, Sept. 1992) |
+| ber. als SO4 |
 
 | 12. | Sulfid | 0,1 mg/l | 1,0 mg/l |
 
@@ -100,9 +94,7 @@
 
 | o) |
 
-| 15. | Summe der Kohlen- | 10 mg/l | 20 mg/l |
-
-| wasserstoffe |
+| 15. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 16. | Phenolindex | 0,1 mg/l | 10 mg/l |
 
@@ -130,7 +122,7 @@
 
   - j) Bei Abwasser gemäß § 1 Abs. 2 Z 5 ist anstelle des Emissionswertes von 10 mg/l ein produktionsspezifischer Emissionswert von 0,1 kg/t einzuhalten; dieser produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Produktionskapazität für Ammoniak (ber. als NH3).
 
-  - k) Bei Abwasser gemäß § 1 Abs. 2 Z 1 bis 4 und 6 ist der Emissionswert im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen. Bei Abwasser gemäß § 1 Abs. 2 Z 5 ist der produktionsspezifische Emissionswert gemäß lit. j vorzuschreiben.
+  - k) Bei Abwasser gemäß § 1 Abs. 2 Z 1 bis 4 und 6 ist der Emissionswert im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen. Bei Abwasser gemäß § 1 Abs. 2 Z 5 ist der produktionsspezifische Emissionswert gemäß lit. j vorzuschreiben.
 
   - l) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 2 oder gemäß Fußnote i) erforderlich.
 
@@ -138,4 +130,6 @@
 
   - n) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 2 erforderlich.
 
-  - o) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.
+  - o) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+
+  - p) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.

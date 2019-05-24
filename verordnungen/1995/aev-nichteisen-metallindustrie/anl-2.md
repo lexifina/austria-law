@@ -8,9 +8,9 @@
 
 | 1. | Temperatur | 30 ºC | 35 ºC |
 
-| 2. | Fischtoxizität | 4 | keine Beeinträchtigungen der |
+| 2. | Fischeitoxizität | 4 | keine Beeinträchtigungen der |
 
-| GF a) | biologischen Abbauvorgänge |
+| GF,Ei a) | biologischen Abbauvorgänge |
 
 | 3. | Abfiltrierbare | 50 mg/l | 250 mg/l |
 
@@ -158,9 +158,7 @@
 
 | j) |
 
-| 36. | Summe d. | 10 mg/l | 10 mg/l |
-
-| Kohlenwasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 10 mg/l | 10 mg/l |
 
 - a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen;
 
@@ -174,7 +172,7 @@
 
 - f) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor. Die Vorschreibung ist nur erforderlich, wenn zur Cyanidoxidation Chlor oder chlorabspaltende Substanzen verwendet werden.
 
-- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 

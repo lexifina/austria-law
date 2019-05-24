@@ -10,7 +10,7 @@
 
 | 1. Temperatur | 30 ºC | 35 ºC |
 
-| 2. Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
 | 3. Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -94,7 +94,7 @@
 
 | ber. als P |
 
-| 18. Sulfat | – | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (ÖNORM B 2503 Sept. 1992) |
+| 18. Sulfat | – | 200 mg/l, i) |
 
 | ber. als SO4 |
 
@@ -140,11 +140,11 @@
 
   - 1. für Siebband- oder Siebtrommelabspritzwasser,
 
-  - 2. wenn die der Wasseraufbereitung zufließende Rohwassermenge nicht größer ist als 5% des Durchflusses Q95% (ÖNORM B 2400 Februar 1986) an der Entnahmestelle und die Wasseraufbereitung nur mit mechanischen Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) erfolgt,
+  - 2. wenn die der Wasseraufbereitung zufließende Rohwassermenge nicht größer ist als 5% des Durchflusses Q95% an der Entnahmestelle und die Wasseraufbereitung nur mit mechanischen Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) erfolgt,
 
-  - 3. wenn die der Wasseraufbereitung zufließende Rohwassermenge größer ist als 5% des Durchflusses Q95% an der Entnahmestelle, lediglich mechanische Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) eingesetzt werden und zum Zeitpunkt der Entnahme an der Entnahmestelle ein Durchfluß herrscht, der größer ist als der größte Jahresmittelwasserdurchfluß (HJMQ gemäß ÖNORM B 2400 Februar 1986).
+  - 3. wenn die der Wasseraufbereitung zufließende Rohwassermenge größer ist als 5% des Durchflusses Q95% an der Entnahmestelle, lediglich mechanische Verfahren (Siebung, Sedimentation, Filtration ohne Chemikalieneinsatz) eingesetzt werden und zum Zeitpunkt der Entnahme an der Entnahmestelle ein Durchfluß herrscht, der größer ist als der größte Jahresmittelwasserdurchfluß (HJMQ siehe technische Norm betreffend „Hydrologie – Hydrographische Fachausdrücke und Zeichen“ gemäß Anlage A Abschnitt IV der MVW).
 
-Als Rohwasserentnahmemenge gemäß Z 2 oder 3 ist jene Wassermenge maßgebend, die der wasserrechtlichen Bewilligung der Wasseraufbereitungsanlage zugrundeliegt.
+Als Rohwasserentnahmemenge gemäß Z 2 oder 3 ist jene Wassermenge maßgebend, die der wasserrechtlichen Bewilligung der Wasseraufbereitungsanlage zugrundeliegt. Als Q95% gilt jener Durchfluss, der an einer bestimmten Stelle oder in einem bestimmten Abschnitt eines Fließgewässers in einer mittleren Jahresdauerlinie an 347 Tagen erreicht oder überschritten wird.
 
 - d) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß durch die Abwassereinleitung gemäß § 1 Abs. 1 keine Ablagerungen entstehen, die den Betrieb der Kanalisations- oder Abwasserbehandlungsanlage stören.
 
@@ -156,7 +156,9 @@ Als Rohwasserentnahmemenge gemäß Z 2 oder 3 ist jene Wassermenge maßgebend, d
 
 - h) Die Emissionsbegrenzung ist einzuhalten, wenn der wasserrechtlichen Bewilligung der Abwasserreinigungsanlage eine Stundenzulauffracht des ungereinigten Abwassers von mehr als 1,5 kg Ges. geb. Stickstoff zugrundeliegt. Anstelle des Konzentrationswertes kann ein Mindestwirkungsgrad der Abwasserreinigungsanlage von größer als 75% vorgeschrieben werden. Der Mindestwirkungsgrad bezieht sich auf die der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an Ges. geb. Stickstoff.
 
-- i) Ein Emissionswert von 1 mg/l gilt für Abwasser aus
+- i) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+
+- j) Ein Emissionswert von 1 mg/l gilt für Abwasser aus
 
   - – der Abschlämmung von Flockungs- oder kombinierten Flockungs- und Fällungsanlagen
 

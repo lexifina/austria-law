@@ -10,7 +10,7 @@
 
 | 1. | Temperatur | 30 °C | 35 °C |
 
-| 2. | Fischtoxizität GF a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. | Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
 | 3. | Abfiltrierbare Stoffe b) | 70 mg/l | 70 mg/l |
 
@@ -46,7 +46,7 @@
 
 | 18. | Chem. Sauerstoffbedarf, CSB ber. als O2 d) | 80 mg/l e) | – |
 
-| 20. | Summe der Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 20. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 21. | Phenolindex ber. als Phenol f) | 0,5 mg/l | 10 mg/l |
 
@@ -54,7 +54,7 @@
 
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (ÖNORM B 2503, September 1992).
+- c) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 

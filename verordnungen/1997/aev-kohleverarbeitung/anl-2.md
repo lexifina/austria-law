@@ -10,7 +10,7 @@
 
 | Temperatur | 30 ºC | 35 ºC a) |
 
-| Fischtoxizität GF b) | 4 | keine Beeinträchtigungen der biolog. Abbauvorgänge |
+| Fischeitoxizität GF,Ei b) | 4 | keine Beeinträchtigungen der biolog. Abbauvorgänge |
 
 | Abfiltrierbare Stoffe | 50 mg/l | 200 mg/l c) |
 
@@ -70,7 +70,7 @@
 
 - h) Summe von Ammonium-Stickstoff, Nitrat-Stickstoff und Nitrit-Stickstoff
 
-- i) Bei Gefahr der Geruchsbelästigung oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage ist die Emissionsbegrenzung entsprechend ÖNORM B 2503:2012 08 01 festzulegen.
+- i) Bei Gefahr der Geruchsbelästigung oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage ist die Emissionsbegrenzung entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 
 - j) Es ist bei der Bewilligung der Indirekteinleitung die Eignung der Kanalanlage zu prüfen.
 

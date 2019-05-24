@@ -52,6 +52,12 @@ Die einer Abwasserreinigungsanlage der Größenklasse III oder IV zufließende F
 
 zu vermindern.
 
+Der Mindestwirkungsgrad dieser Abwasserparameter bezieht sich auf die gesamte der Abwasserreinigungsanlage im Probenahmezeitraum zufließende sowie auf die gesamte im Probenahmezeitraum aus der Abwasserreinigungsanlage abfließende Fracht an Abwasserinhaltsstoffen. Interne Rückläufe (zB aus der Schlammbehandlung) dürfen bei der Bestimmung der Zulaufschmutzfracht des ungereinigten Abwassers nicht miterfasst werden.
+
+Die Abwasserprobe für die Bestimmung der Zulauffracht ist grundsätzlich nach der Rechen- oder Siebanlage zu entnehmen. Kann in einer Abwasserreinigungsanlage die Bestimmung der Zulauffracht nach der Rechen- oder Siebanlage nicht erfolgen, weil auf Grund der baulichen Anordnung interne Rückläufe miterfasst werden, so ist die Bestimmung der Zulauffracht an einer anderen geeigneten Stelle zulässig.
+
+Die Abwasserprobe für die Bestimmung der Ablauffracht ist vom Ablauf der letzten Reinigungsstufe der Abwasserreinigungsanlage vor der Einleitung in das Fließgewässer zu entnehmen.
+
 - 2.2 Maximale Ablaufkonzentrationen in mg/l in Abhängigkeit von den Größenklassen gemäß Z 1.2
 
 | I | II | III | IV |

@@ -62,13 +62,11 @@
 
 | A.3 Organische Parameter |
 
-| 11. | Summe der Kohlen- | 5,0 mg/l | 30 mg/l |
-
-| wasserstoffe |
+| 11. | Kohlenwasserstoff-Index | 5,0 mg/l | 30 mg/l |
 
 - a) Bei biologischer Reinigung des Abwassers gilt die Anforderung nur bei einer Abwassertemperatur größer 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf gleichmäßig über den Probenahmezeitraum verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
 
-- b) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für ementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- b) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für ementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - c) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

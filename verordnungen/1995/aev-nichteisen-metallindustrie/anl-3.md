@@ -8,9 +8,9 @@
 
 | 1. | Temperatur | 30ºC | 35 ºC |
 
-| 2. | Fischtoxizität | 4 | keine Beeinträchtigung |
+| 2. | Fischeitoxizität | 4 | keine Beeinträchtigung |
 
-| GF a) | der biologischen |
+| GF,Ei a) | der biologischen |
 
 | Abbauvorgänge |
 
@@ -108,9 +108,7 @@
 
 | h) |
 
-| 36. | Summe d. Kohlen- | 10mg/l | 10 mg/l |
-
-| wasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 10mg/l | 10 mg/l |
 
 - a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen;
 
@@ -120,7 +118,7 @@
 
 - d) Ist die der wasserrechtlichen Bewilligung einer Anlage gemäß § 1 Abs. 7 Z 1 bis 5 zugrundeliegende Jahresproduktionskapazität an Wolframmetall einschließlich Nebenprodukten größer als 10 Tonnen, so ist zusätzlich zum Emissionswert für die Konzentration der Emissionswert für die spezifische Fracht einzuhalten. Der Emissionswert für die spezifische Fracht bezieht sich auf die Tonne installierte Produktionskapazität für Wolframmetall einschließlich Nebenprodukte. Der Emissionswert für die spezifische Fracht gilt nicht, wenn in einer Anlage gemäß § 1 Abs. 7 für Wolfram lediglich eine Tätigkeit der Z 1 bis 4 ausgeübt wird.
 
-- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festzulegen.
+- e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 
