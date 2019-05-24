@@ -124,13 +124,11 @@
 
 | ber. als Cl |
 
-| 22. | Summe der | 5,0 mg/l | 15 mg/l |
-
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 5,0 mg/l | 15 mg/l |
 
 - a) Eine Einleitung gemäß § 1 Abs. 4 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (siehe AAEV Anhang A).
 
-- b) Die Festlegung für den Paramater Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischtoxizität.
+- b) Die Festlegung für den Paramater Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischeitoxizität.
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 

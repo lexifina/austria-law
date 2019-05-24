@@ -46,7 +46,7 @@
 
 | ber. als Cl |
 
-| 22. | Summe der Kohlenwasserstoffe | 0,5 mg/l |
+| 22. | Kohlenwasserstoff-Index | 0,5 mg/l |
 
 - a) Im Einzelfall ist eine Emissionsbegrenzung bis 35 °C zulässig, wenn
 
@@ -66,7 +66,7 @@ Als Q95% gilt jener Durchfluss, der an einer bestimmten Stelle oder in einem bes
 
 Als Q95% gilt jener Durchfluss, der an einer bestimmten Stelle oder in einem bestimmten Abschnitt eines Fließgewässers in einer mittleren Jahresdauerlinie an 347 Tagen erreicht oder überschritten wird.
 
-- c) Die Festlegung für den Parameter Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischtoxizität.
+- c) Die Festlegung für den Parameter Bakterientoxizität erübrigt eine Festlegung für die Parameter Algen-, Daphnien- und Fischeitoxizität.
 
 - d) Der Gehalt des Abwassers an Abfiltrierbaren Stoffen darf nicht größer sein als jener des Zulaufwassers vor der Einspeisung in das Durchlaufkühlsystem.
 

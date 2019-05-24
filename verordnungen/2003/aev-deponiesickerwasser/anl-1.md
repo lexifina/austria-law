@@ -14,7 +14,7 @@
 
 | 1.3 | Daphnientoxizität GD | 4 | a) |
 
-| 1.4 | Fischtoxizität GF | 2 | a) |
+| 1.4 | Fischeitoxizität GF,Ei | 2 | a) |
 
 | b) |
 
@@ -116,9 +116,7 @@
 
 | ber. als Cl |
 
-| 22. | Summe der | 5,0 mg/l | 15 mg/l |
-
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 5,0 mg/l | 15 mg/l |
 
 | 23. | Summe der flüchtigen | 0,1 mg/l | 0,5 mg/l |
 
@@ -132,13 +130,13 @@
 
 - a) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (siehe AAEV Anhang A).
 
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Sickerwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Sickerwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
 - d) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es nicht zu Ablagerungen auf Grund der Einleitung gemäß § 1 Abs. 2 kommt, die den Betrieb der öffentlichen Kanalisations- oder Abwasserreinigungsanlage stören.
 
-- e) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung zu verschärfen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4-N eine Emissionsbegrenzung von 50 mg/l und für NH3-N eine Emissionsbegrenzung von 5,0 mg/l.
+- e) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4-N eine Emissionsbegrenzung von 50 mg/l und für NH3-N eine Emissionsbegrenzung von 5,0 mg/l.
 
 - f) Die Emissionsbegrenzung ist durch den Parameter Toxizität festgelegt.
 
@@ -146,6 +144,6 @@
 
 - h) Für die Überwachung der Sickerwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 
-- i) Die Einleitung von Sickerwasser gemäß § 1 Abs. 2 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Sickerwassers ein biologischer Abbaugrad von zumindest 75% (65% bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 oder 3) im Abbautest nachgewiesen wird. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Sickerwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 120 mg/l und einen CSB-Gehalt von nicht größer als 300 mg/l aufweist.
+- i) Die Einleitung von Sickerwasser gemäß § 1 Abs. 2 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Sickerwassers ein biologischer Abbaugrad von zumindest 75% (65% bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 oder 3) im Abbautest nachgewiesen wird. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Sickerwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 120 mg/l und einen CSB-Gehalt von nicht größer als 300 mg/l aufweist. Die Bestimmung der aeroben biologischen Abbaubarkeit hat mit der Methode betreffend „Abbaubarkeit – Zahn-Wellens-Verfahren“ gemäß Anlage A Abschnitt II der MVW zu erfolgen.
 
 - j) Die Vorschreibung der Emissionsbegrenzung ist bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 und 3 nicht erforderlich.

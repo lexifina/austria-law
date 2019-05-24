@@ -14,9 +14,9 @@
 
 | GL |
 
-| 2.2 | Fischtoxizität | 4 | a) |
+| 2.2 | Fischeitoxizität | 4 | a) |
 
-| GF b) |
+| GF,Ei b) |
 
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -158,9 +158,9 @@
 
 | lipophile Stoffe | p) |
 
-| 34. | Summe der | 5,0 mg/l | 15 mg/l |
+| 34. | 5,0 mg/l | 15 mg/l |
 
-| Kohlenwasserstoffe |
+| Kohlenwasserstoff-Index |
 
 | 35. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 
@@ -170,7 +170,7 @@
 
 - a) Eine Abwassereinleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
 
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
@@ -192,11 +192,11 @@ zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben. Die p
 
 - i) Bei Abwasser aus dem Galvanisieren (§ 1 Abs. 2 Z 1) gilt eine Emissionsbegrenzung von 50 mg/l.
 
-- j) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung zu verschärfen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
+- j) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
 
 - k) Bei Abwasser aus dem Beizen (§ 1 Abs. 2 Z 2) ist eine Emissionsbegrenzung von 3,0 mg/l einzuhalten, wenn beim Beizvorgang stickstoffhaltige Mischsäuren eingesetzt werden und nachfolgend eine Chromatreduktion erfolgt.
 
-- l) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- l) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - m) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC, BSB5 und Summe der anionischen und nichtionischen Tenside.
 
@@ -224,4 +224,4 @@ zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben. Die p
 
     - p) Bei Abwasser aus dem Mechanischen Bearbeiten (§ 1 Abs. 2 Z 13) gilt eine Emissionsbegrenzung von 250 mg/l.
 
-    - q) Die Emissionsbegrenzung für POX ist nur bei Einsatz von leichtflüchtigen halogenierten Kohlenwasserstoffen (LHKW) vorzuschreiben; sie ist im Abwasserteilstrom aus der Anwendung dieser Stoffe einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Wasserrechtsbehörde bei der wasserrechtlichen Bewilligung der Abwassereinleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden.
+    - q) Die Emissionsbegrenzung für POX ist nur bei Einsatz von leichtflüchtigen halogenierten Kohlenwasserstoffen (LHKW) vorzuschreiben; sie ist im Abwasserteilstrom aus der Anwendung dieser Stoffe einzuhalten. Anstelle des Parameters POX kann die Summe von Dichlormethan, 1-1-1-Trichlorethan, 1-2-Dichlorethan, Trichlorethen, Tetrachlorethen und eines sonst eingesetzten LHKW`s (ber. als Cl) bestimmt werden, sofern der Wasserrechtsbehörde bei der wasserrechtlichen Bewilligung der Abwassereinleitung bekannt gegeben wird, welche dieser LHKW eingesetzt werden. Die Bestimmung der LHKW Einzelsubstanzen erfolgt gemäß den Methodenvorschriften der Anlage A Abschnitt II der MVW.

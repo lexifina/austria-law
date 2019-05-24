@@ -16,9 +16,7 @@
 
 | GL |
 
-| 2.2 | Fischtoxizität | 2 | a) |
-
-| GF b) |
+| 2.2 | Fischeitoxizität GF,Ei b) | 2 | a) |
 
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -116,7 +114,7 @@
 
 - a) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
 
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
@@ -140,7 +138,7 @@ Für die Zuordnung einer Anlage gemäß § 1 Abs. 4 Z 1 zu einer der obigen Grö
 
   - 2. Für Abwasser aus der Behandlung von Bädern und deren Überläufen (§ 1 Abs. 4 Z 2) gilt eine Emissionsbegrenzung von 0,5 mg/l.
 
-- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (ÖNORM B 2503, Februar 1999). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
+- f) Bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Anforderung zu verschärfen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW). Bei Einsatz von ungeschützten zementgebundenen Werkstoffen in der öffentlichen Kanalisations- oder Abwasserreinigungsanlage gilt für NH4 – N eine Emissionsbegrenzung von 50 mg/l und für NH3 – N eine Emissionsbegrenzung von 5,0 mg/l.
 
 - g) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.
 
