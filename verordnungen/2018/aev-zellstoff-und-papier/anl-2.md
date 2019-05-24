@@ -56,7 +56,7 @@ e Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickst
 
 f Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern der Nachweis erbracht wird, dass der Abwasserinhaltsstoff in der empfangenden Abwasserreinigungsanlage soweit abgebaut wird, dass bei Indirekteinleitung der gleiche Behandlungserfolg bezogen auf die emittierte Stofffracht wie bei Direkteinleitung (Anlage A) gegeben ist. Der Nachweis gilt jedenfalls als erbracht, wenn in der empfangenden Abwasserreinigungsanlage eine zusätzliche Stickstoffdosierung zum Aufbau neuer Zellsubstanz erfolgt, und wenn in ihrem Ablauf nach Maßgabe des § 4 Abs. 2 Z 1 sowohl die Emissionsbegrenzung der Anlage A Tabelle 1 für TNb als auch eine NH4-N-Konzentration von 5 mg/l nicht überschritten werden.
 
-g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (ÖNORM B 2503 vom 01.08.2012).
+g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 h Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 

@@ -14,7 +14,7 @@
 
 - e. Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Arbeits- und Hilfsstoffe; Berücksichtigung der Bioverfügbarkeit und des Nährstoffbedarfs in der Abwasserreinigung bei Einsatz von stickstoff- und/oder phosphorhältigen Arbeits- und Hilfsstoffen;
 
-- f. Verzicht auf den Einsatz von Polyaminocarbonsäuren und deren Salzen (insbesondere EDTA und DTPA), soweit dies auf Grund des eingesetzten Bleichverfahrens möglich ist, anderenfalls monatliche Überwachung der Abwasseremissionen und Reduktion des Einsatzes durch Optimierung der Betriebsparameter in der Bleiche und Einsatz von Rückgewinnungs- und Rückhaltemaßnahmen soweit möglich; bevorzugter Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht kleiner als 70% nach einer Testdauer von 28 Tagen aufweisen (ÖNORM EN ISO 7827 Februar 1996);
+- f. Verzicht auf den Einsatz von Polyaminocarbonsäuren und deren Salzen (insbesondere EDTA und DTPA), soweit dies auf Grund des eingesetzten Bleichverfahrens möglich ist, anderenfalls monatliche Überwachung der Abwasseremissionen und Reduktion des Einsatzes durch Optimierung der Betriebsparameter in der Bleiche und Einsatz von Rückgewinnungs- und Rückhaltemaßnahmen soweit möglich; bevorzugter Einsatz von organischen Komplexbildnern, die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von nicht kleiner als 70% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der MVW);
 
 - g. bevorzugter Einsatz von oxidierenden Reagenzien wie z. B. der katalytischen Desinfektion mit Wasserstoffperoxid zur Vermeidung und Entfernung von Biofilmen;
 

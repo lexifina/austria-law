@@ -56,7 +56,7 @@ e Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, sofern der Nachw
 
 f Für die Herstellung von geleimten Papieren gilt eine Emissionsbegrenzung von 20 mg/l. Fußnote e bleibt unberührt.
 
-g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (ÖNORM B 2503 vom 01.08.2012).
+g Im Einzelfall ist, abhängig von Baustoffen und Mischungsverhältnissen im Kanal, eine höhere Emissionsbegrenzung möglich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 h Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 
