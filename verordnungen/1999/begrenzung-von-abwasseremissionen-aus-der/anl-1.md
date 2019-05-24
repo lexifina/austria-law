@@ -26,7 +26,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | c) |
 
-| 2.4 | Fischtoxizität GF | 2 | c) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | c) |
 
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -100,19 +100,9 @@
 
 | ber. als P |
 
-| 19. | Sulfat | – | 200 mg/l, im Einzelfall |
+| 19. | Sulfat | – | 200 mg/l, h) |
 
-| ber. als SO4 | nach Baustoffen und |
-
-| Mischungsverhältnissen |
-
-| in der öffentlichen |
-
-| Kanalisation höhere Werte |
-
-| zulässig (ÖNORM B 2503, |
-
-| September1992) |
+| ber. als SO4 |
 
 | 20. | Sulfid leicht | 0,5 mg/l | 1,0 mg/l |
 
@@ -146,9 +136,9 @@
 
 | ber. als Cl |
 
-| 25. | Summe der | 5,0 mg/l | 20 mg/l |
+| 25. | 5,0 mg/l | 20 mg/l |
 
-| Kohlenwasserstoffe | k) |
+| Kohlenwasserstoff-Index | k) |
 
 | 26. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 
@@ -184,7 +174,7 @@
 
 - a) Bei Gefahr der Ausbildung von Dämpfen oder Vereisungen oder bei Gefahr der gesundheitlichen Belastung durch Dämpfe für das Betriebspersonal einer öffentlichen Kanalisationsanlage ist die Anforderung zu verschärfen.
 
-- b) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 1 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 1 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - c) Eine Abwassereinleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -192,15 +182,17 @@
 
 - e) Bei Abwasser aus der Herstellung eines Stoffes gemäß § 1 Abs. 2, bei welcher Quecksilber oder eine Quecksilberverbindung als Katalysator eingesetzt wird, ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,02 g/t einzuhalten; diese Emissionsbegrenzung bezieht sich auf die Tonne installierte Produktionskapazität für den jeweiligen Stoff. Erfolgt bei einem Betrieb oder einer Anlage gemäß § 1 Abs. 2 die Herstellung dieses Stoffes neben anderen Tätigkeiten des § 1 Abs. 2, so sind die Anforderungen für Quecksilber am Abwasserteilstrom aus der Herstellung dieses Stoffes einzuhalten.
 
-- f) Die Emissionsbegrenzung ist bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503, September 1992).
+- f) Die Emissionsbegrenzung ist bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - g) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-- h) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 125 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 80% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+- h) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
-- i) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 375 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 80% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+- i) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 125 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 80% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 
-- j) Für Abwasser aus der Herstellung nachstehend genannter Stoffe oder Stoffgruppen gelten folgende Emissionsbegrenzungen:
+- j) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 375 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 80% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+
+- k) Für Abwasser aus der Herstellung nachstehend genannter Stoffe oder Stoffgruppen gelten folgende Emissionsbegrenzungen:
 
 | 1. | Ethylbenzol, Cumol | 1,0 mg/l |
 
@@ -252,7 +244,7 @@
 
 | Erfolgt bei einem Betrieb oder einer Anlage gemäß § 1 Abs. 2 die Herstellung von in Z 1 bis 11 genannten Stoffen oder Stoffgruppen neben anderen Tätigkeiten des § 1 Abs. 2, so sind die Anforderungen für AOX am Abwasserteilstrom aus der jeweiligen Herstellung einzuhalten. |
 
-- k) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn
+- l) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn
 
 - – bei der wasserrechtlichen Bewilligung der öffentlichen Abwasserreinigungsanlage auf die Einleitung gemäß § 1 Abs. 1 gesondert Bedacht genommen wurde und
 
@@ -260,6 +252,6 @@
 
 - – im Ablauf der öffentlichen Abwasserreinigungsanlage eine Emissionsbegrenzung von 2 mg/l eingehalten werden kann.
 
-- l) Vorschreibung nur erforderlich, wenn das Abwasser leichtflüchtige Halogenkohlenwasserstoffe enthält, die aus der Herstellung oder Verwendung derartiger Stoffe in Tätigkeiten des § 1 Abs. 2 stammen. Zusätzlich ist am Abwasserteilstrom aus einer derartigen Herstellung oder Verwendung leichtflüchtiger Halogenkohlenwasserstoffe vor Vermischung mit sonstigem (Ab)wasser eine Emissionsbegrenzung von 1,0 mg/l einzuhalten.
+- m) Vorschreibung nur erforderlich, wenn das Abwasser leichtflüchtige Halogenkohlenwasserstoffe enthält, die aus der Herstellung oder Verwendung derartiger Stoffe in Tätigkeiten des § 1 Abs. 2 stammen. Zusätzlich ist am Abwasserteilstrom aus einer derartigen Herstellung oder Verwendung leichtflüchtiger Halogenkohlenwasserstoffe vor Vermischung mit sonstigem (Ab)wasser eine Emissionsbegrenzung von 1,0 mg/l einzuhalten.
 
-- m) Fußnote k) kann sinngemäß für den Parameter BTXE angewendet werden; für den Ablauf der öffentlichen Abwasserreinigungsanlage gilt in diesem Fall eine Emissionsbegrenzung von 0,1 mg/l.
+- n) Fußnote l kann sinngemäß für den Parameter BTXE angewendet werden; für den Ablauf der öffentlichen Abwasserreinigungsanlage gilt in diesem Fall eine Emissionsbegrenzung von 0,1 mg/l.

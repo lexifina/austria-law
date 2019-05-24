@@ -12,7 +12,7 @@
 
 | 1. | Temperatur | 30 °C | 35 °C |
 
-| 2. | Fischtoxizität GF a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. | Fischeitoxizität GF,Ei a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
 | 3. | Abfiltrierbare Stoffe | 50 kg/t | 50 kg/t |
 
@@ -80,7 +80,7 @@
 
 - h) Der Emissionswert gilt für Abwasser aus der Herstellung von Phosphorsäure; er bezieht sich auf die Tonne installierte Produktionskapazität (bezogen auf die Tonne P im Fertigprodukt) einer Anlage gemäß § 1 Abs. 5 Z 1 bis 3.
 
-- i) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich unter Berücksichtigung der Mischungsverhältnisse in der öffentlichen Kanalisation entsprechend ÖNORM B 2503, Sept. 1992, festzulegen.
+- i) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich unter Berücksichtigung der Mischungsverhältnisse in der öffentlichen Kanalisation entsprechend der technischen Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 
 - j) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 

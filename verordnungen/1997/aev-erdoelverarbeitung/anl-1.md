@@ -108,13 +108,13 @@
 
 - d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- e) Bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung entsprechend ÖNORM B 2503: 2017-11-01festzulegen.
+- e) Bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage ist die Emissionsbegrenzung entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 
 - f) Die Emissionsbegrenzung für die produktionsspezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; er bezieht sich auf die Tonne installierte Verarbeitungskapazität für Erdöl oder dessen Fraktionen. Die Emissionsbegrenzung für die produktionsspezifische Fracht ist nicht vorzuschreiben, wenn ausschließlich eine Einleitung von Niederschlagswasser erfolgt, welches von einer (Teil)Fläche stammt, auf der eine Tätigkeit gemäß § 1 Abs. 2 ausgeübt wird.
 
 - g) Summe von org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-- h) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (ÖNORM B 2503: 2017-11-01)
+- h) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW
 
 - i) Im Einzelfall ist eine höhere Emissionsbegrenzung zulässig, wenn sichergestellt ist, dass es zu keiner Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage kommt, die auf den Sulfitgehalt des Abwassers gemäß § 1 Abs. 1 zurückzuführen ist.
 

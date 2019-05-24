@@ -24,7 +24,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | b) |
 
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -170,9 +170,7 @@
 
 | lipophile Stoffe |
 
-| 36. | Summe der | 10 mg/l | 20 mg/l |
-
-| Kohlenwasserstoffe |
+| 36. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 37. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 
@@ -202,7 +200,7 @@
 
 | und Ethylbenzol (BTXE) |
 
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischeitoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -212,10 +210,10 @@
 
 - e) Bei biologischer Abwasserreinigung ist die Emissionsbegrenzung nur bei einer Abwassertemperatur größer 12°C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12°C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert nicht größer ist als 12°C.
 
-- f) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503, September 1992).
+- f) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
-- g) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, September 1992).
+- g) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
-- h) Die Einleitung von Abwasser gemäß § 1 Abs. 4 ist nur zulässig, wenn eine aerobe biologische Abbaubarkeit von größer als 60% im Abbautest nachgewiesen wird. Die Anforderung gilt nicht, wenn das Abwasser gemäß § 1 Abs. 4 vor der Einleitung derart vorgereinigt wird, daß sein TOC-Gehalt nicht größer ist als 300 mg/l.
+- h) Die Einleitung von Abwasser gemäß § 1 Abs. 4 ist nur zulässig, wenn eine aerobe biologische Abbaubarkeit von größer als 60% im Abbautest nachgewiesen wird. Die Bestimmung der aeroben biologischen Abbaubarkeit hat mit der Methode betreffend „Abbaubarkeit – Zahn-Wellens-Verfahren“ gemäß Anlage A Abschnitt II der MVW zu erfolgen. Abweichend von der Standardtestdauer von 28 Tagen ist der Abbautest über sieben Tage durchzuführen. Die Anforderung gilt nicht, wenn das Abwasser gemäß § 1 Abs. 4 vor der Einleitung derart vorgereinigt wird, daß sein TOC-Gehalt nicht größer ist als 300 mg/l.
 
 - i) Fußnote h) ist sinngemäß und mit der Maßgabe anzuwenden, daß der CSB-Gehalt des Abwassers nach der Vorreinigung nicht größer ist als 900 mg/l.

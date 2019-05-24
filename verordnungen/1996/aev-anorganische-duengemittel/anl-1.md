@@ -12,7 +12,7 @@
 
 | 1. | Temperatur | 30 °C | 35 °C |
 
-| 2. | Fischtoxizität GF | 4 | keine Beeinträchtigungen der |
+| 2. | Fischeitoxizität GF,Ei | 4 | keine Beeinträchtigungen der |
 
 | a) | biologischen Abbauvorgänge |
 

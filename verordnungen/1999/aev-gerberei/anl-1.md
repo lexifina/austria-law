@@ -10,7 +10,7 @@
 
 | Temperatur | 30 ºC a) | 30 ºC |
 
-| Fischtoxizität GF b) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| Fischeitoxizität GF,Ei b) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
 | Absetzbare Stoffe c) | 0,3 ml/l | 10 ml/l d) |
 
@@ -54,7 +54,7 @@
 
 - a) Im Einzelfall ist bei der Verarbeitung von Rinderhäuten eine Emissionsbegrenzung bis 35°C zulässig, wenn die spezifische Wärmemenge im Abwasser nicht größer ist als 31.700 MJ/t Rohhaut.
 
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung gemäß § 1 Abs. 1, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung gemäß § 1 Abs. 1, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - c) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
 
@@ -70,13 +70,13 @@
 
 - i) Die Emissionsbegrenzung gilt bei einer Abwassertemperatur von größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf gleichmäßig über einen Tag verteilten Temperaturmessungen mehr als ein Messwert nicht größer ist als 12 °C.
 
-- j) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (ÖNORM B 2503, August 2012).
+- j) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - k) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
 - l) Liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der biologischen Stufe der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an TNb eines Tages.
 
-- m) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, August 2012).
+- m) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - n) Bei einer TOC-Zulaufkonzentration der Tagesmischproben von größer als 700 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 90% zulässig. Die Mindestabbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 
@@ -92,7 +92,7 @@
 
 | A 1 Allgemeine Parameter |
 
-| Oberflächenspannung | /Dokumente/Bundesnormen/NOR40166328/hauptdokument.img1is.png 60 mN/m r) |
+| Oberflächenspannung | /Dokumente/Bundesnormen/NOR40214805/hauptdokument.img1is.png 60 mN/m r) |
 
 | A 2 Organische Parameter |
 
