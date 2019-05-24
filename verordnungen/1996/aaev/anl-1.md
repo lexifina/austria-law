@@ -16,7 +16,7 @@
 
 | 2.3 | Daphnientoxizität GD | a) | – |
 
-| 2.4 | Fischtoxizität GF | 2 b) | – |
+| 2.4 | Fischeitoxizität GF,Ei | 2 b) | – |
 
 | 2.5 | Beeinträchtigung der biologischen Abbauvorgänge | – | c) |
 
@@ -76,7 +76,7 @@
 
 | 29. | Gesamt-Phosphor ber. als P | 2 mg/l e) | – |
 
-| 30. | Sulfat ber. als SO4 | a) | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (ÖNORM B 2503, Sept. 1992) |
+| 30. | Sulfat ber. als SO4 | a) | 200 mg/l, aa) |
 
 | 31. | Sulfid ber. als S | 0,1 mg/l | 1,0 mg/l |
 
@@ -94,7 +94,7 @@
 
 | 37. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l |
 
-| 38. | Summe d. Kohlenwasserstoffe | 10 mg/l | 20 mg/l |
+| 38. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 39. | Ausblasbare org. geb. Halogene (POX), ber. als Cl | 0,1 mg/l | 0,1 mg/l |
 
@@ -106,16 +106,18 @@
 
 - a) Im Bedarfsfall festlegen.
 
+- aa) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen im Kanal höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+
 - b) Im Rahmen der Fremdüberwachung gemäß § 7 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 7 Abs. 2 einzusetzen.
 
 - c) Eine Abwassereinleitung in eine öffentliche Kanalisation darf keine Beeinträchtigungen der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage hervorrufen. Eine Beeinträchtigung biologischer Abbauvorgänge ist gegeben, wenn
 
-  - 1. das Abwasser im Sauerstoffverbrauchshemmtest nach ÖNORM EN ISO 8192 Methode B eine Hemmung des Sauerstoffverbrauches von größer als 50% aufweist oder
+  - 1. das Abwasser im Sauerstoffverbrauchshemmtest nach der Methode betreffend „Toxizität – Hemmung des Sauerstoffverbrauchs“ gemäß Anlage A Abschnitt II der MVW eine Hemmung des Sauerstoffverbrauches von größer als 50% aufweist oder
 
-  - 2. das Abwasser im Nitrifikationshemmtest nach ÖNORM EN ISO 9509 eine Hemmung der Nitrifikationsvorgänge von größer als 50% aufweist.
+  - 2. das Abwasser im Nitrifikationshemmtest nach der Methode betreffend „Toxizität – Hemmung der Nitrifikation“ gemäß Anlage A Abschnitt II der MVW eine Hemmung der Nitrifikationsvorgänge von größer als 50% aufweist.
 
 Liegt bei einem Versuch gemäß Z 1 oder 2 das Versuchsergebnis unter dem jeweils genannten Kriterium, ohne daß der Verdacht der Beeinträchtigung der biologischen Abbauvorgänge in der Abwasserreinigungsanlage ausgeräumt werden kann, so ist mittels Bestätigungstest das Ergebnis des Versuches gemäß Z 1 oder 2 abzusichern. Die Einzelheiten dieses Bestätigungstestes sind von der Wasserrechtsbehörde unter Berücksichtigung der Gegebenheiten der Abwassereinleitung derart festzulegen, daß Aussagen über die langfristige Beeinträchtigung des Abbauvermögens und der Wachstumsverhältnisse der von der Einleitung betroffenen Biozönose der öffentlichen Abwasserreinigungsanlage gewonnen werden können.
 
-- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festlegen.
+- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
 
 - e) Im Einzugsgebiet von nationalen oder internationalen Seen ist die Anforderung auf wenigstens 1 mg/l zu verschärfen.

@@ -44,7 +44,7 @@ Für folgende gefährliche Abwasserinhaltsstoffe ist die Frist gemäß § 33b Ab
 
 | 36 | Adsorb. org. geb. Halogene |
 
-| 38 | Summe der Kohlenwasserstoffe |
+| 38 | Kohlenwasserstoff-Index |
 
 | 39 | Ausblasb. org. geb. Halogene |
 
