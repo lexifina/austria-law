@@ -20,9 +20,9 @@
 
 | GL |
 
-| 2.2 | Fischtoxizität | 2 | a) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | a) |
 
-| GF b) |
+| b) |
 
 | 3. | Abfiltrierbare | 50 mg/l | 250 mg/l |
 
@@ -122,9 +122,7 @@
 
 | ber. als Cl |
 
-| 25. | Summe der Kohlen- | 5,0 mg/l | 10 mg/l |
-
-| wasserstoffe |
+| 25. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 
 | 26. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 
@@ -160,7 +158,7 @@
 
 - f) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 2 Z 1 oder 2 mehr als 5,0 mg/l Selen, so ist er derart vorzureinigen, dass eine Emissionsbegrenzung von 0,5 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird. Erfolgt in einem Betrieb oder in einer Anlage gemäß § 1 Abs. 2 Z 1 oder 2 neben der Herstellung sonstiger Halbleiterbauelemente auch die Herstellung von Cadmiumselenid-Halbleiterbauelementen, so ist die Emissionsbegrenzung im Abwasserteilstrom aus der Cadmiumselenid-Halbleiterbauelementherstellung einzuhalten.
 
-- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - h) Bei einer nachgewiesenen Rate der Kreislaufführung des Spülwassers aus Prozessen gemäß § 1 Abs. 2 Z 1 oder 2 von größer als 50% (bezogen auf die Spülwassermenge eines Tages) ist eine Emissionsbegrenzung von 50 mg/l zulässig.
 
@@ -168,7 +166,7 @@
 
 - j) Derzeit kann keine Emissionsbegrenzung festgelegt werden.
 
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (ÖNORM B 2503 Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5
 

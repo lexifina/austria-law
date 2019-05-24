@@ -20,7 +20,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | c) |
 
-| 2.4 | Fischtoxizität GF | 2 | c) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | c) |
 
 | 3. | Abfiltrierbare Stoffe d) | 30 mg/l | 150 mg/l |
 
@@ -54,7 +54,7 @@
 
 | 17. | Phosphor-Gesamt ber. als P | 2,0 mg/l | – |
 
-| 18. | Sulfat ber. als SO4 | – | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (ÖNORM B 2503 Februar 1999) |
+| 18. | Sulfat ber. als SO4 | – | 200 mg/l, f) |
 
 | 19. | Sulfid ber. als S | 0,1 mg/l | 1,0 mg/l |
 
@@ -70,24 +70,26 @@
 
 | 24. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l |
 
-| 25. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 25. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 
 | 26. | Phenolindex ber. als Phenol | 0,10 mg/l | 10 mg/l |
 
 | 27. | Summe der flüchtigen aromatischen Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol BTXE | 0,1 mg/l | 0,1 mg/l |
 
-  - a) Bei Gefahr der Ausbildung von Dämpfen oder Vereisungen oder bei Gefahr der gesundheitlichen Belastung durch Dämpfe für das Betriebspersonal einer öffentlichen Kanalisationsanlage ist die Anforderung zu verschärfen.
+- a) Bei Gefahr der Ausbildung von Dämpfen oder Vereisungen oder bei Gefahr der gesundheitlichen Belastung durch Dämpfe für das Betriebspersonal einer öffentlichen Kanalisationsanlage ist die Anforderung zu verschärfen.
 
-  - b) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-  - c) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
+- c) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
-  - d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
+- d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-  - e) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- e) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
-  - f) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 125 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 80%, maximal aber 50 mg/l, zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+- f) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
-  - g) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 375 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 80%, maximal aber 150 mg/l, zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+- g) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 125 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 80%, maximal aber 50 mg/l, zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 
-- h) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
+- h) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 375 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 80%, maximal aber 150 mg/l, zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
+
+- i) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.

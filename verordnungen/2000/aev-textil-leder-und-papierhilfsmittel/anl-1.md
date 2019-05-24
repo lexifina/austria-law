@@ -28,7 +28,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | b) |
 
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -126,9 +126,7 @@
 
 | lipophile Stoffe |
 
-| 22. | Summe der Kohlen- | 10 mg/l | 20 mg/l |
-
-| wasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 23. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 
@@ -156,7 +154,7 @@
 
 | Ethylbenzol BTXE |
 
-- a) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 1. Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischeitoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -166,15 +164,15 @@
 
 - e) Bei biologischer Abwasserreinigung ist die Emissionsbegrenzung nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Messwert unter dem Wert von 12 ºC liegt.
 
-- f) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- f) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - g) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-- h) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- h) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - i) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 150 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 80% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf und im Ablauf der Abwasserreinigungsanlage. Bei einer Abwassereinleitung aus der Herstellung von Papierleimungsmitteln (§ 1 Abs. 3 Z 3) ist an Stelle der Emissionsbegrenzung für die Konzentration eine Emissionsbegrenzung von 0,3 kg/t einzuhalten; diese Emissionsbegrenzung für die produktionsspezifische Fracht bezieht sich auf die Tonne installierte Produktionskapazität für Papierleimungsmittel.
 
-- j) Die Einleitung von Abwasser gemäß § 1 Abs. 2 ist nur zulässig, wenn für die Abwasserinhaltsstoffe eine aerobe biologische Abbaubarkeit von größer als 80% im Abbautest nachgewiesen wird. Die Anforderung gilt nicht, wenn das Abwasser gemäß § 1 Abs. 2 vor der Einleitung derart vorgereinigt wird, dass der TOC-Gehalt nicht größer ist als 150 mg/l.
+- j) Die Einleitung von Abwasser gemäß § 1 Abs. 2 ist nur zulässig, wenn für die Abwasserinhaltsstoffe eine aerobe biologische Abbaubarkeit von größer als 80% im Abbautest nachgewiesen wird. Die Bestimmung der aeroben biologischen Abbaubarkeit hat mit der Methode betreffend „Abbaubarkeit – Zahn-Wellens-Verfahren“ gemäß Anlage A Abschnitt II der MVW zu erfolgen. Abweichend von der Standardtestdauer von 28 Tagen ist der Abbautest über sieben Tage durchzuführen. Die Anforderung gilt nicht, wenn das Abwasser gemäß § 1 Abs. 2 vor der Einleitung derart vorgereinigt wird, dass der TOC-Gehalt nicht größer ist als 150 mg/l.
 
 - k) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 450 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 80% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf und im Ablauf der Abwasserreinigungsanlage. Bei einer Abwassereinleitung aus der Herstellung von Papierleimungsmitteln (§ 1 Abs. 3 Z 3) ist an Stelle der Emissionsbegrenzung für die Konzentration eine Emissionsbegrenzung von 0,6 kg/t einzuhalten; diese Emissionsbegrenzung für die produktionsspezifische Fracht bezieht sich auf die Tonne installierte Produktionskapazität für Papierleimungsmittel.
 

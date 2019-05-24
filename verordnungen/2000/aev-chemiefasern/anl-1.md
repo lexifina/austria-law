@@ -14,9 +14,9 @@
 
 | 1. | Temperatur | 35 °C | 35 °C |
 
-| 2. | Fischtoxizität | 2 | b) |
+| 2. | Fischeitoxizität | 2 | b) |
 
-| GF a) |
+| GF,Ei |
 
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -108,9 +108,7 @@
 
 | lipophile Stoffe |
 
-| 20. | Summe der Kohlen- | 5,0 mg/l | 20 mg/l |
-
-| wasserstoffe |
+| 20. | Kohlenwasserstoff-Index | 5,0 mg/l | 20 mg/l |
 
 | 21. | Ausblasbare org. | 0,1 mg/l | 0,2 mg/l |
 
@@ -132,7 +130,7 @@
 
 | Ethylbenzol BTXE |
 
-- a) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -154,11 +152,11 @@ einzuhalten. Diese produktionsspezifischen Emissionsbegrenzungen beziehen sich a
 
 - h) Bei biologischer Abwasserreinigung ist die Emissionsbegrenzung nur bei einer Abwassertemperatur größer 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Messwert unter dem Wert von 12 °C liegt.
 
-- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - j) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - l) Die Festlegungen für den Parameter CSB erübrigen eine Festlegung für den Parameter TOC.
 
