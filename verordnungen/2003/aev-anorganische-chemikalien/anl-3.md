@@ -14,7 +14,7 @@
 
 | 2.1 | Bakterientoxizität GL | 4 | a) |
 
-| 2.2 | Fischtoxizität GF | 2 | a) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | a) |
 
 | b) |
 
@@ -122,17 +122,17 @@
 
 | g) |
 
-| 39. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 
 - a) Eine Einleitung gemäß § 1 Abs. 3 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
-- b) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
 - d) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
 
-- e) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- e) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - f) Die Festlegung für den Parameter Cyanid – Gesamt erübrigt eine Festlegung für den Parameter Cyanid leicht freisetzbar.
 

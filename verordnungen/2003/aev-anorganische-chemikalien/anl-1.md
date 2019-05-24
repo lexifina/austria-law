@@ -14,7 +14,7 @@
 
 | 2.1 | Bakterientoxizität GL | 4 | a) |
 
-| 2.2 | Fischtoxizität GF | b) | a) |
+| 2.2 | Fischeitoxizität GF,Ei | b) | a) |
 
 | 3. | Abfiltrierbare Stoffe | 50 mg/l | 250 mg/l |
 
@@ -160,15 +160,15 @@
 
 | ber. als Cl |
 
-| 39. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 39. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 
 - a) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
-- b) Der Parameter Fischtoxizität (GF) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Es gelten folgende Emissionsbegrenzungen:
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen. Es gelten folgende Emissionsbegrenzungen:
 
-  - 1. Enthält das Abwasser Chlorid oder Sulfat, so darf in Abhängigkeit vom Chlorid- oder Sulfatgehalt die Fischtoxizität GF nachstehende Werte nicht überschreiten:
+  - 1. Enthält das Abwasser Chlorid oder Sulfat, so darf in Abhängigkeit vom Chlorid- oder Sulfatgehalt die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
 
-| Chlorid- oderSulfatgehalt des Abwassers (in Gramm proLiter) | Fischtoxizität GF gemäß ÖNORM EN ISO 7346 T 1 oder 2 März 1998 |
+| Chlorid- oderSulfatgehalt des Abwassers (in Gramm proLiter) | Fischeitoxizität GF,Ei gemäß Methode in Anlage A Abschnitt II der MVW |
 
 | größer als | nicht größer als |
 
@@ -186,7 +186,7 @@
 
 | usw. | usw. |
 
-  - 2. in allen anderen Fällen GF 2.
+  - 2. in allen anderen Fällen GF,Ei 2.
 
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
@@ -198,6 +198,6 @@
 
 - g) Bei Abwasser aus der Herstellung anorganischer Vanadiumsalze gilt eine Emissionsbegrenzung von 1,0 mg/l.
 
-- h) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- h) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - i) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5.

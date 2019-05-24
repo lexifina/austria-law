@@ -14,7 +14,7 @@
 
 | 2.1 | Bakterientoxizität GL | 4 | b) |
 
-| 2.2 | Fischtoxizität GF | 2 | b) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | c) |
 
@@ -78,9 +78,7 @@
 
 | o) |
 
-| 12. | Summe der | 10 mg/l | 20 mg/l |
-
-| Kohlenwasserstoffe |
+| 12. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 13. | Phenolindex | 0,3 g/t | 60 g/t |
 
@@ -90,7 +88,7 @@
 
 - b) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen (siehe AAEV Anhang A).
 
-- c) Der Parameter Fischtoxizität ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- c) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
@@ -106,7 +104,7 @@
 
 - j) Bei biologischer Abwasserreinigung ist für den Parameter TNb die Temperaturregelung gemäß Fußnote g) sinngemäß anzuwenden.
 
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - l) Für harte Holzfaserplatten (Dichte nicht kleiner als 900 kg/m3), die im Nassverfahren hergestellt werden, gilt eine Emissionsbegrenzung von 700 g/t.
 

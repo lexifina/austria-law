@@ -28,7 +28,7 @@
 
 | GD | 4 | a) |
 
-| 2.4 | Fischtoxizität GF | 2 | a) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | a) |
 
 | b) |
 
@@ -136,7 +136,7 @@
 
 - a) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen (sh. AAEV Anhang A).
 
-- b) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- b) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - c) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe.
 
@@ -150,9 +150,7 @@
 
 - h) Die Emissionsbegrenzung gilt bei einer Abwassertemperatur größer als 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei diskontinuierlicher Temperaturmessung gilt die Abwassertemperatur von 12 °C als unterschritten, wenn bei fünf gleichmäßig über einen Tag verteilten Temperaturmessungen mehr als ein Messwert nicht größer ist als 12 °C. Bei kontinuierlicher Temperaturmessung gilt die Abwassertemperatur von 12 °C als unterschritten, wenn der arithmetische Mittelwert der Abwassertemperatur eines Tages nicht größer ist als 12 °C.
 
-- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM
-
-B 2503 „Kanalanlagen Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999).
+- i) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - j) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

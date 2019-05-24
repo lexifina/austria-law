@@ -10,7 +10,7 @@
 
 | 1. | Temperatur | 30 °C | 35 °C |
 
-| 2. | Fischtoxizität GF | b) | c) |
+| 2. | Fischeitoxizität GF,Ei | b) | c) |
 
 | a) |
 
@@ -168,11 +168,11 @@
 
 | p) |
 
-- a) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
-- b) In Abhängigkeit vom Chlorid- und Sulfatgehalt des Abwassers aus der Gaswäsche darf die Fischtoxizität GF nachstehende Werte nicht überschreiten:
+- b) In Abhängigkeit vom Chlorid- und Sulfatgehalt des Abwassers aus der Gaswäsche darf die Fischeitoxizität GF,Ei nachstehende Werte nicht überschreiten:
 
-| Chlorid- und Sulfatgehalt des Abwassers In Gramm pro Liter | Fischtoxizität GF gemäß ÖNORM EN ISO 7346, T 1 und 2, März 1998 |
+| Chlorid- und Sulfatgehalt des Abwassers In Gramm pro Liter | Fischeitoxizität GF,Ei gemäß Anlage A Abschnitt II der MVW |
 
 | größer als | nicht größer als |
 
@@ -208,7 +208,7 @@
 
 - j) Die Emissionsbegrenzung gilt für eine Verbrennungsanlage mit einer Brennstoffwärmeleistung von größer als 600 MW.
 
-- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“, Februar 1999).
+- k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - l) Die Festlegung für die Parameter TOC und CSB erübrigt eine Festlegung für den Parameter BSB5. Die Bestimmung des Parameters CSB kann durch den hohen Salzgehalt des Abwassers gestört werden. In einem solchen Fall ist ausschließlich der Parameter TOC für die Überwachung des Gehaltes an organischen Kohlenstoffverbindungen im Abwasser einzusetzen (§ 4 Abs. 1 AAEV).
 
