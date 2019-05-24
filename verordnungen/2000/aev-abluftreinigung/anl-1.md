@@ -12,7 +12,7 @@
 
 | Bakterientoxizität GL | 4 | a) |
 
-| Fischtoxizität GF | 2 | a) |
+| Fischeitoxizität GF,Ei | 2 | a) |
 
 | b) |
 
@@ -132,9 +132,7 @@
 
 | ber. als Cl |
 
-| Summe der Kohlen- | 5,0 mg/l | 10 mg/l |
-
-| wasserstoffe |
+| Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 
 | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 
@@ -168,4 +166,4 @@
 
 - f) Bei wässrigem Kondensat aus einer Brennwertfeuerungsanlage, die ausschließlich mit chemisch nicht behandelter Biomasse befeuert wird, ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass dadurch keine Beeinträchtigungen der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage hervorgerufen werden.
 
-- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (ÖNORM B 2503: 2012 08 01).
+- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
