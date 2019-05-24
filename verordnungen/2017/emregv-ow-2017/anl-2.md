@@ -2,7 +2,7 @@
 
 ## Verzeichnis der (Ab)Wasserinhaltsstoffe (Parameter)
 
-## Gesamtverzeichnis der (Ab)Wasserinhaltsstoffe (Parameter) gemäß § 2 Abs. 4 und § 4 Abs. 1
+## Gesamtverzeichnis der (Ab)Wasserinhaltsstoffe (Parameter) gemäß und § 4 Abs. 1
 
 | Bezeichnung des (Ab)Wasserinhaltsstoffes (Parameters) | Bezugsgröße | Kennzeichnung als prioritärer Stoff (PS) gemäß Anhang E Abschnitt II WRG 1959 |
 
