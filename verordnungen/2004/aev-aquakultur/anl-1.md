@@ -32,7 +32,7 @@
 
 | ber. als C c), d), e) | 60g/(t*d) |
 
-- a) Der Parameter Toxizität ist nur im Falle der Bekämpfung von Seuchen oder Parasiten am Abwasserteilstrom aus der Tierbehandlung sowie aus der Reinigung und Desinfektion der hiezu verwendeten Behälter und Geräte einzusetzen. Anzuwenden ist der Test mit jenem Testorganismus, der auf die eingesetzten Stoffe am empfindlichsten reagiert. Der Einsatz des Parameters GA, GL oder GD erübrigt den Einsatz des Parameters Fischtoxizität GF.
+- a) Der Parameter Toxizität ist nur im Falle der Bekämpfung von Seuchen oder Parasiten am Abwasserteilstrom aus der Tierbehandlung sowie aus der Reinigung und Desinfektion der hiezu verwendeten Behälter und Geräte einzusetzen. Anzuwenden ist der Test mit jenem Testorganismus, der auf die eingesetzten Stoffe am empfindlichsten reagiert. Der Einsatz des Parameters GA, GL oder GD erübrigt den Einsatz des Parameters Fischeitoxizität GF,Ei.
 
 - b) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

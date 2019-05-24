@@ -34,7 +34,7 @@
 
 - a) Der Wirkungsgrad der Entfernung bezieht sich auf die der Abwasserreinigungsanlage zufließende Fracht an Abwasserinhaltsstoffen und auf die entsprechende nach der rechnerischen Aufenthaltszeit des Abwassers aus der Abwasserreinigungsanlage abfließende Fracht an Inhaltsstoffen.
 
-- b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe. Weist der Schlamm am Boden der Teichanlage im unmittelbaren Bereich der Entleerungsvorrichtung am Beginn des Entleerungsvorganges einen Glühverlust von nicht größer als 25 Prozent des Trockenrückstandes auf, so ist die Überwachung der Abwasserbeschaffenheit lediglich an Hand des Parameters Absetzbare Stoffe zulässig.
+- b) Die Festlegung für den Parameter Absetzbare Stoffe erübrigt eine Festlegung für den Parameter Abfiltrierbare Stoffe. Weist der Schlamm am Boden der Teichanlage im unmittelbaren Bereich der Entleerungsvorrichtung am Beginn des Entleerungsvorganges einen Glühverlust von nicht größer als 25 Prozent des Trockenrückstandes auf, so ist die Überwachung der Abwasserbeschaffenheit lediglich an Hand des Parameters Absetzbare Stoffe zulässig. Probenahme sowie Bestimmung von Trockenrückstand und Glühverlust des Schlammes sind nach den Methoden in Anlage A Anhang IV der MVW durchzuführen.
 
 - c) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
