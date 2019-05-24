@@ -18,7 +18,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | b) |
 
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 
@@ -104,7 +104,7 @@
 
 | lipophile Stoffe |
 
-| 38. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 38. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 
 | 39. | Ausblasbare org. | m) | m) |
 
@@ -128,7 +128,7 @@
 
 | und Ethylbenzol BTXE |
 
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 3 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 3 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Eine Einleitung gemäß § 1 Abs. 3 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -140,7 +140,7 @@
 
 - f) Die Festlegung für den Parameter Gesamtchlor erübrigt eine Festlegung für den Parameter Freies Chlor.
 
-- g) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503, Februar 1999).
+- g) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - h) Summe aus organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

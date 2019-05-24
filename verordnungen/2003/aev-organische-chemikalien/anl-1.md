@@ -18,7 +18,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | b) |
 
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | 3. | Abfiltrierbare Stoffe | 30 mg/l | 150 mg/l |
 
@@ -128,7 +128,7 @@
 
 | ber. als Cl |
 
-| 38. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 10 mg/l |
+| 38. | Kohlenwasserstoff-Index | 5,0 mg/l | 10 mg/l |
 
 | 42. | Summe der flüchtigen | 0,1 mg/l | 0,1 mg/l |
 
@@ -142,7 +142,7 @@
 
 | Ethylbenzol BTXE |
 
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, dass mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Eine Einleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -152,7 +152,7 @@
 
 - e) Bei Abwasser aus der Herstellung von quecksilberorganischen Verbindungen ist zusätzlich zur Emissionsbegrenzung für die Konzentration eine produktionsspezifische Emissionsbegrenzung von 0,01 kg/t einzuhalten; diese bezieht sich auf die Tonne installierte Einsatzkapazität für Quecksilber. Werden in einem Betrieb gemäß § 1 Abs. 5 neben anderen metallorganischen Verbindungen auch quecksilberorganische Verbindungen hergestellt, so sind die Emissionsbegrenzungen für Quecksilber am Abwasserteilstrom vor Vermischung mit sonstigem (Ab)Wasser einzuhalten.
 
-- f) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- f) Die Emissionsbegrenzung ist im Einzelfall in Abhängigkeit von den Baustoffen und den Mischungsverhältnissen in der öffentlichen Kanalisation festzulegen (Methode betreffend Ausführung von Kanalanlagen gemäß Anlage A Abschnitt IV der MVW).
 
 - g) Summe aus organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

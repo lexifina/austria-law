@@ -12,7 +12,7 @@
 
 | 2.1 | Bakterientoxizität GL | 4 | b) |
 
-| 2.2 | Fischtoxizität GF | 2 | b) |
+| 2.2 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | c) |
 
@@ -134,7 +134,7 @@
 
 | ber. als Cl |
 
-| 27. | Summe der Kohlenwasserstoffe | 5,0 mg/l | 20 mg/l |
+| 27. | Kohlenwasserstoff-Index | 5,0 mg/l | 20 mg/l |
 
 | 28. | Phenolindex | 0,1 mg/l | 10 mg/l |
 
@@ -148,7 +148,7 @@
 
 - b) Eine Einleitung gemäß § 1 Abs. 1 darf keine Beeinträchtigung der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage verursachen.
 
-- c) Der Parameter GF ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- c) Der Parameter Fischeitoxizität GF,Ei ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - d) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
@@ -168,9 +168,9 @@
 
 - l) Die Emissionsbegrenzung ist im Einzelfall festzulegen, wenn auf Grund einer Einleitung gemäß § 1 Abs. 1 in eine öffentliche Kanalisation die Emissionsbegrenzung der 1. AEV für kommunales Abwasser für Phosphor-Gesamt im Ablauf der öffentlichen Abwasserreinigungsanlage nicht eingehalten werden kann (BGBl. Nr. 210/1996).
 
-- m) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (ÖNORM B 2503 „Kanalanlagen – Ergänzende Richtlinien für die Planung, Ausführung und Prüfung“ Februar 1999).
+- m) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
-- n) Eine Einleitung von Abwasser gemäß § 1 Abs. 1 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Abwassers ein biologischer Abbaugrad von zumindest 70% im Abbautest nachgewiesen wird. Ein biologischer Abbaugrad von zumindest 70% gilt auch als nachgewiesen, wenn für die Gesamtheit aller jeweils im Laufe eines Betriebsjahres eingesetzten Arbeits- und Hilfsstoffe an Hand der in deren Sicherheitsdatenblättern enthaltenen Angaben ein biologischer Gesamtabbaugrad von mehr als 70% hergeleitet werden kann. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Abwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 200 mg/l und einen CSB-Gehalt von nicht größer als 600 mg/l aufweist.
+- n) Eine Einleitung von Abwasser gemäß § 1 Abs. 1 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Abwassers ein biologischer Abbaugrad von zumindest 70% im Abbautest nachgewiesen wird. Die Bestimmung der aeroben biologischen Abbaubarkeit hat mit der Methode betreffend „Abbaubarkeit – Zahn-Wellens-Verfahren“ gemäß Anlage A Abschnitt II der MVW zu erfolgen. Ein biologischer Abbaugrad von zumindest 70% gilt auch als nachgewiesen, wenn für die Gesamtheit aller jeweils im Laufe eines Betriebsjahres eingesetzten Arbeits- und Hilfsstoffe an Hand der in deren Sicherheitsdatenblättern enthaltenen Angaben ein biologischer Gesamtabbaugrad von mehr als 70% hergeleitet werden kann. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Abwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 200 mg/l und einen CSB-Gehalt von nicht größer als 600 mg/l aufweist.
 
 - o) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 330 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf und im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 

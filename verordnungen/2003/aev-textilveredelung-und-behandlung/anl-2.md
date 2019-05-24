@@ -44,7 +44,7 @@
 
 | ber. als Cl |
 
-| 27. | Summe der Kohlenwasserstoffe | 50 mg/l b) |
+| 27. | Kohlenwasserstoff-Index | 50 mg/l b) |
 
 | 28. | Phenolindex | 40 mg/l |
 
