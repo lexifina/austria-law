@@ -10,7 +10,7 @@
 
 | 1. Temperatur | 35 ºC | 35 ºC |
 
-| 2. Fischtoxizität GF a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
+| 2. Fischeitoxizität GF,Ei a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
 | 3. Abfiltrierb. | 30 mg/l | 150 mg/l |
 
@@ -78,9 +78,9 @@
 
 | lipophile Stoffe |
 
-| 14. Summe d. | 10 mg/l | 20 mg/l |
+| 14. | 10 mg/l | 20 mg/l |
 
-| Kohlenwasserstoffe |
+| Kohlenwasserstoff-Index |
 
 | k) |
 
@@ -90,7 +90,7 @@
 
 - c) Gilt nur bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
 
-- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, Sept. 1992) festlegen.
+- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
 
 - e) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

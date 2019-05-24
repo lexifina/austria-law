@@ -10,7 +10,7 @@
 
 | 1. | Temperatur | a) |
 
-| 2. | Fischtoxizität GF | 32 |
+| 2. | Fischeitoxizität GF,Ei | 32 |
 
 | b) |
 

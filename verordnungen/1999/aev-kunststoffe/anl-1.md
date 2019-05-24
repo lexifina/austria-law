@@ -26,7 +26,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | b) |
 
-| 2.4 | Fischtoxizität GF | 2 | b) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | b) |
 
 | 3. | Abfiltrierbare | 30 mg/l | 150 mg/l |
 
@@ -92,19 +92,9 @@
 
 | ber. als P |
 
-| 17. | Sulfat | – | 200 mg/l, im Einzelfall nach |
+| 17. | Sulfat | – | 200 mg/l, i) |
 
-| ber. als SO4 | Baustoffen und |
-
-| Mischungsverhältnissen in |
-
-| der öffentlichen |
-
-| Kanalisation höhere Werte |
-
-| zulässig (ÖNORM B 2503, |
-
-| September 1992) |
+| ber. als SO4 |
 
 ### A 3 Organische Parameter
 
@@ -134,9 +124,7 @@
 
 | lipophile Stoffe |
 
-| 23. | Summe der | 10 mg/l | 20 mg/l |
-
-| Kohlenwasserstoffe |
+| 23. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 24. | Ausblasbare org. | 0,1 mg/l | 0,1 mg/l |
 
@@ -166,7 +154,7 @@
 
 | BTXE |
 
-- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischtoxizität) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
+- a) Bei der Auswahl (§ 4 Abs. 1 erster Satz AAEV) des Toxizitätstests für die Abwasserüberwachung ist darauf zu achten, daß mit dem eingesetzten Testorganismus die empfindlichste Gruppe von Wasserorganismen berücksichtigt wird, die durch die Inhaltsstoffe des Abwassers gemäß § 1 Abs. 2 geschädigt werden kann. Der Parameter Nr. 2.4 (Fischeitoxizität GF,Ei) ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen der biologischen Abbauvorgänge in einer öffentlichen Abwasserreinigungsanlage hervorrufen.
 
@@ -178,6 +166,8 @@
 
 - f) Bei biologischer Abwasserreinigung ist die Emissionsbegrenzung nur bei einer Abwassertemperatur größer 12°C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage einzuhalten. Die Abwassertemperatur von 12°C gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert nicht größer ist als 12°C.
 
-- g) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (ÖNORM B 2503, September 1992).
+- g) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Abwasserreinigungsanlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
 - h) Vorschreibung nur erforderlich, wenn die eingesetzten Roh-, Arbeits- oder Hilfsstoffe anorganische oder organische Cyanide enthalten.
+
+- i) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).

@@ -22,7 +22,7 @@
 
 | 2.3 | Daphnientoxizität GD | 2 | a) |
 
-| 2.4 | Fischtoxizität GF | 2 | a) |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | a) |
 
 | b) |
 
@@ -122,7 +122,7 @@
 
 - g) Gilt nur bei einer Abwassertemperatur größer 12 °C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 °C gilt als unterschritten, wenn bei fünf über den Untersuchungszeitraum gleichmäßig verteilten Temperaturmessungen mehr als ein Meßwert unter dem Wert von 12 °C liegt.
 
-- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (ÖNORM B 2503, September 1992) festzulegen.
+- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - i) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 

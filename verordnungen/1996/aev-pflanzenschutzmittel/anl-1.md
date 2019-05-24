@@ -18,7 +18,7 @@
 
 | 2.3 | Daphnientoxizität GD | 8 | c) |
 
-| 2.4 | Fischtoxizität GF b) | 2 | c) |
+| 2.4 | Fischeitoxizität GF,Ei b) | 2 | c) |
 
 | 3. | Abfiltrierbare Stoffe d) | 30 mg/l | keine Beeinträchtigungen des Betriebes der öffentlichen Kanalisations- oder Abwasserreinigungsanlage |
 
@@ -54,7 +54,7 @@
 
 | 18. | Gesamt-Phosphor ber. als P | 1,0 mg/l | – |
 
-| 19. | Sulfat ber. als SO4 | – | 200 mg/l, im Einzelfall nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (ÖNORM B 2503, Sept.1992) |
+| 19. | Sulfat ber. als SO4 | – | 200 mg/l, i) |
 
 | 20. | Sulfid ber. als S | 0,1 mg/l | 1,0 mg/l |
 
@@ -142,17 +142,19 @@
 
 - f) Im Abwasser darf kein Freies Chlor bestimmbar sein.
 
-- g) Bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich ist der Emissionswert entsprechend ÖNORM B 2503, Sept. 1992, festzulegen.
+- g) Bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich ist der Emissionswert entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW, festzulegen.
 
 - h) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
-- i) Bei TOC-Zulaufkonzentrationen der Tagesmischproben von größer als 300 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 90% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf oder Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
+- i) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 
-- j) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 1 000 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindest-eliminationsleistung von 90% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf oder Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
+- j) Bei TOC-Zulaufkonzentrationen der Tagesmischproben von größer als 300 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 90% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf oder Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 
-- k) Bei einer BSB5-Zulaufkonzentration der Tagesmischprobe von größer als 1 000 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer BSB5-Mindesteliminationsleistung von 97,5% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der BSB5-Tagesfrachten im Zulauf oder Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als BSB5-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
+- k) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 1 000 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindest-eliminationsleistung von 90% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf oder Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 
-- l) Der Emissionswert für AOX ist nicht vorzuschreiben, wenn
+- l) Bei einer BSB5-Zulaufkonzentration der Tagesmischprobe von größer als 1 000 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer BSB5-Mindesteliminationsleistung von 97,5% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der BSB5-Tagesfrachten im Zulauf oder Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als BSB5-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
+
+- m) Der Emissionswert für AOX ist nicht vorzuschreiben, wenn
 
   - – bei der wasserrechtlichen Bewilligung der öffentlichen Abwasserreinigungsanlage auf die Einleitung des Abwassers gemäß § 1 Abs. 2 gesondert Bedacht genommen wurde und
 
@@ -160,14 +162,14 @@
 
   - – im Ablauf der öffentlichen Abwasserreinigungsanlage ein Emissionswert von 0,5 mg/l eingehalten werden kann.
 
-- m) Derzeit kann kein Emissionswert festgelegt werden.
+- n) Derzeit kann kein Emissionswert festgelegt werden.
 
-- n) Entsprechend Richtlinie 84/491 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die hergestellte Tonne HCH; bei Extraktion von Lindan aus HCH gilt ein produktionsspezifischer Emissionswert von 4 g/t verwendetes HCH; bei der Herstellung von HCH und Extraktion von Lindan gilt ein produktionsspezifischer Emissionswert von 5 g/t hergestelltes HCH.
+- o) Entsprechend Richtlinie 84/491 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die hergestellte Tonne HCH; bei Extraktion von Lindan aus HCH gilt ein produktionsspezifischer Emissionswert von 4 g/t verwendetes HCH; bei der Herstellung von HCH und Extraktion von Lindan gilt ein produktionsspezifischer Emissionswert von 5 g/t hergestelltes HCH.
 
-- o) Entsprechend Richtlinie 86/280 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die hergestellte Tonne DDT. Bei der Herstellung von Dicofol bezieht sich der produktionsspezifische Emissionswert auf die Tonne hergestelltes Dicofol (ber. als C14H9Cl5O).
+- p) Entsprechend Richtlinie 86/280 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die hergestellte Tonne DDT. Bei der Herstellung von Dicofol bezieht sich der produktionsspezifische Emissionswert auf die Tonne hergestelltes Dicofol (ber. als C14H9Cl5O).
 
-- p) Entsprechend Richtlinie 86/280 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für PCP (ber. als C6Cl5OH).
+- q) Entsprechend Richtlinie 86/280 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für PCP (ber. als C6Cl5OH).
 
-- q) Entsprechend Richtlinie 88/347 EWG. Der Ausdruck Drine bezeichnet die Summe von Aldrin (ber. als C12H8Cl6), Dieldrin (ber. als C12H8Cl6O), Endrin (ber. als C12H8Cl6O) und Isodrin (ber. als C12H8Cl6). Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für Drine.
+- r) Entsprechend Richtlinie 88/347 EWG. Der Ausdruck Drine bezeichnet die Summe von Aldrin (ber. als C12H8Cl6), Dieldrin (ber. als C12H8Cl6O), Endrin (ber. als C12H8Cl6O) und Isodrin (ber. als C12H8Cl6). Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für Drine.
 
-- r) Entsprechend Richtlinie 88/347 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für HCB. Bei der Herstellung von Quintozen oder Tecnazen durch Chlorierung von Nitrobenzol bezieht sich der produktionsspezifische Emissionswert auf die Tonne installierte Herstellungskapazität für Quintozen (ber. als C6Cl5NO2) oder Tecnazen (ber. als C6HCl4NO2).
+- s) Entsprechend Richtlinie 88/347 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für HCB. Bei der Herstellung von Quintozen oder Tecnazen durch Chlorierung von Nitrobenzol bezieht sich der produktionsspezifische Emissionswert auf die Tonne installierte Herstellungskapazität für Quintozen (ber. als C6Cl5NO2) oder Tecnazen (ber. als C6HCl4NO2).

@@ -22,7 +22,7 @@
 
 | 2.3 | Daphnientoxizität GD | 4 | – |
 
-| 2.4 | Fischtoxizität GF | 2 | – |
+| 2.4 | Fischeitoxizität GF,Ei | 2 | – |
 
 | a) |
 
@@ -124,9 +124,7 @@
 
 | ber. als Cl |
 
-| 22. | Summe der | 10 mg/l | 20 mg/l |
-
-| Kohlenwasserstoffe |
+| 22. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
 | 23. | Phenolindex | 0,1 mg/l | 10 mg/l |
 
@@ -154,13 +152,13 @@
 
 - g) Gilt bei einer Abwassertemperatur größer 12 ºC im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Die Abwassertemperatur von 12 ºC gilt als unterschritten, wenn bei fünf Temperaturmessungen im Laufe eines Tages mehr als ein Meßwert unter dem Wert von 12 ºC liegt.
 
-- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Abwasserreinigungsanlage (ÖNORM B 2503, September 1992) festzulegen.
+- h) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Abwasserreinigungsanlage (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
 - i) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 
 - j) liegt der wasserrechtlichen Bewilligung der biologischen Stufe der Abwasserreinigungsanlage eine Tageszulauffracht des ungereinigten Abwassers von größer als 150 kg BSB5 zugrunde, so ist die der biologischen Stufe der Abwasserreinigungsanlage zufließende Fracht an TNb um mehr als 75% zu vermindern (Mindestabbauleistung). Die Mindestabbauleistung bezieht sich auf das Verhältnis der Tagesfrachten an TNb im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 
-- k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Kläranlage unter Berücksichtigung der Mischungsverhältnisse im öffentlichen Kanal entsprechend ÖNORM B 2503 September 1992 festzulegen.
+- k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Kläranlage unter Berücksichtigung der Mischungsverhältnisse im öffentlichen Kanal entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 
 - l) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 85% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 
