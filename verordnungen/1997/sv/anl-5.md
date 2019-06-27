@@ -4,11 +4,15 @@
 
 N-Äthyl MDA
 
+25B-NBOMe, 2C-B-NBOMe
+
 Brolamfetamin, DOB
 
 Cathinon
 
 2C-B
+
+25C-NBOMe, 2C-C-NBOMe
 
 DET
 
@@ -25,6 +29,8 @@ Eticyclidin, PCE
 Etryptamin
 
 N-Hydroxy MDA
+
+25I-NBOMe, 2C-I-NBOMe
 
 Levamphetamin
 
@@ -70,6 +76,10 @@ sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie 
 
 ### V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
 
+ADB-CHMINACA
+
+5-(2-Aminopropyl)indol
+
 2C-I
 
 2C-T-2
@@ -78,9 +88,13 @@ sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie 
 
 Benzylpiperazin (BZP)
 
+CUMYL-4CN-BINACA
+
 MBDB
 
 MDE
+
+4-Methylamphetamin
 
 4-Methyl-Methcathinon
 

@@ -50,6 +50,8 @@ Acetylmethadol
 
 Acryloylfentanyl
 
+AH-7921
+
 Alfentanil
 
 Allylprodin
@@ -85,6 +87,8 @@ Betamethadol
 Betaprodin
 
 Bezitramid
+
+Butyrfentanyl
 
 Carfentanil
 
@@ -137,6 +141,8 @@ Etorphin
 Etoxeridin
 
 Fentanyl
+
+4-Fluoroisobutyrfentanyl, 4-FIBF, pFIBF
 
 Furanylfentanyl
 
@@ -196,6 +202,8 @@ Morphin-N-oxid
 
 MPPP
 
+MT-45
+
 Myrophin
 
 Nicomorphin
@@ -209,6 +217,8 @@ Normethadon
 Normorphin
 
 Norpipanon
+
+Ocfentanil
 
 Oripavin
 
@@ -254,6 +264,8 @@ Racemorphan
 
 Sufentanil
 
+Tetrahydrofuranylfentanyl, THF-F
+
 Thebacon
 
 Thebain
@@ -263,6 +275,8 @@ Thiofentanyl
 Tilidin
 
 Trimeperidin
+
+U-47700
 
 ### I.1.c. Weiters:
 
@@ -274,7 +288,11 @@ sämtliche Zubereitungen der unter I.1.b. angeführten Suchtgifte, wenn sie nich
 
 ### I.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach I.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):
 
+Cyclopropylfentanyl
+
 Levacetylmethadol
+
+Methoxyacetylfentanyl
 
 Monoacetylmorphin, 6-Acetyl-Morphin
 

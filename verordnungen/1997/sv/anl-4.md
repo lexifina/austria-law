@@ -2,19 +2,41 @@
 
 ### IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):
 
+AB-CHMINACA
+
+AB-PINACA
+
+AM-2201
+
 Amphetamin
 
 Dexamphetamin
 
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
 
+Ethylon
+
+Ethylphenidat
+
+5F-APINACA, 5F-AKB-48
+
 Fenetyllin
 
+4-Fluoroamphetamin, 4-FA
+
+5F-MDMB-PINACA, 5F-ADB
+
+5F-PB-22
+
 Gamma-Hydroxybuttersäure (GHB), ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, nicht mehr als 1 Prozent Gamma-Hydroxybuttersäure (GHB) enthalten
+
+JWH-018
 
 Levamfetamin
 
 Levomethamphetamin
+
+MDMB-CHMICA
 
 Mecloqualon
 
@@ -24,13 +46,33 @@ Methamphetamin-Razemat
 
 Methaqualon
 
+Methiopropamin, MPA
+
+Methoxetamin, MXE
+
+3,4-Methylendioxypyrovaleron, MDPV
+
+4-Methylethcathinon, 4-MEC
+
+Methylon, beta-keto-MDMA
+
 Methylphenidat
+
+Paramethyl-4-methylaminorex, 4,4‘-DMAR
+
+Pentedron
 
 Phencyclidin
 
 Phenmetrazin
 
+α-Pyrrolidinovalerophenon, α-PVP
+
 Secobarbital
+
+UR-144
+
+XLR-11
 
 Zipeprol
 
