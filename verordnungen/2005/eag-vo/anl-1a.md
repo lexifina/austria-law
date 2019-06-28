@@ -16,9 +16,9 @@ zB Stabförmige Leuchtstofflampen, Kompaktleuchtstofflampen, Leuchtstofflampen, 
 
 4. Großgeräte (eine der äußeren Abmessungen beträgt mehr als 50 cm), einschließlich unter anderem
 
-Haushaltsgeräte; IT- und Telekommunikationsgeräte; Geräte der Unterhaltungselektronik; Leuchten, Ton- oder Bildwiedergabegeräte, Musikausrüstung; elektrische und elektronische Werkzeuge; Spielzeug sowie Sport- und Freizeitgeräte; medizinische Geräte; Überwachungs- und Kontrollinstrumente; Ausgabeautomaten; Geräte zur Erzeugung elektrischer Ströme. In diese Kategorie fallen nicht die von den Kategorien 1 bis 3 erfassten Geräte.
+Haushaltsgeräte; IT- und Telekommunikationsgeräte; Geräte der Unterhaltungselektronik; Leuchten, Ton- oder Bildwiedergabegeräte, Musikausrüstung; elektrische und elektronische Werkzeuge; Spielzeug sowie Sport- und Freizeitgeräte; medizinische Geräte; Überwachungs- und Kontrollinstrumente; Ausgabeautomaten; Geräte zur Erzeugung elektrischer Ströme, ausgenommen Photovoltaikmodule. In diese Kategorie fallen nicht die von den Kategorien 1 bis 3 erfassten Geräte.
 
-zB Waschmaschinen, Wäschetrockner, Geschirrspüler, Elektroherde und -backöfen, Elektrokochplatten, Leuchten, Ton- oder Bildwiedergabegeräte, Musikausrüstung (mit Ausnahme von Kirchenorgeln), Geräte zum Stricken und Weben, Großrechner, Großdrucker, Kopiergeräte, große Geldspielautomaten, medizinische Großgeräte, große Überwachungs- und Kontrollinstrumente, große Produkt- und Geldausgabeautomaten, Photovoltaikmodule.
+zB Waschmaschinen, Wäschetrockner, Geschirrspüler, Elektroherde und -backöfen, Elektrokochplatten, Leuchten, Ton- oder Bildwiedergabegeräte, Musikausrüstung (mit Ausnahme von Kirchenorgeln), Geräte zum Stricken und Weben, Großrechner, Großdrucker, Kopiergeräte, große Geldspielautomaten, medizinische Großgeräte, große Überwachungs- und Kontrollinstrumente, große Produkt- und Geldausgabeautomaten.
 
 5. Kleingeräte (keine äußere Abmessung beträgt mehr als 50 cm), einschließlich unter anderem
 
@@ -29,3 +29,5 @@ zB Staubsauger, Teppichkehrmaschinen, Geräte zum Nähen, Leuchten, Mikrowelleng
 6. Kleine IT- und Telekommunikationsgeräte (keine äußere Abmessung beträgt mehr als 50 cm)
 
 zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
+
+7. Photovoltaikmodule.
