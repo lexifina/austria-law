@@ -72,7 +72,7 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 2 | ISIN | X(12) | Pflichtfeld |
 
-| 3 | Art | X(8) InvF – Investmentfonds gemäß InvFG, der nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoInvF – Immobilienfonds gemäß ImmoInvFG, der nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre AIF – Alternativer Investment Fund gemäß AIFMG, der nicht nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoAIF – AIF in Immobilien gemäß AIFMG, der nicht nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre | Pflichtfeld |
+| 3 | Art | X(8) InvF – Investmentfonds gemäß InvFG, der nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoInvF – Immobilienfonds gemäß ImmoInvFG, der nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre AIF – Alternativer Investment Fund gemäß AIFMG, der nicht nach dem InvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre ImmoAIF – AIF in Immobilien gemäß AIFMG, der nicht nach dem ImmoInvFG aufgelegt ist oder vertrieben wird oder zu vertreiben wäre | Pflichtfeld für Geschäftsjahre, die vor dem 1. Jänner 2019 beginnen |
 
 | 4 | Ertragstyp | X(1) A – Ausschütter T – Thesaurierer V – Vollthesaurierer | Pflichtfeld |
 
@@ -98,7 +98,7 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 15 | Öffentliches Angebot | X(4) JA (Default) / NEIN | Optional |
 
-| 16 | Mehr als 50 Anteilsinhaber | X(4) JA / NEIN (Default) | Pflichtfeld für AIF und ImmoAIF wie in Spalte 3 dieser Tabelle beschrieben |
+| 16 | Mehr als 50 Anteilsinhaber | X(4) JA / NEIN (Default) | Pflichtfeld für AIF und ImmoAIF gemäß Anlage 2 Z 5 |
 
 | 17 | Name der Anteilsgattung des Fonds | X(45) | Optional |
 
@@ -106,7 +106,7 @@ Der gesamte Block kann sich innerhalb eines Files für mehrere ISINs wiederholen
 
 | 19 | Quellensteuer wurde ausschließlich als Aufwand abgezogen – eine Anrechnung ist nicht zulässig. | X(4) Ja / Nein | Pflichtfeld |
 
-| 20 | Anzahl Anteile zum Zuflusszeitpunkt (§ 186 Abs. 2 Z 1 lit. b InvFG 2011 od. § 40 Abs. 1 Z 2 ImmoInvFG); es ist zulässig die Anzahl der Anteile zu einem Zeitpunkt, der bis zu drei Wochen vor dem Zuflusszeitpunkt liegt, anzugeben. | Numerisch, 4 Nachkommastellen | Pflichtfeld, wenn Feld „Quellensteuer wurde ausschließlich als Aufwand abgezogen „nein“ |
+| 20 | Anzahl Anteile zum Zuflusszeitpunkt (§ 186 Abs. 2 Z 1 lit. b InvFG 2011 od. § 40 Abs. 1 Z 2 ImmoInvFG); es ist zulässig die Anzahl der Anteile zu einem Zeitpunkt, der bis zu drei Wochen vor dem Zuflusszeitpunkt liegt, anzugeben. | Numerisch, 4 Nachkommastellen | Pflichtfeld, wenn Feld „Quellensteuer wurde ausschließlich als Aufwand abgezogen“ „nein“ |
 
 **) Formatbeschreibung:
 

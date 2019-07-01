@@ -1,3 +1,3 @@
 ### Anlage 3a
 
-(Anm.: Anlage 3a ist als PDF dokumentiert.)
+(Anm.: Anlage 3a als PDF dokumentiert)
