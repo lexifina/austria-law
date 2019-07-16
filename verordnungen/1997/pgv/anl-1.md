@@ -118,6 +118,8 @@
 
 | Pemolin | 16,0 |
 
+| Phenazepam | 3,0 |
+
 | Phendimetrazin | 28,0 |
 
 | Phenobarbital | 40,0 |
