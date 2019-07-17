@@ -8,7 +8,11 @@
 
 | Acetyl-alpha-methylfentanyl | 1,0 |
 
+| Acetylfentanyl | 0,5 |
+
 | Acetylmethadol | 20,0 |
+
+| Acryloylfentanyl | 0,01 |
 
 | Alfentanil | 1,0 |
 
@@ -45,6 +49,8 @@
 | Betaprodin | 24,0 |
 
 | Bezitramid | 3,0 |
+
+| Carfentanil | 0,005 |
 
 | Clonitazen | 3,0 |
 
@@ -91,6 +97,8 @@
 | Etoxeridin | 3,0 |
 
 | Fentanyl | 0,5 |
+
+| Furanylfentanyl | 0,05 |
 
 | Furethidin | 3,0 |
 
