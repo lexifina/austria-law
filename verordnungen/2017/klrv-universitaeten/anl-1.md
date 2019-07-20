@@ -4,9 +4,9 @@
 
 ### Raumkategorien und Gewichtungsfaktoren
 
-### Die Raumkategorien entsprechen den Nutzungsarten gemäß Anlage 2 Punkt 2.2. Z 1 bis 7 BidokVUni und werden mit folgenden Gewichtungsfaktoren bewertet:
+### Die Raumkategorien entsprechen den Nutzungsarten gemäß Z 2.3.1 bis Z 2.3.7 der Anlage 13 UHSBV und werden mit folgenden Gewichtungsfaktoren bewertet:
 
-| Raumkategorien gemäß Anlage 2 Punkt 2.2. Z 1 bis 7 | Gewichtungsfaktoren |
+| Raumkategorien | Gewichtungsfaktoren |
 
 | 1 | Wohn- und Aufenthaltsräume | 1 |
 
