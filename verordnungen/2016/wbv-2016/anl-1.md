@@ -6,9 +6,9 @@
 
 | 1.A.1 | Personal [pro Universität] (nach Geschlecht, Personalkategorie, Zählkategorie |
 
-| Anzahl | Gesamtanzahl zum BidokVUni-Stichtag 31. Dezember |
+| Anzahl | Gesamtanzahl zum UHSBV-Stichtag 31. Dezember |
 
-| Personal | alle Dienst- oder Beschäftigungsverhältnisse gemäß Z 2.6 der Anlage 1 BidokVUni |
+| Personal | alle Dienst- oder Beschäftigungsverhältnisse gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -46,7 +46,7 @@
 
 | Lohngefälle zwischen Frauen und Männern/ Gender Pay Gap | Unterschiede in den Gehältern zwischen Frauen und Männern auf Basis aller im Kalenderjahr von der Universität geleisteten Lohn- bzw. Gehaltszahlungen an sämtliche Personen der ausgewählten Verwendungen; die Normierung der Gehaltszahlungen erfolgt auf Grundlage der Bildung von Jahresvollzeit-äquivalenten, die Darstellung der Unterschiede erfolgt in der Form „Frauenlöhne entsprechen ...% der Männerlöhne“ |
 
-| Ausgewählte Verwendungen | sämtliche Personen in den Verwendungen 11, 12, 14, 28, 81 bis 83 und 85 bis 87 gemäß Z 2.6 der Anlage 1 BidokVUni; falls im Kalenderjahr einer dieser Verwendungskategorien bei einem oder beiden Geschlechtern weniger als 3 Personen (Kopfzahl) zuordenbar sind, ist aus Gründen des Datenschutzes für die jeweilige Verwendungskategorie anstatt des Lohngefälles die Ausprägung „n.a.“ anzuführen |
+| Ausgewählte Verwendungen | sämtliche Personen in den Verwendungen 11, 12, 14, 28, 81 bis 83 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV; falls im Kalenderjahr einer dieser Verwendungskategorien bei einem oder beiden Geschlechtern weniger als 3 Personen (Kopfzahl) zuordenbar sind, ist aus Gründen des Datenschutzes für die jeweilige Verwendungskategorie anstatt des Lohngefälles die Ausprägung „n.a.“ anzuführen |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -64,9 +64,9 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40205819/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40205819/image002.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40216561/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40216561/image002.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40205819/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40205819/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40205819/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40205819/image006.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40216561/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40216561/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40216561/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40216561/image006.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -110,11 +110,11 @@
 
 | 2.A.1 | Professorinnen/Professoren und Äquivalente [pro Universität, pro Curriculum mit gesonderter Darstellung der Unterrichtsfächer derLehramtsstudien] (nach Personalkategorie) |
 
-| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des dem Berichtsjahr vorangegangenen Jahres gemäß BidokVUni |
+| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des dem Berichtsjahr vorangegangenen Jahres gemäß UHSBV |
 
-| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß BidokVUni. |
+| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß UHSBV. |
 
-| Professorinnen/ Professoren und Äquivalente | Verwendungen 11, 12, 14, 81, 82 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur BidokVUni |
+| Professorinnen/ Professoren und Äquivalente | Verwendungen 11, 12, 14, 81, 82 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Zuordnung der Professorinnen/ Professoren und Äquivalente nach ISCED-F-2013-Studienfeldern (3. Ebene) | Die Jahresvollzeitäquivalente und Vollzeitäquivalente der Professor/innen und Äquivalente entsprechend der Kennzahl 1.A.1 (Professor/inn/en, Dozent/inn/en und Assoziierte Professor/inn/en) sind vollständig den gemäß § 51 Abs. 2 Z 14g UG definierten ISCED-F-2013-Studienfeldern (3. Ebene) zuzuordnen; das ISCED-Studienfeld 0114 „Ausbildung von Lehrkräften mit Fachspezialisierung“ ist nicht als eigenes Studienfeld darzustellen; vielmehr werden die diesem Studienfeld zugehörigen Studien gemäß § 3 Abs. 2 UniFinV anhand der Unterrichtsfächer/Spezialisierungen und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den entsprechenden Studienfeldern zugeordnet; darüber hinaus werden die aus dieser Zuordnung resultierenden Studien kumuliert als gesonderte Teilmenge der Gesamtsumme aller Studienfelder dargestellt. An den Medizinischen Universitäten haben, bedingt durch den zu leistenden Klinischen Mehraufwand, Abschlagsätze auf Grundlage von § 29 Abs. 5 UG zur Anwendung zu kommen. |
 
@@ -158,9 +158,9 @@
 
 | 2.A.5 | Anzahl der Studierenden [pro Universität] (nach Geschlecht, Staatsangehörigkeit, Studierendenkategorie, Personenmenge) |
 
-| Anzahl | Gesamtanzahl zum Wintersemester-Termin gemäß § 7 Abs. 6 UniStEV 2004 |
+| Anzahl | Gesamtanzahl zum Wintersemester-Termin gemäß § 18 Abs. 5 UHSBV |
 
-| Studierende | sämtliche Studierende dieser Universität (Personenmenge PU gemäß Anlage 5 zur UniStEV 2004) |
+| Studierende | sämtliche Studierende dieser Universität (Personenmenge PU gemäß Anlage 11 UHSBV) |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -168,7 +168,7 @@
 
 | Studierenden-kategorie | – ordentliche Studierende – außerordentliche Studierende |
 
-| Personenmenge | – im betreffenden Wintersemester neu zugelassene Studierende dieser Universität (Personenmenge PN gemäß Anlage 5 zur UniStEV 2004) – bereits in früheren Semestern zugelassene Studierende dieser Universität (Personenmenge PU gemäß Anlage 5 zur UniStEV 2004 vermindert um Personenmenge PN) |
+| Personenmenge | – im betreffenden Wintersemester neu zugelassene Studierende dieser Universität (Personenmenge PN gemäß Anlage 11 UHSBV) – bereits in früheren Semestern zugelassene Studierende dieser Universität (Personenmenge PU gemäß Anlage 11 UHSBV vermindert um Personenmenge PN) |
 
 | 2.A.6 | Prüfungsaktive Bachelor-, Diplom- und Masterstudien [pro Universität, pro Curriculum] (nach Geschlecht, Studienart, Staatsangehörigkeit) |
 
@@ -184,9 +184,9 @@
 
 | 2.A.7 | Anzahl der belegten ordentlichen Studien [pro Universität, pro Curriculum] (nach Geschlecht, Studienart, Staatsangehörigkeit) |
 
-| Anzahl | Gesamtanzahl zum Wintersemester-Termin gemäß § 7 Abs. 6 UniStEV 2004 |
+| Anzahl | Gesamtanzahl zum Wintersemester-Termin gemäß § 18 Abs. 5 UHSBV |
 
-| belegte ordentliche Studien | Belegte Studien (Studienmenge SB gemäß Anlage 5 zur UniStEV 2004), eingeschränkt auf ordentliche Studien |
+| belegte ordentliche Studien | Belegte Studien (Studienmenge SB gemäß Anlage 11 UHSBV), eingeschränkt auf ordentliche Studien |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -198,7 +198,7 @@
 
 | Anzahl | Gesamtanzahl innerhalb des Studienjahres (1. Oktober – 30. September) |
 
-| ordentliche Studierende mit Teilnahme an internationalen Mobilitätsprogrammen (outgoing) | ordentliche Studierende (Personenmenge PU gemäß Anlage 5 zur UniStEV 2004), die im Rahmen eines internationalen Mobilitätsprogramms einen Auslandsaufenthalt absolvieren (Gastland ungleich Österreich) |
+| ordentliche Studierende mit Teilnahme an internationalen Mobilitätsprogrammen (outgoing) | ordentliche Studierende (Personenmenge PU gemäß Anlage 11 UHSBV), die im Rahmen eines internationalen Mobilitätsprogramms einen Auslandsaufenthalt absolvieren (Gastland ungleich Österreich) |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -210,7 +210,7 @@
 
 | Anzahl | Gesamtanzahl innerhalb des Studienjahres (1. Oktober – 30. September) |
 
-| ordentliche Studierende mit Teilnahme an internationalen Mobilitätsprogrammen (incoming) | ordentliche Studierende (Personenmenge PU gemäß Anlage 5 zur UniStEV 2004), die im Rahmen eines internationalen Mobilitätsprogramms einen Auslandsaufenthalt in Österreich absolvieren |
+| ordentliche Studierende mit Teilnahme an internationalen Mobilitätsprogrammen (incoming) | ordentliche Studierende (Personenmenge PU gemäß Anlage 11 UHSBV), die im Rahmen eines internationalen Mobilitätsprogramms einen Auslandsaufenthalt in Österreich absolvieren |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -220,9 +220,9 @@
 
 | 2.B.1 | Doktoratsstudierende mit Beschäftigungsverhältnis zur Universität [pro Universität] (nach Geschlecht, Personalkategorie, Staatsangehörigkeit, Ausbildungsstruktur) |
 
-| Anzahl, Stichtag | Gesamtanzahl zum jeweiligen Wintersemester-Termin gemäß § 7 Abs. 6 UniStEV 2004 mit einem Dienst- bzw. Beschäftigungsverhältnis zum Stichtag 31. Dezember |
+| Anzahl, Stichtag | Gesamtanzahl zum jeweiligen Wintersemester-Termin gemäß § 18 Abs. 5 UHSBV mit einem Dienst- bzw. Beschäftigungsverhältnis zum Stichtag 31. Dezember |
 
-| Doktoratsstudierende mit Beschäftigungsverhältnis | Studierende mit belegtem Studium (Studienmenge SB gemäß Anlage 5 zur UniStEV 2004), eingeschränkt auf Doktoratsstudien (ohne Diplomstudien Human- und Zahnmedizin), und mit einem Dienst- bzw. Beschäftigungsverhältnis zum 31. Dezember. |
+| Doktoratsstudierende mit Beschäftigungsverhältnis | Studierende mit belegtem Studium (Studienmenge SB gemäß Anlage 11 UHSBV), eingeschränkt auf Doktoratsstudien (ohne Diplomstudien Human- und Zahnmedizin), und mit einem Dienst- bzw. Beschäftigungsverhältnis zum 31. Dezember. |
 
 | Universität | Universität gemäß § 6 Abs. 1 UG oder jene Kapitalgesellschaften gemäß § 10 Abs. 1 UG, an denen die Universität Gesellschaftsanteile entweder zu 100% (Tochter-Gesellschaften) oder teilweise (Beteiligungen) hält |
 
@@ -238,7 +238,7 @@
 
 | Anzahl | Gesamtanzahl innerhalb des Studienjahres (1. Oktober – 30. September) |
 
-| Studienabschlüsse | abgeschlossene Studien (Studienmenge SA gemäß Anlage 5 zur UniStEV 2004), eingeschränkt auf ordentliche Studien |
+| Studienabschlüsse | abgeschlossene Studien (Studienmenge SA gemäß Anlage 11 UHSBV), eingeschränkt auf ordentliche Studien |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -252,9 +252,9 @@
 
 | Anzahl | Gesamtanzahl innerhalb des Studienjahres (1. Oktober – 30. September) |
 
-| Studienabschlüsse | abgeschlossene Studien (Studienmenge SA gemäß Anlage 5 zur UniStEV 2004), eingeschränkt auf ordentliche Studien |
+| Studienabschlüsse | abgeschlossene Studien (Studienmenge SA gemäß Anlage 11 UHSBV), eingeschränkt auf ordentliche Studien |
 
-| Abschlüsse in der Toleranzstudiendauer | Studienabschlüsse, welche innerhalb der Studiendauer laut Curriculum zuzüglich eines Semesters, im Fall eines Diplomstudiums zuzüglich zwei Semester, erreicht wurden; die Studiendauer ist gemäß § 9 Abs. 3 UniStEV 2004 zu ermitteln. |
+| Abschlüsse in der Toleranzstudiendauer | Studienabschlüsse, welche innerhalb der Studiendauer laut Curriculum zuzüglich eines Semesters, im Fall eines Diplomstudiums zuzüglich zwei Semester, erreicht wurden; die Studiendauer ist gemäß § 22 Abs. 3 UHSBV zu ermitteln. |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -280,7 +280,7 @@
 
 | wissenschaftliche/ künstlerische Veröffentlichungen | unter Nennung der Universität publizierte Erstauflagen von Fach- oder Lehrbüchern (ausgenommen Eigenverlag), nicht im Eigenverlag publizierte Fachzeitschriften oder Sammelwerke (ausgenommen Konferenz-Publikationen) und sonstige wissenschaftliche/künstlerische Veröffentlichungen (unabhängig vom Medium/darunter auch nicht-textliche wie zB Filme) |
 
-| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 87 gemäß Z 2.6 der Anlage 1 BidokVUni |
+| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Typus von Publikationen | – Erstauflagen von wissenschaftlichen Fach- oder Lehrbüchern – erstveröffentlichte Beiträge in SCI, SSCI und AHCI-Fachzeitschriften – erstveröffentlichte Beiträge in sonstigen wissenschaftlichen Fachzeitschriften – erstveröffentlichte Beiträge in Sammelwerken – sonstige wissenschaftliche Veröffentlichungen – künstlerische Ton-, Bild-, Datenträger – Beiträge zu künstlerischen Ton-, Bild-, Datenträgern – Kunstkataloge und andere künstlerische Druckwerke – Beiträge zu Kunstkatalogen und anderen künstlerischen Druckwerken |
 
@@ -298,7 +298,7 @@
 
 | Veranstaltung zur Vermittlung/ Verbreitung von Fachwissen an ein nicht-wissenschaftliches Publikum (science to public/ art to public) | Leistungsschauen, Informationsveranstaltungen etc, deren Ziel die Vermittlung bzw. Verbreitung von Fachwissen an ein nicht-wissenschaftliches/nicht-künstlerisches Publikum ist (science to public/ art to public) |
 
-| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 87 gemäß Z 2.6 der Anlage 1 BidokVUni |
+| Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23 bis 28 und 81 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -416,7 +416,7 @@
 
 | Prüfungsaktive Studien | Anzahl der prüfungsaktiven Studien auf Ebene der KLR-Disziplinengruppen gemäß Anlage 2 KLRV Universitäten entsprechend Kennzahl 2.A.6 „Prüfungsaktive Bachelor-, Diplom- und Masterstudien“ |
 
-| Studienabschlüsse | Anzahl der abgeschlossenen Studien auf Ebene der KLR-Disziplinengruppe gemäß Anlage 2 KLRV Universitäten. Zu zählen sind abgeschlossene Studien (Studienmenge SA gemäß Anlage 5 UniStEV 2004) eingeschränkt auf ordentliche Studien, der Studienarten Diplomstudium, Bachelorstudium und Masterstudium. |
+| Studienabschlüsse | Anzahl der abgeschlossenen Studien auf Ebene der KLR-Disziplinengruppe gemäß Anlage 2 KLRV Universitäten. Zu zählen sind abgeschlossene Studien (Studienmenge SA gemäß Anlage 11 UHSBV) eingeschränkt auf ordentliche Studien, der Studienarten Diplomstudium, Bachelorstudium und Masterstudium. |
 
 | Zuordnung der Studien zum Rechnungsjahr | Für die Berechnung der Kosten sind jene prüfungsaktiven Studien und Studienabschlüsse heranzuziehen, die im Studienjahr beginnend mit 1. Oktober des dem Rechnungsjahr vorangehenden Jahres bis 30. September des Rechnungsjahres erfasst wurden. |
 
@@ -436,15 +436,15 @@
 
 | 1.6 | Personal in ausgewählten Verwendungen nach Fächergruppen in Vollzeitäquivalenten [pro Universität, pro Fächergruppe] (nach Personalkategorie, Geschlecht, Zählkategorie) |
 
-| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des dem Berichtsjahr vorangegangenen Jahres gemäß BidokVUni |
+| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des dem Berichtsjahr vorangegangenen Jahres gemäß UHSBV |
 
-| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß BidokVUni. |
+| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß UHSBV. |
 
-| Personal | Sämtliche Personen in den Verwendungen 11, 12, 14, 16, 21, 26 bis 28 und 81 bis 83 sowie 85 bis 87 gemäß Z 2.6 der Anlage 1 BidokVUni |
+| Personal | Sämtliche Personen in den Verwendungen 11, 12, 14, 16, 21, 26 bis 28 und 81 bis 83 sowie 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Zuordnung des Personals nach Fächergruppen | Zuordnung von Teilergebnissen der Wissensbilanz-Kennzahl 1.A.1 (Jahresvollzeitäquivalente und Vollzeitäquivalente) zu den Fächergruppen gemäß Anlage 4 (Zuordnungstabelle ÖFOS 2012 – Fächergruppen), unabhängig davon, wie viel Zeit innerhalb der einzelnen Personalkategorien tatsächlich für Forschung und Entwicklung bzw. Entwicklung und Erschließung der Künste aufgewendet wird. Die Zuordnung der Personalkategorien zu den Fächergruppen erfolgt nach dem Überwiegensprinzip auf Basis der organisatorischen Zuordnung auf Institutsebene oder damit vergleichbaren Organisationseinheiten, unter Berücksichtigung von 70 vH Abschlägen für Krankenversorgung bei den Vollzeitäquivalenten bzw. Jahresvollzeitäquivalenten des klinischen Bereichs. |
 
-| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur BidokVUni) – Äquivalente zu Professorinnen und Professoren (Verwendungen 14 und 82) – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter (Verwendungen 16, 21, 26 bis 28 und 83) – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) (Verwendung 83), die sich auf dem Karrierepfad in die Professorinnen- bzw. Professorenschaft befinden |
+| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV) – Äquivalente zu Professorinnen und Professoren (Verwendungen 14 und 82) – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter (Verwendungen 16, 21, 26 bis 28 und 83) – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) (Verwendung 83), die sich auf dem Karrierepfad in die Professorinnen- bzw. Professorenschaft befinden |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -470,7 +470,7 @@
 
 | Zeitvolumen | tatsächlich erhobene oder berechnete Lehr- und Forschungskapazität |
 
-| wissenschaftliches Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23, 26 bis 28 und 81 bis 87 gemäß Z 2.6 der Anlage 1 BidokVUni, die in ärztlicher und zahnärztlicher Verwendung stehen |
+| wissenschaftliches Personal | sämtliche Personen in den Verwendungen 11 bis 21, 23, 26 bis 28 und 81 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV, die in ärztlicher und zahnärztlicher Verwendung stehen |
 
 | Lehre und Forschung | Lehre und Forschung im Sinne des UG einschließlich der dafür erforderlichen universitären Verwaltungstätigkeit |
 
