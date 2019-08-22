@@ -64,7 +64,7 @@ Anmerkung 1:
 
 Anmerkung 2:
 
-„Pestizide“ bezeichnet die in den Parameterblöcken 2.3.1 bis 2.3.9 der Anlage 15 zur GZÜV angeführten Parameter für organische Insektizide, organische Herbizide, organische Fungizide, organische Nematizide, organische Akarizide, organische Algizide, organische Rodentizide, organische Schleimbekämpfungsmittel, verwandte Produkte (ua. Wachstumsregulatoren) und die relevanten Metaboliten, Abbau- und Reaktionsprodukte. Ausgenommen sind die Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid.
+„Pestizide“ sind Pflanzenschutzmittel gemäß der Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1 sowie Biozidprodukte im Sinne der Richtlinie 98/8/EG über das Inverkehrbringen von Biozid-Produkten, ABl. Nr. L 123 vom 24.04.1998 S 1 sowie die relevanten Metaboliten, Abbau- und Reaktionsprodukte. Ausgenommen sind die Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid sowie deren relevante Metaboliten, Abbau- und Reaktionsprodukte.
 
 Anmerkung 3:
 
@@ -72,4 +72,4 @@ Die Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid umfassen auch di
 
 Anmerkung 4:
 
-„Pestizideinsgesamt“ bezeichnet die Summe aller einzelnen Pestizide sowie der Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid, die bestimmt wurden.
+„Pestizideinsgesamt“ ist die Summe aller einzelnen, bei dem Überwachungsverfahren nachgewiesenen und mengenmäßig bestimmten Pestizide sowie der Parameter Aldrin, Dieldrin, Heptachlor und Heptachlorepoxid, einschließlich ihrer relevanten Metaboliten, Abbau- und Reaktionsprodukte.
