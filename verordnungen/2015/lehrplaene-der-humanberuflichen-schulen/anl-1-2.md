@@ -68,6 +68,30 @@ ______________________
 
 7 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+D. Deutschförderklasse
+
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der zweijährigen Fachschule für wirtschaftliche Berufe; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der zweijährigen Fachschule für wirtschaftliche Berufe.
+
+4 Gemäß Stundentafel der zweijährigen Fachschule für wirtschaftliche Berufe.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die einjährige Fachschule für wirtschaftliche Berufe hat im Sinne der §§ 52 und 62 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, Kenntnisse und Fertigkeiten zu vermitteln, die die Schülerinnen und Schüler auf den Eintritt in Lehre und Berufsschule in den Bereichen Wirtschaft (insbesondere im Bereich des Dienstleistungssektors), Verwaltung, Gastronomie und Ernährung vorbereiten sowie zum Übertritt in weiterführende Schulen befähigen.
@@ -1723,3 +1747,23 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie in der jeweiligen Klasse/im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+### D. Deutschförderklasse
+
+### Pflichtgegenstände
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände
+
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

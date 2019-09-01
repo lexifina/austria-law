@@ -102,6 +102,30 @@ _______________
 
 10 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+G. Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtwochenstundenanzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Sozialmanagement“; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenanzahl.
+
+3 Die Gesamtwochenstundenanzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Sozialmanagement“.
+
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Sozialmanagement“.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die Höhere Lehranstalt für wirtschaftliche Berufe Fachrichtung Sozialmanagement dient Sinne der §§ 65 und 76 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung gehobener Berufe in den Bereichen Wirtschaft und Verwaltung – insbesondere in Organisationen im Sozial- und Gesundheitsbereich befähigt. Die Ausbildung an der Höheren Lehranstalt für wirtschaftliche Berufe Fachrichtung Sozialmanagement führt zur Universitätsreife.
@@ -4200,7 +4224,7 @@ Die Schülerinnen und Schüler können
 
 - – folgende binomische Formeln (a
 
-/Dokumente/Bundesnormen/NOR40176768/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40217009/hauptdokument.img1is.png
 
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 
@@ -6755,3 +6779,23 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+### G. Deutschförderklasse
+
+### Pflichtgegenstände, Verbindliche Übung
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände, Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt E anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

@@ -90,6 +90,30 @@ ___________________
 
 7 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+E. Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Fachschule für Sozialberufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der Fachschule für Sozialberufe.
+
+4 Gemäß Stundentafel der Fachschule für Sozialberufe.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die dreijährige Fachschule für Sozialberufe dient im Sinne der §§ 52 und 63 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes dem Erwerb der Erweiterung und Vertiefung der bereits erworbenen Allgemeinbildung und vermittelt in einem ganzheitlich ausgerichteten Curriculum Kenntnisse und Fertigkeiten, die zur Ausübung eines Berufes auf sozialem und wirtschaftlichem Gebiet befähigen. Sie vermittelt insbesondere jene Kompetenzen, die die Absolventinnen und Absolventen auf Tätigkeiten und Ausbildungen im Sozial- und Gesundheitsbereich vorbereiten.
@@ -3625,3 +3649,23 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie in der jeweiligen Klasse/im jeweiligen Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+### E. Deutschförderklasse
+
+### Pflichtgegenstände, Verbindliche Übung
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände, Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

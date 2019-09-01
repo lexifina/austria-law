@@ -92,6 +92,30 @@ __________________________
 
 6 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+E. Deutschförderklasse
+
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für Mode – Aufbaulehrgang; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Mode – Aufbaulehrgang.
+
+4 Gemäß Stundentafel der Höheren Lehranstalt für Mode – Aufbaulehrgang.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Der Aufbaulehrgang für Mode hat im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, in einem dreijährigen Bildungsgang Personen, die die dreijährige Fachschule für Mode (bzw. Mode und Bekleidungstechnik) erfolgreich abgeschlossen haben, zum Bildungsziel der Höheren Lehranstalt für Mode zu führen.
@@ -4978,7 +5002,7 @@ Projektdokumentation.
 
 Präsentation.
 
-### D. Freigegenstände und Unverbindliche Übungen
+### B. Freigegenstände und Unverbindliche Übungen
 
 ### Bildungs- und Lehraufgabe, didaktische Grundsätze:
 
@@ -4986,7 +5010,7 @@ Freigegenstände und Unverbindliche Übungen können bestehende Pflichtgegenstä
 
 Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 
-### E. Förderunterricht
+### C. Förderunterricht
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5017,3 +5041,23 @@ Die Schülerinnen und Schüler können
 ### Zeitlicher und sachlicher Rahmen:
 
 Vor Eintritt in den III. Jahrgang im Ausmaß von 4 Wochen (Vollzeit) in Betrieben der Mode und Textilwirtschaft.
+
+### E. Deutschförderklasse
+
+### Pflichtgegenstände
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände
+
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

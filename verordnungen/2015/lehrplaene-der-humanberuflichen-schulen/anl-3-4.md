@@ -136,6 +136,30 @@ ___________________________
 
 6 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+E. Deutschförderklasse
+
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für Modedesign und Produktgestaltung; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Modedesign und Produktgestaltung.
+
+4 Gemäß Stundentafel der Höheren Lehranstalt für Modedesign und Produktgestaltung.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die Höhere Lehranstalt für Modedesign und Produktgestaltung dient im Sinne der §§ 65 und 72 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung eines gehobenen Berufes mit besonderer Ausrichtung auf Mode und Textilwirtschaft sowie gestalterisch und künstlerisch geprägter Berufsfelder befähigt Die Ausbildung an der Höheren Lehranstalt für Modedesign und Produktgestaltung führt zur Universitätsreife.
@@ -2870,7 +2894,7 @@ Die Schülerinnen und Schüler können
 
 - – folgende binomische Formeln (a
 
-/Dokumente/Bundesnormen/NOR40186594/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40217019/hauptdokument.img1is.png
 
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 
@@ -9065,3 +9089,23 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+### E. Deutschförderklasse
+
+### Pflichtgegenstände
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände
+
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

@@ -102,6 +102,30 @@ _______________________
 
 11 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+E. Deutschförderklasse
+
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechender Pflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang für Hörbeeinträchtigte; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang für Hörbeeinträchtigte.
+
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang für Hörbeeinträchtigte.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Der Aufbaulehrgang für wirtschaftliche Berufe hat im Sinne der §§ 65 und 77 Abs. 1 lit. b unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) die Aufgabe, in einem dreijährigen Bildungsgang Personen, die eine dreijährige Fachschule gemäß SchOG (Fachschule für wirtschaftliche Berufe, Hotelfachschule, Tourismusfachschule, Fachschule für Mode, technische und kunstgewerbliche Fachschule, Handelsschule, Fachschule für Sozialberufe) oder die Gastgewerbefachschule erfolgreich abgeschlossen haben, zum Bildungsziel der Höheren Lehranstalt für wirtschaftliche Berufe zu führen. Dies gilt auch für Absolventinnen und Absolventen einer Lehre in den Berufen Köchin bzw. Koch, Restaurantfachfrau bzw. Restaurantfachmann, Gastronomiefachfrau bzw. Gastronomiefachmann, Hotel- und Gastgewerbeassistentin bzw. Hotel- und Gastgewerbeassistent oder Reisebüroassistentin bzw. Reisebüroassistent mit erfolgreich abgelegter Lehrabschlussprüfung, soweit sie einen Vorbereitungslehrgang erfolgreich abgeschlossen haben.
@@ -5123,3 +5147,23 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+### E. Deutschförderklasse
+
+### Pflichtgegenstände
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände
+
+Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

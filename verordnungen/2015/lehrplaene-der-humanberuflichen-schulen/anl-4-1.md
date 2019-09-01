@@ -100,6 +100,30 @@ ____________________
 
 8 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+G. Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Kunst und Gestaltung; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Kunst und Gestaltung.
+
+4 Gemäß Stundentafel der Höheren Lehranstalt für Kunst und Gestaltung.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die Höhere Lehranstalt für Kunst und Gestaltung dient im Rahmen der Aufgaben der österreichischen Schule § 2 des Schulorganisationsgesetzes (SchOG) dem Erwerb höherer allgemeiner und fachlicher Bildung (§§ 65 und 72 SchOG), die zur Ausübung gehobener Berufe in allen Bereichen der Wirtschaft befähigt, sowie zur Universitätsreife (Fachhochschulen, Hochschulen und Universitäten) führt. In einem ganzheitlich ausgerichteten Curriculum werden Kenntnisse, Fertigkeiten und Fähigkeiten vermittelt, die zur Ausübung von – auch selbstständigen – Tätigkeiten in der Wirtschaft, insbesondere in gestalterisch und künstlerisch geprägten Berufsfeldern, sowie im gesamten Kulturbereich befähigen.
@@ -6571,3 +6595,23 @@ Wie im jeweiligen Jahrgang des entsprechenden Pflichtgegenstandes unter Beschrä
 Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Reife- und Diplomprüfungszeugnis aufzunehmen.
+
+### G. Deutschförderklasse
+
+### Pflichtgegenstände, Verbindliche Übung
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände, Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

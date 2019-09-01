@@ -78,6 +78,30 @@ ________________________
 
 5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+G. Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Klasse gemäß der Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe.
+
+4 Gemäß Stundentafel der dreijährigen Fachschule für wirtschaftliche Berufe.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die dreijährige Fachschule für wirtschaftliche Berufe dient im Sinne der §§ 52 und 62 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Erweiterung und Vertiefung der bereits erworbenen Allgemeinbildung und vermittelt in einem ganzheitlich ausgerichteten Curriculum jene Kenntnisse und Fertigkeiten, die zur Ausübung eines Berufes in den Bereichen der Wirtschaft (insbesondere im Dienstleistungssektor), Verwaltung (auch im Sozial- und Gesundheitsbereich), Ernährung, Tourismus (insbesondere Hotellerie und Gastronomie) und Kultur befähigen.
@@ -3725,3 +3749,23 @@ Wie beim Pflichtpraktikum, jedoch mit folgenden Abweichungen:
 Das fakultative Praktikum ist zwischen der 1. und 2. Klasse und/oder in den Semesterferien oder in anderen Ferienzeiten in der Dauer von insgesamt 4 Wochen in einem Betrieb der Wirtschaft, der Verwaltung, des Tourismus oder der Ernährung abzuleisten.
 
 Bei ausreichender Relevanz, die von der Schule zu beurteilen ist, ist ein Vermerk über die Ablegung des fakultativen Praktikums in das Abschlussprüfungszeugnis aufzunehmen.
+
+### G. Deutschförderklasse
+
+### Pflichtgegenstände, Verbindliche Übung
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände, Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

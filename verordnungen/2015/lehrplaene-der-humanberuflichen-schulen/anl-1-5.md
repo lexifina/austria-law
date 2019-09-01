@@ -94,6 +94,30 @@ __________________
 
 10 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 
+F. Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen der Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe.
+
+4 Gemäß Stundentafel der Höheren Lehranstalt für wirtschaftliche Berufe.
+
 ## II. ALLGEMEINES BILDUNGSZIEL
 
 Die Höhere Lehranstalt für wirtschaftliche Berufe dient im Sinne der §§ 65 und 76 unter Bedachtnahme auf § 2 Schulorganisationsgesetz (SchOG) der Vermittlung höherer allgemeiner und fachlicher Bildung, die zur Ausübung gehobener Berufe in den Bereichen Wirtschaft (insbesondere im Bereich des gehobenen Dienstleistungssektors und des Service-Designs), Verwaltung (auch im Sozial-und Gesundheitsbereich), Ernährung, Tourismus (insbesondere Hotellerie und Gastronomie) und Kultur befähigt. Die Ausbildung an der Höheren Lehranstalt für wirtschaftliche Berufe führt zur Universitätsreife.
@@ -7566,7 +7590,7 @@ Die Schülerinnen und Schüler können
 
 ### Zeitlicher und sachlicher Rahmen:
 
-Zwischen dem III. und IV. Jahrgang im Ausmaß von mindestens 12 Wochen (Vollzeit) in Betrieben der Wirtschaft, der Verwaltung, des Tourismus oder der Ernährung.
+Zwischen dem III. und IV. Jahrgang im Ausmaß von 3 Monaten (Vollzeit) in Betrieben der Wirtschaft, der Verwaltung, des Tourismus oder der Ernährung.
 
 In begründeten Fällen sind auch Praktika in den Semesterferien oder in anderen Ferienzeiten zulässig, wobei diese in die Gesamtpraktikumsdauer einzurechnen sind.
 
@@ -7587,3 +7611,23 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+### F. Deutschförderklasse
+
+### Pflichtgegenstände, Verbindliche Übung
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VI Unterabschnitt D Z 1
+
+### 2. Religion
+
+Wie Abschnitt V
+
+### 3. Weitere Pflichtgegenstände, Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
