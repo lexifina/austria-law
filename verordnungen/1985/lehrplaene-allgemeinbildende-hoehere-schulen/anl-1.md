@@ -434,9 +434,11 @@ In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vo
 
 | Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
 
-| 5. und 6. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
+| 5. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
 
-| 7. | 250 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 eine mindestens 100-minütig |
+| 6. | 200 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 |
+
+| 7. | 200 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 eine mindestens 100-minütig |
 
 | 8. | 250 bis 400 | 2 bis 3 mindestens eine im 1. Semester | mindestens 50 eine mindestens 150-minütig |
 
@@ -674,7 +676,7 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40207245/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40214226/image001.png | – | – | 3-6 | IV |
 
 | Textiles Werken 4) |
 
@@ -748,7 +750,7 @@ __________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | – | – | 4 | IV |
 
 | Textiles Werken 2) |
 
@@ -962,7 +964,7 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1088,7 +1090,7 @@ _________________________
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 7-14 | IV |
+| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 7-14 | IV |
 
 | Textiles Werken 4) |
 
@@ -1162,7 +1164,7 @@ _____________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1436,7 +1438,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1444,7 +1446,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40207245/image002.png |
+| /Dokumente/Bundesnormen/NOR40214226/image002.png |
 
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 
@@ -1560,7 +1562,7 @@ ___________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1568,7 +1570,7 @@ ___________________
 
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
 
-| /Dokumente/Bundesnormen/NOR40207245/image003.png |
+| /Dokumente/Bundesnormen/NOR40214226/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 
@@ -1682,7 +1684,7 @@ _________________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40207245/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40207245/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214226/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214226/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1690,7 +1692,7 @@ _________________________
 
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
 
-| /Dokumente/Bundesnormen/NOR40207245/image003.png |
+| /Dokumente/Bundesnormen/NOR40214226/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 
@@ -6336,7 +6338,7 @@ Die verschiedenen Themenbereiche sind durch möglichst vielfältige Quellen zu e
 
 Leistungsfeststellung
 
-Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe die Vorlage und Bearbeitung der Aufgabenbereiche (rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“) in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen können, in der vorletzten und letzten Schulstufe zu erfolgen haben. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten voneinander unabhängige Aufgabenbereiche in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ### Bildungs- und Lehraufgabe, Lehrstoff:
 
@@ -8324,9 +8326,9 @@ Lernen mit medialer Unterstützung: Die Beschaffung, Verarbeitung und Bewertung 
 
 Lernen mit technologischer Unterstützung: Technologische Hilfsmittel sollen in allen Kompetenzbereichen sinnvoll zum Einsatz kommen. Sie müssen zumindest über grundlegende Funktionen zur Darstellung von Funktionen, Kurven und anderen geometrischen Objekten, zum symbolischen Umformen von Termen und Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- und Stammfunktionen, zur Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik verfügen. Sachgerechtes und sinnvolles Nutzen technologischer Hilfsmittel durch geplantes Vorgehen ist sicherzustellen. Die minimale Realisierung besteht im Einsatz entsprechender Hilfsmittel beim Lösen von Aufgaben und dem gelegentlichen Einsatz als didaktisches Werkzeug beim Erarbeiten neuer Inhalte. Die maximale Realisierung ist der sinnvolle Einsatz derartiger Technologien als Werkzeug beim Modellieren, Visualisieren und Experimentieren.
 
-Sicherung des Unterrichtsertrages/(schriftliche) Leitungsfeststellungen
+Sicherung des Unterrichtsertrages/(schriftliche) Leistungsfeststellungen
 
-Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zur vorletzten Schulstufe zwei voneinander unabhängige Aufgabenbereiche bezüglich „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können, in der vorletzten und letzten Schulstufe vorzulegen und zu bearbeiten sind. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
+Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten zwei voneinander unabhängige Aufgabenbereiche in zeitlicher Abfolge voneinander getrennt vorgelegt und behandelt werden können. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von Formelsammlungen, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben werden, oder von anderen geeigneten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
 
 ### Bildungs- und Lehraufgabe, Lehrstoff:
 
@@ -8396,17 +8398,17 @@ Funktionen
 
 - – Quadratische Funktionen der Form
 
-/Dokumente/Bundesnormen/NOR40207245/image004.png
+/Dokumente/Bundesnormen/NOR40214226/image004.png
 
   beschreiben und untersuchen können
 
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
 
-/Dokumente/Bundesnormen/NOR40207245/image005.png
+/Dokumente/Bundesnormen/NOR40214226/image005.png
 
   , f(x) =
 
-/Dokumente/Bundesnormen/NOR40207245/image006.png
+/Dokumente/Bundesnormen/NOR40214226/image006.png
 
   , abschnittweise definierte Funktionen
 
@@ -8418,29 +8420,29 @@ Trigonometrie
 
 - – sin(
 
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
 
   ), cos(
 
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
 
   ) und tan(
 
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
 
   ) definieren und am Einheitskreis darstellen können
 
 - – Gleichungen der Form sin(
 
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
 
   ) = c und cos(
 
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
 
   ) = c nach
 
-/Dokumente/Bundesnormen/NOR40207245/image007.png
+/Dokumente/Bundesnormen/NOR40214226/image007.png
 
   lösen können
 
@@ -8450,7 +8452,7 @@ Trigonometrie
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40207245/image008.png
+/Dokumente/Bundesnormen/NOR40214226/image008.png
 
 ²
 
@@ -8462,11 +8464,11 @@ Vektoren und analytische Geometrie in
 
 - – Geraden durch Parameterdarstellungen in
 
-/Dokumente/Bundesnormen/NOR40207245/image009.png
+/Dokumente/Bundesnormen/NOR40214226/image009.png
 
   ² und durch Gleichungen (Normalvektordarstellungen) in
 
-/Dokumente/Bundesnormen/NOR40207245/image009.png
+/Dokumente/Bundesnormen/NOR40214226/image009.png
 
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 
@@ -8496,45 +8498,45 @@ Reelle Funktionen
 
     - – Potenzfunktionen:
 
-/Dokumente/Bundesnormen/NOR40207245/image010.png
+/Dokumente/Bundesnormen/NOR40214226/image010.png
 
     - – Polynomfunktionen:
 
-/Dokumente/Bundesnormen/NOR40207245/image011.png
+/Dokumente/Bundesnormen/NOR40214226/image011.png
 
-/Dokumente/Bundesnormen/NOR40207245/image012.png
+/Dokumente/Bundesnormen/NOR40214226/image012.png
 
     - – Exponentialfunktionen:
 
-/Dokumente/Bundesnormen/NOR40207245/image013.png
+/Dokumente/Bundesnormen/NOR40214226/image013.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40207245/image014.png
+/Dokumente/Bundesnormen/NOR40214226/image014.png
 
     - – Logarithmusfunktionen:
 
-/Dokumente/Bundesnormen/NOR40207245/image015.png
+/Dokumente/Bundesnormen/NOR40214226/image015.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40207245/image016.png
+/Dokumente/Bundesnormen/NOR40214226/image016.png
 
     - – Winkelfunktionen:
 
-/Dokumente/Bundesnormen/NOR40207245/image017.png
+/Dokumente/Bundesnormen/NOR40214226/image017.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40207245/image018.png
+/Dokumente/Bundesnormen/NOR40214226/image018.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40207245/image019.png
+/Dokumente/Bundesnormen/NOR40214226/image019.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40207245/image020.png
+/Dokumente/Bundesnormen/NOR40214226/image020.png
 
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 
@@ -8548,7 +8550,7 @@ Reelle Funktionen
 
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
 
-/Dokumente/Bundesnormen/NOR40207245/image021.png
+/Dokumente/Bundesnormen/NOR40214226/image021.png
 
   , wobei A und B beliebige Mengen sind)
 
@@ -8556,11 +8558,11 @@ Folgen
 
 - – Zahlenfolgen als auf
 
-/Dokumente/Bundesnormen/NOR40207245/image022.png
+/Dokumente/Bundesnormen/NOR40214226/image022.png
 
   bzw.
 
-/Dokumente/Bundesnormen/NOR40207245/image022.png
+/Dokumente/Bundesnormen/NOR40214226/image022.png
 
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 
@@ -8584,11 +8586,11 @@ Reihen
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40207245/image008.png
+/Dokumente/Bundesnormen/NOR40214226/image008.png
 
 ³; Vektoren in
 
-/Dokumente/Bundesnormen/NOR40207245/image008.png
+/Dokumente/Bundesnormen/NOR40214226/image008.png
 
 n
 
@@ -8600,7 +8602,7 @@ n
 
 - – Vektoren in
 
-/Dokumente/Bundesnormen/NOR40207245/image009.png
+/Dokumente/Bundesnormen/NOR40214226/image009.png
 
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 
@@ -8716,7 +8718,7 @@ Grundlagen der Integralrechnung
 
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
 
-/Dokumente/Bundesnormen/NOR40207245/image023.png
+/Dokumente/Bundesnormen/NOR40214226/image023.png
 
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 
@@ -10046,7 +10048,7 @@ Die Ausrichtung des Unterrichts am aktuellen Stand der Wissenschaft verlangt, da
 
 ### Kompetenzmodell für Haushaltsökonomie und Ernährung
 
-Das Kompetenzmodell für Haushaltökonomie und Ernährung sieht fünf übergeordnete semesterübergreifende Kompetenzbereiche vor, die die Bildungsziele des Faches Haushaltsökonomie und Ernährung abbilden, diese sind nicht kompensierbar. In den einzelnen Semestern werden diese Kompetenzbereiche durch Teilkompetenzen genau beschrieben, die eine Verknüpfung von Handlung und Inhalt darstellen.
+Das Kompetenzmodell für Haushaltökonomie und Ernährung sieht fünf übergeordnete semesterübergreifende Kompetenzbereiche vor, die die Bildungsziele des Faches Haushaltsökonomie und Ernährung abbilden. In den einzelnen Semestern werden diese Kompetenzbereiche durch Teilkompetenzen genau beschrieben, die eine Verknüpfung von Handlung und Inhalt darstellen.
 
 ### Übergeordnete semesterübergreifende Kompetenzbereiche
 

@@ -558,7 +558,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | mindestens 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | mindestens 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -600,7 +600,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik | 2 | - | - | - | - | - | - | - | 2 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -636,7 +636,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik4 | mindestens 8 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | mindestens 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | mindestens 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -678,7 +678,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik4 | 2 | - | - | - | - | - | 3 | 3 | 8 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40207235/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -1330,7 +1330,7 @@ Die verschiedenen Themenbereiche sind durch möglichst vielfältige Quellen zu e
 
 Leistungsfeststellung
 
-Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles Anwendung. Dabei können bei mehrstündigen Schularbeiten bis zum 5. Modul die Vorlage und Bearbeitung der Aufgabenbereiche rezeptive Kompetenzen „Lese- und Hörverstehen“ sowie produktive Kompetenzen „Sprachverwendung im Kontext und Schreiben“ in der genannten Reihenfolge und in zeitlicher Abfolge voneinander getrennt erfolgen, in Modul 6 bis 8 haben sie getrennt voneinander zu erfolgen. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierter Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
+Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des Dritten Teiles Anwendung. Dabei können bei mehrstündigen Schularbeiten die Vorlage und Bearbeitung der einzelnen Aufgabenbereiche in zeitlicher Abfolge voneinander getrennt erfolgen. In den Fremdsprachen mit standardisierter Reifeprüfung ist die Verwendung von Hilfsmitteln nicht zulässig. In Fremdsprachen ohne standardisierte Reifeprüfung ist die Verwendung eines Wörterbuches zulässig, der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 Bei der Ersten lebenden Fremdsprache ist zu berücksichtigen, dass bei Studierenden an allgemein bildenden höheren Schulen für Berufstätige der Abschluss der 8. Schulstufe mitunter viele Jahre zurückliegt und das Kompetenzniveau A2 nicht in vollem Umfang vorausgesetzt werden kann. Aus diesem Grund dient das 1. Semester der Festigung und Vertiefung des Kompetenzniveaus A2.
 
@@ -2662,7 +2662,7 @@ Lernen mit technologischer Unterstützung: Technologische Hilfsmittel sollen in 
 
 Sicherung des Unterrichtsertrages/(schriftliche) Leitungsfeststellungen
 
-Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige (nicht verpflichtende) Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten bis zum 5. Kompetenzmodul zwei voneinander unabhängige Aufgabenbereiche bezüglich „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ vorgelegt und bearbeitet werden können, im 6., 7. und 8. Kompetenzmodul vorzulegen und zu bearbeiten sind. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
+Zur Sicherung des Unterrichtsertrages bieten sich Einzel-, Team- und Gruppenarbeiten, Projektarbeiten und regelmäßige (nicht verpflichtende) Hausübungen an. Für den Zeitrahmen von Schularbeiten findet der Abschnitt „Leistungsfeststellung“ des dritten Teiles mit der Maßgabe Anwendung, dass bei mehrstündigen Schularbeiten zwei voneinander unabhängige Aufgabenbereiche bezüglich „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ vorgelegt und bearbeitet werden können. Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von Formelsammlungen, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben werden, oder von anderen geeigneten Formelsammlungen und elektronische Hilfsmittel zulässig.
 
 Anzahl und Dauer von Schularbeiten:
 
@@ -2854,15 +2854,15 @@ Funktionsbegriff, Darstellungsformen, Eigenschaften
 
 Exponentialfunktion [
 
-/Dokumente/Bundesnormen/NOR40207235/image002.png
+/Dokumente/Bundesnormen/NOR40214229/image002.png
 
 bzw.
 
-/Dokumente/Bundesnormen/NOR40207235/image003.png
+/Dokumente/Bundesnormen/NOR40214229/image003.png
 
 mit
 
-/Dokumente/Bundesnormen/NOR40207235/image004.png
+/Dokumente/Bundesnormen/NOR40214229/image004.png
 
 ]
 
@@ -2882,11 +2882,11 @@ Sinusfunktion, Cosinusfunktion
 
 - - Grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge der Art f(x)=a
 
-/Dokumente/Bundesnormen/NOR40207235/image005.png
+/Dokumente/Bundesnormen/NOR40214229/image005.png
 
   sin(b
 
-/Dokumente/Bundesnormen/NOR40207235/image005.png
+/Dokumente/Bundesnormen/NOR40214229/image005.png
 
   x) als allgemeine Sinusfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
 
@@ -3016,9 +3016,9 @@ Integralrechnung
 
 - - Einfache Regeln des Integrierens kennen und anwenden : Potenzregel, Summenregel
 
-/Dokumente/Bundesnormen/NOR40207235/image006.png
+/Dokumente/Bundesnormen/NOR40214229/image006.png
 
-/Dokumente/Bundesnormen/NOR40207235/image007.png
+/Dokumente/Bundesnormen/NOR40214229/image007.png
 
   ; bestimmte Integrale von Polynomfunktionen ermitteln
 
