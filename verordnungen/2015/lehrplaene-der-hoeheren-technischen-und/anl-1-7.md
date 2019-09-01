@@ -120,6 +120,30 @@ _________________________
 
 8 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 
+Stundentafel der Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übung4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der Höheren Lehranstalt für Flugtechnik; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Flugtechnik.
+
+4 Wie Stundentafel der Höheren Lehranstalt für Flugtechnik.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Siehe Anlage 1.
@@ -2280,7 +2304,7 @@ Bereich Stress, Burnout:
 
 Eustress und Distress; Stressprävention, Burnout; fliegerische Entscheidungsprozesse.
 
-### _F. Unverbindliche Übung
+### F. Unverbindliche Übung
 
 ### BEWEGUNG UND SPORT
 
@@ -2289,3 +2313,23 @@ Siehe BGBl. Nr. 37/1989 idgF.
 ### G. Förderunterricht
 
 Siehe Anlage 1.
+
+### H. Deutschförderklasse
+
+### Pflichtgegenstände
+
+### 1. Deutsch in der Deutschförderklasse
+
+Siehe Anlage 1.
+
+### 2. Religion
+
+Siehe Anlage 1.
+
+### 3. Weitere Pflichtgegenstände und Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übung
+
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

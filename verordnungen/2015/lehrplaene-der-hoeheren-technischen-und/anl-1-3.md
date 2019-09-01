@@ -134,6 +134,32 @@ ______________________________
 
 11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 
+Stundentafel der Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand des alternativen Ausbildungsschwerpunktes, Verbindliche Übung |
+
+| 4. Pflichtgegenstände des alternativen Ausbildungsschwerpunktes1 |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übung4 |
+
+_______________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände des alternativen Ausbildungsschwerpunktes gemäß der Stundentafel der Höheren Lehranstalt für Biomedizin- und Gesundheitstechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände des alternativen Ausbildungsschwerpunktes erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände des alternativen Ausbildungsschwerpunktes entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände des alternativen Ausbildungsschwerpunktes ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Biomedizin- und Gesundheitstechnik.
+
+4 Wie Stundentafel der Höheren Lehranstalt für Biomedizin- und Gesundheitstechnik.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Siehe Anlage 1.
@@ -4121,3 +4147,27 @@ Siehe BGBl. Nr. 37/1989 idgF.
 ### G. Förderunterricht
 
 Siehe Anlage 1.
+
+### H. Deutschförderklasse
+
+### Pflichtgegenstände
+
+### 1. Deutsch in der Deutschförderklasse
+
+Siehe Anlage 1.
+
+### 2. Religion
+
+Siehe Anlage 1.
+
+### 3. Weitere Pflichtgegenstände und Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### 4. Pflichtgegenstände des alternativen Ausbildungsschwerpunktes
+
+Für die Pflichtgegenstände des alternativen Ausbildungsschwerpunktes sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übung
+
+Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
