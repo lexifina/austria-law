@@ -336,6 +336,32 @@ ____________________
 
 6 Siehe V. Abschnitt Schulautonome Lehrplanbestimmungen.
 
+Stundentafel der Deutschförderklasse
+
+| Pflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände4 |
+
+| Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) gemäß der Stundentafel der Handelsakademie Digital Business; die Festlegung der weiteren Pflichtgegenstände erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Handelsakademie Digital Business.
+
+4 Wie Stundentafel der Handelsakademie Digital Business.
+
 ### V. Schulautonome Lehrplanbestimmungen
 
 Der Pflichtgegenstand Religion ist von schulautonomen Gestaltungsmöglichkeiten ausgenommen.
@@ -6747,3 +6773,21 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie im jeweiligen Jahrgang des entsprechenden Pflichtgegenstandes, unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+## F. Deutschförderklasse
+
+## 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage A1 Abschnitt VII Unterabschnitt F Z 1
+
+## 2. Religion
+
+Wie Abschnitt VI
+
+## 3. Weitere Pflichtgegenstände
+
+Für die weiteren Pflichtgegenstände sind sowohl die Bildungs- und Lehraufgabe als auch der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A.1 und A.2 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+## Freigegenstände und unverbindliche Übungen
+
+Für die Freigegenstände und unverbindliche Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
