@@ -124,6 +124,30 @@ ___________________________
 
 7 Festlegung durch schulautonome Lehrplanbestimmungen (vgl. Abschnitt III).
 
+Stundentafel der Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übungen1 | x2 | Einstufung wie entsprechender Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Bildungsanstalt für Sozialpädagogik; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übungen entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Bildungsanstalt für Sozialpädagogik.
+
+4 Wie Stundentafel der Bildungsanstalt für Sozialpädagogik.
+
 ### II. ALLGEMEINES BILDUNGSZIEL
 
 Die Bildungsanstalten für Sozialpädagogik haben gemäß § 80 Abs. 1 und unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes (SchOG) die Aufgabe, den Schülerinnen und Schülern höhere sozialpädagogische Bildung sowie jene Berufsgesinnung, Berufswissen und Berufskönnen zu vermitteln, das für die Erziehungsaufgaben in Horten, Heimen, Tagesheimstätten und im Betreuungsteil ganztägiger Schulformen sowie in der außerschulischen Jugendarbeit und in anderen sozialpädagogischen Berufsfeldern erforderlich sind und sie zur Universitätsreife zu führen.
@@ -10597,3 +10621,21 @@ Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene
 ### Lehrstoff:
 
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+## D. Unterrichtsgegenstände in der Deutschförderklasse
+
+### 1. Deutsch in der Deutschförderklasse
+
+Wie Anlage 1 Abschnitt VII Unterabschnitt F Z 1
+
+### 2. Religion
+
+Wie Abschnitt VI
+
+### 3. Weitere Pflichtgegenstände und Verbindliche Übungen
+
+Für die weiteren Pflichtgegenstände und die verbindlichen Übungen sind sowohl die Bildungs- und Lehraufgabe als auch der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind sowohl die Bildungs- und Lehraufgabe als auch der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
