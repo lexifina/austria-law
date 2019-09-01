@@ -14,7 +14,7 @@
 
 | Schriftführer/in (je Teilprüfung) | 0,3 |
 
-| 2. Externistenprüfungen für die Neue Mittelschule, die Hauptschule und die Polytechnische Schule (§ 42 SchUG): |
+| 2. Externistenprüfungen für die Neue Mittelschule und die Polytechnische Schule (§ 42 SchUG): |
 
 | Vorsitzende/r (je Teilprüfung) | 0,3 |
 
@@ -224,7 +224,7 @@
 
 | fachkundige/r Beisitzer/in als Schriftführer/in | 1,1 |
 
-| III. | Berufsbildende mittlere und höhere Schulen einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten (sowie die entsprechenden Schulen für Berufstätige): |
+| III. | Berufsbildende mittlere und höhere Schulen einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten und der land- und forstwirtschaftlichen Fachschulen (sowie die entsprechenden Schulen für Berufstätige): |
 
 | 1. Hauptprüfung der Reife- und Diplomprüfung (§§ 34 ff SchUG bzw. §§ 33 ff SchUG-BKV): |
 
@@ -429,6 +429,28 @@
 | für den mündlichen Teil | 2,1 |
 
 | für den schriftlichen, grafischen oder praktischen Teil | 2,8 |
+
+| 5a. Abschlussprüfungen für land- und forstwirtschaftliche Fachschulen |
+
+| Vorsitzende/r (je Teilprüfung) | 0,6 |
+
+| Schulleiter/in oder ein/e von der Schulleitung zu bestellende/r Abteilungsvorständin oder Abteilungsvorstand oder Lehrperson (je Teilprüfung) | 0,5 |
+
+| Schriftführerin oder Schriftführer (Klassenvorständin oder Klassenvorstand oder eine von der Schulleitung zu bestellende Lehrperson) (je Teilprüfung) | 0,6 |
+
+| Prüfer/in: |
+
+| für den schriftlichen oder praktischen Teil | 6,3 |
+
+| für den mündlichen Teil | 3,5 |
+
+| für den mündlichen Teil bei Bestellung einer zweiten Prüferin oder eines zweiten Prüfers anstelle einer Beisitzerin oder eines Beisitzers (je Prüfer/in) | 2,7 |
+
+| für die mündliche Kompensationsprüfung | 3,5 |
+
+| Beisitzer/in (je Teilprüfung) | 1,8 |
+
+| Korrektur der abschließenden Arbeit einschließlich Präsentation und Diskussion | 9,7 |
 
 | 6. Eignungsprüfungen und Einstufungsprüfungen an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik sowie die entsprechenden Schulen für Berufstätige (§ 3 Abs. 6, §§ 6 ff, § 26 Abs. 3 SchUG bzw. § 5 Abs. 3, §§ 9 ff und § 13 Abs. 2 SchUG-BKV): |
 
