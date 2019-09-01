@@ -362,7 +362,7 @@
 
 | ALTLAST W29: Gaswerk Erdberg |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Landstraße Wien, Landstraße Landstraße (01006) 2224/3 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer*): | Landstraße Wien, Landstraße Landstraße (01006) 2224/3, 2224/4, 2224/5, 2224/6, 2224/7, 2224/8, 2224/9, 2224/10, 2224/11, 2224/19, 2224/20, 2224/24, 2224/30 |
 
 | Art der Altlast: | Altstandort |
 
@@ -371,6 +371,8 @@
 | Prioritätenklasse: | – |
 
 | Datum der Prioritätenklassifizierung: | – |
+
+| *) Mit der Verordnung BGBl. II Nr. 272/2019 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 2224/4, 2224/5, 2224/6, 2224/7, 2224/8, 2224/9, 2224/10, 2224/11, 2224/19, 2224/20, 2224/24 und 2224/30 wurden ergänzt. |
 
 | ALTLAST W30: Frachtenbahnhof Praterstern – Bereich Ölgasanstalt |
 
@@ -395,3 +397,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST W32: Teerproduktefabrik Posnansky |
+
+| Bezirk: | Wien 21., Floridsdorf |
+
+| Gemeinde: | Wien |
+
+| Katastralgemeinde: | Strebersdorf (01617) |
+
+| Grundstücksnummern: | .159/4, .266, 762/5, 762/6, 784, 1034 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 01.09.2019 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |

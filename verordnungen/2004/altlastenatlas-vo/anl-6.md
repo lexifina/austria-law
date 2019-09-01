@@ -451,3 +451,21 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.2.2015 |
+
+| ALTLAST ST32: Halde Schrems |
+
+| Bezirk: | Graz-Umgebung |
+
+| Gemeinde: | Frohnleiten |
+
+| Katastralgemeinde: | Schrems (63026) |
+
+| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 39/2, 39/4, 42/2, 42/3, 42/4, 42/5, 42/6, 42/7, 42/10, 43/2, 43/3, 43/4, 45/2, 61/1, 61/2, 66, 68, 70/1, 70/2, 70/3, 72, 73/1, 73/2, 74/1, 74/2, 77/2, 83/2, 83/3, 89/1, 89/2, 89/3, 89/4, 89/5, 89/6, 89/7, 89/8, 89/9, 89/10, 90, 93, 99/2, 99/4, 102, 103, 104/2, 107/1, 107/2, 108, 109/1, 109/3, 110/1, 110/2, 110/4, 110/11, 111, 112/2, 113/2, 113/4, 117/2, 117/3, 117/4, 495/1, 495/2, 496/1, 497/1, 497/2, 498, 499/1, 499/2, 500/1, 500/3, 500/4, 504/2, 505, 510/1, 513/2, 513/4, .11, .12/1, .13, .21, .23, .25, .26, .27/1, .33, .40, .44, .73/1, .73/2, .73/3, .74/2, .125, .126, .128, .135, .136 Gschwendt (63008) 88/5, 88/9, 100/1, 100/2, .18/1, .18/2 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 01.09.2019 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |

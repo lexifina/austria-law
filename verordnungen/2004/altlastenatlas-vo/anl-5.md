@@ -186,15 +186,21 @@
 
 | ALTLAST S15: Schießplatz Glanegg |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Salzburg-Umgebung Grödig Glanegg (56512) 457/1, 459/1, 462/1, 463/2, 470/3, 492/1, 492/2 Grödig (56515) 436/2 |
+| Bezirk: | Salzburg-Umgebung |
+
+| Gemeinde: | Grödig |
+
+| Katastralgemeinde: | Glanegg (56512) |
+
+| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 457/1, 459/1, 462/1, 463/2, 470/3, 492/1, 492/2 Grödig (56515) 436/2 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.07.2016 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 | ALTLAST S16: Metallwarenfabrik Wallpach |
 
@@ -219,3 +225,21 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST S18: Mineralölkontamination Köchlgrube |
+
+| Bezirk: | Salzburg-Umgebung |
+
+| Gemeinde: | Wals-Siezenheim |
+
+| Katastralgemeinde: | Siezenheim I (56542) |
+
+| Grundstücksnummern: | 987/1, 987/3, 987/4 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 01.09.2019 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |

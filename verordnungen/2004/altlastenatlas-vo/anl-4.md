@@ -988,15 +988,15 @@
 
 | Katastralgemeinde: | Lustenau (45204) |
 
-| Grundstücksnummern: | 1599/1, 1599/2, 1599/3, 1599/4, 1599/5, 1600/1, 1600/2, 1600/3, 1600/4, 1600/5, 1600/6, 1600/7 |
+| Grundstücksnummern: | 1598/1, 1599/1, 1599/3, 1599/4, 1599/5, 1600/1, 1600/2, 1600/3, 1600/4, 1601/2, 1601/4 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 23.6.2003 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 5.9.2003 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 | ALTLAST O60: Putzerei Exclusiv Schwab |
 
@@ -1048,15 +1048,15 @@
 
 | Katastralgemeinde: | Lustenau (45204) |
 
-| Grundstücksnummern: | 268/18 |
+| Grundstücksnummern: | 245/24, 245/46, 253/5, 254, 256/1, 257/3, 258/2, 268/18, 1310/1, 1389 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 22.12.2003 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.3.2006 |
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
 
 | ALTLAST O64: Kitzmantel |
 
@@ -1337,3 +1337,39 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
+
+| ALTLAST O82: Gaswerk Steyr |
+
+| Bezirk: | Steyr (Stadt) |
+
+| Gemeinde: | Steyr |
+
+| Katastralgemeinde: | Steyr (49233) |
+
+| Grundstücksnummern: | 491/2, 500/1, 500/2, 1398/4 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 01.09.2019 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
+
+| ALTLAST O83: Frachtenbahnhof Linz – Teilbereich Nord |
+
+| Bezirk: | Linz |
+
+| Gemeinde: | Linz |
+
+| Katastralgemeinde: | Lustenau (45204) |
+
+| Grundstücksnummern: | 1308/1, 1308/52, 1308/61, 1308/62, 1308/68, 1308/70 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 01.09.2019 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |

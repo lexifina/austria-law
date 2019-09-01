@@ -1371,3 +1371,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.02.2019 |
+
+| ALTLAST N86: Teerablagerungen Kromag |
+
+| Bezirk: | Baden |
+
+| Gemeinde: | Enzesfeld – Lindabrunn |
+
+| Katastralgemeinde: | Enzesfeld (04307) |
+
+| Grundstücksnummern: | 698/1 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 01.09.2019 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 01.09.2019 |
