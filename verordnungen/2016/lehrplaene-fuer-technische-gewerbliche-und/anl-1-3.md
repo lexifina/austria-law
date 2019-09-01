@@ -110,6 +110,30 @@ ___________________
 
 3 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 
+Stundentafel der Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtsemesterwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der 3,5-jährigen Fachschule für Büchsenmacher; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Semesterwochenstunden der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergeben sich aus der Differenz zur Gesamtsemesterwochenstundenzahl.
+
+3 Die Gesamtsemesterwochenstundenzahl entspricht jener des jeweiligen Semesters gemäß der Stundentafel der 3,5-jährigen Fachschule für Büchsenmacher.
+
+4 Wie Stundentafel der 3,5-jährigen Fachschule für Büchsenmacher.
+
 ### LEHRPLAN DER FACHSCHULE FÜR BÜCHSENMACHER
 
 ### mit Betriebspraxis
@@ -225,6 +249,30 @@ ________________
 3 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+
+Stundentafel der Deutschförderklasse
+
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+
+| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+
+| 2. Religion | 2 | (III) |
+
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Verbindliche Übung |
+
+| Gesamtsemesterwochenstundenzahl | x3 |
+
+| Freigegenstände und Unverbindliche Übungen4 |
+
+______________________________
+
+1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) sowie die verbindliche Übung gemäß der Stundentafel der 4-jährigen Fachschule für Büchsenmacher; die Festlegung der weiteren Pflichtgegenstände sowie der verbindlichen Übung erfolgt durch die Schulleitung.
+
+2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände sowie die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Semesterwochenstunden der weiteren Pflichtgegenstände sowie der verbindlichen Übung ergeben sich aus der Differenz zur Gesamtsemesterwochenstundenzahl.
+
+3 Die Gesamtsemesterwochenstundenzahl entspricht jener des jeweiligen Semesters gemäß der Stundentafel der 4-jährigen Fachschule für Büchsenmacher.
+
+4 Wie Stundentafel der 4-jährigen Fachschule für Büchsenmacher.
 
 ## II. ALLGEMEINES BILDUNGSZIEL
 
@@ -1355,3 +1403,23 @@ Praktische und theoretische Ausbildung in den Kategorien „B“ (genehmigungspf
 ### G. Förderunterricht
 
 Siehe Anlage 1.
+
+### H. Deutschförderklasse
+
+### Pflichtgegenstände
+
+### 1. Deutsch in der Deutschförderklasse
+
+Siehe Anlage 1.
+
+### 2. Religion
+
+Siehe Anlage 1.
+
+### 3. Weitere Pflichtgegenstände und Verbindliche Übung
+
+Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt A bis C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+### Freigegenstände und Unverbindliche Übungen
+
+Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt IX Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
