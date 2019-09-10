@@ -40,17 +40,19 @@
 
 | 4. | Flugtriebwerke | – | – | – | 3 | 5 | 8 | I |
 
-| 5. | Elektrotechnik, Elektronik und Avionik | – | 3 | 2 | 4 | 5 | 14 | I |
+| 5. | Elektrotechnik und Elektronik | – | 2 | 3 | 2 | – | 7 | I |
 
-| 6. | Laboratorium | – | – | – | 3 | 4 | 7 | I |
+| 6. | Radionavigation, Flugregelung und Flugmesstechnik | – | – | – | 2 | 5 | 7 | I |
 
-| 7. | Werkstätte und Produktionstechnik5 | 7 | 8 | 7 | 3 | – | 25 | III bzw. IV |
+| 7. | Laboratorium | – | – | – | 3 | 4 | 7 | I |
+
+| 8. | Werkstätte und Produktionstechnik5 | 7 | 8 | 7 | 3 | – | 25 | III bzw. IV |
 
 | C. | Verbindliche Übung |
 
 | Soziale und personale Kompetenz6 | 2(2) | – | – | – | – | 2 | III |
 
-| Gesamtwochenstundenzahl | 35 | 38 | 38 | 38 | 36 | 185 |
+| Gesamtwochenstundenzahl | 35 | 37 | 39 | 38 | 36 | 185 |
 
 | D. | Pflichtpraktikum | mindestens 8 Wochen in der unterrichtsfreien Zeit vor Eintritt in den V. Jahrgang |
 
@@ -1250,7 +1252,7 @@ Bereich Triebwerkssysteme:
 
 Treibstoffsysteme und deren Komponenten; Hilfsturbine und dazugehörige Steuereinheit; Brandschutz.
 
-### 5. ELEKTROTECHNIK, ELEKTRONIK UND AVIONIK
+### 5. ELEKTROTECHNIK UND ELEKTRONIK
 
 II. Jahrgang:
 
@@ -1336,7 +1338,7 @@ Bereich Elektronik
 
 Bereich Elektronik:
 
-Halbleiterwerkstoffe, Halbleiterbauelemente (Dioden, Transistoren–Emitterschaltung und Thyristoren); Operationsverstärker; Leistungselektronik (Gleichrichter, Umrichter, Wechselrichter, Netzgeräte).
+Halbleiterwerkstoffe, Halbleiterbauelemente (Dioden, Transistoren-Emitterschaltung und Thyristoren); Operationsverstärker; Leistungselektronik (Gleichrichter, Umrichter, Wechselrichter, Netzgeräte).
 
 IV. Jahrgang:
 
@@ -1366,18 +1368,6 @@ Bereich Digitaltechnik
 
 - – Schaltungen entwickeln.
 
-Bereich Avionik
-
-- – die in der Luftfahrt gängigen Navigationsverfahren beschreiben;
-
-- – die technischen Vorschriften für Sende- und Empfangsanlagen beschreiben.
-
-Bereich Flugbetrieb und Meteorologie
-
-- – die Flugsicherung der nationalen und internationalen Institutionen beschreiben sowie die grundlegenden Vorschriften für den Betrieb von Luftfahrzeugen nennen;
-
-- – die Gefahren und Einflüsse der Atmosphäre auf die Kommunikations- und Navigationssysteme beschreiben.
-
 ### Lehrstoff:
 
 Bereich Messtechnik:
@@ -1387,14 +1377,6 @@ Analoge Messtechnik (analoge Messwerke und Messgeräte); digitale Messtechnik (L
 Bereich Digitaltechnik:
 
 Logische Verknüpfungen, Wahrheitstabelle, Vereinfachung von logischen Gleichungen mit den Gesetzen der Schaltalgebra (Anwendung der De Morganschen Regel), rechnerische Lösung von Beispielen, Auswahl von handelsüblichen Bauelementen und Konstruktion einer Schaltung.
-
-Bereich Avionik:
-
-Grundlagen der Navigation, Erde als Bezugskörper, Karten, Kursarten und Peilungen.
-
-Bereich Flugbetrieb und Meteorologie:
-
-Grundlagen der Meteorologie, meteorologische Gefahren im Flugbetrieb, meteorologische Navigation.
 
 8. Semester – Kompetenzmodul 8:
 
@@ -1414,6 +1396,58 @@ Bereich Steuern und Regeln
 
 - – die wichtigsten Steuerungsglieder erklären.
 
+### Lehrstoff:
+
+Bereich Sensorik:
+
+Aktive und passive Sensoren; analoge, digitale und binäre Sensoren.
+
+Bereich Steuern und Regeln:
+
+Funktionsweise von mechanischen, pneumatischen, hydraulischen und elektrischen Steuerungen erklären.
+
+### 6. RADIONAVIGATION, FLUGREGELUNG UND FLUGMESSTECHNIK
+
+IV. Jahrgang:
+
+7. Semester – Kompetenzmodul 7:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Avionik
+
+- – die in der Luftfahrt gängigen Navigationsverfahren beschreiben;
+
+- – die technischen Vorschriften für Sende- und Empfangsanlagen beschreiben.
+
+Bereich Flugbetrieb und Meteorologie
+
+- – die Flugsicherung der nationalen und internationalen Institutionen beschreiben sowie die grundlegenden Vorschriften für den Betrieb von Luftfahrzeugen nennen;
+
+- – die Gefahren und Einflüsse der Atmosphäre auf die Kommunikations- und Navigationssysteme beschreiben.
+
+### Lehrstoff:
+
+Bereich Avionik:
+
+Grundlagen der Navigation, Erde als Bezugskörper, Karten, Kursarten und Peilungen.
+
+Bereich Flugbetrieb und Meteorologie:
+
+Grundlagen der Meteorologie, meteorologische Gefahren im Flugbetrieb, meteorologische Navigation.
+
+8. Semester – Kompetenzmodul 8:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Steuern und Regeln
+
+- – die wichtigsten Steuerungsglieder erklären.
+
 Bereich Avionik
 
 - – die technischen Vorschriften für Sende- und Empfangsanlagen beschreiben und anwenden.
@@ -1425,10 +1459,6 @@ Bereich Flugbetrieb und Meteorologie
 - – die Gefahren und Einflüsse der Atmosphäre auf die Kommunikations- und Navigationssysteme beschreiben.
 
 ### Lehrstoff:
-
-Bereich Sensorik:
-
-Aktive und passive Sensoren; analoge, digitale und binäre Sensoren.
 
 Bereich Steuern und Regeln:
 
@@ -1540,9 +1570,9 @@ Gerichtete und ungerichtete Funkfeuer (VOR, NDB), Entfernungsmessung (DME), Trä
 
 Bereich Flugbetrieb und Meteorologie:
 
-Wetterradar, sichtunterstützende Systeme, Landesysteme (ILS, MLS),
+Wetterradar, sichtunterstützende Systeme, Landesysteme (ILS, MLS).
 
-### 6. LABORATORIUM
+### 7. LABORATORIUM
 
 ### Bildungs- und Lehraufgabe aller Bereiche:
 
@@ -1674,7 +1704,7 @@ Laboratorium Triebwerke:
 
 Aufnahme von Kennwerten und Kennlinien sowie Erstellung von Kennfeldern an Flugtriebwerken.
 
-### 7. WERKSTÄTTE UND PRODUKTIONSTECHNIK
+### 8. WERKSTÄTTE UND PRODUKTIONSTECHNIK
 
 ### Bildungs- und Lehraufgabe aller Bereiche:
 

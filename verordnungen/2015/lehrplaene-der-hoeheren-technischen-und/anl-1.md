@@ -18,7 +18,7 @@ Diesem zweifachen Bildungsauftrag entsprechend sind in den Lehrplänen für die 
 
 - – die Fähigkeit, Sachverhalte adressatenbezogen darzustellen, eigene Lern- und Arbeitsprozesse auch unter nicht vorhersehbaren Bedingungen zu steuern und zu beaufsichtigen sowie Verantwortung für die Überprüfung und Entwicklung der eigenen Leistung und der Leistung anderer Personen zu übernehmen (Soziale und Personale Kompetenz);
 
-- – durch integriertes Fremdsprachenlernen insbesondere im Fachbereich (Content and Language Integrated Learning – CLIL) das für das selbstständige und unselbstständige Berufsleben erforderliche Sprachwissen und die Fähigkeit der korrekten Sprachanwendung (Fremdsprachenkompetenz).
+- – durch integriertes Fremdsprachenlernen insbesondere im Fachbereich (Content and Language Integrated Learning – CLIL) das für das selbstständige und unselbstständige Berufsleben erforderliche Sprachwissen und die Fähigkeit der praxisgerechten Sprachanwendung (Fremdsprachenkompetenz).
 
 Nach Abschluss einer Höheren technischen oder gewerblichen Lehranstalt besitzen die Absolventinnen und Absolventen im Besonderen
 
@@ -244,7 +244,7 @@ Im Bereich „Schreiben“ wird folgendes Lernergebnis erreicht:
 
 ### Allgemeine Bestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der gehobenen Berufe auf technischem, gewerblichem und kunstgewerblichem Gebiet, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1b Schulorganisationsgesetz) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Die Nutzung dieser Freiräume hat auf der Grundlage eines Konzeptes zu erfolgen. Das Konzept hat die Anforderungen des regionalen Umfelds, insbesondere aber die Erfordernisse des Arbeitsmarktes im Bereich der gehobenen Berufe auf technischem, gewerblichem und kunstgewerblichem Gebiet, die Bedürfnisse der Schülerinnen und Schüler, der Schulpartner insgesamt sowie die personellen und materiellen Möglichkeiten des Schulstandortes zu berücksichtigen.
 
 Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das fachbezogene Qualifikationsprofil, die damit verbundenen Berechtigungen, die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens sowie die Erfüllung der Bildungs- und Lehraufgaben Bedacht zunehmen.
 
@@ -280,7 +280,7 @@ Die Bezeichnung der schulautonomen Schwerpunktsetzung hat jedenfalls abweichend 
 
 ### Bestimmungen bezüglich integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL)
 
-Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (vorzugsweise in fachtheoretischen Pflichtgegenständen, aber auch in allgemein bildenden und fachpraktischen Pflichtgegenständen, ausgenommen jedoch die Pflichtgegenstände „Religion“, „Deutsch“ und „Englisch“) ab dem III. Jahrgang mindestens 72 Unterrichtsstunden pro Jahrgang in Abstimmung mit dem Pflichtgegenstand „Englisch“ in englischer Sprache zu unterrichten. Die Festlegung der Pflichtgegenstände und des Stundenausmaßes in den einzelnen Pflichtgegenständen und Jahrgängen hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Dasselbe gilt für den Freigegenstand „Zweite lebende Fremdsprache“. Unberührt bleibt die Möglichkeit der Anordnung einer lebenden Fremdsprache als Unterrichtssprache gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes.
+Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (vorzugsweise in fachtheoretischen Pflichtgegenständen, aber auch in allgemein bildenden und fachpraktischen Pflichtgegenständen, ausgenommen jedoch die Pflichtgegenstände „Religion“, „Deutsch“ und „Englisch“) im III. und IV. Jahrgang mindestens 72 Unterrichtsstunden pro Jahrgang, im V. Jahrgang mindestens 40 Unterrichtsstunden pro Jahrgang, in Abstimmung mit dem Pflichtgegenstand „Englisch“ gleichmäßig über das Schuljahr verteilt in englischer Sprache zu unterrichten. Im I. und II. Jahrgang können bis zu 36 Unterrichtsstunden pro Jahrgang in Abstimmung mit dem Pflichtgegenstand „Englisch“ in englischer Sprache unterrichtet werden. Die Festlegung der Pflichtgegenstände und des Stundenausmaßes in den einzelnen Pflichtgegenständen und Jahrgängen hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Dasselbe gilt für den Freigegenstand „Zweite lebende Fremdsprache“. Unberührt bleibt die Möglichkeit der Anordnung einer lebenden Fremdsprache als Unterrichtssprache gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes.
 
 ### Richtlinien für die Bildungs- und Lehraufgabe sowie die didaktischen Grundsätze
 
@@ -326,7 +326,7 @@ Offene Lehr- und Lernformen sowie projektorientiertes Arbeiten und integriertes 
 
 ### Integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL):
 
-Unter „Content and Language Integrated Learning (CLIL)“ versteht man die Verwendung der Fremdsprache zur integrativen Vermittlung von Lehrinhalten und Sprachkompetenz außerhalb des Unterrichts im Pflichtgegenstand „Englisch“ unter Einbindung von Elementen der Fremdsprachendidaktik. Dasselbe gilt für den Freigegenstand „Zweite lebende Fremdsprache“. Wegen der Bedeutung der Fremdsprachenkompetenz für die berufliche Praxis sind Unterrichtssequenzen mit CLIL von großer Wichtigkeit. Die Vermittlung der Fremdsprachenkompetenz hat integrativ so zu erfolgen, dass sowohl im fachlichen als auch im sprachlichen Bereich die Schülerinnen und Schüler bei der Herausbildung von Wissen und Fähigkeiten einerseits, als auch sprachlicher und kommunikativer Kompetenzen andererseits unterstützt werden und damit die Beschäftigungsfähigkeit der Schülerinnen und Schüler in einem globalisierten Arbeitsmarkt gestärkt wird. Um zu vermeiden, das Schülerinnen und Schülern mit geringen Fremdsprachenkompetenzen durch den Einsatz von CLIL der Erfolg im Fachgebiet erschwert wird, ist besonderes Augenmerk auf methodisch korrekte Anwendung des CLIL-Konzeptes zu legen.
+Unter „Content and Language Integrated Learning (CLIL)“ versteht man die Verwendung der Fremdsprache zur integrativen Vermittlung von Lehrinhalten und Sprachkompetenz außerhalb des Unterrichts im Pflichtgegenstand „Englisch“ unter Einbindung von Elementen der Fremdsprachendidaktik. Dasselbe gilt für den Freigegenstand „Zweite lebende Fremdsprache“. Wegen der Bedeutung der Fremdsprachenkompetenz für die berufliche Praxis sind Unterrichtssequenzen mit CLIL von großer Wichtigkeit. Die Vermittlung der Fremdsprachenkompetenz hat integrativ so zu erfolgen, dass sowohl im fachlichen als auch im sprachlichen Bereich die Schülerinnen und Schüler bei der Herausbildung von Wissen und Fähigkeiten einerseits, als auch sprachlicher und kommunikativer Kompetenzen andererseits unterstützt werden und damit die Beschäftigungsfähigkeit der Schülerinnen und Schüler in einem globalisierten Arbeitsmarkt gestärkt wird. Um zu vermeiden, dass Schülerinnen und Schülern durch den Einsatz von CLIL der Erfolg im Fachgebiet erschwert wird, ist CLIL in seiner gesamten methodischen und didaktischen Vielfalt anzuwenden.
 
 ### Unterrichtstechnologie:
 
@@ -372,17 +372,13 @@ Die sprachliche Kommunikation hat in ausgewogener Weise die private, öffentlich
 
 ### Didaktische Grundsätze des Pflichtgegenstandes Angewandte Mathematik:
 
-Die Standardisierung in Hinblick auf abschließende Prüfungen stellt die Vereinheitlichung der qualitativen Anforderungen an die Kandidatinnen und Kandidaten in den Mittelpunkt. Sie soll in jedem Fall ein vergleichbares Maß an Kompetenzen der Absolventinnen und Absolventen auf deren weiterem Lebensweg sicherstellen.
+Der Unterricht im Pflichtgegenstand „Angewandte Mathematik“ soll der Unterricht ausgehend von einer grundlegenden, nachhaltigen Kompetenzvermittlung auch bei zunehmender Komplexität in anwendungsspezifische und aktuelle Inhalte vertiefen. Dabei ist auf die Anforderungen der standardisierten Reife- und Diplomprüfung sowohl im Prüfungsgebiet „Angewandte Mathematik“ als auch in anderen Prüfungsgebieten mit mathematischen, naturwissenschaftlichen und technischen Anforderungen Bedacht zu nehmen.
 
-Der neue Ansatz fördert die Reflexion über grundlegende mathematische Fragen im Unterricht und wirkt somit unmittelbar qualitätssichernd auf den Unterricht.
+Der Pflichtgegenstand „Angewandte Mathematik“ soll in Bezug auf das fachbezogene Qualifikationsprofil und der damit verbunden beruflichen Qualifikation die mathematischen Grundlagen, Verfahren und Methoden für den Unterricht in den fachtheoretischen und fachpraktischen Pflichtgegenständen sowie für einen weiterführenden Bildungsweg vermitteln.
 
-Hauptziel ist die Sicherstellung der Ausbildungsqualität. Der Lehrplan muss den Nachweis ermöglichen, dass die Absolventinnen und Absolventen das erforderliche Maß an Kompetenz für das der technisch–gewerblichen Schulen entsprechende Ausbildungsziel erreichen.
+Um die Lehrstoffe nachhaltig zu sichern, sind ausreichend Übungs- und Wiederholungsphasen in allen Jahrgängen vorzusehen. Neu erworbenes Wissen ist stets in Kontext zu bereits früher erworbenem Wissen zu stellen. Bei der Planung und Vorbereitung des Unterrichts ist besonderes Augenmerk auf eine methodisch-didaktische Aufbereitung der Unterrichtseinheiten zu legen.
 
-Im Bereich des hochdifferenzierten Bildungssystems der Berufsbildung werden die Gemeinsamkeiten analysiert und herausgearbeitet und nach Maßgabe der Möglichkeiten in einheitlichen Aufgabenstellungen umgesetzt. Dies führt zu einer Zweiteilung der Aufgabenstellungen.
-
-Der Lehrplan stellt dadurch sicher, dass die Absolventinnen und Absolventen den spezifischen Erfordernissen des jeweils angestrebten Berufsfelds gerecht werden und dieses auch abprüft. Damit werden die Berufsberechtigungen, die in den einzelnen Schulformen der berufsbildenden höheren Schulen vergeben werden, sichergestellt.
-
-Somit sind Aufgabenstellungen in „Angewandter Mathematik“ auf Basis vergleichbarer Kompetenzen und eines gemeinsamen verständlichen Kontexts für alle berufsbildenden Schulformen einheitlich.
+Die in der Praxis üblichen Rechenhilfen und für das Fachgebiet relevanten Technologien (insbesondere Software) sind im Unterricht zu verwenden. Die Verwendung von Rechenhilfen und Technologien ist in der Unterrichtsplanung und Unterrichtsdurchführung auf der Grundlage eines didaktischen und pädagogischen Konzepts einzubeziehen. Der Einsatz und die Verwendung von Rechenhilfen und technologischen Hilfsmitteln im Pflichtgegenstand „Angewandte Mathematik“ ist darüber hinaus mit den in den fachtheoretischen und fachpraktischen Unterrichtsgegenständen verwendeten Hilfsmitteln abzustimmen, um ein möglichst breites Anwendungsfeld möglichst weniger Rechenhilfen und technologischer Hilfsmittel zu erreichen.
 
 ### Didaktische Grundsätze des Pflichtgegenstandes Wirtschaft und Recht:
 
@@ -1342,25 +1338,43 @@ Die Schülerinnen und Schüler können im
 
 Bereich Recht
 
-- – die Voraussetzungen für Abschluss und Erfüllung eines Vertrages wiedergeben und dabei zwischen Unternehmens- und Konsumentengeschäften unterscheiden;
+- – die Rechts-, Geschäfts- und Deliktsfähigkeit von Personen erklären und ihre Relevanz hinsichtlich der Rechtsgültigkeit von Rechtsgeschäften beurteilen;
 
-- – Gewährleistungs-, Garantie- und Schadenersatzansprüche geltend machen;
+- – die Begründung und den Schutz des Eigentums und anderer dinglicher Rechte erklären;
 
-- – feststellen, ob Internetauftritte rechtlichen Vorgaben entsprechen;
+- – beurteilen, ob ein Vertrag wirksam zustande gekommen ist;
 
-- – die verschiedenen Rechtsformen von Unternehmen, deren Organisation sowie ihre Vor- und Nachteile erläutern;
+- – Erfüllungsmängel bei Verträgen erkennen und rechtskonforme Lösungen erarbeiten;
 
-- – sich Informationen aus dem Firmenbuch beschaffen;
+- – Gewährleistungs-, Garantie- und Schadenersatzansprüche erkennen und argumentieren;
 
-- – ein Gewerbe anmelden und die Voraussetzungen für den Antritt eines Gewerbes erläutern.
+- – feststellen, ob Internetauftritte den rechtlichen Vorgaben entsprechen;
 
-Lehrstoff:
+- – die immaterialgüterrechtlichen Schutzrechte erläutern;
+
+- – die wesentlichen Schritte von zivilgerichtlichen Verfahren und von Insolvenzverfahren darstellen;
+
+- – die möglichen Folgen von zivilgerichtlichen Verfahren, Exekutionsverfahren und Insolvenzverfahren erläutern;
+
+- – Parteien und sonstige Beteiligte in den jeweiligen Verfahren nennen;
+
+- – die verschiedenen Rechtsformen von Unternehmen, deren Organe sowie ihre Vor- und Nachteile erläutern;
+
+- – die unternehmensrechtlichen Stellvertreter unterscheiden;
+
+- – Informationen aus Firmenbuchauszügen interpretieren;
+
+- – die Voraussetzungen zum Antritt eines Gewerbes erläutern;
+
+- – den Ablauf der verschiedenen Gewerbeverfahren erläutern.
+
+### Lehrstoff:
 
 Überblick über die Grundstrukturen des österreichischen Rechts.
 
 Grundzüge des Zivilrechts:
 
-Grundzüge des Personen-, Sachen- und Schuldrechts, Grundzüge des Konsumentenschutzes einschließlich der für den Fernabsatz relevanten Bestimmungen; E-Commerce–Gesetz, Urheberrecht in den Grundzügen; Grundzüge des zivilgerichtlichen Verfahrens und des Insolvenzverfahrens.
+Grundzüge des Personen-, Sachen- und Schuldrechts, Grundzüge des Konsumentenschutzes einschließlich der für den Fernabsatz relevanten Bestimmungen; E-Commerce-Gesetz, Urheberrecht in den Grundzügen; Grundzüge des zivilgerichtlichen Verfahrens, des Exekutionsverfahrens und des Insolvenzverfahrens.
 
 Unternehmensrecht:
 
@@ -1376,27 +1390,47 @@ Arten von Gewerben, Voraussetzungen für den Gewerbeantritt, Verfahren zur Anmel
 
 Die Schülerinnen und Schüler können im
 
+Bereich Recht
+
+- – die verschiedenen Erscheinungsformen der Ertragsteuern erläutern;
+
+- – das System der Umsatzsteuer erklären und eine vorsteuergerechte Rechnung erstellen.
+
 Bereich Rechnungswesen
 
-- – die Struktur des Jahresabschlusses beschreiben, aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen, eine einfache Einnahmen-Ausgabenrechnung durchführen und die Ergebniswirksamkeit von einfachen Geschäftsfällen auf den Jahresabschluss beurteilen;
+- – eine einfache Einnahmen-Ausgabenrechnung erstellen;
 
-- – mit vorgegebenen Daten Kalkulationen durchführen, Deckungsbeiträge ermitteln und deren Bedeutung für unternehmerische Entscheidungen beurteilen sowie die wichtigsten Kostenbegriffe erläutern;
+- – die Inhalte und den Aufbau der Bilanz und der Gewinn- und Verlustrechnung beschreiben;
 
-- – die verschiedenen Erscheinungsformen der Ertragsteuern erläutern, das System der Umsatzsteuer erklären und eine vorsteuergerechte Rechnung erstellen.
+- – die Ergebniswirksamkeit von einfachen Geschäftsfällen beurteilen;
 
-Lehrstoff:
+- – aus betriebswirtschaftlichen Kennzahlen Schlussfolgerungen ziehen;
 
-Doppelte Buchhaltung/Einnahmen-Ausgabenrechnung:
+- – den Aufbau eines Kostenrechnungssystems erläutern;
 
-Bilanz, Gewinn- und Verlustrechnung, Abschreibung, Inventur, Rückstellungen, Rücklagen, Aufwand, Umsatzerlöse, Jahresabschlusskennzahlen, Einnahmen-Ausgabenrechnung.
+- – Kalkulationen zu Vollkosten durchführen;
+
+- – Deckungsbeiträge ermitteln und deren Bedeutung für unternehmerische Entscheidungen beurteilen.
+
+### Lehrstoff:
+
+Bereich Recht:
+
+Steuerrecht:
+
+Einkommensteuer (veranlagte Einkommensteuer, Kapitalertragsteuer), Körperschaftsteuer, Umsatzsteuer.
+
+Bereich Rechnungswesen:
+
+Einnahmen-Ausgabenrechnung.
+
+Doppelte Buchhaltung:
+
+Wesentliche Elemente der Bilanz und der Gewinn- und Verlustrechnung (zB Forderungen, Verbindlichkeiten, Rückstellungen, Rücklagen Abschreibung, Umsatzerlöse), Jahresabschlusskennzahlen.
 
 Kostenrechnung:
 
-Kostenarten, Kostenstellen, Aufbau und Inhalte des Betriebsabrechnungsbogens, Kalkulationsverfahren, Deckungsbeitragsrechnung, Break-Even-Analyse.
-
-Steuern:
-
-Einkommensteuer (veranlagte Einkommensteuer, Lohnsteuer und Arbeitnehmerveranlagung, Kapitalertragsteuer), Körperschaftsteuer, Umsatzsteuer.
+Kostenarten, Kostenstellen, Betriebsabrechnungsbogen, Kalkulationsverfahren, Deckungsbeitragsrechnung, Break-Even-Analyse, Produktionsprogrammentscheidungen.
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -1408,17 +1442,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Entrepreneurship
 
-- – den Prozess einer Unternehmensgründung erläutern und die Funktionsweise der Marketing-Instrumente erklären sowie deren Zusammenhänge beurteilen;
+- – Ideenfindungsmethoden anwenden;
+
+- – ein Geschäftsmodell entwerfen und dazu ausgewählte Kapitel eines Businessplans erstellen;
+
+- – die Funktionsweise der Marketing-Instrumente erklären sowie deren Zusammenhänge beurteilen;
 
 - – die wesentlichen Unternehmensbereiche und Abläufe im Unternehmen charakterisieren sowie die Stärken und Schwächen der einzelnen Organisationsformen beschreiben;
 
-- – die unterschiedlichen Motivationstheorien erklären, verschiedene Führungsstile vergleichen und diese situationsbezogen einsetzen.
+- – die unterschiedlichen Motivationstheorien erklären und verschiedene Führungsstile vergleichen.
 
-Lehrstoff:
+### Lehrstoff:
 
 Businessplan-Marketing:
 
-Schritte zur Unternehmensgründung, Ideenfindung, Ziele und Inhalte des Businessplans, Kundennutzen, Markt- und Umfeldanalyse, Marketing-Mix (Produkt, Preis, Kommunikation, Distribution).
+Ideenfindung und Geschäftsmodell, Businessplan, Marketing-Mix (product, price, placement, promotion).
 
 Organisation:
 
@@ -1426,7 +1464,7 @@ Elemente und Formen der Aufbauorganisation, Unternehmensbereiche, Funktionen und
 
 Mitarbeiterinnen- und Mitarbeiterführung:
 
-Motivationstheorien, Möglichkeiten der Motivation, Führungsstile, Mitarbeiterinnen- und Mitarbeitergespräch.
+Motivationstheorien, Führungsstile.
 
 10. Semester:
 
@@ -1436,13 +1474,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Rechnungswesen
 
-- – die wesentlichen Arten der Unternehmensfinanzierung erläutern, diese nach vorgegebenen Kriterien charakterisieren sowie einen einfachen Liquiditätsplan erstellen und interpretieren;
+- – die wesentlichen Begriffe der Finanzierung erläutern;
 
-- – die gesetzlichen Personalnebenkosten und den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären.
+- – Arten der Unternehmensfinanzierung erläutern;
+
+- – einen einfachen Liquiditätsplan erstellen und interpretieren;
+
+- – Personalnebenkosten und den Aufbau einfacher Lohn- und Gehaltsabrechnungen erklären.
 
 Bereich Recht
 
-- – die wichtigsten Bestimmungen des Arbeitsrechtes wiedergeben.
+- – die wichtigsten Begriffe des Arbeitsrechtes erläutern und in Beziehung setzen;
+
+- – die Voraussetzungen für die Begründung und Beendigung von Arbeitsverhältnissen erklären;
+
+- – die wesentlichen Rechte und Pflichten von Arbeitnehmern und Arbeitgebern erklären;
+
+- – die Rolle und die Aufgaben der Sozialpartner erläutern.
 
 ### Lehrstoff:
 
@@ -1450,17 +1498,17 @@ Bereich Rechnungswesen:
 
 Finanzierung:
 
-Eigenfinanzierung, Fremdfinanzierung (Lieferantenkredit, Bankdarlehen, Kontokorrentkredit; Leasing), Kapitalmarkt, Liquiditätsplan.
+Eigenfinanzierung, Fremdfinanzierung (Lieferantenkredit, Bankdarlehen, Kontokorrentkredit, Leasing, Crowdfunding), Kapitalmarkt, Liquiditätsplan und Liquiditätskennzahlen.
 
 Personalverrechnung:
 
-Bruttobezug, Personalnebenkosten, Sozialversicherungsbeiträge, Sonderzahlungen.
+Bruttobezug, Lohnsteuer, Personalnebenkosten, Sozialversicherungsbeiträge.
 
 Bereich Recht:
 
 Arbeitsrecht:
 
-Grundzüge des kollektiven Arbeitsrechts, individuelles Arbeitsrecht (Begründung und Beendigung, Rechte und Pflichten aus Arbeitsverhältnissen).
+Sozialpartnerschaft, Grundzüge des kollektiven Arbeitsrechts, individuelles Arbeitsrecht (Begründung und Beendigung, Rechte, Pflichten und Ansprüche aus Arbeitsverhältnissen).
 
 ### BEWEGUNG UND SPORT
 
@@ -1574,9 +1622,9 @@ Bereich Zahlen und Funktionen
 
 - – den Begriff der Funktion und der Umkehrfunktion erklären, Eigenschaften von Funktionen erkennen und an Beispielen veranschaulichen;
 
-- – die Gleichungen und Eigenschaften der elementaren Funktionen (lineare Funktion, Potenzfunktionen, Polynomfunktionen, trigonometrische Funktionen, Exponentialfunktionen, Logarithmusfunktionen) verstehen, die Funktionsparameter interpretieren und die Funktionsgraphen skizzieren;
+- – die Gleichungen und Eigenschaften der elementaren Funktionen verstehen, die Funktionsparameter interpretieren und die Funktionsgraphen skizzieren;
 
-- – Polynomfunktionen aufstellen und zur Interpolation verwenden;
+- – Polynomfunktionen und Exponentialfunktionen aufstellen und Polynomfunktionen zur Interpolation verwenden;
 
 - – die trigonometrischen Funktionen anhand des Einheitskreises erklären und die Parameter der allgemeinen Sinusfunktion interpretieren;
 
@@ -1614,9 +1662,13 @@ Bereich Komplexe Zahlen und Geometrie
 
 - – Vektoren in rechtwinkeligen Koordinatensystemen darstellen, Linearkombinationen und Skalarprodukt bestimmen und interpretieren sowie das vektorielle Produkt von Vektoren im Raum bilden und es geometrisch interpretieren;
 
+- – mit Hilfe der Vektorrechnung Geraden in R2 und R3 sowie Ebenen in R3 aufstellen;
+
 - – Problemstellungen mit Hilfe von allgemeinen Dreiecken modellieren und lösen (Längen, Winkel, Flächeninhalte);
 
-- – aus Stichprobenwerten Häufigkeitsverteilungen tabellarisch und grafisch darstellen, Lage- und Streuungsmaße bestimmen und interpretieren und ihre Auswahl argumentieren;
+- – aus Stichprobenwerten Häufigkeitsverteilungen tabellarisch und grafisch darstellen, Lage- und Streuungsmaße bestimmen und interpretieren und ihre Auswahl argumentieren.
+
+Bereich Zahlen und Funktionen
 
 - – Parameterdarstellungen in einfachen Fällen problembezogen anwenden.
 
@@ -1628,7 +1680,7 @@ Darstellung; Addition, Subtraktion, Multiplikation, Division; Polarkoordinaten.
 
 Vektoren:
 
-Skalarprodukt, Orthogonalität; vektorielles Produkt; Geraden in R2 und R3 und Ebenen in R3.
+Skalarprodukt; vektorielles Produkt; Geraden in R2 und R3 und Ebenen in R3.
 
 Trigonometrie:
 
@@ -1640,7 +1692,7 @@ Häufigkeitsverteilung, Lage- und Streuungsmaße, Boxplot.
 
 Funktionen:
 
-Parameterdarstellung.
+Parameterdarstellung insbesondere mit elektronischen Hilfsmitteln.
 
 III. Jahrgang:
 
@@ -1650,31 +1702,31 @@ III. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Differentialrechnung
+Bereich Differenzialrechnung
 
-- – die Bildungsgesetze von arithmetischen und geometrischen Folgen verstehen, diese anwenden und finanzmathematische Berechnungen durchführen;
+- – die Bildungsgesetze von arithmetischen und geometrischen Folgen verstehen und anwenden;
 
-- – die Begriffe „Grenzwert einer Folge“, „Konvergenz und Divergenz von Folgen und Reihen“ verstehen;
+- – die Begriffe „Grenzwert“, „Konvergenz und Divergenz von Folgen“ verstehen;
 
 - – die elementaren Funktionen differenzieren und die Ableitung von zusammengesetzten Funktionen bestimmen;
 
-- – mit Hilfe der Ableitungen lokale Extremwerte und Wendepunkte bestimmen, Funktionen lokal durch lineare Funktionen approximieren sowie Funktionsgraphen hinsichtlich Monotonie, Konvexität, Nullstellen, Extremwerte, Wendepunkte und Polstellen interpredieren und beschreiben;
+- – mit Hilfe der Ableitungen lokale Extremwerte und Wendepunkte bestimmen, Funktionen lokal durch lineare Funktionen approximieren sowie Funktionsgraphen hinsichtlich Monotonie, Konvexität, Nullstellen, Extremwerte, Wendepunkte und Polstellen interpretieren und beschreiben;
 
-- – in Natur und Technik auftretende Änderungsraten mit dem Differentialquotient darstellen und die Differentialrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen.
+- – in Natur und Technik auftretende Änderungsraten mit dem Differenzialquotient darstellen und die Differenzialrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen.
 
 ### Lehrstoff:
 
-Folgen und Reihen:
+Folgen:
 
-Allgemeiner Begriff, arithmetische und geometrische Folgen und Reihen, Summenformel; Zinseszinsrechnung; rekursive Definition von Folgen.
+Allgemeiner Begriff, arithmetische und geometrische Folgen, rekursive Definition von Folgen.
 
 Grenzwert und Stetigkeit:
 
 Grenzwert, konvergente und divergente Folgen. Grenzwert von Funktionen, Stetigkeit, Unstetigkeitsstellen.
 
-Differentialrechnung:
+Differenzialrechnung:
 
-Differenzen- und Differenzialquotient, Differenzierbarkeit; Ableitungsfunktion, Ableitungsregeln, höhere Ableitungen; Extremwerte, Wendepunkte.
+Differenzen- und Differenzialquotient, Differenzierbarkeit; Ableitungsfunktion, Ableitungsregeln, höhere Ableitungen.
 
 6. Semester – Kompetenzmodul 6:
 
@@ -1682,19 +1734,23 @@ Differenzen- und Differenzialquotient, Differenzierbarkeit; Ableitungsfunktion, 
 
 Die Schülerinnen und Schüler können im
 
-Bereich Integralrechnung
+Bereich Differenzial- und Integralrechnung
 
 - – Stammfunktionen von grundlegenden und im Fachgebiet relevanten Funktionen ermitteln, das bestimmte Integral berechnen und als orientierten Flächeninhalt interpretieren;
 
-- – die Differential- und Integralrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen;
+- – die Differenzial- und Integralrechnung zur Lösung von Aufgaben des Fachgebietes einsetzen;
 
 - – Methoden der numerischen Mathematik mit unterstützenden technischen Hilfsmitteln zur näherungsweisen Bestimmung der Nullstellen von Funktionen und zur näherungsweisen Berechnung von bestimmten Integralen einsetzen.
 
 ### Lehrstoff:
 
+Differenzialrechnung:
+
+Fachbezogene Anwendungen.
+
 Integralrechnung:
 
-Stammfunktion und bestimmtes Integral, Grundintegrale, Integrationsregeln und -methoden;
+Stammfunktion und bestimmtes Integral, Grundintegrale, Integrationsregeln und -methoden.
 
 Numerische Verfahren:
 
@@ -1724,15 +1780,19 @@ Fehlerquellen, Fehlerfortpflanzung.
 
 Die Schülerinnen und Schüler können im
 
-Bereich Matrizen und Stochastik
+Bereich Stochastik
 
 - – den Begriff Zufallsexperiment verstehen, die Wahrscheinlichkeit zufälliger Ereignisse mit Hilfe der Definition für Wahrscheinlichkeiten nach Laplace bestimmen und die Additions- und Multiplikationsregel anwenden;
+
+- – mehrstufige Zufallsexperimente mit Baumdiagrammen modellieren, diese interpretieren und damit argumentieren.
+
+Bereich Matrizen
 
 - – Daten strukturiert in Vektoren und Matrizen zusammenfassen sowie Berechnungen im Fachgebiet durchführen und kennen den Begriff der Determinante und deren Bedeutung.
 
 ### Lehrstoff:
 
-Wahrscheinlichkeitsrechnung:
+Stochastik:
 
 Zufallsexperimente, Laplace-Wahrscheinlichkeit, Additions- und Multiplikationssatz für einander ausschließende bzw. unabhängige Ereignisse; bedingte Wahrscheinlichkeit.
 
@@ -1764,13 +1824,15 @@ Binomialverteilung, Normalverteilung.
 
 Beurteilende Statistik:
 
-Konfidenzintervalle; Signifikanz; Korrelationskoeffizient.
+Konfidenzintervalle; Signifikanz.
 
 10. Semester:
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können im
+Die Schülerinnen und Schüler können
+
+- – die bisher vermittelten mathematischen Methoden und Verfahren in verschiedenen Kontexten selbstständig anwenden und im
 
 Bereich Stochastik
 
@@ -1780,9 +1842,11 @@ Bereich Stochastik
 
 ### Lehrstoff:
 
+Anwendungsbezogene Wiederholung und Festigung von mathematischen Methoden und Verfahren des I. bis V. Jahrgangs.
+
 Ausgleichsrechnung:
 
-Methode der kleinsten Quadrate; Ausgleichsfunktionen, lineare Regression.
+Methode der kleinsten Quadrate; Ausgleichsfunktionen, lineare Regression, Korrelationskoeffizient.
 
 ### Schularbeiten:
 
@@ -1790,7 +1854,7 @@ I. Jahrgang: Zwei bis vier einstündige Schularbeiten.
 
 II. bis IV. Jahrgang: Ein bis zwei Schularbeiten pro Semester, nach Bedarf auch zweistündig.
 
-V. Jahrgang: Zwei bis drei Schularbeiten, mindestens eine Schularbeit mehrstündig
+V. Jahrgang: Zwei bis drei Schularbeiten, mindestens eine Schularbeit mehrstündig.
 
 ### NATURWISSENSCHAFTEN
 
