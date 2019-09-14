@@ -970,7 +970,7 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 
 | Makohai | Isurus paucus |
 
-| Makrele | Scomber japonicus, Scomber scombrus |
+| Makrele | Scomber japonicus, Scomber scombrus, Scomber colias |
 
 | Makrelenhai | Isurus oxyrinchus |
 
@@ -1697,6 +1697,8 @@ Verzeichnis der deutschen Handelsbezeichnungen in alphabetischer Reihenfolge
 | Teppichmuschel 1) | Paphia spp., Venerupis spp. |
 
 | Thunfisch | Katsuwonus pelamis, Thunnus alalunga, Thunnus albacares, Thunnus atlanticus, Thunnus maccoyii, Thunnus obesus, Thunnus thynnus, Thunnus tonggol |
+
+| Thunmakrele | Scomber colias |
 
 | Tiefsee Sankt Petersfisch | Cyttus traversi |
 
