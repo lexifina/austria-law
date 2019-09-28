@@ -2,8 +2,8 @@
 
 ### Vorderseite
 
-/Dokumente/Bundesnormen/NOR40122490/image001.png
+/Dokumente/Bundesnormen/NOR40217675/image001.png
 
 ### Rückseite
 
-/Dokumente/Bundesnormen/NOR40122490/image002.png
+/Dokumente/Bundesnormen/NOR40217675/image002.png
