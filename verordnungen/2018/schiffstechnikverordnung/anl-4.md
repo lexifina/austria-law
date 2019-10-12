@@ -82,7 +82,7 @@ Folgende Ausrüstungsgegenstände müssen an Bord von Sportfahrzeugen mindestens
 
 - b) bei Sportfahrzeugen bis zu 8 m LOA entweder
 
-eine oder zwei Ankerketten mit einer Länge [m] von mindestens 0,5 LOA und einer Bruchlast [kN] von mindestens 0,5 LOA und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 4 LOA und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg
+eine oder zwei Ankerketten mit einer Länge [m] von mindestens 0,5 LOA und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 4 LOA und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg
 
 oder
 
@@ -106,7 +106,7 @@ bei Innenbordmotoren muss die Einbringung des Löschmittels ohne Öffnen des Mot
 
 - f) eine Rettungsweste gemäß Artikel 19.09 Abs. 4 des ES-TRIN-Standards für jede Person an Bord;
 
-- g) eine Erste-Hilfe-Ausrüstung gemäß ÖNORM V 5101:2006;
+- g) eine Erste-Hilfe-Ausrüstung gemäß ÖNORM V 5101: 2011 04 01 (siehe Anhang 1);
 
 - h) zwei Festmacherleinen mit einer Länge [m] von 1,5 LOA und einer Bruchlast [kN] von 0,5 LOA;
 
@@ -196,7 +196,7 @@ Schraubventile und Abdeckkappen sind gegen Verlust zu sichern.
 
 (5) Die höchstzulässige Nutzlast eines Rafts ist nach folgender Formel zu berechnen:
 
-/Dokumente/Bundesnormen/NOR40208364/image001.png
+/Dokumente/Bundesnormen/NOR40218454/image001.png
 
 In dieser Formel bezeichnet
 
@@ -250,7 +250,7 @@ In dieser Formel bezeichnet
 
 - e) eine Luftpumpe oder ein Blasebalg;
 
-- f) ein wasserdichter Verbandskasten (Inhalt gemäß ÖNORM V 5101:2006);
+- f) ein wasserdichter Verbandskasten (Inhalt gemäß ÖNORM V 5101: 2011 04 01 (siehe Anhang 1));
 
 - g) eine Flippleine oder ein Flippband (Länge ca. 3 m, Durchmesser mindestens 8 mm oder Bansbreite mindestens 20 mm);
 
@@ -259,3 +259,9 @@ In dieser Formel bezeichnet
 - i) eine Signalpfeife und
 
 - j) ein Messer mit fester oder feststellbarer Klinge.
+
+### Anhang 1 zu Anlage 4 Artikel 2.04 lit. g und 3.06 Abs. 9 lit. f
+
+### ÖNORM V 5101
+
+(Anm.: Anhang 1 ÖNORM V 5101 als PDF dokumentiert)

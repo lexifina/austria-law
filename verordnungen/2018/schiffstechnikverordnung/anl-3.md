@@ -322,11 +322,11 @@ Artikel 13.08, wobei abweichend von Abs. 1 mindestens ein Rettungsring vorhanden
 
 P = k
 
-/Dokumente/Bundesnormen/NOR40208363/image001.png
+/Dokumente/Bundesnormen/NOR40218434/image001.png
 
 B
 
-/Dokumente/Bundesnormen/NOR40208363/image001.png
+/Dokumente/Bundesnormen/NOR40218434/image001.png
 
 T [kg]
 
@@ -334,9 +334,9 @@ In dieser Formel bezeichnet
 
 - k den Koeffizienten, der das Verhältnis von L und B sowie die Art des Fahrzeugs berücksichtigt:
 
-/Dokumente/Bundesnormen/NOR40208363/image002.png
+/Dokumente/Bundesnormen/NOR40218434/image002.png
 
-c die Erfahrungszahl nach folgender Tabelle:
+- c die Erfahrungszahl nach folgender Tabelle:
 
 | Erfahrungszahl c |
 
@@ -376,11 +376,11 @@ eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Br
 
 (7) Die Mindestbruchkraft R einer Ankerkette ist nach folgender Formel zu berechnen:
 
-/Dokumente/Bundesnormen/NOR40208363/image003.png
+/Dokumente/Bundesnormen/NOR40218434/image003.png
 
 In dieser Formel bezeichnet
 
-- P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
+P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
 
 Die Bruchkraft der Ankerketten ist den in einem Mitgliedstaat geltenden Normen zu entnehmen.
 
@@ -410,7 +410,7 @@ Werden schwerere Anker gewählt als sich aus den Abs. 1 bis 3 ergibt, ist die Mi
 
 - c) ein Bootshaken;
 
-- d) ein geeigneter Verbandskasten mit einem Inhalt entsprechend ÖNORM Z 1020:2006. Der Verbandskasten muss in der Wohnung oder im Steuerhaus aufbewahrt und so untergebracht sein, dass er im Bedarfsfall leicht und sicher erreicht werden kann. Sind Verbandkästen verdeckt aufgestellt, muss die Abdeckung durch ein Symbol für Verbandskasten gemäß Bild 8 der Anlage 4 des ES-TRIN-Standards mit einer Kantenlänge von mindestens 10 cm gekennzeichnet sein;
+- d) ein geeigneter Verbandskasten mit einem Inhalt entsprechend ÖNORM Z 1020:2006 (siehe Anhang 1). Der Verbandskasten muss in der Wohnung oder im Steuerhaus aufbewahrt und so untergebracht sein, dass er im Bedarfsfall leicht und sicher erreicht werden kann. Sind Verbandkästen verdeckt aufgestellt, muss die Abdeckung durch ein Symbol für Verbandskasten gemäß Bild 8 der Anlage 4 des ES-TRIN-Standards mit einer Kantenlänge von mindestens 10 cm gekennzeichnet sein;
 
 - e) ein Doppelglas, 7 × 50 oder größerer Linsendurchmesser;
 
@@ -611,3 +611,9 @@ Kapitel 23 vollständig
 (1) Für alle Bestimmungen, die auf den ES-TRIN-Standard verweisen, gelten die diesbezüglichen Übergangsbestimmungen des Kapitels 33 des ES-TRIN-Standards.
 
 (2) Fahrzeuge, die vor dem Inkrafttreten dieser Verordnung bereits zugelassen waren, müssen den übrigen Bestimmungen dieser Anlage spätestens ein Jahr nach dem Inkrafttreten dieser Verordnung entsprechen.
+
+### Anhang 1 zu Anlage 3 Artikel 13.03 Abs. 2 lit. d
+
+### ÖNORM Z 1020
+
+(Anm.: Anhang 1 ÖNORM Z 1020 als PDF dokumentiert)
