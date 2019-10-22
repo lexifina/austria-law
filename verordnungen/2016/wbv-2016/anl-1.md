@@ -64,9 +64,9 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40216561/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40216561/image002.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40218624/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40218624/image002.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40216561/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40216561/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40216561/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40216561/image006.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40218624/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40218624/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40218624/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40218624/image006.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -118,7 +118,7 @@
 
 | Zuordnung der Professorinnen/ Professoren und Äquivalente nach ISCED-F-2013-Studienfeldern (3. Ebene) | Die Jahresvollzeitäquivalente und Vollzeitäquivalente der Professor/innen und Äquivalente entsprechend der Kennzahl 1.A.1 (Professor/inn/en, Dozent/inn/en und Assoziierte Professor/inn/en) sind vollständig den gemäß § 51 Abs. 2 Z 14g UG definierten ISCED-F-2013-Studienfeldern (3. Ebene) zuzuordnen; das ISCED-Studienfeld 0114 „Ausbildung von Lehrkräften mit Fachspezialisierung“ ist nicht als eigenes Studienfeld darzustellen; vielmehr werden die diesem Studienfeld zugehörigen Studien gemäß § 3 Abs. 2 UniFinV anhand der Unterrichtsfächer/Spezialisierungen und deren zugrunde liegenden Fachbezeichnungen nach Stammfächern den entsprechenden Studienfeldern zugeordnet; darüber hinaus werden die aus dieser Zuordnung resultierenden Studien kumuliert als gesonderte Teilmenge der Gesamtsumme aller Studienfelder dargestellt. An den Medizinischen Universitäten haben, bedingt durch den zu leistenden Klinischen Mehraufwand, Abschlagsätze auf Grundlage von § 29 Abs. 5 UG zur Anwendung zu kommen. |
 
-| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur BidokVUni) – Dozentinnen und Dozenten (Verwendung 14) – Assoziierte Professorinnen und Professoren (Verwendung 82) |
+| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 2.6 der Anlage 1 zur UHSBV) – Dozentinnen und Dozenten (Verwendung 14) – Assoziierte Professorinnen und Professoren (Verwendung 82) |
 
 | Zählkategorie | – Vollzeitäquivalente – Jahresvollzeitäquivalente |
 
@@ -310,7 +310,7 @@
 
 | Anzahl | Gesamtanzahl der innerhalb des Kalenderjahres (1. Jänner – 31. Dezember) erfolgten Neuzugänge |
 
-| Patentanmeldungen | zu zählen sind Patente, die gemäß Patentgesetz 1970, gemäß dem Europäischen Patentübereinkommen (EPÜ), dem Vertrag über die Internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) und in Staaten, die nicht Vertragsstaaten des EPÜ bzw. des PCT sind, im Berichtszeitraum angemeldet wurden, wobei jedes angemeldete Patent einzeln gezählt wird. Bei der Erteilung eines Patents nach dem EPÜ sind die nationalen Validierungen nicht einzeln zu zählen. Darüber hinaus sind jene Prioritäts-Patentanmeldungen durch Dritte zu erfassen, die aufgrund einer Rechteübertragung durch die Universität durchgeführt werden, und der Anmeldegegenstand eine Diensterfindung der Universität gemäß Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, darstellt. |
+| Patentanmeldungen | zu zählen sind Patente, die gemäß Patentgesetz 1970, gemäß dem Europäischen Patentübereinkommen (EPÜ), dem Vertrag über die Internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) und in Staaten, die nicht Vertragsstaaten des EPÜ bzw. des PCT sind, im Berichtszeitraum angemeldet wurden, wobei jedes angemeldete Patent einzeln gezählt wird. Bei der Erteilung eines Patents nach dem EPÜ sind die nationalen Validierungen nicht einzeln zu zählen. Darüber hinaus sind jene Prioritäts-Patentanmeldungen durch Dritte zu erfassen, die aufgrund einer Rechteübertragung durch die Universität durchgeführt werden, und der Anmeldegegenstand eine Diensterfindung der Universität gemäß UG darstellt. |
 
 | Patenterteilung | – national – EU/EPÜ – Drittstaaten |
 
