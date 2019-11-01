@@ -26,7 +26,7 @@
 
 | Herkunftsuniver-sität/vorherige Dienstgeberin oder vorheriger Dienstgeber | – eigene Universität – andere Herkunftsuniversität/Dienstgeber national – Herkunftsuniversität/Dienstgeber Deutschland – Herkunftsuniversität/Dienstgeber übrige EU – Herkunftsuniversität/Dienstgeber Schweiz – Herkunftsuniversität/Dienstgeber übrige Drittstaaten |
 
-| Berufungsart | – Berufung gemäß § 98 UG – Berufung gemäß § 99 Abs. 1 UG – Berufung gemäß § 99 Abs. 3 UG |
+| Berufungsart | – Berufung gemäß § 98 UG – Berufung gemäß § 99 Abs. 1 UG – Berufung gemäß § 99 Abs. 3 UG – Berufung gemäß § 99 Abs. 4 UG – Berufung gemäß § 99a UG |
 
 | 1.A.3 | Frauenquote in Kollegialorganen [pro Universität] (nach Geschlecht, Monitoring-Kategorie, Zählkategorie) |
 
@@ -46,7 +46,7 @@
 
 | Lohngefälle zwischen Frauen und Männern/ Gender Pay Gap | Unterschiede in den Gehältern zwischen Frauen und Männern auf Basis aller im Kalenderjahr von der Universität geleisteten Lohn- bzw. Gehaltszahlungen an sämtliche Personen der ausgewählten Verwendungen; die Normierung der Gehaltszahlungen erfolgt auf Grundlage der Bildung von Jahresvollzeit-äquivalenten, die Darstellung der Unterschiede erfolgt in der Form „Frauenlöhne entsprechen ...% der Männerlöhne“ |
 
-| Ausgewählte Verwendungen | sämtliche Personen in den Verwendungen 11, 12, 14, 28, 81 bis 83 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV; falls im Kalenderjahr einer dieser Verwendungskategorien bei einem oder beiden Geschlechtern weniger als 3 Personen (Kopfzahl) zuordenbar sind, ist aus Gründen des Datenschutzes für die jeweilige Verwendungskategorie anstatt des Lohngefälles die Ausprägung „n.a.“ anzuführen |
+| Ausgewählte Verwendungen | sämtliche Personen in den Verwendungen 11, 12, 14, 28, 81 bis 83 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV; falls im Kalenderjahr einer dieser Verwendungskategorien bei einem oder beiden Geschlechtern weniger als 6 Personen (Kopfzahl) zuordenbar sind, ist aus Gründen des Datenschutzes für die jeweilige Verwendungskategorie anstatt des Lohngefälles die Ausprägung „n.a.“ anzuführen |
 
 | Geschlecht | – Frauen – Männer |
 
@@ -60,13 +60,13 @@
 
 | Geschlechter-repräsentanz | Anzahl von Frauen und Männern sowie Frauenanteil im jeweiligen Prozessschritt des Verfahrens |
 
-| Berufungsverfahren | Verfahren gemäß § 98 UG, die im Kalenderjahr zum Dienstantritt einer Professorin/eines Professors geführt haben unabhängig davon, ob die Berufung bereits im Vorjahr erfolgt ist |
+| Berufungsverfahren | Verfahren gemäß § 98 UG, die im Berichtsjahr zum Dienstantritt einer Professorin/eines Professors geführt haben unabhängig davon, ob die Berufung bereits im für die Kennzahl relevanten Zeitraum erfolgt ist. Falls in einem Berichtsjahr weniger als drei Berufungsverfahren durchgeführt werden, ist aus Gründen des Datenschutzes für sämtliche Schichtungsmerkmale dieser Kennzahl die Ausprägung „n.a.“ anzuführen. Berufungsverfahren, die aus diesem Grund nicht in die Darstellung der Kennzahl und die Berechnung des Chancenindikators einbezogen wurden, sind im folgenden Berichtsjahr einzubeziehen. Wird auch dann die Mindestzahl von drei Berufungsverfahren nicht erreicht, so wird die Kennzahl erst in jenem Berichtsjahr ausgewiesen, in dem inklusive der kumulierten noch nicht ausgewiesenen Werte der vorangegangenen Berichtsjahre zumindest drei Berufungsverfahren zu einem Dienstantritt geführt haben. |
 
 | Geschlecht | – Frauen – Männer |
 
-| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40218624/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40218624/image002.png |
+| Durchschnittliche Frauenanteile bei empfehlenden Personen/Kollegialorganen | – Durchschnittlicher Fraueanteil Berufungskommission /Dokumente/Bundesnormen/NOR40218622/image001.png – Durchschnittlicher Frauenanteil Gutachter/innen /Dokumente/Bundesnormen/NOR40218622/image002.png |
 
-| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40218624/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40218624/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40218624/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40218624/image006.png |
+| Durchschnittliche Frauenanteile in einzelnen Verfahrensstufen | – Durchschnittlicher Frauenanteil Bewerber/innen /Dokumente/Bundesnormen/NOR40218622/image003.png – Durchschnittlicher Frauenanteil Hearing /Dokumente/Bundesnormen/NOR40218622/image004.png – Durchschnittlicher Frauenanteil Berufungsvorschlag /Dokumente/Bundesnormen/NOR40218622/image005.png – Durchschnittlicher Frauenanteil unter neu berufenen Professor/innen /Dokumente/Bundesnormen/NOR40218622/image006.png |
 
 | Chancenindikator | – Selektionschance für Frauen – Hearing – Selektionschance für Frauen – Berufungsvorschlag – Berufungschance für Frauen |
 
@@ -144,17 +144,21 @@
 
 | Geschlecht | – Frauen – Männer |
 
-| 2.A.4 | Bewerberinnen und Bewerber für Studien mit besonderen Zulassungsbedingungen [pro Universität, pro Curriculum] (nach Geschlecht, Verfahrensschritte) |
+| 2.A.4 | Bewerberinnen und Bewerber für Studien mit Aufnahme- oder Eignungsverfahren vor Zulassung [pro Universität, pro Curriculum] (nach Aufnahme- oder Eignungsverfahren, Ebene 3 der ISCED 2013 Systematik mit Studienart, Geschlecht, Verfahrensschritte) |
 
 | Anzahl | Gesamtanzahl in Bezug auf das beabsichtigte Beginn-Studienjahr (1. Oktober – 30. September) |
 
-| Bewerberin, Bewerber | jede Person, die zur Feststellung des Vorliegens der besonderen Zulassungsbedingungen für ein ordentliches Studium antritt |
+| Studienart | – Bachelorstudium – Masterstudium – Diplomstudium – Doktorats- bzw. PhD-Studium |
 
-| Besondere Zulassungs-bedingungen | – § 63 Abs. 1 Z 4 UG: Zulassungsprüfungen für künstlerische Studien – § 63 Abs. 1 Z 5 UG: Überprüfung der sportlichen Eignung für sportwissenschaftliche Studien – § 63 Abs. 1a Z 4 UG: Eignung für das Studium und die jeweilige berufliche Tätigkeit zur Zulassung zu einem Lehramtsstudium oder einem Studium für Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen – §§ 63a Abs. 1 und 7 UG: qualitative Zulassungsbedingungen für Master- und Doktoratsstudien – § 63a Abs. 8 UG: Aufnahmeverfahren in Master- und Doktoratsstudien, die ausschließlich in Fremdsprache angeboten werden – § 71b UG: Aufnahmeverfahren in besonders stark nachgefragten Bachelor- und Diplomstudien – § 71c UG: Aufnahmeverfahren in vom deutschen Numerus Clausus betroffenen Studien – § 71d UG: Aufnahmeverfahren in an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien |
+| Bewerberinnen und Bewerber | Personen, die sich für ein Aufnahme- oder Eignungsverfahren zu einem ordentlichen Studium verbindlich anmelden |
+
+| Aufnahme– oder Eignungsverfahren | – § 63 Abs. 1 Z 4 UG: Überprüfung künstlerische Eignung – § 63 Abs. 1 Z 5 UG: Überprüfung sportliche Eignung – §§ 63a Abs. 1 und 7 UG: qualitative Zulassungsbedingungen für Master- und Doktoratsstudien – § 63a Abs. 8 UG: Aufnahmeverfahren in fremdsprachigen Master- und Doktoratsstudien – § 71b UG: Zulassung zu besonders stark nachgefragten Bachelor- und Diplomstudien – § 71c UG: Ergänzende Bestimmungen für die Zulassung zu den vom deutschen Numerus Clausus betroffenen Studien – § 71d UG: Zulassung zu an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien |
 
 | Geschlecht | – Frauen – Männer |
 
 | Verfahrensschritte | – angemeldet – angetreten – zulassungsberechtigt |
+
+| Abweichungen der Berichtsstruktur von der Datenstruktur | Folgende Aufnahme- oder Eignungsverfahren sind in der Berichtsstruktur nur auf Verfahrensebene darzustellen: – Überprüfung der künstlerischen Eignung – Überprüfung der sportlichen Eignung – Qualitative Zulassungsbedingungen für Master- und Doktoratsstudien – Aufnahmeverfahren in fremdsprachigen Master- und Doktoratsstudien |
 
 | 2.A.5 | Anzahl der Studierenden [pro Universität] (nach Geschlecht, Staatsangehörigkeit, Studierendenkategorie, Personenmenge) |
 
@@ -436,15 +440,15 @@
 
 | 1.6 | Personal in ausgewählten Verwendungen nach Fächergruppen in Vollzeitäquivalenten [pro Universität, pro Fächergruppe] (nach Personalkategorie, Geschlecht, Zählkategorie) |
 
-| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des dem Berichtsjahr vorangegangenen Jahres gemäß UHSBV |
+| Stichtag für Vollzeitäquivalente | Stichtag 31. Dezember des Berichtsjahres gemäß UHSBV |
 
-| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr vorangegangene Jahr gemäß UHSBV. |
+| Zeitraum für Jahresvollzeitäquivalente | Das dem Berichtsjahr entsprechende Jahr gemäß UHSBV |
 
 | Personal | Sämtliche Personen in den Verwendungen 11, 12, 14, 16, 21, 26 bis 28 und 81 bis 83 sowie 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV |
 
 | Zuordnung des Personals nach Fächergruppen | Zuordnung von Teilergebnissen der Wissensbilanz-Kennzahl 1.A.1 (Jahresvollzeitäquivalente und Vollzeitäquivalente) zu den Fächergruppen gemäß Anlage 4 (Zuordnungstabelle ÖFOS 2012 – Fächergruppen), unabhängig davon, wie viel Zeit innerhalb der einzelnen Personalkategorien tatsächlich für Forschung und Entwicklung bzw. Entwicklung und Erschließung der Künste aufgewendet wird. Die Zuordnung der Personalkategorien zu den Fächergruppen erfolgt nach dem Überwiegensprinzip auf Basis der organisatorischen Zuordnung auf Institutsebene oder damit vergleichbaren Organisationseinheiten, unter Berücksichtigung von 70 vH Abschlägen für Krankenversorgung bei den Vollzeitäquivalenten bzw. Jahresvollzeitäquivalenten des klinischen Bereichs. |
 
-| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV) – Äquivalente zu Professorinnen und Professoren (Verwendungen 14 und 82) – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter (Verwendungen 16, 21, 26 bis 28 und 83) – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) (Verwendung 83), die sich auf dem Karrierepfad in die Professorinnen- bzw. Professorenschaft befinden |
+| Personalkategorie | – Professorinnen und Professoren (Verwendungen 11, 12, 81 und 85 bis 87 gemäß Z 3.6 der Anlage 9 UHSBV) – Äquivalente zu Professorinnen und Professoren (Verwendungen 14 und 82) – sonstige wissenschaftliche/künstlerische Mitarbeiterinnen und Mitarbeiter (Verwendungen 16, 21, 26 bis 28 und 83) – darunter Assistenzprofessorinnen und Assistenzprofessoren (KV) (Verwendung 83), die sich auf dem Karrierepfad in die Professorinnen- bzw. Professorenschaft befinden – darunter Universitätsassistentinnen und Universitätsassistenten (KV) auf Laufbahnstellen gemäß § 13b Abs. 3 UG (Verwendung 28), denen bereits eine Qualifizierungsvereinbarung angeboten wurde |
 
 | Geschlecht | – Frauen – Männer |
 
