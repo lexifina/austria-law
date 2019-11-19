@@ -66,7 +66,7 @@
 
 | (AOX) ber. als Cl | 1,0 |
 
-| Summe der Kohlenwasserstoffe | 20,0 |
+| Kohlenwasserstoff-Index | 20,0 |
 
 | Ausblasbare organisch gebundene Halogene |
 
