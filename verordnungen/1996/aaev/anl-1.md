@@ -24,7 +24,7 @@
 
 | 4. | Absetzbare Stoffe | 0,3 ml/l | 10 ml/l oder keine den Kanalisationsbetrieb beeinträchtigende Ablagerungen |
 
-| 5. | pH-Wert | 6,5–8,5 | 6,5–9,5 |
+| 5. | pH-Wert | 6,5–8,5 | 6,5 – 9,5 d) |
 
 | A.2Anorganische Parameter |
 
@@ -62,7 +62,7 @@
 
 | 22. | Gesamtchlor ber. als Cl2 | 0,4 mg/l | 0,4 mg/l |
 
-| 23. | Ammonium ber. als N | 10 mg/l | d) |
+| 23. | Ammonium ber. als N | 10 mg/l | e) |
 
 | 24. | Chlorid ber. als Cl | durch GA, GD oder GF begrenzt | – |
 
@@ -74,7 +74,7 @@
 
 | 28. | Nitrit ber. als N | 1,0 mg/l | 10 mg/l |
 
-| 29. | Gesamt-Phosphor ber. als P | 2 mg/l e) | – |
+| 29. | Gesamt-Phosphor ber. als P | 2 mg/l f) | – |
 
 | 30. | Sulfat ber. als SO4 | a) | 200 mg/l, aa) |
 
@@ -92,7 +92,7 @@
 
 | 36. | Adsorb. org. geb. Halogene, (AOX) ber. als Cl | 0,5 mg/l | 0,5 mg/l |
 
-| 37. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l |
+| 37. | Schwerflüchtige lipophile Stoffe | 20 mg/l | 100 mg/l g) |
 
 | 38. | Kohlenwasserstoff-Index | 10 mg/l | 20 mg/l |
 
@@ -118,6 +118,10 @@
 
 Liegt bei einem Versuch gemäß Z 1 oder 2 das Versuchsergebnis unter dem jeweils genannten Kriterium, ohne daß der Verdacht der Beeinträchtigung der biologischen Abbauvorgänge in der Abwasserreinigungsanlage ausgeräumt werden kann, so ist mittels Bestätigungstest das Ergebnis des Versuches gemäß Z 1 oder 2 abzusichern. Die Einzelheiten dieses Bestätigungstestes sind von der Wasserrechtsbehörde unter Berücksichtigung der Gegebenheiten der Abwassereinleitung derart festzulegen, daß Aussagen über die langfristige Beeinträchtigung des Abbauvermögens und der Wachstumsverhältnisse der von der Einleitung betroffenen Biozönose der öffentlichen Abwasserreinigungsanlage gewonnen werden können.
 
-- d) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
+- d) Für Anwendungen, insbesondere im Gastgewerbe, wo unter Berücksichtigung der Kriterien des § 12a WRG 1959 Schwerkraft-Fettabscheider als Hauptreinigungsschritt den Stand der Technik darstellen, ist im Einzelfall nach Zustimmung des Kanalisationsunternehmens eine Erweiterung des Emissionsbereiches auf 5,0-9,5 zulässig.
 
-- e) Im Einzugsgebiet von nationalen oder internationalen Seen ist die Anforderung auf wenigstens 1 mg/l zu verschärfen.
+- e) Im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festlegen.
+
+- f) Im Einzugsgebiet von nationalen oder internationalen Seen ist die Anforderung auf wenigstens 1 mg/l zu verschärfen.
+
+- g) Für Anwendungen, insbesondere im Gastgewerbe, wo unter Berücksichtigung der Kriterien des § 12a WRG 1959 Schwerkraft-Fettabscheider als Hauptreinigungsschritt den Stand der Technik darstellen, ist eine Emissionsbegrenzung von 200 mg/l zulässig.
