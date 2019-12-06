@@ -1,3 +1,3 @@
 ### Anhang
 
-/Dokumente/Bundesnormen/NOR40209327/image001.jpg
+/Dokumente/Bundesnormen/NOR40219546/image001.jpg
