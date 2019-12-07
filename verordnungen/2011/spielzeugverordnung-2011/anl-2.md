@@ -276,7 +276,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 
 | Chrom (III) | 37,5 | 9,4 | 460 |
 
-| Chrom (VI) | 0,02 | 0,005 | 0,2 |
+| Chrom (VI) | 0,02 | 0,005 | 0,053 |
 
 | Cobalt | 10,5 | 2,6 | 130 |
 
