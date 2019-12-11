@@ -966,7 +966,7 @@ Religiöse Praxis im Alltag einer säkularisierten Gesellschaft
 
 ### 2. Evangelischer Religionsunterricht
 
-Siehe Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung.
+Siehe Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 
 ### 3. Islamischer Religionsunterricht
 

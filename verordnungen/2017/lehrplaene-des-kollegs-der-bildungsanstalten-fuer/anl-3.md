@@ -482,7 +482,7 @@ Siehe Bekanntmachung BGBl. II Nr. 300/2016 in der geltenden Fassung.
 
 ### 2. Evangelischer Religionsunterricht
 
-Siehe Bekanntmachung BGBl. Nr. 355/1985.
+Siehe Bekanntmachung BGBl. Nr. 355/1985 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der geltenden Fassung.
 
 ### 3. Islamischer Religionsunterricht
 

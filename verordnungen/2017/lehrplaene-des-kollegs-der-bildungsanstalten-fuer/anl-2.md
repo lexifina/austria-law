@@ -522,7 +522,7 @@ Siehe Bekanntmachung BGBl. II Nr. 299/2016 in der geltenden Fassung.
 
 ### 2. Evangelischer Religionsunterricht
 
-Siehe Bekanntmachung BGBl. Nr. 906/1994.
+Siehe Bekanntmachung BGBl. Nr. 906/1994 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der geltenden Fassung.
 
 ### 3. Altkatholischer Religionsunterricht
 
