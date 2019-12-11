@@ -650,9 +650,11 @@ Die Schule hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichts
 
 ### 1. Katholischer Religionsunterricht:
 
-### Siehe die Bekanntmachung BGBl. II Nr. 298/2016 in der geltenden Fassung.2. Evangelischer Religionsunterricht
+Siehe die Bekanntmachung BGBl. II Nr. 298/2016 in der geltenden Fassung.
 
-Siehe Bekanntmachung BGBl. Nr. 355/1985.
+### 2. Evangelischer Religionsunterricht
+
+Siehe Bekanntmachung BGBl. Nr. 355/1985 (auslaufend) und Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 
 ### 3. Islamischer Religionsunterricht
 

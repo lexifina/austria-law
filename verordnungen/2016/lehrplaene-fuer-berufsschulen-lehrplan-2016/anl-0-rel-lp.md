@@ -10,7 +10,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 
 - 2. Evangelischer Religionsunterricht
 
-Die Bekanntmachung BGBl. II Nr. 130/2009 (Lehrplan für den Evangelischen Religionsunterricht an berufsbildenden mittleren und höheren Schulen) findet mit der Maßgabe Anwendung, dass Themenbereiche aus jeder Kompetenz A – H einer dem Lehrberuf und den jeweiligen Lehrgangsformen entsprechenden Verteilung von der Lehrperson nach eigenem Ermessen ausgewählt werden sollen.
+Siehe die Bekanntmachung BGBl. II Nr. 395/2019 in der jeweils geltenden Fassung
 
 - 3. Islamischer Religionsunterricht
 
