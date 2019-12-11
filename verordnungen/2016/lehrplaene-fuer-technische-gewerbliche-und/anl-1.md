@@ -184,7 +184,7 @@ Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und Unv
 
 Die Führung eines Ausbildungsschwerpunktes ist in der Bezeichnung des Lehrplans sichtbar zu machen, indem der Bezeichnung der Fachrichtung der Zusatz „Ausbildungsschwerpunkt …“ (mit der festgelegten Bezeichnung) angefügt wird.
 
-Durch schulautonome Beschlussfassung können weitere Pflichtgegenstände im Ausmaß der im Lehrplan als Ausbildungsschwerpunkt festgelegten Semesterwochenstunden als schulautonome Vertiefung festgelegt werden, wenn das zur Erreichung einer Ausbildung in einem Gewerbe auf technischem, gewerblichem oder kunstgewerblichem Gebiet erforderlich ist. Die Führung einer schulautonomen Vertiefung ist in der Bezeichnung des Lehrplans sichtbar zu machen, indem der Bezeichnung des Lehrplans der Zusatz „…- schulautonome Vertiefung …“ (mit der festgelegten Bezeichnung) angefügt wird. Die Bezeichnung der schulautonomen Vertiefung hat jedenfalls abweichend von der Bezeichnung eines anderen verlautbarten Lehrplanes zu erfolgen.
+Durch schulautonome Beschlussfassung können weitere Pflichtgegenstände im Ausmaß der im Lehrplan als Ausbildungsschwerpunkt festgelegten Semesterwochenstunden als schulautonome Vertiefung festgelegt werden, wenn das zur Erreichung einer Ausbildung in einem Gewerbe auf technischem, gewerblichem oder kunstgewerblichem Gebiet erforderlich ist. Die Führung einer schulautonomen Vertiefung ist in der Bezeichnung des Lehrplans sichtbar zu machen, indem der Bezeichnung des Lehrplans der Zusatz „…– schulautonome Vertiefung …“ (mit der festgelegten Bezeichnung) angefügt wird. Die Bezeichnung der schulautonomen Vertiefung hat jedenfalls abweichend von der Bezeichnung eines anderen verlautbarten Lehrplanes zu erfolgen.
 
 ### Bestimmungen bezüglich integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL):
 
@@ -362,7 +362,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 
 b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 
 c) Altkatholischer Religionsunterricht
 
