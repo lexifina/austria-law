@@ -870,7 +870,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der jeweils geltenden Fassung.
 
 b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009 in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 
 c) Altkatholischer Religionsunterricht
 
@@ -2894,7 +2894,7 @@ Die Schülerinnen und Schüler können
 
 - – folgende binomische Formeln (a
 
-/Dokumente/Bundesnormen/NOR40217019/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40219840/hauptdokument.img1is.png
 
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 

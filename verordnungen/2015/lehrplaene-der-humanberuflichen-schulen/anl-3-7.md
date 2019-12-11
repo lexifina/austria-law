@@ -342,7 +342,7 @@ Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
 
 b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 
 c) Altkatholischer Religionsunterricht
 

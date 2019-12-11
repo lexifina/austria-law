@@ -1,3 +1,5 @@
+### Anlage A6
+
 ### HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE – AUFBAULEHRGANG
 
 ### I. STUNDENTAFEL1
@@ -778,7 +780,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 
 c) Altkatholischer Religionsunterricht
 

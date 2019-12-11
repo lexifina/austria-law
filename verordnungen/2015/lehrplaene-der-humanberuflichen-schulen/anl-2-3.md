@@ -826,7 +826,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 571/2003 idF BGBl. II Nr. 284/2014.
 
 b) Evangelischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 130/2009.
+Siehe die Bekanntmachung BGBl. II Nr. 130/2009 (auslaufend) und die Bekanntmachung BGBl. II Nr. 395/2019 (aufsteigend) in der jeweils geltenden Fassung.
 
 c) Altkatholischer Religionsunterricht
 
@@ -3520,11 +3520,11 @@ Die Schülerinnen und Schüler können
 
 - – folgende binomische Formeln
 
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img1is.png
 
   und
 
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img2is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img2is.png
 
   anwenden und damit Terme auflösen bzw. faktorisieren Terme;
 
@@ -3714,21 +3714,21 @@ Die Schülerinnen und Schüler
 
 - – können die Rechengesetze für Logarithmen (
 
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img3is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img3is.png
 
   ,
 
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img4is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img4is.png
 
   ,
 
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img5is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img5is.png
 
   ) beschreiben und diese in Grundaufgaben anwenden;
 
 - – können Gleichungen vom Typ
 
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img6is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img6is.png
 
   mit Hilfe des Logarithmus lösen.
 
@@ -3758,7 +3758,7 @@ Rechengesetze für Logarithmen.
 
 Exponentialgleichungen vom Typ
 
-/Dokumente/Bundesnormen/NOR40217014/hauptdokument.img7is.png
+/Dokumente/Bundesnormen/NOR40219832/hauptdokument.img7is.png
 
 (a und b sind positive reelle Zahlen).
 
