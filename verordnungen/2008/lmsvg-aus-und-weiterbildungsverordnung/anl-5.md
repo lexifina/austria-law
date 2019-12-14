@@ -10,7 +10,7 @@ Ausbildungsdauer: entsprechend den Bestimmungen der Lebensmittelgutachterverordn
 
 Ausbildungsinhalte:
 
-- Allgemein:
+– Allgemein:
 
 1. Organisation und Aufgaben der Agentur oder der jeweiligen Untersuchungsanstalt des Landes
 
@@ -18,9 +18,9 @@ Ausbildungsinhalte:
 
 3. Amtliche Kontrolle gemäß dem LMSVG bei den zuständigen Behörden
 
-4. Organisation und Aufgaben des BMG
+4. Organisation und Aufgaben des BMASGK
 
-- Entsprechend den Bestimmungen der Lebensmittelgutachterverordnung:
+– Entsprechend den Bestimmungen der Lebensmittelgutachterverordnung:
 
 1. Lebensmittel tierischer Herkunft, soweit es sich nicht um in Z 2 genannte Waren oder um Honig handelt
 
@@ -50,30 +50,10 @@ Ausbildungsinhalte:
 
 ## Theoretische Ausbildung
 
-Ausbildungsdauer: 480 UE
+Ausbildungsdauer: 60 UE
 
 Ausbildungsinhalte:
 
-- Allgemein:
-
-1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze, des Strafgesetzbuches und der Strafprozessordnung sowie des Gemeinschaftsrechtes
+1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze sowie des Unionsrechts
 
 2. Überblick über weitere relevante Vorschriften entlang der Lebensmittelkette (z. B. Futtermittel, Weinrecht, Vermarktungsnormen, Tierschutz, GAP, WTO, FAO/WHO, Codex Alimentarius)
-
-3. Grundzüge der Mikrobiologie, Hygiene im Lebensmittelverkehr, spezielle Lebensmittel- und Betriebshygiene
-
-4. Betriebliche Eigenkontrollsysteme, HACCP- Verfahren, Managementsysteme wie z. B. Qualitätssicherungsprogramme der Lebensmittelunternehmen und ihre Bewertung
-
-5. Durchführung der amtlichen Kontrolle (Überwachungsmethoden, Kontrollverfahren, Prüfung schriftlichen Dokumentenmaterials und sonstiger Aufzeichnungen), Qualitätsmanagement der amtlichen Lebensmittelkontrolle; Statistik und Informationstechnologien; amtliche Bescheinigungssysteme, Schnellwarnsysteme RASFF und RAPEX und ihre konkreten Auswirkungen auf die amtliche Lebensmittelkontrolle; Notfallpläne für Krisensituationen einschließlich der Kommunikation zwischen den Mitgliedsstaaten und der Kommission
-
-6. Grundzüge der Ernährungslehre und Toxikologie unter besonderer Berücksichtigung der dem LMSVG unterliegenden Erzeugnisse
-
-- Spezielle Sachgebiete:
-
-1. Warenkunde und Technologie von Lebensmitteln
-
-2. Warenkunde und Technologie von kosmetischen Mitteln
-
-3. Warenkunde und Technologie von Gebrauchsgegenständen
-
-4. Trinkwasser

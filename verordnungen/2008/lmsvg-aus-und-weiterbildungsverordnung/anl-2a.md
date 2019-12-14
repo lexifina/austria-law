@@ -1,10 +1,10 @@
-### Anlage 2
+### Anlage 2a
 
-## Ausbildungsrahmenplan für amtliche Tierärzte
+## Ausbildungsrahmenplan „A“ für amtliche Tierärzte
 
 (Schlachttier- und Fleischuntersuchung sowie Hygienekontrollen)
 
-Die in der Verordnung (EG) Nr. 854/2004 Anhang I Abschnitt III Kapitel IV Teil A genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
+Die in der Delegierten Verordnung (EU) 2019/624 genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
 
 Ausbildungsdauer insgesamt: 274 UE
 
@@ -15,6 +15,8 @@ Ausbildungsdauer: 200 UE (80 UE im Falle der vertieften Ausbildung im Bereich de
 Ausbildungsinhalte:
 
 Praktische Anwendung in Schlachtbetrieben, Zerlegungsbetrieben, Wildbearbeitungsbetrieben,Kühlhäusern und Fleischverarbeitungsbetrieben der im theoretischen Teil vermittelten Wissensinhalte.
+
+Relevante Schulungen während der tierärztlichen Ausbildung können bei der praktischen Ausbildung berücksichtigt werden.
 
 ## Theoretische Ausbildung
 

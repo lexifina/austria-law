@@ -14,7 +14,7 @@ Ausbildungsinhalte:
 
 2. Organisation und Aufgaben der Agentur oder einer Untersuchungsanstalt der Länder im Rahmen der amtlichen Lebensmittelkontrolle
 
-3. Organisation und Aufgaben des BMG.
+3. Organisation und Aufgaben des BMASGK.
 
 ## Theoretische Ausbildung
 
@@ -22,7 +22,7 @@ Ausbildungsdauer: 480 UE
 
 Ausbildungsinhalte:
 
-1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze, des Strafgesetzbuches und der Strafprozessordnung sowie des Gemeinschaftsrechtes
+1. Lebensmittelrechtliche Vorschriften einschließlich der Bewertung von diesbezüglichen Verstößen; Grundzüge der Verwaltungsverfahrensgesetze sowie des Unionsrechts
 
 2. Überblick über weitere relevante Vorschriften entlang der Lebensmittelkette (z. B. Futtermittel, Weinrecht, Vermarktungsnormen, Tierschutz, GAP, WTO, FAO/WHO, Codex Alimentarius)
 

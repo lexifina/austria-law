@@ -1,4 +1,4 @@
-### Anlage 3.B
+### Anlage 3b
 
 ## Ausbildungsrahmenplan „B“ für amtliche Fachassistenten für Trichinenuntersuchungen
 

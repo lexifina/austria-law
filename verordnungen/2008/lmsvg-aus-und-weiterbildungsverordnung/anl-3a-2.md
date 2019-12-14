@@ -1,22 +1,22 @@
-### Anlage 3.A
+### Anlage 3a
 
 ## Ausbildungsrahmenplan „A“ für amtliche Fachassistenten
 
-(Für amtliche Fachassistenten, ausgenommen jene, deren Einsatzbereich auf die Trichinenuntersuchung eingeschränkt ist) Ausbildungsdauer insgesamt: 900 UE
+(Für amtliche Fachassistenten, ausgenommen jene, deren Einsatzbereich auf die Trichinenuntersuchung eingeschränkt ist) Ausbildungsdauer insgesamt: 500 UE
 
-Die in der Verordnung (EG) Nr. 854/2004 Anhang I Abschnitt III Kapitel IV Teil B genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst.
+Die in der Delegierten Verordnung (EU) 2019/624 genannten spezifischen Ausbildungserfordernisse werden zu Ausbildungsinhalten zusammengefasst. Eine ausreichende Berufserfahrung kann die praktische Ausbildung entsprechend verkürzen.
 
 ## Praktische Ausbildung
 
 Ausbildungsdauer: 400 UE
 
-- Ausbildungsinhalte für Haltungsbetriebe:
+– Ausbildungsinhalte für Haltungsbetriebe:
 
 1. Tierhaltung, Tierproduktion und Transport
 
 2. Amtliche Kontrolle
 
-- Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
+– Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
 
 1. Kontrolle der lebenden Tiere
 
@@ -28,13 +28,13 @@ Ausbildungsdauer: 400 UE
 
 ## Theoretische Ausbildung
 
-Ausbildungsdauer: 500 UE
+Ausbildungsdauer 100 UE
 
-- Allgemein
+– Allgemein
 
 Rechtsvorschriften
 
-- Ausbildungsinhalte für die Kontrolle von Haltungsbetrieben:
+– Ausbildungsinhalte für die Kontrolle von Haltungsbetrieben:
 
 1. Tierhaltung, Tierproduktion und Transport
 
@@ -44,7 +44,7 @@ Rechtsvorschriften
 
 4. Amtliche Kontrolle
 
-- Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
+– Ausbildungsinhalte für Untersuchungen im Schlachthof und in Zerlegungsbetrieben:
 
 1. Produktionsorganisation
 
