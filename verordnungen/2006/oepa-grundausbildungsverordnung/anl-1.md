@@ -2,126 +2,110 @@
 
 ### zu § 8 Abs. 2
 
-## Inhalte und Mindeststunden der allgemeinen theoretischen Ausbildung gemäß § 8 Abs. 2
+### Inhalte und Mindeststunden der allgemeinen theoretischen Ausbildung gemäß § 8 Abs. 2
 
-- 1. Rechtskundige Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 haben folgende Module im Ausmaß von mindestens 112 Stunden zu absolvieren:
+- 1. Rechtskundige Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 haben Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes im Ausmaß von mindestens 118 Stunden aus folgenden Themengebieten zu absolvieren:
 
-| a. Juristische Module: | Mindeststunden |
+| a. Juristische Module | Mindeststunden | Prüfung |
 
-| aa. Das Verfahren vor den österreichischen und den europäischen Höchstgerichten | 21 |
+| aa. Gerichtsbarkeit des öffentlichen Rechts und europäische Gerichtsbarkeit | 21 | Ja |
 
-| bb. Anwendung des Europarechts im innerstaatlichen Bereich | 21 |
+| bb. Anwendung des Unionsrechts im innerstaatlichen Bereich | 21 | Ja |
 
-| cc. Der Entstehungsprozess von Gesetzen | 21 |
+| cc. Der Entstehungsprozess von Gesetzen | 21 | Ja |
 
 | b. Organisatorische und ökonomische Module: |
 
-| aa. Der öffentliche Dienst | 21 |
+| aa. Der öffentliche Dienst | 21 | Ja |
 
-| bb. Eines der nachfolgend genannten Module nach Wahl des Auszubildenden: |
+| bb. Eines der nachfolgend genannten Module nach Wahl der Auszubildenden: |
 
-| bb.a Das Bundesministerium als Zentralstelle und der nachgeordnete (bzw. ausgegliederte) Bereich | 14 |
+| bb.a. Das Bundesministerium als Zentralstelle und der nachgeordnete (bzw. ausgegliederte) Bereich | 14 | Ja |
 
-| bb.b. Der interministerielle Kommunikationsprozess | 14 |
+| bb.b. Der Bund als Träger von Privatrechten: Öffentliche Auftragsvergabe und Förderung | 14 | Ja |
 
-| bb.c. Grundzüge des Haushaltswesens | 14 |
+| bb.c. Grundzüge des Haushaltswesens | 14 | Ja |
 
-| c. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 |
+| c. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 | Nein |
 
-- 2. Sonstige Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 haben folgende Module im Ausmaß von mindestens 105 Stunden zu absolvieren:
+| d. Compliance in der öffentlichen Verwaltung: Grundlagen | 6 | Nein |
 
-| Mindeststunden |
+- 2. Sonstige Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 sowie der Verwendungs- bzw. Entlohnungsgruppe A2 bzw. v2 haben Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes im Ausmaß von mindestens 111 Stunden aus folgenden Themengebieten zu absolvieren:
 
-| a. Einführungsmodul: Staat – Bundesverwaltung – Gesellschaft | 14 |
+| Mindeststunden | Prüfung |
 
-| b. Juristische Module: |
+| a. Einführungsmodul: Staat – Bundesverwaltung – Gesellschaft | 14 | Ja |
 
-| aa. Einführung in das öffentliche Recht unter Berücksichtigung des Gemeinschaftsrechtes | 21 |
+| b. Juristische Module |
 
-| bb. Einführung in das AVG-Verfahren | 21 |
+| aa. Einführung in das öffentliche Recht unter Berücksichtigung des Unionsrechtes | 21 | Ja |
 
-| c. Organisatorische und ökonomische Module: |
-
-| aa. Der öffentliche Dienst | 21 |
-
-| bb. Eines der nachfolgend genannten Module nach Wahl des Auszubildenden: |
-
-| bb.a. Das Bundesministerium als Zentralstelle und der nachgeordnete (bzw. ausgegliederte) Bereich | 14 |
-
-| bb.b. Der interministerielle Kommunikationsprozess | 14 |
-
-| bb.c. Grundzüge des Haushaltswesens | 14 |
-
-| d. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 |
-
-- 3. Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A2 bzw. v2 haben folgende Module im Ausmaß von mindestens 105 Stunden zu absolvieren:
-
-| Mindeststunden |
-
-| a. Einführungsmodul: Staat – Bundesverwaltung – Gesellschaft | 14 |
-
-| b. Juristische Module: |
-
-| aa. Einführung in das öffentliche Recht unter Berücksichtigung des Gemeinschaftsrechtes | 21 |
-
-| bb. Einführung in das AVG-Verfahren | 21 |
+| bb. Einführung in das AVG-Verfahren | 21 | Ja |
 
 | c. Organisatorische und ökonomische Module: |
 
-| aa. Der öffentliche Dienst | 21 |
+| aa. Der öffentliche Dienst | 21 | Ja |
 
-| bb. Eines der nachfolgend genannten Module nach Wahl des Auszubildenden: | 14 |
+| bb. Eines der nachfolgend genannten Module nach Wahl der Auszubildenden: |
 
-| bb.a. Das Bundesministerium als Zentralstelle und der nachgeordnete (bzw. ausgegliederte) Bereich | 14 |
+| bb.a. Das Bundesministerium als Zentralstelle und der nachgeordnete (bzw. ausgegliederte) Bereich | 14 | Ja |
 
-| bb.b Der interministerielle Kommunikationsprozess | 14 |
+| bb.b. Der Bund als Träger von Privatrechten: Öffentliche Auftragsvergabe und Förderung | 14 | Ja |
 
-| bb.c. Grundzüge des Haushaltswesens | 14 |
+| bb.c. Grundzüge des Haushaltswesens | 14 | Ja |
 
-| d. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 |
+| d. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 | Nein |
 
-- 4. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A3, A4 und A5 bzw. v3 und v4 bzw. h1, h2 und h3 haben folgende Module im Ausmaß von mindestens 63 Stunden zu absolvieren:
+| e. Compliance in der öffentlichen Verwaltung: Grundlagen | 6 | Nein |
 
-| Mindeststunden |
+- 3. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A3, A4 und A5 bzw. v3 und v4 bzw. h1, h2 und h3 haben Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes im Ausmaß von mindestens 69 Stunden aus folgenden Themengebieten zu absolvieren:
 
-| a. Einführungsmodul: Staat – Bundesverwaltung – Gesellschaft | 14 |
+| Mindeststunden | Prüfung |
 
-| b. Juristische Module: Einführung in das öffentliche Recht unter Berücksichtigung des Gemeinschaftsrechtes | 21 |
+| a. Einführungsmodul: Staat – Bundesverwaltung – Gesellschaft | 14 | Ja |
 
-| c. Organisatorische und ökonomische Module: Der öffentliche Dienst | 14 |
+| b. Juristische Module: Einführung in das öffentliche Recht unter Berücksichtigung des Unionsrechtes | 21 | Ja |
 
-| d. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 |
+| c. Organisatorische und ökonomische Module: Der öffentliche Dienst | 14 | Ja |
 
-- 5. Zusätzlich zu den in den Z 1 bis 4 vorgeschriebenen Modulen haben Bedienstete, die für spezifische Verwendungen vorgesehen sind, folgende Module zu absolvieren:
+| d. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 | Nein |
 
-  - a. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1 und A2 bzw. v1 und v2, die für Aufgaben des Förderungswesens oder für Aufgaben im Zusammenhang mit der Vergabe öffentlicher Aufträge vorgesehen sind:
+| e. Compliance in der öffentlichen Verwaltung: Grundlagen | 6 | Nein |
 
-| Mindeststunden |
+- 4. Zusätzlich zu den in den Z 1 bis 4 vorgeschriebenen Modulen haben Bedienstete, die für spezifische Verwendungen vorgesehen sind, Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes aus folgenden Themengebieten zu absolvieren:
 
-| Förderungswesen und Vergabe öffentlicher Aufträge | 14 |
+  - a. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1 und A2 bzw. v1 und v2, die für Aufgaben im Zusammenhang mit der Vergabe öffentlicher Aufträge vorgesehen sind:
+
+| Mindeststunden | Prüfung |
+
+| Vergaberecht: Grundlagen | 14 | Nein |
 
   - b. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1 und A2 bzw. v1 und v2, die für EU-Aufgaben vorgesehen sind:
 
-| Mindeststunden |
+| Mindeststunden | Prüfung |
 
-| Specialised English Communication | 21 |
+| Specialised English Communication | 21 | Nein |
 
   - c. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1, A2 und A3 bzw. v1, v2 und v3, die für Aufgaben der Personalverwaltung vorgesehen sind:
 
-| Mindeststunden |
+| Mindeststunden | Prüfung |
 
-| Einführung in die Personaladministration | 35 |
+| Lehrgang Personal | 35 | Nein |
 
   - d. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1 und A2 bzw. v1 und v2, die für haushaltsrechtliche Aufgaben vorgesehen sind:
 
-| Mindeststunden |
+| Mindeststunden | Prüfung |
 
-| aa. Haushaltswesen | 28 |
+| aa. Haushaltsrecht des Bundes | 8 | Nein |
 
-| bb. Einführung in das öffentliche Rechnungswesen | 28 |
+| bb. Doppelte Buchführung im Bundeshaushalt I | 16 | Nein |
+
+| cc. Doppelte Buchführung im Bundeshaushalt II | 16 | Nein |
+
+| dd. Doppelte Buchführung im Bundeshaushalt III | 16 | Nein |
 
   - e. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A3 und A4 bzw. v3 und v4, die als Sekretariatskräfte vorgesehen sind:
 
-| Mindeststunden |
+| Mindeststunden | Prüfung |
 
-| ECDL (Europäischer Computerführerschein) | 49 |
+| ECDL (Europäischer Computerführerschein) | 49 | Ja |
