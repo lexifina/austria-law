@@ -64,7 +64,7 @@ Für Sportfahrzeuge, deren Fahrtauglichkeit gemäß Artikel 2.01 Abs. 1 nachgewi
 
   - cc) Artikel 17.14 mit der Maßgabe, dass die Flüssiggasanlage den Bestimmungen der Sportboot-Richtlinie entsprechen muss;
 
-  - dd) Kapitel 17 vollständig, wenn die Flüssiggasanlage nach Inverkehrbringen des Fahrzeuges eingebaut wird.
+  - dd) Kapitel 17 vollständig, wenn die Flüssiggasanlage nach Inverkehrbringen des Fahrzeuges eingebaut wird. Abweichend von Artikel 17.03 Abs. 1 sind auch Behälter mit einer Füllmasse von weniger als 5 kg zulässig.
 
 ### Artikel 2.03
 
@@ -196,7 +196,7 @@ Schraubventile und Abdeckkappen sind gegen Verlust zu sichern.
 
 (5) Die höchstzulässige Nutzlast eines Rafts ist nach folgender Formel zu berechnen:
 
-/Dokumente/Bundesnormen/NOR40218454/image001.png
+/Dokumente/Bundesnormen/NOR40218455/image001.png
 
 In dieser Formel bezeichnet
 

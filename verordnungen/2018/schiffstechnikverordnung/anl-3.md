@@ -292,7 +292,15 @@ Artikel 10.16 Abs. 1 und 2
 
 ## KAPITEL 11
 
-## (Ohne Inhalt)
+## SONDERBESTIMMUNGEN FÜR ELEKTRISCHE SCHIFFSANTRIEBE
+
+### Artikel 11.01
+
+### Anwendung der Vorschriften des ES-TRIN-Standards
+
+Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
+
+Kapitel 11 vollständig mit Ausnahme von Artikel 11.01 Abs. 1 lit. a.
 
 ## KAPITEL 12
 
@@ -322,11 +330,11 @@ Artikel 13.08, wobei abweichend von Abs. 1 mindestens ein Rettungsring vorhanden
 
 P = k
 
-/Dokumente/Bundesnormen/NOR40218434/image001.png
+/Dokumente/Bundesnormen/NOR40218435/image001.png
 
 B
 
-/Dokumente/Bundesnormen/NOR40218434/image001.png
+/Dokumente/Bundesnormen/NOR40218435/image001.png
 
 T [kg]
 
@@ -334,7 +342,7 @@ In dieser Formel bezeichnet
 
 - k den Koeffizienten, der das Verhältnis von L und B sowie die Art des Fahrzeugs berücksichtigt:
 
-/Dokumente/Bundesnormen/NOR40218434/image002.png
+/Dokumente/Bundesnormen/NOR40218435/image002.png
 
 - c die Erfahrungszahl nach folgender Tabelle:
 
@@ -376,11 +384,11 @@ eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Br
 
 (7) Die Mindestbruchkraft R einer Ankerkette ist nach folgender Formel zu berechnen:
 
-/Dokumente/Bundesnormen/NOR40218434/image003.png
+/Dokumente/Bundesnormen/NOR40218435/image003.png
 
 In dieser Formel bezeichnet
 
-P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
+- P' die theoretische, nach den Abs. 1 bis 3 ermittelte Masse des einzelnen Ankers.
 
 Die Bruchkraft der Ankerketten ist den in einem Mitgliedstaat geltenden Normen zu entnehmen.
 
@@ -470,7 +478,7 @@ Kapitel 16 vollständig, wenn sich Heiz- Koch- und Kühleinrichtungen, die mit B
 
 Für Fahrzeuge gemäß Artikel 1.02, ausgenommen solche, die in den Geltungsbereich des Artikels 2.01 fallen, gelten folgende Bestimmungen des ES-TRIN-Standards:
 
-Kapitel 17 vollständig, wenn sich Flüssiggasanlagen für Haushaltszwecke an Bord befinden.
+Kapitel 17 vollständig, wenn sich Flüssiggasanlagen für Haushaltszwecke an Bord befinden. Abweichend von Artikel 17.03 Abs. 1 sind auch Behälter mit einer Füllmasse von weniger als 5 kg zulässig.
 
 ## KAPITEL 18
 
