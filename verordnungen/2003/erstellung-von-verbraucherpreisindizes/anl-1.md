@@ -2,42 +2,40 @@
 
 | Stadt | Prozentanteil |
 
-| Graz | 12,1 |
+| Amstetten | 2,150 |
 
-| Linz | 12,6 |
+| Bregenz | 2,253 |
 
-| Wien | 16,2 |
+| Dornbirn | 2,355 |
 
-| Innsbruck | 7,5 |
+| Eisenstadt | 1,946 |
 
-| Klagenfurt | 7,5 |
+| Graz | 12,365 |
 
-| Salzburg | 7,6 |
+| Innsbruck | 7,667 |
 
-| Kapfenberg | 3,1 |
+| Kapfenberg | 3,174 |
 
-| St. Pölten | 3,2 |
+| Klagenfurt | 7,667 |
 
-| Steyr | 3,5 |
+| Krems/Donau | 2,150 |
 
-| Villach | 3,5 |
+| Linz | 12,877 |
 
-| Wels | 3,5 |
+| Saalbach-Hinterglemm | 1,938 |
 
-| Wiener Neustadt | 3,1 |
+| Salzburg | 7,770 |
 
-| Amstetten | 2,1 |
+| St. Pölten | 3,276 |
 
-| Baden | 1,8 |
+| Schladming | 1,938 |
 
-| Bregenz | 2,2 |
+| Steyr | 3,583 |
 
-| Dornbirn | 2,3 |
+| Villach | 3,583 |
 
-| Eisenstadt | 1,9 |
+| Wels | 3,583 |
 
-| Feldkirch | 2,2 |
+| Wien | 16,551 |
 
-| Krems/Donau | 2,1 |
-
-| Wolfsberg | 2,1 |
+| Wiener Neustadt | 3,174 |
