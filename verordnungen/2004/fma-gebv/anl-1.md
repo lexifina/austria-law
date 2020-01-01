@@ -636,15 +636,23 @@
 
 | III.H.7. | Billigung eines vereinfachten Prospektes im Sinne von § 12 Abs. 3 des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, gemäß § 12 Abs. 4 KMG 2019 in Verbindung mit Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 4 000 |
 
-| III.H.8. | Billigung eines Nachtrages zum Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 10 Abs. 1 Unterabs. 2 der Verordnung (EU) 2017/1129, eines Nachtrages zum einheitlichen Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 9 Abs. 10 der Verordnung (EU) 2017/1129 oder eines Nachtrages zum Prospekt gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 23 Abs. 1 Unterabs. 2 der Verordnung (EU) 2017/1129 | 750 |
+| III.H.8. | Billigung eines Nachtrages zum Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 10 Abs. 1 Unterabs. 2 der Verordnung (EU) 2017/1129, eines Nachtrages zum einheitlichen Registrierungsformular gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 9 Abs. 10 der Verordnung (EU) 2017/1129, eines Nachtrages zum Prospekt gemäß Art. 20 Abs. 2 und 4 in Verbindung mit Art. 23 Abs. 1 Unterabs. 2 der Verordnung (EU) 2017/1129 oder eines Nachtrags zum vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 gemäß § 12 Abs. 4 KMG 2019 in Verbindung mit Art. 20 Abs. 2 und 4 der Verordnung (EU) 2017/1129 | 750 |
 
 | III.H.9. | Billigung eines Prospektes, der von einem Emittenten nach den für ihn geltenden Rechtsvorschriften eines Staates, der nicht Staat des Europäischen Wirtschaftsraumes ist, erstellt worden ist, gemäß Art. 29 Abs. 1 in Verbindung mit Art. 28 Unterabs. 2 der Verordnung (EU) 2017/1129 | 8 750 |
 
-| III.H.10. | Bewilligung der Nichtaufnahme bestimmter Angaben in einen Prospekt gemäß Art. 18 Abs. 1 der Verordnung (EU) 2017/1129 sowie in Verbindung mit § 12 Abs. 4 KMG 2019 in einen vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 je Ausnahme | 150 |
+| III.H.10. | Bewilligung der Nichtaufnahme bestimmter Angaben in einen Prospekt oder in Bestandteilen hiervon gemäß Art. 18 Abs. 1 der Verordnung (EU) 2017/1129 sowie in Verbindung mit § 12 Abs. 4 KMG 2019 in einen vereinfachten Prospekt im Sinne von § 12 Abs. 3 KMG 2019 je Ausnahme | 150 |
 
 | III.H.11. | Hinterlegung eines einheitlichen Registrierungsformulars gemäß Art. 9 Abs. 2 Unterabs. 2 der Verordnung (EU) 2017/1129 | 100 |
 
 | III.H.12. | Hinterlegung der Änderung eines einheitlichen Registrierungsformulars gemäß Art. 9 Abs. 7 der Verordnung (EU) 2017/1129 | 100 |
+
+| III.H.13. | Billigung eines speziellen Registrierungsformulars für einen vereinfachten Prospekt auf der Grundlage der vereinfachten Offenlegungsregelung für Sekundäremissionen im Sinne von Art. 6 Abs. 3 Unterabs. 2 erster und zweiter Satz und Art. 14 Abs. 1 Unterabs. 2 der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 250 |
+
+| III.H.14. | Billigung eines speziellen Registrierungsformulars für einen EU-Wachstumsprospekt im Sinne von Art. 15 Abs. 1 Unterabs. 2 und Art. 6 Abs. 3 Unterabs. 2 erster und zweiter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 250 |
+
+| III.H.15. | Billigung einer Wertpapierbeschreibung für einen vereinfachten Prospekt auf der Grundlage der vereinfachten Offenlegungsregelung für Sekundäremissionen im Sinne von Art. 14 Abs. 1 und Art. 6 Abs. 3 Unterabs. 2 erster und dritter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 250 |
+
+| III.H.16. | Billigung einer speziellen Wertpapierbeschreibung für einen EU-Wachstumsprospekt im Sinne von Art. 15 Abs. 1 Unterabs. 2 und Art. 6 Abs. 3 Unterabs. 2 erster und dritter Satz der Verordnung (EU) 2017/1129 gemäß Art. 20 Abs. 1, 2 und 4 in Verbindung mit Art. 10 der Verordnung (EU) 2017/1129 | 2 250 |
 
 | CSDR (Central Securities Depositories Regulation – Verordnung (EU) Nr. 909/2014) | Euro |
 
@@ -733,6 +741,12 @@
 | IV.A.3. | Bewilligung der Verfügung über ein als Daueranlage gewidmetes Wertpapier (§ 23 Abs. 1 Z 3a PKG) | 300 |
 
 | IV.A.4. | Bewilligung zur Auflösung, Verschmelzung oder Umwandlung einer Pensionskasse (§ 40 PKG) | 1 250 |
+
+| Rechnungskreise 1 bis 4 (§ 19 Abs. 4 zweiter und dritter Satz FMABG) |
+
+| Finanzmarkt-Geldwäschegesetz | Euro |
+
+| V.A.1. | Bearbeitung der Registrierung von Dienstleistern in Bezug auf virtuelle Währungen gemäß § 32a Abs. 1 und 2 des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019 | 3 000 |
 
 ## 3. Teil
 
