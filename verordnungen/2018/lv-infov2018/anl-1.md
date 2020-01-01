@@ -4,7 +4,7 @@
 
 ## Information über die Kosten und Gebühren gemäß § 2 Abs. 5 LV-InfoV 2018
 
-### In die Prämie einkalkulierte Versicherungssteuer, Risikoprämie (zur Deckung versicherungstechnischer Risiken) und Kosten:
+In die Prämie einkalkulierte Versicherungssteuer, Risikoprämie (zur Deckung versicherungstechnischer Risiken) und Kosten:
 
 | Bestandteile der gesamten einbezahlten Prämie | voraussichtlicher prozentueller Anteil an der Prämiensumme |
 
@@ -16,7 +16,7 @@
 
 | Kosten |
 
-### Kosten, die nicht in die Prämie einkalkuliert sind:
+Kosten, die nicht in die Prämie einkalkuliert sind:
 
 | Kostenbestandteile | voraussichtlicher prozentueller Anteil an der Bemessungsgrundlage |
 
@@ -24,15 +24,15 @@
 
 | Risikoprämie, gegliedert nach einzelnen Risiken die [hier ist die jeweilige Bemessungsgrundlage anzugeben] bemessen ist |
 
-### Sonstige Kosten:
+Sonstige Kosten:
 
 [hier sind Kosten und deren Höhe anzugeben, die keine Bemessungsgrundlage haben]
 
-### Kumulative Wirkung der Gesamtkosten auf die Anlagerendite:
+Kumulative Wirkung der Gesamtkosten auf die Anlagerendite:
 
 [Diese Tabelle ist für die klassische und kapitalanlageorientierte Lebensversicherung sowie, soweit relevant, für die prämienbegünstigte Zukunftsvorsorge zu befüllen, andernfalls zu streichen]
 
-| Gesamtverzinsung | Minderung der Gesamtverzinsung | effektive Gesamtverzinsung |
+| Gesamtverzinsung | effektive Gesamtverzinsung | Zinsminderung |
 
 | Szenario 1 |
 
@@ -44,11 +44,11 @@ Die Gesamtverzinsung ist der durchschnittliche jährliche Ertrag, der dem Versic
 
 Die effektive Gesamtverzinsung ist der durchschnittliche jährliche Ertrag in Prozent auf die gesamte einbezahlte Prämie unter der Annahme, dass der Vertrag nicht vorzeitig beendet wird und daher die in der Modellrechnung [konkreter Hinweis auf die Tabelle gemäß Anlage 2] angegebene Leistung zum Ende der vereinbarten Vertragslaufzeit erbracht wird. Die effektive Gesamtverzinsung berücksichtigt bereits den Effekt sämtlicher renditemindernder Größen (Versicherungssteuer, Risikoprämie und Kosten) auf die Versicherungsleistung.
 
-Die Minderung der Gesamtverzinsung ergibt sich aus der Gesamtverzinsung abzüglich der effektiven Gesamtverzinsung.
+Die Zinsminderung gibt an, um wie viele Prozentpunkte die effektive Gesamtverzinsung jährlich höher wäre, wenn Versicherungssteuer, Risikoprämie und sämtliche Kosten die Leistung nicht mindern würden. Da die Höhe der Risikoprämie die Zinsminderung beeinflusst, hängt die Höhe der Zinsminderung auch vom Umfang des vereinbarten Versicherungsschutzes ab.
 
 [Diese Tabelle ist für die fonds- und indexgebundene Lebensversicherung sowie, soweit relevant, für die prämienbegünstigte Zukunftsvorsorge zu befüllen, andernfalls zu streichen]
 
-| angenommene Wertentwicklung | Minderung der Wertentwicklung | effektive Wertenwicklung |
+| angenommene Wertentwicklung | effektive Wertentwicklung | Zinsminderung |
 
 | Szenario 1 | 2% |
 
@@ -62,9 +62,9 @@ Die angenommene Wertentwicklung entspricht dem durchschnittlichen jährlichen Er
 
 Die effektive Wertentwicklung ist der durchschnittliche jährliche Ertrag in Prozent auf die gesamte einbezahlte Prämie unter der Annahme, dass der Vertrag nicht vorzeitig beendet wird und daher die in der Modellrechnung [konkreter Hinweis auf die Tabelle gemäß Anlage 2] angegebene Leistung zum Ende der vereinbarten Vertragslaufzeit erbracht wird. Die effektive Wertentwicklung berücksichtigt bereits den Effekt sämtlicher renditemindernder Größen (Versicherungssteuer, Risikoprämie und Kosten) auf die Versicherungsleistung.
 
-Die Minderung der Wertentwicklung ergibt sich aus der angenommenen Wertentwicklung abzüglich der effektiven Wertentwicklung.
+Die Zinsminderung gibt an, um wie viele Prozentpunkte die effektive Wertentwicklung höher wäre, wenn Versicherungssteuer, Risikoprämie und sämtliche Kosten die Leistung nicht mindern würden. Da die Höhe der Risikoprämie die Zinsminderung beeinflusst, hängt die Höhe der Zinsminderung auch vom Umfang des vereinbarten Versicherungsschutzes ab.
 
-### Angaben zur garantierten Verzinsung:
+Angaben zur garantierten Verzinsung:
 
 [Diese Tabelle ist zu befüllen, soweit relevant.]
 
@@ -74,6 +74,6 @@ Der Garantiezinssatz ist der jährlich garantierte Ertrag in Prozent auf das ver
 
 Der effektive Garantiezinssatz ist der durchschnittliche jährliche Ertrag in Prozent auf die gesamte einbezahlte Prämie unter der Annahme, dass der Vertrag nicht vorzeitig beendet wird und daher die in der Modellrechnung [konkreter Hinweis auf die Tabelle gemäß Anlage 2] angegebene garantierte Leistung zum Ende der vereinbarten Vertragslaufzeit erbracht wird.
 
-### Gebühren:
+Gebühren:
 
 [Hier hat die Information über Gebühren gemäß § 2 Abs. 5 Z 4 zu erfolgen]
