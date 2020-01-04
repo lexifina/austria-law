@@ -1,5 +1,5 @@
 ### Anlage 2
 
-### Waffenembargoländer – Einfuhrverbot
+## Waffenembargoländer – Einfuhrverbot
 
-Demokratische Volksrepublik Korea, Eritrea, Iran, Libyen, Russland.
+Demokratische Volksrepublik Korea, Iran, Libyen, Russland.
