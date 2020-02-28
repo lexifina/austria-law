@@ -1,3 +1,3 @@
 ### Anlage E
 
-/Dokumente/Bundesnormen/NOR40160376/image001.png
+/Dokumente/Bundesnormen/NOR40221036/hauptdokument.img1is.png
