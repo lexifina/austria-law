@@ -12,7 +12,7 @@
 
 - 5. Beta-Agonisten;
 
-- 6. Stoffe des Anhangs IV der Verordnung (EWG) Nr. 2377/90 des Rates vom 26. Juni 1990.
+- 6. Stoffe der Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010
 
 ### GRUPPE B – Tierarzneimittel (einschließlich nicht registrierter Stoffe, die zu tiermedizinischen Zwecken verwendet werden können) und Kontaminanten
 
