@@ -22,7 +22,7 @@ Wie im Lehrplan der Handelsakademie (Anlage A 1).
 
 ### (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)
 
-| A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrver-pflich-tungs-gruppe |
+| A. | Pflichtgegenstände, Verbindliche Übungen | Wochenstunden Semester | Lehrverpflichtungsgruppe |
 
 | 1. | 2. | 3. | 4. | Summe |
 
@@ -154,7 +154,7 @@ Als fremdsprachlicher Schwerpunkt sind in einzelnen Pflichtgegenständen (ausgen
 
 - 1. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung
 
 - 2. Evangelischer Religionsunterricht
 
