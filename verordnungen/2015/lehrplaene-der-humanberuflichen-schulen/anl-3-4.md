@@ -864,9 +864,9 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 
 ### V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-a) Katholischer Religionsunterricht
+- a. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung.
 
 b) Evangelischer Religionsunterricht
 
@@ -2894,7 +2894,7 @@ Die Schülerinnen und Schüler können
 
 - – folgende binomische Formeln (a
 
-/Dokumente/Bundesnormen/NOR40219840/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40222730/hauptdokument.img1is.png
 
   b)² und a² – b² anwenden und damit Terme auflösen bzw. Terme faktorisieren;
 

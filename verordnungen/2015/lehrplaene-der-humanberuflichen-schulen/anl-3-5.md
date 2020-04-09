@@ -396,9 +396,9 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 
 ### V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 
-a) Katholischer Religionsunterricht
+- a. Katholischer Religionsunterricht
 
-Siehe die Bekanntmachung BGBl. Nr. 416/1989 in der jeweils geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 136/2020 in der geltenden Fassung.
 
 b) Evangelischer Religionsunterricht
 
