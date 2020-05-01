@@ -40,81 +40,199 @@ Entsprechend dem Vorsorgeprinzip sind bei der Sicherheitsbewertung die folgenden
 
 ### C. METHODIK
 
-### C.1. Merkmale von GVO und Freisetzungen
+### C.1. Allgemeine und besondere Erwägungen für die Sicherheitsbewertung
 
-Je nach Fall sind bei der Sicherheitsbewertung die folgenden relevanten technischen und wissenschaftlichen Einzelheiten hinsichtlich nachstehender Merkmale zu berücksichtigen:
+- 1. Beabsichtigte und unbeabsichtigte Änderungen:
 
-- – der (die) Empfänger- oder Ausgangsorganismus (-organismen),
+Im Rahmen der Ermittlung und Bewertung etwaiger schädlicher Auswirkungen gemäß Abschnitt A ermittelt die Sicherheitsbewertung die beabsichtigten und unbeabsichtigten Änderungen, die sich aus der gentechnischen Veränderung ergeben, und bewertet deren Potenzial, sich schädlich auf die menschliche Gesundheit und auf die Umwelt auszuwirken.
 
-- – die genetische(n) Veränderung(en), sei es Einfügung oder Deletion genetischen Materials sowie die relevanten Informationen über den Vektor und den Spenderorganismus,
+Beabsichtigte Änderungen aufgrund der gentechnischen Veränderung sind geplante Änderungen zur Erreichung der ursprünglichen Ziele der gentechnischen Veränderung.
 
-- – der GVO,
+Unbeabsichtigte Änderungen aufgrund der gentechnischen Veränderung sind kohärent auftretende Änderungen, die über die mit der gentechnischen Veränderung beabsichtigte(n) Änderung(en) hinausgehen.
 
-- – die vorgesehene Freisetzung oder die vorgesehene Verwendung einschließlich deren Umfang,
+Beabsichtigte und unbeabsichtigte Änderungen können direkte oder indirekte sowie sofortige oder spätere Auswirkungen auf die menschliche Gesundheit und die Umwelt haben.
 
-- – das etwaige Aufnahmemilieu, und
+- 2. Langfristige schädliche Auswirkungen und kumulative langfristige schädliche Auswirkungen in der Sicherheitsbewertung für Anträge gemäß § 55 Abs. 1 GTG:
 
-- – die Wechselwirkungen zwischen diesen Faktoren.
+Langfristige Auswirkungen eines GVO ergeben sich entweder aus einer verspäteten Reaktion der Organismen oder ihrer Nachkommen auf eine langfristige oder chronische Exposition gegenüber einem GVO oder aus einer zeitlich und räumlich extensiven Nutzung eines GVO.
 
-Informationen über Freisetzungen von ähnlichen Organismen und Organismen mit ähnlichen Merkmalen und deren Wechselwirkung mit ähnlichen Milieus können bei der Sicherheitsbewertung hilfreich sein.
+Bei der Ermittlung und Bewertung der möglichen langfristigen schädlichen Auswirkungen eines GVO auf die menschliche Gesundheit und die Umwelt ist Folgendes zu berücksichtigen:
 
-### C.2. Schritte bei der Sicherheitsbewertung
+  - a) die langfristigen Wechselwirkungen zwischen GVO und Aufnahmemilieu;
 
-Bei den Schlussfolgerungen aus der Sicherheitsbewertung sollte Folgendem Rechnung getragen werden:
+  - b) die Eigenschaften des GVO, die auf lange Sicht wichtig werden;
 
-- 1. Ermittlung von Merkmalen, die schädliche Auswirkungen haben könnten
+  - c) Daten, die im Rahmen wiederholter absichtlicher Freisetzungen oder des wiederholten Inverkehrbringens des GVO über einen langen Zeitraum hinweg erhoben wurden.
 
-Alle Merkmale der GVO, die mit der genetischen Veränderung in Verbindung stehen und schädliche Auswirkungen auf die menschliche Gesundheit oder die Umwelt haben könnten, sind zu ermitteln. Der Vergleich der Merkmale der GVO mit denen des unveränderten Organismus unter gleichen Bedingungen für die Freisetzung oder Nutzung erleichtern die Ermittlung spezifischer schädlicher Auswirkungen, die aufgrund der genetischen Veränderung auftreten können. Wichtig dabei ist, dass keine etwaigen schädlichen Auswirkungen deshalb außer Acht gelassen werden, weil deren Auftreten als unwahrscheinlich angesehen wird.
+Bei der Ermittlung und Bewertung der in der Einleitung zu Anlage 2 genannten etwaigen kumulativen langfristigen schädlichen Auswirkungen sind auch die GVO zu berücksichtigen, die in der Vergangenheit absichtlich freigesetzt oder in Verkehr gebracht wurden.
 
-Etwaige schädliche Auswirkungen von GVO werden sich von Fall zu Fall unterscheiden; zu ihnen können gehören:
+- 3. Qualität der Daten:
 
-- – Krankheiten beim Menschen, einschließlich allergener und toxischer Wirkung (siehe z. B. Abschnitt II Buchstabe A Nummer 11 und Abschnitt II Buchstabe C Nummer 2 Buchstabe i) in Anlage 1 Teil A und Buchstabe B Nummer 7 in Anlage 1 Teil B);
+Zur Durchführung einer Sicherheitsbewertung für einen Antrag gemäß § 55 Abs. 1 GTG stellt der Antragsteller bereits verfügbare Daten aus der wissenschaftlichen Literatur oder aus anderen Quellen, einschließlich Überwachungsberichten, zusammen und erhebt die erforderlichen Daten, indem er – soweit möglich – geeignete Studien durchführt. Gegebenenfalls hat der Antragsteller in der Sicherheitsbewertung zu begründen, warum eine Erhebung von Daten im Rahmen von Studien nicht möglich ist.
 
-- – Krankheiten bei Tieren und Pflanzen einschließlich toxischer und in den hierfür in Frage kommenden Fällen allergener Wirkung (siehe z. B. Abschnitt II Buchstabe A Nummer 11 und Abschnitt II Buchstabe C Nummer 2 Buchstabe i) in Anlage 1 Teil A und Buchstabe B Nummer 7 und Buchstabe D Nummer 8 in Anlage 1 Teil B);
+Die Sicherheitsbewertung für Anträge gemäß § 37 Abs. 1 GTG stützt sich mindestens auf die bereits der wissenschaftlichen Literatur oder anderen Quellen zu entnehmenden Daten, gegebenenfalls ergänzt durch zusätzliche vom Antragsteller erhobene Daten.
 
-- – Auswirkungen auf die Populationsdynamik von Arten im Aufnahmemilieu und die genetische Vielfalt einer jeden dieser Populationen (siehe z. B. Abschnitt IV Buchstabe B Nummern 8, 9 und 12 in Anlage 1 Teil A);
+Werden in der Sicherheitsbewertung außerhalb Europas erhobene Daten vorgelegt, so ist deren Relevanz für das Aufnahmemilieu/die Aufnahmemilieus in der Union zu begründen.
 
-- – veränderte Empfänglichkeit für Pathogene, wodurch die Verbreitung von ansteckenden Krankheiten und/oder die Entstehung neuer Reservoirs oder Vektoren begünstigt wird;
+Daten, die in Sicherheitsbewertungen für Anträge gemäß § 55 Abs. 1 GTG vorgelegt werden, haben folgende Anforderungen zu erfüllen:
 
-- – Gefährdung der Prophylaxe und Therapie in den Bereichen Medizin, Tiermedizin und Pflanzenschutz, z. B. durch die Übertragung von Genen, die eine Resistenz gegen Antibiotika verleihen, die in der Human- bzw. Tiermedizin verwendet werden (siehe z. B. Abschnitt II Buchstabe A Nummer 11 Buchstabe e) und Abschnitt II Buchstabe C Nummer 2 Buchstabe i) lit. dd) in Anlage 1 Teil A);
+  - a) Falls in der Sicherheitsbewertung toxikologische Untersuchungen zur Bewertung von Risiken für die Gesundheit von Mensch oder Tier vorgelegt werden, hat der Antragsteller nachzuweisen, dass diese Untersuchungen in Einrichtungen durchgeführt wurden, die Folgendes erfüllen:
 
-- – Auswirkungen auf die Biogeochemie (biogeochemische Zyklen), insbesondere den Abbau von Kohlenstoff und Stickstoff infolge von Änderungen bei der Zersetzung organischer Stoffe im Boden (siehe z. B. Abschnitt II Buchstabe A Nummer 11 Buchstabe f) und Abschnitt IV Buchstabe B Nummer 15 in Anlage 1 Teil A und Buchstabe D Nummer 11 in Anlage 1 Teil B).
+    - i) die Anforderungen der Richtlinie 2004/10/EG oder
 
-Schädliche Auswirkungen können direkt oder indirekt auftreten infolge
+    - ii) die OECD-Grundsätze der Guten Laborpraxis, sofern die Untersuchungen außerhalb der EU durchgeführt wurden;
 
-- – der Ausbreitung des/der GVO in die Umwelt,
+  - b) falls in der Sicherheitsbewertung Studien vorgelegt werden, bei denen es sich nicht um toxikologische Untersuchungen handelt, müssen diese Studien
 
-- – der Übertragung des eingefügten genetischen Materials auf andere Organismen oder denselben Organismus, sei er genetisch verändert oder nicht,
+    - i) gegebenenfalls den in der Richtlinie 2004/10/EG festgelegten Grundsätzen der Guten Laborpraxis genügen oder
 
-- – der phänotypischen und genetischen Instabilität,
+    - ii) von Einrichtungen durchgeführt werden, die gemäß der einschlägigen ISO-Norm akkreditiert sind, oder
 
-- – Wechselwirkung mit anderen Organismen,
+    - iii) in Ermangelung einer einschlägigen ISO-Norm im Einklang mit international anerkannten Normen durchgeführt werden;
 
-- – Änderungen der Bewirtschaftung, gegebenenfalls auch bei landwirtschaftlichen Praktiken.
+  - c) die Angaben zu den Ergebnissen der Untersuchungen bzw. Studien nach den Buchstaben a und b sowie zu den verwendeten Untersuchungsprotokollen müssen zuverlässig und umfassend sein und die Rohdaten in einem für die Durchführung statistischer oder anderer Analysen geeigneten elektronischen Format enthalten;
 
-- 2. Bewertung der möglichen Folgen der einzelnen schädlichen Auswirkungen, falls diese eintreten
+  - d) soweit möglich hat der Antragsteller anzugeben und zu begründen, welcher Auswirkungsumfang mit jeder einzelnen Untersuchung bzw. Studie erfasst werden soll;
 
-Es ist das Ausmaß jeder möglichen schädlichen Auswirkung zu bewerten. Bei der Bewertung wird angenommen, dass die betreffende schädliche Auswirkung eintritt. Das Ausmaß der schädlichen Auswirkung wird wahrscheinlich durch die Umwelt, in der/die GVO freigesetzt werden soll(en), und die Art der Freisetzung beeinflusst.
+  - e) bei der Auswahl der Standorte für Feldversuche sind Aufnahmemilieus auszuwählen, die im Hinblick auf die potenzielle Exposition und Wirkung an den Orten, an denen der GVO freigesetzt werden könnte, relevant sind. Die Auswahl ist in der Sicherheitsbewertung zu begründen;
 
-- 3. Bewertung der Wahrscheinlichkeit des Auftretens der einzelnen möglichen schädlichen Auswirkungen
+  - f) das nicht gentechnisch veränderte Vergleichsprodukt muss für das relevante Aufnahmemilieu/die relevanten Aufnahmemilieus geeignet sein und über einen mit dem GVO vergleichbaren genetischen Hintergrund verfügen. Die Wahl des Vergleichsprodukts ist in der Sicherheitsbewertung zu begründen.
 
-Ein Hauptfaktor bei der Bewertung der Wahrscheinlichkeit, dass eine schädliche Auswirkung eintritt, sind die Merkmale des Milieus, in der der/die GVO freigesetzt werden soll(en), sowie die Art der Freisetzung.
+- 4. Kombinierte Transformationsereignisse in Anträgen gemäß § 55 Abs. 1 GTG:
 
-- 4. Einschätzung des Risikos, das von jedem ermittelten Merkmal des/der GVO ausgeht
+Für die Sicherheitsbewertung in Anträgen gemäß § 55 Abs. 1 GTG, die einen GVO mit kombinierten Transformationsereignissen betreffen, gilt Folgendes:
 
-Das Risiko für die menschliche Gesundheit und die Umwelt durch jedes ermittelte Merkmal des GVO, das schädliche Auswirkungen haben kann, sollte, soweit es der Stand der Wissenschaft erlaubt, eingeschätzt werden, wobei die Wahrscheinlichkeit, dass die schädliche Auswirkung eintritt, und das Ausmaß der Folgen im Fall ihres Eintretens zusammen zu berücksichtigen sind.
+  - a) Der Antragsteller legt für jedes einzelne Transformationsereignis im GVO eine Sicherheitsbewertung vor oder verweist auf bereits eingereichte Anträge für diese einzelnen Transformationsereignisse.
 
-- 5. Strategien für das Management der Risiken der absichtlichen Freisetzung oder des Inverkehrbringens von GVO
+  - b) Der Antragsteller legt eine Bewertung der folgenden Aspekte vor:
 
-Bei der Sicherheitsbewertung können Risiken, die ein Risikomanagement erfordern, sowie die besten Methoden dafür festgestellt werden; eine Strategie für das Risikomanagement sollte erstellt werden.
+    - i) Stabilität der Transformationsereignisse;
 
-- 6. Bestimmung des Gesamtrisikos des/der GVO
+    - ii) Expression der Transformationsereignisse;
 
-Unter Berücksichtigung der vorgeschlagenen Strategien für das Risikomanagement sollte eine Bewertung des Gesamtrisikos des/der GVO vorgenommen werden.
+    - iii) potenzielle additive, Synergie- oder Antagonismuseffekte, die sich aus der Kombination der Transformationsereignisse ergeben.
 
-### D. SCHLUSSFOLGERUNGEN ÜBER DIE MÖGLICHEN AUSWIRKUNGEN DER FREISETZUNG BZW. DES INVERKEHRBRINGENS VON GVO AUF DIE UMWELT
+  - c) Wenn die Nachkommen des GVO verschiedene Unterkombinationen der kombinierten Transformationsereignisse enthalten können, legt der Antragsteller entweder eine wissenschaftliche Begründung dafür vor, warum die Vorlage von Versuchsdaten für die betreffenden Unterkombinationen – unabhängig von deren Ursprung – nicht notwendig ist, oder er legt die entsprechenden Versuchsdaten vor, wenn keine solche Begründung vorliegt.
 
-Auf der Grundlage einer Sicherheitsbewertung gemäß der in den Abschnitten B und C genannten Grundprinzipien und Methoden sollten die Anträge in den hierfür in Frage kommenden Fällen Informationen über die in den Abschnitten D1 und D2 genannten Punkte enthalten, damit leichter Schlussfolgerungen über die möglichen Auswirkungen der Freisetzung bzw. des Inverkehrbringens von GVO auf die Umwelt gezogen werden können.
+### C.2. Eigenschaften von GVO und der Freisetzungen
+
+Bei der Sicherheitsbewertung sind die relevanten technischen und wissenschaftlichen Einzelheiten zu berücksichtigen hinsichtlich der Eigenschaften
+
+    - – des/der Empfänger- oder Elternorganismus (-organismen);
+
+    - – der gentechnische(n) Veränderung(en), sei es Insertion oder Deletion genetischen Materials, sowie der relevanten Informationen über den Vektor und den Spenderorganismus;
+
+    - – der GVO;
+
+    - – der vorgesehenen Freisetzung oder Verwendung einschließlich deren Umfang;
+
+    - – des/der etwaigen Aufnahmemilieus, in das/die der GVO freigesetzt werden wird und in dem/denen sich das Transgen ausbreiten könnte und
+
+    - – die Wechselwirkung(en) zwischen diesen Eigenschaften.
+
+In der Sicherheitsbewertung sind vorbehaltlich § 37 Abs. 4 oder § 55 Abs. 4 GTG relevante Informationen zu vorherigen Freisetzungen der gleichen oder ähnlicher GVO und von Organismen mit ähnlichen Merkmalen sowie zu deren biotischer und abiotischer Interaktion mit ähnlichen Aufnahmemilieus, einschließlich aus der Überwachung solcher Organismen resultierender Informationen, zu berücksichtigen.
+
+### C.3. Schritte bei der Sicherheitsbewertung
+
+Die Sicherheitsbewertung ist für jeden relevanten, in den Abschnitten D.1 oder D.2 genannten Risikobereich durchzuführen; hierbei ist nach den folgenden sechs Schritten vorzugehen:
+
+- 1. Problemformulierung einschließlich Gefahrenbestimmung:
+
+In der Problemformulierung sind
+
+  - a) alle mit der gentechnischen Veränderung verbundenen Veränderungen der Eigenschaften des Organismus zu nennen; hierzu werden die Eigenschaften des GVO denjenigen der gewählten nicht gentechnisch veränderten Vergleichsprodukte unter vergleichbaren Bedingungen für die Freisetzung oder Nutzung gegenübergestellt;
+
+  - b) etwaige schädliche Auswirkungen auf die menschliche Gesundheit oder auf die Umwelt zu nennen, die mit den gemäß Buchstabe a benannten Veränderungen verbunden sind.
+
+Etwaige schädliche Auswirkungen dürfen nicht deshalb außer Acht gelassen werden, weil deren Auftreten als unwahrscheinlich angesehen wird.
+
+Etwaige schädliche Auswirkungen werden sich von Fall zu Fall unterscheiden; zu ihnen können gehören:
+
+    - – Auswirkungen auf die Populationsdynamik von Arten im Aufnahmemilieu und auf die genetische Vielfalt jeder dieser Populationen, die einen Rückgang der biologischen Vielfalt zur Folge haben könnten;
+
+    - – veränderte Empfänglichkeit für Pathogene, wodurch die Verbreitung von ansteckenden Krankheiten oder die Entstehung neuer Reservoirs oder Vektoren begünstigt wird;
+
+    - – Gefährdung der Prophylaxe und Therapie in den Bereichen Medizin, Tiermedizin und Pflanzenschutz, z. B. durch die Übertragung von Genen, die eine Resistenz gegen in der Human- bzw. Tiermedizin verwendete Antibiotika verleihen;
+
+    - – Auswirkungen auf die Biogeochemie (biogeochemische Zyklen), einschließlich des Abbaus von Kohlenstoff und Stickstoff infolge von Änderungen bei der Zersetzung organischer Stoffe im Boden;
+
+    - – Krankheiten des Menschen, einschließlich allergener und toxischer Reaktionen;
+
+    - – Krankheiten von Tieren und Pflanzen, einschließlich toxischer und gegebenenfalls – im Falle von Tieren – allergener Reaktionen.
+
+Werden mögliche langfristige schädliche Auswirkungen eines GVO ermittelt, sind diese in Form von Schreibtischstudien zu bewerten, und zwar möglichst mithilfe eines oder mehrerer der folgenden Elemente:
+
+    - i) aus früheren Erfahrungen resultierende Ergebnisse;
+
+    - ii) verfügbare Datensätze und Literatur;
+
+    - iii) mathematische Modelle.
+
+  - c) relevante Bewertungsendpunkte zu nennen.
+
+Potenzielle schädliche Auswirkungen, die die benannten relevanten Bewertungsendpunkte beeinflussen könnten, sind in den nachfolgenden Schritten der Risikobewertung zu berücksichtigen.
+
+  - d) die Expositionspfade oder anderen Mechanismen zu nennen und zu beschreiben, über die die schädlichen Auswirkungen auftreten könnten.
+
+Schädliche Auswirkungen können direkt oder indirekt über Expositionspfade oder andere Mechanismen auftreten, die Folgendes umfassen können:
+
+    - – Ausbreitung des/der GVO in die Umwelt;
+
+    - – Übertragung des eingeführten genetischen Materials auf denselben Organismus oder andere Organismen, seien sie gentechnisch verändert oder nicht;
+
+    - – phänotypische und genetische Instabilität;
+
+    - – Wechselwirkungen mit anderen Organismen;
+
+    - – Änderungen der Bewirtschaftung, gegebenenfalls einschließlich landwirtschaftlicher Praktiken.
+
+  - e) überprüfbare Hypothesen zu formulieren und relevante Messungsendpunkte zu definieren, um – soweit möglich – eine quantitative Bewertung der etwaigen schädlichen Auswirkung(en) zu ermöglichen;
+
+  - f) mögliche Unsicherheiten, einschließlich Wissenslücken und methodischer Grenzen, in Betracht zu ziehen.
+
+- 2. Charakterisierung der Gefahren:
+
+Das Ausmaß jeder etwaigen schädlichen Auswirkung wird bewertet. Bei der Bewertung wird angenommen, dass die betreffende schädliche Auswirkung eintritt. In der Sicherheitsbewertung ist zu berücksichtigen, dass das Ausmaß wahrscheinlich durch das Aufnahmemilieu/die Aufnahmemilieus, in dem/denen der GVO freigesetzt werden soll, sowie durch den Umfang und die Bedingungen der Freisetzung beeinflusst wird.
+
+Soweit möglich sind bei der Bewertung quantitative Angaben zu machen.
+
+Werden bei der Bewertung qualitative Angaben gemacht, so ist eine Beschreibung auf Basis von Kategorien zu verwenden (‚hoch‘, ‚mäßig‘, ‚gering‘ oder ‚zu vernachlässigen‘), und es ist zu erläutern, für welche Wirkungsskalen die einzelnen Kategorien stehen.
+
+- 3. Charakterisierung der Exposition:
+
+Die Wahrscheinlichkeit des Auftretens jeder einzelnen etwaigen schädlichen Auswirkung ist zu bewerten, um – soweit möglich – eine quantitative Bewertung der Exposition in Form einer relativen Messgröße der Wahrscheinlichkeit anzugeben; anderenfalls ist eine qualitative Bewertung der Exposition vorzulegen. Die Eigenschaften des/der Aufnahmemilieus und der Geltungsbereich des Antrages sind zu berücksichtigen.
+
+Werden bei der Bewertung qualitative Angaben gemacht, so ist eine Beschreibung der Exposition auf Basis von Kategorien zu verwenden (‚hoch‘, ‚mäßig‘, ‚gering‘ oder ‚zu vernachlässigen‘), und es ist zu erläutern, für welche Wirkungsskalen die einzelnen Kategorien stehen.
+
+- 4. Risikocharakterisierung:
+
+Zur Charakterisierung des Risikos werden für jede etwaige schädliche Auswirkung das Ausmaß und die Wahrscheinlichkeit des Auftretens der schädlichen Auswirkung zueinander in Beziehung gesetzt, um eine quantitative oder semiquantitative Risikoeinschätzung abzugeben.
+
+Ist eine quantitative oder semiquantitative Einschätzung nicht möglich, so ist eine qualitative Einschätzung vorzulegen. In diesem Fall ist eine Beschreibung des Risikos auf Basis von Kategorien zu verwenden (‚hoch‘, ‚mäßig‘, ‚gering‘ oder ‚zu vernachlässigen‘), und es ist zu erläutern, für welche Wirkungsskalen die einzelnen Kategorien stehen.
+
+Gegebenenfalls ist für jedes ermittelte Risiko die Unsicherheit zu beschreiben und möglichst zu quantifizieren.
+
+- 5. Risikomanagementstrategien:
+
+Werden Risiken ermittelt, die aufgrund ihrer Charakterisierung Maßnahmen zu deren Management erfordern, so ist eine Risikomanagementstrategie vorzuschlagen.
+
+Die Risikomanagementstrategien sind im Hinblick auf die Verringerung der Gefahr oder der Exposition oder beider Faktoren zu beschreiben und müssen in einem angemessenen Verhältnis zur angestrebten Risikominderung, zum Umfang und zu den Bedingungen der Freisetzung sowie zu den in der Sicherheitsbewertung ermittelten Unsicherheitsniveaus stehen.
+
+Die sich daraus ergebende Verringerung des Gesamtrisikos ist nach Möglichkeit zu quantifizieren.
+
+- 6. Bewertung des Gesamtrisikos und Schlussfolgerungen:
+
+Es ist eine qualitative und – sofern möglich – quantitative Bewertung des vom GVO ausgehenden Gesamtrisikos vorzunehmen; dabei sind die Ergebnisse der Risikocharakterisierung, die vorgeschlagenen Risikomanagementstrategien und die entsprechenden Unsicherheitsniveaus zu berücksichtigen.
+
+Die Bewertung des Gesamtrisikos umfasst gegebenenfalls die für jedes ermittelte Risiko vorgeschlagenen Risikomanagementstrategien.
+
+In der Bewertung des Gesamtrisikos und den Schlussfolgerungen sind außerdem spezifische Anforderungen für den GVO-Überwachungsplan und gegebenenfalls für die Überwachung der Wirksamkeit der vorgeschlagenen Risikomanagementmaßnahmen vorzuschlagen.
+
+Bei Anträgen gemäß § 55 Abs. 1 GTG umfasst die Bewertung des Gesamtrisikos auch eine Erläuterung der im Rahmen der Sicherheitsbewertung zugrunde gelegten Annahmen und der Art und des Umfangs der mit den Risiken verbundenen Unsicherheiten sowie eine Begründung der vorgeschlagenen Risikomanagementmaßnahmen.
+
+### D. Schlussfolgerungen der Sicherheitsbewertung zu den spezifischen Risikobereichen
+
+Es sind Schlussfolgerungen zu den aus der Freisetzung oder dem Inverkehrbringen von GVO resultierenden möglichen Auswirkungen auf die Umwelt in relevanten Aufnahmemilieus zu ziehen, und zwar für jeden relevanten Risikobereich gemäß Abschnitt D.1 (für GVO, die keine höheren Pflanzen sind) bzw. Abschnitt D.2 (für gentechnisch veränderte höhere Pflanzen); dies geschieht auf der Grundlage einer Sicherheitsbewertung, die gemäß den Grundsätzen in Abschnitt B und der in Abschnitt C beschriebenen Methodik sowie auf Basis der gemäß Anlage 1 vorzulegenden Informationen durchgeführt wurde.
 
 ### D.1. Bei GVO, die keine höheren Pflanzen sind
 
@@ -136,22 +254,18 @@ Auf der Grundlage einer Sicherheitsbewertung gemäß der in den Abschnitten B un
 
 - 9. Mögliche sofortige und/oder spätere sowie direkte und indirekte Auswirkungen der spezifischen Techniken, die bei der Bewirtschaftung der GVO zum Einsatz kommen, auf die Umwelt, soweit sie sich von den Techniken unterscheiden, die bei genetisch nicht veränderten Organismen zum Einsatz kommen.
 
-### D.2. Bei gentechnisch veränderten höheren Pflanzen (GVHP)
+### D.2. Bei gentechnisch veränderten höheren Pflanzen
 
-- 1. Wahrscheinlichkeit einer gegenüber den Empfänger- oder Elternpflanzen gesteigerten Persistenz der genetisch veränderten höheren Pflanzen in landwirtschaftlich genutzten Lebensräumen oder einer gesteigerten Invasivität in natürlichen Lebensräumen.
+- 1. Persistenz und Invasivität der gentechnisch veränderten höheren Pflanze, einschließlich des Gentransfers von Pflanze zu Pflanze;
 
-- 2. Selektionsvor- oder -nachteile, die auf die genetisch veränderten höheren Pflanzen übertragen wurden.
+- 2. Gentransfer von Pflanzen zu Mikroorganismen;
 
-- 3. Möglichkeit eines Transfers von Genen auf die gleiche Pflanzenart oder auf andere geschlechtlich kompatible Pflanzenarten unter den Bedingungen der Anpflanzung der genetisch veränderten höheren Pflanzen und die dabei übertragenen Selektionsvor- oder -nachteile.
+- 3. Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Zielorganismen;
 
-- 4. Mögliche sofortige und/oder spätere Auswirkungen der direkten und indirekten Interaktionen zwischen den genetisch veränderten höheren Pflanzen und den Zielorganismen wie Räuber, Parasiten und Pathogenen (falls zutreffend) auf die Umwelt.
+- 4. Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Nichtzielorganismen;
 
-- 5. Mögliche sofortige und/oder spätere Auswirkungen der direkten und indirekten Wechselwirkungen zwischen den genetisch veränderten höheren Pflanzen und den Nichtzielorganismen auf die Umwelt einschließlich der Auswirkungen auf die Populationsniveaus der Konkurrenten, Pflanzenfresser, Symbionten (falls zutreffend), Parasiten und Pathogenen.
+- 5. Auswirkungen der spezifischen Verfahren für Anbau, Bewirtschaftung und Ernte;
 
-- 6. Mögliche sofortige und/oder spätere Auswirkungen auf die menschliche Gesundheit infolge potentieller direkter und indirekter Wechselwirkungen zwischen den genetisch veränderten höheren Pflanzen und Personen, die an ihrer Freisetzung beteiligt sind, mit ihr in Kontakt oder in ihre Nähe kommen.
+- 6. Auswirkungen auf biogeochemische Prozesse;
 
-- 7. Mögliche sofortige und/oder spätere Auswirkungen auf die Gesundheit von Tieren und Auswirkungen auf die Futter- und die Nahrungsmittelkette infolge des Verzehrs von genetisch veränderten höheren Pflanzen und aus ihnen gewonnenen Erzeugnissen, wenn die Nutzung der GVO als Futter beabsichtigt wird.
-
-- 8. Mögliche sofortige und/oder spätere Auswirkungen auf biogeochemische Prozesse infolge potentieller direkter und indirekter Wechselwirkungen zwischen GVO und Ziel- sowie Nichtzielorganismen in der Nähe von GVO-Freisetzungen.
-
-- 9. Mögliche sofortige und/oder spätere sowie direkte und indirekte Auswirkungen der spezifischen Techniken, die beim Anbau, der Bewirtschaftung und der Ernte der genetisch veränderten höheren Pflanzen zum Einsatz kommen, auf die Umwelt, soweit sie sich von den Techniken unterscheiden, die bei genetisch nicht veränderten höheren Pflanzen zum Einsatz kommen.
+- 7. Auswirkungen auf die Gesundheit von Mensch und Tier.

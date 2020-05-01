@@ -1,12 +1,18 @@
 ### ANLAGE 1
 
-## INFORMATIONEN, DIE IN EINEM ANTRAG GEMÄSS § 37 ABS. 2 Z 2 SOWIE IN EINEM ANTRAG GEMÄSS § 55 ABS. 2 Z 1 GTG ENTHALTEN SEIN MÜSSEN
+## INFORMATIONEN, DIE IN EINEM ANTRAG GEMÄSS § 37 ABS. 1 SOWIE IN EINEM ANTRAG GEMÄSS § 55 ABS. 1 GTG ENTHALTEN SEIN MÜSSEN
 
-Dem Antrag sind nur jene Informationen beizufügen, die für die betreffende Freisetzung (oder das Inverkehrbringen) sicherheitsrelevant sind. Der Antragsteller kann dabei auch auf die einschlägige wissenschaftliche Literatur unter gleichzeitiger Angabe der Fundstelle verweisen. Auf Verlangen hat er der Behörde die zitierte Literatur in Kopie beizustellen, soferne es sich nicht um Standardwerke handelt. Auf Daten oder Ergebnisse früherer Anträge durch andere Antragsteller kann Bezug genommen werden, soferne diese hierzu ihre schriftliche Zustimmung erteilt haben. In jenen Fällen, in denen die Angabe der Informationen technisch unmöglich ist oder für die Sicherheit (§ 1 Z 1 GTG) nicht relevant erscheint, ist dies anzugeben und zu begründen.
+Anträge müssen die in Anlage 1 A (für GVO, die keine höheren Pflanzen sind) oder Anlage 1 B (für gentechnisch veränderte höhere Pflanzen) genannten Informationen enthalten. Der Begriff „höhere Pflanzen“ umfasst Pflanzen, die zur taxonomischen Gruppe der Spermatophyta (Gymnospermae und Angiospermae) gehören. Der Antragsteller kann dabei auch auf die einschlägige wissenschaftliche Literatur unter gleichzeitiger Angabe der Fundstelle verweisen. Auf Verlangen hat er der Behörde die zitierte Literatur in Kopie beizustellen, sofern es sich nicht um Standardwerke handelt. Auf Daten oder Ergebnisse früherer Anträge durch andere Antragsteller kann Bezug genommen werden, sofern diese hierzu ihre schriftliche Zustimmung erteilt haben.
 
-Die Informationen müssen neben der Bezeichnung der für die Durchführung der Untersuchungen verantwortlichen Stelle(n) auch eine Beschreibung der verwendeten Methoden oder eine Bezugnahme auf normierte oder international anerkannte Methoden enthalten. Abschnitt A gilt für die Freisetzung (das Inverkehrbringen) aller Arten von gentechnisch veränderten Organismen mit Ausnahme von höheren Pflanzen. Abschnitt B gilt für die Freisetzung (das Inverkehrbringen) von gentechnisch veränderten höheren Pflanzen. Der Begriff „höhere Pflanzen“ umfasst Pflanzen, die zur taxonomischen Gruppe der Spermatophytae (Gymnospermae und Angiospermae) gehören.
+Die Bereitstellung einzelner Informationen gemäß Anlage 1 A oder Anlage 1 B ist nicht erforderlich, wenn dies für die Zwecke der Risikobewertung im Kontext eines spezifischen Antrags nicht relevant oder notwendig ist, insbesondere angesichts der Eigenschaften des GVO, des Umfangs und der Bedingungen der Freisetzung oder der vorgesehenen Verwendungsbedingungen. In jenen Fällen, in denen die Angabe der Informationen technisch unmöglich ist oder für die Sicherheit (§ 1 Z 1 GTG) nicht relevant erscheint, ist dies anzugeben und zu begründen.
 
-Soweit bei einem Antrag auf Inverkehrbringen in dieser Anlage konkrete Angaben zur Freisetzung verlangt werden, sind solche Angaben nur erforderlich, wenn die beantragte Genehmigung auch das Ausbringen des oder der GVO aus einem geschlossenen System in die Umwelt umfassen soll. Die Verpflichtung gemäß § 55 Abs. 2 Z 1 GTG, wonach diese Informationen der Verschiedenartigkeit der Orte der Anwendung des Erzeugnisses § 54 Abs. 1 GTG) Rechnung tragen und Angaben über die im Rahmen von Freisetzungen gewonnene Daten und Ergebnisse bezüglich der Auswirkungen der Freisetzung oder der Verwendung auf die Sicherheit (§ 1 Z 1 GTG) enthalten müssen, wird davon nicht berührt.
+Auch der Ausführlichkeitsgrad der Informationen kann je nach Art und Umfang der geplanten Freisetzung variieren. In jedem Fall sind vorzulegen:
+
+- i) die Zusammenfassungen und Ergebnisse der Untersuchungen bzw. Studien, auf die im Antrag verwiesen wird, gegebenenfalls einschließlich einer Erläuterung ihrer Relevanz für die Sicherheitsbewertung;
+
+- ii) für Anträge gemäß § 55 Abs. 1 GTG (Inverkehrbringen von Erzeugnissen, die aus GVO bestehen oder solche enthalten): ausführliche Informationen über diese Untersuchungen bzw. Studien, einschließlich einer Beschreibung der verwendeten Methoden und Materialien oder Verweisen auf normierte oder international anerkannte Methoden, sowie Bezeichnungen der für die Durchführung der Studien verantwortlichen Stelle(n).
+
+Soweit bei einem Antrag auf Inverkehrbringen in dieser Anlage konkrete Angaben zur Freisetzung verlangt werden, sind solche Angaben nur erforderlich, wenn die beantragte Genehmigung auch das Ausbringen des oder der GVO aus einem geschlossenen System in die Umwelt umfassen soll. Die Verpflichtung gemäß § 55 Abs. 1 GTG, wonach diese Informationen der Verschiedenartigkeit der Orte der Anwendung des Erzeugnisses (§ 54 Abs. 1 GTG) Rechnung tragen und Angaben über die im Rahmen von Freisetzungen gewonnenen Daten und Ergebnisse bezüglich der Auswirkungen der Freisetzung oder der Verwendung auf die Sicherheit (§ 1 Z 1 GTG) enthalten müssen, wird davon nicht berührt.
 
 ### TEIL A
 
@@ -280,152 +286,360 @@ C. Bezeichnung des Vorhabens.
 
 - 5. Pläne zum Schutz der menschlichen Gesundheit und der Umwelt im Falle des Auftretens unerwünschter Wirkungen.
 
-### TEIL B
+### Teil B
 
-## INFORMATIONEN, DIE IN ANTRÄGEN FÜR EINE GENEHMIGUNG DER FREISETZUNG ODER DES INVERKEHRBRINGENS GENTECHNISCH VERÄNDERTER HÖHERER PFLANZEN (GYMNOSPERMEN ODER ANGIOSPERMEN) ENTHALTEN SEIN MÜSSEN
+## INFORMATIONEN, DIE IN ANTRÄGEN FÜR EINE GENEHMIGUNG DER FREISETZUNG ODER DES INVERKEHRBRINGENS GENTECHNISCH VERÄNDERTER HÖHERER PFLANZEN (GYMNOSPERMAE ODER ANGIOSPERMAE) ENTHALTEN SEIN MÜSSEN
 
-### A. ALLGEMEINE INFORMATIONEN
+### I. VORZULEGENDE INFORMATIONEN BEI ANTRÄGEN GEMÄSS § 37 ABS. 1 GTG
 
-- 1. Name und Anschrift des Betreibers,
+- A. Allgemeine Informationen
 
-- 2. Name und Ausbildung des/der vom Betreiber vorgesehenen verantwortlichen Wissenschafter(s); allgemeine Informationen über das sonstige mit der Freisetzung befasste Personal und dessen Ausbildung
+- 1. Name und Anschrift des Betreibers.
 
-- 3. Bezeichnung des Vorhabens.
+- 2. Name und Ausbildung des/der vom Betreiber vorgesehenen verantwortlichen Wissenschaftler(s); allgemeine Informationen über das sonstige mit der Freisetzung befasste Personal und dessen Ausbildung:
 
-### B. INFORMATIONEN ÜBER DIE EMPFÄNGERPFLANZE(N)
+- 3. Bezeichnung des Vorhabens;
 
-- 1. Vollständige Bezeichnung:
+- 4. Informationen zur Freisetzung:
 
-  - a) Familienname,
+  - a) Zweck der Freisetzung;
 
-  - b) Gattung,
+  - b) voraussichtliche(r) Zeitpunkt(e) und Dauer der Freisetzung;
 
-  - c) Spezies,
+  - c) Verfahren für die Freisetzung der gentechnisch veränderten höheren Pflanze;
 
-  - d) Unterspezies,
+  - d) Verfahren zur Vorbereitung und Überwachung des Freisetzungsgeländes vor, während und nach der Freisetzung, einschließlich Anbaupraktiken und Ernteverfahren;
 
-  - e) Cultivar/Zuchtlinie,
+  - e) ungefähre Anzahl der Pflanzen (oder Pflanzen pro m2);
 
-  - f) Trivialbezeichnung,
+- 5. Informationen zum Freisetzungsgelände:
 
-  - 2. a) Informationen über die Fortpflanzung:
+  - a) Lage und Größe des Freisetzungsgeländes;
 
-    - aa) Form(en) der Fortpflanzung,
+  - b) Beschreibung des Ökosystems des Freisetzungsgeländes, einschließlich Klima, Flora und Fauna;
 
-    - bb) gegebenenfalls spezielle die Fortpflanzung beeinflussende Faktoren,
+  - c) Vorhandensein kreuzbarer verwandter Wild- und Kulturpflanzenarten;
 
-    - cc) Generationsdauer,
+  - d) Nähe zu offiziell anerkannten Biotopen oder Schutzgebieten, die betroffen sein könnten.
 
-  - b) Kreuzbarkeit mit anderen Kultur- oder Wildpflanzenarten,
+- B. Wissenschaftliche Informationen
 
-- 3. Überlebensfähigkeit:
+- 1. Informationen zu den Empfängerpflanzen:
 
-  - a) Fähigkeit zur Bildung von Überlebens- oder Dormanzstrukturen,
+  - a) vollständige Bezeichnung:
 
-  - b) gegebenenfalls spezielle die Überlebensfähigkeit beeinflussende Faktoren,
+    - i) Familie;
 
-- 4. Ausbreitungsfähigkeit:
+    - ii) Gattung;
 
-  - a) Art und Grad der Ausbreitungsfähigkeit (z. B. eine Schätzung der mit der Entfernung einhergehenden Abnahme von befruchtungsfähigen Pollen und keimfähigen Samen),
+    - iii) Spezies;
 
-  - b) gegebenenfalls spezielle die Ausbreitungsfähigkeit beeinflussende Faktoren,
+    - iv) Unterspezies;
 
-- 5. geographische Verbreitung der Pflanze,
+    - v) Kultivar oder Zuchtlinie;
 
-- 6. bei Pflanzenarten, die in den Mitgliedstaaten der EU üblicherweise nicht angebaut werden, Beschreibung des natürlichen Lebensraums der Pflanze, einschließlich Informationen über natürliche Episiten, Parasiten, Konkurrenten und Symbionten,
+    - vi) Trivialbezeichnung.
 
-- 7. möglicherweise signifikante Wechselwirkungen der Pflanze mit nichtpflanzlichen Organismen im Ökosystem, in dem sie üblicherweise angebaut wird, oder anderenorts, einschließlich Informationen über toxische Effekte auf Menschen und Tiere oder andere Organismen.
+  - b) geografische Verbreitung und Anbau der Pflanze innerhalb der Union;
 
-### C. INFORMATIONEN ÜBER DIE GENTECHNISCHE VERÄNDERUNG
+  - c) Informationen über die Fortpflanzung:
 
-- 1. Beschreibung der zur Veränderung angewandten Verfahren,
+    - i) Forme(n) der Fortpflanzung;
 
-- 2. Art und Herkunft des verwendeten Vektors,
+    - ii) gegebenenfalls spezielle die Fortpflanzung beeinflussende Faktoren;
 
-- 3. Größe, Herkunft (Bezeichnung) des Spenderorganismus/der Spenderorganismen und geplante Funktion jedes konstituierenden Fragments der für den Transfer vorgesehenen Region.
+    - iii) Generationsdauer.
 
-### D. INFORMATIONEN ÜBER DIE GENTECHNISCH VERÄNDERTE PFLANZE (GVP)
+  - d) Kreuzbarkeit mit anderen Kultur- oder Wildpflanzenarten einschließlich der Verbreitung kompatibler Arten in Europa;
 
-- 1. Beschreibung der eingeführten oder veränderten Merkmale und Eigenschaften,
+  - e) Überlebensfähigkeit:
 
-- 2. Informationen über die tatsächlich eingefügten, veränderten oder deletierten Nukleinsäureabschnitte:
+    - i) Fähigkeit zur Bildung von Überlebens- oder Dormanzstrukturen;
 
-  - a) Struktur und Menge des endgültig in der GVP verbleibenden Vektors/Inserts, einschließlich seiner Teile; Verfahren zu dessen Charakterisierung,
+    - ii) gegebenenfalls spezielle die Überlebensfähigkeit beeinflussende Faktoren.
 
-  - b) bei einer Deletion Größe und Funktion der deletierten Nukleinsäureabschnitte und Auswirkungen der Deletion,
+  - f) Verbreitung:
 
-  - c) Anzahl der Kopien,
+    - i) Wege und Grad der Verbreitung;
 
-  - d) Lage (Lokalisation) des/der Inserts in den Pflanzenzellen (integriert in das Chromosom, die Chloroplasten oder die Mitochondrien oder in einer nichtintegrierten Form); Verfahren zu seiner/ihrer Bestimmung,
+    - ii) gegebenenfalls spezielle die Verbreitung beeinflussende Faktoren.
 
-- 3. Informationen über die Expression des Inserts:
+  - g) bei Pflanzenarten, die normalerweise nicht in der Union angebaut werden: Beschreibung des natürlichen Lebensraums der Pflanze, einschließlich Informationen über natürliche Feinde, Parasiten, Konkurrenten und Symbionten;
 
-  - a) Informationen über die Expression des Inserts im Lebenszyklus der Pflanze und Verfahren für seine Charakterisierung,
+  - h) mögliche, für die gentechnisch veränderte höhere Pflanze relevante Wechselwirkungen mit Organismen im Ökosystem, in dem sie normalerweise angebaut wird, oder anderenorts, einschließlich Informationen über toxische Auswirkungen auf Menschen, Tiere und andere Organismen.
 
-  - b) Pflanzenteile, in denen das eingefügte Insert exprimiert wird (z. B. in der Wurzel, im Blatt, im Stängel, in der Frucht, im Pollen, usw.),
+- 2. Molekulare Charakterisierung:
 
-- 4. Informationen über Unterschiede zwischen der GVP und der Empfängerpflanze im Hinblick auf:
+  - a) Angaben zur gentechnischen Veränderung:
 
-  - a) Form(en) und/oder Rate der Fortpflanzung,
+    - i) Beschreibung der zur gentechnischen Veränderung angewandten Verfahren;
 
-  - b) Ausbreitungsfähigkeit,
+    - ii) Art und Herkunft des verwendeten Vektors;
 
-  - c) Überlebensfähigkeit,
+    - iii) Herkunft der für die Transformation verwendeten Nukleinsäure(n), Größe und geplante Funktion jedes einzelnen konstituierenden Fragments der für die Insertion vorgesehenen Region.
 
-- 5. genetische Stabilität des Inserts und phänotypische Stabilität der GVP,
+  - b) Informationen zur gentechnisch veränderten höheren Pflanze:
 
-- 6. Fähigkeit zum Transfer des gentechnisch eingefügten oder veränderten Materials von GVP auf andere Organismen,
+    - i) allgemeine Beschreibung der eingeführten oder veränderten Merkmale und Eigenschaften;
 
-- 7. Informationen über toxische, allergieauslösende und andere schädliche Auswirkungen auf die menschliche Gesundheit, die durch die gentechnische Veränderung hervorgerufen werden,
+    - ii) Informationen über die tatsächlich eingeführten/deletierten Sequenzen:
 
-- 8. Informationen über die Sicherheit der GVP in Bezug auf die Tiergesundheit, insbesondere in Bezug auf toxische, allergieauslösende und andere schädliche Auswirkungen, die durch die gentechnische Veränderung hervorgerufen werden (falls eine Verwendung der GVP in Futtermitteln beabsichtigt ist),
+      - – Größe und Kopienzahl aller Inserts und Verfahren für deren Charakterisierung;
 
-- 9. Mechanismus der Wechselwirkung zwischen der GVP und den Zielorganismen (falls zutreffend),
+      - – bei einer Deletion: Größe und Funktion der deletierten Region(en);
 
-- 10. mögliche Änderungen bei den Wechselwirkungen der GVP mit Nichtzielorganismen, die durch die gentechnische Veränderung hervorgerufen werden,
+      - – subzelluläre Lokalisierung(en) des/der Inserts in den Pflanzenzellen (integriert in den Zellkern, die Chloroplasten oder die Mitochondrien oder in nicht integrierter Form) und Verfahren zu dessen/deren Bestimmung.
 
-- 11. mögliche Wechselwirkungen mit der abiotischen Umwelt,
+    - iii) Teile der Pflanze, in denen das Insert exprimiert wird;
 
-- 12. Beschreibung der Nachweis- und Identifizierungsverfahren für die GVP,
+    - iv) genetische Stabilität des Insert und phänotypische Stabilität der gentechnisch veränderten höheren Pflanze.
 
-- 13. Daten oder Ergebnisse aus der Freisetzung der gleichen GVP oder GVP-Kombination, die der Antragsteller früher innerhalb oder außerhalb Österreichs beantragt oder vorgenommen hat oder gegenwärtig beantragt oder vornimmt; Fundstellen literaturbekannter Ergebnisse von Freisetzungen diesbezüglich relevanter gentechnisch veränderter Pflanzen (z. B. vergleichbare Empfängerpflanzen mit dem gleichen gentechnisch eingefügten Material; gleiche Empfängerpflanzen mit vergleichbarem gentechnisch eingefügten Material).
+  - c) Schlussfolgerungen der molekularen Charakterisierung.
 
-### E. INFORMATIONEN ÜBER DEN ORT DER FREISETZUNG (NUR FÜR ANTRÄGE GEMÄSS § 37 Abs. 2 GTG)
+- 3. Informationen über spezifische Risikobereiche:
 
-- 1. Lage und Größe des Freisetzungsgeländes,
+  - a) jegliche Änderung der Persistenz bzw. Invasivität der gentechnisch veränderten höheren Pflanze und ihrer Fähigkeit, Genmaterial auf kreuzbare verwandte Pflanzen zu übertragen, und deren schädliche Auswirkungen auf die Umwelt;
 
-- 2. Beschreibung des Ökosystems am Ort der Freisetzung, einschließlich Klima, Flora und Fauna,
+  - b) jegliche Änderung der Fähigkeit der gentechnisch veränderten höheren Pflanze, Genmaterial auf Mikroorganismen zu übertragen, und deren schädliche Auswirkungen auf die Umwelt;
 
-- 3. Vorhandensein kreuzbarer verwandter Wild- und Kulturpflanzenarten,
+  - c) Mechanismen der Wechselwirkung zwischen der gentechnisch veränderten höheren Pflanze und den Zielorganismen (falls zutreffend) und deren schädliche Auswirkungen auf die Umwelt;
 
-- 4. Nähe zu offiziell anerkannten geschützten Biotopen oder Schutzgebieten, die betroffen werden könnten.
+  - d) mögliche Änderungen bei den Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Nichtzielorganismen, die durch die gentechnische Veränderung hervorgerufen werden, und deren schädliche Auswirkungen auf die Umwelt;
 
-### F. INFORMATIONEN ÜBER DIE BEDINGUNGEN DER FREISETZUNG (NUR FÜR ANTRÄGE GEMÄSS § 37 Abs. 2 GTG)
+  - e) mögliche Änderungen bei landwirtschaftlichen Praktiken und Bewirtschaftung beim Anbau der gentechnisch veränderten höheren Pflanze, die durch die gentechnische Veränderung hervorgerufen werden, und deren schädliche Auswirkungen auf die Umwelt;
 
-- 1. Zweck der Freisetzung,
+  - f) mögliche Wechselwirkungen mit der abiotischen Umwelt und deren schädliche Auswirkungen auf die Umwelt;
 
-- 2. Voraussichtliche(r) Zeitpunkt(e) und Dauer der Freisetzung,
+  - g) Informationen über toxische, allergene und andere schädliche Auswirkungen auf die Gesundheit von Mensch und Tier, die durch die gentechnische Veränderung hervorgerufen werden;
 
-- 3. für die Freisetzung angewandte Verfahren,
+  - h) Schlussfolgerungen zu den spezifischen Risikobereichen.
 
-- 4. Behandlung des Versuchsbereiches vor, während und nach dem Ausbringen, einschließlich Anbaupraktiken und Ernteverfahren,
+- 4. Informationen über Pläne zur Kontrolle, Überwachung, Nachbehandlung und Abfallentsorgung:
 
-- 5. ungefähre Anzahl der Pflanzen (oder Pflanzen pro m2).
+  - a) alle ergriffenen Maßnahmen, unter anderem
 
-### G. INFORMATIONEN ÜBER PLÄNE ZUR KONTROLLE, ÜBERWACHUNG, NACHBEHANDLUNG UND ABFALLENTSORGUNG (NUR FÜR ANTRÄGE GEMÄSS § 37 Abs. 2 GTG)
+    - i) räumliche und zeitliche Isolierung von kreuzbaren Pflanzenarten (sowohl Wild- und Unkraut- als auch Kulturpflanzen);
 
-- 1. beabsichtigte Vorsichtsmaßnahmen:
+    - ii) Maßnahmen zur Minimierung oder Verhinderung der Ausbreitung von Vermehrungsträgern der gentechnisch veränderten höheren Pflanze.
 
-  - a) Abstand zu kreuzbaren Pflanzenarten,
+  - b) Beschreibung der Verfahren zur Behandlung des Geländes nach der Freisetzung:
 
-  - b) Maßnahmen zur Minimierung/Vermeidung der Verbreitung von Trägern der Vermehrung der GVP (z. B. Pollen, Samen, Knollen),
+  - c) Beschreibung der Verfahren zur Behandlung von Material der gentechnisch veränderten Pflanze, einschließlich Abfällen, nach der Freisetzung;
 
-- 2. Beschreibung der Verfahren zur Behandlung des Versuchsbereiches nach der Freisetzung,
+  - d) Beschreibung von Überwachungsplänen und – techniken;
 
-- 3. Beschreibung der Verfahren zur Behandlung von GVP-Ernten; geplante Entsorgungsverfahren,
+  - e) Beschreibung etwaiger Noteinsatzpläne;
 
-- 4. Beschreibung von Überwachungstechniken und -plänen,
+  - f) Beschreibung der Methoden und Verfahren:
 
-- 5. Notfallplan,
+    - i) zur Verhinderung bzw. Minimierung der Ausbreitung der gentechnisch veränderten höheren Pflanzen über das Freisetzungsgelände hinaus;
 
-- 6. Methoden und Verfahren, die zum Schutz des Versuchsgeländes angewandt werden.
+    - ii) zum Schutz des Geländes vor dem Betreten durch Unbefugte;
+
+    - iii) zur Verhinderung bzw. Minimierung des Eindringens anderer Organismen in das Gelände;
+
+- 5. Beschreibung der Nachweis- und Identifizierungsverfahren für die gentechnisch veränderte höhere Pflanze;
+
+- 6. gegebenenfalls Informationen über frühere Freisetzungen der gentechnisch veränderten höheren Pflanze.
+
+### II. VORZULEGENDE INFORMATIONEN BEI ANTRÄGEN GEMÄSS § 55 ABS. 1 GTG
+
+- A. Allgemeine Informationen
+
+- 1. Name und Anschrift des Betreibers;
+
+- 2. Name und Ausbildung des/der vom Betreiber vorgesehenen verantwortlichen Wissenschaftler(s); allgemeine Informationen über das sonstige mit der Freisetzung befasste Personal und dessen Ausbildung;
+
+- 3. Bezeichnung und Spezifikation der gentechnisch veränderten höheren Pflanze;
+
+- 4. Geltungsbereich des Antrags;
+
+  - a) Anbau;
+
+  - b) andere Verwendungen (im Antrag anzugeben).
+
+- B. Wissenschaftliche Informationen
+
+- 1. Informationen zu den Empfängerpflanzen
+
+  - a) vollständige Bezeichnung:
+
+    - i) Familie;
+
+    - ii) Gattung;
+
+    - iii) Spezies;
+
+    - iv) Unterspezies;
+
+    - v) Kultivar oder Zuchtlinie;
+
+    - vi) Trivialbezeichnung.
+
+  - b) geografische Verbreitung und Anbau der Pflanze innerhalb der Union
+
+  - c) Informationen über die Fortpflanzung:
+
+    - i) Forme(n) der Fortpflanzung;
+
+    - ii) gegebenenfalls spezielle die Fortpflanzung beeinflussende Faktoren;
+
+    - iii) Generationsdauer.
+
+  - d) Kreuzbarkeit mit anderen Kultur- oder Wildpflanzenarten einschließlich der Verbreitung kompatibler Arten in Europa;
+
+  - e) Überlebensfähigkeit:
+
+    - i) Fähigkeit zur Bildung von Überlebens- oder Dormanzstrukturen;
+
+    - ii) gegebenenfalls spezielle die Überlebensfähigkeit beeinflussende Faktoren.
+
+  - f) Verbreitung:
+
+    - i) Wege und Grad der Verbreitung;
+
+    - ii) gegebenenfalls spezielle die Verbreitung beeinflussende Faktoren.
+
+  - g) bei Pflanzenarten, die normalerweise nicht in der Union angebaut werden: Beschreibung des natürlichen Lebensraums der Pflanze, einschließlich Informationen über natürliche Feinde, Parasiten, Konkurrenten und Symbionten;
+
+  - h) mögliche, für die gentechnisch veränderte höhere Pflanze relevante Wechselwirkungen mit Organismen im Ökosystem, in dem sie normalerweise angebaut wird, oder anderenorts, einschließlich Informationen über toxische Auswirkungen auf Menschen, Tiere und andere Organismen.
+
+- 2. Molekulare Charakterisierung:
+
+  - a) Angaben zur gentechnischen Veränderung:
+
+    - i) Beschreibung der zur gentechnischen Veränderung angewandten Verfahren;
+
+    - ii) Art und Herkunft des verwendeten Vektors;
+
+    - iii) Herkunft der für die Transformation verwendeten Nukleinsäure(n), Größe und geplante Funktion jedes einzelnen konstituierenden Fragments der für die Insertion vorgesehenen Region.
+
+  - b) Angaben zu der gentechnisch veränderten Pflanze (GVP):
+
+    - i) Beschreibung der eingeführten oder veränderten Merkmale und Eigenschaften;
+
+    - ii) Informationen über die tatsächlich eingeführten oder deletierten Sequenzen:
+
+      - – Größe und Kopienzahl aller nachweisbaren (vollständigen und partiellen) Inserts und Verfahren für deren Charakterisierung;
+
+      - – Zusammensetzung und Sequenz des eingeführten genetischen Materials an jedem Insertionsort in einem elektronischen Standardformat;
+
+      - – bei einer Deletion: Größe und Funktion der deletierten Region(en);
+
+      - – subzelluläre Lokalisierung(en) des/der Inserts (integriert in den Zellkern, die Chloroplasten oder die Mitochondrien oder in nicht integrierter Form) und Verfahren zu dessen/deren Bestimmung;
+
+      - – bei anderen Veränderungen als Insertion oder Deletion: Funktion des veränderten Genmaterials vor und nach der Veränderung sowie direkte Folgen der Veränderung für die Genexpression;
+
+      - – Sequenzinformationen in einem elektronischen Standardformat sowohl für die 5‘- als auch für die 3‘-flankierenden Regionen an jedem Insertionsort;
+
+      - – bioinformatische Analyse auf der Grundlage aktueller Datenbanken zur Untersuchung möglicher Unterbrechungen bekannter Gene;
+
+      - – alle offenen Leseraster (im Folgenden ‚OLR‘), die sich innerhalb des Inserts befinden (ob auf Neuanordnungen zurückzuführen oder nicht) oder die infolge der gentechnischen Veränderung an den Verbindungsstellen mit genomischer DNA entstehen. Der Begriff OLR bezeichnet eine Nukleotidsequenz, die eine Codon-Kette enthält, die innerhalb des gleichen Leserasters nicht von einem Stop-Codon unterbrochen wird;
+
+      - – bioinformatische Analyse auf der Grundlage aktueller Datenbanken zur Untersuchung möglicher Ähnlichkeiten zwischen den OLR und bekannten Genen, die schädliche Auswirkungen haben könnten;
+
+      - – Primärstruktur (Aminosäuresequenz) und erforderlichenfalls andere Strukturen des neu exprimierten Proteins;
+
+      - – bioinformatische Analyse auf der Grundlage aktueller Datenbanken zur Untersuchung möglicher Sequenzhomologien und erforderlichenfalls struktureller Ähnlichkeiten zwischen dem neu exprimierten Protein und bekannten Proteinen oder Peptiden, die schädliche Auswirkungen haben könnten.
+
+    - iii) Informationen über die Expression des Inserts:
+
+      - – zur Expressionsanalyse verwendete Methode(n) und deren Leistungsmerkmale
+
+      - – Informationen über die Entwicklung der Expression des Inserts im Verlauf des Lebenszyklus der Pflanze
+
+      - – Teile der Pflanze, in denen das Insert/die veränderte Sequenz exprimiert wird/werden
+
+      - – mögliche unbeabsichtigte Expression neuer OLR, die gemäß Abschnitt ii siebter Gedankenstrich festgestellt wurde und Sicherheitsbedenken aufwerfen könnte
+
+      - – in Feldversuchen erhobene Daten zur Proteinexpression, einschließlich Rohdaten, die sich auf die Bedingungen beziehen, unter denen die Pflanze angebaut wird.
+
+    - iv) genetische Stabilität des Inserts und phänotypische Stabilität der gentechnisch veränderten höheren Pflanze;
+
+  - c) Schlussfolgerungen der molekularen Charakterisierung;
+
+- 3. Vergleichende Analyse der agronomischen und phänotypischen Eigenschaften und der Zusammensetzung:
+
+  - a) Wahl des konventionellen Gegenstücks und weiterer Vergleichsprodukte;
+
+  - b) Wahl der Standorte für Feldversuche;
+
+  - c) Versuchsanordnung und statistische Analyse von Daten aus Feldversuchen für die vergleichende Analyse:
+
+    - i) Beschreibung der Feldversuchsanordnung;
+
+    - ii) Beschreibung relevanter Aspekte der Aufnahmemilieus;
+
+    - iii) statistische Analyse;
+
+  - d) gegebenenfalls Auswahl von Pflanzenmaterial für die Analyse;
+
+  - e) vergleichende Analyse der agronomischen und phänotypischen Eigenschaften;
+
+  - f) gegebenenfalls vergleichende Analyse der Zusammensetzung;
+
+  - g) Schlussfolgerungen aus der vergleichenden Analyse.
+
+- 4. Spezifische Informationen zu den einzelnen Risikobereichen:
+
+Für jeden der sieben in Anlage 2 Abschnitt D.2 genannten Risikobereiche hat der Antragsteller zunächst den zu einer Schädigung führenden Weg zu beschreiben; dabei ist anhand einer Ursache-Wirkungs-Kette darzulegen, wie die Freisetzung der gentechnisch veränderten höheren Pflanze zu einer Schädigung führen könnte, wobei sowohl Gefahr als auch Exposition zu berücksichtigen sind.
+
+Der Antragsteller hat die folgenden Informationen vorzulegen, es sei denn, dies ist angesichts der beabsichtigten Verwendung des GVO nicht relevant:
+
+  - a) Persistenz und Invasivität, einschließlich des Gentransfers von Pflanze zu Pflanze:
+
+    - i) Bewertung des Potenzials, dass sich Persistenz oder Invasivität der gentechnisch veränderten höheren Pflanze steigern, und der daraus resultierenden schädlichen Auswirkung auf die Umwelt;
+
+    - ii) Bewertung des Potenzials der gentechnisch veränderten höheren Pflanze, (ein) Transgen(e) auf kreuzbare Pflanzen zu übertragen, und der daraus resultierenden schädlichen Auswirkungen auf die Umwelt;
+
+    - iii) Schlussfolgerungen zu den schädlichen Auswirkungen auf die Umwelt aufgrund der Persistenz und der Invasivität der gentechnisch veränderten höheren Pflanze, einschließlich der schädlichen Auswirkungen des Gentransfers von Pflanze zu Pflanze auf die Umwelt.
+
+  - b) Gentransfer von Pflanzen zu Mikroorganismen:
+
+    - i) Bewertung des Potenzials für die Übertragung von neu eingeführter DNA von der gentechnisch veränderten höheren Pflanze auf Mikroorganismen und der daraus resultierenden schädlichen Auswirkungen;
+
+    - ii) Schlussfolgerungen zu den schädlichen Auswirkungen, die die Übertragung neu eingeführter DNA von der gentechnisch veränderten höheren Pflanze auf Mikroorganismen auf die Gesundheit von Mensch und Tier und auf die Umwelt hat.
+
+  - c) Gegebenenfalls Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Zielorganismen:
+
+    - i) Bewertung des Potenzials für Änderungen bei den direkten und indirekten Wechselwirkungen zwischen der gentechnisch veränderten Pflanze und Zielorganismen sowie der schädlichen Auswirkungen auf die Umwelt;
+
+    - ii) Bewertung des Potenzials für die Entwicklung einer Resistenz des Zielorganismus gegen das exprimierte Protein (auf Basis der Entwicklungshistorie der Resistenz gegen konventionelle Pestizide oder transgene Pflanzen, die ähnliche Merkmale exprimieren) und jeglicher daraus resultierender schädlicher Auswirkungen auf die Umwelt;
+
+    - iii) Schlussfolgerungen zu den schädlichen Auswirkungen auf die Umwelt aufgrund von Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Zielorganismen.
+
+  - d) Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Nichtzielorganismen:
+
+    - i) Bewertung des Potenzials für direkte und indirekte Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Nichtzielorganismen, einschließlich geschützter Arten, und der daraus resultierenden schädlichen Auswirkungen. Bei der Bewertung sind auch die etwaigen schädlichen Auswirkungen auf relevante Ökosystemdienstleistungen und auf die Arten, die diese Leistungen erbringen, zu berücksichtigen;
+
+    - ii) Schlussfolgerungen zu den schädlichen Auswirkungen auf die Umwelt aufgrund von Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Nichtzielorganismen.
+
+  - e) Auswirkungen der spezifischen Verfahren für Anbau, Bewirtschaftung und Ernte:
+
+    - i) bei zum Anbau bestimmten gentechnisch veränderten höheren Pflanzen: Bewertung der Veränderungen der spezifischen Verfahren für Anbau, Bewirtschaftung und Ernte, die bei der gentechnisch veränderten höheren Pflanze angewandt werden, und der daraus resultierenden schädlichen Auswirkungen auf die Umwelt;
+
+    - ii) Schlussfolgerungen zu den schädlichen Auswirkungen der spezifischen Verfahren für Anbau, Bewirtschaftung und Ernte auf die Umwelt.
+
+  - f) Auswirkungen auf biogeochemische Prozesse:
+
+    - i) Bewertung der Veränderungen bei den biogeochemischen Prozessen im Gebiet, in dem die gentechnisch veränderte höhere Pflanze angebaut wird, sowie in der weiteren Umgebung und daraus resultierende schädliche Auswirkungen;
+
+    - ii) Schlussfolgerungen zu den schädlichen Auswirkungen auf biogeochemische Prozesse.
+
+  - g) Auswirkungen auf die Gesundheit von Mensch und Tier:
+
+    - i) Bewertung der etwaigen direkten und indirekten Wechselwirkungen zwischen der gentechnisch veränderten höheren Pflanze und Personen, die mit der gentechnisch veränderten höheren Pflanze, einschließlich Pollen und Staub von verarbeiteten Pflanzen, arbeiten oder mit diesen in Kontakt kommen, und Bewertung der schädlichen Auswirkungen dieser Wechselwirkungen auf die menschliche Gesundheit;
+
+    - ii) bei gentechnisch veränderten höheren Pflanzen, die nicht für den menschlichen Verzehr bestimmt sind, bei denen jedoch der (die) Empfänger- oder Elternorganismus (-organismen) für den menschlichen Verzehr in Betracht kommt/kommen: Bewertung der Wahrscheinlichkeit einer versehentlichen Einnahme und ihrer möglichen schädlichen Auswirkungen auf die menschliche Gesundheit;
+
+    - iii) Bewertung der etwaigen schädlichen Auswirkungen eines versehentlichen Verzehrs der gentechnisch veränderten höheren Pflanze oder von Material dieser Pflanze durch Tiere;
+
+    - iv) Schlussfolgerungen zu den Auswirkungen auf die Gesundheit von Mensch und Tier.
+
+  - h) Bewertung des Gesamtrisikos und Schlussfolgerungen:
+
+Es ist eine Zusammenfassung aller Schlussfolgerungen zu den einzelnen Risikobereichen vorzulegen. In der Zusammenfassung sind die Risikocharakterisierung gemäß den Schritten 1 bis 4 der in Anlage 2 Abschnitt C.3 beschriebenen Methodik sowie die gemäß Anlage 2 Abschnitt C.3 Nummer 5 vorgeschlagenen Risikomanagementstrategien zu berücksichtigen.
+
+- 5. Beschreibung der Nachweis- und Identifizierungsverfahren für die gentechnisch veränderte höhere Pflanze;
+
+- 6. Daten oder Ergebnisse aus der Freisetzung der gleichen GVP oder GVP-Kombination, die der Antragsteller früher innerhalb oder außerhalb Österreichs beantragt oder vorgenommen hat oder gegenwärtig beantragt oder vornimmt; Fundstellen literaturbekannter Ergebnisse von Freisetzungen diesbezüglich relevanter gentechnisch veränderter Pflanzen (z. B. vergleichbare Empfängerpflanzen mit dem gleichen gentechnisch eingefügten Material; gleiche Empfängerpflanzen mit vergleichbarem gentechnisch eingefügten Material).
