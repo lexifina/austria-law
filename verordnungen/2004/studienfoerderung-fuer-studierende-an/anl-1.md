@@ -216,9 +216,11 @@
 
 (Anm.: Z 6 aufgehoben durch Z 3, BGBl. II Nr. 187/2018)
 
-### 7. Prayner Konservatorium für Musik und Dramatische Kunst
+### 7. Prayner Konservatorium des Herrn Mag. Josef Schmid
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
+
+| Abteilung I / Streichinstrumente |
 
 | Violine | 12 |
 
@@ -228,13 +230,15 @@
 
 | Kontrabass | 12 |
 
-| Instrumentalpädagogik (Streichinstrumente) | 8 |
+| Instrumentalpädagogik | 8 |
 
 | Tonsatz und Komposition | 8 |
 
 | Songwriting | 8 |
 
 | Dirigieren | 8 |
+
+| Abteilung II / Blasinstrumente und Schlagwerk |
 
 | Querflöte | 12 |
 
@@ -256,25 +260,35 @@
 
 | Blockflöte | 12 |
 
-| Instrumentalpädagogik (Blasinstrumente) | 8 |
+| Schlagwerk | 8 |
+
+| Instrumentalpädagogik | 8 |
+
+| Abteilung III / Tasteninstrumente |
 
 | Klavier | 12 |
 
 | Akkordeon | 12 |
 
-| Instrumentalpädagogik (Tasteninstrumente) | 8 |
+| Instrumentalpädagogik | 8 |
+
+| Abteilung IV / Sologesang |
 
 | Sologesang | 12 |
 
 | Gesangspädagogik | 8 |
 
-| Elementarerziehung | 8 |
+| Elementarmusikerziehung | 8 |
+
+| Abteilung V / Gitarre/Harfe |
 
 | Gitarre | 12 |
 
 | Harfe | 12 |
 
-| Instrumentalpädagogik (Gitarre) | 8 |
+| Instrumentalpädagogik | 8 |
+
+| Abteilung VI / Musical/Operette/Oper |
 
 | Musical | 8 |
 
@@ -284,7 +298,7 @@
 
 | Oper | 8 |
 
-| Sprechen | 6 |
+| Abteilung VII / Jazz |
 
 | Jazz-Klavier | 8 |
 
@@ -308,11 +322,29 @@
 
 | Jazz-Theorie | 8 |
 
-| Instrumental/Gesangspädagogik (Jazz) | 8 |
+| Instrumental-/Gesangspädagogik | 8 |
+
+| Weltmusik | 8 |
+
+| Abteilung VIII / Pop |
+
+| Pop-Klavier | 8 |
+
+| Pop-Gitarre | 8 |
+
+| Pop-Bass | 8 |
+
+| Pop-Schlagzeug | 8 |
+
+| Pop-Gesang | 8 |
+
+| Songwriting | 8 |
+
+| Instrumental-/Gesangspädagogik | 8 |
 
 ### 8. Vienna Konservatorium
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Streichinstrumente (Violin, Viola, Violoncello, Contrabass) | 12 |
 
@@ -366,7 +398,7 @@
 
 ### 10. Richard Wagner Konservatorium des Herrn Mirza Kapetanovic
 
-| Hauptstudiengang | Studiendauer (in Semester) |
+| Hauptstudiengang | Studiendauer (in Semestern) |
 
 | Tonsatz und Komposition | 12 |
 
@@ -470,53 +502,55 @@
 
 | Gesang | 12 |
 
-### 14. Jam Music Lab – Conservatory for Jazz and Popular Music Vienna der Jam Music Lab GmbH
+### 14. International Academy of Music and Performing Arts Vienna der Jam Music Lab GmbH
 
 | Abteilung 1 – Jazz and Popular Music |
 
 | Hauptstudiengang | Studiendauer (in Semestern) |
 
-| Gesang | 8 |
+| Akkordeon | 8 |
 
-| Klavier | 8 |
+| Bass (Kontrabass und E-Bass) | 8 |
 
-| Gitarre | 8 |
-
-| Bass | 8 |
-
-| Schlagzeug | 8 |
-
-| Saxofon | 8 |
-
-| Flöte | 8 |
-
-| Trompete | 8 |
-
-| Posaune | 8 |
-
-| Tuba | 8 |
+| Blockflöte | 8 |
 
 | Chromatische Mundharmonika | 8 |
 
-| Violine | 8 |
+| Ethnopercussion | 8 |
 
-| Theorie/Arrangement/Komposition | 8 |
+| Gesang | 8 |
 
-| Medienmusik | 8 |
-
-| Instrumental(Gesangs)pädagogik | 8 |
-
-| Vibraphon und Mallet-Instrumente | 8 |
-
-| Akkordeon | 8 |
+| Gitarre | 8 |
 
 | Harfe | 8 |
 
+| Klavier | 8 |
+
+| Posaune | 8 |
+
+| Querflöte | 8 |
+
+| Saxophon | 8 |
+
+| Schlagzeug | 8 |
+
+| Trompete | 8 |
+
+| Tuba | 8 |
+
+| Vibraphon und Mallet-Instrumente | 8 |
+
+| Violine | 8 |
+
 | Improvisation | 8 |
 
-| lnstrumental(Gesangs)pädagogik Improvisation | 8 |
+| Medienmusik | 8 |
 
-| Abteilung 2 – New Viennese School of Music |
+| Theorie/Arrangement/Komposition | 8 |
+
+| Instrumental-/Gesangspädagogik | 8 |
+
+| Abteilung 2 – Classic |
 
 | Hauptstudiengang | Studiendauer (in Semestern) |
 
@@ -564,14 +598,16 @@
 
 | Violoncello | 12 |
 
-| Instrumental(Gesangs)pädagogik | 8 |
-
-| Musiktheater – Drama Performance | 12 |
-
-| Musiktheater – Drama Performance – Pädagogik | 8 |
-
 | Komposition, Arrangement und Musiktheorie | 12 |
 
-| Komposition, Arrangement und Musiktheorie – Pädagogik | 8 |
+| Instrumental-/Gesangspädagogik | 8 |
+
+| Abteilung 3 – Music Theatre |
+
+| Hauptstudiengang | Studiendauer (in Semestern) |
+
+| Music Theatre – Drama Performance | 12 |
+
+| Music Theatre – Drama Performance – Pädagogik | 8 |
 
 (Anm.: Z 15 aufgehoben durch BGBl. II Nr. 338/2014)
