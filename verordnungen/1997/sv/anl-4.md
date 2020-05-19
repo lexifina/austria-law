@@ -6,6 +6,8 @@ AB-CHMINACA
 
 AB-PINACA
 
+ADB-FUBINACA
+
 AM-2201
 
 Amphetamin
@@ -27,6 +29,8 @@ Fenetyllin
 5F-MDMB-PINACA, 5F-ADB
 
 5F-PB-22
+
+FUB-AMB, MMB-FUBINACA, AMB-FUBINACA
 
 Gamma-Hydroxybuttersäure (GHB), ausgenommen in Zubereitungen, wenn sie kein weiteres Suchtmittel enthalten und, ohne am menschlichen oder tierischen Körper angewendet zu werden, nicht mehr als 1 Prozent Gamma-Hydroxybuttersäure (GHB) enthalten
 
@@ -57,6 +61,8 @@ Methoxetamin, MXE
 Methylon, beta-keto-MDMA
 
 Methylphenidat
+
+N-Ethylnorpentylon, Ephylon
 
 Paramethyl-4-methylaminorex, 4,4‘-DMAR
 

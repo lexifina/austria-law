@@ -222,11 +222,15 @@ Ocfentanil
 
 Oripavin
 
+Orthofluorofentanyl
+
 Oxycodon
 
 Oxymorphon
 
 Para-fluorofentanyl
+
+Parafluorobutyrylfentanyl
 
 PEPAP
 
