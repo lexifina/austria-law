@@ -188,6 +188,26 @@
 
 (2) Im Luftraum nach Abs. 1 ist der Ein-, Aus- und Durchflug von bemannten und unbemannten Luftfahrzeugen oder der Betrieb von Luftfahrtgerät nur zulässig mit Bewilligung der zuständigen Militärflugleitung. Diese wird gemeinsam mit der zeitlichen Beschränkung in luftfahrtüblicher Weise kundgemacht.
 
+### 7. Flugbeschränkungsgebiet Hochfilzen
+
+(1) Gebiet LO R 8
+
+| vom Koordinatenpunkt | 47°31'30.0000“ Nord | 12°36'00.0000“ Ost |
+
+| geradlinig zum Koordinatenpunkt | 47°30'00.0000“ Nord | 12°43'20.0000“ Ost |
+
+| von diesem geradlinig zum Koordinatenpunkt | 47°27'00.0000“ Nord | 12°41'30.0000“ Ost |
+
+| von diesem geradlinig zum Koordinatenpunkt | 47°28'30.0000“ Nord | 12°37'30.0000“ Ost |
+
+| von diesem geradlinig zum Koordinatenpunkt | 47°31'30.0000“ Nord | 12°36'00.0000“ Ost |
+
+| Obergrenze: FL 125 Untergrenze: Erdboden |
+
+| Zeitliche Beschränkung: Aktiviert mittels NOTAM |
+
+(2) Im Luftraum nach Abs. 1 ist der Ein-, Aus- und Durchflug von bemannten und unbemannten Luftfahrzeugen oder der Betrieb von Luftfahrtgerät nur zulässig mit Bewilligung der zuständigen Militärflugleitung. Diese wird gemeinsam mit der zeitlichen Beschränkung in luftfahrtüblicher Weise kundgemacht.
+
 ## B. Militärische Gefahrengebiete
 
 ## 1. Gefahrengebiet Lizum (LO D 21)

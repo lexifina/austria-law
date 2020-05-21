@@ -10,7 +10,7 @@
 
 ## 1. Flugbeschränkungsgebiet Seibersdorf (LO R 1)
 
-(1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Seibersdorf ist nur zulässig bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen.
+(1) Ein-, Aus-, Durchflug und Betrieb sind im Flugbeschränkungsgebiet Seibersdorf nur zulässig bei Einsatzflügen (§ 145 des Luftfahrtgesetzes), bei Ambulanz- oder Rettungsflügen oder bei Katastropheneinsätzen.
 
 | vom Koordinatenpunkt | 47°58'13.0000“ Nord | 16°30'29.0000“ Ost |
 
@@ -50,13 +50,13 @@
 
 (Anm.: sublit. ed aufgehoben durch Z 46, BGBl. II Nr. 68/2017)
 
-- f) mit Bewilligung der zuständigen Behörde in der Zeit von 06.00 Uhr bis 21.00 Uhr Ortszeit mit Luftfahrzeugen, die zu Zwecken eingesetzt sind, welche nicht dem bloßen Privatinteresse einzelner Personen dienen und die ansonsten nicht erreicht werden könnten (besonders Luftbild- und Vermessungsflüge). Die Bewilligung darf nur erteilt werden, soweit keine erheblichen Lärmschutzinteressen oder andere öffentliche Interessen – insbesondere das Interesse der Sicherheit der Luftfahrt – entgegenstehen, wobei das Flugbeschränkungsgebiet Wien – außer in unter lit. d zu subsumierenden Fällen auf dem Flugzweck entsprechend kürzesten Weg zu durchfliegen ist, wenn die Flughöhe weniger als 6000 ft über Grund beträgt. Die Bewilligung ist insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist. Zusätzlich ist vor Durchführung der Flüge vom verantwortlichen Piloten eine Zustimmung von der in Betracht kommenden Flugverkehrskontrollstelle einzuholen.
+- f) mit Bewilligung der zuständigen Behörde in der Zeit von 06.00 Uhr bis 21.00 Uhr Ortszeit mit Luftfahrzeugen, die zu Zwecken eingesetzt sind, welche nicht dem bloßen Privatinteresse einzelner Personen dienen und die ansonsten nicht erreicht werden könnten (besonders Luftbild- und Vermessungsflüge sowie Flüge zum Zwecke der Wissenschaft und Forschung). Die Bewilligung darf nur erteilt werden, soweit keine erheblichen Lärmschutzinteressen oder andere öffentliche Interessen – insbesondere das Interesse der Sicherheit der Luftfahrt – entgegenstehen, wobei das Flugbeschränkungsgebiet Wien – außer in unter lit. d zu subsumierenden Fällen auf dem Flugzweck entsprechend kürzesten Weg zu durchfliegen ist, wenn die Flughöhe weniger als 6000 ft über Grund beträgt. Die Bewilligung ist insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist. Zusätzlich ist vor Durchführung der Flüge vom verantwortlichen Piloten eine Zustimmung von der in Betracht kommenden Flugverkehrskontrollstelle einzuholen.
 
   - (2) Unbeschadet anderer Bestimmungen ist der Betrieb von unbemannten Luftfahrzeugen der Klasse 1 (§ 24f LFG) nur mit Bewilligung der zuständigen Behörde gestattet. Eine solche Bewilligung ist zu erteilen, wenn
 
     - a) mit dem Betrieb des unbemannten Luftfahrzeug der Klasse 1 weder Luftfahrzeuge oder deren Insassen noch Personen oder Sachen auf der Erde gefährdet oder durch unnötigen Lärm belästigt werden und
 
-    - b) der Betrieb dem öffentlichen Interesse (z. B. Feuerwehr, gerichtlich bestellte Sachverständige) oder Zwecken der Wissenschaft und Forschung oder der Durchführung von gewerblichen Luftbild- und Vermessungsflügen dient.
+    - b) der Betrieb dem öffentlichen Interesse (z. B. Feuerwehr, gerichtlich bestellte Sachverständige) oder Zwecken der Wissenschaft und Forschung oder der Durchführung von gewerblichen Luftbild-, Vermessungs- und Inspektionsflügen dient.
 
 Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesondere das Interesse der Sicherheit der Luftfahrt – nicht entgegenstehen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist. Zusätzlich ist vor Durchführung der Flüge vom verantwortlichen Piloten eine Zustimmung von der in Betracht kommenden Flugverkehrskontrollstelle einzuholen.
 
@@ -96,7 +96,9 @@ Die Bewilligungen sind zu erteilen, wenn öffentliche Interessen – insbesonder
 
     - b) mit Luftfahrzeugen, die zu militärischen Zwecken eingesetzt sind, oder
 
-    - c) mit Bewilligung der Austro Control GmbH (Abs. 2).
+    - c) mit Bewilligung der Austro Control GmbH (Abs. 2) oder
+
+    - d) mit Flugmodellen innerhalb von Modellflugplätzen, die zum 31.12.2018 bestanden haben.
 
   - (2) Wenn öffentliche Interessen – insbesondere Interessen der Sicherheit der Luftfahrt oder Wildschutzinteressen – nicht entgegenstehen, hat die Austro Control GmbH auf Antrag Bewilligungen zum Ein-, Aus-, Durchflug oder Betrieb (Abs. 1 lit. c) zu erteilen. Die Bewilligungen sind insoweit befristet, bedingt oder mit Auflagen zu erteilen, als dies mit Rücksicht auf die öffentlichen Interessen erforderlich ist.
 
