@@ -2,13 +2,9 @@
 
 (zu § 4)
 
-## Ergänzende Daten zur Berichterstattung
+## Ergänzende Daten zur Berichterstattung gemäß den Art. 5 und 7 Abs. 2 EG-PRTR-V sowie gemäß § 4 E-PRTR-Begleitverordnung
 
-## gemäß Art. 5 EG-PRTR-V sowie
-
-## gemäß § 4 E-PRTR-Begleitverordnung
-
-Bei der Registrierung und in den Berichten der Betreiber sind ergänzend zu den gemäß Art. 5 EG-PRTR-V erforderlichen Daten folgende Daten anzugeben oder zu aktualisieren:
+Bei der Registrierung und in den Berichten der Betreiber sind ergänzend zu den gemäß Art. 5 und 7 Abs. 2 EG-PRTR-V erforderlichen Daten folgende Daten anzugeben oder zu aktualisieren:
 
 ### A. Stammdaten
 
@@ -24,7 +20,7 @@ Bei der Registrierung und in den Berichten der Betreiber sind ergänzend zu den 
 
 - 6. Angabe der Grundstücke (Katastralgemeinde und Grundstücksnummern), auf denen sich der jeweilige Standort befindet
 
-- 7. Angabe der Rechtsgrundlagen, nach denen die Anlage genehmigt ist (AWG 2002, GewO 1994, IG-L, LRG-K, EG-K, MinroG, UVP-G 2000 oder WRG 1959)
+- 7. Angabe der Rechtsgrundlagen, nach denen die Anlage genehmigt ist (AWG 2002, GewO 1994, IG-L, LRG-K, EG-K 2013, MinroG, UVP-G 2000 oder WRG 1959)
 
 - 8. Kennzeichnung der zur Betriebseinrichtung gehörigen Anlagen, die
 
@@ -50,4 +46,4 @@ Die in Z 1 genannte für die Zustellung maßgebliche Geschäftsanschrift sowie d
 
 - 4. Abwasservolumen der Berichtseinheit (Summe der relevanten Teilströme) im Berichtsjahr (m3/a). Relevante Teilströme sind jene Teilströme, die zur Überschreitung eines Schwellenwertes gemäß Anhang II EG-PRTR-V beitragen.
 
-Die in Z 1 bis 4 angeführten Angaben werden nur auf ausdrücklichen Wunsch des Betreibers an die Kommission weitergeleitet oder der Öffentlichkeit zugänglich gemacht. Die Angaben in Z 4 sind nur erforderlich, wenn ein Schwellenwert für die Freisetzung in Wasser gemäß Anhang II EG-PRTR-V überschritten wird.
+Die in Z 1 bis 4 angeführten Angaben werden nur an die Europäische Kommission weitergeleitet, wenn es unionsrechtlich geboten ist. Die Angaben in Z 4 sind nur erforderlich, wenn ein Schwellenwert für die Freisetzung in Wasser gemäß Anhang II EG-PRTR-V überschritten wird.
