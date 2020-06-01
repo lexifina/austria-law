@@ -16,7 +16,7 @@ Als technisch unrein ist anzusehen:
 
   - c) den Anforderungen der Sortierung (Abschnitt III) nicht entsprechendes Vermehrungsgut.
 
-- 3. Das Vorhandensein von Schadorganismen, die den Wert des Vermehrungsguts beeinträchtigen, ist auf ein Mindestmaß zu beschränken. Vermehrungsgut, das deutliche Anzeichen oder Symptome von Schadorganismen aufweist, für die es keine wirksame Behandlung gibt, ist zu beseitigen.
+- 3. Das Vermehrungsgut hat praktisch frei zu sein von Schädlingen, die den Gebrauchswert und die Qualität des Vermehrungsguts herabsetzen. Das Vermehrungsgut hat außerdem den Anforderungen in Bezug auf Unionsquarantäneschädlinge und Schutzgebiet-Quarantäneschädlinge zu genügen, die in den gemäß der Verordnung (EU) 2016/2031 erlassenen Durchführungsrechtsakten und den nach Artikel 30 Absatz 1 der genannten Verordnung erlassenen Maßnahmen festgelegt sind.
 
 - 4. Die Ruten haben eine ausreichende Holzreife aufzuweisen.
 

@@ -4,7 +4,7 @@
 
 ### A. Vorgeschriebene Angaben
 
-- 1. „EG-Norm“ und bei Verwendung des Etikettes als Pflanzenpass gemäß § 17 des Pflanzenschutzgesetzes 1995 „EG-Pflanzenpass“;
+- 1. „EG-Norm“; bei Verwendung als Pflanzenpass gemäß der Durchführungsverordnung (EU) 2017/2313 ist jedenfalls zusätzlich in der linken oberen Ecke die Fahne der Europäischen Union sowie in der rechten oberen Ecke die Wortfolge „Pflanzenpass /Plant Passport“ anzubringen;
 
 - 2. Erzeugerland;
 
