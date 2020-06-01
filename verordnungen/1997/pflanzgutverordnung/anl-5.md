@@ -56,17 +56,17 @@
 
 ### D. Anforderungen an die Gesundheit
 
-(1) CAC-Material muss praktisch frei sein von den Schadorganismen, die in den Anhängen 6 und 7 für die betreffende Gattung oder Art aufgeführt sind. Die praktische Freiheit des betreffenden CAC-Materials von den Schadorganismen, die in den Anhängen 6 und 7 für die betreffende Gattung oder Art aufgeführt sind, wird vom Versorger durch visuelle Kontrolle in der Einrichtung, auf dem Feld sowie der Partien festgestellt. Bestehen Zweifel bezüglich des Vorhandenseins der genannten Schadorganismen, so führt der Versorger Beprobungen und Untersuchungen am betreffenden CAC-Material durch.
+(1) Die praktische Freiheit von den in Anhang 6 für die betreffende Gattung oder Art aufgeführten Schädlingen am CAC-Material ist vom Versorger durch visuelle Kontrolle in der Einrichtung, auf dem Feld sowie der Partien auf der Erzeugungsstufe festzutellen, soweit in Anhang 6 nichts anderes vorgesehen ist.
 
-(2) Der Versorger führt die visuelle Kontrolle, die Beprobung und die Untersuchung von CAC-Material gemäß Anhang 9 im Hinblick auf die betreffende Gattung oder Art durch.
+(2) Der Versorger hat die Beprobung und die Untersuchung der identifizierten Quelle des Materials bzw. des CAC-Materials auf die in Anhang 6 für die betreffende Gattung oder Art und Kategorie aufgeführten RNQPs durchzuführen.
 
-(3) Absatz 1 gilt nicht für CAC-Material während der Kryokonservierung.
+(3) Bestehen Zweifel bezüglich des Vorhandenseins der in Anhang 6 aufgeführten RNQPs, so hat der Versorger Beprobungen und Untersuchungen an der identifizierten Quelle des betreffenden Materials bzw. des CAC-Materials durchzuführen.
 
-(4) Zusätzlich zu den Anforderungen der Absätze 1 und 2 muss CAC-Material der Arten Citrus L., Fortunella Swingle und Poncirus Raf. folgenden Anforderungen genügen:
+(4) CAC-Vermehrungsmaterial und CAC-Pflanzen von Obstarten in Partien nach der Erzeugungsstufe dürfen nur in Verkehr gebracht werden, wenn der Versorger durch visuelle Kontrolle festgestellt hat, dass sie frei von Anzeichen oder Symptomen der in Anhang 6 aufgeführten Schädlinge sind.
 
-- 1. es wurde aus Material einer identifizierten Quelle erzeugt, bei dem auf der Grundlage einer Beprobung und Untersuchung festgestellt wurde, dass es frei ist von den Schadorganismen, die in Anhang 7 für die genannten Arten aufgeführt sind;
+(5) Der Versorger hat die Maßnahmen durchzuführen, um die Einhaltung der in den Absätzen 1 bis 4 genannten Anforderungen gemäß Anhang 6 im Hinblick auf die betreffende Gattung oder Art und Kategorie sicherzustellen.
 
-- 2. es wurde auf der Grundlage einer visuellen Kontrolle, Beprobung und Untersuchung festgestellt, dass es seit Beginn des letzten Anbauzyklus praktisch frei ist von den Schadorganismen, die in Anhang 7 für die betreffenden Arten aufgeführt sind.
+(6) Die Absätze 1 bis 4 gelten nicht für CAC-Material während der Kryokonservierung.
 
 ### E. Anforderungen in Bezug auf Mängel
 
