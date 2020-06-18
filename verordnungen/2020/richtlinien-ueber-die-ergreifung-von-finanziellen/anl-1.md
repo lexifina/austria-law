@@ -188,11 +188,9 @@ Die COFAG ist berechtigt, in Einzelfällen von der Musterdokumentation abzuweich
 
 - 11 Bestätigungen des Antragstellers
 
-- 11.1 Der Antragsteller hat insbesondere zu bestätigen, dass
+- 11.1 Der Antragsteller hat insbesondere zu bestätigen, dass sich das Unternehmen am 31. Dezember 2019 nicht in Schwierigkeiten gemäß Gruppenfreistellungsverordnung befunden hat; und
 
-  - 11.1.1 sich das Unternehmen am 31. Dezember 2019 nicht in Schwierigkeiten gemäß Gruppenfrei-stellungsverordnung befunden hat;
-
-  - 11.1.2 und
+(Anm.: Z 11.1.1 und 11.1.2 aufgehoben durch BGBl. II Nr. 267/2020)
 
 - 11.2 die im Antrag genannten Zahlungsverpflichtungen nicht doppelt bereits durch anderweitige Unterstützung der öffentlichen Hand betreffend die wirtschaftlichen Auswirkungen in Folge der Ausbreitung von COVID-19 (zum Beispiel Stundung von Steuern, Kurzarbeit, Zuschüsse, Zuwendungen anderer öffentlicher Institutionen) oder durch privatwirtschaftliche Maßnahmen (zum Beispiel Versicherungen) gedeckt wurden. Je nach Größe des Unternehmens sind von diesem insbesondere folgende Unterlagen vorzulegen:
 
@@ -212,7 +210,7 @@ Die COFAG ist berechtigt, in Einzelfällen von der Musterdokumentation abzuweich
 
   - 12.1.2 auf die Erhaltung der Arbeitsplätze im Unternehmen besonders Bedacht zu nehmen und sämtliche zumutbaren Maßnahmen zu setzen, um die Arbeitsplätze zu erhalten;
 
-  - 12.1.3 nicht rückzahlbare Zuschüsse oder sonstige Zahlungen, die der Antragsteller von der COFAG, der öffentlichen Hand oder Dritten (zum Beispiel Versicherungen) bekommt, und der Deckung der im genehmigten Antrag genannten Zahlungsverpflichtungen dienen, zur Rückführung der aufgrund der finanziellen Maßnahmen erhaltenen Liquidität zu verwenden;
+  - 12.1.3 sonstige Zahlungen, die der Antragsteller von der öffentlichen Hand oder Dritten (zum Beispiel Versicherungen) bekommt, und die der Deckung der im genehmigten Antrag genannten Zahlungsverpflichtungen dienen, zur Rückführung der aufgrund der finanziellen Maßnahmen erhaltenen Liquidität zu verwenden; ausgenommen hievon sind nicht rückzahlbare Zuschüsse gemäß Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung von Zuschüssen zur Deckung von Fixkosten durch die COFAG;
 
   - 12.1.4 der COFAG, der Republik Österreich (Bund), der OeKB oder einem anderen Bevollmächtigten, solange die finanzielle Maßnahme aufrecht ist, ein jederzeitiges Auskunfts-, Buchprüfungs-, Betriebsprüfungs- und Einsichtsrecht im Sinne des § 82 Abs. 2 Z 1 und 2 Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. Nr. 139/2009, einzuräumen und diesen auf Verlangen sämtliche Unterlagen zur Verfügung zu stellen und Informationen zu erteilen, die erforderlich sind, um die zweckgewidmete Verwendung der finanziellen Maßnahme und die Rückführung zu prüfen;
 
