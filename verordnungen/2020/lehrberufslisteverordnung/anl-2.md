@@ -102,9 +102,9 @@
 
 | Hochbauspezialist/Hochbauspezialistin – Sanierung | Maurer/Maurerin |
 
-| Hohlglasveredler – Gravur/ Hohlglasveredlerin – Graveurin | Hohlglasveredler – Kugeln/ Hohlglasveredlerin – Kugeln |
+| Hohlglasveredler – Gravur/ Hohlglasveredlerin – Gravur | Hohlglasveredler – Kugeln/ Hohlglasveredlerin – Kugeln |
 
-| Hohlglasveredler – Kugeln/ Hohlglasveredlerin – Kugeln | Hohlglasveredler – Gravur/ Hohlglasveredlerin – Graveurin |
+| Hohlglasveredler – Kugeln/ Hohlglasveredlerin – Kugeln | Hohlglasveredler – Gravur/ Hohlglasveredlerin – Gravur |
 
 | Hotelkaufmann/Hotelkauffrau | Bürokaufmann/Bürokauffrau |
 
@@ -130,7 +130,7 @@
 
 | Karosseriebautechnik | Metalltechnik – Hauptmodul Fahrzeugbautechnik |
 
-| Karosseriebautechnik | Lackiertechnik/Lackierertechnik |
+| Karosseriebautechnik | Lackiertechnik |
 
 | Karosseriebautechnik | Spengler/Spenglerin |
 
