@@ -2,38 +2,42 @@
 
 ## Büroflächen-Mieten
 
-## Werte für 2018
+## Werte für 2019
 
 ## €/m²
 
-| einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
+| 1a-Lage | 1b-Lage | Nebenlagen |
 
-| Wien | 8,39 | 10,94 | 14,37 |
+| brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand |
 
-| St. Pölten-Stadt | 5,40 | 7,00 | 9,60 |
+| Wien | 11,21 | 13,04 | 9,40 | 10,67 | 8,03 | 8,88 |
 
-| Graz-Stadt | 6,80 | 8,80 | 11,30 |
+| St. Pölten-Stadt | 8,10 | 9,53 | 6,40 | 7,70 | 4,97 | 6,78 |
 
-| Linz-Stadt | 6,40 | 8,30 | 10,70 |
+| Graz-Stadt | 10,70 | 11,70 | 7,50 | 9,04 | 6,80 | 7,88 |
 
-| Salzburg-Stadt | 6,60 | 9,40 | 12,50 |
+| Linz-Stadt | 10,17 | 11,97 | 7,99 | 9,65 | 6,41 | 8,29 |
 
-| Innsbruck-Stadt | 7,50 | 9,40 | 12,20 |
+| Salzburg-Stadt | 11,00 | 12,80 | 8,77 | 10,30 | 7,46 | 8,64 |
 
-| Klagenfurt-Stadt | 5,10 | 7,00 | 9,20 |
+| Innsbruck-Stadt | 10,29 | 13,03 | 8,99 | 10,75 | 8,06 | 9,95 |
 
-| Bregenz | 6,60 | 9,00 | 12,20 |
+| Klagenfurt-Stadt | 7,82 | 9,58 | 6,22 | 7,75 | 5,67 | 7,06 |
 
-| Eisenstadt-Stadt | 7,00 | 9,30 | 12,30 |
+| Bregenz | 10,00 | 13,00 | 8,10 | 9,50 | 7,40 | 8,10 |
 
-| Durchschnitt | 6,64 | 8,79 | 11,60 |
+| Eisenstadt-Stadt | 6,91 | 10,51 | 8,28 | 10,00 | 9,71 | 12,13 |
 
-| einfacher Nutzungswert | guter Nutzungswert | sehr guter Nutzungswert |
+| Durchschnitt | 9,58 | 11,68 | 7,96 | 9,48 | 7,17 | 8,63 |
 
-| Wien, 1.Bez. | 12,40 | 15,40 | 21,90 |
+| 1a-Lage | 1b-Lage | Nebenlagen |
 
-| Ausland | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. |
+| brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand | brauchbarer Zustand | neuwertiger Zustand |
+
+| Wien, 1.Bez. | 14,51 | 16,94 | 10,63 | 14,00 | 9,50 | 10,83 |
+
+| Ausland | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. | s. Wien, 1.Bez. |
 
 Anmerkung: Werte ohne Betriebskosten und Umsatzsteuer
 
-Quelle: Immobilien-Preisspiegel 2018 der Wirtschaftskammer
+Quelle: Immobilien-Preisspiegel 2019 der Wirtschaftskammer
