@@ -556,8 +556,6 @@
 
 | Tiefbauspezialist/Tiefbauspezialistin – Siedlungswasserbau – Baumaschinenbetrieb | 1. | voll |
 
-| Buchbinder/ Buchbinderin | 3 | Kartonagewarenerzeuger/ Kartonagewarenerzeugerin | 1. 2. 3. | voll voll voll |
-
 | Buch- und Medienwirtschaft – Buch- und Musikalienhandel | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. 3. | voll voll voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
@@ -774,6 +772,12 @@
 
 | Waffen- und Munitionshändler/ Waffen- und Munitionshändlerin | 1. | voll |
 
+| Buchbindetechnik und Postpresstechnologie | 3,5 | Drucktechnik | 1. 2. | voll erste Hälfte voll |
+
+| Kartonagewarenerzeuger/ Kartonagewarenerzeugerin | 1. 2. | voll erste Hälfte voll |
+
+| Verpackungstechnik | 1. 2, | voll erste Hälfte voll |
+
 | Büchsenmacher/ Büchsenmacherin | 3 | Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. | voll |
 
 | Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. 2. | voll voll |
@@ -964,7 +968,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Drucktechnik | 3,5 |
+| Drucktechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
 
 | Druckvorstufentechnik | 3,5 | Geoinformationstechnik | 1. | voll |
 
@@ -1455,6 +1459,16 @@
 | Zimmerei | 1. | voll |
 
 | Zimmereitechnik | 1. | voll |
+
+| Fertigungsmesstechnik (Ausbildungsversuch) | 4 | Karosseriebautechnik | 1. | voll |
+
+| Lebensmitteltechnik | 1. | voll |
+
+| Metalltechnik | 1. | voll |
+
+| Prozesstechnik | 1. | voll |
+
+| Werkstofftechnik | 1. | voll |
 
 | Finanzdienstleistungskaufmann/ Finanzdienstleistungskauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistenz | 1. | voll |
 
@@ -2502,7 +2516,9 @@
 
 | Verwaltungsassistent/Verwaltungsassistentin | 1. 2. 3. | voll voll voll |
 
-| Karosseriebautechnik | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
+| Karosseriebautechnik | 3,5 | Fertigungsmesstechnik | 1. | voll |
+
+| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
 
 | Konstrukteur/Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
 
@@ -2518,11 +2534,7 @@
 
 | Wagner/Wagnerin | 1. | voll |
 
-| Kartonagewarenerzeuger | 3 | Buchbinder/Buchbinderin | 1. | voll |
-
-| 2. | voll |
-
-| 3. | voll |
+| Kartonagewarenerzeuger | 3 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
 
 | Verpackungstechnik | 1. | voll |
 
@@ -2902,6 +2914,8 @@
 
 | Destillateur/Destillateurin | 1. | voll |
 
+| Fertigungsmesstechnik | 1. | voll |
+
 | Glasverfahrenstechnik | 1. | voll |
 
 | Labortechnik | 1. | voll |
@@ -3157,6 +3171,8 @@
 | Elektrotechnik | 1. | voll |
 
 | Fahrradmechatronik | 1. | voll |
+
+| Fertigungsmesstechnik | 1. | voll |
 
 | Gießereitechnik | 1. | voll |
 
@@ -3577,6 +3593,8 @@
 | Elektronik | 1. | voll |
 
 | Elektrotechnik | 1. | voll |
+
+| Fertigungsmesstechnik | 1. | voll |
 
 | Glasverfahrenstechnik | 1. 2. | voll voll |
 
@@ -4340,7 +4358,9 @@
 
 | Geoinformationstechnik | 1. | voll |
 
-| Verpackungstechnik | 3,5 | Glasverfahrenstechnik | 1. | voll |
+| Verpackungstechnik | 3,5 | Buchbindetechnik und Postpresstechnologie | 1. | voll |
+
+| Glasverfahrenstechnik | 1. | voll |
 
 | Kartonagewarenerzeuger/ Kartonagewarenerzeugerin | 1. 2. 3. | voll voll voll |
 
@@ -4588,7 +4608,9 @@
 
 | Stuckateur und Trockenausbauer/Stuckateurin und Trockenausbauerin | 1. | voll |
 
-| Werkstofftechnik | 3 bzw. 3,5 | Konstrukteur/Konstrukteurin (Maschinenbautechnik, Metallbautechnik, Stahlbautechnik, Werkzeugbautechnik) | 1. | voll |
+| Werkstofftechnik | 3 bzw. 3,5 | Fertigungsmesstechnik | 1. | voll |
+
+| Konstrukteur/Konstrukteurin (Maschinenbautechnik, Metallbautechnik, Stahlbautechnik, Werkzeugbautechnik) | 1. | voll |
 
 | Metalltechnik | 1. | voll |
 
