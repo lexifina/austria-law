@@ -60,7 +60,7 @@
 
 | Katastralgemeinde: | Laakirchen (42131) |
 
-| Grundstücksnummern: | 62/4 |
+| Grundstücksnummern*): | 62/4, 62/7 |
 
 | Art der Altlast: | Altablagerung |
 
@@ -69,6 +69,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 16.8.1999 |
+
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 62/7 wurde ergänzt. |
 
 | ALTLAST O5: Schwermetallsilos |
 
@@ -534,7 +536,7 @@
 
 | Katastralgemeinde: | Kleinmünchen (45202) |
 
-| Grundstücksnummern: | 434/61, 462/2, 2093/4 |
+| Grundstücksnummern*): | 434/61 |
 
 | Art der Altlast: | Altstandort |
 
@@ -543,6 +545,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
+
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 462/2 und 2093/4 wurden gestrichen. |
 
 | ALTLAST O32: Betriebsdeponie Merckens |
 
@@ -632,7 +636,7 @@
 
 | Katastralgemeinde: | Gmundnerberg (42117) |
 
-| Grundstücksnummern: | 106, 111/3, 111/4, 1410/1, 1443 |
+| Grundstücksnummern*): | 106, 107, 111/3, 111/4, 1410/1, 1443 |
 
 | Art der Altlast: | Altstandort |
 
@@ -641,6 +645,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 22.3.2002 |
+
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 107 wurde ergänzt. |
 
 | ALTLAST O38: Steinmassl Grube |
 
@@ -668,7 +674,7 @@
 
 | Katastralgemeinde: | Krenwald (40114) |
 
-| Grundstücksnummern: | .67/3, 594/3, 595/1, 613/3, 613/6, 613/13, 615/6, 990/1, 990/2, 990/4 |
+| Grundstücksnummern*): | 594/3, 595/1, 615/6, 990/4 |
 
 | Art der Altlast: | Altstandort |
 
@@ -677,6 +683,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 5.9.2003 |
+
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 613/3, 613/6, 613/13, 990/1, 990/2 und .67/3 wurden gestrichen. |
 
 | ALTLAST O40: Holzmüllerstraße |
 
@@ -1280,7 +1288,7 @@
 
 | ALTLAST O77: Altreifen- und Altgummilager Ohlsdorf |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmunden Ohlsdorf Ohlsdorf (42147) 1621, 1625, 1626, 1628 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gmunden Ohlsdorf Ohlsdorf (42147) 532/8, 1621, 1623, 1625, 1626, 1628 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1289,6 +1297,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
+
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 532/8 und 1623 wurden ergänzt. |
 
 | ALTLAST O78: Fischer Ried |
 

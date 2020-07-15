@@ -650,25 +650,23 @@
 
 | Datum der Prioritätenklassifizierung: | 15.10.2008 |
 
-| ALTLAST N41: Deponie MA 48 – Zwölfaxing |
+| ALTLAST N41: Deponie MA 48 - Zwölfaxing |
 
-| Bezirk*): | Bruck an der Leitha |
+| Bezirk: | Bruck an der Leitha |
 
 | Gemeinde: | Zwölfaxing |
 
 | Katastralgemeinde: | Zwölfaxing (5224) |
 
-| Grundstücksnummern: | 641/1, 641/2, 642/1, 642/2, 642/3, 645/1, 645/2, 645/3, 645/4, 645/5, 646/1, 646/2, 646/3, 646/4, 646/6, 646/7, 646/8, 646/9, 646/11 |
+| Grundstücksnummern: | 641/1, 641/2, 642/1, 642/2, 642/3, 645/1, 645/5, 646/1, 646/2, 646/3, 646/4, 646/9, 646/11 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 30.8.2000 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.6.2005 |
-
-| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+| Datum der Prioritätenklassifizierung: | 15.07.2020 |
 
 | ALTLAST N42: Gaswerk Baden |
 
@@ -1070,9 +1068,15 @@
 
 | ALTLAST N65: Deponie OMV – Zwölfaxing |
 
-| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Zwölfaxing Zwölfaxing (05224) 641/3, 646/5 |
+| Bezirk: | Bruck an der Leitha |
 
-| Art der Altlast: | Altablagerung |
+| Gemeinde: | Zwölfaxing |
+
+| Katastralgemeinde: | Zwölfaxing (05224) |
+
+| Grundstücksnummern*): | 641/3, 645/1, 646/1, 646/2, 646/3, 646/4, 646/5, 647/4, 647/5, 650/2, 654/2 |
+
+| Art der Altlast: | Altablagerungen |
 
 | Datum der Altlastausweisung: | 15.10.2009 |
 
@@ -1080,7 +1084,7 @@
 
 | Datum der Prioritätenklassifizierung: | 15.10.2009 |
 
-| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 645/1, 646/1, 646/2, 646/3, 646/4, 647/4, 647/5, 650/2 und 654/2 wurden ergänzt. |
 
 | ALTLAST N66: Wienersdorfer Dachpappenfabrik |
 
@@ -1389,3 +1393,57 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
+
+| ALTLAST N87: Teerölverunreinigung Brunn |
+
+| Bezirk: | Mödling |
+
+| Gemeinde: | Brunn am Gebirge |
+
+| Katastralgemeinde: | Brunn am Gebirge (16105) |
+
+| Grundstücksnummern: | 346/9, 347/3, 355/1, 355/2, 355/3, 355/10, 364, 365/1, 365/2, 373, 376/7, 376/8, 377/3, 1409/1, 1409/15, 1409/17, 1410/12, 1410/13, 1410/24, 1410/25, 1410/26, 1410/34, 1410/42, 1410/45, 1410/49, 1410/50, 1410/51, 1410/56, 1410/58, 1410/61, 1411/1, 1412/17, 1412/67, 1412/68, 1485/4, 1487/1, 1487/54, 1487/63, 1487/64, 1487/69, 1487/73, 1487/74, 1487/76, 1487/77, 1488, 1490/3, 1490/6, 1490/7, 1490/8, 1490/9, 1490/10, 1490/15, 1490/17, 1490/18, 1491/2, 1493/4, 1494/2, 1497/1, .369, .432, .504/2, .921, .922, .935, .936, .937, .938, .940, .1154, .1162, .1289, .1302, .1579, .1640, .1641 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.07.2020 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2020 |
+
+| ALTLAST N88: Deponie Oberleitner |
+
+| Bezirk: | Amstetten |
+
+| Gemeinde: | Aschbach-Markt |
+
+| Katastralgemeinde: | Aschbach Dorf (03202) |
+
+| Grundstücksnummern: | 801, 815, 1040 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.07.2020 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2020 |
+
+| ALTLAST N89: Deponie Zwölfaxing |
+
+| Bezirk: | Bruck an der Leitha |
+
+| Gemeinde: | Zwölfaxing |
+
+| Katastralgemeinde: | Zwölfaxing (05224) |
+
+| Grundstücksnummern: | 651 |
+
+| Art der Altlast: | Altablagerung |
+
+| Datum der Altlastausweisung: | 15.07.2020 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2020 |

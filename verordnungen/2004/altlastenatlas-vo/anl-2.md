@@ -354,7 +354,13 @@
 
 | ALTLAST K22: Lederfabrik Neuner |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Klagenfurt Klagenfurt (72127) 383/3, .1795 |
+| Bezirk: | Klagenfurt |
+
+| Gemeinde: | Klagenfurt |
+
+| Katastralgemeinde: | Klagenfurt (72127) |
+
+| Grundstücksnummern*): | 365/3, 366/5, 366/9, 370/12, 383/3 |
 
 | Art der Altlast: | Altstandort |
 
@@ -364,7 +370,7 @@
 
 | Datum der Prioritätenklassifizierung: | 14.4.2003 |
 
-| *) Mit der Verordnung BGBl. II Nr. 438/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Grundstücksnummern 365/3, 366/5, 366/6, 366/9, 370/1, 370/3, 370/4, 383/8, 383/9, 383/10, 383/11, 383/12, 819, 820, .2608, .2609, .2610 und .2611 in der Katstralgemeinde Klagenfurt (72127) wurden gestrichen. Die Katastralgemeinde Welzenegg (72198) wurde samt den Grundstücksnummern 462/5 und 513/16 gestrichen. |
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer .1795 wurde gestrichen, die Grundstücksnummern 365/3, 366/5, 366/9, 370/12 wurden ergänzt. |
 
 | ALTLAST K23: Pale |
 

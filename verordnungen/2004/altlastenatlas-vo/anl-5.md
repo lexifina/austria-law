@@ -162,7 +162,7 @@
 
 | ALTLAST S13: Gaswerk Roseggerstraße |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Salzburg (56537) 3352/4, 3352/5 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Salzburg Salzburg Salzburg (56537) 3352/4, 3352/5, 3352/7, 3352/8, 3352/9, 3352/10, 3352/11, 3352/12, 3352/13, 3352/14, 3352/15, 3352/16, 3352/17, 3352/18, 3352/19, 3533, 3959 |
 
 | Art der Altlast: | Altstandort |
 
@@ -171,6 +171,8 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 15.10.2008 |
+
+| *) Mit der Verordnung BGBl. II Nr. 295/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 3352/7, 3352/8, 3352/9, 3352/10, 3352/11, 3352/12, 3352/13, 3352/14, 3352/15, 3352/16, 3352/17, 3352/18, 3352/19, 3533 und 3959 wurden ergänzt. |
 
 | ALTLAST S14: Salzachsee-Nord |
 
@@ -243,3 +245,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
+
+| ALTLAST S19: Chemische Reinigung Fürstauer |
+
+| Bezirk: | Zell am See |
+
+| Gemeinde: | Saalfelden am Steinernen Meer |
+
+| Katastralgemeinde: | Saalfelden (57122) |
+
+| Grundstücksnummern: | .93, 519/1 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 15.07.2020 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 15.07.2020 |
