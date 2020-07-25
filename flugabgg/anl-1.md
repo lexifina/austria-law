@@ -4,7 +4,7 @@
 
 Zielflugplätze innerhalb der Kurzstrecke sind Flugplätze in folgenden Staaten und Gebieten:
 
-| Arabische Republik Ägypten | Republik Mazedonien |
+| Arabische Republik Ägypten | Republik Nordmazedonien |
 
 | Republik Armenien | Republik Moldau |
 
@@ -26,7 +26,7 @@ Zielflugplätze innerhalb der Kurzstrecke sind Flugplätze in folgenden Staaten 
 
 | Republik Estland | Rumänien |
 
-| Republik Finnland | Russische Förderation |
+| Republik Finnland | Russische Föderation |
 
 | Französische Republik | Republik San Marino |
 
