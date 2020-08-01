@@ -10,9 +10,7 @@ Diagnostische Referenzwerte für Röntgenuntersuchungen und interventionsradiolo
 
 Zur Kontrolle der Einhaltung der diagnostischen Referenzwerte sind – ausgenommen Mammografie – die Mittelwerte der Dosis von mindestens zehn nicht selektierten Personen heranzuziehen.
 
-Bei Erwachsenen kann die Auswahl auf Personen mit einer Masse von etwa 50 bis 90 kg eingeschränkt werden. Bei Kindern können auch Dosiswerte von Kindern herangezogen werden, deren Alter nicht einem der in den Tabellen 7 bis 9 angeführten Alter entspricht. Diese Werte sind dann jeweils zur Kontrolle der Einhaltung des für das nächsthöhere Alter festgelegten diagnostischen Referenzwertes heranzuziehen.
-
-Bei selten durchgeführten Untersuchungen oder Eingriffen ist zur Kontrolle der Einhaltung auch eine geringere Personenanzahl ausreichend, wobei bei Erwachsenen Personen mit einer Masse von etwa 75 kg auszuwählen sind. Bei Kindern ist in solchen Fällen anstatt des Alters die Masse als Zuordnungskriterium heranzuziehen. Dabei ist bei Kindern mit Massen, die zwischen den durchschnittlichen Massen für bestimmte Alter gemäß Tabelle 10 liegen, als diagnostischer Referenzwert jener für das nächsthöhere Alter heranzuziehen.
+Bei Erwachsenen kann die Auswahl auf Personen mit einer Masse von etwa 50 bis 90 kg eingeschränkt werden. Bei Kindern können auch Dosiswerte von Kindern herangezogen werden, deren Alter nicht einem der in den Tabellen 7 bis 9 angeführten Alter entspricht. Diese Werte sind dann jeweils zur Kontrolle der Einhaltung des für das nächsthöhere Alter festgelegten diagnostischen Referenzwertes heranzuziehen. Bei selten durchgeführten Untersuchungen oder Eingriffen ist zur Kontrolle der Einhaltung auch eine geringere Personenanzahl ausreichend, wobei bei Erwachsenen Personen mit einer Masse von etwa 75 kg auszuwählen sind. Bei Kindern ist in solchen Fällen anstatt des Alters die Masse als Zuordnungskriterium heranzuziehen. Dabei ist bei Kindern mit Massen, die zwischen den durchschnittlichen Massen für bestimmte Alter gemäß Tabelle 10 liegen, als diagnostischer Referenzwert jener für das nächsthöhere Alter heranzuziehen.
 
 Für die Mammografie hat die Kontrolle der Einhaltung unter Verwendung eines Schwächungskörpers (45 mm oder 50 mm PMMA) mit den routinemäßigen Aufnahmeparametern für eine auf 53 mm bzw. 60 mm komprimierte Brust zu erfolgen.
 
@@ -56,19 +54,23 @@ Die Kontrollen der Einhaltung der diagnostischen Referenzwerte sind für alle ve
 
 | CT-Untersuchung | Dosis-Längen-Produkt [mGy·cm] |
 
-| Hirnschädel (pro Scanserie) | 1100 |
+| Hirnschädel (Blutung, Ischämie, Tumor; pro Scanserie) | 930 |
 
 | NNH (Sinusitis) | 90 |
 
-| Thorax (Entzündung, Raumforderung, Pulmonalembolie; eine Kontrastmittelserie) | 400 |
+| Thorax (Entzündung, Raumforderung, Pulmonalembolie; eine Kontrastmittelserie) | 350 |
 
-| Abdomen (Raumforderung Leber/Niere; pro Scanserie) | 400 |
+| Kalzium-Scoring | 100 |
 
-| Becken (pro Scanserie) | 500 |
+| Koronarangiografie prospektiv exkl. Kalzium-Scoring | 540 |
 
-| Abdomen und Becken (Staging/Metastasen, akutes Abdomen; pro Scanserie) | 650 |
+| Abdomen mit Becken (Staging/Metastasen, akutes Abdomen; pro Scanserie) | 580 |
 
-| Thorax, Abdomen und Becken (Staging/Metastasen; pro Scanserie) | 800 |
+| Abdomen (Raumforderungen in Leber/Niere/Pankreas; pro Scanserie) | 400 |
+
+| Retroperitoneum mit Becken (Urolithiasis) | 280 |
+
+| Thorax, Abdomen mit Becken (Staging/Metastasen; eine durchgängige Scanserie) | 800 |
 
 ### Tabelle 4: Diagnostische Referenzwerte für angiografische Untersuchungen und interventionsradiologische Eingriffe bei Erwachsenen
 
@@ -238,45 +240,47 @@ Die Kontrollen der Einhaltung der diagnostischen Referenzwerte sind für alle ve
 
 Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen sind als an erwachsene Personen mit Standardmaßen zu verabreichende Aktivitäten festgelegt. Die für pädiatrische Untersuchungen zu verabreichenden Aktivitäten sind nach dem unten angeführten Dosierungsschema zu ermitteln.
 
-### Tabelle 11: Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen bei Erwachsenen
+### Tabelle 11: Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen bei Erwachsenen (Planare Aufnahmen und SPECT)
 
-| Organ / Verfahren | Radiopharmakon | Aktivität [MBq] |
+| Körperregion/Indikation | Radiopharmakon | Aktivität [MBq] |
 
-| Schilddrüse | Tc-99m-Pertechnetat I-123-Natriumiodid I-131-Natriumiodid | 110 20 370*) |
-
-| Skelett | Tc-99m-DPD, -MDP, -HDP | 740 |
-
-| Nieren | Tc-99m-MAG3, -DMSA Tc-99m-DTPA | 110 185 |
-
-| Herz RNV | Tl-201-Chlorid Tc-99m-Isonitrile (Zweitagesprotokoll) Tc-99m-Isonitrile (Eintagesprotokoll) Tc-99m-Erythrozyten | 110 740 1200 740 |
-
-| Lunge | Tc-99m-MAA, -HAS | 150 |
-
-| Gehirn | Tc-99m-HMPAO Tc-99m-DTPA, -Pertechnetat I-123-Benzamid, - /Dokumente/Bundesnormen/NOR40199626/image001.png -CIT | 740 740 185 |
-
-| Entzündungen, Tumordiagnostik | Tc-99m-HIG, -MAK, -Granulozyten Tc-99m-Nanokoll Tc-99m-Isonitrile Ga-67-Citrat | 740 500 740 185 |
-
-| Nebennieren | I-123-MIBG I-131-Norcholesterol | 200 40 |
-
-| Nebenschilddrüse | Tc-99m-Isonitrile | 740 |
+| Hirn | I-123-Ioflupan | 185 |
 
 | Speicheldrüsen | Tc-99m-Pertechnetat | 110 |
 
-| Lymphabfluss | Tc-99m-Nanokoll | 2 x 60 |
+| Schilddrüse | Tc-99m-Pertechnetat | 75 |
 
-| Leber | Tc-99m-markierte Tracer (IDA, ...) | 200 |
+| Schilddrüse Ganzkörper | I-131-Natriumiodid | 1851) |
 
-| Magen | Tc-99m markierter Brei | 110 |
+| Nebenschilddrüse | Tc-99m-Isonitrile | 460 |
 
-| Blutung, Blutpool | Tc-99m-markierte Erythrozyten | 740 |
+| Herz Perfusion | Tc-99m-Isonitrile (Eintageprotokoll) | total: 1100 |
 
-| Rezeptoren | In-111-Octreotide | 200 |
+| Herz Perfusion/Vitalität | Tl-201-Chlorid | 100 |
 
-| PET | F-18-FDG | 400 |
+| Lunge Perfusion | Tc-99m Makroaggregate | 1302) |
 
-________________
+| Nieren | Tc-99m-MAG3/EC, -DMSA | 110 |
 
-*) Für Patientinnen/Patienten mit Thyrogen-Stimulation; für andere Patientinnen/Patienten sind niedrigere Aktivitäten ausreichend
+| Nebennieren | I-123-MIBG | 200 |
+
+| Blutungsquelle | Tc-99m-Pertechnetat, -Erythrozyten | 740 |
+
+| Skelett | Tc-99m-Bisphosphonate | 650 |
+
+1) 370 MBq bei Patientinnen/Patienten mit Thyrogen-Stimulation
+
+2) bei vorangegangener Inhalation
+
+### Tabelle 11a: Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen bei Erwachsenen (PET)
+
+| Körperregion/Indikation | Radiopharmakon | Aktivität [MBq] |
+
+| Hirn | F-18-FDG F-18-Tyrosin | 180 250 |
+
+| Herz | F-18-FDG | 300 |
+
+| Tumor | F-18-FDG F-18-Cholin Ga-68 Somatostatinrezeptorantagonist Ga-68-PSMA | 280 250 150 150 |
 
 ### Dosierungsschema für pädiatrische Untersuchungen
 
@@ -310,13 +314,13 @@ Ist die so ermittelte Aktivität geringer als die in Tabelle 13 angeführte Mind
 
 | 20 | 2,88 | 4,86 | 8,33 | 50 | 4,88 | 10,71 | 23,00 |
 
-| 22 | 3,06 | 5,29 | 9,33 | 52 - 54 | 5,00 | 11,29 | 24,67 |
+| 22 | 3,06 | 5,29 | 9,33 | 52 – 54 | 5,00 | 11,29 | 24,67 |
 
-| 24 | 3,18 | 5,71 | 10,00 | 56 - 58 | 5,24 | 12,00 | 26,67 |
+| 24 | 3,18 | 5,71 | 10,00 | 56 – 58 | 5,24 | 12,00 | 26,67 |
 
-| 26 | 3,35 | 6,14 | 11,00 | 60 - 62 | 5,47 | 12,71 | 28,67 |
+| 26 | 3,35 | 6,14 | 11,00 | 60 – 62 | 5,47 | 12,71 | 28,67 |
 
-| 28 | 3,47 | 6,43 | 12,00 | 64 - 66 | 5,65 | 13,43 | 31,00 |
+| 28 | 3,47 | 6,43 | 12,00 | 64 – 66 | 5,65 | 13,43 | 31,00 |
 
 | 30 | 3,65 | 6,86 | 13,00 | 68 | 5,77 | 14,00 | 32,33 |
 

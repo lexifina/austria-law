@@ -91,3 +91,47 @@ Die Grundausbildung ist Voraussetzung für eine spezielle Ausbildung nach Z 2, 3
   - – Qualitätssicherung
 
   - – Demonstration der Abhängigkeit der Bildqualität von der Dosis
+
+### 7. Ausbildung für die Nuklearmedizin in der Dauer von mindestens acht Stunden
+
+- – Offene radioaktive Stoffe
+
+- – Strahlenbiologie und Strahlenrisiko
+
+- – Rechtliche Grundlagen
+
+- – Überweisungsleitlinien für die medizinische Bildgebung
+
+- – Klinische Kontrollen
+
+- – Grundlagen der Nuklearmedizin-Geräte
+
+- – Bildqualität
+
+- – Dosisgrößen
+
+- – Qualitätssicherung
+
+- – Diagnostische Referenzwerte für nuklearmedizinische Untersuchungen
+
+- – Schutzmaßnahmen für Personal und Patientinnen/Patienten unter Berücksichtigung von Kindern, Erwachsenen und Schwangeren
+
+- – Nachweis einer Kontamination, Dekontaminierung
+
+### 8. Ausbildung für die Strahlentherapie in der Dauer von mindestens acht Stunden
+
+- – Strahlenbiologie und Strahlenrisiko
+
+- – Rechtliche Grundlagen
+
+- – Klinische Kontrollen
+
+- – Umschlossene radioaktive Quellen für Therapie
+
+- – Grundlagen der Strahlentherapie-Geräte
+
+- – Dosisgrößen
+
+- – Qualitätssicherung
+
+- – Schutzmaßnahmen für Personal und Patientinnen/Patienten unter Berücksichtigung von Kindern, Erwachsenen und Schwangeren
