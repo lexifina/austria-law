@@ -1,26 +1,24 @@
 ### Anlage 2
 
-### LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER
+### LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG
 
-### MUSISCHEN AUSBILDUNG
+## (MUSIKMITTELSCHULE)
 
-### (NEUE MUSIKMITTELSCHULE)
+## ERSTER TEIL
 
-ERSTER TEIL
-
-ALLGEMEINES BILDUNGSZIEL
+## ALLGEMEINES BILDUNGSZIEL
 
 Siehe Anlage 1.
 
-ZWEITER TEIL
+## ZWEITER TEIL
 
-ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+## ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
 Siehe Anlage 1.
 
-DRITTER TEIL
+## DRITTER TEIL
 
-SCHUL- UND UNTERRICHTSPLANUNG
+## SCHUL- UND UNTERRICHTSPLANUNG
 
 Siehe Anlage 1.
 
@@ -32,7 +30,9 @@ Siehe Anlage 1.
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -76,7 +76,7 @@ __________________________
 
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 
@@ -90,7 +90,9 @@ __________________________
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -98,7 +100,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 
@@ -118,11 +120,11 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Bewegung und Sport | 3 | 3 | 3 | 2 | 11 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*11) |
 
 | Gesamtwochenstundenzahl | 32 | 33 | 32-33 | 33-34 | 131 |
 
@@ -130,7 +132,7 @@ Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu 
 
 _______________________
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
@@ -158,15 +160,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 Freigegenstände und unverbindliche Übungen:
 
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f)
 
 __________________________
 
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Musikmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Musikmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Musikmittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Musikmittelschule.
 
 ## FÜNFTER TEIL
 
@@ -188,7 +190,7 @@ Der Lehrplan für den Pflichtgegenstand Musikerziehung lautet:
 
 Bildungs- und Lehraufgabe:
 
-Der Musikunterricht an der Neuen Musikmittelschule soll durch den Klassen-, Instrumental- und Ensembleunterricht einen selbstständigen, weiterführenden Umgang mit Musik vermitteln. Dieser soll unter Beachtung altersspezifischer Voraussetzungen auf der Basis von Handlungsorientiertheit, Aktualität, kultureller Tradition und Lebensnähe durchgeführt werden. Wichtig ist dabei die aktive Auseinandersetzung mit möglichst vielen musikalischen Bereichen, Epochen und Ausdrucksformen unter Einbeziehung der Medien.
+Der Musikunterricht an der Musikmittelschule soll durch den Klassen-, Instrumental- und Ensembleunterricht einen selbstständigen, weiterführenden Umgang mit Musik vermitteln. Dieser soll unter Beachtung altersspezifischer Voraussetzungen auf der Basis von Handlungsorientiertheit, Aktualität, kultureller Tradition und Lebensnähe durchgeführt werden. Wichtig ist dabei die aktive Auseinandersetzung mit möglichst vielen musikalischen Bereichen, Epochen und Ausdrucksformen unter Einbeziehung der Medien.
 
 Ästhetische Wahrnehmungs- und Ausdrucksfähigkeit sowie Fantasie der Schülerinnen und Schüler sollen eine Erweiterung und Differenzierung erfahren.
 
@@ -196,7 +198,7 @@ Ausgehend von den Vorkenntnissen der Schülerinnen und Schüler sind deren indiv
 
 Die Vernetzung von Musik und Lebenswelt und die gesellschaftliche Bedeutung von Musik sollen – auch mit Hilfe von fächerübergreifendem Unterricht – erkannt werden. Dazu gehört auch das Erfahren und das Wissen um die psychischen, physischen, sozialen, manipulierenden und therapeutischen Wirkungen von Musik und deren Nutzung.
 
-Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. Die Neue Musikmittelschule soll dazu beitragen, das kulturelle Leben des Ortes und der Region zu bereichern und dadurch die spätere Integration der Schülerinnen und Schüler in den örtlichen und regionalen Kulturbetrieb zu ermöglichen. Konzert – und Theaterbesuche sind vorzubereiten und anzubieten, die regionale und überregionale Begegnung mit Künstlerinnen und Künstlern sowie mit Fachleuten ist zu ermöglichen. Das Erlernte soll so oft wie möglich, auch auswendig, in der Klasse, im Rahmen der Schulgemeinschaft und darüber hinaus präsentiert werden.
+Musik soll als Faktor individueller Lebensgestaltung sowie als Möglichkeit für die eigene Berufswahl erkannt werden. Die Musikmittelschule soll dazu beitragen, das kulturelle Leben des Ortes und der Region zu bereichern und dadurch die spätere Integration der Schülerinnen und Schüler in den örtlichen und regionalen Kulturbetrieb zu ermöglichen. Konzert – und Theaterbesuche sind vorzubereiten und anzubieten, die regionale und überregionale Begegnung mit Künstlerinnen und Künstlern sowie mit Fachleuten ist zu ermöglichen. Das Erlernte soll so oft wie möglich, auch auswendig, in der Klasse, im Rahmen der Schulgemeinschaft und darüber hinaus präsentiert werden.
 
 Der Instrumentalunterricht ist in den jeweils dem Instrument entsprechenden Gruppen ein wesentlicher Bestandteil des Musikunterrichtes. Dabei sind den Schülerinnen und Schülern vielfältige Möglichkeiten des Musizierens im Solo- und Ensemblespiel zu eröffnen, die sie zur aktiven Teilnahme am Musikleben befähigen und zu ihrer Persönlichkeitsbildung beitragen. Das im Instrumentalunterricht erworbene Können der Schülerinnen und Schüler ist beim instrumentalen und vokal-instrumentalen Musizieren im Ensemble anzuwenden.
 
@@ -342,7 +344,7 @@ Siehe Anlage 1.
 
 Siehe Anlage 1.
 
-### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+## E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
 ### DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
 

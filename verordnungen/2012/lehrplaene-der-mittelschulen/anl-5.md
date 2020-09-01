@@ -1,6 +1,6 @@
 ### Anlage 5
 
-## LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN NEUEN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND
+## LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND
 
 (im Sinne des § 12 lit. c des Minderheiten-Schulgesetzes für Kärnten)
 
@@ -30,7 +30,9 @@ Siehe Anlage 1.
 
 ### Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+
+| 1.Kl. | 2.Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -180,7 +182,7 @@ Wie in Ziffer 2.
 
 | Lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 1 | 1 | 2 | 4 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 1 | 1 | 2 | 4 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 3 | 8 |
 
@@ -188,7 +190,7 @@ Wie in Ziffer 2.
 
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
 | Physik | 1 | 2 | 1 | 4 |
 
@@ -200,11 +202,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 
-| Ernährung und Haushalt | - | 1 | 2 | - | 3 |
+| Ernährung und Haushalt | – | 1 | 2 | – | 3 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 28 | 28 | 31-32 | 32-33 | 120 |
 
@@ -230,9 +232,9 @@ Wie in Ziffer 2.
 
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Physik | - | 1 | 2 | 1 | 4 |
+| Physik | – | 1 | 2 | 1 | 4 |
 
 | Musikerziehung | 2 | 2 | 2 | 2 | 8 |
 
@@ -242,11 +244,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 3 | 3 | 2 | 2 | 10 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 29 | 30 | 29-30 | 31-32 | 120 |
 
@@ -272,9 +274,9 @@ Wie in Ziffer 2.
 
 | Biologie und Umweltkunde | 2 | 1 | 2 | 1 | 6 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Physik | - | 1 | 2 | 1 | 4 |
+| Physik | – | 1 | 2 | 1 | 4 |
 
 | Musikerziehung | 1 | 1 | 1 | 1 | 4 |
 
@@ -284,11 +286,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | - | - | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 29 | 29 | 30-31 | 31-32 | 120 |
 
@@ -394,7 +396,7 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (z. B. Ernährung und Haushalt, Berufsorientierung).
 
-- 3) Für außerordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zum Erwerb der Unterrichtssprache zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden, der bei besonderen Lernproblemen bis auf achtzehn Wochenstunden erweitert werden kann. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichts nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist – allenfalls auch durch entsprechende Kürzungen in anderen Unterrichtsgegenständen – dafür Sorge zu tragen, dass die zusätzliche Belastung höchstens sechs Wochenstunden beträgt. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig.
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 13, BGBl. II Nr. 379/2020)
 
 - 4) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
 
@@ -578,7 +580,7 @@ Erlernt man eine Sprache als Zweitsprache, bedient man sich der Erzeugungsgramma
 
 Bei der Einschätzung der tatsächlichen Leistungsfähigkeit der Schülerinnen und Schüler ist zu berücksichtigen, dass diese nur einen kleinen Ausschnitt ihrer tatsächlichen Erfahrungs- und Erlebniswelt in der für sie fremden Sprache wiedergeben können. Schularbeiten sind so zu erstellen, dass sie dem individuellen Sprachstand der Schülerinnen und Schüler entsprechen. Die Verwendung von zweisprachigen Wörterbüchern ist zu ermöglichen.
 
-Mangelnde Sprachkompetenz in Slowenisch legitimiert nicht, dass nur nach der grundlegenden Allgemeinbildung unterrichtet wird. Ziel ist es, zur vertieften Allgemeinbildung zu führen.
+Mangelnde Sprachkompetenz in Slowenisch legitimiert nicht, dass nur nach dem Leistungsniveau „Standard“ unterrichtet wird. Ziel ist es, zum Leistungsniveau „Standard AHS“ zu führen.
 
 ### Lehrstoff:
 

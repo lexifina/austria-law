@@ -1,10 +1,8 @@
 ### Anlage 3
 
-## LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER
+## LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG
 
-## SPORTLICHEN AUSBILDUNG
-
-## (NEUE SPORTMITTELSCHULE)
+## (SPORTMITTELSCHULE)
 
 ## ERSTER TEIL
 
@@ -32,7 +30,9 @@ Siehe Anlage 1.
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -76,7 +76,7 @@ _________________________
 
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
 
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 
@@ -88,7 +88,9 @@ _________________________
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -128,7 +130,7 @@ Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu 
 
 ___________________________
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
 
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
@@ -154,15 +156,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 Freigegenstände und unverbindliche Übungen:
 
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f )
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f )
 
 _________________________
 
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Sportmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Sportmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Sportmittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Sportmittelschule.
 
 ## FÜNFTER TEIL
 
@@ -326,7 +328,7 @@ Siehe Anlage 1.
 
 Siehe Anlage 1.
 
-### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+## E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
 ### DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
 

@@ -346,7 +346,7 @@ Bei der gemeinsamen Führung von Schulstufen der Grundstufe I sind erforderliche
 
 Für die individuelle Förderung der Kinder in der Vorschulstufe sowie in den weiteren Schulstufen der Grundschule ist auch die Kooperation der Lehrerin bzw. des Lehrers mit anderen Einrichtungen erforderlich. Besonders wichtig ist die Kontaktnahme mit dem Kindergarten und der 1. Schulstufe der Grundschule. Darüber hinaus ist auch die Kooperation der Lehrerinnen und Lehrer mit anderen Einrichtungen vorteilhaft (vgl. hiezu auch die Ziffern 11 und 12).
 
-Wertvolle Hilfestellung kann durch den schulpsychologischen Dienst, die Schulärztin bzw. den Schularzt und allenfalls weiteren in der Klasse beschäftigten Lehrerinnen und Lehrern sowie gegebenenfalls durch Sonderpädagogische Zentren usw. erfolgen.
+Wertvolle Hilfestellung kann durch den schulpsychologischen Dienst, die Schulärztin bzw. den Schularzt und allenfalls weiteren in der Klasse beschäftigten Lehrerinnen und Lehrern sowie gegebenenfalls durch die Diversitätsmanagerinnen und Diversitätsmanager in der Bildungsregion usw. erfolgen.
 
 ### 11. Schuleintritt
 
@@ -384,7 +384,7 @@ Der Lehrplan-Zusatz “Deutsch für Schülerinnen und Schüler mit nichtdeutsche
 
 ### 14. Schulautonome Lehrplanbestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) sind in der 1. bis 4. Schulstufe der Grundschule im Bereich der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”) und der unverbindlichen Übungen vorgesehen. Die Gesamtwochenstundenzahl für die einzelnen Schulstufen ist in einem Rahmen vorgegeben. Innerhalb dieses Rahmens können in den einzelnen Pflichtgegenständen die Wochenstunden pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens zwei Wochenstunden, erhöht bzw. verringert werden. Die gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig.
+Schulautonome Lehrplanbestimmungen § 6 Abs. 1b des Schulorganisationsgesetzes) sind in der 1. bis 4. Schulstufe der Grundschule im Bereich der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”) und der unverbindlichen Übungen vorgesehen. Die Gesamtwochenstundenzahl für die einzelnen Schulstufen ist in einem Rahmen vorgegeben. Innerhalb dieses Rahmens können in den einzelnen Pflichtgegenständen die Wochenstunden pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens zwei Wochenstunden, erhöht bzw. verringert werden. Die gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig.
 
 Schulautonome Lehrplanbestimmungen haben sich an der jeweiligen Bedarfs- und Problemsituation in einer Klasse oder Schule an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen zu orientieren und haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
@@ -708,7 +708,7 @@ Die didaktischen Grundsätze der Volksschuloberstufe orientieren sich an jenen d
 
 | Religion/verouk | 2 |
 
-| Sachbegegnung/sre /Dokumente/Bundesnormen/NOR40172731/image001.png anje s stvarnim svetom | 1,5–2 1) |
+| Sachbegegnung/sre /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img1is.png anje s stvarnim svetom | 1,5–2 1) |
 
 | Verkehrserziehung/prometna vzgoja | 0,5 |
 
@@ -718,13 +718,13 @@ Die didaktischen Grundsätze der Volksschuloberstufe orientieren sich an jenen d
 
 | Singen und Musizieren/petje in muziciranje | 1,5 |
 
-| Rhythmisch-musikalische Erziehung/ritmi /Dokumente/Bundesnormen/NOR40172731/image001.png noglasbena vzgoja | 1–1,5 1) |
+| Rhythmisch-musikalische Erziehung/ritmi /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img2is.png noglasbena vzgoja | 1–1,5 1) |
 
 | Bildnerisches Gestalten/likovno oblikovanje | 1 |
 
-| Werkerziehung/ro /Dokumente/Bundesnormen/NOR40172731/image001.png no delo | 1 |
+| Werkerziehung/ro /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img3is.png no delo | 1 |
 
-| Leibesübungen/telovadba | /Dokumente/Bundesnormen/NOR40172731/image002.png | 6–7 1) |
+| Leibesübungen/telovadba | /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img4is.png | 6–7 1) |
 
 | Spiel/igra |
 
@@ -734,7 +734,7 @@ Die didaktischen Grundsätze der Volksschuloberstufe orientieren sich an jenen d
 
 ___________________
 
-1) Soweit in der Stundentafel nur alternative Wochenstundenzahlen oder Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben sind, erfolgt die Festlegung des Stundenausmaßes durch die Schulbehörde erster Instanz und dient insbesondere bei gemeinsamer Führung der Vorschulstufe mit der 1. bzw. 1. und 2. Schulstufe der Vermeidung von organisatorischen Problemen, die sich durch ein unterschiedliches Stundenausmaß der Vorschulstufe und den darauf folgenden Schulstufen ergeben können.
+1) Soweit in der Stundentafel nur alternative Wochenstundenzahlen oder Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben sind, erfolgt die Festlegung des Stundenausmaßes durch die Bildungsdirektion und dient insbesondere bei gemeinsamer Führung der Vorschulstufe mit der 1. bzw. 1. und 2. Schulstufe der Vermeidung von organisatorischen Problemen, die sich durch ein unterschiedliches Stundenausmaß der Vorschulstufe und den darauf folgenden Schulstufen ergeben können.
 
 2) Siehe Z 3 der Bemerkungen zur Stundentafel der Vorschulstufe.
 
@@ -756,7 +756,7 @@ ___________________
 
 | Sachunterricht/stvarni pouk | 3 | 3 | 3 | 3 |
 
-| Deutsch, Slowenisch, Lesen, Schreiben/ nem /Dokumente/Bundesnormen/NOR40172731/image003.png ina, slovens /Dokumente/Bundesnormen/NOR40172731/image004.png c /Dokumente/Bundesnormen/NOR40172731/image004.png ina,branje, pisanje | 7 | 7 | 7 | 9–11 |
+| Deutsch, Slowenisch, Lesen, Schreiben/ nem /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img5is.png ina, slovens /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img6is.png c /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img7is.png ina,branje, pisanje | 7 | 7 | 7 | 9–11 |
 
 | Mathematik/matematika | 4 | 4 | 4 | 4 |
 
@@ -764,7 +764,7 @@ ___________________
 
 | Bildnerische Erziehung/likovna vzgoja | 1 | 1 | 1 | 1–2 |
 
-| Technisches Werken/ tehnicno oblikovanje | /Dokumente/Bundesnormen/NOR40172731/image005.png | 1 | 1 | 2 | 1–2 |
+| Technisches Werken/ tehnicno oblikovanje | /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img8is.png | 1 | 1 | 2 | 1–2 |
 
 | Textiles Werken/ tekstilno |
 
@@ -774,13 +774,13 @@ ___________________
 
 | Verkehrserziehung/prometna vzgoja | x 2) | x 2) | x 2) | x 2) |
 
-| Gesamtwochenstundenzahl/tedensko /Dokumente/Bundesnormen/NOR40172731/image006.png tevilo ur 1) | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
+| Gesamtwochenstundenzahl/tedensko /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img9is.png tevilo ur 1) | 20-23 | 20-23 | 22-25 | 22-25 | 90 |
 
-| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40172731/image006.png evalni pouk 3) |
+| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img10is.png evalni pouk 3) |
 
 | – fächerübergreifend/medpredmetno | 1 | 1 | 1 | 1 |
 
-| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40172731/image003.png ina | 1 | 1 | 1 | 1 |
+| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img11is.png ina | 1 | 1 | 1 | 1 |
 
 | Unverbindliche Übungen/neobvezne vaje |
 
@@ -798,11 +798,11 @@ ___________________
 
 | Bildnerisches Gestalten/likovno oblikovanje | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40172731/image007.png ivi tuji jezik | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img12is.png ivi tuji jezik | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40172731/image008.png evanje interesov in nadarjenosti | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
+| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img13is.png evanje interesov in nadarjenosti | (1)-2 | (1)-2 | (1)-2 | (1)-2 |
 
-| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40172731/image003.png ini | 2-6 | 2-6 | 2-6 | 2-6 |
+| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img14is.png ini | 2-6 | 2-6 | 2-6 | 2-6 |
 
 | 2. | Soweit keine schulautonomen Lehrplanbestimmungen bestehen: |
 
@@ -818,11 +818,11 @@ ___________________
 
 | Bildnerisches Gestalten/likovno oblikovanje | 2 | 2 | 2 | 2 |
 
-| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40172731/image007.png ivi tuji jezik | x 5) | x 5) | 1 | 1 |
+| Lebende Fremdsprache/ /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img15is.png ivi tuji jezik | x 5) | x 5) | 1 | 1 |
 
-| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40172731/image008.png evanje interesov in nadarjenosti | 2 | 2 | 2 |
+| Interessen- und Begabungsförderung/ pospe /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img16is.png evanje interesov in nadarjenosti | 2 | 2 | 2 |
 
-| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40172731/image003.png ini | 2–6 | 2–6 | 2–6 | 2–6 |
+| Muttersprachlicher Unterricht/pouk v materin /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img17is.png ini | 2–6 | 2–6 | 2–6 | 2–6 |
 
 ______________
 
@@ -842,9 +842,9 @@ ______________
 
 - 2. Soweit in der Stundentafel nur die Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben ist, erfolgt die Festlegung des Stundenausmaßes durch schulautonome Lehrplanbestimmungen; sofern keine schulautonome Festlegung getroffen wird, erfolgt diese durch die Schulbehörde erster Instanz.
 
-- 3. Der Förderunterricht in der Grundschule ist als fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf – für Schülerinnen bzw. Schüler, die eines zusätzlichen Lernangebotes bedürfen – anzubieten. Dieser Förderunterricht kann additiv oder integrativ durchgeführt werden. Bei der Feststellung der Förderbedürftigkeit durch die Lehrerin bzw. den Lehrer gemäß § 12 Abs. 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichtes, die Art der Förderung (schriftliches Förderkonzept) sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht (Deutsch, Slowenisch, Lesen, Schreiben und/oder Mathematik) anzugeben.
+- 3. Der Förderunterricht in der Grundschule ist als fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf – für Schülerinnen bzw. Schüler, die eines zusätzlichen Lernangebotes bedürfen – anzubieten. Dieser Förderunterricht kann additiv oder integrativ durchgeführt werden. Bei der Feststellung der Förderbedürftigkeit durch die Lehrerin bzw. den Lehrer gemäß § 12 Abs. 6 und 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichtes, die Art der Förderung (schriftliches Förderkonzept) sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht (Deutsch, Slowenisch, Lesen, Schreiben und/oder Mathematik) anzugeben.
 
-- 4. Darüber hinaus ist gemäß § 16a Z 4 des Minderheiten-Schulgesetzes für Kärnten in Verbindung mit § 12 Abs. 7 des Schulunterrichtsgesetzes für zum zweisprachigen Unterricht angemeldete Schülerinnen und Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ein Förderunterricht in Slowenisch anzubieten.
+- 4. Darüber hinaus ist gemäß § 16a Z 4 des Minderheiten-Schulgesetzes für Kärnten in Verbindung mit § 12 Abs. 6 und 7 des Schulunterrichtsgesetzes für zum zweisprachigen Unterricht angemeldete Schülerinnen und Schüler, deren Kenntnis der slowenischen Sprache nicht ausreichend ist, ein Förderunterricht in Slowenisch anzubieten.
 
 - 5. In den Volksschulen (Volksschulklassen, Volksschulabteilungen) mit deutscher und slowenischer Unterrichtssprache ist in der Grundschule die deutsche und die slowenische Sprache in allen Unterrichtsgegenständen in annähernd gleichem Ausmaß zu verwenden.
 
@@ -856,11 +856,11 @@ ______________
 
 | Religion/verouk | 2 | 2 | 2 | 2 |
 
-| Deutsch/nem /Dokumente/Bundesnormen/NOR40172731/image003.png ina | /Dokumente/Bundesnormen/NOR40172731/image009.png | 25-29 | 25-29 | 26-31 | 28-32 |
+| Deutsch/nem /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img18is.png ina | /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img19is.png | 25-29 | 25-29 | 26-31 | 28-32 |
 
-| Slowenisch/sloven /Dokumente/Bundesnormen/NOR40172731/image003.png ina |
+| Slowenisch/sloven /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img20is.png ina |
 
-| Geschichte und Sozialkunde/zgodovina in dru /Dokumente/Bundesnormen/NOR40172731/image007.png boslovje |
+| Geschichte und Sozialkunde/zgodovina in dru /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img21is.png boslovje |
 
 | Geographie und Wirtschaftskunde/zemljepis in gospodarstvo |
 
@@ -876,7 +876,7 @@ ______________
 
 | Bildnerische Erziehung/ likovna vzgoja |
 
-| Technisches Werken/tehni /Dokumente/Bundesnormen/NOR40172731/image008.png ko oblikovanje 1) |
+| Technisches Werken/tehni /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img22is.png ko oblikovanje 1) |
 
 | Textiles Werken/tekstilno oblikovanje 1) |
 
@@ -888,11 +888,11 @@ ______________
 
 | Gesamtwochenstundenzahl/tedensko stevilo ur | 27-31 | 27-31 | 28-33 | 30-34 | 120 |
 
-| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40172731/image008.png evalni pouk |
+| Förderunterricht/pospe /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img23is.png evalni pouk |
 
 | – fächerübergreifend/medpredmetno | 1 | 1 | 1-2 | 1-2 |
 
-| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40172731/image008.png cina | 1 | 1 | 1 | 1 |
+| – Slowenisch/sloven /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img24is.png cina | 1 | 1 | 1 | 1 |
 
 | Freigegenstand/prosti predmet |
 
@@ -998,7 +998,7 @@ Der Unterrichtsgegenstand Deutsch, Slowenisch, Lesen gliedert sich in folgende T
 
 - – Sprechen/Ustno sporo
 
-/Dokumente/Bundesnormen/NOR40172731/image010.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img25is.png
 
   anje
 
@@ -1008,7 +1008,7 @@ Der Unterrichtsgegenstand Deutsch, Slowenisch, Lesen gliedert sich in folgende T
 
 - – Verfassen von Texten/Pisno sporo
 
-/Dokumente/Bundesnormen/NOR40172731/image010.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img26is.png
 
   anje
 
@@ -1020,7 +1020,7 @@ Diese Aufgliederung in Teilbereiche verdeutlicht Sachstrukturen und die stofflic
 
 Sprechen/Ustno sporo
 
-/Dokumente/Bundesnormen/NOR40172731/image010.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img27is.png
 
 anje:
 
@@ -1042,7 +1042,7 @@ Aufgabe des Schreibunterrichts ist es, die Schülerinnen und Schüler zum Gebrau
 
 Verfassen von Texten/Pisno sporo
 
-/Dokumente/Bundesnormen/NOR40172731/image010.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img28is.png
 
 anje:
 
@@ -1132,7 +1132,7 @@ bei der Sprechübung (Deutliches Sprechen)
 
 | Natürlich und ausdrucksvoll sprechen | Fördern und Verstärken des natürlichen Sprechens der Kinder Sprache ausdrucksvoll gestalten (zB Emotionen, Meinungen, Interessen durch sprachliche Ausdrucksmittel unterstützen, zB etwa mittels Rollenspiel) |
 
-| Deutlich sprechen | Bewußtes Beachten der Artikulation beim Sprechen; Zungenbrecher und ähnliche Texte artikuliert nachsprechen; Sprachspiele, lautliche Eigenheiten beider Sprachen beachten lernen Übungen zur Lautunterscheidung in deutscher (zB Singen – sinken, reden – retten, Liebe – Lippe) sowie in slowenischer Sprache (zB pod – pot, /Dokumente/Bundesnormen/NOR40172731/image011.png iv – /Dokumente/Bundesnormen/NOR40172731/image012.png iv, kosa – koza, svet - cvet) |
+| Deutlich sprechen | Bewußtes Beachten der Artikulation beim Sprechen; Zungenbrecher und ähnliche Texte artikuliert nachsprechen; Sprachspiele, lautliche Eigenheiten beider Sprachen beachten lernen Übungen zur Lautunterscheidung in deutscher (zB Singen – sinken, reden – retten, Liebe – Lippe) sowie in slowenischer Sprache (zB pod – pot, /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img29is.png iv – /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img30is.png iv, kosa – koza, svet - cvet) |
 
 | Texte nachgestaltend und sinngestaltend sprechen | Sprechen von Reimen, Versen und Gedichten; Reimwörter finden Verse und kurze Gedichte frei vortragen |
 
@@ -1294,7 +1294,7 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schüler bis zum Ende der 2.
 
 | Primeri: |
 
-| cesta – ceste drevo – drevesa lep – lep /Dokumente/Bundesnormen/NOR40172731/image012.png i hoditi – hodi jesti – jé peljati – pripeljati - odpeljati cesta, cestar, avtocesta; |
+| cesta – ceste drevo – drevesa lep – lep /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img31is.png i hoditi – hodi jesti – jé peljati – pripeljati - odpeljati cesta, cestar, avtocesta; |
 
 | Besonderheiten der Rechtschreibung: |
 
@@ -1324,7 +1324,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2.
 
 - – Interesse am bewußten Umgang mit beiden Sprachen entwickeln.
 
-| Einsicht in Sprache durch Entdecken, Vergleichen und Betrachten | Im Zusammenhang mit dem Erstleseunterricht können viele sprachliche Erscheinungen (in den Bereichen Satz, Wort, Buchstabe) bewußtgemacht werden, zB die Gliederung von gedruckten oder geschriebenen Texten in Wörter; Buchstaben in verschiedenen Positionen eines Wortes Wiederholtes Vergleichen und Betrachten am anschaulich vorliegenden Sprachmaterial führen zunehmend zum Erfassen (in Teilbereichen zum Benennen) sprachlicher Erscheinungen Unterschiede und Besonderheiten in beiden Sprachen sind bewußtzumachen (zB Gute Nacht!/Lahko no /Dokumente/Bundesnormen/NOR40172731/image013.png !) Es kann auch die Erkenntnis angebahnt oder unterstützt werden, daß sich durch die geänderte Bedeutung die grafische Gestalt und die Lautgestalt eines Wortes meist ändern (Puppe – Puppen, Maus – Mäuschen) Im Slowenischen ist auf ähnliche Beispiele einzugehen (pu /Dokumente/Bundesnormen/NOR40172731/image011.png a – pu /Dokumente/Bundesnormen/NOR40172731/image011.png e, hi /Dokumente/Bundesnormen/NOR40172731/image012.png a – hi /Dokumente/Bundesnormen/NOR40172731/image012.png ica) |
+| Einsicht in Sprache durch Entdecken, Vergleichen und Betrachten | Im Zusammenhang mit dem Erstleseunterricht können viele sprachliche Erscheinungen (in den Bereichen Satz, Wort, Buchstabe) bewußtgemacht werden, zB die Gliederung von gedruckten oder geschriebenen Texten in Wörter; Buchstaben in verschiedenen Positionen eines Wortes Wiederholtes Vergleichen und Betrachten am anschaulich vorliegenden Sprachmaterial führen zunehmend zum Erfassen (in Teilbereichen zum Benennen) sprachlicher Erscheinungen Unterschiede und Besonderheiten in beiden Sprachen sind bewußtzumachen (zB Gute Nacht!/Lahko no /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img32is.png !) Es kann auch die Erkenntnis angebahnt oder unterstützt werden, daß sich durch die geänderte Bedeutung die grafische Gestalt und die Lautgestalt eines Wortes meist ändern (Puppe – Puppen, Maus – Mäuschen) Im Slowenischen ist auf ähnliche Beispiele einzugehen (pu /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img33is.png a – pu /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img34is.png e, hi /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img35is.png a – hi /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img36is.png ica) |
 
 | Einsicht in Sprache durch spielerischen Umgang mit sprachlichen Elementen | Neue Wörter durch Weglassen, Hinzufügen oder Austauschen eines Buchstabens oder eines Lautes bilden Reimwörter Unsinnige Wörter |
 
@@ -1338,7 +1338,7 @@ Bei der Unterrichtsarbeit ist anzustreben, daß die Schüler bis zum Ende der 2.
 
 Sprechen/Ustno sporo
 
-/Dokumente/Bundesnormen/NOR40172731/image013.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img37is.png
 
 anje
 
@@ -1534,7 +1534,7 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 
 Verfassen von Texten/Pisno sporo
 
-/Dokumente/Bundesnormen/NOR40172731/image013.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img38is.png
 
 anje
 
@@ -1662,13 +1662,13 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 
 | Besonderheiten der Rechtschreibung: |
 
-| – | Großschreibung | Anredefürwort “Sie” und das entsprechende besitzanzeigende Fürwort “Ihr” sowie deren Ableitungen im Deutschen Großschreibung der Anredefürwörter “Ti, Vidva/Vedve, Vi/Ve” und der entsprechenden besitzanzeigenden Fürwörter “Tvoj, Vajin, Vaš” sowie deren Ableitungen (auf individuellen Wunsch des Schreibenden auch Kleinschreibung) Das erste Wort einer wörtlichen Rede Einfache Fälle nominalisierter Verben (das Lesen, beim Schreiben und dergleichen) Einfache Fälle nominalisierter Adjektive (etwas Neues, alles Liebe und Gute) Besondere Fälle der Großschreibung von Eigennamen im Slowenischen (zB Dobrla vas, /Dokumente/Bundesnormen/NOR40172731/image014.png elezna Kapla) |
+| – | Großschreibung | Anredefürwort “Sie” und das entsprechende besitzanzeigende Fürwort “Ihr” sowie deren Ableitungen im Deutschen Großschreibung der Anredefürwörter “Ti, Vidva/Vedve, Vi/Ve” und der entsprechenden besitzanzeigenden Fürwörter “Tvoj, Vajin, Vaš” sowie deren Ableitungen (auf individuellen Wunsch des Schreibenden auch Kleinschreibung) Das erste Wort einer wörtlichen Rede Einfache Fälle nominalisierter Verben (das Lesen, beim Schreiben und dergleichen) Einfache Fälle nominalisierter Adjektive (etwas Neues, alles Liebe und Gute) Besondere Fälle der Großschreibung von Eigennamen im Slowenischen (zB Dobrla vas, /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img39is.png elezna Kapla) |
 
 | – | Bezeichnung der Vokallänge im Deutschen | Wörter mit bezeichneter und nicht bezeichneter Vokallänge rechtschreibmäßig sichern Bezeichnungsformen der Vokallänge kennen und zunehmend selbstständig richtig anwenden (Verdopplung, “ie”, Dehnungs-h, “ß”) |
 
 | – | Bezeichnung der Vokalkürze im Deutschen | Wörter mit bezeichneter und nichtbezeichneter Vokalkürze rechtschreibmäßig sichern Bezeichnungsformen der Vokalkürze kennen und zunehmend selbstständig richtig anwenden (Verdopplung, “tz”, “ck”) |
 
-| – | Besonderheiten der Schreibung von Vokalen im Slowenischen | Wörter mit Zentralvokal (“polglasnik”) bzw. mit einem anderen Vokal (zB pes – psi; hiter – hitra bzw. bolan – bolna, mo /Dokumente/Bundesnormen/NOR40172731/image013.png an – mo /Dokumente/Bundesnormen/NOR40172731/image011.png na) üben und ordnen |
+| – | Besonderheiten der Schreibung von Vokalen im Slowenischen | Wörter mit Zentralvokal (“polglasnik”) bzw. mit einem anderen Vokal (zB pes – psi; hiter – hitra bzw. bolan – bolna, mo /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img40is.png an – mo /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img41is.png na) üben und ordnen |
 
 | – | aufeinander folgende Mitlautzeichen | Wörter rechtschreibmäßig sichern, bei denen eine Häufung von aufeinander folgenden Mitlautzeichen (zB “Arzt”, “schnell”, odpreti – odprl, knjiga) und stimmhafte und stimmlose Konsonanten bzw. die Konsonantenpaare nj und lj, die Buchstaben l und v auftreten bzw. die Vorwörter s / z und k / h üben |
 
@@ -1676,7 +1676,7 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 
 | – | Interpunktion | Zeichen bei einfachen Formen der wörtlichen Rede (zB “...!”, rief Markus. “...”, sagte Markus.) im Deutschen und im Slowenischen (zB “...!” je zaklical Marko. “...,” je rekel Marko.) |
 
-| Hilfen für das Rechtschreiben | Erworbenes Sprachwissen bewusst anwenden Wörter alphabetisch ordnen, auch nach dem dritten (zB Maler, Mann, Maus; milo, miš, miza) und nach dem vierten Buchstaben (zB schauen, schief, schreiben; hla /Dokumente/Bundesnormen/NOR40172731/image013.png e, hlapec, hladen) Übungen zum Erwerb einer möglichst geläufigen Nachschlagetechnik im Wörterbuch und am Computer Die Verwendung des Wörterbuches ist bei allen schriftlichen Arbeiten, bei der Überarbeitung von Diktaten und auch bei den Schularbeiten zu ermöglichen |
+| Hilfen für das Rechtschreiben | Erworbenes Sprachwissen bewusst anwenden Wörter alphabetisch ordnen, auch nach dem dritten (zB Maler, Mann, Maus; milo, miš, miza) und nach dem vierten Buchstaben (zB schauen, schief, schreiben; hla /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img42is.png e, hlapec, hladen) Übungen zum Erwerb einer möglichst geläufigen Nachschlagetechnik im Wörterbuch und am Computer Die Verwendung des Wörterbuches ist bei allen schriftlichen Arbeiten, bei der Überarbeitung von Diktaten und auch bei den Schularbeiten zu ermöglichen |
 
 Sprachbetrachtung/Spoznavanje jezika
 
@@ -1710,7 +1710,7 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 
 | Einblick in Wortbildung und Wortbedeutung: |
 
-| – | Zusammensetzen von Wörtern | Einfache Zusammensetzungen aus Namenwörtern bilden Genauere Bezeichnungen durch Zusammensetzen von Wörtern finden (zB Tiergarten, hellgelb, fingerbreit) Unterschiede der Wortzusammensetzung im Deutschen und Slowenischen beachten Vorsicht bei wortwörtlichen Übersetzungen (zB /Dokumente/Bundesnormen/NOR40172731/image011.png ivalski vrt – Tiergarten) |
+| – | Zusammensetzen von Wörtern | Einfache Zusammensetzungen aus Namenwörtern bilden Genauere Bezeichnungen durch Zusammensetzen von Wörtern finden (zB Tiergarten, hellgelb, fingerbreit) Unterschiede der Wortzusammensetzung im Deutschen und Slowenischen beachten Vorsicht bei wortwörtlichen Übersetzungen (zB /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img43is.png ivalski vrt – Tiergarten) |
 
 | – | Sammelnamen | Zusammenfassen von Personen, Speisen, Pflanzen, Tieren und Gegenständen durch Sammelnamen |
 
@@ -1738,11 +1738,11 @@ Bei der Unterrichtsarbeit ist anzustreben, dass die Schülerinnen und Schüler b
 
 | – | Fürwörter als Stellvertreter für Namenwörter | In Spielen und Gesprächen Fürwörter durch Gesten ersetzen Namenwörter durch Fürwörter ersetzen Das Zeitwort im Slowenischen überwiegend ohne Fürwort verwenden |
 
-| – | Eigenschaftswörter | Lebewesen und Dingen bestimmte Eigenschaften zuordnen Gleichheit und Unterschiede mit Hilfe von Eigenschaftswörtern feststellen Veranschaulichen der Vergleichsformen (Grundstufe, Mehrstufe, Meiststufe; osnovnik, primernik, prese /Dokumente/Bundesnormen/NOR40172731/image011.png nik) |
+| – | Eigenschaftswörter | Lebewesen und Dingen bestimmte Eigenschaften zuordnen Gleichheit und Unterschiede mit Hilfe von Eigenschaftswörtern feststellen Veranschaulichen der Vergleichsformen (Grundstufe, Mehrstufe, Meiststufe; osnovnik, primernik, prese /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img44is.png nik) |
 
 | Einblick in Wortbildung und Wortbedeutung: |
 
-| – | Zusammensetzen von Wörtern | Bilden zusammengesetzter Wörter aus verschiedenen Wortarten (zB kaufen – Haus: Kaufhaus; Kohle – schwarz: kohlschwarz; knjiga – vezati: knjigovez; dolg – /Dokumente/Bundesnormen/NOR40172731/image013.png as: dolg /Dokumente/Bundesnormen/NOR40172731/image013.png as) |
+| – | Zusammensetzen von Wörtern | Bilden zusammengesetzter Wörter aus verschiedenen Wortarten (zB kaufen – Haus: Kaufhaus; Kohle – schwarz: kohlschwarz; knjiga – vezati: knjigovez; dolg – /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img45is.png as: dolg /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img46is.png as) |
 
 | – | Vor- und Nachsilben | Neue Wörter durch Nachsilben bzw. Vorsilben bilden |
 
@@ -1808,11 +1808,11 @@ Sprechabsichten:
 
 | Kontakteaufnehmen | Grüßen |
 
-| Dobro jutro!/Doberdan/Dober ve /Dokumente/Bundesnormen/NOR40172731/image013.png er! |
+| Dobro jutro!/Doberdan/Dober ve /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img47is.png er! |
 
 | Sich verabschieden |
 
-| Sre /Dokumente/Bundesnormen/NOR40172731/image013.png no!/Lahko no /Dokumente/Bundesnormen/NOR40172731/image013.png ! |
+| Sre /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img48is.png no!/Lahko no /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img49is.png ! |
 
 | Sich vorstellen |
 
@@ -1846,7 +1846,7 @@ Sprechabsichten:
 
 | Prosim, daj mi ... |
 
-| poka /Dokumente/Bundesnormen/NOR40172731/image011.png i mi ... |
+| poka /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img50is.png i mi ... |
 
 | prinesi mi ... |
 
@@ -1858,7 +1858,7 @@ Sprechabsichten:
 
 | Kaj je ... po slovensko? |
 
-| Kako to pi /Dokumente/Bundesnormen/NOR40172731/image012.png em? |
+| Kako to pi /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img51is.png em? |
 
 | Kako naj to povem? |
 
@@ -1880,9 +1880,9 @@ Sprechabsichten:
 
 | Angaben über Namen, Alter usw. vom Partner oder über eine dritte Person erfragen |
 
-| Kdo si? / Kdo je to? / Kaj dela /Dokumente/Bundesnormen/NOR40172731/image012.png (dela ...)? |
+| Kdo si? / Kdo je to? / Kaj dela /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img52is.png (dela ...)? |
 
-| Ali ima /Dokumente/Bundesnormen/NOR40172731/image012.png ...? |
+| Ali ima /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img53is.png ...? |
 
 | Koliko si star (stara)? |
 
@@ -1900,13 +1900,13 @@ Sprechabsichten:
 
 | Koliko je ura?/Kdaj ...? |
 
-| ob .../ zjutraj / opoldne / zve /Dokumente/Bundesnormen/NOR40172731/image013.png er ... |
+| ob .../ zjutraj / opoldne / zve /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img54is.png er ... |
 
 | Angaben über Tätigkeiten erfragen bzw. machen |
 
-| Kaj dela /Dokumente/Bundesnormen/NOR40172731/image012.png ? |
+| Kaj dela /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img55is.png ? |
 
-| Pi /Dokumente/Bundesnormen/NOR40172731/image012.png em ... |
+| Pi /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img56is.png em ... |
 
 | Fragen nach der Menge/dem Preis |
 
@@ -1918,7 +1918,7 @@ Sprechabsichten:
 
 | Ne razumem! |
 
-| /Dokumente/Bundesnormen/NOR40172731/image015.png e enkrat, prosim |
+| /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img57is.png e enkrat, prosim |
 
 | Stellungnahmen abgeben | Zustimmung bzw. Ablehnung äußern |
 
@@ -1932,7 +1932,7 @@ Sprechabsichten:
 
 | Nimam! |
 
-| No /Dokumente/Bundesnormen/NOR40172731/image013.png em. |
+| No /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img58is.png em. |
 
 | Um Erlaubnis bitten und darauf reagieren |
 
@@ -1970,7 +1970,7 @@ Sprechabsichten:
 
 | Vzemi zvezek (knjigo)! |
 
-| Poka /Dokumente/Bundesnormen/NOR40172731/image011.png i (poka /Dokumente/Bundesnormen/NOR40172731/image011.png ite) |
+| Poka /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img59is.png i (poka /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img60is.png ite) |
 
 | Pozdravi (pozdravite)! |
 
@@ -1984,7 +1984,7 @@ Sprechabsichten:
 
 | Pridi k tabli! Pomagaj! Pazi! |
 
-| Polu /Dokumente/Bundesnormen/NOR40172731/image012.png aj! Po /Dokumente/Bundesnormen/NOR40172731/image013.png asi, prosim! |
+| Polu /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img61is.png aj! Po /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img62is.png asi, prosim! |
 
 | Povej! |
 
@@ -1996,13 +1996,13 @@ Sprechabsichten:
 
 | Odpri duri (vrata)! Zapri duri (vrata)! Zapri okno! Odpri okno! |
 
-| Ugasni lu /Dokumente/Bundesnormen/NOR40172731/image013.png ! Prizgi lu /Dokumente/Bundesnormen/NOR40172731/image013.png ! |
+| Ugasni lu /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img63is.png ! Prizgi lu /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img64is.png ! |
 
 | Razdeli zvezke! Poberi liste! |
 
-| Daj odpadke v ko /Dokumente/Bundesnormen/NOR40172731/image012.png ! Daj stol na mizo! Umij si roke! Zbri /Dokumente/Bundesnormen/NOR40172731/image012.png i tablo! |
+| Daj odpadke v ko /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img65is.png ! Daj stol na mizo! Umij si roke! Zbri /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img66is.png i tablo! |
 
-| Fragen verstehen | Kdo manjka? Kdo nima doma /Dokumente/Bundesnormen/NOR40172731/image013.png e naloge? Kdo zna? Kdo ne ve? Ste razumeli?/Kdo /Dokumente/Bundesnormen/NOR40172731/image012.png e ni gotov? Kdo si upa? Kdo ho /Dokumente/Bundesnormen/NOR40172731/image013.png e ...? Ali si popravil (popravila)? |
+| Fragen verstehen | Kdo manjka? Kdo nima doma /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img67is.png e naloge? Kdo zna? Kdo ne ve? Ste razumeli?/Kdo /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img68is.png e ni gotov? Kdo si upa? Kdo ho /Dokumente/Bundesnormen/NOR40226193/hauptdokument.img69is.png e ...? Ali si popravil (popravila)? |
 
 Wortschatz:
 
@@ -2196,7 +2196,7 @@ eng: breit (immer lang)
 
 zB brát: bràt; péti: p
 
-/Dokumente/Bundesnormen/NOR40172731/image016.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img70is.png
 
 ti
 
@@ -2206,11 +2206,11 @@ stimmlos: stimmhaft
 
 zB polje: bolje; tam: dam; kos: gos; kosa: koza;
 
-/Dokumente/Bundesnormen/NOR40172731/image017.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img71is.png
 
 apa:
 
-/Dokumente/Bundesnormen/NOR40172731/image018.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img72is.png
 
 aba
 
@@ -2218,19 +2218,19 @@ Besondere Beachtung ist folgenden Lauten zu schenken:
 
 z: stimmhaftes /s/, wie im Deutschen „Sonne”, „Rose”, oder engl. „zero”
 
-/Dokumente/Bundesnormen/NOR40172731/image018.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img73is.png
 
 : stimmhaftes /sch/, wie in „Genie”
 
 s: stimmloses /s/, wie in „Gast”
 
-/Dokumente/Bundesnormen/NOR40172731/image017.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img74is.png
 
 : stimmloses /sch/, wie in „Schüssel”
 
 c: wie /z/, vgl. „zehn”
 
-/Dokumente/Bundesnormen/NOR40172731/image010.png
+/Dokumente/Bundesnormen/NOR40226193/hauptdokument.img75is.png
 
 : wie in „tschechisch”
 

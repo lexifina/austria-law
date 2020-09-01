@@ -1,10 +1,8 @@
 ### Anlage 4
 
-## LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER
+## LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SKISPORTLICHEN AUSBILDUNG
 
-## SKISPORTLICHEN AUSBILDUNG
-
-## (NEUE SKIMITTELSCHULE)
+## (SKIMITTELSCHULE)
 
 ## ERSTER TEIL
 
@@ -32,7 +30,9 @@ Siehe Anlage 1.
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -78,7 +78,7 @@ _________________________
 
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
 
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 
@@ -92,7 +92,9 @@ _________________________
 
 Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -100,7 +102,7 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 1 | 2 | 2 | 5 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 1 | 2 | 2 | 5 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 1 | 6 |
 
@@ -108,23 +110,23 @@ Pflichtgegenstände und verbindliche Übungen:
 
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Physik | - | 1 | 2 | 2 | 5 |
+| Physik | – | 1 | 2 | 2 | 5 |
 
-| Musikerziehung | 1 | - | 1 | 1 | 3 |
+| Musikerziehung | 1 | – | 1 | 1 | 3 |
 
-| Bildnerische Erziehung | - | 1 | - | 1 | 2 |
+| Bildnerische Erziehung | – | 1 | – | 1 | 2 |
 
 | Technisches und textiles Werken | 1 | 1 | 1 | 1 | 4 |
 
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 12 | 12 | 11 | 12 | 47 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*11) |
 
 | Gesamtwochenstundenzahl | 32 | 34 | 34-35 | 36-37 | 137 |
 
@@ -134,7 +136,7 @@ Förderunterricht: Siehe den Abschnitt Förderunterricht im zweiten Teil der Anl
 
 ___________________________
 
-- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
+- *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
 
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 
@@ -148,7 +150,7 @@ _______________________________________________________________
 
 Bemerkungen zu den Stundentafeln: Wie in Anlage 1, mit dem Zusatz:
 
-- 5) Die Schülerinnen und Schüler von Neuen Skimittelschulen können in die Regelklassen der Neuen Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
+- 5) Die Schülerinnen und Schüler von Skimittelschulen können in die Regelklassen der Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
 
 - 3. Stundentafel der Deutschförderklassen
 
@@ -166,15 +168,15 @@ Pflichtgegenstände und verbindliche Übungen:
 
 Freigegenstände und unverbindliche Übungen:
 
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f)
 
 ____________________
 
-*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Skimittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Skimittelschule.
 
 ## FÜNFTER TEIL
 
@@ -272,7 +274,7 @@ Zu den wesentlichen Anliegen des Unterrichtsgegenstands Bewegung und Sport zähl
 
 Didaktische Grundsätze:
 
-Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Beachtung der Interessen- und Leistungsentwicklung in Abstimmung auf die skisportlichen Zielsetzungen zu erfüllen. Über die skisportliche Spezialisierung hinaus muss jedenfalls auch die allgemeinsportliche Ausbildung in möglichst großer Vielfalt gegeben sein. In Schulen, in welchen die Schülerinnen und -schüler der Neuen Skimittelschule im normalen Klassenverband der Neuen Mittelschule integriert sind, soll zumindest eine Wochenstunde Bewegung und Sport zur Hebung der Gemeinschaft im Klassenverband absolviert werden. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschießen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
+Die Bildungs- und Lehraufgabe ist in jeder der vier Schulstufen unter Beachtung der Interessen- und Leistungsentwicklung in Abstimmung auf die skisportlichen Zielsetzungen zu erfüllen. Über die skisportliche Spezialisierung hinaus muss jedenfalls auch die allgemeinsportliche Ausbildung in möglichst großer Vielfalt gegeben sein. In Schulen, in welchen die Schülerinnen und -schüler der Skimittelschule im normalen Klassenverband der Mittelschule integriert sind, soll zumindest eine Wochenstunde Bewegung und Sport zur Hebung der Gemeinschaft im Klassenverband absolviert werden. Werden im Erweiterungsbereich Inhalte vorgesehen, die nicht an den Kernbereich anschießen, so sind entsprechend der Vorerfahrung der Schülerinnen und Schüler ausreichende Grundlagen zu schaffen.
 
 Bei der Wahl der Lehrwege (Gestaltung von Üben und Trainieren) ist das motorische Entwicklungs- bzw. Leistungsniveau durch wiederholtes Einholen von Informationen und Erhebungen über den Leistungsstand zu berücksichtigen. Leistungskontrollen können einen Lern- und Übungsanreiz für die Schülerinnen und Schüler darstellen und auch als Rückmeldungen für die Unterrichtsplanung und -durchführung herangezogen werden. Es ist sinnvoll, im Training die Schülergruppen gemäß der Leistungsfähigkeit zusammenzusetzen (auch klassen- und schulstufenübergreifend). Trainingsprogramme sind so zu erstellen, dass die Trainingsabsicht für die Schülerinnen und Schüler verständlich wird und die Programme auch möglichst selbstständig absolviert werden können.
 
@@ -284,7 +286,7 @@ Die Zusammenarbeit mit Vereinen und Verbänden des Breiten- und Spitzensportes i
 
 Auf eine sinnvolle Verteilung (zB Vielfalt, Ergänzung, Kontrast) der Lehrinhalte über die vier Schulstufen hinweg ist zu achten. Die enge Verbindung mit dem Rennsport und die Ausrichtung der Ausbildung auf die rennsportlichen Erfordernisse machen eine Einteilung des Schuljahres in drei Perioden (Vorbereitungsperiode, Wettkampfperiode und Übergangsperiode) erforderlich.
 
-Eine Teilnahme an Wettkämpfen, bei welchen die Schülerinnen und Schüler als Vereinsangehörige starten, aber von Lehrerinnen und Lehrern (Trainerinnen und Trainern) der Neuen Skimittelschule betreut werden, ist in einer verantwortbaren Anzahl vorzusehen.
+Eine Teilnahme an Wettkämpfen, bei welchen die Schülerinnen und Schüler als Vereinsangehörige starten, aber von Lehrerinnen und Lehrern (Trainerinnen und Trainern) der Skimittelschule betreut werden, ist in einer verantwortbaren Anzahl vorzusehen.
 
 In den Bereichen „spezielle konditionelle Grundlagen“ und „spezielle gesundheitsorientierte Bewegungshandlungen“ sind die spezifischen Anliegen des Skisports zu berücksichtigen.
 
@@ -368,7 +370,7 @@ Siehe Anlage 1.
 
 Siehe Anlage 1.
 
-### E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
+## E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN
 
 ### DEUTSCH IN DER DEUTSCHFÖRDERKLASSE
 

@@ -1,6 +1,6 @@
 ### Anlage 1
 
-## LEHRPLAN DER NEUEN MITTELSCHULE
+## LEHRPLAN DER MITTELSCHULE
 
 ### ERSTER TEIL
 
@@ -32,9 +32,11 @@ In den Lehrplänen der einzelnen Unterrichtsgegenstände wird die „Bildungs- u
 
 ### 2. Gesetzlicher Auftrag
 
-Die Neue Mittelschule hat die Aufgabe, die Schülerinnen und Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für den Übertritt in mittlere oder in höhere Schulen zu befähigen und auf das Berufsleben vorzubereiten (§ 21a des Schulorganisationsgesetzes).
+Die Mittelschule hat die Aufgabe, der Schülerin oder dem Schüler je nach Interesse, Neigung, Begabung und Fähigkeit eine grundlegende Allgemeinbildung und eine vertiefte Allgemeinbildung zu vermitteln und sie oder ihn für den Übertritt in mittlere oder in höhere Schulen zu befähigen sowie auf die Polytechnische Schule oder das Berufsleben vorzubereiten.
 
-Die Neue Mittelschule hat im Sinne des § 2 des Schulorganisationsgesetzes an der Heranbildung der jungen Menschen mitzuwirken, nämlich beim Erwerb von Wissen, bei der Entwicklung von Kompetenzen und bei der Vermittlung von Werten. Dabei ist die Bereitschaft zum selbstständigen Denken und zur kritischen Reflexion besonders zu fördern. Die Schülerinnen und Schüler sind in ihrem Entwicklungsprozess zu einer sozial orientierten und positiven Lebensgestaltung zu unterstützen.
+Zur Förderung der Schülerinnen und Schüler sind in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache in der 6. bis 8. Schulstufe zwei Leistungsniveaus vorzusehen (§ 21a des Schulorganisationsgesetzes).
+
+Die Mittelschule hat im Sinne des § 2 des Schulorganisationsgesetzes an der Heranbildung der jungen Menschen mitzuwirken, nämlich beim Erwerb von Kompetenzen und bei der Vermittlung von Werten. Dabei ist die Fähigkeit und Bereitschaft zum selbstständigen Denken und zur kritischen Reflexion besonders zu fördern. Die Schülerinnen und Schüler sind in ihrem Entwicklungsprozess zu einer sozial orientierten und positiven Lebensgestaltung zu unterstützen.
 
 ### 3. Leitvorstellungen
 
@@ -252,7 +254,7 @@ Unterricht in geschlechtshomogenen Gruppen kann auf Basis eines reflektierten Ko
 
 Integration von Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf
 
-Unter Beachtung des Prinzips der inklusiven Pädagogik ist gemäß § 21a Abs. 2 des Schulorganisationsgesetzes Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in die Neue Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der einzelnen Schülerinnen und Schüler die Unterrichtsziele der Neuen Mittelschule anzustreben sind.
+Unter Beachtung des Prinzips der inklusiven Pädagogik ist gemäß § 21a Abs. 2 des Schulorganisationsgesetzes Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in die Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der einzelnen Schülerinnen und Schüler die Unterrichtsziele der Mittelschule anzustreben sind.
 
 Sofern für diese Schülergruppe ein der Behinderung entsprechender Lehrplan der Sonderschule zur Anwendung kommt, gelten die hier angeführten Allgemeinen Didaktischen Grundsätze sinngemäß in Ergänzung der didaktischen Grundsätze des Lehrplanes der Sonderschule.
 
@@ -292,23 +294,21 @@ Die methodisch-didaktische Gestaltung soll die Berücksichtigung der jeweils akt
 
 Die für alle Unterrichtsgegenstände formulierten Aussagen zur Differenzierung und Individualisierung gelten selbstverständlich auch für die differenzierten Unterrichtsgegenstände Deutsch, Mathematik und Lebende Fremdsprache. Diesen Unterrichtsgegenständen kommt im Hinblick auf den weiteren Bildungs- bzw. Ausbildungsweg besondere Bedeutung zu, als Kulturtechniken vermittelt werden, die Kommunikationsfähigkeit erweitert wird und die Übertrittsmöglichkeiten in mittlere und höhere Schulen in besonderem Maße auf die Leistungen in diesen Unterrichtsgegenständen abzielen.
 
-In den differenzierten Pflichtgegenständen Deutsch, Mathematik und lebende Fremdsprache erfolgt ab der 7. Schulstufe im Kernbereich eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung, wobei die Inhalte der vertieften Allgemeinbildung eine Auseinandersetzung mit den grundlegenden Bildungsinhalten in einer über die Grundanforderungen hinausgehenden Art auf einem höheren Komplexitätsgrad vorzusehen haben. Die Anforderungen der Vertiefung haben jenen der Unterstufe der allgemein bildenden höheren Schule zu entsprechen.
+In den differenzierten Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erfolgt ab der 6. Schulstufe im Kernbereich eine Unterscheidung nach den beiden Leistungsniveaus „Standard“ und „Standard AHS“, wobei das Leistungsniveau „Standard AHS“ dem Leistungsniveau der Unterstufe der allgemein bildenden höheren Schule entspricht. Die Auseinandersetzung mit den grundlegenden Bildungsinhalten im Leistungsniveau „Standard AHS“ ist auf einem höheren Komplexitätsgrad vorzusehen. Der Komplexitätsgrad einer Aufgabenstellung zeigt sich darin, welche Art der Denkleistungen die Aufgabenstellung von Schülerinnen und Schülern fordert und welche Wege der Auseinandersetzung mit der Aufgabenstellung Schülerinnen und Schüler beschreiten, um zu einer Lösung zu kommen. Einen Plan entwickeln, Daten und Belege verwenden, Lösungswege argumentieren sind komplexe Anforderungen und stellen somit einen höheren kognitiven Anspruch dar, als das Wiedergeben von Informationen und Fakten oder das Anwenden von einfachen Verfahren. Da komplexe Aufgabenstellungen das strategische und problemlösungsorientierte Denken fördern, sind im Unterricht auch Schülerinnen und Schüler, die dem Leistungsniveau „Standard“ zugeordnet sind, mit komplexen Aufgabenstellungen zu konfrontieren und bei deren Bearbeitung und Bewältigung zu unterstützen.
 
-Die Anforderungen sind den Schülerinnen und Schülern einsichtig zu machen, vor allem über transparente Beurteilungskriterien mit Bezug zu den jeweiligen Kompetenzen. Ihre Einschätzung des eigenen Leistungsstandes ist zu fördern und es sind ihnen Wege zur Verbesserung ihrer Leistungsfähigkeit zu eröffnen.
+Ein differenziertes Angebot an grundlegenden und vertiefenden Aufgaben ist grundsätzlich vorzusehen und dient einerseits dem Zugang und der Herausforderung für alle sowie andererseits der Sicherstellung der Durchlässigkeit im Schulwesen. Pädagogische Bemühungen sollen möglichst viele Schülerinnen und Schüler zum Bildungsziel des Leistungsniveaus „Standard AHS“ führen.
 
-In der 7. und 8. Schulstufe ist die Zuordnung der Leistungen in grundlegende und vertiefte Allgemeinbildung im Rahmen der Benotung auszuweisen.
+Die Anforderungen der beiden Leistungsniveaus sind den Schülerinnen und Schülern einsichtig zu machen, vor allem über transparente Beurteilungskriterien mit Bezug zu den zu erwerbenden Kompetenzen. Die Reflexion und Einschätzung des eigenen Leistungsstandes sind zu fördern und es sind den Schülerinnen und Schülern Wege zur Verbesserung ihrer Leistungsfähigkeit zu eröffnen.
 
-Schülergruppen können zur Förderung, wie in § 31a Abs. 2 Schulunterrichtsgesetz vorgesehen, temporär gebildet werden. Dies entspricht den Grundsätzen der Individualisierung und inneren Differenzierung. Dies gilt sinngemäß auch in Bezug auf alle Formen der Schwerpunktbildung. Auf Leistungsänderungen ist unmittelbar zu reagieren, und zwar im Falle eines Leistungsabfalls durch fördernde Angebote, im Fall einer Leistungssteigerung durch geeignete zusätzliche und komplexere Lernangebote.
+Ab der 6. Schulstufe ist die Zuordnung der Leistungen der Schülerin oder des Schülers zu den beiden Leistungsniveaus „Standard“ und „Standard AHS“ im Rahmen der Benotung auszuweisen. Die Zuordnung zu den Leistungsniveaus in den einzelnen Pflichtgegenständen erfolgt gemäß den Bestimmungen des § 31b SchUG.
 
-Ein differenziertes Angebot an grundlegenden und vertiefenden Aufgaben ist grundsätzlich vorzusehen und dient einerseits dem Zugang und der Herausforderung für alle sowie andererseits der Sicherstellung der Durchlässigkeit im Schulwesen. Pädagogische Bemühungen sollen möglichst viele Schülerinnen und Schüler zum Bildungsziel der vertieften Allgemeinbildung führen.
+Die Lehrerinnen und Lehrer haben ihre Einschätzung in Bezug auf den Leistungsstand der Schülerinnen und Schüler regelmäßig durch genaue Beobachtung zu aktualisieren, die Differenzierungsmaßnahmen darauf abzustimmen und bei Bedarf eine Neuzuordnung zu einem Leistungsniveau vorzunehmen. Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden. Über den aktuellen Stand ihrer Leistungen sind die Schülerinnen und Schüler und deren Erziehungsberechtigte regelmäßig zu informieren (§ 19 Abs. 1a SchUG).
 
-Die organisatorische Umsetzung hat sich nach Maßgabe der ausführungsgesetzlichen Bestimmungen ausschließlich an diesen pädagogischen Zielstellungen zu orientieren. Grundlage ist dabei der von den Prinzipien der Individualisierung/Personalisierung getragene Unterricht im Klassenverband. Das Lernen der Schülerinnen und Schüler rückt (gegenüber dem Lehren) in den Mittelpunkt des Unterrichts. Dieses didaktische Grundschema wird entscheidend unterstützt, wenn Lehrerinnen und Lehrer im Team unterrichten (Teamteaching). Beim Einsatz von mehreren Lehrerinnen bzw. Lehrern ist auch eine temporäre räumliche Trennung in Schülergruppen oder die temporäre Bildung von Förder- oder Leistungskursen möglich, wenn dies aus Gründen der Förderung nötig erscheint. Diese Gruppen und Kurse sind dem jeweiligen Bedarf der Schülerinnen und Schüler entsprechend ihrem Leistungsstand und ihrer Leistungsentwicklung laufend anzupassen.
-
-Die Lehrerinnen und Lehrer haben ihre Einschätzung in Bezug auf den Leistungsstand der Schülerinnen und Schüler regelmäßig durch genaue Beobachtung zu aktualisieren und die Differenzierungsmaßnahmen darauf abzustimmen. Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden. Über den aktuellen Stand ihrer Leistungen sind die Schülerinnen und Schüler und deren Erziehungsberechtigte regelmäßig zu informieren (unter anderem durch Kinder-Eltern-Lehrer-Gespräche).
+Die organisatorische Umsetzung hat sich nach Maßgabe der ausführungsgesetzlichen Bestimmungen ausschließlich an diesen pädagogischen Zielstellungen zu orientieren. Grundlage ist dabei der von den Prinzipien der Individualisierung/Personalisierung getragene Unterricht im Klassenverband. Das Lernen der Schülerinnen und Schüler rückt (gegenüber dem Lehren) in den Mittelpunkt des Unterrichts. Dieses didaktische Grundschema wird entscheidend unterstützt, wenn Lehrerinnen und Lehrer im Team unterrichten bzw. zusammenarbeiten.
 
 ### 6. Förderunterricht
 
-Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 4 des Schulunterrichtsgesetzes („Frühwarnsystem“) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
+Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes („Frühwarnsystem“) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
 
 In die zeitgemäße Förderdidaktik fließen die neuesten Erkenntnisse der Lern- und Motivationsforschung ein. Insbesondere geht es darum, eine individuell passende und andere als die im Unterricht verwendete Herangehensweise zu eröffnen, wenn alle Bemühungen im Rahmen von Differenzierung und Individualisierung/Personalisierung nicht ausreichend waren.
 
@@ -318,13 +318,13 @@ Förderung baut auf den Stärken und Ressourcen und nicht auf Schwächen oder De
 
 Analog zur Arbeit im differenzierten, individualisierten Regelunterricht im heterogenen Gruppen- oder Klassenverband wird die Arbeit im Förderunterricht ständig beobachtet und reflektiert, um die Fördermaßnahmen gegebenenfalls flexibel weiter zu entwickeln oder neu zu konzipieren.
 
-In Deutsch, Mathematik und Lebende Fremdsprache ist jedenfalls ein Förderunterricht für jene Schülerinnen und Schüler vorzusehen, die eines zusätzlichen Lernangebots bedürfen, um mit dem gesteigerten Grad an Komplexität in Aufgabenstellungen im Bereich der vertieften Allgemeinbildung entsprechend umzugehen. Ein Förderunterricht kann im Rahmen der der Schule zur Verfügung stehenden Lehrerwochenstunden in allen Pflichtgegenständen angeboten werden.
+In Deutsch, Mathematik und Lebende Fremdsprache ist jedenfalls ein Förderunterricht für jene Schülerinnen und Schüler vorzusehen, die eines zusätzlichen Lernangebots bedürfen, um mit dem gesteigerten Grad an Komplexität in Aufgabenstellungen des Leistungsniveaus „Standard AHS“ entsprechend umzugehen. Schülerinnen und Schüler, die nach dem Leistungsniveau „Standard AHS“ unterrichtet werden, dürfen erst nach nachweislicher Ausschöpfung aller möglichen Fördermaßnahmen dem Leistungsniveau „Standard“ zugeordnet werden (§ 31b Abs. 5 SchUG). Analog sind für Schülerinnen und Schüler, die nach dem Leistungsniveau „Standard“ unterrichtet werden, jedenfalls geeignete Fördermaßnahmen zu ergreifen, wenn sich abzeichnet, dass sie durch eine zusätzliche Förderung die Anforderungen des Leistungsniveaus „Standard AHS“ erfüllen können. Dies entspricht der Aufgabe der Mittelschule, Schülerinnen und Schüler nach Möglichkeit zum Bildungsziel des Leistungsniveaus „Standard AHS“ zu führen (§ 21b Abs. 2 SchOG). Ein Förderunterricht kann im Rahmen der der Schule zur Verfügung stehenden Lehrerwochenstunden in allen Pflichtgegenständen angeboten werden.
 
 Der Förderunterricht kann als Klassen-, Mehrklassen- oder Mehranstaltenkurs geführt werden und ist einem bestimmten Pflichtgegenstand zuzuordnen. Er kann in allen Pflichtgegenständen in Kursform, geblockt oder in den Unterricht des jeweiligen Pflichtgegenstandes integriert durchgeführt werden.
 
-Für Förderunterricht dürfen in jeder Klasse pro Schuljahr insgesamt 72 Unterrichtsstunden und für jede/n Schüler/in 48 Unterrichtsstunden vorgesehen werden.
+Für Förderunterricht dürfen in jeder Klasse pro Schuljahr insgesamt 72 Unterrichtsstunden und für jede Schülerin und jeden Schüler 48 Unterrichtsstunden vorgesehen werden.
 
-Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch wird auf Z 3 und 4 der Bemerkungen zu den Stundentafeln verwiesen.
+Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch wird auf Z 3 der Bemerkungen zu den Stundentafeln verwiesen.
 
 ### 7. Sicherung des Unterrichtsertrages und Rückmeldungen; neue Prüfungskultur und Leistungsbeurteilung
 
@@ -354,27 +354,27 @@ Für die Qualität des Unterrichts ist wesentlich, dass standortspezifische Fakt
 
 Planungsvorgänge beziehen sich insbesondere auf:
 
-  - – Konkretisierung der Kernbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
+- – Konkretisierung der Kernbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
 
-  - – Gestaltung der Erweiterungsbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
+- – Gestaltung der Erweiterungsbereiche (5. bis 8. Schulstufe) durch die einzelnen Lehrerinnen und Lehrer,
 
-  - – fächerverbindende und fächerübergreifende Maßnahmen,
+- – fächerverbindende und fächerübergreifende Maßnahmen,
 
-  - – Abstimmung der Leistungsfeststellungen auf die Unterrichtsarbeit durch die Lehrerin bzw- den Lehrer als Grundlage für die Beurteilung der Schülerleistungen,
+- – Abstimmung der Leistungsfeststellungen auf die Unterrichtsarbeit durch die Lehrerin bzw- den Lehrer als Grundlage für die Beurteilung der Schülerleistungen,
 
-  - – Ergänzung des Unterrichts durch Schulveranstaltungen,
+- – Ergänzung des Unterrichts durch Schulveranstaltungen,
 
-  - – Gestaltung des Angebots an Wahlpflichtgegenständen, Freigegenständen und unverbindlichen Übungen,
+- – Gestaltung des Angebots an Wahlpflichtgegenständen, Freigegenständen und unverbindlichen Übungen,
 
-  - – schulautonome Lehrplanbestimmungen,
+- – schulautonome Lehrplanbestimmungen,
 
-  - – Festlegung des Schwerpunktbereichs.
+- – Festlegung des Schwerpunktbereichs.
 
 Nach Maßgabe der verfügbaren Ressourcen können auch mehrere Schwerpunkte angeboten werden, um so den Schülerinnen und Schülern interessensbezogene Wahlmöglichkeiten zu eröffnen. Die Schwerpunktsetzungen (siehe Teil 4, Ziffer 2, Stundentafeln a bis d) gelten für den Bildungsgang (siehe § 21b Abs. 1 Z 1 lit. a bis d Schulorganisationsgesetz). Das heißt, eine derartige Schwerpunktentscheidung umfasst in der Regel die gesamte Schule. Die Kombination mit einem oder mehreren schulautonomen Schwerpunkten ist möglich.
 
-Der Bund finanziert weiterhin sechs zusätzliche Wochenstunden je NMS-Klasse. Diese zusätzlichen sechs Lehrerwochenstunden stehen jeder NMS-Klasse zweckgewidmet für Individualisierungsmaßnahmen in den differenzierten Pflichtgegenständen (Deutsch, Mathematik und Lebende Fremdsprache) sowie bei Bedarf in den Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches im Sinne der Lehr- und Lerninhalte der Neuen Mittelschule zur Verfügung.
+Der Bund finanziert weiterhin sechs zusätzliche Wochenstunden je MS-Klasse. Diese zusätzlichen sechs Lehrpersonenwochenstunden stehen jeder MS-Klasse zweckgewidmet für Individualisierungsmaßnahmen in den differenzierten Pflichtgegenständen (Deutsch, Mathematik und Lebende Fremdsprache) sowie bei Bedarf in den Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches im Sinne der Lehr- und Lerninhalte der Mittelschule zur Verfügung.
 
-Parallel dazu sind auch jene Ressourcen an Unterrichtsleistung, die durch den Wegfall der äußeren Differenzierung (Leistungsgruppen in der Hauptschule) generiert werden, in den differenzierten Pflichtgegenständen ebenfalls dafür einzusetzen. In Ausnahmefällen kann die Schulleiterin oder der Schulleiter den Einsatz dieser Mittel in einem anderen Pflichtgegenstand der Klasse anordnen. Auf diesen Umstand wäre im Schulentwicklungsplan gem. § 18 Abs. 2 Z 2 Bundes-Schulaufsichtsgesetz Rücksicht zu nehmen.
+Parallel dazu sind auch jene Ressourcen an Unterrichtsleistung, die durch den Wegfall der äußeren Differenzierung (Leistungsgruppen in der Hauptschule) generiert werden, in den differenzierten Pflichtgegenständen ebenfalls dafür einzusetzen. In Ausnahmefällen kann die Schulleiterin oder der Schulleiter den Einsatz dieser Mittel in einem anderen Pflichtgegenstand der Klasse anordnen. Auf diesen Umstand wäre im Schulentwicklungsplan im Rahmen des Schulqualitätsmanagements Rücksicht zu nehmen.
 
 Für den Einsatz der Lehrerinnen und Lehrer bzw. für deren Unterrichtstätigkeit in den differenzierten Pflichtgegenständen sind die in § 31a Abs. 2 SchUG genannten Prinzipien maßgeblich.
 
@@ -395,8 +395,6 @@ Die Unterrichtsplanung umfasst die zeitliche Verteilung sowie die Gewichtung der
 ### 2. Kern- und Erweiterungsbereich
 
 Der Lehrplan unterscheidet in den Pflichtgegenständen und verbindlichen Übungen zwischen einem Kern- und einem Erweiterungsbereich. Für den Kernbereich sind zwei Drittel der in der subsidiären Stundentafel (siehe Z 2 im Vierten Teil – Stundentafeln) angegebenen Wochenstundenanzahlen vorzusehen. Neben dieser zeitlichen Begrenzung ist der Kernbereich auch inhaltlich definiert.
-
-Bei den differenzierten Pflichtgegenständen Mathematik, Deutsch und Lebende Fremdsprache erfolgt ab der 7. Schulstufe sowohl innerhalb des Kernbereichs als auch im Erweiterungsbereich eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung. Die Bildungsinhalte der vertieften Allgemeinbildung zeichnen sich dadurch aus, dass eine Auseinandersetzung mit den grundlegenden Bildungsinhalten in einer über die Grundanforderungen hinausgehenden Art auf einem höheren Komplexitätsgrad erfolgt. Die Anforderungen der Vertiefung haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen.
 
 Das Allgemeine Bildungsziel und die Allgemeinen Didaktischen Grundsätze sowie die Bildungs- und Lehraufgaben und die didaktischen Grundsätze der einzelnen Pflichtgegenstände und verbindlichen Übungen gelten für Kern- und Erweiterungsbereich. Der Abschnitt „Lehrstoff“ legt zur Gewährleistung der Vergleichbarkeit und Durchlässigkeit den verbindlichen Kernbereich fest. Die Umsetzung der knapp und abstrakt formulierten Kernanliegen ist verbindliche Aufgabe der jeweiligen Lehrerinnen und Lehrer. Die zeitliche Gewichtung sowie die konkrete Umsetzung obliegen den jeweiligen Lehrerinnen und Lehrern.
 
@@ -626,7 +624,9 @@ An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereic
 
 ### Pflichtgegenstände und verbindliche Übungen:
 
-| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
+| Pflichtgegenstände *1) | Klassen und Wochenstunden *2) | Summe |
+
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 
 | Religion | 2 | 2 | 2 | 2 | 8 |
 
@@ -686,9 +686,9 @@ Wie in Ziffer 2.
 
 | Erste lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Zweite lebende Fremdsprache oder Latein *5) | - | - | 3 | 3 | 6 |
+| Zweite lebende Fremdsprache oder Latein *5) | – | – | 3 | 3 | 6 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 
@@ -696,9 +696,9 @@ Wie in Ziffer 2.
 
 | Biologie und Umweltkunde | 2 | 2 | 2 | 1 | 7 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Physik | - | 1 | 2 | 1 | 4 |
+| Physik | – | 1 | 2 | 1 | 4 |
 
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 
@@ -708,11 +708,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | X | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
 
@@ -728,19 +728,19 @@ Wie in Ziffer 2.
 
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 
-| Geometrisches Zeichnen | - | - | - | 2 | 2 |
+| Geometrisches Zeichnen | – | – | – | 2 | 2 |
 
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 
-| Chemie | - | - | 1 | 2 | 3 |
+| Chemie | – | – | 1 | 2 | 3 |
 
-| Physik | - | 1 | 2 | 2 | 5 |
+| Physik | – | 1 | 2 | 2 | 5 |
 
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 
@@ -750,11 +750,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
 
@@ -770,7 +770,7 @@ Wie in Ziffer 2.
 
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 3 | 8 |
 
@@ -778,9 +778,9 @@ Wie in Ziffer 2.
 
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Physik | - | 1 | 2 | 2 | 5 |
+| Physik | – | 1 | 2 | 2 | 5 |
 
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 
@@ -790,11 +790,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
 
-| Ernährung und Haushalt | - | 1 | 2 | - | 3 |
+| Ernährung und Haushalt | – | 1 | 2 | – | 3 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
 
@@ -810,7 +810,7 @@ Wie in Ziffer 2.
 
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 
@@ -818,9 +818,9 @@ Wie in Ziffer 2.
 
 | Biologie und Umweltkunde | 2 | 2 | 1 | 1 | 6 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Physik | - | 1 | 2 | 2 | 5 |
+| Physik | – | 1 | 2 | 2 | 5 |
 
 | Musikerziehung | 2 | 2 | 2 | 2 | 8 |
 
@@ -830,11 +830,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
 
@@ -850,7 +850,7 @@ Wie in Ziffer 2.
 
 | Lebende Fremdsprache | 4 | 4 | 3 | 3 | 14 |
 
-| Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
+| Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 
@@ -858,9 +858,9 @@ Wie in Ziffer 2.
 
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 
-| Chemie | - | - | - | 2 | 2 |
+| Chemie | – | – | – | 2 | 2 |
 
-| Physik | - | 1 | 2 | 2 | 5 |
+| Physik | – | 1 | 2 | 2 | 5 |
 
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 |
 
@@ -870,11 +870,11 @@ Wie in Ziffer 2.
 
 | Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
 
-| Ernährung und Haushalt | - | 1 | - | - | 1 |
+| Ernährung und Haushalt | – | 1 | – | – | 1 |
 
-| Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
 
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
+| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
 
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
 
@@ -974,13 +974,13 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 
 - *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 
-i) Bemerkungen zu den Stundentafeln:
+  - i) Bemerkungen zu den Stundentafeln:
 
 - 1) Unterrichtsgegenstände mit weniger als 2 Wochenstunden können in größeren Einheiten geblockt geführt werden.
 
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (z. B. Ernährung und Haushalt, Berufsorientierung).
 
-- 3) Für außerordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zum Erwerb der Unterrichtssprache zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden, der bei besonderen Lernproblemen bis auf achtzehn Wochenstunden erweitert werden kann. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichts nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist – allenfalls auch durch entsprechende Kürzungen in anderen Unterrichtsgegenständen – dafür Sorge zu tragen, dass die zusätzliche Belastung höchstens sechs Wochenstunden beträgt. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig.
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 10, BGBl. II Nr. 379/2020)
 
 - 4) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
 
@@ -1000,15 +1000,15 @@ Pflichtgegenstände und verbindliche Übungen
 
 Freigegenstände und unverbindliche Übungen:
 
-Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+Wie Stundentafel der Mittelschule (Ziffer 2 Abschnitt f)
 
 ___________________________
 
-*1) Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafeln der Neuen Mittelschule entsprechend dem jeweiligen Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*1) Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafeln der Mittelschule entsprechend dem jeweiligen Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
 
 *2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 
-*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel der Neuen Mittelschule.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel der Mittelschule.
 
 ## FÜNFTER TEIL
 
@@ -1016,7 +1016,7 @@ ___________________________
 
 ### (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 
-### Folgende Lehrpläne sind sinngemäß mit der Maßgabe anzuwenden, dass die jeweiligen Bestimmungen für die Hauptschulen und die Unterstufe der allgemein bildenden höheren Schule bzw. die 5. bis 8. Schulstufe zur Anwendung kommen:
+### Folgende Lehrpläne sind sinngemäß mit der Maßgabe anzuwenden, dass die jeweiligen Bestimmungen für die Mittelschulen und die Unterstufe der allgemein bildenden höheren Schule bzw. die 5. bis 8. Schulstufe zur Anwendung kommen:
 
 - 1. Katholischer Religionsunterricht
 
@@ -1060,11 +1060,11 @@ Siehe die Bekanntmachung BGBl. II Nr. 241/2008.
 
 ## SECHSTER TEIL
 
-LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
-### A. PFLICHTGEGENSTÄNDE
+## A. PFLICHTGEGENSTÄNDE
 
-### DEUTSCH
+## DEUTSCH
 
 ### Bildungs- und Lehraufgabe:
 
@@ -1234,7 +1234,7 @@ Erst nach Erarbeitung, Reflexion und Einsicht in die Funktion grammatischer Phä
 
 Bei der Einschätzung der tatsächlichen Leistungsfähigkeit der Schülerinnen und Schüler ist zu berücksichtigen, dass diese nur einen kleinen Ausschnitt ihrer tatsächlichen Erfahrungs- und Erlebniswelt in der für sie fremden Sprache wiedergeben können. Schularbeiten sind so zu erstellen, dass sie dem individuellen Sprachstand der Schülerinnen und Schüler entsprechen. Die Verwendung von zweisprachigen Wörterbüchern ist zu ermöglichen.
 
-Mangelnde Sprachkompetenz in de r Zweitsprache Deutsch legitimiert nicht, dass nur nach der grundlegenden Allgemeinbildung unterrichtet wird. Ziel ist es, zur vertieften Allgemeinbildung zu führen.
+Mangelnde Sprachkompetenz in der Zweitsprache Deutsch legitimiert nicht, dass nur nach dem Leistungsniveau „Standard“ unterrichtet wird. Ziel ist es, zum Leistungsniveau „Standard AHS“ zu führen.
 
 ### Lehrstoff:
 
@@ -1394,7 +1394,7 @@ Den Gebrauchswortschatz entsprechend dem jeweiligen Thema stetig erweitern und o
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
-### LEBENDE FREMDSPRACHE (Erste, Zweite)
+## LEBENDE FREMDSPRACHE (Erste, Zweite)
 
 ### (Englisch, Französisch, Italienisch, Russisch, Spanisch,
 
@@ -1452,11 +1452,7 @@ Fremdsprachenkenntnisse erleichtern den Zugang zur internationalisierten Präsen
 
 ### Kreativität und Gestaltung:
 
-Der Fremdsprachenunterricht soll zu kreativen Aktivitäten, wie zB
-
-zu Rollenspielen, fremdsprachlichen Theateraufführungen und
-
-kreativem Schreiben, anregen.
+Der Fremdsprachenunterricht soll zu kreativen Aktivitäten, wie Zb zu Rollenspielen, fremdsprachlichen Theateraufführungen und kreativem Schreiben, anregen.
 
 ### Gesundheit und Bewegung:
 
@@ -1602,9 +1598,7 @@ Wird verschiedenen Lernjahren das gleiche Kompetenzniveau zugeordnet, so sind di
 
 Nach dem 1. Lernjahr (1. Klasse) der ersten lebenden Fremdsprache
 
-Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes
-
-Sprechen, Schreiben: A1
+Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes Sprechen, Schreiben: A1
 
 Nach dem 2. Lernjahr (2. Klasse) der ersten lebenden Fremdsprache
 
@@ -1632,9 +1626,7 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtung der Bildungs- 
 
 Nach dem 1. Lernjahr der zweiten lebenden Fremdsprache
 
-Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes
-
-Sprechen, Schreiben: A1
+Hören, Lesen, An Gesprächen teilnehmen, Zusammenhängendes Sprechen, Schreiben: A1
 
 Nach dem 2. Lernjahr der zweiten lebenden Fremdsprache
 
@@ -1800,7 +1792,7 @@ Themen
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
-### GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG
+## GESCHICHTE UND SOZIALKUNDE/POLITISCHE BILDUNG
 
 ### Bildungs- und Lehraufgabe:
 
@@ -4718,7 +4710,7 @@ Altersgemäße fachspezifische Kenntnisse zu Art, Aufbau und Wartung von Geräte
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 
-### ERNÄHRUNG UND HAUSHALT
+## ERNÄHRUNG UND HAUSHALT
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5528,9 +5520,9 @@ Schülerinnen und Schüler
 
 - – reflektieren die Grenzen und Möglichkeiten von Simulationen.
 
-### C. FREIGEGENSTÄNDE
+## C. FREIGEGENSTÄNDE
 
-### VERTIEFUNG BZW. ERGÄNZUNG EINES PFLICHTGEGENSTANDES
+## VERTIEFUNG BZW. ERGÄNZUNG EINES PFLICHTGEGENSTANDES
 
 Siehe die Lehrpläne der einzelnen Pflichtgegenstände im Abschnitt A mit Ausnahme des Erweiterungsbereiches.
 
@@ -5614,17 +5606,17 @@ Die Inhalte entsprechen dem Pflichtgegenstand, mit Schwerpunktsetzungen gemäß 
 
 Die Schülerinnen und Schüler sollen eine kritische und verantwortungsbewusste Einstellung zum Straßenverkehr erwerben und zu bewusstem Wahrnehmen und überlegtem Handeln in Verkehrssituationen fähig sein.
 
-### FREMDSPRACHEN
+## FREMDSPRACHEN
 
 ### Englisch, Französisch, Italienisch, Russisch, Spanisch, Tschechisch, Slowenisch, Bosnisch/Kroatisch/Serbisch, Ungarisch, Kroatisch, Slowakisch, Polnisch, Türkisch:
 
 Siehe den Lehrplan des jeweiligen Pflichtgegenstandes „Lebende Fremdsprache“ im Abschnitt A mit Ausnahme des Erweiterungsbereiches.
 
-### GEOMETRISCHES ZEICHNEN
+## GEOMETRISCHES ZEICHNEN
 
 Siehe den Lehrplan des Pflichtgegenstandes „Geometrisches Zeichnen“ im Abschnitt A mit Ausnahme des Erweiterungsbereiches.
 
-### MUTTERSPRACHLICHER UNTERRICHT
+## MUTTERSPRACHLICHER UNTERRICHT
 
 ### Bildungs- und Lehraufgabe:
 
@@ -5704,7 +5696,7 @@ Die Einstellung der Schülerinnen und Schüler zu ihrer Muttersprache sowie zum 
 
 - – Sensibilisierung für das Phänomen der Sprachmischung mit dem Ziel, Interferenzen leichter zu bewältigen.
 
-### D. UNVERBINDLICHE ÜBUNGEN
+## D. UNVERBINDLICHE ÜBUNGEN
 
 ### INFORMATIK
 
@@ -6058,6 +6050,6 @@ Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befä
 
 Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
-### FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
+## FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN
 
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.

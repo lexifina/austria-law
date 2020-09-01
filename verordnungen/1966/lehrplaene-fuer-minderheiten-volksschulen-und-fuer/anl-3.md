@@ -46,7 +46,7 @@ Anlage 2 dritter Teil findet auf Volksschulen (Volksschulklassen) mit ungarische
 
 | Werkerziehung/Gyarkorlati foglalkozás | 1 |
 
-| Leibesübungen/Testnevelés | /Dokumente/Bundesnormen/NOR40041605/image001.png | 6-7 1) |
+| Leibesübungen/Testnevelés | /Dokumente/Bundesnormen/NOR40226239/hauptdokument.img1is.png | 6-7 1) |
 
 | Spiel/Játék |
 
@@ -56,7 +56,7 @@ Förderunterricht/Felzárkóztato oktatás 2)
 
 __________________________
 
-1) Soweit in der Stundentafel nur alternative Wochenstundenzahlen oder Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben sind, erfolgt die Festlegung des Stundenausmaßes durch die Schulbehörde erster Instanz und dient insbesondere bei gemeinsamer Führung der Vorschulstufe mit der 1. bzw. 1. und 2. Schulstufe der Vermeidung von organisatorischen Problemen, die sich durch ein unterschiedliches Stundenausmaß der Vorschulstufe und den darauf folgenden Schulstufen ergeben können.
+1) Soweit in der Stundentafel nur alternative Wochenstundenzahlen oder Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben sind, erfolgt die Festlegung des Stundenausmaßes durch die Bildungsdirektion und dient insbesondere bei gemeinsamer Führung der Vorschulstufe mit der 1. bzw. 1. und 2. Schulstufe der Vermeidung von organisatorischen Problemen, die sich durch ein unterschiedliches Stundenausmaß der Vorschulstufe und den darauf folgenden Schulstufen ergeben können.
 
 2) Siehe Z 3 der Bemerkungen zur Stundentafel der Vorschulstufe.
 
@@ -90,7 +90,7 @@ __________________________
 
 | Bildnerische Erziehung/Rajz | 1 | 1 | 1 | 1 |
 
-| Technisches Werken/Technika | /Dokumente/Bundesnormen/NOR40041605/image001.png | 1 | 1 | 1 | 1 |
+| Technisches Werken/Technika | /Dokumente/Bundesnormen/NOR40226239/hauptdokument.img2is.png | 1 | 1 | 1 | 1 |
 
 | Textiles Werken/Textilmunka |
 
@@ -168,7 +168,7 @@ ____________________
 
 - 2. Darüber hinaus ist für jene Kinder, deren Kenntnis in der ungarischen Sprache nicht ausreichend ist, ein Förderunterricht in Ungarisch anzubieten.
 
-- 3. Soweit in der Stundentafel nur die Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben ist, erfolgt die Festlegung des Stundenausmaßes durch schulautonome Lehrplanbestimmungen; sofern keine schulautonome Festlegung getroffen wird, erfolgt diese durch die Schulbehörde erster Instanz.
+- 3. Soweit in der Stundentafel nur die Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben ist, erfolgt die Festlegung des Stundenausmaßes durch schulautonome Lehrplanbestimmungen; sofern keine schulautonome Festlegung getroffen wird, erfolgt diese durch die Bildungsdirektion.
 
 - 4. In den Volksschulen (Volksschulklassen) mit ungarischer und deutscher Unterrichtssprache sind im Übrigen die beiden Sprachen in allen Unterrichtsgegenständen (ausgenommen in Deutsch und Ungarisch) den Vorkenntnissen der Kinder entsprechend nach Möglichkeit in annähernd gleichem Ausmaß zu verwenden.
 
@@ -800,7 +800,7 @@ Hörverstehen und Sprechfertigkeit müssen sich vorerst am Unterrichtsgeschehen 
 
 | Handlungen anbahnen bzw. veranlassen | Hilfe erbitten bzw. anbieten Segíthetek? Kérem, segíts! (nur als Phrase) Anordnungen erteilen Állj fel! Ülj le! Állj meg! Gyere ide! Menj oda! Jemanden ersuchen, etwas zu tun Mutasd meg a ... ! |
 
-| Informationen einholen und geben | Fragen/Feststellen, wem ein bestimmter Gegenstand gehört Ez a te ...? Igen. Nem. Identifizieren eines bestimmten Gegenstandes (zB anhand der Farbe, Größe) Milyen a ...? Milyen színű a ...? Bedeutung eines ungarischen/deutschen Wortes erfragen Mi a ... magyarul/németűl. Angaben über sich und andere machen (zB Alter, Wohnort) Én ... éves vagyok/... lakom. Angaben über Name, Alter usw. vom Partner oder über eine dritte Person erfragen Ki vagy te? Ki ő Mi vagy te? Mi ő? Hány éves vagy? Hány éves ...(ő)? Sagen, daß man etwas (nicht) weiß Igen, tudom. Sajnos, nem tudom. (ev. nur als Phrase) Fragen bzw. feststellen, wo sich etwas (zB Lieblingstiere, Spielsachen, Kleidungsstücke usw.) befindet Hol van a ...? itt – ott; ... -ban/-ben; a ... alatt/felett/elött/mögött/mellett Zeitangaben erfragen und machen Hány óra van? ... óra van. Auskünfte über Tätigkeiten und Fähigkeiten erfragen bzw. geben Mit csinálsz? Tudsz ... -ni? Igen, tudok. Nem, nem tudok. Fragen nach der Menge/dem Preis Hány/Mennyi ... ez? Mennyibe kerül a ...? Sagen, daß man etwas nicht versteht, um Wiederholung ersuchen Sajnos, nem értettem! Kérem, mondd mégegyszer! (nur als Phrase) |
+| Informationen einholen und geben | Fragen/Feststellen, wem ein bestimmter Gegenstand gehört Ez a te ...? Igen. Nem. Identifizieren eines bestimmten Gegenstandes (zB anhand der Farbe, Größe) Milyen a ...? Milyen színű a ...? Bedeutung eines ungarischen/deutschen Wortes erfragen Mi a ... magyarul/németűl. Angaben über sich und andere machen (zB Alter, Wohnort) Én ... éves vagyok/... lakom. Angaben über Name, Alter usw. vom Partner oder über eine dritte Person erfragen Ki vagy te? Ki ő Mi vagy te? Mi ő? Hány éves vagy? Hány éves ...(ő)? Sagen, daß man etwas (nicht) weiß Igen, tudom. Sajnos, nem tudom. (ev. nur als Phrase) Fragen bzw. feststellen, wo sich etwas (zB Lieblingstiere, Spielsachen, Kleidungsstücke usw.) befindet Hol van a ...? itt – ott; ... -ban/-ben; a ... alatt/felett/előtt/mögött/mellett Zeitangaben erfragen und machen Hány óra van? ... óra van. Auskünfte über Tätigkeiten und Fähigkeiten erfragen bzw. geben Mit csinálsz? Tudsz ... -ni? Igen, tudok. Nem, nem tudok. Fragen nach der Menge/dem Preis Hány/Mennyi ... ez? Mennyibe kerül a ...? Sagen, daß man etwas nicht versteht, um Wiederholung ersuchen Sajnos, nem értettem! Kérem, mondd mégegyszer! (nur als Phrase) |
 
 | Stellungnahmen abgeben | Zustimmung bzw. Ablehnung äußern (positive und negative Kurzantworten) Igen/Nem. Etwas verneinen Nem (olvasok, ...). Nem, nincs ... Um Erlaubnis bitten und darauf reagieren Szabad ...? |
 
