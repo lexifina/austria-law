@@ -62,9 +62,9 @@ Das Stundenausmaß für den Religionsunterricht beträgt an
 
 Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 
-Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
+Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsniveaus zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 
-Im Fachunterricht ist der Pflichtgegenstand „Foto- und Multimediatechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
+Im Fachunterricht ist der Pflichtgegenstand „Foto- und Multimediatechnik“ in zwei Leistungsniveaus zu führen.
 
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
 
@@ -142,9 +142,9 @@ Zum Zweck der koordinierten Unterrichtsarbeit und zur Vermeidung von Doppelgleis
 
 ### D. Unterrichtsprinzipien:
 
-Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen entwicklungspolitische Bildungsarbeit, die Erziehung zur Gleichstellung von Frauen und Männern, europapolitische Bildungsarbeit, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitserziehung, Lese- und Sprecherziehung, Medienbildung, Politische Bildung, Sexualerziehung, Umweltbildung, Verkehrserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
+Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht ausschließlich einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen Digitale Kompetenzen, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitsförderung, Interkulturelle Bildung, Leseerziehung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
 
-Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Stressresistenz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
+Ein weiteres Unterrichtsprinzip stellt die Förderung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Resilienz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
 
 ### IV. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN PFLICHTGEGENSTAND POLITISCHE BILDUNG
 
@@ -622,17 +622,17 @@ Die Schülerinnen und Schüler
 
 - – können Wohnformen recherchieren, die rechtlichen und finanziellen Auswirkungen vergleichen sowie die Ergebnisse präsentieren,
 
-- – können Bankdienstleistungen im nationalen sowie im internationalen Zahlungsverkehr unter Berücksichtigung der Konditionen vergleichen und unter Beachtung der Datensicherheit nutzen,
+- – kennen Möglichkeiten von E-Commerce und können Bankdienstleistungen im nationalen sowie im internationalen Zahlungsverkehr unter Berücksichtigung der Konditionen vergleichen und unter Beachtung der Datensicherheit nutzen,
 
 - – können Stellenausschreibungen analysieren, die eigenen Fähigkeiten reflektieren, Karrierewege planen, entsprechende Schriftstücke situationsgerecht erstellen und Bewerbungsgespräche vorbereiten,
 
 - – kennen die Auflösungsarten von Dienstverhältnissen und können deren Konsequenzen abschätzen und darlegen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Entlohnung. Arbeitnehmerveranlagung. Haushaltsplanung. Privatkonkurs. Spar- und Finanzierungsformen. Lehrlingsförderungen und -beihilfen. Wohnraumbeschaffung. Fremdwährungen. Zahlungsverkehr. Stellenbewerbung. Auflösung von Dienstverhältnissen.
+Entlohnung. Arbeitnehmerveranlagung. Haushaltsplanung. Privatkonkurs. Spar- und Finanzierungsformen. Lehrlingsförderungen und -beihilfen. Wohnraumbeschaffung. E-Commerce. Fremdwährungen. Zahlungsverkehr. Stellenbewerbung. Auflösung von Dienstverhältnissen.
 
 ### Lehrstoff der Vertiefung:
 
@@ -664,7 +664,7 @@ Die Schülerinnen und Schüler
 
 - – können einen Versicherungsbedarf abschätzen, das Kosten-Nutzenverhältnis beurteilen, ihre Versicherungsabschlüsse begründen sowie eine Schadensmeldung durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -694,7 +694,7 @@ Die Schülerinnen und Schüler
 
 - – können betriebliche Steuern und Abgaben nennen sowie Kundinnen und Kunden die Bedingungen des „tax free shopping“ erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -852,7 +852,7 @@ Die Schülerinnen und Schüler
 
 - – können Möglichkeiten der Nutzung von Informations- und Telekommunikationsdiensten unterscheiden, deren Besonderheiten aufzeigen sowie Vor- und Nachteile für die Nutzerinnen und Nutzer beschreiben.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 

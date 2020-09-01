@@ -58,25 +58,25 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 
-- – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
+- - ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 
-- – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
+- - lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
 
 Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 
-Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
+Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsniveaus zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 
-Im Fachunterricht können die Pflichtgegenstände „Bautechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
+Im Fachunterricht können die Pflichtgegenstände „Bautechnik“ und „Angewandte Mathematik“ in zwei Leistungsniveaus geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsniveaus vorzusehen sind.
 
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
 
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
 
-- – ganzjährigen und saisonmäßigen Berufsschulen mindestens 20 bis maximal 40 Unterrichtsstunden je Schulstufe bzw. mindestens zehn bis maximal 20 Unterrichtsstunden je halber Schulstufe,
+- - ganzjährigen und saisonmäßigen Berufsschulen mindestens 20 bis maximal 40 Unterrichtsstunden je Schulstufe bzw. mindestens zehn bis maximal 20 Unterrichtsstunden je halber Schulstufe,
 
-- – lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
+- - lehrgangsmäßigen Berufsschulen mindestens zwei bis maximal vier Unterrichtsstunden je Lehrgangswoche.
 
-Für den Förderunterricht gem. § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
+Für den Förderunterricht gemäß § 8 lit. g sublit. aa des Schulorganisationsgesetzes ist eine Kursdauer von maximal 18 Unterrichtsstunden je Pflichtgegenstand und Schulstufe vorzusehen.
 
 ### III. ALLGEMEINE BESTIMMUNGEN, ALLGEMEINES BILDUNGSZIEL, ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND UNTERRICHTSPRINZIPIEN
 
@@ -94,21 +94,21 @@ Bildungsauftrag: Die Berufsschule dient im Sinne des § 46 unter Berücksichtigu
 
 Das Bildungsziel der Berufsschule ist auf die Entwicklung einer umfassenden Handlungskompetenz sowohl im privaten, beruflichen als auch im gesellschaftlichen Leben ausgerichtet. Die Absolventinnen und Absolventen
 
-- – sind zum selbstständigen, eigenverantwortlichen und lösungsorientierten Handeln motiviert und befähigt,
+- - sind zum selbstständigen, eigenverantwortlichen und lösungsorientierten Handeln motiviert und befähigt,
 
-- – können unter Einsatz ihrer Fach- und Methodenkompetenz sowie ihrer sozialen und personalen Kompetenz berufliche und außerberufliche Herausforderungen bewältigen,
+- - können unter Einsatz ihrer Fach- und Methodenkompetenz sowie ihrer sozialen und personalen Kompetenz berufliche und außerberufliche Herausforderungen bewältigen,
 
-- – haben ihre Individualität und Kreativität weiterentwickelt sowie ihren Selbstwert gefestigt,
+- - haben ihre Individualität und Kreativität weiterentwickelt sowie ihren Selbstwert gefestigt,
 
-- – haben Lerntechniken und Lernstrategien weiterentwickelt und können diese für das lebenslange Lernen einsetzen,
+- - haben Lerntechniken und Lernstrategien weiterentwickelt und können diese für das lebenslange Lernen einsetzen,
 
-- – haben unternehmerisches Potenzial, Leistungsbereitschaft und Eigeninitiative entwickelt und können sich konstruktiv in ein Team einbringen,
+- - haben unternehmerisches Potenzial, Leistungsbereitschaft und Eigeninitiative entwickelt und können sich konstruktiv in ein Team einbringen,
 
-- – können sich mit sozialen, wirtschaftlichen und gesellschaftlichen Benachteiligungen kritisch auseinandersetzen sowie geschlechtersensibel agieren,
+- - können sich mit sozialen, wirtschaftlichen und gesellschaftlichen Benachteiligungen kritisch auseinandersetzen sowie geschlechtersensibel agieren,
 
-- – kennen die Bedeutung eines wertschätzenden Umgangs mit ihrer Umwelt, sind sich ihrer sozialen Verantwortung bewusst und verfügen über entsprechende Handlungskompetenz,
+- - kennen die Bedeutung eines wertschätzenden Umgangs mit ihrer Umwelt, sind sich ihrer sozialen Verantwortung bewusst und verfügen über entsprechende Handlungskompetenz,
 
-- – sind fähig, berufsbezogene und gesundheitliche Belastungen zu erkennen und möglichen Fehlentwicklungen entgegenzuwirken.
+- - sind fähig, berufsbezogene und gesundheitliche Belastungen zu erkennen und möglichen Fehlentwicklungen entgegenzuwirken.
 
 ### C. Allgemeine didaktische Grundsätze:
 
@@ -116,9 +116,9 @@ Gemäß §§ 17 und 51 des Schulunterrichtsgesetzes haben Lehrerinnen und Lehrer
 
 Die Sicherung des Bildungsauftrages (§ 46 des Schulorganisationsgesetzes) und die Erfüllung des Lehrplanes erfordern die Kooperation der Lehrerinnen und Lehrer. Diese Kooperation umfasst insbesondere
 
-- – die Anordnung, Gliederung und Gewichtung der Lehrplaninhalte unter Einbindung der mitverantwortlichen Lehrerinnen und Lehrer sowie unter Berücksichtigung schulorganisatorischer und zeitlicher Rahmenbedingungen,
+- - die Anordnung, Gliederung und Gewichtung der Lehrplaninhalte unter Einbindung der mitverantwortlichen Lehrerinnen und Lehrer sowie unter Berücksichtigung schulorganisatorischer und zeitlicher Rahmenbedingungen,
 
-- – den Einsatz jener Lehr- und Lernformen sowie Unterrichtsmittel, welche die bestmögliche Entwicklung und Förderung der individuellen Begabungen ermöglichen.
+- - den Einsatz jener Lehr- und Lernformen sowie Unterrichtsmittel, welche die bestmögliche Entwicklung und Förderung der individuellen Begabungen ermöglichen.
 
 Die Unterrichtsplanung (Vorbereitung) erfordert von den Lehrerinnen und Lehrern die Konkretisierung des allgemeinen Bildungszieles sowie der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände durch die Festlegung der Unterrichtsziele sowie der Methoden und Medien für den Unterricht.
 
@@ -144,9 +144,9 @@ Zum Zweck der koordinierten Unterrichtsarbeit und zur Vermeidung von Doppelgleis
 
 ### D. Unterrichtsprinzipien:
 
-Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen entwicklungspolitische Bildungsarbeit, die Erziehung zur Gleichstellung von Frauen und Männern, europapolitische Bildungsarbeit, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitserziehung, Lese- und Sprecherziehung, Medienbildung, Politische Bildung, Sexualerziehung, Umweltbildung, Verkehrserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
+Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht ausschließlich einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen Digitale Kompetenzen, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitsförderung, Interkulturelle Bildung, Leseerziehung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
 
-Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Stressresistenz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
+Ein weiteres fächerübergreifendes Prinzip stellt die Förderung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Resilienz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
 
 ### IV. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN PFLICHTGEGENSTAND POLITISCHE BILDUNG
 
@@ -210,6 +210,8 @@ Normen und Richtlinien sind nicht gesondert zu unterrichten, sondern in die jewe
 
 Mathematische und physikalische Grundlagen sind in Zusammenhang mit den Handlungssituationen zu vermitteln. Den Erfordernissen der Praxis entsprechend sind Tabellenwerke und Formelsammlungen im Unterricht einzusetzen.
 
+Im Rahmen des Fachunterrichts wird der Einsatz elektronischer Kommunikationsmittel und Datenmanagementsysteme ausdrücklich empfohlen. Insbesondere sind entsprechend der beruflichen Praxis zeitgemäße elektronische Hilfsmittel zur Baudokumentation einzusetzen.
+
 Im Unterricht und insbesondere bei Präsentationen durch Schülerinnen und Schüler ist auf die adäquate Verwendung von Fachbegriffen zu achten. Die Verbindung zu den Pflichtgegenständen „Deutsch und Kommunikation“ und „Berufsbezogene Fremdsprache“ ist dabei herzustellen.
 
 ### IX. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DIE UNVERBINDLICHE ÜBUNG BEWEGUNG UND SPORT
@@ -240,17 +242,17 @@ Siehe Anlage Rel-LP.
 
 Die Schülerinnen und Schüler
 
-- – können die für sie geltenden schul-, arbeits- und sozialrechtlichen Bestimmungen des dualen Ausbildungssystems recherchieren und deren Umsetzung beschreiben,
+- - können die für sie geltenden schul-, arbeits- und sozialrechtlichen Bestimmungen des dualen Ausbildungssystems recherchieren und deren Umsetzung beschreiben,
 
-- – können bei den zuständigen Interessenvertretungen sowie bei Sozialversicherungen und Behörden Informationen einholen, diese reflektieren und daraus situationsadäquate Handlungen ableiten und argumentieren,
+- - können bei den zuständigen Interessenvertretungen sowie bei Sozialversicherungen und Behörden Informationen einholen, diese reflektieren und daraus situationsadäquate Handlungen ableiten und argumentieren,
 
-- – kennen die Mitbestimmungs- und Mitgestaltungsmöglichkeiten in Interessenvertretungen und können diese zur Artikulation ihrer Standpunkte und Interessen nutzen,
+- - kennen die Mitbestimmungs- und Mitgestaltungsmöglichkeiten in Interessenvertretungen und können diese zur Artikulation ihrer Standpunkte und Interessen nutzen,
 
-- – können sich persönliche und berufliche Ziele setzen, bereits erworbene Fähigkeiten und Fertigkeiten reflektieren sowie darauf aufbauend Fort- und Weiterbildungsangebote recherchieren und darstellen.
+- - können sich persönliche und berufliche Ziele setzen, bereits erworbene Fähigkeiten und Fertigkeiten reflektieren sowie darauf aufbauend Fort- und Weiterbildungsangebote recherchieren und darstellen.
 
 ### Lehrstoff:
 
-Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
+Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlichen-Beschäftigungsgesetz 1987. Interessenvertretungen. Arbeitsrecht. Sozialrecht. Lebenslanges Lernen.
 
 ### Kompetenzbereich Leben in der Gesellschaft
 
@@ -258,15 +260,15 @@ Schulrecht und Schulgemeinschaft. Berufsausbildungsgesetz. Kinder- und Jugendlic
 
 Die Schülerinnen und Schüler können
 
-- – Rollenverhalten in Gemeinschaften erkennen, hinterfragen, auf die eigene Person beziehen und darüber diskutieren,
+- - Rollenverhalten in Gemeinschaften erkennen, hinterfragen, auf die eigene Person beziehen und darüber diskutieren,
 
-- – Diskriminierungen erkennen, Vorurteile reflektieren und persönliche Strategien zur Vermeidung von diesen entwickeln,
+- - Diskriminierungen erkennen, Vorurteile reflektieren und persönliche Strategien zur Vermeidung von diesen entwickeln,
 
-- – ihr Verhalten in Bezug auf Gesundheit, Umwelt, Verkehrssicherheit und Jugendschutz hinterfragen und Konsequenzen für sich und die Gesellschaft darstellen,
+- - ihr Verhalten in Bezug auf Gesundheit, Umwelt, Verkehrssicherheit und Jugendschutz hinterfragen und Konsequenzen für sich und die Gesellschaft darstellen,
 
-- – Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
+- - Inhalt und Wirkung von Medien kritisch analysieren, den Wahrheitsgehalt bewerten und Maßnahmen zum verantwortungsvollen Umgang mit Informationen darlegen,
 
-- – den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
+- - den Generationenvertrag erklären und die Auswirkungen auf die eigene Person sowie die Gesellschaft darlegen.
 
 ### Lehrstoff:
 
@@ -278,23 +280,23 @@ Soziale Beziehungen. Persönliche und gesellschaftliche Verantwortung. Medien un
 
 Die Schülerinnen und Schüler
 
-- – kennen zentrale Kriterien von Demokratie und können diese im Vergleich zu anderen Regierungsformen darstellen,
+- - kennen zentrale Kriterien von Demokratie und können diese im Vergleich zu anderen Regierungsformen darstellen,
 
-- – können persönliche Standpunkte und Interessen artikulieren und reflektieren sowie die Auswirkungen politischer Entscheidungen auf die Staatsbürgerinnen bzw. Staatsbürger nachvollziehen und beurteilen,
+- - können persönliche Standpunkte und Interessen artikulieren und reflektieren sowie die Auswirkungen politischer Entscheidungen auf die Staatsbürgerinnen bzw. Staatsbürger nachvollziehen und beurteilen,
 
-- – können politische Positionen bewerten, sich ein Urteil bilden, eigene Meinungen und Haltungen formulieren und begründen sowie Möglichkeiten der Teilnahme an demokratischen Entscheidungsprozessen und zum zivilgesellschaftlichen Engagement aufzeigen,
+- - können politische Positionen bewerten, sich ein Urteil bilden, eigene Meinungen und Haltungen formulieren und begründen sowie Möglichkeiten der Teilnahme an demokratischen Entscheidungsprozessen und zum zivilgesellschaftlichen Engagement aufzeigen,
 
-- – kennen die Bedeutung der Grund- und Menschenrechte, können deren Inhalte interpretieren sowie daraus Konsequenzen für das persönliche Verhalten ableiten und beschreiben,
+- - kennen die Bedeutung der Grund- und Menschenrechte, können deren Inhalte interpretieren sowie daraus Konsequenzen für das persönliche Verhalten ableiten und beschreiben,
 
-- – können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
+- - können politische Strukturen und Prozesse in Österreich und der EU darlegen sowie Möglichkeiten der aktiven Teilnahme aufzeigen,
 
-- – kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
+- - kennen die wesentlichen Prinzipien und die Grundfreiheiten der EU und können deren Auswirkungen auf den Alltag darlegen,
 
-- – können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
+- - können sich in Bürgerinnen- und Bürgerangelegenheiten an die dafür zuständigen Stellen wenden, ihre Anliegen artikulieren und Entscheidungen über die weiteren Schritte treffen und argumentieren,
 
-- – können Leistungen der öffentlichen Hand recherchieren, deren Bedeutung für das Gemeinwohl präsentieren sowie daraus die Notwendigkeit der eigenen Beiträge ableiten und begründen,
+- - können Leistungen der öffentlichen Hand recherchieren, deren Bedeutung für das Gemeinwohl präsentieren sowie daraus die Notwendigkeit der eigenen Beiträge ableiten und begründen,
 
-- – kennen die Bedeutung der internationalen Zusammenarbeit und können deren Auswirkungen sowohl für Österreich als auch für die einzelne Bürgerin bzw. den einzelnen Bürger darlegen.
+- - kennen die Bedeutung der internationalen Zusammenarbeit und können deren Auswirkungen sowohl für Österreich als auch für die einzelne Bürgerin bzw. den einzelnen Bürger darlegen.
 
 ### Lehrstoff:
 
@@ -308,9 +310,9 @@ Demokratie. Politische Meinungsbildung. Zivilgesellschaftliches Engagement. Grun
 
 Die Schülerinnen und Schüler können
 
-- – gesprochene Inhalte verstehen, Kerninformationen erkennen, strukturieren und wiedergeben,
+- - gesprochene Inhalte verstehen, Kerninformationen erkennen, strukturieren und wiedergeben,
 
-- – aktiv zuhören, verbale und nonverbale Signale deuten, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
+- - aktiv zuhören, verbale und nonverbale Signale deuten, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
 
 ### Lehrstoff:
 
@@ -322,21 +324,21 @@ Aktives Zuhören. Verbale und nonverbale Signale. Kommunikationsebenen.
 
 Die Schülerinnen und Schüler
 
-- – können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
+- - können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
 
-- – können eigene Umgangsformen reflektieren, geeignete Umgangsformen für berufliche, gesellschaftliche und kulturelle Anlässe erarbeiten sowie diese in unterschiedlichen Kommunikationssituationen einsetzen,
+- - können eigene Umgangsformen reflektieren, geeignete Umgangsformen für berufliche, gesellschaftliche und kulturelle Anlässe erarbeiten sowie diese in unterschiedlichen Kommunikationssituationen einsetzen,
 
-- – können Meinungen und Werthaltungen von Kommunikationspartnerinnen und -partnern respektieren, Gespräche und Diskussionen moderieren, sich zu berufsspezifischen und gesellschaftlichen Themen Meinungen bilden, diese äußern sowie Standpunkte sachlich und emotional argumentieren,
+- - können Meinungen und Werthaltungen von Kommunikationspartnerinnen und -partnern respektieren, Gespräche und Diskussionen moderieren, sich zu berufsspezifischen und gesellschaftlichen Themen Meinungen bilden, diese äußern sowie Standpunkte sachlich und emotional argumentieren,
 
-- – können mögliche Ursachen für Missverständnisse aufzeigen, diese in Gesprächen erkennen und vermeiden sowie durch Nachfragen klären,
+- - können mögliche Ursachen für Missverständnisse aufzeigen, diese in Gesprächen erkennen und vermeiden sowie durch Nachfragen klären,
 
-- – können Strategien für verschiedene Gesprächsformen beschreiben und umsetzen, in Konfliktsituationen sprachlich angemessen kommunizieren und fachlich argumentieren sowie kooperativ und wertschätzend agieren,
+- - können Strategien für verschiedene Gesprächsformen beschreiben und umsetzen, in Konfliktsituationen sprachlich angemessen kommunizieren und fachlich argumentieren sowie kooperativ und wertschätzend agieren,
 
-- – können berufsspezifische Inhalte unter Verwendung der Fachsprache erklären sowie Fachgespräche zielgruppen- und situationsadäquat führen,
+- - können berufsspezifische Inhalte unter Verwendung der Fachsprache erklären sowie Fachgespräche zielgruppen- und situationsadäquat führen,
 
-- – kennen unterschiedliche Präsentationstechniken und können allgemeine und berufsspezifische Inhalte strukturieren, zielgruppenspezifisch formulieren und präsentieren,
+- - kennen unterschiedliche Präsentationstechniken und können allgemeine und berufsspezifische Inhalte strukturieren, zielgruppenspezifisch formulieren und präsentieren,
 
-- – können sich in ein Team einbringen, konstruktives Feedback geben sowie mit Feedback umgehen.
+- - können sich in ein Team einbringen, konstruktives Feedback geben sowie mit Feedback umgehen.
 
 ### Lehrstoff:
 
@@ -348,13 +350,13 @@ Verbale und nonverbale Kommunikation. Gesprächsförderndes Verhalten. Gespräch
 
 Die Schülerinnen und Schüler können
 
-- – Texte flüssig lesen und verstehen, dabei unterschiedliche Lesetechniken anwenden, Textsignale nutzen, zentrale Inhalte erschließen und von irrelevanten Informationen unterscheiden, Inhalte wiedergeben sowie ein Gesamtverständnis für Texte entwickeln,
+- - Texte flüssig lesen und verstehen, dabei unterschiedliche Lesetechniken anwenden, Textsignale nutzen, zentrale Inhalte erschließen und von irrelevanten Informationen unterscheiden, Inhalte wiedergeben sowie ein Gesamtverständnis für Texte entwickeln,
 
-- – Fach- und Sachtexten Informationen zielgerichtet entnehmen und Lösungskonzepte für berufliche Problemstellungen entwickeln,
+- - Fach- und Sachtexten Informationen zielgerichtet entnehmen und Lösungskonzepte für berufliche Problemstellungen entwickeln,
 
-- – Textsorten und deren Merkmale unterscheiden, Fach- und Sachtexte sowie literarische Texte lesen und diese mit eigenen Erfahrungen und Vorwissen vernetzen,
+- - Textsorten und deren Merkmale unterscheiden, Fach- und Sachtexte sowie literarische Texte lesen und diese mit eigenen Erfahrungen und Vorwissen vernetzen,
 
-- – unbekannte Wörter aus dem Kontext erschließen und sowohl ihren allgemeinen Wortschatz als auch ihren Fachwortschatz erweitern und festigen.
+- - unbekannte Wörter aus dem Kontext erschließen und sowohl ihren allgemeinen Wortschatz als auch ihren Fachwortschatz erweitern und festigen.
 
 ### Lehrstoff:
 
@@ -366,11 +368,11 @@ Textverständnis. Allgemeiner Wortschatz und Fachwortschatz. Textsorten.
 
 Die Schülerinnen und Schüler können
 
-- – in beruflichen und außerberuflichen Situationen Informationen notieren, gliedern und zielgruppenspezifisch aufbereiten,
+- - in beruflichen und außerberuflichen Situationen Informationen notieren, gliedern und zielgruppenspezifisch aufbereiten,
 
-- – situationsadäquat, zielgruppenorientiert sowie sprachsensibel formulieren, Texte strukturieren, allgemeine und berufsbezogene Texte sowohl sachlich, formal als auch sprachlich richtig verfassen und geeignete Medien zu deren Verbreitung auswählen,
+- - situationsadäquat, zielgruppenorientiert sowie sprachsensibel formulieren, Texte strukturieren, allgemeine und berufsbezogene Texte sowohl sachlich, formal als auch sprachlich richtig verfassen und geeignete Medien zu deren Verbreitung auswählen,
 
-- – Texte inhaltlich und sprachlich überarbeiten.
+- - Texte inhaltlich und sprachlich überarbeiten.
 
 ### Lehrstoff:
 
@@ -388,11 +390,11 @@ Die Schülerinnen und Schüler, die sich auf die Berufsreifeprüfung vorbereiten
 
 Die Schülerinnen und Schüler können unter der Voraussetzung, dass langsam und deutlich gesprochen wird,
 
-- – vertraute Wörter, alltägliche Ausdrücke und ganz einfache Sätze, die sich auf sie selbst, die Familie und das Umfeld beziehen, verstehen,
+- - vertraute Wörter, alltägliche Ausdrücke und ganz einfache Sätze, die sich auf sie selbst, die Familie und das Umfeld beziehen, verstehen,
 
-- – vertraute Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verstehen,
+- - vertraute Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verstehen,
 
-- – vertraute Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und der Sicherheits- und Verkehrsvorschriften verstehen.
+- - vertraute Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und den Sicherheits- und Verkehrsvorschriften verstehen.
 
 ### Lehrstoff:
 
@@ -404,9 +406,9 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können einzelne vertraute Namen und Wörter sowie ganz einfache Sätze
 
-- – aus dem persönlichen Umfeld sinnerfassend lesen,
+- - aus dem persönlichen Umfeld sinnerfassend lesen,
 
-- – aus Fachtexten sinnerfassend lesen.
+- - aus Fachtexten sinnerfassend lesen.
 
 ### Lehrstoff:
 
@@ -418,13 +420,13 @@ Persönliches Umfeld. Berufliches Umfeld. Fachtexte.
 
 Die Schülerinnen und Schüler können
 
-- – sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
+- - sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
 
-- – sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten,
+- - sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten,
 
-- – vertraute einfache Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten,
+- - vertraute einfache Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten,
 
-- – vertraute einfache Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und der Sicherheits- und Verkehrsvorschriften verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten.
+- - vertraute einfache Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und den Sicherheits- und Verkehrsvorschriften verwenden und ganz einfache Fragen zu diesen Themenbereichen stellen und beantworten.
 
 ### Lehrstoff:
 
@@ -436,9 +438,9 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- – kurze einfache Mitteilungen, Grußkarten und kurze einfache Korrespondenz schreiben,
+- - kurze einfache Mitteilungen, Grußkarten und kurze einfache Korrespondenz schreiben,
 
-- – Basisinformationen aus dem beruflichen und persönlichen Umfeld in Formulare eintragen.
+- - Basisinformationen aus dem beruflichen und persönlichen Umfeld in Formulare eintragen.
 
 ### Lehrstoff:
 
@@ -450,13 +452,13 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
+- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
 
-- – das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen,
+- - das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen,
 
-- – einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verstehen,
+- - einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verstehen,
 
-- – einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und der Sicherheits- und Verkehrsvorschriften verstehen.
+- - einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und den Sicherheits- und Verkehrsvorschriften verstehen.
 
 ### Lehrstoff:
 
@@ -468,11 +470,11 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- – ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
+- - ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
 
-- – ganz kurzen einfachen berufsbezogenen Fach- und Sachtexten Informationen entnehmen,
+- - ganz kurzen einfachen berufsbezogenen Fach- und Sachtexten Informationen entnehmen,
 
-- – ganz kurze einfache persönliche und berufliche Korrespondenz sinnerfassend lesen.
+- - ganz kurze einfache persönliche und berufliche Korrespondenz sinnerfassend lesen.
 
 ### Lehrstoff:
 
@@ -484,15 +486,15 @@ Persönliches Umfeld. Berufliches Umfeld. Fach- und Sachtexte.
 
 Die Schülerinnen und Schüler können
 
-- – sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
+- - sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
 
-- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
+- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
 
-- – einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
+- - einzelne Sätze und häufig verwendete Ausdrücke im Zusammenhang mit dem Berufsbild, ihren beruflichen Tätigkeiten sowie mit Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
 
-- – einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und der Sicherheits- und Verkehrsvorschriften verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
+- - einzelne Sätze und häufig verwendete Fachbegriffe im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und den Sicherheits- und Verkehrsvorschriften verwenden und Informationen zu diesen Themenbereichen auf einfachem und direktem Weg austauschen,
 
-- – ein sehr kurzes Kontaktgespräch mit Kundinnen und Kunden führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
+- - ein sehr kurzes Kontaktgespräch mit Kundinnen und Kunden führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
 
 ### Lehrstoff:
 
@@ -504,11 +506,11 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können unter Zuhilfenahme von Vorlagen
 
-- – kurze einfache Notizen, Mitteilungen und Mails schreiben,
+- - kurze einfache Notizen, Mitteilungen und Mails schreiben,
 
-- – einfache berufsspezifische und persönliche Korrespondenz schreiben,
+- - einfache berufsspezifische und persönliche Korrespondenz schreiben,
 
-- – einen Lebenslauf und Bewerbungen schreiben.
+- - einen Lebenslauf und Bewerbungen schreiben.
 
 ### Lehrstoff:
 
@@ -520,13 +522,13 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können,
 
-- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
+- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
 
-- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit berufsspezifischen Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche Hauptpunkte entnehmen,
+- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit berufsspezifischen Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche Hauptpunkte entnehmen,
 
-- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und der Sicherheits- und Verkehrsvorschriften Hauptpunkte entnehmen,
+- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen im Zusammenhang mit Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie im Zusammenhang mit der Baustellenorganisation, dem Umweltschutz und den Sicherheits- und Verkehrsvorschriften Hauptpunkte entnehmen,
 
-- – wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und Themen aus dem eigenen Berufsumfeld oder persönlichen Interessengebieten zentrale Informationen entnehmen.
+- - wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und Themen aus dem eigenen Berufsumfeld oder persönlichen Interessengebieten zentrale Informationen entnehmen.
 
 ### Lehrstoff:
 
@@ -538,11 +540,11 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- – Texte, in denen sehr gebräuchliche Alltagssprache zur Anwendung kommt, sinnerfassend lesen,
+- - Texte, in denen sehr gebräuchliche Alltagssprache zur Anwendung kommt, sinnerfassend lesen,
 
-- – berufsbezogenen Fach- und Sachtexten, in denen sehr gebräuchliche Fachsprache zur Anwendung kommt, Informationen entnehmen und Handlungen daraus ableiten,
+- - berufsbezogenen Fach- und Sachtexten, in denen sehr gebräuchliche Fachsprache zur Anwendung kommt, Informationen entnehmen und Handlungen daraus ableiten,
 
-- – persönliche und berufliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
+- - persönliche und berufliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
 
 ### Lehrstoff:
 
@@ -554,15 +556,15 @@ Persönliches Umfeld. Berufliches Umfeld. Fach- und Sachtexte.
 
 Die Schülerinnen und Schüler können
 
-- – im Alltag und auf Reisen geläufige berufliche und persönliche Situationen sprachlich bewältigen,
+- - im Alltag und auf Reisen geläufige berufliche und persönliche Situationen sprachlich bewältigen,
 
-- – über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
+- - über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
 
-- – sich einfach und zusammenhängend zu berufsspezifischen Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche im normalen Sprechtempo äußern,
+- - sich einfach und zusammenhängend zu berufsspezifischen Arbeitsabläufen und -techniken sowie dem Leistungsangebot der Branche im normalen Sprechtempo äußern,
 
-- – sich einfach und zusammenhängend zu Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie zur Baustellenorganisation, zum Umweltschutz und zu Sicherheits- und Verkehrsvorschriften in normalem Sprechtempo äußern,
+- - sich einfach und zusammenhängend zu Baugeräten, berufsspezifischen Maschinen, Werkzeugen und Arbeitsbehelfen, Bau- und Bauhilfsstoffen sowie zur Baustellenorganisation, zum Umweltschutz und zu Sicherheits- und Verkehrsvorschriften in normalem Sprechtempo äußern,
 
-- – initiativ an Kundinnen- und Kundengesprächen teilnehmen.
+- - initiativ an Kundinnen- und Kundengesprächen teilnehmen.
 
 ### Lehrstoff:
 
@@ -574,13 +576,13 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 Die Schülerinnen und Schüler können
 
-- – Notizen und Konzepte für das freie Sprechen sowie für Telefongespräche schreiben,
+- - Notizen und Konzepte für das freie Sprechen sowie für Telefongespräche schreiben,
 
-- – einfache berufsspezifische und persönliche Korrespondenz schreiben,
+- - einfache berufsspezifische und persönliche Korrespondenz schreiben,
 
-- – nach Mustern einen Lebenslauf und Bewerbungen schreiben,
+- - nach Mustern einen Lebenslauf und Bewerbungen schreiben,
 
-- – Hör- und Lesetexte einfach zusammenfassen.
+- - Hör- und Lesetexte einfach zusammenfassen.
 
 ### Lehrstoff:
 
@@ -600,23 +602,23 @@ Die Schülerinnen und Schüler, die sich auf die Berufsreifeprüfung vorbereiten
 
 Die Schülerinnen und Schüler können
 
-- – ihre Lohn- bzw. Gehaltsabrechnung rechtlich und rechnerisch kontrollieren sowie bei Abweichungen geeignete Maßnahmen setzen,
+- - ihre Lohn- bzw. Gehaltsabrechnung rechtlich und rechnerisch kontrollieren sowie bei Abweichungen geeignete Maßnahmen setzen,
 
-- – die Arbeitnehmerveranlagung online durchführen,
+- - die Arbeitnehmerveranlagung online durchführen,
 
-- – Einnahmen und Ausgaben aufzeichnen, das eigene Konsumverhalten reflektieren sowie finanzielle Entscheidungen treffen und begründen,
+- - Einnahmen und Ausgaben aufzeichnen, das eigene Konsumverhalten reflektieren sowie finanzielle Entscheidungen treffen und begründen,
 
-- – im Falle von finanziellen Problemen Schritte zur Entschuldung setzen,
+- - im Falle von finanziellen Problemen Schritte zur Entschuldung setzen,
 
-- – Bankdienstleistungen im nationalen und internationalen Zahlungsverkehr unter Berücksichtigung der Konditionen und der Datensicherheit nutzen,
+- - Bankdienstleistungen im nationalen und internationalen Zahlungsverkehr unter Berücksichtigung der Konditionen und der Datensicherheit nutzen,
 
-- – Wohnformen recherchieren, die rechtlichen und finanziellen Auswirkungen vergleichen sowie die Ergebnisse präsentieren,
+- - Wohnformen recherchieren, die rechtlichen und finanziellen Auswirkungen vergleichen sowie die Ergebnisse präsentieren,
 
-- – unterschiedliche Unterstützungsangebote für Lehrlinge recherchieren und beantragen,
+- - unterschiedliche Unterstützungsangebote für Lehrlinge recherchieren und beantragen,
 
-- – Spar- und Finanzierungsformen recherchieren, vergleichen und unter Berücksichtigung ihrer Möglichkeiten auswählen und begründen.
+- - Spar- und Finanzierungsformen recherchieren, vergleichen und unter Berücksichtigung ihrer Möglichkeiten auswählen und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -632,17 +634,17 @@ Wohnraumbeschaffung. Spar- und Finanzierungsformen.
 
 Die Schülerinnen und Schüler können
 
-- – eine Struktur für eine Dokumentensammlung erstellen sowie bei Beschaffung und Verlust die notwendige Kommunikation unter Nutzung des EGovernments durchführen,
+- - eine Struktur für eine Dokumentensammlung erstellen sowie bei Beschaffung und Verlust die notwendige Kommunikation unter Nutzung des EGovernments durchführen,
 
-- – Preise, Tarife und Konditionen für Anschaffungen vergleichen und das Preis-Leistungsverhältnis beurteilen,
+- - Preise, Tarife und Konditionen für Anschaffungen vergleichen und das Preis-Leistungsverhältnis beurteilen,
 
-- – Verträge unter Berücksichtigung der rechtlichen Grundlagen abschließen, die daraus resultierenden Konsequenzen abschätzen sowie die notwendige mündliche und schriftliche Kommunikation abwickeln,
+- - Verträge unter Berücksichtigung der rechtlichen Grundlagen abschließen, die daraus resultierenden Konsequenzen abschätzen sowie die notwendige mündliche und schriftliche Kommunikation abwickeln,
 
-- – bei vertraglichen Unregelmäßigkeiten angemessen agieren, Konsumentenschutzeinrichtungen nutzen und ihre Handlungsweise argumentieren,
+- - bei vertraglichen Unregelmäßigkeiten angemessen agieren, Konsumentenschutzeinrichtungen nutzen und ihre Handlungsweise argumentieren,
 
-- – ihren Versicherungsbedarf abschätzen, das Kosten-Nutzenverhältnis beurteilen, ihre Versicherungsabschlüsse begründen sowie eine Schadensmeldung durchführen.
+- - ihren Versicherungsbedarf abschätzen, das Kosten-Nutzenverhältnis beurteilen, ihre Versicherungsabschlüsse begründen sowie eine Schadensmeldung durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -658,19 +660,19 @@ Angebotsvergleiche. Preis-, Tarif- und Konditionsvergleiche. Verträge.
 
 Die Schülerinnen und Schüler können
 
-- – die erforderlichen Schritte für eine Unternehmensgründung aufzeigen und die Umsetzung im Rahmen eines Projektes präsentieren,
+- - die erforderlichen Schritte für eine Unternehmensgründung aufzeigen und die Umsetzung im Rahmen eines Projektes präsentieren,
 
-- – anhand konkreter Belege betriebliche Abläufe erkennen, beurteilen und für die weitere buchhalterische Bearbeitung vorbereiten,
+- - anhand konkreter Belege betriebliche Abläufe erkennen, beurteilen und für die weitere buchhalterische Bearbeitung vorbereiten,
 
-- – einen branchenspezifischen Jahresabschluss lesen und daraus Schlüsse ziehen,
+- - einen branchenspezifischen Jahresabschluss lesen und daraus Schlüsse ziehen,
 
-- – betriebliche Kostenfaktoren für die Preisbildung darlegen und Möglichkeiten zur Verbesserung der Produktivität aufzeigen,
+- - betriebliche Kostenfaktoren für die Preisbildung darlegen und Möglichkeiten zur Verbesserung der Produktivität aufzeigen,
 
-- – eine branchenspezifische Preiskalkulation erstellen und argumentieren,
+- - eine branchenspezifische Preiskalkulation erstellen und argumentieren,
 
-- – Maßnahmen der Personalentwicklung recherchieren und beschreiben.
+- - Maßnahmen der Personalentwicklung recherchieren und beschreiben.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -686,11 +688,11 @@ Businessplan. Kosten. Preiskalkulation. Personalentwicklung.
 
 Die Schülerinnen und Schüler können
 
-- – volkswirtschaftliche Auswirkungen ihres Konsumverhaltens analysieren und darstellen,
+- - volkswirtschaftliche Auswirkungen ihres Konsumverhaltens analysieren und darstellen,
 
-- – anhand von Medienberichten grundlegende Mechanismen der Volkswirtschaft und Wirtschaftspolitik erklären,
+- - anhand von Medienberichten grundlegende Mechanismen der Volkswirtschaft und Wirtschaftspolitik erklären,
 
-- – Möglichkeiten, die der europäische Wirtschaftsraum und der europäische Arbeitsmarkt bieten, recherchieren und aufzeigen.
+- - Möglichkeiten, die der europäische Wirtschaftsraum und der europäische Arbeitsmarkt bieten, recherchieren und aufzeigen.
 
 ### Lehrstoff:
 
@@ -716,29 +718,37 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 Die Schülerinnen und Schüler
 
-- – können die Rolle von unterschiedlichen Bauberufen darlegen sowie die Tätigkeiten der eigenen Berufsgruppe einordnen und präsentieren,
+- - können die Rolle von unterschiedlichen Bauberufen darlegen sowie die Tätigkeiten der eigenen Berufsgruppe einordnen und präsentieren,
 
-- – können Bauweisen und Baustile unterscheiden sowie Bauwerke mit den einzelnen Gebäudeteilen benennen,
+- - können Bauweisen und Baustile unterscheiden sowie Bauwerke mit den einzelnen Gebäudeteilen benennen,
 
-- – können Sanierungskonzepte beschreiben und die Aufgaben des Denkmalsschutzes erläutern,
+- - können Sanierungskonzepte beschreiben,
 
-- – können den Bauablauf beschreiben sowie Bauvorschriften laut Bauordnung, Planungsabläufe und die Handhabung von einschlägigen Normen dazu erläutern,
+- - können den Bauablauf beschreiben sowie Bauvorschriften laut Bauordnung, Planungsabläufe und die Handhabung von einschlägigen Normen dazu erläutern,
 
-- – können Elemente einer Baustelleneinrichtung nennen und deren Funktionen erklären,
+- - können Inhalte bautechnischer Leistungsbeschreibungen nennen,
 
-- – können Sicherungsarbeiten und Gerüste beschreiben, für Bautätigkeiten auswählen sowie deren Einsatz erklären,
+- - können die Notwendigkeit des Qualitätsmanagements erklären, Maßnahmen argumentieren und mögliche Fehlerquellen aufzeigen,
 
-- – kennen Unfallgefahren auf Baustellen und können präventive Maßnahmen zur Vermeidung von Unfällen sowie von berufsspezifischen Erkrankungen beschreiben,
+- - können Elemente einer Baustelleneinrichtung nennen und deren Funktionen erklären,
 
-- – können Werkzeuge, Maschinen und Baugeräte benennen, Bauarbeiten zuordnen sowie die entsprechenden Sicherheitsvorschriften und Schutzmaßnahmen erklären,
+- - können Sicherungsarbeiten und Gerüste beschreiben, für Bautätigkeiten auswählen sowie deren Einsatz erklären,
 
-- – können Bau- und Bauhilfsstoffe beschreiben, für berufsspezifische Arbeiten auswählen sowie deren fachgerechte und umweltfreundliche Verarbeitung und Entsorgung erläutern.
+- - kennen sowohl Unfallgefahren auf Baustellen als auch weitere berufstypische Gefahren und können präventive Maßnahmen zur Vermeidung von Unfällen sowie von berufsspezifischen Erkrankungen beschreiben,
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+- - kennen die ergonomisch richtige Haltung bei der Ausführung berufsspezifischer Arbeiten und können diese beschreiben,
+
+- - können berufsspezifische Werkzeuge, Maschinen und Baugeräte benennen, Bauarbeiten zuordnen sowie die entsprechenden Sicherheitsvorschriften und Schutzmaßnahmen erklären,
+
+- - können Bau- und Bauhilfsstoffe beschreiben, für berufsspezifische Arbeiten auswählen sowie deren fachgerechte und umweltfreundliche Verarbeitung und Entsorgung erläutern,
+
+- - kennen berufseinschlägige Umweltstandards und sind in der Lage, Maßnahmen für den Umgang mit Problemstoffen, Baurestmassen, wiederverwertbaren Materialien und Abfällen aufzuzeigen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Bauberufe. Bauweisen. Baustile. Sanierungskonzepte. Denkmalschutz. Bauablauf. Bauvorschriften. Normen. Planung. Bauwerke. Baustelleneinrichtung. Gerüste. Werkzeuge. Maschinen. Baugeräte. Personen- und Arbeitnehmerschutz. Gesundheitsförderung. Sicherheit am Bau. Bau- und Bauhilfsstoffe.
+Bauberufe. Bauweisen. Baustile. Bauwerke. Sanierungskonzepte. Bauablauf. Bauvorschriften. Normen. Planung. Leistungsbeschreibungen. Qualitätsmanagement. Baustelleneinrichtung. Gerüste. Personen- und Arbeitnehmerschutz. Gesundheitsförderung. Sicherheit am Bau. Werkzeuge. Maschinen. Baugeräte. Bau- und Bauhilfsstoffe.
 
 ### Lehrstoff der Vertiefung:
 
@@ -750,61 +760,65 @@ Normen. Sanierungskonzepte. Bau- und Bauhilfsstoffe.
 
 Die Schülerinnen und Schüler können
 
-- – Vermessungsarbeiten sowie Erd-, Aushub- und Hinterfüllungsarbeiten beschreiben und diese baubezogen erklären,
+- - Vermessungsarbeiten sowie Erd-, Aushub- und Hinterfüllungsarbeiten beschreiben und diese baubezogen erklären,
 
-- – Sicherungsmaßnahmen für Erdarbeiten nennen, deren Einsatz erklären sowie Unterschiede aufzeigen,
+- - Sicherungsmaßnahmen für Erdarbeiten nennen, deren Einsatz erklären sowie Unterschiede aufzeigen,
 
-- – Fundierungen unterscheiden, deren Funktion erklären sowie mögliche Ausführungsweisen beschreiben und argumentieren,
+- - Fundierungen unterscheiden, deren Funktion erklären sowie mögliche Ausführungsweisen beschreiben und argumentieren,
 
-- – die Grundsätze der Betontechnologie darlegen, Betonarten nennen und beschreiben sowie deren Anwendungsbereiche aufzeigen,
+- - die Grundsätze der Betontechnologie darlegen, Betonarten nennen und beschreiben sowie deren Anwendungsbereiche aufzeigen,
 
-- – statische Beanspruchungen bei tragenden Bauteilen nennen sowie die Eigenschaften des Verbundbaustoffes Stahlbeton erklären und dessen Einsatz argumentieren,
+- - statische Beanspruchungen bei tragenden Bauteilen nennen sowie die Eigenschaften des Verbundbaustoffes Stahlbeton erklären und dessen Einsatz argumentieren,
 
-- – die Herstellung von Schalungen für Beton- und Stahlbetonbauteile beschreiben und baubezogen erklären,
+- - die Herstellung von Schalungen für Beton- und Stahlbetonbauteile beschreiben und baubezogen erklären,
 
-- – Arten und Eigenschaften von Mauerwerken sowie deren Herstellung beschreiben und baubezogen erklären sowie mögliche Einsatzgebiete aufzeigen,
+- - Arten und Eigenschaften von Wänden sowie deren Herstellung beschreiben und berufsbezogen erklären sowie mögliche Einsatzgebiete aufzeigen,
 
-- – unterschiedliche Arten, Ausführungen und Vorschriften für Fänge beschreiben und baubezogen erklären,
+- - Versetzarbeiten fachgerecht erklären,
 
-- – unterschiedliche Arten, Konstruktionsweisen und Vorschriften für Treppen beschreiben und baubezogen erklären,
+- - unterschiedliche Arten, Ausführungen und Vorschriften für Fänge beschreiben und baubezogen erklären,
 
-- – unterschiedliche Feuchtigkeitsabdichtungen in Abhängigkeit der Ausführung beschreiben und erforderliche Materialien nach den entsprechenden Richtlinien auswählen,
+- - unterschiedliche Arten, Konstruktionsweisen und Vorschriften für Treppen beschreiben und baubezogen erklären,
 
-- – Möglichkeiten der Abwasser- und Oberflächenwasserbeseitigung nennen sowie den Aufbau eines Kanalsystems unter Berücksichtigung der erforderlichen Bauteile und Materialien beschreiben,
+- - unterschiedliche Abdichtungen in Abhängigkeit der Ausführung beschreiben und erforderliche Materialien auswählen,
 
-- – Arten, Funktionen sowie Ausführungen von Dächern und Decken beschreiben sowie Dachformen, Dachkonstruktionen und Deckenkonstruktionen unterscheiden.
+- - Möglichkeiten der Abwasser- und Oberflächenwasserbeseitigung nennen sowie den Aufbau eines Kanalsystems unter Berücksichtigung der erforderlichen Bauteile und Materialien beschreiben,
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+- - Arten, Funktionen und Ausführungen von Decken beschreiben sowie Deckenkonstruktionen unterscheiden.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Vermessung. Erdarbeiten. Sicherungsmaßnahmen bei Erdarbeiten. Fundierung, Betontechnologie. Tragende Bauteile. Stahlbeton. Schalungen. Mauerwerk. Fänge. Treppen. Feuchtigkeitsabdichtung. Abwasser- und Oberflächenwasserbeseitigung. Kanal. Dächer.
+Vermessung. Erdarbeiten. Sicherungsmaßnahmen bei Erdarbeiten. Fundierung. Betontechnologie. Tragende Bauteile. Stahlbeton. Schalungen. Wände. Versetzarbeiten. Fänge. Treppen. Abdichtung. Abwasser- und Oberflächenwasserbeseitigung. Kanal. Decken.
 
 ### Lehrstoff der Vertiefung:
 
-Betontechnologie. Tragende Bauteile. Stahlbeton. Mauerwerk. Treppen.
+Betontechnologie. Tragende Bauteile. Stahlbeton. Wände. Treppen.
 
-### Kompetenzbereich Bauwerk – Ausbau und Außenanlagen
+### Kompetenzbereich Bauwerk – Ausbau, Außenanlagen und Sanierung
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- – nichttragende Wandsysteme, deren Ausführung sowie Wandeinbauten beschreiben und diesen einzusetzende Baumaterialien zuordnen,
+- - Sanierungsmaßnahmen für Bauwerke und Bauwerksteile beschreiben,
 
-- – Verputzarten und Wärmedämmverbundsysteme anhand deren Eigenschaften unterscheiden, für verschiedene Einsatzgebiete auswählen und deren Verarbeitung erklären,
+- - nichttragende Wandsysteme, deren Ausführung sowie Wandeinbauten beschreiben und diesen einzusetzende Baumaterialien zuordnen,
 
-- – Fußbodenaufbauten unterscheiden, deren Funktion und Ausführung erklären sowie die verwendeten Materialien beschreiben,
+- - Verputzarten und Wärmedämmverbundsysteme anhand deren Eigenschaften unterscheiden, für verschiedene Einsatzgebiete auswählen und deren Verarbeitung erklären,
 
-- – die Grundlagen und Funktionen des Wärme-, Brand- und Schallschutzes erklären,
+- - Fußbodenaufbauten unterscheiden, deren Funktion und Ausführung erklären sowie die verwendeten Materialien beschreiben,
 
-- – verschiedene Belagsaufbauten für Außenanlagen unterscheiden sowie die jeweilige Verarbeitungsweise beschreiben.
+- - die Grundlagen und Funktionen des Wärme-, Brand- und Schallschutzes erklären,
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+- - verschiedene Belagsaufbauten für Außenanlagen unterscheiden sowie die jeweilige Verarbeitungsweise beschreiben.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Nichttragende Wandsysteme. Verputze. Wärmedämmverbundsysteme. Fußbodenaufbauten. Bauphysik Außenanlagen.
+Sanierungsmaßnahmen. Nichttragende Wandsysteme. Verputze. Wärmedämmverbundsysteme. Fußbodenaufbauten. Bauphysik. Außenanlagen.
 
 ### Lehrstoff der Vertiefung:
 
@@ -816,13 +830,13 @@ Verputze. Bauphysik.
 
 Die Schülerinnen und Schüler können
 
-- – eine Projektidee entwickeln, die Projektziele formulieren, einen Projektplan mit Meilensteinen aufstellen sowie die zur Projektrealisierung erforderlichen Ressourcen aufzeigen,
+- - eine Projektidee entwickeln, die Projektziele formulieren, einen Projektplan mit Meilensteinen aufstellen sowie die zur Projektrealisierung erforderlichen Ressourcen aufzeigen,
 
-- – ein Projektteam unter Berücksichtigung der Sozialformen des Arbeitsprozesses zusammenstellen, Teilaufgaben für ein Projekt festlegen und diese auf die einzelnen Projektmitglieder verteilen,
+- - ein Projektteam unter Berücksichtigung der Sozialformen des Arbeitsprozesses zusammenstellen, Teilaufgaben für ein Projekt festlegen und diese auf die einzelnen Projektmitglieder verteilen,
 
-- – aufgrund eines Projektplanes eine To-do-Liste erstellen und argumentieren,
+- - aufgrund eines Projektplanes eine To-do-Liste erstellen und argumentieren,
 
-- – für ein Projekt die Querverbindungen zu allgemein bildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung berücksichtigen.
+- - für ein Projekt die Querverbindungen zu allgemein bildenden, sprachlichen, betriebswirtschaftlichen, fachtheoretischen und fachpraktischen Inhalten aufzeigen und argumentieren sowie diese in der Projektplanung berücksichtigen.
 
 ### Lehrstoff:
 
@@ -834,13 +848,17 @@ Projektkonzeption. Projektplanung.
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Materialbedarfsberechnungen durchführen.
+Die Schülerinnen und Schüler können
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+- - Flächenberechnungen durchführen sowie die Größe von Bauflächen ermitteln,
+
+- - Materialbedarfsberechnungen durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Materialbedarfsberechnungen.
+Flächenberechnungen. Materialbedarfsberechnungen.
 
 ### Lehrstoff der Vertiefung:
 
@@ -850,49 +868,59 @@ Materialbedarfsberechnungen.
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
+Die Schülerinnen und Schüler
 
-- – fallbezogen Massenermittlungen durchführen,
+- - kennen die im Bauwesen üblichen Darstellungsmaßstäbe, Maß- und SI-Einheiten und können Natur- und Zeichnungsmaße berechnen sowie Maßstabsberechnungen durchführen,
 
-- – den Materialbedarf für unterschiedliche Ausführungen von Fundierungen berechnen und vergleichen,
+- - können fallbezogen Massenermittlungen für die Abrechnung durchführen sowie den Baustoffbedarf bestimmen,
 
-- – Mischungsberechnungen durchführen und den Materialbedarf ermitteln,
+- - können fallbezogen Aufmaßermittlungen durchführen,
 
-- – Materialbedarfs- und Massenermittlungen für Bauteile aus Stahlbeton durchführen,
+- - können Steigung und Gefälle berechnen,
 
-- – Lasten und Spannungen berechnen,
+- - können Höhenaufnahmen mathematisch auswerten und die Ergebnisse interpretieren,
 
-- – Materialbedarfsberechnungen für konventionelle Schalungen, Mauerwerke, Abdichtungen sowie Deckenkonstruktionen durchführen und die Ergebnisse auf Plausibilität überprüfen,
+- - können den Materialbedarf für unterschiedliche Ausführungen von Fundierungen berechnen und vergleichen,
 
-- – Treppenberechnungen durchführen,
+- - können Mischungsberechnungen durchführen und den Materialbedarf ermitteln,
 
-- – Gefälleberechnungen für Kanäle und Abläufe durchführen.
+- - können berufsspezifische Flächen- und Baukörperberechnungen durchführen,
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+- - können Materialbedarfs- und Massenermittlungen für Bauteile aus Stahlbeton durchführen,
+
+- - können grundlegende berufsrelevante statische Berechnungen durchführen,
+
+- - können Materialbedarfsberechnungen für konventionelle Schalungen, Wände, Abdichtungen sowie Deckenkonstruktionen durchführen und die Ergebnisse auf Plausibilität überprüfen,
+
+- - können Treppenberechnungen durchführen,
+
+- - können Gefälleberechnungen für Kanäle und Abläufe durchführen.
+
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
-Massenermittlung. Materialbedarfsberechnungen. Lasten und Spannungen. Steigung und Gefälle. Treppenberechnungen.
+Maßstabsberechnungen. Massenermittlung. Aufmaßermittlung. Steigung und Gefälle. Materialbedarfsberechnungen. Mischungsberechnungen. Flächen- und Baukörperberechnungen. Grundlegende berufsrelevante statische Berechnungen. Treppenberechnungen.
 
 ### Lehrstoff der Vertiefung:
 
-Lasten und Spannungen. Steigung und Gefälle. Treppenberechnungen.
+Steigung und Gefälle. Grundlegende berufsrelevante statische Berechnungen. Treppenberechnungen.
 
-### Kompetenzbereich Bauwerk – Ausbau und Außenanlagen
+### Kompetenzbereich Bauwerk – Ausbau, Außenanlagen und Sanierung
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- – Materialbedarfsberechnungen für nichttragende Wandsysteme durchführen,
+- - Materialbedarfsberechnungen für nichttragende Wandsysteme durchführen,
 
-- – Putzflächen ermitteln und den Materialbedarf für verschiedene Verputzarten und Wärmedämmverbundsysteme berechnen,
+- - Putzflächen ermitteln und den Materialbedarf für verschiedene Verputzarten und Wärmedämmverbundsysteme berechnen,
 
-- – Materialbedarfsberechnungen für Fußbodenaufbauten sowie für Belagsaufbauten durchführen,
+- - Materialbedarfsberechnungen für Fußbodenaufbauten sowie für Belagsaufbauten durchführen,
 
-- – bauphysikalische Berechnungen durchführen und die Ergebnisse interpretieren.
+- - bauphysikalische Berechnungen durchführen und die Ergebnisse interpretieren.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -928,13 +956,15 @@ Zwei Schularbeiten (je nach Bedarf ein- oder zweistündig).
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
+Die Schülerinnen und Schüler
 
-- – die Grundlagen des Planlesens erklären, anhand eines Planes die Darstellungen und Symbole erläutern sowie Bestandszeichnungen und Aufmaßskizzen anfertigen und fachgerecht bemaßen,
+- - können die Grundlagen des Planlesens erklären, anhand eines Planes die Darstellungen und Symbole erläutern sowie Bestandszeichnungen und Aufmaßskizzen anfertigen und fachgerecht bemaßen,
 
-- – Baupläne anhand von praktischen Vorgaben fachgerecht zeichnen und beschriften,
+- - kennen Möglichkeiten des rechnergestützten Konstruierens und können technische Zeichnungen computergestützt anfertigen,
 
-- – verschiedene Materialkennzeichnungen erkennen und in einem Plan darstellen.
+- - können Baupläne anhand von praktischen Vorgaben fachgerecht zeichnen und beschriften,
+
+- - können verschiedene Materialkennzeichnungen erkennen und in einem Plan darstellen.
 
 ### Lehrstoff:
 
@@ -946,33 +976,35 @@ Handskizzen und Bestandszeichnungen. Baupläne.
 
 Die Schülerinnen und Schüler können
 
-- – Lage- und Höhenpläne lesen und ergänzen,
+- - Baupläne fachgerecht zeichnen und beschriften sowie anhand dieser Pläne Material- und Stücklisten erstellen,
 
-- – Bau- und Fundamentpläne zeichnen und beschriften sowie anhand dieser Pläne Material- und Stücklisten erstellen,
+- - Lage- und Höhenpläne lesen und ergänzen sowie Vermessungsarbeiten dokumentieren,
 
-- – Bewehrungspläne lesen und interpretieren sowie fachgerecht zeichnen,
+- - Bewehrungspläne mit Stücklisten fachgerecht erstellen, lesen und interpretieren,
 
-- – Skizzen und Pläne für Schalungen und Mauerwerke lesen, erklären, erstellen und ergänzen,
+- - Skizzen und Pläne für Schalungen und Bauteile lesen, erklären, erstellen und ergänzen,
 
-- – Skizzen und Pläne von Fängen und Treppen lesen, erklären, erstellen und ergänzen,
+- - Skizzen und Pläne von Fängen und Treppen lesen, erklären, erstellen und ergänzen,
 
-- – Abdichtungsdetails skizzieren sowie Pläne von diesen lesen,
+- - Abdichtungsdetails skizzieren sowie Pläne von diesen lesen,
 
-- – Skizzen und Pläne von Systemen zur Abwasser- und Oberflächenwasserbeseitigung lesen, erklären, erstellen und ergänzen.
+- - Skizzen und Pläne von Systemen zur Abwasser- und Oberflächenwasserbeseitigung lesen, erklären, erstellen und ergänzen,
+
+- - technische Zeichnungen computergestützt anfertigen.
 
 ### Lehrstoff:
 
 Baupläne. Skizzen. Material- und Stücklisten.
 
-### Kompetenzbereich Bauwerk – Ausbau und Außenanlagen
+### Kompetenzbereich Bauwerk – Ausbau, Außenanlagen und Sanierung
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- – Skizzen und Pläne von nichttragenden Wandsystemen lesen, erklären, erstellen und ergänzen,
+- - Skizzen und Pläne von nichttragenden Wandsystemen lesen, erklären, erstellen und ergänzen,
 
-- – Anschlussdetails von Fußbodenaufbauten lesen, erklären, zeichnen und ergänzen.
+- - Anschlussdetails von Fußbodenaufbauten lesen, erklären, zeichnen und ergänzen.
 
 ### Lehrstoff:
 
@@ -994,11 +1026,17 @@ Projektspezifische Ausführungsskizzen.
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können Bau- und Bauhilfsstoffe prüfen sowie die Ergebnisse dokumentieren und interpretieren.
+Die Schülerinnen und Schüler können
+
+- - Bestimmungen zur Arbeitssicherheit und Ergonomie bei berufsspezifischen Arbeiten im Labor anwenden,
+
+- - Bau- und Bauhilfsstoffe prüfen sowie die Ergebnisse dokumentieren und interpretieren,
+
+- - mit Problemstoffen, Baurestmassen und wiederverwertbaren Materialien verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen.
 
 ### Lehrstoff:
 
-Mess- und Prüfgeräte. Prüfmethoden.
+Arbeitssicherheit. Ergonomie. Mess- und Prüfgeräte. Prüfmethoden. Umweltschutz.
 
 ### Kompetenzbereich Bauwerk – Rohbau
 
@@ -1006,25 +1044,33 @@ Mess- und Prüfgeräte. Prüfmethoden.
 
 Die Schülerinnen und Schüler können
 
-- – Frisch- und Festbetonprüfungen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- - die Feuchtigkeit von Zuschlagstoffen für die Mörtel- und Betonherstellung bestimmen sowie deren Auswirkungen auf den Herstellungsprozess erklären,
 
-- – Prüfungen an Stahlbetonbauteilen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+- - Siebanalysen durchführen und auswerten sowie die Kornform von Zuschlagstoffen bestimmen,
 
-- – die Eigenschaften von Baustoffen für Schalungen und für Mauerwerke prüfen sowie die Ergebnisse dokumentieren und interpretieren.
+- - Frisch- und Festbetonprüfungen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+
+- - Prüfungen an Stahlbetonbauteilen durchführen sowie die Ergebnisse dokumentieren und interpretieren,
+
+- - die Eigenschaften von Baustoffen prüfen sowie die Ergebnisse dokumentieren und interpretieren.
 
 ### Lehrstoff:
 
 Baustoffprüfungen.
 
-### Kompetenzbereich Bauwerk – Ausbau und Außenanlagen
+### Kompetenzbereich Bauwerk – Ausbau, Außenanlagen und Sanierung
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können bauphysikalische Eigenschaften von Bau- und Bauhilfsstoffen in Versuchen ermitteln sowie die Ergebnisse dokumentieren und interpretieren.
+Die Schülerinnen und Schüler können
+
+- - Schadensbilder erkennen und erforderliche Sanierungsmaßnahmen erarbeiten,
+
+- - bauphysikalische Eigenschaften von Bau- und Bauhilfsstoffen in Versuchen ermitteln sowie die Ergebnisse dokumentieren und interpretieren.
 
 ### Lehrstoff:
 
-Baustoffprüfungen.
+Schadensanalyse. Baustoffprüfungen.
 
 ### Kompetenzbereich Projektpraktikum
 
@@ -1044,19 +1090,23 @@ Projektspezifische Baustoffprüfungen.
 
 Die Schülerinnen und Schüler können
 
-- – Schutz- und Sicherungsmaßnahmen für Rohbauarbeiten durchführen sowie Arbeitsgerüste auf- und abbauen,
+- - Bauteile aufmessen sowie Aufmaßskizzen erstellen,
 
-- – Sicherheitsregeln auf Baustellen und in Werkstätten einhalten sowie die persönliche Schutzausrüstung anwenden,
+- - Schutz- und Sicherungsmaßnahmen für Rohbauarbeiten durchführen sowie Arbeitsgerüste auf- und abbauen,
 
-- – Maßnahmen zur Verhinderung von Unfällen und berufsspezifischen Erkrankungen umsetzen sowie Arbeiten in ergonomisch richtiger Haltung durchführen,
+- - berufsrelevante Sicherheitsregeln einhalten sowie die persönliche Schutzausrüstung anwenden,
 
-- – berufsspezifische Werkzeuge und Maschinen fachgerecht einsetzen, pflegen und verwahren,
+- - Maßnahmen zur Verhinderung von Unfällen und berufsspezifischen Erkrankungen umsetzen sowie berufsspezifische Arbeiten in ergonomisch richtiger Haltung durchführen,
 
-- – Bau- und Bauhilfsstoffe für herzustellende Bauteile auswählen, verarbeiten und lagern sowie Baureststoffe fachgerecht und umweltfreundlich entsorgen.
+- - berufsspezifische Werkzeuge und Maschinen fachgerecht einsetzen, pflegen und verwahren,
+
+- - Bau- und Bauhilfsstoffe für herzustellende Bauteile auswählen, verarbeiten und lagern,
+
+- - mit Problemstoffen, Baurestmassen und wiederverwertbaren Materialien verantwortungsvoll und wirtschaftlich umgehen sowie diese fachgerecht und umweltfreundlich entsorgen.
 
 ### Lehrstoff:
 
-Gerüste. Unfallverhütung. Gesundheitsförderung. Schutzmaßnahmen. Werkzeuge. Geräte und Baumaschinen. Bau- und Bauhilfsstoffe.
+Aufmaßskizzen. Gerüste. Unfallverhütung. Gesundheitsförderung. Schutzmaßnahmen. Werkzeuge. Geräte und Baumaschinen. Bau- und Bauhilfsstoffe.
 
 ### Kompetenzbereich Bauwerk – Rohbau
 
@@ -1064,43 +1114,49 @@ Gerüste. Unfallverhütung. Gesundheitsförderung. Schutzmaßnahmen. Werkzeuge. 
 
 Die Schülerinnen und Schüler können
 
-- – Bauabsteckungen durchführen und Schnurgerüste errichten,
+- - Bauabsteckungen durchführen und Schnurgerüste errichten,
 
-- – Sicherungsmaßnahmen für Erdarbeiten fachgerecht durchführen,
+- - Sicherungsmaßnahmen für Erdarbeiten fachgerecht durchführen,
 
-- – die erforderlichen Arbeitsschritte für die Herstellung von Fundamenten einteilen, Vorarbeiten durchführen und mit den erforderlichen Arbeitsmitteln nach Plan fachgerecht arbeiten,
+- - die erforderlichen Arbeitsschritte für die Herstellung von Fundamenten einteilen, Vorarbeiten durchführen und mit den erforderlichen Arbeitsmitteln nach Plan fachgerecht arbeiten,
 
-- – Betonmischungen fachgerecht herstellen,
+- - Betonmischungen fachgerecht herstellen und verarbeiten,
 
-- – Bewehrungen entsprechend eines Bewehrungsplanes erstellen und einbringen,
+- - Bewehrungen entsprechend eines Bewehrungsplanes erstellen und einbringen,
 
-- – Schalungen für Beton- und Stahlbetonbauteile nach Vorgaben und unter Berücksichtigung einschlägiger Verarbeitungsrichtlinien herstellen,
+- - Schalungen für Beton- und Stahlbetonbauteile nach Vorgaben und unter Berücksichtigung einschlägiger Verarbeitungsrichtlinien herstellen,
 
-- – Mauerwerke nach Vorgaben und unter Berücksichtigung einschlägiger Verarbeitungsrichtlinien herstellen,
+- - Wände nach Vorgaben und unter Berücksichtigung einschlägiger Verarbeitungsrichtlinien herstellen,
 
-- – Fänge gemäß facheinschlägiger Verarbeitungsrichtlinien herstellen,
+- - Einbauteile sowie Fertigteile nach Vorgaben und unter Berücksichtigung einschlägiger Verarbeitungsrichtlinien versetzen,
 
-- – Treppen anlegen, schalen und bewehren sowie Arbeitsvorgänge beim Betonieren von diesen erklären,
+- - Fänge gemäß facheinschlägiger Verarbeitungsrichtlinien herstellen,
 
-- – eine Kanalverlegung nach vorliegendem Plan fachgerecht durchführen.
+- - Treppen anlegen, schalen und bewehren sowie Arbeitsvorgänge beim Betonieren von diesen erklären,
+
+- - Abdichtungen nach Vorgaben und unter Berücksichtigung einschlägiger Verarbeitungsrichtlinien herstellen,
+
+- - eine Kanalverlegung nach vorliegendem Plan fachgerecht durchführen,
+
+- - Decken nach Vorgaben und unter Berücksichtigung einschlägiger Verarbeitungsrichtlinien herstellen.
 
 ### Lehrstoff:
 
-Bauabsteckung. Sicherungsmaßnahmen für Erdarbeiten. Fundamente. Betonmischungen. Bewehrungen. Schalungen. Mauerwerk. Fänge. Treppen. Kanal.
+Bauabsteckung. Sicherungsmaßnahmen für Erdarbeiten. Fundamente. Betonmischungen. Bewehrungen. Schalungen. Wände. Versetzarbeiten. Fänge. Treppen. Abdichtungen. Kanal. Decken.
 
-### Kompetenzbereich Bauwerk – Ausbau und Außenanlagen
+### Kompetenzbereich Bauwerk – Ausbau, Außenanlagen und Sanierung
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können
 
-- – nichttragende Wandsysteme und deren Einbauten fachgerecht herstellen,
+- - nichttragende Wandsysteme und deren Einbauten fachgerecht herstellen,
 
-- – diverse Verputze und Wärmedämmverbundsysteme fachgerecht herstellen,
+- - diverse Verputze und Wärmedämmverbundsysteme fachgerecht herstellen,
 
-- – Fußbodenaufbauten fachgerecht herstellen,
+- - Fußbodenaufbauten fachgerecht herstellen,
 
-- – Randeinfassungen herstellen sowie Platten und Pflasterungen verlegen.
+- - Randeinfassungen herstellen sowie Platten und Pflasterungen verlegen.
 
 ### Lehrstoff:
 
@@ -1112,11 +1168,11 @@ Nichttragende Wandsysteme. Verputze. Wärmedämmverbundsysteme. Fußbodenaufbaut
 
 Die Schülerinnen und Schüler können
 
-- – einen Projektplan unter Einbeziehung von Maßnahmen zur Qualitätssicherung umsetzen, bedarfsbezogen anpassen und den Informationsfluss zwischen den einzelnen Projektmitgliedern steuern,
+- - einen Projektplan unter Einbeziehung von Maßnahmen zur Qualitätssicherung umsetzen, bedarfsbezogen anpassen und den Informationsfluss zwischen den einzelnen Projektmitgliedern steuern,
 
-- – Teile eines Projektes in der berufsbezogenen Fremdsprache entwickeln und erläutern,
+- - Teile eines Projektes in der berufsbezogenen Fremdsprache entwickeln und erläutern,
 
-- – die Durchführung und die Ergebnisse eines Projektes dokumentieren, reflektieren, evaluieren und präsentieren sowie Verbesserungsvorschläge aufzeigen.
+- - die Durchführung und die Ergebnisse eines Projektes dokumentieren, reflektieren, evaluieren und präsentieren sowie Verbesserungsvorschläge aufzeigen.
 
 ### Lehrstoff:
 
@@ -1152,9 +1208,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- – sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
+- - sich auf einfache Art verständigen, wenn die Gesprächspartnerinnen oder Gesprächspartner langsam und deutlich sprechen und bereit sind zu helfen,
 
-- – sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten.
+- - sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Wendungen und Sätzen über ihren Wohn- und Arbeitsort berichten.
 
 ### Lehrstoff:
 
@@ -1166,9 +1222,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- – kurze einfache Mitteilungen, Grußkarten und kurze einfache Korrespondenz schreiben,
+- - kurze einfache Mitteilungen, Grußkarten und kurze einfache Korrespondenz schreiben,
 
-- – Basisinformationen aus dem persönlichen Umfeld in Formulare eintragen.
+- - Basisinformationen aus dem persönlichen Umfeld in Formulare eintragen.
 
 ### Lehrstoff:
 
@@ -1180,9 +1236,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
+- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und gewohnheiten sowie Freizeitaktivitäten beziehen, verstehen,
 
-- – das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen.
+- - das Wesentliche von kurzen, klaren und einfachen Mitteilungen und Durchsagen verstehen.
 
 ### Lehrstoff:
 
@@ -1194,9 +1250,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- – ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
+- - ganz kurze einfache Texte und Alltagstexte aus dem persönlichen Umfeld sinnerfassend lesen,
 
-- – ganz kurze einfache persönliche Korrespondenz sinnerfassend lesen.
+- - ganz kurze einfache persönliche Korrespondenz sinnerfassend lesen.
 
 ### Lehrstoff:
 
@@ -1208,11 +1264,11 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- – sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
+- - sich in einfachen routinemäßigen Situationen verständigen, um Informationen einfach und direkt auszutauschen,
 
-- – einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
+- - einzelne Sätze und häufig verwendete Ausdrücke, die sich auf sie selbst, die Familie, das Umfeld, Einkaufsmöglichkeiten und -gewohnheiten sowie Freizeitaktivitäten beziehen, verwenden, sich selbst oder andere Personen beschreiben und vorstellen sowie mit einfachen Mitteln über die eigene Herkunft und berufliche Ausbildung berichten,
 
-- – ein sehr kurzes Kontaktgespräch führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
+- - ein sehr kurzes Kontaktgespräch führen, verstehen aber normalerweise nicht genug, um selbst das Gespräch in Gang zu halten.
 
 ### Lehrstoff:
 
@@ -1224,11 +1280,11 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können unter Zuhilfenahme von Vorlagen
 
-- – kurze einfache Notizen, Mitteilungen und Mails schreiben,
+- - kurze einfache Notizen, Mitteilungen und Mails schreiben,
 
-- – einfache persönliche Korrespondenz schreiben,
+- - einfache persönliche Korrespondenz schreiben,
 
-- – einen Lebenslauf und Bewerbungen schreiben.
+- - einen Lebenslauf und Bewerbungen schreiben.
 
 ### Lehrstoff:
 
@@ -1240,9 +1296,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können,
 
-- – sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
+- - sofern klare Standardsprache zur Anwendung kommt, Hörtexten und Dialogen Hauptpunkte entnehmen sowie vertraute Dinge aus den Bereichen Beruf, Schule und Freizeit verstehen,
 
-- – wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und persönlichen Interessengebieten zentrale Informationen entnehmen.
+- - wenn relativ langsam und deutlich gesprochen wird, Medienberichten zu aktuellen Ereignissen und persönlichen Interessengebieten zentrale Informationen entnehmen.
 
 ### Lehrstoff:
 
@@ -1254,9 +1310,9 @@ Persönliches Umfeld.
 
 Die Schülerinnen und Schüler können
 
-- – Alltagstexte und literarische Texte, in denen sehr gebräuchliche Sprache zur Anwendung kommt, sinnerfassend lesen,
+- - Alltagstexte und literarische Texte, in denen sehr gebräuchliche Sprache zur Anwendung kommt, sinnerfassend lesen,
 
-- – persönliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
+- - persönliche Korrespondenz sinnerfassend lesen und Handlungen daraus ableiten.
 
 ### Lehrstoff:
 
@@ -1268,11 +1324,11 @@ Persönliches Umfeld. Literatur und Medien.
 
 Die Schülerinnen und Schüler können
 
-- – im Alltag und auf Reisen geläufige Situationen sprachlich bewältigen,
+- - im Alltag und auf Reisen geläufige Situationen sprachlich bewältigen,
 
-- – über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
+- - über Erfahrungen und Ereignisse berichten, Ziele beschreiben und zu Plänen und Ansichten kurze Begründungen oder Erklärungen geben,
 
-- – initiativ an Gesprächen teilnehmen.
+- - initiativ an Gesprächen teilnehmen.
 
 ### Lehrstoff:
 
@@ -1284,15 +1340,15 @@ Persönliches Umfeld. Freies Kommunizieren.
 
 Die Schülerinnen und Schüler können
 
-- – Notizen und Konzepte für das freie Sprechen und für Telefongespräche schreiben,
+- - Notizen und Konzepte für das freie Sprechen und für Telefongespräche schreiben,
 
-- – einfache persönliche Korrespondenz schreiben,
+- - einfache persönliche Korrespondenz schreiben,
 
-- – nach Mustern einen Lebenslauf und Bewerbungen schreiben,
+- - nach Mustern einen Lebenslauf und Bewerbungen schreiben,
 
-- – Hör- und Lesetexte einfach zusammenfassen,
+- - Hör- und Lesetexte einfach zusammenfassen,
 
-- – unterschiedliche Textsorten verfassen.
+- - unterschiedliche Textsorten verfassen.
 
 ### Lehrstoff:
 
@@ -1306,9 +1362,9 @@ Persönliches Umfeld. Kreatives Schreiben.
 
 Die Schülerinnen und Schüler können
 
-- – verbale und nonverbale Elemente sowie Gestaltungsmittel der Kommunikation erkennen und verstehen,
+- - verbale und nonverbale Elemente sowie Gestaltungsmittel der Kommunikation erkennen und verstehen,
 
-- – aktiv zuhören, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
+- - aktiv zuhören, unterschiedliche Kommunikationsebenen wahrnehmen und sich in die Gedanken- und Gefühlswelt anderer hineinversetzen sowie situationsadäquate Reaktionen ableiten.
 
 ### Lehrstoff:
 
@@ -1320,13 +1376,13 @@ Aktives Zuhören. Verbale und nonverbale Signale. Kommunikationsebenen.
 
 Die Schülerinnen und Schüler
 
-- – können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
+- - können Gesprächsverhalten reflektieren, sich gesprächsfördernd verhalten, nonverbale Signale gezielt einsetzen sowie sich personen- und situationsadäquat ausdrücken,
 
-- – können zu aktuellen Themen der Gesellschaft sowie aus dem Berufs- und Privatleben mündlich Stellung nehmen, sich konstruktiv an Gesprächen und Diskussionen beteiligen und auf Gesprächsbeiträge angemessen reagieren,
+- - können zu aktuellen Themen der Gesellschaft sowie aus dem Berufs- und Privatleben mündlich Stellung nehmen, sich konstruktiv an Gesprächen und Diskussionen beteiligen und auf Gesprächsbeiträge angemessen reagieren,
 
-- – können Stil- und Sprachebenen unterscheiden sowie diese situationsadäquat einsetzen,
+- - können Stil- und Sprachebenen unterscheiden sowie diese situationsadäquat einsetzen,
 
-- – kennen unterschiedliche Präsentationstechniken und können ihre Anliegen vor Publikum vorbringen und referieren.
+- - kennen unterschiedliche Präsentationstechniken und können ihre Anliegen vor Publikum vorbringen und referieren.
 
 ### Lehrstoff:
 
@@ -1338,9 +1394,9 @@ Verbale und nonverbale Kommunikation. Gesprächsförderndes Verhalten. Gespräch
 
 Die Schülerinnen und Schüler können
 
-- – still und laut sinnerfassend sowie gestaltend lesen,
+- - still und laut sinnerfassend sowie gestaltend lesen,
 
-- – Texten Informationen entnehmen und Bezüge zu anderen Texten, zum eigenen Wissen und zu individuellen Erfahrungen sowie zu unterschiedlichen Weltansichten und Denkmodellen herstellen.
+- - Texten Informationen entnehmen und Bezüge zu anderen Texten, zum eigenen Wissen und zu individuellen Erfahrungen sowie zu unterschiedlichen Weltansichten und Denkmodellen herstellen.
 
 ### Lehrstoff:
 
@@ -1352,13 +1408,13 @@ Lesestrategien. Textinterpretation.
 
 Die Schülerinnen und Schüler können
 
-- – zu aktuellen Themen der Gesellschaft sowie des beruflichen und außerberuflichen Bereichs schriftlich Stellung nehmen,
+- - zu aktuellen Themen der Gesellschaft sowie des beruflichen und außerberuflichen Bereichs schriftlich Stellung nehmen,
 
-- – Texte mit unterschiedlichen Intentionen zielgruppenadäquat verfassen,
+- - Texte mit unterschiedlichen Intentionen zielgruppenadäquat verfassen,
 
-- – mit analogen und digitalen Medienangeboten kritisch umgehen und diese situationsgerecht nutzen,
+- - mit analogen und digitalen Medienangeboten kritisch umgehen und diese situationsgerecht nutzen,
 
-- – Rechtschreib- und Grammatikregeln anwenden, Nachschlagewerke verwenden sowie ihren Grund-, Fach- und Fremdwortschatz erweitern und festigen.
+- - Rechtschreib- und Grammatikregeln anwenden, Nachschlagewerke verwenden sowie ihren Grund-, Fach- und Fremdwortschatz erweitern und festigen.
 
 ### Lehrstoff:
 
@@ -1372,13 +1428,13 @@ Schriftliche Kommunikation. Verfassen und Lesen unterschiedlicher Textsorten. Um
 
 Die Schülerinnen und Schüler können
 
-- – die Mengen der natürlichen, ganzen, rationalen und reellen Zahlen anhand der auf ihnen durchführbaren Rechenoperationen unterscheiden, Zahlen diesen Zahlenmengen zuordnen und Berechnungen durchführen,
+- - die Mengen der natürlichen, ganzen, rationalen und reellen Zahlen anhand der auf ihnen durchführbaren Rechenoperationen unterscheiden, Zahlen diesen Zahlenmengen zuordnen und Berechnungen durchführen,
 
-- – Maßeinheiten situationsadäquat verwenden und Umrechnungen durchführen,
+- - Maßeinheiten situationsadäquat verwenden und Umrechnungen durchführen,
 
-- – Prozentangaben verstehen, berufsspezifische Berechnungen mit diesen durchführen sowie absolute Größen als Prozentwerte ausdrücken und Änderungsraten bestimmen,
+- - Prozentangaben verstehen, berufsspezifische Berechnungen mit diesen durchführen sowie absolute Größen als Prozentwerte ausdrücken und Änderungsraten bestimmen,
 
-- – Verhältnisrechnungen durchführen und den Lösungsweg erklären.
+- - Verhältnisrechnungen durchführen und den Lösungsweg erklären.
 
 ### Lehrstoff:
 
@@ -1390,13 +1446,13 @@ Zahlenmengen. Maßeinheiten. Prozentrechnung. Verhältnisrechnungen.
 
 Die Schülerinnen und Schüler können
 
-- – berufsspezifische Zusammenhänge mit Hilfe von Variablen, Termen und Formeln beschreiben, Terme vereinfachen und Formeln nach vorgegebenen Größen umformen,
+- - berufsspezifische Zusammenhänge mit Hilfe von Variablen, Termen und Formeln beschreiben, Terme vereinfachen und Formeln nach vorgegebenen Größen umformen,
 
-- – Gleichungen und Ungleichungen lösen und grafisch darstellen,
+- - Gleichungen und Ungleichungen lösen und grafisch darstellen,
 
-- – berufsspezifische Fragestellungen als lineare Gleichungssysteme darstellen und diese lösen,
+- - berufsspezifische Fragestellungen als lineare Gleichungssysteme darstellen und diese lösen,
 
-- – geometrische und trigonometrische Berechnungen durchführen.
+- - geometrische und trigonometrische Berechnungen durchführen.
 
 ### Lehrstoff:
 
@@ -1408,11 +1464,11 @@ Terme. Formeln. Gleichungen. Ungleichungen. Lineare Gleichungssysteme. Geometrie
 
 Die Schülerinnen und Schüler können
 
-- – den Begriff Funktion definieren sowie funktionale Zusammenhänge in ihrem Berufsfeld erkennen und präsentieren,
+- - den Begriff Funktion definieren sowie funktionale Zusammenhänge in ihrem Berufsfeld erkennen und präsentieren,
 
-- – Funktionen benennen, in Abhängigkeit ihrer Parameter skizzieren, anhand ihrer Eigenschaften unterscheiden sowie geeignete Funktionen für die Beschreibung berufsspezifischer Zusammenhänge auswählen und argumentieren,
+- - Funktionen benennen, in Abhängigkeit ihrer Parameter skizzieren, anhand ihrer Eigenschaften unterscheiden sowie geeignete Funktionen für die Beschreibung berufsspezifischer Zusammenhänge auswählen und argumentieren,
 
-- – Funktionsparameter interpretieren, anhand vorgegebener Daten ermitteln und die Funktionsgleichung zur Bestimmung unbekannter Funktionswerte nutzen.
+- - Funktionsparameter interpretieren, anhand vorgegebener Daten ermitteln und die Funktionsgleichung zur Bestimmung unbekannter Funktionswerte nutzen.
 
 ### Lehrstoff:
 
@@ -1458,11 +1514,11 @@ Die Schülerinnen und Schüler können Methoden zur Schulung der konditionellen,
 
 Die Schülerinnen und Schüler können
 
-- – ihr Leistungsvermögen in Bewegungshandlungen einschätzen,
+- - ihr Leistungsvermögen in Bewegungshandlungen einschätzen,
 
-- – Regeln einhalten und sich fair verhalten sowie das Verhalten auf Spielsituationen abstimmen und taktische Entscheidungen in der Gruppe bzw. Mannschaft treffen,
+- - Regeln einhalten und sich fair verhalten sowie das Verhalten auf Spielsituationen abstimmen und taktische Entscheidungen in der Gruppe bzw. Mannschaft treffen,
 
-- – ausgewählte Wettbewerbe und Sportspiele organisieren und leiten.
+- - ausgewählte Wettbewerbe und Sportspiele organisieren und leiten.
 
 ### Lehrstoff:
 
@@ -1474,9 +1530,9 @@ Wettbewerbe und Spiele. Trendsportarten.
 
 Die Schülerinnen und Schüler können
 
-- – sich durch Bewegung ausdrücken und verständigen,
+- - sich durch Bewegung ausdrücken und verständigen,
 
-- – Bewegung gestalten und kreative Ausdrucksmöglichkeiten finden.
+- - Bewegung gestalten und kreative Ausdrucksmöglichkeiten finden.
 
 ### Lehrstoff:
 
@@ -1488,9 +1544,9 @@ Pantomime. Gefühle durch Bewegungen darstellen. Tanz. Musikgymnastik. Rhythmisc
 
 Die Schülerinnen und Schüler können
 
-- – körperliche Belastungssymptome und deren Ursachen erkennen sowie mögliche Auswirkungen auf die Gesundheit beschreiben,
+- - körperliche Belastungssymptome und deren Ursachen erkennen sowie mögliche Auswirkungen auf die Gesundheit beschreiben,
 
-- – alltägliche Bewegungshandlungen durch gezielte Übungen verbessern und berufsspezifische Belastungen ausgleichen.
+- - alltägliche Bewegungshandlungen durch gezielte Übungen verbessern und berufsspezifische Belastungen ausgleichen.
 
 ### Lehrstoff:
 
@@ -1514,21 +1570,21 @@ Bergsport. Gleit- und Rollsport. Wassersport. Ballspiele. Sportveranstaltungen.
 
 Die Schülerinnen und Schüler
 
-- – sind in der Lage, Computerarbeitsplätze nach gesundheitlichen, ergonomischen, ökologischen und ökonomischen Gesichtspunkten zu analysieren sowie Optimierungsmöglichkeiten vorzuschlagen und zu präsentieren,
+- - sind in der Lage, Computerarbeitsplätze nach gesundheitlichen, ergonomischen, ökologischen und ökonomischen Gesichtspunkten zu analysieren sowie Optimierungsmöglichkeiten vorzuschlagen und zu präsentieren,
 
-- – kennen Vor- und Nachteile marktüblicher Betriebssysteme, können ein Betriebssystem in Betrieb nehmen, Software installieren und deinstallieren sowie Geräteverbindungen entsprechend ihrem Einsatzgebiet unterscheiden und fallbezogen auswählen,
+- - kennen Vor- und Nachteile marktüblicher Betriebssysteme, können ein Betriebssystem in Betrieb nehmen, Software installieren und deinstallieren sowie Geräteverbindungen entsprechend ihrem Einsatzgebiet unterscheiden und fallbezogen auswählen,
 
-- – sind in der Lage, einen sorgsamen Umgang mit privaten und beruflichen Informationen sowie mit sensiblen Daten aufzuzeigen und das eigene Verhalten zu reflektieren,
+- - sind in der Lage, einen sorgsamen Umgang mit privaten und beruflichen Informationen sowie mit sensiblen Daten aufzuzeigen und das eigene Verhalten zu reflektieren,
 
-- – können Möglichkeiten der Datensicherung anwenden sowie Daten vor unberechtigtem Zugriff im persönlichen und beruflichen Umfeld schützen,
+- - können Möglichkeiten der Datensicherung anwenden sowie Daten vor unberechtigtem Zugriff im persönlichen und beruflichen Umfeld schützen,
 
-- – können Daten in verschiedenen Formaten erkennen, geeignete Dateiformate auswählen und begründen sowie eine Dateistruktur anlegen und Dateien effizient verwalten,
+- - können Daten in verschiedenen Formaten erkennen, geeignete Dateiformate auswählen und begründen sowie eine Dateistruktur anlegen und Dateien effizient verwalten,
 
-- – können Daten importieren, exportieren, überprüfen und weiterverarbeiten,
+- - können Daten importieren, exportieren, überprüfen und weiterverarbeiten,
 
-- – können Dateien fachgerecht konvertieren,
+- - können Dateien fachgerecht konvertieren,
 
-- – können die umwelt- und fachgerechte Entsorgung von Hardware und Verbrauchsmaterialien beschreiben.
+- - können die umwelt- und fachgerechte Entsorgung von Hardware und Verbrauchsmaterialien beschreiben.
 
 ### Lehrstoff:
 
@@ -1540,15 +1596,15 @@ Computerarbeitsplätze. Betriebssysteme. Datenschutz. Datensicherheit. Dateiverw
 
 Die Schülerinnen und Schüler können
 
-- – Schriftstücke mit Hilfe von Textverarbeitungssoftware effizient und strukturiert erstellen, bearbeiten und drucken,
+- - Schriftstücke mit Hilfe von Textverarbeitungssoftware effizient und strukturiert erstellen, bearbeiten und drucken,
 
-- – unter Zuhilfenahme unterschiedlicher Software sowie Visualisierungs- und Strukturierungstechniken Besprechungs- und Präsentationsunterlagen erstellen,
+- - unter Zuhilfenahme unterschiedlicher Software sowie Visualisierungs- und Strukturierungstechniken Besprechungs- und Präsentationsunterlagen erstellen,
 
-- – E-Mails verantwortungsbewusst nutzen und verwalten,
+- - E-Mails verantwortungsbewusst nutzen und verwalten,
 
-- – mit Hilfe elektronischer Medien unter Berücksichtigung der gesetzlichen Rahmenbedingungen Informationen beschaffen und verarbeiten sowie die Möglichkeiten der Nachrichtenübermittlung situationsadäquat auswählen,
+- - mit Hilfe elektronischer Medien unter Berücksichtigung der gesetzlichen Rahmenbedingungen Informationen beschaffen und verarbeiten sowie die Möglichkeiten der Nachrichtenübermittlung situationsadäquat auswählen,
 
-- – Bilder und Grafiken mit geeigneter Software verantwortungsbewusst bearbeiten.
+- - Bilder und Grafiken mit geeigneter Software verantwortungsbewusst bearbeiten.
 
 ### Lehrstoff:
 
@@ -1560,11 +1616,11 @@ Schriftstücke. Besprechungs- und Präsentationsunterlagen. E-Mail. Dateien. Inf
 
 Die Schülerinnen und Schüler
 
-- – kennen Einsatzbereiche von Tabellenkalkulationssoftware und können mit dieser einfache Berechnungen unter Verwendung von Formeln und Funktionen durchführen,
+- - kennen Einsatzbereiche von Tabellenkalkulationssoftware und können mit dieser einfache Berechnungen unter Verwendung von Formeln und Funktionen durchführen,
 
-- – können Diagramme erstellen und Datenbestände auswerten,
+- - können Diagramme erstellen und Datenbestände auswerten,
 
-- – können einfache Datenbanken unter Verwendung eines Standardprogrammes anlegen, verwalten und bearbeiten sowie Abfragen in Datenbanken durchführen und die Ergebnisse präsentieren.
+- - können einfache Datenbanken unter Verwendung eines Standardprogrammes anlegen, verwalten und bearbeiten sowie Abfragen in Datenbanken durchführen und die Ergebnisse präsentieren.
 
 ### Lehrstoff:
 

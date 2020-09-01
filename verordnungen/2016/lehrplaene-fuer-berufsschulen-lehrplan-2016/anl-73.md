@@ -118,9 +118,9 @@ Das Stundenausmaß für den Religionsunterricht beträgt an
 
 Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 
-Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
+Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsniveaus zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 
-Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
+Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in zwei Leistungsniveaus geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsniveaus vorzusehen sind.
 
 Der Pflichtgegenstand „Kraftfahrzeugtechnisches Labor“ kann zu Gunsten der Pflichtgegenstände „Fachpraktikum“ und „Projektpraktikum“ gekürzt werden, wobei 200 Unterrichtsstunden nicht unterschritten werden dürfen.
 
@@ -198,9 +198,9 @@ Zum Zweck der koordinierten Unterrichtsarbeit und zur Vermeidung von Doppelgleis
 
 ### D. Unterrichtsprinzipien:
 
-Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen entwicklungspolitische Bildungsarbeit, die Erziehung zur Gleichstellung von Frauen und Männern, europapolitische Bildungsarbeit, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitserziehung, Lese- und Sprecherziehung, Medienbildung, Politische Bildung, Sexualerziehung, Umweltbildung, Verkehrserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
+Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht ausschließlich einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen Digitale Kompetenzen, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitsförderung, Interkulturelle Bildung, Leseerziehung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
 
-Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Stressresistenz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
+Ein weiteres Unterrichtsprinzip stellt die Förderung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Resilienz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
 
 ### V. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN PFLICHTGEGENSTAND POLITISCHE BILDUNG
 
@@ -558,9 +558,9 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
+Die Schülerinnen und Schüler können unter Zuhilfenahme von Vorlagen
 
-- – unter Zuhilfenahme von Vorlagen kurze einfache Notizen, Mitteilungen und Mails schreiben,
+- – kurze einfache Notizen, Mitteilungen und Mails schreiben,
 
 - – einfache berufsspezifische und persönliche Korrespondenz schreiben,
 
@@ -672,7 +672,7 @@ Die Schülerinnen und Schüler können
 
 - – Spar- und Finanzierungsformen recherchieren, vergleichen und unter Berücksichtigung ihrer Möglichkeiten auswählen und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -698,7 +698,7 @@ Die Schülerinnen und Schüler können
 
 - – ihren Versicherungsbedarf abschätzen, das Kosten-Nutzenverhältnis beurteilen, ihre Versicherungsabschlüsse begründen sowie eine Schadensmeldung durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -726,7 +726,7 @@ Die Schülerinnen und Schüler können
 
 - – Maßnahmen der Personalentwicklung recherchieren und beschreiben.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -788,7 +788,7 @@ Die Schülerinnen und Schüler
 
 - – können projektspezifische Arbeitsaufträge durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -804,7 +804,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Personenkraftwagentechnik:
 
 Die Schülerinnen und Schüler können Kundinnen und Kunden bezüglich Funktions- und Werterhaltungsmaßnahmen an Personenkraftfahrzeugen beraten, deren Umsetzung planen, die Bedeutung der Überprüfung von sicherheits- und umweltrelevanten Baugruppen des Fahrzeuges erklären sowie mögliche Folgewirkungen bei Nichtbeachtung erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -820,7 +820,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Nutzfahrzeugtechnik:
 
 Die Schülerinnen und Schüler können Kundinnen und Kunden bezüglich Funktions- und Werterhaltungsmaßnahmen an Nutzfahrzeugen beraten, deren Umsetzung planen, die Bedeutung der Überprüfung von sicherheits- und umweltrelevanten Baugruppen des Fahrzeuges erklären sowie mögliche Folgewirkungen bei Nichtbeachtung erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -836,7 +836,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Motorradtechnik:
 
 Die Schülerinnen und Schüler können Kundinnen und Kunden bezüglich Funktions- und Werterhaltungsmaßnahmen an Motorrädern beraten, deren Umsetzung planen, die Bedeutung der Überprüfung von sicherheits- und umweltrelevanten Baugruppen des Fahrzeuges erklären sowie mögliche Folgewirkungen bei Nichtbeachtung erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -856,7 +856,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Bauteilen erklären sowie Service-, Wartungs- und Inspektionsarbeiten an diesen beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -876,7 +876,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Antrieben, Energiespeichersystemen, Steuerungssystemen und Hochvoltkomponenten erklären sowie Service-, Wartungs- und Inspektionsarbeiten an diesen beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -902,7 +902,7 @@ Die Schülerinnen und Schüler
 
 - – können projektspezifische Arbeitsaufträge durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -918,7 +918,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Personenkraftwagentechnik:
 
 Die Schülerinnen und Schüler können Zusammenhänge zwischen verbauten Teilsystemen von Personenkraftwagen erklären und darstellen sowie systemübergreifende Diagnosemöglichkeiten an Fahrzeugsystemen beschreiben.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -934,7 +934,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Nutzfahrzeugtechnik:
 
 Die Schülerinnen und Schüler können Zusammenhänge zwischen verbauten Teilsystemen von Nutzfahrzeugen erklären und darstellen sowie systemübergreifende Diagnosemöglichkeiten an Fahrzeugsystemen beschreiben.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -950,7 +950,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Motorradtechnik:
 
 Die Schülerinnen und Schüler können Zusammenhänge zwischen verbauten Teilsystemen von Motorrädern erklären und darstellen sowie systemübergreifende Diagnosemöglichkeiten an Fahrzeugsystemen beschreiben.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -970,7 +970,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Bauteilen erklären sowie Diagnosearbeiten an diesen beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -990,7 +990,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Antrieben, Energiespeichersystemen, Steuerungssystemen und Hochvoltkomponenten erklären sowie Diagnosearbeiten an diesen beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1024,7 +1024,7 @@ Die Schülerinnen und Schüler
 
 - – können projektspezifische Arbeitsaufträge durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1040,7 +1040,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Personenkraftwagentechnik:
 
 Die Schülerinnen und Schüler können Kundinnen und Kunden bezüglich Reparaturmaßnahmen an Personenkraftfahrzeugen beraten sowie deren Umsetzung planen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1056,7 +1056,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Nutzfahrzeugtechnik:
 
 Die Schülerinnen und Schüler können Kundinnen und Kunden bezüglich Reparaturmaßnahmen an Nutzfahrzeugen beraten sowie deren Umsetzung planen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1072,7 +1072,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Motorradtechnik:
 
 Die Schülerinnen und Schüler können Kundinnen und Kunden bezüglich Reparaturmaßnahmen an Motorrädern beraten sowie deren Umsetzung planen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1092,7 +1092,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Bauteilen erklären sowie Reparaturarbeiten an diesen beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1112,7 +1112,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Antrieben, Energiespeichersystemen, Steuerungssystemen und Hochvoltkomponenten erklären sowie Reparaturarbeiten an diesen beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1140,7 +1140,7 @@ Die Schülerinnen und Schüler
 
 - – können projektspezifische Arbeitsaufträge durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1156,7 +1156,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Personenkraftwagentechnik:
 
 Die Schülerinnen und Schüler können Aufbau und Funktion von Zusatzeinrichtungen für Personenkraftwagen zielgruppengerecht beschreiben sowie Kundinnen und Kunden bezüglich der Um- und Nachrüstung mit diesen Komponenten beraten.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1172,7 +1172,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Nutzfahrzeugtechnik:
 
 Die Schülerinnen und Schüler können Aufbau und Funktion von Zusatzeinrichtungen für Nutzfahrzeuge zielgruppengerecht beschreiben sowie Kundinnen und Kunden bezüglich der Um- und Nachrüstung mit diesen Komponenten beraten.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1188,7 +1188,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Motorradtechnik:
 
 Die Schülerinnen und Schüler können Aufbau und Funktion von Zusatzeinrichtungen für Motorräder zielgruppengerecht beschreiben sowie Kundinnen und Kunden bezüglich der Um- und Nachrüstung mit diesen Komponenten beraten.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1208,7 +1208,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Bauteilen erklären sowie die Um- und Nachrüstungen mit diesen Komponenten beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1228,7 +1228,7 @@ Die Schülerinnen und Schüler können
 
 - – Aufbau, Funktion und Interaktion von elektrischen, elektronischen und mechatronischen Antrieben, Energiespeichersystemen, Steuerungssystemen und Hochvoltkomponenten erklären sowie Um- und Nachrüstungen mit diesen Komponenten beschreiben und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1258,7 +1258,7 @@ Die Schülerinnen und Schüler können
 
 - – projektspezifische Berechnungen durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1288,7 +1288,7 @@ Die Schülerinnen und Schüler können
 
 - – projektspezifische Berechnungen durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1316,7 +1316,7 @@ Die Schülerinnen und Schüler können
 
 - – projektspezifische Berechnungen durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1342,7 +1342,7 @@ Die Schülerinnen und Schüler können
 
 - – projektspezifische Berechnungen durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 

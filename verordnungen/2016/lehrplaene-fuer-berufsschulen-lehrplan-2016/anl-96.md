@@ -118,9 +118,9 @@ Das Stundenausmaß für den Religionsunterricht beträgt an
 
 Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 
-Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
+Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsniveaus zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 
-Im Fachunterricht können die Pflichtgegenstände „Mechanische Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
+Im Fachunterricht können die Pflichtgegenstände „Mechanische Technologie“ und „Angewandte Mathematik“ in zwei Leistungsniveaus geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsniveaus vorzusehen sind.
 
 Der Pflichtgegenstand „Laboratoriumsübungen“ kann zu Gunsten des Pflichtgegenstandes „Fachpraktikum“ gekürzt werden, wobei 160 Unterrichtsstunden nicht unterschritten werden dürfen.
 
@@ -200,9 +200,9 @@ Zum Zweck der koordinierten Unterrichtsarbeit und zur Vermeidung von Doppelgleis
 
 ### D. Unterrichtsprinzipien:
 
-Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen entwicklungspolitische Bildungsarbeit, die Erziehung zur Gleichstellung von Frauen und Männern, europapolitische Bildungsarbeit, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitserziehung, Lese- und Sprecherziehung, Medienbildung, Politische Bildung, Sexualerziehung, Umweltbildung, Verkehrserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
+Der Schule sind Bildungs- und Erziehungsaufgaben („Unterrichtsprinzipien“) gestellt, die nicht ausschließlich einem Unterrichtsgegenstand zugeordnet werden können, sondern nur fächerübergreifend zu bewältigen sind. Die Unterrichtsprinzipien umfassen Digitale Kompetenzen, die Erziehung zum unternehmerischen Denken und Handeln, Gesundheitsförderung, Interkulturelle Bildung, Leseerziehung, Medienbildung, Politische Bildung, Reflexive Geschlechterpädagogik und Gleichstellung, Sexualpädagogik, Umweltbildung für nachhaltige Entwicklung, Verkehrs- und Mobilitätserziehung sowie Wirtschafts-, Verbraucherinnen- und Verbraucherbildung.
 
-Ein weiteres Unterrichtsprinzip stellt die Entwicklung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Stressresistenz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
+Ein weiteres Unterrichtsprinzip stellt die Förderung der sozialen Kompetenzen (soziale Verantwortung, Kommunikationsfähigkeit, Teamfähigkeit, Führungskompetenz und Rollensicherheit) sowie der personalen Kompetenzen (Selbstständigkeit, Selbstbewusstsein und Selbstvertrauen, Resilienz sowie die Einstellung zur gesunden Lebensführung und zu lebenslangem Lernen) dar.
 
 ### V. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DEN PFLICHTGEGENSTAND POLITISCHE BILDUNG
 
@@ -558,9 +558,9 @@ Persönliches Umfeld. Berufliches Umfeld. Berufsspezifische Fremdsprache.
 
 ### Bildungs- und Lehraufgabe:
 
-Die Schülerinnen und Schüler können
+Die Schülerinnen und Schüler können unter Zuhilfenahme von Vorlagen
 
-- – unter Zuhilfenahme von Vorlagen kurze einfache Notizen, Mitteilungen und Mails schreiben,
+- – kurze einfache Notizen, Mitteilungen und Mails schreiben,
 
 - – einfache berufsspezifische und persönliche Korrespondenz schreiben,
 
@@ -672,7 +672,7 @@ Die Schülerinnen und Schüler können
 
 - – Spar- und Finanzierungsformen recherchieren, vergleichen und unter Berücksichtigung ihrer Möglichkeiten auswählen und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -698,7 +698,7 @@ Die Schülerinnen und Schüler können
 
 - – ihren Versicherungsbedarf abschätzen, das Kosten-Nutzenverhältnis beurteilen, ihre Versicherungsabschlüsse begründen sowie eine Schadensmeldung durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -726,7 +726,7 @@ Die Schülerinnen und Schüler können
 
 - – Maßnahmen der Personalentwicklung recherchieren und beschreiben.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -794,7 +794,7 @@ Die Schülerinnen und Schüler
 
 - – können berufsspezifische Werkzeuge, Maschinen, Geräte und Vorrichtungen nennen sowie deren Einsatz erklären und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -816,7 +816,7 @@ Die Schülerinnen und Schüler können
 
 - – Montage, Demontage, Instandsetzung und Wartung von berufsspezifischen Maschinen und Geräten fachgerecht erklären und deren Einsatz begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -848,7 +848,7 @@ Die Schülerinnen und Schüler können
 
 - – Bauteile der Elektrotechnik, Elektronik, Energieversorgung, Beleuchtungs- und Signalanlagen sowie elektrische und elektronische Steuerungssysteme in der Fahrzeugbautechnik benennen und erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -874,7 +874,7 @@ Die Schülerinnen und Schüler
 
 - – kennen die Bedeutung von Wärme-, Schall-, Brand- und Objektschutz und können die Ausführung von Bauteilen unter Berücksichtigung der Bauphysik erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -900,7 +900,7 @@ Die Schülerinnen und Schüler
 
 - – kennen die Bedeutung von Wärme-, Schall-, Brand- und Objektschutz und können die Ausführung von Bauteilen unter Berücksichtigung der Bauphysik erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -930,7 +930,7 @@ Die Schülerinnen und Schüler können
 
 - – Restaurierung und Konservierung historischer Metallarbeiten erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -952,7 +952,7 @@ Die Schülerinnen und Schüler können
 
 - – werkzeugbautechnische Konstruktionen benennen und erklären, deren Einsatz beschreiben sowie geeignete Arbeitsverfahren und Materialien für deren Herstellung auswählen und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -974,7 +974,7 @@ Die Schülerinnen und Schüler können
 
 - – Schweißtechniken erklären und deren Einsatz erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -996,7 +996,7 @@ Die Schülerinnen und Schüler können
 
 - – Zerspanungstechniken erklären und deren Einsatz erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1018,7 +1018,7 @@ Die Schülerinnen und Schüler können
 
 - – berufsspezifische Werkstücke und Metallkonstruktionen unter Berücksichtigung von funktionalen und ästhetischen Gesichtspunkten beschreiben sowie eigene Ideen entwickeln.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1038,7 +1038,7 @@ Die Schülerinnen und Schüler
 
 - – kennen Fertigungstechniken und können erforderliche Arbeitsschritte festlegen sowie geeignete Arbeitsmethoden und Arbeitsmittel auswählen und begründen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1062,7 +1062,7 @@ Die Schülerinnen und Schüler können
 
 - – Maßnahmen zur Überwachung und Sicherstellung der Produktqualität erarbeiten und präsentieren.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1088,7 +1088,7 @@ Die Schülerinnen und Schüler können
 
 - – Funktion, Aufbau und Einsatz von mechanischen, hydraulischen, pneumatischen, elektrischen, elektronischen und kombinierten Steuer- und Regelsystemen erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1108,7 +1108,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Maschinenbautechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1128,7 +1128,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Fahrzeugbautechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1148,7 +1148,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Metallbau- und Blechtechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1168,7 +1168,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Stahlbautechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1188,7 +1188,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Schmiedetechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1208,7 +1208,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Werkzeugbautechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1228,7 +1228,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Schweißtechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1248,7 +1248,7 @@ Die Schülerinnen und Schüler können
 
 - – den Einsatz der Automatisierungstechnik in der Zerspanungstechnik beschreiben und erläutern.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1268,7 +1268,7 @@ Die Schülerinnen und Schüler können
 
 - – berufsspezifische Regelungstechniken erklären und anwendungsbezogen auswählen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1324,7 +1324,7 @@ Die Schülerinnen und Schüler können
 
 - – Berechnungen aus dem Bereich der Mechanik und Antriebstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1346,7 +1346,7 @@ Die Schülerinnen und Schüler können
 
 - – für die Maschinenbautechnik relevante Berechnungen zur Mechanik und Antriebstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1370,7 +1370,7 @@ Die Schülerinnen und Schüler können
 
 - – für die Fahrzeugbautechnik relevante Berechnungen zur Elektrotechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1396,7 +1396,7 @@ Die Schülerinnen und Schüler können
 
 - – Berechnungen aus den Bereichen der Bauphysik und Haustechnik durchführen und erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1422,7 +1422,7 @@ Die Schülerinnen und Schüler können
 
 - – Berechnungen aus dem Bereich der Bauphysik durchführen und erklären.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1444,7 +1444,7 @@ Die Schülerinnen und Schüler können
 
 - – für die Schmiedetechnik relevante Berechnungen zur Mechanik und Antriebstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1468,7 +1468,7 @@ Die Schülerinnen und Schüler können
 
 - – werkzeugbautechnische Berechnungen durchführen und die Ergebnisse interpretieren.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1492,7 +1492,7 @@ Die Schülerinnen und Schüler können
 
 - – Vorwärm- und Zwischenlagentemperaturen bei zur Aufhärtung neigenden Werkstoffen unter Einbeziehung von schweißspezifischen Formeln und Diagrammen berechnen bzw. bestimmen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1514,7 +1514,7 @@ Die Schülerinnen und Schüler können
 
 - – für die Zerspanungstechnik relevante Berechnungen zur Mechanik und Antriebstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1530,7 +1530,7 @@ Zusätzliche Spezifikationen für das Spezialmodul Automatisierungstechnik:
 
 Die Schülerinnen und Schüler können Materialbedarfs- und Zeitaufwandsberechnungen für Werkstücke durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1546,7 +1546,7 @@ Zusätzliche Spezifikationen für das Spezialmodul Designtechnik:
 
 Die Schülerinnen und Schüler können den Materialbedarfs- und Zeitaufwandsberechnungen für Werkstücke durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1562,7 +1562,7 @@ Zusätzliche Spezifikationen für das Spezialmodul Konstruktionstechnik:
 
 Die Schülerinnen und Schüler können den Materialbedarfs- und Zeitaufwandsberechnungen für Metallkonstruktionen durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1578,7 +1578,7 @@ Zusätzliche Spezifikationen für das Spezialmodul Prozess- und Fertigungstechni
 
 Die Schülerinnen und Schüler können Materialbedarfs- und Zeitaufwandsberechnungen für Werkstücke durchführen, die Materialkosten berechnen sowie die Ergebnisse auf Plausibilität überprüfen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1600,7 +1600,7 @@ Die Schülerinnen und Schüler können
 
 - – Berechnungen aus dem Bereich der CNC-Technik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1616,7 +1616,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Maschinenbautechnik:
 
 Die Schülerinnen und Schüler können für die Maschinenbautechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1632,7 +1632,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Metallbau- und Blechtechnik:
 
 Die Schülerinnen und Schüler können für die Metallbau- und Blechtechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1648,7 +1648,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Stahlbautechnik:
 
 Die Schülerinnen und Schüler können für die Stahlbautechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1664,7 +1664,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Werkzeugbautechnik:
 
 Die Schülerinnen und Schüler können für die Werkzeugbautechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
@@ -1680,7 +1680,7 @@ Zusätzliche Spezifikationen für das Hauptmodul Zerspanungstechnik:
 
 Die Schülerinnen und Schüler können für die Zerspanungstechnik relevante Berechnungen aus der Automatisierungstechnik durchführen.
 
-Die Schülerinnen und Schüler der Leistungsgruppe mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
+Die Schülerinnen und Schüler des Leistungsniveaus mit vertieftem Bildungsangebot sowie jene, die sich auf die Berufsreifeprüfung vorbereiten, können zusätzlich komplexe Aufgaben zu einzelnen Lehrstoffinhalten lösen.
 
 ### Lehrstoff:
 
