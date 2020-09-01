@@ -8,23 +8,23 @@ Der Lehrplan der Sonderschule für blinde Kinder ist ein Lehrplan mit Rahmenchar
 
 Der Lehrplan umfasst acht Schulstufen, welche in die Grundstufe I einschließlich der Vorschulstufe, die Grundstufe II und die Sekundarstufe I gegliedert sind, und enthält folgende Abschnitte:
 
-- - Präambel;
+- – Präambel;
 
-- - Pädagogische Ausgangslage;
+- – Pädagogische Ausgangslage;
 
-- - Allgemeines Bildungsziel;
+- – Allgemeines Bildungsziel;
 
-- - Allgemeine Bestimmungen;
+- – Allgemeine Bestimmungen;
 
-- - Allgemeine didaktische Grundsätze;
+- – Allgemeine didaktische Grundsätze;
 
-- - Stundentafeln;
+- – Stundentafeln;
 
-- - Lehrpläne für den Religionsunterricht;
+- – Lehrpläne für den Religionsunterricht;
 
-- - Bildungs- und Lehraufgaben sowie Lehrstoff und didaktische Grundsätze der blindenspezifischen verbindlichen Übungen;
+- – Bildungs- und Lehraufgaben sowie Lehrstoff und didaktische Grundsätze der blindenspezifischen verbindlichen Übungen;
 
-- - Ergänzende Ausführungen zu den Pflichtgegenständen, den verbindlichen und unverbindlichen Übungen sowie den Freigegenständen der Vorschulstufe, Grundschule und Hauptschule.
+- – Ergänzende Ausführungen zu den Pflichtgegenständen, den verbindlichen und unverbindlichen Übungen sowie den Freigegenständen der Vorschulstufe, Grundschule und Mittelschule.
 
 Für blinde bzw. hochgradig sehbehinderte Schülerinnen und Schüler, die eine zusätzliche Behinderung aufweisen, ist der Lehrplan einer Sonderschule anderer Art sinngemäß anzuwenden, wobei die Bestimmungen der nach den Behinderungsarten in Betracht kommenden Sonderschullehrpläne soweit als möglich heranzuziehen sind.
 
@@ -52,23 +52,23 @@ Die Nutzung von blindenspezifischen Informations- und Kommunikationstechnologien
 
 Der Lehrplan wird von folgenden Leitprinzipien getragen:
 
-- - die Schulung der Sinne insbesondere durch Tasterziehung und Hörerziehung;
+- – die Schulung der Sinne insbesondere durch Tasterziehung und Hörerziehung;
 
-- - die Entwicklung und Förderung des Körperschemas, der Körperkoordination und der taktil-kinästhetischen Fähigkeiten;
+- – die Entwicklung und Förderung des Körperschemas, der Körperkoordination und der taktil-kinästhetischen Fähigkeiten;
 
-- - Anwendung der Prinzipien von Low Vision bei hochgradig sehbehinderten Schülerinnen und Schülern;
+- – Anwendung der Prinzipien von Low Vision bei hochgradig sehbehinderten Schülerinnen und Schülern;
 
-- - die Förderung von lebenspraktischen Fertigkeiten;
+- – die Förderung von lebenspraktischen Fertigkeiten;
 
-- - Einbindung der Prinzipien von Orientierung und Mobilität;
+- – Einbindung der Prinzipien von Orientierung und Mobilität;
 
-- - die Anwendung blindenspezifischer Schriftsysteme;
+- – die Anwendung blindenspezifischer Schriftsysteme;
 
-- - die Anwendung sehbehinderten- bzw. blindenspezifischer Hilfsmittel;
+- – die Anwendung sehbehinderten- bzw. blindenspezifischer Hilfsmittel;
 
-- - die Förderung der Kommunikation und Interaktion;
+- – die Förderung der Kommunikation und Interaktion;
 
-- - die Überwindung bestehender Hemmnisse und Abhängigkeiten.
+- – die Überwindung bestehender Hemmnisse und Abhängigkeiten.
 
 Neben der Schaffung sehgeschädigtengerechter Rahmenbedingungen des Unterrichts, die einen adäquaten Erwerb der Bildungsinhalte gewährleisten und der Einbeziehung des Umfelds in die Unterrichtsgestaltung soll eine geeignete Vorbereitung auf künftige Lebenssituationen erfolgen. Dieses Bildungsziel wird insbesondere durch die Zusammenarbeit mit den Erziehungsberechtigten sowie anderen relevanten schulischen und außerschulischen Einrichtungen angestrebt.
 
@@ -126,19 +126,19 @@ Im Sinne des § 17 Abs. 1 des Schulunterrichtsgesetzes ist unterrichtliches Plan
 
 Der Lehrplan dient der Lehrerin bzw. dem Lehrer bei der Planung als Grundlage für
 
-- - die Konkretisierung des allgemeinen Bildungsziels, der besonderen Bildungsaufgaben und fachübergreifenden Lernbereiche sowie der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände;
+- – die Konkretisierung des allgemeinen Bildungsziels, der besonderen Bildungsaufgaben und fachübergreifenden Lernbereiche sowie der Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände;
 
-- - die Konkretisierung und Auswahl der Lehrstoffe;
+- – die Konkretisierung und Auswahl der Lehrstoffe;
 
-- - die zeitliche Verteilung und Gewichtung der Ziele und Lehrstoffe;
+- – die zeitliche Verteilung und Gewichtung der Ziele und Lehrstoffe;
 
-- - die Festlegung der Methoden (Unterrichtsgliederung, Sozial- und Arbeitsformen, Projekte, Differenzierungsmaßnahmen und Ähnliches) und Medien des Unterrichts;
+- – die Festlegung der Methoden (Unterrichtsgliederung, Sozial- und Arbeitsformen, Projekte, Differenzierungsmaßnahmen und Ähnliches) und Medien des Unterrichts;
 
-- - die Eröffnung von vielfältigen Zugängen zum Wissen;
+- – die Eröffnung von vielfältigen Zugängen zum Wissen;
 
-- - die Schaffung von Gelegenheiten, Können zu entwickeln und anzuwenden sowie Erfahrungen und Eindrücke zu gewinnen;
+- – die Schaffung von Gelegenheiten, Können zu entwickeln und anzuwenden sowie Erfahrungen und Eindrücke zu gewinnen;
 
-- - die Arbeit mit Individuellen Förderplänen (Allgemeine didaktische Grundsätze Z 5.12).
+- – die Arbeit mit Individuellen Förderplänen (Allgemeine didaktische Grundsätze Z 5.12).
 
 ### Bei der Planung und Durchführung des Unterrichts sind insbesondere folgende Grundsätze zu beachten:
 
@@ -194,19 +194,19 @@ Zum Beobachten, Erkunden und Klären von Sachverhalten kommt den unmittelbaren B
 
 Um den Unterricht in der Grundstufe I und II kindgemäß, lebendig und anregend zu gestalten, soll die Lehrerin bzw. der Lehrer verschiedene Lernformen ermöglichen. Ausgehend von den eher spielorientierten Lernformen der vorschulischen Zeit soll zu bewusstem, selbstständigem, zielorientiertem Lernen hingeführt werden. Dieses Lernen kann durch folgende grundschulgemäße Formen gefördert werden:
 
-- - Lernen im Spiel;
+- – Lernen im Spiel;
 
-- - offenes Lernen;
+- – offenes Lernen;
 
-- - projektorientiertes Lernen;
+- – projektorientiertes Lernen;
 
-- - entdeckendes Lernen;
+- – entdeckendes Lernen;
 
-- - informierendes Lernen;
+- – informierendes Lernen;
 
-- - wiederholendes und übendes Lernen;
+- – wiederholendes und übendes Lernen;
 
-- - usw.
+- – usw.
 
 ### e) Lerngesetzmäßigkeiten und Lerntechniken
 
@@ -224,15 +224,15 @@ Der Schule sind viele Bildungs- und Erziehungsaufgaben gestellt, die nicht einem
 
 Für den Unterricht von blinden bzw. hochgradig sehbehinderten Schülerinnen und Schülern sind folgende Bereiche von besonderer Bedeutung:
 
-- - Sinnesschulung (zB Tasterziehung, Hörerziehung);
+- – Sinnesschulung (zB Tasterziehung, Hörerziehung);
 
-- - Training der lebenspraktischen Fertigkeiten;
+- – Training der lebenspraktischen Fertigkeiten;
 
-- - Orientierung und Mobilität;
+- – Orientierung und Mobilität;
 
-- - Low Vision;
+- – Low Vision;
 
-- - Anwenden blindenspezifischer Hilfsmittel und Schriftsysteme.
+- – Anwenden blindenspezifischer Hilfsmittel und Schriftsysteme.
 
 In der Sekundarstufe I ist für die Umsetzung des fächerverbindenden Unterrichts zu beachten, dass im Rahmen ihres Fachunterrichts mögliche, die Fächergrenzen überschreitende Sinnzusammenhänge herzgestellt werden. Die Organisation des nach Fächern getrennten Unterrichts bleibt hier bestehen.
 
@@ -240,25 +240,25 @@ Bei fächerübergreifender Unterrichtsgestaltung steht ein komplexes, meist lebe
 
 ### 4.6 Entscheidungsfreiräume im Lehrplan – Methodenfreiheit und Methodengerechtheit
 
-Der Rahmencharakter des Lehrplanes ermöglicht der Lehrerin bzw. dem Lehrer Entscheidungsfreiräume hinsichtlich der Auswahl und Gewichtung, der zeitlichen Verteilung, der Konkretisierung und Strukturierung der Lehrstoffe sowie hinsichtlich der Festlegung der Unterrichtsmethoden und -mittel nach verschiedenen didaktischen Gesichtspunkten. Durch die Anwendung von Lehrplanteilen verschiedener Schulstufen bzw. von Lehrplänen verschiedener Schularten (Volksschule, Hauptschule, Sonderschule) gemäß § 17 Abs. 4 des Schulunterrichtsgesetzes erwächst der Lehrerin bzw. dem Lehrer eine verantwortungsvolle Aufgabe zur Sicherung der Kontinuität der individuellen Lernentwicklung.
+Der Rahmencharakter des Lehrplanes ermöglicht der Lehrerin bzw. dem Lehrer Entscheidungsfreiräume hinsichtlich der Auswahl und Gewichtung, der zeitlichen Verteilung, der Konkretisierung und Strukturierung der Lehrstoffe sowie hinsichtlich der Festlegung der Unterrichtsmethoden und -mittel nach verschiedenen didaktischen Gesichtspunkten. Durch die Anwendung von Lehrplanteilen verschiedener Schulstufen bzw. von Lehrplänen verschiedener Schularten (Volksschule, Mittelschule, Sonderschule) gemäß § 17 Abs. 4 des Schulunterrichtsgesetzes erwächst der Lehrerin bzw. dem Lehrer eine verantwortungsvolle Aufgabe zur Sicherung der Kontinuität der individuellen Lernentwicklung.
 
 Aus der Entscheidungsfreiheit der Lehrerin bzw. des Lehrers hinsichtlich seiner Unterrichtsarbeit erwächst die pädagogische und didaktische Verantwortung. Wahl und Anwendung von Unterrichtsmethoden sind zudem eine schöpferische Leistung.
 
 Für die Auswahl und Gewichtung der Lehrstoffe innerhalb der einzelnen Pflichtgegenstände, verbindlichen und unverbindlichen Übungen ist Ausgewogenheit anzustreben; soziale, emotionale, intellektuelle und körperliche Bildung stehen in engem Zusammenhang und sind daher entsprechend zu berücksichtigen. Außerdem sollen bei der Auswahl und Gewichtung der Lehrstoffe und Unterrichtsmittel beachtet werden:
 
-- - die Berücksichtigung des Lernstandes der Klasse im Allgemeinen sowie einzelner Schülerinnen und Schüler im Besonderen;
+- – die Berücksichtigung des Lernstandes der Klasse im Allgemeinen sowie einzelner Schülerinnen und Schüler im Besonderen;
 
-- - die Berücksichtigung des sozialen und kulturellen Umfeldes des Kindes und der Schule sowie aktueller Anlässe;
+- – die Berücksichtigung des sozialen und kulturellen Umfeldes des Kindes und der Schule sowie aktueller Anlässe;
 
-- - das Vermeiden von Überlastungen bzw. Überforderungen der Schülerin bzw. des Schülers durch zu umfangreiche, verfrühte oder zu komprimierte Anforderungen, die sowohl der notwendigen Vertiefung und Verinnerlichung von Lern- und Bildungsinhalten als auch einer ausgewogenen Persönlichkeitsentwicklung hinderlich sind;
+- – das Vermeiden von Überlastungen bzw. Überforderungen der Schülerin bzw. des Schülers durch zu umfangreiche, verfrühte oder zu komprimierte Anforderungen, die sowohl der notwendigen Vertiefung und Verinnerlichung von Lern- und Bildungsinhalten als auch einer ausgewogenen Persönlichkeitsentwicklung hinderlich sind;
 
-- - die Berücksichtigung exemplarischer Lehrstoffe, das heißt solcher Inhalte, die in besonderer Weise geeignet erscheinen, grundlegende und bedeutsame Einsichten und Erkenntnisse, Fertigkeiten und Fähigkeiten, Erfahrungen und Erlebnisse auf andere Sachverhalte zu übertragen;
+- – die Berücksichtigung exemplarischer Lehrstoffe, das heißt solcher Inhalte, die in besonderer Weise geeignet erscheinen, grundlegende und bedeutsame Einsichten und Erkenntnisse, Fertigkeiten und Fähigkeiten, Erfahrungen und Erlebnisse auf andere Sachverhalte zu übertragen;
 
-- - das Nutzen moderner Kommunikations- und Informationstechniken (nach Maßgabe der ausstattungsmäßigen Gegebenheiten an der Schule).
+- – das Nutzen moderner Kommunikations- und Informationstechniken (nach Maßgabe der ausstattungsmäßigen Gegebenheiten an der Schule).
 
 ### 4.7 Zusammenarbeit mit Erziehungsberechtigten, schulischen und außerschulischen Einrichtungen
 
-Während der gesamten Schullaufbahn der Kinder und Jugendlichen kommt der Zusammenarbeit mit den Erziehungsberechtigten, dem schulpsychologischen Dienst, der Schulärztin bzw. dem Schularzt, der Fachärztin bzw. dem Facharzt, anderen Lehrerinnen und Lehrern sowie mit den Sonderpädagogischen Zentren zu. Zusätzliche wertvolle Hilfestellungen können gegebenenfalls durch andere schulische sowie außerschulische Einrichtungen für blinde und sehbehinderte Menschen erfolgen.
+Während der gesamten Schullaufbahn der Kinder und Jugendlichen kommt der Zusammenarbeit mit den Erziehungsberechtigten, dem schulpsychologischen Dienst, der Schulärztin bzw. dem Schularzt, der Fachärztin bzw. dem Facharzt, anderen Lehrerinnen und Lehrern sowie mit den Diversitätsmanagerinnen und Diversitätsmanagern in der Bildungsregion große Bedeutung zu. Zusätzliche wertvolle Hilfestellungen können gegebenenfalls durch andere schulische sowie außerschulische Einrichtungen für blinde und sehbehinderte Menschen erfolgen.
 
 Im Hinblick auf die vielfältigen Aufgaben der Sonderschule für blinde Kinder ist der enge Kontakt zwischen Lehrerin bzw. Lehrer und Erziehungsberechtigten besonders wichtig. Lehrerinnen bzw. Lehrer und Erziehungsberechtigten sollten insbesondere über Maßnahmen beraten, die erforderlich sind, um eine bestmögliche Förderung der Kinder und Jugendlichen sicherzustellen. Diese Zusammenarbeit wird in besonderem Maße gefördert, wenn die Erziehungsberechtigten auch an der Gestaltung schulischer Aktivitäten mitwirken.
 
@@ -268,7 +268,7 @@ Hiebei hat die Lehrerin bzw. der Lehrer besonders in der Vorschulstufe die Erzie
 
 Bei der gemeinsamen Führung von Schulstufen der Grundstufe I sind erforderlichenfalls der Lehrplan der Vorschulstufe und der Lehrplan der darauf folgenden höheren Schulstufen der Grundstufe II flexibel bzw. individuell auszuschöpfen. Das erfordert einen intensiven Kontakt zu Erziehungsberechtigten, im Besonderen, wenn ein Kind für das Durchlaufen der Grundstufe I drei Jahre benötigt. Durch die Zusammenarbeit zwischen Lehrerinnen und Lehrern und Erziehungsberechtigte können unterschiedliche Erwartungen und Anforderungen an das Kind durchschaubar und daraus resultierende Belastungen reduziert werden. Für die Erziehungs- und Unterrichtsarbeit der Lehrerin bzw. des Lehrers kann es eine große Hilfe sein, wenn die Erziehungsberechtigten Aufschlüsse über das Kind geben.
 
-Für die individuelle Förderung der Kinder in der Vorschulstufe sowie in den weiteren Schulstufen ist auch die Kooperation der Lehrerin bzw. des Lehrers mit anderen Einrichtungen wie zB Frühfördereinrichtungen, dem Kindergarten, dem zuständigen Sonderpädagogischen Zentrum sowie Augenärzten oder dem Schulpsychologischen Dienst erforderlich.
+Für die individuelle Förderung der Kinder in der Vorschulstufe sowie in den weiteren Schulstufen ist auch die Kooperation der Lehrerin bzw. des Lehrers mit anderen Einrichtungen wie zB Frühfördereinrichtungen, dem Kindergarten, den zuständigen Diversitätsmanagerinnen und Diversitätsmanagern der Bildungsregion sowie Augenärzten oder dem Schulpsychologischen Dienst erforderlich.
 
 ### 4.8 Schuleintritt
 
@@ -276,19 +276,19 @@ Einer pädagogischen Gestaltung der Schuleingangsphase kommt besondere Bedeutung
 
 Beim Schuleintritt eines blinden bzw. hochgradig sehbehinderten Kindes sind folgende Maßnahmen besonders zu beachten:
 
-- - die Einbeziehung von Personen und Institutionen des sozialen Umfeldes zur Abklärung des Entwicklungsstandes, der individuellen Lebensumstände sowie der besonderen Bedürfnisse des Kindes;
+- – die Einbeziehung von Personen und Institutionen des sozialen Umfeldes zur Abklärung des Entwicklungsstandes, der individuellen Lebensumstände sowie der besonderen Bedürfnisse des Kindes;
 
-- - die Arbeit mit Individuellen Fördeplänen (Allgemeine didaktische Grundsätze Z 5.12);
+- – die Arbeit mit Individuellen Fördeplänen (Allgemeine didaktische Grundsätze Z 5.12);
 
-- - interdisziplinäre Zusammenarbeit;
+- – interdisziplinäre Zusammenarbeit;
 
-- - geeigneter Sitzplatz, Raumakustik, Tageslichtbeleuchtung;
+- – geeigneter Sitzplatz, Raumakustik, Tageslichtbeleuchtung;
 
-- - Feststellung des Bedarfs an erforderlichen Hilfsmitteln;
+- – Feststellung des Bedarfs an erforderlichen Hilfsmitteln;
 
-- - enge Zusammenarbeit mit den Erziehungsberechtigten;
+- – enge Zusammenarbeit mit den Erziehungsberechtigten;
 
-- - Kontaktaufnahme der einschreibenden Schule mit dem zuständigen Sonderpädagogischen Zentrum (im Fall von Integrationsschülerinnen bzw. Integrationsschülern).
+- – Kontaktaufnahme der einschreibenden Schule mit den zuständigen Diversitätsmanagerinnen und Diversitätsmanagern der Bildungsregion (im Fall von Integrationsschülerinnen bzw. Integrationsschülern).
 
 In den ersten Schultagen und Schulwochen erwirbt das Kind wichtige Orientierungen für künftiges Leben und Lernen. Das Kind soll Zeit und Gelegenheit haben, seine Mitschülerinnen und Mitschüler kennen zu lernen und zu ihnen wie zur Lehrerin bzw. zum Lehrer positive Kontakte herzustellen. Es soll mit dem Schulhaus und der Zeiteinteilung in der Schule vertraut werden.
 
@@ -302,7 +302,7 @@ Derartige Ziele werden nur dann erreichbar sein, wenn im Sinne der Schulpartners
 
 ### 4.9 Schulübertritt
 
-In Anbetracht eines bevorstehenden Schulübertritts eines blinden bzw. hochgradig sehbehinderten Kindes nach der vierten Schulstufe ist der sonderpädagogische Förderbedarf zu überprüfen, um die daraus resultierenden Fördermaßnahmen entsprechend anzupassen. Im Sinne eines nahtlosen Übergangs ist mit den Erziehungsberechtigten sowie mit anderen schulischen und außerschulischen Einrichtungen (zB dem zuständigen Sonderpädagogischen Zentrum) eine intensive Zusammenarbeit anzustreben.
+In Anbetracht eines bevorstehenden Schulübertritts eines blinden bzw. hochgradig sehbehinderten Kindes nach der vierten Schulstufe ist der sonderpädagogische Förderbedarf zu überprüfen, um die daraus resultierenden Fördermaßnahmen entsprechend anzupassen. Im Sinne eines nahtlosen Übergangs ist mit den Erziehungsberechtigten sowie mit anderen schulischen und außerschulischen Einrichtungen (zB den zuständigen Diversitätsmanagerinnen und Diversitätsmanagern der Bildungsregion) eine intensive Zusammenarbeit anzustreben.
 
 Möglichst häufige Kommunikation zwischen den Lehrerinnen und Lehrern sowie den Erziehungsberechtigten kann unterschiedliche individuelle und behinderungsspezifische Bedürfnisse sowie Lern- und Erziehungsmuster durchschaubar machen und daraus resultierende Belastungen der Kinder abbauen.
 
@@ -318,7 +318,7 @@ In Abschluss- und Austrittsphasen ist eine Vorbereitung auf zukünftige Arbeits-
 
 Durch eine rechtzeitige und systematische Berufswahlvorbereitung werden die Jugendlichen befähigt, ihre individuellen Fähigkeiten und Fertigkeiten einzuschätzen und Kompetenzen, Qualifikationen, Neigungen und Interessen zu erkennen. Berufsorientierung und Berufsvorbereitung im Rahmen der sonderpädagogischen Förderung beinhalten eine Auseinandersetzung mit den Anforderungen in Ausbildung und Beruf auf der Grundlage realistischer Perspektiven.
 
-Bei der Vorbereitung auf die berufliche Integration ist eine enge Zusammenarbeit mit Einrichtungen zur Berufseingliederung, Ausbildungsbetrieben und den zuständigen Sonderpädagogischen Zentren bzw. einschlägigen Beratungsstellen notwendig.
+Bei der Vorbereitung auf die berufliche Integration ist eine enge Zusammenarbeit mit Einrichtungen zur Berufseingliederung, Ausbildungsbetrieben und den zuständigen Diversitätsmanagerinnen und Diversitätsmanagern der Bildungsregion bzw. einschlägigen Beratungsstellen notwendig.
 
 ### 4.11 Öffnung der Schule
 
@@ -334,7 +334,7 @@ Der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit anderen Ersts
 
 Eine detaillierte Berücksichtigung der zum Teil sehr unterschiedlichen Vorkenntnisse der Schülerinnen bzw. der Schüler in der Zweitsprache Deutsch kann nicht im Lehrplan, sondern nur auf der Ebene der klassenbezogenen Jahresplanung unter Berücksichtigung des jeweiligen lernorganisatorischen Modells, das an der Schule verwirklicht wird, erfolgen.
 
-Der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch“ ist nicht nach Schulstufen gegliedert. Er versteht sich als ein mehrjähriges Lernkonzept, das von Schülerinnen bzw. Schülern mit keinen oder mit nur geringen sprachlichen Vorkenntnissen in Deutsch jeweils vom Beginn an durchlaufen wird (unabhängig von der Schulstufe, in die die Schülerin bzw. der Schüler eingestuft wird), das bei bestehenden Vorkenntnissen aber auch in Teilzeitbereichen übersprungen werden kann.
+Der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch“ ist nicht nach Schulstufen gegliedert. Er versteht sich als ein mehrjähriges Lernkonzept, das von Schülerinnen bzw. Schülern mit mangelhaften Sprachkenntnissen in Deutsch jeweils vom Beginn an durchlaufen wird (unabhängig von der Schulstufe, in die die Schülerin bzw. der Schüler eingestuft wird), das bei bestehenden Vorkenntnissen aber auch in Teilzeitbereichen übersprungen werden kann.
 
 Der Lehrplan-Zusatz „Deutsch für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch“ ist im Wesentlichen als Differenzierungs- und Individualisierungshilfe für einen Unterricht zu verstehen, der sich immer auch an den Lernzielen und Vermittlungsformen des allgemeinen Lehrplanes für Deutsch orientiert. Dies ist schon allein deshalb erforderlich, weil Schülerinnen bzw. Schüler mit nichtdeutscher Muttersprache in vielen Fällen in einem mehr oder weniger großen Ausmaß am Unterricht in „Deutsch, Lesen, Schreiben“ bzw. „Deutsch, Lesen“ teilnehmen bzw. in diesen immer wieder einbezogen werden. Die unterrichtspraktische Verklammerung zwischen einzelnen Teilbereichen des Lehrplanes für Deutsch mit jenen des Lehrplan-Zusatzes wird mit zunehmender Lernzeit wachsen und zu fließenden Übergängen führen.
 
@@ -344,33 +344,33 @@ Gender Mainstreaming bedeutet, bei allen gesellschaftlichen Vorhaben die untersc
 
 Der Begriff Gender soll sichtbar machen,
 
-- - dass unsere Vorstellungswelt, unsere Sprache und unsere Gesellschaftsstrukturen durch das Denken in zwei Geschlechtern geprägt sind;
+- – dass unsere Vorstellungswelt, unsere Sprache und unsere Gesellschaftsstrukturen durch das Denken in zwei Geschlechtern geprägt sind;
 
-- - dass Geschlecht nicht nur biologisch definiert ist, sondern ebenso eine soziale und kulturelle Kategorie darstellt, die historisch gewachsen, veränderbar und politisch gestaltbar ist;
+- – dass Geschlecht nicht nur biologisch definiert ist, sondern ebenso eine soziale und kulturelle Kategorie darstellt, die historisch gewachsen, veränderbar und politisch gestaltbar ist;
 
-- - dass die Verhältnisse zwischen den Geschlechtern nicht von der Natur vorgegeben, sondern gesellschaftlich konstruiert sind und damit nicht statisch sondern veränderbar sind;
+- – dass die Verhältnisse zwischen den Geschlechtern nicht von der Natur vorgegeben, sondern gesellschaftlich konstruiert sind und damit nicht statisch sondern veränderbar sind;
 
-- - dass das soziale und kulturelle Geschlecht täglich in den Beziehungen zwischen den Menschen, Organisationen und Institutionen hergestellt wird;
+- – dass das soziale und kulturelle Geschlecht täglich in den Beziehungen zwischen den Menschen, Organisationen und Institutionen hergestellt wird;
 
-- - dass gesellschaftliche und politische Entscheidungen unterschiedliche Auswirkungen auf Männer und Frauen, Buben und Mädchen haben; die Genderperspektive richtet den Blick auf beide Geschlechter und nimmt sie in ihrer Unterschiedlichkeit wahr.
+- – dass gesellschaftliche und politische Entscheidungen unterschiedliche Auswirkungen auf Männer und Frauen, Buben und Mädchen haben; die Genderperspektive richtet den Blick auf beide Geschlechter und nimmt sie in ihrer Unterschiedlichkeit wahr.
 
 Mit Gender Mainstreaming sind daher folgende inhaltliche Anliegen verbunden:
 
-- - Bewusstmachung von geschlechtsspezifischer Sozialisation durch Familie, Schule, Medien und Arbeitswelt sowie von Auswirkungen dieser Sozialisation auf die Ausbildungs- und Berufswahl, Lebensplanung, Freizeitgestaltung und das eigene Denken und Verhalten;
+- – Bewusstmachung von geschlechtsspezifischer Sozialisation durch Familie, Schule, Medien und Arbeitswelt sowie von Auswirkungen dieser Sozialisation auf die Ausbildungs- und Berufswahl, Lebensplanung, Freizeitgestaltung und das eigene Denken und Verhalten;
 
-- - Wahrnehmung von Ursachen und Formen geschlechtsspezifischer Arbeitsteilung im Privatbereich und in der Arbeitswelt und der damit verbundenen Berufschancen und Arbeitsbedingungen;
+- – Wahrnehmung von Ursachen und Formen geschlechtsspezifischer Arbeitsteilung im Privatbereich und in der Arbeitswelt und der damit verbundenen Berufschancen und Arbeitsbedingungen;
 
-- - Erkennen möglicher Beiträge zur Tradierung und Verfestigung von Rollenklischees im Lebensfeld Schule;
+- – Erkennen möglicher Beiträge zur Tradierung und Verfestigung von Rollenklischees im Lebensfeld Schule;
 
-- - Reflexion des eigenen Verhaltens, der Interaktionen im Unterricht, des täglichen Umgangs miteinander und der eigenen Geschlechtsrollenvorstellungen;
+- – Reflexion des eigenen Verhaltens, der Interaktionen im Unterricht, des täglichen Umgangs miteinander und der eigenen Geschlechtsrollenvorstellungen;
 
-- - Bewusst machen von alltäglichen Formen von Gewalt und Sexismus, sowie Aufzeigen von Möglichkeiten der Prävention und Intervention;
+- – Bewusst machen von alltäglichen Formen von Gewalt und Sexismus, sowie Aufzeigen von Möglichkeiten der Prävention und Intervention;
 
-- - Förderung der Bereitschaft zum Abbau von geschlechtsspezifischen Vorurteilen sowie Förderung des partnerschaftlichen Verhaltens von Buben und Mädchen, Frauen und Männern.
+- – Förderung der Bereitschaft zum Abbau von geschlechtsspezifischen Vorurteilen sowie Förderung des partnerschaftlichen Verhaltens von Buben und Mädchen, Frauen und Männern.
 
 ### 4.14 Schulautonome Lehrplanbestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) sind in der 1. bis 4. Schulstufe im Bereich der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der verbindlichen Übung „Lebende Fremdsprache“ und der unverbindlichen Übungen vorgesehen. Die Gesamtwochenstundenzahl für die einzelnen Schulstufen ist in einem Rahmen vorgegeben. Innerhalb dieses Rahmens können in den einzelnen Pflichtgegenständen sowie in der verbindlichen Übung „Lebende Fremdsprache“ die Wochenstunden pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens zwei Wochenstunden, erhöht bzw. verringert werden. Eine Verringerung des Stundenausmaßes im Pflichtgegenstand „Bewegung und Sport“ ist nicht zulässig. Die gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1b des Schulorganisationsgesetzes) sind in der 1. bis 4. Schulstufe im Bereich der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der verbindlichen Übung „Lebende Fremdsprache“ und der unverbindlichen Übungen vorgesehen. Die Gesamtwochenstundenzahl für die einzelnen Schulstufen ist in einem Rahmen vorgegeben. Innerhalb dieses Rahmens können in den einzelnen Pflichtgegenständen sowie in der verbindlichen Übung „Lebende Fremdsprache“ die Wochenstunden pro Schulstufe um höchstens eine Wochenstunde, insgesamt um höchstens zwei Wochenstunden, erhöht bzw. verringert werden. Eine Verringerung des Stundenausmaßes im Pflichtgegenstand „Bewegung und Sport“ ist nicht zulässig. Die gänzliche Streichung eines Unterrichtsgegenstandes auf einer Schulstufe ist nicht zulässig.
 
 Schulautonome Lehrplanbestimmungen haben sich an der jeweiligen Bedarfs- und Problemsituation in einer Klasse oder Schule an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen zu orientieren und haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 
@@ -394,11 +394,11 @@ Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstan
 
 Bei der Festlegung schulautonomer Lehrplanbestimmungen ist auf Folgendes zu achten:
 
-- - Abstimmung der inhaltlichen Angebote und der angestrebten Kompetenzen mit den Aufgaben des allgemein bildenden Schulwesens bzw. einer Sonderschule und insbesondere mit dem Bildungsziel der Sonderschule für blinde Kinder;
+- – Abstimmung der inhaltlichen Angebote und der angestrebten Kompetenzen mit den Aufgaben des allgemein bildenden Schulwesens bzw. einer Sonderschule und insbesondere mit dem Bildungsziel der Sonderschule für blinde Kinder;
 
-- - Sicherstellung eines breit gefächerten Bildungsangebots, das die Begabungen und Interessen sowie die jeweils erforderlichen speziellen Lernmethoden und Unterstützungsmaßnahmen berücksichtigt;
+- – Sicherstellung eines breit gefächerten Bildungsangebots, das die Begabungen und Interessen sowie die jeweils erforderlichen speziellen Lernmethoden und Unterstützungsmaßnahmen berücksichtigt;
 
-- - Einhaltung der Verfahrensbestimmungen (siehe § 63a des Schulunterrichtsgesetzes).
+- – Einhaltung der Verfahrensbestimmungen (siehe § 63a des Schulunterrichtsgesetzes).
 
 ### 4.15 Betreuungsplan für ganztägige Schulformen
 
@@ -408,37 +408,37 @@ Aufgaben des Betreuungsteils:
 
 Allgemein:
 
-- - Individuelle Interessens- und Begabungsförderung
+- – Individuelle Interessens- und Begabungsförderung
 
-- - Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
+- – Soziales Lernen, Bestärken des Zusammenlebens und Persönlichkeitsbildung
 
-- - sprachliche Förderung
+- – sprachliche Förderung
 
-- - Leseförderung
+- – Leseförderung
 
-- - Förderung des Gesundheitsbewusstseins
+- – Förderung des Gesundheitsbewusstseins
 
 Freizeit:
 
-- - Erholung
+- – Erholung
 
-- - individueller Freiraum
+- – individueller Freiraum
 
-- - Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
+- – Motivation zu körperlicher Bewegung – ergänzende Bewegungseinheiten
 
-- - Förderung der Kreativität
+- – Förderung der Kreativität
 
-- - Anregung zu sinnvoller Freizeitgestaltung
+- – Anregung zu sinnvoller Freizeitgestaltung
 
 Lernzeiten:
 
-- - Förderung der Lernmotivation
+- – Förderung der Lernmotivation
 
-- - Festigung des Unterrichtsertrages
+- – Festigung des Unterrichtsertrages
 
-- - Unterstützung des schulischen Erfolgs
+- – Unterstützung des schulischen Erfolgs
 
-- - Anleitung zu eigenständiger Lernorganisation
+- – Anleitung zu eigenständiger Lernorganisation
 
 Zur Verwirklichung dieser Aufgaben sind folgende Grundsätze zu beachten:
 
@@ -516,21 +516,21 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 
 An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereiche zu berücksichtigen:
 
-- - Physische Fitness durch ausreichende Bewegung, um Bewegungsmangel auszugleichen und die motorische Entwicklung zu unterstützen; insbesondere an jenen Tagen, an denen im Stundenplan kein Unterricht in „Bewegung und Sport“ vorgesehen ist, sind die Angebote im Bereich der Freizeit nach Möglichkeit so zu setzen, dass eine Bewegungseinheit angeboten wird. Dafür sind geeignete und zur Verfügung stehende Außen- und Innenbereiche einzubeziehen.
+- – Physische Fitness durch ausreichende Bewegung, um Bewegungsmangel auszugleichen und die motorische Entwicklung zu unterstützen; insbesondere an jenen Tagen, an denen im Stundenplan kein Unterricht in „Bewegung und Sport“ vorgesehen ist, sind die Angebote im Bereich der Freizeit nach Möglichkeit so zu setzen, dass eine Bewegungseinheit angeboten wird. Dafür sind geeignete und zur Verfügung stehende Außen- und Innenbereiche einzubeziehen.
 
-- - Schulische Kulturarbeit zur Entfaltung von Kreativität und sozialen Kompetenzen: Theater, Instrumentalmusik, Chor, Tanz, Spielpädagogik, Medienpädagogik, Erlebnispädagogik, kreatives Gestalten, Werken, Malen, Zeichnen usw.
+- – Schulische Kulturarbeit zur Entfaltung von Kreativität und sozialen Kompetenzen: Theater, Instrumentalmusik, Chor, Tanz, Spielpädagogik, Medienpädagogik, Erlebnispädagogik, kreatives Gestalten, Werken, Malen, Zeichnen usw.
 
-- - Soziales Lernen: Entwicklung von Kontaktfähigkeit, Toleranz, Konfliktmanagement, Interreligiosität usw. als Beiträge zu Inklusion, Friedenserziehung, Gewaltprävention, politischer Bildung uä. Peer-Mediation kann in das Angebot integriert werden.
+- – Soziales Lernen: Entwicklung von Kontaktfähigkeit, Toleranz, Konfliktmanagement, Interreligiosität usw. als Beiträge zu Inklusion, Friedenserziehung, Gewaltprävention, politischer Bildung uä. Peer-Mediation kann in das Angebot integriert werden.
 
-- - Lesen: Die Kulturtechnik „Lesen“ ist durch eine positive Lesekultur und Leseatmosphäre, ein altersadäquates Literaturangebot und Bibliotheksnutzung zu fördern.
+- – Lesen: Die Kulturtechnik „Lesen“ ist durch eine positive Lesekultur und Leseatmosphäre, ein altersadäquates Literaturangebot und Bibliotheksnutzung zu fördern.
 
-- - Persönlichkeitsbildung: Stärkung von Selbstvertrauen, Selbstwertgefühl, Stärkung des Selbstkonzepts, eigene Stärken und Schwächen erkennen, Umgang mit Gefühlen usw.
+- – Persönlichkeitsbildung: Stärkung von Selbstvertrauen, Selbstwertgefühl, Stärkung des Selbstkonzepts, eigene Stärken und Schwächen erkennen, Umgang mit Gefühlen usw.
 
-- - Geschlechterbewusste Pädagogik: Unterschiedliche Rollen und Verhaltensweisen von Männern und Frauen in unserer Gesellschaft einbeziehen und reflektieren; Stereotypen begegnen und mit entsprechenden Angeboten entgegenwirken.
+- – Geschlechterbewusste Pädagogik: Unterschiedliche Rollen und Verhaltensweisen von Männern und Frauen in unserer Gesellschaft einbeziehen und reflektieren; Stereotypen begegnen und mit entsprechenden Angeboten entgegenwirken.
 
-- - Freizeitverhalten: Ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten führen (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien und Social Media, Lesen).
+- – Freizeitverhalten: Ohne Leistungs- und Konkurrenzdruck zu einem sinnvollen Freizeitverhalten führen (zB spielerische und sportliche Aktivitäten, Umgang mit den Medien und Social Media, Lesen).
 
-- - Erholung: Für die Schülerinnen und Schüler sind Freiräume (in den Außen- und Innenbereichen) und Erholungsphasen zur selbstständigen Ausgestaltung vorzusehen.
+- – Erholung: Für die Schülerinnen und Schüler sind Freiräume (in den Außen- und Innenbereichen) und Erholungsphasen zur selbstständigen Ausgestaltung vorzusehen.
 
 ## 5. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
@@ -540,17 +540,17 @@ Der Unterricht hat sich grundsätzlich an den Voraussetzungen und individuellen 
 
 Partielles oder fehlendes Sehvermögen bedeutet eine andere Wahrnehmung der Umwelt. Für den Unterricht von blinden bzw. hochgradig sehbehinderten Schülerinnen und Schülern bedeutet dies:
 
-- - eine verstärkte Einbeziehung aller vorhandenen Sinne in die Unterrichtsgestaltung;
+- – eine verstärkte Einbeziehung aller vorhandenen Sinne in die Unterrichtsgestaltung;
 
-- - die Anpassung der Arbeitsweisen und eine blindenspezifische Adaptierung der Arbeits- und Anschauungsmittel an die individuellen Bedürfnisse der Schülerinnen und Schüler;
+- – die Anpassung der Arbeitsweisen und eine blindenspezifische Adaptierung der Arbeits- und Anschauungsmittel an die individuellen Bedürfnisse der Schülerinnen und Schüler;
 
-- - eine sorgfältige Aufbereitung, Konkretisierung und Auswahl der Lehrstoffe sowie der Einsatz der erforderlichen blindenspezifischen Methoden;
+- – eine sorgfältige Aufbereitung, Konkretisierung und Auswahl der Lehrstoffe sowie der Einsatz der erforderlichen blindenspezifischen Methoden;
 
-- - Berücksichtigung besonderer sehgeschädigtenspezifischer Bedürfnisse im Bezug auf akustische Bedingungen;
+- – Berücksichtigung besonderer sehgeschädigtenspezifischer Bedürfnisse im Bezug auf akustische Bedingungen;
 
-- - Unterrichtssoftware und elektronische Informationssysteme sollen für Braillezeilen geeignet sein;
+- – Unterrichtssoftware und elektronische Informationssysteme sollen für Braillezeilen geeignet sein;
 
-- - Klassenräume sollen als lernanregende Umwelt gestaltet werden und klar strukturiert sein.
+- – Klassenräume sollen als lernanregende Umwelt gestaltet werden und klar strukturiert sein.
 
 Individualisierung verlangt von den Lehrerinnen und Lehrern, dass sie trotz der vereinheitlichenden Tendenz jedes Klassenunterrichts die Verschiedenartigkeit der Schülerpersönlichkeiten und ihrer Bedingtheiten ernst nehmen und ihnen zu entsprechen versuchen. Dabei werden sie die unterschiedlichen Entwicklungsstufen und Individuallagen der Schülerinnen bzw. der Schüler im Allgemeinen sowie den Grad ihrer jeweiligen Sehschädigung und ihre bisheriger Lernerfahrungen berücksichtigen. Diesen Unterschiedlichkeiten der Kinder soll durch differenzierende und individualisierende Maßnahmen entsprochen werden (siehe Z 5.12).
 
@@ -558,15 +558,15 @@ Bei der Unterrichtsgestaltung ist insbesondere in der Grundstufe I und II darauf
 
 Für die Bewusstmachung und Entwicklung der persönlichen Identität ist es notwendig:
 
-- - die persönliche Auseinandersetzung mit der eigenen Sehbehinderung oder Blindheit zu ermöglichen und zu begleiten;
+- – die persönliche Auseinandersetzung mit der eigenen Sehbehinderung oder Blindheit zu ermöglichen und zu begleiten;
 
-- - die Schülerinnen und Schüler zu ermutigen, ihre persönlichen Bedürfnisse zu artikulieren;
+- – die Schülerinnen und Schüler zu ermutigen, ihre persönlichen Bedürfnisse zu artikulieren;
 
-- - die Entwicklung der Persönlichkeit und Identität als Mensch mit Sehbehinderung oder Blindheit zu unterstützen;
+- – die Entwicklung der Persönlichkeit und Identität als Mensch mit Sehbehinderung oder Blindheit zu unterstützen;
 
-- - für die Schülerinnen und Schüler Gelegenheiten zu schaffen, sich mit dem Leben anderer sehgeschädigter Menschen auseinanderzusetzen und mit ihnen in Kontakt zu treten sowie
+- – für die Schülerinnen und Schüler Gelegenheiten zu schaffen, sich mit dem Leben anderer sehgeschädigter Menschen auseinanderzusetzen und mit ihnen in Kontakt zu treten sowie
 
-- - Möglichkeiten und Grenzen, die durch die Behinderung entstehen bewusst zu machen.
+- – Möglichkeiten und Grenzen, die durch die Behinderung entstehen bewusst zu machen.
 
 ### 5.2 Verstärkter Einsatz aller vorhandenen Sinne
 
@@ -632,7 +632,7 @@ Die Vermittlung von Lerntechniken ist eine unabdingbare Voraussetzung für selbs
 
 ### 5.12 Individualisieren, Differenzieren und Fördern
 
-Schülerinnen und Schüler, die nach dem vorliegenden Lehrplan unterrichtet werden, benötigen eine weit reichende individuelle Förderung unter Berücksichtigung der Auswirkung der Sehbeeinträchtigung auf ihren persönlichen Lebens- und Bildungsweg.
+Schülerinnen und Schüler, die nach dem vorliegenden Lehrplan unterrichtet werden, benötigen eine weitreichende individuelle Förderung unter Berücksichtigung der Auswirkungen der Sehbeeinträchtigung auf ihren persönlichen Lebens- und Bildungsweg.
 
 Um diese Aufgabe bestmöglich erfüllen zu können, hat jede Lehrerin bzw. jeder Lehrer von einer individuellen Planung auszugehen. Individuelle Förderpläne unterstützen eine spezifizierte Planung im Sinne des Differenzierens und Individualisierens. Die Grundlage für die Erstellung derartiger Förderpläne ergibt sich aus den jeweiligen Entwicklungs-, Lern- und Kommunikationsvoraussetzungen der Schülerinnen und Schüler.
 
@@ -644,71 +644,65 @@ Diese Unterschiede müssen erkannt, beachtet und zum Ausgangspunkt für individu
 
 Die Lehrerin bzw. der Lehrer ist angehalten, nicht nur im Förderunterricht vor allem lernschwächeren Schülerinnen bzw. Schülern kontinuierliche Erfolgserlebnisse zu ermöglichen, die eine auf Selbstvertrauen begründete Leistungsbereitschaft entstehen lassen.
 
-Zur Unterstützung von Förderungsmaßnahmen sowie vor schwer wiegenden Entscheidungen soll die Schule beratende Einrichtungen in Anspruch nehmen. Wertvolle Hilfestellung wird dabei vor allem durch den schulpsychologischen Dienst erfolgen.
+Zur Unterstützung von Förderungsmaßnahmen sowie vor schwerwiegenden Entscheidungen soll die Schule beratende Einrichtungen in Anspruch nehmen. Wertvolle Hilfestellung wird dabei vor allem durch den schulpsychologischen Dienst erfolgen.
 
 Aufgabe der Schule ist es, die Schülerinnen und Schüler zur bestmöglichen Entfaltung ihrer individuellen Leistungspotenziale zu führen. Leistungsfähigkeit und besondere Begabungen sind dabei kontinuierlich zu fördern. Differenzierungsmaßnahmen beziehen sich auf Schülergruppen und Individualisierungsmaßnahmen beziehen sich auf die einzelne Schülerin bzw. den einzelnen Schüler.
 
-Für den Unterricht ergeben sich daraus folgende mögliche Aufgabenstellungen bzw. pädagogisch-didaktische Konsequenzen:
+Für den Unterricht ergeben sich daraus folgende mögliche Aufgabenstellungen bzw. pädagogisch- didaktische Konsequenzen:
 
-- - Erstellung von differenzierten Lernangeboten, die individuelle Zugänge und auch immer wieder neue Einstiege und Anreize bieten;
+- – Erstellung von differenzierten Lernangeboten, die individuelle Zugänge und auch immer wieder neue Einstiege und Anreize bieten;
 
-- - Eingehen auf die individuell notwendige Arbeitszeit, auf unterschiedliche Lerntypen, Vorkenntnisse, Vorerfahrungen und kulturelles Umfeld;
+- – Eingehen auf die individuell notwendige Arbeitszeit, auf unterschiedliche Lerntypen sowie auf Vorkenntnisse, Vorerfahrungen und kulturelles Umfeld;
 
-- - Berücksichtigung des unterschiedlichen Betreuungsbedarfs;
+- – Berücksichtigung des unterschiedlichen Betreuungsbedarfs;
 
-- - Bewusst Machen der Stärken und Schwächen im persönlichen Begabungsprofil der Schülerinnen und Schüler, wobei bevorzugt an die Stärken anzuknüpfen ist;
+- – Bewusstmachen der Stärken und Schwächen im persönlichen Begabungsprofil der Schülerinnen und Schüler, wobei bevorzugt an die Stärken anzuknüpfen ist;
 
-- - unterschiedliche Sozialformen;
+- – unterschiedliche Sozialformen;
 
-- - blindenspezifische Medien und Hilfsmittel;
+- – blindenspezifische Medien und Hilfsmittel;
 
-- - unterschiedliche Hilfestellung durch Lehrpersonen und Schülerinnen bzw. Schüler;
+- – unterschiedliche Hilfestellung durch Lehrpersonen und Schülerinnen bzw. Schüler;
 
-- - Entwicklung von Rückmeldeverfahren, ob die Schülerinnen und Schüler tatsächlich ihr individuelles Leistungspotenzial optimal entfalten;
+- – Entwicklung von Rückmeldeverfahren, um festzustellen, ob die Schülerinnen und Schüler tatsächlich ihr individuelles Leistungspotenzial optimal entfalten;
 
-- - Herstellung eines individuell förderlichen Lernklimas und Vermeidung von Demotivation.
+- – Herstellung eines individuell förderlichen Lernklimas und Vermeidung von Demotivation.
 
-### Differenzierung in Deutsch, Mathematik und Lebende Fremdsprache in der Sekundarstufe I
+Differenzierung in Deutsch, Mathematik und Lebende Fremdsprache in der Sekundarstufe I
 
-Die für alle Unterrichtsgegenstände formulierten Aussagen zur Differenzierung und Individualisierung gelten auch für Deutsch, Mathematik und Lebende Fremdsprache. Diesen Unterrichtsgegenständen kommt jedoch insofern im Hinblick auf den weiteren Bildungs- bzw. Ausbildungsweg besondere Bedeutung zu, als Kulturtechniken vermittelt werden und die Kommunikationsfähigkeit erweitert wird.
+Die für alle Unterrichtsgegenstände formulierten Aussagen zur Differenzierung und Individualisierung gelten auch für die differenzierten Unterrichtsgegenstände Deutsch, Mathematik und Lebende Fremdsprache. Diesen Unterrichtsgegenständen kommt im Hinblick auf den weiteren Bildungs- bzw. Ausbildungsweg besondere Bedeutung zu, als Kulturtechniken vermittelt werden, die Kommunikationsfähigkeit erweitert wird und die Übertrittsmöglichkeiten in mittlere und höhere Schulen in besonderem Maße auf die Leistungen in diesen Unterrichtsgegenständen abzielen.
 
-### Bei der Führung von Leistungsgruppen ist zu beachten:
+In den differenzierten Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erfolgt ab der 6. Schulstufe im Kernbereich eine Unterscheidung nach den beiden Leistungsniveaus „Standard“ und „Standard AHS“, wobei das Leistungsniveau „Standard AHS“ dem Leistungsniveau der Unterstufe der allgemein bildenden höheren Schule entspricht. Die Auseinandersetzung mit den grundlegenden Bildungsinhalten im Leistungsniveau „Standard AHS“ ist auf einem höheren Komplexitätsgrad vorzusehen. Der Komplexitätsgrad einer Aufgabenstellung zeigt sich darin, welche Art der Denkleistungen die Aufgabenstellung von Schülerinnen und Schülern fordert und welche Wege der Auseinandersetzung mit der Aufgabenstellung Schülerinnen und Schüler beschreiten, um zu einer Lösung zu kommen. Einen Plan zu entwickeln, Daten und Belege zu verwenden, Lösungswege zu argumentieren sind komplexe Anforderungen und stellen somit einen höheren kognitiven Anspruch dar als das Wiedergeben von Informationen und Fakten oder das Anwenden von einfachen Verfahren. Da komplexe Aufgabenstellungen das strategische und problemlösungsorientierte Denken fördern, sind im Unterricht auch Schülerinnen und Schüler, die dem Leistungsniveau „Standard“ zugeordnet sind, mit komplexen Aufgabenstellungen zu konfrontieren und bei deren Bearbeitung und Bewältigung zu unterstützen.
 
-- - Leistungsdifferenzierung dient der besonderen Förderung der Schülerinnen und Schüler sowie der Sicherstellung der Durchlässigkeit im Schulwesen. Die organisatorische Umsetzung hat sich nach Maßgabe der ausführungsgesetzlichen Bestimmungen ausschließlich an diesen pädagogischen Zielstellungen zu orientieren. Die Stimmigkeit der Einstufung und der Noten ist regelmäßig durch vergleichende Maßnahmen (zB bei den Aufgabenstellungen) abzusichern.
+Ein differenziertes Angebot an grundlegenden und vertiefenden Aufgaben ist grundsätzlich vorzusehen und dient einerseits dem Zugang und der Herausforderung für alle sowie andererseits der Sicherstellung der Durchlässigkeit im Schulwesen. Pädagogische Bemühungen sollen möglichst viele Schülerinnen und Schüler zum Bildungsziel des Leistungsniveaus „Standard AHS“ führen.
 
-- - Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden.
+Die Anforderungen der beiden Leistungsniveaus sind den Schülerinnen und Schülern einsichtig zu machen, vor allem über transparente Beurteilungskriterien mit Bezug zu den zu erwerbenden Kompetenzen. Die Reflexion und Einschätzung des eigenen Leistungsstandes sind zu fördern und es sind den Schülerinnen und Schülern Wege zur Verbesserung ihrer Leistungsfähigkeit zu eröffnen.
 
-- - Die Anforderungen der höchsten Leistungsgruppe haben jenen der Unterstufe der allgemein bildenden höheren Schule zu entsprechen. Die Anforderungen der übrigen Leistungsgruppen sind so zu dimensionieren, dass sich jede Leistungsgruppe nach Möglichkeit um eine Notenstufe von der nächst höheren unterscheidet.
+Ab der 6. Schulstufe ist die Zuordnung der Leistungen der Schülerin oder des Schülers zu den beiden Leistungsniveaus „Standard“ und „Standard AHS“ im Rahmen der Benotung auszuweisen. Die Zuordnung zu den Leistungsniveaus in den einzelnen Pflichtgegenständen erfolgt gemäß den Bestimmungen des § 31b SchUG.
 
-- - Die Einstufung in die einzelnen Leistungsgruppen gemäß § 31b des Schulunterrichtsgesetzes hat nach einem Beobachtungszeitraum zu erfolgen, welcher mindestens zwei Wochen ab Beginn des Unterrichtsjahres und längstens bis zum Ende des ersten Semesters dauert. Eigenständige Leistungsfeststellungen zum Zweck der Einstufung sind dabei nicht zulässig. Allfällige Umstufungen in höhere oder niedrigere Leistungsgruppen sind gemäß § 31c des Schulunterrichtsgesetzes vorzunehmen. Über den aktuellen Stand ihrer Leistungen sind die Schülerinnen und Schüler regelmäßig zu informieren.
+Die Lehrerinnen und Lehrer haben ihre Einschätzung in Bezug auf den Leistungsstand der Schülerinnen und Schüler regelmäßig durch genaue Beobachtung zu aktualisieren, die Differenzierungsmaßnahmen darauf abzustimmen und bei Bedarf eine Neuzuordnung zu einem Leistungsniveau vorzunehmen. Einschätzungen und Prognosen über die Leistungsfähigkeit dürfen nicht bewirken, dass einzelnen Schülerinnen und Schülern Teile des Bildungsangebots vorenthalten werden. Über den aktuellen Stand ihrer Leistungen sind die Schülerinnen und Schüler und deren Erziehungsberechtigte regelmäßig zu informieren (§ 19 Abs. 1a SchUG).
 
-- - Sofern die Leistungsgruppen in getrennten Schülergruppen unterrichtet werden, ist eine zeitlich und inhaltlich genau abgestimmte gemeinsame Grundlage herzustellen, damit die Möglichkeit der Umstufung in eine höhere Leistungsgruppe sichergestellt wird. Die Anforderungen der einzelnen Leistungsgruppen sind den Schülerinnen und Schülern einsichtig zu machen. Ihre Einschätzung des eigenen Leistungsstandes ist zu fördern und es sind ihnen Wege zur Verbesserung ihrer Leistungsfähigkeit zum Zweck der Umstufung in die nächst höhere Leistungsgruppe zu zeigen.
-
-- - Die Förderung in Leistungsgruppen sowie die Umstufungen gemäß § 31c des Schulunterrichtsgesetzes haben insbesondere unter Bedachtnahme auf die Übertrittsmöglichkeiten in mittlere und höhere Schulen zu erfolgen.
-
-- - Der Auftrag zur Differenzierung und Individualisierung kann sich nicht in der Zuordnung zu bestimmten Lerngruppen erschöpfen. Auch der Unterricht in Schülergruppen hat gemäß der oben genannten Grundsätze, die für alle Unterrichtsgegenstände gelten, zu erfolgen, weil die Annahme, es gäbe homogene Niveaus, empirisch nicht zutreffend ist.
-
-- - Grundsätzlich ist für jede Schülerin bzw. für jeden Schüler, die bzw. der nach diesem Lehrplan unterrichtet wir, nach der Analyse der persönlichen sowie der umfeldbezogenen Bedingungen ein individueller Förderplan zu erstellen.
+Die organisatorische Umsetzung hat sich nach Maßgabe der ausführungsgesetzlichen Bestimmungen ausschließlich an diesen pädagogischen Zielstellungen zu orientieren. Grundlage ist dabei der von den Prinzipien der Individualisierung/Personalisierung getragene Unterricht im Klassenverband. Das Lernen der Schülerinnen und Schüler rückt (gegenüber dem Lehren) in den Mittelpunkt des Unterrichts. Dieses didaktische Grundschema wird entscheidend unterstützt, wenn Lehrerinnen und Lehrer im Team unterrichten bzw. zusammenarbeiten.
 
 ### 5.13 Förderunterricht in der Sekundarstufe I
 
-Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes („Frühwarnsystem“) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot bei vorübergehendem Leistungsabfall dar.
+Förderunterricht stellt eine der grundlegenden Maßnahmen im Sinne des § 19 Abs. 3a des Schulunterrichtsgesetzes („Frühwarnsystem“) dar, welche der Zielsetzung folgt, Schülerinnen und Schüler, die von einem Leistungsabfall betroffen oder bedroht sind, vor Schulversagen zu bewahren. Darüber hinaus stellt der Förderunterricht für Schülerinnen und Schüler, die in der Anfangsstufe des betreffenden Pflichtgegenstandes auf Schwierigkeiten stoßen, ein zusätzliches Lernangebot dar.
 
-In Deutsch, Mathematik und Lebende Fremdsprache ist jedenfalls ein Förderunterricht für jene Schülerinnen und Schüler vorzusehen, die
+In die zeitgemäße Förderdidaktik fließen die neuesten Erkenntnisse der Lern- und Motivationsforschung ein. Insbesondere geht es darum, eine individuell passende und andere als die im Unterricht verwendete Herangehensweise zu eröffnen, wenn alle Bemühungen im Rahmen von Differenzierung und Individualisierung/Personalisierung nicht ausreichend waren.
 
-  - a) eines zusätzlichen Lernangebots bedürfen, weil sie die Anforderungen in den wesentlichen Bereichen nur mangelhaft erfüllen oder Umstellungsschwierigkeiten wegen eines Schulwechsels haben;
+Für die Planung und Umsetzung pädagogischer Fördermaßnahmen sind die in der Schule wirkenden Beziehungen (Schüler/in-Schüler/in, Schüler/in-Lehrer/in, Schüler/in-Eltern etc.), die soziale Situation, lernhinderliche Bedingungen oder mögliche Nebenwirkungen zu beachten. Eine gezielte Förderung setzt eine genaue und sensible Beobachtung, am besten durch das gesamte Lehrerteam, voraus. Aus dieser Beobachtung werden Hypothesen über Entwicklungsmöglichkeiten gebildet.
 
-  - b) nach der Einstufung in Leistungsgruppen auf den Übertritt in eine höhere Leistungsgruppe vorbereitet werden sollen oder deren Übertritt in eine niedrigere Leistungsgruppe verhindert werden soll.
+Förderung baut auf den Stärken und Ressourcen und nicht auf Schwächen oder Defiziten auf. Eine Defizitorientierung ermöglicht es nicht, die jeweiligen Schülerinnen und Schüler in ihrer gesamten Situation zu sehen.
 
-Ein Förderunterricht kann im Rahmen der der Schule zur Verfügung stehenden Lehrerwochenstunden in allen Pflichtgegenständen angeboten werden.
+Analog zur Arbeit im differenzierten, individualisierten Regelunterricht im heterogenen Gruppen- oder Klassenverband wird die Arbeit im Förderunterricht ständig beobachtet und reflektiert, um die Fördermaßnahmen gegebenenfalls flexibel weiter zu entwickeln oder neu zu konzipieren.
 
-Der Förderunterricht kann in der 5. bis 8. Schulstufe als Klassen-, Mehrklassen- oder Mehranstaltenkurs geführt werden und ist einem bestimmten Pflichtgegenstand zuzuordnen. Er kann in allen Pflichtgegenständen in Kursform, geblockt oder in den Unterricht des jeweiligen Pflichtgegenstandes integriert durchgeführt werden.
+In Deutsch, Mathematik und Lebende Fremdsprache ist jedenfalls ein Förderunterricht für jene Schülerinnen und Schüler vorzusehen, die eines zusätzlichen Lernangebots bedürfen, um mit dem gesteigerten Grad an Komplexität in Aufgabenstellungen des Leistungsniveaus „Standard AHS“ entsprechend umzugehen. Schülerinnen und Schüler, die nach dem Leistungsniveau „Standard „AHS“ unterrichtet werden, dürfen erst nach nachweislicher Ausschöpfung aller möglichen Fördermaßnahmen dem Leistungsniveau „Standard“ zugeordnet werden (§ 31b Abs. 5 SchUG). Analog sind für Schülerinnen und Schüler, die nach dem Leistungsniveau „Standard“ unterrichtet werden, jedenfalls geeignete Fördermaßnahmen zu ergreifen, wenn sich abzeichnet, dass sie durch eine zusätzliche Förderung die Anforderungen des Leistungsniveaus „Standard AHS“ erfüllen können. Dies entspricht der Aufgabe der Mittelschule, Schülerinnen und Schüler nach Möglichkeit zum Bildungsziel des Leistungsniveaus „Standard AHS zu führen (§21b Abs. 2 SchOG). Ein Förderunterricht kann im Rahmen der der Schule zur Verfügung stehenden Lehrerwochenstunden in allen Pflichtgegenständen angeboten werden.
 
-Für Förderunterricht dürfen in jeder Klasse pro Schuljahr insgesamt 72 Unterrichtsstunden und für jede Schülerin und jeden Schüler 48 Unterrichtsstunden vorgesehen werden.
+Der Förderunterricht kann als Klassen-, Mehrklassen- oder Mehranstaltenkurs geführt werden und ist einem bestimmten Pflichtgegenstand zuzuordnen. Er kann in allen Pflichtgegenständen in Kursform, geblockt oder in den Unterricht des jeweiligen Pflichtgegenstandes integriert durchgeführt werden.
 
-Bezüglich des Förderunterrichts in den leistungsdifferenzierten Pflichtgegenständen siehe Z 5.12 (Individualisieren, Differenzieren und Fördern).
+Für Förderunterricht dürfen in jeder Klasse pro Schuljahr insgesamt 72 Unterrichtsstunden und für jede/n Schüler/in 48 Unterrichtsstunden vorgesehen werden.
 
-Für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch wird auf Z 3 und 4 der Bemerkungen zu den Stundentafeln der Sekundarstufe I verwiesen.
+Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch wird auf Z 4 der Bemerkungen zu den Stundentafeln der Sekundarstufe I verwiesen.
 
 ### 5.14 Soziales Lernen
 
@@ -832,9 +826,9 @@ Blindenspezifische Übungen: Bis zu 80 Jahresstunden, die im Rahmen der zur Verf
 
 | Verbindliche Übungen |
 
-| Blindenspezifische Übungen: - Orientierung und Mobilität - Lebenspraktische Fertigkeiten - Blindenspezifische Schriftsysteme - Anwendung elektronischer Hilfsmittel - Low Vision | 1 | 1 | 1 | 2 |
+| Blindenspezifische Übungen: – Orientierung und Mobilität – Lebenspraktische Fertigkeiten – Blindenspezifische Schriftsysteme – Anwendung elektronischer Hilfsmittel – Low Vision | 1 | 1 | 1 | 2 |
 
-| - Tasterziehung - Hörerziehung | x x | x x | x x | x x |
+| – Tasterziehung – Hörerziehung | x x | x x | x x | x x |
 
 | Lebende Fremdsprache | x | x | 1 | 1 |
 
@@ -912,9 +906,9 @@ Muttersprachlicher Unterricht: Für Schülerinnen und Schüler anderen Erstsprac
 
 - 1. Unterrichtsgegenstände mit einer Wochenstunde können mit zwei Stunden in jeder zweiten Woche während eines ganzen Unterrichtsjahres geführt werden.
 
-- 2. Der Förderunterricht ist als fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf – für Schülerinnen und Schüler, die eines zusätzlichen Lernangebotes bedürfen – anzubieten. Dieser Förderunterricht kann additiv oder integrativ durchgeführt werden. Bei der Feststellung der Förderbedürftigkeit durch die Lehrerin bzw. den Lehrer gemäß § 12 Abs. 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichts, die Art der Förderung (schriftliches Förderkonzept) sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht, anzugeben.
+- 2. Der Förderunterricht ist als fachübergreifende Unterrichtsveranstaltung je Unterrichtsjahr und Klasse bei Bedarf – für Schülerinnen und Schüler, die eines zusätzlichen Lernangebotes bedürfen – anzubieten. Dieser Förderunterricht kann additiv oder integrativ durchgeführt werden. Bei der Feststellung der Förderbedürftigkeit durch die Lehrerin bzw. den Lehrer gemäß § 12 Abs. 6 und 7 des Schulunterrichtsgesetzes sind die voraussichtliche Dauer (Kursdauer) des Förderunterrichts, die Art der Förderung (schriftliches Förderkonzept) sowie der Unterrichtsgegenstand, auf den sich die Förderung bezieht, anzugeben.
 
-- 3. Für außerordentliche Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch kann zum Erwerb der Unterrichtssprache ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen bzw. verbindlichen Übungen als auch mit diesen gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichtes nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist durch Begrenzung des Förderunterrichtes oder durch entsprechende Kürzungen in anderen Unterrichtsgegenständen dafür Sorge zu tragen, dass eine zusätzliche zeitliche Belastung von höchstens drei Wochenstunden nicht überschritten wird. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichtes zulässig.
+(Anm.: Z 3 aufgehoben durch Art. 1 Z 48, BGBl. II Nr. 379/2020)
 
 - 4. Für ordentliche Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch kann bei Bedarf abweichend vom Förderunterricht im Sinne der Z 3 ein besonderer Förderunterricht im Ausmaß von bis zu fünf Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen bzw. verbindlichen Übungen als auch mit diesen gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichtes zulässig. Bei einer drei- bis fünfstündigen Führung dieses Unterrichtes kann für die teilnehmenden Schülerinnen und Schüler eine Kürzung der Gesamtwochenstundenzahl in den Pflichtgegenständen bis zu drei Wochenstunden vorgesehen werden.
 
@@ -1054,7 +1048,7 @@ Muttersprachlicher Unterricht: Für Schülerinnen und Schüler mit nichtdeutsche
 
 - 2. Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (zB Ernährung und Haushalt, Berufsorientierung).
 
-- 3. Für außerordentliche Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch kann zum Erwerb der Unterrichtssprache zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden, der bei besonderen Lernproblemen bis auf achtzehn Wochenstunden erweitert werden kann. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichts nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist allenfalls auch durch entsprechende Kürzungen in anderen Unterrichtsgegenständen dafür Sorge zu tragen dass die zusätzliche Belastung höchstens sechs Wochenstunden beträgt. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig.
+(Anm.: Z 3 aufgehoben durch Art. 1 Z 49, BGBl. II Nr. 379/2020)
 
 - 4. Für ordentliche Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
 
@@ -1158,165 +1152,165 @@ Aufbau des Körperschemas
 
 Beispielsweise:
 
-- - Körperbewusstsein entwickeln
+- – Körperbewusstsein entwickeln
 
-- - Körperteile und -ebenen erkennen und benennen
+- – Körperteile und -ebenen erkennen und benennen
 
-- - Relationen und Bewegungen dieser Teile zueinander verstehen
+- – Relationen und Bewegungen dieser Teile zueinander verstehen
 
-- - Verhältnis zu Objekten (Entfernung und Richtung) richtig einschätzen
+- – Verhältnis zu Objekten (Entfernung und Richtung) richtig einschätzen
 
 Begriffsbildung
 
 Beispielsweise:
 
-- - Konkretisieren und Abstrahieren der Verschiedenartigkeit von Objekten, Tätigkeiten, Vorgängen, Funktionen usw.
+- – Konkretisieren und Abstrahieren der Verschiedenartigkeit von Objekten, Tätigkeiten, Vorgängen, Funktionen usw.
 
-- - Ähnlichkeiten wahrnehmen, unterscheiden, abstrahieren
+- – Ähnlichkeiten wahrnehmen, unterscheiden, abstrahieren
 
-- - Schemata erwerben und etikettieren
+- – Schemata erwerben und etikettieren
 
-- - Generalisierung; Ähnlichkeiten oder abstrahierte Eigenschaften auf eine neue Erscheinungsform anwenden
+- – Generalisierung; Ähnlichkeiten oder abstrahierte Eigenschaften auf eine neue Erscheinungsform anwenden
 
 Förderung der motorischen Fähigkeiten
 
 Beispielsweise:
 
-- - Schulung der Grob- und Feinmotorik
+- – Schulung der Grob- und Feinmotorik
 
-- - Schulung der Körperkontrolle und Körperhaltung
+- – Schulung der Körperkontrolle und Körperhaltung
 
-- - Einübung harmonischer Bewegungsabläufe
+- – Einübung harmonischer Bewegungsabläufe
 
 Förderung der Wahrnehmung
 
 Beispielsweise:
 
-- - Förderung der Nah- und Fernsinne: taktil, propriozeptiv, vestibulär, gustatorisch, olfaktorisch, auditiv, visuell
+- – Förderung der Nah- und Fernsinne: taktil, propriozeptiv, vestibulär, gustatorisch, olfaktorisch, auditiv, visuell
 
-- - Wahrnehmungen interpretieren und die gewonnenen Informationen umsetzen
+- – Wahrnehmungen interpretieren und die gewonnenen Informationen umsetzen
 
-- - Abstand von/zu Geräuschquellen
+- – Abstand von/zu Geräuschquellen
 
-- - Intensität sensorischer Wahrnehmungen
+- – Intensität sensorischer Wahrnehmungen
 
-- - bewegte und unbewegte Objekte
+- – bewegte und unbewegte Objekte
 
-- - Entfernung, Zeit, Proportionen
+- – Entfernung, Zeit, Proportionen
 
 Orientierung
 
 Räumliche Konzepte und deren Grundbegriffe verstehen und anwenden lernen, Beispielsweise:
 
-- - senkrecht, waagrecht, parallel, quer, diagonal
+- – senkrecht, waagrecht, parallel, quer, diagonal
 
-- - rechter und 45° Winkel
+- – rechter und 45° Winkel
 
-- - bewusst Richtungen einhalten und ändern, Drehungen, Gleiten, Ausrichten
+- – bewusst Richtungen einhalten und ändern, Drehungen, Gleiten, Ausrichten
 
-- - markante Punkte erkennen, schaffen, suchen und benützen
+- – markante Punkte erkennen, schaffen, suchen und benützen
 
-- - Orientierung in geschlossenen und freien Räumen
+- – Orientierung in geschlossenen und freien Räumen
 
-- - Vier-Seiten-Konzept
+- – Vier-Seiten-Konzept
 
-- - visuelle Informationen in öffentlichen Gebäuden und auf öffentlichen Plätzen (Piktogramme usw.)
+- – visuelle Informationen in öffentlichen Gebäuden und auf öffentlichen Plätzen (Piktogramme usw.)
 
-- - Routen gehen
+- – Routen gehen
 
-- - Strategien erlernen um den Verlust der Orientierung zu korrigieren
+- – Strategien erlernen um den Verlust der Orientierung zu korrigieren
 
 Systematische Suchtechniken
 
 Objekte lokalisieren, suchen und finden:
 
-- - im Handtastraum
+- – im Handtastraum
 
-- - im Armtastraum
+- – im Armtastraum
 
-- - mit dem ganzen Körper
+- – mit dem ganzen Körper
 
 Körperschutztechniken
 
-- - Gesichts-, Oberkörper-, Unterkörperschutz
+- – Gesichts-, Oberkörper-, Unterkörperschutz
 
 Sehende Begleitung
 
 Beispielsweise:
 
-- - Kontaktaufnahme
+- – Kontaktaufnahme
 
-- - Richtungswechsel- und Änderung
+- – Richtungswechsel- und Änderung
 
-- - halber und ganzer Seitenwechsel
+- – halber und ganzer Seitenwechsel
 
-- - enge Stellen und Türen passieren
+- – enge Stellen und Türen passieren
 
-- - Treppen steigen
+- – Treppen steigen
 
-- - Platz nehmen
+- – Platz nehmen
 
 Langstocktechniken
 
 Beispielsweise:
 
-- - Stockintegration und Koordination
+- – Stockintegration und Koordination
 
-- - Diagonaltechnik
+- – Diagonaltechnik
 
-- - Pendeltechnik, senkrecht gehaltener Stock
+- – Pendeltechnik, senkrecht gehaltener Stock
 
-- - Stockeinsatz bei Treppen
+- – Stockeinsatz bei Treppen
 
-- - Unterbringung des Stockes
+- – Unterbringung des Stockes
 
 Soziale Interaktion
 
 Beispielsweise:
 
-- - Kontaktaufnahme mit fremden Personen
+- – Kontaktaufnahme mit fremden Personen
 
-- - Informationen erfragen
+- – Informationen erfragen
 
-- - Hilfe gezielt annehmen bzw. ablehnen
+- – Hilfe gezielt annehmen bzw. ablehnen
 
-- - Einkaufsgespräche führen, an Kassen bezahlen
+- – Einkaufsgespräche führen, an Kassen bezahlen
 
-- - Fahrscheine lösen
+- – Fahrscheine lösen
 
 Einsatz von taktilen, akustischen, optischen und elektronischen Medien
 
 Beispielsweise:
 
-- - mit taktilen Plänen, Skizzen, Modellen, Kompassen arbeiten
+- – mit taktilen Plänen, Skizzen, Modellen, Kompassen arbeiten
 
-- - Einsatz akustischer Hilfsmittel
+- – Einsatz akustischer Hilfsmittel
 
-- - Umgang mit optischen Hilfsmitteln für die Nähe und Ferne
+- – Umgang mit optischen Hilfsmitteln für die Nähe und Ferne
 
-- - Einsatz von elektronischen Hilfsmitteln zum Einholen von Informationen
+- – Einsatz von elektronischen Hilfsmitteln zum Einholen von Informationen
 
 Erarbeitung von Umweltmustern
 
 Beispielsweise:
 
-- - Verkehrsregeln
+- – Verkehrsregeln
 
-- - Verhalten im Verkehr
+- – Verhalten im Verkehr
 
-- - Merkmale von Verkehrsflächen
+- – Merkmale von Verkehrsflächen
 
-- - Häuserblock
+- – Häuserblock
 
-- - Parkplätze, Baustellen, usw.
+- – Parkplätze, Baustellen, usw.
 
-- - Umgang mit Geld
+- – Umgang mit Geld
 
-- - verschiedene Arten von Geschäften
+- – verschiedene Arten von Geschäften
 
-- - Benützung von Rolltreppen und Fahrstühlen
+- – Benützung von Rolltreppen und Fahrstühlen
 
-- - Benützung von öffentlichen Verkehrsmitteln
+- – Benützung von öffentlichen Verkehrsmitteln
 
 ### Didaktische Grundsätze:
 
@@ -1342,181 +1336,181 @@ Begriffsbildung
 
 Beispielsweise:
 
-- - Klärung von bekannten Begriffen
+- – Klärung von bekannten Begriffen
 
-- - Erarbeitung neuer Begriffe
+- – Erarbeitung neuer Begriffe
 
 Förderung motorischer Fähigkeiten
 
 Beispielsweise:
 
-- - Förderung der Feinmotorik
+- – Förderung der Feinmotorik
 
-- - Förderung der Körperkontrolle und Körperhaltung
+- – Förderung der Körperkontrolle und Körperhaltung
 
-- - harmonische Bewegungsabläufe einüben
+- – harmonische Bewegungsabläufe einüben
 
 Förderung der Wahrnehmung
 
 Beispielsweise:
 
-- - Förderung von gustatorischen, olfaktorischen, propriozeptiven, taktilen Sinneseindrücken
+- – Förderung von gustatorischen, olfaktorischen, propriozeptiven, taktilen Sinneseindrücken
 
-- - Schulung des Temperatursinnes
+- – Schulung des Temperatursinnes
 
-- - Schulung des Gehörs
+- – Schulung des Gehörs
 
-- - Kinesthetik
+- – Kinesthetik
 
 Gestaltung des individuellen Lebens- und Arbeitsumfeldes
 
 Beispielsweise:
 
-- - Verwendung von geeigneten Kontrasten
+- – Verwendung von geeigneten Kontrasten
 
-- - Erarbeitung eines Ordnungssystems und klarer Strukturen
+- – Erarbeitung eines Ordnungssystems und klarer Strukturen
 
-- - systematische Suchtechniken erlernen und anwenden
+- – systematische Suchtechniken erlernen und anwenden
 
-- - Sicherheitsmaßnahmen für die Bewältigung selbstständiger Handlungen kennen und anwenden
+- – Sicherheitsmaßnahmen für die Bewältigung selbstständiger Handlungen kennen und anwenden
 
 Soziale Kompetenz
 
 Beispielsweise:
 
-- - entsprechende Umgangsformen (zB das Gesicht dem Gesprächspartner zuwenden) kennen lernen und anwenden
+- – entsprechende Umgangsformen (zB das Gesicht dem Gesprächspartner zuwenden) kennen lernen und anwenden
 
-- - soziale Interaktionen (Gesprächsregeln beachten usw.)
+- – soziale Interaktionen (Gesprächsregeln beachten usw.)
 
-- - Annahme bzw. Ablehnung von Hilfestellungen in angemessener Form
+- – Annahme bzw. Ablehnung von Hilfestellungen in angemessener Form
 
 An- und Ausziehen
 
 Beispielsweise:
 
-- - Orientierung am Kleidungsstück
+- – Orientierung am Kleidungsstück
 
-- - wichtige Details bei den eigenen Kleidungsstücken erkennen
+- – wichtige Details bei den eigenen Kleidungsstücken erkennen
 
-- - Kleidung wenden, zusammenlegen oder aufhängen
+- – Kleidung wenden, zusammenlegen oder aufhängen
 
-- - richtiges Aus- und Anziehen verschiedener Kleidungsstücke einschließlich der Handhabung diverser Verschlüsse
+- – richtiges Aus- und Anziehen verschiedener Kleidungsstücke einschließlich der Handhabung diverser Verschlüsse
 
 Essensfertigkeiten
 
 Beispielsweise:
 
-- - Orientierung am Essplatz und am Teller
+- – Orientierung am Essplatz und am Teller
 
-- - angemessene Umgangsformen bei Tisch, Esskultur
+- – angemessene Umgangsformen bei Tisch, Esskultur
 
-- - verschiedene Utensilien rund um das Essen kennen lernen, Erleichterung durch adäquates Geschirr schaffen
+- – verschiedene Utensilien rund um das Essen kennen lernen, Erleichterung durch adäquates Geschirr schaffen
 
-- - richtige Handhabung des Bestecks (Schiebetechnik, Schneidetechnik)
+- – richtige Handhabung des Bestecks (Schiebetechnik, Schneidetechnik)
 
-- - Kontroll- und Suchtechniken beim Essen
+- – Kontroll- und Suchtechniken beim Essen
 
-- - Speisen entnehmen
+- – Speisen entnehmen
 
-- - Flüssigkeiten eingießen
+- – Flüssigkeiten eingießen
 
 Körperpflege
 
 Beispielsweise:
 
-- - Fertigkeiten für die persönliche Hygiene erwerben
+- – Fertigkeiten für die persönliche Hygiene erwerben
 
-- - verschiedene Mittel und Gebrauchsgegenstände zur Körperpflege kennen lernen und anwenden
+- – verschiedene Mittel und Gebrauchsgegenstände zur Körperpflege kennen lernen und anwenden
 
 Hilfsmittel für den Alltag
 
 Beispielsweise:
 
-- - Markierungssysteme für verschiedene Lebensbereichen (Lebensmittel kennzeichnen, CDs beschriften usw.)
+- – Markierungssysteme für verschiedene Lebensbereichen (Lebensmittel kennzeichnen, CDs beschriften usw.)
 
-- - verschiedene Messinstrumente kennen lernen und anwenden
+- – verschiedene Messinstrumente kennen lernen und anwenden
 
-- - verschiedene Reinigungsmittel kennen lernen, Entwicklung und Förderung umweltbewussten Verhaltens
+- – verschiedene Reinigungsmittel kennen lernen, Entwicklung und Förderung umweltbewussten Verhaltens
 
-- - Umgang mit dem Telefon
+- – Umgang mit dem Telefon
 
 Kleiderpflege
 
 Beispielsweise:
 
-- - Kleidung sachgerecht versorgen
+- – Kleidung sachgerecht versorgen
 
-- - Auswahl zusammenpassender Kleidungsstücke
+- – Auswahl zusammenpassender Kleidungsstücke
 
-- - Schuhe putzen
+- – Schuhe putzen
 
 Zubereitung von einfachen Speisen
 
 Beispielsweise:
 
-- - verschiedene Fertigkeiten wie messen, schälen, schneiden erlernen
+- – verschiedene Fertigkeiten wie messen, schälen, schneiden erlernen
 
-- - Umgang mit Hitze
+- – Umgang mit Hitze
 
-- - Bedienung verschiedener Haushaltsgeräte
+- – Bedienung verschiedener Haushaltsgeräte
 
-- - sehbehinderten- und blindengerechte Adaptierungen im Umfeld Küche
+- – sehbehinderten- und blindengerechte Adaptierungen im Umfeld Küche
 
-- - Organisation des Arbeitsplatzes und der Arbeitsschritte
+- – Organisation des Arbeitsplatzes und der Arbeitsschritte
 
-- - Gefahrenquellen erkennen und Regeln zur Unfallverhütung beachten
+- – Gefahrenquellen erkennen und Regeln zur Unfallverhütung beachten
 
-- - Sicherheitsmaßnahmen beim Kochen treffen
+- – Sicherheitsmaßnahmen beim Kochen treffen
 
-- - Vermeidung von Verletzungsgefahren durch die Vermittlung entsprechender sicherer Methoden
+- – Vermeidung von Verletzungsgefahren durch die Vermittlung entsprechender sicherer Methoden
 
-- - verschiedene Verpackungen und unterschiedlichen Möglichkeiten für das Öffnen und Verschließen kennen lernen
+- – verschiedene Verpackungen und unterschiedlichen Möglichkeiten für das Öffnen und Verschließen kennen lernen
 
-- - Möglichkeiten der Mülltrennung kennen lernen
+- – Möglichkeiten der Mülltrennung kennen lernen
 
-- - systematisches Reinigen von kleinen und großen Flächen
+- – systematisches Reinigen von kleinen und großen Flächen
 
 Einkaufen
 
 Beispielsweise:
 
-- - Einkaufszettel erstellen
+- – Einkaufszettel erstellen
 
-- - Geschäfte und Abteilungen in den Geschäften kennen lernen verschiedene
+- – Geschäfte und Abteilungen in den Geschäften kennen lernen verschiedene
 
-- - um Hilfe ersuchen
+- – um Hilfe ersuchen
 
-- - Fachberatung im Geschäft
+- – Fachberatung im Geschäft
 
-- - Anwendung höflicher Umgangsformen
+- – Anwendung höflicher Umgangsformen
 
-- - Einkaufsgespräche führen
+- – Einkaufsgespräche führen
 
-- - Geldmünzen und Geldscheine erkennen
+- – Geldmünzen und Geldscheine erkennen
 
-- - Verwendung von Gelderkennungshilfen
+- – Verwendung von Gelderkennungshilfen
 
-- - Ordnungsmöglichkeiten in der Geldtasche
+- – Ordnungsmöglichkeiten in der Geldtasche
 
-- - Umgang mit Geld
+- – Umgang mit Geld
 
 Schwarzschrift, Unterschrift
 
 Beispielsweise:
 
-- - motorische Vorübungen
+- – motorische Vorübungen
 
-- - verschiedene Schreibhilfen und Stiftarten kennen lernen und ausprobieren
+- – verschiedene Schreibhilfen und Stiftarten kennen lernen und ausprobieren
 
-- - Erarbeitung einer angemessenen Stifthaltung
+- – Erarbeitung einer angemessenen Stifthaltung
 
-- - Erarbeitung einer Auswahl taktiler Buchstaben und Zahlen
+- – Erarbeitung einer Auswahl taktiler Buchstaben und Zahlen
 
-- - Schreiben mit verschiedenen Hilfsmitteln
+- – Schreiben mit verschiedenen Hilfsmitteln
 
-- - Schreibschriftbuchstaben für die eigene Unterschrift erlernen
+- – Schreibschriftbuchstaben für die eigene Unterschrift erlernen
 
-- - Unterschrift als persönliches Ausdrucksmittel anerkennen und anwenden
+- – Unterschrift als persönliches Ausdrucksmittel anerkennen und anwenden
 
 ### Didaktische Grundsätze:
 
@@ -1546,49 +1540,49 @@ Blindenvollschrift
 
 Beispielsweise:
 
-- - Gebrauch der Blinden-Schreibmaschine und des Punktschriftpapiers
+- – Gebrauch der Blinden-Schreibmaschine und des Punktschriftpapiers
 
-- - Tastübungen als Vorbereitung für das Lesen
+- – Tastübungen als Vorbereitung für das Lesen
 
-- - richtiger Fingersatz
+- – richtiger Fingersatz
 
-- - Blindenschriftzeichen
+- – Blindenschriftzeichen
 
-- - Orientierungsübungen am Leseblatt
+- – Orientierungsübungen am Leseblatt
 
 Blindenkurzschrift
 
 Beispielsweise:
 
-- - Lautgruppenkürzungen
+- – Lautgruppenkürzungen
 
-- - einformige Wortkürzungen, Ableitungen
+- – einformige Wortkürzungen, Ableitungen
 
-- - Vor- und Nachsilben
+- – Vor- und Nachsilben
 
-- - Wortkürzungen mit Ankündigungspunkt
+- – Wortkürzungen mit Ankündigungspunkt
 
-- - ein- und zweiformige Wort- und Wortstammkürzungen
+- – ein- und zweiformige Wort- und Wortstammkürzungen
 
-- - Anwendungsregeln
+- – Anwendungsregeln
 
-- - schwierige Wortzusammensetzungen
+- – schwierige Wortzusammensetzungen
 
-- - Hilfszeichen und besondere Schreibweisen wie Großschreibung, Sperrdruck, Abkürzungen für Münz-, Maß- und Gewichtsbezeichnungen
+- – Hilfszeichen und besondere Schreibweisen wie Großschreibung, Sperrdruck, Abkürzungen für Münz-, Maß- und Gewichtsbezeichnungen
 
-- - Steigerung der Lesesicherheit, Lesegeläufigkeit und des Lesetempos
+- – Steigerung der Lesesicherheit, Lesegeläufigkeit und des Lesetempos
 
-- - sinnerfassendes und sinngestaltendes Lesen
+- – sinnerfassendes und sinngestaltendes Lesen
 
-- - Überblick über Texte und Brailleseiten gewinnen
+- – Überblick über Texte und Brailleseiten gewinnen
 
-- - Schreibtechnik, Schreibsicherheit und Schreibgeläufigkeit
+- – Schreibtechnik, Schreibsicherheit und Schreibgeläufigkeit
 
 Spezialschriften
 
-- - Eurobraille (8-Punkt-Computer-Braille-Schrift)
+- – Eurobraille (8-Punkt-Computer-Braille-Schrift)
 
-- - Spezielle Schriftzeichen in Mathematik
+- – Spezielle Schriftzeichen in Mathematik
 
 ### Didaktische Grundsätze:
 
@@ -1626,21 +1620,21 @@ Gebrauch elektronischer Hilfsmittel
 
 Beispielsweise:
 
-- - Umgang mit und Einsatz von Informations- und Kommunikationstechnologien, insbesondere des Computers samt Peripheriegeräten
+- – Umgang mit und Einsatz von Informations- und Kommunikationstechnologien, insbesondere des Computers samt Peripheriegeräten
 
-- - richtige Körper- und Handhaltung, Tastatur gründlich kennen lernen, Schreiben nach dem Zehnfingersystem
+- – richtige Körper- und Handhaltung, Tastatur gründlich kennen lernen, Schreiben nach dem Zehnfingersystem
 
-- - Anwendung sehbehinderten- und blindenspezifischer Software
+- – Anwendung sehbehinderten- und blindenspezifischer Software
 
-- - Verwendung der Braillezeile
+- – Verwendung der Braillezeile
 
-- - 8-Punkt-Computer-Braille-Schrift
+- – 8-Punkt-Computer-Braille-Schrift
 
-- - Sprachausgabeprogramme
+- – Sprachausgabeprogramme
 
-- - Strategien zum Lösen von technischen Problemen
+- – Strategien zum Lösen von technischen Problemen
 
-- - ergonomische Aspekte beim Einsatz elektronischer Hilfsmittel
+- – ergonomische Aspekte beim Einsatz elektronischer Hilfsmittel
 
 ### Didaktische Grundsätze:
 
@@ -1670,49 +1664,49 @@ Sehvermögen
 
 Beispielsweise:
 
-- - Vermittlung altersgemäßer Informationen über die Augenerkrankung und deren Auswirkungen auf den Alltag
+- – Vermittlung altersgemäßer Informationen über die Augenerkrankung und deren Auswirkungen auf den Alltag
 
-- - Klärung von optischen Grundlagen
+- – Klärung von optischen Grundlagen
 
-- - Klärung von Grundbegriffen im Zusammenhang mit dem Sehen (Sehschärfe, Gesichtsfeld, Kontrastsehen, Farbsehen usw.)
+- – Klärung von Grundbegriffen im Zusammenhang mit dem Sehen (Sehschärfe, Gesichtsfeld, Kontrastsehen, Farbsehen usw.)
 
 Funktionelles Sehen
 
 Beispielsweise:
 
-- - Übungen zur Verbesserung des funktionellen Sehvermögens (Augenentspannungsübungen, Fixationsübungen usw.)
+- – Übungen zur Verbesserung des funktionellen Sehvermögens (Augenentspannungsübungen, Fixationsübungen usw.)
 
-- - Erarbeitung von Kompensationstechniken (Übungen im exzentrischen Fixieren, Tracking, Scanning usw.)
+- – Erarbeitung von Kompensationstechniken (Übungen im exzentrischen Fixieren, Tracking, Scanning usw.)
 
 Optische und elektronische Hilfsmittel
 
 Beispielsweise:
 
-- - verschiedene optische und elektronische Hilfsmittel für den Nah- und Fernbereich kennen lernen, ausprobieren und anwenden
+- – verschiedene optische und elektronische Hilfsmittel für den Nah- und Fernbereich kennen lernen, ausprobieren und anwenden
 
-- - Vor- und Nachteile einzelner Hilfsmittel
+- – Vor- und Nachteile einzelner Hilfsmittel
 
-- - Hilfsmittel an die verschiedenen schulischen und visuellen Anforderungen individuell anpassen
+- – Hilfsmittel an die verschiedenen schulischen und visuellen Anforderungen individuell anpassen
 
-- - Hilfsmittel altersgemäß und zielgerichtet verwenden
+- – Hilfsmittel altersgemäß und zielgerichtet verwenden
 
-- - Berücksichtigung ergonomischer Aspekte beim Einsatz von optischen und elektronischen Hilfsmittel
+- – Berücksichtigung ergonomischer Aspekte beim Einsatz von optischen und elektronischen Hilfsmittel
 
 Andere Hilfsmittel
 
 Beispielsweise:
 
-- - spezielle Hilfsmittel (Hefte mit Speziallineatur, diverse Schreibgeräte, Konzepthalter, Schreib-Lesepult, Lampen usw.) kennen lernen, ausprobieren und anwenden
+- – spezielle Hilfsmittel (Hefte mit Speziallineatur, diverse Schreibgeräte, Konzepthalter, Schreib-Lesepult, Lampen usw.) kennen lernen, ausprobieren und anwenden
 
 Soziale Kompetenz
 
 Beispielsweise:
 
-- - alters- und entwicklungsadäquate Informationen über die eigene Augenerkrankung geben können
+- – alters- und entwicklungsadäquate Informationen über die eigene Augenerkrankung geben können
 
-- - sehbehindertenspezifische Bedürfnisse in entsprechender Form vermitteln können
+- – sehbehindertenspezifische Bedürfnisse in entsprechender Form vermitteln können
 
-- - Hilfe erbitten, annehmen oder ablehnen können
+- – Hilfe erbitten, annehmen oder ablehnen können
 
 ### Didaktische Grundsätze:
 
@@ -1726,25 +1720,25 @@ Durch Tasterziehung sollen die Schülerinnen und Schüler eine möglichst hohe D
 
 Tasterziehung soll
 
-- - die Motivation zur Tastbereitschaft fördern
+- – die Motivation zur Tastbereitschaft fördern
 
-- - die Aufmerksamkeit auf taktile Eindrücke im Hand- und Fingertastraum lenken
+- – die Aufmerksamkeit auf taktile Eindrücke im Hand- und Fingertastraum lenken
 
-- - die manuelle Differenzierungs- und Identifizierungsfähigkeit steigern
+- – die manuelle Differenzierungs- und Identifizierungsfähigkeit steigern
 
-- - räumliche Beziehungen innerhalb eines Tastraums herstellen und gliedern
+- – räumliche Beziehungen innerhalb eines Tastraums herstellen und gliedern
 
-- - die Konzentration bei der Wahrnehmung erhöhen
+- – die Konzentration bei der Wahrnehmung erhöhen
 
-- - eine grundlegende Begriffsbildung fördern
+- – eine grundlegende Begriffsbildung fördern
 
-- - das Symbolverständnis für Gegenstände fördern
+- – das Symbolverständnis für Gegenstände fördern
 
-- - zur Überwindung von eventuell vorhandenen negativen Emotionen beim Ertasten beitragen
+- – zur Überwindung von eventuell vorhandenen negativen Emotionen beim Ertasten beitragen
 
-- - das Bewusstsein für Gefahren entwickeln
+- – das Bewusstsein für Gefahren entwickeln
 
-- - die Bedeutung des Tastsinns als wichtige Informationsquelle vermitteln
+- – die Bedeutung des Tastsinns als wichtige Informationsquelle vermitteln
 
 ### Lehrstoff:
 
@@ -1752,53 +1746,53 @@ Tastübungen und Taststrategien
 
 Beispielsweise:
 
-- - Übungen zur Schulung der Feinmotorik
+- – Übungen zur Schulung der Feinmotorik
 
-- - Gegenstände taktil erkennen, verschiedene Gegenstände voneinander unterscheiden können
+- – Gegenstände taktil erkennen, verschiedene Gegenstände voneinander unterscheiden können
 
-- - Aufbau eines taktilen Vokabulars
+- – Aufbau eines taktilen Vokabulars
 
-- - Taststrategien erwerben
+- – Taststrategien erwerben
 
-- - verschiedene Tastqualitäten erkennen und unterscheiden
+- – verschiedene Tastqualitäten erkennen und unterscheiden
 
-- - verschiedenen Gegenständen unterschiedliche Tastqualitäten zuordnen
+- – verschiedenen Gegenständen unterschiedliche Tastqualitäten zuordnen
 
-- - Ordnungs- und Sortieraufgaben
+- – Ordnungs- und Sortieraufgaben
 
-- - Kategorisieren nach Tastqualitäten
+- – Kategorisieren nach Tastqualitäten
 
-- - Gegenstände mit dem Tastsinn und zusätzlich mit anderen Sinnen erfassen
+- – Gegenstände mit dem Tastsinn und zusätzlich mit anderen Sinnen erfassen
 
-- - Gegenstände mit anderen Körperteilen taktil erfassen
+- – Gegenstände mit anderen Körperteilen taktil erfassen
 
-- - Positionen der eigenen Körperteile kennen
+- – Positionen der eigenen Körperteile kennen
 
-- - Lagebeziehungen auf einer ebenen Fläche und im Raum beschreiben können
+- – Lagebeziehungen auf einer ebenen Fläche und im Raum beschreiben können
 
-- - Positionsbegriffe beim Tasten anwenden
+- – Positionsbegriffe beim Tasten anwenden
 
-- - in einem größeren Tastraum bestimmte Objekte finden
+- – in einem größeren Tastraum bestimmte Objekte finden
 
-- - Tastrichtung einhalten und größerer Objekte systematische ertasten
+- – Tastrichtung einhalten und größerer Objekte systematische ertasten
 
-- - taktile Abbildungen von Reihen nachlegen können
+- – taktile Abbildungen von Reihen nachlegen können
 
-- - taktile Punktmuster erfassen
+- – taktile Punktmuster erfassen
 
-- - Gegenstände, Figuren schnell wieder erkennen
+- – Gegenstände, Figuren schnell wieder erkennen
 
-- - Gegenstände zerlegen und zusammensetzen
+- – Gegenstände zerlegen und zusammensetzen
 
-- - Mengen erfassen
+- – Mengen erfassen
 
-- - Tasteindrücke übertragen können
+- – Tasteindrücke übertragen können
 
-- - reale Gegenstände als Modell erfassen lernen
+- – reale Gegenstände als Modell erfassen lernen
 
-- - von der Realität zur zweidimensionalen Darstellung gelangen
+- – von der Realität zur zweidimensionalen Darstellung gelangen
 
-- - taktile Bilder erarbeiten
+- – taktile Bilder erarbeiten
 
 ### Didaktische Grundsätze:
 
@@ -1824,25 +1818,25 @@ Das Hören ermöglicht als Distanzsinn Informationen aufzunehmen, die außerhalb
 
 Hörerziehung soll befähigen:
 
-- - Geräusche bewusst wahrzunehmen
+- – Geräusche bewusst wahrzunehmen
 
-- - Geräusche von einander zu unterscheiden
+- – Geräusche von einander zu unterscheiden
 
-- - Geräuschquellen zu identifizieren
+- – Geräuschquellen zu identifizieren
 
-- - Geräuschen Bedeutungen zuzuordnen
+- – Geräuschen Bedeutungen zuzuordnen
 
-- - sich durch akustische Informationen räumlich zu orientieren
+- – sich durch akustische Informationen räumlich zu orientieren
 
-- - aus akustischen Informationen das Wichtigste zu entnehmen, zu interpretieren und danach zu handeln
+- – aus akustischen Informationen das Wichtigste zu entnehmen, zu interpretieren und danach zu handeln
 
-- - Alltagssituationen mit Hilfe auditiver Wahrnehmung zu bewältigen
+- – Alltagssituationen mit Hilfe auditiver Wahrnehmung zu bewältigen
 
-- - Personen an charakteristischen akustischen Merkmalen wieder zu erkennen
+- – Personen an charakteristischen akustischen Merkmalen wieder zu erkennen
 
-- - besondere Informationen dem Tonfall, der Sprachmelodie und der Aussprache zu entnehmen
+- – besondere Informationen dem Tonfall, der Sprachmelodie und der Aussprache zu entnehmen
 
-- - Bewusstsein für den Schutz vor akustischer Umweltbelästigung zu entwickeln
+- – Bewusstsein für den Schutz vor akustischer Umweltbelästigung zu entwickeln
 
 ### Lehrstoff:
 
@@ -1850,39 +1844,39 @@ Hörübungen und Hörstrategien
 
 Beispielsweise:
 
-- - Schulung des auditiven Gedächtnisses durch aktives Zuhören
+- – Schulung des auditiven Gedächtnisses durch aktives Zuhören
 
-- - Schulung der Aufmerksamkeit und der Konzentration
+- – Schulung der Aufmerksamkeit und der Konzentration
 
-- - mit verschiedenen Gegenständen zur Geräuschentwicklung hantieren
+- – mit verschiedenen Gegenständen zur Geräuschentwicklung hantieren
 
-- - unterschiedliche Geräusche erkennen
+- – unterschiedliche Geräusche erkennen
 
-- - zwischen bekannten und unbekannten Geräuschen unterscheiden
+- – zwischen bekannten und unbekannten Geräuschen unterscheiden
 
-- - Filtern von Geräuschen und Zuordnen zur Geräuschquellen
+- – Filtern von Geräuschen und Zuordnen zur Geräuschquellen
 
-- - Kategorisieren von Geräuschen
+- – Kategorisieren von Geräuschen
 
-- - Geräuschquellen lokalisieren, darauf zeigen und darauf zugehen
+- – Geräuschquellen lokalisieren, darauf zeigen und darauf zugehen
 
-- - Gegenstände finden, die akustische Signale abgeben
+- – Gegenstände finden, die akustische Signale abgeben
 
-- - verschiedene Stimmen unterscheiden
+- – verschiedene Stimmen unterscheiden
 
-- - Personen an der Stimme erkennen
+- – Personen an der Stimme erkennen
 
-- - Entfernungen zu einer Stimme oder zu einem Objekt abschätzen
+- – Entfernungen zu einer Stimme oder zu einem Objekt abschätzen
 
-- - Stimmungslagen unterscheiden, gegebenenfalls hinterfragen
+- – Stimmungslagen unterscheiden, gegebenenfalls hinterfragen
 
-- - bewusstes Hören in der Kommunikation einsetzen
+- – bewusstes Hören in der Kommunikation einsetzen
 
-- - Kommunikationssituationen (Sprachmelodie, Sprechpausen richtig interpretieren usw.)
+- – Kommunikationssituationen (Sprachmelodie, Sprechpausen richtig interpretieren usw.)
 
-- - Abfolgen von Aufforderungen richtig ausführen
+- – Abfolgen von Aufforderungen richtig ausführen
 
-- - Schulung rezeptiver Fähigkeiten für den Erwerb von Fremdsprachen („Listening“)
+- – Schulung rezeptiver Fähigkeiten für den Erwerb von Fremdsprachen („Listening“)
 
 ### Didaktische Grundsätze:
 
@@ -1912,35 +1906,35 @@ Erfahrungs- und Lernbereich Gemeinschaft
 
 Beispielsweise:
 
-- - altersgemäße Auseinandersetzung mit der Blindheit oder hochgradigen Sehbehinderung
+- – altersgemäße Auseinandersetzung mit der Blindheit oder hochgradigen Sehbehinderung
 
-- - Thematisierung der Auswirkungen des Sehens bzw. des Nichtsehens
+- – Thematisierung der Auswirkungen des Sehens bzw. des Nichtsehens
 
 Kind und Gesundheit
 
 Beispielsweise:
 
-- - spielerische Übungen zum Erwerb des Körperschemas
+- – spielerische Übungen zum Erwerb des Körperschemas
 
-- - Kennen lernen verschiedenster Speisen
+- – Kennen lernen verschiedenster Speisen
 
-- - selbständiges Essen
+- – selbständiges Essen
 
-- - Umgang mit möglichen Gefahrenquellen im Schulbereich
+- – Umgang mit möglichen Gefahrenquellen im Schulbereich
 
 Erfahrungs- und Lernbereich Raum
 
 Beispielsweise:
 
-- - Kennen lernen zweidimensionaler taktiler Darstellungen
+- – Kennen lernen zweidimensionaler taktiler Darstellungen
 
 Erfahrungs- und Lernbereich Zeit
 
 Beispielsweise:
 
-- - Vorbereitung der Zeitmessung mit blindenspezifischen Hilfsmitteln
+- – Vorbereitung der Zeitmessung mit blindenspezifischen Hilfsmitteln
 
-- - genaues Kennenlernen der Uhr
+- – genaues Kennenlernen der Uhr
 
 ### Didaktische Grundsätze:
 
@@ -1968,7 +1962,7 @@ Erzählen und Zuhören
 
 Beispielsweise:
 
-- - bedingt beobachtbare Vorgänge durch aktives Handeln ergänzen und somit begreifbar und beschreibbar machen
+- – bedingt beobachtbare Vorgänge durch aktives Handeln ergänzen und somit begreifbar und beschreibbar machen
 
 Miteinander sprechen
 
@@ -1980,97 +1974,97 @@ Bewältigung und Klärung von Emotionen durch Sprache
 
 Beispielsweise:
 
-- - Gefühle, Empfindungen und Emotionen über die Stimme deuten lernen
+- – Gefühle, Empfindungen und Emotionen über die Stimme deuten lernen
 
 Erster Umgang mit Literatur
 
 Beispielsweise:
 
-- - ausgewählte Hörbücher (Kassetten, CDs usw.) gezielt anbieten
+- – ausgewählte Hörbücher (Kassetten, CDs usw.) gezielt anbieten
 
-- - Tasterfahrungen, einfache Tastbilder und in weiterer Folge Tastbilderbücher (gegebenenfalls mit Punktschrift) anbieten
+- – Tasterfahrungen, einfache Tastbilder und in weiterer Folge Tastbilderbücher (gegebenenfalls mit Punktschrift) anbieten
 
 Wahrnehmung
 
 Beispielsweise:
 
-- - Anregung und Differenzierung der taktilen Wahrnehmung, genaues Erfassen von Details bis zur Gewinnung eines Gesamteindrucks
+- – Anregung und Differenzierung der taktilen Wahrnehmung, genaues Erfassen von Details bis zur Gewinnung eines Gesamteindrucks
 
-- - Unterscheidung von Wesentlichem und Unwesentlichem für die Interpretation von Eindrücken
+- – Unterscheidung von Wesentlichem und Unwesentlichem für die Interpretation von Eindrücken
 
 Erweiterung des Wissens
 
 Beispielsweise:
 
-- - Sachinformationen über verschiedene Sinneskanäle anbieten und durch aktives Hantieren mit Gegenständen einsichtig machen
+- – Sachinformationen über verschiedene Sinneskanäle anbieten und durch aktives Hantieren mit Gegenständen einsichtig machen
 
 Sprachfähigkeit
 
 Beispielsweise:
 
-- - Schaffen von konkreten Erlebnissen und diese in Worte kleiden lassen
+- – Schaffen von konkreten Erlebnissen und diese in Worte kleiden lassen
 
-- - Geschichten aus Hörbüchern mit eigenen Worten wiedergeben
+- – Geschichten aus Hörbüchern mit eigenen Worten wiedergeben
 
 Lernfreude und Bildungswillen
 
 Beispielsweise:
 
-- - Lernen, Fragen durch die Hilfe anderer Personen beantwortet zu bekommen
+- – Lernen, Fragen durch die Hilfe anderer Personen beantwortet zu bekommen
 
-- - Nutzung der Klassenbücherei
+- – Nutzung der Klassenbücherei
 
 Vorbereitung des Lesens
 
 Beispielsweise:
 
-- - Beschriftung der näheren Umgebung mit Punktschrift
+- – Beschriftung der näheren Umgebung mit Punktschrift
 
-- - Erfahrung, dass diese taktilen Zeichen Bedeutung haben
+- – Erfahrung, dass diese taktilen Zeichen Bedeutung haben
 
 Taktile Gliederungs- und Merkfähigkeit
 
 Beispielsweise:
 
-- - Erfassen taktiler Formen Muster und Größenunterschiede
+- – Erfassen taktiler Formen Muster und Größenunterschiede
 
-- - Orientierung auf einem Blatt
+- – Orientierung auf einem Blatt
 
-- - Erkennen verschiedener Zeilenlängen
+- – Erkennen verschiedener Zeilenlängen
 
-- - Finden von Zeilenanfängen
+- – Finden von Zeilenanfängen
 
-- - Sensibilisierung für feine Tastunterschiede
+- – Sensibilisierung für feine Tastunterschiede
 
 Vorbereitung des Schreibens
 
 Beispielsweise:
 
-- - Freude am taktilen Gestalten
+- – Freude am taktilen Gestalten
 
-- - Entwickeln und Nachahmen von Punktmustern
+- – Entwickeln und Nachahmen von Punktmustern
 
-- - Fingerspiele innerhalb des Punktesystems
+- – Fingerspiele innerhalb des Punktesystems
 
 Grob- und feinmotorische Übungen
 
 Beispielsweise:
 
-- - Übungen zur Beweglichkeit und Koordination der Finger
+- – Übungen zur Beweglichkeit und Koordination der Finger
 
-- - spielerischer Umgang mit blindenspezifischen Schreibgeräten
+- – spielerischer Umgang mit blindenspezifischen Schreibgeräten
 
 Formelemente der Schrift
 
 Beispielsweise:
 
-- - Orientierung innerhalb des Punktesystems
+- – Orientierung innerhalb des Punktesystems
 
 Symbolverständnis vorbereiten
 
 Beispielsweise:
 
-- - einfache Punktsymbole erfinden, taktil festhalten und deuten
+- – einfache Punktsymbole erfinden, taktil festhalten und deuten
 
 ### Didaktische Grundsätze:
 
@@ -2086,21 +2080,21 @@ Handelnder Umgang mit Gegenständen zur Anbahnung mathematischen Denkens
 
 Beispielsweise:
 
-- - Schätzen zur Förderung des unbestimmten Zahlenbegriffes im „überschaubaren“ Hand- oder Armtastraum
+- – Schätzen zur Förderung des unbestimmten Zahlenbegriffes im „überschaubaren“ Hand- oder Armtastraum
 
 Handelnder Umgang mit elementaren Raumformen/Raumerleben
 
 Beispielsweise:
 
-- - Erfahren der Symmetrie durch Falten, Bauen und Legen entlang einer Achse
+- – Erfahren der Symmetrie durch Falten, Bauen und Legen entlang einer Achse
 
 Untersuchen von Mengen
 
 Beispielsweise:
 
-- - Erkennen von klar unterscheidbaren mengenbildenden Eigenschaften
+- – Erkennen von klar unterscheidbaren mengenbildenden Eigenschaften
 
-- - verbale Wiedergabe gewonnener Einsichten
+- – verbale Wiedergabe gewonnener Einsichten
 
 ### Didaktische Grundsätze:
 
@@ -2194,7 +2188,7 @@ Regelspiele erfordern die Verbalisierung der getätigten Handlungen. Spiele mit 
 
 ### Pflichtgegenstände und verbindliche Übungen
 
-Siehe BGBl. Nr. 134/1963, Anlage A, Siebenter Teil sowie BGBl. II Nr. 134/2000, Anlage 1, Sechster Teil mit den nachstehenden Ergänzungen in den folgenden Gegenständen:
+Siehe BGBl. Nr. 134/1963, Anlage A, Siebenter Teil sowie Anlage 1 Sechster Teil der Verordnung über die Lehrpläne der Mittelschulen, Art. 1 des NMS-Umsetzungspakets, BGBl. II Nr. 185/2012, in der jeweils geltenden Fassung, mit den nachstehenden Ergänzungen in den folgenden Gegenständen:
 
 ### Sachunterricht
 
@@ -2284,53 +2278,53 @@ Die Schülerinnen und Schüler sollen am Ende der Grundstufe I die Brailleschrif
 
 Das Erlernen des Schreibens erfolgt zB durch:
 
-- - spielerisches Kennen lernen der blindenspezifischen Schreibgeräte
+- – spielerisches Kennen lernen der blindenspezifischen Schreibgeräte
 
-- - Bedienung der Schreibgeräte
+- – Bedienung der Schreibgeräte
 
-- - Kräftigungsübungen der Finger
+- – Kräftigungsübungen der Finger
 
-- - Orientierungsübungen innerhalb des Punktschriftsystems
+- – Orientierungsübungen innerhalb des Punktschriftsystems
 
-- - Fingerspiele innerhalb des Punktschriftsystems
+- – Fingerspiele innerhalb des Punktschriftsystems
 
-- - Zuordnungsübungen: Finger – Taste – Punkt
+- – Zuordnungsübungen: Finger – Taste – Punkt
 
-- - Koordination der Finger in der Anwendung der Schreibtasten
+- – Koordination der Finger in der Anwendung der Schreibtasten
 
-- - Einübung des richtigen Fingersatzes
+- – Einübung des richtigen Fingersatzes
 
-- - Übungen zur Bedienung der Sondertasten
+- – Übungen zur Bedienung der Sondertasten
 
-- - kreatives Gestalten von graphischen Mustern
+- – kreatives Gestalten von graphischen Mustern
 
-- - Erarbeitung und Anwendung der einzelnen Buchstaben und Ziffern
+- – Erarbeitung und Anwendung der einzelnen Buchstaben und Ziffern
 
-- - Kennen lernen verschiedener Korrekturmöglichkeiten
+- – Kennen lernen verschiedener Korrekturmöglichkeiten
 
 Lesen Grundstufe I
 
 Das Erlernen des Lesens der Brailleschrift erfolgt zB durch:
 
-- - Sensibilisierung des Tastsinnes durch Hantieren mit vielen verschiedenen Materialien
+- – Sensibilisierung des Tastsinnes durch Hantieren mit vielen verschiedenen Materialien
 
-- - blindenspezifischer Umgang mit Blättern, Büchern und Mappen
+- – blindenspezifischer Umgang mit Blättern, Büchern und Mappen
 
-- - Orientierungsübungen auf dem Blatt
+- – Orientierungsübungen auf dem Blatt
 
-- - Zeilenführende Übungen
+- – Zeilenführende Übungen
 
-- - Identifizieren einzelner Zeichen/Buchstaben in einer Zeile
+- – Identifizieren einzelner Zeichen/Buchstaben in einer Zeile
 
-- - Zeichen zählen
+- – Zeichen zählen
 
-- - Finden von Zeilenanfängen
+- – Finden von Zeilenanfängen
 
-- - Finden versteckter Zeichen in einer Zeile
+- – Finden versteckter Zeichen in einer Zeile
 
-- - Förderung der Lesemotivation (Beschriftung von Gegenständen, Schaffung einer literarischen Umgebung, usw.)
+- – Förderung der Lesemotivation (Beschriftung von Gegenständen, Schaffung einer literarischen Umgebung, usw.)
 
-- - Üben verschiedener Lesetechniken (ein- und beidhändiges Lesen)
+- – Üben verschiedener Lesetechniken (ein- und beidhändiges Lesen)
 
 ### Didaktische Grundsätze:
 
@@ -2386,9 +2380,9 @@ Um Rechtschreibkenntnisse zu sichern, müssen Wortbilder und schriftliche Ausdr�
 
 Die Arbeit mit dem Wörterbuch ist für Schülerinnen und Schüler mit einer Sehbeeinträchtigung in der Grundstufe I wegen des Buchumfanges in Brailleschrift nicht sinnvoll. Das alphabetische Ordnen der Wörter ist jedoch zu üben.
 
-Lehrplan – Zusatz „Deutsch für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch“
+Lehrplan – Zusatz „Deutsch für Schülerinnen und Schüler mit anderen Erstsprachen als Deutsch
 
-Siehe Deutsch für Schüler mit nichtdeutscher Muttersprache im Lehrplan der Volksschule bzw. der Hauptschule unter Berücksichtigung der erforderlichen blindenspezifischen Adaptierungen.
+Siehe die Abschnitte „Lehrplan-Zusatz Deutsch für Schüler mit nichtdeutscher Muttersprache“ im Lehrplan der Volksschule (Anlage A Siebenter Teil Abschnitt A) bzw. „Besondere didaktische Grundsätze, wenn Deutsch Zweitsprache ist“ im Lehrplan der Mittelschule, Anlage 1 der Verordnung über die Lehrpläne der Mittelschulen, Art. 1 des NMS-Umsetzungspakets, BGBl. II Nr. 185/2012, in der jeweils geltenden Fassung, unter Berücksichtigung der erforderlichen blindenspezifischen Adaptierungen
 
 ### Lebende Fremdsprache
 
@@ -2440,13 +2434,13 @@ Rechenoperationen
 
 Folgende typische Merkmale sind beim Schreiben und Lesen von Mathematik – Brailleschrift zu beachten:
 
-- - feststehende Zeichenabstände und Zeichengrößen sowie feste lineare Zeilenabstände
+- – feststehende Zeichenabstände und Zeichengrößen sowie feste lineare Zeilenabstände
 
-- - eingeschränkte Möglichkeiten zu kreativer grafischer Gestaltung
+- – eingeschränkte Möglichkeiten zu kreativer grafischer Gestaltung
 
-- - kein blockweißes Erfassen von Texten und Zahlen (es sind immer nur einzelne Symbole haptisch erfassbar)
+- – kein blockweißes Erfassen von Texten und Zahlen (es sind immer nur einzelne Symbole haptisch erfassbar)
 
-- - Während des Schreibvorganges ist eine gleichzeitige Kontrolle des Geschriebenen nicht möglich.
+- – Während des Schreibvorganges ist eine gleichzeitige Kontrolle des Geschriebenen nicht möglich.
 
 Neben dem Erlernen von Rechenoperationen muss sowohl das Anordnen von Ziffern und Rechenzeichen während des Schreibvorganges als auch das Auffinden der richtigen Zahlen durch den tastenden Finger speziell geübt werden.
 
@@ -2574,17 +2568,17 @@ Die richtige Anwendung der Grundtechniken (Schneiden, Rühren usw.) im Zuge der 
 
 Die Tischkultur ist auf vielfältige Art zu üben wie zB:
 
-- - richtiger Einsatz des Besteckes
+- – richtiger Einsatz des Besteckes
 
-- - Benehmen bei Tisch
+- – Benehmen bei Tisch
 
-- - Verwenden unterschiedlichen Geschirrs und Besteckes
+- – Verwenden unterschiedlichen Geschirrs und Besteckes
 
-- - Tisch decken
+- – Tisch decken
 
-- - Tischdekoration
+- – Tischdekoration
 
-- - Tischgestaltung zu unterschiedlichen Anlässen
+- – Tischgestaltung zu unterschiedlichen Anlässen
 
 Für den Unterrichtsgegenstand Ernährung und Haushalt ist ein erhöhter Zeitaufwand einzuplanen und ein adäquater organisatorischer Rahmen zu schaffen.
 
@@ -2620,15 +2614,15 @@ Der Unterricht in Verkehrserziehung muss sich an den gegebenen örtlichen Verhä
 
 Besonderer Aufmerksamkeit bedürfen:
 
-- - Übungen zum Körperschema, Raumlage und Seitenkonzept
+- – Übungen zum Körperschema, Raumlage und Seitenkonzept
 
-- - Begriffsbildung (Fahrbahn, Kreuzung, Straße, Überführung usw.)
+- – Begriffsbildung (Fahrbahn, Kreuzung, Straße, Überführung usw.)
 
-- - vereinfachte haptische Darstellung (Pläne, Verkehrssituationen usw.)
+- – vereinfachte haptische Darstellung (Pläne, Verkehrssituationen usw.)
 
-- - Anwendung der Begriffe aus dem Mobilitätstraining (markante Punkte, Leitlinie, Hinweise usw.)
+- – Anwendung der Begriffe aus dem Mobilitätstraining (markante Punkte, Leitlinie, Hinweise usw.)
 
-- - gezieltes Hören und Tasten
+- – gezieltes Hören und Tasten
 
 ### Didaktische Grundsätze:
 
@@ -2640,9 +2634,9 @@ Verkehrserziehung ist mit der verbindlichen Übung Orientierung und Mobilität z
 
 ### Lehrstoff:
 
-- - Die rechtliche Stellung von Menschen mit Behinderung in der Gesellschaft und am Arbeitsplatz
+- – Die rechtliche Stellung von Menschen mit Behinderung in der Gesellschaft und am Arbeitsplatz
 
-- - Wichtige Anlaufstellen und Adressen, die für Menschen mit Behinderungen von Bedeutung sind (Bildungs- und Ausbildungsstätten, Behörden und Ämter, Bezugsquellen von Hilfsmitteln, Selbsthilfegruppen, Freizeitaktivitäten usw.)
+- – Wichtige Anlaufstellen und Adressen, die für Menschen mit Behinderungen von Bedeutung sind (Bildungs- und Ausbildungsstätten, Behörden und Ämter, Bezugsquellen von Hilfsmitteln, Selbsthilfegruppen, Freizeitaktivitäten usw.)
 
 ### Didaktische Grundsätze:
 
@@ -2672,13 +2666,13 @@ Die Arbeit an der Mimik, Gestik und Haltung kann im Rahmen der gesamten Gruppe o
 
 In den verschiedenen Kulturen nimmt Blindheit einen jeweils unterschiedlichen Stellenwert ein. Dies kann sich in folgenden Bereichen besonders auswirken:
 
-- - Begriffsbildung
+- – Begriffsbildung
 
-- - Kommunikationsfähigkeit
+- – Kommunikationsfähigkeit
 
-- - Sozialisation (gesellschaftliche Akzeptanz der Blindheit im eigenen Kulturkreis)
+- – Sozialisation (gesellschaftliche Akzeptanz der Blindheit im eigenen Kulturkreis)
 
-- - Sprachen mit eigenen Schriftzeichen
+- – Sprachen mit eigenen Schriftzeichen
 
 Die Alphabetisierung in der Muttersprache kann unter Umständen den Erwerb zusätzlich notwendiger Schriftzeichen in Punktschrift erfordern.
 
@@ -2704,21 +2698,21 @@ Das „königliche Spiel“ leistet einen wertvollen Beitrag zur Teilhabe an der
 
 Beispielsweise:
 
-- - Festigung und Anwendung von Begriffen des Alltags: Quadrat, Diagonale, Linie, Reihe; vorne, hinten, gerade, quer, schräg usw.
+- – Festigung und Anwendung von Begriffen des Alltags: Quadrat, Diagonale, Linie, Reihe; vorne, hinten, gerade, quer, schräg usw.
 
-- - Erarbeitung eines Ordnungssystems zum Aufbewahren und Finden der Figuren
+- – Erarbeitung eines Ordnungssystems zum Aufbewahren und Finden der Figuren
 
-- - Aufbau eines schachspezifischen Fachvokabulars
+- – Aufbau eines schachspezifischen Fachvokabulars
 
-- - Notieren von Zügen und Diagrammen in der Blindenschachschrift oder mit Hilfe eines Notizgerätes
+- – Notieren von Zügen und Diagrammen in der Blindenschachschrift oder mit Hilfe eines Notizgerätes
 
-- - Spiel auf zwei Brettern, wobei alle Züge notiert, die eigenen Züge angesagt und die eigenen sowie die gegnerischen Züge ausgeführt werden
+- – Spiel auf zwei Brettern, wobei alle Züge notiert, die eigenen Züge angesagt und die eigenen sowie die gegnerischen Züge ausgeführt werden
 
-- - Erlernen des „Blindspielens“, wenn das räumliche Vorstellungsvermögen hoch entwickelt ist
+- – Erlernen des „Blindspielens“, wenn das räumliche Vorstellungsvermögen hoch entwickelt ist
 
-- - Erlernen der Verwendung von Schachuhren mit tastbarem Zifferblatt oder von digital/akustischen Schachuhren
+- – Erlernen der Verwendung von Schachuhren mit tastbarem Zifferblatt oder von digital/akustischen Schachuhren
 
-- - Einführung in die Verwendung akustischer Schachcomputer oder von Schach-Software
+- – Einführung in die Verwendung akustischer Schachcomputer oder von Schach-Software
 
 ### Didaktische Grundsätze:
 

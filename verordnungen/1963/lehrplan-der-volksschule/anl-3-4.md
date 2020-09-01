@@ -214,7 +214,7 @@ Bei der Organisation des Unterrichts müssen auch die unterschiedlichen Belastun
 
 ### 9. Lehrplaneinsatz in anderen Schularten
 
-Auf Grund der Bestimmungen über den gemeinsamen Unterricht behinderter und nichtbehinderter Kinder kann der Fall eintreten, daß dieser Lehrplan ganz oder in Teilen auch auf einzelne Schüler mit bescheidmäßig festgestelltem sonderpädagogischen Förderbedarf anzuwenden ist. Über eine teilweise oder völlige Umstufung in diesen Lehrplan entscheidet der Landesschulrat gemäß § 17 Abs. 4 des Schulunterrichtsgesetzes.
+Auf Grund der Bestimmungen über den gemeinsamen Unterricht behinderter und nichtbehinderter Kinder kann der Fall eintreten, daß dieser Lehrplan ganz oder in Teilen auch auf einzelne Schüler mit bescheidmäßig festgestelltem sonderpädagogischen Förderbedarf anzuwenden ist. Über eine teilweise oder völlige Umstufung in diesen Lehrplan entscheidet die Bildungsdirektion gemäß § 8 Abs. 1 des Schulpflichtgesetzes 1985.
 
 Die vorhandenen Unterschiede zwischen dem vorliegenden Lehrplan und den Lehrplänen anderer Schularten erfordern eine auf die spezielle Bildungssituation der einzelnen Schüler abgestimmte Planung, Auswahl und Koordination, die auch im individuellen Förderplan ihren Niederschlag findet. Dabei sollte jedoch die mitunter anders geartete Belastbarkeit der Kinder mit erhöhtem Förderbedarf besonders in der Eingangsstufe beachtet werden.
 
@@ -244,7 +244,7 @@ Dieser integrative fächerübergreifende Ansatz wird durch das Klassenlehrersyst
 
 ### 11. Schulautonome Lehrplanbestimmungen
 
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1b des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation.
 
 Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in einer Klasse oder Schule an einem bestimmten Schulort sowie den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung von schulautonomen Freiräumen soll sich in diesem Sinne nicht in isolierten Einzelmaßnahmen erschöpfen, sondern bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner sowie des schulischen Umfeldes orientierten Konzeptes.
 

@@ -4,11 +4,11 @@
 
 ## (SONDERSCHULE FÜR ERZIEHUNGSSCHWIERIGE KINDER)
 
-### (1. PRÄAMBEL
+### 1. PRÄAMBEL
 
 Der Lehrplan der Sondererziehungsschule (Sonderschule für erziehungsschwierige Kinder) gilt für Kinder und Jugendliche mit sozial-emotionaler Benachteiligung und/oder besonderen erzieherischen und unterrichtlichen Bedürfnissen. Einer Beschulung nach diesem Lehrplan geht eine umfassende interdisziplinäre Diagnostik voraus.
 
-Für diese Schülerinnen und Schüler gelten je nach dem Alter und der Bildungsfähigkeit der Lehrplan der Volksschule (Anlage A), der Lehrplan der Hauptschule (BGBl. II Nr. 134/2000 in der jeweils geltenden Fassung, Anlage 1), der Lehrplan der Allgemeinen Sonderschule (Anlage C 1) oder der Lehrplan der Polytechnischen Schule (BGBl. II Nr. 236/1997 in der jeweils geltenden Fassung).
+Für diese Schülerinnen und Schüler gelten je nach dem Alter und der Bildungsfähigkeit der Lehrplan der Volksschule (Anlage A), Lehrplan der Mittelschule (Art. 1 des NMS-Umsetzungspakets, BGBl. II Nr. 185/2012, in der jeweils geltenden Fassung, Anlage 1), der Lehrplan der Allgemeinen Sonderschule (Anlage C 1) oder der Lehrplan der Polytechnischen Schule (BGBl. II Nr. 236/1997 in der jeweils geltenden Fassung).
 
 ### 2. ALLGEMEINES BILDUNGSZIEL
 
@@ -34,7 +34,7 @@ Den Schülerinnen und Schülern soll ein Lernumfeld geboten werden, welches eine
 
 ### 3. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 
-Unter Berücksichtigung der allgemeinen didaktischen Grundsätze, wie sie in den Lehrplänen der Volksschule, der Hauptschule, der Allgemeinen Sonderschule oder der Polytechnischen Schule dargestellt werden, erfordern Erziehung und Unterricht nach dem Lehrplan der Sondererziehungsschule die Beachtung weiterer didaktischer Grundsätze.
+Unter Berücksichtigung der allgemeinen didaktischen Grundsätze, wie sie in den Lehrplänen der Volksschule, der Mittelschule, der Allgemeinen Sonderschule oder der Polytechnischen Schule dargestellt werden, erfordern Erziehung und Unterricht nach dem Lehrplan der Sondererziehungsschule die Beachtung weiterer didaktischer Grundsätze.
 
 Den Lebensumständen und besonderen Bedürfnissen erziehungsschwieriger Kinder ist durch geeignete verhaltenspädagogische Fördermaßnahmen und Beziehungsangebote zu entsprechen.
 
@@ -118,10 +118,10 @@ Die Gestaltung des Klassenraums und das zur Verfügung stehende Raumangebot habe
 
 ### 5. BEMERKUNGEN ZUR STUNDENTAFEL
 
-Die Landesschulräte/der Stadtschulrat für Wien werden ermächtigt, für einzelne Klassen oder Schulen die Wochenstundenanzahl in den Pflichtgegenständen um insgesamt höchstens drei Wochenstunden zu reduzieren und allenfalls erforderliche Lehrplanadaptierungen vorzunehmen, wenn es im Hinblick auf regionale Gegebenheiten (Infrastruktur, Erreichbarkeit der Schule), im Hinblick auf die Zahl der Schülerinnen und Schüler in einer Klasse oder wegen der besonderen sozial-emotionalen Bedürfnisse von Schülerinnen und Schülern notwendig ist, um psychische oder physische, insbesondere zeitliche Überbelastungen zu vermeiden.
+Die Bildungsdirektionen werden ermächtigt, für einzelne Klassen oder Schulen die Wochenstundenanzahl in den Pflichtgegenständen um insgesamt höchstens drei Wochenstunden zu reduzieren und allenfalls erforderliche Lehrplanadaptierungen vorzunehmen, wenn es im Hinblick auf regionale Gegebenheiten (Infrastruktur, Erreichbarkeit der Schule), im Hinblick auf die Zahl der Schülerinnen und Schüler in einer Klasse oder wegen der besonderen sozial-emotionalen Bedürfnisse von Schülerinnen und Schülern notwendig ist, um psychische oder physische, insbesondere zeitliche Überbelastungen zu vermeiden.
 
 Dabei ist Sorge zu tragen, dass die erforderliche sozialpädagogische Förderung in ausreichendem Ausmaß gewährleistet ist.
 
-Zusätzlich zu den Wochenstundenangaben in den Lehrplänen der Volksschule, der Hauptschule, der Allgemeinen Sonderschule oder der Polytechnischen Schule sind für Persönlichkeitsbildung und soziales Lernen vertiefend drei Wochenstunden vorzusehen, die additiv oder integrativ geführt werden können. Dadurch sollen mittels geeigneter Maßnahmen die Selbstwahrnehmung verbessert, Selbstvertrauen und Selbstakzeptanz vermittelt und zweckmäßige, soziale Interessen berücksichtigende Verhaltensweisen und Haltungen gegenüber anderen Personen, Gruppen und Sachen aufgebaut werden.
+Zusätzlich zu den Wochenstundenangaben in den Lehrplänen der Volksschule, der Mittelschule, der Allgemeinen Sonderschule oder der Polytechnischen Schule sind für Persönlichkeitsbildung und soziales Lernen vertiefend drei Wochenstunden vorzusehen, die additiv oder integrativ geführt werden können. Dadurch sollen mittels geeigneter Maßnahmen die Selbstwahrnehmung verbessert, Selbstvertrauen und Selbstakzeptanz vermittelt und zweckmäßige, soziale Interessen berücksichtigende Verhaltensweisen und Haltungen gegenüber anderen Personen, Gruppen und Sachen aufgebaut werden.
 
 In entsprechenden Settings sollen Übungen zur Entfaltung der individuellen Persönlichkeit, zur Erweiterung und zum Aufbau von Kontakt-, Beziehungs- und Gemeinschaftsfähigkeit, zur Übernahme von Selbstverantwortung, zum Abbau von Angst und Aggressivität und zum Erwerb adäquater Konflikt- und Problemlösungskompetenzen angeboten werden.
