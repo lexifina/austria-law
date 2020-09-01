@@ -2,9 +2,9 @@
 
 ### Umfang und Inhalt der Prüfungsgebiete der Pflichtschulabschluss-Prüfung
 
-Die als „Kompetenzanforderungen“ den Prüfungsgebieten zugeordneten (Teile von) Bildungs- und Lehraufgaben der Lehrpläne der Neuen Mittelschule (Anlage 1 zur Verordnung BGBl. II Nr. 185/2012) und der Polytechnischen Schule auf der 8. Schulstufe (Anlage zur Verordnung BGBl. II Nr. 236/1997) sind im Sinne des § 1 Abs. 3 dieser Verordnung zu verstehen und der Prüfung zu Grunde zu legen. Der Kompetenznachweis erfolgt durch die positive Beurteilung des Prüfungsgebietes nach den Anforderungen der grundlegenden oder der vertieften Allgemeinbildung gemäß dem Lehrplan der Neuen Mittelschule.
+Die als „Kompetenzanforderungen“ den Prüfungsgebieten zugeordneten (Teile von) Bildungs- und Lehraufgaben der Lehrpläne der Mittelschule (Anlage 1 zur Verordnung BGBl. II Nr. 185/2012) und der Polytechnischen Schule auf der 8. Schulstufe (Anlage zur Verordnung BGBl. II Nr. 236/1997) sind im Sinne des § 1 Abs. 3 dieser Verordnung zu verstehen und der Prüfung zu Grunde zu legen. Der Kompetenznachweis erfolgt durch die positive Beurteilung des Prüfungsgebietes nach den Anforderungen der Leistungsniveaus „Standard“ sowie „Standard AHS gemäß dem Lehrplan der Mittelschule.
 
-Als Prüfungsstoff sind den Prüfungsgebieten Lehrstoffe oder Teile von Lehrstoffen der Lehrpläne der Neuen Mittelschule und der Polytechnischen Schule (auf der 8. Schulstufe) zugeordnet.
+Als Prüfungsstoff sind den Prüfungsgebieten Lehrstoffe oder Teile von Lehrstoffen der Lehrpläne der Mittelschule und der Polytechnischen Schule (auf der 8. Schulstufe) zugeordnet.
 
 Sofern sich die den genannten Lehrplänen (wortgetreu) entnommenen Passagen auf Unterricht und auf Schülerinnen und Schüler beziehen, gelten sie unter sinngemäßer Anwendung auf die Externistenprüfungssituation für Prüfungskandidatinnen und Prüfungskandidaten der Pflichtschulabschluss-Prüfung.
 
