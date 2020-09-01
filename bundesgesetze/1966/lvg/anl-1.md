@@ -6,4 +6,4 @@
 
 - 3. Fachkoordination im Sinne des § 54a Abs. 1 lit. b SchUG
 
-- 4. Koordination an Neuen Mittelschulen (§ 59b Abs. 1a Z 2 GehG)
+- 4. Koordination an Mittelschulen (§ 59b Abs. 1a Z 2 GehG)
