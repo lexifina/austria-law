@@ -1,321 +1,199 @@
 ### Anlage
 
-### LEHRPLAN FÜR DEN EVANGELISCHEN RELIGIONSUNTERRICHT AN DER OBERSTUFE DER ALLGEMEIN BILDENDEN HÖHEREN SCHULEN
+### Lehrplan für den evangelischen Religionsunterricht an der Oberstufe der allgemeinbildenden höheren Schule einschließlich deren Sonderformen
 
-### Bildungs- und Lehraufgaben (für alle Klassen):
+### Bildungs- und Lehraufgabe
 
-Der evangelische Religionsunterricht an der Schule ist doppelt begründet: Einerseits im Verkündigungs- und Bildungsauftrag der Kirche, andererseits im Erziehungs- und Bildungsauftrag der öffentlichen Schule. Der Pflichtgegenstand Evangelische Religion versteht sich als Angebot für Schülerinnen und Schüler. Durch die offene Auseinandersetzung mit religiösen und ethischen Themen lernen sie Möglichkeiten der persönlichen Orientierung und Sinnfindung, erproben ihre Fähigkeit zu Verständigung und Toleranz und üben sich in Solidarität. Der evangelische Religionsunterricht ist eine Chance für die Schule, denn er nimmt als eigenes Fach die religiöse und ethische Dimension des umfassenden Bildungsauftrages der Schule wahr. Der evangelische Religionsunterricht übernimmt die Aufgabe, eine Begegnung mit der biblischen Verkündigung, wie sie in der Heiligen Schrift und in den Bekenntnissen bezeugt wird, und eine Begegnung mit dem Bildungsauftrag der Gesellschaft in einem gegenseitigen Dialog herbeizuführen.
+Der evangelische Religionsunterricht hat Teil am allgemeinen Bildungsziel der Schule (§ 2 des Schulorganisationsgesetzes, BGBl. I Nr. 242/1962) und leistet einen grundlegenden Beitrag zur religiös-ethisch-philosophischen Bildungsdimension der Schule, indem er die Schülerinnen und Schüler in ihrer Suche nach Sinn unterstützt. Neben der Entwicklung von Selbst- und Sozialkompetenz, emotionaler und methodischer Kompetenz sowie dem Erwerb von Kenntnissen, kann der Religionsunterricht insbesondere Orientierungen zur Lebensgestaltung und Hilfen zur Bewältigung von Alltags- und Grenzsituationen im privaten und schulischen Leben anbieten.
 
-Für den evangelischen Religionsunterricht in der Sekundarstufe II ergeben sich daraus, anknüpfend an die Sekundarstufe I, als Ziele, dass die Schülerinnen und Schüler
+Der evangelische Religionsunterricht an der Schule ist doppelt begründet: Einerseits im Verkündigungs- und Bildungsauftrag der Kirche, andererseits im Erziehungs- und Bildungsauftrag der öffentlichen Schule. Er nimmt als eigenes Fach die religiöse und ethische Dimension des umfassenden Bildungsauftrages der Schule wahr. Er bietet den Schülerinnen und Schülern eine Begegnung mit der biblischen Verkündigung, wie sie in der Heiligen Schrift und in den Bekenntnissen bezeugt wird, sowie eine Begegnung mit dem Bildungsauftrag der Gesellschaft in einem gegenseitigen Dialog. In der Auseinandersetzung mit religiösen und ethischen Themen lernen sie Möglichkeiten der persönlichen Orientierung und Sinnfindung kennen, erproben ihre Fähigkeit zu Verständigung und Toleranz und üben sich in Solidarität.
 
-- a. sich selbst mit Stärken und Schwächen als wertvoll annehmen können und mit dem Anderen und am Anderen reifen;
+Der evangelische Religionsunterricht ermöglicht Schülerinnen und Schülern sich selbst und andere als Geschöpfe Gottes mit individuellen Stärken und Schwächen wahrzunehmen. Er bestärkt sie im Sinne der Inklusion, sich und andere anzunehmen und im Blick auf gemeinsame Aufgaben Verantwortung für sich und die Gemeinschaft zu übernehmen. Er unterstützt die Heranwachsenden dabei, den Glauben als Möglichkeit zu entdecken, die Wirklichkeit zu deuten, ihr Leben zu gestalten und religiöse Sprach- und Gestaltungsfähigkeit zu entwickeln. Er fördert die Rückbesinnung auf die eigenen religiösen und kulturellen Wurzeln und eröffnet Räume des interreligiösen und interkulturellen Lernens. Er beteiligt sich an der Gestaltung der Schule als Lebens- und Erfahrungsraum, insbesondere durch die Mitgestaltung von Festen, Feiern und Gottesdiensten.
 
-- b. ihre Lebenswelten entdecken, erschließen und zu einem mündigen Selbst- und Weltverständnis finden;
+### Kompetenzmodell
 
-- c. in der Auseinandersetzung mit Erfahrungen, Lebensgestaltung und Lebensentwürfen Anderer zu Dialogfähigkeit und interreligiösem Handeln bereit werden;
+Der evangelische Religionsunterricht unterstützt den Erwerb von prozessorientierten Kompetenzen in folgenden Kompetenzbereichen:
 
-- d. sich existenziellen Fragen stellen, sich mit Antworten aus der religiösen und philosophischen Tradition auseinandersetzen und zu begründeten Stellungnahmen finden;
+- – Wahrnehmen und beschreiben (Perzeption)
 
-- e. sich der Herausforderungen und Anforderungen unserer Welt in Vergangenheit und Gegenwart bewusst werden, sie auf ihre Auswirkungen hin befragen und Orientierung finden;
+- – Verstehen und deuten (Kognition)
 
-- f. erkennen, wo und wie, besonders in der Bibel, von Gott gesprochen wird und warum und mit welchen Konsequenzen Gottes Existenz bezweifelt wurde und wird;
+- – Gestalten und handeln (Performanz)
 
-- g. religiöse Ausdrucksformen entdecken, sie in ihren historischen, soziologischen, psychologischen und religiösen Wurzeln verstehen und authentische Gestaltungsformen finden;
+- – Kommunizieren und (be)urteilen (Interaktion)
 
-- h. die Bedeutung der Kirchen und ihre Aufgaben in der Welt erkennen, ihre historischen Bedingungen verstehen und eigene Standpunkte dazu finden.
+- – Teilhaben und entscheiden (Partizipation)
 
-### Beiträge zu den Bildungsbereichen (für alle Klassen):
+Dabei greift der evangelische Religionsunterricht auf folgende inhaltsbezogene Kompetenzdimensionen von Religion zurück:
 
-Der evangelische Religionsunterricht leistet einen grundlegenden Beitrag zur religiös-ethisch-philosophischen Bildungsdimension der Schule, indem er die Schülerinnen und Schüler in ihrer Suche nach Sinn unterstützt. Neben der Entwicklung von Selbst- und Sozialkompetenz, emotionaler und methodischer Kompetenz, sowie dem Erwerb von Kenntnissen, kann der Religionsunterricht insbesondere Orientierungen zur Lebensgestaltung und Hilfen zur Bewältigung von Alltags- und Grenzsituationen im privaten und schulischen Leben anbieten.
+- – Menschen und ihre Lebensorientierung
 
-Sprache und Kommunikation:
+- – Gelehrte und gelebte Bezugsreligion
 
-- - Die heilende und schädliche Wirkung von Sprache wahrnehmen und reflektieren;
+- – Religion in Gesellschaft und Kultur
 
-- - Schöpferische Möglichkeiten und Ausdrucksformen von Sprache erproben;
+- – Religiöse und weltanschauliche Vielfalt
 
-- - Eigene Standpunkte und deren Begründung entwickeln;
+### Grundkompetenzen
 
-- - In der Beschäftigung mit religiösen Kommunikationsformen dialogfähig werden;
+Der evangelische Religionsunterricht will Schülerinnen und Schüler zu folgende Kompetenzen führen:
 
-- - Eigene religiöse Sprachfähigkeit weiterentwickeln und anwenden;
+- – Sich selbst und das eigene Lebensumfeld offen und differenziert wahrnehmen
 
-- - Literarische Texte aus der Bibel und aus Zeugnissen anderer Religionen erschließen und interpretieren;
+- – Beziehungen achtsam und wertschätzend gestalten
 
-- - Literarische Texte in ihrer religiösen Dimension erschließen;
+- – Grundlagen und Grundformen evangelischen Glaubens verstehen
 
-- - Die ethischen Implikationen moderner Medien beleuchten.
+- – Ausdrucksformen des Glaubens kennen, reflektieren, gestalten
 
-Mensch und Gesellschaft:
+- – Inhalte und Deutungsmuster eigener und anderer Konfessionen/Religionen/Weltanschauungen kennen und respektvoll kommunizieren sowie Zweifel und Kritik artikulieren
 
-- - Gesellschaftliche Gestaltungskraft christlicher Traditionen erschließen und die Beiträge anderer Religionen bedenken;
+- – Herausforderungen unserer Welt wahrnehmen, auf Grund des evangelischen Glaubens Stellung beziehen und ethisch verantwortlich handeln
 
-- - Mitverantwortung zum Gelingen zwischenmenschlicher Beziehungen übernehmen;
+### Didaktische Grundsätze
 
-- - Sich mit Wertesystemen, Weltanschauungen und Ideologien auseinandersetzen;
+- 1. Die Lebenswelten und Lebenserfahrungen der Schülerinnen und Schüler, der Lehrerinnen und Lehrer stehen im Mittelpunkt. Sie sind Ausgangspunkt und Ziel zugleich.
 
-- - Im Umgang mit verschiedenen Wahrheiten zur Toleranz fähig werden;
+- 2. Der Religionsunterricht nimmt das unterschiedliche Ausmaß kirchlicher Sozialisation bzw. religiöser Erfahrungen der Schülerinnen und Schüler durch Differenzierung und Individualisierung ernst und wendet sich an alle Schülerinnen und Schüler, wie unterschiedlich ihre religiösen Einstellungen auch sein mögen.
 
-- - Konfliktfähigkeit einüben, Modelle der Versöhnung vermitteln und Mediation an der Schule mittragen;
+- 3. Diese Auseinandersetzung führt alle im Lernprozess Beteiligten zu einem neuen, eigenverantwortlichen Umgang mit sich selbst, zu einer offenen Haltung der Umwelt gegenüber und zum Dialog mit Menschen, die anders sind als sie selbst.
 
-- - Sich mit Frieden und Gerechtigkeit als christlichem Auftrag auseinandersetzen und Möglichkeiten der Umsetzung finden;
+- 4. Die Lehrerinnen und Lehrer im Unterrichtsgegenstand Evangelische Religion bieten vielfältige, schulartspezifische, individualisierte, subjektbezogene Lernformen. Die didaktisch-methodischen Entscheidungen der Lehrerinnen und Lehrer werden in theologischer Verantwortung, die einerseits der Bibel und den Bekenntnisschriften und andererseits einer ökumenischen bzw. interreligiösen Dialogfähigkeit verpflichtet sind, und unter Berücksichtigung der fachspezifischen Besonderheiten (Groß-/Kleingruppen, Anzahl der Wochenstunden, oftmals jahrgangs- und schulübergreifend, Stadt/Land, Diasporasituation, regionale Besonderheiten) getroffen. Blockungen von Unterrichtsstunden zu größeren Einheiten können unter bestimmten organisatorischen und pädagogischen Bedingungen sinnvoll sein.
 
-- - Wirtschaft und Arbeitswelt unter sozialethischem Gesichtspunkt betrachten;
+### Zentrales fachliches Konzept
 
-- - Werte von Minderheiten und aus der Gesellschaft Ausgestoßenen kennen und schätzen lernen.
+Der evangelische Religionsunterricht leistet einen grundlegenden Beitrag zur religiös-ethisch-philosophischen Bildungsdimension der Schule, indem er die Schülerinnen und Schüler in ihrer Suche nach Sinn begleitet, Kommunikation einübt, die Stellung des Menschen in der Gesellschaft kritisch wahrnimmt, ein förderliches Verhältnis zu Natur und Technik herstellt und Kreativität ganzheitlich Raum gibt. Er nimmt Schülerinnen und Schüler in ihrer Einzigartigkeit wahr und öffnet einen Raum für existenzielle Fragen und ihre spirituellen Dimensionen. Neben der Entwicklung von Selbst-, Sozial-, emotionaler und methodischer Kompetenz bietet er insbesondere Orientierung, die in christliche Tradition und das reformatorische Erbe eingebettet ist, sowie Hilfe zur Lebensgestaltung und zur Bewältigung von Alltags- und Grenzsituationen. Er fördert eine Kultur des Fragens und der kritischen Auseinandersetzung sowie des Miteinanders und der Solidarität.
 
-Natur und Technik:
+Der evangelische Religionsunterricht begleitet den altersspezifischen Entwicklungsprozess der Schülerinnen und Schüler von Einstellungen und Verhaltensweisen zu religiösen und ethischen Themen. Dabei wird angestrebt, aus dem vermittelten Wissen eine grundlegende Bedeutung für den Einzelnen und sein Wirken in der Gesellschaft zu erreichen.
 
-- - Modelle des Verhältnisses von Glauben und Vernunft auf ihre Auswirkungen auf die Gestaltung von Natur und Technik beziehen;
+### Kompetenzbeschreibungen pro Schulstufe
 
-- - Wissenschaftliche Erkenntnisse mit Argumenten christlicher Ethik in Beziehung setzen;
+Es gelten die sechs Grundkompetenzen für alle Schulstufen.
 
-- - Technologien und Ressourcen verantwortungsvoll nutzen;
+### Interreligiös vereinbarte Kompetenzen
 
-- - Eigene Möglichkeiten finden, die Schöpfung als Gabe und Aufgabe zu sehen.
+In Hinblick auf die kompetenzorientierte Reifeprüfung sind die 14 interreligiös vereinbarten Kompetenzen bei der Erarbeitung des Lehrstoffs zu berücksichtigen. Die insbesondere im Hinblick auf die Reifeprüfung zu erwerbenden Kompetenzen sind folgende:
 
-Gesundheit und Bewegung:
+- – Die Schülerinnen und Schüler sind in der Lage, sich selbst, ihr Lebensumfeld und die Welt mit ihren Chancen, Problemen, Grenzen und Entwicklungsmöglichkeiten offen und differenziert wahrzunehmen und diese Wahrnehmung zum Ausdruck zu bringen.
 
-- - Zu einer positiven Grundeinstellung zum eigenen Körper und dessen Gesunderhaltung finden;
+- – Die Schülerinnen und Schüler können religiös bedeutsame Phänomene wahrnehmen. Sie (er)kennen und verstehen Sprach-, Kommunikations- und Gestaltungsformen, die für das religiöse Selbst- und Weltverständnis charakteristisch sind.
 
-- - Den eigenen Beitrag zum Umgang mit Krankheit und Leid in unserer Gesellschaft erkennen;
+- – Die Schülerinnen und Schüler erkennen die vielfältigen Dimensionen religiösen Denkens und Handelns und reflektieren die unterschiedlichen Zugänge zur Religion sowie verschiedene Ausdrucksformen von Spiritualität.
 
-- - Die Dominanz des Schönen, Jugendlichen und der körperlichen Leistungsfähigkeit hinterfragen;
+- – Die Schülerinnen und Schüler können die zentrale Botschaft, die Grundbegriffe, die Aussagen der wichtigsten Texte und Lehren, sowie entscheidende Phasen und geschichtliche Schlüsselereignisse ihrer Religion in ihrer konfessionellen Ausprägung wiedergeben und deuten sowie Bezüge zu anderen Religionen oder Konfessionen herstellen. Sie können in der Fülle des Einzelnen religionsspezifische und theologische Leitmotive entdecken.
 
-- - Sport auf seine ethische Dimension hin befragen;
+- – Die Schülerinnen und Schüler sind in der Lage, zwischen verschiedenen kulturellen Ausprägungen ihrer Religion in ihrer konfessionellen Ausprägung zu differenzieren, deren Gemeinsamkeiten und Unterschiede zu erkennen und sensibel darzustellen.
 
-- - Sucht und Sehnsucht in ihrer Spannung verstehen.
+- – Die Schülerinnen und Schüler können Grundformen religiöser Praxis (zB Rituale sowie religiöse Riten und Feiern) in ihrer allgemeinen und persönlichen Bedeutung beschreiben und reflektieren.
 
-Kreativität und Gestaltung:
+- – Die Schülerinnen und Schüler können eigene religiöse Vorstellungen auf Grund der zentralen Deutungsmuster ihrer Religion in ihrer konfessionellen Ausprägung reflektieren. Sie können wichtige Grundlagen anderer Religionen, Konfessionen oder Weltanschauungen darlegen.
 
-- - Freude an den eigenen kreativen und musischen Fähigkeiten erleben;
+- – Die Schülerinnen und Schüler sind in der Lage, die zentralen Deutungsmuster ihrer Religion in ihrer konfessionellen Ausprägung mit den Deutungsmustern anderer religiöser Traditionen, Weltanschauungen und Weltbilder in Beziehung zu setzen.
 
-- - Feste und Feiern gestalten;
+- – Auf Basis ihres Wissens und der erworbenen dialogischen Grundhaltung sind die Schülerinnen und Schüler in der Lage, in der (religions)pluralen Gesellschaft mit Angehörigen anderer Kulturen, Konfessionen und Religionen respektvoll zu kommunizieren.
 
-- - Ausdrucksformen persönlicher und gemeinschaftlicher Religiosität weiterentwickeln;
+- – Die Schülerinnen und Schüler können verschiedene (religiös fundierte) Modelle ethischen Handelns beschreiben und beurteilen.
 
-- - Bildende Kunst, Architektur und Populärkultur (Musik, Film, Mode usw.) in ihrer religiösen Dimension erschließen.
+- – Die Schülerinnen und Schüler sind fähig, auf der Basis religiöser Grundwerte zu ethischen Konflikten sowie den damit verbundenen gesellschaftlichen Diskursen Stellung zu nehmen.
 
-### Didaktische Grundsätze (für alle Klassen):
+- – Die Schülerinnen und Schüler sind fähig, die zentrale Botschaft und die Deutungsmuster ihrer Religion in ihrer konfessionellen Ausprägung als relevant für das Leben des oder der Einzelnen und das Leben in der Gemeinschaft aufzuzeigen und zu würdigen.
 
-Für den Lernort “Evangelischer Religionsunterricht” in der Sekundarstufe II werden die didaktischen Grundsätze des Lehrplans für die Sekundarstufe I aufgegriffen und im Folgenden weiterentwickelt:
+- – Die Schülerinnen und Schüler sind in der Lage, in (inter)kulturellen und ethischen Herausforderungen unserer Welt Handlungsoptionen zu entwickeln und zu begründen, sowie Möglichkeiten von eigenem verantwortlichem Handeln zu beschreiben.
 
-- 1. Die Lebenswelten der Schülerinnen und Schüler und der Lehrerinnen und Lehrer stehen mit ihrer Weite, Vielfalt und Differenziertheit im Mittelpunkt. In ihnen kommt es zu einer Begegnung mit den Grundfragen des Menschseins, mit Themen der Gegenwart und Zukunft und mit Angeboten von Lebens- und Weltdeutungen.
+- – Die Schülerinnen und Schüler können einen verantwortlichen Umgang mit Mensch und Natur darlegen.
 
-- 2. Der Religionsunterricht ermöglicht allen am Lernprozess Beteiligten Rückblicke auf Erfahrungen in ihrem Leben und weckt ihre Neugier auf die Zukunft. Ausgangspunkt ist das Erste und Zweite Testament (AT und NT) in Auseinandersetzung mit anderen Religionen und Weltanschauungen, philosophischen Entwürfen und neueren religiösen Strömungen.
+### Anwendungsbereiche
 
-- 3. Der Religionsunterricht führt die Schülerinnen und Schüler zur Begegnung und Auseinandersetzung mit Ideologien, Weltanschauungen und Wertesystemen und verhilft ihnen dazu, mündige und dialogfähige Menschen zu werden.
+In Hinblick auf die Mindestanzahl der zu behandelnden Themen wird auf die entsprechende Prüfungsordnung zur Reifeprüfung verwiesen. Die wesentlichen Bereiche sind anhand folgender Inhalte zu konzipieren und den Grundkompetenzen zuzuordnen.
 
-Methodische Anmerkung: Im Hinblick auf die Reifeprüfung leistet der Religionsunterricht einen Beitrag zu Grundfragen des Verstehens, zu wissenschaftspropädeutischen methodischen Fragen und zur Fähigkeit der Schülerinnen und Schüler, Inhalte zu präsentieren.
+### Lehrstoff
 
-### Fachspezifische Besonderheiten (für alle Klassen):
+5. Klasse:
 
-Der vorliegende Lehrplan berücksichtigt die fachspezifischen Besonderheiten (Groß-/Kleingruppen, Anzahl der Wochenstunden, oftmals jahrgangs- und schulübergreifend, Stadt/Land, Diasporasituation, regionale Besonderheiten), indem er sowohl einen Vorschlag bietet, wie der Lehrstoff auf die Jahrgänge verteilt werden kann, als auch die eigenverantwortliche Aufteilung durch die Unterrichtenden ermöglicht.
+1. und 2. Semester:
 
-Weiters sind zu berücksichtigen:
+- – Reformation: Geschichtliche Persönlichkeiten und Vorbilder; Rechtfertigungslehre damals und heute
 
-- - Altersspezifische Veränderungen in den moralischen und religiösen kognitiven Strukturen;
+- – Weltreligionen: Islam
 
-- - Verbindung von Wissen, Bedeutungslernen, identifikatorischem Lernen;
+- – Leben und Botschaft Jesu
 
-- - Fragen von Dominanz-, Minderheiten- und Randgruppenkultur;
+- – Umgang mit Verschiedenartigkeiten in Religion und Gesellschaft
 
-- - Interreligiöse und ökumenische Begegnung;
+- – Die Arbeit der Diakonie
 
-- - Vielfalt der Methoden und Lernformen (z. B. narrative Kultur, Gespräch, Stille, offene Lernphasen, Projekte, Lehrausgänge, Feste).
+- – Kirchen im Nationalsozialismus
 
-- - Bei der Umsetzung des Lehrplans ist in pädagogischer Eigenverantwortung zu berücksichtigen, ob der evangelische Religionsunterricht mit einer oder zwei Wochenstunden eingerichtet ist.
+- – Bewahrung der Schöpfung
 
-### Kompetenzmodell (für alle Klassen):
+6. Klasse:
 
-Der evangelische Religionsunterricht führt zum Erwerb von Kompetenzen in folgenden Kompetenzbereichen:
+1. Semester:
 
-- - Wahrnehmen und beschreiben (Perzeption)
+- – Gewalt und Gewaltfreiheit
 
-- - Verstehen und deuten (Kognition)
+- – Geschichte und Botschaft des AT
 
-- - Gestalten und handeln (Performanz)
+- – Weltreligionen: Judentum
 
-- - Kommunizieren und (be)urteilen (Interaktion)
+- – Ökumene
 
-- - Teilhaben und entscheiden (Partizipation)
+2. Semester:
 
-Dabei greift der evangelische Religionsunterricht auf folgende Kompetenzdimensionen von Religion zurück:
+- – Christliche Feste und Rituale
 
-- - Menschen und ihre Lebensorientierung
+- – Protestantismus in Österreich
 
-- - Gelehrte und gelebte Bezugsreligion
-
-- - Religion in Gesellschaft und Kultur
-
-- - Religiöse und weltanschauliche Vielfalt
-
-### Bildungs- und Lehraufgabe, Lehrstoff:
-
-### 5. Klasse:
-
-### 1. und 2. Semester
-
-(1) Die Schülerinnen und Schüler sind in der Lage, sich selbst, ihr Lebensumfeld und die Welt mit ihren Chancen, Problemen, Grenzen und Entwicklungsmöglichkeiten offen und differenziert wahrzunehmen und diese Wahrnehmung zum Ausdruck zu bringen.
-
-(2) Die Schülerinnen und Schüler können religiös bedeutsame Phänomene wahrnehmen. Sie (er)kennen und verstehen Sprach-, Kommunikations- und Gestaltungsformen, die für das religiöse Selbst- und Weltverständnis charakteristisch sind.
-
-(3) Sie erkennen die vielfältigen Dimensionen religiösen Denkens und Handelns und reflektieren die unterschiedlichen Zugänge zur Religion sowie verschiedene Ausdrucksformen von Spiritualität.
-
-(4) Die Schülerinnen und Schüler können die zentrale Botschaft, die Grundbegriffe, die Aussagen der wichtigsten Texte und Lehren, sowie entscheidende Phasen und geschichtliche Schlüsselereignisse ihrer Religion/Konfession wiedergeben und deuten. Sie können in der Fülle des Einzelnen religionsspezifische und theologische Leitmotive entdecken.
-
-Diese Kompetenzen werden durch folgende Lehrplaninhalte erworben (Lehrstoff):
-
-5.a: Die Schülerinnen und Schüler erleben die Suche nach Orientierung in ihren eigenen Identitäten: Sie setzen sich mit den Veränderungen ihres eigenes Körpers auseinander und finden sich in ihrem unterschiedlichen So-Sein als von Gott geschaffen.
-
-5.b: Die Lebenswelt der Schülerinnen und Schüler wird durch eine Vielzahl an Einflüssen bestimmt und komplex gemacht: Sie setzen sich mit diesen Einflüssen auseinander und nehmen deren unterschiedliche Bedeutung für ihr eigenes Leben wahr.
-
-5.c: Die Schülerinnen und Schüler erleben eine zunehmend multikulturelle und religiös-plurale Gesellschaft: Sie erkennen in den Lebensentwürfen der Religionsstifter und in den Lehren der Weltreligionen deren Leitbilder und religiöse Motivation und bejahen Toleranz als Voraussetzung für gesellschaftliches Zusammenleben.
-
-5.d: Den Schülerinnen und Schülern begegnet in Werken der Jugendkultur und in der Berührung mit religiösen Sondergemeinschaften und destruktiven Kulten das Thema Weltuntergang und Endzeiterwartung: Sie verstehen die dargestellten Motive auf dem Hintergrund der biblischen Tradition und lernen, apokalyptische Hoffnungsaussagen von Angst machenden Bildern zu unterscheiden.
-
-5.e: Die Schülerinnen und Schüler erfahren das Fehlen von Gerechtigkeit im persönlichen wie im sozialen und globalen Zusammenhang: Sie lernen Initiativen kennen, die zum Ziel haben, Ungerechtigkeit zu überwinden, setzen sich mit deren Motivation auseinander und entwickeln eigene Visionen eines gerechten Zusammenlebens.
-
-5.f: Die Schülerinnen und Schüler treffen in ihren Lebenswelten auf verschiedene Idealbilder, nach denen sich Menschen ausrichten – Idole, technischer Fortschritt, Konsum ua.: Sie erkennen auf dem Hintergrund des 1. Gebots Versuchung und Gefahr solcher Idealbilder und lernen einen reifen Umgang jenseits.
-
-5.g: Die Schülerinnen und Schüler erleben eine Feierkultur, die sich weder am Kirchenjahr noch an den Jahreszeiten orientiert: Sie verstehen das Feiern als Ausdruck der Freude über das Geschenk des Lebens (z. B. Geburtstag), der Freiheit (z. B. Schulschluss), werden in ihrer Fähigkeit zu feiern bestärkt und bekommen so einen neuen Zugang zu religiösen Festen.
-
-5.h: Die Schülerinnen und Schüler haben unterschiedlich intensive Erfahrungen mit Angehörigen anderer christlicher Konfessionen; sie erleben einerseits gelungene ökumenische Schulveranstaltungen, andererseits fehlt ihnen weithin das Verständnis für konfessionelle Unterschiede: Auf dem Hintergrund möglicher konfessionsübergreifender Begegnungen können sie Gemeinsames und Besonderheiten der christlichen Konfessionen benennen und entwickeln ein wachsendes Verständnis für das ökumenische Ziel einer versöhnten Verschiedenheit.
-
-### 6. Klasse:
-
-### 3. Semester – Kompetenzmodul 3
-
-(5) Die Schülerinnen und Schüler sind in der Lage, zwischen verschiedenen kulturellen Ausprägungen ihrer Religion zu differenzieren, deren Gemeinsamkeiten und Unterschiede zu erkennen und sensibel darzustellen.
-
-(6) Die Schülerinnen und Schüler können Grundformen religiöser Praxis (z. B. Rituale, religiöse Riten und Feiern) in ihrer allgemeinen und persönlichen Bedeutung beschreiben und reflektieren.
-
-### Wiederholung von 1-2 Kompetenzen aus der 5. Klasse
-
-Lehrstoff: siehe unter Modul 4
-
-### 6. Klasse:
-
-### 4. Semester – Kompetenzmodul 4
-
-(7) Die Schülerinnen und Schüler können eigene religiöse Vorstellungen auf Grund der zentralen Deutungsmuster ihrer Religion reflektieren. Sie können wichtige Grundlagen anderer Religionen/Konfessionen/Weltanschauungen darlegen.
-
-(8) Die Schülerinnen und Schüler sind in der Lage, die zentralen Deutungsmuster ihrer Religion mit den Deutungsmustern anderer religiöser Traditionen/Weltanschauungen/Weltbilder in Beziehung zu setzen.
-
-### Wiederholung von 1-2 Kompetenzen aus der 5. Klasse
-
-Die Kompetenzen von Kompetenzmodul 3 und Kompetenzmodul 4 werden durch folgende Lehrplaninhalte erworben (Lehrstoff):
-
-6.a: Die Schülerinnen und Schüler erfahren Bestärkung und Verunsicherung im Umgang mit Anderen: Sie begreifen die grundlegende Bedeutung von Kommunikation für die eigene Identitätsentwicklung und üben Kommunikationsprozesse ein.
-
-6.b: Die Schülerinnen und Schüler finden sich selbst als fragende Menschen wieder: Sie stellen sich den Grundfragen des Lebens und beziehen mögliche Antworten auf ihr eigenes Leben.
-
-6.c: Die Schülerinnen und Schüler nehmen Angst vor dem Fremden wahr (fremde Menschen, fremde Situationen ua.): Sie begreifen an Beispielen aus der Bibel die theologische und anthropologische Herausforderung, die in der Begegnung mit dem Fremden liegt, und sind in der Lage, sich auf das Fremde einzulassen.
-
-6.d: Die Schülerinnen und Schüler erleben in ihrer näheren Umgebung die Konfrontation mit dem Tod: Sie entwickeln eigene Vorstellungen von einem Leben nach dem Tod, setzen diese in Beziehung zur christlichen Botschaft von der Auferstehung und verstehen den Sinn von Begräbnisritualen für die Bewältigung der Absolutheit des Todes.
-
-6.e: Die Schülerinnen und Schüler sind Teil einer Gesellschaft, die ihre nationalsozialistische Vergangenheit aufzuarbeiten begonnen hat: Sie setzen sich mit den christlichen Wurzeln des Antijudaismus, sowie den Auswirkungen von alten und neuen Sündenbockmechanismen und Rassismus auseinander und können begründen, warum die Kirche sich heute als Anwältin von Demokratie und Menschenrechten versteht.
-
-6.f: Die Schülerinnen und Schüler sind durch ihre Persönlichkeitsentwicklung betroffen von der Entmythologisierung ihres Kinderglaubens: Sie erkennen durch die Beschäftigung mit den Überlieferungsschichten der Bibel, dass Entwicklung ein Grundmotiv im Verhältnis Gott Mensch darstellt, und lassen sich ein auf die Vielfalt der Zugänge zu religiösen Erfahrungen.
-
-6.g: Die Schülerinnen und Schüler bilden eine Patch-Work-Identity aus, in der häufig funktionalisierte Formen der Religiosität eine Rolle spielen (die eigenen Wünsche von Gott verwirklichen lassen wollen, Amulette und Glücksbringer, Kreuze als Modeschmuck ua.): Modelle der christlichen Dogmatik können in diesem konstruktiven Prozess eine neue Bedeutung erfahren und die Schülerinnen und Schüler werden sich der Relevanz einer persönlichen religiösen Biografie bewusst.
-
-6.h: Die Schülerinnen und Schüler kennen von schulischen Projekten und aus Spendenaufrufen in den Medien die Arbeit der Diakonie und der kirchlichen Entwicklungszusammenarbeit: Sie lernen kirchliche Einrichtungen kennen, verstehen die Motivation des christlichen Engagements aus biblischen Leitbildern sowie historischen Vorbildern und sind bereit, über die Möglichkeiten eines eigenen Beitrags nachzudenken.
+- – Der Mensch in seiner Geschöpflichkeit
 
 7. Klasse:
 
-5. Semester Kompetenzmodul 5
+1. Semester:
 
-(9) Auf Basis ihres Wissens und der erworbenen dialogischen Grundhaltung sind die Schülerinnen und Schüler in der Lage, in der (religions)pluralen Gesellschaft mit Angehörigen anderer Kulturen, Konfessionen und Religionen respektvoll zu kommunizieren.
+- – Religion in der Gegenwartskultur
 
-(10) Die Schülerinnen und Schüler können verschiedene (religiös fundierte) Modelle ethischen Handelns beschreiben und beurteilen.
+- – Evangelische Kirchen in Österreich
 
-Wiederholung von 1-2 Kompetenzen aus früheren Semestern
+- – Religiöse Sondergemeinschaften und Weltanschauungen
 
-Lehrstoff: siehe unter Modul 6
+- – Bioethik
 
-7. Klasse:
+2. Semester:
 
-6. Semester Kompetenzmodul 6
+- – Weltreligionen: Hinduismus und Buddhismus
 
-(11) Die Schülerinnen und Schüler sind fähig, auf der Basis religiöser Grundwerte zu ethischen Konflikten sowie den damit verbundenen gesellschaftlichen Diskursen Stellung zu nehmen.
+- – Umgang mit Leid
 
-(12) Die Schülerinnen und Schüler sind fähig, die zentrale Botschaft und die Deutungsmuster ihrer Religion als relevant für das Leben des/der Einzelnen und das Leben in der Gemeinschaft aufzuzeigen und zu würdigen.
+- – Sterben, Tod und Auferstehungshoffnung
 
-Wiederholung von 1-2 Kompetenzen aus früheren Semestern
-
-Die Kompetenzen von Kompetenzmodul 5 und Kompetenzmodul 6 werden durch folgende Lehrplaninhalte erworben (Lehrstoff):
-
-7.a: Die Schülerinnen und Schüler haben je eigene sexuelle Wunschvorstellungen: Sie begreifen die Unterschiedlichkeit der Bedürfnisse und lernen, Verantwortung für sich und andere zu übernehmen.
-
-7.b: Die Schülerinnen und Schüler begegnen verschiedenen Entwürfen von Lebensglück und Sinn: Sie entwickeln aus den Traditionen des Christentums, anderen Religionen, philosophischen Entwürfen und gesellschaftlichen Entwicklungen Kriterien für ein sinnvolles Leben und finden zu einer persönlichen Definition von Lebensglück.
-
-7.c: Die Schülerinnen und Schüler erfahren Leid durch Gewalt im persönlichen Umfeld und in der Welt: Sie setzen sich mit den Traditionen der Gewalt und Gewaltfreiheit in den Religionen auseinander und lernen, mit Konflikten im eigenen Umfeld und in der Gesellschaft umzugehen.
-
-7.d: Die Schülerinnen und Schüler kommen in ihrem Umfeld in Berührung mit Phänomenen des Bösen und verarbeiten diese Erlebnisse unterschiedlich (Angst, Verdrängung, Faszination ua.): Sie erfassen die Willensfreiheit des Menschen als Ermöglichung seiner Entscheidung zum Bösen und erkennen die Notwendigkeit, die eigenen Schattenseiten zu integrieren.
-
-7.e: Die Schülerinnen und Schüler leben als junge Männer und Frauen in der Spannung zwischen ihrem biologischen Geschlecht und den gesellschaftlichen Erwartungen: Sie können die verschiedenen Faktoren, die die Entstehung solcher Erwartungen beeinflussen, unterscheiden und erschließen die emanzipatorische Dimension der biblischen Überlieferung.
-
-7.f: Den Schülerinnen und Schülern begegnet die Sehnsucht nach Erlösung und Neubeginn in ihrem persönlichen Umfeld; sie suchen Antworten in verschiedensten Erlösungsangeboten der Jugendkultur: Sie begreifen das Leben und Wirken Jesu als eine mögliche Antwort auf der Suche nach gelingendem Leben, setzen ihre Hoffnung auf Entgrenzung in Beziehung zur Botschaft von der Auferstehung Jesu und können zu modernen Interpretationen der Person Jesu begründet Stellung nehmen.
-
-7.g: Die Schülerinnen und Schüler werden mit einer Vielzahl von religiösen Angeboten konfrontiert: Sie können religiöse Sondergemeinschaften, Freikirchen und Kirchen am Maßstab christlicher Gewissensfreiheit messen, sie verstehen, was an den religiösen Angeboten attraktiv erscheint und unterscheiden zwischen lebensfördernden und einengenden religiösen Wegen.
-
-7.h: Die Schülerinnen und Schüler erleben als Evangelische Chancen und Schwierigkeiten einer Minderheit: Sie setzen sich mit ausgewählten Etappen der Geschichte der Evangelischen in Österreich auseinander, erkennen die zentrale Bedeutung der Rechtfertigungslehre für die Reformation und entwickeln eine bewusste Wertschätzung ihres Evangelisch-Seins.
-
-8. Klasse – Kompetenzmodul 7:
-
-7. Semester
-
-(13) Die Schülerinnen und Schüler sind in der Lage, in (inter-)kulturellen und ethischen Herausforderungen unserer Welt Handlungsoptionen zu entwickeln und zu begründen, sowie Möglichkeiten von eigenem verantwortlichem Handeln zu beschreiben.
-
-Wiederholung von Kompetenzen aus früheren Semestern
-
-Lehrstoff: siehe Lehrstoff für das 8. Semester
+- – Schuld und Vergebung, Strafe und Sühne
 
 8. Klasse:
 
-8. Semester
+1. Semester:
 
-(14) Die Schülerinnen und Schüler können einen verantwortlichen Umgang mit Mensch und Natur darlegen.
+- – Überlieferung und Rezeption der Bibel
 
-Wiederholung von Kompetenzen aus früheren Semestern
+- – Grundlagen der ethischen Urteilsfindung
 
-Die Kompetenzen von Kompetenzmodul 7 werden durch folgende Lehrplaninhalte erworben (Lehrstoff):
+- – Klassische Positionen der Religionskritik, Agnostizismus, Atheismus
 
-8.a: Die Schülerinnen und Schüler kommen aus einer Vielfalt an Formen familiären Zusammenlebens: Sie akzeptieren die Gleichwertigkeit dieser Lebensformen und suchen nach eigenen Lebensentwürfen.
+2. Semester:
 
-8.b: Die Schülerinnen und Schüler sind mit Gefährdungen der Würde des Lebens konfrontiert: Sie begreifen, welche Herausforderung Christsein im persönlichen Alltag und in den globalen Zusammenhängen darstellt und werden ermutigt, an der Umsetzung von Gerechtigkeit und Frieden mitzuwirken.
+- – Dekalog und Menschenrechte
 
-8.c: Die Schülerinnen und Schüler finden sich in der Spannung einer Welt, die einerseits vom Machbarkeitswahn beherrscht und andererseits in ihrer Zukunft bedroht ist (Klimakatastropheua.): Sie verstehen, was die Religionen im Dialog mit den Naturwissenschaften zu einem ganzheitlichen Weltbild beitragen und werden ermutigt, sich für die Bewahrung der Schöpfung einzusetzen.
+- – Glaube und Naturwissenschaft
 
-8.d: Die Schülerinnen und Schüler sind betroffen von leidvollen Erfahrungen: Sie setzen sich mit der Frage nach dem Sinn des Leidens auf dem Hintergrund biblischer Beispiele und moderner Glaubenszeugnisse auseinander und erfahren dadurch Hilfestellungen bei der Bewältigung eigenen Leidens.
+- – Religiöse Ausdrucksformen in der Kunst
 
-8.e: Die Schülerinnen und Schüler stehen vor der Herausforderung, ihre eigene berufliche Zukunft zu planen: Sie setzen sich mit Fragen der Berufsethik auseinander und überlegen, welche Bedeutung ihre religiöse Biografie für ihren beruflichen Lebensweg haben kann.
-
-8.f: Die Schülerinnen und Schüler befinden sich mehrheitlich in einer Phase der kritischen Distanz zum christlichen Gottesbild: Sie erleben den Zweifel als eine akzeptierte Form der Beziehung des Menschen zu Gott, können zu Argumenten der Religionskritik Stellung nehmen und bleiben offen für mögliche Veränderungen ihrer Gottesvorstellungen.
-
-8.g: Die Schülerinnen und Schüler haben in ihrer Biographie Erfahrungen mit religiösen Ausdrucksformen gesammelt: Sie lernen, diese Erfahrungen auf dem Hintergrund der Entwicklungspsychologie zu deuten, können Gebrauch und Missbrauch religiöser Ausdrucksformen unterscheiden und finden zu Gestaltungsformen, die ihrer Lebenssituation entsprechen.
-
-8.h: Die Schülerinnen und Schüler sind Teil einer von christlichen Traditionen geprägten Kultur, begegnen bildender Kunst, Architektur und Musik, aber meist unreflektiert: Sie lernen die spirituelle Dimension in der Kunst zu erfassen, lernen den Beitrag der Kirche zur abendländischen Kultur kennen und werden neugierig auf Gegenwart und Zukunft dieses Beitrags.
-
-Fünfjährige Schulformen der Oberstufe der Allgemein bildenden höheren Schulen:
-
-Bei fünfjährigen Schulformen der Oberstufe der Allgemein bildenden höheren Schulen (Werkschulheim, Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) umfasst das Kompetenzmodul 7 die Bildungs- und Lehraufgabe sowie den Lehrstoff des 7. Semesters in der 8. Klasse und das Kompetenzmodul 8 jene des 8. Semesters der 8. Klasse.
-
-9. Klasse – Kompetenzmodul 9:
-
-9. Semester
-
-Das Kompetenzmodul 9 besteht in einer Vertiefung von Kompetenzen aus den vorangegangenen Kompetenzmodulen. Diese werden von der Lehrkraft unter Berücksichtigung der Interessen der Schülerinnen und Schüler und unter Bedachtnahme auf die konkrete Unterrichtssituation am Beginn des 9. Semesters festgelegt und bekanntgemacht.
-
-Lehrstoff: siehe Lehrstoff für das 10. Semester
+Bei fünfjährigen Schulformen der Oberstufe der allgemein bildenden höheren Schulen (Werkschulheim, Realgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik ua.):
 
 9. Klasse:
 
-10. Semester
+1. Semester:
 
-Vertiefung von Kompetenzen aus den vorangegangenen Kompetenzmodulen. Diese werden von der Lehrkraft unter Berücksichtigung der Interessen der Schülerinnen und Schüler und unter Bedachtnahme auf die konkrete Unterrichtssituation am Beginn des 10. Semesters festgelegt und bekanntgemacht
+Die Anwendungsbereiche bestehen in einer Vertiefung von Inhalten aus den vorangegangenen Semestern. Diese werden von der Lehrkraft unter Berücksichtigung der Interessen der Schülerinnen und Schüler und unter Bedachtnahme auf die konkrete Unterrichtssituation sowie den Schulschwerpunkt am Beginn des 1. Semesters der 9. Klasse festgelegt und bekanntgemacht.
 
-Die Kompetenzen von Kompetenzmodul 9 werden durch folgende Lehrplaninhalte erworben (Lehrstoff):
+2. Semester:
 
-Vertiefung des Lehrstoffs aus vorangegangenen Semestern. Die Auswahl der dort beschriebenen Ziele wird von der Lehrkraft unter Berücksichtigung der Interessen der Schülerinnen und Schüler und unter Bedachtnahme auf die konkrete Unterrichtssituation jeweils am Beginn des 9. und 10. Semesters festgelegt und bekanntgemacht.
+Die Anwendungsbereiche bestehen in einer Vertiefung von Inhalten aus den vorangegangenen Semestern. Diese werden von der Lehrkraft unter Berücksichtigung der Interessen der Schülerinnen und Schüler und unter Bedachtnahme auf die konkrete Unterrichtssituation sowie den Schulschwerpunkt am Beginn des 2. Semesters der 9. Klasse festgelegt und bekanntgemacht.
