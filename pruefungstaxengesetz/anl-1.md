@@ -14,7 +14,7 @@
 
 | Schriftführer/in (je Teilprüfung) | 0,3 |
 
-| 2. Externistenprüfungen für die Neue Mittelschule und die Polytechnische Schule (§ 42 SchUG): |
+| 2. Externistenprüfungen für die Mittelschule und die Polytechnische Schule (§ 42 SchUG): |
 
 | Vorsitzende/r (je Teilprüfung) | 0,3 |
 
