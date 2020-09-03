@@ -400,7 +400,13 @@
 
 | Sonstige Caliciviridae | 2 |
 
-| Coronaviridae | 2 |
+| Coronaviridae |
+
+| Severe-Acute-Respiratory-Syndrome-Related-Coronavirus-2 (SARS-CoV-2)(1) | 3 |
+
+| Sonstige Coronaviridae | 2 |
+
+| (1) Nichtproliferative diagnostische Laborarbeiten an SARS-CoV-2 sind in einer Einrichtung unter Anwendung von Verfahren durchzuführen, bei denen mindestens die Schutzmaßnahmen nach Anhang 1.RG2 getroffen werden. Proliferative Arbeiten an SARS-CoV-2 sind in einem Hochsicherheitslabor, in dem mindestens die Schutzmaßnahmen nach Anhang 1.RG3 getroffen werden, mit Unterdruck zur Atmosphäre durchzuführen. |
 
 | Filoviridae |
 
