@@ -1,4 +1,4 @@
-### Anhang III/2018
+### Anhang III/2020
 
 ### LISTE KREBSERZEUGENDER ARBEITSSTOFFE
 
@@ -762,4 +762,6 @@ Vinylacetat
 
   - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend.
 
-- 12) o-Tolidin basierte Farbstoffe
+- 12) o-Tolidin basierte Farbstoffe.
+
+- 13) Alveolengängige Stäube von kristallinem Siliziumdioxid (Quarzfeinstaub), die bei Arbeiten entstehen, bei denen aufgrund eines Arbeitsverfahrens eine Exposition gegenüber Quarzfeinstaub besteht, gelten als eindeutig krebserzeugend.

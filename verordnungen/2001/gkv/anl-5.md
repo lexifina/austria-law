@@ -1,8 +1,8 @@
-### Anhang V/2018
+### Anhang V/2020
 
-| Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten |
+## (LISTE VON HÖLZERN DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN)
 
-| (Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
+## (Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995), eindeutig krebserzeugend sind insbesondere:
 
 Afrikanisches Mahagony (Khaya)
 

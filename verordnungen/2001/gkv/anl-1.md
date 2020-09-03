@@ -1,5 +1,7 @@
-### Anhang I/2018
+### Anhang I/2020
 
-## STOFFLISTE (MAK-Werte und TRK-Werte)
+## STOFFLISTE
 
-(Anm.: Anhang I/2018 als PDF dokumentiert)
+## (MAK-Werte und TRK-Werte)
+
+(Anm.: Anhang I/2020 als PDF dokumentiert)
