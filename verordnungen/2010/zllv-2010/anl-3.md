@@ -2,7 +2,7 @@
 
 ### LICHTER AN LUFTFAHRZEUGEN
 
-### A. Lichter an Luftfahrzeugen schwerer als Luft mit eigenem Antrieb (§ 4 Z 1) und an Segelflugzeugen einschließlich nicht eigenstartfähiger Motorsegler (§ 4 Z 2 lit. a):
+### Lichter an Luftfahrzeugen schwerer als Luft mit eigenem Antrieb einschließlich nicht eigenstartfähiger Motorsegler (§ 4 Z 1), Ultraleichtluftfahrzeugen (§ 4 Z 6 lit. a bis f) und an Segelflugzeugen (§ 4 Z 2 lit. a):
 
 Wenn Flüge bei Nacht bzw. Instrumentenflüge bescheinigt werden sollen, müssen diese Luftfahrzeuge mit Positionslichtern und Zusammenstoßwarnlichtern entsprechend den Bestimmungen der FAR/JAR/CS 23, 25, 27 oder 29 ausgerüstet sein.
 
@@ -16,7 +16,7 @@ Die Positionslichter müssen unbehindert sichtbar sein.
 
 Werden die in Z 1 bezeichneten Positionslichter als Dauerlichter geführt, so müssen zusätzlich ein oder mehrere rote Blinklichter vorhanden sein, die nach Tunlichkeit aus allen Richtungen von 30 Grad über bis 30 Grad unter der Horizontalebene des Motorflugzeuges sichtbar sein müssen. Werden die in Z 1 bezeichneten Positionslichter als Blinklichter geführt, so muss zusätzlich ein abwechselnd mit dem weißen Hecklicht aufleuchtendes rotes Hecklicht oder ein abwechselnd mit den Positionslichtern aufleuchtendes, aus allen Richtungen sichtbares weißes Blinklicht vorhanden sein. Anstelle der roten Blinklichter können weiße Blitzlichter an den beiden Flügelspitzen geführt werden.
 
-### B. Lichter an Luftfahrzeugen leichter als Luft, mit und ohne eigenen Antrieb (§ 4 Z 3 und Z 4):
+### B. Lichter an Luftfahrzeugen leichter als Luft, mit und ohne eigenen Antrieb (§ 4 Z 3 und Z 4) und Ultraleichtluftfahrzeugen (§ 4 Z 6 lit. g):
 
 Wenn Flüge bei Nacht bescheinigt werden sollen,
 

@@ -2,7 +2,7 @@
 
 ### EINTRAGUNGSZEICHEN FÜR ZIVILLUFTFAHRZEUGE
 
-### Alle im Luftfahrzeugregister eingetragenen Zivilluftfahrzeuge mit Ausnahme der Segelflugzeuge, motorisierten Hänge- und Paragleiter, Ultraleichtflugzeuge und Motorsegler:
+### Alle im Luftfahrzeugregister eingetragenen Zivilluftfahrzeuge mit Ausnahme der Segelflugzeuge, motorisierten Hänge- und Paragleiter, Ultraleichtflugzeuge gemäß § 4 Z 6 lit. a, c, d und e und Motorsegler:
 
 | 1. einmotorige Flugzeuge mit einer höchstzulässigen Abflugmasse bis einschließlich 2 000 kg: |
 
@@ -62,40 +62,40 @@ bis einschließlich 20 000 kg:
 
 | Luftfahrzeuge | leichter als Luft | Z, R oder S |
 
-### Segelflugzeuge, motorisierte Hänge- und Paragleiter, Ultraleichtflugzeuge und Motorsegler:
+### Segelflugzeuge, motorisierte Hänge- und Paragleiter, Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. a, c, d und e sowie Motorsegler:“
 
-| Segelflugzeuge: |
+| Segelflugzeuge und Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. e: |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | 0001–0999 und 5000–5999 |
+| Zifferngruppe des Eintragungszeichens | 0001–0999 und 5000–5999 |
 
-| Ultraleichtflugzeuge – aerodynamisch gesteuert: |
+| Ultraleichtluftfahrzeuge – aerodynamisch gesteuert: |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 7000–7989 |
+| Zifferngruppe des Eintragungszeichens | 7000–7989 |
 
-| Ultraleichtfugzeuge – aerodynamisch in Erprobung: |
+| Ultraleichtluftfahrzeuge – aerodynamisch in Erprobung: |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 7990–7999 |
+| Zifferngruppe des Eintragungszeichens | 7990–7999 |
 
-| Ultraleichtflugzeuge – gewichtskraftgesteuert |
+| Ultraleichtluftfahrzeuge – gewichtskraftgesteuert |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 8000–8989 |
+| Zifferngruppe des Eintragungszeichens | 8000–8989 |
 
-| Ultraleichtflugzeuge – gewichtkraftgesteuert in Erprobung |
+| Ultraleichtluftfahrzeuge – gewichtkraftgesteuert in Erprobung |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 8990–8999 |
+| Zifferngruppe des Eintragungszeichens | 8990–8999 |
 
 | Motorisierte Hänge- und Paragleiter |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 6000–6989 |
+| Zifferngruppe des Eintragungszeichens | 6000–6989 |
 
 | Motorisierte Hänge- und Paragleiter in Erprobung |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 6990–6999 |
+| Zifferngruppe des Eintragungszeichens | 6990–6999 |
 
-| Motorsegler |
+| Motorsegler und Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. c |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 9000–9989 |
+| Zifferngruppe des Eintragungszeichens | 9000–9989 |
 
-| Motorsegler in Erprobung |
+| Motorsegler und Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. c in Erprobung |
 
-| Zifferngruppe des Eintragungszeichens ................................................... | .................. 9990–9999 |
+| Zifferngruppe des Eintragungszeichens | 9990–9999 |

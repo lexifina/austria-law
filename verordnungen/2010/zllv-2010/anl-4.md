@@ -14,13 +14,13 @@ Folgende Bestimmungen und Anforderungen gelten allgemein:
 
 - 1.4 Beschriftungen sind:
 
-- - in Deutsch oder in Englisch oder mittels genormter Symbole/Piktogramme in Übereinstimmung mit dem Flughandbuch anzubringen;
+- – in Deutsch oder in Englisch oder mittels genormter Symbole/Piktogramme in Übereinstimmung mit dem Flughandbuch anzubringen;
 
-- - bei Luftfahrzeugen über 2000 kg MTOM im Fluggastraum jedenfalls auch in deutscher Sprache anzubringen, mit Ausnahme der Beschriftung „EXIT“ oder bei Verwendung von genormten Symbolen/Piktogrammen.
+- – bei Luftfahrzeugen über 2000 kg MTOM im Fluggastraum jedenfalls auch in deutscher Sprache anzubringen, mit Ausnahme der Beschriftung „EXIT“ oder bei Verwendung von genormten Symbolen/Piktogrammen.
 
 - 1.5 Betriebsunterlagen:
 
-- - Für Luftfahrzeuge muss das Flughandbuch in deutscher oder englischer Sprache vorliegen.
+- – Für Luftfahrzeuge muss das Flughandbuch in deutscher oder englischer Sprache vorliegen.
 
 - 1.6 Die Regelungen der EU-OPS und JAR-OPS 3 sind im Zusammenhang mit den Regelungen der JAR-26 anzuwenden.
 
@@ -32,7 +32,7 @@ Folgende Bestimmungen und Anforderungen gelten allgemein:
 
 - 1.10 Die Grundausrüstung hat, sofern in den Punkten 2 bis 12 nicht anderes festgelegt ist, für alle Luftfahrzeuge der im Musterkennblatt angeführten technischen Bauvorschrift zu entsprechen.
 
-### 2. Flugzeuge über 5700 kg, ausgenommen Commuter bis 8618 kg, (ED Decision 2003/2/RM Final 17/10/2003 (CS-25)):
+### 2. Flugzeuge über 5650 kg, ausgenommen Commuter bis 8618 kg:
 
 - 1. Grundausrüstung für die Verwendung in der Allgemeinen Luftfahrt:
 
@@ -80,7 +80,7 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer betriebsbereit sein.
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer betriebsbereit sein.
 
 - 4. (Reserviert)
 
@@ -92,9 +92,9 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) für die Verwendung gemäß Z 1:
 
-    - - gemäß ICAO Annex 6 Part II.
+    - – gemäß ICAO Annex 6 Part II.
 
-### 3. Flugzeuge bis 5670 kg einschließlich Commuter bis 8618 kg (ED Decision 2003/14/RM Final 14/11/2003, (CS-23)):
+### 3. Flugzeuge bis 5670 kg einschließlich Commuter bis 8618 kg:
 
 - 1. Grundausrüstung für die Verwendung in der Allgemeinen Luftfahrt:
 
@@ -142,99 +142,25 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich.
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich.
 
 - 4. Kunstflüge:
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-    - - ein Fallschirm für jeden Insassen,
+    - – ein Fallschirm für jeden Insassen,
 
-    - - ein mindestens vierteiliger Anschnallgurt für jeden besetzten Sitz,
+    - – ein mindestens vierteiliger Anschnallgurt für jeden besetzten Sitz,
 
-    - - ein Beschleunigungsmesser mit Schleppzeiger,
+    - – ein Beschleunigungsmesser mit Schleppzeiger,
 
-    - - Pedalschlaufen.
-
-- 5. Arbeitsflüge:
-
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
-
-  - a) Streu-, Sprüh-, Foto-, Film- oder Vermessungsflüge sowie Flüge zum Abwerfen von Sachen:
-
-gemäß LTH
-
-  - b) Segelflugzeugschlepp:
-
-gemäß LTH
-
-  - c) Bannerschlepp:
-
-gemäß LTH.
-
-- 6. Flüge für sonstige Einsätze:
-
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
-
-  - a) Absetzen von Fallschirmspringern:
-
-    - - ein rutschsicherer Auftritt,
-
-    - - eine Tür muss leicht ausbaubar sein,
-
-    - - ein Beschlag zum Einhängen der Reißleine zum Absetzen von Springern mit automatisch ausgelösten Fallschirmen,
-
-    - - die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
-
-- 7. Sonstige zusätzliche Ausrüstung für:
-
-  - a) die Verwendung gemäß Z 1:
-
-    - - gemäß ICAO Annex 6 Part II.
-
-### 4. Flugzeuge bis 750 kg (ED Decision 2003/18/RM Final 14/11/2003 (CS-VLA)):
-
-- 1. Grundausrüstung für die Verwendung in der Allgemeinen Luftfahrt:
-
-Ausrüstung gemäß Pkt. 1.10, zusätzliche Ausrüstung für:
-
-  - a) Flüge bei Tag nach Sichtflugregeln:
-
-gemäß ICAO Annex 6 Part II.
-
-- 2. Beförderung von Personen und Sachen
-
-Grundausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
-
-  - a) Einsatz im Rahmen von Luftfahrtunternehmen im Sinne des § 102 Abs. 2 LFG:
-
-gemäß AOCV 2008
-
-  - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
-
-gemäß ICAO Annex 6 Part I.
-
-- 3. Ausbildung:
-
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
-
-  - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
-
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
-
-  - b) Grundschulungsflüge:
-
-Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
-
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich.
-
-- 4. (Reserviert)
+    - – Pedalschlaufen.
 
 - 5. Arbeitsflüge:
 
@@ -258,21 +184,23 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Absetzen von Fallschirmspringern:
 
-    - - ein rutschsicherer Auftritt,
+    - – ein rutschsicherer Auftritt,
 
-    - - eine Tür muss leicht ausbaubar sein,
+    - – eine Tür muss leicht ausbaubar sein,
 
-    - - ein Beschlag zum Einhängen der Reißleine zum Absetzen von Springern mit automatisch ausgelösten Fallschirmen,
+    - – ein Beschlag zum Einhängen der Reißleine zum Absetzen von Springern mit automatisch ausgelösten Fallschirmen,
 
-    - - die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
+    - – die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
 
 - 7. Sonstige zusätzliche Ausrüstung für:
 
   - a) die Verwendung gemäß Z 1:
 
-    - - gemäß ICAO Annex 6 Part II.
+    - – gemäß ICAO Annex 6 Part II.
 
-### 5. Segelflugzeuge einschließlich eigenstartfähiger und nichteigenstartfähiger Motorsegler: (ED Decision 2003/13/RM Final 14/11/2003 (CS-22)):
+(Anm.: Z 4 aufgehoben durch BGBl. II Nr. 383/2020)
+
+### 5. Segelflugzeuge einschließlich eigenstartfähiger und nicht eigenstartfähiger Motorsegler sowie Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. c und e sinngemäß:
 
 ### 5.1 Segelflugzeuge:
 
@@ -286,41 +214,41 @@ keine
 
   - b) Flüge bei Nacht nach Sichtflugregeln (§ 54 LVR):
 
-    - - ein Fein- Grob Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein- Grob Höhenmesser an Stelle des Höhenmessers,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - ein künstlicher Horizont,
+    - – ein künstlicher Horizont,
 
-    - - ein Scheinlot,
+    - – ein Scheinlot,
 
-    - - Beleuchtung gemäß Anlage C,
+    - – Beleuchtung gemäß Anlage C,
 
-    - - Instrumentenbeleuchtung,
+    - – Instrumentenbeleuchtung,
 
-    - - eine Taschenlampe
+    - – eine Taschenlampe
 
   - c) Flüge bei Tag unter Instrumentenflugregeln als Wolkensegelflüge (§ 55 LVR):
 
-    - - ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
+    - – ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
 
-    - - ein Fein-Grob Höhenmesser anstelle des Höhenmessers,
+    - – ein Fein-Grob Höhenmesser anstelle des Höhenmessers,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - ein künstlicher Horizont,
+    - – ein künstlicher Horizont,
 
-    - - ein Variometer,
+    - – ein Variometer,
 
-    - - ein Scheinlot,
+    - – ein Scheinlot,
 
-    - - ein Außenluftthermometer,
+    - – ein Außenluftthermometer,
 
-    - - eine Uhr mit Stunden, Minuten und Sekundenanzeige,
+    - – eine Uhr mit Stunden, Minuten und Sekundenanzeige,
 
-    - - eine VHF- Sende- und Empfangsanlage,
+    - – eine VHF- Sende- und Empfangsanlage,
 
-    - - ein Fallschirm für jeden Insassen
+    - – ein Fallschirm für jeden Insassen
 
   - d) (Reserviert)
 
@@ -334,7 +262,7 @@ Grundausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
 
-    - - Bordapotheke.
+    - – Bordapotheke.
 
 - 3. Ausbildung:
 
@@ -342,27 +270,27 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzlich:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - Fein- Grob Höhenmesser an Stelle des Höhenmessers.
+    - – Fein- Grob Höhenmesser an Stelle des Höhenmessers.
 
 - 4. Kunstflüge:
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-    - - ein Fallschirm für jeden Insassen,
+    - – ein Fallschirm für jeden Insassen,
 
-    - - ein Beschleunigungsmesser mit Schleppzeiger,
+    - – ein Beschleunigungsmesser mit Schleppzeiger,
 
-    - - ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
 
-    - - Pedalschlaufen.
+    - – Pedalschlaufen.
 
 - 5. (Reserviert)
 
@@ -370,7 +298,7 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-  - - Sauerstoff für Höhenflüge gemäß ICAO Annex 6 Part II.
+  - – Sauerstoff für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 5.2 Nicht eigenstartfähige Motorsegler:
 
@@ -384,41 +312,41 @@ keine
 
   - b) Flüge bei Nacht nach Sichtflugregeln (§ 54 LVR) :
 
-    - - ein Fein- Grob Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein- Grob Höhenmesser an Stelle des Höhenmessers,
 
-    - - ein künstlicher Horizont,
+    - – ein künstlicher Horizont,
 
-    - - ein Scheinlot,
+    - – ein Scheinlot,
 
-    - - Beleuchtung gemäß Anlage C,
+    - – Beleuchtung gemäß Anlage C,
 
-    - - Instrumentenbeleuchtung,
+    - – Instrumentenbeleuchtung,
 
-    - - eine Taschenlampe
+    - – eine Taschenlampe
 
   - c) Flüge bei Tag nach Instrumentenflugregeln als Wolkensegelflüge (§ 55 LVR):
 
 zusätzliche Ausrüstung:
 
-    - - ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
+    - – ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
 
-    - - ein Fein-Grob Höhenmesser anstelle des Höhenmessers,
+    - – ein Fein-Grob Höhenmesser anstelle des Höhenmessers,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - ein künstlicher Horizont,
+    - – ein künstlicher Horizont,
 
-    - - ein Variometer,
+    - – ein Variometer,
 
-    - - ein Scheinlot,
+    - – ein Scheinlot,
 
-    - - ein Außenluftthermometer,
+    - – ein Außenluftthermometer,
 
-    - - eine Uhr mit Stunden, Minuten und Sekundenanzeige,
+    - – eine Uhr mit Stunden, Minuten und Sekundenanzeige,
 
-    - - eine VHF-Sende- und Empfangsanlage,
+    - – eine VHF-Sende- und Empfangsanlage,
 
-    - - ein Fallschirm für jeden Insassen.
+    - – ein Fallschirm für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -428,9 +356,9 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
 
-    - - ein Feuerlöscher,
+    - – ein Feuerlöscher,
 
-    - - eine Bordapotheke.
+    - – eine Bordapotheke.
 
 - 3. Ausbildung:
 
@@ -438,27 +366,27 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich
 
-    - - Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
+    - – Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
 
 - 4. Kunstflüge:
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-    - - ein Fallschirm für jeden Insassen,
+    - – ein Fallschirm für jeden Insassen,
 
-    - - ein Beschleunigungsmesser mit Schleppzeiger,
+    - – ein Beschleunigungsmesser mit Schleppzeiger,
 
-    - - ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
 
-    - - Pedalschlaufen.
+    - – Pedalschlaufen.
 
 - 5. (Reserviert)
 
@@ -466,7 +394,7 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+    - – für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 5.3 Eigenstartfähige Motorsegler:
 
@@ -480,67 +408,67 @@ keine
 
   - b) Flüge bei Nacht nach Sichtflugregeln:
 
-    - - Lichter gemäß Anlage C,
+    - – Lichter gemäß Anlage C,
 
-    - - eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
+    - – eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
 
-    - - eine Bordbatterie,
+    - – eine Bordbatterie,
 
-    - - eine Taschenlampe,
+    - – eine Taschenlampe,
 
-    - - eine VHF-Sende- und Empfangsanlage mit ausreichender Stromversorgung,
+    - – eine VHF-Sende- und Empfangsanlage mit ausreichender Stromversorgung,
 
-    - - ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
+    - – ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
 
-    - - ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
+    - – ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
 
-    - - ein Fein-Grob-Höhenmesser mit hPa-Korrekturskala,
+    - – ein Fein-Grob-Höhenmesser mit hPa-Korrekturskala,
 
-    - - ein Variometer,
+    - – ein Variometer,
 
-    - - ein künstlicher Horizont,
+    - – ein künstlicher Horizont,
 
-    - - ein Wendezeiger mit Scheinlot, jedoch mit vom künstlichen Horizont unabhängiger Energiequelle,
+    - – ein Wendezeiger mit Scheinlot, jedoch mit vom künstlichen Horizont unabhängiger Energiequelle,
 
-    - - ein Kurskreisel,
+    - – ein Kurskreisel,
 
-    - - ein Anzeigegerät zur Kontrolle der Energieversorgung der Kreiselgeräte,
+    - – ein Anzeigegerät zur Kontrolle der Energieversorgung der Kreiselgeräte,
 
-    - - ein Außenluftthermometer,
+    - – ein Außenluftthermometer,
 
-    - - eine Vergasertemperaturanzeige,
+    - – eine Vergasertemperaturanzeige,
 
-    - - eine Uhr mit Stunden-, Minuten- und Sekundenanzeige,
+    - – eine Uhr mit Stunden-, Minuten- und Sekundenanzeige,
 
-    - - ein Amperemeter,
+    - – ein Amperemeter,
 
-    - - eine VOR-Empfangsanlage,
+    - – eine VOR-Empfangsanlage,
 
-    - - ein Kopfhörer bzw. ein zweiter Kopfhörer, wenn kein Lautsprecher vorhanden ist,
+    - – ein Kopfhörer bzw. ein zweiter Kopfhörer, wenn kein Lautsprecher vorhanden ist,
 
-    - - ein zweites Mikrophon
+    - – ein zweites Mikrophon
 
   - c) Flüge bei Tag nach Instrumentenflugregeln als Wolkensegelflüge:
 
-    - - ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
+    - – ein Kondensations- und Vereisungsschutz für die Fahrtmesseranlage,
 
-    - - ein Fein-Grob Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein-Grob Höhenmesser an Stelle des Höhenmessers,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - ein künstlicher Horizont,
+    - – ein künstlicher Horizont,
 
-    - - ein Variometer,
+    - – ein Variometer,
 
-    - - ein Scheinlot,
+    - – ein Scheinlot,
 
-    - - ein Außenluftthermometer,
+    - – ein Außenluftthermometer,
 
-    - - eine Uhr mit Stunden, Minuten und Sekundenanzeige,
+    - – eine Uhr mit Stunden, Minuten und Sekundenanzeige,
 
-    - - eine VHF- Sende- und Empfangsanlage,
+    - – eine VHF- Sende- und Empfangsanlage,
 
-    - - ein Fallschirm für jeden Insassen.
+    - – ein Fallschirm für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -550,9 +478,9 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
 
-    - - Feuerlöscher
+    - – Feuerlöscher
 
-    - - eine Bordapotheke.
+    - – eine Bordapotheke.
 
 - 3. Ausbildung:
 
@@ -560,27 +488,27 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
+    - – ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
 
 - 4. Kunstflüge:
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-    - - ein Fallschirm für jeden Insassen,
+    - – ein Fallschirm für jeden Insassen,
 
-    - - ein Beschleunigungsmesser mit Schleppzeiger,
+    - – ein Beschleunigungsmesser mit Schleppzeiger,
 
-    - - ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
 
-    - - Pedalschlaufen.
+    - – Pedalschlaufen.
 
 - 5. Arbeitsflüge:
 
@@ -602,9 +530,9 @@ gemäß LTH.
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - für Höhenflüge und Flüge über Wasser gemäß ICAO Annex 6 Part II.
+    - – für Höhenflüge und Flüge über Wasser gemäß ICAO Annex 6 Part II.
 
-### 6. Ultraleichtflugzeuge (Anhang II lit. e der Verordnung (EG) Nr. 216/2008):
+### 6. Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. a:
 
 ### 6.1 Aerodynamisch gesteuert:
 
@@ -614,13 +542,13 @@ Ausrüstung gemäß LTH, zusätzliche Ausrüstung für:
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - eine Ladedruckanzeige bei Verwendung von Ladermotoren bzw. Verstellpropeller,
+    - – eine Ladedruckanzeige bei Verwendung von Ladermotoren bzw. Verstellpropeller,
 
-    - - ein Rettungsgerät kann entfallen, wenn ein äquivalenter Nachweis der Betriebssicherheit vorliegt – siehe LTH 17 in der jeweils geltenden Fassung,
+    - – ein Rettungsgerät kann entfallen, wenn ein äquivalenter Nachweis der Betriebssicherheit vorliegt – siehe LTH 17 in der jeweils geltenden Fassung,
 
-    - - eine Fahrwerkswarnung für Einziehfahrwerk,
+    - – eine Fahrwerkswarnung für Einziehfahrwerk,
 
-    - - ein Scheinlot.
+    - – ein Scheinlot.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -630,11 +558,11 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
 
-    - - Feuerlöscher,
+    - – Feuerlöscher,
 
-    - - eine Bordapotheke,
+    - – eine Bordapotheke,
 
-    - - ein Rettungsgerät.
+    - – ein Rettungsgerät.
 
 - 3. Ausbildung:
 
@@ -642,15 +570,15 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein;
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein;
 
   - b) Grundschulungsflüge: Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - ein Fein- Grob Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein- Grob Höhenmesser an Stelle des Höhenmessers,
 
-    - - ein Rettungsgerät.
+    - – ein Rettungsgerät.
 
 - 4. (Reserviert)
 
@@ -674,7 +602,7 @@ gemäß LTH.
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - für Höhenflüge und Flüge über Wasser gemäß ICAO Annex 6 Part II.
+    - – für Höhenflüge und Flüge über Wasser gemäß ICAO Annex 6 Part II.
 
 ### 6.2 Gewichtskraft gesteuert:
 
@@ -684,23 +612,23 @@ Ausrüstung gemäß LTH, zusätzliche Ausrüstung für:
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - ein Fahrtmesser,
+    - – ein Fahrtmesser,
 
-    - - ein Höhenmesser,
+    - – ein Höhenmesser,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - Druck-, Temperatur- und Drehzahlanzeigegeräte, die der Motorhersteller fordert und die notwendig sind, den Motor innerhalb seiner Betriebsgrenzen zu betreiben,
+    - – Druck-, Temperatur- und Drehzahlanzeigegeräte, die der Motorhersteller fordert und die notwendig sind, den Motor innerhalb seiner Betriebsgrenzen zu betreiben,
 
-    - - für jeden Kraftstoffbehälter eine Kraftstoffvorratsanzeige, die vom Pilotensitz einsehbar ist,
+    - – für jeden Kraftstoffbehälter eine Kraftstoffvorratsanzeige, die vom Pilotensitz einsehbar ist,
 
-    - - eine Ölvorratsanzeige (Peilstab) für jeden Ölbehälter, wenn dieser keiner Sichtkontrolle zugänglich ist,
+    - – eine Ölvorratsanzeige (Peilstab) für jeden Ölbehälter, wenn dieser keiner Sichtkontrolle zugänglich ist,
 
-    - - eine Ladedruckanzeige bei Verwendung von Ladermotoren bzw. Verstellpropeller,
+    - – eine Ladedruckanzeige bei Verwendung von Ladermotoren bzw. Verstellpropeller,
 
-    - - ein Rettungsgerät (kann entfallen, wenn ein äquivalenter Nachweis der Betriebssicherheit vorliegt),
+    - – ein Rettungsgerät (kann entfallen, wenn ein äquivalenter Nachweis der Betriebssicherheit vorliegt),
 
-    - - eine Fahrwerkswarnung für Einziehfahrwerk.
+    - – eine Fahrwerkswarnung für Einziehfahrwerk.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -710,11 +638,11 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
 
-    - - ein Feuerlöscher,
+    - – ein Feuerlöscher,
 
-    - - eine Bordapotheke,
+    - – eine Bordapotheke,
 
-    - - ein Rettungsgerät.
+    - – ein Rettungsgerät.
 
 - 3. Ausbildung:
 
@@ -722,17 +650,17 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers,
 
-    - - ein Rettungsgerät.
+    - – ein Rettungsgerät.
 
 - 4. (Reserviert)
 
@@ -756,9 +684,9 @@ gemäß LTH.
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+    - – für Höhenflüge gemäß ICAO Annex 6 Part II.
 
-### 7. Hänge- und Paragleiter sowie motorisierte Hänge- und Paragleiter:
+### 7. Hänge- und Paragleiter, motorisierte Hänge- und Paragleiter sowie Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. d sinngemäß:
 
 ### 7.1 Hängegleiter:
 
@@ -766,11 +694,11 @@ gemäß LTH.
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
+    - – ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
 
-    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
+    - – ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
-    - - ein Kopfschutz für jeden Insassen.
+    - – ein Kopfschutz für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -792,7 +720,7 @@ keine.
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-  - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+  - – für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 7.1.2 Motorisierte Hängegleiter:
 
@@ -800,15 +728,15 @@ keine.
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
+    - – ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
 
-    - - eine Kraftstoffvorratsanzeige,
+    - – eine Kraftstoffvorratsanzeige,
 
-    - - ein Zündschalter für den Motor,
+    - – ein Zündschalter für den Motor,
 
-    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
+    - – ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
-    - - ein Kopfschutz für jeden Insassen.
+    - – ein Kopfschutz für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -820,7 +748,7 @@ keine.
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen für den Lehrer vorhanden und betriebsbereit sein.
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen für den Lehrer vorhanden und betriebsbereit sein.
 
 - 4. (Reserviert)
 
@@ -830,7 +758,7 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-  - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+  - – für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 7.2 Paragleiter:
 
@@ -838,11 +766,11 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
+    - – ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
 
-    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
+    - – ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
-    - - ein Kopfschutz für jeden Insassen.
+    - – ein Kopfschutz für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -864,7 +792,7 @@ keine.
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-  - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+  - – für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 7.2.2 Motorisierte Paragleiter:
 
@@ -872,15 +800,15 @@ keine.
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
+    - – ein jederzeit ablesbarer Höhenmesser ist mitzuführen,
 
-    - - eine Kraftstoffvorratsanzeige,
+    - – eine Kraftstoffvorratsanzeige,
 
-    - - ein Zündschalter für den Motor,
+    - – ein Zündschalter für den Motor,
 
-    - - ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
+    - – ein Rettungsgerät, geeignet für das tatsächliche Abfluggewicht, oder ein Rettungsschirm für jede Person,
 
-    - - ein Kopfschutz für jeden Insassen.
+    - – ein Kopfschutz für jeden Insassen.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -902,9 +830,9 @@ keine.
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-  - - für Höhenflüge gemäß ICAO Annex 6 Part II.
+  - – für Höhenflüge gemäß ICAO Annex 6 Part II.
 
-### 8. Freiballone und Luftschiffe:
+### 8. Freiballone, Luftschiffe und Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. g sinngemäß:
 
 ### 8.1 Freiballone:
 
@@ -916,57 +844,57 @@ Ausrüstung gemäß LTH, zusätzliche Ausrüstung:
 
   - a) Fahrten bei Tag nach Sichtflugregeln:
 
-    - - ein Höhenmesser,
+    - – ein Höhenmesser,
 
-    - - ein Variometer,
+    - – ein Variometer,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - eine Hüllentemperaturanzeige oder eine Grenztemperaturwarnung,
+    - – eine Hüllentemperaturanzeige oder eine Grenztemperaturwarnung,
 
-    - - eine Brennstoff-Vorratsanzeige oder ein entsprechender Reservebehälter,
+    - – eine Brennstoff-Vorratsanzeige oder ein entsprechender Reservebehälter,
 
-    - - eine Brennstoffdruckanzeige,
+    - – eine Brennstoffdruckanzeige,
 
-    - - eine sturmsichere Zündquelle,
+    - – eine sturmsichere Zündquelle,
 
-    - - eine Handlingleine,
+    - – eine Handlingleine,
 
-    - - eine Brennerabstützung,
+    - – eine Brennerabstützung,
 
-    - - Rotationsventile an Hüllen in Verbindung mit Körben, die ein Längen/Breitenverhältnis von mehr als 1,5:1 aufweisen oder Körben mit Unterteilung,
+    - – Rotationsventile an Hüllen in Verbindung mit Körben, die ein Längen/Breitenverhältnis von mehr als 1,5:1 aufweisen oder Körben mit Unterteilung,
 
-    - - eine Bordapotheke,
+    - – eine Bordapotheke,
 
-    - - ein Kopfschutz für jeden Insassen,
+    - – ein Kopfschutz für jeden Insassen,
 
-    - - ein Feuerlöscher,
+    - – ein Feuerlöscher,
 
-    - - ein Branderstickungstuch,
+    - – ein Branderstickungstuch,
 
-    - - ein Kappmesser,
+    - – ein Kappmesser,
 
-    - - Feuerhemmende Handschuhe,
+    - – Feuerhemmende Handschuhe,
 
-    - - zwei Haltemöglichkeiten für jede an Bord befindliche Person
+    - – zwei Haltemöglichkeiten für jede an Bord befindliche Person
 
   - b) Fahrten bei Nacht nach Sichtflugregeln:
 
 Ausrüstung gemäß Z 1 lit. a, zusätzliche Ausrüstung:
 
-    - - ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
 
-    - - ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
+    - – ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
 
-    - - eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
+    - – eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
 
-    - - Lichter gemäß Anlage C,
+    - – Lichter gemäß Anlage C,
 
-    - - ein Landescheinwerfer,
+    - – ein Landescheinwerfer,
 
-    - - eine ausreichende Stromversorgungsanlage,
+    - – eine ausreichende Stromversorgungsanlage,
 
-    - - eine Taschenlampe.
+    - – eine Taschenlampe.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -978,13 +906,13 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
 zumindest:
 
-    - - mindestens Doppelbrenner oder nach Hüllengröße Mehrfachbrenner, mit unabhängiger Brennstoffversorgung für jeden Brenner und Lockflammenschnellverschluss,
+    - – mindestens Doppelbrenner oder nach Hüllengröße Mehrfachbrenner, mit unabhängiger Brennstoffversorgung für jeden Brenner und Lockflammenschnellverschluss,
 
-    - - eine ebene, nicht gasdichte, rutschsichere Standfläche,
+    - – eine ebene, nicht gasdichte, rutschsichere Standfläche,
 
-    - - Innere Korbhöhe mindestens 100 cm und im Mittel mindestens 105 cm,
+    - – Innere Korbhöhe mindestens 100 cm und im Mittel mindestens 105 cm,
 
-    - - Brennstoffbehälter ohne fix angeschlossener Brennstoffleitung müssen mit selbstschließenden Ventilen ausgestattet sein.
+    - – Brennstoffbehälter ohne fix angeschlossener Brennstoffleitung müssen mit selbstschließenden Ventilen ausgestattet sein.
 
 - 3. Ausbildung:
 
@@ -992,15 +920,15 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsfahrten:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - ein Fein- Grob- Höhenmesser an Stelle des Höhenmessers.
+    - – ein Fein- Grob- Höhenmesser an Stelle des Höhenmessers.
 
 - 4. (Reserviert)
 
@@ -1010,7 +938,7 @@ Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - für Höhenflüge Sauerstoff gemäß ICAO Annex 6 Part II.
+    - – für Höhenflüge Sauerstoff gemäß ICAO Annex 6 Part II.
 
 ### 8.1.2 Gas-Ballone:
 
@@ -1020,39 +948,39 @@ Ausrüstung gemäß LTH, zusätzliche Ausrüstung:
 
   - a) Fahrten bei Tag nach Sichtflugregeln:
 
-    - - ein Höhenmesser,
+    - – ein Höhenmesser,
 
-    - - ein Variometer,
+    - – ein Variometer,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - eine Handlingleine,
+    - – eine Handlingleine,
 
-    - - eine Bordapotheke,
+    - – eine Bordapotheke,
 
-    - - ein Kopfschutz für jeden Insassen,
+    - – ein Kopfschutz für jeden Insassen,
 
-    - - ein Kappmesser,
+    - – ein Kappmesser,
 
-    - - zwei Haltemöglichkeiten für jede an Bord befindliche Person
+    - – zwei Haltemöglichkeiten für jede an Bord befindliche Person
 
   - b) Fahrten bei Nacht nach Sichtflugregeln:
 
 Ausrüstung gemäß Z 1 lit. a, zusätzliche Ausrüstung:
 
-    - - ein Fein-Grob-Höhenmesser an stelle des Höhenmessers,
+    - – ein Fein-Grob-Höhenmesser an stelle des Höhenmessers,
 
-    - - ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
+    - – ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
 
-    - - eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
+    - – eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
 
-    - - Lichter gemäß Anlage C,
+    - – Lichter gemäß Anlage C,
 
-    - - ein Landescheinwerfer,
+    - – ein Landescheinwerfer,
 
-    - - eine ausreichende Stromversorgungsanlage,
+    - – eine ausreichende Stromversorgungsanlage,
 
-    - - eine Taschenlampe.
+    - – eine Taschenlampe.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -1064,9 +992,9 @@ Ausrüstung gemäß Z 1; zusätzliche Ausrüstung für:
 
 zumindest:
 
-    - - eine ebene, nicht gasdichte, rutschsichere Standfläche,
+    - – eine ebene, nicht gasdichte, rutschsichere Standfläche,
 
-    - - innere Korbhöhe mindestens 100 cm und im Mittel mindestens 105 cm.
+    - – innere Korbhöhe mindestens 100 cm und im Mittel mindestens 105 cm.
 
 - 3. Ausbildung:
 
@@ -1076,15 +1004,15 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - Fein- Grob Höhenmesser an Stelle des Höhenmessers.
+    - – Fein- Grob Höhenmesser an Stelle des Höhenmessers.
 
 - 4. (Reserviert)
 
@@ -1094,7 +1022,7 @@ Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-    - - Sauerstoff für Höhenflüge gemäß ICAO Annex 6 Part II.
+    - – Sauerstoff für Höhenflüge gemäß ICAO Annex 6 Part II.
 
 ### 8.2 Luftschiffe:
 
@@ -1106,41 +1034,41 @@ Ausrüstung gemäß LTH, zusätzliche Ausrüstung:
 
   - a) Fahrten bei Tag nach Sichtflugregeln:
 
-    - - ein Variometer,
+    - – ein Variometer,
 
-    - - ein Magnetkompass,
+    - – ein Magnetkompass,
 
-    - - eine Hüllentemperaturanzeige oder eine Grenztemperaturwarnung,
+    - – eine Hüllentemperaturanzeige oder eine Grenztemperaturwarnung,
 
-    - - eine sturmsichere Zündquelle,
+    - – eine sturmsichere Zündquelle,
 
-    - - eine Handlingleine,
+    - – eine Handlingleine,
 
-    - - eine Bordapotheke,
+    - – eine Bordapotheke,
 
-    - - ein Handfeuerlöscher,
+    - – ein Handfeuerlöscher,
 
-    - - ein Branderstickungstuch,
+    - – ein Branderstickungstuch,
 
-    - - ein Kappmesser,
+    - – ein Kappmesser,
 
-    - - Feuerhemmende Handschuhe
+    - – Feuerhemmende Handschuhe
 
   - b) Fahrten bei Nacht nach Sichtflugregeln:
 
-    - - ein Fein-Grob-Höhenmesser an stelle des Höhenmessers,
+    - – ein Fein-Grob-Höhenmesser an stelle des Höhenmessers,
 
-    - - ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
+    - – ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
 
-    - - eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
+    - – eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
 
-    - - Lichter gemäß Anlage C,
+    - – Lichter gemäß Anlage C,
 
-    - - ein Landescheinwerfer,
+    - – ein Landescheinwerfer,
 
-    - - eine ausreichende Stromversorgungsanlage,
+    - – eine ausreichende Stromversorgungsanlage,
 
-    - - eine Taschenlampe.
+    - – eine Taschenlampe.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -1148,9 +1076,9 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Einsatz im Rahmen von Luftfahrtunternehmen im Sinne des § 102 Abs. 2 LFG:
 
-    - - mindestens ein Doppelbrenner oder nach Hüllengröße Mehrfachbrenner, mit unabhängiger Brennstoffversorgung für jeden Brenner und Lockflammenschnellverschluss,
+    - – mindestens ein Doppelbrenner oder nach Hüllengröße Mehrfachbrenner, mit unabhängiger Brennstoffversorgung für jeden Brenner und Lockflammenschnellverschluss,
 
-    - - Brennstoffbehälter ohne fix angeschlossener Brennstoffleitung müssen mit selbstschließenden Ventilen ausgestattet sein.
+    - – Brennstoffbehälter ohne fix angeschlossener Brennstoffleitung müssen mit selbstschließenden Ventilen ausgestattet sein.
 
 - 3. Ausbildung:
 
@@ -1158,15 +1086,15 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF- Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF- Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
+    - – ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
 
 - 4. (Reserviert)
 
@@ -1176,7 +1104,7 @@ Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-  - - für Höhenflüge Sauerstoff gemäß ICAO Annex 6 Part II.
+  - – für Höhenflüge Sauerstoff gemäß ICAO Annex 6 Part II.
 
 ### 8.2.2 Gas-Luftschiffe:
 
@@ -1190,21 +1118,21 @@ keine
 
   - b) Fahrten bei Nacht nach Sichtflugregeln:
 
-    - - ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
+    - – ein Fein-Grob-Höhenmesser an Stelle des Höhenmessers,
 
-    - - ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
+    - – ein Sekundärradar-Transponder mit Modus A und Modus C mit Höhencodierung,
 
-    - - eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
+    - – eine Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte,
 
-    - - Lichter gemäß Anlage C,
+    - – Lichter gemäß Anlage C,
 
-    - - ein Landescheinwerfer,
+    - – ein Landescheinwerfer,
 
-    - - eine zweite unabhängige Stromversorgungsanlage,
+    - – eine zweite unabhängige Stromversorgungsanlage,
 
-    - - eine Taschenlampe,
+    - – eine Taschenlampe,
 
-    - - eine Bordapotheke.
+    - – eine Bordapotheke.
 
 - 2. Beförderung von Personen und Sachen:
 
@@ -1218,15 +1146,15 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
 
   - b) Grundschulungsflüge:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
+    - – zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich,
 
-    - - ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
+    - – ein Fein- Grob-Höhenmesser an Stelle des Höhenmessers.
 
 - 4. (Reserviert)
 
@@ -1236,7 +1164,7 @@ Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
-  - - für Höhenflüge Sauerstoff gemäß ICAO Annex 6 Part II.
+  - – für Höhenflüge Sauerstoff gemäß ICAO Annex 6 Part II.
 
 ### 9. Fallschirme:
 
@@ -1258,11 +1186,11 @@ ein Höhenmesser oder akustischer Höhenwarner
 
 Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
-  - - ein Reservefallschirm tragfähig für beide Personen
+  - – ein Reservefallschirm tragfähig für beide Personen
 
-  - - ein Öffnungsautomat für den Reservefallschirm
+  - – ein Öffnungsautomat für den Reservefallschirm
 
-  - - ein Kopfschutz für den Passagier.
+  - – ein Kopfschutz für den Passagier.
 
 - 3. Ausbildung:
 
@@ -1270,13 +1198,13 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - ein Öffnungsautomat für den Reservefallschirm
+    - – ein Öffnungsautomat für den Reservefallschirm
 
   - b) Grundschulung:
 
 Ausrüstung wie lit. a.
 
-### 10. Drehflügler über 3175 kg (ED Decision 2003/16/RM Final 14/11/2003 (CS-29)):
+### Hubschrauber über 3175 kg:
 
 - 1. Grundausrüstung für die Verwendung in der Allgemeinen Luftfahrt:
 
@@ -1284,9 +1212,9 @@ Ausrüstung gemäß Pkt. 1.10, zusätzliche Ausrüstung für:
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - gemäß ICAO Annex 6, Part III, Section III,
+    - – gemäß ICAO Annex 6, Part III, Section III,
 
-    - - ein künstlicher Horizont, wenn im Flughandbuch Fluglagebeschränkungen angegeben sind;
+    - – ein künstlicher Horizont, wenn im Flughandbuch Fluglagebeschränkungen angegeben sind;
 
   - b) Flüge bei Nacht nach Sichtflugregeln:
 
@@ -1328,11 +1256,11 @@ zugelassen gemäß CS-29
 
 zugelassen gemäß CS- 29, zumindest aber folgende Zusatzausrüstung:
 
-    - - Zweiweg-Sprechverbindung zwischen den Piloten und den beförderten Personen,
+    - – Zweiweg-Sprechverbindung zwischen den Piloten und den beförderten Personen,
 
-    - - Doppellasthaken mit Schnellauslösesystem,
+    - – Doppellasthaken mit Schnellauslösesystem,
 
-    - - Personentragvorrichtung.
+    - – Personentragvorrichtung.
 
 - 3. Ausbildung:
 
@@ -1340,7 +1268,7 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
 
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein.
+    - – alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein.
 
 - 4. (Reserviert)
 
@@ -1358,21 +1286,21 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung:
 
   - a) Absetzen von Fallschirmspringern:
 
-    - - ein rutschsicherer Auftritt,
+    - – ein rutschsicherer Auftritt,
 
-    - - eine Tür muss leicht ausbaubar sein,
+    - – eine Tür muss leicht ausbaubar sein,
 
-    - - ein Beschlag zum Einhängen der Reißleine zum Absetzen von Springern mit automatisch ausgelösten Fallschirmen,
+    - – ein Beschlag zum Einhängen der Reißleine zum Absetzen von Springern mit automatisch ausgelösten Fallschirmen,
 
-    - - die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
+    - – die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
 
   - 7. Sonstige zusätzliche Ausrüstung:
 
 Für die Verwendung gemäß Z 1:
 
-    - - gemäß ICAO Annex 6 Part III Section III.
+    - – gemäß ICAO Annex 6 Part III Section III.
 
-### 11. Drehflügler bis 3175 kg, maximal 9 Passagiere (ED Decision 2003/15/RM Final 14/11/2003 (CS-27)):
+### Hubschrauber bis 3175 kg, maximal 9 Passagiere sowie Ultraleichtluftfahrzeuge gemäß § 4 Z 6 lit. b und f sinngemäß:
 
 - 1. Grundausrüstung für die Verwendung in der Allgemeinen Luftfahrt:
 
@@ -1380,9 +1308,9 @@ Ausrüstung gemäß Pkt. 1.10, zusätzliche Ausrüstung für:
 
   - a) Flüge bei Tag nach Sichtflugregeln:
 
-    - - gemäß ICAO Annex 6 Part III, Section III,
+    - – gemäß ICAO Annex 6 Part III, Section III,
 
-    - - ein künstlicher Horizont, wenn im Flughandbuch Fluglagebeschränkungen angegeben sind
+    - – ein künstlicher Horizont, wenn im Flughandbuch Fluglagebeschränkungen angegeben sind
 
   - b) Flüge bei Nacht nach Sichtflugregeln:
 
@@ -1424,11 +1352,11 @@ zugelassen gemäß CS 27
 
 zugelassen gemäß CS 27, jedoch zumindest:
 
-    - - Zweiweg-Sprechverbindung zwischen den Piloten und den beförderten Personen,
+    - – Zweiweg-Sprechverbindung zwischen den Piloten und den beförderten Personen,
 
-    - - Doppellasthaken mit Schnellauslösesystem,
+    - – Doppellasthaken mit Schnellauslösesystem,
 
-    - - Personentragvorrichtung.
+    - – Personentragvorrichtung.
 
 - 3. Ausbildung:
 
@@ -1442,7 +1370,7 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
 Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
 
-    - - zumindest eine VFH- Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich.
+    - – zumindest eine VFH- Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich.
 
 - 4. (Reserviert)
 
@@ -1460,83 +1388,19 @@ Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
 
   - a) Absetzen von Fallschirmspringern:
 
-    - - ein rutschsicherer Auftritt,
+    - – ein rutschsicherer Auftritt,
 
-    - - eine Tür muss leicht ausbaubar sein,
+    - – eine Tür muss leicht ausbaubar sein,
 
-    - - die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
-
-- 7. Sonstige zusätzliche Ausrüstung:
-
-Für die Verwendung gemäß Z 1:
-
-    - - gemäß ICAO Annex 6 Part III Section III.
-
-### 12. Drehflügler bis 600 kg ( ED Decision 2003/17/RM Final 14/11/2003 (CS-VLR)):
-
-- 1. Grundausrüstung für die Verwendung in der Allgemeinen Luftfahrt:
-
-Ausrüstung gemäß Pkt. 1.10, zusätzliche Ausrüstung für:
-
-  - a) Flüge bei Tag nach Sichtflugregeln:
-
-    - - gemäß ICAO Annex 6 Part III, Section III,
-
-    - - ein künstlicher Horizont, wenn im Flughandbuch Fluglagebeschränkungen angegeben sind.
-
-- 2. Beförderung von Personen und Sachen:
-
-Grundausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
-
-  - a) (Reserviert)
-
-  - b) Einsatz im Rahmen von Luftbeförderungsunternehmen im Sinne des § 102 Abs. 1 LFG:
-
-gemäß ICAO Annex 6 Part III Section II
-
-  - c) Flüge zur Frachtbeförderung:
-
-Frachtraumzulassung gemäß CS-VLR.
-
-- 3. Ausbildung:
-
-Ausrüstung gemäß Z 1; zusätzliche Ausrüstung für:
-
-  - a) Zivilluftfahrerausbildung (Ausbildung durch Zivilluftfahrerschulen):
-
-    - - alle für den sicheren Schulbetrieb notwendigen Steuer- und Bedienungsorgane sowie Instrumente müssen auch für den Lehrer vorhanden und betriebsbereit sein
-
-  - b) Grundschulungsflüge:
-
-Ausrüstung gemäß lit. a, zusätzliche Ausrüstung:
-
-    - - zumindest eine VHF-Empfangsanlage, wenn nicht bereits gemäß Z 1 erforderlich.
-
-- 4. (Reserviert)
-
-- 5. Arbeitsflüge:
-
-Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
-
-  - a) Streu-, Sprüh-, Foto-, Film- oder Vermessungsflüge, Abwerfen von Sachen:
-
-gemäß LTH.
-
-- 6. Flüge für sonstige Einsätze: Ausrüstung gemäß Z 1, zusätzliche Ausrüstung für:
-
-  - a) Absetzen von Fallschirmspringern:
-
-    - - ein rutschsicherer Auftritt,
-
-    - - eine Tür muss leicht ausbaubar sein,
-
-    - - die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
+    - – die Sitze können für Fallschirmspringer ausgebaut werden, wenn dadurch keine Beeinträchtigung der Betriebssicherheit entsteht und für jede Person an Bord ein Anschnallgurt vorhanden ist.
 
 - 7. Sonstige zusätzliche Ausrüstung:
 
 Für die Verwendung gemäß Z 1:
 
-    - - gemäß ICAO Annex 6, Part III , Section III.
+    - – gemäß ICAO Annex 6 Part III Section III.
+
+(Anm.: Z 12 aufgehoben durch BGBl. II Nr. 383/2020)
 
 ### 13. Sonderbestimmungen und Ausnahmen:
 
