@@ -18,26 +18,14 @@
 
 - 7. aufgrund eines Staatsvertrages im Rahmen der Europäischen Integration als gleichwertig anerkannte oder zu geltende Ausbildung.
 
-### B. Qualifizierte Personen gemäß Punkt A haben vor Aufnahme der Kontrolltätigkeit einen Lehrgang im Stundenausmaß von 60 Stunden zu belegen, der folgende Inhalte umfasst:
+### B. Qualifizierte Personen gemäß Punkt A haben vor Aufnahme der Kontrolltätigkeit Kenntnisse über folgende Inhalte nachzuweisen:
 
-- 1. Nationale Rechtsvorschriften und Rechtsvorschriften der Gemeinschaft zum Tierschutz;
+- 1. Rechtliche Grundlagen des Tierschutz- und Tiertransportgesetzes einschließlich der dazugehörigen Verfahrensrechte;
 
-- 2. Verfahrensrecht;
+- 2. Tierschutz bei Heim- und Hobbytieren: allgemeine Haltungsanforderungen, Tierzucht (unter besonderer Berücksichtigung von Qualzucht), spezielle Anforderungen an die gewerbliche Haltung von Tieren sowie an die Haltung von Tieren in Tierheimen und Zoos;
 
-- 3. Internationale Kontrollen und die Zusammenarbeit mit Behörden anderer Mitgliedstaaten;
+- 3. Tierschutz bei landwirtschaftlichen Nutztieren: grundsätzliche Kenntnisse über die Organisation und Produktionsmethoden der Landwirtschaft;
 
-- 4. Tiergerechtheit und deren Beurteilung anhand von Indikatoren;
+- 4. Schutz der Tiere bei der Schlachtung und Tötung: ethische Grundsätze, Betäubungsmethoden, Tötungsmethoden;
 
-- 5. Einführung in die Tierschutzethik;
-
-- 6. Verhalten und Ansprüche an die Haltung von landwirtschaftlichen Nutztieren, Heim- und Wildtieren;
-
-- 7. Verhalten und Ansprüche an die Haltung von Exoten;
-
-- 8. Eingriffe: ethische Grundsätze, gesetzliche Situationen, fachgerechte Durchführung;
-
-- 9. Grundsätze über den Transport von Tieren und Transportkontrollen;
-
-- 10. Grundsätzliche Kenntnisse über die Landwirtschaft:
-
-Organisation, Produktionsmethoden und internationaler Handel.
+- 5. Konfliktmanagement unter besonderer Berücksichtigung tierschutzrelevanter Aspekte.
