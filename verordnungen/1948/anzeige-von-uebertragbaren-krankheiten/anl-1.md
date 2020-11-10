@@ -2,8 +2,4 @@
 
 ## ANZEIGE gemäß § 2 Abs. 1 des EPIDEMIEGESETZES 1950
 
-## INNERHALB VON 24 STUNDEN
-
-## DER ZUSTÄNDIGEN BEZIRKSVERWALTUNGSBEHÖRDE ANZUZEIGEN
-
-(Anm.: Anlage I ist als PDF dokumentiert.)
+(Anm.: Anlage I als PDF dokumentiert.)
