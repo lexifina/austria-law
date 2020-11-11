@@ -54,17 +54,17 @@
 
 | 1.1.8. | Roggen | Secale cereale L., Secale cereale | Vm, Z | 200 | 2,00 |
 
-| 1.1.9. | Sorghum, Mohrenhirse | Sorghum bicolor (L.) Moench, Sorghum bicolor | Vm, Z | 15,0 | 0,15 |
+| 1.1.9. | Sorghum, Mohrenhirse | Sorghum bicolor (L.) Moench subsp. bicolor, Sorghum bicolor ssp. bicolor | Vm, Z | 15,0 | 0,15 |
 
 | 1.1.10. | Sorghum x Sudangras | Sorghum bicolor (L.) Moench x Sorghum sudanense (Piper) Stapf, Sorghum bicolor x Sorghum sudanense | Vm, Z | 15,0 | 0,15 |
 
-| 1.1.11. | Sudangras | Sorghum sudanense (Piper) Stapf, Sorghum sudanense | Vm, Z | 15,0 | 0,15 |
+| 1.1.11. | Sudangras | Sorghum bicolor (L.) Moench subsp. drummondii, Sorghum bicolor ssp. drummondii | Vm, Z | 15,0 | 0,15 |
 
-| 1.1.12. | Weizen, Weichweizen | Triticum aestivum L., Triticum aestivum | Vm, Z1, Z2 | 200 | 2,00 |
+| 1.1.12. | Weizen, Weichweizen | Triticum aestivum L. subsp. aestivum, Triticum aestivum ssp. aestivum | Vm, Z1, Z2 | 200 | 2,00 |
 
-| 1.1.13. | Durumweizen, Hartweizen | Triticum durum Desf., Triticum durum | Vm, Z1, Z2 | 100 | 2,00 |
+| 1.1.13. | Durumweizen, Hartweizen | Triticum turgidum L. subsp. durum (Desf.) Husn., Triticum turgidum ssp. durum | Vm, Z1, Z2 | 100 | 2,00 |
 
-| 1.1.14. | Dinkel, Spelz | Triticum spelta L., Triticum spelta | Vm, Z1, Z2 | 200 | 2,00 |
+| 1.1.14. | Dinkel, Spelz | Triticum aestivum L. subsp. spelta (L.) Thell., Triticum aestivum ssp. spelta | Vm, Z1, Z2 | 200 | 2,00 |
 
 | 1.1.15. | Triticale | x Triticosecale Wittm. ex A. Camus, x Triticosecale | Vm, Z1, Z2 | 200 | 2,00 |
 
@@ -86,11 +86,11 @@
 
 | 1.2.1.5. | Wiesenfuchsschwanz | Alopecurus pratensis L., Alopecurus pratensis | Vm, Z | 10,0 | 0,10 |
 
-| 1.2.1.6. | Glatthafer | Arrhenatherum elatius (L.) P. Beauv. ex J.Presl K. Presl, Arrhenatherum elatius | Vm, Z | 15,0 | 0,15 |
+| 1.2.1.6. | Glatthafer | Arrhenatherum elatius (L.) P. Beauv. ex J. Presl C. Presl, Arrhenatherum elatius | Vm, Z | 15,0 | 0,15 |
 
 | 1.2.1.7. | Horntrespe | Bromus catharticus Vahl., Bromus catharticus | Vm, Z | 10,0 | 0,10 |
 
-| 1.2.1.8. | Alaskatrespe | Bromus sitchensis, Bromus sitchensis | Vm, Z | 10,0 | 0,10 |
+| 1.2.1.8. | Alaskatrespe | Bromus sitchensis Trin., Bromus sitchensis | Vm, Z | 10,0 | 0,10 |
 
 | 1.2.1.9. | Hundszahngras, Bermudagras | Cynodon dactylon (L.) Pers., Cynodon dactylon | Vm, Z | 10,0 | 0,10 |
 
@@ -114,7 +114,7 @@
 
 | 1.2.1.15.3. | Rotschwin-gel mit kurzen Ausläufern | Festuca rubra ssp. trichophylla L., Festuca rubra ssp. trichophylla | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.1.16. | Raublättriger Schafschwingel | Festuca trachyphylla (Hack.) Krajina, Festuca trachyphylla | Vm, Z | 15,0 | 0,15 |
+| 1.2.1.16. | Raublättriger Schafschwingel | Festuca trachyphylla (Hack.) Hack., Festuca trachyphylla | Vm, Z | 15,0 | 0,15 |
 
 | 1.2.1.17. | Italienisches Raygras, Welsches Weidelgras | Lolium mulitflorum Lam. ssp. non alternativum, Lolium multiflorum ssp. non alternativum | Vm, Z | 15,0 | 0,15 |
 
@@ -124,7 +124,7 @@
 
 | 1.2.1.19. | Bastardraygras, Bastardweidelgras | Lolium x hybridum Hausskn., Lolium hybridum | Vm, Z | 15,0 | 0,15 |
 
-| 1.2.1.20. | Glanzgras, Knolliges Glanzgras | Phalaris stenoptera Hackel, included in Phalaris aquatica, Phalaris aquatica | Vm, Z | 10,0 | 0,10 |
+| 1.2.1.20. | Glanzgras, Knolliges Glanzgras | Phalaris aquatica L., Phalaris aquatica | Vm, Z | 10,0 | 0,10 |
 
 | 1.2.1.21. | Knollentimothe, Zwiebellieschgras | Phleum nodosum L., Phleum nodosum | Vm, Z | 10,0 | 0,10 |
 
@@ -278,7 +278,7 @@
 
 | 1.3.10. | Sojabohne | Glycine max (L.) Merr., Glycine max | Vm, Z1, Z2 | 80,0 | 1,00 |
 
-| 1.3.11. | Baumwolle | Gossypium ssp., Gossypium | Vm, Z1, Z2 | 15,0 | 0,15 |
+| 1.3.11. | Baumwolle | Gossypium spp., Gossypium | Vm, Z1, Z2 | 15,0 | 0,15 |
 
 | 1.3.12. | Sonnenblume | Helianthus annuus L., Helianthus annuus | Vm, Z | 10,0 | 0,50 |
 
@@ -324,47 +324,59 @@
 
 | 2.7. | Sellerie | Apium graveolens L., Apium graveolens | Vm, Z, S | 0,03 | 0,01 |
 
+| 2.7.1. | Sellerie | Apium graveolens L., Apium graveolens | Vm, Z, S | 0,03 | 0,01 |
+
+| 2.7.2. | Knollen-sellerie | Apium graveolens L., Apium graveolens | Vm, Z, S | 0,03 | 0,01 |
+
 | 2.8. | Spargel | Asparagus officinalis L., Asparagus officinalis | Vm, Z, S | 0,50 | 0,10 |
 
 | 2.9. | Rote Rübe, Mangold | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
 
 | 2.9.1. | Rote Rübe | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
 
-| 2.9.2. | Mangold | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
+| 2.9.2. | Mangold, Blattmangold | Beta vulgaris L., Beta vulgaris | Vm, Z, S | 1,50 | 0,50 |
 
 | 2.10. | Kohlarten | Brassica oleracea L., Brassica oleracea | Vm, Z, S |
 
-| 2.10.1. | Karfiol, Blumen-kohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,04 |
+| 2.10.1. | Karfiol, Blumenkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,04 |
 
 | 2.10.2. | Kohlrabi | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,04 |
 
-| 2.10.3. | Kraus-kohl, Grünkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.3. | Krauskohl, Grünkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 
 | 2.10.4. | Brokkoli | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 
-| 2.10.5. | Weiß-kraut, Weißkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.5. | Kraut, Capitata Gruppe | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 
-| 2.10.6. | Rotkraut, Rotkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.5.1 | Weißkraut, Weißkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 
-| 2.10.7. | Wirsing, Wirsing-kohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+| 2.10.5.2. | Rotkraut, Rotkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+
+| 2.10.6. | Palmkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+
+| 2.10.7. | Wirsing, Wirsingkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 
 | 2.10.8. | Sprossen-kohl, Rosenkohl | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
 
-| 2.11. | China-kohl, Stoppel-rübe, Herbst-rübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S |
+| 2.10.9. | Portugies-ischer Kohl, Tronchuda | Brassica oleracea L., Brassica oleracea | Vm, Z, S | 0,15 | 0,10 |
+
+| 2.11. | Chinakohl, Stoppelrübe, Herbstrübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S |
 
 | 2.11.1. | Chinakohl | Brassica rapa L., Brassica rapa | Vm, Z, S | 0,25 | 0,10 |
 
-| 2.11.2. | Stoppel-rübe, Herbst-rübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S | 1,50 | 0,20 |
+| 2.11.2. | Stoppelrübe, Herbstrübe, Mairübe | Brassica rapa L., Brassica rapa | Vm, Z, S | 1,50 | 0,20 |
 
-| 2.12. | Paprika, Pfefferoni | Capsicum annuum L., Capsicum annuum | Vm, Z, S | 0,03 | 0,01 |
+| 2.12. | Chili, Paprika, Pfefferoni | Capsicum annuum L., Capsicum annuum | Vm, Z, S | 0,03 | 0,01 |
 
 | 2.13. | Endivie, Winter-endivie | Cichorium endivia L., Cichorium endivia | Vm, Z, S | 0,10 | 0,05 |
 
 | 2.14. | Zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
 
-| 2.14.1. | Gemüse-, Blatt-zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
+| 2.14.1. | Zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
 
-| 2.14.2. | Wurzel-, Industrie- zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z | 0,10 | 0,05 |
+| 2.14.2. | Gemüse-, Blatt-zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z, S | 0,10 | 0,05 |
+
+| 2.14.3. | Wurzel-, Industrie- zichorie | Cichorium intybus L., Cichorium intybus | Vm, Z | 0,10 | 0,05 |
 
 | 2.15. | Wasser-melone | Citrullus lanatus (Thunb.) Matsum. et Nakai, Citrullus lanatus | Vm, Z, S | 0,30 | 0,10 |
 
@@ -372,13 +384,17 @@
 
 | 2.17. | Gurke | Cucumis sativus L., Cucumis sativus | Vm, Z, S | 0,15 | 0,08 |
 
+| 2.17.1. | Gurke, Salatgurke | Cucumis sativus L., Cucumis sativus | Vm, Z, S | 0,15 | 0,08 |
+
+| 2.17.2. | Einlegegurke | Cucumis sativus L., Cucumis sativus | Vm, Z, S | 0,15 | 0,08 |
+
 | 2.18. | Riesen-kürbis | Cucurbita maxima Duchesne, Cucurbita maxima | Vm, Z, S | 0,30 | 0,10 |
 
-| 2.19. | Garten-kürbis, Zucchini | Cucurbita pepo L., Cucurbita pepo | Vm, Z, S | 0,30 | 0,10 |
+| 2.19. | Garten-kürbis, Zucchini, Patisson | Cucurbita pepo L., Cucurbita pepo | Vm, Z, S | 0,30 | 0,10 |
 
-| 2.19.1. | Ölkürbis, Schalen-loser Kürbis | Cucurbita pepo L., Cucurbita pepo | Vm, Z | 1,00 | 0,10 |
+| 2.19.1. | Ölkürbis, Schalenloser Kürbis | Cucurbita pepo L., Cucurbita pepo | Vm, Z | 1,00 | 0,10 |
 
-| 2.20. | Kardonen- Arti-schocke, Cardy, Kardonen-arti-schocke | Cynara cardunculus L., Cynara cardunculus | Vm, Z, S | 3,00 | 0,50 |
+| 2.20. | Cardy-artischocke, Kardonen-artischocke | Cynara cardunculus L., Cynara cardunculus | Vm, Z, S | 3,00 | 0,50 |
 
 | 2.21. | Karotte, Möhre | Daucus carota L., Daucus carota | Vm, Z, S | 1,00 | 0,50 |
 
@@ -388,15 +404,19 @@
 
 | 2.23.1. | Kopfsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 
-| 2.23.2. | Schnitt-salat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
+| 2.23.2. | Schnittsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 
 | 2.23.3. | Kochsalat | Lactuca sativa L., Lactuca sativa | Vm, Z, S | 0,10 | 0,03 |
 
 | 2.24. | Tomate | Solanum lycopersicum L. | Vm, Z, S | 0,03 | 0,01 |
 
-| 2.25. | Petersilie Hill, | Petroselinum crispum (Mill.) Nyman ex A. W. Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
+| 2.25. | Petersilie | Petroselinum crispum (Mill.) Nyman ex A. W. Hill, Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
 
-| 2.26. | Feuer-bohne, Prunkbohne | Phaseolus coccineus L., Phaseolus coccineus | Vm, Z, S | 5,00 | 2,00 |
+| 2.25.1. | Blatt-, Schnitt-petersilie | Petroselinum crispum (Mill.) Nyman ex A. W. Hill, Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
+
+| 2.25.2. | Wurzel-petersilie | Petroselinum crispum (Mill.) Nyman ex A. W. Hill, Petroselinum crispum | Vm, Z, S | 0,50 | 0,10 |
+
+| 2.26. | Feuerbohne, Prunkbohne | Phaseolus coccineus L., Phaseolus coccineus | Vm, Z, S | 5,00 | 2,00 |
 
 | 2.27. | Gartenbohne | Phaseolus vulgaris L., Phaseolus vulgaris | Vm, Z, S |
 
@@ -404,7 +424,13 @@
 
 | 2.27.2. | Stangen-bohne | Phaseolus vulgaris L., Phaseolus vulgaris | Vm, Z, S | 5,00 | 2,00 |
 
-| 2.28. | Erbse, Markerbse, Schalerbse, Zuckererbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+| 2.28. | Erbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+
+| 2.28.1. | Schalerbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+
+| 2.28.2. | Markerbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
+
+| 2.28.3 | Zuckererbse | Pisum sativum L. (partim), Pisum sativum | Vm, Z, S | 15,0 | 2,00 |
 
 | 2.29. | Radieschen, Rettich | Raphanus sativus L., Raphanus sativus | Vm, Z, S | 5,00 | 2,00 |
 
@@ -424,10 +450,10 @@
 
 | 2.35. | Puffbohne, Dicke Bohne | Vicia faba L. (partim), Vicia faba | Vm, Z, S | 15,0 | 2,00 |
 
-| 2.36. | Zuckermais, Puffmais | Zea mays L. partim), Zea mays | Vm, Z, S | 4 (2*) 0,4 (0,2*) |
+| 2.36. | Zuckermais, Puffmais | Zea mays L. partim), Zea mays | Vm, Z, S | 4 (2*) | 0,4 (0,2*) |
 
-| 2.36.1. | Zuckermais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) 0,4 (0,2*) |
+| 2.36.1. | Zuckermais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) | 0,4 (0,2*) |
 
-| 2.36.2. | Puffmais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) 0,4 (0,2*) |
+| 2.36.2. | Puffmais | Zea mays L. (partim), Zea mays | Vm, Z, S | 4 (2*) | 0,4 (0,2*) |
 
 | *= Erbkomponenten |
