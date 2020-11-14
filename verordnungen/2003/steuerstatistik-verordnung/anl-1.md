@@ -20,7 +20,7 @@ Beschäftigungsausmaß
 
 Soziale Stellung
 
-Finanzamts- und Steuernummer des Lohnzettelausstellers
+Dienststellen- und Steuernummer des Lohnzettelausstellers
 
 Beginn und Ende des (Lohn)Zahlungszeitraums
 
@@ -50,7 +50,7 @@ Umsatzsteuer-Identifikationsnummer (falls vorhanden)
 
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
-Finanzamts- und Steuernummer (mit Referatsnummer)
+Dienststellen- und Steuernummer (mit Referatsnummer)
 
 ## C. Zu erhebende Merkmale für Personen, für die ein Einkommensteuerbescheid ausgestellt wurde:
 
@@ -76,7 +76,7 @@ Klassifizierung (d.h. zugehöriger Code) laut ÖNACE
 
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 
 sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-mäßig
 
@@ -104,7 +104,7 @@ sowie alle sonstigen im Bescheid ausgewiesenen und EDV-mäßig gespeicherten Mer
 
 außer Name, Anrede wie z. B. Titel etc., Adresse, Sozialversicherungsnummer,
 
-Branchenkennzeichnung und Finanzamts- und Steuernummer
+Branchenkennzeichnung und Dienststellen- und Steuernummer
 
 ## E. Zu erhebende Merkmale für Personen, die eine Transferzahlung bezogen haben:
 
@@ -144,7 +144,7 @@ Firmenbuchnummer (falls vorhanden)
 
 Umsatzsteuer-Identifikationsnummer (falls vorhanden)
 
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
@@ -174,7 +174,7 @@ Firmenbuchnummer (falls vorhanden)
 
 Umsatzsteuer-Identifikationsnummer (falls vorhanden)
 
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
@@ -182,23 +182,7 @@ sowie alle sonstigen im Bescheid oder in der Erklärung ausgewiesenen und EDV-m�
 
 gespeicherten Merkmale außer Branchenkennzeichnung
 
-## H. Zu erhebende Merkmale für Steuerpflichtige, deren Finanzamts- oder/und Steuernummer sich seit der jeweils vorigen Datenlieferung an die Bundesanstalt Statistik Österreich geändert hat:
-
-Nummer des früheren Finanzamts
-
-Frühere Steuernummer
-
-Nummer des neuen Finanzamts
-
-Neue Steuernummer
-
-Datum der Änderung der Steuernummer (Abtretung)
-
-Datum der Löschung der alten Steuernummer
-
-Indikation zur Änderung der Steuernummer
-
-UID-Nummer (falls vorhanden)
+(Anm.: Anhang H aufgehoben durch Z 6b, BGBl. II Nr. 477/2020)
 
 ## I. Zu erhebende Merkmale für alle zur Abgabe einer Umsatzsteuervoranmeldung Verpflichteten:
 
@@ -222,7 +206,7 @@ Firmenbuchnummer (falls vorhanden)
 
 Umsatzsteuer-Identifikationsnummer
 
-Finanzamts- und Steuernummer
+Dienststellen- und Steuernummer
 
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 
