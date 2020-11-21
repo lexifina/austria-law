@@ -10,17 +10,17 @@
 
 | 2.1. | Grundsätzlich dürfen nur Geräte gleicher Bauart, gleichen Funktionsumfanges und gleicher Genauigkeitsklasse und bei Elektrizitätszählern zusätzlich mit gleicher Nennstrom- und Grenzstromstärke bzw. mit gleicher Mindeststrom-, Referenzstrom- und Grenzstromstärke Imin – Iref (Imax) zusammengefasst werden. Zusammenfassungen mehrerer Bauarten sind zulässig, sofern entsprechende Bedingungen für die Zusammenfassung vom BEV festgelegt worden sind. |
 
-| 2.2. | Die Jahreszahlen der letzten Eichung, Beglaubigung oder Konformitätsbewertung dürfen sich höchstens um zwei Jahre unterscheiden. |
+| 2.2. | Die Jahreszahlen der Konformitätskennzeichnung, der letzten Beglaugbigung oder Eichung dürfen sich höchstens um zwei Jahre unterscheiden. |
 
 | 2.3. | Die Geräte dürfen nicht aus einem Los stammen, dessen statistische Überprüfung ein negatives Ergebnis hatte. |
 
-| 2.4. | Werden Lose gemäß § 3 dieser Verordnung gebildet, so ist im Antrag oder in dessen Beilagen eine eindeutige Zuordnung der einzelnen Zähler zu den zugehörigen verantwortlichen Stellen anzugeben. |
+| 2.4. | Werden Lose gemäß § 3 dieser Verordnung gebildet, so ist im Antrag oder in dessen Beilagen eine eindeutige Zuordnung der einzelnen Elektrizitätszähler und elektrischen Tarifgeräte zu den zugehörigen verantwortlichen Stellen anzugeben. |
 
 | 3. | Antrag auf Verlängerung der Nacheichfrist |
 
 | Der Antrag muss enthalten: |
 
-| 3.1. | Angaben über Bauart, Zulassungsbezeichnung, Jahreszahl(en) der letzten Eichung, Beglaubigung oder Konformitätsbewertung, Nennspannung und bei Elektrizitätszählern zusätzlich Nennstrom- und Grenzstromstärke bzw. Mindeststrom-, Referenzstrom- und Grenzstromstärke Imin – Iref (Imax) und, soweit möglich, die Lagerart (z. B. Magnetlager). |
+| 3.1. | Angaben über Bauart, Bezeichnung der Zulassung bzw. der Baumusterprüfbescheinigung oder der Entwurfsprüfbescheinigung, Jahreszahl(en) der Konformitätskennzeichnung, der letzten Beglaubigung oder Eichung, Nennspannung und bei Elektrizitätszählern zusätzlich Nennstrom- und Grenzstromstärke bzw. Mindeststrom-, Referenzstrom- und Grenzstromstärke Imin – Iref (Imax) und, soweit möglich, die Lagerart (z. B. Magnetlager). |
 
 | 3.2. | Losgröße und Stichprobenanweisung, mit der geprüft werden soll, sowie Angabe der regionalen Abgrenzung des betroffenen Gerätebestandes. Ein Wechsel der angezeigten Stichprobenanweisung ist während der Prüfung nicht zulässig. |
 
@@ -28,13 +28,13 @@
 
 | 3.4. | Angaben über Verfahren und Merkmale der Zufallsauswahl (zB nach Fertigungs-, Eigentums- oder Kundennummern, Nennung des vom BEV genehmigten Auswahlverfahrens). |
 
-| 3.5. | Angaben darüber, wo die Stichprobenprüfung durchgeführt werden soll. |
+| 3.5. | Angaben darüber, wo die Stichprobenprüfung durchgeführt werden soll und gegebenenfalls die Information, ob es sich dabei um eine für die Durchführung der technischen Prüfung ermächtigte Eichstelle handelt. |
 
-| 3.6. | Voraussichtlicher Zeitpunkt des Ausbaus und der Vorlage der Geräte zur Prüfung. |
+| 3.6. | Voraussichtlicher Zeitpunkt des Ausbaues und der Vorlage der Geräte zur Prüfung oder des geplanten Prüfzeitraumes. |
 
 | 3.7. | Die Nummer oder Bezeichnung, mit der das Los vom Antragsteller bezeichnet wird (interne Losnummer). |
 
-| 3.8. | Zutreffendenfalls die EWG-Bauartzulassung bzw. für Zähler gemäß Messgeräteverordnung, BGBl. II Nr. 274/2006, die EG-Baumusterprüfbescheinigung oder die EG-Entwurfsprüfbescheinigung. |
+| (Anm.: Punkt 3.8. aufgehoben durch Z 10, BGBl. II Nr. 491/2020) |
 
 | 4. | Auswahl und Behandlung der Stichprobengeräte |
 
@@ -46,7 +46,7 @@
 
 | 5.1. | Fehlerhafte Geräte |
 
-| 5.1.1. | Zähler mit Induktionsmesswerk oder mit statischem (elektronischem) Messwerk: Ein innerstaatlich bzw. EWG-zugelassener Zähler gilt in der Stichprobe als fehlerhaft, wenn bei mindestens einem der Prüfpunkte 0,05 Ib, Ib und Imax die Verkehrsfehlergrenze überschritten wird. Ein Zähler gemäß Messgeräteverordnung für direkten Anschluss gilt in der Stichprobe als fehlerhaft, wenn bei mindestens einem der Prüfpunkte Imin, 10 . Itr und Imax die Verkehrsfehlergrenze überschritten wird. Ein Zähler gemäß Messgeräteverordnung für Anschluss an Messwandler gilt in der Stichprobe als fehlerhaft, wenn bei mindestens einem der Prüfpunkte Imin, In und Imax die Verkehrsfehlergrenze überschritten wird. Die Prüfung von Elektrizitätszählern gemäß § 15 Z 9 MEG ist unter Verwendung des Prüfpunktes 0,1 . Ib anstelle des Prüfpunktes 0,05 . Ib durchzuführen, wenn entweder das Jahr der Eichung oder das Jahr der Beglaubigung der Elektrizitätszähler vor 1999 liegt. Ein Zähler gilt in der Stichprobe auch als fehlerhaft, wenn die folgenden Bedingungen betreffend Leerlauf bzw. Zählwerksprüfung (Kontrolle der Zählerkonstanten) nicht erfüllt sind: - Leerlauf: Für innerstaatlich zugelassene Zähler keine Energieregistrierung bei I = 0 und U = 1,1 . Un bzw. U = 0,9 . Un. Für Zähler gemäß Messgeräteverordnung sowie Zähler mit EWG-Zulassung keine Energieregistrierung bei I = 0 und U = 1,1 . Un bzw. U = 0,8 . Un. - Zählwerksprüfung (Kontrolle der Zählerkonstanten): Die bei einer bestimmten Zählerbelastung sowohl mittels Zählwerksablesung als auch mit Hilfe des Zählerläufers bzw. der Ausgangssignale ermittelten Fehler dürfen sich um nicht mehr als ±1 Prozentpunkt voneinander unterscheiden. Ein Zähler gilt in der Stichprobe auch als fehlerhaft, wenn vorhandene Zusatzeinrichtungen die Prüfungen nach Z 5.1.2 nicht bestehen. |
+| 5.1.1. | Zähler mit Induktionsmesswerk oder mit statischem (elektronischem) Messwerk: Ein innerstaatlich bzw. EG-zugelassener Zähler gilt in der Stichprobe als fehlerhaft, wenn bei mindestens einem der Prüfpunkte 0,05 Ib, Ib und Imax die Verkehrsfehlergrenze überschritten wird. Ein Zähler gemäß Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft über Messgeräte (Messgeräteverordnung 2016), BGBl. II Nr. 31/2016, für direkten Anschluss gilt in der Stichprobe als fehlerhaft, wenn bei mindestens einem der Prüfpunkte Imin, 10 . Itr und Imax die Verkehrsfehlergrenze überschritten wird. Ein Zähler gemäß Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft über Messgeräte (Messgeräteverordnung 2016), BGBl. II Nr. 31/2016, für Anschluss an Messwandler gilt in der Stichprobe als fehlerhaft, wenn bei mindestens einem der Prüfpunkte Imin, In und Imax die Verkehrsfehlergrenze überschritten wird. Die Prüfung von Elektrizitätszählern gemäß § 15 Z 10 MEG ist unter Verwendung des Prüfpunktes 0,1 . Ib anstelle des Prüfpunktes 0,05 . Ib durchzuführen, wenn entweder das Jahr der Eichung oder das Jahr der Beglaubigung der Elektrizitätszähler vor 1999 liegt. Ein Zähler gilt in der Stichprobe auch als fehlerhaft, wenn die folgenden Bedingungen betreffend Leerlauf bzw. Zählwerksprüfung (Kontrolle der Zählerkonstanten) nicht erfüllt sind: - Leerlauf: Für innerstaatlich zugelassene Zähler keine Energieregistrierung bei I = 0 und U = 1,1 . Un bzw. U = 0,9 . Un. Für Zähler gemäß Messgeräteverordnung 2016 sowie Zähler mit EG-Zulassung keine Energieregistrierung bei I = 0 und U = 1,1 . Un bzw. U = 0,8 . Un.- Zählwerksprüfung (Kontrolle der Zählerkonstanten): Die bei einer bestimmten Zählerbelastung sowohl mittels Zählwerksablesung als auch mit Hilfe des Zählerläufers bzw. der Ausgangssignale ermittelten Fehler dürfen sich um nicht mehr als ±1 Prozentpunkt voneinander unterscheiden. Ein Zähler gilt in der Stichprobe auch als fehlerhaft, wenn vorhandene Zusatzeinrichtungen die Prüfungen nach Z 5.1.2 nicht bestehen. |
 
 | 5.1.2. | Zusatzeinrichtungen, elektrische Tarifgeräte |
 
@@ -56,11 +56,11 @@
 
 | 5.2. | Ersatzgeräte |
 
-| Werden bei der Stichprobenauswahl Geräte festgestellt, |
+| Werden bei der Stichprobenauswahl Geräte festgestellt, bei denen mindestens eine der folgenden Bedingungen zutrifft, und zwar |
 
 | a) | die eine außergewöhnliche äußere Beschädigung aufweisen, |
 
-| b) | deren Eichstempel verletzt sind, |
+| b) | deren Eichstempel, Sicherungsstempel oder Sicherungen verletzt sind, |
 
 | c) | die nicht mehr auffindbar sind, |
 
@@ -72,7 +72,7 @@
 
 | Es ist das für die Eichung vorgesehene Prüfverfahren anzuwenden. |
 
-| 5.3.1. | Zähler mit Induktionsmesswerk oder mit statischem (elektronischem) Messwerk: Einzelprüfung der Zähler mit Nennspannung und dem Leistungsfaktor 1, bei Drehstromzählern bei symmetrischer Belastung, nach einem zugelassenen Prüfverfahren; Prüfpunkte für innerstaatliche bzw. EWG-zugelassene Zähler: 0,05. Ib, Ib und Imax (die Prüfung von Elektrizitätszählern gemäß § 15 Z 9 MEG ist unter Verwendung des Prüfpunktes 0,1 . Ib anstelle des Prüfpunktes 0,05 . Ib durchzuführen, wenn entweder das Jahr der Eichung oder das Jahr der Beglaubigung der Elektrizitätszähler vor 1999 liegt); Prüfpunkte für Zähler gemäß Messgeräteverordnung für direkten Anschluss: Imin, 10 . Itr und Imax. Prüfpunkte für Zähler gemäß Messgeräteverordnung für Anschluss an Messwandler: Imin, In und Imax. Vorwärmung mit U = 1,0 . Un, vor Beginn der Prüfung: mindestens 0,5 h. Die Prüfung kann nach einem Kurzzeit-Prüfverfahren (Abtastung der Läuferscheibe oder des Prüfausganges) oder nach einem Dauereinschaltverfahren (Energievergleich mittels Konsumlauf) vorgenommen werden. |
+| 5.3.1. | Zähler mit Induktionsmesswerk oder mit statischem (elektronischem) Messwerk: Einzelprüfung der Zähler mit Nennspannung und dem Leistungsfaktor 1, bei Drehstromzählern bei symmetrischer Belastung, nach einem zugelassenen Prüfverfahren; Prüfpunkte für innerstaatliche bzw. EG-zugelassene Zähler: 0,05. Ib, Ib und Imax (die Prüfung von Elektrizitätszählern gemäß § 15 Z 10 MEG ist unter Verwendung des Prüfpunktes 0,1 . Ib anstelle des Prüfpunktes 0,05 . Ib durchzuführen, wenn entweder das Jahr der Eichung oder das Jahr der Beglaubigung der Elektrizitätszähler vor 1999 liegt); Prüfpunkte für Zähler gemäß Messgeräteverordnung 2016 für direkten Anschluss: Imin, 10 . Itr und Imax. Prüfpunkte für Zähler gemäß Messgeräteverordnung 2016 für Anschluss an Messwandler: Imin, In und Imax. Vorwärmung mit U = 1,0 . Un, vor Beginn der Prüfung: mindestens 0,5 h. Die Prüfung kann nach einem Kurzzeit-Prüfverfahren (Abtastung der Läuferscheibe oder des Prüfausganges) oder nach einem Dauereinschaltverfahren (Energievergleich mittels Konsumlauf) vorgenommen werden. |
 
 | 5.3.2. | Zusatzeinrichtungen, elektrische Tarifgeräte |
 
@@ -100,9 +100,11 @@
 
 | 4 | 10 001 bis 35 000 | 200 | 10 | 11 | 40 |
 
-Tabelle 2
+| Tabelle 2 |
 
-| Nr. | Los-umfang | Stich-probe | Stich-proben-umfang | Kumu-lativer Stich-proben-umfang | Anzahl der fehlenden Geräte **) | Ersatz-geräte nach Abschn. 4.1. |
+| Doppel-Stichprobenprüfung |
+
+| Nr. | Los-umfang | Stich-probe | Stich-proben-umfang | Kumu-lativer Stich-proben-umfang | Anzahl der fehlerhaften Geräte **) | Ersatz-geräte nach Abschn. 4.1. |
 
 | Kriterien für die Annahme des Loses | Kriterien für die Zurück-weisung des Loses | Kriterien für erforder-liche zweite Stich-probe *) |
 
@@ -130,4 +132,4 @@ _________________________
 
 | 6. | Prüfergebnis |
 
-| Das Prüfergebnis ist in Form eines Prüfberichtes zu dokumentieren. Die gesamte Prüfung gemäß Abschnitt 5 dieses Anhanges (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen. |
+| Das Prüfergebnis ist in Form eines Ergebnisberichtes zu dokumentieren. Die gesamte Prüfung gemäß Abschnitt 5 dieses Anhanges (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen. |
