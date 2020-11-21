@@ -28,6 +28,8 @@ Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet wer
 
 | 17201 | 03 | Holzemballagen und Holzabfälle, nicht verunreinigt | (aus) behandeltes(m) Holz, schadstofffrei | zB mit schwermetallfreiem Leinöl behandelt |
 
+| 17201 | 04 | Holzemballagen und Holzabfälle, nicht verunreinigt | Altholz stofflich | Aus der Quellensortierung (z. B. bei Abfallsammelzentren) oder aus einer nachfolgenden dem Stand der Technik entsprechenden Sortierung stammende Holzabfälle, die für das Recycling geeignet sind. Diese Spezifizierung kann auch Gemische aller drei Spezifizierungen 01 bis 03 umfassen, sofern sie für das Recycling geeignet sind. |
+
 | 17202 | Bau- und Abbruchholz |
 
 | 17202 | 01 | Bau- und Abbruchholz | (aus) behandeltes(m) Holz | zB aus lackiertem oder beschichtetem Holz |
@@ -35,6 +37,8 @@ Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet wer
 | 17202 | 02 | Bau- und Abbruchholz | (aus) nachweislich ausschließlich mechanisch behandeltes(m) Holz |
 
 | 17202 | 03 | Bau- und Abbruchholz | (aus) behandeltes(m) Holz, schadstofffrei |
+
+| 17202 | 04 | Bau- und Abbruchholz | Altholz stofflich | Aus der Quellensortierung (z. B. bei Abfallsammelzentren oder Baustellen) oder aus einer nachfolgenden dem Stand der Technik entsprechenden Sortierung stammende Holzabfälle, die für das Recycling geeignet sind. Diese Gemische können auch alle drei Spezifizierungen 01 bis 03 umfassen, sofern sie für das Recycling geeignet sind. |
 
 | 17203 | Holzwolle, nicht verunreinigt | Holzwolle aus organisch behandeltem oder verunreinigtem Holz ohne gefahrenrelevante Eigenschaften ist der SN 17218 zuzuordnen; Holzwolle aus anorganisch behandeltem oder verunreinigtem Holz ohne gefahrenrelevante Eigenschaften ist der SN 17212 zuzuordnen |
 
