@@ -4,13 +4,13 @@
 
 1. Allgemeines
 
-Die Verlängerung der Nacheichfrist eines Loses ist beim Bundesamt für Eich- und Vermessungswesen (BEV) rechtzeitig vor Ablauf des Kalenderjahres zu beantragen, sodass gemäß § 4 dieser Verordnung bei Nichterfüllung der Anforderungen alle Geräte des Loses vor dem Ablauf der derzeitigen Nacheichfrist ausgebaut werden können.
+Die Verlängerung der Nacheichfrist eines Loses ist beim Bundesamt für Eich- und Vermessungswesen (BEV) rechtzeitig vor Ablauf des Kalenderjahres zu beantragen, sodass gemäß § 4 dieser Verordnung bei Nichterfüllung der Anforderungen alle Geräte des Loses vor dem Ablauf der Gültigkeit der Eichung ausgebaut werden können.
 
 2. Kriterien für die Losabgrenzung
 
 2.1. Grundsätzlich dürfen nur Balgengaszähler gleicher Bauart mit gleichen Charakteristika wie Messrauminhalt, maximaler und minimaler zulässige Durchflussstärke zusammengefasst werden. Zusammenfassungen mehrerer Bauarten sind zulässig, sofern entsprechende Bedingungen für die Zusammenfassung vom BEV festgelegt worden sind.
 
-2.2. Die Jahreszahlen der letzten Eichung oder Beglaubigung dürfen sich um höchstens ein Jahr unterscheiden.
+2.2. Die Jahreszahlen der Konformitätskennzeichnung oder der letzten Eichung dürfen sich höchstens um zwei Jahre unterscheiden.
 
 2.3. Die Geräte dürfen nicht aus einem Los stammen, dessen statistische Überprüfung ein negatives Ergebnis hatte.
 
@@ -20,7 +20,7 @@ Die Verlängerung der Nacheichfrist eines Loses ist beim Bundesamt für Eich- un
 
 Der Antrag muss enthalten:
 
-3.1. Angaben über Bauart, Zulassungsbezeichnung, Jahreszahl(en) der letzten Eichung oder Beglaubigung, maximale und minimale Durchflussstärke und Messrauminhalt.
+3.1. Angaben über Bauart, Bezeichnung der Zulassung bzw. der Baumusterprüfbescheinigung oder der Entwurfsprüfbescheinigung, Jahreszahl(en) der Konformitätskennzeichnung oder der letzten Eichung, maximale und minimale Durchflussstärke und Messrauminhalt.
 
 3.2 Losgröße und Stichprobenanweisung, mit der geprüft werden soll, sowie Angabe der regionalen Abgrenzung des betroffenen Gerätebestandes. Ein Wechsel der angezeigten Stichprobenanweisung ist während der Prüfung nicht zulässig.
 
@@ -28,9 +28,9 @@ Der Antrag muss enthalten:
 
 3.4 Angaben über Verfahren und Merkmale der Zufallsauswahl (zB nach Fertigungs-, Eigentums- oder Kundennummern, Nennung des vom BEV genehmigten Auswahlverfahrens).
 
-3.5. Angaben darüber, wo die Stichprobenprüfung durchgeführt werden soll.
+3.5. Angaben darüber, wo die Stichprobenprüfung durchgeführt werden soll und gegebenenfalls die Information, ob es sich dabei um eine für die Durchführung der technischen Prüfung ermächtigte Eichstelle handelt.
 
-3.6. Voraussichtlicher Zeitpunkt des Ausbaus und der Vorlage der Geräte zur Prüfung.
+3.6. Voraussichtlicher Zeitpunkt des Ausbaues und der Vorlage der Geräte zur Prüfung oder des geplanten Prüfzeitraumes.
 
 3.7. Die Nummer oder Bezeichnung, mit der das Los vom Antragsteller bezeichnet wird (interne Losnummer).
 
@@ -46,7 +46,7 @@ Der Antrag muss enthalten:
 
 5.1. Fehlerhafte Geräte
 
-Die Stichprobenfehlergrenze beträgt das 1,5fache der Eichfehlergrenze. Die in den Eichvorschriften angeführte Bestimmung für Messabweichungen mit gleichem Vorzeichen ist nicht anzuwenden.
+Die Stichprobenfehlergrenze beträgt das 1,5fache der Eichfehlergrenze.
 
 5.2. Ersatzgeräte
 
@@ -54,7 +54,7 @@ Werden bei der Stichprobenauswahl Geräte festgestellt, bei denen mindestens ein
 
 - a) die eine außergewöhnliche äußere Beschädigung aufweisen,
 
-- b) deren Eichstempel oder Sicherungsstempel verletzt sind,
+- b) deren Eichstempel, Sicherungsstempel oder Sicherungen verletzt sind,
 
 - c) die nicht mehr auffindbar sind,
 
@@ -64,9 +64,25 @@ so ist vor Eintritt in das Prüfverfahren Ersatz durch die in Abschnitt 4.1 ange
 
 5.3. Prüfverfahren
 
-Es ist das für die Eichung vorgesehene Prüfverfahren anzuwenden. Das Prüfverfahren wird in den Eichanweisungen für Balgengaszähler in der jeweiligen gültigen Fassung beschrieben, die vom BEV festgelegt wird. Vor der Prüfung sind die Zähler für eine Dauer von mindestens fünf Minuten bei maximal zulässiger Durchflussstärke zu betreiben. Die Prüfung der Balgengaszähler hat bei folgenden Durchflussstärken in der angegebenen Reihenfolge zu erfolgen: Qmin, 0,2 Qmax und Qmax.
+Es ist das für die Eichung vorgesehene Prüfverfahren anzuwenden. Vor der Prüfung sind die Zähler für eine Dauer von mindestens fünf Minuten bei maximal zulässiger Durchflussstärke zu betreiben. Die Prüfung der Balgengaszähler hat bei folgenden Durchflussstärken in der angegebenen Reihenfolge zu erfolgen:
 
-5.4. Stichprobenplan
+| Reihenfolge | Durchflussstärke |
+
+| 1. | 0,90 Qmax ≤ Q ≤ Qmax |
+
+| 2. | 0,19 Qmax ≤ Q ≤ 0,21 Qmax |
+
+| 3.* | 2 Qmin ≤ Q ≤ 2,2 Qmin |
+
+* Ist in den Zulassungsdokumenten nach § 38 Abs. 1 MEG eine Prüfung bei Qmin vorgeschrieben oder machen konstruktive Gegebenheiten eine Prüfung bei Qmin erforderlich, so wird der dritte Prüfpunkt wie folgt festgelegt:
+
+Qmin ≤ Q ≤ 1,1 Qmin
+
+Q Durchflussstärke für die Prüfung
+
+Qmin Mindestdurchfluss
+
+Qmax Höchstdurchfluss5.4. Stichprobenplan
 
 Es gelten die in den Tabellen 1 und 2 angegebenen Stichprobenanweisungen.
 
@@ -110,4 +126,4 @@ Um für Lose bis zu einem Losumfang von 10 000 Geräten eine höhere Annahmewahr
 
 6. Prüfergebnis
 
-Das Prüfergebnis ist in Form eines Prüfberichtes zu dokumentieren. Die gesamte Prüfung gemäß Abschnitt 5 dieses Anhanges (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen.
+Das Prüfergebnis ist in Form eines Ergebnisberichtes zu dokumentieren. Die gesamte Prüfung gemäß Abschnitt 5 dieses Anhanges (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen.
