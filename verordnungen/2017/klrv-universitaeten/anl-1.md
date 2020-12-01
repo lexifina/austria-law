@@ -26,7 +26,7 @@ Ein separater Ausweis der Kosten für Flächen der Raumkategorie 7 ist nur notwe
 
 ### Berechnung der Normkosten
 
-Die Normkosten pro Quadratmeter pro Jahr für das laufende Rechnungsjahr der Kategorien mit Gewichtungsfaktor 1 werden jährlich bis spätestens 15. November des vorangegangenen Jahres von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft festgesetzt und über das hochschulstatistische Informationssystem unidata veröffentlicht.
+Die Normkosten pro Quadratmeter pro Jahr für das laufende Rechnungsjahr der Kategorien mit Gewichtungsfaktor 1 werden jährlich bis spätestens 15. November des vorangegangenen Jahres von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung festgesetzt und über das hochschulstatistische Informationssystem unidata veröffentlicht.
 
 Die veröffentlichten Normkosten ergeben sich aus der Summe der indexangepassten Kosten der österreichischen Universitäten gemäß § 6 Abs. 1 Z 3 des vorvorangegangenen Rechnungsjahres dividiert durch die Summe der gewichteten Nutzflächen der Raumkategorien 1 bis 6 des vorvorangegangenen Rechnungsjahres.
 
