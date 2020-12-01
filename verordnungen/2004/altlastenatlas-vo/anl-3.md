@@ -340,7 +340,7 @@
 
 | Katastralgemeinde: | Landsthal (19022) |
 
-| Grundstücksnummern: | 4/1 |
+| Grundstücksnummern*): | .4/1, 34/3 |
 
 | Art der Altlast: | Altstandort |
 
@@ -349,6 +349,8 @@
 | Prioritätenklasse: | gesichert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+
+| *) Mit der Verordnung BGBl. II Nr. 534/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 4/1 wurde gestrichen und die Grundstücksnummern .4/1 und 34/3 wurden ergänzt. |
 
 | ALTLAST N23: Mülldeponie Horn |
 
@@ -1088,15 +1090,19 @@
 
 | ALTLAST N66: Wienersdorfer Dachpappenfabrik |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Baden Traiskirchen Oeynhausen (04022) 17/4, 17/5, 17/8 Wienersdorf (04038) 1189, 1405, .163/2 |
+| Bezirk: | Baden |
+
+| Gemeinde: | Traiskirchen |
+
+| Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Oeynhausen (04022) 17/4, 345 Wienersdorf (04038) 862/7, 1189, 1405 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.4.2011 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 15.4.2011 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 | ALTLAST N67: Fabrik elektrischer Apparate Schrems |
 
@@ -1402,7 +1408,7 @@
 
 | Katastralgemeinde: | Brunn am Gebirge (16105) |
 
-| Grundstücksnummern: | 346/9, 347/3, 355/1, 355/2, 355/3, 355/10, 364, 365/1, 365/2, 373, 376/7, 376/8, 377/3, 1409/1, 1409/15, 1409/17, 1410/12, 1410/13, 1410/24, 1410/25, 1410/26, 1410/34, 1410/42, 1410/45, 1410/49, 1410/50, 1410/51, 1410/56, 1410/58, 1410/61, 1411/1, 1412/17, 1412/67, 1412/68, 1485/4, 1487/1, 1487/54, 1487/63, 1487/64, 1487/69, 1487/73, 1487/74, 1487/76, 1487/77, 1488, 1490/3, 1490/6, 1490/7, 1490/8, 1490/9, 1490/10, 1490/15, 1490/17, 1490/18, 1491/2, 1493/4, 1494/2, 1497/1, .369, .432, .504/2, .921, .922, .935, .936, .937, .938, .940, .1154, .1162, .1289, .1302, .1579, .1640, .1641 |
+| Grundstücksnummern: | 346/9, 347/3, 355/1, 355/2, 355/3, 355/10, 364, 365/1, 365/2, 365/3, 373, 376/7, 376/8, 377/3, 1409/1, 1409/15, 1409/17, 1410/12, 1410/13, 1410/24, 1410/25, 1410/26, 1410/34, 1410/42, 1410/45, 1410/49, 1410/50, 1410/51, 1410/56, 1410/58, 1410/61, 1411/1, 1412/17, 1412/67, 1412/68, 1485/4, 1487/1, 1487/54, 1487/63, 1487/64, 1487/69, 1487/73, 1487/74, 1487/76, 1487/77, 1488, 1490/3, 1490/6, 1490/7, 1490/8, 1490/9, 1490/10, 1490/15, 1490/17, 1490/18, 1491/2, 1493/4, 1494/2, 1497/1, .369, .432, .504/2, .921, .922, .935, .936, .937, .938, .940, .1154, .1162, .1289, .1302, .1579, .1640, .1641 |
 
 | Art der Altlast: | Altstandort |
 
@@ -1411,6 +1417,8 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2020 |
+
+| *) Mit der Verordnung BGBl. II Nr. 534/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 365/3 wurde ergänzt. |
 
 | ALTLAST N88: Deponie Oberleitner |
 
@@ -1447,3 +1455,19 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2020 |
+
+| ALTLAST N90: Galvanik Metallwarenfabrik Kromag |
+
+| Bezirk: | Baden |
+
+| Gemeinde: | Hirtenberg |
+
+| Katastralgemeinde: Grundstücksnummern: | Hirtenberg (04312) 200/2 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.12.2020 |
+
+| Prioritätenklasse: | - |
+
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |

@@ -198,17 +198,21 @@
 
 | ALTLAST W16: Rembrandtin Donaufelderstraße |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): Katastralgemeinde**): Grundstücksnummern**): | Floridsdorf Wien, Floridsdorf Leopoldau (1613) 2428/1 Donaufeld (01603) 1559/2 |
+| Bezirk: | Floridsdorf |
+
+| Gemeinde: | Wien, Floridsdorf |
+
+| Katastralgemeinde: | Leopoldau (1613) |
+
+| Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | 1150/54, 2428/1, 2428/4 Donaufeld (01603) 1166/2, 1559/2 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.6.1993 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 26.7.1993 |
-
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1559/2 wurde gestrichen. **) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Katastralgemeinde und die Grundstücksnummern aktualisiert. Die Katastralgemeinde Donaufeld (01603) und die Grundstücksnummer 1559/2 wurden ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 | ALTLAST W17: VCF-Perstorp |
 
@@ -294,15 +298,21 @@
 
 | ALTLAST W23: Borfabrik Gotramgasse – Teilbereich Ost |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Stadlau (01665) 504/2, 505/2, 505/7 |
+| Bezirk: | Donaustadt |
+
+| Gemeinde: | Wien, Donaustadt |
+
+| Katastralgemeinde: | Stadlau (01665) |
+
+| Grundstücksnummern: | 504/2, 505/2, 505/7 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 15.3.2007 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 15.3.2007 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 | ALTLAST W24: Putzerei Counde |
 
@@ -330,15 +340,21 @@
 
 | ALTLAST W26: Frachtenbahnhof Praterstern – Bereich Werkstätte |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/3, 1502/54 |
+| Bezirk: | Leopoldstadt |
+
+| Gemeinde: | Wien, Leopoldstadt |
+
+| Katastralgemeinde: | Leopoldstadt (01657) |
+
+| Grundstücksnummern: | 1502/3, 1502/54 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.1.2012 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.1.2012 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 | ALTLAST W27: Tankstelle Schlickplatz |
 
@@ -419,3 +435,15 @@
 | Prioritätenklasse: | 2 |
 
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
+
+| ALTLAST W33: Frachtenbahnhof Praterstern – Bereich Petroleumhof |
+
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (01657) 1502/54 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.12.2020 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |

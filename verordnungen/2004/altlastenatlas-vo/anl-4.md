@@ -518,7 +518,7 @@
 
 | Katastralgemeinde: | Lustenau (45204) |
 
-| Grundstücksnummern: | 1238/1, 1238/14, 1238/18 |
+| Grundstücksnummern*): | 1238/14, 1238/18 |
 
 | Art der Altlast: | Altstandort |
 
@@ -527,6 +527,8 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 28.7.1997 |
+
+| *) Mit der Verordnung BGBl. II Nr. 534/2020 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 1238/1 wurde gestrichen. |
 
 | ALTLAST O31: Fa. Kempl |
 
@@ -1134,17 +1136,21 @@
 
 | ALTLAST O68: Textilreinigung Britta |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Linz Linz Urfahr (45212) .155/19 |
+| Bezirk: | Linz |
+
+| Gemeinde: | Linz |
+
+| Katastralgemeinde: | Urfahr (45212) |
+
+| Grundstücksnummer: | 216/1 |
 
 | Art der Altlast: | Altstandort |
 
-| Datum der Altlastausweisung: | 1.6.2005 |
+| Datum der Altlastausweisung: | 15.10.2009 |
 
-| Prioritätenklasse: | 3 |
+| Prioritätenklasse: | saniert |
 
-| Datum der Prioritätenklassifizierung: | 1.6.2005 |
-
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 155/19 wurde gestrichen, die Grundstücksnummer .155/19 wurde ergänzt. |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 | ALTLAST O69: Deponie Freistadt |
 
@@ -1383,3 +1389,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 01.09.2019 |
+
+| ALTLAST O84: Maurerschottergrube |
+
+| Bezirk: | Wels |
+
+| Gemeinde: | Wels |
+
+| Katastralgemeinde: | Obereisenfeld (51218) |
+
+| Grundstücksnummern: | 359/28, 359/29, 359/30, 359/35, 359/43, 359/53 |
+
+| Art der Altlast: | Altablagerungen |
+
+| Datum der Altlastausweisung: | 1.12.2020 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |

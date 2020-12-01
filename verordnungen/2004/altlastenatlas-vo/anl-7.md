@@ -82,15 +82,21 @@
 
 | ALTLAST T7: Rotteballendeponie Pill |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: Gemeinde: Katastralgemeinde: Grundstücksnummern: . | Schwaz Pill Pill (87006) 1612, 1614, 1616, 1617, 1618, 1621, 1623 Weer Weer (87012) 197, 1644, 1645, 1647, 1648, 1651, 1652, 1654, 1655, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1670/1, 1673 |
+| Bezirk: | Schwaz |
+
+| Gemeinde: | Pill |
+
+| Katastralgemeinde: | Pill (87006) |
+
+| Grundstücksnummern*): Gemeinde: Katastralgemeinde: Grundstücksnummern*): | 1612, 1614, 1616, 1617, 1618, 1621, 1623 Weer Weer (87012) 1644, 1645, 1647, 1648, 1649, 1650, 1651, 1652, 1654/1, 1655, 1657, 1658, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1670/1 |
 
 | Art der Altlast: | Altablagerung |
 
 | Datum der Altlastausweisung: | 25.3.1993 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 27.12.1996 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 | ALTLAST T8: Mülldeponie Elferbauer |
 

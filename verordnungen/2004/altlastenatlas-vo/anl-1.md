@@ -1,6 +1,6 @@
 ### Anhang 1
 
-## Burgenland
+| Burgenland |
 
 | ALTLAST B1: Anschüttung Schilfbereich |
 
@@ -50,7 +50,7 @@
 
 | Datum der Prioritätenklassifizierung: | 18.8.1999 |
 
-*) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 775/1 wurde gestrichen.
+| *) Mit der Verordnung BGBl. II Nr. 360/2012 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummer 775/1 wurde gestrichen. |
 
 | ALTLAST B5: Deponie Pamhagen |
 
@@ -87,3 +87,21 @@
 | Prioritätenklasse: | saniert |
 
 | Datum der Prioritätenklassifizierung: | 1.6.2005 |
+
+| ALTLAST B8: Metallwarenfabrik Großpetersdorf |
+
+| Bezirk: | Oberwart |
+
+| Gemeinde: | Großpetersdorf |
+
+| Katastralgemeinde: | Großpetersdorf (34024) |
+
+| Grundstücksnummer: | 5181/1 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.12.2020 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |

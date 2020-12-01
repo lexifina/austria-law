@@ -218,15 +218,21 @@
 
 | ALTLAST S17: Chemische Reinigung Mirabell-Counde |
 
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Liefering II (56528) 173/2 |
+| Bezirk: | Salzburg |
+
+| Gemeinde: | Salzburg |
+
+| Katastralgemeinde: | Liefering II (56528) |
+
+| Grundstücksnummern: | 173/2, 173/4 |
 
 | Art der Altlast: | Altstandort |
 
 | Datum der Altlastausweisung: | 1.7.2018 |
 
-| Prioritätenklasse: | 2 |
+| Prioritätenklasse: | gesichert |
 
-| Datum der Prioritätenklassifizierung: | 1.7.2018 |
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 | ALTLAST S18: Mineralölkontamination Köchlgrube |
 
@@ -263,3 +269,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2020 |
+
+| ALTLAST S20: Chemische Reinigung Eder |
+
+| Bezirk: | Salzburg-Umgebung |
+
+| Gemeinde: | Mattsee |
+
+| Katastralgemeinde: | Mattsee (56529) |
+
+| Grundstücksnummern: | 816, 2130/4 |
+
+| Art der Altlast: | Altstandort |
+
+| Datum der Altlastausweisung: | 1.12.2020 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 1.12.2020 |
