@@ -128,7 +128,7 @@ II.2.1. Persönliche hohe Fahrfertigkeiten (4 UE)
 
 II.2.2. Hospitieren (4 UE)
 
-- – Teilnahme an Fahrprüfungen der Klasse A mit selbständigem Ausfüllen eines Prüfungsprotokolls
+- – Teilnahme an Fahrprüfungen der Klasse A (oder A1 oder A2) mit selbständigem Ausfüllen eines Prüfungsprotokolls
 
 - – simulierte Prüfungsfahrt
 
@@ -136,7 +136,9 @@ II.2.2. Hospitieren (4 UE)
 
 III.1. Theoretische Ausbildung (2 UE)
 
-Klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
+- – Klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
+
+- – klassenspezifische rechtliche Kenntnisse
 
 - – klassenspezifische Theorie der Bewertung (defensives und partnerbewusstes Fahren) unter Be-achtung:
 
@@ -146,7 +148,9 @@ Klassenspezifische fahrzeugtechnische und physikalische Kenntnisse
 
   - – anderer Verkehrsteilnehmer
 
-  - – Besprechung klassenspezifischer Inhalte des Prüfungshandbuches
+  - – Ladungssicherung
+
+  - – Besprechung klassenspezifischer Inhalte des Prüferhandbuches
 
 III.2. Praktische Ausbildung (2 UE)
 
@@ -178,7 +182,7 @@ IV.1. Theoretische Ausbildung (6 UE für C + weitere 2 UE für CE)
 
 IV.2. Praktische Ausbildung (8 UE für C + weitere 4 UE für CE)
 
-IV.2.1. persönliche hohe Fahrfertigkeiten (2 UE für C + weitere 2 UE für CE)
+IV.2.1. Persönliche hohe Fahrfertigkeiten (2 UE für C + weitere 2 UE für CE)
 
 - – praktische Übungen des Lehrplanes C bzw. CE, u.zw. Rangierübungen und dgl. (Anlage 10g der KDV 1967)
 
@@ -218,9 +222,9 @@ V.1. Theoretische Ausbildung (4 UE für D und weitere 2 UE für DE)
 
 V.2. Praktische Ausbildung (4 UE für D + weitere 2 UE für DE)
 
-V.2.1. persönliche hohe Fahrfertigkeiten (2 UE für D + weitere 1 UE für DE)
+V.2.1. Persönliche hohe Fahrfertigkeiten (2 UE für D + weitere 1 UE für DE)
 
-- – Übungen im verkehrsfreien Raum laut Prüfprotokoll Klasse D1/D bzw. _E
+- – Übungen im verkehrsfreien Raum laut Prüfungsprotokoll Klasse D1/D bzw. _E
 
 - – Fahren im Verkehr unter Beachtung:
 
@@ -230,7 +234,7 @@ V.2.1. persönliche hohe Fahrfertigkeiten (2 UE für D + weitere 1 UE für DE)
 
 V.2.2. Hospitieren (2 UE für D + weitere 1 UE für DE)
 
-- – Teilnahme an Fahrprüfungen der entsprechenden Klassen C, CE (möglichst auch Klassen D, DE) mit selbstständigem Ausfüllen eines Prüfprotokolls
+- – Teilnahme an Fahrprüfungen der entsprechenden Klassen C, CE (möglichst auch Klassen D, DE) mit selbstständigem Ausfüllen eines Prüfungsprotokolls
 
 - – simulierte Prüfungsfahrt
 
