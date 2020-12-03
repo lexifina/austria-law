@@ -1,9 +1,5 @@
-### Anlage 1
+### Anlage
 
-Vorderseite:
+/Dokumente/Bundesnormen/NOR40228091/image001.jpg
 
-/Dokumente/Bundesnormen/NOR40150676/image001.png
-
-Rückseite:
-
-/Dokumente/Bundesnormen/NOR40150676/image002.png
+/Dokumente/Bundesnormen/NOR40228091/image002.jpg
