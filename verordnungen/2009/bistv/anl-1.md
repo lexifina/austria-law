@@ -498,7 +498,7 @@ Kompetenzen: Die Schülerinnen und Schüler können
 
 ## 2. Teil
 
-## 8. Schulstufe der Volksschuloberstufe, der Hauptschule, der Neuen Mittelschule und der allgemein bildenden höheren Schule
+## 8. Schulstufe der Volksschuloberstufe, der Mittelschule und der allgemeinbildenden höheren Schule
 
 ## 1. Abschnitt
 
