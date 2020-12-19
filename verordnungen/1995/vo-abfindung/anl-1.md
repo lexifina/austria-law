@@ -42,4 +42,4 @@
 
 Bruchteile einer Stunde sind auf volle Stunden aufzurunden!
 
-Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 AStMG) die Konstante B anzuwenden.
+Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 AlkStG) die Konstante B anzuwenden.
