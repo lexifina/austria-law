@@ -24,7 +24,7 @@ Leitsorten: Sauvignon blanc, Weissburgunder
 
 Alle Katastralgemeinden der Gemeinde St. Anna / Aigen
 
-Leitsorten: Sauvignon blanc, Weissburgunder
+Leitsorten: Sauvignon blanc, Morillon
 
 ## Tieschen:
 
@@ -53,3 +53,9 @@ Die Gemeinden: St. Peter am Ottersbach, Mureck, Mettersdorf, Schwarzautal, Jager
 Baumgarten, Unterauersbach, Raning, Aug-Radisch und Trössing westlich des Gnasbaches, Hofstätten, Schrötten (Gem. Deutsch Goritz), Weinburg, Siebing, St. Nikolai ob Draßling (Gem. St. Veit in der Südsteiermark)
 
 Leitsorten: Sauvignon blanc, Weissburgunder
+
+## Gleichenberg
+
+Die Katastralgemeinden Gnas, Fischa, Maierdorf, Kohlberg II und Obergnas, die Gemeinde Gnas, die Katastralgemeinden Gossendorf, Mühldorf, Leitersdorf, Feldbach, Weißenbach und Oedt, die Gemeinde Feldbach, sowie die Katastralgemeinde Perlsdorf der Gemeinde Paldau.
+
+Leitsorten: Chardonnay und Sauvignon Blanc.
