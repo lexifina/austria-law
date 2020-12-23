@@ -112,4 +112,90 @@ Jeder Luftfahrzeugbetreiber hat in seinen Antrag gemäß §§ 30 Abs. 1 oder 31 
 
     - – für die Berechnung der Masse von Fluggästen und aufgegebenem Gepäck verwendete Methode; und
 
-    - – Gesamtzahl der Tonnenkilometer für alle Flüge, die in dem Berichtsjahr durchgeführt wurden und unter die Luftverkehrstätigkeiten des Luftfahrzeugbetreibers gemäß Anhang 2 fallen.
+- 2. Berichterstattung über die Emissionen:
+
+Jede Person, die Luftfahrzeuge betreibt, hat in ihrer Emissionsmeldung gemäß § 9 folgende Informationen aufzunehmen:
+
+  - a) Angaben zur Person, die Luftfahrzeuge betreibt, einschließlich
+
+    - – Name der Person, die Luftfahrzeuge betreibt;
+
+    - – zuständiger Verwaltungsmitgliedstaat;
+
+    - – Anschrift, einschließlich Postleitzahl und Land und, falls abweichend, Kontaktadresse im Verwaltungsmitgliedstaat;
+
+    - – Luftfahrzeugzulassungsnummern und die im Berichtszeitraum für die Luftverkehrstätigkeiten verwendeten Luftfahrzeugtypen;
+
+    - – Nummer und Ausstellungsbehörde des Luftverkehrsbetreiberzeugnisses und der Betriebsgenehmigung, auf deren Grundlage die Luftverkehrstätigkeiten durchgeführt wurden;
+
+    - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Adresse einer Ansprechperson;
+
+    - – Name der Luftfahrzeugeigentümerin oder des Luftfahrzeugeigentümers.
+
+  - b) Für jeden Treibstofftyp, für den Emissionen berechnet werden:
+
+    - – Treibstoffverbrauch;
+
+    - – Emissionsfaktor;
+
+    - – Gesamtwert der aggregierten Emissionen aus allen Flügen, die während des Berichtszeitraums im Rahmen der Luftverkehrstätigkeiten durchgeführt wurden;
+
+    - – aggregierte Emissionen aus:
+
+      - – allen Flügen, die während des Berichtszeitraums im Rahmen der Luftverkehrstätigkeiten durchgeführt wurden und die von einem Flugplatz im Hoheitsgebiet eines Mitgliedstaats abgingen und an einem Flugplatz im Hoheitsgebiet desselben Mitgliedstaats endeten;
+
+      - – allen anderen Flügen, die während des Berichtszeitraums im Rahmen der Luftverkehrstätigkeiten durchgeführt wurden;
+
+    - – aggregierte Emissionen aus allen Flügen, die während des Berichtszeitraums im Rahmen der Luftverkehrstätigkeiten durchgeführt wurden und die
+
+      - – aus jedem Mitgliedstaat abgingen und
+
+      - – in jedem Mitgliedstaat aus einem Drittland ankamen; sowie
+
+    - – Unsicherheitsfaktor.
+
+- 3. Überwachung von Tonnenkilometerdaten für die Zwecke der §§ 30 und 31:
+
+Zur Beantragung der Zuteilung von Emissionszertifikaten gemäß §§ 30 Abs. 1 oder 31 Abs. 1 ist der Umfang der Luftverkehrstätigkeit in Tonnenkilometern nach folgender Formel zu berechnen:
+
+## Tonnenkilometer = Flugstrecke × Nutzlast,
+
+wobei „Flugstrecke“ die Großkreisentfernung zwischen Abflug- und Ankunftsflugplatz zuzüglich einer zusätzlichen unveränderlichen Distanz von 95 km bezeichnet, und „Nutzlast“ die Gesamtmasse der beförderten Fracht, Post und Fluggäste bezeichnet.
+
+Für die Berechnung der Nutzlast gilt Folgendes:
+
+- – Die Zahl der Fluggäste entspricht der Zahl der an Bord befindlichen Personen mit Ausnahme des Bordpersonals;
+
+- – die Person, die Luftfahrzeuge betreibt, kann in Bezug auf Fluggäste und deren Gepäck entweder die in ihren Unterlagen über die Massen- und Schwerpunktberechnung eingetragene tatsächliche Masse oder die Standardmasse für Fluggäste und aufgegebenes Gepäck oder auf jeden Fluggast und sein aufgegebenes Gepäck einen Standardwert von 100 kg anwenden.
+
+- 4. Berichterstattung betreffend Tonnenkilometerdaten für die Zwecke der §§ 30 und 31:
+
+Jede Person, die Luftfahrzeuge betreibt, hat in ihren Antrag gemäß §§ 30 Abs. 1 oder 31 Abs. 1 folgende Informationen aufzunehmen:
+
+  - a) Angaben zur Person, die Luftfahrzeuge betreibt, einschließlich:
+
+    - – Name der Person, die Luftfahrzeuge betreibt;
+
+    - – zuständiger Verwaltungsmitgliedstaat;
+
+    - – Anschrift, einschließlich Postleitzahl und Land und, falls abweichend, Kontaktadresse im Verwaltungsmitgliedstaat;
+
+    - – Luftfahrzeugzulassungsnummern und die im Antragsjahr für die Luftverkehrstätigkeiten verwendeten Luftfahrzeugtypen;
+
+    - – Nummer und Ausstellungsbehörde des Luftverkehrsbetreiberzeugnisses und der Betriebsgenehmigung, auf deren Grundlage die Luftverkehrstätigkeiten durchgeführt wurden;
+
+    - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Adresse einer zustellbevollmächtigten Ansprechperson im Inland; und
+
+    - – Name der Luftfahrzeugeigentümerin oder des Luftfahrzeugeigentümers.
+
+  - b) Tonnenkilometerdaten:
+
+    - – Zahl der Flüge je Flugplatzpaar;
+
+    - – Zahl der Fluggastkilometer je Flugplatzpaar;
+
+    - – Zahl der Tonnenkilometer je Flugplatzpaar;
+
+    - – für die Berechnung der Masse von Fluggästen und aufgegebenem Gepäck verwendete Methode; und
+
+    - – Gesamtzahl der Tonnenkilometer für alle Flüge, die in dem Berichtsjahr durchgeführt wurden und unter die Luftverkehrstätigkeiten fallen.

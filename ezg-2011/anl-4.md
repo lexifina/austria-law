@@ -26,21 +26,21 @@ Für jede Tätigkeit und Anlage sowie für jeden Brennstoff ist eine eigene Bere
 
 - 2. Überwachung anderer Treibhausgasemissionen:
 
-Zu verwenden sind standardisierte oder etablierte Verfahren, die gemäß dem in Art. 23 Abs. 2 der Richtlinie 2003/87/EG genannten Verfahren angenommen worden sind.
+Zu verwenden sind standardisierte oder etablierte Verfahren, die von der Europäischen Kommission in Zusammenarbeit mit allen relevanten Interessenträgerinnen und Interessenträgern entwickelt und gemäß Art. 14 Abs. 1 der Richtlinie 2003/87/EG angenommen worden sind.
 
 - 3. Berichterstattung über die Emissionen:
 
-Jeder Inhaber hat im Bericht für eine Anlage folgende Informationen zu liefern:
+Jede Inhaberin oder jeder Inhaber hat im Bericht für eine Anlage folgende Informationen zu liefern:
 
   - a) Anlagedaten, einschließlich:
 
     - – Name der Anlage;
 
-    - – Anschrift, einschließlich Postleitzahl und Land, Art und Anzahl der in der Anlage durchgeführten Tätigkeiten gemäß Anhang 1; und
+    - – Anschrift, einschließlich Postleitzahl und Land, Art und Anzahl der in der Anlage durchgeführten Tätigkeiten gemäß Anhang 3; und
 
-    - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Adresse eines Ansprechpartners und Name des Eigentümers der Anlage und etwaiger Mutterunternehmen.
+    - – Anschrift, Telefonnummer, Faxnummer und E-Mail-Adresse einer Ansprechpartnerin oder eines Ansprechpartners und Name der Eigentümerin oder des Eigentümers der Anlage und etwaiger Mutterunternehmen.
 
-  - b) Für jede am Standort durchgeführte Tätigkeit gemäß Anhang 1, für die Emissionen berechnet werden:
+  - b) Für jede am Standort durchgeführte Tätigkeit gemäß Anhang 3, für die Emissionen berechnet werden:
 
     - – Tätigkeitsdaten;
 
@@ -52,7 +52,7 @@ Jeder Inhaber hat im Bericht für eine Anlage folgende Informationen zu liefern:
 
     - – Unsicherheitsfaktoren.
 
-  - c) Für jede am Standort durchgeführte Tätigkeit gemäß Anhang 1 oder einer Verordnung gemäß § 2 Abs. 4, für die Emissionen gemessen werden:
+  - c) Für jede am Standort durchgeführte Tätigkeit gemäß Anhang 3 oder einer Verordnung gemäß § 2 Abs. 2, für die Emissionen gemessen werden:
 
     - – Gesamtemissionen;
 

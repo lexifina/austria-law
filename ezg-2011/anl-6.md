@@ -6,7 +6,7 @@
 
 Allgemeine Grundsätze:
 
-- 1. Die Emissionen aus allen in Anhang 1, Anhang 3 oder in einer Verordnung gemäß § 2 Abs. 4 aufgeführten Tätigkeiten und gemäß § 2 Abs. 5 einbezogenen Anlagen unterliegen einer Prüfung.
+- 1. Die Emissionen aus allen in Anhang 3 oder in einer Verordnung gemäß § 2 Abs. 2 aufgeführten Tätigkeiten und gemäß § 2 Abs. 5 einbezogenen Anlagen unterliegen einer Prüfung.
 
 - 2. Im Rahmen des Prüfungsverfahrens ist auf den Bericht gemäß § 9 und auf die Überwachung im Vorjahr einzugehen. Zu prüfen sind ferner die Zuverlässigkeit, Glaubwürdigkeit und Genauigkeit der Überwachungssysteme sowie die übermittelten Daten und Angaben zu den Emissionen, insbesondere:
 
@@ -18,7 +18,7 @@ Allgemeine Grundsätze:
 
   - d) bei Messungen die Angemessenheit der Wahl und Anwendung der Messverfahren.
 
-- 3. Die Validierung der Angaben zu den Emissionen ist nur zulässig, wenn zuverlässige und glaubwürdige Daten und Informationen eine Bestimmung der Emissionen mit einem hohen Zuverlässigkeitsgrad gestatten. Ein hoher Zuverlässigkeitsgrad verlangt vom Inhaber einer Anlage den Nachweis, dass
+- 3. Die Validierung der Angaben zu den Emissionen ist nur zulässig, wenn zuverlässige und glaubwürdige Daten und Informationen eine Bestimmung der Emissionen mit einem hohen Zuverlässigkeitsgrad gestatten. Ein hoher Zuverlässigkeitsgrad verlangt von der Inhaberin oder vom Inhaber einer Anlage den Nachweis, dass
 
   - a) die übermittelten Daten schlüssig sind;
 
@@ -26,7 +26,7 @@ Allgemeine Grundsätze:
 
   - c) die einschlägigen Angaben über die Anlage vollständig und schlüssig sind.
 
-- 4. Der Inhaber einer Anlage hat der unabhängigen Prüfeinrichtung Zugang zu allen Standorten und zu allen Informationen zu gewähren, die mit dem Gegenstand der Prüfung im Zusammenhang stehen.
+- 4. Die Inhaberin oder der Inhaber einer Anlage hat der unabhängigen Prüfeinrichtung Zugang zu allen Standorten und zu allen Informationen zu gewähren, die mit dem Gegenstand der Prüfung im Zusammenhang stehen.
 
 - 5. Die unabhängige Prüfeinrichtung hat zu berücksichtigen, ob die Anlage im Rahmen des Unionssystems für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS) registriert ist.
 
@@ -46,7 +46,7 @@ Risikoanalyse
 
 - 9. Anhand dieser Analyse hat die unabhängige Prüfeinrichtung ausdrücklich die Quellen mit hohem Fehlerrisiko und andere Aspekte des Überwachungs- und Berichterstattungsverfahrens zu ermitteln, die zu Fehlern bei der Bestimmung der Gesamtemissionen führen könnten, insbesondere die Wahl der Emissionsfaktoren und die Berechnungen zur Bestimmung der Emissionen einzelner Emissionsquellen. Besondere Aufmerksamkeit ist Quellen mit einem hohen Fehlerrisiko und den genannten anderen Aspekten des Überwachungsverfahrens zu widmen.
 
-- 10. Die unabhängige Prüfeinrichtung hat etwaige effektive Verfahren zur Beherrschung der Risiken, die der Inhaber anwendet, um Unsicherheiten so gering wie möglich zu halten, zu berücksichtigen.
+- 10. Die unabhängige Prüfeinrichtung hat etwaige effektive Verfahren zur Beherrschung der Risiken, die die Inhaberin oder der Inhaber anwendet, um Unsicherheiten so gering wie möglich zu halten, zu berücksichtigen.
 
 Bericht:
 
