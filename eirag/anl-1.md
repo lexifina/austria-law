@@ -4,7 +4,7 @@
 
 | – | in Belgien: | Avocat/Advocaat/Rechtsanwalt |
 
-| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40154443/hauptdokument.img1is.jpg |
+| – | in Bulgarien: | /Dokumente/Bundesnormen/NOR40229286/hauptdokument.img1is.jpg |
 
 | – | in Dänemark: | Advokat |
 
@@ -17,8 +17,6 @@
 | – | in Frankreich: | Avocat |
 
 | – | in Griechenland: | Dikigóros |
-
-| – | in Großbritannien: | Advocate/Barrister/Solicitor |
 
 | – | in Irland: | Barrister/Solicitor |
 
