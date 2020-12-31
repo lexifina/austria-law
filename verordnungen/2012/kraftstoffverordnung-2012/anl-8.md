@@ -38,7 +38,7 @@ Tabelle 1 – Anforderungen für Superethanol E 85
 
 | Sulfat | mg/kg | – | 4,0 |
 
-(1) Die Prüfverfahren sind die in ONR CEN/TS 15293 „Kraftstoff für Kraftfahrzeuge – Ethanolkraftstoff (E85) für Kraftfahrzeuge – Anforderungen und Prüfverfahren“, ausgegeben am 1. Mai 2014 genannten Verfahren.
+(Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 630/2020)
 
 ________________________
 

@@ -12,7 +12,7 @@
 
 | Dichte bei 15°C | kg/m3 | 820,0 | 845,0 |
 
-| Polycyclische aromatische Kohlenwasserstoffe7 | %(m/m) | – | 8,0 |
+| Polycyclische aromatische Kohlenwasserstoffe | %(m/m) | – | 8,0 |
 
 | Schwefelgehalt | mg/kg | – | 10,0 |
 
@@ -50,7 +50,7 @@ __________________________
 
 6 Die Prüfverfahren sind die in ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge – B10 Dieselkraftstoff – Anforderungen und Prüfverfahren“ vom 1.Jänner 2017 genannten Verfahren
 
-7 Für die Anwendung dieser Europäischen Norm sind polycyclische aromtische Kohlenwasserstoffe definiert als der Gesamtgehalt an aromatischen Kohlenwasserstoffen abzüglich des Gehalts an mono-aromatischen Kohlenwasserstoffen
+(Anm.: Fußnote 7 aufgehoben durch BGBl. II Nr. 630/2020)
 
 8 FAME muss die Anforderungen der EN 14214 erfüllen
 

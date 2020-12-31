@@ -24,7 +24,7 @@
 
 | Aschegehalt | % (m/m) | – | 0,010 |
 
-| Wassergehalt | mg/kg | – | 260 |
+| Wassergehalt | % (m/m) | – | 0,026 |
 
 | Gesamtverschmutzung15 | mg/kg | – | 24 |
 
@@ -32,7 +32,7 @@
 
 | Destillation16 |
 
-| % (V/V) aufgefangen bei 250°C | %(V/V) | 65 |
+| % (V/V) aufgefangen bei 250°C | %(V/V) | ≤65 |
 
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 
@@ -60,7 +60,7 @@
 
 | Aschegehalt | % (m/m) | – | 0,010 |
 
-| Wassergehalt | mg/kg | – | 290 |
+| Wassergehalt | % (m/m) | – | 0,029 |
 
 | Gesamtverschmutzung20 | mg/kg | – | 24 |
 
@@ -68,7 +68,7 @@
 
 | Destillation21 |
 
-| % (V/V) aufgefangen bei 250°C | %(V/V) | 65 |
+| % (V/V) aufgefangen bei 250°C | %(V/V) | ≤65 |
 
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 

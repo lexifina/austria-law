@@ -42,7 +42,7 @@
 
 | Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosionsgrad | Klasse 1 | Klasse1 | Klasse 1 | Klasse 1 |
 
-| Oxidationsstabilität | g/m3 h | - 20,04 | 25 – | - 20,05 | 25 – |
+| Oxidationsstabilität | g/m3 h | – 20,04 | 25 – | – 20,05 | 25 – |
 
 ___________________________
 
@@ -54,4 +54,4 @@ ___________________________
 
 4 Für paraffinischen Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
 
-5 Für paraffinischen Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
+(Anm.: Fußnote 5 aufgehoben durch BGBl. II Nr. 630/2020)
