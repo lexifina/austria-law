@@ -108,8 +108,6 @@
 
 | Hievon: aus der Annahme und Abrechnung von Zahlungsvorgängen (Acquiring) |
 
-| Hievon: aus dem Zahlungsinstrumentegeschäft |
-
 | Hievon: aus dem Finanztransfergeschäft |
 
 | Hievon: aus Zahlungsauslösediensten |
@@ -133,8 +131,6 @@
 | Hievon: aus der Ausgabe von Zahlungsinstrumenten (Issuing) |
 
 | Hievon: aus der Annahme und Abrechnung von Zahlungsvorgängen (Acquiring) |
-
-| Hievon: aus dem Zahlungsinstrumentegeschäft |
 
 | Hievon: aus dem Finanztransfergeschäft |
 
