@@ -1,6 +1,6 @@
 ### Anhang IV
 
-## Spezifikationen für Flüssiggas gemäß der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. November 2012
+## Spezifikationen für Flüssiggas gemäß der ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. April 2019
 
 | Eigenschaft 1 | Einheit | Grenzwerte |
 
@@ -8,11 +8,15 @@
 
 | Klopffestigkeit, MOZ (MOZ: Motor-Octanzahl) | 89,0 |
 
-| Gesamtgehalt an Dienen (einschließlich 1,3-Butadien) | Mol % | 0,5 |
+| Gesamtgehalt an Dienen | % (m/m) | 0,5 |
 
-| Schwefelwasserstoff | Nicht nachweisbar |
+| 1,3-Butadien | % (m/m) | 0,10 |
 
-| Gesamtschwefelgehalt (nach Odorierung) | mg/kg | 50 |
+| Propangehalt bis 30. April 2022 ab 01. Mai 2022 | % (m/m) | 20 30 |
+
+| Schwefelwasserstoff | % (m/m) | Nicht nachweisbar |
+
+| Gesamtschwefelgehalt (nach Odorierung) | mg/kg | 30 |
 
 | Korrosionswirkung auf Kupfer (1 h bei 40°C) | Korrosionsgrad | Klasse 1 |
 
@@ -34,6 +38,6 @@
 
 | Wassergehalt | Bestanden |
 
-| Geruch | Unangenehm und spezifisch bei 20% UEG |
+| Geruch | Unangenehm und spezifisch bei 20% der unteren Entflammbarkeitsgrenze |
 
-(1) Die Prüfverfahren sind die in ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. November 2012, genannten Verfahren.
+(1) Die Prüfverfahren sind die in ÖNORM EN 589 „Kraftstoffe für Kraftfahrzeuge – Flüssiggas – Anforderungen und Prüfverfahren“ vom 1. April 2019, genannten Verfahren.

@@ -54,7 +54,7 @@ Typ: Ottokraftstoff
 
 (2) Die in der Spezifikation angegebenen Werte sind „tatsächliche Werte“. Bei der Festlegung ihrer Grenzwerte wurden die Bestimmungen der ÖNORM EN ISO 4249 „Mineralölerzeugnisse – Bestimmung und Anwendung der Werte für die Präzision von Prüfverfahren“ vom 1. April 2007 angewendet, und bei der Festlegung eines Mindestwerts wurde eine Mindestdifferenz von 2 R über Null berücksichtigt (R= Reproduzierbarkeit). Die Ergebnisse der einzelnen Messungen werden auf Grundlage der in ÖNORM EN ISO 4259 vom 1. April 2007 beschriebenen Kriterien ausgewertet.
 
-(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 1. Jänner 2013, in Verkehr gebracht werden.
+(3) Unverbleites Normalbenzin darf mit einer Mindest-Motor-Oktanzahl (MOZ) und Mindest-Research-Oktanzahl (ROZ) nach ÖNORM EN 228 „Kraftstoffe für Kraftfahrzeuge – Unverbleite Ottokraftstoffe – Anforderungen und Prüfverfahren“, ausgegeben am 15. September 2020, in Verkehr gebracht werden.
 
 (4) Die Sommerperiode beginnt spätestens am 1. Mai und endet nicht vor dem 30. September.
 

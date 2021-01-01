@@ -12,7 +12,7 @@
 
 | Biomethanol (aus Biomasse hergestelltes Methanol zur Verwendung als Biokraftstoff) | 20 | 16 | 0,800 | kg/l |
 
-| Bio-MTBE (auf der Grundlage von Bioethanol hergestellter Methyl-Tertiär-Butylether) | 35 (davon 22% aus erneuerbaren Quellen) | 26 (davon 22% aus erneuerbaren Quellen) | 0,743 | kg/l |
+| Bio-MTBE (auf der Grundlage von Biomethanol hergestellter Methyl-Tertiär-Butylether) | 35 (davon 22% aus erneuerbaren Quellen) | 26 (davon 22% aus erneuerbaren Quellen) | 0,743 | kg/l |
 
 | Bio-DME (aus Biomasse hergestellter Dimethylether zur Verwendung als Biokraftstoff) | 28 | 19 | 0,679 | kg/l |
 
@@ -36,6 +36,6 @@
 
 | CNG(a) (Erdgas, Biomethan) | 49,2 | – | 0,728 | kg/m3 |
 
-| LNG (Erdgas; Biomethan) | 22 | – | 0,430 | kg/l |
+| LNG (Erdgas; Biomethan) | – | 22 | 0,430 | kg/l |
 
 (a) Einheit „kg/m3“: bei Normbedingungen p=1,013 bar; T= 273,15 K
