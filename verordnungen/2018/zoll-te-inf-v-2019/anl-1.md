@@ -14,17 +14,15 @@ Erforderliche Daten und deren Formate laut § 3 der Verordnung:
 
 - 2. Umsatzsteueridentifikationsnummer (UID) des Lieferers bei österreichischem Lieferer (ATU+8Ziffern)
 
-- 3. Name und Anschrift des drittländischen Abnehmers (PLZ, Ort, Land)
+- 3. Name und Land des drittländischen Abnehmers
 
-  - a. Ort (Freitextfeld)
+  - a. Name des drittländischen Abnehmers
 
-  - b. Postleitzahl (Alphanumerisch)
-
-  - c. Land (ISO-Alpha-2-Code)
+  - b. Land (ISO-Alpha-2-Code)
 
 - 4. Identitätsnachweis (Reisepassnummer oder Personalausweisnummer) (Freitextfeld)
 
-- 5. Rechnungsnummer (Freitextfeld)
+- 5. Fortlaufende Nummer mit einer oder mehreren Zahlenreihen, die zur Identifizierung der Rechnung einmalig vergeben wird (Freitextfeld)
 
 - 6. Rechnungsdatum (TT.MM.JJJJ)
 
@@ -42,9 +40,7 @@ Erforderliche Daten und deren Formate laut § 3 der Verordnung:
 
   - a. Der Austritt der Ware wird bestätigt (Checkbox)
 
-  - b. Austritt wird nicht bestätigt und der Abnehmer an den Zoll verwiesen
-
-(Checkbox mit Zusatz)
+  - b. Austritt wird nicht bestätigt und der Abnehmer an den Zoll verwiesen (Checkbox mit Zusatz)
 
 - 11. EU Wohnsitz (Checkbox)
 
