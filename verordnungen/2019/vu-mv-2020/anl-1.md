@@ -706,85 +706,89 @@
 
 ## Meldepositionen zu Vermögenswerten
 
-| N.04.01/N.04.02/N.04.03_C0040 | ID-Code und Art des ID-Codes des Vermögenswerts | - | - | - | - |
+| N.04.01/N.04.02_C0040 | ID-Code und Art des ID-Codes des Vermögenswerts | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C0060 | Portfolio | - | - | - | - |
+| N.04.01/N.04.02_C0060 | Portfolio | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C0070 | Fondsnummer | - | - | - | - |
+| N.04.01/N.04.02_C0070 | Fondsnummer | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C0090 | Vermögenswerte in fonds- und indexgebundenen Verträgen | - | - | - | - |
+| N.04.01/N.04.02_C0090 | Vermögenswerte in fonds- und indexgebundenen Verträgen | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C0100 | Als Sicherheit gestellte Vermögenswerte | - | - | - | - |
+| N.04.01/N.04.02_C0100 | Als Sicherheit gestellte Vermögenswerte | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C0110 | Verwahrungsland | - | - | - | - |
+| N.04.01/N.04.02_C0110 | Verwahrungsland | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C0120 | Verwahrer | - | - | - | - |
+| N.04.01/N.04.02_C0120 | Verwahrer | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1000 | Vermögensart | - | - | - | - |
+| N.04.01/N.04.02_C1000 | Vermögensart | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1010 | Bilanzabteilung | - | - | - | - |
+| N.04.01/N.04.02_C1010 | Bilanzabteilung | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1020 | Deckungsstock | - | - | - | - |
+| N.04.01/N.04.02_C1020 | Deckungsstock | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1030 | Bilanzposition gemäß § 144 VAG 2016 | - | - | - | - |
+| N.04.01/N.04.02_C1030 | Bilanzposition gemäß § 144 VAG 2016 | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1040 | Bewertung gemäß § 149 Abs. 2 zweiter Satz VAG 2016 | - | - | - | - |
+| N.04.01/N.04.02_C1040 | Bewertung gemäß § 149 Abs. 2 zweiter Satz VAG 2016 | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1050 | Bewertung gemäß § 149 Abs. 3 VAG 2016 | - | - | - | - |
+| N.04.01/N.04.02_C1050 | Bewertung gemäß § 149 Abs. 3 VAG 2016 | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1060 | Laufende Erträge | - | - | - | - |
+| N.04.01/N.04.02_C1060 | Laufende Erträge | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1070 | Gewinne aus dem Abgang von Kapitalanlagen | - | - | - | - |
+| N.04.01/N.04.02_C1070 | Gewinne aus dem Abgang von Kapitalanlagen | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1080 | Verluste aus dem Abgang von Kapitalanlagen | - | - | - | - |
+| N.04.01/N.04.02_C1080 | Verluste aus dem Abgang von Kapitalanlagen | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1090 | Zugänge | - | - | - | - |
+| N.04.01/N.04.02_C1090 | Zugänge | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1100 | Abgänge | - | - | - | - |
+| N.04.01/N.04.02_C1100 | Abgänge | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1110 | Zuschreibungen | - | - | - | - |
+| N.04.01/N.04.02_C1110 | Zuschreibungen | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1120 | Abschreibungen (planmäßig) | - | - | - | - |
+| N.04.01/N.04.02_C1120 | Abschreibungen (planmäßig) | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1130 | Abschreibungen (außerplanmäßig) | - | - | - | - |
+| N.04.01/N.04.02_C1130 | Abschreibungen (außerplanmäßig) | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1140 | Bilanzwert | - | - | - | - |
+| N.04.01/N.04.02_C1140 | Bilanzwert | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1150 | Zeitwert | - | - | - | - |
+| N.04.01/N.04.02_C1150 | Zeitwert | - | - | - | - |
 
-| N.04.01/N.04.02/N.04.03_C1160 | Deckungsstockwert der prämienbegünstigten Zukunftsvorsorge (PZV) | - | - | - | - |
+| N.04.01/N.04.02_C1160 | Deckungsstockwert der prämienbegünstigten Zukunftsvorsorge (PZV) | - | - | - | - |
+
+| N.04.01_C1170 | Gegenstand von Wertpapierleihgeschäften | - | - | - | - |
+
+| N.04.01_C1180 | Bilanzwert des verliehenen Anteils | - | - | - | - |
 
 | N.04.01/N.04.02_C0080 | Matching-Portfolio-Nummer | - | - | - | - |
 
 | N.04.01/N.04.02_C0150 | Bewertungsmethode | - | - | - | - |
 
-| N.04.02/N.04.03_C0190 | Bezeichnung der Position | - | - | - | - |
+| N.04.02_C0190 | Bezeichnung der Position | - | - | - | - |
 
-| N.04.02/N.04.03_C0200 | Name des Emittenten | - | - | - | - |
+| N.04.02_C0200 | Name des Emittenten | - | - | - | - |
 
-| N.04.02/N.04.03_C0210 | Emittentencode und Art des Emittentencodes | - | - | - | - |
+| N.04.02_C0210 | Emittentencode und Art des Emittentencodes | - | - | - | - |
 
-| N.04.02/N.04.03_C0230 | Wirtschaftszweig des Emittenten | - | - | - | - |
+| N.04.02_C0230 | Wirtschaftszweig des Emittenten | - | - | - | - |
 
-| N.04.02/N.04.03_C0240 | Emittentengruppe | - | - | - | - |
+| N.04.02_C0240 | Emittentengruppe | - | - | - | - |
 
-| N.04.02/N.04.03_C0250 | Code der Emittentengruppe und Art des Codes der Emittentengruppe | - | - | - | - |
+| N.04.02_C0250 | Code der Emittentengruppe und Art des Codes der Emittentengruppe | - | - | - | - |
 
-| N.04.02/N.04.03_C0270 | Land des Emittenten | - | - | - | - |
+| N.04.02_C0270 | Land des Emittenten | - | - | - | - |
 
-| N.04.02/N.04.03_C0280 | Währung | - | - | - | - |
+| N.04.02_C0280 | Währung | - | - | - | - |
 
-| N.04.02/N.04.03_C0290 | CIC | - | - | - | - |
+| N.04.02_C0290 | CIC | - | - | - | - |
 
-| N.04.02/N.04.03_C0300 | Infrastrukturinvestition | - | - | - | - |
+| N.04.02_C0300 | Infrastrukturinvestition | - | - | - | - |
 
-| N.04.02/N.04.03_C0310 | Anteile an verbundenen Unternehmen, einschließlich Beteiligungen | - | - | - | - |
+| N.04.02_C0310 | Anteile an verbundenen Unternehmen, einschließlich Beteiligungen | - | - | - | - |
 
-| N.04.02/N.04.03_C0320 | Externes Rating | - | - | - | - |
+| N.04.02_C0320 | Externes Rating | - | - | - | - |
 
-| N.04.02/N.04.03_C0330 | Benannte ECAI | - | - | - | - |
+| N.04.02_C0330 | Benannte ECAI | - | - | - | - |
 
-| N.04.02/N.04.03_C0340 | Bonitätsstufe | - | - | - | - |
+| N.04.02_C0340 | Bonitätsstufe | - | - | - | - |
 
 | N.04.02_C0350 | Internes Rating | - | - | - | - |
 
@@ -974,11 +978,11 @@
 
 | N.03.01_R0160_C0010 | Schadenrückstellung für Versicherungsfälle aus Vorjahren, davon Spätschadenrückstellung – Gesamtrechnung | Meldezweig | Geschäftsart | Geschäftstätigkeit | - |
 
-| N.03.01_R0170_C0010 | Zahlungen für Versicherungsfälle – Gesamtrechnung | Meldezweig | Geschäftsart | Geschäftstätigkeit | - |
+| N.03.01_R0170_C0010 | Schadenzahlungen – Gesamtrechnung | Meldezweig | Geschäftsart | Geschäftstätigkeit | - |
 
-| N.03.01_R0180_C0010 | Zahlungen für Versicherungsfälle aus dem Rechnungsjahr – Gesamtrechnung | Meldezweig | Geschäftsart | Geschäftstätigkeit | - |
+| N.03.01_R0180_C0010 | Schadenzahlungen aus dem Rechnungsjahr – Gesamtrechnung | Meldezweig | Geschäftsart | Geschäftstätigkeit | - |
 
-| N.03.01_R0190_C0010 | Zahlungen für Versicherungsfälle aus Vorjahren – Gesamtrechnung | Meldezweig | Geschäftsart | Geschäftstätigkeit | - |
+| N.03.01_R0190_C0010 | Schadenzahlungen aus Vorjahren – Gesamtrechnung | Meldezweig | Geschäftsart | Geschäftstätigkeit | - |
 
 | N.03.01_R0210_C0010 | Bestandsprämie des Neugeschäfts | Meldezweig | - | - | - |
 
@@ -986,8 +990,28 @@
 
 | N.03.01_R0320_C0010 | Deckungserfordernis, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
 
-| N.03.01_R0330_C0010 | Vermögenswerte, die dem Deckungsstock gewidmet sind | Deckungsstock | - | - | - |
+| N.03.01_R0330_C0010 | Zur Bedeckung gehaltene Vermögenswerte | Deckungsstock | - | - | - |
 
-| N.03.01_R0340_C0010 | Vermögenswerte, die dem Deckungsstock gewidmet sind, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
+| N.03.01_R0340_C0010 | Zur Bedeckung gehaltene Vermögenswerte, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
+
+| N.03.01_R0350_C0010 | Nicht zur Bedeckung gehaltene Vermögenswerte | Deckungsstock | - | - | - |
+
+| N.03.01_R0351_C0010 | Nicht zur Bedeckung gehaltene Vermögenswerte, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
+
+| N.03.01_R0360_C0010 | Anteilige Zinsen | Deckungsstock | - | - | - |
+
+| N.03.01_R0361_C0010 | Anteilige Zinsen, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
+
+| N.03.01_R0370_C0010 | Schulden und andere Passivposten, dingliche Rechte sowie Verbindlichkeiten gemäß § 199 UGB | Deckungsstock | - | - | - |
+
+| N.03.01_R0371_C0010 | Schulden und andere Passivposten, dingliche Rechte sowie Verbindlichkeiten gemäß § 199 UGB, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
+
+| N.03.01_R0380_C0010 | Deckungsstockwerte | Deckungsstock | - | - | - |
+
+| N.03.01_R0381_C0010 | Deckungsstockwerte, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
+
+| N.03.01_R0382_C0010 | Deckungsstockwerte, davon Derivate | Deckungsstock | - | - | - |
+
+| N.03.01_R0383_C0010 | Deckungsstockwerte, davon Derivate, davon prämienbegünstigte Zukunftsvorsorge | Deckungsstock | - | - | - |
 
 | N.03.01_R0410_C0010 | Nicht vorgenommene Abschreibungen bei Inanspruchnahme des Wahlrechts gem. § 149 Abs. 2 zweiter Satz VAG 2016 | Bilanzabteilung | - | - | - |
