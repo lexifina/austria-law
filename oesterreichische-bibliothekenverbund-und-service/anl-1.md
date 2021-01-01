@@ -10,118 +10,96 @@ Für alle österreichischen wissenschaftlichen Bibliotheken.
 
 Für folgende Institutionen:
 
-- – Österreichische Nationalbibliothek
+- – Österreichische Nationalbibliothek,
 
-- – Universitätsbibliothek Wien
+- – Universität Wien,
 
-- – Universitätsbibliothek Graz
+- – Universität Graz,
 
-- – Universitätsbibliothek Innsbruck
+- – Universität Innsbruck,
 
-- – Universitätsbibliothek Salzburg
+- – Universität Salzburg,
 
-- – Universitätsbibliothek der Technischen Universität Wien
+- – Technische Universität Wien,
 
-- – Universitätsbibliothek der Technischen Universität Graz
+- – Technische Universität Graz,
 
-- – Universitätsbibliothek der Montanuniversität Leoben
+- – Montanuniversität Leoben,
 
-- – Universitätsbibliothek der Universität für Bodenkultur Wien
+- – Universität für Bodenkultur Wien,
 
-- – Universitätsbibliothek der Veterinärmedizinischen Universität Wien
+- – Veterinärmedizinische Universität Wien,
 
-- – Universitätsbibliothek der Wirtschaftsuniversität Wien
+- – Wirtschaftsuniversität Wien,
 
-- – Universitätsbibliothek Linz
+- – Medizinische Universität Wien,
 
-- – Universitätsbibliothek Klagenfurt
+- – Medizinische Universität Graz,
 
-- – Österreichische Zentralbibliothek für Physik
+- – Medizinische Universität Innsbruck,
 
-- – Österreichische Zentralbibliothek für Medizin
+- – Universität Linz,
 
-- – Universitätsbibliothek der Akademie der bildenden Künste Wien
+- – Universität Klagenfurt,
 
-- – Universitätsbibliothek der Universität für angewandte Kunst Wien
+- – Akademie der bildenden Künste Wien,
 
-- – Universitätsbibliothek der Universität für Musik und darstellende Kunst Wien
+- – Universität für angewandte Kunst Wien,
 
-- – Universitätsbibliothek der Universität für Musik und darstellende Kunst Graz
+- – Universität für Musik und darstellende Kunst Wien,
 
-- – Universitätsbibliothek der Universität Mozarteum Salzburg
+- – Universität für Musik und darstellende Kunst Graz,
 
-- – Universitätsbibliothek der Universität für künstlerische und industrielle Gestaltung Linz
+- – Universität Mozarteum Salzburg,
 
-- – Amtsbibliothek des Bundesministeriums für Bildung, Wissenschaft und Kultur
+- – Universität für künstlerische und industrielle Gestaltung Linz,
 
-- – Dokumentation „EUDISED-Bildungsforschung in Österreich“
+- – Österreichische Akademie der Wissenschaften,
 
-- – Studienbibliothek der Pädagogischen Akademie des Bundes in Kärnten
+- – Bundesinstitut für Erwachsenenbildung – St. Wolfgang,
 
-- – Bundesstaatliche Pädagogische Bibliothek beim Landesschulrat für Niederösterreich
+- – Bildungsdirektion für Niederösterreich,
 
-- – Studienbibliothek der Pädagogischen Akademie des Bundes in Oberösterreich
+- – Bildungsdirektion für Kärnten,
 
-- – Studienbibliothek der Pädagogischen Akademie des Bundes in Salzburg
+- – Pädagogische Hochschule Niederösterreich,
 
-- – Studienbibliothek der Pädagogischen Akademie des Bundes in der Steiermark
+- – Pädagogische Hochschule Kärnten,
 
-- – Studienbibliothek der Pädagogischen Akademie des Bundes in Tirol
+- – Pädagogische Hochschule Oberösterreich,
 
-- – Studienbibliothek der Pädagogischen Akademie des Bundes in Vorarlberg
+- – Pädagogische Hochschule Salzburg,
 
-- – Studienbibliothek der Pädagogischen Akademie des Bundes in Wien
+- – Pädagogische Hochschule Steiermark,
 
-- – Studienbibliothek der Berufspädagogischen Akademie des Bundes in Wien
+- – Pädagogische Hochschule Tirol,
 
-- – Fachbibliothek für Erwachsenenbildung (FEB)
+- – Pädagogische Hochschule Vorarlberg,
 
-- – Dokumentationssystem Erwachsenenbildung
+- – Pädagogische Hochschule Wien.
 
-- – Dokumentation Fachinformationssystem-Bildung
-
-- – Bibliothek des Bundesinstitutes für Erwachsenenbildung St. Wolfgang
-
-- – Amtsbibliothek des Landesschulrates für Kärnten
-
-- – Österreichisches Archäologisches Institut
-
-- – Österreichische Akademie der Wissenschaften
-
-### Betrieb lokaler Bibliothekssysteme gemäß § 3 Abs. 2 lit. c:
+### Betrieb des Verbundes für Bildung und Kultur (VBK) gemäß § 3 Abs. 3:
 
 Für folgende Institutionen:
 
-- – Bibliothekenverbund für Bildung und Kultur mit den Teilnehmern:
+- – Bundesinstitut für Erwachsenenbildung – St. Wolfgang,
 
-  - 1. Amtsbibliothek des Bundesministeriums für Bildung, Wissenschaft und Kultur
+- – Bildungsdirektion für Niederösterreich,
 
-  - 2. Dokumentation „EUDISED-Bildungsforschung in Österreich“
+- – Bildungsdirektion für Kärnten,
 
-  - 3. Studienbibliothek der Pädagogischen Akademie des Bundes in Kärnten
+- – Pädagogische Hochschule Niederösterreich,
 
-  - 4. Bundesstaatliche Pädagogische Bibliothek beim Landesschulrat für Niederösterreich
+- – Pädagogische Hochschule Kärnten,
 
-  - 5. Studienbibliothek der Pädagogischen Akademie des Bundes in Oberösterreich
+- – Pädagogische Hochschule Oberösterreich,
 
-  - 6. Studienbibliothek der Pädagogischen Akademie des Bundes in Salzburg
+- – Pädagogische Hochschule Salzburg,
 
-  - 7. Studienbibliothek der Pädagogischen Akademie des Bundes in der Steiermark
+- – Pädagogische Hochschule Steiermark,
 
-  - 8. Studienbibliothek der Pädagogischen Akademie des Bundes in Tirol
+- – Pädagogische Hochschule Tirol,
 
-  - 9. Studienbibliothek der Pädagogischen Akademie des Bundes in Vorarlberg
+- – Pädagogische Hochschule Vorarlberg,
 
-  - 10. Studienbibliothek der Pädagogischen Akademie des Bundes in Wien
-
-  - 11. Studienbibliothek der Berufspädagogischen Akademie des Bundes in Wien
-
-  - 12. Fachbibliothek für Erwachsenenbildung (FEB)
-
-  - 13. Dokumentationssystem Erwachsenenbildung
-
-  - 14. Dokumentation Fachinformationssystem-Bildung
-
-  - 15. Bibliothek des Bundesinstitutes für Erwachsenenbildung St. Wolfgang
-
-  - 16. Amtsbibliothek des Landesschulrates für Kärnten
+- – Pädagogische Hochschule Wien.
