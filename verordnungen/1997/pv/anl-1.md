@@ -68,9 +68,13 @@ Ethylloflazepate
 
 Etilamfetamin
 
+Etizolam
+
 Fencamfamin
 
 Fenproporex
+
+Flualprazolam
 
 Fludiazepam
 
@@ -128,7 +132,7 @@ Phentermin
 
 Pinazepam
 
-Pipradol
+Pipradrol
 
 Prazepam
 
