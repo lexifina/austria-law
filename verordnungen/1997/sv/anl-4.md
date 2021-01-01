@@ -4,6 +4,8 @@
 
 AB-CHMINACA
 
+AB-FUBINACA
+
 AB-PINACA
 
 ADB-FUBINACA
@@ -11,6 +13,8 @@ ADB-FUBINACA
 AM-2201
 
 Amphetamin
+
+4-CMC, 4-Chloromethcathinon, Clephedron
 
 Dexamphetamin
 
@@ -20,11 +24,17 @@ Ethylon
 
 Ethylphenidat
 
+5F-AMB-PINACA, 5F-AMB, 5F-MMB-PINACA
+
 5F-APINACA, 5F-AKB-48
 
 Fenetyllin
 
 4-Fluoroamphetamin, 4-FA
+
+4F-MDMB-BINACA
+
+5F-MDMB-PICA, 5F-MDMB-2201
 
 5F-MDMB-PINACA, 5F-ADB
 
@@ -62,6 +72,8 @@ Methylon, beta-keto-MDMA
 
 Methylphenidat
 
+N-Ethylhexedron
+
 N-Ethylnorpentylon, Ephylon
 
 Paramethyl-4-methylaminorex, 4,4‘-DMAR
@@ -71,6 +83,8 @@ Pentedron
 Phencyclidin
 
 Phenmetrazin
+
+α-PHP
 
 α-Pyrrolidinovalerophenon, α-PVP
 

@@ -100,6 +100,8 @@ Codein-N-oxid
 
 Codoxim
 
+Crotonylfentanyl
+
 Desomorphin
 
 Dextromoramid
@@ -281,6 +283,8 @@ Tilidin
 Trimeperidin
 
 U-47700
+
+Valerylfentanyl
 
 ### I.1.c. Weiters:
 
