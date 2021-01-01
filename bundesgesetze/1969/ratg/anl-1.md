@@ -118,10 +118,6 @@ um 2,70 Euro (Anm. 1) mehr,
 
 jedoch nie mehr als 208,20 Euro. (Anm. 13)
 
-Anmerkung zu Tarifpost 1:
-
-In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
-
 (___________
 
 gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
@@ -152,6 +148,10 @@ Anm. 12: 29,20 Euro
 
 Anm. 13: 260,10 Euro)
 
+Anmerkung zu Tarifpost 1:
+
+In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
+
 ### Tarifpost 2
 
 I. Für folgende Schriftsätze:
@@ -160,9 +160,9 @@ I. Für folgende Schriftsätze:
 
 (Anm.: lit. a aufgehoben durch BGBl. Nr. 135/1983)
 
-  - b) Saldoklagen, Darlehensklagen, Klagen auf Zahlung des Kaufpreises beweglicher Sachen oder des Entgeltes für Arbeiten und Dienste, Klagen auf Zahlung von Versicherungsprämien oder Beiträge zu Körperschaften, Klagen auf Bezahlung des Bestandzinses, Mandatsklagen, Wechselmandatsklagen und scheckrechtliche Rückgriffsklagen, sofern eine kurze Darstellung des Sachverhaltes möglich ist;
+  - b) Saldoklagen, Darlehensklagen, Klagen auf Zahlung des Kaufpreises beweglicher Sachen oder des Entgeltes für Arbeiten und Dienste, Klagen auf Zahlung von Versicherungsprämien oder Beiträge zu Körperschaften, Klagen auf Bezahlung des Bestandzinses, Klagen und Anträge nach § 549 ZPO, Wechselmandatsklagen und scheckrechtliche Rückgriffsklagen, sofern eine kurze Darstellung des Sachverhaltes möglich ist;
 
-  - c) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze nicht unter Tarifpost 1 fallen und sich auf die bloße Bestreitung der Angaben in der Klage und auf den Antrag auf Abweisung der Klage oder auf Aufhebung des Zahlungsauftrages beschränken; ferner Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, sofern sie sich auf Klagen nach lit. b beziehen, nicht unter Tarifpost 1 fallen und eine kurze Darstellung der Tatsachen und Umstände, auf welche sich die Einwendungen, Anträge und Einreden der beklagten Partei gründen, möglich ist.
+  - c) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, soweit diese Schriftsätze nicht unter Tarifpost 1 fallen und sich auf die bloße Bestreitung der Angaben in der Klage und auf den Antrag auf Abweisung der Klage oder auf Aufhebung des Zahlungs- oder Unterlassungsauftrages beschränken; ferner Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, sofern sie sich auf Klagen nach lit. b beziehen, nicht unter Tarifpost 1 fallen und eine kurze Darstellung der Tatsachen und Umstände, auf welche sich die Einwendungen, Anträge und Einreden der beklagten Partei gründen, möglich ist.
 
   - d) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, wenn sich diese Schriftsätze auf die Anführung oder Bestreitung der Kündigungsgründe beschränken und keine Sachverhaltsdarstellung enthalten;
 
@@ -188,7 +188,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
 - 4. im Insolvenzverfahren:
 
-für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 
 bei einer Bemessungsgrundlage
 
@@ -324,7 +324,7 @@ I. Für folgende Schriftsätze:
 
   - a) Klagen, soweit sie nicht unter Tarifpost 2 fallen;
 
-  - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
+  - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge sowie gegen Unterlassungsaufträge nach § 549 ZPO, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
 
   - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
 
@@ -508,7 +508,7 @@ Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in Abschnitt I festgeset
 
 II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 
-für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
+für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
 
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
 
@@ -584,7 +584,7 @@ um 34,90 Euro (Anm. 1) mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
-über dies vom Mehrbetrag
+überdies vom Mehrbetrag
 
 über 36 340 Euro 1,5 vT,
 
@@ -664,7 +664,7 @@ I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträg
 
   - b) wegen sonstiger Vergehen 205,20 Euro; (Anm. 2)
 
-- 2. für selbständige Anträge nach den §§ 8, 33 Abs. 2 und 34 Abs. 3 Mediengesetz, Anträge nach den §§ 14, 16 und 39 Mediengesetz sowie erste Anträge nach § 20 Mediengesetz 205,20 Euro; (Anm. 2)
+- 2. für selbständige Anträge nach den §§ 8, 33 Abs. 2, 33a und 34 Abs. 3 Mediengesetz, Anträge nach den §§ 14, 16 und 39 Mediengesetz sowie erste Anträge nach § 20 Mediengesetz 205,20 Euro; (Anm. 2)
 
 - 3. für Beweisanträge und für alle anderen Eingaben, soweit sie nicht unter Z 4 dieser Tarifpost oder unter Tarifpost 1 fallen:
 
@@ -824,7 +824,7 @@ für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
 
 über 20 670 Euro bis einschließlich 21 800 Euro
 
-um 7,30 Euro (Anm. 6 )mehr,
+um 7,30 Euro (Anm. 6) mehr,
 
 über 21 800 Euro
 
