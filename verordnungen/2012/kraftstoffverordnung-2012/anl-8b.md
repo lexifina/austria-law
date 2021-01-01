@@ -1,8 +1,8 @@
 ### Anhang VIIIb
 
-## Spezifikationen für B10 Dieselkraftstoff gemäß ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge ― B10 Dieselkraftstoff ― Anforderungen und Prüfverfahren“ vom 1. Jänner 2017
+## Spezifikationen für B10 Dieselkraftstoff gemäß ÖNORM EN 16734 „Kraftstoffe für Kraftfahrzeuge ― B 10 Dieselkraftstoff ― Anforderungen und Prüfverfahren“ vom 15. Mai 2019
 
-## Allgemein anwendbare Anforderungen für Dieselkraftstoff B10
+## Allgemein anwendbare Anforderungen für Dieselkraftstoff B 10
 
 | Eigenschaft6 | Einheit | Grenzwerte Minimum | Grenzwerte Maximum |
 
@@ -24,7 +24,7 @@
 
 | Aschegehalt | %(m/m) | – | 0,010 |
 
-| Wassergehalt | mg/kg | – | 200 |
+| Wassergehalt | % (m/m) | – | 0,020 |
 
 | Gesamtverschmutzung | mg/kg | – | 24 |
 
@@ -40,7 +40,7 @@
 
 | Destillation10 |
 
-| %(V/V)aufgefangen bei 250°C11 | %(V/V) | 65 |
+| %(V/V)aufgefangen bei 250°C11 | %(V/V) | ≤65 |
 
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 |
 
@@ -58,4 +58,4 @@ __________________________
 
 10 Für die Berechnung des Cetanindex werden außerdem die Gewinnungspunkte für 10% (V/V), 50% (V/V) und 90% (V/V) benötigt
 
-11 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
+11 Die Destillationsgrenzen bei 250°C und 350°C gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff

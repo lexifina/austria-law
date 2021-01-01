@@ -1,10 +1,12 @@
 ### Anhang VIIIa
 
-## Spezifikationen für Paraffinischen Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016;
+## Spezifikationen für Paraffinischen Dieselkraftstoff aus Synthese oder Hydrierungsverfahren gemäß ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 15. Oktober 2019
 
 ## Anforderungen für Paraffinische Dieselkraftstoffe
 
-| Eigenschaft1 | Einheit | Grenzwerte Klasse A Min | Grenzwerte Klasse A Max | Grenzwerte Klasse B Min | Grenzwerte Klasse B Max |
+| Eigenschaft1 | Einheit | Grenzwerte Klasse A | Grenzwerte Klasse A | Grenzwerte Klasse B | Grenzwerte Klasse B |
+
+| Min | Max | Min | Max |
 
 | Cetanzahl | 70,0 | – | 51,0 | – |
 
@@ -16,7 +18,7 @@
 
 | Destillation |
 
-| %(V/V)aufgefangen bei 250° C | %(V/V) | 65 | 65 |
+| %(V/V)aufgefangen bei 250° C | %(V/V) | ≤65 | ≤65 |
 
 | %(V/V)aufgefangen bei 350°C | %(V/V) | 85 | 85 |
 
@@ -36,19 +38,19 @@
 
 | Aschegehalt | %(m/m) | – | 0,010 | – | 0,010 |
 
-| Wassergehalt | mg/kg | – | 200 | – | 200 |
+| Wassergehalt | % (m/m) | – | 0,02 | – | 0,02 |
 
 | Gesamtverschmutzung | mg/kg | – | 24 | – | 24 |
 
 | Korrosionswirkung auf Kupfer (3h bei 50°C) | Korrosionsgrad | Klasse 1 | Klasse1 | Klasse 1 | Klasse 1 |
 
-| Oxidationsstabilität | g/m3 h | – 20,04 | 25 – | – 20,05 | 25 – |
+| Oxidationsstabilität | g/m3 h | – 20,04 | 25 – | – 20,04 | 25 – |
 
 ___________________________
 
-1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 1. Oktober 2016 genannten Verfahren
+1 Die Prüfverfahren sind die in ÖNORM EN 15940 „Kraftstoffe für Kraftfahrzeuge – Paraffinischer Dieselkraftstoff aus Synthese oder Hydrierungsverfahren – Anforderungen und Prüfverfahren“ vom 15. Oktober 2019 genannten Verfahren
 
-2 FAME muss die Anforderungen der EN 14214 erfüllen
+2 FAME muss die Anforderungen der ÖNORM EN 14214 „Flüssige Mineralölerzeugnisse – Fettsäure-Methylester (FAME) zur Verwendung in Dieselmotoren und als Heizöl – Anforderungen und Prüfverfahren“ ausgegeben am 15. Juli 2019, erfüllen“.
 
 3 Der Gesamtaromatengehalt beinhaltet polycyclische aromatische Kohlenwasserstoffe. Entspricht das Produkt dem in der Tabelle angegebenen Grenzwert, entspricht es auch dem derzeit gesetzlich festgelegten Grenzwert für den Gehalt an polycyclischen aromatischen Kohlenwasserstoffen
 

@@ -1,8 +1,8 @@
 ### Anhang VIIIc
 
-### Spezifikationen für Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) gemäß ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) ― Anforderungen und Prüfverfahren“ vom 1. März 2016
+### Spezifikationen für Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) gemäß ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) ― Anforderungen und Prüfverfahren“ vom 15. Mai 2019
 
-## Allgemein anwendbare Anforderungen für Kraftstoff mit hohemFAME-Gehalt (B20)
+## Allgemein anwendbare Anforderungen für Kraftstoff mit hohem FAME-Gehalt (B 20)
 
 | Eigenschaft12 | Einheit | Grenzwerte Minimum | Grenzwerte Maximum |
 
@@ -38,7 +38,7 @@
 
 | 95%(V/V)aufgefangen bei | °C | 360 |
 
-## Allgemein anwendbare Anforderungen für Kraftstoff mit hohemFAME-Gehalt (B30)
+## Allgemein anwendbare Anforderungen für Kraftstoff mit hohem FAME-Gehalt (B 30)
 
 | Eigenschaft17 | Einheit | Grenzwerte Minimum | Grenzwerte Maximum |
 
@@ -76,22 +76,22 @@
 
 _________________________
 
-12 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) – Anforderungen und Prüfverfahren vom 1. März 2016 genannten Verfahren
+12 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) – Anforderungen und Prüfverfahren“ vom 15. Mai 2019 genannten Verfahren
 
-13 FAME muss die Anforderungen der EN 14214 erfüllen
+13 FAME muss die Anforderungen der ÖNORM EN 14214 vom 15. Juli 2019 erfüllen
 
-14 Für die Anwendung dieser Europäischen Norm sind polycyclische aromatische Kohlenwasserstoffe definiert als der Gesamtgehalt an aromatischen Kohlenwasserstoffen abzüglich des Gehalts an mono-aromatischen Kohlenwasserstoffen
+(Anm.: Fußnote 14 aufgehoben durch BGBl. II Nr. 630/2020)
 
-15 Für Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
+15 Wenn die Probe nicht innerhalb von 30 min filtriert wird, muss das Ergebnis als Nichteinhaltung der Spezifikation angegeben werden
 
 16 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
 
-17 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B20 und B30) – Anforderungen und Prüfverfahren vom 1. März 2016 genannten Verfahren
+17 Die Prüfverfahren sind die in ÖNORM EN 16709 „Kraftstoffe für Kraftfahrzeuge – Dieselkraftstoffmischungen mit hohem FAME-Anteil (B 20 und B 30) – Anforderungen und Prüfverfahren“ vom 15. Mai 2019 genannten Verfahren
 
-18 FAME muss die Anforderungen der EN 14214 erfüllen
+18 FAME muss die Anforderungen der ÖNORM EN 14214 vom 15. Juli 2019 erfüllen
 
-19 Für die Anwendung dieser Europäischen Norm sind polycyclische aromatische Kohlenwasserstoffe definiert als der Gesamtgehalt an aromatischen Kohlenwasserstoffen abzüglich des Gehalts an mono-aromatischen Kohlenwasserstoffen
+(Anm.: Fußnote 19 aufgehoben durch BGBl. II Nr. 630/2020)
 
-20 Für Dieselkraftstoff mit mehr als 2% (V/V) FAME ist dies eine zusätzliche Anforderung
+20 Wenn die Probe nicht innerhalb von 30 min filtriert wird, muss das Ergebnis als Nichteinhaltung der Spezifikation angegeben werden
 
-21 Die Destillationsgrenzen bei 250° und 350° gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
+21 Die Destillationsgrenzen bei 250°C und 350°C gelten für einen Gemeinsamen Zolltarif der EU entsprechenden Dieselkraftstoff
