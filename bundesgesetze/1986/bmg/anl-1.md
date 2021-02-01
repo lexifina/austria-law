@@ -150,15 +150,49 @@ Dazu gehört insbesondere auch die Führung des Österreichischen Staatsarchivs.
 
 - 15. Angelegenheiten der kirchlichen Stiftungen und Fonds.
 
-- 16. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
+- 16. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
 
-- 17. Koordination in Angelegenheiten des Gender Mainstreaming.
+- 17. Angelegenheiten des Familienpolitischen Beirates.
 
-- 18. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+- 18. Angelegenheiten der Familienberatungsförderung.
 
-- 19. Angelegenheiten der Anwaltschaft für Gleichbehandlungsfragen.
+- 19. Angelegenheiten des Familienlastenausgleiches.
 
-- 20. Angelegenheiten der Integration.
+- 20. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
+
+  - a) Wohnungswesen;
+
+  - b) öffentliche Abgaben;
+
+  - c) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschussrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
+
+  - d) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
+
+  - e) Volksbildung.
+
+- 21. Angelegenheiten der Kinder- und Jugendhilfe, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
+
+- 22. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
+
+Dazu gehören insbesondere auch:
+
+Allgemeine Angelegenheiten und Koordination der Jugendpolitik.
+
+Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung.
+
+Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
+
+- 23. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz.
+
+- 24. Koordination in Angelegenheiten der Frauen- und Gleichstellungspolitik.
+
+- 25. Koordination in Angelegenheiten des Gender Mainstreaming.
+
+- 26. Angelegenheiten der Gleichstellung der Frauen auf dem Arbeitsmarkt; Angelegenheiten der Gleichbehandlungskommission, der Bundes-Gleichbehandlungskommission und der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen.
+
+- 27. Angelegenheiten der Anwaltschaft für Gleichbehandlungsfragen.
+
+- 28. Angelegenheiten der Integration.
 
 Dazu gehören insbesondere auch:
 
@@ -278,7 +312,7 @@ Angelegenheiten der Entwicklungszusammenarbeit sowie Koordination der internatio
 
 Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
 
-## D. Bundesministerium für Arbeit, Familie und Jugend
+## D. Bundesministerium für Arbeit
 
 - 1. Angelegenheiten des Arbeitsrechts, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Justiz fallen.
 
@@ -324,39 +358,7 @@ Recht der Gesamtarbeitsverträge und der Festsetzung von Lohntarifen.
 
 - 3. Angelegenheiten der Arbeitslosenversicherung.
 
-- 4. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung sowie Bevölkerungspolitik in Angelegenheiten der Familie und Jugend.
-
-- 5. Angelegenheiten des Familienpolitischen Beirates.
-
-- 6. Angelegenheiten der Familienberatungsförderung.
-
-- 7. Angelegenheiten des Familienlastenausgleiches.
-
-- 8. Familienpolitische Angelegenheiten auf folgenden Sachgebieten:
-
-  - a) Wohnungswesen;
-
-  - b) öffentliche Abgaben;
-
-  - c) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschussrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
-
-  - d) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
-
-  - e) Volksbildung.
-
-- 9. Angelegenheiten der Kinder- und Jugendhilfe, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
-
-- 10. Angelegenheiten der außerschulischen Jugenderziehung, soweit es sich nicht um außerschulische Berufsausbildung handelt.
-
-Dazu gehören insbesondere auch:
-
-Allgemeine Angelegenheiten und Koordination der Jugendpolitik.
-
-Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung.
-
-Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
-
-- 11. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz.
+(Anm.: Z 4 bis 11 entfallen gemäß BGBl. I Nr. 30/2021)
 
 ## E. Bundesministerium für Bildung, Wissenschaft und Forschung
 
@@ -934,6 +936,8 @@ Angelegenheiten des Umwelt- und Wasserwirtschaftsfonds.
 
 - 9. Angelegenheiten der Schulerhaltung der land- und forstwirtschaftlichen Bundesschulen sowie Dienstrechtsangelegenheiten der Lehrer an land- und forstwirtschaftlichen Schulen, soweit diese nicht dem Bundeskanzleramt obliegen.
 
+- 9a. Angelegenheiten der Berufsausbildung der Arbeiterinnen und Arbeiter in der Land- und Forstwirtschaft.
+
 - 10. Land- und forstwirtschaftliches Börsewesen.
 
 - 11. Angelegenheiten der beruflichen Vertretung der auf dem Gebiet der Land- und Forstwirtschaft selbständig Erwerbstätigen.
@@ -978,7 +982,7 @@ Dazu gehören insbesondere auch Angelegenheiten der Mutterschafts- und der Säug
 
 - 7. Angelegenheiten der Seniorenpolitik.
 
-- 8. Freiwilligenpolitik im Einvernehmen mit dem Bundesministerium für Arbeit, Familie und Jugend.
+- 8. Freiwilligenpolitik im Einvernehmen mit dem Bundeskanzleramt.
 
 - 9. Angelegenheiten des Gesundheitswesens.
 
