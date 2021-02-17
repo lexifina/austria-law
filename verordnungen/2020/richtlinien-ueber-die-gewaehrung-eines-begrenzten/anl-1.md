@@ -28,9 +28,11 @@
 
 - 1.1 Innerstaatliche Rechtsgrundlage dieser Richtlinien ist § 3b Abs. 3 ABBAG-Gesetz, BGBl. I Nr. 51/2014, zuletzt geändert durch das 18. COVID-19 Gesetz, BGBl. I Nr. 44/2020. Demnach hat der Bundesminister für Finanzen im Einvernehmen mit dem Vizekanzler per Verordnung Richtlinien zur Gewährung von finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 ABBAG-Gesetz, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind, zu erlassen.
 
-- 1.2 Bei den in diesen Richtlinien vorgesehenen finanziellen Maßnahmen handelt es sich (mit Ausnahme der in Punkt 3.1.9 geregelten De-minimis-Beihilfen) um Beihilfen im Sinne von Art. 107 Abs. 3 lit. b des Vertrages über die Arbeitsweise der Europäischen Union (AEUV). Diese Beihilfen werden den begünstigten Unternehmen als Beitrag zur Deckung der Fixkosten gewährt, die aufgrund von Umsatzausfällen infolge des COVID-19-Ausbruchs nicht aus den laufenden Einnahmen gedeckt werden können. Die gegenständlichen Richtlinien stützen sich auf die Entscheidung der Europäischen Kommission SA.56840 (2020/N) vom 8. April 2020, ergänzt durch die Entscheidung SA.58640 (2020/N) vom 18. September 2020 und SA.59320 (2020/N) vom 9. November 2020, mit der die Europäische Kommission Direktzuschüsse, Garantien und andere finanzielle Hilfsmaßnahmen bis zu einem bestimmten Höchstbetrag gemäß der Mitteilung der Europäischen Kommission „Befristeter Rahmen für staatliche Beihilfen zur Stützung der Wirtschaft angesichts des derzeitigen Ausbruchs von COVID-19“, ABl. C 911 vom 20. März 2020, S 1, (Befristeter Beihilferahmen) genehmigt hat.
+- 1.2 Bei den in diesen Richtlinien vorgesehenen finanziellen Maßnahmen handelt es sich (mit Ausnahme der in Punkt 3.1.9 geregelten De-minimis-Beihilfen) um Beihilfen im Sinne von Art. 107 Abs. 3 lit. b des Vertrages über die Arbeitsweise der Europäischen Union (AEUV). Diese Beihilfen werden den begünstigten Unternehmen als Beitrag zur Deckung der Fixkosten gewährt, die aufgrund von Umsatzausfällen infolge des COVID-19-Ausbruchs nicht aus den laufenden Einnahmen gedeckt werden können. Die gegenständlichen Richtlinien stützen sich auf die Entscheidung der Europäischen Kommission SA.56840 (2020/N) vom 8. April 2020, ergänzt durch die Entscheidungen SA.58640 (2020/N) vom 18. September 2020, SA.59320 (2020/N) vom 9. November 2020 und SA.61614 (2020/N) vom 9. Februar 2021, mit der die Europäische Kommission Direktzuschüsse, Garantien und andere finanzielle Hilfsmaßnahmen bis zu einem bestimmten Höchstbetrag gemäß der Mitteilung der Europäischen Kommission „Befristeter Rahmen für staatliche Beihilfen zur Stützung der Wirtschaft angesichts des derzeitigen Ausbruchs von COVID-19“, ABl. C 911 vom 20. März 2020, S 1, (Befristeter Beihilferahmen) in der jeweils geltenden Fassung genehmigt hat.
 
-- 1.3 Der Fixkostenzuschuss bis EUR 800.000 (FKZ 800.000) hat der Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 zu dienen und darf nicht für die Zahlung von Boni an Vorstände oder Geschäftsführer verwendet werden. Leistungen nach diesen Richtlinien können mit De-minimis-Beihilfen1 und AGVO-, GVO Landwirtschaft- beziehungsweise GVO Fischerei und Aquakultur-Beihilfen2 kombiniert werden, sofern dabei die Kumulierungsregeln der entsprechenden Gruppenfreistellungs-Verordnungen beziehungsweise der jeweils anwendbaren De-minimis-Verordnungen eingehalten werden.
+- 1.3 Infolge der 5. Änderung des Befristeten Beihilferahmens vom 28. Jänner 2021 wird die maximale Höhe des Fixkostenzuschusses von EUR 800.000 auf EUR 1.800.000 angehoben Der Fixkostenzuschuss (FKZ 800.000) hat der Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 zu dienen und darf nicht für die Zahlung von Boni an Vorstände oder Geschäftsführer verwendet werden. Leistungen nach diesen Richtlinien können mit De-minimis-Beihilfen1 und AGVO-, GVO Landwirtschaft- beziehungsweise GVO Fischerei und Aquakultur-Beihilfen2 kombiniert werden, sofern dabei die Kumulierungsregeln der entsprechenden Gruppenfreistellungs-Verordnungen beziehungsweise der jeweils anwendbaren De-minimis-Verordnungen eingehalten werden.
+
+- 1.4 Für Anträge auf Gewährung des FKZ 800.000, die vor dem Tag des Inkrafttretens dieser Verordnung beantragt wurden und bei denen die Ermittlung der Höhe des FKZ 800.000 einen EUR 800.000 übersteigenden Betrag ergibt, wird der beilhilferechtliche Höchstbetrag (siehe Punkt 4.3.5) rückwirkend auf EUR 1.800.000 angehoben. Die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) wird ermächtigt, die rückwirkende Anpassung dieser Anträge durchzuführen (siehe Punkt 5.8).
 
 _________________________________
 
@@ -72,7 +74,7 @@ _________________________________
 
 - 3.2 Ausgenommen von der Gewährung eines FKZ 800.000 nach den gegenständlichen Richtlinien sind:
 
-- 3.2.1 beaufsichtigte Rechtsträger des Finanzsektors, die im Inland, einem Mitgliedstaat (§ 2 Z 5 Bankwesengesetz, BGBl. Nr. 532/1993 (BWG)) oder einem Drittland (§ 2 Z 8 BWG) registriert oder zugelassen sind und hinsichtlich ihrer Tätigkeit prudentiellen Aufsichtsbestimmungen unterliegen; das sind für Österreich insbesondere Kreditinstitute gemäß BWG, Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015, Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß Wertpapieraufsichtsgesetz 2018 (WAG 2018), BGBl. I Nr. 107/2017, Pensionskassen gemäß Pensionskassengesetz (PKG), BGBl. Nr. 281/1990, und Non-Profit-Organisationen, die die Voraussetzungen der §§ 34 bis 47 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, erfüllen, sowie deren nachgelagerte Unternehmen;
+- 3.2.1 beaufsichtigte Rechtsträger des Finanzsektors, die im Inland, einem Mitgliedstaat (§ 2 Z 5 Bankwesengesetz, BGBl. Nr. 532/1993 (BWG)) oder einem Drittland (§ 2 Z 8 BWG) registriert oder zugelassen sind und hinsichtlich ihrer Tätigkeit prudentiellen Aufsichtsbestimmungen unterliegen; das sind für Österreich insbesondere Kreditinstitute gemäß BWG, Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015, Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß Wertpapieraufsichtsgesetz 2018 (WAG 2018), BGBl. I Nr. 107/2017 sowie Pensionskassen gemäß Pensionskassengesetz (PKG), BGBl. Nr. 281/1990; (Anm. 1)
 
 - 3.2.2 im alleinigen Eigentum (mittelbar oder unmittelbar) von Gebietskörperschaften und sonstigen Einrichtungen öffentlichen Rechts stehende Einrichtungen;
 
@@ -80,9 +82,25 @@ _________________________________
 
 - 3.2.4 Unternehmen, die zum 31. Dezember 2019 mehr als 250 Mitarbeiter gemessen in Vollzeitäquivalenten beschäftigt haben und die im Betrachtungszeitraum mehr als 3% der Mitarbeiter gekündigt haben, statt Kurzarbeit in Anspruch zu nehmen. Eine Ausnahme von dieser allgemeinen Regelung kann nur auf Antrag gewährt werden. In dem Antrag muss das Unternehmen detailliert darlegen und begründen, warum durch die allgemeine Regelung der Fortbestand des Unternehmens beziehungsweise des Betriebsstandortes in hohem Maß gefährdet ist und es nachteilig für das Unternehmen wäre, die Kurzarbeit in Anspruch zu nehmen. Über diesen Antrag entscheiden jeweils ein Vertreter der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes im Konsens. Die Entscheidung ist der COFAG umgehend zu übermitteln;
 
-- 3.2.5 Unternehmen, die Zahlungen aus dem Non-Profit-Organisationen Unterstützungsfonds beziehen;
+- 3.2.5 und Non-Profit-Organisationen, die die Voraussetzungen der §§ 34 bis 47 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, erfüllen, sowie deren nachgelagerte Unternehmen und Unternehmen, die Zahlungen aus dem Non-Profit-Organisationen Unterstützungsfonds beziehen;
 
-- 3.2.6 neu gegründete Unternehmen, die vor dem 16. September 2020 noch keine Umsätze gemäß Punkt 4.2.1 (Waren- und/oder Leistungserlöse) erzielt haben.
+- 3.2.6 neu gegründete Unternehmen, die vor dem 1. November 2020 noch keine Umsätze gemäß Punkt 4.2.1 (Waren- und/oder Leistungserlöse) erzielt haben. Wird vom antragstellenden Unternehmen ein schon vor dem 1. November 2020 existierender operativ tätiger (Teil-)Betrieb oder Mitunternehmeranteil übernommen beziehungsweise fortgeführt, so kann nicht nur in Fällen der zivilrechtlichen Gesamtrechtsnachfolge ein FKZ 800.000 gewährt werden, sondern auch in Fällen der zivilrechtlichen Einzelrechtsnachfolge, wenn
+
+- (a) der (Teil-)Betrieb oder Mitunternehmeranteil bereits vor dem 16. Februar 2021 mit zivilrechtlicher Wirksamkeit übernommen beziehungsweise fortgeführt wurde oder
+
+- (b) der Erwerb des (Teil-)Betriebes oder Mitunternehmeranteiles oder die Umgründung aus einem der nachfolgenden Gründe stattfindet:
+
+    - i. der Übertragende ist verstorben und daher wird die Übertragung eines (Teil-)Betriebes oder Mitunternehmeranteiles veranlasst, oder
+
+    - ii. es erfolgt eine unentgeltliche Übertragung und/oder eine Übertragung zwischen Angehörigen im Sinne des § 25 BAO, weil der Übertragende wegen körperlicher oder geistiger Behinderung in einem Ausmaß erwerbsunfähig ist, sodass er nicht in der Lage ist, den (Teil-)Betrieb fortzuführen oder die mit seiner Stellung als Mitunternehmer verbundenen Aufgaben oder Verpflichtungen zu erfüllen, oder
+
+    - iii. es erfolgt eine unentgeltliche Übertragung und/oder eine Übertragung zwischen Angehörigen im Sinne des § 25 BAO, weil der Übertragende das 60. Lebensjahr vollendet hat und seine Erwerbstätigkeit einstellt.
+
+Ist der Erwerb eines (Teil-)Betriebes oder Mitunternehmeranteils oder eine Umgründung nicht wirtschaftlich begründet und dient überwiegend dazu, die Voraussetzungen für die Gewährung eines FKZ 800.000 zu schaffen, so ist weder in Fällen der zivilrechtlichen Gesamtrechtsnachfolge noch in Fällen der zivilrechtlichen Einzelrechtsnachfolge diesem Unternehmen ein FKZ 800.000 zu gewähren.
+
+(___________
+
+Anm. 1: Z 4 der Novelle BGBl. II Nr. 73/2021 lautet: „…und die nachfolgende Wortfolge „und Non Profit-Organisationen, die die Voraussetzungen der §§ 34 bis 47 BAO erfüllen, sowie deren nachgelagerte Unternehmen;“ gestrichen und in den Punkt 3.2.5 verschoben.“ Die Wortfolge lautet richtig: „und die nachfolgende Wortfolge „und Non-Profit-Organisationen, die die Voraussetzungen der §§ 34 bis 47 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, erfüllen, sowie deren nachgelagerte Unternehmen“ gestrichen und in den Punkt 3.2.5 verschoben.“.)
 
 - 4 Ermittlung und Höhe des FKZ 800.000
 
@@ -132,25 +150,27 @@ _________________________________
 
 - 4.2.2 Bei der Berechnung des Umsatzausfalls sind einer oder mehrere der folgenden Betrachtungszeiträume zu wählen, wobei sich der Umsatzausfall in diesem Fall aus dem Vergleich zu den jeweils entsprechenden Zeiträumen des Jahres 2019 ergibt:
 
-  - (a) Betrachtungszeitraum 1: 16. September 2020 bis 30. September 2020;
+- (a) Betrachtungszeitraum 1: 16. September 2020 bis 30. September 2020;
 
-  - (b) Betrachtungszeitraum 2: Oktober 2020;
+- (b) Betrachtungszeitraum 2: Oktober 2020;
 
-  - (c) Betrachtungszeitraum 3: November 2020;
+- (c) Betrachtungszeitraum 3: November 2020;
 
-  - (d) Betrachtungszeitraum 4: Dezember 2020;
+- (d) Betrachtungszeitraum 4: Dezember 2020;
 
-  - (e) Betrachtungszeitraum 5: Jänner 2021;
+- (e) Betrachtungszeitraum 5: Jänner 2021;
 
-  - (f) Betrachtungszeitraum 6: Februar 2021;
+- (f) Betrachtungszeitraum 6: Februar 2021;
 
-  - (g) Betrachtungszeitraum 7: März 2021;
+- (g) Betrachtungszeitraum 7: März 2021;
 
-  - (h) Betrachtungszeitraum 8: April 2021;
+- (h) Betrachtungszeitraum 8: April 2021;
 
-  - (i) Betrachtungszeitraum 9: Mai 2021;
+- (i) Betrachtungszeitraum 9: Mai 2021;
 
-  - (j) Betrachtungszeitraum 10: Juni 2021.“
+- (j) Betrachtungszeitraum 10: Juni 2021.
+
+Jene neu gegründeten Unternehmen, die erstmalig zwischen dem 16. September 2020 und dem 1. November 2020 Umsätze gemäß Punkt 4.2.1 (Waren- und/oder Leistungserlöse) erzielt haben, dürfen die Betrachtungszeiträume gemäß lit. a und lit. b nicht auswählen.
 
 Anträge können für bis zu maximal zehn Betrachtungszeiträume gestellt werden. Die Betrachtungszeiträume sind so zu wählen, dass entweder alle Betrachtungszeiträume zeitlich zusammenhängen oder es zwei Blöcke von jeweils zeitlich zusammenhängenden Betrachtungszeiträumen gibt. Zwischen zwei Blöcken von Betrachtungszeiträumen ist eine zeitliche Lücke zulässig.
 
@@ -158,11 +178,13 @@ Unzulässig sind Anträge für den Betrachtungszeitraum November 2020 oder Dezem
 
 Falls der Antragsteller nur für Teile eines ausgewählten Betrachtungszeitraumes (beispielsweise für Teile des Betrachtungszeitraumes November 2020 oder für Teile des Betrachtungszeitraumes Dezember 2020) einen auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährten Lockdown-Umsatzersatz in Anspruch nimmt, ist ein Antrag für diesen Betrachtungszeitraum zwar zulässig, aber der für den FKZ 800.000 berechnete Betrag ist folgendermaßen zu kürzen: In einem ersten Schritt ist der Betrag des FKZ 800.000 zu ermitteln, der anteilig auf den ausgewählten Betrachtungszeitraum entfällt. Ausgehend von diesem Betrag ist im nächsten Schritt zu berechnen, welcher Anteil des FKZ 800.000 durchschnittlich auf einen Tag des gewählten Betrachtungszeitraumes entfällt. Dieser Wert ist mit der Anzahl der Tage zu multiplizieren, für die im ausgewählten Betrachtungszeitraum auch ein Lockdown-Umsatzersatz in Anspruch genommen wurde. Der so berechnete Betrag vermindert dann den Gesamtbetrag des zu gewährenden FKZ 800.000. Diese Regelung gilt nicht, wenn ein auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährter Lockdown-Umsatzersatz, der sonst in die ausgewählten Betrachtungszeiträume fallen würde, vor Beantragung des FKZ 800.000 zurückbezahlt wird.
 
-Um eine geordnete Abwicklung dieser Regelungen sicherzustellen, muss ein auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährter Lockdown-Umsatzersatz zeitlich immer vor dem FKZ 800.000 beantragt werden. Falls der Antragsteller vor Kundmachung der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Lockdown-Umsatzersatzes für vom Lockdown direkt betroffene Unternehmen (3. VO Lockdown-Umsatzersatz) in der Fassung dieser Richtlinien, mit der ihm erstmals eine Antragsberechtigung erwächst, bereits einen FKZ 800.000 für den Betrachtungszeitraum Dezember beantragt hat, kann dennoch ein Lockdown-Umsatzersatz beantragt werden, sofern sich der Antragsteller verpflichtet, den FKZ 800.000 für den Betrachtungszeitraum Dezember anteilig an die COFAG zurückzuzahlen. Die Rückzahlung hat spätestens im Zuge der Auszahlung der zweiten Tranche des FKZ 800.000, vorrangig im Wege der Anrechnung, zu erfolgen.
+Um eine geordnete Abwicklung dieser Regelungen sicherzustellen, muss ein Lockdown-Umsatzersatz II zeitlich immer vor dem FKZ 800.000 beantragt werden. Falls der Antragsteller vor Kundmachung der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Lockdown-Umsatzersatzes II für vom Lockdown indirekt erheblich betroffene Unternehmen (VO Lockdown-Umsatzersatz II) bereits einen FKZ 800.000 für den Betrachtungszeitraum November und/oder Dezember 2020 beantragt hat, kann dennoch ein Lockdown-Umsatzersatz II beantragt werden, sofern sich der Antragsteller verpflichtet, den FKZ 800.000 für den Betrachtungszeitraum November und/oder Dezember 2020 an die COFAG zurückzuzahlen. Die Rückzahlung hat spätestens im Zuge der Auszahlung der zweiten Tranche des FKZ 800.000, vorrangig im Wege der Anrechnung, zu erfolgen.
 
 Notwendige Korrekturen zwecks Einhaltung der Regelungen in den vorherigen Absätzen, die nach der Auszahlung der ersten Tranche des FKZ 800.000 auf Basis der automationsunterstützen Risikoanalyse gemäß Punkt 5.7 gegebenenfalls noch vorzunehmen sind, haben im Zuge der Auszahlung der zweiten Tranche zu erfolgen. Der Antragsteller hat sich im Antrag daher auch zu verpflichten, allfällige Beträge aufgrund notwendiger Korrekturen an die COFAG zurückzuzahlen, wobei die Rückzahlung auch im Wege einer Verrechnung mit der zweiten Tranche möglich ist.
 
 Nimmt der Antragsteller den FKZ 800.000 in Anspruch, darf kein Verlustersatz gemäß der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Verlustersatzes durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) gewährt werden. Falls der Antragsteller bereits einen FKZ 800.000 beantragt hat, kann dennoch vor Antragstellung der zweiten Tranche ein Verlustersatz beantragt werden, nachdem die erste Tranche durch die COFAG ausgezahlt oder abgelehnt wurde und der Antragsteller bestätigt, dass der FKZ 800.000 nicht mehr beansprucht wird und bereits erhaltene Zahlungen zurückgezahlt oder auf einen etwaig zustehenden Verlustersatz anzurechnen sind. Notwendige Korrekturen zwecks Einhaltung dieser Regelung haben im Zuge der Auszahlung der ersten oder spätestens der zweiten Tranche des Verlustersatzes zu erfolgen.
+
+Nimmt der Antragsteller den FKZ 800.000 bereits in Anspruch, hat er den FKZ 800.000 beantragt oder wurde sein Antrag auf einen FKZ 800.000 abgelehnt, darf der Vorschuss FKZ 800.000 gemäß Punkt 5.3.2 nicht mehr in Anspruch genommen werden.
 
 - 4.2.3 Der Umsatzausfall wird berechnet, indem die Differenz zwischen der Summe der Umsätze in den antragsgegenständlichen Betrachtungszeiträumen und der Summe der Umsätze in den jeweiligen Vergleichszeiträumen des Jahres 2019 ermittelt wird.
 
@@ -180,13 +202,15 @@ Nimmt der Antragsteller den FKZ 800.000 in Anspruch, darf kein Verlustersatz gem
 
 - 4.3.4 Unternehmen, die im zum Zeitpunkt der Antragsstellung letztveranlagten Jahr weniger als EUR 120.000 an Umsatz erzielt haben und die die überwiegende Einnahmequelle des Unternehmers darstellen, können den FKZ 800.000 in pauschalierter Form ermitteln. Unternehmen stellen die überwiegende Einnahmequelle des Unternehmers dar, wenn es sich nicht um eine natürliche Person handelt, deren Einkünfte aus nichtselbständiger Arbeit gemäß § 25 EStG 1988 ihre Einkünfte gemäß §§ 21, 22 oder 23 EStG 1988 aus dem antragstellenden Unternehmen im zum Zeitpunkt der Antragstellung letztveranlagten Jahr übersteigen. Bei der pauschalierten Ermittlung sind als zu gewährender FKZ 800.000 30%der gemäß Punkt 4.2 ermittelten Umsatzausfälle anzusetzen; es kann bei der pauschalierten Ermittlung jedoch höchstens ein FKZ 800.000 in Höhe von EUR 36.000 gewährt werden.
 
-- 4.3.5 Die Höhe des FKZ 800.000 ist pro Unternehmen mit EUR 800.000 abzüglich an das Unternehmen bereits ausgezahlte oder verbindlich zugesagte Förderungen, die sonstige finanzielle Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmens darstellen, gedeckelt (beihilfen-rechtlicher Höchstbetrag). Davon abweichend beläuft sich bei Unternehmen der Primärproduktion landwirtschaftlicher Erzeugnisse der beihilfenrechtliche Höchstbetrag auf EUR 100.000 abzüglich bereits ausgezahlter oder verbindlich zugesagter finanzieller Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmen und bei Unternehmen des Fischerei- und Aquakultursektors auf EUR 120.000 abzüglich bereits ausgezahlter oder verbindlich zugesagter finanzieller Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmens. Sonstige finanzielle Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmens sind insbesondere
+- 4.3.5 Die Höhe des FKZ 800.000 ist pro Unternehmen mit EUR 1.800.000 abzüglich an das Unternehmen bereits ausgezahlte oder verbindlich zugesagte Förderungen, die sonstige finanzielle Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmens darstellen, gedeckelt (beihilferechtlicher Höchstbetrag). Davon abweichend beläuft sich bei Unternehmen der Primär-produktion landwirtschaftlicher Erzeugnisse der beihilferechtliche Höchstbetrag auf EUR 225.000 abzüglich bereits ausgezahlter oder verbindlich zugesagter finanzieller Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmen und bei Unternehmen des Fischerei- und Aquakultursektors auf EUR 270.000 abzüglich bereits ausgezahlter oder verbindlich zugesagter finanzieller Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmens. Sonstige finanzielle Maßnahmen nach Abschnitt 3.1 des Befristeten Beihilferahmens sind insbesondere
 
-  - (a) ein auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährter Lockdown-Umsatzersatz;
+- (a) ein auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährter Lockdown-Umsatzersatz;
 
-  - (b) zum Zeitpunkt der Antragstellung aufrechte Haftungen im Ausmaß von 100% für Kredite zur Bewältigung der COVID-19 Krise, die von der Austria Wirtschaftsservice GmbH (aws) oder der Österreichischen Hotel- und Tourismusbank GmbH (ÖHT) übernommen wurden sowie
+- (b) jener Teil des auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährten Ausfallsbonus, der nicht auf den Vorschuss FKZ 800.000 gemäß Punkt 5.3.2 entfällt;
 
-  - (c) Zuwendungen von Bundesländern3, Gemeinden oder regionalen Wirtschafts- und Tourismusfonds, die in Zusammenhang mit dem wirtschaftlichen Schaden aufgrund der COVID-19 Krise geleistet wurden.
+- (c) zum Zeitpunkt der Antragstellung aufrechte Haftungen im Ausmaß von 100% für Kredite zur Bewältigung der COVID-19 Krise, die von der Austria Wirtschaftsservice GmbH (aws) oder der Österreichischen Hotel- und Tourismusbank GmbH (ÖHT) übernommen wurden;
+
+- (d) Zuwendungen von Bundesländern, Gemeinden oder regionalen Wirtschafts- und Tourismusfonds, die im Zusammenhang mit dem wirtschaftlichen Schaden aufgrund der COVID-19 Krise geleistet wurden.
 
 Haftungen der COFAG, der aws oder der ÖHT im Ausmaß von 90% oder 80% sowie Fixkostenzuschüsse der Phase I nach der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung von Zuschüssen zur Deckung von Fixkosten durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG), BGBl. II Nr. 225/2020, stellen keine finanziellen Maßnahmen nach Abschnitt 3.1 de Befristeten Beihilferahmens dar. Sie verringern daher den zulässigen Höchstbetrag gemäß diesem Punkt 4.3.5 nicht und sind nicht abzuziehen.
 
@@ -194,11 +218,17 @@ ________________________
 
 - 3 Zum Zeitpunkt der Veröffentlichung dieser Richtlinien liegen genehmigte Beihilfen auf Grundlage des Abschnitts 3.1 des Befristeten Beihilferahmens der Länder Kärnten, Oberösterreich, Steiermark, Tirol und Wien durch die Entscheidungen der Europäischen Kommission SA.57148 (2020/N) vom 19.5.2020 und SA.58360 (2020/N) vom 10.9.2020 vor. Zu Beihilfen aus dem Non-Profit-Organisationen Unterstützungsfonds vergleiche Punkt 3.2.5.
 
-- 4.4 Neugründungen und Umgründungen
+- 4.4 Neugründungen, Erwerbe von (Teil-)Betrieben oder Mitunternehmeranteilen und Umgründungen
 
-- 4.4.1 Unternehmen, für die keine vergleichbaren umsatz- oder ertragsteuerlichen Daten für das Jahr 2019 vorliegen, können die Umsatzausfälle anhand einer Planungsrechnung plausibilisieren und auf dieser Grundlage einen FKZ 800.000 beantragen.
+- 4.4.1 Unternehmen, die vor dem 1. November 2020 bereits Umsätze gemäß Punkt 4.2.1 (Waren- und/oder Leistungserlöse) erzielt haben, für die aber keine vergleichbaren umsatz- oder ertragsteuerlichen Daten für das Jahr 2019 vorliegen, können die Umsatzausfälle anhand einer Planungsrechnung plausibilisieren und auf dieser Grundlage einen FKZ 800.000 beantragen.
 
-- 4.4.2 Bei der Ermittlung des Umsatzausfalls ist im Fall von Umgründungen im Vergleichszeitraum auf die jeweilige vergleichbare wirtschaftliche Einheit abzustellen.
+- 4.4.2 Bei der Ermittlung des Umsatzausfalls und der Fixkosten ist im Fall des Erwerbs oder der Veräußerung von (Teil-)Betrieben oder Mitunternehmeranteilen oder im Falle von Umgründungen auf die jeweilige vergleichbare wirtschaftliche Einheit abzustellen. In diesen Fällen ist durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter zu bestätigen, dass
+
+- (a) die auf die jeweilige vergleichbare wirtschaftliche Einheit abstellenden Beträge korrekt sind,
+
+- (b) der Erwerb, die Veräußerung oder die Umgründung wirtschaftlich begründet ist und insbesondere nicht überwiegend dazu dient, die Anspruchsvoraussetzungen beziehungsweise Grundlagen für die Ermittlung des FKZ 800.000 zu beeinflussen, und
+
+- (c) der Rechtsvorgänger gegenüber dem Rechtsnachfolger unwiderruflich darauf verzichtet hat, einen Antrag auf Gewährung des FKZ 800.000 zu stellen beziehungsweise zugesichert hat, die auf den übertragenen (Teil-)Betrieb oder Mitunternehmeranteil entfallenden Teile des Umsatzausfalles und der Fixkosten im Rahmen eines von ihm gestellten Antrags auf Gewährung des FKZ 800.000 nicht zu berücksichtigen. Die Beibringung der Bestätigung kann entfallen, wenn der Rechtsvorgänger im Rahmen des Erwerbs- beziehungsweise Umgründungsvorganges untergegangen beziehungsweise verstorben ist.
 
 - 5 Antragstellung, Antragsprüfung und Auszahlung
 
@@ -206,23 +236,29 @@ ________________________
 
 Im Antrag hat der Antragsteller zuzustimmen, dass die Höhe des FKZ 800.000 nach diesen Richtlinien und aufgrund seiner Angaben im Antrag berechnet und ihm durch Überweisung auf das im Antrag angeführte Konto bekannt gegeben wird.
 
-- 5.2 Das Einbringen des Antrags auf Gewährung eines FKZ 800.000 hat außer in Fällen des Punkts 5.5 durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter zu erfolgen. Die Vertretung des Antragsteller bei der Antragstellung über FinanzOnline durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter erfordert, dass diesem eine ausreichende schriftliche Vollmacht vom antragstellenden Unternehmen vorliegt, um den Antrag auf Gewährung eines FKZ 800.000 nach diesen Richtlinien über FinanzOnline im Namen und auf Rechnung des Antragstellers stellen zu können.
+- 5.2 Das Einbringen des Antrags auf Gewährung eines FKZ 800.000 hat außer in Fällen des Punkts 5.5 und der Beantragung eines Vorschusses FKZ 800.000 gemäß Punkt 5.3.2 durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter zu erfolgen. Die Vertretung des Antragstellers bei der Antragstellung über FinanzOnline durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter erfordert, dass diesem eine ausreichende schriftliche Vollmacht vom antragstellenden Unternehmen vorliegt, um den Antrag auf Gewährung eines FKZ 800.000 nach diesen Richtlinien über FinanzOnline im Namen und auf Rechnung des Antragstellers stellen zu können.
 
 - 5.3 Auszahlung des FKZ 800.000
 
-- 5.3.1 Die Auszahlung des FKZ 800.000 erfolgt in zwei Tranchen und kann jeweils innerhalb folgender Zeiträume durch den Antragseinbringer unter Vorlage der gemäß diesen Richtlinien erforderlichen Informationen, Daten und Nachweisen beantragt werden:
+- 5.3.1 Die Auszahlung des FKZ 800.000 muss spätestens bis 31. Dezember 2021 beantragt werden. Diese kann in zwei Tranchen jeweils innerhalb folgender Zeiträume durch den Antragseinbringer unter Vorlage der gemäß diesen Richtlinien erforderlichen Informationen, Daten und Nachweisen beantragt werden:
 
-  - (a) Die erste Tranche umfasst 80%des voraussichtlichen FKZ 800.000. Sie kann frühestens ab 23. November 2020 und muss spätestens bis 30. Juni 2021 beantragt werden.
+- (a) Die erste Tranche umfasst 80% des voraussichtlichen FKZ 800.000. Sie kann frühestens ab 23. November 2020 und muss spätestens bis 30. Juni 2021 beantragt werden.
 
-  - (b) Die Auszahlung der zweiten Tranche kann frühestens ab 1. Juli 2021 und muss bis spätestens 31. Dezember 2021 beantragt werden. Mit ihr kommt der gesamte noch nicht ausbezahlte FKZ 800.000 zur Auszahlung. Zugleich sind gegebenenfalls notwendige Korrekturen zur ersten Tranche vorzunehmen (vergleiche Punkt 4.2.2 und 5.3.5).
+- (b) Die Auszahlung der zweiten Tranche kann frühestens ab 1. Juli 2021 und muss bis spätestens 31. Dezember 2021 beantragt werden. Mit ihr kommt der gesamte noch nicht ausbezahlte FKZ 800.000 zur Auszahlung. Zugleich sind gegebenenfalls notwendige Korrekturen zur ersten Tranche vorzunehmen (vergleiche Punkt 4.2.2 und 5.3.6).
 
-- 5.3.2 Für die Beantragung der ersten Tranche sind der Umsatzausfall gemäß Punkt 4.2 und die Fixkosten gemäß Punkt 4.1 bestmöglich zu schätzen.
+- 5.3.2 Bei Vorliegen der Voraussetzungen für die Gewährung eines FKZ 800.000 können bis zur erstmaligen Beantragung eines FKZ 800.000 Vorschüsse auf den FKZ 800.000 gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Ausfallsbonus an Unternehmen mit einem hohen Umsatzausfall (VO Ausfallsbonus) beantragt werden (Vorschuss FKZ 800.000).
 
-- 5.3.3 Für die Ermittlung des geschätzten Umsatzausfalls der ersten Tranche ist, abweichend von Punkt 4.2, auf die Umsätze gemäß Umsatzsteuergesetz 1994 (UStG 1994), BGBl. Nr. 663/1994, abzustellen. Die prognostizierten Umsätze der gemäß Punkt 4.2.2 gewählten Betrachtungszeiträume in den Jahren 2020 beziehungsweise 2021 sind den Umsätzen der entsprechenden Vergleichszeiträume 2019 gegenüberzustellen.
+Ein Vorschuss FKZ 800.000 kann für den Umsatzausfall im Zeitraum November 2020 bis Juni 2021 pro Kalendermonat in Höhe von jeweils 15% des gemäß Punkt 3.1.3 der VO Ausfallsbonus zu ermittelnden Umsatzausfalls beantragt werden. Die Antragstellung für einen Vorschuss FKZ 800.000 für November 2020 und Dezember 2020 hat im Zeitraum vom 16. Februar 2021 bis zum 15. April 2021 zu erfolgen. Die Antragstellung für einen Vorschuss FKZ 800.000 für einen anderen Kalendermonat hat jeweils vom 16. Tag des auf den Betrachtungszeitraum für den Vorschuss FKZ 800.000 folgenden Monats bis zum 15. Tag des auf den Betrachtungszeitraum für den Vorschuss FKZ 800.000 drittfolgenden Monats zu erfolgen.
 
-- 5.3.4 Bei der ersten Tranche sind der Wertverlust saisonaler Waren und die für das Einschreiten eines Steuerberaters, Wirtschaftsprüfers oder Bilanzbuchhalters bei der Beantragung des FKZ 800.000 anfallenden Aufwendungen gemäß Punkt 4.1.1 lit n noch nicht zu berücksichtigen, außer wenn der Wertverlust der saisonalen Waren bereits ermittelt werden kann.
+Wird ein Antrag auf Auszahlung eines FKZ 800.000 gemäß Punkt 5.3.1 gestellt, so sind gewährte Vorschüsse FKZ 800.000 mit dem Auszahlungsbetrag zu verrechnen. Erfolgt die Auszahlung des FKZ 800.000 in mehreren Tranchen, so werden bereits gewährte Vorschüsse FKZ 800.000, die nicht mit der ersten Tranche verrechnet wurden, mit dem Auszahlungsbetrag der zweiten Tranche verrechnet. Übersteigen die bereits gewährten Vorschüsse FKZ 800.000 den bei Beantragung für den gesamten FKZ 800.000 errechneten Auszahlungsbetrag, so sind die Vorschüsse FKZ 800.000 insoweit an die COFAG zurückzuzahlen, als sie den für den gesamten FKZ 800.000 errechneten Auszahlungsbetrag übersteigen. In diesem Fall hat ein Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter die den Vorschüssen FKZ 800.000 zugrundeliegende Berechnungsbasis zu bestätigen. Wird bis zum 31. Dezember 2021 kein Antrag auf Gewährung des FKZ 800.000 bei der COFAG eingebracht, so sind sämtliche erhaltene Vorschüsse FKZ 800.000 zur Gänze an die COFAG zurückzuzahlen.
 
-- 5.3.5 Inhaltliche Korrekturen (etwa im Hinblick auf die tatsächliche Höhe von Fixkosten und Umsatzausfällen in den gewählten Betrachtungszeiträumen, Einbeziehung des Wertverlusts saisonaler Waren, Anrechnung anderer Beihilfen etc.) haben spätestens im Zuge der Beantragung der zweiten Tranche zu erfolgen. Bei der Beantragung der zweiten Tranche können auch die gewählten Betrachtungszeiträume gemäß Punkt 4.2.2 noch durch den Antragsteller geändert werden.
+- 5.3.3 Für die Beantragung der ersten Tranche sind der Umsatzausfall gemäß Punkt 4.2 und die Fixkosten gemäß Punkt 4.1 bestmöglich zu schätzen.
+
+- 5.3.4 Für die Ermittlung des geschätzten Umsatzausfalls der ersten Tranche ist, abweichend von Punkt 4.2, auf die Umsätze gemäß Umsatzsteuergesetz 1994 (UStG 1994), BGBl. Nr. 663/1994, abzustellen. Die prognostizierten Umsätze der gemäß Punkt 4.2.2 gewählten Betrachtungszeiträume in den Jahren 2020 beziehungsweise 2021 sind den Umsätzen der entsprechenden Vergleichszeiträume 2019 gegenüberzustellen.
+
+- 5.3.5 Bei der ersten Tranche sind der Wertverlust saisonaler Waren und die für das Einschreiten eines Steuerberaters, Wirtschaftsprüfers oder Bilanzbuchhalters bei der Beantragung des FKZ 800.000 anfallenden Aufwendungen gemäß Punkt 4.1.1 lit. n noch nicht zu berücksichtigen, außer wenn der Wertverlust der saisonalen Waren bereits ermittelt werden kann.
+
+- 5.3.6 Inhaltliche Korrekturen (etwa im Hinblick auf die tatsächliche Höhe von Fixkosten und Umsatzausfällen in den gewählten Betrachtungszeiträumen, Einbeziehung des Wertverlusts saisonaler Waren, Anrechnung anderer Beihilfen) haben spätestens im Zuge der Beantragung der zweiten Tranche zu erfolgen. Bei der Beantragung der zweiten Tranche können auch die gewählten Betrachtungszeiträume gemäß Punkt 4.2.2 noch durch den Antragsteller geändert werden.
 
 - 5.4 Der Antrag auf Gewährung eines FKZ 800.000 hat eine Darstellung der geschätzten beziehungsweise tatsächlichen Umsatzausfälle und Fixkosten in den Betrachtungszeiträumen zu enthalten. Die Höhe der Umsatzausfälle und der Fixkosten ist außer in Fällen der Ermittlung des FKZ 800.000 nach Punkt 4.3.4 durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter zu bestätigen und einzubringen. Bilanzbuchhalter dürfen eine solche Bestätigung nur für Unternehmen erteilen, deren Bilanzen sie gemäß § 2 Abs. 1 Z 2 Bilanzbuchhaltungsgesetz 2014 (BiBuG 2014), BGBl. I Nr. 191/2013, erstellen dürften. Der Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter muss die Unabhängigkeit gegenüber dem antragstellenden Unternehmen wahren und jede Befangenheit und Interessenskollision vermeiden.
 
@@ -231,6 +267,8 @@ Im Antrag hat der Antragsteller zuzustimmen, dass die Höhe des FKZ 800.000 nach
 - 5.6 Erwartet der Antragseinbringer im Zuge der ersten Tranche einen FKZ 800.000 in Höhe von voraussichtlich insgesamt (somit unter Berücksichtigung der zweiten Tranche) mehr als EUR 36.000, jedoch voraussichtlich höchstens EUR 100.000, kann sich die Bestätigung des Steuerberaters, Wirtschaftsprüfers oder Bilanzbuchhalters gemäß Punkt 5.4 auf eine Bestätigung der Plausibilität des (geschätzten) Umsatzausfalls und der (geschätzten) Fixkosten beschränken.
 
 - 5.7 Die Angaben im Antrag sowie die jeweils in Einklang mit diesen Richtlinien übermittelten Informationen und Daten werden durch die Finanzverwaltung einer automationsunterstützten Risikoanalyse unterzogen und plausibilisiert. Die Höhe des FKZ 800.000 wird durch die Finanzverwaltung automationsunterstütz nach diesen Richtlinien und aufgrund der Angaben im Antrag berechnet. Das Ergebnis dieser Plausibilisierung und die Berechnung der Höhe des FKZ 800.000 wird der COFAG übermittelt. Bestehen aufgrund dieses Plausibilisierungsergebnisses der Finanzverwaltung begründete Zweifel an der Richtigkeit der Angaben im Antrag oder an der Plausibilität der zur Ermittlung der Höhe des Zuschusses angegebenen Daten, kann im Einzelfall durch die COFAG eine ergänzende Analyse (Ergänzungsgutachten nach den Bestimmungen des COVID-19-Förderungsprüfungsgesetzes (CFPG), BGBl. I Nr. 44/2020) von der Finanzverwaltung angefordert werden, sofern die COFAG aufgrund der Ergebnisse der Risikoanalyse den Antrag nicht direkt ablehnt. Auf Verlangen der COFAG oder der Finanzverwaltung haben der Antragsteller oder der Antragseinbringer für den Antragsteller weitere für die Antragsprüfung sowie die ergänzende Analyse (Ergänzungsgutachten) erforderliche Auskünfte zu erteilen sowie Unterlagen und Bestätigungen vorzulegen.
+
+- 5.8 Bei Anträgen gemäß Punkt 1.4 hat die COFAG die Anpassung der Höhe des FKZ 800.000 vorzunehmen. Die entsprechende Bearbeitung erfolgt unter Einbindung der Finanzverwaltung. Punkt 5.7 ist sinngemäß anzuwenden. Für Anträge, die noch nicht ausbezahlt wurden, erfolgt eine Auszahlung der ersten Tranche in angepasster Höhe. Für Anträge, die bereits ausbezahlt wurden, kann eine Nachzahlung auf die erste Tranche erfolgen.
 
 - 6 Bestätigungen und Verpflichtungserklärungen im Antrag
 
@@ -302,8 +340,10 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 
 - 8.5 Die COFAG hat im Rahmen der privatrechtlichen Fördervereinbarung eine Vertragsstrafe vorzusehen, deren Höhe vom beantragten Zuschuss abhängt.
 
-- 8.6 Ein Förderungsmissbrauch zieht strafrechtliche Konsequenzen nach sich.
+8.6 Ein Förderungsmissbrauch zieht strafrechtliche Konsequenzen nach sich.
 
-- 9 Berichtspflicht der COFAG
+- 9. Berichtspflicht der COFAG
 
-Die COFAG hat dem Bundesminister für Finanzen über die gewährten FKZ 800.000 laufend zu bestimmten Stichtagen gemäß einem vom Bundesminister für Finanzen der COFAG zu übermittelnden Schema zu berichten und dem Bundesminister für Finanzen auf Verlangen sämtliche Unterlagen zur Verfügung zu stellen und Informationen zu erteilen, die erforderlich sind, um die Einhaltung dieser Richtlinien zu prüfen und die Erfüllung der Berichtspflicht gemäß § 3b Abs. 4 ABBAG-Gesetz sicherzustellen.
+- 9.1 Die COFAG hat dem Bundesminister für Finanzen über die gewährten FKZ 800.000 laufend zu bestimmten Stichtagen gemäß einem vom Bundesminister für Finanzen der COFAG zu übermittelnden Schema zu berichten und dem Bundesminister für Finanzen auf Verlangen sämtliche Unterlagen zur Verfügung zu stellen und Informationen zu erteilen, die erforderlich sind, um die Einhaltung dieser Richtlinien zu prüfen und die Erfüllung der Berichtspflicht gemäß § 3b Abs. 4 ABBAG-Gesetz sicherzustellen.
+
+- 9.2 Die COFAG hat der Austria Wirtschaftsservice Gesellschaft mbH (aws), der Agrarmarkt Austria (AMA) und der Sozialversicherungsanstalt der Selbständigen (SVS) auf deren begründete Anfrage zur Erfüllung europarechtlicher oder nationaler haushaltsrechtlicher und förderrechtlicher Vorgaben im Zuge der Gewährung von Förderungen, insbesondere der Prüfung beihilferechtlicher Obergrenzen und der Vermeidung unerwünschter Mehrfachförderungen sowie des Fördermissbrauchs, Auskünfte über die Höhe bereits gewährter FKZ 800.000 sowie erforderlichenfalls weitere damit im Zusammenhang stehende Informationen zu erteilen. Dabei ist auf die Prinzipien der Zweckbindung und der Datenminimierung zu achten.
