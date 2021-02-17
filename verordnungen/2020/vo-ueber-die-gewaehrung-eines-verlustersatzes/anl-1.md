@@ -28,11 +28,13 @@
 
 - 1.1 Innerstaatliche Rechtsgrundlage dieser Richtlinien ist § 3b Abs. 3 ABBAG-Gesetz, BGBl. I Nr. 51/2014, zuletzt geändert durch das 18. COVID-19 Gesetz, BGBl. I Nr. 44/2020. Demnach hat der Bundesminister für Finanzen im Einvernehmen mit dem Vizekanzler per Verordnung Richtlinien zur Gewährung von finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 ABBAG-Gesetz, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind, zu erlassen.
 
-- 1.2 Mit den gegenständlichen im Verordnungsweg erlassenen Richtlinien wird die Gewährung eines Verlustersatzes für ungedeckte Fixkosten bis EUR 3 Millionen für den Zeitraum 16. September 2020 bis 30. Juni 2021 geregelt. Bei den in diesen Richtlinien vorgesehenen finanziellen Maßnahmen handelt es sich (mit Ausnahme der De-minimis-Beihilfen gemäß Punkt 3.1.8 (Zuschüsse an Unternehmen in Schwierigkeiten) und gemäß Punkt 5.7 (nicht bestätigte Anträge) um Beihilfen gemäß Art. 107 Abs. 3 lit. b AEUV. Derartige Beihilfen können von der Europäischen Kommission unter der Voraussetzung, dass diese zur Behebung einer beträchtlichen Störung im Wirtschaftsleben eines Mitgliedstaats erforderlich sind, als mit dem Binnenmarkt vereinbar erklärt werden. Die Europäische Kommission hat den gegenständlichen Richtlinien mit der Entscheidung SA.58661 (2020/N) vom 20. November 2020 die Zustimmung erteilt.
+- 1.2 Mit den gegenständlichen im Verordnungsweg erlassenen Richtlinien wird die Gewährung eines Verlustersatzes für ungedeckte Fixkosten bis EUR 10 Millionen für den Zeitraum 16. September 2020 bis 30. Juni 2021 geregelt. Bei den in diesen Richtlinien vorgesehenen finanziellen Maßnahmen handelt es sich (mit Ausnahme der De-minimis-Beihilfen gemäß Punkt 3.1.8 (Zuschüsse an Unternehmen in Schwierigkeiten) und gemäß Punkt 5.7 (nicht bestätigte Anträge) um Beihilfen gemäß Art. 107 Abs. 3 lit. b AEUV. Derartige Beihilfen können von der Europäischen Kommission unter der Voraussetzung, dass diese zur Behebung einer beträchtlichen Störung im Wirtschaftsleben eines Mitgliedstaats erforderlich sind, als mit dem Binnenmarkt vereinbar erklärt werden. Die Europäische Kommission hat den gegenständlichen Richtlinien mit der Entscheidung SA.58661 (2020/N) vom 20. November 2020, ergänzt um die Änderungsentscheidung SA.61617 (2020/N) vom 9. Februar 2021, die Zustimmung erteilt.
 
 - 1.3 Der gemeinsame Gesamtrahmen für die Gewährung (i) von Zuschüssen zur Deckung von Fixkosten gemäß der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung von Zuschüssen zur Deckung von Fixkosten durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG), BGBl. II Nr. 225/2020, (ii) von Standortsicherungszuschüssen gemäß der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung von Zuschüssen zur Erhaltung der Zahlungsfähigkeit für standortrelevante Unternehmen durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG), BGBl. II Nr. 326/2020, sowie (iii) von dem in diesen Richtlinien geregelten Verlustersatz beträgt bis zu EUR 12 Mrd.
 
 - 1.4 Der Verlustersatz hat der Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 zu dienen. Leistungen nach diesen Richtlinien können mit De-minimis-Beihilfen1 und AGVO-, GVO Landwirtschaft- beziehungsweise GVO Fischerei und Aquakultur-Beihilfen2 kombiniert werden, sofern dabei die Kumulierungsregeln der entsprechenden Gruppenfreistellungsverordnungen beziehungsweise der jeweils anwendbaren De-minimis-Verordnungen eingehalten werden.
+
+- 1.5 Für Anträge auf Gewährung des Verlustersatzes, die vor dem Tag des Inkrafttretens dieser Verordnung beantragt wurden und bei denen die Ermittlung der Höhe des Verlustersatzes einen EUR 3 Millionen übersteigenden Betrag ergibt, wird der beihilferechtliche Höchstbetrag (siehe Punkt 4.3) rückwirkend auf EUR 10 Millionen angehoben. Die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) wird ermächtigt, die rückwirkende Anpassung dieser Anträge durchzuführen (siehe Punkt 5.9).
 
 - 2 COVID-19 Finanzierungsagentur des Bundes GmbH
 
@@ -70,7 +72,7 @@
 
 - 3.2 Ausgenommen von der Gewährung eines Verlustersatzes sind:
 
-  - 3.2.1 beaufsichtigte Rechtsträger des Finanzsektors, die im Inland, einem Mitgliedstaat (§ 2 Z 5 Bankwesengesetz, BGBl. Nr. 532/1993 (BWG)) oder einem Drittland (§ 2 Z 8 BWG) registriert oder zugelassen sind und hinsichtlich ihrer Tätigkeit prudentiellen Aufsichtsbestimmungen unterliegen; das sind für Österreich insbesondere Kreditinstitute gemäß BWG, Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015, Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß Wertpapieraufsichtsgesetz 2018 (WAG 2018), BGBl. I Nr. 107/2017, Pensionskassen gemäß Pensionskassengesetz (PKG), BGBl. Nr. 281/1990, und Non-Profit-Organisationen, die die Voraussetzungen der §§ 34 bis 47 BAO erfüllen, sowie deren nachgelagerte Unternehmen;
+  - 3.2.1 beaufsichtigte Rechtsträger des Finanzsektors, die im Inland, einem Mitgliedstaat (§ 2 Z 5 Bankwesengesetz, BGBl. Nr. 532/1993 (BWG)) oder einem Drittland (§ 2 Z 8 BWG) registriert oder zugelassen sind und hinsichtlich ihrer Tätigkeit prudentiellen Aufsichtsbestimmungen unterliegen; das sind für Österreich insbesondere Kreditinstitute gemäß BWG, Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015, Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß Wertpapieraufsichtsgesetz 2018 (WAG 2018), BGBl. I Nr. 107/2017 sowie Pensionskassen gemäß Pensionskassengesetz (PKG), BGBl. Nr. 281/1990;
 
   - 3.2.2 im alleinigen Eigentum (mittelbar oder unmittelbar) von Gebietskörperschaften und sonstigen Einrichtungen öffentlichen Rechts stehende Einrichtungen;
 
@@ -78,9 +80,21 @@
 
   - 3.2.4 Unternehmen, die zum 31. Dezember 2019 mehr als 250 Mitarbeiter gemessen in Vollzeitäquivalenten beschäftigt haben und die in den antragsgegenständlichen Betrachtungszeiträumen mehr als 3% der Mitarbeiter gekündigt haben, statt Kurzarbeit in Anspruch zu nehmen. Eine Ausnahme von dieser allgemeinen Regelung kann nur auf Antrag gewährt werden. In dem Antrag muss das Unternehmen detailliert darlegen und begründen, warum durch die allgemeine Regelung der Fortbestand des Unternehmens beziehungsweise des Betriebsstandortes in hohem Maß gefährdet ist und es nachteilig für das Unternehmen wäre, die Kurzarbeit in Anspruch zu nehmen. Über diesen Antrag entscheiden jeweils ein Vertreter der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes im Konsens. Die Entscheidung ist der COFAG umgehend zu übermitteln;
 
-  - 3.2.5 Unternehmen, die Zahlungen aus dem Non-Profit-Organisationen Unterstützungsfonds beziehen;
+  - 3.2.5 Non-Profit-Organisationen, die die Voraussetzungen der §§ 34 bis 47 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, erfüllen, sowie deren nachgelagerte Unternehmen und Unternehmen, die Zahlungen aus dem Non-Profit-Organisationen Unterstützungsfonds beziehen;
 
-  - 3.2.6 Neu gegründete Unternehmen, die vor dem 16. September 2020 noch keine Umsätze gemäß Punkt 4.4 (Waren- und/oder Leistungserlöse) erzielt haben.
+  - 3.2.6 Neu gegründete Unternehmen, die vor dem 1. November 2020 noch keine Umsätze gemäß Punkt 4.4.1 (Waren- und/oder Leistungserlöse) erzielt haben. Wird vom antragstellenden Unternehmen ein schon vor dem 1. November 2020 existierender operativ tätiger (Teil-)Betrieb oder Mitunternehmeranteil übernommen beziehungsweise fortgeführt, so kann nicht nur in Fällen der zivilrechtlichen Gesamtrechtsnachfolge ein Verlustersatz gewährt werden, sondern auch in Fällen der zivilrechtlichen Einzelrechtsnachfolge, wenn
+
+    - (a) der (Teil-)Betrieb oder Mitunternehmeranteil bereits vor dem 16. Februar 2021 mit zivilrechtlicher Wirksamkeit übernommen beziehungsweise fortgeführt wurde oder
+
+    - (b) der Erwerb des (Teil-)Betriebes oder Mitunternehmeranteiles oder die Umgründung aus einem der nachfolgenden Gründe stattfindet:
+
+      - i. der Übertragende ist verstorben und daher wird die Übertragung eines (Teil-)Betriebes oder Mitunternehmeranteiles veranlasst, oder
+
+      - ii. es erfolgt eine unentgeltliche Übertragung und/oder eine Übertragung zwischen Angehörigen im Sinne des § 25 BAO, weil der Übertragende wegen körperlicher oder geistiger Behinderung in einem Ausmaß erwerbsunfähig ist, sodass er nicht in der Lage ist, den (Teil-)Betrieb fortzuführen oder die mit seiner Stellung als Mitunternehmer verbundenen Aufgaben oder Verpflichtungen zu erfüllen, oder
+
+      - iii. es erfolgt eine unentgeltliche Übertragung und/oder eine Übertragung zwischen Angehörigen im Sinne des § 25 BAO, weil der Übertragende das 60. Lebensjahr vollendet hat und seine Erwerbstätigkeit einstellt.
+
+Ist der Erwerb eines (Teil-)Betriebes oder Mitunternehmeranteils oder eine Umgründung nicht wirtschaftlich begründet und dient überwiegend dazu, die Voraussetzungen für die Gewährung eines Verlustersatzes zu schaffen, so ist weder in Fällen der zivilrechtlichen Gesamtrechtsnachfolge noch in Fällen der zivilrechtlichen Einzelrechtsnachfolge diesem Unternehmen ein Verlustersatz zu gewähren.
 
 - 4 Ermittlung und Höhe des Verlustersatzes
 
@@ -118,7 +132,7 @@ Zu den Aufwendungen zählt der Zinsaufwand, der in den antragsgegenständlichen 
 
     - e) Entschädigungen nach dem Epidemiegesetz, BGBl. Nr. 186/1950.
 
-- 4.3 Die Höhe des Verlustersatzes entspricht 70% der gemäß Punkt 4.2 ermittelten Bemessungsgrundlage. Bei Klein- oder Kleinstunternehmen gemäß der KMU-Definition des Anhangs I zur AGVO erhöht sich die Ersatzrate auf 90% der Bemessungsgrundlage. In beiden Fällen ist der Verlustersatz pro Unternehmen betragsmäßig mit höchstens EUR 3 Millionen begrenzt. Soweit der Verlustersatz Betriebsausgaben beziehungsweise einen Betriebsausgabenüberhang abdeckt, gilt dieser für steuerliche Zwecke als unmittelbar mit diesen Betriebsausgaben zusammenhängend; somit ist § 20 Abs. 2 EStG 1988 anwendbar.
+- 4.3 Die Höhe des Verlustersatzes entspricht 70% der gemäß Punkt 4.2 ermittelten Bemessungsgrundlage. Bei Klein- oder Kleinstunternehmen gemäß der KMU-Definition des Anhangs I zur AGVO erhöht sich die Ersatzrate auf 90% der Bemessungsgrundlage. In beiden Fällen ist der Verlustersatz pro Unternehmen betragsmäßig mit höchstens EUR 10 Millionen begrenzt. Soweit der Verlustersatz Betriebsausgaben beziehungsweise einen Betriebsausgabenüberhang abdeckt, gilt dieser für steuerliche Zwecke als unmittelbar mit diesen Betriebsausgaben zusammenhängend; somit ist § 20 Abs. 2 EStG 1988 anwendbar.
 
 - 4.4 Umsätze und Umsatzausfall
 
@@ -146,25 +160,33 @@ Zu den Aufwendungen zählt der Zinsaufwand, der in den antragsgegenständlichen 
 
     - (j) Betrachtungszeitraum 10: Juni 2021.
 
+Jene neu gegründeten Unternehmen, die erstmalig zwischen dem 16. September 2020 und dem 1. November 2020 Umsätze gemäß Punkt 4.4.1 (Waren- und/oder Leistungserlöse) erzielt haben, dürfen die Betrachtungszeiträume gemäß lit. a und lit. b nicht auswählen.
+
 Anträge können für bis zu maximal zehn Betrachtungszeiträume gestellt werden. Die Betrachtungszeiträume sind so zu wählen, dass alle Betrachtungszeiträume zeitlich zusammenhängen. Zulässig ist eine zeitliche Lücke zwischen antragsgegenständlichen Betrachtungszeiträumen ausschließlich dann, wenn bei der Antragstellung der Betrachtungszeitraum November 2020 und/oder Dezember 2020 ausgeklammert wird, weil im Betrachtungszeitraum November 2020 und/oder Dezember 2020 ein Lockdown-Umsatzersatz in Anspruch genommen wird.
 
   - 4.4.3 Unzulässig sind Anträge für den Betrachtungszeitraum November 2020 sowie Dezember 2020, wenn der Antragsteller für den Betrachtungszeitraum November 2020 beziehungsweise Dezember 2020 durchgehend einen auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährten Lockdown-Umsatzersatz in Anspruch nimmt.
 
-Um eine geordnete Abwicklung dieser Regelungen sicherzustellen, muss ein auf Grundlage des §3b Abs. 3 des ABBAG-Gesetzes gewährter Lockdown-Umsatzersatz zeitlich immer vor demVerlustersatz beantragt werden.
+Um eine geordnete Abwicklung dieser Regelungen sicherzustellen, muss ein Lockdown-Umsatzersatz II zeitlich immer vor dem Verlustersatz beantragt werden. Falls der Antragsteller vor Kundmachung der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Lockdown-Umsatzersatzes II für vom Lockdown indirekt erheblich betroffene Unternehmen (VO Lockdown-Umsatzersatz II) bereits einen Verlustersatz für den Betrachtungszeitraum November und/oder Dezember 2020 beantragt hat, kann dennoch ein Lockdown-Umsatzersatz II beantragt werden, sofern sich der Antragsteller verpflichtet, den Verlustersatz für den Betrachtungszeitraum November und/oder Dezember 2020 an die COFAG zurückzuzahlen. Die Rückzahlung hat spätestens im Zuge der Auszahlung der zweiten Tranche des Verlustersatzes, vorrangig im Wege der Anrechnung, zu erfolgen.
 
 Falls der Antragsteller nur für Teile eines antragsgegenständlichen Betrachtungszeitraumes (beispielsweise für Teile des Betrachtungszeitraumes November 2020 oder für Teile des Betrachtungszeitraumes Dezember 2020) einen auf Grundlage des § 3b Abs. 3 des ABBAG-Gesetzes gewährten Lockdown-Umsatzersatz in Anspruch nimmt, ist ein Antrag für diesen Betrachtungszeitraum zwar zulässig, aber der gemäß Punkt 4.2 zu berechnende Verlust muss um den für Teile eines antragsgegenständlichen Betrachtungszeitraumes anteilig in Anspruch genommenen Lockdown-Umsatzersatz verringert werden.
 
-  - 4.4.4 Ein Verlustersatz darf nicht gewährt werden, wenn der Antragsteller einen Fixkostenzuschuss 800.000 gemäß der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines begrenzten Fixkostenzuschusses bis EUR 800.000 durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) (FKZ 800.000) in Anspruch nimmt. Falls der Antragsteller bereits einen FKZ 800.000 beantragt hat, kann dennoch vor Antragstellung der Tranche II des FKZ 800.000 ein Verlustersatz beantragt werden, nachdem Tranche I des FKZ 800.000 durch die COFAG ausgezahlt oder abgelehnt wurde und der Antragsteller bestätigt, dass der FKZ 800.000 nicht mehr beansprucht wird und bereits erhaltene Zahlungen zurückgezahlt oder auf einen etwaig zustehenden Verlustersatz anzurechnen sind. Notwendige Korrekturen zwecks Einhaltung dieser Regelung haben im Zuge der Auszahlung der ersten oder spätestens der zweiten Tranche zu erfolgen.
+  - 4.4.4 Ein Verlustersatz darf nicht gewährt werden, wenn der Antragsteller einen Fixkostenzuschuss 800.000 gemäß der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines begrenzten Fixkostenzuschusses bis EUR 800.000 durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) (FKZ 800.000) oder einen Vorschuss auf den Fixkostenzuschuss 800.000 als Teil des Ausfallsbonus gemäß der Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Gewährung eines Ausfallsbonus an Unternehmen mit einem hohen Umsatzausfall (VO Ausfallsbonus) in Anspruch nimmt. Falls der Antragsteller bereits einen FKZ 800.000 beantragt hat, kann dennoch vor Antragstellung der Tranche II des FKZ 800.000 ein Verlustersatz beantragt werden, nachdem Tranche I des FKZ 800.000 durch die COFAG ausgezahlt oder abgelehnt wurde und der Antragsteller bestätigt, dass der FKZ 800.000 nicht mehr beansprucht wird und bereits erhaltene Zahlungen zurückgezahlt oder auf einen etwaig zustehenden Verlustersatz anzurechnen sind. Notwendige Korrekturen zwecks Einhaltung dieser Regelung haben im Zuge der Auszahlung der ersten oder spätestens der zweiten Tranche zu erfolgen.
 
   - 4.4.5 Der Umsatzausfall wird berechnet, indem die Differenz zwischen der Summe der Umsätze in den antragsgegenständlichen Betrachtungszeiträumen und der Summe der Umsätze in den jeweiligen Vergleichszeiträumen des Jahres 2019 ermittelt wird.
 
   - 4.4.6 Als geeignete Nachweise sind die Aufzeichnungen über Waren- und Leistungserlöse, die für steuerliche Zwecke geführt werden, heranzuziehen. Müssen solche Aufzeichnungen nicht geführt werden, sind andere geeignete Aufzeichnungen des Antragstellers, die jedoch nicht Vorschriften für verpflichtende Aufzeichnungen erfüllen müssen, oder sonstige vergleichbare Belege heranzuziehen. Bei der Gewinnermittlung nach § 4 Abs. 3 EStG 1988 (Einnahmen-Ausgaben-Rechnung) können die Betriebsausgaben und Betriebseinnahmen auch nach dem Zu-und-Abfluss-Prinzip erfasst werden, sofern dies nicht zu willkürlichen zeitlichen Verschiebungen führt.Werden die Betriebsausgaben nach dem Zu- und Abfluss-Prinzip ermittelt, sind zwingend auch die Betriebseinnahmen nach diesem Prinzip zu ermitteln. Werden die Betriebseinnahmen nach dem Zu- und Abfluss-Prinzip ermittelt, so sind zwingend auch die Betriebsausgaben nach diesem Prinzip zu ermitteln.
 
-- 4.5 Neugründungen und Umgründungen
+- 4.5 Neugründungen, Erwerbe von (Teil-)Betrieben oder Mitunternehmeranteilen und Umgründungen
 
-  - 4.5.1 Unternehmen, für die keine vergleichbaren umsatz- oder ertragsteuerlichen Daten für das Jahr 2019 vorliegen, können die Umsatzausfälle anhand einer Planungsrechnung plausibilisieren.
+  - 4.5.1 Unternehmen, die vor dem 1. November 2020 bereits Umsätze gemäß Punkt 4.4.1 (Waren- und/oder Leistungserlöse) erzielt haben, für die aber keine vergleichbaren umsatz- oder ertragsteuerlichen Daten für das Jahr 2019 vorliegen, können die Umsatzausfälle anhand einer Planungsrechnung plausibilisieren und auf dieser Grundlage einen Verlustersatz beantragen.
 
-  - 4.5.2 Bei der Ermittlung des Umsatzausfalls ist im Fall von Umgründungen im Vergleichszeitraum auf die jeweilige vergleichbare wirtschaftliche Einheit abzustellen.
+  - 4.5.2 Bei der Ermittlung des Umsatzausfalls ist im Fall des Erwerbs oder der Veräußerung von (Teil-)Betrieben oder Mitunternehmeranteilen oder im Falle von Umgründungen auf die jeweilige vergleichbare wirtschaftliche Einheit abzustellen. In diesen Fällen ist durch einen Steuerberater, Wirtschaftsprüfer oder Bilanzbuchhalter zu bestätigen, dass
+
+    - (a) die auf die jeweilige vergleichbare wirtschaftliche Einheit abstellenden Beträge korrekt sind,
+
+    - (b) der Erwerb, die Veräußerung oder die Umgründung wirtschaftlich begründet ist und insbesondere nicht überwiegend dazu dient, die Anspruchsvoraussetzungen beziehungsweise Grundlagen für die Ermittlung des Verlustersatzes zu beeinflussen, und
+
+    - c) der Rechtsvorgänger gegenüber dem Rechtsnachfolger unwiderruflich darauf verzichtet hat, einen Antrag auf Gewährung des Verlustersatzes zu stellen beziehungsweise zugesichert hat, die auf den übertragenen (Teil-)Betrieb oder Mitunternehmeranteil entfallenden Teile des Umsatzausfalles im Rahmen eines von ihm gestellten Antrags auf Gewährung des Verlustersatzes nicht zu berücksichtigen. Die Beibringung der Bestätigung kann entfallen, wenn der Rechtsvorgänger im Rahmen des Erwerbs- beziehungsweise Umgründungsvorganges untergegangen beziehungsweise verstorben ist.
 
 - 5 Antragstellung und Antragsprüfung
 
@@ -195,6 +217,8 @@ Im Antrag hat der Antragsteller zuzustimmen, dass die Höhe des Verlustersatzes 
 - 5.7 Erwartet der Antragseinbringer einen Verlustersatz von voraussichtlich insgesamt (somit unter Berücksichtigung der zweiten Tranche) nicht mehr als EUR 36.000, können Aufwendungen von höchstens EUR 1.000, die aufgrund des Einschreitens eines Steuerberaters, Wirtschaftsprüfers oder Bilanzbuchhalters bei der Beantragung des Verlustersatzes angefallen sind, im Zuge der zweiten Tranche verlusterhöhend zugerechnet werden.
 
 - 5.8 Die Angaben im Antrag sowie die jeweils in Einklang mit diesen Richtlinien übermittelten Informationen und Daten werden durch die Finanzverwaltung einer automationsunterstützten Risikoanalyse unterzogen und plausibilisiert. Das Ergebnis dieser Plausibilisierung und die Berechnung der Höhe des Verlustes gemäß Punkt 4.2 sowie des Verlustersatzes werden der COFAG übermittelt. Bestehen aufgrund des Plausibilisierungsergebnisses der Finanzverwaltung begründete Zweifel an der Richtigkeit der Angaben im Antrag oder an der Plausibilität der zur Ermittlung der Höhe des Verlustersatzes angegebenen Daten, kann im Einzelfall von der COFAG eine ergänzende Analyse (Ergänzungsgutachten nach den Bestimmungen des COVID-19-Förderungsprüfungsgesetzes (CFPG), BGBl. I Nr. 44/2020) von der Finanzverwaltung angefordert werden, sofern die COFAG aufgrund der Ergebnisse der Risikoanalyse den Antrag nicht direkt ablehnt. Auf Verlangen der COFAG oder der Finanzverwaltung haben der Antragsteller oder der Antragseinbringer für den Antragsteller weitere für die Antragsprüfung sowie die ergänzende Analyse (Ergänzungsgutachten) erforderliche Auskünfte zu erteilen sowie Unterlagen und Bestätigungen vorzulegen.
+
+- 5.9 Bei Anträgen gemäß Punkt 1.5 hat die COFAG die Anpassung der Höhe des Verlustersatzes vorzunehmen. Die entsprechende Bearbeitung erfolgt unter Einbindung der Finanzverwaltung. Punkt 5.8 ist sinngemäß anzuwenden. Für Anträge, die noch nicht ausbezahlt wurden, erfolgt eine Auszahlung der ersten Tranche in angepasster Höhe. Für Anträge, die bereits ausbezahlt wurden, kann eine Nachzahlung auf die erste Tranche erfolgen.
 
 - 6 Bestätigungen und Verpflichtungserklärungen im Antrag
 
@@ -266,9 +290,11 @@ Ist der Antragseinbringer nicht der Antragsteller, so bestätigt der Antragstell
 
 - 8.7 Ein Förderungsmissbrauch zieht strafrechtliche Konsequenzen nach sich.
 
-- 9 Berichtspflicht der COFAG
+- 9. Berichtspflicht der COFAG
 
-Die COFAG hat dem Bundesminister für Finanzen über den gewährten Verlustersatz laufend zu bestimmten Stichtagen gemäß einem vom Bundesminister für Finanzen der COFAG zu übermittelnden Schema zu berichten und dem Bundesminister für Finanzen auf Verlangen sämtliche Unterlagen zur Verfügung zu stellen und Informationen zu erteilen, die erforderlich sind, um die Einhaltung dieser Richtlinien zu prüfen und die Erfüllung der Berichtspflicht gemäß § 3b Abs. 4 ABBAG-Gesetz sicherzustellen.
+- 9.1 Die COFAG hat dem Bundesminister für Finanzen über den gewährten Verlustersatz laufend zu bestimmten Stichtagen gemäß einem vom Bundesminister für Finanzen der COFAG zu übermittelnden Schema zu berichten und dem Bundesminister für Finanzen auf Verlangen sämtliche Unterlagen zur Verfügung zu stellen und Informationen zu erteilen, die erforderlich sind, um die Einhaltung dieser Richtlinien zu prüfen und die Erfüllung der Berichtspflicht gemäß § 3b Abs. 4 ABBAG-Gesetz sicherzustellen.
+
+- 9.2 Die COFAG hat der Austria Wirtschaftsservice Gesellschaft mbH (aws), der Agrarmarkt Austria (AMA) und der Sozialversicherungsanstalt der Selbständigen (SVS) auf deren begründete Anfrage zur Erfüllung europarechtlicher oder nationaler haushaltsrechtlicher und förderrechtlicher Vorgaben im Zuge der Gewährung von Förderungen, insbesondere der Prüfung beihilferechtlicher Obergrenzen und der Vermeidung unerwünschter Mehrfachförderungen sowie des Fördermissbrauchs, Auskünfte über die Höhe bereits gewährter Verlustersätze sowie erforderlichenfalls weitere damit im Zusammenhang stehende Informationen zu erteilen. Dabei ist auf die Prinzipien der Zweckbindung und der Datenminimierung zu achten.
 
 _________________________
 
