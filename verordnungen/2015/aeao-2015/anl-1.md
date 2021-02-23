@@ -30,7 +30,7 @@ Die wesentlichen Aufgaben der Ärztin für Allgemeinmedizin/des Arztes für Allg
 
 Nach Abschluss der Basisausbildung gemäß § 6 in der Dauer von 9 Monaten ist die Ausbildung in folgenden Fachgebieten zu absolvieren:
 
-- 1. Allgemeinmedizin in der Dauer von zumindest 6 Monaten, einschließlich Inhalte der Hals-, Nasen- und Ohrenheilkunde und der Haut- und Geschlechtskrankheiten, sofern diese nicht im Rahmen des Wahlfaches zu Z 8.3. oder Z 8.4. absolviert wurden,
+- 1. Allgemeinmedizin in der Dauer von zumindest 6 Monaten, einschließlich Inhalte der Hals-, Nasen- und Ohrenheilkunde und der Haut- und Geschlechtskrankheiten, sofern diese nicht im Rahmen des Wahlfaches zu Z 7.4. oder Z 7.5. absolviert wurden,
 
 - 2. Innere Medizin in der Dauer von zumindest 9 Monaten,
 
@@ -40,18 +40,20 @@ Nach Abschluss der Basisausbildung gemäß § 6 in der Dauer von 9 Monaten ist d
 
 - 5. Orthopädie und Traumatologie in der Dauer von zumindest 3 Monaten,
 
-- 6. Psychiatrie und Psychotherapeutische Medizin in der Dauer von zumindest 3 Monaten sowie
+- 6. Psychiatrie und Psychotherapeutische Medizin in der Dauer von zumindest 3 Monaten,
 
-- 8. zwei Wahlfächer in der Dauer von jeweils zumindest 3 Monaten aus folgenden Fachgebieten:
+- 7. zwei Wahlfächer in der Dauer von jeweils zumindest 3 Monaten aus folgenden Fachgebieten:
 
-  - 8.1. Anästhesiologie und Intensivmedizin,
+  - 7.1. Anästhesiologie und Intensivmedizin,
 
-  - 8.2. Augenheilkunde- und Optometrie,
+  - 7.2. Augenheilkunde- und Optometrie,
 
-  - 8.3. Hals-, Nasen- und Ohrenheilkunde,
+  - 7.3. Chirurgie gemäß § 15 Z 5.1,
 
-  - 8.4. Haut- und Geschlechtskrankheiten,
+  - 7.4. Hals-, Nasen- und Ohrenheilkunde,
 
-  - 8.5. Neurologie oder
+  - 7.5. Haut- und Geschlechtskrankheiten,
 
-  - 8.6. Urologie.
+  - 7.6. Neurologie oder
+
+  - 7.7. Urologie.

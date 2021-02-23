@@ -88,7 +88,7 @@ Das Sonderfach Innere Medizin und Hämatologie und internistische Onkologie umfa
 
 ## A. Definition des Aufgabengebiets
 
-Das Sonderfach Innere Medizin und Infektiologie umfasst die Epidemiologie, Diagnostik, Behandlung sowie die Unterstützung der in der Vorsorge, der Krankenbehandlung und im öffentlichen Gesundheitswesen tätigen Ärztinnen/Ärzte bei der Vorbeugung, Erkennung und konservativen Behandlung von erregerbedingten Erkrankungen.
+Das Sonderfach Innere Medizin und Infektiologie umfasst neben der gesamten Inneren Medizin die Epidemiologie, Diagnostik, Behandlung sowie die Unterstützung der in der Vorsorge, der Krankenbehandlung und im öffentlichen Gesundheitswesen tätigen Ärztinnen/Ärzte bei der Vorbeugung, Erkennung und konservativen Behandlung von erregerbedingten Erkrankungen.
 
 ## B. Mindestdauer der Ausbildung
 
