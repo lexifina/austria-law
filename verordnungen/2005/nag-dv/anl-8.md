@@ -1,1 +1,3 @@
-/Dokumente/Bundesnormen/NOR40115165/image001.png
+### Anlage H
+
+(Anm.: Anlage H als PDF dokumentiert)

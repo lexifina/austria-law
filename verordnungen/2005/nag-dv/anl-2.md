@@ -1,3 +1,3 @@
 ### Anlage B – Anmeldebescheinigung
 
-/Dokumente/Bundesnormen/NOR40196736/image001.png
+(Anm.: Anlage B als PDF dokumentiert)
