@@ -1471,3 +1471,37 @@
 | Prioritätenklasse: | - |
 
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
+
+| ALTLAST N91: Metallwarenerzeugung Häusermann |
+
+| Bezirk: | Horn |
+
+| Gemeinde: | Gars am Kamp |
+
+| Katastralgemeinde: | Zitternberg (10071) |
+
+| Grundstücksnummern: | 348/2, 348/3 |
+
+| Art der Altlast: | Altlast |
+
+| Datum der Altlastausweisung: | 01.04.2021 |
+
+| Prioritätenklasse: | 2 |
+
+| Datum der Prioritätenklassifizierung: | 01.04.2021 |
+
+| ALTLAST N92: Karbolineumfabrik Avenarius Amstetten |
+
+| Bezirk: | Amstetten (Stadt) |
+
+| Gemeinde: | Amstetten |
+
+| Katastralgemeinde: Grundstücksnummern: | Amstetten (03003) 801/1, 801/4, 802/6, 3020/1 |
+
+| Art der Altlast: | Altlast |
+
+| Datum der Altlastausweisung: | 01.04.2021 |
+
+| Prioritätenklasse: | 3 |
+
+| Datum der Prioritätenklassifizierung: | 01.04.2021 |

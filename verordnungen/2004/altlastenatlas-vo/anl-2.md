@@ -497,3 +497,21 @@
 | Prioritätenklasse: | 3 |
 
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
+
+| ALTLAST K32: Perboratanlage Treibach-Althofen |
+
+| Bezirk: | Sankt Veit an der Glan |
+
+| Gemeinde: | Althofen |
+
+| Katastralgemeinde: | Althofen (74001) |
+
+| Grundstücksnummer: Katastralgemeinde: Grundstücksnummer: | 750/6 Treibach (74017) 59/1 |
+
+| Art der Altlast: | Altlast |
+
+| Datum der Altlastausweisung: | 01.04.2021 |
+
+| Prioritätenklasse: | 1 |
+
+| Datum der Prioritätenklassifizierung: | 01.04.2021 |
