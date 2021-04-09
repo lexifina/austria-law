@@ -1,6 +1,6 @@
 ### Anlage 3: Trendmessstellen
 
-| Zone | Standorttyp | Messstelle | SO2 | PM10 | NO2, NOx | CO | Benzol | PM2,5 | B(a)P | Pb | As | Cd | Ni |
+| Untersuchungsgebiet | Standorttyp | Messstelle | SO2 | PM10 | NO2, NOx | CO | Benzol | PM2,5 | B(a)P | Pb | As | Cd | Ni |
 
 | B | ländlicher Hintergrund | Illmitz | x | x | x | x | x | x | x | x | x | x |
 
@@ -18,7 +18,7 @@
 
 | K | ländlicher Hintergrund | Vorhegg | x | x | x | x |
 
-| N | Kleinstadt, Einflussbe-reich von Bratislava | Hainburg | x | x | x |
+| N | Kleinstadt, Einflussbereich von Bratislava | Hainburg | x | x | x |
 
 | N | stadtnaher ländlicher Hintergrund | Stixneusiedl | x | x | x |
 
@@ -42,7 +42,7 @@
 
 | O | ländlicher Hintergrund | Zöbelboden | x | x | x |
 
-| O-L | Großstadt, verkehrs- und industrienah | Linz Neue Welt | x | x | x | x | x | x | x | x | x | x |
+| O-L | Großstadt, verkehrs und industrienah | Linz Neue Welt | x | x | x | x | x | x | x | x | x | x |
 
 | O-L | Großstadt, städtischer Hintergrund | Linz Stadtpark | x | x | x |
 
@@ -54,7 +54,7 @@
 
 | S | Kleinstadt, städtischer Hintergrund | Tamsweg Untere Postgasse | x | x |
 
-| S | Ländliches Siedlungs-gebiet | Zederhaus | x | x |
+| S | Ländliches Siedlungsgebiet | Zederhaus | x | x |
 
 | St | Kleinstadt, städtischer Hintergrund | Leoben Zentrum | x | x |
 
@@ -94,6 +94,6 @@
 
 | W | Großstadt, verkehrsnah, Autobahn | Wien A 23-Wehlistraße | x | x | x | x | x |
 
-| W | Großstadt, verkehrsnah, Durchzugs-straße | Wien Hietzinger Kai | x | x |
+| W | Großstadt, verkehrsnah, Durchzugsstraße | Wien Hietzinger Kai | x | x |
 
-| W | Großstadt, verkehrsnah, innerstädt-isch | Wien Taborstraße | x | x |
+| W | Großstadt, verkehrsnah, innerstädtisch | Wien Taborstraße | x | x |
