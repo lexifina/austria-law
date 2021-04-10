@@ -60,9 +60,17 @@
 
 | dekontaminiert werden. |
 
+| RG2.11 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss eine wirksame Kontrolle von Überträgern wie Nagetieren oder Insekten gewährleistet werden. |
+
+| RG2.12 | Die Oberflächen von Werkbänken und Böden müssen wasserundurchlässig und leicht zu reinigen sein. |
+
+| RG2.13 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss für die sichere Entsorgung von Tierkörpern im Rahmen eines validierten Inaktivierungsprozesses gesorgt werden. |
+
+| RG2.14 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss der Arbeitsraum mit einem Beobachtungsfenster oder einer vergleichbaren Vorrichtung versehen sein, die die Beobachtung der im Arbeitsraum anwesenden Personen oder Tiere ermöglicht. |
+
 | RG3: Zusätzliche Schutzmaßnahmen für Risikogruppe 3 |
 
-| RG3.1 | Aus dem Anhang 1.RG2 gelten die Punkte RG2.3 bis RG2.10 auch für Risikogruppe 3. |
+| RG3.1 | Aus dem Anhang 1.RG2 gelten die Punkte RG2.3 bis RG2.10 und RG2.14 auch für Risikogruppe 3. |
 
 | RG3.2 | Arbeitsbereiche, in denen biologische Arbeitsstoffe der Risikogruppe 3 verwendet werden, |
 
@@ -145,6 +153,10 @@
 | RG3.10 | Eine wirksame Kontrolle von Überträgern wie Nagetiere oder Insekten muß |
 
 | gewährleistet werden. |
+
+| RG3.11 | Die Oberflächen von Werkbänken und Böden müssen wasserundurchlässig und leicht zu reinigen sein. Bei der Ermittlung und Beurteilung der Gefahren ist zu berücksichtigen, ob das auch für andere Flächen erforderlich ist. |
+
+| RG3.12 | Sofern die Ermittlung und Beurteilung der Gefahren nichts anderes ergibt, muss jedes Labor über eine eigene Ausrüstung verfügen. |
 
 | RG4: Zusätzliche Schutzmaßnahmen für Risikogruppe 4 |
 
@@ -245,3 +257,7 @@
 | werden. Erforderlichenfalls muß in der Arbeitsstätte ein Verbrennungsofen für Tierkörper |
 
 | vorhanden sein. |
+
+| RG4.12 | Die Oberflächen von Werkbänken, Wänden, Böden und Decken müssen wasserundurchlässig und leicht zu reinigen sein. |
+
+| RG4.13 | Jedes Labor muss über eine eigene Ausrüstung verfügen. |
