@@ -1,6 +1,6 @@
-### Anhang III/2020
+### Anhang III/2021
 
-### LISTE KREBSERZEUGENDER ARBEITSSTOFFE
+### (LISTE KREBSERZEUGENDER ARBEITSSTOFFE)
 
 ### A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe
 
@@ -740,7 +740,7 @@ Vinylacetat
 
 - 6) Stäube von in Anhang V genannten Hölzern gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
 
-- 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
+- 7) Polyzyklische aromatische Kohlenwasserstoffgemische, insbesondere solche, die Benzo[a]pyren enthalten, gelten als eindeutig krebserzeugend. Dazu gehören auch Pyrolyseprodukte aus organischem Material, insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereigase und Steinkohlenruß.
 
 - 8) Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen
 
@@ -765,3 +765,7 @@ Vinylacetat
 - 12) o-Tolidin basierte Farbstoffe.
 
 - 13) Alveolengängige Stäube von kristallinem Siliziumdioxid (Quarzfeinstaub), die bei Arbeiten entstehen, bei denen aufgrund eines Arbeitsverfahrens eine Exposition gegenüber Quarzfeinstaub besteht, gelten als eindeutig krebserzeugend.
+
+- 14) Arbeiten, bei denen eine Exposition gegenüber Dieselmotoremissionen besteht, gelten als eindeutig krebserzeugend.
+
+- 15) Arbeiten mit Mineralölen, die zuvor in Verbrennungsmotoren zur Schmierung oder Kühlung der beweglichen Teile des Motors verwendet wurden, gelten als eindeutig krebserzeugend.
