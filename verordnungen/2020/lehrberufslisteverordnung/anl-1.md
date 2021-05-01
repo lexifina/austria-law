@@ -862,7 +862,7 @@
 
 | Zahnärztliche Fachassistenz | 1. | voll |
 
-| Chemieverfahrenstechnik | 3,5 | Entsorgungs- und Recyclingfachmann – Ab-fall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Chemieverfahrenstechnik | 3,5 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
@@ -1222,6 +1222,8 @@
 
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 
+| Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 1. | voll |
+
 | Immobilienkaufmann/Immobilienkauffrau | 1. | voll |
 
 | Industriekaufmann/Industriekauffrau | 1. | voll |
@@ -1296,29 +1298,23 @@
 
 | Veranstaltungstechnik | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abfall/ Entsorgungs- und Recyclingfachfrau – Abfall | 3 | Chemieverfahrenstechnik | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 3 | Chemieverfahrenstechnik, | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser | 1. 2. | voll voll |
 
-| Gerberei | 1. | voll |
+| Konstrukteur/Konstrukteurin –Schwerpunkt Maschinenbautechnik | 1. | voll |
 
-| Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin –Schwerpunkt Metallbautechnik | 1. | voll |
 
-| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin –Stahlbaubautechnik | 1. | voll |
 
-| Konstrukteur/Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin –Schwerpunkt Werkzeugbautechnik | 1. | voll |
 
 | Labortechnik | 1. | voll |
 
-| Mechatronik | 1. | voll |
-
-| Schädlingsbekämpfer | 1. | voll |
-
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 3 | Chemieverfahrenstechnik | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. 2. | voll voll |
+| Entsorgungs- und Recyclingfachkraft | 1. 2. | voll voll |
 
 | Gerberei | 1. | voll |
 
@@ -1630,11 +1626,11 @@
 
 | Garten- und Grünflächengestaltung | 1. | voll |
 
-| Forsttechnik (Ausbildungsversuch) | 3 | Garten- und Grünflächengestaltung | 1. | voll |
+| Forsttechnik | 3 | Garten- und Grünflächengestaltung | 1. | voll |
 
 | Holztechnik | 1. | voll |
 
-| Foto- und Multimedia- Kaufmann/Foto- und Multimediakauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+| Foto- und Multimediakaufmann/ Foto- und Multimediakauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -1658,7 +1654,7 @@
 
 | Eventkaufmann/Eventkauffrau | 1. | voll |
 
-| Finanzdienstleistung | 1. | voll |
+| Finanzdienstleistungskaufmann/ Finanzdienstleistungskauffrau | 1. | voll |
 
 | Großhandelskaufmann/Großhandelskauffrau | 1. | voll |
 
@@ -1671,6 +1667,8 @@
 | Immobilienkaufmann/Immobilienkauffrau | 1. | voll |
 
 | Industriekaufmann/Industriekauffrau | 1. | voll |
+
+| Kanzleiassistent/Kanzleiassistentin | 1. | voll |
 
 | Medizinproduktekaufmann/ Medizinproduktekauffrau | 1. 2. | voll voll |
 
@@ -1724,7 +1722,7 @@
 
 | Restaurantfachmann/Restaurantfachfrau | 1. 2. 3. | voll voll voll |
 
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 
 | Geoinformationstechnik | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 
@@ -1735,8 +1733,6 @@
 | Vermessungstechniker/ Vermessungstechnikerin | 1. | voll |
 
 | Gerberei | 3 | Chemieverfahrenstechnik | 1. | voll |
-
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recycling-fachfrau – Abfall | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recycling-fachfrau – Abwasser | 1. | voll |
 
@@ -1812,7 +1808,7 @@
 
 | Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau | 1. | voll |
 
-| Gold- und Silberschmied und Juwelier/Gold- und Silberschmiedin und Juwelierin | 3,5 | Metalldesign – Schwerpunkt Gürtlerei – Schwerpunkt Gravur – Schwerpunkt Metall Druckerei | 1. 1. 1. | voll voll voll |
+| Gold- und Silberschmied und Juwelier/Gold- und Silberschmiedin und Juwelierin | 3,5 | Metalldesign – Schwerpunkt Gürtlerei – Schwerpunkt Gravur – Schwerpunkt Metalldrückerei | 1. 1. 1. | voll voll voll |
 
 | Gold-, Silber- und Perlensticker/Gold-, Silber- und Perlenstickerin | 3 | Textilgestaltung | 1. | voll |
 
@@ -2042,6 +2038,8 @@
 
 | Drogist/Drogistin | 1. | voll |
 
+| E-Commerce-Kaufmann/ E-Commerce-Kauffrau | 1. | voll |
+
 | EDV-Kaufmann/EDV-Kauffrau | 1. | voll |
 
 | Einkäufer/Einkäuferin | 1. | voll |
@@ -2098,7 +2096,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Hotel- und Gastgewerbeassistent/ Hotel- und Gastgewerbeassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
@@ -2170,7 +2168,7 @@
 
 | Steuerassistenz | 1. | voll |
 
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 
@@ -2178,7 +2176,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Hotel- und Restaurantfachmann/ Hotel- und Restaurantfachfrau | 4 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
+| Hotel- und Restaurantfachmann/Hotel- und Restaurantfachfrau | 4 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
@@ -2252,7 +2250,7 @@
 
 | Steuerassistenz | 1. | voll |
 
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 
@@ -2562,7 +2560,7 @@
 
 | Restaurantfachmann/Restaurantfachfrau | 1. | voll |
 
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 
 | Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 3 | Bäckerei | 1. 2. | voll ½ |
 
@@ -2606,7 +2604,7 @@
 
 | Technischer Zeichner/Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
 
-| Konstrukteur – Schwerpunkt Maschinenbautechnik/ Konstrukteurin – Schwerpunkt Maschinenbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
+| Konstrukteur – Schwerpunkt Maschinenbautechnik/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 
 | Büchsenmacher/Büchsenmacherin | 1. | voll |
 
@@ -2616,7 +2614,7 @@
 
 | Elektrotechnik | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
@@ -2670,7 +2668,7 @@
 
 | Elektrotechnik | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
@@ -2720,7 +2718,7 @@
 
 | Konstrukteur – Schwerpunkt Stahlbautechnik/ Konstrukteurin – Schwerpunkt Stahlbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
@@ -2762,7 +2760,7 @@
 
 | Werkstofftechnik | 1. | voll |
 
-| Konstrukteur – Schwerpunkt Werkzeugbautechnik/ Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
+| Konstrukteur – Schwerpunkt Werkzeugbautechnik/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 
 | Büchsenmacher/Büchsenmacherin | 1. 2. | voll voll |
 
@@ -2770,7 +2768,7 @@
 
 | Elektronik | 1. | voll |
 
-| Entsorgungs- und Recyclingfachmann – Ab-fall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
@@ -2860,7 +2858,7 @@
 
 | Labortechnik | 3,5 bzw. 4 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 
-| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abfall – Abwasser | 1. 1. | voll voll |
+| Entsorgungs- und Recyclingfachkraft – Abwasser | 1. 1. | voll voll |
 
 | Lebensmitteltechnik | 1. | voll |
 
@@ -2998,7 +2996,7 @@
 
 | Elektrotechnik | 1. 2. | voll voll |
 
-| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abfall – Abwasser | 1. 1. | voll voll |
+| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
 | Fahrradmechatronik | 1. | voll |
 
@@ -3032,7 +3030,7 @@
 
 | Reprografie | 1. | voll |
 
-| Medizinproduktekauf-mann/Medizinprodukte-kauffrau (Ausbildungsversuch) | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
+| Medizinproduktekauf-mann/Medizinprodukte-kauffrau | 3 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 
 | Bankkaufmann/Bankkauffrau | 1. | voll |
 
@@ -3730,7 +3728,7 @@
 
 | Koch/Köchin | 1. | voll |
 
-| Systemgastronomiefachmann/ Systemgastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 1. | voll |
 
 | Sattlerei | 3 |
 
@@ -3741,8 +3739,6 @@
 | – Fahrzeugsattlerei | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. 2. | voll voll |
 
 | Schädlingsbekämpfer | 3 | Chemieverfahrenstechnik | 1. | voll |
-
-| Entsorgungs- und Recyclingfachmann – Abfall/Entsorgungs- und Recyclingfachfrau – Abfall | 1. | voll |
 
 | Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 
@@ -4124,7 +4120,7 @@
 
 | Wärme-, Kälte-, Schall- und Brandschutztechnik | 1. | voll |
 
-| Systemgastronomiefachmann | 3 | Gastronomiefachmann/ Gastronomiefachfrau | 1. | voll |
+| Systemgastronomiefachkraft | 3 | Gastronomiefachmann/ Gastronomiefachfrau | 1. | voll |
 
 | Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin | 1. | voll |
 
@@ -4650,7 +4646,7 @@
 
 | Zimmereitechnik | 1. 2. 3. | voll voll voll |
 
-| Zimmereitechnik (Ausbildungsversuch) | 4 | Betonbau | 1. | voll |
+| Zimmereitechnik | 4 | Betonbau | 1. | voll |
 
 | Betonbauspezialist/Betonbauspezialistin – Stahlbetonhochbau | 1. | voll |
 
