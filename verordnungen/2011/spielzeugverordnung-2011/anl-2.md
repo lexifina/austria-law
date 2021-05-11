@@ -262,7 +262,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 
 | Element | mg/kg in trockenen, brüchigen, staubförmigen oder geschmeidigen Spielzeugmaterialien | mg/kg in flüssigen oder haftenden Spielzeugmaterialien | mg/kg in abgeschabten Spielzeugmaterialien |
 
-| Aluminium | 5 625 | 1 406 | 70 000 |
+| Aluminium | 2 250 | 560 | 28 130 |
 
 | Antimon | 45 | 11,3 | 560 |
 
@@ -338,7 +338,7 @@ Spielzeug muss allen einschlägigen im Rahmen von Kapitel III des Vertrags zur G
 
 | Stoff | Einstufung | Erlaubte Verwendung |
 
-| Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen“ |
+| Nickel | CMR 2 | In Spielzeug und Spielzeugteilen aus nichtrostendem Stahl In Spielzeugteilen, die elektrischen Strom leiten sollen |
 
 ### Anlage 2, Anhang B
 
@@ -445,3 +445,5 @@ Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemi
 | 2-Methylisothiazolin-3(2H)-on | 2682-20-4 | 0,25 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
 
 | Phenol | 108-95-2 | 5 mg/l (Migrationsgrenzwert) in polymeren Materialien entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 10 mg/kg (Gehaltsgrenzwert) als Konservierungsmittel entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
+
+| Formaldehyd | 50-00-0 | 1,5 mg/l (Migrationsgrenzwert) in polymeren Materialien für Spielzeug 0,1 ml/m3 (Emissionsgrenzwert) in Materialien aus Kunstharzpressholz für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Textilmaterialien für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Ledermaterialien für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Papiermaterialien für Spielzeug 10 mg/kg (Gehaltsgrenzwert) in wasserbasierten Materialien für Spielzeug. |
