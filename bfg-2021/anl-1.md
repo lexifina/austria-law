@@ -8,4 +8,4 @@ Soweit im Folgenden personenbezogene Bezeichnungen nur in männlicher Form angef
 
 ## Anlage I Bundesvoranschlag 2021
 
-(Anm.: Gliederungselemente des Bundesvoranschlages und Anlage I Bundesvoranschlag 2021 als PDF dokumentiert)
+(Anm.: Gliederungselemente des Bundesvoranschlages, Anlage I und die Änderungen sind als PDF dokumentiert)
