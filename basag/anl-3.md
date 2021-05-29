@@ -38,7 +38,7 @@ Im Zusammenhang mit der Bewertung der Abwicklungsfähigkeit einer Gruppe wird be
 
 - 16. inwieweit die Rechtsstruktur der Gruppe durch die Zahl der juristischen Personen, die Komplexität der Gruppenstruktur oder die Schwierigkeit, Geschäftsbereiche auf Unternehmenseinheiten auszurichten, ein Hindernis für die Anwendung der Abwicklungsinstrumente darstellt;
 
-- 17. wie hoch und welcher Art die berücksichtigungsfähigen Verbindlichkeiten des Instituts sind;
+- 17. wie hoch und welcher Art die bailinfähigen Verbindlichkeiten des Instituts sind;
 
 - 18. falls sich die Bewertung auf eine gemischte Holdinggesellschaft bezieht: inwieweit sich die Abwicklung von Unternehmen der Gruppe, bei denen es sich um Kreditinstitute, Wertpapierfirmen oder andere CRR-Finanzinstitute handelt, negativ auf die nicht im Finanzsektor operierenden Teile der Gruppe auswirken könnte;
 

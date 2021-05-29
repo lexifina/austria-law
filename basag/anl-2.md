@@ -14,7 +14,7 @@ Für die Erstellung und Fortschreibung von Abwicklungsplänen kann die Abwicklun
 
 - 5. Detaillierte Angaben zur Zusammensetzung der Verbindlichkeiten des Instituts und sämtlicher seiner juristischen Personen, wobei mindestens eine Aufschlüsselung nach Art und Höhe von kurzfristigen und langfristigen Schulden, besicherten, unbesicherten und nachrangigen Verbindlichkeiten vorzunehmen ist;
 
-- 6. Einzelheiten zu den berücksichtigungsfähigen Verbindlichkeiten des Instituts;
+- 6. Einzelheiten zu den bailinfähigen Verbindlichkeiten des Instituts;
 
 - 7. eine Aufstellung der Verfahren, die erforderlich sind, um festzustellen, wem das Institut Sicherheiten verpfändet hat, in wessen Besitz sich die verpfändeten Sicherheiten befinden und in welchem Rechtsgebiet die Sicherheiten belegen sind;
 
