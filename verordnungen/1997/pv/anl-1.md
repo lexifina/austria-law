@@ -48,6 +48,8 @@ Clobazam
 
 Clonazepam
 
+Clonazolam
+
 Clorazepat
 
 Clotiazepam
@@ -57,6 +59,8 @@ Cloxazolam
 Delorazepam
 
 Diazepam
+
+Diclazepam
 
 Estazolam
 
@@ -75,6 +79,8 @@ Fencamfamin
 Fenproporex
 
 Flualprazolam
+
+Flubromazolam
 
 Fludiazepam
 
