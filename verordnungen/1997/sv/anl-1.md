@@ -162,6 +162,8 @@ Hydroxypethidin
 
 Isomethadon
 
+Isotonitazen
+
 Ketobemidon
 
 Levacetylmethadol

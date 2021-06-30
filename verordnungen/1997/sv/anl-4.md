@@ -16,9 +16,13 @@ Amphetamin
 
 4-CMC, 4-Chloromethcathinon, Clephedron
 
+CUMYL-PeGACLONE
+
 Dexamphetamin
 
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
+
+Diphenidin
 
 Ethylon
 
@@ -52,7 +56,11 @@ Levomethamphetamin
 
 MDMB-CHMICA
 
+MDMB-4en-PINACA
+
 Mecloqualon
+
+3-MeO-PCP
 
 Methamphetamin
 

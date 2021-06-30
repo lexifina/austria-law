@@ -92,6 +92,8 @@ Benzylpiperazin (BZP)
 
 CUMYL-4CN-BINACA
 
+4F-MDMB-BICA
+
 MBDB
 
 MDE
