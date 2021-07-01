@@ -2,4 +2,4 @@
 
 ### ANGABEN IN DER ZOLLANMELDUNG
 
-(Anm.: Anhang 1 ist als PDF dokumentiert.)
+(Anm.: Anhang 1 und die Änderung sind als PDF dokumentiert)
