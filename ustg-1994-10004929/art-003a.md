@@ -14,6 +14,6 @@ Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgli
 
     - b) die Leistung an einen Nichtunternehmer im Sinne des § 3a Abs. 5 Z 3 erbracht wird, der in einem anderen Mitgliedstaat seinen Wohnsitz, Sitz oder gewöhnlichen Aufenthalt hat, und
 
-    - c) der Gesamtbetrag der Entgelte für diese Leistungen den Betrag von 10 000 Euro im vorangegangen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
+    - c) der Gesamtbetrag der Entgelte für diese Leistungen und die Lieferungen gemäß Art. 3 Abs. 5 den Betrag von 10 000 Euro im vorangegangen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen hat.
 
   - 2. Der Unternehmer kann auf die Anwendung von Z 1 verzichten. Der Verzicht bindet ihn für mindestens zwei Kalenderjahre. Art. 3 Abs. 6 ist sinngemäß anzuwenden.
