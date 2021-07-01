@@ -4,7 +4,7 @@
 
 | Versicherungstatbestand | Beitragsgrundlage |
 
-| 1. | Land- und forstwirtschaftliche Urproduktion (§ 5 des Landarbeitsgesetzes 1984) | § 23 Abs. 1 Z 1 |
+| 1. | Land- und forstwirtschaftliche Urproduktion (§ 4 des Landarbeitsgesetzes 2021) | § 23 Abs. 1 Z 1 |
 
 | 1.1 | das Einstellen von höchstens 25 Einstellpferden, sofern höchstens 2 Einstellpferde pro ha landwirtschaftlich genutzter Fläche gehalten werden und diese Flächen sich in der Region befinden, gemäß § 2 Abs. 3 Z 4 GewO 1994 | § 23 Abs. 1 Z 3 |
 
@@ -70,7 +70,7 @@
 
 | 9. | Tätigkeit als land- und forstwirtschaftlicher Sachverständiger beispielsweise nach dem Anerben-, Landpacht- oder Liegenschaftsbewertungsgesetz bei gleichzeitiger Betriebsführung | § 23 Abs. 1 Z 3 |
 
-| 10. | Tätigkeiten nach § 5 Abs. 5 lit. g des Landarbeitsgesetzes 1984 | § 23 Abs. 1 Z 3 |
+| 10. | Tätigkeiten nach § 4 Abs. 5 Z 7 des Landarbeitsgesetzes 2021 | § 23 Abs. 1 Z 3 |
 
 | 11. | Verarbeitung von Wein zu Sekt (Obstschaumwein), wenn dies durch eine/n gewerblich befugte/n SchaumweinerzeugerIn im Lohnverfahren erfolgt (§ 2 Abs. 4 Z 2 GewO 1994) | § 23 Abs. 1 Z 3 |
 
