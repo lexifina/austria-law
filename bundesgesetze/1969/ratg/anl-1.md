@@ -50,17 +50,17 @@ IIa. im außerstreitigen Verfahren:
 
 III. im Exekutionsverfahren:
 
-- a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
+- a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 249a Abs. 1 Z 4 EO;
 
 - b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
 
-- c) Erklärungen betreffend die Übernahme der Schuld nach § 170a Z 2 EO und § 223 Abs. 1 EO;
+- c) Erklärungen betreffend die Übernahme der Schuld nach § 169 Z 2 EO und § 223 Abs. 1 EO;
 
 - d) Angabe des Entschädigungsbetrags nach § 211 EO;
 
 - e) Einsprüche nach § 54c EO und Titelvorlagen nach § 54d EO;
 
-- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
+- f) Einstellungsanträge und Einschränkungsanträge nach § 39 Abs. 1 Z 6 oder § 148 Z 2 EO;
 
 - g) Anträge nach §§ 47 oder 48 EO einschließlich der Anträge auf Ergänzung oder Klarstellung des Vermögensverzeichnisses sowie der Anregungen nach § 47 Abs. 4 EO;
 
@@ -102,7 +102,7 @@ für je angefangene weitere 1 450 Euro um 2,70 Euro (Anm. 1) mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um 2,70 Euro (Anm. 1) mehr,
+um um 2,70 Euro (Anm. 1) mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -188,7 +188,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
 - 4. im Insolvenzverfahren:
 
-für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 
 bei einer Bemessungsgrundlage
 
@@ -508,7 +508,7 @@ Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in Abschnitt I festgeset
 
 II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 
-für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro; (Anm. 13)
+für die erste Stunde einer jeden Verhandlung die in Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro, (Anm. 13)
 
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro (Anm. 14).
 
@@ -580,7 +580,7 @@ für je angefangene weitere 1 450 Euro um 34,90 Euro (Anm. 1) mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um 34,90 Euro (Anm. 1) mehr,
+um 34,90 Euro (Anm. 1 )mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -822,9 +822,7 @@ bis einschließlich 70 Euro 9,70 Euro, (Anm. 1)
 
 für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
 
-über 20 670 Euro bis einschließlich 21 800 Euro
-
-um 7,30 Euro (Anm. 6) mehr,
+über 20 670 Euro bis einschließlich 21 800 Euro 7,30 Euro (Anm. 6) mehr,
 
 über 21 800 Euro
 
