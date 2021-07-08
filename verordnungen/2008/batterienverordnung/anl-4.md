@@ -88,7 +88,7 @@ Eine Änderung des Verpflichtungsanteils nach Weiterleitung einer Abholung beein
 
 ### 5. Jahresausgleich
 
-Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme für Gerätealtbatterien zu vermeiden. Der Jahresausgleich ist bis zum Ende des zweiten Quartals des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
+Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme für Gerätealtbatterien zu vermeiden. Der Jahresausgleich ist bis zum 30. April des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
 
 - 5.1. Addition der im Kalenderjahr insgesamt angefallenen und zur Abholung bereitgestellten Gerätealtbatterien in den Sammelstellen gemäß § 3 Z 15 und der nach Punkt 2. berücksichtigten eigenen Sammelleistungen (SLgesamt).
 
@@ -102,7 +102,7 @@ SLS = SLgesamt x MAS_Jahr
 
 - 5.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz zu Beginn des dritten Quartals des folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich für dieses folgende Kalenderjahr als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
 
-- 5.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab Beginn des dritten Quartals des folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
+- 5.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab 1. Mai des laufenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
 
 ### 6. Beendigung eines Systems
 
