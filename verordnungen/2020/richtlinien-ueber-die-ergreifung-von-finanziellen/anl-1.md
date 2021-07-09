@@ -38,11 +38,11 @@ INHALT
 
 - 1 Präambel
 
-- 1.1 Innerstaatliche Rechtsgrundlage der Richtlinien über die Ergreifung von finanziellen Maßnahmen, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind, ist § 3b Abs. 3 ABBAG-Gesetz, BGBl. I Nr. 51/2014, zuletzt geändert durch das 18. COVID-19 Gesetz, BGBl. I Nr. 44/2020. Demnach hat der Bundesminister für Finanzen im Einvernehmen mit dem Vizekanzler per Verordnung Richtlinien zur Gewährung von finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 ABBAG-Gesetz, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind, zu erlassen.
+- 1.1 Innerstaatliche Rechtsgrundlage der Richtlinien über die Ergreifung von finanziellen Maßnahmen, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind, ist § 3b Abs. 3 ABBAG-Gesetz, BGBl. I Nr. 51/2014, zuletzt geändert durch das COVID-19-Transparenzgesetz, BGBl. I Nr. 4/2021. Demnach hat der Bundesminister für Finanzen im Einvernehmen mit dem Vizekanzler per Verordnung Richtlinien zur Gewährung von finanziellen Maßnahmen gemäß § 2 Abs. 2 Z 7 ABBAG-Gesetz, die zur Erhaltung der Zahlungsfähigkeit und Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung von COVID-19 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind, zu erlassen.
 
 - 1.2 Die finanziellen Maßnahmen in Form von Direktzuschüssen, Garantien und Direktkrediten gemäß diesen Richtlinien erfolgen unter Berücksichtigung der Vorgaben der Europäischen Kommission, insbesondere der Mitteilung der Kommission „Befristeter Rahmen für staatliche Beihilfen zur Stützung der Wirtschaft angesichts des derzeitigen Ausbruchs von COVID19“ vom 19. März 2020 (C(2020) 1863) in der geltende Fassung.
 
-- 1.3 Finanzielle Maßnahmen nach diesen Richtlinien sollen vorerst bis 30. Juni 2021 beantragt werden können.
+- 1.3 Finanzielle Maßnahmen nach diesen Richtlinien sollen bis 31. Dezember 2021 beantragt werden können.
 
 - 1.4 Der Gesamtrahmen für finanzielle Maßnahmen nach diesen Richtlinien beträgt bis zu EUR 15 Milliarden.
 
@@ -150,7 +150,7 @@ Die COFAG ist berechtigt, in Einzelfällen von der Musterdokumentation abzuweich
 
 - 7.2 Bei der Festlegung der Laufzeit und des Rückzahlungstermins ist insbesondere darauf abzustellen, wann das Unternehmen die wirtschaftlichen Auswirkungen in Folge der Ausbreitung von COVID-19, die zu den Liquiditätsschwierigkeiten geführt haben, voraussichtlich überwinden kann und wieder in der Lage sein wird, ohne die gewährte finanzielle Maßnahme auszukommen bzw. diese zurückzuzahlen. Dabei ist insbesondere auf die Ergebnisse des Unternehmens in den Vorjahren abzustellen.
 
-- 7.3 Die maximale Laufzeit der finanziellen Maßnahmen hat den Vorgaben der Europäischen Kommission gemäß Abschnitt 3.1, 3.2 und 3.3 der Mitteilung der Europäischen Kommission vom 19. März 2020 (C(2020) 1863 final) in der Fassung der Mitteilung der Kommission vom 2. April 2020 (C(2020) 2215 final) zu entsprechen.
+- 7.3 Die maximale Laufzeit der finanziellen Maßnahmen hat den Vorgaben der Europäischen Kommission gemäß Abschnitt 3.1, 3.2 und 3.3 der Mitteilung der Europäischen Kommission vom 19. März 2020 (C(2020) 1863 final) in der geltenden Fassung zu entsprechen.
 
 - 7.4 Eine Verlängerung (Prolongation) der ursprünglichen Laufzeit der finanziellen Maßnahme ist zulässig, wenn sich die Erholung der Liquiditätssituation des Unternehmens verzögert und dies durch Umstände begründet ist, die im Zusammenhang mit den wirtschaftlichen Auswirkungen in Folge der Ausbreitung von COVID-19 stehen.
 
@@ -216,7 +216,7 @@ Die COFAG ist berechtigt, in Einzelfällen von der Musterdokumentation abzuweich
 
   - 12.1.5 im Rahmen der rechtlichen Möglichkeiten die Vergütungen des Inhabers des Unternehmens bzw. der Organe, Angestellten und wesentlichen Erfüllungsgehilfen des Unternehmens danach auszurichten, dass diesen keine unangemessenen Entgelte, Entgeltbestandteile sowie sonstigen unangemessenen Zuwendungen geleistet werden; insbesondere verpflichtet sich der Antragsteller für das laufende Geschäftsjahr keine Boni an Vorstände oder Geschäftsführer zu bezahlen, die über 50% der Boni des Vorjahres hinausgehen;
 
-  - 12.1.6 die Entnahmen des Inhabers des Unternehmens bzw. die Gewinnausschüttung an Eigentümer für den Zeitraum der finanziellen Maßnahme auf die wirtschaftlichen Verhältnisse angepasst zu gestalten (Dividenden- und Gewinnauszahlungsverbot vom 16. März 2020 bis zum 30. Juni 2021 und maßvolle Dividenden- und Gewinnausschüttungspolitik für die verbleibende Laufzeit), keine Rücklagen zur Erhöhung des Bilanzgewinns aufzulösen und die aus der finanziellen Maßnahme erhaltene Liquidität nicht (i) zur Zahlung von Gewinnausschüttungen, (ii) zum Rückkauf eigener Aktien und (iii) zur Zahlung von Boni an Vorstände oder Geschäftsführer zu verwenden;
+  - 12.1.6 die Entnahmen des Inhabers des Unternehmens bzw. die Gewinnausschüttung an Eigentümer für den Zeitraum der finanziellen Maßnahme auf die wirtschaftlichen Verhältnisse angepasst zu gestalten (Dividenden- und Gewinnauszahlungsverbot vom 16. März 2020 bis zum 31. Dezember 2021 und maßvolle Dividenden- und Gewinnausschüttungspolitik für die verbleibende Laufzeit), keine Rücklagen zur Erhöhung des Bilanzgewinns aufzulösen und die aus der finanziellen Maßnahme erhaltene Liquidität nicht (i) zur Zahlung von Gewinnausschüttungen, (ii) zum Rückkauf eigener Aktien und (iii) zur Zahlung von Boni an Vorstände oder Geschäftsführer zu verwenden;
 
   - 12.1.7 die COFAG über sämtliche bei Antragstellung nicht vorliegenden Umstände, die das Risiko der COFAG im Zusammenhang mit von ihr gewährten finanziellen Maßnahmen (zum Beispiel Risiko aus einer Haftung in Anspruch genommen zu werden, Risiko der Nichtrückzahlung von Krediten) nicht nur unwesentlich berühren, von sich aus unverzüglich schriftlich zu informieren;
 
