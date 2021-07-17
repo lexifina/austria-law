@@ -66,9 +66,11 @@ III. im Exekutionsverfahren:
 
 - h) Forderungsanmeldungen;
 
-IV. im Insolvenzverfahren:
+- IV. im Insolvenz- und Restrukturierungsverfahren:
 
-Anträge auf Eröffnung eines Insolvenzverfahrens, sofern sie nicht unter Tarifpost 3 fallen:
+  - a) Anträge auf Eröffnung eines Insolvenzverfahrens, sofern sie nicht unter Tarifpost 3 fallen;
+
+  - b) Forderungsanmeldungen im Restrukturierungsverfahren:
 
 bei einer Bemessungsgrundlage
 
@@ -102,7 +104,7 @@ für je angefangene weitere 1 450 Euro um 2,70 Euro (Anm. 1) mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um um 2,70 Euro (Anm. 1) mehr,
+um 2,70 Euro (Anm. 1) mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -117,6 +119,10 @@ um um 2,70 Euro (Anm. 1) mehr,
 über 363 360 Euro 0,05 vT,
 
 jedoch nie mehr als 208,20 Euro. (Anm. 13)
+
+Anmerkung zu Tarifpost 1:
+
+In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 
 (___________
 
@@ -147,10 +153,6 @@ Anm. 11: 22,10 Euro
 Anm. 12: 29,20 Euro
 
 Anm. 13: 260,10 Euro)
-
-Anmerkung zu Tarifpost 1:
-
-In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderungen werden mit der Entlohnung des Exekutionsantrags bzw. des Antrags des betreibenden Gläubigers nach Tarifpost 3A Abschnitt I Z 2 auch alle innerhalb von zehn Monaten nach Bewilligung der Exekution eingebrachten, unter Tarifpost 1 fallenden Schriftsätze des betreibenden Gläubigers abgegolten.
 
 ### Tarifpost 2
 
@@ -186,9 +188,9 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
   - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
-- 4. im Insolvenzverfahren:
+- 4. im Insolvenz- und Restrukturierungsverfahren:
 
-für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 
 bei einer Bemessungsgrundlage
 
@@ -266,7 +268,7 @@ II. für folgende Tagsatzungen:
 
   - c) Tagsatzungen vor dem ersuchten oder beauftragten Richter, bei denen die Durchführung der Beweisaufnahme wegen Nichterscheinens der zu vernehmenden Personen unterblieben ist;
 
-- 4. im Insolvenzverfahren:
+- 4. im Insolvenz- und Restrukturierungsverfahren:
 
 Tagsatzungen, bei denen der Rechtsanwalt als Vertreter des Gläubigers auftritt:
 
@@ -346,7 +348,7 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
 
 - 4. im Insolvenzverfahren:
 
-  - a) Anträge auf Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung;
+  - a) Anträge auf Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung und auf Einleitung eines Restrukturierungsverfahrens;
 
   - b) Schriftsätze, in denen ein Absonderungs- oder ein Aussonderungsrecht geltend gemacht wird;
 
@@ -580,7 +582,7 @@ für je angefangene weitere 1 450 Euro um 34,90 Euro (Anm. 1) mehr,
 
 über 34 820 Euro bis einschließlich 36 340 Euro
 
-um 34,90 Euro (Anm. 1 )mehr,
+um 34,90 Euro (Anm. 1) mehr,
 
 über 36 340 Euro bis einschließlich 363 360 Euro
 
@@ -822,7 +824,9 @@ bis einschließlich 70 Euro 9,70 Euro, (Anm. 1)
 
 für je angefangene weitere 1 450 Euro um 7,30 Euro (Anm. 6) mehr,
 
-über 20 670 Euro bis einschließlich 21 800 Euro 7,30 Euro (Anm. 6) mehr,
+über 20 670 Euro bis einschließlich 21 800 Euro
+
+um 7,30 Euro (Anm. 6) mehr,
 
 über 21 800 Euro
 
