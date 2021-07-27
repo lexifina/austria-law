@@ -126,33 +126,57 @@ In Exekutionsverfahren auf bewegliche körperliche Sachen und auf Geldforderunge
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
 
-Anm. 1: 3,50 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 4,20 Euro
 
-Anm. 2: 4,90 Euro
+Anm. 2: ab 1.1.2016: 4,90 Euro
 
-Anm. 3: 6,20 Euro
+ab 1.5.2023: 5,90 Euro
 
-Anm. 4: 7,00 Euro
+Anm. 3: ab 1.1.2016: 6,20 Euro
 
-Anm. 5: 7,60 Euro
+ab 1.5.2023: 7,50 Euro
 
-Anm. 6: 9,20 Euro
+Anm. 4: ab 1.1.2016: 7,00 Euro
 
-Anm. 7: 12,30 Euro
+ab 1.5.2023: 8,40 Euro
 
-Anm. 8: 13,40 Euro
+Anm. 5: ab 1.1.2016: 7,60 Euro
 
-Anm. 9: 14,90 Euro
+ab 1.5.2023: 9,20 Euro
 
-Anm. 10: 17,90 Euro
+Anm. 6: ab 1.1.2016: 9,20 Euro
 
-Anm. 11: 22,10 Euro
+ab 1.5.2023: 11,10 Euro
 
-Anm. 12: 29,20 Euro
+Anm. 7: ab 1.1.2016: 12,30 Euro
 
-Anm. 13: 260,10 Euro)
+ab 1.5.2023: 14,80 Euro
+
+Anm. 8: ab 1.1.2016: 13,40 Euro
+
+ab 1.5.2023: 16,10 Euro
+
+Anm. 9: ab 1.1.2016: 14,90 Euro
+
+ab 1.5.2023: 17,90 Euro
+
+Anm. 10: ab 1.1.2016: 17,90 Euro
+
+ab 1.5.2023: 21,50 Euro
+
+Anm. 11: ab 1.1.2016: 22,10 Euro
+
+ab 1.5.2023: 26,60 Euro
+
+Anm. 12: ab 1.1.2016: 29,20 Euro
+
+ab 1.5.2023: 35,10 Euro
+
+Anm. 13: ab 1.1.2016: 260,10 Euro
+
+ab 1.5.2023: 312,20 Euro)
 
 ### Tarifpost 2
 
@@ -190,7 +214,7 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 
 - 4. im Insolvenz- und Restrukturierungsverfahren:
 
-für alle Schriftsätze eines Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
+für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 
 bei einer Bemessungsgrundlage
 
@@ -284,37 +308,65 @@ Anmerkungen zu Tarifpost 2:
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
 
-Anm. 1: 14,90 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 17,90 Euro
 
-Anm. 2: 22,10 Euro
+Anm. 2: ab 1.1.2016: 22,10 Euro
 
-Anm. 3: 29,20 Euro
+ab 1.5.2023: 26,60 Euro
 
-Anm. 4: 32,20 Euro
+Anm. 3: ab 1.1.2016: 29,20 Euro
 
-Anm. 5: 36,40 Euro
+ab 1.5.2023: 35,10 Euro
 
-Anm. 6: 43,70 Euro
+Anm. 4: ab 1.1.2016: 32,20 Euro
 
-Anm. 7: 58,10 Euro
+ab 1.5.2023: 38,70 Euro
 
-Anm. 8: 65,50 Euro
+Anm. 5: ab 1.1.2016: 36,40 Euro
 
-Anm. 9: 72,50 Euro
+ab 1.5.2023: 43,70 Euro
 
-Anm. 10: 87,10 Euro
+Anm. 6: ab 1.1.2016: 43,70 Euro
 
-Anm. 11: 108,50 Euro
+ab 1.5.2023: 52,50 Euro
 
-Anm. 12: 144,80 Euro
+Anm. 7: ab 1.1.2016: 58,10 Euro
 
-Anm. 13: 1 298,50 Euro
+ab 1.5.2023: 69,80 Euro
 
-Anm. 14: 649,40 Euro
+Anm. 8: ab 1.1.2016: 65,50 Euro
 
-Anm. 15: 7,60 Euro)
+ab 1.5.2023: 78,60 Euro
+
+Anm. 9: ab 1.1.2016: 72,50 Euro
+
+ab 1.5.2023: 87,00 Euro
+
+Anm. 10: ab 1.1.2016: 87,10 Euro
+
+ab 1.5.2023: 104,60 Euro
+
+Anm. 11: ab 1.1.2016: 108,50 Euro
+
+ab 1.5.2023: 130,20 Euro
+
+Anm. 12: ab 1.1.2016: 144,80 Euro
+
+ab 1.5.2023: 173,80 Euro
+
+Anm. 13: ab 1.1.2016: 1 298,50 Euro
+
+ab 1.5.2023: 1 558,20 Euro
+
+Anm. 14: ab 1.1.2016: 649,40 Euro
+
+ab 1.5.2023: 779,30 Euro
+
+Anm. 15: ab 1.1.2016: 7,60 Euro
+
+ab 1.5.2023: 9,20 Euro)
 
 ### Tarifpost 3
 
@@ -346,7 +398,7 @@ Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland erri
 
   - c) aufgetragene Schriftsätze und Schriftsätze, die Sachvorbringen enthalten, soweit nicht jeweils eine kurze Darstellung des Sachverhalts möglich ist oder sich das Vorbringen auf die bloße Bestreitung und den Antrag auf Abweisung beschränkt;
 
-- 4. im Insolvenzverfahren:
+- 4. im Insolvenz- und Restrukturierungsverfahren:
 
   - a) Anträge auf Eröffnung eines Sanierungsverfahrens mit Eigenverwaltung und auf Einleitung eines Restrukturierungsverfahrens;
 
@@ -424,35 +476,61 @@ III. Für die Teilnahme an der Befundaufnahme durch Sachverständige gebührt in
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 29,20 Euro
 
-Anm. 1: 29,20 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 35,10 Euro
 
-Anm. 2: 43,70 Euro
+Anm. 2: ab 1.1.2016: 43,70 Euro
 
-Anm. 3: 58,10 Euro
+ab 1.5.2023: 52,50 Euro
 
-Anm. 4: 64,00 Euro
+Anm. 3: ab 1.1.2016: 58,10 Euro
 
-Anm. 5: 72,50 Euro
+ab 1.5.2023: 69,80 Euro
 
-Anm. 6: 87,10 Euro
+Anm. 4: ab 1.1.2016: 64,00 Euro
 
-Anm. 7: 115,90 Euro
+ab 1.5.2023: 76,80 Euro
 
-Anm. 8: 130,10 Euro
+Anm. 5: ab 1.1.2016: 72,50 Euro
 
-Anm. 9: 144,80 Euro
+ab 1.5.2023: 87,00 Euro
 
-Anm. 10: 173,50 Euro
+Anm. 6: ab 1.1.2016: 87,10 Euro
 
-Anm. 11: 216,80 Euro
+ab 1.5.2023: 104,60 Euro
 
-Anm. 12: 288,80 Euro
+Anm. 7: ab 1.1.2016: 115,90 Euro
 
-Anm. 13: 17 308,80 Euro
+ab 1.5.2023: 139,10 Euro
 
-Anm. 14: 8 654,50 Euro)
+Anm. 8: ab 1.1.2016: 130,10 Euro
+
+ab 1.5.2023: 156,20 Euro
+
+Anm. 9: ab 1.1.2016: 144,80 Euro
+
+ab 1.5.2023: 173,80 Euro
+
+Anm. 10: ab 1.1.2016: 173,50 Euro
+
+ab 1.5.2023: 208,20 Euro
+
+Anm. 11: ab 1.1.2016: 216,80 Euro
+
+ab 1.5.2023: 260,20 Euro
+
+Anm. 12: ab 1.1.2016: 288,80 Euro
+
+ab 1.5.2023: 346,60 Euro
+
+Anm. 13: ab 1.1.2016: 17 308,80 Euro
+
+ab 1.5.2023: 20 770,60 Euro
+
+Anm. 14: ab 1.1.2016: 8 654,50 Euro
+
+ab 1.5.2023: 10 385,40 Euro)
 
 ## B
 
@@ -516,35 +594,61 @@ für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte 
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 36,40 Euro
 
-Anm. 1: 36,40 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 43,70 Euro
 
-Anm. 2: 54,50 Euro
+Anm. 2: ab 1.1.2016: 54,50 Euro
 
-Anm. 3: 72,50 Euro
+ab 1.5.2023: 65,40 Euro
 
-Anm. 4: 80,00 Euro
+Anm. 3: ab 1.1.2016: 72,50 Euro
 
-Anm. 5: 90,50 Euro
+ab 1.5.2023: 87,00 Euro
 
-Anm. 6: 108,50 Euro
+Anm. 4: ab 1.1.2016: 80,00 Euro
 
-Anm. 7: 144,80 Euro
+ab 1.5.2023: 96,00 Euro
 
-Anm. 8: 162,60 Euro
+Anm. 5: ab 1.1.2016: 90,50 Euro
 
-Anm. 9: 180,70 Euro
+ab 1.5.2023: 108,60 Euro
 
-Anm. 10: 216,80 Euro
+Anm. 6: ab 1.1.2016: 108,50 Euro
 
-Anm. 11: 270,80 Euro
+ab 1.5.2023: 130,20 Euro
 
-Anm. 12: 361,00 Euro
+Anm. 7: ab 1.1.2016: 144,80 Euro
 
-Anm. 13: 21 636,00 Euro
+ab 1.5.2023: 173,80 Euro
 
-Anm. 14: 10 818,10 Euro)
+Anm. 8: ab 1.1.2016: 162,60 Euro
+
+ab 1.5.2023: 195,20 Euro
+
+Anm. 9: ab 1.1.2016: 180,70 Euro
+
+ab 1.5.2023: 216,90 Euro
+
+Anm. 10: ab 1.1.2016: 216,80 Euro
+
+ab 1.5.2023: 260,20 Euro
+
+Anm. 11: ab 1.1.2016: 270,80 Euro
+
+ab 1.5.2023: 325,00 Euro
+
+Anm. 12: ab 1.1.2016: 361,00 Euro
+
+ab 1.5.2023: 433,20 Euro
+
+Anm. 13: ab 1.1.2016: 21 636,00 Euro
+
+ab 1.5.2023: 25 963,20 Euro
+
+Anm. 14: ab 1.1.2016: 10 818,10 Euro
+
+ab 1.5.2023: 12 981,80 Euro)
 
 ## C
 
@@ -622,43 +726,73 @@ Anmerkungen zu Tarifpost 3:
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 43,70 Euro
 
-Anm. 1: 43,70 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 52,50 Euro
 
-Anm. 2: 65,50 Euro
+Anm. 2: ab 1.1.2016: 65,50 Euro
 
-Anm. 3: 87,10 Euro
+ab 1.5.2023: 78,60 Euro
 
-Anm. 4: 95,80 Euro
+Anm. 3: ab 1.1.2016: 87,10 Euro
 
-Anm. 5: 108,50 Euro
+ab 1.5.2023: 104,60 Euro
 
-Anm. 6: 130,10 Euro
+Anm. 4: ab 1.1.2016: 95,80 Euro
 
-Anm. 7: 173,50 Euro
+ab 1.5.2023: 115,00 Euro
 
-Anm. 8: 195,30 Euro
+Anm. 5: ab 1.1.2016: 108,50 Euro
 
-Anm. 9: 216,80 Euro
+ab 1.5.2023: 130,20 Euro
 
-Anm. 10: 260,10 Euro
+Anm. 6: ab 1.1.2016: 130,10 Euro
 
-Anm. 11: 325,00 Euro
+ab 1.5.2023: 156,20 Euro
 
-Anm. 12: 433,00 Euro
+Anm. 7: ab 1.1.2016: 173,50 Euro
 
-Anm. 13: 25 963,10 Euro
+ab 1.5.2023: 208,20 Euro
 
-Anm. 14: 12 981,60 Euro
+Anm. 8: ab 1.1.2016: 195,30 Euro
 
-Anm. 15: 14,90 Euro
+ab 1.5.2023: 234,40 Euro
 
-Anm. 16: 29,20 Euro)
+Anm. 9: ab 1.1.2016: 216,80 Euro
+
+ab 1.5.2023: 260,20 Euro
+
+Anm. 10: ab 1.1.2016: 260,10 Euro
+
+ab 1.5.2023: 312,20 Euro
+
+Anm. 11: ab 1.1.2016: 325,00 Euro
+
+ab 1.5.2023: 390,00 Euro
+
+Anm. 12: ab 1.1.2016: 433,00 Euro
+
+ab 1.5.2023: 519,60 Euro
+
+Anm. 13: ab 1.1.2016: 25 963,10 Euro
+
+ab 1.5.2023: 31 155,80 Euro
+
+Anm. 14: ab 1.1.2016: 12 981,60 Euro
+
+ab 1.5.2023: 15 578,00 Euro
+
+Anm. 15: ab 1.1.2016: 14,90 Euro
+
+ab 1.5.2023: 17,90 Euro
+
+Anm. 16: ab 1.1.2016: 29,20 Euro
+
+ab 1.5.2023: 35,10 Euro)
 
 ### Tarifpost 4
 
-I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträge nach dem Mediengesetz:
+I. ) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträge nach dem Mediengesetz:
 
 - 1. für Anklagen
 
@@ -696,7 +830,7 @@ für die erste halbe Stunde die für Anklagen (Anträge nach Z 2) festgesetzte E
 
 für die erste halbe Stunde das Eineinhalbfache der für Anklagen (Anträge nach Z 2) festgesetzten Entlohnung, für jede weitere, wenn auch nur begonnene halbe Stunde die Hälfte dieser Entlohnung;
 
-II.) für die Vertretung von Privatbeteiligten:
+II. ) für die Vertretung von Privatbeteiligten:
 
 - a) bei Vergehen, die in die Zuständigkeit der Bezirksgerichte fallen:
 
@@ -718,17 +852,25 @@ Anmerkungen zu Tarifpost 4:
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 153,80 Euro
 
-Anm. 1: 153,80 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 184,60 Euro
 
-Anm. 2: 256,30 Euro
+Anm. 2: ab 1.1.2016: 256,30 Euro
 
-Anm. 3: 7,60 Euro
+ab 1.5.2023: 307,60 Euro
 
-Anm. 4: 14,90 Euro
+Anm. 3: ab 1.1.2016: 7,60 Euro
 
-Anm. 5: 29,20 Euro)
+ab 1.5.2023: 9,20 Euro
+
+Anm. 4: ab 1.1.2016: 14,90 Euro
+
+ab 1.5.2023: 17,90 Euro
+
+Anm. 5: ab 1.1.2016: 29,20 Euro
+
+ab 1.5.2023: 35,10 Euro)
 
 ### Tarifpost 5
 
@@ -756,23 +898,37 @@ jedoch nie mehr als 69,60 Euro. (Anm. 8)
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 3,50 Euro
 
-Anm. 1: 3,50 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 4,20 Euro
 
-Anm. 2: 4,60 Euro
+Anm. 2: ab 1.1.2016: 4,60 Euro
 
-Anm. 3: 5,20 Euro
+ab 1.5.2023: 5,60 Euro
 
-Anm. 4: 6,20 Euro
+Anm. 3: ab 1.1.2016: 5,20 Euro
 
-Anm. 5: 7,60 Euro
+ab 1.5.2023: 6,30 Euro
 
-Anm. 6: 9,00 Euro
+Anm. 4: ab 1.1.2016: 6,20 Euro
 
-Anm. 7: 2,70 Euro
+ab 1.5.2023: 7,50 Euro
 
-Anm. 8: 87,10 Euro)
+Anm. 5: ab 1.1.2016: 7,60 Euro
+
+ab 1.5.2023: 9,20 Euro
+
+Anm. 6: ab 1.1.2016: 9,00 Euro
+
+ab 1.5.2023: 10,80 Euro
+
+Anm. 7: ab 1.1.2016: 2,70 Euro
+
+ab 1.5.2023: 3,30 Euro
+
+Anm. 8: ab 1.1.2016: 87,10 Euro
+
+ab 1.5.2023: 104,60 Euro)
 
 ### Tarifpost 6
 
@@ -786,7 +942,9 @@ Als Entlohnung für die Information aus den Akten oder mit der Partei gebührt �
 
 (___________
 
-Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro)
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro
+
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 208,20 Euro)
 
 ### Tarifpost 7
 
@@ -798,11 +956,13 @@ Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro)
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 173,50 Euro
 
-Anm. 1: 173,50 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 208,20 Euro
 
-Anm. 2: 346,70 Euro)
+Anm. 2: ab 1.1.2016: 346,70 Euro
+
+ab 1.5.2023: 416,10 Euro)
 
 ### Tarifpost 8
 
@@ -842,25 +1002,41 @@ Sehr kurze Mitteilungen im Fernsprechwege, mit Ausschluß von Rechtsbelehrungen,
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 12,30 Euro
 
-Anm. 1: 12,30 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 14,80 Euro
 
-Anm. 2: 17,90 Euro
+Anm. 2: ab 1.1.2016: 17,90 Euro
 
-Anm. 3: 23,70 Euro
+ab 1.5.2023: 21,50 Euro
 
-Anm. 4: 29,20 Euro
+Anm. 3: ab 1.1.2016: 23,70 Euro
 
-Anm. 5: 43,70 Euro
+ab 1.5.2023: 28,50 Euro
 
-Anm. 6: 9,20 Euro
+Anm. 4: ab 1.1.2016: 29,20 Euro
 
-Anm. 7: 4,90 Euro
+ab 1.5.2023: 35,10 Euro
 
-Anm. 8: 577,40 Euro
+Anm. 5: ab 1.1.2016: 43,70 Euro
 
-Anm. 9: 231,10 Euro)
+ab 1.5.2023: 52,50 Euro
+
+Anm. 6: ab 1.1.2016: 9,20 Euro
+
+ab 1.5.2023: 11,10 Euro
+
+Anm. 7: ab 1.1.2016: 4,90 Euro
+
+ab 1.5.2023: 5,90 Euro
+
+Anm. 8: ab 1.1.2016: 577,40 Euro
+
+ab 1.5.2023: 692,90 Euro
+
+Anm. 9: ab 1.1.2016: 231,10 Euro
+
+ab 1.5.2023: 277,40 Euro)
 
 ### Tarifpost 9
 
@@ -888,8 +1064,10 @@ Anmerkungen zu Tarifpost 9:
 
 (___________
 
-gemäß BGBl. II Nr. 393/2015 ab 1.1.2016:
+Anm. 1: gemäß BGBl. II Nr. 393/2015 ab 1.1.2016: 14,90 Euro
 
-Anm. 1: 14,90 Euro
+gemäß BGBl. II Nr. 131/2023 ab 1.5.2023: 17,90 Euro
 
-Anm. 2: 28,20 Euro)
+Anm. 2: ab 1.1.2016: 28,20 Euro
+
+ab 1.5.2023: 33,90 Euro)
