@@ -146,11 +146,11 @@
 
 | Bäckerei | 3 | Backtechnologie | 1. 2. 3. | voll voll halb |
 
-| Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 1. 2. | voll halb |
+| Konditorei (Zuckerbäckerei) | 1. 2. | voll halb |
 
 | Backtechnologie (Ausbildungsversuch) | 3,5 | Bäckerei | 1. 2. 3. | voll voll voll |
 
-| Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 1. 2. | voll halb |
+| Konditorei (Zuckerbäckerei) | 1. 2. | voll halb |
 
 | Bankkaufmann/ Bankkauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
@@ -288,13 +288,15 @@
 
 | – Schwerpunkt Korrosionsschutz | 1. | voll |
 
-| Vergolder und Staffierer/Vergolderin und Staffiererin | 1. | voll |
+| Vergolden und Staffieren | 1. | voll |
 
 | Betonbau | 3 | Bautechnische Assistenz | 1. | voll |
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. 3. | voll voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
+
+| 2. | voll |
 
 | Brunnen- und Grundbau | 1. | voll |
 
@@ -322,7 +324,9 @@
 
 | Betonbau | 1. 2. 3. | voll voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
+
+| 2. | voll |
 
 | Hochbau | 1. 2. | voll voll |
 
@@ -340,7 +344,9 @@
 
 | Betonbau | 1. 2. 3. | voll voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
+
+| 2. | voll |
 
 | Hochbau | 1. 2. | voll voll |
 
@@ -358,23 +364,39 @@
 
 | Zimmereitechnik | 1. | voll |
 
-| Betonfertigungstechnik | 3 | Betonbau | 1. | voll |
+| Betonfertigteiltechnik | 3 | Betonbau | 1. | voll |
 
-| Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. | voll |
+| 2. | voll |
+
+| Betonbauspezialist / Betonbau-spezialistin – Konstruktiver Betonbau | 1. | voll |
+
+| – Stahlbetonhochbau | 1. | voll |
+
+| 2. | voll |
 
 | Hochbau | 1. | voll |
 
-| Maurer/Maurerin | 1. | voll |
+| Hochbauspezialist / Hochbau-spezialistin |
 
-| Physiklaborant/Physiklaborantin | 1. | voll |
+| – Neubau | 1. | voll |
 
-| Prozesstechnik | 1. | voll |
+| – Sanierung | 1. | voll |
+
+| Maurer / Maurerin | 1. | voll |
 
 | Tiefbau | 1. | voll |
 
-| Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau | 1. | voll |
+| Tiefbauspezialist / Tiefbauspe-zialistin |
 
-| Transportbetontechnik | 1. 2. | voll voll |
+| – Baumaschinenbetrieb | 1. | voll |
+
+| – Siedlungswasserbau | 1. | voll |
+
+| – Verkehrswegebau | 1. | voll |
+
+| Transportbetontechnik | 1. | voll |
+
+| 2. | voll |
 
 | Betriebsdienstleister/ Betriebsdienstleisterin | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
@@ -519,8 +541,6 @@
 | Maurer/Maurerin | 1. | voll |
 
 | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. | voll |
-
-| Bonbon- und Konfektmacher/Bonbon- und Konfektmacherin | 2 | Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 1. 2. | voll ½ |
 
 | Bootbauer/Bootbauerin | 3 | Kunststoffformgebung | 1. | voll |
 
@@ -885,6 +905,12 @@
 | Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. | voll |
 
 | Metalltechnik | 1. | voll |
+
+| Chocolatier/Chocolatière | 3 | Konditorei (Zuckerbäckerei) | 1. | voll |
+
+| 2. | halb |
+
+| Lebensmitteltechnik | 1. | voll |
 
 | Dachdecker/ Dachdeckerin | 3 | Spengler/Spenglerin | 1. | voll |
 
@@ -1718,7 +1744,7 @@
 
 | Koch/Köchin | 1. 2. 3. | voll voll voll |
 
-| Konditor (Zuckerbäcker)/Konditorin (Zuckerbäckerin) | 1. | voll |
+| Konditorei (Zuckerbäckerei) | 1. | voll |
 
 | Restaurantfachmann/Restaurantfachfrau | 1. 2. 3. | voll voll voll |
 
@@ -1777,8 +1803,6 @@
 | Hohlglasveredler – Gravur Hohlglasveredler – Gravur | 1. | voll |
 
 | Hohlglasveredler – Kugeln Hohlglasveredler – Kugeln | 1. | voll |
-
-| Kristallschleiftechnik | 1. | voll |
 
 | Glasverfahrenstechnik (Ausbildungsversuch) | 3,5 | Glasbautechnik | 1. | voll |
 
@@ -1900,7 +1924,7 @@
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
 
 | Brunnen- und Grundbau | 1. | voll |
 
@@ -1936,6 +1960,8 @@
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
 
+| Betonfertigteiltechnik | 1. | voll |
+
 | Fertigteilhausbau | 1. | voll |
 
 | Hochbau | 1. 2. 3. | voll voll voll |
@@ -1957,6 +1983,8 @@
 | Betonbau | 1. 2. | voll voll |
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+
+| Betonfertigteiltechnik | 1. | voll |
 
 | Hochbau | 1. 2. 3. | voll voll voll |
 
@@ -2556,17 +2584,17 @@
 
 | Hotel- und Restaurantfachmann/ Hotel- und Restaurantfachfrau | 1. 2. | voll voll |
 
-| Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 1. | voll |
+| Konditorei (Zuckerbäckerei) | 1. | voll |
 
 | Restaurantfachmann/Restaurantfachfrau | 1. | voll |
 
 | Systemgastronomiefachkraft | 1. | voll |
 
-| Konditor (Zuckerbäcker)/ Konditorin (Zuckerbäckerin) | 3 | Bäckerei | 1. 2. | voll ½ |
+| Konditorei (Zuckerbäckerei) | 3 | Bäckerei | 1. 2. | voll ½ |
 
 | Backtechnologie | 1. 2. | voll ½ |
 
-| Bonbon- und Konfektmacher/Bonbon- und Konfektmacherin | 1. 2. | voll ½ |
+| Chocolatier/Chocolatière | 1. 2. | voll ½ |
 
 | Gastronomiefachmann/Gastronomiefachfrau | 1. | voll |
 
@@ -2627,8 +2655,6 @@
 | Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
 
 | Kraftfahrzeugtechnik | 1. | voll |
-
-| Kristallschleiftechnik | 1. 2. | voll voll |
 
 | Land- und Baumaschinentechnik | 1. 2. | voll voll |
 
@@ -2828,12 +2854,6 @@
 
 | Metalltechnik | 1. | voll |
 
-| Kristallschleiftechnik | 3 | Glasmacherei | 1. | voll voll voll |
-
-| Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. 2. | voll voll |
-
-| Prozesstechnik | 1. 2. 3. | voll voll voll |
-
 | Kupferschmied | 3 | Spengler/Spenglerin | 1. 2. | voll voll |
 
 | Kunststoffformgebung | 3 | Bootbauer/Bootbauerin | 1. | voll |
@@ -2910,6 +2930,8 @@
 
 | Lebensmitteltechnik | 3,5 | Brau- und Getränketechnik | 1. | voll |
 
+| Chocolatier/Chocolatière | 1. | voll |
+
 | Destillateur/Destillateurin | 1. | voll |
 
 | Fertigungsmesstechnik | 1. | voll |
@@ -2930,7 +2952,7 @@
 
 | Verfahrenstechnik für die Getreidewirtschaft | 1. | voll |
 
-| Lebzelter und Wachszieher/Lebzelterin und Wachszieherin | 2 | Konditor (Zuckerbäcker)/Konditorin (Zuckerbäckerin) | 1. 2. | voll ½ |
+| Lebzelter und Wachszieher/Lebzelterin und Wachszieherin | 2 | Konditorei (Zuckerbäckerei) | 1. 2. | voll ½ |
 
 | Luftfahrzeugtechnik | 3,5 | Elektrotechnik | 1. | voll |
 
@@ -2956,17 +2978,17 @@
 
 | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. | voll |
 
-| Vergolder und Staffierer/Vergolderin und Staffiererin | 1. | voll |
+| Vergolden und Staffieren | 1. | voll |
 
 | Maskenbildner/ Maskenbildnerin (Ausbildungsversuch) | 3 | Friseur (Stylist)/Friseurin (Stylistin) | 1. | voll |
 
-| Masseur/Masseurin | 2 | Fußpfleger/Fußpflegerin | 1. | voll |
+| Masseur/Masseurin | 3 | Fußpfleger/Fußpflegerin | 1. | voll |
 
 | Kosmetiker/Kosmetikerin | 1. | voll |
 
 | Maurer/Maurerin | 3 | Betonbau | 1. 2. | voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
 
@@ -3562,9 +3584,7 @@
 
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 
-| Physiklaborant | 3,5 | Betonfertigungstechnik | 1. | voll |
-
-| Labortechnik | 1. | voll |
+| Physiklaborant | 3,5 | Labortechnik | 1. | voll |
 
 | Transportbetontechnik | 1. 2. | voll voll |
 
@@ -3582,9 +3602,7 @@
 
 | Schädlingsbekämpfer | 1. | voll |
 
-| Prozesstechnik | 3,5 | Betonfertigungstechnik | 1. | voll |
-
-| Brau- und Getränketechnik | 1. | voll |
+| Prozesstechnik | 3,5 | Brau- und Getränketechnik | 1. | voll |
 
 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 
@@ -3597,8 +3615,6 @@
 | Glasverfahrenstechnik | 1. 2. | voll voll |
 
 | Holztechnik | 1. | voll |
-
-| Kristallschleiftechnik | 1. 2. 3. | voll voll voll |
 
 | Konstrukteur/ Konstrukteurin – Schwerpunkt Maschinenbautechnik – Schwerpunkt Metallbautechnik | 1. 1. | voll voll |
 
@@ -4030,8 +4046,6 @@
 
 | Steinmetz/Steinmetzin | 1. 2. 3. | voll voll voll |
 
-| Stempelerzeuger und Flexograf | 2 | – | – |
-
 | Steuerassistenz | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 
 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
@@ -4178,7 +4192,7 @@
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
 
 | Brunnen- und Grundbau | 1. | voll |
 
@@ -4228,7 +4242,7 @@
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
 
-| Betonfertigungstechnik | 1. | voll |
+| Betonfertigteiltechnik | 1. | voll |
 
 | Brunnen- und Grundbau | 1. | voll |
 
@@ -4253,6 +4267,8 @@
 | Betonbau | 1. 2. | voll voll |
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. 2. | voll voll |
+
+| Betonfertigteiltechnik | 1. | voll |
 
 | Brunnen- und Grundbau | 1. | voll |
 
@@ -4320,7 +4336,7 @@
 
 | Betonbauspezialist/Betonbauspezialistin – Konstruktiver Betonbau – Stahlbetonhochbau | 1. | voll |
 
-| Betonfertigungstechnik | 1. 2. | voll voll |
+| Betonfertigteiltechnik | 1. 2. | voll voll |
 
 | Hochbau | 1. | voll |
 
@@ -4346,7 +4362,7 @@
 
 | Verfahrenstechnik für die Getreidewirtschaft | 3 | Lebensmitteltechnik | 1. | voll |
 
-| Vergolder und Staffierer | 3 | Beschriftungsdesign und Werbetechnik | 1. | voll |
+| Vergolden und Staffieren | 3 | Beschriftungsdesign und Werbetechnik | 1. | voll |
 
 | Maler und Beschichtungstechniker/ Malerin und Beschichtungstechnikerin | 1. | voll |
 
