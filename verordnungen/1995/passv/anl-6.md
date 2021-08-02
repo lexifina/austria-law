@@ -1,3 +1,3 @@
 ### Anlage F
 
-/Dokumente/Bundesnormen/NOR40116039/image001.png
+/Dokumente/Bundesnormen/NOR40236446/image001.png
