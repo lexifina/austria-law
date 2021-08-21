@@ -1,145 +1,81 @@
-### ANLAGE D
+### Anlage D
 
-| Emissionsbegrenzungen gemäß § 1 Abs. 4 (Aluminiummetallherstellung und -verarbeitung) |
+## Emissionsbegrenzungen gemäß § 1 Abs. 4 (Aluminiummetallherstellung und -verarbeitung)
 
-| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine öffentliche Kanalisation |
+| I) Anforderungen an Einleitungen in ein Fließgewässer | II) Anforderungen an Einleitungen in eine Öffentliche Kanalisation |
 
 | D.1 Allgemeine Parameter |
 
-| 1. | Temperatur | 30 ºC | 35 ºC |
+| Temperatur | 30 ºC | 35 ºC |
 
-| 2. | Fischeitoxizität | 4 | keine Beeinträchtigungen |
+| Fischeitoxizität GF,Ei a) | 4 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
-| GF,Ei a) | der biologischen |
+| Abfiltrierbare Stoffe b) | 50 mg/L | 250 mg/L |
 
-| Abbauvorgänge |
-
-| 3. | Abfiltrierbare | 50 mg/l | 250 mg/l |
-
-| Stoffe |
-
-| b) |
-
-| 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| pH-Wert | 6,5–8,5 | 6,5–9,5 |
 
 | D.2 Anorganische Parameter |
 
-| 5. | Aluminium | 0,02 kg/t | 0,02 kg/t |
+| Aluminium ber. als Al c) | 0,02 kg/t | 0,02 kg/t |
 
-| ber. als Al |
+| Blei ber. als Pb | 0,5 mg/L | 0,5 mg/L |
 
-| c) |
+| Chrom – Gesamt ber. als Cr | 0,5 mg/L | 0,5 mg/L |
 
-| 8. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Cobalt ber. als Co | 1,0 mg/L | 1,0 mg/L |
 
-| ber. als Pb |
+| Kupfer ber. als Cu | 0,5 mg/L | 0,5 mg/L |
 
-| 10. | Chrom-Gesamt | 0,5 mg/l | 0,5 mg/l |
+| Mangan ber. als Mn | 1,0 mg/L | 1,0 mg/L |
 
-| ber. als Cr |
+| Nickel ber. als Ni | 0,5 mg/L | 0,5 mg/L |
 
-| 12. | Cobalt | 1,0 mg/l | 1,0 mg/l |
+| Zink ber. als Zn | 2,0 mg/L | 2,0 mg/L |
 
-| ber. als Co |
+| Chlor – Freies Chlor ber. als Cl2 d) | 0,5 mg/L e) | 0,5 mg/L e) |
 
-| 14. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Ammonium ber. als N | 10 mg/L | 10 mg/L |
 
-| ber. als Cu |
+| Cyanid – leicht freisetzbar ber. als CN f) | 0,1 mg/L | 0,1 mg/L |
 
-| 15. | Mangan | 1,0 mg/l | 1,0 mg/l |
+| Fluorid ber. als F c) | 0,3 kg/t | 0,3 kg/t |
 
-| ber. als Mn |
+| Phosphor – Gesamt ber. als P | 1,0 mg/L | – |
 
-| 17. | Nickel | 0,5 mg/l | 0,5 mg/l |
+| Sulfat ber. als SO4 | – | g) |
 
-| ber. als Ni |
-
-| 23. | Zink | 2,0 mg/l | 2,0 mg/l |
-
-| ber. als Zn |
-
-| 25. | Freies Chlor | 0,5 mg/l | 0,5 mg/l |
-
-| ber. als Cl2 | e) | e) |
-
-| d) |
-
-| 26. | Ammonium | 10 mg/l | 10 mg/l |
-
-| ber. als N |
-
-| 27. | Cyanid,leicht | 0,1 mg/l | 0,1 mg/l |
-
-| freisetzbar |
-
-| ber. als CN |
-
-| f) |
-
-| 28. | Fluorid | 0,3 kg/t | 0,3 kg/t |
-
-| ber. als F |
-
-| c) |
-
-| 30. | Gesamt- | 1,0 mg/l | - |
-
-| Phosphor |
-
-| ber. als P |
-
-| 31. | Sulfat | - | g) |
-
-| ber. als SO4 |
-
-| 33. | Sulfit | 1,0 mg/l | 10 mg/l |
-
-| ber. als SO3 |
+| Sulfit ber. als SO3 | 1,0 mg/L | 10 mg/L |
 
 | D.3 Organische Parameter |
 
-| 34. | Chem. Sauer- | 0,5 kg/t | 0,5 kg/t |
+| Gesamter organisch gebundener Kohlenstoff TOC ber. als C c), h) | 0,17 kg/t |
 
-| stoffbedarf, CSB |
+| Chemischer Sauerstoffbedarf CSB ber. als O2 c), h) | 0,5 kg/t |
 
-| ber. als O2 |
+| Adsorbierbare organisch gebundene Halogene | 1,0 mg/L | 1,0 mg/L |
 
-| c), h) |
+| AOX ber. als Cl i) |
 
-| 35. | Adsorb. org. geb. | 1,0 mg/l | 1,0 mg/l |
+| Kohlenwasserstoff-Index c) | 0,05 kg/t | 0,05 kg/t |
 
-| Halogene, (AOX) |
-
-| ber. als Cl |
-
-| i) |
-
-| 36. | Kohlenwasserstoff-Index | 0,05 kg/t | 0,05 kg/t |
-
-| c) |
-
-| 38. | Hexachlorbenzol | 0,003 mg/l | 0,003 mg/l |
-
-| (HCB) | 0,3 mg/t | 0,3 mg/t |
-
-| j) |
+| Hexachlorbenzol HCB j) | 0,003 mg/L 0,3 mg/t | 0,003 mg/L 0,3 mg/t |
 
 - a) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- c) Der Emissionswert bezieht sich auf die Tonne installierte Produktionskapazität für Aluminium, Aluminiumlegierung oder Aluminiumhalbzeug (§ 1 Abs. 8).
+- c) Die Emissionsbegrenzung bezieht sich auf die Tonne installierte Produktionskapazität für Aluminium, Aluminiumlegierung oder Aluminiumhalbzeug (§ 1 Abs. 4).
 
-- d) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
+- d) Die Festlegung für den Parameter Chlor-Freies Chlor erübrigt eine Festlegung für den Parameter Chlor-Gesamtchlor.
 
-- e) Die Anforderung ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 einzuhalten; im Gesamtabwasser eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 darf kein Freies Chlor bestimmbar sein.
+- e) Die Anforderung ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 Z 2 einzuhalten; im Gesamtabwasser eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 Z 2 darf kein Freies Chlor bestimmbar sein.
 
-- f) Der Emissionswert ist im Abwasserteilstrom aus der Ofenausbruchlaugung einzuhalten.
+- f) Die Emissionsbegrenzung ist im Abwasserteilstrom aus der Ofenausbruchlaugung einzuhalten.
 
-- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
+- g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 
-- h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- h) Die Festlegung für die Parameter TOC und CSB erübrigt eine Festlegung für den Parameter BSB5. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 
-- i) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Die Anforderung ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 einzuhalten.
+- i) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX. Die Anforderung ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 Z 2 einzuhalten.
 
-- j) Die Anforderung für Hexachlorbenzol ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 8 Z 2 einzuhalten. Der Emissionswert für die spezifische Fracht ist zusätzlich zum Emissionswert für die Konzentration vorzuschreiben; er bezieht sich auf die Tonne installierte Raffinationskapazität für Aluminiummetall oder -legierung mit Chlor oder chlorabspaltenden Substanzen.
+- j) Die Anforderung für Hexachlorbenzol ist im Abwasserteilstrom aus der Abluftreinigung der Chlorraffination eines Betriebes oder einer Anlage gemäß § 1 Abs. 4 Z 2 einzuhalten. Die Emissionsbegrenzung für die spezifische Fracht ist zusätzlich zur Emissionsbegrenzung für die Konzentration vorzuschreiben; sie bezieht sich auf die Tonne installierte Raffinationskapazität für Aluminiummetall oder -legierung mit Chlor oder chlorabspaltenden Substanzen.

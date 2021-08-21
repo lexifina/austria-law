@@ -1,4 +1,4 @@
-### Anlage A
+### Anlage
 
 ## Emissionsbegrenzungen gemäß § 1
 
@@ -6,172 +6,100 @@
 
 | A.1 Allgemeine Parameter |
 
-| 1. | Temperatur | 30 ºC | 35 ºC |
+| Temperatur | 30 ºC | 35 ºC |
 
-| 2. | Fischeitoxizität GF,Ei | 2 | keine Beein- |
+| Fischeitoxizität GF,Ei a) | 2 | keine Beeinträchtigungen der biologischen Abbauvorgänge |
 
-| a) | trächtigungen |
+| Abfiltrierbare Stoffe b) | 50 mg/L | 250 mg/L |
 
-| der biologischen |
-
-| Abbauvorgänge |
-
-| 3. | Abfiltrierbare Stoffe | 50 mg/l | 250 mg/l |
-
-| b) |
-
-| 4. | pH-Wert | 6,5-8,5 | 6,5-9,5 |
+| pH-Wert | 6,5–8,5 | 6,5–9,5 |
 
 | A.2 Anorganische Parameter |
 
-| 5. | Aluminium | 2,0 mg/l | durch |
+| Aluminium ber. als Al | 2,0 mg/L | durch Abfiltrierbare Stoffe begrenzt |
 
-| ber. als Al | Abfiltrierbare |
+| Arsen ber. als As | 0,1 mg/L | 0,1 mg/L |
 
-| Stoffe begrenzt |
+| Barium ber. als Ba | 5,0 mg/L | 5,0 mg/L |
 
-| 6. | Arsen | 0,1 mg/l | 0,1 mg/l |
+| Blei ber. als Pb | 0,5 mg/L | 0,5 mg/L |
 
-| ber. als As |
+| Cadmium ber. als Cd | 0,1 mg/L c), d) | 0,1 mg/L c), d) |
 
-| 7. | Barium | 5,0 mg/l | 5,0 mg/l |
+| Chrom – Gesamt ber. als Cr | 0,5 mg/L | 0,5 mg/L |
 
-| ber. als Ba |
+| Cobalt ber. als Co | 1,0 mg/L | 1,0 mg/L |
 
-| 8. | Blei | 0,5 mg/l | 0,5 mg/l |
+| Eisen ber. als Fe | 2,0 mg/L | durch Abfiltrierbare Stoffe begrenzt |
 
-| ber. als Pb |
+| Gold ber. als Au | 0,1 mg/L | 0,1 mg/L |
 
-| 9. | Cadmium | 0,1 mg/l | 0,1 mg/l |
+| Kupfer ber. als Cu | 0,5 mg/L e) | 0,5 mg/L e) |
 
-| ber. als Cd | c) | c) |
+| Nickel ber. als Ni | 0,5 mg/L | 0,5 mg/L |
 
-| 10. | Chrom-Gesamt | 0,5 mg/l | 0,5 mg/l |
+| Palladium ber. als Pd | 0,1 mg/L | 0,1 mg/L |
 
-| ber. als Cr |
+| Platin ber. als Pt | 0,1 mg/L | 0,1 mg/L |
 
-| 11. | Cobalt | 1,0 mg/l | 1,0 mg/l |
+| Quecksilber ber. als Hg | 0,01 mg/L f) | 0,01 mg/L f) |
 
-| ber. als Co |
+| Rhodium ber. als Rh | 0,1 mg/L | 0,1 mg/L |
 
-| 12. | Eisen | 2,0 mg/l | durch |
+| Selen ber. als Se | 0,1 mg/L | 0,1 mg/L |
 
-| ber. als Fe | Abfiltrierbare |
+| Silber ber. als Ag | 0,1 mg/L | 0,1 mg/L |
 
-| Stoffe begrenzt |
+| Zink ber. als Zn | 1,0 mg/L g) | 1,0 mg/L g) |
 
-| 13. | Gold | 0,1 mg/l | 0,1 mg/l |
+| Zinn ber. als Sn | 1,0 mg/L | 1,0 mg/L |
 
-| ber. als Au |
+| Chlor – Freies Chlor ber. als Cl2 h) | 0,1 mg/L | 0,1 mg/L |
 
-| 14. | Kupfer | 0,5 mg/l | 0,5 mg/l |
+| Ammonium ber. als N | 10 mg/L | i) |
 
-| ber. als Cu |
+| Chlorid ber. als Cl | durch GF,Ei begrenzt | – |
 
-| 15. | Nickel | 0,5 mg/l | 0,5 mg/l |
+| Cyanid – leicht freisetzbar ber. als CN | 0,1 mg/L | 0,1 mg/L |
 
-| ber. als Ni |
+| Nitrit ber. als N | 1,0 mg/L | 10 mg/L |
 
-| 16. | Palladium | 0,1 mg/l | 0,1 mg/l |
+| Phosphor – Gesamt ber. als P | 1,0 mg/L | – |
 
-| ber. als Pd |
+| Sulfat ber. als SO4 | – | j) |
 
-| 17. | Platin | 0,1 mg/l | 0,1 mg/l |
-
-| ber. als Pt |
-
-| 18. | Quecksilber | 0,01 mg/l | 0,01 mg/l |
-
-| ber. als Hg | d) | d) |
-
-| 19. | Rhodium | 0,1 mg/l | 0,1 mg/l |
-
-| ber. als Rh |
-
-| 20. | Selen | 0,1 mg/l | 0,1 mg/l |
-
-| ber. als Se |
-
-| 21. | Silber | 0,1 mg/l | 0,1 mg/l |
-
-| ber. als Ag |
-
-| 22. | Zink | 1,0 mg/l | 1,0 mg/l |
-
-| ber. als Zn |
-
-| 23. | Zinn | 1,0 mg/l | 1,0 mg/l |
-
-| ber. als Sn |
-
-| 24. | Freies Chlor | 0,1 mg/l | 0,1 mg/l |
-
-| ber. als Cl2 |
-
-| e) |
-
-| 25. | Ammonium | 10 mg/l | f) |
-
-| ber. als N |
-
-| 26. | Chlorid | durch GF | – |
-
-| ber. als Cl | begrenzt |
-
-| 27. | Cyanid, leicht freisetzbar | 0,1 mg/l | 0,1 mg/l |
-
-| ber. als CN |
-
-| 28. | Nitrit | 1,0 mg/l | 10 mg/l |
-
-| ber. als N |
-
-| 29. | Gesamt-Phosphor | 1,0 mg/l | – |
-
-| ber. als P |
-
-| 30. | Sulfat | – | g) |
-
-| ber. als SO4 |
-
-| 31. | Sulfid | 0,1 mg/l | 1,0 mg/l |
-
-| ber. als S |
+| Sulfid ber. als S | 0,1 mg/L | 1,0 mg/L |
 
 | A.3 Organische Parameter |
 
-| 32. | Chem. Sauerstoffbedarf, | 75 mg/l | – |
+| Gesamter organisch gebundener Kohlenstoff TOC ber. als C k) | 25 mg/L |
 
-| CSB |
+| Chemischer Sauerstoffbedarf CSB ber. als O2 k) | 75 mg/L | – |
 
-| ber. als O2 |
+| Adsorbierbare organisch gebundene Halogene AOX ber. als Cl l) | 0,5 mg/L | 0,5 mg/L |
 
-| h) |
-
-| 33. | Adsorb. org. geb. | 0,5 mg/l | 0,5 mg/l |
-
-| Halogene (AOX) |
-
-| ber. als Cl |
-
-| i) |
-
-| 34. | Kohlenwasserstoff-Index | 10 mg/l | 10 mg/l |
+| Kohlenwasserstoff-Index | 10 mg/L | 10 mg/L |
 
 - a) Der Parameter ist im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 
 - b) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 
-- c) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 2 mehr als 1,0 mg/l Cadmium, so ist er derart vorzureinigen, daß der Emissionswert von 0,1 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird.
+- c) Für IE-Richtlinien-Anlagen ist für den Parameter Cadmium eine Emissionsbegrenzung von 0,05 mg/L einzuhalten.
 
-- d) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 2 mehr als 0,1 mg/l Quecksilber, so ist er derart vorzureinigen, daß der Emissionswert von 0,01 mg/l am Ablauf der Teilstromreinigungsanlage eingehalten wird. Wird in einem Betrieb oder einer Anlage gemäß § 1 Abs. 2 neben anderen Tätigkeiten auch eine solche gemäß § 1 Abs. 2 Z 5 und 6 ausgeübt, so ist der Emissionswert auch am Abwasserteilstrom aus dieser Tätigkeit einzuhalten.
+- d) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 1 mehr als 1,0 mg/L Cadmium, so ist er derart vorzureinigen, dass die Emissionsbegrenzung am Ablauf der Teilstromreinigungsanlage eingehalten wird.
 
-- e) Die Festlegung für den Parameter Freies Chlor erübrigt eine Festlegung für den Parameter Gesamtchlor.
+- e) Für IE-Richtlinien-Anlagen ist für den Parameter Kupfer eine Emissionsbegrenzung von 0,3 mg/L einzuhalten.
 
-- f) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
+- f) Enthält ein ungereinigter Abwasserteilstrom aus einer Tätigkeit gemäß § 1 Abs. 1 mehr als 0,1 mg/L Quecksilber, so ist er derart vorzureinigen, dass die Emissionsbegrenzung von 0,01 mg/L am Ablauf der Teilstromreinigungsanlage eingehalten wird. Wird in einem Betrieb oder einer Anlage gemäß § 1 Abs. 1 neben anderen Tätigkeiten auch eine solche gemäß § 1 Abs. 1 Z 5 und 6 ausgeübt, so ist der Emissionswert auch am Abwasserteilstrom aus dieser Tätigkeit einzuhalten.
 
-- g) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+- g) Für IE-Richtlinien-Anlagen ist für den Parameter Zink eine Emissionsbegrenzung von 0,4 mg/L einzuhalten.
 
-- h) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
+- h) Die Festlegung für den Parameter Chlor-Freies Chlor erübrigt eine Festlegung für den Parameter Chlor-Gesamtchlor.
 
-- i) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
+- i) Die Emissionsbegrenzung ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
+
+- j) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
+
+- k) Die Festlegung für die Parameter TOC und CSB erübrigt eine Festlegung für den Parameter BSB5. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
+
+- l) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
