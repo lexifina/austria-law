@@ -160,7 +160,7 @@ Schulautonome Lehrplanbestimmungen haben auf das allgemeine Bildungsziel und das
 
 ### Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff:
 
-Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme des Pflichtgegenstandes „Bewegung und Sport“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
+Durch schulautonome Lehrplanbestimmungen können im Bereich der allgemeinbildenden Pflichtgegenstände, mit Ausnahme der Pflichtgegenstände „Religion“, „Ethik“ sowie „Bewegung und Sport“ Abweichungen von der Stundentafel unter Beachtung der Bildungs- und Lehraufgaben vorgenommen werden, indem die Aufteilung der Wochenstunden und die Verteilung des Lehrstoffs auf die Klassen bzw. Semester abweichend vorgenommen wird.
 
 Anstelle des Pflichtgegenstandes „Englisch“ kann eine andere lebende Fremdsprache als Pflichtgegenstand festgelegt werden. In diesem Fall beziehen sich die Bestimmungen bezüglich integriertes Fremdsprachenlernen (CLIL) auf diese lebende Fremdsprache.
 
@@ -407,6 +407,230 @@ Siehe die Bekanntmachung BGBl. II Nr. 14/2014 in der geltenden Fassung.
 ### VII. BILDUNGS- UND LEHRAUFGABEN SOWIE LEHRSTOFFE DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE
 
 ### Pflichtgegenstände
+
+### ETHIK
+
+### Bildungs- und Lehraufgabe
+
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+
+### Zentrale fachliche Konzepte
+
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+
+### Didaktische Grundsätze
+
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+
+Diskursorientierung
+
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+
+Diversitätsgebot
+
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+
+Fachdidaktische Aufbereitung
+
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+
+### Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+
+Wahrnehmen und Perspektiven einnehmen
+
+Die Schülerinnen und Schüler können
+
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+
+Analysieren und Reflektieren
+
+Die Schülerinnen und Schüler können
+
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+
+Argumentieren und Urteilen
+
+Die Schülerinnen und Schüler können
+
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+
+Interagieren und Sich-Mitteilen
+
+Die Schülerinnen und Schüler können
+
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+
+Handlungsoptionen entwickeln
+
+Die Schülerinnen und Schüler können
+
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+
+### Lehrstoff
+
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+
+1. Klasse (1. und 2. Semester):
+
+### Grundlagen: Philosophische Ethik und Menschenrechte
+
+Ethik und Moral, Freiheit und Verantwortung;
+
+Grundrechte, Kinderrechte
+
+### Soziale Beziehungen
+
+Formen von Familie, Partnerschaft und Freundschaft;
+
+Autoritäten, Vorbilder, Jugendkultur
+
+### Glück
+
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+
+### Sucht und Selbstverantwortung
+
+Suchtprävention, Abhängigkeit, Verantwortung des Einzelnen und der Gesellschaft
+
+### Natur und Wirtschaft
+
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+
+### Religion und Weltanschauung
+
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+
+Religion und Staat
+
+2. Klasse:
+
+3. Semester – Kompetenzmodul 3:
+
+### Prinzipien normativer Ethik
+
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+
+### Medien und Kommunikation
+
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+
+### Judentum, Christentum, Islam
+
+Glaubensgrundlagen, moralische Richtlinien
+
+4. Semester – Kompetenzmodul 4:
+
+### Umgang mit Tieren
+
+moralischer Status von Tieren, Tierrechte, Tierschutz
+
+### Liebe, Sexualität, Beginn des Lebens
+
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität; Reproduktion
+
+### Konflikte und Konfliktbewältigung
+
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+
+3. Klasse:
+
+5. Semester – Kompetenzmodul 5:
+
+### Grundkonzepte der Ethik
+
+Tugendethik, Pflichtethik, Nutzenethik
+
+### Menschenwürde, Menschenrechte, Menschenpflichten
+
+Entwicklung und aktuelle Situation;
+
+### Diversität und Diskriminierung:
+
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+
+### Krankheit und Gesundheit, Ende des Lebens
+
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports;
+
+Umgang mit Alter, Sterben und Tod
+
+6. Semester – Kompetenzmodul 6:
+
+### Identitäten und Moralentwicklung
+
+Konzepte von Identität, Theorien der Moralentwicklung
+
+### Wirtschaft und Technik
+
+Markt und Moral, Unternehmensethik, Technikfolgenabschätzung und -bewertung
+
+### Fernöstliche Religionen und Weltanschauungen
+
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+
+4. Klasse- Kompetenzmodul 7:
+
+7. Semester:
+
+### Sport
+
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+
+### Vertiefung
+
+Festigung und Vertiefung der Anwendungsbereiche der vorangehenden Schulstufen.
+
+8. Semester (nur in der 4-jährigen Fachschule):
+
+### Vertiefung
+
+Festigung und Vertiefung der Anwendungsbereiche der vorangehenden Schulstufen.
 
 ### DEUTSCH UND KOMMUNIKATION
 
@@ -1028,25 +1252,29 @@ Siehe die Verordnung BGBl. Nr. 37/1989 in der jeweils geltenden Fassung.
 
 ### ANGEWANDTE MATHEMATIK
 
-1. Klasse (1. und 2. Semester):
+### 1. Klasse (1. und 2. Semester):
 
-### Bildungs- und Lehraufgabe
+### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
 Bereich Zahlen und Maße
 
-- – mit natürlichen, ganzen und rationalen Zahlen rechnen;
+- – mit reellen Zahlen rechnen;
 
-- – Zahlen in Gleitkommaform angeben und mit Zehnerpotenzen rechnen;
+- – Zahlen in Gleitkommadarstellung angeben und mit Zehnerpotenzen rechnen;
 
 - – Zahlen auf die maßgebende Stelle runden;
 
+- – die Potenzgesetze verstehen;
+
 - – Maßzahlen mit Einheiten darstellen und mithilfe von Zehnerpotenzen in andere Einheiten umrechnen;
 
-- – lineare Zusammenhänge zwischen Größen erkennen und anwenden;
-
 - – Prozentrechnungen verstehen und anwenden.
+
+Bereich Funktionale Zusammenhänge
+
+- – lineare Zusammenhänge zwischen Größen erkennen und anwenden.
 
 Bereich Algebra und Geometrie
 
@@ -1064,11 +1292,15 @@ Bereich Algebra und Geometrie
 
 Bereich Zahlen und Maße:
 
-Natürliche und ganze Zahlen, Rechnen mit Brüchen, Darstellungen rationaler Zahlen (Dezimalform oder Bruch), Potenzen und Wurzeln, Überschlagsrechnungen, direkte und indirekte Proportionalität, Prozentrechnungen.
+Natürliche und ganze Zahlen, Rechnen mit Brüchen, Darstellungen rationaler Zahlen (Dezimalform oder Bruch), Potenzen und Wurzeln, Wurzeln als Potenzen mit rationalen Hochzahlen, Fixkommadarstellung, Gleitkommadarstellung, Einheiten, Überschlagsrechnungen, Prozentrechnungen.
+
+Bereich Funktionale Zusammenhänge:
+
+Direkte und indirekte Proportionalität.
 
 Bereich Algebra und Geometrie:
 
-Terme (Monome, Binome, Bruchterme), Rechengesetze, lineare Gleichungen in einer Variablen, Textgleichungen, Sätze im rechtwinkligen Dreieck, Ähnlichkeit (Strahlensätze), Trigonometrie des rechtwinkligen Dreiecks.
+Terme (Monome, Binome, Bruchterme, Rechengesetze), lineare Gleichungen in einer Variablen, Textgleichungen, Sätze im rechtwinkligen Dreieck, Ähnlichkeit (Strahlensätze), Trigonometrie des rechtwinkligen Dreiecks.
 
 2. Klasse:
 
@@ -1080,15 +1312,13 @@ Die Schülerinnen und Schüler können im
 
 Bereich Funktionale Zusammenhänge
 
-- – das rechtwinklige Koordinatensystem zur Darstellung von Punkten und Geraden benutzen;
-
-- – lineare Zusammenhänge als Funktion und in graphischer Form darstellen;
+- – Lineare Funktionen durch Funktionsgleichungen, Wertetabellen und grafisch im rechtwinkligen Koordinatensystem darstellen;
 
 - – den Zusammenhang zwischen einer linearen Funktion und einer Geraden in einem rechtwinkligen Koordinatensystem erklären;
 
 - – lineare Zusammenhänge erkennen und die passende Funktion aufstellen;
 
-- – Kreisfunktionen erklären und interpretieren.
+- – Trigonometrische Funktionen anhand des Einheitskreises erklären und interpretieren.
 
 Bereich Algebra und Geometrie
 
@@ -1100,11 +1330,11 @@ Bereich Algebra und Geometrie
 
 Bereich Funktionale Zusammenhänge:
 
-Das kartesische (rechtwinklige) Koordinatensystem, die lineare Funktion, Darstellungen der linearen Funktion, Kreisfunktionen, Anwendungen auf fachbezogene Sachverhalte.
+Kartesisches (rechtwinkliges) Koordinatensystem, lineare Funktion, Darstellungen der linearen Funktion, Trigonometrische Funktionen, Anwendungen auf fachbezogene Sachverhalte.
 
 Bereich Algebra und Geometrie:
 
-Lineare Gleichungen in zwei Variablen, Lösungsverfahren, Lösungsfälle, graphisches Lösungsverfahren, Trigonometrie des schiefwinkligen Dreiecks.
+Lineare Gleichungen in zwei Variablen, Lösungsverfahren, Lösungsfälle, graphisches Lösungsverfahren, Trigonometrie des schiefwinkligen Dreiecks, Anwendungen auf fachbezogene Sachverhalte.
 
 4. Semester – Kompetenzmodul 4:
 
@@ -1112,31 +1342,41 @@ Lineare Gleichungen in zwei Variablen, Lösungsverfahren, Lösungsfälle, graphi
 
 Die Schülerinnen und Schüler können im
 
+Bereich Zahlen und Maße
+
+- – Zahlenmenge der komplexen Zahlen erkennen und deren Elemente in der Gauß'schen Zahlenebene darstellen und interpretieren und einfache Rechnungen durchführen.
+
 Bereich Funktionale Zusammenhänge
 
-- – die quadratische Funktion graphisch in einem rechtwinkligen Koordinatensystem darstellen und die Begriffe Scheitel, Steigung und Krümmung interpretieren;
+- – die quadratische Funktion graphisch in einem rechtwinkligen Koordinatensystem darstellen und die Begriffe Scheitelpunkt und Monotonieverhalten interpretieren;
 
 - – quadratische Zusammenhänge erkennen und als Funktion darstellen.
 
 Bereich Algebra und Geometrie
 
-- – quadratische Gleichungen erkennen, lösen und den Lösungsfall angeben;
+- – quadratische Gleichungen erkennen und lösen;
 
 - – den Zusammenhang zwischen den Lösungen und der quadratischen Gleichung erklären;
 
 - – quadratische Gleichungen in ihrem Fachgebiet anwenden;
 
-- – Länge, Flächen und Rauminhalte von Körpern berechnen.
+- – Umfang und Flächeninhalt von geometrischen Figuren; Oberfläche und Rauminhalt von geometrischen Körpern berechnen.
 
 ### Lehrstoff:
 
+Bereich Zahlen und Maße:
+
+Komplexe Zahlen:
+
+Darstellung; Grundrechnungsarten.
+
 Bereich Funktionale Zusammenhänge:
 
-Quadratische Funktionen, graphische Darstellung, Bestimmung des Scheitels und der Streckung.
+Quadratische Funktionen (graphische Darstellung, Bestimmung des Scheitels sowie der Streckung und Verschiebung längs x-Achse und y-Achse).
 
 Bereich Algebra und Geometrie:
 
-Quadratische Gleichungen (Lösungsfälle inkl. komplexe Lösungen, graphische Lösung), ebene Figuren (Quadrat, Rechteck, Parallelogramm, Raute, Deltoid, Trapez), Körper (Würfel, Quader, Pyramide, Zylinder, Kegel, Kugel).
+Quadratische Gleichungen (Lösungsfälle inkl. komplexe Lösungen, graphische Lösung), ebene Figuren (Quadrat, Rechteck, Parallelogramm, Raute, Deltoid, Trapez, Kreis), Körper (Würfel, Quader, Pyramide, Zylinder, Kegel, Kugel).
 
 3. Klasse:
 
@@ -1148,17 +1388,17 @@ Die Schülerinnen und Schüler können im
 
 Bereich Funktionale Zusammenhänge
 
-- – lineares Wachstum erkennen und beschreiben;
+- – lineare Entwicklungen erkennen, beschreiben und berechnen;
 
-- – exponentielles Wachstum erkennen und beschreiben;
+- – exponentielle Entwicklungen erkennen und beschreiben;
 
-- – den Begriff des Logarithmus verstehen und anwenden.
+- – den Begriff des Logarithmus verstehen.
 
 ### Lehrstoff:
 
 Bereich Funktionale Zusammenhänge:
 
-Prozentuelle Zunahme und Abnahme, Potenzen mit rationalen Hochzahlen, die Exponentialfunktion, der Logarithmus.
+Prozentuelle Zunahme und Abnahme, Exponentialfunktion, Logarithmus.
 
 6. Semester – Kompetenzmodul 6:
 
@@ -1170,9 +1410,7 @@ Bereich Algebra und Geometrie
 
 - – Vektoren verstehen und mit ihnen rechnen;
 
-- – Linearkombinationen von Vektoren erkennen und erstellen;
-
-- – das skalare und das vektorielle Produkt interpretieren und anwenden.
+- – Linearkombinationen von Vektoren erkennen und erstellen.
 
 Bereich Stochastik
 
@@ -1184,21 +1422,19 @@ Bereich Stochastik
 
 Bereich Algebra und Geometrie:
 
-Vektoren in der Ebene und im Raum, das skalare und das vektorielle Produkt, Anwendungen aus dem Fachgebiet.
+Rechnen mit Vektoren unter Berücksichtigung der Anforderungen des Fachgebiets.
 
 Bereich Stochastik:
 
-Statistische Diagramme (Histogramme, Boxplot), Kenngrößen statistischer Daten.
+Statistische Diagramme, Kenngrößen statistischer Daten.
 
 In allen Klassen:
 
-Anwendungen aus dem Fachgebiet, Gebrauch der in der Praxis üblichen Rechenhilfsmittel.
+Anwendungen aus dem Fachgebiet, zeitgemäße Rechenhilfen einsetzen.
 
 Schularbeiten:
 
-1.-3. Klasse: eine bis zwei Schularbeit/en pro Semester, bei Bedarf auch zweistündig.
-
-### NATURWISSENSCHAFTLICHE GRUNDLAGEN
+### 1.-3. Klasse: eine bis zwei Schularbeit/en pro Semester, bei Bedarf auch zweistündig.NATURWISSENSCHAFTLICHE GRUNDLAGEN
 
 1. Klasse (1. und 2. Semester):
 
@@ -1588,19 +1824,27 @@ Beschreibungen von Produkten und Arbeitsprozessen, Berichte, Vertiefung des form
 
 ### ANGEWANDTE MATHEMATIK
 
-4. Klasse – Kompetenzmodul 7:
+4. Klasse:
 
-7. Semester:
+7. Semester– Kompetenzmodul 7:
+
+### Bildungs- und Lehraufgabe aller Bereiche:
+
+Die Schülerinnen und Schüler können
+
+- – Ergebnisse aus quantitativen Aufgabenstellungen auf dem jeweiligen Wissensstand ermitteln;
+
+- – Berechnungen mit zeitgemäßer Technologie durchführen;
+
+- – mathematische Methoden und Verfahren wiederholen sowie anwendungsbezogene Kompetenzen festigen.
+
+### Lehrstoff aller Bereiche:
+
+Anwendungen aus dem jeweiligen Fachgebiet auch unter Verwendung zeitgemäßer Technologie der Kompetenzmodule 1 bis 6.
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
-
-Bereich Zahlen und Maße
-
-- – mit reellen Zahlen rechnen;
-
-- – unterschiedliche Darstellungsformen interpretieren und anwenden.
 
 Bereich Algebra und Geometrie
 
@@ -1614,25 +1858,9 @@ Bereich Algebra und Geometrie
 
 Bereich Funktionale Zusammenhänge
 
-- – funktionale Zusammenhänge erkennen, eine Funktion aufstellen und deren Gültigkeit überprüfen;
-
-- – Kreisfunktionen darstellen und miteinander verknüpfen.
-
-Bereich Analysis
-
-- – den Differentialquotienten als Grenzwert des Differenzenquotienten interpretieren;
-
-- – lineare Näherungen von Funktionen verstehen und erstellen;
-
-- – den Begriff der Ableitung als Steigung der Tangente interpretieren;
-
-- – das Integral als Fläche unter einer Kurve interpretieren.
+- – funktionale Zusammenhänge erkennen und interpretieren sowie lineare Funktionen aufstellen.
 
 ### Lehrstoff:
-
-Bereich Zahlen und Maße:
-
-Rechnen in der Menge der reellen Zahlen, Potenzen und Wurzeln.
 
 Bereich Algebra und Geometrie:
 
@@ -1640,11 +1868,9 @@ Polynome, Bruchterme, Winkelfunktionen, lineare Gleichungen, quadratische Gleich
 
 Bereich Funktionale Zusammenhänge:
 
-Lineare Funktionen, quadratische Funktionen, Potenzfunktionen, Exponentialfunktionen, Kreisfunktionen.
+Lineare Funktionen, quadratische Funktionen, Polynomfunktionen, Potenzfunktionen, Exponentialfunktionen, Logarithmusfunktionen, trigonometrische Funktionen.
 
-Bereich Analysis:
-
-Differenzen-, Differentialquotient, Ableitungsregeln, Kurvenuntersuchungen, Integrationsregeln, Anwendungen der Integralrechnung.
+Schularbeiten im Bereich Angewandter Mathematik: eine Schularbeit, bei Bedarf mehrstündig.
 
 ### Verbindliche Übung
 
@@ -2456,11 +2682,11 @@ Die Schülerin/der Schüler verfügt über Einsicht in erste orthografische Prin
 
 Die Schülerin/der Schüler
 
-  - – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
+- – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
 
-  - – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
+- – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
 
-  - – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
+- – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
 
 Überfachliche Kompetenzen
 
