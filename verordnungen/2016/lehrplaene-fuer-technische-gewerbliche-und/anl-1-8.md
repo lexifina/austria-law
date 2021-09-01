@@ -20,7 +20,7 @@
 
 | A. | Allgemeinbildende Pflichtgegenstände |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III) |
+| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 13 | (III)/III |
 
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 18 | (I) |
 
@@ -118,6 +118,8 @@ _______________________
 
 4 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 
+5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
+
 Stundentafel der Deutschförderklasse
 
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
@@ -162,7 +164,7 @@ ______________________________
 
 | A. | Allgemeinbildende Pflichtgegenstände |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III) |
+| 1. | Religion/Ethik7 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 2 | 15 | (III)/III |
 
 | 2. | Deutsch und Kommunikation | 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 20 | (I) |
 
@@ -267,6 +269,8 @@ __________________
 5 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A. bzw. B. angeführten Pflichtgegenständen.
 
 6 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr, Einstufung wie der entsprechende Pflichtgegenstand.
+
+7 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen.
 
 Stundentafel der Deutschförderklasse
 
@@ -420,7 +424,7 @@ Siehe Anlage 1.
 
 ### A. Allgemeinbildende Pflichtgegenstände
 
-„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“ und „Angewandte Informatik“.
+„Deutsch und Kommunikation“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Angewandte Mathematik“, „Naturwissenschaftliche Grundlagen“, „Angewandte Informatik“ und „Ethik“.
 
 Siehe Anlage 1.
 
