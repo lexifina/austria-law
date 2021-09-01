@@ -32,7 +32,7 @@ Wie Anlage A.
 
 | Pflichtgegenstände (Kernbereich) | Summe Oberstufe 1 | Lehrverpflichtungsgruppe 2 |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 12 3 | (I) |
 
@@ -84,6 +84,8 @@ _______________________________
 
 - 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II);
@@ -100,7 +102,7 @@ Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterricht
 
 | Pflichtgegenstände (Kernbereich) | Summe Oberstufe 1 | Lehrverpflichtungsgruppe 2 |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 11 3 | (I) |
 
@@ -156,6 +158,8 @@ angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt we
 
 zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
 3 Mindestens zwei Wochenstunden pro Klasse.
@@ -176,7 +180,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III) |
+| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
 | Deutsch | (8) 4) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
@@ -202,7 +206,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40197917/image001.png | 3 | /Dokumente/Bundesnormen/NOR40197917/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img1is.png | 3 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img2is.png | (+2) | (IVa) |
 
 | 2 3) | 2 3) | +4 |
 
@@ -212,7 +216,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Summe der Pflichtgegenstände | (31) | 30 | 30 | 32 | 33 | 125 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40197917/image002.png |
+| /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img3is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -224,7 +228,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III) |
+| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
 | Deutsch | (8) 4) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
@@ -250,7 +254,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40197917/image001.png | 3 | /Dokumente/Bundesnormen/NOR40197917/image001.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img4is.png | 3 | /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img5is.png | (+2) | (IVa) |
 
 | 2 3) | 2 3) | +4 |
 
@@ -260,7 +264,7 @@ zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen u
 
 | Summe der Pflichtgegenstände | (31) | 32 | 28 | 31 | 32 | 123 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40197917/image002.png |
+| /Dokumente/Bundesnormen/NOR40234996/hauptdokument.img6is.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -271,6 +275,8 @@ ______________________
 *)/**) Typenbildende Pflichtgegenstände Aufbaugymnasium/Aufbaurealgymnasium.
 
 1) Am Aufbaugymnasium Latein, am Aufbaurealgymnasium alternativ.
+
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2) Am Aufbaugymnasium.
 

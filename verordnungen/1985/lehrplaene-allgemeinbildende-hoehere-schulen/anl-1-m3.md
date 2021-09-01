@@ -60,9 +60,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 3) | /Dokumente/Bundesnormen/NOR40207252/image001.png | 7-12 | (IVa) |
-
-| Textiles Werken 3) |
+| Technisches und textiles Werken | 7-12 | IV |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
@@ -84,7 +82,7 @@ _____________________
 
 2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-3) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 31, BGBl. II Nr. 337/2017)
 
 4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -126,7 +124,7 @@ Wie Anlage A für das Realgymnasium.
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2 3) Textiles Werken 2 3) | /Dokumente/Bundesnormen/NOR40207252/image002.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -142,7 +140,7 @@ ________________________
 
 1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-2) Alternative Pflichtgegenstände.
+(Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 33, BGBl. II Nr. 337/2017)
 
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht der Pflichtgegenstände.
 
@@ -186,7 +184,7 @@ ______________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | 9. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| Religion/Ethik1) | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 
 | Deutsch | 3 | 2 | 3 | 2 | 3 | 13 | (I) |
 
@@ -219,6 +217,8 @@ ______________________
 ____________________
 
 *) Typenbildender Pflichtgegenstand.
+
+1) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 ### b) FREIGEGENSTÄNDE
 

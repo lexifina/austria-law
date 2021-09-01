@@ -58,7 +58,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40207236/image001.png | - | - | 10+102a) | IV |
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40234975/image001.png | - | - | 10+102a) | IV |
 
 | Textiles Werken | IV |
 
@@ -126,7 +126,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40207236/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40234975/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 
 | Textiles Werken 2) | - | - |
 
@@ -186,7 +186,7 @@ _______________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8 Kl. | 9. Kl. |
 
-| Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| Religion/Ethik1) | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 
 | Deutsch | 3 | 3 | 2 | 3 | 3 | 14 | (I) |
 
@@ -212,7 +212,7 @@ _______________________
 
 | Informatik | 2 | - | - | - | - | 2 | II |
 
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40207236/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40234975/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 
 | Bildnerische Erziehung |
 
@@ -220,7 +220,7 @@ _______________________
 
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40207236/image002.png |
+| /Dokumente/Bundesnormen/NOR40234975/image002.png |
 
 | b) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -229,6 +229,8 @@ _______________________
 _______________________
 
 *) Alternative Pflichtgegenstände
+
+1) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 | b) Wahlpflichtgegenstände | Wochenstunden | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 
@@ -242,7 +244,7 @@ _______________________
 
 | bb) Zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände: |
 
-| Religion | - | - | (2) | 2 | 4/2 | (III) |
+| Religion/Ethik | - | - | (2) | 2 | 4/2 | (III)/III |
 
 | Deutsch | - | - | (2) | 2 | 4/2 | (I) |
 

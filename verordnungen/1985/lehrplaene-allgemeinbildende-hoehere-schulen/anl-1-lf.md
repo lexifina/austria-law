@@ -36,7 +36,7 @@ Wie Lehrplan des Gymnasiums.
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik2) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 3 | 2 | 3 | 3 | 12 | (I) |
 
@@ -64,7 +64,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40214228/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40214228/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234981/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234981/image001.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -72,7 +72,7 @@ Wie Lehrplan des Gymnasiums.
 
 | Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40214228/image002.png |
+| /Dokumente/Bundesnormen/NOR40234981/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -83,6 +83,8 @@ _________________
 *) Typenbildender Pflichtgegenstand.
 
 1) Alternative Pflichtgegenstände.
+
+2) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 ### bb) Wahlpflichtgegenstände:
 

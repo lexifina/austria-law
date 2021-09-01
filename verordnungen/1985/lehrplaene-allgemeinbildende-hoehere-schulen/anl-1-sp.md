@@ -58,7 +58,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40207254/image001.png | 3-6 | IV |
+| Technisches und textiles Werken | 3-6 | IV |
 
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 
@@ -80,7 +80,7 @@ ___________________
 
 2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-3) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 35, BGBl. II Nr. 337/2017)
 
 4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -126,7 +126,7 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) 3) Textiles Werken 2) 3) | /Dokumente/Bundesnormen/NOR40207254/image001.png | 2 | 2 | 4 | IV |
+| Technisches und textiles Werken | 2 | 2 | – | – | 4 | IV |
 
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 
@@ -142,7 +142,7 @@ ________________________________
 
 1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 
-2) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 37, BGBl. II Nr. 337/2017)
 
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
@@ -190,7 +190,7 @@ ________________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik2) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
@@ -214,7 +214,7 @@ ________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40207254/image002.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40207254/image002.png | +1 | (IVa) |
+| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40234979/image001.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40234979/image001.png | +1 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 2 |
 
@@ -224,7 +224,7 @@ ________________________
 
 | Summe der Pflichtgegenstände | 33 | 30 | 33 | 33 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40207254/image003.png |
+| /Dokumente/Bundesnormen/NOR40234979/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -238,7 +238,7 @@ _________________________
 
 1a) In der 7. und 8. Klasse jedoch II
 
-2) Als alternativer Pflichtgegenstand.
+2) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 bb) Wahlpflichtgegenstände:
 
@@ -304,7 +304,7 @@ Wie Lehrplan des Gymnasiums, Anlage A.
 
 Wie Lehrplan des Gymnasiums, Anlage A.
 
-### WERKERZIEHUNG
+### TECHNISCHES UND TEXTILES WERKEN
 
 Wie Lehrplan des Gymnasiums, Anlage A.
 

@@ -34,7 +34,7 @@ Wie Anlage A.
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | 9. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| Religion/Ethik1) | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 
 | Deutsch | 3 | 3 | 2 | 2 | 3 | 13 | (I) |
 
@@ -67,6 +67,8 @@ Wie Anlage A.
 ___________________________
 
 *) Typenbildender Pflichtgegenstand.
+
+1) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 ### b) FREIGEGENSTÄNDE
 

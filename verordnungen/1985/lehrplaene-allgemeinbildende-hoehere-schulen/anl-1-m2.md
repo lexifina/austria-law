@@ -52,9 +52,9 @@ Wie Anlage A.
 
 | Physik | 5-9 | (III) |
 
-| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40207250/image001.png | 30 3) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40234977/image001.png | 30 3) | (IVa) IV (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40207250/image002.png | 7-12 | IV |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 12-16 | (IVa) |
 
@@ -80,7 +80,7 @@ ___________________________
 
 3) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 1. und 2. Klasse: jeweils 7, 3. und 4. Klasse: jeweils 8 Wochenstunden.
 
-4) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 27, BGBl. II Nr. 337/2017)
 
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -118,9 +118,9 @@ Wie Anlage A.
 
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
 
-| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40207250/image001.png | 30 2) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40234977/image001.png | 30 2) | (IVa) IV (IVa) |
 
-| Technisches Werken 3) Textiles Werken 3) | /Dokumente/Bundesnormen/NOR40207250/image003.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -138,7 +138,7 @@ ____________________
 
 2) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 1. und 2. Klasse: jeweils 7, 3. und 4. Klasse: jeweils 8 Wochenstunden.
 
-3) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 29, BGBl. II Nr. 337/2017)
 
 4) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
@@ -182,7 +182,7 @@ _______________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik3) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 3 | 3 | 33 | 3 | 12 | (I) |
 
@@ -216,7 +216,7 @@ _______________________
 
 | Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
 
-| /Dokumente/Bundesnormen/NOR40207250/image004.png |
+| /Dokumente/Bundesnormen/NOR40234977/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -229,6 +229,8 @@ ___________________
 1) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 5. und 6. Klasse: jeweils 8, 7. Klasse: 7, 8. Klasse: 6 Wochenstunden.
 
 2) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
+
+3) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 ### bb) Wahlpflichtgegenstände
 

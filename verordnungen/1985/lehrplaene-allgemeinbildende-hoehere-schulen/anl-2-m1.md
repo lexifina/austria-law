@@ -28,7 +28,7 @@ Wie Anlage A.
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik4) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
 
@@ -52,7 +52,7 @@ Wie Anlage A.
 
 | 1) | 1) | 1) | 1) | I |
 
-| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40207256/image001.png | (IVa) 3) |
+| Musikerziehung *) | 4/4/2/– | 5/5/2/– | 4/4/2/– | 3/3/2/– | /Dokumente/Bundesnormen/NOR40234983/hauptdokument.img1is.png | (IVa) 3) |
 
 | Instrumentalmusik und Gesang *) | 2/–/–/– | 2/–/–/– | 2/–/–/– | 2/–/–/– | 24 2) | IV |
 
@@ -66,7 +66,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 35 | 30 | 32 | 33 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40207256/image002.png |
+| /Dokumente/Bundesnormen/NOR40234983/hauptdokument.img2is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -81,6 +81,8 @@ _________________________
 2) Summe in der 5. und 7. Klasse jeweils 6, in der 6. Klasse 7 und in der 8. Klasse 5 Wochenstunden.
 
 3) In der Schwerpunktform 7. und 8. Klasse jedoch (IV b).
+
+4) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 Im übrigen wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalunterricht bzw. mit Bildnerischem Gestalten und Werkerziehung.
 

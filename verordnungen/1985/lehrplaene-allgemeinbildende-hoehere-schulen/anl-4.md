@@ -456,7 +456,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Pflichtgegenstände | Summe | Lehrverpflichtungsgruppe2 |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 26 | (I) |
 
@@ -496,7 +496,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | 1.S. | 2.S. | 3.S. | 4.S. | 5.S. | 6.S. | 7.S. | 8.S. | Summe | tungsgruppe |
 
-| Religion | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III) |
+| Religion/Ethik1a) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III)/III |
 
 | Deutsch | 4 | 3 | 3 | 4 | 3 | 3 | 4 | 4 | 28 | (I) |
 
@@ -532,7 +532,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Pflichtgegenstände | Summe | Lehrverpflichtungsgruppe2 |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 26 | (I) |
 
@@ -558,7 +558,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik | mindestens 2 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | mindestens 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img1is.png | mindestens 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -574,7 +574,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | 1.S. | 2.S. | 3.S. | 4.S. | 5.S. | 6.S. | 7.S. | 8.S. | Summe | tungsgruppe |
 
-| Religion | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III) |
+| Religion/Ethik1a) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III)/III |
 
 | Deutsch | 4 | 3 | 3 | 4 | 3 | 3 | 4 | 4 | 28 | (I) |
 
@@ -600,7 +600,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik | 2 | - | - | - | - | - | - | - | 2 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img2is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -612,7 +612,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Pflichtgegenstände | Summe | Lehrverpflichtungsgruppe2 |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 26 | (I) |
 
@@ -636,7 +636,7 @@ Ermächtigung für schulautonome Lehrplanbestimmungen:
 
 | Informatik4 | mindestens 8 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | mindestens 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img3is.png | mindestens 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -654,7 +654,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | 1.S. | 2.S. | 3.S. | 4.S. | 5.S. | 6.S. | 7.S. | 8.S. | Summe | tungsgruppe |
 
-| Religion | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III) |
+| Religion/Ethik1a) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 8 | (III)/III |
 
 | Deutsch | 4 | 3 | 3 | 4 | 3 | 3 | 4 | 4 | 28 | (I) |
 
@@ -678,7 +678,7 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 
 | Informatik4 | 2 | - | - | - | - | - | 3 | 3 | 8 | II |
 
-| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40214229/image001.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
+| Musikerziehung5 | /Dokumente/Bundesnormen/NOR40234997/hauptdokument.img4is.png | - | - | - | - | - | - | 2 | 2 | (IVa) |
 
 | Bildnerische Erziehung5 | (IVa) |
 
@@ -687,6 +687,8 @@ Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 | Summe der Pflichtgegenstände | 20 | 22 | 22 | 22 | 22 | 22 | 22 | 20 | 172 |
 
 1 Diese Stundentafel gilt auch für den Fernunterricht. Wird der Unterricht als Fernunterricht gestaltet, so ist das Verhältnis von Sozialphase und Individualphase so einzurichten, dass die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
+
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2 Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
@@ -745,6 +747,218 @@ Wie Anlage A unter sinngemäßer Anwendung.
 ## LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 ## A. PFLICHTGEGENSTÄNDE
+
+### ETHIK
+
+### Bildungs- und Lehraufgabe
+
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+
+### Zentrale fachliche Konzepte
+
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+
+### Didaktische Grundsätze
+
+### Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+
+Diskursorientierung
+
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+
+Diversitätsgebot
+
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+
+Fachdidaktische Aufbereitung
+
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+
+### Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+
+Wahrnehmen und Perspektiven einnehmen
+
+Die Schülerinnen und Schüler können
+
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+
+Analysieren und Reflektieren
+
+Die Schülerinnen und Schüler können
+
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+
+Argumentieren und Urteilen
+
+Die Schülerinnen und Schüler können
+
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+
+Interagieren und Sich-Mitteilen
+
+Die Schülerinnen und Schüler können
+
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+
+Handlungsoptionen entwickeln
+
+Die Schülerinnen und Schüler können
+
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+
+1. Semester – Kompetenzmodul 1
+
+### Grundlagen: Philosophische Ethik und Menschenrechte
+
+Ethik und Moral, Freiheit und Verantwortung; Grundrechte, Soziale Beziehungen
+
+Formen von Familie, Partnerschaft und Freundschaft; Autoritäten und Vorbilder
+
+### Glück
+
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+
+2. Semester – Kompetenzmodul 2
+
+### Sucht und Selbstverantwortung
+
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+
+### Natur und Mensch
+
+Umweltmodelle, globale und lokale Umweltthemen, Nachhaltigkeit, Klima
+
+### Religion und Weltanschauung
+
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+
+Religion und Staat
+
+3. Semester – Kompetenzmodul 3
+
+### Prinzipien normativer Ethik
+
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+
+### Medien und Kommunikation
+
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+
+### Umgang mit Tieren
+
+moralischer Status von Tieren, Tierrechte, Tierschutz
+
+4. Semester – Kompetenzmodul 4
+
+### Judentum, Christentum, Islam
+
+Glaubensgrundlagen, moralische Richtlinien
+
+### Liebe, Sexualität, Beginn des Lebens
+
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität; Reproduktion
+
+### Konflikte und Konfliktbewältigung
+
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+
+5. Semester – Kompetenzmodul 5
+
+### Grundkonzepte der Ethik
+
+Tugendethik, Pflichtethik, Nutzenethik
+
+### Menschenwürde, Menschenrechte, Menschenpflichten
+
+Entwicklung und aktuelle Situation; Umgang mit dem Fremden, Diversität und Transkulturalität
+
+### Krankheit und Gesundheit, Ende des Lebens
+
+ärztliches und pflegerisches Berufsethos, Umgang mit Alter, Sterben und Tod
+
+6. Semester – Kompetenzmodul 6
+
+### Identität und Moralentwicklung
+
+Konzepte der Identität, Theorien der Moralentwicklung
+
+### Wirtschaft und Konsum
+
+Markt und Moral, Unternehmensethik, Konsumverhalten
+
+### Fernöstliche Religionen und Weltanschauungen
+
+Glaubensgrundlagen und moralische Richtlinien
+
+7. Semester – Kompetenzmodul 7
+
+### Positionen und Begriffe der Ethik
+
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+
+### Krieg und Frieden
+
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, Friedenssicherung, Völkerrecht
+
+### Moral und Recht
+
+Naturrecht und Positives Recht, ethische Dimensionen des Strafrechts, Recht auf Widerstand, Zivilcourage
+
+8. Semester – Kompetenzmodul 8
+
+### Religions- und Moralkritik, Humanismus
+
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; säkulare Gesellschaft, humanistische Lebensgestaltung
+
+### Technik und Wissenschaft
+
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
 
 ## DEUTSCH
 
@@ -1902,23 +2116,23 @@ Es ist darauf zu achten, dass die Schülerinnen und Schüler diese Kompetenzen e
 
 Übersetzungskompetenzen
 
-- - den Grundwortschatz themenspezifisch erweitern und vertiefen
+- – den Grundwortschatz themenspezifisch erweitern und vertiefen
 
-- - zunehmende Sicherheit bei der effizienten Benutzung des Wörterbuchs gewinnen
+- – zunehmende Sicherheit bei der effizienten Benutzung des Wörterbuchs gewinnen
 
-- - Kenntnisse der Morphologie und Syntax festigen
+- – Kenntnisse der Morphologie und Syntax festigen
 
-- - den Ausgangstext semantisch richtig in die Zielsprache übertragen
+- – den Ausgangstext semantisch richtig in die Zielsprache übertragen
 
-- - bei der Formulierung der Übersetzung die Normen der Zielsprache, vor allem in den Bereichen Wortstellung, Textkohärenz und Idiomatik einhalten
+- – bei der Formulierung der Übersetzung die Normen der Zielsprache, vor allem in den Bereichen Wortstellung, Textkohärenz und Idiomatik einhalten
 
 Interpretationskompetenzen
 
-- - Wortebene: Sammeln und Auflisten
+- – Wortebene: Sammeln und Auflisten
 
-- - Satzebene: Gliedern und Strukturieren
+- – Satzebene: Gliedern und Strukturieren
 
-- - mit zunehmender Kompetenz auf der Textebene: Zusammenfassen und Paraphrasieren, Gegenüberstellen und Vergleichen, Kommentieren und Stellung nehmen, kreatives Auseinandersetzen und Gestalten
+- – mit zunehmender Kompetenz auf der Textebene: Zusammenfassen und Paraphrasieren, Gegenüberstellen und Vergleichen, Kommentieren und Stellung nehmen, kreatives Auseinandersetzen und Gestalten
 
 ### Lehrstoff:
 
@@ -1932,73 +2146,73 @@ Die Inhalte der Kompetenzmodule 6 und 7 sind nur im Gymnasium zu erarbeiten, wob
 
 Die Studierenden sollen folgende Ziele erreichen:
 
-- - Vertrautheit gewinnen mit den Grundzügen des spezifischen Ordnungssystems der lateinischen Morphologie und der lateinischen Syntax
+- – Vertrautheit gewinnen mit den Grundzügen des spezifischen Ordnungssystems der lateinischen Morphologie und der lateinischen Syntax
 
-- - durch unterschiedliche Lerntechniken und Sprachvergleich einen Basiswortschatz aufbauen unter Berücksichtigung von Lehn- und Fremdwörtern
+- – durch unterschiedliche Lerntechniken und Sprachvergleich einen Basiswortschatz aufbauen unter Berücksichtigung von Lehn- und Fremdwörtern
 
-- - Einblick gewinnen in die antike Kultur und ihr Fortwirken bis in die Gegenwart
+- – Einblick gewinnen in die antike Kultur und ihr Fortwirken bis in die Gegenwart
 
-- - Kenntnisse der lateinischen Morphologie (Verb: Indikativ aktiv und passiv, Infinitive; Nomen: Kasus und Kongruenz, Adjektiva und Adverbia samt Steigerung, häufige Pronomina, Präpositionen) und der lateinischen Syntax (einfache Satzgefüge) sowie des Basiswortschatzes unter Berücksichtigung von Lehn- und Fremdwörtern erwerben und erweitern
+- – Kenntnisse der lateinischen Morphologie (Verb: Indikativ aktiv und passiv, Infinitive; Nomen: Kasus und Kongruenz, Adjektiva und Adverbia samt Steigerung, häufige Pronomina, Präpositionen) und der lateinischen Syntax (einfache Satzgefüge) sowie des Basiswortschatzes unter Berücksichtigung von Lehn- und Fremdwörtern erwerben und erweitern
 
-- - Einblick gewinnen in Aspekte der Wortbildungslehre (Präfixe und Suffixe)
+- – Einblick gewinnen in Aspekte der Wortbildungslehre (Präfixe und Suffixe)
 
-- - sich auseinandersetzen mit der antiken Kultur und ihrem Fortwirken bis in die Gegenwart
+- – sich auseinandersetzen mit der antiken Kultur und ihrem Fortwirken bis in die Gegenwart
 
 ### 4. Semester – Kompetenzmodul 3
 
-- - Kenntnisse der lateinischen Morphologie (Verb: Partizipia) und Syntax (satzwertige Konstruktionen) und der Wortbildungslehre erweitern und vertiefen
+- – Kenntnisse der lateinischen Morphologie (Verb: Partizipia) und Syntax (satzwertige Konstruktionen) und der Wortbildungslehre erweitern und vertiefen
 
-- - den Basiswortschatz ausbauen und festigen und den Umgang mit dem Wörterbuch erlernen
+- – den Basiswortschatz ausbauen und festigen und den Umgang mit dem Wörterbuch erlernen
 
-- - vertiefte Einsichten in die antike Kultur und ihr Fortwirken gewinnen
+- – vertiefte Einsichten in die antike Kultur und ihr Fortwirken gewinnen
 
 ### 5. Semester – Kompetenzmodul 4
 
-- - ab dem Beginn der Lektürephase die Kenntnisse der Morphologie (Konjunktiv aktiv und passiv, nd-Formen) und Syntax (konjunktivische Haupt- und Gliedsätze) nach den Erfordernissen der Textsorte vertiefen und erweitern
+- – ab dem Beginn der Lektürephase die Kenntnisse der Morphologie (Konjunktiv aktiv und passiv, nd-Formen) und Syntax (konjunktivische Haupt- und Gliedsätze) nach den Erfordernissen der Textsorte vertiefen und erweitern
 
-- - die effiziente Benutzung des Wörterbuchs trainieren
+- – die effiziente Benutzung des Wörterbuchs trainieren
 
 Schlüsseltexte aus der europäischen Geistes- und Kulturgeschichte
 
-- - anhand von einfachen Beschreibungen nichteuropäischer Lebensformen eigene Standpunkte reflektieren und Toleranz für das Anders-Denken und Anders-Sein entwickeln (Gestalten aus Mythologie, Legende, Geschichte)
+- – anhand von einfachen Beschreibungen nichteuropäischer Lebensformen eigene Standpunkte reflektieren und Toleranz für das Anders-Denken und Anders-Sein entwickeln (Gestalten aus Mythologie, Legende, Geschichte)
 
-- - Verständnis gewinnen für den Einfluss der Romanisierung auf die Regionen Europas unter Berücksichtigung der Austria Latina (Latein und Europa)
+- – Verständnis gewinnen für den Einfluss der Romanisierung auf die Regionen Europas unter Berücksichtigung der Austria Latina (Latein und Europa)
 
-- - anhand von einfachen Texten aus Bibel und Hagiographischen Texten das Christentum als prägende Kraft Europas kennen lernen
+- – anhand von einfachen Texten aus Bibel und Hagiographischen Texten das Christentum als prägende Kraft Europas kennen lernen
 
 ### 6. Semester – Kompetenzmodul 5
 
 Heiteres und Hintergründiges
 
-- - am Beispiel der kleinen Form wie Epigramm, Anekdote und Fabel erleben, wie gesellschaftliche und politische Missstände und menschliche Schwächen in humoristischer Weise thematisiert und kommentiert werden
+- – am Beispiel der kleinen Form wie Epigramm, Anekdote und Fabel erleben, wie gesellschaftliche und politische Missstände und menschliche Schwächen in humoristischer Weise thematisiert und kommentiert werden
 
 Politik und Rhetorik
 
-- - durch die Lektüre von historischen und philosophischen Texten Grundkenntnisse über mögliche Staats- und Gesellschaftsformen und ihre Entwicklung kennen lernen
+- – durch die Lektüre von historischen und philosophischen Texten Grundkenntnisse über mögliche Staats- und Gesellschaftsformen und ihre Entwicklung kennen lernen
 
-- - die Mittel der Rhetorik als Instrument politischer und gesellschaftlicher Prozesse verstehen lernen
+- – die Mittel der Rhetorik als Instrument politischer und gesellschaftlicher Prozesse verstehen lernen
 
 ### 7. Semester – Kompetenzmodul 6 (nur Gymnasium)
 
 Der Mensch in seinem Alltag
 
-- - anhand von verschiedenen Texten und Textsorten mit dem Alltagsleben in unterschiedlichen sozialen Gefügen und Epochen vertraut werden und durch Vergleich mit der eigenen Lebenssituation ein erweitertes Kulturverständnis gewinnen
+- – anhand von verschiedenen Texten und Textsorten mit dem Alltagsleben in unterschiedlichen sozialen Gefügen und Epochen vertraut werden und durch Vergleich mit der eigenen Lebenssituation ein erweitertes Kulturverständnis gewinnen
 
 Liebe, Lust und Leidenschaft
 
-- - durch die Auseinandersetzung mit der dichterischen Darstellung von persönlichen Empfindungen und zwischenmenschlichen Beziehungen die Bedeutung von Liebe und Partnerschaft für die eigene Lebenswelt reflektieren
+- – durch die Auseinandersetzung mit der dichterischen Darstellung von persönlichen Empfindungen und zwischenmenschlichen Beziehungen die Bedeutung von Liebe und Partnerschaft für die eigene Lebenswelt reflektieren
 
 ### 8. Semester – Kompetenzmodul 7 (nur Gymnasium)
 
 Formen der Lebensbewältigung
 
-- - sich anhand von Texten philosophischen und religiösen Inhalts mit Grundfragen der menschlichen Existenz beschäftigen
+- – sich anhand von Texten philosophischen und religiösen Inhalts mit Grundfragen der menschlichen Existenz beschäftigen
 
-- - Lösungsmodelle, wie sie die antike Philosophie und religiöse Denkmodelle bieten, als Anregung für die eigene Lebensbewältigung und Sinnfindung nutzen lernen
+- – Lösungsmodelle, wie sie die antike Philosophie und religiöse Denkmodelle bieten, als Anregung für die eigene Lebensbewältigung und Sinnfindung nutzen lernen
 
 Mythos und Rezeption
 
-- - wirkungsmächtige Beispiele des antiken Mythos kennen lernen und sein Fortleben in verschiedenen Bereichen der Kunst und Literatur anhand von Beispielen nachvollziehen
+- – wirkungsmächtige Beispiele des antiken Mythos kennen lernen und sein Fortleben in verschiedenen Bereichen der Kunst und Literatur anhand von Beispielen nachvollziehen
 
 ## GESCHICHTE UND SOZIALKUNDE / POLITISCHE BILDUNG
 
@@ -2030,49 +2244,49 @@ Geschichte und Sozialkunde/Politische Bildung soll über fundiertes Wissen zu ei
 
 Sprache und Kommunikation
 
-- - Anwenden von Sprache in verschiedenen Kommunikationssituationen
+- – Anwenden von Sprache in verschiedenen Kommunikationssituationen
 
-- - Förderung kritischer Sprach- und Medienreflexion durch Auseinandersetzung mit und Interpretation von historischen Quellen (Briefe, Tagebücher, Bilder, usw.), Darstellungen der Vergangenheit (Sachtexte, Spielfilme, Hypertext, Diagramme, Statistiken, Karten ua.) und Produkten der politischen Kultur (Zeitungsartikel, TV-Dokumentationen, Flugblätter, Online-Petitionen ua.)
+- – Förderung kritischer Sprach- und Medienreflexion durch Auseinandersetzung mit und Interpretation von historischen Quellen (Briefe, Tagebücher, Bilder, usw.), Darstellungen der Vergangenheit (Sachtexte, Spielfilme, Hypertext, Diagramme, Statistiken, Karten ua.) und Produkten der politischen Kultur (Zeitungsartikel, TV-Dokumentationen, Flugblätter, Online-Petitionen ua.)
 
-- - Aufbau einer demokratischen Gesprächs- und Kommunikationskultur
+- – Aufbau einer demokratischen Gesprächs- und Kommunikationskultur
 
 Mensch und Gesellschaft
 
-- - Stellenwert und Stellung von Frauen und Männern als Individuen und Sozialwesen im jeweiligen historischen und politischen Kontext
+- – Stellenwert und Stellung von Frauen und Männern als Individuen und Sozialwesen im jeweiligen historischen und politischen Kontext
 
-- - Kollektivismus versus Individualismus
+- – Kollektivismus versus Individualismus
 
-- - Konzepte der Rechtfertigung von und der Auflehnung gegen Macht und Herrschaft
+- – Konzepte der Rechtfertigung von und der Auflehnung gegen Macht und Herrschaft
 
-- - massenpsychologische Phänomene in jeweiligen Herrschaftsformen
+- – massenpsychologische Phänomene in jeweiligen Herrschaftsformen
 
 Natur und Technik
 
-- - natürliche Rahmenbedingungen und ihre Auswirkungen auf gesellschaftliche Strukturen und Vorgänge
+- – natürliche Rahmenbedingungen und ihre Auswirkungen auf gesellschaftliche Strukturen und Vorgänge
 
-- - Wechselwirkung zwischen Natur, Technik und Gesellschaft
+- – Wechselwirkung zwischen Natur, Technik und Gesellschaft
 
-- - gesellschaftliche Folgen von technischen Innovationen
+- – gesellschaftliche Folgen von technischen Innovationen
 
-- - Grenzen des naturwissenschaftlich-technischen Fortschritts
+- – Grenzen des naturwissenschaftlich-technischen Fortschritts
 
-- - nachhaltige Auswirkungen von Eingriffen in die Natur
+- – nachhaltige Auswirkungen von Eingriffen in die Natur
 
 Kreativität und Gestaltung
 
-- - simulative und handlungsorientierte Auseinandersetzung mit Themen der Geschichte und Politischen Bildung
+- – simulative und handlungsorientierte Auseinandersetzung mit Themen der Geschichte und Politischen Bildung
 
-- - kreative und vielfältige Formen der Präsentation
+- – kreative und vielfältige Formen der Präsentation
 
-- - Auswirkung von Kunst und Kultur auf Politik und Gesellschaft
+- – Auswirkung von Kunst und Kultur auf Politik und Gesellschaft
 
-- - Beachtung von Kunst auch als Mittel der gesellschaftlichen Teilhabe und politischer Meinungsbildung
+- – Beachtung von Kunst auch als Mittel der gesellschaftlichen Teilhabe und politischer Meinungsbildung
 
 Gesundheit und Bewegung
 
-- - soziale Auswirkungen von Ernährung, Hygiene und medizinischem Fortschritt
+- – soziale Auswirkungen von Ernährung, Hygiene und medizinischem Fortschritt
 
-- - gesellschaftliche und politische Funktion und Instrumentalisierung des Sports in verschiedenen Kulturen
+- – gesellschaftliche und politische Funktion und Instrumentalisierung des Sports in verschiedenen Kulturen
 
 ### Didaktische Grundsätze (2. und 3. Semester):
 
@@ -2116,191 +2330,191 @@ Im Unterricht gilt es, alle historischen und politischen Kompetenzen anzubahnen.
 
 Historische Methodenkompetenz (Re- und Dekonstruktionskompetenz)
 
-- - Schriftliche Quellen beschreiben, analysieren und interpretieren
+- – Schriftliche Quellen beschreiben, analysieren und interpretieren
 
-- - Bildliche Quellen beschreiben, analysieren und interpretieren
+- – Bildliche Quellen beschreiben, analysieren und interpretieren
 
-- - Geschichtskulturelle Produkte als Orte des historischen Erzählens erkennen
+- – Geschichtskulturelle Produkte als Orte des historischen Erzählens erkennen
 
-- - Geschichtskarten lesen
+- – Geschichtskarten lesen
 
-- - Quellen und Darstellungen hinsichtlich ihrer Charakteristika unterscheiden
+- – Quellen und Darstellungen hinsichtlich ihrer Charakteristika unterscheiden
 
-- - Quellenbezüge in Darstellungen der Vergangenheit herausarbeiten
+- – Quellenbezüge in Darstellungen der Vergangenheit herausarbeiten
 
-- - Geschichtskarten hinsichtlich ihrer Konstruktion hinterfragen
+- – Geschichtskarten hinsichtlich ihrer Konstruktion hinterfragen
 
-- - Fachspezifische Recherchefähigkeiten für die Erstellung einer eigenen Darstellung der Vergangenheit (historische Narration) entlang einer historischen Fragestellung entwickeln (zB Fachliteratur sichten, Nutzung von Internetarchiven)
+- – Fachspezifische Recherchefähigkeiten für die Erstellung einer eigenen Darstellung der Vergangenheit (historische Narration) entlang einer historischen Fragestellung entwickeln (zB Fachliteratur sichten, Nutzung von Internetarchiven)
 
-- - Gattungsspezifik von Darstellungen der Vergangenheit (zB Spielfilm, Comic, Roman, Internetseite) erkennen
+- – Gattungsspezifik von Darstellungen der Vergangenheit (zB Spielfilm, Comic, Roman, Internetseite) erkennen
 
-- - Die in Darstellungen der Vergangenheit verwendeten Quellenaussagen mit historischen Originalquellen vergleichen
+- – Die in Darstellungen der Vergangenheit verwendeten Quellenaussagen mit historischen Originalquellen vergleichen
 
 Historische Sachkompetenz
 
-- - Die Begriffe/Konzepte „Geschichte“ und „Vergangenheit“ sowie „Quelle“ und „Darstellung“ klären und hinsichtlich ihrer Verwendung differenzieren
+- – Die Begriffe/Konzepte „Geschichte“ und „Vergangenheit“ sowie „Quelle“ und „Darstellung“ klären und hinsichtlich ihrer Verwendung differenzieren
 
-- - Aussagen und Interpretationen über die Vergangenheit und Gegenwart anhand von Belegen aus Quellen und Darstellungen nachzuvollziehen (Belegbarkeit)
+- – Aussagen und Interpretationen über die Vergangenheit und Gegenwart anhand von Belegen aus Quellen und Darstellungen nachzuvollziehen (Belegbarkeit)
 
-- - Fachliche Begriffe/Konzepte des Historischen anhand von Lexika und Fachliteratur etc. klären und die dortigen Definitionen vergleichen sowie Unterschiede erkennen
+- – Fachliche Begriffe/Konzepte des Historischen anhand von Lexika und Fachliteratur etc. klären und die dortigen Definitionen vergleichen sowie Unterschiede erkennen
 
-- - Geschichte als Konstruktion der Vergangenheit wahrnehmen (Konstruktivität)
+- – Geschichte als Konstruktion der Vergangenheit wahrnehmen (Konstruktivität)
 
 Historische Orientierungskompetenz
 
-- - Orientierungsangebote in Darstellungen der Vergangenheit erkennen
+- – Orientierungsangebote in Darstellungen der Vergangenheit erkennen
 
-- - Offene und pluralistische Diskussionen zur Nutzung der historischen Erkenntnisse für die Gegenwart und Zukunft führen
+- – Offene und pluralistische Diskussionen zur Nutzung der historischen Erkenntnisse für die Gegenwart und Zukunft führen
 
-- - Erkenntnisse von eigenen Darstellungen der Vergangenheit sowie von Darstellungen der Vergangenheit, die andere angefertigt haben, zur individuellen Orientierung (hinsichtlich der Bewertung der Vergangenheit und möglicher Handlungsoptionen) in der Gegenwart und Zukunft nutzen
+- – Erkenntnisse von eigenen Darstellungen der Vergangenheit sowie von Darstellungen der Vergangenheit, die andere angefertigt haben, zur individuellen Orientierung (hinsichtlich der Bewertung der Vergangenheit und möglicher Handlungsoptionen) in der Gegenwart und Zukunft nutzen
 
 Historische Fragekompetenz
 
-- - Fragen, die in Darstellungen der Vergangenheit behandelt werden, herausarbeiten
+- – Fragen, die in Darstellungen der Vergangenheit behandelt werden, herausarbeiten
 
-- - Die unumgängliche Perspektivität und Intention von historischen Quellen feststellen
+- – Die unumgängliche Perspektivität und Intention von historischen Quellen feststellen
 
 Politische Sachkompetenz
 
-- - Fachliche Begriffe/Konzepte des Politischen anhand von Lexika und Fachliteratur etc. klären und die dortigen Definitionen vergleichen sowie Unterschiede erkennen
+- – Fachliche Begriffe/Konzepte des Politischen anhand von Lexika und Fachliteratur etc. klären und die dortigen Definitionen vergleichen sowie Unterschiede erkennen
 
-- - Unterschiedliche Verwendung von Begriffen/ Konzepten in Alltags- und (wissenschaftlicher) Fachsprache erkennen sowie deren Herkunft- und Bedeutungswandel beachten
+- – Unterschiedliche Verwendung von Begriffen/ Konzepten in Alltags- und (wissenschaftlicher) Fachsprache erkennen sowie deren Herkunft- und Bedeutungswandel beachten
 
 Politische Urteilskompetenz
 
-- - Eigene und fremde Urteile und Teilurteile auf ihre Begründung und Relevanz hin untersuchen
+- – Eigene und fremde Urteile und Teilurteile auf ihre Begründung und Relevanz hin untersuchen
 
-- - Eigene politische Urteile und Überzeugungen in ihrer Bedingtheit (Interessen, Standortgebundenheit) erkennen sowie die Bereitschaft aufbringen, diese zu modifizieren oder zurückzunehmen
+- – Eigene politische Urteile und Überzeugungen in ihrer Bedingtheit (Interessen, Standortgebundenheit) erkennen sowie die Bereitschaft aufbringen, diese zu modifizieren oder zurückzunehmen
 
-- - Vernachlässigte Interessen in Urteilen erkennen und die damit verbundenen Konsequenzen abschätzen
+- – Vernachlässigte Interessen in Urteilen erkennen und die damit verbundenen Konsequenzen abschätzen
 
 Politische Handlungskompetenz
 
-- - Eigene Meinungen, Werturteile und Interessen artikulieren und (öffentlich) vertreten
+- – Eigene Meinungen, Werturteile und Interessen artikulieren und (öffentlich) vertreten
 
-- - Bewusst über die eigene Teilnahme an politischen Entscheidungsprozessen (zB Wahlen, Demonstrationen, Volksabstimmungen) entscheiden
+- – Bewusst über die eigene Teilnahme an politischen Entscheidungsprozessen (zB Wahlen, Demonstrationen, Volksabstimmungen) entscheiden
 
-- - Entscheidungen erst nach Abwägen verschiedener Standpunkte treffen
+- – Entscheidungen erst nach Abwägen verschiedener Standpunkte treffen
 
 ### Themenbereiche
 
 Von der griechisch-römischen Antike bis zum Ende des Mittelalters unter Berücksichtigung von Gegenwartsphänomenen
 
-- - Politische Organisation, gesellschaftliche Entwicklung, Wirtschaft und Kultur des mediterranen Raumes
+- – Politische Organisation, gesellschaftliche Entwicklung, Wirtschaft und Kultur des mediterranen Raumes
 
-- - Ausbreitung von Kultur, Religion und Herrschaftsgebieten in europäischen und außereuropäischen Machtzentren sowie damit verbundene Vernetzungen und Wechselwirkungen
+- – Ausbreitung von Kultur, Religion und Herrschaftsgebieten in europäischen und außereuropäischen Machtzentren sowie damit verbundene Vernetzungen und Wechselwirkungen
 
-- - Expansion und Migration und deren soziokulturelle Auswirkungen; Darstellung von unterschiedlichen Kulturen in geschichtskulturellen Produkten
+- – Expansion und Migration und deren soziokulturelle Auswirkungen; Darstellung von unterschiedlichen Kulturen in geschichtskulturellen Produkten
 
-- - Die Entwicklung unterschiedlicher politischer und rechtlicher Strukturen im Spannungsfeld von Herrschaft und Lebenswelt, insbesondere der Geschlechterverhältnisse bzw. -rollen
+- – Die Entwicklung unterschiedlicher politischer und rechtlicher Strukturen im Spannungsfeld von Herrschaft und Lebenswelt, insbesondere der Geschlechterverhältnisse bzw. -rollen
 
 Von Beginn der Neuzeit bis zum ersten Weltkrieg unter Berücksichtigung von Gegenwartsphänomenen
 
-- - Die sozioökonomischen und geistig-kulturellen Umbrüche in der frühen Neuzeit in verschiedenen sozialen Schichten
+- – Die sozioökonomischen und geistig-kulturellen Umbrüche in der frühen Neuzeit in verschiedenen sozialen Schichten
 
-- - Die soziale, politische und wirtschaftliche Dynamik in und zwischen neuzeitlichen Herrschaftsgebieten
+- – Die soziale, politische und wirtschaftliche Dynamik in und zwischen neuzeitlichen Herrschaftsgebieten
 
-- - Herrschafts- und Staatsformen und ihre Auswirkungen auf Gesellschaft und Kultur
+- – Herrschafts- und Staatsformen und ihre Auswirkungen auf Gesellschaft und Kultur
 
-- - Kolonialistische und imperialistische Expansionen mit ihren Auswirkungen auf Herrschende und Beherrschte; Darstellung von Kolonialismus in geschichtskulturellen Produkten
+- – Kolonialistische und imperialistische Expansionen mit ihren Auswirkungen auf Herrschende und Beherrschte; Darstellung von Kolonialismus in geschichtskulturellen Produkten
 
 - – Die Ideen der Aufklärung, Menschenrechte und Revolutionen sowie deren Beitrag für die Entwicklung des modernen Verfassungsstaates mit seinen Partizipationsformen; Entwicklung der Frauenrechte
 
-- - Politische und ideologische Strömungen des 19. Jahrhunderts in Gesellschaft, Kultur, Wirtschaft und Politik und ihre Folgen
+- – Politische und ideologische Strömungen des 19. Jahrhunderts in Gesellschaft, Kultur, Wirtschaft und Politik und ihre Folgen
 
-- - Instrumentalisierungen von Kultur und Ideologie in Politik und Gesellschaft über Geschichtsbilder und -mythen sowie historische Legitimationsversuche in Gegenwart und Vergangenheit
+- – Instrumentalisierungen von Kultur und Ideologie in Politik und Gesellschaft über Geschichtsbilder und -mythen sowie historische Legitimationsversuche in Gegenwart und Vergangenheit
 
 3. Semester – Kompetenzmodul 2
 
 Historische Fragekompetenz
 
-- - Eigenständige Fragen zu Entwicklungen in der Vergangenheit formulieren
+- – Eigenständige Fragen zu Entwicklungen in der Vergangenheit formulieren
 
 Historische Methodenkompetenz (Re- und Dekonstruktionskompetenz)
 
-- - Gattungsspezifik von historischen Quellen für ihre Interpretation berücksichtigen
+- – Gattungsspezifik von historischen Quellen für ihre Interpretation berücksichtigen
 
-- - Aus den Ergebnissen der Quellenarbeit und den Erkenntnissen aus Darstellungen eine selbständige historische Darstellung entlang einer historischen Fragestellung erstellen
+- – Aus den Ergebnissen der Quellenarbeit und den Erkenntnissen aus Darstellungen eine selbständige historische Darstellung entlang einer historischen Fragestellung erstellen
 
-- - Darstellungen der Vergangenheit kritisch systematisch hinterfragen (dekonstruieren)
+- – Darstellungen der Vergangenheit kritisch systematisch hinterfragen (dekonstruieren)
 
-- - Aufbau von Darstellungen der Vergangenheit (zB inhaltliche Gewichtungen, Argumentationslinien, Erzähllogik) analysieren
+- – Aufbau von Darstellungen der Vergangenheit (zB inhaltliche Gewichtungen, Argumentationslinien, Erzähllogik) analysieren
 
-- - Perspektivität, Intention und Bewertungen in Darstellungen der Vergangenheit feststellen sowie deren Entstehungskontext berücksichtigen
+- – Perspektivität, Intention und Bewertungen in Darstellungen der Vergangenheit feststellen sowie deren Entstehungskontext berücksichtigen
 
 Historische Sachkompetenz
 
-- - Unterschiedliche Verwendung von Begriffen/Konzepten in Alltags- und (wissenschaftlicher) Fachsprache erkennen sowie deren Herkunft- und Bedeutungswandel beachten
+- – Unterschiedliche Verwendung von Begriffen/Konzepten in Alltags- und (wissenschaftlicher) Fachsprache erkennen sowie deren Herkunft- und Bedeutungswandel beachten
 
-- - Grundlegende erkenntnistheoretische Prinzipien des Historischen kennen und anwenden (verschiedene Perspektiven in historischen Quellen und Darstellungen identifizieren und hinterfragen/Perspektivität; bewusste Auswahlentscheidungen hinsichtlich Themen, Quellen, Forschungsfragen, Zielgruppen usw. in historischen Darstellungen erkennen/Selektivität; Geschichte als eine Betrachtung, die im Nachhinein geschieht, wahrnehmen und deren Auswirkung reflektieren/Retroperspektivität)
+- – Grundlegende erkenntnistheoretische Prinzipien des Historischen kennen und anwenden (verschiedene Perspektiven in historischen Quellen und Darstellungen identifizieren und hinterfragen/Perspektivität; bewusste Auswahlentscheidungen hinsichtlich Themen, Quellen, Forschungsfragen, Zielgruppen usw. in historischen Darstellungen erkennen/Selektivität; Geschichte als eine Betrachtung, die im Nachhinein geschieht, wahrnehmen und deren Auswirkung reflektieren/Retroperspektivität)
 
-- - Fachliche Begriffe/Konzepte des Historischen auf Fallbeispiele kritisch anwenden und adaptieren
+- – Fachliche Begriffe/Konzepte des Historischen auf Fallbeispiele kritisch anwenden und adaptieren
 
 Historische Orientierungskompetenz
 
-- - Darstellungen der Vergangenheit hinsichtlich angebotener Orientierungsmuster für die Gegenwart und Zukunft befragen
+- – Darstellungen der Vergangenheit hinsichtlich angebotener Orientierungsmuster für die Gegenwart und Zukunft befragen
 
-- - Orientierungsangebote aus Darstellungen der Vergangenheit hinterfragen und mit alternativen Angeboten konfrontieren
+- – Orientierungsangebote aus Darstellungen der Vergangenheit hinterfragen und mit alternativen Angeboten konfrontieren
 
 Politische Urteilskompetenz
 
-- - Vorurteile, Vorausurteile von rational begründeten Urteilen unterscheiden
+- – Vorurteile, Vorausurteile von rational begründeten Urteilen unterscheiden
 
-- - Bei politischen Kontroversen und Konflikten die Perspektiven und Interessen und zugrundeliegenden politischen Wert- und Grundhaltungen unterschiedlich Betroffener erkennen und nachvollziehen
+- – Bei politischen Kontroversen und Konflikten die Perspektiven und Interessen und zugrundeliegenden politischen Wert- und Grundhaltungen unterschiedlich Betroffener erkennen und nachvollziehen
 
 Politische Sachkompetenz
 
-- - Fachliche Begriffe/Konzepte des Politischen auf Fallbeispiele kritisch anwenden und adaptieren
+- – Fachliche Begriffe/Konzepte des Politischen auf Fallbeispiele kritisch anwenden und adaptieren
 
-- - Grundprinzipien der sozialwissenschaftlichen Forschung beachten (zB Vollständigkeit der Datenerhebung, Eignung und Verlässlichkeit von Messverfahren, Nachvollziehbarkeit der Ergebnisse)
+- – Grundprinzipien der sozialwissenschaftlichen Forschung beachten (zB Vollständigkeit der Datenerhebung, Eignung und Verlässlichkeit von Messverfahren, Nachvollziehbarkeit der Ergebnisse)
 
 Politikbezogene Methodenkompetenz
 
-- - Erhebungen nachvollziehen, die im politischen Diskurs eingesetzt werden, und deren Daten analysieren (Art der Datenerhebung erkennen, dahinter liegende Fragestellungen nachvollziehen, Sachaussagen und bewertende Aussagen identifizieren)
+- – Erhebungen nachvollziehen, die im politischen Diskurs eingesetzt werden, und deren Daten analysieren (Art der Datenerhebung erkennen, dahinter liegende Fragestellungen nachvollziehen, Sachaussagen und bewertende Aussagen identifizieren)
 
-- - Medial vermittelte Informationen kritisch hinterfragen (Einfluss der medialen Präsentationsformen reflektieren, unzulässige Vereinfachungen der möglichen Aussagen erkennen, unterschiedliche Interpretationsmöglichkeiten erörtern)
+- – Medial vermittelte Informationen kritisch hinterfragen (Einfluss der medialen Präsentationsformen reflektieren, unzulässige Vereinfachungen der möglichen Aussagen erkennen, unterschiedliche Interpretationsmöglichkeiten erörtern)
 
 Politische Handlungskompetenz
 
-- - Demokratische Mittel zur Durchsetzung eigener Anliegen (zB Demonstrationen, Unterschriftenlisten, Flugblattaktionen, Petitionen) konzipieren und/ oder anwenden, insbesondere Formen schulischer und außerschulischer Mitbestimmung
+- – Demokratische Mittel zur Durchsetzung eigener Anliegen (zB Demonstrationen, Unterschriftenlisten, Flugblattaktionen, Petitionen) konzipieren und/ oder anwenden, insbesondere Formen schulischer und außerschulischer Mitbestimmung
 
-- - Differenzierte politische Diskussionen führen
+- – Differenzierte politische Diskussionen führen
 
-- - Kontakte zu Institutionen und Personen der politischen Öffentlichkeit (Politikerinnen und Politiker, NGOs, usw.) aufnehmen sowie Angebote von politischen Organisationen nutzen können
+- – Kontakte zu Institutionen und Personen der politischen Öffentlichkeit (Politikerinnen und Politiker, NGOs, usw.) aufnehmen sowie Angebote von politischen Organisationen nutzen können
 
-- - Alleine oder mit anderen für gemeinsame und/oder für die Interessen anderer eintreten sowie eingegangene Kompromisse akzeptieren
+- – Alleine oder mit anderen für gemeinsame und/oder für die Interessen anderer eintreten sowie eingegangene Kompromisse akzeptieren
 
-- - Sich an politischen Prozessen verantwortungsbewusst beteiligen
+- – Sich an politischen Prozessen verantwortungsbewusst beteiligen
 
 ### Themenbereiche
 
 Wesentliche Transformationsprozesse im 20. und 21. Jahrhundert und grundlegende Einsichten in das Politische
 
-- - Nationale und internationale Politik zwischen 1918 und 1945, zB Friedensverträge, Krisen der Zwischenkriegszeit, Zweiter Weltkrieg
+- – Nationale und internationale Politik zwischen 1918 und 1945, zB Friedensverträge, Krisen der Zwischenkriegszeit, Zweiter Weltkrieg
 
-- - Demokratische, autoritäre und totalitäre Staatensysteme und ihre Ideologien in Europa; Darstellung von Ideologien in geschichtskulturellen Produkten
+- – Demokratische, autoritäre und totalitäre Staatensysteme und ihre Ideologien in Europa; Darstellung von Ideologien in geschichtskulturellen Produkten
 
-- - Nationalsozialistisches System und Holocaust; Erinnerungskulturen im Umgang mit dem Holocaust
+- – Nationalsozialistisches System und Holocaust; Erinnerungskulturen im Umgang mit dem Holocaust
 
-- - Das bipolare Weltsystem 1945-1990, sein Zusammenbruch und die Transformation des europäischen Systems
+- – Das bipolare Weltsystem 1945-1990, sein Zusammenbruch und die Transformation des europäischen Systems
 
-- - Soziale, ökologische, politische, wirtschaftliche, geschlechterbezogene und kulturelle Ungleichheiten und die Entwicklung von nachhaltigen Lösungsstrategien, zB Befreiungs- und Unabhängigkeitsbewegungen als Reaktion auf Kolonialismus und Imperialismus; Nord-Süd-Konflikt; Entwicklungshilfepolitik; das österreichische Sozial- und Wirtschaftssystem im internationalen Vergleich; kritischer Vergleich von Geschichtsschulbuchdarstellungen zum gleichen Thema
+- – Soziale, ökologische, politische, wirtschaftliche, geschlechterbezogene und kulturelle Ungleichheiten und die Entwicklung von nachhaltigen Lösungsstrategien, zB Befreiungs- und Unabhängigkeitsbewegungen als Reaktion auf Kolonialismus und Imperialismus; Nord-Süd-Konflikt; Entwicklungshilfepolitik; das österreichische Sozial- und Wirtschaftssystem im internationalen Vergleich; kritischer Vergleich von Geschichtsschulbuchdarstellungen zum gleichen Thema
 
-- - Gesellschaftliche Veränderungen nach 1945 und ihre Auswirkungen auf den Alltag
+- – Gesellschaftliche Veränderungen nach 1945 und ihre Auswirkungen auf den Alltag
 
-- - Emanzipatorische, soziale Bewegungen und Gegenströmungen nach 1945 in Österreich, Europa und der Welt, zB Frauen-, Jugend- und Studentenbewegungen
+- – Emanzipatorische, soziale Bewegungen und Gegenströmungen nach 1945 in Österreich, Europa und der Welt, zB Frauen-, Jugend- und Studentenbewegungen
 
-- - Politisches Alltagsverständnis – die verschiedenen Dimensionen und Ebenen von Politik, Formen und Grundwerte der Demokratie und der Menschenrechte, Frauen- und Gleichstellungspolitik, Motivationen und Möglichkeiten politischer Beteiligungs-, Entscheidungs- und Konfliktlösungsprozesse
+- – Politisches Alltagsverständnis – die verschiedenen Dimensionen und Ebenen von Politik, Formen und Grundwerte der Demokratie und der Menschenrechte, Frauen- und Gleichstellungspolitik, Motivationen und Möglichkeiten politischer Beteiligungs-, Entscheidungs- und Konfliktlösungsprozesse
 
-- - Österreich als Teil der europäischen und globalen Entwicklung im 20. und 21. Jahrhundert
+- – Österreich als Teil der europäischen und globalen Entwicklung im 20. und 21. Jahrhundert
 
-- - Das politische und rechtliche System Österreichs und der Europäischen Union sowie politische Systeme im internationalen Vergleich
+- – Das politische und rechtliche System Österreichs und der Europäischen Union sowie politische Systeme im internationalen Vergleich
 
-- - Europäische Integrationsbestrebungen und Globalisierungsprozesse – Chancen und Konfliktpotenziale
+- – Europäische Integrationsbestrebungen und Globalisierungsprozesse – Chancen und Konfliktpotenziale
 
-- - Rolle der (Neuen) Medien zwischen Politik, Wirtschaft, Kultur und Gesellschaft; Geschichtsdarstellungen in Neuen Medien
+- – Rolle der (Neuen) Medien zwischen Politik, Wirtschaft, Kultur und Gesellschaft; Geschichtsdarstellungen in Neuen Medien
 
-- - Akteure der internationalen Politik, zentrale Konfliktfelder und Formen von Sicherheitskonzepten und -strukturen
+- – Akteure der internationalen Politik, zentrale Konfliktfelder und Formen von Sicherheitskonzepten und -strukturen
 
 ## GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 
@@ -2408,89 +2622,89 @@ Die soziale, ökonomisch und ökologisch begrenzte Welt
 
 Gliederungsprinzipien der Erde nach unterschiedlichen Sichtweisen reflektieren
 
-- - Gliederungsmöglichkeiten der Erde nach naturräumlichen, kulturellen, politischen und ökonomischen Merkmalen analysieren
+- – Gliederungsmöglichkeiten der Erde nach naturräumlichen, kulturellen, politischen und ökonomischen Merkmalen analysieren
 
-- - Interessensgebundenheit von Gliederungen vergleichen
+- – Interessensgebundenheit von Gliederungen vergleichen
 
-- - Geographien durch Zonierungen/Gliederungen/Grenzziehungen machen und reflektieren
+- – Geographien durch Zonierungen/Gliederungen/Grenzziehungen machen und reflektieren
 
 Geoökosysteme der Erde analysieren
 
-- - Klimadaten in Diagramme umsetzen
+- – Klimadaten in Diagramme umsetzen
 
-- - Klimagliederungen der Erde vergleichen und hinterfragen
+- – Klimagliederungen der Erde vergleichen und hinterfragen
 
-- - Wechselwirkungen von Klima, Relief, Boden, Wasser und Vegetation analysieren
+- – Wechselwirkungen von Klima, Relief, Boden, Wasser und Vegetation analysieren
 
-- - Geoökosysteme und deren anthropogene Überformung erklären
+- – Geoökosysteme und deren anthropogene Überformung erklären
 
 Bevölkerung und Gesellschaft diskutieren
 
-- - Die heutige und die mögliche zukünftige Verteilung der Weltbevölkerung darstellen
+- – Die heutige und die mögliche zukünftige Verteilung der Weltbevölkerung darstellen
 
-- - Dynamik der Weltbevölkerung analysieren
+- – Dynamik der Weltbevölkerung analysieren
 
-- - Ursachen und Auswirkungen der räumlichen und sozialen Mobilität in verschiedenen Gesellschaften diskutieren
+- – Ursachen und Auswirkungen der räumlichen und sozialen Mobilität in verschiedenen Gesellschaften diskutieren
 
 Die wirtschaftlichen Bedürfnisse der Menschen bewerten
 
-- - Bedeutung von Markt und Marktversagen erläutern
+- – Bedeutung von Markt und Marktversagen erläutern
 
-- - Wirtschaftliche Ungleichheiten auf der Erde darstellen
+- – Wirtschaftliche Ungleichheiten auf der Erde darstellen
 
-- - Ursachen wirtschaftlicher Ungleichheiten beurteilen (politisches Handeln, Ressourcen, weltwirtschaftliche Strukturen)
+- – Ursachen wirtschaftlicher Ungleichheiten beurteilen (politisches Handeln, Ressourcen, weltwirtschaftliche Strukturen)
 
-- - Die Produktion von Bedürfnissen hinsichtlich Konzepten der Nachhaltigkeit bewerten
+- – Die Produktion von Bedürfnissen hinsichtlich Konzepten der Nachhaltigkeit bewerten
 
 Nutzungskonflikte an regionalen Beispielen reflektieren
 
-- - Regionale Konflikte über die Verfügbarkeit von knappen Ressourcen (Boden, Wasser, Bodenschätze, usw.) und dahinter stehende politische Interessen erklären
+- – Regionale Konflikte über die Verfügbarkeit von knappen Ressourcen (Boden, Wasser, Bodenschätze, usw.) und dahinter stehende politische Interessen erklären
 
-- - Unterschiedliche Folgen von Naturereignissen aufgrund des sozialen und ökonomischen Gefüges beurteilen
+- – Unterschiedliche Folgen von Naturereignissen aufgrund des sozialen und ökonomischen Gefüges beurteilen
 
-- - Tragfähigkeit der Einen Welt zukunftsorientiert reflektieren
+- – Tragfähigkeit der Einen Welt zukunftsorientiert reflektieren
 
 Vielfalt und Einheit – Das neue Europa
 
 Raumbegriff und Strukturierung Europas diskutieren
 
-- - Gliederung Europas nach naturräumlichen, gesellschaftlichen und ökonomischen Merkmalen vergleichen
+- – Gliederung Europas nach naturräumlichen, gesellschaftlichen und ökonomischen Merkmalen vergleichen
 
-- - Heterogene räumliche und ökonomische Auswirkungen des Integrationsprozesses der Europäischen Union untersuchen
+- – Heterogene räumliche und ökonomische Auswirkungen des Integrationsprozesses der Europäischen Union untersuchen
 
-- - Europa-Konzepte kritisch reflektieren
+- – Europa-Konzepte kritisch reflektieren
 
 Konvergenzen und Divergenzen europäischer Gesellschaften erörtern
 
-- - Gesellschaftliche und politische Entwicklungen im europäischen Kontext erläutern und deren Bedeutung für das eigene Leben hinterfragen
+- – Gesellschaftliche und politische Entwicklungen im europäischen Kontext erläutern und deren Bedeutung für das eigene Leben hinterfragen
 
-- - Migrationen in und nach Europa erörtern
+- – Migrationen in und nach Europa erörtern
 
-- - Chancen der europäischen Bildungs- und Arbeitsmärkte für die eigene Lebens- und Berufsplanung erkennen
+- – Chancen der europäischen Bildungs- und Arbeitsmärkte für die eigene Lebens- und Berufsplanung erkennen
 
 Außerwert- und Inwertsetzung von Produktionsgebieten beurteilen
 
-- - Abhängigkeit landwirtschaftlicher Nutzung vom Naturraumpotential untersuchen
+- – Abhängigkeit landwirtschaftlicher Nutzung vom Naturraumpotential untersuchen
 
-- - Strukturen und Wandel landwirtschaftlicher und industrieller Produktionsbedingungen in Europa vergleichen
+- – Strukturen und Wandel landwirtschaftlicher und industrieller Produktionsbedingungen in Europa vergleichen
 
-- - Eignung von Räumen für die Tourismusentwicklung sowie Folgen der Erschließung beurteilen
+- – Eignung von Räumen für die Tourismusentwicklung sowie Folgen der Erschließung beurteilen
 
 Wettbewerbspolitik und Regionalpolitik bewerten
 
-- - Maßnahmen und Auswirkungen des europäischen Binnenmarktes erörtern
+- – Maßnahmen und Auswirkungen des europäischen Binnenmarktes erörtern
 
-- - Räumliche Disparitäten theoretisch begründen und anhand ausgewählter Beispiele veranschaulichen
+- – Räumliche Disparitäten theoretisch begründen und anhand ausgewählter Beispiele veranschaulichen
 
-- - Träger, Instrumente, Funktionsweise und Ziele der Wettbewerbs- und Regionalpolitik erkennen und kritisch bewerten
+- – Träger, Instrumente, Funktionsweise und Ziele der Wettbewerbs- und Regionalpolitik erkennen und kritisch bewerten
 
 Regionale Entwicklungspfade vergleichen
 
-- - Anhand ausgewählter Beispiele die Veränderungen in Raum, Wirtschaft und Gesellschaft durch Beitritt und Mitgliedschaft in der Europäischen Union erörtern
+- – Anhand ausgewählter Beispiele die Veränderungen in Raum, Wirtschaft und Gesellschaft durch Beitritt und Mitgliedschaft in der Europäischen Union erörtern
 
-- - Die Bedeutung grenzüberschreitender Zusammenarbeit für die Raumentwicklung erfassen
+- – Die Bedeutung grenzüberschreitender Zusammenarbeit für die Raumentwicklung erfassen
 
-- - (National-)Staatlichkeit und Bildung neuer europäischer Regionen hinsichtlich ihrer Zukunftsfähigkeit reflektieren
+- – (National-)Staatlichkeit und Bildung neuer europäischer Regionen hinsichtlich ihrer Zukunftsfähigkeit reflektieren
 
 2. Semester – Kompetenzmodul 2
 
@@ -2498,115 +2712,115 @@ Regionale Entwicklungspfade vergleichen
 
 Veränderungen der geopolitischen Lage Österreichs erläutern
 
-- - Qualitäten österreichischer Grenzen seit dem 20. Jahrhundert in ihren diversen Auswirkungen erläutern
+- – Qualitäten österreichischer Grenzen seit dem 20. Jahrhundert in ihren diversen Auswirkungen erläutern
 
-- - Möglichkeiten grenzüberschreitender Regionalentwicklung unter dem Einfluss der europäischen Integration darstellen
+- – Möglichkeiten grenzüberschreitender Regionalentwicklung unter dem Einfluss der europäischen Integration darstellen
 
 Gesamtwirtschaftliche Leistungen und Probleme sowie Wirtschafts- und Sozialpolitik erklären
 
-- - Das Zustandekommen wirtschaftlicher Daten nachvollziehen und deren Aussagekraft beurteilen
+- – Das Zustandekommen wirtschaftlicher Daten nachvollziehen und deren Aussagekraft beurteilen
 
-- - Besonderheiten der österreichischen Wirtschafts- und Sozialpolitik darstellen
+- – Besonderheiten der österreichischen Wirtschafts- und Sozialpolitik darstellen
 
-- - Gesamtwirtschaftliche Krisenmomente im Zusammenhang mit divergenten ökonomischen Theorien erklären
+- – Gesamtwirtschaftliche Krisenmomente im Zusammenhang mit divergenten ökonomischen Theorien erklären
 
-- - Wirtschafts- und Sozialpolitik und ihre Zielkonflikte als interessensbezogen diskutieren und unterschiedliche Positionen argumentieren
+- – Wirtschafts- und Sozialpolitik und ihre Zielkonflikte als interessensbezogen diskutieren und unterschiedliche Positionen argumentieren
 
 Wirtschaftsstandort Österreich beurteilen
 
-- - Vor- und Nachteile des Wirtschaftsstandortes Österreich aus unterschiedlicher Sicht erarbeiten und mit anderen Staaten vergleichen
+- – Vor- und Nachteile des Wirtschaftsstandortes Österreich aus unterschiedlicher Sicht erarbeiten und mit anderen Staaten vergleichen
 
-- - Entstehung regionaler Disparitäten analysieren
+- – Entstehung regionaler Disparitäten analysieren
 
-- - Auswirkungen regionaler Disparitäten auf das Alltagsleben und die Wirtschaft erläutern
+- – Auswirkungen regionaler Disparitäten auf das Alltagsleben und die Wirtschaft erläutern
 
-- - Außenwirtschaft Österreichs in Zusammenhang mit europäischen und globalen Entwicklungen erörtern
+- – Außenwirtschaft Österreichs in Zusammenhang mit europäischen und globalen Entwicklungen erörtern
 
-- - Lebensqualität in Österreich diskutieren
+- – Lebensqualität in Österreich diskutieren
 
-- - WIKU: Industrie und Dienstleistung als wesentliche Basis der Wertschöpfung beschreiben und ihre jetzigen und zukünftigen vernetzten Problemfelder beurteilen
+- – WIKU: Industrie und Dienstleistung als wesentliche Basis der Wertschöpfung beschreiben und ihre jetzigen und zukünftigen vernetzten Problemfelder beurteilen
 
 Naturräumliche Chancen und Risiken erörtern
 
-- - Geoökologische Faktoren und Prozesse erklären
+- – Geoökologische Faktoren und Prozesse erklären
 
-- - Naturräumliche Gegebenheiten als Chance der Regionalentwicklung erkennen
+- – Naturräumliche Gegebenheiten als Chance der Regionalentwicklung erkennen
 
-- - Naturräumliche sowie soziale Gegebenheiten und Prozesse als Ursachen ökologischer Probleme erörtern
+- – Naturräumliche sowie soziale Gegebenheiten und Prozesse als Ursachen ökologischer Probleme erörtern
 
-- - Eigene Strategien für ökologisch nachhaltiges Handeln entwickeln
+- – Eigene Strategien für ökologisch nachhaltiges Handeln entwickeln
 
 Demographische Entwicklung und gesellschaftspolitische Implikationen beurteilen
 
-- - Entwicklung der österreichischen Bevölkerung darstellen
+- – Entwicklung der österreichischen Bevölkerung darstellen
 
-- - Mögliche soziale und ökonomische Folgen der Bevölkerungsentwicklung beurteilen
+- – Mögliche soziale und ökonomische Folgen der Bevölkerungsentwicklung beurteilen
 
-- - Herausforderungen multikultureller und alternder Bevölkerungen erörtern
+- – Herausforderungen multikultureller und alternder Bevölkerungen erörtern
 
-- - Auswirkungen gesellschaftlicher Inklusions- und Exklusionsprozesse auf die Lebenssituationen ausgewählter Bevölkerungsgruppen bewerten
+- – Auswirkungen gesellschaftlicher Inklusions- und Exklusionsprozesse auf die Lebenssituationen ausgewählter Bevölkerungsgruppen bewerten
 
 Unternehmen und Berufsfelder analysieren
 
-- - Produkt- und Geschäftsideen für ein eigenes Unternehmen erstellen
+- – Produkt- und Geschäftsideen für ein eigenes Unternehmen erstellen
 
-- - Schritte zu einer Unternehmensgründung beschreiben
+- – Schritte zu einer Unternehmensgründung beschreiben
 
-- - Grundzüge der Buchhaltung (Einnahmen-Ausgabenrechnung) herausarbeiten
+- – Grundzüge der Buchhaltung (Einnahmen-Ausgabenrechnung) herausarbeiten
 
-- - Eigene Möglichkeiten der Wahl von Bildungswegen und Beruf reflektieren
+- – Eigene Möglichkeiten der Wahl von Bildungswegen und Beruf reflektieren
 
-- - WIKU: Betriebliche Kennzahlen interpretieren
+- – WIKU: Betriebliche Kennzahlen interpretieren
 
-- - WIKU: Grundlagen betrieblichen Managements erfassen
+- – WIKU: Grundlagen betrieblichen Managements erfassen
 
 ### Lokal – regional – global: Vernetzungen – Wahrnehmungen – Konflikte
 
 Chancen und Gefahren der Globalisierung erörtern
 
-- - Den eigenen Standort bzw. die lokale Betroffenheit in Prozessen der Globalisierung in Bezug auf persönliche Chancen und Risiken analysieren
+- – Den eigenen Standort bzw. die lokale Betroffenheit in Prozessen der Globalisierung in Bezug auf persönliche Chancen und Risiken analysieren
 
-- - Globalen Wandel und seine ökonomischen, sozialen und ökologischen Ursachen und Wirkungen – auch hinsichtlich der eigenen Lebenssituation – erörtern
+- – Globalen Wandel und seine ökonomischen, sozialen und ökologischen Ursachen und Wirkungen – auch hinsichtlich der eigenen Lebenssituation – erörtern
 
-- - Auswirkungen ökonomischer Globalisierung diskutieren
+- – Auswirkungen ökonomischer Globalisierung diskutieren
 
-- - Strategien individuell, betrieblich und gesellschaftlich nachhaltigen Handelns entwickeln
+- – Strategien individuell, betrieblich und gesellschaftlich nachhaltigen Handelns entwickeln
 
-- - WIKU: Positionierungsmöglichkeiten von Unternehmen und Regionen in der globalisierten Wirtschaft analysieren
+- – WIKU: Positionierungsmöglichkeiten von Unternehmen und Regionen in der globalisierten Wirtschaft analysieren
 
 Politische und ökonomische Systeme vergleichen
 
-- - Ursachen und Auswirkungen sozialer und ökonomischer Disparitäten auf globaler Ebene beurteilen
+- – Ursachen und Auswirkungen sozialer und ökonomischer Disparitäten auf globaler Ebene beurteilen
 
-- - Formen, Möglichkeiten und Risiken der Entwicklungszusammenarbeit diskutieren
+- – Formen, Möglichkeiten und Risiken der Entwicklungszusammenarbeit diskutieren
 
-- - Unterschiedliche Wirtschafts- und Regulierungsmodelle vergleichen
+- – Unterschiedliche Wirtschafts- und Regulierungsmodelle vergleichen
 
-- - Machtverhältnisse in politischen und ökonomischen Systemen analysieren
+- – Machtverhältnisse in politischen und ökonomischen Systemen analysieren
 
 Politische Gestaltung von Räumen untersuchen
 
-- - Ziele, Gestaltungsspielräume und Auswirkungen der Raumordnung erklären
+- – Ziele, Gestaltungsspielräume und Auswirkungen der Raumordnung erklären
 
-- - Konstruktionen von Räumen und raumbezogenen Identitäten untersuchen
+- – Konstruktionen von Räumen und raumbezogenen Identitäten untersuchen
 
-- - Bereitschaft entwickeln, zumindest auf der kommunalpolitischen Ebene gestaltend mitzuwirken
+- – Bereitschaft entwickeln, zumindest auf der kommunalpolitischen Ebene gestaltend mitzuwirken
 
 Städte als Lebensräume und ökonomische Zentren untersuchen
 
-- - Vielfalt der subjektiven Wirklichkeiten in Städten vergleichen
+- – Vielfalt der subjektiven Wirklichkeiten in Städten vergleichen
 
-- - Soziale Differenzen in urbanen Räumen analysieren
+- – Soziale Differenzen in urbanen Räumen analysieren
 
-- - Prozesse von Urbanität und Urbanisierung beschreiben
+- – Prozesse von Urbanität und Urbanisierung beschreiben
 
-- - Bedeutung von Metropolen als Steuerungszentren der Wirtschaft beurteilen
+- – Bedeutung von Metropolen als Steuerungszentren der Wirtschaft beurteilen
 
-- - Perspektiven und Beispiele für eine nachhaltige Urbanität entwickeln
+- – Perspektiven und Beispiele für eine nachhaltige Urbanität entwickeln
 
 WIKU: Geld und Währung analysieren
 
-- - Entwicklungen in internationalen Kapitalströmen und Finanzmärkten analysieren Anlageformen nach Risiko und Chance bewerten
+- – Entwicklungen in internationalen Kapitalströmen und Finanzmärkten analysieren Anlageformen nach Risiko und Chance bewerten
 
 ## MATHEMATIK
 
@@ -2706,319 +2920,319 @@ Wegen der unterschiedlichen Länge von Winter- und Sommersemester sind Verschieb
 
 Mengen, Zahlen und Rechengesetze
 
-- - Grundlegende Begriffe über Aussagen und Mengen kennen und verständig einsetzen
+- – Grundlegende Begriffe über Aussagen und Mengen kennen und verständig einsetzen
 
 - – Die Bezeichnungen der Zahlenmengen ℕ, ℤ und ℚ sowie die Teilmengenbeziehung kennen, Beispiele für Elemente angeben
 
-- - Natürliche, ganze und rationale Zahlen bildhaft, auf der Zahlengerade sowie symbolisch, dabei insbesondere im Stellenwertsystem, darstellen, zwischen diesen Darstellungsformen wechseln, Darstellungen von natürlichen, ganzen und rationalen Zahlen den entsprechenden Zahlenmengen zuordnen
+- – Natürliche, ganze und rationale Zahlen bildhaft, auf der Zahlengerade sowie symbolisch, dabei insbesondere im Stellenwertsystem, darstellen, zwischen diesen Darstellungsformen wechseln, Darstellungen von natürlichen, ganzen und rationalen Zahlen den entsprechenden Zahlenmengen zuordnen
 
-- - Mit natürlichen, ganzen und rationalen Zahlen rechnen
+- – Mit natürlichen, ganzen und rationalen Zahlen rechnen
 
-- - Über das Erweitern von Zahlenmengen anhand von natürlichen, ganzen und rationalen Zahlen reflektieren
+- – Über das Erweitern von Zahlenmengen anhand von natürlichen, ganzen und rationalen Zahlen reflektieren
 
-- - Die Definition von Potenzen mit natürlichen und ganzen Hochzahlen angeben, Rechengesetze für Potenzen angeben und anwenden; Zehnerpotenzen zum Erfassen von sehr kleinen und sehr großen Zahlen einsetzen
+- – Die Definition von Potenzen mit natürlichen und ganzen Hochzahlen angeben, Rechengesetze für Potenzen angeben und anwenden; Zehnerpotenzen zum Erfassen von sehr kleinen und sehr großen Zahlen einsetzen
 
-- - Mit Primzahlen und Teilern arbeiten; Teilbarkeitsfragen untersuchen
+- – Mit Primzahlen und Teilern arbeiten; Teilbarkeitsfragen untersuchen
 
 Terme und Gleichungen
 
-- - Einfache Terme und Formeln aufstellen und im Kontext interpretieren
+- – Einfache Terme und Formeln aufstellen und im Kontext interpretieren
 
-- - Umformungsregeln für lineare Gleichungen in einer Variablen kennen und anwenden, lineare Gleichungen in einer Variablen lösen, die Lösung im Kontext interpretieren
+- – Umformungsregeln für lineare Gleichungen in einer Variablen kennen und anwenden, lineare Gleichungen in einer Variablen lösen, die Lösung im Kontext interpretieren
 
-- - Einfache Formeln umformen
+- – Einfache Formeln umformen
 
 Geometrie
 
-- - Objekte der elementaren Geometrie kennen und einordnen : Punkt, Gerade, Strecke, Ebene, Figuren der Ebene (Dreieck, Vierecke, Kreis), Raum, Körper (Prismen, Pyramiden, Kugel)
+- – Objekte der elementaren Geometrie kennen und einordnen : Punkt, Gerade, Strecke, Ebene, Figuren der Ebene (Dreieck, Vierecke, Kreis), Raum, Körper (Prismen, Pyramiden, Kugel)
 
-- - Wichtige geometrische Beziehungen wissen (Winkel, parallel, normal), Grundtätigkeiten ausführen (Längen messen und auftragen, Winkel messen und auftragen, parallele und normale Gerade zeichnen, Strecken halbieren)
+- – Wichtige geometrische Beziehungen wissen (Winkel, parallel, normal), Grundtätigkeiten ausführen (Längen messen und auftragen, Winkel messen und auftragen, parallele und normale Gerade zeichnen, Strecken halbieren)
 
-- - Eigenschaften von Dreiecken und Vierecken wissen und zur Beschreibung (auch von speziellen Dreiecken und Vierecken) nutzen
+- – Eigenschaften von Dreiecken und Vierecken wissen und zur Beschreibung (auch von speziellen Dreiecken und Vierecken) nutzen
 
-- - Flächenformeln von Dreiecken und Vierecken herleiten und für Berechnungen nutzen
+- – Flächenformeln von Dreiecken und Vierecken herleiten und für Berechnungen nutzen
 
 2. Semester – Kompetenzmodul 2 („Elementare Algebra und Geometrie II“)
 
 Sicherung der Nachhaltigkeit
 
-- - Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
+- – Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
 
-- - Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
+- – Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
 
-- - Grundkompetenzen nachhaltig sichern
+- – Grundkompetenzen nachhaltig sichern
 
 Mengen, Zahlen und Rechengesetze
 
 - – Die Bezeichnungen der Zahlenmengen ℝ und ℂ sowie die Teilmengenbeziehung der Zahlbereiche kennen, Beispiele für Elemente angeben
 
-- - Reelle und komplexe Zahlen auf der Zahlengerade bzw. (als Punkte) in der Zahlenebene sowie symbolisch darstellen, zwischen diesen Darstellungsformen wechseln, Darstellungen von Zahlen den entsprechenden Zahlenmengen zuordnen
+- – Reelle und komplexe Zahlen auf der Zahlengerade bzw. (als Punkte) in der Zahlenebene sowie symbolisch darstellen, zwischen diesen Darstellungsformen wechseln, Darstellungen von Zahlen den entsprechenden Zahlenmengen zuordnen
 
-- - Über das Erweitern von Zahlenmengen reflektieren
+- – Über das Erweitern von Zahlenmengen reflektieren
 
-- - Die Definition von Potenzen mit rationalen Hochzahlen angeben, Rechengesetze für Potenzen angeben und anwenden
+- – Die Definition von Potenzen mit rationalen Hochzahlen angeben, Rechengesetze für Potenzen angeben und anwenden
 
 Terme, Gleichungen, Ungleichungen
 
-- - Umformungsregeln für einfache Terme wissen und anwenden : Addieren/Subtrahieren von Monomen, Multiplizieren von Monomen und Binomen, Herausheben von Teiltermen
+- – Umformungsregeln für einfache Terme wissen und anwenden : Addieren/Subtrahieren von Monomen, Multiplizieren von Monomen und Binomen, Herausheben von Teiltermen
 
-- - Termstrukturen analysieren, Formeln umformen
+- – Termstrukturen analysieren, Formeln umformen
 
-- - Lineare Ungleichungen aufstellen und im Kontext interpretieren
+- – Lineare Ungleichungen aufstellen und im Kontext interpretieren
 
-- - Lineare Ungleichungen in einer Variablen lösen, Lösungen grafisch darstellen, Lösungen im Kontext interpretieren
+- – Lineare Ungleichungen in einer Variablen lösen, Lösungen grafisch darstellen, Lösungen im Kontext interpretieren
 
 Geometrie
 
-- - Den pythagoräischen Lehrsatz wissen und für Berechnungen nutzen
+- – Den pythagoräischen Lehrsatz wissen und für Berechnungen nutzen
 
-- - Flächen- und Umfangsformeln von Kreis und Kreisteilen für Berechnungen nutzen
+- – Flächen- und Umfangsformeln von Kreis und Kreisteilen für Berechnungen nutzen
 
-- - Volums- und Oberflächenformeln von Körpern für Berechnungen nutzen
+- – Volums- und Oberflächenformeln von Körpern für Berechnungen nutzen
 
 3. Semester – Kompetenzmodul 3 („Funktionale Abhängigkeiten I“)
 
 Sicherung der Nachhaltigkeit
 
-- - Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
+- – Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
 
-- - Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
+- – Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
 
-- - Grundkompetenzen nachhaltig sichern
+- – Grundkompetenzen nachhaltig sichern
 
 Funktionsbegriff, Darstellungsformen, Eigenschaften
 
-- - Für gegebene Zusammenhänge entscheiden, ob man sie als (reelle) Funktionen betrachten kann
+- – Für gegebene Zusammenhänge entscheiden, ob man sie als (reelle) Funktionen betrachten kann
 
-- - Aus Tabellen, Graphen und Gleichungen von Funktionen Werte(paare) ermitteln und im Kontext interpretieren; zwischen tabellarischen und grafischen Darstellungen funktionaler Zusammenhänge wechseln
+- – Aus Tabellen, Graphen und Gleichungen von Funktionen Werte(paare) ermitteln und im Kontext interpretieren; zwischen tabellarischen und grafischen Darstellungen funktionaler Zusammenhänge wechseln
 
-- - Eigenschaften von Funktionen erkennen, benennen, im Kontext interpretieren und zum Erstellen von Funktionsgraphen einsetzen : Monotonie, Monotoniewechsel (lokale Extrema), Wendepunkte, Periodizität, Achsensymmetrie, asymptotisches Verhalten, Schnittpunkte mit den Achsen
+- – Eigenschaften von Funktionen erkennen, benennen, im Kontext interpretieren und zum Erstellen von Funktionsgraphen einsetzen : Monotonie, Monotoniewechsel (lokale Extrema), Wendepunkte, Periodizität, Achsensymmetrie, asymptotisches Verhalten, Schnittpunkte mit den Achsen
 
-- - Formeln als Darstellung von Funktionen interpretieren und dem Funktionstyp zuordnen
+- – Formeln als Darstellung von Funktionen interpretieren und dem Funktionstyp zuordnen
 
-- - Funktionen als mathematische Modelle verstehen und damit verständig arbeiten
+- – Funktionen als mathematische Modelle verstehen und damit verständig arbeiten
 
-- - Schnittpunkte zweier Funktionsgraphen grafisch und rechnerisch ermitteln und im Kontext interpretieren
+- – Schnittpunkte zweier Funktionsgraphen grafisch und rechnerisch ermitteln und im Kontext interpretieren
 
-- - Durch Gleichungen (Formeln) gegebene Funktionen mit mehreren Veränderlichen im Kontext interpretieren, Funktionswerte ermitteln
+- – Durch Gleichungen (Formeln) gegebene Funktionen mit mehreren Veränderlichen im Kontext interpretieren, Funktionswerte ermitteln
 
 Lineare Funktion [ f(x) = k ∙ x + d ]
 
-- - Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene lineare Zusammenhänge als lineare Funktionen erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln; die Angemessenheit einer Beschreibung mittels linearer Funktion bewerten
+- – Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene lineare Zusammenhänge als lineare Funktionen erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln; die Angemessenheit einer Beschreibung mittels linearer Funktion bewerten
 
-- - Aus Tabellen, Graphen und Gleichungen linearer Funktionen Werte(paare) sowie die Parameter k und d ermitteln und im Kontext interpretieren
+- – Aus Tabellen, Graphen und Gleichungen linearer Funktionen Werte(paare) sowie die Parameter k und d ermitteln und im Kontext interpretieren
 
-- - Die Wirkung der Parameter k und d kennen und im Kontext interpretieren
+- – Die Wirkung der Parameter k und d kennen und im Kontext interpretieren
 
-- - Charakteristische Eigenschaften kennen und im Kontext interpretieren :
+- – Charakteristische Eigenschaften kennen und im Kontext interpretieren :
 
     - f(x + 1) = f(x) + k; (f(x2) – f(x1)) / (x2 – x1) = k
 
-- - Direkte Proportionalität als lineare Funktion beschreiben
+- – Direkte Proportionalität als lineare Funktion beschreiben
 
-- - Arithmetische Folgen als lineare Funktionen mit ℕ als Definitionsbereich auffassen und anwenden
+- – Arithmetische Folgen als lineare Funktionen mit ℕ als Definitionsbereich auffassen und anwenden
 
 Potenzfunktion mit f(x) = a ∙ xz + b, z ∊ ℤ, oder mit f(x) = a ∙ x1/2 + b
 
-- - Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge dieser Art als entsprechende Potenzfunktionen erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
+- – Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge dieser Art als entsprechende Potenzfunktionen erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
 
-- - Aus Tabellen, Graphen und Gleichungen von Potenzfunktionen Werte(paare) sowie die Parameter a und b ermitteln und im Kontext interpretieren
+- – Aus Tabellen, Graphen und Gleichungen von Potenzfunktionen Werte(paare) sowie die Parameter a und b ermitteln und im Kontext interpretieren
 
-- - Die Wirkung der Parameter a und b kennen und im Kontext interpretieren
+- – Die Wirkung der Parameter a und b kennen und im Kontext interpretieren
 
-- - Indirekte Proportionalität als Potenzfunktion beschreiben
+- – Indirekte Proportionalität als Potenzfunktion beschreiben
 
 Polynomfunktion, quadratische Gleichungen
 
-- - Zwischen tabellarischen und grafischen Darstellungen von Zusammenhängen dieser Art wechseln; aus Tabellen, Graphen und Gleichungen von Polynomfunktionen Funktionswerte, aus Tabellen und Graphen Argumentwerte ermitteln
+- – Zwischen tabellarischen und grafischen Darstellungen von Zusammenhängen dieser Art wechseln; aus Tabellen, Graphen und Gleichungen von Polynomfunktionen Funktionswerte, aus Tabellen und Graphen Argumentwerte ermitteln
 
-- - Typische Verläufe von Graphen in Abhängigkeit vom Grad der Polynomfunktion (er)kennen; den Zusammenhang zwischen dem Grad der Polynomfunktion und der Anzahl der Null-, Extrem- und Wendestellen wissen
+- – Typische Verläufe von Graphen in Abhängigkeit vom Grad der Polynomfunktion (er)kennen; den Zusammenhang zwischen dem Grad der Polynomfunktion und der Anzahl der Null-, Extrem- und Wendestellen wissen
 
-- - Quadratische Gleichungen in einer Variablen umformen/lösen, über Lösungsfälle Bescheid wissen, Lösungen und Lösungsfälle (auch geometrisch) interpretieren
+- – Quadratische Gleichungen in einer Variablen umformen/lösen, über Lösungsfälle Bescheid wissen, Lösungen und Lösungsfälle (auch geometrisch) interpretieren
 
-- - Einfache Polynomgleichungen 3. und 4. Grades in einer Variablen lösen, über Lösungsfälle Bescheid wissen, Lösungen und Lösungsfälle (auch geometrisch) interpretieren
+- – Einfache Polynomgleichungen 3. und 4. Grades in einer Variablen lösen, über Lösungsfälle Bescheid wissen, Lösungen und Lösungsfälle (auch geometrisch) interpretieren
 
 4. Semester – Kompetenzmodul 4 („Funktionale Abhängigkeiten II“)
 
 Sicherung der Nachhaltigkeit
 
-- - Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
+- – Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
 
-- - Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
+- – Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
 
-- - Grundkompetenzen nachhaltig sichern
+- – Grundkompetenzen nachhaltig sichern
 
 Funktionsbegriff, Darstellungsformen, Eigenschaften
 
-- - Einen Überblick über die wichtigsten Typen mathematischer Funktionen geben, ihre Eigenschaften vergleichen
+- – Einen Überblick über die wichtigsten Typen mathematischer Funktionen geben, ihre Eigenschaften vergleichen
 
 Exponentialfunktion [
 
-/Dokumente/Bundesnormen/NOR40214229/image002.png
+/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img5is.png
 
 bzw.
 
-/Dokumente/Bundesnormen/NOR40214229/image003.png
+/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img6is.png
 
 mit
 
-/Dokumente/Bundesnormen/NOR40214229/image004.png
+/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img7is.png
 
 ]
 
-- - Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene exponentielle Zusammenhänge als Exponentialfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln; die Angemessenheit einer Beschreibung mittels Exponentialfunktion bewerten
+- – Verbal, tabellarisch, grafisch oder durch eine Gleichung (Formel) gegebene exponentielle Zusammenhänge als Exponentialfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln; die Angemessenheit einer Beschreibung mittels Exponentialfunktion bewerten
 
-- - Aus Tabellen, Graphen und Gleichungen von Exponentialfunktionen Werte(paare) sowie die Parameter a und b (bzw. eλ) ermitteln und im Kontext interpretieren, Logarithmen definieren
+- – Aus Tabellen, Graphen und Gleichungen von Exponentialfunktionen Werte(paare) sowie die Parameter a und b (bzw. eλ) ermitteln und im Kontext interpretieren, Logarithmen definieren
 
-- - Die Wirkung der Parameter a und b (bzw. eλ) kennen und im Kontext interpretieren
+- – Die Wirkung der Parameter a und b (bzw. eλ) kennen und im Kontext interpretieren
 
-- - Charakteristische Eigenschaft (f(x + 1) = b ∙ f(x)) kennen und im Kontext interpretieren
+- – Charakteristische Eigenschaft (f(x + 1) = b ∙ f(x)) kennen und im Kontext interpretieren
 
-- - Die Begriffe Halbwertszeit und Verdoppelungszeit kennen, die entsprechenden Werte berechnen und im Kontext interpretieren
+- – Die Begriffe Halbwertszeit und Verdoppelungszeit kennen, die entsprechenden Werte berechnen und im Kontext interpretieren
 
-- - Geometrische Folgen als exponentielle Funktionen mit ℕ als Definitionsbereich auffassen und anwenden
+- – Geometrische Folgen als exponentielle Funktionen mit ℕ als Definitionsbereich auffassen und anwenden
 
 Sinusfunktion, Cosinusfunktion
 
-- - Grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge der Art f(x)=a
+- – Grafisch oder durch eine Gleichung (Formel) gegebene Zusammenhänge der Art f(x)=a
 
-/Dokumente/Bundesnormen/NOR40214229/image005.png
+/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img8is.png
 
   sin(b
 
-/Dokumente/Bundesnormen/NOR40214229/image005.png
+/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img9is.png
 
   x) als allgemeine Sinusfunktion erkennen bzw. betrachten; zwischen diesen Darstellungsformen wechseln
 
-- - Aus Graphen und Gleichungen von allgemeinen Sinusfunktionen Werte(paare) sowie die Parameter a und b ermitteln und im Kontext interpretieren
+- – Aus Graphen und Gleichungen von allgemeinen Sinusfunktionen Werte(paare) sowie die Parameter a und b ermitteln und im Kontext interpretieren
 
-- - Die Wirkung der Parameter a und b kennen und im Kontext interpretieren
+- – Die Wirkung der Parameter a und b kennen und im Kontext interpretieren
 
-- - Periodizität als charakteristische Eigenschaft kennen und im Kontext interpretieren
+- – Periodizität als charakteristische Eigenschaft kennen und im Kontext interpretieren
 
-- - Wissen, dass cos(x) = sin(x + π/2)
+- – Wissen, dass cos(x) = sin(x + π/2)
 
 Trigonometrie
 
-- - Definitionen von Sinus, Cosinus und Tangens im rechtwinkeligen Dreieck kennen und zur Auflösung rechtwinkeliger Dreiecke einsetzen
+- – Definitionen von Sinus, Cosinus und Tangens im rechtwinkeligen Dreieck kennen und zur Auflösung rechtwinkeliger Dreiecke einsetzen
 
-- - Definitionen von Sinus und Cosinus für Winkel größer als 90° kennen und einsetzen
+- – Definitionen von Sinus und Cosinus für Winkel größer als 90° kennen und einsetzen
 
-- - Beliebige Dreiecke (mit Sinussatz und/oder Cosinussatz) auflösen; Figuren in Dreiecke zerlegen und Vermessungsaufgaben in einer Ebene lösen
+- – Beliebige Dreiecke (mit Sinussatz und/oder Cosinussatz) auflösen; Figuren in Dreiecke zerlegen und Vermessungsaufgaben in einer Ebene lösen
 
 5. Semester – Kompetenzmodul 5 („[Lineare] Algebra und analytische Geometrie“)
 
 Sicherung der Nachhaltigkeit
 
-- - Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
+- – Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
 
-- - Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
+- – Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
 
-- - Grundkompetenzen nachhaltig sichern
+- – Grundkompetenzen nachhaltig sichern
 
 Gleichungen und Gleichungssysteme
 
-- - Lineare Gleichungssysteme in zwei Variablen aufstellen und (auch geometrisch) interpretieren
+- – Lineare Gleichungssysteme in zwei Variablen aufstellen und (auch geometrisch) interpretieren
 
-- - Lineare Gleichungssysteme in zwei Variablen umformen/lösen; die Lösung (auch geometrisch) interpretieren
+- – Lineare Gleichungssysteme in zwei Variablen umformen/lösen; die Lösung (auch geometrisch) interpretieren
 
-- - Für lineare Gleichungssysteme in zwei Variablen die Lösbarkeit untersuchen; die Lösungsfälle geometrisch interpretieren
+- – Für lineare Gleichungssysteme in zwei Variablen die Lösbarkeit untersuchen; die Lösungsfälle geometrisch interpretieren
 
-- - Lineare Gleichungssysteme in drei Variablen lösen
+- – Lineare Gleichungssysteme in drei Variablen lösen
 
 Vektoren
 
-- - Vektoren als Zahlentupel verständig einsetzen und im Kontext interpretieren
+- – Vektoren als Zahlentupel verständig einsetzen und im Kontext interpretieren
 
-- - Definition der Rechenoperationen mit Vektoren als Zahlentupel (Addition, Subtraktion, Multiplikation mit einem Skalar, Skalarmultiplikation) kennen, Rechenoperationen im Kontext interpretieren und verständig einsetzen
+- – Definition der Rechenoperationen mit Vektoren als Zahlentupel (Addition, Subtraktion, Multiplikation mit einem Skalar, Skalarmultiplikation) kennen, Rechenoperationen im Kontext interpretieren und verständig einsetzen
 
 Vektoren und (lineare) analytische Geometrie der Ebene
 
-- - Vektoren geometrisch (als Punkte bzw. Pfeile) interpretieren und verständig einsetzen
+- – Vektoren geometrisch (als Punkte bzw. Pfeile) interpretieren und verständig einsetzen
 
-- - Rechenoperationen mit Vektoren (Addition, Multiplikation mit einem Skalar, Skalarmultiplikation) geometrisch interpretieren und verständig einsetzen
+- – Rechenoperationen mit Vektoren (Addition, Multiplikation mit einem Skalar, Skalarmultiplikation) geometrisch interpretieren und verständig einsetzen
 
-- - Betrag eines Vektors (als Länge eines Pfeiles) interpretieren und verständig einsetzen, Einheitsvektoren bilden und verständig einsetzen, Abstände ermitteln
+- – Betrag eines Vektors (als Länge eines Pfeiles) interpretieren und verständig einsetzen, Einheitsvektoren bilden und verständig einsetzen, Abstände ermitteln
 
-- - Geraden durch (Parameter-)Gleichungen in ℝ² und durch Gleichungen (Normalvektorgleichungen in Koordinatenform) in ℝ angeben; Geradengleichungen interpretieren; Lagebeziehungen (zwischen Geraden und zwischen Punkt und Gerade) analysieren, Schnittpunkte ermitteln
+- – Geraden durch (Parameter-)Gleichungen in ℝ² und durch Gleichungen (Normalvektorgleichungen in Koordinatenform) in ℝ angeben; Geradengleichungen interpretieren; Lagebeziehungen (zwischen Geraden und zwischen Punkt und Gerade) analysieren, Schnittpunkte ermitteln
 
-- - Normalvektoren in ℝ² aufstellen, verständig einsetzen und interpretieren
+- – Normalvektoren in ℝ² aufstellen, verständig einsetzen und interpretieren
 
 Vektoren und (lineare) analytische Geometrie des Raumes
 
-- - Möglichkeiten und Grenzen der Übertragung von Begriffen und Methoden aus der analytischen Geometrie der Ebene darlegen
+- – Möglichkeiten und Grenzen der Übertragung von Begriffen und Methoden aus der analytischen Geometrie der Ebene darlegen
 
-- - Rechenoperationen sowie die Konzepte von Betrag/Einheitsvektor und Parameterform der Geradengleichung auch im Raum geometrisch deuten und verständig einsetzen
+- – Rechenoperationen sowie die Konzepte von Betrag/Einheitsvektor und Parameterform der Geradengleichung auch im Raum geometrisch deuten und verständig einsetzen
 
 Vektoren und (nichtlineare) analytische Geometrie der Ebene
 
-- - Kreise durch Gleichungen angeben; Kreisgleichungen interpretieren
+- – Kreise durch Gleichungen angeben; Kreisgleichungen interpretieren
 
-- - Lagebeziehungen (zwischen Kreis und Punkt sowie zwischen Kreis und Gerade) analysieren, Schnittpunkte ermitteln; Tangenten durch Gleichungen angeben
+- – Lagebeziehungen (zwischen Kreis und Punkt sowie zwischen Kreis und Gerade) analysieren, Schnittpunkte ermitteln; Tangenten durch Gleichungen angeben
 
-- - Kegelschnitte durch Gleichungen angeben; Kegelschnittsgleichungen interpretieren
+- – Kegelschnitte durch Gleichungen angeben; Kegelschnittsgleichungen interpretieren
 
-- - Die gegenseitige Lage von Kegelschnitt und Gerade bestimmen und allenfalls vorhandene Schnittpunkte berechnen; eine Gleichung der Tangente in einem Punkt eines Kegelschnitts ermitteln
+- – Die gegenseitige Lage von Kegelschnitt und Gerade bestimmen und allenfalls vorhandene Schnittpunkte berechnen; eine Gleichung der Tangente in einem Punkt eines Kegelschnitts ermitteln
 
-- - Ebene Kurven (allenfalls auch Kurven im Raum) durch Parameterdarstellungen beschreiben
+- – Ebene Kurven (allenfalls auch Kurven im Raum) durch Parameterdarstellungen beschreiben
 
 6. Semester – Kompetenzmodul 6 („Analysis“)
 
 Sicherung der Nachhaltigkeit
 
-- - Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
+- – Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
 
-- - Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
+- – Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
 
-- - Grundkompetenzen nachhaltig sichern
+- – Grundkompetenzen nachhaltig sichern
 
 Differentialrechnung
 
-- - Aus Daten Änderungsmaße berechnen und Änderungsmaße im Kontext interpretieren : absolute und relative Änderung, mittlere Änderungsrate, Änderungsfaktor
+- – Aus Daten Änderungsmaße berechnen und Änderungsmaße im Kontext interpretieren : absolute und relative Änderung, mittlere Änderungsrate, Änderungsfaktor
 
-- - Das systemdynamische Verhalten von Größen durch Differenzengleichungen, insbesondere durch rekursive Gleichungen der linearen und exponentiellen Funktion, beschreiben; Differenzengleichungen im Kontext interpretieren
+- – Das systemdynamische Verhalten von Größen durch Differenzengleichungen, insbesondere durch rekursive Gleichungen der linearen und exponentiellen Funktion, beschreiben; Differenzengleichungen im Kontext interpretieren
 
-- - Den Zusammenhang Differenzenquotient (mittlere Änderungsrate) – Differentialquotient („momentane“ Änderungsrate) auf der Grundlage eines intuitiven Grenzwertbegriffes erläutern
+- – Den Zusammenhang Differenzenquotient (mittlere Änderungsrate) – Differentialquotient („momentane“ Änderungsrate) auf der Grundlage eines intuitiven Grenzwertbegriffes erläutern
 
-- - Differenzen- und Differentialquotienten in verschiedenen Kontexten interpretieren; entsprechende Sachverhalte durch den Differenzen- bzw. Differentialquotienten beschreiben
+- – Differenzen- und Differentialquotienten in verschiedenen Kontexten interpretieren; entsprechende Sachverhalte durch den Differenzen- bzw. Differentialquotienten beschreiben
 
-- - Differenzen- und Differentialquotienten (aus Funktionsgleichungen und Funktionsgraphen) ermitteln
+- – Differenzen- und Differentialquotienten (aus Funktionsgleichungen und Funktionsgraphen) ermitteln
 
-- - Einfache Regeln des Differenzierens kennen und anwenden : Potenzregel, Summenregel, Regeln für [k∙f(x)]´ und [f(k∙x)]´
+- – Einfache Regeln des Differenzierens kennen und anwenden : Potenzregel, Summenregel, Regeln für [k∙f(x)]´ und [f(k∙x)]´
 
-- - Wissen, dass gilt: [sin(x)]´ = cos(x), [cos(x)]´ = –sin(x) sowie [e(x)]´ = e(x)
+- – Wissen, dass gilt: [sin(x)]´ = cos(x), [cos(x)]´ = –sin(x) sowie [e(x)]´ = e(x)
 
-- - Den Begriff Ableitungsfunktion kennen und zur Beschreibung von Funktionen einsetzen
+- – Den Begriff Ableitungsfunktion kennen und zur Beschreibung von Funktionen einsetzen
 
-- - Den Zusammenhang zwischen Funktion und Ableitungsfunktion in deren grafischer Darstellung (er)kennen und beschreiben
+- – Den Zusammenhang zwischen Funktion und Ableitungsfunktion in deren grafischer Darstellung (er)kennen und beschreiben
 
-- - Eigenschaften von Funktionen mit Hilfe der Ableitung(sfunktion)en beschreiben : Monotonie, lokale Extrema, Links- und Rechtskrümmung, Wendestellen
+- – Eigenschaften von Funktionen mit Hilfe der Ableitung(sfunktion)en beschreiben : Monotonie, lokale Extrema, Links- und Rechtskrümmung, Wendestellen
 
-- - Polynomfunktionen untersuchen; einfache Extremwertaufgaben lösen (Ermittlung von Extremstellen in einem Intervall)
+- – Polynomfunktionen untersuchen; einfache Extremwertaufgaben lösen (Ermittlung von Extremstellen in einem Intervall)
 
-- - Kontinuierliche Veränderungen von Größen durch Differentialgleichungen beschreiben und diese im Kontext interpretieren, einfache Differentialgleichungen lösen
+- – Kontinuierliche Veränderungen von Größen durch Differentialgleichungen beschreiben und diese im Kontext interpretieren, einfache Differentialgleichungen lösen
 
-- - Weitere Ableitungsregeln (insbesondere die Kettenregel) kennen und für Funktionsuntersuchungen in verschiedenen Bereichen verwenden
+- – Weitere Ableitungsregeln (insbesondere die Kettenregel) kennen und für Funktionsuntersuchungen in verschiedenen Bereichen verwenden
 
-- - Den Begriff Stetigkeit kennen und erläutern
+- – Den Begriff Stetigkeit kennen und erläutern
 
-- - Den Begriff Differenzierbarkeit sowie den Zusammenhang zwischen Differenzierbarkeit und Stetigkeit kennen
+- – Den Begriff Differenzierbarkeit sowie den Zusammenhang zwischen Differenzierbarkeit und Stetigkeit kennen
 
 Integralrechnung
 
-- - Den Begriff Stammfunktion kennen und zur Beschreibung von Funktionen einsetzen
+- – Den Begriff Stammfunktion kennen und zur Beschreibung von Funktionen einsetzen
 
-- - Den Zusammenhang zwischen Funktion und Stammfunktion in deren grafischer Darstellung (er)kennen und beschreiben
+- – Den Zusammenhang zwischen Funktion und Stammfunktion in deren grafischer Darstellung (er)kennen und beschreiben
 
-- - Den Begriff des bestimmten Integrals als Grenzwert einer Summe von Produkten interpretieren und beschreiben
+- – Den Begriff des bestimmten Integrals als Grenzwert einer Summe von Produkten interpretieren und beschreiben
 
-- - Das bestimmte Integral in verschiedenen Kontexten interpretieren und entsprechende Sachverhalte durch Integrale beschreiben (insbesondere Flächeninhalte, Volumina, Weglängen, Geschwindigkeiten, Arbeit und Energie; allenfalls weitere physikalische Deutungen)
+- – Das bestimmte Integral in verschiedenen Kontexten interpretieren und entsprechende Sachverhalte durch Integrale beschreiben (insbesondere Flächeninhalte, Volumina, Weglängen, Geschwindigkeiten, Arbeit und Energie; allenfalls weitere physikalische Deutungen)
 
-- - Einfache Regeln des Integrierens kennen und anwenden : Potenzregel, Summenregel
+- – Einfache Regeln des Integrierens kennen und anwenden : Potenzregel, Summenregel
 
-/Dokumente/Bundesnormen/NOR40214229/image006.png
+/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img10is.png
 
-/Dokumente/Bundesnormen/NOR40214229/image007.png
+/Dokumente/Bundesnormen/NOR40234997/hauptdokument.img11is.png
 
   ; bestimmte Integrale von Polynomfunktionen ermitteln
 
@@ -3026,59 +3240,59 @@ Integralrechnung
 
 Sicherung der Nachhaltigkeit
 
-- - Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
+- – Notwendiges Vorwissen für die Kompetenzbereiche dieses Moduls wiederholen und aktivieren
 
-- - Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
+- – Grundlagen für die Kompetenzbereiche dieses Moduls ergänzen und bereitstellen
 
-- - Grundkompetenzen nachhaltig sichern
+- – Grundkompetenzen nachhaltig sichern
 
 Beschreibende Statistik
 
-- - Werte aus tabellarischen und elementaren grafischen Darstellungen ermitteln und im jeweiligen Kontext interpretieren : Stabdiagramm (bzw. Säulendiagramm, Balkendiagramm), Kreisdiagramm, Liniendiagramm, Prozentstreifen, Piktogramm, Stängel-Blatt-Diagramm, Kastenschaubild, Histogramm (mit gleichen Klassenbreiten), Streudiagramm (bzw. Punktwolkendiagramm)
+- – Werte aus tabellarischen und elementaren grafischen Darstellungen ermitteln und im jeweiligen Kontext interpretieren : Stabdiagramm (bzw. Säulendiagramm, Balkendiagramm), Kreisdiagramm, Liniendiagramm, Prozentstreifen, Piktogramm, Stängel-Blatt-Diagramm, Kastenschaubild, Histogramm (mit gleichen Klassenbreiten), Streudiagramm (bzw. Punktwolkendiagramm)
 
-- - Tabellen und elementare statistische Grafiken erstellen, zwischen Darstellungsformen wechseln
+- – Tabellen und elementare statistische Grafiken erstellen, zwischen Darstellungsformen wechseln
 
-- - Stärken, Schwächen und Manipulationsmöglichkeiten elementarer statistischer Grafiken nennen und in Anwendungen berücksichtigen
+- – Stärken, Schwächen und Manipulationsmöglichkeiten elementarer statistischer Grafiken nennen und in Anwendungen berücksichtigen
 
-- - Statistische Kennzahlen für einfache Datensätze ermitteln und im Kontext interpretieren : absolute und relative Häufigkeiten, arithmetisches Mittel, Median, Modus, Quartile, Spannweite, empirische Varianz und Standardabweichung
+- – Statistische Kennzahlen für einfache Datensätze ermitteln und im Kontext interpretieren : absolute und relative Häufigkeiten, arithmetisches Mittel, Median, Modus, Quartile, Spannweite, empirische Varianz und Standardabweichung
 
-- - Definition und wichtige Eigenschaften des arithmetischen Mittels und des Medians angeben und nutzen, die Entscheidung für die Verwendung einer bestimmten Kennzahl begründen
+- – Definition und wichtige Eigenschaften des arithmetischen Mittels und des Medians angeben und nutzen, die Entscheidung für die Verwendung einer bestimmten Kennzahl begründen
 
 Wahrscheinlichkeitsrechnung, Grundbegriffe
 
-- - Grundraum und Ereignisse in vorgegebenen Situationen verbal bzw. formal angeben
+- – Grundraum und Ereignisse in vorgegebenen Situationen verbal bzw. formal angeben
 
-- - Relative Häufigkeit einer Versuchsserie (frequentistische Deutung) bzw. relativen Anteil (unter Verwendung der Laplace-Annahme) als Wahrscheinlichkeit interpretieren und umgekehrt Wahrscheinlichkeit als relative Häufigkeit einer Versuchsserie bzw. als relativen Anteil interpretieren
+- – Relative Häufigkeit einer Versuchsserie (frequentistische Deutung) bzw. relativen Anteil (unter Verwendung der Laplace-Annahme) als Wahrscheinlichkeit interpretieren und umgekehrt Wahrscheinlichkeit als relative Häufigkeit einer Versuchsserie bzw. als relativen Anteil interpretieren
 
-- - Additionsregel und Multiplikationsregel für Wahrscheinlichkeiten anwenden und interpretieren, Situationen mit Hilfe von Baumdiagrammen darstellen und diese Darstellungen interpretieren, den Begriff bedingte Wahrscheinlichkeit kennen und verständig einsetzen
+- – Additionsregel und Multiplikationsregel für Wahrscheinlichkeiten anwenden und interpretieren, Situationen mit Hilfe von Baumdiagrammen darstellen und diese Darstellungen interpretieren, den Begriff bedingte Wahrscheinlichkeit kennen und verständig einsetzen
 
-- - Den Satz von Bayes kennen und anwenden
+- – Den Satz von Bayes kennen und anwenden
 
 Wahrscheinlichkeitsverteilungen
 
-- - Die Begriffe Zufallsvariable, (Wahrscheinlichkeits-)Verteilung, Erwartungswert und Standardabweichung verständig interpretieren und einsetzen
+- – Die Begriffe Zufallsvariable, (Wahrscheinlichkeits-)Verteilung, Erwartungswert und Standardabweichung verständig interpretieren und einsetzen
 
-- - Binomialverteilung als Modell einer diskreten Verteilung kennen, Erwartungswert sowie Varianz/Standardabweichung binomialverteilter Zufallsgrößen ermitteln, Wahrscheinlichkeitsverteilung binomialverteilter Zufallsgrößen angeben, den Binomialkoeffizienten und seine wichtigsten Eigenschaften kennen, einzelne Wahrscheinlichkeitswerte und Intervallwahrscheinlichkeiten ermitteln und im Kontext interpretieren
+- – Binomialverteilung als Modell einer diskreten Verteilung kennen, Erwartungswert sowie Varianz/Standardabweichung binomialverteilter Zufallsgrößen ermitteln, Wahrscheinlichkeitsverteilung binomialverteilter Zufallsgrößen angeben, den Binomialkoeffizienten und seine wichtigsten Eigenschaften kennen, einzelne Wahrscheinlichkeitswerte und Intervallwahrscheinlichkeiten ermitteln und im Kontext interpretieren
 
-- - Situationen erkennen und beschreiben, in denen mit Binomialverteilung angemessen modelliert werden kann
+- – Situationen erkennen und beschreiben, in denen mit Binomialverteilung angemessen modelliert werden kann
 
-- - Die Normalverteilung als Approximation der Binomialverteilung anwenden
+- – Die Normalverteilung als Approximation der Binomialverteilung anwenden
 
-- - Dichte- und Verteilungsfunktion normalverteilter Zufallsgrößen verständig interpretieren und einsetzen, Intervallwahrscheinlichkeiten aus der Verteilungsfunktion der Standardnormalverteilung ermitteln und im Kontext interpretieren
+- – Dichte- und Verteilungsfunktion normalverteilter Zufallsgrößen verständig interpretieren und einsetzen, Intervallwahrscheinlichkeiten aus der Verteilungsfunktion der Standardnormalverteilung ermitteln und im Kontext interpretieren
 
-- - Symmetrische Intervalle um den Erwartungswert („Schätzbereiche“ für Zufallsvariable) als wichtiges Mittel zur Beschreibung des Verhaltens von Stichproben kennen; Schätzbereiche für relative Häufigkeiten (bei Modellierung mit der Normalapproximation der Binomialverteilung) ermitteln; den Zusammenhang zwischen Stichprobengröße, Intervallbreite und Sicherheit allgemein beschreiben und in konkreten Situationen erläutern
+- – Symmetrische Intervalle um den Erwartungswert („Schätzbereiche“ für Zufallsvariable) als wichtiges Mittel zur Beschreibung des Verhaltens von Stichproben kennen; Schätzbereiche für relative Häufigkeiten (bei Modellierung mit der Normalapproximation der Binomialverteilung) ermitteln; den Zusammenhang zwischen Stichprobengröße, Intervallbreite und Sicherheit allgemein beschreiben und in konkreten Situationen erläutern
 
 Schließende/Beurteilende Statistik
 
-- - Konfidenzintervalle als Schätzung für eine Wahrscheinlichkeit oder einen unbekannten Anteil p auf Basis einer durch die Normalverteilung approximierten Binomialverteilung ermitteln und im jeweiligen Kontext interpretieren; Formel(n) für die Stichprobengröße interpretieren (Zusammenhang mit Sicherheit, Intervallbreite und Stichprobenparameter) und erforderliche Stichprobengröße daraus ermitteln
+- – Konfidenzintervalle als Schätzung für eine Wahrscheinlichkeit oder einen unbekannten Anteil p auf Basis einer durch die Normalverteilung approximierten Binomialverteilung ermitteln und im jeweiligen Kontext interpretieren; Formel(n) für die Stichprobengröße interpretieren (Zusammenhang mit Sicherheit, Intervallbreite und Stichprobenparameter) und erforderliche Stichprobengröße daraus ermitteln
 
-- - Einfache statistische Hypothesentests durchführen und deren Ergebnisse interpretieren
+- – Einfache statistische Hypothesentests durchführen und deren Ergebnisse interpretieren
 
 8. Semester – Kompetenzmodul 8 („Wiederholung und Vertiefung“)
 
 Sicherung der Nachhaltigkeit
 
-- - Wiederholen, Vertiefen von Fähigkeiten und Vernetzen von Inhalten, um einen umfassenden Überblick über die Zusammenhänge unterschiedlicher mathematischer Gebiete zu gewinnen
+- – Wiederholen, Vertiefen von Fähigkeiten und Vernetzen von Inhalten, um einen umfassenden Überblick über die Zusammenhänge unterschiedlicher mathematischer Gebiete zu gewinnen
 
 ## BIOLOGIE UND UMWELTKUNDE
 
@@ -3122,11 +3336,11 @@ Didaktische Grundsätze (3. und 4. Semester)
 
 Das Kompetenzmodell Naturwissenschaften gibt als Handlungsdimension die Charakteristika naturwissenschaftlicher Forschungsarbeit vor. Dabei wird von drei Kompetenzbereichen ausgegangen:
 
-  - - Aneignen von Fachwissen
+  - – Aneignen von Fachwissen
 
-  - - selbstständiger Erkenntnisgewinn mittels Beobachtung und Experiment
+  - – selbstständiger Erkenntnisgewinn mittels Beobachtung und Experiment
 
-  - - Anwendung des Wissens und der Erkenntnisse, im gesellschaftlichen Diskurs Standpunkte begründen und im Alltag reflektiert handeln
+  - – Anwendung des Wissens und der Erkenntnisse, im gesellschaftlichen Diskurs Standpunkte begründen und im Alltag reflektiert handeln
 
 Im Rahmen des Faches Biologie und Umweltkunde werden diese Kompetenzbereiche wie folgt beschrieben:
 
@@ -3184,13 +3398,13 @@ Das Erfassen, Ordnen und Wiedererkennen von Strukturen ist die Grundlage für da
 
 Es hilft zB beim Verständnis folgender Phänomene:
 
-    - - Prinzip der Oberflächenvergrößerung
+    - – Prinzip der Oberflächenvergrößerung
 
-    - - Schlüssel-Schloss-Prinzip
+    - – Schlüssel-Schloss-Prinzip
 
-    - - Gegenstromprinzip
+    - – Gegenstromprinzip
 
-    - - Gegenspielerprinzip
+    - – Gegenspielerprinzip
 
 Reproduktion
 
@@ -3198,17 +3412,17 @@ Lebewesen sind fähig zur Reproduktion. Diese beruht auf der Weitergabe von Erbi
 
 Es hilft zB beim Verständnis folgender Prozesse:
 
-    - - Identische Replikation der Erbinformation
+    - – Identische Replikation der Erbinformation
 
-    - - Mutation und Rekombination
+    - – Mutation und Rekombination
 
-    - - Wachstum auf Basis von Zellteilungsvorgängen (Mitose)
+    - – Wachstum auf Basis von Zellteilungsvorgängen (Mitose)
 
-    - - Bildung von Gameten (Meiose)
+    - – Bildung von Gameten (Meiose)
 
-    - - Sexuelle Fortpflanzung und ungeschlechtliche Vermehrung
+    - – Sexuelle Fortpflanzung und ungeschlechtliche Vermehrung
 
-    - - Generationenfolge und Evolution in Populationen
+    - – Generationenfolge und Evolution in Populationen
 
 Kompartimentierung
 
@@ -3216,9 +3430,9 @@ Dieses Basiskonzept verdeutlicht das Bausteinprinzip von Organismen und Ökosyst
 
 Es hilft zB beim Verständnis folgender Phänomene:
 
-    - - Zellorganellen, Zellen, Geweben und Organe als abgegrenzte Reaktionsräume innerhalb eines Organismus (Prinzip der Arbeitsteilung)
+    - – Zellorganellen, Zellen, Geweben und Organe als abgegrenzte Reaktionsräume innerhalb eines Organismus (Prinzip der Arbeitsteilung)
 
-    - - Kompartimentierung auf der Ebene von Populationen (Arbeitsteilung bei sozial organisierten Arten) und Ökosystemen
+    - – Kompartimentierung auf der Ebene von Populationen (Arbeitsteilung bei sozial organisierten Arten) und Ökosystemen
 
 Steuerung und Regelung
 
@@ -3226,15 +3440,15 @@ Lebende Systeme halten bestimmte Zustände durch Regulation aufrecht und reagier
 
 Es hilft zB beim Verständnis folgender Phänomene:
 
-    - - Hormonelle Regulation
+    - – Hormonelle Regulation
 
-    - - Rückkoppelungsmechanismen
+    - – Rückkoppelungsmechanismen
 
-    - - Funktion des Nervensystems
+    - – Funktion des Nervensystems
 
-    - - Steuerung von Entwicklungsprozessen durch Veränderung der Genaktivierung
+    - – Steuerung von Entwicklungsprozessen durch Veränderung der Genaktivierung
 
-    - - Beziehungen zwischen Organismen und Lebensgemeinschaften
+    - – Beziehungen zwischen Organismen und Lebensgemeinschaften
 
 Stoff- und Energieumwandlung
 
@@ -3242,15 +3456,15 @@ Lebewesen sind offene Systeme und gebunden an Stoff- und Energieumwandlung. Die 
 
 Es hilft zB beim Verständnis folgender Phänomene:
 
-    - - Assimilation
+    - – Assimilation
 
-    - - Dissimilation
+    - – Dissimilation
 
-    - - Ernährung, Verdauung und Ausscheidung
+    - – Ernährung, Verdauung und Ausscheidung
 
-    - - Stofferhaltung und Stoffumwandlung sowie Energiefluss
+    - – Stofferhaltung und Stoffumwandlung sowie Energiefluss
 
-    - - Stoffkreisläufe in einem Ökosystem
+    - – Stoffkreisläufe in einem Ökosystem
 
 Information und Kommunikation
 
@@ -3258,13 +3472,13 @@ Lebewesen – und auch ihre Zellen und Gewebe – haben die Fähigkeit Informati
 
 Es hilft zB beim Verständnis folgender Prozesse:
 
-    - - Erregungsleitung
+    - – Erregungsleitung
 
-    - - Aufnahme von Informationen aus der Umwelt über Sinneszellen und Sinnesorgane
+    - – Aufnahme von Informationen aus der Umwelt über Sinneszellen und Sinnesorgane
 
-    - - Kommunikation auf zellulärer und molekularer Ebene (zB Immunsystem und Hormonsystem)
+    - – Kommunikation auf zellulärer und molekularer Ebene (zB Immunsystem und Hormonsystem)
 
-    - - genetische und epigenetische Information
+    - – genetische und epigenetische Information
 
 Variabilität, Verwandtschaft, Geschichte und Evolution
 
@@ -3272,13 +3486,13 @@ Die Variabilität bei Lebewesen hat ihre Ursache in der Mutation von Erbanlagen 
 
 Es hilft zB beim Verständnis folgender Phänomene:
 
-    - - Vielfalt der Organismen
+    - – Vielfalt der Organismen
 
-    - - Veränderlichkeit durch Evolution
+    - – Veränderlichkeit durch Evolution
 
-    - - Evolutionsprozesse, die zur heutigen beobachtbaren Vielfalt der Lebewesen und zur Entwicklung des Menschen geführt haben
+    - – Evolutionsprozesse, die zur heutigen beobachtbaren Vielfalt der Lebewesen und zur Entwicklung des Menschen geführt haben
 
-    - - Verwandtschaft des Menschen mit den übrigen Lebewesen
+    - – Verwandtschaft des Menschen mit den übrigen Lebewesen
 
 Bildungs- und Lehraufgabe, Lehrstoff:
 
@@ -3286,63 +3500,63 @@ Bildungs- und Lehraufgabe, Lehrstoff:
 
 Lerninhalte
 
-    - - Die Zelle als Grundbaustein der Organismen; Zusammenhänge zwischen Lebensvorgängen und Zellstrukturen
+    - – Die Zelle als Grundbaustein der Organismen; Zusammenhänge zwischen Lebensvorgängen und Zellstrukturen
 
-    - - Die Mitose und ihre Bedeutung für Wachstum, Zelldifferenzierung und Entstehung vielzelliger Organismen
+    - – Die Mitose und ihre Bedeutung für Wachstum, Zelldifferenzierung und Entstehung vielzelliger Organismen
 
-    - - Unterschiede zwischen Pro- und Eukaryoten; Bedeutung von Mikroorganismen für ökologische Kreisläufe
+    - – Unterschiede zwischen Pro- und Eukaryoten; Bedeutung von Mikroorganismen für ökologische Kreisläufe
 
-    - - Biotechnische Verfahren bei der Nahrungsmittelproduktion
+    - – Biotechnische Verfahren bei der Nahrungsmittelproduktion
 
-    - - Bau, Fortpflanzung und Lebensweise pflanzlicher Organismen
+    - – Bau, Fortpflanzung und Lebensweise pflanzlicher Organismen
 
-    - - Stoffwechselvorgänge: Assimilation (Fotosynthese und heterotrophe Assimilation) und Dissimilation (Gärung und Zellatmung)
+    - – Stoffwechselvorgänge: Assimilation (Fotosynthese und heterotrophe Assimilation) und Dissimilation (Gärung und Zellatmung)
 
-    - - Ökologie und Nachhaltigkeit: (Welt-)Ernährung, verschiedene Formen der Landwirtschaft
+    - – Ökologie und Nachhaltigkeit: (Welt-)Ernährung, verschiedene Formen der Landwirtschaft
 
-    - - Bau und Funktion der Organsysteme des Stoffwechsels (Verdauung, Atmung, Kreislauf, Ausscheidung) und deren Ausbildung in unterschiedlichen Organisationsebenen und Lebensräumen
+    - – Bau und Funktion der Organsysteme des Stoffwechsels (Verdauung, Atmung, Kreislauf, Ausscheidung) und deren Ausbildung in unterschiedlichen Organisationsebenen und Lebensräumen
 
-    - - Gesunde und ausgewogene Ernährung
+    - – Gesunde und ausgewogene Ernährung
 
-    - - Information und Kommunikation im Nervensystem (Reizaufnahme, Erregungsleitung, Verarbeitung, Einfluss von Drogen)
+    - – Information und Kommunikation im Nervensystem (Reizaufnahme, Erregungsleitung, Verarbeitung, Einfluss von Drogen)
 
-    - - Information und Kommunikation im Hormonsystem
+    - – Information und Kommunikation im Hormonsystem
 
-    - - Bedeutung der Meiose für die geschlechtliche Fortpflanzung
+    - – Bedeutung der Meiose für die geschlechtliche Fortpflanzung
 
-    - - Sexualität als biologisches, soziales und ethisches Phänomen
+    - – Sexualität als biologisches, soziales und ethisches Phänomen
 
-    - - Embryonalentwicklung beim Menschen und mögliche Fortpflanzungsmanipulationen
+    - – Embryonalentwicklung beim Menschen und mögliche Fortpflanzungsmanipulationen
 
-    - - Vernetzte Systeme: Ökologie, Ökonomie und Nachhaltigkeit
+    - – Vernetzte Systeme: Ökologie, Ökonomie und Nachhaltigkeit
 
 4. Semester – Kompetenzmodul 2
 
 Lerninhalte
 
-    - - Ökosysteme (Stoff- und Energiekreisläufe, Umweltfaktoren, Sukzession, Konvergenzerscheinungen)
+    - – Ökosysteme (Stoff- und Energiekreisläufe, Umweltfaktoren, Sukzession, Konvergenzerscheinungen)
 
-    - - Umweltprobleme (zB Klimawandel), deren Ursachen und nachhaltige Lösungsmöglichkeiten
+    - – Umweltprobleme (zB Klimawandel), deren Ursachen und nachhaltige Lösungsmöglichkeiten
 
-    - - Funktionsweise des Immunsystems und Auswirkungen von Störungen (zB Allergien, AIDS)
+    - – Funktionsweise des Immunsystems und Auswirkungen von Störungen (zB Allergien, AIDS)
 
-    - - Verhaltensbiologie
+    - – Verhaltensbiologie
 
-    - - Aufbau und Struktur der Erde, geodynamische Formungskräfte
+    - – Aufbau und Struktur der Erde, geodynamische Formungskräfte
 
-    - - Zytologische und molekulare Grundlagen der Vererbung
+    - – Zytologische und molekulare Grundlagen der Vererbung
 
-    - - Biochemische Vorgänge bei der Proteinsynthese (Transkription, Translation, Regulation der Genaktivität, Epigenetik)
+    - – Biochemische Vorgänge bei der Proteinsynthese (Transkription, Translation, Regulation der Genaktivität, Epigenetik)
 
-    - - Vererbungsregeln und Humangenetik
+    - – Vererbungsregeln und Humangenetik
 
-    - - Evolutionsmechanismen; chemische und biologische Evolution
+    - – Evolutionsmechanismen; chemische und biologische Evolution
 
-    - - Biotechnologische Verfahren, deren Anwendung und mögliche Auswirkungen; Wissenschafts- und Bioethik
+    - – Biotechnologische Verfahren, deren Anwendung und mögliche Auswirkungen; Wissenschafts- und Bioethik
 
-    - - Entwicklungsgeschichte des Menschen; Evolutionstheorien
+    - – Entwicklungsgeschichte des Menschen; Evolutionstheorien
 
-    - - Evolution als Basis für die Vielfalt der Organismen und für den Wandel von Ökosystemen, Organen und zellulären Strukturen
+    - – Evolution als Basis für die Vielfalt der Organismen und für den Wandel von Ökosystemen, Organen und zellulären Strukturen
 
 ## CHEMIE
 
@@ -3596,41 +3810,41 @@ W: Fachwissen
 
 In diesem Bereich erwerben Studierende physikalisches Fachwissen und wenden dieses Fachwissen in verschiedenen Kontexten an. Studierende zeigen Kompetenzen dadurch dass sie
 
-- - Vorgänge und Phänomene in Natur, Alltag und Technik beschreiben und benennen,
+- – Vorgänge und Phänomene in Natur, Alltag und Technik beschreiben und benennen,
 
-- - mit Informationen aus fachlichen Medien und Quellen umgehen,
+- – mit Informationen aus fachlichen Medien und Quellen umgehen,
 
-- - Vorgänge und Phänomene in Natur, Alltag und Technik in verschiedenen Formen (Bild, Grafik, Tabelle, Diagramm, formale Zusammenhänge, Modelle, ...) darstellen, erläutern und adressatengerecht kommunizieren,
+- – Vorgänge und Phänomene in Natur, Alltag und Technik in verschiedenen Formen (Bild, Grafik, Tabelle, Diagramm, formale Zusammenhänge, Modelle, ...) darstellen, erläutern und adressatengerecht kommunizieren,
 
-- - Fachwissen in unterschiedlichen Kontexten anwenden.
+- – Fachwissen in unterschiedlichen Kontexten anwenden.
 
 E: Experimentieren und Erkenntnisgewinnung
 
 In diesem Bereich erwerben Studierende Fähigkeiten und Fertigkeiten im Umgang mit physikalischen Arbeitsweisen. Studierende zeigen Kompetenzen dadurch dass sie
 
-- - zu Vorgängen und Phänomenen in Natur, Alltag und Technik naturwissenschaftliche Fragen formulieren und Hypothesen aufstellen,
+- – zu Vorgängen und Phänomenen in Natur, Alltag und Technik naturwissenschaftliche Fragen formulieren und Hypothesen aufstellen,
 
-- - mittels Simulationen oder Experimenten Daten analysieren (ordnen, vergleichen, Abhängigkeiten feststellen, Zuverlässigkeit einschätzen),
+- – mittels Simulationen oder Experimenten Daten analysieren (ordnen, vergleichen, Abhängigkeiten feststellen, Zuverlässigkeit einschätzen),
 
-- - Daten durch mathematische und physikalische Modelle abbilden und interpretieren.
+- – Daten durch mathematische und physikalische Modelle abbilden und interpretieren.
 
 S: Standpunkte begründen und aus naturwissenschaftlicher Sicht bewerten
 
 In diesem Bereich erwerben Studierende die Fähigkeit, naturwissenschaftlich begründet zu argumentieren und am gesellschaftlichen Diskurs teilzunehmen. Studierende zeigen Kompetenzen dadurch dass sie
 
-- - Bedeutung, Chancen und Risiken der Anwendungen von naturwissenschaftlichen Erkenntnissen auf persönlicher, regionaler und globaler Ebene erkennen, um verantwortungsbewusst handeln zu können,
+- – Bedeutung, Chancen und Risiken der Anwendungen von naturwissenschaftlichen Erkenntnissen auf persönlicher, regionaler und globaler Ebene erkennen, um verantwortungsbewusst handeln zu können,
 
-- - Naturwissenschaftliche von nicht-naturwissenschaftlichen Argumentationen und Fragestellungen unterscheiden,
+- – Naturwissenschaftliche von nicht-naturwissenschaftlichen Argumentationen und Fragestellungen unterscheiden,
 
-- - Informationen aus unterschiedlich verlässlichen Quellen aus naturwissenschaftlicher Sicht und aus anderen Blickwinkeln (zB ökonomisch, ökologisch, ethisch) reflektieren,
+- – Informationen aus unterschiedlich verlässlichen Quellen aus naturwissenschaftlicher Sicht und aus anderen Blickwinkeln (zB ökonomisch, ökologisch, ethisch) reflektieren,
 
-- - Entscheidungskriterien für das eigene Handeln entwickeln und aus naturwissenschaftlicher Sicht überprüfen.
+- – Entscheidungskriterien für das eigene Handeln entwickeln und aus naturwissenschaftlicher Sicht überprüfen.
 
 Die Anforderungsniveaus (Komplexität) der Kompetenzen der drei Bereiche sind in zwei Stufen eingeteilt:
 
-- - Reproduktions- und Transferleistungen
+- – Reproduktions- und Transferleistungen
 
-- - Reflexion und Problemlösung
+- – Reflexion und Problemlösung
 
 Darüber hinaus gelten folgende didaktische Grundsätze:
 
@@ -3682,35 +3896,35 @@ Bildungs- und Lehraufgabe (7. und 8. Semester):
 
 Die Bedeutung der Darstellenden Geometrie in der allgemein bildenden höheren Schule für Berufstätige beruht auf folgenden wesentlichen Aspekten:
 
-- - die Grundsätze der Geometrie sind die Basis für zeitlose, unveränderliche und in vielen Gebieten anwendbare Denkstrukturen und haben daher den Charakter einer Schlüsselqualifikation
+- – die Grundsätze der Geometrie sind die Basis für zeitlose, unveränderliche und in vielen Gebieten anwendbare Denkstrukturen und haben daher den Charakter einer Schlüsselqualifikation
 
-- - die Geometrie als Mittel zur eindeutigen Beschreibung von Raumsituationen ist das adäquate Instrument zur Analyse und Lösung räumlicher Probleme
+- – die Geometrie als Mittel zur eindeutigen Beschreibung von Raumsituationen ist das adäquate Instrument zur Analyse und Lösung räumlicher Probleme
 
-- - das händische Konstruieren einerseits und die Verwendung zeitgemäßer 3D-CAD-Software andererseits fördern die Orientierung im Raum und das Erkennen bzw. die Kenntnis geometrischer Zusammenhänge
+- – das händische Konstruieren einerseits und die Verwendung zeitgemäßer 3D-CAD-Software andererseits fördern die Orientierung im Raum und das Erkennen bzw. die Kenntnis geometrischer Zusammenhänge
 
-- - die Darstellende Geometrie bildet eine Brücke zwischen realen Objekten der Umwelt und idealisierten räumlichen Modellen und ermöglicht die Übertragung von der Realität in die räumliche Vorstellung
+- – die Darstellende Geometrie bildet eine Brücke zwischen realen Objekten der Umwelt und idealisierten räumlichen Modellen und ermöglicht die Übertragung von der Realität in die räumliche Vorstellung
 
-- - das Arbeiten mit abstrahierten und virtuellen geometrischen Objekten fördert im hohen Maße das räumliche Vorstellungsvermögen
+- – das Arbeiten mit abstrahierten und virtuellen geometrischen Objekten fördert im hohen Maße das räumliche Vorstellungsvermögen
 
 Kompetenzorientierter Unterricht aus Darstellender Geometrie zielt auf den Erwerb nachhaltig verfügbarer geometrischer Fähigkeiten und Fertigkeiten der Lernenden ab. Die Studierenden sollen dadurch in der Lage sein, selbstständig vertraute und neue Aufgabenstellungen in verschiedenartigen Situationen erfolgreich bearbeiten beziehungsweise lösen zu können. Insbesondere sollen die Studierenden unter anderem folgende Ziele und Fähigkeiten erreichen:
 
-- - die Weiterentwicklung der Raumvorstellung und die Förderung des Raumdenkens
+- – die Weiterentwicklung der Raumvorstellung und die Förderung des Raumdenkens
 
-- - die Strukturierung des konstruktiven Raumdenkens
+- – die Strukturierung des konstruktiven Raumdenkens
 
-- - die Befähigung zum Bearbeiten und Lösen räumlicher Aufgaben mit adäquaten geometrischen Verfahren sowie zum Erstellen geeigneter Dokumentationen unter Verwendung der geometrischen Fachsprache
+- – die Befähigung zum Bearbeiten und Lösen räumlicher Aufgaben mit adäquaten geometrischen Verfahren sowie zum Erstellen geeigneter Dokumentationen unter Verwendung der geometrischen Fachsprache
 
-- - das Lesen und Herstellen von Rissen räumlicher Objekte
+- – das Lesen und Herstellen von Rissen räumlicher Objekte
 
-- - die Entwicklung und Vertiefung der algorithmischen Denkfähigkeit durch die Beschäftigung mit raumgeometrischen Problemen
+- – die Entwicklung und Vertiefung der algorithmischen Denkfähigkeit durch die Beschäftigung mit raumgeometrischen Problemen
 
-- - die Befähigung zum selbstständigen Bearbeiten und Lösen neuer geometrischer Aufgabenstellungen in verschiedenartigen Situationen
+- – die Befähigung zum selbstständigen Bearbeiten und Lösen neuer geometrischer Aufgabenstellungen in verschiedenartigen Situationen
 
-- - das Vermögen, Handskizzen, klassisch konstruktive Methoden sowie 3D-CAD-Software sinnvoll einzusetzen
+- – das Vermögen, Handskizzen, klassisch konstruktive Methoden sowie 3D-CAD-Software sinnvoll einzusetzen
 
-- - das Anwenden geometrischer Grundkenntnisse auf naturwissenschaftliche und technische Problemstellungen
+- – das Anwenden geometrischer Grundkenntnisse auf naturwissenschaftliche und technische Problemstellungen
 
-- - das Erkennen von Querverbindungen zur Mathematik, zur Informatik, zu den Natur-wissenschaften, zur Technik und zur bildenden Kunst
+- – das Erkennen von Querverbindungen zur Mathematik, zur Informatik, zu den Natur-wissenschaften, zur Technik und zur bildenden Kunst
 
 ### Beiträge zu den Bildungsbereichen
 
@@ -3738,29 +3952,29 @@ Didaktische Grundsätze (7. und 8. Semester):
 
 Für die Planung und Durchführung des kompetenzorientierten Unterrichts aus Darstellender Geometrie empfiehlt sich unter anderem die Beachtung folgender Grundsätze:
 
-- - Ausgehend von bekannten räumlichen Objekten aus der Vorstellungswelt der Studierenden werden geometrische Grundbegriffe erarbeitet. Das ermöglicht den Schritt von der unmittelbaren Objektbetrachtung zur selbstständigen Raumvorstellung.
+- – Ausgehend von bekannten räumlichen Objekten aus der Vorstellungswelt der Studierenden werden geometrische Grundbegriffe erarbeitet. Das ermöglicht den Schritt von der unmittelbaren Objektbetrachtung zur selbstständigen Raumvorstellung.
 
-- - Dreidimensionale Objekte werden hinsichtlich ihrer Formen, Strukturen und geometrischen Gesetzmäßigkeiten analysiert und durch die zur Festlegung notwendigen Parameter beschrieben. Dies bildet die Grundlage für die konstruktive Erfassung und die 3D-Modellierung von Raumobjekten.
+- – Dreidimensionale Objekte werden hinsichtlich ihrer Formen, Strukturen und geometrischen Gesetzmäßigkeiten analysiert und durch die zur Festlegung notwendigen Parameter beschrieben. Dies bildet die Grundlage für die konstruktive Erfassung und die 3D-Modellierung von Raumobjekten.
 
-- - Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn Lösungsstrategien anhand der räumlichen Gegebenheiten – nach Möglichkeit am Originalobjekt oder an einem Modell – erarbeitet werden. Durch die Beschäftigung mit raumgeometrischen Aufgaben wird die algorithmische Denk- und Problemlösefähigkeit gefördert. Zur Stützung der Raumanschauung werden axonometrische Risse und Handskizzen verwendet.
+- – Das räumliche Vorstellungsvermögen wird vor allem geschult, wenn Lösungsstrategien anhand der räumlichen Gegebenheiten – nach Möglichkeit am Originalobjekt oder an einem Modell – erarbeitet werden. Durch die Beschäftigung mit raumgeometrischen Aufgaben wird die algorithmische Denk- und Problemlösefähigkeit gefördert. Zur Stützung der Raumanschauung werden axonometrische Risse und Handskizzen verwendet.
 
-- - Freihandzeichnungen begleiten den gesamten Unterricht. Dabei wird auf das Einhalten der Proportionen und der geometrischen Abbildungsregeln geachtet. Das computerunterstützte Modellieren von Raumobjekten wird durch die Anfertigung geometrisch richtiger Handskizzen unterstützt.
+- – Freihandzeichnungen begleiten den gesamten Unterricht. Dabei wird auf das Einhalten der Proportionen und der geometrischen Abbildungsregeln geachtet. Das computerunterstützte Modellieren von Raumobjekten wird durch die Anfertigung geometrisch richtiger Handskizzen unterstützt.
 
-- - Die Auswahl der Aufgaben hat so zu erfolgen, dass für ihre Bearbeitung eine ausgewogene Aufteilung zwischen klassisch-konstruktiven und computerunterstützten Methoden erforderlich ist. Strukturiertes Dokumentieren der wesentlichen Arbeitsschritte unterstützt bei beiden Methoden die Nachvollziehbarkeit.
+- – Die Auswahl der Aufgaben hat so zu erfolgen, dass für ihre Bearbeitung eine ausgewogene Aufteilung zwischen klassisch-konstruktiven und computerunterstützten Methoden erforderlich ist. Strukturiertes Dokumentieren der wesentlichen Arbeitsschritte unterstützt bei beiden Methoden die Nachvollziehbarkeit.
 
-- - Die erworbenen geometrischen Fähigkeiten und Fertigkeiten sind im nachfolgenden Semester zu strukturieren und zu festigen. Neu erworbene Kompetenzen sind stets in Kontext zu bereits früher erworbenen zu stellen.
+- – Die erworbenen geometrischen Fähigkeiten und Fertigkeiten sind im nachfolgenden Semester zu strukturieren und zu festigen. Neu erworbene Kompetenzen sind stets in Kontext zu bereits früher erworbenen zu stellen.
 
-- - Aus den Naturwissenschaften und der Mathematik vertraute Begriffe werden auch im Unterricht der Darstellenden Geometrie verwendet. Mit Hilfe von Problemstellungen aus Technik, Architektur, Design und Kunst, die den Erfahrungen der Studierenden entsprechen, wird geometrisches Wissen und Können entwickelt und gefestigt.
+- – Aus den Naturwissenschaften und der Mathematik vertraute Begriffe werden auch im Unterricht der Darstellenden Geometrie verwendet. Mit Hilfe von Problemstellungen aus Technik, Architektur, Design und Kunst, die den Erfahrungen der Studierenden entsprechen, wird geometrisches Wissen und Können entwickelt und gefestigt.
 
 ### Kompetenzmodell für Darstellende Geometrie
 
 Die Auseinandersetzung mit der Darstellenden Geometrie fördert neben den fachlichen auch allgemeine Kompetenzen (zB Sozialkompetenzen). Die fachlichen Kompetenzen in der Darstellenden Geometrie beziehen sich auf geometrische Handlungen, geometrische Inhalte und Komplexität der erforderlichen kognitiven Prozesse. Sie werden im Kompetenzmodell für Darstellende Geometrie beschrieben. Eine geometrische Kompetenz weist darin drei Dimensionen auf, und zwar eine Handlungs-, eine Inhalts- und eine Komplexitätsdimension.
 
-- - Die Handlungsdimension weist die unterschiedlichen Tätigkeiten aus, die im Geometrieunterricht entwickelt und gefördert werden.
+- – Die Handlungsdimension weist die unterschiedlichen Tätigkeiten aus, die im Geometrieunterricht entwickelt und gefördert werden.
 
-- - Die Inhaltsdimension spiegelt strukturiert die wesentlichen Inhalte aus Darstellender Geometrie wider.
+- – Die Inhaltsdimension spiegelt strukturiert die wesentlichen Inhalte aus Darstellender Geometrie wider.
 
-- - Die Komplexitätsdimension beschreibt die zur Lösung geometrischer Aufgaben- und Problemstellungen notwendigen Anforderungen hinsichtlich der Vernetzung von Grund- und Reflexionswissen.
+- – Die Komplexitätsdimension beschreibt die zur Lösung geometrischer Aufgaben- und Problemstellungen notwendigen Anforderungen hinsichtlich der Vernetzung von Grund- und Reflexionswissen.
 
 Die drei Dimensionen geometrischer Kompetenzen werden im Folgenden konkretisiert.
 
@@ -3768,59 +3982,59 @@ Bereiche der Handlungsdimension
 
 Analysieren, Modellbilden und Planen (H1):
 
-- - Analysieren meint das Erkennen der räumlichen Gesamtsituation und der geometrischen Zusammenhänge, sowie das Zerlegen von Raumobjekten in Teilobjekte, das Erfassen von Relationen und Transformationen.
+- – Analysieren meint das Erkennen der räumlichen Gesamtsituation und der geometrischen Zusammenhänge, sowie das Zerlegen von Raumobjekten in Teilobjekte, das Erfassen von Relationen und Transformationen.
 
-- - Modellbilden meint das Übertragen der aus der Analyse gewonnenen Erkenntnisse in eine idealisierte, vereinfachte, abstrahierte Repräsentationsform.
+- – Modellbilden meint das Übertragen der aus der Analyse gewonnenen Erkenntnisse in eine idealisierte, vereinfachte, abstrahierte Repräsentationsform.
 
-- - Planen meint das Auffinden und Auswählen von Strategien, die zur konkreten Erzeugung eines Modells bzw. der Lösung einer geometrischen Aufgabe führen.
+- – Planen meint das Auffinden und Auswählen von Strategien, die zur konkreten Erzeugung eines Modells bzw. der Lösung einer geometrischen Aufgabe führen.
 
 Operieren (H2):
 
-- - Operieren meint – nach erfolgter Analyse, Modellbildung und Planung – die korrekte, sinnvolle und effiziente Durchführung von Konstruktionsabläufen mit geeigneten Medien und Visualisierungsformen (zB Handskizze, Konstruktionszeichnung, reale und virtuelle Modelle, CAD-Konstruktion). Operieren schließt die verständige und zweckmäßige Verwendung von 3D-CAD-Software mit ein.
+- – Operieren meint – nach erfolgter Analyse, Modellbildung und Planung – die korrekte, sinnvolle und effiziente Durchführung von Konstruktionsabläufen mit geeigneten Medien und Visualisierungsformen (zB Handskizze, Konstruktionszeichnung, reale und virtuelle Modelle, CAD-Konstruktion). Operieren schließt die verständige und zweckmäßige Verwendung von 3D-CAD-Software mit ein.
 
 Interpretieren (H3):
 
-- - Interpretieren meint das Erfassen und mentale Erzeugen dreidimensionaler Modelle aus unterschiedlichen Darstellungsformen.
+- – Interpretieren meint das Erfassen und mentale Erzeugen dreidimensionaler Modelle aus unterschiedlichen Darstellungsformen.
 
 Argumentieren und Begründen (H4):
 
-- - Argumentieren meint das Anführen von geometrischen Überlegungen, die für oder gegen eine bestimmte Sichtweise/Entscheidung sprechen. Argumentieren erfordert eine korrekte und adäquate Verwendung der geometrischen Fachsprache.
+- – Argumentieren meint das Anführen von geometrischen Überlegungen, die für oder gegen eine bestimmte Sichtweise/Entscheidung sprechen. Argumentieren erfordert eine korrekte und adäquate Verwendung der geometrischen Fachsprache.
 
-- - Begründen meint die Angabe einer plausiblen Argumentation bzw. Argumentationskette, die zu bestimmten Schlussfolgerungen oder Entscheidungen führt.
+- – Begründen meint die Angabe einer plausiblen Argumentation bzw. Argumentationskette, die zu bestimmten Schlussfolgerungen oder Entscheidungen führt.
 
 Bereiche der Inhaltsdimension
 
 Geometrische Objekte und deren Eigenschaften (I1):
 
-- - Koordinatensysteme, lineare Grundelemente, Kurven, Flächen, Volumsmodelle, differentialgeometrische Eigenschaften
+- – Koordinatensysteme, lineare Grundelemente, Kurven, Flächen, Volumsmodelle, differentialgeometrische Eigenschaften
 
 Relationen zwischen Objekten (I2):
 
-- - Schnitte, Boolesche Operationen, Maßrelationen
+- – Schnitte, Boolesche Operationen, Maßrelationen
 
 Transformationen (I3):
 
-- - Schiebung, Drehung, Spiegelung, Skalierung
+- – Schiebung, Drehung, Spiegelung, Skalierung
 
 Abbildungen und Risse (I4):
 
-- - Projektion und Riss, Parallelrisse, Schatten in Parallelrissen, Zentralrisse
+- – Projektion und Riss, Parallelrisse, Schatten in Parallelrissen, Zentralrisse
 
 Bereiche der Komplexitätsdimension
 
 Einsetzen von Grundkenntnissen und -fertigkeiten (K1):
 
-- - Einsetzen von Grundkenntnissen und -fertigkeiten meint die Wiedergabe oder direkte Anwendung von grundlegenden geometrischen Begriffen, Objekten und Verfahren. In der Regel sind reproduktives geometrisches Wissen und Können oder die aus dem Kontext unmittelbar erkennbare direkte Anwendung von Kenntnissen bzw. Fertigkeiten erforderlich.
+- – Einsetzen von Grundkenntnissen und -fertigkeiten meint die Wiedergabe oder direkte Anwendung von grundlegenden geometrischen Begriffen, Objekten und Verfahren. In der Regel sind reproduktives geometrisches Wissen und Können oder die aus dem Kontext unmittelbar erkennbare direkte Anwendung von Kenntnissen bzw. Fertigkeiten erforderlich.
 
 Herstellen von Verbindungen (K2):
 
-- - Das Herstellen von Verbindungen ist erforderlich, wenn der geometrische Sachverhalt vielschichtiger ist, so dass eine Kombination von mehreren Inhalts- und Handlungsbereichen zur Bearbeitung notwendig ist.
+- – Das Herstellen von Verbindungen ist erforderlich, wenn der geometrische Sachverhalt vielschichtiger ist, so dass eine Kombination von mehreren Inhalts- und Handlungsbereichen zur Bearbeitung notwendig ist.
 
 Reflektieren, Einsetzen von Reflexionswissen (K3):
 
-- - Reflektieren meint das Nachdenken über geometrische Zusammenhänge, die aus dem dargelegten Sachverhalt nicht unmittelbar ablesbar sind.
+- – Reflektieren meint das Nachdenken über geometrische Zusammenhänge, die aus dem dargelegten Sachverhalt nicht unmittelbar ablesbar sind.
 
-- - Reflexionswissen ist ein durch entsprechende Nachdenkprozesse und daraus folgende Schlüsse entwickeltes Wissen.
+- – Reflexionswissen ist ein durch entsprechende Nachdenkprozesse und daraus folgende Schlüsse entwickeltes Wissen.
 
 Eine fachspezifische Kompetenz wird in diesem Modell durch ein Tripel bestehend aus einem Handlungsbereich, einem Inhaltsbereich und einem Komplexitätsbereich beschrieben (zB H1, I3, K2).
 
@@ -3836,25 +4050,25 @@ Im Folgenden wird für jedes Semester der Lehrstoff gestützt auf die Bereiche d
 
 Folgende zentrale Ideen sind bei der Erarbeitung des Lehrstoffs in beiden Semestern relevant:
 
-- - Einsetzen der Raumvorstellung bei der Bearbeitung von raumgeometrischen Aufgabenstellungen
+- – Einsetzen der Raumvorstellung bei der Bearbeitung von raumgeometrischen Aufgabenstellungen
 
-- - Entwickeln, Vertiefen und Strukturieren des konstruktiven Raumdenkens durch die Beschäftigung mit geometrischen Fragestellungen
+- – Entwickeln, Vertiefen und Strukturieren des konstruktiven Raumdenkens durch die Beschäftigung mit geometrischen Fragestellungen
 
-- - Lesen und Herstellen von Rissen räumlicher Objekte
+- – Lesen und Herstellen von Rissen räumlicher Objekte
 
-- - Anfertigen von geometrisch richtigen Freihandskizzen
+- – Anfertigen von geometrisch richtigen Freihandskizzen
 
-- - Auswählen der geeigneten Werkzeuge (klassisch-konstruktiv oder computergestützt) und geeigneter Darstellungsformen (Freihandskizzen, Parallelrisse und Zentralrisse)
+- – Auswählen der geeigneten Werkzeuge (klassisch-konstruktiv oder computergestützt) und geeigneter Darstellungsformen (Freihandskizzen, Parallelrisse und Zentralrisse)
 
-- - Übersetzen von realen Situationen in geometrische Modelle
+- – Übersetzen von realen Situationen in geometrische Modelle
 
-- - Ermitteln der räumlichen Verhältnisse aus unterschiedlichen Darstellungen
+- – Ermitteln der räumlichen Verhältnisse aus unterschiedlichen Darstellungen
 
-- - Entwickeln der algorithmischen Denkfähigkeit durch die Beschäftigung mit raumgeometrischen Problemen
+- – Entwickeln der algorithmischen Denkfähigkeit durch die Beschäftigung mit raumgeometrischen Problemen
 
-- - Planen von Lösungsstrategien und Sequenzieren des gewählten Lösungswegs
+- – Planen von Lösungsstrategien und Sequenzieren des gewählten Lösungswegs
 
-- - Kommunizieren über geometrische Sachverhalte unter Verwendung der adäquaten Fachsprache
+- – Kommunizieren über geometrische Sachverhalte unter Verwendung der adäquaten Fachsprache
 
 Auf Grund der unterschiedlichen Länge von Winter- und Sommersemester ist eine Verschiebung einzelner Inhalte von Kompetenzmodul 7 in Kompetenzmodul 8 möglich.
 
@@ -3864,139 +4078,139 @@ Geometrische Objekte und deren Eigenschaften
 
 Arbeiten mit linearen Grundelementen (Punkt, Gerade, Ebene, Polygon) und Koordinatensystemen (zB kartesische Welt- und Benutzerkoordinatensysteme):
 
-- - Kennen und Erkennen obiger geometrischer Objekte und ihrer Eigenschaften
+- – Kennen und Erkennen obiger geometrischer Objekte und ihrer Eigenschaften
 
-- - Arbeiten mit Koordinatensystemen (zB Koordinatenwege, Wechsel zwischen Koordinatensystemen)
+- – Arbeiten mit Koordinatensystemen (zB Koordinatenwege, Wechsel zwischen Koordinatensystemen)
 
-- - Argumentieren und Begründen der Wahl geeigneter Positionierungen von Koordinatensystemen und geometrischen Objekten zueinander
+- – Argumentieren und Begründen der Wahl geeigneter Positionierungen von Koordinatensystemen und geometrischen Objekten zueinander
 
 Arbeiten mit Volumsmodellen von Grundkörpern (zB Prismen, Pyramiden, Kugeln, Kegel, Zylinder, Extrusionskörper, Drehkörper) und besonderen Polyedern (zB Platonische Polyeder), sowie von Volumsmodellen, die durch Rotation und Extrusion erzeugt werden (zB Drehkörper, allgemeine Pyramiden, Prismen, Zylinder und Kegel)::
 
-- - Kennen und Erkennen obiger geometrischer Objekte und ihrer Eigenschaften
+- – Kennen und Erkennen obiger geometrischer Objekte und ihrer Eigenschaften
 
-- - Unterscheiden von Flächen- und Volumsmodellen
+- – Unterscheiden von Flächen- und Volumsmodellen
 
-- - Erzeugen obiger Volumsmodelle mit 3D-CAD-Software
+- – Erzeugen obiger Volumsmodelle mit 3D-CAD-Software
 
-- - Analysieren von Objekten der realen Umwelt, Erkennen von Grundkörpern und Polyedern sowie Erfassen ihrer geometrischen Eigenschaften
+- – Analysieren von Objekten der realen Umwelt, Erkennen von Grundkörpern und Polyedern sowie Erfassen ihrer geometrischen Eigenschaften
 
-- - Erfassen und Erzeugen mentaler dreidimensionaler Modelle obiger Volumskörper aus unterschiedlichen Darstellungsformen
+- – Erfassen und Erzeugen mentaler dreidimensionaler Modelle obiger Volumskörper aus unterschiedlichen Darstellungsformen
 
-- - Anführen von Argumenten, die für oder gegen die Verwendung von bestimmten Volumsmodellen sprechen
+- – Anführen von Argumenten, die für oder gegen die Verwendung von bestimmten Volumsmodellen sprechen
 
 Arbeiten mit elementaren Kurven (zB Kreise, Ellipsen, Schraublinien) und Freiformkurven (zB Bézierkurven) sowie mit ihren Parameterdarstellungen und Tangenten:
 
-- - Kennen und Erkennen obiger Kurven und ihrer Eigenschaften
+- – Kennen und Erkennen obiger Kurven und ihrer Eigenschaften
 
-- - Kennen und Ermitteln von Parameterdarstellungen und Tangenten obiger Kurven
+- – Kennen und Ermitteln von Parameterdarstellungen und Tangenten obiger Kurven
 
-- - Erzeugen von Kurven mit geeigneten Medien (zB Handskizze, Konstruktionszeichnung, CAD-Konstruktion)
+- – Erzeugen von Kurven mit geeigneten Medien (zB Handskizze, Konstruktionszeichnung, CAD-Konstruktion)
 
-- - Erfassen und Erzeugen eines mentalen dreidimensionalen Modells von Kurven aus unterschiedlichen Darstellungsformen
+- – Erfassen und Erzeugen eines mentalen dreidimensionalen Modells von Kurven aus unterschiedlichen Darstellungsformen
 
-- - Anführen von Argumenten, die für oder gegen die Verwendung bestimmter Kurven sprechen
+- – Anführen von Argumenten, die für oder gegen die Verwendung bestimmter Kurven sprechen
 
 Relationen zwischen Objekten
 
 Bearbeiten von Lageaufgaben in anschaulichen Parallelrissen und deren Anwendung (zB Schnitte linearer Grundelemente, Würfelschnitte, einfache Durchdringungen ebenflächig begrenzter Objekte):
 
-- - Erfassen und Analysieren der Relationen zwischen geometrischen Objekten
+- – Erfassen und Analysieren der Relationen zwischen geometrischen Objekten
 
-- - Planen von Strategien für die Bearbeitung von Lageaufgaben
+- – Planen von Strategien für die Bearbeitung von Lageaufgaben
 
-- - Durchführen von Lageaufgaben (zB Schnitten) in anschaulichen Parallelrissen
+- – Durchführen von Lageaufgaben (zB Schnitten) in anschaulichen Parallelrissen
 
-- - Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Bearbeitung von Lageaufgaben in anschaulichen Parallelrissen
+- – Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Bearbeitung von Lageaufgaben in anschaulichen Parallelrissen
 
 Bearbeiten von einfachen Lageaufgaben und Maßaufgaben (Bestimmung von Streckenlängen und Winkelmaßen) in zugeordneten Normalrissen:
 
-- - Analysieren geometrischer Objekte im Hinblick auf ihre Lage- und Maßrelationen
+- – Analysieren geometrischer Objekte im Hinblick auf ihre Lage- und Maßrelationen
 
-- - Planen von Strategien für die Bearbeitung von Lage- und Maßaufgaben
+- – Planen von Strategien für die Bearbeitung von Lage- und Maßaufgaben
 
-- - Durchführen von einfachen Lageaufgaben in zugeordneten Normalrissen
+- – Durchführen von einfachen Lageaufgaben in zugeordneten Normalrissen
 
-- - Erfassen von Lage- und Maßrelationen aus unterschiedlichen Darstellungsformen
+- – Erfassen von Lage- und Maßrelationen aus unterschiedlichen Darstellungsformen
 
-- - Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Bearbeitung von Lage- und Maßaufgaben
+- – Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Bearbeitung von Lage- und Maßaufgaben
 
 Arbeiten mit Booleschen Operationen (Vereinigung, Durchschnitt und Differenz):
 
-- - Kennen der Booleschen Operationen und ihrer Eigenschaften
+- – Kennen der Booleschen Operationen und ihrer Eigenschaften
 
-- - Durchführen von Booleschen Operationen
+- – Durchführen von Booleschen Operationen
 
 Modellieren von Objekten aus Grundkörpern durch Boolesche Operationen mit 3D-CAD-Software:
 
-- - Erfassen und Erzeugen mentaler dreidimensionaler Modelle obiger Objekte aus unterschiedlichen Darstellungsformen im Hinblick auf Relationen
+- – Erfassen und Erzeugen mentaler dreidimensionaler Modelle obiger Objekte aus unterschiedlichen Darstellungsformen im Hinblick auf Relationen
 
-- - Modellbilden zur Planung von Strategien für die konkrete Erzeugung obiger Objekte
+- – Modellbilden zur Planung von Strategien für die konkrete Erzeugung obiger Objekte
 
-- - Durchführen von Booleschen Operationen beim Modellieren mit 3D-CAD-Software
+- – Durchführen von Booleschen Operationen beim Modellieren mit 3D-CAD-Software
 
-- - Argumentieren und Begründen der Wahl geeigneter Boolescher Operationen
+- – Argumentieren und Begründen der Wahl geeigneter Boolescher Operationen
 
 Generieren von Volumsmodellen von Rotations- und Extrusionsobjekten (zB Drehkörper, allgemeine Pyramiden, Prismen, Zylinder und Kegel) und Anwendung von Relationen und Transformationen zur Erzeugung komplexerer Volumsmodelle:
 
-- - Analysieren von Relationen und Transformationen, die zur Erzeugung von Volumsmodellen obiger geometrischer Objekte verwendet werden können
+- – Analysieren von Relationen und Transformationen, die zur Erzeugung von Volumsmodellen obiger geometrischer Objekte verwendet werden können
 
-- - Modellbilden zur Planung von Strategien für die konkrete Erzeugung von Volumsmodellen obiger geometrischer Objekte durch geeignete Relationen und Transformationen
+- – Modellbilden zur Planung von Strategien für die konkrete Erzeugung von Volumsmodellen obiger geometrischer Objekte durch geeignete Relationen und Transformationen
 
-- - Durchführen geeigneter Relationen und Transformationen zur Erzeugung von Volumsmodellen komplexer geometrischer Objekte
+- – Durchführen geeigneter Relationen und Transformationen zur Erzeugung von Volumsmodellen komplexer geometrischer Objekte
 
-- - Erfassen von Relationen und Transformationen zur Erzeugung mentaler komplexer geometrischer Modelle
+- – Erfassen von Relationen und Transformationen zur Erzeugung mentaler komplexer geometrischer Modelle
 
-- - Argumentieren und Begründen des Einsatzes geeigneter Relationen und Transformationen bei der Erzeugung von Volumsmodellen komplexer geometrischer Objekte
+- – Argumentieren und Begründen des Einsatzes geeigneter Relationen und Transformationen bei der Erzeugung von Volumsmodellen komplexer geometrischer Objekte
 
 Transformationen
 
 Arbeiten mit Kongruenztransformationen (Schiebung, Drehung, Spiegelung) und Skalierung:
 
-- - Kennen und Analysieren der obigen Transformationen und ihrer Eigenschaften
+- – Kennen und Analysieren der obigen Transformationen und ihrer Eigenschaften
 
-- - Durchführen obiger Transformationen
+- – Durchführen obiger Transformationen
 
 Modellieren von Objekten aus Grundköpern durch Kongruenztransformationen und Skalierung mit 3D-CAD-Software:
 
-- - Erfassen und Erzeugen mentaler dreidimensionaler Modelle aus unterschiedlichen Darstellungsformen im Hinblick auf obige Transformationen
+- – Erfassen und Erzeugen mentaler dreidimensionaler Modelle aus unterschiedlichen Darstellungsformen im Hinblick auf obige Transformationen
 
-- - Modellbilden zur Planung von Strategien für die konkrete Durchführung obiger Transformationen
+- – Modellbilden zur Planung von Strategien für die konkrete Durchführung obiger Transformationen
 
-- - Anwenden von Raumtransformationen zur Erzeugung obiger Objekte
+- – Anwenden von Raumtransformationen zur Erzeugung obiger Objekte
 
-- - Argumentieren und Begründen der Wahl geeigneter Transformationen beim Modellieren von geometrischen Objekten aus Grundkörpern
+- – Argumentieren und Begründen der Wahl geeigneter Transformationen beim Modellieren von geometrischen Objekten aus Grundkörpern
 
 Abbildungen und Risse
 
 Verstehen von Projektionen (Parallel- und Zentralprojektion) als Abbildungen und der Ergebnisse von Projektionen:
 
-- - Kennen und Erkennen von Projektionen und Rissen und ihrer grundlegenden Eigenschaften
+- – Kennen und Erkennen von Projektionen und Rissen und ihrer grundlegenden Eigenschaften
 
-- - Erfassen der geometrischen Bedeutung von Kontur und Umriss
+- – Erfassen der geometrischen Bedeutung von Kontur und Umriss
 
 Arbeiten mit zugeordneten Hauptrissen (Grund-, Auf-, Kreuzriss) und axonometrischen Rissen:
 
-- - Kennen und Erkennen obiger Risse und ihrer grundlegenden Eigenschaften
+- – Kennen und Erkennen obiger Risse und ihrer grundlegenden Eigenschaften
 
-- - Herstellen von geometrisch richtigen Freihandskizzen, zugeordneten Hauptrissen und axonometrischen Rissen von linearen Grundelementen und (zusammengesetzten) Grundkörpern unter Berücksichtigung der Sichtbarkeit
+- – Herstellen von geometrisch richtigen Freihandskizzen, zugeordneten Hauptrissen und axonometrischen Rissen von linearen Grundelementen und (zusammengesetzten) Grundkörpern unter Berücksichtigung der Sichtbarkeit
 
-- - Erfassen und Erzeugung mentaler dreidimensionaler Modelle von zusammengesetzten Grundkörpern aus zugeordneten Hauptrissen und axonometrischen Rissen
+- – Erfassen und Erzeugung mentaler dreidimensionaler Modelle von zusammengesetzten Grundkörpern aus zugeordneten Hauptrissen und axonometrischen Rissen
 
-- - Argumentieren und Begründen der Wahl geeigneter Risse
+- – Argumentieren und Begründen der Wahl geeigneter Risse
 
 Anwenden von grundlegenden Konstruktionsprinzipien zur Darstellung von Schatten bei Parallelbeleuchtung in anschaulichen Parallelrissen:
 
-- - Kennen der grundlegenden Begriffe und Eigenschaften der Parallelbeleuchtung im Hinblick auf Schattenkonstruktionen
+- – Kennen der grundlegenden Begriffe und Eigenschaften der Parallelbeleuchtung im Hinblick auf Schattenkonstruktionen
 
-- - Durchführen von Schattenkonstruktionen
+- – Durchführen von Schattenkonstruktionen
 
-- - Herstellen von geometrisch richtigen Freihandskizzen und Parallelrissen im Zusammenhang mit Schattenkonstruktionen
+- – Herstellen von geometrisch richtigen Freihandskizzen und Parallelrissen im Zusammenhang mit Schattenkonstruktionen
 
-- - Erfassen der Raumsituation aus Parallelrissen von Objekten und deren Schatten
+- – Erfassen der Raumsituation aus Parallelrissen von Objekten und deren Schatten
 
-- - Argumentieren und Begründen der Wahl geeigneter Konstruktionsprinzipien zur Durchführung von Schattenkonstruktionen
+- – Argumentieren und Begründen der Wahl geeigneter Konstruktionsprinzipien zur Durchführung von Schattenkonstruktionen
 
-- - Angeben von Argumenten, die für oder gegen bestimmte Interpretationen der Schattendarstellung sprechen
+- – Angeben von Argumenten, die für oder gegen bestimmte Interpretationen der Schattendarstellung sprechen
 
 8. Semester – Kompetenzmodul 2
 
@@ -4004,83 +4218,83 @@ Geometrische Objekte und deren Eigenschaften
 
 Arbeiten mit Rotations- und Extrusionsflächen (zB Drehflächen, allgemeine Pyramiden-, Prismen-, Zylinder- und Kegelflächen), Schieb- und Regelflächen (anhand ausgewählter Beispiele) und Freiformflächen:
 
-- - Kennen und Erkennen der oben angeführten Flächen und ihrer Eigenschaften
+- – Kennen und Erkennen der oben angeführten Flächen und ihrer Eigenschaften
 
-- - Analysieren von Objekten der realen Umwelt, Erkennen obiger Flächen und Erfassen ihrer geometrischen Eigenschaften
+- – Analysieren von Objekten der realen Umwelt, Erkennen obiger Flächen und Erfassen ihrer geometrischen Eigenschaften
 
-- - Erzeugen von Flächenmodellen mit 3D-CAD-Software
+- – Erzeugen von Flächenmodellen mit 3D-CAD-Software
 
-- - Erfassen und Erzeugen mentaler dreidimensionaler Modelle von Flächen aus unterschiedlichen Darstellungsformen
+- – Erfassen und Erzeugen mentaler dreidimensionaler Modelle von Flächen aus unterschiedlichen Darstellungsformen
 
-- - Anführen von Argumenten, die für oder gegen die Verwendung von Flächen- und Volumsmodellen sprechen
+- – Anführen von Argumenten, die für oder gegen die Verwendung von Flächen- und Volumsmodellen sprechen
 
 Erfassen der differentialgeometrischen Begriffe Tangentialebene, Flächennormale und Umriss von Flächen:
 
-- - Kennen der oben angeführten Begriffe und deren Bedeutung
+- – Kennen der oben angeführten Begriffe und deren Bedeutung
 
-- - Ermitteln von Tangentialebenen und Flächennormalen von Drehflächen
+- – Ermitteln von Tangentialebenen und Flächennormalen von Drehflächen
 
-- - Erkennen von Umrissen von Flächen in unterschiedlichen Darstellungsformen
+- – Erkennen von Umrissen von Flächen in unterschiedlichen Darstellungsformen
 
 Relationen zwischen Objekten und Transformationen
 
 Ermitteln ebener Kugelschnitte sowie punkt- und tangentenweises Bestimmen der Schnittkurven von Flächen:
 
-- - Analysieren der Relationen zwischen Flächen
+- – Analysieren der Relationen zwischen Flächen
 
-- - Modellbilden zur Planung von Strategien für die Ermittlung der Schnittkurven von Flächen
+- – Modellbilden zur Planung von Strategien für die Ermittlung der Schnittkurven von Flächen
 
-- - Durchführen ebener Kugelschnitte
+- – Durchführen ebener Kugelschnitte
 
-- - Ermitteln von Schnittkurven von Flächen (punkt- und tangentenweise)
+- – Ermitteln von Schnittkurven von Flächen (punkt- und tangentenweise)
 
-- - Erfassen von Relationen und Transformationen, die bei der Erzeugung mentaler Modelle von Kugel- und Flächenstücken erforderlich sind
+- – Erfassen von Relationen und Transformationen, die bei der Erzeugung mentaler Modelle von Kugel- und Flächenstücken erforderlich sind
 
-- - Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Bearbeitung obiger Schnittaufgaben
+- – Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Bearbeitung obiger Schnittaufgaben
 
 Arbeiten mit Flächen- und Volumsmodellen anhand von Beispielen aus Technik, Architektur, Design, Kunst usw. mit 3D-CAD-Software:
 
-- - Analysieren der Relationen zwischen komplexeren geometrischen Objekten
+- – Analysieren der Relationen zwischen komplexeren geometrischen Objekten
 
-- - Planen von Strategien für die konkrete Erzeugung obiger geometrischer Objekte durch geeignete Relationen und Transformationen
+- – Planen von Strategien für die konkrete Erzeugung obiger geometrischer Objekte durch geeignete Relationen und Transformationen
 
-- - Durchführen von Schnitt- und Vereinigungsaufgaben und geeigneten Transformationen zur Erzeugung obiger Objekte
+- – Durchführen von Schnitt- und Vereinigungsaufgaben und geeigneten Transformationen zur Erzeugung obiger Objekte
 
-- - Erfassen von Relationen und Transformationen, die zur Erzeugung mentaler dreidimensionaler Modelle obiger Objekte erforderlich sind
+- – Erfassen von Relationen und Transformationen, die zur Erzeugung mentaler dreidimensionaler Modelle obiger Objekte erforderlich sind
 
-- - Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Erzeugung und Bearbeitung obiger Objekte im Hinblick auf Relationen und Transformationen
+- – Argumentieren und Begründen von geometrischen Vorgangsweisen bei der Erzeugung und Bearbeitung obiger Objekte im Hinblick auf Relationen und Transformationen
 
 Bearbeiten raumgeometrischer Problemstellungen mit Bezug zur Technik, Architektur, Design, Kunst usw.:
 
-- - Analysieren der raumgeometrischen Problemstellungen im Hinblick auf geometrische Objekte, Relationen und Transformationen
+- – Analysieren der raumgeometrischen Problemstellungen im Hinblick auf geometrische Objekte, Relationen und Transformationen
 
-- - Planen von Strategien für die Bearbeitung raumgeometrischer Problemstellungen
+- – Planen von Strategien für die Bearbeitung raumgeometrischer Problemstellungen
 
-- - Auswählen der geeigneten Darstellungsform und Positionierung der geometrischen Objekte bei der Bearbeitung raumgeometrischer Problemstellungen
+- – Auswählen der geeigneten Darstellungsform und Positionierung der geometrischen Objekte bei der Bearbeitung raumgeometrischer Problemstellungen
 
-- - Erzeugen der Lösung raumgeometrischer Problemstellungen mit Hilfe geeigneter geometrischer Objekte, Relationen und Transformationen
+- – Erzeugen der Lösung raumgeometrischer Problemstellungen mit Hilfe geeigneter geometrischer Objekte, Relationen und Transformationen
 
-- - Erfassen raumgeometrischer Problemstellungen aus unterschiedlichen Darstellungsformen
+- – Erfassen raumgeometrischer Problemstellungen aus unterschiedlichen Darstellungsformen
 
-- - Argumentieren und Begründen des Einsatzes geeigneter geometrischer Objekte, Relationen und Transformationen sowie der Wahl geeigneter Darstellungsformen bei der Bearbeitung raumgeometrischer Problemstellungen
+- – Argumentieren und Begründen des Einsatzes geeigneter geometrischer Objekte, Relationen und Transformationen sowie der Wahl geeigneter Darstellungsformen bei der Bearbeitung raumgeometrischer Problemstellungen
 
 Abbildungen und Risse
 
 Herstellen von Normalrissen von Kreisen:
 
-- - Kennen der grundlegenden Eigenschaften der Normalrisse von Kreisen
+- – Kennen der grundlegenden Eigenschaften der Normalrisse von Kreisen
 
-- - Konstruieren der Normalrisse von Kreisen
+- – Konstruieren der Normalrisse von Kreisen
 
 Herstellen von Zentralrissen im Durchschnittverfahren:
 
-- - Kennen der charakteristischen Begriffe und Eigenschaften von Zentralrissen
+- – Kennen der charakteristischen Begriffe und Eigenschaften von Zentralrissen
 
-- - Konstruieren von Zentralrissen einfacher geometrischer Objekte im Durchschnittverfahren
+- – Konstruieren von Zentralrissen einfacher geometrischer Objekte im Durchschnittverfahren
 
-- - Erfassen der Raumsituation aus Zentralrissen (zB aus Fotografien)
+- – Erfassen der Raumsituation aus Zentralrissen (zB aus Fotografien)
 
-- - Argumentieren und Begründen der Wahl geeigneter Ansichten (zB Lage von Aug- und Hauptpunkt)
+- – Argumentieren und Begründen der Wahl geeigneter Ansichten (zB Lage von Aug- und Hauptpunkt)
 
 Strukturieren und Vertiefen von bereits erworbenen geometrischen Fähigkeiten und Fertigkeiten, um eine nachhaltige Sicherung geometrischer Kompetenzen zu gewährleisten
 
@@ -4096,17 +4310,17 @@ Der Philosophieunterricht soll den Studierenden in exemplarischer Form Einblick 
 
 Die Studierenden
 
-- - werden in ihrer Entwicklung zu selbstständigen, dialog- und konfliktfähigen Menschen begleitet und gefördert,
+- – werden in ihrer Entwicklung zu selbstständigen, dialog- und konfliktfähigen Menschen begleitet und gefördert,
 
-- - erkennen die Notwendigkeit von Kooperation, sozialer Sensibilität und Verantwortung als Grundlage für die Demokratie,
+- – erkennen die Notwendigkeit von Kooperation, sozialer Sensibilität und Verantwortung als Grundlage für die Demokratie,
 
-- - eignen sich Wissen und Kompetenzen an, die dem Abbau von Stereotypen und der Förderung von Chancen- und Geschlechtergerechtigkeit dienlich sind
+- – eignen sich Wissen und Kompetenzen an, die dem Abbau von Stereotypen und der Förderung von Chancen- und Geschlechtergerechtigkeit dienlich sind
 
-- - gelangen durch argumentative Erörterung vergangener und gegenwärtiger Erklärungsmodelle zu Einsichten in Möglichkeiten und Grenzen des Denkens und Handelns,
+- – gelangen durch argumentative Erörterung vergangener und gegenwärtiger Erklärungsmodelle zu Einsichten in Möglichkeiten und Grenzen des Denkens und Handelns,
 
-- - lernen aus der Vielfalt von Inhalten relevante Informationen selektieren,
+- – lernen aus der Vielfalt von Inhalten relevante Informationen selektieren,
 
-- - werden zum wissenschaftlichen Arbeiten angeleitet und zu einer reflektierten Auseinandersetzung mit den vielfältigen wissenschaftlichen und pseudowissenschaftlichen Theorien und Spekulationen angeregt.
+- – werden zum wissenschaftlichen Arbeiten angeleitet und zu einer reflektierten Auseinandersetzung mit den vielfältigen wissenschaftlichen und pseudowissenschaftlichen Theorien und Spekulationen angeregt.
 
 Erworbene Kompetenzen in Psychologie und Philosophie sind im Sinne einer ganzheitlichen Bildung auch außerhalb des schulischen Kontexts von nachhaltiger Bedeutung.
 
@@ -4144,11 +4358,11 @@ Kompetenzen werden primär an exemplarischen Inhalten erworben. Da der Kompetenz
 
 Orientierung am Exemplarischen berücksichtigt auch die verschiedenen Verarbeitungstiefen beziehungsweise Kompetenzniveaus:
 
-- - grundlegendes Wissen reproduzieren
+- – grundlegendes Wissen reproduzieren
 
-- - Wissen verknüpfen und transferieren
+- – Wissen verknüpfen und transferieren
 
-- - das Gelernte reflektieren und mit Wissen kreativ umgehen
+- – das Gelernte reflektieren und mit Wissen kreativ umgehen
 
 ### Kompetenzorientierung als Mitte zwischen Instruktion und Handlungsorientierung
 
@@ -4164,11 +4378,11 @@ Bei der Bearbeitung der Themen ist auf eine altersgemäße Darstellung und die R
 
 Ein nachhaltiger Erwerb von Kompetenzen zeigt sich in der Vernetzung von Inhalten. PUP fördert in dreifacher Hinsicht die Vernetzungskompetenz:
 
-- - Psychologie und Philosophie: Hier ergeben sich vielfältige Möglichkeiten, zB Wahrnehmung mit erkenntnistheoretischen Fragestellungen zu verknüpfen etc.
+- – Psychologie und Philosophie: Hier ergeben sich vielfältige Möglichkeiten, zB Wahrnehmung mit erkenntnistheoretischen Fragestellungen zu verknüpfen etc.
 
-- - fächerübergreifend (interdisziplinär): Das Fach ist aufgrund der vielfältigen Inhalte und Methoden an sich interdisziplinär.
+- – fächerübergreifend (interdisziplinär): Das Fach ist aufgrund der vielfältigen Inhalte und Methoden an sich interdisziplinär.
 
-- - kompetenzübergreifend: Der PUP-Unterricht offeriert in besonderer Weise Möglichkeiten, Handeln, Erleben und theoretische Analyse zu verbinden (zB Thematisierung des Menschenbildes, Thematisierung von Selbstwertgefühl, Identität, Einfluss von Rollenbildern und Geschlechternormen, Lernreflexion, Umgang mit Konflikten). So ergibt sich eine Vernetzung von lebensweltlicher Erfahrung und theoretischer Begründung.
+- – kompetenzübergreifend: Der PUP-Unterricht offeriert in besonderer Weise Möglichkeiten, Handeln, Erleben und theoretische Analyse zu verbinden (zB Thematisierung des Menschenbildes, Thematisierung von Selbstwertgefühl, Identität, Einfluss von Rollenbildern und Geschlechternormen, Lernreflexion, Umgang mit Konflikten). So ergibt sich eine Vernetzung von lebensweltlicher Erfahrung und theoretischer Begründung.
 
 Bildungs- und Lehraufgabe, Lehrstoff:
 
@@ -4176,101 +4390,101 @@ Bildungs- und Lehraufgabe, Lehrstoff:
 
 Der PUP-Unterricht kann entscheidend dazu beitragen, die Persönlichkeitsentfaltung der Studierenden zu unterstützen, auf ihre individuellen Fähigkeiten Bezug zu nehmen, sie in ihrem lebenslangen Lernen zu bestärken (personale Kompetenz), ihnen Wissen und Können zu vermitteln (Sachkompetenz) sowie die Selbsttätigkeit der Studierenden zu fördern (soziale Kompetenz). Semesterübergreifende Kompetenzen für Psychologie und Philosophie sind:
 
-- - Begriffe verstehen und differenziert verwenden
+- – Begriffe verstehen und differenziert verwenden
 
-- - Wissen aus verschiedenen Fachgebieten vergleichen
+- – Wissen aus verschiedenen Fachgebieten vergleichen
 
-- - Texte, Grafiken und Diagramme fachspezifisch analysieren und interpretieren
+- – Texte, Grafiken und Diagramme fachspezifisch analysieren und interpretieren
 
-- - geeignete Fragestellungen formulieren
+- – geeignete Fragestellungen formulieren
 
-- - eigene Stärken und Schwächen erkennen und einschätzen
+- – eigene Stärken und Schwächen erkennen und einschätzen
 
-- - die Beschäftigung mit Inhalten aus Psychologie und Philosophie als persönliche Orientierungshilfe erkennen
+- – die Beschäftigung mit Inhalten aus Psychologie und Philosophie als persönliche Orientierungshilfe erkennen
 
 ### 1. Semester – Kompetenzmodul 1
 
 Aspekte der wissenschaftlichen Psychologie
 
-- - Zentrale Begriffe (Psychologie, Experiment, Objektivität …) beschreiben
+- – Zentrale Begriffe (Psychologie, Experiment, Objektivität …) beschreiben
 
-- - Unterschiede zwischen Alltagspsychologie und wissenschaftlicher Psychologie erörtern
+- – Unterschiede zwischen Alltagspsychologie und wissenschaftlicher Psychologie erörtern
 
-- - Methoden der Psychologie darlegen und reflektieren
+- – Methoden der Psychologie darlegen und reflektieren
 
-- - Beziehungen zwischen psychologischen Erkenntnissen und Lebenspraxis herstellen
+- – Beziehungen zwischen psychologischen Erkenntnissen und Lebenspraxis herstellen
 
 Phänomene der Wahrnehmung und Wahrnehmungsprozesse
 
-- - Wahrnehmung als aktiven und zweckvollen Prozess beschreiben
+- – Wahrnehmung als aktiven und zweckvollen Prozess beschreiben
 
-- - Fehler in der Wahrnehmung erkennen und sich bewusst machen
+- – Fehler in der Wahrnehmung erkennen und sich bewusst machen
 
-- - Selektive Prozesse der Wahrnehmung erfassen und analysieren
+- – Selektive Prozesse der Wahrnehmung erfassen und analysieren
 
-- - Wahrnehmungsbeeinflussungen erörtern
+- – Wahrnehmungsbeeinflussungen erörtern
 
 Kognitive Prozesse und Lernen
 
-- - Modelle zum Gedächtnis und Lernen wiedergeben
+- – Modelle zum Gedächtnis und Lernen wiedergeben
 
-- - Eigenes Lernen mit theoretischen Erkenntnissen vergleichen und reflektieren
+- – Eigenes Lernen mit theoretischen Erkenntnissen vergleichen und reflektieren
 
-- - Aktuelle Erkenntnisse zum Denken erklären
+- – Aktuelle Erkenntnisse zum Denken erklären
 
 Soziale Phänomene und Kommunikation
 
-- - Soziale Phänomene beschreiben und reflektieren
+- – Soziale Phänomene beschreiben und reflektieren
 
-- - Formen von Aggression und Gewalt erkennen und analysieren
+- – Formen von Aggression und Gewalt erkennen und analysieren
 
-- - Kommunikationsprozesse darstellen und differenziert beurteilen
+- – Kommunikationsprozesse darstellen und differenziert beurteilen
 
 Fragen der Entwicklung und Erziehung
 
-- - Phänomene der psychischen Entwicklung wiedergeben
+- – Phänomene der psychischen Entwicklung wiedergeben
 
-- - Die Bedeutung verschiedener Einflüsse auf die Entwicklung erkennen und reflektieren
+- – Die Bedeutung verschiedener Einflüsse auf die Entwicklung erkennen und reflektieren
 
 ### 6. Semester – Kompetenzmodul 2
 
 Aspekte der Persönlichkeit
 
-- - Menschliches Erleben und Verhalten aus Sicht der Persönlichkeitspsychologie beschreiben
+- – Menschliches Erleben und Verhalten aus Sicht der Persönlichkeitspsychologie beschreiben
 
-- - Die Bedeutung von Emotionen erfassen
+- – Die Bedeutung von Emotionen erfassen
 
-- - Psychische Gesundheit und deren Beeinträchtigung diskutieren
+- – Psychische Gesundheit und deren Beeinträchtigung diskutieren
 
 Anthropologische Entwürfe
 
-- - Anthropologische Konzepte unterscheiden und interpretieren
+- – Anthropologische Konzepte unterscheiden und interpretieren
 
-- - Wissen aus verschiedenen Fachgebieten für eine reflektierte Auseinandersetzung heranziehen
+- – Wissen aus verschiedenen Fachgebieten für eine reflektierte Auseinandersetzung heranziehen
 
 Grundlagen der Philosophie
 
-- - Charakteristika der Philosophie und philosophische Grundbegriffe beschreiben
+- – Charakteristika der Philosophie und philosophische Grundbegriffe beschreiben
 
-- - Philosophische Fragestellungen beurteilen
+- – Philosophische Fragestellungen beurteilen
 
-- - Methoden des Philosophierens darlegen und anwenden
+- – Methoden des Philosophierens darlegen und anwenden
 
 ### 7. Semester – Kompetenzmodul 3
 
 Aspekte der Erkenntnis- und Wissenschaftstheorie
 
-- - Zugänge zur Wirklichkeit und ihre Interpretationsmöglichkeiten analysieren und reflektieren
+- – Zugänge zur Wirklichkeit und ihre Interpretationsmöglichkeiten analysieren und reflektieren
 
-- - Erkenntnis- und wissenschaftstheoretische Fragestellungen bearbeiten
+- – Erkenntnis- und wissenschaftstheoretische Fragestellungen bearbeiten
 
 Grundfragen der Ethik
 
-- - Ethische Grundpositionen erklären und kritisch hinterfragen
+- – Ethische Grundpositionen erklären und kritisch hinterfragen
 
-- - Differenzen in ethischen Konzepten herausarbeiten
+- – Differenzen in ethischen Konzepten herausarbeiten
 
-- - Werthaltungen in privaten, politischen und ökologischen Fragen entwickeln und begründen
+- – Werthaltungen in privaten, politischen und ökologischen Fragen entwickeln und begründen
 
 ## INFORMATIK
 
@@ -4344,37 +4558,37 @@ Die Studierenden sollen erkennen, dass die Informatik einer wissenschaftlichen S
 
 Informatik, Mensch und Gesellschaft
 
-- - Die Bedeutung von Informatik in der Gesellschaft beschreiben, die Auswirkungen auf die Einzelnen und die Gesellschaft einschätzen und Vor- und Nachteile an konkreten Beispielen abwägen können
+- – Die Bedeutung von Informatik in der Gesellschaft beschreiben, die Auswirkungen auf die Einzelnen und die Gesellschaft einschätzen und Vor- und Nachteile an konkreten Beispielen abwägen können
 
-- - Maßnahmen und rechtliche Grundlagen im Zusammenhang mit Datensicherheit, Datenschutz und Urheberrecht kennen und anwenden können
+- – Maßnahmen und rechtliche Grundlagen im Zusammenhang mit Datensicherheit, Datenschutz und Urheberrecht kennen und anwenden können
 
-- - Die Entwicklung der Informatik beschreiben und bewerten können
+- – Die Entwicklung der Informatik beschreiben und bewerten können
 
-- - Informatikberufe und Einsatzmöglichkeiten der Informatik in verschiedenen Berufsfeldern benennen und einschätzen können
+- – Informatikberufe und Einsatzmöglichkeiten der Informatik in verschiedenen Berufsfeldern benennen und einschätzen können
 
 Informatiksysteme
 
-- - Den Aufbau von digitalen Endgeräten beschreiben und erklären können
+- – Den Aufbau von digitalen Endgeräten beschreiben und erklären können
 
-- - Die Funktionsweise von Informatiksystemen erklären können
+- – Die Funktionsweise von Informatiksystemen erklären können
 
-- - Grundlagen von Betriebssystemen erklären, eine graphische Oberfläche und Dienstprogramme bedienen können
+- – Grundlagen von Betriebssystemen erklären, eine graphische Oberfläche und Dienstprogramme bedienen können
 
-- - Grundlagen der Vernetzung von Computern beschreiben und lokale und globale Computernetzwerke nutzen können
+- – Grundlagen der Vernetzung von Computern beschreiben und lokale und globale Computernetzwerke nutzen können
 
 Angewandte Informatik
 
-- - Standardsoftware zur Kommunikation und Dokumentation sowie zur Erstellung, Publikation und multimedialen Präsentation eigener Arbeiten einsetzen können
+- – Standardsoftware zur Kommunikation und Dokumentation sowie zur Erstellung, Publikation und multimedialen Präsentation eigener Arbeiten einsetzen können
 
-- - Standardsoftware für Kalkulationen und zum Visualisieren anwenden können
+- – Standardsoftware für Kalkulationen und zum Visualisieren anwenden können
 
-- - Informationsquellen erschließen, Inhalte systematisieren, strukturieren, bewerten, verarbeiten und unterschiedliche Informationsdarstellungen verwenden können
+- – Informationsquellen erschließen, Inhalte systematisieren, strukturieren, bewerten, verarbeiten und unterschiedliche Informationsdarstellungen verwenden können
 
-- - Digitale Systeme zum Informationsaustausch, zur Unterstützung der Unterrichtsorganisation und zum Lernen auch in kommunikativen und kooperativen Formen verwenden können
+- – Digitale Systeme zum Informationsaustausch, zur Unterstützung der Unterrichtsorganisation und zum Lernen auch in kommunikativen und kooperativen Formen verwenden können
 
 Praktische Informatik
 
-- - Begriffe und Konzepte der Informatik verstehen und Methoden und Arbeitsweisen anwenden können
+- – Begriffe und Konzepte der Informatik verstehen und Methoden und Arbeitsweisen anwenden können
 
 ## INFORMATIK
 
@@ -4398,21 +4612,21 @@ Das Kompetenzmodell für Informatik ist in der Inhaltsdimension in vier Bereiche
 
 Gliederung der Inhaltsdimension
 
-- - Informatik, Mensch und Gesellschaft
+- – Informatik, Mensch und Gesellschaft
 
-- - Informatiksysteme
+- – Informatiksysteme
 
-- - Angewandte Informatik
+- – Angewandte Informatik
 
-- - Praktische Informatik
+- – Praktische Informatik
 
 Gliederung der Handlungsdimension
 
-- - Wissen und Verstehen
+- – Wissen und Verstehen
 
-- - Anwenden und Gestalten
+- – Anwenden und Gestalten
 
-- - Reflektieren und Bewerten
+- – Reflektieren und Bewerten
 
 Die Anforderungen aus der Handlungsdimension können in Hinblick auf die mündliche Reifeprüfung den Aspekten Reproduktion, Transfer, Reflexion und Problemlösung zugeordnet werden.
 
@@ -4424,87 +4638,87 @@ Informationstechnologie, Mensch und Gesellschaft
 
 Verantwortung, Datenschutz und Datensicherheit
 
-- - Für den Schutz und die Sicherheit von Informatiksystemen, mit denen man arbeitet, sorgen können
+- – Für den Schutz und die Sicherheit von Informatiksystemen, mit denen man arbeitet, sorgen können
 
-- - Persönliche Rechte und Pflichten in der Nutzung von Informatiksystemen beschreiben und wesentliche Aspekte des Datenschutzes und der Datensicherheit erklären können
+- – Persönliche Rechte und Pflichten in der Nutzung von Informatiksystemen beschreiben und wesentliche Aspekte des Datenschutzes und der Datensicherheit erklären können
 
-- - Beim Einsatz von Informatiksystemen das Wissen um Pflichten und Rechte in Bezug auf die eigene Person und ihre Arbeitsumgebung, auf persönliche und fremde Daten verantwortungsbewusst anwenden können
+- – Beim Einsatz von Informatiksystemen das Wissen um Pflichten und Rechte in Bezug auf die eigene Person und ihre Arbeitsumgebung, auf persönliche und fremde Daten verantwortungsbewusst anwenden können
 
 Geschichte der Informatik
 
-- - Meilensteine in der Entwicklung der Computertechnik beschreiben und maßgebliche dahinterstehende Persönlichkeiten nennen können
+- – Meilensteine in der Entwicklung der Computertechnik beschreiben und maßgebliche dahinterstehende Persönlichkeiten nennen können
 
-- - Das geschichtliche Wissen in Beziehung zur aktuellen Situation setzen und daraus gegebenenfalls mögliche Zukunftsszenarien ableiten können
+- – Das geschichtliche Wissen in Beziehung zur aktuellen Situation setzen und daraus gegebenenfalls mögliche Zukunftsszenarien ableiten können
 
-- - Anhand der Entwicklung der IT zwischen kurzlebigen Hard- und Softwareprodukten und langlebigen Prinzipien unterscheiden können
+- – Anhand der Entwicklung der IT zwischen kurzlebigen Hard- und Softwareprodukten und langlebigen Prinzipien unterscheiden können
 
 Informatiksysteme
 
 Technische Grundlagen und Funktionsweisen
 
-- - Komponenten von Informatiksystemen beschreiben und ihre Funktionsweise und ihr Zusammenwirken erklären können
+- – Komponenten von Informatiksystemen beschreiben und ihre Funktionsweise und ihr Zusammenwirken erklären können
 
-- - Unterschiedliche digitale Endgeräte bzw. Informatiksysteme in Bezug auf ihre technischen Eigenschaften und ihre Leistungsfähigkeit bewerten können
+- – Unterschiedliche digitale Endgeräte bzw. Informatiksysteme in Bezug auf ihre technischen Eigenschaften und ihre Leistungsfähigkeit bewerten können
 
-- - Einfache Fehler diagnostizieren und beheben können
+- – Einfache Fehler diagnostizieren und beheben können
 
 Betriebssysteme und Software
 
-- - Die Kernaufgaben und Arbeitsweisen von Betriebssystemen beschreiben und erklären können
+- – Die Kernaufgaben und Arbeitsweisen von Betriebssystemen beschreiben und erklären können
 
-- - Kategorien von Software nennen und deren Anwendung beschreiben können
+- – Kategorien von Software nennen und deren Anwendung beschreiben können
 
 Netzwerke
 
-- - Netzwerke und ihre Protokolle beschreiben und ihre Funktions- und Wirkungsweise erklären können
+- – Netzwerke und ihre Protokolle beschreiben und ihre Funktions- und Wirkungsweise erklären können
 
-- - Verschiedene Internetdienste nennen und ihre Einsatzmöglichkeiten und Funktionsweisen beschreiben und erklären können. Verschiedene Internetdienste nutzen können
+- – Verschiedene Internetdienste nennen und ihre Einsatzmöglichkeiten und Funktionsweisen beschreiben und erklären können. Verschiedene Internetdienste nutzen können
 
 Angewandte Informatik
 
 Produktion digitaler Medien
 
-- - Gängige Medienformate und ihre Eigenschaften beschreiben können.
+- – Gängige Medienformate und ihre Eigenschaften beschreiben können.
 
-- - Grundlegende Richtlinien, die bei der Produktion digitaler Medien von Bedeutung sind, erläutern können
+- – Grundlegende Richtlinien, die bei der Produktion digitaler Medien von Bedeutung sind, erläutern können
 
-- - Digitale Medien in Form von Text, Ton, Bildern und Filmen sachgerecht bearbeiten, produzieren und auch im Web publizieren können. Digitale Produkte (Artefakte) in Bezug auf inhaltliche Relevanz, Wirkung und Design einschätzen und bewerten können
+- – Digitale Medien in Form von Text, Ton, Bildern und Filmen sachgerecht bearbeiten, produzieren und auch im Web publizieren können. Digitale Produkte (Artefakte) in Bezug auf inhaltliche Relevanz, Wirkung und Design einschätzen und bewerten können
 
 Kommunikation und Kooperation
 
-- - Wichtige Webanwendungen für den Informationsaustausch und die Zusammenarbeit benennen und ihre Grundlagen erklären können
+- – Wichtige Webanwendungen für den Informationsaustausch und die Zusammenarbeit benennen und ihre Grundlagen erklären können
 
-- - Netzwerke mit geeigneten Webanwendungen zum Informationsaustausch, zur Diskussion und zur Zusammenarbeit sinnvoll und verantwortungsbewusst nutzen können
+- – Netzwerke mit geeigneten Webanwendungen zum Informationsaustausch, zur Diskussion und zur Zusammenarbeit sinnvoll und verantwortungsbewusst nutzen können
 
-- - Den situationsgerechten Einsatz von Kommunikations- und Kooperationssystemen bewerten können und ihre Bedeutung für mich und die Gesellschaft reflektieren können
+- – Den situationsgerechten Einsatz von Kommunikations- und Kooperationssystemen bewerten können und ihre Bedeutung für mich und die Gesellschaft reflektieren können
 
 Kalkulationsmodelle und Visualisierung
 
-- - Den (informatischen) Funktionsbegriff erklären können
+- – Den (informatischen) Funktionsbegriff erklären können
 
-- - Kalkulationsmodelle zur Lösung von Problemen gestalten und implementieren können
+- – Kalkulationsmodelle zur Lösung von Problemen gestalten und implementieren können
 
-- - Die Korrektheit von Kalkulationsmodellen und Berechnungsmethoden reflektieren und Alternativen prüfen können
+- – Die Korrektheit von Kalkulationsmodellen und Berechnungsmethoden reflektieren und Alternativen prüfen können
 
-- - Grundbegriffe strukturierter und tabellarisch erfasster Daten und Operationen benennen können sowie Datenbestände mit entsprechender Software auswerten und den Anforderungen entsprechend visualisieren können
+- – Grundbegriffe strukturierter und tabellarisch erfasster Daten und Operationen benennen können sowie Datenbestände mit entsprechender Software auswerten und den Anforderungen entsprechend visualisieren können
 
-- - Varianten von Visualisierungen bewerten können
+- – Varianten von Visualisierungen bewerten können
 
 Praktische Informatik
 
 Algorithmen, Datenstrukturen und Programmierung
 
-- - Den Algorithmusbegriff erklären können
+- – Den Algorithmusbegriff erklären können
 
-- - Grundlegende Aufgaben und Problemstellungen algorithmisch und formalsprachlich in geeigneten Datenstrukturen beschreiben können
+- – Grundlegende Aufgaben und Problemstellungen algorithmisch und formalsprachlich in geeigneten Datenstrukturen beschreiben können
 
-- - Grundlegende Algorithmen entwerfen, diese formal darstellen, implementieren und testen können
+- – Grundlegende Algorithmen entwerfen, diese formal darstellen, implementieren und testen können
 
-- - Aspekte der Prozeduralen, Funktionalen und Objektorientierten Programmierung nennen und an Beispielen erläutern können
+- – Aspekte der Prozeduralen, Funktionalen und Objektorientierten Programmierung nennen und an Beispielen erläutern können
 
-- - Die Effizienz von Algorithmen bewerten können
+- – Die Effizienz von Algorithmen bewerten können
 
-- - Gezielt nach Programmfehlern suchen und diese korrigieren können
+- – Gezielt nach Programmfehlern suchen und diese korrigieren können
 
 8. Semester – Kompetenzmodul 3
 
@@ -4512,39 +4726,39 @@ Informationstechnologie, Mensch und Gesellschaft
 
 Berufliche Perspektiven
 
-- - Berufsfelder benennen können, in denen die Anwendung der IT eine bedeutende Rolle spielt, und die Vielfalt an IT-Berufen kategorisieren können
+- – Berufsfelder benennen können, in denen die Anwendung der IT eine bedeutende Rolle spielt, und die Vielfalt an IT-Berufen kategorisieren können
 
-- - Das eigene Wissen und die eigenen schulischen Erfahrungen im Zusammenhang mit IT für die eigene künftige Erwerbsbiographie nutzen können
+- – Das eigene Wissen und die eigenen schulischen Erfahrungen im Zusammenhang mit IT für die eigene künftige Erwerbsbiographie nutzen können
 
-- - Die wirtschaftliche Bedeutung der IT in den diversen Berufsfeldern einordnen und die Chancen von IT-Berufen abschätzen können
+- – Die wirtschaftliche Bedeutung der IT in den diversen Berufsfeldern einordnen und die Chancen von IT-Berufen abschätzen können
 
 Bedeutung von Informatik in der Gesellschaft
 
-- - Wissen über Informatiksysteme im digitalen privaten und schulischen Umfeld zielgerichtet anwenden und nutzen können
+- – Wissen über Informatiksysteme im digitalen privaten und schulischen Umfeld zielgerichtet anwenden und nutzen können
 
-- - Den Einfluss von Informatiksystemen auf den Alltag, auf die Gesellschaft und Wirtschaft einschätzen und an konkreten Beispielen Vor- und Nachteile abwägen können
+- – Den Einfluss von Informatiksystemen auf den Alltag, auf die Gesellschaft und Wirtschaft einschätzen und an konkreten Beispielen Vor- und Nachteile abwägen können
 
 Angewandte Informatik
 
 Suche, Auswahl und Organisation von Information
 
-- - Unter Verwendung passender Dienste und Angebote und Wahl geeigneter Suchmethoden Informationen und Medien gezielt suchen und auswählen können.
+- – Unter Verwendung passender Dienste und Angebote und Wahl geeigneter Suchmethoden Informationen und Medien gezielt suchen und auswählen können.
 
-- - Informationen hinsichtlich ihrer Relevanz und Qualität einschätzen und bewerten können.
+- – Informationen hinsichtlich ihrer Relevanz und Qualität einschätzen und bewerten können.
 
-- - Adäquate Werkzeuge und Methoden der Daten- und Informationsorganisation beurteilen können.
+- – Adäquate Werkzeuge und Methoden der Daten- und Informationsorganisation beurteilen können.
 
 Praktische Informatik
 
 Datenmodelle und Datenbanksysteme
 
-- - Den Begriff Datenbanken und andere in diesem Kontext wichtige Fachbegriffe beschreiben und an Beispielen erklären können
+- – Den Begriff Datenbanken und andere in diesem Kontext wichtige Fachbegriffe beschreiben und an Beispielen erklären können
 
-- - Datenbankmodelle, Tabellen und ihre Beziehungsmuster sowie weitere Datenbankobjekte erklären können
+- – Datenbankmodelle, Tabellen und ihre Beziehungsmuster sowie weitere Datenbankobjekte erklären können
 
-- - Daten strukturiert (in Tabellen) erfassen, abfragen, auswerten sowie Datenbanken modellieren und einfache automatisierte Datenbanklösungen entwickeln können
+- – Daten strukturiert (in Tabellen) erfassen, abfragen, auswerten sowie Datenbanken modellieren und einfache automatisierte Datenbanklösungen entwickeln können
 
-- - Datenmodelle hinsichtlich der Datentypen, Redundanz, Integrität und Relevanz bewerten können
+- – Datenmodelle hinsichtlich der Datentypen, Redundanz, Integrität und Relevanz bewerten können
 
 ## MUSIKERZIEHUNG
 
@@ -4630,49 +4844,49 @@ Der Musikunterricht unterstützt die Entwicklung folgender dynamischer Kompetenz
 
 - a) Soziale Kompetenzen:
 
-  - - Arbeitsprozesse in der Gruppe miteinander planen und durchführen
+  - – Arbeitsprozesse in der Gruppe miteinander planen und durchführen
 
-  - - gemeinsam Regeln entwickeln und sich an Vereinbarungen halten
+  - – gemeinsam Regeln entwickeln und sich an Vereinbarungen halten
 
-  - - mit Konflikten in der Gruppe konstruktiv umgehen
+  - – mit Konflikten in der Gruppe konstruktiv umgehen
 
-  - - sich in unterschiedlichen Situationen einfühlend und verantwortungsvoll verhalten
+  - – sich in unterschiedlichen Situationen einfühlend und verantwortungsvoll verhalten
 
-  - - einander zuhören
+  - – einander zuhören
 
-  - - unbekannter und ungewohnter Musik offen begegnen
+  - – unbekannter und ungewohnter Musik offen begegnen
 
-  - - dem Musikgeschmack anderer Akzeptanz und Respekt entgegen bringen
+  - – dem Musikgeschmack anderer Akzeptanz und Respekt entgegen bringen
 
 - b) Personale Kompetenzen:
 
-  - - eigene Stärken/Erfolge einschätzen und daraus Selbstvertrauen schöpfen
+  - – eigene Stärken/Erfolge einschätzen und daraus Selbstvertrauen schöpfen
 
-  - - Misserfolge analysieren, eigene Schwächen erkennen und an deren Verbesserung arbeiten
+  - – Misserfolge analysieren, eigene Schwächen erkennen und an deren Verbesserung arbeiten
 
-  - - Eigeninitiative entwickeln
+  - – Eigeninitiative entwickeln
 
-  - - sich ausdauernd und konzentriert mit Musik beschäftigen
+  - – sich ausdauernd und konzentriert mit Musik beschäftigen
 
-  - - sich präsentieren
+  - – sich präsentieren
 
-  - - Musik als emotionales Ausdrucksmittel erleben und sich dazu äußern
+  - – Musik als emotionales Ausdrucksmittel erleben und sich dazu äußern
 
 - c) Kommunikative Kompetenzen:
 
-  - - Musik als nonverbales Verständigungsmittel erkennen und einsetzen
+  - – Musik als nonverbales Verständigungsmittel erkennen und einsetzen
 
-  - - gemeinsames Musizieren als kommunikativen Prozess erkennen
+  - – gemeinsames Musizieren als kommunikativen Prozess erkennen
 
-  - - eigene Ideen entwickeln und auf Ideen anderer eingehen
+  - – eigene Ideen entwickeln und auf Ideen anderer eingehen
 
 - d) Methodenkompetenzen:
 
-  - - Lern-, Arbeits- und Übetechniken anwenden
+  - – Lern-, Arbeits- und Übetechniken anwenden
 
-  - - Informationen einholen, bewerten und in unterschiedliche Arbeitsprozesse einbringen
+  - – Informationen einholen, bewerten und in unterschiedliche Arbeitsprozesse einbringen
 
-  - - aktuelle Technologien und Medien für sich nutzen
+  - – aktuelle Technologien und Medien für sich nutzen
 
 Bildungs- und Lehraufgabe, Lehrstoff:
 
@@ -4692,25 +4906,25 @@ Musikrezeption aus den Bereichen „Das Populäre in der Musik“, „Funktion u
 
 - a) Hören und erfassen
 
-  - - formale Abläufe hören und verbalisieren
+  - – formale Abläufe hören und verbalisieren
 
-  - - melodisch-harmonische Abläufe hören und verbalisieren
+  - – melodisch-harmonische Abläufe hören und verbalisieren
 
-  - - den Klang von Instrumenten, Ensembles und Stimmtypen in verschiedenen Epochen und Kulturen erkennen und deren Funktion erklären
+  - – den Klang von Instrumenten, Ensembles und Stimmtypen in verschiedenen Epochen und Kulturen erkennen und deren Funktion erklären
 
-  - - Unterschiede zwischen Interpretationen erkennen und verbalisieren
+  - – Unterschiede zwischen Interpretationen erkennen und verbalisieren
 
 - b) Beschreiben, analysieren, Kontexte herstellen
 
-  - - stilistische Merkmale erkennen und zuordnen
+  - – stilistische Merkmale erkennen und zuordnen
 
-  - - Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen Kontext stellen
+  - – Werke aus einem ausgewählten Hörrepertoire erkennen und in einen musikgeschichtlichen Kontext stellen
 
-  - - sich über die Rolle von Musik als Wirtschaftsfaktor äußern
+  - – sich über die Rolle von Musik als Wirtschaftsfaktor äußern
 
-  - - musikrelevante Berufsfelder beschreiben
+  - – musikrelevante Berufsfelder beschreiben
 
-  - - die Funktion und Wirkung von Musik in politischen und soziokulturellen Zusammenhängen erfassen und erklären
+  - – die Funktion und Wirkung von Musik in politischen und soziokulturellen Zusammenhängen erfassen und erklären
 
 ## BILDNERISCHE ERZIEHUNG
 
@@ -4724,27 +4938,27 @@ Bei der Umsetzung aller Kompetenzen sind die Rahmenbedingungen des Gymnasiums, d
 
 Der Unterricht in Bildnerischer Erziehung soll
 
-- - am bisherigen Bildungsweg erworbenen Sach- und Methodenkenntnisse, Fertigkeiten, Einsichten und Haltungen sowie die sinnliche Erlebnisfähigkeit, erweitern, differenzieren und vertiefen
+- – am bisherigen Bildungsweg erworbenen Sach- und Methodenkenntnisse, Fertigkeiten, Einsichten und Haltungen sowie die sinnliche Erlebnisfähigkeit, erweitern, differenzieren und vertiefen
 
-- - die Fähigkeit und das Interesse fördern, sowohl über Werke der bildenden und angewandten Kunst, der visuellen Medien und der Umweltgestaltung zu reflektieren und zu kommunizieren
+- – die Fähigkeit und das Interesse fördern, sowohl über Werke der bildenden und angewandten Kunst, der visuellen Medien und der Umweltgestaltung zu reflektieren und zu kommunizieren
 
-- - in der vertiefenden und reflektierenden Auseinandersetzung mit Werken der bildenden Kunst Wahrnehmungsbezogenes mit Begrifflich-Logischem verbinden und anschauliches Denken entwickeln
+- – in der vertiefenden und reflektierenden Auseinandersetzung mit Werken der bildenden Kunst Wahrnehmungsbezogenes mit Begrifflich-Logischem verbinden und anschauliches Denken entwickeln
 
-- - vielfältige Methoden und Strategien für Problemlösungen erschließen und dazu befähigen, innovativ zu denken und zu handeln
+- – vielfältige Methoden und Strategien für Problemlösungen erschließen und dazu befähigen, innovativ zu denken und zu handeln
 
-- - die Bereitschaft zur Reflexion entwickeln und durch die Begegnung mit Kunst und die Auseinandersetzung mit ihren Entstehungsbedingungen einen Beitrag zur Identitätsfindung und Entwicklung der Persönlichkeit leisten, der als lebensbegleitender, kontinuierlicher Prozess auch über den Unterricht hinaus wirksam wird
+- – die Bereitschaft zur Reflexion entwickeln und durch die Begegnung mit Kunst und die Auseinandersetzung mit ihren Entstehungsbedingungen einen Beitrag zur Identitätsfindung und Entwicklung der Persönlichkeit leisten, der als lebensbegleitender, kontinuierlicher Prozess auch über den Unterricht hinaus wirksam wird
 
-- - das kritische Bewusstsein in Bezug auf Klischees und Rollenbilder schärfen
+- – das kritische Bewusstsein in Bezug auf Klischees und Rollenbilder schärfen
 
-- - neben der fachspezifischen Sach- und Methodenkompetenz auch zur Entwicklung von Selbst- und Sozialkompetenz beitragen (Selbsterfahrung, Zielstrebigkeit, Engagement, Selbstorganisation, Flexibilität, Kommunikationsfähigkeit, Reflexionsbereitschaft, Kritik- und Konfliktfähigkeit, Fähigkeit und Bereitschaft zu Initiative und Kooperation und zur Übernahme von sozialer Verantwortung) und zu emanzipatorischem, solidarischem und verantwortungsbewusstem Handeln führen
+- – neben der fachspezifischen Sach- und Methodenkompetenz auch zur Entwicklung von Selbst- und Sozialkompetenz beitragen (Selbsterfahrung, Zielstrebigkeit, Engagement, Selbstorganisation, Flexibilität, Kommunikationsfähigkeit, Reflexionsbereitschaft, Kritik- und Konfliktfähigkeit, Fähigkeit und Bereitschaft zu Initiative und Kooperation und zur Übernahme von sozialer Verantwortung) und zu emanzipatorischem, solidarischem und verantwortungsbewusstem Handeln führen
 
-- - das geistige und emotionale Potential von Kunst erschließen und den Wert von Gestaltung für die Entwicklung der Persönlichkeit betonen
+- – das geistige und emotionale Potential von Kunst erschließen und den Wert von Gestaltung für die Entwicklung der Persönlichkeit betonen
 
-- - in der Nutzung des fachtypisch interdisziplinären Potentials allgemeine Transferleistungen ermöglichen, wissenschaftliches Denken und Arbeiten vorbereiten und damit einen Beitrag für die Studierfähigkeit sowie zur Berufsvorbereitung leisten
+- – in der Nutzung des fachtypisch interdisziplinären Potentials allgemeine Transferleistungen ermöglichen, wissenschaftliches Denken und Arbeiten vorbereiten und damit einen Beitrag für die Studierfähigkeit sowie zur Berufsvorbereitung leisten
 
-- - Kunst als Nahtstelle von unterschiedlichen Lebens- und Erfahrungswelten, wie die der Wahrnehmung, der Phantasie, der Kultur, Religion sowie die der Politik, der Wirtschaft und der Technik erschließen und Grundlagen für Werthaltungen und Wertschätzung schaffen
+- – Kunst als Nahtstelle von unterschiedlichen Lebens- und Erfahrungswelten, wie die der Wahrnehmung, der Phantasie, der Kultur, Religion sowie die der Politik, der Wirtschaft und der Technik erschließen und Grundlagen für Werthaltungen und Wertschätzung schaffen
 
-- - das jeweilige kulturelle Umfeld in größere gesellschaftliche Zusammenhänge stellen und dazu befähigen, am zeitgenössischen Kulturgeschehen bewusst teilzunehmen
+- – das jeweilige kulturelle Umfeld in größere gesellschaftliche Zusammenhänge stellen und dazu befähigen, am zeitgenössischen Kulturgeschehen bewusst teilzunehmen
 
 ### Beiträge zu den Bildungsbereichen
 
@@ -4770,19 +4984,19 @@ Transferieren von Denkansätzen aus der Reflexion künstlerischer Praxis als ver
 
 Didaktische Grundsätze (7. bzw. 8. Semester, je nach Schulform):
 
-- - Durch eine Vielfalt an Inhalten, Methoden und Materialien ist den unterschiedlichen Interessen der Schülerinnen und Schüler Rechnung zu tragen
+- – Durch eine Vielfalt an Inhalten, Methoden und Materialien ist den unterschiedlichen Interessen der Schülerinnen und Schüler Rechnung zu tragen
 
-- - Die Unterrichtsgestaltung hat zwischen Strukturierung und Offenheit einen Rahmen für komplexe Lernsituationen zu schaffen und vielfältige Lernchancen zwischen Wissenserwerb und Reflexion zu ermöglichen.
+- – Die Unterrichtsgestaltung hat zwischen Strukturierung und Offenheit einen Rahmen für komplexe Lernsituationen zu schaffen und vielfältige Lernchancen zwischen Wissenserwerb und Reflexion zu ermöglichen.
 
-- - Formen des fächerverbindenden Unterrichts sind anzustreben, um über fachspezifische Zugänge Einsichten in gemeinsame Problemfelder zu gewinnen
+- – Formen des fächerverbindenden Unterrichts sind anzustreben, um über fachspezifische Zugänge Einsichten in gemeinsame Problemfelder zu gewinnen
 
-- - Erscheinungsformen und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur und der visuellen Medien sind exemplarisch in thematischen Zusammenhängen unter Beachtung der chronologischen Zuordnung und der zeitbedingten Besonderheiten zu erschließen. Diese Methode baut ein vernetztes Wissen auf, entwickelt Verständnis und fördert Fähigkeiten, die für Transferleistungen und die Bewältigung komplexer Inhalte notwendig sind
+- – Erscheinungsformen und Entwicklungslinien der bildenden und angewandten Kunst, der Architektur und der visuellen Medien sind exemplarisch in thematischen Zusammenhängen unter Beachtung der chronologischen Zuordnung und der zeitbedingten Besonderheiten zu erschließen. Diese Methode baut ein vernetztes Wissen auf, entwickelt Verständnis und fördert Fähigkeiten, die für Transferleistungen und die Bewältigung komplexer Inhalte notwendig sind
 
-- - Durch geeignete Anforderungen ist im Bereich der Reflexion das selbstorganisierte Erarbeiten von Lerninhalten zu fördern
+- – Durch geeignete Anforderungen ist im Bereich der Reflexion das selbstorganisierte Erarbeiten von Lerninhalten zu fördern
 
-- - Da in der Erarbeitung der Fachinhalte der Bildnerischen Erziehung eine sinnlich-anschauliche Form der Auseinandersetzung von besonderer Bedeutung ist, sind Einsatz und Ergiebigkeit der Lehrmittel von besonderer Wichtigkeit. Bei der Wahl der Bildmedien ist auf Effizienz und optimale Qualität zu achten
+- – Da in der Erarbeitung der Fachinhalte der Bildnerischen Erziehung eine sinnlich-anschauliche Form der Auseinandersetzung von besonderer Bedeutung ist, sind Einsatz und Ergiebigkeit der Lehrmittel von besonderer Wichtigkeit. Bei der Wahl der Bildmedien ist auf Effizienz und optimale Qualität zu achten
 
-- - Nach Möglichkeit ist die direkte Begegnung mit Kunst im Original anzustreben
+- – Nach Möglichkeit ist die direkte Begegnung mit Kunst im Original anzustreben
 
 Bildungs- und Lehraufgabe, Lehrstoff:
 
@@ -4804,35 +5018,35 @@ Bildnerische Erziehung soll die Wahrnehmungs- und Erlebnisfähigkeit im Visuelle
 
 ### Reflexion
 
-- - mit Phänomenen der visuellen Medien bewusst und verantwortungsvoll umgehen
+- – mit Phänomenen der visuellen Medien bewusst und verantwortungsvoll umgehen
 
-- - Einsichten gewinnen in Strukturen der sinnlich erfahrbaren Welt als Voraussetzung für Bildverstehen, Bildgebrauch und Kommunikation
+- – Einsichten gewinnen in Strukturen der sinnlich erfahrbaren Welt als Voraussetzung für Bildverstehen, Bildgebrauch und Kommunikation
 
-- - Bewusstsein für gesellschaftliche Funktionen bildlicher Darstellungen entwickeln
+- – Bewusstsein für gesellschaftliche Funktionen bildlicher Darstellungen entwickeln
 
-- - Entwicklungslinien der bildenden Kunst kennen
+- – Entwicklungslinien der bildenden Kunst kennen
 
-- - Reflexivität und Diskursfähigkeit im Umgang mit Bildmedien zeigen und unter Verwendung von Fachvokabular kommunizieren
+- – Reflexivität und Diskursfähigkeit im Umgang mit Bildmedien zeigen und unter Verwendung von Fachvokabular kommunizieren
 
-- - Kenntnisse über Werkstoffe und Arbeitsmittel erwerben
+- – Kenntnisse über Werkstoffe und Arbeitsmittel erwerben
 
-- - exemplarisch Aufgabenfelder und Erscheinungsformen der bildenden und angewandten Kunst kennen
+- – exemplarisch Aufgabenfelder und Erscheinungsformen der bildenden und angewandten Kunst kennen
 
-- - Entwicklungslinien der bildenden und angewandten Kunst in Grundzügen kennen. Stilkunde anhand der Rezeption von exemplarischen Werken der bildenden Kunst verstehen
+- – Entwicklungslinien der bildenden und angewandten Kunst in Grundzügen kennen. Stilkunde anhand der Rezeption von exemplarischen Werken der bildenden Kunst verstehen
 
-- - visuelle Botschaften dechiffrieren, differenzieren und bewerten
+- – visuelle Botschaften dechiffrieren, differenzieren und bewerten
 
-- - bildnerische Mittel in ihrer Wirkung erkennen, als Träger von Inhalt und Aussage interpretieren und im Hinblick auf ihre lokalen und zeitbedingten Besonderheiten erläutern
+- – bildnerische Mittel in ihrer Wirkung erkennen, als Träger von Inhalt und Aussage interpretieren und im Hinblick auf ihre lokalen und zeitbedingten Besonderheiten erläutern
 
-- - die Wirkung der bildnerischen Mittel im Hinblick auf den Realitätsgehalt medial vermittelter Botschaften erkennen
+- – die Wirkung der bildnerischen Mittel im Hinblick auf den Realitätsgehalt medial vermittelter Botschaften erkennen
 
 ### Dokumentation und Präsentation
 
-- - Ergebnisse der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
+- – Ergebnisse der theoretisch-reflektorischen Auseinandersetzung in exemplarischer Form zusammenstellen
 
-- - persönliche Leistungen und Entwicklungen adäquat dokumentieren
+- – persönliche Leistungen und Entwicklungen adäquat dokumentieren
 
-- - Bilder und Medien zur Kommunikation auswählen, ordnen und verwenden
+- – Bilder und Medien zur Kommunikation auswählen, ordnen und verwenden
 
 ## ÖKONOMIE
 
@@ -5128,7 +5342,7 @@ Die Studierenden sollen folgende Ziele erreichen:
 
 - – Erweiterung und Vertiefung der Kenntnisse in der attischen Morphologie (Verb: Verba auf –μι, Wurzelaorist und Wurzelperfekt, unregelmäßige Stammformen) und Syntax (komplexere Satzstrukturen); Erweiterung und Festigung des Basiswortschatzes unter besonderer Berücksichtigung von Lehn- und Fremdwörtern
 
-- - die effiziente Benutzung des Wörterbuchs
+- – die effiziente Benutzung des Wörterbuchs
 
 - – Erweiterung und Vertiefung der Kenntnisse der Morphologie und Syntax nach den Erfordernissen der Textsorte
 

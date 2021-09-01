@@ -34,7 +34,7 @@ Wie Anlage A.
 
 | Oberstufe *) |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 12 5) | (I) |
 
@@ -90,6 +90,8 @@ ____________________________________
 
 Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2) Mit Schularbeiten in der 7. und 8. Klasse jedoch II.
 
 3) Mit Schularbeiten in der 7. und 8. Klasse jedoch (II).
@@ -106,7 +108,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Oberstufe *) |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 12 2) | (I) |
 
@@ -160,6 +162,8 @@ __________________________________
 
 Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2) Mindestens zwei Wochenstunden pro Klasse.
 
 3) Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
@@ -172,7 +176,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III) |
+| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
 | Deutsch | (6) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
@@ -180,7 +184,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Zweite lebende Fremdsprache/ Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40207255/image001.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40207255/image001.png | (+2) | III |
+| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img1is.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img2is.png | (+2) | III |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | (III) |
 
@@ -200,7 +204,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40207255/image002.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40207255/image002.png | (+2) | (IVa) |
+| Musikerziehung | (2) | 2 | 1 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img3is.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img4is.png | (+2) | (IVa) |
 
 | +4 |
 
@@ -210,7 +214,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | (31) | 31 | 28 | 33 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40207255/image003.png |
+| /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img5is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -221,6 +225,8 @@ ___________________________
 *)/**) Typenbildende Pflichtgegenstände.
 
 1) In Form einer Arbeitsgemeinschaft.
+
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2) Alternative Pflichtgegenstände.
 
@@ -236,7 +242,7 @@ ___________________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III) |
+| Religion/Ethik1a) | (2) | 2 | 2 | 2 | 2 | 8 (+2) | (III)/III |
 
 | Deutsch | (6) | 4 | 3 | 3 | 3 | 13 (+6) | (I) |
 
@@ -244,7 +250,7 @@ ___________________________
 
 | Zweite lebende Fremdsprache / Latein | – | 4 | 3 | 3 | 3 | 13 | (I) |
 
-| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40207255/image001.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40207255/image001.png | (+2) | III |
+| Geschichte und Sozialkunde/ Politische Bildung | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img6is.png | (2) 1) | 1 | 2 | 2 | 2 | 7 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img7is.png | (+2) | III |
 
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 
@@ -260,7 +266,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung **) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40207255/image002.png | 2 3) | 2 3) | 4 | /Dokumente/Bundesnormen/NOR40207255/image002.png | (+2) | (IVa) |
+| Musikerziehung **) | (2) | 2 | 2 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img8is.png | 2 3) | 2 3) | 4 | /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img9is.png | (+2) | (IVa) |
 
 | +4 |
 
@@ -272,7 +278,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | (31) | 33 | 29 | 30 | 32 | 124 (+31) |
 
-| /Dokumente/Bundesnormen/NOR40207255/image003.png |
+| /Dokumente/Bundesnormen/NOR40234982/hauptdokument.img10is.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -283,6 +289,8 @@ _______________________________________
 *)/**) Typenbildende Pflichtgegenstände.
 
 1) In Form einer Arbeitsgemeinschaft.
+
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 (Anm.: Fußnote 2 aufgehoben durch BGBl. II Nr. 359/2005)
 
@@ -888,11 +896,11 @@ Erweitern und Kürzen von Brüchen. Durchführen der vier Grundrechenoperationen
 
 (zB
 
-/Dokumente/Bundesnormen/NOR40207255/image004.png
+/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img11is.png
 
 von a =
 
-/Dokumente/Bundesnormen/NOR40207255/image004.png
+/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img12is.png
 
 . a = 0,75 . a = 75% von a);
 
@@ -904,11 +912,11 @@ Kennen und Anwenden der Vereinbarungen über den Gebrauch von Klammern und über
 
 (zB 1,5 : 2 =
 
-/Dokumente/Bundesnormen/NOR40207255/image005.png
+/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img13is.png
 
 =
 
-/Dokumente/Bundesnormen/NOR40207255/image004.png
+/Dokumente/Bundesnormen/NOR40234982/hauptdokument.img14is.png
 
 ).
 

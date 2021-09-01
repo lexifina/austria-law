@@ -64,7 +64,7 @@ Wie Anlage A.
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40201276/image001.png | – | – | 3-6 | IV |
+| Technisches und textiles Werken | – | – | 3-6 | IV |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
@@ -94,7 +94,7 @@ ________________________
 
 3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-4) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 40, BGBl. II Nr. 337/2017)
 
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -134,7 +134,7 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40201276/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches und textiles Werken | 2 | 2 | – | – | 4 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -182,7 +182,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
 | Spielmusik | 2-8 5) |
 
-| Technisches Werken bzw. Textiles Werken | 2-8 5) |
+| Technisches und textiles Werken | 2-8 5) |
 
 | Verkehrserziehung | 2-8 5) |
 
@@ -218,7 +218,7 @@ ___________________________
 
 1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage A.
 
-2) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 43, BGBl. II Nr. 337/2017)
 
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
@@ -238,7 +238,7 @@ ___________________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik1a) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Slowenisch | 3 | 3 | 3 | 3 | 12 | I |
 
@@ -264,7 +264,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40201276/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40201276/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234980/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234980/image001.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -272,7 +272,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40201276/image003.png |
+| /Dokumente/Bundesnormen/NOR40234980/image002.png |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -284,7 +284,7 @@ ___________________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik1a) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Slowenisch *) | 3 | 3 | 3 | 3 | 12 | I |
 
@@ -312,7 +312,7 @@ ___________________________
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40201276/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40201276/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234980/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234980/image001.png | +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 |
 
@@ -320,7 +320,7 @@ ___________________________
 
 | Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
 
-| /Dokumente/Bundesnormen/NOR40201276/image003.png |
+| /Dokumente/Bundesnormen/NOR40234980/image002.png |
 
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 
@@ -331,6 +331,8 @@ ________________________
 *) Typenbildender Pflichtgegenstand.
 
 1) Alternative Pflichtgegenstände.
+
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2) In der Schwerpunktform am Realgymnasiu jedoch II.
 
@@ -644,21 +646,21 @@ Der Slowenischunterricht hat die Aufgabe, die Kommunikations-, Handlungs- und Re
 
 Im Besonderen sollen die Schülerinnen und Schüler
 
-  - – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
+- – befähigt werden, mit Sprache Erfahrungen und Gedanken auszutauschen, Beziehungen zu gestalten und Interessen wahrzunehmen
 
-  - – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
+- – befähigt werden, sich zwischen sprachlichen Normen und Abweichungen zu orientieren und sich der Sprache als Erkenntnismittel zu bedienen sowie sprachliche Gestaltungsmittel kreativ einzusetzen
 
-  - – Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
+- – Einblicke in Struktur, Funktion und Geschichte der slowenischen Sprache gewinnen sowie Sprachreflexion, Sprachkritik und ein Bewusstsein von der Vielfalt der Sprachen entwickeln
 
-  - – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
+- – befähigt werden, Informationen alleine oder in Teamarbeit zu finden, aufzunehmen, zu verarbeiten und zu vermitteln
 
-  - – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen
+- – befähigt werden, Ausdrucksformen von Texten, Medien, Medientexten und deren Wirkung zu verstehen
 
-  - – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
+- – befähigt werden, schriftlich und mündlich sowie in Form medialer Präsentation Texte zu produzieren, die den sprachlichen Standards und den situativen Anforderungen entsprechen
 
-  - – einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur gewinnen
+- – einen Überblick über die slowenischsprachige Literatur im Kontext der Weltliteratur (unter besonderer Berücksichtigung der Literaturen Ost- und Südosteuropas) und der regionalen Literatur gewinnen
 
-  - – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional aufzunehmen
+- – befähigt werden, literarisch-ästhetische Botschaften kognitiv zu verstehen und emotional aufzunehmen
 
 Der Slowenischunterricht ist mit den anderen Unterrichtsgegenständen verknüpft zu sehen. Er soll die sprachlichen Mittel sichern und erweitern, damit die Schülerinnen und Schüler sich über Sachthemen, über Beziehungen und über Sprache angemessen verständigen können. Er hat Methoden und Kompetenzen wissenschaftlichen Arbeitens zu vermitteln.
 

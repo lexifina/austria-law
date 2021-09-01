@@ -32,7 +32,7 @@ Wie Anlage A.
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik2) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
 
@@ -56,7 +56,7 @@ Wie Anlage A.
 
 | Informatik | 2 | – | – | – | 2 | II |
 
-| Musikerziehung *) | /Dokumente/Bundesnormen/NOR40207259/image001.jpg | 2 1) | 2 1) | – | – | 4 | (IVa) |
+| Musikerziehung *) | /Dokumente/Bundesnormen/NOR40234995/hauptdokument.img1is.jpg | 2 1) | 2 1) | – | – | 4 | (IVa) |
 
 | Bildnerische Erziehung *) |
 
@@ -66,7 +66,7 @@ Wie Anlage A.
 
 | Summe der Pflichtgegenstände | 34 | 30 | 33 | 33 | 130 |
 
-| /Dokumente/Bundesnormen/NOR40207259/image002.jpg |
+| /Dokumente/Bundesnormen/NOR40234995/hauptdokument.img2is.jpg |
 
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 
@@ -77,6 +77,8 @@ ______________________
 *) Typenbildende Pflichtgegenstände.
 
 1) Alternative Pflichtgegenstände.
+
+2) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 Im übrigen wie Anlage B für das Oberstufenrealgymnasium.
 

@@ -676,9 +676,7 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40219812/image001.png | – | – | 3-6 | IV |
-
-| Textiles Werken 4) |
+| Technisches und textiles Werken | – | – | 3-6 | IV |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
@@ -710,7 +708,7 @@ __________________________
 
 3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-4) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 3, BGBl. II Nr. 337/2017)
 
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -750,9 +748,7 @@ __________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 | 2 | – | – | 4 | IV |
-
-| Textiles Werken 2) |
+| Technisches und textiles Werken | 2 | 2 | – | – | 4 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -798,7 +794,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
 | Spielmusik | 2-8 5) |
 
-| Technisches Werken bzw. Textiles Werken | 2-8 5) |
+| Technisches und textiles Werken | 2-8 5) |
 
 | Verkehrserziehung | 2-8 5) |
 
@@ -840,7 +836,7 @@ __________________________
 
 - 1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
 
-- 2) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 6, BGBl. II Nr. 337/2017)
 
 - 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
@@ -884,9 +880,7 @@ __________________________
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 6) |
-
-| Textiles Werken 6) | 6-12 | IV |
+| Technisches und textiles Werken | 6-12 | IV |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
@@ -924,7 +918,7 @@ ________________________
 
 5) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-6) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 8, BGBl. II Nr. 337/2017)
 
 7) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -964,7 +958,7 @@ ________________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 | 2 | 2 | 2 | 8 | IV |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1008,7 +1002,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
 | Spielmusik | 2-8 5) |
 
-| Technisches Werken bzw. Textiles Werken | 2-8 5) |
+| Technisches und textiles Werken | 2-8 5) |
 
 | Verkehrserziehung | 2-8 5) |
 
@@ -1048,7 +1042,7 @@ _________________________
 
 - 1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
 
-- 2) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 11, BGBl. II Nr. 337/2017)
 
 - 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
@@ -1090,9 +1084,7 @@ _________________________
 
 | Bildnerische Erziehung | 7-12 | (IVa) |
 
-| Technisches Werken 4) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 7-14 | IV |
-
-| Textiles Werken 4) |
+| Technisches und textiles Werken | 7-14 | IV |
 
 | Bewegung und Sport | 13-19 | (IVa) |
 
@@ -1126,7 +1118,7 @@ _____________________
 
 3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
 
-- 4) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 13, BGBl. II Nr. 337/2017)
 
 - 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 
@@ -1164,7 +1156,7 @@ _____________________
 
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
 
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 | 2 | 2 | 3 | 9 | IV |
+| Technisches und textiles Werken | 2 | 2 | 2 | 3 | 9 | IV |
 
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 
@@ -1210,7 +1202,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 
 | Spielmusik | 2-8 5) |
 
-| Technisches Werken bzw. Textiles Werken | 2-8 5) |
+| Technisches und textiles Werken | 2-8 5) |
 
 | Verkehrserziehung | 2-8 5) |
 
@@ -1252,7 +1244,7 @@ __________________________
 
 - 1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
 
-- 2) Als alternativer Pflichtgegenstand.
+(Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 16, BGBl. II Nr. 337/2017)
 
 - 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 
@@ -1346,7 +1338,7 @@ _______________________
 
 | Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungs-gruppe1) |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 11 2) | (I) |
 
@@ -1396,6 +1388,8 @@ ______________________________________
 
 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
 1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung nach folgenden Kriterien zu erfolgen:
@@ -1412,7 +1406,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik1a) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
@@ -1438,7 +1432,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40219812/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234974/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234974/image002.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1446,7 +1440,7 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
 
-| /Dokumente/Bundesnormen/NOR40219812/image002.png |
+| /Dokumente/Bundesnormen/NOR40234974/image003.png |
 
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 
@@ -1458,6 +1452,8 @@ _______________
 
 1) Alternative Pflichtgegenstände.
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2) Siehe den Unterabschnitt „Wahlpflichtgegenstände”.
 
 ## Oberstufe des Realgymnasiums
@@ -1466,7 +1462,7 @@ _______________
 
 | Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungs-gruppe 1) |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 11 5) | (I) |
 
@@ -1516,6 +1512,8 @@ ___________________
 
 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
 1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
@@ -1536,7 +1534,7 @@ ___________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik1a) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
@@ -1562,7 +1560,7 @@ ___________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40219812/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234974/image004.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40234974/image004.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1570,7 +1568,7 @@ ___________________
 
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
 
-| /Dokumente/Bundesnormen/NOR40219812/image003.png |
+| /Dokumente/Bundesnormen/NOR40234974/image005.png |
 
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 
@@ -1581,6 +1579,8 @@ _________________________
 - *) Typenbildende Pflichtgegenstände.
 
 - 1) Zweite lebende Fremdsprache/Latein mit Beginn in der 5. Klasse oder das ab der 3. Klasse (gymnasiale Unterstufe) unterrichtete Latein.
+
+- 1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 - 2) Alternative Pflichtgegenstände.
 
@@ -1596,7 +1596,7 @@ _________________________
 
 | Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungs-gruppe 1) |
 
-| Religion | 8 | (III) |
+| Religion/Ethik1a) | 8 | (III)/III |
 
 | Deutsch | mindestens 11 2) | (I) |
 
@@ -1644,6 +1644,8 @@ _________________________
 
 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
 
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
 
 1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
@@ -1658,7 +1660,7 @@ _________________________
 
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
 
-| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Religion/Ethik1a) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 
 | Deutsch | 3 | 3 | 3 | 3 | 12 | (I) |
 
@@ -1684,7 +1686,7 @@ _________________________
 
 | Informatik | 2 | - | - | - | 2 | II |
 
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40219812/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40219812/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234974/image006.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234974/image004.png +4 | (IVa) |
 
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 
@@ -1692,7 +1694,7 @@ _________________________
 
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
 
-| /Dokumente/Bundesnormen/NOR40219812/image003.png |
+| /Dokumente/Bundesnormen/NOR40234974/image005.png |
 
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 
@@ -1703,6 +1705,8 @@ _________________
 *) Typenbildente Pflichtgegenstände
 
 1) Alternative Pflichtgegenstände
+
+1a) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 2) Siehe den Unterabschnitt Wahlpflichtgegenstände
 
@@ -1726,7 +1730,7 @@ _________________
 
 | bb) Zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände: |
 
-| Religion | (2) | (2) | (2) | 4/2 6) | (III) |
+| Religion/Ethik | (2) | (2) | (2) | 4/2 6) | (III)/III |
 
 | Deutsch | (2) | (2) | (2) | 4/2 6) | (I) |
 
@@ -1800,7 +1804,7 @@ Wie lit. b (Freigegenstände) mit folgender Ergänzung:
 
 Der Z 2 (Soweit keine schulautonomen Lehrplanbestimmungen bestehen) ist folgende Zeile anzufügen:
 
-| Deutsch als Zweitsprache | 2 | 2 | 2 | - | II |
+| „Deutsch als Zweitsprache | 2 | 2 | 2 | - | II“ |
 
 ### d) FÖRDERUNTERRICHT
 
@@ -5266,383 +5270,599 @@ Aufgabenstellungen zunehmend durch die eigenständige Wahl der Technik und der G
 
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
 
-## TECHNISCHES WERKEN
+### TECHNISCHES UND TEXTILES WERKEN
 
 ### Bildungs- und Lehraufgabe:
 
-Durch die Auseinandersetzung mit den Sachbereichen “Gebaute Umwelt”, “Technik” und “Produktgestaltung/Design” sollen die Schülerinnen und Schüler befähigt werden, das Leben in einer hochtechnisierten Welt in ökologischer, ökonomischer und sozialer Hinsicht zu bewältigen. Dazu soll Technisches Werken durch entdeckendes, problemlösendes und handelndes Lernen beitragen. Dabei sind neben der Schwerpunktsetzung auf technische Aspekte auch Elemente des textilen Bereiches zu beachten.
+Im Fach Technisches und textiles Werken eröffnet die Förderung der Selbstständigkeit und Selbsttätigkeit ein Entwicklungs- und Bewährungsfeld für Eigeninitiative und Innovationsbereitschaft von Schülerinnen und Schülern.
 
-Entwicklung und Anwendung von Strategien zum Erkennen und Lösen von technischen und gestalterischen Problemen:
+Die Lernenden werden befähigt, ihr Leben in einer technisierten und sich rasch wandelnden Alltags, Berufs- und Wirtschaftswelt kompetent, selbstbewusst, selbstständig und in ökologischer, ökonomischer und sozio-kultureller Hinsicht verantwortungsvoll in die Hand zu nehmen. Damit besitzt das Fach Technisches und textiles Werken große Relevanz für die momentanen und zukünftigen Erlebniswirklichkeiten und Lebensrealitäten, sowie für die zukünftige Berufs- und Arbeitswelt sowie Berufs- und Bildungswegorientierung von Schülerinnen und Schülern.
 
-Einsichten gewinnen in Zusammenhänge von Ursache und Wirkung bei technischen Sachverhalten; Förderung von Kreativität und Innovationsfähigkeit durch systematisches und divergierendes Denken; eigenständige Durchführung von Problemlösungs- und Gestaltungsprozessen; ökonomisches Organisieren von Herstellungsprozessen.
+Sie finden in diesem Fach vielfältige Zugänge zu unterschiedlichen Materialien, Werkzeugen, Maschinen, Verfahren und Gestaltungsmöglichkeiten. Dadurch können sie ihre individuellen Fähigkeiten, Fertigkeiten und Kompetenzen frei von stereotypen geschlechtsspezifischen Zuschreibungen entwickeln.
 
-Entwicklung von Fähigkeiten und Fertigkeiten durch die Umsetzung kognitiver Lernprozesse in Produkte und Ergebnisse:
+Der experimentierende Prozess und die Herstellung von funktionalen Produkten stehen im Mittelpunkt des Faches. Gerade durch das Experimentieren wird eine Vielzahl an Lernerfahrungen möglich, die das Suchen und Finden von kreativen und innovativen Lösungswegen unterstützen.
 
-Fähigkeiten und Begabungen entwickeln zur Lebens- und Freizeitgestaltung; Sicherheitsbewusstsein aufbauen und werkgerechten Einsatz von Maschinen und Werkzeugen kennen lernen; genaue und materialgerechte Verarbeitung von Werkstoffen nach funktionalen und gestalterischen Kriterien; Einblicke in die Berufs- und Arbeitswelt als wichtigen Beitrag zur Berufsorientierung gewinnen.
+Schülerinnen und Schüler erlangen ein Bewusstsein von der Gestaltung der Welt der Dinge, nehmen dieser gegenüber eine forschende und kritische Haltung ein und loten das Verhältnis zwischen Menschen und Dingen aus. Sie erkennen, erproben und verstehen in Designprozessen, inwieweit der Mensch Materialien, Gegenstände, technische Hilfsmittel und Räume prägt und umgekehrt.
 
-Entwicklung von Kompetenzen durch Sammeln von Erfahrungen aus der praktischen Arbeit:
+Die Herstellung von Produkten entspricht dem menschlichen Bedürfnis, selbst Dinge zu schaffen sowie sich selbsttätig und aktiv gestaltend zu erleben. Dadurch werden Sinnzusammenhänge zwischen der Auswahl der Materialien, deren Ursprung, deren Be- und Verarbeitung und Verwendung deutlich. Eine wertschätzende Haltung in Bezug auf das selbst Geschaffene wird entwickelt und das Bewusstsein für Nachhaltigkeit geschärft.
 
-Steigerung der Sensibilität durch sinnliches Erleben beim Verarbeiten verschiedener Werkstoffe; Entwicklung von Zielstrebigkeit und Konsequenz beim Lösen gestellter Aufgaben; Entwicklung von kritischer Selbsteinschätzung, Frustrationstoleranz und Kritikfähigkeit als Grundlage für Entscheidungsfindungen; Erwerb von Urteilsvermögen und Qualitätsbewusstsein bei der Bewertung von Produkten.
+Mit den Inhalten aus den drei Bereichen TECHNIK, KÖRPER und RAUM werden durch forschendes, entdeckendes und problemlösendes Lernen und Arbeiten Kompetenzen in den Bereichen ENTWICKLUNG, HERSTELLUNG und REFLEXION ausgebildet.
 
-Ermöglichen von sozialen Erfahrungen und Hinführen zu verantwortungsvollem Handeln für eine menschengerechte Umweltgestaltung:
+Durch den vom praktischen Handeln ausgehenden Zugang zu Kenntnissen, Wissen und Kompetenzen muss das Fach Technisches und textiles Werken als Trägerfach im Bildungskanon gesehen werden.
 
-Kooperationsbereitschaft und Teamfähigkeit bei Planungs- und Herstellungsprozessen aufbauen; Mitgestaltung des gemeinschaftlichen Lebensraumes; Gesundheitsaspekte bei der Auswahl von Materialien und Technologien bei baubiologischen und ökologischen Überlegungen berücksichtigen.
+### Beiträge zu den Aufgabenbereichen der Schule:
 
-Beitrag zu den Aufgabenbereichen der Schule:
+Technisches und textiles Werken steht durch die Ausrichtung an praktischem Tun sowie durch ästhetisch-forschendes Selbsterfinden in einem ganz wesentlichen Zusammenhang zu den unterschiedlichen Aufgabenbereichen der Schule.
 
-- – Durch die Abschätzung der Technikfolgen entsteht moralische und ethische Kompetenz für die Auswirkungen menschlichen Tuns.
+Der Kompetenzerwerb anhand prozessorientierter Aufgabenstellungen ermöglicht Schülerinnen und Schülern, sich theoretische Lehrinhalte auch anderer Pflichtfächer konkret handelnd zu erschließen, diese auf zusätzlichen Ebenen einzuordnen, Muster zu erkennen, Inhalte zu vernetzen und auf andere Anwendungsfelder zu übertragen sowie einen ganzheitlichen Blick auf die Welt zu entwickeln. Parallel in verschiedenen Fächern oder auch zeitversetzt behandelte Inhalte werden hier durch direktes Tun und Einüben auf einer greifbaren Ebene anschaulich.
 
-- – Verantwortungsbewusster Umgang mit den begrenzten Ressourcen der Erde.
+Durch eine gestalterisch/ästhetisch-forschende Haltung werden auch auf einer allgemeinen Ebene Handlungs-, Sozial- und Methodenkompetenzen geschult.
 
-Beiträge zu den Bildungsbereichen:
+### Beiträge zu den Bildungsbereichen:
 
-Sprache und Kommunikation:
-
-Aneignung entsprechender Fachterminologie und Förderung der Kommunikationsfähigkeit bei der Analyse von Werkstücken.
-
-Mensch und Gesellschaft:
-
-Förderung der Teamfähigkeit, Berufsorientierung, Entwicklung von Kompetenz und Verantwortung für die Gestaltung des Lebensraums durch modellhaftes Lösen von gestalterischen und technischen Aufgaben, Förderung von Toleranz und gegenseitiger Achtung durch interkulturelle Werkbetrachtung.
+Lernen in Technischem und textilem Werken findet primär auf der praktischen Ebene statt. Die nachfolgenden Ausführungen zeigen, welche bedeutende Rolle diese praktischen Erfahrungen und die dadurch entwickelten Kompetenzen der Schülerinnen und Schüler im Fächerkanon der Allgemeinbildung spielen.
 
 Natur und Technik:
 
-Förderung systematischen Denkens durch die Entwicklung von Problemlösungsstrategien, Umsetzung und Erprobung von theoretischen Lösungen in der Realität, Auseinandersetzung mit naturwissenschaftlichen Inhalten und Methoden, Nutzung zeitgemäßer Technologien.
+Durch das Lösen von Aufgabenstellungen und deren praktische Umsetzung werden Denkprozesse vor allem im Kontext naturwissenschaftlich-technischer Fachbereiche gefördert.
 
-Kreativität und Gestaltung:
+Technische, ökonomische und ökologische Bedingungen finden bei der Auswahl der Materialien bis hin zum Re- und Upcycling Berücksichtigung. Das Bewusstsein über die Auswirkungen technischer Systeme auf Mensch und Natur wird über Themenstellungen und Fachinhalte entwickelt und legt die Basis für eine Technikfolgeabschätzung.
 
-Förderung von Kreativität und gestalterischen Fähigkeiten durch individuelle Ausdrucksmöglichkeiten und innovative Problemlösungen, Entwicklung des Darstellungsvermögens durch die systematische Auseinandersetzung mit Entwurf und Planung von Objekten.
+Zudem werden Möglichkeiten zur persönlichen Entfaltung und zu persönlichen Erfahrungen gegeben, um in Folge auch die Nutzung eines breiten Spektrums beruflicher Chancen zu ermöglichen.
 
-Gesundheit und Bewegung:
+Mathematik und Geometrisch Zeichnen:
 
-Entwicklung von Gesundheits- und Sicherheitsbewusstsein beim Einsatz von Werkzeugen, Werkstoffen und Technologien, Ausbau der Feinmotorik.
+Schülerinnen und Schüler üben das Konstruieren von Rissen mit Bleistift und Lineal bzw. Geodreieck und Zirkel. Sie konstruieren geometrische Formen, berechnen Abstände, stellen Größenverhältnisse her, lernen Materialstärken zu berücksichtigen und sammeln Erfahrungen mit der Erstellung von Schnittmustern, Netzen, Netzplänen, Fließbildern oder dem Lesen von Explosionszeichnungen.
 
-### Didaktische Grundsätze:
+Das Lesen von Plänen, der Umgang mit Codierungen und Plansymbolen spielt ebenso eine Rolle wie die Planung von Arbeitsprozessen, die die Erstellung von Materiallisten, Berechnungen zu Materialverbrauch und Kostenrechnungen beinhalten.
 
-Werken soll ein kreativer Prozess sein, in dem die Eigenständigkeit bei der Entwicklung von Problemlösungsstrategien gefördert wird.
+Physik:
 
-Bei der Auswahl und Vermittlung der Inhalte ist auf den Motivationscharakter und auch auf den unmittelbaren Lebensraum der Schülerinnen und Schüler bedacht zu nehmen. Wichtigstes Ziel der Unterrichtsarbeit ist wegen seines starken Motivationscharakters das Herstellen eines konkreten Produkts.
+Die Anwendung physikalischer Grundgesetze beginnt schon bei der Verwendung von Werkzeugen und Maschinen, setzt sich aber auch in der Verwendung physikalischer Grundprinzipien in der Erarbeitung exemplarischer Inhalte wie auch bei der Erkundung unterschiedlicher Materialeigenschaften fort. So wird z. B. in Bezug auf die Elastizität von Materialien, Statik, Strömungstechnik, Elektronik und vieles mehr experimentiert.
 
-Bei der Planung des Unterrichts ist sicherzustellen, dass alle Lehrplanbereiche ausreichend berücksichtigt werden, wobei auch Querverbindungen zwischen den verschiedenen Bereichen und zu anderen Unterrichtsgegenständen anzustreben sind. Schwerpunktsetzungen durch spezielle Neigungen und Fähigkeiten der Lehrkraft, situative Gegebenheiten und das Aufgreifen aktueller Anlässe sind möglich.
+Informatik:
 
-Die Planung soll die Anfertigung von altersgemäßen Entwürfen, Skizzen, Werkzeichnungen, gegebenenfalls auch die Herstellung von Modellen, die Auswahl der Materialien, die Planung von Fertigung und Prozessabläufen umfassen. Zur Unterstützung der Planung, Darstellung und Herstellung von Werkstücken sollen zeitgemäße Technologien und Medien eingesetzt werden.
+Digitale Kompetenzen werden im Rahmen der Planung und Durchführung entwickelt. Durch den Einsatz digital ansteuerbarer Maschinen können 3D-Druck, Laser Cut, Robotik, Stickmaschinen sowie digitale Musterbildung und die digitale Weiterverarbeitung von Entwürfen in den Unterricht einbezogen werden.
 
-Einsichten in Zusammenhänge können gelegentlich durch experimentierendes und prozesshaftes Erarbeiten geeigneter Lehrplaninhalte gewonnen werden, wobei in diesem Fall keine fertigen Endprodukte erzielt werden müssen. Ergebnisse von solchen Auseinandersetzungen sollen in geeigneter Form dargestellt oder präsentiert werden, um zur Festigung des Gelernten beizutragen.
+Biologie und Umweltkunde:
 
-Die kritische Reflexion von Lösungen und allfällige Korrekturen sind wichtige Bestandteile von Herstellungsprozessen und dienen zur Festigung des Gelernten.
+Schülerinnen und Schüler sammeln Erfahrungen mit den Materialeigenschaften natürlicher Rohstoffe wie zum Beispiel Holz, Wolle, Pflanzenfasern und Mineralien. Sie bekommen einen Bezug zu Lebensräumen von Pflanzen, Tieren und Menschen sowie der Gewinnung von Rohstoffen. Nachhaltigkeit und die Bedeutung natürlicher Ressourcen nehmen dabei einen wesentlichen Platz im Lernen ein. So können z. B. Aufgabenstellungen aus dem Bereich der Bionik im Rahmen der Produktentwicklung den Blick auf Funktionsaspekte in der Tier- und Pflanzenwelt schärfen
 
-Exkursionen und Lehrausgänge stellen wesentliche Ergänzungen des Unterrichts dar, offene Unterrichtsformen sind unverzichtbar.
+Chemie:
 
-Bei der Entwicklung von Werkstücken soll durch Material-, Form- und Farbauswahl Gestaltungsabsicht angestrebt werden und im Endprodukt erkennbar sein. Die geforderte Eigenständigkeit bei der Problemlösung schließt die Verwendung von fertigen Bausätzen und rezeptartigen Anleitungen weitgehend aus.
+Schülerinnen und Schüler kommen direkt in Berührung mit Kunststoffen oder High Tech Textilien, deren Materialeigenschaften und Bearbeitbarkeit sowie deren Einsatz in handelsüblichen Produkten. Sie lernen mit Veredelungsmitteln wie chemischen Farben, Pigmenten, Binde- und Lösungsmitteln, Lasuren, Lacken und anderen Schutzanstrichen umzugehen.
 
-Bei der Herstellung der Werkstücke sollen die Schülerinnen und Schüler handwerkliche Grundfertigkeiten erlernen und anwenden können. In der 1. und 2. Klasse sollen die Grundbegriffe der Material- und Werkzeugkunde, in der 3. und 4. Klasse darüber hinaus spezielle Anwendungsmöglichkeiten erarbeitet werden.
+Geografie und Wirtschaftskunde:
 
-Maschinen, Geräte und Materialien sind in den Werkräumen so zu verwenden bzw. aufzustellen, dass eine Gefährdung oder Beeinträchtigung der Gesundheit nach menschlichem Ermessen ausgeschlossen ist. Individuelle Voraussetzungen und der Entwicklungsstand von einzelnen Schülerinnen und Schülern sind zu berücksichtigen.
-
-Folgende Werkzeuge und Maschinen dürfen von Schülerinnen und Schülern in keinem Fall benützt werden: Kreissägen, Hobelmaschinen, Fräsmaschinen, Winkelschleifer.
-
-Auf die Gefahren beim Arbeiten mit elektrischem Strom und auf Maßnahmen zur Unfallverhütung ist jedenfalls und eindringlich hinzuweisen. Werkstücke dürfen nur mit maximal 24 Volt Stromspannung betrieben werden.
-
-Das praktische Arbeiten der Schülerinnen und Schüler als zentrales Anliegen der Werkerziehung und die komplexe Auseinandersetzung mit den Inhalten erfordern ein hohes Maß an Flexibilität bei der Unterrichtsplanung über größere Zeiträume.
-
-Für den praxisorientierten Unterricht empfiehlt sich die Nutzung von geeigneten Sonderunterrichtsräumen mit entsprechender Ausstattung.
-
-### Lehrstoff:
-
-### Kernbereich:
-
-### Gebaute Umwelt:
-
-Durch die Auseinandersetzung mit den Inhalten “Der Ort”, “Das Bauwerk”, “Das Wohnen” sollen die Schülerinnen und Schüler befähigt werden, an der Gestaltung ihres unmittelbaren Lebensbereiches verantwortungsvoll mitzuwirken bzw. Fantasien und Denkmodelle für die Zukunft zu entwickeln.
-
-Sie sollen elementare Grundlagen für die Gestaltung und Nutzung von Bauwerken kennen und anwenden lernen. Dabei sollen die Wechselwirkungen zwischen Mensch und Architektur erkannt, die daraus resultierenden Probleme analysiert und Lösungsmöglichkeiten entwickelt werden.
-
-Neben dem Erleben gebauter Architektur können auch aus der Fertigung von Modellen Erkenntnisse gewonnen werden.
-
-### 1. und 2. Klasse:
-
-Der Ort:
-
-Auseinandersetzung mit der Lage eines Bauwerks, seinem Außenraum, seiner unmittelbaren Umgebung und seinem größeren Umfeld durch Erkundung von realen Situationen und geeigneten Plandarstellungen.
-
-Das Bauwerk:
-
-Kennenlernen von Kategorien zur Unterscheidung nach:
-
-- – Nutzung und Raumbedarf: Wohnbau, Industrie- und Bürobau, Sonderbau (Kirche, Schule, Krankenhaus, ...);
-
-- – Gestaltung und Form;
-
-- – Konstruktionen: Massivbauweise, Skelettbauweise;
-
-- – Baumaterialien.
-
-Das Wohnen:
-
-Erleben und verbalisieren unterschiedlicher Raumeindrücke sowie individuelles und gemeinsames Entwickeln von Fantasien und Modellen.
-
-### 3. und 4. Klasse:
-
-Der Ort:
-
-Erkennen und Erfassen von städtebaulichen, raumplanerischen und infrastrukturellen Zusammenhängen durch Auseinandersetzung mit konkreten Anlässen aus dem engeren Erlebnisbereich der Schülerinnen und Schüler.
-
-Das Bauwerk:
-
-Einsichten gewinnen in grundlegende Gestaltungsprinzipien und funktionale Anforderungen durch Erleben und Vergleichen von unterschiedlichen Gebäudetypen. Auseinandersetzung mit zukunftsorientierten Technologien im Bau- und Energiebereich.
-
-Das Wohnen:
-
-Entwickeln von Konzepten für das Wohnen von Menschen mit ähnlichen oder unterschiedlichen Bedürfnissen. Auseinandersetzung mit Ausstattung und Funktionalität von Wohnräumen.
-
-### Produktgestaltung – Design:
-
-Bei der Auseinandersetzung mit den Inhalten “Gebrauchsgut” und “Werkzeug” sollen die Schülerinnen und Schüler Einsichten und Kompetenzen für die Herstellung und Nutzung von Produkten gewinnen.
-
-Durch das Erarbeiten eines Anforderungskatalogs am Beginn jeder Aufgabe sollen sie Kriterien für die Beurteilung von Produkten entwickeln. Beim Erstellen einer Produktanalyse sollen Zusammenhänge zwischen Form, Funktion, Werkstoff, Ökologie und Ökonomie hergestellt werden und zu konsumkritischem Verhalten führen.
-
-### 1. und 2. Klasse:
-
-Werkzeug:
-
-Herstellen einfacher Werkzeuge aus leicht zu bearbeitenden Materialien.
-
-Gebrauchsgut:
-
-Herstellen von einfachen, funktionstüchtigen Produkten für Alltag und Spiel. Erarbeiten und Herstellen von Gefäßen und Behältern aus leicht formbaren Werkstoffen.
-
-### 3. und 4. Klasse:
-
-Werkzeug:
-
-Herstellen von anspruchsvolleren Werkzeugen aus Materialien mit höheren Anforderungen nach selbst angefertigten Werkzeichnungen.
-
-Gebrauchsgut:
-
-Anfertigen von Werkstücken mit höheren funktionalen und gestalterischen Ansprüchen für Freizeit, Sport bzw. soziale Bereiche. Planen, Gestalten und Herstellen von Gebrauchsgütern in Einzel- oder Serienfertigung.
-
-### Technik:
-
-Durch die Auseinandersetzung mit Inhalten der Teilbereiche “Mechanik”, “Strömungs- und Elektrotechnik” sollen die Schülerinnen und Schüler systematische Denkprozesse bei der Problemerkennung, Analyse und Zielformulierung entwickeln. Sie sollen auch durch experimentelle Verfahren kreative Lösungsansätze suchen, Entscheidungen treffen und so zu einer Problemlösung finden können.
-
-### 1. und 2. Klasse:
-
-Mechanik:
-
-Gewinnen von Einsichten in einfache mechanische Vorgänge an Maschinen durch Untersuchen, Bauen und Erproben; Herstellen von einfachen Fahrzeugen, eventuell mit Lenk- und Bremsvorrichtung.
-
-Strömungstechnik:
-
-Durch Fertigung von Flug- oder Schiffsmodellen, Wind- oder Wasserrädern sollen Einsichten in Grundprinzipien von Maschinen, die Luft- und Wasserströmungen nutzen, gewonnen werden.
-
-Elektrotechnik:
-
-Gewinnen von Einsichten in einfache elektrische Schaltungen oder Anlagen und Erarbeiten einfacher Schaltpläne; Anwendung verschiedener Arten von Stromquellen und Verbrauchern – vor allem auch in Verbindung mit Aufgaben aus anderen Lehrplanbereichen.
-
-### 3. und 4. Klasse
-
-Mechanik:
-
-Gewinnen von Einsichten in verschiedene Antriebs-, Lenkungs- und Steuerungssysteme; Erkennen der Problematik von Energieeinsatz und Wirkungsgrad bei Fahrzeugen und Maschinen.
-
-Strömungstechnik:
-
-Erweitern und Vertiefen des Verständnisses für verschiedene Funktionsweisen aus dem Bereich der Hydro- und Aerodynamik. Einsatz verschiedener Antriebs- und Steuerungssysteme bei Schiffs- und Flugmodellen, Kraft- und Energiemaschinen – gegebenenfalls unter Einbeziehung der Elektrotechnik.
-
-Elektrotechnik:
-
-Lesen und Verstehen von elektrischen und einfachen elektronischen Schaltplänen. Erarbeiten der Funktionsweise von Bauteilen und Anwenden bei einfachen Grundschaltungen insbesondere zum Regeln und Steuern.
-
-### Erweiterungsbereich:
-
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
-
-## TEXTILES WERKEN
-
-### Bildungs- und Lehraufgabe:
-
-Der Textilunterricht soll die Tätigkeitsbereiche Kleiden, Wohnen, Gestalten, Arbeiten bzw. Produzieren und Konsumieren erschließen. Auf Grund der gesellschaftlichen Bedeutung dieser Bereiche trägt der Unterrichtsgegenstand Textiles Werken zu wichtigen Grundanliegen unserer Kultur bei.
-
-Der Unterricht hat das Ziel, alle Schülerinnen und Schüler auf die Bewältigung der in diesen Bereichen auftretenden Alltagssituationen vorzubereiten und sie zu befähigen, diese selbstständig, kritisch und kreativ zu meistern. Dabei sind neben der Schwerpunktsetzung im textilen Bereich auch technische Aspekte zu beachten.
-
-Die handlungsorientierte Methode des Faches soll die Vernetzung links- und rechtssphäriger Fähigkeiten, also intellektuellen Faktenwissens und vernetzt-konzeptuellen Denkens, ermöglichen. Auf Grund des lebenspraktischen Bezuges des Faches sollen Qualifikationen vermittelt werden, die es den Schülerinnen und Schüler ermöglichen, an der aktiven, kritischen und kreativen Gestaltung ihrer Umwelt teilzunehmen, Teamfähigkeit, Genauigkeit, Konzentration und Ausdauer zu schulen und dabei Wege zur Selbstverwirklichung zu finden. Dem Interesse der Schüler und Schülerinnen am Experimentieren mit textilen Materialien und Arbeitstechniken, an der spontanen Gestaltungsfreude, an der eigenen sowie an der Kleidung der Mitmenschen, am Verkleiden und am Spielen sollen entsprechende Freiräume zur Entfaltung schöpferischer Fähigkeiten gewährt werden.
-
-Folgende Kompetenzen sollen vermittelt werden:
-
-- – Fähigkeiten zur Informationsbeschaffung auf dem Textilsektor, zur Feststellung eigener Bedürfnisse, zur individuellen Auswahl von Textilien, zur nonverbalen Kommunikation und zum kritischen Konsumverhalten.
-
-Das kann unter anderem erreicht werden durch:
-
-- – Entwicklung emotionaler, imaginativer und manueller Fähigkeiten;
-
-- – Entwicklung der Sensibilität für Farbe, Musterung, Kontrast, Material, Form, Proportion;
-
-- – Entfaltung der subjektiven Kulturfähigkeit in den Bereichen Kleidung und Wohnen;
-
-- – Aufbau eines Problembewusstseins für gesellschaftliche und psychologische Zwänge und für die Komplexität technisch-ökonomischer Zusammenhänge;
-
-- – Erleben von eigenen Werthaltungen und Wertentscheidungen, Begründung von Werturteilen;
-
-- – Fertigkeiten in den textilen Grundtechniken unter Berücksichtigung funktionaler, soziologischer, ökologischer und ökonomischer Gesichtspunkte in den Bereichen Kleidung – Mode, Raumgestaltung – Wohnen, Produktgestaltung – Produktanalyse;
-
-- – Kenntnisse der Eigenschaften, Einsatzmöglichkeiten und Gestaltungskriterien textiler Materialien sowie Kenntnisse bezüglich textilen Kulturgutes der eigenen und anderer Kulturen.
-
-Beitrag zu den Aufgabenbereichen der Schule:
-
-- – Näherbringen von Symbolen;
-
-- – Wertschätzung der Arbeit, Werthaltungen;
-
-- – verantwortliches Handeln.
-
-Beiträge zu den Bildungsbereichen:
-
-Sprache und Kommunikation:
-
-Möglichkeiten der nonverbalen Kommunikation vom “Be-Greifen” bis zur Auseinandersetzung mit Textilien als Medium visueller Botschaften; Entwickeln einer Fachsprache.
+Ökologie und Ökonomie, Globalisierung am Beispiel von Mode- und Textilproduktion oder die Gewinnung und Herstellung verwendeter Materialien, die Berücksichtigung regionaler und kultureller Gegebenheiten, Stadt- und Ortsentwicklung können im Rahmen von Aufgabenstellungen behandelt werden.
 
 Mensch und Gesellschaft:
 
-Textiles Kulturgut als materiale Basis für den Erziehungs- und Bildungsprozess; Komplexität wirtschaftlicher Zusammenhänge; Hinführung zur Arbeits- und Wirtschaftswelt; Beschäftigung mit neuen Technologien; Aufgeschlossenheit für historische und gegenwärtige Kulturen; Mode, Kult, Werbung.
+Kompetenz und Verantwortung für die am Prinzip der Nachhaltigkeit orientierte Gestaltung von Lebensräumen werden durch modellhaftes Lösen von gestalterischen und technischen Aufgaben entwickelt. Die kritisch-konstruktive Betrachtung eigener und fremder Artefakte fördert gegenseitige Achtung, Kritikfähigkeit und Teamfähigkeit. In Hinblick auf unterschiedliche Begabungen im Sinne der Inklusion wird Hilfestellung gegeben, sowie Rücksicht genommen.
 
-Natur und Technik:
+Historische und gegenwärtige Kulturtechniken werden ebenso erforscht wie die Komplexität wirtschaftlicher Zusammenhänge. Dadurch werden die Lernenden zur Arbeits- und Wirtschaftswelt auch im Sinne der Berufsorientierung hingeführt.
 
-Berücksichtigung von technischen, ökonomischen und ökologischen Voraussetzungen; Auswahl der Materialien, Recycling.
+Geschichte, Sozialkunde und politische Bildung:
+
+Mode, Design, Architektur, Kunst- und Kulturtechniken, Handwerk und Technik werden in historische Kontexte und Traditionen gestellt, um deren Bedeutungsebenen für die Gegenwart und Zukunft zu erschließen. Im Bereich Moden können Bekleidungscodes ebenso thematisiert und bearbeitet werden wie deren Formen und Funktionen. Darüber hinaus werden Moden und Styles und ihre identitätsstiftende Wirkung für die Gesellschaft erörtert.
+
+Berufsorientierung:
+
+Einblicke in die Berufs- und Arbeitswelt werden geboten, der Zugang von Mädchen und Burschen zu allen Berufsfeldern gefördert und berufsnahe Informationen über die Vorgänge in Betrieben und Ausbildungseinrichtungen sowie eine Reflexion der Berufs- und Bildungswahlentscheidung gegeben. (z. B. Berufspraktische Tage, Betriebsbesichtigungen, Kooperationen mit Firmen und Institutionen, Arbeitshaltung, Arbeitsplatz und Arbeitsabläufe).
 
 Kreativität und Gestaltung:
 
-Ausformung des Geschmacks, des persönlichen Stils und Erkennen eigener Interessen; emotionale Bildung; Sicherheit bei ästhetischen Entscheidungen, Wahl unkonventioneller Formen, Farben, Materialien und Techniken; Einzigartigkeit des eigenen Produkts.
+Die Auseinandersetzung mit Ideen, Entwürfen und Planungen führt zur Weiterentwicklung des Darstellungsvermögens und der Ausdrucksmöglichkeiten. Designprozesse fördern Kreativität und Innovation. Das Erkennen von individuellen Interessen und die Förderung der Experimentierfreude tragen zur persönlichen Bildung bei.
+
+Bildnerische Erziehung:
+
+Der Einsatz von Zeichnungen bis hin zur digitalen Visualisierung für Entwürfe, Skizzen, Pläne, unterschiedliche Risse, perspektivische Ansichten ist zur Kommunikation von Planungsschritten unabdingbar. Gestaltungsaspekte werden für die Erarbeitung von Werkstücken angewendet. Schülerinnen und Schüler loten in Technischem und textilem Werken die ästhetischen, visuellen und haptischen Botschaften von Produkten als Medium der nonverbalen Kommunikation aus.
+
+Sprache und Kommunikation:
+
+Schülerinnen und Schüler eignen sich Fachvokabular und eine adäquate Fachsprache an, um praktische Arbeitsprozesse, technische Abläufe, technologische Zusammenhänge und deren Ergebnisse kommunizieren zu können. Dies bildet einen wesentlichen Beitrag zum allgemeinen Spracherwerb.
 
 Gesundheit und Bewegung:
 
-Sinnvolle und richtige Wahl der Materialien und Formen von Bekleidung; Schulung der Motorik.
+Der handlungsorientierte Unterricht bildet im Umgang mit unterschiedlichen Werkstoffen, Werkzeugen und Verfahren eine differenzierte Feinmotorik sowie Gesundheit und Sicherheitsbewusstsein aus. Die Einhaltung von standortspezifischen Werkraumordnungen und die Ordnung am Arbeitsplatz fördern längerfristig das Bewusstsein für Unfallverhütung.
 
 ### Didaktische Grundsätze:
 
-Der Unterricht soll auf den in der Grundschule erworbenen Erfahrungen, Kenntnissen und Fertigkeiten aufbauen.
+Nahtstellen:
 
-Lernen soll weitgehend in Handlungsprozessen stattfinden, in Kombination mit kulturhistorischer Entwicklung, Interpretation oder Reflexion.
+Der Unterricht in Technischem und textilem Werken in der Sekundarstufe baut auf den in der Primarstufe erworbenen Erfahrungen und Kompetenzen auf.
 
-Die Verflechtung von praktischer Arbeit und intellektueller Bildung soll sowohl die sensomotorische als auch die kognitive und emotionale Dimension des Lernens ansprechen und zu umfassenden Lernerfahrungen führen.
+Weiterführende Schulen und Lehrausbildungen müssen verlässlich auf die Fähigkeiten, Fertigkeiten und Kompetenzen, die bis zur 4. Klasse im Fach Technisches und textiles Werken erworben worden sind, aufbauen können.
 
-Mehrere Ziele und Lehrplaninhalte können an einem Werkstück erarbeitet werden; dafür bildet die Zusammenfassung des Lehrstoffes der 1. und 2. Klasse bzw. der 3. und 4. Klasse die Voraussetzung.
+Praktische Arbeit:
 
-Sowohl moderne Wahrnehmungs- und Gestalttheorien als auch Kreativitäts- und Kommunikationstheorien sollen die Grundlagen der Aufgabenstellungen bilden.
+Die Übertragung von Gedanken in Materie sowie die Arbeit am Material sind die Herzstücke des Faches Technisches und textiles Werken. Erfinden, Konstruieren und Gestalten bilden die Basis von Designprozessen. Design versteht sich hier als vernetzte Entwicklung und geht über die rein äußerliche Form- und Farbgestaltung eines Endprodukts hinaus.
 
-Die schülerzentrierten Aufgabenstellungen sollen unterschiedliche Aktionsformen wie planendes Entwickeln, problemlösendes, entdeckendes, experimentierendes und spielerisches Lernen ermöglichen.
+In der Umsetzung von prozessorientierten Aufgabenstellungen werden handwerkliche Grundfertigkeiten erworben, geübt und Handlungskompetenzen entwickelt.
 
-Dabei soll die Steigerung der differenzierten Wahrnehmungsfähigkeit, des kreativen Ausdrucksvermögens und der Kritikfähigkeit als Priorität gesehen werden.
+Motivation, Sinnlichkeit und die Freude am Tun gehören dabei zu den essentiellen Grunderfahrungen.
 
-Fähigkeiten zum selbstständigen Planen, rationellen Arbeiten und kritischen Konsumverhalten sollen entwickelt werden.
+Um dies zu ermöglichen bedarf es vor allem auch der kompetenten Vermittlung von fachgerechtem Werkstoff-, Werkzeug- und Maschineneinsatz sowie von den entsprechenden Verfahrenstechniken durch die Lehrenden.
 
-Textiles Werken soll auch einen Beitrag zur sinnvollen Gestaltung der Freizeit leisten. Den Schülerinnen und Schülern sollen Kenntnisse vermittelt werden, die sie dazu motivieren, Textiltechniken zum Selbsttun, zum kreativen Tätigsein und zur Kultivierung eigener Möglichkeiten bei der Gestaltung ihrer Kleidung und ihrer engeren Umwelt zu gebrauchen.
+Anhand der Aufgabenstellungen lernen Schülerinnen und Schüler die Eigenschaften von Werkstoffen kennen und damit in Verbindung stehend die Anwendungsmöglichkeiten von Werkzeugen und Maschinen, die für die Umsetzung unterschiedlicher Verfahren benötigt werden.
 
-Die Beschäftigung mit Textilien, das Betrachten von textilen Schöpfungen aus Vergangenheit und Gegenwart, der Umgang mit textilen Materialien und den dafür notwendigen Geräten soll elementare Einblicke in die Wirtschafts-, Sozial- und Kulturgeschichte gewähren.
+Bei der Auswahl der Werkstoffe sind sowohl die Eignung für den Designprozess als auch Körperkraft, Alter und inklusionsspezifische Anforderungen der Lernenden zu berücksichtigen. In jedem Jahrgang müssen verschiedene Werkstoffe, Werkzeuge, Maschinen und Verfahren zum Einsatz kommen.
 
-Durch die Auseinandersetzung mit textilen Materialien und Techniken sollen problemlösendes Denken, flexibles Verhalten, Toleranz und Teamfähigkeit sowie manuelle Geschicklichkeit und Ausdauer gefördert werden.
+Werkstoffe:
 
-Für den praxisorientierten Unterricht empfiehlt sich die Nutzung von geeigneten Spezialunterrichtsräumen mit entsprechender Ausstattung.
+Zum Beispiel: Papier, Karton, Holz, Metall, Kunststoff, keramische Massen, Textilien, Stein, Gips, Baustoffe, industrielle Halbzeuge
+
+Werkzeuge, Geräte, Maschinen:
+
+Verwendung werkstoffspezifischer Werkzeuge und Geräte
+
+Geräte und Maschinen zur Bearbeitung der unterschiedlichen Werkstoffe
+
+Zum Beispiel: Bohrmaschinen, Nähmaschine, Dekupiersäge, Hartschaumstoffschneider, Lötkolben, Heißluftföhn, Overlockmaschine, Bügeleisen, Biegevorrichtungen für thermoplastische Materialien, Lasercutter, 3D-Drucker, Schneideplotter
+
+Verfahren:
+
+Messen
+
+Urformen: z. B. gießen, modellieren
+
+Trennen: z. B. schneiden, sägen, bohren, feilen, schleifen, raspeln, schnitzen, reißen, Laser Cut
+
+Verbinden: z. B. kleben, nieten, schrauben, nageln, löten, nähen, weben, stricken, häkeln, knoten, filzen, flechten, schmelzen, applizieren, sticken
+
+Umformen: z. B. nähen, biegen, thermoplastisch verformen, füllen, dehnen, bügeln
+
+Oberflächen gestalten: z. B. batiken, lasieren, drucken, glasieren, beschichten, färben, falten, einbrennen
+
+Materialeigenschaften ändern: z. B. brennen, glühen, härten, belichten, magnetisieren
+
+Die Neugier der Schülerinnen und Schüler beim Entdecken von Materialien und deren Eigenschaften, beim Verwenden von Werkzeugen und Maschinen sowie beim Einsetzen unterschiedlicher Verfahren sollte genützt werden und erhalten bleiben, da diese für die Entwicklung von Selbstvertrauen, Selbstständigkeit und Selbstsicherheit innerhalb von Designprozessen notwendig ist.
+
+Die praktische Arbeit soll insgesamt die sensomotorische, kognitive und affektive Dimension des Lernens ansprechen.
+
+Für die Umsetzung von Produkten sind Verfahren anzuwenden, die auch einen experimentellen Zugang der Schülerinnen und Schülern ermöglichen. Designprozesse sollen entweder selbständig oder im Team geplant und durchführt werden.
+
+Forschendes und prozesshaftes Lernen:
+
+Lernen soll im Fach Technisches und textiles Werken weitgehend in Handlungsprozessen stattfinden. Die Aufgabenstellungen ermöglichen es den Schülerinnen und Schülern ausgehend von einem definierten Bedürfnis über die eigene Idee bis zur Fertigstellung des eigenen Produkts oder zur Lösung eines spezifischen Problems zu gelangen.
+
+Die so in Gang gesetzten Prozesse beinhalten es zu forschen, zu planen, zu gestalten, zu tun, zu erleben sowie Phänomene und Sachlagen zu erkennen und zu analysieren. Entlang dieses Weges werden Entwürfe, Skizzen, Pläne, Fantasien, Modelle und Produkte erstellt, die die Auswahl von Materialien sowie die Planung von Fertigungs- und Prozessabläufen umfassen.
+
+Die kritische Reflexion und Analyse von Ideen, Entwürfen, Experimenten sowie Lösungen und deren Dokumentation und damit auch Kommunikation sind ein wichtiger Bestandteil dieser forschenden Praxis und dienen zur Festigung des Gelernten.
+
+Im Kontext des forschenden und prozesshaften Lernens sind Eigeninitiative und Selbstständigkeit der Lernenden zu fördern. Dies schließt die Verwendung von fertigen Bausätzen und rezeptartigen Anleitungen weitgehend aus. Reste- und Experimentierkisten, Forscherlabor und Baukästen können unter anderem in diesem Zusammenhang durchaus eingesetzt werden.
+
+Die Schülerinnen und Schüler sind in ihren Lernprozessen fachkundig zu unterstützen und zu begleiten.
+
+Der Unterricht soll Schülerinnen und Schüler motivieren, ermutigen, anregen und befähigen, eigenständig Projekte im Alltagsleben zu bewältigen. Die Fähigkeit zu problemlösendem Denken, Improvisation, Toleranz und Teamfähigkeit sowie manueller Geschicklichkeit und Ausdauer werden durch diesen Zugang entwickelt.
+
+Im Kontext des forschenden und prozesshaften Lernens sollte über den Weg von Produktion, Konstruktion, Destruktion und Dekonstruktion die Produkt- und Konsumwelt bis hin zur Obsoleszenz hinterfragt werden.
+
+Zur Recherche, Planung, Darstellung, Herstellung, Dokumentation und Präsentation von Produkten werden je nach Bedarf analoge oder digitale Technologien aber auch beide in verschränkter Weise eingesetzt.
+
+Lernen durch Versuch und Irrtum:
+
+Im Experimentieren ist durch Versuch und Irrtum eine Vielzahl an Lernerfahrungen möglich, die das Suchen und Finden von kreativen und innovativen Lösungswegen unterstützt. Der experimentierende Prozess wird durch die Lehrenden verantwortungsbewusst begleitet.
+
+Unterrichtsplanung:
+
+Im Fach Technisches und textiles Werken findet der Kompetenzerwerb im Wesentlichen in ganzheitlichen Werkprozessen statt, für deren Verlauf die Art der Aufgabenstellungen eine entscheidende Rolle spielt. Die den drei Kompetenzbereichen zugeordneten Kompetenzen sind durch komplexer werdende Inhalte und Aufgabenstellungen im Laufe der vier Schulstufen weiter zu entwickeln.
+
+Komplexe Aufgabenstellungen fordern Schülerinnen und Schüler in ihrem strategischen Denken, erfordern eine Erweiterung des Denkens und helfen kognitive Fähigkeiten auszubauen. In diesem Kontext ist es der Auftrag an die Lehrenden, die Lernenden entsprechend individuell zu fördern, zu fordern und keinesfalls zu unterfordern.
+
+In seinem Kern beschäftigt sich das Fach Technisches und textiles Werken im weitesten Sinne mit der Welt der Dinge, die sich in den drei Inhaltsbereichen TECHNIK, KÖRPER und RAUM abbilden.
+
+Aufgabenstellungen sind aus diesen drei Bereichen so zu formulieren, dass die Schülerinnen und Schüler ihre Kompetenzen aus den drei Bereichen ENTWICKLUNG, HERSTELLUNG und REFLEXION erweitern können. Aus funktionaler, technischer und gestalterischer Sicht sollten die Aufgaben immer anspruchsvoller werden.
+
+Der Einsatz von Werkzeugen, Geräten und Maschinen sowie die Verfahren zur Bearbeitung der unterschiedlichen Werkstoffe sind den Schülerinnen und Schülern fachkundig zu vermitteln.
+
+Bei der Auswahl und Vermittlung von Inhalten sind der unmittelbare und aktuelle Lebensraum und die Erfahrungen sowie die Motivation der Schülerinnen und Schüler zu berücksichtigen. Schülerinnen und Schüler sollen befähigt werden, einfache technische Alltagssituationen zu meistern und zu bewältigen. Dabei spielen auch die Auswahl von Materialien und Verfahren, sowie die Möglichkeit nach eigenen Ideen, selbst angefertigten Skizzen, Werkzeichnungen und Plänen zu arbeiten, eine wesentliche Rolle.
+
+Einsichten in physikalische und materialtechnische Zusammenhänge werden durch experimentierendes und prozesshaftes Erarbeiten gewonnen, wobei in diesem Fall nicht unbedingt fertige Endprodukte erzielt werden müssen. Ergebnisse solcher Auseinandersetzungen sollen in jeweils geeigneter Form dargestellt, dokumentiert und präsentiert werden.
+
+Praxis, Reflexion und Kontextwissen sind so miteinander zu verknüpfen, dass dadurch vernetztes Denken gefördert wird. Offene Unterrichtsformen sind dafür unverzichtbar.
+
+Die unterschiedlichen Inhalte bieten interessante Ansatzpunkte für fächerverbindende/fächerübergreifende Prozesse.
+
+Bei der Planung des Unterrichts ist sicherzustellen, dass im Laufe eines Jahres Inhalte aus den drei Bereichen TECHNIK, KÖRPER und RAUM in einem sinnvollen Ablauf berücksichtigt werden.
+
+Durch spezielle Neigungen und Fähigkeiten der Lehrenden, situative Gegebenheiten und aktuelle Anlässe können auch Schwerpunkte gesetzt werden.
+
+Im Planungs- und Arbeitsprozess ist es im Sinne der Digitalisierung durchaus wünschenswert, analoge und digitale Verfahren einzusetzen und diese auch miteinander zu verschränken. Dabei kann ein spielerisches Hin- und Herwechseln zwischen den Systemen als Strategie zur Aneignung neuer Technologien gesehen werden.
+
+Im Gegensatz zur handwerklichen Arbeit kann auch die serielle Produktion oder Massenproduktion als Simulation industrieller Arbeit im Unterricht erlebbar gemacht werden.
+
+Sicherheit:
+
+Für den praxisorientierten Unterricht ist die Nutzung von geeigneten Sonderunterrichtsräumen mit entsprechender Ausstattung Voraussetzung.
+
+Maschinen, Geräte und Materialien sind in den Werkräumen so zu verwenden bzw. aufzustellen, dass eine Gefährdung oder Beeinträchtigung der Gesundheit nach menschlichem Ermessen ausgeschlossen ist.
+
+Der Einsatz von Werkzeugen und Maschinen darf erst nach entsprechender Einschulung erfolgen. Individuelle Voraussetzungen und der Entwicklungsstand von einzelnen Schülerinnen und Schülern sind zu berücksichtigen.
+
+Auf die Gefahren beim Arbeiten mit elektrischem Strom und auf Maßnahmen zur Unfallverhütung ist jedenfalls und eindringlich hinzuweisen. Werkstücke dürfen nur mit maximal 24 Volt Spannung betrieben werden.
+
+Folgende Maschinen dürfen von Schülerinnen und Schülern in keinem Fall benützt werden: Kreissäge, Hobelmaschine, Fräsmaschinen, Winkelschleifer.
+
+Ein zentrales Absperrsystem für alle Stromauslässe bzw. Notschalter ist nach Möglichkeit sowohl im Maschinenraum als auch in den Sonderunterrichtsräumen für Technisches und textiles Werken zu beachten und den Schülerinnen und Schülern zur Kenntnis zu bringen.
+
+Die Sicherheit der Schülerinnen und Schüler muss in jedem Fall durch Bereitstellung entsprechender Rahmenbedingungen wie ausreichende Arbeitsplätze gewährleistet sein.
+
+Standortspezifische Werkraumordnungen sind von den Schülerinnen und Schülern sowie von den Unterrichtenden einzuhalten.
+
+Nutzen außerschulischer Lernorte:
+
+In Exkursionen bzw. durch Kooperationen mit Institutionen aus den Bereichen Architektur und Technik, Kunst- und Kultur werden Einblicke in aktuelle und historische Entwicklungen gegeben.
+
+Reflexive Koedukation und gendersensible Pädagogik:
+
+Eine besondere didaktische Herausforderung im gemischtgeschlechtlichen/koedukativen Unterricht liegt darin, dass Schülerinnen und Schüler gleichermaßen frei von stereotypen gegenseitigen Zuschreibungen vielfältige Zugänge zum Fachbereich finden und ihre Kompetenzen entsprechend breit aufbauen können.
+
+Geschlechterbezogene Stereotypisierungen (z. B. bei Aufgabenstellungen, in der Kommunikation und Interaktion) sind zu vermeiden bzw. im Sinne des Unterrichtsprinzips „Erziehung zur Gleichstellung“ mit den Schülerinnen und Schülern kritisch zu reflektieren.
+
+Eine reflexive Koedukation und gendersensible Pädagogik in diesem Rahmen setzt auf jeden Fall eine gendersensible Haltung der Lehrenden voraus. Unabhängig vom Geschlecht soll von den Schülerinnen und Schülern Selbstvertrauen in werktechnischen Belangen erworben werden.
+
+Inklusion, Differenzierung:
+
+Individualisierung und innere Differenzierung ermöglichen, dass Schülerinnen und Schüler ihre oft durch stereotype Zuschreibungen eingeschränkten Selbstkonzepte und Handlungsspielräume erweitern können.
+
+Inklusion erfordert auf jeden Fall einen differenzierten Unterricht. Der wesentliche Teil eines inklusiven-didaktischen Verständnisses ist es, die Entwicklung der Lernenden und deren mögliche Beeinträchtigungen in Bezug auf Motorik, Kognition, Wahrnehmung zu berücksichtigen.
 
 ### Lehrstoff:
 
-### Kernbereich:
+### Kompetenzmodell:
 
-### Faser – Faden – Textile Flächen/Textiltechnologie:
+Der Lehrstoff im Fach Technisches und textiles Werken gliedert sich in die drei Kompetenzbereiche ENTWICKLUNG, HERSTELLUNG, REFLEXION und die drei Inhaltsbereiche TECHNIK, KÖRPER, RAUM. Der Kompetenzerwerb ist nicht unmittelbar an spezifische Inhalte gebunden, sondern die Inhalte dienen dazu, die verschiedenen Kompetenzen innerhalb der drei Kompetenzbereiche ausbilden zu können.
 
-Erwerb von grundlegenden Kenntnissen über die Herstellung und Gewinnung textiler Rohstoffe, textile Verfahrens-, Fertigungs- und Produktionstechniken, manuelle und maschinelle Techniken, Eigenschaften und Pflege der Fasern; Gewinnen von Einsichten in ökonomische und ökologische Zusammenhänge.
+So werden im Bereich ENTWICKLUNG Kompetenzen zu Wahrnehmung, Recherche, Erforschung, Planung und Gestaltung, im Bereich HERSTELLUNG Kompetenzen zu Werkstoffen, Werkzeugen und Maschinen, Verfahren und Sicherheit und im Bereich REFLEXION Kompetenzen zu Dokumentation und Kontexte auf- und ausgebaut.
 
-Erwerb von Kenntnissen zur Analyse, Auswahl und Beurteilung von Textilien; Einkaufsquellen und ihre Beurteilung hinsichtlich Qualität, Auswahl und Preis; Entwicklung eines kritischen Konsumverhaltens.
+Im Kompetenzbereich HERSTELLUNG werden Fähigkeiten und Fertigkeiten im Umgang mit Werkstoffen, Werkzeugen, Maschinen und Verfahren erworben. Aber erst wenn diese Fähigkeiten und Fertigkeiten selbständig in einem spezifischen Kontext angewandt werden können, lässt sich von Kompetenz sprechen.
 
-### 1. und 2. Klasse:
-
-  - – Gewinnung der Fasern und ihre Verarbeitung;
-
-  - – Kennenlernen und Erprobung fadenbildender oder fadenverstärkender Verfahren;
-
-  - – praktisches Anwenden flächenbildender Verfahren mit Fasern und Fäden;
-
-  - – Eigenschaften der Fasern, Pflege und Pflegekennzeichen im Hinblick auf die sachgerechte Auswahl von Textilien erarbeiten.
-
-### 3. und 4. Klasse:
-
-  - – Anwenden von fadenbildenden, fadenverstärkenden oder flächenbildenden Verfahren;
-
-  - – Planen und Erproben der Einzel- und Serienfertigung;
-
-  - – Einsatzmöglichkeiten neuer technologischer Hilfsmittel kennen lernen;
-
-  - – textile Prüfverfahren anwenden;
-
-  - – Textilveredelung praktisch erfahren.
-
-### Design/Gestaltungstechniken:
-
-Erarbeitung von Gestaltungsgrundlagen des Designs wie Farbe, Form, Struktur, Musterung, Rhythmus, Harmonie, Kontrast und Proportion zur Entwicklung der Wahrnehmungs- und Gestaltungsfähigkeit. Umsetzen eigener Entwürfe unter Berücksichtigung elementarer Gestaltungskriterien für das Design. Experimentelles und sachkundiges Umgehen mit Materialien und Arbeitstechniken. Reflexion im Hinblick auf Funktion, Gestaltung und Technik von Produkten.
+Im Anschluss an die Kompetenzbereiche und Kompetenzen werden zu den drei Bereichen TECHNIK, KÖRPER, RAUM exemplarische Inhalte angeführt, anhand derer der Kompetenzerwerb stattfinden kann. Im Laufe der Sekundarstufe sollen die an den Inhalten orientierten Aufgabenstellungen zu einer immer größer werdenden Komplexität der Kompetenzen von Schülerinnen und Schülern führen.
 
 ### 1. und 2. Klasse:
 
-  - – Kennenlernen, Umsetzen und praktisches Anwenden von flächenverbindenden oder flächengestaltenden Verfahren;
+KOMPETENZBEREICHE UND KOMPETENZEN
 
-  - – einfache Schnitte entwickeln;
+1. ENTWICKLUNG
 
-  - – Grundformen und ihre Abwandlungen kennen lernen.
+1.1. Wahrnehmung
+
+- – Die Relation des eigenen Körpers zu umgebenden Räumen und den Dingen herstellen
+
+- – Mit allen Sinnen Materialien, Gegenstände und Räume wahrnehmen und diese Eindrücke beschreiben
+
+- – Sachverhalte und Anforderungen für ein Projekt und innerhalb eines Projekts benennen
+
+1.2. Recherche
+
+- – Analoge und digitale Recherchemöglichkeiten kennen
+
+- – Verschiedene Methoden zur Ideenfindung kennen
+
+- – Im Kontext der Aufgabenstellung und deren Anforderungen Informationen recherchieren
+
+1.3. Erforschung
+
+- – Mit unterschiedlichen Materialien in Bezug auf Materialeigenschaften und Bearbeitungsmöglichkeiten experimentieren
+
+- – Die in Experimenten gewonnenen Material- und Körpererfahrungen für das eigene Projekt nutzen
+
+- – Technische Prinzipien und Phänomene verstehen
+
+- – Ergebnisse prüfen, testen, optimieren
+
+- – Kreative Lösungsansätze bzw. Lösungswege finden
+
+1.4. Planung
+
+- – Im Kontext der Aufgabenstellung Konzepte zur Lösung von Themenstellungen entwickeln
+
+- – 2-dimensionale und 3-dimensionale Darstellungsformen anwenden
+
+- – Arbeitsschritte selbstständig organisieren und planen
+
+1.5. Gestaltung
+
+- – Allgemeine Gestaltungskriterien kennen und anwenden
+
+- – Form und Funktion als sich bedingende Gestaltungsfaktoren verstehen
+
+- – Ästhetische und funktionale Gestaltungskriterien für ein konkretes Projekt erstellen und bewusst einsetzen
+
+2. HERSTELLUNG
+
+2.1. Werkstoffe
+
+- – Werkstoffe in ihren sinnlichen Qualitäten erleben und für Produktentwicklungen einsetzen
+
+- – Eigenschaften und Einsatzmöglichkeiten von Werkstoffen erkennen, benennen und nützen
+
+- – Werkstoffe dem Entwurf entsprechend fach- und werkstoffgerecht verarbeiten und nachhaltig einsetzen
+
+- – Bezugsquellen und Entsorgungssysteme kennen
+
+2.2. Werkzeuge und Maschinen
+
+- – Werkzeuge, Geräte und Maschinen in Funktionsweise und Einsatzmöglichkeiten kennen, auswählen und diese sachgemäß und verantwortungsbewusst einsetzen
+
+- – Eigenes Verhalten im Umgang mit Werkzeugen, Geräten und Maschinen auf Sicherheits- und Gefahrenaspekte abstimmen
+
+2.3. Verfahren
+
+- – Unterschiedliche Verfahren kennen und anwenden
+
+- – Für das Projekt notwendige Verfahren auswählen und sachkundig sowie materialgerecht einsetzen
+
+- – Die für die jeweiligen Verfahren erforderlichen Werkzeuge, Geräte und Maschinen auswählen und fachgerecht benützen
+
+2.4. Sicherheit
+
+- – Die Werkraumordnung sowie Sicherheitsbestimmungen zur Unfallverhütung kennen und umsetzen
+
+- – Schutzmaßnahmen – wenn erforderlich – treffen (z. B. Schutzbrille, Gehörschutz, Schutzbekleidung)
+
+- – Den eigenen Arbeitsplatz übersichtlich organisieren
+
+3. REFLEXION
+
+3.1. Kontexte
+
+- – Alltagsrelevanz von Technik, Körper und Raum verstehen
+
+- – Bezüge zur Lebens- und Arbeitswelt herstellen
+
+- – Kulturelle, ökologische, ökonomische, gestalterische und technische Zusammenhänge in Projekten erfassen und kommunizieren
+
+3.2. Dokumentation
+
+- – Den Prozess, die verwendeten Materialien, Werkzeuge, Maschinen und Verfahren nachvollziehbar unter Verwendung des fachspezifischen Wortschatzes dokumentieren oder präsentieren
+
+- – Ästhetische Wirkung und Bedeutung von Gestaltung im eigenen Projekt beschreiben und Entscheidungen begründen
+
+EXEMPLARISCHE INHALTE
+
+Die grundlegenden Kompetenzen im Fach Technisches und textiles Werken werden anhand der drei Inhaltsbereiche entwickelt.
+
+TECHNIK
+
+- – Werkzeuge
+
+- – Maschinen
+
+- – Mobilität, Hydro- und Aerodynamik
+
+- – Energieformen
+
+- – Elektrizität
+
+KÖRPER
+
+- – Gebrauchsgegenstände
+
+- – Hüllen-, Körperbildung
+
+- – Kleidung
+
+- – Schmuck und Accessoires
+
+- – Mode, Medien, Werbung
+
+- – Mode, Wirtschaft und Konsum
+
+RAUM
+
+- – Körper und Raum
+
+- – Lebensräume
+
+- – Gebrauchstextilien
+
+- – Textile Objekte
+
+- – Textile Raumkonzepte
+
+- – Baukonstruktion
+
+Kompetenzen am Ende der 2. Klasse:
+
+Alle Schülerinnen und Schüler können am Ende der 2. Klasse:
+
+- – mit Papier, Karton, Holz, Metall, Kunststoff, keramische Massen und Textilien fach- und werkstoffgerecht umgehen
+
+- – Materialien bewusst und sparsam einsetzen
+
+- – die richtigen Werkzeuge auswählen und diese sachgemäß und verantwortungsbewusst einsetzen
+
+- – Bohr- und Nähmaschine selbstständig sachgerecht in Betrieb nehmen und korrekt einsetzen
+
+- – Sicherheitsbestimmungen und Werkstattordnungen einhalten
+
+- – im Kontext einer Aufgabenstellung Informationen recherchieren, Ideen entwickeln und Arbeitsschritte planen
+
+- – im Rahmen eines Herstellungsprozesses Verfahren dem Werkstoff entsprechend auswählen und einsetzen
+
+- – Materialien, Werkzeuge, Maschinen und Verfahren korrekt benennen
+
+- – kleinere praktische Alltagsprobleme selbstständig bewältigen
 
 ### 3. und 4. Klasse:
 
-  - – Praktisches Anwenden von flächengestaltenden oder flächenverbindenden Verfahren;
+KOMPETENZBEREICHE UND KOMPETENZEN:
 
-  - – Schnitte aus Vorlagen gewinnen und einfache Abänderungen konstruieren;
+1. ENTWICKLUNG
 
-  - – Reflexion der Planungs- und Durchführungsarbeiten sowie der Erscheinungsform und Funktionalität des Produkts.
+1.1. Wahrnehmung
 
-### Kultur/Textilgeschichte:
+- – Sich in Bezug zu Räumen und zu Gegenständen wahrnehmen und diese Erfahrungen kommunizieren
 
-### 1. bis 4. Klasse:
+- – Eigene und/oder fremde Bedürfnisse, Sachverhalte und Anforderungen für ein herzustellendes Werkstück wahrnehmen und berücksichtigen
 
-  - – Kennenlernen textiler Verfahren und Sachkultur im Kontext der Kulturtechniken der Menschheitsgeschichte;
+1.2. Recherche
 
-  - – Betrachten und Analysieren textiler Kunst- und Gebrauchsgegenstände aus der Vergangenheit;
+- – Recherchemethoden erweitern und verfeinern sowie Quellen hinterfragen
 
-  - – Erschließung der multikulturellen Welt durch Kulturvergleiche;
+- – Historische und kulturelle, soziale und ökologische Aspekte zu Produkten und Produktionsbedingungen von Gütern recherchieren
 
-  - – Erkennen ästhetischer Normen und ihrer Wandelbarkeit.
+- – Ideen entwickeln und diese auf innovatives Potential hin prüfen
 
-### Kleidung/Mode/Bekleidungsphysiologie:
+1.3. Erforschung
 
-Erkennen der Funktion der Kleidung; psychologische und soziologische Aspekte von Kleidung und Mode; Bedeutung der Kleidung in den jeweiligen Gesellschaftsformen; Thematisierung des Spannungsfeldes Individualität und Gruppenzugehörigkeit. Kennenlernen der Grundregeln der Bekleidungsphysiologie. Erarbeitung von Modemerkmalen: Änderungen in Farbe, Design und Schnitt als Mittel zur Aktualisierung sich rasch wandelnder Modekonzeptionen. Sich Erscheinungsformen und den Wandel der Mode, ästhetische Normen und ihre Wandelbarkeit, Zielgruppen der Werbung und Klischeevorstellungen bewusst machen.
+- – Vielfältige Bearbeitungsmöglichkeiten und Eigenschaften von Werkstoffen erforschen und im Experiment erproben
 
-### 1. und 2. Klasse:
+- – Physikalische und technische Prinzipien ausprobieren und verstehen
 
-  - – Kenntnisse über Funktionen der Kleidung erwerben;
+- – Technische Geräte demontieren und untersuchen, die damit verknüpften Gefahren erkennen
 
-  - – sich mit den Möglichkeiten individueller Gestaltung und Aktualisierung von Kleidungsstücken unter Berücksichtigung funktionaler und ästhetisch-gestalterischer Gesichtspunkte auseinander setzen;
+- – Ungewöhnliche Lösungsansätze bzw. Lösungswege finden und daraus innovative Konzepte entwickeln
 
-  - – Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken.
+- – Testverfahren organisieren und durchführen
 
-### 3. und 4. Klasse:
+1.4. Planung
 
-  - – Erkennen von Unterschieden selbst gefertigter und industriell hergestellter Produkte im Hinblick auf Qualität, Originalität und Kosten;
+- – Erfahrungen und Erkenntnisse bei neuen Aufgabenstellungen anwenden
 
-  - – Einblicke gewinnen in die Phänomene der Mode;
+- – Technische Zeichnungen lesen und für die Umsetzung eigener Werkvorstellungen als Kommunikationsmittel nutzen – z. B. durch Netzpläne, Fließbilder, Explosionszeichnungen
 
-  - – Analyse und Bewertung von Material, Schnitt und Ausführung hinsichtlich des Verwendungszweckes, der Gesundheit und des Wohlbefindens;
+- – Analoge und digitale Darstellungstechniken nutzen
 
-  - – Planung und Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken mit erhöhten Anforderungen.
+- – Arbeitsschritte selbstständig organisieren und planen
 
-### Wohnen/Raumgestaltung:
+- – Eigene Schnitte, Schablonen und Netze für Projekte entwickeln
 
-Erkunden der Nutzung verschiedener Räume, Einrichtungsgegenstände und textiler Elemente der Innenraumgestaltung. Schärfung der Wahrnehmung durch Beobachten und Vergleichen; Gestaltungsmittel im Raum wie zB Licht, Form, Farbe, Muster. Erkennen funktionaler und ästhetischer Aspekte von Räumen sowie individueller Bedürfnisse als Prämisse für die persönliche Gestaltung und das subjektive Wohlbefinden. Kennenlernen von Raumfunktionen und Raumgestaltung in verschiedenen Epochen und Kulturen.
+1.5. Gestaltung
 
-### 1. bis 4. Klasse:
+- – Individuelle Gestaltungsabsichten entwickeln
 
-  - – Erwerben von Einsichten über das Wohnen als Grundbedürfnis der Menschen;
+- – Gestaltungskriterien selbständig auf neue Zusammenhänge, Materialien und Aufgaben übertragen
 
-  - – Erwerben elementarer Kenntnisse über Räume, Raumfunktionen und Darstellung von Räumen (Grundriss, Maße, Maßstab, Plansymbole);
+- – Form und Funktion als sich bedingende Gestaltungsfaktoren verstehen und bewusst einsetzen
 
-  - – Gewinnen von Beurteilungskompetenz bezüglich Einrichtungsgegenständen und Textilien des Innenraums durch selbstständiges Lösen von Gestaltungsaufgaben.
+2. HERSTELLUNG
 
-### Erweiterungsbereich:
+2.1. Werkstoffe
 
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
+- – Werkstoffe fachgerecht verarbeiten und anforderungsbezogen auswählen bzw. einsetzen
+
+- – Eigenschaften und Einsatzmöglichkeiten von Materialien wie Belastbarkeit, Verformbarkeit, Haltbarkeit, Inhaltsstoffe, Toxizität, Dämpfe nennen und begründen
+
+- – Werkstoffe/Werkstücke nach ihrer Verwendung fachgerecht entsorgen
+
+2.2. Werkzeug Maschinen
+
+- – Werkzeuge, Geräte und Maschinen in Funktionsweise und Einsatzmöglichkeiten kennen, auswählen und diese sachgemäß und verantwortungsbewusst einsetzen
+
+- – Eigenes Verhalten im Umgang mit Werkzeugen, Geräten und Maschinen auf Sicherheits- und Gefahrenaspekte abstimmen
+
+- – Werkzeuge pflegen und instand halten
+
+2.3. Verfahren
+
+- – Manuelle und technische Verfahren bewusst einsetzen und auf neue Aufgabenstellungen oder neue Materialien übertragen
+
+- – Verfahren kennen und Arbeitsschritte organisieren und durchführen
+
+- – physikalische und chemische Phänomene verstehen und diese in Werkprozessen einsetzen können
+
+2.4. Sicherheit
+
+- – Den eigenen Arbeitsplatz übersichtlich organisieren
+
+- – Eigenes Verhalten in den Werkräumen auf Sicherheits- und Gefahrenaspekte abstimmen
+
+- – Schadhafte Werkzeuge und Geräte erkennen
+
+3. REFLEXION
+
+3.1. Kontexte
+
+- – Alltagsrelevanz von Technik und Design erklären
+
+- – Kulturelle, ökologische, ökonomische, gestalterische und technische Zusammenhänge in Projekten erfassen und kommunizieren
+
+- – Zusammenhänge zwischen Produktion – Transport – Verarbeitung – Nutzung – Entsorgung als Stoffkreislauf beschreiben
+
+- – Überlegungen zum eigenen Konsumverhalten anstellen und Konsumentscheidungen verantwortungsvoll treffen
+
+3.2. Dokumentation
+
+- – Testen und bewerten der selbst hergestellten Produkte
+
+- – Den Herstellungsprozess erläutern und Entscheidungen in Bezug auf Material, Gestaltungsidee, Formensprache und Technik begründen, dokumentieren und präsentieren
+
+- – Den eigenen Lernprozess reflektieren, eigene Leistungen einschätzen und bewerten
+
+EXEMPLARISCHE INHALTE
+
+Aufbauend auf die Basiskompetenzen der 1. und 2. Klasse entwickeln Schülerinnen und Schüler komplexere Kompetenzen in der Auseinandersetzung mit den drei Inhaltsbereichen.
+
+TECHNIK
+
+- – Maschinen
+
+- – Mobilität, Hydro- und Aerodynamik
+
+- – Elektrotechnik
+
+- – Energieformen
+
+- – Bionik
+
+- – Robotik
+
+- – Demontage und Untersuchung technischer Geräte, Obsoleszenz und Nachhaltigkeit
+
+KÖRPER
+
+- – Identität, Klischee, Konstruktion, Inszenierung
+
+- – Kleidung, Mode, Modephänomene, Modekonzeptionen, Modenormen
+
+- – Mode, Wirtschaft und Konsum
+
+- – Schmuck und Accessoires
+
+- – Gebrauchsgegenstände, Spiele
+
+- – Smart-Textiles
+
+RAUM
+
+- – Lebensräume und Wohnkonzepte
+
+- – Möbel
+
+- – Gebrauchstextilien
+
+- – Gestaltung/Dekor
+
+- – Bauwerk, Gebäude, Architektur
+
+- – Baukonstruktion, Statik und Technologie
+
+- – Städtebau, Raumplanung und Infrastruktur
+
+- – Ökologie und Nachhaltigkeit
+
+Kompetenzen am Ende der 4. Klasse:
+
+Alle Schülerinnen und Schüler können am Ende der 4. Klasse:
+
+- – Aufgabenstellungen selbständig lösen
+
+- – Materialien wie Papier, Karton, Holz, Metall, Kunststoff, keramische Massen, Textilien, Stein, Gips, Baustoffe, industrielle Halbzeuge fach- und werkstoffgerecht verarbeiten
+
+- – Materialien für eigene Vorhaben bewusst und sparsam einsetzen
+
+- – Grundlegende, zeitgemäße und alltagsrelevante handwerkliche, maschinelle und digitale Technologien anwenden
+
+- – Arbeitsschritte planen
+
+- – Sicherheitsbestimmungen und Werkraumordnungen bei der Erarbeitung von Projekten einhalten
+
+- – Problemstellungen und Herausforderungen im Alltag bewältigen
+
+- – Verbindungen zur Berufs- und Arbeitswelt herstellen
 
 ## BEWEGUNG UND SPORT
 
@@ -5801,6 +6021,244 @@ Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs
 ## 2. Oberstufe
 
 ## a) Pflichtgegenstände
+
+## ETHIK
+
+### Bildungs- und Lehraufgabe
+
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+
+### Zentrale fachliche Konzepte
+
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben von lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+
+### Didaktische Grundsätze
+
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+
+Bei der Gestaltung des Ethikunterrichts ist an die Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+
+Diskursorientierung
+
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+
+Diversitätsgebot
+
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+
+Fachdidaktische Aufbereitung
+
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektiven sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine dieser Perspektiven im Vordergrund stehen kann.
+
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+
+### Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+
+Wahrnehmen und Perspektiven einnehmen
+
+Die Schülerinnen und Schüler können
+
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+
+Analysieren und Reflektieren
+
+Die Schülerinnen und Schüler können
+
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+
+Argumentieren und Urteilen
+
+Die Schülerinnen und Schüler können
+
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+
+Interagieren und Sich-Mitteilen
+
+Die Schülerinnen und Schüler können
+
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+
+Handlungsoptionen entwickeln
+
+Die Schülerinnen und Schüler können
+
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und;
+
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+
+### Lehrstoff
+
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+
+5. Klasse (1. und 2. Semester):
+
+### Grundbegriffe und Perspektiven der Ethik
+
+Ethik und Moral, Gut und Böse, Tugenden und Laster, Wert und Würde, Freiheit und Verantwortung, Rechte und Pflichten, Gewissen und moralische Emotionen
+
+### Basiswissen zu Grund- und Menschenrechten
+
+Menschenwürde, Grundrechte, Kinderrechte
+
+### Soziale Beziehungen
+
+Formen von Familie, Partnerschaft und Freundschaft;
+
+Autoritäten, Vorbilder, Jugendkultur
+
+### Glück
+
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+
+### Sucht und Selbstverantwortung
+
+Suchtprävention, Abhängigkeit, Verantwortung des Einzelnen und der Gesellschaft
+
+### Natur und Wirtschaft
+
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+
+### Religion und Weltanschauung
+
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+
+Religion und Staat
+
+6. Klasse:
+
+3. Semester – Kompetenzmodul 3:
+
+### Prinzipien normativer Ethik
+
+Zweck, Nutzen, guter Wille, Gerechtigkeit, Mitleid, Care
+
+### Medien und Kommunikation
+
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+
+### Umgang mit Tieren
+
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+
+### Liebe und Sexualität
+
+Sex und Gender, moralische Dimensionen von Liebe und Sexualität
+
+4. Semester – Kompetenzmodul 4:
+
+### Judentum, Christentum, Islam
+
+Glaubensgrundlagen, moralische Richtlinien
+
+### Beginn des Lebens
+
+Schwangerschaft, Reproduktionsmedizin
+
+### Konflikte und Konfliktbewältigung
+
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+
+7. Klasse:
+
+5. Semester – Kompetenzmodul 5:
+
+### Grundkonzepte der Ethik
+
+Tugendethik, deontologische Ethik, teleologische und konsequentialistische Ethik, utilitaristische Ethik
+
+### Menschenwürde, Menschenrechte, Menschenpflichten
+
+Philosophische Grundlagen der Menschenrechte, historische Entwicklung, aktuelle Situation
+
+### Krankheit und Gesundheit, Ende des Lebens
+
+Ärztliches und pflegerisches Berufsethos, Umgang mit Alter, Sterben und Tod
+
+### Fernöstliche Religionen und Weltanschauungen
+
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+
+6. Semester – Kompetenzmodul 6:
+
+### Diversität und Diskriminierung:
+
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+
+### Identitäten und Moralentwicklung
+
+Konzepte von Identität, Theorien der Moralentwicklung
+
+### Wirtschaft und Konsum
+
+Markt und Moral, Unternehmensethik, Konsumverhalten
+
+8. Klasse – Kompetenzmodul 7:
+
+7. Semester:
+
+### Positionen und Begriffe der Ethik
+
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik, Fähigkeitenansatz – gutes Leben, feministische Ethik
+
+### Krieg und Frieden
+
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+
+### Moral und Recht
+
+Naturrecht und positives Recht, ethische Dimensionen des Strafrechts, Recht auf Widerstand, Recht und Gerechtigkeitskonzepte
+
+### Technik und Wissenschaft
+
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+
+8. Semester:
+
+### Religions- und Moralkritik, Humanismus
+
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; säkulare Gesellschaft, humanistische Lebensgestaltung
 
 ## DEUTSCH
 
@@ -8398,17 +8856,17 @@ Funktionen
 
 - – Quadratische Funktionen der Form
 
-/Dokumente/Bundesnormen/NOR40219812/image004.png
+/Dokumente/Bundesnormen/NOR40234974/image007.png
 
   beschreiben und untersuchen können
 
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
 
-/Dokumente/Bundesnormen/NOR40219812/image005.png
+/Dokumente/Bundesnormen/NOR40234974/image008.png
 
   , f(x) =
 
-/Dokumente/Bundesnormen/NOR40219812/image006.png
+/Dokumente/Bundesnormen/NOR40234974/image009.png
 
   , abschnittweise definierte Funktionen
 
@@ -8420,29 +8878,29 @@ Trigonometrie
 
 - – sin(
 
-/Dokumente/Bundesnormen/NOR40219812/image007.png
+/Dokumente/Bundesnormen/NOR40234974/image010.png
 
   ), cos(
 
-/Dokumente/Bundesnormen/NOR40219812/image007.png
+/Dokumente/Bundesnormen/NOR40234974/image010.png
 
   ) und tan(
 
-/Dokumente/Bundesnormen/NOR40219812/image007.png
+/Dokumente/Bundesnormen/NOR40234974/image010.png
 
   ) definieren und am Einheitskreis darstellen können
 
 - – Gleichungen der Form sin(
 
-/Dokumente/Bundesnormen/NOR40219812/image007.png
+/Dokumente/Bundesnormen/NOR40234974/image010.png
 
   ) = c und cos(
 
-/Dokumente/Bundesnormen/NOR40219812/image007.png
+/Dokumente/Bundesnormen/NOR40234974/image010.png
 
   ) = c nach
 
-/Dokumente/Bundesnormen/NOR40219812/image007.png
+/Dokumente/Bundesnormen/NOR40234974/image010.png
 
   lösen können
 
@@ -8452,7 +8910,7 @@ Trigonometrie
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40219812/image008.png
+/Dokumente/Bundesnormen/NOR40234974/image011.png
 
 ²
 
@@ -8464,11 +8922,11 @@ Vektoren und analytische Geometrie in
 
 - – Geraden durch Parameterdarstellungen in
 
-/Dokumente/Bundesnormen/NOR40219812/image009.png
+/Dokumente/Bundesnormen/NOR40234974/image012.png
 
   ² und durch Gleichungen (Normalvektordarstellungen) in
 
-/Dokumente/Bundesnormen/NOR40219812/image009.png
+/Dokumente/Bundesnormen/NOR40234974/image012.png
 
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 
@@ -8498,45 +8956,45 @@ Reelle Funktionen
 
     - – Potenzfunktionen:
 
-/Dokumente/Bundesnormen/NOR40219812/image010.png
+/Dokumente/Bundesnormen/NOR40234974/image013.png
 
     - – Polynomfunktionen:
 
-/Dokumente/Bundesnormen/NOR40219812/image011.png
+/Dokumente/Bundesnormen/NOR40234974/image014.png
 
-/Dokumente/Bundesnormen/NOR40219812/image012.png
+/Dokumente/Bundesnormen/NOR40234974/image015.png
 
     - – Exponentialfunktionen:
 
-/Dokumente/Bundesnormen/NOR40219812/image013.png
+/Dokumente/Bundesnormen/NOR40234974/image016.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40219812/image014.png
+/Dokumente/Bundesnormen/NOR40234974/image017.png
 
     - – Logarithmusfunktionen:
 
-/Dokumente/Bundesnormen/NOR40219812/image015.png
+/Dokumente/Bundesnormen/NOR40234974/image018.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40219812/image016.png
+/Dokumente/Bundesnormen/NOR40234974/image019.png
 
     - – Winkelfunktionen:
 
-/Dokumente/Bundesnormen/NOR40219812/image017.png
+/Dokumente/Bundesnormen/NOR40234974/image020.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40219812/image018.png
+/Dokumente/Bundesnormen/NOR40234974/image021.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40219812/image019.png
+/Dokumente/Bundesnormen/NOR40234974/image022.png
 
 ;
 
-/Dokumente/Bundesnormen/NOR40219812/image020.png
+/Dokumente/Bundesnormen/NOR40234974/image023.png
 
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 
@@ -8550,7 +9008,7 @@ Reelle Funktionen
 
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
 
-/Dokumente/Bundesnormen/NOR40219812/image021.png
+/Dokumente/Bundesnormen/NOR40234974/image024.png
 
   , wobei A und B beliebige Mengen sind)
 
@@ -8558,11 +9016,11 @@ Folgen
 
 - – Zahlenfolgen als auf
 
-/Dokumente/Bundesnormen/NOR40219812/image022.png
+/Dokumente/Bundesnormen/NOR40234974/image025.png
 
   bzw.
 
-/Dokumente/Bundesnormen/NOR40219812/image022.png
+/Dokumente/Bundesnormen/NOR40234974/image025.png
 
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 
@@ -8586,11 +9044,11 @@ Reihen
 
 Vektoren und analytische Geometrie in
 
-/Dokumente/Bundesnormen/NOR40219812/image008.png
+/Dokumente/Bundesnormen/NOR40234974/image011.png
 
 ³; Vektoren in
 
-/Dokumente/Bundesnormen/NOR40219812/image008.png
+/Dokumente/Bundesnormen/NOR40234974/image011.png
 
 n
 
@@ -8602,7 +9060,7 @@ n
 
 - – Vektoren in
 
-/Dokumente/Bundesnormen/NOR40219812/image009.png
+/Dokumente/Bundesnormen/NOR40234974/image012.png
 
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 
@@ -8718,7 +9176,7 @@ Grundlagen der Integralrechnung
 
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
 
-/Dokumente/Bundesnormen/NOR40219812/image023.png
+/Dokumente/Bundesnormen/NOR40234974/image026.png
 
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 
@@ -12216,6 +12674,20 @@ Eine vierzehntägige vierstündige Blockung ist sinnvoll.
 
 ## bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen
 
+### ETHIK
+
+### Bildungs- und Lehraufgabe (für alle Klassen):
+
+Für den Wahlpflichtgegenstand Ethik gilt dieselbe Präambel wie für den Pflichtgegenstand Ethik. Darüber hinaus soll im Wahlpflichtgegenstand eine Vertiefung und Erweiterung der inhaltsbezogenen Kompetenzen des Pflichtgegenstandes Ethik erfolgen.
+
+### Didaktische Grundsätze (für alle Klassen):
+
+Es gelten die für den Pflichtgegenstand vorgesehenen didaktischen Grundsätze.
+
+### Bildungs- und Lehraufgabe, Lehrstoff:
+
+Grundlage ist der Lehrplan des Pflichtgegenstandes Ethik. Die Anwendungsbereiche sollen im Wahlpflichtfach Ethik vertieft, ergänzt und in Hinblick auf spezifische Interessen der Schülerinnen und Schüler gestaltet werden.
+
 ## DEUTSCH
 
 ### Bildungs- und Lehraufgabe (für alle Klassen):
@@ -13586,9 +14058,9 @@ Durch das Erlernen des “königlichen Spieles” sollen die Schülerinnen und S
 
 Durch das gemeinsame Spielen auf Musikinstrumenten sollen die Schülerinnen und Schüler Freude am Musizieren und musikalisches Verständnis entwickeln und auf das Hören größerer Musikwerke vorbereitet sein. Bei der Wahl der Instrumente ist nach Möglichkeit auf die Eignung zum Zusammenspiel zu achten.
 
-### Technisches Werken bzw. Textiles Werken:
+### Technisches und textiles Werken:
 
-Jener Unterrichtsgegenstand, der von den Schülerinnen und Schülern im Zuge der Alternativstellung nicht gewählt wurde, kann hier im unverbindlichen Bereich angeboten werden. Die Inhalte entsprechen dem jeweiligen Pflichtgegenstand, mit Schwerpunktsetzungen gemäß den Interessen und Bedürfnissen der Schülerinnen und Schüler.
+Die Inhalte entsprechen dem Pflichtgegenstand, mit Schwerpunktsetzungen gemäß den Interessen und Bedürfnissen der Schülerinnen und Schüler.
 
 ### Verkehrserziehung:
 
