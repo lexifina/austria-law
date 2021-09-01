@@ -12,7 +12,7 @@
 
 | A. | Allgemeinbildende Pflichtgegenstände |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik10 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 
@@ -103,6 +103,8 @@ __________________________
 8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
 
 9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+
+10 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 Stundentafel der Deutschförderklasse
 
@@ -242,7 +244,7 @@ Siehe Anlage 1.
 
 ### A. Allgemeinbildende Pflichtgegenstände
 
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und „Ethik“.
 
 Siehe Anlage 1.
 
