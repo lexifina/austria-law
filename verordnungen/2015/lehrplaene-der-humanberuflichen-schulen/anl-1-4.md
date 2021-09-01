@@ -12,7 +12,7 @@
 
 | 1. | 2. | 3. |
 
-| 1. | Religion | 2 | 2 | 2 | 6 | (III) |
+| 1. | Religion/Ethik6 | 2 | 2 | 2 | 6 | (III)/III |
 
 | 2. | Allgemeinbildung, Sprache und Kreativität |
 
@@ -79,6 +79,8 @@ ___________________________
 4 Das Ausmaß der Gesamtwochenstunden kann gem. den Bestimmungen des Abschnittes III schulautonom auf 3-9 Wochenstunden festgelegt werden.
 
 5 Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
+
+6 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
 G. Deutschförderklasse
 
@@ -587,6 +589,218 @@ Siehe die Bekanntmachung BGBl. II Nr. 89/2015.
 ### VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
 
 ### A. Pflichtgegenstände
+
+## 1. ETHIK
+
+### Bildungs- und Lehraufgabe
+
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+
+### Zentrale fachliche Konzepte
+
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+
+### Didaktische Grundsätze
+
+Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:
+
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+
+Diskursorientierung
+
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+
+Diversitätsgebot
+
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+
+Fachdidaktische Aufbereitung
+
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+
+### Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+
+Wahrnehmen und Perspektiven einnehmen
+
+Die Schülerinnen und Schüler können
+
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+
+Analysieren und Reflektieren
+
+Die Schülerinnen und Schüler können
+
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+
+Argumentieren und Urteilen
+
+Die Schülerinnen und Schüler können
+
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+
+Interagieren und Sich-Mitteilen
+
+Die Schülerinnen und Schüler können
+
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+
+Handlungsoptionen entwickeln
+
+Die Schülerinnen und Schüler können
+
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+
+### Lehrstoff
+
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen. Dabei können weitere Bereichsethiken thematisiert oder Lehrstoffe behandelt werden.
+
+1. Klasse (1. und 2. Semester):
+
+### Grundlagen: Philosophische Ethik und Menschenrechte
+
+Ethik und Moral, Freiheit und Verantwortung;
+
+Grundrechte, Kinderrechte
+
+### Soziale Beziehungen
+
+Formen von Familie, Partnerschaft und Freundschaft;
+
+Autoritäten, Vorbilder, Jugendkultur
+
+### Glück
+
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+
+### Sucht und Selbstverantwortung
+
+Suchtprävention, Abhängigkeit, Verantwortung des Einzelnen und der Gesellschaft
+
+### Natur und Wirtschaft
+
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+
+### Religion und Weltanschauung
+
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+
+Religion und Staat
+
+2. Klasse:
+
+3. Semester – Kompetenzmodul 3:
+
+### Prinzipien normativer Ethik
+
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+
+### Medien und Kommunikation
+
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+
+### Judentum, Christentum, Islam
+
+Glaubensgrundlagen, moralische Richtlinien
+
+4. Semester – Kompetenzmodul 4:
+
+### Umgang mit Tieren
+
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+
+### Liebe, Sexualität, Beginn des Lebens
+
+Sex und Gender; moralische Dimensionen von Liebe und Sexualität;
+
+Reproduktion
+
+### Konflikte und Konfliktbewältigung
+
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+
+3. Klasse – Kompetenzmodul 5:
+
+5. Semester:
+
+### Grundkonzepte der Ethik
+
+Tugendethik, Pflichtethik, Nutzenethik
+
+### Menschenwürde, Menschenrechte, Menschenpflichten
+
+Entwicklung und aktuelle Situation;
+
+### Diversität und Diskriminierung:
+
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+
+### Krankheit und Gesundheit, Ende des Lebens
+
+Ärztliches und pflegerisches Berufsethos;
+
+Gesundheitliche Aspekte des Sports;
+
+Umgang mit Alter, Sterben und Tod
+
+6. Semester:
+
+### Identitäten und Moralentwicklung
+
+Konzepte von Identität, Theorien der Moralentwicklung
+
+### Wirtschaft und Technik
+
+Markt und Moral, Unternehmensethik, Technikfolgenabschätzung und -bewertung
+
+### Fernöstliche Religionen und Weltanschauungen
+
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
 
 ### 2. ALLGEMEINBILDUNG, SPRACHE UND KREATIVITÄT
 
