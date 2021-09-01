@@ -4,7 +4,7 @@
 
 | I. STUNDENTAFEL1 (Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände) |
 
-| Pflichtgegenstände, Verbindliche Übung | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| Pflichtgegenstände, Verbindliche Übung | Wochenstunden | Summe | Lehrver-pflichtungs-gruppe |
 
 | Jahrgang |
 
@@ -12,15 +12,15 @@
 
 | A. | Allgemeinbildende Pflichtgegenstände |
 
-| 1. | Religion | 2 | 2 | 2 | 2 | 2 | 10 | (III) |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
 
-| 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
+| 4. | Geografie, Geschichte und Politische Bildung3 | 2 | 2 | 2 | 2 | – | 8 | III |
 
-| 5. | Wirtschaft und Recht3 | – | – | – | 3 | 2 | 5 | II bzw. III |
+| 5. | Wirtschaft und Recht4 | – | – | – | 3 | 2 | 5 | II bzw. III |
 
 | 6. | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | IVa |
 
@@ -30,49 +30,55 @@
 
 | B. | Fachtheorie und Fachpraxis |
 
-| 1. | Energiesysteme4 | 3(1) | 3(1) | 3 | 2 | 2 | 13 | I |
+| 1. | Energiesysteme5 | 3(1) | 3(1) | 3 | 2 | 2 | 13 | I |
 
-| 2. | Automatisierungstechnik4 | 2 | 2 | 2(0,5) | 2 | 2 | 10 | I |
+| 2. | Automatisierungstechnik5 | 2 | 2 | 2(0,5) | 2 | 2 | 10 | I |
 
 | 3. | Antriebstechnik | – | 3 | 2 | 2 | 2 | 9 | I |
 
 | 4. | Industrieelektronik | – | – | 2 | 2 | 2 | 6 | I |
 
-| 5. | Angewandte Informatik und fachspezifische Informationstechnik4 | 2(2) | 2(2) | 2(1) | 2(1) | 2(1) | 10 | I |
+| 5. | Fachspezifische Informationstechnik5 | 2(2) | 2(2) | 2(1) | 2(1) | 2(1) | 10 | I |
 
-| 6. | Computergestützte Projektentwicklung4 | 2(2) | 2(2) | 2(2) | 3(3) | 4(4) | 13 | I |
+| 6. | Computergestützte Projektentwicklung5 | 2(2) | 2(2) | 2(2) | 3(3) | 4(4) | 13 | I |
 
 | 7. | Laboratorium | – | – | 3 | 4 | 6 | 13 | I |
 
-| 8. | Werkstätte und Produktionstechnik5 | 8 | 8 | 7 | 4 | 2 | 29 | III bzw. IV |
+| 8. | Werkstätte und Produktionstechnik6 | 8 | 8 | 7 | 4 | 2 | 29 | III bzw. IV |
 
-| Pflichtgegenstände der schulautonomen Vertiefung B.1 | – | – | – | – | 4 | 4 | I |
+| Pflichtgegenstände der schulautonomen Vertiefung B.1 | – | – | – | 2 | 2 | 4 | I |
 
 | C. | Verbindliche Übung |
 
-| Soziale und personale Kompetenz6 | 1(1) | 1(1) | – | – | – | 2 | III |
+| Soziale und personale Kompetenz7 | 1(1) | 1(1) | – | – | – | 2 | III |
 
-| Gesamtwochenstundenzahl | 36 | 37 | 38 | 37 | 37 | 185 |
+| Gesamtwochenstundenzahl | 36 | 37 | 38 | 39 | 35 | 185 |
 
-| B.1 | Pflichtgegenstände der schulautonomen Vertiefung7 | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| B.1 | Pflichtgegenstände der schulautonomen Vertiefung8 | Wochenstunden | Lehrver-pflichtungs-gruppe |
 
 | Jahrgang |
 
 | I. | II. | III. | IV. | V. |
 
-| 1.1 | Energiesysteme – Vertiefung | – | – | – | – | 2 | 2 | I |
+| 1.1 | Energiesysteme – Vertiefung | – | – | – | 2 | - | 2 | I |
 
-| 1.2 | Automatisierungstechnik – Vertiefung | – | – | – | – | 2 | 2 | I |
+| 1.2 | Erneuerbare Energien | – | – | – | 2 | - | 2 | I |
 
-| 1.3 | Antriebstechnik –Vertiefung | – | – | – | – | 2 | 2 | I |
+| 1.3 | Elektromobilität | – | – | – | 2 | - | 2 | I |
 
-| 1.4 | Industrieelektronik – Vertiefung | – | – | – | – | 2 | 2 | I |
+| 1.4 | Robotik | – | – | – | 2 | - | 2 | I |
 
-| 1.5 | Angewandte Informatik und fachspezifische Informationstechnik – Vertiefung | – | – | – | – | 2 | 2 | I |
+| 1.5 | Smart Systems | – | – | – | - | 2 | 2 | I |
+
+| 1.6 | System Connectivity | – | – | – | - | 2 | 2 | I |
+
+| 1.7 | Netzwerktechnik | – | – | – | - | 2 | 2 | I |
+
+| 1.8 | Leistungselektronik | – | – | – | - | 2 | 2 | I |
 
 | D. | Pflichtpraktikum | mindestens 8 Wochen in der unterrichtsfreien Zeit vor Eintritt in den V. Jahrgang |
 
-| Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrverpflichtungsgruppe |
+| Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrver-pflichtungs-gruppe |
 
 | Jahrgang |
 
@@ -80,7 +86,7 @@
 
 | E. | Freigegenstände |
 
-| 1. | Zweite lebende Fremdsprache8 | 2 | 2 | 2 | 2 | 2 | (I) |
+| 1. | Zweite lebende Fremdsprache9 | 2 | 2 | 2 | 2 | 2 | (I) |
 
 | 2. | Kommunikation und Präsentationstechnik | – | – | 2 | 2 | – | III |
 
@@ -94,7 +100,7 @@
 
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | (IVa) |
 
-| G. | Förderunterricht9 |
+| G. | Förderunterricht10 |
 
 | 1. | Deutsch |
 
@@ -104,51 +110,51 @@
 
 | 4. | Fachtheoretische Pflichtgegenstände |
 
-__________________________
-
-1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
-
-2 Einschließlich volkswirtschaftlicher Grundlagen.
-
-3 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
-
-4 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
-
-5 Mit Werkstättenlaboratorium-Anteilen im Ausmaß von vier Wochenstunden im IV. Jahrgang und zwei Wochenstunden im V. Jahrgang. Die Lehrverpflichtungsgruppe III bezieht sich auf die Werkstättenlaboratorium-Anteile, im Übrigen Lehrverpflichtungsgruppe IV.
-
-6 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B. bzw. B.1 angeführten Pflichtgegenständen.
-
-7 Im Rahmen der schulautonomen Vertiefung sind zwei Pflichtgegenstände aus B.1 zu wählen.
-
-8 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-
-9 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
-
 Stundentafel der Deutschförderklasse
 
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 
-| 1. Deutsch in der Deutschförderklasse | 20 | (I) |
+| 1. | Deutsch in der Deutschförderklasse | 20 | (I) |
 
-| 2. Religion | 2 | (III) |
+| 2. | Religion | 2 | (III) |
 
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der schulautonomen Vertiefung, Verbindliche Übung |
+| 3. | Weitere Pflichtgegenstände, Verbindliche Übung11 | x12 | Einstufung wie entsprechende/r Pflichtgegenstand, Pflichtgegenstand der schulautonomen Vertiefung, Verbindliche Übung |
 
-| 4. Pflichtgegenstände der schulautonomen Vertiefung1 |
+| 4. | Pflichtgegenstände der schulautonomen Vertiefung11 |
 
-| Gesamtwochenstundenzahl | x3 |
+| Gesamtwochenstundenzahl | x13 |
 
-| Freigegenstände und Unverbindliche Übung4 |
+| Freigegenstände und Unverbindliche Übung14 |
 
-______________________________
+___________________
 
-1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der schulautonomen Vertiefung erfolgt durch die Schulleitung.
+1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
 
-2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der schulautonomen Vertiefung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
 
-3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik.
+3 Einschließlich volkswirtschaftlicher Grundlagen.
 
-4 Wie Stundentafel der Höheren Lehranstalt für Elektrotechnik.
+4 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
+
+5 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
+
+6 Mit Werkstättenlaboratorium-Anteilen im Ausmaß von vier Wochenstunden im IV. Jahrgang und zwei Wochenstunden im V. Jahrgang. Die Lehrverpflichtungsgruppe III bezieht sich auf die Werkstättenlaboratorium-Anteile, im Übrigen Lehrverpflichtungsgruppe IV.
+
+7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B. bzw. B.1 angeführten Pflichtgegenständen.
+
+8 Im Rahmen der schulautonomen Vertiefung sind bis zu zwei Pflichtgegenstände aus B1 zu wählen, wobei das Höchstausmaß von insgesamt vier Wochenstunden nicht überschritten werden darf.
+
+9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+
+10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
+
+11 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der schulautonomen Vertiefung erfolgt durch die Schulleitung.
+
+12 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der schulautonomen Vertiefung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+
+13 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Elektrotechnik.
+
+14 Wie Stundentafel der Höheren Lehranstalt für Elektrotechnik.
 
 ### II. ALLGEMEINES BILDUNGSZIEL
 
@@ -168,29 +174,31 @@ Im Bereich Elektrotechnische Grundlagen können die Absolventinnen und Absolvent
 
 Im Bereich Niederspannungstechnik können die Absolventinnen und Absolventen elektrische Anlagen unter Einhaltung der Normen und Vorschriften auslegen, geeignete Methoden des Personen- und Anlagenschutzes auswählen und einsetzen, Installationsbusse planen und konfigurieren, die technischen Grundlagen der elektromagnetischen Verträglichkeit, der Netzrückwirkung und der Kompensation analysieren und bewerten und die Netzqualität beurteilen.
 
-Im Bereich Mittel- und Hochspannungstechnik können die Absolventinnen und Absolventen Lastfluss- und Kurzschlussberechnungen in Netzen durchführen und auswerten. Sie können die Komponenten der Verteilung elektrischer Energie und den entsprechenden Schutz von Netzen auswählen und einsetzen, die verschiedenen Betriebszustände beurteilen, Betriebsmittel auswählen sowie Mittel- und Hochspannungsanlagen planen.
+Im Bereich Mittel- und Hochspannungstechnik können die Absolventinnen und Absolventen Lastfluss- und Kurzschlussberechnungen in Netzen durchführen und auswerten. Sie können die Komponenten der Verteilung elektrischer Energie und den entsprechenden Schutz von Netzen auswählen und einsetzen, die verschiedenen Betriebszustände beurteilen und Betriebsmittel auswählen.
 
-Im Bereich Lichttechnik können die Absolventinnen und Absolventen unter Berücksichtigung der lichttechnischen Grundgrößen die Berechnungsmethoden für lichttechnische Anlagen anwenden, die Lichtquellen auswählen sowie verschiedene Lichtquellen auf Basis der Berechnung vergleichen und bewerten.
+Im Bereich Lichttechnik können die Absolventinnen und Absolventen unter Berücksichtigung der lichttechnischen Grundgrößen die Berechnungsmethoden für lichttechnische Anlagen anwenden und Lichtquellen auswählen.
 
 Im Bereich Erneuerbare Energie können die Absolventinnen und Absolventen Anlagen zur Nutzung erneuerbarer Energie auswählen und einsetzen sowie Anlagen zur Nutzung erneuerbarer Energie vergleichen und hinsichtlich ihres energiewirtschaftlichen Einsatzes und deren Anteil am Primärenergieeinsatz bewerten.
 
-Im Bereich Konventionelle Energieerzeugung können die Absolventinnen und Absolventen die Methoden zur Energieerzeugung mit Wasserkraftwerken und thermischen Kraftwerken beschreiben, die Kraftwerksleistungen abschätzen und die Vor- und Nachteile der einzelnen Kraftwerkstypen sowie deren Einsatz in Energieversorgungsnetzen darstellen.
+Im Bereich Energieerzeugung können die Absolventinnen und Absolventen die Methoden zur Energieerzeugung mit Wasserkraftwerken und thermischen Kraftwerken beschreiben, die Kraftwerksleistungen abschätzen und die Vor- und Nachteile der einzelnen Kraftwerkstypen sowie deren Einsatz in Energieversorgungsnetzen darstellen.
 
 Im Bereich Elektrische Energiesysteme können die Absolventinnen und Absolventen Komponenten und Systeme der Netzleit- und Netzschutztechnik benennen, analysieren und bewerten, die physikalischen und chemischen Methoden zur Speicherung elektrischer Energie vergleichen, die Systeme und Komponenten für Transport, Übertragung und Verteilung elektrischer Energie und die Prinzipien des Netzbetriebes und der Netzstabilität anwenden sowie die Aufgaben und Ziele von Regelzonen in überregionalen Verbundnetzen beschreiben.
 
 Im Bereich Energiewirtschaft können die Absolventinnen und Absolventen die rechtlichen und technischen Rahmenbedingungen und Marktregeln der Elektrizitätswirtschaft im nationalen und internationalen Umfeld sowie die Grundlagen der Tarifgestaltung erklären, die Möglichkeiten zur Steuerung der Energieflüsse benennen und die gültigen Einspeise- bzw. Bezugsbedingungen sowie Tarife bei der Projektierung und Planung von Anlagen und Verbrauchern berücksichtigen.
 
+Im Bereich E-Mobilität und Nachhaltigkeit können die Absolventinnen und Absolventen den ökologischen Fußabdruck bestimmen, den Energieeinsatz in Haushalt und Verkehr untersuchen, geeignete Energiespeicher erklären und deren Lade- und Entladeverhalten beurteilen, Ladestationen für E-Fahrzeuge auswählen und analysieren, die Grundprinzipien des nachhaltigen Wirtschaftens bewerten und den Ressourceneinsatz für die E-Mobilität abschätzen.
+
 ### Automatisierungstechnik:
 
-Im Bereich Grundlagen der Mechatronik können die Absolventinnen und Absolventen die grundlegenden Werkstoffe der Mechatronik auswählen und beschreiben sowie die grundlegenden Maschinenelemente angeben. Sie können normgerechte Werkzeichnungen einfacher mechatronischer Komponenten erstellen, Fertigungsverfahren für die Mechatronik beschreiben und geeignete Förder- und Handhabungssysteme für einfache Anwendungen auswählen und einsetzen.
+Im Bereich Grundlagen der Mechatronik können die Absolventinnen und Absolventen die grundlegenden Werkstoffe der Mechatronik auswählen und beschreiben sowie die grundlegenden Maschinenelemente angeben. Sie können normgerechte Werkzeichnungen einfacher mechatronischer Komponenten erstellen, Fertigungsverfahren für die Mechatronik beschreiben und geeignete Förder- und Handhabungssysteme sowie Systeme der Elektromobilität für einfache Anwendungen auswählen und einsetzen.
 
-Im Bereich Messtechnik können die Absolventinnen und Absolventen die Prinzipien und Einsatzbereiche der Messtechnik beschreiben. Sie können Sensoren beschreiben, auswählen und einsetzen sowie Funktion und Einsatzbereiche geeigneter Messgeräte für elektrische Größen erklären. Sie können die Methoden der Signalumwandlung beschreiben, Messschaltungen mit geeigneten Messgeräten aufbauen, parametrieren und in Betrieb nehmen, Messergebnisse auswerten, umwandeln und computerunterstützt weiterverarbeiten sowie die Einflussgrößen und Kopplungsarten der EMV beschreiben.
+Im Bereich Messtechnik können die Absolventinnen und Absolventen die Prinzipien und Einsatzbereiche der Messtechnik beschreiben. Sie können Sensoren beschreiben, auswählen und einsetzen sowie Funktion und Einsatzbereiche geeigneter Messgeräte für elektrische Größen erklären. Sie können die Methoden der Signalumwandlung beschreiben, Messschaltungen mit geeigneten Messgeräten planen und Messergebnisse analysieren sowie die Einflussgrößen und Kopplungsarten der EMV beschreiben.
 
 Im Bereich Digitaltechnik können die Absolventinnen und Absolventen die grundlegenden Elemente der kombinatorischen und sequentiellen Logik erklären und deren Funktionen beschreiben. Sie können die Prinzipien von Zahlensystemen und Codes wiedergeben, das Verhalten von Logikschaltungen analysieren, Fehler erkennen und beheben sowie Lösungskonzepte für konkrete digitale Aufgabenstellungen erarbeiten.
 
-Im Bereich Steuerungs- und Leittechnik können die Absolventinnen und Absolventen Aktoren beschreiben, auswählen und einsetzen, die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären, Automatisierungssysteme aufbauen und visualisieren sowie die Grundelemente einer pneumatischen Steuerung beschreiben. Sie können die Komponenten der Mess-, Steuerungs- und Regelungstechnik einer Anlage anhand eines Rohrleitungs- und Instrumentenfließschemas (RI) auswählen und zuordnen sowie Fehler in steuerungstechnischen Komponenten und Systemen suchen und beheben. Sie können Software für steuerungstechnische Aufgabenstellungen erstellen, Steuerungskonzepte für konkrete Aufgabenstellungen erarbeiten, die grundlegenden Normen und Richtlinien für die Maschinensicherheit angeben und Bussysteme der Automatisierungstechnik einsetzen.
+Im Bereich Steuerungs- und Leittechnik können die Absolventinnen und Absolventen Aktoren beschreiben, auswählen und einsetzen, die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären, Automatisierungssysteme sowie die Grundelemente einer pneumatischen Steuerung beschreiben. Sie können die Komponenten der Mess-, Steuerungs- und Regelungstechnik einer Anlage anhand eines Rohrleitungs- und Instrumentenfließschemas (RI) auswählen und zuordnen sowie Fehler in steuerungstechnischen Komponenten und Systemen suchen und beheben. Sie können Software für steuerungstechnische Aufgabenstellungen erstellen, Steuerungskonzepte für konkrete Aufgabenstellungen erarbeiten, die grundlegenden Normen und Richtlinien für die Maschinensicherheit angeben und Bussysteme der Automatisierungstechnik einsetzen.
 
-Im Bereich Regelungstechnik können die Absolventinnen und Absolventen das dynamische Verhalten von Regelkreisen analysieren, Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten und Verfahren zur Streckenidentifikation einsetzen. Sie können die Arbeitsweise analoger, digitaler und unstetiger Regler erklären, Regelkreise für unterschiedliche Aufgaben entwerfen, parametrieren und in Betrieb nehmen sowie die Komponenten eines Regelkreises im Zeit- und Frequenzbereich beschreiben.
+Im Bereich Regelungstechnik können die Absolventinnen und Absolventen das dynamische Verhalten von Regelkreisen analysieren, Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten und Verfahren zur Streckenidentifikation einsetzen. Sie können die Arbeitsweise analoger, digitaler und unstetiger Regler erklären, Regelkreise für unterschiedliche Aufgaben entwerfen und parametrieren sowie die Komponenten eines Regelkreises im Zeit- und Frequenzbereich beschreiben.
 
 ### Antriebstechnik:
 
@@ -198,95 +206,121 @@ Im Bereich Elektromagnetismus kennen und verstehen die Absolventinnen und Absolv
 
 Im Bereich Betriebsumfeld von elektrischen Maschinen kennen die Absolventinnen und Absolventen die Bauformen, die Betriebsarten, die Schutzarten und die Kühlarten elektrischer Maschinen und Transformatoren sowie die einschlägigen Vorschriften und Normen von elektrischen Maschinen und Transformatoren. Sie können einfache Erwärmungs- und Abkühlvorgänge analysieren und das Leistungsschild elektrischer Maschinen und Transformatoren interpretieren.
 
-Im Bereich Grundlagen des Maschinenbaus kennen und verstehen die Absolventinnen und Absolventen die relevanten Grundlagen der Statik, Dynamik und Festigkeitslehre und können Berechnungen der Mechanik und Festigkeitslehre durchführen. Sie kennen die gebräuchlichen Arbeits- und Kraftmaschinen und können die Kennlinien von Arbeits- und Kraftmaschinen interpretieren.
+Im Bereich Grundlagen des Maschinenbaus kennen und verstehen die Absolventinnen und Absolventen die relevanten Grundlagen der Statik und Dynamik und können Berechnungen der Mechanik durchführen. Sie kennen die gebräuchlichen Arbeits- und Kraftmaschinen und können die Kennlinien von Arbeits- und Kraftmaschinen interpretieren.
 
 Im Bereich Transformator verstehen die Absolventinnen und Absolventen den Aufbau und die Funktionsweise von Transformatoren und können mit Hilfe des Ersatzschaltbildes und des Zeigerdiagramms das Betriebsverhalten beschreiben.
 
-Im Bereich Motoren und Generatoren verstehen die Absolventinnen und Absolventen den Aufbau, die Funktionsweise und das Betriebsverhalten von Gleichstrom-, Asynchron- und Synchronmaschinen und können die Ersatzschaltbilder von Gleichstrom-, Asynchron- und Synchronmaschinen anwenden. Sie können die Kennlinien von Gleichstrom-, Asynchron- und Synchronmaschinen bewerten und interpretieren, verstehen die Methoden zur Steuerung und kennen die Vor- und Nachteile. Sie können für verschiedene Einsatzfälle die geeigneten Gleichstrommaschine, Asynchronmaschine oder Synchronmaschine auswählen.
+Im Bereich Motoren und Generatoren verstehen die Absolventinnen und Absolventen den Aufbau, die Funktionsweise und das Betriebsverhalten von Gleichstrom-, Asynchron- und Synchronmaschinen und können die Ersatzschaltbilder von Gleichstrom-, Asynchron- und Synchronmaschinen anwenden. Sie können die Kennlinien von Gleichstrom-, Asynchron- und Synchronmaschinen bewerten und interpretieren, verstehen die Methoden zur Steuerung und kennen die Vor- und Nachteile. Sie können für verschiedene Einsatzfälle die geeignete Asynchronmaschine oder Synchronmaschine auswählen.
 
 Im Bereich Angewandte Leistungselektronik verstehen die Absolventinnen und Absolventen den Aufbau und die Funktionsweise von netzgeführten und selbstgeführten Umrichtern. Sie kennen die Arten und verstehen die Wirkungsweise und das Betriebsverhalten von leistungselektronischen Schaltungen. Sie kennen die einschlägigen Vorschriften und Normen, können leistungselektronische Komponenten auswählen und anwenden sowie Spannungs- und Stromverläufe von leistungselektronischen Schaltungen analysieren.
 
-Im Bereich Elektrische Antriebssysteme verstehen die Absolventinnen und Absolventen die Komponenten von elektrischen Antriebssystemen. Sie können die Antriebssysteme im Bereich der Elektromobilität erklären und die Kenngrößen für eine Antriebsauslegung bestimmen. Sie können Komponenten zu elektrischen Antrieben kombinieren und einsetzen sowie den stationären Betrieb von elektrischen Antriebssystemen analysieren.
+Im Bereich Elektrische Antriebssysteme verstehen die Absolventinnen und Absolventen die Komponenten von elektrischen Antriebssystemen. Sie können die Antriebssysteme erklären und die Kenngrößen für eine Antriebsauslegung bestimmen. Sie können Komponenten zu elektrischen Antrieben kombinieren und einsetzen sowie den stationären Betrieb von elektrischen Antriebssystemen analysieren.
 
 ### Industrieelektronik:
 
 Im Bereich Bauelemente können die Absolventinnen und Absolventen den Aufbau und die Kennlinien von Bauelementen der industriellen Elektronik beschreiben sowie die Funktionsweise von Bauelementen und deren Kennwerte erklären. Sie können Bauelemente sowohl anhand von Datenblättern auswählen als auch für elektronische Schaltungen dimensionieren.
 
-Im Bereich Analoge Grundschaltungen können die Absolventinnen und Absolventen analoge Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen. Sie können analoge Schaltungen simulieren und deren Ergebnisse interpretieren sowie das Betriebsverhalten von analogen Schaltungen analysieren.
-
-Im Bereich Digitale Grundschaltungen können die Absolventinnen und Absolventen digitale Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen. Sie können digitale Schaltungen analysieren, simulieren und deren Ergebnisse interpretieren sowie Schaltungen mit programmierbarer Logik entwerfen und einsetzen.
+Im Bereich elektronische Grundschaltungen können die Absolventinnen und Absolventen Schaltungen zur Stabilisierung bzw. Anpassung der Spannung für digitale Systeme auswählen, dimensionieren und in Bezug auf Energieeffizienz bewerten, sowie digitale Interfaceschaltungen beschreiben, auswählen und anwenden.
 
 Im Bereich Komponenten der Leistungselektronik können die Absolventinnen und Absolventen den Aufbau, die Kennlinien und die Funktionsweise von leistungselektronischen Bauelementen beschreiben. Sie können anhand von Datenblättern Leistungshalbleiter auswählen und transiente Vorgänge analysieren sowie Schaltungen der Leistungselektronik simulieren und deren Ergebnisse interpretieren.
 
-Im Bereich Schaltungstechnik können die Absolventinnen und Absolventen Schaltungen zur Filterung, Impuls- und Schwingungserzeugung auswählen und dimensionieren sowie Stabilisierungsschaltungen beschreiben und dimensionieren. Sie können verschiedene Verfahren und Vorschriften zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten anwenden.
+Im Bereich Schaltungstechnik können die Absolventinnen und Absolventen Operationsverstärkerschaltungen dimensionieren, sowie die Eigenschaften von Operationsverstärkern beschreiben. Sie können verschiedene Verfahren zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten anwenden.
 
-Im Bereich Übertragungstechnik können die Absolventinnen und Absolventen die verschiedenen Modulationsverfahren beschreiben. Sie können die Grundlagen der Leitungstheorie erklären.
+Im Bereich EMV leistungselektronischer Systeme können die Absolventinnen und Absolventen nichtsinusförmige Signale beschreiben und deren Entstehung erklären, sowie die Kopplungsmechanismen zwischen Systemen benennen und erklären, dazu passende Entstörmaßnahmen und Entwurfsregeln benennen und diese anwenden.
 
-### Angewandte Informatik und fachspezifische Informationstechnik:
+Im Bereich für energieeffiziente Systeme können die Absolventinnen und Absolventen die Prinzipien von Netzteilen erklären und diese entsprechend ihrer Einsatzbereiche auswählen. Sie können digitale Leistungsverstärkerschaltungen erklären und dimensionieren. Sie können Managementschaltungen für elektrische Energiespeicher erklären und dimensionieren. Sie können Verfahren zur Energieumwandlung in Solaranlagen erklären und dimensioniere, sowie unterschiedliche Topologien in Solaranlagen bewerten.
 
-Im Bereich Informatiksysteme, Mensch und Gesellschaft können die Absolventinnen und Absolventen Hardware-Komponenten und deren Funktionen benennen und erklären, eine PCKonfiguration bewerten und Anschaffungsentscheidungen treffen sowie einfache Fehler der Hardware beheben. Sie können Vor- und Nachteile marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, Daten verwalten, Software installieren und deinstallieren sowie die Arbeitsumgebung einrichten und gestalten. Sie können Netzwerksressourcen nutzen, Netzwerkkomponenten benennen und einsetzen sowie im Netzwerk auftretende Probleme identifizieren. Sie können Daten sichern, sie vor Beschädigung und unberechtigtem Zugriff schützen, sich über gesetzliche Rahmenbedingungen informieren und diese berücksichtigen. Sie können die gesellschaftlichen Auswirkungen von Informationstechnologien erkennen und zu aktuellen IT-Themen kritisch Stellung nehmen.
+### Fachspezifische Informationstechnik:
 
-Im Bereich Publikation und Kommunikation können die Absolventinnen und Absolventen Daten eingeben, bearbeiten, formatieren und drucken sowie Dokumente (einschließlich Seriendokumente) erstellen und bearbeiten. Sie können Präsentationen erstellen, das Internet nutzen, im Web publizieren und über das Netz kommunizieren.
-
-Im Bereich Tabellenkalkulation und Datenbanken können die Absolventinnen und Absolventen in Tabellenkalkulationen Berechnungen durchführen, Entscheidungsfunktionen einsetzen, Diagramme erstellen, Daten austauschen und Datenbestände auswerten. Sie können einfache Aufgabenstellungen analysieren und diese für eine Standarddatenbanksoftware aufbereiten.
-
-Im Bereich Algorithmen, Objekte und Datenstrukturen können die Absolventinnen und Absolventen Ablaufalgorithmen entwerfen und Berechnungsschritte systematisch angeben. Sie können Kommentare, Konstanten und Variablen in einer Programmiersprache darstellen und Befehlsstrukturen einer Programmiersprache anwenden. Sie können Datenstrukturen und Objekte aus einfachen Datentypen zusammensetzen und komplexe Befehlsstrukturen erstellen.
+Im Bereich Angewandte Informatik können die Absolventinnen und Absolventen Eigenschaften marktüblicher Betriebssysteme benennen, ein Betriebssystem konfigurieren, Daten verwalten, Software installieren und deinstallieren sowie die Arbeitsumgebung einrichten und gestalten. Sie können Netzwerksressourcen nutzen, Netzwerkkomponenten benennen und einsetzen sowie im Netzwerk auftretende Probleme identifizieren. Sie können Daten sichern, sie vor Beschädigung und unberechtigtem Zugriff schützen, sich über gesetzliche Rahmenbedingungen informieren und diese berücksichtigen. Sie können die gesellschaftlichen Auswirkungen von Informationstechnologien erkennen und zu aktuellen IT-Themen kritisch Stellung nehmen. Sie können Daten eingeben, bearbeiten, formatieren und drucken sowie Dokumente (einschließlich Seriendokumente) erstellen und bearbeiten. Sie können Präsentationen erstellen, das Internet nutzen, im Web publizieren und über das Netz kommunizieren. Sie können in Tabellenkalkulationen Berechnungen durchführen, Entscheidungsfunktionen einsetzen, Diagramme erstellen, Daten austauschen und Datenbestände auswerten. Sie können einfache Aufgabenstellungen analysieren und diese für eine Standarddatenbanksoftware aufbereiten. Sie können Ablaufalgorithmen entwerfen und sprachunabhängig darstellen. Sie können Kommentare, Konstanten und Variablen in einer Programmiersprache darstellen und Befehlsstrukturen einer Programmiersprache anwenden. Sie können Datenstrukturen und Objekte aus einfachen Datentypen zusammensetzen und komplexe Befehlsstrukturen erstellen.
 
 Im Bereich Bussysteme können die Absolventinnen und Absolventen Übertragungsmedien beschreiben, analysieren und auswählen, die technischen Eigenschaften industrieller Bussysteme und deren Protokolle erklären sowie Komponenten mit Hilfe von Standardschnittstellen und Bussystemen in Betrieb nehmen.
 
-Im Bereich Embedded Systems können die Absolventinnen und Absolventen Mikrocontroller und deren Peripheriekomponenten beschreiben, konfigurieren und einsetzen, Hard- und Software für Embedded Systems anwenden und anpassen sowie Echtzeitbetriebssysteme beschreiben und einsetzen.
+Im Bereich Embedded Systems können die Absolventinnen und Absolventen mikrocontrollerbasierte Systeme und deren Peripheriekomponenten beschreiben, konfigurieren und einsetzen, Hard- und Software für Embedded Systems anwenden und anpassen sowie Echtzeitbetriebssysteme beschreiben und einsetzen.
 
-Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen strukturierte Netzwerke projektieren, sichere Datenverbindungen beschreiben und einrichten, Methoden zur Datensicherung anwenden sowie Internetdienste einsetzen.
+Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen strukturierte Netzwerke beschreiben, sichere Datenverbindungen beschreiben und einrichten, Methoden zur Datensicherung anwenden sowie Internetdienste einsetzen.
 
-Im Bereich Programmierung können die Absolventinnen und Absolventen die Grundlagen der prozessornahen Programmierung anwenden, Programme und objektorientierte Strukturen für technische Anwendungen entwickeln, debuggen und simulieren und programmbegleitende Dokumentationen sowie webbasierte Applikationen erstellen.
+Im Bereich Programmierung können die Absolventinnen und Absolventen die Grundlagen der prozessornahen Programmierung anwenden, Programme und objektorientierte Strukturen für technische Anwendungen entwickeln, debuggen und programmbegleitende Dokumentationen sowie webbasierte Applikationen erstellen.
 
-Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Client-Server Systeme und deren Eigenschaften erläutern, Methoden zum Datenaustausch zwischen Applikationen erklären, Verfügbarkeit und Systemzustände analysieren sowie die Begriffe der Virtualisierung und Ausfallsicherheit und deren Anwendung erklären.
-
-Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen die Grundlagen von Datenbanken beschreiben, in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen und ändern, Aufgabenstellungen analysieren und für eine Datenbank aufbereiten sowie Prozessdaten verteilter Systeme verarbeiten und visualisieren.
+Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen die Grundlagen von Datenbanken beschreiben, in Datenbanksoftware Tabellen, Abfragen, Formulare und Berichte erstellen und ändern, Aufgabenstellungen analysieren und für eine Datenbank aufbereiten sowie Prozessdaten verarbeiten und visualisieren.
 
 ### 3. Berufsbezogene Lernergebnisse der schulautonomen Vertiefung des Abschnittes B.1:
 
 ### Energiesysteme – Vertiefung:
 
-Im Bereich Erneuerbare Energie können die Absolventinnen und Absolventen das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben, planen und überprüfen.
+Im Bereich Mittel- und Hochspannungstechnik können die Absolventinnen und Absolventen Lastfluss- und Kurzschlussberechnungen in mehrfach gespeisten und vermaschten Netzen durchführen und auswerten.
 
-Im Bereich Konventionelle Energieerzeugung können die Absolventinnen und Absolventen Wirkungsweise, Einsatzbereiche und Regelverhalten konventioneller Energieerzeugungsanlagen bewerten, Kraftwerksleistungen ermitteln sowie für elektrotechnische Details von Kraftwerken Lösungskonzepte erarbeiten.
+Im Bereich Erneuerbare Energie können die Absolventinnen und Absolventen das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben und planen.
+
+Im Bereich Energieerzeugung können die Absolventinnen und Absolventen Wirkungsweise, Einsatzbereiche und Regelverhalten von Energieerzeugungsanlagen bewerten, Kraftwerksleistungen ermitteln sowie für elektrotechnische Details von Kraftwerken Lösungskonzepte erarbeiten.
 
 Im Bereich Elektrische Energiesysteme können die Absolventinnen und Absolventen die Aufgabenbereiche lokaler, regionaler und überregionaler Netze, die Bedeutung und Methoden der Leistungsbereitstellung, des Energie- und Leistungsmanagements und der Energiespeicherung für die verschiedenen Netzebenen erklären.
 
-### Automatisierungstechnik – Vertiefung:
+Im Bereich E-Mobilität und Nachhaltigkeit können die Absolventinnen und Absolventen die Errichtung von Ladestationen anhand der gültigen Normen analysieren und anwenden.
 
-Im Bereich Messtechnik können die Absolventinnen und Absolventen geeignete Messmethoden zur Erfassung von EMV-Größen auswählen sowie Methoden zur Objekterkennung in Automatisierungssystemen einsetzen.
+### Erneuerbare Energien:
 
-Im Bereich Digitaltechnik können die Absolventinnen und Absolventen Schaltwerke nach den Grundlagen der Automatentheorie entwerfen.
+Im Bereich Photovoltaik können die Absolventinnen und Absolventen Anlagen projektieren und die Wirtschaftlichkeit unter Einbeziehung der möglichen Förderungen bewerten.
 
-Im Bereich Steuerungs- und Leittechnik können die Absolventinnen und Absolventen Busanbindungen für Automatisierungssysteme planen.
+Im Bereich Windkraftanlagen können die Absolventinnen und Absolventen Anlagenkonzepte vergleichen, die Anbindung an das elektrische Netz und den Betrieb beschreiben.
 
-Im Bereich Regelungstechnik können die Absolventinnen und Absolventen vermaschte Regelkreise beschreiben, Algorithmen für digitale Regler erstellen, Modelle zur Beschreibung und Simulation von dynamischen Systemen entwickeln, Regler und Regelkreise optimieren sowie fortgeschrittene Regelungskonzepte auslegen und einsetzen.
+Im Bereich Elektrische Energiesysteme können die Absolventinnen und Absolventen die Bedeutung und die Methoden der Energiespeicherung erklären.
 
-### Antriebstechnik – Vertiefung:
+Im Bereich E-Mobilität und Nachhaltigkeit können die Absolventinnen und Absolventen die Errichtung von Ladestationen anhand der gültigen Normen analysieren und anwenden.
 
-Im Bereich Elektrische Antriebstechnik und Leistungselektronik können die Absolventinnen und Absolventen unsymmetrische Belastungsfälle von Drehstrom-Transformatoren analysieren und Transformatoren für den Parallelbetrieb auswählen. Sie verstehen die Bauarten, die Wirkungsweise und das Betriebsverhalten von Asynchron-/Synchron-Sondermaschinen und deren Vor- und Nachteile. Sie können zu einer Maschine den passenden Stromrichter auswählen, konfigurieren und parametrieren und das Zusammenwirken analysieren. Sie können elektrische Antriebe auslegen und projektieren sowie das dynamische Verhalten von elektrischen Antriebssystemen analysieren.
+Im Bereich Erneuerbare Energien können die Absolventinnen und Absolventen das Betriebsverhalten von Anlagen zu Nutzung erneuerbarer Energien beschreiben, Methoden zur Erreichung von Energie- und Leistungsautarkie entwickeln und die Einbindung in bestehende Verteilnetze erklären.
 
-### Industrieelektronik – Vertiefung:
+### Elektromobilität:
 
-Im Bereich Komponenten der Leistungselektronik können die Absolventinnen und Absolventen Schaltungen der Leistungselektronik sowie zur Stromversorgung entwerfen und Schutzbeschaltungen für elektronische Bauelemente erklären.
+Im Bereich Elektromobilität können die Absolventinnen und Absolventen die Technologien elektrischer Antriebe und deren Anwendung beschreiben. Sie verstehen das Zusammenspiel der Komponenten in einem elektrifizierten Antriebsstrang eines Elektrofahrzeuges und können die gängigen Antriebskonzepte für Elektrofahrzeuge erklären. Sie können zu einem zu einer Maschine den passenden Stromrichter auswählen, konfigurieren und parametrisieren und das Zusammenwirken analysieren. Sie können die unterschiedlichen Energiespeicher, Batterietechnologien und Batteriemanagementsysteme für die handelsüblichen Elektrofahrzeuge beschreiben. Sie können den Energiebedarf von batterieelektrischen Fahrzeugen und Hybridfahrzeugen ermitteln und die unterschiedlichen Ladesysteme, normgerechten Lademodi und Ladesteckersysteme beschreiben. Sie können die Schutzmaßnahmen und gesetzlichen Grundlagen für das Arbeiten an Hochvoltbordnetzen anwenden.
 
-Im Bereich Übertragungstechnik können die Absolventinnen und Absolventen Eigenschaften und Anwendungen von Übertragungsmedien beschreiben, Multiplex-Verfahren erklären und anwenden sowie optoelektronische Schaltungen beschreiben und anwenden.
+### Robotik:
 
-### Angewandte Informatik und fachspezifische Informationstechnik – Vertiefung:
+Im Bereich Handhabungstechnik können die Absolventinnen und Absolventen geeignete Sensoren für konkrete Aufgabenstellungen auswählen und dimensionieren. Sie können geeignete Aktoren und Effektoren für konkrete Aufgabenstellungen auswählen und einsetzen. Sie können optische Sensorik für die Objekterkennung auswählen.
 
-Im Bereich Bussysteme können die Absolventinnen und Absolventen Bussysteme konzipieren und implementieren sowie Signalverläufe und Protokolle an Schnittstellen und Bussen analysieren und Fehlerzustände beheben.
+Im Bereich Autonome/Industrielle Robotik können die Absolventinnen und Absolventen Energiequellen für mobile Roboter benennen und für eine konkrete Anwendung auswählen. Sie können Antriebe für mobile Roboter anwendungsorientiert dimensionieren und einsetzen. Sie können einfache automatisierte Abläufe simulieren und programmieren. Sie können einfache Algorithmen für die Orientierung im Raum erstellen. Sie können Algorithmen für die Klassifizierung von Objekten und Farben benennen und anwenden. Sie können Verfahren des maschinellen Lernens benennen und anwenden. Sie können Vernetzung mit Robotersteuerung umsetzen.
+
+Im Bereich Automatisierte Fertigungszellen können die Absolventinnen und Absolventen geeignete Komponenten für Fertigungszellen auswählen und zu Systemen kombinieren. Sie können die wichtigsten Sicherheitsvorschriften und -maßnahmen für automatisierte Fertigungen erklären. Sie können einfache automatisierte Fertigungsabläufe simulieren und programmieren. Sie können umfangreiche Automatisierungsaufgaben mit mehreren vernetzten Komponenten lösen. Sie können Fertigungszellen normgerecht (Maschinensicherheitsverordnung) auslegen, programmieren, optimieren und warten.
+
+Im Bereich Rapid Prototyping können die Absolventinnen und Absolventen aktuelle Verfahren benennen und für einen Anwendungsfall auswählen und Netzwerkdienste konfigurieren und anwenden. Sie können geeignete Verfahren zum Herstellen von Komponenten auswählen und einsetzen.
+
+### Smart Systems:
+
+Im Bereich Künstliche Intelligenz können die Absolventinnen und Absolventen Begriffe wie „Machine Learning“ und „Deep Learning“ erklären und dazu praktische Beispiele aufführen.
+
+Im Bereich Autonome Systeme, Virtual Reality (VR) können die Absolventinnen und Absolventen Systeme mit Sensorik am Stand der Technik zur Abstands-, Lage- oder Gestenerfassung parametrieren und Videosignale zur Betrachtung mit VR-Brillen verarbeiten.
+
+Im Bereich Augmented Reality (AR) können die Absolventinnen und Absolventen Einsatzgebiete der AR nennen und beurteilen sowie eine einfache Merker- oder Bildbasierte AR-Anwendung realisieren.
+
+### System Connectivity:
+
+Im Bereich Bussysteme können die Absolventinnen und Absolventen Bussysteme konzipieren und implementieren.
+
+Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen Netzwerkdienste konfigurieren und anwenden. Sie können Netzwerkkomponenten konfigurieren und in Betrieb nehmen.
+
+Im Bereich Betriebssysteme können die Absolventinnen und Absolventen Betriebssysteme installieren und konfigurieren.
+
+Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Maßnahmen zur Ausfallsicherheit setzen. Sie können virtualisierte Systeme einrichten. Sie können Methoden zum Datenaustausch zwischen Applikationen anwenden.
+
+Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen bestehende Datenbankapplikationen analysieren und erweitern. Sie können Datenbankapplikationen entwickeln und anwenden. Sie können dynamische Webapplikationen entwickeln.
 
 Im Bereich Embedded Systems können die Absolventinnen und Absolventen Methoden der Interprozesskommunikation beschreiben.
 
-Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen Netzwerkkomponenten konfigurieren und in Betrieb nehmen sowie Netzwerkdienste konfigurieren und anwenden.
+Im Bereich Programmierung können die Absolventinnen und Absolventen anwenderspezifische Applikationen entwickeln. Sie können Aufgabenstellungen objektorientiert umsetzen.
 
-Im Bereich Programmierung können die Absolventinnen und Absolventen anwenderspezifische Applikationen entwickeln und Aufgabenstellungen objektorientiert umsetzen.
+### Netzwerktechnik:
 
-Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Maßnahmen zum Schutz kritischer Komponenten einsetzen, Methoden zum Datenaustausch zwischen Applikationen anwenden sowie virtualisierte Systeme einrichten.
+Im Bereich Netzwerktechnik können die Absolventinnen und Absolventen die Vorgänge der Informationsübertragung in Netzwerken beschreiben. Sie können grundlegende Dienste in Netzwerken erläutern, konfigurieren und einsetzen. Sie können strukturierte Netzwerke projektieren. Sie können aktive Komponenten eines Netzwerkes in Betrieb nehmen, konfigurieren und warten. Sie können die sicherheitsrelevanten Aspekte in einem Netzwerk erläutern. Sie können sichere Datenverbindungen beschreiben und einrichten. Sie können Fehler in Netzwerksystemen diagnostizieren und beheben. Sie können Maßnahmen gegen Schadprogramme und unberechtigte Zugriffe setzen.
 
-Im Bereich Prozessdatentechnik können die Absolventinnen und Absolventen Datenbankapplikationen entwickeln und analysieren sowie dynamische Webapplikationen entwickeln.
+Im Bereich Verteilte Systeme können die Absolventinnen und Absolventen Client-Server Systeme und deren Eigenschaften erläutern.
+
+### Leistungselektronik:
+
+Im Bereich energieeffiziente Schaltungstechnik können die Absolventinnen und Absolventen Schaltungen der Leistungselektronik sowie zur Stromversorgung entwerfen und Schutzbeschaltungen für elektronische Bauelemente erklären.
+
+Im Bereich E-Mobilität können die Absolventinnen und Absolventen den Aufbau und die Funktion der elektronischen Komponenten eines Elektrofahrzeuges erklären.
+
+Im Bereich Übertragungstechnik können die Absolventinnen und Absolventen den Einsatz optoelektronischer Systeme in der Leistungselektronik beschreiben und anwenden sowie die Ausbreitung von Impulsen an Leitungen erklären.
 
 ### IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 
@@ -306,7 +340,7 @@ Siehe Anlage 1.
 
 ### A. Allgemeinbildende Pflichtgegenstände
 
-„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“ und „Naturwissenschaften“.
+„Deutsch“, „Englisch“, „Geografie, Geschichte und Politische Bildung“, „Wirtschaft und Recht“, „Naturwissenschaften“ und Ethik.
 
 Siehe Anlage 1.
 
@@ -402,11 +436,11 @@ Bereich Analysis
 
 ### Lehrstoff:
 
-Bereich Funktionale Zusammenhänge
+Bereich Funktionale Zusammenhänge:
 
 Funktionen mehrerer Variablen (Darstellung von Funktionen von zwei Variablen).
 
-Bereich Analysis
+Bereich Analysis:
 
 Lineare Differential- und Differenzengleichungen (lineare Differentialgleichungen erster und zweiter Ordnung mit konstanten Koeffizienten, elementare Lösungsmethoden).
 
@@ -428,7 +462,7 @@ Bereich Analysis
 
 ### Lehrstoff:
 
-Bereich Analysis
+Bereich Analysis:
 
 Funktionenreihen (Taylorreihen, Fourierreihen).
 
@@ -450,11 +484,11 @@ Bereich Analysis
 
 ### Lehrstoff:
 
-Bereich Integralrechnung
+Bereich Integralrechnung:
 
 Integraltransformationen (Original- und Bildbereich, Transformation und inverse Transformation).
 
-Bereich Analysis
+Bereich Analysis:
 
 Funktionenreihen.
 
@@ -488,7 +522,7 @@ Bereich Elektrotechnische Grundlagen
 
 Bereich Elektrotechnische Grundlagen:
 
-Gleichstromtechnik (Größen und Gesetze, Leistung, Arbeit, Wirkungsgrad, Anpassung, Berechnung von linearen Netzwerken, Stromleitung, temperaturabhängige Widerstände); Elektrisches Feld (Größen und Gesetze, Energie und Kräfte im elektrostatischen Feld).
+Gleichstromtechnik (Größen und Gesetze, Leistung, Arbeit, Wirkungsgrad, Anpassung, Berechnung von linearen Netzwerken, Stromleitung, temperaturabhängige Widerstände); Elektrisches Feld (Größen und Gesetze, Energie und Kräfte im elektrostatischen Feld), Kondensator.
 
 II. Jahrgang:
 
@@ -522,8 +556,6 @@ Bereich Elektrotechnische Grundlagen
 
 Bereich Lichttechnik
 
-- – verschiedene Lichtquellen auf Basis der Berechnung vergleichen und bewerten;
-
 - – Lichtquellen benennen und auswählen;
 
 - – die lichttechnischen Grundgrößen und die Berechnungsmethoden für lichttechnische Anlagen anwenden.
@@ -536,7 +568,7 @@ Wechselstromtechnik (Resonanz, Filter, Frequenzgang).
 
 Bereich Lichttechnik:
 
-Lichttechnische Größen und Gesetze (Grundgrößen, Berechnungsmethoden); Lichtquellen (Arten der Lichterzeugung, Lampen und Leuchten, Einsatzbereiche).
+Lichttechnische Größen und Gesetze (Grundgrößen, Berechnungsmethoden); Lichtquellen (Arten der Lichterzeugung).
 
 III. Jahrgang:
 
@@ -552,11 +584,15 @@ Bereich Elektrotechnische Grundlagen
 
 Bereich Niederspannungstechnik
 
-- – geeignete Methoden des Anlagenschutzes in der Haus- und Gewerbeinstallation auswählen;
-
 - – geeignete Methoden des Personenschutzes auswählen und einsetzen;
 
-- – die Einhaltung der Normen und Vorschriften überprüfen, das Verhalten der Schutzeinrichtungen analysieren und die Netzqualität beurteilen.
+- – die Einhaltung der Normen und Vorschriften überprüfen, das Verhalten der Schutzeinrichtungen analysieren.
+
+Bereich E-Mobilität und Nachhaltigkeit
+
+- – den ökologischen Fußabdruck bestimmen;
+
+- – den Energieeinsatz in Haushalt und Verkehr untersuchen.
 
 ### Lehrstoff:
 
@@ -566,7 +602,11 @@ Drehstromtechnik (Drei- und Vierleiternetze, Leistungen, Lastzustände).
 
 Bereich Niederspannungstechnik:
 
-Normen und Vorschriften (ETG, TAEV, Stand und Regeln der Technik); Schutztechnik (Leitungsschutz, Erdung, Überspannungs- und Blitzschutz, Personenschutz).
+Normen und Vorschriften (ETG, TAEV, Stand und Regeln der Technik); Schutztechnik (Personenschutz).
+
+Bereich E-Mobilität und Nachhaltigkeit:
+
+Energiebedarf und Tarifgestaltung; Energieinhalte von fossilen Brenn- und Treibstoffen; Normverbrauchswerte und Reichweiten; Wirkungsgrad und Verluste.
 
 6. Semester – Kompetenzmodul 6:
 
@@ -580,9 +620,15 @@ Bereich Elektrotechnische Grundlagen
 
 Bereich Niederspannungstechnik
 
-- – Installationsbusse analysieren, planen und konfigurieren und damit elektrische Anlagen projektieren und prüfen;
+- – geeignete Methoden des Anlagenschutzes in der Haus- uns Gewerbeinstallation auswählen;
 
 - – Leitungen auf Strombelastbarkeit und Spannungsabfall entsprechend den gültigen Normen und Vorschriften bemessen und beurteilen.
+
+Bereich E-Mobilität und Nachhaltigkeit:
+
+- – geeignete Energiespeicher erklären;
+
+- – Lade- und Entladeverhalten von Akkumulatoren beurteilen.
 
 ### Lehrstoff:
 
@@ -592,7 +638,11 @@ Gleichstromtechnik (Schaltvorgänge im Gleichstromkreis).
 
 Bereich Niederspannungstechnik:
 
-Arten und Anwendungsbereiche von Installationsbussen; Ortsnetze (Niederspannungsverteilnetze, Gebäudeversorgung).
+Schutztechnik (Leitungsschutz, Erdung, Überspannungs- und Blitzschutz); Ortsnetze (Niederspannungsverteilnetze, Gebäudeversorgung).
+
+Bereich E-Mobilität und Nachhaltigkeit:
+
+Lade- und Entladekurven modellieren und grafisch darstellen; Arten und Charakteristika von Energiespeichern.
 
 IV. Jahrgang:
 
@@ -608,21 +658,29 @@ Bereich Niederspannungstechnik
 
 Bereich Mittel- und Hochspannungstechnik
 
-- – die Komponenten der Verteilung der elektrischen Energie, das Verhalten und den Schutz von Netzen in verschiedenen Betriebszuständen sowie die Funktionsweise und den Aufbau von Schaltanlagen und Schaltgeräten benennen;
+- – die Komponenten der Verteilung der elektrischen Energie und die Funktionsweise und den Aufbau von Schaltanlagen und Schaltgeräten benennen;
 
-- – Betriebsmittel von Mittel- und Hochspannungsanlagen auswählen und die Anlagen planen;
+- – Betriebsmittel von Mittel- und Hochspannungsanlagen auswählen;
 
 - – Lastflussberechnungen in Netzen durchführen und auswerten.
+
+Bereich E-Mobilität und Nachhaltigkeit:
+
+- – Ladestationen für E-Autos (Konzepte und Ladeleistung) analysieren.
 
 ### Lehrstoff:
 
 Bereich Niederspannungstechnik:
 
-Kompensation (Arten, Ziele).
+Messung und Verrechnung elektrischer Energie (Blindleistung); Kompensation (Arten, Ziele).
 
 Bereich Mittel- und Hochspannungstechnik:
 
-Kabel und Freileitungen (Aufbau, Einsatzbereiche, Kennwerte); Lastfluss (einfach und zweifach gespeiste Leitung, Prinzipien für Behandlung von vermaschten Netzen); Schaltanlagen, Schaltgeräte und Schaltvorgänge (Prinzipien, Kennwerte, Bauformen).
+Kabel und Freileitungen (Aufbau, Einsatzbereiche, Kennwerte); Lastfluss (einfach gespeiste Leitung); Schaltanlagen, Schaltgeräte und Schaltvorgänge (Prinzipien, Kennwerte, Bauformen).
+
+Bereich E-Mobilität und Nachhaltigkeit:
+
+Ladestationen für E-Autos (Prinzipien, Kennwerte und Bauformen); die Komponenten und der Aufbau von Ladestationen.
 
 8. Semester – Kompetenzmodul 8:
 
@@ -640,7 +698,7 @@ Bereich Mittel- und Hochspannungstechnik
 
 - – Kurzschlussstromberechnungen in Netzen durchführen und auswerten.
 
-Bereich Konventionelle Energieerzeugung
+Bereich Energieerzeugung
 
 - – die Möglichkeiten zur Energieerzeugung mit Wasserkraftwerken und thermischen Kraftwerken sowie deren Funktion beschreiben;
 
@@ -656,11 +714,11 @@ Spannungsqualität, EMV–Netzrückwirkungen (Ursachen und Wirkungen von Obersch
 
 Bereich Mittel- und Hochspannungstechnik:
 
-Kurzschlussstromberechnung, Grundlagen der Kurzschlussfestigkeit.
+Kurzschlussstromberechnung.
 
-Bereich Konventionelle Energieerzeugung:
+Bereich Energieerzeugung:
 
-Konventionelle Energieerzeugungsanlagen (Arten, Charakteristika).
+Energieerzeugungsanlagen (Arten, Charakteristika).
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -676,9 +734,7 @@ Bereich Erneuerbare Energie
 
 - – Anlagen zur Nutzung erneuerbarer Energie auswählen und einsetzen;
 
-- – Anlagen zur Nutzung erneuerbarer Energie vergleichen und hinsichtlich ihres energiewirtschaftlichen Einsatzes bewerten;
-
-- – die physikalischen und chemischen Methoden zur Speicherung elektrischer Energie vergleichen.
+- – Anlagen zur Nutzung erneuerbarer Energie vergleichen und hinsichtlich ihres energiewirtschaftlichen Einsatzes bewerten.
 
 Bereich Elektrische Energiesysteme
 
@@ -692,11 +748,11 @@ Bereich Elektrische Energiesysteme
 
 Bereich Erneuerbare Energie:
 
-Primärenergieträger (Arten, Charakteristika); Anlagen mit erneuerbaren Energien (Prinzipien, Eigenschaften).
+Primärenergieträger (Arten, Charakteristika); Anlagen mit erneuerbaren Energien (Prinzipien, Eigenschaften); Stromerzeugung (Gegenüberstellung von Großkraftwerken und dezentralen Anlagen; hybride Energietransportnetze).
 
 Bereich Elektrische Energiesysteme:
 
-Verbund- und Inselbetrieb (Netzregelung, ungestörter und gestörter Betrieb, dezentrale Energieeinspeisung); Komponenten der Netzleit- und Netzschutztechnik (Arten, Schutzziele); intelligente Stromnetze (Laststeuerung, Smart Grids); Energiespeicher (Arten, Anwendungsbereiche).
+Verbund- und Inselbetrieb (Netzregelung, ungestörter und gestörter Betrieb, dezentrale Energieeinspeisung); Komponenten der Netzleit- und Netzschutztechnik (Arten, Schutzziele); intelligente Stromnetze (Laststeuerung, Smart Grids).
 
 10. Semester:
 
@@ -712,11 +768,19 @@ Bereich Energiewirtschaft
 
 - – die gültigen Einspeise- bzw. Bezugsbedingungen und Tarife bei der Projektierung und Planung von Anlagen und Verbrauchern berücksichtigen.
 
+Bereich E-Mobilität und Nachhaltigkeit:
+
+- – die Grundprinzipien des nachhaltigen Wirtschaftens bewerten und den Ressourceneinsatz für die E-Mobilität abschätzen.
+
 ### Lehrstoff:
 
 Bereich Energiewirtschaft:
 
-Energieflüsse (Verbundnetze, Supergrids, regionaler und überregionaler Energieausgleich); Strommärkte, Tarifgestaltung, Einspeisebedingungen (Entwicklung, Marktliberalisierung, Strom als Ware).
+Energieflüsse (Verbundnetze, regionaler und überregionaler Energieausgleich); Strommärkte, Tarifgestaltung, Einspeisebedingungen (Entwicklung, Marktliberalisierung, Strom als Ware).
+
+Bereich E-Mobilität und Nachhaltigkeit:
+
+Begriffsdefinition (Nachhaltigkeit, Earth Overshoot Day); Ökologischer Fußabdruck von Mobilitätskonzepten (Individualverkehr versus öffentlichen Verkehr).
 
 ### 2. AUTOMATISIERUNGSTECHNIK
 
@@ -752,15 +816,27 @@ II. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Messtechnik
+Bereich Digitaltechnik
 
-- – die Prinzipien und Einsatzbereiche der Messtechnik beschreiben.
+- – die grundlegenden Elemente der kombinatorischen Logik erklären sowie deren Funktionen beschreiben;
+
+- – die Prinzipien von Zahlensystemen und Codes wiedergeben.
+
+Bereich Steuerungs- und Leittechnik
+
+- – die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären;
+
+- – Software für einfache steuerungstechnische Aufgaben erstellen.
 
 ### Lehrstoff:
 
-Bereich Messtechnik:
+Bereich Digitaltechnik:
 
-Grundbegriffe (Messprinzipien, Messabweichung, Auflösung, Empfindlichkeit, Messbereichserweiterung, Statistik, Kennwerte von Wechselgrößen, etc.); Messung elektrischer Größen (Strom, Spannung, Frequenz, Phasenwinkel, Leistung, Arbeit, Widerstand, Impedanz).
+Kombinatorische Logik (Schaltnetze); Zahlensysteme (Codierung, fehlererkennende, fehlerkorrigierende, einschrittige Codes).
+
+Bereich Steuerungs- und Leittechnik:
+
+SPS-Hardware (I/O-Beschaltung mit Dokumentation, Aufbau und Arbeitsweise); SPS-Software (SPS-Programmiersprachen nach IEC).
 
 4. Semester – Kompetenzmodul 4:
 
@@ -770,27 +846,23 @@ Die Schülerinnen und Schüler können im
 
 Bereich Messtechnik
 
+- – die Prinzipien und Einsatzbereiche der Messtechnik beschreiben;
+
 - – Funktion und Einsatzbereiche geeigneter Messgeräte für elektrische Größen erklären.
 
 Bereich Digitaltechnik
 
-- – die grundlegenden Elemente der kombinatorischen und sequentiellen Logik erklären sowie deren Funktionen beschreiben;
-
-- – die Prinzipien von Zahlensystemen und Codes wiedergeben;
-
-- – das Verhalten von Logikschaltungen analysieren sowie Fehler erkennen und beheben;
-
-- – Lösungskonzepte für konkrete digitale Aufgabenstellungen erarbeiten.
+- – die grundlegenden Elemente der sequentiellen Logik erklären sowie deren Funktionen beschreiben.
 
 ### Lehrstoff:
 
 Bereich Messtechnik:
 
-Digitale Messgeräte (Multimeter, Aufbau und Kenngrößen, Oszilloskop, Aufbau und Kenngrößen, Funktionsweise, Trigger, Tastteiler).
+Grundbegriffe (Messprinzipien, Messabweichung, Auflösung, Empfindlichkeit, Messbereichserweiterung, Statistik, Kennwerte von Wechselgrößen); Messung elektrischer Größen (Strom, Spannung, Frequenz, Phasenwinkel, Leistung, Arbeit, Widerstand, Impedanz); digitale Messgeräte (Multimeter, Aufbau und Kenngrößen, Oszilloskop, Aufbau und Kenngrößen, Funktionsweise, Trigger, Tastteiler).
 
 Bereich Digitaltechnik:
 
-Kombinatorische Logik (Schaltnetze, Boolsche Algebra); equentielle Logik (Schaltungsanalyse und Schaltungssynthese, Schaltwerke); Zahlensysteme (Codierung, fehlererkennende, fehlerkorrigierende, einschrittige Codes).
+Sequentielle Logik (Schaltungsanalyse und Schaltungssynthese, Schaltwerke).
 
 III. Jahrgang:
 
@@ -802,19 +874,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Steuerungs- und Leittechnik
 
-- – die Prinzipien von speicherprogrammierbaren Steuerungen und deren Komponenten erklären;
+- – Automatisierungssysteme visualisieren;
 
-- – Automatisierungssysteme aufbauen und visualisieren;
-
-- – Software für steuerungstechnische Aufgabenstellungen erstellen;
-
-- – Steuerungskonzepte für konkrete Aufgabenstellungen erarbeiten.
+- – Software für steuerungstechnische Aufgabenstellungen erstellen.
 
 ### Lehrstoff:
 
 Bereich Steuerungs- und Leittechnik:
 
-SPS-Hardware (Leistungsmerkmale und Auswahlkriterien, I/O-Beschaltung mit Dokumentation, dezentrale Peripherie, Aufbau und Arbeitsweise); SPS-Software (SPS-Programmiersprachen nach IEC); Visualisierung.
+SPS-Software (Programmierung und Visualisierung).
 
 6. Semester – Kompetenzmodul 6:
 
@@ -824,25 +892,25 @@ Die Schülerinnen und Schüler können im
 
 Bereich Messtechnik
 
-- – die Methoden der Signalumwandlung beschreiben;
+- – Sensoren beschreiben, auswählen und einsetzen;
 
-- – Messschaltungen mit geeigneten Messgeräten aufbauen, parametrieren und in Betrieb nehmen.
+- – Messschaltungen planen und simulieren.
 
 Bereich Steuerungs- und Leittechnik
 
 - – Aktoren beschreiben, auswählen und einsetzen;
 
-- – die Grundelemente einer pneumatischen Steuerung beschreiben.
+- – die Grundelemente einer elektro-pneumatischen Steuerung beschreiben.
 
 ### Lehrstoff:
 
 Bereich Messtechnik:
 
-ADC/DAC (Aliasing, verschiedene Verfahren, Kenngrößen); Messverstärker (Messwandler, Grundschaltungen und Anwendungen mit idealem OPV, Kenngrößen).
+Sensorik (Messkette, Normsignale, Messung nichtelektrischer Größen.
 
 Bereich Steuerungs- und Leittechnik:
 
-Aktorik (Grundlagen der Pneumatik, elektromechanische Aktoren).
+Aktorik (Grundlagen der Elektro-Pneumatik, Aktoren).
 
 IV. Jahrgang:
 
@@ -854,23 +922,21 @@ Die Schülerinnen und Schüler können im
 
 Bereich Messtechnik
 
-- – Messergebnisse auswerten, umwandeln und computerunterstützt weiterverarbeiten;
+- – die Methoden der Signalumwandlung beschreiben;
 
-- – Sensoren beschreiben, auswählen und einsetzen.
+- – Elemente der computerunterstützten Messtechnik beschreiben und auswählen.
 
 Bereich Steuerungs- und Leittechnik
 
-- – die MSRT-Komponenten einer Anlage anhand eines RI-Fließbildes auswählen und zuordnen;
+- – die MSRT-Komponenten einer Anlage anhand eines RI-Fließbildes zuordnen;
 
-- – Fehler in steuerungstechnischen Komponenten und Systemen suchen und beheben;
-
-- – Bussysteme der Automatisierungstechnik einsetzen.
+- – Bussysteme der Automatisierungstechnik beschreiben.
 
 ### Lehrstoff:
 
 Bereich Messtechnik:
 
-Computerunterstützte Messtechnik (Hard- und Software); Sensorik (Messkette, Normsignale, Messung nichtelektrischer Größen).
+ADC/DAC (Aliasing, verschiedene Verfahren, Kenngrößen); Messverstärker (Messwandler, Grundschaltungen und Anwendungen mit idealem OPV, Kenngrößen); Computerunterstützte Messtechnik (Hard- und Software).
 
 Bereich Steuerungs- und Leittechnik:
 
@@ -888,15 +954,11 @@ Bereich Steuerungs- und Leittechnik
 
 Bereich Regelungstechnik
 
-- – die Arbeitsweise analoger Regler erklären;
+- – die Arbeitsweise stetiger Regler erklären;
 
 - – die Komponenten eines Regelkreises im Zeit- und Frequenzbereich beschreiben;
 
-- – das dynamische Verhalten von Regelkreisen analysieren;
-
-- – Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten;
-
-- – Verfahren zur Streckenidentifikation einsetzen.
+- – Simulationsmodelle für Regelkreise aus Grundelementen erarbeiten.
 
 ### Lehrstoff:
 
@@ -906,7 +968,7 @@ Maschinensicherheit (Not-Halt, Verriegelungen, Anlagendokumentation, Normen, Vor
 
 Bereich Regelungstechnik:
 
-Analoge Regler (Prinzipien und Realisierung); Grundbegriffe (Regelkreis, Sprungantwort, Größen, Blockschaltbild); Regelkreiselemente (Beschreibung im Zeit- und Frequenzbereich, Identifikation von Regelstrecken); Reglerentwurf (Führungs- und Störübertragungsverhalten, Stabilität).
+Stetige Regler (Aufgabe und Arbeitsweise); Grundbegriffe (Regelkreis, Sprungantwort, Größen, Blockschaltbild); Regelkreiselemente (Beschreibung im Zeit- und Frequenzbereich, Identifikation von Regelstrecken).
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -918,15 +980,19 @@ Die Schülerinnen und Schüler können im
 
 Bereich Regelungstechnik
 
-- – Regelkreise entwerfen, parametrieren und in Betrieb nehmen;
+- – das dynamische Verhalten von Regelkreisen analysieren;
 
-- – die Arbeitsweise digitaler und unstetiger Regler erklären.
+- – Regelkreise für industrielle Anwendungen entwerfen und parametrieren;
+
+- – Verfahren zur Streckenidentifikation einsetzen;
+
+- – die Arbeitsweise stetiger, digitaler und unstetiger Regler erklären.
 
 ### Lehrstoff:
 
 Bereich Regelungstechnik:
 
-Digitale Regler (Algorithmen, Parametrierung); unstetige Regler.
+Reglerentwurf (Stabilität, Regelstrecken analysieren, Regler entwerfen und parametrieren); stetige Regler (Prinzipien und Realisierung); digitale Regler (Algorithmen, Parametrierung); unstetige Regler.
 
 10. Semester:
 
@@ -940,13 +1006,13 @@ Bereich Messtechnik
 
 Bereich Regelungstechnik
 
-- – Regelkreise für industrielle Anwendungen entwerfen, parametrieren und in Betrieb nehmen.
+- – Regelkreise für industrielle Anwendungen entwerfen und parametrieren.
 
 ### Lehrstoff:
 
 Bereich Messtechnik:
 
-EMV-Messtechnik (Kopplungsarten, Störungen, Störungsunterdrückung).
+EMV-Grundlagen (Kopplungsarten, Störungen, Störungsunterdrückung).
 
 Bereich Regelungstechnik:
 
@@ -972,6 +1038,18 @@ Bereich Elektromagnetismus
 
 - – die Induktionsvorgänge und die Kraftwirkungen in Magnetfeldern erklären.
 
+### Lehrstoff:
+
+Bereich Elektromagnetismus:
+
+Magnetische Felder, Feldverteilungen; magnetische Größen; magnetische Werkstoffe (dia-, para-, ferromagnetische Stoffe, Weicheisen, Dauermagnete); magnetischer Kreis (Ersatzschaltung, Analogie zum elektrischen Kreis); Kräfte und Energie im Magnetfeld (Kräfte zwischen Leitern, Kräfte an Grenzflächen); Induktionsvorgänge (zeitlich veränderliche Magnetfelder, Bewegungsspannung, Induktivitäten, Selbstinduktion, Gegeninduktion).
+
+4. Semester – Kompetenzmodul 4:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
 Bereich Betriebsumfeld elektrischer Maschinen
 
 - – die Bauformen, die Betriebsarten, die Schutzarten und die Kühlarten elektrischer Maschinen und Transformatoren auswählen;
@@ -982,41 +1060,29 @@ Bereich Betriebsumfeld elektrischer Maschinen
 
 - – das Leistungsschild elektrischer Maschinen und Transformatoren interpretieren.
 
+Bereich Grundlagen des Maschinenbaus
+
+- – die relevanten Grundlagen der Statik und Dynamik und Festigkeitslehre erklären;
+
+- – Berechnungen der Mechanik durchführen.
+
+Bereich Motoren und Generatoren
+
+- – einen allgemeinen Überblick über die wichtigsten elektrischen Maschinen geben.
+
 ### Lehrstoff:
-
-Bereich Elektromagnetismus:
-
-Induktionsvorgänge (zeitlich veränderliche Magnetfelder, Bewegungsspannung, Induktivitäten, Selbstinduktion, Gegeninduktion); Kräfte und Energie im Magnetfeld (Kräfte zwischen Leitern, Kräfte an Grenzflächen); magnetische Felder, Feldverteilungen; magnetische Größen; magnetische Werkstoffe (dia-, para-, ferromagnetische Stoffe, Weicheisen, Dauermagnete); magnetischer Kreis (Ersatzschaltung, Analogie zum elektrischen Kreis).
 
 Bereich Betriebsumfeld elektrischer Maschinen:
 
 Elektrische Ausrüstung von Maschinen, Motorschutz; Leistungsschildangaben; nationale und internationale Normen und Vorschriften (Betriebsarten, Schutzarten, Wärmeklassen, Kühlarten, Bauformen und Baugrößen); Verluste, Kühlung.
 
+Bereich Grundlagen des Maschinenbaus:
+
+Einfache Berechnungen der Mechanik; Grundlagen der Statik und Dynamik.
+
 Bereich Motoren und Generatoren:
 
 Überblick über die elektrischen Maschinen.
-
-4. Semester – Kompetenzmodul 4:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können im
-
-Bereich Grundlagen des Maschinenbaus
-
-- – die relevanten Grundlagen der Statik, Dynamik und Festigkeitslehre erklären;
-
-- – Berechnungen der Mechanik und Festigkeitslehre durchführen;
-
-- – die gebräuchlichen Arbeits- und Kraftmaschinen beschreiben;
-
-- – die Kennlinien von Arbeits- und Kraftmaschinen interpretieren.
-
-### Lehrstoff:
-
-Bereich Grundlagen des Maschinenbaus:
-
-Arbeits- und Kraftmaschinen (Übersicht); einfache Berechnungen der Mechanik und Festigkeitslehre; Fahrprofil, Fahrwiderstände; Grundlagen der Festigkeitslehre; Grundlagen der Statik und Dynamik.
 
 III. Jahrgang:
 
@@ -1026,6 +1092,16 @@ III. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
+Bereich Motoren und Generatoren
+
+- – den Aufbau, die Wirkungsweise und das Betriebsverhalten von Gleichstrommaschinen beschreiben;
+
+- – die Ersatzschaltbilder von Gleichstrommaschinen anwenden;
+
+- – die Kennlinien von Gleichstrommaschinen bewerten und interpretieren;
+
+- – die Methoden zur Steuerung von Gleichstrommaschinen und deren Vor- und Nachteile erklären.
+
 Bereich Transformator
 
 - – das Ersatzschaltbild und das Zeigerdiagramm des Transformators anwenden;
@@ -1034,13 +1110,13 @@ Bereich Transformator
 
 ### Lehrstoff:
 
-Bereich Transformator:
-
-Aufbau und Wirkungsweise; Bauformen; Betriebsverhalten von Transformatoren (Ersatzschaltbilder und Zeigerdiagramme, Belastung, Leerlauf, Kurzschluss); Drehstromtransformatoren (Schaltgruppen); Sonderformen von Transformatoren.
-
 Bereich Motoren und Generatoren:
 
-Gleichstrommaschine (Aufbau und Schaltungen).
+Gleichstrommaschine (Aufbau und Schaltungen, Drehzahlstellung, Anlassen, Bremsen, Betriebsverhalten von Motor und Generator).
+
+Bereich Transformator:
+
+Aufbau und Wirkungsweise; Bauformen; Betriebsverhalten von Transformatoren (Ersatzschaltbilder und Zeigerdiagramme, Belastung, Leerlauf, Kurzschluss).
 
 6. Semester – Kompetenzmodul 6:
 
@@ -1048,21 +1124,31 @@ Gleichstrommaschine (Aufbau und Schaltungen).
 
 Die Schülerinnen und Schüler können im
 
+Bereich Transformator
+
+- – den Aufbau eines Drehstromtransformators beschreiben;
+
+- – die gebräuchlichsten Schaltgruppen eines Drehstromtransformators beschreiben und anwenden;
+
+- – die Funktionsweise und Anwendung von Kleintransformatoren, Spartransformatoren und Messwandlern erklären.
+
 Bereich Motoren und Generatoren
 
-- – den Aufbau, die Wirkungsweise und das Betriebsverhalten von Gleichstrom- und Asynchronmaschinen beschreiben;
+- – den Aufbau, die Wirkungsweise und das Betriebsverhalten von Asynchronmaschinen beschreiben;
 
-- – die Ersatzschaltbilder von Gleichstrom- und Asynchronmaschinen anwenden;
+- – die Ersatzschaltbilder von Asynchronmaschinen anwenden;
 
-- – die Kennlinien von Gleichstrommaschinen bewerten und interpretieren;
-
-- – die Methoden zur Steuerung von Gleichstrom- und Asynchronmaschinen und deren Vor- und Nachteile erklären.
+- – die Methoden zur Steuerung von Asynchronmaschinen und deren Vor- und Nachteile erklären.
 
 ### Lehrstoff:
 
+Bereich Transformator:
+
+Drehstromtransformatoren (gebräuchlichste Schaltgruppen, Anwendungen); Sonderformen von Transformatoren (Kleintransformatoren, Spartransformator, Messwandler).
+
 Bereich Motoren und Generatoren:
 
-Asynchronmaschine (Drehfeld, Raumzeiger, Drehstromwicklungen, Betriebsverhalten, Ersatzschaltbild, Betriebsbereiche, Aufbau von Ständer, Läufer und Wicklungen); Gleichstrommaschine (Drehzahlstellung, Anlassen, Bremsen, Betriebsverhalten von Motor und Generator); Grundlage von Drehstrommaschinen.
+Grundlage von Drehstrommaschinen; Asynchronmaschine (Drehfeld, Raumzeiger, Drehstromwicklungen, Aufbau von Ständer, Läufer und Wicklungen, Betriebsverhalten, Ersatzschaltbild, Betriebsbereiche).
 
 IV. Jahrgang:
 
@@ -1080,7 +1166,9 @@ Bereich Motoren und Generatoren
 
 - – das Ersatzschaltbild der Synchronmaschine anwenden;
 
-- – die Methoden zur Steuerung von Synchronmaschinen und deren Vor- und Nachteile erklären.
+- – die Methoden zur Steuerung von Synchronmaschinen und deren Vor- und Nachteile erklären;
+
+- – das Betriebsverhalten der Asynchron- und Synchronmaschine im Bereich der Elektromobilität erklären.
 
 ### Lehrstoff:
 
@@ -1094,25 +1182,25 @@ Asynchronmaschine (Stromortskurve, Drehzahlstellung, Anlassen und Bremsen); Sync
 
 Die Schülerinnen und Schüler können im
 
+Bereich Motoren und Generatoren
+
+- – den Aufbau und die Funktion von Schrittmotor, Bürstenloser Gleichstrommaschine (BLDC) und Reluktanzmotor erklären.
+
 Bereich Angewandte Leistungselektronik
 
-- – periodische nichtsinusförmige Größen und deren Ursachen erklären;
+- – den Aufbau von Gleichrichter, Gleichstromsteller sowie deren Wirkungsweise und Betriebsverhalten erklären;
 
-- – Maßnahmen zur Reduzierung von Oberschwingungen auswählen und anwenden;
-
-- – die Arten von leistungselektronischen Schaltungen sowie deren Wirkungsweise und Betriebsverhalten erklären;
-
-- – die einschlägigen Vorschriften und Normen anwenden;
-
-- – leistungselektronische Komponenten auswählen und anwenden;
-
-- – die Spannungs- und Stromverläufe von leistungselektronischen Schaltungen analysieren.
+- – die grundlegenden Spannungs- und Stromverläufe von Gleichstromsteller und Gleichrichter analysieren.
 
 ### Lehrstoff:
 
+Bereich Motoren und Generatoren:
+
+Aufbau und Funktionsweise von Schrittmotoren, Bürstenlosen Gleichstrommaschinen (BLDC) und Reluktanzmotoren.
+
 Bereich Angewandte Leistungselektronik:
 
-Grundfunktionen von Stromrichtern (Gleichrichten, Wechselrichten, Umrichten); netzgeführte Stromrichter (Mittelpunktschaltungen, Brückenschaltungen, Umkehrstromrichter); nichtsinusförmige Vorgänge und deren Ursachen (nichtlineare Kennlinie, periodische Schaltvorgänge, Oberschwingungen); Wechselstrom- u. Drehstromsteller.
+Grundfunktionen von netzgeführten Stromrichtern (Gleichrichter, Wechselrichter, Gleichstromsteller); einfache Mittelpunktschaltungen und Brückenschaltungen (H-Brücke).
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -1122,13 +1210,19 @@ V. Jahrgang – Kompetenzmodul 9:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Motoren und Generatoren
-
-- – für verschiedene Einsatzfälle die geeignete Gleichstrommaschine, Asynchronmaschine oder Synchronmaschine auswählen.
-
 Bereich Angewandte Leistungselektronik
 
+- – den Aufbau und die grundlegende Funktionsweise von Wechsel- und Drehstromsteller sowie Pulswechselrichter erklären;
+
 - – den Aufbau und die Funktionsweise von selbstgeführten Stromrichtern erklären.
+
+Bereich Grundlagen des Maschinenbaus
+
+- – die gebräuchlichen Arbeits- und Kraftmaschinen beschreiben;
+
+- – die Kennlinien von Arbeits- und Kraftmaschinen interpretieren;
+
+- – die Fahrprofile berechnen und interpretieren und Fahrwiderstände richtig einfließen lassen.
 
 Bereich Elektrische Antriebssysteme
 
@@ -1136,17 +1230,21 @@ Bereich Elektrische Antriebssysteme
 
 - – Komponenten zu elektrischen Antrieben kombinieren und einsetzen;
 
-- – den stationären Betrieb von elektrischen Antriebssystemen analysieren.
+- – für verschiedene Einsatzfälle die geeignete Gleichstrommaschine, Asynchronmaschine oder Synchronmaschine auswählen.
 
 ### Lehrstoff:
 
 Bereich Angewandte Leistungselektronik:
 
-Selbstgeführte Stromrichter (Gleichstromsteller, Wechselrichter); Frequenzumrichter (Zwischenkreisumrichter, Pulsumrichter).
+Grundfunktionen von Wechselstrom-, Drehstromsteller und Pulswechselrichter; Selbstgeführte Stromrichter (Gleichstromsteller, Wechselrichter); Frequenzumrichter (Zwischenkreisumrichter, Pulsumrichter).
+
+Bereich Grundlagen des Maschinenbaus:
+
+Arbeits- und Kraftmaschinen (Übersicht); Fahrprofil, Fahrwiderstände.
 
 Bereich Elektrische Antriebssysteme:
 
-Komponenten eines Antriebssystems; typische Antriebskonfigurationen; Zusammenwirken von Antriebs- und Arbeitsmaschinen (Arbeitspunkt, Stabilität).
+Komponenten eines Antriebssystems; typische Antriebskonfigurationen (Industrieantriebe und Antriebe für die Elektromobilität).
 
 10. Semester:
 
@@ -1156,13 +1254,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Elektrische Antriebssysteme
 
+- – den stationären Betrieb elektrischer Antriebssysteme analysieren;
+
 - – die Antriebssysteme im Bereich der Elektromobilität erklären.
 
 ### Lehrstoff:
 
 Bereich Elektrische Antriebssysteme:
 
-Elektromobilität (Hybridantriebe, Elektrofahrzeuge, Bahnantriebe).
+Zusammenwirken von Antriebs- und Arbeitsmaschinen (Arbeitspunkt, Stabilität); Elektromobilität (Hybridantriebe, Elektrofahrzeuge, Bahnantriebe).
 
 ### 4. INDUSTRIEELEKTRONIK
 
@@ -1180,13 +1280,23 @@ Bereich Bauelemente
 
 - – anhand von Datenblättern Bauelemente auswählen;
 
-- – Bauelemente für elektronische Schaltungen dimensionieren.
+- – Bauelemente für elektronische Schaltungen dimensionieren;
+
+- – den Aufbau und die Wirkungsweise einer Solarzelle erklären und das Ersatzschaltbild sowie die Kennlinien darstellen.
+
+Bereich Schaltungstechnik
+
+- – Verfahren und Vorschriften zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten erklären.
 
 ### Lehrstoff:
 
 Bereich Bauelemente:
 
-Bauelemente (passive und aktive Bauelemente); Halbleitergrundlagen (Leitungsmechanismen, Aufbau von Halbleitern); integrierte Bauelemente (Aufbau und Funktion).
+Bauelemente (passive und aktive Bauelemente); Halbleitergrundlagen (Leitungsmechanismen, Aufbau von Halbleitern); Solarzelle.
+
+Bereich Schaltungstechnik:
+
+Leiterplattenentwurf und Fertigungsverfahren, Entwurf von Baugruppen und Geräten mit besonderer Berücksichtigung der Anforderungen der Leistungselektronik (Spannungen, Ströme, thermisches Verhalten).
 
 6. Semester – Kompetenzmodul 6:
 
@@ -1194,29 +1304,17 @@ Bauelemente (passive und aktive Bauelemente); Halbleitergrundlagen (Leitungsmech
 
 Die Schülerinnen und Schüler können im
 
-Bereich Analoge Grundschaltungen
+Bereich elektronische Grundschaltungen
 
-- – analoge Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen;
+- – Schaltungen zur Stabilisierung bzw. Anpassung der Spannung für digitale Systeme auswählen, dimensionieren und in Bezug auf Energieeffizienz bewerten;
 
-- – analoge Schaltungen simulieren und deren Ergebnisse interpretieren;
-
-- – das Betriebsverhalten von analogen Schaltungen analysieren.
-
-Bereich Schaltungstechnik
-
-- – verschiedene Verfahren und Vorschriften zur Herstellung von Leiterplatten, elektronischen Baugruppen und Geräten erklären;
-
-- – elektronische Schaltungen thermisch dimensionieren.
+- – digitale Interfaceschaltungen beschreiben, auswählen und anwenden.
 
 ### Lehrstoff:
 
-Bereich Analoge Grundschaltungen:
+Bereich elektronische Grundschaltungen:
 
-Gleichrichterschaltungen (Aufbau und Funktion, Glättung, Stabilisierung); Simulationssoftware (Einsatz von Simulationssoftware); Transistoren (Transistor als Schalter, Transistor als Verstärker).
-
-Bereich Schaltungstechnik:
-
-Bauelemente (Kühlung von Bauelementen); Baugruppen und Geräte (Verfahren zur Fertigung elektronischer Baugruppen und Geräte); Stabilisierung (Stabilisierungsschaltungen und Glättung).
+Analoge Netzgeräte, Stabilisierungsschaltungen (Parallel- und Serienstabilisierung), Festspannungsregler; Thermische Auslegung; Interfaceschaltungen zu mikroelektronischen Systemen; einfache Filter zur Erzeugung analoger Signale aus digital modulierten Signalen.
 
 IV. Jahrgang:
 
@@ -1226,19 +1324,27 @@ IV. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Digitale Grundschaltungen
+Bereich Komponenten der Leistungselektronik
 
-- – digitale Grundschaltungen dimensionieren, deren Funktionsweise erklären und typische Anwendungsgebiete benennen;
+- – den Aufbau, die Kennlinien und die Funktionsweise von leistungselektronischen Bauelementen beschreiben und diese anhand von Datenblättern auswählen;
 
-- – digitale Schaltungen analysieren, simulieren und deren Ergebnisse interpretieren;
+- – Schaltungen der Leistungselektronik erklären und analysieren.
 
-- – Schaltungen mit programmierbarer Logik entwerfen und einsetzen.
+Bereich Schaltungstechnik
+
+- – die Eigenschaften und Funktion von Operationsverstärkern beschreiben;
+
+- – Operationsverstärkerschaltungen erklären, entwerfen und dimensionieren.
 
 ### Lehrstoff:
 
-Bereich Digitale Grundschaltungen:
+Bereich Komponenten der Leistungselektronik:
 
-Logikfamilien und deren Eigenschaften; Logikgatter (Aufbau und Wirkungsweise); Pegelanpassung (Interfaceschaltungen, Signalpegel, Ausgangs- und Verlustleistung); programmierbare Logik (Aufbau und Eigenschaften, Entwicklungsumgebungen zur programmierbaren Logik); Rechenschaltungen der Digitaltechnik.
+Bauteile der Leistungselektronik; Konzeption von Treiberstufen; Analyse des transienten Schaltverhaltens.
+
+Bereich Schaltungstechnik:
+
+Differenzverstärker; Operationsverstärkerschaltungen (lineare Operationsverstärkerschaltungen, nichtlineare Operationsverstärkerschaltungen); Quellen (Spannungsquellen, Stromquellen).
 
 8. Semester – Kompetenzmodul 8:
 
@@ -1246,29 +1352,19 @@ Logikfamilien und deren Eigenschaften; Logikgatter (Aufbau und Wirkungsweise); P
 
 Die Schülerinnen und Schüler können im
 
-Bereich Komponenten der Leistungselektronik
+Bereich EMV leistungselektronischer Systeme
 
-- – den Aufbau, die Kennlinien und die Funktionsweise von leistungselektronischen Bauelementen beschreiben und diese anhand von Datenblättern auswählen;
+- – nichtsinusförmige Signale beschreiben und deren Entstehung erklären;
 
-- – Schaltungen der Leistungselektronik simulieren und deren Ergebnisse interpretieren;
+- – Kopplungsmechanismen zwischen Systemen benennen und erklären;
 
-- – transiente Vorgänge an Halbleiterbauelementen analysieren.
-
-Bereich Schaltungstechnik
-
-- – Operationsverstärkerschaltungen entwerfen und dimensionieren;
-
-- – Strom- und Spannungsquellen dimensionieren.
+- – Entstörmaßnahmen und Entwurfsregeln benennen und diese anwenden.
 
 ### Lehrstoff:
 
-Bereich Komponenten der Leistungselektronik:
+Bereich EMV leistungselektronischer Systeme:
 
-Leistungselektronik (Schaltverhalten, Bauelemente).
-
-Bereich Schaltungstechnik:
-
-Operationsverstärkerschaltungen (lineare Operationsverstärkerschaltungen, nichtlineare Operationsverstärkerschaltungen); Quellen (Spannungsquellen, Stromquellen).
+Nichtsinusförmige Größen, Ursachen und Auswirkungen; Transiente Schaltvorgänge; Kopplungsmechanismen (leitungsgebunden, leitungsungebunden); Vorschriften der Elektromagentischen Verträglichkeit; Entstörmaßnahmen (Netzfilter, Schirmung) EMV-gerechter Leiterplattenentwurf, Gehäuse-, Anschluss- und Abschirmtechniken.
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -1278,25 +1374,19 @@ V. Jahrgang – Kompetenzmodul 9:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Komponenten der Leistungselektronik
+Bereich Leistungselektronik für energieeffiziente Systeme
 
-- – die Prinzipien von Netzteilen erklären und diese entsprechend ihrer Einsatzbereiche auswählen.
+- – die Prinzipien von Netzteilen erklären und diese entsprechend ihrer Einsatzbereiche auswählen;
 
-Bereich Schaltungstechnik
+- – Leistungsverstärkerschaltungen erklären und dimensionieren;
 
-- – Schaltungen zur Filterung, Impuls- und Schwingungserzeugung auswählen und dimensionieren;
-
-- – Leistungsverstärkerschaltungen erklären und dimensionieren.
+- – Managementschaltungen für elektrische Energiespeicher erklären und dimensionieren.
 
 ### Lehrstoff:
 
-Bereich Komponenten der Leistungselektronik:
+Bereich Leistungselektronik für energieeffiziente Systeme:
 
-Netzteile (lineare Netzteile, getaktete Netzteile).
-
-Bereich Schaltungstechnik:
-
-Filterschaltungen (Aufbau und Eigenschaften); Signalerzeugung (Schaltungen zur Signalerzeugung).
+Getaktete Netzteile, digitale Leistungsverstärker, Batteriemanagementsysteme zur nachhaltigen Energiespeicherung in der Antriebstechnik und Energieversorgung.
 
 10. Semester:
 
@@ -1304,29 +1394,91 @@ Filterschaltungen (Aufbau und Eigenschaften); Signalerzeugung (Schaltungen zur S
 
 Die Schülerinnen und Schüler können im
 
-Bereich Schaltungstechnik
+Bereich Leistungselektronik für energieeffiziente Systeme
 
-- – Vorschriften zur elektromagnetischen Verträglichkeit interpretieren und anwenden.
+- – Verfahren zur Energieumwandlung in Solaranlagen erklären und dimensionieren;
 
-Bereich Übertragungstechnik
-
-- – die verschiedenen Modulationsverfahren beschreiben;
-
-- – die Grundlagen der Leitungstheorie erklären.
+- – unterschiedliche Topologien in Solaranlagen bewerten.
 
 ### Lehrstoff:
 
-Bereich Schaltungstechnik:
+Bereich Leistungselektronik für energieeffiziente Systeme:
 
-Elektromagnetische Verträglichkeit (Schaltungsdesign, Beeinflussung und Gegenmaßnahmen).
+Freilaufdioden (Abschattungseffekte); String- und Modulwechselrichter; Anbindung an Speicher und Netze.
 
-Bereich Übertragungstechnik:
+### 5. FACHSPEZIFISCHE INFORMATIONSTECHNIK
 
-Leitungstheorie (Kenngrößen); Modulationsverfahren (analoge und digitale Modulationsverfahren).
+I. Jahrgang (1. und 2. Semester):
 
-### 5. ANGEWANDTE INFORMATIK UND FACHSPEZIFISCHE INFORMATIONSTECHNIK
+### Bildungs- und Lehraufgabe:
 
-Bildungs- und Lehraufgaben und Lehrinhalte der ersten beiden Jahrgänge siehe Gegenstand „Angewandte Informatik“ Anlage 1.
+Die Schülerinnen und Schüler können im
+
+Bereich Angewandte Informatik
+
+- – Anwendersoftware für konkrete Aufgabenstellungen einsetzen;
+
+- – Webbasierte Tools für teamorientierte Prozesse anwenden;
+
+- – Anwenderdaten sichern und gezielt wiederherstellen.
+
+Bereich Programmierung
+
+- – die grundlegende Sprachsyntax fachspezifischer Programmiersprachen einsetzen;
+
+- – Konstanten, Variablen, Kontrollstrukturen in einer fachspezifischen Programmiersprache anwenden.
+
+### Lehrstoff:
+
+Bereich Angewandte Informatik:
+
+Grundlagen von aktuellen Betriebssystemen; Anwendersoftware, Internetdienste; sicherheitsrelevante Netzwerkeinstellungen; Sicherungsprozesse (Backup, Restore, Recovery).
+
+Bereich Programmierung:
+
+Sprachkonzepte, Syntaxregeln; einfache Programmierbeispiele; Softwaredokumentation.
+
+II. Jahrgang:
+
+3. Semester – Kompetenzmodul 3:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Programmierung
+
+- – komplexe Datenstrukturen erklären und anwenden;
+
+- – komplexe Kontrollstrukturen erklären und anwenden;
+
+- – Funktionen erstellen und im Programm verwenden.
+
+### Lehrstoff:
+
+Bereich Programmierung:
+
+Komplexe Kontroll- und Datenstrukturen, Funktionen.
+
+4. Semester – Kompetenzmodul 4:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Programmierung
+
+- – Ablaufalgorithmen entwerfen und Berechnungsschritte systematisch angeben;
+
+- – Strukturen, Pointer und Zeichenketten in einer fachspezifischen Programmiersprache einsetzen;
+
+- – die Grundstrukturen objektorientierter Programmierung kennen.
+
+### Lehrstoff:
+
+Bereich Programmierung:
+
+Programm- und Datenstrukturen; Klassen und Objekte; Softwareengineering.
 
 III. Jahrgang:
 
@@ -1336,23 +1488,15 @@ III. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Bussysteme
+Bereich Embedded Systems
 
-- – Übertragungsmedien beschreiben, analysieren und auswählen.
-
-Bereich Netzwerktechnik
-
-- – strukturierte Netzwerke projektieren.
+- – Mikrocontroller und einfache Peripheriekomponenten beschreiben, konfigurieren und einsetzen.
 
 ### Lehrstoff:
 
-Bereich Bussysteme:
+Bereich Embedded Systems:
 
-Leitungscodes (elektrische Eigenschaften, Fehlertoleranz); Übertragungsmedien für Netzwerke.
-
-Bereich Netzwerktechnik:
-
-ISO/OSI–Modell; Netzwerke – Ethernet (Verfahren); Netzwerkkomponenten (aktive und passive Komponenten); strukturierte Verkabelung.
+Grundlagen der Mikroprozessoren und Mikrocontroller, Datenspeicher, Mikrocontroller Hardware-Funktionsblöcke.
 
 6. Semester – Kompetenzmodul 6:
 
@@ -1372,13 +1516,13 @@ Bereich Programmierung
 
 - – programmbegleitende Dokumentationen erstellen;
 
-- – erstellte Software in Entwicklungsumgebungen simulieren und debuggen.
+- – erstellte Software in Entwicklungsumgebungen debuggen.
 
 ### Lehrstoff:
 
 Bereich Embedded Systems:
 
-Grundlagen der Mikroprozessoren und Mikrocontroller, Datenspeicher; Mikrocontroller Hardware – Funktionsblöcke.
+Grundlagen der Mikroprozessoren und Mikrocontroller, Datenspeicher; Mikrocontroller Hardware– Funktionsblöcke.
 
 Bereich Programmierung:
 
@@ -1392,25 +1536,25 @@ IV. Jahrgang:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Bussysteme
+Bereich Programmierung
 
-- – die technischen Eigenschaften industrieller Bussysteme und deren Protokolle erklären;
-
-- – Komponenten mit Hilfe von Standardschnittstellen und Bussystemen verbinden und in Betrieb nehmen.
+- – Komponenten mit Hilfe von Standardschnittstellen verbinden und in Betrieb nehmen.
 
 Bereich Embedded Systems
+
+- – Mikrocontroller und erweiterte Peripheriekomponenten beschreiben, konfigurieren und einsetzen;
 
 - – Echtzeitbetriebssysteme beschreiben.
 
 ### Lehrstoff:
 
-Bereich Bussysteme:
+Bereich Programmierung:
 
-Busprotokolle; Feldbussysteme (Arten, Eigenschaften, Anwendung); Industrial Ethernet; Schnittstellen (Eigenschaften, Standards); Zugriffsverfahren.
+Schnittstellen zu externen Komponenten entwickeln.
 
 Bereich Embedded Systems:
 
-Echtzeitfähige Systeme (Realtime).
+Erweiterte Peripheriekomponenten von Mikrocontrollern; echtzeitfähige Systeme (Realtime).
 
 8. Semester – Kompetenzmodul 8:
 
@@ -1418,9 +1562,15 @@ Echtzeitfähige Systeme (Realtime).
 
 Die Schülerinnen und Schüler können im
 
+Bereich Bussysteme
+
+- – Übertragungsmedien beschreiben, analysieren und auswählen;
+
+- – die technischen Eigenschaften industrieller Bussysteme und deren Protokolle erklären.
+
 Bereich Netzwerktechnik
 
-- – Methoden zur Datensicherung anwenden;
+- – strukturierte Netzwerke beschreiben;
 
 - – sichere Datenverbindungen beschreiben und einrichten.
 
@@ -1430,13 +1580,17 @@ Bereich Programmierung
 
 ### Lehrstoff:
 
+Bereich Bussysteme:
+
+Leitungscodes (elektrische Eigenschaften, Fehlertoleranz); Übertragungsmedien für Netzwerke; Busprotokolle; Feldbussysteme (Arten, Eigenschaften, Anwendungen); Industrial Ethernet; Schnittstellen (Eigenschaften, Standards); Zugriffsverfahren.
+
 Bereich Netzwerktechnik:
 
-Firewalls; Netzwerkdienste (Namensauflösung, Dateiserver); Sicherungsprozesse (Backup, Restore, Recovery); Übertragungsprotokolle (gesicherte und ungesicherte Protokolle).
+Firewalls; Netzwerkdienste (Namensauflösung, Dateiserver); Übertragungsprotokolle (gesicherte und ungesicherte Protokolle).
 
 Bereich Programmierung:
 
-Erstellung fachspezifischer Applikationen; Peripherieanbindung und Datenaustausch; statische Webseiten (HTML).
+Komponenten für Bussysteme; Erstellung fachspezifischer Applikationen; Peripherieanbindung und Datenaustausch; dynamische Webseiten.
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -1445,14 +1599,6 @@ V. Jahrgang – Kompetenzmodul 9:
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
-
-Bereich Embedded Systems
-
-- – Echtzeitbetriebssysteme einsetzen.
-
-Bereich Netzwerktechnik
-
-- – Internetdienste einsetzen.
 
 Bereich Programmierung
 
@@ -1472,17 +1618,9 @@ Bereich Prozessdatentechnik
 
 ### Lehrstoff:
 
-Bereich Embedded Systems:
-
-Echtzeitfähige Systeme (Anwendung von Echtzeitsystemen).
-
-Bereich Netzwerktechnik:
-
-Authentifizierung, Digitale Signatur, Verschlüsselung.
-
 Bereich Programmierung:
 
-Grundlagen objektorientierte Programmierung (Klassen, Objekte, Methoden, Vererbung).
+Grundlagen objektorientierte Programmierung (Klassen, Objekte, Methoden).
 
 Bereich Prozessdatentechnik:
 
@@ -1494,21 +1632,23 @@ Grundlagen Datenbanken (Arten, Zugriffe); Visualisierung.
 
 Die Schülerinnen und Schüler können im
 
-Bereich Verteilte Systeme
+Bereich Embedded Systems
 
-- – Client-Server Systeme und deren Eigenschaften erläutern;
+- – Betriebsmittel an das Internet anbinden.
 
-- – Methoden zum Datenaustausch zwischen Applikationen erklären;
+Bereich Netzwerktechnik
 
-- – Verfügbarkeit und Systemzustände analysieren;
-
-- – die Begriffe Virtualisierung und Ausfallsicherheit und deren Anwendung erklären.
+- – Internetdienste einsetzen.
 
 ### Lehrstoff:
 
-Bereich Verteilte Systeme:
+Bereich Embedded Systems:
 
-Ausfallsicherheit; Client-Server-Systeme (Anwendungen); Verfügbarkeit; Virtualisierung (Server, Desktop).
+IoT (Internet of Things), Smart Devices mit Internetanbindung, IoT-Plattform; echtzeitfähige Systeme (Anwendung von Echtzeitsystemen).
+
+Bereich Netzwerktechnik:
+
+Authentifizierung, Digitale Signatur, Verschlüsselung.
 
 ### 6. COMPUTERGESTÜTZTE PROJEKTENTWICKLUNG
 
@@ -1654,7 +1794,7 @@ Gegenstandsübergreifende Projekte zu den Lehrinhalten der fachtheoretischen Geg
 
 Bereich Projektmanagement:
 
-Grundlagen des Projektmanagements (Planung, Ablauf, Dokumentation).
+Grundlagen des Projektmanagements (Planung, Ablauf, Dokumentation, Building Information Modeling).
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -1734,13 +1874,13 @@ Bereich Laborbetrieb
 
 - – Messungen auswerten und Protokolle verfassen;
 
-- – Gefahren beim Umgang mit rotierenden Maschinen einschätzen sowie potentielle Gefahrensituationen sicher erkennen und soweit als möglich vermeiden;
+- – Gefahren beim Umgang mit rotierenden Maschinen einschätzen sowie potentielle Gefahrensituationen sicher erkennen und soweit wie möglich vermeiden;
 
 - – Messungen händisch und mit Computerunterstützung durchführen sowie die Messwerte protokollieren;
 
 - – Messungen effizient und sicherheitsbewusst durchführen;
 
-- – Gefahren beim Umgang mit gefährlichen Spannungen und Strömen einschätzen sowie solche potentielle Gefahrensituationen sicher erkennen und soweit als möglich vermeiden;
+- – Gefahren beim Umgang mit gefährlichen Spannungen und Strömen einschätzen sowie solche potentielle Gefahrensituationen sicher erkennen und soweit wie möglich vermeiden;
 
 - – geeignete Messgeräte auswählen und bedienen;
 
@@ -1766,7 +1906,7 @@ Die Schülerinnen und Schüler können
 
 ### Lehrstoff aller Bereiche:
 
-Werkstättenbetrieb und Werkstättenordnung; Sicherheitsunterweisung; Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
+Werkstättenbetrieb und Werkstättenordnung; Dokumentation, Sicherheitsunterweisung; Einschulung; Qualitätsprüfung und Qualitätssicherung; Pflege von Werkzeugen, Maschinen und Geräten; Recycling.
 
 Herstellung eines oder mehrerer facheinschlägiger Produkte und Durchführung von Wartungs- oder Instandsetzungsarbeiten auf Projektbasis unter Berücksichtigung unterschiedlicher Bearbeitungstechniken, Materialien und Prüfverfahren.
 
@@ -1777,6 +1917,14 @@ I. Jahrgang (1. und 2. Semester):
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
+
+Bereich Industrieelektronik und Fachspezifische Informationstechnik
+
+– PC-Systeme konfektionieren und in Betrieb nehmen;
+
+- grundlegende Komponenten der Netzwerktechnik in Betrieb nehmen;
+
+- Netzwerkverkabelungen herstellen und prüfen.
 
 Bereich Werkstättenbetrieb
 
@@ -1790,15 +1938,15 @@ Bereich Werkstättenbetrieb
 
 Bereich Industrieelektronik und Fachspezifische Informationstechnik:
 
-Werkstätte „Computertechnik“ (Inbetriebnahme von PC Systemen).
+Werkstätte „Computertechnik“ (Hardware und Software von Rechnersystemen, Grundlagen Netzwerktechnik, Netzwerkverkabelung und Netzwerkverbindungen herstellen).
 
 Bereich Werkstättenbetrieb:
 
 Werkstätte „Mechanische Grundausbildung für Elektrotechnik“ (manuelle Fertigkeiten der Werkstoffbearbeitung, grundlegende maschinelle Bearbeitung facheinschlägiger Werkstoffe, Umsetzung einfacher Werkzeichnungen, Messen).
 
-Werkstätte „Elektroinstallation 1“ (elektrische Standardkomponenten, ein- und mehrdrähtige Leitungen, Klemm- und Pressverbindungstechniken, Grundschaltungen der Elektroinstallation).
+Werkstätte „Elektroinstallation“ (elektrische Standardkomponenten, ein- und mehrdrähtige Leitungen, Klemm- und Pressverbindungstechniken, Grundschaltungen der Elektroinstallation).
 
-Werkstätte „Elektronik 1“ (Bauteilerkennung und Bestimmung, Löten, Widerstandsnetzwerke, Strom-, Spannungs- und Widerstandsmessung).
+Werkstätte „Elektronik“ (Bauteilerkennung und Bestimmung, Löten, Aufbau und Inbetriebnahme einfacher elektronischer Schaltungen, Messung elektrischer Größen, Strom-, Spannungs- und Widerstandsmessung).
 
 II. Jahrgang:
 
@@ -1810,13 +1958,15 @@ Die Schülerinnen und Schüler können im
 
 Bereich Industrieelektronik und Fachspezifische Informationstechnik
 
-- – einfache Leiterplattenlayouts erstellen, optimieren und Printplatten herstellen;
+- – einfache Leiterplatten herstellen;
 
-- – Komponenten von Gehäusesystemen unter Verwendung von Werkzeugmaschinen herstellen und Gehäusesysteme zusammenbauen;
+- – Komponenten von Gehäusesystemen herstellen und Gehäusesysteme zusammenbauen;
 
 - – thermische Verbindungen unter Anwendung verschiedener Verfahrenstechniken und unterschiedlicher Materialien herstellen;
 
 - – unterschiedliche Kunststoffe manuell und maschinell verarbeiten;
+
+- – einfache digitale Systeme programmieren;
 
 - – einfache elektronische Schaltungen mit aktiven und passiven Bauteilen aufbauen und testen.
 
@@ -1826,7 +1976,7 @@ Bereich Antriebstechnik
 
 Bereich Automatisierungstechnik
 
-- – Schütz- und Relaissteuerungen nach Schaltplänen aufbauen, verdrahten und auf Funktion überprüfen.
+- – Schütz- und Relaissteuerungen nach Schaltplänen aufbauen, verdrahten und auf Funktion überprüfen, sowie einfache SPS programmieren.
 
 Bereich Energiesysteme
 
@@ -1836,7 +1986,9 @@ Bereich Energiesysteme
 
 - – Haupt- und Steuerstromkreise aufbauen;
 
-- – Elektroverteiler nach Schaltplänen bestücken, verdrahten und auf Funktion prüfen.
+- – Elektroverteiler nach Schaltplänen bestücken, verdrahten und auf Funktion prüfen;
+
+- – Smart Building Systeme aufbauen, programmieren und in Betrieb nehmen.
 
 ### Lehrstoff:
 
@@ -1844,11 +1996,11 @@ Bereich Industrieelektronik und Fachspezifische Informationstechnik:
 
 Werkstätte „Produktions- und Kunststofftechnik“ (thermische Verbindungs- und Verfahrenstechnik, Geräte- und Gehäusebau, Bearbeitung von Kunststoffen).
 
-Werkstätte „Elektronik 2“ (Aufbau und Inbetriebnahme von elektronischen Schaltungen, Leiterplattenfertigung, Fehlersuche und -behebung).
+Werkstätte „Digitalisierung 1“ (Aufbau und Inbetriebnahme von elektronischen Schaltungen, Leiterplattenfertigung, Fehlersuche und -behebung, Programmierung und Entwicklung von einfachen digitalen Systemen).
 
 Bereich Antriebstechnik:
 
-Werkstätte „Elektrische Maschinen und Geräte“ (Arbeiten an elektrischen Maschinen und Geräten, Fehlersuche und Instandsetzung, Wartung von elektrischen Maschinen und Geräten).
+Werkstätte „Elektrische Maschinen und Geräte“ (Arbeiten an elektrischen Maschinen und Geräten, Prüfen und Instandsetzung, Wartung von elektrischen Maschinen und Geräten).
 
 Bereich Automatisierungstechnik:
 
@@ -1856,7 +2008,7 @@ Werkstätte „Steuerungstechnik 1“ (verbindungsprogrammierte Steuerungen, Ans
 
 Bereich Energiesysteme:
 
-Werkstätte „Elektroinstallation 2“ (Unterputz- und Feuchtrauminstallation, Elektroverteilerbau, Kleinspannungsanlagen).
+Werkstätte „Smart Building 1“ (Elektroverteilerbau, Arbeiten mit Smart Home Komponenten).
 
 III. Jahrgang:
 
@@ -1868,7 +2020,7 @@ Die Schülerinnen und Schüler können im
 
 Bereich Industrieelektronik und Fachspezifische Informationstechnik
 
-- – Prototypen mit elektronischen und elektrischen Komponenten herstellen;
+- – Prototypen mit elektronischen und elektrischen Komponenten herstellen und programmieren;
 
 - – fachspezifische Prototypen fertigen und in Betrieb nehmen;
 
@@ -1882,6 +2034,14 @@ Bereich Automatisierungstechnik
 
 - – mit pneumatischen Komponenten Schalt- und Steuerkreise aufbauen und auf Funktion überprüfen.
 
+Bereich Energiesysteme
+
+- – Niederspannungsanlagen und Komponenten der erneuerbaren Energie unter Beachtung der gültigen Normen und Vorschriften installieren und in Betrieb nehmen;
+
+- – elektrische Betriebsmittel fachgerecht einsetzen und überprüfen;
+
+- – Fehlersuche und Instandsetzung, Schalt- und Installationspläne lesen und umsetzen.
+
 Bereich Werkstättenbetrieb
 
 - – produktspezifische Kalkulationen durchführen;
@@ -1894,9 +2054,9 @@ Bereich Werkstättenbetrieb
 
 Bereich Industrieelektronik und Fachspezifische Informationstechnik:
 
-Werkstätte „Gebäude- und Hausleittechnik 1“ (Installationsbus anschließen und konfigurieren, Aufbau und Inbetriebnahme von Komponenten von elektrischen Heizungs-, Lüftungs- und Klimasystemen, Aufbau und Inbetriebnahme von Alarm-, Video- und Brandmeldeanlagen, Zutritts- und Zeiterfassungssysteme).
+Werkstätte „Smart Building 2“ (Installationsbus anschließen und konfigurieren, Aufbau und Inbetriebnahme von Komponenten von elektrischen Heizungs-, Lüftungs- und Klimasystemen, Aufbau und Inbetriebnahme von Gebäudeautomatisierungssystemen).
 
-Werkstätte „Elektronik 3“ (Aufbau, Prüfung und Inbetriebnahme von Baugruppen der Industrieelektronik unter Berücksichtigung der gesetzlichen Vorschriften und der elektromagnetischen Verträglichkeit, Leiterplattendesign, manuelle und maschinelle Fertigung von Prototypen von elektrischen und elektronischen Komponenten).
+Werkstätte „Digitalisierung 2“ (Aufbau, Prüfung und Inbetriebnahme von Baugruppen der Prozessautomatisierung (Antriebs- und Messtechnik), komplexe digitale Komponenten zu Systemen verbinden und programmieren).
 
 Bereich Automatisierungstechnik:
 
@@ -1906,7 +2066,7 @@ Werkstätte „Steuerungstechnik 2“ (Aufbau, Inbetriebnahme und Überprüfung 
 
 Bereich Energiesysteme:
 
-Werkstätte „Elektroinstallation 3“ (Installation und Inbetriebnahme von Niederspannungsanlagen unter Beachtung der gültigen Normen und Vorschriften, elektrische Betriebsmittel fachgerecht einsetzen und überprüfen, Fehlersuche und Instandsetzung, Schalt- und Installationspläne lesen und umsetzen).
+Werkstätte „Elektroinstallation und erneuerbare Energie“ (Installation und Inbetriebnahme von Niederspannungsanlagen und Komponenten der erneuerbaren Energie unter Beachtung der gültigen Normen und Vorschriften, elektrische Betriebsmittel fachgerecht einsetzen und überprüfen, Fehlersuche und Instandsetzung, Schalt- und Installationspläne lesen und umsetzen).
 
 Bereich Werkstättenbetrieb:
 
@@ -1932,13 +2092,17 @@ Bereich Antriebstechnik
 
 - – Antriebssteuerungen der Anwendung entsprechend einsetzen.
 
-Bereich Energiesysteme
+Bereich Automatisierungstechnik
+
+- – automatisierte Anlagen unter Berücksichtigung der Maschinensicherheit aufbauen, in Betrieb nehmen und überprüfen.
+
+Bereich Energiesysteme und Infrastruktur der Elektromobilität
 
 - – Anlagen für erneuerbare Energie errichten, in Betrieb nehmen und in bestehende Systeme integrieren;
 
-- – Störstrahlungen von elektrischen Betriebsmitteln und Anlagen messen und Gegenmaßnahmen setzen;
+- – Netzrückwirkungen von elektrischen Betriebsmitteln und Anlagen messen und analysieren;
 
-- – unterschiedliche Schutzmaßnahmen anwenden und überprüfen;
+- – Schutzmaßnahmen anwenden und überprüfen;
 
 - – Prüfprotokolle anfertigen und das Anlagenbuch führen.
 
@@ -1946,21 +2110,21 @@ Bereich Energiesysteme
 
 Bereich Industrieelektronik und Fachspezifische Informationstechnik:
 
-Werkstättenlaboratorium „Gebäude- und Hausleittechnik 2“ (Aufbau, Inbetriebnahme und Protokollierung von heterogenen Netzwerken, Bussysteme, audiovisuelle Informationsanlagen, Lichttechnik).
+Werkstättenlaboratorium „Smart Building 3“ (Aufbau, Inbetriebnahme und Protokollierung von heterogenen Netzwerken, Bussysteme, audiovisuelle Informationsanlagen, Lichttechnik).
 
 Bereich Antriebstechnik:
 
-Werkstättenlaboratorium „Elektrische Antriebstechnik 1“ (Parametrierung elektrischer Antriebe, Störungssuche und Fehlerbehebung, Prüf- und Messaufgaben an elektrischen Antrieben, Inbetriebnahme von Stromrichtern).
+Werkstättenlaboratorium „Elektrische Antriebstechnik 1 und Robotik“ (Parametrierung elektrischer Antriebe, Störungssuche und Fehlerbehebung, Prüf- und Messaufgaben an elektrischen Antrieben, Inbetriebnahme von Stromrichtern).
 
 Bereich Automatisierungstechnik:
 
-Werkstättenlaboratorium „Automatisierungstechnik und Robotik 1“ (Aufbau, Inbetriebnahme und Überprüfung von automatisierten Anlagen unter Berücksichtigung der Maschinensicherheit).
+Werkstättenlaboratorium „Automatisierungstechnik 1“ (Aufbau, Inbetriebnahme und Überprüfung von automatisierten Anlagen unter Berücksichtigung der Maschinensicherheit).
 
-Bereich Energiesysteme:
+Bereich Energiesysteme und Infrastruktur der Elektromobilität:
 
-Werkstättenlaboratorium „Erneuerbare Energien 1“ (Aufbau, Inbetriebnahme und Überprüfung von alternativen Energiesystemen, Messungen an Netzschnittstellen durchführen, Energiezählsysteme einsetzen).
+Werkstättenlaboratorium „Erneuerbare Energien 1“ (Aufbau, Inbetriebnahme und Überprüfung von alternativen Energiesystemen, Messungen an Netzschnittstellen durchführen, Energiezählsysteme einsetzen, Energiemanagement).
 
-Werkstättenlaboratorium „Niederspannungsanlagen“ (Aufbau und Inbetriebnahme von elektrischen Niederspannungsanlagen, Anwendung und Überprüfung von Schutzmaßnahmen, Erstellung anlagenspezifischer Prüfprotokolle und Anlagenbuch, Messen und Prüfen elektrischer Anlagen, Blitz- und Überspannungsschutz sowie Erdungsanlagen).
+Werkstättenlaboratorium „Niederspannungsanlagen“ (Aufbau und Inbetriebnahme von elektrischen Niederspannungsanlagen, Infrastruktur der Elektromobilität, Anwendung und Überprüfung von Schutzmaßnahmen, Erstellung anlagenspezifischer Prüfprotokolle und Anlagenbuch, Messen und Prüfen elektrischer Anlagen, Blitz- und Überspannungsschutz sowie Erdungsanlagen).
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -1988,23 +2152,25 @@ Bereich Energiesysteme
 
 - – mit der Gefahr von hohen Spannungen und großen Strömen bewusst und sicher umgehen;
 
-- – Funktion und Anwendung autarker Energiesysteme und der entsprechenden Standardkomponenten umsetzen.
+- – Funktion und Anwendung autarker Energiesysteme und der entsprechenden Standardkomponenten umsetzen;
+
+- – Infrastruktur der Elektromobilität in Betrieb nehmen.
 
 ### Lehrstoff:
 
 Bereich Antriebstechnik:
 
-Werkstättenlaboratorium „Elektrische Antriebstechnik 2“ (Konfiguration, Parametrierung, Inbetriebnahme, Optimierung und Prüfung von Antriebssystemen, Leistungselektronik).
+Werkstättenlaboratorium „Elektrische Antriebstechnik 2 und Robotik 2“ (Konfiguration, Parametrierung, Inbetriebnahme, Optimierung und Prüfung von Antriebssystemen).
 
 Bereich Automatisierungstechnik:
 
-Werkstättenlaboratorium „Automatisierungstechnik und Robotik 2“ (Aufbau, Programmierung und Inbetriebnahme von Automatisierungs- und Regelungsanlagen, Industrieroboter, Anbindung elektrotechnischer Systeme über LAN, WAN und Feldbusse).
+Werkstättenlaboratorium „Automatisierungstechnik“ (Aufbau, Programmierung und Inbetriebnahme von Automatisierungs- und Regelungsanlagen, Anbindung elektrotechnischer Systeme über LAN, WAN und Feldbusse).
 
-Werkstättenlaboratorium „Prozessleittechnik“ (Inbetriebnahme von vernetzten Systemen, Prozessautomation, Visualisierung von Prozessabläufen).
+Werkstättenlaboratorium „Prozessleittechnik“ (Inbetriebnahme von vernetzten Systemen, Prozessautomation, Visualisierung von Prozessabläufen, Integration von IoT Komponenten).
 
 Bereich Energiesysteme:
 
-Werkstättenlaboratorium „Erneuerbare Energien 2“ (autarke Energiesysteme und Anlagen, Planung, Inbetriebnahme, Fehleranalyse, Auswertung und Dokumentation, Elektromobilität).
+Werkstättenlaboratorium „Erneuerbare Energien 2“ (autarke Energiesysteme und Anlagen, Planung, Inbetriebnahme, Fehleranalyse, Auswertung und Dokumentation, Infrastruktur der Elektromobilität).
 
 ### C. Verbindliche Übung
 
@@ -2016,27 +2182,31 @@ Siehe Anlage 1.
 
 ### 1.1 ENERGIESYSTEME – VERTIEFUNG
 
-V. Jahrgang – Kompetenzmodul 9:
+IV. Jahrgang:
 
-9. Semester:
+7. Semester – Kompetenzmodul 7:
 
 ### Bildungs- und Lehraufgabe:
 
 Die Schülerinnen und Schüler können im
 
+Bereich Mittel- und Hochspannungstechnik
+
+- – Lastflussberechnungen in Netzen durchführen und auswerten;
+
+- – Kurzschlussstromberechnungen in Netzen durchführen und auswerten.
+
 Bereich Erneuerbare Energie
 
 - – das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben;
 
-- – Anlagen zur Nutzung erneuerbarer Energie planen und überprüfen.
+- – Anlagen zur Nutzung erneuerbarer Energie planen und beurteilen.
 
-Bereich Konventionelle Energieerzeugung
+Bereich Energieerzeugung
 
 - – für elektrotechnische Details von Kraftwerken Lösungskonzepte erarbeiten;
 
-- – Wirkungsweise, Einsatzbereiche und Regelverhalten konventioneller Energieerzeugungsanlagen bewerten;
-
-- – Kraftwerksleistungen ermitteln.
+- – Wirkungsweise, Einsatzbereiche und Regelverhalten von Energieerzeugungsanlagen bewerten.
 
 Bereich Elektrische Energiesysteme
 
@@ -2044,19 +2214,23 @@ Bereich Elektrische Energiesysteme
 
 ### Lehrstoff:
 
+Bereich Mittel- und Hochspannungstechnik:
+
+Lastfluss (zweifach gespeiste Leitung, Prinzipien für Behandlung von vermaschten Netzen), Grundlagen der Kurzschlussfestigkeit.
+
 Bereich Erneuerbare Energie:
 
-Anlagen mit erneuerbaren Energien (zB Windkraftanlagen, Photovoltaikanlagen, solarthermische Anlagen, Kleinwasserkraftwerke, Biomasseanlagen, geothermische Anlagen, Eigenschaften und Betrieb).
+Anlagen mit erneuerbaren Energien solarthermische Anlagen, Kleinwasserkraftwerke, Biomasseanlagen, geothermische Anlagen, Eigenschaften und Betrieb).
 
-Bereich Konventionelle Energieerzeugung:
+Bereich Energieerzeugung:
 
-Konventionelle Energieerzeugungsanlagen (zB Wasserkraftwerke, Dampfkraftwerke mit unterschiedlicher Wärmeerzeugung, Gasturbinenkraftwerke, Kraft-Wärme-Kopplung, Kombi-Kraftwerke, Lastzustände, Eigenbedarfsanlagen, Regelverhalten).
+Ausgewählte Schutzsysteme und Synchronisiereinrichtungen in Erzeugungsanlagen, Regelverhalten bei Laständerungen (Wirkleistungs-, Blindleistungsänderungen).
 
 Bereich Elektrische Energiesysteme:
 
-Netzebenen und Netztopologien (Smart und Super Grids, Transport-, Übertragungs- und Verteilnetze auf Wechselstrom- und Gleichstrombasis)..
+Übertragungs- und Verteilnetze auf Gleichstrombasis.
 
-10. Semester:
+8. Semester – Kompetenzmodul 8:
 
 ### Bildungs- und Lehraufgabe:
 
@@ -2068,13 +2242,235 @@ Bereich Elektrische Energiesysteme
 
 - – die Bedeutung und Methoden der Leistungsbereitstellung, des Energie- und Leistungsmanagements und der Energiespeicherung erklären.
 
+Bereich E-Mobilität und Nachhaltigkeit
+
+- – Ladestationen normgerecht auswählen.
+
 ### Lehrstoff:
 
 Bereich Elektrische Energiesysteme:
 
 Energiespeicher (Leistungsvermögen, Verfügbarkeit); Energie- und Leistungsmanagement (Spitzenlastmanagement, Lastausgleich, Wirk- und Blindleistungsregelung).
 
-### 1.2 AUTOMATISIERUNGSTECHNIK – VERTIEFUNG
+Bereich E-Mobilität und Nachhaltigkeit:
+
+Ladestationen (Netzanschluss, gültige Normen).
+
+### 1.2 ERNEUERBARE ENERGIEN
+
+IV. Jahrgang:
+
+7. Semester – Kompetenzmodul 7:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Photovoltaik
+
+- – Photovoltaikprojekte technisch projektieren und die Wirtschaftlichkeit bewerten;
+
+- – die Fördermöglichkeiten erklären;
+
+- – geeignete Montagearten auswählen.
+
+Bereich Windkraftanlage
+
+- – Anlagenkonzepte vergleichen;
+
+- – die für die Netzanbindung bestimmenden Parameter bewerten.
+
+Bereich Elektrische Energiesysteme
+
+- – die Bedeutung und Methoden der Energiespeicherung erklären.
+
+### Lehrstoff:
+
+Bereich Photovoltaik:
+
+Autarke und netzgekoppelte Photovoltaikanlagen (Anlagenkonzepte, Betriebsverhalten, technisch-wirtschaftliche Kennzahlen); Anlagenplanung (Kosten, Fördermöglichkeiten, Montage).
+
+Bereich Windkraftanlagen:
+
+Anlagenkonzepte; Anschluss an das elektrische Netz; Windkraftanlagen im Netzbetrieb.
+
+Bereich Elektrische Energiesysteme:
+
+Energiespeicher (Leistungsvermögen, Verfügbarkeit).
+
+8. Semester – Kompetenzmodul 8:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Erneuerbare Energie
+
+- – das Betriebsverhalten von Anlagen zur Nutzung erneuerbarer Energie beschreiben;
+
+- – Methoden zur Errichtung von Energie- und Leistungsautarkie entwickeln;
+
+- – die Einbindung erneuerbarer Energien in bestehende Verteilnetze planen.
+
+Bereich E-Mobilität und Nachhaltigkeit
+
+- – Ladestationen normgerecht auswählen.
+
+### Lehrstoff:
+
+Bereich Erneuerbare Energie:
+
+Anlagen mit erneuerbaren Energien (solarthermische Anlagen, Biomasseanlagen, Eigenschaften und Betrieb); Netzanbindung; intelligente Laststeuerung.
+
+Bereich E-Mobilität und Nachhaltigkeit:
+
+Ladestationen (Netzanschluss, gültige Normen).
+
+### 1.3 ELEKTROMOBILITÄT
+
+IV. Jahrgang:
+
+7. Semester – Kompetenzmodul 7:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Elektromobilität
+
+- – die Technologien elektrischer Antriebe und deren Anwendungen beschreiben;
+
+- – die Antriebskonzepte für Elektrofahrzeuge und das Zusammenspiel der Komponenten im elektrifizierten Antriebsstrang erklären;
+
+- – die passenden Stromrichter auswählen und parametrieren und das Zusammenwirken mit dem Antriebsstrang analysieren;
+
+- – die unterschiedlichen Energiespeicher, Batterietechnologien und Batteriemanagementsysteme beschreiben.
+
+### Lehrstoff:
+
+Bereich Elektromobilität:
+
+Elektromotoren (Funktion, Aufbau, Einsatzbereiche und Anwendungen in der Elektromobilität); Frequenzumrichter (Servoumrichter, Pulsungsarten, Modulationsverfahren); Komponenten für Antriebssysteme (Antriebsstrang, Steuereinheit, Motor und Getriebe), Hybridfahrzeuge; Struktur von Energiespeichern für die Elektromobilität, Batterie- bzw. Akkumulator-Technologien (Kennwerte), Redox-Flow Technik, Brennstoffzelle; Batteriemanagement (Cell-Balancing, Klimatisierung).
+
+8. Semester – Kompetenzmodul 8:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Elektromobilität
+
+- – den Energiebedarf von batterieelektrischen Fahrzeugen und Hybridfahrzeuge analysieren;
+
+- – die unterschiedlichen Ladesysteme, die normgerechten Lademodi und Ladesteckersysteme beschreiben;
+
+- – die Rahmenbedingungen und Anforderungen der Energieversorgung für das Laden von E-Fahrzeugen erklären;
+
+- – die Schutzmaßnahmen und gesetzlichen Grundlagen anwenden.
+
+### Lehrstoff:
+
+Bereich Elektromobilität:
+
+Wirkungsgradbetrachtungen (Motor, Getriebe, Energiespeicher, Leistungselektronik, Einflüsse zusätzlicher Verbraucher); Ladesysteme (Aufbau Komponenten und Kennwerte von Ladestationen), Ladeverfahren, Drahtlose Ladetechnik, Anforderung an Ladekabel, Wirkungsgrad des Stromnetzes (Primärenergie, Energieeinsatz, Energieumwandlung, regenerative Energieträger, Rekuperationsenergie, Anschluss Ladestation), Anforderungen bezüglich des Arbeitens an Hochvoltbordnetzen., Schutz gegen direktes und indirektes Berühren, Schutzausrüstung.
+
+### 1.4 ROBOTIK
+
+IV. Jahrgang:
+
+7. Semester – Kompetenzmodul 7:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Handhabungstechnik
+
+- – geeignete Sensoren für konkrete Aufgabenstellungen auswählen und dimensionieren;
+
+- – geeignete Aktoren und Effektoren für konkrete Aufgabenstellungen auswählen und einsetzen.
+
+Bereich Autonome/Industrielle Robotik
+
+- – Energiequellen für mobile Roboter benennen und für eine konkrete Anwendung auswählen;
+
+- – Antriebe für mobile Roboter anwendungsorientiert dimensionieren und einsetzen;
+
+- – einfache automatisierte Abläufe simulieren und programmieren.
+
+Bereich Automatisierte Fertigungszellen
+
+- – geeignete Komponenten für Fertigungszellen auswählen und zu Systemen kombinieren;
+
+- – die wichtigsten Sicherheitsvorschriften und -maßnahmen für automatisierte Fertigungen erklären;
+
+- – einfache automatisierte Fertigungsabläufe simulieren und programmieren.
+
+Bereich Rapid Prototyping
+
+- – aktuelle Verfahren benennen und für einen Anwendungsfall auswählen, Netzwerkdienste konfigurieren und anwenden;
+
+- – geeignete Verfahren zum Herstellen von Komponenten auswählen und einsetzen.
+
+### Lehrstoff:
+
+Bereich Handhabungstechnik:
+
+Greiftechnik, Handlingmodule, Koordinatensysteme in der Handhabung (TCP); Simulations- und Programmiertechniken; Sensoren für autonome Roboter (LIDAR, Radar, Magnetometer, GPS); Aktoren für autonome/industrielle Roboter (Greifer, Handlingmodule, Servos); Effektoren für mobile autonome Roboter (Räder, Ketten und Beine); Spezialantriebe.
+
+Bereich Autonome/Industrielle Robotik:
+
+Akkus für mobile Anwendungen, Ladetechnik für Akkus; Motoren und Getriebe, Antriebe für mobile/industrielle Roboter; vektorielle Kinematik, Koordinatensystemtransformationen, Kinetik; Simulations- und Programmiertechniken; Betriebssysteme von Robotersteuerungen.
+
+Bereich Automatisierte Fertigungszellen:
+
+Industriesensorik, Genauigkeit, Taktzeit, Steuerungs-, Regelungs- und Sicherheitstechnik; Einzelachssteuerung; Simulations- und Programmiertechniken.
+
+Bereich Rapid Prototyping:
+
+Laser Cutting, 3D Druckverfahren; 3D Fräsen.
+
+8. Semester – Kompetenzmodul 8:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Handhabungstechnik
+
+- – optische Sensorik für die Objekterkennung auswählen.
+
+Bereich Autonome/Industrielle Robotik
+
+- – Einfache Algorithmen für die Orientierung im Raum erstellen;
+
+- – Algorithmen für die Klassifizierung von Objekten und Farben benennen und anwenden;
+
+- – Verfahren des maschinellen Lernens benennen und anwenden;
+
+- – Vernetzung mit Robotersteuerung umsetzen.
+
+Bereich Automatisierte Fertigungszellen
+
+- – umfangreiche Automatisierungsaufgaben mit mehreren vernetzten Komponenten lösen;
+
+- – Fertigungszellen normgerecht (Maschinensicherheitsverordnung) auslegen, programmieren, optimieren und warten.
+
+### Lehrstoff:
+
+Bereich Handhabungstechnik:
+
+Optische Sensoren für Objekt- und Farberkennung, Module, Sonderbauformen.
+
+Bereich Autonome/Industrielle Robotik:
+
+Algorithmen für Orientierung im Raum, Koordinatensysteme; Algorithmen für Objektklassifizierung und Farberkennung; Algorithmen der künstlichen Intelligenz.
+
+Bereich Automatisierte Fertigungszellen:
+
+Kooperation mehrerer programmierbarer Systeme, Taktzeitoptimierung, Sicherheitstechnik.
+
+### 1.5 SMART SYSTEMS
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -2084,37 +2480,33 @@ V. Jahrgang – Kompetenzmodul 9:
 
 Die Schülerinnen und Schüler können im
 
-Bereich Messtechnik
+Bereich Künstliche Intelligenz (KI)
 
-- – Methoden zur Objekterkennung in Automatisierungssystemen einsetzen.
+- – Begriffe wie „Machine Learning“ und „Deep Learning“ anhand von Beispielen aus der Praxis erklären;
 
-Bereich Steuerungs- und Leittechnik
+- – Die Grundbegriffe der Künstlichen Intelligenz und deren Möglichkeiten verstehen.
 
-- – Busanbindungen für Automatisierungssysteme planen.
+Bereich Autonome Systeme, Virtual Reality (VR)
 
-Bereich Regelungstechnik
+- – Systeme mit Sensorik am Stand der Technik (zur Abstands-, Lage- oder Gestenerfassung) parametrieren und Life-Videos handhaben.
 
-- – vermaschte Regelkreise beschreiben;
+Bereich Augmented Reality (AR)
 
-- – Regler und Regelkreise optimieren;
-
-- – Modelle zur Beschreibung und Simulation von dynamischen Systemen entwickeln;
-
-- – Algorithmen für digitale Regler erstellen.
+- – Einsatzgebiete der AR nennen und beurteilen sowie eine einfache Marker- oder bildbasierte AR-Anwendung realisieren.
 
 ### Lehrstoff:
 
-Bereich Messtechnik:
+Bereich Künstliche Intelligenz (KI):
 
-Sensorik (Objekterkennung).
+Aktuelle Beispiele für den Einsatz selbstlernender Systeme in Produktionsabläufen oder beim autonomen Fahren / Fliegen.
 
-Bereich Steuerungs- und Leittechnik:
+Bereich Autonome Systeme, Virtual Reality (VR):
 
-Automatisierungsebenen und eingesetzte Bussysteme (anforderungsgerechte Auswahl von Bussystemen).
+Parametrieren und Testen autonomer Systeme anhand von (Modell-)Robotern, autonomen Fahr- oder Flugsystemen; Verarbeitung von Videosignalen zur Betrachtung mit VR-Brillen.
 
-Bereich Regelungstechnik:
+Bereich Augmented Reality (AR):
 
-Digitale Regler (Algorithmen erstellen); Modellbildung und Simulation (Linearisierung); Reglerentwurf (Optimierung, Gütekriterien); vermaschte Regelkreise.
+Anwendungsfelder der AR und VR, Unterschiede zwischen AR und VR; technische Grundlagen (Geräte, Sensoren, Displays, Betriebssysteme, Bedienkonzepte, Koordinatensysteme, Rendering).
 
 10. Semester:
 
@@ -2122,123 +2514,17 @@ Digitale Regler (Algorithmen erstellen); Modellbildung und Simulation (Linearisi
 
 Die Schülerinnen und Schüler können im
 
-Bereich Messtechnik
+Bereich Autonome Systeme, Virtual Reality (VR)
 
-- – geeignete Messmethoden zur Erfassung von EMV-Größen auswählen.
-
-Bereich Digitaltechnik
-
-- – Schaltwerke nach den Grundlagen der Automatentheorie entwerfen.
-
-Bereich Regelungstechnik
-
-- – fortgeschrittene Regelungskonzepte auslegen und einsetzen.
+- – Systeme mit Sensorik am Stand der Technik (zur Abstands-, Lage- oder Gestenerfassung) parametrieren und mit Einbindung von Life-Videos handhaben.
 
 ### Lehrstoff:
 
-Bereich Messtechnik:
+Bereich Autonome Systeme, Virtual Reality (VR):
 
-EMV-Messtechnik (Messmethoden).
+Parametrieren und Testen autonomer Systeme anhand von Modell-) Roboter, autonomen Fahr- und Flugsystemen; Verarbeitung von Videosignalen zur Betrachtung mit VR-Brillen.
 
-Bereich Digitaltechnik:
-
-Entwurf und Aufbau von Automaten (Zustandsübergangsdiagramm).
-
-Bereich Regelungstechnik:
-
-Fortgeschrittene Regelungskonzepte (zB Fuzzy-Regler).
-
-### 1.3 ANTRIEBSTECHNIK – VERTIEFUNG
-
-V. Jahrgang – Kompetenzmodul 9:
-
-9. Semester:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können im
-
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik
-
-- – die Bauarten, die Wirkungsweise sowie das Betriebsverhalten von Asynchron-/Synchron-Sondermaschinen und deren Vor- und Nachteile beschreiben;
-
-- – unsymmetrische Belastungsfälle von Drehstrom-Transformatoren analysieren und Transformatoren für den Parallelbetrieb auswählen;
-
-- – zu einem Motor den passenden Stromrichter auswählen und parametrieren und das Zusammenwirken analysieren.
-
-### Lehrstoff:
-
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik:
-
-Frequenzumrichter (Servoumrichter, Pulsungsarten, Modulationsverfahren); Asynchronmaschine (Asynchrongeneratoren, Einphasenmotor, Linearmotor, Servomotor); Drehstromtransformatoren (Parallelbetrieb, unsymmetrische Belastung); Gleichstrommaschine (Vierquadrantenbetrieb, Universalmotor, EK-Motor); Synchronmaschine (Schrittmotor, Reluktanzmotor, Servomotor); Servo- und Positionierantriebe.
-
-10. Semester:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können im
-
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik
-
-- – elektrische Antriebe auslegen und projektieren;
-
-- – das dynamische Verhalten von elektrischen Antriebssystemen analysieren.
-
-### Lehrstoff:
-
-Bereich Vertiefung elektrische Antriebstechnik und Leistungselektronik:
-
-Betriebsverhalten von elektrischen Maschinen bei Stromrichterspeisung; dynamischer Betrieb (Positionieren, Reversieren, Lastwechsel, Bremsen, Beschleunigen); Energieeffizienz von Antriebssystemen (Energierückgewinnung, Effizienzklassen).
-
-### 1.4 INDUSTRIEELEKTRONIK – VERTIEFUNG
-
-V. Jahrgang – Kompetenzmodul 9:
-
-9. Semester:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können im
-
-Bereich Komponenten der Leistungselektronik
-
-- – Schutzbeschaltungen für elektronische Bauelemente erklären;
-
-- – Schaltungen der Leistungselektronik sowie zur Stromversorgung entwerfen.
-
-Bereich Übertragungstechnik
-
-- – Multiplex-Verfahren erklären und anwenden;
-
-- – optoelektronische Schaltungen beschreiben und anwenden.
-
-### Lehrstoff:
-
-Bereich Komponenten der Leistungselektronik:
-
-Leistungselektronik (Schutzbeschaltungen, Ansteuerschaltungen).
-
-Bereich Übertragungstechnik:
-
-Leitungstheorie (Anwendungen); Multiplexverfahren; optische Signalübertragung (Sendeschaltungen, Empfangsschaltungen).
-
-10. Semester:
-
-### Bildungs- und Lehraufgabe:
-
-Die Schülerinnen und Schüler können im
-
-Bereich Übertragungstechnik
-
-- – Eigenschaften und Anwendungen von Übertragungsmedien beschreiben.
-
-### Lehrstoff:
-
-Bereich Übertragungstechnik:
-
-Übertragungstechniken (leitungsgebundene Übertragungstechniken, Übertragungsmedien, leitungsungebundene Übertragungstechniken).
-
-### 1.5 ANGEWANDTE INFORMATIK UND FACHSPEZIFISCHE INFORMATIONSTECHNIK – VERTIEFUNG
+### 1.6 SYSTEM CONNECTIVITY
 
 V. Jahrgang – Kompetenzmodul 9:
 
@@ -2250,8 +2536,6 @@ Die Schülerinnen und Schüler können im
 
 Bereich Bussysteme
 
-- – Signalverläufe und Protokolle an Schnittstellen und Bussen analysieren und Fehlerzustände beheben;
-
 - – Bussysteme konzipieren und implementieren.
 
 Bereich Netzwerktechnik
@@ -2260,13 +2544,17 @@ Bereich Netzwerktechnik
 
 - – Netzwerkkomponenten konfigurieren und in Betrieb nehmen.
 
+Bereich Betriebssysteme
+
+- – Betriebssysteme implementieren und konfigurieren.
+
 Bereich Verteilte Systeme
 
 - – Maßnahmen zur Ausfallsicherheit setzen.
 
 Bereich Prozessdatentechnik
 
-- – bestehende Datenbankapplikationen analysieren und erweitern;
+- – bestehenden Datenbankapplikationen analysieren und erweitern;
 
 - – Datenbankapplikationen entwickeln und anwenden.
 
@@ -2274,11 +2562,15 @@ Bereich Prozessdatentechnik
 
 Bereich Bussysteme:
 
-Feldbussysteme, Industrial Ethernet (Auswahl, Parametrierung, Inbetriebnahme); Zugriffsverfahren, Busprotokolle (Signalverläufe, Analyse).
+Zugriffsverfahren, Busprotokolle (Signalverläufe, Analyse).
 
 Bereich Netzwerktechnik:
 
-Konfigurieren von Netzwerkkomponenten (Switch, Router); Netzwerkdienste (Konfigurierung, Sicherheit).
+Konfigurieren von Netzwerkkomponente (Switch, Router); Netzwerkdienste (Konfiguration, Sicherheit).
+
+Bereich Betriebssysteme:
+
+Rechte und Benutzerverwaltung; Sicherheit; Optimierung.
 
 Bereich Verteilte Systeme:
 
@@ -2332,6 +2624,122 @@ Bereich Prozessdatentechnik:
 
 Webbasierte Programmierung (dynamische Webseiten, Skriptsprache).
 
+### 1.7 NETZWERKTECHNIK
+
+V. Jahrgang – Kompetenzmodul 9:
+
+9. Semester:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Netzwerktechnik
+
+- – die Vorgänge der Informationsübertragung in Netzwerken beschreiben;
+
+- – grundlegende Dienste in Netzwerken erläutern, konfigurieren und einsetzen;
+
+- – strukturierte Netzwerke projektieren;
+
+- – aktive Komponenten eines Netzwerkes in Betrieb nehmen und konfigurieren;
+
+- – aktive Komponenten eines Netzwerkes warten.
+
+Bereich Verteilte Systeme
+
+- – Client-Server Systeme und deren Eigenschaften erläutern.
+
+### Lehrstoff:
+
+Bereich Netzwerktechnik:
+
+Grundlagen der Netzwerktechnik; Schichtenmodelle, Aufgaben der Schichten; aktive Komponenten der Netzwerkinfrastruktur.
+
+Bereich Verteilte Systeme:
+
+Client-Server Prinzip.
+
+10. Semester:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich Netzwerktechnik
+
+- – die sicherheitsrelevanten Aspekte in einem Netzwerk erläutern;
+
+- – sichere Datenverbindungen beschreiben und einrichten;
+
+- – Fehler in Netzwerksystemen diagnostizieren und beheben;
+
+- – Maßnahmen gegen Schadprogramme und unberechtigten Zugriff setzen.
+
+### Lehrstoff:
+
+Bereich Netzwerktechnik:
+
+Schichtenmodelle: OSI Network Layer, Internet Protokoll (IPv4, IPv6); Firewalls; Security in Netzwerken; Arten und Eigenschaften von Schadprogrammen; Planung, Dokumentation und Verkabelung von Netzwerken; Fehlersuche und Monitoring von Netzwerken.
+
+### 1.8 LEISTUNGSELEKTRONIK
+
+V. Jahrgang – Kompetenzmodul 9:
+
+9. Semester:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich energieeffiziente Schaltungstechnik
+
+- – Schaltungen der Leistungselektronik zur Stromversorgung und Motorsteuerung entwerfen;
+
+- – Schutzbeschaltungen für elektronische Bauelemente erklären;
+
+- – transiente Schaltvorgänge analysieren und berechnen.
+
+Bereich Übertragungstechnik
+
+- – Eigenschaften und Anwendungen von Übertragungsmedien beschreiben.
+
+### Lehrstoff:
+
+Bereich energieeffiziente Schaltungstechnik:
+
+Leistungselektronische Schutz- und Ansteuerschaltungen; resonant entlastete Schaltungen.
+
+Bereich Übertragungstechnik:
+
+Leitungsgebundene Übertragungstechniken, Übertragungsmedien und deren charakteristische Eigenschaften; leitungsungebundene Übertragungstechniken.
+
+10. Semester:
+
+### Bildungs- und Lehraufgabe:
+
+Die Schülerinnen und Schüler können im
+
+Bereich E-Mobilität
+
+- – den Aufbau und die Funktion der elektronischen Komponenten (BMS, Inverter) eines Elektrofahrzeuges (BEV und REEV) erklären.
+
+Bereich Übertragungstechnik
+
+- – den Einsatz optoelektronischer Systeme in der Leistungselektronik beschreiben und anwenden;
+
+- – die Ausbreitung von Impulsen an Leitungen erklären.
+
+### Lehrstoff:
+
+Bereich E-Mobilität:
+
+Bauteile und Komponenten eines Elektrofahrzeuges.
+
+Bereich Übertragungstechnik:
+
+Leitungstheorie (Anwendungen); optische Signalübertragung (Sendeschaltungen, Empfangsschaltungen, Potentialtrennung); Impulsausbreitung (Wellenwiderstand, Reflexionen, Leitungsabschluss).
+
 ### D. Pflichtpraktikum
 
 Siehe Anlage 1.
@@ -2370,7 +2778,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 
 ### 4. Pflichtgegenstände der schulautonomen Vertiefung
 
-Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.“
+Für die Pflichtgegenstände der schulautonomen Vertiefung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt B.1 anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ### Freigegenstände und Unverbindliche Übung
 
