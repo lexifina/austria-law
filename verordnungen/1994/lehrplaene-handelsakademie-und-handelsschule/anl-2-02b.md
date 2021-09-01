@@ -12,7 +12,7 @@
 
 | 1. | 2. |
 
-| 1. | Religion | 1 | 1 | 2 | (III) |
+| 1. | Religion/Ethik *5) | 1 | 1 | 2 | (III)/III |
 
 | 2. | Deutsch | 3 | 3 | 6 | (I) |
 
@@ -70,6 +70,8 @@ _________________________
 
 4) Als Kurs für eine Klasse – jedoch nur für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
 
+*5) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+
 ## II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE
 
 ## 1. Allgemeines Bildungsziel
@@ -111,6 +113,22 @@ Wie im Lehrplan der Handelsschule (B1).
 ## V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
 
 ## A. PFLICHTGEGENSTÄNDE
+
+## 1. ETHIK
+
+Bildungs- und Lehraufgabe:
+
+Wie im Lehrplan der Handelsakademie für Berufstätige (A2).
+
+Lehrstoff:
+
+- 1. Semester:
+
+Wie im 1. Semester des Lehrplanes der Handelsakademie für Berufstätige (A2).
+
+- 2. Semester:
+
+Wie im 2. Semester des Lehrplanes der Handelsakademie für Berufstätige (A2).
 
 ## 2. DEUTSCH
 
